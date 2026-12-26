@@ -1,0 +1,1017 @@
+{
+ "topic": "moral-responsibility-conditions",
+ "learner": "self",
+ "understand": {
+  "four": "to be to blame for something, a person must have brought it about or let it happen, must have known or been able to know what he or she was doing, must have had some control, and must not have been forced",
+  "excuse": "an excuse says that one of these was missing; a justification says that the act was right after all; “everybody does it” is neither",
+  "know": "not knowing excuses only if nobody could expect the person to know; whoever looks away, or skips a check that was his or her job, is answerable for not knowing",
+  "degrees": "blame comes in degrees: pressure or a hurry can lessen it and not remove it",
+  "repair": "to be not to blame does not always end the matter: one may still help, mend, explain",
+  "care": "a decision about blame is about one deed, never about the worth of a person",
+  "open": "how much freedom blame needs, and whether luck may count, is argued"
+ },
+ "can": {
+  "excuse": {
+   "claim": "recognize",
+   "does": "hears which condition an excuse says was missing"
+  },
+  "ignorance": {
+   "claim": "explain",
+   "does": "judges whether not knowing excuses"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "goes back from an excuse to an earlier step"
+  },
+  "repair": {
+   "claim": "produce",
+   "does": "writes what somebody says who is not to blame and still answers for something"
+  }
+ },
+ "errors": {
+  "taken-for-not-me": {
+   "looks": "thinks that the speaker denies having done it",
+   "suggests": "many excuses push the thing away from oneself",
+   "next": "ask: does the speaker admit that his or her own hand was in it?"
+  },
+  "taken-for-not-knowing": {
+   "looks": "thinks that the speaker pleads not knowing",
+   "suggests": "a surprised tone sounds like not knowing",
+   "next": "ask: which piece of knowledge was missing?"
+  },
+  "taken-for-no-choice": {
+   "looks": "thinks that the speaker pleads having no choice",
+   "suggests": "“I had to” is said about many things",
+   "next": "ask: what stopped or forced the person: a threat, a body, a thing?"
+  },
+  "taken-for-no-excuse": {
+   "looks": "thinks that nothing is excused here",
+   "suggests": "the speaker is not very polite, or the harm is great",
+   "next": "ask: if this is true, was one of the conditions missing?"
+  },
+  "taken-for-blameless": {
+   "looks": "lets the person off",
+   "suggests": "the person did not know, and that sounds like enough",
+   "next": "ask: was there a sign, a rule or a question that was passed over?"
+  },
+  "taken-for-own-doing": {
+   "looks": "blames the person for not knowing",
+   "suggests": "afterward it looks easy to have known",
+   "next": "ask: what could one see before it happened?"
+  },
+  "taken-for-knew": {
+   "looks": "thinks that the person knew",
+   "suggests": "the person did it on purpose in some sense",
+   "next": "ask: did the person know this very thing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-condition",
+   "can": "excuse",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "c": "a part in it: it was not I who did it",
+     "k": "knowledge: I could not know",
+     "f": "a free hand: I was forced or had no control",
+     "n": "nothing: this is no excuse"
+    },
+    "items": [
+     {
+      "t": "“The vase was already in pieces when I came in.”",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“It was my twin who borrowed your bike. Ask anyone, I was at the lake.”",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“My ball flew the other way. The window was hit by a branch.”",
+      "g": "c",
+      "w": "r3",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“Those are not my footprints. My shoes are two sizes smaller.”",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I had left the group a week before they wrote that letter.”",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The cake had salt in it before it came to my table. I only cut it.”",
+      "g": "c",
+      "w": "r6",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The tap was dripping all last year. I moved in today.”",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I shouted, yes. But the avalanche came down on the other side, an hour earlier.”",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“Somebody used my name. The message was not written by me.”",
+      "g": "c",
+      "w": "r9",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I was on the list, but I never played that day.”",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The label said sugar. How should I have guessed that it was salt?”",
+      "g": "k",
+      "w": "r11",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“Nobody had told me that the meeting was moved.”",
+      "g": "k",
+      "w": "r12",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The step looked solid. Even the carpenter had called it safe.”",
+      "g": "k",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I asked about allergies, and he told me that he had none. The cake had nuts in it.”",
+      "g": "k",
+      "w": "r14",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“When I sold the lamp, no test on earth could have shown the crack.”",
+      "g": "k",
+      "w": "r15",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I took the coat for mine. It is the same size, the same color, the same hook.”",
+      "g": "k",
+      "w": "r16",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“How could I see your glasses in the leaves? I had looked twice before I stepped there.”",
+      "g": "k",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The hall clock was an hour slow. Nothing about it told me so.”",
+      "g": "k",
+      "w": "r18",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I followed the map. It was printed before the bridge was closed.”",
+      "g": "k",
+      "w": "r19",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“In my country a nod means no, so I thought she had refused.”",
+      "g": "k",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-not-me",
+       "f": "taken-for-no-choice",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“A gust tore the kite out of my hands.”",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“He threatened to hurt my brother if I did not hand over the key.”",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I fainted, and the tray went down with me.”",
+      "g": "f",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“The ice carried me along. I could neither steer nor stop.”",
+      "g": "f",
+      "w": "r24",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“Three of them carried me out. I did not walk.”",
+      "g": "f",
+      "w": "r25",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I sneezed, and my brush went across your picture.”",
+      "g": "f",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“They had locked the door from outside, so I could not come and help.”",
+      "g": "f",
+      "w": "r27",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“My foot was asleep. I stood up and fell right into the drums.”",
+      "g": "f",
+      "w": "r28",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“A wave threw the boat against yours. I was rowing the other way.”",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“I was sick in bed with a high fever when I should have sung.”",
+      "g": "f",
+      "w": "r30",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "n": "taken-for-no-excuse"
+      }
+     },
+     {
+      "t": "“Everybody in our street does it, the grown-ups too.”",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“It was only a small lie, and it was over in a second.”",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“He has done much worse things to me, and more than once.”",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“I was in a hurry, for the bus was about to leave.”",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“Nobody saw it, so what is the problem?”",
+      "g": "n",
+      "w": "r35",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“I have said sorry already.”",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“If I had not taken it, somebody else would have.”",
+      "g": "n",
+      "w": "r37",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“I knew it might go wrong, but it had always gone well.”",
+      "g": "n",
+      "w": "r38",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“You are not my boss, so why should I explain it to you?”",
+      "g": "n",
+      "w": "r39",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     },
+     {
+      "t": "“It is just how I am. I have always been a bit wild.”",
+      "g": "n",
+      "w": "r40",
+      "e": {
+       "c": "taken-for-not-me",
+       "k": "taken-for-not-knowing",
+       "f": "taken-for-no-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "should-have-known",
+   "can": "ignorance",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "b": "the person did not know, and nobody could expect more",
+     "o": "the person did not know, but should have checked or asked",
+     "k": "the person knew"
+    },
+    "items": [
+     {
+      "t": "Ruta serves soup from a new can. The factory had put in a wrong powder. Three guests feel ill.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Dev lends his ladder. A screw inside has rusted, where no eye can reach. It gives way.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Mei greets a man with his old name. He changed it yesterday and has told only his mother.",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Paolo picks up the phone and wakes the baby. He has just arrived, and nobody said that there was a baby.",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Hana's train is on time, she has left early, and a landslide keeps her from the wedding. Nobody had warned of one.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Uma waters a neighbor's plant as the note says. The note was meant for another plant.",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Ola tells a joke about frogs. How could he guess that Ira's frog had died that morning?",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "A nurse gives the medicine that the doctor wrote down. She has checked name and dose. The bottle had been filled wrongly at the factory.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Finn parks where the sign allows it. During the night the sign is changed.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Ada sells honey. A guest is allergic to it, and learns that only now.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Sol builds a wall of sand near the water. A ferry passes that has never passed here before, and its wave soaks the picnic.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "o": "taken-for-own-doing",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "A red tag hangs on the mixer: “Read before use.” Ruta takes the tag off unread. The mixer spoils the dough.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Dev has been told to look at the ropes of the swing each month. He has skipped it since spring. A rope breaks.",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "“I do not want to hear it,” says Mei when a guest starts to speak about allergies. She serves nuts.",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Paolo hears a strange noise in the engine for a week and turns the radio up. The bus breaks down with all the children in it.",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Hana leads the hike. She has not looked at the weather report, though every guide does. A storm catches the group.",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "The letter from the town lies unopened on Uma's desk for a month. In it was the date for turning off the water.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Ola signs for a parcel and does not ask whose it is. It goes to the wrong house.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "The new boy is told to ask if anything is unclear. He finds the dose of plant food unclear, asks nobody, and the roses die.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Finn hears water running upstairs. He thinks, “It will surely stop,” and does not look. The ceiling gets wet.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "“There are complaints about the stairs,” says the caretaker. The owner waves him off: “Later.” Somebody falls.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Sol borrows a boat. The notebook in it lists what is broken. He leaves it shut. The boat leaks, and the picnic is soaked.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "b": "taken-for-blameless",
+       "k": "taken-for-knew"
+      }
+     },
+     {
+      "t": "Ruta tastes the soup, finds it spoiled, and serves it all the same.",
+      "g": "k",
+      "w": "r23",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Dev has seen the crack in the step. “It will hold for one more party.”",
+      "g": "k",
+      "w": "r24",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Mei wrote the list of allergies herself. She puts nuts in, “just a few.”",
+      "g": "k",
+      "w": "r25",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Paolo hides the bad brakes from the buyer of his car.",
+      "g": "k",
+      "w": "r26",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Hana hears the storm warning. She tells the group that the sky will stay blue.",
+      "g": "k",
+      "w": "r27",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Uma has promised the hall to two groups. She hopes that one will not come.",
+      "g": "k",
+      "w": "r28",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Ola tells the story about Ira on purpose, since it hurts Ira.",
+      "g": "k",
+      "w": "r29",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "“They will be furious when they find out,” says Finn, and lets the air out of the tires.",
+      "g": "k",
+      "w": "r30",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Ada puts new labels with a later date on the old cheese.",
+      "g": "k",
+      "w": "r31",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "The guide reads aloud “Bridge closed” and walks on with the group.",
+      "g": "k",
+      "w": "r32",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     },
+     {
+      "t": "Sol was told twice that the paint is still wet. He sits the guest down on the bench and grins.",
+      "g": "k",
+      "w": "r33",
+      "e": {
+       "b": "taken-for-blameless",
+       "o": "taken-for-own-doing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-step-back",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“I fell asleep at the desk, so I did not hear the alarm of the freezer.” The food is spoiled.",
+      "x": "earlier: had he slept the night before? who had set one tired person alone at the desk?"
+     },
+     {
+      "s": "“I could not stop the cart, it was too heavy.” It rolled into the fence.",
+      "x": "earlier: he had loaded it himself, and had left out the wedge; or somebody else had loaded it"
+     },
+     {
+      "s": "“I did not know that the key was the only one.” It lies at the bottom of the lake.",
+      "x": "earlier: did she ask? was it written on the key? would one expect it?"
+     },
+     {
+      "s": "“I was so angry that I did not know what I was doing.” A model plane is broken.",
+      "x": "earlier: a moment when he could have walked away; and who had kept teasing him?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: {s}",
+   "ask": "draw a line with four marks: long before, just before, the deed, after | at the mark “the deed”: which condition is missing? a part in it, knowledge, a free hand? | go back: is there an earlier step at which the person still had a choice and could have seen it coming? | is there somebody else on the line who had a part? | some thoughts: {x} | write what the person can be asked to answer for, and what not | at the mark “after”: what can the person do now, to blame or not?",
+   "watch": [
+    {
+     "see": "you go back further and further",
+     "means": "nearly every chain has an earlier link",
+     "next": "stop where the person could no longer foresee where it would lead"
+    },
+    {
+     "see": "one person ends up with everything",
+     "means": "often several had a part",
+     "next": "write a share for each, in words, not in numbers"
+    },
+    {
+     "see": "you find no step where there was a choice",
+     "means": "then the excuse stands",
+     "next": "write what the person may still want to do for the others"
+    },
+    {
+     "see": "you write what kind of person this is",
+     "means": "the line is about one deed",
+     "next": "cross it out and write what was done"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "not-to-blame-and-yet",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A gust blows Lin's umbrella into a stall. Six cups break.",
+      "x": "not to blame: the wind. Still: help to sweep, leave a name, offer to share the cost"
+     },
+     {
+      "c": "Omar passes on a wrong date that he was given. Two friends miss the play.",
+      "x": "not to blame: he trusted the note. Still: tell them how it came about, warn the others"
+     },
+     {
+      "c": "Rita's dog, always gentle, jumps up at a cyclist who screams at it. He tears his coat.",
+      "x": "hardly to blame. Still: ask how he is, look after the coat, keep the dog on a shorter line there"
+     },
+     {
+      "c": "Kofi is a captain. A player from his team insults the others while he is off the field.",
+      "x": "he did not do it. Still: as captain he speaks to both sides"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c}",
+   "ask": "check the four conditions: a part in it, knowledge, control, no force; which one is missing? | is the person to blame? say it in one sentence | now ask another question: who is in a good place to put things right? | compare: {x} | write four sentences for the person to say: what happened, what he or she is sorry about, what he or she will do, what he or she does not claim | read it aloud: does it sound like an excuse, like a confession, or like somebody whom you can rely on?",
+   "watch": [
+    {
+     "see": "your text says “it is all my fault”",
+     "means": "it takes on more than is true",
+     "next": "write “I am sorry that it happened,” and then what you will do"
+    },
+    {
+     "see": "your text says only “it was not my fault”",
+     "means": "true, and the cups are still on the ground",
+     "next": "add one thing that the person offers"
+    },
+    {
+     "see": "you think that helping proves guilt",
+     "means": "many people help just because they are near",
+     "next": "write one sentence that makes this clear"
+    },
+    {
+     "see": "the other side is angry anyway",
+     "means": "they see the harm first",
+     "next": "begin with their loss and explain later"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who can be asked for an answer at all": "moral-agency-personhood",
+  "meant, careless or accident": "intentions-in-moral-evaluation",
+  "duty where one cannot": "ought-implies-can",
+  "free will": "a later page",
+  "armed robbery, surgery deaths": "replaced by everyday cases"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-responsibility-epistemic/",
+  "https://iep.utm.edu/responsi/"
+ ],
+ "lines": {
+  "g1.r1": "The breaking happened without the speaker.",
+  "g1.r2": "Another person did it.",
+  "g1.r3": "The branch did it, not the ball.",
+  "g1.r4": "It points to somebody else's feet.",
+  "g1.r5": "The speaker had no hand in the letter.",
+  "g1.r6": "The salting was done earlier, by someone else.",
+  "g1.r7": "The damage is older than the stay.",
+  "g1.r8": "The shout cannot have caused it.",
+  "g1.r9": "The author is another.",
+  "g1.r10": "Not taking part means having no part in it.",
+  "g1.r11": "A wrong label misleads anybody.",
+  "g1.r12": "The news never reached the speaker.",
+  "g1.r13": "The speaker relied on a person who should know.",
+  "g1.r14": "The speaker asked, and the answer was wrong.",
+  "g1.r15": "What no test shows, nobody can be expected to know.",
+  "g1.r16": "A mistake that anybody could make.",
+  "g1.r17": "The speaker did check, and it could not be seen.",
+  "g1.r18": "A clock that looks fine gives no hint.",
+  "g1.r19": "The map was wrong without a hint.",
+  "g1.r20": "The meaning of the sign was not known.",
+  "g1.r21": "The wind was stronger than the hands.",
+  "g1.r22": "Such a threat leaves no free choice. Whoever is threatened tells a trusted grown-up now, and calls 911 in danger.",
+  "g1.r23": "Whoever faints does not steer.",
+  "g1.r24": "On such ice nobody could have steered.",
+  "g1.r25": "The body was moved by others.",
+  "g1.r26": "A sneeze is not decided on.",
+  "g1.r27": "A locked door takes the choice away.",
+  "g1.r28": "The leg did not obey.",
+  "g1.r29": "Against the wave the oars did nothing.",
+  "g1.r30": "The body did not allow it.",
+  "g1.r31": "Then everybody has a part in it. It takes no condition away.",
+  "g1.r32": "It makes the deed small, and admits it.",
+  "g1.r33": "That is about another deed.",
+  "g1.r34": "A hurry may explain it. The hand was still free.",
+  "g1.r35": "Not being seen changes nothing about who did it.",
+  "g1.r36": "To say sorry is to admit it, and it is good. It is no excuse.",
+  "g1.r37": "It was the speaker who took it.",
+  "g1.r38": "The risk was known and was taken.",
+  "g1.r39": "That is about who may scold, not about who did it.",
+  "g1.r40": "Being used to something is not being forced.",
+  "g1": "Somebody explains why he or she is not to blame. If it is true, what was missing?",
+  "g1.c": "a part in it: it was not I who did it",
+  "g1.k": "knowledge: I could not know",
+  "g1.f": "a free hand: I was forced or had no control",
+  "g1.n": "nothing: this is no excuse",
+  "g2.r1": "A sealed can gives no sign to a cook.",
+  "g2.r2": "He could not see it, and it had held the day before.",
+  "g2.r3": "Nobody else could have heard of it yet.",
+  "g2.r4": "Nothing in the house told him.",
+  "g2.r5": "A landslide without warning cannot be planned for.",
+  "g2.r6": "She did what was written.",
+  "g2.r7": "He had no hint, and the joke was harmless.",
+  "g2.r8": "She made every check that was hers to make.",
+  "g2.r9": "He read the sign that was there.",
+  "g2.r10": "Even the guest did not know.",
+  "g2.r11": "No one on that beach expected a ferry.",
+  "g2.r12": "The tag was there to be read.",
+  "g2.r13": "The check was his job, and he left it out.",
+  "g2.r14": "She stopped the very sentence that would have told her.",
+  "g2.r15": "The noise was a sign, and he covered it.",
+  "g2.r16": "One look, which is part of the job, would have been enough.",
+  "g2.r17": "Opening the mail was up to her.",
+  "g2.r18": "One question was missing.",
+  "g2.r19": "He noticed that he did not know.",
+  "g2.r20": "He had the thought and could have gone to look.",
+  "g2.r21": "The owner chose not to learn more.",
+  "g2.r22": "The knowledge lay in front of him.",
+  "g2.r23": "Tasting told her.",
+  "g2.r24": "He saw the danger and took the chance for others.",
+  "g2.r25": "What one has written oneself one knows. Even a few nuts can be dangerous.",
+  "g2.r26": "Whoever hides something knows it.",
+  "g2.r27": "She had the news and told the opposite.",
+  "g2.r28": "The hope shows that she knew of both.",
+  "g2.r29": "He counts on the hurt.",
+  "g2.r30": "He foresees the anger.",
+  "g2.r31": "A false date is written by one who knows the true one.",
+  "g2.r32": "Reading it aloud leaves no doubt.",
+  "g2.r33": "He was told, and the grin says the rest.",
+  "g2": "Harm was done. What about the knowing?",
+  "g2.b": "the person did not know, and nobody could expect more",
+  "g2.o": "the person did not know, but should have checked or asked",
+  "g2.k": "the person knew"
+ }
+}

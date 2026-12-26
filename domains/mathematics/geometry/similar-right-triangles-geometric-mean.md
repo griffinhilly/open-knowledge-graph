@@ -20,51 +20,80 @@ status: validated
 # Similar Right Triangles and the Geometric Mean
 
 ## Core Idea
-Drawing the altitude from the right angle of a right triangle to its hypotenuse splits it into two smaller right triangles, and all three triangles are similar. From that similarity come two geometric-mean relationships. The altitude is the geometric mean of the two hypotenuse segments it creates (h² = pq). Each leg is the geometric mean of the whole hypotenuse and the segment next to that leg (a² = cp). These relationships give a short proof of the Pythagorean theorem.
+Draw the height from the right angle of a right triangle to its longest side, the hypotenuse. It cuts the triangle into two smaller ones, and all three have the same shape. So the height times itself equals the two parts of the hypotenuse multiplied: h² = p · q. The root of the product of two numbers is called their geometric mean.
 
 ## How It's Best Learned
-Have students cut a right triangle along the altitude to the hypotenuse and rotate the three pieces so matching angles line up. Have them label the triangles with consistent vertex order before writing any proportion. Introduce the geometric mean of two numbers x and y as √(xy) with a numeric example, then solve for missing lengths.
+1. Cut a right triangle from the corner of a sheet. Fold the height and cut along it.
+2. Lay the pieces on each other, right angle on right angle. The angles fit.
+3. Multiply: parts of 4 and 9 give 36, so the height is 6.
+4. Compare the usual mean, 6.5. It is near, but not equal.
+5. For a leg, take the whole hypotenuse and the part next to the leg. With 4 and 13 you get 52, so the leg is √52.
+6. Check: the legs are √52 and √117, and 52 + 117 = 169 = 13².
+
+If you are stuck, draw the three triangles apart. Write the letters in matching order.
 
 ## Common Misconceptions
-- The altitude to the hypotenuse cuts the hypotenuse in half. (It does so only when the right triangle is isosceles; in general the two segments have different lengths.)
-- The geometric mean of two numbers is their average. (The geometric mean of x and y is √(xy); for 4 and 9 it is 6, while the average is 6.5.)
-- Any segment from the right angle to the hypotenuse creates similar triangles. (The segment must be perpendicular to the hypotenuse.)
+- “The height hits the middle of the hypotenuse.” Only when both legs are equal.
+- “The height is the usual mean of the parts.” For 4 and 9 it is 6, not 6.5.
+- “h = p · q.” The rule is h² = p · q, so take the root.
+- “Any line from the right angle will do.” It must meet the hypotenuse at a right angle.
 
 ## Questions
 
 ```yaml
-- question: "In right triangle ABC with right angle at C, the altitude from C meets hypotenuse AB at D. If AD = 4 and DB = 9, what is CD?"
+- question: "ABC has its right angle at C. The height from C meets AB at D. AD = 4 and DB = 9. How long is CD?"
   type: multiple-choice
-  options: ["5", "6", "6.5", "13"]
-  answer: 1
-  explanation: "The altitude to the hypotenuse is the geometric mean of the two segments: CD² = AD · DB = 4 · 9 = 36, so CD = 6. The value 6.5 is the arithmetic mean and 13 is the whole hypotenuse."
+  options: ["5", "6.5", "6", "13"]
+  answer: 2
+  explanation: "CD² = 4 · 9 = 36, so CD = 6. The number 6.5 is the usual mean, and 13 is the whole hypotenuse."
 
-- question: "The altitude drawn from the right angle to the hypotenuse always divides the hypotenuse into two equal parts."
+- question: "The height from the right angle always cuts the hypotenuse in half."
   type: true-false
   answer: false
-  explanation: "In the triangle with segments 4 and 9 the parts are unequal. The segments are equal only for an isosceles right triangle, where the altitude is also a median."
+  explanation: "With parts of 4 and 9 it does not. It does so only when both legs are equal."
 
-- question: "Using the same triangle (AD = 4, DB = 9), find the length of leg AC."
+- question: "ABC has its right angle at C. The height from C meets AB at D. AD = 4 and DB = 9. How long is the leg AC?"
   type: short-answer
-  answer: "AC = √(AD · AB) = √(4 · 13) = √52 = 2√13"
-  explanation: "Leg AC is the geometric mean of the whole hypotenuse AB = 13 and the segment AD adjacent to it. A check: BC = √(9 · 13) = √117, and AC² + BC² = 52 + 117 = 169 = 13²."
+  answer: "√52, about 7.2"
+  explanation: "AC² = AD · AB = 4 · 13 = 52. As a root in simplest form this is 2√13."
 
-- question: "Why are triangles ACD and ABC similar?"
+- question: "In a right triangle ABC the height from C meets AB at D. Why are the triangles ACD and ABC similar?"
   type: short-answer
-  answer: "Both have a right angle (at D and at C) and they share angle A, so they are similar by AA."
-  explanation: "Two pairs of congruent angles are enough for similarity. The same reasoning with shared angle B shows triangle CBD is similar to triangle ABC, so all three triangles are similar to one another."
+  answer: "Both have a right angle, at D and at C, and they share the angle at A. Two pairs of equal angles are enough."
+  explanation: "In the same way CBD shares the angle at B with ABC, so all three are similar."
 ```
 
 ## Explainer
 
-Take right triangle ABC with the right angle at C, and draw the altitude from C perpendicular to the hypotenuse AB. Call its foot D. The altitude cuts the large triangle into two smaller right triangles, ACD and CBD.
+One cut through a right triangle gives two new triangles that look like the old one.
 
-Look at triangle ACD. It has a right angle at D, and it shares angle A with the original triangle ABC. Two pairs of congruent angles mean the triangles are similar by AA. In the same way, triangle CBD has a right angle at D and shares angle B with ABC, so it is similar to ABC too. Since both small triangles are similar to the large one, they are similar to each other. All three triangles have the same shape at different sizes.
+Picture it. Take triangle ABC with its right angle at C. Let AB, the longest side, lie flat at the bottom, with C on top. From C, drop the height straight down to AB. It lands at D.
 
-Similar triangles have proportional sides, and two proportions are worth naming. Let p = AD and q = DB be the pieces of the hypotenuse, and let h = CD. Matching triangle ACD with triangle CBD gives AD/CD = CD/DB, which is p/h = h/q. Cross-multiplying gives h² = pq, so h = √(pq). The number √(pq) is called the geometric mean of p and q. So the altitude to the hypotenuse is the geometric mean of the two segments of the hypotenuse.
+Look at triangle ACD. It has a right angle at D and shares the angle at A with ABC. So the two are similar by AA.
+Now look at CBD. It has a right angle at D and shares the angle at B. It is similar to ABC too.
+So all three triangles have the same shape.
 
-Matching triangle ACD with triangle ABC gives AD/AC = AC/AB, so AC² = AD · AB. Each leg is the geometric mean of the whole hypotenuse and the segment of the hypotenuse next to that leg. Likewise, BC² = DB · AB.
+Match the sides of ACD and CBD:
+AD / CD = CD / DB
+Multiply across:
+CD² = AD · DB
 
-Here is a numeric example. If AD = 4 and DB = 9, then AB = 13 and the altitude is h = √(4 · 9) = 6. The legs are AC = √(4 · 13) = √52 and BC = √(9 · 13) = √117.
+Here is an example. AD = 9 and DB = 16. How long are the height and the legs?
 
-These relationships also prove the Pythagorean theorem. Add the two leg equations: AC² + BC² = AD · AB + DB · AB = (AD + DB) · AB = AB · AB = AB². In the example, 52 + 117 = 169 = 13². This proof uses only similarity, and it shows why the geometric mean appears naturally in right triangles. The same AA reasoning explains why the trigonometric ratios of an acute angle do not depend on the size of the right triangle.
+CD² = 9 · 16 = 144, so CD = 12.
+The hypotenuse is 9 + 16 = 25.
+AC² = 9 · 25 = 225, so AC = 15.
+BC² = 16 · 25 = 400, so BC = 20.
+Check: 225 + 400 = 625 = 25².
+
+The height is called the geometric mean of the two parts: the root of their product. For 9 and 16 it is 12. The usual mean is 12.5, so the two are not the same.
+
+The leg rules give a famous result with a short proof.
+
+AC² = AB · AD
+BC² = AB · DB
+Add them: AC² + BC² = AB · (AD + DB)
+But AD + DB = AB.
+So AC² + BC² = AB².
+
+This is the Pythagorean theorem. All of it rests on two things: a right angle at C, and a height that meets AB at a right angle. If one of them is missing, you cannot count on the rules.

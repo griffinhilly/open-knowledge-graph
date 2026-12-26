@@ -1,0 +1,166 @@
+{
+ "title": "Functions and relations",
+ "intro": "You are learning which rules give each input exactly one output.",
+ "errors": {
+  "thinks-outputs-may-not-repeat": {
+   "means": "You said no because an output comes twice, but that is allowed.",
+   "next": "Look at the inputs, not at the outputs."
+  },
+  "looks-the-wrong-way": {
+   "means": "You went from the output to the input.",
+   "next": "Say “from … to …” before you judge."
+  },
+  "wants-a-formula": {
+   "means": "You asked for a formula, but a list or a table is enough.",
+   "next": "Ask whether each input has one output."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "counts-a-repeated-pair": {
+   "means": "A pair written twice is the same arrow drawn twice.",
+   "next": "Compare the outputs of the two pairs."
+  },
+  "thinks-functions-are-straight": {
+   "means": "A straight shape does not decide it: an upright line is no function, and a curve may be one.",
+   "next": "Ask how many y belong to one x."
+  },
+  "uses-the-level-line": {
+   "means": "A level line shows whether an output repeats, which is allowed.",
+   "next": "Hold the pencil upright and move it across."
+  },
+  "takes-the-parentheses-as-times": {
+   "means": "The parentheses hold the input, so nothing is multiplied by f.",
+   "next": "Say “f of 4”."
+  },
+  "mixes-domain-and-range": {
+   "means": "You put inputs and outputs together.",
+   "next": "Take the first numbers for the domain."
+  },
+  "fills-the-gaps": {
+   "means": "You added a number that lies between the outputs.",
+   "next": "Read only the second numbers."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "claims-too-much": {
+   "means": "You said always or never where it is only sometimes so.",
+   "next": "Look for one case that breaks it."
+  }
+ },
+ "tasks": {
+  "find-the-function": {
+   "title": "Find the function",
+   "about": "This checks that you can tell which set of pairs is a function."
+  },
+  "put-it-into-the-machine": {
+   "title": "Put it into the machine",
+   "about": "This checks that you can put a number into a rule and find the output."
+  },
+  "one-input-one-output": {
+   "title": "One input, one output",
+   "about": "This checks that you can judge lists, rules and graphs."
+  },
+  "there-and-back": {
+   "title": "There and back",
+   "materials": "paper, a pencil",
+   "setup": "Your rule goes from {f} to {t}.",
+   "say": "1. Write 6 inputs on the left: {i}.\n2. Write each output on the right only once, and draw the arrows.\n3. Does every input have exactly one arrow? Then it is a function.\n4. Now read the arrows from right to left. Is that a function too?\n5. Name one output that spoils it, or say why nothing does.\n6. Change your 6 inputs so the way back is a function too.\n7. Write two sentences. What may repeat, and what may not?",
+   "watch": [
+    {
+     "see": "If an input has two arrows:",
+     "means": "The rule was not clear, or you used it twice.",
+     "next": "Say the rule again and do this input once more."
+    },
+    {
+     "see": "If all six outputs differ:",
+     "means": "You happened to choose inputs that share nothing.",
+     "next": "Look for a seventh input that shares an output."
+    },
+    {
+     "see": "If you wrote that sharing an output spoils a function:",
+     "means": "You turned the direction around.",
+     "next": "Count the arrows that leave each input."
+    },
+    {
+     "see": "If you judged both ways right:",
+     "means": "You see that the direction matters.",
+     "next": "Find a rule where the way back always works, such as adding 5."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "func.i1": "Is y a function of x? Tap one. Then tap the check mark.",
+  "func.i1.why": "Outputs may repeat.",
+  "func.i2": "Is y a function of x? Tap one. Then tap the check mark.",
+  "func.i2.why": "The input 4 leads to 1, 2 and 3.",
+  "func.i3": "Is y a function of x? Tap one. Then tap the check mark.",
+  "func.i3.why": "The same pair is written twice. That is no second output.",
+  "func.i4": "Is y a function of x? Tap one. Then tap the check mark.",
+  "func.i4.why": "Five inputs, each with one output.",
+  "func.i5": "Is there exactly one y for each x? Tap one. Then tap the check mark.",
+  "func.i5.why": "The input 1 also leads to two outputs.",
+  "func.i6": "Is this a function? Tap one. Then tap the check mark.",
+  "func.i6.why": "Inputs need not be numbers.",
+  "func.i7": "Is this a function? Tap one. Then tap the check mark.",
+  "func.i7.why": "One input, many outputs.",
+  "func.i8": "Is this a function? Tap one. Then tap the check mark.",
+  "func.i8.why": "A calendar is a table, and a table can give a function.",
+  "func.i9": "Is this a function? Tap one. Then tap the check mark.",
+  "func.i9.why": "The input 2 dollars leads to several things.",
+  "func.i10": "Is this rule a function? Tap one. Then tap the check mark.",
+  "func.i10.why": "4 and 7 are different inputs. They may share an output.",
+  "func.i11": "Does each x have only one y? Tap one. Then tap the check mark.",
+  "func.i11.why": "Two inputs may share an output, and graphs may bend.",
+  "func.i12": "Does each x have only one y? Tap one. Then tap the check mark.",
+  "func.i12.why": "3² = 9 and (−3)² = 9.",
+  "func.i13": "Does each x have only one y? Tap one. Then tap the check mark.",
+  "func.i13.why": "The graph is a level line. Every upright line meets it once.",
+  "func.i14": "Does each x have only one y? Tap one. Then tap the check mark.",
+  "func.i14.why": "The graph is an upright line. It is met in all its points at once.",
+  "func.i15": "Is y a function of x here? Tap one. Then tap the check mark.",
+  "func.i15.why": "Upright lines test one input with two outputs. Level lines test something else.",
+  "func.i16": "Is y a function of x here? Tap one. Then tap the check mark.",
+  "func.i16.why": "Each x between the ends has just one point above it.",
+  "func.i17": "Why does this test work? Tap one. Then tap the check mark.",
+  "func.i17.why": "All points on it have the same input. Two of them would be two outputs.",
+  "func.i18": "What does f(4) mean? Tap one. Then tap the check mark.",
+  "func.i18.why": "f(4) = 3 · 4 − 2 = 10.",
+  "func.i19": "For which x is f(x) = 4? Tap one. Then tap the check mark.",
+  "func.i19.why": "3x − 2 = 4, so 3x = 6.",
+  "func.i20": "What is f(−3)? Tap one. Then tap the check mark.",
+  "func.i20.why": "(−3)² + 1 = 9 + 1.",
+  "func.i21": "What is the domain? Tap one. Then tap the check mark.",
+  "func.i21.why": "The domain holds all inputs.",
+  "func.i22": "What is the range? Tap one. Then tap the check mark.",
+  "func.i22.why": "The range holds only the outputs that really come out.",
+  "func.i23": "Which k would spoil the function? Tap one. Then tap the check mark.",
+  "func.i23.why": "Then 2 leads to 8 and to 5. The input 3 is free.",
+  "func.i24": "Which set shows that Sid is wrong? Tap one. Then tap the check mark.",
+  "func.i24.why": "0 leads to 1 and to 2.",
+  "func.i25": "Can it be a function? Tap one. Then tap the check mark.",
+  "func.i25.why": "Some input must have two arrows to two different outputs.",
+  "func.i26": "Can it be a function? Tap one. Then tap the check mark.",
+  "func.i26.why": "Each input has one output. It is the same for all.",
+  "func.i27": "Is the height a function of the time? Tap one. Then tap the check mark.",
+  "func.i27.why": "The ball cannot be at two heights at once.",
+  "func.i28": "Is the time a function of the height? Tap one. Then tap the check mark.",
+  "func.i28.why": "Now the height is the input.",
+  "func.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "func.i29.why": "The 9 comes twice, but only as an output.",
+  "func.i30": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "func.i30.why": "Step 2 is true, but it looks at the wrong side. The input 3 leads to 1 and 8."
+ }
+}

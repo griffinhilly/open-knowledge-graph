@@ -1,0 +1,918 @@
+{
+ "topic": "presupposition-and-assertion",
+ "learner": "self",
+ "understand": {
+  "q": "what does a sentence claim, and what does it take for granted?",
+  "ex": "“My sister has moved to Rome” claims the move; it takes for granted that the speaker has a sister",
+  "test": "what is taken for granted stays when one denies the sentence or turns it into a question: “My sister has not moved to Rome” still takes the sister for granted",
+  "trigger": "words that bring it with them: stop, start, again, know, notice, too, my, the, and “It was Ben who ...”",
+  "fail": "what if it is not so? “The king of France is bald,” though France has no king: Bertrand Russell called such a sentence false; Peter Strawson held that it is neither true nor false; this is still discussed",
+  "answer": "a plain yes or no accepts what a question takes for granted; one can answer that instead",
+  "quiet": "listeners often take in what is new to them in this way without a word: “I have to fetch my brother”"
+ },
+ "can": {
+  "sort": {
+   "claim": "explain",
+   "does": "tells what a sentence claims from what it takes for granted"
+  },
+  "stays": {
+   "claim": "recognize",
+   "does": "finds what stays when a sentence is denied or asked"
+  },
+  "loaded": {
+   "claim": "produce",
+   "does": "finds what a question takes for granted, answers it and rewrites it fairly"
+  },
+  "quiet": {
+   "claim": "explain",
+   "does": "finds out what a listener learns by the way, and what sounds odd that way"
+  }
+ },
+ "errors": {
+  "taken-for-claimed": {
+   "looks": "takes it for the claim",
+   "suggests": "one learns it from the sentence too",
+   "next": "deny the sentence: does it fall away?"
+  },
+  "taken-for-granted": {
+   "looks": "takes it for something taken for granted",
+   "suggests": "it fits the scene",
+   "next": "deny the sentence: does it stay?"
+  },
+  "taken-for-neither": {
+   "looks": "says that the sentence does not touch it",
+   "suggests": "it is not said openly",
+   "next": "look at the small words: again, stop, my, too"
+  },
+  "keeps-the-claim": {
+   "looks": "keeps what was just denied or asked",
+   "suggests": "it was the main thing in the sentence",
+   "next": "that is what the “not” or the question is about"
+  },
+  "adds-a-guess": {
+   "looks": "adds a likely story",
+   "suggests": "it goes well with it",
+   "next": "which word in the sentence brings it along?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "claimed-or-granted",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "c": "it claims it: “not” would deny it",
+     "g": "it takes it for granted: it stays even with “not”",
+     "n": "neither: the sentence leaves it open"
+    },
+    "items": [
+     {
+      "t": "“My sister has moved to Rome.”\nPoint: the speaker has a sister.",
+      "g": "g",
+      "w": "r1",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“My sister has moved to Rome.”\nPoint: she has moved.",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“My sister has moved to Rome.”\nPoint: she likes it there.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“Tom has stopped playing the drums.”\nPoint: he used to play them.",
+      "g": "g",
+      "w": "r4",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Tom has stopped playing the drums.”\nPoint: he does not play them now.",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Tom has stopped playing the drums.”\nPoint: the neighbors complained.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“The cat is on the roof again.”\nPoint: she has been up there before.",
+      "g": "g",
+      "w": "r7",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“The cat is on the roof again.”\nPoint: she is up there now.",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“The cat is on the roof again.”\nPoint: she cannot get down.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“Ida knows that the shop is closed.”\nPoint: the shop is closed.",
+      "g": "g",
+      "w": "r10",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Ida knows that the shop is closed.”\nPoint: she is aware of it.",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Ida thinks that the shop is closed.”\nPoint: the shop is closed.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“It was Ben who fed the fish.”\nPoint: somebody fed the fish.",
+      "g": "g",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“It was Ben who fed the fish.”\nPoint: Ben did it.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“It was Ben who fed the fish.”\nPoint: it was Ben's turn.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“Mia plays chess, too.” Before that the talk was of Leo.\nPoint: somebody else plays chess.",
+      "g": "g",
+      "w": "r16",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Mia plays chess, too.”\nPoint: Mia plays chess.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Mia plays chess, too.”\nPoint: Mia plays better than Leo.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“The key to the shed is under the stone.”\nPoint: there is a key to the shed.",
+      "g": "g",
+      "w": "r19",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“The key to the shed is under the stone.”\nPoint: it lies under the stone.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“There is a key to the shed.”\nPoint: the shed is locked.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“There is a key to the shed.”\nPoint: a key to the shed exists.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Omar noticed that it was snowing.”\nPoint: it was snowing.",
+      "g": "g",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Omar noticed that it was snowing.”\nPoint: he became aware of it.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Omar said that it was snowing.”\nPoint: it was snowing.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“When Grandma sold the boat, she cried.”\nPoint: she sold the boat.",
+      "g": "g",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“When Grandma sold the boat, she cried.”\nPoint: she cried.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“When Grandma sold the boat, she cried.”\nPoint: she got a lot of money for it.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“Kai is sorry that he left early.”\nPoint: he left early.",
+      "g": "g",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Kai is sorry that he left early.”\nPoint: he wishes that he had not done it.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Kai is sorry that he left early.”\nPoint: he will never do it again.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     },
+     {
+      "t": "“Rosa has a dog, and the dog is old.”\nPoint: Rosa has a dog.",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "g": "taken-for-granted",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Rosa's dog is old.”\nPoint: Rosa has a dog.",
+      "g": "g",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-claimed",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“If Rosa has a dog, she goes out a lot.”\nPoint: Rosa has a dog.",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "c": "taken-for-claimed",
+       "g": "taken-for-granted"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stays",
+   "can": "stays",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Finn has not stopped collecting stamps.”",
+      "a": "Finn used to collect stamps.",
+      "no": {
+       "Finn has given up collecting.": "keeps-the-claim",
+       "Finn's collection is worth a lot.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Has Ana started to learn Greek?”",
+      "a": "Ana did not learn Greek before.",
+      "no": {
+       "Ana is now learning Greek.": "keeps-the-claim",
+       "Ana wants to travel to Greece soon.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The light in the cellar is not on.”",
+      "a": "There is a light in the cellar.",
+      "no": {
+       "The light down there is burning.": "keeps-the-claim",
+       "The bulb in the cellar is broken.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Did Leo forget his jacket again?”",
+      "a": "Leo has forgotten it before.",
+      "no": {
+       "Leo forgot it this time.": "keeps-the-claim",
+       "Leo is a very careless person.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Uma does not know that the bridge is closed.”",
+      "a": "It is a fact: the bridge is closed.",
+      "no": {
+       "Uma has heard about the bridge.": "keeps-the-claim",
+       "Uma will be standing at the bridge soon.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“It was not Gus who found the ring.”",
+      "a": "Somebody or other found the ring.",
+      "no": {
+       "Gus found the ring.": "keeps-the-claim",
+       "Gus had lost the ring himself.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Is Ben's sister older than he is?”",
+      "a": "Ben has at least one sister.",
+      "no": {
+       "Ben is the younger of the two.": "keeps-the-claim",
+       "Ben has no brothers.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Zoe did not notice that the milk had boiled over.”",
+      "a": "The milk had boiled over.",
+      "no": {
+       "Zoe saw the milk boil over.": "keeps-the-claim",
+       "Zoe was reading at the time.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Did you see the hole in the fence?”",
+      "a": "There is a hole in the fence.",
+      "no": {
+       "You saw the hole in the fence.": "keeps-the-claim",
+       "The dog has run away through it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Sol was not sorry that he had said no.”",
+      "a": "Sol had in fact said no.",
+      "no": {
+       "Sol wished he had said yes.": "keeps-the-claim",
+       "Sol had been asked for money.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Does Pia sing in the choir, too?” Nobody else has been talked about so far.",
+      "a": "Somebody else does, or Pia does something else.",
+      "no": {
+       "Pia sings in the choir.": "keeps-the-claim",
+       "Pia has a beautiful, clear voice.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The second try did not work either.”",
+      "a": "The first try did not work.",
+      "no": {
+       "The second try worked.": "keeps-the-claim",
+       "There will be a third try soon.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Has Dad come back from the dentist?”",
+      "a": "Dad was going to the dentist.",
+      "no": {
+       "Dad is at home again.": "keeps-the-claim",
+       "Dad has got two new fillings there.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Nia has not lost her place in the team.”",
+      "a": "Nia had a place in the team.",
+      "no": {
+       "Nia is no longer in the team.": "keeps-the-claim",
+       "Nia has trained hard for it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Who left the gate open?”",
+      "a": "Somebody left the gate open.",
+      "no": {
+       "Eli left the gate open.": "adds-a-guess",
+       "The sheep have got out through it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“When did you two make up?”",
+      "a": "The two of you had quarreled and made up.",
+      "no": {
+       "You made up only yesterday.": "keeps-the-claim",
+       "One of you said sorry first.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Why is the soup so salty?”",
+      "a": "The soup is very salty.",
+      "no": {
+       "Somebody put in the salt twice.": "adds-a-guess",
+       "The cook was thinking of something else.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Lu has not finished the third book yet.”",
+      "a": "There are at least three books.",
+      "no": {
+       "Lu has now read the third book through.": "keeps-the-claim",
+       "Lu does not like the third book as much.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Did Max manage to open the lock?”",
+      "a": "Max tried to open the lock.",
+      "no": {
+       "Max opened the lock.": "keeps-the-claim",
+       "Max had the wrong key with him.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Vera does not visit her uncle in Bern any more.”",
+      "a": "Vera used to visit her uncle.",
+      "no": {
+       "Vera still visits her uncle.": "keeps-the-claim",
+       "Vera has quarreled with her uncle.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Is it still raining?”",
+      "a": "It was raining before.",
+      "no": {
+       "It is raining now.": "keeps-the-claim",
+       "It will go on raining all day.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Ira does not regret selling the bike.”",
+      "a": "Ira sold the bike.",
+      "no": {
+       "Ira would like the bike back.": "keeps-the-claim",
+       "Ira got a good price for it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Did Jo find out that the party is a surprise?”",
+      "a": "The party is a surprise.",
+      "no": {
+       "Jo knows about it now.": "keeps-the-claim",
+       "Jo is having a birthday.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Amy has not repaired the other lamp.”",
+      "a": "There are at least two lamps.",
+      "no": {
+       "Amy has repaired both lamps.": "keeps-the-claim",
+       "Amy has no more time for it today.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Did the twins get their bikes back?”",
+      "a": "The twins had bikes before.",
+      "no": {
+       "The twins have their bikes now.": "keeps-the-claim",
+       "The twins' bikes were stolen.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Dan did not go on with his story.”",
+      "a": "Dan had begun a story.",
+      "no": {
+       "Dan told his story to the end.": "keeps-the-claim",
+       "Dan was interrupted.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Is the oldest tree in the garden an oak?”",
+      "a": "There are several trees in the garden.",
+      "no": {
+       "The oldest tree is an oak.": "keeps-the-claim",
+       "The oldest tree there is to be cut down.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Tess did not come home before she had found the dog.”",
+      "a": "Tess found the dog.",
+      "no": {
+       "Tess came home without the dog.": "keeps-the-claim",
+       "The dog had run after a rabbit.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Did Raf take off his wet shoes?”",
+      "a": "Raf was wearing wet shoes.",
+      "no": {
+       "Raf is standing there in socks.": "keeps-the-claim",
+       "Raf fell into the brook.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Mei is not the only one who saw it.”",
+      "a": "Mei is one who saw it.",
+      "no": {
+       "Nobody but Mei saw it.": "keeps-the-claim",
+       "Mei told the others about it.": "adds-a-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "loaded-questions",
+   "can": "loaded",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“Why are you always so late?” (you were late once)",
+      "g": "that you are always late",
+      "a": "“I was late once, on Monday. Why do you say always?”",
+      "f": "“You were late on Monday. What happened?”"
+     },
+     {
+      "q": "“When will you finally give me back my pen?” (you do not have it)",
+      "g": "that you have the pen",
+      "a": "“I do not have your pen. Have you looked in your bag?”",
+      "f": "“Do you have my pen?”"
+     },
+     {
+      "q": "“Which of these two sweaters shall I wrap up for you?” (you want none)",
+      "g": "that you are buying one",
+      "a": "“Neither, thank you. I am only looking.”",
+      "f": "“Would you like to take one of them?”"
+     },
+     {
+      "q": "“Have you stopped copying from Ida?” (you never did)",
+      "g": "that you used to copy from her",
+      "a": "“I have never copied from Ida.”",
+      "f": "“Did you copy from Ida?”"
+     },
+     {
+      "q": "“How much better do you feel since you began to drink our juice?” (no better at all)",
+      "g": "that you feel better, and because of the juice",
+      "a": "“I do not feel any different.”",
+      "f": "“Has anything changed since then? If so, what?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the question: {q}",
+   "ask": "why does neither yes nor no help here, nor a simple answer? try it out | write down what the question takes for granted; compare: {g} | write an answer that speaks to just that, short and friendly; compare: {a} | write the question so that it leaves everything open; compare: {f} | think of a loaded question from an ad or from a quarrel; do the same with it | how do you tell a trap from a slip? write a sentence",
+   "watch": [
+    {
+     "see": "your answer begins with “no”",
+     "means": "“No” often accepts what is taken for granted",
+     "next": "begin with the thing itself: “I never ...”"
+    },
+    {
+     "see": "your answer has turned into a counterattack",
+     "means": "one gets angry, and it is easy to do",
+     "next": "one sentence of fact, then a question"
+    },
+    {
+     "see": "your fair question still takes something for granted",
+     "means": "almost every question does",
+     "next": "it is enough if both of you accept it"
+    },
+    {
+     "see": "you find a trap in every question",
+     "means": "most people mean no harm",
+     "next": "ask only where what is taken for granted is wrong"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-stranger-learns",
+   "can": "quiet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Sorry, I have to go and fetch my brother.”",
+      "l": "that there is a brother",
+      "o": "“Sorry, I have to go and fetch my elephant.”"
+     },
+     {
+      "s": "“The bus was late again.”",
+      "l": "that it had been late before",
+      "o": "“The moon has fallen down again.”"
+     },
+     {
+      "s": "“My other bike is red.”",
+      "l": "that there are two bikes",
+      "o": "“My other nose is red.”"
+     },
+     {
+      "s": "“I stopped playing the harp last year.”",
+      "l": "that the speaker used to play it",
+      "o": "“I stopped flying without a plane last year.”"
+     },
+     {
+      "s": "“Do you know that the library is closed today?”",
+      "l": "that the library is closed today",
+      "o": "“Do you know that two plus two is five?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody on the train says to you: {s}",
+   "ask": "write down what is claimed or asked | write down what you learn by the way; compare: {l} | did you accept that without asking? why? | now the twin of the sentence: {o} | why does one stumble here, though the sentence is built in the same way? | write a rule of thumb: when do we simply accept what is taken for granted, and when do we ask back? | write a first sentence for a story that takes three strange things for granted; example: “When the third moon rose, my dragon began to snore again”",
+   "watch": [
+    {
+     "see": "you stumble over nothing",
+     "means": "then you read past the small word",
+     "next": "say aloud only what must have been so beforehand"
+    },
+    {
+     "see": "your rule says: “We accept what is true”",
+     "means": "the stranger on the train you cannot check",
+     "next": "think of “likely,” “harmless,” “does not matter to me”"
+    },
+    {
+     "see": "your first sentence explains everything",
+     "means": "stories may take things for granted",
+     "next": "cross out “There was once a dragon” and begin with “my dragon”"
+    },
+    {
+     "see": "you do not find a third thing",
+     "means": "use again, the last, still, too, stopped",
+     "next": "one such word brings a whole past along"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what is suggested by the choice of words": "grice-conversational-implicature",
+  "what words name when nothing is there": "definite-descriptions-theory, if it is read",
+  "word for word or found on a slip": "pragmatics-semantics-boundary",
+  "which side is right about the king of France": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/presupposition/",
+  "https://plato.stanford.edu/entries/descriptions/ (view named in the presupposition entry)"
+ ],
+ "lines": {
+  "g1.r1": "“My sister has not moved to Rome” still has a sister in it.",
+  "g1.r2": "“She has not moved” would deny just that.",
+  "g1.r3": "Nothing is said about that.",
+  "g1.r4": "“Tom has not stopped” takes that for granted too.",
+  "g1.r5": "That is the news.",
+  "g1.r6": "One may guess so. It is not in the words.",
+  "g1.r7": "“Again” brings it along.",
+  "g1.r8": "That is what is told.",
+  "g1.r9": "Perhaps she likes it there.",
+  "g1.r10": "“Ida does not know that it is closed”: it is closed all the same.",
+  "g1.r11": "That is what is told about her. With “does not know” it falls away.",
+  "g1.r12": "One can think so and be wrong. “Thinks” is not “knows.”",
+  "g1.r13": "“It was not Ben who fed them”: but somebody did.",
+  "g1.r14": "Who it was, that is the claim.",
+  "g1.r15": "The sentence does not speak of turns.",
+  "g1.r16": "“Too” sets her beside somebody.",
+  "g1.r17": "This is what one is told about her.",
+  "g1.r18": "Nothing is compared.",
+  "g1.r19": "“It is not under the stone” takes the key for granted as well.",
+  "g1.r20": "One looks there and finds out whether it is so.",
+  "g1.r21": "There can be a key and an open door.",
+  "g1.r22": "Here this very point is the claim. “There is no key” would deny it.",
+  "g1.r23": "“He did not notice it”: it snowed all the same.",
+  "g1.r24": "With “not” this falls away.",
+  "g1.r25": "He can have said it for fun.",
+  "g1.r26": "“When Grandma sold the boat, she did not cry” still has her selling it.",
+  "g1.r27": "That is what is told about that day.",
+  "g1.r28": "It is not touched.",
+  "g1.r29": "“He is not sorry that he left early”: he did leave.",
+  "g1.r30": "That is what being sorry comes to.",
+  "g1.r31": "A resolution would be a sentence of its own.",
+  "g1.r32": "Here it is told first. Only then does the second half build on it.",
+  "g1.r33": "It comes in with the little s. “Rosa's dog is not old” keeps it.",
+  "g1.r34": "“If” leaves it open.",
+  "g1": "What does the sentence do with this point? Tap one. Then tap the check mark.",
+  "g1.c": "it claims it: “not” would deny it",
+  "g1.g": "it takes it for granted: it stays even with “not”",
+  "g1.n": "neither: the sentence leaves it open",
+  "g2.i1": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i1.why": "“Stopped” needs something that was going on before.",
+  "g2.i2": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i2.why": "“Started” takes a time without it for granted. Whether she has begun is asked.",
+  "g2.i3": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i3.why": "“The light” speaks of it as of something known.",
+  "g2.i4": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i4.why": "“Again” needs an earlier time.",
+  "g2.i5": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i5.why": "What one knows or does not know is, for the speaker, a fact.",
+  "g2.i6": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i6.why": "“Who found the ring” is settled. Only the name is in question.",
+  "g2.i7": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i7.why": "“Ben's sister” brings her along.",
+  "g2.i8": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i8.why": "One can only fail to notice what was so.",
+  "g2.i9": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i9.why": "Whoever wants to leave it open asks: “Is there a hole in the fence?”",
+  "g2.i10": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i10.why": "One can only be sorry, or not, about what has happened.",
+  "g2.i11": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i11.why": "“Too” looks for a second person or a second thing. The listener asks: who else?",
+  "g2.i12": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i12.why": "“Either” ties it to a failure before.",
+  "g2.i13": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i13.why": "One can only come back from where one has gone.",
+  "g2.i14": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i14.why": "One can lose only what one had.",
+  "g2.i15": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i15.why": "You could answer “Nobody. It was the wind.” That rejects what was taken for granted.",
+  "g2.i16": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Only the time is asked for. The rest counts as settled.",
+  "g2.i17": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i17.why": "“Why” asks for the reason and takes the thing itself for granted.",
+  "g2.i18": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i18.why": "The “not” does not touch that there is one.",
+  "g2.i19": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i19.why": "“Manage” takes an effort for granted.",
+  "g2.i20": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i20.why": "“Not any more” looks back to a time when she did.",
+  "g2.i21": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i21.why": "“Still” ties now to before.",
+  "g2.i22": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i22.why": "The sale is settled, whatever Ira feels about it.",
+  "g2.i23": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i23.why": "One can find out only what is so.",
+  "g2.i24": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i24.why": "“The other” needs a first one.",
+  "g2.i25": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i25.why": "Lent, lost or stolen: that is left open.",
+  "g2.i26": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i26.why": "One can go on only with what was begun.",
+  "g2.i27": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i27.why": "“The oldest” picks one out among others.",
+  "g2.i28": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i28.why": "“Before she had found the dog” treats the finding as a fact here.",
+  "g2.i29": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i29.why": "One can take off only what one had on.",
+  "g2.i30": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i30.why": "“The only one” or not: she herself is among those who saw it."
+ }
+}

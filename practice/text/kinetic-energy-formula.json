@@ -1,0 +1,251 @@
+{
+ "title": "Energy of motion",
+ "intro": "You are learning how much energy a moving thing has, and why speed counts twice. You calculate and test claims.",
+ "errors": {
+  "forgets-the-half": {
+   "means": "You may have left out the ½.",
+   "next": "Write the ½ first."
+  },
+  "forgets-to-square": {
+   "means": "You may not have squared the speed.",
+   "next": "Write speed × speed."
+  },
+  "squares-everything": {
+   "means": "You may have squared the mass or the half too.",
+   "next": "Work out speed × speed first."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find what changed, the speed or the mass."
+  },
+  "ignores-the-square": {
+   "means": "You may have changed it only as much as the speed.",
+   "next": "Twice the speed gives 2 × 2 times the energy."
+  },
+  "adds-instead": {
+   "means": "You may have added the number of times.",
+   "next": "“Times as fast” or “times the mass” means multiply."
+  },
+  "squares-the-mass-too": {
+   "means": "You may have squared the change of mass.",
+   "next": "Twice the mass gives twice the energy."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied by the mass or distance.",
+   "next": "Work backward from the energy, and divide where needed."
+  },
+  "forgets-the-root": {
+   "means": "You may have stopped at speed².",
+   "next": "Which number times itself gives it?"
+  },
+  "divides-instead": {
+   "means": "You may have divided the work by the mass.",
+   "next": "All of the net work becomes energy of motion."
+  },
+  "forgets-the-start": {
+   "means": "You may have left out the energy it already had.",
+   "next": "Take the energy before away from the energy after."
+  },
+  "squares-the-difference": {
+   "means": "You may have squared the gain in speed.",
+   "next": "Square each speed by itself, then subtract."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "ke-as-a": {
+   "means": "The larger mass or speed of A can catch the eye.",
+   "next": "Work out mass × speed × speed for both."
+  },
+  "ke-as-b": {
+   "means": "The larger mass or speed of B can catch the eye.",
+   "next": "Work out mass × speed × speed for both."
+  },
+  "ke-as-e": {
+   "means": "Mass × speed may match, or it may look balanced.",
+   "next": "Square the speed before you compare."
+  }
+ },
+ "tasks": {
+  "half-the-mass-times-square": {
+   "title": "Half the mass, speed squared",
+   "about": "The number in front of x² is half of the mass in kilograms. x is the speed in m/s. The value is the energy of motion in joules. Type the number only."
+  },
+  "joules-of-motion": {
+   "title": "Joules of motion",
+   "about": "This checks that you can work out energy of motion, a speed or the way needed to stop."
+  },
+  "which-has-more": {
+   "title": "Which has more?",
+   "about": "This checks that you can weigh mass against the square of the speed."
+  },
+  "twice-as-high-four-times-as-high": {
+   "title": "Start higher, roll farther",
+   "materials": "a toy car or a light ball; a board or stiff folder as a ramp; a towel; books; a ruler",
+   "setup": "Lay the towel flat, right at the foot of the ramp.\nStart the car with its front at heights of {h} above the floor.",
+   "say": "1. First write down how many times as far you expect from the higher start.\n2. Let it go five times from each height without a push. Measure how far it gets on the towel. Take the middle result.\n3. Usual result: {r}\n4. The towel holds back with nearly the same force all the time, so the distance shows the energy.\n5. What do the two results say about “twice as fast, twice the energy”?",
+   "watch": [
+    {
+     "see": "If the car swerves or stops at the edge of the towel:",
+     "means": "The distance is not a fair measure then.",
+     "next": "Press the edge flat, or lay the ramp end on the towel."
+    },
+    {
+     "see": "If your numbers do not fit exactly:",
+     "means": "The wheels rub and the towel has folds.",
+     "next": "Expect a rough factor and take the middle of five."
+    },
+    {
+     "see": "If you say that four times the energy goes with twice the speed:",
+     "means": "That is the square in the rule.",
+     "next": "Say what it means for a car that brakes from twice the speed."
+    }
+   ],
+   "safety": "Keep the ramp low on the floor, with a clear lane. Small balls and toy parts are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "4 cm and 8 cm": "4 cm and 8 cm",
+    "5 cm and 10 cm": "5 cm and 10 cm",
+    "4 cm and 12 cm": "4 cm and 12 cm",
+    "3 cm and 12 cm": "3 cm and 12 cm",
+    "5 cm and 15 cm": "5 cm and 15 cm",
+    "about twice as far; the speed grew only about 1.4 times": "It goes about twice as far, though the speed grew only about 1.4 times.",
+    "about three times as far; the speed grew only about 1.7 times": "It goes about three times as far, though the speed grew only about 1.7 times.",
+    "about four times as far; the speed just doubled": "It goes about four times as far, while the speed only doubled."
+   }
+  },
+  "mend-the-energy-sum": {
+   "title": "Mend the energy sum",
+   "materials": "paper and pencil",
+   "setup": "Somebody wrote:\n{x}",
+   "say": "1. Which step or word is wrong?\n2. Do it again, one step on each line.\n3. Compare:\n{e}\n4. How could the writer have noticed it without a second person?\n5. Make up a sum with the same kind of slip.",
+   "watch": [
+    {
+     "see": "If you find the slip but not the right value:",
+     "means": "The order matters.",
+     "next": "Do speed × speed first, then × mass, then half."
+    },
+    {
+     "see": "If you square the difference of two speeds:",
+     "means": "Energies are subtracted, not speeds.",
+     "next": "Work out the energy before and after."
+    },
+    {
+     "see": "If you check with an estimate:",
+     "means": "That is how such slips are caught.",
+     "next": "Say about how large the answer must be before you begin."
+    }
+   ],
+   "values": {
+    "6 kg at 10 m/s: ½ × 6 × 10 = 30 J": "6 kg at 10 m/s: ½ × 6 × 10 = 30 J",
+    "4 kg at 5 m/s: ½ × 4 × 5 = 10, and 10² = 100 J": "4 kg at 5 m/s: ½ × 4 × 5 = 10, and 10² = 100 J",
+    "A car goes twice as fast, so it needs twice the way to stop.": "“A car goes twice as fast, so it needs twice the distance to stop.”",
+    "A sled of 10 kg gains 2 m/s, from 3 m/s to 5 m/s: ½ × 10 × 2² = 20 J": "A sled of 10 kg speeds up from 3 m/s to 5 m/s. Its gain is ½ × 10 × 2² = 20 J.",
+    "The heavier truck has more energy of motion than the car.": "“The heavier truck has more energy of motion than the car.”",
+    "the speed was not squared: ½ × 6 × 100 = 300 J": "The speed was not squared: ½ × 6 × 100 = 300 J.",
+    "only the speed is squared: ½ × 4 × 25 = 50 J": "Only the speed is squared: ½ × 4 × 25 = 50 J.",
+    "four times the energy, the same braking force: four times the way; 6 m becomes 24 m": "It has four times the energy with the same braking force. So 6 m becomes 24 m.",
+    "before: ½ × 10 × 9 = 45 J; after: ½ × 10 × 25 = 125 J; gain 125 − 45 = 80 J": "Before: ½ × 10 × 9 = 45 J. After: ½ × 10 × 25 = 125 J. The gain is 125 − 45 = 80 J.",
+    "not if it stands still or creeps: 5,000 kg at 1 m/s: 2,500 J; 1,000 kg at 10 m/s: 50,000 J": "Not if it creeps: 5,000 kg at 1 m/s has 2,500 J. 1,000 kg at 10 m/s has 50,000 J."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i1.why": "½ × 2 × 3 × 3 = 9 J.",
+  "num.i2": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i2.why": "½ × 4 × 5 × 5 = 50 J.",
+  "num.i3": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i3.why": "½ × 10 × 2 × 2 = 20 J.",
+  "num.i4": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i4.why": "½ × 0.5 × 4 × 4 = 4 J.",
+  "num.i5": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 × 2 = 4 times as much: 10 × 4 = 40 J.",
+  "num.i6": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i6.why": "3 × 3 = 9 times as much: 6 × 9 = 54 J.",
+  "num.i7": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i7.why": "4 × 4 = 16 times as much: 5 × 16 = 80 J.",
+  "num.i8": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i8.why": "2 × 2 = 4 times as much: 30 × 4 = 120 J.",
+  "num.i9": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i9.why": "Mass counts once: 20 × 3 = 60 J.",
+  "num.i10": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i10.why": "Mass counts once: 8 × 2 = 16 J.",
+  "num.i11": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i11.why": "Mass counts once: 15 × 4 = 60 J.",
+  "num.i12": "How much energy of motion does it have now? Tap one. Then tap the check mark.",
+  "num.i12.why": "Mass counts once: 50 × 5 = 250 J.",
+  "num.i13": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i13.why": "Speed² = 2 × 100 ÷ 8 = 25, and 5 × 5 = 25, so 5 m/s.",
+  "num.i14": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i14.why": "Speed² = 2 × 36 ÷ 2 = 36, and 6 × 6 = 36, so 6 m/s.",
+  "num.i15": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i15.why": "Speed² = 2 × 90 ÷ 20 = 9, and 3 × 3 = 9, so 3 m/s.",
+  "num.i16": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i16.why": "Speed² = 2 × 128 ÷ 4 = 64, and 8 × 8 = 64, so 8 m/s.",
+  "num.i17": "How long is the way to stop now? Tap one. Then tap the check mark.",
+  "num.i17.why": "4 times the energy with the same braking force: 5 × 4 = 20 m.",
+  "num.i18": "How long is the way to stop now? Tap one. Then tap the check mark.",
+  "num.i18.why": "9 times the energy with the same braking force: 10 × 9 = 90 m.",
+  "num.i19": "How long is the way to stop now? Tap one. Then tap the check mark.",
+  "num.i19.why": "4 times the energy with the same braking force: 12 × 4 = 48 m.",
+  "num.i20": "How long is the way to stop now? Tap one. Then tap the check mark.",
+  "num.i20.why": "9 times the energy with the same braking force: 4 × 9 = 36 m.",
+  "num.i21": "How much energy of motion does it have then? Tap one. Then tap the check mark.",
+  "num.i21.why": "All of the net work becomes energy of motion: 100 J.",
+  "num.i22": "How much energy of motion does it have then? Tap one. Then tap the check mark.",
+  "num.i22.why": "All of the net work becomes energy of motion: 60 J.",
+  "num.i23": "How much energy of motion does it have then? Tap one. Then tap the check mark.",
+  "num.i23.why": "All of the net work becomes energy of motion: 250 J.",
+  "num.i24": "How much energy of motion does it gain? Tap one. Then tap the check mark.",
+  "num.i24.why": "After: ½ × 20 × 25 = 250 J. Before: ½ × 20 × 4 = 40 J. Gain: 210 J.",
+  "num.i25": "How much energy of motion does it gain? Tap one. Then tap the check mark.",
+  "num.i25.why": "After: ½ × 10 × 36 = 180 J. Before: ½ × 10 × 9 = 45 J. Gain: 135 J.",
+  "num.i26": "How much energy of motion does it gain? Tap one. Then tap the check mark.",
+  "num.i26.why": "After: ½ × 50 × 9 = 225 J. Before: ½ × 50 × 1 = 25 J. Gain: 200 J.",
+  "num.i27": "How much energy of motion does it gain? Tap one. Then tap the check mark.",
+  "num.i27.why": "After: ½ × 80 × 16 = 640 J. Before: ½ × 80 × 4 = 160 J. Gain: 480 J.",
+  "num.i28": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i28.why": "200 g = 0.2 kg, and ½ × 0.2 × 10 × 10 = 10 J.",
+  "num.i29": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i29.why": "50 g = 0.05 kg, and ½ × 0.05 × 20 × 20 = 10 J.",
+  "num.i30": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i30.why": "400 g = 0.4 kg, and ½ × 0.4 × 5 × 5 = 5 J.",
+  "num.i31": "How much energy of motion does it have? Tap one. Then tap the check mark.",
+  "num.i31.why": "100 g = 0.1 kg, and ½ × 0.1 × 8 × 8 = 3.2 J.",
+  "ke.a": "Every item has its own reason.",
+  "ke.r1": "18 J against 6 J: mass × speed is alike, but the energy is not.",
+  "ke.r2": "½ × 2 × 25 = 25 J against ½ × 5 × 9 = 22.5 J.",
+  "ke.r3": "½ × 8,000 × 1 = 4,000 J against 0 J for the parked train.",
+  "ke.r4": "½ × 10 × 4 = 20 J against ½ × 4 × 9 = 18 J.",
+  "ke.r5": "A has 4 parts against 2 × 1 = 2 parts for B.",
+  "ke.r6": "½ × 0.5 × 64 = 16 J against ½ × 2 × 9 = 9 J.",
+  "ke.r7": "The speed is the same, and A has more mass.",
+  "ke.r8": "½ × 6 × 16 = 48 J against ½ × 20 × 4 = 40 J.",
+  "ke.r9": "Speed squared is 36 against 25, so a little faster gives more.",
+  "ke.r10": "½ × 3 × 100 = 150 J against ½ × 30 × 9 = 135 J.",
+  "ke.b": "Every item has its own reason.",
+  "ke.r11": "½ × 6 × 1 = 3 J against ½ × 1 × 9 = 4.5 J.",
+  "ke.r12": "½ × 10 × 9 = 45 J against ½ × 4 × 25 = 50 J.",
+  "ke.r13": "B goes twice as fast, so it has four times the energy.",
+  "ke.r14": "The boat is at rest with 0 J, however heavy it is.",
+  "ke.r15": "The speed is the same, and B has more mass.",
+  "ke.r16": "½ × 8 × 4 = 16 J against ½ × 2 × 25 = 25 J.",
+  "ke.r17": "A has 3 × 4 = 12 parts, against 16 parts for B.",
+  "ke.r18": "½ × 5 × 16 = 40 J against ½ × 25 × 4 = 50 J.",
+  "ke.r19": "The speed is the same, and the pack adds mass.",
+  "ke.r20": "½ × 1 × 49 = 24.5 J against ½ × 50 × 1 = 25 J.",
+  "ke.e": "Every item has its own reason.",
+  "ke.r21": "½ × 4 × 1 = 2 J and ½ × 1 × 4 = 2 J.",
+  "ke.r22": "9 × 4 = 36 and 4 × 9 = 36.",
+  "ke.r23": "Energy has no direction, so east and west are alike.",
+  "ke.r24": "Both are at rest, so both have 0 J.",
+  "ke.r25": "8 × 25 = 200 and 50 × 4 = 200.",
+  "ke.r26": "A has 4 parts, and B has 4 × 1 = 4 parts.",
+  "ke.r27": "16 × 1 = 16 and 1 × 16 = 16.",
+  "ke.r28": "3 × 36 = 108 and 27 × 4 = 108.",
+  "ke.r29": "Color is not in the rule, and mass and speed match.",
+  "ke.r30": "25 × 4 = 100 and 4 × 25 = 100.",
+  "ke": "Which has more energy of motion, A or B? Tap one. Then tap the check mark."
+ }
+}

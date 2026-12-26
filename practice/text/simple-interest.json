@@ -1,0 +1,166 @@
+{
+  "title": "Simple interest",
+  "intro": "You are learning how to work out simple interest, and how it differs from compound interest.",
+  "errors": {
+    "leaves-out-a-part-of-the-year": {
+      "means": "The rate is for a whole year, but the time here is only a part of one.",
+      "next": "Write the time as a part of a year."
+    },
+    "takes-months-for-years": {
+      "means": "The letter t counts years, not months.",
+      "next": "Divide the months by 12."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "mixes-up-simple-and-compound": {
+      "means": "Simple interest pays the same amount each year, but compound interest grows.",
+      "next": "Compare the amounts from year to year."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "uses-one-fact-only": {
+      "means": "Your choice uses one fact and leaves out another.",
+      "next": "Check it against both."
+    },
+    "forgets-the-years": {
+      "means": "This is for one year only.",
+      "next": "Multiply by the number of years."
+    },
+    "gives-another-number-from-the-story": {
+      "means": "This number is in the question, but it is not the one asked for.",
+      "next": "Read the question again and name its unit."
+    },
+    "takes-the-total-for-the-interest": {
+      "means": "The total also holds the start amount.",
+      "next": "Take the start amount away to get the interest."
+    },
+    "mixes-up-the-letters": {
+      "means": "P is the start amount, r the rate and t the time.",
+      "next": "Write the meaning beside each letter."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "mixes-up-percent-and-points": {
+      "means": "A difference of rates in points is not the change in percent.",
+      "next": "Compare the change with the rate you started from."
+    }
+  },
+  "tasks": {
+    "interest-for-some-years": {
+      "title": "Interest over years",
+      "about": "This checks that you can find simple interest for some years."
+    },
+    "back-to-rate-and-start": {
+      "title": "Rate and whole",
+      "about": "This checks the steps back to a rate and to a start amount."
+    },
+    "interest-with-a-reason": {
+      "title": "Interest with a reason",
+      "about": "This checks that you can read the formula and tell simple from compound."
+    },
+    "two-lines-on-one-graph": {
+      "title": "Two lines on one graph",
+      "materials": "squared paper, a ruler, two colors, a calculator if you like",
+      "setup": "A made-up account holds {p} dollars at {r} a year. You will follow it for 5 years in two ways.",
+      "say": "1. Table 1, simple interest: each year adds {i} dollars. Write years 0 to 5.\nCheck the end: {s}.\n2. Table 2, compound interest: each year adds {r} of the money that is there now. Round to cents each year.\nCheck: {c}.\n3. Draw both rows of dots in one graph, years across and dollars up. Start the dollar axis at {p}.\n4. Which dots lie on a straight line, and why?\n5. Write two sentences. What does “simple” mean here? Where do the two rows part?",
+      "watch": [
+        {
+          "see": "If both rows are still the same after year 2:",
+          "means": "The second row still uses the start amount.",
+          "next": "Take {r} of the new total each year."
+        },
+        {
+          "see": "If the two rows are the same after year 1:",
+          "means": "That is right, since there was no interest yet to earn interest.",
+          "next": "Compare year 2."
+        },
+        {
+          "see": "If your simple dots bend:",
+          "means": "One step is not {i} dollars.",
+          "next": "Check the step from each year to the next."
+        },
+        {
+          "see": "If your reason names the same start amount each year:",
+          "means": "That is the point of the word simple.",
+          "next": "Find a formula for the total after t years."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "sint.i1": "How much interest is that? Tap one. Then tap the check mark.",
+    "sint.i1.why": "5% of 300 is 15 for each year, and 4 × 15 = 60.",
+    "sint.i2": "What is in the account at the end? Tap one. Then tap the check mark.",
+    "sint.i2.why": "3% of 800 is 24, and 800 + 24 = 824.",
+    "sint.i3": "How much interest comes in half a year? Tap one. Then tap the check mark.",
+    "sint.i3.why": "6 months are half a year: 600 × 0.04 × 0.5 = 12.",
+    "sint.i4": "Which number goes in for t? Tap one. Then tap the check mark.",
+    "sint.i4.why": "t counts years: 9 ÷ 12 = 0.75.",
+    "sint.i5": "Which number goes in for r? Tap one. Then tap the check mark.",
+    "sint.i5.why": "4.5% is 4.5 ÷ 100 = 0.045.",
+    "sint.i6": "The rate is 5%, the time is 2 years. Where is the first mistake? Tap one. Then tap the check mark.",
+    "sint.i6.why": "5% is 0.05, so 400 × 0.05 × 2 = 40.",
+    "sint.i7": "What kind of interest is this? Tap one. Then tap the check mark.",
+    "sint.i7.why": "Equal amounts each year mean that the start amount is used each time.",
+    "sint.i8": "What do these yearly amounts show? Tap one. Then tap the check mark.",
+    "sint.i8.why": "The yearly amount grows, so it is taken from a growing total.",
+    "sint.i9": "The time doubles. What happens to the interest? Tap one. Then tap the check mark.",
+    "sint.i9.why": "In P × r × t one factor doubles, so the product doubles.",
+    "sint.i10": "How does the simple interest change? Tap one. Then tap the check mark.",
+    "sint.i10.why": "Two factors double: 2 × 2 = 4.",
+    "sint.i11": "What was the yearly rate? Tap one. Then tap the check mark.",
+    "sint.i11.why": "160 ÷ 2 = 80 for each year, and 80 of 2,000 is 4%.",
+    "sint.i12": "How much money is it? Tap one. Then tap the check mark.",
+    "sint.i12.why": "40 is 5% of it: 40 ÷ 0.05 = 800.",
+    "sint.i13": "How long did it take? Tap one. Then tap the check mark.",
+    "sint.i13.why": "4% of 500 is 20 for each year, and 100 ÷ 20 = 5.",
+    "sint.i14": "How much interest came in each year? Tap one. Then tap the check mark.",
+    "sint.i14.why": "480 − 400 = 80, and 80 ÷ 5 = 16.",
+    "sint.i15": "Which one holds more after 10 years? Tap one. Then tap the check mark.",
+    "sint.i15.why": "From year 2 on, compound interest is taken from more than 1,000 dollars.",
+    "sint.i16": "How do the two compare after 1 year? Tap one. Then tap the check mark.",
+    "sint.i16.why": "In the first year both take 5% of 1,000. They part in year 2.",
+    "sint.i17": "How do the dots lie? Tap one. Then tap the check mark.",
+    "sint.i17.why": "Each year adds the same amount, so each step up is equal.",
+    "sint.i18": "What does the 250 stand for? Tap one. Then tap the check mark.",
+    "sint.i18.why": "For t = 0 the total is 250.",
+    "sint.i19": "What is the yearly rate? Tap one. Then tap the check mark.",
+    "sint.i19.why": "10 dollars a year are 10 ÷ 250 = 0.04 of the start.",
+    "sint.i20": "What is paid back in all? Tap one. Then tap the check mark.",
+    "sint.i20.why": "3 × 84 = 252 dollars of interest, and 1,200 + 252 = 1,452.",
+    "sint.i21": "What is the principal? Tap one. Then tap the check mark.",
+    "sint.i21.why": "The principal P is the start amount. Simple interest is always taken from it.",
+    "sint.i22": "How much is that in a year? Tap one. Then tap the check mark.",
+    "sint.i22.why": "A year has 12 months: 12 × 2 = 24.",
+    "sint.i23": "Which one brings more interest? Tap one. Then tap the check mark.",
+    "sint.i23.why": "100 × 0.06 × 2 = 12 and 200 × 0.03 × 2 = 12.",
+    "sint.i24": "For which interest is this exactly right? Tap one. Then tap the check mark.",
+    "sint.i24.why": "3 × 5% of the same start are 15%. Compound interest gives about 15.8%.",
+    "sint.i25": "Is that right? Tap one. Then tap the check mark.",
+    "sint.i25.why": "Interest of 100% of the start is as much as the start itself.",
+    "sint.i26": "Which story fits? Tap one. Then tap the check mark.",
+    "sint.i26.why": "0.02 is 2%, and t counts years.",
+    "sint.i27": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "sint.i27.why": "3 months are 0.25 years: 900 × 0.04 × 0.25 = 9.",
+    "sint.i28": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "sint.i28.why": "Both sums are right, and simple interest is the same in both years.",
+    "sint.i29": "This should be simple interest. What must change? Tap one. Then tap the check mark.",
+    "sint.i29.why": "Simple interest never counts the interest already added.",
+    "sint.i30": "How much is the interest for one day? Tap one. Then tap the check mark.",
+    "sint.i30.why": "2% of 3,650 is 73 for the year, and 73 ÷ 365 = 0.20.",
+    "sint.i31": "When do both hold the same? Tap one. Then tap the check mark.",
+    "sint.i31.why": "100 + 10 × 8 = 180 and 150 + 10 × 3 = 180.",
+    "sint.i32": "How does the simple interest change? Tap one. Then tap the check mark.",
+    "sint.i32.why": "Of 4 equal parts 3 are left. That is one quarter less."
+  }
+}

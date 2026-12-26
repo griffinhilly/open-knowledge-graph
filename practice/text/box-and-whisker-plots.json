@@ -1,0 +1,172 @@
+{
+  "title": "Box plots",
+  "intro": "You are learning how five numbers make a picture of a list, and what that picture can tell you.",
+  "errors": {
+    "mixes-up-the-five-numbers": {
+      "means": "You took another one of the five numbers of the plot.",
+      "next": "Name all five from left to right: smallest, Q1, median, Q3, largest."
+    },
+    "takes-a-long-part-for-many": {
+      "means": "A long part shows values that are spread out, not more of them.",
+      "next": "Remember that each of the four parts holds about a quarter."
+    },
+    "uses-one-fact-only": {
+      "means": "One of the facts fits your choice, but the question needs another one.",
+      "next": "Check your answer against what is asked and all the facts."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "counts-one-part": {
+      "means": "You counted only one of the parts that the question means.",
+      "next": "Say how many parts are asked for, then count them all."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than the facts can show.",
+      "next": "Look for one case that breaks it."
+    },
+    "mixes-up-mean-and-median": {
+      "means": "The median is the middle place, while the mean shares the total evenly.",
+      "next": "Ask which of the two needs every value."
+    },
+    "measures-past-the-box": {
+      "means": "The left whisker stops where the box begins.",
+      "next": "Subtract the smallest value from Q1."
+    },
+    "puts-the-median-into-both-halves": {
+      "means": "With an odd count, this page leaves the middle value out of both halves.",
+      "next": "Cover the middle value, then take each half."
+    },
+    "lets-one-far-value-decide": {
+      "means": "One far value moves the end it sits on, but not the middle places.",
+      "next": "Cover that value and look at what stays."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "thinks-everything-stretches": {
+      "means": "Adding the same number moves every point by the same step.",
+      "next": "Add 5 to two values and compare the gap before and after."
+    },
+    "thinks-nothing-stretches": {
+      "means": "Doubling both ends also doubles the distance between them.",
+      "next": "Try 3 and 7, then 6 and 14."
+    },
+    "measures-half-the-plot": {
+      "means": "The range goes from one end of the plot to the other.",
+      "next": "Subtract the smallest value from the largest."
+    }
+  },
+  "tasks": {
+    "read-the-plot": {
+      "title": "Read the box plot",
+      "about": "This checks that you can read the median, range and box length from a plot."
+    },
+    "quartiles-from-a-list": {
+      "title": "Quartiles from a list",
+      "about": "This checks that you can find quartiles with the rule of this page."
+    },
+    "four-quarters": {
+      "title": "What the plot says",
+      "about": "This checks what a box plot can and cannot tell you."
+    },
+    "plot-your-own-data": {
+      "title": "Your own box plot",
+      "materials": "paper, a ruler, a pencil; dice, a book or a map",
+      "setup": "Collect your data:\n{d}.",
+      "say": "1. Guess where the middle half will lie.\n2. Sort the {n} values and write them in a row.\n3. Find the median. Then find the halves and their medians.\nCheck: {h}.\n4. Draw a number line with even steps. Add the box, the median line and the whiskers.\n5. Count the values in each part. Compare the lengths.\n6. Write two true sentences and one false one about your plot. Let a partner find the false one, or find it yourself tomorrow.",
+      "watch": [
+        {
+          "see": "If the steps on your line are uneven:",
+          "means": "Then the lengths mean nothing.",
+          "next": "Mark equal steps before you draw."
+        },
+        {
+          "see": "If the parts do not hold exactly the same number:",
+          "means": "Equal values or an odd count can do that.",
+          "next": "Say “about a quarter” for each part."
+        },
+        {
+          "see": "If a sentence says the longest part holds more values:",
+          "means": "Length was taken for number.",
+          "next": "Count the values in that part."
+        },
+        {
+          "see": "If another book gives other quartiles:",
+          "means": "Its rule for the halves may be different.",
+          "next": "Name the rule you used."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "boxp.i1": "What is the first quartile? Tap one. Then tap the check mark.",
+    "boxp.i1.why": "The lower half is 1, 3, 5, 6. Its middle is halfway between 3 and 5.",
+    "boxp.i2": "What is the interquartile range? Tap one. Then tap the check mark.",
+    "boxp.i2.why": "Q1 = 3 and Q3 = 10, and 10 − 3 = 7.",
+    "boxp.i3": "Where do the values lie closest together? Tap one. Then tap the check mark.",
+    "boxp.i3.why": "Each part holds about a quarter of the values. The part from 20 to 22 is the shortest.",
+    "boxp.i4": "About what share of the values is above 30? Tap one. Then tap the check mark.",
+    "boxp.i4.why": "30 is the third quartile. One of the four parts lies above it.",
+    "boxp.i5": "About what share lies in the box? Tap one. Then tap the check mark.",
+    "boxp.i5.why": "The box has two parts, and each holds about a quarter.",
+    "boxp.i6": "What does a long right whisker tell you? Tap one. Then tap the check mark.",
+    "boxp.i6.why": "Both whiskers hold about the same number of values.",
+    "boxp.i7": "What do the boxes say about the two classes? Tap one. Then tap the check mark.",
+    "boxp.i7.why": "The box of B is 5 long, and the box of A is 20 long. The medians are equal.",
+    "boxp.i8": "Does the plot show how many values there are? Tap one. Then tap the check mark.",
+    "boxp.i8.why": "8 values and 8,000 values can give the same picture.",
+    "boxp.i9": "Can you read the mean from it? Tap one. Then tap the check mark.",
+    "boxp.i9.why": "The plot is made from places in the sorted list. The mean needs all values.",
+    "boxp.i10": "Which five numbers belong to this list? Tap one. Then tap the check mark.",
+    "boxp.i10.why": "The median is halfway between 8 and 9.",
+    "boxp.i11": "How long is the box? Tap one. Then tap the check mark.",
+    "boxp.i11.why": "The box goes from Q1 to Q3: 12 − 5 = 7.",
+    "boxp.i12": "How long is the left whisker? Tap one. Then tap the check mark.",
+    "boxp.i12.why": "It goes from the smallest value to the box: 10 − 4 = 6.",
+    "boxp.i13": "What is the third quartile? Tap one. Then tap the check mark.",
+    "boxp.i13.why": "The median is 10. Above it stand 11, 14, 15, 18, 21, with 15 in the middle.",
+    "boxp.i14": "Which values are the lower half by the rule of this page? Tap one. Then tap the check mark.",
+    "boxp.i14.why": "With an odd count the middle value belongs to neither half. Some books put it into both.",
+    "boxp.i15": "What explains the two answers? Tap one. Then tap the check mark.",
+    "boxp.i15.why": "With the 3 left out, the lower half is 1, 2. With the 3 kept, it is 1, 2, 3.",
+    "boxp.i16": "What changes in the plot? Tap one. Then tap the check mark.",
+    "boxp.i16.why": "Quartiles depend on places in the list. The largest value stays in the last place.",
+    "boxp.i17": "What does this box show? Tap one. Then tap the check mark.",
+    "boxp.i17.why": "About a quarter lies from 30 to 50, and about a quarter in the short piece from 50 to 52.",
+    "boxp.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "boxp.i18.why": "Sort first: 2, 5, 7, 9. The middle ones are 5 and 7, so the median is 6.",
+    "boxp.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "boxp.i19.why": "The interquartile range is Q3 − Q1: 9 − 3 = 6.",
+    "boxp.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "boxp.i20.why": "Halves 1, 4, 4, 6 and 7, 8, 8, 11. And 8 − 4 = 4.",
+    "boxp.i21": "What happens to the plot? Tap one. Then tap the check mark.",
+    "boxp.i21.why": "All five numbers grow by 5, so all lengths stay.",
+    "boxp.i22": "How does the interquartile range change? Tap one. Then tap the check mark.",
+    "boxp.i22.why": "Both quartiles are doubled, so their distance is doubled.",
+    "boxp.i23": "You must never take more than 20 minutes. Which way? Tap one. Then tap the check mark.",
+    "boxp.i23.why": "For “never” the largest value counts: 40 against 18.",
+    "boxp.i24": "Which way is usually faster? Tap one. Then tap the check mark.",
+    "boxp.i24.why": "At least half of the trips on A took 13 minutes or less. No trip on B did.",
+    "boxp.i25": "What can you say for sure? Tap one. Then tap the check mark.",
+    "boxp.i25.why": "About three quarters of A lie at or above its Q1, and that is right of the median of B. The left whisker may reach lower.",
+    "boxp.i26": "How can that be? Tap one. Then tap the check mark.",
+    "boxp.i26.why": "Smallest value and Q1 are the same number. In 2, 2, 2, 5, 6, 8, 9, 9 this is so.",
+    "boxp.i27": "What does that tell you? Tap one. Then tap the check mark.",
+    "boxp.i27.why": "Q1 = Q3. The whiskers may still be long.",
+    "boxp.i28": "Which list belongs to these five numbers? Tap one. Then tap the check mark.",
+    "boxp.i28.why": "Halves 1, 3, 3, 4 and 6, 7, 7, 9: quartiles 3 and 7, median 5.",
+    "boxp.i29": "What is the range? Tap one. Then tap the check mark.",
+    "boxp.i29.why": "From end to end: 22 − 2 = 20.",
+    "boxp.i30": "What do you do first? Tap one. Then tap the check mark.",
+    "boxp.i30.why": "Median and quartiles are places in the sorted list.",
+    "boxp.i31": "What does a single dot far outside mean? Tap one. Then tap the check mark.",
+    "boxp.i31.why": "Many programs draw far values as dots of their own. The dot is a value like the others."
+  }
+}

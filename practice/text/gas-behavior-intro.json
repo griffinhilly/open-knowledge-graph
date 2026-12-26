@@ -1,0 +1,237 @@
+{
+ "title": "How gases behave",
+ "intro": "You are learning what makes a gas press on its walls. You also learn what happens when the room, the warmth or the number of particles changes.",
+ "errors": {
+  "goes-the-same-way": {
+   "means": "You may have let pressure and volume go the same way, or turned a change round.",
+   "next": "Picture the particles and ask whether the walls are now closer or farther off."
+  },
+  "adds-instead": {
+   "means": "You may have added or subtracted.",
+   "next": "Multiply pressure by volume and see what stays the same."
+  },
+  "celsius-trap": {
+   "means": "You may have counted with °C as if 0 meant no warmth at all.",
+   "next": "Add 273 first, since the count starts at −273 °C (−459 °F)."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have overlooked a change.",
+   "next": "Ask whether the room, the warmth or the number of particles changed."
+  },
+  "particles-change": {
+   "means": "You may think the particles change their size or number.",
+   "next": "Ask whether any could get in or out, and remember their size stays."
+  },
+  "wrong-cause": {
+   "means": "You may have named another cause for the pressure.",
+   "next": "Ask what hits what."
+  },
+  "tell-as-u": {
+   "means": "You may have chosen “goes up” because the thing gets warmer.",
+   "next": "Check whether the room is fixed, or whether something else changed too."
+  },
+  "tell-as-d": {
+   "means": "You may have chosen “goes down” because something cools or seems to shrink.",
+   "next": "Ask which changed: the room, the warmth or the number of particles."
+  },
+  "tell-as-s": {
+   "means": "You may have chosen “stays the same” because nothing seems to happen.",
+   "next": "Look again for a hidden change in warmth or in the number of particles."
+  }
+ },
+ "tasks": {
+  "gas-numbers": {
+   "title": "Gas numbers",
+   "about": "This checks that you can reason about the pressure and volume of a gas."
+  },
+  "up-down-or-same": {
+   "title": "Up, down or same?",
+   "about": "This checks that you can tell what a change does to the pressure."
+  },
+  "draw-the-hits": {
+   "title": "Draw the hits",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Draw a box of 8 by 4 cm (about 3 by 1.5 inches) with 12 dots. Give each dot an arrow, some short and some long. It stands for {s}.",
+   "say": "1. Draw the box again after this change: {c}. Keep 12 dots unless some got in or out.\n2. Mark a wall of 4 cm (1.5 inches). Guess: more hits or fewer, harder or softer?\n3. Compare: {r}.\n4. Write one sentence: “The pressure … because …”",
+   "watch": [
+    {
+     "see": "If you draw larger dots for the warm gas:",
+     "means": "The particles keep their size.",
+     "next": "Make the arrows longer."
+    },
+    {
+     "see": "When some dots are missing:",
+     "means": "In a shut vessel all of them stay.",
+     "next": "Count to 12."
+    },
+    {
+     "see": "If all your arrows are equal:",
+     "means": "Some particles are slow and some are fast.",
+     "next": "Draw three lengths."
+    }
+   ],
+   "safety": "Use paper only. Heat or chill no spray can, shut bottle or balloon: a vessel under pressure can burst.",
+   "values": {
+    "air in a syringe that is shut": "air in a shut syringe",
+    "the plunger goes in to half the room": "the plunger goes in to half the room",
+    "more hits, equally hard: up, twice as high": "more hits, equally hard, so the pressure goes up to twice as high",
+    "air in a steel tank": "air in a steel tank",
+    "it is warmed": "it is warmed",
+    "longer arrows; harder and more hits: up": "longer arrows, with harder and more hits, so the pressure goes up",
+    "air in a balloon": "air in a balloon",
+    "it gets cold": "it gets cold",
+    "shorter arrows, so fewer and softer hits; the air outside presses the wall in until it balances": "shorter arrows, so fewer and softer hits. The air outside presses the wall in until the two balance",
+    "air in a tire": "air in a tire",
+    "half of it is let out, same shape": "half of it is let out, and the shape stays",
+    "6 dots; half as many hits: half as high": "6 dots and half as many hits, so the pressure is half as high",
+    "air in a chip bag": "air in a bag of chips",
+    "it is carried up a mountain": "it is carried up a mountain",
+    "the box gets larger; fewer hits, until it balances the thinner air outside": "the box gets larger, with fewer hits on each bit of wall, until it balances the thinner air outside",
+    "gas under a piston that slides": "gas under a sliding piston",
+    "longer arrows and more room; the pressure stays, the volume grows": "longer arrows and more room. The pressure stays and the volume grows"
+   }
+  },
+  "mend-the-gas-argument": {
+   "title": "Mend the argument",
+   "materials": "paper and a pencil",
+   "setup": "An argument:\n{x}",
+   "say": "1. Name the three things: room, warmth, number of particles.\n2. Which one changed?\n3. Find the first wrong line.\n4. Compare: {e}.\n5. Write a right last line.",
+   "watch": [
+    {
+     "see": "If you mend the sum and not the reason:",
+     "means": "The hits are the reason.",
+     "next": "Say which wall is hit, how often and how hard."
+    },
+    {
+     "see": "When you say line 1 is wrong because it sounds odd:",
+     "means": "Odd things can happen.",
+     "next": "Check whether it could happen, and only then go on."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "1 The tank went from 10 °C to 20 °C. 2 That is twice as warm. 3 So the pressure doubled.": "1. “The tank went from 10 °C to 20 °C (50 to 68 °F).”\n2. “That is twice as warm.”\n3. “So the pressure doubled.”",
+    "line 2: from 283 K to 293 K, about 3.5% more": "line 2 is wrong, since it goes from 283 K to 293 K, about 3.5% more",
+    "1 The balloon shrank in the cold. 2 So particles got out.": "1. “The balloon shrank in the cold.”\n2. “So particles got out.”",
+    "line 2: the same particles move slower, and the air outside presses it in": "line 2 is wrong: the same particles move slower, and the air outside presses the balloon in",
+    "1 I halved the room. 2 So the pressure is half.": "1. “I halved the room.”\n2. “So the pressure is half.”",
+    "line 2: twice; the same particles hit the smaller walls more often": "line 2 is wrong: the pressure is twice as high, since the same particles hit the smaller walls more often",
+    "1 A straw pulls the drink up. 2 On the Moon it would pull just as well.": "1. “A straw pulls the drink up.”\n2. “On the Moon it would pull just as well.”",
+    "line 1: the air outside pushes; without air there is no push": "line 1 is wrong: the air outside pushes, and without air there is no push",
+    "1 Warm gas has bigger particles. 2 Bigger ones need more room. 3 So it spreads.": "1. “Warm gas has bigger particles.”\n2. “Bigger ones need more room.”\n3. “So it spreads.”",
+    "line 1: they are the same size and faster": "line 1 is wrong: the particles are the same size and move faster",
+    "1 The gas was warmed. 2 Warm gas always has more pressure.": "1. “The gas was warmed.”\n2. “Warm gas always has more pressure.”",
+    "line 2: only if the room is fixed; under a sliding piston it takes more room": "line 2 is wrong: that holds only if the room is fixed. Under a sliding piston the gas takes more room"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i1.why": "Pressure times volume stays the same: 1 × 6 = 3 × 2.",
+  "num.i2": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i2.why": "Pressure times volume stays the same: 2 × 3 = 6 × 1.",
+  "num.i3": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i3.why": "Pressure times volume stays the same: 6 × 2 = 3 × 4.",
+  "num.i4": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i4.why": "Pressure times volume stays the same: 1 × 8 = 4 × 2.",
+  "num.i5": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i5.why": "In a shut tank the pressure goes with the kelvins, and 450 ÷ 300 = 1.5.",
+  "num.i6": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i6.why": "In a shut tank the pressure goes with the kelvins, and 300 ÷ 200 = 1.5.",
+  "num.i7": "Does its pressure double? Tap one. Then tap the check mark.",
+  "num.i7.why": "Counted from −273 °C, the gas goes from 283 K to 293 K, about 3.5% more.",
+  "num.i8": "How many kelvins is that? Tap one. Then tap the check mark.",
+  "num.i8.why": "Kelvins are degrees Celsius plus 273, and 27 + 273 = 300.",
+  "num.i9": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i9.why": "Half as many particles give half as many hits.",
+  "num.i10": "Choose the best answer. Tap one. Then tap the check mark.",
+  "num.i10.why": "Each hit of a particle on the wall is a tiny push.",
+  "num.i11": "What happens to the hits on each bit of wall? Tap one. Then tap the check mark.",
+  "num.i11.why": "The speed is the same, but the particles are twice as crowded, so each bit of wall is hit twice as often.",
+  "num.i12": "What happens to the hits? Tap one. Then tap the check mark.",
+  "num.i12.why": "Warmer particles are faster, so they hit harder and more often.",
+  "num.i13": "Why? Tap one. Then tap the check mark.",
+  "num.i13.why": "The gas inside spreads until the pressures on both sides balance.",
+  "num.i14": "Why? Tap one. Then tap the check mark.",
+  "num.i14.why": "The air pressure is higher in the valley than on the mountain.",
+  "num.i15": "Why? Tap one. Then tap the check mark.",
+  "num.i15.why": "The particles move faster in nearly the same room.",
+  "num.i16": "What could heat do? Tap one. Then tap the check mark.",
+  "num.i16.why": "Heat raises the pressure, so never warm a spray can or throw one into a fire.",
+  "num.i17": "What is the same? Tap one. Then tap the check mark.",
+  "num.i17.why": "No particles came or went, and only the warmth differs.",
+  "num.i18": "Why? Tap one. Then tap the check mark.",
+  "num.i18.why": "The same particles in less room hit the plunger more often.",
+  "num.i19": "What happened inside? Tap one. Then tap the check mark.",
+  "num.i19.why": "Slower particles hit less, so the air outside presses the balloon in.",
+  "num.i20": "What happens? Tap one. Then tap the check mark.",
+  "num.i20.why": "The same particles move at their old speed again.",
+  "num.i21": "What stays the same in each pair? Tap one. Then tap the check mark.",
+  "num.i21.why": "In each pair, pressure times volume is 12.",
+  "num.i22": "What volume belongs to 6 bar? Tap one. Then tap the check mark.",
+  "num.i22.why": "Pressure times volume is 12, and 12 ÷ 6 = 2.",
+  "num.i23": "What is the volume at 400 K? Tap one. Then tap the check mark.",
+  "num.i23.why": "At the same pressure the volume goes with the kelvins, and 300 × 400 ÷ 300 = 400.",
+  "num.i24": "What makes it grow, though it is colder there? Tap one. Then tap the check mark.",
+  "num.i24.why": "The much lower pressure outside matters more than the cold.",
+  "num.i25": "What pushes the drink up? Tap one. Then tap the check mark.",
+  "num.i25.why": "You lower the pressure inside, and the air outside pushes the drink up.",
+  "num.i26": "How large is it there? Tap one. Then tap the check mark.",
+  "num.i26.why": "Half the pressure gives twice the room.",
+  "num.i27": "Which pressure is higher? Tap one. Then tap the check mark.",
+  "num.i27.why": "Twice as many particles give twice as many hits.",
+  "num.i28": "What changes? Tap one. Then tap the check mark.",
+  "num.i28.why": "The room, the warmth and the gas are all the same.",
+  "num.i29": "What is the difference? Tap one. Then tap the check mark.",
+  "num.i29.why": "A gas has wide gaps between its particles, and a liquid hardly has any.",
+  "num.i30": "What happens to its pressure? Tap one. Then tap the check mark.",
+  "num.i30.why": "Warming and pressing each raise the pressure, and they work together.",
+  "tell.r1": "It is warmer in the same room, so the pressure goes up.",
+  "tell.r2": "There is less room, so the pressure goes up.",
+  "tell.r3": "There are more particles, so the pressure goes up.",
+  "tell.r4": "There is less room, so the pressure goes up.",
+  "tell.r5": "It is warmer and there is more steam, so the pressure goes up.",
+  "tell.r6": "The water presses the air into less room, so the pressure goes up.",
+  "tell.r7": "It is warmer in the same room, so the pressure goes up and the can could burst.",
+  "tell.r8": "There are twice the particles, so the pressure goes up.",
+  "tell.r9": "The air is warmer, so the pressure goes up.",
+  "tell.r10": "There is less room, so the pressure goes up.",
+  "tell.r11": "The gas is warmer and has more particles, so the pressure goes up. Keep soda cans out of the heat.",
+  "tell.r12": "It is colder in the same room, so the pressure goes down.",
+  "tell.r13": "There are fewer particles, so the pressure goes down.",
+  "tell.r14": "There is more room, so the pressure goes down.",
+  "tell.r15": "It is colder and vapor turns to water, so the pressure goes down.",
+  "tell.r16": "There is more room, so the pressure goes down.",
+  "tell.r17": "There are fewer particles, so the pressure goes down.",
+  "tell.r18": "There is more room in the mouth, so the pressure goes down.",
+  "tell.r19": "It is colder, so the pressure goes down.",
+  "tell.r20": "Less water presses on it and it takes more room, so the pressure goes down.",
+  "tell.r21": "There is more room, so the pressure goes down.",
+  "tell.r22": "There are fewer particles, so the pressure goes down.",
+  "tell.r23": "Some air leaves the open jar, so it stays at the pressure of the room.",
+  "tell.r24": "Room, warmth and number are the same, so the pressure stays the same.",
+  "tell.r25": "The gas takes more room instead, so the pressure stays the same.",
+  "tell.r26": "Nothing about the gas changed, so the pressure stays the same.",
+  "tell.r27": "Nothing changed inside, so the pressure stays the same.",
+  "tell.r28": "Nothing flows on the whole, so the pressure stays the same.",
+  "tell.r29": "Nothing about the gas changed, so the pressure stays the same.",
+  "tell.r30": "The warmth and the air outside are the same, so the pressure stays the same.",
+  "tell.r31": "The two changes cancel, so the pressure stays the same.",
+  "tell.r32": "The hits stay the same on average, so the pressure stays the same.",
+  "tell.r33": "The two changes cancel, so the pressure stays the same.",
+  "tell": "What happens to the pressure of the gas? Tap one. Then tap the check mark.",
+  "tell.u": "There is less room, more warmth, or more particles.",
+  "tell.d": "There is more room, less warmth, or fewer particles.",
+  "tell.s": "Room, warmth and number did not change, or a moving wall keeps the balance."
+ },
+ "words": {
+  "A shut steel tank: 2 bar at 300 K. It warms to 450 K.": "A shut steel tank: 2 bar at 300 K (27 °C, 81 °F). It warms to 450 K (177 °C, 351 °F).",
+  "A shut steel tank: 4 bar at 200 K. It warms to 300 K.": "A shut steel tank: 4 bar at 200 K (−73 °C, −99 °F). It warms to 300 K (27 °C, 81 °F).",
+  "A shut gas goes from 10 °C to 20 °C.": "A shut gas goes from 10 °C to 20 °C (50 to 68 °F).",
+  "A gas is at 27 °C.": "A gas is at 27 °C (81 °F).",
+  "Volume 300 mL at 300 K, the pressure stays": "Volume 300 mL at 300 K (27 °C, 81 °F), the pressure stays",
+  "A diver at 10 m has 2 bar around them. A bubble of 1 L rises to the top, 1 bar.": "A diver at 10 m (33 ft) has 2 bar around them. A 1 L bubble rises to the top, 1 bar.",
+  "Two equal flasks at 3 bar and 20 °C are joined by an open tube.": "Two equal flasks at 3 bar and 20 °C (68 °F) are joined by an open tube.",
+  "A shut steel tank stands on a shelf for a week at 20 °C.": "A shut steel tank stands on a shelf for a week at 20 °C (68 °F)."
+ }
+}

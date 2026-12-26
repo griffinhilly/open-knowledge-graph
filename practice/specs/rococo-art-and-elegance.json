@@ -1,0 +1,860 @@
+{
+ "topic": "rococo-art-and-elegance",
+ "learner": "self",
+ "understand": {
+  "idea": "Rococo, about 1730 to 1780, with beginnings around 1720: light colors, curved and uneven forms, shells and leaves, small scenes for rooms in which people talk",
+  "word": "from rocaille, French for shell and pebble work; the name came later, as mockery",
+  "where": "from Paris to Bavaria, Austria and beyond; not only salons, churches too, such as the Wieskirche",
+  "who": "made for nobles and rich citizens; part of the money came from colonies in which enslaved people were forced to work",
+  "critics": "its critics called it a jumble; that was a dispute about taste and also about the nobility",
+  "not_": "light in tone does not mean without thought; Watteau’s feasts have something sad in them for many viewers"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells Baroque, Rococo and the calm classical style apart by features"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests claims about Rococo"
+  },
+  "room": {
+   "claim": "produce",
+   "does": "plans a room in the style, and its bill"
+  },
+  "quarrel": {
+   "claim": "transfer",
+   "does": "lets a critic and a friend of the style argue"
+  }
+ },
+ "errors": {
+  "style-as-b": {
+   "looks": "chose “Baroque” where it does not fit",
+   "suggests": "it has gold or many ornaments",
+   "next": "does it want to overwhelm, or to please in a small circle?"
+  },
+  "style-as-r": {
+   "looks": "chose “Rococo” where it does not fit",
+   "suggests": "it is pretty and rich",
+   "next": "look for curves that differ left and right, and for shells, leaves and pale colors"
+  },
+  "style-as-c": {
+   "looks": "chose “classical” where it does not fit",
+   "suggests": "it looks tidy or old",
+   "next": "look for straight lines, and for two halves that match exactly"
+  },
+  "claim-sneer": {
+   "looks": "took over the mockery of its enemies",
+   "suggests": "it is an often-told judgment",
+   "next": "ask who says so, and what they were against"
+  },
+  "claim-gloss": {
+   "looks": "made it prettier or simpler than it was",
+   "suggests": "the pictures look so cheerful",
+   "next": "ask who is not in the picture, and what is not certain"
+  }
+ },
+ "jobs": {
+  "counterexample": "a Rococo church for pilgrims; a merry-looking picture that many find sad",
+  "find the error": "claims in the second game",
+  "new use": "card a-critic-and-a-friend"
+ },
+ "left_out": {
+  "light, movement, space": "baroque-art-and-drama",
+  "what came next": "neoclassicism-and-romanticism",
+  "nude and flirting scenes": "not shown to readers of 11 to 15 as cases"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rococo (opened)",
+  "https://en.wikipedia.org/wiki/The_Embarkation_for_Cythera (opened)",
+  "https://en.wikipedia.org/wiki/F%C3%AAte_galante (opened)",
+  "https://en.wikipedia.org/wiki/Pierrot_(Watteau) (opened)",
+  "https://en.wikipedia.org/wiki/Rosalba_Carriera (opened)",
+  "https://en.wikipedia.org/wiki/Wieskirche (opened)",
+  "https://en.wikipedia.org/wiki/Saint-Domingue (opened)",
+  "invented rooms are named as such"
+ ],
+ "lines": {
+  "style": "An invented work or room. Which style does it follow? Tap one. Then tap the check mark.",
+  "style.w1": "It is to overwhelm whoever looks up.",
+  "style.w2": "Strong light and deep dark, and an action at its height.",
+  "style.w3": "Huge, heavy, and meant to make one feel small.",
+  "style.w4": "Heavy cloth and strong movement show power.",
+  "style.w5": "Drama made of light and movement.",
+  "style.w6": "Force against force, larger than life.",
+  "style.w7": "The size and the victories speak of a king’s power.",
+  "style.w8": "The building itself seems to move, and it is mighty.",
+  "style.w9": "A single light, and danger all around.",
+  "style.w10": "It wants to seize the viewer.",
+  "style.w11": "Pale, round, playful, and uneven.",
+  "style.w12": "Shells and play, in a small format.",
+  "style.w13": "A light scene without a hero.",
+  "style.w14": "A useful thing turned into a joke.",
+  "style.w15": "Soft chalk and a private look.",
+  "style.w16": "Light colors, and a wink.",
+  "style.w17": "A church can be Rococo as well: bright and playful in form.",
+  "style.w18": "Bent forms, and a joke that one sits on.",
+  "style.w19": "It serves pleasure and looks like a shell.",
+  "style.w20": "The emptiness makes it light.",
+  "style.w21": "Straight and the same on both sides.",
+  "style.w22": "Clear lines, strict order, and a duty.",
+  "style.w23": "Rectangles in pairs.",
+  "style.w24": "An old model and few ornaments.",
+  "style.w25": "Calm and dignity, without play.",
+  "style.w26": "The order can be counted.",
+  "style.w27": "Straight and simple, with an eye on old times.",
+  "style.w28": "The same measure all through.",
+  "style.w29": "Clear and still, as if carved in stone.",
+  "style.w30": "Two basic forms are enough.",
+  "style.b": "Baroque: heavy, dark and light, overwhelming.",
+  "style.r": "Rococo: light, curved, uneven, playful.",
+  "style.c": "Classical: calm, straight, the same left and right.",
+  "claim.i1": "What was that? Tap one. Then tap the check mark.",
+  "claim.i1.why": "The name came up only later, and then as mockery.",
+  "claim.i2": "What does that mean for the artists of 1740? Tap one. Then tap the check mark.",
+  "claim.i2.why": "Names of styles often come afterward, and from people who do not like them.",
+  "claim.i3": "What did it do? Tap one. Then tap the check mark.",
+  "claim.i3.why": "“Fête galante” means about: an elegant party outdoors.",
+  "claim.i4": "What do we know? Tap one. Then tap the check mark.",
+  "claim.i4.why": "The title speaks of setting out, and many see a farewell. The picture keeps both open.",
+  "claim.i5": "What do viewers say about it? Tap one. Then tap the check mark.",
+  "claim.i5.why": "The idea of the sad clown was read into it later. The picture itself says nothing.",
+  "claim.i6": "Why, most likely? Tap one. Then tap the check mark.",
+  "claim.i6.why": "When a time changes, its pictures are judged too.",
+  "claim.i7": "What happened there? Tap one. Then tap the check mark.",
+  "claim.i7.why": "That was rare for a woman. Many ordered portraits from her, and others learned to work in pastel.",
+  "claim.i8": "Which name speaks against it? Tap one. Then tap the check mark.",
+  "claim.i8.why": "She painted. Women also gave orders for works and led the talk in salons.",
+  "claim.i9": "Which building speaks against it? Tap one. Then tap the check mark.",
+  "claim.i9.why": "The Wieskirche was built from 1745 to 1754. Farmers prayed there as well.",
+  "claim.i10": "How does this differ from a dark Baroque chapel? Tap one. Then tap the check mark.",
+  "claim.i10.why": "In a dark chapel one beam may pick out one spot. Here all is bright.",
+  "claim.i11": "What does one see from that? Tap one. Then tap the check mark.",
+  "claim.i11.why": "Plaster, paint and wall run into each other. Many craftsmen worked there too.",
+  "claim.i12": "What has that to do with a Rococo salon? Tap one. Then tap the check mark.",
+  "claim.i12.why": "Not every fortune came from there. But a part of the splendor was paid for by people who were not free.",
+  "claim.i13": "Who cannot be seen in it? Tap one. Then tap the check mark.",
+  "claim.i13.why": "A picture shows what the one who ordered it wants to see.",
+  "claim.i14": "What does that tell us? Tap one. Then tap the check mark.",
+  "claim.i14.why": "It is one voice in a dispute. He even describes the ornaments quite well.",
+  "claim.i15": "What did he object to in Rococo? Tap one. Then tap the check mark.",
+  "claim.i15.why": "He had another idea of what art is for. One can argue about that to this day.",
+  "claim.i16": "What came into fashion then? Tap one. Then tap the check mark.",
+  "claim.i16.why": "The dig gave models to those who were tired of curves.",
+  "claim.i17": "What is wrong with that? Tap one. Then tap the check mark.",
+  "claim.i17.why": "“Better” needs a measure. Those who wanted virtue measured in another way than those who wanted joy.",
+  "claim.i18": "What do friends of the style answer? Tap one. Then tap the check mark.",
+  "claim.i18.why": "What a work is about is one question, and how much thought is in it another.",
+  "claim.i19": "What did the architect, Cuvilliés, bring along from Paris? Tap one. Then tap the check mark.",
+  "claim.i19.why": "In Bavaria the ornaments became richer still. A style changes when it travels.",
+  "claim.i20": "What should one look at critically there? Tap one. Then tap the check mark.",
+  "claim.i20.why": "Europe sits there as the crown of all. This shows how its rulers saw the world, and not how it was.",
+  "claim.i21": "What is odd about it? Tap one. Then tap the check mark.",
+  "claim.i21.why": "In the 1800s people liked to copy older styles. It can still be a fine cupboard.",
+  "claim.i22": "What is missing in this proof? Tap one. Then tap the check mark.",
+  "claim.i22.why": "One needs several features: pale colors, curves, shells, uneven sides.",
+  "claim.i23": "What is the reason? Tap one. Then tap the check mark.",
+  "claim.i23.why": "Rococo likes balance without likeness. Classical rooms would show two equal halves.",
+  "claim.i24": "What was new about such portraits? Tap one. Then tap the check mark.",
+  "claim.i24.why": "They hung in private rooms, close to the viewer.",
+  "claim.i25": "What has the speaker noticed? Tap one. Then tap the check mark.",
+  "claim.i25.why": "One is made to awe crowds, the other for a small circle.",
+  "claim.i26": "How exact is that? Tap one. Then tap the check mark.",
+  "claim.i26.why": "Gold, curves and the play of wall and ceiling came from the Baroque. Weight and darkness went.",
+  "claim.i27": "What question would you ask? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Then the farmers who paid rent and the enslaved people overseas come into view.",
+  "claim.i28": "What does the teapot show? Tap one. Then tap the check mark.",
+  "claim.i28.why": "Such pictures were a fashion. They turn real people into ornaments.",
+  "claim.i29": "How does a style travel so far? Tap one. Then tap the check mark.",
+  "claim.i29.why": "Books of patterns were sold, and princes sent for artists. Queens brought their taste with them.",
+  "claim.i30": "What is that? Tap one. Then tap the check mark.",
+  "claim.i30.why": "One may dislike a style and still know what it was after."
+ },
+ "tasks": [
+  {
+   "id": "which-style-is-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "style",
+    "groups": {
+     "b": "Baroque: heavy, dark and light, overwhelming",
+     "r": "Rococo: light, curved, uneven, playful",
+     "c": "classical: calm, straight, the same left and right"
+    },
+    "items": [
+     {
+      "t": "A ceiling on which a storm breaks open and a hundred figures tumble down toward us.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A hero in armor, half swallowed by the night, one beam on his raised arm.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Twisted columns of bronze, as high as a house, and above them a cross.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A throne room in dark red. The curtains look as if the wind were tearing at them.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A saint looks up, his cloak whirls, and behind him all is black.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A fountain in which giants of stone wrestle with sea monsters.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A hall as long as a street: marble, mirrors, and paintings of victories.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A church front that swells and sinks like a chest that is breathing, with deep shadows.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A picture of a storm at sea. The one gap in the clouds lights up a tiny boat.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "An altar with golden rays that shoot out on all sides, and angels between thunderclouds.",
+      "g": "b",
+      "e": {
+       "r": "style-as-r",
+       "c": "style-as-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A small round room, pale green. Golden twigs climb over the edge of the mirror, more on the left than on the right.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A clock that looks as if it had grown out of shells, with a porcelain parrot on top.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A party in a park. One tunes the guitar, two whisper, and the trees look like feathers.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A soup bowl whose handle is a stalk of celery, a little crooked.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A portrait in pastel chalk, powdery and soft. She has a flower in her hair, and she nearly smiles.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A door in white and pink. Above it a carved bird steals a carved cherry.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A church in the country, bright as morning. Plaster leaves run over the edges of the windows as they please.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A chair with bent legs. On its silk monkeys are playing in an orchestra.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A sleigh in the shape of a shell, sky blue, for a ride with friends.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A ceiling with much empty sky. In one corner two clouds, and a kite.",
+      "g": "r",
+      "e": {
+       "b": "style-as-b",
+       "c": "style-as-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A white temple front, eight columns, the left half like the right.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Three brothers swear an oath. They stand like columns, and the background is bare.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A room in gray and white. Each panel is a rectangle, and each window has its partner.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A vase as the Greeks made them, one black band, and nothing more.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A bust of a mayor in plain folds, looking calmly straight ahead.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A garden with one straight path. On the right five trees, on the left five trees.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A chair with straight legs, grooved like columns. The back is an oval without a flourish.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A library: round arch, square, round arch, all in the same distance.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A painting of a farewell. All figures stand on one line, as if on a stone relief.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A tomb: a triangle on two pillars, and a name.",
+      "g": "c",
+      "e": {
+       "b": "style-as-b",
+       "r": "style-as-r"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-claim-right",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Rococo” comes from rocaille.",
+      "a": "shell and pebble work, as in garden grottoes",
+      "no": {
+       "a French word for something silly and useless": "claim-sneer",
+       "the name of the painter who began it all": "claim-gloss"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The word “Rococo” is first found in print in 1825.",
+      "a": "they did not call themselves that",
+      "no": {
+       "they were ashamed of their own style": "claim-sneer",
+       "they had planned a style by this name": "claim-gloss"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Watteau handed in his great picture of a party on the island of Cythera in 1717. The academy had no category for it.",
+      "a": "it made up a new one, the fête galante",
+      "no": {
+       "it threw the picture out as a trifle": "claim-sneer",
+       "it gave him a palace with a park": "claim-gloss"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In Watteau’s picture couples stand by a boat. Are they setting out for the island, or are they leaving it?",
+      "a": "it is disputed to this day",
+      "no": {
+       "that they are leaving, for he was a sad man": "claim-gloss",
+       "that he could not paint it any more clearly": "claim-sneer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Watteau’s Pierrot: a man in white stands there, his arms hanging, and looks at us.",
+      "a": "many find him sad, others only shy",
+      "no": {
+       "he is a joke without any meaning": "claim-sneer",
+       "the painter wrote that he was sad": "claim-gloss"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Later, art students in Paris are said to have thrown bread pellets at Watteau’s picture.",
+      "a": "the style now stood for the old nobility",
+      "no": {
+       "the picture had been painted badly": "claim-sneer",
+       "they wanted to feed the birds in it": "claim-gloss"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rosalba Carriera from Venice made portraits in pastel chalk. In 1720 she came to Paris.",
+      "a": "the academy took her in",
+      "no": {
+       "people laughed at her chalks": "claim-sneer",
+       "she became court painter for life": "claim-gloss"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Women had no part in Rococo art.”",
+      "a": "Rosalba Carriera",
+      "no": {
+       "François de Cuvilliés": "claim-gloss",
+       "Antoine Watteau": "claim-sneer"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Rococo was only for the rooms of the rich.”",
+      "a": "a church for pilgrims in Bavaria",
+      "no": {
+       "a small palace in a park near Munich": "claim-gloss",
+       "a town house of a duke in Paris": "claim-sneer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In the Wieskirche the light comes from many windows onto white walls and colored plaster.",
+      "a": "the light fills the whole room",
+      "no": {
+       "there is no faith in it any more": "claim-sneer",
+       "nobody had to pay for the light": "claim-gloss"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two brothers, the Zimmermanns, built the Wieskirche: one the walls, the other the painting on the ceiling.",
+      "a": "building and painting were one plan",
+      "no": {
+       "one of them did little of the work": "claim-sneer",
+       "they worked without any helpers": "claim-gloss"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Around 1780 about 40 percent of the sugar that Europe used came from Saint-Domingue, today’s Haiti. Enslaved Africans had to produce it.",
+      "a": "sugar and money from there lay on its tables",
+      "no": {
+       "little, for the sea lies in between": "claim-gloss",
+       "the guests there were planters": "claim-sneer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A picture of 1750 shows a lady with a cup of hot chocolate.",
+      "a": "those who had to grow cocoa and sugar",
+      "no": {
+       "the ones who thought it was silly": "claim-sneer",
+       "nobody, for she has made it herself": "claim-gloss"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A critic of the time mocked “a ridiculous jumble of shells, dragons, reeds, palm-trees and plants.”",
+      "a": "what he disliked",
+      "no": {
+       "that most people thought so": "claim-sneer",
+       "that dragons were much liked": "claim-gloss"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Diderot, a writer, demanded of painters that they should move and improve people.",
+      "a": "that it only wanted to please",
+      "no": {
+       "that it was too expensive for him": "claim-gloss",
+       "that its painters could not draw": "claim-sneer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "From 1738 and 1748 on, people dug out Herculaneum and Pompeii.",
+      "a": "the calm forms of antiquity",
+      "no": {
+       "even more shells and even more pink": "claim-gloss",
+       "ugly art, for the good one was over": "claim-sneer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The new style won because it was better.”",
+      "a": "taste changed, and so did politics",
+      "no": {
+       "the older style was the better": "claim-gloss",
+       "Rococo was not a style at all": "claim-sneer"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Rococo means shallow.”",
+      "a": "joy and talk are worth a picture too",
+      "no": {
+       "one ought not to think before a picture": "claim-gloss",
+       "that is right, but it is pretty": "claim-sneer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A small palace near Munich, built from 1734 to 1739. A round hall of mirrors, silver on pale blue.",
+      "a": "the new style, with changes",
+      "no": {
+       "an expensive taste, and little else": "claim-sneer",
+       "the mirrors of Versailles": "claim-gloss"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In Würzburg the Venetian Tiepolo painted a huge ceiling with four continents.",
+      "a": "how Europe pictures the others",
+      "no": {
+       "whether blue is a good color": "claim-gloss",
+       "that ceilings are not real art": "claim-sneer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An auction list: “Rococo cupboard, 1890.”",
+      "a": "the date; it imitates the older style",
+      "no": {
+       "the wood; Rococo used only stone": "claim-gloss",
+       "the price; nobody wants such things": "claim-sneer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone says, “This room is Rococo, for it has gold in it.”",
+      "a": "gold occurs in other styles too",
+      "no": {
+       "gold was forbidden in that time": "claim-gloss",
+       "gold is a sign of bad taste": "claim-sneer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The left half of a frame has five leaves, the right half three and a shell.",
+      "a": "it is meant to be uneven",
+      "no": {
+       "the carver could not count": "claim-sneer",
+       "two leaves have been stolen": "claim-gloss"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A pastel portrait shows a man without a sword, without a crown, with a kind look.",
+      "a": "the person counts, not the rank",
+      "no": {
+       "men had no wish to look important": "claim-gloss",
+       "the painter had forgotten the crown": "claim-sneer"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Before a Baroque ceiling I feel tiny. In the Rococo room I would like to have a chat.”",
+      "a": "the two rooms have different aims",
+      "no": {
+       "one of the rooms is not art": "claim-sneer",
+       "most people feel the same there": "claim-gloss"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Rococo is the opposite of Baroque.”",
+      "a": "half right: it also kept things, such as curves",
+      "no": {
+       "quite right: they have nothing in common": "claim-gloss",
+       "quite wrong: it is only bad Baroque": "claim-sneer"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A guide leads people through a salon and speaks only about “good taste.”",
+      "a": "Who paid, and with what money?",
+      "no": {
+       "Which wall is the ugliest one here?": "claim-sneer",
+       "Was life not lovely in those days?": "claim-gloss"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "People from Asia are drawn on a teapot of 1750, all with tiny parasols. The painter had never been there.",
+      "a": "what Europe dreamed about Asia",
+      "no": {
+       "how people in China lived": "claim-gloss",
+       "that the painter was no good": "claim-sneer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A style that began in Paris is found in Portugal, Prussia and Russia by 1760.",
+      "a": "by prints, artists and marriages",
+      "no": {
+       "by itself, for it is so beautiful": "claim-gloss",
+       "by force, for people disliked it": "claim-sneer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your friend says, “I find it kitschy.”",
+      "a": "a judgment, for which one can give reasons",
+      "no": {
+       "a fact that has been proved long ago": "claim-sneer",
+       "a mistake, for old art is good": "claim-gloss"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-room-and-its-bill",
+   "can": "room",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a music room",
+      "m": "sugar trade with the colonies",
+      "n": "shells, a violin, reeds"
+     },
+     {
+      "r": "a room for reading aloud",
+      "m": "the rent of forty villages",
+      "n": "leaves, a feather, a snail"
+     },
+     {
+      "r": "a small church by the road",
+      "m": "the coins of pilgrims, and a monastery",
+      "n": "clouds, ears of wheat, roses"
+     },
+     {
+      "r": "a tea room",
+      "m": "trade with silk and porcelain",
+      "n": "tea leaves, a parrot, bamboo"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "plan on paper: {r} | the money comes from: {m}",
+   "ask": "draw a wall with a door and a mirror; no two corners alike | choose three pale colors and one metal | take forms from nature: {n}; let one of them climb over the edge | hide a small joke in it | now write the bill: who carved, who gilded, who scrubbed the floor? where did the money come from, and who had to work for it without being asked? | write a label of three sentences that does justice to both: the beauty and the bill",
+   "watch": [
+    {
+     "see": "your two halves are the same",
+     "means": "that is the classical way",
+     "next": "let one leaf grow over to the other side"
+    },
+    {
+     "see": "the bill has only one name on it",
+     "means": "nobody builds a room alone",
+     "next": "add three trades"
+    },
+    {
+     "see": "your label mentions the enslaved people or the farmers in half a sentence",
+     "means": "they are easily overlooked",
+     "next": "give them a full sentence with a verb"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-critic-and-a-friend",
+   "can": "quarrel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a mirror frame with shells, reeds and a dragon",
+      "a": "“A ridiculous jumble!”",
+      "b": "“It makes me smile each morning. What is wrong with that?”",
+      "k": "the critic asks for order and sense, the friend for joy; both use a measure of their own"
+     },
+     {
+      "w": "a painting of a party in a park",
+      "a": "“Idle people! Let him paint those who work.”",
+      "b": "“He shows how they hope and hesitate. That is more than a party.”",
+      "k": "the critic judges whom one sees, the friend how it is done; one can hold both"
+     },
+     {
+      "w": "a bright church in the country, full of plaster leaves",
+      "a": "“One prays here as if in a ballroom.”",
+      "b": "“Those who come on foot from far away find a bit of heaven here.”",
+      "k": "the critic wants seriousness, the friend thinks of the pilgrims; ask those who prayed there"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the work: {w} | a critic: {a} | a friend of the style: {b}",
+   "ask": "which measure does each of them use? finish the sentence: art should ... | write one more sentence for each, as strong as you can | compare: {k} | what would both have to admit? | write your own judgment with a reason that can be seen in the work | what else would you want to know: who paid, who made it, who was not let in?",
+   "watch": [
+    {
+     "see": "one of the two sounds stupid in your version",
+     "means": "then the dispute is not fair",
+     "next": "give this one the best argument"
+    },
+    {
+     "see": "you write that taste cannot be argued about",
+     "means": "one cannot prove it, but one can give reasons",
+     "next": "find one that another person could check"
+    },
+    {
+     "see": "you change your mind while writing",
+     "means": "that happens in good arguments",
+     "next": "write down what did it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

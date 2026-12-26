@@ -1,0 +1,266 @@
+{
+ "title": "Acceleration and velocity",
+ "intro": "You are learning how fast a velocity changes and which way it changes. You calculate it, compare directions and test claims.",
+ "errors": {
+  "takes-the-end-for-the-change": {
+   "means": "You may have used the last value as if it were the change.",
+   "next": "Subtract the start from the end first."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although each second adds to the velocity.",
+   "next": "Ask how much is gained in one second, and for how many seconds."
+  },
+  "multiplies-the-start-too": {
+   "means": "You may have multiplied the start velocity by the seconds too.",
+   "next": "Work out the gain first. Then add the start once."
+  },
+  "forgets-the-start": {
+   "means": "You may have left out what was there at the start.",
+   "next": "Start with the first number, then add the change."
+  },
+  "subtracts-instead": {
+   "means": "You may have taken one number from the other.",
+   "next": "Ask how many times the loss per second fits into the velocity."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say in words what is shared out over what."
+  },
+  "ignores-the-direction": {
+   "means": "You may have left the directions out.",
+   "next": "Choose one direction as plus. Give the other one a minus."
+  },
+  "thinks-falling-speed-is-fixed": {
+   "means": "You may think a falling thing keeps one speed of 10 m/s.",
+   "next": "It gains 10 m/s each second. How fast is it after two seconds?"
+  },
+  "counts-the-way-down-too": {
+   "means": "You may have counted the way down as well.",
+   "next": "Stop at the top, where the velocity is 0."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "dir-as-s": {
+   "means": "A high speed or the word “forward” can make it seem like the same way.",
+   "next": "Ask whether it is getting faster at this moment."
+  },
+  "dir-as-o": {
+   "means": "Braking or falling can sound like something that works against.",
+   "next": "Ask whether it is getting slower at this moment."
+  },
+  "dir-as-z": {
+   "means": "A steady speed, or zero speed for a moment, can look like no change.",
+   "next": "Ask whether the speed or the direction is changing."
+  },
+  "dir-as-q": {
+   "means": "A curve or a ring in the story can suggest turning.",
+   "next": "Ask whether the direction of the motion changes."
+  }
+ },
+ "tasks": {
+  "start-plus-gain": {
+   "title": "Start plus gain",
+   "about": "Each expression gives a velocity in m/s. x is the time in seconds. The number in front of x is the acceleration in m/s². The number at the end is the velocity at the start. A minus there means it first moved backward. Type the number only."
+  },
+  "slope-is-acceleration": {
+   "title": "Slope of a velocity table",
+   "about": "In each table, x is the time in seconds and y is the velocity in m/s. The slope is the acceleration in m/s². A negative slope means the velocity goes down. A time below zero lies before the watch was started. Type the number only."
+  },
+  "meters-per-second-each-second": {
+   "title": "Meters per second, each second",
+   "about": "This checks that you can work out an acceleration, a velocity or a time."
+  },
+  "velocity-and-acceleration": {
+   "title": "Which way does it point?",
+   "about": "This checks that you can compare the direction of an acceleration with the direction of the velocity."
+  },
+  "ramp-of-lines": {
+   "title": "Marks on a ramp",
+   "materials": "a board or strip of stiff card at least 1 m long, or two such strips side by side as a groove; a soft or light ball or a marble; books; tape; a phone or a clock that counts seconds",
+   "setup": "Build the ramp with {a}.\nMark the start. Let the ball go without a push.\nCatch it with a rolled towel at the foot.",
+   "say": "1. Play a beat of one tick each second. Mark where the ball is at each tick.\n2. Measure the gaps between the marks. Do they grow?\n3. What does a growing gap tell you about the velocity?\n4. Answer this: {q} Guess first, then try it five times.\n5. Draw time along the bottom and distance up the side. Is it straight or curved?",
+   "watch": [
+    {
+     "see": "If the gaps are equal:",
+     "means": "The slope may be too flat, or the marks were late.",
+     "next": "Raise the ramp a little and try again."
+    },
+    {
+     "see": "If you say that the acceleration grows because the speed grows:",
+     "means": "On an even slope the velocity gains about the same each second.",
+     "next": "Compare the gains from gap to gap."
+    },
+    {
+     "see": "If you say that the velocity grows while the gain per second stays:",
+     "means": "You are holding the two apart.",
+     "next": "Predict the next gap before you measure it."
+    }
+   ],
+   "safety": "Keep the ramp low, on the floor or a table. Nobody walks where the ball rolls. A marble is a choking risk for a child under 3 or one who mouths things, so count it back.",
+   "values": {
+    "one thin book under the end": "one thin book under one end",
+    "two thin books under the end": "two thin books under one end",
+    "three thin books under the end": "three thin books under one end",
+    "does twice the time give twice the way?": "Does twice the time give twice the distance?",
+    "where is the velocity largest: at the top, in the middle, at the foot?": "Is the velocity largest at the top, in the middle or at the foot?",
+    "does the velocity or the acceleration grow on the way down?": "Which grows on the way down, the velocity or the acceleration?",
+    "what happens to the sign of the acceleration on the towel?": "With down the ramp as plus, what is the sign of the acceleration on the towel?",
+    "does the heavier ball need clearly less time?": "Does the heavier ball need clearly less time?",
+    "two thin books, and a towel over the lower half": "two thin books under one end and a towel over the lower half",
+    "two thin books, and a slightly heavier ball if you have one": "two thin books under one end, and also a slightly heavier ball if you have one"
+   }
+  },
+  "mend-the-motion-sentence": {
+   "title": "Mend the sentence",
+   "materials": "paper and pencil; a coin",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write the claim anew, so that it always holds.\n5. Move a coin on the table to act out your case. Say the velocity at each second.",
+   "watch": [
+    {
+     "see": "If you find a case but no numbers:",
+     "means": "Numbers make it certain.",
+     "next": "Take whole seconds and easy velocities."
+    },
+    {
+     "see": "If you call every minus braking:",
+     "means": "The sign only names a direction.",
+     "next": "Draw the velocity arrow and the change arrow."
+    },
+    {
+     "see": "If you give a case and the mended sentence:",
+     "means": "The rule and its limits are clear to you.",
+     "next": "Find a case where the velocity is zero and the acceleration is not."
+    }
+   ],
+   "values": {
+    "braking and turning change the velocity too: from 10 m/s to 4 m/s in 2 seconds is (4 − 10) / 2 = −3 m/s²": "Braking and turning change the velocity too. From 10 m/s to 4 m/s in 2 seconds is (4 − 10) ÷ 2 = −3 m/s².",
+    "only if the velocity is plus; from −4 m/s to −10 m/s in 2 seconds is (−10 + 4) / 2 = −3 m/s², and it gets faster": "That holds only if the velocity is plus. From −4 m/s to −10 m/s in 2 seconds is (−10 + 4) ÷ 2 = −3 m/s². It gets faster.",
+    "then it would hang there; the velocity still changes by 10 m/s each second": "Then the ball would hang there. Its velocity still changes by 10 m/s each second.",
+    "a car at a steady 30 m/s has 0; one that goes from 0 to 6 m/s in 2 seconds has 3 m/s²": "A car at a steady 30 m/s has 0. A car that goes from 0 to 6 m/s in 2 seconds has 3 m/s².",
+    "the change counts: 30 − 10 = 20, and 20 / 4 = 5 m/s²": "The change counts: 30 − 10 = 20, and 20 ÷ 4 = 5 m/s².",
+    "Acceleration means getting faster.": "Acceleration means getting faster.",
+    "A minus sign means getting slower.": "A minus sign means getting slower.",
+    "At the top of a throw nothing accelerates, since the ball stands still.": "At the top of a throw nothing accelerates, since the ball stands still.",
+    "The faster car has the larger acceleration.": "The faster car has the larger acceleration.",
+    "It went from 10 to 30 m/s in 4 seconds, so a = 30 / 4 = 7.5 m/s².": "It went from 10 to 30 m/s in 4 seconds, so a = 30 / 4 = 7.5 m/s²."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i1.why": "The change is 12 − 4 = 8 m/s. Each second gets 8 ÷ 4 = 2 m/s².",
+  "num.i2": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i2.why": "The change is 25 − 10 = 15 m/s. Each second gets 15 ÷ 5 = 3 m/s².",
+  "num.i3": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i3.why": "The change is 20 − 2 = 18 m/s. Each second gets 18 ÷ 6 = 3 m/s².",
+  "num.i4": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i4.why": "The change is 9 − 6 = 3 m/s. Each second gets 3 ÷ 2 = 1.5 m/s².",
+  "num.i5": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i5.why": "Each second adds 3 m/s, so 3 × 4 = 12 m/s.",
+  "num.i6": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i6.why": "Each second adds 2 m/s, so 2 × 7 = 14 m/s.",
+  "num.i7": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i7.why": "Each second adds 0.5 m/s, so 0.5 × 8 = 4 m/s.",
+  "num.i8": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i8.why": "Each second adds 4 m/s, so 4 × 5 = 20 m/s.",
+  "num.i9": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i9.why": "It gains 2 × 3 = 6 m/s. So it goes 5 + 6 = 11 m/s.",
+  "num.i10": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i10.why": "It gains 1.5 × 2 = 3 m/s. So it goes 4 + 3 = 7 m/s.",
+  "num.i11": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i11.why": "It gains 0.5 × 4 = 2 m/s. So it goes 6 + 2 = 8 m/s.",
+  "num.i12": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i12.why": "It gains 3 × 3 = 9 m/s. So it goes 3 + 9 = 12 m/s.",
+  "num.i13": "How long does it take to stop? Tap one. Then tap the check mark.",
+  "num.i13.why": "It loses the same amount each second, so 20 ÷ 5 = 4 seconds.",
+  "num.i14": "How long does it take to stop? Tap one. Then tap the check mark.",
+  "num.i14.why": "It loses the same amount each second, so 12 ÷ 4 = 3 seconds.",
+  "num.i15": "How long does it take to stop? Tap one. Then tap the check mark.",
+  "num.i15.why": "It loses the same amount each second, so 30 ÷ 6 = 5 seconds.",
+  "num.i16": "How long does it take to stop? Tap one. Then tap the check mark.",
+  "num.i16.why": "It loses the same amount each second, so 9 ÷ 2 = 4.5 seconds.",
+  "num.i17": "What is its acceleration? Tap one. Then tap the check mark.",
+  "num.i17.why": "The change is 5 − 15 = −10 m/s. So −10 ÷ 5 = −2 m/s².",
+  "num.i18": "What is its acceleration? Tap one. Then tap the check mark.",
+  "num.i18.why": "The change is 4 − 12 = −8 m/s. So −8 ÷ 2 = −4 m/s².",
+  "num.i19": "What is its acceleration? Tap one. Then tap the check mark.",
+  "num.i19.why": "The change is 14 − 20 = −6 m/s. So −6 ÷ 3 = −2 m/s².",
+  "num.i20": "What is its acceleration? Tap one. Then tap the check mark.",
+  "num.i20.why": "The change is 0 − 8 = −8 m/s. So −8 ÷ 4 = −2 m/s².",
+  "num.i21": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i21.why": "It gains 10 m/s each second, so 10 × 3 = 30 m/s.",
+  "num.i22": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i22.why": "It gains 10 m/s each second, so 10 × 5 = 50 m/s.",
+  "num.i23": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i23.why": "It gains 10 m/s each second, so 10 × 1.5 = 15 m/s.",
+  "num.i24": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i24.why": "It gains 10 m/s each second, so 10 × 4 = 40 m/s.",
+  "num.i25": "How long does it rise? Tap one. Then tap the check mark.",
+  "num.i25.why": "It loses 10 m/s each second, so 20 ÷ 10 = 2 seconds.",
+  "num.i26": "How long does it rise? Tap one. Then tap the check mark.",
+  "num.i26.why": "It loses 10 m/s each second, so 35 ÷ 10 = 3.5 seconds.",
+  "num.i27": "How long does it rise? Tap one. Then tap the check mark.",
+  "num.i27.why": "It loses 10 m/s each second, so 8 ÷ 10 = 0.8 seconds.",
+  "num.i28": "How long does it rise? Tap one. Then tap the check mark.",
+  "num.i28.why": "It loses 10 m/s each second, so 50 ÷ 10 = 5 seconds.",
+  "num.i29": "How large is the acceleration during the bounce? Tap one. Then tap the check mark.",
+  "num.i29.why": "From −5 to +5 is a change of 10 m/s. So 10 ÷ 0.1 = 100 m/s².",
+  "num.i30": "How large is the acceleration during the bounce? Tap one. Then tap the check mark.",
+  "num.i30.why": "From −4 to +4 is a change of 8 m/s. So 8 ÷ 0.2 = 40 m/s².",
+  "num.i31": "How large is the acceleration during the bounce? Tap one. Then tap the check mark.",
+  "num.i31.why": "From −3 to +3 is a change of 6 m/s. So 6 ÷ 0.5 = 12 m/s².",
+  "num.i32": "How large is the acceleration during the bounce? Tap one. Then tap the check mark.",
+  "num.i32.why": "From −10 to +10 is a change of 20 m/s. So 20 ÷ 0.4 = 50 m/s².",
+  "dir.s": "Every item has its own reason.",
+  "dir.r1": "The velocity grows, so velocity and change both point forward.",
+  "dir.r2": "It falls and gets faster, so both point downward.",
+  "dir.r3": "It moves forward, and each second adds forward velocity.",
+  "dir.r4": "It gets faster along the slope, so both point down the slope.",
+  "dir.r5": "It moves left and gains speed, so the change points left too.",
+  "dir.r6": "It moves backward and gains speed, so both point backward.",
+  "dir.r7": "Both signs are minus, so both point the same way and it gets faster.",
+  "dir.r8": "It moves up and gets faster, so both point up.",
+  "dir.o": "Every item has its own reason.",
+  "dir.r9": "The velocity shrinks, so the change points against the motion.",
+  "dir.r10": "It moves up, and gravity changes the velocity downward.",
+  "dir.r11": "It gets slower, so the change points backward.",
+  "dir.r12": "It moves forward, but its velocity changes backward.",
+  "dir.r13": "The signs differ, so the two point opposite ways.",
+  "dir.r14": "The signs differ, so it moves in the minus direction and slows.",
+  "dir.r15": "It moves up, but the change points down.",
+  "dir.r16": "It rises and gets slower, so the change points down.",
+  "dir.z": "Every item has its own reason.",
+  "dir.r17": "It is fast, but neither speed nor direction changes.",
+  "dir.r18": "The velocity is zero, and it stays zero.",
+  "dir.r19": "The velocity is large, but it does not change.",
+  "dir.r20": "It moves straight and steadily, so nothing about the velocity changes.",
+  "dir.r21": "The speed and the direction of the belt both stay the same.",
+  "dir.r22": "The velocity is the same at each of the three seconds.",
+  "dir.r23": "While the speed is steady on a straight way, nothing changes.",
+  "dir.r24": "Speed and direction both stay, so the velocity stays.",
+  "dir.q": "Every item has its own reason.",
+  "dir.r25": "The speed stays, but the direction changes.",
+  "dir.r26": "Its direction changes all the time as it goes round.",
+  "dir.r27": "The arrow of its velocity turns with it.",
+  "dir.r28": "Turning changes the velocity, even at one steady speed.",
+  "dir.r29": "The speed number stays, but the direction changes.",
+  "dir.r30": "It is small and slow, but it still turns.",
+  "dir.r31": "Its direction changes, so its velocity changes.",
+  "dir.r32": "Only the direction changes, and that counts as a change.",
+  "dir": "How does the acceleration point, compared with the velocity? Tap one. Then tap the check mark."
+ }
+}

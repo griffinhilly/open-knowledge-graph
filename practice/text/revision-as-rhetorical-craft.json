@@ -1,0 +1,203 @@
+{
+ "title": "Revising for your reader",
+ "intro": "You are learning to revise by asking what your text does to the person who reads it, not only whether it has mistakes.",
+ "errors": {
+  "move-as-p": {
+   "means": "You may have thought something was moved because the order of words looks different.",
+   "next": "Are the same facts there, only in another place?"
+  },
+  "move-as-a": {
+   "means": "You may have thought a missing answer was added because the new version seems clearer.",
+   "next": "Is there a fact now that was not there before?"
+  },
+  "move-as-c": {
+   "means": "You may have thought something was cut because the new version sounds tighter.",
+   "next": "Is anything gone, with nothing in its place?"
+  },
+  "move-as-v": {
+   "means": "You may have thought a judgment became a fact because the new version is livelier.",
+   "next": "Which judging word went out, and what came in for it?"
+  },
+  "asks-what-is-there": {
+   "means": "You may have asked for something that the text already says.",
+   "next": "Read the text again as this reader."
+  },
+  "asks-from-another-chair": {
+   "means": "You may have asked what another reader would ask.",
+   "next": "What does this person want to do after reading?"
+  }
+ },
+ "tasks": {
+  "what-did-the-change-do": {
+   "title": "What did the change do?",
+   "about": "This checks that you can name what a revision does for the reader."
+  },
+  "what-does-this-reader-ask": {
+   "title": "What does this reader ask?",
+   "about": "This checks that you can see the question a certain reader is left with."
+  },
+  "one-fact-two-readers": {
+   "title": "One note, two readers",
+   "materials": "paper and a pencil",
+   "setup": "Invented notes: {n}.\nTwo readers: {r}",
+   "say": "For each reader, write the first question they will have.\nWrite a text of three to five sentences for reader 1, with the answer to that question first.\nWithout looking at it, do the same for reader 2.\nLay them side by side. What stands first? What did you leave out? Which word did you change?\nUnderline the last sentence of each. Does it leave the reader with something to do or to know?\nCheck three marks: the first sentence answers the first question, no fact has grown or shrunk and at least two things differ, and you can say why.",
+   "watch": [
+    {
+     "see": "If both texts are nearly the same:",
+     "means": "You wrote for yourself twice.",
+     "next": "Ask what reader 2 does tomorrow morning."
+    },
+    {
+     "see": "If the text for the younger or newer reader sounds babyish:",
+     "means": "Easy is not childish.",
+     "next": "Use short sentences and real facts."
+    },
+    {
+     "see": "If one text has a fact that the notes do not have:",
+     "means": "You filled a gap.",
+     "next": "Cut it, or mark it as a guess."
+    },
+    {
+     "see": "If you left out a key fact for one reader:",
+     "means": "Leaving out is a choice.",
+     "next": "Ask whether this reader would feel misled."
+    }
+   ],
+   "values": {
+    "the pond in the park has no more frogs; last year there were about 40; since spring a pipe leads water from the parking lot into it": "The pond in the park has no more frogs; last year there were about 40; since spring a pipe leads water from the parking lot into it",
+    "the school library lends out games now; two weeks; if a piece is lost, bring a new one; 25 games so far": "The school library lends out games now; two weeks; if a piece is lost, bring a new one; 25 games so far",
+    "the old bridge will be closed for six weeks from May 2; the way round takes ten minutes; the wood is rotten in two places": "The old bridge will be closed for six weeks from May 2; the way round takes ten minutes; the wood is rotten in two places",
+    "the town’s gardener / pupils of eight": "\nReader 1: the town’s gardener\nReader 2: pupils of eight",
+    "a new pupil who speaks little English / the principal, who paid for the games": "\nReader 1: a new pupil who speaks little English\nReader 2: the principal, who paid for the games",
+    "somebody who crosses it every morning / a newspaper reader in another town": "\nReader 1: somebody who crosses it every morning\nReader 2: a newspaper reader in another town"
+   }
+  },
+  "dig-out-the-best-line": {
+   "title": "Dig out the best line",
+   "materials": "paper and a pencil",
+   "setup": "Take {t}",
+   "say": "Read it as somebody who has never heard of you. Mark the one line you would tell a friend about.\nWrite in one sentence why this line.\nPut it at the beginning or at the very end of a new version.\nThrow out every sentence it does not need.\nAdd two facts that a reader now wants to know. In an invented draft you may invent them.\nCheck three marks: the marked line stands first or last, no empty word such as “nice,” “many” or “important” is left and, read aloud, you look up at the best place.",
+   "watch": [
+    {
+     "see": "If you chose the first sentence of the draft:",
+     "means": "It is seldom the strongest.",
+     "next": "Look for a line that could only be about this street or this uncle."
+    },
+    {
+     "see": "If your new version is much shorter:",
+     "means": "That is good.",
+     "next": "Check that it is clear who, where and when."
+    },
+    {
+     "see": "If you wanted to keep a sentence because it was hard work:",
+     "means": "Everybody knows that feeling.",
+     "next": "Move it to a sheet for later."
+    },
+    {
+     "see": "If you find no strong line:",
+     "means": "Then it is still in your head.",
+     "next": "Ask yourself, “And then?”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "move": "Compare before and after. What did the change do for the reader? Tap one. Then tap the check mark.",
+  "move.p": "The main thing now stands first or last",
+  "move.a": "A missing fact was added",
+  "move.c": "Fewer words, and nothing is lost",
+  "move.v": "A judging word became a fact",
+  "move.p1": "The closing now stands at the end, where it weighs most.",
+  "move.p2": "The finding has a short sentence of its own at the front.",
+  "move.p3": "The frogs come first now.",
+  "move.p4": "The violin waits for the last place.",
+  "move.p5": "The date now stands beside the request, before the reason.",
+  "move.p6": "“We won” now comes as the last stroke.",
+  "move.p7": "The key stands at the end, after a pause.",
+  "move.p8": "The verdict stands last now.",
+  "move.a1": "When and where exactly? Now the reader knows.",
+  "move.a2": "What for? That was the open question.",
+  "move.a3": "How long? The click tells.",
+  "move.a4": "Why should he be able to? Now it is said.",
+  "move.a5": "Until when? The reader can plan now.",
+  "move.a6": "Why? The reason was missing.",
+  "move.a7": "How? The colon brings the answer.",
+  "move.a8": "Which side? The stranger needs to know.",
+  "move.c1": "To a reader from the class the number is no news.",
+  "move.c2": "The announcement told nothing.",
+  "move.c3": "The run-up is gone.",
+  "move.c4": "The same thing was said twice.",
+  "move.c5": "“In size” and “in shape” added nothing.",
+  "move.c6": "On a note at the door the greeting is not needed.",
+  "move.c7": "“Is” already says that it is now.",
+  "move.c8": "“In my opinion” and “I think” say one thing.",
+  "move.v1": "“Cold” became something one can see.",
+  "move.v2": "“Many” became a number.",
+  "move.v3": "The feeling became a sound and a movement.",
+  "move.v4": "The verdict became a picture.",
+  "move.v5": "“Long” became an hour.",
+  "move.v6": "“Careful” became something he does.",
+  "move.v7": "“Dull” became something one could film.",
+  "move.v8": "“Bad state” became one thing to look at.",
+  "ask.i1": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i1.why": "The singer has to find the place.",
+  "ask.i2": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i2.why": "Without a number nobody can call.",
+  "ask.i3": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i3.why": "Builders need the materials.",
+  "ask.i4": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i4.why": "The long time explains why nobody knows him.",
+  "ask.i5": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i5.why": "Times and heat are what a beginner lacks.",
+  "ask.i6": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i6.why": "The caretaker looks into a calendar.",
+  "ask.i7": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i7.why": "“Better” means nothing without a measure.",
+  "ask.i8": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i8.why": "A count without place and time cannot be used.",
+  "ask.i9": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i9.why": "The sign does not work for this reader.",
+  "ask.i10": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i10.why": "“Great” gives no picture.",
+  "ask.i11": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i11.why": "The teacher needs a date.",
+  "ask.i12": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i12.why": "A child wants to do or hear something.",
+  "ask.i13": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i13.why": "The same line, another chair: the historian wants the proof.",
+  "ask.i14": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i14.why": "The first minute worries a newcomer most.",
+  "ask.i15": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i15.why": "The advice does not help this person.",
+  "ask.i16": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i16.why": "Two readings can only be compared by lines.",
+  "ask.i17": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i17.why": "The packer wants to know how warm.",
+  "ask.i18": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i18.why": "The customer may want to come once more.",
+  "ask.i19": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i19.why": "Whoever missed it knows nothing yet.",
+  "ask.i20": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i20.why": "A treasurer needs the numbers.",
+  "ask.i21": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i21.why": "The line raises an expectation.",
+  "ask.i22": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i22.why": "“As before” only helps those who were there.",
+  "ask.i23": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i23.why": "The note forgot this guest.",
+  "ask.i24": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i24.why": "The guitarist wants to try it out.",
+  "ask.i25": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i25.why": "For this reader the line is about the part.",
+  "ask.i26": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i26.why": "“In no time” does not help; the hard step does.",
+  "ask.i27": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i27.why": "“A little” cannot be planned.",
+  "ask.i28": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i28.why": "This friend looks for one thing.",
+  "ask.i29": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i29.why": "A rope needs a length.",
+  "ask.i30": "This text goes to this reader. What will the reader ask first? Tap one. Then tap the check mark.",
+  "ask.i30.why": "An answer needs the point."
+ }
+}

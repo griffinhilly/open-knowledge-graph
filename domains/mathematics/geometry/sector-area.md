@@ -18,62 +18,97 @@ status: validated
 # Sector Area
 
 ## Core Idea
-A sector is the "pie slice" region bounded by two radii and an arc. The area of a sector with central angle theta degrees in a circle of radius r is (theta/360) * pi * r^2. Like arc length, sector area is a proportional part of the total circle area. The relationship between arc length and sector area parallels the relationship between circumference and area.
+A sector is a slice of a circle, made of two radii and the arc between them. It is the same part of the circle as its angle is of 360°. So area = (angle/360) × πr². The crust is a length and uses 2πr. The slice is an area and uses πr².
 
 ## How It's Best Learned
-Derive by proportional reasoning: the sector is the same fraction of the circle's area as the central angle is of 360. Practice computing sector areas. Give compound problems involving sectors and triangles (e.g., area of a segment = sector area minus triangle area).
+1. Fold a paper circle twice. Each of the four sectors has 90° and a quarter of the area.
+2. Ask which part you have: angle ÷ 360.
+3. Find the whole area, πr². If you know the diameter, halve it first.
+4. Take that part. With r = 6 and 120°, a third of 36π is 12π, about 37.7 with π ≈ 3.14.
+5. Write square units.
+6. Go backward too. An area of 10π out of 100π is a tenth, so the angle is 36°.
+
+If you are stuck, say aloud “crust or slice?”, and then “which part?”
 
 ## Common Misconceptions
-- Confusing sector (the region) with arc (the curve).
-- Using diameter instead of radius in pi*r^2.
-- Confusing the arc length formula with the sector area formula.
-- Forgetting to convert to a fraction of 360 when the angle is given.
+- “(60/360) × 2πr is the slice.” That is the crust. The slice uses πr².
+- “Twice the radius, twice the slice.” Four times, for the same angle.
+- “6² is 12.” It is 6 × 6 = 36.
+- “With the arc I know the area.” You need the radius too: area = arc × radius ÷ 2.
+- “The circle is 12 across, so its area is 144π.” The radius is 6, so it is 36π.
 
 ## Questions
 
 ```yaml
-- question: "A sector has central angle 90° in a circle of radius 4. What is its area?"
+- question: "A sector has a radius of 4 cm and an angle of 90°. How large is it?"
   type: multiple-choice
   options:
-    - "2π — using (90/360) times 2π times 4"
-    - "4π — using (90/360) times π times 4²"
-    - "8π — using (90/360) times π times 8"
-    - "π — using (90/360) times π times 4"
+    - "2π square cm"
+    - "4π square cm"
+    - "16π square cm"
+    - "8π square cm"
   answer: 1
-  explanation: "Sector area = (θ/360) × πr² = (90/360) × π × 16 = 4π. Option A is the arc length formula, not sector area — a classic confusion. Arc length uses one factor of r (circumference = 2πr); area uses r² because area is two-dimensional. Option C uses diameter (8) instead of radius (4). Option D drops the squaring of r."
+  explanation: "It is a quarter of 16π. The number 2π belongs to the arc, 16π is the whole circle, and 8π is half of it."
 
-- question: "A sector is cut from a circle of radius 6 with a central angle of 120°. A second sector is cut from a circle of radius 12 with the same 120° angle. How does the second sector's area compare to the first?"
+- question: "Two sectors have an angle of 120°. One radius is 6 cm, the other 12 cm. How do the areas compare?"
   type: multiple-choice
   options:
-    - "It is twice as large, because the radius doubled"
-    - "It is four times as large, because area scales with r²"
-    - "It is the same, because both have 120° angles"
-    - "It is six times as large, because 12/6 = 2 and 120/360 doubles"
-  answer: 1
-  explanation: "Sector area = (θ/360) × πr². The angle fraction stays the same (120/360 = 1/3), so the area ratio is entirely determined by r²: (12)²/(6)² = 144/36 = 4. The sector area is four times larger. This illustrates why area formulas have r² — doubling a linear dimension multiplies area by 2² = 4, not by 2."
+    - "The larger one has twice the area."
+    - "Both have the same area, a third."
+    - "The larger one has 6 times the area."
+    - "The larger one has 4 times the area."
+  answer: 3
+  explanation: "The areas are 12π and 48π square cm. The radius doubles, so r² becomes 4 times as large."
 
-- question: "A sector and an arc with the same central angle and radius always have a proportional relationship: as the central angle doubles, both the arc length and sector area double."
+- question: "If the angle of a sector doubles and the radius stays, its area and its arc both double."
   type: true-false
   answer: true
-  explanation: "Both arc length (θ/360 × 2πr) and sector area (θ/360 × πr²) are linear functions of θ, so doubling the angle doubles both. This proportionality is the core insight — sector area and arc length are both just proportional fractions of their respective whole-circle measurements, with the fraction determined entirely by θ/360."
+  explanation: "Both are the same part, angle/360, of the whole. Twice the angle means twice the part of the same circle."
 
-- question: "If you know the arc length of a sector, you can compute its area using only that arc length value and nothing else."
+- question: "The length of its arc alone tells you the area of a sector."
   type: true-false
   answer: false
-  explanation: "Arc length L = (θ/360) × 2πr and sector area A = (θ/360) × πr². To convert between them you need the radius r, because A = (L × r) / 2. With only the arc length, you cannot determine the area — two sectors with the same arc length but different radii have different areas. The radius carries additional information that arc length alone does not."
+  explanation: "You need the radius too: area = arc × radius ÷ 2. An arc of 10 cm fits a long thin slice and a short wide one."
 
-- question: "Why does the sector area formula use r² while the arc length formula uses only r? What does this reflect about the nature of each quantity?"
+- question: "Why does the area of a sector use r², but its arc only r?"
   type: short-answer
-  answer: "Arc length is a one-dimensional measurement (length along a curve), so it scales with r the same way circumference scales with radius. Sector area is a two-dimensional measurement (a filled region), so it scales with r² the same way the full circle's area scales with r². The extra factor of r reflects the step from one dimension to two — every point of the radius contributes to both the width and depth of the region."
-  explanation: "This distinction is fundamental to dimensional analysis. Lengths scale linearly with size; areas scale as the square; volumes as the cube. The arc length formula (θ/360 × 2πr) and the sector area formula (θ/360 × πr²) are parallel — both multiply the whole-circle measurement by θ/360 — but the whole-circle measurements themselves differ by a factor of r because circumference is 1D and area is 2D."
+  answer: "The arc is a length: a part of the way around, 2πr. The sector is an area: a part of the whole area, πr². For an area two lengths are multiplied."
+  explanation: "Twice the radius makes the arc twice as long and the area four times as large."
 ```
 
 ## Explainer
 
-You already know two things about circles: arc length tells you how long a curved piece of the boundary is, and central angles measure how wide the "opening" of that arc is. A **sector** adds a new element — it's the filled-in region, the entire "pie slice" bounded by two radii and the arc between them. Sector area asks not "how long is the crust?" but "how much pie is on the plate?"
+Which is more, a quarter of a small pizza or a twelfth of a large one? You can calculate it.
 
-The key insight is proportional reasoning, the same reasoning you used for arc length. A full circle has area πr². A sector with central angle θ (in degrees) is just the fraction θ/360 of the full circle — the same fraction you used for arc length. So sector area = (θ/360) · πr². Notice the parallel: arc length = (θ/360) · 2πr, and sector area = (θ/360) · πr². Both are just proportional parts of their respective whole-circle measurements. If the angle is 90°, you get a quarter of the circle; if it's 180°, a semicircle; if it's 60°, one-sixth of the circle, and so on.
+A **sector** is a slice of a circle: two radii and the arc between them. The arc is its crust. The slice itself is an area. A whole circle has the area πr², where r is the radius. A sector is the part angle ÷ 360 of it:
 
-The common misconceptions all trace back to mixing up the two formulas. Arc length involves the circumference 2πr (one factor of r), while sector area involves the full area πr² (two factors of r). The extra factor of r comes from the fact that area is two-dimensional while length is one-dimensional. A concrete check: a sector with θ = 60° in a circle of radius 3 has arc length (60/360)(2π·3) = π, and area (60/360)(π·9) = 3π/2. Notice the units reinforce the dimension: arc length is in the same unit as r, while area is in square units.
+sector area = (angle/360) × πr²
 
-One elegant application extends this: the **area of a circular segment** (the region between a chord and its arc) equals the sector area minus the area of the triangle formed by the two radii and the chord. So sectors aren't just an isolated formula — they're a building block for more complex area calculations. When you encounter radian measure later, the sector formula becomes even cleaner: area = (1/2)r²θ, where θ is in radians, which is one reason radians are the "natural" unit for circle problems.
+**Worked example.** The small pizza has a radius of 10 cm, and its slice has 90°.
+
+- The part is 90/360 = 1/4.
+- The area is 1/4 × 100π = 25π, about 78.5 square cm with π ≈ 3.14.
+
+The large pizza has a radius of 20 cm, and its slice has 30°.
+
+- The part is 30/360 = 1/12.
+- The area is 1/12 × 400π = 100/3 π, about 104.7 square cm.
+
+The slice of the large pizza is larger, although its angle is only a third of 90°.
+
+Keep slice and crust apart. Take r = 6 and 60°.
+
+- The arc is 1/6 × 12π = 2π cm.
+- The area is 1/6 × 36π = 6π square cm.
+
+There is a second way to the area.
+
+- The sector is (angle/360) × π × r × r.
+- The arc is (angle/360) × 2 × π × r.
+- So half of the arc is (angle/360) × π × r.
+- Times r, that gives the sector.
+- So sector area = arc × radius ÷ 2, for every angle and radius.
+
+It also looks right. Cut a slice into very thin slices. Lay them side by side, tip up, tip down. You get nearly a rectangle, half the arc long and one radius high.
+
+One more piece has its own name. A straight line joins the two ends of the arc, the **chord**. The part between chord and arc is a **segment**. Find it as sector minus triangle. With r = 4 and 90°, that is 4π − 8, about 4.6.

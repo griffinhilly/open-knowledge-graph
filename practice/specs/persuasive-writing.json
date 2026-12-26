@@ -1,0 +1,859 @@
+{
+ "topic": "persuasive-writing",
+ "learner": "self",
+ "understand": {
+  "aim": "a persuasive text wants somebody to do or decide something; an argumentative school essay wants to show that a claim holds; the two overlap",
+  "ask": "say what you want: who is to do what, by when; and it must be something this reader can do",
+  "doubt": "think of the first doubt that this reader has, and answer it with a fact, a plan or a cost",
+  "loud": "louder words and more exclamation marks answer no doubt",
+  "fair": "feelings may come in if they belong to the matter; facts must be right; no threats and no tricks",
+  "reader": "another reader has another doubt, so the text changes"
+ },
+ "can": {
+  "ask": {
+   "claim": "recognize",
+   "does": "judges whether a request can be acted on by its reader"
+  },
+  "doubt": {
+   "claim": "transfer",
+   "does": "answers the doubt that the reader has"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a short persuasive text for one reader"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "changes a text for a second reader"
+  }
+ },
+ "errors": {
+  "ask-as-d": {
+   "looks": "finds it clear",
+   "suggests": "it sounds firm",
+   "next": "what will this reader do tomorrow because of this sentence?"
+  },
+  "ask-as-v": {
+   "looks": "finds no act",
+   "suggests": "it sounds friendly or grand",
+   "next": "is there a verb that one can carry out: write, move, lend, open?"
+  },
+  "ask-as-x": {
+   "looks": "says that this reader cannot do it",
+   "suggests": "it is a lot to ask",
+   "next": "who has the key, the money or the say in this matter?"
+  },
+  "only-louder": {
+   "looks": "says the wish again, only louder",
+   "suggests": "force feels like strength",
+   "next": "does the reader now know anything new?"
+  },
+  "answers-another-doubt": {
+   "looks": "answers a doubt that this reader does not have",
+   "suggests": "it is a good point as such",
+   "next": "read the doubt again: money, time, work, or fairness?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-the-reader-do-it",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ask",
+    "groups": {
+     "d": "Yes: this reader knows what to do and can do it",
+     "v": "No: it is only a wish, and no act is named",
+     "x": "No: an act is named, but this reader cannot do it"
+    },
+    "items": [
+     {
+      "t": "To the librarian: “Please save the new comic for me until Friday.”",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the librarian: “Libraries are the heart of a town.”",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the librarian: “Please keep the city pool open until nine.”",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the bus company: “Let the last bus leave at nine and not at eight on Fridays.”",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the bus company: “It is time for a new way of thinking about buses.”",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the bus company: “Please give us less homework on Fridays.”",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the neighbors: “Bring a chair and a plate to the yard on Saturday at five.”",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the neighbors: “May our street become a better place for all who live here and all who visit.”",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the neighbors: “Lower the entrance fee of the city pool.”",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the parents: “Lend us a tent for the night of June 4.”",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the parents: “Please help us, for together we can reach so much.”",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the parents: “Give the class two more days to hand in the essay.”",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the class: “Write on this sheet by Friday which book you want to read.”",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the class: “Please let reading mean more to all of us, today and in all the years to come.”",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the class: “Please raise the pay of our crossing guard.”",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the shop owner: “Please turn the sign so that one can read it from the bus stop.”",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the shop owner: “A shop is more than a shop.”",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the shop owner: “Move the bus stop to the other side of the street.”",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To my grandmother: “Tell me the story of the boat, and I will write it down.”",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To my grandmother: “Memories are the gold of life.”",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To my grandmother: “Have the old harbor opened to the public again.”",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the coach: “Let us try the short warm-up for two weeks.”",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the coach: “We should all stand together more.”",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the coach: “Please change the rule on offside for the league.”",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the town council: “Set up two benches on the path by the river.”",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the town council: “Please do not forget the many people who like to walk.”",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the town council: “Please have the author write a second part of the book.”",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     },
+     {
+      "t": "To the editor: “Please print a correction: the fair is on May 9, not on May 6.”",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "v": "ask-as-v",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the editor: “Newspapers carry a heavy responsibility, and the readers of this town know it well.”",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "d": "ask-as-d",
+       "x": "ask-as-x"
+      }
+     },
+     {
+      "t": "To the editor: “Please hold the fair on May 6 after all.”",
+      "g": "x",
+      "w": "x10",
+      "e": {
+       "d": "ask-as-d",
+       "v": "ask-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "answer-the-doubt",
+   "can": "doubt",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doubt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want to paint a wall of the clubhouse. The leader: “The smell will bother the others.”",
+      "a": "We would paint on Sunday, when nobody is here.",
+      "no": {
+       "A painted wall is the best idea that anybody has ever had!": "only-louder",
+       "The paint would cost the club nothing at all.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want to paint a wall of the clubhouse. The leader: “Who will clean up after you?”",
+      "a": "Two of us will stay and wash the floor.",
+      "no": {
+       "We really, really and truly need this wall!": "only-louder",
+       "The smell will be gone by Monday.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want a later bus. The company: “Nobody would take it.”",
+      "a": "On our list, 34 people say that they would.",
+      "no": {
+       "A later bus is absolutely necessary for us all!": "only-louder",
+       "The driver could make up for the hour on Mondays.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want a later bus. The company: “Our drivers have to get home, too.”",
+      "a": "One driver has offered to start an hour later.",
+      "no": {
+       "Without this bus, everything will fall apart!": "only-louder",
+       "Forty people would take it every Friday.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want a class trip to the mill. The teacher: “It costs too much.”",
+      "a": "The mill lets school classes in free.",
+      "no": {
+       "It would be simply the greatest trip in the world!": "only-louder",
+       "We could be back by three o’clock.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You want a class trip to the mill. The teacher: “We would miss math.”",
+      "a": "We could go on Thursday, when there is no math.",
+      "no": {
+       "Please, please, please say yes to this trip!": "only-louder",
+       "The mill lets school classes in free.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You want to borrow your aunt’s tent. She: “Last time it came back wet.”",
+      "a": "I will dry it on the balcony for two days first.",
+      "no": {
+       "I have to have this tent, I really do!": "only-louder",
+       "We will camp only in Sam’s own garden.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You want to borrow your aunt’s tent. She: “I need it myself in July.”",
+      "a": "You will have it back by the end of June.",
+      "no": {
+       "No other tent will do, only yours!": "only-louder",
+       "This time I will dry it well before I ever roll it up.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want a quiet hour in the club. Others: “Then we cannot play music.”",
+      "a": "From five to six, it would be quiet only in the small room.",
+      "no": {
+       "A quiet hour is a must, and that is that!": "only-louder",
+       "The quiet hour would not cost the youth club one single cent.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want a quiet hour in the club. The leader: “Would anybody come?”",
+      "a": "In our trial last week, eleven people came.",
+      "no": {
+       "Everybody in the whole world needs quiet!": "only-louder",
+       "Music could still be played in the big room.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want your class to read one long book. A classmate: “What if I hate it?”",
+      "a": "We vote after 50 pages on whether to go on.",
+      "no": {
+       "It is a wonderful, wonderful, wonderful book!": "only-louder",
+       "The town library has as many as 26 copies of it.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want your class to read one long book. The teacher: “We do not have enough copies.”",
+      "a": "The library would lend us 26 of them.",
+      "no": {
+       "That book has to be read, there is no other way!": "only-louder",
+       "After 50 pages we could vote on it.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You want to keep a photo in the paper. The editor: “It is too dark to print.”",
+      "a": "I have a second one, taken at noon.",
+      "no": {
+       "My photo must be printed at any price!": "only-louder",
+       "Everybody in the photo has agreed to it.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want to keep a photo in the paper. The editor: “Did those people agree to it?”",
+      "a": "All four have signed that they agree.",
+      "no": {
+       "There has never been a finer photo than this!": "only-louder",
+       "I could send you a brighter one.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want a bench by the gate. The principal: “It will be broken in a week.”",
+      "a": "The one by the gym has stood there for six years.",
+      "no": {
+       "We want a bench more than anything!": "only-louder",
+       "A kind carpenter in our town would build it for us for free.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You want a bench by the gate. The principal: “There is no money for it.”",
+      "a": "A carpenter in town would give us one.",
+      "no": {
+       "A school without a bench is no school at all!": "only-louder",
+       "It would stand well out of everybody’s way.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want your brother to swap rooms. He: “Yours is colder.”",
+      "a": "You can have my thick wool blanket for it.",
+      "no": {
+       "I must have your room, I simply must!": "only-louder",
+       "My room is much larger than yours.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want your brother to swap rooms. He: “Moving all of it is so much work.”",
+      "a": "I will carry everything on Saturday.",
+      "no": {
+       "Say yes, say yes, just say yes already!": "only-louder",
+       "My room gets the sun in the morning.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want the choir to sing a new song. The leader: “It is too hard.”",
+      "a": "We have already learned the first page by ourselves.",
+      "no": {
+       "It is a thousand times better than the old one!": "only-louder",
+       "The notes for it can be had for free.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You want the choir to sing a new song. The leader: “We have no notes for it.”",
+      "a": "The library has them and will lend them to us.",
+      "no": {
+       "We are tired of the old songs, so tired!": "only-louder",
+       "The first page is quite easy to sing.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want a table for lost things. The caretaker: “Then I will have to guard it.”",
+      "a": "Each class would take turns to look after it for one week.",
+      "no": {
+       "A school needs such a table, without a doubt!": "only-louder",
+       "The table would stand under the stairs.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want a table for lost things. The caretaker: “There is no room in the hall.”",
+      "a": "It would fit under the stairs; I have measured it.",
+      "no": {
+       "It cannot go on without a table!": "only-louder",
+       "Each class would take turns to look after it for one week.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want to interview the baker. She: “I have no time.”",
+      "a": "I have five questions, and we can talk while you work.",
+      "no": {
+       "I have to talk to you, it is so important!": "only-louder",
+       "I will show you the text before it is printed.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want to interview the baker. She: “They will print nonsense about me.”",
+      "a": "You will get to read the text before anybody else.",
+      "no": {
+       "Nobody could do this but you, truly nobody!": "only-louder",
+       "It will not take more than ten minutes of your time.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You want your team to train on another day. A player: “On Wednesday I have piano.”",
+      "a": "Then let us take Thursday, when all of us are free.",
+      "no": {
+       "Wednesday it simply must be, for Wednesday is so perfect!": "only-louder",
+       "The big sports field is completely empty on Wednesday.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You want your team to train on another day. The coach: “Is the field free then?”",
+      "a": "Yes, I asked: nobody has it on Thursday.",
+      "no": {
+       "We cannot go on like this for another week!": "only-louder",
+       "All the players have time on that day.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want your street to hold a party. A neighbor: “It will go on all night.”",
+      "a": "The music stops at nine, and it says so on the sheet.",
+      "no": {
+       "It will be the party of the century!": "only-louder",
+       "Everybody brings one dish, so it costs each house very little.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want your street to hold a party. A neighbor: “And if it rains?”",
+      "a": "Then we move into the garage at number 12.",
+      "no": {
+       "A street without a party is a sad street!": "only-louder",
+       "The music would stop at nine o’clock.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want a friend to try your board game. She: “It takes forever.”",
+      "a": "There is a short version; it takes 20 minutes.",
+      "no": {
+       "You have to play it, you simply have to!": "only-louder",
+       "You can learn the rules in no time at all.": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want a friend to try your board game. He: “I always lose at such games.”",
+      "a": "In this one we play together against the clock.",
+      "no": {
+       "It is the best, the very best, game of all!": "only-louder",
+       "A round takes only 20 minutes.": "answers-another-doubt"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-request-to-one-person",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "the head of a library",
+      "w": "one evening a month for reading aloud",
+      "d": "“But who will lock up?”"
+     },
+     {
+      "r": "a neighbor with a large garden",
+      "w": "to be allowed to set up a table with free seeds by the fence",
+      "d": "“But who will clean up?”"
+     },
+     {
+      "r": "your class",
+      "w": "to read one long book together in place of three short ones",
+      "d": "“But what if I do not like it?”"
+     },
+     {
+      "r": "the owner of a bakery",
+      "w": "a board by the door where people can pin up notices",
+      "d": "“But who will take down the old ones?”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you write to {r}; you want {w}",
+   "ask": "write the request first: who, what, by when | write three doubts this reader could have, each beginning with “But …”; one may be: {d} | choose the strongest and answer it with a fact, a plan or a small trial | write the text: why you are writing, the reason that matters to this reader, the answer to the doubt, the request | cross out every “very,” “absolutely” and exclamation mark, and see whether anything is lost | check three marks: the request names an act that this reader can do; the doubt is answered and not only mentioned; no sentence is a threat or untrue",
+   "watch": [
+    {
+     "see": "your reason is one that matters to you alone",
+     "means": "the reader asks, “What is it to me?”",
+     "next": "what does this reader care about?"
+    },
+    {
+     "see": "the request asks for a lot at once",
+     "means": "then “no” is easy",
+     "next": "make it a trial: two weeks, one table, one evening"
+    },
+    {
+     "see": "the doubt was stronger than your answer",
+     "means": "you have learned something",
+     "next": "change the request so that the doubt goes away"
+    },
+    {
+     "see": "you would like to send it",
+     "means": "if it is real, let an adult you trust read it first",
+     "next": "does it say anything private that need not be there?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-wish-two-readers",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a bench by the school gate",
+      "a": "the principal",
+      "b": "a carpenter in town"
+     },
+     {
+      "w": "a quiet hour in the youth club",
+      "a": "those who like it loud",
+      "b": "the woman who runs the club"
+     },
+     {
+      "w": "a play about the history of the town",
+      "a": "people over seventy",
+      "b": "your classmates"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a wish, invented: {w}; reader 1: {a}; reader 2: {b}",
+   "ask": "write for each reader: what do they care about? what is their first doubt? what can they do about it? | write three or four sentences to reader 1, ending with a request | write to reader 2; the wish is the same, but reason, answer and request are new | mark what is the same in both; the facts must be | exchange the two texts in your mind: which sentence would now sound wrong? | check three marks: each request is something that this reader can do; no fact changed from one text to the other; neither text says anything you would not want the other reader to see",
+   "watch": [
+    {
+     "see": "both texts are nearly the same",
+     "means": "you wrote to nobody in particular",
+     "next": "what would reader 2 ask first?"
+    },
+    {
+     "see": "you promised each one something else",
+     "means": "then one of them will be let down",
+     "next": "keep only what is true for both"
+    },
+    {
+     "see": "you flattered reader 1",
+     "means": "most people notice",
+     "next": "say a true thing that this reader has done"
+    },
+    {
+     "see": "for reader 2 there is no request",
+     "means": "what can they do?",
+     "next": "even “Tell me what stands in the way” is a request"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where to begin with which reader": "organizational-patterns-argument",
+  "honest and dishonest ways": "ethical-rhetoric-and-persuasion",
+  "the three appeals": "integrating-rhetorical-appeals",
+  "immigration as the example": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "https://digital.gov/guides/plain-language/writing",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "ask": "This is the request at the end of a text. Can its reader act on it? Tap one. Then tap the check mark.",
+  "ask.d": "an act is named, and this reader has it in hand",
+  "ask.v": "the reader may agree and still not know what to do",
+  "ask.x": "somebody else has to decide or do that",
+  "ask.d1": "Saving a book for a reader is a librarian’s work.",
+  "ask.v1": "Nobody is asked to do anything.",
+  "ask.x1": "A librarian does not decide about the pool.",
+  "ask.d2": "Day, time and act are named, and the company makes the timetable.",
+  "ask.v2": "Thinking in a new way is no act that one could check.",
+  "ask.x2": "Homework is up to the teachers.",
+  "ask.d3": "Everybody has a chair and a plate.",
+  "ask.v3": "It is a wish; nobody knows where to begin.",
+  "ask.x3": "The neighbors do not set the fee.",
+  "ask.d4": "Parents who have a tent can lend it.",
+  "ask.v4": "So much of what?",
+  "ask.x4": "The teacher sets the day, not the parents.",
+  "ask.d5": "Sheet, day and act are clear.",
+  "ask.v5": "One can nod and go on as before.",
+  "ask.x5": "Pupils do not pay the guard.",
+  "ask.d6": "It is the owner’s own sign.",
+  "ask.v6": "What the owner should do is left open.",
+  "ask.x6": "The stop does not belong to the shop.",
+  "ask.d7": "She knows the story and can tell it.",
+  "ask.v7": "A fine sentence without a request.",
+  "ask.x7": "She has no say over the harbor.",
+  "ask.d8": "The coach decides on it, and two weeks are a clear trial.",
+  "ask.v8": "By doing what?",
+  "ask.x8": "The league makes the rules, not the coach.",
+  "ask.d9": "Benches on the town’s path are the council’s matter.",
+  "ask.v9": "To remember them is not yet to do something.",
+  "ask.x9": "Only the author can do that.",
+  "ask.d10": "An editor can print it, and the words are there.",
+  "ask.v10": "True, perhaps, but nothing is asked for.",
+  "ask.x10": "The paper reports on the fair but does not hold it.",
+  "doubt.i1": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i1.why": "The doubt is about the smell.",
+  "doubt.i2": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i2.why": "The doubt is about work.",
+  "doubt.i3": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i3.why": "A list of names answers “nobody.”",
+  "doubt.i4": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i4.why": "The doubt is about the drivers and their hours.",
+  "doubt.i5": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i5.why": "Only the first one speaks about money.",
+  "doubt.i6": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i6.why": "The doubt is about the lost lesson.",
+  "doubt.i7": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i7.why": "She worries about the wet cloth.",
+  "doubt.i8": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i8.why": "The doubt is about the date.",
+  "doubt.i9": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i9.why": "With one room left for music, the doubt goes away.",
+  "doubt.i10": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i10.why": "A trial shows how many came.",
+  "doubt.i11": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i11.why": "The vote gives a way out.",
+  "doubt.i12": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i12.why": "The doubt is about copies.",
+  "doubt.i13": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i13.why": "A brighter photo takes care of “too dark.”",
+  "doubt.i14": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i14.why": "The question is whether they agreed.",
+  "doubt.i15": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i15.why": "Another bench that has lasted answers that fear.",
+  "doubt.i16": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i16.why": "A gift answers the question of money.",
+  "doubt.i17": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i17.why": "He asked about the cold and not about the size.",
+  "doubt.i18": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i18.why": "If you do the carrying, the work is no longer his.",
+  "doubt.i19": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i19.why": "What you can already sing answers “too hard.”",
+  "doubt.i20": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i20.why": "It is the notes that are missing.",
+  "doubt.i21": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i21.why": "He does not want one more job, and he would get none.",
+  "doubt.i22": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i22.why": "Measuring answers the question of room.",
+  "doubt.i23": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i23.why": "Short and during work: that suits her lack of time.",
+  "doubt.i24": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i24.why": "She fears mistakes, and reading it first helps.",
+  "doubt.i25": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i25.why": "The new day takes the piano lesson into account.",
+  "doubt.i26": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i26.why": "The question was about the field.",
+  "doubt.i27": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i27.why": "A fixed end answers “all night.”",
+  "doubt.i28": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i28.why": "For rain, there is a second place.",
+  "doubt.i29": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i29.why": "How long it takes is her worry, not how hard it is.",
+  "doubt.i30": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i30.why": "If all play together, nobody loses alone."
+ }
+}

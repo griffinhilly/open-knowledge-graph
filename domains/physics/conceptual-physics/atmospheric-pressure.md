@@ -20,25 +20,33 @@ status: validated
 # Atmospheric Pressure
 
 ## Core Idea
-Atmospheric pressure is the force exerted by the weight of air above us. At sea level, it is about 101,325 Pa (1 atmosphere). This pressure acts in all directions and decreases with altitude because there is less air above. We do not feel it because the pressure inside our bodies balances the external pressure. Atmospheric pressure can support a column of mercury about 760 mm tall, which is how barometers measure it.
+The air above you has weight, so it presses on everything. Near the sea it presses with about 10 newtons on each square centimeter, from every side. This is atmospheric pressure, about 101,000 pascals. Higher up there is less air above, so the pressure is lower. You do not feel it, because the inside of your body presses back equally hard.
 
 ## How It's Best Learned
-Watch a video of the collapsing can; do not do it at home (boiling water, steam and hot metal). Do this one instead: a grown-up rinses an empty thin plastic water bottle with warm tap water, not hot, empties it and screws the cap on tight. Then hold it under cold tap water: the air inside cools and shrinks, and the air outside pushes the sides in. Use a suction cup to feel how atmospheric pressure holds it to a smooth surface. Track barometer readings from a weather site or a digital or dial barometer over several days (never an old one with mercury in it) and correlate changes with weather.
+1. Fill a clear plastic cup under cold water. Turn it over and lift it, with the rim still under water. The water stays up.
+2. Draw the arrows of the air on the water in the tub.
+3. Lift the rim out. Air gets in, and the water falls.
+4. Watch the air pressure on a weather page for a week. Does it fall before rain or wind?
+5. In every story ask: where is the pressure lower, and which air pushes from the other side?
+6. Stuck? Forbid yourself the word “suck”.
+
+Empty the tub right after. An old barometer with mercury stays untouched, because mercury is poisonous.
 
 ## Common Misconceptions
-- We are not affected by atmospheric pressure. (Atmospheric pressure pushes on us with about 10 N per square centimeter, but we do not feel it because the pressure inside our body pushes back equally.)
-- Suction cups work by creating a vacuum that "sucks" onto surfaces. (Suction cups work because atmospheric pressure pushes them onto the surface after the air is squeezed out from underneath.)
-- Air is weightless. (Air has mass and weight. A room-sized volume of air can weigh hundreds of pounds, and its total weight above us creates atmospheric pressure.)
-- Atmospheric pressure is the same everywhere on Earth. (It varies with altitude, temperature, and weather. Mountain tops have lower pressure than sea level, and weather systems cause pressure to fluctuate.)
+- “A straw pulls the juice up.” You made the pressure in the straw lower, so the air on the juice pushes it up.
+- “Air weighs nothing.” One cubic meter near the ground has about 1.2 kilograms.
+- “Air presses only from above.” It presses on every surface, also from below.
+- “It is the same everywhere.” It falls with height and changes with the weather.
+- “We do not feel it, so it is weak.” It is strong, but balanced from inside.
 
 ## Questions
 
 ```yaml
-- question: "Why does atmospheric pressure decrease as you go higher in altitude?"
+- question: "Why is the air pressure lower on a mountain top?"
   type: multiple-choice
-  options: ["Because gravity is weaker", "Because there is less air above you pushing down", "Because the air moves faster at high altitude", "Because the temperature is lower"]
+  options: ["Gravity is far weaker up there", "Less air lies above to press down", "The wind blows harder up there", "The air is colder there than below"]
   answer: 1
-  explanation: "Atmospheric pressure is caused by the weight of the air column above you. At higher altitude, there is less air above, so the weight — and therefore the pressure — is lower."
+  explanation: "Pressure comes from the weight of the air above. Gravity is only a tiny bit weaker on a mountain. Wind and cold change the pressure a little, but they are not the reason."
 
 - question: "A suction cup sticks to a wall because atmospheric pressure pushes it against the surface."
   type: true-false
@@ -52,12 +60,27 @@ Watch a video of the collapsing can; do not do it at home (boiling water, steam 
 ```
 
 ## Explainer
-Right now, a column of air stretching from the ground all the way to the edge of space is sitting on top of you. That column has mass, and gravity pulls it downward, so it exerts a force on everything beneath it. This force per unit area is **atmospheric pressure**, and at sea level, it amounts to about **101,325 Pa** — roughly 10 newtons pushing on every square centimeter of your body.
+You live at the bottom of a sea of air. It reaches many kilometers up, and it has weight.
 
-To put that in perspective, the total force on a person with about 1.7 m² of body surface area is around 170,000 newtons — about 17 tons of force. So why are you not crushed? Because the air pressure inside your body — in your lungs, bloodstream, and tissues — pushes outward with equal force. The internal and external pressures balance, and you feel nothing. You only notice changes in atmospheric pressure, like the uncomfortable ear-popping feeling when an airplane climbs or descends.
+Near sea level, a column of air standing on 1 square centimeter weighs about 10 newtons. So the pressure there is about 10 N on each square centimeter. That is about 101,000 pascals, and it is called **atmospheric pressure**.
 
-**Altitude** has a dramatic effect on atmospheric pressure. At sea level, the full atmosphere is above you. At the top of Mount Everest (about 8,800 m), roughly two-thirds of the atmosphere is below you, and the pressure is only about one-third of sea level pressure. This is why climbers need supplemental oxygen — lower pressure means fewer air molecules per breath. In space, just above the atmosphere, the pressure drops to essentially zero.
+The air presses in all directions, because its tiny particles fly in all directions. It presses down on a table top and up on its underside.
 
-Scientists measure atmospheric pressure with a **barometer**. The first barometer, invented by Evangelista Torricelli in 1643, was a tube of mercury inverted in a bowl. (Mercury is poisonous, also its vapor; nobody copies this, and an old barometer stays untouched.) Atmospheric pressure pushes down on the mercury in the bowl, forcing it up the tube. At sea level, the mercury rises about **760 mm** — this is why pressure is sometimes given in "millimeters of mercury" (mmHg). Weather forecasters use barometers because changes in atmospheric pressure indicate changing weather: falling pressure often signals approaching storms, while rising pressure suggests fair weather.
+Why is nothing crushed? There is air on both sides of most things. In your body, fluids press back.
 
-Atmospheric pressure has countless practical consequences. Drinking through a straw works because you reduce the air pressure inside the straw by sucking, and the greater atmospheric pressure on the drink's surface pushes liquid up into the lower-pressure straw. Vacuum cleaners work on the same principle — the motor reduces internal pressure, and atmospheric pressure pushes air (carrying dirt) into the machine. Understanding atmospheric pressure reveals that many things we attribute to "suction" are actually the atmosphere doing the pushing.
+**A worked example.** A suction cup covers 20 cm². You press it onto a smooth tile and squeeze most of the air out.
+
+1. Outside, air presses with 10 N on each square centimeter.
+2. Under the cup, say, only 2 N on each square centimeter are left.
+3. The difference is 10 − 2 = 8 N/cm².
+4. So 8 × 20 = 160 N hold the cup on.
+
+A scratch lets air in. Then the difference is 0, and the cup falls.
+
+**Drinking** with a straw works the same way. You lower the pressure in the straw. The air on the drink pushes it up.
+
+**Height** matters. Near the ground the pressure falls by about 12 pascals for each meter you go up. On Mount Everest it is only roughly a third of the pressure at sea level. So each breath brings less oxygen.
+
+A **barometer** measures the pressure. In the 1600s the Italian scientist Torricelli used a tube of mercury. Near sea level the air holds up about 760 millimeters of it. Mercury is poisonous, so nobody copies this. With water the column would be about 10 meters high.
+
+**Weather.** Falling pressure often means wind and rain. Rising pressure often means fair weather.

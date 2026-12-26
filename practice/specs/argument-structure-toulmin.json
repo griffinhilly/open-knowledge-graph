@@ -1,0 +1,913 @@
+{
+ "topic": "argument-structure-toulmin",
+ "learner": "self",
+ "understand": {
+  "six": "a model by Stephen Toulmin names six parts: claim (what you want to show), grounds (your facts), warrant (the rule that lets one go from the facts to the claim), backing (what supports the rule), qualifier (how sure, how often), rebuttal (when it would not hold)",
+  "warrant": "the warrant is often left unsaid; to find it, write: “Whenever … , then …” or “I may go from this fact to this claim, because in general …”",
+  "attack": "an argument can fail although its facts are true: when the warrant is wrong",
+  "backing": "grounds speak of this case; backing speaks for the rule",
+  "qualifier": "“probably,” “in most cases,” “at this time of year”",
+  "rebuttal": "a rebuttal names an exception, “unless …”; it makes an argument more honest",
+  "all": "not every argument needs all six on paper; say the warrant aloud where readers may doubt it",
+  "name": "for Toulmin “rebuttal” is an exception to one’s own claim; elsewhere it can mean an answer to an opponent"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the job of a sentence in an argument"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "finds the rule that closes the gap, or the exception that opens it"
+  },
+  "doubt": {
+   "claim": "produce",
+   "does": "states and attacks a doubtful warrant"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "builds an argument with all six parts"
+  }
+ },
+ "errors": {
+  "takes-it-for-the-rule": {
+   "looks": "takes the sentence for the warrant",
+   "suggests": "it sounds general or explains something",
+   "next": "Does it say “whenever this, then that”? Does it lead from the facts to the claim?"
+  },
+  "takes-it-for-backing": {
+   "looks": "takes the sentence for backing",
+   "suggests": "it supports something",
+   "next": "What does it support: the general rule, or something else?"
+  },
+  "takes-it-for-a-qualifier": {
+   "looks": "takes the sentence for a qualifier",
+   "suggests": "it makes the claim smaller",
+   "next": "Does it say how sure one is? Or does it name a case in which the claim fails?"
+  },
+  "takes-it-for-a-rebuttal": {
+   "looks": "takes the sentence for a rebuttal",
+   "suggests": "it speaks of something else that can be so",
+   "next": "Is there an “unless” or “except when” in it?"
+  },
+  "repeats-facts": {
+   "looks": "chooses one more fact instead of the rule",
+   "suggests": "more facts seem to help",
+   "next": "Ask how one gets from the facts to the claim; a further fact does not say it."
+  },
+  "takes-a-rule-that-does-not-fit": {
+   "looks": "chooses a rule that leads elsewhere",
+   "suggests": "it is true and general",
+   "next": "Put it between fact and claim and read aloud: does the claim follow?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "w": "Warrant: the rule that leads from the facts to the claim",
+     "b": "Backing: what supports the rule",
+     "u": "Qualifier: how sure or how often",
+     "r": "Rebuttal: when it would not hold"
+    },
+    "items": [
+     {
+      "t": "Facts: the street is wet. Claim: it has rained. Third: When it rains, streets get wet, and little else makes a whole street wet.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the street is wet. Claim: it has rained. Third: In a year of notes, the street was wet on 90 days, and on 88 of them it had rained.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the street is wet. Claim: it has rained. Third: This is very likely, though not certain.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the street is wet. Claim: it has rained. Third: It would be different if the street sweeper had just come by.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: the light is on. Claim: somebody is at home. Third: Whoever leaves this house last turns off the light.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the light is on. Claim: somebody is at home. Third: The family has kept this habit for years; the power bill shows it.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the light is on. Claim: somebody is at home. Third: I would bet nine to one on it.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the light is on. Claim: somebody is at home. Third: Unless the last one left in a hurry this morning.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: the milk smells sour. Claim: we should not use it. Third: Sour smell in fresh milk is a sign that it has gone bad.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the milk smells sour. Claim: we should not use it. Third: Certain tiny living things make acid from the sugar in milk, and that can be measured.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the milk smells sour. Claim: we should not use it. Third: I say this without any doubt.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the milk smells sour. Claim: we should not use it. Third: This does not apply if it is buttermilk, which should smell like that.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: two teams want the hall on Friday. Claim: the younger team gets it. Third: Whoever has to go to bed earlier should play earlier.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: two teams want the hall on Friday. Claim: the younger team gets it. Third: The club voted for the rule “younger ones first” in May.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: two teams want the hall on Friday. Claim: the younger team gets it. Third: At least that holds for the winter months.",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: two teams want the hall on Friday. Claim: the younger team gets it. Third: It is another matter if the older team has its final on that day.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: the bread was baked today. Claim: it will still be good tomorrow. Third: Bread of this kind stays soft for about three days.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the bread was baked today. Claim: it will still be good tomorrow. Third: The baker cut one loaf a day for a week and wrote down how each one was.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the bread was baked today. Claim: it will still be good tomorrow. Third: As a rule, in any case.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the bread was baked today. Claim: it will still be good tomorrow. Third: Not if somebody leaves it in a wet bag, of course.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: the tree has 60 rings. Claim: it is about 60 years old. Third: Trees here usually form one ring a year.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the tree has 60 rings. Claim: it is about 60 years old. Third: Of trees whose planting year is known, people have counted the rings and compared.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the tree has 60 rings. Claim: it is about 60 years old. Third: Give or take two years.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the tree has 60 rings. Claim: it is about 60 years old. Third: After a late frost, though, a tree can show an extra ring in one year.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: Ben is not answering. Claim: he is asleep. Third: Ben always answers within a minute when he is awake.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: Ben is not answering. Claim: he is asleep. Third: Look at our last fifty messages: in the daytime, none waited longer than a minute.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: Ben is not answering. Claim: he is asleep. Third: Presumably, at this hour.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: Ben is not answering. Claim: he is asleep. Third: That is, if his phone isn’t dead again.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     },
+     {
+      "t": "Facts: the store sells no more umbrellas today. Claim: many people were surprised by the rain. Third: Most people buy an umbrella only when they are caught without one.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the store sells no more umbrellas today. Claim: many people were surprised by the rain. Third: The store owner asks buyers why they are buying, and has done so for years.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "u": "takes-it-for-a-qualifier",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the store sells no more umbrellas today. Claim: many people were surprised by the rain. Third: So it seems, at least in this part of town.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "r": "takes-it-for-a-rebuttal"
+      }
+     },
+     {
+      "t": "Facts: the store sells no more umbrellas today. Claim: many people were surprised by the rain. Third: Then again, the store may have had only two umbrellas in the morning.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "w": "takes-it-for-the-rule",
+       "b": "takes-it-for-backing",
+       "u": "takes-it-for-a-qualifier"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "close-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Fact: “The cat is sitting in front of the empty bowl.” Claim: “The cat is hungry.”",
+      "a": "Our cat sits by the bowl only when it wants food.",
+      "no": {
+       "The bowl has been empty since eight o’clock.": "repeats-facts",
+       "Cats need much more sleep than people do.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Fact: “Lina has read the book twice.” Claim: “Lina likes it.”",
+      "a": "People seldom read a book twice that they do not like.",
+      "no": {
+       "Lina read it in May and once more in July.": "repeats-facts",
+       "People who read a lot often have a large vocabulary.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Fact: “Lina has read the book twice.” Claim: “Lina likes it.”",
+      "a": "She had to give a talk on it.",
+      "no": {
+       "She read it in the bathtub.": "repeats-facts",
+       "She also likes other books.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Fact: “The new path is shorter.” Claim: “We should take the new path.”",
+      "a": "The shorter way is the better one.",
+      "no": {
+       "The new path saves four minutes.": "repeats-facts",
+       "New things break less often than old ones.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Fact: “The team has won five times.” Claim: “It will win on Sunday.”",
+      "a": "Do five wins tell us anything about the next game?",
+      "no": {
+       "Were there really five wins, or only four of them?": "repeats-facts",
+       "Will the game on Sunday be played at home or away?": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Fact: “The team has won five times.” Claim: “It will win on Sunday.”",
+      "a": "It has a good chance.",
+      "no": {
+       "It has won five times.": "repeats-facts",
+       "It will win for certain, whoever comes.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Fact: “This word is not in my dictionary.” Claim: “This word does not exist.”",
+      "a": "“All words are in my dictionary”; no.",
+      "no": {
+       "“My dictionary has 900 pages”; yes.": "repeats-facts",
+       "“Dictionaries are put in order by the alphabet”; yes.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Fact: “The soup has been on the table for an hour.” Claim: “It is cold.”",
+      "a": "I measured it on three evenings.",
+      "no": {
+       "This soup is made from carrots.": "repeats-facts",
+       "Cold soup is popular in summer.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rule: “Whoever arrives first may choose.” Somebody asks, “Why should that be so?”",
+      "a": "backing",
+      "no": {
+       "another fact on who came first": "repeats-facts",
+       "a claim": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Someone gives ten facts in a row. You ask, “And why does that speak for your claim?”",
+      "a": "the warrant",
+      "no": {
+       "an eleventh fact": "repeats-facts",
+       "the title": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Fact: “All the seats are taken.” Claim: “The film is good.”",
+      "a": "The film was free for everyone today.",
+      "no": {
+       "The hall has two hundred seats.": "repeats-facts",
+       "The film is more than two hours long.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Fact: “The plant’s leaves hang down.” Claim: “It needs water.”",
+      "a": "Too much water can look the same.",
+      "no": {
+       "It has eleven leaves, and nine of them hang.": "repeats-facts",
+       "Plants also need light, air and earth.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fact: “My sister closed the door loudly.” Claim: “She is angry.” Rule: “Who closes doors loudly is angry.”",
+      "a": "put in “often,” for a draft can slam it, too",
+      "no": {
+       "find out how loud the door was": "repeats-facts",
+       "replace it with “Doors should be closed gently”": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“We should plant the hedge now, because it is October.”",
+      "a": "Hedges grow best when they are planted in fall.",
+      "no": {
+       "October has thirty-one days, and today is the ninth.": "repeats-facts",
+       "Hedges give birds a place to nest.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The same fact, two claims. “The bus was empty.” A: “We can cancel it.” B: “We should advertise it.”",
+      "a": "the rule that each of them adds unsaid",
+      "no": {
+       "the number of empty seats": "repeats-facts",
+       "the color and the age of the bus": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You read: “Honey is healthy, because it is natural.”",
+      "a": "Is everything natural healthy?",
+      "no": {
+       "Is honey really natural?": "repeats-facts",
+       "Is honey healthier than jam?": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“He must be from the coast; he knows so much about fish.”",
+      "a": "He could work at a fish market far from the sea.",
+      "no": {
+       "He knows forty kinds of fish by name.": "repeats-facts",
+       "The coast is a beautiful place to live.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want to persuade a reader who doubts your rule and not your facts.",
+      "a": "backing for the rule",
+      "no": {
+       "three more facts of the same kind": "repeats-facts",
+       "a claim that is still bigger": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A reader says, “I believe the rule. But is it true that the bridge is closed?”",
+      "a": "better grounds",
+      "no": {
+       "the rule once again": "repeats-facts",
+       "a rebuttal": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“It is always so that dogs bark at strangers. Rex barked, so a stranger is there.”",
+      "a": "Dogs bark for other reasons as well.",
+      "no": {
+       "Rex barked three times and not once.": "repeats-facts",
+       "Some strangers are friendly people.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Unless it rains, we’ll be at the lake at three.”",
+      "a": "the exception, called rebuttal",
+      "no": {
+       "a fact about the weather today": "repeats-facts",
+       "the rule that leads to the lake": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A writer states the claim first, the facts next, and the rule never. All readers nod.",
+      "a": "No, since all of them share the rule.",
+      "no": {
+       "Yes, there must be more facts then.": "repeats-facts",
+       "Yes, all six parts must always be there.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The claim is “The museum should open later.” Two facts: “Few come before ten” and “Many stand at the closed door at six.”",
+      "a": "A museum should be open when people come.",
+      "no": {
+       "A museum has visitors in the morning and evening.": "repeats-facts",
+       "A museum should show old and new things.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: “The museum should open later, since few come before ten.” Somebody answers, “But the guards’ last bus leaves at seven.”",
+      "a": "a case in which the claim may not hold",
+      "no": {
+       "a proof that few people come before ten": "repeats-facts",
+       "support for the rule about visitors": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: “The museum should open and close later.” You have learned that the guards’ last bus leaves at seven, and you take that in.",
+      "a": "The museum should open and close one hour later, if the guards still get their bus.",
+      "no": {
+       "The museum should open later, for few come before ten and many come at six.": "repeats-facts",
+       "The museum should close for good, since all of this is far too difficult.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“In most cases,” “at our school,” “as far as I know.”",
+      "a": "They tell how far a claim reaches.",
+      "no": {
+       "They are facts about our school.": "repeats-facts",
+       "They are rules that lead to a claim.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“My grandmother says that red sky in the evening means good weather.” She has written it down with the weather of the next day, for ten years.",
+      "a": "backing for her rule",
+      "no": {
+       "the claim about tomorrow": "repeats-facts",
+       "an exception to her rule": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Fact: “She has flour on her hands.” Claim: “She has been baking.”",
+      "a": "She has made pasta.",
+      "no": {
+       "Her hands are white.": "repeats-facts",
+       "Baking is fun.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You find the rule behind your own argument, and you do not believe it yourself.",
+      "a": "Look for a better reason or drop the claim.",
+      "no": {
+       "Add more facts until nobody asks about it.": "repeats-facts",
+       "Leave the rule out and hope for the best.": "takes-a-rule-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“The cake is gone, and Leo has crumbs on his sweater. So Leo ate it.” Leo’s sister wears the same sweater on some days.",
+      "a": "It opens an exception: the crumbs may be hers.",
+      "no": {
+       "It gives a second proof that Leo ate the cake.": "repeats-facts",
+       "It says that whoever has crumbs has eaten.": "takes-a-rule-that-does-not-fit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-the-hidden-rule",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“You’re tall, so you must be good at basketball.”",
+      "b": "“It was expensive, so it will last.”"
+     },
+     {
+      "a": "“Nobody has complained, so everyone is content.”",
+      "b": "“It has always been like this, so it is right.”"
+     },
+     {
+      "a": "“He didn’t look at me, so he is hiding something.”",
+      "b": "“She answered quickly, so she is sure.”"
+     },
+     {
+      "a": "“The line is long, so the ice cream must be good.”",
+      "b": "“It is written in a book, so it is true.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "two arguments: {a} and {b}",
+   "ask": "write for each: fact, claim, and the unsaid rule: “Whenever …, then …” | is the rule always true, often true or hardly ever? | find a case in which the fact is true and the claim is wrong | mend the argument in one of three ways: a more careful claim, a better rule, or another fact | write down an argument that you have heard at home or at school this week and look for its rule",
+   "watch": [
+    {
+     "see": "your rule only repeats the claim",
+     "means": "it speaks of this one case",
+     "next": "begin with “Whoever …” or “Whenever …”"
+    },
+    {
+     "see": "you attack the fact",
+     "means": "that is allowed, but here the step is meant",
+     "next": "take it that the fact is true"
+    },
+    {
+     "see": "you find no exception",
+     "means": "perhaps the rule is good",
+     "next": "ask what could lead to the same fact in another way"
+    },
+    {
+     "see": "after mending, the claim is much smaller",
+     "means": "then it was too big",
+     "next": "a small claim that holds is worth more"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "six-part-map",
+   "can": "map",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "our family should eat at the table once a week without phones",
+      "d": "whoever thinks that phones do not disturb"
+     },
+     {
+      "c": "one wall of the hallway should be free for drawings",
+      "d": "whoever has to clean the wall"
+     },
+     {
+      "c": "the smallest should be allowed to choose the game first",
+      "d": "whoever thinks that the oldest should choose"
+     },
+     {
+      "c": "homework should be given on Monday for the whole week",
+      "d": "whoever forgets things easily"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim: {c}; a doubting reader: {d}",
+   "ask": "write six lines: claim; grounds: two facts, invented ones labeled; warrant: “Whenever …”; backing: why can one trust the rule?; qualifier: how often or how sure?; rebuttal: “unless …” | which line will your doubting reader attack? make it stronger | write a paragraph out of the lines, in the order that suits this reader; you may leave one line unsaid | check: read only fact and claim: is the step clear without the rest? if not, the rule belongs in the paragraph",
+   "watch": [
+    {
+     "see": "backing and grounds are the same",
+     "means": "both support, but different things",
+     "next": "ask: does it speak of this case or of the rule?"
+    },
+    {
+     "see": "the “unless” destroys your claim",
+     "means": "then the claim is too big",
+     "next": "build the exception into it"
+    },
+    {
+     "see": "the paragraph sounds like a form",
+     "means": "the six words stand in it",
+     "next": "leave out the names of the parts and keep the thoughts"
+    },
+    {
+     "see": "you have no fact at all",
+     "means": "an opinion with a rule",
+     "next": "look for one thing that can be counted or seen"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "claim, evidence and explanation": "evidence-and-support",
+  "answers to an opponent": "counterargument-and-rebuttal",
+  "crime figures and wage laws": "taken off the page as live politics"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
+  "tree rings (one a year in climates with seasons; a second ring after a frost is possible), milk turning sour: common school knowledge, from memory",
+  "all other facts and figures invented"
+ ],
+ "lines": {
+  "part": "The facts and the claim are given. Which part is the third sentence?",
+  "part.w": "it says in general why such facts allow such a claim",
+  "part.b": "it gives a ground for trusting the rule, not a fact about this case",
+  "part.u": "it says how strongly the claim is meant",
+  "part.r": "it names a case in which the claim would fail although the facts are true",
+  "part.w1": "It leads from “wet” to “rain.”",
+  "part.b1": "The notes speak for the rule.",
+  "part.u1": "It gives the strength of the claim.",
+  "part.r1": "With the sweeper the street is wet without rain.",
+  "part.w2": "Light on means that not everybody is gone.",
+  "part.b2": "It supports the rule about the light.",
+  "part.u2": "Nine to one is a degree of sureness.",
+  "part.r2": "In a hurry the habit is forgotten.",
+  "part.w3": "From smell to “not use.”",
+  "part.b3": "It explains why the rule can be trusted.",
+  "part.u3": "“Without any doubt” gives the strength, here the full one.",
+  "part.r3": "An exception to the rule.",
+  "part.w4": "A rule about fairness leads to the claim.",
+  "part.b4": "The vote stands behind the rule.",
+  "part.u4": "The claim is limited in time.",
+  "part.r4": "The final would break the rule.",
+  "part.w5": "From “today” to “tomorrow.”",
+  "part.b5": "The test supports the rule of three days.",
+  "part.u5": "“As a rule” means mostly.",
+  "part.r5": "The wet bag is the case that spoils it.",
+  "part.w6": "From rings to years.",
+  "part.b6": "This is how one knows the rule.",
+  "part.u6": "It says how exact the claim is.",
+  "part.r6": "A case in which rings and years part.",
+  "part.w7": "No answer, so not awake.",
+  "part.b7": "The fifty messages support the rule about Ben.",
+  "part.u7": "“Presumably” makes it a careful guess.",
+  "part.r7": "A dead phone would explain the silence, too.",
+  "part.w8": "From sold umbrellas to surprise.",
+  "part.b8": "The answers support the rule on buying.",
+  "part.u8": "“Seems” and “this part of town” limit the claim.",
+  "part.r8": "With two umbrellas the fact says little.",
+  "gap.i1": "Which sentence closes the gap between fact and claim?",
+  "gap.i1.why": "It leads from sitting to hunger. The time is only one more fact.",
+  "gap.i2": "Which sentence closes the gap between fact and claim?",
+  "gap.i2.why": "Twice becomes “likes” only through this rule.",
+  "gap.i3": "Which case makes the rule fail?",
+  "gap.i3.why": "Then the second reading has another ground.",
+  "gap.i4": "Which unsaid rule stands behind this?",
+  "gap.i4.why": "If you say it aloud, you can doubt it: what if the longer way is prettier or safer?",
+  "gap.i5": "Which question goes for the warrant?",
+  "gap.i5.why": "The number can be right, and the step to Sunday can be wrong all the same.",
+  "gap.i6": "Which qualifier fits this fact?",
+  "gap.i6.why": "Five wins give hope, no certainty.",
+  "gap.i7": "Which rule would be needed, and is it true?",
+  "gap.i7.why": "The fact is right. The rule that is needed is false.",
+  "gap.i8": "What would be backing for the rule “Soup gets cold in an hour”?",
+  "gap.i8.why": "The three evenings speak for the rule, not for this one soup.",
+  "gap.i9": "What does this person want?",
+  "gap.i9.why": "The rule itself is in doubt and needs support.",
+  "gap.i10": "What are you asking for?",
+  "gap.i10.why": "Facts do not say by themselves what they are good for.",
+  "gap.i11": "Which exception is the strongest?",
+  "gap.i11.why": "Free seats fill up with a bad film, too.",
+  "gap.i12": "Which exception is worth knowing?",
+  "gap.i12.why": "Then the claim would lead to exactly the wrong step.",
+  "gap.i13": "What would you do with the rule?",
+  "gap.i13.why": "The rule holds often and not always, so the claim gets a “perhaps.”",
+  "gap.i14": "Which rule is missing?",
+  "gap.i14.why": "Without it a reader wonders what October has to do with it.",
+  "gap.i15": "What makes the difference?",
+  "gap.i15.why": "A thinks: what nobody uses can go. B thinks: what nobody knows, nobody uses.",
+  "gap.i16": "Which question goes for the rule?",
+  "gap.i16.why": "Many poisons are natural, too. So the rule does not hold.",
+  "gap.i17": "Which exception comes to mind?",
+  "gap.i17.why": "Knowing fish has more than one source.",
+  "gap.i18": "What do you add?",
+  "gap.i18.why": "More facts do not help if the step from them is in doubt.",
+  "gap.i19": "What does this reader need?",
+  "gap.i19.why": "The doubt is about the fact, so show where you know it from.",
+  "gap.i20": "Which weak spot does this argument have?",
+  "gap.i20.why": "From “strangers make dogs bark” it does not follow that each bark means a stranger.",
+  "gap.i21": "Which part is “unless it rains”?",
+  "gap.i21.why": "It says when the claim would no longer hold.",
+  "gap.i22": "Is that a mistake?",
+  "gap.i22.why": "A rule that nobody doubts may stay unsaid. For other readers it can be different.",
+  "gap.i23": "Which rule joins both facts with the claim?",
+  "gap.i23.why": "From the times of the visitors one gets to the opening hours.",
+  "gap.i24": "What is this answer for the argument? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The rule and the facts stay. But opening later has a limit.",
+  "gap.i25": "How does the claim read now? Tap one. Then tap the check mark.",
+  "gap.i25.why": "The exception has become a condition in the claim.",
+  "gap.i26": "What do these words have in common?",
+  "gap.i26.why": "They are qualifiers.",
+  "gap.i27": "What are the ten years of notes?",
+  "gap.i27.why": "The notes show how often the rule was right.",
+  "gap.i28": "Which other claim would the same fact support as well, with another rule?",
+  "gap.i28.why": "One fact can lead to several claims. The rule chooses.",
+  "gap.i29": "What now?",
+  "gap.i29.why": "That is what the model is for: it shows the weak spot before somebody else does.",
+  "gap.i30": "What does the sentence on the sister do?",
+  "gap.i30.why": "The fact stays, and the step to “Leo” becomes less sure."
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "title": "The height in a right triangle",
+ "intro": "You are learning what happens when a height cuts a right triangle in two.",
+ "errors": {
+  "adds-the-two": {
+   "means": "A geometric mean lies between the two numbers.",
+   "next": "Multiply the two numbers, then take the root."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or flipped drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot all hold together.",
+   "next": "Work out the last part and compare."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "These two parts do not belong together.",
+   "next": "Draw the triangles apart with the corners in matching order."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "takes-the-other-part": {
+   "means": "Each leg goes with the part of the hypotenuse that touches it.",
+   "next": "Point to the part that touches this leg."
+  },
+  "thinks-the-foot-is-the-middle": {
+   "means": "Only with equal legs does the height hit the middle.",
+   "next": "Ask which leg is shorter, since its part is shorter too."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  },
+  "uses-the-height-rule-for-a-leg": {
+   "means": "A leg needs the whole hypotenuse and the part beside it.",
+   "next": "Say whether you want the height or a leg."
+  }
+ },
+ "tasks": {
+  "height-from-two-parts": {
+   "title": "Height from two parts",
+   "about": "This checks that you can find the height from the two parts of the hypotenuse."
+  },
+  "the-third-side": {
+   "title": "The missing side",
+   "about": "This checks that you can work with the sides of right triangles."
+  },
+  "three-similar-triangles": {
+   "title": "Three similar triangles",
+   "about": "This checks that you can find legs, parts and heights and spot slips."
+  },
+  "cut-along-the-height": {
+   "title": "Cut along the height",
+   "materials": "two sheets of paper, a ruler, a pencil, round-tip scissors, a calculator",
+   "setup": "Mark {a} along the two edges of a sheet corner. Join the marks and cut the triangle off. Make a second one like it.",
+   "say": "1. On one, fold the longest side onto itself, with the crease through the right angle. Cut along this height.\n2. Lay all three triangles right angle on right angle. Flip one if needed. Which corners fit?\n3. Measure the height and the two parts. Check: {h}; {p}.\n4. Multiply the parts and take the root.\n5. How far off is the usual mean of the parts?\n6. Why are the pieces similar to the whole? Name two angles each.\n7. When would both means be equal?",
+   "watch": [
+    {
+     "see": "If your height seems to hit the middle:",
+     "means": "Only equal legs give the middle.",
+     "next": "Fold again, with the crease through the right angle."
+    },
+    {
+     "see": "If the corners do not fit:",
+     "means": "One piece must be flipped, not only turned.",
+     "next": "Put the right angles together first."
+    },
+    {
+     "see": "If your root is a few millimeters off the height:",
+     "means": "The fold and the cut are not exact.",
+     "next": "Measure the two parts again and check that they add up to {c}."
+    },
+    {
+     "see": "When your reason is a right angle and a shared angle:",
+     "means": "That is AA.",
+     "next": "Find the angle of one small piece that equals one in the other."
+    }
+   ],
+   "safety": "Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "gm.i1": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i1.why": "4 · 9 = 36, and √36 = 6.",
+  "gm.i2": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i2.why": "2 · 8 = 16, and √16 = 4.",
+  "gm.i3": "How long is AC? Tap one. Then tap the check mark.",
+  "gm.i3.why": "AC lies next to AD: 9 · 25 = 225 = 15².",
+  "gm.i4": "How long is BC? Tap one. Then tap the check mark.",
+  "gm.i4.why": "BC lies next to DB: 16 · 25 = 400 = 20².",
+  "gm.i5": "How long is DB? Tap one. Then tap the check mark.",
+  "gm.i5.why": "36 = 3 · DB, so DB = 12.",
+  "gm.i6": "How long is AC? Tap one. Then tap the check mark.",
+  "gm.i6.why": "AC² = 5 · 20 = 100.",
+  "gm.i7": "How long is AD? Tap one. Then tap the check mark.",
+  "gm.i7.why": "36 = 10 · AD.",
+  "gm.i8": "Which triangles are similar? Tap one. Then tap the check mark.",
+  "gm.i8.why": "Each small one shares an acute angle with ABC and has a right angle.",
+  "gm.i9": "Which two angles make ACD similar to ABC? Tap one. Then tap the check mark.",
+  "gm.i9.why": "A belongs to both. The right angles are at D and at C.",
+  "gm.i10": "How large is the angle DCB? Tap one. Then tap the check mark.",
+  "gm.i10.why": "In CBD the angle at B is 55°, so the one at C is 90 − 55 = 35.",
+  "gm.i11": "Where is D? Tap one. Then tap the check mark.",
+  "gm.i11.why": "Only with equal legs does the height hit the middle.",
+  "gm.i12": "Where is D? Tap one. Then tap the check mark.",
+  "gm.i12.why": "AC² = AB · AD, so the shorter leg has the shorter part.",
+  "gm.i13": "What is their geometric mean? Tap one. Then tap the check mark.",
+  "gm.i13.why": "√(4 · 9) = √36 = 6.",
+  "gm.i14": "What is their geometric mean? Tap one. Then tap the check mark.",
+  "gm.i14.why": "√25 = 5. For equal numbers both means are the same.",
+  "gm.i15": "Which mean is larger? Tap one. Then tap the check mark.",
+  "gm.i15.why": "√(1 · 100) = 10, and (1 + 100)/2 = 50.5.",
+  "gm.i16": "How long is its side? Tap one. Then tap the check mark.",
+  "gm.i16.why": "3 · 12 = 36 = 6². That is the geometric mean.",
+  "gm.i17": "Which is true? Tap one. Then tap the check mark.",
+  "gm.i17.why": "x · x = 2 · 18, so x = 6: from 2 to 6 is times 3, from 6 to 18 too.",
+  "gm.i18": "Does CD² = AD · DB hold for sure? Tap one. Then tap the check mark.",
+  "gm.i18.why": "The two parts have no right angle then, so AA fails.",
+  "gm.i19": "Is h² = p · q? Tap one. Then tap the check mark.",
+  "gm.i19.why": "With sides of 2 the parts are 1 and 1, but h² = 4 − 1 = 3.",
+  "gm.i20": "What do you know about the angle at C? Tap one. Then tap the check mark.",
+  "gm.i20.why": "AC² = 16 + 36 = 52 and BC² = 81 + 36 = 117. Together 169 = 13².",
+  "gm.i21": "Add AC² = AB · AD and BC² = AB · DB. What comes out? Tap one. Then tap the check mark.",
+  "gm.i21.why": "AB · AD + AB · DB = AB · (AD + DB) = AB · AB.",
+  "gm.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gm.i22.why": "√81 = 9.",
+  "gm.i23": "You look for the leg AC. What is wrong? Tap one. Then tap the check mark.",
+  "gm.i23.why": "The leg needs the whole hypotenuse: 4 + 5 = 9, and AC = 6.",
+  "gm.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gm.i24.why": "That is the usual mean. √(2 · 8) = 4.",
+  "gm.i25": "Which side of ABC belongs to AD? Tap one. Then tap the check mark.",
+  "gm.i25.why": "AD lies next to A and ends at the right angle. In ABC that is AC.",
+  "gm.i26": "Which angle of CBD equals the one at A? Tap one. Then tap the check mark.",
+  "gm.i26.why": "Both are 90° minus the angle at B.",
+  "gm.i27": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i27.why": "√(1 · 1) = 1. The legs are √2.",
+  "gm.i28": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i28.why": "5 · 20 = 100, and √100 = 10.",
+  "gm.i29": "How high do you get? Tap one. Then tap the check mark.",
+  "gm.i29.why": "The angle in a half circle is 90°, so h² = 2 · 8 = 16.",
+  "gm.i30": "When is CD the longest? Tap one. Then tap the check mark.",
+  "gm.i30.why": "For AB = 10: 5 · 5 = 25, but 4 · 6 = 24 and 1 · 9 = 9.",
+  "gm.i31": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i31.why": "CBD has its right angle at D: 100 − 64 = 36.",
+  "gm.i32": "AC is the shorter leg of ABC. How long is AB? Tap one. Then tap the check mark.",
+  "gm.i32.why": "In ACD shortest to longest is 3 to 5. AC = 5 is the shortest side of ABC: 5 · 5/3 = 25/3."
+ }
+}

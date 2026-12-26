@@ -1,0 +1,878 @@
+{
+ "topic": "synthesizing-multiple-sources",
+ "learner": "self",
+ "understand": {
+  "shift": "from one paragraph per source to one paragraph per idea; in it several sources speak",
+  "table": "a table helps: sources down the side, ideas across the top; fill each box with what this source says on this idea, or leave it empty",
+  "read": "read the table down a column: do they agree, differ, or is there only one voice? an empty column is a gap",
+  "open": "the first sentence of the paragraph says the idea in your own words; “Source A says” is no idea, and “there are many views” says nothing",
+  "cite": "each source is still named where you use it",
+  "fair": "the one that does not fit goes in as well"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "tells an idea from a list of sources and from empty words"
+  },
+  "table": {
+   "claim": "explain",
+   "does": "reads agreement, difference and gaps from a table of sources"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "turns sources into a table and a paragraph"
+  },
+  "undo": {
+   "claim": "transfer",
+   "does": "turns a row of summaries into a paragraph with an idea"
+  }
+ },
+ "errors": {
+  "open-as-i": {
+   "looks": "calls it an idea",
+   "suggests": "it sounds complete",
+   "next": "could you put “for” behind it and bring in two sources?"
+  },
+  "open-as-s": {
+   "looks": "says that it reports one source",
+   "suggests": "a name stands in it",
+   "next": "is the sentence about the matter, or about who wrote what?"
+  },
+  "open-as-e": {
+   "looks": "calls it empty",
+   "suggests": "it is short or general",
+   "next": "try it with another subject: does it still make sense?"
+  },
+  "more-than-the-table": {
+   "looks": "says something that the table does not hold",
+   "suggests": "it sounds likely",
+   "next": "put your finger on the box that shows it"
+  },
+  "only-one-row": {
+   "looks": "reads only one source, or turns two round",
+   "suggests": "one box caught your eye",
+   "next": "read the whole column, not only the first box"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-the-paragraph-open",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "open",
+    "groups": {
+     "i": "It gives an idea that the sources can then support",
+     "s": "It only announces or reports one source",
+     "e": "It is empty: it would fit any subject"
+    },
+    "items": [
+     {
+      "t": "Mail boats died out when the railroad reached the coast.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "In her book of 2011, Marta Senn writes about old lighthouses.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "There are many different opinions on this topic.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "What people miss about the old market is the talk, not the goods.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "The second source is an interview with a market woman.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "This is a very interesting and important question.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "Beavers changed the valley more than the farmers did.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Next I will look at what Professor Obi says about beavers.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Since the beginning of time, people have thought about this.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "The harbor grew only after the fog bell was put up.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Brandt’s article has twelve pages and deals with the harbor.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "As we can see, there are two sides to everything.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "Children in the mill towns learned to read later than those on the farms.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "The letters of Ida Quell are kept in Alder and were printed in 1960.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Experts agree on some points and disagree on others.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "Good referees talk more and whistle less.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "According to the website of the league, there are 300 referees.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Much has been written about this in books and online.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "The recipe came over the mountains with the salt traders.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "The recipe of cook A fills a whole page of the old book.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "In today’s world, food plays a big role in our lives.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "What looked like bad luck was mostly bad weather reports.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "My first source was written by a sailor in 1890.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "The subject has its good points and its bad points.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "Songs last longer when people can move to them.",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Kato’s study of work songs came out in a journal for music.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "To understand this better, one has to look at it more closely.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "The bridge was built for sheep and only later used by people.",
+      "g": "i",
+      "w": "i10",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "This report by the town begins with a photo of the bridge.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Different sources give us different information.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     },
+     {
+      "t": "Where streets are narrow, neighbors know more about one another.",
+      "g": "i",
+      "w": "i11",
+      "e": {
+       "s": "open-as-s",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "Wu says something similar in chapter four.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "i": "open-as-i",
+       "e": "open-as-e"
+      }
+     },
+     {
+      "t": "All in all, a lot has changed over the years.",
+      "g": "e",
+      "w": "e11",
+      "e": {
+       "i": "open-as-i",
+       "s": "open-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-table",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "table",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Camp\nA: price = cheap; noise = loud\nB: price = (empty); noise = loud\nC: price = cheap; noise = (empty)",
+      "a": "Two sources say that it is loud, and one is silent.",
+      "no": {
+       "C found the camp quiet and slept very well.": "more-than-the-table",
+       "Only one of them speaks about the noise; two are silent.": "only-one-row"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tram\nA: speed = slow; use = to meet friends\nB: speed = fast; use = to meet friends",
+      "a": "They differ on speed but agree on the use.",
+      "no": {
+       "People met there, but only because the tram was slow.": "more-than-the-table",
+       "Both of them call the tram slow and friendly.": "only-one-row"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Beavers\nA: water = more; trees = fewer\nB: water = more; trees = (empty)\nC: water = more; trees = more",
+      "a": "All three find that there is more water; on trees they differ.",
+      "no": {
+       "All find more water; it made the trees grow in all three places.": "more-than-the-table",
+       "All three find that there are fewer trees now than there were before.": "only-one-row"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Old bread\nA: price = (empty); taste = sour\nB: price = (empty); taste = sour",
+      "a": "Neither of them says what that bread cost.",
+      "no": {
+       "The bread was so cheap that nobody noted it.": "more-than-the-table",
+       "Only A has something to say about its taste.": "only-one-row"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Choir\nA: size = 40; mood = merry\nB: size = 38; mood = tense",
+      "a": "The sizes are close, but the moods are not.",
+      "no": {
+       "The sizes differ: two members left because the mood was tense.": "more-than-the-table",
+       "Both found the mood in the choir merry.": "only-one-row"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Well\nA: depth = 30 feet; water = clear\nB: depth = 90 feet; water = clear",
+      "a": "Both call the water clear, but the depths are far apart.",
+      "no": {
+       "Both call the water clear; somebody dug the well deeper.": "more-than-the-table",
+       "Both of them say that the well is 90 feet deep.": "only-one-row"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Garden\nA: pest = snails; help = toads\nB: pest = snails; help = beer\nC: pest = snails; help = toads",
+      "a": "All name snails; two of the three say that toads help.",
+      "no": {
+       "Toads are better than beer, as three tests show.": "more-than-the-table",
+       "All three of them count on toads against the snails.": "only-one-row"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Bell\nA: rings = each hour; since = 1700\nB: rings = at noon; since = 1700",
+      "a": "They agree on the year but not on when it rings.",
+      "no": {
+       "It once rang each hour and was later made quieter.": "more-than-the-table",
+       "They agree that the bell rings each hour of the day.": "only-one-row"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Hero\nA: brave = yes; honest = no\nB: brave = yes; honest = (empty)",
+      "a": "Both say that he is brave; only A judges his honesty.",
+      "no": {
+       "B thinks that he is honest but does not dare to say it.": "more-than-the-table",
+       "Both of them call him brave and dishonest.": "only-one-row"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lake\nA: fish = many; swimmers = none\nB: fish = few; swimmers = none",
+      "a": "Nobody swims there; on the fish they differ.",
+      "no": {
+       "Nobody swims there; they are afraid of the fish.": "more-than-the-table",
+       "Both of them say that there are many fish there.": "only-one-row"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Mill\nA: closed = 1890; owner = Roth\nB: closed = 1891; owner = Roth\nC: closed = (empty); owner = Lind",
+      "a": "A and B say it was Roth, C says Lind.",
+      "no": {
+       "Lind bought the mill from Roth.": "more-than-the-table",
+       "All three of them name Roth as the owner of the mill.": "only-one-row"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Test\nA: hard = yes; long = yes\nB: hard = no; long = yes\nC: hard = yes; long = yes",
+      "a": "All say that it was long, and most that it was hard.",
+      "no": {
+       "It was hard only because it was so long.": "more-than-the-table",
+       "All of them found it long, and all of them found it hard.": "only-one-row"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Owl\nA: nest = tower; food = mice\nB: nest = barn; food = mice",
+      "a": "The nests differ, and the food is the same.",
+      "no": {
+       "The food is the same, but the owl moved from the tower to the barn.": "more-than-the-table",
+       "The nest is in the tower, as both say, and the food is mice.": "only-one-row"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Song\nA: from = the coast; age = old\nB: from = the hills; age = old\nC: from = the coast; age = (empty)",
+      "a": "Two say that it was from the coast, one from the hills.",
+      "no": {
+       "It wandered from the coast up into the hills.": "more-than-the-table",
+       "A, B and C all call it an old song from the coast.": "only-one-row"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Shop\nA: hours = (empty); staff = kind\nB: hours = (empty); staff = kind\nC: hours = (empty); staff = rude",
+      "a": "The hours are a gap that all three sources leave.",
+      "no": {
+       "It opens so late that C was bound to be treated rudely.": "more-than-the-table",
+       "All three agree that the staff is kind to everybody.": "only-one-row"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ship\nA: cargo = salt; crew = 12\nB: cargo = salt; crew = 20",
+      "a": "The cargo is the same, the size of the crew is not.",
+      "no": {
+       "Eight men were taken on after A had been written.": "more-than-the-table",
+       "The cargo is the same, and both give a crew of 12.": "only-one-row"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Trail\nA: summer = dry; winter = icy\nB: summer = dry; winter = (empty)",
+      "a": "Only A tells what it was like in winter.",
+      "no": {
+       "B found no ice when walking there in winter.": "more-than-the-table",
+       "Both of them warn of ice in the winter.": "only-one-row"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Painting\nA: painter = Tamm; year = 1802\nB: painter = unknown; year = 1802\nC: painter = Tamm; year = 1802",
+      "a": "The year is agreed; who it was that painted it is not.",
+      "no": {
+       "The year is agreed; B is hiding the name of the painter.": "more-than-the-table",
+       "All three say that it was Tamm who painted it.": "only-one-row"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Goats\nA: milk = a lot; mood = calm\nB: milk = little; mood = nervous",
+      "a": "In A they are calm with much milk; in B it was the reverse.",
+      "no": {
+       "Calm goats give more milk because they eat more grass.": "more-than-the-table",
+       "In both, the goats are calm and give a lot of milk.": "only-one-row"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fair\nA: visitors = 900; rain = no\nB: visitors = 400; rain = yes",
+      "a": "The fair that was rainy had fewer visitors than the dry one.",
+      "no": {
+       "Without the rain, B would have had 900 visitors, too.": "more-than-the-table",
+       "Both of the fairs had about 900 visitors in the end.": "only-one-row"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dialect\nA: word for girl = lass; place = north\nB: word for girl = maid; place = south\nC: word for girl = lass; place = north",
+      "a": "“Lass” is found in the north both times.",
+      "no": {
+       "“Lass” and “maid” differ, but “lass” is the older one.": "more-than-the-table",
+       "“Maid” is the word in all three places.": "only-one-row"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Bridge\nA: safe = yes; checked = 2001\nB: safe = no; checked = 2019",
+      "a": "The later check calls it unsafe.",
+      "no": {
+       "It was built badly from the start.": "more-than-the-table",
+       "Both of the checks call the bridge safe; only the years differ.": "only-one-row"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Novel\nA: start = slow; end = strong\nB: start = slow; end = weak\nC: start = slow; end = strong",
+      "a": "On the start all agree, on the end two of three.",
+      "no": {
+       "All call the start slow, but that is why the end seems so strong.": "more-than-the-table",
+       "All agree that the novel has a strong end.": "only-one-row"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Recipe\nA: eggs = 3; time = 40 minutes\nB: eggs = 3; time = 60 minutes",
+      "a": "The eggs were the same, the time not.",
+      "no": {
+       "B’s oven must have been much weaker than A’s.": "more-than-the-table",
+       "It takes 40 minutes in both, and both need three eggs.": "only-one-row"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Comet\nA: tail = long; color = white\nB: tail = (empty); color = white\nC: tail = (empty); color = red",
+      "a": "Only one source says that it had a tail.",
+      "no": {
+       "B and C both saw that the comet had no tail.": "more-than-the-table",
+       "All three of them agree that the comet was white.": "only-one-row"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Club\nA: members = 15; fee = none\nB: members = 60; fee = none",
+      "a": "Neither one asks for a fee; the sizes differ.",
+      "no": {
+       "Neither one asks for a fee; B is larger because its members like it more.": "more-than-the-table",
+       "Both have 15 members who pay no fee at all.": "only-one-row"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Clock\nA: maker = Obi; metal = brass\nB: maker = Obi; metal = iron\nC: maker = Obi; metal = brass",
+      "a": "All say who made it; what metal it was is in dispute.",
+      "no": {
+       "Obi made two clocks, one of brass and one of iron.": "more-than-the-table",
+       "All three write that Obi’s clock is made of brass.": "only-one-row"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Snow\nA: first = November; depth = (empty)\nB: first = November; depth = (empty)",
+      "a": "Both say what month it was; neither gives the depth.",
+      "no": {
+       "The snow was too thin to be measured by them.": "more-than-the-table",
+       "Only one of the two names the month of the snow.": "only-one-row"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Teacher\nA: strict = yes; fair = yes\nB: strict = yes; fair = no\nC: strict = no; fair = yes",
+      "a": "Two find that she was strict, two that she was fair.",
+      "no": {
+       "She became less strict in the course of time.": "more-than-the-table",
+       "All of them find her strict and also fair.": "only-one-row"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Harbor\nA: ships = 200 a year; fog bell = no\nB: ships = 500 a year; fog bell = yes",
+      "a": "The harbor that had the bell had more ships.",
+      "no": {
+       "Both count the ships; it was the bell that drew 300 more.": "more-than-the-table",
+       "Each of the two harbors had 500 ships a year.": "only-one-row"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-table",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(baker, 1920): “We began at two. The children carried the rolls before school. The flour came by boat.”",
+      "b": "(school log, 1921): “Nine pupils asleep at their desks. All carry bread or milk.”",
+      "c": "(boatman, 1922): “Flour on Mondays, and the baker’s boys to unload it, half asleep.”",
+      "i": "work of the children, hours, flour"
+     },
+     {
+      "a": "(gardener): “Snails come after rain. Beer traps catch some. The toads do more.”",
+      "b": "(test in 20 beds): “Beds with a board as a hiding place for toads: half as many snails. Beer: no difference.”",
+      "c": "(neighbor): “I pick them off at night. After a dry week there are none.”",
+      "i": "weather, toads, traps"
+     },
+     {
+      "a": "(guide, 1890): “The inn is cheap and loud. The soup is famous.”",
+      "b": "(letter, 1891): “We did not sleep: singing until three. But the soup!”",
+      "c": "(bill, 1891): “Two beds, two soups: 40 cents.”",
+      "i": "price, noise, soup"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil",
+   "setup": "three sources, invented: A {a} B {b} C {c}",
+   "ask": "draw a table: A, B, C down the side; across the top three ideas that at least two of them speak about; for example {i} | fill each box with three to six words; leave it empty if the source says nothing | read down each column and write under it: agree, differ, only one, or gap | choose the column with the most to say and write its idea as one sentence of your own | write the paragraph: your sentence first, then the sources, each by name, and the one that differs, too | check three marks: the first sentence names no source; at least two sources are in the paragraph; nothing stands there that is not in a box",
+   "watch": [
+    {
+     "see": "each idea has only one filled box",
+     "means": "your ideas are the sources in disguise",
+     "next": "look for a word or subject that two of them share"
+    },
+    {
+     "see": "the boxes are full of long sentences",
+     "means": "then you copied",
+     "next": "say it in a few words"
+    },
+    {
+     "see": "the paragraph goes A, B, C",
+     "means": "the old order crept back in",
+     "next": "begin with the two that agree, or with the one that differs"
+    },
+    {
+     "see": "a gap is the most interesting thing",
+     "means": "that happens often",
+     "next": "write: “None of the three says …”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "undo-the-row",
+   "can": "undo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Lund says that the old tram was slow. She also says that people met there. Baro writes that friends saw each other on the tram each morning. He thinks the bus is faster. Teng tells of a couple who met on the tram.",
+      "k": "The tram was a meeting place, and not only a way to work."
+     },
+     {
+      "p": "Rix says that wolves came back in 2001. She writes that farmers put up fences. Odum says that fences help if they are high. He counted forty wolves. Pell reports that dogs beside a high fence kept all her sheep safe.",
+      "k": "High fences seem to protect sheep, and dogs help."
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "a paragraph, invented: “{p}”",
+   "ask": "write each sentence on a slip | lay slips together that speak about the same thing, whoever says it | give each heap a title of three to five words | choose a heap with at least two sources in it and write its thought as a sentence; compare: {k} | build the paragraph on it; leave out what does not serve it | check three marks: the sources are named; no two sentences in a row begin with a source’s name; somebody who reads only the first sentence knows what the paragraph is about",
+   "watch": [
+    {
+     "see": "every heap holds slips from one source only",
+     "means": "look at the content once more, not at the name",
+     "next": "which two would nod at each other?"
+    },
+    {
+     "see": "one slip fits nowhere",
+     "means": "not everything has to go in",
+     "next": "keep it for another paragraph"
+    },
+    {
+     "see": "your sentence says only “They agree”",
+     "means": "on what?",
+     "next": "say the thing itself"
+    },
+    {
+     "see": "you miss a fact",
+     "means": "you may look for another source",
+     "next": "write down what you would look for"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how two sources stand to each other": "synthesis-in-writing",
+  "a claim of your own from several sources": "argument-synthesis-from-sources",
+  "paraphrase, summary, synthesis": "paraphrase-synthesis-strategies"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html",
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "open": "This is the first sentence of a paragraph that uses several sources. What does it do? Tap one. Then tap the check mark.",
+  "open.i": "it says something about the matter itself, and several sources can speak to it",
+  "open.s": "the paragraph will be about this source and not about an idea",
+  "open.e": "put in another subject, and it is still true",
+  "open.i1": "Two or three sources can show dates for it.",
+  "open.s1": "We learn that a book exists, not what is so.",
+  "open.e1": "That could stand in any text at all.",
+  "open.i2": "It says something about the market that sources can confirm.",
+  "open.s2": "It introduces a source and no thought.",
+  "open.e2": "It would fit whales, bridges and soup.",
+  "open.i3": "It compares two forces and calls for facts about both.",
+  "open.s3": "It tells what comes next in the paper.",
+  "open.e3": "Nothing in it tells what “this” is.",
+  "open.i4": "It is a thought about the harbor, with an order in time to show.",
+  "open.s4": "Length and subject of an article are no idea.",
+  "open.e4": "A saying like that fits any quarrel.",
+  "open.i5": "It can be shown with school lists and letters.",
+  "open.s5": "We hear about the letters, not about what they show.",
+  "open.e5": "That is so in nearly every field.",
+  "open.i6": "Two reports on referees could speak to it.",
+  "open.s6": "It hands over one fact from one place.",
+  "open.e6": "How much was written tells nothing about the matter.",
+  "open.i7": "It makes a claim about the recipe that needs several witnesses.",
+  "open.s7": "It tells how long one source is.",
+  "open.e7": "It was true yesterday and says nothing new.",
+  "open.i8": "It turns the matter in a certain direction.",
+  "open.s8": "It says who wrote, not what follows.",
+  "open.e8": "Which subject has not?",
+  "open.i9": "It is a thought that examples from different sources can carry.",
+  "open.s9": "It tells where something was printed.",
+  "open.e9": "That is true of anything.",
+  "open.i10": "It gives an order that old papers can show.",
+  "open.s10": "It describes a report.",
+  "open.e10": "If they did not, one would be enough.",
+  "open.i11": "It ties two things together, and studies or letters can speak to it.",
+  "open.s11": "Similar to what? We only hear where to look.",
+  "open.e11": "Something always has.",
+  "table.i1": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i1.why": "C’s box on noise is empty, and that does not mean “quiet.”",
+  "table.i2": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i2.why": "Slow and fast stand against each other; the use is the same.",
+  "table.i3": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i3.why": "A and C disagree on trees, and B says nothing.",
+  "table.i4": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i4.why": "Two empty boxes make a gap, not a price.",
+  "table.i5": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i5.why": "40 and 38 are near each other; merry and tense are not.",
+  "table.i6": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i6.why": "Digging would explain it, but the table does not say so.",
+  "table.i7": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i7.why": "What helps differs: toads twice, beer once. No box speaks of tests.",
+  "table.i8": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i8.why": "The two boxes on ringing do not match, and no reason is given.",
+  "table.i9": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i9.why": "An empty box tells nothing about what B thinks.",
+  "table.i10": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i10.why": "Why nobody swims stands in no box.",
+  "table.i11": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i11.why": "A sale could be the reason, but no source has it.",
+  "table.i12": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i12.why": "B does not call it hard. No box says “because.”",
+  "table.i13": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i13.why": "They may be two owls; the table does not tell.",
+  "table.i14": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i14.why": "C is silent on the age, and nobody speaks of wandering.",
+  "table.i15": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i15.why": "Nobody gives the hours, and C differs on the staff.",
+  "table.i16": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i16.why": "Twelve and twenty differ; no reason is given.",
+  "table.i17": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i17.why": "B’s box on winter is empty.",
+  "table.i18": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i18.why": "“Unknown” is B’s answer, and why is not told.",
+  "table.i19": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i19.why": "One can say that the two go together here, but not why.",
+  "table.i20": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i20.why": "What would have been is not in the table.",
+  "table.i21": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i21.why": "Age and spreading are in no box.",
+  "table.i22": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i22.why": "A is from 2001, B from 2019; about the building nothing is said.",
+  "table.i23": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i23.why": "B finds the end weak.",
+  "table.i24": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i24.why": "An oven is mentioned nowhere.",
+  "table.i25": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i25.why": "Two boxes on the tail are empty. That may only mean that nobody wrote about it.",
+  "table.i26": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i26.why": "The table shows sizes, not reasons.",
+  "table.i27": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i27.why": "Two clocks would explain it, but that is a guess.",
+  "table.i28": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i28.why": "An empty box is not a thin layer of snow.",
+  "table.i29": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i29.why": "Count the boxes in each column; time is not in the table.",
+  "table.i30": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i30.why": "Bell and ships go together here; whether one brought the other is open."
+ }
+}

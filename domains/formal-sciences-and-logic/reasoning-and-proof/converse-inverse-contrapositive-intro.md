@@ -21,15 +21,24 @@ status: validated
 # Converse, Inverse, and Contrapositive
 
 ## Core Idea
-Every conditional statement P → Q has three related forms. The converse swaps hypothesis and conclusion: Q → P. The inverse negates both: ¬P → ¬Q. The contrapositive negates and swaps: ¬Q → ¬P. The critical fact: a conditional and its contrapositive are always logically equivalent (they are true in exactly the same situations), but a conditional and its converse are not. Confusing a statement with its converse is one of the most common logical errors in everyday reasoning.
+“If it is a dog, it is an animal.” From this you can make three more sentences. The **converse** turns it round: if it is an animal, it is a dog. That is false. The **inverse** denies both parts: if it is not a dog, it is not an animal. That is false too. The **contrapositive** turns and denies: if it is not an animal, it is not a dog. That is true. The original and the contrapositive always go together.
 
 ## How It's Best Learned
-Start with a concrete conditional: "If it is a dog, then it is a mammal." Write out all four forms explicitly. Converse: "If it is a mammal, then it is a dog" — clearly false (cats are mammals too). Inverse: "If it is not a dog, then it is not a mammal" — also false. Contrapositive: "If it is not a mammal, then it is not a dog" — true, just like the original. Build a table of several examples and let students discover the equivalence pattern themselves.
+1. Write an if-sentence you know is true on two strips of paper. One strip holds the if-part and one the then-part.
+2. Swap the strips. This is the converse.
+3. Put them back and write “not” on both. This is the inverse.
+4. Now swap them. This is the contrapositive.
+5. Look for a case that breaks each one.
+6. Do it with a second sentence. Which ones agree again?
+
+If you are stuck, think of dogs, horses and stones, and try each new sentence on them. You can work alone or with a partner.
 
 ## Common Misconceptions
-- Assuming the converse is automatically true when the original is true. "If it rains, the ground is wet" does not mean "if the ground is wet, it rained" (someone could have turned on a sprinkler).
-- Confusing the inverse with the contrapositive. The inverse negates both parts but keeps the same direction; the contrapositive negates and reverses.
-- Thinking all four forms are equivalent. Only the original and contrapositive are always equivalent. The converse and inverse are equivalent to each other but not to the original.
+- “If the rule is true, it is also true turned round.” All dogs are animals; not all animals are dogs.
+- “The inverse is all right, for I only put in two nots.” A horse is not a dog, and it is an animal.
+- “The converse is always false.” Sometimes it is true: “If today is Monday, tomorrow is Tuesday.”
+- “The contrapositive is weaker, for it speaks of what is not.” It says just as much as the original.
+- “Not all are here means all are not here.” When you deny a part, mind the little words.
 
 ## Questions
 
@@ -42,7 +51,7 @@ Start with a concrete conditional: "If it is a dog, then it is a mammal." Write 
     - "If a number is not divisible by 3, then it is not divisible by 6"
     - "If a number is divisible by 3, then it is not divisible by 6"
   answer: 2
-  explanation: "The contrapositive of P → Q is ¬Q → ¬P: negate both parts and swap their positions. P = 'divisible by 6,' Q = 'divisible by 3.' Contrapositive: 'If not divisible by 3, then not divisible by 6.' This is logically equivalent to the original — and also clearly true (if 3 does not divide a number, 6 certainly cannot). Option A is the converse; option B is the inverse."
+  explanation: "For the contrapositive, change the places and deny both parts. It is true just when the original is: if 3 does not divide a number, 6 cannot either. “If divisible by 3, then by 6” is the converse. “If not divisible by 6, then not by 3” is the inverse."
 
 - question: "A conditional statement and its converse are always logically equivalent."
   type: true-false
@@ -52,17 +61,28 @@ Start with a concrete conditional: "If it is a dog, then it is a mammal." Write 
 - question: "Given the statement 'If an animal is a penguin, then it cannot fly,' write the converse, inverse, and contrapositive, and state which are logically equivalent to the original."
   type: short-answer
   answer: "Converse: 'If an animal cannot fly, then it is a penguin.' Inverse: 'If an animal is not a penguin, then it can fly.' Contrapositive: 'If an animal can fly, then it is not a penguin.' The contrapositive is logically equivalent to the original. The converse and inverse are equivalent to each other but not to the original."
-  explanation: "The converse is false (ostriches cannot fly but are not penguins). The inverse is false (ostriches are not penguins but cannot fly). The contrapositive is true — any animal that can fly is definitely not a penguin. This confirms the pattern: original ↔ contrapositive, and converse ↔ inverse."
+  explanation: "The converse is false (ostriches cannot fly but are not penguins). The inverse is false (ostriches are not penguins but cannot fly). The contrapositive is true — any animal that can fly is definitely not a penguin. So the original and the contrapositive go together, and so do the converse and the inverse."
 ```
 
 ## Explainer
 
-Every conditional statement "If P, then Q" generates three related statements by negating and/or swapping its parts. Understanding which of these are equivalent — and which are not — is fundamental to logical reasoning and proof.
+A poster says, “Champions eat Crunchy Oats.” Leo buys two boxes. What has he done?
 
-Start with a concrete example. Original: "If a shape is a square, then it has four sides." This is clearly true. Now form the three variants. The converse swaps P and Q: "If a shape has four sides, then it is a square." This is false — a rectangle has four sides but is not a square. The inverse negates both: "If a shape is not a square, then it does not have four sides." Also false — a triangle is not a square and does not have four sides, but a rectangle is not a square and does have four sides. The contrapositive negates and swaps: "If a shape does not have four sides, then it is not a square." This is true — you cannot be a square without four sides.
+The poster says: if somebody is a champion, they eat the oats. Leo has turned it round: if I eat the oats, I will be a champion. That was not on the poster.
 
-The pattern that emerges is the most important takeaway: a conditional and its contrapositive are always logically equivalent. They are true in exactly the same situations and false in exactly the same situations. Meanwhile, the converse and inverse are equivalent to each other — but neither is equivalent to the original. This is not a coincidence for certain examples; it is a logical law that holds for every conditional statement, no matter what P and Q are.
+The turned sentence is called the **converse**. An if-sentence has three relatives in all.
 
-Why does this matter practically? Because people constantly confuse a statement with its converse in everyday reasoning. "If you work hard, you will succeed" does not mean "if you succeeded, you must have worked hard" (luck exists). "If a food contains peanuts, it is dangerous for people with peanut allergies" does not mean "if a food is dangerous for people with peanut allergies, it contains peanuts" (other allergens exist). Every time someone makes this swap without justification, they commit the fallacy of affirming the consequent. Recognizing the asymmetry between a conditional and its converse is one of the most practically useful things logic teaches.
+Work through this one: “If a number ends in 0, then it is even.” The **if-part** comes after “if,” and the **then-part** comes after “then.”
 
-The contrapositive equivalence, on the other hand, is a powerful proof tool. To prove "If P, then Q," you can equivalently prove "If not Q, then not P." Sometimes the contrapositive direction is much easier to prove. For example, proving "if n² is even, then n is even" is tricky to do directly — but the contrapositive, "if n is odd, then n² is odd," is straightforward (odd × odd = odd). You will use this technique extensively when you study proof strategies.
+1. **Converse:** swap the parts. “If a number is even, it ends in 0.” The number 8 breaks it.
+2. **Inverse:** deny both parts. “If a number does not end in 0, it is not even.” The number 8 breaks this too.
+3. **Contrapositive:** swap and deny. “If a number is not even, it does not end in 0.” A case that breaks it would be odd and end in 0. There is none.
+4. So the original and the contrapositive hold. The converse and inverse are broken by the same number.
+
+That is no accident. Only a case with the first part and without the second breaks the original. The contrapositive says that without the second, you do not have the first. The very same case breaks it. So the two always stand or fall together, and are called **equivalent**. Converse and inverse make a pair of their own.
+
+Sometimes a converse is true. “If a whole number is even, the next one is odd” also holds turned round. Then you may join both and say “if and only if.”
+
+What is this good for? If a rule is hard to test from the front, take it from behind. “If the cake is done, the stick comes out clean.” The stick is sticky, so the cake is not done. You have used the contrapositive, and quite rightly.
+
+In everyday talk, “if” can hint at more than it says. Here it means only what is written.

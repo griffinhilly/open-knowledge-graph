@@ -1,0 +1,880 @@
+{
+ "topic": "beam-strength-analysis",
+ "learner": "self",
+ "understand": {
+  "bend": "a beam on two supports that is loaded sags; its top is pressed, its bottom pulled, and a line in the middle (neutral axis) is neither",
+  "far": "material far from the middle line does most of the work; so I-beams and pipes are strong for their weight",
+  "height": "for a solid rectangle: stiffness grows with width × height × height × height; strength with width × height × height; twice as high: 8 times as stiff, 4 times as strong",
+  "width": "twice as wide: twice as stiff, twice as strong",
+  "length": "twice as long with the same load in the middle: 8 times the sag, and it holds only half the load",
+  "load": "twice the load, twice the sag, as long as it stays elastic",
+  "two": "stiffness (how little it sags) and strength (what it can hold) are two questions",
+  "same": "the same amount of wood, twice as high and half as wide: 4 times as stiff"
+ },
+ "can": {
+  "factor": {
+   "claim": "produce",
+   "does": "reckons how sag and strength change"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "tells whether a change makes a beam sag less, more or as much"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "measures sag and span with paper beams"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim or chooses a shape"
+  }
+ },
+ "errors": {
+  "doubles-only": {
+   "looks": "takes “twice” for every change",
+   "suggests": "height counts three times, length counts three times",
+   "next": "2 × 2 × 2"
+  },
+  "turns-it-round": {
+   "looks": "makes it better where it gets worse",
+   "suggests": "longer sags more, higher sags less",
+   "next": "try it in your mind with a ruler"
+  },
+  "mixes-stiff-and-strong": {
+   "looks": "takes stiffness for strength",
+   "suggests": "sag has three factors, strength of the height two",
+   "next": "is the question about sag or about breaking?"
+  },
+  "forgets-the-direction": {
+   "looks": "does not see which side is upright",
+   "suggests": "only the side along the load counts so much",
+   "next": "which side is the height?"
+  },
+  "goes-by-the-weight": {
+   "looks": "thinks more material is always better",
+   "suggests": "where it sits matters",
+   "next": "how far is it from the middle line?"
+  },
+  "tell-as-less": {
+   "looks": "puts it under “sags less,” wrongly",
+   "suggests": "this change does not make the beam stiffer",
+   "next": "think of a long, flat ruler"
+  },
+  "tell-as-more": {
+   "looks": "puts it under “sags more,” wrongly",
+   "suggests": "this change does not make the beam softer",
+   "next": "think of a short ruler on its edge"
+  },
+  "tell-as-same": {
+   "looks": "puts it under “no change,” wrongly",
+   "suggests": "load, length, shape or material did change",
+   "next": "which of the four is different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-times",
+   "can": "factor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A beam sags 2 mm. Then the load is doubled.",
+      "a": "4 mm",
+      "no": {
+       "8 mm": "mixes-stiff-and-strong",
+       "2 mm": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A beam sags 2 mm. Then the span is doubled, with the same load in the middle.",
+      "a": "16 mm",
+      "no": {
+       "4 mm": "doubles-only",
+       "8 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A beam sags 1 mm. The span becomes 3 times as long, with the same load in the middle.",
+      "a": "27 mm",
+      "no": {
+       "3 mm": "doubles-only",
+       "9 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A board sags 8 mm. A second one like it is laid beside it, and both share the load.",
+      "a": "4 mm",
+      "no": {
+       "1 mm": "forgets-the-direction",
+       "16 mm": "turns-it-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A beam sags 8 mm. It is replaced by one twice as high and just as wide.",
+      "a": "1 mm",
+      "no": {
+       "4 mm": "doubles-only",
+       "2 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A beam sags 27 mm. It is replaced by one 3 times as high and just as wide.",
+      "a": "1 mm",
+      "no": {
+       "9 mm": "doubles-only",
+       "3 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A solid beam becomes twice as high, with the same width.",
+      "a": "4 times",
+      "no": {
+       "2 times": "doubles-only",
+       "8 times": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A solid beam becomes 3 times as high, with the same width.",
+      "a": "9 times",
+      "no": {
+       "3 times": "doubles-only",
+       "27 times": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A beam becomes twice as wide, with the same height.",
+      "a": "2 times",
+      "no": {
+       "4 times": "forgets-the-direction",
+       "8 times": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A beam holds 600 N in the middle before it breaks. The span is doubled.",
+      "a": "300 N",
+      "no": {
+       "75 N": "mixes-stiff-and-strong",
+       "1,200 N": "turns-it-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A beam holds 900 N in the middle. The span is cut to a third.",
+      "a": "2,700 N",
+      "no": {
+       "300 N": "turns-it-round",
+       "24,300 N": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A plank is 4 cm by 12 cm. It lies flat, and then stands on its edge.",
+      "a": "9 times",
+      "no": {
+       "3 times": "doubles-only",
+       "27 times": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A ruler is 0.3 cm by 3 cm. It lies flat, and then stands on its edge.",
+      "a": "100 times",
+      "no": {
+       "10 times": "doubles-only",
+       "1,000 times": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "From the same amount of wood, a beam is made twice as high and half as wide.",
+      "a": "4 times",
+      "no": {
+       "8 times": "forgets-the-direction",
+       "1 time, the wood is the same": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A joist of 5 cm by 25 cm stands on its narrow side. Another one, 12.5 cm by 10 cm, has the same area.",
+      "a": "6.25 times",
+      "no": {
+       "2.5 times": "doubles-only",
+       "1 time, the area is the same": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A floor beam of 3.6 m may sag 1 mm for each 360 mm of span.",
+      "a": "10 mm",
+      "no": {
+       "1 mm": "doubles-only",
+       "100 mm": "turns-it-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A strip sags 5 mm over 10 cm.",
+      "a": "40 mm",
+      "no": {
+       "10 mm": "doubles-only",
+       "20 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A strip sags 32 mm over 20 cm.",
+      "a": "4 mm",
+      "no": {
+       "16 mm": "doubles-only",
+       "8 mm": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A post is put under the middle of a long beam.",
+      "a": "Each half is only half as long",
+      "no": {
+       "The beam becomes twice as heavy": "goes-by-the-weight",
+       "The beam gets twice as wide": "forgets-the-direction"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A hole for a pipe must go through a wooden beam.",
+      "a": "at half its height",
+      "no": {
+       "close to its upper edge": "turns-it-round",
+       "close to its lower edge": "turns-it-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Steel is taken out of the middle of a solid bar and put on top and below.",
+      "a": "a stiffer bar with the same weight",
+      "no": {
+       "a softer bar with the same weight": "turns-it-round",
+       "the same bar, for the steel is the same": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A beam lies on two supports and is loaded in the middle.",
+      "a": "its lower face",
+      "no": {
+       "its upper face": "turns-it-round",
+       "its middle line": "forgets-the-direction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A beam sticks out from a wall and is loaded at its end.",
+      "a": "its upper face",
+      "no": {
+       "its lower face": "turns-it-round",
+       "its middle line": "forgets-the-direction"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A shelf sags too much, but it is far from breaking.",
+      "a": "stiffness",
+      "no": {
+       "strength": "mixes-stiff-and-strong",
+       "weight": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two beams with the same shape: steel is about 20 times as stiff as pine.",
+      "a": "1 mm",
+      "no": {
+       "20 mm": "goes-by-the-weight",
+       "400 mm": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Load A stands in the middle of a beam. Load B is the same weight, spread over the whole beam.",
+      "a": "A",
+      "no": {
+       "B, for it covers more of the beam": "forgets-the-direction",
+       "both, for they weigh the same": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pipe and a solid rod weigh the same and are of the same steel.",
+      "a": "the pipe",
+      "no": {
+       "the rod, for it is not hollow": "goes-by-the-weight",
+       "both, for the weight is the same": "goes-by-the-weight"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A flat sheet of paper cannot bridge a gap. Folded in zigzag it can.",
+      "a": "its height",
+      "no": {
+       "its weight": "goes-by-the-weight",
+       "its material": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A builder makes a beam 10 percent higher, with the same width.",
+      "a": "33 percent",
+      "no": {
+       "10 percent": "doubles-only",
+       "21 percent": "mixes-stiff-and-strong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A bridge beam has to be twice as long, and it must not sag more, with the same load and width.",
+      "a": "2 times",
+      "no": {
+       "8 times": "mixes-stiff-and-strong",
+       "1.5 times": "doubles-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-or-less-sag",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sag",
+    "groups": {
+     "l": "less than before",
+     "m": "more than before",
+     "e": "just as much"
+    },
+    "items": [
+     {
+      "t": "The plank is turned from flat onto its edge.",
+      "g": "l",
+      "w": "r1",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The two supports are moved closer together.",
+      "g": "l",
+      "w": "r2",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Half of the bricks are taken off.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The wood is replaced by steel of the same shape.",
+      "g": "l",
+      "w": "r4",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The load moves from the middle to beside a support.",
+      "g": "l",
+      "w": "r5",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "A second equal board is laid beside it and shares the load.",
+      "g": "l",
+      "w": "r6",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The bricks are spread from the middle over the whole length.",
+      "g": "l",
+      "w": "r7",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The solid bar becomes a pipe of the same weight.",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Two boards are glued on top of each other instead of lying loose.",
+      "g": "l",
+      "w": "r9",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The paper strip gets its two edges folded up.",
+      "g": "l",
+      "w": "r10",
+      "e": {
+       "m": "tell-as-more",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The supports are moved farther apart.",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The beam is planed down to half its height.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Snow falls on it all night.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "A strip is sawn off along its whole side.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The plank is turned from its edge onto its flat side.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The load moves from near a support to the middle.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The post under its middle is taken away.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Aluminum of the same shape takes the place of steel.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The glue between two boards lets go.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The top and bottom plates of an I-beam rust thin.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "l": "tell-as-less",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The beam is painted blue.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "It is turned round, left end to the right, with the load in the middle.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The load of 50 N of stones becomes 50 N of sand in the same small box.",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The square beam is laid on its next side.",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The same test is done on the table instead of the floor.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The round pipe is rolled a quarter turn.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The box on its middle is replaced by a jar of the same weight and foot.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The part of the plank beyond the supports is cut off by a little.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "Another person puts the same weight on the same mark.",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     },
+     {
+      "t": "The two supports are both raised by a hand's width.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "l": "tell-as-less",
+       "m": "tell-as-more"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sag-against-span",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "leave it flat",
+      "c": "2",
+      "a": "it sinks a lot, and at 20 cm it may even slip through: length counts very strongly"
+     },
+     {
+      "f": "fold up 0.5 cm along both long sides, like a gutter",
+      "c": "6",
+      "a": "far stiffer than flat; at 20 cm it sinks several times as much"
+     },
+     {
+      "f": "fold up 1 cm along both long sides, like a gutter",
+      "c": "10",
+      "a": "stiffer again, though it is the same amount of card: height counts"
+     },
+     {
+      "f": "fold it lengthwise into a tent, a V turned over",
+      "c": "6, on a small bridge of card",
+      "a": "stiff, until the V spreads flat; tape across its feet helps"
+     },
+     {
+      "f": "fold it in zigzag lengthwise, 4 times",
+      "c": "8, on a card laid on top",
+      "a": "stiff, with card above and below the middle line"
+     }
+    ]
+   },
+   "materials": "thin card such as a cereal box, scissors with blunt tips, ruler, two equal stacks of books, coins, paper, a table",
+   "setup": "cut a strip of card, 4 cm wide and 26 cm long; {f} | put it on the two stacks, first with a gap of 10 cm | coins: {c}; put them in the middle, on a spot of paper",
+   "ask": "measure how far the middle sinks, in mm | predict the sag for a gap of 20 cm before you try it | try it and compare: eight times as much? | write what your strip does well, and why the number may be a little off | compare: {a}",
+   "watch": [
+    {
+     "see": "the sag is not exactly eight times",
+     "means": "card creeps, folds open, coins press flat",
+     "next": "“far more than twice” is already the point"
+    },
+    {
+     "see": "the strip slips off the books",
+     "means": "the ends are too short, or it sinks too far",
+     "next": "let 3 cm lie on each side, use fewer coins"
+    },
+    {
+     "see": "you change folds and gap at once",
+     "means": "then you cannot tell what helped",
+     "next": "one change at a time"
+    }
+   ],
+   "safety": "card and coins on low stacks of books on the table; nothing heavier, nobody leans on it; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "which-beam-would-you-buy",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "My shelf is twice as long as yours, so it sags twice as much.",
+      "e": "eight times, with the same load in the middle"
+     },
+     {
+      "x": "I take the beam that weighs more; it is stronger.",
+      "e": "a light I-beam can beat a heavy flat bar: what counts is how far out the material sits"
+     },
+     {
+      "x": "A plank is a plank, flat or on its edge.",
+      "e": "on its edge it is far stiffer; but it must be held so that it cannot tip over"
+     },
+     {
+      "x": "It does not break, so it is good enough.",
+      "e": "a floor that sags bounces and cracks the ceiling; stiffness counts, too"
+     },
+     {
+      "x": "Twice as high, twice as strong.",
+      "e": "four times as strong and eight times as stiff, with the same width"
+     },
+     {
+      "x": "Double the span, and it holds an eighth of the load.",
+      "e": "an eighth belongs to stiffness; the load at which it breaks falls to about half"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "is it about sag or about breaking? | reckon with factors: height three times for sag, two times for strength; length three times for sag, once for strength | mend the sentence | compare: {e} | draw the cut face that you would choose, with the load as an arrow",
+   "watch": [
+    {
+     "see": "you mix the two kinds of numbers",
+     "means": "sag and breaking follow different rules",
+     "next": "write “sag” or “break” at the top"
+    },
+    {
+     "see": "you reckon only with the length",
+     "means": "height and width count, too",
+     "next": "list what is different"
+    },
+    {
+     "see": "you want to test a real shelf or plank",
+     "means": "it may fall on somebody",
+     "next": "paper beams show the same"
+    }
+   ],
+   "safety": "paper only; no real shelf, plank or beam is loaded, stood on or cut"
+  }
+ ],
+ "lines": {
+  "num.i1": "How much does it sag now, if it stays elastic? Tap one. Then tap the check mark.",
+  "num.i1.why": "twice the load, twice the sag",
+  "num.i2": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i2.why": "2 × 2 × 2 = 8 times",
+  "num.i3": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i3.why": "3 × 3 × 3",
+  "num.i4": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i4.why": "twice as wide, half the sag",
+  "num.i5": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 × 2 × 2 = 8 times as stiff",
+  "num.i6": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i6.why": "3 × 3 × 3 = 27",
+  "num.i7": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "strength: height counts twice",
+  "num.i8": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "3 × 3",
+  "num.i9": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i9.why": "width counts once",
+  "num.i10": "What does it hold now, about? Tap one. Then tap the check mark.",
+  "num.i10.why": "twice the span, half the load",
+  "num.i11": "What does it hold now, about? Tap one. Then tap the check mark.",
+  "num.i11.why": "a third of the span, three times the load",
+  "num.i12": "How many times as stiff is it on its edge? Tap one. Then tap the check mark.",
+  "num.i12.why": "4 × 12 × 12 × 12 against 12 × 4 × 4 × 4",
+  "num.i13": "How many times as stiff is it on its edge? Tap one. Then tap the check mark.",
+  "num.i13.why": "10 times as high, a tenth as wide: 1,000 ÷ 10",
+  "num.i14": "How many times as stiff is it? Tap one. Then tap the check mark.",
+  "num.i14.why": "8 for the height, half for the width",
+  "num.i15": "How many times as stiff is the first? Tap one. Then tap the check mark.",
+  "num.i15.why": "5 × 25³ ÷ (12.5 × 10³)",
+  "num.i16": "How much may it sag? Tap one. Then tap the check mark.",
+  "num.i16.why": "3,600 ÷ 360",
+  "num.i17": "How much would it sag over 20 cm, with the same load in the middle? Tap one. Then tap the check mark.",
+  "num.i17.why": "8 × 5",
+  "num.i18": "How much would it sag over 10 cm, with the same load in the middle? Tap one. Then tap the check mark.",
+  "num.i18.why": "32 ÷ 8",
+  "num.i19": "What changes most? Tap one. Then tap the check mark.",
+  "num.i19.why": "a short span sags far less",
+  "num.i20": "Where does it weaken it least? Tap one. Then tap the check mark.",
+  "num.i20.why": "near the middle line the wood does little work (a builder decides about real beams)",
+  "num.i21": "What do you get? Tap one. Then tap the check mark.",
+  "num.i21.why": "that is the idea of the I-beam",
+  "num.i22": "Which part is pulled? Tap one. Then tap the check mark.",
+  "num.i22.why": "the bottom gets longer",
+  "num.i23": "Which part is pulled? Tap one. Then tap the check mark.",
+  "num.i23.why": "here the top gets longer",
+  "num.i24": "What does it lack? Tap one. Then tap the check mark.",
+  "num.i24.why": "sag and breaking are two questions",
+  "num.i25": "How much does the steel one sag, if pine sags 20 mm? Tap one. Then tap the check mark.",
+  "num.i25.why": "20 ÷ 20",
+  "num.i26": "Which one makes it sag more? Tap one. Then tap the check mark.",
+  "num.i26.why": "in the middle it bends the beam most",
+  "num.i27": "Which one is stiffer? Tap one. Then tap the check mark.",
+  "num.i27.why": "its steel sits farther from the middle",
+  "num.i28": "What has changed? Tap one. Then tap the check mark.",
+  "num.i28.why": "paper is now above and below the middle line",
+  "num.i29": "How much stiffer is it, about? Tap one. Then tap the check mark.",
+  "num.i29.why": "1.1 × 1.1 × 1.1 = 1.33",
+  "num.i30": "How many times as high must it be? Tap one. Then tap the check mark.",
+  "num.i30.why": "8 times the sag from the length, 8 times the stiffness from the height",
+  "sag": "One thing is changed. How does the beam sag now? Tap one. Then tap the check mark.",
+  "sag.l": "it became stiffer, shorter or less loaded",
+  "sag.m": "it became softer, longer or more loaded",
+  "sag.e": "load, span, shape and material are the same for the bending",
+  "sag.r1": "much more height",
+  "sag.r2": "a shorter span",
+  "sag.r3": "less load",
+  "sag.r4": "a stiffer material",
+  "sag.r5": "it bends the beam less there",
+  "sag.r6": "twice the width",
+  "sag.r7": "the same weight, but less bending",
+  "sag.r8": "the steel sits farther out",
+  "sag.r9": "they work as one high beam",
+  "sag.r10": "it has height now",
+  "sag.r11": "a longer span",
+  "sag.r12": "an eighth of the stiffness",
+  "sag.r13": "more load",
+  "sag.r14": "less width",
+  "sag.r15": "less height",
+  "sag.r16": "there it bends most",
+  "sag.r17": "the span is twice as long",
+  "sag.r18": "aluminum gives way about three times as much",
+  "sag.r19": "each bends alone",
+  "sag.r20": "the far steel did most of the work",
+  "sag.r21": "paint changes nothing here",
+  "sag.r22": "the picture is the same in a mirror",
+  "sag.r23": "the same load at the same place",
+  "sag.r24": "as high as before",
+  "sag.r25": "nothing about the beam has changed",
+  "sag.r26": "round is round from every side",
+  "sag.r27": "the same load",
+  "sag.r28": "the span stays, and nothing lay out there",
+  "sag.r29": "it does not matter who does it",
+  "sag.r30": "the span is the same"
+ },
+ "jobs": {
+  "number": "how-many-times",
+  "find the error": "which-beam-would-you-buy",
+  "new place": "more-or-less-sag"
+ },
+ "left_out": {
+  "how loads are shared by supports": "load-distribution-structures",
+  "first folding of one sheet": "what-makes-a-strong-structure"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Deflection_(engineering)"
+ ]
+}

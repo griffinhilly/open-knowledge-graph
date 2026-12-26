@@ -24,62 +24,88 @@ status: validated
 # Topic Sentences and Thesis Coordination
 
 ## Core Idea
-Topic sentences in body paragraphs should coordinate with the thesis—each topic sentence advances one part of the argument or addresses one facet of the thesis. A strong relationship between topic sentences and thesis shows readers that paragraphs are not digressing but systematically building the overall case. This coordination can be explicit through direct language overlap or implicit through demonstrable contribution to the thesis argument.
+A thesis makes promises, and its parts have to be shown one after the other. Each topic sentence tells which part is coming. A topic sentence that serves no part leads off the path, even if it speaks of the same subject. A part without a paragraph is a promise that was not kept.
 
 ## How It's Best Learned
-Copy your thesis onto a blank page and list each topic sentence beneath it in order. Reading only that list, label which part of the thesis each sentence advances. A sentence that maps to no part signals a digression, and two that map to the same part may need merging. Revise until the list reads as an outline of the argument.
+1. Write your thesis at the top.
+2. Number its parts.
+3. Copy all the topic sentences under it, in order.
+4. Put a number beside each, or a 0.
+5. For a missing number, write that paragraph or take the part out of the thesis.
+6. For a 0, cut the sentence, change it, or change the thesis.
+7. Compare the order with that of the thesis.
+
+If you are stuck, put “and that shows part …” after a topic sentence, and fill it in. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- A topic sentence should repeat the thesis's wording to prove it is on track. (Echoing the thesis can help, but a topic sentence can also coordinate by stating, in its own terms, a claim the thesis needs. Restating the whole thesis in every paragraph adds no new step.)
-- Any topic sentence about the essay's subject is coordinated with the thesis. (Sharing a subject differs from advancing the claim. A topic sentence coordinates when it states a point the thesis depends on.)
-- A plain background fact works as well as a claim for a topic sentence. (A fact such as how many people use a platform gives the paragraph no claim to develop. In an argument, topic sentences usually make an arguable point in support of the thesis.)
-- Once the body paragraphs are drafted, the thesis is fixed. (If the paragraphs end up arguing something the thesis does not cover, the thesis may need revising to match what the essay shows.)
+- “It must repeat the words of the thesis.” Other words are fine if the link is clear.
+- “It speaks of the same subject, so it fits.” The builder’s name does not show that the market was loud.
+- “Each topic sentence repeats the thesis.” Then the text does not move.
+- “A thesis has exactly three parts.” It has as many as it has.
+- “If a paragraph does not fit, it is bad.” Perhaps it belongs to another text, or the thesis has to grow.
 
 ## Questions
 
 ```yaml
-- question: "A student writes this thesis: 'Social media has deepened political polarization by creating echo chambers and enabling the spread of misinformation.' Which topic sentence best demonstrates coordination with this thesis?"
+- question: "Thesis: “The library is small, but it is open to all.” Which topic sentence serves the second part?"
   type: multiple-choice
   options:
-    - "Social media has fundamentally changed the way people communicate in the modern era."
-    - "Many Americans use social media platforms like Twitter and Facebook on a daily basis."
-    - "Algorithmic content feeds reinforce users' existing political beliefs by filtering out contrary viewpoints, creating isolated information environments."
-    - "Political polarization has been studied extensively by political scientists since the 1990s."
+    - "“Its three shelves fit into one room.”"
+    - "“It was painted in 1990.”"
+    - "“Nobody there asks for a card or a fee.”"
+    - "“Many towns have a library.”"
   answer: 2
-  explanation: "Option C directly advances the 'echo chambers' component of the thesis with a specific, arguable claim about how algorithmic feeds produce them. It does argumentative work the thesis requires. Option A is merely related to social media but makes no claim the thesis needs. Option B provides context but makes no argument. Option D introduces background on polarization without connecting it to social media's role. The test: if Option C's claim were false, the thesis would be weakened. The same cannot be said for the others."
+  explanation: "If nobody asks for a card or a fee, anyone can use it. That helps to show “open to all.” The three shelves serve “small,” and the other two serve neither."
 
-- question: "You apply the test 'If this paragraph's claim were false, would the thesis fail?' to each body paragraph in an essay. A paragraph that PASSES this test is:"
+- question: "Thesis: “The bicycle made people freer and the roads better.” Topic sentences: “With a bicycle, a girl could visit the next town alone.” “Bicycles had wheels of wood at first.” What is missing?"
   type: multiple-choice
   options:
-    - "Probably tangential — a strong thesis should be defensible even if any single paragraph fails"
-    - "Doing logically necessary argumentative work that the thesis requires"
-    - "Over-coordinated and should be broadened to address ideas beyond the thesis"
-    - "A sign that the thesis is too narrow and should be revised to be more independent of its paragraphs"
+    - "a sentence on who built the first bicycle"
+    - "a sentence on how the roads got better"
+    - "a second sentence on being freer"
+    - "a sentence on what bicycles cost"
   answer: 1
-  explanation: "If removing a paragraph's claim would damage the thesis, that paragraph is earning its place — it is supplying evidence or reasoning that the thesis genuinely depends on. This is the difference between an essay that argues and one that merely accumulates. Tangential paragraphs are those whose claims could be false without the thesis suffering at all. They may add interesting material, but they are not part of the argument's logical structure. The test reveals this distinction precisely."
+  explanation: "The first part has its sentence. The one on wheels serves no part. For “the roads better” there is nothing yet."
 
-- question: "If a topic sentence does not use any of the same words as the thesis, it is not properly coordinated and should be revised."
+- question: "A topic sentence must use the same words as the thesis."
   type: true-false
   answer: false
-  explanation: "Coordination can be explicit (using the thesis's language or structure) or implicit (making a claim that is logically necessary for the thesis to hold). Implicit coordination is valid and often preferable — not every paragraph needs to echo the thesis lexically. What matters is whether the paragraph's claim is argumentatively necessary, not whether it shares vocabulary. A paragraph that develops a necessary sub-claim in different but logically connected terms is well-coordinated."
+  explanation: "“Whoever wanted news went to the market” has none of the words “kept the town together.” It still helps to show it. The reader has to see the link, not the same words."
 
-- question: "In a well-coordinated essay, reading only the thesis and topic sentences in sequence should reveal the logical skeleton of the argument."
+- question: "If you read only the thesis and the topic sentences, you should see how the text moves."
   type: true-false
   answer: true
-  explanation: "This is the practical diagnostic the topic describes: if someone read only the thesis and topic sentences, could they see what argument is being built and how each paragraph contributes a distinct part? If yes, coordination is working. If the topic sentences seem unrelated, repetitive, or off-topic from the thesis when extracted this way, coordination has broken down. This 'skeleton test' quickly exposes essays that accumulate related observations without actually building a case."
+  explanation: "It is a quick test. If the thread breaks somewhere, a paragraph is missing there, or one is in the wrong place."
 
-- question: "What is the practical test for determining whether a body paragraph is logically coordinated with a thesis, and what does it reveal about paragraphs that fail the test?"
+- question: "How do you check with numbers whether your paragraphs fit your thesis?"
   type: short-answer
-  answer: "Ask: 'If this paragraph's claim were false, would the thesis fail?' If yes, the paragraph is doing necessary argumentative work. If no — if the thesis would stand fine without it — the paragraph is probably tangential: related but not logically required. Paragraphs that fail the test may add interesting context, but they are not part of the argument's logical structure and should either be cut or reworked to take on a necessary role."
-  explanation: "This test separates essays that argue from essays that merely accumulate. An argument has a logical structure in which each piece is necessary for the conclusion. An accumulation just gathers loosely related observations. The 'remove and see if the thesis fails' test operationalizes this distinction. It also guards against the common error of writing paragraphs that are topically related to the thesis (they're 'about' the same thing) without being argumentatively necessary (the thesis doesn't need them to be true)."
+  answer: "I number the parts of the thesis and put beside each topic sentence the number of the part it serves, or a 0. Missing numbers and zeros show me where to work."
+  explanation: "A 0 does not always mean “cut it.” The sentence can be changed, or the thesis can take in the new thought."
 ```
 
 ## Explainer
 
-You already understand what topic sentences do within their paragraphs — they state the paragraph's claim and signal what will be developed. You also know what an advanced thesis does: it makes a complex, arguable assertion that needs to be *argued* rather than merely asserted. **Topic sentence and thesis coordination** is the skill of making sure those two levels of the essay are speaking the same language — that the paragraph-level claims form a coherent case for the essay-level claim, rather than just accumulating loosely related observations.
+A thesis is a promise. Your paragraphs have to keep it.
 
-The simplest way to see this is to imagine writing out your thesis and then listing your topic sentences beneath it. If someone read only those sentences — thesis then topic sentences — would the logical structure of your argument be visible? Could they see that each body paragraph is attacking a distinct part of the case, and that together the paragraphs add up to the thesis? If yes, the coordination is working. If the topic sentences seem unrelated to the thesis, or repetitive, or if they make claims the thesis doesn't need, coordination has broken down.
+Here is a made-up example. The thesis is: “The old market was loud and dirty, but it kept the town together.”
 
-**Explicit coordination** happens when topic sentences visibly echo the thesis's language or logical structure. A thesis like "Although the novel presents colonialism as a civilizing project, its imagery systematically reveals the violence that project requires" invites topic sentences that take up "the novel presents colonialism as a civilizing project" in one paragraph (examining the surface framing) and "imagery systematically reveals the violence" in another (conducting the counter-reading). The reader can hear the thesis in the topic sentences and track how the argument is being built. This is often the right approach in analytical essays where transparency of structure helps the reader evaluate the argument.
+Number the parts: 1 loud, 2 dirty, 3 kept the town together.
 
-**Implicit coordination** allows more flexibility: the topic sentence doesn't echo the thesis lexically but makes a claim that is clearly *necessary for* the thesis to hold. A good test is to ask: "If this paragraph's claim were false, would the thesis fail?" If yes, the paragraph is earning its place — it is doing argumentative work the thesis requires. If the paragraph could disappear without damaging the thesis, it is probably tangential. The discipline of this test is what separates essays that accumulate relevant material from essays that actually *argue* — where every paragraph has a logical role in the overall case, and the reader can feel the essay converging on the thesis with each paragraph rather than merely continuing alongside it.
+The draft has these topic sentences.
+A: “You could hear the market three streets away.”
+B: “The market hall was built by a man from the north.”
+C: “Whoever wanted news went to the market.”
+
+Now give numbers. A is 1. B is 0. C is 3.
+
+Number 2 is missing. So either write a paragraph, such as “Straw and peels lay in the gutters until Sunday,” or cut “and dirty” from the thesis.
+
+What about the 0? The builder is interesting, but he shows neither loud nor dirty nor together. Take him out, or put him into the background at the beginning.
+
+Sentence C has no word of the thesis and still fits. Where people get news, they meet. If you fear that a reader may miss the link, write: “Whoever wanted news went to the market, and so everybody met there.”
+
+Put the paragraphs in the order 1, 2, 3, as in the thesis.
+
+Here is what does not work: “The market was loud and dirty, but it kept the town together” at the top of every paragraph. That is the thesis again and no step.
+
+For a last check, read only the thesis and the topic sentences. Does it sound like a short version of the text? Then they fit.

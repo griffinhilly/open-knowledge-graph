@@ -1,0 +1,624 @@
+{
+ "topic": "linear-functions",
+ "learner": "self",
+ "understand": {
+  "form": "f(x) = mx + b: one output for each input, and a steady rate m",
+  "rate": "equal steps of the input bring equal steps of the output",
+  "both": "the rate alone is not enough: b tells where it starts",
+  "sets": "without a story the domain is all numbers; if m is not 0, the range is all numbers too",
+  "story": "a story limits the inputs, for example to whole numbers from 0 to 30",
+  "read": "f(3) = 7 says: input 3, output 7, the point (3, 7)"
+ },
+ "can": {
+  "eval": {
+   "claim": "produce",
+   "does": "finds the output of a linear function"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "finds the rule from a table with a steady rate"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "judges whether a change is steady, reads f(x) in stories and chooses sensible inputs"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "turns a story into table, rule and graph and says which inputs make sense"
+  }
+ },
+ "errors": {
+  "thinks-growing-means-linear": {
+   "looks": "takes every growing list for linear",
+   "suggests": "the steps must be equal for equal steps of x",
+   "next": "subtract neighbors and divide by the step of x"
+  },
+  "ignores-the-steps-of-x": {
+   "looks": "compares outputs without looking at the inputs",
+   "suggests": "x may jump by different steps",
+   "next": "divide the change of y by the change of x"
+  },
+  "ignores-the-story": {
+   "looks": "takes every number as a possible input",
+   "suggests": "the story allows only some",
+   "next": "what does the input count or measure?"
+  },
+  "mixes-input-and-output": {
+   "looks": "takes the output for the input",
+   "suggests": "f(3) = 7: 3 goes in, 7 comes out",
+   "next": "say “f of 3 is 7”"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "mixes-up-zero-and-no-slope": {
+   "looks": "mixes up slope 0 and no slope",
+   "suggests": "a level line has slope 0; an upright line has none",
+   "next": "ask which is 0, the rise or the run"
+  },
+  "mixes-up-plus-and-times": {
+   "looks": "takes doubling for a steady step",
+   "suggests": "steady means the same number is added each time",
+   "next": "subtract neighbors"
+  },
+  "thinks-it-must-start-at-zero": {
+   "looks": "expects the line to begin at 0",
+   "suggests": "b may be any number",
+   "next": "look only at the steps"
+  },
+  "thinks-functions-are-straight": {
+   "looks": "takes every straight line for a function",
+   "suggests": "an upright line gives one input many outputs",
+   "next": "hold an upright pencil to the graph"
+  },
+  "thinks-outputs-may-not-repeat": {
+   "looks": "mixes up inputs and outputs in the definition",
+   "suggests": "one input has one output here",
+   "next": "work out f(2): how many results?"
+  },
+  "takes-any-number-for-the-slope": {
+   "looks": "takes the number it sees for the slope",
+   "suggests": "it is the slope only if it is multiplied by x",
+   "next": "work out f(1), f(2), f(3)"
+  },
+  "thinks-the-rate-is-everything": {
+   "looks": "forgets the start",
+   "suggests": "the rate tells the change, not the amount",
+   "next": "ask what is there at 0"
+  },
+  "ignores-the-steady-rate": {
+   "looks": "asks again for a rate that is always the same",
+   "suggests": "steady means the same in each minute",
+   "next": "read the first sentence again"
+  },
+  "takes-the-start-for-the-rate": {
+   "looks": "mixes up the start amount and the change",
+   "suggests": "one is there at x = 0, the other comes with each step",
+   "next": "what is the output for 0?"
+  },
+  "limits-without-reason": {
+   "looks": "shuts out numbers without a reason in the task",
+   "suggests": "only a story or a zero below limits the inputs",
+   "next": "try 0.5 or −2: does anything go wrong?"
+  },
+  "forgets-the-level-case": {
+   "looks": "gives the rule for lines with a slope other than 0",
+   "suggests": "a level line never leaves its height",
+   "next": "work out three outputs"
+  },
+  "adds-the-start-again": {
+   "looks": "adds the start once more",
+   "suggests": "it is already in the old output",
+   "next": "work out two outputs and subtract"
+  },
+  "thinks-it-starts-at-zero": {
+   "looks": "doubles the output with the input",
+   "suggests": "that holds only when b is 0",
+   "next": "work out both outputs"
+  },
+  "mixes-domain-and-range": {
+   "looks": "mixes up inputs and outputs",
+   "suggests": "the domain goes in, the range comes out",
+   "next": "write “in” and “out” over the numbers"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out the value at 0",
+   "suggests": "the starting value is there before any step is taken",
+   "next": "put 0 in first. What comes out?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-out-f",
+   "can": "eval",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "linear"
+    ],
+    "f": true
+   }
+  },
+  {
+   "id": "from-table-to-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "steady-or-not",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "lifu",
+    "items": [
+     {
+      "id": "i1",
+      "show": "f(x) = 4x − 1",
+      "a": "the point (3, 11) is on the graph",
+      "no": {
+       "the point (11, 3) is on the graph": "mixes-input-and-output",
+       "the slope is 11/3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "f(x) = 4x − 1",
+      "a": "5",
+      "no": {
+       "75": "mixes-input-and-output",
+       "4.5": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x: 0, 1, 2, 3\ny: 5, 8, 11, 14",
+      "a": "yes, 3 more each time",
+      "no": {
+       "no, it starts at 5": "thinks-it-must-start-at-zero",
+       "yes, because y grows": "thinks-growing-means-linear"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x: 0, 1, 2, 3\ny: 1, 2, 4, 8",
+      "a": "no, the steps are 1, 2, 4",
+      "no": {
+       "yes, because y grows": "thinks-growing-means-linear",
+       "yes, it doubles steadily": "mixes-up-plus-and-times"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x: 0, 1, 3, 6\ny: 2, 4, 8, 14",
+      "a": "yes, 2 for each 1 of x",
+      "no": {
+       "no, the steps are 2, 4, 6": "ignores-the-steps-of-x",
+       "no, x has gaps": "ignores-the-steps-of-x"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x: 1, 2, 4, 8\ny: 3, 6, 9, 12",
+      "a": "no, x jumps by 1, 2, 4",
+      "no": {
+       "yes, y grows by 3 each time": "ignores-the-steps-of-x",
+       "yes, because y grows": "thinks-growing-means-linear"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "f(x) = 6",
+      "a": "yes, with slope 0",
+      "no": {
+       "no, x is missing": "does-not-test-the-claim",
+       "yes, with slope 6": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x = 6",
+      "a": "no, 6 leads to many y",
+      "no": {
+       "yes, with slope 0": "mixes-up-zero-and-no-slope",
+       "yes, the graph is straight": "thinks-functions-are-straight"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "f(x) = x² + 1",
+      "a": "equal steps of x give unequal steps",
+      "no": {
+       "it has a number added at the end": "thinks-it-must-start-at-zero",
+       "it gives two outputs for one x": "thinks-outputs-may-not-repeat"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "f(x) = 2(x + 3) − x",
+      "a": "yes, it is x + 6",
+      "no": {
+       "no, it has parentheses": "may-be-guessing",
+       "no, x comes twice": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "f(x) = 5/x",
+      "a": "no, x stands below",
+      "no": {
+       "yes, its slope is 5": "takes-any-number-for-the-slope",
+       "yes, x has no exponent": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two functions both have the rate 3.",
+      "a": "their graphs have the same slope",
+      "no": {
+       "they are the same function": "thinks-the-rate-is-everything",
+       "they both go through (0, 3)": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tank gains 4 gallons a minute. You want to know how much it holds after 10 minutes.",
+      "a": "how much was in it at the start",
+      "no": {
+       "nothing, it holds 40 gallons": "thinks-the-rate-is-everything",
+       "how fast it gains in minute 10": "ignores-the-steady-rate"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "f(2) = 9 and f(5) = 21, f is linear.",
+      "a": "4",
+      "no": {
+       "12": "gives-the-rise-only",
+       "1/4": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "f(2) = 9 and f(5) = 21, f is linear.",
+      "a": "1",
+      "no": {
+       "0": "thinks-it-must-start-at-zero",
+       "9": "takes-the-point-as-the-intercept"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "f(x) = −2x + 30 tells the liters left after x minutes.",
+      "a": "30 liters at the start",
+      "no": {
+       "empty after 30 minutes": "mixes-input-and-output",
+       "30 liters lost each minute": "takes-the-start-for-the-rate"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "f(x) = −2x + 30 tells the liters left after x minutes.",
+      "a": "0 to 15",
+      "no": {
+       "0 to 30": "mixes-input-and-output",
+       "all numbers": "ignores-the-story"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "c(n) = 3n + 10 is the cost of n tickets in dollars. You have 25 dollars.",
+      "a": "5",
+      "no": {
+       "8": "forgets-the-start",
+       "85": "mixes-input-and-output"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "c(n) = 3n + 10 is the cost of n tickets in dollars.",
+      "a": "22 dollars",
+      "no": {
+       "12 dollars": "forgets-the-start",
+       "17 dollars": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "No story, only f(x) = −3x + 1.",
+      "a": "all numbers",
+      "no": {
+       "all numbers below 1": "mixes-domain-and-range",
+       "only whole numbers": "limits-without-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "No story, only f(x) = −3x + 1.",
+      "a": "all numbers",
+      "no": {
+       "all numbers below 1": "does-not-test-the-claim",
+       "only negative numbers": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "No story, only f(x) = 5.",
+      "a": "only the number 5",
+      "no": {
+       "all numbers": "forgets-the-level-case",
+       "only the number 0": "mixes-domain-and-range"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "f(x) = 2x + 3",
+      "a": "it grows by 8",
+      "no": {
+       "it grows by 11": "adds-the-start-again",
+       "it grows by 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "f(x) = 2x + 3",
+      "a": "it grows from 13 to 23",
+      "no": {
+       "it doubles to 26": "thinks-it-starts-at-zero",
+       "it grows from 10 to 20": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "f(x) = 3x + 2 and g(x) = 5x − 6",
+      "a": "4",
+      "no": {
+       "1": "may-be-guessing",
+       "2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A car drives 60 miles each hour. d(t) = 60t",
+      "a": "the miles after two and a half hours",
+      "no": {
+       "nothing, 2.5 is not whole": "limits-without-reason",
+       "the hours for 2.5 miles": "mixes-input-and-output"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: f(x) = 7 − 2x\nLine 2: f(−3) = 7 − 2 · (−3)\nLine 3: f(−3) = 1",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: f(1) = 6 and f(4) = 15\nLine 2: rate = (15 − 6) / (4 − 1) = 3\nLine 3: f(x) = 3x + 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: x: 0, 2, 4 and y: 10, 7, 4\nLine 2: y falls by 3, so the rate is −3\nLine 3: f(x) = −3x + 10",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Line 1: f(x) = 0.5x + 4\nLine 2: 9 = 0.5x + 4\nLine 3: x = 10, so f(10) = 9",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-story-with-limits",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a book has 120 pages; you read 15 pages a day",
+      "i": "0, 1, 2, 3",
+      "o": "120, 105, 90, 75 pages left",
+      "f": "f(x) = −15x + 120",
+      "k": "6",
+      "v": "30 pages are left after 6 days",
+      "d": "whole days from 0 to 8"
+     },
+     {
+      "s": "a game room costs 6 dollars to enter and 2 dollars a game; you have 20 dollars",
+      "i": "0, 1, 2, 3",
+      "o": "6, 8, 10, 12 dollars",
+      "f": "f(x) = 2x + 6",
+      "k": "5",
+      "v": "5 games cost 16 dollars in all",
+      "d": "whole numbers of games from 0 to 7"
+     },
+     {
+      "s": "a tub holds 60 gallons and drains 12 gallons a minute",
+      "i": "0, 1, 2, 3",
+      "o": "60, 48, 36, 24 gallons",
+      "f": "f(x) = −12x + 60",
+      "k": "4",
+      "v": "12 gallons are left after 4 minutes",
+      "d": "every time from 0 to 5 minutes, also parts of a minute"
+     },
+     {
+      "s": "a stack of cups is 10 cm high with one cup; each further cup adds 2 cm; there are 12 cups",
+      "i": "1, 2, 3, 4",
+      "o": "10, 12, 14, 16 cm",
+      "f": "f(x) = 2x + 8",
+      "k": "9",
+      "v": "9 cups are 26 cm high",
+      "d": "whole numbers of cups from 1 to 12"
+     },
+     {
+      "s": "a walker starts 3 miles from town and walks away at 2 miles an hour, for 4 hours",
+      "i": "0, 1, 2, 3",
+      "o": "3, 5, 7, 9 miles from town",
+      "f": "f(x) = 2x + 3",
+      "k": "4",
+      "v": "the walker is 11 miles from town after 4 hours",
+      "d": "every time from 0 to 4 hours, also parts of an hour"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "story: {s}",
+   "ask": "say what goes in and what comes out, with units | make a table for the inputs {i}: you should get {o} | write the rule: {f} | find f({k}) and say in one sentence what it means: {v} | which inputs make sense in this story? ({d}) | draw it; decide whether to join the points, and say why | write the same rule without a story: which inputs are allowed now?",
+   "watch": [
+    {
+     "see": "the rule gives the wrong output for 0",
+     "means": "the start and the rate may have changed places",
+     "next": "what is there before anything happens?"
+    },
+    {
+     "see": "the domain is “all numbers”",
+     "means": "the story was forgotten",
+     "next": "try −3 and 1.5: do they mean anything here?"
+    },
+    {
+     "see": "the points are joined although only whole things count",
+     "means": "the line shows inputs that do not exist",
+     "next": "leave single points, or say that the line is only a help for the eye"
+    },
+    {
+     "see": "all steps fit",
+     "means": "rule and story are now two different things for you",
+     "next": "change the story so that part numbers make sense"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typed domains": "no generator; items and the card have them",
+  "judging tables with fresh numbers": "no generator that asks linear or not"
+ },
+ "sources": [
+  "https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions"
+ ],
+ "lines": {
+  "lifu.i1": "What does f(3) = 11 say? Tap one. Then tap the check mark.",
+  "lifu.i1.why": "Input across, output up.",
+  "lifu.i2": "For which x is f(x) = 19? Tap one. Then tap the check mark.",
+  "lifu.i2.why": "4x − 1 = 19, so 4x = 20.",
+  "lifu.i3": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i3.why": "Growing alone would not be enough. The steps are equal.",
+  "lifu.i4": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i4.why": "Doubling is another kind of growth.",
+  "lifu.i5": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i5.why": "x goes on by 1, 2, 3 and y by 2, 4, 6.",
+  "lifu.i6": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i6.why": "Equal steps of y for unequal steps of x: the rate changes.",
+  "lifu.i7": "Is it a linear function? Tap one. Then tap the check mark.",
+  "lifu.i7.why": "f(x) = 0x + 6. Its graph is a level line.",
+  "lifu.i8": "Is y a linear function of x here? Tap one. Then tap the check mark.",
+  "lifu.i8.why": "An upright line is no function at all.",
+  "lifu.i9": "Why is it not linear? Tap one. Then tap the check mark.",
+  "lifu.i9.why": "f(0), f(1), f(2), f(3) are 1, 2, 5, 10.",
+  "lifu.i10": "Does it have a steady rate? Tap one. Then tap the check mark.",
+  "lifu.i10.why": "2x + 6 − x = x + 6.",
+  "lifu.i11": "Does it have a steady rate? Tap one. Then tap the check mark.",
+  "lifu.i11.why": "f(1) = 5, f(2) = 2.5, f(5) = 1: the steps are not equal.",
+  "lifu.i12": "What do you know? Tap one. Then tap the check mark.",
+  "lifu.i12.why": "f(x) = 3x + 1 and g(x) = 3x + 50 have one rate and different starts.",
+  "lifu.i13": "What else do you need? Tap one. Then tap the check mark.",
+  "lifu.i13.why": "It has 40 gallons more than at the start.",
+  "lifu.i14": "What is its rate? Tap one. Then tap the check mark.",
+  "lifu.i14.why": "(21 − 9) / (5 − 2).",
+  "lifu.i15": "What is f(0)? Tap one. Then tap the check mark.",
+  "lifu.i15.why": "Two steps of 4 back from 9.",
+  "lifu.i16": "What does f(0) = 30 say? Tap one. Then tap the check mark.",
+  "lifu.i16.why": "The input 0 is the start.",
+  "lifu.i17": "Which inputs make sense? Tap one. Then tap the check mark.",
+  "lifu.i17.why": "After 15 minutes nothing is left, and time before the start does not count.",
+  "lifu.i18": "How many tickets can you buy at most? Tap one. Then tap the check mark.",
+  "lifu.i18.why": "3 · 5 + 10 = 25, so 5 tickets cost exactly 25 dollars.",
+  "lifu.i19": "Which cost can come out? Tap one. Then tap the check mark.",
+  "lifu.i19.why": "3 · 4 + 10. 20 dollars would need 10/3 tickets.",
+  "lifu.i20": "What is the domain? Tap one. Then tap the check mark.",
+  "lifu.i20.why": "You can put in any number.",
+  "lifu.i21": "What is the range? Tap one. Then tap the check mark.",
+  "lifu.i21.why": "The line falls without end to the right and rises without end to the left. f(−10) is 31.",
+  "lifu.i22": "What is the range? Tap one. Then tap the check mark.",
+  "lifu.i22.why": "Every input gives 5.",
+  "lifu.i23": "You make x greater by 4. What happens to the output? Tap one. Then tap the check mark.",
+  "lifu.i23.why": "Each 1 of x brings 2. The 3 was there before.",
+  "lifu.i24": "You double x from 5 to 10. What happens to the output? Tap one. Then tap the check mark.",
+  "lifu.i24.why": "Only a line through (0, 0) doubles with x.",
+  "lifu.i25": "For which x are both equal? Tap one. Then tap the check mark.",
+  "lifu.i25.why": "14 and 14.",
+  "lifu.i26": "What does d(2.5) mean here? Tap one. Then tap the check mark.",
+  "lifu.i26.why": "Time may be a part of an hour: 150 miles.",
+  "lifu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i27.why": "−2 · (−3) = +6, so it is 13.",
+  "lifu.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i28.why": "6 is the output at 1. At 0 it is 3: f(x) = 3x + 3.",
+  "lifu.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i29.why": "It falls by 3 for 2 of x: rate −1.5.",
+  "lifu.i30": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i30.why": "5 = 0.5x gives 10, and 0.5 · 10 + 4 = 9."
+ }
+}

@@ -1,0 +1,181 @@
+{
+  "title": "Where does a reason start?",
+  "intro": "You are learning where a reason against a deed can start. It can start from the doer, from the other or from the sum.",
+  "errors": {
+    "taken-for-the-doer": {
+      "means": "The word “I” or “we” can make a reason seem to start from the doer.",
+      "next": "Ask: what would have to change for the reason to go away, something about you or them?"
+    },
+    "taken-for-the-other": {
+      "means": "Somebody is affected in nearly every case, so it can seem to be about them.",
+      "next": "Ask: is it about what they can claim, or about how much good there is in all?"
+    },
+    "taken-for-the-sum": {
+      "means": "Something bad would happen, and that can sound like counting.",
+      "next": "Ask: is anything added up or compared?"
+    },
+    "taken-for-everybody": {
+      "means": "A good reason that you can understand can seem to be for everybody.",
+      "next": "Put a stranger in the person's place. Does the reason still speak to them?"
+    },
+    "taken-for-one-person": {
+      "means": "One person is named, so the reason can seem to be theirs alone.",
+      "next": "Ask: would it be just as good if somebody else did it?"
+    }
+  },
+  "tasks": {
+    "where-does-the-no-start": {
+      "title": "Where does the no start?",
+      "about": "This checks whether you can tell where a reason against a plan starts."
+    },
+    "everybodys-reason-or-mine": {
+      "title": "Everybody's or mine?",
+      "about": "This checks whether a reason speaks to anybody or to one person only."
+    },
+    "one-no-three-reasons": {
+      "title": "One no, three reasons",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The plan: {p}.",
+      "say": "Write three reasons against it: from the doer, from the other person, and from the sum of good and harm.\nCompare:\n{x}\nNow the person says yes. Which reason falls away?\nChange it back. Now something very good would come of it. Which reason gets weaker?\nWhich reason is strongest here? What would you ask about it?",
+      "watch": [
+        {
+          "see": "If all three sound the same:",
+          "means": "The starting point differs, not the ending.",
+          "next": "Begin them with “I ...,” “They ...” and “All in all ...”."
+        },
+        {
+          "see": "If the doer's reason sounds vain:",
+          "means": "Critics say so too.",
+          "next": "Write what a defender says: my deeds are the part of the world I answer for."
+        },
+        {
+          "see": "If the sum speaks for the plan:",
+          "means": "That can happen.",
+          "next": "Write what the other two reasons say to that."
+        },
+        {
+          "see": "If their yes changes nothing for you:",
+          "means": "Then your reason starts from the doer.",
+          "next": "Say what it is about the deed itself."
+        }
+      ],
+      "values": {
+        "doer: I will not be one who makes others small\nother: she has not said yes\nsum: a short laugh, a long hurt": "Doer: I will not be one who makes others small.\nOther: they have not said yes.\nSum: a short laugh, a long hurt.",
+        "doer: it would be my lie\nother: he has a claim to the truth, told gently\nsum: comfort today, lost trust later; perhaps the sum even says yes": "Doer: it would be my lie.\nOther: he has a claim to the truth, told gently.\nSum: comfort today, lost trust later. Or the sum may even say yes.",
+        "doer: I would be cheating\nother: he has a right to run\nsum: a better time for the team, sorrow for one": "Doer: I would be cheating.\nOther: they have a right to run.\nSum: a better time for the team, sorrow for one.",
+        "doer: I would be passing for somebody else\nother: he did not allow it\nsum: fun for one, trouble for him and for the woman at the door": "Doer: I would be passing for somebody else.\nOther: the neighbor did not allow it.\nSum: fun for one, trouble for two people."
+      }
+    },
+    "how-much-is-mine": {
+      "title": "How much is mine?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Somebody has two good reasons: {w}",
+      "say": "Which reason speaks to anybody? Which speaks only to this person?\nIdeas:\n{x}\nMake one voice convincing: “Always do what does the most good, whoever you are.”\nThen another: “A life with nothing of your own to care for would be nobody's life.” Make it convincing too.\nIs there an answer between them?\nWrite five sentences to this person: what you would not demand, and what you would hope for.",
+      "watch": [
+        {
+          "see": "If the second voice sounds selfish:",
+          "means": "Caring for a brother or a garden is not caring for yourself.",
+          "next": "Write whom or what it is about."
+        },
+        {
+          "see": "If the first voice sounds cold:",
+          "means": "It takes strangers as seriously as friends.",
+          "next": "Let a stranger who needs help say one sentence."
+        },
+        {
+          "see": "If you found a rule such as “one evening a week”:",
+          "means": "That is one answer, and many people live so.",
+          "next": "Ask whose reason the rule rests on."
+        },
+        {
+          "see": "If you thought of your own time:",
+          "means": "You need not write about that.",
+          "next": "Stay with the person on the card."
+        }
+      ],
+      "values": {
+        "for everybody: help at the shelter\nonly Lea: her book, half done\nboth can be good reasons": "For everybody: help at the shelter.\nOnly Lea: her book, half done.\nBoth can be good reasons.",
+        "for everybody: twenty children\nonly Omar: his brother, his word": "For everybody: twenty children.\nOnly Omar: his brother and his word.",
+        "for everybody: more trees\nonly Nina: the bond with her grandmother": "For everybody: more trees.\nOnly Nina: the bond with her grandmother.",
+        "for everybody: a cleaner park\nonly Hugo: what he has worked for since he was small": "For everybody: a cleaner park.\nOnly Hugo: what he has worked for since he was small."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The speaker looks at what the speaker would be doing.",
+    "g1.r2": "“My lie” is the heart of it.",
+    "g1.r3": "Good results are granted, and still: not I.",
+    "g1.r4": "It is about the doer's own record.",
+    "g1.r5": "Doing it oneself is what counts here.",
+    "g1.r6": "The other said yes. The doer's own no remains.",
+    "g1.r7": "The reason comes from the speaker's own office.",
+    "g1.r8": "The breach would be the speaker's.",
+    "g1.r9": "It looks only at what the speakers would do.",
+    "g1.r10": "What the speaker aims at is decisive.",
+    "g1.r11": "It asks what the speaker may do.",
+    "g1.r12": "The question goes back to the doers.",
+    "g1.r13": "Her missing yes, her picture.",
+    "g1.r14": "He may not be used: this starts from him.",
+    "g1.r15": "The claim is his.",
+    "g1.r16": "Only those who have the claim can give it up.",
+    "g1.r17": "Tim's ownership, not Tim's sorrow.",
+    "g1.r18": "Her no ends it.",
+    "g1.r19": "It is owed to the one concerned.",
+    "g1.r20": "He would be used, without consent.",
+    "g1.r21": "The right of the one concerned.",
+    "g1.r22": "The turn belongs to Kofi, and that is the reason.",
+    "g1.r23": "The guest may not be used as a mere means.",
+    "g1.r24": "The consent of those concerned is missing.",
+    "g1.r25": "Three are weighed against thirty.",
+    "g1.r26": "The balance decides.",
+    "g1.r27": "A loss is set against a gain.",
+    "g1.r28": "Two plans are compared by numbers.",
+    "g1.r29": "A gain and a cost are weighed.",
+    "g1.r30": "An account with a clear result.",
+    "g1.r31": "It looks at the effect on all.",
+    "g1.r32": "The harm is added up over all.",
+    "g1.r33": "The gain is smaller than the damage.",
+    "g1.r34": "It counts broken plates.",
+    "g1.r35": "It looks for the place where the most is gained.",
+    "g1.r36": "Fun against trouble.",
+    "g1": "Somebody says no to a plan. Where does the reason start? Tap one. Then tap the check mark.",
+    "g1.a": "from the doer: what I may do or want to have done (agent-centered)",
+    "g1.p": "from the other: what this person can claim (patient-centered)",
+    "g1.s": "from the sum: how much good or harm comes of it in all",
+    "g2.r1": "Whoever passes has this reason.",
+    "g2.r2": "The child needs somebody. It need not be Omar.",
+    "g2.r3": "The water is lost whoever sees it.",
+    "g2.r4": "Any rider could fall, and anybody could drag it away.",
+    "g2.r5": "It need not be Ben. Anybody could take the bag.",
+    "g2.r6": "The food does not ask who puts it away.",
+    "g2.r7": "More trees are good, whoever plants them.",
+    "g2.r8": "Whoever knows the way could tell it.",
+    "g2.r9": "Letting it out is good, whoever does it.",
+    "g2.r10": "The mistake misleads people, whoever notices it.",
+    "g2.r11": "Everybody with a spare blanket has this reason.",
+    "g2.r12": "The danger speaks to everybody who sees it.",
+    "g2.r13": "That it is worth hearing is so for all.",
+    "g2.r14": "Any passer-by could do it as well.",
+    "g2.r15": "Their need is there for everybody who passes with a can.",
+    "g2.r16": "Tea helps, whoever makes it.",
+    "g2.r17": "The word is hers, not that of a passer-by.",
+    "g2.r18": "A stranger would not have this tie.",
+    "g2.r19": "The one who borrows gives back.",
+    "g2.r20": "Whoever left it there has a special reason to clear it away.",
+    "g2.r21": "The thanks are owed by Ben.",
+    "g2.r22": "It is her project. Others have others.",
+    "g2.r23": "It comes with his job.",
+    "g2.r24": "The trust was placed in her.",
+    "g2.r25": "It speaks to Ola as a friend.",
+    "g2.r26": "It is his work, and his name stands on it.",
+    "g2.r27": "They expect her, not just anybody.",
+    "g2.r28": "The race matters to him in a way in which it does not matter to others.",
+    "g2.r29": "The debt is Nina's.",
+    "g2.r30": "Only he can take back his own lie.",
+    "g2.r31": "Another player would not fulfil this hope.",
+    "g2.r32": "What a host owes the guests, another guest does not.",
+    "g2": "A reason is named. Whose reason is it? Tap one. Then tap the check mark.",
+    "g2.e": "it speaks to anybody who could do it (agent-neutral)",
+    "g2.o": "it speaks to this person only (agent-relative)"
+  }
+}

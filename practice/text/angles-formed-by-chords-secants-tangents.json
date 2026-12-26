@@ -1,0 +1,183 @@
+{
+ "title": "Angles made by lines and a circle",
+ "intro": "You are learning how large an angle is when two lines meet a circle.",
+ "errors": {
+  "adds-where-to-subtract": {
+   "means": "Outside the circle, the near arc is taken away from the far one.",
+   "next": "Say whether the corner is inside or outside."
+  },
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "forgets-the-rest-of-the-circle": {
+   "means": "Both arcs together cannot be more than 360°.",
+   "next": "Work out how large the other arc is with your answer."
+  },
+  "forgets-to-double-back": {
+   "means": "The difference of the arcs is twice the angle.",
+   "next": "Test your arcs with the rule."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "gives-the-whole-arc": {
+   "means": "A corner on the circle has half of the arc it faces.",
+   "next": "Say whether the corner lies at the center or on the circle."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or flipped drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "halves-at-the-center": {
+   "means": "Only at the center is the angle as large as its arc.",
+   "next": "Check whether this corner is at the center."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "mixes-up-the-words": {
+   "means": "A tangent touches, a secant cuts through, and a chord ends on the circle.",
+   "next": "Count the points that the line shares with the circle."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "Each angle faces its own arc.",
+   "next": "Follow the two sides to the arc between them."
+  },
+  "subtracts-where-to-add": {
+   "means": "Inside the circle, both arcs are added.",
+   "next": "Say whether the corner is inside or outside."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "uses-another-rule": {
+   "means": "This rule belongs to another place of the corner.",
+   "next": "Say where the corner lies before you use a rule."
+  },
+  "uses-one-arc-only": {
+   "means": "One arc is enough only for a corner on the circle.",
+   "next": "Make both sides longer and find the second arc."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "corner-on-the-circle": {
+   "title": "On the circle",
+   "about": "This checks that you can find an angle on the circle or at the center."
+  },
+  "touching-or-through-the-center": {
+   "title": "Tangent or diameter",
+   "about": "This checks that you can use a right angle at the circle."
+  },
+  "on-inside-outside": {
+   "title": "On, inside or outside?",
+   "about": "This checks that you find the corner, take the right arcs and spot slips."
+  },
+  "angles-on-a-clock-circle": {
+   "title": "Angles on a clock circle",
+   "materials": "a sheet of paper, a compass, a ruler, a protractor, a pencil",
+   "setup": "Draw a circle of radius 4 cm in the middle of an upright sheet. Mark 12 dots like a clock, 30° apart at the center.",
+   "say": "1. Draw chords {i}. Mark the angle facing the arc between their first numbers. Work it out from two arcs, then measure. Check: {n}.\n2. Draw lines through {o} until they meet outside. Work out and measure the angle. Check: {u}.\n3. Draw a tangent at 12, then the chord from 12 to {t}. How large is the smaller angle? Check: {v}.\n4. Write rules: on, inside, outside.\n5. Prove the inside rule: join two chord ends.",
+   "watch": [
+    {
+     "see": "If your measured angle is 1° or 2° off:",
+     "means": "Dots and lines have a width.",
+     "next": "Measure along longer lines."
+    },
+    {
+     "see": "If you measured the angle beside it:",
+     "means": "The two angles together make 180°.",
+     "next": "Find the arc that your angle faces."
+    },
+    {
+     "see": "If the outside lines do not meet on the sheet:",
+     "means": "You may be following them to the wrong side.",
+     "next": "Follow them toward the side of the smaller arc."
+    },
+    {
+     "see": "When your proof has an exterior angle and two halves of arcs:",
+     "means": "That is the whole proof.",
+     "next": "Try it for a corner outside."
+    }
+   ],
+   "safety": "A compass has a point: work on a pad and close it when you finish."
+  }
+ },
+ "lines": {
+  "arc.i1": "How large is the angle at 12? Tap one. Then tap the check mark.",
+  "arc.i1.why": "The corner is on the circle. From 4 to 7 the arc is 90°, and half of it is 45°.",
+  "arc.i2": "How large is the angle that faces the arc from 12 to 3? Tap one. Then tap the check mark.",
+  "arc.i2.why": "The arcs are 90° (12 to 3) and 60° (6 to 8): (90 + 60)/2 = 75.",
+  "arc.i3": "How large is the angle that faces the arc from 1 to 3? Tap one. Then tap the check mark.",
+  "arc.i3.why": "The arcs are 60° (1 to 3) and 120° (6 to 10): (60 + 120)/2 = 90.",
+  "arc.i4": "How large is the angle that faces the arc from 12 to 2? Tap one. Then tap the check mark.",
+  "arc.i4.why": "The arcs are 60° (12 to 2) and 150° (4 to 9): (60 + 150)/2 = 105.",
+  "arc.i5": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i5.why": "The far arc from 4 to 10 is 180°, the near arc from 1 to 3 is 60°: (180 − 60)/2 = 60.",
+  "arc.i6": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i6.why": "The far arc from 4 to 9 is 150°, the near arc is 30°: (150 − 30)/2 = 60.",
+  "arc.i7": "How large is the angle between them on the side of 2? Tap one. Then tap the check mark.",
+  "arc.i7.why": "The chord cuts off the arc from 12 to 4, which is 120°. Half of it is 60°.",
+  "arc.i8": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i8.why": "The chord is a diameter. The arc is 180°, and half of it is 90°.",
+  "arc.i9": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i9.why": "The far arc is 240°, the near one 120°: (240 − 120)/2 = 60.",
+  "arc.i10": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i10.why": "The far arc is 270°, the near one 90°: (270 − 90)/2 = 90.",
+  "arc.i11": "How large is each angle of the triangle? Tap one. Then tap the check mark.",
+  "arc.i11.why": "Each corner is on the circle and faces an arc of 120°.",
+  "arc.i12": "Which angle is larger, at 12 or at 1? Tap one. Then tap the check mark.",
+  "arc.i12.why": "Both corners are on the circle and face the same arc from 5 to 9.",
+  "arc.i13": "How large is the angle facing them? Tap one. Then tap the check mark.",
+  "arc.i13.why": "(70 + 110)/2 = 90.",
+  "arc.i14": "How large is the angle? Tap one. Then tap the check mark.",
+  "arc.i14.why": "(130 − 50)/2 = 40.",
+  "arc.i15": "How large is the angle? Tap one. Then tap the check mark.",
+  "arc.i15.why": "The corner is on the circle, so take half of the arc.",
+  "arc.i16": "How large is the arc across? Tap one. Then tap the check mark.",
+  "arc.i16.why": "(100 + 60)/2 = 80.",
+  "arc.i17": "How large is the far arc? Tap one. Then tap the check mark.",
+  "arc.i17.why": "(90 − 40)/2 = 25.",
+  "arc.i18": "How large is the smaller arc between the points where they touch? Tap one. Then tap the check mark.",
+  "arc.i18.why": "The angle is 180° minus this arc: 180 − 130 = 50.",
+  "arc.i19": "Which arcs count? Tap one. Then tap the check mark.",
+  "arc.i19.why": "The sides cross the circle twice, so two arcs lie between them.",
+  "arc.i20": "Which arcs count? Tap one. Then tap the check mark.",
+  "arc.i20.why": "Make the sides longer past the corner: they cut out the second arc.",
+  "arc.i21": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i21.why": "The arc across is 80° too: (80 + 80)/2 = 80.",
+  "arc.i22": "What must you do with the arc on the near side once the corner is outside? Tap one. Then tap the check mark.",
+  "arc.i22.why": "On the circle that arc is 0. Beyond it, it is taken away.",
+  "arc.i23": "What is it called? Tap one. Then tap the check mark.",
+  "arc.i23.why": "A secant cuts the circle in two points. A chord ends on the circle.",
+  "arc.i24": "Why does the angle APB equal the angles at B and C of triangle BPC together? Tap one. Then tap the check mark.",
+  "arc.i24.why": "A, P and C lie on one line, so APB lies outside triangle BPC at P.",
+  "arc.i25": "How large is it? Tap one. Then tap the check mark.",
+  "arc.i25.why": "Its corner C lies on the circle, and its sides go to A and B.",
+  "arc.i26": "What is that? Tap one. Then tap the check mark.",
+  "arc.i26.why": "The proof with the exterior angle covers every pair of chords.",
+  "arc.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arc.i27.why": "Inside you add: (100 + 60)/2 = 80.",
+  "arc.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arc.i28.why": "Half of the difference: 120/2 = 60.",
+  "arc.i29": "What is wrong? Tap one. Then tap the check mark.",
+  "arc.i29.why": "Half of one arc holds only for a corner on the circle.",
+  "arc.i30": "What do two arcs across from each other add up to? Tap one. Then tap the check mark.",
+  "arc.i30.why": "Half of their sum is 90°.",
+  "arc.i31": "What is true of the two arcs between them? Tap one. Then tap the check mark.",
+  "arc.i31.why": "Join two ends across. The alternate interior angles are equal, so their arcs are equal too.",
+  "arc.i32": "What happens to the angle outside? Tap one. Then tap the check mark.",
+  "arc.i32.why": "It is 180° minus this arc."
+ }
+}

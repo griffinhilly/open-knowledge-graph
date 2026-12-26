@@ -1,0 +1,196 @@
+{
+  "title": "Said and suggested",
+  "intro": "You are learning that what a person says and what they mean can be two things.",
+  "errors": {
+    "taken-for-said": {
+      "means": "You hear it so clearly that it seems to be in the words.",
+      "next": "Ask: could the speaker add “but that is not so” without contradiction?"
+    },
+    "taken-for-suggested": {
+      "means": "It would fit the scene, so it can seem to be hinted.",
+      "next": "Ask: would a listener get it from these words, or do you add it yourself?"
+    },
+    "taken-for-neither": {
+      "means": "The words do not mention it, so it can seem not to be there.",
+      "next": "Ask: why does the speaker say just this, and no more?"
+    },
+    "taken-for-quantity": {
+      "means": "Most hints leave something out, so it can seem to be about how much was said.",
+      "next": "Ask: does the sentence answer the question, only too weakly?"
+    },
+    "taken-for-quality": {
+      "means": "A sentence that sounds odd or exaggerated can seem untrue.",
+      "next": "Ask: taken word for word, could it be true?"
+    },
+    "taken-for-relation": {
+      "means": "The answer comes in from the side, so it can seem off the subject.",
+      "next": "Ask: is it about something else, or the same thing in an odd way?"
+    },
+    "taken-for-manner": {
+      "means": "The sentence is striking, so the wording can seem to be the point.",
+      "next": "Ask: would there be a much shorter way to say the same?"
+    }
+  },
+  "tasks": {
+    "said-suggested-or-neither": {
+      "title": "Said or suggested?",
+      "about": "This checks whether you can tell what is said, what is suggested and what is neither."
+    },
+    "which-expectation": {
+      "title": "Which expectation?",
+      "about": "This checks whether you can tell which expectation a speaker breaks on purpose."
+    },
+    "take-it-back": {
+      "title": "Take it back",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "1. {a}\n2. {b}",
+      "say": "Write everything a listener takes from each sentence.\nTake each thing back: say the sentence, then add “but that is not so.”\nIf that sounds like a correction, mark “suggested.” If it contradicts, mark “said.”\nCompare:\n{x}\nSay sentence 1 in quite other words. Does the hint stay?\nInvent a scene where sentence 1 hints at nothing of the kind.",
+      "watch": [
+        {
+          "see": "If taking back sounds odd to you every time:",
+          "means": "Odd is not yet a contradiction.",
+          "next": "Ask whether both halves could be true at once."
+        },
+        {
+          "see": "If you found only one thing:",
+          "means": "There is mostly more: who, when, how many, why.",
+          "next": "Ask a partner what they would conclude."
+        },
+        {
+          "see": "If the hint disappears when you reword the sentence:",
+          "means": "It may have hung on a special word.",
+          "next": "Compare “She sang” with a long, roundabout version."
+        },
+        {
+          "see": "If it is still hinted in your scene:",
+          "means": "The scene needs another reason for the weak word.",
+          "next": "Let the speaker know only part of the matter."
+        }
+      ],
+      "values": {
+        "1: “some, in fact all” works: suggested\n2: “two are broken, and none is broken” does not: said": "1. “Some, in fact all” works, so it was suggested.\n2. “Two are broken, and none is broken” does not, so it was said.",
+        "1: “... and all the others too” works\n2: “... but not the last one” does not": "1. “... and all the others too” works.\n2. “... but not the last one” does not.",
+        "1: “... though the other way round” works\n2: here the order is said": "1. “... though the other way round” works.\n2. Here the order is said.",
+        "1: “... and if you do not, you get them too” is odd, but no contradiction\n2: here it is one": "1. “... and if you do not, you get them too” is odd, but no contradiction.\n2. Here it is one."
+      }
+    },
+    "true-and-misleading": {
+      "title": "True but misleading",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Something true was said.\n{t}",
+      "say": "Write what was said. Beside it, write what a listener takes from it.\nWhich did the listener rely on: enough, true, to the point or clear?\nCompare:\n{x}\nRewrite it so it no longer misleads.\nOne voice says, “Every word was true.” Another says, “You knew what I would believe.” Write three sentences for each.\nWrite two questions a careful listener could ask.",
+      "watch": [
+        {
+          "see": "If you called it a lie:",
+          "means": "Many would say so, many not. A lie is mostly taken to be a false statement.",
+          "next": "Write what is the same and what is different."
+        },
+        {
+          "see": "If you blamed the listener:",
+          "means": "The listener did what we all do in a talk.",
+          "next": "Write what the listener was entitled to expect."
+        },
+        {
+          "see": "If your honest version is very long:",
+          "means": "One more fact is often enough.",
+          "next": "Cross out what does not change the picture."
+        },
+        {
+          "see": "If you find such sentences everywhere:",
+          "means": "They are not always meant badly.",
+          "next": "Write one that came about by mistake."
+        }
+      ],
+      "values": {
+        "taken from it: the soup was eaten\nhonest: “I had two plates and poured the rest away.”": "Taken from it: the soup was eaten.\nHonest: “I had two plates and poured the rest away.”",
+        "taken from it: nearly everybody loves it\nhonest: “Ten people wrote to us, and nine of them love it.”": "Taken from it: nearly everybody loves it.\nHonest: “Ten people wrote to us, and nine of them love it.”",
+        "taken from it: only the cat\nhonest: “The cat, and I was in there too.”": "Taken from it: only the cat.\nHonest: “The cat, and I was in there too.”",
+        "taken from it: a lot of fruit\nhonest: “Contains 1 berry”": "Taken from it: a lot of fruit.\nHonest: “Contains 1 berry.”"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "Five less three: it follows from the words.",
+    "g1.r2": "One cannot have a baker for a brother without having a brother.",
+    "g1.r3": "Shut is not open: it was said.",
+    "g1.r4": "It follows from the order.",
+    "g1.r5": "That is just what was said.",
+    "g1.r6": "“Nobody but Ana” includes it.",
+    "g1.r7": "To stop means not to go on.",
+    "g1.r8": "It is one half of the answer.",
+    "g1.r9": "“Both” says that there are two.",
+    "g1.r10": "It follows from the two halves.",
+    "g1.r11": "The same thing from the other end.",
+    "g1.r12": "One would have said “all.” Yet “some, in fact all” is no contradiction.",
+    "g1.r13": "The answer avoids the music.",
+    "g1.r14": "A closed shop would be no help. It was not said.",
+    "g1.r15": "The cold is given in place of a no.",
+    "g1.r16": "Otherwise a yes would have been enough.",
+    "g1.r17": "For hot soup one would use the stronger word.",
+    "g1.r18": "Said was only one after the other.",
+    "g1.r19": "Why else mention Ben?",
+    "g1.r20": "One names what one has. It could be taken back.",
+    "g1.r21": "Whoever meant both could have said “and.”",
+    "g1.r22": "Otherwise one would say “he lifted it.”",
+    "g1.r23": "Nobody mentioned who it was.",
+    "g1.r24": "The talk is not about colors.",
+    "g1.r25": "Kim is not mentioned at all.",
+    "g1.r26": "It could sell anything.",
+    "g1.r27": "Of a marriage nothing is said.",
+    "g1.r28": "No path leads from the soup to the mood.",
+    "g1.r29": "Where they sing nobody has said.",
+    "g1.r30": "About the bike one learns only that it has been sold.",
+    "g1.r31": "What was in it stays open.",
+    "g1.r32": "How Ira came was not the subject.",
+    "g1.r33": "The sentence looks back, not forward.",
+    "g1": "A short talk, then a claim. Is the claim said, suggested or neither? Tap one. Then tap the check mark.",
+    "g1.s": "said: it is in the words or follows from them",
+    "g1.m": "suggested: one gathers it, and it could be taken back",
+    "g1.n": "neither: the talk gives no ground for it",
+    "g2.r1": "True, but far too little for this question.",
+    "g2.r2": "A number instead of a judgment.",
+    "g2.r3": "Much too vague for this question. Perhaps the speaker does not want to say more.",
+    "g2.r4": "Of five dishes only one is named.",
+    "g2.r5": "No name, though names were asked for.",
+    "g2.r6": "Taken word for word it says nothing at all. So one looks for more.",
+    "g2.r7": "The question asks for details and gets none.",
+    "g2.r8": "That much is known in advance.",
+    "g2.r9": "Every book has pages. The hint: choose for yourself.",
+    "g2.r10": "It repeats itself, and means: you have to keep to it.",
+    "g2.r11": "Nobody believes that, and Ada shows that she does not either.",
+    "g2.r12": "A million it was not. It means: very often.",
+    "g2.r13": "Everybody sees that it is not true.",
+    "g2.r14": "Taken word for word it is false. She knows a lot.",
+    "g2.r15": "Nobody would believe it.",
+    "g2.r16": "An untruth on purpose: I do not believe you.",
+    "g2.r17": "It is not, but it is heavy.",
+    "g2.r18": "Nobody lives that long at a bus stop.",
+    "g2.r19": "A test is no cake. It was easy.",
+    "g2.r20": "There is no thanks in it. The speaker is angry.",
+    "g2.r21": "The sudden change of subject means: not here, not now.",
+    "g2.r22": "The kite has nothing to do with it. That is the no.",
+    "g2.r23": "Whoever turns to supper does not want to answer.",
+    "g2.r24": "The timetable does not answer the question about Kim.",
+    "g2.r25": "Suddenly it is about salt: better not to ask.",
+    "g2.r26": "From the price to a hat: the price stays secret.",
+    "g2.r27": "The heron is in place of an answer.",
+    "g2.r28": "A shoelace has nothing to do with gates.",
+    "g2.r29": "Snails instead of a yes or a no.",
+    "g2.r30": "The moon helps to get past the question.",
+    "g2.r31": "One could say “she sang.” So something was not right with the singing.",
+    "g2.r32": "“He parked” would be enough. So it was hard work.",
+    "g2.r33": "Spelled out, so that he does not understand it.",
+    "g2.r34": "Two denials in place of “I may come”: do not count on it.",
+    "g2.r35": "Such a detour has a purpose: a smile about the aunt.",
+    "g2.r36": "So stiff a sentence for a cake makes one listen.",
+    "g2.r37": "For “he went to school” that is long, so something was off.",
+    "g2.r38": "Everybody at the table knows who it is.",
+    "g2.r39": "The long way round shows how she shut it.",
+    "g2.r40": "Two nots to be untied. Said plainly: tired.",
+    "g2": "The speaker breaks an expectation on purpose, so you look further. Which one? Tap one. Then tap the check mark.",
+    "g2.q": "to say enough (quantity)",
+    "g2.t": "to say what one believes (quality)",
+    "g2.r": "to keep to the point (relation)",
+    "g2.m": "to be clear and brief (manner)"
+  }
+}

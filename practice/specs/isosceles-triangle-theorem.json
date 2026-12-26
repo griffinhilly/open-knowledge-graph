@@ -1,0 +1,600 @@
+{
+ "topic": "isosceles-triangle-theorem",
+ "learner": "self",
+ "understand": {
+  "thm": "if two sides of a triangle are equal, the angles across from them are equal",
+  "conv": "converse: if two angles are equal, the sides across from them are equal; also true, but it needs its own proof",
+  "names": "legs: the two equal sides; vertex angle: between them; base angles: the other two, at the ends of the third side",
+  "where": "the base need not lie at the bottom",
+  "proof": "the line that halves the vertex angle makes two triangles, congruent by SAS; so the base angles match",
+  "eq": "three equal sides give three angles of 60°, and the other way around",
+  "sum": "vertex angle + two base angles = 180°"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds a base angle or the vertex angle"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "keeps the vertex and the base angles apart, also with an outside angle"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "tells the theorem from its converse, follows the proof, uses it, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "folds and cuts an isosceles triangle, tests both sentences and proves one"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-a-case-too-many": {
+   "looks": "keeps a case that cannot be",
+   "suggests": "two such angles would be more than 180°",
+   "next": "add the three angles of each case"
+  },
+  "finds-one-case-only": {
+   "looks": "finds one case and stops",
+   "suggests": "the given angle may lie at two places",
+   "next": "where else could the angle be?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "goes-by-the-bottom": {
+   "looks": "goes by the way the triangle lies",
+   "suggests": "base angles are named after the equal sides",
+   "next": "turn the paper: do the equal sides change?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "names-what-not-why": {
+   "looks": "says the claim again in place of a reason",
+   "suggests": "a reason names an earlier fact",
+   "next": "ask “how do you know?” once more"
+  },
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "says-settled-although-it-is-open": {
+   "looks": "takes the facts for enough although another figure fits them too",
+   "suggests": "a fact was perhaps added by eye",
+   "next": "try to draw a second, different figure with the same facts"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "takes-the-vertex-angle": {
+   "looks": "takes the angle between the equal sides for a base angle",
+   "suggests": "the equal angles lie across from the equal sides",
+   "next": "mark the equal sides; which corners do they not share?"
+  },
+  "turns-the-sentence-around": {
+   "looks": "uses the converse, the sentence turned around, as if it were the same sentence",
+   "suggests": "“if A, then B” does not say “if B, then A”; each needs its own reason",
+   "next": "say first what is given, then what follows"
+  },
+  "uses-another-rule": {
+   "looks": "takes a rule that belongs to another case",
+   "suggests": "two rules may look alike",
+   "next": "say what must be given before this rule may be used"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  },
+  "uses-the-end-as-a-start": {
+   "looks": "uses what is to be shown as a reason",
+   "suggests": "that goes in a circle",
+   "next": "what is given, and what do you want to show?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-angle-between-equal-sides",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "isoTop"
+    ]
+   }
+  },
+  {
+   "id": "top-or-base",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "isoTop",
+     "isoBase"
+    ]
+   }
+  },
+  {
+   "id": "equal-sides-equal-angles",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "iso",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In PQR the sides PQ and PR are equal.",
+      "a": "those at Q and R",
+      "no": {
+       "those at P and Q": "takes-the-vertex-angle",
+       "those at P and R": "takes-the-vertex-angle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In ABC the angles at A and B are equal.",
+      "a": "AC and BC",
+      "no": {
+       "AB and AC": "pairs-the-wrong-parts",
+       "AB and BC": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The angle between the equal sides is 40°.",
+      "a": "70°",
+      "no": {
+       "140°": "forgets-to-halve",
+       "40°": "takes-the-vertex-angle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A base angle is 40°.",
+      "a": "100°",
+      "no": {
+       "70°": "takes-the-vertex-angle",
+       "140°": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A triangle has two equal sides and an angle of 50°. Nothing says where it lies.",
+      "a": "50° and 80°, or 65° twice",
+      "no": {
+       "only 50° and 80°": "finds-one-case-only",
+       "only 65° twice": "finds-one-case-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A triangle has two equal sides and an angle of 100°. Nothing says where it lies.",
+      "a": "40° twice",
+      "no": {
+       "100° and −20°": "overlooks-a-contradiction",
+       "40° twice, or 100° and 40°": "finds-a-case-too-many"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The base angles are 3x + 10 and 5x − 14 degrees.",
+      "a": "12",
+      "no": {
+       "24": "stops-one-step-early",
+       "23": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The base angles are 3x + 10 and 5x − 14 degrees, with x = 12.",
+      "a": "88°",
+      "no": {
+       "46°": "gives-another-part",
+       "134°": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A triangle has three equal sides.",
+      "a": "each is 60°",
+      "no": {
+       "two are 60°, one is open": "uses-one-fact-only",
+       "nothing": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A triangle has two angles of 60°.",
+      "a": "all three are equal",
+      "no": {
+       "two are equal, one is open": "uses-one-fact-only",
+       "nothing": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A triangle has two equal sides and an angle of 60°.",
+      "a": "all sides are equal",
+      "no": {
+       "the 60° must lie at the top": "claims-too-much",
+       "only two sides are equal": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The proof draws AD, which halves the angle at A. AB = AC is given.",
+      "a": "SAS, they share AD",
+      "no": {
+       "AAA, all angles match": "takes-similar-for-congruent",
+       "the base angles are equal": "uses-the-end-as-a-start"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The proof uses “the angles at B and C are equal” in line 2, to show that they are equal in line 5.",
+      "a": "it goes in a circle",
+      "no": {
+       "nothing, it is true": "uses-the-end-as-a-start",
+       "line 5 is not needed": "names-what-not-why"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "ABD and ACD are congruent by SAS.",
+      "a": "they are matching parts",
+      "no": {
+       "SAS is about angles": "uses-another-rule",
+       "the triangle looks even": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "To prove the converse you start with equal angles at B and C and halve the angle at A by AD.",
+      "a": "AAS",
+      "no": {
+       "SAS": "uses-the-end-as-a-start",
+       "SSA": "uses-another-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“If two sides are equal, the angles across are equal.”",
+      "a": "equal angles, so equal sides across",
+      "no": {
+       "unequal sides, so unequal angles": "turns-the-sentence-around",
+       "equal sides, so an equal base": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“If a triangle has three equal sides, then it has two equal sides.”",
+      "a": "no",
+      "no": {
+       "yes": "turns-the-sentence-around",
+       "only for right triangles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A triangle with two equal sides lies on one of its equal sides.",
+      "a": "those across from the equal sides",
+      "no": {
+       "the two at the bottom": "goes-by-the-bottom",
+       "the two at the left": "goes-by-the-bottom"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In ABC, AB = AC. The point M is the middle of BC.",
+      "a": "it halves the angle at A",
+      "no": {
+       "it is as long as AB": "goes-by-the-look",
+       "it is half of BC": "claims-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In ABC, AB = AC. The point M is the middle of BC.",
+      "a": "90°",
+      "no": {
+       "60°": "may-be-guessing",
+       "it depends on the triangle": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sides 7, 7 and 10",
+      "a": "the one between the 7s",
+      "no": {
+       "one at the end of the 10": "pairs-the-wrong-parts",
+       "all are equal": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A triangle has the angles 35° and 110°.",
+      "a": "yes, the third angle is 35°",
+      "no": {
+       "no, 35 is not 110": "uses-one-fact-only",
+       "nobody can tell": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A triangle has the angles 50° and 70°.",
+      "a": "no, the third angle is 60°",
+      "no": {
+       "yes, any triangle can": "says-settled-although-it-is-open",
+       "nobody can tell": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A right triangle has two equal sides.",
+      "a": "45°, 45° and 90°",
+      "no": {
+       "60°, 30° and 90°": "uses-another-rule",
+       "90°, 90° and 0°": "overlooks-a-contradiction"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A and B lie on a circle with center M.",
+      "a": "the angles at A and B are equal",
+      "no": {
+       "all its angles are 60°": "claims-too-much",
+       "the angle at M is 90°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A and B lie on a circle with center M. The angle at M is 80°.",
+      "a": "50°",
+      "no": {
+       "100°": "forgets-to-halve",
+       "80°": "takes-the-vertex-angle"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1. AB = AC, the angle at B is 65°.\n2. So the angle at A is 65°.\n3. The angle at C is 50°.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "takes-the-vertex-angle"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1. The vertex angle is 30°.\n2. 180 − 30 = 150\n3. Each base angle is 150°.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The side beside a base angle is made longer. The outside angle at this corner is 130°.",
+      "a": "80°",
+      "no": {
+       "50°": "gives-another-part",
+       "65°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A ladder that stands like the letter A has two equal legs. Each makes 75° with the floor.",
+      "a": "30°",
+      "no": {
+       "105°": "leaves-one-out",
+       "75°": "takes-the-vertex-angle"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "You walk toward a tower. First you see its top at 30°, after 50 m at 60°.",
+      "a": "50 m",
+      "no": {
+       "100 m": "may-be-guessing",
+       "25 m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "You fold a triangle, and the two halves cover each other exactly.",
+      "a": "two sides are equal",
+      "no": {
+       "all sides are equal": "claims-too-much",
+       "it has a right angle": "claims-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-cut-and-turn-around",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "12 cm",
+      "b": "5 cm",
+      "l": "13 cm",
+      "w": "67°"
+     },
+     {
+      "h": "8 cm",
+      "b": "6 cm",
+      "l": "10 cm",
+      "w": "53°"
+     },
+     {
+      "h": "6 cm",
+      "b": "8 cm",
+      "l": "10 cm",
+      "w": "37°"
+     },
+     {
+      "h": "9 cm",
+      "b": "9 cm",
+      "l": "12.7 cm",
+      "w": "45°"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a ruler, a protractor, a pencil, round-tip scissors",
+   "setup": "fold a sheet; mark a point A on the fold and a point M on it, {h} below; from M go {b} away from the fold, at a right angle to it: point B; cut through both layers from A to B and from B to M; open it",
+   "ask": "which sides are equal, and why? measure them ({l}) | fold it again: which angles cover each other? measure one ({w}) | turn the triangle so that one of the equal sides lies at the bottom: which are the base angles now? | now the converse: on the second sheet draw a side of 10 cm and the same angle of {w} at both ends; make the rays longer until they meet; measure both sides | say both sentences with “if” and “then”; which one did the first triangle show, which one the second? | prove the first one: which line do you draw, which test do you use, and what follows?",
+   "watch": [
+    {
+     "see": "it opens into two pieces",
+     "means": "you cut along the fold or on the open side",
+     "next": "the points A and M must lie on the fold"
+    },
+    {
+     "see": "the angles at the bottom are named after turning",
+     "means": "the base angles stay across from the equal sides",
+     "next": "mark the equal sides with a dash each"
+    },
+    {
+     "see": "both sentences sound the same",
+     "means": "one starts with equal sides, the other with equal angles",
+     "next": "what was given in each trial?"
+    },
+    {
+     "see": "the proof begins with equal base angles",
+     "means": "that is what you want to show",
+     "next": "begin with the equal sides and the line that halves the angle between them"
+    }
+   ],
+   "safety": "scissors at a table"
+  }
+ ],
+ "left_out": {
+  "the middle line as perpendicular bisector": "perpendicular-bisectors"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Isosceles_triangle"
+ ],
+ "lines": {
+  "iso.i1": "Which angles are equal? Tap one. Then tap the check mark.",
+  "iso.i1.why": "Q lies across from PR, and R across from PQ.",
+  "iso.i2": "Which sides are equal? Tap one. Then tap the check mark.",
+  "iso.i2.why": "BC lies across from A, and AC across from B.",
+  "iso.i3": "How large is each base angle? Tap one. Then tap the check mark.",
+  "iso.i3.why": "180 − 40 = 140, and 140 / 2 = 70.",
+  "iso.i4": "How large is the angle between the equal sides? Tap one. Then tap the check mark.",
+  "iso.i4.why": "40 + 40 = 80, and 180 − 80 = 100.",
+  "iso.i5": "What can the other two be? Tap one. Then tap the check mark.",
+  "iso.i5.why": "The 50° may be a base angle or lie between the equal sides.",
+  "iso.i6": "What are the other two? Tap one. Then tap the check mark.",
+  "iso.i6.why": "Two angles of 100° would be more than 180°.",
+  "iso.i7": "What is x? Tap one. Then tap the check mark.",
+  "iso.i7.why": "3x + 10 = 5x − 14, so 24 = 2x.",
+  "iso.i8": "How large is the vertex angle? Tap one. Then tap the check mark.",
+  "iso.i8.why": "Both are 46°, and 180 − 92 = 88.",
+  "iso.i9": "What follows for its angles? Tap one. Then tap the check mark.",
+  "iso.i9.why": "Use the theorem twice: all three are equal, and 180 / 3 = 60.",
+  "iso.i10": "What do you know about its sides? Tap one. Then tap the check mark.",
+  "iso.i10.why": "The third angle is 60° too. Equal angles have equal sides across.",
+  "iso.i11": "What do you know? Tap one. Then tap the check mark.",
+  "iso.i11.why": "As a base angle or between the equal sides, 60° makes the others 60° too.",
+  "iso.i12": "Why are ABD and ACD congruent? Tap one. Then tap the check mark.",
+  "iso.i12.why": "AB = AC, equal angles at A, and AD belongs to both.",
+  "iso.i13": "What is wrong? Tap one. Then tap the check mark.",
+  "iso.i13.why": "What you want to show may not be a reason.",
+  "iso.i14": "Why are the angles at B and C equal? Tap one. Then tap the check mark.",
+  "iso.i14.why": "Matching parts of congruent triangles are equal: CPCTC.",
+  "iso.i15": "Which test makes ABD and ACD congruent? Tap one. Then tap the check mark.",
+  "iso.i15.why": "Two pairs of angles are equal, and AD lies across from B and from C. That AB = AC is not known yet.",
+  "iso.i16": "Which sentence is its converse? Tap one. Then tap the check mark.",
+  "iso.i16.why": "The converse turns “if” and “then” around.",
+  "iso.i17": "Is the converse true? Tap one. Then tap the check mark.",
+  "iso.i17.why": "Sides 5, 5 and 8: two are equal, but not three.",
+  "iso.i18": "Which angles are the base angles? Tap one. Then tap the check mark.",
+  "iso.i18.why": "The names come from the sides, not from the way it lies.",
+  "iso.i19": "What is true of AM? Tap one. Then tap the check mark.",
+  "iso.i19.why": "ABM and ACM are congruent by SSS.",
+  "iso.i20": "What angle does AM make with BC? Tap one. Then tap the check mark.",
+  "iso.i20.why": "The two angles at M match, and together they make 180°.",
+  "iso.i21": "Which angle is the largest? Tap one. Then tap the check mark.",
+  "iso.i21.why": "The largest angle lies across from the longest side.",
+  "iso.i22": "Does it have two equal sides? Tap one. Then tap the check mark.",
+  "iso.i22.why": "180 − 35 − 110 = 35. Two equal angles, so two equal sides.",
+  "iso.i23": "Does it have two equal sides? Tap one. Then tap the check mark.",
+  "iso.i23.why": "All three angles differ. With two equal sides two of them would be equal.",
+  "iso.i24": "How large are its angles? Tap one. Then tap the check mark.",
+  "iso.i24.why": "Two angles of 90° cannot be, so the others share 90°.",
+  "iso.i25": "What do you know about the triangle MAB? Tap one. Then tap the check mark.",
+  "iso.i25.why": "MA and MB are radii, so they are equal.",
+  "iso.i26": "How large is the angle at A? Tap one. Then tap the check mark.",
+  "iso.i26.why": "180 − 80 = 100, and 100 / 2 = 50.",
+  "iso.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "iso.i27.why": "The equal angle is at C. A is 180 − 130 = 50.",
+  "iso.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "iso.i28.why": "Two angles share the 150°: 75° each.",
+  "iso.i29": "How large is the vertex angle? Tap one. Then tap the check mark.",
+  "iso.i29.why": "The base angles are 50°, and 180 − 100 = 80.",
+  "iso.i30": "What is the angle at the top? Tap one. Then tap the check mark.",
+  "iso.i30.why": "180 − 75 − 75 = 30.",
+  "iso.i31": "How far is it from the second place to the top, in a straight line? Tap one. Then tap the check mark.",
+  "iso.i31.why": "The triangle of both places and the top has angles of 30°, 120° and 30°, so two equal sides.",
+  "iso.i32": "What do you know? Tap one. Then tap the check mark.",
+  "iso.i32.why": "The fold lays one side on the other."
+ }
+}

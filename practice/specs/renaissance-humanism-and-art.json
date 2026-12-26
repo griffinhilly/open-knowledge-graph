@@ -1,0 +1,890 @@
+{
+ "topic": "renaissance-humanism-and-art",
+ "learner": "self",
+ "understand": {
+  "what": "humanism: scholars in Italy from the 1300s on studied the languages, history, poetry and ethics of Greece and Rome as a guide to a good life; the word comes from “studia humanitatis”",
+  "hunt": "they looked for old books: Petrarch found letters of Cicero in Verona in 1345; Poggio found Lucretius in a German monastery in 1417 and brought out Vitruvius, the Roman builder",
+  "monks": "the books had been kept and copied in monasteries, and many were known all along; Byzantine and Arab scholars had kept Greek ones; new was the questions, the number of readers and the comparing of copies",
+  "faith": "most humanists were believers, and most art was still made for churches",
+  "art": "artists looked at ancient statues and at living bodies: weight, light, feelings, space",
+  "works": "Cimabue, about 1290 to 1300, and Giotto, about 1310 (both Uffizi, Florence); Masaccio, Holy Trinity, about 1426 to 1428 (Santa Maria Novella, Florence); Donatello, bronze David, probably 1440s (Bargello, Florence); Ghiberti, Gates of Paradise, 1425 to 1452 (Florence); Leonardo, Vitruvian Man, about 1490 (Venice)",
+  "dark": "“dark ages” is a word of the humanists for the time before them; historians today mostly avoid it",
+  "who": "the new learning reached mostly wealthy men; women such as Isotta Nogarola had to fight for it"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "orders works, finds and people by date and draws conclusions"
+  },
+  "trace": {
+   "claim": "recognize",
+   "does": "tells what comes from antiquity, from faith and from looking"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "compares two pictures with the same subject and names what is new"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about the Renaissance"
+  }
+ },
+ "errors": {
+  "mixes-the-dates": {
+   "looks": "puts things in the wrong order",
+   "suggests": "write the years on a line",
+   "next": "which comes first?"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off by a hundred or by the way of counting",
+   "suggests": "the 1400s are the 15th century",
+   "next": "subtract again"
+  },
+  "mixes-the-names": {
+   "looks": "takes one person or work for another",
+   "suggests": "say who did what",
+   "next": "finder, writer, painter or sculptor?"
+  },
+  "takes-lost-for-forgotten": {
+   "looks": "thinks the old books were gone altogether",
+   "suggests": "they lay in libraries, some known, some not",
+   "next": "who had copied them?"
+  },
+  "says-more-than-the-date": {
+   "looks": "draws more from a date than it holds",
+   "suggests": "“about” leaves room",
+   "next": "what do we know for certain?"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “learned from the ancients”, wrongly",
+   "suggests": "nothing Greek or Roman is in it",
+   "next": "which old book or statue stands behind it?"
+  },
+  "tell-as-f": {
+   "looks": "puts it under “made for faith”, wrongly",
+   "suggests": "no prayer, church or saint is meant here",
+   "next": "for whom and what was it made?"
+  },
+  "tell-as-l": {
+   "looks": "puts it under “looked at nature”, wrongly",
+   "suggests": "nothing was watched or measured here",
+   "next": "what had to be seen with one's own eyes?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "on-the-line-of-time",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Cicero wrote his letters about 50 BC. Petrarch found a copy in 1345.",
+      "a": "about 1,400 years",
+      "no": {
+       "about 1,300 years": "slips-in-reckoning",
+       "about 50 years": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lucretius wrote about 55 BC. Poggio found the poem in 1417.",
+      "a": "nearly 1,500 years",
+      "no": {
+       "nearly 1,360 years": "slips-in-reckoning",
+       "nearly 500 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Vitruvius wrote about building, about 25 BC. Leonardo drew the man after him about 1490.",
+      "a": "about 1,500 years",
+      "no": {
+       "about 1,000 years": "slips-in-reckoning",
+       "about 25 years": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Petrarch lived from 1304 to 1374.",
+      "a": "the 14th",
+      "no": {
+       "the 13th": "slips-in-reckoning",
+       "the 15th": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Masaccio painted the Holy Trinity about 1426 to 1428.",
+      "a": "the 15th",
+      "no": {
+       "the 14th": "slips-in-reckoning",
+       "the 16th": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Petrarch's find 1345, Poggio's find 1417.",
+      "a": "Petrarch",
+      "no": {
+       "Poggio": "mixes-the-names",
+       "both at once": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Giotto's Madonna about 1310, Masaccio's Trinity about 1427.",
+      "a": "Giotto's",
+      "no": {
+       "Masaccio's": "slips-in-reckoning",
+       "both equally": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Cimabue about 1295, Giotto about 1310, Masaccio about 1427.",
+      "a": "Giotto and Masaccio",
+      "no": {
+       "Cimabue and Giotto": "slips-in-reckoning",
+       "both gaps are equal": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ghiberti worked on the Gates of Paradise from 1425 to 1452.",
+      "a": "27 years",
+      "no": {
+       "77 years": "slips-in-reckoning",
+       "17 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Donatello's bronze David: probably 1440s, others say 1420s to 1460s.",
+      "a": "he died in 1466, so not later",
+      "no": {
+       "it was cast in 1440": "says-more-than-the-date",
+       "it is ancient": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Donatello died in 1466. Leonardo drew the Vitruvian Man about 1490.",
+      "a": "no",
+      "no": {
+       "yes": "mixes-the-dates",
+       "yes, as an old man": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Printing with movable type: about 1450. Poggio's find: 1417.",
+      "a": "copied by hand",
+      "no": {
+       "as a printed book": "mixes-the-dates",
+       "read aloud on stage": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The monk who copied Lucretius lived about 600 years before Poggio.",
+      "a": "monks of the Middle Ages",
+      "no": {
+       "nobody, it lay in the ground": "takes-lost-for-forgotten",
+       "Poggio's printer": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Petrarch wrote letters to Cicero, who was dead for 1,400 years.",
+      "a": "he took him for a partner in talk",
+      "no": {
+       "he believed that Cicero was alive": "says-more-than-the-date",
+       "he could not find the date": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Petrarch owned a book by Homer but could read no Greek.",
+      "a": "teachers of Greek",
+      "no": {
+       "copies of Homer": "takes-lost-for-forgotten",
+       "the wish to read it": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Greek scholars came to Italy before and after the fall of Constantinople, 1453.",
+      "a": "Greek books and the skill to read them",
+      "no": {
+       "the first Latin Bible of Italy": "mixes-the-names",
+       "oil paint": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A painting shows Mary, big, on gold, and tiny angels, stacked. Another, 15 years younger, shows her body under the cloth.",
+      "a": "the second",
+      "no": {
+       "the first": "mixes-the-names",
+       "neither can be": "says-more-than-the-date"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A church wall, about 1427: below a painted barrel vault the figures stand as if in a room.",
+      "a": "Masaccio's",
+      "no": {
+       "Petrarch's": "mixes-the-names",
+       "Ghiberti's": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A man in a circle and a square, with notes in mirror writing, about 1490.",
+      "a": "Vitruvius",
+      "no": {
+       "Lucretius": "mixes-the-names",
+       "Cicero": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The first freestanding nude bronze since antiquity.",
+      "a": "Donatello's",
+      "no": {
+       "Giotto's": "mixes-the-names",
+       "Poggio's": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gilded doors with ten large scenes from the Bible, 1425 to 1452.",
+      "a": "Ghiberti's",
+      "no": {
+       "Masaccio's": "mixes-the-names",
+       "Leonardo's": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Of 100 pictures in a church of 1450, 95 show saints or the Bible.",
+      "a": "faith still set most subjects",
+      "no": {
+       "nobody believed any more": "says-more-than-the-date",
+       "there was no new art": "says-more-than-the-date"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Aristotle was taught at universities from the 1200s on.",
+      "a": "it is too strong",
+      "no": {
+       "it is quite right": "takes-lost-for-forgotten",
+       "it is about Rome only": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Petrarch called the time before him dark.",
+      "a": "hardly any historian",
+      "no": {
+       "all historians": "says-more-than-the-date",
+       "nobody ever did": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1401: seven sculptors compete for the bronze doors in Florence. Ghiberti wins, begins the last doors in 1425.",
+      "a": "24 years",
+      "no": {
+       "34 years": "slips-in-reckoning",
+       "7 years": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The Trinity was covered by an altar for about 300 years and came to light in 1860.",
+      "a": "for long nobody could see it",
+      "no": {
+       "it was painted in 1860": "mixes-the-dates",
+       "it is a copy": "says-more-than-the-date"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The skeleton below the Trinity was found again in 1952.",
+      "a": "92 years",
+      "no": {
+       "192 years": "slips-in-reckoning",
+       "12 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two copies of one speech of Cicero differ in a word.",
+      "a": "look for older copies and compare",
+      "no": {
+       "take the longer one because it says more": "mixes-the-names",
+       "throw both away": "takes-lost-for-forgotten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Isotta Nogarola of Verona wrote learned Latin letters in the 1430s.",
+      "a": "some women took part, against odds",
+      "no": {
+       "all girls went to such schools": "says-more-than-the-date",
+       "only men wrote Latin": "mixes-the-names"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Petrarch 1345, Trinity 1427, David 1440s, Vitruvian Man 1490.",
+      "a": "145 years",
+      "no": {
+       "45 years": "slips-in-reckoning",
+       "1,450 years": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-it-come-from",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "a": "learned from the ancients",
+     "f": "made for faith",
+     "l": "looked at nature"
+    },
+    "items": [
+     {
+      "t": "A Roman triumphal arch serves as the pattern for a church front.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A scholar writes Latin as Cicero did, not as his teachers do.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Venus rises from the sea on a shell.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A bronze nude stands with its weight on one leg, like old statues.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Letters are cut after the lettering on Trajan's column.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A prince reads Plato with friends in the evening.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The columns follow the rules that Vitruvius wrote down.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A coin of Augustus lies on the painter's table as a model for a profile.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The hero of the poem goes the way of Virgil's Aeneas.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A rider of bronze, larger than life, like Marcus Aurelius in Rome.",
+      "g": "a",
+      "e": {
+       "f": "tell-as-f",
+       "l": "tell-as-l"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A merchant has a chapel painted so that priests may pray for his soul.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The panel is carried through the city against the plague.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Gold leaf stands for the light of heaven.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The monks have a Last Supper painted in the room where they eat.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Mary is the largest, for she matters most.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Below the Trinity a skeleton reminds visitors that they, too, will die.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A lily beside the angel stands for purity.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The doors tell the Bible to those who come to be baptized.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A crown of light marks who is holy.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The bell calls, and the wings of the altar are opened for the feast.",
+      "g": "f",
+      "e": {
+       "a": "tell-as-a",
+       "l": "tell-as-l"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The shadow falls away from the real window of the chapel.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Forty sketches of one hand, each turned a little.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The veins swell on the arm that carries the weight.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The far hills are paler and bluer.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "He measures how many heads long a man is, on several men.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The dog scratches itself in the corner of the feast.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The old man has a wart and tired lids.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Water curls behind a stone in the stream, page after page.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The cloth breaks into folds where the knee is.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "She notes in the margin how a horse sets its feet.",
+      "g": "l",
+      "e": {
+       "a": "tell-as-a",
+       "f": "tell-as-f"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-madonnas",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Cimabue, Santa Trinita Maestà, about 1290 to 1300, Uffizi",
+      "b": "Giotto, Ognissanti Madonna, about 1310, Uffizi",
+      "n": "the throne is a room, a heavy body sits in it, angels stand behind each other; gold stayed"
+     },
+     {
+      "a": "Giotto, Ognissanti Madonna, about 1310, Uffizi",
+      "b": "Masaccio, Holy Trinity, about 1426 to 1428, Santa Maria Novella",
+      "n": "a measured room with a Roman vault, light from one side; the holy subject stayed"
+     },
+     {
+      "a": "a gold-ground Madonna of the 1200s",
+      "b": "Donatello, bronze David, probably 1440s, Bargello",
+      "n": "a body you can walk around, a pose like old statues; it still tells a Bible story"
+     },
+     {
+      "a": "a page of a medieval book with a king",
+      "b": "Leonardo, Vitruvian Man, about 1490, Venice",
+      "n": "measured on people, checked against a Roman text; the love of order stayed"
+     },
+     {
+      "a": "Pisano's south doors of the baptistery, 1330s",
+      "b": "Ghiberti's Gates of Paradise, 1425 to 1452",
+      "n": "few large scenes with depth in place of many small ones; the Bible stayed"
+     }
+    ]
+   },
+   "materials": "two pictures in a book or on the web, side by side; paper and pencil",
+   "setup": "older one: {a} | younger one: {b}",
+   "ask": "say what both share | list five differences: size of the figures, floor, light, cloth, faces | which could come from looking, which from the ancients? | compare: {n} | write four sentences: what is new, what stayed, and what you like in the older one",
+   "watch": [
+    {
+     "see": "you write that the older one is worse",
+     "means": "it had another aim: to show the holy, not a room",
+     "next": "say what it does well"
+    },
+    {
+     "see": "you list only things, not differences",
+     "means": "a list for each picture is a start",
+     "next": "put them side by side: here … there …"
+    },
+    {
+     "see": "you say that one can see humanism in it",
+     "means": "a picture does not say why",
+     "next": "write “this fits with” and name the detail"
+    }
+   ],
+   "safety": "if you search on the web, use the pages of the museum, and stop when something seems odd to you"
+  },
+  {
+   "id": "mend-the-rebirth-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "In the Middle Ages the ancient books were lost.",
+      "e": "monks copied them; Aristotle was taught at universities; new finds came on top"
+     },
+     {
+      "x": "The Renaissance turned away from God.",
+      "e": "most works were made for churches, and most humanists were believers"
+     },
+     {
+      "x": "It began in 1400, on the dot.",
+      "e": "Petrarch found Cicero's letters in 1345, Giotto painted about 1310; it was a slow change"
+     },
+     {
+      "x": "The Middle Ages were dark.",
+      "e": "the word comes from the humanists themselves; the time built cathedrals and universities"
+     },
+     {
+      "x": "Everybody in Florence became a humanist.",
+      "e": "it was a small circle, mostly wealthy men; most people went on as before"
+     },
+     {
+      "x": "The artists copied the ancients.",
+      "e": "they took poses and rules, and checked them on living people"
+     },
+     {
+      "x": "Donatello made his bronze David in 1440.",
+      "e": "the year is not known; probably the 1440s"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a book for tourists says: “{x}”",
+   "ask": "who would like to hear that, and why? | which fact does not fit? | compare: {e} | write the sentence so that a historian and a tourist can both be content | what would you show them as proof, with place and year?",
+   "watch": [
+    {
+     "see": "you put a new “all” in place of the old one",
+     "means": "check each “all” and “never”",
+     "next": "write “many” or “hardly any”"
+    },
+    {
+     "see": "you do not know who is right",
+     "means": "dates help more than praise",
+     "next": "lay out three works by year"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how much time lies between?",
+  "num.i1.why": "50 + 1345",
+  "num.i2": "how much time lies between?",
+  "num.i2.why": "55 + 1417",
+  "num.i3": "how much time lies between?",
+  "num.i3.why": "25 + 1490",
+  "num.i4": "which century is that?",
+  "num.i4.why": "the 1300s are the 14th century",
+  "num.i5": "which century is that?",
+  "num.i5.why": "the 1400s are the 15th century",
+  "num.i6": "who came first?",
+  "num.i6.why": "72 years apart",
+  "num.i7": "which one is closer to Petrarch's find of 1345?",
+  "num.i7.why": "35 years against 82",
+  "num.i8": "between which two is the larger gap?",
+  "num.i8.why": "15 years against 117",
+  "num.i9": "how long was that?",
+  "num.i9.why": "1452 − 1425",
+  "num.i10": "what can we say for certain?",
+  "num.i10.why": "“probably” leaves room",
+  "num.i11": "could Donatello have seen it?",
+  "num.i11.why": "24 years too late",
+  "num.i12": "how did readers get Lucretius at first?",
+  "num.i12.why": "the press came a generation later",
+  "num.i13": "who had saved the poem?",
+  "num.i13.why": "without their copy there was nothing to find",
+  "num.i14": "what does that show?",
+  "num.i14.why": "the ancients were to answer questions of today",
+  "num.i15": "what was missing?",
+  "num.i15.why": "they came later, many from Byzantium",
+  "num.i16": "what did they bring?",
+  "num.i16.why": "they had kept both",
+  "num.i17": "which one is by Giotto?",
+  "num.i17.why": "Cimabue's is the older one",
+  "num.i18": "whose work is it?",
+  "num.i18.why": "the Holy Trinity in Florence",
+  "num.i19": "after which ancient writer?",
+  "num.i19.why": "he had written about the proportions of a body",
+  "num.i20": "whose work is it?",
+  "num.i20.why": "the David in the Bargello",
+  "num.i21": "whose work is it?",
+  "num.i21.why": "the Gates of Paradise",
+  "num.i22": "what follows for this church?",
+  "num.i22.why": "new was how they were shown",
+  "num.i23": "what does that tell about “the ancients were lost”?",
+  "num.i23.why": "much was known, but read with other questions",
+  "num.i24": "who says so today?",
+  "num.i24.why": "it was his word for his own purpose",
+  "num.i25": "how long after the contest?",
+  "num.i25.why": "1425 − 1401",
+  "num.i26": "what follows?",
+  "num.i26.why": "works have a history after they are made",
+  "num.i27": "how long after the upper part, 1860?",
+  "num.i27.why": "1952 − 1860",
+  "num.i28": "what does a humanist do?",
+  "num.i28.why": "that is how the study of texts began",
+  "num.i29": "what does that show?",
+  "num.i29.why": "one name does not speak for all",
+  "num.i30": "how long is this stretch, roughly?",
+  "num.i30.why": "it was no sudden change",
+  "tell": "what does this part of a work or a life show most?",
+  "tell.a": "a text, form or story from Greece or Rome is taken up",
+  "tell.f": "a church, a saint or a prayer is what it is for",
+  "tell.l": "somebody looked closely and measured or drew",
+  "tell.r1": "a form from Rome",
+  "tell.r2": "a language from Rome",
+  "tell.r3": "a story from antiquity",
+  "tell.r4": "a pose from antiquity",
+  "tell.r5": "a pattern from Rome",
+  "tell.r6": "a Greek thinker",
+  "tell.r7": "a Roman book on building",
+  "tell.r8": "a Roman coin",
+  "tell.r9": "a Roman poem",
+  "tell.r10": "an ancient pattern",
+  "tell.r11": "that is what it is for",
+  "tell.r12": "a prayer for help",
+  "tell.r13": "a sign of faith",
+  "tell.r14": "for their life in the order",
+  "tell.r15": "rank in belief, not size in space",
+  "tell.r16": "a call to pray",
+  "tell.r17": "a sign everybody in church knew",
+  "tell.r18": "for the baptistery",
+  "tell.r19": "a sign of faith",
+  "tell.r20": "made for the service",
+  "tell.r21": "the painter watched the light there",
+  "tell.r22": "seen and drawn",
+  "tell.r23": "seen on a living body",
+  "tell.r24": "seen outdoors",
+  "tell.r25": "measured",
+  "tell.r26": "seen at home",
+  "tell.r27": "a real face",
+  "tell.r28": "watched for hours",
+  "tell.r29": "seen on a model",
+  "tell.r30": "watched while walking"
+ },
+ "jobs": {
+  "number": "on-the-line-of-time",
+  "new place": "where-does-it-come-from",
+  "find the error": "mend-the-rebirth-claim"
+ },
+ "left_out": {
+  "how perspective works": "linear-perspective-renaissance",
+  "who paid": "patronage",
+  "Leonardo, Michelangelo, Raphael": "high-renaissance-and-mannerism"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Renaissance_humanism",
+  "https://en.wikipedia.org/wiki/Petrarch",
+  "https://en.wikipedia.org/wiki/Poggio_Bracciolini",
+  "https://en.wikipedia.org/wiki/Santa_Trinita_Maest%C3%A0",
+  "https://en.wikipedia.org/wiki/Ognissanti_Madonna",
+  "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)",
+  "https://en.wikipedia.org/wiki/David_(Donatello,_bronze)",
+  "https://en.wikipedia.org/wiki/Florence_Baptistery",
+  "https://en.wikipedia.org/wiki/Vitruvian_Man",
+  "https://www.smn.it/en/artworks/masaccios-holy-trinity/",
+  "https://dx.doi.org/10.7208/chicago/9780226590097.001.0001"
+ ]
+}

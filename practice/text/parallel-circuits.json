@@ -1,0 +1,268 @@
+{
+ "title": "Side by side",
+ "intro": "You are learning how current behaves in branches. You work out each branch, the sum and the total resistance.",
+ "errors": {
+  "counts-one-branch-only": {
+   "means": "You may have counted one branch only.",
+   "next": "The battery feeds all branches, so add their currents."
+  },
+  "takes-the-rule-for-one-loop": {
+   "means": "You may have added the ohms as in one loop.",
+   "next": "Work out each branch alone, then add the amperes."
+  },
+  "shares-the-voltage": {
+   "means": "You may have shared the voltage out.",
+   "next": "Both ends of each branch sit on the same two points."
+  },
+  "gives-the-current": {
+   "means": "You may have given a current.",
+   "next": "The question asks for the volts across the branch."
+  },
+  "halves-the-smaller-one": {
+   "means": "You may have halved the smaller resistance.",
+   "next": "That fits two equal ones. Find both currents at one voltage."
+  },
+  "takes-the-mean": {
+   "means": "You may have taken the middle of the two.",
+   "next": "Branches together have fewer ohms than either one."
+  },
+  "shares-the-current-equally": {
+   "means": "You may have shared the current equally.",
+   "next": "Only equal branches get equal parts."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "gives-each-the-full-current": {
+   "means": "You may have given one branch the full current.",
+   "next": "The current divides at the fork, and the branches add up."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "counts-the-dark-lamp": {
+   "means": "You may still have counted the dark lamp.",
+   "next": "No current runs in a broken branch."
+  },
+  "counts-one-too-few": {
+   "means": "You may have taken away one lamp too many.",
+   "next": "Count the lamps that still shine."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "gives-the-total-ohms": {
+   "means": "You may have given the ohms of all together.",
+   "next": "Use the current of the one branch asked for."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the other branch.",
+   "next": "Say in words which part is asked for."
+  },
+  "par-as-p": {
+   "means": "Several parts are named, so branches can seem likely.",
+   "next": "Ask whether one part can go on without the others."
+  },
+  "par-as-s": {
+   "means": "The parts are joined, so it can seem like one line.",
+   "next": "Ask whether the current must go through every part."
+  },
+  "par-as-b": {
+   "means": "The sentence may sound like a general rule.",
+   "next": "Ask whether it is also true of the other kind."
+  }
+ },
+ "tasks": {
+  "fewer-ohms-more-current": {
+   "title": "Fewer ohms, more current",
+   "about": "x is the ohms of one branch and y is the current in it, in amperes. x times y is the voltage that all branches share. Type the number only."
+  },
+  "many-ways": {
+   "title": "Many ways",
+   "about": "This checks that you can work out branch currents, their sum and the total resistance."
+  },
+  "loop-or-branches": {
+   "title": "Loop or branches?",
+   "about": "This checks that you can tell the two kinds of circuit by what they do."
+  },
+  "counters-at-the-fork": {
+   "title": "Counters at the fork",
+   "materials": "paper and a pencil; a dozen counters, such as paper bits or dry beans",
+   "setup": "Draw a big loop that forks into branches and joins again. Write the ohms on each branch.\nThe circuit: {c}.",
+   "say": "1. Work out the amperes for each branch: volts ÷ its ohms.\n2. One round is one second, with one counter for each ampere. Move the counters from the battery through the branches and back.\n3. Count them where they start, at the fork, and where they come home.\n4. Compare: {r}\n5. For the total ohms, divide the volts by all the counters in one round.\n6. Add a branch. What happens to the counters in the old branches?",
+   "watch": [
+    {
+     "see": "If you send equal numbers through both branches:",
+     "means": "Only equal ohms get equal numbers.",
+     "next": "Work out each branch alone."
+    },
+    {
+     "see": "If some counters do not come home:",
+     "means": "Nothing is used up.",
+     "next": "Count at the start and at the end."
+    },
+    {
+     "see": "If you see why the total is smaller than each branch:",
+     "means": "More ways let more flow at the same push.",
+     "next": "Ask how many ohms six equal branches of 12 Ω have."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger. Counters and beans are a choking risk for a child under 3 or one who mouths things. Count them and put them away.",
+   "values": {
+    "12 V; 4 Ω and 12 Ω": "12 V; 4 Ω and 12 Ω",
+    "12 V; 6 Ω and 6 Ω": "12 V; 6 Ω and 6 Ω",
+    "6 V; 3 Ω and 6 Ω": "6 V; 3 Ω and 6 Ω",
+    "12 V; 4 Ω, 6 Ω and 12 Ω": "12 V; 4 Ω, 6 Ω and 12 Ω",
+    "12 V; 4 Ω, and a second branch with a gap": "12 V; 4 Ω, and a second branch with a gap",
+    "3 and 1 counters each round; 4 in all; total 3 Ω": "3 and 1 counters each round, 4 in all. The total is 3 Ω.",
+    "2 and 1; 3 in all; total 2 Ω": "2 and 1 counters, 3 in all. The total is 2 Ω.",
+    "2 and 2; 4 in all; total 3 Ω": "2 and 2 counters, 4 in all. The total is 3 Ω.",
+    "3, 2 and 1; 6 in all; total 2 Ω": "3, 2 and 1 counters, 6 in all. The total is 2 Ω.",
+    "3 and 0; 3 in all; total 4 Ω": "3 and 0 counters, 3 in all. The total is 4 Ω."
+   }
+  },
+  "mend-the-branch-claim": {
+   "title": "Mend the branch claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Draw the branches and write the amperes on each.",
+   "watch": [
+    {
+     "see": "If you carry over the rules of one loop:",
+     "means": "In branches the volts are equal and the amperes add up.",
+     "next": "Write both sets of rules side by side."
+    },
+    {
+     "see": "If you say that the battery always delivers the same:",
+     "means": "It delivers what the branches draw.",
+     "next": "Add a branch and work it out again."
+    },
+    {
+     "see": "If you use the last case at home:",
+     "means": "Heaters never go on a power strip.",
+     "next": "Read what the label on a strip says."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger.",
+   "values": {
+    "side by side: 6 Ω alone 6 Ω, two of them 3 Ω, three 2 Ω": "Side by side, one 6 Ω resistor gives 6 Ω. Two give 3 Ω, and three give 2 Ω.",
+    "the current divides; each branch gets the full 12 V": "The current divides. Each branch gets the full 12 V.",
+    "12 V: 4 Ω gets 3 A, but 12 Ω still gets 1 A": "At 12 V, 4 Ω gets 3 A, but 12 Ω still gets 1 A.",
+    "each draws its own; the battery delivers twice as much": "Each draws its own, and the battery delivers twice as much.",
+    "all the currents add up in the strip: 5 A + 10 A = 15 A; too much makes it hot enough to burn": "All the currents add up in the strip: 5 A + 10 A = 15 A. Too much makes it hot enough to burn.",
+    "More resistors always mean more resistance.": "More resistors always mean more resistance.",
+    "The voltage divides at the fork.": "The voltage divides at the fork.",
+    "Current takes only the easiest way.": "Current takes only the easiest way.",
+    "A second lamp in its own branch takes half the current from the first.": "A second lamp in its own branch takes half the current from the first.",
+    "You can plug in as many devices as the strip has places; each takes only its own current.": "You can plug in as many devices as the strip has places; each takes only its own current."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much current must the battery deliver? Tap one. Then tap the check mark.",
+  "num.i1.why": "12 ÷ 4 = 3 A and 12 ÷ 12 = 1 A; together 3 + 1 = 4 A.",
+  "num.i2": "How much current must the battery deliver? Tap one. Then tap the check mark.",
+  "num.i2.why": "6 ÷ 3 = 2 A and 6 ÷ 6 = 1 A; together 2 + 1 = 3 A.",
+  "num.i3": "How much current must the battery deliver? Tap one. Then tap the check mark.",
+  "num.i3.why": "12 ÷ 6 = 2 A and 12 ÷ 4 = 3 A; together 2 + 3 = 5 A.",
+  "num.i4": "How much current must the battery deliver? Tap one. Then tap the check mark.",
+  "num.i4.why": "24 ÷ 8 = 3 A and 24 ÷ 12 = 2 A; together 3 + 2 = 5 A.",
+  "num.i5": "How much voltage lies across the fan? Tap one. Then tap the check mark.",
+  "num.i5.why": "Each branch joins the same two points: the full 12 V.",
+  "num.i6": "How much voltage lies across the fan? Tap one. Then tap the check mark.",
+  "num.i6.why": "Each branch joins the same two points: the full 6 V.",
+  "num.i7": "How much voltage lies across the fan? Tap one. Then tap the check mark.",
+  "num.i7.why": "Each branch joins the same two points: the full 120 V.",
+  "num.i8": "How much voltage lies across the fan? Tap one. Then tap the check mark.",
+  "num.i8.why": "Each branch joins the same two points: the full 24 V.",
+  "num.i9": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i9.why": "Suppose 6 V: the branches take 1 A and 2 A, so 3 A. Then 6 ÷ 3 = 2 Ω.",
+  "num.i10": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i10.why": "Suppose 12 V: the branches take 3 A and 1 A, so 4 A. Then 12 ÷ 4 = 3 Ω.",
+  "num.i11": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i11.why": "Suppose 30 V: the branches take 3 A and 2 A, so 5 A. Then 30 ÷ 5 = 6 Ω.",
+  "num.i12": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i12.why": "Suppose 60 V: the branches take 3 A and 2 A, so 5 A. Then 60 ÷ 5 = 12 Ω.",
+  "num.i13": "How much runs through the second? Tap one. Then tap the check mark.",
+  "num.i13.why": "What comes in goes out: 5 − 2 = 3 A.",
+  "num.i14": "How much runs through the second? Tap one. Then tap the check mark.",
+  "num.i14.why": "What comes in goes out: 0.9 − 0.3 = 0.6 A.",
+  "num.i15": "How much runs through the second? Tap one. Then tap the check mark.",
+  "num.i15.why": "What comes in goes out: 1.5 − 0.4 = 1.1 A.",
+  "num.i16": "How much runs through the second? Tap one. Then tap the check mark.",
+  "num.i16.why": "What comes in goes out: 8 − 7 = 1 A.",
+  "num.i17": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i17.why": "3 equal ways: 12 ÷ 3 = 4 Ω.",
+  "num.i18": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i18.why": "2 equal ways: 100 ÷ 2 = 50 Ω.",
+  "num.i19": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i19.why": "4 equal ways: 60 ÷ 4 = 15 Ω.",
+  "num.i20": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i20.why": "5 equal ways: 10 ÷ 5 = 2 Ω.",
+  "num.i21": "How much does the battery deliver now? Tap one. Then tap the check mark.",
+  "num.i21.why": "The others go on as before: 3 × 0.5 = 1.5 A.",
+  "num.i22": "How much does the battery deliver now? Tap one. Then tap the check mark.",
+  "num.i22.why": "The others go on as before: 4 × 0.2 = 0.8 A.",
+  "num.i23": "How much does the battery deliver now? Tap one. Then tap the check mark.",
+  "num.i23.why": "The others go on as before: 2 × 1.5 = 3 A.",
+  "num.i24": "How much does the battery deliver now? Tap one. Then tap the check mark.",
+  "num.i24.why": "The others go on as before: 5 × 0.4 = 2 A.",
+  "num.i25": "How much current runs in the second branch? Tap one. Then tap the check mark.",
+  "num.i25.why": "The same volts against 3 times the ohms: 1.2 ÷ 3 = 0.4 A.",
+  "num.i26": "How much current runs in the second branch? Tap one. Then tap the check mark.",
+  "num.i26.why": "The same volts against 4 times the ohms: 2 ÷ 4 = 0.5 A.",
+  "num.i27": "How much current runs in the second branch? Tap one. Then tap the check mark.",
+  "num.i27.why": "The same volts against 2 times the ohms: 0.6 ÷ 2 = 0.3 A.",
+  "num.i28": "How much current runs in the second branch? Tap one. Then tap the check mark.",
+  "num.i28.why": "The same volts against 5 times the ohms: 3 ÷ 5 = 0.6 A.",
+  "num.i29": "How many ohms does the second branch have? Tap one. Then tap the check mark.",
+  "num.i29.why": "5 − 2 = 3 A; 12 ÷ 3 = 4 Ω.",
+  "num.i30": "How many ohms does the second branch have? Tap one. Then tap the check mark.",
+  "num.i30.why": "0.5 − 0.2 = 0.3 A; 6 ÷ 0.3 = 20 Ω.",
+  "num.i31": "How many ohms does the second branch have? Tap one. Then tap the check mark.",
+  "num.i31.why": "4 − 1 = 3 A; 24 ÷ 3 = 8 Ω.",
+  "num.i32": "How many ohms does the second branch have? Tap one. Then tap the check mark.",
+  "num.i32.why": "3 − 1 = 2 A; 10 ÷ 2 = 5 Ω.",
+  "par.p": "Every item has its own reason.",
+  "par.r1": "Each lamp has a way of its own.",
+  "par.r2": "All parts join the same two points.",
+  "par.r3": "The other ways are still whole.",
+  "par.r4": "A new lamp is one more way for current.",
+  "par.r5": "More ways mean less obstacle together.",
+  "par.r6": "Each part draws its own current.",
+  "par.r7": "It is built so that one lamp can fail safely.",
+  "par.r8": "That is what a fork into branches does.",
+  "par.r9": "Each plug joins the same two wires, so too many can overload the strip.",
+  "par.r10": "The first lamp has the same voltage as before.",
+  "par.s": "Every item has its own reason.",
+  "par.r11": "A switch makes a gap in the only path.",
+  "par.r12": "There is only one way, so the current is the same.",
+  "par.r13": "The current must pass all of them in turn.",
+  "par.r14": "The only path is broken.",
+  "par.r15": "The shares add up to the battery’s volts.",
+  "par.r16": "More ohms in the one path mean less current.",
+  "par.r17": "All the parts share one current.",
+  "par.r18": "It sits in the path, so it carries the whole current.",
+  "par.r19": "Equal current means that volts go with ohms.",
+  "par.r20": "There is only a single path.",
+  "par.b": "Every item has its own reason.",
+  "par.r21": "What leaves the battery comes back, in both.",
+  "par.r22": "Without a push there is no flow in either.",
+  "par.r23": "Each path must be closed in both kinds.",
+  "par.r24": "It holds for parts that obey Ohm’s law, wherever they are.",
+  "par.r25": "This holds in every circuit.",
+  "par.r26": "More push gives more light in either kind.",
+  "par.r27": "The material of wires does not depend on the plan.",
+  "par.r28": "A huge current makes great heat in any circuit.",
+  "par.r29": "Equal lamps share one current or one voltage.",
+  "par.r30": "A lamp does this in any circuit.",
+  "par": "Which circuit fits? Tap one. Then tap the check mark."
+ }
+}

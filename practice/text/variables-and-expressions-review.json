@@ -1,0 +1,162 @@
+{
+ "title": "Variables and expressions",
+ "intro": "You are reviewing how to work out, shorten and compare expressions.",
+ "errors": {
+  "solves-an-expression": {
+   "means": "Without an equals sign nothing fixes the letter.",
+   "next": "Look for the equals sign."
+  },
+  "trusts-one-test-number": {
+   "means": "One matching number is no proof.",
+   "next": "Try a second and a third number."
+  },
+  "squares-without-parentheses": {
+   "means": "The whole number −3 is squared: (−3) · (−3).",
+   "next": "Write the number in parentheses."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "takes-the-letter-away": {
+   "means": "4a − a is four of them less one of them, so the letter stays.",
+   "next": "Write a as 1a."
+  },
+  "loses-a-sign": {
+   "means": "The minus in front and the minus of the number are two signs.",
+   "next": "Write − ( ) and put the number in."
+  },
+  "mixes-up-plus-and-times": {
+   "means": "Adding gives a number of them, and multiplying gives a power.",
+   "next": "Try x = 2."
+  },
+  "takes-no-solution-as-zero": {
+   "means": "0 is a number like any other and must be tested.",
+   "next": "Put 0 in for x."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "multiplies-instead": {
+   "means": "You multiplied where something is added.",
+   "next": "Say in words what is done with the numbers, then do just that."
+  }
+ },
+ "tasks": {
+  "put-the-numbers-in": {
+   "title": "Put the numbers in",
+   "about": "This checks that you can work out an expression for given numbers."
+  },
+  "shorter-but-the-same": {
+   "title": "Shorter but the same",
+   "about": "This checks that you can simplify without changing the value."
+  },
+  "same-value-or-not": {
+   "title": "Same value or not?",
+   "about": "This checks that you can compare expressions and say why."
+  },
+  "the-number-trick": {
+   "title": "Always equal or only once?",
+   "materials": "paper and a pencil",
+   "setup": "Your two expressions are {a} and {b}.",
+   "say": "1. Put x = 2 into both.\nCheck: {v}.\n2. Do they always give the same? Write what you think.\n3. Put x = 5 and x = −1 into both. Write −1 in parentheses.\nCheck: {w}.\n4. Simplify both.\nCheck: {s}.\n5. Are they equal for every x?\nCheck: {r}.\n6. In two sentences: what can one number show, and what only simplifying?\n7. Make a pair that agrees for x = 2 but not for x = 5. Test it.",
+   "watch": [
+    {
+     "see": "If your values for −1 differ from the check:",
+     "means": "A minus was lost when you put −1 in.",
+     "next": "Write (−1) in place of x and work out the times first."
+    },
+    {
+     "see": "If you said after x = 2 that they are equal:",
+     "means": "One matching number proves nothing.",
+     "next": "Look at a pair that agrees at 2 only, such as 2x + 3 and x + 5."
+    },
+    {
+     "see": "If your short forms differ although all three tests agree:",
+     "means": "A slip happened when you took the parentheses away.",
+     "next": "Multiply every term inside, and change every sign after a minus."
+    },
+    {
+     "see": "If all fits:",
+     "means": "A test can show that two expressions differ, and simplifying can show that they are equal.",
+     "next": "Find the one x for which 3x + 1 and x + 9 agree."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "vexp.i1": "What is the difference? Tap one. Then tap the check mark.",
+  "vexp.i1.why": "The first is an expression. The second is an equation, with x = 3.",
+  "vexp.i2": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i2.why": "4a − a = 3a. The 3b stays apart.",
+  "vexp.i3": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i3.why": "x² and x are not like terms.",
+  "vexp.i4": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "vexp.i4.why": "The minus turns both signs.",
+  "vexp.i5": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i5.why": "3x − 6 + x.",
+  "vexp.i6": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i6.why": "10 − 2x − 6. The times comes before the minus.",
+  "vexp.i7": "Which short form is right? Tap one. Then tap the check mark.",
+  "vexp.i7.why": "6x − x + 5.",
+  "vexp.i8": "Which short form is right? Tap one. Then tap the check mark.",
+  "vexp.i8.why": "Both terms are divided.",
+  "vexp.i9": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i9.why": "(−3) · (−3).",
+  "vexp.i10": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i10.why": "The square is 9. The minus in front stands outside.",
+  "vexp.i11": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i11.why": "The opposite of −5 is 5. A minus before a letter does not mean a negative value.",
+  "vexp.i12": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i12.why": "2 · 3 · (−4).",
+  "vexp.i13": "What does it come to? Tap one. Then tap the check mark.",
+  "vexp.i13.why": "2 − (−6) = 2 + 6.",
+  "vexp.i14": "Is Sue right? Tap one. Then tap the check mark.",
+  "vexp.i14.why": "At x = 5 you get 10 and 7.",
+  "vexp.i15": "What makes it sure for every x? Tap one. Then tap the check mark.",
+  "vexp.i15.why": "Tests can show that two differ. A rule shows that they always agree.",
+  "vexp.i16": "Which x shows that they differ? Tap one. Then tap the check mark.",
+  "vexp.i16.why": "4x + 4 is always 3 more than 4x + 1.",
+  "vexp.i17": "Which one is equivalent? Tap one. Then tap the check mark.",
+  "vexp.i17.why": "Three of the same added. x · x · x is x³.",
+  "vexp.i18": "Which one is equivalent? Tap one. Then tap the check mark.",
+  "vexp.i18.why": "7 − 3 + x.",
+  "vexp.i19": "Which expression is it? Tap one. Then tap the check mark.",
+  "vexp.i19.why": "Start with 2n and take 5 away.",
+  "vexp.i20": "Which expression is it? Tap one. Then tap the check mark.",
+  "vexp.i20.why": "First the sum, then twice all of it.",
+  "vexp.i21": "What does 4n + 90 tell? Tap one. Then tap the check mark.",
+  "vexp.i21.why": "4 cents for each of the n sheets, and 90 once.",
+  "vexp.i22": "Which expression is its area? Tap one. Then tap the check mark.",
+  "vexp.i22.why": "The new length is x + 2. The area is 3x + 6.",
+  "vexp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i23.why": "Times comes before minus, so 5 − 3 must not be worked out first.",
+  "vexp.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i24.why": "−2 · (−5) = +10, so it is 2x + 10.",
+  "vexp.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i25.why": "−2 · (−2) = +4, so it is 12 + 4 + 1 = 17.",
+  "vexp.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i26.why": "Each sign went with its term. 2b − b is b.",
+  "vexp.i27": "Which one always gives the same as x / 2? Tap one. Then tap the check mark.",
+  "vexp.i27.why": "Half of a number is 0.5 times the number. With x = 7 both give 3.5.",
+  "vexp.i28": "Which number may x not be? Tap one. Then tap the check mark.",
+  "vexp.i28.why": "Then the bottom is 0. At x = 0 it is 6 / (−4), and that is fine.",
+  "vexp.i29": "Which two are the same? Tap one. Then tap the check mark.",
+  "vexp.i29.why": "A number beside a letter means times, and the order does not matter. We write 7x.",
+  "vexp.i30": "What about this equation? Tap one. Then tap the check mark.",
+  "vexp.i30.why": "The right side is always 3 more. At x = 0 it says 5 = 8."
+ }
+}

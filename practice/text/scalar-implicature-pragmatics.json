@@ -1,0 +1,214 @@
+{
+ "title": "When “some” sounds like “not all”",
+ "intro": "You are learning what a weaker word suggests without saying it. That helps you read ads and listen closely.",
+ "errors": {
+  "turns-it-round": {
+   "means": "The two sentences belong together, so the direction is easy to swap.",
+   "next": "If the first is so, must the second be so? Now try the other way."
+  },
+  "sees-an-order": {
+   "means": "Both are about one subject, so they can seem to form a ladder.",
+   "next": "Find a case for each in which the other is false."
+  },
+  "hears-not-all": {
+   "means": "“Some” usually sounds like “not all.”",
+   "next": "Does the speaker know it all? Is it a plain statement?"
+  },
+  "thinks-no-knowledge": {
+   "means": "You may have been careful about what the speaker knows.",
+   "next": "Where did the speaker get it? Had they seen all of it?"
+  },
+  "thinks-taken-back": {
+   "means": "Something else follows the word, so it can seem taken back.",
+   "next": "Is there a sentence that names the stronger thing openly?"
+  },
+  "thinks-switched-off": {
+   "means": "A small word may have misled you about the kind of sentence.",
+   "next": "Is there an “if,” a “not” or a question around the word?"
+  }
+ },
+ "tasks": {
+  "up-the-ladder": {
+   "title": "Up the ladder",
+   "about": "This checks that you can find the sentence that says more and contains the first."
+  },
+  "does-not-all-arise": {
+   "title": "Does “not all” arise?",
+   "about": "This checks that you can tell when the weaker word suggests the stronger one is not so."
+  },
+  "build-a-ladder": {
+   "title": "Build a ladder",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The words, from weak to strong:\n{w}",
+   "say": "1. Test the ladder. If the stronger one is so, is the weaker one so too? Not the other way?\n2. The scene:\n{s}\nWhat will a listener add? Compare:\n{g}\n3. Write “In fact, ...” after it to take it back. Does it sound possible?\n4. Now this sentence:\n{o}\nDoes one still add it? Why not?\n5. Build your own ladder, with words like small, may or bright.\n6. Write a scene where somebody picks the lower rung to be polite.",
+   "watch": [
+    {
+     "see": "If your words are opposites, such as warm and cold:",
+     "means": "They belong to two ladders.",
+     "next": "Stay on one side: warm, hot, boiling."
+    },
+    {
+     "see": "If the taking back sounds wrong:",
+     "means": "Then it was said, not suggested.",
+     "next": "Compare “Not all got wet. In fact, all did,” which does not work."
+    },
+    {
+     "see": "If you find nothing for the “if” sentence:",
+     "means": "The speaker may mean some but not all, or perhaps all.",
+     "next": "Say both ways and ask which one they would mean."
+    },
+    {
+     "see": "If somebody picks the lower rung and you feel fooled:",
+     "means": "Perhaps it was to spare you.",
+     "next": "Ask in a friendly way, “Good, or very good?”"
+    }
+   ],
+   "values": {
+    "not all got wet": "Not all got wet.",
+    "it is not ice-cold": "It is not ice-cold.",
+    "I do not love it": "I do not love it.",
+    "it is not always late": "It is not always late.",
+    "not both for one person": "Not both for one person."
+   }
+  },
+  "reading-the-package": {
+   "title": "Read the package",
+   "materials": "paper and pencil, and a package or poster if you have one",
+   "setup": "An ad, made up:\n{a}",
+   "say": "1. Underline the word on the lower rung. Compare:\n{l}\n2. What would stand there if the stronger thing were so?\n3. What do you take from the weaker one?\n4. Write the question you would ask. Compare:\n{q}\n5. The facts of this made-up case:\n{f}\nWas the ad true? Did it mislead?\n6. Write an honest ad that still makes one curious.\n7. Try steps 1 to 4 on a real package or poster at home.",
+   "watch": [
+    {
+     "see": "If no word strikes you:",
+     "means": "These words are small.",
+     "next": "Look for “up to,” “can,” “many,” “one of,” “contains” or “from.”"
+    },
+    {
+     "see": "If you call the ad a lie:",
+     "means": "Word for word it is often true.",
+     "next": "Say exactly what was said and what one believes."
+    },
+    {
+     "see": "If you distrust every package:",
+     "means": "A weaker word can be simple caution.",
+     "next": "Look for how much there is and of what."
+    },
+    {
+     "see": "If your honest ad is dull:",
+     "means": "A real strength is better than a large word.",
+     "next": "Ask what is truly good about the thing."
+    }
+   ],
+   "values": {
+    "at most 50": "At most 50.",
+    "one pair of socks is half price; all else is 5% off": "One pair of socks is half price; all else is 5% off.",
+    "some fruit": "Some fruit.",
+    "2% fruit juice": "2% fruit juice.",
+    "it can; it is not said that it does": "It can; it is not said that it does.",
+    "in a test, 12 of 100 slept better, and 10 of 100 with a drink without the plant": "In a test, 12 of 100 slept better, and 10 of 100 with a drink without the plant.",
+    "many": "Many.",
+    "300 of 6,000": "300 of 6,000.",
+    "one of the largest": "One of the largest.",
+    "the seventh of nine": "The seventh of nine."
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i1.why": "If all are on, some are. The other way round it does not hold.",
+  "g1.i2": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i2.why": "All free: then most are, too.",
+  "g1.i3": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i3.why": "One who plays both plays one or the other. Liking them is something else.",
+  "g1.i4": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i4.why": "Hot soup is at least warm. Warm soup need not be hot.",
+  "g1.i5": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i5.why": "What one must do, one is also allowed to do.",
+  "g1.i6": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Whoever has eaten three has also eaten two.",
+  "g1.i7": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i7.why": "Always contains often.",
+  "g1.i8": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i8.why": "What is excellent is also good.",
+  "g1.i9": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i9.why": "The longer sentence contains the shorter one.",
+  "g1.i10": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i10.why": "What is certain is possible too.",
+  "g1.i11": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Whoever ran the whole way also ran each part of it.",
+  "g1.i12": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Twenty pages are at least a few.",
+  "g1.i13": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Whoever knows it also thinks so. One can hope without thinking so.",
+  "g1.i14": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Two yards at least: then one yard at least as well.",
+  "g1.i15": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Whoever has been there five times has been there.",
+  "g1.i16": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i16.why": "With “not” the ladder turns over: here “none” is the strongest.",
+  "g1.i17": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i17.why": "If it never rains, then surely not every day.",
+  "g1.i18": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i18.why": "If he is not allowed to come, he does not have to. Need not leaves him free.",
+  "g1.i19": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i19.why": "On the ladder of cold, ice-cold stands above cool.",
+  "g1.i20": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i20.why": "The whole contains each part.",
+  "g1.i21": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Whoever manages a mile manages a hundred yards on the way.",
+  "g1.i22": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i22.why": "If your aunt called, somebody did.",
+  "g1.i23": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i23.why": "Taller than: then surely at least as tall.",
+  "g1.i24": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Hundreds on one wire are many.",
+  "g1.i25": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i25.why": "What holds a heavy crate holds a bag as well.",
+  "g1.i26": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i26.why": "If it was a wolf, then it was a wolf or a dog. So “or” says less.",
+  "g1.i27": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i27.why": "Ten contain three. At most looks in the other direction.",
+  "g1.i28": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i28.why": "With “at most” the smaller number says more.",
+  "g1.i29": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i29.why": "May, probably, for certain: three rungs.",
+  "g1.i30": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i30.why": "The best is one of the best.",
+  "g2.r1": "She knows all the results. If all had passed, she would say so.",
+  "g2.r2": "About the other twenty-eight he can say nothing.",
+  "g2.r3": "Nobody thinks that there will be no cake if all pass.",
+  "g2.r4": "She takes it back at once, and it is no contradiction.",
+  "g2.r5": "A few are gone. Otherwise he would say “all.”",
+  "g2.r6": "He hears that it is not empty. How many there are he cannot tell.",
+  "g2.r7": "Whoever has eaten all of them must answer yes as well.",
+  "g2.r8": "He names “all” himself.",
+  "g2.r9": "If it were hot, she would say so, since that is what matters to the guest.",
+  "g2.r10": "How hot it is inside, she does not know yet.",
+  "g2.r11": "Hot soup he would not eat either.",
+  "g2.r12": "“Even” goes one rung up.",
+  "g2.r13": "She knows what is in there. Were it both, she would say so.",
+  "g2.r14": "He goes by the smell. It could be both.",
+  "g2.r15": "Whoever likes both may take some as well.",
+  "g2.r16": "She adds “both” herself.",
+  "g2.r17": "So one does not have to. Otherwise he would say “must.”",
+  "g2.r18": "Perhaps one even has to. He has not read the sign.",
+  "g2.r19": "One who asks suggests nothing about having to.",
+  "g2.r20": "He goes from may to must, and nobody stumbles.",
+  "g2.r21": "She was there each day. If it had been daily, she would be proud to say so.",
+  "g2.r22": "He is not always at home. Perhaps she practices daily.",
+  "g2.r23": "She means: not at all. She does not mean: daily.",
+  "g2.r24": "The exact word comes right after it.",
+  "g2.r25": "If there were twelve, he would say twelve.",
+  "g2.r26": "There may be more behind them.",
+  "g2.r27": "With twelve shells one gets it too.",
+  "g2.r28": "He corrects the number upward.",
+  "g2.r29": "Then the rest is perhaps not so good. She could have praised the film.",
+  "g2.r30": "About the rest she knows nothing yet.",
+  "g2.r31": "He does not suggest that the end is bad.",
+  "g2.r32": "The rest she praises openly.",
+  "g2": "What will a listener take from it about the stronger thing (all, both, hot, must ...)? Tap one. Then tap the check mark.",
+  "g2.y": "that it is not so: “not all,” “not both” ...",
+  "g2.u": "only that the speaker does not know",
+  "g2.s": "nothing: the word stands under “if,” “not” or in a question",
+  "g2.t": "nothing: the speaker names the stronger thing openly"
+ }
+}

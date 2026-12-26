@@ -1,0 +1,971 @@
+{
+ "topic": "atmospheric-pressure",
+ "learner": "self",
+ "understand": {
+  "what": "the air above us has weight; near the sea it presses with about 101,000 pascals, about 10 newtons on each square centimeter",
+  "ways": "it presses on every surface from every side, also upward",
+  "less": "higher up there is less air above, so less pressure; on Mount Everest about a third",
+  "push": "nothing sucks; when the pressure is made lower on one side, the air on the other side pushes harder",
+  "balance": "we do not feel it, since the inside of the body presses outward equally hard"
+ },
+ "can": {
+  "mul": {
+   "claim": "produce",
+   "does": "goes from area to force and back at 10 newtons on each square centimeter"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works with the push of the air and with differences of pressure"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "finds the side from which the air pushes harder"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "shows the push of the air with a cup or a straw in cold water"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "turns a story of sucking into one of pushing"
+  }
+ },
+ "errors": {
+  "keeps-the-number": {
+   "looks": "leaves the number as it is",
+   "suggests": "a small unit needs a large number",
+   "next": "which unit is larger?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where it should divide, or the reverse",
+   "suggests": "into a larger unit the number shrinks",
+   "next": "will there be more or fewer of them?"
+  },
+  "one-place-off": {
+   "looks": "has a zero too many or too few",
+   "suggests": "the factor was read wrongly",
+   "next": "count the zeros of the factor"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or subtracts the factor",
+   "suggests": "each one of the large unit holds that many small ones",
+   "next": "multiply or divide"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "forgets-the-other-side": {
+   "looks": "counts the air on one side only",
+   "suggests": "air on the other side pushes back",
+   "next": "take the difference of the two pressures"
+  },
+  "thinks-air-is-nothing": {
+   "looks": "does not use the mass of the air",
+   "suggests": "air is matter and has mass",
+   "next": "1.2 kilograms for each cubic meter"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "gives-the-change-only": {
+   "looks": "gives the change, not the end",
+   "suggests": "the start still has to be counted in",
+   "next": "start plus change"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "air-as-o": {
+   "looks": "puts it under “outside”",
+   "suggests": "sucking or holding is mentioned",
+   "next": "was air taken away inside, or did it cool? if not, look again"
+  },
+  "air-as-i": {
+   "looks": "puts it under “inside”",
+   "suggests": "something is closed or swells",
+   "next": "was air added or warmed inside, or is there less air outside?"
+  },
+  "air-as-e": {
+   "looks": "puts it under “equal on both sides”",
+   "suggests": "nothing seems to happen",
+   "next": "does anything move, bend or hold? then the two sides differ"
+  }
+ },
+ "tasks": [
+  {
+   "id": "air-by-the-square-centimeter",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "changeUnits",
+   "items": 8,
+   "params": {
+    "pairs": [
+     {
+      "big": "square meters",
+      "small": "square centimeters",
+      "k": 10000
+     },
+     {
+      "big": "kilopascals",
+      "small": "pascals",
+      "k": 1000
+     }
+    ],
+    "max": 12
+   }
+  },
+  {
+   "id": "newtons-of-air",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "20,000 N",
+      "no": {
+       "2,010 N": "adds-instead",
+       "2,000 N": "repeats-a-number"
+      },
+      "show": "The air presses with 10 N on each square centimeter. A window pane has 2,000 cm²."
+     },
+     {
+      "id": "i2",
+      "a": "5,000 N",
+      "no": {
+       "510 N": "adds-instead",
+       "500 N": "repeats-a-number"
+      },
+      "show": "The air presses with 10 N on each square centimeter. A window pane has 500 cm²."
+     },
+     {
+      "id": "i3",
+      "a": "120,000 N",
+      "no": {
+       "12,000 N": "repeats-a-number",
+       "12,010 N": "adds-instead"
+      },
+      "show": "The air presses with 10 N on each square centimeter. A window pane has 12,000 cm²."
+     },
+     {
+      "id": "i4",
+      "a": "800 N",
+      "no": {
+       "1,600 N": "doubles-it",
+       "80 N": "repeats-a-number"
+      },
+      "show": "The air presses with 10 N on each square centimeter. A window pane has 80 cm²."
+     },
+     {
+      "id": "i5",
+      "a": "160 N",
+      "no": {
+       "240 N": "adds-opposite-forces",
+       "40 N": "gives-the-other-part"
+      },
+      "show": "A suction cup covers 20 cm². Outside the air presses with 10 N/cm², under the cup only with 2 N/cm²."
+     },
+     {
+      "id": "i6",
+      "a": "60 N",
+      "no": {
+       "180 N": "adds-opposite-forces",
+       "120 N": "forgets-the-other-side"
+      },
+      "show": "A suction cup covers 12 cm². Outside the air presses with 10 N/cm², under the cup only with 5 N/cm²."
+     },
+     {
+      "id": "i7",
+      "a": "270 N",
+      "no": {
+       "30 N": "gives-the-other-part",
+       "330 N": "adds-opposite-forces"
+      },
+      "show": "A suction cup covers 30 cm². Outside the air presses with 10 N/cm², under the cup only with 1 N/cm²."
+     },
+     {
+      "id": "i8",
+      "a": "48 N",
+      "no": {
+       "80 N": "forgets-the-other-side",
+       "32 N": "gives-the-other-part"
+      },
+      "show": "A suction cup covers 8 cm². Outside the air presses with 10 N/cm², under the cup only with 4 N/cm²."
+     },
+     {
+      "id": "i9",
+      "a": "60 kg",
+      "no": {
+       "50 kg": "thinks-air-is-nothing",
+       "6 kg": "slips-a-place"
+      },
+      "show": "One cubic meter of air has a mass of about 1.2 kg. A room holds 50 m³."
+     },
+     {
+      "id": "i10",
+      "a": "36 kg",
+      "no": {
+       "25 kg": "divides-instead",
+       "30 kg": "thinks-air-is-nothing"
+      },
+      "show": "One cubic meter of air has a mass of about 1.2 kg. A room holds 30 m³."
+     },
+     {
+      "id": "i11",
+      "a": "120 kg",
+      "no": {
+       "12 kg": "slips-a-place",
+       "83.33 kg": "divides-instead"
+      },
+      "show": "One cubic meter of air has a mass of about 1.2 kg. A room holds 100 m³."
+     },
+     {
+      "id": "i12",
+      "a": "90 kg",
+      "no": {
+       "9 kg": "slips-a-place",
+       "75 kg": "thinks-air-is-nothing"
+      },
+      "show": "One cubic meter of air has a mass of about 1.2 kg. A room holds 75 m³."
+     },
+     {
+      "id": "i13",
+      "a": "1,200 Pa",
+      "no": {
+       "8.33 Pa": "divides-instead",
+       "112 Pa": "adds-instead"
+      },
+      "show": "Near the ground the pressure falls by about 12 Pa for each meter you go up. A tower is 100 m high."
+     },
+     {
+      "id": "i14",
+      "a": "600 Pa",
+      "no": {
+       "4.17 Pa": "divides-instead",
+       "50 Pa": "repeats-a-number"
+      },
+      "show": "Near the ground the pressure falls by about 12 Pa for each meter you go up. A tower is 50 m high."
+     },
+     {
+      "id": "i15",
+      "a": "3,600 Pa",
+      "no": {
+       "25 Pa": "divides-instead",
+       "312 Pa": "adds-instead"
+      },
+      "show": "Near the ground the pressure falls by about 12 Pa for each meter you go up. A tower is 300 m high."
+     },
+     {
+      "id": "i16",
+      "a": "2,400 Pa",
+      "no": {
+       "16.67 Pa": "divides-instead",
+       "212 Pa": "adds-instead"
+      },
+      "show": "Near the ground the pressure falls by about 12 Pa for each meter you go up. A tower is 200 m high."
+     },
+     {
+      "id": "i17",
+      "a": "2,500 N",
+      "no": {
+       "1,500 N": "gives-the-other-part",
+       "4,000 N": "forgets-the-other-side"
+      },
+      "show": "In a plane cabin the air presses with 8 N/cm², outside with 3 N/cm². A window has 500 cm²."
+     },
+     {
+      "id": "i18",
+      "a": "6,000 N",
+      "no": {
+       "2,000 N": "gives-the-other-part",
+       "10,000 N": "adds-opposite-forces"
+      },
+      "show": "In a plane cabin the air presses with 8 N/cm², outside with 2 N/cm². A window has 1,000 cm²."
+     },
+     {
+      "id": "i19",
+      "a": "1,600 N",
+      "no": {
+       "2,800 N": "forgets-the-other-side",
+       "4,000 N": "adds-opposite-forces"
+      },
+      "show": "In a plane cabin the air presses with 7 N/cm², outside with 3 N/cm². A window has 400 cm²."
+     },
+     {
+      "id": "i20",
+      "a": "3,000 N",
+      "no": {
+       "5,400 N": "forgets-the-other-side",
+       "7,800 N": "adds-opposite-forces"
+      },
+      "show": "In a plane cabin the air presses with 9 N/cm², outside with 4 N/cm². A window has 600 cm²."
+     },
+     {
+      "id": "i21",
+      "a": "7 m",
+      "no": {
+       "10 m": "thinks-nothing-changes",
+       "70 m": "repeats-a-number"
+      },
+      "show": "Full air pressure, 100 kPa, can hold up about 10 m of water in a closed pipe. On a mountain there is only 70 kPa."
+     },
+     {
+      "id": "i22",
+      "a": "5 m",
+      "no": {
+       "10 m": "thinks-nothing-changes",
+       "50 m": "repeats-a-number"
+      },
+      "show": "Full air pressure, 100 kPa, can hold up about 10 m of water in a closed pipe. On a mountain there is only 50 kPa."
+     },
+     {
+      "id": "i23",
+      "a": "3.5 m",
+      "no": {
+       "35 m": "repeats-a-number",
+       "10 m": "thinks-nothing-changes"
+      },
+      "show": "Full air pressure, 100 kPa, can hold up about 10 m of water in a closed pipe. On a mountain there is only 35 kPa."
+     },
+     {
+      "id": "i24",
+      "a": "8 m",
+      "no": {
+       "10 m": "thinks-nothing-changes",
+       "80 m": "repeats-a-number"
+      },
+      "show": "Full air pressure, 100 kPa, can hold up about 10 m of water in a closed pipe. On a mountain there is only 80 kPa."
+     },
+     {
+      "id": "i25",
+      "a": "995 millibars",
+      "no": {
+       "20 millibars": "gives-the-change-only",
+       "1,015 millibars": "thinks-nothing-changes"
+      },
+      "show": "A barometer shows 1,015 millibars. Then a storm comes, and it shows 20 millibars less."
+     },
+     {
+      "id": "i26",
+      "a": "996 millibars",
+      "no": {
+       "1,020 millibars": "turns-the-rule-round",
+       "12 millibars": "gives-the-change-only"
+      },
+      "show": "A barometer shows 1,008 millibars. Then a storm comes, and it shows 12 millibars less."
+     },
+     {
+      "id": "i27",
+      "a": "990 millibars",
+      "no": {
+       "30 millibars": "gives-the-change-only",
+       "1,020 millibars": "thinks-nothing-changes"
+      },
+      "show": "A barometer shows 1,020 millibars. Then a storm comes, and it shows 30 millibars less."
+     },
+     {
+      "id": "i28",
+      "a": "993 millibars",
+      "no": {
+       "1,011 millibars": "turns-the-rule-round",
+       "9 millibars": "gives-the-change-only"
+      },
+      "show": "A barometer shows 1,002 millibars. Then a storm comes, and it shows 9 millibars less."
+     },
+     {
+      "id": "i29",
+      "a": "2 N",
+      "no": {
+       "10 N": "repeats-a-number",
+       "50 N": "divides-instead"
+      },
+      "show": "You press a full straw shut on top and lift it. Air presses up on the open end with 10 N/cm². The opening has 0.2 cm²."
+     },
+     {
+      "id": "i30",
+      "a": "3 N",
+      "no": {
+       "10 N": "repeats-a-number",
+       "33.33 N": "divides-instead"
+      },
+      "show": "You press a full straw shut on top and lift it. Air presses up on the open end with 10 N/cm². The opening has 0.3 cm²."
+     },
+     {
+      "id": "i31",
+      "a": "5 N",
+      "no": {
+       "10 N": "repeats-a-number",
+       "20 N": "divides-instead"
+      },
+      "show": "You press a full straw shut on top and lift it. Air presses up on the open end with 10 N/cm². The opening has 0.5 cm²."
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-pushes-more",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "air",
+    "groups": {
+     "o": "outside",
+     "i": "inside",
+     "e": "equal on both sides"
+    },
+    "items": [
+     {
+      "t": "A suction cup sits flat against a clean tile.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You draw juice up a straw.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A plastic bottle is closed on a high pass and carried down to the sea.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A jar was closed while the jam was hot; now it is cold.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A vacuum cleaner runs; look at the hose.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A closed, empty bottle comes out of the freezer.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A syringe without a needle is closed at the tip, and its plunger is drawn back.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A drop of water hangs in a straw that is held shut on top.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Air has been drawn out of a storage bag for blankets.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "You breathe in: the chest gets wider.",
+      "g": "o",
+      "e": {
+       "i": "air-as-i",
+       "e": "air-as-e"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A bag of chips swells in a plane.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A bicycle tire has just been pumped up.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A balloon is tied shut.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A bottle was closed at the sea and carried up a mountain.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A soccer ball feels hard after pumping.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "You breathe out through a whistle.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A plane flies high up; look at the cabin wall.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A closed plastic bottle lies in the warm sun and gets tight.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A soap bubble floats by.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Your ears feel full as an elevator races upward.",
+      "g": "i",
+      "e": {
+       "o": "air-as-o",
+       "e": "air-as-e"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "An open bottle stands on a table.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A window pane on a calm day",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A sheet of paper hangs from a clip.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "An empty cup lies on its side.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A suction cup has a scratch across its rim and falls off.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "An open door in a still house",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A straw stands in a glass, and nobody drinks.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A flat tire with the valve open",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A paper bag without a knot or clip lies on a chair.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A bottle with a loose cap was carried down a mountain.",
+      "g": "e",
+      "e": {
+       "o": "air-as-o",
+       "i": "air-as-i"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "water-that-stays-up",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "fill a clear cup under water, turn it upside down and lift it slowly, its rim still under water",
+      "r": "the water stays in the cup above the level outside",
+      "q": "what happens at the moment when the rim comes out?"
+     },
+     {
+      "s": "the same, but with a little air left in the cup",
+      "r": "the water still stays, below the bubble of air",
+      "q": "does the bubble grow or shrink when you lift the cup?"
+     },
+     {
+      "s": "put a straw into the water, close its top with a finger, lift it out",
+      "r": "the water stays in the straw",
+      "q": "what happens when the finger opens?"
+     },
+     {
+      "s": "put a straw in with the top already closed",
+      "r": "hardly any water gets in",
+      "q": "why can the water not get in?"
+     },
+     {
+      "s": "lower an empty cup straight down, upside down",
+      "r": "the cup stays nearly empty inside",
+      "q": "what holds the water out?"
+     }
+    ]
+   },
+   "materials": "a tub or sink with cold water, about 15 cm deep; a clear plastic cup; a straw; a towel",
+   "setup": "do this: {s}",
+   "ask": "say first what you expect | do it three times | usual result: {r} | explain it without the word “suck”: who pushes, on what, and why is it not pushed back equally? | next: {q} | how high could the air hold the water in a very long, closed pipe? about 10 meters",
+   "watch": [
+    {
+     "see": "you say the cup sucks the water up",
+     "means": "nothing pulls: the air presses on the water in the tub",
+     "next": "cover the cup in your drawing and draw arrows on the open water"
+    },
+    {
+     "see": "the water falls out",
+     "means": "air got in under the rim",
+     "next": "keep the rim below the surface"
+    },
+    {
+     "see": "your arrows start in the room air",
+     "means": "that is how a barometer works too",
+     "next": "how much lower would the water stand on a mountain?"
+    }
+   ],
+   "safety": "cold water, plastic only; the tub is emptied right after; wipe up spills; a face never goes into the water; a small child is never left alone near it"
+  },
+  {
+   "id": "mend-the-suction-story",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A straw sucks the juice up.",
+      "e": "the mouth lowers the pressure in the straw; the air on the juice in the glass pushes it up"
+     },
+     {
+      "x": "On the Moon you could drink from an open glass with a straw just as well.",
+      "e": "there is no air to press on the juice, so nothing pushes it up"
+     },
+     {
+      "x": "Air has no weight.",
+      "e": "a cubic meter near the ground has a mass of about 1.2 kg: 12 N; a room of 50 m³ holds 60 kg of air"
+     },
+     {
+      "x": "The air presses only from above, so a table top feels it and the underside does not.",
+      "e": "it presses from below just as hard: 10 N on each square centimeter on both faces"
+     },
+     {
+      "x": "We are not crushed, because the air presses only lightly.",
+      "e": "10 N on each square centimeter is a lot; the inside of the body presses back equally hard"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "draw the thing and put arrows where air presses | make the arrows longer where the pressure is higher | compare: {e} | tell the story anew: who pushes whom? | find a word in daily talk that hides the push: suction, vacuum, draw",
+   "watch": [
+    {
+     "see": "the word “suck” comes back",
+     "means": "it names what it feels like, not what pushes",
+     "next": "ask: which air is at work?"
+    },
+    {
+     "see": "your arrows are on one side only",
+     "means": "air is on every open surface",
+     "next": "add the arrows on the other side and compare"
+    },
+    {
+     "see": "you tell it as a difference of two pushes",
+     "means": "this explains cups, straws, pumps and barometers",
+     "next": "explain a suction cup that falls off"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "newtons-of-air",
+  "new place": "water-that-stays-up",
+  "find the error and counterexample": "mend-the-suction-story"
+ },
+ "left_out": {
+  "wind and weather": "air-pressure-and-wind",
+  "the rule": "pressure-force-over-area",
+  "air-by-the-square-centimeter": "changes units: 1 square meter = 10,000 square centimeters; 1 kilopascal = 1,000 pascals"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+  "https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how hard does the air push on one side?",
+  "num.i1.why": "10 × 2,000 = 20,000; the same push from the other side keeps the pane safe",
+  "num.i2": "how hard does the air push on one side?",
+  "num.i2.why": "10 × 500 = 5,000; the same push from the other side keeps the pane safe",
+  "num.i3": "how hard does the air push on one side?",
+  "num.i3.why": "10 × 12,000 = 120,000; the same push from the other side keeps the pane safe",
+  "num.i4": "how hard does the air push on one side?",
+  "num.i4.why": "10 × 80 = 800; the same push from the other side keeps the pane safe",
+  "num.i5": "how hard is the cup held against the glass?",
+  "num.i5.why": "the difference pushes: 10 − 2 = 8; 8 × 20 = 160",
+  "num.i6": "how hard is the cup held against the glass?",
+  "num.i6.why": "the difference pushes: 10 − 5 = 5; 5 × 12 = 60",
+  "num.i7": "how hard is the cup held against the glass?",
+  "num.i7.why": "the difference pushes: 10 − 1 = 9; 9 × 30 = 270",
+  "num.i8": "how hard is the cup held against the glass?",
+  "num.i8.why": "the difference pushes: 10 − 4 = 6; 6 × 8 = 48",
+  "num.i9": "how much air is in the room?",
+  "num.i9.why": "1.2 × 50 = 60",
+  "num.i10": "how much air is in the room?",
+  "num.i10.why": "1.2 × 30 = 36",
+  "num.i11": "how much air is in the room?",
+  "num.i11.why": "1.2 × 100 = 120",
+  "num.i12": "how much air is in the room?",
+  "num.i12.why": "1.2 × 75 = 90",
+  "num.i13": "how much lower is the pressure at the top?",
+  "num.i13.why": "12 × 100 = 1,200, out of about 101,000",
+  "num.i14": "how much lower is the pressure at the top?",
+  "num.i14.why": "12 × 50 = 600, out of about 101,000",
+  "num.i15": "how much lower is the pressure at the top?",
+  "num.i15.why": "12 × 300 = 3,600, out of about 101,000",
+  "num.i16": "how much lower is the pressure at the top?",
+  "num.i16.why": "12 × 200 = 2,400, out of about 101,000",
+  "num.i17": "how hard is the window pushed outward?",
+  "num.i17.why": "8 − 3 = 5; 5 × 500 = 2,500, outward",
+  "num.i18": "how hard is the window pushed outward?",
+  "num.i18.why": "8 − 2 = 6; 6 × 1,000 = 6,000, outward",
+  "num.i19": "how hard is the window pushed outward?",
+  "num.i19.why": "7 − 3 = 4; 4 × 400 = 1,600, outward",
+  "num.i20": "how hard is the window pushed outward?",
+  "num.i20.why": "9 − 4 = 5; 5 × 600 = 3,000, outward",
+  "num.i21": "how high can the air hold up water there?",
+  "num.i21.why": "10 m for 100 kPa, so 1 m for 10 kPa: 70 / 10 = 7",
+  "num.i22": "how high can the air hold up water there?",
+  "num.i22.why": "10 m for 100 kPa, so 1 m for 10 kPa: 50 / 10 = 5",
+  "num.i23": "how high can the air hold up water there?",
+  "num.i23.why": "10 m for 100 kPa, so 1 m for 10 kPa: 35 / 10 = 3.5",
+  "num.i24": "how high can the air hold up water there?",
+  "num.i24.why": "10 m for 100 kPa, so 1 m for 10 kPa: 80 / 10 = 8",
+  "num.i25": "what does it show then?",
+  "num.i25.why": "1,015 − 20 = 995",
+  "num.i26": "what does it show then?",
+  "num.i26.why": "1,008 − 12 = 996",
+  "num.i27": "what does it show then?",
+  "num.i27.why": "1,020 − 30 = 990",
+  "num.i28": "what does it show then?",
+  "num.i28.why": "1,002 − 9 = 993",
+  "num.i29": "how hard does the air push up there?",
+  "num.i29.why": "10 × 0.2 = 2: far more than the drop of water weighs",
+  "num.i30": "how hard does the air push up there?",
+  "num.i30.why": "10 × 0.3 = 3: far more than the drop of water weighs",
+  "num.i31": "how hard does the air push up there?",
+  "num.i31.why": "10 × 0.5 = 5: far more than the drop of water weighs",
+  "air.o": "every item has its own reason",
+  "air.r1": "hardly any air is left under it",
+  "air.r2": "your mouth lowers the pressure in the straw; the air pushes on the juice in the glass",
+  "air.r3": "it holds thin mountain air and gets dented",
+  "air.r4": "the air inside has cooled and presses less, so the lid is bent in",
+  "air.r5": "the fan takes air away inside, and room air is pushed in",
+  "air.r6": "cold air inside presses less",
+  "air.r7": "more room for the same air inside",
+  "air.r8": "a little less pressure above the water than below it",
+  "air.r9": "the room air presses the bag flat",
+  "air.r10": "more room, lower pressure inside, and air is pushed in",
+  "air.i": "every item has its own reason",
+  "air.r11": "the cabin air is thinner than the air sealed in the bag",
+  "air.r12": "much air in a small space",
+  "air.r13": "the stretched skin and the outer air are held off by the air inside",
+  "air.r14": "less air presses on it up there",
+  "air.r15": "air was pumped in",
+  "air.r16": "the chest squeezes the air inside",
+  "air.r17": "the cabin is kept at more pressure than the thin air outside",
+  "air.r18": "warm air in a fixed space presses harder",
+  "air.r19": "its skin pulls together, and the air inside holds against it",
+  "air.r20": "outside the pressure has dropped faster than behind the eardrum",
+  "air.e": "every item has its own reason",
+  "air.r21": "air goes in and out freely",
+  "air.r22": "ten newtons on each square centimeter from both sides",
+  "air.r23": "the air presses front and back alike",
+  "air.r24": "it is open to the room",
+  "air.r25": "air got in under it",
+  "air.r26": "air on both faces",
+  "air.r27": "juice stands as high in the straw as around it",
+  "air.r28": "the air inside is like the air outside",
+  "air.r29": "nothing keeps the air in or out",
+  "air.r30": "air could slip in on the way",
+  "air": "on which side does the air press harder?"
+ }
+}

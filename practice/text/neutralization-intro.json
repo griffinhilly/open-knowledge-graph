@@ -1,0 +1,224 @@
+{
+ "title": "Neutralization",
+ "intro": "You are learning what happens when an acid meets a base. You count H⁺ and OH⁻ to see what is left over.",
+ "errors": {
+  "forgets-the-double": {
+   "means": "You may have counted one H⁺ or OH⁻ for a particle that brings two.",
+   "next": "Read again how many each particle brings."
+  },
+  "names-the-other-side": {
+   "means": "The side you named as left over may be the wrong one.",
+   "next": "Ask which of the two there was more of."
+  },
+  "thinks-it-is-always-neutral": {
+   "means": "You may think that mixing is enough to make it neutral.",
+   "next": "Pair them off one with one and see what remains."
+  },
+  "adds-instead": {
+   "means": "You may have added the two numbers.",
+   "next": "Strike out one H⁺ with one OH⁻, since each pair becomes one water."
+  },
+  "miscounts-by-some": {
+   "means": "The count may be off by a few.",
+   "next": "Pair them off again, or take the smaller number from the larger."
+  },
+  "tell-as-y": {
+   "means": "A statement about one familiar case can sound as if it always holds.",
+   "next": "Look for one case where it fails."
+  },
+  "tell-as-m": {
+   "means": "A statement can seem to need a condition even when it holds each time or never.",
+   "next": "Test it with 10 and 7, and then with 7 and 7."
+  },
+  "tell-as-n": {
+   "means": "A statement can sound impossible when you have not met a case of it.",
+   "next": "Think of table salt, gypsum or a tablet in the stomach."
+  }
+ },
+ "tasks": {
+  "pair-them-off": {
+   "title": "Pair them off",
+   "about": "This checks that you can count H⁺ and OH⁻ and say what is left over."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks that you know what holds for every neutralization and what depends on the case."
+  },
+  "paper-ions-meet": {
+   "title": "Paper ions",
+   "materials": "paper cut into about 20 small cards, a pencil and a table",
+   "setup": "Write H⁺ on some cards and OH⁻ on others:\n{a}\n{b}\nAdd a card for each other ion and lay it aside.",
+   "say": "1. Guess first: acidic, basic or neutral at the end?\n2. Lay one H⁺ on one OH⁻ and call it water.\n3. Go on until one kind runs out.\n4. Compare:\n{r}\n5. Look at the cards you laid aside. What is this salt called?\n6. How many cards of which kind would make it exactly neutral?",
+   "watch": [
+    {
+     "see": "If you say “neutral” before you count:",
+     "means": "Mixing alone does not make it neutral.",
+     "next": "Lay the pairs side by side first."
+    },
+    {
+     "see": "If you are puzzled that two H⁺ do not go on one OH⁻:",
+     "means": "Water has two hydrogens, but one of them is already in OH⁻.",
+     "next": "Write H on one card and OH on the other, and read them as H₂O."
+    },
+    {
+     "see": "If you ask where the salt is in the water:",
+     "means": "Its ions swim about singly, and when the water dries up they form crystals.",
+     "next": "Lay the cards you put aside next to each other."
+    }
+   ],
+   "safety": "Use paper only. Do not try this with real acids, bases or cleaners, because mixing them can give heat, splashes or poisonous gas.",
+   "values": {
+    "6 H⁺ from 6 hydrochloric acid": "6 H⁺ from 6 hydrochloric acid.",
+    "8 H⁺ from 4 sulfuric acid": "8 H⁺ from 4 sulfuric acid.",
+    "4 H⁺ from 4 nitric acid": "4 H⁺ from 4 nitric acid.",
+    "6 H⁺ from 3 sulfuric acid": "6 H⁺ from 3 sulfuric acid.",
+    "7 H⁺ from 7 hydrochloric acid": "7 H⁺ from 7 hydrochloric acid.",
+    "5 H⁺ from 5 nitric acid": "5 H⁺ from 5 nitric acid.",
+    "6 OH⁻ from 6 sodium hydroxide": "6 OH⁻ from 6 sodium hydroxide.",
+    "5 OH⁻ from 5 sodium hydroxide": "5 OH⁻ from 5 sodium hydroxide.",
+    "8 OH⁻ from 4 calcium hydroxide": "8 OH⁻ from 4 calcium hydroxide.",
+    "6 OH⁻ from 3 magnesium hydroxide": "6 OH⁻ from 3 magnesium hydroxide.",
+    "4 OH⁻ from 2 calcium hydroxide": "4 OH⁻ from 2 calcium hydroxide.",
+    "9 OH⁻ from 9 potassium hydroxide": "9 OH⁻ from 9 potassium hydroxide.",
+    "6 waters, nothing left; sodium chloride": "6 waters, nothing left; sodium chloride.",
+    "5 waters, 3 H⁺ left: still acidic; sodium sulfate": "5 waters, 3 H⁺ left: still acidic; sodium sulfate.",
+    "4 waters, 4 OH⁻ left: basic; calcium nitrate": "4 waters, 4 OH⁻ left: basic; calcium nitrate.",
+    "6 waters, nothing left; magnesium sulfate": "6 waters, nothing left; magnesium sulfate.",
+    "4 waters, 3 H⁺ left: still acidic; calcium chloride": "4 waters, 3 H⁺ left: still acidic; calcium chloride.",
+    "5 waters, 4 OH⁻ left: basic; potassium nitrate": "5 waters, 4 OH⁻ left: basic; potassium nitrate."
+   }
+  },
+  "mend-the-mixing-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "You read:\n“{x}”",
+   "say": "1. When does it hold, and when not?\n2. Give one case with numbers of H⁺ and OH⁻. Then compare:\n{e}\n3. Write the claim so that nobody is harmed by it.\n4. What should a person do instead of the first version?",
+   "watch": [
+    {
+     "see": "If you change only one word:",
+     "means": "The reason must be in the new sentence as well.",
+     "next": "Add “because” and finish the sentence."
+    },
+    {
+     "see": "If you find the claim harmless:",
+     "means": "Somebody may act on it.",
+     "next": "Think what happens to that person’s skin or stomach."
+    }
+   ],
+   "safety": "Use paper only. Never mix cleaners or other products. If something burns on skin or in the eyes, rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help, 1-800-222-1222.",
+   "values": {
+    "only if H⁺ and OH⁻ are equal in number": "Only if H⁺ and OH⁻ are equal in number.",
+    "they turn into water and a salt, and no atom is lost": "They turn into water and a salt, and no atom is lost.",
+    "gypsum, Epsom salt and saltpeter are salts too": "Gypsum, Epsom salt and saltpeter are salts too.",
+    "the label sets the amount; too much does harm, and pain that comes back belongs to a doctor": "The label sets the amount; too much does harm, and pain that comes back belongs to a doctor.",
+    "it only thins it; the H⁺ are still there until OH⁻ take them up": "It only thins it; the H⁺ are still there until OH⁻ take them up.",
+    "they mostly undo each other: water, a salt and gas are left": "They mostly undo each other: water, a salt and gas are left.",
+    "heat would be set free and the base burns as well; rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help 1-800-222-1222": "Heat would be set free, and the base burns as well. Rinse at once under running water for at least 20 minutes. Shout for a grown-up, then call Poison Help, 1-800-222-1222."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is left over? Tap one. Then tap the check mark.",
+  "num.i1.why": "7 pairs become water; 10 − 7 = 3.",
+  "num.i2": "What is left over? Tap one. Then tap the check mark.",
+  "num.i2.why": "9 − 6 = 3.",
+  "num.i3": "What is left over? Tap one. Then tap the check mark.",
+  "num.i3.why": "Every one finds a partner.",
+  "num.i4": "What is left over? Tap one. Then tap the check mark.",
+  "num.i4.why": "25 − 5 = 20.",
+  "num.i5": "How many water molecules form? Tap one. Then tap the check mark.",
+  "num.i5.why": "The smaller number limits the pairs.",
+  "num.i6": "How many water molecules form? Tap one. Then tap the check mark.",
+  "num.i6.why": "Only 4 H⁺ are there to pair.",
+  "num.i7": "How many water molecules form? Tap one. Then tap the check mark.",
+  "num.i7.why": "One of each makes one water.",
+  "num.i8": "How many water molecules form? Tap one. Then tap the check mark.",
+  "num.i8.why": "After 9 pairs, the H⁺ are used up.",
+  "num.i9": "How many OH⁻ make it neutral? Tap one. Then tap the check mark.",
+  "num.i9.why": "5 × 2 = 10.",
+  "num.i10": "How many H⁺ make it neutral? Tap one. Then tap the check mark.",
+  "num.i10.why": "4 × 2 = 8.",
+  "num.i11": "How many H⁺ make it neutral? Tap one. Then tap the check mark.",
+  "num.i11.why": "7 × 2 = 14.",
+  "num.i12": "How many base particles make it neutral? Tap one. Then tap the check mark.",
+  "num.i12.why": "18 ÷ 2 = 9.",
+  "num.i13": "How many acid particles make it neutral? Tap one. Then tap the check mark.",
+  "num.i13.why": "16 ÷ 2 = 8.",
+  "num.i14": "What is left over? Tap one. Then tap the check mark.",
+  "num.i14.why": "6 − 4 = 2.",
+  "num.i15": "What is left over? Tap one. Then tap the check mark.",
+  "num.i15.why": "10 − 6 = 4.",
+  "num.i16": "What is left over? Tap one. Then tap the check mark.",
+  "num.i16.why": "4 × 2 = 8, and 8 − 8 = 0.",
+  "num.i17": "How many tablets of this kind bring it below 20 H⁺? Tap one. Then tap the check mark.",
+  "num.i17.why": "40 − 30 = 10; after one, 25 are left.",
+  "num.i18": "How many scoops until no H⁺ is left? Tap one. Then tap the check mark.",
+  "num.i18.why": "4 scoops take 80, so a fifth is needed.",
+  "num.i19": "What is left over? Tap one. Then tap the check mark.",
+  "num.i19.why": "100 − 90 = 10.",
+  "num.i20": "Is the water acidic, basic or neutral? Tap one. Then tap the check mark.",
+  "num.i20.why": "One H⁺ has no partner.",
+  "num.i21": "Is the water acidic, basic or neutral? Tap one. Then tap the check mark.",
+  "num.i21.why": "18 OH⁻ are left.",
+  "num.i22": "Is the water acidic, basic or neutral? Tap one. Then tap the check mark.",
+  "num.i22.why": "The numbers match.",
+  "num.i23": "Is the water acidic, basic or neutral? Tap one. Then tap the check mark.",
+  "num.i23.why": "20 H⁺ against 12 OH⁻.",
+  "num.i24": "Is the water acidic, basic or neutral? Tap one. Then tap the check mark.",
+  "num.i24.why": "12 OH⁻ against 10 H⁺.",
+  "num.i25": "How many OH⁻ came in? Tap one. Then tap the check mark.",
+  "num.i25.why": "10 were paired off and 6 are left, so 16 came in.",
+  "num.i26": "How many H⁺ were there? Tap one. Then tap the check mark.",
+  "num.i26.why": "8 were paired off and 5 are left, so there were 13.",
+  "num.i27": "How many H⁺ were there at first? Tap one. Then tap the check mark.",
+  "num.i27.why": "14 were paired off and 2 are left.",
+  "num.i28": "How many OH⁻ had come in? Tap one. Then tap the check mark.",
+  "num.i28.why": "One OH⁻ in each water.",
+  "num.i29": "What is left over? Tap one. Then tap the check mark.",
+  "num.i29.why": "20 − 10 = 10.",
+  "num.i30": "What is left over? Tap one. Then tap the check mark.",
+  "num.i30.why": "Only one pair forms.",
+  "num.i31": "Which one is still acidic? Tap one. Then tap the check mark.",
+  "num.i31.why": "A keeps 30 H⁺, while B has 10 OH⁻ too many.",
+  "tell": "An acid meets a base. When is this true? Tap one. Then tap the check mark.",
+  "tell.y": "This belongs to every neutralizing of H⁺ and OH⁻.",
+  "tell.m": "It depends on how much there is, or on which acid and base it is.",
+  "tell.n": "This would break a rule of chemistry.",
+  "tell.r1": "That is the core of every neutralization.",
+  "tell.r2": "The salt is made from the rest of the acid and of the base.",
+  "tell.r3": "Atoms are only joined in a new way.",
+  "tell.r4": "It is much with strong liquids and hardly felt with thin ones.",
+  "tell.r5": "When it is used up, the pairing ends.",
+  "tell.r6": "The larger number has a rest.",
+  "tell.r7": "They pair one to one.",
+  "tell.r8": "Each OH⁻ takes away one H⁺.",
+  "tell.r9": "In table salt, for example, the base gives the sodium and the acid gives the chloride.",
+  "tell.r10": "The pairs form at once.",
+  "tell.r11": "No atom is lost.",
+  "tell.r12": "They pair one to one.",
+  "tell.r13": "It happens only if the numbers match.",
+  "tell.r14": "It comes only from sodium hydroxide and hydrochloric acid.",
+  "tell.r15": "Gas rises with carbonates and baking soda, not with sodium hydroxide.",
+  "tell.r16": "That is so only if there were more H⁺.",
+  "tell.r17": "Barium sulfate sinks, but table salt stays dissolved.",
+  "tell.r18": "They are not enough if one of the particles brings two.",
+  "tell.r19": "You notice it with strong liquids, while thin ones hardly warm up.",
+  "tell.r20": "That is so only if there were more OH⁻.",
+  "tell.r21": "It is so for sulfuric acid with sodium hydroxide.",
+  "tell.r22": "Table salt can go on food, but many other salts cannot.",
+  "tell.r23": "It does so only if the base brought sodium.",
+  "tell.r24": "That would take chance or careful measuring.",
+  "tell.r25": "The hydrogen atoms are in the water now.",
+  "tell.r26": "7 pairs form, and nothing is left over.",
+  "tell.r27": "5 OH⁻ can take up only 5 H⁺.",
+  "tell.r28": "They form water; the salt comes from the other ions.",
+  "tell.r29": "A salt has a part from each side.",
+  "tell.r30": "Each pair needs one.",
+  "tell.r31": "It meets a base; the acid itself is used up.",
+  "tell.r32": "Elements stay what they are.",
+  "tell.r33": "Water only thins it, up to near 7.",
+  "tell.r34": "Each water here needs one OH⁻.",
+  "tell.r35": "They would pair up.",
+  "tell.r36": "Mass stays, unless gas escapes."
+ }
+}

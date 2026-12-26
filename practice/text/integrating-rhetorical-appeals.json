@@ -1,0 +1,191 @@
+{
+ "title": "Joining reasons, trust and feeling",
+ "intro": "You are learning to join facts, trust in the speaker and feeling so that each one helps the others.",
+ "errors": {
+  "misses-the-speaker": {
+   "means": "The number or the feeling may stand out more than the speaker.",
+   "next": "Look for “I” or “we” with something done, admitted or checked."
+  },
+  "misses-the-evidence": {
+   "means": "The sentence may feel warm, so the fact slips past.",
+   "next": "Is there something in it that you could check or count?"
+  },
+  "misses-the-feeling": {
+   "means": "The sentence may look like plain fact.",
+   "next": "Is there a person, a picture or a wish in it that touches you?"
+  },
+  "more-of-the-same": {
+   "means": "What is there is strong, so more of it may seem stronger.",
+   "next": "Ask which of the three the reader still lacks."
+  },
+  "does-not-fit": {
+   "means": "You chose something moving or impressive that does not belong to this case.",
+   "next": "Does it speak of the same thing?"
+  }
+ },
+ "tasks": {
+  "which-two": {
+   "title": "Which two?",
+   "about": "This checks that you can tell which two appeals a sentence joins."
+  },
+  "join-them": {
+   "title": "Join them well",
+   "about": "This checks that you can choose what a text still needs."
+  },
+  "two-jobs": {
+   "title": "One sentence, two jobs",
+   "materials": "paper and pencil",
+   "setup": "Subject: {s}.\nReader: {r}.\nMade-up facts you may use: {f}.",
+   "say": "Write a sentence that joins a fact and a feeling. Write one that joins a fact and trust in you: what did you do, check or admit? Write one that joins trust and feeling. Put the best two into a letter of six to eight sentences, ending with what the reader can do. Can you point to fact, feeling and trust in your sentences? Write “facts made up” under it.",
+   "watch": [
+    {
+     "see": "If your sentence says “it is sad that”:",
+     "means": "It names the feeling and does not call it up.",
+     "next": "Show the thing, like a ball behind a locked gate."
+    },
+    {
+     "see": "If you wrote “Trust me”:",
+     "means": "Those words build little trust.",
+     "next": "Say what you have done or counted."
+    },
+    {
+     "see": "If the feeling is bigger than the matter:",
+     "means": "Your reader may smile or get angry.",
+     "next": "Choose a smaller picture."
+    },
+    {
+     "see": "If one sentence tries to do three things:",
+     "means": "It may be too full.",
+     "next": "Cut it in two."
+    }
+   ]
+  },
+  "where-does-it-break": {
+   "title": "Where does it break?",
+   "materials": "paper and pencil",
+   "setup": "A made-up draft:\n{d}",
+   "say": "Mark each sentence: fact, trust or feeling. Where do two stand side by side with nothing to do with each other? Which of the three is missing or shouts too loud? Write the draft again in five to seven sentences, joining two appeals in at least one of them. You may make up a fact and label it. Which sentence now does the work of two? Does the feeling fit the size of the matter?",
+   "watch": [
+    {
+     "see": "If you only changed the order:",
+     "means": "The parts still stand apart.",
+     "next": "Try “and each time” or “because of this.”"
+    },
+    {
+     "see": "If you took out all the feeling:",
+     "means": "The text is now cold.",
+     "next": "Keep one picture that belongs to a fact."
+    },
+    {
+     "see": "If you find nothing that builds trust:",
+     "means": "Readers will ask how you know.",
+     "next": "Add one sentence that begins “I counted,” “I asked” or “I was wrong.”"
+    },
+    {
+     "see": "If you find a sentence that does nothing:",
+     "means": "A line like “Children are our future!” fits any text.",
+     "next": "Cut it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pair": "Which two ways of moving a reader does the sentence join? Tap one. Then tap the check mark.",
+  "pair.a": "There is something to count or check, and a person or picture that touches.",
+  "pair.b": "There is something to count or check, and the speaker shows experience, care or fairness.",
+  "pair.c": "The speaker shows experience or fairness and touches a feeling, but gives no fact to check.",
+  "pair.a1": "A count, and a picture that touches.",
+  "pair.b1": "A year of counting shows care; thirty is the fact.",
+  "pair.c1": "Own experience and the cold; nothing to count.",
+  "pair.a2": "Nine of ten, and the small ones in the rain.",
+  "pair.b2": "Going to the other side’s own list shows fairness.",
+  "pair.c2": "Thirty years at the wheel and a feeling.",
+  "pair.a3": "The weight, and a breakfast one can picture.",
+  "pair.b3": "She doubted her own number; that builds trust.",
+  "pair.c3": "The cook’s work and a memory; no number.",
+  "pair.a4": "A share and a picture.",
+  "pair.b4": "Admitting a mistake, and the result.",
+  "pair.c4": "Experience and a feeling.",
+  "pair.a5": "An age that can be checked, and a tie to the family.",
+  "pair.b5": "Independence and a measurement.",
+  "pair.c5": "Openness about the hard part, and love.",
+  "pair.a6": "A length, and what it means to one person.",
+  "pair.b6": "A changed mind shows fairness; the price can be checked.",
+  "pair.c6": "Openness about the own vote, and shame.",
+  "pair.a7": "Numbers, and four dogs before a door.",
+  "pair.b7": "Open books, and the numbers.",
+  "pair.c7": "Long work and a feeling.",
+  "pair.a8": "A count, and a friendship.",
+  "pair.b8": "The method shows care; sixty is the fact.",
+  "pair.c8": "Belonging and tiredness.",
+  "pair.a9": "A price, and a memory.",
+  "pair.b9": "The speaker names their own interest and shows the bill.",
+  "pair.c9": "The work and a feeling.",
+  "pair.a10": "A count, and voices.",
+  "pair.b10": "A careful check, and its result.",
+  "pair.c10": "Their trade and what they felt.",
+  "pair.a11": "Seven lamps, and a singing sister.",
+  "pair.b11": "Careful reading of the other side’s source, and a number.",
+  "pair.c11": "Experience and an honest feeling.",
+  "knit.i1": "What do they still lack, and which sentence brings it? Tap one. Then tap the check mark.",
+  "knit.i1.why": "The fact is there. The sentence lets them hear it.",
+  "knit.i2": "Which sentence helps? Tap one. Then tap the check mark.",
+  "knit.i2.why": "Feeling is there; the question asks for evidence.",
+  "knit.i3": "Which sentence helps? Tap one. Then tap the check mark.",
+  "knit.i3.why": "Now they know who counted, for how long and with whom.",
+  "knit.i4": "Which picture belongs to it? Tap one. Then tap the check mark.",
+  "knit.i4.why": "The picture makes the same fact visible.",
+  "knit.i5": "What goes wrong between the parts? Tap one. Then tap the check mark.",
+  "knit.i5.why": "The listeners know how big a squeak is.",
+  "knit.i6": "Which change joins them? Tap one. Then tap the check mark.",
+  "knit.i6.why": "The parts are there. They need to touch one another.",
+  "knit.i7": "What does this sentence do for the claim? Tap one. Then tap the check mark.",
+  "knit.i7.why": "Experience builds trust where it has to do with the matter.",
+  "knit.i8": "What does the first sentence do for the numbers? Tap one. Then tap the check mark.",
+  "knit.i8.why": "Somebody who admits a mistake does not seem to be hiding one.",
+  "knit.i9": "What do they need next? Tap one. Then tap the check mark.",
+  "knit.i9.why": "The feeling is won. The decision needs the sum.",
+  "knit.i10": "What could you put first? Tap one. Then tap the check mark.",
+  "knit.i10.why": "The report did not lack facts.",
+  "knit.i11": "Which two does it join? Tap one. Then tap the check mark.",
+  "knit.i11.why": "Twenty years are the ground for believing the finding.",
+  "knit.i12": "Which one does it? Tap one. Then tap the check mark.",
+  "knit.i12.why": "The 90 days can be checked; the ball touches.",
+  "knit.i13": "What happens to the rest? Tap one. Then tap the check mark.",
+  "knit.i13.why": "An invented case must be called invented before it moves anybody.",
+  "knit.i14": "What stands in the way of the 200 names? Tap one. Then tap the check mark.",
+  "knit.i14.why": "Whoever reads it is hurt before the evidence comes.",
+  "knit.i15": "Which opening goes well with the 200 names? Tap one. Then tap the check mark.",
+  "knit.i15.why": "It shows the town as somebody who listens, and the names become an answer.",
+  "knit.i16": "What do you answer? Tap one. Then tap the check mark.",
+  "knit.i16.why": "Which experts, what numbers, sad for whom?",
+  "knit.i17": "What should the writer ask? Tap one. Then tap the check mark.",
+  "knit.i17.why": "A feeling that belongs to nothing is only noise.",
+  "knit.i18": "What do you put in? Tap one. Then tap the check mark.",
+  "knit.i18.why": "Trust and feeling are there. A plain reason to act now is missing.",
+  "knit.i19": "What comes first? Tap one. Then tap the check mark.",
+  "knit.i19.why": "First they need a ground for listening.",
+  "knit.i20": "What do you add to this sentence? Tap one. Then tap the check mark.",
+  "knit.i20.why": "The bench is loved. Now one sees that it is needed.",
+  "knit.i21": "What would make the number speak? Tap one. Then tap the check mark.",
+  "knit.i21.why": "A comparison from their own life says what 40 dollars mean.",
+  "knit.i22": "What suffers? Tap one. Then tap the check mark.",
+  "knit.i22.why": "The way of speaking has to fit the words.",
+  "knit.i23": "What do you do? Tap one. Then tap the check mark.",
+  "knit.i23.why": "Readers who find it themselves trust neither.",
+  "knit.i24": "Which part does no work here? Tap one. Then tap the check mark.",
+  "knit.i24.why": "The distance does not get truer through children.",
+  "knit.i25": "Why does it work here? Tap one. Then tap the check mark.",
+  "knit.i25.why": "She has been there at seven, many times.",
+  "knit.i26": "What is missing most? Tap one. Then tap the check mark.",
+  "knit.i26.why": "The feeling has nowhere to go.",
+  "knit.i27": "What does this do? Tap one. Then tap the check mark.",
+  "knit.i27.why": "One may show care instead of a title.",
+  "knit.i28": "Which sentence would join the parts best? Tap one. Then tap the check mark.",
+  "knit.i28.why": "A story works when it shows the point.",
+  "knit.i29": "What would you do? Tap one. Then tap the check mark.",
+  "knit.i29.why": "Side by side the number gets a face and the face gets a number.",
+  "knit.i30": "What is wise? Tap one. Then tap the check mark.",
+  "knit.i30.why": "Joining is a tool, not a rule for every line."
+ }
+}

@@ -1,0 +1,1014 @@
+{
+ "topic": "momentum-intro",
+ "learner": "self",
+ "understand": {
+  "what": "momentum = mass × velocity, in kg·m/s; it has a direction, the direction of the motion",
+  "change": "a net force changes it, bit by bit: force × time = change of momentum",
+  "soft": "the same change in a longer time needs a smaller force: bend, give way, pad",
+  "sum": "when two things push each other and nothing outside does, the total momentum before equals the total after; opposite directions have opposite signs",
+  "not": "it is not energy of motion; that has a square and no direction"
+ },
+ "can": {
+  "mul": {
+   "claim": "produce",
+   "does": "finds momentum, mass or velocity in m × v = p"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works with momentum, its change and its total"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells when the momentum of one thing changes, and how"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "predicts from momentum what comes out of a gentle hit"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a false claim with one case"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "a slip in the table",
+   "next": "put your answer back into the line and check"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part only",
+   "suggests": "the other part of the number was left out",
+   "next": "take the tens and the ones both"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "takes-energy-for-momentum": {
+   "looks": "works out energy of motion",
+   "suggests": "momentum has no half and no square",
+   "next": "just mass × velocity"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "forgets-one-mass": {
+   "looks": "divides by one of the masses only",
+   "suggests": "both move on together",
+   "next": "add the two masses first"
+  },
+  "ignores-the-direction": {
+   "looks": "leaves out the direction",
+   "suggests": "opposite directions have opposite signs",
+   "next": "choose one direction as plus"
+  },
+  "leaves-out-one-body": {
+   "looks": "counts one thing only",
+   "suggests": "the total takes in both",
+   "next": "add the momentum of the other one, with its sign"
+  },
+  "thinks-both-alike": {
+   "looks": "gives both the same velocity",
+   "suggests": "the amounts of momentum are equal, not the velocities",
+   "next": "divide by the mass of the one asked for"
+  },
+  "takes-the-other-mass": {
+   "looks": "puts the masses the wrong way round",
+   "suggests": "the lighter one must be faster",
+   "next": "which cart is lighter?"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "mo-as-c": {
+   "looks": "puts it under “its amount changes”",
+   "suggests": "a force or a high speed is named",
+   "next": "does its speed or its mass change?"
+  },
+  "mo-as-s": {
+   "looks": "puts it under “it stays the same”",
+   "suggests": "the thing seems to move evenly",
+   "next": "think of the direction as well as the speed"
+  },
+  "mo-as-t": {
+   "looks": "puts it under “only its direction changes”",
+   "suggests": "it seems to move on as before",
+   "next": "does the speed change too? then the amount changes"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mass-times-velocity",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     12,
+     60
+    ],
+    "max": 500,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "kilograms-times-meters-per-second",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "15 kg·m/s",
+      "no": {
+       "8 kg·m/s": "adds-instead",
+       "1.67 kg·m/s": "divides-instead"
+      },
+      "show": "A cart of 5 kg rolls at 3 m/s."
+     },
+     {
+      "id": "i2",
+      "a": "16 kg·m/s",
+      "no": {
+       "64 kg·m/s": "takes-energy-for-momentum",
+       "10 kg·m/s": "adds-instead"
+      },
+      "show": "A cart of 2 kg rolls at 8 m/s."
+     },
+     {
+      "id": "i3",
+      "a": "6 kg·m/s",
+      "no": {
+       "12.5 kg·m/s": "adds-instead",
+       "0.04 kg·m/s": "divides-instead"
+      },
+      "show": "A cart of 0.5 kg rolls at 12 m/s."
+     },
+     {
+      "id": "i4",
+      "a": "120 kg·m/s",
+      "no": {
+       "7.5 kg·m/s": "divides-instead",
+       "240 kg·m/s": "takes-energy-for-momentum"
+      },
+      "show": "A cart of 30 kg rolls at 4 m/s."
+     },
+     {
+      "id": "i5",
+      "a": "6 m/s",
+      "no": {
+       "2,400 m/s": "multiplies-instead",
+       "0.17 m/s": "divides-the-wrong-way"
+      },
+      "show": "A sled of 20 kg has a momentum of 120 kg·m/s."
+     },
+     {
+      "id": "i6",
+      "a": "9 m/s",
+      "no": {
+       "0.11 m/s": "divides-the-wrong-way",
+       "40 m/s": "subtracts-instead"
+      },
+      "show": "A sled of 5 kg has a momentum of 45 kg·m/s."
+     },
+     {
+      "id": "i7",
+      "a": "1.5 m/s",
+      "no": {
+       "216 m/s": "multiplies-instead",
+       "0.67 m/s": "divides-the-wrong-way"
+      },
+      "show": "A sled of 12 kg has a momentum of 18 kg·m/s."
+     },
+     {
+      "id": "i8",
+      "a": "5 m/s",
+      "no": {
+       "0.2 m/s": "divides-the-wrong-way",
+       "8,000 m/s": "multiplies-instead"
+      },
+      "show": "A sled of 40 kg has a momentum of 200 kg·m/s."
+     },
+     {
+      "id": "i9",
+      "a": "60 kg·m/s",
+      "no": {
+       "23 kg·m/s": "adds-instead",
+       "6.67 kg·m/s": "divides-instead"
+      },
+      "show": "A net force of 20 N pushes a cart from rest for 3 s."
+     },
+     {
+      "id": "i10",
+      "a": "25 kg·m/s",
+      "no": {
+       "100 kg·m/s": "divides-instead",
+       "50 kg·m/s": "repeats-a-number"
+      },
+      "show": "A net force of 50 N pushes a cart from rest for 0.5 s."
+     },
+     {
+      "id": "i11",
+      "a": "48 kg·m/s",
+      "no": {
+       "8 kg·m/s": "repeats-a-number",
+       "1.33 kg·m/s": "divides-instead"
+      },
+      "show": "A net force of 8 N pushes a cart from rest for 6 s."
+     },
+     {
+      "id": "i12",
+      "a": "60 kg·m/s",
+      "no": {
+       "19 kg·m/s": "adds-instead",
+       "15 kg·m/s": "repeats-a-number"
+      },
+      "show": "A net force of 15 N pushes a cart from rest for 4 s."
+     },
+     {
+      "id": "i13",
+      "a": "40 N",
+      "no": {
+       "4 N": "repeats-a-number",
+       "0.4 N": "multiplies-instead"
+      },
+      "show": "A ball with 4 kg·m/s is stopped in 0.1 s."
+     },
+     {
+      "id": "i14",
+      "a": "12 N",
+      "no": {
+       "3 N": "multiplies-instead",
+       "6 N": "repeats-a-number"
+      },
+      "show": "A ball with 6 kg·m/s is stopped in 0.5 s."
+     },
+     {
+      "id": "i15",
+      "a": "15 N",
+      "no": {
+       "0.6 N": "multiplies-instead",
+       "3 N": "repeats-a-number"
+      },
+      "show": "A ball with 3 kg·m/s is stopped in 0.2 s."
+     },
+     {
+      "id": "i16",
+      "a": "25 N",
+      "no": {
+       "10 N": "repeats-a-number",
+       "2.5 N": "slips-a-place"
+      },
+      "show": "A ball with 10 kg·m/s is stopped in 0.4 s."
+     },
+     {
+      "id": "i17",
+      "a": "20 N",
+      "no": {
+       "60 N": "thinks-nothing-changes",
+       "57 N": "subtracts-instead"
+      },
+      "show": "Caught with stiff hands, a ball pushes with 60 N. Now the hands give way and the stop takes 3 times as long."
+     },
+     {
+      "id": "i18",
+      "a": "25 N",
+      "no": {
+       "96 N": "subtracts-instead",
+       "400 N": "turns-the-rule-round"
+      },
+      "show": "Caught with stiff hands, a ball pushes with 100 N. Now the hands give way and the stop takes 4 times as long."
+     },
+     {
+      "id": "i19",
+      "a": "40 N",
+      "no": {
+       "160 N": "turns-the-rule-round",
+       "78 N": "subtracts-instead"
+      },
+      "show": "Caught with stiff hands, a ball pushes with 80 N. Now the hands give way and the stop takes 2 times as long."
+     },
+     {
+      "id": "i20",
+      "a": "9 N",
+      "no": {
+       "225 N": "turns-the-rule-round",
+       "40 N": "subtracts-instead"
+      },
+      "show": "Caught with stiff hands, a ball pushes with 45 N. Now the hands give way and the stop takes 5 times as long."
+     },
+     {
+      "id": "i21",
+      "a": "4 m/s",
+      "no": {
+       "2 m/s": "halves-it",
+       "6 m/s": "thinks-nothing-changes"
+      },
+      "show": "A cart of 2 kg at 6 m/s bumps into one of 1 kg at rest. They stick together. Leave friction aside."
+     },
+     {
+      "id": "i22",
+      "a": "3 m/s",
+      "no": {
+       "12 m/s": "forgets-one-mass",
+       "4 m/s": "thinks-nothing-changes"
+      },
+      "show": "A cart of 3 kg at 4 m/s bumps into one of 1 kg at rest. They stick together. Leave friction aside."
+     },
+     {
+      "id": "i23",
+      "a": "1 m/s",
+      "no": {
+       "1.25 m/s": "forgets-one-mass",
+       "5 m/s": "thinks-nothing-changes"
+      },
+      "show": "A cart of 1 kg at 5 m/s bumps into one of 4 kg at rest. They stick together. Leave friction aside."
+     },
+     {
+      "id": "i24",
+      "a": "2 m/s",
+      "no": {
+       "3 m/s": "thinks-nothing-changes",
+       "6 m/s": "forgets-one-mass"
+      },
+      "show": "A cart of 4 kg at 3 m/s bumps into one of 2 kg at rest. They stick together. Leave friction aside."
+     },
+     {
+      "id": "i25",
+      "a": "7 kg·m/s",
+      "no": {
+       "23 kg·m/s": "ignores-the-direction",
+       "3.5 kg·m/s": "halves-it"
+      },
+      "show": "Plus is right. Cart A (3 kg) rolls right at 5 m/s, cart B (2 kg) left at 4 m/s."
+     },
+     {
+      "id": "i26",
+      "a": "5 kg·m/s",
+      "no": {
+       "8 kg·m/s": "leaves-out-one-body",
+       "2.5 kg·m/s": "halves-it"
+      },
+      "show": "Plus is right. Cart A (4 kg) rolls right at 2 m/s, cart B (1 kg) left at 3 m/s."
+     },
+     {
+      "id": "i27",
+      "a": "6 kg·m/s",
+      "no": {
+       "14 kg·m/s": "ignores-the-direction",
+       "10 kg·m/s": "leaves-out-one-body"
+      },
+      "show": "Plus is right. Cart A (10 kg) rolls right at 1 m/s, cart B (2 kg) left at 2 m/s."
+     },
+     {
+      "id": "i28",
+      "a": "2 kg·m/s",
+      "no": {
+       "38 kg·m/s": "ignores-the-direction",
+       "20 kg·m/s": "leaves-out-one-body"
+      },
+      "show": "Plus is right. Cart A (5 kg) rolls right at 4 m/s, cart B (3 kg) left at 6 m/s."
+     },
+     {
+      "id": "i29",
+      "a": "6 m/s to the right",
+      "no": {
+       "3 m/s to the right": "thinks-both-alike",
+       "1.5 m/s to the right": "takes-the-other-mass"
+      },
+      "show": "Two carts at rest are pushed apart by a spring. The 2 kg cart goes left at 3 m/s. The other has 1 kg."
+     },
+     {
+      "id": "i30",
+      "a": "3 m/s to the right",
+      "no": {
+       "1 m/s to the right": "thinks-both-alike",
+       "0.33 m/s to the right": "takes-the-other-mass"
+      },
+      "show": "Two carts at rest are pushed apart by a spring. The 6 kg cart goes left at 1 m/s. The other has 2 kg."
+     },
+     {
+      "id": "i31",
+      "a": "2 m/s to the right",
+      "no": {
+       "12 m/s to the right": "stops-one-step-early",
+       "4 m/s to the right": "thinks-both-alike"
+      },
+      "show": "Two carts at rest are pushed apart by a spring. The 3 kg cart goes left at 4 m/s. The other has 6 kg."
+     },
+     {
+      "id": "i32",
+      "a": "2.5 m/s to the right",
+      "no": {
+       "1.6 m/s to the right": "takes-the-other-mass",
+       "10 m/s to the right": "stops-one-step-early"
+      },
+      "show": "Two carts at rest are pushed apart by a spring. The 5 kg cart goes left at 2 m/s. The other has 4 kg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happens-to-momentum",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mo",
+    "groups": {
+     "c": "its amount changes",
+     "s": "it stays the same",
+     "t": "only its direction changes"
+    },
+    "items": [
+     {
+      "t": "A sled runs onto rough snow.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A train pulls out of a station.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A ball falls freely.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An open cart coasts along while bricks are lowered into it from above.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A ball hits a wall and comes back more slowly.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A bicycle rolls to a stop at a gate.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A glove catches a ball.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A skater pushes off the rail.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A bowling ball rolls into the pins.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A boat glides on in calm water after the rowing stops.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A rocket fires its engine backward to land.",
+      "g": "c",
+      "e": {
+       "s": "mo-as-s",
+       "t": "mo-as-t"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A puck glides over perfect ice toward the far side.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A parked truck, all night long",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A car at a steady 90 km/h on a straight road",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A probe coasts far from every star.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A parachutist sinks straight down at a steady speed.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "An elevator on its way up at a steady 2 m/s",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A suitcase rides on a level airport belt.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A steady stream in a straight canal carries a leaf along.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A book on a table while someone presses on it",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A swimmer keeps to a straight lane at one speed.",
+      "g": "s",
+      "e": {
+       "c": "mo-as-c",
+       "t": "mo-as-t"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A car takes a bend at a steady 50 km/h.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The Moon on a nearly round path",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A ball bounces off a wall exactly as fast as it came.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A horse on a merry-go-round at steady speed",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A cyclist rounds a corner without slowing or pedaling harder.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A satellite on a round path",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A skater glides along the curved end of a rink at one speed.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A plane circles above a town at 250 km/h.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A billiard ball comes off the cushion at the same speed.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A ship makes a wide turn at steady speed.",
+      "g": "t",
+      "e": {
+       "c": "mo-as-c",
+       "s": "mo-as-s"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-a-coin-into-another",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "one coin",
+      "b": "the same kind of coin",
+      "r": "the first nearly stops, the second goes on nearly as fast"
+     },
+     {
+      "a": "one coin",
+      "b": "two of the coins taped on top of each other",
+      "r": "the double one moves off slowly; the single one stops or comes back a little"
+     },
+     {
+      "a": "two of the coins taped together",
+      "b": "one coin",
+      "r": "the single one runs ahead fast, and the double one follows slowly"
+     },
+     {
+      "a": "one coin",
+      "b": "two of the coins in a row, touching",
+      "r": "the last one leaves; the first and the middle one nearly stop"
+     },
+     {
+      "a": "one coin with a bit of soft clay on its edge",
+      "b": "the same kind of coin",
+      "r": "if they stick, both go on together about half as fast at first"
+     }
+    ]
+   },
+   "materials": "flat coins of one kind; tape; a smooth table; a ruler as a track; paper",
+   "setup": "lay the ruler down as a guide | resting: {b} | sliding toward it along the ruler: {a}",
+   "ask": "write down first what each one will do | slide the first one gently along the table, no flicking into the air | five goes | usual result: {r} | tell it with mass × velocity: who gave momentum, who got it? | why does it all end at rest soon? friction from outside takes it: the total stays only during the short hit",
+   "watch": [
+    {
+     "see": "the coins fly or turn",
+     "means": "the hit was not straight, or too hard",
+     "next": "slide more gently, along the ruler"
+    },
+    {
+     "see": "you say the momentum was lost at the hit",
+     "means": "it went over to the other coin",
+     "next": "add both up, right after the hit"
+    },
+    {
+     "see": "you say what friction does afterward",
+     "means": "you know when the rule holds",
+     "next": "what would you see on perfect ice?"
+    }
+   ],
+   "safety": "slide, never throw or flick up; coins are a choking risk for a child under 3 or one who mouths things: count them and put them away"
+  },
+  {
+   "id": "mend-the-momentum-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The heavier thing always has more momentum.",
+      "e": "a parked bus: 10,000 × 0 = 0; a ball of 0.5 kg at 20 m/s: 0.5 × 20 = 10 kg·m/s"
+     },
+     {
+      "x": "Two equal carts come head on at the same speed, so their momentum adds up to twice as much.",
+      "e": "opposite signs: +6 and −6 make 0; if they stick, they stand still"
+     },
+     {
+      "x": "A padded mat takes momentum away, so a landing on it is softer.",
+      "e": "floor and mat take the same momentum; the mat takes longer: 100 kg·m/s in 0.1 s is 1,000 N, in 0.5 s 200 N"
+     },
+     {
+      "x": "Twice the speed gives four times the momentum.",
+      "e": "2 kg at 3 m/s: 6; at 6 m/s: 12 kg·m/s, twice; the energy of motion is four times as large"
+     },
+     {
+      "x": "A ball of 1 kg at 4 m/s comes back from a wall at 4 m/s, so its momentum has not changed.",
+      "e": "from +4 to −4 is a change of 8 kg·m/s"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | what in daily life makes the false claim look true?",
+   "watch": [
+    {
+     "see": "you leave out the direction",
+     "means": "momentum has a sign on a line",
+     "next": "choose right as plus"
+    },
+    {
+     "see": "you mix it up with energy",
+     "means": "square: energy; no square but a direction: momentum",
+     "next": "work out both for one case"
+    },
+    {
+     "see": "you use force × time",
+     "means": "that is the key to belts, mats and gloves",
+     "next": "find two more things that make a stop longer"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "kilograms-times-meters-per-second, mass-times-velocity",
+  "new place": "slide-a-coin-into-another",
+  "find the error and counterexample": "mend-the-momentum-claim"
+ },
+ "left_out": {
+  "energy of motion": "kinetic-energy-formula",
+  "force pairs": "newtons-third-law-conceptual",
+  "mass-times-velocity": "bare products with a gap; the about text says: the first number is the velocity in m/s, the second the mass in kilograms, the last the momentum in kg·m/s"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse",
+  "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum"
+ ],
+ "lines": {
+  "num.i1": "how large is its momentum?",
+  "num.i1.why": "mass × velocity: 5 × 3 = 15",
+  "num.i2": "how large is its momentum?",
+  "num.i2.why": "mass × velocity: 2 × 8 = 16",
+  "num.i3": "how large is its momentum?",
+  "num.i3.why": "mass × velocity: 0.5 × 12 = 6",
+  "num.i4": "how large is its momentum?",
+  "num.i4.why": "mass × velocity: 30 × 4 = 120",
+  "num.i5": "how fast is it?",
+  "num.i5.why": "velocity = momentum / mass: 120 / 20 = 6",
+  "num.i6": "how fast is it?",
+  "num.i6.why": "velocity = momentum / mass: 45 / 5 = 9",
+  "num.i7": "how fast is it?",
+  "num.i7.why": "velocity = momentum / mass: 18 / 12 = 1.5",
+  "num.i8": "how fast is it?",
+  "num.i8.why": "velocity = momentum / mass: 200 / 40 = 5",
+  "num.i9": "how much momentum does it get?",
+  "num.i9.why": "change of momentum = force × time: 20 × 3 = 60",
+  "num.i10": "how much momentum does it get?",
+  "num.i10.why": "change of momentum = force × time: 50 × 0.5 = 25",
+  "num.i11": "how much momentum does it get?",
+  "num.i11.why": "change of momentum = force × time: 8 × 6 = 48",
+  "num.i12": "how much momentum does it get?",
+  "num.i12.why": "change of momentum = force × time: 15 × 4 = 60",
+  "num.i13": "how large is the mean force on the ball?",
+  "num.i13.why": "force = change of momentum / time: 4 / 0.1 = 40",
+  "num.i14": "how large is the mean force on the ball?",
+  "num.i14.why": "force = change of momentum / time: 6 / 0.5 = 12",
+  "num.i15": "how large is the mean force on the ball?",
+  "num.i15.why": "force = change of momentum / time: 3 / 0.2 = 15",
+  "num.i16": "how large is the mean force on the ball?",
+  "num.i16.why": "force = change of momentum / time: 10 / 0.4 = 25",
+  "num.i17": "how hard does it push now?",
+  "num.i17.why": "the same change of momentum in 3 times the time: 60 / 3 = 20",
+  "num.i18": "how hard does it push now?",
+  "num.i18.why": "the same change of momentum in 4 times the time: 100 / 4 = 25",
+  "num.i19": "how hard does it push now?",
+  "num.i19.why": "the same change of momentum in 2 times the time: 80 / 2 = 40",
+  "num.i20": "how hard does it push now?",
+  "num.i20.why": "the same change of momentum in 5 times the time: 45 / 5 = 9",
+  "num.i21": "how fast do they go on?",
+  "num.i21.why": "before: 2 × 6 = 12; now 2 + 1 = 3 kg share it: 12 / 3 = 4",
+  "num.i22": "how fast do they go on?",
+  "num.i22.why": "before: 3 × 4 = 12; now 3 + 1 = 4 kg share it: 12 / 4 = 3",
+  "num.i23": "how fast do they go on?",
+  "num.i23.why": "before: 1 × 5 = 5; now 1 + 4 = 5 kg share it: 5 / 5 = 1",
+  "num.i24": "how fast do they go on?",
+  "num.i24.why": "before: 4 × 3 = 12; now 4 + 2 = 6 kg share it: 12 / 6 = 2",
+  "num.i25": "how large is the total momentum?",
+  "num.i25.why": "A: 3 × 5 = 15; B: −8; together: 15 − 8 = 7",
+  "num.i26": "how large is the total momentum?",
+  "num.i26.why": "A: 4 × 2 = 8; B: −3; together: 8 − 3 = 5",
+  "num.i27": "how large is the total momentum?",
+  "num.i27.why": "A: 10 × 1 = 10; B: −4; together: 10 − 4 = 6",
+  "num.i28": "how large is the total momentum?",
+  "num.i28.why": "A: 5 × 4 = 20; B: −18; together: 20 − 18 = 2",
+  "num.i29": "how fast does the other one go?",
+  "num.i29.why": "both get the same amount of momentum: 2 × 3 = 6; 6 / 1 = 6",
+  "num.i30": "how fast does the other one go?",
+  "num.i30.why": "both get the same amount of momentum: 6 × 1 = 6; 6 / 2 = 3",
+  "num.i31": "how fast does the other one go?",
+  "num.i31.why": "both get the same amount of momentum: 3 × 4 = 12; 12 / 6 = 2",
+  "num.i32": "how fast does the other one go?",
+  "num.i32.why": "both get the same amount of momentum: 5 × 2 = 10; 10 / 4 = 2.5",
+  "mo.c": "every item has its own reason",
+  "mo.r1": "it gets slower",
+  "mo.r2": "it gets faster",
+  "mo.r3": "gravity adds downward momentum every second",
+  "mo.r4": "the bricks take a share, so cart and old load get slower",
+  "mo.r5": "less speed, and the other direction",
+  "mo.r6": "down to zero",
+  "mo.r7": "the ball ends at rest",
+  "mo.r8": "from rest to some speed",
+  "mo.r9": "it hands part of its momentum to them",
+  "mo.r10": "the water slows it",
+  "mo.r11": "it loses speed",
+  "mo.s": "every item has its own reason",
+  "mo.r12": "no net force, no change",
+  "mo.r13": "zero before and zero after",
+  "mo.r14": "forces cancel",
+  "mo.r15": "nothing pushes it",
+  "mo.r16": "air and gravity cancel",
+  "mo.r17": "same speed, same direction",
+  "mo.r18": "it rides along evenly",
+  "mo.r19": "same speed and direction",
+  "mo.r20": "at rest before and after",
+  "mo.r21": "strokes and drag cancel",
+  "mo.t": "every item has its own reason",
+  "mo.r22": "same amount, new direction",
+  "mo.r23": "the speed hardly changes, the direction always does",
+  "mo.r24": "left instead of right: a change all the same",
+  "mo.r25": "it turns all the time",
+  "mo.r26": "the speed stays",
+  "mo.r27": "gravity turns it without making it faster",
+  "mo.r28": "turned by the push of the ice",
+  "mo.r29": "the number stays, the arrow turns",
+  "mo.r30": "a new direction only",
+  "mo.r31": "the water pushes it round",
+  "mo": "what happens to the momentum of the thing named first?"
+ }
+}

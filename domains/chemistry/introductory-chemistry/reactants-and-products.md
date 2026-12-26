@@ -20,30 +20,38 @@ status: validated
 # Reactants and Products
 
 ## Core Idea
-In a chemical reaction, the starting substances are called reactants and the new substances that form are called products. Reactants are transformed into products as atoms rearrange and form new chemical bonds. A chemical equation uses an arrow to show this transformation: reactants are written on the left, products on the right. No atoms are created or destroyed — the same atoms that start in the reactants end up in the products, just arranged differently.
+What you start with are the reactants, and what is newly formed are the products. The arrow between them means “turns into”, as in “iron + oxygen → iron oxide”. The atoms are the same on both sides, only joined in a new way. Gases count too: oxygen often goes in, and carbon dioxide often comes out.
 
 ## How It's Best Learned
-Start with a simple, visible reaction — like vinegar and baking soda producing carbon dioxide gas. Identify what you started with (reactants) and what you ended up with (products). Then practice writing the reaction in words before moving to chemical symbols.
+1. Take a scene that you know: a nail rusts, or an apple slice turns brown.
+2. List what was there before and what is new at the end.
+3. Cross out what stays the same, such as a plate.
+4. Ask about gases on both sides. What goes in from the air, and what goes off into it?
+5. Write it with an arrow, first in words and then in formulas.
+6. Lay the left side with paper atoms and build the right side from the same atoms.
+
+If you get stuck, ask which elements stand on the left. Only these can be on the right. You need no mixing for this, only paper.
 
 ## Common Misconceptions
-- Atoms are not created or destroyed in a chemical reaction — they are rearranged. The same atoms present in the reactants appear in the products.
-- The arrow in a chemical equation does not mean "equals" — it means "produces" or "yields." The substances on each side are different.
-- Reactants do not simply disappear — they are converted into products. If a solid seems to vanish, it may have become a gas or dissolved into a liquid.
-- Not every change you can see is a chemical reaction — dissolving and melting are physical changes, not chemical reactions.
+- “The arrow means equals.” It means “turns into”.
+- “What vanished is gone.” It often left as a gas.
+- “Everything in the picture takes part.” The pan and the argon in the air do not.
+- “Light is a reactant of a leaf.” Light brings energy but no atoms.
+- “Melting has products.” Ice and water are both H₂O.
 
 ## Questions
 
 ```yaml
-- question: "In a chemical equation, where are the reactants written?"
+- question: "A leaf turns water and carbon dioxide into glucose and oxygen. Which ones are the reactants?"
   type: multiple-choice
-  options: ["Above the arrow", "Below the arrow", "On the left side of the arrow", "On the right side of the arrow"]
-  answer: 2
-  explanation: "By convention, reactants are written on the left side of the arrow and products on the right. The arrow points from reactants to products, indicating the direction of the transformation."
+  options: ["Glucose and oxygen gas", "Water and carbon dioxide", "Water and oxygen", "Sunlight and glucose"]
+  answer: 1
+  explanation: "Reactants are there at the start and are used up. Glucose and oxygen are new. Sunlight brings energy but no atoms."
 
-- question: "In a chemical reaction, new atoms are created to form the products."
+- question: "A log leaves a small heap of ash, so most of its atoms were destroyed."
   type: true-false
   answer: false
-  explanation: "No atoms are created or destroyed during a chemical reaction. The atoms in the reactants are rearranged — their bonds break and new bonds form — to produce the products. The total number of each type of atom remains the same."
+  explanation: "Most of the atoms left as gases, mainly carbon dioxide and water vapor. No atom is destroyed in a chemical reaction."
 
 - question: "When iron rusts, iron reacts with oxygen to form iron oxide. Identify the reactants and products."
   type: short-answer
@@ -52,14 +60,28 @@ Start with a simple, visible reaction — like vinegar and baking soda producing
 ```
 
 ## Explainer
-You have learned the difference between physical and chemical changes, and you know how to read chemical formulas. Now it is time to look at chemical reactions more closely and learn the vocabulary scientists use to describe them.
+A chemical reaction has a before and an after. What you start with are the reactants. What is newly formed are the products. In a written equation, the reactants stand on the left of an arrow and the products on the right.
 
-Every chemical reaction has two sides: what you start with and what you end up with. The starting substances are called **reactants** — these are the ingredients that undergo the chemical change. The new substances that form are called **products** — these are the results of the reaction. For example, when you light a match, the chemicals on the match head (reactants) react with oxygen in the air to produce heat, light, and new substances like carbon dioxide and water (products).
+Think of a nail that rusts: “iron + oxygen → iron oxide”. The red-brown crust is new.
 
-Scientists describe reactions using **chemical equations**. A simple word equation for rusting might look like: iron + oxygen → iron oxide. The arrow (→) means "produces" or "yields." Everything on the left side of the arrow is a reactant; everything on the right is a product. The plus sign (+) separates multiple reactants or multiple products. As you learn element symbols and formulas, these word equations get replaced by formula equations, but the structure stays the same.
+Now look at how a leaf makes sugar.
 
-The most important principle to understand about chemical reactions is that **atoms are rearranged, not created or destroyed**. Before the reaction, you have a certain collection of atoms arranged as the reactants. After the reaction, you have the exact same collection of atoms, but now they are arranged as the products. If you start with iron atoms and oxygen atoms, you end with iron atoms and oxygen atoms — they have just been reorganized into iron oxide molecules. No atom vanishes, and no new atom appears from nowhere.
+Step 1: What goes in? Water comes from the roots, and carbon dioxide comes from the air.
 
-This rearrangement happens because chemical bonds break and new bonds form. In the reactants, atoms are bonded one way. During the reaction, those bonds break (which requires energy) and new bonds form between different atoms (which releases energy). The products have different bond arrangements than the reactants, which is why products have different properties. Iron is a shiny, strong metal. Oxygen is an invisible gas. But iron oxide — rust — is a reddish-brown, crumbly solid. The atoms are the same; the arrangement has changed.
+Step 2: What comes out? Glucose, a kind of sugar, and oxygen.
 
-Understanding reactants and products gives you the framework for thinking about all chemical reactions. Whether it is baking a cake, running a car engine, or digesting food, every chemical reaction follows the same pattern: reactants transform into products as atoms rearrange.
+Step 3: Light brings energy but no atoms, so it is written above the arrow.
+
+Step 4: With formulas: “6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂”.
+
+Step 5: Count. Each side has 6 C, 12 H and 18 O.
+
+What happens inside? Old bonds, the links between atoms, break. That costs energy. New bonds form, and that sets energy free.
+
+The products can behave very differently from the reactants. The atoms are the same, but the way they are arranged is new.
+
+A burned log seems to leave only ash. Most of it went off into the air as carbon dioxide and water vapor, which is water as a gas. No atom was lost.
+
+Not every change makes products. When ice turns to water, or sugar dissolves in tea, no new substance forms. Dough that rises is different. Baking powder gives off a new gas, carbon dioxide, and its bubbles lift the dough. That gas is a product.
+
+Some things are only there to watch, so to speak. A bowl, a pan or the argon in the air stays just as it was. They are neither reactants nor products.

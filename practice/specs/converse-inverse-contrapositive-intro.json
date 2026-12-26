@@ -1,0 +1,960 @@
+{
+ "topic": "converse-inverse-contrapositive-intro",
+ "learner": "self",
+ "understand": {
+  "four": "from “if P, then Q” one can make three more: converse “if Q, then P”; inverse “if not P, then not Q”; contrapositive “if not Q, then not P”",
+  "same": "the original and the contrapositive always stand or fall together",
+  "pair": "converse and inverse stand or fall together with each other, but not with the original",
+  "trap": "to believe the converse because the original is true is the commonest slip",
+  "both": "if original and converse are both true, one may say “if and only if”",
+  "use": "the contrapositive shows how to test or prove a rule from its other end"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "tells the three new forms apart"
+  },
+  "round": {
+   "claim": "transfer",
+   "does": "tests the converse of a true sentence"
+  },
+  "corners": {
+   "claim": "produce",
+   "does": "writes the four sentences and finds out which stand together"
+  },
+  "daily": {
+   "claim": "explain",
+   "does": "finds the silent turning round in what people say"
+  }
+ },
+ "errors": {
+  "taken-for-converse": {
+   "looks": "takes it for the converse",
+   "suggests": "the two parts have changed places",
+   "next": "look for a “not”: the converse has none"
+  },
+  "taken-for-inverse": {
+   "looks": "takes it for the inverse",
+   "suggests": "there is a “not” in both parts",
+   "next": "look whether the parts have changed places as well"
+  },
+  "taken-for-contrapositive": {
+   "looks": "takes it for the contrapositive",
+   "suggests": "it is the longest word for the most changes",
+   "next": "it needs both: places changed and “not” in both parts"
+  },
+  "fits-both-ways": {
+   "looks": "takes a case in which both parts are true",
+   "suggests": "it is the first one that comes to mind",
+   "next": "a case that fits breaks nothing"
+  },
+  "outside-both": {
+   "looks": "takes a case in which neither part is true",
+   "suggests": "it does not look like the rule at all",
+   "next": "ask: is the if-part of the converse true here?"
+  },
+  "no-exception-seen": {
+   "looks": "thinks that the converse is true as well",
+   "suggests": "the original is true, and turned round it sounds just as good",
+   "next": "look for a case with the second feature and without the first"
+  },
+  "believes-in-an-exception": {
+   "looks": "thinks that the converse breaks here",
+   "suggests": "one has learned that converses are false",
+   "next": "often they are, not always: go through both questions"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-form",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "c": "converse: places changed",
+     "i": "inverse: both parts denied, same places",
+     "t": "contrapositive: places changed and both parts denied"
+    },
+    "items": [
+     {
+      "t": "If a figure is a square, then it has four corners.\nNew: If a figure has four corners, then it is a square.",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a figure is a square, then it has four corners.\nNew: If a figure is not a square, then it does not have four corners.",
+      "g": "i",
+      "w": "r2",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a figure is a square, then it has four corners.\nNew: If a figure does not have four corners, then it is not a square.",
+      "g": "t",
+      "w": "r3",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If the bell rings, then the dog barks.\nNew: If the dog barks, then the bell rings.",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the bell rings, then the dog barks.\nNew: If the bell does not ring, then the dog does not bark.",
+      "g": "i",
+      "w": "r5",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the bell rings, then the dog barks.\nNew: If the dog does not bark, then the bell does not ring.",
+      "g": "t",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If a number ends in 0, then it is even.\nNew: If a number is even, then it ends in 0.",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a number ends in 0, then it is even.\nNew: If a number does not end in 0, then it is not even.",
+      "g": "i",
+      "w": "r8",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a number ends in 0, then it is even.\nNew: If a number is not even, then it does not end in 0.",
+      "g": "t",
+      "w": "r9",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If it is Sunday, then the shop is shut.\nNew: If the shop is shut, then it is Sunday.",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If it is Sunday, then the shop is shut.\nNew: If it is not Sunday, then the shop is not shut.",
+      "g": "i",
+      "w": "r11",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If it is Sunday, then the shop is shut.\nNew: If the shop is not shut, then it is not Sunday.",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If Kim is here, then Leo is here.\nNew: If Leo is here, then Kim is here.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If Kim is here, then Leo is here.\nNew: If Kim is not here, then Leo is not here.",
+      "g": "i",
+      "w": "r14",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If Kim is here, then Leo is here.\nNew: If Leo is not here, then Kim is not here.",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If an animal is a cat, then it has whiskers.\nNew: If an animal has whiskers, then it is a cat.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If an animal is a cat, then it has whiskers.\nNew: If an animal is not a cat, then it does not have whiskers.",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If an animal is a cat, then it has whiskers.\nNew: If an animal does not have whiskers, then it is not a cat.",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If the lamp is on, then the switch is down.\nNew: If the switch is down, then the lamp is on.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the lamp is on, then the switch is down.\nNew: If the lamp is not on, then the switch is not down.",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the lamp is on, then the switch is down.\nNew: If the switch is not down, then the lamp is not on.",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If you live in Lima, then you live in Peru.\nNew: If you live in Peru, then you live in Lima.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If you live in Lima, then you live in Peru.\nNew: If you do not live in Lima, then you do not live in Peru.",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If you live in Lima, then you live in Peru.\nNew: If you do not live in Peru, then you do not live in Lima.",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If the ice is thin, then the flag is red.\nNew: If the flag is red, then the ice is thin.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the ice is thin, then the flag is red.\nNew: If the ice is not thin, then the flag is not red.",
+      "g": "i",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the ice is thin, then the flag is red.\nNew: If the flag is not red, then the ice is not thin.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If a word is “rhythm”, then it has six letters.\nNew: If a word has six letters, then it is “rhythm”.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a word is “rhythm”, then it has six letters.\nNew: If a word is not “rhythm”, then it does not have six letters.",
+      "g": "i",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a word is “rhythm”, then it has six letters.\nNew: If a word does not have six letters, then it is not “rhythm”.",
+      "g": "t",
+      "w": "r30",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If the tea is hot, then the cup is warm.\nNew: If the cup is warm, then the tea is hot.",
+      "g": "c",
+      "w": "r31",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the tea is hot, then the cup is warm.\nNew: If the tea is not hot, then the cup is not warm.",
+      "g": "i",
+      "w": "r32",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the tea is hot, then the cup is warm.\nNew: If the cup is not warm, then the tea is not hot.",
+      "g": "t",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     },
+     {
+      "t": "If a plant is a fern, then it has no flowers.\nNew: If a plant has no flowers, then it is a fern.",
+      "g": "c",
+      "w": "r34",
+      "e": {
+       "i": "taken-for-inverse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a plant is a fern, then it has no flowers.\nNew: If a plant is not a fern, then it has flowers.",
+      "g": "i",
+      "w": "r35",
+      "e": {
+       "c": "taken-for-converse",
+       "t": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a plant is a fern, then it has no flowers.\nNew: If a plant has flowers, then it is not a fern.",
+      "g": "t",
+      "w": "r36",
+      "e": {
+       "c": "taken-for-converse",
+       "i": "taken-for-inverse"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-hold-turned-round",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "If it is a dog, it is an animal.",
+      "a": "a horse",
+      "no": {
+       "a poodle": "fits-both-ways",
+       "a stone": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "If a number is divisible by 6, it is even.",
+      "a": "8",
+      "no": {
+       "12": "fits-both-ways",
+       "9": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "If a whole number is even, its last digit is 0, 2, 4, 6 or 8.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "14": "fits-both-ways",
+       "40": "believes-in-an-exception",
+       "27": "outside-both"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "If you are in Cairo, you are in Egypt.",
+      "a": "somebody in Luxor, in Egypt",
+      "no": {
+       "somebody at the edge of Cairo": "fits-both-ways",
+       "somebody in Oslo": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "If a triangle has three equal sides, it has three equal angles.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "sides 3, 4, 5": "outside-both",
+       "sides 6, 6, 6": "fits-both-ways",
+       "sides 5, 5, 2": "outside-both"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "If it is a rose, it is a plant.",
+      "a": "an oak",
+      "no": {
+       "a climbing rose": "fits-both-ways",
+       "a spoon": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "If today is Monday, tomorrow is Tuesday.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "a Monday in a leap year": "fits-both-ways",
+       "a Friday": "outside-both",
+       "a holiday on a Monday": "believes-in-an-exception"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "If a word ends in “-ing,” it has an i in it.",
+      "a": "“fish”",
+      "no": {
+       "“singing”": "fits-both-ways",
+       "“cat”": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "If a figure is a square, it has four right angles.",
+      "a": "a rectangle, 2 by 5",
+      "no": {
+       "a square with sides of 7": "fits-both-ways",
+       "a triangle": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "If x + 3 = 10, then x = 7.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "x = 7": "fits-both-ways",
+       "x = 10": "outside-both",
+       "x = -7": "outside-both"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "If x = 5, then x times x = 25.",
+      "a": "x = -5",
+      "no": {
+       "x = 5": "fits-both-ways",
+       "x = 4": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "If a month is February, it has fewer than 30 days.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "February in a leap year": "believes-in-an-exception",
+       "April": "outside-both",
+       "February 2023": "fits-both-ways"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "If a month is June, it has 30 days.",
+      "a": "September",
+      "no": {
+       "June of last year": "fits-both-ways",
+       "July": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "If a whole number is a multiple of 10, it ends in 0.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "70": "fits-both-ways",
+       "100": "believes-in-an-exception",
+       "35": "outside-both"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "If it snows, it is cold outside.",
+      "a": "a clear frosty night",
+      "no": {
+       "a day of snowfall": "fits-both-ways",
+       "a hot noon in July": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "If a vehicle is a bus, it has wheels.",
+      "a": "a truck",
+      "no": {
+       "a school bus": "fits-both-ways",
+       "a rowboat": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "If a is larger than b, then b is smaller than a.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "a = 9 and b = 2": "fits-both-ways",
+       "a = 2 and b = 9": "outside-both",
+       "a = 4 and b = 4": "believes-in-an-exception"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "If a coin shows heads, it does not show tails.",
+      "a": "a coin that stands on its edge",
+      "no": {
+       "a coin that shows heads": "fits-both-ways",
+       "a coin that shows tails": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "If somebody plays the violin, they play an instrument.",
+      "a": "a drummer",
+      "no": {
+       "a violinist who also sings": "fits-both-ways",
+       "somebody who plays only chess": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "If two numbers are both odd, their sum is even.",
+      "a": "4 and 6",
+      "no": {
+       "3 and 5": "fits-both-ways",
+       "3 and 4": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "If the product of two numbers is 0, at least one of them is 0.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "0 and 8": "fits-both-ways",
+       "2 and -2": "outside-both",
+       "0 and 0": "believes-in-an-exception"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "If it is a whale, it lives in water.",
+      "a": "a trout",
+      "no": {
+       "a blue whale": "fits-both-ways",
+       "a camel": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "If a year is divisible by 400, it is a leap year.",
+      "a": "2024",
+      "no": {
+       "2000": "fits-both-ways",
+       "2023": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "If two lines on a sheet never meet, however far one draws them, they are parallel.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "the edges of a ruler": "fits-both-ways",
+       "the two strokes of an X": "outside-both",
+       "two lines that lie very close": "believes-in-an-exception"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "If a jar is full, it is not empty.",
+      "a": "a jar half full",
+      "no": {
+       "a jar filled to the rim": "fits-both-ways",
+       "a jar with nothing in it": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "If a number is larger than 100, it is larger than 50.",
+      "a": "70",
+      "no": {
+       "300": "fits-both-ways",
+       "20": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "If somebody was born on February 29, it was in a leap year.",
+      "a": "a birthday on March 3, 2020",
+      "no": {
+       "a birthday on February 29, 2012": "fits-both-ways",
+       "a birthday on March 3, 2021": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "If a whole number is not even, it is odd.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "9": "fits-both-ways",
+       "0": "believes-in-an-exception",
+       "16": "outside-both"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "If a word is “noon,” it reads the same backward.",
+      "a": "“level”",
+      "no": {
+       "“noon”": "fits-both-ways",
+       "“moon”": "outside-both",
+       "no case: the converse is true too": "no-exception-seen"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "If the sun is up in Quito, it is day there.",
+      "a": "no case: the converse is true too",
+      "no": {
+       "noon in Quito": "fits-both-ways",
+       "midnight in Quito": "outside-both",
+       "a cloudy noon in Quito": "believes-in-an-exception"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-corners",
+   "can": "corners",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "If a figure is a square, then it has four equal sides.",
+      "c": "a rhombus that leans over",
+      "x": "original and contrapositive true; converse and inverse broken by the rhombus"
+     },
+     {
+      "o": "If a number is divisible by 9, then it is divisible by 3.",
+      "c": "6",
+      "x": "original and contrapositive true; converse and inverse broken by 6"
+     },
+     {
+      "o": "If a number is prime, then it is odd.",
+      "c": "9 for the one pair, 2 for the other",
+      "x": "all four false; 2 breaks original and contrapositive; 9 breaks converse and inverse"
+     },
+     {
+      "o": "If a number is even, then the next number is odd.",
+      "c": "none",
+      "x": "all four are true: one may say “if and only if”"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, pencil",
+   "setup": "the original: {o}",
+   "ask": "fold a sheet twice, so that it has four fields | top left: the original; top right: the converse; bottom left: the inverse; bottom right: the contrapositive | look in each field for a case that breaks it; write it in, or write “holds” | one case to try: {c} | which fields have the same result? draw a line between them | compare: {x} | make up a sentence of your own and fill in a second sheet: do the same fields go together again? | say why: what would a case have to be like to break the original? and to break the contrapositive?",
+   "watch": [
+    {
+     "see": "the “not” has slipped to a wrong place",
+     "means": "“not all sides are equal” is something else than “all sides are not equal”",
+     "next": "read the denied part alone: is it true just when the part is false?"
+    },
+    {
+     "see": "the converse holds in your example",
+     "means": "that can happen",
+     "next": "take another original, such as “If it is a dog, ...”"
+    },
+    {
+     "see": "the diagonal fields have different results",
+     "means": "that cannot be",
+     "next": "take the case that breaks the one to the other and check it there"
+    },
+    {
+     "see": "the answer to the last question is hard",
+     "means": "write it as a table: first part true or false, second part true or false",
+     "next": "which line breaks which field?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turned-round-in-daily-life",
+   "can": "daily",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Poster: “Champions eat Crunchy Oats.” Leo: “Then I will be a champion if I eat them!”",
+      "w": "converse",
+      "x": "if champion, then oats; not: if oats, then champion"
+     },
+     {
+      "t": "Ina: “When it has rained, the street is wet. The street is wet, so it has rained.”",
+      "w": "converse",
+      "x": "a cleaning truck also makes it wet"
+     },
+     {
+      "t": "Tim: “If you are on the team, you train on Friday. I am not on the team, so I have Friday off.”",
+      "w": "inverse",
+      "x": "he may train on Friday with another group"
+     },
+     {
+      "t": "Mei: “If the cake is done, the stick comes out clean. The stick is sticky, so the cake is not done.”",
+      "w": "contrapositive",
+      "x": "right: if not clean, then not done"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says:\n{t}",
+   "ask": "write the rule as “if ..., then ...” | write what the speaker makes of it, in the same way | is that the converse, the inverse or the contrapositive? | compare: {w} | does it follow from the rule? find a case that shows it, or say why there is none | compare: {x} | write a friendly answer to the speaker in one or two sentences | listen today for one sentence that somebody turns round without noticing",
+   "watch": [
+    {
+     "see": "the rule on the poster has no “if”",
+     "means": "many rules hide it",
+     "next": "“champions eat oats”: if somebody is a champion, then ..."
+    },
+    {
+     "see": "you find the conclusion likely all the same",
+     "means": "a wet street often does mean rain",
+     "next": "likely is not “follows”; write what else could have made it wet"
+    },
+    {
+     "see": "you mix up converse and inverse",
+     "means": "they come to the same thing in the end",
+     "next": "converse: turned; inverse: denied"
+    },
+    {
+     "see": "all turned sentences look wrong to you now",
+     "means": "the contrapositive is right",
+     "next": "look at the cake once more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "when an if-sentence is false": "conditional-statements-formal",
+  "arguments that turn a rule round": "valid-vs-invalid-arguments",
+  "rows and columns": "truth-tables-introduction"
+ },
+ "sources": [
+  "plain reasoning; every form and case by script"
+ ],
+ "lines": {
+  "g1.r1": "The parts have changed places, with no “not” added: “a figure has four corners” now comes first.",
+  "g1.r2": "Same order as before, but each part is denied: “a figure is not a square” still comes first.",
+  "g1.r3": "Places changed and each part denied: “a figure does not have four corners” now comes first.",
+  "g1.r4": "The parts have changed places, with no “not” added: “the dog barks” now comes first.",
+  "g1.r5": "Same order as before, but each part is denied: “the bell does not ring” still comes first.",
+  "g1.r6": "Places changed and each part denied: “the dog does not bark” now comes first.",
+  "g1.r7": "The parts have changed places, with no “not” added: “a number is even” now comes first.",
+  "g1.r8": "Same order as before, but each part is denied: “a number does not end in 0” still comes first.",
+  "g1.r9": "Places changed and each part denied: “a number is not even” now comes first.",
+  "g1.r10": "The parts have changed places, with no “not” added: “the shop is shut” now comes first.",
+  "g1.r11": "Same order as before, but each part is denied: “it is not Sunday” still comes first.",
+  "g1.r12": "Places changed and each part denied: “the shop is not shut” now comes first.",
+  "g1.r13": "The parts have changed places, with no “not” added: “Leo is here” now comes first.",
+  "g1.r14": "Same order as before, but each part is denied: “Kim is not here” still comes first.",
+  "g1.r15": "Places changed and each part denied: “Leo is not here” now comes first.",
+  "g1.r16": "The parts have changed places, with no “not” added: “an animal has whiskers” now comes first.",
+  "g1.r17": "Same order as before, but each part is denied: “an animal is not a cat” still comes first.",
+  "g1.r18": "Places changed and each part denied: “an animal does not have whiskers” now comes first.",
+  "g1.r19": "The parts have changed places, with no “not” added: “the switch is down” now comes first.",
+  "g1.r20": "Same order as before, but each part is denied: “the lamp is not on” still comes first.",
+  "g1.r21": "Places changed and each part denied: “the switch is not down” now comes first.",
+  "g1.r22": "The parts have changed places, with no “not” added: “you live in Peru” now comes first.",
+  "g1.r23": "Same order as before, but each part is denied: “you do not live in Lima” still comes first.",
+  "g1.r24": "Places changed and each part denied: “you do not live in Peru” now comes first.",
+  "g1.r25": "The parts have changed places, with no “not” added: “the flag is red” now comes first.",
+  "g1.r26": "Same order as before, but each part is denied: “the ice is not thin” still comes first.",
+  "g1.r27": "Places changed and each part denied: “the flag is not red” now comes first.",
+  "g1.r28": "The parts have changed places, with no “not” added: “a word has six letters” now comes first.",
+  "g1.r29": "Same order as before, but each part is denied: “a word is not “rhythm”” still comes first.",
+  "g1.r30": "Places changed and each part denied: “a word does not have six letters” now comes first.",
+  "g1.r31": "The parts have changed places, with no “not” added: “the cup is warm” now comes first.",
+  "g1.r32": "Same order as before, but each part is denied: “the tea is not hot” still comes first.",
+  "g1.r33": "Places changed and each part denied: “the cup is not warm” now comes first.",
+  "g1.r34": "The parts have changed places, with nothing denied: “a plant has no flowers” now comes first.",
+  "g1.r35": "Same order as before, but each part is denied: “a plant is not a fern” still comes first.",
+  "g1.r36": "Places changed and each part denied: “a plant has flowers” now comes first.",
+  "g1": "The first sentence is the original. What is the new one?",
+  "g1.c": "converse: places changed",
+  "g1.i": "inverse: both parts denied, same places",
+  "g1.t": "contrapositive: places changed and both parts denied",
+  "g2.i1": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i1.why": "Converse: if it is an animal, it is a dog. A horse is an animal and no dog.",
+  "g2.i2": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i2.why": "Converse: if it is even, it is divisible by 6. 8 is even, and 6 does not go into it.",
+  "g2.i3": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i3.why": "Converse: if it ends in one of these digits, it is even. That always holds.",
+  "g2.i4": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i4.why": "Whoever is in Luxor is in Egypt and not in Cairo.",
+  "g2.i5": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i5.why": "Converse: three equal angles, then three equal sides. In triangles this holds.",
+  "g2.i6": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i6.why": "An oak is a plant and no rose.",
+  "g2.i7": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i7.why": "Tuesday always has a Monday before it.",
+  "g2.i8": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i8.why": "“Fish” has an i and does not end in “-ing.”",
+  "g2.i9": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i9.why": "The rectangle has four right angles and is no square.",
+  "g2.i10": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i10.why": "Converse: if x = 7, then x + 3 = 10. That is right as well.",
+  "g2.i11": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i11.why": "-5 times -5 is 25, and yet x is not 5.",
+  "g2.i12": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i12.why": "Only February has fewer than 30 days, 28 or 29.",
+  "g2.i13": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i13.why": "September has 30 days and is not June.",
+  "g2.i14": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i14.why": "A whole number that ends in 0 is ten times something.",
+  "g2.i15": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i15.why": "On a frosty night it is cold, and no snow falls.",
+  "g2.i16": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i16.why": "A truck has wheels and is no bus.",
+  "g2.i17": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i17.why": "Both say the same thing, seen from two sides.",
+  "g2.i18": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i18.why": "On its edge it does not show tails, and it does not show heads.",
+  "g2.i19": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i19.why": "The drummer plays an instrument and no violin.",
+  "g2.i20": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i20.why": "4 + 6 = 10 is even, and the two are not odd.",
+  "g2.i21": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i21.why": "Whatever is multiplied by 0 gives 0.",
+  "g2.i22": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i22.why": "A trout lives in water and is no whale.",
+  "g2.i23": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i23.why": "2024 was a leap year, and 400 does not go into it.",
+  "g2.i24": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i24.why": "Parallel lines never meet: that is what the word means.",
+  "g2.i25": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i25.why": "Half full is not empty, and not full either.",
+  "g2.i26": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i26.why": "70 is above 50 and not above 100.",
+  "g2.i27": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i27.why": "2020 was a leap year, and people were born on its other days, too.",
+  "g2.i28": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i28.why": "An odd number is never even. 0 is even, so it does not break anything.",
+  "g2.i29": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i29.why": "“Level” reads the same backward and is another word.",
+  "g2.i30": "The sentence is true. Now turn it round. Which case breaks the converse?",
+  "g2.i30.why": "By day we mean just this: the sun is up, behind clouds or not."
+ }
+}

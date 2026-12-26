@@ -1,0 +1,871 @@
+{
+ "topic": "atomic-number-and-identity",
+ "learner": "self",
+ "understand": {
+  "id": "the number of protons, the atomic number, settles which element it is; nothing else does",
+  "change": "other neutrons: another isotope of the same element; other electrons: an ion of the same element; other protons: another element",
+  "neutral": "in a neutral atom electrons and protons are equal in number",
+  "whole": "atomic numbers are whole numbers without gaps; between 6 and 7 there is no element",
+  "how": "Moseley measured X-rays of the elements in 1913 and found a step for each number; cobalt (27) comes before nickel (28) though it is slightly heavier",
+  "gold": "turning one element into another needs a change in the nucleus; chemistry and fire do not do it"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds element, protons and electrons from what is given"
+  },
+  "enough": {
+   "claim": "recognize",
+   "does": "tells whether the given facts settle the element"
+  },
+  "cards": {
+   "claim": "produce",
+   "does": "writes riddles with one answer and checks them"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about what makes an element"
+  }
+ },
+ "errors": {
+  "takes-the-mass": {
+   "looks": "uses protons and neutrons together",
+   "suggests": "only protons count for the element",
+   "next": "cross out the neutrons"
+  },
+  "takes-the-electrons": {
+   "looks": "goes by the electrons",
+   "suggests": "electrons come and go; protons stay",
+   "next": "how many protons does the text give?"
+  },
+  "takes-the-neutrons": {
+   "looks": "goes by the neutrons",
+   "suggests": "neutrons only change the mass",
+   "next": "which number is the atomic number?"
+  },
+  "off-by-one": {
+   "looks": "lands on the neighbor",
+   "suggests": "count along the row again",
+   "next": "put your finger on the number"
+  },
+  "charge-the-wrong-way": {
+   "looks": "adds where electrons are missing, or the reverse",
+   "suggests": "plus means fewer electrons than protons",
+   "next": "plus: electrons = protons − charge"
+  },
+  "tell-as-y": {
+   "looks": "puts it under “yes”, wrongly",
+   "suggests": "the protons are not fixed by this; several elements fit",
+   "next": "name two elements that fit: can you?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “no”, wrongly",
+   "suggests": "the protons can be worked out here",
+   "next": "neutral, or neutrons with mass? then you can count"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-am-i",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "8 protons, 10 neutrons, 8 electrons.",
+      "a": "oxygen",
+      "no": {
+       "neon": "takes-the-neutrons",
+       "fluorine": "off-by-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "11 protons, 12 neutrons, 10 electrons.",
+      "a": "sodium",
+      "no": {
+       "neon": "takes-the-electrons",
+       "magnesium": "takes-the-neutrons"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "7 protons, 8 neutrons, 7 electrons.",
+      "a": "nitrogen",
+      "no": {
+       "oxygen": "takes-the-neutrons",
+       "carbon": "off-by-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "9 protons, 9 neutrons, 10 electrons.",
+      "a": "fluorine",
+      "no": {
+       "neon": "takes-the-electrons",
+       "oxygen": "off-by-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "12 protons, 14 neutrons, 10 electrons.",
+      "a": "magnesium",
+      "no": {
+       "aluminum": "off-by-one",
+       "neon": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "6 protons, 8 neutrons, 6 electrons.",
+      "a": "carbon",
+      "no": {
+       "oxygen": "takes-the-neutrons",
+       "nitrogen": "off-by-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "13 protons, 14 neutrons, 10 electrons.",
+      "a": "aluminum",
+      "no": {
+       "neon": "takes-the-electrons",
+       "magnesium": "off-by-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "10 protons, 12 neutrons, 10 electrons.",
+      "a": "neon",
+      "no": {
+       "magnesium": "takes-the-neutrons",
+       "sodium": "off-by-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An oxygen atom.",
+      "a": "8",
+      "no": {
+       "16": "takes-the-mass",
+       "9": "off-by-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gold is number 79. This atom has 118 neutrons and is neutral.",
+      "a": "79",
+      "no": {
+       "118": "takes-the-neutrons",
+       "197": "takes-the-mass"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Iron is number 26. The atom has 30 neutrons.",
+      "a": "26",
+      "no": {
+       "30": "takes-the-neutrons",
+       "56": "takes-the-mass"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A neutral atom has 47 electrons and 60 neutrons.",
+      "a": "47",
+      "no": {
+       "60": "takes-the-neutrons",
+       "107": "takes-the-mass"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An ion with charge 2+ has 18 electrons.",
+      "a": "20",
+      "no": {
+       "16": "charge-the-wrong-way",
+       "18": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An ion with charge 1− has 18 electrons.",
+      "a": "17",
+      "no": {
+       "19": "charge-the-wrong-way",
+       "18": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An ion with charge 1+ has 10 electrons.",
+      "a": "11",
+      "no": {
+       "9": "charge-the-wrong-way",
+       "10": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An ion with charge 2− has 10 electrons.",
+      "a": "8",
+      "no": {
+       "12": "charge-the-wrong-way",
+       "10": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An ion with charge 3+ has 10 electrons.",
+      "a": "13",
+      "no": {
+       "7": "charge-the-wrong-way",
+       "10": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Potassium is number 19. Its ion is 1+.",
+      "a": "18",
+      "no": {
+       "19": "takes-the-electrons",
+       "20": "charge-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Sulfur is number 16. Its ion is 2−.",
+      "a": "18",
+      "no": {
+       "14": "charge-the-wrong-way",
+       "16": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Iron is number 26. Its ion is 3+.",
+      "a": "23",
+      "no": {
+       "29": "charge-the-wrong-way",
+       "26": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Protons and neutrons together: 40. Neutrons: 22.",
+      "a": "18",
+      "no": {
+       "22": "takes-the-neutrons",
+       "40": "takes-the-mass"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Protons and neutrons together: 64. Neutrons: 35.",
+      "a": "29",
+      "no": {
+       "35": "takes-the-neutrons",
+       "64": "takes-the-mass"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An atom loses 1 proton. It was number 15.",
+      "a": "14",
+      "no": {
+       "16": "charge-the-wrong-way",
+       "15": "takes-the-neutrons"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An atom of number 27 takes in one neutron.",
+      "a": "27",
+      "no": {
+       "28": "takes-the-neutrons",
+       "26": "off-by-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Number 88 throws out 2 protons and 2 neutrons.",
+      "a": "86",
+      "no": {
+       "84": "takes-the-mass",
+       "88": "takes-the-electrons"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A nitrogen nucleus (7) and a helium nucleus (2) fuse, and 1 proton flies off.",
+      "a": "8",
+      "no": {
+       "9": "off-by-one",
+       "10": "charge-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Number 113 was made from bismuth (83) and zinc (30).",
+      "a": "113",
+      "no": {
+       "53": "charge-the-wrong-way",
+       "112": "off-by-one"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two rows in a table: number 27 weighs 58.93, number 28 weighs 58.69.",
+      "a": "number 27",
+      "no": {
+       "number 28": "takes-the-mass",
+       "both together": "off-by-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A chemist finds an atom with 17 protons and 20 neutrons, another with 17 and 18.",
+      "a": "one",
+      "no": {
+       "two": "takes-the-neutrons",
+       "three": "off-by-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Three atoms: 18, 19 and 20 protons, each with 40 protons and neutrons together.",
+      "a": "three",
+      "no": {
+       "one": "takes-the-mass",
+       "two": "off-by-one"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Four atoms with 26 protons and 28, 30, 31 and 32 neutrons.",
+      "a": "one",
+      "no": {
+       "four": "takes-the-neutrons",
+       "two": "off-by-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-settled",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "yes",
+     "n": "no"
+    },
+    "items": [
+     {
+      "t": "The nucleus holds 50 protons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Neutral, with 36 electrons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Atomic number 3.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Neutrons 20, protons and neutrons together 39.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Charge 1+, and 54 electrons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It is the element right after number 78.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two more protons than calcium (20).",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Mass number 23, of which 12 are neutrons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Its ion 2− has 36 electrons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "It became number 6 by losing one proton.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Neutral; 2 electrons inside and 5 outside.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Half of its 24 nuclear particles are protons.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "X-rays give the number 42.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The charge of the nucleus is 92 plus.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It has as many protons as silver (47).",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It has 8 protons. The electrons are not known.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The nucleus holds 20 neutrons.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Protons and neutrons together: 40.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An ion with 10 electrons.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "It shines and conducts current.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A gas without color or smell.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Its charge is 2+.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "One neutron more than before.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The mass number is odd.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It has 18 electrons and some charge.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The atom weighs about as much as 14 hydrogens.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It lost an electron.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Neutrons and electrons are equal in number.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It is heavier than iron (26).",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It is yellow.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It has more neutrons than protons.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It came out of a mine in Sweden.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "riddle-with-one-answer",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a neutral atom and its electrons",
+      "r": "“neutral, 13 electrons”: aluminum"
+     },
+     {
+      "w": "an ion with its charge",
+      "r": "“2+ and 10 electrons”: magnesium"
+     },
+     {
+      "w": "neutrons and mass number",
+      "r": "“mass number 31, 16 neutrons”: phosphorus"
+     },
+     {
+      "w": "a neighbor in the table",
+      "r": "“right after argon”: potassium"
+     },
+     {
+      "w": "a change in the nucleus",
+      "r": "“was number 7, took in one proton”: oxygen"
+     },
+     {
+      "w": "a comparison of two elements",
+      "r": "“three times the atomic number of oxygen (8)”: chromium"
+     }
+    ]
+   },
+   "materials": "a periodic table, printed or in a book; five slips of paper; pencil",
+   "setup": "write riddles about elements; the word “protons” is not allowed | this time every riddle must use: {w}",
+   "ask": "write three clues for one element | test: search the table for a second element that fits; if there is one, add a clue | write the solution on the back | an example: {r} | leave the slips for a day and solve them again, or hand them to somebody",
+   "watch": [
+    {
+     "see": "your clue fits three elements",
+     "means": "it does not yet fix the proton number",
+     "next": "add a charge, a mass number or a neighbor"
+    },
+    {
+     "see": "you use color or weight as the only clue",
+     "means": "such things describe but do not settle",
+     "next": "turn them into an extra clue"
+    },
+    {
+     "see": "you take the decimal number in the table for the atomic number",
+     "means": "the decimal is the average mass",
+     "next": "use the whole number"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-element-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Take an electron from sodium and you get neon.",
+      "e": "it has 10 electrons like neon but still 11 protons: it is a sodium ion"
+     },
+     {
+      "x": "Carbon 14 is a different element from carbon 12.",
+      "e": "both have 6 protons; only the neutrons differ"
+     },
+     {
+      "x": "The table is in order of mass.",
+      "e": "of protons: cobalt (27) is slightly heavier than nickel (28) and yet comes first"
+     },
+     {
+      "x": "Somewhere between 7 and 8 there may be a new element.",
+      "e": "there are no half protons; new ones can only come at the end"
+     },
+     {
+      "x": "The old gold makers failed because their fire was too weak.",
+      "e": "fire moves only electrons and whole atoms; the protons in the nucleus stay"
+     },
+     {
+      "x": "Atoms with equal mass are the same element.",
+      "e": "argon, potassium and calcium all have atoms with mass number 40"
+     },
+     {
+      "x": "Pure gold and gold in an alloy are different elements.",
+      "e": "each gold atom keeps its 79 protons wherever it is"
+     }
+    ]
+   },
+   "materials": "a periodic table; paper and pencil",
+   "setup": "somebody writes: “{x}”",
+   "ask": "which two things are mixed up? | find an example from the table that breaks it | compare: {e} | write one true sentence with “protons” in it | what would have to happen in the atom for the first version to come true?",
+   "watch": [
+    {
+     "see": "you say “the atom has changed, so the element has changed”",
+     "means": "ask what has changed: electrons, neutrons or protons",
+     "next": "make a small table with three rows"
+    },
+    {
+     "see": "you ask whether protons can change at all",
+     "means": "yes, in radioactive decay, in stars and in accelerators",
+     "next": "that is why number 113 could be made"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i1.why": "8 protons: oxygen",
+  "num.i2": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i2.why": "11 protons: sodium, here as an ion",
+  "num.i3": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i3.why": "7 protons: nitrogen",
+  "num.i4": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i4.why": "9 protons: fluorine, here as an ion",
+  "num.i5": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i5.why": "12 protons: magnesium, here as an ion",
+  "num.i6": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i6.why": "6 protons: carbon",
+  "num.i7": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i7.why": "13 protons: aluminum, here as an ion",
+  "num.i8": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i8.why": "10 protons: neon",
+  "num.i9": "Oxygen is number 8. How many protons does this atom have for certain? Tap one. Then tap the check mark.",
+  "num.i9.why": "atomic number 8 means 8 protons",
+  "num.i10": "how many electrons?",
+  "num.i10.why": "neutral: as many electrons as protons",
+  "num.i11": "how many protons?",
+  "num.i11.why": "the atomic number counts the protons",
+  "num.i12": "what is its atomic number?",
+  "num.i12.why": "neutral: 47 electrons, so 47 protons",
+  "num.i13": "what is its atomic number?",
+  "num.i13.why": "two electrons are missing: 18 + 2",
+  "num.i14": "what is its atomic number?",
+  "num.i14.why": "one electron too many: 18 − 1",
+  "num.i15": "what is its atomic number?",
+  "num.i15.why": "one is missing: 10 + 1",
+  "num.i16": "what is its atomic number?",
+  "num.i16.why": "two too many: 10 − 2",
+  "num.i17": "what is its atomic number?",
+  "num.i17.why": "three are missing: 10 + 3",
+  "num.i18": "how many electrons does the ion have?",
+  "num.i18.why": "one fewer than protons",
+  "num.i19": "how many electrons does the ion have?",
+  "num.i19.why": "two more than protons",
+  "num.i20": "how many electrons does the ion have?",
+  "num.i20.why": "26 − 3 = 23",
+  "num.i21": "what is the atomic number?",
+  "num.i21.why": "40 − 22 = 18",
+  "num.i22": "what is the atomic number?",
+  "num.i22.why": "64 − 35 = 29",
+  "num.i23": "what is its new number?",
+  "num.i23.why": "15 − 1 = 14: another element",
+  "num.i24": "what is its number now?",
+  "num.i24.why": "neutrons do not change the number",
+  "num.i25": "what is its new number?",
+  "num.i25.why": "only the 2 protons count: 88 − 2",
+  "num.i26": "which number is the new nucleus?",
+  "num.i26.why": "7 + 2 − 1 = 8, oxygen",
+  "num.i27": "how many protons came together?",
+  "num.i27.why": "83 + 30 = 113",
+  "num.i28": "which one comes first?",
+  "num.i28.why": "the order follows the protons, not the weight",
+  "num.i29": "how many elements are these?",
+  "num.i29.why": "both have 17 protons: chlorine",
+  "num.i30": "how many elements are these?",
+  "num.i30.why": "three proton numbers, three elements",
+  "num.i31": "how many elements are these?",
+  "num.i31.why": "all have 26 protons: iron",
+  "tell": "do these facts settle which element it is?",
+  "tell.y": "the protons are given, or can be worked out",
+  "tell.n": "more than one element fits",
+  "tell.r1": "50 protons: tin",
+  "tell.r2": "then it has 36 protons",
+  "tell.r3": "lithium",
+  "tell.r4": "39 − 20 = 19, potassium",
+  "tell.r5": "55 protons",
+  "tell.r6": "number 79, gold",
+  "tell.r7": "number 22",
+  "tell.r8": "11 protons, sodium",
+  "tell.r9": "34 protons",
+  "tell.r10": "now it is carbon",
+  "tell.r11": "7 electrons and 7 protons",
+  "tell.r12": "12 protons",
+  "tell.r13": "Moseley's way: the step tells the protons",
+  "tell.r14": "each proton brings one plus",
+  "tell.r15": "then it is silver",
+  "tell.r16": "electrons do not matter for that",
+  "tell.r17": "argon, potassium and calcium can all have 20",
+  "tell.r18": "argon, potassium or calcium",
+  "tell.r19": "sodium, fluorine, magnesium and others",
+  "tell.r20": "so do most metals",
+  "tell.r21": "many gases are like that",
+  "tell.r22": "magnesium, calcium, iron and more",
+  "tell.r23": "that holds for any element",
+  "tell.r24": "Very many kinds of atoms have an odd mass number.",
+  "tell.r25": "chlorine, potassium, calcium …",
+  "tell.r26": "nitrogen 14 and carbon 14",
+  "tell.r27": "the protons before are not given",
+  "tell.r28": "many light atoms are like that",
+  "tell.r29": "dozens of elements are",
+  "tell.r30": "sulfur and gold, for a start",
+  "tell.r31": "nearly all heavy atoms do",
+  "tell.r32": "many elements did"
+ },
+ "jobs": {
+  "number": "who-am-i",
+  "new place": "is-it-settled",
+  "find the error": "mend-the-element-claim"
+ },
+ "left_out": {
+  "counting protons, neutrons, electrons as such": "protons-neutrons-electrons",
+  "isotopes": "isotopes-intro",
+  "radioactive change": "named once"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+  "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+  "https://en.wikipedia.org/wiki/Henry_Moseley"
+ ]
+}

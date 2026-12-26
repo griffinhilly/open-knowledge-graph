@@ -1,0 +1,1021 @@
+{
+ "topic": "reference-determination",
+ "learner": "self",
+ "understand": {
+  "q": "how does a word get hold of its thing?",
+  "desc": "by a description: whoever or whatever fits it, is meant (description theory of names: Gottlob Frege, Bertrand Russell)",
+  "chain": "by a chain: somebody was given the name once, and it was handed on from speaker to speaker (Saul Kripke, lectures of 1970, book 1980)",
+  "point": "by what the speaker does now: pointing, looking, meaning this one",
+  "false": "the test: suppose that what people believe about the bearer is false; whom do they speak of?",
+  "drift": "names can wander: a chain can slip and end at another thing; the philosopher Gareth Evans used the name Madagascar as an example",
+  "mixed": "many thinkers hold that different words do it in different ways"
+ },
+ "can": {
+  "ways": {
+   "claim": "recognize",
+   "does": "sees by which way an expression gets to its thing"
+  },
+  "views": {
+   "claim": "explain",
+   "does": "says whom a name picks out by each of two views"
+  },
+  "history": {
+   "claim": "transfer",
+   "does": "writes the way of a name from its first use until now"
+  },
+  "false": {
+   "claim": "explain",
+   "does": "tests both views on a famous person of whom everything might be false"
+  }
+ },
+ "errors": {
+  "taken-for-description": {
+   "looks": "thinks that a description leads to it",
+   "suggests": "words that describe stand in the sentence",
+   "next": "ask: would somebody else be meant if somebody else fitted better?"
+  },
+  "taken-for-chain": {
+   "looks": "thinks that a handed-on name leads to it",
+   "suggests": "a name or something like it occurs",
+   "next": "ask: was there a naming, and is just this name used?"
+  },
+  "taken-for-pointing": {
+   "looks": "thinks that the situation shows it",
+   "suggests": "the speaker is talking about something near",
+   "next": "ask: could one understand it with closed eyes?"
+  },
+  "follows-the-other-view": {
+   "looks": "gives the answer of the other view",
+   "suggests": "the case is told so that both answers sound natural",
+   "next": "cover the case and say first what this view goes by: fitting or handing on"
+  },
+  "gives-it-to-a-bystander": {
+   "looks": "names somebody who only told the story",
+   "suggests": "the storyteller stands at the start of the tale",
+   "next": "ask: was the name given to the storyteller?"
+  },
+  "nobody-is-meant": {
+   "looks": "thinks that a mistake makes the name empty",
+   "suggests": "an old or doubtful story can make a name seem empty",
+   "next": "ask what this view goes by. Is there somebody of that kind?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-leads-to-the-thing",
+   "can": "ways",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "d": "by fitting: whoever or whatever the description is true of",
+     "c": "by a name that was once given and has been handed on",
+     "p": "by the situation: a finger, a glance, what lies before one"
+    },
+    "items": [
+     {
+      "t": "THE FIRST PERSON TO CROSS THE LINE TOMORROW gets a cake.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "“THE TALLEST TREE IN THIS FOREST must be very old,” says Ben.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "WHOEVER WROTE THIS LETTER has beautiful handwriting.",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "THE SMALLEST NUMBER THAT 6 AND 8 BOTH DIVIDE is 24.",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "“THE OWNER OF THE RED BOAT should come to the office,” says the loudspeaker.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "They are looking for THE CAUSE OF THE FIRE.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "THE YOUNGEST MEMBER OF THE CLUB opens the party each year.",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "THE OLDEST LETTER IN THE ARCHIVE is written on birch bark.",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "Detectives call for THE PERSON WHO WAS LAST IN THE HALL.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "THE DEEPEST POINT OF THE LAKE has never been seen by anybody.",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "THE PERSON WHO CALLED AT NOON left no name.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "c": "taken-for-chain",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "PLATO had many pupils.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "ZITA was my great-great-grandmother. That is all I know of her.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "PRINCE, our dog, looks like a mop.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "GREEN LANE is gray from end to end.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "I have heard of a certain FEYNMAN, a physicist or something.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "OLD TOM, our mountain, has snow on it today.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "The AURORA has been repainted six times since 1951.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "“NEW YORK is not new any more,” says Dad.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "In the old song MIRIAM is greeted. Nobody knows anything else about her.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "“Our cat FEBRUARY was born in June,” says Mia.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "LITTLE JOHN in the old tale is a giant.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "d": "taken-for-description",
+       "p": "taken-for-pointing"
+      }
+     },
+     {
+      "t": "Look, THAT has just moved!",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "I will take THIS and leave the rest.",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“HE THERE has not paid yet,” whispers the waiter.",
+      "g": "p",
+      "w": "r25",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "Please pass me THE THING. No, the other one!",
+      "g": "p",
+      "w": "r26",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“THOSE TWO are twins,” says Kim on the train.",
+      "g": "p",
+      "w": "r27",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“Hang the picture HERE,” says the painter and taps on the wall.",
+      "g": "p",
+      "w": "r28",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“What do you call SUCH A THING?” asks the guest and holds up a whisk.",
+      "g": "p",
+      "w": "r29",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "THAT NOISE, what is it?",
+      "g": "p",
+      "w": "r30",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“THIS ONE goes to you, THAT ONE to your sister,” says Grandpa, both hands full.",
+      "g": "p",
+      "w": "r31",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“SHE is next,” says the doctor's helper and smiles at a woman.",
+      "g": "p",
+      "w": "r32",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     },
+     {
+      "t": "“Do you see THE ONE BESIDE IT?” asks the guide and follows a bird with a finger.",
+      "g": "p",
+      "w": "r33",
+      "e": {
+       "d": "taken-for-description",
+       "c": "taken-for-chain"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whom-does-the-name-pick-out",
+   "can": "views",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Of Old Marn people know only one thing: “He built the bridge.” In truth his sister Ilse built it. He took the praise.",
+      "a": "Ilse",
+      "no": {
+       "Marn": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Of Old Marn people know only one thing: “He built the bridge.” In truth his sister Ilse built it. He took the praise.",
+      "a": "Marn",
+      "no": {
+       "Ilse": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Everybody links the name Berta Lund with one fact: she was the first on Mount Orr. A diary shows: the first was her guide, Pasang.",
+      "a": "Pasang",
+      "no": {
+       "Berta": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Everybody links the name Berta Lund with one fact: she was the first on Mount Orr. A diary shows: the first was her guide, Pasang.",
+      "a": "Berta",
+      "no": {
+       "Pasang": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The class knows of Tarim only that he wrote the song of the valley. In fact Queen Oda wrote it and had it signed with his name.",
+      "a": "Oda",
+      "no": {
+       "Tarim": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The class knows of Tarim only that he wrote the song of the valley. In fact Queen Oda wrote it and had it signed with his name.",
+      "a": "Tarim",
+      "no": {
+       "Oda": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "All that people know of Captain Voss is that he found the green island. It was his cook, Jem, who had been there a year before.",
+      "a": "Jem",
+      "no": {
+       "Voss": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "All that people know of Captain Voss is that he found the green island. It was his cook, Jem, who had been there a year before.",
+      "a": "Voss",
+      "no": {
+       "Jem": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Of a certain Lio people say only: “He baked the first honey cake.” The first one was baked by his neighbor Runa.",
+      "a": "Runa",
+      "no": {
+       "Lio": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Of a certain Lio people say only: “He baked the first honey cake.” The first one was baked by his neighbor Runa.",
+      "a": "Lio",
+      "no": {
+       "Runa": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The name Dr. Hale is linked by all with the red pill. It was invented by her helper Noor, whom nobody mentions.",
+      "a": "Noor",
+      "no": {
+       "Hale": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The name Dr. Hale is linked by all with the red pill. It was invented by her helper Noor, whom nobody mentions.",
+      "a": "Hale",
+      "no": {
+       "Noor": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Children learn about Pell just this: “He drew the first map of the town.” The map was drawn by the innkeeper Greta.",
+      "a": "Greta",
+      "no": {
+       "Pell": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Children learn about Pell just this: “He drew the first map of the town.” The map was drawn by the innkeeper Greta.",
+      "a": "Pell",
+      "no": {
+       "Greta": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Sana, that is the one who beat the champion at chess.” So people say. The champion was beaten by Sana's brother Emil, dressed in her coat.",
+      "a": "Emil",
+      "no": {
+       "Sana": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Sana, that is the one who beat the champion at chess.” So people say. The champion was beaten by Sana's brother Emil, dressed in her coat.",
+      "a": "Sana",
+      "no": {
+       "Emil": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the village Quill is known for one thing only: saving the bell from the fire. It was the smith Udo who carried it out.",
+      "a": "Udo",
+      "no": {
+       "Quill": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the village Quill is known for one thing only: saving the bell from the fire. It was the smith Udo who carried it out.",
+      "a": "Quill",
+      "no": {
+       "Udo": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Of Mira Stone the books say only that she found the comet of 1702. A letter shows that the monk Aldo had found it.",
+      "a": "Aldo",
+      "no": {
+       "Mira": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Of Mira Stone the books say only that she found the comet of 1702. A letter shows that the monk Aldo had found it.",
+      "a": "Mira",
+      "no": {
+       "Aldo": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Whoever says “Fenn” thinks of the inventor of the wind harp, and of nothing else. The harp was invented by a girl named Tova.",
+      "a": "Tova",
+      "no": {
+       "Fenn": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Whoever says “Fenn” thinks of the inventor of the wind harp, and of nothing else. The harp was invented by a girl named Tova.",
+      "a": "Fenn",
+      "no": {
+       "Tova": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "People know Barnaby only as the one who planted the great oak. The oak was planted by a traveler, Ines.",
+      "a": "Ines",
+      "no": {
+       "Barnaby": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "People know Barnaby only as the one who planted the great oak. The oak was planted by a traveler, Ines.",
+      "a": "Barnaby",
+      "no": {
+       "Ines": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The poem “Night Ferry” is all that anybody links with Kato. It was written by his teacher, Sumi.",
+      "a": "Sumi",
+      "no": {
+       "Kato": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The poem “Night Ferry” is all that anybody links with Kato. It was written by his teacher, Sumi.",
+      "a": "Kato",
+      "no": {
+       "Sumi": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Rolf is the one who tamed the white horse.” More is not known of him. The horse was tamed by the stable boy, Nils.",
+      "a": "Nils",
+      "no": {
+       "Rolf": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Rolf is the one who tamed the white horse.” More is not known of him. The horse was tamed by the stable boy, Nils.",
+      "a": "Rolf",
+      "no": {
+       "Nils": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "All that is told of Lady Wren is that she dug the first well. The one who dug it was the gardener, Bo.",
+      "a": "Bo",
+      "no": {
+       "Wren": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "All that is told of Lady Wren is that she dug the first well. The one who dug it was the gardener, Bo.",
+      "a": "Wren",
+      "no": {
+       "Bo": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Of Osric only this has come down: “He won the race of the seven hills.” It was won by a shepherd, Lark, and written down wrongly.",
+      "a": "Lark",
+      "no": {
+       "Osric": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Of Osric only this has come down: “He won the race of the seven hills.” It was won by a shepherd, Lark, and written down wrongly.",
+      "a": "Osric",
+      "no": {
+       "Lark": "follows-the-other-view",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Of Tull people link one thing with the name: he defeated the dragon of the lake. There has never been a dragon.",
+      "a": "nobody at all",
+      "no": {
+       "Tull": "follows-the-other-view",
+       "the first storyteller": "gives-it-to-a-bystander"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Of Tull people link one thing with the name: he defeated the dragon of the lake. There has never been a dragon.",
+      "a": "Tull",
+      "no": {
+       "the first storyteller": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Of the baker Ottla people say only: “She baked a loaf as big as the church.” No such loaf was ever baked, by anybody.",
+      "a": "nobody at all",
+      "no": {
+       "Ottla": "follows-the-other-view",
+       "the first storyteller": "gives-it-to-a-bystander"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Of the baker Ottla people say only: “She baked a loaf as big as the church.” No such loaf was ever baked, by anybody.",
+      "a": "Ottla",
+      "no": {
+       "the first storyteller": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "All that people link with the name Jorin is this: he walked to the moon and back. Nobody has ever gone there on foot.",
+      "a": "nobody at all",
+      "no": {
+       "Jorin": "follows-the-other-view",
+       "the first storyteller": "gives-it-to-a-bystander"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "All that people link with the name Jorin is this: he walked to the moon and back. Nobody has ever gone there on foot.",
+      "a": "Jorin",
+      "no": {
+       "the first storyteller": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Of Vera Holt people know one thing: she built the lighthouse. That is true. Her neighbor Sem wrote the story down.",
+      "a": "Vera",
+      "no": {
+       "Sem": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Of Vera Holt people know one thing: she built the lighthouse. That is true. Her neighbor Sem wrote the story down.",
+      "a": "Vera",
+      "no": {
+       "Sem": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Everybody links one thing with Tomas Reed: he planted the lime tree on the square. He really did. His cousin Anna told everybody about it.",
+      "a": "Tomas",
+      "no": {
+       "Anna": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Everybody links one thing with Tomas Reed: he planted the lime tree on the square. He really did. His cousin Anna told everybody about it.",
+      "a": "Tomas",
+      "no": {
+       "Anna": "gives-it-to-a-bystander",
+       "nobody at all": "nobody-is-meant"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "biography-of-a-name",
+   "can": "history",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a street that is called after a mill, and there is no mill any more",
+      "x": "naming: people went “to the mill”\nhanded on by maps and letters\ntoday nobody thinks of flour"
+     },
+     {
+      "n": "a dog that bears the name of the dog before it",
+      "x": "two namings, one word: two chains\na sentence can be about either\nwhat decides? the chain, or whom the speaker has in mind"
+     },
+     {
+      "n": "a nickname in a team that nobody can explain any more",
+      "x": "the first occasion is forgotten; the chain still holds"
+     },
+     {
+      "n": "an island whose name sailors misheard: the people of the coast had meant another place by it",
+      "x": "the chain slipped; a new custom grew; today the name belongs to the island"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a name: {n}",
+   "ask": "make up the story of this name; give it at least four stations: the first use, who took it over from whom, a mistake or a change, today | draw it as a chain of people with speech bubbles | mark: at which station did somebody use the name without knowing anything true about the bearer? whom did he or she speak of all the same? | some thoughts: {x} | now a description of the bearer: is it still true today? | write two sentences: what in your story speaks for the chain view, and what gives it trouble?",
+   "watch": [
+    {
+     "see": "everybody in your chain knows everything",
+     "means": "then the chain is not tested",
+     "next": "let one of them know the name only"
+    },
+    {
+     "see": "the name has ended up with another thing",
+     "means": "that happens; the chain view has to explain how",
+     "next": "mark the link at which it slipped"
+    },
+    {
+     "see": "you ask what the name really means",
+     "means": "the word may have a meaning, the name has a bearer",
+     "next": "write “was called so because ...” and “today it is ...” on two lines"
+    },
+    {
+     "see": "your story is about a real person in your life",
+     "means": "a made-up one is better here",
+     "next": "change the names"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-was-all-false",
+   "can": "false",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an ancient poet of whom one knows only his poems",
+      "x": "description view: whoever wrote the poems\nchain view: the one who was called so\nif they were written by another, they part"
+     },
+     {
+      "p": "a queen of whom only legends are told",
+      "x": "description view: if nobody fits, the name is empty\nchain view: the queen at the start of the chain, however false the legends"
+     },
+     {
+      "p": "the discoverer of a star, known for nothing else",
+      "x": "the two views part as soon as another one saw it first"
+     },
+     {
+      "p": "a hero in a tale of whom one does not know whether he ever lived",
+      "x": "chain view: does the chain begin with a person or with a storyteller?\ndescription view: is there anybody who fits?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "think of: {p}",
+   "ask": "write down what people usually know: two or three descriptions | now suppose that they are all false | what does the description view say: whom do people mean by the name? what does the chain view say? | compare: {x} | which answer sounds more natural to you? say a sentence with the name and listen | give the other view its best reply: it might change the description, for example “the one whom people call ...” | is there a word for which the description view is clearly better? look at “the tallest tree”",
+   "watch": [
+    {
+     "see": "you say that the name is then empty",
+     "means": "that is one answer",
+     "next": "ask: of whom were the false things told?"
+    },
+    {
+     "see": "the description “the one whom people call so” solves everything for you",
+     "means": "critics find that it goes in a circle",
+     "next": "write their question: and why do people call him so?"
+    },
+    {
+     "see": "you want one view for all words",
+     "means": "many thinkers use more than one",
+     "next": "make two lists: words that go by fitting, words that go by handing on"
+    },
+    {
+     "see": "you look the person up",
+     "means": "good for facts; the task works with the supposition",
+     "next": "write “suppose that ...” above your page"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sense and reference": "meaning-and-reference-basics, frege-sense-and-reference",
+  "words for stuff and kinds, such as water": "putnam-semantic-externalism",
+  "which theory of names is right": "open; the game asks what each one says"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/reference/",
+  "https://en.wikipedia.org/wiki/Causal_theory_of_reference"
+ ],
+ "lines": {
+  "g1.r1": "Nobody knows yet who it will be. Whoever fits, gets it.",
+  "g1.r2": "It is meant even if nobody has found it.",
+  "g1.r3": "No name, only a condition.",
+  "g1.r4": "One finds it by checking what fits.",
+  "g1.r5": "If the boat is sold, another person is meant.",
+  "g1.r6": "It is meant before anybody knows it.",
+  "g1.r7": "Every year someone else may fit.",
+  "g1.r8": "If an older one is found, the words lead to that one.",
+  "g1.r9": "They do not know who it is, and still they speak of somebody.",
+  "g1.r10": "Nobody has seen or named it. The description is enough.",
+  "g1.r11": "Whoever made that call is meant, even if nobody knows who it was.",
+  "g1.r12": "None of us has met him. The name came to us through many mouths and books.",
+  "g1.r13": "You know no feature of hers, only the name that was handed down.",
+  "g1.r14": "Nothing princely is needed. It is simply his name.",
+  "g1.r15": "It keeps the name without fitting it.",
+  "g1.r16": "You could not say which physicist. The name does it.",
+  "g1.r17": "Somebody began to say “Old Tom,” and the others took it up.",
+  "g1.r18": "The looks changed. The name goes back to the day on which the ship got it.",
+  "g1.r19": "The name does not check whether it is still true.",
+  "g1.r20": "Only the name has come down.",
+  "g1.r21": "She got the name, whatever the calendar says.",
+  "g1.r22": "He bears the name, and the word little does not fit.",
+  "g1.r23": "One has to follow the eyes.",
+  "g1.r24": "It is what the speaker has in the hand.",
+  "g1.r25": "A nod toward a table shows whom he means.",
+  "g1.r26": "Only the hand that reaches out makes it clear.",
+  "g1.r27": "One must see where Kim is looking.",
+  "g1.r28": "The tap shows the spot.",
+  "g1.r29": "He holds it up. He knows neither a name nor what it is for.",
+  "g1.r30": "Whoever hears it now knows what is meant.",
+  "g1.r31": "His hands do the choosing.",
+  "g1.r32": "The smile picks her out among the waiting.",
+  "g1.r33": "Without the finger one would not know beside what.",
+  "g1": "Look at the words in capitals. How do they get to what they pick out?",
+  "g1.d": "by fitting: whoever or whatever the description is true of",
+  "g1.c": "by a name that was once given and has been handed on",
+  "g1.p": "by the situation: a finger, a glance, what lies before one",
+  "g2.i1": "Description view: a name picks out whoever fits what people link with it. Whom does “Old Marn” pick out?",
+  "g2.i1.why": "What people link with the name is true of Ilse. This view goes by fitting.",
+  "g2.i2": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Old Marn” pick out?",
+  "g2.i2.why": "The name was given to Marn and has been handed on from there. That the story is false does not change it.",
+  "g2.i3": "Description view: a name picks out whoever fits what people link with it. Whom does “Berta Lund” pick out?",
+  "g2.i3.why": "What people link with the name is true of Pasang. This view goes by fitting.",
+  "g2.i4": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Berta Lund” pick out?",
+  "g2.i4.why": "The name was given to Berta and has been handed on from there. That the story is false does not change it.",
+  "g2.i5": "Description view: a name picks out whoever fits what people link with it. Whom does “Tarim” pick out?",
+  "g2.i5.why": "What people link with the name is true of Oda. This view goes by fitting.",
+  "g2.i6": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tarim” pick out?",
+  "g2.i6.why": "The name was given to Tarim and has been handed on from there. That the story is false does not change it.",
+  "g2.i7": "Description view: a name picks out whoever fits what people link with it. Whom does “Captain Voss” pick out?",
+  "g2.i7.why": "What people link with the name is true of Jem. This view goes by fitting.",
+  "g2.i8": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Captain Voss” pick out?",
+  "g2.i8.why": "The name was given to Voss and has been handed on from there. That the story is false does not change it.",
+  "g2.i9": "Description view: a name picks out whoever fits what people link with it. Whom does “Lio” pick out?",
+  "g2.i9.why": "What people link with the name is true of Runa. This view goes by fitting.",
+  "g2.i10": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Lio” pick out?",
+  "g2.i10.why": "The name was given to Lio and has been handed on from there. That the story is false does not change it.",
+  "g2.i11": "Description view: a name picks out whoever fits what people link with it. Whom does “Dr. Hale” pick out?",
+  "g2.i11.why": "What people link with the name is true of Noor. This view goes by fitting.",
+  "g2.i12": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Dr. Hale” pick out?",
+  "g2.i12.why": "The name was given to Hale and has been handed on from there. That the story is false does not change it.",
+  "g2.i13": "Description view: a name picks out whoever fits what people link with it. Whom does “Pell” pick out?",
+  "g2.i13.why": "What people link with the name is true of Greta. This view goes by fitting.",
+  "g2.i14": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Pell” pick out?",
+  "g2.i14.why": "The name was given to Pell and has been handed on from there. That the story is false does not change it.",
+  "g2.i15": "Description view: a name picks out whoever fits what people link with it. Whom does “Sana” pick out?",
+  "g2.i15.why": "What people link with the name is true of Emil. This view goes by fitting.",
+  "g2.i16": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Sana” pick out?",
+  "g2.i16.why": "The name was given to Sana and has been handed on from there. That the story is false does not change it.",
+  "g2.i17": "Description view: a name picks out whoever fits what people link with it. Whom does “Quill” pick out?",
+  "g2.i17.why": "What people link with the name is true of Udo. This view goes by fitting.",
+  "g2.i18": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Quill” pick out?",
+  "g2.i18.why": "The name was given to Quill and has been handed on from there. That the story is false does not change it.",
+  "g2.i19": "Description view: a name picks out whoever fits what people link with it. Whom does “Mira Stone” pick out?",
+  "g2.i19.why": "What people link with the name is true of Aldo. This view goes by fitting.",
+  "g2.i20": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Mira Stone” pick out?",
+  "g2.i20.why": "The name was given to Mira and has been handed on from there. That the story is false does not change it.",
+  "g2.i21": "Description view: a name picks out whoever fits what people link with it. Whom does “Fenn” pick out?",
+  "g2.i21.why": "What people link with the name is true of Tova. This view goes by fitting.",
+  "g2.i22": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Fenn” pick out?",
+  "g2.i22.why": "The name was given to Fenn and has been handed on from there. That the story is false does not change it.",
+  "g2.i23": "Description view: a name picks out whoever fits what people link with it. Whom does “Barnaby” pick out?",
+  "g2.i23.why": "What people link with the name is true of Ines. This view goes by fitting.",
+  "g2.i24": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Barnaby” pick out?",
+  "g2.i24.why": "The name was given to Barnaby and has been handed on from there. That the story is false does not change it.",
+  "g2.i25": "Description view: a name picks out whoever fits what people link with it. Whom does “Kato” pick out?",
+  "g2.i25.why": "What people link with the name is true of Sumi. This view goes by fitting.",
+  "g2.i26": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Kato” pick out?",
+  "g2.i26.why": "The name was given to Kato and has been handed on from there. That the story is false does not change it.",
+  "g2.i27": "Description view: a name picks out whoever fits what people link with it. Whom does “Rolf” pick out?",
+  "g2.i27.why": "What people link with the name is true of Nils. This view goes by fitting.",
+  "g2.i28": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Rolf” pick out?",
+  "g2.i28.why": "The name was given to Rolf and has been handed on from there. That the story is false does not change it.",
+  "g2.i29": "Description view: a name picks out whoever fits what people link with it. Whom does “Lady Wren” pick out?",
+  "g2.i29.why": "What people link with the name is true of Bo. This view goes by fitting.",
+  "g2.i30": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Lady Wren” pick out?",
+  "g2.i30.why": "The name was given to Wren and has been handed on from there. That the story is false does not change it.",
+  "g2.i31": "Description view: a name picks out whoever fits what people link with it. Whom does “Osric” pick out?",
+  "g2.i31.why": "What people link with the name is true of Lark. This view goes by fitting.",
+  "g2.i32": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Osric” pick out?",
+  "g2.i32.why": "The name was given to Osric and has been handed on from there. That the story is false does not change it.",
+  "g2.i33": "Description view: a name picks out whoever fits what people link with it. Whom does “Tull” pick out?",
+  "g2.i33.why": "There was never a dragon, so nobody fits. By this view the name is then empty.",
+  "g2.i34": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tull” pick out?",
+  "g2.i34.why": "If somebody was once called so and the name was handed on, it still leads to Tull. The tale is then a false tale about Tull.",
+  "g2.i35": "Description view: a name picks out whoever fits what people link with it. Whom does “Ottla” pick out?",
+  "g2.i35.why": "There was never such a loaf, so nobody fits. By this view the name is then empty.",
+  "g2.i36": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Ottla” pick out?",
+  "g2.i36.why": "If somebody was once called so and the name was handed on, it still leads to Ottla. The tale is then a false tale about Ottla.",
+  "g2.i37": "Description view: a name picks out whoever fits what people link with it. Whom does “Jorin” pick out?",
+  "g2.i37.why": "There was never such a walk, so nobody fits. By this view the name is then empty.",
+  "g2.i38": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Jorin” pick out?",
+  "g2.i38.why": "If somebody was once called so and the name was handed on, it still leads to Jorin. The tale is then a false tale about Jorin.",
+  "g2.i39": "Description view: a name picks out whoever fits what people link with it. Whom does “Vera Holt” pick out?",
+  "g2.i39.why": "Here the belief is true: Vera built the lighthouse. So the one who fits is the bearer of the name.",
+  "g2.i40": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Vera Holt” pick out?",
+  "g2.i40.why": "The name was given to Vera and has been handed on from there. Sem only passed on the story.",
+  "g2.i41": "Description view: a name picks out whoever fits what people link with it. Whom does “Tomas Reed” pick out?",
+  "g2.i41.why": "Here the belief is true: Tomas planted the tree. So the one who fits is the bearer of the name.",
+  "g2.i42": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tomas Reed” pick out?",
+  "g2.i42.why": "The name was given to Tomas and has been handed on from there. Anna only passed on the story."
+ }
+}

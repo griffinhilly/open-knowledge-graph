@@ -1,0 +1,215 @@
+{
+ "title": "Parallelograms",
+ "intro": "You are learning what is always true in a parallelogram, and how you can show that a figure is one.",
+ "errors": {
+  "rules-out-too-much": {
+   "means": "You ruled out a figure that can exist.",
+   "next": "Try to draw one that fits all the facts."
+  },
+  "takes-one-pair-for-both": {
+   "means": "You used one pair where both are needed, or mixed the two pairs.",
+   "next": "Draw a second figure that fits your one fact."
+  },
+  "multiplies-instead-of-adding": {
+   "means": "You multiplied the sides, but the way around is a sum.",
+   "next": "Trace the edge and add each side once."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "mixes-up-opposite-and-next": {
+   "means": "You mixed up opposite parts and neighboring parts.",
+   "next": "Check whether the two parts share a corner."
+  },
+  "takes-a-special-parallelogram-for-all": {
+   "means": "This holds for rectangles or rhombuses, not for every parallelogram.",
+   "next": "Test your answer on a very slanted one."
+  },
+  "uses-what-is-to-be-shown": {
+   "means": "You used the very fact that the proof has to show.",
+   "next": "List only what is known before the proof starts."
+  },
+  "takes-same-shape-for-same-size": {
+   "means": "Equal angles fix the shape, not the size.",
+   "next": "Look for one length that is known."
+  },
+  "mixes-up-converse-and-inverse": {
+   "means": "You said “not” to both parts. The converse only lets the two parts change places.",
+   "next": "Say which part now stands after “if”."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "mixes-up-rectangle-and-rhombus": {
+   "means": "A rectangle has four equal angles. A rhombus has four equal sides.",
+   "next": "Ask whether the sides or the angles are special here."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "misses-a-rule-that-fits": {
+   "means": "You left it open, but the facts settle it.",
+   "next": "Compare the facts with each test and each property of a parallelogram."
+  },
+  "subtracts-the-sides": {
+   "means": "You took one corner from the other. That gives only the steps between them.",
+   "next": "The diagonals cross halfway. Add the two corners, then halve each number."
+  },
+  "adds-the-sides": {
+   "means": "You added numbers straight away.",
+   "next": "First say what each number is: a side or a corner. Then use its rule."
+  },
+  "counts-one-part-only": {
+   "means": "You added two sides only.",
+   "next": "A parallelogram has four sides. Opposite sides are equal."
+  }
+ },
+ "tasks": {
+  "opposite-or-next": {
+   "title": "Opposite or next",
+   "about": "This checks that you can find the angles of a parallelogram."
+  },
+  "must-it-be-one": {
+   "title": "Must it be one?",
+   "about": "This checks whether some facts force a parallelogram."
+  },
+  "opposite-parts-and-diagonals": {
+   "title": "Sides and diagonals",
+   "about": "This checks that you can use the properties, their proofs and their tests."
+  },
+  "two-strips-one-middle": {
+   "title": "Two strips, one middle",
+   "materials": "a sheet of paper, four paper strips, a ruler, a sheet corner, a pencil, round-tip scissors",
+   "setup": "Cut a strip {p} cm long, one {q} cm long and two {w} cm long. Mark the middle of each.",
+   "say": "1. Cross the {p} and {q} strips, middle on middle: {u} cm and {v} cm to each side.\n2. Mark the four ends and join them. Test the sides.\n3. Turn a strip and draw again. What stays?\n4. Find where all four sides are equal. Use a sheet corner.\n5. Cross the two {w} strips in their middles, {x} cm each side. What is special?\n6. Cross the first two strips off their middles. Is it still a parallelogram?\n7. Explain with two triangles why opposite sides are equal.",
+   "watch": [
+    {
+     "see": "If your figure is a little off:",
+     "means": "The middles did not lie on each other when you marked the ends.",
+     "next": "Hold the strips with one finger at the middle."
+    },
+    {
+     "see": "If you looked at one drawing only:",
+     "means": "One position is one example.",
+     "next": "Turn a strip and say what stays the same."
+    },
+    {
+     "see": "If you say that all sides are equal in every position:",
+     "means": "Opposite sides are. All four are only when the strips make a right angle.",
+     "next": "Measure two sides that touch."
+    },
+    {
+     "see": "If you name the two triangles:",
+     "means": "They have two equal pieces with vertical angles between them, which is SAS.",
+     "next": "Say which angles are then equal and which sides are parallel."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "mst": "ABCD is a four-sided figure whose sides do not cross. Going around, its corners are A, B, C, D. Must it be a parallelogram? Tap one. Then tap the check mark.",
+  "mst.must": "The facts are one of the tests, or they lead to one.",
+  "mst.may": "You can draw a parallelogram and another figure that both fit.",
+  "mst.cannot": "The facts go against a property of every parallelogram.",
+  "mst.w3": "One pair that is both parallel and equal is enough.",
+  "mst.w6": "Then both pairs of opposite sides are equal.",
+  "mst.w8": "Then BC ∥ DA and AB ∥ CD.",
+  "mst.w11": "A trapezoid fits too.",
+  "mst.w13": "A rectangle fits, and an isosceles trapezoid too.",
+  "mst.w14": "A rhombus fits, and a kite too.",
+  "mst.w15": "An isosceles trapezoid fits too.",
+  "mst.w18": "This gives only one parallel pair.",
+  "mst.w19": "A kite fits too.",
+  "mst.w23": "These two neighbors make 160°, not 180°.",
+  "mst.w24": "Angles A and C are opposite, and they differ.",
+  "mst.w25": "One right angle would make all four right.",
+  "pgr.i1": "How far is it around? Tap one. Then tap the check mark.",
+  "pgr.i1.why": "Opposite sides are equal, so 9 + 5 + 9 + 5 = 28.",
+  "pgr.i2": "What is x? Tap one. Then tap the check mark.",
+  "pgr.i2.why": "Opposite sides are equal: 2x = 14.",
+  "pgr.i3": "How long is AB? Tap one. Then tap the check mark.",
+  "pgr.i3.why": "Here x is 7, and 3 × 7 − 4 = 17.",
+  "pgr.i4": "How large is A? Tap one. Then tap the check mark.",
+  "pgr.i4.why": "Neighbors make 180°, so 3x + 30 = 180 and x = 50.",
+  "pgr.i5": "How large is A? Tap one. Then tap the check mark.",
+  "pgr.i5.why": "Opposite angles are equal, so 3x = 90 and x = 30.",
+  "pgr.i6": "How long is AM? Tap one. Then tap the check mark.",
+  "pgr.i6.why": "M halves both diagonals.",
+  "pgr.i7": "What is y? Tap one. Then tap the check mark.",
+  "pgr.i7.why": "The crossing point halves AC, so 2y = 14.",
+  "pgr.i8": "How far is M from the four corners? Tap one. Then tap the check mark.",
+  "pgr.i8.why": "Opposite corners are equally far from M.",
+  "pgr.i9": "Where do its diagonals cross? Tap one. Then tap the check mark.",
+  "pgr.i9.why": "In the middle of AC: (1 + 7) ÷ 2 and (1 + 5) ÷ 2.",
+  "pgr.i10": "Where is D? Tap one. Then tap the check mark.",
+  "pgr.i10.why": "From B to C it is 2 right and 3 up. The same step leads from A to D.",
+  "pgr.i11": "Which angle equals BAC, and why? Tap one. Then tap the check mark.",
+  "pgr.i11.why": "AC crosses the parallel sides AB and DC.",
+  "pgr.i12": "Which test is it? Tap one. Then tap the check mark.",
+  "pgr.i12.why": "AC lies between the two angles. Equal sides are what we want to show.",
+  "pgr.i13": "What follows for the sides? Tap one. Then tap the check mark.",
+  "pgr.i13.why": "Matching sides of congruent triangles are equal.",
+  "pgr.i14": "Which two triangles do you compare? Tap one. Then tap the check mark.",
+  "pgr.i14.why": "ASA: equal alternate interior angles at both ends of AB and CD. So AM = CM and BM = DM.",
+  "pgr.i15": "What is the converse? Tap one. Then tap the check mark.",
+  "pgr.i15.why": "The parts change places. This converse is true and has its own proof.",
+  "pgr.i16": "Why is the top parallel to the floor? Tap one. Then tap the check mark.",
+  "pgr.i16.why": "Diagonals that halve each other are a test.",
+  "pgr.i17": "Which special parallelogram is it? Tap one. Then tap the check mark.",
+  "pgr.i17.why": "The triangles ABC and BAD are congruent by SSS. So A = B, and both are 90°.",
+  "pgr.i18": "Which special parallelogram is it? Tap one. Then tap the check mark.",
+  "pgr.i18.why": "M halves both diagonals. By SAS all four sides are equal.",
+  "pgr.i19": "What do you know? Tap one. Then tap the check mark.",
+  "pgr.i19.why": "The next one is 180 − 90, the opposite one is equal.",
+  "pgr.i20": "What do you know? Tap one. Then tap the check mark.",
+  "pgr.i20.why": "Opposite sides are equal too. It is a rhombus.",
+  "pgr.i21": "What is sure? Tap one. Then tap the check mark.",
+  "pgr.i21.why": "The area is 60 only with right angles. The figure can lean.",
+  "pgr.i22": "What stays the same? Tap one. Then tap the check mark.",
+  "pgr.i22.why": "It stays a parallelogram, but angles, diagonals and area change.",
+  "pgr.i23": "Which test shows that ABC and CDA are congruent? Tap one. Then tap the check mark.",
+  "pgr.i23.why": "AB = CD, equal alternate interior angles, AC shared. Then the other sides are parallel too.",
+  "pgr.i24": "Is that enough for a parallelogram? Tap one. Then tap the check mark.",
+  "pgr.i24.why": "The same pair must be parallel and equal.",
+  "pgr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i25.why": "B is next to A: 180 − 65 = 115°, and D too.",
+  "pgr.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i26.why": "Each side is there twice: 14x = 56, x = 4.",
+  "pgr.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i27.why": "Only rectangles have equal diagonals.",
+  "pgr.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i28.why": "Both diagonals must be halved, and 4 is not 5.",
+  "pgr.i29": "What do you still need for a proof? Tap one. Then tap the check mark.",
+  "pgr.i29.why": "The diagonal and ASA give such reasons.",
+  "pgr.i30": "Is it a parallelogram? Tap one. Then tap the check mark.",
+  "pgr.i30.why": "Both pairs of opposite sides are equal. That is a test."
+ }
+}

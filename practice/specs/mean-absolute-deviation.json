@@ -1,0 +1,555 @@
+{
+ "topic": "mean-absolute-deviation",
+ "learner": "self",
+ "understand": {
+  "idea": "the mean absolute deviation (MAD) is the average distance of the values from their mean",
+  "steps": "mean; distance of each value from it, never negative; mean of the distances",
+  "cancel": "with signs the differences always add up to 0",
+  "spread": "it measures spread, not size: adding 100 to each value changes nothing",
+  "same": "it is 0 only if all values are equal; it has the unit of the data"
+ },
+ "can": {
+  "mean-and-range-first": {
+   "claim": "produce",
+   "does": "finds the mean and the range, the first steps and the rougher measure"
+  },
+  "average-distance": {
+   "claim": "produce",
+   "does": "finds the mean absolute deviation"
+  },
+  "close-or-scattered": {
+   "claim": "transfer",
+   "does": "compares spreads, predicts the effect of changes, tests claims, finds slips"
+  },
+  "how-steady-are-you": {
+   "claim": "explain",
+   "does": "collects own measurements and describes them with mean and MAD"
+  }
+ },
+ "errors": {
+  "keeps-a-distance-negative": {
+   "looks": "gives a negative distance",
+   "suggests": "a distance is 0 or more",
+   "next": "how many steps is it?"
+  },
+  "leaves-the-zeros-out": {
+   "looks": "does not count a value or a distance of 0",
+   "suggests": "a zero adds nothing, but it is counted",
+   "next": "how many values are there in all?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "turns-the-spread-around": {
+   "looks": "takes the closer values for the more scattered ones, or the other way around",
+   "suggests": "a large measure of spread means far apart",
+   "next": "draw both as dots on a line"
+  },
+  "takes-the-mean-for-the-spread": {
+   "looks": "judges the spread by the mean or by the size of the values",
+   "suggests": "equal means say nothing about spread",
+   "next": "how far are the values from the mean?"
+  },
+  "thinks-only-the-mean-changes": {
+   "looks": "thinks that the distances stay when all values are multiplied",
+   "suggests": "the distances are multiplied too",
+   "next": "try 1, 2, 3 and 3, 6, 9"
+  },
+  "takes-the-range-for-the-mad": {
+   "looks": "judges the average distance by the range",
+   "suggests": "the range sees only the two ends",
+   "next": "write all distances down"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "ignores-how-often": {
+   "looks": "counts a value once although it comes several times",
+   "suggests": "every single value counts",
+   "next": "write the whole list out"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mean-and-range-first",
+   "can": "mean-and-range-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mean",
+     "range"
+    ]
+   }
+  },
+  {
+   "id": "average-distance",
+   "can": "average-distance",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mad"
+    ]
+   }
+  },
+  {
+   "id": "close-or-scattered",
+   "can": "close-or-scattered",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mads",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2, 4, 9, 9 (mean 6)",
+      "a": "3",
+      "no": {
+       "0": "lets-the-distances-cancel",
+       "6": "gives-the-mean"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The mean is 10, the value is 4.",
+      "a": "6",
+      "no": {
+       "14": "adds-the-sizes",
+       "−6": "keeps-a-distance-negative"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The distances from the mean are 1, 3, 0 and 4.",
+      "a": "2",
+      "no": {
+       "8": "stops-one-step-early",
+       "about 2.7": "leaves-the-zeros-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5, 5, 5, 5",
+      "a": "0",
+      "no": {
+       "5": "gives-the-mean",
+       "There is none.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A: 9, 10, 11. B: 0, 10, 20.",
+      "a": "B, its values lie farther out",
+      "no": {
+       "A, its values are closer": "turns-the-spread-around",
+       "neither, both means are 10": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "100 is added to every value.",
+      "a": "It stays the same.",
+      "no": {
+       "It grows by 100.": "takes-the-mean-for-the-spread",
+       "It grows a little.": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Every value is multiplied by 3.",
+      "a": "It becomes 3 times as large.",
+      "no": {
+       "It stays the same.": "thinks-only-the-mean-changes",
+       "It becomes 9 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Team A: mean 20 points, MAD 1. Team B: mean 20 points, MAD 6.",
+      "a": "those of team A",
+      "no": {
+       "those of team B": "turns-the-spread-around",
+       "both the same, means are equal": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The MAD of a list is 0.",
+      "a": "All values are equal.",
+      "no": {
+       "All values are 0.": "takes-the-mean-for-the-spread",
+       "The mean is 0.": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The differences from the mean, with plus and minus signs.",
+      "a": "0",
+      "no": {
+       "the range": "gives-the-range",
+       "the MAD": "lets-the-distances-cancel"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Differences of four values from their mean: −4, −1, 2 and …",
+      "a": "3",
+      "no": {
+       "7": "may-be-guessing",
+       "−3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lengths of worms, measured in cm.",
+      "a": "cm",
+      "no": {
+       "square cm": "may-be-guessing",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A: 0, 5, 5, 5, 10. B: 0, 0, 5, 10, 10.",
+      "a": "B has the larger one.",
+      "no": {
+       "A has the larger one.": "turns-the-spread-around",
+       "They are equal.": "takes-the-range-for-the-mad"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1, 2, 3, 4, 90",
+      "a": "the one far value",
+      "no": {
+       "the number of values": "may-be-guessing",
+       "the four small values": "turns-the-spread-around"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Line 1: 4, 6, 14\nLine 2: mean 8\nLine 3: distances −4, −2 and 6\nLine 4: MAD = 0",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Line 1: 1, 3, 8\nLine 2: mean 4\nLine 3: distances 3, 1 and 4\nLine 4: MAD = 8",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: 1, 2, 3, 10\nLine 2: mean 2.5\nLine 3: distances 1.5, 0.5, 0.5, 7.5\nLine 4: MAD = 10 ÷ 4 = 2.5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 0, 6, 6, 8\nLine 2: mean 5\nLine 3: distances 5, 1, 1, 3\nLine 4: MAD = 10 ÷ 4 = 2.5",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "mean 10, MAD 2",
+      "a": "8, 8, 12, 12",
+      "no": {
+       "9, 9, 11, 11": "checks-one-condition-only",
+       "4, 8, 12, 16": "checks-one-condition-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "mean 50, MAD 3",
+      "a": "On average they are 3 away from 50.",
+      "no": {
+       "All of them lie from 47 to 53.": "claims-too-much",
+       "The largest of them is 53.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bus X and bus Y are 5 minutes late on average. MAD of X: 1 minute. MAD of Y: 4 minutes.",
+      "a": "the MADs: X is steadier",
+      "no": {
+       "the means: X is faster": "takes-the-mean-for-the-spread",
+       "neither: both are the same": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A list has mean 10 and MAD 4. A new value comes in: 10.",
+      "a": "It gets smaller.",
+      "no": {
+       "It stays the same.": "leaves-the-zeros-out",
+       "It gets larger.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "|value − mean|",
+      "a": "so that distances cannot cancel",
+      "no": {
+       "so that the mean gets larger": "misses-the-reason",
+       "so that no decimals come out": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "4 and 10",
+      "a": "3",
+      "no": {
+       "6": "gives-the-range",
+       "7": "gives-the-mean"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "3, 3, 3, 15",
+      "a": "4.5",
+      "no": {
+       "3": "gives-the-median",
+       "12": "gives-the-range"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The value 5 comes 4 times, 1 comes twice, 9 comes twice.",
+      "a": "2",
+      "no": {
+       "4": "leaves-the-zeros-out",
+       "about 2.7": "ignores-how-often"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The list with the larger mean has the larger MAD.”",
+      "a": "100, 100, 100 and 1, 5, 9",
+      "no": {
+       "10, 20, 30 and 1, 2, 3": "does-not-test-the-claim",
+       "5, 7 and 4, 4": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "range = largest − smallest",
+      "a": "No, never.",
+      "no": {
+       "Yes, with far values.": "claims-too-much",
+       "Yes, with many values.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "MAD, as this page uses it",
+      "a": "from the mean",
+      "no": {
+       "from the median": "may-be-guessing",
+       "from zero": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A: 12, 12, 12, 16. B: 11, 13, 13, 15. Both have the mean 13.",
+      "a": "A, 1.5 against 1",
+      "no": {
+       "B, 2 against 1": "takes-the-range-for-the-mad",
+       "They are equal.": "takes-the-mean-for-the-spread"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Five values, mean 8. The distances add up to 20.",
+      "a": "4",
+      "no": {
+       "100": "multiplies-instead-of-dividing",
+       "2.5": "divides-by-the-wrong-count"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-steady-are-you",
+   "can": "how-steady-are-you",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "count 10 seconds in your head while a clock you do not look at runs",
+      "u": "seconds",
+      "g": "10"
+     },
+     {
+      "t": "draw a line of 10 cm by eye, then measure it",
+      "u": "cm, to the nearest half",
+      "g": "10"
+     },
+     {
+      "t": "tear a strip of paper 15 cm long by eye, then measure it",
+      "u": "cm, to the nearest half",
+      "g": "15"
+     },
+     {
+      "t": "take 20 small things out of a full box at one grab, then count them",
+      "u": "pieces",
+      "g": "20"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler, a clock or a phone with a stopwatch; for the grab: paper clips, buttons or dried beans, away from small children",
+   "setup": "the task: {t}; do it 5 times; no looking at the result until all 5 are done, if you can",
+   "ask": "write the five results in {u} | find the mean, then a table: value, distance from the mean | the mean of the distances is your MAD; an example: 8, 9, 10, 12, 11 has mean 10, distances 2, 1, 0, 2, 1 and MAD 6 ÷ 5 = 1.2 | which tells how near you came to {g}, which tells how steady you were? | invent five results with mean {g} and a large MAD, and five with mean {g} and MAD 0 | write two sentences about yourself with both numbers",
+   "watch": [
+    {
+     "see": "the distances add up to 0",
+     "means": "signs were kept",
+     "next": "distances are never negative"
+    },
+    {
+     "see": "the mean is close to {g} and the MAD is large",
+     "means": "high and low results balance each other",
+     "next": "on target on average, but not steady"
+    },
+    {
+     "see": "the mean is far from {g} and the MAD is small",
+     "means": "steady, but always off to the same side",
+     "next": "which would be easier to correct?"
+    },
+    {
+     "see": "the sum was not divided",
+     "means": "the last step is missing",
+     "next": "divide by 5, also when a distance is 0"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing two lists with fresh numbers": "no form; the list has several",
+  "median absolute deviation": "only named as a possible mix-up"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Average_absolute_deviation",
+  "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+ ],
+ "lines": {
+  "mads.i1": "What is the mean absolute deviation? Tap one. Then tap the check mark.",
+  "mads.i1.why": "Distances 4, 2, 3, 3. Their sum is 12, and 12 ÷ 4 = 3.",
+  "mads.i2": "How far is this value from the mean? Tap one. Then tap the check mark.",
+  "mads.i2.why": "A distance is never negative: |4 − 10| = 6.",
+  "mads.i3": "What is the MAD? Tap one. Then tap the check mark.",
+  "mads.i3.why": "8 ÷ 4 = 2. The value with distance 0 counts as well.",
+  "mads.i4": "What is the MAD of these four values? Tap one. Then tap the check mark.",
+  "mads.i4.why": "Every value is the mean, so every distance is 0.",
+  "mads.i5": "Which list has the larger MAD? Tap one. Then tap the check mark.",
+  "mads.i5.why": "A has 2 ÷ 3, and B has 20 ÷ 3.",
+  "mads.i6": "What happens to the MAD? Tap one. Then tap the check mark.",
+  "mads.i6.why": "The mean moves along by 100, so all distances stay.",
+  "mads.i7": "How does the MAD change? Tap one. Then tap the check mark.",
+  "mads.i7.why": "Mean and values are tripled, so each distance is tripled.",
+  "mads.i8": "Whose points can you predict better? Tap one. Then tap the check mark.",
+  "mads.i8.why": "A is usually about 1 point from 20, B about 6 points.",
+  "mads.i9": "What does that tell you? Tap one. Then tap the check mark.",
+  "mads.i9.why": "No value may be away from the mean. The list 7, 7, 7 is an example.",
+  "mads.i10": "What do they always add up to? Tap one. Then tap the check mark.",
+  "mads.i10.why": "What lies above the mean balances what lies below it.",
+  "mads.i11": "Which difference is missing? Tap one. Then tap the check mark.",
+  "mads.i11.why": "With signs they add up to 0: −5 + 2 + 3 = 0.",
+  "mads.i12": "Which unit does the MAD have? Tap one. Then tap the check mark.",
+  "mads.i12.why": "It is an average of distances between lengths, so it is a length.",
+  "mads.i13": "Both lists have the range 10. How do their MADs compare? Tap one. Then tap the check mark.",
+  "mads.i13.why": "A: 10 ÷ 5 = 2. B: 20 ÷ 5 = 4. The range sees only the two ends.",
+  "mads.i14": "What makes the MAD of this list so large? Tap one. Then tap the check mark.",
+  "mads.i14.why": "The mean is 20. The 90 is 70 away and pulls the mean from the others too.",
+  "mads.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "mads.i15.why": "Distances are 4, 2 and 6. Their mean is 12 ÷ 3 = 4.",
+  "mads.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mads.i16.why": "8 is only the sum. Divide by 3: about 2.7.",
+  "mads.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "mads.i17.why": "2.5 is the median. The mean is 4, with the distances 3, 2, 1, 6: 12 ÷ 4 = 3.",
+  "mads.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mads.i18.why": "20 ÷ 4 = 5, and 5 + 1 + 1 + 3 = 10.",
+  "mads.i19": "Which list has mean 10 and MAD 2? Tap one. Then tap the check mark.",
+  "mads.i19.why": "All three have the mean 10. The MADs are 2, 1 and 4.",
+  "mads.i20": "What does it say about the values? Tap one. Then tap the check mark.",
+  "mads.i20.why": "Some may be nearer, some much farther. Only the average distance is known.",
+  "mads.i21": "You must not be late. Which fact helps? Tap one. Then tap the check mark.",
+  "mads.i21.why": "The means are equal. The MADs tell you that X is more predictable.",
+  "mads.i22": "What happens to the MAD? Tap one. Then tap the check mark.",
+  "mads.i22.why": "The mean stays 10. One more distance of 0 is averaged in.",
+  "mads.i23": "Why do we drop the minus signs? Tap one. Then tap the check mark.",
+  "mads.i23.why": "With signs the sum would be 0 for every list.",
+  "mads.i24": "What is the MAD of just two values? Tap one. Then tap the check mark.",
+  "mads.i24.why": "The mean 7 lies halfway, 3 from each.",
+  "mads.i25": "How large is the MAD of this list? Tap one. Then tap the check mark.",
+  "mads.i25.why": "Mean 6. Distances 3, 3, 3, 9: 18 ÷ 4 = 4.5.",
+  "mads.i26": "What is the MAD of these eight values? Tap one. Then tap the check mark.",
+  "mads.i26.why": "Mean 5. Four distances of 0 and four of 4: 16 ÷ 8 = 2.",
+  "mads.i27": "Which two lists break this claim? Tap one. Then tap the check mark.",
+  "mads.i27.why": "The first list has the larger mean, 100, but its MAD is 0.",
+  "mads.i28": "Can the MAD be larger than the range? Tap one. Then tap the check mark.",
+  "mads.i28.why": "No value is farther from the mean than the whole range, so the average is not either.",
+  "mads.i29": "From where are the distances measured here? Tap one. Then tap the check mark.",
+  "mads.i29.why": "Some books use the same three letters for a measure around the median. Always look which one is meant.",
+  "mads.i30": "Which list has the larger MAD? Tap one. Then tap the check mark.",
+  "mads.i30.why": "A: 6 ÷ 4 = 1.5. B: 4 ÷ 4 = 1. Both have the range 4.",
+  "mads.i31": "What is the MAD? Tap one. Then tap the check mark.",
+  "mads.i31.why": "20 ÷ 5 = 4. The mean 8 is not needed any more."
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "title": "Pulled or pressed",
+ "intro": "You are learning to tell which parts are pulled, which are pressed, and how large the stress is.",
+ "errors": {
+  "swaps-pull-and-push": {
+   "means": "You may take tension for compression, or the other way round.",
+   "next": "Cut it in your mind. Ask if the ends spring apart or push together."
+  },
+  "forgets-the-area": {
+   "means": "You may be going by force alone.",
+   "next": "The same force on less area is a larger stress. Check the cut face."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided area by force, or multiplied.",
+   "next": "Put force on top: stress = force ÷ area."
+  },
+  "trusts-any-material": {
+   "means": "You may think that each material takes both.",
+   "next": "Stone and concrete crack when pulled. Think of pulling a wet clay bar."
+  },
+  "forgets-buckling": {
+   "means": "You may be thinking only of crushing.",
+   "next": "Long, thin parts bend out. Ask if it is slim."
+  },
+  "no-motion-no-force": {
+   "means": "You may think that a still thing has no forces inside.",
+   "next": "The forces balance and are there. Take one part out in your mind."
+  },
+  "tell-as-pulled": {
+   "means": "A load can seem to stretch any part.",
+   "next": "Ask if the ends would spring apart if you cut it."
+  },
+  "tell-as-pressed": {
+   "means": "Something resting on a part can seem only to press it.",
+   "next": "Ask if the ends would push together if you cut it."
+  },
+  "tell-as-both": {
+   "means": "A long part under load can seem to bend.",
+   "next": "Ask if it bends, or only takes a pull or a push along its length."
+  }
+ },
+ "tasks": {
+  "pull-push-and-area": {
+   "title": "Pull, push and area",
+   "about": "This checks that you can work out stress and judge the forces inside a part."
+  },
+  "pulled-pressed-or-both": {
+   "title": "Pulled, pressed or both?",
+   "about": "This checks that you can say what a load does to a part."
+  },
+  "cut-it-in-your-mind": {
+   "title": "Cut it in your mind",
+   "materials": "String, a sheet of paper, tape, 5 small coins, two equal books and a table.",
+   "setup": "Build this small model on the table: {m}.",
+   "say": "1. Put one coin on it, then more, until something bends, tightens or folds.\n2. Point to each part: pulled, pressed or both?\n3. Test each: cut in your mind, would the ends spring apart or push together?\n4. Which part could string replace?\n5. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If you say “nothing” because nothing moves:",
+     "means": "The forces balance, but they are there.",
+     "next": "Take one part away in your mind and see what falls."
+    },
+    {
+     "see": "If the arch slides flat:",
+     "means": "Its feet push outward.",
+     "next": "Hold the feet with a book or a string."
+    },
+    {
+     "see": "If you call the flat strip “pulled” only:",
+     "means": "That is its lower face.",
+     "next": "Look at the upper face too."
+    }
+   ],
+   "safety": "Use paper, string and coins on the table. Never put string around a neck, and put it away after. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "the strip bends: both; string cannot replace it": "The strip bends, so both. String cannot replace it",
+    "the arch is pressed all along, and it pushes the books apart": "The arch is pressed all along, and it pushes the books apart",
+    "the strip is pulled; string could do it": "The strip is pulled, and string could do it",
+    "the tube is pressed; string cannot do it": "The tube is pressed, and string cannot do it",
+    "the cards are pressed (and bend a little), the string is pulled": "The cards are pressed and bend a little, and the string is pulled"
+   }
+  },
+  "pick-the-part": {
+   "title": "Pick the part",
+   "materials": "Paper and pencil.",
+   "setup": "A part for this job: {j}. You may choose rope, steel rod, steel pipe, stone, or concrete with steel bars.",
+   "say": "1. Is it pulled, pressed or bent?\n2. Choose the material and draw the shape of its cut face.\n3. What would go wrong with stone? With rope?\n4. Compare:\n{a}.\n5. Now make the part twice as long. What changes?",
+   "watch": [
+    {
+     "see": "If you choose the strongest material for all jobs:",
+     "means": "It is heavy and dear, and it is not needed.",
+     "next": "Ask which force the job really has."
+    },
+    {
+     "see": "If you forget that a slim part can bow out:",
+     "means": "Long pressed parts buckle.",
+     "next": "Make it wider, hollow or shorter."
+    },
+    {
+     "see": "If you put the steel bars in the middle of the concrete:",
+     "means": "There the pull is smallest.",
+     "next": "Put them near the pulled face."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "pulled: a thin steel rod or a rope; longer changes little": "Pulled: a thin steel rod or a rope. Making it longer changes little",
+    "pressed: pipe, stone or concrete; twice as long, it can buckle: make it wider": "Pressed: pipe, stone or concrete. Twice as long, it can buckle, so make it wider",
+    "bent: concrete with the steel bars near the lower face; stone alone could crack below; twice as long needs far more height": "Bent: concrete with the steel bars near the lower face. Stone alone could crack below. Twice as long needs far more height",
+    "pulled: a steel rod from wall to wall": "Pulled: a steel rod from wall to wall",
+    "pressed: a pipe or a stout beam between them; rope is useless": "Pressed: a pipe or a stout beam between them. Rope is useless",
+    "the arm is bent, pulled on top; a rope from its end up to the wall is pulled and helps": "The arm is bent and pulled on top. A rope from its end up to the wall is pulled and helps"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the stress? Tap one. Then tap the check mark.",
+  "num.i1.why": "Stress is force ÷ area: 600 ÷ 2 = 300.",
+  "num.i2": "How large is the stress? Tap one. Then tap the check mark.",
+  "num.i2.why": "Stress is force ÷ area: 5,000 ÷ 100 = 50.",
+  "num.i3": "How large is the stress in each leg? Tap one. Then tap the check mark.",
+  "num.i3.why": "The four legs have 20 cm² together: 400 ÷ 20 = 20.",
+  "num.i4": "What happens to the stress? Tap one. Then tap the check mark.",
+  "num.i4.why": "The same force now sits on twice the area.",
+  "num.i5": "What can the cord hold, about? Tap one. Then tap the check mark.",
+  "num.i5.why": "Two threads share the pull, so about 40 + 40 = 80 N.",
+  "num.i6": "Which cut face does it need at least? Tap one. Then tap the check mark.",
+  "num.i6.why": "Area is force ÷ strength: 3,000 ÷ 500 = 6 cm².",
+  "num.i7": "What pull is in each rope? Tap one. Then tap the check mark.",
+  "num.i7.why": "Two ropes share the weight: 90 ÷ 2 = 45 N.",
+  "num.i8": "What is the pull inside the rope? Tap one. Then tap the check mark.",
+  "num.i8.why": "Cut the rope in your mind: each half is held with 200 N.",
+  "num.i9": "Is there a force inside the wire? Tap one. Then tap the check mark.",
+  "num.i9.why": "The lamp pulls the wire, and the wire holds it up.",
+  "num.i10": "What presses on the lowest one from above? Tap one. Then tap the check mark.",
+  "num.i10.why": "The two bricks above press down: 2 × 30 = 60 N.",
+  "num.i11": "What is true of its lowest stones? Tap one. Then tap the check mark.",
+  "num.i11.why": "Everything above rests on the lowest stones.",
+  "num.i12": "How much when pulled, about? Tap one. Then tap the check mark.",
+  "num.i12.why": "A tenth of 3,000 is 300 N per cm².",
+  "num.i13": "Where should the steel bars go? Tap one. Then tap the check mark.",
+  "num.i13.why": "A slab on two walls is pulled along its lower face.",
+  "num.i14": "Where should the steel bars go? Tap one. Then tap the check mark.",
+  "num.i14.why": "An arm fixed at one end is pulled along its upper face.",
+  "num.i15": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i15.why": "A hanging cable is pulled, and the blocks would come apart.",
+  "num.i16": "Why do they still stand? Tap one. Then tap the check mark.",
+  "num.i16.why": "The arch presses the stones together, and stone is good at that.",
+  "num.i17": "How does it give way first? Tap one. Then tap the check mark.",
+  "num.i17.why": "A long, slim part under a push bows out sideways.",
+  "num.i18": "Which one buckles first? Tap one. Then tap the check mark.",
+  "num.i18.why": "A longer part bends out more easily.",
+  "num.i19": "Which one is harder to buckle? Tap one. Then tap the check mark.",
+  "num.i19.why": "The pipe’s steel sits farther from the middle line.",
+  "num.i20": "What do the ropes do to the pole? Tap one. Then tap the check mark.",
+  "num.i20.why": "The pulled ropes hold the pole down.",
+  "num.i21": "What force is in that bar? Tap one. Then tap the check mark.",
+  "num.i21.why": "The feet want to slide apart, and the bar holds them.",
+  "num.i22": "Why does it not work? Tap one. Then tap the check mark.",
+  "num.i22.why": "A rope goes slack when pushed, since it can only pull.",
+  "num.i23": "What happens? Tap one. Then tap the check mark.",
+  "num.i23.why": "A chain takes no push, so it folds up.",
+  "num.i24": "Which force are they made for? Tap one. Then tap the check mark.",
+  "num.i24.why": "Thin wires take a pull but would buckle under a push.",
+  "num.i25": "How large is the stress at the notch, at least? Tap one. Then tap the check mark.",
+  "num.i25.why": "Half the face is left: 400 ÷ 2 = 200 N per cm².",
+  "num.i26": "What pull is in each part? Tap one. Then tap the check mark.",
+  "num.i26.why": "Four parts share the load: 8,000 ÷ 4 = 2,000 N.",
+  "num.i27": "What happens inside the plank? Tap one. Then tap the check mark.",
+  "num.i27.why": "The board bends in the middle: top pressed and bottom pulled.",
+  "num.i28": "Why is not everything made of it? Tap one. Then tap the check mark.",
+  "num.i28.why": "Steel costs more and can rust, so other materials often fit better.",
+  "num.i29": "What does each post carry now, if they share alike? Tap one. Then tap the check mark.",
+  "num.i29.why": "Ten posts plus five makes 15: 60,000 ÷ 15 = 4,000 N.",
+  "num.i30": "What is right? Tap one. Then tap the check mark.",
+  "num.i30.why": "The stone does get shorter, but too little to see.",
+  "tc": "What does the load do to this part? Tap one. Then tap the check mark.",
+  "tc.t": "the load tries to make it longer",
+  "tc.c": "the load tries to make it shorter",
+  "tc.b": "one face is pressed and the opposite one is pulled",
+  "tc.r1": "The cabin hangs from the cable and pulls on it.",
+  "tc.r2": "The seat pulls down and the bar holds up.",
+  "tc.r3": "The kite pulls away from the hand.",
+  "tc.r4": "The road hangs from the cables.",
+  "tc.r5": "One boat pulls and the other holds back.",
+  "tc.r6": "The lamp pulls on the chain.",
+  "tc.r7": "The ropes hold the mast, so they are pulled.",
+  "tc.r8": "The bar keeps the feet from sliding apart.",
+  "tc.r9": "The air inside stretches the skin.",
+  "tc.r10": "The towels pull the line down and longer.",
+  "tc.r11": "The top rests on the leg.",
+  "tc.r12": "The roof rests on the pillar.",
+  "tc.r13": "Each stone is squeezed between its neighbors.",
+  "tc.r14": "The whole wall rests on the brick.",
+  "tc.r15": "The house presses it against the ground.",
+  "tc.r16": "Your weight rests on the bones.",
+  "tc.r17": "The tight cloth pulls the top of the pole down.",
+  "tc.r18": "The car rests on the jack.",
+  "tc.r19": "Your weight pushes it between stick and floor.",
+  "tc.r20": "All the other books lie on it.",
+  "tc.r21": "It sags, so the top is pressed and the bottom pulled.",
+  "tc.r22": "It sags in the middle.",
+  "tc.r23": "It bends down, so the top is pulled and the bottom pressed.",
+  "tc.r24": "The swing far out bends the branch, pulling its upper side.",
+  "tc.r25": "One side gets longer and the other shorter.",
+  "tc.r26": "The beam sags a tiny bit under the piano.",
+  "tc.r27": "The side toward the wind is pulled.",
+  "tc.r28": "The top gets shorter and the bottom longer.",
+  "tc.r29": "Lift bends the wing up, pressing the top and pulling the bottom.",
+  "tc.r30": "The handle bows between the hands."
+ },
+ "words": {
+  "They carry the most pressure of all the stones": "They carry more pressure than the others",
+  "They carry nothing, for all is at rest": "They carry nothing, as all is at rest",
+  "It bows out to the side in the middle": "It bows out sideways in the middle",
+  "The arch pulls all the stones apart evenly": "The arch pulls the stones apart evenly"
+ }
+}

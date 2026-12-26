@@ -1,0 +1,941 @@
+{
+ "topic": "control-systems-intro-engineering",
+ "learner": "self",
+ "understand": {
+  "loop": "a control loop has a set point (what we want), a sensor (what is), a controller (compares and decides) and an actuator (acts)",
+  "error": "error = set point − actual value; too cold: positive, more heat",
+  "onoff": "on-off control knows only all or nothing; the value swings around the set point; a small dead band keeps it from switching all the time",
+  "prop": "proportional control acts as strongly as the error is large: output = gain × error, within the limits of the machine",
+  "offset": "proportional control alone mostly ends a little off the set point, since without an error it would do nothing",
+  "gain": "a low gain is slow and ends farther off; a high one is quick, but can overshoot and swing",
+  "disturb": "a loop also corrects disturbances, such as an open window or a hill",
+  "fail": "if the sensor or a wire fails, the machine should go to the safe side"
+ },
+ "can": {
+  "output": {
+   "claim": "produce",
+   "does": "reckons error and output"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "names the part of a loop"
+  },
+  "run": {
+   "claim": "produce",
+   "does": "plays a loop step by step and draws it"
+  },
+  "tune": {
+   "claim": "transfer",
+   "does": "finds why a loop misbehaves, and changes it"
+  }
+ },
+ "errors": {
+  "sign-the-wrong-way": {
+   "looks": "takes actual − set point",
+   "suggests": "what we want comes first",
+   "next": "too cold: more heat or less?"
+  },
+  "mixes-up-the-parts": {
+   "looks": "confuses sensor, controller and actuator",
+   "suggests": "measure, decide, act",
+   "next": "which one moves something?"
+  },
+  "all-or-nothing": {
+   "looks": "lets a proportional controller give full power always",
+   "suggests": "it gives gain × error",
+   "next": "how large is the error?"
+  },
+  "error-goes-to-zero": {
+   "looks": "thinks that proportional control ends exactly at the target",
+   "suggests": "no error, no push",
+   "next": "what holds the heat then?"
+  },
+  "more-gain-is-better": {
+   "looks": "turns the gain up for everything",
+   "suggests": "it overshoots and swings",
+   "next": "what happens near the target?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "error first, then times gain, then the limit",
+   "next": "can the output be above 100 percent?"
+  },
+  "tell-as-set-point": {
+   "looks": "puts it under the set point, wrongly",
+   "suggests": "nobody states a wish here",
+   "next": "is it a wish, a measurement, a decision or an action?"
+  },
+  "tell-as-sensor": {
+   "looks": "puts it under the sensor, wrongly",
+   "suggests": "nothing is measured here",
+   "next": "does it find out how things are?"
+  },
+  "tell-as-controller": {
+   "looks": "puts it under the controller, wrongly",
+   "suggests": "nothing is compared or decided here",
+   "next": "does it compare a wish with a reading?"
+  },
+  "tell-as-actuator": {
+   "looks": "puts it under the actuator, wrongly",
+   "suggests": "it does not change the thing itself",
+   "next": "does it move, heat, cool or let something through?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gain-times-error",
+   "can": "output",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Set point 22 °C, actual 19 °C.",
+      "a": "+3 °C",
+      "no": {
+       "−3 °C": "sign-the-wrong-way",
+       "41 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Set point 100 km/h, actual 104 km/h.",
+      "a": "−4 km/h",
+      "no": {
+       "+4 km/h": "sign-the-wrong-way",
+       "204 km/h": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Gain: 10 percent of power for each degree. Error: +4 degrees.",
+      "a": "40 percent",
+      "no": {
+       "14 percent": "slips-in-reckoning",
+       "25 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gain: 10 percent for each degree. Set point 20 °C, actual 18.5 °C.",
+      "a": "15 percent",
+      "no": {
+       "85 percent": "sign-the-wrong-way",
+       "11.5 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Gain: 25 percent for each degree. Error: +6 degrees.",
+      "a": "100 percent",
+      "no": {
+       "150 percent": "slips-in-reckoning",
+       "31 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Gain: 20 percent for each degree. Set point 20 °C, actual 23 °C. The heater can only heat.",
+      "a": "0 percent",
+      "no": {
+       "60 percent": "sign-the-wrong-way",
+       "20 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On-off control. Set point 20 °C, actual 19.9 °C. No dead band.",
+      "a": "100 percent",
+      "no": {
+       "1 percent": "slips-in-reckoning",
+       "10 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Gain: 5 percent for each cm. The tank is 12 cm too low.",
+      "a": "60 percent",
+      "no": {
+       "17 percent": "slips-in-reckoning",
+       "24 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The heater runs at 30 percent when the error is 2 degrees.",
+      "a": "15 percent for each degree",
+      "no": {
+       "60 percent for each degree": "slips-in-reckoning",
+       "32 percent for each degree": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gain: 10 percent for each degree. The room needs 20 percent of power all the time to stay warm.",
+      "a": "2 degrees",
+      "no": {
+       "0 degrees": "error-goes-to-zero",
+       "10 degrees": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The gain was 10 percent for each degree. The room needs 20 percent of power all the time to stay warm.",
+      "a": "0.5 degrees",
+      "no": {
+       "8 degrees": "slips-in-reckoning",
+       "2 degrees": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Why does proportional control mostly end a little below the target in a cold room?",
+      "a": "With no error it would not heat",
+      "no": {
+       "The heater is always too weak": "more-gain-is-better",
+       "The sensor is always too slow": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The gain is made very high.",
+      "a": "It overshoots and swings to and fro",
+      "no": {
+       "It gets slower and slower": "more-gain-is-better",
+       "It never reaches half of the target": "error-goes-to-zero"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A thermostat turns on at 19 and off at 21 °C.",
+      "a": "It would switch on and off all the time",
+      "no": {
+       "It would never get to 20": "error-goes-to-zero",
+       "20 cannot be measured": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A car's cruise control drives up a hill. The car gets slower.",
+      "a": "It gives more gas, as the error grows",
+      "no": {
+       "It lowers the set point": "mixes-up-the-parts",
+       "It waits until the hill is over": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Somebody opens a window in a heated room.",
+      "a": "a disturbance",
+      "no": {
+       "a new set point": "mixes-up-the-parts",
+       "a broken sensor": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The dial of an oven stands at 180 °C.",
+      "a": "the set point",
+      "no": {
+       "the sensor": "mixes-up-the-parts",
+       "the actuator": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The heating wire of an oven glows.",
+      "a": "the actuator",
+      "no": {
+       "the controller": "mixes-up-the-parts",
+       "the set point": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The sensor of a heater breaks and says “5 degrees” for ever.",
+      "a": "It heats without stopping",
+      "no": {
+       "It stops, for it knows better": "mixes-up-the-parts",
+       "It heats at 5 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A heater's wire to its sensor may break.",
+      "a": "heater off",
+      "no": {
+       "heater on": "all-or-nothing",
+       "the last value for ever": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A drone sinks 1 m in a gust and climbs back: 1.5 m too high, then 1 m too low, then 1.4 m too high.",
+      "a": "The gain is too high",
+      "no": {
+       "The gain is too low": "more-gain-is-better",
+       "It has no controller": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A greenhouse creeps toward its target for hours and stops 4 degrees short.",
+      "a": "The gain is too low",
+      "no": {
+       "The gain is too high": "more-gain-is-better",
+       "It has no sensor": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A steering helper turns the wheel fully for a tiny drift.",
+      "a": "proportional",
+      "no": {
+       "on-off, but quicker": "all-or-nothing",
+       "none, only a timer": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A hot plate is on half of the time, 30 seconds on and 30 off. Full power is 1,000 W.",
+      "a": "500 W",
+      "no": {
+       "1,000 W": "all-or-nothing",
+       "30 W": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A steam engine of the 1700s had two balls that swung outward when it ran too fast and closed the valve.",
+      "a": "the sensor",
+      "no": {
+       "the set point": "mixes-up-the-parts",
+       "the steam": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Set point 60, readings: 40, 52, 58, 60, 60.",
+      "a": "It settles without overshoot",
+      "no": {
+       "It swings to and fro": "more-gain-is-better",
+       "It runs away": "more-gain-is-better"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Set point 60, readings: 40, 85, 30, 95, 20.",
+      "a": "It swings more and more",
+      "no": {
+       "It settles slowly": "more-gain-is-better",
+       "It stays a little too low": "error-goes-to-zero"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Set point 60, readings: 40, 50, 54, 55, 55, 55.",
+      "a": "It settles, but 5 too low",
+      "no": {
+       "It swings to and fro": "more-gain-is-better",
+       "It ends exactly at the target": "error-goes-to-zero"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A tank loses 4 liters a minute. Gain: 2 liters a minute for each cm of error.",
+      "a": "2 cm",
+      "no": {
+       "8 cm": "slips-in-reckoning",
+       "0 cm": "error-goes-to-zero"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A person steers a bike: eyes, brain, arms.",
+      "a": "the brain",
+      "no": {
+       "the eyes": "mixes-up-the-parts",
+       "the arms": "mixes-up-the-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "parts-of-the-loop",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prt",
+    "groups": {
+     "w": "set point: what we want",
+     "m": "sensor: what is",
+     "k": "controller: compares and decides",
+     "a": "actuator: acts"
+    },
+    "items": [
+     {
+      "t": "Somebody turns the ring on the wall to 21.",
+      "g": "w",
+      "w": "r1",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "The driver presses a button at 100 km/h: keep this.",
+      "g": "w",
+      "w": "r2",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "The recipe says 180.",
+      "g": "w",
+      "w": "r3",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A farmer types in: soil at 40 percent.",
+      "g": "w",
+      "w": "r4",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "The pilot chooses 9,000 meters.",
+      "g": "w",
+      "w": "r5",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A line painted in the tank marks where the water should stand.",
+      "g": "w",
+      "w": "r6",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A guest asks for a shower of 38 degrees on the display.",
+      "g": "w",
+      "w": "r7",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "The gardener enters 12 hours of light a day.",
+      "g": "w",
+      "w": "r8",
+      "e": {
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A float rides on the water.",
+      "g": "m",
+      "w": "r9",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A thin wire gets more resistance when it is warm.",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A tiny wheel counts the turns of a shaft.",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A light beam is broken when a box comes by.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "Your skin feels that the bath is too hot.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "Two balls swing outward as the engine turns faster.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A chip feels that the phone is being tilted.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "An echo tells how far away the wall is.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "w": "tell-as-set-point",
+       "k": "tell-as-controller",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A chip works out: 20 minus 18 is 2, so give 20 percent.",
+      "g": "k",
+      "w": "r17",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A rule says: below 19 on, above 21 off.",
+      "g": "k",
+      "w": "r18",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "Your brain notes: too far left, so steer a bit to the right.",
+      "g": "k",
+      "w": "r19",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A small computer finds that the car is 3 km/h too slow and asks for more gas.",
+      "g": "k",
+      "w": "r20",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A program doubles the error and sends the result to the valve.",
+      "g": "k",
+      "w": "r21",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A cook tastes, thinks “too bland,” and decides on one more pinch.",
+      "g": "k",
+      "w": "r22",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A box of wires compares two voltages and picks one of two answers.",
+      "g": "k",
+      "w": "r23",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A lifeguard sees 40 swimmers, knows the limit of 35, and decides that five must leave.",
+      "g": "k",
+      "w": "r24",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "a": "tell-as-actuator"
+      }
+     },
+     {
+      "t": "A valve opens wider.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A wire glows and warms the oven.",
+      "g": "a",
+      "w": "r26",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A motor turns the rudder.",
+      "g": "a",
+      "w": "r27",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A fan blows cool air over the engine.",
+      "g": "a",
+      "w": "r28",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "Your hand turns the tap.",
+      "g": "a",
+      "w": "r29",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A pump pushes water up.",
+      "g": "a",
+      "w": "r30",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A brake presses on the wheel.",
+      "g": "a",
+      "w": "r31",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     },
+     {
+      "t": "A shutter slides down and darkens the room.",
+      "g": "a",
+      "w": "r32",
+      "e": {
+       "w": "tell-as-set-point",
+       "m": "tell-as-sensor",
+       "k": "tell-as-controller"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "be-the-loop",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "on-off: below 20, 8 cm go in; at 20 or above, nothing",
+      "a": "10, 14, 18, 22, 18, 22, 18 … : it swings around 20"
+     },
+     {
+      "r": "proportional, gain 1: as many cm go in as the error is large",
+      "a": "10, 16, 16, 16 … : smooth, but it stays 4 too low"
+     },
+     {
+      "r": "proportional, gain 2: twice the error goes in",
+      "a": "10, 26, 22, 18, 18, 18 … : overshoots once, then stays 2 too low"
+     },
+     {
+      "r": "proportional, gain 3: three times the error goes in",
+      "a": "10, 36, 32, 28, 24, 20, 16, 24, 20, 16, 24 … : it swings and never settles"
+     },
+     {
+      "r": "a timer: 4 cm go in each minute, whatever the level is",
+      "a": "10, 10, 10 … : no feedback, so it never gets to 20"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler; a calculator if you like",
+   "setup": "you play a water tank on paper | set point 20 cm; it starts at 10 cm; each minute 4 cm run out | your rule for each minute: {r} | never less than 0 goes in",
+   "ask": "for each minute: read the level, reckon the error (20 − level), work out what goes in, add it, take off 4 | go on for 10 minutes | draw the levels as dots, and the set point as a line | compare: {a} | say in one sentence what this rule does well, and what badly",
+   "watch": [
+    {
+     "see": "your level goes below zero or your error has the wrong sign",
+     "means": "set point minus level",
+     "next": "20 − 26 = −6, so nothing goes in"
+    },
+    {
+     "see": "you correct twice in one minute",
+     "means": "the loop reads only once a minute",
+     "next": "first read, then act, then lose 4"
+    },
+    {
+     "see": "you think that the lasting gap is your mistake",
+     "means": "at gain 1 the error of 4 is just what fills the loss of 4",
+     "next": "that is the known weakness of this rule"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "why-does-it-misbehave",
+   "can": "tune",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "an oven for 180 °C swings between 150 and 210",
+      "a": "on-off with a slow sensor, or too much gain: a weaker correction near the target"
+     },
+     {
+      "x": "a room stays 3 degrees too cold day after day, and the heater runs at 30 percent",
+      "a": "proportional with a low gain: more gain, or a part that adds up the error over time"
+     },
+     {
+      "x": "a pump switches on and off every few seconds",
+      "a": "no dead band: on at 18, off at 22"
+     },
+     {
+      "x": "a fan runs at full speed, though it is cool",
+      "a": "sensor: sun or a warm lamp near it, or a broken wire"
+     },
+     {
+      "x": "the display shows the right error, but the valve does not move",
+      "a": "actuator: stuck, or without power"
+     },
+     {
+      "x": "a tank overflowed, for its float was stuck at the bottom",
+      "a": "sensor failed: a second float high up that shuts everything"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a machine misbehaves: {x}",
+   "ask": "draw the loop with four boxes: set point, sensor, controller, actuator | which box is the likely cause? | say what you would measure to make sure | change one thing | compare: {a} | what should the machine do by itself if this happens at night?",
+   "watch": [
+    {
+     "see": "you change three things at once",
+     "means": "then you do not know what helped",
+     "next": "one change, one test"
+    },
+    {
+     "see": "you turn the gain up at once",
+     "means": "swinging gets worse with it",
+     "next": "does it swing, or does it creep?"
+    },
+    {
+     "see": "you forget the safe side",
+     "means": "sensors and wires fail",
+     "next": "which state harms nobody: on or off?"
+    }
+   ],
+   "safety": "paper only; no heater, oven, pump or fan is opened or tried out"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the error, set point − actual? Tap one. Then tap the check mark.",
+  "num.i1.why": "22 − 19: too cold",
+  "num.i2": "What is the error, set point − actual? Tap one. Then tap the check mark.",
+  "num.i2.why": "100 − 104: too fast",
+  "num.i3": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i3.why": "10 × 4",
+  "num.i4": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i4.why": "10 × 1.5",
+  "num.i5": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i5.why": "25 × 6 = 150, but the heater has no more than 100",
+  "num.i6": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i6.why": "the error is negative: nothing to heat",
+  "num.i7": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i7.why": "below the set point: full power",
+  "num.i8": "How far does the valve open? Tap one. Then tap the check mark.",
+  "num.i8.why": "5 × 12",
+  "num.i9": "How large is the gain? Tap one. Then tap the check mark.",
+  "num.i9.why": "30 ÷ 2",
+  "num.i10": "How far below the set point does it stay? Tap one. Then tap the check mark.",
+  "num.i10.why": "20 percent needs an error of 2",
+  "num.i11": "The gain becomes 40 percent for each degree. How far below now? Tap one. Then tap the check mark.",
+  "num.i11.why": "20 ÷ 40",
+  "num.i12": "Think of an error of zero. Tap one. Then tap the check mark.",
+  "num.i12.why": "it needs a small error to go on heating",
+  "num.i13": "What is the danger? Tap one. Then tap the check mark.",
+  "num.i13.why": "a tiny error already gets full power",
+  "num.i14": "Why not both at 20? Tap one. Then tap the check mark.",
+  "num.i14.why": "the gap is called a dead band and spares the machine",
+  "num.i15": "What does the loop do? Tap one. Then tap the check mark.",
+  "num.i15.why": "a hill is a disturbance; the loop corrects it",
+  "num.i16": "What is this for the loop? Tap one. Then tap the check mark.",
+  "num.i16.why": "the wish is the same, the room loses more heat",
+  "num.i17": "Which part of the loop is this number? Tap one. Then tap the check mark.",
+  "num.i17.why": "it says what we want",
+  "num.i18": "Which part of the loop is this wire? Tap one. Then tap the check mark.",
+  "num.i18.why": "it acts on the oven",
+  "num.i19": "What does a simple loop do? Tap one. Then tap the check mark.",
+  "num.i19.why": "the error seems large for ever; a second switch must stop it",
+  "num.i20": "What should the designer choose as the safe side? Tap one. Then tap the check mark.",
+  "num.i20.why": "a cold room is better than a fire",
+  "num.i21": "What is likely? Tap one. Then tap the check mark.",
+  "num.i21.why": "it corrects too strongly and swings",
+  "num.i22": "What is likely? Tap one. Then tap the check mark.",
+  "num.i22.why": "weak corrections: slow and far off",
+  "num.i23": "Which control would be better? Tap one. Then tap the check mark.",
+  "num.i23.why": "a little drift, a little turn",
+  "num.i24": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i24.why": "half of the time",
+  "num.i25": "What were the balls? Tap one. Then tap the check mark.",
+  "num.i25.why": "they showed the speed: a loop without any computer",
+  "num.i26": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i26.why": "each step gets closer",
+  "num.i27": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i27.why": "far too strong: this can break a machine",
+  "num.i28": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i28.why": "a lasting error, as with proportional control alone",
+  "num.i29": "At which error does the level stand still? Tap one. Then tap the check mark.",
+  "num.i29.why": "2 × 2 = 4 in, 4 out",
+  "num.i30": "Which part is the controller? Tap one. Then tap the check mark.",
+  "num.i30.why": "it compares and decides",
+  "prt": "Which part of the control loop is this? Tap one. Then tap the check mark.",
+  "prt.w": "a wish with a number",
+  "prt.m": "it finds out how things are",
+  "prt.k": "it works out what has to be done",
+  "prt.a": "it changes the thing itself",
+  "prt.r1": "a wish in degrees",
+  "prt.r2": "a wish for speed",
+  "prt.r3": "a wish for the oven",
+  "prt.r4": "a wish for the soil",
+  "prt.r5": "a wish for height",
+  "prt.r6": "a wish for the level",
+  "prt.r7": "a wish for the water",
+  "prt.r8": "a wish for light",
+  "prt.r9": "it shows the level",
+  "prt.r10": "it shows the warmth",
+  "prt.r11": "it shows the speed",
+  "prt.r12": "it shows the box",
+  "prt.r13": "it tells how it is",
+  "prt.r14": "they show the speed",
+  "prt.r15": "it shows the position",
+  "prt.r16": "it shows the distance",
+  "prt.r17": "error times gain",
+  "prt.r18": "it decides",
+  "prt.r19": "it compares and decides",
+  "prt.r20": "it compares and decides",
+  "prt.r21": "it works out the answer",
+  "prt.r22": "the thinking is the controller",
+  "prt.r23": "it compares",
+  "prt.r24": "it compares and decides",
+  "prt.r25": "it lets more through",
+  "prt.r26": "it heats",
+  "prt.r27": "it moves",
+  "prt.r28": "it cools",
+  "prt.r29": "it acts on the water",
+  "prt.r30": "it moves the water",
+  "prt.r31": "it slows it down",
+  "prt.r32": "it changes the light"
+ },
+ "jobs": {
+  "number": "gain-times-error",
+  "find the error": "why-does-it-misbehave",
+  "new place": "why-does-it-misbehave"
+ },
+ "left_out": {
+  "how good a sensor is": "sensors-and-feedback",
+  "building a fan controller": "paper shows the swing more clearly",
+  "adding up the error over time (integral) in numbers": "later"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/PID_controller",
+  "https://en.wikipedia.org/wiki/Control_theory"
+ ]
+}

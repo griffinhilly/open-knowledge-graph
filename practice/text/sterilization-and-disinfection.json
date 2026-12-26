@@ -1,0 +1,205 @@
+{
+ "title": "Sterilization and disinfection",
+ "intro": "You are learning three words: cleaned, disinfected and sterile. You also learn how heat cuts down germs, span by span.",
+ "errors": {
+  "subtracts-the-same-number": {
+   "means": "You may be taking away the same number in every span.",
+   "next": "Work out a tenth of what is left each time."
+  },
+  "one-span-too-few": {
+   "means": "You may have stopped one span early.",
+   "next": "Write the number under each span and count again."
+  },
+  "one-span-too-many": {
+   "means": "You may have gone one span too far.",
+   "next": "Write the number under each span and count again."
+  },
+  "gives-the-minutes": {
+   "means": "You may have given the minutes as the number of spans.",
+   "next": "Divide the time by the length of one span."
+  },
+  "calls-it-none": {
+   "means": "A very small number can look like nothing.",
+   "next": "Work out what a tenth of it is when less than 1 is left."
+  },
+  "tell-as-c": {
+   "means": "A thing that was treated can look as if it was only washed.",
+   "next": "Ask whether something was done to kill germs or only to carry them off."
+  },
+  "tell-as-d": {
+   "means": "“Disinfected” can seem the safe middle word for anything clean.",
+   "next": "Ask whether it was only washed, and whether a spore could still be alive."
+  },
+  "tell-as-s": {
+   "means": "A very clean or well treated thing can seem sterile.",
+   "next": "Ask whether even spores were killed and whether it is still sealed."
+  }
+ },
+ "tasks": {
+  "nine-of-ten": {
+   "title": "Nine of ten",
+   "about": "This checks that you can reckon how many germs are left after equal spans."
+  },
+  "which-level-is-it": {
+   "title": "Which word fits?",
+   "about": "This checks that you can tell cleaned, disinfected and sterile apart."
+  },
+  "which-level-and-why": {
+   "title": "Plan for a clinic",
+   "materials": "paper and pencil",
+   "setup": "Use paper only. You plan for a small clinic and a home:\n{t}",
+   "say": "1. What does each thing touch: whole skin, the mouth or gut, or the inside of the body?\n2. For each, choose clean, disinfect or sterilize, and write “because”.\n3. Name the step that comes first for all of them.\n4. Compare:\n{a}\n5. Where would you do too much, and what would it cost?",
+   "watch": [
+    {
+     "see": "If you want everything sterile:",
+     "means": "Nobody can keep a floor or a hand sterile, and it is not needed.",
+     "next": "Ask what the thing touches."
+    },
+    {
+     "see": "If you leave out washing:",
+     "means": "Dirt shields germs and uses up the product.",
+     "next": "Write washing as step one."
+    },
+    {
+     "see": "If you call a wiped table sterile:",
+     "means": "The word means that no living microbe is left at all.",
+     "next": "Say “cleaned” or “disinfected”."
+    }
+   ],
+   "safety": "Use paper only. Do not handle disinfectants or bleach, do not mix any products, and do not grow germs from things around you, not even to look.",
+   "values": {
+    "scalpel sterile, it cuts into the body; crutch cleaned and low-level disinfected; doorknob cleaned": "The scalpel must be sterile, because it cuts into the body. The crutch is cleaned and lightly disinfected. The doorknob is cleaned.",
+    "needle sterile; rail low-level disinfected; table washed with soap and water": "The needle must be sterile. The rail is lightly disinfected. The table is washed with soap and water.",
+    "tube high-level disinfected; cuff low-level; desks cleaned": "The tube is strongly disinfected and the cuff lightly. The desks are cleaned.",
+    "knee sterile; stethoscope low-level; toys washed": "The knee must be sterile. The stethoscope is lightly disinfected. The toys are washed.",
+    "needle sterile; mask high-level disinfected; bathroom washed, then disinfected by a grown-up": "The needle must be sterile. The mask is strongly disinfected. A grown-up washes the bathroom and then disinfects it.",
+    "tips sterile; chair cleaned; a grown-up washes the board hot with soap and decides about more": "The drill tips must be sterile and the chair is cleaned. A grown-up washes the board hot with soap and decides about more."
+   }
+  },
+  "mend-the-germ-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "An advertisement or a friend says:\n“{x}”",
+   "say": "1. Which word fits: cleaned, disinfected or sterile?\n2. What does the claim leave out? Then compare:\n{e}\n3. Write an honest version of it.\n4. Who would be harmed by the first version?",
+   "watch": [
+    {
+     "see": "If you say that 99.9 % is as good as all:",
+     "means": "Of a million germs, a thousand are left.",
+     "next": "Work it out once with a big number."
+    },
+    {
+     "see": "If you want to test it at home:",
+     "means": "Growing germs can grow the wrong ones.",
+     "next": "Leave that to labs and reckon on paper."
+    }
+   ],
+   "safety": "Use paper only. Cleaners and disinfectants belong to grown-ups, one at a time, as the label says. Never mix them.",
+   "values": {
+    "one of a thousand is left, and spores may be; sterile means none": "One of a thousand is left, and spores may be; sterile means none.",
+    "pasteurized milk has lost its harmful germs but still turns sour": "Pasteurized milk has lost its harmful germs but still turns sour.",
+    "mixed products can give poisonous gas; one product, by its label, used by a grown-up": "Mixed products can give poisonous gas; one product, by its label, used by a grown-up.",
+    "the label gives a time during which the surface must stay wet": "The label gives a time during which the surface must stay wet.",
+    "the eye sees dirt, not spores": "The eye sees dirt, not spores.",
+    "spores of the germ of botulism live through boiling; beans need a pressure canner and a tested recipe, a job for grown-ups": "Spores of the germ of botulism live through boiling; beans need a pressure canner and a tested recipe, a job for grown-ups.",
+    "most do no harm, and your gut needs many of them; it is about the few that make people ill": "Most do no harm, and your gut needs many of them; it is about the few that make people ill.",
+    "sterile or not: there is no “rather”": "Sterile or not: there is no “rather”."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many spores are left? Tap one. Then tap the check mark.",
+  "num.i1.why": "A tenth of a million is 100,000.",
+  "num.i2": "How many spores are left? Tap one. Then tap the check mark.",
+  "num.i2.why": "The number is cut to a tenth three times.",
+  "num.i3": "How many spores are left? Tap one. Then tap the check mark.",
+  "num.i3.why": "Six zeros fall away.",
+  "num.i4": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i4.why": "It falls to 5,000 and then to 500.",
+  "num.i5": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i5.why": "Two spans leave 200 and then 20.",
+  "num.i6": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i6.why": "There are four spans.",
+  "num.i7": "How many spores are left? Tap one. Then tap the check mark.",
+  "num.i7.why": "There are four spans.",
+  "num.i8": "After how many minutes is about 1 left? Tap one. Then tap the check mark.",
+  "num.i8.why": "Three minutes leave 100, then 10, then 1.",
+  "num.i9": "After how many minutes is about 1 left? Tap one. Then tap the check mark.",
+  "num.i9.why": "It takes five spans of 2 minutes.",
+  "num.i10": "After how many minutes is about 1 left? Tap one. Then tap the check mark.",
+  "num.i10.why": "It takes four spans of 1.5 minutes.",
+  "num.i11": "How many times does it cut to a tenth? Tap one. Then tap the check mark.",
+  "num.i11.why": "12 ÷ 1.5 = 8 spans.",
+  "num.i12": "How many times does it cut to a tenth? Tap one. Then tap the check mark.",
+  "num.i12.why": "9 ÷ 3 = 3 spans.",
+  "num.i13": "How many times cut to a tenth? Tap one. Then tap the check mark.",
+  "num.i13.why": "There are four zeros fewer.",
+  "num.i14": "How many times cut to a tenth? Tap one. Then tap the check mark.",
+  "num.i14.why": "The row is 4,000, 400, 40 and 4.",
+  "num.i15": "Which one has more left? Tap one. Then tap the check mark.",
+  "num.i15.why": "The share that dies is equal, but the start is not.",
+  "num.i16": "How many are left on the washed one? Tap one. Then tap the check mark.",
+  "num.i16.why": "That is why washing comes first.",
+  "num.i17": "How many are left? Tap one. Then tap the check mark.",
+  "num.i17.why": "There are three zeros fewer.",
+  "num.i18": "In how many cans is still a spore, on average? Tap one. Then tap the check mark.",
+  "num.i18.why": "Nine of ten die, whichever can they sit in.",
+  "num.i19": "In how many cans is still a spore, on average? Tap one. Then tap the check mark.",
+  "num.i19.why": "First 10 cans hold a spore, then 1.",
+  "num.i20": "How much faster at the higher heat? Tap one. Then tap the check mark.",
+  "num.i20.why": "10 ÷ 1 = 10 times.",
+  "num.i21": "How long is a span at 101 °C? Tap one. Then tap the check mark.",
+  "num.i21.why": "Two steps of ten degrees make it 10 × 10 times as long.",
+  "num.i22": "How many are left? Tap one. Then tap the check mark.",
+  "num.i22.why": "One of a thousand is left.",
+  "num.i23": "How many are left? Tap one. Then tap the check mark.",
+  "num.i23.why": "One of a hundred is left.",
+  "num.i24": "Which share is left? Tap one. Then tap the check mark.",
+  "num.i24.why": "0.1 % is one thousandth.",
+  "num.i25": "How many times as many does A leave? Tap one. Then tap the check mark.",
+  "num.i25.why": "A leaves 1 % and B leaves 0.01 %.",
+  "num.i26": "How many are left, on average? Tap one. Then tap the check mark.",
+  "num.i26.why": "Five zeros fall away.",
+  "num.i27": "What follows? Tap one. Then tap the check mark.",
+  "num.i27.why": "The time belongs to the result.",
+  "num.i28": "When does the time begin to count? Tap one. Then tap the check mark.",
+  "num.i28.why": "Time and temperature belong together.",
+  "num.i29": "How many were there? Tap one. Then tap the check mark.",
+  "num.i29.why": "There were four zeros more.",
+  "num.i30": "How many were there? Tap one. Then tap the check mark.",
+  "num.i30.why": "There were two zeros more.",
+  "tell": "What is true of this thing now? Tap one. Then tap the check mark.",
+  "tell.c": "Dirt is gone, and most germs with it, but nothing was meant to kill them all.",
+  "tell.d": "Most harmful germs are dead, but spores may live.",
+  "tell.s": "No living microbe is left, spores included.",
+  "tell.r1": "Germs are carried off but not all killed.",
+  "tell.r2": "The plate was only washed.",
+  "tell.r3": "Dirt and some germs are gone.",
+  "tell.r4": "This cleaning is enough for most days.",
+  "tell.r5": "The dirt is out, and the germs are only partly gone.",
+  "tell.r6": "No germ killer was used.",
+  "tell.r7": "The scissors look good, and that is all.",
+  "tell.r8": "This is the first step, which is never left out.",
+  "tell.r9": "The food for germs is gone.",
+  "tell.r10": "Germs are carried off with the dirt.",
+  "tell.r11": "Many germs are dead, but spores may live.",
+  "tell.r12": "The room was first washed and then treated.",
+  "tell.r13": "A strong bath kills nearly everything, apart from some spores.",
+  "tell.r14": "A cuff only touches skin, and spores may live on it.",
+  "tell.r15": "Harmful germs are dead, but not every microbe.",
+  "tell.r16": "The germs are kept low, and the water is never empty of life.",
+  "tell.r17": "The label says which germs the product kills.",
+  "tell.r18": "No floor stays free of germs.",
+  "tell.r19": "It touches the inside of the mouth, and the treatment leaves no promise about spores.",
+  "tell.r20": "The label tells the limit, which is spores.",
+  "tell.r21": "It was treated and sealed.",
+  "tell.r22": "It was sealed after the treatment.",
+  "tell.r23": "Even spores are dead, and the wrap keeps new germs out.",
+  "tell.r24": "It stays inside the body and comes sealed.",
+  "tell.r25": "It was treated and sealed so that no living microbe is left.",
+  "tell.r26": "It goes straight into the blood and comes sealed.",
+  "tell.r27": "The radiation is cold, but it reaches spores too.",
+  "tell.r28": "It stays so until somebody opens it.",
+  "tell.r29": "It stays in the wound and comes sealed.",
+  "tell.r30": "Nothing alive may be on it."
+ }
+}

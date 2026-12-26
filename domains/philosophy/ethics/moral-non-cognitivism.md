@@ -21,59 +21,85 @@ status: validated
 # Moral Non-Cognitivism: Alternatives to Truth
 
 ## Core Idea
-Moral non-cognitivism denies that moral judgments express truth-apt propositions. Instead, 'stealing is wrong' expresses a negative attitude, endorsement of a norm, or prescription—not a claim about the world that can be true or false. This explains why morality seems meaningful and binding without requiring objective moral facts.
+“The door is open” can be true or false. “Ouch!” cannot. **Non-cognitivism** says that “Stealing is wrong” is in one way more like “Ouch!” It shows an attitude, or it tells people what to do. That does not make it unimportant, because a person can have good reasons for an attitude. Other people say that moral sentences can be true or false.
 
 ## How It's Best Learned
-Consider how moral language functions: sometimes it guides action ('don't hurt people'), sometimes it expresses disapproval ('what you did was despicable'). Non-cognitivism argues these functions don't require truth-conditions the way scientific statements do.
+1. Say “My toe hurts,” and then “Ouch!” Which of the two could be a lie?
+2. Next say “I admire Ines,” and then “Bravo, Ines!” The first reports a feeling. The second shows it.
+3. Now say “Helping Ines was right.” Try to hear it as a cheer, and then as a report.
+4. Write what each way of hearing the sentence explains well.
+5. Put the sentence behind an “if”: “If helping Ines was right, then I should thank whoever helped.” Is it still a cheer?
+6. Write down the question that is left over.
+
+If you are stuck, ask: “Could somebody answer that this is false?” You can work alone or with any partner.
 
 ## Common Misconceptions
-- Equating non-cognitivism with nihilism (denying all moral meaning). Non-cognitivists think morality is meaningful; they just deny it's fact-stating. - Thinking attitudes and norms are subjective or arbitrary (they can be universal and binding without being truth-apt). - Assuming non-cognitivism can't explain moral disagreement or objectivity.
+- “They say that morals do not matter.” They say what moral talk does. One can take a stand very seriously.
+- “It means: I do not like stealing.” That would be a report about me, and it could be false. The view says that the sentence shows the attitude.
+- “It is the same as saying that all moral claims are false.” That is error theory. What is no statement is not false either.
+- “Then nobody can argue about right and wrong.” People can ask whether attitudes fit together, and what they rest on.
+- “The view has been proved, or has been refuted.” Both sides have good arguments, and philosophers still work on them.
 
 ## Questions
 
 ```yaml
-- question: "Consider the sentence: 'If stealing is wrong, then getting your little brother to steal is wrong.' What problem does this sentence pose for simple emotivist non-cognitivism?"
+- question: "Which sentence shows a feeling and does not report one?"
   type: multiple-choice
   options:
-    - "It shows that non-cognitivism cannot explain why stealing is considered wrong in the first place"
-    - "The word 'wrong' in the antecedent is not being asserted, yet it must retain its meaning for the conditional to be valid — which emotivism struggles to explain"
-    - "It proves that moral sentences do have truth conditions, because the conditional can be evaluated logically"
-    - "It demonstrates that prescriptivism is a stronger theory than emotivism"
+    - "“I have been sad since Monday.”"
+    - "“Hooray for the bridge builders!”"
+    - "“Many people cheered at the bridge.”"
+    - "“I like the new bridge.”"
   answer: 1
-  explanation: "This is the Frege-Geach problem. Emotivism says 'stealing is wrong' just expresses a negative attitude ('boo to stealing!'). But in the conditional 'If stealing is wrong, then...', 'stealing is wrong' appears in the antecedent — you are not asserting it or expressing an attitude toward stealing, just using the phrase hypothetically. If the phrase only means expressing a boo-attitude, it's unclear how it could function in a logical context where no attitude is being expressed. The sentence's logical validity seems to require that 'wrong' retains a stable meaning across contexts, which simple expressivism cannot easily provide."
+  explanation: "A cheer cannot be false. The other sentences tell us something about the speaker or about other people, and that could be untrue."
 
-- question: "A student hears about moral non-cognitivism and concludes: 'So non-cognitivists think morality is just made up and nothing is really wrong.' What crucial mistake is this student making?"
+- question: "Somebody says: “Non-cognitivists think that nothing matters.” What is the best answer?"
   type: multiple-choice
   options:
-    - "The student is right — non-cognitivism entails that all moral claims are false"
-    - "The student is confusing non-cognitivism with nihilism; non-cognitivists think morality is meaningful and binding, just not fact-stating"
-    - "The student is confusing non-cognitivism with relativism, which says morality varies by culture"
-    - "The student is right that non-cognitivism implies arbitrariness, which is its main weakness"
-  answer: 1
-  explanation: "Non-cognitivism is NOT nihilism. Nihilism says morality is meaningless or all moral claims are false. Non-cognitivists like Ayer, Hare, and Blackburn think moral discourse is genuinely meaningful — it guides action, expresses norms, and can be done coherently or incoherently. The non-cognitivist point is narrower: moral sentences don't express truth-apt propositions (claims that can be true or false). They express attitudes, prescriptions, or norm-endorsements instead. Morality can be serious, binding, and universal while still not being fact-stating."
+    - "That is right, for them every moral sentence is false."
+    - "No, they think that every moral sentence is true."
+    - "No, they say what moral talk does; a stand can be serious."
+    - "That is right, since feelings never have reasons."
+  answer: 2
+  explanation: "The view is about the job of moral sentences. That all of them are false is another view, called error theory."
 
-- question: "Both emotivism and prescriptivism are versions of moral non-cognitivism."
-  type: true-false
-  answer: true
-  explanation: "Non-cognitivism is the umbrella term for views that deny moral sentences express truth-apt propositions. Emotivism (Ayer, Stevenson) is one species: moral sentences express emotional attitudes. Prescriptivism (Hare) is another: moral sentences issue universal prescriptions. Both deny that 'stealing is wrong' states a fact that can be true or false. They differ in what they say moral sentences DO instead of stating facts — but they agree in denying truth-aptness."
-
-- question: "Moral non-cognitivism implies that moral attitudes are subjective and arbitrary — that a person who approves of cruelty is just as correct as one who condemns it."
+- question: "“Is lying wrong?” passes a judgment on lying."
   type: true-false
   answer: false
-  explanation: "Non-cognitivists typically deny that moral attitudes are arbitrary. Hare's prescriptivism, for example, holds that moral prescriptions must be universalizable — you cannot prescribe something for others that you wouldn't prescribe for yourself in relevantly similar circumstances. This provides a form of rational constraint on moral attitudes. Quasi-realism (Blackburn) goes further, arguing non-cognitivists can earn the right to talk about moral truth and moral knowledge. The key non-cognitivist claim is that morality doesn't require mind-independent moral facts — not that anything goes."
+  explanation: "A question leaves the matter open. So “wrong” can be used without judging. That is a puzzle if the word only boos."
 
-- question: "What is the Frege-Geach problem, and why does it challenge simple non-cognitivist theories like emotivism?"
+- question: "Non-cognitivism is the view that “stealing is wrong” means “I do not like stealing.”"
+  type: true-false
+  answer: false
+  explanation: "“I do not like stealing” is a report about the speaker and could be false. The view says that the sentence shows an attitude or calls on people."
+
+- question: "“If lying is wrong, then getting others to lie is wrong too.” Why is this sentence hard for somebody who says that “wrong” only boos?"
   type: short-answer
-  answer: "The Frege-Geach problem (also called the embedding problem) points out that moral sentences appear inside logical constructions — conditionals, disjunctions, negations — where they are not being asserted. In 'If stealing is wrong, then getting your brother to steal is wrong,' the phrase 'stealing is wrong' occurs in the antecedent unasserted. If emotivism is right that this phrase merely expresses a boo-attitude toward stealing, then using it unasserted in a conditional seems meaningless — you're not expressing any attitude. Yet the conditional is clearly meaningful and logically valid. This requires moral terms to have stable semantic content that persists whether or not the speaker is asserting or expressing anything — which is difficult to provide within a simple expressivist framework."
-  explanation: "The problem drove non-cognitivists toward more sophisticated theories. Quasi-realism (Blackburn) tries to show how expressivists can reconstruct all the logical features of moral discourse — including valid inference, moral truth, and moral knowledge — without abandoning the expressivist starting point. The Frege-Geach problem is not a knockdown refutation of non-cognitivism, but it forced the view to become much more technically elaborate to survive it."
+  answer: "In the first half nobody boos lying; it is only supposed. Yet the word “wrong” seems to mean the same as in “Lying is wrong.” So its meaning seems to be more than a boo."
+  explanation: "This is called the embedding problem, or the Frege-Geach problem. Holders of the view have worked out several answers."
 ```
 
 ## Explainer
 
-From your study of moral language and meaning, you know that moral sentences like "stealing is wrong" look grammatically similar to factual sentences like "the door is open." Both have subject-predicate form; both seem to describe something. But non-cognitivism argues this surface similarity is misleading. The key insight is that language can do many things other than state facts: it can express emotions, issue prescriptions, endorse norms, or commit speakers to courses of action. Non-cognitivism holds that moral sentences perform these other functions and therefore do not express **truth-apt propositions**—claims that are true or false in the way "the door is open" is true or false.
+Sam sees a player trip another on purpose and says, “That was mean.” What is Sam doing?
 
-The earliest non-cognitivist view, **emotivism** (associated with A.J. Ayer and Charles Stevenson), holds that moral sentences simply express emotional attitudes. "Stealing is wrong" means roughly "boo to stealing!"—it vents a negative feeling and invites others to share it. This explains why moral disagreement is so intense and persistent: it is not a disagreement about facts that could be settled by evidence, but a clash of attitudes. R.M. Hare's **prescriptivism** developed a more sophisticated version: moral sentences are universal prescriptions. "You ought not steal" prescribes a course of action for all relevantly similar agents, including the speaker. On this view, moral sentences do have logical structure—they can be universalizable, consistent, or contradictory—even though they lack truth conditions.
+One answer is that Sam states a fact, just as with “That was fast.” **Non-cognitivism** gives another answer. It says Sam is mainly not stating anything that can be true or false. Sam is showing an **attitude**, a way of being for or against something, or telling people how to act.
 
-The most powerful challenge to non-cognitivism is the **Frege-Geach problem**: moral sentences seem to retain their meaning when embedded in complex logical contexts where they are not being asserted. Consider "If stealing is wrong, then getting your little brother to steal is wrong." The word "wrong" appears in the antecedent, but you are not there asserting that stealing is wrong—you are using it in a conditional. If "stealing is wrong" merely expressed a boo-attitude, it is unclear what it would mean to put it in a conditional. This problem drove later non-cognitivists toward more sophisticated accounts. **Quasi-realism**, developed by Simon Blackburn, attempts to show that non-cognitivists can progressively earn the right to talk about moral truths, moral facts, and moral knowledge—not by abandoning the expressivist starting point, but by explaining how these ways of talking are legitimate expressions of a practice of endorsing and reasoning with norms.
+Showing is not the same as reporting. “I am in pain” reports a feeling, and the report could be a lie. “Ouch!” shows the feeling, and a shout cannot be false. On this view, “That was mean” is closer to the shout.
 
-The non-cognitivist position occupies a distinctive space in metaethics. It avoids the metaphysical difficulty of postulating mysterious moral facts (as realists do) while preserving moral language's action-guiding force. It is not nihilism: non-cognitivists are not saying morality is meaningless or that anything goes. Rather, moral discourse has its own standards of coherence, its own forms of disagreement, and its own capacity to be done well or badly—all without those standards needing to be read off from a moral reality "out there." The challenge the view must meet is explaining how all the logical and epistemological features of moral discourse can be reconstructed within an expressivist framework.
+Thinkers have filled in the view in different ways. A. J. Ayer said a moral sentence voices a feeling. R. M. Hare said it is like an order that holds for everybody in the same situation. Simon Blackburn starts from attitudes and argues that one can still earn the right to speak of moral truth.
+
+The view does not say that morals do not matter. An attitude can be serious, thought through and argued for.
+
+Follow one example. Lea and Omar know the same facts about a tree. Lea says, “Keep it.” Omar says, “Cut it.”
+
+1. No fact is left for them to check.
+2. Yet they still clash, because both wishes cannot happen.
+3. Lea can give reasons: birds nest there.
+4. Omar can give reasons too: three rooms get no light.
+
+C. L. Stevenson called this a clash in attitude, not only in belief.
+
+Now the hard case. Peter Geach pointed it out in 1965. Take “If lying is wrong, then asking others to lie is wrong.” Nobody boos lying when saying “if.” Yet “wrong” seems to mean the same as in “Lying is wrong.” Holders of the view have worked on answers, and the debate goes on.
+
+**Cognitivists**, who say that moral sentences can be true or false, think this is a strong reason for their side.

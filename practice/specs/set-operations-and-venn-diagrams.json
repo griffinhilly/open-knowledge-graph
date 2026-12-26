@@ -1,0 +1,950 @@
+{
+ "topic": "set-operations-and-venn-diagrams",
+ "learner": "self",
+ "understand": {
+  "four": "two circles in a frame make 4 regions: only A, only B, both, neither; every thing in the frame lies in just one",
+  "eight": "three circles make 8 regions, for each thing is in or out of each circle: 2 × 2 × 2",
+  "signs": "∪ or (both allowed), ∩ and, A' or Aᶜ everything in the frame U that is not in A",
+  "same": "two expressions are equal for all sets if they pick the same regions",
+  "one": "one region that is picked by only one side is enough to show that they are not always equal",
+  "morgan": "De Morgan's laws: (A ∪ B)' = A' ∩ B' and (A ∩ B)' = A' ∪ B'",
+  "proof": "a proof without a picture follows one element x: if x is on the left, it is on the right, and back"
+ },
+ "can": {
+  "regions": {
+   "claim": "explain",
+   "does": "works out expressions with two or three sets, and counts regions"
+  },
+  "laws": {
+   "claim": "explain",
+   "does": "tells laws for sets from equations that only look like laws"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws three circles, fills all regions and reads one off"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves a law for sets without a picture"
+  }
+ },
+ "errors": {
+  "and-for-or": {
+   "looks": "takes “and” for “or,” or the other way round",
+   "suggests": "∩ and ∪ look alike",
+   "next": "read ∩ as “and,” ∪ as “or”"
+  },
+  "forgets-the-prime": {
+   "looks": "leaves out the little sign '",
+   "suggests": "it is easily passed over",
+   "next": "shade A first, then turn to everything outside A"
+  },
+  "parentheses": {
+   "looks": "does the steps in another order",
+   "suggests": "the parentheses were passed over",
+   "next": "do what is in the parentheses first, as in arithmetic"
+  },
+  "counts-twice": {
+   "looks": "adds the circles and counts the overlap twice",
+   "suggests": "each circle was counted whole",
+   "next": "put a number into the overlap first"
+  },
+  "stops-early": {
+   "looks": "gives a number or set from the middle of the work",
+   "suggests": "one step was taken for the end",
+   "next": "read the question again: which regions are asked for?"
+  },
+  "taken-for-always": {
+   "looks": "takes the two for equal",
+   "suggests": "they look alike, or one drawing agreed",
+   "next": "test all regions, also “neither”"
+  },
+  "taken-for-not-always": {
+   "looks": "takes them for different",
+   "suggests": "the signs differ",
+   "next": "shade each side in a drawing of its own and compare"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-region",
+   "can": "regions",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {2, 7, 8}\nB = {2, 3, 5, 6}\nA' ∩ B = ?",
+      "a": "{3, 5, 6}",
+      "no": {
+       "{1, 2, 3, 4, 5, 6}": "and-for-or",
+       "{2}": "forgets-the-prime",
+       "{1, 3, 4, 5, 6, 7, 8}": "parentheses"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 3, 8}\nB = {1, 2, 4}\nA ∩ B' = ?",
+      "a": "{3, 8}",
+      "no": {
+       "{1, 3, 5, 6, 7, 8}": "and-for-or",
+       "{1}": "forgets-the-prime",
+       "{2, 3, 4, 5, 6, 7, 8}": "parentheses"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7}\nA = {2, 3, 4, 5}\nB = {1, 2, 5}\n(A ∪ B)' = ?",
+      "a": "{6, 7}",
+      "no": {
+       "{1, 3, 4, 6, 7}": "and-for-or",
+       "{1, 2, 3, 4, 5}": "forgets-the-prime",
+       "{1, 2, 5, 6, 7}": "parentheses"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 2, 7}\nB = {2, 3, 6}\n(A ∩ B)' = ?",
+      "a": "{1, 3, 4, 5, 6, 7, 8}",
+      "no": {
+       "{4, 5, 8}": "and-for-or",
+       "{2}": "forgets-the-prime",
+       "{3, 6}": "parentheses"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7}\nA = {2, 3, 6, 7}\nB = {2, 4, 5, 6}\nA' ∩ B = ?",
+      "a": "{4, 5}",
+      "no": {
+       "{1, 2, 4, 5, 6}": "and-for-or",
+       "{2, 6}": "forgets-the-prime",
+       "{1, 3, 4, 5, 7}": "parentheses"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 3, 4, 5}\nB = {1, 4, 6, 7}\nA ∩ B' = ?",
+      "a": "{3, 5}",
+      "no": {
+       "{1, 2, 3, 4, 5, 8}": "and-for-or",
+       "{1, 4}": "forgets-the-prime",
+       "{2, 3, 5, 6, 7, 8}": "parentheses"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "U = {1, 2, 3, 4, 5, 6}\nA = {2, 3, 4, 6}\nB = {2, 5, 6}\n(A ∪ B)' = ?",
+      "a": "{1}",
+      "no": {
+       "{1, 3, 4, 5}": "and-for-or",
+       "{2, 3, 4, 5, 6}": "forgets-the-prime",
+       "{1, 2, 5, 6}": "parentheses"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "U = {1, 2, 3, 4, 5, 6}\nA = {1, 2, 3, 4}\nB = {2, 3, 5}\n(A ∩ B)' = ?",
+      "a": "{1, 4, 5, 6}",
+      "no": {
+       "{6}": "and-for-or",
+       "{2, 3}": "forgets-the-prime",
+       "{5}": "parentheses"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {2, 3, 4, 5}\nB = {1, 2, 5, 8}\nA' ∩ B = ?",
+      "a": "{1, 8}",
+      "no": {
+       "{1, 2, 5, 6, 7, 8}": "and-for-or",
+       "{2, 5}": "forgets-the-prime",
+       "{1, 3, 4, 6, 7, 8}": "parentheses"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 2, 4, 7}\nB = {3, 4, 6, 7}\nA ∩ B' = ?",
+      "a": "{1, 2}",
+      "no": {
+       "{1, 2, 4, 5, 7, 8}": "and-for-or",
+       "{4, 7}": "forgets-the-prime",
+       "{1, 2, 3, 5, 6, 8}": "parentheses"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7}\nA = {4, 5, 7}\nB = {1, 3, 5, 7}\n(A ∪ B)' = ?",
+      "a": "{2, 6}",
+      "no": {
+       "{1, 2, 3, 4, 6}": "and-for-or",
+       "{1, 3, 4, 5, 7}": "forgets-the-prime",
+       "{1, 2, 3, 5, 6, 7}": "parentheses"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 5, 7}\nB = {1, 3, 5, 6}\n(A ∩ B)' = ?",
+      "a": "{2, 3, 4, 6, 7, 8}",
+      "no": {
+       "{2, 4, 8}": "and-for-or",
+       "{1, 5}": "forgets-the-prime",
+       "{3, 6}": "parentheses"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A = {2, 5, 6, 7}\nB = {3, 4, 7}\nC = {3, 6, 7}\nA ∩ (B ∪ C) = ?",
+      "a": "{6, 7}",
+      "no": {
+       "{3, 6, 7}": "parentheses",
+       "{2, 3, 5, 6, 7}": "and-for-or",
+       "{3, 4, 6, 7}": "stops-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A = {3, 5, 7}\nB = {5, 6, 7, 8}\nC = {2, 5, 6}\n(A ∩ B) ∪ C = ?",
+      "a": "{2, 5, 6, 7}",
+      "no": {
+       "{5, 7}": "parentheses",
+       "{5, 6}": "and-for-or"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A = {1, 4, 7}\nB = {1, 4, 7, 8}\nC = {1, 5, 6}\n(A ∪ B) ∩ C = ?",
+      "a": "{1}",
+      "no": {
+       "{1, 4, 7}": "parentheses",
+       "{1, 4, 5, 6, 7}": "and-for-or",
+       "{1, 4, 7, 8}": "stops-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A = {3, 4, 6, 8}\nB = {2, 3, 6}\nC = {2, 6, 7, 8}\nA ∪ (B ∩ C) = ?",
+      "a": "{2, 3, 4, 6, 8}",
+      "no": {
+       "{2, 6, 8}": "parentheses",
+       "{3, 6, 8}": "and-for-or",
+       "{2, 6}": "stops-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A = {1, 4, 5, 8}\nB = {1, 2, 5, 6}\nC = {2, 4, 5}\nA ∩ (B ∪ C) = ?",
+      "a": "{1, 4, 5}",
+      "no": {
+       "{1, 2, 4, 5}": "parentheses",
+       "{1, 2, 4, 5, 8}": "and-for-or",
+       "{1, 2, 4, 5, 6}": "stops-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A = {5, 7, 8}\nB = {2, 3, 4, 5}\nC = {1, 2, 5}\n(A ∩ B) ∪ C = ?",
+      "a": "{1, 2, 5}",
+      "no": {
+       "{5}": "parentheses",
+       "{2, 5}": "and-for-or"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A = {2, 4, 6}\nB = {1, 2, 4, 7}\nC = {2, 6, 7, 8}\n(A ∪ B) ∩ C = ?",
+      "a": "{2, 6, 7}",
+      "no": {
+       "{2, 4, 6, 7}": "parentheses",
+       "{2, 4, 6, 7, 8}": "and-for-or",
+       "{1, 2, 4, 6, 7}": "stops-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A = {1, 4, 6, 7}\nB = {1, 3, 4, 6}\nC = {1, 3, 5, 8}\nA ∪ (B ∩ C) = ?",
+      "a": "{1, 3, 4, 6, 7}",
+      "no": {
+       "{1, 3}": "parentheses",
+       "{1, 4, 6}": "and-for-or"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A = {1, 2, 4, 7}\nB = {1, 4, 7, 8}\nC = {1, 3, 7}\nA ∩ (B ∪ C) = ?",
+      "a": "{1, 4, 7}",
+      "no": {
+       "{1, 3, 4, 7}": "parentheses",
+       "{1, 2, 4, 7}": "and-for-or",
+       "{1, 3, 4, 7, 8}": "stops-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A = {4, 6, 7}\nB = {1, 2, 4, 8}\nC = {2, 3, 4, 7}\n(A ∩ B) ∪ C = ?",
+      "a": "{2, 3, 4, 7}",
+      "no": {
+       "{4, 7}": "parentheses",
+       "{2, 4, 7}": "and-for-or",
+       "{4}": "stops-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Of 30 pupils, 18 have a pet, 12 play an instrument and 7 do both.",
+      "a": "7",
+      "no": {
+       "23": "stops-early",
+       "0": "counts-twice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A box holds 40 buttons. 21 are blue, 16 have four holes, and 9 are blue with four holes.",
+      "a": "19",
+      "no": {
+       "28": "stops-early",
+       "37": "counts-twice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "25 houses stand in a lane. 14 have a cellar, 11 a balcony, 5 have both.",
+      "a": "5",
+      "no": {
+       "20": "stops-early",
+       "0": "counts-twice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On a shelf are 50 books: 32 are novels, 20 are in Spanish, 13 are novels in Spanish.",
+      "a": "19",
+      "no": {
+       "13": "stops-early",
+       "45": "counts-twice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "60 guests came. 35 took soup, 28 took salad, 15 took both.",
+      "a": "33",
+      "no": {
+       "48": "stops-early",
+       "63": "counts-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Look at the whole numbers from 1 to 40. 20 are even, 8 are divisible by 5, 4 are both.",
+      "a": "16",
+      "no": {
+       "24": "stops-early",
+       "12": "counts-twice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "40 members: 15 swim, 18 climb, 18 row. 6 swim and climb, 5 swim and row, 7 climb and row. These counts include 2 who do all three.",
+      "a": "12",
+      "no": {
+       "18": "counts-twice",
+       "14": "stops-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "40 cooks made soup. 18 used onion, 12 carrot, 13 leek. 5 used onion and carrot, 7 onion and leek, 4 carrot and leek; 3 of them used all three.",
+      "a": "10",
+      "no": {
+       "30": "stops-early",
+       "3": "counts-twice"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Of the whole numbers from 1 to 30, 15 are divisible by 2, 10 by 3, 6 by 5. By 2 and 3: 5. By 2 and 5: 3. By 3 and 5: 2. By all three: 1.",
+      "a": "8",
+      "no": {
+       "14": "stops-early",
+       "7": "counts-twice"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A town has 60 streets: 25 with trees, 19 with lamps, 21 with benches. Trees and lamps: 7. Trees and benches: 10. Lamps and benches: 6. All three: 4.",
+      "a": "12",
+      "no": {
+       "21": "stops-early",
+       "8": "counts-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-equal",
+   "can": "laws",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "s": "yes, always",
+     "n": "no, not always"
+    },
+    "items": [
+     {
+      "t": "A ∪ B = B ∪ A",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ (B ∪ C) = (A ∩ B) ∪ C",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∪ B)' = A' ∩ B'",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A ∪ B)' = A' ∪ B'",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∩ B)' = A' ∪ B'",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A ∩ B)' = A' ∩ B'",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∪ (B ∩ C) = (A ∪ B) ∩ C",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A ∪ (A ∩ B) = A",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ (A ∪ B) = B",
+      "g": "n",
+      "w": "r11",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A ∩ (A ∪ B) = A",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∪ A' = U",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ A' = U",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A')' = A",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∪ ∅ = ∅",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A ∩ U = A",
+      "g": "s",
+      "w": "r17",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∪ U = A",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∩ B) ∪ (A ∩ B') = A",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A ∪ B) ∩ (A ∪ B') = B",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∪ B) ∩ B' = A",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∩ B) ∪ B' = A",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A' ∩ B = A ∩ B'",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A' ∩ B)' = A ∪ B'",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A' ∪ B)' = A ∩ B'",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A' ∩ B')' = A ∩ B",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A' ∩ B')' = A ∪ B",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∪ (A' ∩ B) = A ∪ B",
+      "g": "s",
+      "w": "r28",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ (A' ∪ B) = A ∩ B",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A' ∪ (A ∩ B) = A' ∩ B",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∩ B) ∩ C = A ∩ (B ∩ C)",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A ∪ B) ∩ C = A ∪ (B ∩ C)",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "(A ∪ B ∪ C)' = A' ∩ B' ∩ C'",
+      "g": "s",
+      "w": "r33",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "(A ∩ B ∩ C)' = A' ∩ B' ∩ C'",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "s": "taken-for-always"
+      }
+     },
+     {
+      "t": "A ∩ B' ∩ C' = A ∩ (B ∪ C)'",
+      "g": "s",
+      "w": "r35",
+      "e": {
+       "n": "taken-for-not-always"
+      }
+     },
+     {
+      "t": "A ∩ B' ∩ C' = A ∩ (B ∩ C)'",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "s": "taken-for-always"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eight-regions",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "18",
+      "a": "even",
+      "b": "divisible by 3",
+      "c": "larger than 10",
+      "x": "all three: 12, 18\nonly A and B: 6\nonly A and C: 14, 16\nonly B and C: 15\nonly A: 2, 4, 8, 10\nonly B: 3, 9\nonly C: 11, 13, 17\nnone: 1, 5, 7"
+     },
+     {
+      "n": "16",
+      "a": "odd",
+      "b": "prime",
+      "c": "smaller than 10",
+      "x": "all three: 3, 5, 7\nonly A and B: 11, 13\nonly A and C: 1, 9\nonly B and C: 2\nonly A: 15\nonly B: empty\nonly C: 4, 6, 8\nnone: 10, 12, 14, 16"
+     },
+     {
+      "n": "20",
+      "a": "square numbers",
+      "b": "even",
+      "c": "with two digits",
+      "x": "all three: 16\nonly A and B: 4\nonly A and C: empty\nonly B and C: 10, 12, 14, 18, 20\nonly A: 1, 9\nonly B: 2, 6, 8\nonly C: 11, 13, 15, 17, 19\nnone: 3, 5, 7"
+     },
+     {
+      "n": "18",
+      "a": "divisors of 12",
+      "b": "divisors of 18",
+      "c": "even",
+      "x": "all three: 2, 6\nonly A and B: 1, 3\nonly A and C: 4, 12\nonly B and C: 18\nonly A: empty\nonly B: 9\nonly C: 8, 10, 14, 16\nnone: 5, 7, 11, 13, 15, 17"
+     },
+     {
+      "n": "20",
+      "a": "divisible by 2",
+      "b": "divisible by 5",
+      "c": "divisible by 10",
+      "x": "all three: 10, 20\nonly A and B: empty\nonly A and C: empty\nonly B and C: empty\nonly A: 2, 4, 6, 8, 12, 14, 16, 18\nonly B: 5, 15\nonly C: empty\nnone: 1, 3, 7, 9, 11, 13, 17, 19"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the frame U: the whole numbers from 1 to {n}\nA: {a}\nB: {b}\nC: {c}",
+   "ask": "draw a frame and in it three circles, each overlapping the two others | count the regions; do not forget the one outside all circles: there must be 8 | put each number into its region; ask for each: in A? in B? in C? | compare: {x} | an empty region is allowed; is there a reason why it is empty? | put a finger on (A ∪ B) ∩ C and then on A ∪ (B ∩ C); find a number that is in only one of the two, or show that there is none | write one question of your own that your drawing can answer",
+   "watch": [
+    {
+     "see": "you have seven regions",
+     "means": "the one outside the circles gets lost",
+     "next": "write “none” into a corner of the frame"
+    },
+    {
+     "see": "a number does not fit anywhere",
+     "means": "each has just one place",
+     "next": "answer the three questions one after the other: yes or no"
+    },
+    {
+     "see": "a region stays empty",
+     "means": "that is no mistake",
+     "next": "ask whether it must be empty or only happens to be, up to this number"
+    },
+    {
+     "see": "your circles do not all overlap",
+     "means": "then regions are missing",
+     "next": "draw the third circle over the middle of the other two"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "follow-one-element",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "(A ∪ B)' = A' ∩ B'",
+      "r": "Let x be in (A ∪ B)'. Then x is not in A ∪ B.\nSo x is not in A, and x is not in B.\nSo x is in A' and in B', that is, in A' ∩ B'.",
+      "b": "Let x be in A' ∩ B'. Then x is not in A and not in B.\nSo x is not in A ∪ B. So x is in (A ∪ B)'."
+     },
+     {
+      "l": "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)",
+      "r": "Let x be in A ∩ (B ∪ C). Then x is in A, and x is in B or in C.\nIf x is in B, it is in A ∩ B. If x is in C, it is in A ∩ C.\nIn both cases x is in the right side.",
+      "b": "Let x be in the right side. Then x is in A and B, or in A and C.\nIn both cases x is in A, and it is in B or C.\nSo x is in A ∩ (B ∪ C)."
+     },
+     {
+      "l": "A ∪ (A ∩ B) = A",
+      "r": "Let x be in A ∪ (A ∩ B). Then x is in A, or x is in A and B.\nIn both cases x is in A.",
+      "b": "Let x be in A.\nThen x is in “A or something else” too, so x is in A ∪ (A ∩ B)."
+     },
+     {
+      "l": "(A ∩ B) ∪ (A ∩ B') = A",
+      "r": "Let x be in the left side. Then x is in A and B, or in A and not in B.\nIn both cases x is in A.",
+      "b": "Let x be in A. Either x is in B or it is not.\nIf it is, x is in A ∩ B. If it is not, x is in A ∩ B'.\nSo x is in the left side."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "prove for all sets: {l}",
+   "ask": "shade the left side in one drawing and the right side in another; do they agree? | now without a picture; way 1: call one element of the left side x and show in steps that it is in the right side | compare: {r} | way 2: start with an x in the right side | compare: {b} | why are both ways needed? write one sentence | check your own proof: does each line follow from the one above it, by the meaning of ∪, ∩ or '?",
+   "watch": [
+    {
+     "see": "you wrote only one way",
+     "means": "then you know only that one side lies inside the other",
+     "next": "start again from the other side"
+    },
+    {
+     "see": "you took a certain number for x",
+     "means": "that is an example",
+     "next": "say only what follows from “x is in the left side”"
+    },
+    {
+     "see": "your words differ from the ones given",
+     "means": "many wordings are right",
+     "next": "check each line: what gives you the right to write it?"
+    },
+    {
+     "see": "the “or” made you stop",
+     "means": "an “or” means two cases",
+     "next": "do one case after the other; both must end in the same place"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two circles with story numbers": "union-and-intersection-intro has them; here “neither,” “just one” and three circles",
+  "the complement of one set": "complement-of-a-set-intro",
+  "a sign for “A without B”": "written as A ∩ B' here"
+ },
+ "sources": [
+  "all sets, counts and identities computed by script",
+  "plain reasoning"
+ ],
+ "lines": {
+  "g1.i1": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i1.why": "In B, but not in A. That leaves {3, 5, 6}.",
+  "g1.i2": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i2.why": "In A, but not in B. That leaves {3, 8}.",
+  "g1.i3": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i3.why": "First A ∪ B, then everything in U outside it. That leaves {6, 7}.",
+  "g1.i4": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i4.why": "First A ∩ B, then everything in U outside it. That leaves {1, 3, 4, 5, 6, 7, 8}.",
+  "g1.i5": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i5.why": "In B, but not in A. That leaves {4, 5}.",
+  "g1.i6": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i6.why": "In A, but not in B. That leaves {3, 5}.",
+  "g1.i7": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i7.why": "First A ∪ B, then everything in U outside it. That leaves {1}.",
+  "g1.i8": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i8.why": "First A ∩ B, then everything in U outside it. That leaves {1, 4, 5, 6}.",
+  "g1.i9": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i9.why": "In B, but not in A. That leaves {1, 8}.",
+  "g1.i10": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i10.why": "In A, but not in B. That leaves {1, 2}.",
+  "g1.i11": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i11.why": "First A ∪ B, then everything in U outside it. That leaves {2, 6}.",
+  "g1.i12": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i12.why": "First A ∩ B, then everything in U outside it. That leaves {2, 3, 4, 6, 7, 8}.",
+  "g1.i13": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i13.why": "First B ∪ C, then only what is in A too. That gives {6, 7}.",
+  "g1.i14": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i14.why": "First A ∩ B, then everything from C is added. That gives {2, 5, 6, 7}.",
+  "g1.i15": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i15.why": "First A ∪ B, then only what is in C too. That gives {1}.",
+  "g1.i16": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i16.why": "First B ∩ C, then everything from A is added. That gives {2, 3, 4, 6, 8}.",
+  "g1.i17": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i17.why": "First B ∪ C, then only what is in A too. That gives {1, 4, 5}.",
+  "g1.i18": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i18.why": "First A ∩ B, then everything from C is added. That gives {1, 2, 5}.",
+  "g1.i19": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i19.why": "First A ∪ B, then only what is in C too. That gives {2, 6, 7}.",
+  "g1.i20": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i20.why": "First B ∩ C, then everything from A is added. That gives {1, 3, 4, 6, 7}.",
+  "g1.i21": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i21.why": "First B ∪ C, then only what is in A too. That gives {1, 4, 7}.",
+  "g1.i22": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i22.why": "First A ∩ B, then everything from C is added. That gives {2, 3, 4, 7}.",
+  "g1.i23": "How many do neither? Tap one. Then tap the check mark.",
+  "g1.i23.why": "In at least one circle: 18 + 12 - 7 = 23. The rest: 30 - 23 = 7.",
+  "g1.i24": "How many buttons are blue or have four holes, but not both? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Only the first: 21 - 9 = 12. Only the second: 16 - 9 = 7. Together 19.",
+  "g1.i25": "How many houses have neither a cellar nor a balcony? Tap one. Then tap the check mark.",
+  "g1.i25.why": "In at least one circle: 14 + 11 - 5 = 20. The rest: 25 - 20 = 5.",
+  "g1.i26": "How many novels are not in Spanish? Tap one. Then tap the check mark.",
+  "g1.i26.why": "Take the overlap out of the first circle: 32 - 13 = 19.",
+  "g1.i27": "How many guests took just one of the two? Tap one. Then tap the check mark.",
+  "g1.i27.why": "Only the first: 35 - 15 = 20. Only the second: 28 - 15 = 13. Together 33.",
+  "g1.i28": "How many are neither even nor divisible by 5? Tap one. Then tap the check mark.",
+  "g1.i28.why": "In at least one circle: 20 + 8 - 4 = 24. The rest: 40 - 24 = 16.",
+  "g1.i29": "How many do just two of the three? Tap one. Then tap the check mark.",
+  "g1.i29.why": "Take 2 out of each pair: 4 + 3 + 5 = 12.",
+  "g1.i30": "How many cooks used none of the three? Tap one. Then tap the check mark.",
+  "g1.i30.why": "In at least one circle: 3 in all three, 7 in just two, 20 in just one, together 30. The rest: 40 - 30 = 10.",
+  "g1.i31": "How many are divisible by 2, but neither by 3 nor by 5? Tap one. Then tap the check mark.",
+  "g1.i31.why": "15 in the circle, and 4 + 2 + 1 = 7 of them lie in an overlap. 15 - 7 = 8.",
+  "g1.i32": "How many streets have only trees, and neither lamps nor benches? Tap one. Then tap the check mark.",
+  "g1.i32.why": "25 in the circle, and 3 + 6 + 4 = 13 of them lie in an overlap. 25 - 13 = 12.",
+  "g2.r1": "“In A or in B” and “in B or in A” ask for the same.",
+  "g2.r2": "Both sides: in A, and in at least one of B and C.",
+  "g2.r3": "Take a thing that is in B and C, but not in A. The right side holds it, the left side does not.",
+  "g2.r4": "Both sides pick just one region: neither in A nor in B.",
+  "g2.r5": "Take a thing that is in A, but not in B. The right side holds it, the left side does not.",
+  "g2.r6": "Both sides pick everything but the overlap.",
+  "g2.r7": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r8": "Both sides: in A, or else in both B and C.",
+  "g2.r9": "Take a thing that is in A and B, but not in C. The left side holds it, the right side does not.",
+  "g2.r10": "The overlap lies inside A already, so it adds nothing.",
+  "g2.r11": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r12": "All of A lies in A ∪ B, and nothing outside A gets through.",
+  "g2.r13": "Everything in the frame is in A or outside it.",
+  "g2.r14": "Take a thing that is in A. The right side holds it, the left side does not.",
+  "g2.r15": "What is not outside A is in A.",
+  "g2.r16": "Take a thing that is in A. The left side holds it, the right side does not.",
+  "g2.r17": "Everything in A lies in the frame anyway.",
+  "g2.r18": "Take a thing that is outside all the circles. The left side holds it, the right side does not.",
+  "g2.r19": "What is in A is either in B too or not in B. Together that is all of A.",
+  "g2.r20": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r21": "Take a thing that is in A and B. The right side holds it, the left side does not.",
+  "g2.r22": "Take a thing that is outside all the circles. The left side holds it, the right side does not.",
+  "g2.r23": "Take a thing that is in A, but not in B. The right side holds it, the left side does not.",
+  "g2.r24": "A' ∩ B is the region “only B.” All the rest is A ∪ B'.",
+  "g2.r25": "A' ∪ B leaves out one region: only A. That is A ∩ B'.",
+  "g2.r26": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r27": "“Not neither” means: in at least one of the two.",
+  "g2.r28": "All of A, and from B what was still missing: that is the whole union.",
+  "g2.r29": "Nothing in A can be in A', so only B counts there.",
+  "g2.r30": "Take a thing that is in A and B. The left side holds it, the right side does not.",
+  "g2.r31": "Both sides ask for things that are in all three.",
+  "g2.r32": "Take a thing that is in A and B, but not in C. The right side holds it, the left side does not.",
+  "g2.r33": "Both sides pick one region of eight: outside all three circles.",
+  "g2.r34": "Take a thing that is in A and B, but not in C. The left side holds it, the right side does not.",
+  "g2.r35": "B' ∩ C' and (B ∪ C)' are the same, by De Morgan.",
+  "g2.r36": "Take a thing that is in A and B, but not in C. The right side holds it, the left side does not.",
+  "g2": "Does this hold for all sets A, B and C in a frame U? Tap one. Then tap the check mark.",
+  "g2.s": "yes, always",
+  "g2.n": "no, not always"
+ }
+}

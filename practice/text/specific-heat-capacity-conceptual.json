@@ -1,0 +1,257 @@
+{
+ "title": "Slow to warm",
+ "intro": "You are learning why some materials warm slowly. You calculate energy and rise and test claims.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "thinks-mass-does-not-count": {
+   "means": "You may have left out the mass.",
+   "next": "The number holds for one kilogram, so multiply by the kilograms."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "thinks-all-warm-alike": {
+   "means": "You may have let both warm up alike.",
+   "next": "Each material needs its own amount for a degree."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "gives-one-degree-only": {
+   "means": "You may have given the energy for one degree only.",
+   "next": "All the degrees count."
+  },
+  "multiplies-twice": {
+   "means": "You may have multiplied by the degrees twice.",
+   "next": "The energy given already holds for all the degrees."
+  },
+  "thinks-less-comes-back": {
+   "means": "You may have given off only part of the energy.",
+   "next": "As much comes out as went in."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "sh-as-a": {
+   "means": "The first one’s mass or number may have caught your eye.",
+   "next": "Multiply kilograms × number for each. The smaller product warms more."
+  },
+  "sh-as-b": {
+   "means": "The second one’s mass or number may have caught your eye.",
+   "next": "Multiply kilograms × number for each. The smaller product warms more."
+  },
+  "sh-as-e": {
+   "means": "The two products may seem close.",
+   "next": "Work out both and check whether they are really equal."
+  }
+ },
+ "tasks": {
+  "high-number-small-rise": {
+   "title": "High number, small rise",
+   "about": "Equal masses take in equal energy here. x is the specific heat, in joules for each kilogram and degree. y is the rise in °C. The numbers are made up. Type the number only."
+  },
+  "joules-for-each-degree": {
+   "title": "Joules for each degree",
+   "about": "This checks that you can work out energy, rise or specific heat."
+  },
+  "same-energy-who-gets-warmer": {
+   "title": "Which gets warmer?",
+   "about": "This checks that you can weigh mass against specific heat."
+  },
+  "two-cups-in-the-sun": {
+   "title": "Two cups in the sun",
+   "materials": "two equal open plastic cups; a kitchen scale; two thermometers without mercury; a table by a sunny, closed window",
+   "setup": "Fill the cups: {p}.\nPut about 100 g in each, unless it says twice as much.\nLet both stand in the room until they show the same temperature.",
+   "say": "1. Write down the start.\n2. Put both in the sun side by side for 30 minutes.\n3. Read every 10 minutes, with each thermometer in the middle. Stir gently before reading.\n4. Draw two lines in one graph.\n5. Answer this: {q}\n6. Explain with the numbers: sand about 800 and water about 4,200 J for each kilogram and degree.\n7. Why is the difference smaller than five times? Color, air and water that turns to vapor play a part.",
+   "watch": [
+    {
+     "see": "If the sand is hot on top and cool below:",
+     "means": "Sand passes heat on badly.",
+     "next": "Stir before you read."
+    },
+    {
+     "see": "If you say that sand is better at catching heat:",
+     "means": "It needs less energy for each degree.",
+     "next": "Compare joules, not only degrees."
+    },
+    {
+     "see": "If you explain mild winters by the sea:",
+     "means": "The sea gives off much energy while it cools a little.",
+     "next": "Ask what happens far inland."
+    }
+   ],
+   "safety": "Do not look at the sun. Do not use a mercury thermometer: silver liquid inside means mercury. Keep dry sand and soil away from the eyes and do not blow in it. Wash your hands afterward. Heat nothing on a stove, in an oven or in a microwave.",
+   "values": {
+    "dry sand and water, equal mass": "dry sand and water, equal mass",
+    "dry sand and wet sand, equal mass": "dry sand and wet sand, equal mass",
+    "water, and twice as much water": "water, and twice as much water",
+    "dry soil and water, equal mass": "dry soil and water, equal mass",
+    "which gets warmer, and by how much?": "Which gets warmer, and by how much?",
+    "what does the water in the sand do?": "What does the water in the sand do?",
+    "which warms less? by about how much?": "Which warms less, and by about how much?",
+    "which garden bed warms up first in spring: a dry or a wet one?": "Which garden bed warms up first in spring, a dry or a wet one?",
+    "dry sand and water, equal mass, for sun and then shade": "dry sand and water, equal mass, for sun and then shade",
+    "which cools faster? after the sun, put both in the shade and read for 30 minutes more": "Which cools faster? After the sun, put both in the shade and read for 30 minutes more."
+   }
+  },
+  "mend-the-heat-claim": {
+   "title": "Mend the heat claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Which words are mixed up here: heat, temperature, specific heat or conduction?",
+   "watch": [
+    {
+     "see": "If you use “heat” for “temperature”:",
+     "means": "Heat is energy that passes over. Temperature is what the thermometer shows.",
+     "next": "Say the claim with both words."
+    },
+    {
+     "see": "If you explain the cold metal by specific heat:",
+     "means": "What counts first is how fast heat leaves the hand.",
+     "next": "Touch cloth, wood and a spoon that lay side by side."
+    },
+    {
+     "see": "If you give joules and degrees:",
+     "means": "That proves it.",
+     "next": "Find a job for which a low specific heat is good."
+    }
+   ],
+   "values": {
+    "ice water at 0 °C has about 4,200 J for each kilogram and degree; a red-hot nail only a few hundred": "Ice water at 0 °C has about 4,200 J for each kilogram and degree. A red-hot nail has only a few hundred.",
+    "both have room temperature; metal takes heat from the hand faster: that is conduction": "Both have room temperature. Metal takes heat from the hand faster, and that is conduction.",
+    "8,400 J into 1 kg of water: 2 °C; into 1 kg of glass: 10 °C": "8,400 J warm 1 kg of water by 2 °C and 1 kg of glass by 10 °C.",
+    "1 kg of water gives off 4,200 J for each degree, iron 452: water cools slowly": "1 kg of water gives off 4,200 J for each degree, iron 452. So water cools slowly.",
+    "the same sunshine; sand needs only about a fifth of the energy for each degree, and in the sea it is spread through deep, moving water": "The sunshine is the same. Sand needs only about a fifth of the energy for each degree. In the sea it spreads through deep, moving water.",
+    "A high specific heat means that a thing is hot.": "A high specific heat means that a thing is hot.",
+    "Metal feels colder than wood in the same room, so it is colder.": "Metal feels colder than wood in the same room, so it is colder.",
+    "Equal energy warms everything equally.": "Equal energy warms everything equally.",
+    "Water cools down fast, since it is cold stuff.": "Water cools down fast, since it is cold stuff.",
+    "The beach is hotter than the sea, since the sun shines more on it.": "The beach is hotter than the sea, since the sun shines more on it."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i1.why": "900 for each degree: 900 × 5 = 4,500 J.",
+  "num.i2": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i2.why": "4,200 for each degree: 4,200 × 3 = 12,600 J.",
+  "num.i3": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i3.why": "840 for each degree: 840 × 10 = 8,400 J.",
+  "num.i4": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i4.why": "128 for each degree: 128 × 20 = 2,560 J.",
+  "num.i5": "How much energy is needed for one degree? Tap one. Then tap the check mark.",
+  "num.i5.why": "4,200 × 5 = 21,000 J.",
+  "num.i6": "How much energy is needed for one degree? Tap one. Then tap the check mark.",
+  "num.i6.why": "452 × 10 = 4,520 J.",
+  "num.i7": "How much energy is needed for one degree? Tap one. Then tap the check mark.",
+  "num.i7.why": "387 × 4 = 1,548 J.",
+  "num.i8": "How much energy is needed for one degree? Tap one. Then tap the check mark.",
+  "num.i8.why": "1,700 × 2 = 3,400 J.",
+  "num.i9": "How much warmer does B get? Tap one. Then tap the check mark.",
+  "num.i9.why": "5 times as much needed for each degree: 20 ÷ 5 = 4 °C.",
+  "num.i10": "How much warmer does B get? Tap one. Then tap the check mark.",
+  "num.i10.why": "2 times as much needed for each degree: 30 ÷ 2 = 15 °C.",
+  "num.i11": "How much warmer does B get? Tap one. Then tap the check mark.",
+  "num.i11.why": "4 times as much needed for each degree: 24 ÷ 4 = 6 °C.",
+  "num.i12": "How much warmer does B get? Tap one. Then tap the check mark.",
+  "num.i12.why": "3 times as much needed for each degree: 27 ÷ 3 = 9 °C.",
+  "num.i13": "How much energy does 1 kg of it need for one degree? Tap one. Then tap the check mark.",
+  "num.i13.why": "8,000 ÷ 10 = 800 J.",
+  "num.i14": "How much energy does 1 kg of it need for one degree? Tap one. Then tap the check mark.",
+  "num.i14.why": "4,500 ÷ 5 = 900 J.",
+  "num.i15": "How much energy does 1 kg of it need for one degree? Tap one. Then tap the check mark.",
+  "num.i15.why": "16,000 ÷ 20 = 800 J.",
+  "num.i16": "How much energy does 1 kg of it need for one degree? Tap one. Then tap the check mark.",
+  "num.i16.why": "2,100 ÷ 3 = 700 J.",
+  "num.i17": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i17.why": "9,000 ÷ 900 = 10 °C.",
+  "num.i18": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i18.why": "12,600 ÷ 840 = 15 °C.",
+  "num.i19": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i19.why": "3,200 ÷ 128 = 25 °C.",
+  "num.i20": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i20.why": "5,200 ÷ 130 = 40 °C.",
+  "num.i21": "How much warmer does the larger pot get? Tap one. Then tap the check mark.",
+  "num.i21.why": "The same energy for 2 times the mass: 40 ÷ 2 = 20 °C.",
+  "num.i22": "How much warmer does the larger pot get? Tap one. Then tap the check mark.",
+  "num.i22.why": "The same energy for 3 times the mass: 30 ÷ 3 = 10 °C.",
+  "num.i23": "How much warmer does the larger pot get? Tap one. Then tap the check mark.",
+  "num.i23.why": "The same energy for 4 times the mass: 36 ÷ 4 = 9 °C.",
+  "num.i24": "How much warmer does the larger pot get? Tap one. Then tap the check mark.",
+  "num.i24.why": "The same energy for 5 times the mass: 25 ÷ 5 = 5 °C.",
+  "num.i25": "How much energy does it give off? Tap one. Then tap the check mark.",
+  "num.i25.why": "The way back gives off the same: 900 × 4 = 3,600 J.",
+  "num.i26": "How much energy does it give off? Tap one. Then tap the check mark.",
+  "num.i26.why": "The way back gives off the same: 840 × 5 = 4,200 J.",
+  "num.i27": "How much energy does it give off? Tap one. Then tap the check mark.",
+  "num.i27.why": "The way back gives off the same: 452 × 10 = 4,520 J.",
+  "num.i28": "How much energy does it give off? Tap one. Then tap the check mark.",
+  "num.i28.why": "The way back gives off the same: 235 × 20 = 4,700 J.",
+  "num.i29": "How much warmer does the sand get? Tap one. Then tap the check mark.",
+  "num.i29.why": "The sand needs 5 times less for each degree: 2 × 5 = 10 °C.",
+  "num.i30": "How much warmer does the sand get? Tap one. Then tap the check mark.",
+  "num.i30.why": "The sand needs 4 times less for each degree: 3 × 4 = 12 °C.",
+  "num.i31": "How much warmer does the sand get? Tap one. Then tap the check mark.",
+  "num.i31.why": "The sand needs 2 times less for each degree: 4 × 2 = 8 °C.",
+  "num.i32": "How much warmer does the sand get? Tap one. Then tap the check mark.",
+  "num.i32.why": "The sand needs 3 times less for each degree: 5 × 3 = 15 °C.",
+  "sh.a": "Every item has its own reason.",
+  "sh.r1": "For each degree: 10 × 0.45 = 4.5 kJ and 10 × 0.9 = 9 kJ, so the first needs less.",
+  "sh.r2": "For each degree: 10 × 0.13 = 1.3 kJ and 3 × 0.84 = 2.52 kJ, so the first needs less.",
+  "sh.r3": "For each degree: 6 × 0.24 = 1.44 kJ and 6 × 0.39 = 2.34 kJ, so the first needs less.",
+  "sh.r4": "For each degree: 4 × 0.84 = 3.36 kJ and 2 × 4.2 = 8.4 kJ, so the first needs less.",
+  "sh.r5": "For each degree: 4 × 0.39 = 1.56 kJ and 4 × 0.84 = 3.36 kJ, so the first needs less.",
+  "sh.r6": "For each degree: 6 × 2.1 = 12.6 kJ and 5 × 4.2 = 21 kJ, so the first needs less.",
+  "sh.r7": "For each degree: 1 × 0.9 = 0.9 kJ and 1 × 2.1 = 2.1 kJ, so the first needs less.",
+  "sh.r8": "For each degree: 5 × 0.45 = 2.25 kJ and 10 × 0.9 = 9 kJ, so the first needs less.",
+  "sh.r9": "For each degree: 10 × 0.84 = 8.4 kJ and 10 × 2.1 = 21 kJ, so the first needs less.",
+  "sh.r10": "For each degree: 1 × 0.39 = 0.39 kJ and 4 × 0.45 = 1.8 kJ, so the first needs less.",
+  "sh.r11": "For each degree: 1 × 0.24 = 0.24 kJ and 1 × 0.45 = 0.45 kJ, so the first needs less.",
+  "sh.b": "Every item has its own reason.",
+  "sh.r12": "For each degree: 5 × 0.9 = 4.5 kJ and 5 × 0.24 = 1.2 kJ, so the second needs less.",
+  "sh.r13": "For each degree: 10 × 0.45 = 4.5 kJ and 2 × 0.84 = 1.68 kJ, so the second needs less.",
+  "sh.r14": "For each degree: 3 × 0.45 = 1.35 kJ and 3 × 0.13 = 0.39 kJ, so the second needs less.",
+  "sh.r15": "For each degree: 6 × 0.84 = 5.04 kJ and 5 × 0.39 = 1.95 kJ, so the second needs less.",
+  "sh.r16": "For each degree: 6 × 0.84 = 5.04 kJ and 6 × 0.45 = 2.7 kJ, so the second needs less.",
+  "sh.r17": "For each degree: 4 × 4.2 = 16.8 kJ and 3 × 0.84 = 2.52 kJ, so the second needs less.",
+  "sh.r18": "For each degree: 2 × 2.1 = 4.2 kJ and 2 × 0.39 = 0.78 kJ, so the second needs less.",
+  "sh.r19": "For each degree: 2 × 0.39 = 0.78 kJ and 1 × 0.13 = 0.13 kJ, so the second needs less.",
+  "sh.r20": "For each degree: 5 × 4.2 = 21 kJ and 5 × 0.9 = 4.5 kJ, so the second needs less.",
+  "sh.r21": "For each degree: 5 × 2.1 = 10.5 kJ and 3 × 0.45 = 1.35 kJ, so the second needs less.",
+  "sh.r22": "For each degree: 5 × 0.39 = 1.95 kJ and 5 × 0.24 = 1.2 kJ, so the second needs less.",
+  "sh.e": "Every item has its own reason.",
+  "sh.r23": "For each degree: 1 × 0.39 = 0.39 kJ and 3 × 0.13 = 0.39 kJ, so both need the same.",
+  "sh.r24": "For each degree: 5 × 0.84 = 4.2 kJ and 1 × 4.2 = 4.2 kJ, so both need the same.",
+  "sh.r25": "For each degree: 5 × 0.84 = 4.2 kJ and 2 × 2.1 = 4.2 kJ, so both need the same.",
+  "sh.r26": "For each degree: 3 × 4.2 = 12.6 kJ and 6 × 2.1 = 12.6 kJ, so both need the same.",
+  "sh.r27": "For each degree: 2 × 4.2 = 8.4 kJ and 10 × 0.84 = 8.4 kJ, so both need the same.",
+  "sh.r28": "For each degree: 2 × 0.9 = 1.8 kJ and 4 × 0.45 = 1.8 kJ, so both need the same.",
+  "sh.r29": "For each degree: 2 × 0.45 = 0.9 kJ and 1 × 0.9 = 0.9 kJ, so both need the same.",
+  "sh.r30": "For each degree: 2 × 4.2 = 8.4 kJ and 4 × 2.1 = 8.4 kJ, so both need the same.",
+  "sh.r31": "For each degree: 3 × 0.9 = 2.7 kJ and 6 × 0.45 = 2.7 kJ, so both need the same.",
+  "sh.r32": "For each degree: 4 × 2.1 = 8.4 kJ and 10 × 0.84 = 8.4 kJ, so both need the same.",
+  "sh": "The same small amount of energy goes into each. Which gets warmer? Values in kJ for each kilogram and degree: water 4.2, ice 2.1, aluminum 0.9, glass 0.84. Iron 0.45, copper 0.39, silver 0.24, lead 0.13. Tap one. Then tap the check mark."
+ }
+}

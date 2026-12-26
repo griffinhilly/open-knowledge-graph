@@ -26,44 +26,76 @@ status: validated
 # Triangle Angle Sum Theorem
 
 ## Core Idea
-The sum of the interior angles of any triangle is exactly 180 degrees. This is proven by drawing a line through one vertex parallel to the opposite side and using alternate interior angles. It is one of the most fundamental theorems in Euclidean geometry, enabling us to find unknown angles in triangles and serving as the basis for the polygon angle sum formula.
+The three angles inside every triangle on flat paper add up to 180°. So when you know two of them, you can find the third: take both away from 180°. The reason is a line through one corner, parallel to the opposite side. It puts all three angles side by side on a straight line.
 
 ## How It's Best Learned
-Have students measure the angles of several triangles and observe they sum to 180. Then show the formal proof using parallel lines. Practice finding the third angle given two. Extend to problems with algebra (angles expressed as variable expressions). Connect to the idea that this theorem fails in non-Euclidean geometry.
+1. Draw a triangle, tear off its three corners and lay them side by side. They make a straight line. That is one example, not yet a proof.
+2. Draw another triangle ABC. Draw a line through A parallel to BC.
+3. Mark the angle at B. Mark its equal at A, the alternate interior angle. Do the same for the angle at C.
+4. Say why the three angles now at A make 180° together.
+5. Practice: if two angles are 50° and 60°, the third is 180 − 50 − 60 = 70 degrees.
+6. Try letters: if the angles are x, 2x and 3x, then 6x = 180, so x = 30.
+
+If you are stuck, first add the angles you know. Then subtract from 180.
 
 ## Common Misconceptions
-- Assuming it applies to all polygons (it only directly applies to triangles; polygons require decomposition into triangles).
-- Confusing interior angles with exterior angles.
-- Thinking the theorem is obvious rather than something that requires proof from the parallel postulate.
+- “I measured ten triangles, so it is proved.” Measuring shows examples. The argument with the parallel line covers all triangles.
+- “Larger triangles have larger angles.” The sum is 180° in every size.
+- “Four-sided shapes have 180° too.” They are made of two triangles, so they have 360°.
+- “A triangle can have two right angles.” Then nothing would be left for the third angle.
+- “47 + 85 = 132, so the third angle is 132°.” That is the sum of two angles. The third is 180 − 132 = 48 degrees.
 
 ## Questions
 
 ```yaml
-- question: "Two angles of a triangle measure 47° and 85°. What is the measure of the third angle?"
+- question: "Two angles of a triangle are 47° and 85°. How large is the third?"
   type: multiple-choice
-  options: ["132°", "48°", "58°", "38°"]
+  options: ["132°", "48°", "38°", "58°"]
   answer: 1
-  explanation: "The three angles must sum to 180°. So the third angle is 180° − 47° − 85° = 48°. A common error is computing 47 + 85 = 132 and stopping there — that is the sum of the two known angles, not the unknown one. Another error is subtracting from 360° instead of 180°."
+  explanation: "The two known angles make 47 + 85 = 132 degrees together. The third is what is left: 180 − 132 = 48 degrees. The sum 132° is only the two known angles."
 
-- question: "The triangle angle sum theorem is a universal geometric truth that holds in all geometries, not just Euclidean geometry."
+- question: "The sum of 180° holds on every surface, also on a globe."
   type: true-false
   answer: false
-  explanation: "The theorem depends on Euclid's parallel postulate. In spherical geometry (like the surface of a globe), the angles of a triangle sum to more than 180° — in fact, a triangle formed by two meridians and the equator can have three 90° angles, summing to 270°. In hyperbolic geometry, they sum to less than 180°. The theorem is specifically a consequence of Euclidean geometry's axioms."
+  explanation: "On a globe, go from the North Pole to the equator, a quarter of the way along it, and back. This triangle has three right angles, 270° in all. The rule of 180° is for flat surfaces."
 
-- question: "Describe the key step in the standard proof that the interior angles of a triangle sum to 180°."
+- question: "Why do the angles of a triangle add up to 180°?"
   type: short-answer
-  answer: "Draw a line through one vertex parallel to the opposite side. The two base angles of the triangle equal the alternate interior angles formed with the parallel line. Together with the vertex angle, these three angles form a straight line (180°)."
-  explanation: "This proof uses alternate interior angles (which you proved hold when two parallel lines are cut by a transversal) plus the fact that a straight line measures 180°. It shows the theorem is a consequence of the parallel postulate — not a stand-alone fact — which is why it fails in non-Euclidean geometries where alternate interior angles behave differently."
+  answer: "Draw a line through one corner, parallel to the opposite side. The other two angles appear again at that corner, as alternate interior angles. Together the three make a straight line, 180°."
+  explanation: "The argument uses no special side or angle. So it holds for every triangle on flat paper."
 ```
 
 ## Explainer
 
-The triangle angle sum theorem states that the three interior angles of any triangle — no matter what shape — always add up to exactly 180°. You may have verified this by tearing off the corners of a paper triangle and arranging them in a line, or by measuring many triangles with a protractor. But measuring confirms; it does not prove. The proof is what makes this a theorem rather than a lucky observation.
+You can tear off the three corners of a paper triangle and lay them side by side. They seem to make a straight line, which is 180°. But that is only one triangle, and paper is never exact. How can you know it for every triangle?
 
-The standard proof uses the parallel lines work you have already done. Take any triangle ABC. Draw a line through vertex A that is parallel to side BC. Now you have two parallel lines (the new line and BC) cut by transversal AB. By the alternate interior angles theorem, the angle at A between the parallel line and AB equals angle B. Similarly, cut by transversal AC, the other angle at A on the parallel line equals angle C. The three angles at vertex A — angle B (the copy), angle A itself, and angle C (the copy) — sit side by side on a straight line. A straight line measures 180°. Therefore angle A + angle B + angle C = 180°.
+Here is the argument, line by line.
 
-The practical application is immediate: if you know two angles of a triangle, you can always find the third by subtracting from 180°. Algebraic problems extend this — when angles are expressed as expressions like (2x + 10)°, you set up the equation (2x + 10) + 55 + 70 = 180 and solve. The same logic applies, just with extra algebra.
+Take any triangle ABC.
+Draw a line through A that is parallel to BC.
+The side AB crosses both parallel lines. So the angle between the new line and AB equals the angle at B. These two are called alternate interior angles.
+The side AC crosses both lines too. So the angle between the new line and AC equals the angle at C.
+Now look at corner A. Side by side lie the copy of angle B, angle A itself and the copy of angle C.
+Together they fill one side of a straight line, which is 180°.
+So A + B + C = 180°.
 
-A common mistake is applying this theorem to other polygons directly. It holds for triangles only. For a quadrilateral, pentagon, or n-gon, you need the polygon angle sum formula, which is derived by dividing the polygon into triangles and applying the triangle theorem to each one. A quadrilateral splits into 2 triangles (sum = 360°), a pentagon into 3 (sum = 540°), and so on. The triangle theorem is the engine; the polygon formula is derived from it.
+Nothing special about the triangle was used. It could be thin, wide, tiny or huge. That is why the rule holds for every triangle on flat paper.
 
-One deeper point: this theorem feels obvious, but it is actually non-trivial. It fails in non-Euclidean geometries. On the surface of a sphere, a triangle formed by two longitude lines and the equator can have three 90° angles — a sum of 270°. This is not a contradiction; it reflects the fact that curved surfaces obey different geometric rules. The theorem's dependence on the parallel postulate is what makes Euclidean geometry special — and what makes alternative geometries possible.
+Now use it. A triangle has angles of x, 40° and 2x + 20 degrees. What are they?
+
+All three make 180:
+x + 40 + 2x + 20 = 180
+Collect the letters and the numbers:
+3x + 60 = 180
+Take 60 from both sides:
+3x = 120
+Divide by 3:
+x = 40
+The angles are 40°, 40° and 100°, since 2 × 40 + 20 = 100.
+Check: 40 + 40 + 100 = 180.
+
+The sum tells you more. At most one angle can be 90° or more. Two such angles would use up the whole sum. The largest angle is at least 60°. If all three were smaller, they could not reach 180°.
+
+Three angles fix the shape, but not the size. A small triangle and a huge one can both have angles of 50°, 60° and 70°.
+
+One limit is worth knowing. The rule belongs to flat surfaces. On a globe there is a triangle with three right angles, so its angles make 270°.

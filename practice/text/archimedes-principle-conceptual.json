@@ -1,0 +1,267 @@
+{
+ "title": "Archimedes’ principle",
+ "intro": "You are learning how hard water or air pushes a thing up. You calculate it, predict it and test claims about floating.",
+ "errors": {
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Each liter pushed aside adds 10 N, or carries 1 kg."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "forgets-g": {
+   "means": "You may have given the liters or kilograms where newtons are asked.",
+   "next": "Multiply by 10 to get newtons."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "mixes-kg-and-newtons": {
+   "means": "You may have turned kilograms into newtons on the way to liters.",
+   "next": "Keep to one unit: 1 liter of water has 1 kg."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Ask how much water must be pushed aside, spread over the base."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given what is left, not the part that was asked.",
+   "next": "Say in words which of the two parts the question wants."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "lets-depth-count": {
+   "means": "You may think the push changes with depth.",
+   "next": "Ask how much water is pushed aside. It is the same."
+  },
+  "forgets-its-own-mass": {
+   "means": "You may have left out the mass of the raft itself.",
+   "next": "The water carries raft and load together."
+  },
+  "uses-water-numbers": {
+   "means": "You may have used 10 newtons, the number for a liter of water.",
+   "next": "Air is pushed aside here, and it is given per cubic meter."
+  },
+  "bu-as-u": {
+   "means": "Adding something or going deeper can seem to mean more push.",
+   "next": "Ask whether more fluid, or a heavier fluid, is pushed aside."
+  },
+  "bu-as-s": {
+   "means": "It can seem that nothing happens to the thing itself.",
+   "next": "Compare the fluid pushed aside before and after."
+  },
+  "bu-as-d": {
+   "means": "Taking something away or rising can seem to mean less push.",
+   "next": "Ask whether less fluid, or a lighter fluid, is pushed aside."
+  }
+ },
+ "tasks": {
+  "water-pushed-aside": {
+   "title": "Push, load and depth",
+   "about": "This checks that you can work out a push from water or air, a load or a depth."
+  },
+  "how-deep-it-sits": {
+   "title": "How deep it sits",
+   "about": "x is the mass of a loaded box in hundreds of grams. y is how deep it sits in the water, in millimeters. The box has straight walls, so y grows in step with x. Type the number only."
+  },
+  "more-push-or-not": {
+   "title": "More push, less push?",
+   "about": "This checks that you can tell what changes the upward push of water or air."
+  },
+  "mark-the-box": {
+   "title": "Mark the box",
+   "materials": "a light plastic box with straight walls, about 10 cm by 10 cm; a tub with cold water; a ruler; a pen that writes on plastic, or tape; coins, or water measured by the milliliter (1 ml = 1 g)",
+   "setup": "Measure the inside of the bottom: length × width in square centimeters.\nFloat the empty box and mark the water line on its side.\nThe load is {m}.",
+   "say": "1. Predict how much deeper it sits: grams ÷ square centimeters of the base. 100 g on 100 cm² gives 1 cm.\n2. Load the box slowly, mark the new line and measure.\n3. Compare with your prediction.\n4. How much water did the load push aside? As many grams as you put in.\n5. Then think: {q}",
+   "watch": [
+    {
+     "see": "If your prediction is a little off:",
+     "means": "The walls may lean or be thick, or the box tips.",
+     "next": "Measure on all four sides and take the mean."
+    },
+    {
+     "see": "If you say the box floats because it is light:",
+     "means": "A heavy ship floats too.",
+     "next": "Ask how much water it can push aside."
+    },
+    {
+     "see": "If grams of load and grams of water agree:",
+     "means": "That is the law of floating.",
+     "next": "Ask what the same load does in a box with half the base."
+    }
+   ],
+   "safety": "Use cold water, about 10 cm deep, on a table or in a sink. Empty the tub right after and wipe up spills. A small child is never left alone near water. Coins are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "100 g, all in one corner": "100 g, all in one corner",
+    "how deep would it be with 100 g?": "How deep would it sit with 100 g?",
+    "what if the box had twice the base?": "What if the box had twice the base?",
+    "at what load does water come over the rim?": "At what load does water come over the rim?",
+    "how much more would salt water carry?": "Would salt water carry more, and why?",
+    "does the mean depth change when the box leans?": "Does the mean depth change when the box leans?",
+    "50 g": "50 g",
+    "100 g": "100 g",
+    "150 g": "150 g",
+    "200 g": "200 g"
+   }
+  },
+  "mend-the-floating-claim": {
+   "title": "Mend the floating claim",
+   "materials": "paper and pencil; 1 liter of water weighs 10 N",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word is wrong or missing?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write the claim anew, so that it always holds.\n5. Draw the thing with two arrows: its weight and the push of the water.",
+   "watch": [
+    {
+     "see": "If you only use the words “light” or “heavy”:",
+     "means": "Two forces must be compared.",
+     "next": "Ask how many liters are pushed aside."
+    },
+    {
+     "see": "If you think the push depends on the material:",
+     "means": "The water does not know what is inside.",
+     "next": "Compare two boxes of one size, one empty and one full."
+    },
+    {
+     "see": "If you use the water pushed aside:",
+     "means": "This decides every case.",
+     "next": "Explain a submarine in two sentences."
+    }
+   ],
+   "values": {
+    "a log of 200 kg floats, a grain of sand sinks; the water that can be pushed aside decides": "A log of 200 kg floats, and a grain of sand sinks. The water that can be pushed aside decides.",
+    "fully under water, 2 liters are pushed up with 2 × 10 = 20 N at 1 m and at 10 m": "Fully under water, 2 liters are pushed up with 2 × 10 = 20 N, at 1 m and at 10 m.",
+    "its weight is all there; the water carries it: 50 N down, 50 N up": "Its weight is all there. The water carries it: 50 N down and 50 N up.",
+    "the same volume, the same push; the iron ball weighs more, so it sinks": "Same volume, same push. The iron ball weighs more, so it sinks.",
+    "depth does not matter as long as it does not touch the bottom; it must push aside its own weight": "Depth does not matter while the ship stays off the bottom. It must push aside its own weight.",
+    "Heavy things sink, light things float.": "Heavy things sink, light things float.",
+    "The deeper it sinks, the harder the water pushes it up.": "The deeper it sinks, the harder the water pushes it up.",
+    "A floating thing has no weight.": "A floating thing has no weight.",
+    "Under water a solid iron ball is pushed up harder than a wooden one of the same size.": "Under water a solid iron ball is pushed up harder than a wooden one of the same size.",
+    "There must be a lot of water under a ship to carry it.": "There must be a lot of water under a ship to carry it."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How hard does the water push it up? Tap one. Then tap the check mark.",
+  "num.i1.why": "It pushes 2 liters aside, so 2 × 10 = 20 N.",
+  "num.i2": "How hard does the water push it up? Tap one. Then tap the check mark.",
+  "num.i2.why": "It pushes 0.3 liters aside, so 0.3 × 10 = 3 N.",
+  "num.i3": "How hard does the water push it up? Tap one. Then tap the check mark.",
+  "num.i3.why": "It pushes 5 liters aside, so 5 × 10 = 50 N.",
+  "num.i4": "How hard does the water push it up? Tap one. Then tap the check mark.",
+  "num.i4.why": "It pushes 1.5 liters aside, so 1.5 × 10 = 15 N.",
+  "num.i5": "How much does it seem to weigh under water? Tap one. Then tap the check mark.",
+  "num.i5.why": "The water pushes up with 1 × 10 = 10 N. Then 26 − 10 = 16 N.",
+  "num.i6": "How much does it seem to weigh under water? Tap one. Then tap the check mark.",
+  "num.i6.why": "The water pushes up with 2 × 10 = 20 N. Then 50 − 20 = 30 N.",
+  "num.i7": "How much does it seem to weigh under water? Tap one. Then tap the check mark.",
+  "num.i7.why": "The water pushes up with 0.4 × 10 = 4 N. Then 12 − 4 = 8 N.",
+  "num.i8": "How much does it seem to weigh under water? Tap one. Then tap the check mark.",
+  "num.i8.why": "The water pushes up with 3 × 10 = 30 N. Then 80 − 30 = 50 N.",
+  "num.i9": "How much water does it push aside? Tap one. Then tap the check mark.",
+  "num.i9.why": "A floating boat pushes aside its own mass of water: 200 kg, so 200 liters.",
+  "num.i10": "How much water does it push aside? Tap one. Then tap the check mark.",
+  "num.i10.why": "A floating boat pushes aside its own mass of water: 45 kg, so 45 liters.",
+  "num.i11": "How much water does it push aside? Tap one. Then tap the check mark.",
+  "num.i11.why": "A floating boat pushes aside its own mass of water: 900 kg, so 900 liters.",
+  "num.i12": "How much water does it push aside? Tap one. Then tap the check mark.",
+  "num.i12.why": "A floating boat pushes aside its own mass of water: 80 kg, so 80 liters.",
+  "num.i13": "How deep does it sit in the water? Tap one. Then tap the check mark.",
+  "num.i13.why": "It must push aside 300 cm³ of water, so 300 ÷ 100 = 3 cm.",
+  "num.i14": "How deep does it sit in the water? Tap one. Then tap the check mark.",
+  "num.i14.why": "It must push aside 120 cm³ of water, so 120 ÷ 40 = 3 cm.",
+  "num.i15": "How deep does it sit in the water? Tap one. Then tap the check mark.",
+  "num.i15.why": "It must push aside 500 cm³ of water, so 500 ÷ 200 = 2.5 cm.",
+  "num.i16": "How deep does it sit in the water? Tap one. Then tap the check mark.",
+  "num.i16.why": "It must push aside 90 cm³ of water, so 90 ÷ 60 = 1.5 cm.",
+  "num.i17": "How hard does the water push up? Tap one. Then tap the check mark.",
+  "num.i17.why": "The water carries the difference: 4 − 3.5 = 0.5 N.",
+  "num.i18": "How hard does the water push up? Tap one. Then tap the check mark.",
+  "num.i18.why": "The water carries the difference: 0.9 − 0.8 = 0.1 N.",
+  "num.i19": "How hard does the water push up? Tap one. Then tap the check mark.",
+  "num.i19.why": "The water carries the difference: 6 − 4 = 2 N.",
+  "num.i20": "How hard does the water push up? Tap one. Then tap the check mark.",
+  "num.i20.why": "The water carries the difference: 2.5 − 2.2 = 0.3 N.",
+  "num.i21": "How hard is it pushed up there? Tap one. Then tap the check mark.",
+  "num.i21.why": "The volume is the same, so the same water is pushed aside: 15 N.",
+  "num.i22": "How hard is it pushed up there? Tap one. Then tap the check mark.",
+  "num.i22.why": "The volume is the same, so the same water is pushed aside: 40 N.",
+  "num.i23": "How hard is it pushed up there? Tap one. Then tap the check mark.",
+  "num.i23.why": "The volume is the same, so the same water is pushed aside: 6 N.",
+  "num.i24": "How hard is it pushed up there? Tap one. Then tap the check mark.",
+  "num.i24.why": "The volume is the same, so the same water is pushed aside: 25 N.",
+  "num.i25": "How much can it carry at most? Tap one. Then tap the check mark.",
+  "num.i25.why": "300 liters carry 300 kg in all. So 300 − 60 = 240 kg.",
+  "num.i26": "How much can it carry at most? Tap one. Then tap the check mark.",
+  "num.i26.why": "120 liters carry 120 kg in all. So 120 − 45 = 75 kg.",
+  "num.i27": "How much can it carry at most? Tap one. Then tap the check mark.",
+  "num.i27.why": "80 liters carry 80 kg in all. So 80 − 15 = 65 kg.",
+  "num.i28": "How much can it carry at most? Tap one. Then tap the check mark.",
+  "num.i28.why": "500 liters carry 500 kg in all. So 500 − 120 = 380 kg.",
+  "num.i29": "How hard does the air push it up? Tap one. Then tap the check mark.",
+  "num.i29.why": "Air pushes too: 30 × 12 = 360 N.",
+  "num.i30": "How hard does the air push it up? Tap one. Then tap the check mark.",
+  "num.i30.why": "Air pushes too: 500 × 12 = 6,000 N.",
+  "num.i31": "How hard does the air push it up? Tap one. Then tap the check mark.",
+  "num.i31.why": "Air pushes too: 4 × 12 = 48 N.",
+  "num.i32": "How hard does the air push it up? Tap one. Then tap the check mark.",
+  "num.i32.why": "Air pushes too: 100 × 12 = 1,200 N.",
+  "bu.u": "Every item has its own reason.",
+  "bu.r1": "More of the ball is under water, so more water is pushed aside.",
+  "bu.r2": "The ferry sinks in a little and pushes more water aside.",
+  "bu.r3": "The larger bottle has more volume, so it pushes more water aside.",
+  "bu.r4": "Water pushes far harder than air, since it weighs far more per liter.",
+  "bu.r5": "The vest gains volume, but the mass hardly changes.",
+  "bu.r6": "The same liters of salt water weigh more than fresh water.",
+  "bu.r7": "The boat has more mass, so it must push more water aside.",
+  "bu.r8": "More of the body is in the water.",
+  "bu.r9": "The bowl shape pushes much more water aside than the lump did.",
+  "bu.r10": "The board sinks in until the push carries board and person.",
+  "bu.s": "Every item has its own reason.",
+  "bu.r11": "The volume stays the same, and so does the kind of water.",
+  "bu.r12": "The log still pushes aside its own weight of water.",
+  "bu.r13": "Turning the brick does not change its volume.",
+  "bu.r14": "The weight stays the same, so the same water is pushed aside.",
+  "bu.r15": "The volume counts for the push, not the weight.",
+  "bu.r16": "The cup gets the same push at every place in the tub.",
+  "bu.r17": "It floats a little higher, but the push still equals its weight.",
+  "bu.r18": "The stone pushes aside just as much water as before.",
+  "bu.r19": "The load is the same, only laid out differently.",
+  "bu.r20": "Nothing about the stone or the water has changed.",
+  "bu.d": "Every item has its own reason.",
+  "bu.r21": "Less of the stone is in the water.",
+  "bu.r22": "The barge rises and pushes less water aside.",
+  "bu.r23": "The balloon has less volume, so it pushes less water aside.",
+  "bu.r24": "Less and less of the body is in the water.",
+  "bu.r25": "There is less ice to carry, so less water is pushed aside.",
+  "bu.r26": "It is lighter now, so less of it is under water.",
+  "bu.r27": "The dry log weighs less, so it pushes less water aside.",
+  "bu.r28": "The bowl carries less, so it pushes less water aside.",
+  "bu.r29": "The same liters of fresh water weigh less than salt water.",
+  "bu.r30": "The pier carries less load, so less water is pushed aside.",
+  "bu": "What happens to the upward push of the fluid on the thing? Tap one. Then tap the check mark."
+ }
+}

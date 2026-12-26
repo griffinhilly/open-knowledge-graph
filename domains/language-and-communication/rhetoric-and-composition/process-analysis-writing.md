@@ -26,69 +26,89 @@ status: validated
 # Process Analysis Writing
 
 ## Core Idea
-Process analysis explains how something is done or how something happens, step by step. Composition textbooks distinguish two kinds: directive (or instructional) process writing tells readers how to perform a task, while informative (or explanatory) process writing explains how a process works or worked, such as how a bill becomes law or how a volcano erupts. Both depend on clear order, complete steps, and attention to what the reader already knows. A strong process essay also explains why steps matter, not only what they are.
+A process text answers “How?” There are two kinds. Directions help you do something, and an explanation helps you understand how it happens. Both need the right order, no missing step and a word on why. In directions, a warning stands before the step where things can go wrong.
 
 ## How It's Best Learned
-Have students write instructions for a simple task, then hand them to a partner who follows them literally; gaps and ambiguities show up at once. Contrast a recipe with an explanation of how bread rises to show the directive and informative forms. Require a list of needed materials, warnings at the point of risk, and transitions that mark sequence. Ask students to add the "why" behind one or two key steps.
+1. Decide: should your reader do it or understand it?
+2. Write the start and the end.
+3. Fill in the steps, with one action or event each.
+4. In directions, name what is needed before step one.
+5. Add a reason where a reader might skip a step.
+6. Put each warning before its step.
+7. Say how one can tell that it worked.
+8. Test it: a partner follows your words exactly while you keep silent. Alone, try it another day and do only what is written.
+
+If you are stuck on an explanation, write “because” between two stages. If nothing fits, a stage is missing.
+
+Choose harmless things, such as folding, drawing or tying.
 
 ## Common Misconceptions
-- Process writing is just a numbered list. (A list may work for simple instructions, but a process essay also gives context, reasons for steps, and warnings, which a bare list leaves out.)
-- Writers can skip steps that seem obvious. (Steps obvious to an expert are often the ones a beginner misses; the intended reader decides what must be included.)
-- Process analysis only gives instructions. (Informative process analysis explains processes the reader will never perform, such as photosynthesis or an election count.)
+- “A process text is a numbered list.” The numbers give the order; the reader also needs reasons, warnings and a sign that it worked.
+- “Obvious steps can go.” Obvious to whom? The reader decides.
+- “It always tells you what to do.” An explanation of how a puddle dries tells nobody to do anything.
+- “Warnings belong at the end.” There they come too late.
+- “‘Then’ explains the link.” It gives only the order; “because” gives the cause.
 
 ## Questions
 
 ```yaml
-- question: "Which topic calls for informative (explanatory) process analysis rather than directive process analysis?"
+- question: "Which subject calls for an explanation and not for directions?"
   type: multiple-choice
   options:
-    - "How to change a flat tire"
-    - "How to make pancakes"
-    - "How the human heart pumps blood"
-    - "How to set up an email account"
+    - "how to fold a paper boat"
+    - "how to tie a bow around a box"
+    - "how a puddle dries in the sun"
+    - "how to find a word in a dictionary"
   answer: 2
-  explanation: "Readers do not perform the heart's pumping; they want to understand how it works. That is informative process analysis. The other topics give the reader steps to follow, which is directive process writing."
+  explanation: "Nobody has to do anything to the puddle. The reader wants to know what happens to the water."
 
-- question: "A student's instructions for planting a tree say: 'Dig a hole. Put the tree in. Fill the hole.' What is the main weakness?"
+- question: "“Wait a bit, then take off the tape.” What is the main trouble?"
   type: multiple-choice
   options:
-    - "The steps are in the wrong order"
-    - "The steps lack the detail and reasons a beginner needs, such as how deep to dig and why to loosen the roots"
-    - "The writing is too formal"
-    - "Process writing should not use commands"
+    - "It should be printed at the very end."
+    - "A beginner cannot tell how long to wait."
+    - "Directions must not contain orders."
+    - "The two actions are in the wrong order."
   answer: 1
-  explanation: "The order is correct, but the steps are too thin for a novice. Good process writing anticipates what the reader does not know: measurements, materials, warnings, and the purpose of key steps."
+  explanation: "“Until the paint no longer feels sticky” can be checked. “A bit” cannot."
 
-- question: "In directive process writing, warnings should be collected in a section at the end so they do not interrupt the steps."
+- question: "Warnings can be collected at the end of the directions so that they do not disturb the reader."
   type: true-false
   answer: false
-  explanation: "Warnings belong before or at the step where the risk occurs. A reader following the steps may not reach a warning placed at the end until it is too late."
+  explanation: "A reader who follows the steps gets there too late. A warning stands before its step."
 
-- question: "Why is testing instructions by having someone follow them exactly a useful revision strategy?"
+- question: "Your tester puts the lid on upside down. What does that tell you, and what do you write?"
   type: short-answer
-  answer: "The tester does only what the words say, so missing steps, vague terms, and unstated assumptions become visible. The writer can then add or clarify those parts for a real reader."
-  explanation: "Writers tend to fill gaps from their own knowledge without noticing. A literal reader exposes the gaps that the writer's expertise hides."
+  answer: "The text did not say which side is up. For example: “Put the lid on with the red dot on top.”"
+  explanation: "The tester did what the words allowed. A mark that can be seen helps more than “the right way.”"
 ```
 
 ## Explainer
 
-Process analysis answers the question "How?" It shows how to do something or how something happens. It is one of the classic patterns of development taught in composition courses, alongside narration, comparison, and cause and effect.
+“How do you get to the lake?” and “How did the lake get here?” both ask how. Only one person wants to walk.
 
-There are two kinds.
+So there are two kinds of process text. Directions, called directive, help you do something. Explanations, called informative, help you understand what happens.
 
-**Directive process writing** gives instructions. The reader is meant to follow along: how to jump-start a car, how to cite a source in APA style, how to brew tea. It often uses the imperative mood ("Remove the cap") and the second person.
+Sentences in such a text have four jobs. Think of folding a paper airplane. A step: “Fold the paper in half.” A reason: “The fold makes the wing stiff.” A warning: “Do not press the fold yet.” A sign: “The corners lie on each other.”
 
-**Informative process writing** explains a process the reader will usually watch or study rather than perform: how a hurricane forms, how the Electoral College selects a president, how a vaccine trains the immune system. It is usually written in the third person and the indicative mood ("The warm air rises").
+Here is an explanation from start to end. How does a path appear across a lawn?
 
-Both kinds share a set of demands.
+The start is a lawn, and the end is a bare path.
 
-1. **Know the reader.** A guide to changing oil for a mechanic and one for a new driver contain different steps. Decide what your reader already knows and what they need.
-2. **List what is needed.** For directive writing, name the tools, ingredients, or materials before the steps begin.
-3. **Order the steps clearly.** Most processes are chronological. Transitions such as "first," "next," "after the glue dries," and "finally" help the reader track where they are.
-4. **Group small steps into stages.** Twenty tiny steps are hard to follow. Grouping them into three or four stages ("preparing," "assembling," "testing") gives the reader a map.
-5. **Explain why.** Telling readers that they should let dough rest "so the gluten relaxes" helps them understand the step and avoid skipping it.
-6. **Warn at the right moment.** Place a caution before the step where the danger or common mistake occurs.
+Stage 1: Somebody takes the short way.
 
-A process essay usually opens by naming the process and why it matters, then moves through the stages, and closes by describing the finished result or the significance of the process.
+Stage 2: The grass is bent there. Because of this, the next person sees the way and takes it.
 
-The simplest test of a process paper is a reader. Hand your draft to someone who does not know the process and ask them to follow it exactly. Wherever they hesitate or go wrong, your text needs more detail or a clearer word. That test turns an abstract goal, clarity, into something you can observe and fix.
+Stage 3: Many feet press the soil hard. This makes it hard for new grass to grow.
+
+Stage 4: There is a path.
+
+Now cross out any “then.” The causes still hold the stages together.
+
+In directions, list the things first. Give one action per step, in exact words such as “toward the red dot” instead of “left.” Put each warning before the step it belongs to.
+
+Test your directions with a helper who does only what you wrote, while you keep silent. Alone, try them again another day.
+
+Words such as “a bit,” “soon” and “as usual” stop a beginner. Say how long, how far or what to look for. If you have many small steps, group them into three or four stages with names.
+
+Whatever you had to say aloud is what your page lacks.

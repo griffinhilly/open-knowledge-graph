@@ -1,0 +1,188 @@
+{
+ "title": "Where does the reason lie?",
+ "intro": "You are learning two kinds of motivation: a reason in the doing itself, and a reason outside it.",
+ "errors": {
+  "why-as-i": {
+   "means": "You chose “in the doing itself” where it does not fit. Many people may enjoy the activity.",
+   "next": "Go by this person’s words, not by the activity."
+  },
+  "why-as-x": {
+   "means": "You chose “outside the doing” where it does not fit. Money, grades or other people may occur in the text.",
+   "next": "Ask: are they the reason, or only there as well?"
+  },
+  "why-as-b": {
+   "means": "You chose “in both” where it does not fit. One can imagine a second reason.",
+   "next": "Count only the reasons that the text names."
+  },
+  "shows-more": {
+   "means": "You concluded more than is there. A study or a case can sound like a rule for all.",
+   "next": "Look for words such as “always” or “never.” Does the text support them?"
+  },
+  "shows-off": {
+   "means": "You chose something beside the point. It may be true or possible, but it does not answer the question.",
+   "next": "Read the question again. What was compared with what?"
+  }
+ },
+ "tasks": {
+  "where-is-the-reason": {
+   "title": "Where is the reason?",
+   "about": "This checks that you can say whether a reason lies in the doing, outside it or in both."
+  },
+  "what-does-the-study-show": {
+   "title": "What does it show?",
+   "about": "This checks that you can say what a study or a case shows and what it does not."
+  },
+  "mend-the-reward-plan": {
+   "title": "Mend the reward plan",
+   "materials": "paper and pencil",
+   "setup": "A plan with a reward:\n{p}",
+   "say": "Did the people like doing it before?\nWhat exactly is rewarded, and what will they therefore pay attention to? Compare: {k}.\nMend the plan. Change what is rewarded, or when, or leave the reward out.\nThen compare: {i}.\nHow would you notice after a month that your plan is better?",
+   "watch": [
+    {
+     "see": "If you say that rewards are always bad:",
+     "means": "The studies do not show that.",
+     "next": "Think of a task that nobody likes."
+    },
+    {
+     "see": "If your plan rewards something that is easy to count:",
+     "means": "Then people will count.",
+     "next": "Ask what falls behind because of that."
+    },
+    {
+     "see": "If you praise the person, as in “You are so clever”:",
+     "means": "It says nothing about the work.",
+     "next": "Name one thing that worked, and what it does."
+    }
+   ],
+   "safety": "Nobody has to write or say anything of their own. An invented person does just as well."
+  },
+  "three-reasons-for-a-dull-task": {
+   "title": "Reasons for a dull task",
+   "materials": "paper and pencil",
+   "setup": "A dull task:\n{t}",
+   "say": "Write down honestly what is dull about it.\nFind a reason inside. How could the doing become a little more interesting? An idea: {a}.\nFind a reason outside that is your own. Ask: {o}\nWhat may you decide yourself: when, where, with whom, in which order?\nWrite a plan of five lines, with a point at which you stop and are done.\nTry it with a small task of your own if you like, and note what worked.",
+   "watch": [
+    {
+     "see": "If you find no reason at all:",
+     "means": "Some tasks are simply dull.",
+     "next": "Then make it short: a fixed time, some music, and done."
+    },
+    {
+     "see": "If your reason is “or else there will be trouble”:",
+     "means": "That is a real reason too.",
+     "next": "Look for a second one that is yours."
+    },
+    {
+     "see": "If nothing has been fun for weeks, not even what you used to love:",
+     "means": "That is no lack of will.",
+     "next": "Tell a parent, a doctor or a school counselor now. In the US you can also call or text 988, day or night."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "Nobody has to write or say anything of their own. An invented person does just as well."
+  }
+ },
+ "lines": {
+  "why": "Why does the person do it? Where does the reason lie? Tap one. Then tap the check mark.",
+  "why.w1": "The prize is gone, and he goes on.",
+  "why.w2": "The mixing holds her, and nothing else is named.",
+  "why.w3": "Nobody gains anything from it, and he enjoys the work.",
+  "why.w4": "The words are the reason.",
+  "why.w5": "No audience, no gain, a longer way.",
+  "why.w6": "The money is there. He says it is not the reason.",
+  "why.w7": "The quiet comes in the running itself.",
+  "why.w8": "The duty was done with leaf one.",
+  "why.w9": "Humming needs no aim, and neither does this.",
+  "why.w10": "Nothing will be left, and they build.",
+  "why.w11": "The question itself drives him.",
+  "why.w12": "The test he avoids is the reason.",
+  "why.w13": "The singing is not what keeps her.",
+  "why.w14": "He waits for the end and the money.",
+  "why.w15": "It is about the victory over him.",
+  "why.w16": "The sticker counts, the story does not.",
+  "why.w17": "The visit is the reason.",
+  "why.w18": "He does it for the joy of another person.",
+  "why.w19": "She wants the effect, not the taking.",
+  "why.w20": "The reason lies in fall.",
+  "why.w21": "He avoids a cost.",
+  "why.w22": "The aim is outside the learning. It is his own aim all the same.",
+  "why.w23": "Smell and money are both named.",
+  "why.w24": "He names both himself.",
+  "why.w25": "The sale and her curiosity.",
+  "why.w26": "Points and riddles both draw her.",
+  "why.w27": "One reason looks to others, one lies in the writing.",
+  "why.w28": "The wedding is one reason, the slow part the other.",
+  "why.w29": "He takes the money and likes the walk.",
+  "why.w30": "She gives two reasons in one sentence.",
+  "why.w31": "Help and the search for words.",
+  "why.w32": "A duty and a game.",
+  "why.w33": "He wants to sell, and he likes to look.",
+  "why.i": "In the doing itself.",
+  "why.x": "In something that comes with it or after it.",
+  "why.b": "In both; the text names two reasons.",
+  "shows.i1": "What does that show? Tap one. Then tap the check mark.",
+  "shows.i1.why": "It shows that it can happen, with something they already liked.",
+  "shows.i2": "Why was there a group with a surprise award? Tap one. Then tap the check mark.",
+  "shows.i2.why": "The surprise did no harm. So it was not the award in itself.",
+  "shows.i3": "Why was there a group without any award? Tap one. Then tap the check mark.",
+  "shows.i3.why": "Without it nobody could say whether the others drew less than usual.",
+  "shows.i4": "What follows for you at 13? Tap one. Then tap the check mark.",
+  "shows.i4.why": "Therefore other researchers have tested older people too.",
+  "shows.i5": "Why is that stronger than one study? Tap one. Then tap the check mark.",
+  "shows.i5.why": "With 128 studies one odd result weighs less.",
+  "shows.i6": "Which sentence fits that best? Tap one. Then tap the check mark.",
+  "shows.i6.why": "It names something in the work. The five dollars are a promise, and “the best” judges the person.",
+  "shows.i7": "How does that go with the Stanford study? Tap one. Then tap the check mark.",
+  "shows.i7.why": "The two findings are about different cases: what one likes already, and what one finds dull.",
+  "shows.i8": "What does “tends to” mean here? Tap one. Then tap the check mark.",
+  "shows.i8.why": "An average says nothing certain about one person.",
+  "shows.i9": "What has the blog overlooked? Tap one. Then tap the check mark.",
+  "shows.i9.why": "That group had an award too, and went on drawing.",
+  "shows.i10": "What can one see from the outside? Tap one. Then tap the check mark.",
+  "shows.i10.why": "The same half hour can have different reasons. One has to ask.",
+  "shows.i11": "What could happen, according to the studies? Tap one. Then tap the check mark.",
+  "shows.i11.why": "It can happen, it need not. She could ask herself now and then if she would still bake without it.",
+  "shows.i12": "Is his interest in danger? Tap one. Then tap the check mark.",
+  "shows.i12.why": "With dull tasks there is little to lose. Rewards can help to begin.",
+  "shows.i13": "What has the reward changed? Tap one. Then tap the check mark.",
+  "shows.i13.why": "The number counts, and so the thin books win.",
+  "shows.i14": "What is the mistake in the plan? Tap one. Then tap the check mark.",
+  "shows.i14.why": "What is not rewarded falls behind: the pass, the defense.",
+  "shows.i15": "What is true of her reason? Tap one. Then tap the check mark.",
+  "shows.i15.why": "A reason need not lie in the doing to be a good and lasting one.",
+  "shows.i16": "What is wrong with that? Tap one. Then tap the check mark.",
+  "shows.i16.why": "He says himself that he would swim without it.",
+  "shows.i17": "What does her case show? Tap one. Then tap the check mark.",
+  "shows.i17.why": "One case shows that it is possible, and not that it is always so.",
+  "shows.i18": "What is missing? Tap one. Then tap the check mark.",
+  "shows.i18.why": "Without a comparison she cannot tell what the stickers have done. And who hates reading has no love of it to lose.",
+  "shows.i19": "What should one look at first? Tap one. Then tap the check mark.",
+  "shows.i19.why": "Those who are tired, ill or worried find most things hard. If nothing has been fun for weeks, that is a reason to talk to a grown-up or a doctor now.",
+  "shows.i20": "What is the best step? Tap one. Then tap the check mark.",
+  "shows.i20.why": "If joy stays away for weeks, it is about more than motivation. Tell a grown-up now, and let a doctor look at it. In the US one can also call or text 988, day or night.",
+  "shows.i21": "What is this? Tap one. Then tap the check mark.",
+  "shows.i21.why": "Whoever offers a child money for pictures wants to do harm. Send nothing, block and tell a grown-up now. It is never the child’s fault. In the US: 1-800-843-5678.",
+  "shows.i22": "What did the payment reward? Tap one. Then tap the check mark.",
+  "shows.i22.why": "It paid for each idea, so many came. Nobody paid for good ones.",
+  "shows.i23": "What does the second one add, which can feed interest? Tap one. Then tap the check mark.",
+  "shows.i23.why": "Being able to choose is one of the things that let people make a task their own.",
+  "shows.i24": "What has the classmate done? Tap one. Then tap the check mark.",
+  "shows.i24.why": "Eli named two.",
+  "shows.i25": "What can one not tell from it? Tap one. Then tap the check mark.",
+  "shows.i25.why": "Joy may lead to better grades, or good grades to joy, or both have another cause.",
+  "shows.i26": "Which group of the Stanford study is that like? Tap one. Then tap the check mark.",
+  "shows.i26.why": "She did not paint for the prize. In the study such an award did no harm.",
+  "shows.i27": "What may have happened? Tap one. Then tap the check mark.",
+  "shows.i27.why": "It fits the studies. To be certain one would have to know what he would do without the money.",
+  "shows.i28": "How could she find out? Tap one. Then tap the check mark.",
+  "shows.i28.why": "She takes one of the reasons away and watches what remains.",
+  "shows.i29": "Which case speaks against it? Tap one. Then tap the check mark.",
+  "shows.i29.why": "Even with things one loves there are days on which one has to push oneself. The baker does not contradict the poster, and the boy does not love rowing.",
+  "shows.i30": "What may lie behind this? Tap one. Then tap the check mark.",
+  "shows.i30.why": "The money gives the same work another meaning. Before that it was a gift."
+ }
+}

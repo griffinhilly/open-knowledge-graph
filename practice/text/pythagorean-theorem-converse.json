@@ -1,0 +1,224 @@
+{
+ "title": "The converse of the Pythagorean theorem",
+ "intro": "You are learning to test with three side lengths whether a triangle has a right angle.",
+ "errors": {
+  "mixes-up-acute-and-obtuse": {
+   "means": "You turned the comparison around. A wider angle makes the longest side longer.",
+   "next": "Compare the largest square with the sum of the other two again."
+  },
+  "forgets-to-check-that-it-is-a-triangle": {
+   "means": "You named an angle type for sides that cannot close.",
+   "next": "Add the two shorter sides first and compare with the longest."
+  },
+  "turns-the-theorem-round": {
+   "means": "You swapped a sentence with its converse, the one with its two parts exchanged.",
+   "next": "Say what is given and what is to be shown."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "looks-only-at-the-first-numbers": {
+   "means": "You judged by the sides without squaring them.",
+   "next": "Work out all three squares, then compare."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took a measured value for an exact one.",
+   "next": "Ask how exactly a measuring tape can show the length."
+  },
+  "thinks-adding-keeps-the-shape": {
+   "means": "Multiplying all sides keeps the shape. Adding the same length does not.",
+   "next": "Square the new sides and compare."
+  },
+  "mixes-up-converse-and-inverse": {
+   "means": "You said “not” to both parts. The converse only lets the two parts change places.",
+   "next": "Say which part now stands after “if”."
+  },
+  "mixes-up-two-proofs": {
+   "means": "That step belongs to the other direction of the proof.",
+   "next": "Say what is given here: the angle or the sides."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "uses-what-is-to-be-shown": {
+   "means": "You used the very fact that the proof has to show.",
+   "next": "List only what is known before the proof starts."
+  },
+  "takes-same-shape-for-same-size": {
+   "means": "Equal angles fix the shape, not the size.",
+   "next": "Look for one length that is known."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "takes-close-for-equal": {
+   "means": "A right angle needs the two smaller squares to add up to the largest exactly.",
+   "next": "Work out all three squares to the end."
+  },
+  "thinks-they-cannot-close": {
+   "means": "You said that the lengths cannot close, but they do.",
+   "next": "Add the two shorter lengths. The sum must be longer than the longest."
+  },
+  "adds-without-squaring": {
+   "means": "You compared the sides themselves, not their squares.",
+   "next": "Square all three sides first. It is the squares that must add up."
+  }
+ },
+ "tasks": {
+  "is-there-a-right-angle": {
+   "title": "Is there a right angle?",
+   "about": "This checks that you can test three sides for a right angle."
+  },
+  "four-kinds-of-three-lengths": {
+   "title": "Four kinds of three lengths",
+   "about": "This checks whether three lengths make a right, acute, obtuse or no triangle."
+  },
+  "which-way-round": {
+   "title": "Which way round",
+   "about": "This checks that you keep the theorem and its converse apart."
+  },
+  "a-corner-from-a-string": {
+   "title": "A corner from a string",
+   "materials": "string that does not stretch, 10 cm longer than {s} cm, a measuring tape, a pen or tape for marks, a sheet of paper, three small heavy things such as books",
+   "setup": "Mark a string at 0, then {a} cm, {b} cm after that, and {c} cm after that: {s} cm in all. The first and last marks will meet. A loose end is left over.",
+   "say": "1. Say which corner will be the right angle.\n2. Lay the string on the floor as a triangle, corners at the marks. Pull it straight.\n3. Test the corner with a sheet of paper.\n4. Show with squares why it must be a right angle.\n5. Say which you used: the theorem or its converse.\n6. Keep two sides. Make the {c} cm side 5 cm longer. Say what the corner does, then lay it.",
+   "watch": [
+    {
+     "see": "If the corner of the paper does not fit:",
+     "means": "A mark is off, or the string sags.",
+     "next": "Measure each side again while you pull it."
+    },
+    {
+     "see": "If you look for the right angle at the longest side:",
+     "means": "It lies across from that side, between the sides of {a} and {b} cm.",
+     "next": "Touch the longest side, then the corner that is not on it."
+    },
+    {
+     "see": "If you name the theorem:",
+     "means": "You began with three lengths and got an angle. That is the converse.",
+     "next": "Say what you knew first."
+    },
+    {
+     "see": "If you say before laying it that the corner gets wider:",
+     "means": "The test for obtuse triangles works here too.",
+     "next": "Say what a shorter side would do."
+    }
+   ],
+   "safety": "Lay the string flat on the floor and pick it up when you finish, so nobody trips. Never put it around a neck."
+  }
+ },
+ "lines": {
+  "kin": "Three lengths are given. What do they make? Compare first, then square. Tap one. Then tap the check mark.",
+  "kin.right": "The squares of the two shorter sides add up exactly to the square of the longest.",
+  "kin.acute": "The squares of the two shorter sides give more than the square of the longest.",
+  "kin.obtuse": "They make a triangle, and the two smaller squares give less than the largest.",
+  "kin.none": "The two shorter lengths together are not longer than the longest.",
+  "kin.w1": "81 + 144 = 225, and 15² = 225.",
+  "kin.w2": "64 + 225 = 289, and 17² = 289.",
+  "kin.w3": "49 + 576 = 625, and 25² = 625.",
+  "kin.w4": "400 + 441 = 841, and 29² = 841.",
+  "kin.w5": "144 + 256 = 400, and 20² = 400.",
+  "kin.w6": "100 + 576 = 676, and 26² = 676.",
+  "kin.w7": "225 + 400 = 625, and 25² = 625.",
+  "kin.w8": "2.25 + 4 = 6.25, and 2.5² = 6.25.",
+  "kin.w9": "16 + 25 = 41, and 6² = 36.",
+  "kin.w10": "49 + 64 = 113, and 9² = 81.",
+  "kin.w11": "25 + 25 = 50, and 5² = 25.",
+  "kin.w12": "36 + 49 = 85, and 9² = 81.",
+  "kin.w13": "100 + 100 = 200, and 13² = 169.",
+  "kin.w14": "144 + 324 = 468, and 20² = 400.",
+  "kin.w15": "64 + 81 = 145, and 12² = 144.",
+  "kin.w16": "121 + 169 = 290, and 16² = 256.",
+  "kin.w17": "16 + 25 = 41, and 7² = 49.",
+  "kin.w18": "4 + 9 = 13, and 4² = 16.",
+  "kin.w19": "25 + 36 = 61, and 9² = 81.",
+  "kin.w20": "36 + 64 = 100, and 11² = 121.",
+  "kin.w21": "9 + 36 = 45, and 7² = 49.",
+  "kin.w22": "49 + 100 = 149, and 15² = 225.",
+  "kin.w23": "25 + 25 = 50, and 9² = 81.",
+  "kin.w24": "100 + 144 = 244, and 18² = 324.",
+  "kin.w25": "1 + 2 = 3, and that is not more than 3.",
+  "kin.w26": "3 + 4 = 7, and that is not more than 8.",
+  "kin.w27": "5 + 5 = 10, and that is not more than 10.",
+  "kin.w28": "2 + 6 = 8, and that is not more than 9.",
+  "kin.w29": "4 + 7 = 11, and that is not more than 12.",
+  "kin.w30": "6 + 8 = 14, and that is not more than 14.",
+  "kin.w31": "1 + 1 = 2, and that is not more than 5.",
+  "kin.w32": "10 + 11 = 21, and that is not more than 23.",
+  "cnv.i1": "What follows, and from which sentence? Tap one. Then tap the check mark.",
+  "cnv.i1.why": "81 + 1,600 = 1,681 = 41². You go from the sides to the angle.",
+  "cnv.i2": "Which sentence gives the third side? Tap one. Then tap the check mark.",
+  "cnv.i2.why": "You go from the right angle to the sides: 41.",
+  "cnv.i3": "Across from which side is the right angle? Tap one. Then tap the check mark.",
+  "cnv.i3.why": "The largest angle is across from the longest side.",
+  "cnv.i4": "Which sum do you test? Tap one. Then tap the check mark.",
+  "cnv.i4.why": "The longest side stands alone, wherever it is written.",
+  "cnv.i5": "What do you know about its largest angle? Tap one. Then tap the check mark.",
+  "cnv.i5.why": "Here 49 + 81 = 130 is less than 144.",
+  "cnv.i6": "What do you know about its largest angle? Tap one. Then tap the check mark.",
+  "cnv.i6.why": "Here 64 + 81 = 145 is more than 121.",
+  "cnv.i7": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "cnv.i7.why": "√3 is about 1.7, so 2 is the longest side: 1 + 3 = 4.",
+  "cnv.i8": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "cnv.i8.why": "The two smaller squares are 25 and 49, and their sum is 74.",
+  "cnv.i9": "How long is the third side? Tap one. Then tap the check mark.",
+  "cnv.i9.why": "The side across from a smaller angle is shorter.",
+  "cnv.i10": "What do you know about the angle between 6 and 8? Tap one. Then tap the check mark.",
+  "cnv.i10.why": "With 90° the third side would be 10. A longer side needs a wider angle.",
+  "cnv.i11": "Are its corners right angles? Tap one. Then tap the check mark.",
+  "cnv.i11.why": "√(8,100 + 40,000) is about 219.32.",
+  "cnv.i12": "What is true of the corner across from it? Tap one. Then tap the check mark.",
+  "cnv.i12.why": "900 + 1,600 = 2,500, less than 2,601 = 51².",
+  "cnv.i13": "What happens to its right angle? Tap one. Then tap the check mark.",
+  "cnv.i13.why": "21² + 28² = 441 + 784 = 1,225 = 35².",
+  "cnv.i14": "What is the new triangle? Tap one. Then tap the check mark.",
+  "cnv.i14.why": "4, 5, 6: 16 + 25 = 41, more than 36.",
+  "cnv.i15": "What is the triangle? Tap one. Then tap the check mark.",
+  "cnv.i15.why": "The longest side is longer than it would be with a right angle.",
+  "cnv.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "cnv.i16.why": "The longest side is 5, and 3² + 4² = 25 = 5².",
+  "cnv.i17": "Is a² + b² < c² enough to call it obtuse? Tap one. Then tap the check mark.",
+  "cnv.i17.why": "1 + 2 is less than 5.",
+  "cnv.i18": "What is its converse? Tap one. Then tap the check mark.",
+  "cnv.i18.why": "The two parts change places. This converse is not true: someone may have washed the street.",
+  "cnv.i19": "What do you know about its converse? Tap one. Then tap the check mark.",
+  "cnv.i19.why": "For the Pythagorean theorem the converse is true, and it has its own proof.",
+  "cnv.i20": "What is built next? Tap one. Then tap the check mark.",
+  "cnv.i20.why": "A right angle can always be drawn. The new triangle is then compared with T.",
+  "cnv.i21": "How long is the hypotenuse of the new triangle, and why? Tap one. Then tap the check mark.",
+  "cnv.i21.why": "Its square is a² + b², and that is c².",
+  "cnv.i22": "Which test shows that they are congruent? Tap one. Then tap the check mark.",
+  "cnv.i22.why": "So T has a right angle too. SAS would need the angle that is still to be shown.",
+  "cnv.i23": "Is the converse proved? Tap one. Then tap the check mark.",
+  "cnv.i23.why": "The proof with the second triangle covers all cases.",
+  "cnv.i24": "How large is its area? Tap one. Then tap the check mark.",
+  "cnv.i24.why": "100 + 576 = 676 = 26². So 10 and 24 are the legs.",
+  "cnv.i25": "Where is the right angle? Tap one. Then tap the check mark.",
+  "cnv.i25.why": "AB is the longest side, and C lies across from it.",
+  "cnv.i26": "Is there a right angle at B? Tap one. Then tap the check mark.",
+  "cnv.i26.why": "AB² = 16 + 4, BC² = 1 + 4, AC² = 9 + 16.",
+  "cnv.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i27.why": "221 is less than 225, so it is obtuse, though only a little.",
+  "cnv.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i28.why": "The longest side is 17, and 64 + 225 = 289 = 17².",
+  "cnv.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i29.why": "A sum larger than the longest square means acute.",
+  "cnv.i30": "What was forgotten? Tap one. Then tap the check mark.",
+  "cnv.i30.why": "The sides 4 and 4 give 8, which is shorter than 9."
+ }
+}

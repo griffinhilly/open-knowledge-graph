@@ -1,0 +1,894 @@
+{
+ "topic": "emergency-fund-planning",
+ "learner": "self",
+ "understand": {
+  "idea": "an emergency fund is money kept apart for costs that are both unexpected and necessary",
+  "three": "two tests: could one have known it? can it wait?",
+  "reach": "months it lasts = fund divided by the necessary costs of a month",
+  "size": "three to six months of necessary costs is a common rule of thumb; even a small sum helps, says the US consumer bureau CFPB",
+  "where": "in an insured account that one can get at quickly, apart from everyday money",
+  "use": "it is there to be used; afterward it is filled up again",
+  "fair": "many cannot save: in a US survey of 2025, 12 percent could not have paid a surprise bill of $400 by any means at that moment"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells emergency, planned cost and wish apart"
+  },
+  "reach": {
+   "claim": "transfer",
+   "does": "works out how far a fund reaches and how long filling takes"
+  },
+  "storm": {
+   "claim": "explain",
+   "does": "decides about a fund when several things happen"
+  },
+  "rules": {
+   "claim": "produce",
+   "does": "writes rules for a fund"
+  }
+ },
+ "errors": {
+  "cost-as-e": {
+   "looks": "chose “emergency” where it does not fit",
+   "suggests": "the sum is large, or it is urgent today",
+   "next": "could they have seen it coming months ago?"
+  },
+  "cost-as-p": {
+   "looks": "chose “planned cost” where it does not fit",
+   "suggests": "one knows that such things happen some day",
+   "next": "some day is no date; could they have known when, or how much?"
+  },
+  "cost-as-w": {
+   "looks": "chose “wish” where it does not fit",
+   "suggests": "the sum is small, or somebody would like to have it",
+   "next": "what happens if they do not pay for it this month?"
+  },
+  "far-miss": {
+   "looks": "left out a part of the task",
+   "suggests": "the first step already gives a number",
+   "next": "underline all the numbers and conditions: has each one been used or put aside on purpose?"
+  },
+  "far-way": {
+   "looks": "went the wrong way round",
+   "suggests": "the numbers can be put together like that too",
+   "next": "guess first: must the answer be larger or smaller than the fund?"
+  }
+ },
+ "jobs": {
+  "counterexample": "big costs that are no emergency and small ones that are, in the first game",
+  "find the error": "claims in the second game",
+  "new use": "card three-things-in-one-week"
+ },
+ "left_out": {
+  "dividing up a month": "personal-budget-fundamentals",
+  "how fast things turn into money": "liquidity-and-asset-liquidity-spectrum",
+  "investing": "saving-versus-investing-tradeoffs; no advice to invest is given here"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/ (Consumer Financial Protection Bureau, opened)",
+  "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm (Federal Reserve, survey of 2025, published May 2026, opened)",
+  "https://www.fdic.gov/resources/deposit-insurance (opened)",
+  "https://www.dol.gov/general/topic/unemployment-insurance (opened)",
+  "households and sums are invented; sums made by script"
+ ],
+ "lines": {
+  "cost": "A household has to pay for something. What kind of cost is it? Tap one. Then tap the check mark.",
+  "cost.w1": "Nobody knew the day, and cold cannot wait.",
+  "cost.w2": "The wage is gone all at once.",
+  "cost.w3": "It has to be closed today.",
+  "cost.w4": "Without them she can neither work nor read.",
+  "cost.w5": "A small sum, and it cannot wait.",
+  "cost.w6": "No car, no wage, so it is necessary.",
+  "cost.w7": "Pain like that needs a dentist now.",
+  "cost.w8": "A door has to shut. Nobody plans a burglary.",
+  "cost.w9": "The medicine makes it urgent.",
+  "cost.w10": "Each hour makes the damage larger.",
+  "cost.w11": "Warm things are necessary, and the flood came overnight.",
+  "cost.w12": "The date is known a year ahead.",
+  "cost.w13": "Same bill, same months.",
+  "cost.w14": "Somebody has told them when.",
+  "cost.w15": "Ten months are time to put something aside.",
+  "cost.w16": "It comes back each winter.",
+  "cost.w17": "Necessary, and one has months to get ready.",
+  "cost.w18": "The letter gives time to plan.",
+  "cost.w19": "The date is printed in the passport.",
+  "cost.w20": "One can write it in the calendar.",
+  "cost.w21": "A cost with a fixed month.",
+  "cost.w22": "It has been on the list since the first day.",
+  "cost.w23": "The old one does what it has to do.",
+  "cost.w24": "“Only until Sunday” makes haste, not need.",
+  "cost.w25": "The wish is real. It can wait.",
+  "cost.w26": "Urgent and lovely, and still not necessary.",
+  "cost.w27": "One can cook in a green kitchen.",
+  "cost.w28": "The season will still be there later.",
+  "cost.w29": "One can sit on a stain.",
+  "cost.w30": "A good price does not make it an emergency.",
+  "cost.w31": "The game makes the hurry on purpose.",
+  "cost.w32": "Baking at home also makes a birthday. The wish is allowed.",
+  "cost.w33": "What rides well need not be replaced.",
+  "cost.e": "Emergency: unexpected, and it cannot wait.",
+  "cost.p": "Planned cost: one could see it coming.",
+  "cost.w": "Wish: it can wait or be left out.",
+  "far.i1": "How long does the fund last if no income comes in? Tap one. Then tap the check mark.",
+  "far.i1.why": "2,700 ÷ 1,800 = 1.5. Divide the fund by the costs.",
+  "far.i2": "How much a month is that? Tap one. Then tap the check mark.",
+  "far.i2.why": "900 + 450 + 100 + 50 = 1,500. Restaurants and streaming can pause.",
+  "far.i3": "What range does that give? Tap one. Then tap the check mark.",
+  "far.i3.why": "3 × 1,500 = 4,500 and 6 × 1,500 = 9,000. It is a rule of thumb, not a test one passes or fails.",
+  "far.i4": "How long does it take? Tap one. Then tap the check mark.",
+  "far.i4.why": "300 ÷ 10 = 30.",
+  "far.i5": "How many more weeks? Tap one. Then tap the check mark.",
+  "far.i5.why": "600 − 150 = 450, and 450 ÷ 15 = 30.",
+  "far.i6": "After how many weeks is the fund full again? Tap one. Then tap the check mark.",
+  "far.i6.why": "520 are missing. 520 ÷ 20 = 26. The 280 are still in it.",
+  "far.i7": "Does the fund last? Tap one. Then tap the check mark.",
+  "far.i7.why": "350 − 200 = 150 a week are missing. 6 × 150 = 900. The rules differ from state to state, and the first payment can take some time.",
+  "far.i8": "How many out of 100 would have done it in another way, or could not? Tap one. Then tap the check mark.",
+  "far.i8.why": "100 − 63 = 37. So it is more than one in three.",
+  "far.i9": "How many is that in a street with 50 adults, if it were like the whole country? Tap one. Then tap the check mark.",
+  "far.i9.why": "12 percent of 50 is 6. Nobody can tell by looking who they are.",
+  "far.i10": "What does this number show? Tap one. Then tap the check mark.",
+  "far.i10.why": "100 − 55 = 45. Having less than that is common.",
+  "far.i11": "About how much interest is due for the month? Tap one. Then tap the check mark.",
+  "far.i11.why": "24 percent a year is 2 percent a month. 2 percent of 400 is 8. The longer it takes, the more it costs.",
+  "far.i12": "What does B cost more? Tap one. Then tap the check mark.",
+  "far.i12.why": "420 − 400 = 20. If there is no fund, a loan can still be the right way.",
+  "far.i13": "What speaks against it? Tap one. Then tap the check mark.",
+  "far.i13.why": "The US consumer bureau CFPB writes that even a small amount can provide some financial security.",
+  "far.i14": "What do you say? Tap one. Then tap the check mark.",
+  "far.i14.why": "The CFPB says one should not be afraid to use it when one needs it. After that it is filled again.",
+  "far.i15": "Which one fits? Tap one. Then tap the check mark.",
+  "far.i15.why": "Shares can lose value just then. A watch has to be sold first.",
+  "far.i16": "Up to which sum, at least? Tap one. Then tap the check mark.",
+  "far.i16.why": "So says the FDIC, which insures banks. Shares and crypto coins are not covered.",
+  "far.i17": "What is the best way to deal with it? Tap one. Then tap the check mark.",
+  "far.i17.why": "480 ÷ 12 = 40. Whatever comes each year is a planned cost.",
+  "far.i18": "What should be paid from it? Tap one. Then tap the check mark.",
+  "far.i18.why": "The door has to shut. A scratch can wait. $60 are left for the next surprise.",
+  "far.i19": "Which one needs the larger fund? Tap one. Then tap the check mark.",
+  "far.i19.why": "The more income swings, the longer the fund may have to last.",
+  "far.i20": "How long does the fund last? Tap one. Then tap the check mark.",
+  "far.i20.why": "800 − 400 = 400 are missing each month. 2,400 ÷ 400 = 6.",
+  "far.i21": "How much is in it after 90 days? Tap one. Then tap the check mark.",
+  "far.i21.why": "1.40 × 90 = 126.",
+  "far.i22": "Which way leaves most in the fund? Tap one. Then tap the check mark.",
+  "far.i22.why": "500 − 180 = 320. The new one would cost more than there is. Whether the repair holds is another question.",
+  "far.i23": "How much is in the fund? Tap one. Then tap the check mark.",
+  "far.i23.why": "7 × 25 = 175. The thin months are not a failure.",
+  "far.i24": "About how long does it last now? Tap one. Then tap the check mark.",
+  "far.i24.why": "It was 1,000 a month and is now 1,100. 3,000 ÷ 1,100 is about 2.7.",
+  "far.i25": "What speaks against it? Tap one. Then tap the check mark.",
+  "far.i25.why": "If rent, food and the way to work take the whole wage, care does not make money.",
+  "far.i26": "What is that number for? Tap one. Then tap the check mark.",
+  "far.i26.why": "It also finds food near you. Asking for help early is sensible and nothing to be ashamed of.",
+  "far.i27": "How much would be in it if they had used it only for emergencies? Tap one. Then tap the check mark.",
+  "far.i27.why": "Only the heater was an emergency. 1,200 − 200 = 1,000.",
+  "far.i28": "How much is that? Tap one. Then tap the check mark.",
+  "far.i28.why": "4 × 1,250 = 5,000.",
+  "far.i29": "How much is in it? Tap one. Then tap the check mark.",
+  "far.i29.why": "10 × 12 = 120, and 120 − 70 = 50. It has done its work.",
+  "far.i30": "What is it? Tap one. Then tap the check mark.",
+  "far.i30.why": "No bank asks for a password. Do not answer, and show it to a grown-up at once."
+ },
+ "tasks": [
+  {
+   "id": "emergency-plan-or-wish",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cost",
+    "groups": {
+     "e": "emergency: unexpected, and it cannot wait",
+     "p": "planned cost: one could see it coming",
+     "w": "wish: it can wait or be left out"
+    },
+    "items": [
+     {
+      "t": "The heater goes out in January. There are small children in the house.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The mother’s company shuts without warning. The rent is due on the first.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A storm breaks the window of the bedroom.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The only pair of glasses falls under a bus.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Grandfather is in the hospital, 300 miles away. The bus ticket costs $80.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The car that takes him to work will not start. There is no bus.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A tooth breaks on an olive pit, and it hurts badly.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The lock is broken after a burglary.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The refrigerator dies in August, with medicine in it that must be kept cold.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Water runs through the ceiling, and the plumber wants $150.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A flood takes the shoes and coats of all of them.",
+      "g": "e",
+      "e": {
+       "p": "cost-as-p",
+       "w": "cost-as-w"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "School starts in September, as each year, and the children need notebooks.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The car insurance comes twice a year.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The tires are worn down. The garage said last fall: one more winter.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Their daughter needs a dress for her brother’s wedding in ten months.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "In winter the heating bill is twice as high as in summer.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The baby will be born in May. A car seat is needed.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The rent goes up in half a year. The letter came today.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The passport runs out next spring, and the trip to the grandparents is in summer.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The water filter has to be changed every six months.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The dog gets the same shots each March.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The field trip in April costs $60, says the list from the first day of school.",
+      "g": "p",
+      "e": {
+       "e": "cost-as-e",
+       "w": "cost-as-w"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The phone works. The new one takes better pictures.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A sale: the big television costs $400 less, only until Sunday.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Everybody in the class has these shoes. Hers still fit.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Tickets for the concert of the year are on sale in an hour.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The kitchen is green, and they would like it to be white.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A second streaming service has the new season.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The sofa has a stain. They have found a new one that is lovely.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A friend sells his drum set for half the price, if they take it today.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The game has a rare helmet that disappears at midnight.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "For the birthday he would like a cake from the best bakery in town.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The bicycle rides well. A lighter one has just come out.",
+      "g": "w",
+      "e": {
+       "e": "cost-as-e",
+       "p": "cost-as-p"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-does-it-reach",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "far",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Necessary costs: $1,800 a month. In the fund: $2,700.",
+      "a": "1.5 months",
+      "no": {
+       "0.7 months": "far-way",
+       "3 months": "far-miss"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rent $900, food $450, bus $100, phone $50, restaurants $120, streaming $30. A fund is meant for the necessary costs. The phone is needed for work.",
+      "a": "$1,500",
+      "no": {
+       "$1,650": "far-miss",
+       "$1,350": "far-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Necessary costs: $1,500 a month. A common rule of thumb says three to six months.",
+      "a": "$4,500 to $9,000",
+      "no": {
+       "$1,500 to $3,000": "far-miss",
+       "$250 to $500": "far-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Goal: $300. The Lopez family can put $10 a week aside.",
+      "a": "30 weeks",
+      "no": {
+       "3 weeks": "far-way",
+       "300 weeks": "far-miss"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Goal: $600. In the fund: $150. Each week $15 are added.",
+      "a": "30 weeks",
+      "no": {
+       "40 weeks": "far-miss",
+       "10 weeks": "far-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Fund: $800. Repair: $520. After that $20 a week go back in.",
+      "a": "26 weeks",
+      "no": {
+       "40 weeks": "far-way",
+       "14 weeks": "far-miss"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Fund: $1,000. The wage stops for 6 weeks. Necessary costs are $350 a week, and $200 a week come from unemployment insurance.",
+      "a": "yes, $100 are left",
+      "no": {
+       "no, $1,100 are missing": "far-miss",
+       "yes, $650 are left": "far-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a US survey of 2025, 63 percent would have paid a surprise bill of $400 with cash or something like it.",
+      "a": "37",
+      "no": {
+       "63": "far-way",
+       "400": "far-miss"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a US survey of 2025, 12 percent could not have paid a surprise bill of $400 in any way at that moment.",
+      "a": "about 6",
+      "no": {
+       "about 12": "far-miss",
+       "about 24": "far-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In a US survey of 2025, 55 percent had put aside money for three months of expenses.",
+      "a": "nearly half had not",
+      "no": {
+       "nearly all of them had": "far-way",
+       "half had saved too much": "far-miss"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bill of $400 on a credit card with 24 percent interest a year. It is paid off after one month.",
+      "a": "$8",
+      "no": {
+       "$96": "far-miss",
+       "$24": "far-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bill of $400. Way A: from the fund. Way B: a friend lends it and wants $420 back.",
+      "a": "$20",
+      "no": {
+       "$420": "far-miss",
+       "$820": "far-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“An emergency fund is useless if you do not reach three months.”",
+      "a": "even $200 can pay for a broken lock",
+      "no": {
+       "three months are too much for anyone": "far-way",
+       "emergencies never cost more than $200": "far-miss"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I will never touch the fund, or it will be gone.” The heater is out, it is January, and the fund would be enough.",
+      "a": "this is what it is there for",
+      "no": {
+       "wait until it is warm again": "far-way",
+       "a fund must never get smaller": "far-miss"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Four places for an emergency fund. One has to get at it quickly, it must not shrink, and it should be apart from everyday money.",
+      "a": "a separate savings account",
+      "no": {
+       "shares of a single company": "far-miss",
+       "a watch that one could sell": "far-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the US, deposits at an insured bank are protected if the bank fails.",
+      "a": "$250,000 for each bank",
+      "no": {
+       "$2,500 for each bank": "far-miss",
+       "$250 for each account": "far-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A household has a fund of $900. The yearly car insurance of $480 is due in June. It comes each June.",
+      "a": "put $40 aside each month",
+      "no": {
+       "take it from the fund": "far-miss",
+       "wait and hope until June": "far-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two costs in one week: the lock is broken ($140), and the phone has a scratch ($90). In the fund: $200.",
+      "a": "only the lock",
+      "no": {
+       "only the phone": "far-way",
+       "both of them": "far-miss"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Household A: a steady wage. Household B: earns most of its money in summer. The necessary costs are the same.",
+      "a": "B, as thin months will come",
+      "no": {
+       "A, as wages come regularly": "far-way",
+       "neither, as costs are alike": "far-miss"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fund: $2,400. Necessary costs: $800 a month. Two people lose half of their income at once; $400 a month still come in.",
+      "a": "6 months",
+      "no": {
+       "3 months": "far-miss",
+       "2 months": "far-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A jar takes in all the coins: $1.40 on an average day.",
+      "a": "$126",
+      "no": {
+       "$91.40": "far-way",
+       "$42": "far-miss"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Fund: $500. The repair of the fridge costs $180. A used one costs $240, a new one $620.",
+      "a": "the repair: $320 are left",
+      "no": {
+       "the used one: $260 are left": "far-miss",
+       "the new one: $120 are left": "far-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A family can put away $25 in good months and nothing in thin ones. In a year, 7 months were good.",
+      "a": "$175",
+      "no": {
+       "$300": "far-miss",
+       "$125": "far-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Costs rise by 10 percent. The fund of $3,000 used to last 3 months.",
+      "a": "2.7 months",
+      "no": {
+       "3.3 months": "far-way",
+       "3 months": "far-miss"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Whoever has no emergency fund has only been careless.”",
+      "a": "for some, nothing is left to save",
+      "no": {
+       "saving is easier for the poor": "far-way",
+       "emergencies come only to the rich": "far-miss"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "No fund, and the electric company threatens to cut the power off. In the US anybody can call 211.",
+      "a": "it finds help with bills nearby",
+      "no": {
+       "it lends money at low interest": "far-miss",
+       "it cuts the power off later on": "far-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Fund: $1,200. The Bauers take out $300 for a sale, $250 for a party and $200 for a repair of the heater.",
+      "a": "$1,000",
+      "no": {
+       "$450": "far-miss",
+       "$750": "far-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Fund goal: 4 months of $1,250.",
+      "a": "$5,000",
+      "no": {
+       "$1,254": "far-way",
+       "$312.50": "far-miss"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Each week $12 go into the fund. After 10 weeks $70 have to be taken out.",
+      "a": "$50",
+      "no": {
+       "$120": "far-miss",
+       "$190": "far-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A message says: “Your emergency fund is in danger! Send us your password at once.”",
+      "a": "a trick to get at the money",
+      "no": {
+       "a service of a careful bank": "far-way",
+       "a mistake that one may ignore": "far-miss"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-things-in-one-week",
+   "can": "storm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "$640",
+      "c": "the only lamp in the stairwell breaks: $35; the winter boots of the youngest are too small: $40; a fair is in town: $45",
+      "k": "lamp and boots, 75 in all; 565 are left; feet grow, so boots could be planned next time; the fair is a wish and allowed, but not from this fund",
+      "r": "75 ÷ 15 = 5 weeks at $15 a week"
+     },
+     {
+      "f": "$300",
+      "c": "the bus to work is on strike, a taxi share costs $60 for the week; the washing machine leaks: repair $210; the yearly library card: $20",
+      "k": "taxi share and repair, 270 in all; 30 are left; the library card is a planned cost, or free in many towns",
+      "r": "270 ÷ 15 = 18 weeks at $15 a week"
+     },
+     {
+      "f": "$90",
+      "c": "a burst pipe: $160; school pictures: $25; new batteries for the smoke alarm: $10",
+      "k": "the smoke alarm protects lives, so the batteries come first or with the pipe; together 170, and 80 are missing; ask the plumber to take it in parts, ask the landlord, who often has to pay for pipes",
+      "r": "90 ÷ 15 = 6 weeks at $15 a week, once all is paid"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented household has a fund of {f} | in one week come: {c}",
+   "ask": "mark each one: emergency, planned cost or wish | what is paid from the fund, and in which order? | how much is left, or how much is missing? | if it is not enough: who could be asked, what could wait? | compare: {k} | they can put $15 a week aside; how long does it take to fill the fund again? compare: {r}",
+   "watch": [
+    {
+     "see": "you pay the largest bill first",
+     "means": "large is not the same as urgent",
+     "next": "ask what happens if it is not paid until next week"
+    },
+    {
+     "see": "you leave something open because the fund is too small",
+     "means": "that is how it is for many; it is no mistake in planning",
+     "next": "write down a way to ask for time"
+    },
+    {
+     "see": "you sorted one cost differently and have a reason",
+     "means": "the line is not always sharp",
+     "next": "write the reason in one sentence"
+    },
+    {
+     "see": "you are worried because there is not enough money, food or heat at home",
+     "means": "that happens in many families; it is not your fault, and it is not your job to solve it",
+     "next": "tell a grown-up you trust: a relative, a teacher, a school counselor; many schools give meals | in the US anybody can call 211; it finds food and help with bills near you"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  },
+  {
+   "id": "rules-for-a-small-fund",
+   "can": "rules",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "three friends who share a tree house",
+      "n": "rope, boards, a lock"
+     },
+     {
+      "w": "a school band with old instruments",
+      "n": "strings, a drum skin, a cable"
+     },
+     {
+      "w": "a person of 14 with a bicycle that has to last",
+      "n": "a tube, a brake cable, a lamp"
+     },
+     {
+      "w": "a family of four after a move",
+      "n": "a lock, medicine from the pharmacy, a bus ticket"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the rules of a fund for: {w}",
+   "ask": "list five things that could break or be missing without warning; for a start: {n} | guess what each costs; circle the one that would hurt most | choose a first goal that covers the smallest one, and a second goal | write four rules: what it is for, what it is not for, who decides, how it is filled again | test the rules with a case at the edge, such as something that is half broken | write a sentence for a month in which nothing can be put in",
+   "watch": [
+    {
+     "see": "your rules forbid almost everything",
+     "means": "then nobody will dare to use the fund when it is needed",
+     "next": "add an example in which it may be used at once"
+    },
+    {
+     "see": "the goal is so high that nobody would begin",
+     "means": "the first small sum already helps",
+     "next": "divide the goal by ten and start there"
+    },
+    {
+     "see": "your sentence for the thin month is friendly",
+     "means": "a thin month is not a failure",
+     "next": "keep it at the top of the page"
+    },
+    {
+     "see": "you are worried because there is not enough money, food or heat at home",
+     "means": "that happens in many families; it is not your fault, and it is not your job to solve it",
+     "next": "tell a grown-up you trust: a relative, a teacher, a school counselor; many schools give meals | in the US anybody can call 211; it finds food and help with bills near you"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ]
+}

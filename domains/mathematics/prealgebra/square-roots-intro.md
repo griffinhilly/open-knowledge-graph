@@ -17,44 +17,65 @@ status: validated
 # Introduction to Square Roots
 
 ## Core Idea
-The square root of a number is the value that, when multiplied by itself, gives that number. Since 7 × 7 = 49, the square root of 49 is 7, written as sqrt(49) = 7. Square roots are the inverse of squaring — they "undo" the exponent of 2. Perfect squares (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...) have whole-number square roots. Non-perfect squares like 2, 3, 5 have irrational square roots that are non-terminating, non-repeating decimals. Square roots appear in the Pythagorean theorem, distance formulas, and throughout geometry and physics.
+The square root asks which number times itself gives a number. So √49 = 7, because 7 × 7 = 49. The product (−7) × (−7) is 49 too, but the sign √ stands for the root that is not negative.
+
+Numbers like 1, 4, 9, 16 and 25 are perfect squares, and their roots are whole. Other roots lie in between: √50 is a little more than 7.
 
 ## How It's Best Learned
-Build a table of perfect squares from 1² to 15² and have students memorize them. Practice finding square roots of perfect squares quickly. For non-perfect squares, estimate by identifying which two consecutive perfect squares the number falls between (sqrt(30) is between 5 and 6, closer to 5.5). Use a calculator to verify. Introduce the radical symbol and practice reading it.
+1. Write the squares from 1 × 1 to 15 × 15: 1, 4, 9 and so on up to 225.
+2. Read the table backwards: √196 = 14.
+3. Draw a square with 25 boxes. Its side is √25.
+4. Find the neighbors of √30. Since 25 < 30 < 36, it lies between 5 and 6.
+5. Try 5.5 × 5.5 = 30.25. That is a little too much, so √30 is just under 5.5.
+6. Check with a calculator: it is about 5.48.
+7. Try 0.25. Its root is 0.5, which is larger than the number.
+
+If you are stuck, ask “What times itself?” and never “What is half?”
 
 ## Common Misconceptions
-- Thinking sqrt(25) = 12.5 (dividing by 2 instead of finding the square root).
-- Believing every number has a nice whole-number square root.
-- Not recognizing that negative numbers do not have real square roots (this comes up more fully in algebra 2 with imaginary numbers).
+- “√36 = 18.” That is half. The root is 6, since 6 × 6 = 36.
+- “√49 is 7 and −7.” Both squares are 49, but the sign means only 7.
+- “Every root is a whole number.” Only perfect squares have whole roots. √50 is about 7.07.
+- “√(9 + 16) = 3 + 4.” Add first: √25 = 5.
+- “√(−9) = −3.” But (−3) × (−3) = 9. No real number has the square −9.
+- “A root is always smaller than the number.” √0.25 = 0.5.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an irrational number?"
+- question: "Which of these is not a whole number?"
   type: multiple-choice
-  options: ["sqrt(9)", "sqrt(16)", "sqrt(7)", "sqrt(100)"]
-  answer: 2
-  explanation: "sqrt(7) is irrational because 7 is not a perfect square — no whole number multiplied by itself equals 7. By contrast, sqrt(9) = 3, sqrt(16) = 4, and sqrt(100) = 10 are all perfect squares with exact whole-number square roots."
+  options:
+    - "√9"
+    - "√7"
+    - "√16"
+    - "√100"
+  answer: 1
+  explanation: "9, 16 and 100 are perfect squares, with the roots 3, 4 and 10. The number 7 lies between 4 and 9, so √7 lies between 2 and 3."
 
-- question: "sqrt(36) = 18, because 36 ÷ 2 = 18."
+- question: "√36 = 18, because 36 ÷ 2 = 18."
   type: true-false
   answer: false
-  explanation: "sqrt(36) = 6, because 6 × 6 = 36. The square root asks 'what number times itself gives 36?' not 'what is 36 divided by 2?' Dividing by 2 gives half of 36; taking a square root is a completely different operation. You can verify: 18 × 18 = 324, not 36."
+  explanation: "18 × 18 = 324. The root is 6, because 6 × 6 = 36."
 
-- question: "Without a calculator, estimate sqrt(50) to one decimal place and explain your reasoning."
+- question: "Estimate √50 to one decimal place without a calculator. How do you know?"
   type: short-answer
-  answer: "Approximately 7.1. Since 7² = 49 and 8² = 64, sqrt(50) falls between 7 and 8. Because 50 is very close to 49, the root is just barely above 7 (the precise value is about 7.07)."
-  explanation: "The bracketing technique — finding the two consecutive perfect squares on either side — is the standard method for estimating irrational square roots. The closer the number is to the lower perfect square, the closer the root is to the lower whole number."
+  answer: "About 7.1. 7 × 7 = 49 is just under 50, and 7.1 × 7.1 = 50.41 is just over it."
+  explanation: "50 is close to 49, so the root is just above 7. The value 7.07 is closer still."
 ```
 
 ## Explainer
 
-You know that squaring a number means multiplying it by itself: 8² = 8 × 8 = 64. The square root is the inverse operation — it asks the question: "What number, when squared, gives this result?" Since 8² = 64, sqrt(64) = 8. Square roots undo exponents of 2, just as division undoes multiplication and subtraction undoes addition. This inverse relationship is the core idea; everything else follows from it.
+A square with side 8 has the area 64. The square root goes back from the area to the side: √64 = 8.
 
-The numbers whose square roots are whole numbers are called perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, and so on. Memorizing these up to at least 12² or 15² is as important as knowing multiplication tables — they appear constantly in geometry, the Pythagorean theorem, and later algebra. For all other positive integers, the square root is irrational: a decimal that never terminates and never repeats. sqrt(2) ≈ 1.41421... continues forever without pattern. This is not an error or an approximation; irrational numbers simply cannot be written as exact fractions.
+The whole numbers times themselves give the perfect squares: 1, 4, 9, 16 and so on up to 225 for 15.
 
-A common misconception is that sqrt(36) = 18, arrived at by dividing 36 by 2. This confuses square root with halving. To check: 18 × 18 = 324, which is nowhere near 36. The square root does not split a number in half — it finds the side length of a square with that area. sqrt(36) = 6 because a 6 × 6 square has area 36.
+The product (−8) × (−8) is 64 too, so −8 is also called a square root of 64. But the sign √ means the root that is not negative.
 
-When you need to estimate a square root without a calculator, use the bracketing technique: find the two consecutive perfect squares the number falls between. For sqrt(50): since 7² = 49 and 8² = 64, sqrt(50) is between 7 and 8. Because 50 is much closer to 49 than to 64, the root is closer to 7 — about 7.07. This kind of estimation is a practical skill you will use throughout mathematics whenever an exact value is unavailable.
+Here is one example from start to end: √50. You know 7 × 7 = 49 and 8 × 8 = 64. So the root lies between 7 and 8, close to 7. Try 7.1: 7.1 × 7.1 = 50.41, a little too much. Try 7.07: 7.07 × 7.07 = 49.9849, just under. So √50 is about 7.07. Its digits never end and never repeat. Such numbers are called irrational, and they have a page of their own.
 
-One important boundary: negative numbers do not have real square roots. Any real number squared is non-negative — (−5)² = 25 and 5² = 25 — so no real number can square to give −1 or any other negative value. The square root function is defined only for non-negative inputs. This boundary is the starting point for complex numbers, which introduce sqrt(−1) = i, a topic you will encounter in later courses.
+Two slips are common. √36 is not 18, because a root is not a half. And √(9 + 16) is 5, not 7, because you add first.
+
+What about √(−9)? No real number times itself is negative, so there is no real root.
+
+Numbers between 0 and 1 behave in their own way. √0.25 = 0.5, because 0.5 × 0.5 = 0.25. Here the root is larger than the number. Also √(4/9) = 2/3, because 2/3 × 2/3 = 4/9. A number 4 times as large has a root 2 times as large: √25 = 5 and √100 = 10.

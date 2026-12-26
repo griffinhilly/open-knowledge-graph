@@ -1,0 +1,915 @@
+{
+ "topic": "peer-review-and-feedback",
+ "learner": "self",
+ "understand": {
+  "report": "a reader’s most useful comment tells three things: the place, what happened to the reader there, and, if possible, the words that caused it",
+  "advice": "advice is allowed and can help; with the reason beside it, the writer can choose another cure",
+  "vague": "“nice,” “boring” or “unclear” with no place gives the writer nothing to do; praise with a place tells what to keep",
+  "ask": "the writer gets better comments by asking about one thing: where did you stop? what do you think I am saying?",
+  "large": "point, support and order come before spelling, unless the writer asks for a check of slips",
+  "receive": "listen or read to the end; if you have to explain what you meant, ask why the text did not say it; then you decide, for a reader can be wrong about the cure",
+  "alone": "no reader at hand: after a day, read it yourself with a list of questions, or have a device read it aloud"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a report with a place from bare advice and from a vague word"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "draws the right next step from a comment"
+  },
+  "stranger": {
+   "claim": "produce",
+   "does": "writes useful comments on a text, their own or a given one"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "turns comments into a plan and says no to one with a reason"
+  }
+ },
+ "errors": {
+  "takes-any-remark-for-a-report": {
+   "looks": "takes the comment for a report of the reading",
+   "suggests": "it sounds sure, or it is friendly",
+   "next": "Ask: where was the reader, and what happened there?"
+  },
+  "takes-it-for-an-order": {
+   "looks": "takes the comment for a bare order",
+   "suggests": "it speaks about one place or one change",
+   "next": "Look for the reader in it: does it say what they felt, asked or thought?"
+  },
+  "takes-it-for-empty": {
+   "looks": "takes the comment for empty",
+   "suggests": "it is short or kind",
+   "next": "Look for a place in the text; if there is one, the writer can use it."
+  },
+  "obeys-word-by-word": {
+   "looks": "carries out the comment without asking what lies behind it",
+   "suggests": "the reader must be right about the cure",
+   "next": "Ask what went wrong for the reader, then look for your own cure."
+  },
+  "brushes-it-aside": {
+   "looks": "explains or ignores instead of looking at the text",
+   "suggests": "you know what you meant",
+   "next": "The next reader will not hear your explanation; look at the page."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-writer-learn",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "learn",
+    "groups": {
+     "p": "A report: the place and what the reader met there",
+     "a": "Only an order: a change, but no reason",
+     "v": "Only a verdict: no place, no reason"
+    },
+    "items": [
+     {
+      "t": "At line four I lost who “she” was.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Take out the second paragraph.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "I really liked it a lot, good work!",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "Your first sentence made me want to know who had the key.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "To be honest, it is kind of boring in some ways.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "Move the bit about the dog to the front.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "When I reached the numbers, I believed you for the first time.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Use shorter sentences on page two, eight words or so.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "I am sorry, but to me this does not really flow.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "The end surprised me: I thought until then that you were for the plan.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Put a question in the title.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Ten out of ten, honestly the best one in class.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "I skipped the list of names in the middle, since I did not know what they were for.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Something about it is off, but I can’t say what.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "Write “purchase” instead of “buy” all through the text.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "At the smell of the boats I could see the harbor.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Add two more examples to the part on bees.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "It still needs quite a bit of work before it is ready.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "After “however” I waited for the other side in vain.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Cut the joke about the postman and the two umbrellas.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Your style is very mature and professional.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "I read the third step twice and still did not know which side goes up.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "I would not have written it like this.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "Start with the storm and let the letter come after it.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Until line nine I took the brother for a cat.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Change the order of points one and three.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Super clear, I have no notes at all, well done!",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "In the part about the vote I could not tell your opinion from the mayor’s.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Tell the reader more about the uncle.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "It is too long and also a bit too short.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "The word “nice” in line two told me nothing about the room.",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Break the part about the market up into three paragraphs.",
+      "g": "a",
+      "w": "a11",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "You are such a good writer, I wish I could do that.",
+      "g": "v",
+      "w": "v11",
+      "e": {
+       "p": "takes-any-remark-for-a-report",
+       "a": "takes-it-for-an-order"
+      }
+     },
+     {
+      "t": "Please explain “sluice” in line six: I had to stop there and look it up.",
+      "g": "p",
+      "w": "p12",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     },
+     {
+      "t": "Move the date up, for I looked for it in line one and did not find it until the end.",
+      "g": "p",
+      "w": "p13",
+      "e": {
+       "a": "takes-it-for-an-order",
+       "v": "takes-it-for-empty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now-writer",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Comment: “I lost the thread in paragraph three.”",
+      "a": "Read paragraph three and look for what is missing there.",
+      "no": {
+       "Delete paragraph three, since it is plainly the one that does not work.": "obeys-word-by-word",
+       "Tell the reader what paragraph three is about.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Comment: “Put the part about your aunt first.” You like the start as it is.",
+      "a": "what was wrong for the reader with the start",
+      "no": {
+       "where exactly the reader wants the aunt to stand": "obeys-word-by-word",
+       "whether the reader has written enough texts to know about it": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two readers stop at the same sentence. One says “too long,” the other says “too many names.”",
+      "a": "Rework that sentence; the two reports agree on the place.",
+      "no": {
+       "Make it shorter and add names, to please both.": "obeys-word-by-word",
+       "Leave it as it is, because the two do not agree on the cause.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Comment: “So you are against school trips?” You are for them.",
+      "a": "Look for the words that gave the wrong idea.",
+      "no": {
+       "Change your opinion so that it fits the comment.": "obeys-word-by-word",
+       "Answer, “No, read it again more slowly,” and go on.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Comment: “I loved the line about the empty swing.”",
+      "a": "You know what must survive when you shorten the text.",
+      "no": {
+       "You should now put a swing into every paragraph of the text.": "obeys-word-by-word",
+       "It is only politeness and can be forgotten.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You ask a friend, “Is it good?” The friend says, “Sure.”",
+      "a": "Where did you have to read something twice?",
+      "no": {
+       "Which grade would you give me for it, and why?": "obeys-word-by-word",
+       "Don’t you think that the end is great?": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Draft in one week. A reader marks nine commas and says nothing about the content.",
+      "a": "Ask one thing more: “What do you think my point is?”",
+      "no": {
+       "Correct the nine commas, thank the reader and call the draft finished.": "obeys-word-by-word",
+       "Throw the page away, since commas do not matter.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Comment: “You need a stronger word than ‘walked.’” In your story the man is very ill.",
+      "a": "Keep “walked” if a stronger word would not fit an ill man.",
+      "no": {
+       "Write “marched,” since readers know best.": "obeys-word-by-word",
+       "Take no more comments from this reader.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Comment: “Unclear.” It stands beside a paragraph of ten lines.",
+      "a": "Ask: “Which line made you stop?”",
+      "no": {
+       "Rewrite all ten lines.": "obeys-word-by-word",
+       "Write “no, it is clear” beside it.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your turn to comment. The writer asked only: “Does my argument hold?”",
+      "a": "where the argument held you and where it did not",
+      "no": {
+       "a list of every spelling mistake that you can find in it": "obeys-word-by-word",
+       "that you are no expert and cannot say": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You read a draft with a big gap in the reasoning and three spelling slips.",
+      "a": "the gap, with the place where you noticed it",
+      "no": {
+       "the three slips, because they are certain": "obeys-word-by-word",
+       "neither of the two, so that nobody is hurt by it": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You catch yourself saying, “What I meant was …”",
+      "a": "Write down what comes next: it is what the text lacks.",
+      "no": {
+       "Say it louder, so that the reader will understand.": "obeys-word-by-word",
+       "Tell the reader to pay more attention the next time.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Reader A wants more jokes. Reader B finds it too funny for a report.",
+      "a": "Ask what the text is for and who will get it.",
+      "no": {
+       "Put in one joke and take out another.": "obeys-word-by-word",
+       "Do nothing, because readers never agree about such things.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You cannot find any reader. The draft is one day old.",
+      "a": "Read it aloud slowly and mark where you stumble.",
+      "no": {
+       "Hand it in as it is, since only other people can see your mistakes.": "obeys-word-by-word",
+       "Wait until a reader turns up by chance.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A chatbot rewrites your whole draft when you ask for feedback. Your class does not allow that.",
+      "a": "close it and ask yourself or a person where the draft is unclear",
+      "no": {
+       "hand in the new version, with a few words changed here and there": "obeys-word-by-word",
+       "use it, and keep quiet about it": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Comment: “The second reason sounds like the first one.”",
+      "a": "Say each reason in five words and compare them.",
+      "no": {
+       "Add a third reason that sounds different.": "obeys-word-by-word",
+       "Note that they are different.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Somebody writes on your page: “This is stupid.”",
+      "a": "Ask for a place; if none comes, leave the remark aside.",
+      "no": {
+       "Start the whole text again from the beginning, and in another style.": "obeys-word-by-word",
+       "Write something worse on their page.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You must comment on a text whose opinion you do not share.",
+      "a": "whether the reasons support what the text claims",
+      "no": {
+       "whether the writer comes over to your side in the end": "obeys-word-by-word",
+       "nothing, since you can only comment on what you like": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You have six comments and one evening.",
+      "a": "with the comment that could change the whole text",
+      "no": {
+       "with the one that came first": "obeys-word-by-word",
+       "with the ones that are quickest to do": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The writer wrote above the draft: “I am not sure about my ending.”",
+      "a": "The last line repeats the first; I expected to hear what they will do now.",
+      "no": {
+       "Just stop after paragraph four and leave out the rest, that is what I would do if it were mine.": "obeys-word-by-word",
+       "Don’t worry, endings are hard for everybody!": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A comment says: “I think you mean trees, but you wrote threes.”",
+      "a": "Correct it and look for the same slip elsewhere.",
+      "no": {
+       "Rewrite the paragraph around the word and hand in the new one.": "obeys-word-by-word",
+       "Leave it, since the reader understood it.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your reader says that your best sentence is confusing. You worked on it for an hour.",
+      "a": "Try saying it more plainly and compare the two.",
+      "no": {
+       "Cross it out without looking at it again.": "obeys-word-by-word",
+       "Keep it, for it cost you an hour.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Reader: “In line two I thought of a real bank, with money.” You meant the bank of a river.",
+      "a": "Write “river bank” in line two.",
+      "no": {
+       "Move the story into a bank.": "obeys-word-by-word",
+       "Expect later readers to work it out.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Reader: “I wanted to know what happened to the boat!” You left the boat out on purpose.",
+      "a": "The boat raised a question; decide whether to answer it.",
+      "no": {
+       "You must write the story of the boat now.": "obeys-word-by-word",
+       "The reader has not understood that you did it on purpose.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You are about to write on a classmate’s draft: “Bad start.”",
+      "a": "The start tells me about the weather, and I waited for the crash.",
+      "no": {
+       "Write a completely new start about the crash.": "obeys-word-by-word",
+       "The start is not bad at all, it is really great, and so is everything after it!": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A reader spends ten minutes on your text and then says, “I don’t get what it is for.”",
+      "a": "Write in one sentence what it is for, and check whether that sentence is in the text.",
+      "no": {
+       "Add a joke and a picture, to make it more lively and to keep the reader awake.": "obeys-word-by-word",
+       "Say that some texts are not for everybody and look for a better reader.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You asked three people, and all say, “Fine.”",
+      "a": "Ask each to say in one sentence what your text claims.",
+      "no": {
+       "Believe it: three people cannot all be wrong.": "obeys-word-by-word",
+       "Conclude that nobody has read it.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The reader says: “Too many facts at once in the first paragraph.”",
+      "a": "spread the facts, each one where it is needed",
+      "no": {
+       "take all the facts out of the text": "obeys-word-by-word",
+       "print the first paragraph in larger letters": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You disagree with a comment, but you are not sure.",
+      "a": "Try the change on a copy and read both versions.",
+      "no": {
+       "Make the change at once, for doubt means that you are wrong.": "obeys-word-by-word",
+       "Forget it, for it is your text.": "brushes-it-aside"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A classmate’s draft is full of “I think.” You find it annoying.",
+      "a": "showing one line where “I think” makes a fact sound unsure",
+      "no": {
+       "saying that nobody writes “I think”": "obeys-word-by-word",
+       "keeping it to yourself, as it is a small thing and a matter of habit": "brushes-it-aside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "letter-from-a-stranger",
+   "can": "stranger",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a text of your own that is at least a day old",
+      "q": "What does it claim? Where did I read a line twice?"
+     },
+     {
+      "t": "a page of rules or instructions that came with a game or a tool",
+      "q": "Which step would a beginner get wrong? Which word is not explained?"
+     },
+     {
+      "t": "an old school text of yours or of somebody who gives it to you for this",
+      "q": "Where did I become curious? Where did my thoughts wander off?"
+     },
+     {
+      "t": "this draft: “The trip was good. We saw many things. The guide said something about the walls, and that was why everybody laughed. In the end it was late.”",
+      "q": "What do I not learn? Which word tells me nothing?"
+     }
+    ]
+   },
+   "materials": "paper, two pens",
+   "setup": "the text: {t}",
+   "ask": "read it once without a pen; then read it again as a stranger and put a dot where something happens to you: a stop, a smile, a doubt | questions for this text: {q} | write a letter of five or six sentences to the writer: what you think the point is; two places that worked, and how; two places where you stopped, and why | give no orders; if you must advise, add the reason | check each sentence of your letter: is there a place in it? is there something that happened to you?",
+   "watch": [
+    {
+     "see": "your letter says “good” or “bad”",
+     "means": "the writer cannot use it yet",
+     "next": "add the line and what it did to you"
+    },
+    {
+     "see": "you have marked only spelling",
+     "means": "that is a check of slips",
+     "next": "go back to the first question: what is the point?"
+    },
+    {
+     "see": "you find nothing",
+     "means": "perhaps you read as the writer, who knows it all",
+     "next": "cover the title and ask after each paragraph: what do I know now?"
+    },
+    {
+     "see": "your comment sounds hard",
+     "means": "say it about the page, not the person",
+     "next": "begin with “In line …, I …”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-comments-to-a-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a report on the school garden",
+      "a": "“I don’t know why the garden matters until the last line.”",
+      "b": "“Make it funnier.”",
+      "c": "“‘Than’ should be ‘then’ in line 5.”",
+      "e": "“The part on worms and the part on soil say the same.”"
+     },
+     {
+      "d": "a story about a lost key",
+      "a": "“I guessed the end on page one.”",
+      "b": "“Set it in space.”",
+      "c": "“Mia is called Maya once.”",
+      "e": "“I could not tell who was speaking on page two.”"
+     },
+     {
+      "d": "a letter asking for a later bus",
+      "a": "“I agree, but what exactly should they do?”",
+      "b": "“Write it all in capitals so that they notice.”",
+      "c": "“The date is missing.”",
+      "e": "“You give four reasons, and I remember none.”"
+     },
+     {
+      "d": "directions to the lake",
+      "a": "“I turned at the wrong barn, for there are two.”",
+      "b": "“Use harder words, it sounds simple.”",
+      "c": "“A period is missing at the end.”",
+      "e": "“The time it takes comes last; I needed it first.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "comments on {d}: 1 {a} 2 {b} 3 {c} 4 {e}",
+   "ask": "write beside each comment: large, middle or small | write what probably happened to the reader | put them in the order in which you would work | for each: what will you do in the text? one line, with a verb | say no to one comment and give a reason that has to do with purpose or reader | check: could somebody else carry out your plan from these lines?",
+   "watch": [
+    {
+     "see": "you start with the slip",
+     "means": "it is quick, but its line may still be cut",
+     "next": "put it last"
+    },
+    {
+     "see": "you say yes to all four",
+     "means": "one of them may pull the text away from its purpose",
+     "next": "ask what the text is for"
+    },
+    {
+     "see": "you say no because you do not like it",
+     "means": "that is a feeling, not a reason yet",
+     "next": "finish: “It would hurt the text, since …”"
+    },
+    {
+     "see": "your plan says “improve the start”",
+     "means": "that is a wish",
+     "next": "say what the start will do then"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the levels of a text and the order of work": "revision-strategies",
+  "comments in shared documents on a screen": "shared-document-editing-and-collaboration",
+  "how teachers grade": "left out"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/getting-feedback/",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
+  "all comments and drafts invented; plain reasoning"
+ ],
+ "lines": {
+  "learn": "What does this comment on a text give the writer?",
+  "learn.p": "it names a place and says what happened to the reader there",
+  "learn.a": "it says what to change and leaves out why",
+  "learn.v": "it judges the whole and points to nothing",
+  "learn.p1": "Line four, lost: that is a place and what happened.",
+  "learn.a1": "The writer cannot tell what was wrong with it.",
+  "learn.v1": "Kind words, but nothing to keep or change.",
+  "learn.p2": "The place is the first sentence; the reader became curious.",
+  "learn.v2": "No place and no reason.",
+  "learn.a2": "The move may be right, but the reason is missing.",
+  "learn.p3": "The numbers are the place; belief is what happened.",
+  "learn.a3": "It says what to do on page two, not what happened there.",
+  "learn.v3": "Flow could be anything, anywhere.",
+  "learn.p4": "The end is the place, the surprise the event.",
+  "learn.a4": "One change, and no word on why.",
+  "learn.v4": "A mark, not a report.",
+  "learn.p5": "The list was skipped, and the reader says why.",
+  "learn.v5": "The reader is honest, but the writer learns nothing yet.",
+  "learn.a5": "A change of word without a reason.",
+  "learn.p6": "It shows the writer which lines work.",
+  "learn.a6": "The part is named, the reader’s trouble is not.",
+  "learn.v6": "That can be said of any draft.",
+  "learn.p7": "The place is “however”; a hope was not met.",
+  "learn.a7": "Perhaps it hurt, perhaps it was not understood; we are not told.",
+  "learn.v7": "Praise for the whole, with no line to look at.",
+  "learn.p8": "Third step, two readings, one open question.",
+  "learn.v8": "This tells about the other person’s taste.",
+  "learn.a8": "An order; perhaps the start was slow, but that is not said.",
+  "learn.p9": "The writer learns what the reader believed, and up to which line.",
+  "learn.a9": "It names the points but no reason.",
+  "learn.v9": "No place that worked is named.",
+  "learn.p10": "A place and a mix-up.",
+  "learn.a10": "What did the reader miss? We do not know.",
+  "learn.v10": "Both verdicts have no place.",
+  "learn.p11": "One word is named and what it failed to do.",
+  "learn.a11": "The number is exact, the reason is absent.",
+  "learn.v11": "That is about the person, not about the page.",
+  "next.i1": "What is the best next step for the writer?",
+  "next.i1.why": "The reader gives the place. The cause still has to be found in the text.",
+  "next.i2": "What should you find out before you decide?",
+  "next.i2.why": "The order hides a reason. When you know it, you can choose the cure yourself.",
+  "next.i3": "What is the best next step for the writer?",
+  "next.i3.why": "They differ on the cause, but both stumbled at one place.",
+  "next.i4": "What is the best next step for the writer?",
+  "next.i4.why": "The wrong reading shows that your text allows it.",
+  "next.i5": "What use is this to you?",
+  "next.i5.why": "Praise with a place shows which part does its work.",
+  "next.i6": "Which question would have brought you more?",
+  "next.i6.why": "It asks for a place and an event. “Don’t you think …?” would tell the friend what to say.",
+  "next.i7": "What is the best next step for the writer?",
+  "next.i7.why": "The commas can be mended last. First you need to know whether the point arrives.",
+  "next.i8": "What is the best next step for the writer?",
+  "next.i8.why": "A reader can be wrong about the cure. You decide, and you can say why.",
+  "next.i9": "What is the best next step for the writer?",
+  "next.i9.why": "With the line you can find the cause; without it you guess.",
+  "next.i10": "What do you answer first?",
+  "next.i10.why": "Answer what was asked. Slips can come later, if the writer wants them.",
+  "next.i11": "What do you mention first?",
+  "next.i11.why": "A gap can change whole paragraphs, and the slips may vanish with them.",
+  "next.i12": "What is the best next step for the writer?",
+  "next.i12.why": "What you explain aloud has to go onto the page.",
+  "next.i13": "How do you decide?",
+  "next.i13.why": "Purpose and audience settle it. Half of each cure may serve nobody.",
+  "next.i14": "What is the best next step for the writer?",
+  "next.i14.why": "A day’s distance and your own voice make you a little like a stranger.",
+  "next.i15": "What can you still do that keeps the work yours?",
+  "next.i15.why": "Feedback points at places; the writing stays yours. What your class allows is the rule.",
+  "next.i16": "What is the best next step for the writer?",
+  "next.i16.why": "If the five words are nearly the same, the reader is right.",
+  "next.i17": "What is the best next step for the writer?",
+  "next.i17.why": "A bare insult holds no information about the text. You need not act on it.",
+  "next.i18": "What do you judge?",
+  "next.i18.why": "You can help an argument that you do not agree with.",
+  "next.i19": "Where do you begin?",
+  "next.i19.why": "Large before small: what you mend early may fall out later.",
+  "next.i20": "Which comment helps?",
+  "next.i20.why": "It says what the ending did and what the reader was waiting for.",
+  "next.i21": "What is the best next step for the writer?",
+  "next.i21.why": "A slip needs a small cure. One slip often has twins.",
+  "next.i22": "What is the best next step for the writer?",
+  "next.i22.why": "The reader does not see the hour, only the sentence.",
+  "next.i23": "What is the best next step for the writer?",
+  "next.i23.why": "One added word closes the wrong door.",
+  "next.i24": "What can you conclude?",
+  "next.i24.why": "The comment shows an effect. Whether you want it is your choice.",
+  "next.i25": "Which version keeps your point and helps?",
+  "next.i25.why": "It says what the start does and what it made you wait for.",
+  "next.i26": "What is the best next step for the writer?",
+  "next.i26.why": "Often the purpose is in the writer’s head and not on the page.",
+  "next.i27": "What is the best next step for the writer?",
+  "next.i27.why": "If their three sentences differ, you have learned something that “fine” did not tell.",
+  "next.i28": "Which change answers the report?",
+  "next.i28.why": "“At once” is the trouble, not the facts.",
+  "next.i29": "What is the best next step for the writer?",
+  "next.i29.why": "With both versions on the table you can judge instead of argue.",
+  "next.i30": "What makes your comment useful?",
+  "next.i30.why": "One line and its effect can be checked; your annoyance cannot.",
+  "learn.p12": "It asks for a change, but it also gives the line and what happened there.",
+  "learn.p13": "It gives an order together with the place and the reader’s search."
+ }
+}

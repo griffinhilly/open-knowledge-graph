@@ -1,0 +1,1276 @@
+{
+ "topic": "basic-chord-concepts",
+ "learner": "self",
+ "understand": {
+  "chord": "a chord: three or more different notes that sound together",
+  "triad": "a triad: three notes in a stack, each time one letter is skipped: C (D) E (F) G",
+  "root": "the lowest note of the stack is the root; the chord has its name, even if the notes are played in another order",
+  "major": "major: 4 half steps, then 3; minor: 3, then 4",
+  "mood": "many people hear major as bright and minor as dark; that is a habit of listening, and tempo and loudness count as well",
+  "broken": "played one after another, the same notes are a broken chord, or arpeggio",
+  "two": "two notes together are an interval, not yet a triad"
+ },
+ "can": {
+  "root": {
+   "claim": "recognize",
+   "does": "finds the root of a triad in any order"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "adds the missing note of a major or minor triad"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a chord from a broken chord and from other notes"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds a chord wheel and reads triads from it"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses chords that hold the notes of a tune"
+  }
+ },
+ "errors": {
+  "takes-the-lowest": {
+   "looks": "takes the note that sounds lowest here",
+   "suggests": "the lowest one is the root in a neat stack",
+   "next": "write the letters so that each skips one"
+  },
+  "takes-another-one": {
+   "looks": "takes a note that is not at the bottom of the stack",
+   "suggests": "all three belong to the chord",
+   "next": "which one has the two others above it, always one letter skipped?"
+  },
+  "one-half-step-off": {
+   "looks": "is off by a half step",
+   "suggests": "the letter is right",
+   "next": "count again; between E and F, and B and C, there is only one half step"
+  },
+  "wrong-letter": {
+   "looks": "takes a letter that is not in the stack",
+   "suggests": "it lies close by",
+   "next": "skip one letter each time"
+  },
+  "kind-as-c": {
+   "looks": "takes it for a chord",
+   "suggests": "several notes or players are named",
+   "next": "are there three different notes, and at one moment?"
+  },
+  "kind-as-b": {
+   "looks": "takes it for a broken chord",
+   "suggests": "the letters belong to a triad",
+   "next": "do they come one by one?"
+  },
+  "kind-as-n": {
+   "looks": "thinks that it is neither",
+   "suggests": "it is not written like a chord in a book",
+   "next": "lay the letters in a stack: do they skip one each time?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-gives-the-name",
+   "can": "root",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "root",
+    "items": [
+     {
+      "id": "i1",
+      "show": "These three notes sound together, from low to high: B D F♯",
+      "a": "B",
+      "no": {
+       "D": "takes-another-one",
+       "F♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "These three notes sound together, from low to high: E G♯ C♯",
+      "a": "C♯",
+      "no": {
+       "E": "takes-the-lowest",
+       "G♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "These three notes sound together, from low to high: E♭ A♭ C",
+      "a": "A♭",
+      "no": {
+       "C": "takes-another-one",
+       "E♭": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "These three notes sound together, from low to high: D B♭ F",
+      "a": "B♭",
+      "no": {
+       "D": "takes-the-lowest",
+       "F": "takes-another-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "These three notes sound together, from low to high: C A F",
+      "a": "F",
+      "no": {
+       "A": "takes-another-one",
+       "C": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "These three notes sound together, from low to high: D A F",
+      "a": "D",
+      "no": {
+       "F": "takes-another-one",
+       "A": "takes-another-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "These three notes sound together, from low to high: F A♭ C",
+      "a": "F",
+      "no": {
+       "A♭": "takes-another-one",
+       "C": "takes-another-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "These three notes sound together, from low to high: B♭ D G",
+      "a": "G",
+      "no": {
+       "B♭": "takes-the-lowest",
+       "D": "takes-another-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "These three notes sound together, from low to high: D G B",
+      "a": "G",
+      "no": {
+       "B": "takes-another-one",
+       "D": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "These three notes sound together, from low to high: G♯ E B",
+      "a": "E",
+      "no": {
+       "G♯": "takes-the-lowest",
+       "B": "takes-another-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "These three notes sound together, from low to high: B♭ G E♭",
+      "a": "E♭",
+      "no": {
+       "G": "takes-another-one",
+       "B♭": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "These three notes sound together, from low to high: E♭ B♭ G♭",
+      "a": "E♭",
+      "no": {
+       "G♭": "takes-another-one",
+       "B♭": "takes-another-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "These three notes sound together, from low to high: D F♯ A",
+      "a": "D",
+      "no": {
+       "F♯": "takes-another-one",
+       "A": "takes-another-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "These three notes sound together, from low to high: A C♯ F♯",
+      "a": "F♯",
+      "no": {
+       "A": "takes-the-lowest",
+       "C♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "These three notes sound together, from low to high: B E G",
+      "a": "E",
+      "no": {
+       "G": "takes-another-one",
+       "B": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "These three notes sound together, from low to high: C♯ A E",
+      "a": "A",
+      "no": {
+       "C♯": "takes-the-lowest",
+       "E": "takes-another-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "These three notes sound together, from low to high: G E♭ C",
+      "a": "C",
+      "no": {
+       "E♭": "takes-another-one",
+       "G": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "These three notes sound together, from low to high: A E C",
+      "a": "A",
+      "no": {
+       "C": "takes-another-one",
+       "E": "takes-another-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "These three notes sound together, from low to high: B♭ D♭ F",
+      "a": "B♭",
+      "no": {
+       "D♭": "takes-another-one",
+       "F": "takes-another-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "These three notes sound together, from low to high: D♯ F♯ B",
+      "a": "B",
+      "no": {
+       "D♯": "takes-the-lowest",
+       "F♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "These three notes sound together, from low to high: C♯ F♯ A♯",
+      "a": "F♯",
+      "no": {
+       "A♯": "takes-another-one",
+       "C♯": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "These three notes sound together, from low to high: E C G",
+      "a": "C",
+      "no": {
+       "E": "takes-the-lowest",
+       "G": "takes-another-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "These three notes sound together, from low to high: D B G",
+      "a": "G",
+      "no": {
+       "B": "takes-another-one",
+       "D": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "These three notes sound together, from low to high: C G E♭",
+      "a": "C",
+      "no": {
+       "E♭": "takes-another-one",
+       "G": "takes-another-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "These three notes sound together, from low to high: G B♭ D",
+      "a": "G",
+      "no": {
+       "B♭": "takes-another-one",
+       "D": "takes-another-one"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "These three notes sound together, from low to high: E G C",
+      "a": "C",
+      "no": {
+       "E": "takes-the-lowest",
+       "G": "takes-another-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "These three notes sound together, from low to high: A D F♯",
+      "a": "D",
+      "no": {
+       "F♯": "takes-another-one",
+       "A": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "These three notes sound together, from low to high: E C♯ G♯",
+      "a": "C♯",
+      "no": {
+       "E": "takes-the-lowest",
+       "G♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "These three notes sound together, from low to high: C♯ A F♯",
+      "a": "F♯",
+      "no": {
+       "A": "takes-another-one",
+       "C♯": "takes-the-lowest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "These three notes sound together, from low to high: E B G",
+      "a": "E",
+      "no": {
+       "G": "takes-another-one",
+       "B": "takes-another-one"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "These three notes sound together, from low to high: B D♯ F♯",
+      "a": "B",
+      "no": {
+       "D♯": "takes-another-one",
+       "F♯": "takes-another-one"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "These three notes sound together, from low to high: C E A",
+      "a": "A",
+      "no": {
+       "C": "takes-the-lowest",
+       "E": "takes-another-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-gap",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "C major: C ? G",
+      "a": "E",
+      "no": {
+       "E♭": "one-half-step-off",
+       "F": "wrong-letter"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "B♭ minor: B♭ ? F",
+      "a": "D♭",
+      "no": {
+       "D": "one-half-step-off",
+       "E♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "D major: D F♯ ?",
+      "a": "A",
+      "no": {
+       "A♭": "one-half-step-off",
+       "B": "wrong-letter"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A minor: A ? E",
+      "a": "C",
+      "no": {
+       "C♯": "one-half-step-off",
+       "D": "wrong-letter"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "E♭ minor: E♭ ? B♭",
+      "a": "G♭",
+      "no": {
+       "G": "one-half-step-off",
+       "A♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "E minor: E G ?",
+      "a": "B",
+      "no": {
+       "B♭": "one-half-step-off",
+       "C♯": "wrong-letter"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "D minor: D ? A",
+      "a": "F",
+      "no": {
+       "F♯": "one-half-step-off",
+       "G": "wrong-letter"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "F♯ minor: F♯ ? C♯",
+      "a": "A",
+      "no": {
+       "A♯": "one-half-step-off",
+       "B": "wrong-letter"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A major: A C♯ ?",
+      "a": "E",
+      "no": {
+       "E♭": "one-half-step-off",
+       "F♯": "wrong-letter"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "E♭ major: E♭ ? B♭",
+      "a": "G",
+      "no": {
+       "G♭": "one-half-step-off",
+       "A♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "E major: E ? B",
+      "a": "G♯",
+      "no": {
+       "G": "one-half-step-off",
+       "A": "wrong-letter"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A♭ major: A♭ C ?",
+      "a": "E♭",
+      "no": {
+       "E": "one-half-step-off",
+       "F": "wrong-letter"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "B major: B ? F♯",
+      "a": "D♯",
+      "no": {
+       "D": "one-half-step-off",
+       "E": "wrong-letter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "F♯ major: F♯ ? C♯",
+      "a": "A♯",
+      "no": {
+       "A": "one-half-step-off",
+       "B": "wrong-letter"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "F minor: F A♭ ?",
+      "a": "C",
+      "no": {
+       "C♯": "one-half-step-off",
+       "D": "wrong-letter"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "C minor: C ? G",
+      "a": "E♭",
+      "no": {
+       "E": "one-half-step-off",
+       "F": "wrong-letter"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "B♭ major: B♭ ? F",
+      "a": "D",
+      "no": {
+       "D♭": "one-half-step-off",
+       "E♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "G minor: G B♭ ?",
+      "a": "D",
+      "no": {
+       "D♭": "one-half-step-off",
+       "E": "wrong-letter"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "G major: G ? D",
+      "a": "B",
+      "no": {
+       "B♭": "one-half-step-off",
+       "C": "wrong-letter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "F major: F ? C",
+      "a": "A",
+      "no": {
+       "A♭": "one-half-step-off",
+       "B♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "B minor: B D ?",
+      "a": "F♯",
+      "no": {
+       "F": "one-half-step-off",
+       "G♯": "wrong-letter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "E minor: E ? B",
+      "a": "G",
+      "no": {
+       "G♯": "one-half-step-off",
+       "A": "wrong-letter"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "G minor: G ? D",
+      "a": "B♭",
+      "no": {
+       "B": "one-half-step-off",
+       "C": "wrong-letter"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A minor: A C ?",
+      "a": "E",
+      "no": {
+       "E♭": "one-half-step-off",
+       "F♯": "wrong-letter"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A major: A ? E",
+      "a": "C♯",
+      "no": {
+       "C": "one-half-step-off",
+       "D": "wrong-letter"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "D major: D ? A",
+      "a": "F♯",
+      "no": {
+       "F": "one-half-step-off",
+       "G": "wrong-letter"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "F♯ minor: F♯ A ?",
+      "a": "C♯",
+      "no": {
+       "C": "one-half-step-off",
+       "D♯": "wrong-letter"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "F minor: F ? C",
+      "a": "A♭",
+      "no": {
+       "A": "one-half-step-off",
+       "B♭": "wrong-letter"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "B minor: B ? F♯",
+      "a": "D",
+      "no": {
+       "D♯": "one-half-step-off",
+       "E": "wrong-letter"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "B♭ minor: B♭ D♭ ?",
+      "a": "F",
+      "no": {
+       "F♯": "one-half-step-off",
+       "G": "wrong-letter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "together-or-in-turn",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "c": "A chord",
+     "b": "A broken chord",
+     "n": "Neither"
+    },
+    "items": [
+     {
+      "t": "Three friends sing C, E and G at the same moment.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A hand presses A, C and E on a piano.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Two people sing D and F♯, and a third joins on A; now all hold their notes.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "An accordion sounds F, A and C while one button is held.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A choir ends the song: low voices on G, middle ones on B, high ones on D.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Five players: two on E, two on G, one on C.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Four bells ring in one stroke: C, E, G and C.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "On a guitar, one quick stroke lets E, G♯ and B ring on together.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A pipe is stuck on G; you add C and E above it.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "D, F and A come from three phones that you started together.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Trumpet on B♭, horn on D, tuba on F, one long note each.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "b": "kind-as-b",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A harp plays C, E, G, E, one after the other.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "One singer warms up: “la” on F, A, C, A, F.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "The bugle call goes G, C, E, G.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "The left hand rocks: C, G, E, G, C, G, E, G.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A doorbell: first E, then C, then a low G.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A flute climbs up A, C, E and high A.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A guitar is plucked string by string, each note stopped before the next: D, F♯, A.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "A bass walks G, B, D, B under the song.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Three children, one bell each: E♭, then G, then B♭.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "The computer plays F, A♭, C very quickly, like beads.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Someone whistles B, D, F♯, D, B.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "c": "kind-as-c",
+       "n": "kind-as-n"
+      }
+     },
+     {
+      "t": "Two singers hold C and G.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "Ten violins play the same A.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A tune goes C, D, E, F, G.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "Low C, middle C and high C ring at once.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A singer goes G, A, G, A, G.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A drum beats three times.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A bass holds E, and a flute joins on B.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A child runs up the keys one by one: E, F, G, A, B.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "The choir sings the whole song in one voice.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A whistle slides from low to high without a stop.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     },
+     {
+      "t": "A tune goes D, E, D, C, B.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "c": "kind-as-c",
+       "b": "kind-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "chord-wheel",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "C major",
+      "p": "4 and 3",
+      "k": "C E G"
+     },
+     {
+      "r": "A minor",
+      "p": "3 and 4",
+      "k": "A C E"
+     },
+     {
+      "r": "F major",
+      "p": "4 and 3",
+      "k": "F A C"
+     },
+     {
+      "r": "E minor",
+      "p": "3 and 4",
+      "k": "E G B"
+     },
+     {
+      "r": "G major",
+      "p": "4 and 3",
+      "k": "G B D"
+     },
+     {
+      "r": "D minor",
+      "p": "3 and 4",
+      "k": "D F A"
+     }
+    ]
+   },
+   "materials": "paper, pencil, something round to draw around",
+   "setup": "your chord: {r}\nsteps: {p} half steps",
+   "ask": "draw a circle and mark it like a clock with 12 even places | write clockwise, beginning at the top: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B | start at the root and count clockwise: {p}; mark the three places and join them with lines | compare: {k} | trace the triangle on thin or loose paper and turn it to another root: read off a new chord of the same kind | flip the triangle over: it turned from major to minor, or the other way round | check three marks: the 12 places are even; your chord agrees with the key; the letters skip one each time",
+   "watch": [
+    {
+     "see": "one corner is off by one",
+     "means": "perhaps you counted the root as 1",
+     "next": "the first step ends at the next place"
+    },
+    {
+     "see": "the letters do not skip one",
+     "means": "a note has two names, such as D♯ and E♭",
+     "next": "choose the name that fits the stack"
+    },
+    {
+     "see": "the flipped triangle does not fit",
+     "means": "the places are not even",
+     "next": "fold the circle in half and in half again"
+    },
+    {
+     "see": "you would like to hear it",
+     "means": "you need no instrument for this card",
+     "next": "three people can hum it, or try a piano if one is at hand"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear; scissors with blunt tips, or careful tearing"
+  },
+  {
+   "id": "chord-under-a-tune",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t2": "1: C E G E; 2: A C A F; 3: G B D B; 4: C G E C",
+      "k": "C, F, G, C"
+     },
+     {
+      "t2": "1: G B D G; 2: C E G E; 3: F A C A; 4: E G C C",
+      "k": "G, C, F, C"
+     },
+     {
+      "t2": "1: E G E C; 2: F A F C; 3: D B G B; 4: E C G C",
+      "k": "C, F, G, C"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a tune in four measures: {t2}\nthree chords: C = C E G; F = F A C; G = G B D",
+   "ask": "write the tune and leave a line below each measure | look for the chord that holds all the notes of the measure; write its name below | compare: {k} | C belongs to two of the chords, and G does, too; which ones? why did one note not decide it? | now write a measure of your own with four notes from one of the chords, and add one note that does not belong to it | check two marks: each chord holds its measure; you can point to the strange note in your own measure",
+   "watch": [
+    {
+     "see": "two chords seem to fit",
+     "means": "they share a note",
+     "next": "look at the other notes of the measure"
+    },
+    {
+     "see": "you chose by the first note only",
+     "means": "it is often right and often not",
+     "next": "take all four together"
+    },
+    {
+     "see": "your strange note bothers you",
+     "means": "tunes have many of them; they pass by",
+     "next": "let it stand between two chord notes"
+    },
+    {
+     "see": "you would like to hear it",
+     "means": "hum the root under the tune, or ask two people to help",
+     "next": "low is loud enough"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "the feeling of major and minor": "major-and-minor-mood",
+  "one chord after another": "chord-progressions-introduction",
+  "singing a second part": "singing-in-harmony"
+ },
+ "sources": [
+  "the live page and the opened pages on chord progressions; triads worked out by script",
+  "“broken chord” and “arpeggio”: from memory, school knowledge"
+ ],
+ "lines": {
+  "root.i1": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i1.why": "In a stack with one letter skipped each time: B D F♯. B is at the bottom.",
+  "root.i2": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i2.why": "In a stack with one letter skipped each time: C♯ E G♯. C♯ is at the bottom.",
+  "root.i3": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i3.why": "In a stack with one letter skipped each time: A♭ C E♭. A♭ is at the bottom.",
+  "root.i4": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i4.why": "In a stack with one letter skipped each time: B♭ D F. B♭ is at the bottom.",
+  "root.i5": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i5.why": "In a stack with one letter skipped each time: F A C. F is at the bottom.",
+  "root.i6": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i6.why": "In a stack with one letter skipped each time: D F A. D is at the bottom.",
+  "root.i7": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i7.why": "In a stack with one letter skipped each time: F A♭ C. F is at the bottom.",
+  "root.i8": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i8.why": "In a stack with one letter skipped each time: G B♭ D. G is at the bottom.",
+  "root.i9": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i9.why": "In a stack with one letter skipped each time: G B D. G is at the bottom.",
+  "root.i10": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i10.why": "In a stack with one letter skipped each time: E G♯ B. E is at the bottom.",
+  "root.i11": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i11.why": "In a stack with one letter skipped each time: E♭ G B♭. E♭ is at the bottom.",
+  "root.i12": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i12.why": "In a stack with one letter skipped each time: E♭ G♭ B♭. E♭ is at the bottom.",
+  "root.i13": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i13.why": "In a stack with one letter skipped each time: D F♯ A. D is at the bottom.",
+  "root.i14": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i14.why": "In a stack with one letter skipped each time: F♯ A C♯. F♯ is at the bottom.",
+  "root.i15": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i15.why": "In a stack with one letter skipped each time: E G B. E is at the bottom.",
+  "root.i16": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i16.why": "In a stack with one letter skipped each time: A C♯ E. A is at the bottom.",
+  "root.i17": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i17.why": "In a stack with one letter skipped each time: C E♭ G. C is at the bottom.",
+  "root.i18": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i18.why": "In a stack with one letter skipped each time: A C E. A is at the bottom.",
+  "root.i19": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i19.why": "In a stack with one letter skipped each time: B♭ D♭ F. B♭ is at the bottom.",
+  "root.i20": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i20.why": "In a stack with one letter skipped each time: B D♯ F♯. B is at the bottom.",
+  "root.i21": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i21.why": "In a stack with one letter skipped each time: F♯ A♯ C♯. F♯ is at the bottom.",
+  "root.i22": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i22.why": "In a stack with one letter skipped each time: C E G. C is at the bottom.",
+  "root.i23": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i23.why": "In a stack with one letter skipped each time: G B D. G is at the bottom.",
+  "root.i24": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i24.why": "In a stack with one letter skipped each time: C E♭ G. C is at the bottom.",
+  "root.i25": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i25.why": "In a stack with one letter skipped each time: G B♭ D. G is at the bottom.",
+  "root.i26": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i26.why": "In a stack with one letter skipped each time: C E G. C is at the bottom.",
+  "root.i27": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i27.why": "In a stack with one letter skipped each time: D F♯ A. D is at the bottom.",
+  "root.i28": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i28.why": "In a stack with one letter skipped each time: C♯ E G♯. C♯ is at the bottom.",
+  "root.i29": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i29.why": "In a stack with one letter skipped each time: F♯ A C♯. F♯ is at the bottom.",
+  "root.i30": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i30.why": "In a stack with one letter skipped each time: E G B. E is at the bottom.",
+  "root.i31": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i31.why": "In a stack with one letter skipped each time: B D♯ F♯. B is at the bottom.",
+  "root.i32": "Put them into a stack with one letter skipped each time. Which note is the root?",
+  "root.i32.why": "In a stack with one letter skipped each time: A C E. A is at the bottom.",
+  "gap.i1": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i1.why": "From C go 4 half steps up: E. The chord is C E G.",
+  "gap.i2": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i2.why": "From B♭ go 3 half steps up: D♭. The chord is B♭ D♭ F.",
+  "gap.i3": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i3.why": "From F♯ go 3 half steps up: A. The chord is D F♯ A.",
+  "gap.i4": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i4.why": "From A go 3 half steps up: C. The chord is A C E.",
+  "gap.i5": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i5.why": "From E♭ go 3 half steps up: G♭. The chord is E♭ G♭ B♭.",
+  "gap.i6": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i6.why": "From G go 4 half steps up: B. The chord is E G B.",
+  "gap.i7": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i7.why": "From D go 3 half steps up: F. The chord is D F A.",
+  "gap.i8": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i8.why": "From F♯ go 3 half steps up: A. The chord is F♯ A C♯.",
+  "gap.i9": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i9.why": "From C♯ go 3 half steps up: E. The chord is A C♯ E.",
+  "gap.i10": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i10.why": "From E♭ go 4 half steps up: G. The chord is E♭ G B♭.",
+  "gap.i11": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i11.why": "From E go 4 half steps up: G♯. The chord is E G♯ B.",
+  "gap.i12": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i12.why": "From C go 3 half steps up: E♭. The chord is A♭ C E♭.",
+  "gap.i13": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i13.why": "From B go 4 half steps up: D♯. The chord is B D♯ F♯.",
+  "gap.i14": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i14.why": "From F♯ go 4 half steps up: A♯. The chord is F♯ A♯ C♯.",
+  "gap.i15": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i15.why": "From A♭ go 4 half steps up: C. The chord is F A♭ C.",
+  "gap.i16": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i16.why": "From C go 3 half steps up: E♭. The chord is C E♭ G.",
+  "gap.i17": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i17.why": "From B♭ go 4 half steps up: D. The chord is B♭ D F.",
+  "gap.i18": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i18.why": "From B♭ go 4 half steps up: D. The chord is G B♭ D.",
+  "gap.i19": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i19.why": "From G go 4 half steps up: B. The chord is G B D.",
+  "gap.i20": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i20.why": "From F go 4 half steps up: A. The chord is F A C.",
+  "gap.i21": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i21.why": "From D go 4 half steps up: F♯. The chord is B D F♯.",
+  "gap.i22": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i22.why": "From E go 3 half steps up: G. The chord is E G B.",
+  "gap.i23": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i23.why": "From G go 3 half steps up: B♭. The chord is G B♭ D.",
+  "gap.i24": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i24.why": "From C go 4 half steps up: E. The chord is A C E.",
+  "gap.i25": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i25.why": "From A go 4 half steps up: C♯. The chord is A C♯ E.",
+  "gap.i26": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i26.why": "From D go 4 half steps up: F♯. The chord is D F♯ A.",
+  "gap.i27": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i27.why": "From A go 4 half steps up: C♯. The chord is F♯ A C♯.",
+  "gap.i28": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i28.why": "From F go 3 half steps up: A♭. The chord is F A♭ C.",
+  "gap.i29": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i29.why": "From B go 3 half steps up: D. The chord is B D F♯.",
+  "gap.i30": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing?",
+  "gap.i30.why": "From D♭ go 4 half steps up: F. The chord is B♭ D♭ F.",
+  "kind": "What do you hear?",
+  "kind.c": "three or more different notes at once",
+  "kind.b": "the notes of a triad one after another",
+  "kind.n": "too few different notes, or a tune that does not follow a triad",
+  "kind.c1": "Three different notes at once.",
+  "kind.c2": "All keys go down together.",
+  "kind.c3": "While all three hold, D F♯ A sound together.",
+  "kind.c4": "One button, but three notes.",
+  "kind.c5": "The last sound holds G, B and D.",
+  "kind.c6": "Doubled notes do not matter; three different ones are there.",
+  "kind.c7": "C is there twice; E and G make it three different notes.",
+  "kind.c8": "The stroke is so quick that all ring at once.",
+  "kind.c9": "The stuck note counts as well.",
+  "kind.c10": "It does not matter what the notes come from.",
+  "kind.c11": "Three instruments build one stack.",
+  "kind.b1": "The triad C E G, note by note.",
+  "kind.b2": "One voice can only sing one note at a time.",
+  "kind.b3": "All its notes belong to C E G.",
+  "kind.b4": "The notes of one chord take turns.",
+  "kind.b5": "Three notes of one triad, falling.",
+  "kind.b6": "A flute plays them one by one.",
+  "kind.b7": "Nothing overlaps, so the chord is broken up.",
+  "kind.b8": "It spells out G B D.",
+  "kind.b9": "They ring in turn, not together.",
+  "kind.b10": "Fast, but still in a row.",
+  "kind.b11": "The notes of one minor triad come one by one.",
+  "kind.n1": "Two different notes are an interval.",
+  "kind.n2": "Ten players, one note.",
+  "kind.n3": "It climbs by steps and skips no letter.",
+  "kind.n4": "Three keys, but one letter: no different notes.",
+  "kind.n5": "Two neighbors take turns.",
+  "kind.n6": "These strokes have no letters at all.",
+  "kind.n7": "Two notes; a third would be needed.",
+  "kind.n8": "A run of neighbors.",
+  "kind.n9": "Many people, one note at a time.",
+  "kind.n10": "There are no separate notes in it.",
+  "kind.n11": "Neighbor follows neighbor."
+ }
+}

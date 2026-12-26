@@ -1,0 +1,579 @@
+{
+ "topic": "function-tables",
+ "learner": "self",
+ "understand": {
+  "pair": "a function gives each input exactly one output; a rule such as y = 3x + 1 tells how",
+  "step": "if the output changes by the same amount each time the input grows by 1, that amount is the number in front of x",
+  "start": "the rest is what comes out for x = 0; find it with any row",
+  "check": "a rule is right for a table only if it fits every row",
+  "points": "each row is a point (input, output)"
+ },
+ "can": {
+  "two-things-to-each-number": {
+   "claim": "produce",
+   "does": "finds the hidden rule in a table and uses it"
+  },
+  "write-the-rule": {
+   "claim": "produce",
+   "does": "writes the rule of a table as y = …"
+  },
+  "does-the-rule-fit": {
+   "claim": "transfer",
+   "does": "chooses rules that fit every row, goes backwards, tells functions from others, finds slips"
+  },
+  "the-secret-rule": {
+   "claim": "explain",
+   "does": "makes a table for a rule, finds the rule back and runs it backwards"
+  }
+ },
+ "errors": {
+  "checks-the-first-row-only": {
+   "looks": "takes a rule that does not fit all rows",
+   "suggests": "one row does not settle a rule",
+   "next": "test the next row"
+  },
+  "takes-the-output-step": {
+   "looks": "takes the step of the output although the input grows by more than 1",
+   "suggests": "the step for 1 is needed",
+   "next": "divide by the step of the input"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "puts-the-output-in": {
+   "looks": "puts the output into the rule",
+   "suggests": "the output is what came out",
+   "next": "go backwards from it"
+  },
+  "swaps-the-once-and-the-each": {
+   "looks": "mixes up what comes once and what comes each time",
+   "suggests": "only the part for each one is multiplied",
+   "next": "what happens for 0? what is added for 1 more?"
+  },
+  "thinks-zero-gives-zero": {
+   "looks": "thinks that the input 0 always gives 0",
+   "suggests": "a number may be added at the end",
+   "next": "put 0 into the rule"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "adds-instead-of-pairing": {
+   "looks": "calculates with the two numbers and does not pair them",
+   "suggests": "a row is a point (input, output)",
+   "next": "which number goes across?"
+  },
+  "takes-any-growth-for-even": {
+   "looks": "takes any growing row for even growth",
+   "suggests": "the steps must be equal",
+   "next": "write the steps down"
+  },
+  "ignores-the-gap": {
+   "looks": "does not see that the inputs jump",
+   "suggests": "two steps in, twice the change out",
+   "next": "how far apart are the inputs?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "uses-one-row-only": {
+   "looks": "finds a rule that fits only one row of the table",
+   "suggests": "one row does not settle a rule",
+   "next": "try your rule on all the rows"
+  },
+  "stops-after-one-step": {
+   "looks": "does only the first of the two things",
+   "suggests": "the rule has two steps",
+   "next": "what still has to be done to the number?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "a small slip in counting",
+   "next": "work it out once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-things-to-each-number",
+   "can": "two-things-to-each-number",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "machine",
+   "items": 8,
+   "params": {
+    "two": true
+   }
+  },
+  {
+   "id": "write-the-rule",
+   "can": "write-the-rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "does-the-rule-fit",
+   "can": "does-the-rule-fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ftab",
+    "items": [
+     {
+      "id": "i1",
+      "show": "in 1, 2, 3\nout 5, 8, 11",
+      "a": "y = 3x + 2",
+      "no": {
+       "y = x + 4": "checks-the-first-row-only",
+       "y = 3x": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "in 2, 4, 6\nout 5, 9, 13",
+      "a": "y = 2x + 1",
+      "no": {
+       "y = 4x − 3": "takes-the-output-step",
+       "y = x + 3": "checks-the-first-row-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "in 0, 1, 2\nout 7, 6, 5",
+      "a": "y = 7 − x",
+      "no": {
+       "y = x + 7": "goes-the-wrong-way",
+       "y = 7x": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "in 1, 2, 3, 4\nout 3, 9, 27, 81",
+      "a": "times 3 each time",
+      "no": {
+       "plus 6 each time": "checks-the-first-row-only",
+       "plus 3 each time": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "in 1, 2, 3, 4\nout 1, 4, 9, 16",
+      "a": "y = x²",
+      "no": {
+       "y = 3x − 2": "checks-the-first-row-only",
+       "y = 2x": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = 4x − 1",
+      "a": "19",
+      "no": {
+       "16": "works-in-the-wrong-order",
+       "44": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 5x − 2",
+      "a": "7",
+      "no": {
+       "163": "puts-the-output-in",
+       "8.6": "undoes-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "For every input the output is 5.",
+      "a": "Yes, each input has one output.",
+      "no": {
+       "No, the outputs must differ.": "thinks-outputs-may-not-repeat",
+       "No, a rule needs an x.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "in 2, 2, 3\nout 5, 8, 9",
+      "a": "No, 2 has two outputs.",
+      "no": {
+       "Yes, all the outputs differ.": "misses-an-input-with-two-outputs",
+       "Yes, you may use 2 again.": "misses-an-input-with-two-outputs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = 2x + 3, and x grows by 1.",
+      "a": "by 2",
+      "no": {
+       "by 3": "swaps-the-once-and-the-each",
+       "by 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "in 3, 4, 5, 6\nout 10, 14, 18, 22",
+      "a": "−2",
+      "no": {
+       "0": "thinks-zero-gives-zero",
+       "2": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "in 10, 20, 30\nout 25, 45, 65",
+      "a": "y = 2x + 5",
+      "no": {
+       "y = 20x + 5": "takes-the-output-step",
+       "y = x + 15": "checks-the-first-row-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "in 1, 2, 3\nout 4, 6, 8, and the idea y = 4x",
+      "a": "Test it on the other rows.",
+      "no": {
+       "It fits, so it is right.": "checks-the-first-row-only",
+       "Use only the last row.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "one single row: in 2, out 8",
+      "a": "more than you can list",
+      "no": {
+       "exactly one": "claims-too-much",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Line 1: in 1, 2, 3 and out 4, 7, 10\nLine 2: each step adds 3\nLine 3: so y = x + 3",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "checks-the-first-row-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Line 1: y = 6 − 2x for x = 4\nLine 2: = 6 − 8\nLine 3: = 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: in 1, 2, 3 and out 6, 11, 16\nLine 2: the step is 5, so 5x\nLine 3: 5 × 1 = 5, so add 1\nLine 4: y = 5x + 1",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: in 2, 4, 6 and out 7, 13, 19\nLine 2: the step is 6, so 6x\nLine 3: 6 × 2 = 12, so take 5 away\nLine 4: y = 6x − 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A taxi costs 4 dollars to get in and 2 dollars for each mile.",
+      "a": "in 0, 1, 2 – out 4, 6, 8",
+      "no": {
+       "in 0, 1, 2 – out 0, 2, 4": "forgets-the-start",
+       "in 0, 1, 2 – out 2, 6, 10": "swaps-the-once-and-the-each"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "It is 20 cm long and gets 3 cm shorter each hour. x counts the hours.",
+      "a": "y = 20 − 3x",
+      "no": {
+       "y = 3x − 20": "turns-the-subtraction-around",
+       "y = 20x − 3": "swaps-the-once-and-the-each"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "in 1, 2, 3, ?\nout 7, 9, 11, 15",
+      "a": "5",
+      "no": {
+       "4": "counts-one-step-too-few",
+       "35": "puts-the-output-in"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You draw the rows of y = 2x − 1 as points.",
+      "a": "on a straight line",
+      "no": {
+       "on a curve that bends up": "may-be-guessing",
+       "anywhere, with no order": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "in 3, out 8",
+      "a": "(3, 8)",
+      "no": {
+       "(8, 3)": "swaps-x-and-y",
+       "(3, 11)": "adds-instead-of-pairing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The inputs are 0, 1, 2 each time.",
+      "a": "out 3, 5, 7",
+      "no": {
+       "out 3, 6, 12": "takes-any-growth-for-even",
+       "out 3, 4, 7": "takes-any-growth-for-even"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "in 5, 1, 3\nout 17, 5, 11",
+      "a": "y = 3x + 2",
+      "no": {
+       "y = x + 12": "checks-the-first-row-only",
+       "y = 5x − 8": "checks-the-first-row-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "in −1, 0, 1\nout 3, 0, −3",
+      "a": "y = −3x",
+      "no": {
+       "y = 3x": "takes-the-wrong-sign",
+       "y = x + 4": "checks-the-first-row-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "in 1, 2, 4\nout 5, 8, 14",
+      "a": "yes, 3 for each step in",
+      "no": {
+       "no, by 3 and then by 6": "ignores-the-gap",
+       "no, the 3 is left out": "ignores-the-gap"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "y = x² + 1",
+      "a": "5, 2, 1",
+      "no": {
+       "−3, 0, 1": "keeps-a-square-negative",
+       "−3, −1, 1": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = 10/x",
+      "a": "10, 5, 2",
+      "no": {
+       "10, 20, 50": "multiplies-instead-of-dividing",
+       "9, 8, 5": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = 2x and y = x²",
+      "a": "0 and 2",
+      "no": {
+       "only 2": "finds-one-answer-only",
+       "every input": "claims-too-much"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A: double, then add 6. B: add 3, then double.",
+      "a": "They always agree.",
+      "no": {
+       "They never agree.": "does-not-test-the-claim",
+       "They agree only for 0.": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-secret-rule",
+   "can": "the-secret-rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "y = 3x − 2",
+      "i": "5, 1, 4 and 0",
+      "o": "13, 1, 10 and −2",
+      "b": "40",
+      "k": "14",
+      "w": "add 2, then divide by 3"
+     },
+     {
+      "r": "y = 4x + 3",
+      "i": "5, 1, 4 and 0",
+      "o": "23, 7, 19 and 3",
+      "b": "43",
+      "k": "10",
+      "w": "take 3, then divide by 4"
+     },
+     {
+      "r": "y = 10 − 2x",
+      "i": "5, 1, 4 and 0",
+      "o": "0, 8, 2 and 10",
+      "b": "−10",
+      "k": "10",
+      "w": "take it from 10, then divide by 2"
+     },
+     {
+      "r": "y = 5x + 1",
+      "i": "5, 1, 4 and 0",
+      "o": "26, 6, 21 and 1",
+      "b": "51",
+      "k": "10",
+      "w": "take 1, then divide by 5"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a second sheet to cover with",
+   "setup": "the secret rule is {r}; with a partner: do not show it; alone: cover it and work from the table a day later",
+   "ask": "make a table for the inputs {i}, in this order ({o}) | why are the inputs mixed up and not 1, 2, 3? | find the rule from the table: sort the rows, find the step for 1, then the output for 0 | test it on every row | backwards: {b} came out; what went in? ({k}: {w}) | draw the rows as points; what do you see? | make up a table that fits two different rules in its first row only",
+   "watch": [
+    {
+     "see": "the rule fits only one row",
+     "means": "the first idea was not tested",
+     "next": "put in the next input"
+    },
+    {
+     "see": "the step is read off neighbors that are not 1 apart",
+     "means": "the gap between inputs was left out",
+     "next": "divide the change of the output by the change of the input"
+    },
+    {
+     "see": "a rule that looks different gives the same table",
+     "means": "it may be the same rule, such as 2(x + 3) and 2x + 6",
+     "next": "test it with three inputs"
+    },
+    {
+     "see": "backwards in the wrong order",
+     "means": "undo the last thing first",
+     "next": "run your input forward again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rules with squares or powers with fresh numbers": "no form; the list has four",
+  "going backwards in a rule of two things with fresh numbers": "machine two asks for the output only"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ768242.pdf (summary only)",
+  "https://par.nsf.gov/servlets/purl/10559293 (summary only)"
+ ],
+ "lines": {
+  "ftab.i1": "Which rule fits every row? Tap one. Then tap the check mark.",
+  "ftab.i1.why": "3 × 1 + 2 = 5, 3 × 2 + 2 = 8, 3 × 3 + 2 = 11.",
+  "ftab.i2": "The inputs go up by 2. Which rule fits? Tap one. Then tap the check mark.",
+  "ftab.i2.why": "4 more for 2 steps means 2 for each step: 2 × 2 + 1 = 5, 2 × 4 + 1 = 9.",
+  "ftab.i3": "Which rule makes the output fall? Tap one. Then tap the check mark.",
+  "ftab.i3.why": "7 − 0 = 7, 7 − 1 = 6, 7 − 2 = 5.",
+  "ftab.i4": "What happens from row to row? Tap one. Then tap the check mark.",
+  "ftab.i4.why": "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81. The steps 6, 18, 54 are not equal.",
+  "ftab.i5": "Which rule belongs to this table? Tap one. Then tap the check mark.",
+  "ftab.i5.why": "3x − 2 fits rows 1 and 2, but for 3 it gives 7.",
+  "ftab.i6": "What comes out for x = 5? Tap one. Then tap the check mark.",
+  "ftab.i6.why": "4 × 5 = 20, and 20 − 1 = 19.",
+  "ftab.i7": "33 came out. What went in? Tap one. Then tap the check mark.",
+  "ftab.i7.why": "Go backwards: 33 + 2 = 35, and 35 ÷ 5 = 7.",
+  "ftab.i8": "Is this a function? Tap one. Then tap the check mark.",
+  "ftab.i8.why": "The same output may come again and again.",
+  "ftab.i9": "Can this table belong to a function? Tap one. Then tap the check mark.",
+  "ftab.i9.why": "A function gives each input exactly one output.",
+  "ftab.i10": "By how much does y grow? Tap one. Then tap the check mark.",
+  "ftab.i10.why": "One more x adds 2. The 3 is added only once.",
+  "ftab.i11": "What comes out for input 0? Tap one. Then tap the check mark.",
+  "ftab.i11.why": "The step is 4. Three steps back from 10 are 6, 2 and −2. The rule is y = 4x − 2.",
+  "ftab.i12": "The inputs are tens. Which rule fits? Tap one. Then tap the check mark.",
+  "ftab.i12.why": "20 more for 10 steps is 2 for each. Then 2 × 10 + 5 = 25.",
+  "ftab.i13": "A rule fits the first row. What now? Tap one. Then tap the check mark.",
+  "ftab.i13.why": "4 × 2 = 8, not 6. The rule y = 2x + 2 fits all three.",
+  "ftab.i14": "How many rules send 2 to 8? Tap one. Then tap the check mark.",
+  "ftab.i14.why": "4x, x + 6, x³, 3x + 2, 2x + 4 and so on. One row does not settle the rule.",
+  "ftab.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "ftab.i15.why": "3 for each step means 3x. The rule is y = 3x + 1.",
+  "ftab.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ftab.i16.why": "6 − 8 = −2.",
+  "ftab.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "ftab.i17.why": "It fits all rows: 6, 11, 16.",
+  "ftab.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ftab.i18.why": "The inputs go up by 2, so it is 3 for each step: y = 3x + 1.",
+  "ftab.i19": "Which table fits the story? Tap one. Then tap the check mark.",
+  "ftab.i19.why": "For 0 miles you pay 4 already. Then 2 more for each mile.",
+  "ftab.i20": "Which rule fits the candle? Tap one. Then tap the check mark.",
+  "ftab.i20.why": "After 0 hours it is 20 cm, after 1 hour 17 cm.",
+  "ftab.i21": "Which input is missing? Tap one. Then tap the check mark.",
+  "ftab.i21.why": "y = 2x + 5. From 15: 15 − 5 = 10, and 10 ÷ 2 = 5.",
+  "ftab.i22": "How do the points lie? Tap one. Then tap the check mark.",
+  "ftab.i22.why": "Each step to the right goes up by the same amount, 2.",
+  "ftab.i23": "Which point belongs to this row? Tap one. Then tap the check mark.",
+  "ftab.i23.why": "The input goes across and stands first.",
+  "ftab.i24": "In which table does y grow evenly? Tap one. Then tap the check mark.",
+  "ftab.i24.why": "The steps are 2 and 2. In the others they are 3 and 6, or 1 and 3.",
+  "ftab.i25": "The rows are not in order. Which rule fits? Tap one. Then tap the check mark.",
+  "ftab.i25.why": "All three send 5 to 17. Only 3x + 2 also gives 5 and 11.",
+  "ftab.i26": "Which rule fits below zero too? Tap one. Then tap the check mark.",
+  "ftab.i26.why": "−3 × (−1) = 3, −3 × 0 = 0, −3 × 1 = −3.",
+  "ftab.i27": "Does y grow evenly here? Tap one. Then tap the check mark.",
+  "ftab.i27.why": "From 2 to 4 are two steps, and 2 × 3 = 6.",
+  "ftab.i28": "What comes out for −2, −1, 0? Tap one. Then tap the check mark.",
+  "ftab.i28.why": "(−2)² + 1 = 5, (−1)² + 1 = 2, 0² + 1 = 1.",
+  "ftab.i29": "Which outputs belong to 1, 2, 5? Tap one. Then tap the check mark.",
+  "ftab.i29.why": "10 ÷ 1, 10 ÷ 2, 10 ÷ 5.",
+  "ftab.i30": "For which inputs do both rules agree? Tap one. Then tap the check mark.",
+  "ftab.i30.why": "0 and 0, 4 and 4. For 1 they give 2 and 1.",
+  "ftab.i31": "How do these two rules go together? Tap one. Then tap the check mark.",
+  "ftab.i31.why": "2(x + 3) = 2x + 6. For 1 both give 8."
+ }
+}

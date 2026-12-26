@@ -1,0 +1,940 @@
+{
+ "topic": "gravitational-potential-energy",
+ "learner": "self",
+ "understand": {
+  "what": "energy stored because a thing has been raised against gravity",
+  "rule": "PE = mass × g × height, in joules; g = 10 N/kg on this page (9.8 more exactly)",
+  "level": "the height is counted from a zero level that you choose; only the difference in height matters",
+  "path": "the way up does not matter, straight, by stairs or by a ramp",
+  "use": "on the way down the stored energy becomes energy of motion, heat and sound"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses twice and three times the height"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out stored energy, height or mass"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells what changes stored energy of height and what does not"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "measures and compares stored energy at home"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim with one case"
+  }
+ },
+ "errors": {
+  "leaves-out-the-height": {
+   "looks": "leaves out the height",
+   "suggests": "weight alone is a force, not energy",
+   "next": "multiply by the meters too"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "forgets-the-start-height": {
+   "looks": "counts from the ground",
+   "suggests": "it did not start at the ground",
+   "next": "subtract the height at the start"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "takes-the-length-of-the-way": {
+   "looks": "uses the length of the way",
+   "suggests": "gravity only counts how far up",
+   "next": "which number tells the height?"
+  },
+  "forgets-the-zero-level": {
+   "looks": "counts from the floor",
+   "suggests": "another zero level was chosen",
+   "next": "measure the height from the level named"
+  },
+  "uses-g-of-earth": {
+   "looks": "uses the g of Earth",
+   "suggests": "another world pulls with another strength",
+   "next": "which world is the thing on?"
+  },
+  "pe-as-u": {
+   "looks": "puts it under “it grows”",
+   "suggests": "work, speed or effort is mentioned",
+   "next": "is it higher above the zero level, or heavier?"
+  },
+  "pe-as-s": {
+   "looks": "puts it under “it stays the same”",
+   "suggests": "nothing seems to move up or down, or it only moves",
+   "next": "compare the height before and after"
+  },
+  "pe-as-d": {
+   "looks": "puts it under “it shrinks”",
+   "suggests": "a loss is mentioned",
+   "next": "is it really lower, or lighter?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-height-more-energy",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct"
+    ]
+   }
+  },
+  {
+   "id": "joules-on-the-shelf",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "60 J",
+      "no": {
+       "30 J": "leaves-out-the-height",
+       "15 J": "adds-instead"
+      },
+      "show": "A box of 3 kg stands on a shelf 2 m above the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i2",
+      "a": "9 J",
+      "no": {
+       "0.9 J": "forgets-g",
+       "5 J": "leaves-out-the-height"
+      },
+      "show": "A box of 0.5 kg stands on a shelf 1.8 m above the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i3",
+      "a": "180 J",
+      "no": {
+       "23.5 J": "adds-instead",
+       "18 J": "forgets-g"
+      },
+      "show": "A box of 12 kg stands on a shelf 1.5 m above the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i4",
+      "a": "12 J",
+      "no": {
+       "1.2 J": "forgets-g",
+       "12.6 J": "adds-instead"
+      },
+      "show": "A box of 2 kg stands on a shelf 0.6 m above the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i5",
+      "a": "1.5 m",
+      "no": {
+       "240 m": "multiplies-instead",
+       "6 m": "stops-one-step-early"
+      },
+      "show": "A bag of 4 kg has 60 J more stored on a hook than on the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i6",
+      "a": "1.8 m",
+      "no": {
+       "9 m": "stops-one-step-early",
+       "18 m": "forgets-g"
+      },
+      "show": "A bag of 5 kg has 90 J more stored on a hook than on the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i7",
+      "a": "1.5 m",
+      "no": {
+       "15 m": "forgets-g",
+       "4.5 m": "stops-one-step-early"
+      },
+      "show": "A bag of 3 kg has 45 J more stored on a hook than on the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i8",
+      "a": "1.5 m",
+      "no": {
+       "15 m": "forgets-g",
+       "12 m": "stops-one-step-early"
+      },
+      "show": "A bag of 8 kg has 120 J more stored on a hook than on the floor (g = 10 N/kg)."
+     },
+     {
+      "id": "i9",
+      "a": "60 J",
+      "no": {
+       "30 J": "halves-it",
+       "6 J": "forgets-g"
+      },
+      "show": "A crate of 4 kg is lifted from a step 0.5 m high to a shelf 2 m high (g = 10 N/kg)."
+     },
+     {
+      "id": "i10",
+      "a": "90 J",
+      "no": {
+       "108 J": "forgets-the-start-height",
+       "9 J": "forgets-g"
+      },
+      "show": "A crate of 6 kg is lifted from a step 0.3 m high to a shelf 1.8 m high (g = 10 N/kg)."
+     },
+     {
+      "id": "i11",
+      "a": "60 J",
+      "no": {
+       "6 J": "forgets-g",
+       "160 J": "adds-instead"
+      },
+      "show": "A crate of 5 kg is lifted from a step 1 m high to a shelf 2.2 m high (g = 10 N/kg)."
+     },
+     {
+      "id": "i12",
+      "a": "100 J",
+      "no": {
+       "10 J": "forgets-g",
+       "120 J": "forgets-the-start-height"
+      },
+      "show": "A crate of 10 kg is lifted from a step 0.2 m high to a shelf 1.2 m high (g = 10 N/kg)."
+     },
+     {
+      "id": "i13",
+      "a": "120 J",
+      "no": {
+       "43 J": "adds-instead",
+       "40 J": "thinks-nothing-changes"
+      },
+      "show": "A bucket has 40 J stored at some height. It is raised to 3 times that height."
+     },
+     {
+      "id": "i14",
+      "a": "50 J",
+      "no": {
+       "25 J": "thinks-nothing-changes",
+       "27 J": "adds-instead"
+      },
+      "show": "A bucket has 25 J stored at some height. It is raised to 2 times that height."
+     },
+     {
+      "id": "i15",
+      "a": "60 J",
+      "no": {
+       "17 J": "adds-instead",
+       "12 J": "thinks-nothing-changes"
+      },
+      "show": "A bucket has 12 J stored at some height. It is raised to 5 times that height."
+     },
+     {
+      "id": "i16",
+      "a": "240 J",
+      "no": {
+       "64 J": "adds-instead",
+       "60 J": "thinks-nothing-changes"
+      },
+      "show": "A bucket has 60 J stored at some height. It is raised to 4 times that height."
+     },
+     {
+      "id": "i17",
+      "a": "150 J",
+      "no": {
+       "450 J": "adds-instead",
+       "15 J": "forgets-g"
+      },
+      "show": "A pack of 5 kg gets to a loft 3 m up by a ramp 6 m long. Leave friction aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i18",
+      "a": "200 J",
+      "no": {
+       "800 J": "takes-the-length-of-the-way",
+       "20 J": "forgets-g"
+      },
+      "show": "A pack of 8 kg gets to a loft 2.5 m up by a ramp 10 m long. Leave friction aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i19",
+      "a": "800 J",
+      "no": {
+       "2,400 J": "takes-the-length-of-the-way",
+       "80 J": "forgets-g"
+      },
+      "show": "A pack of 20 kg gets to a loft 4 m up by a ramp 12 m long. Leave friction aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i20",
+      "a": "60 J",
+      "no": {
+       "6 J": "forgets-g",
+       "210 J": "adds-instead"
+      },
+      "show": "A pack of 3 kg gets to a loft 2 m up by a ramp 5 m long. Leave friction aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i21",
+      "a": "0 J",
+      "no": {
+       "16 J": "forgets-the-zero-level",
+       "20 J": "leaves-out-the-height"
+      },
+      "show": "A parcel of 2 kg is on a table 0.8 m high. The table top is chosen as the zero level."
+     },
+     {
+      "id": "i22",
+      "a": "0 J",
+      "no": {
+       "1.05 J": "forgets-g",
+       "15 J": "leaves-out-the-height"
+      },
+      "show": "A parcel of 1.5 kg is on a table 0.7 m high. The table top is chosen as the zero level."
+     },
+     {
+      "id": "i23",
+      "a": "0 J",
+      "no": {
+       "40 J": "leaves-out-the-height",
+       "36 J": "forgets-the-zero-level"
+      },
+      "show": "A parcel of 4 kg is on a table 0.9 m high. The table top is chosen as the zero level."
+     },
+     {
+      "id": "i24",
+      "a": "80 J",
+      "no": {
+       "500 J": "uses-g-of-earth",
+       "50 J": "forgets-g"
+      },
+      "show": "A rover part of 10 kg is raised 5 m on the Moon, where g = 1.6 N/kg."
+     },
+     {
+      "id": "i25",
+      "a": "148 J",
+      "no": {
+       "74 J": "leaves-out-the-height",
+       "40 J": "forgets-g"
+      },
+      "show": "A rover part of 20 kg is raised 2 m on Mars, where g = 3.7 N/kg."
+     },
+     {
+      "id": "i26",
+      "a": "32 J",
+      "no": {
+       "20 J": "forgets-g",
+       "8 J": "leaves-out-the-height"
+      },
+      "show": "A rover part of 5 kg is raised 4 m on the Moon, where g = 1.6 N/kg."
+     },
+     {
+      "id": "i27",
+      "a": "111 J",
+      "no": {
+       "37 J": "leaves-out-the-height",
+       "300 J": "uses-g-of-earth"
+      },
+      "show": "A rover part of 10 kg is raised 3 m on Mars, where g = 3.7 N/kg."
+     },
+     {
+      "id": "i28",
+      "a": "4 kg",
+      "no": {
+       "40 kg": "forgets-g",
+       "20 kg": "stops-one-step-early"
+      },
+      "show": "A sack stores 200 J at 5 m above the ground (g = 10 N/kg)."
+     },
+     {
+      "id": "i29",
+      "a": "3 kg",
+      "no": {
+       "27 kg": "multiplies-instead",
+       "9 kg": "stops-one-step-early"
+      },
+      "show": "A sack stores 90 J at 3 m above the ground (g = 10 N/kg)."
+     },
+     {
+      "id": "i30",
+      "a": "15 kg",
+      "no": {
+       "150 kg": "forgets-g",
+       "240 kg": "multiplies-instead"
+      },
+      "show": "A sack stores 600 J at 4 m above the ground (g = 10 N/kg)."
+     },
+     {
+      "id": "i31",
+      "a": "7 kg",
+      "no": {
+       "14 kg": "stops-one-step-early",
+       "70 kg": "forgets-g"
+      },
+      "show": "A sack stores 140 J at 2 m above the ground (g = 10 N/kg)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "stored-by-height",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pe",
+    "groups": {
+     "u": "it grows",
+     "s": "it stays the same",
+     "d": "it shrinks"
+    },
+    "items": [
+     {
+      "t": "A crane raises a beam.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A snail creeps up a wall.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Water is pumped into a high tank.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A hiker walks up a long, gentle path.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A bird flies from the lawn to a roof.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A kite climbs on its string.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Snow piles up on a roof, and you count roof snow as the thing.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A bucket on a high hook is slowly filled by rain.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "An elevator goes from floor 2 to floor 5.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A cable car climbs through fog at steady speed.",
+      "g": "u",
+      "e": {
+       "s": "pe-as-s",
+       "d": "pe-as-d"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A box is pushed along a level floor.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A tray is carried across a flat room.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A lamp hangs from a ceiling for a year.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A cart gets faster on a level track.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A ball lies on a high shelf and you turn it round.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A plane flies level and speeds up.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A pack goes up a step and down again to where it was.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A book on a shelf warms up in the sun.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A toy car rolls round a flat ring.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A crate on a truck is driven along a level road.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A clock on the wall is painted red; leave out the weight of the paint.",
+      "g": "s",
+      "e": {
+       "u": "pe-as-u",
+       "d": "pe-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Rain falls from a cloud.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A sled glides down a hill.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A parachutist sinks slowly.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Water runs through the pipe of a dam to the wheels below.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A basket is let down gently on a rope.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A leaf drifts to the ground.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A swing moves from its highest point to its lowest.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A pack is taken from the top shelf and put on the bottom one.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A cyclist rolls into a valley.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Half the sand runs out of a bag on a hook.",
+      "g": "d",
+      "e": {
+       "u": "pe-as-u",
+       "s": "pe-as-s"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "shelf-energy",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a pack of about 500 g",
+      "q": "how high must it go to store 5 J? (5 / 5 = 1 meter)"
+     },
+     {
+      "a": "a carton or bag of about 1 kg",
+      "q": "how much is stored on the seat of a chair, and how much on the table?"
+     },
+     {
+      "a": "a book, weighed or taken as 0.6 kg",
+      "q": "where would you have to put it to store twice as much as on the chair?"
+     },
+     {
+      "a": "a bar of soap or a snack of about 100 g",
+      "q": "how many of them on the table store as much as one 1 kg bag there?"
+     },
+     {
+      "a": "a roll of tape or a cup made of plastic, taken as 0.2 kg",
+      "q": "which stores more: this on the table, or a 1 kg bag 10 cm above the floor?"
+     }
+    ]
+   },
+   "materials": "{a}; a ruler or tape measure; paper and pencil; g = 10 N/kg",
+   "setup": "measure the height of the seat of a chair and of a table in meters | write down the mass in kilograms",
+   "ask": "lift the thing gently to the chair, then to the table; put it down each time | work out mass × g × height for both places | now choose the seat of the chair as the zero level: what are the numbers then? | what stays the same whichever level you choose? the difference between chair and table | answer: {q}",
+   "watch": [
+    {
+     "see": "your numbers are a thousand times too large",
+     "means": "grams were used as kilograms",
+     "next": "500 g is 0.5 kg"
+    },
+    {
+     "see": "you think the zero level must be the floor",
+     "means": "any level will do if you keep it",
+     "next": "work it out twice, with floor and chair, and compare the differences"
+    },
+    {
+     "see": "you see that only the difference counts",
+     "means": "you can now use the rule for stairs, elevators and hills",
+     "next": "choose the top as zero: what does a minus mean?"
+    }
+   ],
+   "safety": "light, unbreakable things only, put down by hand and not dropped; nobody climbs on the chair"
+  },
+  {
+   "id": "mend-the-height-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A steep ramp stores more energy in a crate than a gentle one to the same loft.",
+      "e": "20 kg to 3 m: 20 × 10 × 3 = 600 J both ways; the ramp changes the push and the way, not the height"
+     },
+     {
+      "x": "A thing stores energy of height only while it falls.",
+      "e": "a pack that lies on a shelf at 2 m has it too; while it falls, the store is being emptied"
+     },
+     {
+      "x": "A book on the carpet upstairs has no stored energy: its height is 0.",
+      "e": "0 above the carpet, but 3 m above the garden: 1 × 10 × 3 = 30 J; it depends on the level you chose"
+     },
+     {
+      "x": "A thing at height 0 has no energy at all.",
+      "e": "it may move, be warm, or be food; only the energy of height is 0"
+     },
+     {
+      "x": "Twice the height gives four times the stored energy.",
+      "e": "1 kg: 10 J at 1 m, 20 J at 2 m; twice, not four times; the square belongs to speed"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | which true idea is hidden in the false claim?",
+   "watch": [
+    {
+     "see": "you only say no",
+     "means": "one case with numbers settles it",
+     "next": "take 1 kg and 1 meter"
+    },
+    {
+     "see": "you mix up force and energy on the ramp",
+     "means": "a gentle ramp needs a smaller push over a longer way",
+     "next": "work out both with the rule for work"
+    },
+    {
+     "see": "you name the zero level without being asked",
+     "means": "that makes every answer clear",
+     "next": "ask a partner to choose another level"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "joules-on-the-shelf, more-height-more-energy",
+  "new place": "shelf-energy",
+  "find the error and counterexample": "mend-the-height-claim"
+ },
+ "left_out": {
+  "other kinds of stored energy": "potential-energy-intro",
+  "speeds at the foot": "energy-conservation-quantitative",
+  "more-height-more-energy": "bare x and y; the about text says: x is the height in meters, y the stored energy in joules, always for the same thing"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how much energy is stored, counted from the floor?",
+  "num.i1.why": "mass × g × height: 3 × 10 × 2 = 60",
+  "num.i2": "how much energy is stored, counted from the floor?",
+  "num.i2.why": "mass × g × height: 0.5 × 10 × 1.8 = 9",
+  "num.i3": "how much energy is stored, counted from the floor?",
+  "num.i3.why": "mass × g × height: 12 × 10 × 1.5 = 180",
+  "num.i4": "how much energy is stored, counted from the floor?",
+  "num.i4.why": "mass × g × height: 2 × 10 × 0.6 = 12",
+  "num.i5": "how high is the hook?",
+  "num.i5.why": "weight: 4 × 10 = 40; height: 60 / 40 = 1.5",
+  "num.i6": "how high is the hook?",
+  "num.i6.why": "weight: 5 × 10 = 50; height: 90 / 50 = 1.8",
+  "num.i7": "how high is the hook?",
+  "num.i7.why": "weight: 3 × 10 = 30; height: 45 / 30 = 1.5",
+  "num.i8": "how high is the hook?",
+  "num.i8.why": "weight: 8 × 10 = 80; height: 120 / 80 = 1.5",
+  "num.i9": "how much energy does it gain?",
+  "num.i9.why": "only the difference counts: 2 − 0.5 = 1.5; 4 × 10 × 1.5 = 60",
+  "num.i10": "how much energy does it gain?",
+  "num.i10.why": "only the difference counts: 1.8 − 0.3 = 1.5; 6 × 10 × 1.5 = 90",
+  "num.i11": "how much energy does it gain?",
+  "num.i11.why": "only the difference counts: 2.2 − 1 = 1.2; 5 × 10 × 1.2 = 60",
+  "num.i12": "how much energy does it gain?",
+  "num.i12.why": "only the difference counts: 1.2 − 0.2 = 1; 10 × 10 × 1 = 100",
+  "num.i13": "how much is stored now?",
+  "num.i13.why": "height is a plain factor: 40 × 3 = 120",
+  "num.i14": "how much is stored now?",
+  "num.i14.why": "height is a plain factor: 25 × 2 = 50",
+  "num.i15": "how much is stored now?",
+  "num.i15.why": "height is a plain factor: 12 × 5 = 60",
+  "num.i16": "how much is stored now?",
+  "num.i16.why": "height is a plain factor: 60 × 4 = 240",
+  "num.i17": "how much energy does it gain?",
+  "num.i17.why": "the height counts, not the ramp: 5 × 10 × 3 = 150",
+  "num.i18": "how much energy does it gain?",
+  "num.i18.why": "the height counts, not the ramp: 8 × 10 × 2.5 = 200",
+  "num.i19": "how much energy does it gain?",
+  "num.i19.why": "the height counts, not the ramp: 20 × 10 × 4 = 800",
+  "num.i20": "how much energy does it gain?",
+  "num.i20.why": "the height counts, not the ramp: 3 × 10 × 2 = 60",
+  "num.i21": "how much energy is stored, counted from the table top?",
+  "num.i21.why": "its height above the chosen level is 0, so 0 J; above the floor it would be 2 × 10 × 0.8 = 16",
+  "num.i22": "how much energy is stored, counted from the table top?",
+  "num.i22.why": "its height above the chosen level is 0, so 0 J; above the floor it would be 1.5 × 10 × 0.7 = 10.5",
+  "num.i23": "how much energy is stored, counted from the table top?",
+  "num.i23.why": "its height above the chosen level is 0, so 0 J; above the floor it would be 4 × 10 × 0.9 = 36",
+  "num.i24": "how much energy is stored?",
+  "num.i24.why": "mass × g × height: 10 × 1.6 × 5 = 80",
+  "num.i25": "how much energy is stored?",
+  "num.i25.why": "mass × g × height: 20 × 3.7 × 2 = 148",
+  "num.i26": "how much energy is stored?",
+  "num.i26.why": "mass × g × height: 5 × 1.6 × 4 = 32",
+  "num.i27": "how much energy is stored?",
+  "num.i27.why": "mass × g × height: 10 × 3.7 × 3 = 111",
+  "num.i28": "what is its mass?",
+  "num.i28.why": "weight: 200 / 5 = 40; mass: 40 / 10 = 4",
+  "num.i29": "what is its mass?",
+  "num.i29.why": "weight: 90 / 3 = 30; mass: 30 / 10 = 3",
+  "num.i30": "what is its mass?",
+  "num.i30.why": "weight: 600 / 4 = 150; mass: 150 / 10 = 15",
+  "num.i31": "what is its mass?",
+  "num.i31.why": "weight: 140 / 2 = 70; mass: 70 / 10 = 7",
+  "pe.u": "every item has its own reason",
+  "pe.r1": "more height, same mass",
+  "pe.r2": "slow or fast does not matter; it gets higher",
+  "pe.r3": "the water ends higher",
+  "pe.r4": "the way is easy, but it leads up",
+  "pe.r5": "higher in the end",
+  "pe.r6": "higher above the ground",
+  "pe.r7": "more mass at that height",
+  "pe.r8": "same height, more mass",
+  "pe.r9": "three floors higher",
+  "pe.r10": "steady speed, growing height",
+  "pe.s": "every item has its own reason",
+  "pe.r11": "work against friction, but no more height",
+  "pe.r12": "it stays at the same height",
+  "pe.r13": "nothing changes",
+  "pe.r14": "it gains energy of motion, not of height",
+  "pe.r15": "same height, same mass",
+  "pe.r16": "the same height at a higher speed",
+  "pe.r17": "only the start and the end count",
+  "pe.r18": "more heat, same height",
+  "pe.r19": "it moves, but never up or down",
+  "pe.r20": "moving sideways stores nothing",
+  "pe.r21": "color is not in the rule",
+  "pe.d": "every item has its own reason",
+  "pe.r22": "each drop gets lower",
+  "pe.r23": "height is traded for motion and heat",
+  "pe.r24": "steady speed, but less and less height",
+  "pe.r25": "it gives up height, and the wheels turn",
+  "pe.r26": "gently or not, it ends lower",
+  "pe.r27": "lower in the end",
+  "pe.r28": "lower, and faster",
+  "pe.r29": "lower than before",
+  "pe.r30": "down in height",
+  "pe.r31": "same height, less mass",
+  "pe": "what happens to the stored energy of height of the thing?"
+ }
+}

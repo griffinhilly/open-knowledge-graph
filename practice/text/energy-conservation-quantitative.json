@@ -1,0 +1,273 @@
+{
+ "title": "Energy adds up",
+ "intro": "You are learning that energy is never made or lost. You use the totals to find speeds, heights and heat.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers with the sign in sight.",
+   "next": "Say the whole line aloud with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "other-sum": {
+   "means": "One place in your sum slipped.",
+   "next": "Check with a round estimate."
+  },
+  "forgets-the-new-ten": {
+   "means": "You may have forgotten to carry a ten or a hundred.",
+   "next": "Add place by place once more."
+  },
+  "writes-both-digits": {
+   "means": "You may have written two digits in one place.",
+   "next": "Estimate the size of the answer first."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Without friction, nothing shares the energy in two."
+  },
+  "counts-the-energy-twice": {
+   "means": "You may have counted one energy as motion and height at once.",
+   "next": "The total stays. Take one part away from it."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the other part of the total.",
+   "next": "Say which form the question asks for."
+  },
+  "forgets-the-start": {
+   "means": "You may have left out energy that was there at the start.",
+   "next": "Add both forms at the start, then take the heat away."
+  },
+  "adds-the-heat": {
+   "means": "You may have added heat that must be taken away.",
+   "next": "Total at the start = motion + heat at the end."
+  },
+  "forgets-the-root": {
+   "means": "You may have stopped at speed².",
+   "next": "Find the number that times itself gives it."
+  },
+  "mixes-height-and-speed": {
+   "means": "You may have multiplied height by g and called it speed.",
+   "next": "Use speed² = 2 × g × height."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "forgets-to-square": {
+   "means": "You may not have squared the speed.",
+   "next": "Write speed × speed first."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Divide speed² by 2 × g."
+  },
+  "forgets-g": {
+   "means": "You may have left out g.",
+   "next": "Height energy = mass × 10 × height."
+  },
+  "lets-the-mass-count": {
+   "means": "You may think more mass changes the landing speed.",
+   "next": "Mass stands on both sides and drops out."
+  },
+  "go-as-k": {
+   "means": "Something moves, so motion can seem to gain.",
+   "next": "Ask whether it gets faster in this step."
+  },
+  "go-as-p": {
+   "means": "A hill or an elevator can suggest height.",
+   "next": "Ask whether it gets higher in this step."
+  },
+  "go-as-h": {
+   "means": "Rubbing or stopping can suggest heat.",
+   "next": "Ask where most of the energy goes in this step."
+  }
+ },
+ "tasks": {
+  "find-the-missing-part": {
+   "title": "The missing part",
+   "about": "There is no friction here. The first number is height energy, the second is energy of motion, and the last is the total. All are in joules. Type the missing number only."
+  },
+  "before-equals-after": {
+   "title": "Before equals after",
+   "about": "This checks that you can find a speed, a height or the heat from the total."
+  },
+  "where-did-it-go": {
+   "title": "Where does it go?",
+   "about": "This checks that you can follow energy into motion, height or heat."
+  },
+  "up-the-other-side": {
+   "title": "Up the other side",
+   "materials": "{s}; {b}; books to prop it up; a ruler; tape",
+   "setup": "Bend the card or folder into a wide U and prop both ends with books.\nThe ball should roll down one side and up the other. Mark a start.",
+   "say": "1. Let the ball go without a push. Mark how high it gets on the other side.\n2. Do five goes and take the middle result. Measure both heights from the lowest point.\n3. Share kept = height reached ÷ height at the start.\n4. Say where the rest went.\n5. Does it ever get higher than the start? Why not without a push?\n6. On a flatter far side, does it reach another height, or only roll farther?",
+   "watch": [
+    {
+     "see": "If the ball gets higher than the start:",
+     "means": "It was pushed, or the heights were not measured from one level.",
+     "next": "Release it from behind a pencil that you lift away."
+    },
+    {
+     "see": "If you say that energy was used up:",
+     "means": "It is in the track, the ball and the air as a little heat.",
+     "next": "Say it as a sum: start = height + motion + heat."
+    },
+    {
+     "see": "If you say that steepness hardly matters:",
+     "means": "Height sets the energy.",
+     "next": "Predict the height on a very long, flat side with no friction."
+    }
+   ],
+   "safety": "Keep the track on the floor or in the middle of a table. A marble is a choking risk for a child under 3 or one who mouths things, so count it back.",
+   "values": {
+    "a smooth folder or sheet of card": "a smooth folder or sheet of card",
+    "a marble or small ball": "a marble or small ball",
+    "a light ball, such as one for table tennis": "a light ball, such as one for table tennis",
+    "a smooth folder or sheet of card with a strip of cloth laid in the dip": "a smooth folder or sheet of card with a strip of cloth laid in the dip",
+    "a smooth folder or sheet of card, first with a high start and then with a start half as high": "a smooth folder or sheet of card, first with a high start and then with a start half as high",
+    "a smooth folder or sheet of card with the far side propped much flatter": "a smooth folder or sheet of card with the far side propped much flatter"
+   }
+  },
+  "check-the-coaster": {
+   "title": "Check the coaster",
+   "materials": "paper and pencil; g = 10 N/kg",
+   "setup": "The plan or sum:\n{x}",
+   "say": "1. Make a table with three columns: height, motion, heat.\n2. Fill in the start and the end. Do both rows have the same total?\n3. Compare:\n{e}\n4. Change one number so that the plan or sum is right.",
+   "watch": [
+    {
+     "see": "If your rows do not have the same total:",
+     "means": "One form of energy is missing.",
+     "next": "Ask what got warm."
+    },
+    {
+     "see": "If you multiply height by g and call it a speed:",
+     "means": "That is the energy of each kilogram.",
+     "next": "Use speed² = 2 × g × height."
+    },
+    {
+     "see": "If your plan keeps the total:",
+     "means": "You are using the law as a check.",
+     "next": "Draw a ride over three hills that works."
+    }
+   ],
+   "values": {
+    "A cart starts from rest at 20 m. The next hill is 22 m high. No motor.": "A cart starts from rest at 20 m. The next hill is 22 m high. There is no motor.",
+    "From rest at 5 m, no friction: speed = 10 × 5 = 50 m/s.": "From rest at 5 m with no friction: speed = 10 × 5 = 50 m/s.",
+    "A cart of 100 kg has 5,000 J at the top and 4,400 J of motion at the foot, height 0. So 600 J were destroyed.": "A cart of 100 kg has 5,000 J at the top. At the foot, at height 0, it has 4,400 J of motion. So 600 J were destroyed.",
+    "A full cart is twice as heavy, so it is twice as fast at the foot.": "A full cart is twice as heavy, so it is twice as fast at the foot.",
+    "A ball that rolls down a ramp must have all its height energy as forward motion at the foot.": "A ball that rolls down a ramp must have all its height energy as forward motion at the foot.",
+    "it would need 10 J more for each kilogram for every meter; without a push it never gets above 20 m, and with friction not even there": "Each extra meter would need 10 J more for each kilogram. Without a push it never gets above 20 m. With friction it does not even reach 20 m.",
+    "speed² = 2 × 10 × 5 = 100, so 10 m/s": "Speed² = 2 × 10 × 5 = 100, so the speed is 10 m/s.",
+    "600 J became heat and sound: 4,400 + 600 = 5,000": "600 J became heat and sound: 4,400 + 600 = 5,000.",
+    "it has twice the energy and twice the mass to move: the same speed, without friction and drag": "It has twice the energy and twice the mass to move. Without friction and drag the speed is the same.",
+    "it also spins; a solid ball keeps about two sevenths of the energy in the spin, and friction takes a little": "The ball also spins. A solid ball keeps about two sevenths of the energy in the spin, and friction takes a little."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy of motion does it have at the lowest point, height zero? Tap one. Then tap the check mark.",
+  "num.i1.why": "With no friction, all of it is motion at the lowest point: 400 J.",
+  "num.i2": "How much energy of motion does it have at the lowest point, height zero? Tap one. Then tap the check mark.",
+  "num.i2.why": "With no friction, all of it is motion at the lowest point: 1,200 J.",
+  "num.i3": "How much energy of motion does it have at the lowest point, height zero? Tap one. Then tap the check mark.",
+  "num.i3.why": "With no friction, all of it is motion at the lowest point: 90 J.",
+  "num.i4": "How much height energy does it have at that point? Tap one. Then tap the check mark.",
+  "num.i4.why": "The rest is height energy: 800 − 300 = 500 J.",
+  "num.i5": "How much height energy does it have at that point? Tap one. Then tap the check mark.",
+  "num.i5.why": "The rest is height energy: 50 − 12 = 38 J.",
+  "num.i6": "How much height energy does it have at that point? Tap one. Then tap the check mark.",
+  "num.i6.why": "The rest is height energy: 260 − 190 = 70 J.",
+  "num.i7": "How much height energy does it have at that point? Tap one. Then tap the check mark.",
+  "num.i7.why": "The rest is height energy: 1,000 − 450 = 550 J.",
+  "num.i8": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i8.why": "At the start: 500 + 100 = 600 J. Then 600 − 150 = 450 J is motion.",
+  "num.i9": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i9.why": "At the start: 90 + 30 = 120 J. Then 120 − 20 = 100 J is motion.",
+  "num.i10": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i10.why": "At the start: 240 + 60 = 300 J. Then 300 − 120 = 180 J is motion.",
+  "num.i11": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i11.why": "At the start: 700 + 50 = 750 J. Then 750 − 250 = 500 J is motion.",
+  "num.i12": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i12.why": "Speed² = 2 × 10 × 5 = 100, and 10 × 10 = 100, so 10 m/s.",
+  "num.i13": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i13.why": "Speed² = 2 × 10 × 20 = 400, and 20 × 20 = 400, so 20 m/s.",
+  "num.i14": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i14.why": "Speed² = 2 × 10 × 1.8 = 36, and 6 × 6 = 36, so 6 m/s.",
+  "num.i15": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i15.why": "Speed² = 2 × 10 × 3.2 = 64, and 8 × 8 = 64, so 8 m/s.",
+  "num.i16": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i16.why": "Height = speed² ÷ (2 × g): 100 ÷ 20 = 5 m.",
+  "num.i17": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i17.why": "Height = speed² ÷ (2 × g): 400 ÷ 20 = 20 m.",
+  "num.i18": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i18.why": "Height = speed² ÷ (2 × g): 36 ÷ 20 = 1.8 m.",
+  "num.i19": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i19.why": "Height = speed² ÷ (2 × g): 16 ÷ 20 = 0.8 m.",
+  "num.i20": "How much has become heat? Tap one. Then tap the check mark.",
+  "num.i20.why": "At the start: 5 × 10 × 2 = 100 J. Heat: 100 − 70 = 30 J.",
+  "num.i21": "How much has become heat? Tap one. Then tap the check mark.",
+  "num.i21.why": "At the start: 2 × 10 × 4 = 80 J. Heat: 80 − 50 = 30 J.",
+  "num.i22": "How much has become heat? Tap one. Then tap the check mark.",
+  "num.i22.why": "At the start: 10 × 10 × 3 = 300 J. Heat: 300 − 240 = 60 J.",
+  "num.i23": "How much has become heat? Tap one. Then tap the check mark.",
+  "num.i23.why": "At the start: 4 × 10 × 5 = 200 J. Heat: 200 − 150 = 50 J.",
+  "num.i24": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i24.why": "It gives up 5 − 3 = 2 m. So 2 × 10 × 2 = 40 J.",
+  "num.i25": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i25.why": "It gives up 4 − 1 = 3 m. So 10 × 10 × 3 = 300 J.",
+  "num.i26": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i26.why": "It gives up 8 − 2 = 6 m. So 3 × 10 × 6 = 180 J.",
+  "num.i27": "How much energy of motion does it have there? Tap one. Then tap the check mark.",
+  "num.i27.why": "It gives up 6 − 4 = 2 m. So 5 × 10 × 2 = 100 J.",
+  "num.i28": "How fast does the heavier one land? Tap one. Then tap the check mark.",
+  "num.i28.why": "3 times the energy moves 3 times the mass, so still 8 m/s.",
+  "num.i29": "How fast does the heavier one land? Tap one. Then tap the check mark.",
+  "num.i29.why": "2 times the energy moves 2 times the mass, so still 12 m/s.",
+  "num.i30": "How fast does the heavier one land? Tap one. Then tap the check mark.",
+  "num.i30.why": "5 times the energy moves 5 times the mass, so still 6 m/s.",
+  "num.i31": "How fast does the heavier one land? Tap one. Then tap the check mark.",
+  "num.i31.why": "4 times the energy moves 4 times the mass, so still 10 m/s.",
+  "go.k": "Every item has its own reason.",
+  "go.r1": "It gives up height, and ice takes little of the energy.",
+  "go.r2": "As it dives, height turns into speed.",
+  "go.r3": "Drag is still small, so height turns into motion.",
+  "go.r4": "The water arrives fast and can turn wheels.",
+  "go.r5": "The swing is fastest at its lowest point.",
+  "go.r6": "The stored stretch turns into the speed of the car.",
+  "go.r7": "It gets lower and faster as it falls.",
+  "go.r8": "The push does work on the skater, and ice takes little.",
+  "go.r9": "Height is traded for speed as the apple drops.",
+  "go.r10": "The diver is still in the air and getting faster.",
+  "go.p": "Every item has its own reason.",
+  "go.r11": "The ball gets higher and slower.",
+  "go.r12": "Speed is traded for height on the hill.",
+  "go.r13": "The speed stays steady while the height grows.",
+  "go.r14": "The motor works against gravity, and the people end higher.",
+  "go.r15": "Motion turns into height as the swing rises.",
+  "go.r16": "The water ends high up and at rest.",
+  "go.r17": "Motion turns mostly into height, and a little into heat.",
+  "go.r18": "The board climbs and slows down.",
+  "go.r19": "The pack gains height, not speed.",
+  "go.r20": "The jumper gets higher and slower after leaving the ground.",
+  "go.h": "Every item has its own reason.",
+  "go.r21": "The brakes get hot as the car stops.",
+  "go.r22": "Rubbing warms the box and the carpet.",
+  "go.r23": "Height is given up without new speed, so the air is warmed.",
+  "go.r24": "The work of rubbing ends as warmth in your hands.",
+  "go.r25": "The stones rub the sled to a stop.",
+  "go.r26": "Nothing moves afterward, so clay and floor are a little warmer.",
+  "go.r27": "Height is lost and no speed is gained, so brakes get hot.",
+  "go.r28": "The grass is moved and warmed a little.",
+  "go.r29": "Air and hinges take the energy bit by bit.",
+  "go.r30": "Rubbing on the table and in the air slows the lid.",
+  "go": "Where does most of the energy go in this step? Tap one. Then tap the check mark."
+ }
+}

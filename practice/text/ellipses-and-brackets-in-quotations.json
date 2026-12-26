@@ -1,0 +1,193 @@
+{
+ "title": "Ellipses and brackets in quotations",
+ "intro": "You are learning to change a quotation openly, with dots and square brackets, and to keep it true to its source.",
+ "errors": {
+  "overlooks-a-change": {
+   "means": "You may have read past a change because the quotation reads smoothly.",
+   "next": "Compare word for word. Is each change marked, and is the sense the same?"
+  },
+  "sees-an-unmarked-change": {
+   "means": "You saw a difference and thought a mark was missing.",
+   "next": "Look for dots or square brackets at just this place."
+  },
+  "sees-a-changed-sense": {
+   "means": "You may think that any missing words change the sense.",
+   "next": "Ask whether the writer of the original would agree. If only a detail is gone, the sense stands."
+  },
+  "takes-the-wrong-mark": {
+   "means": "You chose a mark that has another job. The marks can look alike.",
+   "next": "Dots mean that something is gone. Square brackets mean that something is yours. Round ones are the source’s own."
+  },
+  "breaks-the-sentence-or-sense": {
+   "means": "You chose a version that no longer says the same, or is no full sentence.",
+   "next": "Read it aloud, then read the original. Do they state the same thing?"
+  }
+ },
+ "tasks": {
+  "is-the-quotation-honest": {
+   "title": "Honest or not?",
+   "about": "This checks that you can tell whether a quotation is marked and true."
+  },
+  "which-version": {
+   "title": "Which fits?",
+   "about": "This checks that you can choose the mark or version that fits."
+  },
+  "trim-it": {
+   "title": "Trim a famous sentence",
+   "materials": "paper and pencil",
+   "setup": "Text:\n{t}\nFrom: {w}\nQuestion: {q}",
+   "say": "Answer in one sentence with a quotation of three to six words and no mark inside it. Answer again with a longer quotation in which dots show a gap. Then write a sentence that needs square brackets, for a name or an ending. Cover the source and read each one: does it say what the source says? Is it a whole sentence? Which of the three would you use, and why?",
+   "watch": [
+    {
+     "see": "If the cut leaves the opposite:",
+     "means": "A small word has gone, such as “not,” “never,” “only” or “nobody.”",
+     "next": "Put it back."
+    },
+    {
+     "see": "If you have dots at the beginning and the end:",
+     "means": "Usually you do not need them.",
+     "next": "Leave them out."
+    },
+    {
+     "see": "If you put round brackets:",
+     "means": "They look as if the source wrote them.",
+     "next": "Make them square."
+    },
+    {
+     "see": "If your short quotation says it all:",
+     "means": "Then you need neither dots nor brackets.",
+     "next": "Remember that the shortest honest quotation is often the best."
+    }
+   ]
+  },
+  "the-dishonest-poster": {
+   "title": "The dishonest poster",
+   "materials": "paper and pencil",
+   "setup": "A made-up review of {k}:\n{r}",
+   "say": "Write a dishonest poster line, using only words from the review, with dots. Say which words you had to cut. Then write an honest line that the reviewer would accept and that still makes people curious. Write three sentences to the poster maker: what is marked correctly, and what is still wrong? Write “review made up” under your poster. Look for a real poster with dots or a very short quotation. What could have stood there?",
+   "watch": [
+    {
+     "see": "If your dishonest line works without dots:",
+     "means": "Then your change is not even marked.",
+     "next": "Say which two rules it breaks."
+    },
+    {
+     "see": "If your honest line is dull:",
+     "means": "It may not yet use the best thing in the review.",
+     "next": "Find the one thing the reviewer liked, such as “The dog is terrific.”"
+    },
+    {
+     "see": "If you think dots make everything fair:",
+     "means": "Dots only show the place of the cut.",
+     "next": "Check that the sense is right, too."
+    },
+    {
+     "see": "If you cannot find a real example:",
+     "means": "Many posters quote a single word.",
+     "next": "Ask what came before that word."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "honest": "Compare the quotation with the original. What do you find? Tap one. Then tap the check mark.",
+  "honest.k": "Dots or square brackets show the change, and the source would agree.",
+  "honest.u": "Something is different, and neither dots nor square brackets say so.",
+  "honest.t": "The marks are there, and yet the source did not say this.",
+  "honest.k1": "The insertion is gone, and the statement is the same.",
+  "honest.u1": "Four words are missing, and nothing shows it.",
+  "honest.t1": "“No longer” has disappeared; safe has become the opposite.",
+  "honest.k2": "The name in square brackets tells who “she” is.",
+  "honest.u2": "The name is not in the original, and no brackets show it.",
+  "honest.t2": "From two possible places one has been made.",
+  "honest.t3": "Without “if I had to” it becomes praise.",
+  "honest.k3": "Only the noodles are missing; the praise stays as it was.",
+  "honest.u3": "“Would” has become “will” without any sign.",
+  "honest.u4": "Another number and no sign.",
+  "honest.k4": "The end is left out; the owls stay as they were.",
+  "honest.t4": "The words have been put together into something that never happened.",
+  "honest.k5": "The changed ending stands in brackets.",
+  "honest.u5": "The ending has changed, and nothing shows it.",
+  "honest.t5": "“Never” has been cut away.",
+  "honest.t6": "Few have become all.",
+  "honest.u6": "“A” has been slipped in; “few” and “a few” are not the same.",
+  "honest.k6": "The remark in the middle is gone, and “few” has stayed.",
+  "honest.k7": "The help for the reader stands in brackets.",
+  "honest.t7": "Almost opened is not opened.",
+  "honest.u7": "Round brackets look as if they belonged to the source.",
+  "honest.u8": "The order has been changed, and no sign tells of it.",
+  "honest.t8": "It was hard for some only.",
+  "honest.k8": "The number of pages is not needed for this statement.",
+  "honest.k9": "The added name is marked.",
+  "honest.t9": "“Only once” is missing; it now sounds like every time.",
+  "honest.u9": "“Long after” has been added without a sign.",
+  "honest.u10": "“So” has become “and.”",
+  "honest.k10": "“Nobody asked” holds with and without the addition.",
+  "honest.t10": "Tom did ask.",
+  "honest.u11": "“Deaf” is missing without dots.",
+  "honest.k11": "The dots show the gap, and what is left is true.",
+  "honest.t11": "“Not” has been cut.",
+  "mark.i1": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i1.why": "A name of your own goes into square brackets.",
+  "mark.i2": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i2.why": "The dots stand where the insertion was, and a whole sentence is left.",
+  "mark.i3": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i3.why": "The added letter is yours, so it goes into square brackets.",
+  "mark.i4": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i4.why": "[sic] means: this is how it stands there.",
+  "mark.i5": "What is wrong with this? Tap one. Then tap the check mark.",
+  "mark.i5.why": "One can also repeat the thought in one’s own words.",
+  "mark.i6": "Are dots needed before and after them? Tap one. Then tap the check mark.",
+  "mark.i6.why": "Dots at the beginning and end are usually left out.",
+  "mark.i7": "What do guides say about the dots here? Tap one. Then tap the check mark.",
+  "mark.i7.why": "Look into the guide that your class uses.",
+  "mark.i8": "What do you say? Tap one. Then tap the check mark.",
+  "mark.i8.why": "A mark shows the gap. It does not show what was lost.",
+  "mark.i9": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i9.why": "If “shorter” is cut, the point is lost. Round brackets are not the usual form in English guides.",
+  "mark.i10": "You quote the whole sentence. What do you write? Tap one. Then tap the check mark.",
+  "mark.i10.why": "They belong to the source and stay as they are.",
+  "mark.i11": "How can the reader know that the dots are not yours? Tap one. Then tap the check mark.",
+  "mark.i11.why": "Some guides put your own dots in square brackets in such a case. Saying it in words always works.",
+  "mark.i12": "Which quotation is honest? Tap one. Then tap the check mark.",
+  "mark.i12.why": "“Cannot” is the most important word here.",
+  "mark.i13": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i13.why": "The explanation is yours. Without brackets it would stand in the mouth of the source.",
+  "mark.i14": "What would be better? Tap one. Then tap the check mark.",
+  "mark.i14.why": "A quotation that has to be repaired so often is not worth its trouble.",
+  "mark.i15": "What is the trouble? Tap one. Then tap the check mark.",
+  "mark.i15.why": "Somebody with a guide dog would be sent away.",
+  "mark.i16": "What is the best answer? Tap one. Then tap the check mark.",
+  "mark.i16.why": "Whoever compares will notice, and then trust your other quotations less.",
+  "mark.i17": "Is this fair to the critic? Tap one. Then tap the check mark.",
+  "mark.i17.why": "The critic wanted to say more than “simple.”",
+  "mark.i18": "What has been lost? Tap one. Then tap the check mark.",
+  "mark.i18.why": "The cut makes a sociable man out of one who likes being alone.",
+  "mark.i19": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i19.why": "A few exact words in your own sentence often need no mark at all.",
+  "mark.i20": "What is a good way? Tap one. Then tap the check mark.",
+  "mark.i20.why": "Spelling changes over time, so an old form is not a mistake. [sic] would be out of place.",
+  "mark.i21": "What do guides say? Tap one. Then tap the check mark.",
+  "mark.i21.why": "Chicago style allows the change of the first letter without a sign. Other guides want the bracket.",
+  "mark.i22": "What will a reader think? Tap one. Then tap the check mark.",
+  "mark.i22.why": "Many gaps make one suspicious. Two short quotations are often better.",
+  "mark.i23": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i23.why": "The exact piece fits without any change.",
+  "mark.i24": "What do you check first with such an ad? Tap one. Then tap the check mark.",
+  "mark.i24.why": "“Some” and “a little” are just the words that count.",
+  "mark.i25": "Is it honest? Tap one. Then tap the check mark.",
+  "mark.i25.why": "Brackets are for explaining, not for improving.",
+  "mark.i26": "Which test is best? Tap one. Then tap the check mark.",
+  "mark.i26.why": "The form can be right and the cut unfair all the same.",
+  "mark.i27": "Which one is right? Tap one. Then tap the check mark.",
+  "mark.i27.why": "What is in the brackets takes the place of “They’re.”",
+  "mark.i28": "What is true about it? Tap one. Then tap the check mark.",
+  "mark.i28.why": "A quotation can lie with nothing but true words.",
+  "mark.i29": "Which choice is right? Tap one. Then tap the check mark.",
+  "mark.i29.why": "[sic] behind a right word falls back on you.",
+  "mark.i30": "What is usual? Tap one. Then tap the check mark.",
+  "mark.i30.why": "If the rest changes the sense, then don’t stop there.",
+  "honest.k12": "The words inside the marks are exact, so nothing needs a mark.",
+  "honest.k13": "Every quoted word stands in the original, in the same order."
+ }
+}

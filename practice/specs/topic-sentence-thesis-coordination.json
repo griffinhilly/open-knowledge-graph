@@ -1,0 +1,844 @@
+{
+ "topic": "topic-sentence-thesis-coordination",
+ "learner": "self",
+ "understand": {
+  "parts": "a thesis often has parts; each part needs at least one paragraph, and each topic sentence says which part is coming",
+  "map": "write the thesis at the top, number its parts, and put a number beside each topic sentence",
+  "none": "a topic sentence without a number is off the path; a number without a topic sentence is a promise not kept",
+  "step": "a topic sentence takes a step; it does not repeat the whole thesis",
+  "words": "it need not use the words of the thesis, but the reader has to see the link",
+  "order": "the reader expects the parts in the order in which the thesis names them"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "matches a topic sentence to a part of the thesis"
+  },
+  "miss": {
+   "claim": "produce",
+   "does": "finds the topic sentence that the thesis still needs"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "checks a text by numbering the parts of its thesis"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a topic sentence for each part of a thesis"
+  }
+ },
+ "errors": {
+  "part-as-1": {
+   "looks": "assigns it to part 1",
+   "suggests": "part 1 is named first",
+   "next": "say part 1 alone, then the sentence; does it help to show it?"
+  },
+  "part-as-2": {
+   "looks": "assigns it to part 2",
+   "suggests": "a word sounds like part 2",
+   "next": "say part 2 alone, then the sentence; does it help to show it?"
+  },
+  "part-as-n": {
+   "looks": "finds that it serves neither",
+   "suggests": "other words are used",
+   "next": "a topic sentence can serve a part with quite different words; what would it help to show?"
+  },
+  "off-the-path": {
+   "looks": "takes a sentence on the subject that serves no part",
+   "suggests": "it is interesting and true",
+   "next": "which part of the thesis would it help to show?"
+  },
+  "part-already-served": {
+   "looks": "takes a sentence for a part that already has one",
+   "suggests": "it fits the thesis",
+   "next": "put a number beside each sentence: which number is still missing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-does-it-serve",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "1": "Part 1",
+     "2": "Part 2",
+     "n": "Neither: it only shares the subject"
+    },
+    "items": [
+     {
+      "t": "Thesis: The ferry is (1) slow, but it (2) keeps the two villages in touch.\nFor one mile of water it needs half an hour.",
+      "g": "1",
+      "w": "11",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The ferry is (1) slow, but it (2) keeps the two villages in touch.\nOn its deck, people from both sides talk every morning.",
+      "g": "2",
+      "w": "21",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The ferry is (1) slow, but it (2) keeps the two villages in touch.\nA man from the north painted it green.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: The bicycle made (1) people freer and (2) the roads better.\nA girl could now visit the next town alone.",
+      "g": "1",
+      "w": "12",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The bicycle made (1) people freer and (2) the roads better.\nClubs of riders asked for smooth streets until they got them.",
+      "g": "2",
+      "w": "22",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The bicycle made (1) people freer and (2) the roads better.\nThe first bicycles had wheels of wood.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: A good neighbor (1) is near and (2) does not come too close.\nIf you call, he is at the door.",
+      "g": "1",
+      "w": "13",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: A good neighbor (1) is near and (2) does not come too close.\nWhat he hears through the wall, he keeps to himself.",
+      "g": "2",
+      "w": "23",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: A good neighbor (1) is near and (2) does not come too close.\nMost streets have houses on both sides.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: The hero (1) wins by waiting and (2) loses by his silence.\nWhile the others run ahead, he counts the guards.",
+      "g": "1",
+      "w": "14",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The hero (1) wins by waiting and (2) loses by his silence.\nHis sister leaves because he never explains himself.",
+      "g": "2",
+      "w": "24",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The hero (1) wins by waiting and (2) loses by his silence.\nThe story takes place in a harbor town.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: Bees (1) help the farmer and (2) need his help.\nWhere hives stand by the field, the pear trees bear more.",
+      "g": "1",
+      "w": "15",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Bees (1) help the farmer and (2) need his help.\nWithout a strip of flowers, they find little to eat in August.",
+      "g": "2",
+      "w": "25",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Bees (1) help the farmer and (2) need his help.\nThere are some 20,000 kinds of bees.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: Our room is (1) too small but (2) the best one we have.\nIf 26 chairs are out, the door does not open.",
+      "g": "1",
+      "w": "16",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Our room is (1) too small but (2) the best one we have.\nIt is the only one with sun until four.",
+      "g": "2",
+      "w": "26",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Our room is (1) too small but (2) the best one we have.\nIts number is 12.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: The letter (1) sounds like praise but (2) is a complaint.\nIt begins with “What a splendid concert you gave us.”",
+      "g": "1",
+      "w": "17",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The letter (1) sounds like praise but (2) is a complaint.\nThe writer mentions, as if by chance, that one could hear it until two in the morning.",
+      "g": "2",
+      "w": "27",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The letter (1) sounds like praise but (2) is a complaint.\nIt was sent on a Tuesday.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: The railroad (1) made the village rich and (2) took its peace away.\nThe hotel had to add a second floor.",
+      "g": "1",
+      "w": "18",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The railroad (1) made the village rich and (2) took its peace away.\nFrom five in the morning, whistles woke the valley.",
+      "g": "2",
+      "w": "28",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The railroad (1) made the village rich and (2) took its peace away.\nThe engines came from a factory in the city.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: Reading aloud (1) slows us down and (2) brings us together.\nFor a page that takes the eye one minute, the voice needs three.",
+      "g": "1",
+      "w": "19",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Reading aloud (1) slows us down and (2) brings us together.\nIn the kitchen, even my brother comes in and sits down.",
+      "g": "2",
+      "w": "29",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: Reading aloud (1) slows us down and (2) brings us together.\nMany books can be had as recordings today.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     },
+     {
+      "t": "Thesis: The flood (1) destroyed the lower town and (2) taught people to build higher up.\nOf forty houses by the water, three were left.",
+      "g": "1",
+      "w": "110",
+      "e": {
+       "2": "part-as-2",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The flood (1) destroyed the lower town and (2) taught people to build higher up.\nThe new school was put on the hill.",
+      "g": "2",
+      "w": "210",
+      "e": {
+       "1": "part-as-1",
+       "n": "part-as-n"
+      }
+     },
+     {
+      "t": "Thesis: The flood (1) destroyed the lower town and (2) taught people to build higher up.\nThe river rises in the mountains and is 90 miles long.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "1": "part-as-1",
+       "2": "part-as-2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-is-missing",
+   "can": "miss",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "miss",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Thesis: The ferry is slow but keeps the two villages in touch.\nA: It needs half an hour for one mile.",
+      "a": "The people of both sides talk on its deck every day.",
+      "no": {
+       "A man from the north painted it green.": "off-the-path",
+       "On calm days, a rower is there sooner.": "part-already-served"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Thesis: The ferry is slow but keeps the two villages in touch.\nA: People from both sides talk on its deck.",
+      "a": "The crossing of a single mile takes half an hour.",
+      "no": {
+       "A man from the north painted it green.": "off-the-path",
+       "Each day it carries letters and cakes from shore to shore.": "part-already-served"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Thesis: The bicycle made people freer and the roads better.\nA: A girl could now visit the next town alone.",
+      "a": "Riders asked for smooth streets until they got them.",
+      "no": {
+       "At first, bicycles had wheels of wood.": "off-the-path",
+       "Workers could live farther from the factory.": "part-already-served"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Thesis: The bicycle made people freer and the roads better.\nA: Riders asked for smooth streets.",
+      "a": "Workers could now live farther from the factory.",
+      "no": {
+       "At first, bicycles had wheels of wood.": "off-the-path",
+       "Holes in the road were filled in for the riders.": "part-already-served"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Thesis: Bees help the farmer and need his help.\nA: Near the hives, the pear trees bear more.",
+      "a": "Without flowers in August, the bees find little food.",
+      "no": {
+       "There are some 20,000 different kinds of bees in all the world.": "off-the-path",
+       "Beans, too, bear more if there are hives nearby.": "part-already-served"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Thesis: Bees help the farmer and need his help.\nA: Without flowers in August, they find little food.",
+      "a": "The pear trees near the hives bear twice as much.",
+      "no": {
+       "There are some 20,000 different kinds of bees in all the world.": "off-the-path",
+       "In dry summers they also need water nearby.": "part-already-served"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Thesis: The letter sounds like praise but is a complaint.\nA: It begins with “What a splendid concert.”",
+      "a": "He mentions, as if by chance, that it went on until two.",
+      "no": {
+       "It was sent on a Tuesday.": "off-the-path",
+       "He calls the singer “a gift to our street.”": "part-already-served"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Thesis: The letter sounds like praise but is a complaint.\nA: He mentions, as if by chance, that it went on until two.",
+      "a": "Each paragraph has a word of praise in it.",
+      "no": {
+       "It was sent on a Tuesday.": "off-the-path",
+       "“One sleeps so badly to music,” he writes at the end.": "part-already-served"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Thesis: Our room is too small but the best we have.\nA: With 26 chairs out, the door does not open.",
+      "a": "It is the only room with sun until four.",
+      "no": {
+       "Three years ago, somebody painted the room.": "off-the-path",
+       "Nobody can walk between the tables.": "part-already-served"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Thesis: Our room is too small but the best we have.\nA: It is the only one with sun until four.",
+      "a": "The door does not open with 26 chairs out.",
+      "no": {
+       "Three years ago, somebody painted the room.": "off-the-path",
+       "In no other room is it so quiet.": "part-already-served"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Thesis: The railroad made the village rich and took its peace away.\nA: The hotel had to add a second floor.",
+      "a": "From five in the morning, whistles woke the valley.",
+      "no": {
+       "The engines came from a factory in the city.": "off-the-path",
+       "Within a single year, three new shops opened by the station.": "part-already-served"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Thesis: The railroad made the village rich and took its peace away.\nA: Whistles woke the valley at five.",
+      "a": "The hotel had to add a second floor.",
+      "no": {
+       "The engines came from a factory in the city.": "off-the-path",
+       "At night, too, one heard the brakes.": "part-already-served"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Thesis: Reading aloud slows us down and brings us together.\nA: The voice needs three times as long as the eye.",
+      "a": "In the kitchen, even my brother sits down to listen.",
+      "no": {
+       "Many books can be had as recordings today.": "off-the-path",
+       "A reader who has to breathe takes breaks.": "part-already-served"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Thesis: Reading aloud slows us down and brings us together.\nA: In the kitchen, even my brother sits down to listen.",
+      "a": "The voice needs three times as long as the eye.",
+      "no": {
+       "Many books can be had as recordings today.": "off-the-path",
+       "Afterward we talk about it for an hour.": "part-already-served"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Thesis: The hero wins by waiting and loses by his silence.\nA: While the others run ahead, he counts the guards.",
+      "a": "His sister leaves because he never explains himself.",
+      "no": {
+       "The whole story takes place in a small harbor town by the sea.": "off-the-path",
+       "He lets the first boat go and takes the second.": "part-already-served"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Thesis: The hero wins by waiting and loses by his silence.\nA: His sister leaves because he never explains himself.",
+      "a": "While the others run ahead, he counts the guards.",
+      "no": {
+       "The whole story takes place in a small harbor town by the sea.": "off-the-path",
+       "He does not say who took the money.": "part-already-served"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Thesis: The flood destroyed the lower town and taught people to build higher up.\nA: Of forty houses by the water, three were left.",
+      "a": "The new school was put on the hill.",
+      "no": {
+       "From end to end, the river is 90 miles long.": "off-the-path",
+       "The market square lay under mud for weeks.": "part-already-served"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Thesis: The flood destroyed the lower town and taught people to build higher up.\nA: The new school was put on the hill.",
+      "a": "Of forty houses by the water, three were left.",
+      "no": {
+       "From end to end, the river is 90 miles long.": "off-the-path",
+       "New houses had to stand above the old church.": "part-already-served"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Thesis: The game is easy to learn and hard to win.\nA: There are only three rules.",
+      "a": "Even after a year, I lose to my aunt.",
+      "no": {
+       "Two decks of cards fit into the box.": "off-the-path",
+       "After one round everybody knows how it goes.": "part-already-served"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Thesis: The game is easy to learn and hard to win.\nA: Even after a year, I lose to my aunt.",
+      "a": "There are only three rules.",
+      "no": {
+       "Two decks of cards fit into the box.": "off-the-path",
+       "One has to think four moves ahead.": "part-already-served"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Thesis: The guide knows the food but not the roads.\nA: Every bakery in it is worth the trip.",
+      "a": "Two of its paths end at a fence.",
+      "no": {
+       "The guide has a rather handsome cover of red cloth.": "off-the-path",
+       "Even the soup at the station is described well.": "part-already-served"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Thesis: The guide knows the food but not the roads.\nA: Two of its paths end at a fence.",
+      "a": "The bakeries in it are all worth the trip.",
+      "no": {
+       "The guide has a rather handsome cover of red cloth.": "off-the-path",
+       "The bridge on page 9 no longer exists.": "part-already-served"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Thesis: The clock was a comfort by day and a trouble at night.\nA: Whoever had no watch could look up.",
+      "a": "The bell kept half the street awake after midnight.",
+      "no": {
+       "Two brothers had made the clock.": "off-the-path",
+       "Children learned to tell time from it.": "part-already-served"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Thesis: The clock was a comfort by day and a trouble at night.\nA: Its bell kept half the street awake.",
+      "a": "By day, whoever had no watch could look up.",
+      "no": {
+       "Two brothers had made the clock.": "off-the-path",
+       "In summer, guests at the inn asked for wax for their ears.": "part-already-served"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Thesis: Letters take longer than calls but last longer, too.\nA: A page takes me twenty minutes.",
+      "a": "My aunt still has a box of them from 1970.",
+      "no": {
+       "Today, paper is made for the most part from wood.": "off-the-path",
+       "Then the mail needs two more days.": "part-already-served"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Thesis: Letters take longer than calls but last longer, too.\nA: My aunt still has a box of them from 1970.",
+      "a": "A page takes me twenty minutes.",
+      "no": {
+       "Today, paper is made for the most part from wood.": "off-the-path",
+       "One can read them again after years.": "part-already-served"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Thesis: Crows are a pest in the field and a help in the city.\nA: They pull up the young corn row by row.",
+      "a": "In the city, they clean up what people drop.",
+      "no": {
+       "A crow has black feathers and a strong beak.": "off-the-path",
+       "They peck at the pumpkins in the fall.": "part-already-served"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Thesis: Crows are a pest in the field and a help in the city.\nA: In the city, they clean up what people drop.",
+      "a": "The young corn in the field is not safe from them.",
+      "no": {
+       "A crow has black feathers and a strong beak.": "off-the-path",
+       "They eat dead animals from the streets.": "part-already-served"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Thesis: The play begins as a joke and ends as a warning.\nA: In the first scene everybody laughs at the hat.",
+      "a": "In the last scene nobody laughs when the hat appears.",
+      "no": {
+       "Nine countries have already put the play on.": "off-the-path",
+       "The second scene, too, lives on mix-ups.": "part-already-served"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Thesis: The play begins as a joke and ends as a warning.\nA: In the last scene nobody laughs when the hat appears.",
+      "a": "In the first scene everybody laughs at the hat.",
+      "no": {
+       "Nine countries have already put the play on.": "off-the-path",
+       "At the end, the clown turns to us and asks, “And you?”": "part-already-served"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "numbers-in-the-margin",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an essay or report of yours"
+     },
+     {
+      "t": "a longer article from a magazine or an encyclopedia"
+     },
+     {
+      "t": "this plan, invented: “The old tram was slow and cramped, but people loved it.” A: “On foot, one often got there first.” B: “Eight people shared a bench for five.” C: “The tram was painted green in 1950.” D: “On its last day, half the town rode along.”"
+     }
+    ]
+   },
+   "materials": "{t}, pencil",
+   "setup": "take {t}",
+   "ask": "find the thesis or the main claim, and copy it | number its parts, 1, 2, perhaps 3 | copy the topic sentence of each paragraph under it, or write one if there is none | put the number of the part beside each; put a 0 if it serves none | look at the numbers: is one missing? are there zeros? does the order fit? | write what you would do: add, cut, move, or change the thesis | check two marks: each number of the thesis appears at least once; for every 0 you have written what is to happen with it",
+   "watch": [
+    {
+     "see": "the thesis has only one part",
+     "means": "then every paragraph must help to show that one",
+     "next": "write “how” beside each number: by an example, a reason, a doubt?"
+    },
+    {
+     "see": "there are many zeros",
+     "means": "perhaps the thesis is not the one that this text needs",
+     "next": "what do the zeros have in common?"
+    },
+    {
+     "see": "2 comes before 1",
+     "means": "the reader expects the order of the thesis",
+     "next": "turn it round, in the thesis or in the text"
+    },
+    {
+     "see": "one paragraph has two numbers",
+     "means": "it does two jobs",
+     "next": "cut it in two"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-thesis-to-first-sentences",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "A good neighbor is near but does not come too close."
+     },
+     {
+      "t": "The elevator made buildings taller and the top floors more popular."
+     },
+     {
+      "t": "The hero wins because he waits, and he loses because he keeps silent."
+     },
+     {
+      "t": "Our classroom is too small, but it is the best one we have."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "thesis: “{t}”",
+   "ask": "number the parts | write one topic sentence for each; it must take a step and not repeat the whole thesis | use at least once other words than the thesis does | write one more topic sentence that shares the subject but serves no part, and mix it in | give thesis and sentences to somebody, or look at them tomorrow: which one does not belong? | write below each good sentence what the paragraph would show, in five words | check three marks: every part has its sentence; the order is that of the thesis; no sentence could stand in place of the thesis",
+   "watch": [
+    {
+     "see": "your sentence is the thesis again",
+     "means": "then the reader stays where they were",
+     "next": "what would one see, hear or count for this part?"
+    },
+    {
+     "see": "your sentence is a bare fact",
+     "means": "it gives the paragraph nothing to show",
+     "next": "what does the fact mean for the part?"
+    },
+    {
+     "see": "the stranger found the wrong one",
+     "means": "then the link of that one is not clear",
+     "next": "add the word that joins it to the thesis"
+    },
+    {
+     "see": "one part gives you nothing",
+     "means": "perhaps you cannot show it",
+     "next": "take it out of the thesis"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "topic sentence and its own paragraph": "topic-sentences-and-unity",
+  "levels of claims": "claim-hierarchy-emphasis",
+  "polarization": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "part": "The thesis has two parts, 1 and 2. Which one does this topic sentence serve? Tap one. Then tap the check mark.",
+  "part.1": "it takes a step toward what part 1 claims",
+  "part.2": "it takes a step toward what part 2 claims",
+  "part.n": "it speaks of the same thing, but it helps to show neither part",
+  "part.11": "Half an hour for one mile is slow.",
+  "part.21": "Where people from both sides talk, they stay in touch.",
+  "part.n1": "The color shows neither slowness nor contact.",
+  "part.12": "Going alone is being freer.",
+  "part.22": "Smooth streets are better roads.",
+  "part.n2": "What the wheels were made of supports neither part.",
+  "part.13": "At the door when called: that is near.",
+  "part.23": "Keeping it to himself is keeping a distance.",
+  "part.n3": "Houses are not yet good neighbors.",
+  "part.14": "He counts while the others run: that is waiting.",
+  "part.24": "Never explaining costs him his sister.",
+  "part.n4": "The place shows neither waiting nor silence.",
+  "part.15": "More pears are a help to the farmer.",
+  "part.25": "The farmer can leave a strip for them.",
+  "part.n5": "The number speaks neither of helping nor of needing.",
+  "part.16": "A door that cannot open shows how small it is.",
+  "part.26": "The only sunny one: that makes it the best.",
+  "part.n6": "A number is neither small nor best.",
+  "part.17": "“Splendid” is a word of praise.",
+  "part.27": "Until two in the morning: there is the complaint.",
+  "part.n7": "The day of the week shows neither one.",
+  "part.18": "A second floor means more guests and more money.",
+  "part.28": "Whistles at five are the end of peace.",
+  "part.n8": "Where the engines came from changes nothing in the village.",
+  "part.19": "Three minutes in place of one is slower.",
+  "part.29": "He sits down with the others.",
+  "part.n9": "That there are recordings shows neither part.",
+  "part.110": "Three of forty: that is destruction.",
+  "part.210": "On the hill is higher up.",
+  "part.n10": "Its spring and its length support neither part.",
+  "miss.i1": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i1.why": "“In touch” still has no sentence.",
+  "miss.i2": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i2.why": "This time “slow” is missing.",
+  "miss.i3": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i3.why": "The roads have not come up yet.",
+  "miss.i4": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i4.why": "“Freer” still needs a sentence.",
+  "miss.i5": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i5.why": "What bees need has not been said.",
+  "miss.i6": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i6.why": "How they help is still open.",
+  "miss.i7": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i7.why": "The complaint has no paragraph yet.",
+  "miss.i8": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i8.why": "That it sounds like praise has to be shown, too.",
+  "miss.i9": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i9.why": "“The best” is not shown yet.",
+  "miss.i10": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i10.why": "“Too small” is still a promise.",
+  "miss.i11": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i11.why": "The lost peace is missing.",
+  "miss.i12": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i12.why": "How the village got rich is missing.",
+  "miss.i13": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i13.why": "“Together” has not been shown.",
+  "miss.i14": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i14.why": "“Slows down” needs its paragraph.",
+  "miss.i15": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i15.why": "His silence is still missing.",
+  "miss.i16": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i16.why": "It is the waiting that is missing.",
+  "miss.i17": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i17.why": "What people learned has not come yet.",
+  "miss.i18": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i18.why": "The destruction still has to be told.",
+  "miss.i19": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i19.why": "“Hard to win” is still open.",
+  "miss.i20": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i20.why": "“Easy to learn” is missing.",
+  "miss.i21": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i21.why": "The roads have not been dealt with.",
+  "miss.i22": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i22.why": "The food is still missing.",
+  "miss.i23": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i23.why": "The night is missing.",
+  "miss.i24": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i24.why": "The comfort by day is missing.",
+  "miss.i25": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i25.why": "That letters last is not shown yet.",
+  "miss.i26": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i26.why": "How long they take is still missing.",
+  "miss.i27": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i27.why": "The help in the city is missing.",
+  "miss.i28": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i28.why": "The field has not had its turn.",
+  "miss.i29": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i29.why": "The end is still missing.",
+  "miss.i30": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i30.why": "The beginning is missing."
+ }
+}

@@ -24,62 +24,79 @@ status: validated
 # Geometric Sequences
 
 ## Core Idea
-A geometric sequence is a list of numbers where each term is found by multiplying the previous term by a constant called the common ratio (r). The sequence 2, 6, 18, 54, ... has a common ratio of 3. The nth term formula is aₙ = a₁ × r^(n−1). While arithmetic sequences grow by adding a constant (linear growth), geometric sequences grow by multiplying by a constant (exponential growth). When |r| > 1, the sequence grows rapidly; when 0 < |r| < 1, the sequence decreases toward zero. Geometric sequences model compound interest, population growth, radioactive decay, and any multiplicative process.
+In a geometric sequence you multiply by the same number each time: 2, 6, 18, 54, …. That number is the common ratio r, and here r = 3. You find it by dividing a term by the one before it. Term n is aₙ = a₁ · rⁿ⁻¹, because from term 1 to term n there are n − 1 steps. In an arithmetic sequence you add the same number instead.
 
 ## How It's Best Learned
-Compare directly with arithmetic sequences: one adds, the other multiplies. Identify the common ratio by dividing consecutive terms. Use the formula to find distant terms (what is the 10th term?). Plot terms to see the exponential curve (vs. the straight line of arithmetic sequences). Include ratios less than 1 (decay) and negative ratios (oscillating sequences). Connect to exponential functions.
+1. Write 3, 6, 12, 24. Divide neighbors: you always get 2.
+2. Write 3, 6, 9, 12 beside it. Subtract neighbors: you always get 3. That one is arithmetic.
+3. Find term 7 of the first list by going on. Then work out 3 · 2⁶ = 192 and compare.
+4. Try r = 1/2 from 80: you get 80, 40, 20, 10.
+5. Try r = −3 from 2: you get 2, −6, 18, −54.
+6. Go back one step in a list by dividing by r.
+7. Mark term number and term on squared paper. These points bend upward. Those of the arithmetic list lie on a line.
+
+If you are stuck, write the terms one by one and count the steps between them.
 
 ## Common Misconceptions
-- Confusing common difference (arithmetic) with common ratio (geometric).
-- Using addition instead of multiplication to find the next term.
-- Forgetting that r^(n−1) uses n − 1, not n, as the exponent (the first term has r⁰ = 1 as its multiplier).
-- Not recognizing that a negative common ratio causes terms to alternate in sign.
+- “4, 20, 100: the ratio is 16.” That is the gap. Divide instead: 20/4 = 5.
+- “Term 5 is a₁ · r⁵.” There are only 4 steps: a₁ · r⁴.
+- “2 · 3⁵ is 6⁵.” The power belongs to the 3 only: 2 · 243 = 486.
+- “A negative ratio makes all terms negative.” The signs switch: 2, −6, 18, −54.
+- “100, 50, 25 gets smaller, so it is arithmetic.” The gaps differ, but the ratio 1/2 stays.
+- “With ratio 1/2 it reaches 0 in the end.” Half of something is never nothing.
 
 ## Questions
 
 ```yaml
-- question: "The first term of a geometric sequence is 5 and the common ratio is 2. Which expression correctly gives the 4th term?"
+- question: "The first term of a geometric sequence is 5 and the ratio is 2. Which one gives the 4th term?"
   type: multiple-choice
-  options:
-    - "5 + (4 × 2) = 13"
-    - "5 × 2⁴ = 80"
-    - "5 × 2³ = 40"
-    - "5 × 4 = 20"
+  options: ["5 + 4 · 2 = 13", "5 · 2⁴ = 80", "5 · 2³ = 40", "5 · 4 = 20"]
   answer: 2
-  explanation: "The nth term formula is aₙ = a₁ × r^(n−1). For the 4th term: a₄ = 5 × 2^(4−1) = 5 × 2³ = 5 × 8 = 40. The exponent is n−1 (not n) because the first term requires zero multiplications by r — it already is a₁. Option B (5 × 2⁴) is the most tempting wrong answer; students who forget the −1 choose it. Option A is the arithmetic mistake: adding r × n instead of multiplying by r^(n−1)."
+  explanation: "From term 1 to term 4 there are 3 steps: 5, 10, 20, 40. The number 80 is term 5."
 
-- question: "A sequence reads: 100, 50, 25, 12.5. A student says this is arithmetic because 'the terms get smaller by a consistent pattern.' What is wrong with this reasoning?"
+- question: "100, 50, 25, 12.5, …: What is true?"
   type: multiple-choice
-  options:
-    - "The student is right — the terms do decrease consistently, making it arithmetic"
-    - "The differences between consecutive terms are not constant (−50, −25, −12.5), so it cannot be arithmetic; it is geometric with r = 0.5"
-    - "It is neither arithmetic nor geometric because the terms eventually reach zero"
-    - "The student is right, but should call it a 'decreasing' arithmetic sequence"
-  answer: 1
-  explanation: "In an arithmetic sequence, you subtract the same constant each time. Here the differences are −50, −25, −12.5 — they keep halving, so the differences are not constant. Instead, divide consecutive terms: 50/100 = 25/50 = 12.5/25 = 0.5. The ratio is constant, making this a geometric sequence with r = 0.5. This models exponential decay: each term is half the previous one. The misconception is equating 'consistent decrease' with 'arithmetic' — what matters is whether you're adding or multiplying."
+  options: ["It is arithmetic: it falls by the same amount each time.", "It is arithmetic: every list that falls steadily is.", "It is neither: the terms end at 0 after a few more steps.", "It is geometric: each term is half of the one before."]
+  answer: 3
+  explanation: "The gaps are 50, 25 and 12.5, so they are not equal. The ratio is always 0.5, and the terms never reach 0."
 
-- question: "In the formula aₙ = a₁ × r^(n−1), the exponent is n rather than n−1."
+- question: "In aₙ = a₁ · rⁿ⁻¹ the first term is a₁ · r."
   type: true-false
   answer: false
-  explanation: "The exponent must be n−1, not n. The first term (n = 1) requires zero multiplications by r — it is simply a₁ × r⁰ = a₁ × 1 = a₁. The second term requires one multiplication (r¹), the third requires two (r²), and so on. Using r^n instead would give a₁ × r for the first term, which is actually the second term. This off-by-one error is one of the most common mistakes when applying the formula."
+  explanation: "For n = 1 the exponent is 0, and r⁰ = 1, so the first term is a₁. a₁ · r is the second term."
 
-- question: "A geometric sequence with a negative common ratio will always decrease toward zero."
+- question: "A geometric sequence with a negative ratio always moves toward 0."
   type: true-false
   answer: false
-  explanation: "A negative common ratio causes the sequence to alternate in sign, but does not determine whether it grows or shrinks. If |r| > 1 (e.g., r = −3), the terms grow in absolute value while flipping sign: 2, −6, 18, −54, ... If |r| < 1 (e.g., r = −0.5), the terms do shrink toward zero while alternating. The behavior depends entirely on whether |r| is greater than, equal to, or less than 1 — the sign of r only controls the alternating pattern."
+  explanation: "With r = −3 the sizes grow: 2, −6, 18, −54. Only a size below 1, as in r = −0.5, leads toward 0. The minus makes the signs switch."
 
-- question: "Why does the formula for the nth term of a geometric sequence use r^(n−1) rather than r^n?"
+- question: "Why does the formula use rⁿ⁻¹ and not rⁿ?"
   type: short-answer
-  answer: "Because the first term requires zero multiplications by the common ratio. Starting from a₁, you multiply by r once to reach the second term, twice to reach the third, and so on. By the nth term, you have multiplied by r exactly n−1 times. Using r^n would overcount by one multiplication, shifting every term up by one position."
-  explanation: "This connects directly to exponent rules: r^0 = 1, so the first term is a₁ × 1 = a₁ (unchanged). Each subsequent term adds one power of r. The formula aₙ = a₁ × r^(n−1) captures this by starting the exponent at zero and incrementing it by one for each subsequent term. Students who understand this reasoning — rather than memorizing 'subtract 1 from n' — are far less likely to make the off-by-one error."
+  answer: "The first term is not multiplied at all, the second once and the third twice. Term n is multiplied n − 1 times."
+  explanation: "Test it with n = 1: a₁ · r⁰ = a₁. With rⁿ every term would be one step too far."
 ```
 
 ## Explainer
 
-You already know **arithmetic sequences**, where each term is found by *adding* a fixed number (the common difference) to the previous term. Geometric sequences work the same way structurally, but replace addition with multiplication. The **common ratio** r is the constant you multiply by each time: to find the next term, multiply the current term by r. So in the sequence 3, 6, 12, 24, 48, ..., the common ratio is 2. You can confirm this by dividing any term by the one before it: 6/3 = 12/6 = 24/12 = 2.
+There are two common ways to build a list of numbers. You can add the same number each time. Or you can multiply by the same number each time. A list built by multiplying is a geometric sequence.
 
-The nth term formula **aₙ = a₁ × r^(n−1)** captures this compactly. The exponent is n−1 because the first term requires *zero* multiplications by r (r⁰ = 1), the second term requires one multiplication, the third requires two, and so on. This is the same logic as your exponent rules: r^0 = 1 means the starting value is untouched. To find the 7th term of the sequence starting at 5 with ratio 3: a₇ = 5 × 3^(7−1) = 5 × 3⁶ = 5 × 729 = 3645.
+Look at 3, 6, 12, 24. Test each pair by dividing: 6/3 = 2, 12/6 = 2 and 24/12 = 2. The number you get is the common ratio, called r. Here r = 2.
 
-The key intuition distinguishing geometric from arithmetic sequences is the *type of growth*. Arithmetic sequences grow linearly — if you graph the terms versus their position, you get a straight line. Geometric sequences grow *exponentially* — the graph curves upward (when r > 1) or decays toward zero (when 0 < r < 1). This connects directly to your prerequisite knowledge of exponent rules: geometric sequences *are* exponential functions evaluated at integer inputs. That's why they build toward exponential functions — the formula aₙ = a₁ × r^(n−1) is just an exponential function f(n) = a₁ · r^(n−1) restricted to positive integer values of n.
+Call the first term a₁. To reach term n, you multiply by r a total of n − 1 times. That gives aₙ = a₁ · rⁿ⁻¹. For the first term, the exponent is 0. Since r⁰ = 1, the first term stays as it is.
 
-Two special cases expand the picture. When 0 < r < 1, each term is a fraction of the previous one, and the sequence shrinks toward 0 — this models **decay** (like radioactive half-life or the balance shrinking each period after a withdrawal). When r is negative, the terms alternate in sign: 2, −6, 18, −54, ... (ratio = −3). The terms still grow in absolute value (|r| > 1), but they flip sign every step. Recognizing which case you're in — growth, decay, or oscillating — tells you the qualitative behavior before you compute a single term.
+Here is a full example. The list is 5, 15, 45, …. Find term 7.
+
+First find the ratio: 15/5 = 3, and 45/15 = 3 as well.
+From term 1 to term 7 there are 6 steps.
+So you need 3⁶ = 729.
+Then 5 · 729 = 3,645.
+
+Check it by going on: 5, 15, 45, 135, 405, 1,215, 3,645. The seventh term is 3,645.
+
+The ratio does not have to be a large number. A ratio between 0 and 1 makes the terms shrink. From 80 with r = 1/2 you get 80, 40, 20, 10. These get closer to 0 but never reach it.
+
+A negative ratio makes the signs switch. From 2 with r = −3 you get 2, −6, 18, −54.
+
+Mark term number and term as points on squared paper. For an arithmetic list the points lie on a straight line. For a geometric list with a ratio above 1 they bend upward.
+
+You meet these lists when you make a copy of a copy. You meet them when a ball bounces lower each time. You also meet them when something doubles again and again.

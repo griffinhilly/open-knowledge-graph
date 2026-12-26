@@ -1,0 +1,562 @@
+{
+ "topic": "sector-area",
+ "learner": "self",
+ "understand": {
+  "sector": "a sector is a slice: two radii and the arc between them",
+  "part": "its area is the same part of the circle as its angle: (angle/360) × πr²",
+  "half": "the area is also half of arc length × radius",
+  "scale": "twice the angle gives twice the area, twice the radius four times",
+  "segment": "sector minus triangle leaves the segment, the piece between chord and arc"
+ },
+ "can": {
+  "area": {
+   "claim": "produce",
+   "does": "finds the area of a sector"
+  },
+  "mix": {
+   "claim": "recognize",
+   "does": "tells area and arc length apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "compares slices, goes backward, finds slips"
+  },
+  "strips": {
+   "claim": "explain",
+   "does": "cuts a slice into thin slices and explains half of arc × radius"
+  }
+ },
+ "errors": {
+  "gives-the-square-not-the-side": {
+   "looks": "gives the square of a length, or loses the root",
+   "suggests": "a² is the area of a square, a its side",
+   "next": "which length has this square?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "looks": "scales an area or a volume like a length",
+   "suggests": "an area grows with the square of the lengths, a volume with the cube",
+   "next": "how many lengths are multiplied?"
+  },
+  "thinks-equal-angles-mean-equal-lengths": {
+   "looks": "takes arcs or slices of equal angle as equally large",
+   "suggests": "the radius counts too",
+   "next": "what part of which circle is it?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "forgets-the-inner-part": {
+   "looks": "takes only the outer length as a radius",
+   "suggests": "the outer slice minus the inner slice",
+   "next": "how far from the center does it begin?"
+  },
+  "counts-the-hole-too": {
+   "looks": "counts a part that is cut out",
+   "suggests": "take away what does not belong to it",
+   "next": "which part is not reached?"
+  },
+  "mixes-up-degrees-and-length": {
+   "looks": "takes degrees for a length, or the other way around",
+   "suggests": "degrees tell which part of the circle, a length tells how far",
+   "next": "is the question “which part” or “how far”?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-much-pie",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sector"
+    ]
+   }
+  },
+  {
+   "id": "slice-or-crust",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sector",
+     "arc"
+    ]
+   }
+  },
+  {
+   "id": "slices-compared",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sect",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Radius 6 cm, angle 90°",
+      "a": "9π square cm",
+      "no": {
+       "18π square cm": "uses-half-a-turn-as-the-whole",
+       "36π square cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Radius 9 cm, angle 40°",
+      "a": "9π square cm",
+      "no": {
+       "2π square cm": "mixes-up-area-and-circumference",
+       "18π square cm": "uses-half-a-turn-as-the-whole"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Diameter 12 cm, angle 120°",
+      "a": "12π square cm",
+      "no": {
+       "48π square cm": "takes-the-diameter-for-the-radius",
+       "24π square cm": "uses-half-a-turn-as-the-whole"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A sector of 60° has an area of 6π square cm.",
+      "a": "6 cm",
+      "no": {
+       "36 cm": "gives-the-square-not-the-side",
+       "18 cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sector has an area of 10π square cm. The radius is 10 cm.",
+      "a": "36°",
+      "no": {
+       "18°": "uses-half-a-turn-as-the-whole",
+       "180°": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Pizza P: radius 10 cm, a slice of 90°. Pizza Q: radius 20 cm, a slice of 30°.",
+      "a": "the slice of Q",
+      "no": {
+       "the slice of P": "goes-by-the-look",
+       "Both are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two slices have the same angle. One radius is 3 times as long as the other.",
+      "a": "9 to 1",
+      "no": {
+       "3 to 1": "uses-one-step-of-the-radius-too-few",
+       "6 to 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two slices have the same angle. One radius is 3 times as long as the other.",
+      "a": "3 to 1",
+      "no": {
+       "9 to 1": "mixes-up-area-and-circumference",
+       "1 to 1": "thinks-equal-angles-mean-equal-lengths"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The angle of a sector is halved. The radius is doubled.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "uses-one-step-of-the-radius-too-few",
+       "It becomes 4 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An arc is 8 cm long. The radius of its sector is 5 cm.",
+      "a": "20 square cm",
+      "no": {
+       "40 square cm": "forgets-to-halve",
+       "13 square cm": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An arc is 6π cm long. The radius is 4 cm.",
+      "a": "12π square cm",
+      "no": {
+       "24π square cm": "forgets-to-halve",
+       "16π square cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You only know that the arc of a sector is 10 cm long.",
+      "a": "no, the radius is missing",
+      "no": {
+       "yes, it is half of 10": "claims-more-than-is-given",
+       "yes, it is 100 square cm": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A sector of 90° with radius 4. Its two radii and the chord make a triangle.",
+      "a": "4π − 8",
+      "no": {
+       "4π": "counts-one-part-only",
+       "16π − 8": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sprinkler reaches 6 m and turns through 120°.",
+      "a": "12π square m",
+      "no": {
+       "4π square m": "mixes-up-area-and-circumference",
+       "6π square m": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A car wiper is 50 cm long. All of it wipes, through 108°.",
+      "a": "750π square cm",
+      "no": {
+       "30π square cm": "mixes-up-area-and-circumference",
+       "375π square cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A wiper arm is 50 cm long. Only its outer 30 cm wipe, through 180°.",
+      "a": "1,050π square cm",
+      "no": {
+       "450π square cm": "forgets-the-inner-part",
+       "1,250π square cm": "counts-the-hole-too"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A goat is tied to an outside corner of a square barn by a 4 m rope. The barn is 6 m wide.",
+      "a": "three quarters",
+      "no": {
+       "the whole circle": "counts-the-hole-too",
+       "one quarter": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A goat is tied to an outside corner of a square barn by a 4 m rope. The barn is 6 m wide.",
+      "a": "12π square m",
+      "no": {
+       "4π square m": "gives-the-other-part",
+       "6π square m": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In a circle graph a sector stands for 25% of the votes.",
+      "a": "It has 90° and a quarter of the area.",
+      "no": {
+       "It has 25° and a quarter of the area.": "mixes-up-degrees-and-length",
+       "It has 90° and half of the area.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The formulas (angle/360) × 2πr and (angle/360) × πr²",
+      "a": "the one with r²",
+      "no": {
+       "the one with 2πr": "mixes-up-area-and-circumference",
+       "both belong to it": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pizza with radius 15 cm is shared by 6 people. A pizza with radius 20 cm is shared by 10.",
+      "a": "a person of the 20 cm pizza",
+      "no": {
+       "a person of the 15 cm pizza": "goes-by-the-look",
+       "All get the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A sector has 72°.",
+      "a": "1/5",
+      "no": {
+       "2/5": "uses-half-a-turn-as-the-whole",
+       "4/5": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sector has an area of 15 square cm. The whole circle has 40 square cm.",
+      "a": "135°",
+      "no": {
+       "67.5°": "uses-half-a-turn-as-the-whole",
+       "225°": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A paper fan opens to 150°. Its radius is 12 cm.",
+      "a": "60π square cm",
+      "no": {
+       "120π square cm": "uses-half-a-turn-as-the-whole",
+       "144π square cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Radius 1 m, angle 180°",
+      "a": "1.57 square m",
+      "no": {
+       "3.14 square m": "takes-the-whole-circle",
+       "0.79 square m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: r = 6, angle 30°\nLine 2: 30/360 = 1/12\nLine 3: π × 6² = 12π\nLine 4: the sector is π",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: r = 10, angle 144°\nLine 2: 144/360 = 2/5\nLine 3: π × 10² = 100π\nLine 4: the sector is 40π",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "finds-the-wrong-slip",
+       "Line 4 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: the sector is 5π, r = 10\nLine 2: the circle is 100π\nLine 3: 5π is 1/20 of it\nLine 4: the angle is 20°",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: arc 7, radius 4\nLine 2: arc × radius = 28\nLine 3: the sector is 28 square units",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A sector has the radius r and an arc as long as r.",
+      "a": "r² ÷ 2",
+      "no": {
+       "r²": "forgets-to-halve",
+       "πr² ÷ 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Is a half circle, cut along a diameter, a sector?",
+      "a": "yes, with an angle of 180°",
+      "no": {
+       "no, it has only one straight edge": "goes-by-the-look",
+       "no, a sector has under 90°": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slice-into-strips",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "8",
+      "a": "90°",
+      "n": "3",
+      "m": "8",
+      "w": "6.3",
+      "s": "50"
+     },
+     {
+      "r": "9",
+      "a": "180°",
+      "n": "3",
+      "m": "8",
+      "w": "14.1",
+      "s": "127"
+     },
+     {
+      "r": "10",
+      "a": "90°",
+      "n": "3",
+      "m": "8",
+      "w": "7.9",
+      "s": "79"
+     },
+     {
+      "r": "7",
+      "a": "180°",
+      "n": "4",
+      "m": "16",
+      "w": "11",
+      "s": "77"
+     }
+    ]
+   },
+   "materials": "paper, a compass or a round plate, a ruler, round-tip scissors, glue",
+   "setup": "cut out a sector with a radius of {r} cm and an angle of {a}: fold a paper circle once for 180°, twice for 90°, and cut along the folds",
+   "ask": "which part of the circle is it? calculate its area with (angle/360) × πr² and π ≈ 3.14 (about {s} square cm) | fold the sector in half {n} times; open it and cut along the folds: {m} thin slices | lay them side by side, one tip up, the next tip down: which shape do you nearly get? | how long is it, how high? (about {w} cm long, half of the arc; about {r} cm high) | multiply and compare with your first number | explain why the area of a sector is half of arc × radius, and what would be better with thinner slices",
+   "watch": [
+    {
+     "see": "the shape has wavy edges:",
+     "means": "thin slices make them flatter, but never quite straight",
+     "next": "what would twice as many slices look like?"
+    },
+    {
+     "see": "the whole arc was taken for the length:",
+     "means": "half of the arcs are at the top, half at the bottom",
+     "next": "count the arcs along one edge"
+    },
+    {
+     "see": "the two numbers differ a little:",
+     "means": "cutting and gluing are not exact, and the shape is only nearly a rectangle",
+     "next": "which of the two numbers is the exact way?"
+    },
+    {
+     "see": "both ways fit together:",
+     "means": "(angle/360) × πr² is the same as half of (angle/360) × 2πr times r",
+     "next": "show it with letters"
+    }
+   ],
+   "safety": "round-tip scissors at a table; thick folded paper is hard to cut: open it first; a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "angle or radius from the area with fresh numbers": "no generator form; the list has four",
+  "arc length": "arc-length-circles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Circular_sector (from memory)",
+  "https://en.wikipedia.org/wiki/Cone"
+ ],
+ "lines": {
+  "sect.i1": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i1.why": "A quarter of 36π.",
+  "sect.i2": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i2.why": "A ninth of 81π.",
+  "sect.i3": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i3.why": "The radius is 6: a third of 36π.",
+  "sect.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "sect.i4.why": "The whole circle has 6 × 6π = 36π, so r² = 36.",
+  "sect.i5": "How large is its angle? Tap one. Then tap the check mark.",
+  "sect.i5.why": "10π is a tenth of 100π, and a tenth of 360° is 36°.",
+  "sect.i6": "Which slice is larger? Tap one. Then tap the check mark.",
+  "sect.i6.why": "25π and 100/3 π, about 78.5 and 104.7 square cm.",
+  "sect.i7": "How do the areas compare? Tap one. Then tap the check mark.",
+  "sect.i7.why": "The area grows with r²: 3 × 3.",
+  "sect.i8": "How do the arcs compare? Tap one. Then tap the check mark.",
+  "sect.i8.why": "The arc grows like the radius.",
+  "sect.i9": "What happens to its area? Tap one. Then tap the check mark.",
+  "sect.i9.why": "Half the part of a circle that is 4 times as large.",
+  "sect.i10": "How large is the sector? Tap one. Then tap the check mark.",
+  "sect.i10.why": "Half of arc × radius: 8 × 5 ÷ 2.",
+  "sect.i11": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i11.why": "6π × 4 ÷ 2. The arc is 6/8 of the circle, and 6/8 of 16π is 12π.",
+  "sect.i12": "Can you find its area? Tap one. Then tap the check mark.",
+  "sect.i12.why": "Long thin slices and short wide ones can have the same arc.",
+  "sect.i13": "How large is the piece between chord and arc? Tap one. Then tap the check mark.",
+  "sect.i13.why": "Sector 4π minus triangle 4 × 4 ÷ 2 = 8, about 4.6.",
+  "sect.i14": "How large is the wet lawn, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i14.why": "A third of 36π.",
+  "sect.i15": "How large is the wiped area, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i15.why": "108/360 = 0.3, and 0.3 × 2,500π = 750π.",
+  "sect.i16": "How large is the wiped area, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i16.why": "Half of 2,500π minus half of 400π: 1,250π − 200π.",
+  "sect.i17": "What part of a circle can it graze? Tap one. Then tap the check mark.",
+  "sect.i17.why": "The barn takes away 90° of the 360°.",
+  "sect.i18": "How large is its meadow, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i18.why": "Three quarters of 16π.",
+  "sect.i19": "What is true of the sector? Tap one. Then tap the check mark.",
+  "sect.i19.why": "25% of 360° is 90°. Angle and area are the same part.",
+  "sect.i20": "Which belongs to the slice of a pie, not to its crust? Tap one. Then tap the check mark.",
+  "sect.i20.why": "The slice is an area, so two lengths are multiplied.",
+  "sect.i21": "Who gets more? Tap one. Then tap the check mark.",
+  "sect.i21.why": "225π ÷ 6 = 37.5π, and 400π ÷ 10 = 40π.",
+  "sect.i22": "What part of the circle’s area is it? Tap one. Then tap the check mark.",
+  "sect.i22.why": "72/360 = 1/5.",
+  "sect.i23": "How large is its angle? Tap one. Then tap the check mark.",
+  "sect.i23.why": "15/40 = 3/8, and 3/8 of 360° is 135°.",
+  "sect.i24": "How much paper is it, in terms of π, if it is a full sector? Tap one. Then tap the check mark.",
+  "sect.i24.why": "150/360 of 144π.",
+  "sect.i25": "About how large is the sector? Tap one. Then tap the check mark.",
+  "sect.i25.why": "Half of π × 1².",
+  "sect.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i26.why": "6² is 36, not 12. The sector is 3π.",
+  "sect.i27": "What is true? Tap one. Then tap the check mark.",
+  "sect.i27.why": "2/5 of 100π is 40π.",
+  "sect.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i28.why": "1/20 of 360° is 18°.",
+  "sect.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i29.why": "Half of 28 is still missing: 14.",
+  "sect.i30": "How large is it? Tap one. Then tap the check mark.",
+  "sect.i30.why": "Half of arc × radius: r × r ÷ 2.",
+  "sect.i31": "Choose one. Tap one. Then tap the check mark.",
+  "sect.i31.why": "Its straight edge is made of two radii that lie in one line."
+ }
+}

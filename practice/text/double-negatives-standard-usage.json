@@ -1,0 +1,200 @@
+{
+ "title": "Double negatives and standard English",
+ "intro": "You are learning how formal English marks a “no” once, and how many dialects and languages mark it twice. You learn which fits where.",
+ "errors": {
+  "thinks-it-is-marked-once": {
+   "means": "You may have missed a second mark, such as “hardly” or the “n’t” in a word.",
+   "next": "Count the negative words in the clause."
+  },
+  "thinks-it-is-marked-twice": {
+   "means": "You may have seen two negative things and counted one “no” marked twice.",
+   "next": "Ask: does the second only make the “no” stronger? Or does it turn it round, or stand in another clause?"
+  },
+  "thinks-they-turn-round": {
+   "means": "You may have treated the two like two minuses in arithmetic.",
+   "next": "Ask what a listener understands: “no,” or a careful “yes”?"
+  },
+  "changes-the-meaning": {
+   "means": "You chose a version that says something else, even if it is formal English.",
+   "next": "Say in simple words what was meant, and then compare."
+  },
+  "does-not-fit-the-setting": {
+   "means": "You chose a form or answer that does not fit this setting or these facts. You may hear it often elsewhere.",
+   "next": "Ask: who is this text for? Is the answer true of all kinds of English?"
+  }
+ },
+ "tasks": {
+  "how-many-negations": {
+   "title": "Count the marks",
+   "about": "This checks that you can see how a negation is built."
+  },
+  "same-meaning-standard": {
+   "title": "Same meaning, right setting",
+   "about": "This checks that you can find the version that keeps the meaning and fits the setting."
+  },
+  "two-settings": {
+   "title": "Two settings",
+   "materials": "paper and pencil",
+   "setup": "What you want to say:\n{a}",
+   "say": "Write it for {f} in standard English: three to five sentences, one negation in each clause. Then write it for {v}, as this voice really speaks. Use what you hear around you, and make fun of nobody. Underline every negative word, also “hardly,” “barely,” “n’t” and “un-.” How many marks for one “no”? Write two sentences on what each version does well. Do both say exactly the same?",
+   "watch": [
+    {
+     "see": "If your formal version has “not any” five times:",
+     "means": "It is right but dull.",
+     "next": "Change some to “no,” “nothing” or “nobody.”"
+    },
+    {
+     "see": "If your second version sounds like a cartoon of a voice:",
+     "means": "Nobody around you speaks like that.",
+     "next": "Write down a sentence that you have really heard."
+    },
+    {
+     "see": "If you wrote “not unhappy”:",
+     "means": "That is a careful “yes.”",
+     "next": "Check that this is what you want to say."
+    },
+    {
+     "see": "If both versions are the same:",
+     "means": "That is fine if you speak like that at home.",
+     "next": "Change the greeting and the length."
+    }
+   ]
+  },
+  "other-rules": {
+   "title": "Other rules",
+   "materials": "paper and pencil",
+   "setup": "Look at this:\n{s}\nIt means: “{t}”",
+   "say": "Underline each negative word in the line and in its meaning. How many marks has each? Write the meaning in standard English twice: with “not” and “any,” then with “no,” “nothing” or “nobody.” Then write it with two marks, as many dialects do. Which of your three is built most like the line? Find out how another language says “I see nothing.” Last, write three sentences for someone who says, “Two negatives are illogical.”",
+   "watch": [
+    {
+     "see": "If you want to say which language is better:",
+     "means": "They simply have different rules.",
+     "next": "Say what each rule does."
+    },
+    {
+     "see": "If you know no other language:",
+     "means": "The Shakespeare line or a grammar book can help.",
+     "next": "Look in the early chapters of the grammar for negation."
+    },
+    {
+     "see": "If you count one mark and are not sure:",
+     "means": "A language can hide a mark in one word.",
+     "next": "Look for a word for “not” and a word for “nothing.” Do both stand there?"
+    },
+    {
+     "see": "If your answer is long:",
+     "means": "One good example is enough.",
+     "next": "Choose one, and say what it shows."
+    }
+   ],
+   "values": {
+    "Spanish: “No veo nada.” Word for word: not I-see nothing.": "Spanish: “No veo nada.”\nWord for word: “not I-see nothing.”",
+    "Italian: “Non ho visto nessuno.” Word for word: not I-have seen nobody.": "Italian: “Non ho visto nessuno.”\nWord for word: “not I-have seen nobody.”",
+    "German: “Ich sehe nichts.” Word for word: I see nothing.": "German: “Ich sehe nichts.”\nWord for word: “I see nothing.”"
+   }
+  }
+ },
+ "lines": {
+  "negations": "How is the negation built? Tap one. Then tap the check mark.",
+  "negations.o": "One negative word, and its partners are any, ever, anybody.",
+  "negations.c": "Two or more negative words in one clause, and together they mean a single no.",
+  "negations.t": "The second negation takes back the first one: the sense is a careful yes.",
+  "negations.o1": "“Don’t,” then “any.”",
+  "negations.c1": "“Don’t” and “no,” one meaning: no money.",
+  "negations.t1": "Not without: a little is there.",
+  "negations.t2": "Not and un-: friendly enough.",
+  "negations.o2": "One “not,” and “anybody.”",
+  "negations.c2": "“Ain’t” and “nobody” together: to no one.",
+  "negations.c3": "“Never” and “nowhere”: they stay at home.",
+  "negations.o3": "“Never” and its partner “anywhere.”",
+  "negations.t3": "It is possible, though not easy.",
+  "negations.o4": "“Nobody” is the only negation.",
+  "negations.c4": "“Nobody” and “nothing”: I was told not a thing.",
+  "negations.t4": "All of them were moved.",
+  "negations.c5": "“Can’t” and “hardly” mark the same thing.",
+  "negations.o5": "“Hardly” alone does it.",
+  "negations.t5": "Rather graceful, said with a smile.",
+  "negations.o6": "“Nothing” alone.",
+  "negations.c6": "“Ain’t” and “nothing”: the box is empty.",
+  "negations.t6": "“Not” and “-less” turn round: the box has some use.",
+  "negations.c7": "“Not” and “nobody”: no one was there.",
+  "negations.o7": "“Nobody” alone.",
+  "negations.t7": "One sees it now and then.",
+  "negations.t8": "It tastes all right, said with care.",
+  "negations.o8": "One “no”; “at all” makes it stronger.",
+  "negations.c8": "“Don’t” and “no,” one meaning: without taste.",
+  "negations.o9": "“Not,” then “any.”",
+  "negations.c9": "Three marks and still one meaning: never.",
+  "negations.t9": "Not and dis-: they take it.",
+  "negations.c10": "“Won’t” and “nowhere”: it can’t be found.",
+  "negations.o10": "“Won’t” with the partner “anywhere.”",
+  "negations.t10": "I have heard of it.",
+  "negations.o11": "“Barely” alone makes it small.",
+  "negations.c11": "“Ain’t” and “barely” mark one thing: very little sleep.",
+  "negations.t11": "I do know it.",
+  "standard.i1": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i1.why": "“Any” is the partner of “didn’t.” “We got no answer” would do as well.",
+  "standard.i2": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i2.why": "“Anything” is the partner of “don’t.” “I know nothing about it” would do as well.",
+  "standard.i3": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i3.why": "“Hardly” already holds the negation.",
+  "standard.i4": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i4.why": "After “nobody” comes “ever.”",
+  "standard.i5": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i5.why": "“Anywhere” is the partner of “doesn’t.” She always wears her hat when she goes out.",
+  "standard.i6": "What does she say? Tap one. Then tap the check mark.",
+  "standard.i6.why": "“Not unwelcome” is standard and less warm than “welcome.”",
+  "standard.i7": "What is said? Tap one. Then tap the check mark.",
+  "standard.i7.why": "“Not” and “dis-” turn each other round, and a rest of distance remains.",
+  "standard.i8": "What does the line mean? Tap one. Then tap the check mark.",
+  "standard.i8.why": "Everybody understands it at once. Song lines may use any kind of English.",
+  "standard.i9": "What is a good answer? Tap one. Then tap the check mark.",
+  "standard.i9.why": "You have understood. It is a talk among friends, not an application.",
+  "standard.i10": "What do you suggest for “I ain’t never missed a day”? Tap one. Then tap the check mark.",
+  "standard.i10.why": "For this setting standard English is expected, and the good news must stay.",
+  "standard.i11": "What do you say? Tap one. Then tap the check mark.",
+  "standard.i11.why": "“Don’t” belongs to “know,” and “nobody” belongs to “came.”",
+  "standard.i12": "How does the standard version go? Tap one. Then tap the check mark.",
+  "standard.i12.why": "“Nobody but you” is one negation with one exception.",
+  "standard.i13": "What is it? Tap one. Then tap the check mark.",
+  "standard.i13.why": "“I don’t think” makes the statement more careful. In a report one would write “I don’t think that I have seen him.”",
+  "standard.i14": "What is the best answer? Tap one. Then tap the check mark.",
+  "standard.i14.why": "What a sentence means is shown by the people who use it.",
+  "standard.i15": "What does it mean? Tap one. Then tap the check mark.",
+  "standard.i15.why": "In Spanish, two marks are usual here.",
+  "standard.i16": "What does this show? Tap one. Then tap the check mark.",
+  "standard.i16.why": "Most languages in this study mark the “no” in the second place too.",
+  "standard.i17": "What does she mean? Tap one. Then tap the check mark.",
+  "standard.i17.why": "It is from “As You Like It.” Such double marking stands in old books, too.",
+  "standard.i18": "You write it down for a report, as reported speech. Which is fair and in standard English? Tap one. Then tap the check mark.",
+  "standard.i18.why": "The meaning is clear. Turning it into a confession would be unfair.",
+  "standard.i19": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i19.why": "After “hardly” comes “anybody.”",
+  "standard.i20": "What is true? Tap one. Then tap the check mark.",
+  "standard.i20.why": "There is a “but” on the way: “… but it is too expensive.”",
+  "standard.i21": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i21.why": "After “not,” standard English has “either.”",
+  "standard.i22": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i22.why": "“Scarcely” is negative by itself.",
+  "standard.i23": "What do you do with “I never said nothing”? Tap one. Then tap the check mark.",
+  "standard.i23.why": "The setting is a voice, not an application.",
+  "standard.i24": "What does a reader wish for? Tap one. Then tap the check mark.",
+  "standard.i24.why": "It is standard, but it soon sounds like hiding.",
+  "standard.i25": "What did the speaker want to say? Tap one. Then tap the check mark.",
+  "standard.i25.why": "In standard form: “There isn’t anybody who doesn’t like cake.” That is the same as “Everybody likes cake.”",
+  "standard.i26": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i26.why": "“Any” is the partner. In a letter, “Would you like some soup?” is friendlier.",
+  "standard.i27": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i27.why": "“Nothing” would be right in many dialects. “Everything” changes the sense.",
+  "standard.i28": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i28.why": "There is no other negation in the clause, so “nothing” does it.",
+  "standard.i29": "Which answer fits the facts? Tap one. Then tap the check mark.",
+  "standard.i29.why": "One can compare rules of speech without looking down on anybody.",
+  "standard.i30": "Which version fits a formal text and keeps the meaning? Tap one. Then tap the check mark.",
+  "standard.i30.why": "“Nothing but” means “only.”",
+  "negations.o12": "Only “un-” is negative here, and nothing turns it back.",
+  "negations.o13": "“-less” alone. It has no partner that turns it round.",
+  "negations.c12": "“Without” and “no” mark the same thing: she had no coat on.",
+  "negations.t12": "“Nobody” and “without” turn round: everybody had a coat."
+ }
+}

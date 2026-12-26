@@ -1,0 +1,575 @@
+{
+ "topic": "zero-exponent",
+ "learner": "self",
+ "understand": {
+  "one": "any number except 0, to the power 0, is 1",
+  "pattern": "16, 8, 4, 2, 1: each step down divides by the base",
+  "rule": "xⁿ / xⁿ is 1 and, by the quotient rule, x⁰; so x⁰ must be 1",
+  "touch": "the exponent belongs only to what it touches: 3x⁰ is 3, (3x)⁰ is 1, −5⁰ is −1",
+  "nought": "0⁰ is left without a value in school algebra; some branches of mathematics set it to 1"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "works out a power with exponent 0 inside a longer sum"
+  },
+  "expo": {
+   "claim": "produce",
+   "does": "puts a number, sometimes 0, into the exponent of a formula"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sees what the exponent 0 belongs to, gives the reason for 1 and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "explains x⁰ = 1 in two ways to somebody who says 0"
+  }
+ },
+ "errors": {
+  "takes-the-whole-as-one": {
+   "looks": "makes the whole expression 1",
+   "suggests": "only the part the exponent touches becomes 1",
+   "next": "circle what stands right beside the small 0"
+  },
+  "mixes-up-power-and-times": {
+   "looks": "treats the exponent 0 as times 0",
+   "suggests": "an exponent counts factors, it is not a factor",
+   "next": "write 2³, 2², 2¹ with their values and go on"
+  },
+  "gives-zero-a-value": {
+   "looks": "uses the rule for the base 0 as well",
+   "suggests": "the reason divides by the base, and nothing can be divided by 0",
+   "next": "ask whether the base can be 0"
+  },
+  "calls-it-a-mere-habit": {
+   "looks": "thinks the 1 was chosen without a reason",
+   "suggests": "any other value would break the rules for powers",
+   "next": "work out 5² / 5² in two ways"
+  },
+  "lets-the-minus-in": {
+   "looks": "makes the 1 negative because the base is negative",
+   "suggests": "inside the parentheses the minus belongs to the base",
+   "next": "the base is −7, a number other than 0"
+  },
+  "loses-the-parentheses": {
+   "looks": "reads the exponent as if there were no parentheses",
+   "suggests": "the exponent belongs to everything inside them",
+   "next": "cover the parentheses with a finger: that is the base"
+  },
+  "divides-instead": {
+   "looks": "looks for a factor, not for an exponent",
+   "suggests": "n is the exponent here",
+   "next": "write 5², 5¹ and the next one"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "zero-in-a-longer-sum",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "zero"
+    ]
+   }
+  },
+  {
+   "id": "powers-before-times",
+   "can": "expo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "expo"
+    ],
+    "f": true,
+    "neg": 0
+   }
+  },
+  {
+   "id": "what-does-the-zero-touch",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "zero",
+    "items": [
+     {
+      "id": "i1",
+      "show": "9⁰",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "9": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(−7)⁰",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "−1": "lets-the-minus-in"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "−7⁰",
+      "a": "−1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "1": "takes-the-whole-as-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(2/3)⁰",
+      "a": "1",
+      "no": {
+       "2/3": "takes-power-zero-as-one",
+       "1/3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "6x⁰, x is not 0",
+      "a": "6",
+      "no": {
+       "1": "takes-the-whole-as-one",
+       "6x": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(6x)⁰, x is not 0",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "6": "loses-the-parentheses"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x⁰ + y⁰, neither is 0",
+      "a": "2",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "1": "takes-the-whole-as-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x + y)⁰, x + y is not 0",
+      "a": "1",
+      "no": {
+       "2": "loses-the-parentheses",
+       "x + y": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "4a⁰b², a is not 0",
+      "a": "4b²",
+      "no": {
+       "b²": "takes-the-whole-as-one",
+       "4ab²": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5 − 5⁰",
+      "a": "4",
+      "no": {
+       "0": "takes-power-zero-as-one",
+       "5": "mixes-up-power-and-times"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "2⁰ + 2¹ + 2²",
+      "a": "7",
+      "no": {
+       "6": "mixes-up-power-and-times",
+       "8": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mo: 100⁰ must be greater than 10⁰.",
+      "a": "No, both are 1.",
+      "no": {
+       "Yes, 100 is greater than 10.": "takes-power-zero-as-one",
+       "No, 10⁰ is greater.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "0.5⁰ and 0.5",
+      "a": "0.5⁰",
+      "no": {
+       "0.5": "mixes-up-power-and-times",
+       "They are equal.": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "−3⁰ and (−3)⁰",
+      "a": "(−3)⁰",
+      "no": {
+       "−3⁰": "may-be-guessing",
+       "They are equal.": "takes-the-whole-as-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "81, 27, 9, 3, …",
+      "a": "3⁰, which is 1",
+      "no": {
+       "3⁰, which is 0": "mixes-up-power-and-times",
+       "3¹, which is 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "5² / 5² is 25 / 25.",
+      "a": "5⁰ must be 1.",
+      "no": {
+       "5⁰ must be 0.": "mixes-up-power-and-times",
+       "The rule fails here.": "calls-it-a-mere-habit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Vic: x⁰ is 0, because there are no factors.",
+      "a": "With no factors you have only the starting 1.",
+      "no": {
+       "With no factors there is nothing, so 0.": "mixes-up-power-and-times",
+       "There is always one factor x left.": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lin: They could just as well have set 5⁰ to 0.",
+      "a": "5³ · 5⁰ would be 0, not 5³.",
+      "no": {
+       "5³ · 5⁰ would be 5³, not 0.": "mixes-up-power-and-times",
+       "Nothing, it is only a habit.": "calls-it-a-mere-habit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x³ · x⁰, x is not 0",
+      "a": "x³",
+      "no": {
+       "x⁰": "multiplies-the-exponents",
+       "x⁴": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(x⁴)⁰, x is not 0",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "x⁴": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "x⁵ / x⁵, x is not 0",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "x": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(x − 3)⁰ = 1",
+      "a": "for x = 3",
+      "no": {
+       "for x = 0": "gives-zero-a-value",
+       "for x = −3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "0⁰",
+      "a": "It is left without a value.",
+      "no": {
+       "It is 1, like every other base.": "gives-zero-a-value",
+       "It is 0, since the base is 0.": "gives-zero-a-value"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 3x⁰ + 2 with x = 5\nLine 2: 3 · 1 + 2\nLine 3: 5",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 4 · 6⁰\nLine 2: 24⁰\nLine 3: 1",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: (2a)⁰ + 2a⁰, a is not 0\nLine 2: 1 + 2\nLine 3: 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "7 · 2ⁿ⁻¹ gives the terms of a list, for n = 1, 2, 3, …",
+      "a": "7",
+      "no": {
+       "0": "mixes-up-power-and-times",
+       "14": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One cell doubles every hour. After h hours there are 2ʰ cells.",
+      "a": "the number at the start",
+      "no": {
+       "the number after one hour": "takes-power-zero-as-one",
+       "that there are no cells yet": "mixes-up-power-and-times"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In 352 the digit 2 stands for 2 · 10ⁿ.",
+      "a": "0",
+      "no": {
+       "1": "takes-power-zero-as-one",
+       "2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "n⁰ = n",
+      "a": "1",
+      "no": {
+       "0": "gives-zero-a-value",
+       "every number": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "5ⁿ = 1",
+      "a": "0",
+      "no": {
+       "1/5": "divides-instead",
+       "−5": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-to-the-same-one",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "2",
+      "l": "2⁴, 2³, 2², 2¹",
+      "v": "16, 8, 4, 2",
+      "q": "2³ / 2³",
+      "m": "5 · 2⁰",
+      "w": "(5 · 2)⁰",
+      "r": "5 and 1"
+     },
+     {
+      "b": "3",
+      "l": "3⁴, 3³, 3², 3¹",
+      "v": "81, 27, 9, 3",
+      "q": "3² / 3²",
+      "m": "−3⁰",
+      "w": "(−3)⁰",
+      "r": "−1 and 1"
+     },
+     {
+      "b": "5",
+      "l": "5³, 5², 5¹",
+      "v": "125, 25, 5",
+      "q": "5² / 5²",
+      "m": "2 + 5⁰",
+      "w": "(2 + 5)⁰",
+      "r": "3 and 1"
+     },
+     {
+      "b": "10",
+      "l": "10³, 10², 10¹",
+      "v": "1,000, 100, 10",
+      "q": "10³ / 10³",
+      "m": "4 · 10⁰",
+      "w": "(4 · 10)⁰",
+      "r": "4 and 1"
+     },
+     {
+      "b": "4",
+      "l": "4³, 4², 4¹",
+      "v": "64, 16, 4",
+      "q": "4² / 4²",
+      "m": "9 − 4⁰",
+      "w": "(9 − 4)⁰",
+      "r": "8 and 1"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody says “{b}⁰ is 0”; you will answer with the base {b}",
+   "ask": "way one: write {l} with their values: {v} | write what is done from each to the next, then go one step further to {b}⁰ | way two: take {q}; work it out as numbers, then with the rule for exponents | put both ways into three sentences for the person who says 0 | now test them: where do {m} and {w} differ? work out both ({r}) | last question: why does way two not work for the base 0?",
+   "watch": [
+    {
+     "see": "the list ends in 0",
+     "means": "one step was taken away instead of divided",
+     "next": "divide the last value by {b}"
+    },
+    {
+     "see": "way two gives 1 in one line and {b}⁰ in the other, and you stop",
+     "means": "the point is still missing",
+     "next": "both are the same number, so {b}⁰ = 1"
+    },
+    {
+     "see": "both test values are the same",
+     "means": "the exponent was used for too much or too little",
+     "next": "circle what stands right beside the small 0"
+    },
+    {
+     "see": "the last answer says “because it is a rule”",
+     "means": "the reason is missing",
+     "next": "write 0² / 0² as numbers and look at the bottom"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "negative exponents": "the next page",
+  "fresh tasks with letters such as (3x)⁰ and 3x⁰, or with a minus in front": "no generator form; the statement game has them"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-5-divide-monomials"
+ ],
+ "lines": {
+  "zero.i1": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i1.why": "Any number except 0, to the power 0, is 1.",
+  "zero.i2": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i2.why": "The base is −7, a number other than 0.",
+  "zero.i3": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i3.why": "The exponent touches the 7 only, so it is the opposite of 7⁰.",
+  "zero.i4": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i4.why": "A fraction other than 0 follows the same rule.",
+  "zero.i5": "What is it worth? Tap one. Then tap the check mark.",
+  "zero.i5.why": "Only x has the exponent 0: 6 · 1.",
+  "zero.i6": "What is it worth? Tap one. Then tap the check mark.",
+  "zero.i6.why": "The whole 6x is the base here.",
+  "zero.i7": "What is it? Tap one. Then tap the check mark.",
+  "zero.i7.why": "Two powers, each is 1.",
+  "zero.i8": "What is it? Tap one. Then tap the check mark.",
+  "zero.i8.why": "One base, x + y, to the power 0.",
+  "zero.i9": "What is it without the 0? Tap one. Then tap the check mark.",
+  "zero.i9.why": "a⁰ is 1, and times 1 changes nothing.",
+  "zero.i10": "What does it come to? Tap one. Then tap the check mark.",
+  "zero.i10.why": "Power first: 5 − 1.",
+  "zero.i11": "What does it come to? Tap one. Then tap the check mark.",
+  "zero.i11.why": "1 + 2 + 4.",
+  "zero.i12": "Is Mo right? Tap one. Then tap the check mark.",
+  "zero.i12.why": "The base does not matter as long as it is not 0.",
+  "zero.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "zero.i13.why": "It is 1, and 1 is more than 0.5.",
+  "zero.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "zero.i14.why": "One is −1, the other 1.",
+  "zero.i15": "What comes next as a power of 3, and what is its value? Tap one. Then tap the check mark.",
+  "zero.i15.why": "Each step divides by 3, and 3 / 3 = 1.",
+  "zero.i16": "What does the quotient rule add to this? Tap one. Then tap the check mark.",
+  "zero.i16.why": "By the rule it is 5²⁻² = 5⁰, and 25/25 is 1.",
+  "zero.i17": "What is the best answer to Vic? Tap one. Then tap the check mark.",
+  "zero.i17.why": "2³ is 1 · 2 · 2 · 2. Take the twos away and the 1 stays.",
+  "zero.i18": "What would then go wrong? Tap one. Then tap the check mark.",
+  "zero.i18.why": "The product rule says 5³⁺⁰ = 5³. Only 5⁰ = 1 allows that.",
+  "zero.i19": "Which power is it? Tap one. Then tap the check mark.",
+  "zero.i19.why": "3 + 0 = 3, or: times 1.",
+  "zero.i20": "What is it? Tap one. Then tap the check mark.",
+  "zero.i20.why": "4 · 0 = 0, and x⁰ is 1.",
+  "zero.i21": "What is it? Tap one. Then tap the check mark.",
+  "zero.i21.why": "A number divided by itself is 1. The rule gives x⁰.",
+  "zero.i22": "For which x does this not hold? Tap one. Then tap the check mark.",
+  "zero.i22.why": "At x = 3 the base is 0. At x = 0 it is −3, and that is fine.",
+  "zero.i23": "What does school algebra say about it? Tap one. Then tap the check mark.",
+  "zero.i23.why": "The reason for 1 divides by the base, and you cannot divide by 0.",
+  "zero.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i24.why": "5⁰ is 1, and 3 + 2 = 5.",
+  "zero.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i25.why": "The power comes before times: 4 · 1 = 4.",
+  "zero.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i26.why": "Line 2 is right, and 1 + 2 is 3.",
+  "zero.i27": "What is the first term, n = 1? Tap one. Then tap the check mark.",
+  "zero.i27.why": "The exponent is 0, so it is 7 · 1.",
+  "zero.i28": "What does 2⁰ tell? Tap one. Then tap the check mark.",
+  "zero.i28.why": "At h = 0 there is the 1 cell you began with.",
+  "zero.i29": "What is n? Tap one. Then tap the check mark.",
+  "zero.i29.why": "Ones are 10⁰: 2 · 1. Tens are 10¹.",
+  "zero.i30": "Which number n makes this true? Tap one. Then tap the check mark.",
+  "zero.i30.why": "1⁰ = 1. For n = 5 it says 1 = 5.",
+  "zero.i31": "What is n? Tap one. Then tap the check mark.",
+  "zero.i31.why": "Only the exponent 0 gives 1 here."
+ }
+}

@@ -1,0 +1,944 @@
+{
+ "topic": "moral-non-cognitivism",
+ "learner": "self",
+ "understand": {
+  "view": "non-cognitivism: a sentence such as “stealing is wrong” does not mainly state something that is true or false; it shows an attitude or tells people what to do",
+  "show": "to report a feeling (“I am in pain”) is not to show it (“Ouch!”); a report can be false, a shout cannot",
+  "kinds": "A. J. Ayer: it voices a feeling; R. M. Hare: it is like an order that holds for everybody in the same place; Simon Blackburn: starting from attitudes one can still earn the right to talk of moral truth",
+  "serious": "holders of the view do not say that morals do not matter; an attitude can be serious, thought through and argued for",
+  "fight": "two people can clash in attitude and not only in belief (C. L. Stevenson)",
+  "if": "the hard case, pointed out by Peter Geach in 1965: in “if lying is wrong, then ...” nobody boos lying, and yet the word seems to mean the same"
+ },
+ "can": {
+  "show": {
+   "claim": "recognize",
+   "does": "tells apart: showing a feeling or a call, and reporting something"
+  },
+  "if": {
+   "claim": "explain",
+   "does": "sees whether a moral word is used to judge, or only stands inside a longer thought"
+  },
+  "translate": {
+   "claim": "produce",
+   "does": "puts moral sentences into cheers and orders and sees what is lost"
+  },
+  "clash": {
+   "claim": "transfer",
+   "does": "finds out whether two people differ about a fact or in attitude"
+  }
+ },
+ "errors": {
+  "taken-for-showing": {
+   "looks": "hears a shout where something is stated",
+   "suggests": "the sentence is full of feeling, and one listens to the feeling",
+   "next": "ask: could somebody answer “that is not so”?"
+  },
+  "taken-for-self-report": {
+   "looks": "takes it for news about the speaker",
+   "suggests": "a speaker stands behind every sentence, so it can sound like news about them",
+   "next": "ask: does it say something about the speaker, and could that be false?"
+  },
+  "taken-for-world-report": {
+   "looks": "takes it for news about the thing",
+   "suggests": "the thing is named, so it seems to be described",
+   "next": "ask: what would I have to check: the thing, the speaker, or nothing?"
+  },
+  "taken-for-judging": {
+   "looks": "hears a judgment where none is passed",
+   "suggests": "the word “wrong” or “good” stands there and catches the ear",
+   "next": "ask: could the speaker add “but I do not think so”?"
+  },
+  "taken-for-left-open": {
+   "looks": "overlooks that the speaker takes a side",
+   "suggests": "other words stand round the judgment, so it can seem to be left open",
+   "next": "ask: does anybody pass the judgment here, the speaker or someone else?"
+  },
+  "taken-for-other-view": {
+   "looks": "hands the judgment to somebody else",
+   "suggests": "another person is mentioned as well",
+   "next": "ask: whose view is it, the speaker's or the other's?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "report-or-show",
+   "can": "show",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "s": "shows a feeling or calls on somebody",
+     "i": "reports something about the speaker",
+     "w": "reports something about the world"
+    },
+    "items": [
+     {
+      "t": "“Ouch!”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Hooray for the bridge builders!”",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Down with the new fence!”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Yuck, spinach soup.”",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Shame on whoever did this!”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Let us never again wait this long to call Grandma.”",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Please stop pulling the cat's tail.”",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“If only the rain would end!”",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“May I never see that fence again!”",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Bravo, Ines!”",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Hands off my sandwich.”",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Good luck to all of you tomorrow.”",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "i": "taken-for-self-report",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“My knee has been hurting since Monday.”",
+      "g": "i",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I am so angry about the fence that I cannot sleep.”",
+      "g": "i",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I have never liked spinach.”",
+      "g": "i",
+      "w": "r15",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“Nothing makes me happier than a goal in the last minute.”",
+      "g": "i",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I admire Ines.”",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I am hoping for a dry weekend.”",
+      "g": "i",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“It gives me the creeps to walk past that house.”",
+      "g": "i",
+      "w": "r19",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I used to be afraid of dogs.”",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I cried when your letter came.”",
+      "g": "i",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I find this song boring.”",
+      "g": "i",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I want the cat to be left in peace.”",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“I feel sorry for whoever has to clean this up.”",
+      "g": "i",
+      "w": "r24",
+      "e": {
+       "s": "taken-for-showing",
+       "w": "taken-for-world-report"
+      }
+     },
+     {
+      "t": "“The new fence is two meters high.”",
+      "g": "w",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“Ines has scored three times this season.”",
+      "g": "w",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The bus that I take leaves at ten past eight.”",
+      "g": "w",
+      "w": "r27",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“Many people in our street are angry about the fence.”",
+      "g": "w",
+      "w": "r28",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“Grandma called twice yesterday.”",
+      "g": "w",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The soup that I cooked has no garlic in it.”",
+      "g": "w",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The cat has pulled its tail away three times.”",
+      "g": "w",
+      "w": "r31",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The bridge was finished a year late.”",
+      "g": "w",
+      "w": "r32",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“It has rained on every one of the last six days.”",
+      "g": "w",
+      "w": "r33",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The old house has been empty for ten years.”",
+      "g": "w",
+      "w": "r34",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“This song has only three chords.”",
+      "g": "w",
+      "w": "r35",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“My neighbor was afraid of dogs all his life.”",
+      "g": "w",
+      "w": "r36",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     },
+     {
+      "t": "“The last minute of a game is as long as the first.”",
+      "g": "w",
+      "w": "r37",
+      "e": {
+       "s": "taken-for-showing",
+       "i": "taken-for-self-report"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-judging",
+   "can": "if",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "y": "yes, the speaker judges",
+     "o": "no, the speaker leaves it open",
+     "x": "no, it is somebody else's judgment"
+    },
+    "items": [
+     {
+      "t": "Lying to Ana was wrong.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Since it is wrong to read his mail, I left the letter shut.",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "You ought to give the coat back, and you know it.",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "That was a mean trick, whatever Leo says.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "It is good that you waited for the little ones.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "How cruel to leave the dog in the sun!",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "I know that it is unfair to pay her less.",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Cheating is wrong, so we start the game again.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Nobody has to tell me that stealing is bad.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "It was not right to laugh at him.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Kim did the decent thing when she owned up.",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "o": "taken-for-left-open",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "If lying to Ana was wrong, then Ben owes her an apology.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Was it wrong to read his mail?",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Perhaps you ought to give the coat back. I have not made up my mind.",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Either it was a mean trick, or I have missed the joke.",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Suppose that it is good to wait. Does it follow that hurrying is bad?",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "We should find out whether it is cruel to keep the dog indoors.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Whether it is unfair depends on how long she works.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "If cheating is wrong in cards, it is wrong in chess.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "I wonder whether stealing food can ever be right.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Should it turn out that laughing was wrong, I will say sorry.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Is there anything indecent about asking?",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "y": "taken-for-judging",
+       "x": "taken-for-other-view"
+      }
+     },
+     {
+      "t": "Ana thinks that lying to her was wrong.",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "According to the club rules, reading mail is wrong.",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "Dad said that you ought to give the coat back.",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "Half the class called it a mean trick.",
+      "g": "x",
+      "w": "r26",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "People here believed for a long time that waiting was good manners and hurrying was bad.",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "The neighbors find it cruel to leave a dog alone at noon.",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "She complained that it was unfair to be paid less.",
+      "g": "x",
+      "w": "r29",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "My cousin takes it for a sin to waste bread.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "In the story, the king holds that stealing is right for kings.",
+      "g": "x",
+      "w": "r31",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "Leo swore that it had been wrong of him to laugh.",
+      "g": "x",
+      "w": "r32",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     },
+     {
+      "t": "The judges of the contest found Kim's act the most decent one of the year.",
+      "g": "x",
+      "w": "r33",
+      "e": {
+       "y": "taken-for-judging",
+       "o": "taken-for-left-open"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "boo-and-hooray",
+   "can": "translate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Teasing the new boy is wrong.",
+      "b": "It was brave of Mia to speak up.",
+      "c": "If teasing is wrong, then getting others to tease is wrong too.",
+      "x": "Boo to teasing!\nHooray for Mia!\nthird: “If boo to teasing, then ...” is no sentence any more"
+     },
+     {
+      "a": "Breaking a promise is bad.",
+      "b": "You did well to call the old man.",
+      "c": "I used to think that breaking promises was fine; I was mistaken.",
+      "x": "Boo to broken promises!\nHooray for your call!\nthird: how can a cheer have been mistaken?"
+     },
+     {
+      "a": "Sharing the water was right.",
+      "b": "Keeping the best spot was selfish.",
+      "c": "Is it always right to share?",
+      "x": "Hooray for sharing!\nBoo to spot keepers!\nthird: “Always hooray for sharing?” is an odd question"
+     },
+     {
+      "a": "Lying to a friend is wrong.",
+      "b": "It is kind to visit the sick.",
+      "c": "Sam does not know yet whether lying to a friend is wrong.",
+      "x": "Boo to such lies!\nHooray for visits!\nthird: what is it that Sam does not know yet?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "three sentences\n1 {a}\n2 {b}\n3 {c}",
+   "ask": "play somebody who holds that moral sentences do not state facts, they cheer, boo or call | translate sentences 1 and 2 into a cheer or a boo, then into an order for everybody | what does the translation catch well? think of tone, and of what the speaker will do next | now try sentence 3 | compare: {x} | write the best answer you can find for a holder of the view; it need not solve everything",
+   "watch": [
+    {
+     "see": "you translate into “I do not like ...”",
+     "means": "that is a report about you, and reports can be false",
+     "next": "make it a shout or an order"
+    },
+    {
+     "see": "all three seem easy",
+     "means": "then look at the little words in sentence 3: if, whether, mistaken",
+     "next": "say your translation aloud and ask whether it is still one sentence"
+    },
+    {
+     "see": "you conclude that the view is silly",
+     "means": "the trouble with “if” is known, and holders have worked on answers for decades",
+     "next": "write what the view explains better than its rivals"
+    },
+    {
+     "see": "you conclude that nothing is really wrong",
+     "means": "that is another claim; the view says what moral talk does, not that it is empty",
+     "next": "cheer and boo seriously: what do you stand up for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "clash-without-a-fact",
+   "can": "clash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Ira: “We should keep the old tree.” Bo: “We should cut it.” Both know that it is healthy and that it takes the light from three rooms.",
+      "x": "no fact is in dispute; they are for different things: the tree, the light"
+     },
+     {
+      "q": "Ira: “It is mean to give the dog no walk at noon.” Bo: “It is not mean.” Bo thinks that the dog was out an hour ago; Ira does not know that.",
+      "x": "the fact may end it: was the dog out?"
+     },
+     {
+      "q": "Ira: “It is wrong to sell Grandpa's watch.” Bo: “It is not.” Both know its price and that nobody wears it.",
+      "x": "the facts are shared; one stands for memory, one for use"
+     },
+     {
+      "q": "Ira: “The rule is unfair.” Bo: “It is fair.” Ira thinks that it was made for boys only; Bo has read it and says that it is for everyone.",
+      "x": "first read the rule; it may be a matter of fact after all"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two people talk: {q}",
+   "ask": "list what both believe about the facts | is there a fact on which they differ? if so, how could they check it? | imagine that they agree on all facts: would the quarrel be over? | one way to see it: {x} | now two voices: one says “then one of them is still mistaken”, the other says “then they clash in attitude, and that is a real clash”; give each two sentences | what could the two people still do to come closer, if no fact is left?",
+   "watch": [
+    {
+     "see": "you find a hidden fact",
+     "means": "good; many moral quarrels have one",
+     "next": "settle it in your mind and look whether something is left"
+    },
+    {
+     "see": "you say “then they can never agree”",
+     "means": "attitudes can change: by stories, by being consistent, by seeing the other side",
+     "next": "write one thing that might move Ira"
+    },
+    {
+     "see": "you say “then it is only taste”",
+     "means": "with soup nobody minds if you differ; here each wants something from the other",
+     "next": "write what each wants the other to do"
+    },
+    {
+     "see": "you want to know which voice is right",
+     "means": "thinkers are divided on it",
+     "next": "write the question that you would ask each of them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which theory speaks (true or false, attitude, order)": "moral-language-meaning",
+  "the view that moral sentences are true or false": "moral-cognitivism",
+  "whether the view is right": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-cognitivism/"
+ ],
+ "lines": {
+  "g1.r1": "Nobody could answer “that is false.” It is no statement.",
+  "g1.r2": "A cheer. It says nothing about how the bridge is built.",
+  "g1.r3": "It takes sides against the fence and does not describe it.",
+  "g1.r4": "The disgust is let out, not told.",
+  "g1.r5": "It throws a feeling at somebody. There is nothing in it to check.",
+  "g1.r6": "A call to act. It cannot be true or false.",
+  "g1.r7": "A request. One can follow it or not, but not find it untrue.",
+  "g1.r8": "A wish let out. It does not say whether the rain will end.",
+  "g1.r9": "A wish let out. It cannot be false.",
+  "g1.r10": "A clap of the hands made of one word.",
+  "g1.r11": "An order. No fact would make it true.",
+  "g1.r12": "It wishes something and foretells nothing.",
+  "g1.r13": "The knee is the speaker's own. If it does not hurt, the sentence is false.",
+  "g1.r14": "Much feeling, and still a report: it could be a lie.",
+  "g1.r15": "A friend could answer: “But you did, when you were five!”",
+  "g1.r16": "It tells how the speaker ticks. It could be untrue.",
+  "g1.r17": "It tells us that the speaker has a feeling. “Bravo!” would let it out.",
+  "g1.r18": "It reports a hope. One could say it without hoping.",
+  "g1.r19": "It says what happens in the speaker, not what is in the house.",
+  "g1.r20": "A report about the speaker's past, true or false.",
+  "g1.r21": "It tells what the speaker did. It could be untrue.",
+  "g1.r22": "It says how the song strikes the speaker. That could be a fib.",
+  "g1.r23": "It states a wish that the speaker has. An order would sound different.",
+  "g1.r24": "It names a feeling of the speaker's own.",
+  "g1.r25": "One can go there and measure.",
+  "g1.r26": "The list of goals would show whether it is so.",
+  "g1.r27": "The timetable settles it. The rider is mentioned only by the way.",
+  "g1.r28": "Feelings again, but those of others, and one can ask them.",
+  "g1.r29": "Her phone would show it.",
+  "g1.r30": "It is about what is in the pot, not about the cook.",
+  "g1.r31": "It tells what happened. One could have counted it.",
+  "g1.r32": "It may sound like blame. Still, a calendar can settle it.",
+  "g1.r33": "Wet days can be counted.",
+  "g1.r34": "It is about the house, not about a shiver.",
+  "g1.r35": "One can count chords, loved or not.",
+  "g1.r36": "Fear once more, yet reported of somebody else.",
+  "g1.r37": "A clock says so, whatever it feels like.",
+  "g1": "What does the speaker do with this sentence?",
+  "g1.s": "shows a feeling or calls on somebody",
+  "g1.i": "reports something about the speaker",
+  "g1.w": "reports something about the world",
+  "g2.r1": "Nothing stands around it: the speaker says it straight.",
+  "g2.r2": "“Since” takes the judgment as settled.",
+  "g2.r3": "The speaker puts the demand forward.",
+  "g2.r4": "Leo may think otherwise. The speaker has judged.",
+  "g2.r5": "“It is good that” is praise by the speaker.",
+  "g2.r6": "An exclamation, and the judgment is in it.",
+  "g2.r7": "Whoever says “I know that” stands behind it.",
+  "g2.r8": "The judgment is the reason for what they do.",
+  "g2.r9": "The sentence takes it for granted.",
+  "g2.r10": "“Not right” is a judgment too.",
+  "g2.r11": "By calling it decent, the speaker praises Kim.",
+  "g2.r12": "It says what would follow. Whether it was wrong stays open.",
+  "g2.r13": "A question passes no judgment yet.",
+  "g2.r14": "“Perhaps” and the second sentence keep it open.",
+  "g2.r15": "An either-or: the speaker has not settled on one side.",
+  "g2.r16": "“Suppose” sets something up to test it.",
+  "g2.r17": "One finds out only what is not yet decided.",
+  "g2.r18": "It waits for a fact.",
+  "g2.r19": "It ties two cases together and judges neither.",
+  "g2.r20": "To wonder is not to judge.",
+  "g2.r21": "“Should it turn out” is an if.",
+  "g2.r22": "It asks. The speaker may well think no.",
+  "g2.r23": "It tells what Ana thinks. The speaker may see it differently.",
+  "g2.r24": "The rules say it. The speaker only quotes them.",
+  "g2.r25": "It is Dad's demand, passed on.",
+  "g2.r26": "It counts what others said.",
+  "g2.r27": "A report about what people believed.",
+  "g2.r28": "It is the neighbors who judge.",
+  "g2.r29": "The complaint is hers.",
+  "g2.r30": "The cousin's view is told, not shared or denied.",
+  "g2.r31": "That is the king's opinion, inside a story.",
+  "g2.r32": "Leo judges himself. The speaker reports it.",
+  "g2.r33": "The judges gave the praise.",
+  "g2": "A moral word stands in the sentence. Does the speaker pass that judgment here?",
+  "g2.y": "yes, the speaker judges",
+  "g2.o": "no, the speaker leaves it open",
+  "g2.x": "no, it is somebody else's judgment"
+ }
+}

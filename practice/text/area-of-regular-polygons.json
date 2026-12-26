@@ -1,0 +1,179 @@
+{
+ "title": "Area of regular polygons",
+ "intro": "You are learning to find the area of a shape with equal sides by cutting it into triangles.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "cuts-from-a-corner": {
+   "means": "Cut from the center, and each side gets its own triangle.",
+   "next": "Mark the point that the cuts start from."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or stretched drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "names-what-not-why": {
+   "means": "Saying the claim again is not a reason.",
+   "next": "Ask yourself once more: how do you know?"
+  },
+  "pairs-the-wrong-parts": {
+   "means": "These two parts do not belong together.",
+   "next": "Say which side each height stands on."
+  },
+  "says-settled-although-it-is-open": {
+   "means": "Another figure fits these facts too.",
+   "next": "Try to draw a second, different figure with them."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "takes-the-apothem": {
+   "means": "The radius goes to a corner, not to the middle of a side.",
+   "next": "Check where your line ends."
+  },
+  "takes-the-corner-angle": {
+   "means": "At the center all the angles share 360°.",
+   "next": "Find whether the angle is at the center or at the edge."
+  },
+  "takes-the-radius": {
+   "means": "The apothem goes to the middle of a side and is shorter than the radius.",
+   "next": "Check where your line ends."
+  },
+  "takes-the-square-around": {
+   "means": "The circle fills only a part of the square around it.",
+   "next": "Write the rule for the area of a circle."
+  },
+  "takes-the-width-for-the-apothem": {
+   "means": "The apothem begins at the center, not at the far side.",
+   "next": "Mark where the line starts."
+  },
+  "thinks-both-are-equal": {
+   "means": "The way to a corner is longer than the way to a side.",
+   "next": "Measure both in a square."
+  },
+  "thinks-the-way-around-fixes-the-area": {
+   "means": "A rounder shape holds more with the same way around.",
+   "next": "Picture a very flat rectangle with that perimeter."
+  }
+ },
+ "tasks": {
+  "one-triangle-first": {
+   "title": "One triangle first",
+   "about": "This checks that you can find the area of a triangle."
+  },
+  "area-from-the-apothem": {
+   "title": "Area from the apothem",
+   "about": "This checks that you can find the area from the side and the apothem."
+  },
+  "apothem-side-perimeter": {
+   "title": "Apothem and perimeter",
+   "about": "This checks that you keep apothem and radius apart, work backward and find slips."
+  },
+  "hexagon-to-parallelogram": {
+   "title": "Hexagon into a row",
+   "materials": "paper, a compass, a ruler, a pencil, round-tip scissors",
+   "setup": "Draw a circle of radius {r}. Keep the opening and step around it: six points. Join them.",
+   "say": "1. Why do exactly six steps fit? Look at the center and two neighbor points.\n2. Measure from the center to a side’s middle (about {a}) and to a corner.\n3. Work out apothem · perimeter / 2.\n4. Cut out the six triangles at a table. Lay them in a row, points up and down in turn.\n5. Measure the base ({b}) and the height. Is base · height about {f}?\n6. Where did the half go?\n7. How would 8 triangles lie?",
+   "watch": [
+    {
+     "see": "If the sixth step misses the start:",
+     "means": "The compass opening moved a little.",
+     "next": "Set the compass firmly and draw again."
+    },
+    {
+     "see": "If your area is about a sixth of {f}:",
+     "means": "That is one triangle.",
+     "next": "Count the triangles."
+    },
+    {
+     "see": "If you used the line to a corner:",
+     "means": "That is the radius. The triangles’ height is the apothem.",
+     "next": "Find the line that meets the side at a right angle."
+    },
+    {
+     "see": "When you see that the base is half of the perimeter:",
+     "means": "That is where the half has gone.",
+     "next": "Name the triangles with their side at the bottom."
+    }
+   ],
+   "safety": "A compass has a point: work on a pad and close it when you finish. Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "apo.i1": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i1.why": "5 · 8 = 40, and 40 · 5.5 / 2 = 110.",
+  "apo.i2": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i2.why": "6 · 10 = 60, and 60 · 8.66 / 2 is about 260.",
+  "apo.i3": "What is the area? Tap one. Then tap the check mark.",
+  "apo.i3.why": "48 · 7 / 2 = 168.",
+  "apo.i4": "How long is its apothem? Tap one. Then tap the check mark.",
+  "apo.i4.why": "From the middle to a side is half of the width.",
+  "apo.i5": "What does apothem · perimeter / 2 give? Tap one. Then tap the check mark.",
+  "apo.i5.why": "3 · 24 / 2 = 36, just as 6 · 6.",
+  "apo.i6": "How far is it from the center to a corner? Tap one. Then tap the check mark.",
+  "apo.i6.why": "The six triangles have three equal sides.",
+  "apo.i7": "How large are the angles at the center? Tap one. Then tap the check mark.",
+  "apo.i7.why": "360 / 6 = 60.",
+  "apo.i8": "How many triangles do you get? Tap one. Then tap the check mark.",
+  "apo.i8.why": "One triangle stands on each side.",
+  "apo.i9": "What is it called? Tap one. Then tap the check mark.",
+  "apo.i9.why": "The circle through all corners has this radius.",
+  "apo.i10": "What is it called? Tap one. Then tap the check mark.",
+  "apo.i10.why": "It meets the side at a right angle.",
+  "apo.i11": "Which is longer? Tap one. Then tap the check mark.",
+  "apo.i11.why": "The radius is the slanted side of a right triangle in which the apothem is a leg.",
+  "apo.i12": "What happens to her area? Tap one. Then tap the check mark.",
+  "apo.i12.why": "The radius is longer than the height of the triangles.",
+  "apo.i13": "What is the area of the whole? Tap one. Then tap the check mark.",
+  "apo.i13.why": "6 · 5 / 2 = 15, and 7 · 15 = 105.",
+  "apo.i14": "Why does the perimeter appear in the sum? Tap one. Then tap the check mark.",
+  "apo.i14.why": "n · s · a / 2 = (n · s) · a / 2.",
+  "apo.i15": "How long is the apothem? Tap one. Then tap the check mark.",
+  "apo.i15.why": "30 · 4 / 2 = 60.",
+  "apo.i16": "How long is the perimeter? Tap one. Then tap the check mark.",
+  "apo.i16.why": "40 · 6 / 2 = 120.",
+  "apo.i17": "What happens to the area? Tap one. Then tap the check mark.",
+  "apo.i17.why": "Perimeter and apothem are both doubled: 2 · 2 = 4.",
+  "apo.i18": "Does it have an apothem? Tap one. Then tap the check mark.",
+  "apo.i18.why": "From the center it is 2 to the long sides and 5 to the short ones.",
+  "apo.i19": "What does the apothem come close to? Tap one. Then tap the check mark.",
+  "apo.i19.why": "The sides get so short that their middle is almost as far out as the corners.",
+  "apo.i20": "What does its area come close to? Tap one. Then tap the check mark.",
+  "apo.i20.why": "r · 2πr / 2 = πr², the area of the circle.",
+  "apo.i21": "What shape do they make? Tap one. Then tap the check mark.",
+  "apo.i21.why": "Its base is 3 sides long, its height is the apothem.",
+  "apo.i22": "How large is its angle at the center? Tap one. Then tap the check mark.",
+  "apo.i22.why": "360 / 8 = 45. The apothem halves it to 22.5°.",
+  "apo.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "apo.i23.why": "The half is missing: 123 / 2 is about 62.",
+  "apo.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "apo.i24.why": "The radius was used. The apothem is about 5.2, so the area is about 94.",
+  "apo.i25": "What is missing? Tap one. Then tap the check mark.",
+  "apo.i25.why": "15 is one triangle. The whole is 8 · 15 = 120.",
+  "apo.i26": "Does it hold for 5 sides too? Tap one. Then tap the check mark.",
+  "apo.i26.why": "With n triangles in place of 6 the same steps cover every regular shape.",
+  "apo.i27": "How large is its area? Tap one. Then tap the check mark.",
+  "apo.i27.why": "8 · 50 = 400, and 400 · 60 / 2 = 12,000.",
+  "apo.i28": "How long is its apothem? Tap one. Then tap the check mark.",
+  "apo.i28.why": "With 8 sides the center lies halfway between two flat sides.",
+  "apo.i29": "Is its width twice the apothem? Tap one. Then tap the check mark.",
+  "apo.i29.why": "Across it is one apothem plus one radius.",
+  "apo.i30": "What is its radius? Tap one. Then tap the check mark.",
+  "apo.i30.why": "It touches each side in the middle.",
+  "apo.i31": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i31.why": "18 · 1.73 / 2 is about 15.6.",
+  "apo.i32": "Which has the larger area? Tap one. Then tap the check mark.",
+  "apo.i32.why": "Square: 36. Hexagon with sides of 4: apothem about 3.46, area about 42."
+ }
+}

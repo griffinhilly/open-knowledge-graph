@@ -1,0 +1,880 @@
+{
+ "topic": "environmental-impact-engineering",
+ "learner": "self",
+ "understand": {
+  "stages": "a product has a life: raw material, making, transport, use, end; looking at all of it is called a life cycle assessment (LCA)",
+  "compare": "compare for the same job done, such as 1,000 drinks, not one piece with one piece",
+  "where": "for things that burn fuel or use power for years, use often weighs most; for things that use none, making often does",
+  "breakeven": "something reusable costs more to make; it pays off after enough uses: extra cost of making ÷ saving for each use",
+  "kinds": "there are several kinds of harm: climate, water, waste, land; one design can be better in one and worse in another",
+  "design": "early choices count most: less material, long life, easy repair, parts that come apart",
+  "order": "reduce, then reuse, then recycle; recycling takes energy, too"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "reckons a life cycle and a break-even point"
+  },
+  "stage": {
+   "claim": "recognize",
+   "does": "tells which part of a product's life a thing belongs to"
+  },
+  "life": {
+   "claim": "explain",
+   "does": "draws the life of a product and finds its heaviest part"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "compares two designs and says for which use each is better"
+  }
+ },
+ "errors": {
+  "looks-at-one-stage": {
+   "looks": "judges by one part of the life",
+   "suggests": "the rest is out of sight",
+   "next": "what happened before, and what comes after?"
+  },
+  "compares-pieces-not-jobs": {
+   "looks": "compares one piece with one piece",
+   "suggests": "one lasts for a day, the other for years",
+   "next": "how many are needed for the same job?"
+  },
+  "thinks-green-is-zero": {
+   "looks": "takes “green” for no harm at all",
+   "suggests": "everything needs material and energy",
+   "next": "less, or none?"
+  },
+  "recycling-solves-it": {
+   "looks": "trusts recycling to undo it all",
+   "suggests": "it takes energy, and some material is lost",
+   "next": "could you need less in the first place?"
+  },
+  "one-kind-of-harm": {
+   "looks": "looks at one kind of harm only",
+   "suggests": "climate, water, waste and land can point different ways",
+   "next": "better in what?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "extra for making ÷ saving for each use",
+   "next": "write both lives as sums"
+  },
+  "tell-as-before": {
+   "looks": "puts it under before use, wrongly",
+   "suggests": "the product is already finished and sold here",
+   "next": "does the buyer have it yet?"
+  },
+  "tell-as-during": {
+   "looks": "puts it under use, wrongly",
+   "suggests": "nobody is using the product here",
+   "next": "is it doing its job at this moment?"
+  },
+  "tell-as-after": {
+   "looks": "puts it under after use, wrongly",
+   "suggests": "the product has not done its last job yet",
+   "next": "has it been thrown out or given up?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whole-life-sums",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Invented numbers. Making: 40 kg of CO2. Use: 5 kg a year. End: 2 kg. It lasts 10 years.",
+      "a": "92 kg",
+      "no": {
+       "47 kg": "looks-at-one-stage",
+       "52 kg": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Invented numbers. A steel cup costs 600 g of CO2 to make, a throwaway cup 20 g. Washing is left out.",
+      "a": "30",
+      "no": {
+       "580": "slips-in-reckoning",
+       "12": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Invented numbers. Steel cup: 600 g to make, 5 g for each wash. Throwaway cup: 20 g.",
+      "a": "40",
+      "no": {
+       "30": "looks-at-one-stage",
+       "24": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Lamp A uses 60 watts, lamp B 10 watts. Each shines for 1,000 hours.",
+      "a": "50",
+      "no": {
+       "70": "slips-in-reckoning",
+       "500": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Invented numbers. A phone: making 60 kg, use 4 kg a year. It is kept for 2 years.",
+      "a": "about 88 percent",
+      "no": {
+       "about 12 percent": "slips-in-reckoning",
+       "about 94 percent": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Invented numbers. A phone: making 60 kg, use 4 kg a year.",
+      "a": "19 kg",
+      "no": {
+       "34 kg": "compares-pieces-not-jobs",
+       "15 kg": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Invented numbers. A car that burns gasoline: making 7 t, use 3 t a year, 12 years.",
+      "a": "using it",
+      "no": {
+       "making it": "looks-at-one-stage",
+       "throwing it away": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Invented numbers. A wooden chair: making 15 kg, use 0 kg, end 1 kg.",
+      "a": "making it",
+      "no": {
+       "using it": "looks-at-one-stage",
+       "throwing it away": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Invented numbers. Car A: making 7 t, 3 t a year. Car B: making 11 t, 1 t a year.",
+      "a": "2",
+      "no": {
+       "4": "looks-at-one-stage",
+       "5.5": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Invented numbers. Car A: making 7 t, 3 t a year. Car B: making 11 t, 1 t a year.",
+      "a": "A",
+      "no": {
+       "B, for it needs less in use": "looks-at-one-stage",
+       "both, for they are cars": "compares-pieces-not-jobs"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bottle weighs 30 g and is now made with 24 g. A million are made.",
+      "a": "6 tonnes",
+      "no": {
+       "24 tonnes": "slips-in-reckoning",
+       "60 tonnes": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A paper bag had to be used at least 3 times to beat a thin plastic bag used once (climate only, a British study of 2011).",
+      "a": "131 times",
+      "no": {
+       "3 times": "compares-pieces-not-jobs",
+       "once": "thinks-green-is-zero"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A paper bag had to be used at least 3 times to beat a thin plastic bag used once (climate only, a British study of 2011).",
+      "a": "Litter in rivers and the sea",
+      "no": {
+       "The making of the bags": "looks-at-one-stage",
+       "The shop where it was bought": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“This shoe is green, so it does no harm.”",
+      "a": "It may do less harm than others",
+      "no": {
+       "It does none, or it could not say so": "thinks-green-is-zero",
+       "It does as much harm as any other": "one-kind-of-harm"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Design A causes less CO2, design B needs far less water. The place is a dry one.",
+      "a": "It shows both and says what counts there",
+      "no": {
+       "It names A, for climate is all that counts": "one-kind-of-harm",
+       "It adds liters to kilograms": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "100 cans are melted. Each time 5 percent of the metal is lost.",
+      "a": "about 90 percent",
+      "no": {
+       "100 percent": "recycling-solves-it",
+       "about 50 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A phone is glued shut.",
+      "a": "Its battery is hard to replace",
+      "no": {
+       "It uses more power each day": "looks-at-one-stage",
+       "It is heavier to ship": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Which plan saves most plastic: a bottle that is recycled, or a bottle that is filled 20 times?",
+      "a": "the one that is filled again",
+      "no": {
+       "the one that is recycled": "recycling-solves-it",
+       "both save the same": "compares-pieces-not-jobs"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Invented numbers. A towel: making 2 kg, each hot wash 0.5 kg. It is washed 100 times.",
+      "a": "cooler washes",
+      "no": {
+       "a lighter label": "looks-at-one-stage",
+       "thinner packaging": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Invented numbers. Paint for a bridge lasts 5 years and costs 2 t; a better one lasts 20 years and costs 5 t.",
+      "a": "3 t",
+      "no": {
+       "0 t, it costs more": "compares-pieces-not-jobs",
+       "15 t": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A maker moves its factory out of town. “Now it is clean.”",
+      "a": "The harm is now somewhere else",
+      "no": {
+       "Nothing, the town is what counts": "looks-at-one-stage",
+       "Factories cannot be moved": "one-kind-of-harm"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A solar panel makes electricity without smoke.",
+      "a": "Yes, with mining, making and an end",
+      "no": {
+       "No, for it burns nothing at all": "thinks-green-is-zero",
+       "Only if it breaks early": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two bags are compared: one holds 5 liters, one 20 liters.",
+      "a": "the amount carried",
+      "no": {
+       "the color of the bags": "compares-pieces-not-jobs",
+       "the number of bags": "compares-pieces-not-jobs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A dishwasher uses 12 liters for a full load of 60 cups.",
+      "a": "0.2 liters",
+      "no": {
+       "5 liters": "slips-in-reckoning",
+       "12 liters": "compares-pieces-not-jobs"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A dishwasher uses 12 liters for each run, however full it is.",
+      "a": "2 liters",
+      "no": {
+       "0.2 liters": "compares-pieces-not-jobs",
+       "0.5 liters": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "When are most of a product's later harms decided?",
+      "a": "when it is designed",
+      "no": {
+       "when it is thrown out": "looks-at-one-stage",
+       "when it is sold": "looks-at-one-stage"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A new refrigerator uses 200 kWh a year less. Making it costs 700 kWh.",
+      "a": "3.5",
+      "no": {
+       "0.29": "slips-in-reckoning",
+       "5": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A new refrigerator uses 200 kWh a year less. Making it costs 700 kWh.",
+      "a": "No, not within those 2 years",
+      "no": {
+       "Yes, new things are always better": "thinks-green-is-zero",
+       "Yes, for the old one is recycled": "recycling-solves-it"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A box is made of paper, plastic and foil, pressed into one sheet.",
+      "a": "The layers are hard to separate",
+      "no": {
+       "It is too light to be picked up": "looks-at-one-stage",
+       "Paper can never be recycled": "recycling-solves-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Trucks are the worst part of every product.” A made-up jacket: material 12 kg, sewing 4 kg, transport 1 kg, washing 9 kg.",
+      "a": "Transport is the smallest part",
+      "no": {
+       "Transport is the largest part": "looks-at-one-stage",
+       "All parts are about equal": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-its-life",
+   "can": "stage",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lif",
+    "groups": {
+     "b": "before use: material, making, transport",
+     "d": "while it is used",
+     "a": "after use"
+    },
+    "items": [
+     {
+      "t": "Sand is melted into glass for a jar.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Aluminum ore is dug out of a hill for a bike frame.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A ship carries new shoes over the ocean.",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Cotton for a shirt is watered in a dry land.",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A factory paints a new swing.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Oil is turned into plastic for a toothbrush.",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Holes are drilled into boards for a shelf that is still in the workshop.",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Trees are cut for the paper of a notebook.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A new phone is wrapped and boxed.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Clay is baked into a cup.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "d": "tell-as-during",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A game console draws power all evening.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "Jeans are washed for the fortieth time.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A car burns gasoline on the way to school.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A leaky tap is given a new seal and goes on working.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A refrigerator hums in the kitchen for 14 years.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A lamp shines in a hallway at night.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A coffee machine gets a new paper filter each morning.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A lawn mower is filled with gasoline.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A cup is rinsed and filled again.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "A printer uses up its ink.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "b": "tell-as-before",
+       "a": "tell-as-after"
+      }
+     },
+     {
+      "t": "An old sofa is taken to a landfill.",
+      "g": "a",
+      "w": "r21",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "Magnets pull steel out of crushed cars.",
+      "g": "a",
+      "w": "r22",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "Empty bottles are melted down.",
+      "g": "a",
+      "w": "r23",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "A worn tire is shredded for a playground floor.",
+      "g": "a",
+      "w": "r24",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "A broken phone lies in a drawer for good.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "Apple peels turn to soil in a compost heap.",
+      "g": "a",
+      "w": "r26",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "Waste is burned, and the heat warms houses.",
+      "g": "a",
+      "w": "r27",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "Gas escapes from a covered dump.",
+      "g": "a",
+      "w": "r28",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "A worn shirt is torn into cleaning rags.",
+      "g": "a",
+      "w": "r29",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     },
+     {
+      "t": "An old ship is taken apart for its steel.",
+      "g": "a",
+      "w": "r30",
+      "e": {
+       "b": "tell-as-before",
+       "d": "tell-as-during"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-a-life",
+   "can": "life",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a pencil",
+      "a": "likely material and making; use needs nothing; longer pencils and a holder for stubs"
+     },
+     {
+      "o": "a T-shirt",
+      "a": "growing and making weigh much; washing and drying can, too; wear it longer, wash it cooler"
+     },
+     {
+      "o": "a sheet of paper",
+      "a": "making; use both sides"
+     },
+     {
+      "o": "a picture of a car",
+      "a": "if it burns gasoline: use; lighter, and shared by more people"
+     },
+     {
+      "o": "a chair",
+      "a": "material and making; parts that can be repaired make it last"
+     },
+     {
+      "o": "a plastic bottle for one use",
+      "a": "material and making for a few minutes of use; one that is filled again"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one everyday thing in front of you: {o}",
+   "setup": "draw five boxes in a row: material, making, transport, use, end | look at the thing: what is it made of? how many materials can you see?",
+   "ask": "write one thing that is taken from nature and one that is given off into each box | make each box as high as you think it weighs: high, middle, low | mark the highest one: why this one? | compare: {a} | change one thing in the design that makes the highest box lower",
+   "watch": [
+    {
+     "see": "you leave the box for use empty",
+     "means": "a pencil needs nothing, but a lamp does",
+     "next": "ask: power, water, fuel?"
+    },
+    {
+     "see": "you know no numbers",
+     "means": "these are guesses, and that is fine if you say so",
+     "next": "write “guess” beside them"
+    },
+    {
+     "see": "the end box says only “trash”",
+     "means": "where does it go then?",
+     "next": "dump, fire, melting or a new use"
+    }
+   ],
+   "safety": "look and draw; nothing is taken apart, and nobody opens batteries, lamps or devices"
+  },
+  {
+   "id": "which-one-for-whom",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "lunch box: 900 g of CO2 to make, 10 g for each wash; foil: 40 g for each lunch",
+      "a": "900 ÷ 30 = 30 lunches; then the box wins"
+     },
+     {
+      "x": "paper book: 3 kg each; reader: 60 kg once, almost nothing for each book",
+      "a": "60 ÷ 3 = 20 books"
+     },
+     {
+      "x": "light bike: 200 kg to make; bus: 0.05 kg for each km, in place of the bike",
+      "a": "200 ÷ 0.05 = 4,000 km"
+     },
+     {
+      "x": "drill of your own: 20 kg; one shared by ten families: 20 kg in all",
+      "a": "2 kg for each family; no uses needed, sharing wins from the start"
+     },
+     {
+      "x": "old heater: 900 kg a year; new one: 1,000 kg to make, 400 kg a year",
+      "a": "1,000 ÷ 500 = 2 years"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two designs, with invented numbers: {x}",
+   "ask": "write both lives as sums | find the number of uses or years at which they are equal | say for whom A is better and for whom B | compare: {a} | name one kind of harm that these numbers leave out",
+   "watch": [
+    {
+     "see": "you divide by the wrong number",
+     "means": "the saving counts, not the whole use",
+     "next": "subtract first"
+    },
+    {
+     "see": "you say “B is better,” and stop",
+     "means": "for whom, and for how many uses?",
+     "next": "finish the sentence"
+    },
+    {
+     "see": "you treat the numbers as true",
+     "means": "they are invented for practice",
+     "next": "what would you look up for a real choice?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "How much is that for its whole life? Tap one. Then tap the check mark.",
+  "num.i1.why": "40 + 10 × 5 + 2",
+  "num.i2": "After how many uses are they equal? Tap one. Then tap the check mark.",
+  "num.i2.why": "600 ÷ 20",
+  "num.i3": "After how many uses are they equal? Tap one. Then tap the check mark.",
+  "num.i3.why": "the saving is only 15 g each time: 600 ÷ 15",
+  "num.i4": "How many kilowatt-hours does B save? Tap one. Then tap the check mark.",
+  "num.i4.why": "50 W × 1,000 h = 50,000 Wh",
+  "num.i5": "What share comes from making it? Tap one. Then tap the check mark.",
+  "num.i5.why": "60 ÷ 68",
+  "num.i6": "It is kept for 4 years. How much is that for each year? Tap one. Then tap the check mark.",
+  "num.i6.why": "(60 + 16) ÷ 4",
+  "num.i7": "Which part weighs most? Tap one. Then tap the check mark.",
+  "num.i7.why": "36 t against 7 t",
+  "num.i8": "Which part weighs most? Tap one. Then tap the check mark.",
+  "num.i8.why": "a chair needs no power while you sit",
+  "num.i9": "After how many years are they equal? Tap one. Then tap the check mark.",
+  "num.i9.why": "4 t more to make, 2 t less each year",
+  "num.i10": "Which one is better if it is driven for one year only? Tap one. Then tap the check mark.",
+  "num.i10.why": "10 t against 12 t",
+  "num.i11": "How much plastic is saved? Tap one. Then tap the check mark.",
+  "num.i11.why": "6 g × 1,000,000 = 6,000 kg",
+  "num.i12": "How often a cotton bag? Tap one. Then tap the check mark.",
+  "num.i12.why": "cotton takes much to grow and make",
+  "num.i13": "What was left out of that number? Tap one. Then tap the check mark.",
+  "num.i13.why": "it counts climate only; litter is another kind of harm",
+  "num.i14": "What is right? Tap one. Then tap the check mark.",
+  "num.i14.why": "everything takes material and energy",
+  "num.i15": "What does a good report do? Tap one. Then tap the check mark.",
+  "num.i15.why": "the best choice can depend on the place",
+  "num.i16": "How much is left after two rounds? Tap one. Then tap the check mark.",
+  "num.i16.why": "0.95 × 0.95",
+  "num.i17": "Which harm does this cause later? Tap one. Then tap the check mark.",
+  "num.i17.why": "glue makes repair and sorting hard",
+  "num.i18": "Think of all the bottles needed. Tap one. Then tap the check mark.",
+  "num.i18.why": "one bottle instead of twenty",
+  "num.i19": "What helps most? Tap one. Then tap the check mark.",
+  "num.i19.why": "50 kg for washing, 2 kg for making",
+  "num.i20": "How much is saved in 20 years? Tap one. Then tap the check mark.",
+  "num.i20.why": "four coats of 2 t against one of 5 t",
+  "num.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i21.why": "the whole life counts, wherever it happens",
+  "num.i22": "Does it have a life cycle? Tap one. Then tap the check mark.",
+  "num.i22.why": "use is only one part",
+  "num.i23": "What must be made equal first? Tap one. Then tap the check mark.",
+  "num.i23.why": "the same job for both",
+  "num.i24": "How much water is that for one cup? Tap one. Then tap the check mark.",
+  "num.i24.why": "12 ÷ 60",
+  "num.i25": "It runs with only 6 cups in it. How much is it for one cup? Tap one. Then tap the check mark.",
+  "num.i25.why": "12 ÷ 6",
+  "num.i26": "Think of a glued phone. Tap one. Then tap the check mark.",
+  "num.i26.why": "material, weight and repair are chosen there",
+  "num.i27": "After how many years has it paid that back? Tap one. Then tap the check mark.",
+  "num.i27.why": "700 ÷ 200",
+  "num.i28": "The old one would last 2 more years. Is it worth replacing it now, for energy alone? Tap one. Then tap the check mark.",
+  "num.i28.why": "400 kWh saved in that time, but 700 spent",
+  "num.i29": "What is the trouble at the end? Tap one. Then tap the check mark.",
+  "num.i29.why": "a mix that cannot be parted is hard to recycle",
+  "num.i30": "What is true for this jacket? Tap one. Then tap the check mark.",
+  "num.i30.why": "1 of 26 kg",
+  "lif": "Which part of the product's life is this? Tap one. Then tap the check mark.",
+  "lif.b": "the product is not yet doing its job",
+  "lif.d": "the product does its job, or is cared for",
+  "lif.a": "the product has done its last job",
+  "lif.r1": "material for a jar",
+  "lif.r2": "raw material",
+  "lif.r3": "transport to the shop",
+  "lif.r4": "growing the material",
+  "lif.r5": "making",
+  "lif.r6": "making the material",
+  "lif.r7": "making",
+  "lif.r8": "raw material",
+  "lif.r9": "the last step before the shop",
+  "lif.r10": "making",
+  "lif.r11": "it does its job",
+  "lif.r12": "care during use",
+  "lif.r13": "driving is its job",
+  "lif.r14": "repair makes the use longer",
+  "lif.r15": "its job, year after year",
+  "lif.r16": "it does its job",
+  "lif.r17": "used up while it works",
+  "lif.r18": "fuel for its job",
+  "lif.r19": "used once more",
+  "lif.r20": "while it works",
+  "lif.r21": "it is given up",
+  "lif.r22": "its material is sorted",
+  "lif.r23": "material for something new",
+  "lif.r24": "a new use for its material",
+  "lif.r25": "forgotten, but its metals are still in it",
+  "lif.r26": "the end of a natural thing",
+  "lif.r27": "some energy is won back",
+  "lif.r28": "even buried things go on acting",
+  "lif.r29": "its life as a shirt is over",
+  "lif.r30": "the end of a long life"
+ },
+ "jobs": {
+  "number": "whole-life-sums",
+  "find the error": "whole-life-sums",
+  "new place": "which-one-for-whom"
+ },
+ "left_out": {
+  "what recycled material saves": "recycled-materials",
+  "laws and politics": "the page weighs designs, not parties"
+ },
+ "sources": [
+  "https://assets.publishing.service.gov.uk/media/5a7bff74ed915d01ba1ca7c7/scho0711buan-e-e.pdf",
+  "https://en.wikipedia.org/wiki/Life-cycle_assessment"
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "title": "Push and push back",
+ "intro": "You are learning that forces come in pairs. You find both forces and tell a pair from two forces that balance.",
+ "errors": {
+  "thinks-the-answer-is-weaker": {
+   "means": "You may have made the force back smaller.",
+   "next": "Both forces arise together and are equally strong."
+  },
+  "thinks-the-stronger-wins": {
+   "means": "You may have given the bigger thing the bigger force.",
+   "next": "Size changes the acceleration, not the force. Use the same force for both."
+  },
+  "adds-the-pair": {
+   "means": "You may have added the two forces of the pair.",
+   "next": "They act on two different things. Ask what acts on this one."
+  },
+  "takes-the-other-mass": {
+   "means": "You may have divided by the other one’s mass.",
+   "next": "Ask whose acceleration is wanted, and take that mass."
+  },
+  "adds-the-masses": {
+   "means": "You may have divided by both masses together.",
+   "next": "They do not move as one. Look at one body at a time."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "leaves-out-one-force": {
+   "means": "You may have counted one force only.",
+   "next": "List every force on the walker before you add."
+  },
+  "pair-as-p": {
+   "means": "Two equal and opposite forces can look like a pair.",
+   "next": "Name both things. Does each force act on the other thing?"
+  },
+  "pair-as-b": {
+   "means": "Equal and opposite forces can look like balance.",
+   "next": "Ask whether both forces act on the same thing."
+  },
+  "pair-as-o": {
+   "means": "The two forces may seem unlike or unrelated.",
+   "next": "Check again: the same two things, pushing each other?"
+  }
+ },
+ "tasks": {
+  "both-ends-of-a-push": {
+   "title": "Both ends of a push",
+   "about": "This checks that you can find both forces of a pair and what each does to its own thing."
+  },
+  "pair-or-balance": {
+   "title": "Pair, balance or neither?",
+   "about": "This checks that you can ask of each force on which thing it acts."
+  },
+  "push-apart": {
+   "title": "Push the water",
+   "materials": "a kitchen scale; {c}; a cloth",
+   "setup": "Stand the cup on the scale and note the grams.",
+   "say": "1. Guess: what will the scale show when you hold one finger in the water without touching the cup?\n2. Hold it in, still, and read the scale.\n3. The water pushes your finger up. Which push is the partner?\n4. The scale feels that partner: your finger pushes the water down.\n5. Try two fingers, as deep as the first.\n6. Usual result: one finger adds some grams, and two add about twice as many.",
+   "watch": [
+    {
+     "see": "If you say that the finger pushes nothing, as it touches no part of the scale:",
+     "means": "The water passes the push on to the cup.",
+     "next": "Name both forces between finger and water."
+    },
+    {
+     "see": "If the number jumps about:",
+     "means": "The finger moved or touched the cup.",
+     "next": "Hold still, clear of the sides and bottom."
+    },
+    {
+     "see": "If you name both pushes and say they are equal:",
+     "means": "You use the third law as it is meant.",
+     "next": "Say which of the two the scale feels."
+    }
+   ],
+   "safety": "Keep water off the scale and wipe up drips.",
+   "values": {
+    "a plastic cup half full of cool water": "a plastic cup half full of cool water",
+    "a clear plastic cup half full of cool water": "a clear plastic cup half full of cool water",
+    "a plastic mug half full of cool water": "a plastic mug half full of cool water",
+    "an empty yogurt cup, filled halfway with cool water": "an empty yogurt cup, filled halfway with cool water",
+    "a plastic measuring cup half full of cool water": "a plastic measuring cup half full of cool water"
+   }
+  },
+  "answer-the-puzzle": {
+   "title": "Answer the puzzle",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Draw the things apart from one another, with space between them.\n2. Draw each force on the thing it acts on, and write who does it.\n3. Which force was forgotten or put on the wrong thing?\n4. Compare:\n{e}\n5. Say it anew in two sentences.",
+   "watch": [
+    {
+     "see": "If you draw both forces of a pair on one thing:",
+     "means": "Then they seem to cancel.",
+     "next": "Draw one arrow per thing, and ask who gets the push."
+    },
+    {
+     "see": "If you say that the big one wins:",
+     "means": "The forces are equal, but the accelerations are not.",
+     "next": "Put in numbers: 600 N on 1,000 kg and on 10,000 kg."
+    },
+    {
+     "see": "If your drawing answers the puzzle:",
+     "means": "You keep the two bodies apart.",
+     "next": "Try it with a boat and an oar."
+    }
+   ],
+   "values": {
+    "on the cart act the pull of the horse and friction; the horse’s hooves push the ground back, and the ground pushes the horse forward; if that is more than the cart’s pull, both speed up": "On the cart act the horse’s pull and friction. The horse’s hooves push the ground back, and the ground pushes the horse forward. If that beats the cart’s pull back, both speed up.",
+    "both forces are equal; the car has less mass and so the larger acceleration": "Both forces are equal. The car has less mass, so it gets the larger acceleration.",
+    "it pushes its own gas backward, and the gas pushes the rocket; it works in empty space": "It pushes its own gas backward, and the gas pushes the rocket. It works in empty space.",
+    "the partner of Earth’s pull is the book’s pull on Earth; the partner of the table’s push is the book’s push on the table": "The partner of Earth’s pull is the book’s pull on Earth. The partner of the table’s push is the book’s push on the table.",
+    "both start and end together; there is no push without the push back": "Both start and end together. There is no push without the push back.",
+    "A horse pulls a cart and the cart pulls back equally hard, so the two can never move.": "A horse pulls a cart and the cart pulls back equally hard, so the two can never move.",
+    "A truck hits a small car, so the truck’s force is larger.": "A truck hits a small car, so the truck’s force is larger.",
+    "A rocket needs air to push against.": "A rocket needs air to push against.",
+    "The table pushes a book up: that is the partner of Earth’s pull on the book.": "The table pushes a book up: that is the partner of Earth’s pull on the book.",
+    "First I push the wall, and then the wall pushes back.": "First I push the wall, and then the wall pushes back."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How hard does the second one push back? Tap one. Then tap the check mark.",
+  "num.i1.why": "The two forces of a pair are always equal: 900 N each, in opposite directions.",
+  "num.i2": "How hard does the second one push back? Tap one. Then tap the check mark.",
+  "num.i2.why": "The two forces of a pair are always equal: 240 N each, in opposite directions.",
+  "num.i3": "How hard does the second one push back? Tap one. Then tap the check mark.",
+  "num.i3.why": "The two forces of a pair are always equal: 2 N each, in opposite directions.",
+  "num.i4": "How hard does the second one push back? Tap one. Then tap the check mark.",
+  "num.i4.why": "The two forces of a pair are always equal: 350 N each, in opposite directions.",
+  "num.i5": "How large is the acceleration of the first skater? Tap one. Then tap the check mark.",
+  "num.i5.why": "100 N on the 50 kg skater: 100 ÷ 50 = 2 m/s².",
+  "num.i6": "How large is the acceleration of the first skater? Tap one. Then tap the check mark.",
+  "num.i6.why": "120 N on the 40 kg skater: 120 ÷ 40 = 3 m/s².",
+  "num.i7": "How large is the acceleration of the first skater? Tap one. Then tap the check mark.",
+  "num.i7.why": "90 N on the 45 kg skater: 90 ÷ 45 = 2 m/s².",
+  "num.i8": "How large is the acceleration of the first skater? Tap one. Then tap the check mark.",
+  "num.i8.why": "150 N on the 60 kg skater: 150 ÷ 60 = 2.5 m/s².",
+  "num.i9": "How large is the acceleration of B? Tap one. Then tap the check mark.",
+  "num.i9.why": "B gets 12 N too: 12 ÷ 6 = 2 m/s².",
+  "num.i10": "How large is the acceleration of B? Tap one. Then tap the check mark.",
+  "num.i10.why": "B gets 20 N too: 20 ÷ 10 = 2 m/s².",
+  "num.i11": "How large is the acceleration of B? Tap one. Then tap the check mark.",
+  "num.i11.why": "B gets 9 N too: 9 ÷ 2 = 4.5 m/s².",
+  "num.i12": "How large is the acceleration of B? Tap one. Then tap the check mark.",
+  "num.i12.why": "B gets 16 N too: 16 ÷ 4 = 4 m/s².",
+  "num.i13": "How hard does the bag pull Earth up? Tap one. Then tap the check mark.",
+  "num.i13.why": "Gravity is a pair too: 3 × 10 = 30, and the bag pulls Earth up just as hard.",
+  "num.i14": "How hard does the bag pull Earth up? Tap one. Then tap the check mark.",
+  "num.i14.why": "Gravity is a pair too: 7 × 10 = 70, and the bag pulls Earth up just as hard.",
+  "num.i15": "How hard does the bag pull Earth up? Tap one. Then tap the check mark.",
+  "num.i15.why": "Gravity is a pair too: 12 × 10 = 120, and the bag pulls Earth up just as hard.",
+  "num.i16": "How hard does the bag pull Earth up? Tap one. Then tap the check mark.",
+  "num.i16.why": "Gravity is a pair too: 0.5 × 10 = 5, and the bag pulls Earth up just as hard.",
+  "num.i17": "How hard does the barge pull the tug back? Tap one. Then tap the check mark.",
+  "num.i17.why": "Force on the barge: 20,000 × 0.1 = 2,000; the barge pulls back just as hard.",
+  "num.i18": "How hard does the barge pull the tug back? Tap one. Then tap the check mark.",
+  "num.i18.why": "Force on the barge: 5,000 × 0.2 = 1,000; the barge pulls back just as hard.",
+  "num.i19": "How hard does the barge pull the tug back? Tap one. Then tap the check mark.",
+  "num.i19.why": "Force on the barge: 3,000 × 0.5 = 1,500; the barge pulls back just as hard.",
+  "num.i20": "How hard does the barge pull the tug back? Tap one. Then tap the check mark.",
+  "num.i20.why": "Force on the barge: 40,000 × 0.05 = 2,000; the barge pulls back just as hard.",
+  "num.i21": "How large is the acceleration of the boat? Tap one. Then tap the check mark.",
+  "num.i21.why": "Only one of the two forces acts on the boat: 100 ÷ 200 = 0.5 m/s².",
+  "num.i22": "How large is the acceleration of the boat? Tap one. Then tap the check mark.",
+  "num.i22.why": "Only one of the two forces acts on the boat: 60 ÷ 120 = 0.5 m/s².",
+  "num.i23": "How large is the acceleration of the boat? Tap one. Then tap the check mark.",
+  "num.i23.why": "Only one of the two forces acts on the boat: 150 ÷ 50 = 3 m/s².",
+  "num.i24": "How large is the acceleration of the boat? Tap one. Then tap the check mark.",
+  "num.i24.why": "Only one of the two forces acts on the boat: 80 ÷ 400 = 0.2 m/s².",
+  "num.i25": "How large is the acceleration of the light one? Tap one. Then tap the check mark.",
+  "num.i25.why": "Force on each: 6 × 2 = 12; light cart: 12 ÷ 3 = 4 m/s².",
+  "num.i26": "How large is the acceleration of the light one? Tap one. Then tap the check mark.",
+  "num.i26.why": "Force on each: 10 × 1 = 10; light cart: 10 ÷ 2 = 5 m/s².",
+  "num.i27": "How large is the acceleration of the light one? Tap one. Then tap the check mark.",
+  "num.i27.why": "Force on each: 8 × 3 = 24; light cart: 24 ÷ 4 = 6 m/s².",
+  "num.i28": "How large is the acceleration of the light one? Tap one. Then tap the check mark.",
+  "num.i28.why": "Force on each: 12 × 0.5 = 6; light cart: 6 ÷ 3 = 2 m/s².",
+  "num.i29": "How large is the net force on the walker? Tap one. Then tap the check mark.",
+  "num.i29.why": "The ground pushes the walker forward with 80 N; net force: 80 − 30 = 50 N.",
+  "num.i30": "How large is the net force on the walker? Tap one. Then tap the check mark.",
+  "num.i30.why": "The ground pushes the walker forward with 120 N; net force: 120 − 45 = 75 N.",
+  "num.i31": "How large is the net force on the walker? Tap one. Then tap the check mark.",
+  "num.i31.why": "The ground pushes the walker forward with 65 N; net force: 65 − 25 = 40 N.",
+  "num.i32": "How large is the net force on the walker? Tap one. Then tap the check mark.",
+  "num.i32.why": "The ground pushes the walker forward with 90 N; net force: 90 − 60 = 30 N.",
+  "pair.p": "Every item has its own reason.",
+  "pair.r1": "Two things push each other.",
+  "pair.r2": "Gravity pulls both ways, equally hard.",
+  "pair.r3": "The ball presses back, so a hard ball hurts the foot.",
+  "pair.r4": "Swimmer pushes water, and water pushes swimmer.",
+  "pair.r5": "Rocket and gas push each other, with no ground or air needed.",
+  "pair.r6": "Book and table press on each other.",
+  "pair.r7": "Apple and Earth pull each other, but Earth’s motion is too tiny to notice.",
+  "pair.r8": "Bug and windshield get equal forces, with very unlike masses.",
+  "pair.r9": "Each magnet pulls the other, whichever is stronger.",
+  "pair.r10": "Tire and road push each other by friction.",
+  "pair.r11": "Bat and ball push each other at the same moment.",
+  "pair.b": "Every item has its own reason.",
+  "pair.r12": "Both forces act on the book, so they can cancel.",
+  "pair.r13": "Gravity and cord both act on the lamp.",
+  "pair.r14": "Both forces act on the crate, and nothing is left over.",
+  "pair.r15": "Both forces act on one person, whose speed stays.",
+  "pair.r16": "Both forces act on the log.",
+  "pair.r17": "Both ends pull on the same rope.",
+  "pair.r18": "Both forces act on one car, equal and opposite.",
+  "pair.r19": "Gravity and nail both act on the picture.",
+  "pair.r20": "Both act on the elevator, equal while its speed stays.",
+  "pair.r21": "Both forces act on the cat, so they can cancel.",
+  "pair.o": "Every item has its own reason.",
+  "pair.r22": "Both act on one ball, but nothing makes them equal.",
+  "pair.r23": "Both act on the box, and 20 N are left over.",
+  "pair.r24": "Three things take part, so these two are no pair.",
+  "pair.r25": "Four things take part, with no link between the pushes.",
+  "pair.r26": "Both act on the apple, and nothing balances gravity.",
+  "pair.r27": "One points backward and one down, so they cannot cancel.",
+  "pair.r28": "Earth’s pull on your foot is not the floor’s answer to your push.",
+  "pair.r29": "Two pushers act on one boat, and nothing says they are equal.",
+  "pair.r30": "Both act on the rocket, which speeds up because they are unequal.",
+  "pair.r31": "Each pull has its own partner, so these two do not belong together.",
+  "pair": "Which kind of couple are these two forces? Tap one. Then tap the check mark."
+ }
+}

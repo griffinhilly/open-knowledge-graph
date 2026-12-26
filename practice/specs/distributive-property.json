@@ -1,0 +1,551 @@
+{
+ "topic": "distributive-property",
+ "learner": "self",
+ "understand": {
+  "rule": "a(b + c) = ab + ac: the factor outside multiplies each term inside",
+  "picture": "a rectangle cut in two parts: both parts have the full width",
+  "minus": "the sign belongs to the factor: −2(x − 3) = −2x + 6",
+  "back": "read from right to left it is factoring: 6x + 15 = 3(2x + 5)",
+  "limit": "it works for sums and differences inside, not for products: 3(x × 4) = 12x"
+ },
+ "can": {
+  "open-the-parentheses": {
+   "claim": "produce",
+   "does": "multiplies out a factor or a minus in front of parentheses"
+  },
+  "take-the-factor-out": {
+   "claim": "produce",
+   "does": "takes the greatest common factor out"
+  },
+  "every-part-gets-the-factor": {
+   "claim": "transfer",
+   "does": "uses the rule in pictures, stories and mental math, tests claims, finds slips"
+  },
+  "one-rectangle-two-ways": {
+   "claim": "explain",
+   "does": "shows with a cut rectangle why the factor reaches each part"
+  }
+ },
+ "errors": {
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "mixes-up-the-places": {
+   "looks": "loses the value of a place",
+   "suggests": "the 2 in 23 is 20",
+   "next": "write the number as tens and ones"
+  },
+  "counts-the-common-factor-twice": {
+   "looks": "adds the common factor too",
+   "suggests": "15 stays, the other factors are added",
+   "next": "draw two rectangles side by side"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "distributes-over-a-product": {
+   "looks": "multiplies each factor inside a product",
+   "suggests": "the rule needs plus or minus inside",
+   "next": "put in x = 1"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "open-the-parentheses",
+   "can": "open-the-parentheses",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "distribute",
+     "minusParen"
+    ]
+   }
+  },
+  {
+   "id": "take-the-factor-out",
+   "can": "take-the-factor-out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "gcf"
+    ]
+   }
+  },
+  {
+   "id": "every-part-gets-the-factor",
+   "can": "every-part-gets-the-factor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "dist",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5(x + 3)",
+      "a": "5x + 15",
+      "no": {
+       "5x + 3": "multiplies-one-part-only",
+       "x + 15": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−3(x − 4)",
+      "a": "−3x + 12",
+      "no": {
+       "−3x − 12": "takes-the-wrong-sign",
+       "−3x − 4": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "4(x + 2) = 4x + 2",
+      "a": "no, 12 is not 6",
+      "no": {
+       "yes, both are 12": "does-not-test-the-claim",
+       "yes, both are 6": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−(x − 5)",
+      "a": "−x + 5",
+      "no": {
+       "−x − 5": "minus-reaches-one-part-only",
+       "x − 5": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "20x + 12",
+      "a": "4(5x + 3)",
+      "no": {
+       "2(10x + 6)": "right-but-not-finished",
+       "4(5x + 12)": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "8x + 8 = 8( … )",
+      "a": "x + 1",
+      "no": {
+       "x": "divides-too-much-away",
+       "x + 8": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "10x − 15",
+      "a": "5(2x − 3)",
+      "no": {
+       "5(2x + 3)": "takes-the-wrong-sign",
+       "5(5x − 10)": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "6 × 97",
+      "a": "600 − 18",
+      "no": {
+       "600 − 3": "multiplies-one-part-only",
+       "600 + 18": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6 × 23",
+      "a": "6 × 20 + 6 × 3",
+      "no": {
+       "6 × 20 + 3": "multiplies-one-part-only",
+       "6 × 2 + 6 × 3": "mixes-up-the-places"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "15 × 13 + 15 × 7",
+      "a": "15 × 20",
+      "no": {
+       "(15 + 15) × (13 + 7)": "counts-the-common-factor-twice",
+       "15 × 13 × 7": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "2 × (x × 5)",
+      "a": "10x",
+      "no": {
+       "20x": "distributes-over-a-product",
+       "2x + 10": "distributes-over-a-product"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A rectangle is 5 wide and x + 6 long.",
+      "a": "5x + 30",
+      "no": {
+       "5x + 6": "multiplies-one-part-only",
+       "30x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3(x + y + 2)",
+      "a": "3x + 3y + 6",
+      "no": {
+       "3x + y + 2": "multiplies-one-part-only",
+       "3xy + 6": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(x + 5) × 4",
+      "a": "4x + 20",
+      "no": {
+       "x + 20": "multiplies-one-part-only",
+       "4x + 5": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x(x + 3)",
+      "a": "x² + 3x",
+      "no": {
+       "2x + 3x": "doubles-instead-of-squaring",
+       "x² + 3": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "0.5(8x − 6)",
+      "a": "4x − 3",
+      "no": {
+       "4x − 6": "multiplies-one-part-only",
+       "16x − 12": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(6x + 9)/3",
+      "a": "2x + 3",
+      "no": {
+       "2x + 9": "divides-one-part-only",
+       "2x + 6": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 4(2x − 3) + 1\nLine 2: = 8x − 3 + 1\nLine 3: = 8x − 2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 10 − 3(x + 1)\nLine 2: = 7(x + 1)\nLine 3: = 7x + 7",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: −3(x − 2) + 1\nLine 2: = −3x − 6 + 1\nLine 3: = −3x − 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 5(x + 2) − 5\nLine 2: = 5x + 10 − 5\nLine 3: = 5x + 5",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“a(b + c) = ab + c”, tried with a = 2 and b = 3",
+      "a": "for c = 0",
+      "no": {
+       "for c = 1": "does-not-test-the-claim",
+       "for every c": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A rectangle of width 3 is cut into two parts, one x long, one 4 long.",
+      "a": "Both parts are 3 wide.",
+      "no": {
+       "Both parts are 4 long.": "misses-the-reason",
+       "Both parts have an x.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "4 bags, and in each x apples and 3 pears.",
+      "a": "4x + 12",
+      "no": {
+       "4x + 3": "multiplies-one-part-only",
+       "x + 12": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "18 − 6x",
+      "a": "6(3 − x)",
+      "no": {
+       "6(3 − 6x)": "divides-one-part-only",
+       "6(x − 3)": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "−4x − 8 = −4( … )",
+      "a": "x + 2",
+      "no": {
+       "x − 2": "takes-the-wrong-sign",
+       "x + 8": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "3 shirts at 19.90 dollars each",
+      "a": "60 − 0.30",
+      "no": {
+       "60 − 0.10": "multiplies-one-part-only",
+       "60 + 0.30": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "12 ÷ (2 + 4) and 12 ÷ 2 + 12 ÷ 4",
+      "a": "No, 2 is not 9.",
+      "no": {
+       "Yes, both are 9.": "does-not-test-the-claim",
+       "Yes, both are 2.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "3(x + 4) and 3x + 12",
+      "a": "both 42",
+      "no": {
+       "42 and 34": "multiplies-one-part-only",
+       "34 and 42": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "a(b − c)",
+      "a": "ab − ac",
+      "no": {
+       "ab − c": "multiplies-one-part-only",
+       "ab + ac": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "6x + 15 = ? × (2x + 5)",
+      "a": "3",
+      "no": {
+       "6": "divides-one-part-only",
+       "15": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-rectangle-two-ways",
+   "can": "one-rectangle-two-ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "6",
+      "x": "x + 2",
+      "p": "6x + 12",
+      "v": "42, and 30 + 12",
+      "f": "6x + 2",
+      "s": "32"
+     },
+     {
+      "w": "4",
+      "x": "x + 2",
+      "p": "4x + 8",
+      "v": "28, and 20 + 8",
+      "f": "4x + 2",
+      "s": "22"
+     },
+     {
+      "w": "4",
+      "x": "x + 3",
+      "p": "4x + 12",
+      "v": "32, and 20 + 12",
+      "f": "4x + 3",
+      "s": "23"
+     },
+     {
+      "w": "6",
+      "x": "x + 3",
+      "p": "6x + 18",
+      "v": "48, and 30 + 18",
+      "f": "6x + 3",
+      "s": "33"
+     }
+    ]
+   },
+   "materials": "squared paper, scissors, a pencil",
+   "setup": "you need a rectangle {w} boxes wide and {x} long; take x = 5 for the drawing",
+   "ask": "draw it, mark where the x part ends, and write both lengths above | find the area in one go and in two parts ({v}) | cut along the mark: how wide is each part? | now for any x: write both ways ({w}({x}) and {p}) | somebody writes {f}: which piece of the paper is missing? test it with x = 5 ({s}) | write in your own words why each part gets the factor | go backwards: make a rectangle for {p} with another width, if you can",
+   "watch": [
+    {
+     "see": "the second part is drawn 1 box wide",
+     "means": "the width does not change along the rectangle",
+     "next": "lay both parts side by side"
+    },
+    {
+     "see": "{f} seems right too",
+     "means": "one number shows that it is not",
+     "next": "put in x = 5 on both sides"
+    },
+    {
+     "see": "the backward rectangle has the width 1",
+     "means": "that is always possible, but it takes nothing out",
+     "next": "look for a number that divides both terms"
+    },
+    {
+     "see": "the reason speaks of the common width",
+     "means": "that is the rule",
+     "next": "try the same with three parts"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "factoring out a letter": "factoring-gcf, a later topic",
+  "two pairs of parentheses": "multiplying-binomials-foil"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/7-3-distributive-property"
+ ],
+ "lines": {
+  "dist.i1": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "dist.i1.why": "Both parts get the 5: 5 × x and 5 × 3.",
+  "dist.i2": "A minus stands outside. What comes out? Tap one. Then tap the check mark.",
+  "dist.i2.why": "−3 × x = −3x and −3 × (−4) = 12.",
+  "dist.i3": "Is it right? Test it with x = 1. Tap one. Then tap the check mark.",
+  "dist.i3.why": "4 × 3 = 12, but 4 + 2 = 6. One number that fails is enough.",
+  "dist.i4": "What does the minus do here? Tap one. Then tap the check mark.",
+  "dist.i4.why": "It is −1 times each part: −x and + 5.",
+  "dist.i5": "Which one is factored as far as it goes? Tap one. Then tap the check mark.",
+  "dist.i5.why": "4 is the largest number that divides 20 and 12.",
+  "dist.i6": "What is left inside? Tap one. Then tap the check mark.",
+  "dist.i6.why": "8 ÷ 8 = 1, and the 1 must stay.",
+  "dist.i7": "Take 5 out. What is it? Tap one. Then tap the check mark.",
+  "dist.i7.why": "10 ÷ 5 = 2 and 15 ÷ 5 = 3. Multiply out to check.",
+  "dist.i8": "Which is a quick way? Tap one. Then tap the check mark.",
+  "dist.i8.why": "97 = 100 − 3, and 6 × 3 = 18: 582.",
+  "dist.i9": "How do you split this product? Tap one. Then tap the check mark.",
+  "dist.i9.why": "120 + 18 = 138.",
+  "dist.i10": "Which single product is it? Tap one. Then tap the check mark.",
+  "dist.i10.why": "13 fifteens and 7 fifteens are 20 fifteens, so 300. The 15 is written only once.",
+  "dist.i11": "There is no plus inside. What is it? Tap one. Then tap the check mark.",
+  "dist.i11.why": "Three numbers are multiplied: 2 × 5 × x. The 2 is used only once.",
+  "dist.i12": "What is the area? Tap one. Then tap the check mark.",
+  "dist.i12.why": "Two parts: 5 by x and 5 by 6.",
+  "dist.i13": "Three parts inside. What comes out? Tap one. Then tap the check mark.",
+  "dist.i13.why": "Each of the three parts gets the 3.",
+  "dist.i14": "The factor stands behind. What is it? Tap one. Then tap the check mark.",
+  "dist.i14.why": "The side does not matter: 4 × x and 4 × 5.",
+  "dist.i15": "The factor is a letter. What is it? Tap one. Then tap the check mark.",
+  "dist.i15.why": "x × x = x² and x × 3 = 3x.",
+  "dist.i16": "Half of it all is asked. What is it? Tap one. Then tap the check mark.",
+  "dist.i16.why": "Half of 8x is 4x, half of 6 is 3.",
+  "dist.i17": "What is the quotient? Tap one. Then tap the check mark.",
+  "dist.i17.why": "Dividing by 3 reaches both parts: 6x ÷ 3 and 9 ÷ 3.",
+  "dist.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "dist.i18.why": "4 × 3 = 12: 8x − 12 + 1 = 8x − 11.",
+  "dist.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "dist.i19.why": "× comes before −: 10 − 3x − 3 = 7 − 3x.",
+  "dist.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "dist.i20.why": "−3 × (−2) = 6: −3x + 6 + 1 = −3x + 7.",
+  "dist.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "dist.i21.why": "For x = 1 the first and the last line both give 10.",
+  "dist.i22": "When does the wrong rule give the right value? Tap one. Then tap the check mark.",
+  "dist.i22.why": "2(3 + c) = 6 + 2c, and 6 + 2c = 6 + c only for c = 0. One lucky case proves nothing.",
+  "dist.i23": "Why must both parts be multiplied? Tap one. Then tap the check mark.",
+  "dist.i23.why": "The cut goes across, so each part keeps the full width.",
+  "dist.i24": "Which line fits the story? Tap one. Then tap the check mark.",
+  "dist.i24.why": "4 times the apples and 4 times the pears.",
+  "dist.i25": "Which product is it? Tap one. Then tap the check mark.",
+  "dist.i25.why": "18 ÷ 6 = 3 and 6x ÷ 6 = x, in the same order.",
+  "dist.i26": "Take −4 out. What is left inside? Tap one. Then tap the check mark.",
+  "dist.i26.why": "−8 ÷ (−4) = 2. Check: −4 × 2 = −8.",
+  "dist.i27": "How do you find the price quickly? Tap one. Then tap the check mark.",
+  "dist.i27.why": "19.90 = 20 − 0.10, and 3 × 0.10 = 0.30: 59.70.",
+  "dist.i28": "Does the same rule work for this? Tap one. Then tap the check mark.",
+  "dist.i28.why": "12 ÷ 6 = 2, but 6 + 3 = 9. The sum may be split on top, not below.",
+  "dist.i29": "What do both give for x = 10? Tap one. Then tap the check mark.",
+  "dist.i29.why": "3 × 14 = 42 and 30 + 12 = 42.",
+  "dist.i30": "What is it in letters? Tap one. Then tap the check mark.",
+  "dist.i30.why": "The factor goes to both parts, and the minus stays between them.",
+  "dist.i31": "What must stand in front? Tap one. Then tap the check mark.",
+  "dist.i31.why": "3 × 2x = 6x and 3 × 5 = 15."
+ }
+}

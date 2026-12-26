@@ -1,0 +1,571 @@
+{
+ "topic": "similar-right-triangles-geometric-mean",
+ "learner": "self",
+ "understand": {
+  "cut": "the height from the right angle to the hypotenuse cuts a right triangle into two smaller ones; all three are similar",
+  "why": "each small one has a right angle and shares an acute angle with the large one: AA",
+  "h": "height squared = product of the two parts of the hypotenuse: h² = p · q",
+  "leg": "leg squared = hypotenuse times the part next to this leg",
+  "gm": "the geometric mean of two numbers is the root of their product; for 4 and 9 it is 6; the usual mean is 6.5",
+  "pyth": "both leg rules added give a² + b² = c²",
+  "only": "it needs the right angle at the top and the height at a right angle"
+ },
+ "can": {
+  "height": {
+   "claim": "produce",
+   "does": "finds the height from the two parts"
+  },
+  "leg": {
+   "claim": "produce",
+   "does": "works with the sides of the right triangles"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "finds legs, parts and heights, tells the two means apart, follows the proof, finds slips"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "cuts a right triangle, turns the pieces and explains why they are similar"
+  }
+ },
+ "errors": {
+  "adds-the-two": {
+   "looks": "adds the two numbers",
+   "suggests": "a geometric mean lies between the two numbers",
+   "next": "multiply, then take the root"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "takes-the-other-part": {
+   "looks": "takes the part that lies at the other leg",
+   "suggests": "each leg goes with the part it touches",
+   "next": "which part of the hypotenuse touches this leg?"
+  },
+  "thinks-the-foot-is-the-middle": {
+   "looks": "takes the foot of the height for the middle",
+   "suggests": "only with equal legs does it hit the middle",
+   "next": "which leg is shorter? its part is shorter too"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  },
+  "uses-the-height-rule-for-a-leg": {
+   "looks": "uses the rule for the height to find a leg",
+   "suggests": "height: part times part; leg: whole hypotenuse times the part beside it",
+   "next": "are you looking for the height or for a leg?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "height-from-two-parts",
+   "can": "height",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "altitude"
+    ]
+   }
+  },
+  {
+   "id": "the-third-side",
+   "can": "leg",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyp",
+     "leg",
+     "altitude"
+    ]
+   }
+  },
+  {
+   "id": "three-similar-triangles",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gm",
+    "items": [
+     {
+      "id": "i1",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 4, DB = 9",
+      "a": "6",
+      "no": {
+       "36": "forgets-the-root",
+       "6.5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 2, DB = 8",
+      "a": "4",
+      "no": {
+       "2": "may-be-guessing",
+       "5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 9, DB = 16",
+      "a": "15",
+      "no": {
+       "12": "gives-another-part",
+       "20": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 9, DB = 16",
+      "a": "20",
+      "no": {
+       "12": "gives-another-part",
+       "15": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nCD = 6, AD = 3",
+      "a": "12",
+      "no": {
+       "2": "may-be-guessing",
+       "9": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAB = 20, AD = 5",
+      "a": "10",
+      "no": {
+       "15": "gives-another-part",
+       "100": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAB = 10, AC = 6",
+      "a": "3.6",
+      "no": {
+       "4": "adds-instead-of-scaling",
+       "5": "thinks-the-foot-is-the-middle"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.",
+      "a": "ABC, ACD and CBD",
+      "no": {
+       "only ACD and CBD": "uses-one-fact-only",
+       "none, their sizes differ": "says-impossible-although-it-works"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.",
+      "a": "the one at A and the right angle",
+      "no": {
+       "the one at B and the right angle": "pairs-the-wrong-parts",
+       "the two right angles alone": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nThe angle at A is 35°.",
+      "a": "35°",
+      "no": {
+       "55°": "gives-another-part",
+       "45°": "thinks-the-foot-is-the-middle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAC = BC",
+      "a": "in the middle of AB",
+      "no": {
+       "nearer to A": "may-be-guessing",
+       "nearer to B": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAC is shorter than BC.",
+      "a": "nearer to A",
+      "no": {
+       "in the middle of AB": "thinks-the-foot-is-the-middle",
+       "nearer to B": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The numbers 4 and 9",
+      "a": "6",
+      "no": {
+       "13": "adds-the-two",
+       "6.5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The numbers 5 and 5",
+      "a": "5",
+      "no": {
+       "10": "adds-the-two",
+       "25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The numbers 1 and 100",
+      "a": "the usual one, 50.5",
+      "no": {
+       "the geometric one, 10": "pairs-the-wrong-parts",
+       "both are equal": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A rectangle is 3 by 12. A square has the same area.",
+      "a": "6",
+      "no": {
+       "3": "may-be-guessing",
+       "7.5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x is the geometric mean of 2 and 18.",
+      "a": "2/x = x/18",
+      "no": {
+       "x − 2 = 18 − x": "takes-the-middle-instead",
+       "x = 2 · 18": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In triangle ABC a line from C to AB makes angles of 80° and 100° with AB. C is a right angle.",
+      "a": "no, the line is no height",
+      "no": {
+       "yes, C is a right angle": "uses-one-fact-only",
+       "no, C is no right angle": "overlooks-a-contradiction"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In a triangle all angles are 60°. The height is drawn.",
+      "a": "no, there is no right angle at the top",
+      "no": {
+       "yes, it is a height": "uses-one-fact-only",
+       "no, it is no real height": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In triangle ABC the height from C meets AB at D, between A and B. AD = 4, DB = 9 and CD = 6.",
+      "a": "it is 90°",
+      "no": {
+       "it is under 90°": "may-be-guessing",
+       "nothing": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.",
+      "a": "AC² + BC² = AB²",
+      "no": {
+       "AC² + BC² = AB": "forgets-the-root",
+       "AC² + BC² = CD²": "gives-another-part"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\n1. AD = 3, DB = 27\n2. CD² = 3 · 27 = 81\n3. CD = 81",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\n1. AD = 4, DB = 5\n2. AC² = 4 · 5 = 20",
+      "a": "it must be 4 · 9",
+      "no": {
+       "nothing": "uses-the-height-rule-for-a-leg",
+       "it must be 5 · 9": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\n1. AD = 2, DB = 8\n2. CD = (2 + 8)/2\n3. CD = 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nYou match ACD with ABC.",
+      "a": "AC",
+      "no": {
+       "AB": "pairs-the-wrong-parts",
+       "BC": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nYou match ACD with CBD.",
+      "a": "the one at C",
+      "no": {
+       "the one at B": "pairs-the-wrong-parts",
+       "the one at D": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 1, DB = 1",
+      "a": "1",
+      "no": {
+       "2": "adds-the-two",
+       "√2": "gives-another-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nAD = 5, DB = 20",
+      "a": "10",
+      "no": {
+       "100": "forgets-the-root",
+       "12.5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A half circle stands on AB = 10. You go 2 from A along AB and straight up to the circle.",
+      "a": "4",
+      "no": {
+       "2": "may-be-guessing",
+       "5": "thinks-the-foot-is-the-middle"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nYou make AD longer and keep AB.",
+      "a": "when D is in the middle of AB",
+      "no": {
+       "when D is close to B": "goes-by-the-look",
+       "CD never changes": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nCBD is made by the cut. BC = 10, DB = 8",
+      "a": "6",
+      "no": {
+       "2": "adds-instead-of-scaling",
+       "9": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "ABC has its right angle at C. The height from C meets AB at D.\nThe sides of ACD are 3, 4 and 5; its longest side is AC.",
+      "a": "8 1/3",
+      "no": {
+       "5": "gives-another-part",
+       "9": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-along-the-height",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "15 cm and 20 cm",
+      "c": "25 cm",
+      "h": "12 cm",
+      "p": "9 and 16 cm"
+     },
+     {
+      "a": "12 cm and 16 cm",
+      "c": "20 cm",
+      "h": "9.6 cm",
+      "p": "7.2 and 12.8 cm"
+     },
+     {
+      "a": "9 cm and 12 cm",
+      "c": "15 cm",
+      "h": "7.2 cm",
+      "p": "5.4 and 9.6 cm"
+     },
+     {
+      "a": "10 cm and 20 cm",
+      "c": "22.4 cm",
+      "h": "8.9 cm",
+      "p": "4.5 and 17.9 cm"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a ruler, a pencil, round-tip scissors, a calculator",
+   "setup": "use a corner of a sheet as the right angle: mark {a} along its edges, join the marks and cut the triangle off; make a second one just like it",
+   "ask": "on one of them fold the longest side onto itself so that the fold goes through the right angle: that is the height; cut along it | lay the three triangles on each other, right angle on right angle; flip one if needed: which corners fit? | measure the height and the two parts ({h}; {p}) | multiply the parts and take the root: is it the height? | take the usual mean of the parts: how far off is it? | say why the pieces are similar to the whole; name two angles for each | for which right triangle would both means be equal?",
+   "watch": [
+    {
+     "see": "the height hits the middle",
+     "means": "the fold went from corner to corner, not through the right angle",
+     "next": "only equal legs give the middle"
+    },
+    {
+     "see": "the corners do not fit",
+     "means": "a piece must be flipped over, not only turned",
+     "next": "put the right angles together first"
+    },
+    {
+     "see": "the root is a few millimeters off",
+     "means": "fold and cut are not exact",
+     "next": "measure the parts again; do they add up to {c}?"
+    },
+    {
+     "see": "the reason is “right angle and shared angle”",
+     "means": "that is AA",
+     "next": "which angle do the two small ones have in common with each other?"
+    }
+   ],
+   "safety": "scissors at a table"
+  }
+ ],
+ "left_out": {
+  "heights in other triangles": "area-of-triangles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Geometric_mean_theorem"
+ ],
+ "lines": {
+  "gm.i1": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i1.why": "4 · 9 = 36, and √36 = 6.",
+  "gm.i2": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i2.why": "2 · 8 = 16, and √16 = 4.",
+  "gm.i3": "How long is AC? Tap one. Then tap the check mark.",
+  "gm.i3.why": "AC lies next to AD: 9 · 25 = 225 = 15².",
+  "gm.i4": "How long is BC? Tap one. Then tap the check mark.",
+  "gm.i4.why": "BC lies next to DB: 16 · 25 = 400 = 20².",
+  "gm.i5": "How long is DB? Tap one. Then tap the check mark.",
+  "gm.i5.why": "36 = 3 · DB, so DB = 12.",
+  "gm.i6": "How long is AC? Tap one. Then tap the check mark.",
+  "gm.i6.why": "AC² = 5 · 20 = 100.",
+  "gm.i7": "How long is AD? Tap one. Then tap the check mark.",
+  "gm.i7.why": "36 = 10 · AD.",
+  "gm.i8": "Which triangles are similar? Tap one. Then tap the check mark.",
+  "gm.i8.why": "Each small one shares an acute angle with ABC and has a right angle.",
+  "gm.i9": "Which two angles make ACD similar to ABC? Tap one. Then tap the check mark.",
+  "gm.i9.why": "A belongs to both. The right angles are at D and at C.",
+  "gm.i10": "How large is the angle DCB? Tap one. Then tap the check mark.",
+  "gm.i10.why": "In CBD the angle at B is 55°, so the one at C is 90 − 55 = 35.",
+  "gm.i11": "Where is D? Tap one. Then tap the check mark.",
+  "gm.i11.why": "Only with equal legs does the height hit the middle.",
+  "gm.i12": "Where is D? Tap one. Then tap the check mark.",
+  "gm.i12.why": "AC² = AB · AD, so the shorter leg has the shorter part.",
+  "gm.i13": "What is their geometric mean? Tap one. Then tap the check mark.",
+  "gm.i13.why": "√(4 · 9) = √36 = 6.",
+  "gm.i14": "What is their geometric mean? Tap one. Then tap the check mark.",
+  "gm.i14.why": "√25 = 5. For equal numbers both means are the same.",
+  "gm.i15": "Which mean is larger? Tap one. Then tap the check mark.",
+  "gm.i15.why": "√(1 · 100) = 10, and (1 + 100)/2 = 50.5.",
+  "gm.i16": "How long is its side? Tap one. Then tap the check mark.",
+  "gm.i16.why": "3 · 12 = 36 = 6². That is the geometric mean.",
+  "gm.i17": "Which is true? Tap one. Then tap the check mark.",
+  "gm.i17.why": "x · x = 2 · 18, so x = 6: from 2 to 6 is times 3, from 6 to 18 too.",
+  "gm.i18": "Does CD² = AD · DB hold for sure? Tap one. Then tap the check mark.",
+  "gm.i18.why": "The two parts have no right angle then, so AA fails.",
+  "gm.i19": "Is h² = p · q? Tap one. Then tap the check mark.",
+  "gm.i19.why": "With sides of 2 the parts are 1 and 1, but h² = 4 − 1 = 3.",
+  "gm.i20": "What do you know about the angle at C? Tap one. Then tap the check mark.",
+  "gm.i20.why": "AC² = 16 + 36 = 52 and BC² = 81 + 36 = 117. Together 169 = 13².",
+  "gm.i21": "Add AC² = AB · AD and BC² = AB · DB. What comes out? Tap one. Then tap the check mark.",
+  "gm.i21.why": "AB · AD + AB · DB = AB · (AD + DB) = AB · AB.",
+  "gm.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gm.i22.why": "√81 = 9.",
+  "gm.i23": "You look for the leg AC. What is wrong? Tap one. Then tap the check mark.",
+  "gm.i23.why": "The leg needs the whole hypotenuse: 4 + 5 = 9, and AC = 6.",
+  "gm.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gm.i24.why": "That is the usual mean. √(2 · 8) = 4.",
+  "gm.i25": "Which side of ABC belongs to AD? Tap one. Then tap the check mark.",
+  "gm.i25.why": "AD lies next to A and ends at the right angle. In ABC that is AC.",
+  "gm.i26": "Which angle of CBD equals the one at A? Tap one. Then tap the check mark.",
+  "gm.i26.why": "Both are 90° minus the angle at B.",
+  "gm.i27": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i27.why": "√(1 · 1) = 1. The legs are √2.",
+  "gm.i28": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i28.why": "5 · 20 = 100, and √100 = 10.",
+  "gm.i29": "How high do you get? Tap one. Then tap the check mark.",
+  "gm.i29.why": "The angle in a half circle is 90°, so h² = 2 · 8 = 16.",
+  "gm.i30": "When is CD the longest? Tap one. Then tap the check mark.",
+  "gm.i30.why": "For AB = 10: 5 · 5 = 25, but 4 · 6 = 24 and 1 · 9 = 9.",
+  "gm.i31": "How long is CD? Tap one. Then tap the check mark.",
+  "gm.i31.why": "CBD has its right angle at D: 100 − 64 = 36.",
+  "gm.i32": "AC is the shorter leg of ABC. How long is AB? Tap one. Then tap the check mark.",
+  "gm.i32.why": "In ACD shortest to longest is 3 to 5. AC = 5 is the shortest side of ABC: 5 · 5/3 = 25/3."
+ }
+}

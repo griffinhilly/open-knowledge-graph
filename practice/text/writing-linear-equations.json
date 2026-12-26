@@ -1,0 +1,170 @@
+{
+ "title": "Writing linear equations",
+ "intro": "You are learning to write the equation of a line from facts, tables and stories.",
+ "errors": {
+  "takes-the-start-for-the-rate": {
+   "means": "You mixed up the start amount and the change.",
+   "next": "Ask what y is when x is 0."
+  },
+  "takes-a-later-point-for-the-start": {
+   "means": "That amount comes from later on, where x is not 0.",
+   "next": "Go back step by step to x = 0."
+  },
+  "turns-x-and-y-around": {
+   "means": "y is the one that is worked out from x.",
+   "next": "Write both words with their units first."
+  },
+  "thinks-one-fact-is-enough": {
+   "means": "Many lines fit one point or one slope.",
+   "next": "Draw two different lines that fit."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "mixes-up-zero-and-no-slope": {
+   "means": "A level line has slope 0, and an upright line has none.",
+   "next": "Ask which is 0, the rise or the run."
+  },
+  "thinks-one-fact-is-not-enough": {
+   "means": "Slope and one point already fix the line.",
+   "next": "Try to draw a second line that fits."
+  },
+  "copies-the-sign": {
+   "means": "The formula takes the number away, so y − (−3) is y + 3.",
+   "next": "Write y − ( ) first, then put the number in."
+  },
+  "thinks-it-starts-at-zero": {
+   "means": "Dividing y by x is right only when the line starts at 0.",
+   "next": "Use the change between the two points."
+  },
+  "checks-one-pair-only": {
+   "means": "Many lines go through one point.",
+   "next": "Put the second point in too."
+  },
+  "adds-before-multiplying": {
+   "means": "The words say that the multiplying comes first.",
+   "next": "Do it with x = 1 in the order of the words."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "from-a-table": {
+   "title": "From a table",
+   "about": "This checks that you can write an equation from a table."
+  },
+  "points-or-a-picture": {
+   "title": "Points or a picture",
+   "about": "This checks that you can write an equation from points or a graph. Here “1/3x” means one third of x."
+  },
+  "what-is-given": {
+   "title": "What is given?",
+   "about": "This checks that you can use different facts and stories."
+  },
+  "four-clues-for-one-line": {
+   "title": "Four clues for one line",
+   "materials": "four slips of paper, squared paper, a pencil",
+   "setup": "Your secret line is {e}.",
+   "say": "1. Write four clue slips: a graph; a table with x = {t}, to compare with y = {v}; two points, not the y-axis crossing; a short story in which {s}.\n2. Put the slips away for a few minutes, or swap with a partner.\n3. Work out the equation from one slip at a time.\nCheck: each gives {e}.\n4. Which slip was easiest? Which gave the start in a hidden way? Write two sentences.",
+   "watch": [
+    {
+     "see": "If one slip leads to another line:",
+     "means": "The slip or your working has an error.",
+     "next": "Put two points of the slip into {e}."
+    },
+    {
+     "see": "If your story gives a wrong start:",
+     "means": "The start belongs to x = 0.",
+     "next": "Say what y is before anything has happened."
+    },
+    {
+     "see": "If your two points include the crossing:",
+     "means": "That makes it too easy.",
+     "next": "Choose points with x = 2 and x = 5."
+    },
+    {
+     "see": "If all four agree:",
+     "means": "One line can be told in many ways.",
+     "next": "Write a fifth clue that needs one more thought."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "wlin.i1": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i1.why": "Slope at x, crossing at the end.",
+  "wlin.i2": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i2.why": "7 = 3 · 4 + b, so b = −5.",
+  "wlin.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i3.why": "Slope 8/4 = 2, and 1 = 2 · 2 + b.",
+  "wlin.i4": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i4.why": "Both points have x = 3: an upright line. It has no slope.",
+  "wlin.i5": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i5.why": "y does not change: a level line, slope 0.",
+  "wlin.i6": "Which equation fits? Tap one. Then tap the check mark.",
+  "wlin.i6.why": "y grows by 6 for 2 of x: slope 3. 8 = 3 · 1 + 5.",
+  "wlin.i7": "Which equation fits? Tap one. Then tap the check mark.",
+  "wlin.i7.why": "y falls by 4 for 2 of x: slope −2. 9 = −4 + 13.",
+  "wlin.i8": "Which form can you write down at once? Tap one. Then tap the check mark.",
+  "wlin.i8.why": "Put both numbers in and you are done.",
+  "wlin.i9": "Which first line is right? Tap one. Then tap the check mark.",
+  "wlin.i9.why": "The point is not on the y-axis. y − (−3) is y + 3.",
+  "wlin.i10": "Is this a good way? Tap one. Then tap the check mark.",
+  "wlin.i10.why": "The point must fit y = 2x + b. This is as good as the point-slope form.",
+  "wlin.i11": "What can you say about its equation? Tap one. Then tap the check mark.",
+  "wlin.i11.why": "Every slope is possible. A second fact is needed.",
+  "wlin.i12": "What can you say about its equation? Tap one. Then tap the check mark.",
+  "wlin.i12.why": "Two points fix the line. Slope 2/5, crossing at 0.",
+  "wlin.i13": "Which equation gives the cost y for x hours? Tap one. Then tap the check mark.",
+  "wlin.i13.why": "“An hour” points to the slope. 50 is there at 0 hours.",
+  "wlin.i14": "What is the price for each hour? Tap one. Then tap the check mark.",
+  "wlin.i14.why": "18 dollars more for 3 hours more.",
+  "wlin.i15": "What must be paid before the first hour? Tap one. Then tap the check mark.",
+  "wlin.i15.why": "26 − 2 · 6 = 14, so y = 6x + 14.",
+  "wlin.i16": "Which equation gives the height y after x weeks? Tap one. Then tap the check mark.",
+  "wlin.i16.why": "4 weeks earlier it had 12 cm less.",
+  "wlin.i17": "Which equation gives the gallons y after x hours? Tap one. Then tap the check mark.",
+  "wlin.i17.why": "Losing means a negative slope.",
+  "wlin.i18": "After how many hours is it empty? Tap one. Then tap the check mark.",
+  "wlin.i18.why": "900 − 60 · 15 = 0.",
+  "wlin.i19": "Which equation gives F from C? Tap one. Then tap the check mark.",
+  "wlin.i19.why": "180 degrees more for 100: slope 1.8.",
+  "wlin.i20": "What does the point (10, 300) say? Tap one. Then tap the check mark.",
+  "wlin.i20.why": "500 − 200 = 300, and x comes first.",
+  "wlin.i21": "Which equation gives the cost y for x muffins? Tap one. Then tap the check mark.",
+  "wlin.i21.why": "15/6 = 2.5 dollars each, and nothing at the start.",
+  "wlin.i22": "Do they describe the same line? Tap one. Then tap the check mark.",
+  "wlin.i22.why": "y − 9 = 2x − 12 gives y = 2x − 3. At x = 6 Ben also gets 9.",
+  "wlin.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i23.why": "7 is the y at x = 1. The line is y = −2x + 9.",
+  "wlin.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i24.why": "Rise over run is 3/6 = 1/2. The line is y = (1/2)x + 2.",
+  "wlin.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i25.why": "−3 · (−2) = 6, and 4 − 6 = −2.",
+  "wlin.i26": "How can Zed test it? Tap one. Then tap the check mark.",
+  "wlin.i26.why": "(1, 5) fits, but at x = 3 it gives 13, not 12. One point is not enough.",
+  "wlin.i27": "What does the slope 6 mean? Tap one. Then tap the check mark.",
+  "wlin.i27.why": "24 members in 4 years.",
+  "wlin.i28": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i28.why": "From (0, 8) to (4, 0): 8 down for 4 across.",
+  "wlin.i29": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i29.why": "The 7 comes after the multiplying.",
+  "wlin.i30": "Which equation is it, for x from 1 on? Tap one. Then tap the check mark.",
+  "wlin.i30.why": "One book: 9. Going one step back gives 4, not 9."
+ }
+}

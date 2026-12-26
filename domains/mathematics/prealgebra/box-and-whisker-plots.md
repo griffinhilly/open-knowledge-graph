@@ -21,62 +21,81 @@ status: validated
 # Box-and-Whisker Plots
 
 ## Core Idea
-A box-and-whisker plot (box plot) displays a data set using five key values: the minimum, first quartile (Q1), median (Q2), third quartile (Q3), and maximum. The "box" spans from Q1 to Q3 (the interquartile range, or IQR), with a line at the median. The "whiskers" extend to the minimum and maximum. This display shows the spread, center, and symmetry of data at a glance and is especially useful for comparing multiple data sets side by side. It introduces quartiles and the IQR, which are foundational concepts in statistics.
+A box plot shows a sorted list with five numbers: smallest, first quartile, median, third quartile, largest. On this page, the quartiles are the medians of the lower and upper half. Other books and spreadsheets may use other rules.
+
+The box holds the middle half, and the lines called whiskers reach to the ends. Each of the four parts holds about a quarter, and a long part means spread out, not more.
 
 ## How It's Best Learned
-Start by ordering a data set and finding the median. Then find the median of each half (Q1 and Q3). Draw the plot step by step on a number line. Compare two data sets using side-by-side box plots. Discuss what a wide box vs. a narrow box means (more vs. less spread in the middle 50%). Connect to real data (sports statistics, test scores) for engagement.
+1. Sort the list: 2, 4, 4, 7, 9, 12, 12, 15.
+2. Find the median. It is halfway between 7 and 9, so it is 8.
+3. Take the lower half, 2, 4, 4, 7. Its median is the first quartile, Q1 = 4.
+4. Take the upper half, 9, 12, 12, 15. Its median is the third quartile, Q3 = 12.
+5. Draw a number line from 0 to 16 with equal steps.
+6. Draw a box from 4 to 12 and a line at 8. Draw whiskers to 2 and 15.
+7. Read the box length: 12 − 4 = 8. This is the interquartile range.
+
+With an odd count, the rule of this page puts the middle value in neither half.
+
+If you are stuck, write four groups of two values under the line.
 
 ## Common Misconceptions
-- Thinking the longer whisker means more data points are in that region (it means the data is more spread out, not more numerous).
-- Confusing the median with the mean — the line in the box is the median.
-- Including the median value in both halves when finding Q1 and Q3 (conventions vary; be explicit about which method you use).
-- Thinking equal-sized box sections mean equal numbers of data points (each section contains about 25% of the data, regardless of width).
+- “A long whisker means many values.” Each whisker holds about a quarter of them.
+- “The line in the box is the mean.” It is the median.
+- “The box length is the range.” The range goes from end to end.
+- “Other quartiles in another book are wrong.” Books and calculators use different rules. Name yours.
+- “You can read how many values there are.” The plot shows only shares.
 
 ## Questions
 
 ```yaml
-- question: "Two classes took the same test. Class A's box plot has a median of 75, Q1 = 65, Q3 = 85, with a long whisker extending to 40 on the left. Class B's box plot has a median of 78, Q1 = 72, Q3 = 84. What can you conclude?"
+- question: "Class A has Q1 = 65 and a whisker down to 40. Class B has Q1 = 72 and a whisker down to 60. What does the long whisker of A mean?"
   type: multiple-choice
   options:
-    - "Class A has more students who scored below 65 than Class B does"
-    - "Class A's distribution is more spread out in the lower half than Class B's, but about 25% of Class A scored between 40 and 65"
-    - "The long left whisker in Class A means more students scored low than in Class B"
-    - "Class B performed better because its median is higher"
-  answer: 1
-  explanation: "The long left whisker of Class A indicates spread, not count. Approximately 25% of Class A's students scored between the minimum (40) and Q1 (65) — that's the same proportion as any other quartile section. The whisker is long because those scores are spread across a wide range (40 to 65), not because more students scored there. Class B's narrow IQR (72 to 84) means the middle 50% are tightly clustered. The medians are close (75 vs 78), so option D oversimplifies."
+    - "More students of A have low scores."
+    - "A has more students than class B."
+    - "Its lowest quarter is more spread out."
+    - "The mean of A is lower than that of B."
+  answer: 2
+  explanation: "Each whisker holds about a quarter of its class. From 40 to 65 is a longer way than from 60 to 72. The plot shows neither the number of students nor the mean."
 
-- question: "A data set has Q1 = 50 and Q3 = 80. What does the IQR of 30 tell you?"
+- question: "A list has Q1 = 50 and Q3 = 80. What does the interquartile range 30 tell you?"
   type: multiple-choice
   options:
-    - "The range of the entire data set is 30"
-    - "The middle 50% of the data values fall within a 30-unit span"
-    - "The average value in the data set is around 65"
-    - "There are 30 data values between Q1 and Q3"
-  answer: 1
-  explanation: "The IQR (Q3 − Q1 = 80 − 50 = 30) measures the spread of the middle 50% of the data — it is the width of the box. It tells you nothing about the number of data points in that range (each quartile always contains about 25% of the data regardless of IQR width) and nothing about the mean (option C) or total range (option A). A wide IQR means the middle half is spread out; a narrow IQR means it is tightly clustered."
+    - "The middle half spans 30."
+    - "The whole list spans 30."
+    - "The mean of the list is 65."
+    - "The box holds 30 values."
+  answer: 0
+  explanation: "80 − 50 = 30 is the length of the box. It says nothing about the ends, the mean or how many values there are."
 
-- question: "In a box-and-whisker plot, a longer whisker on one side means there are more data points in that region than in a shorter whisker region."
+- question: "A longer whisker means that there are more values in it."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about box plots. Each section of a box plot — including each whisker — contains approximately 25% of the data values, regardless of its length. A long whisker means the data in that quartile is spread across a wider range of values; a short whisker means those same 25% of values are clustered close together. Length signals spread, not frequency."
+  explanation: "Both whiskers hold about a quarter of the values. In a longer whisker they are more spread out."
 
-- question: "Each of the four sections of a box plot (min to Q1, Q1 to median, median to Q3, Q3 to max) contains approximately 25% of the data values, regardless of how wide each section appears."
+- question: "Each of the four parts of a box plot holds about a quarter of the values."
   type: true-false
   answer: true
-  explanation: "This is the foundational principle that makes box plots useful: quartiles divide the data into four equal-frequency groups. By definition, Q1 is the value below which 25% of data falls, Q2 (median) is the midpoint, and Q3 is the value below which 75% falls. So each of the four sections contains about 25% of values. The visual widths of those sections reflect how spread out the values are, not how many values are in each section."
+  explanation: "That is how the quartiles are made. The lengths of the parts can still be very different."
 
-- question: "A box plot shows the median line very close to Q3 (the right side of the box), with Q1 much farther to the left. What does this reveal about the shape of the distribution?"
+- question: "Find the five numbers for 1, 3, 3, 5, 7, 8, 8, 10, and the interquartile range."
   type: short-answer
-  answer: "When the median sits close to Q3, the middle half of the data is clustered near the upper end of the box. This means the data is left-skewed (negatively skewed): there is a long tail on the lower end, with most values concentrated toward the higher end of the range. The asymmetric position of the median within the box is the key visual signal — a centered median suggests a symmetric distribution, while a median shifted toward one quartile suggests skewness in the opposite direction."
-  explanation: "Reading skewness from a box plot is one of its most practical applications. A histogram shows shape more clearly for a single data set, but a box plot enables fast comparison of skewness across multiple groups on the same scale. If Class A has a median near Q3 and Class B has a centered median, you immediately know Class A's scores are more concentrated at the high end while Class B's are more symmetric — insights that a simple comparison of means would miss."
+  answer: "1, 3, 6, 8, 10; interquartile range 5"
+  explanation: "The median is halfway between 5 and 7. The halves are 1, 3, 3, 5 and 7, 8, 8, 10. Then 8 − 3 = 5."
 ```
 
 ## Explainer
 
-You already know how to find the mean, median, and mode of a data set. A box-and-whisker plot turns five specific values — the minimum, three quartiles, and maximum — into a compact picture of the entire distribution. Once you learn to read it, a single glance tells you more about a data set than any list of numbers can.
+A list of 200 numbers is hard to see at a glance. A box plot, also called a box-and-whisker plot, turns it into a picture with five numbers.
 
-Start by ordering the data and locating the **median** (Q2): the middle value. This is the center line of the box. Then split the data in half: the lower half is everything below the median, and the upper half is everything above. The **first quartile** Q1 is the median of the lower half, and the **third quartile** Q3 is the median of the upper half. The box spans from Q1 to Q3, capturing the middle 50% of the data. This span is the **interquartile range** (IQR = Q3 − Q1), a measure of spread that is robust to extreme values — outliers affect the mean but not the quartiles. The whiskers extend out to the minimum and maximum, showing the full range of the data.
+The five numbers are the smallest value, the first quartile Q1, the median, the third quartile Q3 and the largest value. The median is the middle of the sorted list. The quartiles cut off about a quarter at each end.
 
-Reading a box plot means asking three questions. First, where is the center? The median line's position in the box tells you whether the middle of the data is symmetric (line near center of box), or skewed (line toward one side). Second, how spread out is the data? A wide box means the middle 50% of values covers a large range; a narrow box means they're tightly clustered. Long whiskers indicate extreme values at the tails. Third, is there asymmetry? If one whisker is much longer than the other, or if the median line is off-center in the box, the distribution is skewed in that direction.
+Here is one example from start to end. Take 3, 5, 6, 8, 10, 13, 15, 20. The list is sorted. The median is halfway between 8 and 10, so it is 9. The lower half is 3, 5, 6, 8, and its median gives Q1 = 5.5. The upper half is 10, 13, 15, 20, which gives Q3 = 14. Draw a box from 5.5 to 14 with a line at 9. Draw lines, called whiskers, out to 3 and 20.
 
-The most useful application is comparison. Place two or more box plots side by side on the same scale and you can immediately compare medians, spreads, and shapes. For example, comparing test scores from two classes: if Class A's box sits entirely above Class B's median, then at least half of Class A outperformed the typical Class B student. The box plot makes this visible instantly, in a way that comparing means alone would not. This visual power — seeing the shape and spread of the distribution, not just a single summary number — is exactly why box plots build toward more advanced measures of spread and distributional analysis.
+An odd count needs a rule. In 1, 3, 5, 5, 7, 9, 11, 13, 13, 15, 20, the sixth value, 9, is the median. On this page it belongs to neither half. So Q1 = 5 and Q3 = 13. Other books keep the 9 in both halves. For this list both ways agree. For 1, 2, 3, 4, 5 they do not: Q1 is 1.5 one way and 2 the other.
+
+Now read the plot. It has four parts, each with about a quarter of the values. A short part means those values are close together. The length of the box, Q3 − Q1, is the interquartile range. It measures the spread of the middle half. Making one far value even larger does not change it.
+
+To compare two plots, put them on one scale. Look at the medians first, then the boxes, then the ends.
+
+Some things are not in the plot: how many values there are, and their mean. Some programs draw far values as single dots.

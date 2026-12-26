@@ -19,61 +19,89 @@ status: draft
 # Falling Action: Consequences and Revelation
 
 ## Core Idea
-Falling action is the part of the story after the climax where loose ends are tied up, consequences unfold, and tension decreases. Events here show the aftermath of the climax and move toward resolution, answering the questions raised by the main conflict.
+Falling action is what comes after the climax, where you see what the decision does to people. The main question has been answered, so the suspense drops. The feelings need not drop. A quiet scene after the battle can be the hardest one. Falling action leads to the resolution, where the story comes to rest.
 
 ## How It's Best Learned
-Map out what happens in a story after its climax. What problems still need solving? What consequences of the climax play out? How do these events lead toward the ending?
+1. Take a story you know well and write its main question: “Will …?”
+2. Find the step at which it is answered. That is the climax.
+3. List all that happens after it.
+4. Mark each step as a price, a gift or a thread that is tied.
+5. Look at the last step. Does something still move, or is it at rest? At rest means resolution.
+6. Take one step out and ask what you would miss.
+7. Write a missing scene. Who has to live with the decision and has not been shown?
+
+You can do this alone or with a partner.
+
+If you are stuck, follow one small thing, such as a coat or a cup, from the climax to the end.
 
 ## Common Misconceptions
-- Thinking falling action is less important because tension is decreasing; it provides crucial closure and meaning.
-- Confusing falling action with resolution—falling action shows consequences unfolding, while resolution is the final state.
-- Assuming falling action is always short; it can be substantial depending on the story's complexity.
+- “After the climax the story is over.” You do not yet know what the victory is worth.
+- “Falling action is boring.” The names of the dead are read after the battle.
+- Some think that “falling action and resolution are the same.” One is the way down, and the other is the place where it stops.
+- “Each thread has to be tied.” In fact, small questions may stay open.
+- “It has to be long.” One line can be enough, such as “He put two cups on the table again.”
 
 ## Questions
 
 ```yaml
-- question: In a story, the climax is a climactic battle where the hero defeats the villain. What is the falling action's role, and why is it necessary even though the main conflict is resolved?
+- question: "Climax: the dam breaks. Which sentence belongs to the falling action?"
   type: multiple-choice
   options:
-  - Falling action is unnecessary; the story should end after the climax
-  - 'Falling action shows the aftermath and consequences of the climax. It reveals: How do survivors cope? What are the costs of victory? What changes result from the hero''s actions? This closure gives meaning to the climax and shows how the world is different now'
-  - Falling action just repeats the climax with less intensity
-  - Falling action introduces new conflicts
+  - "For weeks a crack in the wall had grown"
+  - "They pull the furniture out of the mud"
+  - "The new village lies higher up for good"
+  - "A wizard threatens the next valley"
   answer: 1
-  explanation: Falling action is essential for closure. It shows not just that the hero won, but what winning costs, what it changes, and how characters must rebuild. Without falling action, the climax feels anticlimactic. The falling action gives the climax its full meaning.
+  explanation: "Digging out the furniture follows from the flood. The crack came before. The new village is the final state. The wizard would open a new story."
 
-- question: A character's climactic action is to confess a long-held secret to someone they love. The secret is revealed, and the moment is intense and emotional. After this climax, what might falling action show?
+- question: "A girl tells the class that she copied her friend’s drawing. What does a reader most need to see next?"
   type: multiple-choice
   options:
-  - Nothing—the story should end
-  - How the other person responds and processes the confession, how the relationship changes, what new understanding or distance emerges, and how both characters adjust to this truth. These consequences matter as much as the confession itself
-  - Another secret being revealed
-  - The character regretting the confession
-  answer: 1
-  explanation: Falling action shows consequences unfolding. A confession changes a relationship; the falling action lets readers see how. Without it, the emotional impact is incomplete. Readers need to see what happens when secrets are revealed, how trust rebuilds or breaks.
+  - "How the friend takes it"
+  - "Which pencils were used"
+  - "A theft at another school"
+  - "The same scene once more"
+  answer: 0
+  explanation: "The friend was wronged. The confession becomes real when it meets the friend."
 
-- question: 'True or False: In falling action, all conflict must be completely resolved before the resolution begins.'
+- question: "In the falling action the suspense drops, but a scene can still be very moving."
+  type: true-false
+  answer: true
+  explanation: "The outcome is known. What it means for people is only now to be seen."
+
+- question: "A good falling action starts a new main conflict, so that nobody gets bored."
   type: true-false
   answer: false
-  explanation: Falling action often resolves the main conflict but may leave minor threads unresolved or open new insights. Perfect resolution isn't required; what matters is that the climactic action's major consequences are shown. Minor questions might remain deliberately open.
+  explanation: "A new main conflict leads up again, to another climax. The falling action shows what the first one has done."
 
-- question: 'True or False: Falling action always has less emotional intensity than the climax.'
-  type: true-false
-  answer: false
-  explanation: While tension generally decreases, falling action can be emotionally powerful. A character grieving loss after victory, or processing betrayal, can be as intense as the climax itself. Emotional intensity and plot tension are different things.
-
-- question: A story climaxes with a character choosing to sacrifice their own dreams to save their family. In the falling action, they must rebuild their life around this choice. What does falling action accomplish here that the climactic moment alone cannot?
+- question: "A boy gives up his place at a music school so that his sister can go. What could the falling action show that the climax cannot?"
   type: short-answer
-  answer: The climactic moment shows the character's choice. Falling action shows what living with that choice means. Readers see whether the sacrifice brings peace, regret, resentment, or unexpected fulfillment. Falling action reveals what the climactic choice costs and what it enables. It shows whether the character can accept the consequences of their decision, or whether they struggle with it. This is where readers understand the real weight of the climactic choice.
-  explanation: This tests understanding that falling action reveals the consequences and meaning of climactic action. A moment of choice is dramatic, but the falling action shows what that choice truly means by showing how the character lives with it. This transforms the climax from a momentary decision into a lived reality.
+  answer: "What it is like to live with the choice: he hears her practice, or he puts his violin away. We see if he is at peace, if he is sorry, or both."
+  explanation: "The climax shows the choice. A good answer names a scene afterward in which the price or the gift of it can be seen."
 ```
 
 ## Explainer
 
-Falling action is the bridge between the story's highest point and its ending. The climax is the peak, where the central conflict reaches maximum intensity and the protagonist faces their decisive moment. But the story doesn't end there. Real consequences unfold after that peak. The falling action shows what happens when the climactic choice is made, when the battle is won, when the secret is revealed. It traces the ripples of the climax through the story and toward resolution.
+The knight has beaten the dragon. Is that the end? Then you would never learn that the smith has no more work.
 
-The falling action answers the questions that the climax raises. If the hero defeated the villain, what happens to the world now that the villain is gone? If lovers finally reunite, how do they rebuild trust after years apart? If a character achieves their goal, do they feel fulfilled or empty? If a secret is revealed, how do relationships change? These are not idle questions—they're what give the climax its full meaning. A climax without falling action feels incomplete because readers don't understand what the climactic action actually changed.
+Falling action is the part after the climax, the turning point of the story. At the climax the main question is answered. Falling action shows what that answer does.
 
-Falling action also allows for surprise and depth. The falling action might reveal that a climactic victory is hollow, or that a defeat was actually necessary growth. Characters respond to climactic events in complex ways; falling action shows that complexity. A hero who defeats an enemy might feel hollow rather than triumphant. A character who confesses a secret might feel liberated or devastated depending on how the other person responds. The falling action explores the reality of consequences, not the imagined drama of the climactic moment.
+It has three jobs. It shows the price of the decision. It shows the gift of the decision. It also ties threads, which means it settles things that were still open.
 
-Structurally, falling action is the transition from "What will happen?" to "What has happened?" to "What does it mean?" The reader's sense of suspense decreases because the climactic outcome is decided, but emotional investment often increases because now we're seeing what that outcome truly costs and what it enables. A well-crafted falling action keeps readers engaged not through plot tension but through emotional resonance—the satisfaction of seeing characters grapple honestly with the results of their choices.
+Here is an old example. In A Christmas Carol, the ghosts have gone. Dickens lets Scrooge walk through the streets and go to his nephew’s house. So you see whether he means it.
+
+Here is one example from start to end. Vera hides that she cannot swim. In the boat race the boat tips over, and she shouts, “I cannot swim!”
+
+Step 1: find the main question. Will her secret come out?
+
+Step 2: find the answer. The shout answers the question, so that is the climax.
+
+Step 3: see what follows. The team pulls her out. They come in last. The trainer asks since when.
+
+Step 4: name this part. All this comes from the shout, so it is falling action.
+
+Step 5: find the place of rest. On Tuesdays she now learns to swim among the six-year-olds. That stays so, and it is the resolution.
+
+Suspense and feeling are two different things. After the climax the suspense drops, but the feeling may rise.
+
+A new enemy or a second secret does not belong here. Either one starts a new story. Small questions, though, may stay open.

@@ -1,0 +1,930 @@
+{
+ "topic": "pythagorean-theorem-converse",
+ "learner": "self",
+ "understand": {
+  "conv": "if the squares of two sides add up to the square of the longest side, the triangle is right",
+  "place": "the right angle is across from the longest side",
+  "more": "if the two squares give more, the triangle is acute; if they give less, obtuse",
+  "first": "the two shorter sides together must be longer than the longest, or there is no triangle",
+  "two": "the theorem goes from the right angle to the sides, the converse from the sides to the right angle",
+  "exact": "use exact numbers; measured sides give only nearly a right angle"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "tests three sides for a right angle"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells right, acute, obtuse and no triangle"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "keeps theorem and converse apart, follows a proof, finds slips"
+  },
+  "string": {
+   "claim": "transfer",
+   "does": "makes a right corner with a string"
+  }
+ },
+ "errors": {
+  "mixes-up-acute-and-obtuse": {
+   "looks": "turns the comparison around",
+   "suggests": "a wide angle pushes the longest side out, so c² is larger",
+   "next": "is c² larger or smaller than a² + b²?"
+  },
+  "forgets-to-check-that-it-is-a-triangle": {
+   "looks": "names an angle type although the sides do not close",
+   "suggests": "first check that the two shorter sides together are longer than the longest",
+   "next": "add the two shorter sides"
+  },
+  "turns-the-theorem-round": {
+   "looks": "takes a theorem for its converse, or the other way around",
+   "suggests": "“if P, then Q” and “if Q, then P” are two different sentences",
+   "next": "what is given, and what is to be shown?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "looks-only-at-the-first-numbers": {
+   "looks": "decides without squaring the sides",
+   "suggests": "compare the squares, not the sides",
+   "next": "work out all three squares"
+  },
+  "takes-a-close-value-for-exact": {
+   "looks": "takes a rounded value for the exact one",
+   "suggests": "a root that does not come out even stays a root",
+   "next": "square it: do you get the number back?"
+  },
+  "thinks-adding-keeps-the-shape": {
+   "looks": "adds the same length to all sides and expects the same shape",
+   "suggests": "multiplying keeps the shape, adding does not",
+   "next": "what are the squares of the new sides?"
+  },
+  "mixes-up-converse-and-inverse": {
+   "looks": "says no to both parts of the sentence",
+   "suggests": "the converse only lets the two parts change places",
+   "next": "which part stands after “if” now?"
+  },
+  "mixes-up-two-proofs": {
+   "looks": "takes a step from the proof of the theorem",
+   "suggests": "the converse has its own proof, with a second triangle",
+   "next": "what is given here: the angle or the sides?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  },
+  "uses-what-is-to-be-shown": {
+   "looks": "uses the right angle that is still to be shown",
+   "suggests": "a proof may use only what is known",
+   "next": "what do you know about both triangles already?"
+  },
+  "takes-same-shape-for-same-size": {
+   "looks": "takes equal shape for equal size",
+   "suggests": "equal angles leave the size open",
+   "next": "is any length known?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "thinks-they-cannot-close": {
+   "looks": "says that three lengths make no triangle, although they do",
+   "suggests": "may not have added the two shorter lengths",
+   "next": "add the two shorter lengths and compare with the longest"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-there-a-right-angle",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "triangleCheck",
+   "items": 8,
+   "params": {
+    "forms": [
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "four-kinds-of-three-lengths",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "right": "a right triangle",
+     "acute": "an acute triangle",
+     "obtuse": "an obtuse triangle",
+     "none": "no triangle"
+    },
+    "ask": "kin",
+    "items": [
+     {
+      "g": "right",
+      "t": "9, 12, 15",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "right",
+      "t": "17, 8, 15",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "right",
+      "t": "7, 24, 25",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "right",
+      "t": "29, 20, 21",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "right",
+      "t": "12, 16, 20",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "right",
+      "t": "26, 10, 24",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "right",
+      "t": "15, 20, 25",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "right",
+      "t": "2.5, 1.5, 2",
+      "e": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "acute",
+      "t": "4, 5, 6",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "acute",
+      "t": "9, 7, 8",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "acute",
+      "t": "5, 5, 5",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "acute",
+      "t": "9, 6, 7",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "acute",
+      "t": "10, 10, 13",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "acute",
+      "t": "20, 12, 18",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "acute",
+      "t": "8, 9, 12",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "acute",
+      "t": "16, 11, 13",
+      "e": {
+       "right": "takes-close-for-equal",
+       "obtuse": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "obtuse",
+      "t": "4, 5, 7",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "obtuse",
+      "t": "4, 2, 3",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "obtuse",
+      "t": "5, 6, 9",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "obtuse",
+      "t": "11, 6, 8",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "obtuse",
+      "t": "3, 6, 7",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "obtuse",
+      "t": "15, 7, 10",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "obtuse",
+      "t": "5, 5, 9",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "obtuse",
+      "t": "18, 10, 12",
+      "e": {
+       "right": "takes-close-for-equal",
+       "acute": "mixes-up-acute-and-obtuse",
+       "none": "thinks-they-cannot-close"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "none",
+      "t": "1, 2, 3",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "none",
+      "t": "8, 3, 4",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "none",
+      "t": "5, 5, 10",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "none",
+      "t": "9, 2, 6",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "none",
+      "t": "4, 7, 12",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "none",
+      "t": "14, 6, 8",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "none",
+      "t": "1, 1, 5",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "none",
+      "t": "23, 10, 11",
+      "e": {
+       "right": "forgets-to-check-that-it-is-a-triangle",
+       "acute": "forgets-to-check-that-it-is-a-triangle",
+       "obtuse": "forgets-to-check-that-it-is-a-triangle"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-round",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cnv",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A triangle has sides 9, 40 and 41.",
+      "a": "a right angle, by the converse",
+      "no": {
+       "a right angle, by the theorem": "turns-the-theorem-round",
+       "nothing, no angle is given": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A triangle has a right angle and legs 9 and 40.",
+      "a": "the theorem",
+      "no": {
+       "the converse": "turns-the-theorem-round",
+       "neither of the two": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A triangle has sides 6, 8 and 10.",
+      "a": "10",
+      "no": {
+       "6": "may-be-guessing",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A triangle has sides 13, 5 and 12.",
+      "a": "5² + 12² against 13²",
+      "no": {
+       "13² + 5² against 12²": "looks-only-at-the-first-numbers",
+       "5 + 12 against 13": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A triangle has sides 7, 9 and 12.",
+      "a": "It is more than 90°.",
+      "no": {
+       "It is exactly 90°.": "takes-close-for-equal",
+       "It is less than 90°.": "mixes-up-acute-and-obtuse"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A triangle has sides 8, 9 and 11.",
+      "a": "It is less than 90°.",
+      "no": {
+       "It is exactly 90°.": "takes-close-for-equal",
+       "It is more than 90°.": "mixes-up-acute-and-obtuse"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A triangle has sides 1, 2 and √3.",
+      "a": "right",
+      "no": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A triangle has sides 5, 7 and √74.",
+      "a": "right",
+      "no": {
+       "acute": "looks-only-at-the-first-numbers",
+       "obtuse": "looks-only-at-the-first-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two sides are 6 and 8. The angle between them is a little less than 90°.",
+      "a": "a little less than 10",
+      "no": {
+       "a little more than 10": "mixes-up-acute-and-obtuse",
+       "exactly 10": "takes-close-for-equal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two sides are 6 and 8. The third side is 12.",
+      "a": "It is obtuse.",
+      "no": {
+       "It is acute.": "mixes-up-acute-and-obtuse",
+       "It is 90°.": "takes-close-for-equal"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A door frame is 90 cm wide and 200 cm high. Its diagonal measures 219.3 cm.",
+      "a": "as nearly as you can measure",
+      "no": {
+       "no, 219.3 is not a whole number": "may-be-guessing",
+       "yes, that proves it exactly": "takes-a-close-value-for-exact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A picture frame is 30 cm by 40 cm. One diagonal is 51 cm.",
+      "a": "It is wider than 90°.",
+      "no": {
+       "It is exactly 90°.": "takes-close-for-equal",
+       "It is narrower than 90°.": "mixes-up-acute-and-obtuse"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "All sides of a 3, 4, 5 triangle are made 7 times as long.",
+      "a": "It stays 90°.",
+      "no": {
+       "It becomes 7 times as large.": "may-be-guessing",
+       "It becomes obtuse.": "mixes-up-acute-and-obtuse"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Each side of a 3, 4, 5 triangle gets 1 longer.",
+      "a": "acute",
+      "no": {
+       "right": "thinks-adding-keeps-the-shape",
+       "obtuse": "mixes-up-acute-and-obtuse"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "a² + b² < c², and a + b > c",
+      "a": "obtuse",
+      "no": {
+       "acute": "mixes-up-acute-and-obtuse",
+       "right": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "For sides 3, 4 and 5 someone tests 3² + 5² = 34 against 4² = 16.",
+      "a": "The longest side must stand alone.",
+      "no": {
+       "The sum must be 4 times 16.": "may-be-guessing",
+       "Nothing, there is no right angle.": "looks-only-at-the-first-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1, 2 and 5",
+      "a": "no, there is no such triangle",
+      "no": {
+       "yes, 5 is less than 25": "forgets-to-check-that-it-is-a-triangle",
+       "yes, one side is very long": "forgets-to-check-that-it-is-a-triangle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“If it rains, the street is wet.”",
+      "a": "If the street is wet, it rains.",
+      "no": {
+       "If it does not rain, the street is dry.": "mixes-up-converse-and-inverse",
+       "If the street is dry, it does not rain.": "mixes-up-converse-and-inverse"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sentence is true.",
+      "a": "nothing yet, it needs its own proof",
+      "no": {
+       "It is true too.": "turns-the-theorem-round",
+       "It is always false.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Proof of the converse, step 1: the triangle T has a² + b² = c².",
+      "a": "a right triangle with legs a and b",
+      "no": {
+       "a square with side a + b": "mixes-up-two-proofs",
+       "a triangle with three sides c": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The new triangle has legs a and b and a right angle. In T, a² + b² = c².",
+      "a": "c, by the theorem",
+      "no": {
+       "c, by the converse": "turns-the-theorem-round",
+       "c, by measuring": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "T and the new triangle both have the sides a, b and c.",
+      "a": "SSS",
+      "no": {
+       "SAS": "uses-what-is-to-be-shown",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You test 50 triangles with a² + b² = c². All have a right angle.",
+      "a": "no, only 50 cases are checked",
+      "no": {
+       "yes, 50 cases are enough": "takes-examples-for-a-proof",
+       "yes, if they differ in size": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A triangle has sides 10, 24 and 26.",
+      "a": "120",
+      "no": {
+       "130": "may-be-guessing",
+       "240": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In triangle ABC: AB = 17, BC = 8, CA = 15.",
+      "a": "at C",
+      "no": {
+       "at A": "may-be-guessing",
+       "at B": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A(0, 0), B(4, 2), C(3, 4)",
+      "a": "yes, 20 + 5 = 25",
+      "no": {
+       "no, 4 + 3 is not 5": "adds-without-squaring",
+       "no, no side is level or upright": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: sides 10, 11, 15\nLine 2: 100 + 121 = 221\nLine 3: 15² = 225\nLine 4: nearly equal, so right",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "takes-close-for-equal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: sides 8, 17, 15\nLine 2: 8² + 17² = 353\nLine 3: 15² = 225\nLine 4: not equal, so not right",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: sides 6, 7, 8\nLine 2: 36 + 49 = 85\nLine 3: 85 is more than 64\nLine 4: so obtuse",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Line 1: sides 4, 4, 9\nLine 2: 16 + 16 = 32\nLine 3: 32 is less than 81\nLine 4: so obtuse",
+      "a": "to check that it is a triangle",
+      "no": {
+       "to take the root of 81": "may-be-guessing",
+       "to double the longest side": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-corner-from-a-string",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "30",
+      "b": "40",
+      "c": "50",
+      "s": "120"
+     },
+     {
+      "a": "60",
+      "b": "80",
+      "c": "100",
+      "s": "240"
+     },
+     {
+      "a": "50",
+      "b": "120",
+      "c": "130",
+      "s": "300"
+     },
+     {
+      "a": "45",
+      "b": "60",
+      "c": "75",
+      "s": "180"
+     }
+    ]
+   },
+   "materials": "string that does not stretch, 10 cm longer than {s} cm, a measuring tape, a pen or tape for marks, a sheet of paper; three small heavy things, for example books",
+   "setup": "mark a string at 0, {a}, {b} cm after that, and {c} cm after that: {s} cm in all; the first and the last mark will lie on each other",
+   "ask": "which corner will be the right angle? say it before you lay the string | lay the string on the floor as a triangle with its corners at the marks; pull it straight | test the corner with a sheet of paper | show with squares why it must be a right angle | which sentence did you use, the theorem or its converse? | now make the {c} cm side 5 cm longer and keep the other two: what happens to the corner? say first, then lay it",
+   "watch": [
+    {
+     "see": "the corner of the paper does not fit:",
+     "means": "a mark is off, or the string sags",
+     "next": "measure each side again while it is pulled"
+    },
+    {
+     "see": "the right angle is looked for at the longest side:",
+     "means": "it is across from it, between {a} and {b}",
+     "next": "touch the longest side, then the corner that is not on it"
+    },
+    {
+     "see": "the theorem is named:",
+     "means": "you began with three lengths and got an angle: that is the converse",
+     "next": "what did you know first?"
+    },
+    {
+     "see": "the wider corner is told before it is laid:",
+     "means": "you can use the test for obtuse triangles too",
+     "next": "what would a shorter side do?"
+    }
+   ],
+   "safety": "lay the string flat on the floor and pick it up when you finish, so that nobody trips; never put it around a neck"
+  }
+ ],
+ "left_out": {
+  "finding the third side": "pythagorean-theorem",
+  "which lengths make a triangle at all": "triangle-inequality"
+ },
+ "sources": [
+  "https://www.scielo.br/j/bolema/a/wd97pKjzkcD66Nm6vSF9pwC/?lang=en"
+ ],
+ "lines": {
+  "kin": "Three lengths are given. What do they make? Compare first, then square. Tap one. Then tap the check mark.",
+  "kin.right": "The squares of the two shorter sides add up exactly to the square of the longest.",
+  "kin.acute": "The squares of the two shorter sides give more than the square of the longest.",
+  "kin.obtuse": "They make a triangle, and the two smaller squares give less than the largest.",
+  "kin.none": "The two shorter lengths together are not longer than the longest.",
+  "kin.w1": "81 + 144 = 225, and 15² = 225.",
+  "kin.w2": "64 + 225 = 289, and 17² = 289.",
+  "kin.w3": "49 + 576 = 625, and 25² = 625.",
+  "kin.w4": "400 + 441 = 841, and 29² = 841.",
+  "kin.w5": "144 + 256 = 400, and 20² = 400.",
+  "kin.w6": "100 + 576 = 676, and 26² = 676.",
+  "kin.w7": "225 + 400 = 625, and 25² = 625.",
+  "kin.w8": "2.25 + 4 = 6.25, and 2.5² = 6.25.",
+  "kin.w9": "16 + 25 = 41, and 6² = 36.",
+  "kin.w10": "49 + 64 = 113, and 9² = 81.",
+  "kin.w11": "25 + 25 = 50, and 5² = 25.",
+  "kin.w12": "36 + 49 = 85, and 9² = 81.",
+  "kin.w13": "100 + 100 = 200, and 13² = 169.",
+  "kin.w14": "144 + 324 = 468, and 20² = 400.",
+  "kin.w15": "64 + 81 = 145, and 12² = 144.",
+  "kin.w16": "121 + 169 = 290, and 16² = 256.",
+  "kin.w17": "16 + 25 = 41, and 7² = 49.",
+  "kin.w18": "4 + 9 = 13, and 4² = 16.",
+  "kin.w19": "25 + 36 = 61, and 9² = 81.",
+  "kin.w20": "36 + 64 = 100, and 11² = 121.",
+  "kin.w21": "9 + 36 = 45, and 7² = 49.",
+  "kin.w22": "49 + 100 = 149, and 15² = 225.",
+  "kin.w23": "25 + 25 = 50, and 9² = 81.",
+  "kin.w24": "100 + 144 = 244, and 18² = 324.",
+  "kin.w25": "1 + 2 = 3, and that is not more than 3.",
+  "kin.w26": "3 + 4 = 7, and that is not more than 8.",
+  "kin.w27": "5 + 5 = 10, and that is not more than 10.",
+  "kin.w28": "2 + 6 = 8, and that is not more than 9.",
+  "kin.w29": "4 + 7 = 11, and that is not more than 12.",
+  "kin.w30": "6 + 8 = 14, and that is not more than 14.",
+  "kin.w31": "1 + 1 = 2, and that is not more than 5.",
+  "kin.w32": "10 + 11 = 21, and that is not more than 23.",
+  "cnv.i1": "What follows, and from which sentence? Tap one. Then tap the check mark.",
+  "cnv.i1.why": "81 + 1,600 = 1,681 = 41². You go from the sides to the angle.",
+  "cnv.i2": "Which sentence gives the third side? Tap one. Then tap the check mark.",
+  "cnv.i2.why": "You go from the right angle to the sides: 41.",
+  "cnv.i3": "Across from which side is the right angle? Tap one. Then tap the check mark.",
+  "cnv.i3.why": "The largest angle is across from the longest side.",
+  "cnv.i4": "Which sum do you test? Tap one. Then tap the check mark.",
+  "cnv.i4.why": "The longest side stands alone, wherever it is written.",
+  "cnv.i5": "What do you know about its largest angle? Tap one. Then tap the check mark.",
+  "cnv.i5.why": "49 + 81 = 130, less than 144.",
+  "cnv.i6": "What do you know about its largest angle? Tap one. Then tap the check mark.",
+  "cnv.i6.why": "64 + 81 = 145, more than 121.",
+  "cnv.i7": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "cnv.i7.why": "√3 is about 1.7, so 2 is the longest side: 1 + 3 = 4.",
+  "cnv.i8": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "cnv.i8.why": "25 + 49 = 74.",
+  "cnv.i9": "How long is the third side? Tap one. Then tap the check mark.",
+  "cnv.i9.why": "The side across from a smaller angle is shorter.",
+  "cnv.i10": "What do you know about the angle between 6 and 8? Tap one. Then tap the check mark.",
+  "cnv.i10.why": "With 90° the third side would be 10. A longer side needs a wider angle.",
+  "cnv.i11": "Are its corners right angles? Tap one. Then tap the check mark.",
+  "cnv.i11.why": "√(8,100 + 40,000) is about 219.32.",
+  "cnv.i12": "What is true of the corner across from it? Tap one. Then tap the check mark.",
+  "cnv.i12.why": "900 + 1,600 = 2,500, less than 2,601 = 51².",
+  "cnv.i13": "What happens to its right angle? Tap one. Then tap the check mark.",
+  "cnv.i13.why": "21² + 28² = 441 + 784 = 1,225 = 35².",
+  "cnv.i14": "What is the new triangle? Tap one. Then tap the check mark.",
+  "cnv.i14.why": "4, 5, 6: 16 + 25 = 41, more than 36.",
+  "cnv.i15": "What is the triangle? Tap one. Then tap the check mark.",
+  "cnv.i15.why": "The longest side is longer than it would be with a right angle.",
+  "cnv.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "cnv.i16.why": "3² + 4² = 25 = 5².",
+  "cnv.i17": "Is a² + b² < c² enough to call it obtuse? Tap one. Then tap the check mark.",
+  "cnv.i17.why": "1 + 2 is less than 5.",
+  "cnv.i18": "What is its converse? Tap one. Then tap the check mark.",
+  "cnv.i18.why": "The two parts change places. This converse is not true: someone may have washed the street.",
+  "cnv.i19": "What do you know about its converse? Tap one. Then tap the check mark.",
+  "cnv.i19.why": "For the Pythagorean theorem the converse is true, and it has its own proof.",
+  "cnv.i20": "What is built next? Tap one. Then tap the check mark.",
+  "cnv.i20.why": "A right angle can always be drawn. The new triangle is then compared with T.",
+  "cnv.i21": "How long is the hypotenuse of the new triangle, and why? Tap one. Then tap the check mark.",
+  "cnv.i21.why": "Its square is a² + b², and that is c².",
+  "cnv.i22": "Which test shows that they are congruent? Tap one. Then tap the check mark.",
+  "cnv.i22.why": "So T has a right angle too. SAS would need the angle that is still to be shown.",
+  "cnv.i23": "Is the converse proved? Tap one. Then tap the check mark.",
+  "cnv.i23.why": "The proof with the second triangle covers all cases.",
+  "cnv.i24": "How large is its area? Tap one. Then tap the check mark.",
+  "cnv.i24.why": "100 + 576 = 676 = 26². So 10 and 24 are the legs.",
+  "cnv.i25": "Where is the right angle? Tap one. Then tap the check mark.",
+  "cnv.i25.why": "AB is the longest side, and C lies across from it.",
+  "cnv.i26": "Is there a right angle at B? Tap one. Then tap the check mark.",
+  "cnv.i26.why": "AB² = 16 + 4, BC² = 1 + 4, AC² = 9 + 16.",
+  "cnv.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i27.why": "221 is less than 225, so it is obtuse, though only a little.",
+  "cnv.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i28.why": "17 is the longest: 64 + 225 = 289 = 17². It is right.",
+  "cnv.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cnv.i29.why": "More means acute.",
+  "cnv.i30": "What was forgotten? Tap one. Then tap the check mark.",
+  "cnv.i30.why": "4 + 4 = 8 is shorter than 9."
+ }
+}

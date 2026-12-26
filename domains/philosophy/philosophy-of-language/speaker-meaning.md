@@ -20,59 +20,98 @@ status: validated
 # Speaker Meaning vs. Sentence Meaning
 
 ## Core Idea
-Speaker meaning is what a speaker intends to communicate by an utterance—distinct from sentence meaning, which is determined by language conventions. When I say 'That's brilliant!' about a student's obviously wrong answer, my speaker meaning is critical disapproval, though the sentence literally expresses approval. Speaker meaning explains irony, metaphor, indirect speech acts, and how context shapes interpretation.
+“It is cold in here” says something about the room. If Grandma says it to you, sitting by the open window, she means: please shut it. What the words say is one thing, and what the speaker means by them is another. The two can be the same, or opposite, as in irony. A sneeze shows something too, but nobody means anything by it.
 
 ## How It's Best Learned
-Consider cases where speaker meaning diverges sharply from sentence meaning (irony, sarcasm, indirect requests) and ask what determines what the speaker means. Then investigate whether speaker meaning should be incorporated into semantic theories or kept separate.
+1. Write one sentence, such as “You are early today.”
+
+2. Write what the words say.
+
+3. Invent three scenes. In them, somebody means just that, means the opposite, or wants something done.
+
+4. For each, write the clue by which the listener finds out.
+
+5. Look for three things that show something without anybody meaning anything: clouds, tracks, a yawn.
+
+6. Look for a gesture that somebody does mean, and say what makes the difference.
+
+If you get stuck, ask what the speaker wants the listener to notice. Work alone, or talk it through with a partner.
 
 ## Common Misconceptions
-Speaker meaning is just what I happen to be thinking—Grice argued it involves complex intentions about the hearer's recognition of one's intentions. Speaker meaning determines sentence meaning—most semanticists argue the reverse.
+- “What I mean is whatever I happen to think.” To mean something is to want another person to notice it.
+- “If the words are clear, the meaning is clear.” At the eye doctor’s, “Can you read the bottom line?” is a real question.
+- “In irony the words change their meaning.” The words keep theirs. The speaker uses them to say the reverse.
+- “Smoke means fire, so smoke tells us something as people do.” Smoke is a sign, and no one speaks through it.
+- “A false trail is a kind of message.” It works only if nobody notices who laid it. A message wants to be noticed.
 
 ## Questions
 
 ```yaml
-- question: "Someone standing by an open window says, 'It's cold in here.' The room temperature is actually 65°F. What is the speaker meaning of the utterance?"
+- question: "Grandma, in her shawl, says to Omar, who sits beside the open window: “It is cold in here.” What does she most likely mean?"
   type: multiple-choice
   options:
-    - "A sincere report that the room temperature is below comfortable levels"
-    - "An indirect request to close the window, using a statement about temperature"
-    - "A false statement, since 65°F is not objectively cold"
-    - "An expression of emotional discomfort unrelated to the window"
+    - "The thermometer shows a low number."
+    - "Omar should please shut the window."
+    - "She likes cold rooms."
+    - "Winter has begun."
   answer: 1
-  explanation: "The sentence meaning of 'It's cold in here' is a statement about the temperature. But in context — standing next to an open window — the speaker meaning is almost certainly an indirect speech act: a request to close the window. The speaker intends the hearer to recognize this and act accordingly. This illustrates why speaker meaning and sentence meaning must be tracked separately: the same sentence can serve completely different communicative functions depending on context and the speaker's intentions. Option A is what you would get if you only paid attention to sentence meaning."
+  explanation: "The words are about the room. But Omar can shut the window, and she says it to him. The others would fit another scene."
 
-- question: "When someone says 'Yeah, right' sarcastically after a friend's implausible excuse, Grice's account explains that the irony works because:"
+- question: "The soup boils over for the second time, and Dad says: “Well done.” How does the family know that he means the opposite?"
   type: multiple-choice
   options:
-    - "The words have developed a new conventional meaning in casual speech that is opposite to the literal meaning"
-    - "The speaker intends to communicate the opposite of the sentence meaning, and relies on the hearer recognizing this intention"
-    - "Irony is a failure of communication where the speaker's intentions are hidden from the hearer"
-    - "The sentence meaning and speaker meaning happen to coincide in ironic utterances"
+    - "“Well done” has got a new meaning in the dictionary since last week."
+    - "Everybody sees the mess, and Dad wants them to see that he sees it."
+    - "Dad always means the exact opposite of what he says, about anything."
+    - "Nobody at all can know it, so they can only make a guess about it."
   answer: 1
-  explanation: "On the Gricean account, irony is not a matter of new word meanings — 'Yeah, right' still has its literal meaning. Irony works through a layered structure of intentions: the speaker means the opposite of what the words say, intends the hearer to recognize this, and intends that recognition itself to produce the communicative effect (conveying disbelief or mockery). The key is that both parties are aware of the gap between sentence meaning and speaker meaning. Strip away that mutual recognition, and irony would be misunderstood as sincere agreement."
+  explanation: "The words keep their meaning. They fit so badly that the listeners look for another one, and Dad counts on that."
 
-- question: "Speaker meaning can be the complete opposite of sentence meaning, as in irony."
+- question: "A speaker can mean the opposite of what the words say."
   type: true-false
   answer: true
-  explanation: "This is one of the most striking demonstrations of the sentence meaning / speaker meaning gap. When someone says 'That's just brilliant!' about an obviously terrible idea, the sentence meaning expresses genuine approval; the speaker meaning is critical disapproval. Both are real — the irony works precisely because the hearer can track both levels simultaneously. This shows that speaker meaning is not constrained to be a subset of or extension of sentence meaning; it can diverge radically, even being the logical opposite."
+  explanation: "This is irony: “Lovely weather,” in a downpour. It works when the listener can see that the words do not fit."
 
-- question: "Speaker meaning is simply whatever the speaker is currently thinking or feeling at the moment of utterance."
+- question: "Whoever sneezes has told the others: “I have a cold.”"
   type: true-false
   answer: false
-  explanation: "Grice argued that speaker meaning is not merely a psychological state — it has a specific structure. To mean something, the speaker must (1) intend to produce an effect in the hearer, (2) intend the hearer to recognize that intention, and (3) intend that recognition to play a role in producing the effect. This layered intentionality is what distinguishes genuine communication from accidental signaling. If I sneeze and you infer I am sick, my sneezing doesn't mean 'I am sick' in the speaker-meaning sense — there was no intention structured around your recognition. Speaker meaning requires communicative intent, not just any mental content."
+  explanation: "The others can learn it from the sneeze. But the sneezer did not sneeze in order to let them know. To tell something, one must want it to be noticed."
 
-- question: "Why, according to Grice's account, is speaker meaning not simply 'whatever the speaker has in mind'? What makes it a specifically communicative kind of meaning?"
+- question: "A driver flashes her headlights at you. A thief lays a false trail. Both want you to believe something. What is the difference?"
   type: short-answer
-  answer: "Speaker meaning, on Grice's account, requires a specific structure of intentions: the speaker must intend to produce an effect in the hearer by means of the hearer's recognition of that very intention. This reflexive, mutual-recognition structure is what distinguishes genuine communication from accidental information transfer. A sneeze can convey that someone is sick, but the sneezer doesn't mean 'I am sick' — there was no intention structured around the hearer's recognition. Speaker meaning is essentially social and public, not just internal."
-  explanation: "The Gricean analysis matters because it explains how communication can be intentional and yet also non-deceptive even when speaker meaning diverges from sentence meaning. It also has implications for the semantics/pragmatics boundary: if speaker meaning requires this complex intentional structure, then pragmatic interpretation is a sophisticated inferential process, not just 'reading minds.' The account also explains why successful irony, metaphor, and indirect speech acts require a cooperative audience — hearers must be trying to figure out what the speaker means, not just decoding word meanings."
+  answer: "The driver wants you to notice that she wants to tell you something. The thief wants you not to notice."
+  explanation: "Grice says: to mean something, one wants the other to see this very wish, and the seeing helps. A hidden plan is therefore no message."
 ```
 
 ## Explainer
 
-You've already studied Gricean conversational implicature — the mechanism by which speakers convey more than what their words literally say by exploiting cooperative principles. Speaker meaning is the broader concept that implicature is a special case of: the full content of what a speaker *intends to communicate* by an utterance, which can diverge substantially from what the sentence conventionally means. Understanding this distinction requires recognizing that there are two separate questions about any utterance — what does the sentence mean, and what did the speaker mean by it?
+Here are two scenes with the same sentence. Leo reads the thermometer aloud: “It is cold in here.” The group writes it down. In the living room, Grandma says it to Omar, who sits beside the open window.
 
-**Sentence meaning** (also called semantic meaning or literal meaning) is determined by linguistic conventions — the systematic rules of the language that assign content to words and grammatical structures. "It's cold in here" has a fixed semantic content: a statement about the temperature of the room. **Speaker meaning** is what the speaker intends to communicate by producing that sentence in a particular context. If I say "It's cold in here" while standing next to a window you left open, my speaker meaning is probably a request to close the window — not a meteorological report. The sentence means one thing; I mean something else. Both are real, and understanding the utterance requires tracking both.
+The words mean the same both times. That is sentence meaning, which comes from the rules of the language. Leo means just that. Grandma means: please shut the window. That is speaker meaning, what this person wants to get across now.
 
-Grice's great contribution was to explain speaker meaning *without* making it arbitrary or mysterious. Speaker meaning, he argued, involves a layered structure of **intentions**: the speaker intends to produce a certain effect in the hearer (say, belief or action); the speaker intends the hearer to *recognize* that intention; and the speaker intends the recognition itself to play a role in producing the effect. This is why speaker meaning isn't just "whatever I'm thinking" — it's a communicative act structured around mutual recognition. When I say something ironically, I mean the opposite of what the words say, but I rely on you recognizing that I intend you to recognize the irony. Strip away that layered intentionality, and irony collapses into sincere assertion.
+The two can go together in four ways.
 
-The speaker meaning / sentence meaning distinction is central to explaining a wide range of phenomena: **irony** (speaker means the opposite of sentence meaning), **metaphor** ("You are the sunshine of my life" has sentence meaning about solar radiation; speaker meaning about emotional warmth), **indirect speech acts** ("Can you pass the salt?" is literally a yes/no question about ability; speaker meaning is a request), and **conversational implicature** (what is communicated beyond what is said, via the cooperative maxims). A key theoretical question divides the field: should these speaker-meaning phenomena be handled *within* semantic theory (expanding what sentences conventionally express) or *outside* it, in a separate pragmatic theory? Most contemporary approaches maintain the semantic/pragmatic distinction, treating sentence meaning as input and speaker meaning as pragmatic output — but the boundary remains contested, and how you draw it has consequences for almost every area of the philosophy of language.
+- They are the same.
+- They are opposite, which is irony: “Lovely weather,” in the rain.
+- The words are a picture, which is metaphor: “His room is a jungle.”
+- More is meant than the words say, as with Grandma.
+
+But what is it to mean something? The philosopher H. P. Grice asked this in 1957.
+
+Here is one example from start to end.
+
+First, at night a driver comes toward you and flashes her headlights.
+
+Second, the driver wants you to know that yours are off.
+
+Third, the driver wants you to notice this wish to tell you something.
+
+Fourth, because you notice it, you get the idea: my lights!
+
+Fifth, all the points are there, so the driver means something, without a word.
+
+Compare a sneeze. It shows that Leo has a cold, but Leo did not sneeze to tell you. Or take a false trail. A thief wants you to believe something, but you must not notice the wish.
+
+So not everything that shows something is said by somebody.
+
+How do listeners find out what is meant? They look at who is speaking, where, and what everybody can see. When this goes wrong, asking helps: “How do you mean that?”

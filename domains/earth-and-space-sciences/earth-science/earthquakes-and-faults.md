@@ -25,28 +25,38 @@ status: validated
 # Earthquakes and Faults
 
 ## Core Idea
-Earthquakes happen when rocks along a fault (a crack in Earth's crust) suddenly slip and release built-up stress energy. Tectonic plates push, pull, and grind against each other, building up stress in the rocks at their boundaries. When the stress exceeds the friction holding the rocks in place, the rocks snap and shift, sending vibrations called seismic waves through the ground. The point underground where the slip starts is the focus (or hypocenter); the point on the surface directly above it is the epicenter. Earthquake strength is measured on the magnitude scale — each whole number increase represents roughly 32 times more energy released.
+The rock on both sides of a crack, called a fault, is pushed but stuck. It bends until it slips. Then the stored energy runs off as waves, and the ground shakes. The point in the ground where it starts is the focus. The point above it on the surface is the epicenter. Magnitude is one number for the whole quake, but how hard it shakes depends on where you are.
 
 ## How It's Best Learned
-Use two rough bricks pressed together to model fault friction — push them sideways against each other until they suddenly slip, demonstrating how stress builds up gradually and releases suddenly. A Slinky can demonstrate P-waves (push-pull compression) and S-waves (side-to-side shaking). Show earthquake maps and let students see that epicenters cluster along plate boundaries. Discussing preparedness (drop, cover, hold on) makes the topic personally relevant.
+1. Clap once and think of lightning and thunder: the faster one reaches you first.
+
+2. Two kinds of waves run from a quake. P is fast and S is slower. The gap between them grows with distance.
+
+3. Count the seconds between them and multiply by 8. That gives the distance in kilometers, roughly.
+
+4. On squared paper, draw a circle that big around the station, with 1 cm for 20 km.
+
+5. Do this for three stations and find where the circles meet.
+
+If you are stuck, remember: one station tells how far, never in which direction.
+
+Last, find a sturdy table and practice drop, cover, hold on. You can do all of this alone or with a partner.
 
 ## Common Misconceptions
-- Earthquakes only happen along the San Andreas Fault or in California. Earthquakes occur along all plate boundaries worldwide, and some occur far from boundaries (intraplate earthquakes).
-- The ground opens up into huge cracks that swallow people. While surface ruptures occur, the dramatic chasms shown in movies are fictional.
-- A "big one" earthquake can be predicted to the day. Scientists can identify high-risk areas but cannot predict exactly when an earthquake will strike.
+- “A 7 is a bit more than a 5.” It has 100 times the swing and about 1,000 times the energy.
+- When someone says “In my town the magnitude was higher”, they mean the shaking. The magnitude is one for all.
+- “Scientists know the day.” Nobody does. They give chances over years.
+- “The ground opens up.” The sides of a fault slide past each other.
+- “Run outside.” Stay inside: drop, cover, hold on.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between an earthquake's focus and its epicenter?"
+- question: "A quake starts 12 km below a village. Where is the epicenter?"
   type: multiple-choice
-  options:
-    - "They are the same thing — both refer to where the earthquake happens"
-    - "The focus is the point underground where the rock first slips; the epicenter is the point on the surface directly above the focus"
-    - "The epicenter is underground; the focus is on the surface"
-    - "The focus is where the earthquake is strongest; the epicenter is where it is weakest"
+  options: ["12 km down in the rock below the village", "in the village, on the surface", "wherever the damage is worst", "at the nearest station"]
   answer: 1
-  explanation: "The focus (or hypocenter) is the actual point within the Earth where the fault rupture begins. The epicenter is the point on the Earth's surface directly above the focus. The focus can be shallow (a few kilometers deep) or deep (up to about 700 km), and this depth affects how the earthquake is felt at the surface."
+  explanation: "The focus lies in the ground, where the slip begins. The epicenter is the point on the surface above it."
 
 - question: "If earthquake A has a magnitude of 5 and earthquake B has a magnitude of 7, earthquake B released about how many times more energy?"
   type: multiple-choice
@@ -65,10 +75,24 @@ Use two rough bricks pressed together to model fault friction — push them side
 ```
 
 ## Explainer
-Earth's tectonic plates are always moving, but the rocks at plate boundaries do not slide smoothly. Instead, friction locks the rocks together even as the plates push, pull, or grind. Stress builds up in the rock — slowly, steadily, sometimes over decades or centuries. Eventually, the stress overcomes the friction, and the rocks suddenly snap and shift along a crack called a **fault**. That sudden release of energy is an **earthquake**.
+A phone buzzes: “Earthquake! Drop, cover, hold on.” Ten seconds later the lamps swing. How could the phone know?
 
-Think of it like bending a stick. You apply more and more force, and the stick resists. Then it snaps. The snap is sudden and releases all the energy you put in as vibrations — you feel it in your hands. Faults work the same way, just on a much larger scale. The energy released when rocks snap along a fault travels outward as **seismic waves** — vibrations that shake the ground. There are two main types: **P-waves** (primary waves) compress and expand the rock like an accordion and travel fastest; **S-waves** (secondary waves) shake the rock side to side and arrive after the P-waves. This is why you often feel an earthquake in two stages — a quick jolt followed by stronger shaking.
+A fault is a crack in the rock along which the two sides can move. Friction, the grip between them, holds them stuck while they are pushed. The rock bends. Then it slips, and the stored energy runs off as waves.
 
-The point underground where the fault first slips is called the **focus** (or hypocenter). The point on the surface directly above it is the **epicenter** — this is the location you see reported on the news. Shallow-focus earthquakes (less than 70 km deep) tend to cause more surface damage because the energy has less distance to travel.
+Two kinds matter here. The P wave is fast and mostly weak. The S wave is slower and stronger. A message sent from a station near the start runs faster than both.
 
-Earthquake strength is measured on a **magnitude scale** that is logarithmic — each whole number represents roughly 32 times more energy. A magnitude 6 earthquake releases about 32 times more energy than a magnitude 5, and a magnitude 7 releases about 32 times more than a 6 (roughly 1,000 times more than a 5). This is why the difference between a magnitude 5 earthquake (noticeable but rarely damaging) and a magnitude 7 (potentially catastrophic) is so dramatic — it is not just "two points bigger," it is a thousand times more energy. Understanding faults and earthquakes is essential because we cannot stop them from happening — but we can build structures that resist shaking and prepare communities to respond effectively.
+The gap between P and S also shows how far away a quake was. As a rough rule, each second stands for 8 km.
+
+1. At station A, P arrives at 10:00:05 and S at 10:00:15. The gap is 10 seconds.
+2. 10 × 8 = 80 km.
+3. Draw a circle of 80 km around station A.
+4. Do the same for stations B and C.
+5. Where all three meet lies the epicenter, the point on the surface above the start.
+
+How big was it? The magnitude says. One step is 10 times the swing on the record and about 32 times the energy. From 5 to 7 is 32 × 32, about 1,000 times.
+
+How hard it shook where you are is another matter. That depends on distance, the ground and the buildings.
+
+Can quakes be predicted? No: nobody can tell the day, place and size. But chances can be given. Near San Francisco, the chance of 6.7 or more was put at 72 % in 30 years.
+
+So people build strong houses and practice. Inside, stay inside: drop, cover and hold on. Outside, move into the open.

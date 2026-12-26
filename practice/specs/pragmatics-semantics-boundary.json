@@ -1,0 +1,898 @@
+{
+ "topic": "pragmatics-semantics-boundary",
+ "learner": "self",
+ "understand": {
+  "q": "how much of a message do the words carry, and how much does the situation add?",
+  "sem": "semantics studies what words and sentences mean by themselves",
+  "prag": "pragmatics studies what people do and tell with them in a situation",
+  "test": "the slip test: what could a finder know who knows only the language?",
+  "steps": "three steps: the words; the situation fills gaps (who, where, which, compared with what); one concludes further things (why does the speaker say this here?)",
+  "border": "where the border runs is contested: some keep “what is said” close to the words, others hold that the situation helps to make it",
+  "twin": "context-dependence-utterance goes deeper into the gaps, grice-conversational-implicature into the conclusions; this page asks where the one stops and the other begins"
+ },
+ "can": {
+  "slip": {
+   "claim": "recognize",
+   "does": "tells what the bare words say, rule out and leave open"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "says by which step a piece of information arrived"
+  },
+  "finders": {
+   "claim": "transfer",
+   "does": "compares two finders of the same slip"
+  },
+  "border": {
+   "claim": "produce",
+   "does": "states both sides of a case at the border"
+  }
+ },
+ "errors": {
+  "reads-it-out-of-the-words": {
+   "looks": "reads it out of the words",
+   "suggests": "you pictured a scene at once, and there it was so",
+   "next": "ask: could the slip be true and the claim false?"
+  },
+  "thinks-the-words-rule-it-out": {
+   "looks": "says that the words rule it out",
+   "suggests": "the claim does not sound like the slip",
+   "next": "try to think of a case in which both are true"
+  },
+  "thinks-the-words-leave-it-open": {
+   "looks": "says that the words leave it open",
+   "suggests": "the claim is not there word for word",
+   "next": "go through what each word brings with it"
+  },
+  "credits-the-words": {
+   "looks": "credits the words alone",
+   "suggests": "you understood it at once, without noticing a step",
+   "next": "ask: would the finder of a slip know it too?"
+  },
+  "credits-the-filling": {
+   "looks": "credits the filling of a gap",
+   "suggests": "the scene did help",
+   "next": "ask: was the sentence a full claim before?"
+  },
+  "credits-the-conclusion": {
+   "looks": "credits a conclusion",
+   "suggests": "you had to think for a moment",
+   "next": "ask: did I need to know why the speaker says it, or only what it speaks about?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-slip-of-paper",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slp",
+    "groups": {
+     "y": "the words say so: it must be true if the sentence is true",
+     "n": "the words rule it out",
+     "o": "the words leave it open"
+    },
+    "items": [
+     {
+      "t": "Slip: “Rosa has three brothers.”\nClaim: Rosa is not an only child.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The widow in the mill sold her cow.”\nClaim: The woman had been married.",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Leo ate a peach in the kitchen.”\nClaim: Leo ate something.",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Both twins can swim.”\nClaim: Neither of the twins is unable to swim.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “It snowed the whole night.”\nClaim: It snowed at midnight, or whenever the middle of that night was.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Kai has sold his boat to Mr. Lund.”\nClaim: Mr. Lund has bought a boat.",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The square window is broken.”\nClaim: The window that is broken has four corners.",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Nobody but Tess had a key.”\nClaim: Tess had a key.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The bridge is higher than the tower.”\nClaim: The tower is lower than the bridge.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “He woke up at five.”\nClaim: He had been asleep before.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “All seven bells rang.”\nClaim: The third bell rang.",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "n": "thinks-the-words-rule-it-out",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The box is empty.”\nClaim: There are two apples in the box.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Mia is the oldest of the four.”\nClaim: One of the four is older than Mia.",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “My uncle has never left the island.”\nClaim: The uncle was on the mainland last year.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Exactly ten people came.”\nClaim: Twelve people came.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The door is locked.”\nClaim: Anyone can push the door open.",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Ivo is a bachelor.”\nClaim: Ivo has a wife.",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The race is on the first Monday in May.”\nClaim: The race is on May 9.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “No bird in this wood is green.”\nClaim: In this wood lives a green woodpecker.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Omar arrived before Ina.”\nClaim: Ina was there first.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “The soup is cold through and through.”\nClaim: In the middle the soup is still hot.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “Only the left lamp works.”\nClaim: The right lamp works too.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "o": "thinks-the-words-leave-it-open"
+      }
+     },
+     {
+      "t": "Slip: “It is getting late.”\nClaim: The guests are to go home.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “There is a dog in the yard.”\nClaim: The writer warns of the dog.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “Kim is not bad at chess.”\nClaim: Kim is one of the best.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “I have eaten.”\nClaim: The writer ate today.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “Ben and Lu have married.”\nClaim: They have married each other.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “She put on her shoes and ran out.”\nClaim: The house was on fire.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “The bank is closed.”\nClaim: You can get no money there.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “What a day!”\nClaim: The day was a bad one.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “Your room is a real palace.”\nClaim: The room is large.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “He is ready.”\nClaim: He is dressed for the trip.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     },
+     {
+      "t": "Slip: “Some of the eggs are brown.”\nClaim: There are white ones among them.",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "y": "reads-it-out-of-the-words",
+       "n": "thinks-the-words-rule-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-steps-to-the-message",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stp",
+    "groups": {
+     "w": "by the words alone",
+     "f": "the situation fills a gap in the sentence",
+     "b": "you conclude it, going beyond the sentence"
+    },
+    "items": [
+     {
+      "t": "Kai: “My aunt has two parrots.” You learn: HIS AUNT HAS MORE THAN ONE BIRD.",
+      "g": "w",
+      "w": "r1",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Mia: “The lake froze in the night.” You learn: THERE WAS ICE ON THE LAKE THAT NIGHT.",
+      "g": "w",
+      "w": "r2",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "The guide: “This tower is taller than that one.” You learn: THE TWO ARE NOT EQUALLY TALL.",
+      "g": "w",
+      "w": "r3",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Ada: “I found the ring that I lost in May.” You learn: SHE ONCE LOST A RING.",
+      "g": "w",
+      "w": "r4",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Leo: “None of the lamps is on.” You learn: THE LAMP ON THE DESK IS NOT ON, IF IT IS ONE OF THEM.",
+      "g": "w",
+      "w": "r5",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Rosa: “I walked here.” You learn: SHE DID NOT COME BY CAR.",
+      "g": "w",
+      "w": "r6",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Tom: “My grandmother is a retired pilot.” You learn: SHE NO LONGER WORKS AS A PILOT.",
+      "g": "w",
+      "w": "r7",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Nia: “We painted every wall blue.” You learn: NO WALL WAS LEFT WHITE.",
+      "g": "w",
+      "w": "r8",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Ravi: “The twins were born on a Sunday.” You learn: THEY HAVE THE SAME WEEKDAY OF BIRTH.",
+      "g": "w",
+      "w": "r9",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Ina: “I have stopped biting my nails.” You learn: SHE USED TO BITE THEM.",
+      "g": "w",
+      "w": "r10",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Hugo: “Half of the twelve eggs broke.” You learn: SIX BROKE.",
+      "g": "w",
+      "w": "r11",
+      "e": {
+       "f": "credits-the-filling",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "On the phone from Oslo: “It is raining here.” You learn: IT IS RAINING IN OSLO.",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "At the edge of the pool: “I am ready.” You learn: SHE IS READY TO JUMP.",
+      "g": "f",
+      "w": "r13",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Everybody has looked at the red bike: “It is too small.” You learn: THE RED BIKE IS TOO SMALL.",
+      "g": "f",
+      "w": "r14",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "The teacher counts her class on the bus: “They are all here.” You learn: ALL OF THE CLASS ARE THERE.",
+      "g": "f",
+      "w": "r15",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "On the river bank with a fishing rod: “I will sit on the bank.” You learn: HE MEANS THE EDGE OF THE RIVER.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "At the basketball club: “Jo is short.” You learn: JO IS SHORT FOR A PLAYER.",
+      "g": "f",
+      "w": "r17",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "Two hikers at the crossroads, one of them points: “That way.” You learn: THE PATH TO THE LEFT.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "At the ticket desk: “Two, please.” You learn: SHE WANTS TWO TICKETS.",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "“Did Kim call?” “She did.” You learn: KIM CALLED.",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "In front of the oven: “Ten more minutes.” You learn: THE BREAD NEEDS TEN MORE MINUTES.",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "“Lu told Ina that she had won.” They are talking of Ina's race. You learn: INA HAD WON.",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "w": "credits-the-words",
+       "b": "credits-the-conclusion"
+      }
+     },
+     {
+      "t": "“Are you coming to the movies?” “I have to get up at five.” You learn: SHE IS NOT COMING.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Is the new restaurant good?” “The napkins are pretty.” You learn: HE DID NOT LIKE THE FOOD.",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "Dad looks at the full trash can and then at Ben: “The can is full.” You learn: BEN SHOULD TAKE IT OUT.",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Where is the cheese?” “The dog looks very happy.” You learn: THE DOG MAY HAVE EATEN IT.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Do you like my hat?” “It must keep you very warm.” You learn: SHE DOES NOT FIND IT PRETTY.",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "In a letter of recommendation: “Mr. Hale was always on time.” Nothing else is said. You learn: THE WRITER DOES NOT THINK MUCH OF HIS WORK.",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Can we still catch the bus?” “It is a fast run downhill.” You learn: THERE IS A CHANCE IF WE RUN.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Who ate the plums?” “I do not like plums.” You learn: SHE SAYS THAT SHE DID NOT DO IT.",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“How old is your brother?” “Old enough to vote.” You learn: SHE WILL NOT TELL THE EXACT AGE, OR DOES NOT KNOW IT.",
+      "g": "b",
+      "w": "r31",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "Grandpa at the window: “In my day we wore a scarf in such weather.” You learn: YOU SHOULD PUT ONE ON.",
+      "g": "b",
+      "w": "r32",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     },
+     {
+      "t": "“Shall I sing something?” “The neighbors are asleep.” You learn: BETTER NOT.",
+      "g": "b",
+      "w": "r33",
+      "e": {
+       "w": "credits-the-words",
+       "f": "credits-the-filling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-slip-two-finders",
+   "can": "finders",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“We are open.”",
+      "x": "slip: some “we” is open, whatever that means\non a shop door: come in, you can buy something"
+     },
+     {
+      "s": "“The last one is for you.”",
+      "x": "slip: something that comes last belongs to somebody\nbeside a cookie jar: eat it, I saved it for you"
+     },
+     {
+      "s": "“He did it again.”",
+      "x": "slip: a male person or animal did something not for the first time\nunder a chewed slipper: the dog has chewed a second one"
+     },
+     {
+      "s": "“Not today.”",
+      "x": "slip: something is not so on a certain day\non the door of the music room: no rehearsal, come another time"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "words on a slip: {s}",
+   "ask": "finder 1 found the slip in the wind and knows only the language | write all that finder 1 can know | finder 2 saw where it had hung; choose the place and write what finder 2 knows | compare: {x} | mark with F what fills a gap (who? where? which?) and with C what is concluded (why does it say so here?) | was there something that you could not mark for sure? write why; the experts argue about such cases too",
+   "watch": [
+    {
+     "see": "finder 1 knows too much",
+     "means": "you have thought of a place already",
+     "next": "cross out everything that needs a who, a where or a when"
+    },
+    {
+     "see": "finder 1 knows nothing at all",
+     "means": "a little is always left",
+     "next": "ask: what would make the slip false?"
+    },
+    {
+     "see": "F and C cannot be told apart",
+     "means": "at some points they can hardly be",
+     "next": "ask: was there a full claim before I added it?"
+    },
+    {
+     "see": "two people mark it in different ways",
+     "means": "that is no accident",
+     "next": "write both reasons, and let both stand"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-border-quarrel",
+   "can": "border",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "“I have eaten.” Said at noon. Is TODAY part of what was said?",
+      "x": "for it: without “today” the answer would not fit\nagainst it: the words fit someone who last ate a week ago"
+     },
+     {
+      "e": "“They married and had a child.” Is IN THIS ORDER part of what was said?",
+      "x": "for it: “and” in a tale sounds like “and then”\nagainst it: “They had a child and married, but I do not know in which order” is no contradiction"
+     },
+     {
+      "e": "“Everybody was at the party.” Is EVERYBODY FROM OUR CLASS part of what was said?",
+      "x": "for it: nobody means all the people in the world\nagainst it: the word “everybody” has no gap that one can see"
+     },
+     {
+      "e": "“It is raining.” Is HERE part of what was said?",
+      "x": "for it: rain without a place cannot be true or false\nagainst it: no word in the sentence stands for a place"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a case at the border: {e}",
+   "ask": "camp 1 wants to keep what is said as close to the words as possible; the rest is concluded | camp 2 holds that the situation already helps to make what is said | write what each camp says about the case, with a reason | compare: {x} | write a second sentence of the same kind and test whether both reasons still hold | what do both camps agree on? | which side do you lean to, and what speaks most against it?",
+   "watch": [
+    {
+     "see": "one camp looks silly to you",
+     "means": "careful people stand in both",
+     "next": "write its reason as if it were yours"
+    },
+    {
+     "see": "you find no second example",
+     "means": "change the verb",
+     "next": "try “I have washed,” “Nobody was there,” “It is dark”"
+    },
+    {
+     "see": "you think that it is only a quarrel about words",
+     "means": "partly it is",
+     "next": "ask: would a judge or a contract care about the difference?"
+    },
+    {
+     "see": "you do not want to decide",
+     "means": "you need not",
+     "next": "write which new example could tip the balance"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which camp is right": "not scored; a card",
+  "“some” and “not all” as an implicature": "grice-conversational-implicature",
+  "names of the camps (minimalists, contextualists)": "one line in the lesson"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/pragmatics/",
+  "https://plato.stanford.edu/entries/implicature/"
+ ],
+ "lines": {
+  "slp": "a sentence stands on a slip of paper that lay on the street. You know nothing else. What do the bare words tell you about the claim?",
+  "slp.y": "whoever writes this and denies the claim contradicts themselves",
+  "slp.n": "the sentence and the claim cannot both be true",
+  "slp.o": "one would have to know who said it, where and to whom",
+  "slp.r1": "with three brothers she cannot be one",
+  "slp.r2": "“widow” holds this in its meaning",
+  "slp.r3": "a peach is something",
+  "slp.r4": "“both” leaves no one out",
+  "slp.r5": "the whole night has its middle in it",
+  "slp.r6": "to sell and to buy are two sides of one deal",
+  "slp.r7": "a square has four corners",
+  "slp.r8": "“nobody but” makes her the exception",
+  "slp.r9": "the same relation, seen from the other end",
+  "slp.r10": "one can only wake up out of sleep",
+  "slp.r11": "seven hold the third",
+  "slp.r12": "with apples in it, it is not empty",
+  "slp.r13": "then she would not be the oldest",
+  "slp.r14": "“never” takes in last year too",
+  "slp.r15": "“exactly” shuts out twelve",
+  "slp.r16": "locked means that pushing is not enough",
+  "slp.r17": "a bachelor is not married",
+  "slp.r18": "the first Monday is on May 7 at the latest",
+  "slp.r19": "a woodpecker is a bird",
+  "slp.r20": "then he would not have been before her",
+  "slp.r21": "“through and through” includes the middle",
+  "slp.r22": "“only” shuts the right one out",
+  "slp.r23": "said to guests, perhaps; the slip does not know any",
+  "slp.r24": "it may be a warning, a joy or a mere report",
+  "slp.r25": "some would mean that; the words do not say it",
+  "slp.r26": "we expect that; the words fit yesterday too",
+  "slp.r27": "it is likely, but there could have been two weddings",
+  "slp.r28": "nothing is said about the reason",
+  "slp.r29": "it could be the bank of a river",
+  "slp.r30": "people say it after good days as well",
+  "slp.r31": "it may be meant in fun",
+  "slp.r32": "ready for what? the slip does not say",
+  "slp.r33": "we often take it so, but the words would fit if all were brown",
+  "stp": "you hear the sentence and learn the thing in capitals. How did it get to you?",
+  "stp.w": "the meanings of the words and the grammar give it",
+  "stp.f": "only with this filling does it become clear what is claimed at all",
+  "stp.b": "the claim is already clear, and you ask why the speaker makes it here",
+  "stp.r1": "two parrots are more than one bird",
+  "stp.r2": "to freeze is to become ice",
+  "stp.r3": "“taller than” holds it",
+  "stp.r4": "it is in the sentence itself",
+  "stp.r5": "“none” takes in each of them",
+  "stp.r6": "to walk is to go on foot",
+  "stp.r7": "“retired” says it",
+  "stp.r8": "“every” leaves none out",
+  "stp.r9": "the sentence says it of both",
+  "stp.r10": "one can only stop what one has been doing",
+  "stp.r11": "the numbers in the sentence give it",
+  "stp.r12": "“Here” gets its place from where the call comes from.",
+  "stp.r13": "ready for something: the pool tells you for what",
+  "stp.r14": "“it” gets its thing from what all are looking at",
+  "stp.r15": "“They” gets its people from the scene: the class that she is counting.",
+  "stp.r16": "“bank” has two meanings, and the scene picks one",
+  "stp.r17": "short compared with whom? the club answers it",
+  "stp.r18": "the finger completes the sentence",
+  "stp.r19": "two of what? the desk tells you",
+  "stp.r20": "“did” takes its content from the question",
+  "stp.r21": "what needs them? the oven tells you",
+  "stp.r22": "“she” could be either; the talk decides",
+  "stp.r23": "the claim about five o'clock is clear; the no is your conclusion",
+  "stp.r24": "he says something small instead of an answer",
+  "stp.r25": "about the can all is clear; why does he say it to Ben?",
+  "stp.r26": "you connect two clear things",
+  "stp.r27": "warm was not the question",
+  "stp.r28": "what is missing makes you wonder",
+  "stp.r29": "you ask what the hill has to do with it",
+  "stp.r30": "she speaks of taste, and you draw the line to the deed",
+  "stp.r31": "why does she say it in this way?",
+  "stp.r32": "his report is clear, and it is aimed at you",
+  "stp.r33": "a fact about the neighbors, and you find the reason for it"
+ }
+}

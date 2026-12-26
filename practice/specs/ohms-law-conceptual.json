@@ -1,0 +1,956 @@
+{
+ "topic": "ohms-law-conceptual",
+ "learner": "self",
+ "understand": {
+  "law": "for many materials current and voltage grow together: voltage = current × resistance",
+  "turn": "current = voltage / resistance; resistance = voltage / current",
+  "who": "the voltage drives, the resistance holds back, the current is the result",
+  "line": "a graph of voltage against current is a straight line through zero; its steepness is the resistance",
+  "limit": "not everything obeys: in a glowing lamp wire or an LED the resistance changes"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "reads the resistance from a table of currents and voltages"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out one of the three, also after a change"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "predicts the current from a change of voltage or resistance"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "decides from a table whether a part obeys Ohm’s law"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim with a sum"
+  }
+ },
+ "errors": {
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "divides-twice": {
+   "looks": "divides twice",
+   "suggests": "only the speed has changed, the frequency has not",
+   "next": "divide once"
+  },
+  "thinks-the-battery-gives-a-fixed-current": {
+   "looks": "keeps the current as it was",
+   "suggests": "a battery keeps its voltage, not its current",
+   "next": "work out voltage / resistance anew"
+  },
+  "lets-resistance-follow-the-voltage": {
+   "looks": "lets the resistance change with the voltage",
+   "suggests": "it belongs to the resistor",
+   "next": "what happens to the current at the same time?"
+  },
+  "forgets-the-thousand": {
+   "looks": "leaves the milliamperes as they are",
+   "suggests": "a milliampere is a thousandth of an ampere",
+   "next": "divide by 1,000 first"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "adds-the-change": {
+   "looks": "adds the change of the voltage to the current",
+   "suggests": "volts and amperes are not the same thing",
+   "next": "find the resistance first"
+  },
+  "oh-as-u": {
+   "looks": "puts it under “it grows”",
+   "suggests": "something is made larger or added",
+   "next": "is it the push or the obstacle that has changed?"
+  },
+  "oh-as-d": {
+   "looks": "puts it under “it shrinks”",
+   "suggests": "something is made smaller or taken away",
+   "next": "is it the push or the obstacle that has changed?"
+  },
+  "oh-as-s": {
+   "looks": "puts it under “it stays the same”",
+   "suggests": "two changes are named, or none seems to matter",
+   "next": "work out voltage / resistance before and after"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steepness-is-resistance",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table",
+     "direct"
+    ]
+   }
+  },
+  {
+   "id": "volts-amperes-ohms",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "2 A",
+      "no": {
+       "6 A": "subtracts-instead",
+       "72 A": "multiplies-instead"
+      },
+      "show": "In a simulator 12 V drive a current through 6 Ω."
+     },
+     {
+      "id": "i2",
+      "a": "0.2 A",
+      "no": {
+       "180 A": "multiplies-instead",
+       "5 A": "divides-the-wrong-way"
+      },
+      "show": "In a simulator 6 V drive a current through 30 Ω."
+     },
+     {
+      "id": "i3",
+      "a": "3 A",
+      "no": {
+       "16 A": "subtracts-instead",
+       "0.33 A": "divides-the-wrong-way"
+      },
+      "show": "In a simulator 24 V drive a current through 8 Ω."
+     },
+     {
+      "id": "i4",
+      "a": "0.25 A",
+      "no": {
+       "400 A": "multiplies-instead",
+       "4 A": "divides-the-wrong-way"
+      },
+      "show": "In a simulator 10 V drive a current through 40 Ω."
+     },
+     {
+      "id": "i5",
+      "a": "10 V",
+      "no": {
+       "40 V": "divides-instead",
+       "1 V": "slips-a-place"
+      },
+      "show": "A current of 0.5 A runs through 20 Ω."
+     },
+     {
+      "id": "i6",
+      "a": "30 V",
+      "no": {
+       "3 V": "slips-a-place",
+       "17 V": "adds-instead"
+      },
+      "show": "A current of 2 A runs through 15 Ω."
+     },
+     {
+      "id": "i7",
+      "a": "6 V",
+      "no": {
+       "0.6 V": "slips-a-place",
+       "600 V": "divides-instead"
+      },
+      "show": "A current of 0.1 A runs through 60 Ω."
+     },
+     {
+      "id": "i8",
+      "a": "9 V",
+      "no": {
+       "0.9 V": "slips-a-place",
+       "4 V": "divides-instead"
+      },
+      "show": "A current of 1.5 A runs through 6 Ω."
+     },
+     {
+      "id": "i9",
+      "a": "4 Ω",
+      "no": {
+       "9 Ω": "subtracts-instead",
+       "36 Ω": "multiplies-instead"
+      },
+      "show": "At 12 V a heating wire carries 3 A."
+     },
+     {
+      "id": "i10",
+      "a": "48 Ω",
+      "no": {
+       "0.02 Ω": "divides-the-wrong-way",
+       "23.5 Ω": "subtracts-instead"
+      },
+      "show": "At 24 V a heating wire carries 0.5 A."
+     },
+     {
+      "id": "i11",
+      "a": "15 Ω",
+      "no": {
+       "0.07 Ω": "divides-the-wrong-way",
+       "960 Ω": "multiplies-instead"
+      },
+      "show": "At 120 V a heating wire carries 8 A."
+     },
+     {
+      "id": "i12",
+      "a": "30 Ω",
+      "no": {
+       "5.8 Ω": "subtracts-instead",
+       "0.03 Ω": "divides-the-wrong-way"
+      },
+      "show": "At 6 V a heating wire carries 0.2 A."
+     },
+     {
+      "id": "i13",
+      "a": "0.6 A",
+      "no": {
+       "0.07 A": "turns-the-rule-round",
+       "0.2 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 0.2 A. The voltage is made 3 times as large."
+     },
+     {
+      "id": "i14",
+      "a": "3 A",
+      "no": {
+       "0.75 A": "turns-the-rule-round",
+       "1.5 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 1.5 A. The voltage is made 2 times as large."
+     },
+     {
+      "id": "i15",
+      "a": "1.6 A",
+      "no": {
+       "0.1 A": "turns-the-rule-round",
+       "0.4 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 0.4 A. The voltage is made 4 times as large."
+     },
+     {
+      "id": "i16",
+      "a": "2.5 A",
+      "no": {
+       "0.1 A": "turns-the-rule-round",
+       "0.5 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 0.5 A. The voltage is made 5 times as large."
+     },
+     {
+      "id": "i17",
+      "a": "0.3 A",
+      "no": {
+       "0.15 A": "divides-twice",
+       "0.6 A": "thinks-the-battery-gives-a-fixed-current"
+      },
+      "show": "A circuit carries 0.6 A. The resistor is swapped for one with 2 times the resistance, same battery."
+     },
+     {
+      "id": "i18",
+      "a": "0.4 A",
+      "no": {
+       "0.13 A": "divides-twice",
+       "3.6 A": "turns-the-rule-round"
+      },
+      "show": "A circuit carries 1.2 A. The resistor is swapped for one with 3 times the resistance, same battery."
+     },
+     {
+      "id": "i19",
+      "a": "0.5 A",
+      "no": {
+       "8 A": "turns-the-rule-round",
+       "2 A": "thinks-the-battery-gives-a-fixed-current"
+      },
+      "show": "A circuit carries 2 A. The resistor is swapped for one with 4 times the resistance, same battery."
+     },
+     {
+      "id": "i20",
+      "a": "0.6 A",
+      "no": {
+       "3 A": "thinks-the-battery-gives-a-fixed-current",
+       "0.12 A": "divides-twice"
+      },
+      "show": "A circuit carries 3 A. The resistor is swapped for one with 5 times the resistance, same battery."
+     },
+     {
+      "id": "i21",
+      "a": "40 Ω",
+      "no": {
+       "80 Ω": "lets-resistance-follow-the-voltage",
+       "42 Ω": "adds-instead"
+      },
+      "show": "A resistor of 40 Ω obeys the law. The voltage across it is made 2 times as large."
+     },
+     {
+      "id": "i22",
+      "a": "150 Ω",
+      "no": {
+       "50 Ω": "lets-resistance-follow-the-voltage",
+       "450 Ω": "lets-resistance-follow-the-voltage"
+      },
+      "show": "A resistor of 150 Ω obeys the law. The voltage across it is made 3 times as large."
+     },
+     {
+      "id": "i23",
+      "a": "12 Ω",
+      "no": {
+       "16 Ω": "adds-instead",
+       "48 Ω": "lets-resistance-follow-the-voltage"
+      },
+      "show": "A resistor of 12 Ω obeys the law. The voltage across it is made 4 times as large."
+     },
+     {
+      "id": "i24",
+      "a": "220 Ω",
+      "no": {
+       "440 Ω": "lets-resistance-follow-the-voltage",
+       "222 Ω": "adds-instead"
+      },
+      "show": "A resistor of 220 Ω obeys the law. The voltage across it is made 2 times as large."
+     },
+     {
+      "id": "i25",
+      "a": "10 V",
+      "no": {
+       "100 V": "slips-a-place",
+       "400 V": "divides-instead"
+      },
+      "show": "A sensor of 2,000 Ω carries 5 mA (1,000 mA = 1 A)."
+     },
+     {
+      "id": "i26",
+      "a": "6 V",
+      "no": {
+       "15 V": "divides-instead",
+       "6,000 V": "forgets-the-thousand"
+      },
+      "show": "A sensor of 300 Ω carries 20 mA (1,000 mA = 1 A)."
+     },
+     {
+      "id": "i27",
+      "a": "9 V",
+      "no": {
+       "2,250 V": "divides-instead",
+       "90 V": "slips-a-place"
+      },
+      "show": "A sensor of 4,500 Ω carries 2 mA (1,000 mA = 1 A)."
+     },
+     {
+      "id": "i28",
+      "a": "5 V",
+      "no": {
+       "2 V": "divides-instead",
+       "5,000 V": "forgets-the-thousand"
+      },
+      "show": "A sensor of 100 Ω carries 50 mA (1,000 mA = 1 A)."
+     },
+     {
+      "id": "i29",
+      "a": "5 A",
+      "no": {
+       "3 A": "stops-one-step-early",
+       "2 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 2 A at 6 V. Now it gets 15 V."
+     },
+     {
+      "id": "i30",
+      "a": "1.5 A",
+      "no": {
+       "0.5 A": "thinks-nothing-changes",
+       "0.17 A": "turns-the-rule-round"
+      },
+      "show": "A resistor carries 0.5 A at 10 V. Now it gets 30 V."
+     },
+     {
+      "id": "i31",
+      "a": "5 A",
+      "no": {
+       "1.8 A": "turns-the-rule-round",
+       "3 A": "thinks-nothing-changes"
+      },
+      "show": "A resistor carries 3 A at 12 V. Now it gets 20 V."
+     },
+     {
+      "id": "i32",
+      "a": "0.5 A",
+      "no": {
+       "0.08 A": "turns-the-rule-round",
+       "6.2 A": "adds-the-change"
+      },
+      "show": "A resistor carries 0.2 A at 4 V. Now it gets 10 V."
+     }
+    ]
+   }
+  },
+  {
+   "id": "current-up-or-down",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "oh",
+    "groups": {
+     "u": "it grows",
+     "d": "it shrinks",
+     "s": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "The voltage is doubled, same resistor.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The resistor is swapped for one with fewer ohms.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The wire is made thicker, same length and voltage.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A long heating wire is cut short, same voltage.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Voltage and resistance: the first becomes four times as large, the second twice.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The slide of a dimmer moves so that its ohms go down.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A light sensor gets into bright light, and its ohms fall.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Copper takes the place of iron, same size of wire and voltage.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The voltage stays, the ohms are halved.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The voltage rises by 3 V, the resistor is left alone.",
+      "g": "u",
+      "e": {
+       "d": "oh-as-d",
+       "s": "oh-as-s"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A second equal resistor is put in the same loop.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The battery runs down from 1.5 V to 1.1 V.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The wire is made three times as long, same voltage.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A lamp wire warms up from cold to glowing, same voltage.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Voltage and resistance: the first is doubled, the second made four times as large.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A dirty contact adds some ohms to the loop.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The wire is swapped for a thinner one of the same length.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The voltage is cut to a third, same resistor.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The volume knob adds ohms to the loop.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Iron takes the place of copper, same size of wire and voltage.",
+      "g": "d",
+      "e": {
+       "u": "oh-as-u",
+       "s": "oh-as-s"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Voltage and resistance are both doubled.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The resistor is turned end for end.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The resistor gets a red coat of paint.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The voltage is halved, and so is the resistance.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A resistor of 50 Ω made of wire is swapped for one of 50 Ω made of carbon.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The voltage goes from 6 V to 9 V, the resistance from 2 Ω to 3 Ω.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The loop is bent from a square into a circle, same wire.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Voltage and resistance both shrink to a fifth.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The simulator’s clock runs for an hour more, nothing else is touched.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "One battery is swapped for another with the same volts.",
+      "g": "s",
+      "e": {
+       "u": "oh-as-u",
+       "d": "oh-as-d"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "line-or-curve",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "2 V: 0.5 A; 4 V: 1 A; 8 V: 2 A",
+      "r": "obeys: always 4 Ω"
+     },
+     {
+      "t": "2 V: 0.2 A; 4 V: 0.3 A; 8 V: 0.4 A",
+      "r": "a lamp wire: 10, about 13, 20 Ω: it gets hotter, the resistance grows"
+     },
+     {
+      "t": "1 V: 0 A; 2 V: 0.02 A; 3 V: 0.3 A",
+      "r": "an LED: nearly nothing at first, then very much; no fixed resistance"
+     },
+     {
+      "t": "3 V: 0.1 A; 6 V: 0.2 A; 12 V: 0.4 A",
+      "r": "obeys: always 30 Ω"
+     },
+     {
+      "t": "5 V: 0 A; 10 V: 0 A; 20 V: 0 A",
+      "r": "a gap in the loop: no current at any of these"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "these pairs were taken from a part in a circuit: {t}",
+   "ask": "draw them: current to the right, voltage up | join them: a straight line through zero, or not? | work out voltage / current for each pair | compare: {r} | what would the next pair be, if the part obeys? | why does a simulator’s perfect resistor always give a line?",
+   "watch": [
+    {
+     "see": "you judge by two points",
+     "means": "two points always fit a line",
+     "next": "use zero and all three"
+    },
+    {
+     "see": "you say “it has no resistance” when the current is 0",
+     "means": "the opposite: it lets nothing through",
+     "next": "0 A at 20 V means a huge resistance"
+    },
+    {
+     "see": "you see that the law is a rule for some parts",
+     "means": "good: laws have limits",
+     "next": "which parts at home would not obey?"
+    }
+   ],
+   "safety": "only on paper or in a circuit simulator on a screen; nothing is built with a battery, and never anything with an outlet"
+  },
+  {
+   "id": "mend-the-ohm-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A battery always sends out the same current.",
+      "e": "12 V: through 6 Ω 2 A, through 24 Ω 0.5 A"
+     },
+     {
+      "x": "R = V / I, so more voltage makes more resistance.",
+      "e": "10 V and 2 A: 5 Ω; 20 V and 4 A: 5 Ω; both grow, the quotient stays"
+     },
+     {
+      "x": "The current pushes the voltage through the resistor.",
+      "e": "voltage lies across it, current runs through it; an open switch has voltage across it and no current"
+     },
+     {
+      "x": "Ohm’s law holds for every part.",
+      "e": "lamp wire: 2 V, 0.2 A: 10 Ω; 8 V, 0.4 A: 20 Ω"
+     },
+     {
+      "x": "Half the resistance gives half the current.",
+      "e": "12 V: 6 Ω gives 2 A, 3 Ω gives 4 A"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | use the words push, obstacle, flow",
+   "watch": [
+    {
+     "see": "you turn the formula without asking what stays fixed",
+     "means": "first say what was changed and what was held",
+     "next": "a table with before and after"
+    },
+    {
+     "see": "you say voltage “flows”",
+     "means": "current flows; voltage is a difference between two points",
+     "next": "use across and through"
+    },
+    {
+     "see": "your case has numbers and a reason",
+     "means": "that settles it",
+     "next": "make a false claim of your own"
+    }
+   ],
+   "safety": "only on paper or in a circuit simulator on a screen; nothing is built with a battery, and never anything with an outlet"
+  }
+ ],
+ "jobs": {
+  "number": "volts-amperes-ohms, steepness-is-resistance",
+  "new place": "line-or-curve",
+  "find the error and counterexample": "mend-the-ohm-claim"
+ },
+ "left_out": {
+  "what current, voltage and resistance are": "current-voltage-resistance",
+  "several resistors": "series-circuits, parallel-circuits",
+  "steepness-is-resistance": "bare tables of x and y with y always x times the same number; the about text says: x is the current in amperes, y the voltage in volts, the fixed number is the resistance in ohms"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/19-1-ohms-law"
+ ],
+ "lines": {
+  "num.i1": "how large is the current?",
+  "num.i1.why": "current = voltage / resistance: 12 / 6 = 2",
+  "num.i2": "how large is the current?",
+  "num.i2.why": "current = voltage / resistance: 6 / 30 = 0.2",
+  "num.i3": "how large is the current?",
+  "num.i3.why": "current = voltage / resistance: 24 / 8 = 3",
+  "num.i4": "how large is the current?",
+  "num.i4.why": "current = voltage / resistance: 10 / 40 = 0.25",
+  "num.i5": "how large is the voltage across it?",
+  "num.i5.why": "voltage = current × resistance: 0.5 × 20 = 10",
+  "num.i6": "how large is the voltage across it?",
+  "num.i6.why": "voltage = current × resistance: 2 × 15 = 30",
+  "num.i7": "how large is the voltage across it?",
+  "num.i7.why": "voltage = current × resistance: 0.1 × 60 = 6",
+  "num.i8": "how large is the voltage across it?",
+  "num.i8.why": "voltage = current × resistance: 1.5 × 6 = 9",
+  "num.i9": "how large is its resistance?",
+  "num.i9.why": "resistance = voltage / current: 12 / 3 = 4",
+  "num.i10": "how large is its resistance?",
+  "num.i10.why": "resistance = voltage / current: 24 / 0.5 = 48",
+  "num.i11": "how large is its resistance?",
+  "num.i11.why": "resistance = voltage / current: 120 / 8 = 15",
+  "num.i12": "how large is its resistance?",
+  "num.i12.why": "resistance = voltage / current: 6 / 0.2 = 30",
+  "num.i13": "how large is the current now?",
+  "num.i13.why": "3 times the push, 3 times the current: 0.2 × 3 = 0.6",
+  "num.i14": "how large is the current now?",
+  "num.i14.why": "2 times the push, 2 times the current: 1.5 × 2 = 3",
+  "num.i15": "how large is the current now?",
+  "num.i15.why": "4 times the push, 4 times the current: 0.4 × 4 = 1.6",
+  "num.i16": "how large is the current now?",
+  "num.i16.why": "5 times the push, 5 times the current: 0.5 × 5 = 2.5",
+  "num.i17": "how large is the current now?",
+  "num.i17.why": "the same push against 2 times the resistance: 0.6 / 2 = 0.3",
+  "num.i18": "how large is the current now?",
+  "num.i18.why": "the same push against 3 times the resistance: 1.2 / 3 = 0.4",
+  "num.i19": "how large is the current now?",
+  "num.i19.why": "the same push against 4 times the resistance: 2 / 4 = 0.5",
+  "num.i20": "how large is the current now?",
+  "num.i20.why": "the same push against 5 times the resistance: 3 / 5 = 0.6",
+  "num.i21": "how large is its resistance now?",
+  "num.i21.why": "voltage and current both grow 2 times; their quotient stays 40 Ω",
+  "num.i22": "how large is its resistance now?",
+  "num.i22.why": "voltage and current both grow 3 times; their quotient stays 150 Ω",
+  "num.i23": "how large is its resistance now?",
+  "num.i23.why": "voltage and current both grow 4 times; their quotient stays 12 Ω",
+  "num.i24": "how large is its resistance now?",
+  "num.i24.why": "voltage and current both grow 2 times; their quotient stays 220 Ω",
+  "num.i25": "how large is the voltage across it?",
+  "num.i25.why": "5 mA = 0.005 A; 0.005 × 2,000 = 10",
+  "num.i26": "how large is the voltage across it?",
+  "num.i26.why": "20 mA = 0.02 A; 0.02 × 300 = 6",
+  "num.i27": "how large is the voltage across it?",
+  "num.i27.why": "2 mA = 0.002 A; 0.002 × 4,500 = 9",
+  "num.i28": "how large is the voltage across it?",
+  "num.i28.why": "50 mA = 0.05 A; 0.05 × 100 = 5",
+  "num.i29": "how large is the current now?",
+  "num.i29.why": "resistance: 6 / 2 = 3 Ω; current: 15 / 3 = 5",
+  "num.i30": "how large is the current now?",
+  "num.i30.why": "resistance: 10 / 0.5 = 20 Ω; current: 30 / 20 = 1.5",
+  "num.i31": "how large is the current now?",
+  "num.i31.why": "resistance: 12 / 3 = 4 Ω; current: 20 / 4 = 5",
+  "num.i32": "how large is the current now?",
+  "num.i32.why": "resistance: 4 / 0.2 = 20 Ω; current: 10 / 20 = 0.5",
+  "oh.u": "every item has its own reason",
+  "oh.r1": "twice the push",
+  "oh.r2": "a smaller obstacle",
+  "oh.r3": "more room, less resistance",
+  "oh.r4": "less wire, less resistance",
+  "oh.r5": "four halves: twice the current",
+  "oh.r6": "a smaller obstacle",
+  "oh.r7": "less resistance at the same voltage",
+  "oh.r8": "copper has less resistance",
+  "oh.r9": "twice the current",
+  "oh.r10": "more push",
+  "oh.d": "every item has its own reason",
+  "oh.r11": "more resistance, same battery",
+  "oh.r12": "less push",
+  "oh.r13": "more resistance",
+  "oh.r14": "hot metal has more resistance",
+  "oh.r15": "two quarters: half the current",
+  "oh.r16": "a larger obstacle",
+  "oh.r17": "less room, more resistance",
+  "oh.r18": "a third of the push",
+  "oh.r19": "a larger obstacle",
+  "oh.r20": "iron has more resistance",
+  "oh.s": "every item has its own reason",
+  "oh.r21": "the quotient does not change",
+  "oh.r22": "its ohms do not depend on the direction",
+  "oh.r23": "paint on the outside changes nothing",
+  "oh.r24": "the same quotient",
+  "oh.r25": "the same ohms",
+  "oh.r26": "3 A before and after",
+  "oh.r27": "the shape on the table does not matter",
+  "oh.r28": "the same quotient",
+  "oh.r29": "a steady battery, a steady current",
+  "oh.r30": "the same push",
+  "oh": "what happens to the current?"
+ }
+}

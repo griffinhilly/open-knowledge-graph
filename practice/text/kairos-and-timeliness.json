@@ -1,0 +1,191 @@
+{
+ "title": "Kairos: the right moment",
+ "intro": "You are learning to tell when a request comes too early, at the right time or too late, and to write for that moment.",
+ "errors": {
+  "jumps-too-soon": {
+   "means": "A strong wish or a known date can make a matter seem ripe or over.",
+   "next": "Ask what has to happen before these people can decide."
+  },
+  "takes-the-matter-for-open": {
+   "means": "The reasons sound good, so the moment may seem right.",
+   "next": "Ask whether these people can still change it, and whether it is theirs yet."
+  },
+  "gives-up-too-early": {
+   "means": "Something has already happened, so it may seem too late.",
+   "next": "Look for the decision itself. Has it been made?"
+  },
+  "leaves-the-moment-out": {
+   "means": "Your words sound solid and general, but they would fit any day.",
+   "next": "Ask which words could only be written this week."
+  },
+  "leans-on-the-event-unfairly": {
+   "means": "Strong feeling can look like good timing.",
+   "next": "Ask what the event really shows about your request."
+  }
+ },
+ "tasks": {
+  "early-ripe-or-late": {
+   "title": "Early, ripe or late?",
+   "about": "This checks that you can judge how a moment stands for a request."
+  },
+  "say-why-now": {
+   "title": "Say why now",
+   "about": "This checks that you can use a moment fairly in your words."
+  },
+  "one-request-three-moments": {
+   "title": "One request, three moments",
+   "materials": "paper and pencil",
+   "setup": "Your request: {r}.",
+   "say": "Write three to five sentences for each moment. Before: {b}. Now: {n}. After: {a}. Mark the words that could stand only in that message. Does each message name something from its own moment? Does each ask for something that can still be done?",
+   "watch": [
+    {
+     "see": "If your three messages differ only in the date:",
+     "means": "The moment has not reached the text yet.",
+     "next": "Ask what these people have on their minds, and begin there."
+    },
+    {
+     "see": "If your first message asks for everything at once:",
+     "means": "They cannot decide it yet.",
+     "next": "Ask for something small, such as a talk, a look or a place on the list."
+    },
+    {
+     "see": "If your third message argues against the decision:",
+     "means": "It may be true, but it is late.",
+     "next": "Ask what is still open: next year, a trial or a smaller step."
+    },
+    {
+     "see": "If your “now” message only tells what happened:",
+     "means": "The event is not yet a reason.",
+     "next": "Add one sentence that ties it to the request."
+    }
+   ]
+  },
+  "ready-before-it-comes": {
+   "title": "Ready before it comes",
+   "materials": "paper, pencil, a calendar",
+   "setup": "A moment that will come: {m}.\nYour matter: {t}. A made-up case is fine.",
+   "say": "Write when the moment comes, who can decide or act, and what they will be thinking about that day. Then write what you can prepare now: two facts, one example and one small request. Leave a gap, “…,” for what you cannot know yet. Write the opening sentence twice: once if all goes as expected, once if something surprising has happened. Does the opening answer “Why now?” in one line?",
+   "watch": [
+    {
+     "see": "If you write “soon”:",
+     "means": "Nobody can act on “soon.”",
+     "next": "Put a date or an event in its place."
+    },
+    {
+     "see": "If you have prepared every word:",
+     "means": "You may miss what really happens.",
+     "next": "Keep the gap, and fill it on the day."
+    },
+    {
+     "see": "If your opening says the matter is always important:",
+     "means": "Then it could wait, too.",
+     "next": "Say what is different this week."
+    },
+    {
+     "see": "If your reason for “now” is somebody’s bad luck:",
+     "means": "It can hurt.",
+     "next": "Use it only if it bears on the matter, and speak of it with respect."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "when": "Look only at the facts given. How does the moment stand for this request? Tap one. Then tap the check mark.",
+  "when.e": "Something still has to happen before these people can take it up.",
+  "when.r": "Something has just made it matter, and it can still be decided.",
+  "when.l": "The decision has been made or the event is over.",
+  "when.r1": "The vote is close, and letters are wanted.",
+  "when.l1": "The picnic is over.",
+  "when.e1": "First the playground itself has to be decided.",
+  "when.r2": "The falls made it matter, and the list is still open.",
+  "when.e2": "Without the keys there is nothing to paint.",
+  "when.l2": "The printing is done.",
+  "when.r3": "The need is plain, and there is still time.",
+  "when.e3": "There are no gardens and no gardeners so far.",
+  "when.l3": "The choice has been made for a year.",
+  "when.r4": "The danger is new, and the plan is being made.",
+  "when.e4": "The room does not exist yet.",
+  "when.l4": "The song has been sung.",
+  "when.r5": "The cook is asking, and Sunday is still ahead.",
+  "when.e5": "The rules come up for talk only in spring.",
+  "when.l5": "The tree is gone; a new tree would be a new request.",
+  "when.r6": "The hours have just become free.",
+  "when.e6": "There is no end to change yet.",
+  "when.l6": "The contest has been judged.",
+  "when.r7": "The mess is in view, and ideas are wanted today.",
+  "when.e7": "The keepers will think about names when there is a goat.",
+  "when.l7": "That supper will not come back; next year’s camp is another request.",
+  "when.r8": "The sign is still being drawn.",
+  "when.e8": "May comes first.",
+  "when.l8": "The money and the cloth are used up.",
+  "when.r9": "The exams make it matter, and the plan is open.",
+  "when.e9": "No cup has been won so far.",
+  "when.l9": "The evening is over.",
+  "when.r10": "Everybody has just seen it, and the carpenter is on the way.",
+  "when.e10": "Nobody can give away tickets that are not planned yet.",
+  "when.l10": "The vote has been counted.",
+  "when.r11": "The complaint is fresh, and the talk is today.",
+  "when.e11": "There is no farewell to plan.",
+  "when.l11": "Ice and path are both gone.",
+  "now.i1": "Which sentence uses this moment fairly? Tap one. Then tap the check mark.",
+  "now.i1.why": "It names what everybody saw and ties it to the request.",
+  "now.i2": "Which sentence uses this moment fairly? Tap one. Then tap the check mark.",
+  "now.i2.why": "It answers the very question that the library is asking.",
+  "now.i3": "Which opening uses the moment and stays fair to the teacher? Tap one. Then tap the check mark.",
+  "now.i3.why": "The find is why a shelf matters now. Nobody is blamed for losing something.",
+  "now.i4": "What should you change before you send the letter again? Tap one. Then tap the check mark.",
+  "now.i4.why": "The reasons may stay. The new fact at the front shows why it matters now.",
+  "now.i5": "Which step takes the listeners’ state into account? Tap one. Then tap the check mark.",
+  "now.i5.why": "The matter is open on Monday, too, and by then the team can listen.",
+  "now.i6": "What can you prepare long before the vote? Tap one. Then tap the check mark.",
+  "now.i6.why": "You cannot make the moment, but you can be ready for one that has a date.",
+  "now.i7": "Which opening fits this moment? Tap one. Then tap the check mark.",
+  "now.i7.why": "It takes in the heat and the hour and is kind to the other speakers.",
+  "now.i8": "What has changed? Tap one. Then tap the check mark.",
+  "now.i8.why": "The page is as good or bad as before. The people who read it have a new reason to care.",
+  "now.i9": "Which sentence could only be written this week? Tap one. Then tap the check mark.",
+  "now.i9.why": "It names the day and the bus. The general thanks fits any driver in any year.",
+  "now.i10": "What does the moment ask for now? Tap one. Then tap the check mark.",
+  "now.i10.why": "The question is decided. What is open now is how it will be built.",
+  "now.i11": "Does the storm help your case? Tap one. Then tap the check mark.",
+  "now.i11.why": "A moment helps only when the event bears on the request.",
+  "now.i12": "What is the best use of this minute? Tap one. Then tap the check mark.",
+  "now.i12.why": "The person is right, but they cannot listen now. A small question fits into the minute.",
+  "now.i13": "Why may this be a better time than last month? Tap one. Then tap the check mark.",
+  "now.i13.why": "A new person means that an old question is open again.",
+  "now.i14": "Which opening would say why now? Tap one. Then tap the check mark.",
+  "now.i14.why": "The start of school makes people think of shoes this very week.",
+  "now.i15": "Which sentence is careful enough? Tap one. Then tap the check mark.",
+  "now.i15.why": "The other bridge gives a reason to ask. It does not show what state this one is in.",
+  "now.i16": "What makes the moment good? Tap one. Then tap the check mark.",
+  "now.i16.why": "The kind of moment counts, not the hour on the clock.",
+  "now.i17": "Which kind of time does “three years” measure? Tap one. Then tap the check mark.",
+  "now.i17.why": "It counts years. Why this week is the right week still has to be said.",
+  "now.i18": "Which kind of time does this speak of? Tap one. Then tap the check mark.",
+  "now.i18.why": "The builders’ stay makes these days different from others.",
+  "now.i19": "You wanted to speak against homework. What now? Tap one. Then tap the check mark.",
+  "now.i19.why": "The points stay true. The people in the room are somewhere else right now, and that deserves respect.",
+  "now.i20": "Which sentence ties the two together? Tap one. Then tap the check mark.",
+  "now.i20.why": "The office needs a project for a date, and yours fits that date.",
+  "now.i21": "What is wrong with this use of the moment? Tap one. Then tap the check mark.",
+  "now.i21.why": "Naming what people talk about is not enough. It must bear on the request.",
+  "now.i22": "What could make it timely again? Tap one. Then tap the check mark.",
+  "now.i22.why": "A new opening has come: next year can still be changed.",
+  "now.i23": "Which plan leaves readers time to act? Tap one. Then tap the check mark.",
+  "now.i23.why": "With one weekend left, only something small can still be done in time.",
+  "now.i24": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "now.i24.why": "Same letter, same reasons, other result: something besides the reasons counted.",
+  "now.i25": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "now.i25.why": "The moment was right and the plan still failed: reasons are needed, too.",
+  "now.i26": "Which first line would make the publisher act? Tap one. Then tap the check mark.",
+  "now.i26.why": "It says at once what is open, until when, and where to look.",
+  "now.i27": "What shows that the matter is still open? Tap one. Then tap the check mark.",
+  "now.i27.why": "As long as nothing is booked, a reason can still change the plan.",
+  "now.i28": "How should the new letter begin? Tap one. Then tap the check mark.",
+  "now.i28.why": "The old reason for no has gone, and the letter says so calmly.",
+  "now.i29": "Which line gives the reader a reason to act this week? Tap one. Then tap the check mark.",
+  "now.i29.why": "The tide gives the date its own reason.",
+  "now.i30": "How could the singer find an honest “why now”? Tap one. Then tap the check mark.",
+  "now.i30.why": "A real link can often be found. An invented one breaks trust when it comes out."
+ }
+}

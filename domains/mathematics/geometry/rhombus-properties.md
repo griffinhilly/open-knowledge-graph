@@ -16,61 +16,88 @@ status: validated
 # Rhombus Properties
 
 ## Core Idea
-A rhombus is a parallelogram with four congruent sides. It inherits all parallelogram properties and adds: diagonals are perpendicular and each diagonal bisects a pair of opposite angles. Conversely, if a parallelogram has perpendicular diagonals, it is a rhombus. The area of a rhombus equals half the product of its diagonals.
+A rhombus is a four-sided shape with four equal sides, and it is always a parallelogram. Its diagonals, the lines from corner to opposite corner, cut each other in half at right angles. Each diagonal also halves the angles at its ends. The area is half of the two diagonals multiplied. A square is a rhombus with right angles.
 
 ## How It's Best Learned
-Build on parallelogram properties. Prove perpendicularity of diagonals using congruent triangles (SSS with all sides equal). Show that each diagonal is an angle bisector. Practice computing area using diagonals. Compare and contrast with rectangles and squares in the quadrilateral hierarchy.
+1. Fold a sheet twice, so that the folds make a right angle. Cut off the folded corner with one straight cut and open it. It is a rhombus.
+2. Fold it along each diagonal. The halves cover each other.
+3. Measure the half diagonals and a side. With halves of 3 cm and 4 cm the side is 5 cm, by a² + b² = c².
+4. Work out the area: diagonals of 6 and 8 give 6 · 8 / 2 = 24.
+5. Test sentences both ways. A rhombus has diagonals at right angles. Does every shape with such diagonals have equal sides? Draw a kite.
+
+If you are stuck, draw both diagonals and look at one of the four right triangles.
 
 ## Common Misconceptions
-- Thinking a rhombus must have acute and obtuse angles (a square is a special rhombus with right angles).
-- Confusing the diagonal properties of rhombuses (perpendicular) with those of rectangles (congruent).
-- Forgetting that a rhombus is always a parallelogram.
+- “A rhombus has no right angles.” A square is a rhombus too.
+- “Diagonals at right angles, so it is a rhombus.” A kite has them as well. The rule holds for parallelograms.
+- “The diagonals of a rhombus are equal.” Only in a square. Equal diagonals belong to rectangles.
+- “The area is 6 · 8 = 48.” The rhombus fills half of the rectangle around it: 24.
+- “The side is the hypotenuse of 6 and 8.” Use the halves, 3 and 4.
 
 ## Questions
 
 ```yaml
-- question: "A parallelogram has diagonals that bisect each other. A student concludes it must be a rhombus. What is wrong with this reasoning?"
+- question: "The diagonals of a parallelogram cut each other in half. Someone says: “So it is a rhombus.” What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — bisecting diagonals are the defining property of a rhombus"
-    - "Bisecting diagonals are a property of all parallelograms, not just rhombuses; perpendicular diagonals are what make a parallelogram a rhombus"
-    - "The student should check for equal angles instead of diagonals"
-    - "Bisecting diagonals only apply to rectangles, not rhombuses"
+    - "Nothing, that makes a rhombus."
+    - "Every parallelogram has such diagonals."
+    - "Only rectangles have such diagonals."
+    - "Such diagonals are always equal."
   answer: 1
-  explanation: "All parallelograms have diagonals that bisect each other — that property is inherited from the parallelogram definition and distinguishes nothing. What makes a parallelogram a rhombus is that its diagonals are perpendicular. Equivalently, if all four sides are equal, the diagonals must meet at 90°. Bisecting diagonals alone tell you only that you have a parallelogram."
+  explanation: "The halving comes with every parallelogram. Right angles between the diagonals would make it a rhombus."
 
-- question: "A rhombus has diagonals of length 6 cm and 8 cm. What is its area?"
+- question: "The diagonals of a rhombus are 6 cm and 8 cm. What is its area?"
   type: multiple-choice
   options:
-    - "48 cm²"
-    - "24 cm²"
-    - "28 cm²"
-    - "14 cm²"
-  answer: 1
-  explanation: "Area of a rhombus = (1/2)d₁d₂ = (1/2)(6)(8) = 24 cm². This formula works because the two perpendicular diagonals divide the rhombus into four right triangles, each with legs d₁/2 and d₂/2. Their combined area is 4 × (1/2)(3)(4) = 24 cm². The distractor 48 cm² comes from forgetting the factor of 1/2."
+    - "48 square cm"
+    - "14 square cm"
+    - "24 square cm"
+    - "28 square cm"
+  answer: 2
+  explanation: "Half of 6 · 8 is 24. You can also count four right triangles with legs 3 and 4, each of 6 square cm."
 
 - question: "A rhombus can never have right angles."
   type: true-false
   answer: false
-  explanation: "False. A square is a special case of a rhombus — it has all four sides equal AND all four angles equal to 90°. The rhombus family includes both the 'diamond' shapes with acute and obtuse angles AND the square with right angles. Thinking a rhombus must have non-right angles confuses the typical visual appearance with the definition."
+  explanation: "A square has four equal sides, so it is a rhombus, and it has right angles."
 
-- question: "The perpendicularity of a rhombus's diagonals is a direct consequence of all four sides being equal."
+- question: "Every four-sided shape with diagonals at right angles is a rhombus."
   type: true-false
-  answer: true
-  explanation: "True. The proof uses SSS congruence: label the rhombus ABCD with diagonals meeting at E. Triangles ABE and ADE share side AE, and have AB = AD (equal sides) and BE = DE (diagonals bisect each other from parallelogram properties). SSS congruence means the angles at E are both equal and supplementary, forcing each to be 90°. The equal sides are precisely what creates this constraint."
+  answer: false
+  explanation: "A kite with sides 3, 3, 5 and 5 has such diagonals too. The sentence holds for parallelograms."
 
-- question: "Why does adding the constraint 'all four sides equal' to a parallelogram force its diagonals to be perpendicular?"
+- question: "Why do the diagonals of a rhombus ABCD meet at right angles?"
   type: short-answer
-  answer: "Equal sides create congruent triangles on either side of the diagonal (by SSS), which means the angles where the diagonal meets the other diagonal must be both equal and supplementary — forcing them to be 90°."
-  explanation: "The argument: in rhombus ABCD, let the diagonals meet at E. Triangles ABE and ADE have three equal sides (AB = AD by definition, AE = AE shared, BE = DE because diagonals bisect each other in any parallelogram). SSS congruence means angle AEB = angle AED. Since these angles are also supplementary (they form a straight line), each must be 90°. This is why perpendicularity is a consequence of equal sides, not an independent assumption."
+  answer: "Let them meet at E. AB = AD, BE = DE and AE is shared, so ABE and ADE are congruent by SSS. The angles at E are equal and make a straight line, so each is 90°."
+  explanation: "Equal sides were needed for AB = AD. In other parallelograms this step fails."
 ```
 
 ## Explainer
 
-A **rhombus** is a parallelogram with one additional constraint: all four sides are equal in length. From your study of parallelograms, you already know that opposite sides are parallel and equal, opposite angles are equal, consecutive angles are supplementary, and the diagonals bisect each other. The rhombus inherits all of these properties — it is a specialization of the parallelogram, not a different kind of figure. The key question is: what does adding "all four sides equal" buy you beyond the parallelogram properties?
+Take four equal sticks and join them at their ends. You can push this frame into many shapes, but every one of them is a rhombus.
 
-The answer is perpendicular diagonals. Here is why: label the rhombus ABCD and let the diagonals intersect at point E. Consider triangles ABE and ADE. Side AB = AD (all sides of a rhombus are equal), side AE = AE (shared), and side BE = DE (diagonals bisect each other, which you know from parallelogram properties). By SSS congruence, triangles ABE and ADE are congruent. Since the angles at E are supplementary (they form a straight line) and equal (by congruence), each must be 90°. This is the complete proof: equal sides force the diagonals to meet at right angles.
+A rhombus has four equal sides. It is a parallelogram, so its opposite angles are equal and its diagonals cut each other in half. A diagonal is a line from a corner to the opposite corner.
 
-A second consequence of equal sides is that each **diagonal bisects the opposite vertex angles**. The diagonal AC, for instance, divides angle A into two equal parts. This follows from the same SSS congruence argument: since triangles ABC and ADC are congruent (all three sides equal), the angles at A must split equally. Think of each diagonal as a line of symmetry — the rhombus is symmetric about each of its diagonals, which explains both the angle bisection and the perpendicularity simultaneously.
+There is more: the diagonals meet at right angles. Here is why, line by line. Call the rhombus ABCD, and let the diagonals meet at E.
 
-The **area formula** area = (1/2)d₁d₂ comes directly from the perpendicular diagonals. The two diagonals divide the rhombus into four right triangles. Each right triangle has legs d₁/2 and d₂/2, so its area is (1/2)(d₁/2)(d₂/2) = d₁d₂/8. Four such triangles give total area 4 × d₁d₂/8 = d₁d₂/2. To keep the quadrilateral hierarchy clear: every square is a rhombus (all sides equal, all angles 90°), every rhombus is a parallelogram, but a rhombus with a right angle is necessarily a square. The rhombus and rectangle are "cousins" in the parallelogram family — the rhombus specializes on equal sides; the rectangle specializes on equal angles (right angles). The square is their intersection.
+AB = AD, because all sides are equal.
+BE = DE, because the diagonals of a parallelogram halve each other.
+AE = AE, the same segment.
+So the triangles ABE and ADE are congruent by SSS.
+The two angles at E match, so they are equal.
+B, E and D lie on one line, so the two angles make 180°.
+So each of them is 90°.
+
+The same triangles show that the diagonal AC halves the angle at A.
+
+Here is an example. The diagonals of a rhombus are 10 and 24. How long is a side, and what is the area?
+
+The halves are 5 and 12.
+5² + 12² = 25 + 144 = 169 = 13², so each side is 13.
+The area is 10 · 24 / 2 = 120.
+Check it with the four small triangles. Each has an area of 5 · 12 / 2 = 30, and 4 · 30 = 120.
+
+Watch the direction of a sentence. A rhombus always has diagonals at right angles. The other way round, right angles force a rhombus only in a parallelogram. A kite has them too, and it need not have four equal sides.
+
+One member of the family is special. A square is a rhombus and a rectangle at the same time.

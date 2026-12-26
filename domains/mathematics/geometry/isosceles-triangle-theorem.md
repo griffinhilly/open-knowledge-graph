@@ -21,61 +21,91 @@ status: validated
 # Isosceles Triangle Theorem
 
 ## Core Idea
-The Isosceles Triangle Theorem states that if two sides of a triangle are congruent, then the angles opposite those sides (the base angles) are congruent. The converse is also true: if two angles are congruent, the sides opposite them are congruent. The proof uses the angle bisector from the vertex angle to create two congruent triangles via SAS. This theorem connects side relationships to angle relationships.
+A triangle with two equal sides is called isosceles. The equal sides are its legs. The angles across from the legs are equal, and they are called base angles. It works the other way around too: two equal angles have equal sides across from them.
 
 ## How It's Best Learned
-Draw the angle bisector from the vertex of an isosceles triangle and prove the two halves congruent. Solve problems with variable expressions for base angles. Extend to equilateral triangles (a special case where all three sides and all three angles are congruent, each 60 degrees).
+1. Fold a sheet, cut a slanted line from the fold and open it. You get two equal sides.
+2. Fold it again. The two base angles cover each other.
+3. Mark each equal side with a dash. Go straight across from each dash: there are the equal angles.
+4. Take a vertex angle of 40°. Then 180 − 40 = 140, and each base angle is 140 / 2 = 70 degrees.
+5. If a base angle is 40°, the vertex angle is 180 − 40 − 40 = 100 degrees.
+6. Now start from equal angles. Draw 10 cm with 50° at both ends. Measure the two new sides: both are about 7.8 cm.
+
+If you are stuck, ask: is the given angle between the equal sides, or one of the others?
 
 ## Common Misconceptions
-- Confusing which angles are the "base angles" (they are opposite the congruent sides, not adjacent to them).
-- Assuming the converse without proof.
-- Forgetting that the equilateral triangle is a special case of isosceles.
+- “The base angles are the two at the bottom.” They lie across from the equal sides, however the triangle lies.
+- “The angle between the equal sides is one of the equal ones.” It is the vertex angle, and it stands apart.
+- “The converse needs no proof, it is the same sentence.” It starts from equal angles, so it needs its own proof.
+- “A triangle with three equal sides is not isosceles.” It has two equal sides too, so it is a special case.
 
 ## Questions
 
 ```yaml
-- question: "Triangle PQR has PQ = PR. Angles are labeled ∠P (the angle at vertex P), ∠Q (at vertex Q), and ∠R (at vertex R). Which pair of angles must be congruent?"
+- question: "In triangle PQR the sides PQ and PR are equal. Which angles are equal?"
   type: multiple-choice
   options:
-    - "∠P and ∠Q — the vertex angle and one base angle are always equal"
-    - "∠Q and ∠R — the angles opposite the two equal sides are congruent"
-    - "∠P and ∠R — the vertex angle equals the opposite base angle"
-    - "All three angles — equal sides always force all angles to be equal"
+    - "the angles at P and Q"
+    - "the angles at Q and R"
+    - "the angles at P and R"
+    - "all three of the angles"
   answer: 1
-  explanation: "The Isosceles Triangle Theorem states that angles opposite congruent sides are congruent. Since PQ = PR, the angles opposite those sides are ∠R (opposite PQ) and ∠Q (opposite PR). Both are base angles; ∠P is the vertex angle between the two equal sides. The common mistake is thinking the vertex angle is a base angle or that all three must be equal (that's only the equilateral case)."
+  explanation: "The angle at Q lies across from PR, and the angle at R across from PQ. The angle at P lies between the equal sides."
 
-- question: "The standard proof of the Isosceles Triangle Theorem draws the angle bisector from the vertex angle. Which congruence criterion establishes that the two resulting triangles are congruent?"
+- question: "In an isosceles triangle a line halves the angle between the equal sides. Which test shows that the two parts are congruent?"
   type: multiple-choice
   options:
-    - "SSS — the two legs, the two halves of the base, and the bisector are all paired"
-    - "ASA — the bisected vertex angle, bisector, and a base angle are paired"
-    - "SAS — the two legs, the two halves of the bisected vertex angle, and the shared bisector"
-    - "AAS — two angles and a non-included side are equal in both triangles"
+    - "SSS"
+    - "ASA"
+    - "SAS"
+    - "AAA"
   answer: 2
-  explanation: "The angle bisector from the vertex divides the isosceles triangle into two smaller triangles. For SAS, you need two sides and the included angle: (1) the two legs are given as congruent (the definition of isosceles), (2) the bisector creates two equal halves of the vertex angle (included between the leg and the bisector), and (3) the bisector itself is shared — equal to itself by the reflexive property. This gives Side-Angle-Side, establishing congruence. CPCTC then delivers the base angles as corresponding parts."
+  explanation: "You have equal sides, the two halves of the angle and the shared line. The angle lies between the two sides. The halves of the base are not yet known to be equal."
 
-- question: "In an isosceles triangle, the 'base angles' are always the two angles that appear at the bottom of the drawn figure."
+- question: "The base angles are always the two angles at the bottom of the drawing."
   type: true-false
   answer: false
-  explanation: "This is the most common identification error. 'Base angles' are defined by their relationship to the congruent sides — they are the angles opposite the two equal legs — not by their geometric position in a diagram. If the triangle is tilted, inverted, or oriented sideways, the base angles are still the two equal ones regardless of where they appear in the figure. The term 'base' is a conceptual label, not a positional one."
+  explanation: "Base angles lie across from the equal sides. You may turn the paper as you like."
 
-- question: "If two angles of a triangle are equal, then the sides opposite those angles must also be equal."
+- question: "If two angles of a triangle are equal, the sides across from them are equal."
   type: true-false
   answer: true
-  explanation: "This is the converse of the Isosceles Triangle Theorem, and it is also true. The converse establishes that the relationship between equal sides and equal opposite angles works in both directions. If you know angle information (two angles are equal), you can conclude side information (the sides opposite them are equal). This bidirectional relationship makes isosceles triangles the class where legs and base angles always come in matched pairs."
+  explanation: "This is the converse. The line that halves the third angle makes two triangles that are congruent by AAS."
 
-- question: "Outline the key steps of the proof of the Isosceles Triangle Theorem. What role does each of SAS and CPCTC play?"
+- question: "In triangle ABC, AB = AC. Prove that the angles at B and C are equal."
   type: short-answer
-  answer: "Draw the angle bisector from the vertex angle to the opposite side. This creates two smaller triangles. Apply SAS: the two legs of the original isosceles triangle are congruent (given), the angle bisector creates two equal halves of the vertex angle (included angle), and the bisector itself is shared by both smaller triangles (reflexive property). SAS establishes that the two smaller triangles are congruent. Then CPCTC (Corresponding Parts of Congruent Triangles are Congruent) delivers the conclusion: the base angles are corresponding parts of the now-proven congruent triangles, so they must be equal."
-  explanation: "SAS does the structural work of establishing congruence; CPCTC does the logical work of extracting a conclusion about parts from the whole congruence. The clever move in this proof is creating a self-comparison — using the angle bisector to split one triangle into two that share a side and have known angle and side relationships — rather than comparing two external triangles."
+  answer: "Let AD halve the angle at A, with D on BC. AB = AC, the angles BAD and CAD are equal, and AD = AD. So ABD and ACD are congruent by SAS. The angles at B and C are matching parts, so they are equal."
+  explanation: "The proof uses only AB = AC, so it holds for every isosceles triangle."
 ```
 
 ## Explainer
 
-Using your knowledge of SAS congruence and CPCTC, you can now understand why isosceles triangles behave so symmetrically. An **isosceles triangle** is one with two equal sides, called the **legs**. The angle between the two legs is the **vertex angle**, and the two remaining angles — each opposite one leg — are the **base angles**. The theorem says: equal sides force equal opposite angles.
+Cut a paper triangle that has two equal sides. Fold it down the middle. The two halves cover each other exactly.
 
-The proof works by creating a clever self-comparison. Draw the **angle bisector** from the vertex angle down to the opposite side. This divides the triangle into two smaller triangles. Now check what SAS requires: two sides and the included angle. The two legs are given as equal (the definition of isosceles). The angle bisector creates two equal halves of the vertex angle. The bisector itself is shared by both smaller triangles — equal to itself by the reflexive property. That gives you two sides and the included angle equal in the two smaller triangles — exactly SAS. Now apply CPCTC: the base angles are corresponding parts of these congruent triangles, so they must be equal.
+A triangle like this is called isosceles. The two equal sides are the legs. The angle between them is the vertex angle. The third side is the base, and the angles at its ends are the base angles. The base does not have to lie at the bottom.
 
-The **converse** works in the other direction: if two angles of a triangle are equal, the sides opposite them are equal. This means angle information implies side information, and vice versa. Together, theorem and converse establish that isosceles triangles are exactly those where legs and base angles come in matched pairs. The equilateral triangle is the limiting case — all three sides equal means all three angles equal, and since the angles must sum to 180°, each is exactly 60°.
+The theorem says: if two sides are equal, the angles across from them are equal.
 
-When solving problems, the most common error is misidentifying the base angles. Base angles are opposite the congruent sides — they are not necessarily at the geometric "bottom" of the figure. If a diagram shows an isosceles triangle tilted or inverted, the base angles are still the two equal ones, wherever they happen to be. In algebraic problems, this equality lets you set up equations: if the base angles are expressed as (3x + 10)° and (5x − 14)°, setting them equal and solving gives x, and then the angle measure follows. The theorem converts the geometry into an equation.
+Here is the proof, line by line. Call the triangle ABC.
+
+AB = AC is given.
+Draw AD, which halves the angle at A, with D on BC.
+The angles BAD and CAD are equal.
+AD belongs to both small triangles.
+So ABD and ACD are congruent by SAS.
+B and C are matching corners.
+So the angle at B equals the angle at C.
+
+Turn the sentence around: if two angles are equal, the sides across from them are equal. This is the converse, and it needs its own proof. Start with equal angles at B and C. Halve the angle at A again. Now you have equal angles at B and C, equal halves at A and the shared line AD. The triangles are congruent by AAS, so AB = AC.
+
+Now an example. The vertex angle is x, and each base angle is 2x. How large are they?
+
+x + 2x + 2x = 180
+5x = 180
+x = 36
+The angles are 36°, 72° and 72°.
+Check: 36 + 72 + 72 = 180.
+
+Sometimes there are two answers. An isosceles triangle has an angle of 50°, but you are not told where. If the 50° lies between the legs, the others are 65° and 65°. If it is a base angle, the others are 50° and 80°.
+
+And if all three sides are equal? Then every pair of angles is equal, so each angle is 60°.

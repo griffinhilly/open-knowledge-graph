@@ -1,0 +1,189 @@
+{
+  "title": "“If” in logic",
+  "intro": "You are learning when “if P, then Q” is broken, and what it does not say.",
+  "errors": {
+    "taken-for-kept": {
+      "means": "One part came true, or nothing went wrong. That can look like keeping the rule.",
+      "next": "Ask: are the if-part and the then-part both true here?"
+    },
+    "taken-for-broken": {
+      "means": "The then-part did not happen, or happened without the if-part.",
+      "next": "Ask: is the if-part true and the then-part false here?"
+    },
+    "taken-for-idle": {
+      "means": "Something did not happen, so nothing can seem to have been tested.",
+      "next": "Look at the if-part alone. Is it true or false?"
+    },
+    "taken-for-said": {
+      "means": "It fits the sentence, or people often mean it as well. So it can seem to be said.",
+      "next": "Ask: could the sentence be true and this claim false?"
+    },
+    "taken-for-added": {
+      "means": "The wording differs, so it can seem that only the listener adds it.",
+      "next": "Say the sentence as “never the first without the second” and compare."
+    },
+    "taken-for-foreign": {
+      "means": "It is not in the words, so it can seem to have nothing to do with them.",
+      "next": "Ask: would many listeners take it from the sentence?"
+    }
+  },
+  "tasks": {
+    "kept-broken-or-idle": {
+      "title": "Kept, broken or idle?",
+      "about": "This checks whether you can tell what a case does to an “if” rule."
+    },
+    "said-or-added": {
+      "title": "Said or added?",
+      "about": "This checks whether you can tell what a sentence says from what listeners add."
+    },
+    "which-cards-to-turn": {
+      "title": "Which cards to turn?",
+      "materials": "paper, scissors or careful tearing, pencil",
+      "setup": "Every card has {k}.\nThe rule: “{r}”",
+      "say": "Cut four cards. Write on the fronts: {c}.\nTest the rule, turning as few as you can.\nWhat could be on each back? Could it break the rule?\nWhich must you turn?\nCompare:\n{x}\nWhy does the second card named in the rule not help?\nNow test: “If somebody takes a kayak, they wear a life jacket.” Whom must you check?",
+      "watch": [
+        {
+          "see": "If you turned the card named in the then-part:",
+          "means": "Many people do, grown-ups too.",
+          "next": "Ask what would have to be on its back to break the rule."
+        },
+        {
+          "see": "If you left out the card without the feature:",
+          "means": "That one is forgotten most often.",
+          "next": "If its back fits the if-part, the rule is broken."
+        },
+        {
+          "see": "If you wanted to turn all four:",
+          "means": "That is safe, but two too many.",
+          "next": "Cross out each card whose back can do no harm."
+        },
+        {
+          "see": "If the kayak case was easy:",
+          "means": "Many people find that.",
+          "next": "List the cases: with and without a kayak, with and without a jacket."
+        }
+      ],
+      "values": {
+        "E and 7\nK: the rule is not about it\n4: whatever is on its back, it cannot break the rule": "E and 7.\nK: the rule is not about it.\n4: whatever is on its back, it cannot break the rule.",
+        "red and circle\nblue and star cannot break the rule": "Red and circle.\nBlue and star cannot break the rule.",
+        "Cairo and tree\nLima and boat cannot break the rule": "Cairo and tree.\nLima and boat cannot break the rule.",
+        "ant and wheel\ndog and wing cannot break the rule": "Ant and wheel.\nDog and wing cannot break the rule."
+      }
+    },
+    "promise-and-pigs": {
+      "title": "Promise and pigs",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A sentence and what happened: {p}",
+      "say": "Write four cases: if-part true or false, then-part true or false.\nIn which could somebody complain?\nCompare: {x}.\nLogic has only true and false. Why might it say “true” where nobody can complain?\nMany find that odd. Write their best reason. Think of “If the moon is a cheese, I am a frog.”\nWrite two sentences: what logic's “if” is good for, and what it leaves out.",
+      "watch": [
+        {
+          "see": "If you want a third answer such as “not decided”:",
+          "means": "That is a sensible thought, and some logics have it.",
+          "next": "Write what the rule about numbers would then say at 7."
+        },
+        {
+          "see": "If you say it is just a rule to learn by heart:",
+          "means": "There is a reason for it.",
+          "next": "Try “false” at 7. What happens to “every number divisible by 4 is even”?"
+        },
+        {
+          "see": "If you think logicians are silly:",
+          "means": "They know the difference and argue about it themselves.",
+          "next": "Write one use where only “not broken” matters."
+        },
+        {
+          "see": "If you find that nobody talks like that:",
+          "means": "That is often true.",
+          "next": "Listen for “if” today and write one sentence that comes close to logic."
+        }
+      ],
+      "values": {
+        "nobody can say: “You broke your word”": "nobody can say, “You broke your word”",
+        "the rule has not been broken; it was not tested either": "the rule has not been broken, and it was not tested either",
+        "the sentence is meant to hold for every number; 7 is not to break it": "the sentence is meant to hold for every number, so 7 should not break it"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The if-part is true and so is the then-part: lamp on, locked.",
+    "g1.r2": "A true if-part with a false then-part: lamp on, not locked.",
+    "g1.r3": "The if-part is false. Lamp off: the rule says nothing about that.",
+    "g1.r4": "The if-part is true and so is the then-part: no meat, green.",
+    "g1.r5": "A true if-part with a false then-part: no meat, and not green.",
+    "g1.r6": "The if-part is false. Uma eats meat: who else gets green plates is left open.",
+    "g1.r7": "The if-part is true and so is the then-part: snow and baking.",
+    "g1.r8": "A true if-part with a false then-part: snow and no baking: the promise is broken.",
+    "g1.r9": "The if-part is false. No snow: the promise was not called upon.",
+    "g1.r10": "The if-part is true and so is the then-part: star and glass.",
+    "g1.r11": "A true if-part with a false then-part: star and no glass.",
+    "g1.r12": "The if-part is false. No star: glass may be in it or not.",
+    "g1.r13": "The if-part is true and so is the then-part: vowel and even.",
+    "g1.r14": "A true if-part with a false then-part: a vowel and an odd number.",
+    "g1.r15": "The if-part is false. K is no vowel: any number may be on its back.",
+    "g1.r16": "The if-part is true and so is the then-part: late and paid.",
+    "g1.r17": "A true if-part with a false then-part: late and not paid.",
+    "g1.r18": "The if-part is false. On time: the rule is not about this book.",
+    "g1.r19": "The if-part is true and so is the then-part: lost and washed.",
+    "g1.r20": "A true if-part with a false then-part: lost and not washed: promise broken.",
+    "g1.r21": "The if-part is false. Not lost: nobody forbade him to wash them all the same.",
+    "g1.r22": "The if-part is true and so is the then-part: barking and somebody there.",
+    "g1.r23": "A true if-part with a false then-part: barking and nobody there.",
+    "g1.r24": "The if-part is false. No barking: people may come to the gate unheard.",
+    "g1.r25": "The if-part is true and so is the then-part: pressed and rung.",
+    "g1.r26": "A true if-part with a false then-part: pressed and not rung.",
+    "g1.r27": "The if-part is false. Not pressed: nothing was promised about that.",
+    "g1.r28": "The if-part is true and so is the then-part: blue and let in.",
+    "g1.r29": "A true if-part with a false then-part: blue and not let in.",
+    "g1.r30": "The if-part is false. Not blue: what holds for yellow the rule does not say.",
+    "g1.r31": "The if-part is true and so is the then-part: won and party.",
+    "g1.r32": "A true if-part with a false then-part: won and no party.",
+    "g1.r33": "The if-part is false. Not won: a party is not forbidden by this.",
+    "g1.r34": "The if-part is true and so is the then-part: flag up and allowed.",
+    "g1.r35": "A true if-part with a false then-part: flag up and not allowed.",
+    "g1.r36": "The if-part is false. Flag down: the rule does not reach that far.",
+    "g1.r37": "The if-part is true and so is the then-part: back door and light.",
+    "g1.r38": "A true if-part with a false then-part: back door and no light.",
+    "g1.r39": "The if-part is false. Front door: the rule is only about the back.",
+    "g1": "A rule and a case. What about the rule? Tap one. Then tap the check mark.",
+    "g1.k": "the if-part came true, and the rule was kept",
+    "g1.b": "the rule was broken",
+    "g1.u": "the if-part did not come true, so the rule was not broken",
+    "g2.r1": "It rules out just this: mowed and not paid.",
+    "g2.r2": "The same thing in other words.",
+    "g2.r3": "A true if-part with a false then-part is ruled out.",
+    "g2.r4": "“All” and “if” do the same here.",
+    "g2.r5": "“Whenever” says it for each time.",
+    "g2.r6": "Express and stopping: ruled out together.",
+    "g2.r7": "To leave is not to stay.",
+    "g2.r8": "The same rule, told of every jar.",
+    "g2.r9": "Five is before six, so the if-part is true.",
+    "g2.r10": "Square and not four-cornered: ruled out.",
+    "g2.r11": "This is what the if-sentence says, with a double not.",
+    "g2.r12": "One expects it. But the sentence is silent about those who do not mow.",
+    "g2.r13": "It may be off for other reasons, a sick referee for example.",
+    "g2.r14": "She could have gone by bus.",
+    "g2.r15": "It is surely meant like that. Taken word for word, it is not said.",
+    "g2.r16": "Likely, and yet the sentence only says that the two go together.",
+    "g2.r17": "About other trains nothing was said.",
+    "g2.r18": "A threat is mostly meant this way. The words leave it open.",
+    "g2.r19": "They might be, for another fault.",
+    "g2.r20": "One must expect that. It was not said.",
+    "g2.r21": "It sounds so. Perhaps both do it at eight, by chance or by habit.",
+    "g2.r22": "Somebody might open the door for him.",
+    "g2.r23": "“If” leaves open whether it happens.",
+    "g2.r24": "Nothing is said about the weather now.",
+    "g2.r25": "Whose bike it is does not come up.",
+    "g2.r26": "Their age is not the subject.",
+    "g2.r27": "“If” does not deny that it happens.",
+    "g2.r28": "Which train comes next is left open.",
+    "g2.r29": "How she sings one does not learn.",
+    "g2.r30": "About numbers the sentence is silent.",
+    "g2.r31": "Weight is not mentioned.",
+    "g2.r32": "It speaks about what holds for a square, not of how many there are.",
+    "g2.r33": "“If” leaves open whether he has it.",
+    "g2": "First the sentence, then a claim. Does the sentence itself say this? Tap one. Then tap the check mark.",
+    "g2.l": "yes: the claim must hold if the sentence is true",
+    "g2.e": "no: but in daily talk many listeners add it",
+    "g2.x": "no: and hardly anybody would take it that way"
+  }
+}

@@ -1,0 +1,191 @@
+{
+ "title": "Sorting into groups",
+ "intro": "You are learning to divide one thing into parts and to sort many things into groups that hold, with a point to make.",
+ "errors": {
+  "overlooks-the-second-question": {
+   "means": "Each group is fine by itself, so the set may seem sound.",
+   "next": "Give each group its question, such as how, where, who or when. Is it always the same one? Then look for a thing that has no group."
+  },
+  "sees-a-mix-where-there-is-one-question": {
+   "means": "The groups look very different, so they may seem mixed.",
+   "next": "Find one question that all of them answer."
+  },
+  "sees-a-gap-where-all-have-a-place": {
+   "means": "You may have thought of a rare case.",
+   "next": "Try your case on each group. Does it really fit none?"
+  },
+  "uses-another-question": {
+   "means": "You used a true fact that answers another question.",
+   "next": "Say the question of the sorting aloud, and answer only that one."
+  },
+  "names-but-does-not-sort": {
+   "means": "You chose a list, a fact or an opinion instead of the point.",
+   "next": "Ask what the reader gains from these groups."
+  }
+ },
+ "tasks": {
+  "do-these-groups-hold": {
+   "title": "Do the groups hold?",
+   "about": "This checks that you can find a mix or a gap in a set of groups."
+  },
+  "find-the-principle": {
+   "title": "Find the principle",
+   "about": "This checks that you can find the question behind a sorting."
+  },
+  "sort-it-twice": {
+   "title": "Sort it twice",
+   "materials": "paper, pencil, scissors",
+   "setup": "Collect {t} and write each on a slip.",
+   "say": "Sort the slips for this reader: {a}. Write the question your groups answer. Then sort them again, by another question, for this reader: {b}. Each time, test every slip: does it have just one place? Which slip was hard to place? What did you change: the border, a group or the question? Write one sentence for each sorting on what the reader can now do.",
+   "watch": [
+    {
+     "see": "If both sortings have the same groups:",
+     "means": "The new reader has not changed anything yet.",
+     "next": "Ask what the second reader has to decide."
+    },
+    {
+     "see": "If one group is called “other” and is the biggest:",
+     "means": "The question may not fit these things.",
+     "next": "Look in “other”: what do the slips have in common?"
+    },
+    {
+     "see": "If a slip fits two groups:",
+     "means": "There may be two questions, or a soft border.",
+     "next": "Write the question above the groups and look again."
+    },
+    {
+     "see": "If every slip has a group but you find no question:",
+     "means": "Then you have only heaps.",
+     "next": "Say what makes the heaps differ."
+    }
+   ]
+  },
+  "three-kinds-of": {
+   "title": "Three kinds of",
+   "materials": "paper and pencil",
+   "setup": "Your subject: {s}.\nOne possible principle: {c}.",
+   "say": "Collect ten cases, real or made up, in a few words each. Choose a principle and make two to four groups. Does each case have one place? Write your point: “There are … kinds of …, and …” Give each group a paragraph: a name, what marks it, one case in two sentences, and how it differs from the group before. Put the group your point rests on last. Sort what people do, not what people are.",
+   "watch": [
+    {
+     "see": "If your groups are labels for people:",
+     "means": "That puts a label on a whole person.",
+     "next": "Sort the moments or actions instead."
+    },
+    {
+     "see": "If your point only gives the number:",
+     "means": "The reader may ask “So what?”",
+     "next": "Finish it: “…, and only one of them …”"
+    },
+    {
+     "see": "If a case fits two groups:",
+     "means": "It may be your most interesting case.",
+     "next": "Say in your text which side it falls on, and why."
+    },
+    {
+     "see": "If every group but one sounds bad:",
+     "means": "It may read like a complaint.",
+     "next": "Find something that each group is good for."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "groups": "Somebody sorts things into these groups. What do you find? Tap one. Then tap the check mark.",
+  "groups.o": "All groups answer one question, and nothing falls between them.",
+  "groups.m": "The groups come from more than one question, so a thing can fit two of them.",
+  "groups.g": "The groups answer one question and forget a case.",
+  "groups.o1": "Every letter is one or the other.",
+  "groups.m1": "Length, mood and place are three questions: a long, sad letter from abroad fits all.",
+  "groups.g1": "Where does a letter of one and a half ounces go?",
+  "groups.m2": "Material, number of players, sound: chess fits the first two.",
+  "groups.o2": "Winner or no winner: no third way.",
+  "groups.g2": "Games for one or for ten have no place.",
+  "groups.g3": "A gray, dry day falls between.",
+  "groups.o3": "Each day is one or the other.",
+  "groups.m3": "A rainy Monday with Grandpa is all three.",
+  "groups.o4": "The last group catches all the rest.",
+  "groups.g4": "The spider and the snail find no place.",
+  "groups.m4": "A pet bird fits two groups.",
+  "groups.m5": "Season, material, owner.",
+  "groups.g5": "Shoes for fall or for all year are forgotten.",
+  "groups.o5": "How does it close? Each shoe has one answer.",
+  "groups.g6": "Children who are six have no ticket.",
+  "groups.o6": "Every age has one place.",
+  "groups.m6": "Age, way of buying, day.",
+  "groups.o7": "Yes or no to one question.",
+  "groups.m7": "A tall pear tree by the river fits everywhere.",
+  "groups.g7": "A tree of twenty feet is left out.",
+  "groups.m8": "Age, use and number of voices.",
+  "groups.g8": "A song of nine minutes has no group.",
+  "groups.o8": "One question, two answers.",
+  "groups.g9": "Where do people wash or sit?",
+  "groups.m9": "Warmth, place, furniture.",
+  "groups.o9": "Every room is in one of the two.",
+  "groups.o10": "Each number of minutes has one place.",
+  "groups.g10": "Who played ten minutes is not counted.",
+  "groups.m10": "Position, time in the team, home.",
+  "groups.o11": "One question decides.",
+  "groups.m11": "A friend’s urgent picture fits all three.",
+  "groups.g11": "The afternoon has been forgotten.",
+  "principle.i1": "Which principle sorts these groups? Tap one. Then tap the check mark.",
+  "principle.i1.why": "A carrot is a root, asparagus a stem, lettuce a leaf and a tomato a fruit.",
+  "principle.i2": "Which principle sorts these groups? Tap one. Then tap the check mark.",
+  "principle.i2.why": "The same person can change groups on the next trip.",
+  "principle.i3": "A new book comes in, and nobody has opened it yet. What follows? Tap one. Then tap the check mark.",
+  "principle.i3.why": "The question is how often a book was read, and “not yet” is an answer, too.",
+  "principle.i4": "Which group is right by this principle? Tap one. Then tap the check mark.",
+  "principle.i4.why": "The question is how it was cooked, not how warm it is.",
+  "principle.i5": "Is this division or classification? Tap one. Then tap the check mark.",
+  "principle.i5.why": "One whole, two parts.",
+  "principle.i6": "Is this division or classification? Tap one. Then tap the check mark.",
+  "principle.i6.why": "Many things, some kinds.",
+  "principle.i7": "Which principle helps these readers most? Tap one. Then tap the check mark.",
+  "principle.i7.why": "A beginner asks: which one do I take for this job?",
+  "principle.i8": "Which principle helps this reader most? Tap one. Then tap the check mark.",
+  "principle.i8.why": "Other reader, other question.",
+  "principle.i9": "What does this sentence need to become the main claim of a text? Tap one. Then tap the check mark.",
+  "principle.i9.why": "It announces groups and says nothing about them.",
+  "principle.i10": "Which claim uses these kinds? Tap one. Then tap the check mark.",
+  "principle.i10.why": "It makes the three kinds show something together.",
+  "principle.i11": "Which part breaks the principle? Tap one. Then tap the check mark.",
+  "principle.i11.why": "The others are areas of work. The king would belong to an area such as “acting.”",
+  "principle.i12": "What is the trouble? Tap one. Then tap the check mark.",
+  "principle.i12.why": "“True” tells how close, and the others tell where you meet.",
+  "principle.i13": "What is the one principle? Tap one. Then tap the check mark.",
+  "principle.i13.why": "All three groups answer “where?”",
+  "principle.i14": "Which change gives one principle? Tap one. Then tap the check mark.",
+  "principle.i14.why": "Now all four groups name a mood.",
+  "principle.i15": "Which word does not belong? Tap one. Then tap the check mark.",
+  "principle.i15.why": "The others are times. Homework is something you do in one of them.",
+  "principle.i16": "Which group? Tap one. Then tap the check mark.",
+  "principle.i16.why": "“10 to 20” includes the 20, “over 20” does not.",
+  "principle.i17": "Which division fits? Tap one. Then tap the check mark.",
+  "principle.i17.why": "Repairs follow the working parts. “Fast, slow, for children” would sort many bicycles into kinds.",
+  "principle.i18": "What is wrong? Tap one. Then tap the check mark.",
+  "principle.i18.why": "A person with a garden may sort waste or not.",
+  "principle.i19": "What serves this reader? Tap one. Then tap the check mark.",
+  "principle.i19.why": "The purpose sets the number of groups.",
+  "principle.i20": "What helps? Tap one. Then tap the check mark.",
+  "principle.i20.why": "A group needs a border that others can use, too.",
+  "principle.i21": "Which principle gives you that? Tap one. Then tap the check mark.",
+  "principle.i21.why": "The eagle and the owl catch animals with their claws; sparrows and ducks do not. All four can fly.",
+  "principle.i22": "Can one question belong to two groups? Tap one. Then tap the check mark.",
+  "principle.i22.why": "The groups can overlap. “By its main reason” would settle it.",
+  "principle.i23": "What follows? Tap one. Then tap the check mark.",
+  "principle.i23.why": "A principle is not right or wrong in itself; it fits a purpose.",
+  "principle.i24": "How do you test for overlap? Tap one. Then tap the check mark.",
+  "principle.i24.why": "If one case fits all groups, there is more than one principle.",
+  "principle.i25": "What would turn this division into the start of a good text? Tap one. Then tap the check mark.",
+  "principle.i25.why": "The parts matter when they show something, say how the water slows down.",
+  "principle.i26": "What will the reader ask? Tap one. Then tap the check mark.",
+  "principle.i26.why": "“Good” needs a measure: sharp, funny, useful for the poster.",
+  "principle.i27": "What does that suggest? Tap one. Then tap the check mark.",
+  "principle.i27.why": "A sorting should show differences. Here nearly everything looks the same.",
+  "principle.i28": "Which order helps the point? Tap one. Then tap the check mark.",
+  "principle.i28.why": "The end carries weight, and the point rests on the brave mistake.",
+  "principle.i29": "What should replace the last group? Tap one. Then tap the check mark.",
+  "principle.i29.why": "The first two tell what the map shows. So must the third.",
+  "principle.i30": "Your friend says, “Fine,” and it is true. What does this case show? Tap one. Then tap the check mark.",
+  "principle.i30.why": "The answer is polite and true. “True or not” would be one principle, “polite or not” another."
+ }
+}

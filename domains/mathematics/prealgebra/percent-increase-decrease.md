@@ -25,42 +25,66 @@ status: validated
 # Percent Increase and Decrease
 
 ## Core Idea
-Percent increase and decrease measure how much a quantity has changed relative to its original value. The formula is: percent change = (amount of change / original amount) × 100. A $50 item on sale for $35 has decreased by $15, which is a 30% decrease (15/50 × 100). This concept is essential for understanding markups, discounts, inflation, population growth, and financial returns. It also introduces multiplicative thinking about change — a 10% increase followed by a 10% decrease does not return to the original value.
+Percent change tells how large a change is compared with the start. Divide the change by the start: from 50 to 35 is 15 less, and 15 ÷ 50 = 0.3, so it is 30% down.
+
+You can also use one factor: 30% down is × 0.7, and 15% up is × 1.15. Each new percent belongs to the number just before it. So 10% up and then 10% down does not bring you back.
 
 ## How It's Best Learned
-Start with concrete scenarios: a store marks up wholesale prices, then puts items on sale. Always emphasize that the percent is relative to the original amount (not the new amount). Practice both directions: given original and new values, find the percent change; given an original value and a percent change, find the new value. Introduce the multiplier approach (a 15% increase means multiply by 1.15) for efficiency.
+1. Write the start and the end: 80 and 60.
+2. Find the change. It is 20 less.
+3. Divide by the start: 20 ÷ 80 = 0.25, so it is 25% down.
+4. Check with a factor: 80 × 0.75 = 60.
+5. Turn it around. 120 rises by 15%, so 120 × 1.15 = 138.
+6. Now go back. After 20% off, the price is 48. That is 80% of the old price, so 48 ÷ 0.8 = 60.
+7. Do two steps in a row with two factors.
+
+If you are stuck, write “100%” under the start number.
 
 ## Common Misconceptions
-- Using the new amount as the denominator instead of the original amount when calculating percent change.
-- Thinking a 50% increase followed by a 50% decrease returns to the original (it actually gives 75% of the original).
-- Confusing the amount of change with the percent of change.
+- “From 80 to 60 is 33%, because 20 ÷ 60.” Divide by the start: 20 ÷ 80 = 25%.
+- “20% up and 20% down cancel.” 1.2 × 0.8 = 0.96, so you end 4% lower.
+- “20 dollars less means 20% less.” That holds only if the start is 100.
+- “Twice as much is 200% more.” It is 100% more.
+- “From 40% to 50% is 10 percent.” It is 10 percentage points, or 25 percent of the start.
 
 ## Questions
 
 ```yaml
-- question: "A jacket originally costs $80 and is now on sale for $60. What is the percent decrease?"
+- question: "A jacket cost 50 dollars and now costs 40. By what percent did the price fall?"
   type: multiple-choice
-  options: ["20%", "25%", "33%", "75%"]
-  answer: 1
-  explanation: "Percent decrease = (change ÷ original) × 100 = (20 ÷ 80) × 100 = 25%. The change is $20 and the original (denominator) is $80. A common error is dividing by the new price ($60), which gives approximately 33% — but that uses the wrong base."
+  options:
+    - "10%"
+    - "25%"
+    - "20%"
+    - "80%"
+  answer: 2
+  explanation: "10 ÷ 50 = 0.2. The answer 25% compares with the new price. 10 is the change in dollars, and 80% is what is left."
 
-- question: "A store increases prices by 20%, then offers a 20% discount. The final price equals the original price."
+- question: "A price goes up by 20% and then down by 20%. It is back where it started."
   type: true-false
   answer: false
-  explanation: "The 20% discount applies to the already-increased price, not the original. Multiplier: 1.20 × 0.80 = 0.96, so the final price is 96% of the original — a 4% net decrease. Each percent change uses the current amount as its base, which is why successive percent changes are multiplicative, not additive."
+  explanation: "1.2 × 0.8 = 0.96, so it ends 4% lower. The second 20% is taken from a larger price."
 
-- question: "A population grows from 4,000 to 5,200. What is the percent increase? Then, using the multiplier method, find the population after a further 15% increase."
+- question: "A town grows from 4,000 people to 5,200. By what percent? How many are there after 15% more?"
   type: short-answer
-  answer: "30% increase (1,200 ÷ 4,000 × 100). After a further 15%: 5,200 × 1.15 = 5,980."
-  explanation: "The multiplier method converts percent change to a factor: a 15% increase means multiply by 1.15 rather than computing 15% of 5,200 separately and adding. This is more efficient and generalizes directly to compound growth problems, where you chain multipliers together."
+  answer: "30%, since 1,200 ÷ 4,000 = 0.3. Then 5,200 × 1.15 = 5,980."
+  explanation: "The second percent starts from 5,200, the number just before."
 ```
 
 ## Explainer
 
-You already know how to find a percent of a number — 30% of 200 is 60. Percent increase and decrease build on this by asking: how large is a change *relative to where you started*? That phrase — "relative to where you started" — is the key, because the original amount is always the denominator.
+Is 5 dollars more a lot? For a pencil it is a lot, and for a bike it is little. So a change is compared with the number you started from.
 
-The formula is: percent change = (amount of change ÷ original amount) × 100. If a shirt drops from $40 to $30, the change is $10 and the original is $40, so the percent decrease is 25%. The most common mistake is dividing by the new amount ($30), which gives approximately 33% — a plausible-sounding number that answers the wrong question. Always ask: "what did we start with?" and put that on the bottom.
+Percent change is the change divided by the start.
 
-You can work the formula in either direction. Given original and new values, find the percent change. Or, given an original value and a percent change, find the new value. For efficiency, use the multiplier shortcut: a 25% decrease means multiply by (1 − 0.25) = 0.75, so $40 × 0.75 = $30 directly. A 15% increase means multiply by 1.15. This one-step approach is faster than finding the change and adding, and it extends naturally to problems with multiple changes.
+Here is one example from start to end. A shirt falls from 40 dollars to 30. The change is 10 dollars. Divide by the start: 10 ÷ 40 = 0.25. So the price is 25% down. Check it: 75% of 40 is 30.
 
-The multiplier approach also reveals a crucial insight: percent changes are *multiplicative*, not additive. A 20% increase followed by a 20% decrease is NOT zero net change — it is 1.20 × 0.80 = 0.96, a 4% net decrease. This is because the second percent applies to a different base than the first. Understanding this is foundational for the exponential growth and decay models you will encounter next, where every change compounds on top of the previous result.
+A common slip is to divide by the new price. 10 ÷ 30 is about 33%. That answers a different question, since it compares with 30.
+
+There is a short way. Write what is there now as a decimal, and call it the factor. A fall of 25% leaves 75%, so the factor is 0.75. A rise of 15% gives 115%, so the factor is 1.15. One multiplication does both steps.
+
+With two changes, multiply twice. Start with 100. Up 20% makes 120. Then take 20% of 120, which is 24, away. That leaves 96. With factors it is 1.2 × 0.8 = 0.96.
+
+You can go back, too. After 30% off, a pair of shoes costs 56 dollars. That 56 is 70% of the old price, so the old price was 56 ÷ 0.7 = 80. Adding 30% of 56 would be wrong, because that percent belongs to 80.
+
+Last, watch the words. Suppose a share of the votes rises from 40% to 50%. It rose by 10 percentage points. Compared with the start of 40, it rose by 25 percent.

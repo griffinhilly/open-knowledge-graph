@@ -1,0 +1,184 @@
+{
+ "title": "When is it proved?",
+ "intro": "You are learning what it takes to prove a claim. That helps you tell a proof from good evidence and from an agreement.",
+ "errors": {
+  "taken-for-given": {
+   "means": "A line near the top can look like something given.",
+   "next": "Look at the claim. Does the if-part say this?"
+  },
+  "taken-for-definition": {
+   "means": "A school word in the line may have suggested a definition.",
+   "next": "Ask whether the line only says what a word means."
+  },
+  "taken-for-follows": {
+   "means": "A line that is true or sounds sure can seem to follow.",
+   "next": "Say which earlier line it follows from, and how."
+  },
+  "taken-for-gap": {
+   "means": "A short reason, or one not named, can look like a gap.",
+   "next": "Try to say the reason in one sentence. If you can, there is no gap."
+  },
+  "taken-for-observation": {
+   "means": "It speaks of the world or of many cases, so looking may seem enough to upset it.",
+   "next": "Ask whether it was shown from definitions or only seen each time."
+  },
+  "taken-for-proof": {
+   "means": "Something well known and very sure can seem proved.",
+   "next": "How do we know it: by looking and measuring, or by an argument?"
+  },
+  "taken-for-agreed": {
+   "means": "It may sound like a rule that people made.",
+   "next": "Ask whether people could simply decide otherwise."
+  }
+ },
+ "tasks": {
+  "what-right-has-this-line": {
+   "title": "What right has it?",
+   "about": "This checks that you can find what gives a line of a proof the right to stand there."
+  },
+  "what-could-upset-it": {
+   "title": "What could upset it?",
+   "about": "This checks that you can tell proofs, observations and agreements apart."
+  },
+  "referee": {
+   "title": "Be the referee",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim:\n“{c}”\nA proof:\n{p}",
+   "say": "1. A referee checks another person’s proof. Beside each line, write what gives the right to it: given, definition, follows from line ..., or nothing.\n2. Ask if you may write the line here, not if it is true. Compare:\n{x}\n3. Is there a gap? If so, is the claim still true? Look for a number that breaks it. Compare:\n{m}\n4. Mend the proof, or the claim.\n5. Write the author one friendly, exact sentence, with the line number.",
+   "watch": [
+    {
+     "see": "If you write “clear” beside a line:",
+     "means": "“Clear” is no reason.",
+     "next": "Name the definition or the line it comes from."
+    },
+    {
+     "see": "If you let a gap through because the claim is true:",
+     "means": "A true claim can have a bad proof.",
+     "next": "Cover the claim and read the lines again."
+    },
+    {
+     "see": "If you find a gap where there is none:",
+     "means": "Two small steps may have been taken at once.",
+     "next": "Write the step between them yourself."
+    },
+    {
+     "see": "If you doubt everything, even 2 + 2 = 4:",
+     "means": "A proof has to begin somewhere.",
+     "next": "Agree first on what may be used without proof."
+    }
+   ],
+   "values": {
+    "the sum of three neighbors such as 4, 5, 6 is divisible by 3": "The sum of three neighbors such as 4, 5, 6 is divisible by 3.",
+    "if n × n is divisible by 4, n is divisible by 4": "If n × n is divisible by 4, n is divisible by 4.",
+    "two odd numbers have an odd product": "Two odd numbers have an odd product.",
+    "the difference of two odd numbers is even": "The difference of two odd numbers is even."
+   }
+  },
+  "court-lab-blackboard": {
+   "title": "Court, lab, blackboard",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The question:\n“{q}”",
+   "say": "1. Three people decide: a judge, a researcher and a mathematician.\n2. Write what each would accept, and what would not be enough.\n3. Compare, judge:\n{c}\n4. Researcher:\n{l}\n5. Mathematician:\n{b}\n6. Who is the right one to ask, and why?\n7. For whom could new facts change the answer?\n8. Say what you know: “It is proved that ...” or “There is good evidence that ...”",
+   "watch": [
+    {
+     "see": "If you think only the mathematician really knows something:",
+     "means": "Questions about the world cannot be proved from definitions.",
+     "next": "Count good evidence as the best there is for them."
+    },
+    {
+     "see": "If you think evidence is only opinion:",
+     "means": "An opinion needs no test.",
+     "next": "Ask what was looked at, how often, and who checked it."
+    },
+    {
+     "see": "If you use the word “proved” for everything:",
+     "means": "In daily talk that is common.",
+     "next": "For now, use it only where no new observation could change anything."
+    },
+    {
+     "see": "If you find no question for the mathematician:",
+     "means": "Such questions often say “always,” “never” or “at most.”",
+     "next": "Try asking whether a triangle can have two right angles."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.r1": "The if-part of the claim says so. One may start from it.",
+  "g1.r2": "That is just what “even” means.",
+  "g1.r3": "Put 2k in place of n and multiply.",
+  "g1.r4": "It is what was to be shown. The step from n to 3n is missing.",
+  "g1.r5": "The if-part. The triangle has been chosen like that.",
+  "g1.r6": "The word square means this.",
+  "g1.r7": "180° - 90° - 90° = 0°. It is worked out from the line above.",
+  "g1.r8": "Four right angles do not make the sides equal. Think of a door.",
+  "g1.r9": "It says what the word prime means.",
+  "g1.r10": "It follows from the two lines above.",
+  "g1.r11": "It stands in the if-part, as the second half.",
+  "g1.r12": "A known law of arithmetic: adding the same number changes nothing in the order.",
+  "g1.r13": "Not for every c. With c = 0 both are 0, and below 0 the order turns round.",
+  "g1.r14": "Two cases give no right to say “every.” And 1 × 1 = 1.",
+  "g1.r15": "It says what the word means. The next line uses it.",
+  "g1.r16": "Simple arithmetic. It shows that 0 has the form asked for.",
+  "g1.r17": "That is what we start from.",
+  "g1.r18": "Nothing links Ada and Ben with Cem and Dina.",
+  "g1.r19": "With at most one a day there would be room for 7 only.",
+  "g1.r20": "Some day has two. Nobody knows which.",
+  "g1.r21": "The if-part of the claim.",
+  "g1.r22": "“Divisible by 4” means this.",
+  "g1.r23": "4k times 4k: four times four is 16, and k × k stays.",
+  "g1.r24": "4 × 4 = 16 is divisible by 16, and 4 is not.",
+  "g1.r25": "The second half of the if-part.",
+  "g1.r26": "That is what the word subset means.",
+  "g1.r27": "What holds for every element of A holds for x.",
+  "g1.r28": "Turned round. B may hold more than A.",
+  "g1.r29": "Add them up: 2j + 2k + 2, and take out the 2.",
+  "g1.r30": "With one letter for both, a and b are always equal. Nothing was shown for 3 and 5.",
+  "g1.r31": "We suppose the if-part and look at what follows.",
+  "g1.r32": "The line says what the word is to mean.",
+  "g1": "Look at the sentence after the arrow ►. What gives the right to write it there? Tap one. Then tap the check mark.",
+  "g1.g": "it is given: the claim starts from it",
+  "g1.d": "it is a definition: it only says what a word in the claim or above means",
+  "g1.f": "it follows from what is known or stands above, not just from what a word means",
+  "g1.n": "nothing: here is a gap",
+  "g2.r1": "One swan of another color was enough.",
+  "g2.r2": "People have watched and measured it. That is very good evidence, and it is still evidence.",
+  "g2.r3": "It is known from measuring. No argument from words alone could show it.",
+  "g2.r4": "The next number could be one that is not.",
+  "g2.r5": "One bone in younger rock would change it.",
+  "g2.r6": "It rests on studies, and new ones can change the picture.",
+  "g2.r7": "A fourth witness or a film could show something else.",
+  "g2.r8": "Two plants are weak evidence. A third can upset it.",
+  "g2.r9": "George Pólya made such a guess, and it first failed at a number above 900 million.",
+  "g2.r10": "Many careful tests agree. A test that did not would be news.",
+  "g2.r11": "Footprints in the middle would be enough to change our minds.",
+  "g2.r12": "Somebody may find an older one.",
+  "g2.r13": "It was shown with letters for all of them: 2j + 2k = 2(j + k).",
+  "g2.r14": "Whoever names one gets one more: N + 1. That holds for each N.",
+  "g2.r15": "It follows from the rules of plane geometry. Measuring only helped to guess it.",
+  "g2.r16": "No list of fractions was searched. The proof shows that such a fraction would contradict itself.",
+  "g2.r17": "All cases of a long list were settled. Only a fault in the list or in the program could upset it.",
+  "g2.r18": "There are only 366 days for it. Nobody has to be asked.",
+  "g2.r19": "The colors show it for all ways at once.",
+  "g2.r20": "5k is half of 10k: k even gives a 0 at the end, k odd a 5.",
+  "g2.r21": "Euclid gave a proof more than 2,000 years ago, and it is still good.",
+  "g2.r22": "It follows. Whether all trains really go north is another question.",
+  "g2.r23": "2k + 1 times itself always has the form 2 × (...) + 1.",
+  "g2.r24": "Through two points there is only one straight line. The rest follows.",
+  "g2.r25": "It is a rule of the game. Another game may have other rules.",
+  "g2.r26": "That is how the word is used. People once chose it.",
+  "g2.r27": "A sign on which people have agreed. Another color would have done.",
+  "g2.r28": "It is what the word is to mean. So 1 is not prime.",
+  "g2.r29": "A habit of writing, and nothing more.",
+  "g2.r30": "An agreement about how to read such a line. With parentheses one can say something else.",
+  "g2.r31": "Written in the rules. For small children other numbers are used.",
+  "g2.r32": "A calendar says so. There are calendars with another start.",
+  "g2.r33": "A name is chosen. Any other letter would do.",
+  "g2.r34": "A custom of map makers. There are old maps with the south on top.",
+  "g2.r35": "A starting point, an axiom. The proofs begin from it.",
+  "g2": "What would it take to give this sentence up? Tap one. Then tap the check mark.",
+  "g2.o": "a new observation could be enough",
+  "g2.p": "only a mistake in the argument",
+  "g2.a": "people would have to agree on something else"
+ }
+}

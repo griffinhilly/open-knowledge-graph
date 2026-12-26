@@ -21,33 +21,42 @@ status: validated
 # Deductive vs. Inductive Reasoning
 
 ## Core Idea
-Deductive reasoning moves from general rules to specific conclusions: if the premises are true and the reasoning is valid, the conclusion is guaranteed. Inductive reasoning moves from specific observations to general patterns: the conclusion is probable but never certain. Mathematics relies primarily on deduction — a theorem proven deductively is true forever. Science relies heavily on induction — observing that the sun has risen every day does not logically guarantee it will rise tomorrow, but it provides strong evidence. Understanding the difference is essential because it determines how much confidence you can place in a conclusion.
+Some arguments are tight: if the reasons are true, the conclusion must be true. These are called **deductive**. Others make the conclusion likely, and something new can still upset it. These are called **inductive**. “All tickets in the box are blue, so mine will be blue” is tight. “The last forty were blue, so mine will be blue” is only likely. We need both, one to find things out and one to settle them.
 
 ## How It's Best Learned
-Present matched pairs. Deductive: "All even numbers are divisible by 2. 14 is even. Therefore 14 is divisible by 2." Inductive: "14 is divisible by 2. 28 is divisible by 2. 42 is divisible by 2. It seems like all multiples of 14 are divisible by 2." Have students classify real arguments as deductive or inductive. Then discuss: which type gives certainty? Which type generates new conjectures? Both are valuable, but for different purposes.
+1. Write an argument in two lines: the reasons, then the conclusion.
+2. Suppose that the reasons are true, even if you doubt them.
+3. Try to tell a story where the conclusion is false all the same.
+4. If no story is possible, it is deductive. If a story is possible, it is at best inductive.
+5. If it is inductive, ask how strong it is. How many cases, how different, and who chose them?
+6. Write one piece of news that would make it stronger and one that would make it weaker.
+
+If you are stuck, use the box of tickets, once with “all” and once with “the last forty.”
 
 ## Common Misconceptions
-- Thinking inductive reasoning is "bad" because it is not certain. Induction is how we form hypotheses and discover patterns — without it, we would have nothing to prove deductively.
-- Confusing mathematical induction (a deductive proof technique) with inductive reasoning (reasoning from examples). Despite the name, mathematical induction is a form of deductive proof.
-- Believing that deductive reasoning always starts from obviously true statements. Deduction can start from any premises, including hypothetical or false ones.
+- “Deductive means from the general to the particular.” Often it is so, but not always. The test is whether the conclusion must be true.
+- “Inductive arguments are bad.” We could not take one step without them. They can be strong or weak.
+- “Deductive arguments always end in a truth.” From false reasons something false can follow, quite tightly.
+- “Many cases make it certain.” They make it likely. Certain is something else.
+- “Mathematical induction is inductive.” In spite of its name it is a way to prove, and it is tight.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an example of deductive reasoning?"
+- question: "Which argument is deductive?"
   type: multiple-choice
   options:
-    - "I have seen 50 swans, all white, so all swans must be white."
-    - "Every square has four right angles. This shape is a square. Therefore it has four right angles."
-    - "My last three tests were A's, so I will probably get an A on the next test."
-    - "The pattern 2, 4, 8, 16 doubles each time, so the next number is probably 32."
+    - "The last fifty swans were white, so the next one will be white."
+    - "Kim is taller than Leo, and Leo is taller than Mia, so Kim is taller than Mia."
+    - "My last three cakes rose in this oven, so the one that I am baking now will rise."
+    - "Nearly all buses are late in snow, it snows, so this one will be late."
   answer: 1
-  explanation: "Option B moves from a general rule (all squares have four right angles) to a specific conclusion about a particular shape. The conclusion is guaranteed if the premises are true — that is deduction. Options A, C, and D all generalize from specific observations, which is induction — the conclusions are plausible but not guaranteed."
+  explanation: "If the two reasons about Kim, Leo and Mia are true, the conclusion must be true. In the others the reasons can be true and the conclusion false."
 
 - question: "Inductive reasoning can provide absolute certainty that a conclusion is true."
   type: true-false
   answer: false
-  explanation: "Inductive reasoning provides evidence and increases probability, but never guarantees certainty. No matter how many confirming cases you observe, there could always be an exception you have not seen. Only deductive reasoning — where the conclusion follows necessarily from the premises — provides absolute certainty (given true premises)."
+  explanation: "Inductive reasons make a conclusion likely. There could still be an exception that you have not seen. In a deductive argument the conclusion must be true if the reasons are true."
 
 - question: "A student notices that 3 + 5 = 8, 7 + 11 = 18, 13 + 17 = 30, and 19 + 23 = 42. She conjectures: 'The sum of any two odd primes is even.' Is her reasoning inductive or deductive? How could she turn it into a deductive argument?"
   type: short-answer
@@ -57,12 +66,22 @@ Present matched pairs. Deductive: "All even numbers are divisible by 2. 14 is ev
 
 ## Explainer
 
-There are two fundamentally different ways to reason, and understanding the boundary between them is one of the most important things you will learn in logic.
+There is a box of tickets. Case one: you are told that all are blue. You draw one. What color is it? Blue, and it cannot be otherwise. Case two: nobody tells you anything, but the last forty were blue. What color now? Probably blue.
 
-Deductive reasoning starts with general premises and draws specific conclusions that are guaranteed to follow. The classic form is: "All A are B. X is an A. Therefore X is B." If both premises are true, the conclusion must be true — there is no wiggle room, no exceptions, no probability involved. This is the type of reasoning used in mathematical proofs, where once something is proven, it stays proven forever. When Euclid proved there are infinitely many prime numbers around 300 BCE, that proof is still valid today and will be valid for all time. That is the power of deduction.
+Between “must” and “probably” runs the border between **deductive** and **inductive** arguments. A deductive one has a conclusion that must be true if the reasons are. An inductive one has a conclusion that is only likely.
 
-Inductive reasoning goes the other direction: it starts with specific observations and infers a general rule. You notice that 2, 4, 6, 8, 10 are all even and all equal to 2 times something, and you conjecture that every even number is 2 times some integer. The conclusion is reasonable — strongly supported, even — but it is not logically guaranteed by the observations. You checked five cases out of infinitely many. Induction gives you plausible conjectures, not proven theorems.
+You may have learned that deductive goes from the general to the particular, and inductive the other way. The Internet Encyclopedia of Philosophy calls this too crude. Take “Lima is in Peru, Lina lives in Lima, so Lina lives in Peru.” Nothing in it is general, yet it is as tight as can be.
 
-The practical relationship between the two is complementary, not competitive. Induction is how you discover patterns: you look at examples, notice regularities, and formulate conjectures. Deduction is how you confirm them: you construct a logical argument that works for all cases, not just the ones you have checked. In practice, mathematical progress almost always starts with inductive exploration and ends with deductive proof. The examples inspire the conjecture; the proof settles it.
+Here is how the two work together.
 
-One naming trap to watch for: "mathematical induction" is actually a deductive proof technique, despite its name. When you prove something by mathematical induction (which you will encounter later in this course), you are not generalizing from examples — you are using a rigorous logical structure that covers every case. The name is historical and misleading, but the method is purely deductive. The distinction between everyday inductive reasoning and the proof technique called "mathematical induction" is one you should flag now so it does not confuse you later.
+1. You add odd numbers: 3 + 5 = 8, 7 + 11 = 18 and 13 + 9 = 22. Always even.
+2. Your guess: odd plus odd is always even. So far you reason inductively, from three small cases.
+3. You try 101 + 57 = 158. The guess is stronger, but not certain.
+4. Now a drawing. Every odd number is a row of pairs with one dot left over. Put two such numbers together. The two leftover dots make a pair, and nothing is left over.
+5. That works for every two odd numbers, also for ones nobody will ever write down. Now it is deductive.
+
+An inductive argument can be made stronger with more cases, different ones, chosen by lot. One new fact can also pull it down. Perhaps the forty tickets had all been lying on top.
+
+A deductive argument cannot be pulled down by new facts, unless one of its reasons turns out to be false.
+
+Judges, doctors and detectives mostly work with “likely.” Mathematicians want “must” at the end.

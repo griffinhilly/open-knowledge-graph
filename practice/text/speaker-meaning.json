@@ -1,0 +1,186 @@
+{
+ "title": "What a speaker means",
+ "intro": "You are learning when somebody means something, and how that differs from what the words mean.",
+ "errors": {
+  "reads-it-as-a-mere-sign": {
+   "means": "No words are spoken, so it may look as if nobody were speaking.",
+   "next": "Ask: did somebody do this so that others would notice?"
+  },
+  "hears-a-message": {
+   "means": "You learn something from it, and that can feel like being told.",
+   "next": "Ask: does anybody want you to see a wish to tell you something?"
+  },
+  "suspects-a-trick": {
+   "means": "A person is behind it, or something comes out that was not meant to.",
+   "next": "Ask: is there somebody with a plan that must stay hidden?"
+  },
+  "takes-the-words-as-they-are": {
+   "means": "The words make sense by themselves.",
+   "next": "Look at the scene. Would somebody say just this here, and no more?"
+  },
+  "hears-irony": {
+   "means": "There may be something funny or annoyed about it.",
+   "next": "Ask: does the speaker really think the reverse?"
+  },
+  "hears-a-picture": {
+   "means": "The sentence is lively, so it may sound like a picture.",
+   "next": "Ask: is one thing spoken of as if it were another?"
+  },
+  "hears-a-request": {
+   "means": "The speaker would perhaps like something.",
+   "next": "Ask: is the listener the one who could do it, here and now?"
+  }
+ },
+ "tasks": {
+  "sign-message-or-trick": {
+   "title": "Sign, message or trick?",
+   "about": "This checks whether you can tell if somebody means something."
+  },
+  "words-and-what-is-meant": {
+   "title": "Words and meaning",
+   "about": "This checks whether you can compare what words say with what a speaker means."
+  },
+  "one-sentence-three-meanings": {
+   "title": "One sentence, three scenes",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One sentence:\n{s}",
+   "say": "Invent three little scenes where it is said.\nIn one, the speaker means just what the words say.\nIn one, about the opposite.\nIn one, more than the words say: something is to be done.\nFor each, write who, where and what everybody can see.\nCompare:\n{x}\nThe words did not change. What did?\nWrite two clues for each scene that show the listener what is meant.",
+   "watch": [
+    {
+     "see": "If scene 2 only works with a certain tone:",
+     "means": "Tone helps, but in a letter there is none.",
+     "next": "Change the scene so that a reader knows without hearing it."
+    },
+    {
+     "see": "If scene 3 sounds like an order:",
+     "means": "Then the words already say it.",
+     "next": "Let the speaker say less and let the scene say the rest."
+    },
+    {
+     "see": "If the listener in your scene could misunderstand:",
+     "means": "That happens in life as well.",
+     "next": "Add one thing that both can see."
+    },
+    {
+     "see": "If you find a fourth meaning:",
+     "means": "Sentences can do a great deal.",
+     "next": "Write it down with its scene."
+    }
+   ],
+   "values": {
+    "just so: noted in the list\nopposite: he is an hour late\nmore: I am not ready, please wait outside": "Just so: noted in the list.\nOpposite: he is an hour late.\nMore: I am not ready, please wait outside.",
+    "just so: compared with the others\nopposite: a crumb lies on the plate\nmore: leave some for the others": "Just so: compared with the others.\nOpposite: a crumb lies on the plate.\nMore: leave some for the others.",
+    "just so: after the storm\nopposite: it has just been torn off\nmore: please go, or: please close it": "Just so: after the storm.\nOpposite: it has just been torn off.\nMore: please go, or: please close it.",
+    "just so: she knew all the names\nopposite: he has forgotten his own bag\nmore: tell us how the song goes": "Just so: she knew all the names.\nOpposite: he has forgotten his own bag.\nMore: tell us how the song goes."
+   }
+  },
+  "message-without-words": {
+   "title": "Message without words",
+   "materials": "a mirror or a partner; paper and pencil",
+   "setup": "A message:\n{m}",
+   "say": "Send it without words or writing: with hands, face, things or sounds.\nAlone: use a mirror, and write what a stranger would understand. With a partner: let the partner guess.\nGrice’s points: do you want the other to believe or do something? Should the other notice that wish? Does noticing help?\nNow hide your wish. Is it still telling? Write two sentences.",
+   "watch": [
+    {
+     "see": "If the partner guesses something else:",
+     "means": "The sign can be read in two ways.",
+     "next": "Add what both of you can see, or do it in two steps."
+    },
+    {
+     "see": "If you cannot think of a hidden way:",
+     "means": "Think of a trick or a false trail.",
+     "next": "Write what the other would believe, and what must stay unknown."
+    },
+    {
+     "see": "If the gesture is one that everybody knows:",
+     "means": "Then an agreement helps you, as with words.",
+     "next": "Try once without any known gesture."
+    },
+    {
+     "see": "If you say: “A sneeze also tells something”:",
+     "means": "It shows something.",
+     "next": "Ask: did the one who sneezed want me to notice that they wanted it?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sgn": "Does anybody mean something by it? Tap one. Then tap the check mark.",
+  "sgn.n": "It shows something, and nobody is telling anybody anything.",
+  "sgn.m": "Somebody wants you to understand, and wants you to see that they want it.",
+  "sgn.h": "A person is behind it, and the plan works only if you do not notice.",
+  "sgn.r1": "They show that rain is near, and clouds tell nobody anything.",
+  "sgn.r2": "It may show that he has a cold; he does not say so by sneezing.",
+  "sgn.r3": "An animal went by and did not want to tell you.",
+  "sgn.r4": "The smell shows it without wanting anything.",
+  "sgn.r5": "The red face gives something away against her will.",
+  "sgn.r6": "One can read them, and the tree tells nothing.",
+  "sgn.r7": "The creaking is no message.",
+  "sgn.r8": "You learn that he is asleep, and he does not mean to say it.",
+  "sgn.r9": "It lacks water; it does not ask for any in the sense meant here.",
+  "sgn.r10": "The yawn shows that he is tired, and he would rather it did not.",
+  "sgn.r11": "One can tell that hours have gone by.",
+  "sgn.r12": "She wants you to notice, and to see that she wants it; a famous example.",
+  "sgn.r13": "He shows it to everyone in order to say something.",
+  "sgn.r14": "Knocks can carry a message when somebody means them so.",
+  "sgn.r15": "She wants them to see that she wants quiet.",
+  "sgn.r16": "It is laid for those who come after them.",
+  "sgn.r17": "This cough is meant to warn you, openly to you.",
+  "sgn.r18": "By this custom the town shows that it is in mourning.",
+  "sgn.r19": "The bell is rung to tell them.",
+  "sgn.r20": "He wants you to see that he asks something.",
+  "sgn.r21": "Agreed on, seen and understood.",
+  "sgn.r22": "She wants them to see that they should stop.",
+  "sgn.r23": "It works only if Dad does not see who stands behind it.",
+  "sgn.r24": "She wants him to think so without noticing her plan.",
+  "sgn.r25": "The dogs must not find out.",
+  "sgn.r26": "If she knew about the flour, it would not work.",
+  "sgn.r27": "The police are to find it and not to know that it was put there.",
+  "sgn.r28": "They are not supposed to know about it.",
+  "sgn.r29": "The guests are to believe the clock and not to notice Nora.",
+  "sgn.r30": "The guard must think that it was an animal or a person there.",
+  "sgn.r31": "The enemy must not see the plan.",
+  "sgn.r32": "The others are to think that somebody is calling.",
+  "sgn.r33": "She is to believe something, and not to learn why.",
+  "rel": "What does the speaker mean, compared with the words? Tap one. Then tap the check mark.",
+  "rel.l": "Words and meaning fall together here.",
+  "rel.o": "The words praise and the speaker means the reverse, or the other way round: irony.",
+  "rel.p": "One thing is spoken of as if it were another: metaphor.",
+  "rel.r": "The words state or ask something, and the speaker makes a request in this way.",
+  "rel.r1": "The vet needs just this fact.",
+  "rel.r2": "They are measuring; nothing else is wanted.",
+  "rel.r3": "The guide says how the cave is.",
+  "rel.r4": "A real lion is meant.",
+  "rel.r5": "Words, face and meaning agree.",
+  "rel.r6": "Here the ability itself is the question.",
+  "rel.r7": "The number is wanted, and the number is given.",
+  "rel.r8": "He reports what he sees.",
+  "rel.r9": "He means it, as the cup shows.",
+  "rel.r10": "Nobody praises that: he means that it was badly done.",
+  "rel.r11": "She means that the day was badly picked.",
+  "rel.r12": "Everybody at the station knows better.",
+  "rel.r13": "The flower bed shows what she thinks.",
+  "rel.r14": "Thoughtful is just what he is not.",
+  "rel.r15": "It was a flop.",
+  "rel.r16": "She got nothing.",
+  "rel.r17": "She does not believe a word of it.",
+  "rel.r18": "They fall apart.",
+  "rel.r19": "She is lively and leaves a mess; no wind is meant.",
+  "rel.r20": "It shocked him; there was no tool.",
+  "rel.r21": "Everything lies about and grows over; no trees are meant.",
+  "rel.r22": "She does most of the work.",
+  "rel.r23": "It creaks; bridges do not complain.",
+  "rel.r24": "It flows on and does not come back.",
+  "rel.r25": "There is too much of it; no water is meant.",
+  "rel.r26": "It is soft and warm.",
+  "rel.r27": "Little goes on there in winter.",
+  "rel.r28": "She would like him to shut it.",
+  "rel.r29": "The speaker would like some bread.",
+  "rel.r30": "The tall one is to get it down.",
+  "rel.r31": "He would like to sit down.",
+  "rel.r32": "They are to stop whispering.",
+  "rel.r33": "Finn is to take the dog out.",
+  "rel.r34": "The talk is about going to bed, not about the clock.",
+  "rel.r35": "He asks for less noise.",
+  "rel.r36": "Jo is to put it back."
+ }
+}

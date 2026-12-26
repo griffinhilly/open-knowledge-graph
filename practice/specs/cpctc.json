@@ -1,0 +1,659 @@
+{
+ "topic": "cpctc",
+ "learner": "self",
+ "understand": {
+  "def": "CPCTC: corresponding parts of congruent triangles are congruent; when two triangles are congruent, every matching pair of sides and angles is equal",
+  "order": "first show that the triangles are congruent (SSS, SAS, ASA, AAS), then use the matching parts",
+  "not": "it can never be the reason that triangles are congruent",
+  "match": "the order of the letters tells which parts match",
+  "plan": "to show that two lengths or angles are equal, look for two triangles that hold them"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "names the test that shows two triangles congruent"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the steps of a proof in order"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "reads off matching parts, plans proofs and finds circular reasons"
+  },
+  "copy": {
+   "claim": "transfer",
+   "does": "copies an angle with a compass and proves that it is equal"
+  }
+ },
+ "errors": {
+  "asks-for-all-six": {
+   "looks": "wants all six parts checked",
+   "suggests": "a test needs three; the other three follow",
+   "next": "which tests do you know?"
+  },
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "names-the-test-again": {
+   "looks": "gives the test as the reason for a part",
+   "suggests": "the test speaks about whole triangles",
+   "next": "what allows you to go from the triangles to one part?"
+  },
+  "names-what-not-why": {
+   "looks": "says the claim again in place of a reason",
+   "suggests": "a reason names an earlier fact",
+   "next": "ask “how do you know?” once more"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "says-settled-although-it-is-open": {
+   "looks": "takes the facts for enough although another figure fits them too",
+   "suggests": "a fact was perhaps added by eye",
+   "next": "try to draw a second, different figure with the same facts"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the steps from last to first",
+   "suggests": "a proof starts with what is given",
+   "next": "which step needs nothing else as its reason?"
+  },
+  "swaps-two-steps": {
+   "looks": "puts a later step before an earlier one",
+   "suggests": "matching parts may be used only after the triangles are shown to be congruent",
+   "next": "which step needs the other one as its reason?"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "takes-ssa-for-a-test": {
+   "looks": "takes SSA for a test",
+   "suggests": "two different triangles may fit",
+   "next": "does the angle lie between the two sides?"
+  },
+  "turns-the-sentence-around": {
+   "looks": "uses the converse, the sentence turned around, as if it were the same sentence",
+   "suggests": "“if A, then B” does not say “if B, then A”; each needs its own reason",
+   "next": "say first what is given, then what follows"
+  },
+  "uses-the-end-as-a-start": {
+   "looks": "uses what is to be shown as a reason",
+   "suggests": "that goes in a circle",
+   "next": "what is given, and what do you want to show?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "first-the-test",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "congruent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rule"
+    ]
+   }
+  },
+  {
+   "id": "order-of-a-proof",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "kite",
+      "steps": [
+       "write down AB = AD, CB = CD and AC = AC",
+       "conclude that ABC and ADC are congruent by SSS",
+       "conclude that the angles BAC and DAC are equal",
+       "say that AC halves the angle at A"
+      ]
+     },
+     {
+      "id": "halved",
+      "steps": [
+       "write down AB = AC, AD = AD and the equal angles between them",
+       "conclude that ABD and ACD are congruent by SAS",
+       "conclude that BD = CD",
+       "say that D is the middle of BC"
+      ]
+     },
+     {
+      "id": "cross",
+      "steps": [
+       "write down MA = MC, MB = MD and the equal angles at M",
+       "conclude that MAB and MCD are congruent by SAS",
+       "conclude that the angles at A and C are equal",
+       "say that AB and CD are parallel, by alternate interior angles"
+      ]
+     },
+     {
+      "id": "para",
+      "steps": [
+       "draw the diagonal AC",
+       "note the equal alternate interior angles at both ends of AC",
+       "conclude that ABC and CDA are congruent by ASA",
+       "conclude that AB = CD"
+      ]
+     },
+     {
+      "id": "perp",
+      "steps": [
+       "note MA = MB, PM = PM and two right angles at M",
+       "conclude that PMA and PMB are congruent by SAS",
+       "conclude that PA = PB",
+       "say that P is equally far from A and B"
+      ]
+     },
+     {
+      "id": "rect",
+      "steps": [
+       "write down AB = DC, BC = CB and the right angles at B and C",
+       "conclude that ABC and DCB are congruent by SAS",
+       "conclude that AC = DB",
+       "say that both diagonals are equally long"
+      ]
+     },
+     {
+      "id": "pond",
+      "steps": [
+       "choose a point M and walk from A over M, just as far, to C",
+       "do the same from B over M to D",
+       "conclude that MAB and MCD are congruent by SAS",
+       "conclude that AB = CD",
+       "measure CD and give this as the width AB of the building"
+      ]
+     },
+     {
+      "id": "angle",
+      "steps": [
+       "draw an arc around A that meets its sides in B and C",
+       "draw the same arc around D; it meets the new ray in E",
+       "mark F on this arc, as far from E as C is from B",
+       "conclude that ABC and DEF are congruent by SSS",
+       "conclude that the angles at A and D are equal"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-you-conclude",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "ABC and PQR are congruent, in this order.",
+      "a": "the one at Q",
+      "no": {
+       "the one at R": "pairs-the-wrong-parts",
+       "the one at P": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "ABC and PQR are congruent, in this order.",
+      "a": "RP",
+      "no": {
+       "PQ": "pairs-the-wrong-parts",
+       "QR": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "ABC and DEF are congruent, in this order. AB = 5, EF = 7, CA = 9.",
+      "a": "7",
+      "no": {
+       "5": "pairs-the-wrong-parts",
+       "9": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "ABC and DEF are congruent, in this order. The angle at A is 50°, at E it is 60°.",
+      "a": "70°",
+      "no": {
+       "60°": "pairs-the-wrong-parts",
+       "110°": "forgets-to-subtract"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "ABC and DEF are congruent, in this order. BC = 2x + 1 and EF = 11.",
+      "a": "5",
+      "no": {
+       "6": "may-be-guessing",
+       "11": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Triangles XYZ and KLM are congruent with X to L, Y to M, Z to K.",
+      "a": "LMK",
+      "no": {
+       "KLM": "pairs-the-wrong-parts",
+       "MKL": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You want to show that two angles are equal. Both lie in triangles.",
+      "a": "that the triangles are congruent",
+      "no": {
+       "that the angles look equal": "goes-by-the-look",
+       "that all six parts match": "asks-for-all-six"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The triangles are congruent, because their matching parts are equal by CPCTC.”",
+      "a": "it goes in a circle",
+      "no": {
+       "nothing": "uses-the-end-as-a-start",
+       "CPCTC is only for angles": "claims-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Known: AB = DE, BC = EF, CA = FD",
+      "a": "the three angles match",
+      "no": {
+       "the three sides match": "names-what-not-why",
+       "nothing without an angle": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Known: AB = DE, AC = DF, and the angles at A and D are equal.",
+      "a": "BC = EF",
+      "no": {
+       "AB = AC": "pairs-the-wrong-parts",
+       "the angles at B and F are equal": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Known: the three angles of ABC and DEF match.",
+      "a": "no, only the shape is fixed",
+      "no": {
+       "yes, by CPCTC": "takes-similar-for-congruent",
+       "no, AAA needs a right angle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Known: AB = DE, BC = EF, and the angles at A and D are equal.",
+      "a": "not from this alone",
+      "no": {
+       "yes, by SAS and CPCTC": "takes-ssa-for-a-test",
+       "no, AC never equals DF": "claims-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two triangles have equal areas.",
+      "a": "no, that is no test",
+      "no": {
+       "yes, by CPCTC": "uses-the-end-as-a-start",
+       "no, areas are never equal": "claims-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "ABCD is a kite: AB = AD, CB = CD. You draw AC.",
+      "a": "those at B and D",
+      "no": {
+       "those at A and C": "pairs-the-wrong-parts",
+       "all four": "claims-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "ABCD is a kite: AB = AD, CB = CD. Someone draws BD, not AC.",
+      "a": "not always",
+      "no": {
+       "yes, always": "says-settled-although-it-is-open",
+       "no, never": "claims-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "AC and BD halve each other at M.",
+      "a": "MAB and MCD",
+      "no": {
+       "MAB and MBC": "pairs-the-wrong-parts",
+       "ABC and ABD": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "AC and BD halve each other at M. MAB and MCD are congruent.",
+      "a": "the one at C",
+      "no": {
+       "the one at D": "pairs-the-wrong-parts",
+       "the one at M": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In ABC the sides AB and AC are equal. You draw AM to the middle M of BC.",
+      "a": "they match, and make 180° together",
+      "no": {
+       "all lines to a middle do that": "claims-too-much",
+       "the drawing shows it": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1. AB = CD, given\n2. AC = AC\n3. ABC and CDA are congruent.\n4. BC = DA, matching parts",
+      "a": "line 3",
+      "no": {
+       "line 2": "finds-the-wrong-slip",
+       "line 4": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "AC and BD cross at M.\n1. MA = MC, MB = MD\n2. The angles at M are equal.\n3. MAB and MCD are congruent by SAS.\n4. The angles at A and D are equal.",
+      "a": "line 4",
+      "no": {
+       "line 2": "finds-the-wrong-slip",
+       "line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1. The angles at A and D are equal by CPCTC.\n2. AB = DE, AC = DF, given\n3. So ABC and DEF are congruent by SAS.",
+      "a": "line 1",
+      "no": {
+       "line 2": "finds-the-wrong-slip",
+       "none": "uses-the-end-as-a-start"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A proof ends with the letters CPCTC.",
+      "a": "matching parts of congruent triangles are equal",
+      "no": {
+       "triangles with equal parts are congruent": "turns-the-sentence-around",
+       "similar triangles have equal sides": "takes-similar-for-congruent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If two triangles are congruent, their angles match.”",
+      "a": "equal angles, so congruent: false",
+      "no": {
+       "equal angles, so congruent: true": "turns-the-sentence-around",
+       "not congruent, so no equal angles: true": "turns-the-sentence-around"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A folding chair: two equal bars are joined in their middles.",
+      "a": "matching sides of congruent triangles",
+      "no": {
+       "the bars are parallel": "may-be-guessing",
+       "both are made of wood": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You build two triangles from strips of 7, 8 and 9 cm.",
+      "a": "no, SSS and then CPCTC",
+      "no": {
+       "yes, each of the three": "says-open-although-it-is-settled",
+       "no, paper triangles always match": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "ABC is congruent to DEF, and DEF is congruent to GHK, in these orders.",
+      "a": "HK",
+      "no": {
+       "GH": "pairs-the-wrong-parts",
+       "KG": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "ABC is congruent to ACB, in this order.",
+      "a": "AB = AC",
+      "no": {
+       "BC is the longest side": "may-be-guessing",
+       "nothing, it is the same triangle": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two congruent triangles lie mirrored.",
+      "a": "yes, all of them",
+      "no": {
+       "only the sides": "goes-by-the-look",
+       "only the angles": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two congruent quadrilaterals",
+      "a": "yes, congruent means just that",
+      "no": {
+       "no, only triangles have that": "claims-too-much",
+       "only if they are squares": "claims-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You need PA = PB. The figure has the triangles PMA and PMB.",
+      "a": "PA = PB",
+      "no": {
+       "MA = MB": "uses-the-end-as-a-start",
+       "PM = PM": "uses-the-end-as-a-start"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A proof ends: “So the angles at B and E are equal.”",
+      "a": "matching parts",
+      "no": {
+       "they look equal": "goes-by-the-look",
+       "SAS": "names-the-test-again"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Someone checks a congruent pair and finds that all six parts agree.",
+      "a": "no, a test uses three",
+      "no": {
+       "yes, all six": "asks-for-all-six",
+       "yes, for large triangles": "asks-for-all-six"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "copy-an-angle",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "35°"
+     },
+     {
+      "w": "50°"
+     },
+     {
+      "w": "70°"
+     },
+     {
+      "w": "110°"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a compass, a ruler, a pencil, a protractor for the test at the end",
+   "setup": "draw an angle of about {w} with its corner at A; do not write down its size; draw a new ray from a point D",
+   "ask": "draw an arc of 5 cm around A; it meets the sides in B and C | draw the same arc around D; it meets the ray in E | open the compass from B to C; draw an arc of this size around E; it meets the first arc in F | join D and F: is the new angle as large as the old one? test it | now the proof: which three lengths are equal because the compass kept them? which test is that? what do you conclude, and by which reason? | why would it be wrong to begin with “the angles are equal”?",
+   "watch": [
+    {
+     "see": "the new angle is larger or smaller",
+     "means": "the compass moved between two arcs",
+     "next": "check the opening against B and C again"
+    },
+    {
+     "see": "the reason for equal angles is SSS",
+     "means": "SSS shows the triangles; the angles come after",
+     "next": "which reason speaks about matching parts?"
+    },
+    {
+     "see": "the arc around E is drawn on the other side",
+     "means": "then the copy is mirrored",
+     "next": "is it still an equal angle?"
+    },
+    {
+     "see": "the proof has three lengths, SSS, matching parts",
+     "means": "that is the whole proof",
+     "next": "could you copy a whole triangle this way?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad and close it when you finish"
+  }
+ ],
+ "left_out": {
+  "why the tests work": "triangle-congruence-sss, -sas, -asa-aas"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Congruence_(geometry)"
+ ],
+ "lines": {
+  "kite": "Given: AB = AD and CB = CD. Why does AC halve the angle at A? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "kite.why": "Three equal sides come before the test. Matching parts come after it.",
+  "halved": "Given: AB = AC. AD halves the angle at A, with D on BC. Why is D the middle of BC? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "halved.why": "BD = CD is a matching part, so the triangles must be congruent before.",
+  "cross": "AC and BD halve each other at M. Why are AB and CD parallel? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "cross.why": "The equal angles at A and C are matching parts. They make the lines parallel.",
+  "para": "ABCD is a parallelogram. Why is AB = CD? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "para.why": "Without the diagonal there are no triangles, and without triangles no matching parts.",
+  "perp": "P lies on the perpendicular bisector of AB, which meets AB at M. Why is P equally far from A and B? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "perp.why": "The last step says in words what PA = PB means.",
+  "rect": "ABCD is a rectangle. Why are its diagonals equal? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "rect.why": "AC and DB are matching sides, so they come after the test.",
+  "pond": "You want the width AB of a building. You cannot measure through it. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "pond.why": "You may measure CD in place of AB only when you know that they match.",
+  "angle": "You copy the angle at A to a new ray from D. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "angle.why": "Three equal lengths are made first. The equal angle is a matching part.",
+  "cp.i1": "Which angle equals the angle at B? Tap one. Then tap the check mark.",
+  "cp.i1.why": "B is the second letter, and so is Q.",
+  "cp.i2": "Which side equals CA? Tap one. Then tap the check mark.",
+  "cp.i2.why": "Third and first letter: R and P.",
+  "cp.i3": "How long is BC? Tap one. Then tap the check mark.",
+  "cp.i3.why": "BC matches EF.",
+  "cp.i4": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "cp.i4.why": "B matches E: 60°. So C = 180 − 50 − 60 = 70.",
+  "cp.i5": "What is x? Tap one. Then tap the check mark.",
+  "cp.i5.why": "2x + 1 = 11, so 2x = 10.",
+  "cp.i6": "How do you write the second one in matching order? Tap one. Then tap the check mark.",
+  "cp.i6.why": "X, Y, Z go with L, M, K.",
+  "cp.i7": "What do you show first? Tap one. Then tap the check mark.",
+  "cp.i7.why": "One test with three parts is enough. Then the other three parts follow.",
+  "cp.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "cp.i8.why": "CPCTC needs congruent triangles. It cannot be the reason for them.",
+  "cp.i9": "What does CPCTC give? Tap one. Then tap the check mark.",
+  "cp.i9.why": "By SSS the triangles are congruent. The angles are the new facts.",
+  "cp.i10": "Which new fact follows? Tap one. Then tap the check mark.",
+  "cp.i10.why": "By SAS they are congruent, A with D, B with E, C with F.",
+  "cp.i11": "May you conclude AB = DE? Tap one. Then tap the check mark.",
+  "cp.i11.why": "Equal angles do not make triangles congruent.",
+  "cp.i12": "May you conclude AC = DF? Tap one. Then tap the check mark.",
+  "cp.i12.why": "That is SSA. The angle does not lie between, and two triangles may fit.",
+  "cp.i13": "May you conclude that matching sides are equal? Tap one. Then tap the check mark.",
+  "cp.i13.why": "Legs 2 and 6 or legs 3 and 4 give the same area.",
+  "cp.i14": "Which angles are equal by CPCTC? Tap one. Then tap the check mark.",
+  "cp.i14.why": "ABC and ADC are congruent, and B matches D.",
+  "cp.i15": "Are the triangles ABD and CBD congruent? Tap one. Then tap the check mark.",
+  "cp.i15.why": "ABD and CBD share BD, but AB and CB may differ.",
+  "cp.i16": "Which triangles hold AB and CD? Tap one. Then tap the check mark.",
+  "cp.i16.why": "AB is a side of the first, CD of the second.",
+  "cp.i17": "Which angle equals the one at A in MAB? Tap one. Then tap the check mark.",
+  "cp.i17.why": "MA matches MC, so A matches C.",
+  "cp.i18": "Why are the angles at M right angles? Tap one. Then tap the check mark.",
+  "cp.i18.why": "ABM and ACM are congruent by SSS. Equal angles on a line are 90° each.",
+  "cp.i19": "Which line has no good reason? Tap one. Then tap the check mark.",
+  "cp.i19.why": "Two pairs of sides are not enough. An angle between or a third side is missing.",
+  "cp.i20": "Which line is wrong? Tap one. Then tap the check mark.",
+  "cp.i20.why": "A matches C, and B matches D.",
+  "cp.i21": "Which line is wrong? Tap one. Then tap the check mark.",
+  "cp.i21.why": "Before line 3 nothing is known to be congruent.",
+  "cp.i22": "What do they stand for? Tap one. Then tap the check mark.",
+  "cp.i22.why": "Corresponding Parts of Congruent Triangles are Congruent.",
+  "cp.i23": "What is the sentence turned around, and is it true? Tap one. Then tap the check mark.",
+  "cp.i23.why": "Similar triangles have equal angles too, with other sides.",
+  "cp.i24": "Why is the seat edge as long as the foot edge? Tap one. Then tap the check mark.",
+  "cp.i24.why": "Four equal half bars and equal angles at the joint: SAS, then matching parts.",
+  "cp.i25": "Must you measure the angles to know that they match? Tap one. Then tap the check mark.",
+  "cp.i25.why": "Three equal sides make them congruent, so every part matches.",
+  "cp.i26": "Which side equals BC? Tap one. Then tap the check mark.",
+  "cp.i26.why": "BC matches EF, and EF matches HK.",
+  "cp.i27": "What does that say about ABC? Tap one. Then tap the check mark.",
+  "cp.i27.why": "AB, the first and second letter, matches AC.",
+  "cp.i28": "Do the matching parts still agree? Tap one. Then tap the check mark.",
+  "cp.i28.why": "Flipping changes no length and no angle.",
+  "cp.i29": "Are their matching parts equal too? Tap one. Then tap the check mark.",
+  "cp.i29.why": "Same shape and size: every part has an equal partner.",
+  "cp.i30": "Which fact is the goal, not a help? Tap one. Then tap the check mark.",
+  "cp.i30.why": "What you want to show may not stand among the reasons.",
+  "cp.i31": "Which reason fits, if the triangles were shown congruent before? Tap one. Then tap the check mark.",
+  "cp.i31.why": "SAS was the reason for the triangles, not for these angles.",
+  "cp.i32": "Is that needed in every proof? Tap one. Then tap the check mark.",
+  "cp.i32.why": "SSS, SAS, ASA and AAS each need three parts. The others follow."
+ }
+}

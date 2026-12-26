@@ -28,44 +28,74 @@ status: validated
 # Energy Efficiency in Engineering Systems
 
 ## Core Idea
-Energy efficiency in engineering systems extends the basic concept of efficiency to complex, multi-stage systems where each stage has its own losses. The overall efficiency of a chain of processes equals the product of individual efficiencies: if a power plant converts fuel to steam at 90% efficiency, steam to mechanical work at 40% efficiency, and mechanical work to electricity at 95% efficiency, the overall efficiency is 0.90 x 0.40 x 0.95 = 34.2%. This multiplicative nature means that even small improvements in individual stage efficiency compound into significant overall gains. Engineers optimize system-level efficiency by identifying the stage with the lowest efficiency (the bottleneck) and targeting improvements there first.
+Efficiency is the useful energy that comes out, divided by the energy that goes in. In a chain, each step works only on what the last one passed on. So the efficiencies multiply. The whole is never better than its weakest step. The rest does not vanish: nearly all of it ends as spread-out warmth.
 
 ## How It's Best Learned
-Trace the energy flow through a familiar system (car, light bulb, phone charger) and identify where energy is lost at each stage. Create a Sankey diagram (flow chart where the width of the arrows represents energy quantity) showing how 100% of input energy distributes through the system, with losses branching off at each stage. Calculate overall efficiency and then show how improving the worst stage has the biggest impact on overall performance.
+1. Draw an arrow 10 cm wide. It stands for 100 units of energy in fuel.
+
+2. The power plant has 40 percent. Draw the useful arrow 4 cm wide and bend 6 cm away as warmth.
+
+3. The lines have 95 percent, so 3.8 cm are left.
+
+4. The lamp has 40 percent, so you get about 1.5 cm of light.
+
+5. Multiply: 0.40 × 0.95 × 0.40 = 0.152, about 15 percent. It is the same.
+
+6. Improve one step by 10 points and work out the whole again. Try each step in turn.
+
+7. Ask whether the lamp has to be on at all.
+
+If you are stuck, start with 100 units and write what is left after each step. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- You can add individual efficiencies to get overall efficiency. (Efficiencies multiply, not add. Three stages at 90% each give 0.9 x 0.9 x 0.9 = 72.9% overall, not 90% + 90% + 90%.)
-- Improving the most efficient stage gives the best return. (The biggest gains come from improving the least efficient stage. Going from 40% to 50% at the bottleneck improves overall efficiency by 25%, while going from 95% to 100% at an already-efficient stage improves it by only 5%.)
-- Energy losses disappear. (All energy losses become heat. In a car, the fuel's chemical energy that does not become motion becomes heat -- in the exhaust, the radiator, the brakes, and friction with air and road. The energy is conserved; it just becomes unusable thermal energy.)
-- Efficiency above 100% is impossible for all systems. (Coefficient of Performance (COP) for heat pumps can exceed 1 -- and commonly reaches 3-4 -- because they move heat rather than create it. But this uses a different definition than thermodynamic efficiency; no system creates energy from nothing.)
+- “90 and 90 percent make 180, or 90.” They make 81, because each step works on what is left.
+- “Lost energy is gone.” It is warmth in air, water and metal.
+- The advice “improve the best part first” misleads. The same number of points helps most where the step is weakest.
+- “A heat pump is 300 percent efficient, so it makes energy.” It moves heat from outside, and the number is called COP.
+- “A plug heater is 100 percent, so it is best.” Count from the fuel, and the power plant takes its part.
 
 ## Questions
 
 ```yaml
-- question: "A three-stage system has efficiencies of 80%, 50%, and 90%. What is the overall system efficiency?"
+- question: "A system has three steps with 80, 50 and 90 percent. How efficient is the whole?"
   type: multiple-choice
-  options: ["73.3%", "36%", "220%", "50%"]
+  options: ["About 73 percent, the average of the three", "36 percent, less than any single step", "50 percent, the same as the weakest step", "90 percent, once the last step has worked"]
   answer: 1
-  explanation: "Overall efficiency = 0.80 × 0.50 × 0.90 = 0.36 = 36%. The efficiencies multiply, and the result is always less than the lowest individual efficiency. The 50% stage is the bottleneck limiting overall performance."
+  explanation: "Each step works on what is left: 0.80 × 0.50 × 0.90 = 0.36. An average would only fit steps that work side by side. The weakest step sets the upper limit, but the others still take their part."
 
-- question: "In the system above, improving the 90% stage to 95% would have a larger impact than improving the 50% stage to 55%."
+- question: "A chain has steps of 80, 50 and 90 percent. Raising the 90 to 95 helps the whole more than raising the 50 to 55."
   type: true-false
   answer: false
-  explanation: "Improving 50% to 55%: new overall = 0.80 × 0.55 × 0.90 = 39.6% (a 10% relative improvement). Improving 90% to 95%: new overall = 0.80 × 0.50 × 0.95 = 38% (a 5.6% relative improvement). Improving the weakest link has the bigger impact."
+  explanation: "With 55 in the middle: 0.80 × 0.55 × 0.90 is 39.6 percent. With 95 at the end: 0.80 × 0.50 × 0.95 is 38 percent. The same five points help more at the weak step."
 
 - question: "Where does the 'lost' energy go in a gasoline car that is only 20-25% efficient?"
   type: short-answer
-  answer: "About 60-65% is lost as heat in the exhaust gases and through the radiator (waste heat from the combustion process). Another 10-15% is lost to friction (in the engine, transmission, and tires) and aerodynamic drag. All losses ultimately become thermal energy -- the car is essentially a heater that also moves."
-  explanation: "Conservation of energy means all 100% of the fuel's chemical energy must go somewhere. Only 20-25% moves the car. The rest heats the environment. This is why improving engine efficiency is so important for fuel economy and emissions reduction."
+  answer: "About three quarters or more becomes heat before it reaches the wheels, mostly in the exhaust and the radiator. The rest moves the car. Air and tires turn that into warmth too. So in the end nearly all of it becomes warmth."
+  explanation: "No energy is lost for good. The amounts add up to the energy in the fuel. The engine loses most, so a better engine helps most."
 ```
 
 ## Explainer
-In the conceptual physics course, you learned that efficiency measures useful output divided by total input. For a single device, this is straightforward. But real engineering systems are rarely single devices -- they are **chains of processes**, each converting energy from one form to another, each with its own losses. Understanding system-level efficiency requires thinking about how these stages interact.
+A lamp shines. Before that, coal was burned, steam turned a wheel, a generator made electricity and wires carried it. Each step passes on only a part.
 
-The critical mathematical fact is that **efficiencies multiply**, they do not add. Consider a coal power plant. The boiler converts coal's chemical energy to heat in steam at about 88% efficiency. The turbine converts steam's heat to mechanical rotation at about 42% efficiency. The generator converts rotation to electricity at about 97% efficiency. The overall efficiency is 0.88 x 0.42 x 0.97 = **35.8%**. Nearly two-thirds of the coal's energy becomes waste heat, even though each individual stage seems reasonably efficient.
+Efficiency is the share that does the job:
 
-This multiplicative nature has a powerful practical implication: **the weakest link matters most**. In the power plant example, the turbine at 42% is the bottleneck. Improving the boiler from 88% to 93% (a 5-point improvement) changes overall efficiency from 35.8% to 37.8%. But improving the turbine from 42% to 47% changes overall efficiency from 35.8% to 40.1%. The same 5-point improvement at the bottleneck produces more than twice the system-level gain. Engineers always identify and target the weakest stage first.
+efficiency = useful energy out ÷ energy in
 
-**Sankey diagrams** are a powerful visualization tool for system efficiency. They show energy flow as arrows whose width represents the amount of energy. The input arrow starts at 100%, and at each stage, a thinner arrow branches off showing the losses (usually as heat). By the end, the useful output arrow is much thinner than the input. A Sankey diagram for a gasoline car shows that only about 20-25% of the fuel's energy actually moves the car. The rest exits as exhaust heat (about 30%), radiator heat (about 30%), and friction/accessories (about 15%).
+In a chain the efficiencies multiply, because each step gets only what the step before has left over.
 
-This systems perspective reveals why certain technologies are transformative. **Electric vehicles** eliminate the combustion stage entirely, replacing a 25% efficient engine with a 90%+ efficient electric motor. The electricity still had to be generated (perhaps at 35% efficiency at a power plant), but the overall well-to-wheel efficiency of an EV is still significantly better than a gasoline car. Even more impactful, heat pumps for building heating can achieve **coefficients of performance** above 3 -- meaning they deliver 3 units of heat for every 1 unit of electricity consumed -- because they move heat from outside rather than creating it. System-level thinking reveals these leverage points.
+Here is a worked example, a coal plant.
+
+1. The boiler has 88 percent. Of 100 units, 88 are left.
+2. The turbine, a wheel turned by steam, has 42 percent: 88 × 0.42 is about 37.
+3. The generator has 97 percent: 37 × 0.97 is about 36 units of electricity.
+4. The other 64 units are warmth in steam, water and air.
+
+Where should an engineer improve? Five points more for the boiler give 0.93 × 0.42 × 0.97, which is 37.9 percent. Five points more for the turbine give 0.88 × 0.47 × 0.97, which is 40.1 percent. The same number of points helps more at the weak step. But nature sets limits there, and each point has its price. So engineers work out all the changes.
+
+A drawing with arrows, called a Sankey diagram, shows a chain. The width of each arrow is its share of the energy.
+
+By US government figures, a gasoline car uses about 30 percent of its fuel or less for moving. An electric car uses around 90 percent of what it takes from the plug, helped by braking that charges the battery. For a fair comparison, the power plant has to be counted too.
+
+A heat pump may bring in 3 units of heat for 1 unit of electricity. It makes nothing: it carries heat from outside to inside. That number is called COP, and it is not an efficiency.
+
+Often the best step is the one you leave out. A lamp that is off needs no energy at all.

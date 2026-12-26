@@ -1,0 +1,182 @@
+{
+ "title": "Rationalizing the denominator",
+ "intro": "You are learning to move a root out from below a fraction without changing its value.",
+ "errors": {
+  "multiplies-the-bottom-only": {
+   "means": "Multiplying only the bottom changes the value of the fraction.",
+   "next": "Do the same to the top."
+  },
+  "squares-the-fraction": {
+   "means": "Squaring changes the value, unless it is 0 or 1.",
+   "next": "Compare the decimals before and after."
+  },
+  "uses-the-same-sum-again": {
+   "means": "With the same sum the middle terms double instead of canceling.",
+   "next": "Change the sign between the two parts."
+  },
+  "cancels-inside-the-root": {
+   "means": "The root is taken of the number inside only, so it stays apart.",
+   "next": "Write the root as a decimal."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "multiplies-by-the-number-inside": {
+   "means": "After this the root is still below.",
+   "next": "Multiply by the root itself."
+  },
+  "multiplies-the-top-only": {
+   "means": "The top changed, so the bottom must change as well.",
+   "next": "Write both new numbers."
+  },
+  "divides-by-the-number-inside": {
+   "means": "You divided as if there were no root: √3 is about 1.73, not 3.",
+   "next": "Multiply top and bottom by the root."
+  },
+  "uses-a-larger-root-than-needed": {
+   "means": "This way gets there, but leaves more to simplify.",
+   "next": "Simplify the root below first."
+  },
+  "uses-a-single-root-for-a-sum": {
+   "means": "With two parts below, one root leaves the other part with a root.",
+   "next": "Use the partner with the other sign."
+  },
+  "thinks-the-form-is-the-value": {
+   "means": "You took another form for another number, but times 1 changes only the look.",
+   "next": "Work out both decimals."
+  },
+  "forgets-the-zero-below": {
+   "means": "Dividing by 0 has no value.",
+   "next": "Put b = 0 in."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "claims-too-much": {
+   "means": "You said always or never where it is only sometimes so.",
+   "next": "Look for one case that breaks it."
+  },
+  "multiplies-instead": {
+   "means": "You multiplied where something is added.",
+   "next": "Say in words what is done with the numbers, then do just that."
+  }
+ },
+ "tasks": {
+  "a-root-times-itself": {
+   "title": "Roots times roots",
+   "about": "This checks that you can multiply roots and simplify."
+  },
+  "no-root-below": {
+   "title": "No root below",
+   "about": "This checks that you can rewrite a fraction with no root below."
+  },
+  "times-one-in-disguise": {
+   "title": "Times one in disguise",
+   "about": "This checks that you know why the value stays the same."
+  },
+  "which-way-is-easier": {
+   "title": "Which way is easier?",
+   "materials": "paper and a pencil; no calculator until the last step",
+   "setup": "Your number is {n}. √{r} is about {d}.",
+   "say": "1. Divide {t} by {d} by long division, to two decimals.\n2. Now multiply top and bottom of {n} by √{r}.\nCheck: {f}.\n3. Work it out by hand: {h}.\n4. Compare both results.\nCheck: about {v}.\n5. Which way was less work?\n6. Write why multiplying by √{r}/√{r} cannot change the number.\n7. Check with a calculator if you have one.",
+   "watch": [
+    {
+     "see": "If your two results are far apart:",
+     "means": "You forgot the top or the bottom.",
+     "next": "Write √{r}/√{r} as a whole fraction beside {n}."
+    },
+    {
+     "see": "If they differ only in the last digit:",
+     "means": "{d} is rounded.",
+     "next": "Treat that as fine."
+    },
+    {
+     "see": "If your reason is “because it is the rule”:",
+     "means": "The point is still missing.",
+     "next": "Say what √{r} divided by √{r} is."
+    },
+    {
+     "see": "If both fit and your reason is clear:",
+     "means": "You know why this form was invented.",
+     "next": "Try 1/√7, with √7 about 2.646."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rati.i1": "What do you multiply top and bottom by, so that no root is left below? Tap one. Then tap the check mark.",
+  "rati.i1.why": "√5 · √5 = 5, so the root below is gone.",
+  "rati.i2": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i2.why": "Times √5/√5, which is 1.",
+  "rati.i3": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i3.why": "6√3/3, then divide 6 by 3.",
+  "rati.i4": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i4.why": "10√2/2.",
+  "rati.i5": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i5.why": "√2 · √3 = √6 and √3 · √3 = 3.",
+  "rati.i6": "What number is it? Tap one. Then tap the check mark.",
+  "rati.i6.why": "A number divided by itself. That is why multiplying by it changes nothing.",
+  "rati.i7": "Can the 6 and the 2 be shortened? Tap one. Then tap the check mark.",
+  "rati.i7.why": "√6/2 is about 1.22, √3 about 1.73.",
+  "rati.i8": "What does it come to? Tap one. Then tap the check mark.",
+  "rati.i8.why": "The 4 stands outside, so 4/2 = 2.",
+  "rati.i9": "What is the smallest root that clears the bottom? Tap one. Then tap the check mark.",
+  "rati.i9.why": "√8 · √2 = √16 = 4. √8 works too, but it leaves more to shorten.",
+  "rati.i10": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i10.why": "√8/8 with √8 = 2√2 gives 2√2/8.",
+  "rati.i11": "What do you multiply top and bottom by? Tap one. Then tap the check mark.",
+  "rati.i11.why": "Then the bottom is 2 · 5 = 10 and the fraction 3√5/10.",
+  "rati.i12": "What do you multiply top and bottom by? Tap one. Then tap the check mark.",
+  "rati.i12.why": "(3 + √2)(3 − √2) = 9 − 2 = 7. With √2 the bottom is 3√2 + 2.",
+  "rati.i13": "What number is it? Tap one. Then tap the check mark.",
+  "rati.i13.why": "25 − 5√3 + 5√3 − 3.",
+  "rati.i14": "What happens to the root? Tap one. Then tap the check mark.",
+  "rati.i14.why": "25 + 5√3 + 5√3 + 3. The middle terms add up.",
+  "rati.i15": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i15.why": "The bottom becomes 5 − 4 = 1.",
+  "rati.i16": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i16.why": "2(√3 − 1) over 3 − 1 = 2.",
+  "rati.i17": "What is fair to say? Tap one. Then tap the check mark.",
+  "rati.i17.why": "Both are about 0.707. Many books ask for the form without a root below.",
+  "rati.i18": "What does Tia forget? Tap one. Then tap the check mark.",
+  "rati.i18.why": "√2 is also less than 2. One is the other times √2/√2, so they are equal.",
+  "rati.i19": "Which is easier by hand? Tap one. Then tap the check mark.",
+  "rati.i19.why": "Halving 1.414 gives 0.707 at once. This is an old reason for the custom.",
+  "rati.i20": "Is this a way to clear the bottom? Tap one. Then tap the check mark.",
+  "rati.i20.why": "1/√3 is about 0.58, 1/3 about 0.33.",
+  "rati.i21": "What is the quickest way? Tap one. Then tap the check mark.",
+  "rati.i21.why": "√9 is the whole number 3. No trick is needed.",
+  "rati.i22": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i22.why": "√3/√5, times √5/√5.",
+  "rati.i23": "What must b be? Tap one. Then tap the check mark.",
+  "rati.i23.why": "No root of a negative number here, and no 0 in the bottom.",
+  "rati.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i24.why": "Times √6/√6, then 4/6 = 2/3.",
+  "rati.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i25.why": "Only the bottom was multiplied. It is 9√3/3 = 3√3.",
+  "rati.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i26.why": "√10/10 is not 1. Shorten 5/10: √10/2.",
+  "rati.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i27.why": "√7 · (−√7) = −7, so the bottom is 16 − 7 = 9.",
+  "rati.i28": "How long is the other side? Tap one. Then tap the check mark.",
+  "rati.i28.why": "6/√3 = 6√3/3.",
+  "rati.i29": "What does it come to? Tap one. Then tap the check mark.",
+  "rati.i29.why": "√2/2 + √2/2 is one whole √2.",
+  "rati.i30": "What is n? Tap one. Then tap the check mark.",
+  "rati.i30.why": "12√3/3 = 4√3."
+ }
+}

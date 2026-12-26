@@ -20,25 +20,31 @@ status: validated
 # Pressure: Force Divided by Area
 
 ## Core Idea
-Pressure is the amount of force applied per unit area: P = F/A. It is measured in pascals (Pa), where 1 Pa = 1 N/m². The same force can produce very different pressures depending on the area over which it is spread. A small area concentrates the force (high pressure), while a large area spreads it out (low pressure). This is why a sharp knife cuts better than a dull one and why snowshoes prevent you from sinking.
+Pressure tells how much force falls on each bit of a surface: pressure = force ÷ area. One newton on one square meter is one pascal. The same force gives a high pressure on a small area and a low one on a large area. Liquids and gases press too, in every direction.
 
 ## How It's Best Learned
-Press a thumbtack into a board with your thumb — the point side has tiny area (high pressure, easily pierces) while the flat side has large area (low pressure, does not hurt your thumb). Compare standing on one foot vs. two feet to feel the difference in pressure on the ground. Calculate pressures for different footwear (high heels vs. sneakers).
+1. Stand a small closed bottle of water on a sponge, first on its bottom, then on its cap.
+2. The weight is the same, and the dent on the cap side is deeper.
+3. Lay a piece of stiff card under the cap. The dent nearly goes.
+4. For a sum, find the force first (kilograms × 10), then the area that touches.
+5. Keep the units together: N with cm², or N with m².
+6. Stuck? Draw the area in squares and share the newtons out.
 
 ## Common Misconceptions
-- Pressure and force are the same thing. (Pressure depends on both force AND the area over which it acts. The same force over a smaller area produces much higher pressure.)
-- A heavier person always exerts more pressure on the floor. (A lighter person in high heels can exert more pressure per square centimeter than a heavier person in wide boots.)
-- Pressure only applies to solids pushing on surfaces. (Pressure applies to fluids too — gases and liquids exert pressure in all directions.)
-- Increasing the area always increases the pressure. (Increasing the area with the same force decreases the pressure, since P = F/A.)
+- “Pressure and force are the same.” Pressure is the force on each bit of area.
+- “Heavier means more pressure.” Only on the same area. A light stool on thin legs can press harder on each square centimeter than a cupboard.
+- “More area means more pressure.” The same force is shared by more, so there is less.
+- “Liquids press only downward.” They press on every surface, also sideways and up.
+- “A square meter has 100 square centimeters.” It has 100 × 100 = 10,000.
 
 ## Questions
 
 ```yaml
-- question: "A 600 N person stands on one foot with an area of 0.02 m². What pressure do they exert on the ground?"
+- question: "A cupboard presses on the floor with 600 N. The area that touches is 0.02 m². How large is the pressure?"
   type: multiple-choice
-  options: ["12 Pa", "300 Pa", "30,000 Pa", "600 Pa"]
+  options: ["12 Pa", "300 Pa", "30,000 Pa", "300,000 Pa"]
   answer: 2
-  explanation: "P = F/A = 600 N / 0.02 m² = 30,000 Pa."
+  explanation: "600 ÷ 0.02 = 30,000. The 12 comes from multiplying, 300 from dividing by 2, and 300,000 from a slipped zero."
 
 - question: "A sharp knife cuts better than a dull one because it applies the same force over a smaller area, creating higher pressure."
   type: true-false
@@ -52,12 +58,30 @@ Press a thumbtack into a board with your thumb — the point side has tiny area 
 ```
 
 ## Explainer
-Imagine lying on a bed of nails. It sounds terrifying, but performers do it safely because their weight is distributed across hundreds of nails. Each nail supports only a tiny fraction of the total weight, so the pressure on any single point of skin is too small to break through. Now imagine standing on just one nail — the same weight concentrated on a tiny area creates enormous pressure, and it would absolutely puncture your skin. The difference is **pressure**.
+Walk in deep snow in boots, and you sink in. With snowshoes you hardly do, though you weigh the same.
 
-**Pressure** is defined as **P = F/A** — force divided by the area over which it acts. The unit is the **pascal** (Pa), equal to one newton per square meter. When you push on a door handle, you might apply 20 N of force over an area of about 0.001 m², creating 20,000 Pa. The same 20 N spread across your entire palm (maybe 0.01 m²) creates only 2,000 Pa — ten times less pressure.
+What changed is the **area**, the amount of surface that touches. The force is shared by more snow.
 
-This relationship explains many practical designs. **Knives** have thin edges to concentrate cutting force into the smallest possible area, maximizing pressure. **Tractors** have wide tires to spread their heavy weight over a large area, minimizing pressure on soft farm soil. **Stiletto heels** (tiny area) can damage wooden floors that flat shoes (large area) would not, even when worn by a lighter person.
+**Pressure** is force for each bit of area:
 
-Pressure is not limited to solid objects pushing on surfaces. Fluids — both liquids and gases — exert pressure too, and they do so **in all directions**. When you dive underwater, water pressure pushes on you from all sides, not just from above. The air around you right now pushes on every square centimeter of your body with about 101,325 Pa (roughly 10 N per square centimeter). You do not feel crushed because the pressure inside your body pushes outward with the same force.
+P = F ÷ A
 
-Understanding pressure as force per unit area is essential for engineering, medicine, and everyday problem-solving. It explains why buildings need wide foundations, why hypodermic needles are so thin, why dams are thicker at the bottom, and why airplane cabins must be pressurized at high altitude. Whenever you encounter a force acting on a surface, thinking about the area involved gives you the complete picture.
+Here P is the pressure, F the force in newtons and A the area. The unit is the **pascal** (Pa), 1 newton on 1 square meter. A sheet of paper lying flat presses with only about 1 Pa.
+
+For small things, newtons per square centimeter are handy. 1 N/cm² is 10,000 Pa.
+
+**A worked example.** A box has a mass of 6 kg. Use g = 10 N/kg.
+
+1. Force: 6 × 10 = 60 N.
+2. On its large side of 300 cm², it presses with 60 ÷ 300 = 0.2 N/cm².
+3. On its small side of 60 cm², it presses with 60 ÷ 60 = 1 N/cm².
+
+That is five times as much, with the same box.
+
+So there are two ways to change pressure: change the force, or change the area.
+
+**Sharp things** have a tiny area. A small push then makes a high pressure. That is why grown-ups keep blades and needles away from small children.
+
+**Wide things** do the opposite. Think of tractor tires, the wide bases under houses and broad straps.
+
+**Liquids and gases** press too, on all sides of a thing. The air near the ground presses with about 10 N on each square centimeter.

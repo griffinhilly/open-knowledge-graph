@@ -1,0 +1,210 @@
+{
+ "title": "Qin and Han China",
+ "intro": "You are learning what the first emperor began and what the Han kept or changed. You also ask how we know.",
+ "errors": {
+  "crosses-without-adding": {
+   "means": "You may have subtracted across the change from BC to AD.",
+   "next": "From BC to AD, add the two parts."
+  },
+  "turns-bc-round": {
+   "means": "The larger year BC may have been taken for the later one.",
+   "next": "Remember that BC years count down toward our time."
+  },
+  "slips-in-reckoning": {
+   "means": "The reckoning may be off.",
+   "next": "Write it down once more and check whether a span or a year is asked."
+  },
+  "mixes-qin-and-han": {
+   "means": "One house may have been taken for the other.",
+   "next": "Remember that Qin was short and hard, and Han was long."
+  },
+  "trusts-the-later-story": {
+   "means": "A later report may have been taken for a trace from the time.",
+   "next": "Ask who wrote it, and how many years after."
+  },
+  "tell-as-q": {
+   "means": "Anything strict or grand can seem to come from the first emperor.",
+   "next": "Ask whether it belongs to the years from 221 to 210 BC."
+  },
+  "tell-as-k": {
+   "means": "A thing that sounds like the Qin can seem to have gone on unchanged.",
+   "next": "Ask whether it was there before and whether it went on."
+  },
+  "tell-as-h": {
+   "means": "Anything told of a later time can seem to be new.",
+   "next": "Ask whether you would find it in 215 BC."
+  }
+ },
+ "tasks": {
+  "years-and-numbers": {
+   "title": "Years and numbers",
+   "about": "This checks that you can work with years BC and AD and with the numbers of the empire."
+  },
+  "began-kept-changed": {
+   "title": "Began, kept, changed",
+   "about": "This checks that you can tell what Qin began and what Han kept or changed."
+  },
+  "one-measure-for-all": {
+   "title": "One measure for all",
+   "materials": "paper, pencil, scissors and a strip of paper of any length, which is one “foot” of your country",
+   "setup": "You are the new ruler over three valleys. Until now each had its own: {s}.\nCut three strips of different length for the three valleys, or draw three different signs.",
+   "say": "1. Play a trade between two valleys and write down where they quarrel.\n2. Now order one standard.\n3. Who gains?\n{d}\n4. Who loses, or has trouble?\n{l}\n5. Write the order in three sentences, and a letter from somebody who is against it.\n6. What would make people keep it when you are gone?",
+   "watch": [
+    {
+     "see": "If you see only the gain:",
+     "means": "Somebody pays for each change.",
+     "next": "Ask who has to throw something away."
+    },
+    {
+     "see": "If you see only force:",
+     "means": "Some orders lived on for two thousand years, for they were useful.",
+     "next": "Ask who would keep it of their own free will."
+    },
+    {
+     "see": "If you make the letter funny only:",
+     "means": "A good reason makes it stronger.",
+     "next": "Say what the writer loses."
+    }
+   ],
+   "safety": "Use paper only. Take care with the scissors.",
+   "values": {
+    "cloth merchants and builders": "Cloth merchants and builders.",
+    "the tax office, for no one can cheat with a light stone": "The tax office, for no one can cheat with a light stone.",
+    "messengers and clerks": "Messengers and clerks.",
+    "travelers": "Travelers.",
+    "carters who go far": "Carters who go far.",
+    "all who have to meet on a day": "All who have to meet on a day.",
+    "weavers whose looms are built for the old foot": "Weavers whose looms are built for the old foot.",
+    "farmers, if the new pound is heavier than theirs": "Farmers, if the new pound is heavier than theirs.",
+    "old teachers, whose books hardly anybody will read any more": "Old teachers, whose books hardly anybody will read any more.",
+    "people who have saved the old coins": "People who have saved the old coins.",
+    "villages that must build new carts": "Villages that must build new carts.",
+    "a valley whose feast now falls into harvest time": "A valley whose feast now falls into harvest time."
+   }
+  },
+  "mend-the-chronicle": {
+   "title": "Mend the film line",
+   "materials": "paper and pencil",
+   "setup": "A film says:\n“{x}”",
+   "say": "1. From what could one know that: a thing dug up, a text of the time or a later text?\n2. How many years lie between? Did the writer have a reason to color it?\n3. Compare:\n{e}\n4. Write the sentence so that it says how we know it.\n5. What find would settle it better?",
+   "watch": [
+    {
+     "see": "If you say that a later text is worthless:",
+     "means": "It may rest on older ones, and Sima Qian could use the archives of the court.",
+     "next": "Write “tells that”."
+    },
+    {
+     "see": "If you take a find for the whole truth:",
+     "means": "Clay soldiers show wealth and skill, not what the workers thought.",
+     "next": "Ask what is missing."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "he had older earth walls joined; the stone wall in the photo is mostly Ming, 1368 to 1644": "He had older walls of earth joined. The stone wall in the photo is mostly from the Ming, 1368 to 1644.",
+    "first told by Sima Qian over 100 years later; the details are doubted": "Sima Qian first told it over 100 years later, and the details are doubted.",
+    "offices, script, coin and measures went on": "Offices, script, coin and measures went on.",
+    "most were recommended; open examinations became the main way centuries later": "Most were recommended. Open examinations became the main way only much later.",
+    "older pieces have been found; he improved it": "Older pieces have been found, so he improved it.",
+    "silk and glass went through many hands; an envoy set out in AD 97, and men from the west came in AD 166": "Silk and glass went through many hands. Around AD 97 an envoy set out westward, and men from the west came in AD 166.",
+    "that was how the winners told it; hard labor, revolts and a quarrel over the throne are documented reasons": "That was how the winners told it. Hard labor, revolts and a quarrel over the throne are recorded reasons."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How long is that? Tap one. Then tap the check mark.",
+  "num.i1.why": "221 − 206 = 15.",
+  "num.i2": "How long is that, roughly? Tap one. Then tap the check mark.",
+  "num.i2.why": "202 + 220 = 422, and one less because there is no year 0, so about 420.",
+  "num.i3": "How long after his death? Tap one. Then tap the check mark.",
+  "num.i3.why": "210 − 206 = 4.",
+  "num.i4": "Which one is the latest? Tap one. Then tap the check mark.",
+  "num.i4.why": "Among years BC, the smaller number is later.",
+  "num.i5": "How long after the event did he write? Tap one. Then tap the check mark.",
+  "num.i5.why": "213 − 100 = 113, so about 110 years.",
+  "num.i6": "How long did it break the Han? Tap one. Then tap the check mark.",
+  "num.i6.why": "23 − 9 = 14.",
+  "num.i7": "How many years later was that? Tap one. Then tap the check mark.",
+  "num.i7.why": "202 − 124 = 78.",
+  "num.i8": "How many years later was that? Tap one. Then tap the check mark.",
+  "num.i8.why": "202 + 105, less one for the missing year 0, is 306.",
+  "num.i9": "How much older is it? Tap one. Then tap the check mark.",
+  "num.i9.why": "100 + 105 is about 200.",
+  "num.i10": "How long did they lie there, roughly? Tap one. Then tap the check mark.",
+  "num.i10.why": "210 + 1974, less one, is about 2,180.",
+  "num.i11": "How much later is the Ming wall? Tap one. Then tap the check mark.",
+  "num.i11.why": "221 + 1368 is about 1,590.",
+  "num.i12": "Which one is in most photos today? Tap one. Then tap the check mark.",
+  "num.i12.why": "The Ming wall is of stone and brick, while the old walls were mostly of earth.",
+  "num.i13": "How many houses was that, roughly? Tap one. Then tap the check mark.",
+  "num.i13.why": "57.7 million ÷ 5 is about 12 million.",
+  "num.i14": "What can one say? Tap one. Then tap the check mark.",
+  "num.i14.why": "The number for Rome is only an estimate.",
+  "num.i15": "Who chooses the governor? Tap one. Then tap the check mark.",
+  "num.i15.why": "This was new: no lord by birth got the post.",
+  "num.i16": "How many tables for changing does a merchant need now? Tap one. Then tap the check mark.",
+  "num.i16.why": "One measure saves time and quarrels.",
+  "num.i17": "Who rules? Tap one. Then tap the check mark.",
+  "num.i17.why": "215 BC lies between 221 BC and 206 BC.",
+  "num.i18": "Who rules? Tap one. Then tap the check mark.",
+  "num.i18.why": "100 BC is after 202 BC.",
+  "num.i19": "Who rules the whole land? Tap one. Then tap the check mark.",
+  "num.i19.why": "The last states were beaten only by 221 BC.",
+  "num.i20": "Who rules? Tap one. Then tap the check mark.",
+  "num.i20.why": "Wang Mang ruled from AD 9 to 23.",
+  "num.i21": "How many years lie between? Tap one. Then tap the check mark.",
+  "num.i21.why": "166 − 97 = 69.",
+  "num.i22": "Who carried it the whole way? Tap one. Then tap the check mark.",
+  "num.i22.why": "Goods traveled farther than people did.",
+  "num.i23": "What is weak about it? Tap one. Then tap the check mark.",
+  "num.i23.why": "The writer came later, and the Han had reason to make the Qin look bad.",
+  "num.i24": "Why are they worth so much? Tap one. Then tap the check mark.",
+  "num.i24.why": "They show the laws at work at that very time.",
+  "num.i25": "How should one write it? Tap one. Then tap the check mark.",
+  "num.i25.why": "The story is neither proved nor disproved.",
+  "num.i26": "What was the gain? Tap one. Then tap the check mark.",
+  "num.i26.why": "The wheels fit the ruts everywhere.",
+  "num.i27": "Which number needs more care? Tap one. Then tap the check mark.",
+  "num.i27.why": "It was told by those who came after.",
+  "num.i28": "What happened to the tax? Tap one. Then tap the check mark.",
+  "num.i28.why": "1 of 30 is half of 1 of 15.",
+  "num.i29": "How long was there no single empire? Tap one. Then tap the check mark.",
+  "num.i29.why": "280 − 220 = 60.",
+  "num.i30": "What lies between the halves? Tap one. Then tap the check mark.",
+  "num.i30.why": "Wang Mang ruled between them, from AD 9 to 23.",
+  "tell": "What does this tell? Tap one. Then tap the check mark.",
+  "tell.q": "This was new with the first emperor, between 221 and 210 BC.",
+  "tell.k": "This began under Qin and went on after 202 BC.",
+  "tell.h": "This came after 202 BC and was not so before.",
+  "tell.r1": "The title was new in 221 BC.",
+  "tell.r2": "One script came in by order.",
+  "tell.r3": "The walls were joined after 221 BC.",
+  "tell.r4": "The country got a new map.",
+  "tell.r5": "The army was made near what is now Xi’an.",
+  "tell.r6": "The width was set by order.",
+  "tell.r7": "Sima Qian tells of this move.",
+  "tell.r8": "One coin was to serve all.",
+  "tell.r9": "This is Sima Qian’s report.",
+  "tell.r10": "One measure was ordered for all.",
+  "tell.r11": "The offices went on.",
+  "tell.r12": "The script stayed.",
+  "tell.r13": "Liu Bang, the farmer’s son, took the title over.",
+  "tell.r14": "The new laws were milder in places and alike in many.",
+  "tell.r15": "The coin stayed in use.",
+  "tell.r16": "The task remained.",
+  "tell.r17": "The measure stayed.",
+  "tell.r18": "The lists went on.",
+  "tell.r19": "The roads were used again.",
+  "tell.r20": "The frame of offices was taken over.",
+  "tell.r21": "Under the Han, these books became the learning of the state.",
+  "tell.r22": "The academy opened under Emperor Wu.",
+  "tell.r23": "The Han made burdens lighter to win people over.",
+  "tell.r24": "This was a step back from the map of 36 parts.",
+  "tell.r25": "Here a recommendation counted, not birth alone.",
+  "tell.r26": "The Han sent this mission west.",
+  "tell.r27": "The Han did this to pay for wars.",
+  "tell.r28": "This happened in AD 105, under the Han.",
+  "tell.r29": "This count was made in AD 2.",
+  "tell.r30": "This was Sima Qian, about 100 BC."
+ }
+}

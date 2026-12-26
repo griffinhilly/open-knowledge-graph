@@ -1,0 +1,900 @@
+{
+ "topic": "twin-earth-thought-experiment",
+ "learner": "self",
+ "understand": {
+  "q": "how does the story of Twin Earth work, and what does it need in order to work?",
+  "story": "a story by Hilary Putnam (1970s; first printed 1973): a planet like ours, only that what looks like water is XYZ; it is 1750; Oscar and his twin have the same thoughts and say “water”",
+  "conclusion": "Putnam concludes: they speak of two different stuffs; so what a word picks out does not depend only on what is in the head",
+  "part": "story and conclusion are two things: the story says what is the case there; the conclusion has to be argued for",
+  "needs": "the story needs a real difference, speakers who cannot tell, and the same word",
+  "method": "a thought experiment invents a case in order to test an idea; it does not replace reasons",
+  "open": "some accept the conclusion, others say that XYZ is water too, or that it was not settled in 1750",
+  "twin": "putnam-semantic-externalism is about the view and the help of experts; this page takes the story apart"
+ },
+ "can": {
+  "story": {
+   "claim": "recognize",
+   "does": "tells what is in the story from what is concluded from it"
+  },
+  "works": {
+   "claim": "explain",
+   "does": "says what a new version of the story lacks"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes the story in one point and follows it up"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "answers an objection to the story"
+  }
+ },
+ "errors": {
+  "reads-it-into-the-story": {
+   "looks": "reads it into the story",
+   "suggests": "you have thought a step further than the text",
+   "next": "put your finger on the sentence that says it"
+  },
+  "sees-it-ruled-out": {
+   "looks": "says that it goes against the story",
+   "suggests": "it sounds odd beside the story",
+   "next": "ask: which sentence of the story would be false then?"
+  },
+  "thinks-it-is-left-open": {
+   "looks": "says that it is left open",
+   "suggests": "it is not there word for word",
+   "next": "ask: could it be otherwise if every sentence of the story is true?"
+  },
+  "lets-the-story-pass": {
+   "looks": "lets the story pass",
+   "suggests": "it sounds like Putnam's",
+   "next": "check all three points, one by one"
+  },
+  "sees-a-telling-difference": {
+   "looks": "says that people can tell",
+   "suggests": "there is a difference",
+   "next": "ask: do the people in the story notice it?"
+  },
+  "sees-no-real-difference": {
+   "looks": "says that there is no real difference",
+   "suggests": "for the people it is all the same",
+   "next": "ask: is it also the same inside, by make-up or descent?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-story-says",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sty",
+    "groups": {
+     "y": "the story says so, or it follows from the story",
+     "n": "it goes against the story",
+     "o": "the story leaves it open; one has to think for oneself"
+    },
+    "items": [
+     {
+      "t": "The stuff in Oscar's lake is not the stuff in his twin's lake.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "If you look at the two lakes, you see no difference.",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Oscar cannot tell anybody what water is made of.",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "A glass of XYZ would taste to Oscar like a glass of water.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Both twins use a word that sounds the same.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "What is in the lakes was different at a time when nobody knew it.",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "The twin does not know that his lake holds XYZ.",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "A chemist of today who had both glasses before her could find out that they differ.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Oscar has drunk H2O without knowing it.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "When both twins are thirsty, they feel the same.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "There are two planets on which people say “water.”",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "n": "sees-it-ruled-out",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Oscar knows that his water is H2O.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "The lakes on the far planet are pink and smell of vinegar.",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "The twin has quite different thoughts at the lake than Oscar.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "On the far planet people say “XYZ” when they are thirsty.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "XYZ is just another name for H2O.",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "When Oscar is glad about the lake, his twin is sad about it.",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "It all takes place in a time with modern laboratories.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "On the far planet somebody has found out what the lakes are made of.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "On the far planet there is nothing to drink.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Oscar and his twin live on the same planet.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "One can taste which glass comes from which planet.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "o": "thinks-it-is-left-open"
+      }
+     },
+     {
+      "t": "Oscar and his twin mean two different things by “water.”",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "What a word means depends only on what is in the speaker's head.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "XYZ deserves to be called water too.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "The meaning of “water” became another one when people discovered H2O.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "The thoughts of the twins are about two different things.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "Oscar would call XYZ “water” even if he were told everything.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "A word for tools, such as “chair,” would behave like “water.”",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "One can learn something about real words from an invented planet.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "The people on the far planet have a better life.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "Oscar's word stood for H2O even before anybody knew it.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     },
+     {
+      "t": "Putnam's story proves his view.",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "y": "reads-it-into-the-story",
+       "n": "sees-it-ruled-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-new-story-work",
+   "can": "works",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wrk",
+    "groups": {
+     "g": "it works: only the costume is new",
+     "d": "it fails: the speakers can tell the difference",
+     "s": "it fails: there is no real difference in the thing"
+    },
+    "items": [
+     {
+      "t": "On two islands “sil” is a gray metal. The one is a metal of its own, the other a mixture of two others. No islander can tell.",
+      "g": "g",
+      "w": "r1",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two forests have a bird called “tuvi.” Both have the same feathers and the same song. By descent the one is a finch, the other a sparrow, and no one has any idea.",
+      "g": "g",
+      "w": "r2",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "In two valleys people scatter “kosh” on their food. It tastes alike. One comes from the sea, the other is a different stuff altogether. Nobody has a laboratory.",
+      "g": "g",
+      "w": "r3",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two peoples wear a green stone, “jun.” It is jade of two kinds, with different things inside. Neither people knows it.",
+      "g": "g",
+      "w": "r4",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "In the year 900 two monasteries write with “black gall.” It looks the same and is brewed from different stuffs. Neither has heard of the other.",
+      "g": "g",
+      "w": "r5",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "On two moons the settlers breathe “air.” The mixtures are not the same. Their noses and lungs notice nothing.",
+      "g": "g",
+      "w": "r6",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two villages have a plant called “mirl.” Leaf, smell and taste agree. They are no more related than an oak and a daisy, and nobody suspects it.",
+      "g": "g",
+      "w": "r7",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two kingdoms call a fever “the red week.” It feels the same and takes the same course. It comes from two different germs. Nobody knows about germs yet.",
+      "g": "g",
+      "w": "r8",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "On two ships “lamp oil” burns with the same flame. The one is from a plant, the other from the ground. The sailors were never told and see no difference.",
+      "g": "g",
+      "w": "r9",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two peoples weave with “sheen.” One thread is made by a worm, the other by a spider. To hand and eye both are the same, and it is a riddle to all how it is made.",
+      "g": "g",
+      "w": "r10",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "In two caves the people call a glowing powder “star dust.” The two powders have different parts. The people know only the glow.",
+      "g": "g",
+      "w": "r11",
+      "e": {
+       "d": "sees-a-telling-difference",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "On two islands “sil” is a metal. Both are hard, but the one is gray and the other as red as a tomato.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two forests have a bird called “tuvi.” The one kind sings, and everybody knows that the other kind barks.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "In two valleys people scatter “kosh” on their food. In the one it is salty, in the other sweet.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two monasteries write with “black gall.” In the one it fades within a day, and the monks complain about it.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two peoples wear a green stone, “jun.” The one people has found out what it is made of and teaches it in school.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "On two moons the settlers breathe “air.” On the one it smells of onions from morning to night.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two villages have a plant called “mirl.” In the one village it stings, and the children learn to keep away.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two ships carry “lamp oil.” On the one it burns blue, on the other yellow, and the sailors talk of it.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two peoples weave with “sheen.” The one thread is thick as a finger, the other as fine as a hair.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "In two caves there is “star dust.” In the one it glows, in the other it hums.",
+      "g": "d",
+      "w": "r21",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "Two kingdoms speak of “the red week.” Both last a week, but in the one it itches, and in the other people sleep the whole time.",
+      "g": "d",
+      "w": "r22",
+      "e": {
+       "g": "lets-the-story-pass",
+       "s": "sees-no-real-difference"
+      }
+     },
+     {
+      "t": "On two islands “sil” is a gray metal. On both it is tin. Only the hour differs at which it is dug up.",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two forests have a bird called “tuvi.” It is the same kind of finch, which flies back and forth between them.",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "In two valleys people scatter “kosh” on their food. It is plain salt in both; only the bags have different colors.",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two monasteries write with “black gall.” Both brew it from the same three things. Only the pots differ.",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two peoples wear a green stone, “jun.” The stones come from one and the same rock, through which the border runs.",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "On two moons the settlers breathe “air.” It is the same mixture, sent up in the same tanks.",
+      "g": "s",
+      "w": "r28",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two villages have a plant called “mirl.” They grew it from seeds of one mother plant.",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "On two ships “lamp oil” burns. They filled their barrels at the same well, one in March and one in April.",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two peoples weave with “sheen.” It comes from the same worms, and the one people sings while weaving.",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "In two caves the people call a glowing powder “star dust.” It is one powder; only the stories told about it differ.",
+      "g": "s",
+      "w": "r32",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     },
+     {
+      "t": "Two kingdoms call a fever “the red week.” It is the same germ in both, and only the doctors wear other hats.",
+      "g": "s",
+      "w": "r33",
+      "e": {
+       "g": "lets-the-story-pass",
+       "d": "sees-a-telling-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-at-a-time",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "it is not 1750 but today, and both twins have learned chemistry",
+      "x": "then they think different things about it: “H2O” here, “XYZ” there; the point that they think alike is gone"
+     },
+     {
+      "v": "the twin flies to earth and drinks from Oscar's lake",
+      "x": "he calls it “water”; by Putnam he is mistaken at first; and after twenty years here? about that people argue"
+     },
+     {
+      "v": "the word is not “water” but “chair,” and the chairs there are made of XYZ wood",
+      "x": "a chair is what one can sit on and is made for it; what it is made of seems not to matter"
+     },
+     {
+      "v": "on earth itself half of the lakes had always held XYZ",
+      "x": "then perhaps “water” would be a word for two stuffs, as “jade” is for two minerals"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "change the story of Twin Earth in one point: {v}",
+   "ask": "say the old story first, in four sentences: two planets, H2O and XYZ, 1750, two twins with the same thoughts | what becomes different through the change? | do the twins still speak of two different things? write yes or no and a reason | compare: {x} | which part of the old story turns out to be needed? | invent a change of your own that makes no difference at all",
+   "watch": [
+    {
+     "see": "you change two things at once",
+     "means": "then you do not know which one did it",
+     "next": "take one of them back"
+    },
+    {
+     "see": "you object that there is no XYZ",
+     "means": "right, it is invented",
+     "next": "ask: what would follow if there were? so one tests an idea"
+    },
+    {
+     "see": "your answer differs from the one given",
+     "means": "with some changes people really are divided",
+     "next": "write the reason for your answer and the best one against it"
+    },
+    {
+     "see": "you are unsure whether chemistry matters to the word",
+     "means": "that is just what the story asks",
+     "next": "think of gold and of fool's gold"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "test-the-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“Our bodies are mostly water. A twin with XYZ in his body is no exact twin.”",
+      "x": "right; one can take another stuff, say a metal that is not in the body"
+     },
+     {
+      "o": "“Such a planet does not exist, so the story shows nothing.”",
+      "x": "a map of a town that was never built can still show that its plan has a mistake"
+     },
+     {
+      "o": "“In 1750 the word meant just: the clear stuff in lakes. Then XYZ is water too.”",
+      "x": "a serious answer; against it: people then also wanted to say “looks like it but is not”"
+     },
+     {
+      "o": "“People answer from the gut, and guts differ.”",
+      "x": "true, people in tests do not all answer alike; so one needs reasons and not only a feeling"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an objection to the story of Twin Earth: {o}",
+   "ask": "say in one sentence what the story is meant to show | write the objection in your own words | does it hit the story, the conclusion or the whole method? | compare: {x} | mend the story so that the objection no longer hits, or write why that cannot be done | then judge: what does a thought experiment do well, and what can it not do? two sentences",
+   "watch": [
+    {
+     "see": "the objection seems silly",
+     "means": "it comes from people who took the story seriously",
+     "next": "write what would have to be true for it to be strong"
+    },
+    {
+     "see": "the objection seems to win outright",
+     "means": "perhaps only one detail falls",
+     "next": "ask: does the point survive with another example?"
+    },
+    {
+     "see": "you do not know what the story is meant to show",
+     "means": "Putnam wanted to show that what a word picks out does not depend only on what is in the head",
+     "next": "write this sentence at the top"
+    },
+    {
+     "see": "you like the story too much to criticize it",
+     "means": "then you are the right person to do it",
+     "next": "look for the step at which you nodded without thinking"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether Putnam is right": "never scored; it is “left open” in game 1",
+  "experts and words like elm and beech": "putnam-semantic-externalism",
+  "what is in the mind": "one line only",
+  "tests with real readers": "known from a summary only: answers differ"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/content-externalism/",
+  "https://iep.utm.edu/int-ex-ml/"
+ ],
+ "lines": {
+  "sty": "The story: Far away is a planet that looks just like ours. What fills its lakes looks and tastes like water but is made of XYZ, not of H2O. It is 1750, and on neither planet does anybody know what water is made of. Oscar lives here, his twin there. They have the same thoughts and feelings, and both say “water.”",
+  "sty.y": "it stands in the text, or cannot be otherwise if the text is true",
+  "sty.n": "the story rules it out",
+  "sty.o": "the text does not decide it; it is what people argue about, or it is simply not told",
+  "sty.r1": "H2O here, XYZ there",
+  "sty.r2": "XYZ looks like water",
+  "sty.r3": "in 1750 no one knows it",
+  "sty.r4": "it tastes the same",
+  "sty.r5": "both say “water”",
+  "sty.r6": "the stuffs differ in 1750, when nobody knows it",
+  "sty.r7": "On neither planet does anybody know what water is made of.",
+  "sty.r8": "H2O and XYZ are two make-ups, and today one can test it",
+  "sty.r9": "that is what his lake holds, and nobody knows it in 1750",
+  "sty.r10": "they have the same feelings",
+  "sty.r11": "ours and the far one",
+  "sty.r12": "in 1750 nobody knows it",
+  "sty.r13": "they look just like ours",
+  "sty.r14": "the two have the same thoughts",
+  "sty.r15": "they say “water”",
+  "sty.r16": "the story says that it is not made of H2O",
+  "sty.r17": "The two have the same feelings.",
+  "sty.r18": "it is 1750",
+  "sty.r19": "In 1750 nobody knows it, on either planet.",
+  "sty.r20": "its lakes are full of XYZ, and people drink it",
+  "sty.r21": "one here, the other there",
+  "sty.r22": "the taste is the same",
+  "sty.r23": "that is Putnam's conclusion; the story itself does not say it",
+  "sty.r24": "the story was invented to shake this; whether it does is argued about",
+  "sty.r25": "some readers say yes, Putnam says no",
+  "sty.r26": "the story stops in 1750 and says nothing about it",
+  "sty.r27": "the story says that they feel the same; what the thoughts are about is argued",
+  "sty.r28": "we are not told what he would do",
+  "sty.r29": "the story has only one word in it",
+  "sty.r30": "that is a question about the method, and people disagree",
+  "sty.r31": "nothing is told about it",
+  "sty.r32": "Putnam says so; others say that it was not yet settled",
+  "sty.r33": "a story proves nothing by itself; one has to argue",
+  "wrk": "Putnam's story needs three things: two stuffs that really differ, speakers who cannot tell, and one word for both. Somebody tells a new story. Does it still work?",
+  "wrk.g": "two different things, nobody can tell, the same word",
+  "wrk.d": "then they do not have the same thoughts about it",
+  "wrk.s": "then the word picks out the same on both sides",
+  "wrk.r1": "two make-ups, one look, one word",
+  "wrk.r2": "different by descent, and nobody knows it",
+  "wrk.r3": "two stuffs under one name",
+  "wrk.r4": "like real jade, of which there are two kinds",
+  "wrk.r5": "nobody can compare, and the stuffs differ",
+  "wrk.r6": "different inside, the same for the people",
+  "wrk.r7": "two kinds, one word",
+  "wrk.r8": "the cause differs, and nobody can know",
+  "wrk.r9": "two stuffs with the same flame",
+  "wrk.r10": "two origins, unknown to all",
+  "wrk.r11": "the inside differs and is hidden",
+  "wrk.r12": "they would describe it in different ways",
+  "wrk.r13": "the people think different things about it",
+  "wrk.r14": "one lick, and the difference is there",
+  "wrk.r15": "those monks know something that the others do not",
+  "wrk.r16": "the thoughts are no longer the same",
+  "wrk.r17": "the noses notice it",
+  "wrk.r18": "there they think of pain",
+  "wrk.r19": "the flame gives it away",
+  "wrk.r20": "the hand feels it at once",
+  "wrk.r21": "light and sound are easy to tell apart",
+  "wrk.r22": "they would tell quite different things about it",
+  "wrk.r23": "tin is tin",
+  "wrk.r24": "one kind of bird",
+  "wrk.r25": "the bag does not change what is in it",
+  "wrk.r26": "the same ink",
+  "wrk.r27": "one rock, one make-up",
+  "wrk.r28": "no difference at all",
+  "wrk.r29": "one kind",
+  "wrk.r30": "the month makes no new stuff",
+  "wrk.r31": "the song is not in the thread",
+  "wrk.r32": "other stories do not make another stuff",
+  "wrk.r33": "one illness"
+ }
+}

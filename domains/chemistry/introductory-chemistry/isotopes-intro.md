@@ -20,25 +20,36 @@ status: validated
 # Isotopes: Same Element, Different Mass
 
 ## Core Idea
-Isotopes are atoms of the same element that have different numbers of neutrons. Because they have the same number of protons, isotopes are the same element and behave almost identically in chemical reactions. However, they have different masses because of the extra or fewer neutrons. The mass number of an atom is the total count of protons plus neutrons. For example, carbon-12 has 6 protons and 6 neutrons, while carbon-14 has 6 protons and 8 neutrons — both are carbon, but they have different masses.
+Atoms of one element can have different numbers of neutrons, the particles without charge in the center. Such kinds are called isotopes. Protons and neutrons together give the mass number. Carbon 12 has 6 protons and 6 neutrons, while carbon 14 has 6 protons and 8 neutrons. Both are carbon and react almost alike, but one is heavier.
 
 ## How It's Best Learned
-Build model atoms (using beads or drawings) of two isotopes of the same element, like carbon-12 and carbon-14. Count the protons and neutrons in each to see that the proton count stays the same while the neutron count changes. This makes the concept concrete and visual.
+1. Write 35 on eight slips and 37 on two. These are ten chlorine atoms.
+
+2. Guess the average: near 35 or near 37?
+
+3. Add all ten and divide by 10. You get 35.4.
+
+4. Look up chlorine in the periodic table. It says 35.45.
+
+5. Now take one atom of each kind. Chlorine has 17 protons. How many neutrons are left in 35 − 17? And in 37 − 17?
+
+If you are stuck, check that you counted every slip, not only every kind. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Isotopes are not different elements — they have the same atomic number and nearly identical chemical behavior.
-- "Isotope" does not mean "radioactive" — many isotopes are perfectly stable (like carbon-12 and carbon-13), and stable isotopes make up most of the matter around us. Radioactivity belongs to specific unstable isotopes.
-- The mass number is not the same as the atomic number — mass number = protons + neutrons, while atomic number = protons only.
-- The atomic mass shown on the periodic table is not a whole number because it is a weighted average of all naturally occurring isotopes of that element.
+- “Isotopes are different elements.” They have the same protons, so they are the same element.
+- “Isotope means radioactive.” Carbon 12 and carbon 13 are stable.
+- If you read “Carbon 14 has 14 neutrons”, it has 8: the 14 counts the protons too.
+- “The decimal in the table is the mass of one atom.” It is an average over many atoms.
+- “The average is the middle.” It lies near the more common kind.
 
 ## Questions
 
 ```yaml
-- question: "Carbon-12 and carbon-14 are isotopes of each other. What is different about them?"
+- question: "Uranium has 92 protons. How many neutrons does uranium 235 have?"
   type: multiple-choice
-  options: ["Number of protons", "Number of electrons", "Number of neutrons", "Their chemical symbol"]
-  answer: 2
-  explanation: "Isotopes of the same element have the same number of protons (that is what makes them the same element) and the same number of electrons in a neutral atom. They differ only in the number of neutrons, which changes the mass but not the chemical identity."
+  options: ["92", "143", "235", "327"]
+  answer: 1
+  explanation: "235 counts protons and neutrons together. 235 − 92 = 143."
 
 - question: "All isotopes of an element are radioactive."
   type: true-false
@@ -52,12 +63,22 @@ Build model atoms (using beads or drawings) of two isotopes of the same element,
 ```
 
 ## Explainer
-You know that the number of protons defines which element an atom is — change the protons and you change the element. But what about neutrons? It turns out that atoms of the same element can have different numbers of neutrons, and these variations are called **isotopes**.
+Look up chlorine in the periodic table. It says 35.45. Yet protons and neutrons are whole things. How can an atom have 0.45?
 
-Take carbon as an example. Every carbon atom has exactly 6 protons — that is what makes it carbon. But the number of neutrons can vary. **Carbon-12** has 6 protons and 6 neutrons (6 + 6 = 12). **Carbon-13** has 6 protons and 7 neutrons (6 + 7 = 13). **Carbon-14** has 6 protons and 8 neutrons (6 + 8 = 14). All three are carbon. All three behave almost identically in chemical reactions. The only difference is their mass, because neutrons add weight.
+It cannot. There are two kinds of chlorine atoms. Both have 17 protons, the positive particles in the nucleus, or center. One kind has 18 neutrons and the other has 20. Neutrons are particles without charge.
 
-The number after the element name is called the **mass number**. It equals the total count of protons plus neutrons in the nucleus. The mass number is different from the atomic number, which counts only protons. So carbon always has an atomic number of 6, but its mass number can be 12, 13, or 14 depending on the isotope.
+Such kinds of one element are called isotopes. The number behind the name is the mass number. It counts protons and neutrons together: chlorine 35 and chlorine 37.
 
-A common misunderstanding is that "isotope" means "radioactive." In reality, many isotopes are completely stable, and stable isotopes make up most of the matter around us. Carbon-12 and carbon-13 are stable isotopes that make up almost all the carbon on Earth. Carbon-14, on the other hand, is **radioactive** — its nucleus is unstable and slowly breaks apart over time. Scientists use the steady decay of carbon-14 to date ancient artifacts and fossils, a technique called radiocarbon dating. But the radioactivity is a property of specific unstable isotopes, not of isotopes in general.
+Now work out an average for 100 atoms. In round numbers, 76 have mass 35 and 24 have mass 37.
 
-If you look at the periodic table, you will notice that the atomic mass listed for each element is usually not a whole number. For example, carbon's atomic mass is about 12.01, not exactly 12. That is because the listed mass is a **weighted average** of all the naturally occurring isotopes of that element, accounting for how common each isotope is. Carbon-12 is by far the most abundant, so the average is very close to 12, but the small contributions of carbon-13 push it slightly above 12. This averaging explains why atomic masses on the periodic table often have decimal values.
+1. 76 × 35 = 2,660
+2. 24 × 37 = 888
+3. Together that is 3,548.
+4. Divide by 100: 35.48.
+5. With the exact shares and masses you get 35.45.
+
+So the average lies near the common kind, not in the middle. That is why the table shows a decimal. No single atom carries it.
+
+The two kinds of chlorine react almost alike, because their electrons are the same. Electrons are the negative particles around the nucleus, and they decide how an atom bonds.
+
+Most isotopes around you are stable, which means that they do not break down. Carbon 14 is not stable. Half of it is gone after about 5,700 years. This time is called its half-life. So scientists can date old wood and bone by how much carbon 14 is left. The method reaches back to some 50,000 years. After that, too little is left to measure well.

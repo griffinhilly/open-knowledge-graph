@@ -1,0 +1,911 @@
+{
+ "topic": "synthesis-and-decomposition",
+ "learner": "self",
+ "understand": {
+  "syn": "synthesis: two or more substances join to one: A + B → AB",
+  "dec": "decomposition: one substance splits into two or more: AB → A + B",
+  "test": "count the substances on each side of the arrow: several to one, one to several",
+  "energy": "splitting often needs heat, light or current; but the type is about the pattern, not about the energy",
+  "not-all": "many reactions are neither, for example two to two",
+  "atoms": "nothing is lost: the atoms on both sides are the same"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "completes and balances simple equations of both types"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells the two types and others apart by counting substances"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "splits and joins with paper atoms"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "repairs wrong labels"
+  }
+ },
+ "errors": {
+  "loses-atoms": {
+   "looks": "gives a product that does not hold all atoms",
+   "suggests": "count each element on both sides",
+   "next": "where did the missing one go?"
+  },
+  "turns-it-round": {
+   "looks": "takes joining for splitting",
+   "suggests": "count the substances: several to one is joining",
+   "next": "how many stand left, how many right?"
+  },
+  "judges-by-the-energy": {
+   "looks": "decides by heat or light",
+   "suggests": "the type is about the pattern",
+   "next": "how many substances are there on each side?"
+  },
+  "number-of-atoms": {
+   "looks": "counts atoms instead of substances",
+   "suggests": "plus signs separate substances",
+   "next": "how many plus signs are there?"
+  },
+  "wrong-formula": {
+   "looks": "writes a formula that no longer fits the ions",
+   "suggests": "charges must come out equal",
+   "next": "how many go with one?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “synthesis”, wrongly",
+   "suggests": "something useful being made is not enough; count the products",
+   "next": "is there exactly one product?"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “decomposition”, wrongly",
+   "suggests": "something disappearing is not enough; count the reactants",
+   "next": "is there exactly one reactant?"
+  },
+  "tell-as-o": {
+   "looks": "puts it under “neither”, wrongly",
+   "suggests": "if only one substance stands on one side, it does belong to one of the two",
+   "next": "how many substances stand on each side?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "finish-the-equation",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2 Mg + O₂ → ?",
+      "a": "2 MgO",
+      "no": {
+       "MgO₂": "wrong-formula",
+       "2 Mg + 2 O": "turns-it-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2 HgO → 2 Hg + ?",
+      "a": "O₂",
+      "no": {
+       "O": "loses-atoms",
+       "H₂": "wrong-formula"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "CaCO₃ → CaO + ?",
+      "a": "CO₂",
+      "no": {
+       "CO": "loses-atoms",
+       "C + O₂": "wrong-formula"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "CaO + CO₂ → ?",
+      "a": "CaCO₃",
+      "no": {
+       "CaCO₂": "loses-atoms",
+       "Ca + CO₃": "turns-it-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2 H₂O → 2 H₂ + ?",
+      "a": "O₂",
+      "no": {
+       "2 O₂": "loses-atoms",
+       "H₂O₂": "wrong-formula"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "N₂ + 3 H₂ → ?",
+      "a": "2 NH₃",
+      "no": {
+       "N₂H₃": "loses-atoms",
+       "NH₃": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2 H₂O₂ → 2 H₂O + ?",
+      "a": "O₂",
+      "no": {
+       "H₂": "wrong-formula",
+       "2 O₂": "loses-atoms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2 Na + Cl₂ → ?",
+      "a": "2 NaCl",
+      "no": {
+       "Na₂Cl": "loses-atoms",
+       "NaCl₂": "wrong-formula"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fe + S → ?",
+      "a": "FeS",
+      "no": {
+       "FeS₂": "loses-atoms",
+       "Fe + S": "turns-it-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "H₂CO₃ → H₂O + ?",
+      "a": "CO₂",
+      "no": {
+       "CO₃": "loses-atoms",
+       "C + O₂": "wrong-formula"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "SO₃ + H₂O → ?",
+      "a": "H₂SO₄",
+      "no": {
+       "H₂SO₃": "loses-atoms",
+       "SO₄ + H₂": "turns-it-round"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mg(OH)₂ → MgO + ?",
+      "a": "H₂O",
+      "no": {
+       "H₂": "loses-atoms",
+       "OH": "wrong-formula"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A + B → AB",
+      "a": "1",
+      "no": {
+       "2": "number-of-atoms",
+       "3": "turns-it-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "AB → A + B",
+      "a": "one splits into two",
+      "no": {
+       "two join into one": "turns-it-round",
+       "two trade places": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "C + O₂ → CO₂, and it gives off heat.",
+      "a": "synthesis",
+      "no": {
+       "decomposition, for heat comes out": "judges-by-the-energy",
+       "neither, for a gas forms": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "CaO + H₂O → Ca(OH)₂",
+      "a": "synthesis",
+      "no": {
+       "decomposition": "turns-it-round",
+       "neither, water is no element": "judges-by-the-energy"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂",
+      "a": "decomposition",
+      "no": {
+       "synthesis": "turns-it-round",
+       "neither, for three things form": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+      "a": "No, two substances become two.",
+      "no": {
+       "Yes, plants build something.": "judges-by-the-energy",
+       "Yes, sugar is a big molecule.": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "a": "neither of the two",
+      "no": {
+       "synthesis, for water forms": "number-of-atoms",
+       "decomposition, for methane is broken": "judges-by-the-energy"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Silver chloride darkens in the light: 2 AgCl → 2 Ag + Cl₂",
+      "a": "It brings the energy for splitting.",
+      "no": {
+       "It is one of the products.": "judges-by-the-energy",
+       "It joins the silver.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "2 Al₂O₃ → 4 Al + ?",
+      "a": "3 O₂",
+      "no": {
+       "O₃": "loses-atoms",
+       "3 O": "wrong-formula"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "4 Fe + 3 O₂ → ?",
+      "a": "2 Fe₂O₃",
+      "no": {
+       "4 FeO₃": "loses-atoms",
+       "Fe₄O₆": "wrong-formula"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Water is split in a lab with current: 20 molecules",
+      "a": "10",
+      "no": {
+       "20": "loses-atoms",
+       "40": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Water is split in a lab: 20 molecules",
+      "a": "20",
+      "no": {
+       "10": "loses-atoms",
+       "40": "number-of-atoms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "100 g of limestone gives 56 g quicklime.",
+      "a": "44 g",
+      "no": {
+       "56 g": "loses-atoms",
+       "156 g": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "56 g iron and 32 g sulfur join fully.",
+      "a": "88 g",
+      "no": {
+       "56 g": "loses-atoms",
+       "24 g": "turns-it-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A synthesis run backward",
+      "a": "a decomposition",
+      "no": {
+       "another synthesis": "turns-it-round",
+       "the end of the atoms": "loses-atoms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two elements join. Their names are zinc and oxygen.",
+      "a": "zinc oxide",
+      "no": {
+       "zinc water": "wrong-formula",
+       "zinc and oxygen again": "turns-it-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Only one substance stands on the left.",
+      "a": "a synthesis",
+      "no": {
+       "a decomposition": "turns-it-round",
+       "a reaction with heat": "judges-by-the-energy"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Compounds fall apart by themselves in a drawer.”",
+      "a": "They need heat, light or current.",
+      "no": {
+       "They need more atoms.": "loses-atoms",
+       "They must be mixed first.": "turns-it-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-split-other",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "s": "synthesis",
+     "d": "decomposition",
+     "o": "neither"
+    },
+    "items": [
+     {
+      "t": "2 H₂ + O₂ → 2 H₂O",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Iron rusts, told simply: 4 Fe + 3 O₂ → 2 Fe₂O₃",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Quicklime takes in carbon dioxide: CaO + CO₂ → CaCO₃",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Sodium and chlorine turn into table salt in a lab.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Nitrogen and hydrogen give ammonia in a factory.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "S + O₂ → SO₂, over a volcano",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Ca + Cl₂ → CaCl₂, in a lab",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Aluminum gets its thin gray skin from the air.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Quicklime takes up water and turns to slaked lime.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "SO₃ meets a cloud droplet: H₂SO₄ forms.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A magnesium ribbon in a film turns to white ash.",
+      "g": "s",
+      "e": {
+       "d": "tell-as-d",
+       "o": "tell-as-o"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "2 HgO → 2 Hg + O₂",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Limestone in a kiln gives quicklime and a gas.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Current runs through water, and two gases rise.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Soda water goes flat: H₂CO₃ → H₂O + CO₂",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Baking soda gets hot in the dough and gives off a gas.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "An old brown bottle of hydrogen peroxide has turned to water.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Light turns silver chloride gray.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An air bag fills in a crash: 2 NaN₃ → 2 Na + 3 N₂",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Copper carbonate turns black with heat: CuCO₃ → CuO + CO₂",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Factories get aluminum from its melted oxide with current.",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Slaked lime is heated in a factory: Ca(OH)₂ → CaO + H₂O",
+      "g": "d",
+      "e": {
+       "s": "tell-as-s",
+       "o": "tell-as-o"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Methane burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A leaf: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Zinc pushes copper out: Zn + CuSO₄ → ZnSO₄ + Cu",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "An acid meets a base: HCl + NaOH → NaCl + H₂O",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Salt dissolves in a glass of water.",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "An ice cube melts.",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Sugar is ground to powder.",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Iron ore gives iron: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Your cells: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A silver spoon turns black: 4 Ag + 2 H₂S + O₂ → 2 Ag₂S + 2 H₂O",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Water vapor turns to dew.",
+      "g": "o",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "both-ways-on-paper",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "two H₂ and one O₂",
+      "r": "only water",
+      "c": "synthesis; backward decomposition: 2 H₂O → 2 H₂ + O₂",
+      "e": "for splitting water: electric current"
+     },
+     {
+      "l": "one CaCO₃",
+      "r": "CaO and a gas",
+      "c": "decomposition; backward synthesis: CaO + CO₂ → CaCO₃",
+      "e": "for splitting: the heat of a kiln"
+     },
+     {
+      "l": "one N₂ and three H₂",
+      "r": "only ammonia, NH₃",
+      "c": "synthesis of 2 NH₃; backward decomposition",
+      "e": "to start: breaking the strong bond in N₂"
+     },
+     {
+      "l": "two HgO",
+      "r": "mercury and a gas",
+      "c": "decomposition; backward synthesis: 2 Hg + O₂ → 2 HgO",
+      "e": "for splitting: heat"
+     },
+     {
+      "l": "four Al and three O₂",
+      "r": "only Al₂O₃",
+      "c": "synthesis of 2 Al₂O₃; backward decomposition",
+      "e": "for splitting: current in a factory"
+     }
+    ]
+   },
+   "materials": "paper, pencil, small paper circles with symbols",
+   "setup": "lay the left side with paper atoms: {l}",
+   "ask": "take it apart and build the right side: {r} | name the type by counting substances, not atoms | now run it backward and name that type | compare: {c} | where in the real process does energy go in? {e}",
+   "watch": [
+    {
+     "see": "you call it decomposition because bonds break",
+     "means": "bonds break in every reaction",
+     "next": "count substances left and right"
+    },
+    {
+     "see": "one atom is left over",
+     "means": "a big number is missing",
+     "next": "take one more molecule on the left"
+    },
+    {
+     "see": "you make single O atoms",
+     "means": "oxygen gas comes in pairs, O₂",
+     "next": "join two of them"
+    }
+   ],
+   "safety": "paper only; mercury oxide, mercury and the gases are never handled at home"
+  },
+  {
+   "id": "mend-the-type",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "C + O₂ → CO₂ is a decomposition, because coal gets less.",
+      "e": "synthesis: two become one; that coal gets less is true of every reactant"
+     },
+     {
+      "x": "CaCO₃ → CaO + CO₂ is a decomposition, because heat is used.",
+      "e": "the label is right, the reason is not: one becomes two"
+     },
+     {
+      "x": "Photosynthesis is a synthesis, because the word says so.",
+      "e": "by the pattern it is neither: two become two; the word is older and wider"
+     },
+     {
+      "x": "CaO + H₂O → Ca(OH)₂ is no synthesis, because water is no element.",
+      "e": "it is one: compounds may join as well"
+     },
+     {
+      "x": "2 HgO → 2 Hg + O₂ is a synthesis, because a 2 stands in front.",
+      "e": "decomposition: one substance becomes two; the big number counts pieces, not substances"
+     },
+     {
+      "x": "Digestion is a decomposition, because food gets smaller.",
+      "e": "water joins in when starch or protein is cut, so by the pattern it is neither"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a study sheet says: {x}",
+   "ask": "count the substances on both sides | is the label right? | is the reason right? | compare: {e} | write a label and a reason that both hold",
+   "watch": [
+    {
+     "see": "the label is right, so you stop",
+     "means": "a right label can rest on a wrong reason",
+     "next": "check the reason on another example"
+    },
+    {
+     "see": "you look for a third label",
+     "means": "“neither” is a fair answer",
+     "next": "write how many became how many"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i1.why": "Mg²⁺ with O²⁻; 2 of each",
+  "num.i2": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i2.why": "two O atoms, as one molecule",
+  "num.i3": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i3.why": "C and 2 O are left",
+  "num.i4": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i4.why": "all atoms in one compound",
+  "num.i5": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i5.why": "2 O atoms",
+  "num.i6": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i6.why": "2 N and 6 H",
+  "num.i7": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i7.why": "4 O on the left, 2 in water",
+  "num.i8": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i8.why": "one Cl for each Na",
+  "num.i9": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i9.why": "one of each",
+  "num.i10": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i10.why": "this happens when soda water goes flat",
+  "num.i11": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i11.why": "2 H, 1 S, 4 O: acid in rain clouds",
+  "num.i12": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i12.why": "2 H and 1 O are left",
+  "num.i13": "how many substances stand on the right? | Tap one. Then tap the check mark.",
+  "num.i13.why": "AB is one substance",
+  "num.i14": "what pattern is this? | Tap one. Then tap the check mark.",
+  "num.i14.why": "decomposition",
+  "num.i15": "which type is it? | Tap one. Then tap the check mark.",
+  "num.i15.why": "two substances become one",
+  "num.i16": "which type is it? | Tap one. Then tap the check mark.",
+  "num.i16.why": "compounds can join too, not only elements",
+  "num.i17": "which type is it? | Tap one. Then tap the check mark.",
+  "num.i17.why": "one becomes several: three are allowed",
+  "num.i18": "is this a synthesis by the pattern? | Tap one. Then tap the check mark.",
+  "num.i18.why": "the word photosynthesis is wider than the pattern A + B → AB",
+  "num.i19": "which type is it? | Tap one. Then tap the check mark.",
+  "num.i19.why": "two become two: combustion",
+  "num.i20": "what does the light do? | Tap one. Then tap the check mark.",
+  "num.i20.why": "light can split a compound",
+  "num.i21": "what is missing, in a school-book equation? | Tap one. Then tap the check mark.",
+  "num.i21.why": "6 O atoms, as three pairs",
+  "num.i22": "what stands on the right? | Tap one. Then tap the check mark.",
+  "num.i22.why": "4 Fe and 6 O",
+  "num.i23": "how many molecules of O₂ form? | Tap one. Then tap the check mark.",
+  "num.i23.why": "2 H₂O give one O₂",
+  "num.i24": "how many molecules of H₂ form? | Tap one. Then tap the check mark.",
+  "num.i24.why": "each H₂O holds one pair of H",
+  "num.i25": "how much gas goes off? | Tap one. Then tap the check mark.",
+  "num.i25.why": "100 − 56",
+  "num.i26": "how much iron sulfide forms? | Tap one. Then tap the check mark.",
+  "num.i26.why": "the masses add up",
+  "num.i27": "what is it then? | Tap one. Then tap the check mark.",
+  "num.i27.why": "AB → A + B is the mirror image",
+  "num.i28": "what do you predict? | Tap one. Then tap the check mark.",
+  "num.i28.why": "ZnO, one new compound",
+  "num.i29": "what can it not be? | Tap one. Then tap the check mark.",
+  "num.i29.why": "joining needs at least two",
+  "num.i30": "what is right for most of them? | Tap one. Then tap the check mark.",
+  "num.i30.why": "a few, such as hydrogen peroxide, do split slowly",
+  "tell.r1": "two become one",
+  "tell.r2": "two become one",
+  "tell.r3": "two compounds become one",
+  "tell.r4": "two elements, one compound",
+  "tell.r5": "N₂ + 3 H₂ → 2 NH₃",
+  "tell.r6": "two become one",
+  "tell.r7": "Two elements become one compound.",
+  "tell.r8": "4 Al + 3 O₂ → 2 Al₂O₃",
+  "tell.r9": "CaO + H₂O → Ca(OH)₂",
+  "tell.r10": "two become one",
+  "tell.r11": "2 Mg + O₂ → 2 MgO",
+  "tell.r12": "one becomes two",
+  "tell.r13": "CaCO₃ → CaO + CO₂",
+  "tell.r14": "2 H₂O → 2 H₂ + O₂",
+  "tell.r15": "one becomes two",
+  "tell.r16": "three products from one",
+  "tell.r17": "2 H₂O₂ → 2 H₂O + O₂",
+  "tell.r18": "silver and chlorine from one compound",
+  "tell.r19": "one solid gives a lot of gas",
+  "tell.r20": "one becomes two",
+  "tell.r21": "2 Al₂O₃ → 4 Al + 3 O₂, told simply",
+  "tell.r22": "One substance becomes two.",
+  "tell.r23": "two become two",
+  "tell.r24": "two become two, in spite of the name photosynthesis",
+  "tell.r25": "two become two",
+  "tell.r26": "two become two",
+  "tell.r27": "no new substance",
+  "tell.r28": "no new substance: both are H₂O",
+  "tell.r29": "only smaller pieces",
+  "tell.r30": "two become two",
+  "tell.r31": "two become two",
+  "tell.r32": "three become two",
+  "tell.r33": "only the state changes",
+  "tell": "which pattern has this change? | Tap one. Then tap the check mark.",
+  "tell.s": "several substances become one",
+  "tell.d": "one substance becomes several",
+  "tell.o": "several become several, or no new substance forms"
+ },
+ "jobs": {
+  "number or prediction": "finish-the-equation",
+  "sorting with counterexamples": "join-split-other",
+  "make": "both-ways-on-paper",
+  "find the error": "mend-the-type"
+ },
+ "left_out": {
+  "other types": "single-replacement-reactions, combustion-reactions",
+  "balancing": "only where numbers are small"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+  "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+  "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity"
+ ]
+}

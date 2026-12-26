@@ -20,44 +20,70 @@ status: validated
 # Proof by Exhaustion
 
 ## Core Idea
-Proof by exhaustion (also called proof by cases) works by splitting a problem into a complete list of cases and proving the statement separately for each case. If every case is covered and the statement holds in each one, it holds universally. The key requirement is that the cases must be exhaustive — they must cover every possibility with no gaps. This strategy is especially useful when a small number of cases exist, or when different cases require different reasoning.
+Sometimes you prove a claim by cutting it into cases and settling each one. This is called proof by exhaustion, or proof by cases. To exhaust means to use up, so no case is left. With few cases you can check every single one. Endlessly many numbers can fall into two or three kinds, such as even and odd. The proof is good only if every number belongs to at least one case.
 
 ## How It's Best Learned
-Start with a concrete example: "Prove that n² + n is even for every integer n." Split into two cases: n is even or n is odd. Case 1: n = 2k, so n² + n = 4k² + 2k = 2(2k² + k), which is even. Case 2: n = 2k+1, so n² + n = (2k+1)² + (2k+1) = 4k² + 4k + 2 = 2(2k² + 2k + 1), which is even. Both cases proven, so the statement holds for all integers. Emphasize the checklist mentality: list cases, prove each, verify the list is complete.
+1. Take the claim “n × n + n is even for every whole number n.” Try 3, 4 and 10.
+2. List the cases: n is even, or n is odd. Is any number left out?
+3. Case 1: n = 2k. Then n × n + n = 4 × k × k + 2k = 2(2 × k × k + k). That is even.
+4. Case 2: n = 2k + 1. Then n × n + n = 4 × k × k + 4k + 1 + 2k + 1.
+That is 4 × k × k + 6k + 2 = 2(2 × k × k + 3k + 1), which is even.
+5. Test with k = 1: 3 × 3 + 3 = 12, and 2 × (2 + 3 + 1) = 12.
+6. Write: every whole number is even or odd, so the claim holds for all.
+
+Stuck? Write the cases as headings first. Check the borders: 0, 1, equal numbers, numbers below 0.
 
 ## Common Misconceptions
-- Forgetting a case. If the cases do not cover every possibility, the proof has a hole. Always verify that your cases partition the entire domain.
-- Thinking exhaustion only works for small finite sets. It also works when you can split infinite sets into a small number of categories (like "even or odd," which covers all integers).
-- Confusing checking examples with proof by exhaustion. Checking n = 1, 2, 3, 4, 5 is not proof by exhaustion unless those are literally all the cases. Proof by exhaustion requires covering every case.
+- “I checked 1, 2, 3, 4 and 5, so I checked the cases.” That is true only if the claim speaks of no other numbers.
+- “It works only when there are few things.” Endlessly many numbers can fall into two kinds, and then two cases are enough.
+- “Positive and negative are all the numbers.” 0 is neither one. Look at the borders.
+- “The cases must not overlap.” They may. A number treated twice does no harm, but a number left out does.
 
 ## Questions
 
 ```yaml
-- question: "A proof by exhaustion of a statement about all one-digit prime numbers would require how many cases?"
+- question: "You want to prove a claim about all prime numbers with one digit by checking each. How many cases are there?"
   type: multiple-choice
-  options: ["3", "4", "5", "9"]
+  options:
+    - "3"
+    - "4"
+    - "5"
+    - "9"
   answer: 1
-  explanation: "The one-digit primes are 2, 3, 5, and 7 — four numbers. A proof by exhaustion would verify the statement for each of these four cases. Since these are all the one-digit primes, the four cases are exhaustive. No other one-digit number is prime, so no other case needs checking."
+  explanation: "They are 2, 3, 5 and 7. The number 1 is not prime, and 9 = 3 × 3."
 
-- question: "To prove a statement about all integers by exhaustion, you must check infinitely many individual cases."
+- question: "To prove something about all whole numbers by cases, you have to check endlessly many cases."
   type: true-false
   answer: false
-  explanation: "You can partition all integers into a finite number of categories. For example, every integer is either even or odd — that is two cases, not infinitely many. Proof by exhaustion over the cases 'even' and 'odd' covers all integers with just two sub-proofs. The trick is choosing categories that are exhaustive and that allow each sub-proof to go through."
+  explanation: "You can sort the numbers into a few kinds, such as even and odd. Then you prove the claim once for each kind, with letters. Each kind holds endlessly many numbers."
 
-- question: "Prove by exhaustion that for any integer n with 1 ≤ n ≤ 4, the value n² ≤ 20."
+- question: "Prove by checking all cases: for n = 1, 2, 3, 4, the number n × n is at most 20."
   type: short-answer
-  answer: "Case n=1: 1² = 1 ≤ 20. Case n=2: 2² = 4 ≤ 20. Case n=3: 3² = 9 ≤ 20. Case n=4: 4² = 16 ≤ 20. All four cases satisfy n² ≤ 20, and these are all integers in the range [1,4], so the statement is proven."
-  explanation: "This is a pure exhaustion proof — the domain is finite (four integers), so you check each one. Every case satisfies the inequality, and no cases are missing. Note that n=5 would give 25 > 20, but n=5 is outside the stated domain, so it is irrelevant."
+  answer: "n = 1: 1. n = 2: 4. n = 3: 9. n = 4: 16. All four are at most 20, and the claim speaks of no other numbers."
+  explanation: "Here checking is a full proof, because there are only four cases. For n = 5 you get 25, but the claim says nothing about 5."
 ```
 
 ## Explainer
 
-Sometimes the most effective proof strategy is the simplest one: check every case. If a statement applies to a finite set, or to an infinite set that splits naturally into a small number of categories, you can prove it by handling each case separately. This is proof by exhaustion — exhaustive in the sense that you exhaust (use up) all possibilities.
+Can the square of a whole number end in 7? A square is a number times itself. You try 7 × 7 = 49, 13 × 13 = 169 and 27 × 27 = 729. None ends in 7. But there are endlessly many numbers. You cannot try them all.
 
-The method has two requirements. First, your cases must be exhaustive: together they must cover every element in the domain. If you are proving something about all integers and you split into "positive" and "negative," you have missed zero — the proof has a gap. You need "positive," "negative," and "zero," or alternatively "even" and "odd," or "divisible by 3," "one more than a multiple of 3," and "two more than a multiple of 3." Second, the statement must be proven in each case individually. A single unproven case invalidates the entire proof.
+Here is the idea. The last digit of n × n depends only on the last digit of n. So there are just ten cases:
 
-For finite domains, exhaustion is often the fastest approach. "Prove that every prime less than 10 is either 2, 3, 5, or 7." Well, the integers from 2 to 9 are: 2 (prime), 3 (prime), 4 = 2×2 (not prime), 5 (prime), 6 = 2×3 (not prime), 7 (prime), 8 = 2×4 (not prime), 9 = 3×3 (not prime). Check each one, confirm the primes, done. No cleverness needed.
+- A number ending in 0 has a square ending in 0.
+- 1 gives 1, and 2 gives 4.
+- 3 gives 9, and 4 gives 6.
+- 5 gives 5, and 6 gives 6.
+- 7 gives 9, and 8 gives 4.
+- 9 gives 1.
 
-For infinite domains, the key insight is that you do not need to check infinitely many individual elements — you need to split the domain into finitely many categories and prove the result for each category. Every integer is either even or odd. Every integer is either positive, negative, or zero. Every integer modulo 3 is either 0, 1, or 2. These partitions give you a finite number of cases, each covering infinitely many integers.
+The digits 2, 3, 7 and 8 never turn up. Every whole number ends in one of the ten digits. So no square ends in 7, and you have proved it.
 
-Proof by exhaustion is sometimes dismissed as inelegant, but elegance is overrated when correctness is the goal. The Four Color Theorem — one of the most famous results in mathematics — was proven in 1976 by checking 1,936 configurations by computer. Some mathematicians were uncomfortable with a proof that no human could verify by hand, but the logic is valid: if the cases are exhaustive and each is verified, the theorem is proven. Exhaustion is a legitimate and powerful proof technique.
+This is a proof by exhaustion, also called proof by cases. You check all the cases, and none is left out. It needs two things. The list of cases must be complete, and each case must be settled.
+
+The usual thing to go wrong is a gap. “n is larger than 0, or smaller than 0” forgets 0. “a is larger, or b is larger” forgets equal numbers.
+
+An overlap is no fault. “At most 10” and “at least 10” both hold the number 10, and that does no harm.
+
+Five examples are something else. There nobody has looked at the other numbers.
+
+Sometimes the list of cases is very long. Take a flat map. Neighbors are to have different colors. In 1976 Kenneth Appel and Wolfgang Haken proved that four colors are enough for any such map. They used a computer and a very long list of cases.

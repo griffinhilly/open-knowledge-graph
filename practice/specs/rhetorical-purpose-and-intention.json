@@ -1,0 +1,882 @@
+{
+ "topic": "rhetorical-purpose-and-intention",
+ "learner": "self",
+ "understand": {
+  "mode": "“to inform,” “to persuade,” “to entertain” name the general purpose; they do not tell you what to write",
+  "intention": "an intention names the reader, where they stand now, and what they should know, feel or do afterward",
+  "test": "a good one can be checked: you could see or ask whether it happened",
+  "choose": "it decides: a sentence that does not help these readers toward this aim can go, even if it is good",
+  "start": "the same claim is another task for those who agree, those who doubt and those who have never heard of it",
+  "shift": "while writing you may find a better aim; then write it down anew and mend the beginning",
+  "honest": "if you have an aim that you would not like to tell the reader, look at it again"
+ },
+ "can": {
+  "usable": {
+   "claim": "recognize",
+   "does": "tells a usable intention from a general purpose or a half one"
+  },
+  "serve": {
+   "claim": "transfer",
+   "does": "uses an intention to choose or drop sentences"
+  },
+  "steer": {
+   "claim": "produce",
+   "does": "writes an intention and sorts a draft by it"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "notices that a draft has changed its aim and mends it"
+  }
+ },
+ "errors": {
+  "takes-the-mode-for-the-aim": {
+   "looks": "is content with a general purpose",
+   "suggests": "“to inform” sounds like an answer",
+   "next": "Ask: whom, about what, and what will they do then?"
+  },
+  "stops-halfway": {
+   "looks": "takes a half intention for a whole one",
+   "suggests": "one part is very clear",
+   "next": "Look for all parts: the reader, where they stand, and the change."
+  },
+  "misses-a-part-that-is-there": {
+   "looks": "thinks a part is missing",
+   "suggests": "it is said in other words",
+   "next": "Look for who reads it, where they stand and what should change; the order does not matter."
+  },
+  "keeps-what-is-merely-good": {
+   "looks": "chooses a sentence that is interesting or true but serves another aim",
+   "suggests": "it would be a pity to lose it",
+   "next": "Ask what these readers can do or see now that they could not before."
+  },
+  "forgets-where-readers-stand": {
+   "looks": "writes for somebody who knows more, or thinks otherwise, than these readers",
+   "suggests": "you have yourself in mind",
+   "next": "Write down what these readers think before the first line."
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-this-an-aim",
+   "can": "usable",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "aim",
+    "groups": {
+     "g": "Too general: only the kind of text",
+     "h": "Half: the change or the reader is missing",
+     "w": "Usable: a reader, where they stand, and a change"
+    },
+    "items": [
+     {
+      "t": "I want to inform.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "I want people to do something about the pond.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The neighbors who leave bikes across the path should use the rack.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "This will be a persuasive text about sports.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "My readers are the parents of new pupils.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Parents who fear the class trip should know who is with us at night.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "The purpose is to entertain with a story.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "I want somebody to give us the key to the hall.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The caretaker, who thinks we leave a mess, should lend us the key for one trial evening.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "I am going to write something about bread.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The text is for people who have never baked.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Somebody who has never baked should dare to make one flat bread tonight.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "My aim is to explain, as clearly as I can.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Everyone should finally understand it.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Beginners who mix up “its” and “it’s” should be able to check it with “it is.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "I want to express my opinion on zoos.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The council has to change its mind.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The council, which wants to close the pool in May, should wait for our count in June.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "It is meant to be an informative article for the school paper.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "I would like to convince my grandfather.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "My grandfather, who believes that texting is hard, should send me one message.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "My purpose is to describe a place.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "After reading, they should vote for the second plan.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Members who have not heard of the second plan should know its price before they vote.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "The text is meant to be funny and also a little sad.",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "The people who come only at Christmas are my readers.",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Players who are angry about the loss should come to training on Monday all the same.",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "I want to write a good speech for the party.",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Visitors should stop doing that.",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "Visitors who take shells home, thinking that one does no harm, should leave them on the beach.",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     },
+     {
+      "t": "This is a text to convince and to inform.",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "h": "stops-halfway",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "I write for somebody who has moved here from another country.",
+      "g": "h",
+      "w": "h11",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "w": "misses-a-part-that-is-there"
+      }
+     },
+     {
+      "t": "A newcomer who does not know our bus should be able to buy the right ticket alone.",
+      "g": "w",
+      "w": "w11",
+      "e": {
+       "g": "takes-the-mode-for-the-aim",
+       "h": "stops-halfway"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-serve",
+   "can": "serve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "serve",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Intention: neighbors who leave bikes across the path should use the rack.",
+      "a": "The rack is ten steps from the door and holds every bike.",
+      "no": {
+       "A bike has two wheels, a frame and a chain.": "keeps-what-is-merely-good",
+       "As you all know, a path has never been the place for bikes.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Intention: pupils who are afraid of the diving board should try the low one once in the swimming lesson.",
+      "a": "The low board is about as high as a kitchen counter.",
+      "no": {
+       "The highest board in the hall is a world record.": "keeps-what-is-merely-good",
+       "Real divers never think about the height.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Intention: a friend who has never written a postcard should write one tonight.",
+      "a": "Put the address on the right and two sentences about today on the left.",
+      "no": {
+       "Postcards have been sent for more than a hundred years in many lands.": "keeps-what-is-merely-good",
+       "Write it as usual, but end it as you do in your other cards.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Intention: the caretaker, who thinks we leave a mess, should lend us the hall for one evening.",
+      "a": "We will send you a photo of the clean floor at nine.",
+      "no": {
+       "Our band has written four new songs since last spring.": "keeps-what-is-merely-good",
+       "It is unfair to call us messy, for we never were.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Intention: members who like the old logo should look at the new one without anger.",
+      "a": "The new logo keeps the old bird and draws it with fewer lines.",
+      "no": {
+       "The old logo was ugly, as anyone with eyes can see.": "forgets-where-readers-stand",
+       "The word “logo” is short for “logotype.”": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Intention: visitors should find the exit alone in the dark.",
+      "a": "Follow the glowing green line on the floor to the door.",
+      "no": {
+       "The museum was built by two sisters in 1890.": "keeps-what-is-merely-good",
+       "You know the way from the last time.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The same claim, “The library should open on Sunday,” goes to people who already agree.",
+      "a": "to tell them what they can do for it this week",
+      "no": {
+       "to prove at length that Sunday is a good day": "forgets-where-readers-stand",
+       "to tell them how the library was founded": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same claim goes to the librarians, who would have to work on Sundays.",
+      "a": "to take up what Sunday work would mean for them",
+      "no": {
+       "to tell them how happy they will be about it": "forgets-where-readers-stand",
+       "to explain to them what a library is good for": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Intention: readers who throw old jars away should use one of them again.",
+      "a": "Take it out; it may serve another text.",
+      "no": {
+       "Keep it, because it is the best paragraph you have.": "keeps-what-is-merely-good",
+       "Put it first, so that they learn some history before they throw jars away.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You wanted to explain how clocks work. By page two you argue that school should start later.",
+      "a": "The text has found another aim.",
+      "no": {
+       "The text has become richer, and all can stay as it is.": "keeps-what-is-merely-good",
+       "The readers have changed their opinion about clocks.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your text began with how clocks work. Now its aim is that school should start later.",
+      "a": "Keep at most the line that leads to the new aim.",
+      "no": {
+       "Keep it all, since it cost you an evening.": "keeps-what-is-merely-good",
+       "Keep it, for people who care about school hours love gears.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“My aim is that the reader learns something.”",
+      "a": "Who, and what exactly could they do afterward?",
+      "no": {
+       "Is learning not the aim of every good text?": "keeps-what-is-merely-good",
+       "How many pages will the reader need for that?": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Intention: new players, who do not know the rules, should follow the first game without asking.",
+      "a": "Watch how often they ask during the game.",
+      "no": {
+       "Count how many rules the text explains.": "keeps-what-is-merely-good",
+       "Ask an old player whether the rules are right.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A poster says: “Think about water!” The writer wants people to report dripping taps.",
+      "a": "The poster does not tell what the writer wants.",
+      "no": {
+       "The poster should say more about oceans and rivers as well.": "keeps-what-is-merely-good",
+       "The poster forgets that people think about water all day.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want your aunt to visit you in June, not in July. You write: “June is nice here.”",
+      "a": "the wish itself: “Please come in June”",
+      "no": {
+       "more reasons why June is a pretty month": "keeps-what-is-merely-good",
+       "a sentence about how July is in her own town": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Intention: readers who think that spiders are insects should count legs before they decide.",
+      "a": "Insects have six legs. Now look at the spider: eight.",
+      "no": {
+       "Only silly people think that a spider is an insect.": "forgets-where-readers-stand",
+       "Some spiders build webs as wide as a door.": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want to cheer up a friend who has lost a match.",
+      "a": "My friend should laugh once and come out for a walk.",
+      "no": {
+       "My friend should get a text that is written to entertain.": "keeps-what-is-merely-good",
+       "My friend should see at last that losing is not so bad.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A speech for the club’s birthday. The old members remember everything, the new ones nothing.",
+      "a": "Old and new members should want to talk to each other afterward.",
+      "no": {
+       "Everybody should remember with joy how it all began in the old shed.": "forgets-where-readers-stand",
+       "The speech should be about the club and its long history.": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You ask yourself, “Would I tell my readers what I want from them?” The answer is no.",
+      "a": "Look at the aim again; something about it may be unfair.",
+      "no": {
+       "Hide it better, so that nobody finds it.": "keeps-what-is-merely-good",
+       "Leave it, for readers do not care what you want.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Intention: people who have never voted in the club should know how it is done.",
+      "a": "You get a slip with three names and mark one of them.",
+      "no": {
+       "Of course the vote runs as it did last year.": "forgets-where-readers-stand",
+       "Voting in clubs is older than most people think.": "keeps-what-is-merely-good"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want younger pupils to lock their bikes. They think, “Nobody steals here.”",
+      "a": "Nobody steals here? Four bikes were gone in May.",
+      "no": {
+       "A bike lock is made of steel and has a key or numbers.": "keeps-what-is-merely-good",
+       "You already know why a lock is important.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I want readers to like me.”",
+      "a": "what the readers get from the text",
+      "no": {
+       "how often “I” stands in the text": "keeps-what-is-merely-good",
+       "whether the readers have liked other writers": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two aims for one page: explain how to join the club, and complain about the old leader.",
+      "a": "Write two texts, or drop one of the two aims.",
+      "no": {
+       "Mix both, so that the page has more life.": "keeps-what-is-merely-good",
+       "Begin with the complaint, for newcomers want to know about that.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Intention: a tired reader should find the right form in one minute.",
+      "a": "one line on top: “Lost something? Form B.”",
+      "no": {
+       "a warm greeting and the story of the three forms": "keeps-what-is-merely-good",
+       "a list of all forms with their full official names": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You read your draft and cross out each sentence that does not serve the aim. Nothing is left of page one.",
+      "a": "The text really begins at the top of page two.",
+      "no": {
+       "The aim must be wrong if so much goes.": "keeps-what-is-merely-good",
+       "Readers need a page to get used to you.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Aim: “to persuade the town to plant trees.” The town office has just said, “We would, but we have no water for them.”",
+      "a": "The office should see how trees can live on rainwater.",
+      "no": {
+       "The office should hear once more why trees are beautiful.": "keeps-what-is-merely-good",
+       "The office should be persuaded by a much longer letter.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Intention: my little cousin, who fears the dark cellar, should fetch a jar alone.",
+      "a": "The switch is on the left, as high as your nose.",
+      "no": {
+       "Fear is a feeling that almost all living beings know.": "keeps-what-is-merely-good",
+       "It is only a cellar, so there is nothing to be afraid of.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Intention: readers of the school paper should send in their own jokes.",
+      "a": "Put your joke into the red box by Friday.",
+      "no": {
+       "Jokes are found in every land on earth.": "keeps-what-is-merely-good",
+       "Your last jokes were the best ever.": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your friend’s intention: “Teachers should know that we are tired on Mondays.”",
+      "a": "What should they do when they know it?",
+      "no": {
+       "Are teachers tired on Mondays as well?": "keeps-what-is-merely-good",
+       "Do they not see it in our faces?": "forgets-where-readers-stand"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have to write a report: “Two pages about the trip.” Nobody has given you an aim.",
+      "a": "Choose a reader and one thing they should see.",
+      "no": {
+       "Write down everything in the order in which it happened.": "keeps-what-is-merely-good",
+       "Write what the teacher has seen on the trip already.": "forgets-where-readers-stand"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-cut-change",
+   "can": "steer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "an old text of yours, half a page or more",
+      "r": "choose the reader yourself"
+     },
+     {
+      "d": "a notice or leaflet that came to your home",
+      "r": "the reader it should reach"
+     },
+     {
+      "d": "this draft: “Our club was founded in 1998. We meet on Tuesdays. Chess is good for the brain. Last year we won a cup. Come and see us! The room is on the second floor. Our first leader was Mr. Bell. You do not need to know the rules.”",
+      "r": "pupils who think that chess is only for clever people"
+     },
+     {
+      "d": "this draft: “Bikes were invented long ago. Helmets come in many colors. My uncle fell once. Half of us ride without lights. A light costs six dollars. In winter it gets dark at five. I like my bike.”",
+      "r": "riders who think, “I can see enough”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "take {d}; reader: {r}",
+   "ask": "write the intention in one sentence: These readers, who now …, should … afterward | go through the draft and mark each sentence: keep, cut or change | for each “cut” say what it would be good for elsewhere | write the text again with what is left, and add the one sentence that the aim still lacks | check: could you find out whether the aim was reached? how?",
+   "watch": [
+    {
+     "see": "you keep everything",
+     "means": "then the intention has not chosen anything",
+     "next": "ask of each sentence: would the reader miss it?"
+    },
+    {
+     "see": "your sentence begins “to inform about”",
+     "means": "that is the general purpose",
+     "next": "put a person at the front"
+    },
+    {
+     "see": "you want them to do three things",
+     "means": "the reader will do none",
+     "next": "choose the first one"
+    },
+    {
+     "see": "the best sentence does not serve the aim",
+     "means": "it happens",
+     "next": "keep it on a slip for another text"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-aim-has-moved",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“I want to tell you how our garden began.”",
+      "e": "“So we need a second water tap, and we need it before June.”"
+     },
+     {
+      "s": "“This text explains the rules of the reading club.”",
+      "e": "“And that is why nobody should have to finish a book they hate.”"
+     },
+     {
+      "s": "“I will describe the old station.”",
+      "e": "“If they tear down the roof, the swallows will have no place.”"
+     },
+     {
+      "s": "“Here are five facts about rain.”",
+      "e": "“Why do we let all this water run into the street?”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a draft begins: {s} and ends: {e}",
+   "ask": "write the aim of the beginning and the aim of the end, each with a reader | which one would you like to follow? say why; both are possible | write a new first sentence that fits the aim you chose | write one line each for three paragraphs that lead from there to the end, or write a new end | check: read only your first and last sentence: do they belong to one text? | look into a text of your own: does the last paragraph know more than the first?",
+   "watch": [
+    {
+     "see": "you think the writer planned badly",
+     "means": "writing often finds the point on the way",
+     "next": "use what was found"
+    },
+    {
+     "see": "you only change the first sentence",
+     "means": "the middle still serves the old aim",
+     "next": "ask each paragraph the new question"
+    },
+    {
+     "see": "you want to keep both aims",
+     "means": "then the reader has to choose",
+     "next": "make one the aim and the other a single sentence"
+    },
+    {
+     "see": "the new beginning gives everything away",
+     "means": "that can be right for a request",
+     "next": "for a story you may only hint"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what calls for a text and who can act": "rhetorical-situation-analysis",
+  "what readers know and expect": "audience-and-purpose",
+  "recycling and climate as examples": "taken off the page"
+ },
+ "sources": [
+  "the bike rack and all other scenes are made up",
+  "all else invented; plain reasoning"
+ ],
+ "lines": {
+  "aim": "Can a writer steer by this statement of purpose?",
+  "aim.g": "it names a kind of text or a subject and nothing that should happen",
+  "aim.h": "one part is there, the other is left open",
+  "aim.w": "it says who reads, where they stand now, and what should be different afterward",
+  "aim.g1": "Whom, about what, and what for?",
+  "aim.h1": "Which people, and what?",
+  "aim.w1": "Readers, their habit, the change.",
+  "aim.g2": "A kind of text and a subject.",
+  "aim.h2": "The reader is there. What should they do or know?",
+  "aim.w2": "Who, their fear, what they will know.",
+  "aim.g3": "Nothing says whom or how one would notice.",
+  "aim.h3": "The change is clear, but who has the key?",
+  "aim.w3": "Reader, doubt, a small change.",
+  "aim.g4": "Only a subject.",
+  "aim.h4": "Reader and state are there; the aim is not.",
+  "aim.w4": "The reader, their state and what they do then.",
+  "aim.g5": "Every explanation wants that.",
+  "aim.h5": "Who is everyone, and what is it?",
+  "aim.w5": "One can test whether they can.",
+  "aim.g6": "It tells what you do, not what should happen in the reader.",
+  "aim.h6": "From what to what?",
+  "aim.w6": "Reader, plan, change.",
+  "aim.g7": "Kind and place, no aim.",
+  "aim.h7": "The reader is there. Of what, and what does he think now?",
+  "aim.w7": "One can see whether it happened.",
+  "aim.g8": "Which reader should see what in it?",
+  "aim.h8": "The change is clear. Who are “they,” and what do they think now?",
+  "aim.w8": "State, knowledge, time.",
+  "aim.g9": "It names a tone. No reader and no change can be seen.",
+  "aim.h9": "The aim is missing.",
+  "aim.w9": "Mood now, act then.",
+  "aim.g10": "Good for what?",
+  "aim.h10": "Doing what, and why do they do it now?",
+  "aim.w10": "What they think and what they should do.",
+  "aim.g11": "Two kinds instead of one, and still no aim.",
+  "aim.h11": "A reader, but no change.",
+  "aim.w11": "One can test it at the bus stop.",
+  "serve.i1": "Which sentence serves this intention best?",
+  "serve.i1.why": "The short walk takes away one thing that might stop them.",
+  "serve.i2": "Which sentence serves this intention best?",
+  "serve.i2.why": "A picture they know makes the first step small.",
+  "serve.i3": "Which sentence serves this intention best?",
+  "serve.i3.why": "The friend needs a first step, and there is no “as usual” for a beginner.",
+  "serve.i4": "Which sentence serves this intention best?",
+  "serve.i4.why": "It answers the doubt that the caretaker has.",
+  "serve.i5": "Which sentence serves this intention best?",
+  "serve.i5.why": "It begins with what they love.",
+  "serve.i6": "Which sentence serves this intention best?",
+  "serve.i6.why": "It works for somebody who is here for the first time.",
+  "serve.i7": "What is the task now?",
+  "serve.i7.why": "They need no proof any more. They need something to do.",
+  "serve.i8": "What is the task now?",
+  "serve.i8.why": "They stand at another point and will ask about their own Sunday.",
+  "serve.i9": "You have a fine paragraph on how glass was invented. What do you do with it?",
+  "serve.i9.why": "It is good, and it does not help these readers toward this aim.",
+  "serve.i10": "What has happened?",
+  "serve.i10.why": "It is not a mistake. Now decide which of the two you want, and mend the start.",
+  "serve.i11": "What about the page on gears and springs? Tap one. Then tap the check mark.",
+  "serve.i11.why": "Every part has to pass the test of the new intention.",
+  "serve.i12": "Which question makes this usable?",
+  "serve.i12.why": "With an answer you can choose what goes in.",
+  "serve.i13": "How can you find out whether it worked?",
+  "serve.i13.why": "The aim was about the new players, so look at them.",
+  "serve.i14": "What is wrong?",
+  "serve.i14.why": "The aim stayed in the writer’s head.",
+  "serve.i15": "What does the letter lack?",
+  "serve.i15.why": "Your aunt may agree about June and still come in July.",
+  "serve.i16": "Which sentence serves this intention best?",
+  "serve.i16.why": "It gives them the test. An insult closes ears.",
+  "serve.i17": "Which aim can you steer by?",
+  "serve.i17.why": "It names what should happen and asks for no more than is possible.",
+  "serve.i18": "Which intention takes both in?",
+  "serve.i18.why": "The new ones cannot remember. But a talk between them can begin.",
+  "serve.i19": "What do you do?",
+  "serve.i19.why": "An aim that must stay hidden often uses the reader.",
+  "serve.i20": "Which sentence serves this intention best?",
+  "serve.i20.why": "For somebody who has never voted, “as last year” says nothing.",
+  "serve.i21": "Which first sentence starts where they stand?",
+  "serve.i21.why": "It takes up their own thought and sets a fact beside it.",
+  "serve.i22": "What would a more useful aim look at?",
+  "serve.i22.why": "If they get something, liking may follow. You cannot order it.",
+  "serve.i23": "What do you do?",
+  "serve.i23.why": "Somebody who wants to join turns away at the quarrel.",
+  "serve.i24": "Which design serves it?",
+  "serve.i24.why": "The reader looks for their own case and nothing else.",
+  "serve.i25": "What does this suggest?",
+  "serve.i25.why": "First pages are often a run-up for the writer.",
+  "serve.i26": "How should the intention change?",
+  "serve.i26.why": "They agree about the trees. The hurdle is now the water.",
+  "serve.i27": "Which sentence serves this intention best?",
+  "serve.i27.why": "It gives something to do at the scary moment.",
+  "serve.i28": "Which last line serves it?",
+  "serve.i28.why": "It says what to do, where and until when. There are no jokes in the box yet.",
+  "serve.i29": "Which question tests whether it goes far enough?",
+  "serve.i29.why": "Perhaps knowing is enough. Often a wish stands behind it, such as no tests on Mondays.",
+  "serve.i30": "How do you still find an intention?",
+  "serve.i30.why": "“Next year’s class should know what to pack” turns a duty into a text."
+ }
+}

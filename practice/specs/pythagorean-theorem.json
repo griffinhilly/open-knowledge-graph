@@ -1,0 +1,569 @@
+{
+ "topic": "pythagorean-theorem",
+ "learner": "self",
+ "understand": {
+  "rule": "in a right triangle the squares of the two legs add up to the square of the hypotenuse: a² + b² = c²",
+  "hyp": "the hypotenuse is across from the right angle and is the longest side",
+  "leg": "for a leg subtract: b² = c² − a²",
+  "root": "at the end take the square root; if it does not come out even, keep the root or round and say so",
+  "only": "without a right angle the rule does not hold",
+  "proof": "four equal right triangles laid in two ways into the same square prove it"
+ },
+ "can": {
+  "hyp": {
+   "claim": "produce",
+   "does": "finds the hypotenuse"
+  },
+  "leg": {
+   "claim": "produce",
+   "does": "finds a leg"
+  },
+  "exact": {
+   "claim": "produce",
+   "does": "keeps a root in simplest form"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds right triangles in new places, orders a proof, finds slips"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "lays out the proof with paper triangles"
+  }
+ },
+ "errors": {
+  "takes-a-close-value-for-exact": {
+   "looks": "takes a rounded value for the exact one",
+   "suggests": "a root that does not come out even stays a root",
+   "next": "square it: do you get the number back?"
+  },
+  "uses-the-theorem-without-a-right-angle": {
+   "looks": "uses a² + b² = c² without a right angle",
+   "suggests": "the theorem holds for right triangles only",
+   "next": "where is the right angle?"
+  },
+  "takes-any-two-sides": {
+   "looks": "does not check which side is the hypotenuse",
+   "suggests": "the hypotenuse is across from the right angle and is the longest side",
+   "next": "which side is the longest?"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "uses-only-two-of-the-lengths": {
+   "looks": "uses two of three lengths",
+   "suggests": "the way through a box needs all three",
+   "next": "first across the floor, then up"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-longest-side",
+   "can": "hyp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyp"
+    ]
+   }
+  },
+  {
+   "id": "which-side-is-missing",
+   "can": "leg",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "leg",
+     "hyp"
+    ]
+   }
+  },
+  {
+   "id": "when-the-root-stays",
+   "can": "exact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hypRoot"
+    ]
+   }
+  },
+  {
+   "id": "find-the-right-triangle",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pyt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A right triangle has legs of 9 and 12.",
+      "a": "15",
+      "no": {
+       "21": "adds-the-sides",
+       "225": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A right triangle has a hypotenuse of 26 and a leg of 10.",
+      "a": "24",
+      "no": {
+       "16": "subtracts-the-sides",
+       "27.9": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A right triangle has legs of 4 and 5.",
+      "a": "√41",
+      "no": {
+       "9": "adds-the-sides",
+       "6.4": "takes-a-close-value-for-exact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A television is 48 inches wide and 36 inches high.",
+      "a": "60 inches",
+      "no": {
+       "12 inches": "subtracts-the-sides",
+       "42 inches": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A ladder 5 m long leans on a wall. Its foot is 1.4 m from the wall.",
+      "a": "4.8 m",
+      "no": {
+       "3.6 m": "subtracts-the-sides",
+       "3.2 m": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A field is 80 m long and 60 m wide. You walk straight from corner to opposite corner.",
+      "a": "40 m",
+      "no": {
+       "100 m": "stops-one-step-early",
+       "140 m": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A ship sails 15 km north, then 8 km east.",
+      "a": "17 km",
+      "no": {
+       "23 km": "adds-the-sides",
+       "289 km": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A square has a side of 1.",
+      "a": "√2",
+      "no": {
+       "1": "thinks-all-sides-are-equal",
+       "2": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A triangle has sides of 5 and 12. Nothing is said about its angles.",
+      "a": "It lies between 7 and 17.",
+      "no": {
+       "It is 13.": "uses-the-theorem-without-a-right-angle",
+       "It is 17.": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A triangle has two sides of 6 and 8 and a right angle. Nobody says where the right angle is.",
+      "a": "10 or √28",
+      "no": {
+       "only 10": "takes-any-two-sides",
+       "only 14": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "PQR has a right angle at Q.",
+      "a": "PR",
+      "no": {
+       "PQ": "takes-any-two-sides",
+       "QR": "takes-any-two-sides"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On the legs of a right triangle stand squares of 16 and 9 square cm.",
+      "a": "25 square cm",
+      "no": {
+       "5 square cm": "gives-the-other-of-the-two",
+       "337 square cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The square on the hypotenuse has 50 square cm, the square on one leg 14.",
+      "a": "36 square cm",
+      "no": {
+       "64 square cm": "adds-instead-of-subtracting",
+       "6 square cm": "gives-the-other-of-the-two"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An isosceles triangle has sides 13, 13 and 10.",
+      "a": "12",
+      "no": {
+       "8.3": "forgets-to-halve",
+       "16.4": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A box is 3 by 4 by 12 cm inside.",
+      "a": "13 cm",
+      "no": {
+       "12.6 cm": "uses-only-two-of-the-lengths",
+       "19 cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Points A(1, 2) and B(7, 10) in a grid",
+      "a": "10",
+      "no": {
+       "14": "walks-along-the-grid",
+       "100": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A right triangle has a leg of 7 and a hypotenuse of 25. You make all sides twice as long.",
+      "a": "48",
+      "no": {
+       "24": "stops-one-step-early",
+       "36": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Someone finds 11 for the hypotenuse of a right triangle with legs 12 and 5.",
+      "a": "The hypotenuse must be longer than 12.",
+      "no": {
+       "The hypotenuse must be exactly 17.": "adds-the-sides",
+       "The hypotenuse must be an even number.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A right triangle has legs a and b and the hypotenuse c.",
+      "a": "b² = c² − a²",
+      "no": {
+       "b² = a² − c²": "takes-any-two-sides",
+       "b = c − a": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "√(9 + 16)",
+      "a": "5",
+      "no": {
+       "7": "adds-without-squaring",
+       "25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A square with side a + b holds four right triangles with legs a and b. The rest is a tilted square.",
+      "a": "c, the hypotenuse",
+      "no": {
+       "a, the longer leg": "may-be-guessing",
+       "a − b, the difference": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The same four triangles are laid into the same square in another way. Now two squares are left free.",
+      "a": "one with side a and one with side b",
+      "no": {
+       "two with the side c": "may-be-guessing",
+       "one with side a + b and one with side c": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The same four triangles lie twice in equal large squares. Once c² is left free, once a² + b².",
+      "a": "Equal areas were taken from equal squares.",
+      "no": {
+       "The drawings look equally large.": "goes-by-the-look",
+       "It was measured for one triangle.": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You checked the rule on 20 right triangles, and it was always right.",
+      "a": "twenty examples, no proof",
+      "no": {
+       "a proof for all right triangles": "takes-examples-for-a-proof",
+       "a proof for these and similar ones": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: legs 6 and 8\nLine 2: 6² + 8² = 12 + 16\nLine 3: = 28\nLine 4: c = √28",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: hypotenuse 17, leg 8\nLine 2: b² = 17² + 8²\nLine 3: b² = 353\nLine 4: b is about 18.8",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: legs 20 and 21\nLine 2: 400 + 441 = 841\nLine 3: c = 841",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: a triangle has sides 7 and 9 and an angle of 80° between them\nLine 2: c² = 49 + 81\nLine 3: c = √130",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "uses-the-theorem-without-a-right-angle"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A kite string is 50 m long and tight. The kite stands above a point 30 m from you.",
+      "a": "40 m",
+      "no": {
+       "20 m": "subtracts-the-sides",
+       "58 m": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A wire goes from the top of a 12 m mast to the ground, 9 m from its foot.",
+      "a": "15 m",
+      "no": {
+       "21 m": "adds-the-sides",
+       "10.5 m": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "3, 4, 5 are the sides of a right triangle.",
+      "a": "9, 12, 15",
+      "no": {
+       "4, 5, 6": "goes-by-equal-steps",
+       "5, 6, 7": "goes-by-equal-steps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-triangles-two-squares",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6",
+      "b": "8",
+      "c": "10",
+      "s": "14"
+     },
+     {
+      "a": "5",
+      "b": "12",
+      "c": "13",
+      "s": "17"
+     },
+     {
+      "a": "4.5",
+      "b": "6",
+      "c": "7.5",
+      "s": "10.5"
+     },
+     {
+      "a": "7.5",
+      "b": "10",
+      "c": "12.5",
+      "s": "17.5"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, a ruler, a sheet corner for right angles, a pencil, round-tip scissors",
+   "setup": "draw two squares with a side of {s} cm on two sheets; cut four equal right triangles with legs {a} cm and {b} cm from the third",
+   "ask": "lay the four triangles into the first square, one right angle in each corner, a short leg and a long leg along each side | which shape is left free in the middle, and how long are its sides? why are its corners 90°? | move the same four triangles into the second square: two rectangles of {a} by {b} cm in opposite corners | which two squares are left free now? | say why both free areas are equal | check with numbers: {a}² + {b}² and {c}² | where did you use the numbers {a} and {b}? would it work with other legs?",
+   "watch": [
+    {
+     "see": "the triangles overlap or leave a gap at the side:",
+     "means": "a short and a long leg together must fill each side of {s} cm",
+     "next": "turn every triangle a quarter turn from the last one"
+    },
+    {
+     "see": "the middle is called a square only because it looks like one:",
+     "means": "show it: the two smaller angles of a triangle make 90°, and with the corner of the middle they make 180°",
+     "next": "mark the two angles with colors"
+    },
+    {
+     "see": "only the numbers were checked:",
+     "means": "that is one example",
+     "next": "say it with a, b and c"
+    },
+    {
+     "see": "the reason names equal squares and equal triangles:",
+     "means": "this is a proof for every right triangle",
+     "next": "explain it to a partner without touching the paper"
+    }
+   ],
+   "safety": "round-tip scissors at a table"
+  }
+ ],
+ "left_out": {
+  "the way back, from sides to a right angle": "pythagorean-theorem-converse",
+  "distance in the grid": "segment-and-distance; one item here"
+ },
+ "sources": [
+  "https://www.scielo.br/j/bolema/a/wd97pKjzkcD66Nm6vSF9pwC/?lang=en",
+  "https://en.wikipedia.org/wiki/Pythagorean_theorem (from memory)"
+ ],
+ "lines": {
+  "pyt.i1": "How long is the hypotenuse? Tap one. Then tap the check mark.",
+  "pyt.i1.why": "81 + 144 = 225, and √225 = 15.",
+  "pyt.i2": "How long is the other leg? Tap one. Then tap the check mark.",
+  "pyt.i2.why": "676 − 100 = 576, and √576 = 24.",
+  "pyt.i3": "How long is the hypotenuse, exactly? Tap one. Then tap the check mark.",
+  "pyt.i3.why": "16 + 25 = 41. 6.4 is a rounded value: 6.4² = 40.96.",
+  "pyt.i4": "How long is its diagonal? Tap one. Then tap the check mark.",
+  "pyt.i4.why": "2,304 + 1,296 = 3,600, and √3,600 = 60.",
+  "pyt.i5": "How high does it reach? Tap one. Then tap the check mark.",
+  "pyt.i5.why": "The ladder is the hypotenuse: 25 − 1.96 = 23.04, and √23.04 = 4.8.",
+  "pyt.i6": "How much shorter is that than along two sides? Tap one. Then tap the check mark.",
+  "pyt.i6.why": "The diagonal is 100 m, the two sides 140 m.",
+  "pyt.i7": "How far is it from the start, in a straight line? Tap one. Then tap the check mark.",
+  "pyt.i7.why": "225 + 64 = 289 = 17².",
+  "pyt.i8": "How long is its diagonal? Tap one. Then tap the check mark.",
+  "pyt.i8.why": "1² + 1² = 2.",
+  "pyt.i9": "What do you know about the third side? Tap one. Then tap the check mark.",
+  "pyt.i9.why": "It is longer than 12 − 5 and shorter than 12 + 5. It is 13 only with a right angle between the two sides.",
+  "pyt.i10": "How long can the third side be? Tap one. Then tap the check mark.",
+  "pyt.i10.why": "If 6 and 8 are the legs, it is 10. If 8 is the hypotenuse, then 64 − 36 = 28, so it is √28.",
+  "pyt.i11": "Which side is the hypotenuse? Tap one. Then tap the check mark.",
+  "pyt.i11.why": "It is the side that does not touch Q.",
+  "pyt.i12": "How large is the square on the hypotenuse? Tap one. Then tap the check mark.",
+  "pyt.i12.why": "The areas add: 16 + 9. The side itself is 5 cm.",
+  "pyt.i13": "How large is the square on the other leg? Tap one. Then tap the check mark.",
+  "pyt.i13.why": "50 − 14 = 36. The leg is 6 cm.",
+  "pyt.i14": "How high is it over the side of 10? Tap one. Then tap the check mark.",
+  "pyt.i14.why": "The height cuts 10 into 5 and 5: 169 − 25 = 144, and √144 = 12.",
+  "pyt.i15": "How long is the longest straight stick that fits? Tap one. Then tap the check mark.",
+  "pyt.i15.why": "Floor diagonal 5, then 5² + 12² = 169.",
+  "pyt.i16": "How far apart are they? Tap one. Then tap the check mark.",
+  "pyt.i16.why": "6 across and 8 up: 36 + 64 = 100, and √100 = 10.",
+  "pyt.i17": "How long is the other leg now? Tap one. Then tap the check mark.",
+  "pyt.i17.why": "First 625 − 49 = 576 and 24, then doubled.",
+  "pyt.i18": "How do you see at once that it is wrong? Tap one. Then tap the check mark.",
+  "pyt.i18.why": "It is the longest side of a right triangle.",
+  "pyt.i19": "Which line is right? Tap one. Then tap the check mark.",
+  "pyt.i19.why": "Subtract a² on both sides of a² + b² = c².",
+  "pyt.i20": "What is it equal to? Tap one. Then tap the check mark.",
+  "pyt.i20.why": "Add first: √25. A root cannot be split over a sum.",
+  "pyt.i21": "How long is a side of the tilted square? Tap one. Then tap the check mark.",
+  "pyt.i21.why": "Each of its sides is the hypotenuse of one triangle.",
+  "pyt.i22": "Which two? Tap one. Then tap the check mark.",
+  "pyt.i22.why": "The triangles make two rectangles a by b. The free part is a² + b².",
+  "pyt.i23": "Why does a² + b² = c² follow? Tap one. Then tap the check mark.",
+  "pyt.i23.why": "What is left must be equal. This holds for every pair of legs.",
+  "pyt.i24": "What do you have? Tap one. Then tap the check mark.",
+  "pyt.i24.why": "Another right triangle could still break it, as far as you know. The four triangles rule that out.",
+  "pyt.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pyt.i25.why": "6² is 6 × 6 = 36 and 8² is 64: c = 10.",
+  "pyt.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pyt.i26.why": "Subtract for a leg: 289 − 64 = 225, b = 15.",
+  "pyt.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pyt.i27.why": "841 is c². The side is √841 = 29.",
+  "pyt.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pyt.i28.why": "The angle is not 90°, so the rule does not hold here.",
+  "pyt.i29": "How high is it above your hand? Tap one. Then tap the check mark.",
+  "pyt.i29.why": "The string is the hypotenuse: 2,500 − 900 = 1,600, and √1,600 = 40.",
+  "pyt.i30": "How long is it? Tap one. Then tap the check mark.",
+  "pyt.i30.why": "144 + 81 = 225, and √225 = 15.",
+  "pyt.i31": "Which are the sides of another one? Tap one. Then tap the check mark.",
+  "pyt.i31.why": "Three times each side: 81 + 144 = 225, and √225 = 15."
+ }
+}

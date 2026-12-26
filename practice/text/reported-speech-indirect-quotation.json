@@ -1,0 +1,191 @@
+{
+ "title": "Reported speech",
+ "intro": "You are learning to pass on what somebody said, without quotation marks, from your own place and time.",
+ "errors": {
+  "overlooks-the-slip": {
+   "means": "You may have understood what was meant and read past a slip.",
+   "next": "Ask who is speaking now. Does each “he,” “she,” “I” and “my” fit? Is it a statement?"
+  },
+  "sees-a-wrong-person": {
+   "means": "With several people in the report, the small words can be hard to follow.",
+   "next": "Put in the names. Whose thing is it, and who does it?"
+  },
+  "sees-question-order": {
+   "means": "A question word in the report may look like question order.",
+   "next": "Look at what follows it: “where the key was” is a statement, “where was the key” is not."
+  },
+  "changes-what-was-said": {
+   "means": "You took words that sound alike but say something else.",
+   "next": "Compare who does it, when, and how sure it is."
+  },
+  "mixes-up-the-time-or-form": {
+   "means": "You kept or chose a form or time word that does not fit here.",
+   "next": "Ask from where and when the report is made. Then choose the word."
+  }
+ },
+ "tasks": {
+  "check-the-report": {
+   "title": "Check the report",
+   "about": "This checks that you can spot a wrong person or question order in a report."
+  },
+  "words-and-report": {
+   "title": "Words and report",
+   "about": "This checks that you can move between exact words and a report."
+  },
+  "pass-it-on": {
+   "title": "Pass the message on",
+   "materials": "paper and pencil",
+   "setup": "A message from yesterday:\n{m}\nIt is for {w}.",
+   "say": "Write what you would tell this person today, without quotation marks. Begin with who called and when. Change people, times and places where you have to. Report the questions as statements. Does each “I,” “my” and “you” point to the right person? Do “today” and “tomorrow” still fit? Is there a question mark too many? Then write the exact words back from your report. Do you get the message?",
+   "watch": [
+    {
+     "see": "If your report says “She can’t come today”:",
+     "means": "That was yesterday’s “today.”",
+     "next": "Write “she couldn’t come yesterday.”"
+    },
+    {
+     "see": "If you left out the question:",
+     "means": "Then the person cannot answer it.",
+     "next": "Add it, as in “She wanted to know whether you could bring the folder.”"
+    },
+    {
+     "see": "If everything begins with “She said that”:",
+     "means": "The report becomes long and dull.",
+     "next": "Use “wanted to know,” “asked,” “added” or “told us to.”"
+    },
+    {
+     "see": "If you are not sure who “your” means:",
+     "means": "A name makes it clear.",
+     "next": "For each thing, ask whose it is."
+    }
+   ]
+  },
+  "minutes": {
+   "title": "Write the minutes",
+   "materials": "paper and pencil",
+   "setup": "A made-up talk about {t}.\nAda: {a}\nBen: {b}\nMrs. Cole: {c}",
+   "say": "Write minutes of five to seven sentences for somebody who was not there, without quotation marks. Use at least four verbs, such as “said,” “asked,” “told,” “suggested,” “answered” or “thought.” Keep every “may” and every question as it was meant. Say what was decided and what is open. Then quote one line that is worth keeping exactly, with quotation marks. Would all three speakers say, “Yes, that is what I meant”?",
+   "watch": [
+    {
+     "see": "If you wrote “Ben admitted” or “Ada complained”:",
+     "means": "Such verbs judge the speaker.",
+     "next": "Use “said” or “asked” if you are not sure."
+    },
+    {
+     "see": "If a “may” has become a “did”:",
+     "means": "Your report claims more than the speaker did.",
+     "next": "Write, for example, “He thought that he might have.”"
+    },
+    {
+     "see": "If your report follows the talk line by line and is long:",
+     "means": "Minutes may put together what belongs together.",
+     "next": "Write one sentence for each point."
+    },
+    {
+     "see": "If you kept all the words:",
+     "means": "That is a script, not minutes.",
+     "next": "Ask what somebody needs to know the next day."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "report": "Mia and Ben are two people, and the reporter is a third. Is the report in order for written English? Tap one. Then tap the check mark.",
+  "report.r": "People, order and form fit.",
+  "report.p": "An “I,” “my,” “your” or “her” still belongs to the exact words or points to somebody else.",
+  "report.o": "After the question word or “if,” the verb stands before the subject.",
+  "report.r1": "“I” and “my” have become “she” and “her.”",
+  "report.p1": "Now the reporter has lost a key.",
+  "report.o1": "“Where her key was” is the order of a statement.",
+  "report.o2": "It should be “when the bus left.”",
+  "report.r2": "Statement order, and one step back.",
+  "report.p2": "It is Ben’s bus and not the reporter’s.",
+  "report.p3": "The hat is Ben’s: “his hat.”",
+  "report.r3": "“Your” has become “his.”",
+  "report.o3": "With “if”: if he liked her hat.",
+  "report.r4": "“Whether,” then the subject, then the verb.",
+  "report.o4": "“Whether they could” would be the usual written form.",
+  "report.p4": "Ben wanted to start, not the reporter.",
+  "report.o5": "“What time it was.”",
+  "report.r5": "The subject “it” stands before “was.”",
+  "report.p5": "It is Mia’s watch.",
+  "report.p6": "Mia’s sister: “her sister.”",
+  "report.o6": "“How old the bridge was.”",
+  "report.r6": "The bridge stands before the verb.",
+  "report.r7": "An order with “not to,” and “me” has become “her.”",
+  "report.p7": "One should not wait for Mia, not for the reporter.",
+  "report.o7": "“Why they were waiting.”",
+  "report.r8": "“Have seen” has moved one step back.",
+  "report.p8": "It is Ben who has not seen any.",
+  "report.o8": "“Whether it had ever snowed there.”",
+  "report.r9": "“We” and “our” have become “they” and “their.”",
+  "report.p9": "The cups belong to Mia’s group and not to the reporter’s.",
+  "report.o9": "“When the buses were coming.”",
+  "report.r10": "She still lives there; “lives” and “lived” are both right.",
+  "report.o10": "“Where they were.”",
+  "report.p10": "Mia may use it: “that she could.”",
+  "report.r11": "“You” is Mia, “my” is Ben’s.",
+  "report.p11": "It was Ben’s turn.",
+  "report.o11": "“If there was any soup left.”",
+  "exact.i1": "Which were her words? Tap one. Then tap the check mark.",
+  "exact.i1.why": "Nora was “I,” the reporter was “you,” and “the next day” was “tomorrow.”",
+  "exact.i2": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i2.why": "“We” were the ones spoken to, and the dog belongs to the guard.",
+  "exact.i3": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i3.why": "“Told … not to” gives back an order.",
+  "exact.i4": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i4.why": "Friday’s “tomorrow” is Saturday, and “here” is now the school.",
+  "exact.i5": "May “here” and “tomorrow” stay? Tap one. Then tap the check mark.",
+  "exact.i5.why": "These words depend on where and when the report is made.",
+  "exact.i6": "How may one report it? Tap one. Then tap the check mark.",
+  "exact.i6.why": "It is still true, so “goes” is good. “Went” is possible, too.",
+  "exact.i7": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i7.why": "The report keeps the “maybe.”",
+  "exact.i8": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i8.why": "“Can” becomes “could,” and “I” becomes “he.”",
+  "exact.i9": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i9.why": "Whether, then “she,” then the verb. “Was” is heard here as well as “had been.”",
+  "exact.i10": "Which sentence has the right verb? Tap one. Then tap the check mark.",
+  "exact.i10.why": "“Tell” needs the listener. “Say” does not take one without “to.”",
+  "exact.i11": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i11.why": "A request takes “asked … to.”",
+  "exact.i12": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i12.why": "“Had eaten” is as far back as it goes. It stays.",
+  "exact.i13": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i13.why": "The reporter belongs to the players, so “we” stays.",
+  "exact.i14": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i14.why": "The reporter does not belong to them: they.",
+  "exact.i15": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i15.why": "After “says” nothing moves back. “Was” would mean earlier.",
+  "exact.i16": "Which report is true to it? Tap one. Then tap the check mark.",
+  "exact.i16.why": "“Promised” makes a guess into a word of honor.",
+  "exact.i17": "Which verb is fair in the report? Tap one. Then tap the check mark.",
+  "exact.i17.why": "“Said” does not judge. “Admitted” belongs to a fault.",
+  "exact.i18": "Which were her words? Tap one. Then tap the check mark.",
+  "exact.i18.why": "“There” was “here,” and “the week before” was “last week.”",
+  "exact.i19": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i19.why": "The seat is Ali’s, and “I” was asked.",
+  "exact.i20": "What is true? Tap one. Then tap the check mark.",
+  "exact.i20.why": "The step back is free when the thing still holds.",
+  "exact.i21": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i21.why": "The “today” of the question was that day.",
+  "exact.i22": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i22.why": "No question mark, and the pen belongs to Mrs. Cole.",
+  "exact.i23": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i23.why": "“This” has become “that,” and “mine” has become “hers.”",
+  "exact.i24": "What do you need for this? Tap one. Then tap the check mark.",
+  "exact.i24.why": "Marks promise the exact words. Without marks you report the sense.",
+  "exact.i25": "What should be mended in this report? Tap one. Then tap the check mark.",
+  "exact.i25.why": "In reports there is often one “he” too many. A name helps.",
+  "exact.i26": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i26.why": "“Let’s” is a suggestion. “Suggested walking” is right, too.",
+  "exact.i27": "Which one fits? Tap one. Then tap the check mark.",
+  "exact.i27.why": "The caller is the one who cannot come.",
+  "exact.i28": "What has been lost? Tap one. Then tap the check mark.",
+  "exact.i28.why": "“She said that she might be late” would keep it.",
+  "exact.i29": "Which report is in the right form? Tap one. Then tap the check mark.",
+  "exact.i29.why": "“Have been waiting” becomes “had been waiting.”",
+  "exact.i30": "What would be more exact? Tap one. Then tap the check mark.",
+  "exact.i30.why": "A question is not yet a claim."
+ }
+}

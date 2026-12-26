@@ -16,61 +16,90 @@ status: validated
 # Corresponding Angles
 
 ## Core Idea
-Corresponding angles occupy the same relative position at each intersection where a transversal crosses two lines. When the two lines are parallel, corresponding angles are congruent (the Corresponding Angles Postulate). Conversely, if corresponding angles are congruent, the lines are parallel. This postulate is often taken as axiomatic and used to prove the other parallel line angle theorems.
+A line that crosses two others makes two crossings. Angles in the same place at both crossings are called corresponding angles. If the two lines are parallel, corresponding angles are equal. The converse is true too: if corresponding angles are equal, the lines are parallel. The name alone tells only the place, not the size.
 
 ## How It's Best Learned
-Use the "F-pattern" or "sliding" visual: if you slide one intersection along the transversal to overlap the other, corresponding angles match up. Practice identifying corresponding pairs among the eight angles. Solve for unknowns using the congruence relationship. Then use the converse to prove lines parallel.
+1. Draw a line across two lines of ruled paper.
+2. Trace one crossing on thin paper. Slide it along the crossing line to the other crossing. Angles that cover each other correspond.
+3. Name each place in words: above left, above right, below left, below right.
+4. Are the lines parallel? Then carry the angle over: 65° stays 65°.
+5. Are the angles equal? Then the lines are parallel. That is the converse.
+6. With x, set the two equal: x + 25 = 3x − 15 gives x = 20, and each angle is 45°.
+
+If you are stuck, look for the letter F. It may also be mirrored or upside down.
 
 ## Common Misconceptions
-- Confusing corresponding angles with alternate interior angles; corresponding angles are on the same side of the transversal.
-- Applying the postulate when lines are not parallel.
-- Thinking the converse is automatically true without it being separately stated as a postulate or theorem.
+- “Corresponding angles are always equal.” Only on parallel lines.
+- “They make 180°.” They are equal on parallel lines. Neighbors at one crossing make 180°.
+- “Any two equal angles show that lines are parallel.” They must have the same place at two crossings.
+- “The converse is the same sentence.” One goes from the lines to the angles, the other from the angles to the lines.
 
 ## Questions
 
 ```yaml
-- question: "A transversal cuts two lines. At the upper intersection, the angle in the upper-left position measures 130°. A student claims the lower-right angle at the lower intersection — on the opposite side of the transversal, between the two lines — is the corresponding angle. Is the student correct?"
+- question: "A line crosses two others. An angle lies above the upper line, left of the crossing line. Which angle corresponds to it?"
   type: multiple-choice
   options:
-    - "Yes — any two equal angles formed by a transversal are corresponding angles"
-    - "No — angles between the two lines on opposite sides of the transversal are alternate interior angles, not corresponding angles"
-    - "Yes — corresponding angles are always supplementary, so if one is 130° the other must also be 130°"
-    - "No — corresponding angles can only be identified when the lines are already known to be parallel"
-  answer: 1
-  explanation: "Corresponding angles occupy the same relative position at each intersection — upper-left with upper-left, upper-right with upper-right, and so on. Angles between the two lines on opposite sides of the transversal are alternate interior angles. Corresponding and alternate interior angles are often confused, but the key distinction is position: corresponding angles are on the same side of the transversal; alternate interior angles are on opposite sides."
+    - "below the lower line, right of the crossing line"
+    - "above the lower line, right of the crossing line"
+    - "below the upper line, right of the crossing line"
+    - "above the lower line, left of the crossing line"
+  answer: 3
+  explanation: "Corresponding means the same place at the other crossing. Below right at the lower crossing gives alternate exterior angles. Below right at the upper crossing is the vertical angle."
 
-- question: "Two lines are cut by a transversal, forming corresponding angles of 75° each. A student concludes the lines must be parallel. Is this reasoning valid?"
+- question: "Two lines are crossed by a third. Two corresponding angles are both 75°. What follows?"
   type: multiple-choice
   options:
-    - "No — the Corresponding Angles Postulate only tells you that parallel lines produce congruent corresponding angles, not the reverse"
-    - "No — you would need to measure all eight angles before drawing any conclusion"
-    - "Yes — the converse of the Corresponding Angles Postulate states that congruent corresponding angles imply parallel lines"
-    - "Yes, but only if the transversal is perpendicular to both lines"
+    - "Nothing, the converse is not true here."
+    - "Nothing, all eight angles must be measured."
+    - "The lines are parallel, by the converse."
+    - "The lines are parallel, but only if they cross at 90°."
   answer: 2
-  explanation: "The converse of the Corresponding Angles Postulate is equally valid: if corresponding angles are congruent, the lines are parallel. This bidirectional relationship is what makes the postulate powerful as a proof tool — it lets you conclude parallelism from angle evidence, not just find angle measures when you already know the lines are parallel. Option A describes only the forward direction and misses the equally important converse."
+  explanation: "Equal corresponding angles force the lines to be parallel. One pair is enough."
 
-- question: "Corresponding angles formed by a transversal and two parallel lines are typically supplementary (add up to 180°)."
+- question: "On parallel lines corresponding angles make 180° together."
   type: true-false
   answer: false
-  explanation: "Corresponding angles formed by a transversal and two parallel lines are congruent — they have equal measure — not supplementary. Two angles are supplementary when they add up to 180°; two angles are congruent when they are equal. For example, if the transversal hits both parallel lines at a 65° angle, all four corresponding angle pairs each measure 65°. Supplementary pairs at each intersection are adjacent angles (a linear pair), not corresponding angles."
+  explanation: "They are equal. If one angle is 65°, two of the four pairs have 65° and two have 115°."
 
-- question: "If corresponding angles formed by a transversal are congruent, the two lines must be parallel."
+- question: "If corresponding angles are equal, the two lines are parallel."
   type: true-false
   answer: true
-  explanation: "This is the converse of the Corresponding Angles Postulate and is itself taken as valid (as a postulate or a theorem, depending on the axiom system). The forward direction says parallel lines produce congruent corresponding angles; the converse says congruent corresponding angles imply parallel lines. Both directions hold, making this a biconditional relationship. This converse is essential for proofs where you need to establish parallelism rather than assume it."
+  explanation: "If the lines met, one angle would be an outside angle of a triangle, and larger than the other."
 
-- question: "Why does the converse of the Corresponding Angles Postulate matter in geometry proofs? Wouldn't it be enough to know that parallel lines produce congruent corresponding angles?"
+- question: "What is the converse good for? Say how it differs from the first sentence."
   type: short-answer
-  answer: "The converse allows you to prove that lines are parallel from angle evidence alone. Without the converse, you could only find angle measures when you already know the lines are parallel — the implication runs only one way. With the converse, if a proof establishes that corresponding angles are congruent (perhaps through algebra or prior deductions), you can conclude the lines are parallel and then apply all other parallel-line theorems. Many geometry proofs require establishing parallelism as a conclusion, not assuming it as a given, so the converse is indispensable."
-  explanation: "The Corresponding Angles Postulate is more useful as a biconditional than as a one-way implication. Without the converse, it would only be a computational tool (find angle measures in known-parallel configurations). With the converse, it becomes a proof engine: angle equality implies parallelism, which then unlocks alternate interior angle theorems, co-interior angle theorems, triangle angle sum, and more. The bidirectional form is what gives the postulate its foundational role in the entire parallel-line system."
+  answer: "The first sentence starts with parallel lines and gives equal angles. The converse starts with equal angles and gives parallel lines. So you can show that lines are parallel by measuring or working out one pair of angles."
+  explanation: "A carpenter who draws two lines at the same angle to an edge uses the converse."
 ```
 
 ## Explainer
 
-From your study of parallel lines and transversals, you know that when a transversal cuts two lines, it creates eight angles — four at each intersection. **Corresponding angles** are the pairs that occupy the same position at each intersection: upper-left with upper-left, upper-right with upper-right, and so on. The easiest way to see this is the "F-shape" or sliding trick: imagine sliding one intersection along the transversal until it lands exactly on top of the other. The angles that line up are the corresponding pairs.
+Push a set square along a ruler. Draw a line, slide it on, and draw another. The two lines never meet. Why?
 
-When the two lines are parallel, corresponding angles are **congruent** — they have exactly the same measure. This is taken as the Corresponding Angles Postulate (in some systems, it's a theorem derived from other axioms, but it's typically axiomatic in a high-school geometry course). If lines l and m are parallel and a transversal t crosses both, then any corresponding angle pair will measure identically. For example, if the upper-left angle at the first intersection is 65°, the upper-left angle at the second intersection is also 65°. This is not a coincidence — parallelism guarantees the transversal hits both lines at identical inclinations, so the geometry at each intersection is a perfect copy of the other.
+A line that crosses two others is a **transversal**. It makes two crossings. Each crossing has four places: above left, above right, below left and below right. Two angles in the same place at the two crossings are **corresponding angles**.
 
-The converse is equally important: if corresponding angles are congruent, then the lines must be parallel. This lets you *prove* lines parallel from angle evidence, not just assume it. In a proof, if you can show two corresponding angles are equal (perhaps via algebra or earlier deductions), you can conclude the lines are parallel and unlock all the other parallel-line angle theorems. This bidirectional relationship — parallel lines imply congruent corresponding angles, and congruent corresponding angles imply parallel lines — is what makes the postulate so powerful as a proof tool.
+The first sentence says: if the lines are parallel, corresponding angles are equal. Many school books take it as a starting point, a **postulate**, and build on it.
 
-Corresponding angles are often the gateway to all other parallel line angle theorems. Alternate interior angles, alternate exterior angles, and co-interior (same-side interior) angles can each be proved from corresponding angles using vertical angles and supplementary angle relationships. So while this postulate looks like just one fact about one type of angle pair, it's actually the foundation from which the entire angle-parallel line system is derived — and which later enables you to prove triangle angle sum, polygon angle formulas, and properties of parallel-sided figures.
+The **converse** turns it around: if corresponding angles are equal, the lines are parallel. That settles the set square. Both lines make the same angle with the ruler, in the same place.
+
+Here is a proof of the converse.
+
+- Suppose two corresponding angles are equal, but the lines meet at P.
+- The two crossings A and B and the point P make a triangle.
+- One of our angles is an outside angle of this triangle. The other is a far inside angle.
+- An outside angle is always larger than a far inside angle.
+- So the two angles cannot be equal.
+- That goes against what we supposed.
+- So the lines never meet: they are parallel.
+
+**Worked example.** Lines l and m are parallel. Corresponding angles are x + 25° and 3x − 15°.
+
+- They are equal: x + 25 = 3x − 15
+- Then 40 = 2x
+- So x = 20
+- Both angles are 45°. Check: 60 − 15 = 45.
+
+A question may ask instead for which x the lines are parallel. The numbers are the same, but the reason is now the converse.
+
+What if the angles are 72° and 70°? They still correspond, because the name tells only the place. But the lines are not parallel. They meet, at an angle of 2°.

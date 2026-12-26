@@ -23,60 +23,85 @@ status: validated
 # Plagiarism and Citation Ethics
 
 ## Core Idea
-Plagiarism is the presentation of another person's ideas, language, or structure as your own, whether intentional or accidental. It ranges from wholesale copying to subtler forms: patchwriting (superficially altering a source's sentences), uncredited paraphrase, borrowed argument structure without attribution, and even self-plagiarism (resubmitting your own prior work without disclosure). Understanding plagiarism as an ethical issue — a violation of the trust that sustains intellectual communities — rather than merely a rule to follow transforms citation from a mechanical chore into a practice of intellectual honesty and scholarly conversation.
+Plagiarism means that somebody else’s words, ideas or findings stand in your text as if they were yours. It can happen on purpose or by accident. Most slips are easy to mend: add the quotation marks, the name or the page. Naming a source is fair to its author and lets your reader check.
 
 ## How It's Best Learned
-Examine side-by-side examples of acceptable paraphrase, patchwriting, and plagiarism from the same source passage. Practice citing not just quotations but ideas, frameworks, and data. Discuss real cases where the line between common knowledge and citable material is genuinely ambiguous, since the boundary is a matter of disciplinary convention rather than bright-line law.
+1. Take notes in three columns: their words, their thought in my words and my own thought.
+2. Put marks around copied words at once, with name and page.
+3. Write from your notes, not from the open page.
+4. Go through your text sentence by sentence and ask: who said, counted or thought this first?
+5. Exact words get marks and a source. A thought or number gets a source. Your own gets nothing.
+6. Did you use an old paper of your own? Ask, and say so.
+7. Did a person or a tool help? Find out if it is allowed, and say what it was.
+8. Did you find a slip after handing in? Tell the teacher and send the missing line.
+
+If you are in doubt, name the source. One name too many does no harm.
 
 ## Common Misconceptions
-- Plagiarism only means copying word for word; borrowing an author's argument structure, unique terminology, or distinctive idea without attribution is also plagiarism even if no words are shared.
-- If information appears on multiple websites, it is common knowledge and needs no citation; the test for common knowledge depends on audience and discipline, not on how many sources repeat the information.
+- “It is only plagiarism if I copy words.” A thought, a number or a plan of steps can be borrowed, too.
+- “I meant no harm, so it does not count.” It is a slip, and you can mend it, but the source is still missing.
+- You may think “It is on many sites, so it is common knowledge.” They may all copy one, so ask whether your readers know it.
+- “A list at the end is enough.” It does not show which sentence comes from whom.
+- “My old paper is mine, so I may hand it in again.” It is yours, but say that it is not new.
+- “Good writers need no sources.” They name many, and that makes them easy to trust.
 
 ## Questions
 
 ```yaml
-- question: "A student reads a complex paragraph from a scholarly article, then rewrites it by replacing key terms with synonyms and rearranging a few sentences. The source appears in the bibliography but there is no in-text citation. Is this acceptable?"
+- question: "You swap the hard words in a paragraph for easy ones. The book stands in your list at the end. What is still wrong?"
   type: multiple-choice
   options:
-    - "Yes — the student changed the words and the source is listed in the bibliography"
-    - "Yes — paraphrase does not require in-text citation as long as the source is documented somewhere"
-    - "No — this is patchwriting: the student preserved the intellectual architecture of the argument without attribution, which is plagiarism regardless of word changes"
-    - "No, but only if the instructor can detect the similarity using plagiarism-detection software"
+    - "Nothing: the words are now your own"
+    - "The list should stand at the beginning"
+    - "The reader cannot see that this paragraph comes from the book"
+    - "You should have kept the hard words of the book, but without marks"
   answer: 2
-  explanation: "This is patchwriting — superficially altering a source's sentences while preserving its structure and most of its content. The text is clear: 'This is plagiarism even when the changed words are your own, because the intellectual structure was not yours.' The test is not 'did I use the same words?' but 'did I use the same ideas, arranged the same way, without saying so?' Listing a source in a bibliography without in-text attribution still fails to credit the argument where it is used."
+  explanation: "The thought and its order are the book’s. Write it anew from memory and name the book at this place in the text."
 
-- question: "A student writing a history paper wants to include the claim that the Black Death killed roughly a third of Europe's population. In which context would this claim most clearly require a citation?"
+- question: "Which sentence in a school report needs a source?"
   type: multiple-choice
   options:
-    - "Never — this is established historical fact and universally known"
-    - "Always — all factual claims in academic writing require citations regardless of context"
-    - "In a specialized medical or epidemiology journal, where a specialist audience would expect attribution for specific quantitative claims about disease mortality"
-    - "Only if the student is uncertain where the figure came from"
+    - "A week has seven days"
+    - "I counted 37 lamps on our street last night"
+    - "The old town had 214 wells"
+    - "I think that the second poem is sadder"
   answer: 2
-  explanation: "The text explains that the line between plagiarism and common knowledge is 'genuinely fuzzy, and that fuzziness is disciplinary rather than universal.' The same claim requires no citation in a history course (where it is common knowledge among the audience) but may warrant one in a medical journal (where specialist readers would expect sourcing for epidemiological figures). The rule of thumb given: 'if a specialist reader would wonder where you got that, cite it.' The audience and discipline determine what counts as common knowledge."
+  explanation: "Somebody had to count the wells, and your reader may want to check. The others are common knowledge, your own count and your own view."
 
-- question: "Self-plagiarism — resubmitting your own prior work for a new assignment without disclosure — is a form of academic dishonesty even though the ideas are entirely your own."
+- question: "You may be allowed to use your own old paper again if you ask and say so."
   type: true-false
   answer: true
-  explanation: "The text explains the logic: when you submit an essay, you represent it as work done for this course and this purpose. Resubmitting prior work violates that implicit contract, even though you own the ideas. The text notes that disclosure resolves the issue — 'This argument builds on a paper I wrote in a prior course' transforms the submission from a violation into legitimate cumulative scholarship. The ethical problem is the misrepresentation, not the use of your own ideas."
+  explanation: "The rules are the teacher’s to set. What causes trouble is handing it in as if it were new."
 
-- question: "Plagiarism is defined solely by whether words are copied directly; borrowing an author's distinctive argument structure or unique framing without attribution is not plagiarism if no sentences are shared."
+- question: "A thought can be borrowed even if no words are the same."
   type: true-false
-  answer: false
-  explanation: "This is the misconception the topic directly addresses. The text states: 'Borrowing an author's argument structure, unique terminology, or distinctive idea without attribution is also plagiarism even if no words are shared.' Plagiarism is about presenting another person's intellectual contribution as your own — that contribution can be a framework, an argument structure, or a line of reasoning, not just specific sentences. The 'no copied words' test is far too narrow."
+  answer: true
+  explanation: "If Marlow wrote “You can read a town like a tree trunk,” the comparison stays Marlow’s in any words. Name Marlow. This example is made up."
 
-- question: "Why is patchwriting considered plagiarism even when the student has not copied any words directly from the source?"
+- question: "Your friend hands in a text and then notices that a source is missing. What do you advise, and why?"
   type: short-answer
-  answer: "Because plagiarism is about intellectual attribution, not word-for-word copying. When a student takes a source's argument and merely swaps words while keeping the same structure, organization, and reasoning, the intellectual architecture still belongs to the source — the student has not originated the thought. The text's test is not 'did I use the same words?' but 'did I use the same ideas, arranged the same way, without saying so?' Genuine paraphrase requires comprehending the source, setting it aside, and reconstructing the idea in your own framework — and then still citing, because the idea's origin is elsewhere."
-  explanation: "Understanding patchwriting is what separates mechanical rule-following from genuine intellectual honesty. The point of citation is to preserve the conversational record of who said what — so readers can trace ideas to their origins and evaluate whether evidence supports claims. Patchwriting breaks that record just as thoroughly as direct copying does."
+  answer: "For example: Tell the teacher now and send the missing line. Then the reader can see whose it is."
+  explanation: "A good answer names a step that makes the source visible, and it does not hide the slip."
 ```
 
 ## Explainer
 
-From your work with research and citation, you know the mechanical practice of documentation: format a source, insert a signal phrase, place the citation. Plagiarism ethics is about understanding *why* those practices exist — and that understanding changes how you see both the rules and their edge cases. Academic writing is a **conversation across time**. When you cite a source, you are saying: this idea belongs to that person's contribution to the conversation; I am building on it, not originating it. Plagiarism breaks the conversational record — it hides who said what first, making it impossible to trace an idea back to its source or evaluate whether the evidence actually supports the claim.
+You borrow all the time, and that is good. Nobody starts from nothing. A borrowed bike is fine if the owner knows. With a sentence, it is the same: say whose it is.
 
-The hardest cases are not wholesale copying, which is clearly wrong. The hard cases are **patchwriting** and **uncredited paraphrase**. Patchwriting means taking a passage and changing a few words while preserving the structure and most of the content — the resulting text sounds like yours, but the architecture of thought belongs to the source. This is plagiarism even when the changed words are your own, because the intellectual structure was not yours. The test is not "did I use the same words?" but "did I use the same ideas, arranged the same way, without saying so?" Genuine paraphrase involves comprehending the source, closing the document, and reconstructing the idea in your own framework — then citing, because the idea still originates elsewhere.
+Four things can be borrowed: words, a thought or plan, a number or finding and a picture.
 
-**Self-plagiarism** surprises many students because it seems paradoxical: how can you steal from yourself? The answer lies in the implied contract of academic submission. When you turn in an essay, you represent it as work done for this course and this purpose. Resubmitting prior work violates that representation, even if the ideas are yours. Disclosure resolves it: "This argument builds on a paper I wrote in a prior course" transforms self-plagiarism into legitimate cumulative scholarship.
+Here is one example, with a made-up source. Marlow, on page 7, wrote: “The bell of Alder still sounds angry. In truth its low note comes from a crack.”
 
-The line between plagiarism and **common knowledge** is genuinely fuzzy, and that fuzziness is disciplinary rather than universal. "World War II ended in 1945" needs no citation in any context. "The Black Death killed roughly a third of Europe's population" needs no citation in a history course but may warrant one in a medical journal. The rule of thumb: if a specialist reader would wonder where you got that, cite it. When in doubt, the cost of an unnecessary citation is trivial; the cost of an absent one can be severe. Citation is an act of intellectual generosity — it credits the thinkers who gave you the tools to think.
+Version 1: “The bell still sounds angry because of a crack.” This takes words and a finding, and there is no name.
+
+Version 2: “Alder’s bell has a deep tone since it is damaged.” The words are new, but the finding is Marlow’s, and no name stands there.
+
+Version 3: “The bell ‘still sounds angry,’ writes Marlow, who blames a crack for its low note (7).” Now the words, the finding and the page have their owner.
+
+After that you can add a sentence of your own: “I would like to know whether anybody ever tried to mend it.”
+
+Some things need no source, since your readers know them without looking. A week has seven days. This is called common knowledge. It depends on who reads, so if you doubt it, name the source.
+
+Friends, talks and tools are sources, too. What help is allowed is for your teacher to say.
+
+Slips happen to careful people as well. Add what is missing. If the work has been handed in, tell the reader.

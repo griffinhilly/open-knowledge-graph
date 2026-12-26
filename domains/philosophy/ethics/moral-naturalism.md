@@ -21,59 +21,93 @@ status: validated
 # Moral Naturalism: Moral Facts as Natural Facts
 
 ## Core Idea
-Moral naturalism holds that moral properties and facts are nothing over and above natural properties and facts investigated by science. 'Right action' might reduce to 'action that promotes well-being,' and 'wrong' might reduce to 'causes suffering.' This avoids postulating mysterious non-natural moral properties while preserving moral objectivity.
+People drank water for ages before chemistry found out that water is H₂O. Moral naturalists think that goodness could be like that: a fact of nature that we can study. Perhaps “good” is what makes lives go better, or what lets people live together. Thinkers who hold this view differ about which fact it is. Their critics ask: when every fact is known, can one not still ask “But is it good?”
 
 ## How It's Best Learned
-Compare to scientific reduction: heat was reduced to molecular motion; water was reduced to H₂O. Consider whether something similar could work for morality, or whether 'good' resists reduction in a way 'heat' doesn't.
+1. Write three sentences with “is”. One was found out by research, one is settled by the words, and in one, two things only go together.
+
+2. Use these as models: “Water is H₂O.” “A widow has lost her husband or wife.” “Smoke goes with fire.”
+
+3. Write a guess: “Good is what …” Use only things that you could observe.
+
+4. Look for a case that breaks your guess, and mend it.
+
+5. Write what a study would have to count to find out whether singing in the morning is good.
+
+6. Finish with the question that remains.
+
+If you get stuck, think of health. You cannot see it, but you know its signs and its causes. Work alone, or talk it through with a partner.
 
 ## Common Misconceptions
-- Assuming naturalism must reduce morality to neurobiology or physics (broader naturalism allows psychological or functional properties to be natural). - Thinking moral naturalism denies that ethics requires special understanding (even if moral facts are natural, understanding morality may require distinctive methods). - Confusing is-ought problem with objections to naturalism (the problem is distinct; naturalists have various responses).
+- “Naturalists want to find goodness under a microscope.” Feelings, friendships and whole towns belong to nature in this sense too.
+- “Naturalists think that everything natural is good.” Poison ivy is natural. The view says what kind of fact goodness is.
+- “If goodness were a fact of nature, everybody would know it.” For most of history nobody knew what water is.
+- “Two things that always go together are one thing.” Hearts and kidneys go together, and they are two.
+- “One broken definition refutes the view.” It refutes that definition.
 
 ## Questions
 
 ```yaml
-- question: "Moore's open question argument is best understood as showing that:"
+- question: "Critics of naturalism use a famous question by G. E. Moore. Which one is it?"
   type: multiple-choice
   options:
-    - "Moral facts do not exist because all moral claims are expressions of emotion"
-    - "No matter what natural property is proposed as the reduction of 'good,' it remains a meaningful question whether things with that property are actually good"
-    - "Science can determine moral facts, but only through very advanced empirical methods"
-    - "Moral naturalism is self-refuting because naturalists cannot agree on which natural property 'good' reduces to"
+    - "How many people have to agree before a thing is good?"
+    - "I know that it brings joy, but is it good?"
+    - "Who has the right to say what is good?"
+    - "Why do people do what they know is bad?"
   answer: 1
-  explanation: "Moore's argument is that for any proposed natural reduction N of 'good' — pleasure, survival, well-being — you can always intelligibly ask 'But is N actually good?' This question feels open and non-trivial in a way that 'Is water actually H₂O?' does not. Moore argued this shows that 'good' cannot be identical with any natural property; if it were, the question would be as empty as asking whether bachelors are unmarried. The argument targets the very possibility of moral reduction, not the existence of moral facts or the precision of science."
+  explanation: "Moore's point: whatever fact of nature you name, one can sensibly go on and ask whether it is good. Naturalists reply that people could also once ask whether water is H₂O. The other questions are real ones, but they do not aim at naturalism."
 
-- question: "A moral naturalist who identifies 'right action' with 'action that promotes well-being' is making the same kind of claim as a chemist who identifies 'water' with 'H₂O.' What is the intended parallel?"
+- question: "A naturalist says: “Good is what makes lives go better, just as water is H₂O.” What is the comparison meant to show?"
   type: multiple-choice
   options:
-    - "Both claims are merely linguistic conventions about how to use words, not factual discoveries"
-    - "Both are identity claims: in each case, the two descriptions pick out the same underlying natural phenomenon"
-    - "Both claims are defended by the same experimental methods, and both can be verified in a laboratory"
-    - "Both claims were initially controversial but are now universally accepted as scientific consensus"
-  answer: 1
-  explanation: "The parallel is metaphysical, not methodological. The chemist's claim is that 'water' and 'H₂O' are not merely synonymous by convention — they refer to the same real thing, discovered through investigation. The naturalist proposes the same structure for ethics: 'right action' and 'promotes well-being' would refer to the same natural property. This is a reduction by identity, not a definitional stipulation. The comparison is powerful because the water-H₂O identity is now uncontroversial — naturalists argue that moral identities could be similarly discoverable and equally real."
+    - "Goodness can be weighed on scales in a laboratory."
+    - "Both sentences only explain what a word means."
+    - "Everybody in the world agrees on both sentences."
+    - "Two descriptions can turn out to fit one thing."
+  answer: 3
+  explanation: "With water, one thing had two descriptions, and research showed it. The naturalist hopes for the same with goodness. A laboratory is not needed, and a dictionary is not enough. Agreement is not the point."
 
-- question: "Moral naturalism is committed to reducing moral facts to the facts of physics or neuroscience specifically."
+- question: "A moral naturalist must explain goodness by atoms or by the brain."
   type: true-false
   answer: false
-  explanation: "False. Moral naturalism requires only that moral properties are *natural* properties — properties investigated by empirical inquiry. But 'natural' is broad: psychological properties, social-functional properties, and biological properties can all count as natural without being reducible to physics or neuroscience. A naturalist who identifies 'good' with 'promotes flourishing' is appealing to a psychological/functional notion of flourishing, not necessarily to brain states or particle physics. The misconception that naturalism must be reductive all the way down to physics misunderstands what the position requires."
+  explanation: "Joy, trust and living together can also be observed. For most naturalists that is natural enough."
 
-- question: "The is-ought gap (Hume's claim that you cannot derive 'ought' from 'is') is a decisive refutation of moral naturalism."
+- question: "From “people do this” alone it follows that people ought to do it."
   type: true-false
   answer: false
-  explanation: "False — though it is a serious challenge, not a decisive refutation. Moral naturalists have several responses. One prominent response is that once you establish an identity between a moral property and a natural property — once 'right' just *is* 'promotes well-being' — you can infer moral facts from natural facts just as you can infer temperature facts from facts about molecular motion once you establish that identity. The identity itself bridges the gap. Whether this response succeeds is a live debate, but it shows that the is-ought gap does not trivially refute naturalism without further argument."
+  explanation: "Many people drop litter, and that alone does not make dropping litter a duty. Naturalists do not claim this. They look for a special fact, such as what makes lives go better."
 
-- question: "What is Moore's open question argument, and why does it pose a challenge to moral naturalism specifically (rather than to moral realism generally)?"
+- question: "Heart and kidneys are nearly always found together. Water and H₂O are always found together too. What is the difference?"
   type: short-answer
-  answer: "Moore's argument: for any natural property N proposed as the reduction of 'good,' the question 'Is N actually good?' remains meaningful and open — not trivially answered by definition. Compare: 'Is H₂O actually water?' is empty once you know the identity; but 'Is well-being actually good?' still seems like a genuine question. This challenges naturalism specifically because naturalism requires a successful identity between 'good' and some natural property — if any such identity generates an open question, the reduction fails. Moral realism more generally can accept that moral facts are non-natural while still being objective; it is naturalism's reductionist move specifically that the argument targets."
-  explanation: "The argument is most damaging if it shows that 'good' cannot be defined by or identified with any natural property — that it is 'sui generis,' a category unto itself. Naturalists respond by questioning whether the intuition is reliable, by proposing more sophisticated identifications, or by arguing the openness reflects ignorance of the identity rather than its absence. The debate between Moore's challenge and naturalist responses is one of the central disputes in contemporary metaethics."
+  answer: "Heart and kidneys are two things in one animal. Water and H₂O are one thing with two descriptions."
+  explanation: "You can take out a kidney and leave the heart. You cannot take the H₂O out of the water and have the water left. A naturalist claims sameness of the second kind."
 ```
 
 ## Explainer
 
-You already know from moral cognitivism that moral claims are truth-apt—that when someone says "slavery is wrong," they are making a genuine assertion that can be true or false, not merely expressing an emotion. Moral naturalism accepts that conclusion and pushes one step further: what kind of facts make moral claims true? The naturalist's answer is that moral facts are just natural facts, the same kinds of facts studied by empirical science. Nothing spooky or supernatural is required to make "causing suffering is wrong" true; it is true in virtue of facts about suffering, well-being, and the structure of human flourishing.
+For a long time people knew water well. It is wet, it puts out fire and it falls from the sky. Then chemistry found out that water is H₂O.
 
-The most useful analogy is scientific reduction. Before chemistry, "heat" seemed to name something irreducibly special—a mysterious property objects possess when they feel warm. Chemistry identified heat with mean molecular kinetic energy. This was not a mere linguistic convention; it was a genuine discovery that heat just *is* a certain kind of molecular motion. Moral naturalists propose the same structure for ethics: **moral reduction** holds that "right" just is "promotes well-being" (or some other natural property), and "wrong" just is "causes suffering" in the way that "hot" just is "has high mean molecular kinetic energy." If this reduction succeeds, moral facts become as objective and discoverable as physical facts.
+This is a special kind of “is”. It is not a matter of meaning, as in “A widow has lost her husband or wife.” It is not mere company either, as with smoke and fire. It is one thing under two descriptions.
 
-The central challenge to moral naturalism is G. E. Moore's **open question argument**. Moore observed that no matter what natural property N you propose as the reduction of "good," it always seems to be an open, intelligible question whether N things are actually good. "Pleasure promotes survival—but is survival good?" feels like a meaningful question in a way that "water contains hydrogen—but does H₂O contain hydrogen?" does not. Moore argued this shows "good" cannot be identical with any natural property; it names something sui generis. Naturalists have responded in several ways: some deny the intuition is reliable, others propose more sophisticated identifications (psychologically robust well-being rather than simple pleasure), and still others argue the "open question" appearance results from ignorance of the identity, just as ancient people could have wondered whether water was really H₂O.
+A moral naturalist thinks that there are moral facts, facts about right and wrong. They are facts of nature, which we can study by observing the world. So could “good” be explained like water?
 
-A further complication comes from Hume's is-ought gap: you cannot derive what *ought* to be the case from what *is* the case. Moral naturalists must either argue that this constraint is overstated or explain how their natural-property identifications don't violate it. Many contemporary naturalists bite the bullet and argue that once the identity between moral properties and natural properties is established, the is-ought gap poses no special obstacle—the identity itself bridges the gap, just as the identity of heat with molecular motion lets you infer facts about temperature from facts about molecules. Whether this response succeeds is one of the central debates in contemporary metaethics.
+Here is one example from start to end.
+
+First, a class begins each day with a song. Is that good?
+
+Second, one naturalist says: good is what makes lives go better. This naturalist asks how the pupils feel.
+
+Third, another says: good is what lets people live together. This one counts quarrels and helping hands.
+
+Fourth, a third says: good is what a human being needs in order to unfold. To unfold is to grow into what you can be. This one looks at voices, breathing and listening.
+
+Fifth, each of them can now go and look. That is the strength of the view.
+
+Here is a second idea. Goodness may be like health. You cannot see health as you see a color. It has signs, causes and effects, and doctors study it.
+
+The great doubt comes from the philosopher G. E. Moore. Suppose all the counting is done, and the song brings joy. Can you not still ask “But is it good?” With water, nobody asks: “It is H₂O, but is it water?”
+
+Naturalists reply that before chemistry, people could have asked just that. A question can sound open because we do not know enough yet.
+
+Who is right is still argued about. Nothing in the view says that whatever is natural is good.

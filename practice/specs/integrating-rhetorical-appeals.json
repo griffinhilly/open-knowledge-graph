@@ -1,0 +1,883 @@
+{
+ "topic": "integrating-rhetorical-appeals",
+ "learner": "self",
+ "understand": {
+  "three": "a text can move readers in three ways (the old Greek names: logos, ethos, pathos): by reasons and facts; by showing that the speaker can be trusted; by touching a feeling or a value",
+  "once": "one sentence can do two at once: “I have cleaned this pond for ten years, and each year the pile was higher”: experience and evidence",
+  "support": "joined well, one appeal strengthens the other: the feeling shows why the number matters, the number shows that the case is not the only one",
+  "apart": "a block of numbers, then a block of tears, then “trust me” reads like three texts",
+  "gap": "too much feeling without a fact feels like pushing; facts without a person leave the reader cold; both without a source leave the question: who says so?",
+  "fair": "the feeling must fit the facts: a small matter dressed as a disaster costs trust",
+  "order": "no fixed order; begin with what these readers lack"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "names the two appeals that one sentence joins"
+  },
+  "knit": {
+   "claim": "transfer",
+   "does": "chooses the sentence that joins two appeals, or names the missing one"
+  },
+  "two-jobs": {
+   "claim": "produce",
+   "does": "writes sentences that do two jobs"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "finds in a draft where appeals stand apart or fight each other"
+  }
+ },
+ "errors": {
+  "misses-the-speaker": {
+   "looks": "overlooks that the speaker shows experience or fairness",
+   "suggests": "the number or the feeling is louder",
+   "next": "Look for “I” or “we” with something done, admitted or checked."
+  },
+  "misses-the-evidence": {
+   "looks": "overlooks a count, a test or a reason",
+   "suggests": "the sentence is warm",
+   "next": "Is there something in it that one could check or count?"
+  },
+  "misses-the-feeling": {
+   "looks": "overlooks the feeling or the value",
+   "suggests": "the sentence looks like plain fact",
+   "next": "Is there a person, a picture or a wish in it that touches you?"
+  },
+  "more-of-the-same": {
+   "looks": "adds again what is there already",
+   "suggests": "it is strong, so more must be stronger",
+   "next": "Ask which of the three the reader still lacks."
+  },
+  "does-not-fit": {
+   "looks": "adds something that does not belong to this case",
+   "suggests": "it is moving or impressive by itself",
+   "next": "Does it speak of the same thing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-two",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "a": "Evidence and feeling: a fact, and what it means to somebody",
+     "b": "Evidence and trust: a fact, and why one can believe this speaker",
+     "c": "Trust and feeling: the speaker’s standing, and what touches us"
+    },
+    "items": [
+     {
+      "t": "Forty-one coats hang in the lost box, and one of them still has a drawing in its pocket.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I have counted the coats every Friday for a year, and there were never fewer than thirty.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "As somebody who has lost a coat and been cold all day, I ask you to look.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "The bus was late on nine of ten days, and each time the smallest ones stood in the rain.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "We asked the bus company for its own list; it shows nine late days of ten.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I drove this bus for thirty years, and it hurts me to see you wait.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "Two pounds of bread per table go into the trash, enough breakfast for the whole choir.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "Our cook weighed the bread twice, because the first number seemed too high to her: two pounds per table.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I am the cook, and I still remember what my grandmother said when bread was thrown away.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "One in six pupils eats alone, and the table by the door has only one worn chair.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "We thought few pupils ate alone; our count proved us wrong: one in six.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I ate alone for a whole year, and I know how long a lunch hour is.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "The oak is two hundred years old; your great-grandparents may have climbed it.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "The tree expert, who is not paid by either side, measured the trunk: it is sound.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I love this oak as you do, and I won’t tell you that saving it is easy.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "The new ramp is only twelve feet long, but for Mr. Osei it is the way back into the library.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I first voted against the ramp; then I saw the plan: it costs less than the new door.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "Speaking as one who voted against it: I was ashamed when I saw him turn back at the steps.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "The shelter has ten beds and gets fourteen dogs a week; four of them look at a closed door.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I keep the shelter’s books, and anyone may read them: fourteen dogs a week, ten beds.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I have worked at the shelter since I was sixteen, and the closed door is still the worst part.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "Water covered the path on sixty days last year, sixty days on which Ana could not visit her friend.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I measured the water with the same stick, at the same place, every day: sixty days over the path.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I was born on this path, and I am tired of seeing it drown.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "The hall costs nine dollars an hour, less than the cake that we shared there on my best birthday.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I run the hall, so you may think me one-sided; here is the bill: nine dollars an hour.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I have locked this hall every night for years, and I would miss your noise.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "Three nests were found under the roof, and in one of them the young were already calling.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "Two of us searched the roof on different days without talking about it: three nests, both times.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "We are roofers, not poets, but nobody wanted to be the one to touch those nests.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     },
+     {
+      "t": "Seven lamps are out on Mill Lane, and my sister sings aloud there so that she is not afraid.",
+      "g": "a",
+      "w": "a11",
+      "e": {
+       "b": "misses-the-evidence",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "The town’s own report, which I have read to the end, lists seven broken lamps on Mill Lane.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "a": "misses-the-speaker",
+       "c": "misses-the-feeling"
+      }
+     },
+     {
+      "t": "I walk there every night after work, and I won’t pretend that I am brave.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "a": "misses-the-speaker",
+       "b": "misses-the-evidence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-them",
+   "can": "knit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "knit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Draft: “The pond has lost half its frogs.” The readers shrug.",
+      "a": "why it matters to them: “In May you can now hear the road from your bed, not the frogs.”",
+      "no": {
+       "a second number: “It has also lost a third of its newts.”": "more-of-the-same",
+       "a feeling of another kind: “Kittens need love as well.”": "does-not-fit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Draft: “Poor little frogs! Save them!” The readers ask, “Is it really so bad?”",
+      "a": "We counted 80 frogs last year and 38 this year.",
+      "no": {
+       "It breaks our hearts to think of those tiny frogs.": "more-of-the-same",
+       "Frogs have been on earth for millions of years.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Draft: “Half the frogs are gone, and the nights are quiet.” The readers ask, “Who says so?”",
+      "a": "I have counted them every May since 2015, with a biologist beside me.",
+      "no": {
+       "The silence at night is really very sad and very hard to bear.": "more-of-the-same",
+       "My brother is a very honest person and plays the flute.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You have a number: 300 cups a day. You want a feeling that fits it.",
+      "a": "laid end to end, they reach right across the schoolyard",
+      "no": {
+       "a lonely old man at a window in winter": "does-not-fit",
+       "1,500 cups a week and 6,000 a month": "more-of-the-same"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A speech about a squeaking door says, “Every night this door destroys our lives.”",
+      "a": "The feeling is far bigger than the fact, so trust goes down.",
+      "no": {
+       "There is still too little feeling in it to wake the listeners.": "more-of-the-same",
+       "Doors are the wrong subject for any speech at all.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A letter has three blocks: a page of numbers, a page of sad stories, a page about the writer.",
+      "a": "put each story beside the number it explains",
+      "no": {
+       "write one more page for each of the three": "more-of-the-same",
+       "print the three pages in three colors": "does-not-fit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I am a nurse.” The speech is about the color of the new school flag.",
+      "a": "little, for nursing says nothing about flags",
+      "no": {
+       "much, for nurses are trusted by everybody": "more-of-the-same",
+       "it proves that the flag should be white": "does-not-fit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I was wrong about this last year.” Then come the new numbers.",
+      "a": "It makes them easier to believe.",
+      "no": {
+       "It is another number in the list.": "more-of-the-same",
+       "It makes the numbers a little sadder.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Your readers are the people who pay. They have said, “It is a nice idea.”",
+      "a": "the price, and what they get for it",
+      "no": {
+       "to hear once more how nice the idea is": "more-of-the-same",
+       "a poem about people who pay": "does-not-fit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your readers have read the report with all the numbers and done nothing.",
+      "a": "one morning of one pupil who is in those numbers",
+      "no": {
+       "the same numbers, printed larger and in two colors": "more-of-the-same",
+       "a story about another town with another problem": "does-not-fit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sentence: “I’ve repaired bikes for twenty years, and I’ve never seen brakes this worn.”",
+      "a": "trust in the speaker, and a finding",
+      "no": {
+       "feeling, and more feeling": "more-of-the-same",
+       "a rule, and an exception to it": "does-not-fit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want one sentence with evidence and feeling about a closed playground.",
+      "a": "The gate has been shut for 90 days, and the ball is still inside.",
+      "no": {
+       "The gate has been shut for 90 days, that is, for 2,160 hours.": "more-of-the-same",
+       "The gate is made of iron, and iron is a metal that rusts.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A text begins with a tearful story of one dog. In the middle it says that this dog was invented.",
+      "a": "Readers doubt the numbers, too.",
+      "no": {
+       "Readers feel even more for the dog.": "more-of-the-same",
+       "Readers want to learn how stories are made.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A letter to the town: “You never listen. Here are 200 names.”",
+      "a": "the reproach in the first sentence",
+      "no": {
+       "that there are not 400 names": "more-of-the-same",
+       "that names are not real numbers": "does-not-fit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A letter to the town began: “You never listen. Here are 200 names.” The writer looks for a better first sentence.",
+      "a": "You asked us in May how many want a crossing.",
+      "no": {
+       "Two hundred people are more than a hundred people.": "more-of-the-same",
+       "Crossings are called zebras in some countries of the world.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Experts agree, the numbers are clear, and it is sad.” A friend says: all three are in it!",
+      "a": "All three are named, but none is shown.",
+      "no": {
+       "It would need a fourth one as well.": "more-of-the-same",
+       "The word “sad” should stand at the front.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A picture of a crying clown stands beside a table of ticket prices.",
+      "a": "What does the clown have to do with the prices?",
+      "no": {
+       "Would two crying clowns be stronger than one?": "more-of-the-same",
+       "Should the table not have more columns than that?": "does-not-fit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You speak to friends who trust you and love the plan. They do not know what to do.",
+      "a": "“We need six people on Saturday at nine.”",
+      "no": {
+       "“You know me, and you know how I love this plan.”": "more-of-the-same",
+       "“Many plans in history have failed or gone wrong.”": "does-not-fit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Order: you speak to strangers who doubt that you know anything about bees.",
+      "a": "that you have kept four hives for six years",
+      "no": {
+       "that some people do not trust strangers": "more-of-the-same",
+       "that honey is sweet and gold in color": "does-not-fit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“My grandmother’s bench stood here.” The town wants to know whether people would use a new one.",
+      "a": "“In one hour yesterday, eleven people sat on the wall instead.”",
+      "no": {
+       "“She sat there each evening, and I miss her very much.”": "more-of-the-same",
+       "“Benches can be made of wood, stone, metal or plastic.”": "does-not-fit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“It costs 40 dollars. It costs 40 dollars! Only 40 dollars!”",
+      "a": "“That is one pizza evening for our class.”",
+      "no": {
+       "“That is 4,000 cents, or 400 dimes.”": "more-of-the-same",
+       "“My uncle once found 40 dollars in a coat.”": "does-not-fit"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A speaker reads out a sad letter and laughs at a joke of a friend in between.",
+      "a": "the trust that the speaker means it",
+      "no": {
+       "the number of facts in the letter": "more-of-the-same",
+       "the length of the speech as a whole": "does-not-fit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You have one strong fact and one true story. The story shows the opposite of the fact.",
+      "a": "say so openly and explain how both can be true",
+      "no": {
+       "tell the story twice, so that it outweighs the fact": "more-of-the-same",
+       "leave both out and speak about something else": "does-not-fit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“As a mother of three, I can tell you that the moon is 400,000 kilometers away.”",
+      "a": "the mother of three",
+      "no": {
+       "the moon itself": "more-of-the-same",
+       "the word “kilometers”": "does-not-fit"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“As a mother of three, I can tell you how loud a kitchen is at seven.”",
+      "a": "The experience belongs to the claim.",
+      "no": {
+       "Mothers are right in all questions.": "more-of-the-same",
+       "Kitchens are more interesting than the moon.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A leaflet has five photos of sad cats, one below the other, and no address.",
+      "a": "what one can do, and where",
+      "no": {
+       "a sixth photo, with a sadder cat": "more-of-the-same",
+       "the history of the cat as a pet": "does-not-fit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Your text says, “I’m not an expert, but I read the report twice and called its author.”",
+      "a": "It builds trust without claiming too much.",
+      "no": {
+       "It weakens the text, since only experts count.": "more-of-the-same",
+       "It moves the readers to tears about the author.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You add a story because “a text needs a story.” It tells of the sea; your text is about a stairway.",
+      "a": "Take it out and look for one that happened on the stairs.",
+      "no": {
+       "Add another sea story, so that there is a pattern.": "more-of-the-same",
+       "Change the subject of the text to the sea and keep the story.": "does-not-fit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Nine of ten days late” stands in line 2. The wet children come in line 40.",
+      "a": "bring them together in one sentence",
+      "no": {
+       "put nine more children into line 41": "more-of-the-same",
+       "put the days into line 80": "does-not-fit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have read your draft. Each sentence tries to do all three at once, and it is hard to follow.",
+      "a": "Let some sentences do one thing only.",
+      "no": {
+       "Add a fourth appeal to help the rest.": "more-of-the-same",
+       "Print each appeal in its own color.": "does-not-fit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-jobs",
+   "can": "two-jobs",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the clock in the hall that has been wrong for months",
+      "r": "the caretaker",
+      "f": "43 days; two buses missed"
+     },
+     {
+      "s": "a second shelf for used books",
+      "r": "the librarian",
+      "f": "62 books in boxes; 4 asked for again"
+     },
+     {
+      "s": "one evening a week without screens at home",
+      "r": "your family",
+      "f": "five meals counted; at three nobody spoke"
+     },
+     {
+      "s": "keeping the old tree by the bus stop",
+      "r": "the neighbors",
+      "f": "shade for nine people; 80 years old"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "subject: {s}; reader: {r}; invented facts, free to use: {f}",
+   "ask": "write a sentence that joins a fact and a feeling | write one that joins a fact and trust in you: what did you do, check or admit? | write one that joins trust and feeling | choose the best two and write a letter of six to eight sentences around them; the end says what the reader can do | check: put a finger on the fact, on the feeling and on the trust in the same sentence: is there more than one? | write under it: facts invented",
+   "watch": [
+    {
+     "see": "your sentence says “it is sad that”",
+     "means": "it names the feeling and does not call it up",
+     "next": "show the thing: the ball behind the gate"
+    },
+    {
+     "see": "you wrote “trust me”",
+     "means": "that builds little trust",
+     "next": "say what you have done or counted"
+    },
+    {
+     "see": "the feeling is bigger than the matter",
+     "means": "the reader smiles or gets angry",
+     "next": "choose a smaller picture"
+    },
+    {
+     "see": "a sentence tries to do three things",
+     "means": "it may be too full",
+     "next": "cut it in two"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-it-break",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "“The old bus shelter is in bad shape. Four of its six panes are broken. Children are our future! I have lived here for 12 years. Think of the poor passengers! A new pane costs 90 dollars.”"
+     },
+     {
+      "d": "“You people at the office do not care. I love our reading room more than anything in the world. It is closed on 11 days of the month. Trust me, I know what I am talking about.”"
+     },
+     {
+      "d": "“Sixty cups. Eighty plates. Ninety forks. 12 towels. That is what one evening leaves. We are three people. It takes two hours. We want helpers.”"
+     },
+     {
+      "d": "“When I close my eyes, I still hear the old piano. Oh, its sound! Oh, those evenings! Repairs would cost something. Please, please help us to save it!”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the draft (invented): {d}",
+   "ask": "mark each sentence: fact, trust, feeling | where do two stand side by side and have nothing to do with each other? | which of the three is missing or shouts too loudly? | write it again in five to seven sentences; join at least two of them within one sentence; you may invent a fact and label it | compare: which sentence of yours does what two sentences did before? | check: does the feeling fit the size of the matter?",
+   "watch": [
+    {
+     "see": "you only changed the order",
+     "means": "the parts still stand apart",
+     "next": "look for “and each time” or “because of this”"
+    },
+    {
+     "see": "you took out all feeling",
+     "means": "the text is now cold",
+     "next": "leave in one picture that belongs to a fact"
+    },
+    {
+     "see": "you find nothing that builds trust",
+     "means": "ask how the writer knows it",
+     "next": "add one sentence: I counted, I asked, I was wrong"
+    },
+    {
+     "see": "you find a sentence that does nothing",
+     "means": "“Children are our future!” fits any text",
+     "next": "cut it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming a single appeal; appeals for one’s own request": "ethos-pathos-logos",
+  "untrue feeling and tricks": "logical-fallacies-recognition",
+  "sick children, wars, disasters as examples": "taken out on purpose"
+ },
+ "sources": [
+  "http://rhetoric.byu.edu/Encompassing%20Terms/kairos.htm",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/aristotles_rhetorical_situation.html",
+  "all texts and numbers invented; plain reasoning"
+ ],
+ "lines": {
+  "pair": "Which two ways of moving a reader does the sentence join?",
+  "pair.a": "there is something to count or check, and a person or picture that touches",
+  "pair.b": "there is something to count or check, and the speaker shows experience, care or fairness",
+  "pair.c": "the speaker shows experience or fairness and touches a feeling, but gives no fact to check",
+  "pair.a1": "A count, and a picture that touches.",
+  "pair.b1": "A year of counting shows care; thirty is the fact.",
+  "pair.c1": "Own experience and the cold; nothing to count.",
+  "pair.a2": "Nine of ten, and the small ones in the rain.",
+  "pair.b2": "Going to the other side’s own list shows fairness.",
+  "pair.c2": "Thirty years at the wheel and a feeling.",
+  "pair.a3": "The weight, and a breakfast one can picture.",
+  "pair.b3": "She doubted her own number; that builds trust.",
+  "pair.c3": "The cook’s work and a memory; no number.",
+  "pair.a4": "A share and a picture.",
+  "pair.b4": "Admitting a mistake, and the result.",
+  "pair.c4": "Experience and a feeling.",
+  "pair.a5": "An age that can be checked, and a tie to the family.",
+  "pair.b5": "Independence and a measurement.",
+  "pair.c5": "Openness about the hard part, and love.",
+  "pair.a6": "A length, and what it means to one person.",
+  "pair.b6": "A changed mind shows fairness; the price can be checked.",
+  "pair.c6": "Openness about the own vote, and shame.",
+  "pair.a7": "Numbers, and four dogs before a door.",
+  "pair.b7": "Open books, and the numbers.",
+  "pair.c7": "Long work and a feeling.",
+  "pair.a8": "A count, and a friendship.",
+  "pair.b8": "The method shows care; sixty is the fact.",
+  "pair.c8": "Belonging and tiredness.",
+  "pair.a9": "A price, and a memory.",
+  "pair.b9": "The speaker names their own interest and shows the bill.",
+  "pair.c9": "The work and a feeling.",
+  "pair.a10": "A count, and voices.",
+  "pair.b10": "A careful check, and its result.",
+  "pair.c10": "Their trade and what they felt.",
+  "pair.a11": "Seven lamps, and a singing sister.",
+  "pair.b11": "Careful reading of the other side’s source, and a number.",
+  "pair.c11": "Experience and an honest feeling.",
+  "knit.i1": "What do they still lack, and which sentence brings it?",
+  "knit.i1.why": "The fact is there. The sentence lets them hear it.",
+  "knit.i2": "Which sentence helps?",
+  "knit.i2.why": "Feeling is there; the question asks for evidence.",
+  "knit.i3": "Which sentence helps?",
+  "knit.i3.why": "Now they know who counted, for how long and with whom.",
+  "knit.i4": "Which picture belongs to it?",
+  "knit.i4.why": "The picture makes the same fact visible.",
+  "knit.i5": "What goes wrong between the parts?",
+  "knit.i5.why": "The listeners know how big a squeak is.",
+  "knit.i6": "Which change joins them?",
+  "knit.i6.why": "The parts are there. They need to touch one another.",
+  "knit.i7": "What does this sentence do for the claim?",
+  "knit.i7.why": "Experience builds trust where it has to do with the matter.",
+  "knit.i8": "What does the first sentence do for the numbers?",
+  "knit.i8.why": "Somebody who admits a mistake does not seem to be hiding one.",
+  "knit.i9": "What do they need next?",
+  "knit.i9.why": "The feeling is won. The decision needs the sum.",
+  "knit.i10": "What could you put first?",
+  "knit.i10.why": "The report did not lack facts.",
+  "knit.i11": "Which two does it join?",
+  "knit.i11.why": "Twenty years are the ground for believing the finding.",
+  "knit.i12": "Which one does it?",
+  "knit.i12.why": "The 90 days can be checked; the ball touches.",
+  "knit.i13": "What happens to the rest?",
+  "knit.i13.why": "An invented case must be called invented before it moves anybody.",
+  "knit.i14": "What stands in the way of the 200 names?",
+  "knit.i14.why": "Whoever reads it is hurt before the evidence comes.",
+  "knit.i15": "Which opening goes well with the 200 names?",
+  "knit.i15.why": "It shows the town as somebody who listens, and the names become an answer.",
+  "knit.i16": "What do you answer?",
+  "knit.i16.why": "Which experts, what numbers, sad for whom?",
+  "knit.i17": "What should the writer ask?",
+  "knit.i17.why": "A feeling that belongs to nothing is only noise.",
+  "knit.i18": "What do you put in?",
+  "knit.i18.why": "Trust and feeling are there. A plain reason to act now is missing.",
+  "knit.i19": "What comes first?",
+  "knit.i19.why": "First they need a ground for listening.",
+  "knit.i20": "What do you add to this sentence?",
+  "knit.i20.why": "The bench is loved. Now one sees that it is needed.",
+  "knit.i21": "What would make the number speak?",
+  "knit.i21.why": "A comparison from their own life says what 40 dollars mean.",
+  "knit.i22": "What suffers?",
+  "knit.i22.why": "The way of speaking has to fit the words.",
+  "knit.i23": "What do you do?",
+  "knit.i23.why": "Readers who find it themselves trust neither.",
+  "knit.i24": "Which part does no work here?",
+  "knit.i24.why": "The distance does not get truer through children.",
+  "knit.i25": "Why does it work here?",
+  "knit.i25.why": "She has been there at seven, many times.",
+  "knit.i26": "What is missing most?",
+  "knit.i26.why": "The feeling has nowhere to go.",
+  "knit.i27": "What does this do?",
+  "knit.i27.why": "One may show care instead of a title.",
+  "knit.i28": "Which sentence would join the parts best?",
+  "knit.i28.why": "A story works when it shows the point.",
+  "knit.i29": "What would you do?",
+  "knit.i29.why": "Side by side the number gets a face and the face gets a number.",
+  "knit.i30": "What is wise?",
+  "knit.i30.why": "Joining is a tool, not a rule for every line."
+ }
+}

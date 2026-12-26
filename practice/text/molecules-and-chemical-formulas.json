@@ -1,0 +1,240 @@
+{
+ "title": "Molecules and chemical formulas",
+ "intro": "You are learning to read a chemical formula and count the atoms it names. You also learn which substances have no molecules at all.",
+ "errors": {
+  "number-on-the-wrong-one": {
+   "means": "You may have given the small number to the wrong symbol.",
+   "next": "Look at the symbol just to the left of the number."
+  },
+  "forgets-the-one": {
+   "means": "You may have left out an atom that has no number.",
+   "next": "Say a silent 1 behind each symbol that stands alone."
+  },
+  "misses-atoms": {
+   "means": "You may have counted too few or too many atoms.",
+   "next": "Tick each atom once and count again, element by element."
+  },
+  "counts-one-symbol-only": {
+   "means": "You may have counted one group of atoms only.",
+   "next": "Check which symbols you skipped."
+  },
+  "counts-everything": {
+   "means": "You may have counted all the atoms when one element was asked.",
+   "next": "Underline the symbol of the element in the question."
+  },
+  "kinds-for-atoms": {
+   "means": "You may have mixed up the number of kinds and the number of atoms.",
+   "next": "Ask how many of each, since the symbols give the kinds and the numbers give the atoms."
+  },
+  "big-for-small": {
+   "means": "You may have mixed up the big number and the small one.",
+   "next": "Check whether it stands in front or low behind a symbol."
+  },
+  "forgets-the-big-number": {
+   "means": "You may have counted one molecule only.",
+   "next": "Ask how many molecules there are, and multiply."
+  },
+  "adds-instead": {
+   "means": "You may have added where you needed to multiply, or the other way round.",
+   "next": "Draw it once with dots."
+  },
+  "tell-as-e": {
+   "means": "You may have chosen “one element” because you saw small numbers.",
+   "next": "Check whether there is only one kind of symbol."
+  },
+  "tell-as-c": {
+   "means": "You may have chosen “compound” because there are two symbols.",
+   "next": "Check whether it is a salt, which has a metal and no molecules."
+  },
+  "tell-as-n": {
+   "means": "You may have chosen “no molecules” from the look of the formula.",
+   "next": "Ask whether a metal is in it, or whether it is a gas of single atoms."
+  }
+ },
+ "tasks": {
+  "model-and-formula": {
+   "title": "Model and formula",
+   "about": "This checks that you can go from a model to a formula and count atoms."
+  },
+  "what-is-it-made-of": {
+   "title": "What is it made of?",
+   "about": "This checks that you can tell which substances come as molecules."
+  },
+  "paper-model-both-ways": {
+   "title": "Paper models both ways",
+   "materials": "paper, scissors with round tips, a pencil and 25 small paper circles",
+   "setup": "Write symbols on the circles for this formula:\n{f}",
+   "say": "1. Lay the atoms so that {j}. This is a model.\n2. Cover the formula and write it again from the model only.\n3. Think of a big number in front. How many circles would {n} molecules need?\n4. Compare: {r}.",
+   "watch": [
+    {
+     "see": "If your formula from the model has a 1 in it:",
+     "means": "The count is right, but a 1 is not written.",
+     "next": "Leave it out."
+    },
+    {
+     "see": "When you write 6 H₂O as H₁₂O₆:",
+     "means": "That would be one giant molecule.",
+     "next": "Lay out six small groups and look."
+    },
+    {
+     "see": "If you ask whether the shape is right:",
+     "means": "The formula does not tell the shape.",
+     "next": "Note “count only” on your sheet."
+    }
+   ],
+   "safety": "Use paper only, and sit down while you cut. Hydrogen peroxide, H₂O₂, is only named here, so open no bottle.",
+   "values": {
+    "H₂O": "H₂O",
+    "both H touch the O": "both H touch the O",
+    "3 circles each, 18 in all": "3 circles for each molecule, 18 in all",
+    "CO₂": "CO₂",
+    "both O touch the C": "both O touch the C",
+    "3 each, 15": "3 circles for each molecule, 15 in all",
+    "NH₃": "NH₃",
+    "three H touch the N": "three H touch the N",
+    "4 each, 16": "4 circles for each molecule, 16 in all",
+    "CH₄": "CH₄",
+    "four H touch the C": "four H touch the C",
+    "5 each, 25": "5 circles for each molecule, 25 in all",
+    "C₂H₆": "C₂H₆",
+    "the two C touch and each has three H": "the two C touch and each has three H",
+    "8 each, 24": "8 circles for each molecule, 24 in all",
+    "H₂O₂": "H₂O₂",
+    "the two O touch and each has one H": "the two O touch and each has one H",
+    "4 each, 24": "4 circles for each molecule, 24 in all"
+   }
+  },
+  "mend-the-count": {
+   "title": "Mend the count",
+   "materials": "paper and a pencil",
+   "setup": "A worked answer says:\n“{x}”",
+   "say": "1. Check it atom by atom.\n2. Which step went wrong?\n3. Compare: {e}.\n4. Write the right answer.\n5. Add one sentence that would have stopped the slip.",
+   "watch": [
+    {
+     "see": "If you see the mistake but not the rule:",
+     "means": "A rule helps you next time.",
+     "next": "Write one short sentence: who owns the small number, or what a bare symbol means."
+    },
+    {
+     "see": "When you find two mistakes:",
+     "means": "There is only one in each.",
+     "next": "Count once more, element by element."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "C₂H₆O: 2 + 6 = 8 atoms": "C₂H₆O: 2 + 6 = 8 atoms",
+    "the O counts as 1, so 9": "the O counts as 1, so there are 9",
+    "2 CO₂ holds 2 oxygen atoms": "2 CO₂ holds 2 oxygen atoms",
+    "2 molecules with 2 each: 4": "2 molecules with 2 each make 4",
+    "N₂O and NO₂ are the same, both have N, O and a 2": "N₂O and NO₂ are the same, both have N, O and a 2",
+    "N₂O has two N and one O; NO₂ one N and two O": "N₂O has two N and one O, while NO₂ has one N and two O",
+    "O₂ is a compound, because it has two atoms": "O₂ is a compound, because it has two atoms",
+    "two atoms make a molecule; a compound needs two kinds": "two atoms make a molecule, but a compound needs two kinds",
+    "NaCl is a molecule of two atoms": "NaCl is a molecule of two atoms",
+    "salt is a grid of ions; the formula gives the ratio 1 to 1": "salt is a grid of ions, and the formula gives the ratio 1 to 1",
+    "Helium gas is He₂, like oxygen is O₂": "Helium gas is He₂, like oxygen is O₂",
+    "helium stays single: He": "helium stays single, so it is He"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which formula fits? Tap one. Then tap the check mark.",
+  "num.i1.why": "There are two H and one O, so the small 2 stands behind H.",
+  "num.i2": "Which formula fits? Tap one. Then tap the check mark.",
+  "num.i2.why": "There is one C and there are two O.",
+  "num.i3": "Which formula fits? Tap one. Then tap the check mark.",
+  "num.i3.why": "There is 1 N and there are 3 H.",
+  "num.i4": "Which formula fits? Tap one. Then tap the check mark.",
+  "num.i4.why": "There are two of each, and the formula gives the real count in one molecule.",
+  "num.i5": "Which formula fits the whole molecule? Tap one. Then tap the check mark.",
+  "num.i5.why": "There are 3 C and 3 + 2 + 3 = 8 H, which is propane.",
+  "num.i6": "How many H atoms has one molecule? Tap one. Then tap the check mark.",
+  "num.i6.why": "The H atoms are 3 + 2 + 1 = 6.",
+  "num.i7": "How many atoms are in one molecule, all together? Tap one. Then tap the check mark.",
+  "num.i7.why": "The atoms are 6 + 12 + 6 = 24.",
+  "num.i8": "How many atoms are in one molecule, all together? Tap one. Then tap the check mark.",
+  "num.i8.why": "The atoms are 1 + 4 = 5.",
+  "num.i9": "How many atoms are in one molecule, all together? Tap one. Then tap the check mark.",
+  "num.i9.why": "The atoms are 8 + 10 + 4 + 2 = 24.",
+  "num.i10": "How many oxygen atoms are in one molecule? Tap one. Then tap the check mark.",
+  "num.i10.why": "O has a small 2 behind it.",
+  "num.i11": "How many nitrogen atoms are in one molecule? Tap one. Then tap the check mark.",
+  "num.i11.why": "N has no number behind it, and that means 1.",
+  "num.i12": "How many oxygen atoms are in one molecule? Tap one. Then tap the check mark.",
+  "num.i12.why": "O has a small 3 behind it.",
+  "num.i13": "How many sulfur atoms are in one molecule? Tap one. Then tap the check mark.",
+  "num.i13.why": "S has no number behind it, and that means 1.",
+  "num.i14": "How many hydrogen atoms are there in all? Tap one. Then tap the check mark.",
+  "num.i14.why": "There are 3 molecules with 2 each, so 3 × 2 = 6.",
+  "num.i15": "How many oxygen atoms are there in all? Tap one. Then tap the check mark.",
+  "num.i15.why": "There are 4 molecules with 2 each, so 4 × 2 = 8.",
+  "num.i16": "How many oxygen atoms are there in all? Tap one. Then tap the check mark.",
+  "num.i16.why": "There are 5 molecules with 2 each, so 5 × 2 = 10.",
+  "num.i17": "How many hydrogen atoms are there in all? Tap one. Then tap the check mark.",
+  "num.i17.why": "There are 2 molecules with 12 each, so 2 × 12 = 24.",
+  "num.i18": "What is the difference? Tap one. Then tap the check mark.",
+  "num.i18.why": "The big number counts separate things, and the small one counts what is joined.",
+  "num.i19": "What do these three share? Tap one. Then tap the check mark.",
+  "num.i19.why": "Each is a molecule of one element, so none of them is a compound.",
+  "num.i20": "What does the missing number behind C mean? Tap one. Then tap the check mark.",
+  "num.i20.why": "A 1 is never written.",
+  "num.i21": "Which formula fits? Tap one. Then tap the check mark.",
+  "num.i21.why": "The single O gets no number.",
+  "num.i22": "Which formula fits the name? Tap one. Then tap the check mark.",
+  "num.i22.why": "“Di” means two, and it stands before “oxide”.",
+  "num.i23": "How many chlorine atoms has one molecule? Tap one. Then tap the check mark.",
+  "num.i23.why": "“Tetra” means four.",
+  "num.i24": "How many atoms has one molecule? Tap one. Then tap the check mark.",
+  "num.i24.why": "SO₃ has 1 + 3 = 4 atoms.",
+  "num.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i25.why": "The O counts as 1, so 3 + 6 + 1 = 10.",
+  "num.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i26.why": "CO₂ has one C and two O, so the 2 belongs to O.",
+  "num.i27": "Are they the same molecule? Tap one. Then tap the check mark.",
+  "num.i27.why": "They have 6 atoms against 12, and a molecule is given by its count.",
+  "num.i28": "What does the formula leave out? Tap one. Then tap the check mark.",
+  "num.i28.why": "The count is the same, but the atoms are joined differently.",
+  "num.i29": "How many H are left? Tap one. Then tap the check mark.",
+  "num.i29.why": "Water takes 2 H, so 22 − 2 = 20.",
+  "num.i30": "How many H are in the big molecule? Tap one. Then tap the check mark.",
+  "num.i30.why": "The sum is 12 + 12 − 2 = 22.",
+  "tell.r1": "Its molecules are two oxygen atoms joined.",
+  "tell.r2": "Its molecules are two nitrogen atoms joined.",
+  "tell.r3": "Its molecules are three oxygen atoms joined.",
+  "tell.r4": "Its molecules are eight sulfur atoms joined.",
+  "tell.r5": "Its molecules are two chlorine atoms joined.",
+  "tell.r6": "Its molecules are four phosphorus atoms joined.",
+  "tell.r7": "Its molecules are two hydrogen atoms joined.",
+  "tell.r8": "Its molecules are two iodine atoms joined.",
+  "tell.r9": "Its molecules are two bromine atoms joined.",
+  "tell.r10": "Its molecules are two fluorine atoms joined.",
+  "tell.r11": "Its molecules are sixty carbon atoms, closed to a ball.",
+  "tell.r12": "Its molecules join hydrogen with oxygen.",
+  "tell.r13": "Its molecules join carbon with oxygen.",
+  "tell.r14": "Its molecules join nitrogen with hydrogen.",
+  "tell.r15": "It is a white solid, and its molecules join three kinds of atoms.",
+  "tell.r16": "Its molecules join carbon with hydrogen.",
+  "tell.r17": "Its molecules join two kinds of atoms, hydrogen and oxygen.",
+  "tell.r18": "Its molecules join three kinds of atoms.",
+  "tell.r19": "Its molecules join four kinds of atoms.",
+  "tell.r20": "Its molecules join two kinds of nonmetal atoms.",
+  "tell.r21": "Its molecules join three kinds of atoms.",
+  "tell.r22": "Its molecules join two kinds of atoms, though no small number shows.",
+  "tell.r23": "It comes as single atoms, so there are no molecules.",
+  "tell.r24": "It is a grid of ions, so the formula is only a ratio of 1 to 1.",
+  "tell.r25": "It is a grid of metal atoms, so there are no molecules.",
+  "tell.r26": "It comes as single atoms, so there are no molecules.",
+  "tell.r27": "Each carbon joins four others without end, so there are no molecules.",
+  "tell.r28": "It is a net without end, so the formula is only a ratio.",
+  "tell.r29": "It is a grid of ions, so there are no molecules of chalk.",
+  "tell.r30": "It is a grid of metal atoms, so there are no molecules.",
+  "tell.r31": "It comes as single atoms, so there are no molecules.",
+  "tell.r32": "It is a grid of ions, so there are no molecules.",
+  "tell.r33": "It is made of ions, so the small 2 only gives the ratio.",
+  "tell": "What are the smallest pieces of this pure stuff? Tap one. Then tap the check mark.",
+  "tell.e": "Its pieces are joined atoms, all of the same kind.",
+  "tell.c": "Its pieces are joined atoms of at least two kinds.",
+  "tell.n": "Its pieces are single atoms, or an endless grid of atoms or ions."
+ }
+}

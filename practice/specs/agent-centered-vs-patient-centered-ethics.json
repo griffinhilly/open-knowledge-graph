@@ -1,0 +1,880 @@
+{
+ "topic": "agent-centered-vs-patient-centered-ethics",
+ "learner": "self",
+ "understand": {
+  "two": "the doer is called the agent, the one to whom something is done is called the patient (not a sick person here)",
+  "agent": "agent-centered: the reason starts from the doer: this is not for me to do, or this is mine to do",
+  "patient": "patient-centered: the reason starts from the one it is done to: he or she has a claim, and may not be used without a yes",
+  "sum": "a third kind of reason looks from nowhere in particular: the more good in all, the better, whoever does it and whoever gets it",
+  "neutral": "a reason can be there for everybody (somebody should shut the gate) or only for one person (I promised; she is my sister): agent-neutral and agent-relative",
+  "strength": "the first explains why my own deed weighs so much for me, and is asked: is that not too much about yourself? The second explains why each person is protected, and is asked: what about harms in which nobody is used?",
+  "names": "the page used the words for something else (equal weight for all against special ties); in the Stanford Encyclopedia both are kinds of duty-based ethics"
+ },
+ "can": {
+  "start": {
+   "claim": "recognize",
+   "does": "hears whether a reason starts from the doer, from the other or from the sum"
+  },
+  "whose": {
+   "claim": "explain",
+   "does": "tells a reason that anybody has from a reason that only this person has"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "gives three reasons for the same no, from the doer, from the other and from the sum"
+  },
+  "mine": {
+   "claim": "transfer",
+   "does": "weighs reasons that everybody has against reasons that only one person has"
+  }
+ },
+ "errors": {
+  "taken-for-the-doer": {
+   "looks": "hears a reason that starts from the doer",
+   "suggests": "the word I or we stands in the sentence",
+   "next": "ask: what would have to change for the reason to go away: something about me, or about the other?"
+  },
+  "taken-for-the-other": {
+   "looks": "hears a reason that starts from the one it is done to",
+   "suggests": "somebody is affected, as in nearly every case",
+   "next": "ask: is it about what this person can claim, or only about how much good or harm there is in all?"
+  },
+  "taken-for-the-sum": {
+   "looks": "hears a reason from the sum of good and harm",
+   "suggests": "something bad would happen, and that sounds like counting",
+   "next": "ask: is anything added up or compared?"
+  },
+  "taken-for-everybody": {
+   "looks": "thinks that everybody has this reason",
+   "suggests": "it is a good reason, and one can understand it",
+   "next": "put a stranger in the person's place: does the reason still speak to the stranger?"
+  },
+  "taken-for-one-person": {
+   "looks": "thinks that only this person has it",
+   "suggests": "one person is named in the story",
+   "next": "ask: would it not be just as good if somebody else did it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-no-start",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "a": "from the doer: what I may do or want to have done (agent-centered)",
+     "p": "from the other: what this person can claim (patient-centered)",
+     "s": "from the sum: how much good or harm comes of it in all"
+    },
+    "items": [
+     {
+      "t": "“Others may trick her. I will not be the one.”",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“If I sign this, it is my lie, whatever they do with it.”",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Perhaps it would even turn out well. All the same, that is not a thing for me.”",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Our hands have been clean so far, and clean they shall stay.”",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“It makes a difference whether it happens or whether we do it.”",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“She asked us to do it, and still it would be a deed that I could not stand behind.”",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“A judge must not take gifts. I am the judge.”",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“I gave my word, so the breach would be mine.”",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Let ten others carry it out tomorrow. Today it is up to us, and we stay out.”",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“I am not going to aim at his fall, even if he would fall anyway.”",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“My office does not allow me to decide that. I would overstep.”",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“What would we have made of ourselves by doing that?”",
+      "g": "a",
+      "w": "r12",
+      "e": {
+       "p": "taken-for-the-other",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“I would need her yes. It is her picture.”",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“You cannot use him as bait. He is not a thing.”",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“I know his secret, but only he can let it out.”",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“They were promised rest today, and it is theirs to give up.”",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Ask Tim first. The scooter belongs to him, even if he never notices.”",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Nobody may be made to sing. If she says no, that is the end of it.”",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“It is the old man's own house. He must be told the truth about it.”",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“We would be making him pay for our plan without his knowing.”",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“It is her hair, so I leave the decision to her.”",
+      "g": "p",
+      "w": "r21",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Kofi was here first, so the turn is his.”",
+      "g": "p",
+      "w": "r22",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“A guest is not there to make our party look bigger.”",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“They never said yes to being laughed at.”",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "a": "taken-for-the-doer",
+       "s": "taken-for-the-sum"
+      }
+     },
+     {
+      "t": "“Three would be glad and thirty would lie awake.”",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“In the end more goes wrong through it than goes right.”",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“Then the whole street would have no water for a day. Not worth it.”",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“I have counted: the other plan helps twice as many.”",
+      "g": "s",
+      "w": "r28",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“As I see it, we would save an hour and lose a friendship.”",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“Nobody gains, two lose. So no.”",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“If that became common, people everywhere would be worse off.”",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“I fear that the noise would wear everybody out, the players too.”",
+      "g": "s",
+      "w": "r32",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“There is too little in it for anyone to make up for the damage.”",
+      "g": "s",
+      "w": "r33",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“Fewer plates would be broken if we left it.”",
+      "g": "s",
+      "w": "r34",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“The money would help more people in the other village.”",
+      "g": "s",
+      "w": "r35",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     },
+     {
+      "t": "“A bit of fun today, a week of trouble. Bad trade.”",
+      "g": "s",
+      "w": "r36",
+      "e": {
+       "a": "taken-for-the-doer",
+       "p": "taken-for-the-other"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "everybodys-reason-or-mine",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "e": "it speaks to anybody who could do it (agent-neutral)",
+     "o": "it speaks to this person only (agent-relative)"
+    },
+    "items": [
+     {
+      "t": "Ines should close the gate. The sheep will get out otherwise.",
+      "g": "e",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Why should Omar sit down with the crying child? The child needs somebody.",
+      "g": "e",
+      "w": "r2",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "There is a reason for Rosa to turn off the tap in the park: she sees the water running to waste.",
+      "g": "e",
+      "w": "r3",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Kofi wonders whether to drag the branch off the bike path. What speaks for it: a rider could fall over it.",
+      "g": "e",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Ben should carry the old lady's bag. It is too heavy for her.",
+      "g": "e",
+      "w": "r5",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Why should Lea put the food into the fridge? It will spoil otherwise.",
+      "g": "e",
+      "w": "r6",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "There is a reason for Paul to plant a tree: the town has too few of them.",
+      "g": "e",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Mei wonders whether to tell the visitor the way. What speaks for it: she sees that the visitor is lost.",
+      "g": "e",
+      "w": "r8",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Ola should open the window for the bird. He sees that it cannot find the way out.",
+      "g": "e",
+      "w": "r9",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Why should Hugo correct the poster? He sees that the date on it is wrong.",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "There is a reason for Ada to give the shelter a blanket: it has too few for the winter.",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Tim wonders whether to report the broken lamp on the stairs. What speaks for it: somebody could fall in the dark.",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Nina should play the song to others. It is too good to stay unknown.",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Why should Ravi hang the lost mitten on the fence? Its owner will come and look for it.",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "There is a reason for Sam to water the plants in the hall: they are drying out.",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Uma wonders whether to make tea. What speaks for it: the meeting would go better with it.",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "o": "taken-for-one-person"
+      }
+     },
+     {
+      "t": "Why should Ines close the gate? She promised the farmer to do so.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "There is a reason for Omar to sit down with the crying child: he is the child's brother.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Rosa wonders whether to bring back the hose. What speaks for it: she borrowed it until today.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Kofi should drag the branch off the bike path. He left it there himself.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Why should Ben carry the old lady's bag? She once taught him to read.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "There is a reason for Lea to work on her book in the evening: it has been her dream for years.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Paul wonders whether to plant a tree. What speaks for it: he is the town's gardener.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Mei should keep the visitor's address to herself. The visitor trusted her with it.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Why should Ola phone Finn tonight? They are best friends, and it is Finn's birthday.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "There is a reason for Hugo to correct the poster: he made it and put his name under it.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Ada wonders whether to go to the shelter on Monday. What speaks for it: she said that she would come.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Tim should go to the race. He has practiced for it since spring.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Why should Nina write to her cousin? She owes her cousin a letter.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "There is a reason for Ravi to tell the truth about the mitten: he was the one who lied about it.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Sam wonders whether to play this tune. What speaks for it: his grandfather hoped to hear it from him.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     },
+     {
+      "t": "Uma should make tea. She is the host tonight.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "e": "taken-for-everybody"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-no-three-reasons",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "to put a funny picture of a sleeping classmate on the notice board",
+      "x": "doer: I will not be one who makes others small\nother: she has not said yes\nsum: a short laugh, a long hurt"
+     },
+     {
+      "p": "to tell a small brother that his fish has “moved to the sea”",
+      "x": "doer: it would be my lie\nother: he has a claim to the truth, told gently\nsum: comfort today, lost trust later; perhaps the sum even says yes"
+     },
+     {
+      "p": "to let the slowest runner believe that the race begins an hour later",
+      "x": "doer: I would be cheating\nother: he has a right to run\nsum: a better time for the team, sorrow for one"
+     },
+     {
+      "p": "to use a neighbor's name in order to get into the concert",
+      "x": "doer: I would be passing for somebody else\nother: he did not allow it\nsum: fun for one, trouble for him and for the woman at the door"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the plan: {p}",
+   "ask": "write three reasons against it: one that starts from the doer, one from the person it is done to, one from the sum of good and harm | compare: {x} | now change the case: the person has said yes; which reason falls away? which one stays? | change it back; now something very good would come of it; which reason becomes weaker? | write which reason you find strongest here, and one question that you would ask of it",
+   "watch": [
+    {
+     "see": "all three sound the same",
+     "means": "the start is different, not the end",
+     "next": "begin them with “I ...”, “She ...” and “All in all ...”"
+    },
+    {
+     "see": "the doer's reason sounds vain",
+     "means": "critics say so too",
+     "next": "write what a defender says: my deeds are the part of the world that I answer for"
+    },
+    {
+     "see": "the sum speaks for the plan",
+     "means": "that can happen",
+     "next": "write what the other two say to that"
+    },
+    {
+     "see": "her yes changes nothing for you",
+     "means": "then your reason starts from the doer",
+     "next": "say what it is about the deed itself"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-much-is-mine",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Lea writes a book in the evenings. The shelter could always use one more helper.",
+      "x": "for everybody: help at the shelter\nonly Lea: her book, half done\nboth can be good reasons"
+     },
+     {
+      "w": "Omar trains his little brother for the swimming test. The town team is looking for a trainer for twenty children.",
+      "x": "for everybody: twenty children\nonly Omar: his brother, his word"
+     },
+     {
+      "w": "Nina keeps up the garden that her grandmother began. For the same money ten trees could be planted elsewhere.",
+      "x": "for everybody: more trees\nonly Nina: the bond with her grandmother"
+     },
+     {
+      "w": "Hugo practices the violin. In the same hour he could collect litter in the park.",
+      "x": "for everybody: a cleaner park\nonly Hugo: what he has worked for since he was small"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody has two good reasons: {w}",
+   "ask": "write down which reason would speak to anybody, and which one speaks only to this person | some thoughts: {x} | first voice: “one must always do what does the most good, whoever I am”; write it so that it convinces | second voice: “a life in which nothing is my own to care for would be nobody's life”; the philosopher Bernard Williams argued somewhat like this; write that so that it convinces too | is there an answer between them? how much, how often, until when? | write a letter of five sentences to this person: what you would not demand, and what you would hope for",
+   "watch": [
+    {
+     "see": "the second voice sounds selfish",
+     "means": "caring for a brother or a garden is not caring for oneself",
+     "next": "write whom or what it is about"
+    },
+    {
+     "see": "the first voice sounds cold",
+     "means": "it takes strangers as seriously as friends",
+     "next": "let a stranger who needs help speak one sentence"
+    },
+    {
+     "see": "you find a rule such as one evening a week",
+     "means": "that is one answer, and many people live so",
+     "next": "ask what the rule rests on: on everybody's reason or on this person's"
+    },
+    {
+     "see": "you think of your own time",
+     "means": "you need not write about that",
+     "next": "stay with the person on the card"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "equal weight for all, or more for one's own": "impartial-vs-partial-agents",
+  "break one rule to prevent five breaches": "moral-constraints-vs-promotion",
+  "trolleys and surgeons": "everyday cases do the same work",
+  "which kind of reason weighs most": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://plato.stanford.edu/entries/reasons-agent/"
+ ],
+ "lines": {
+  "g1.r1": "The speaker looks at what the speaker would be doing.",
+  "g1.r2": "“My lie” is the heart of it.",
+  "g1.r3": "Good results are granted, and still: not I.",
+  "g1.r4": "It is about the doers' own record.",
+  "g1.r5": "Doing it oneself is what counts here.",
+  "g1.r6": "Her yes is there. The doer's no remains.",
+  "g1.r7": "The reason comes from the speaker's own office.",
+  "g1.r8": "The breach would be the speaker's.",
+  "g1.r9": "It looks only at the part of those who speak.",
+  "g1.r10": "What the speaker aims at is decisive.",
+  "g1.r11": "It asks what the speaker may do.",
+  "g1.r12": "The question goes back to the doers.",
+  "g1.r13": "Her missing yes, her picture.",
+  "g1.r14": "He may not be used: this starts from him.",
+  "g1.r15": "The claim is his.",
+  "g1.r16": "Only those who have the claim can give it up.",
+  "g1.r17": "Tim's ownership, not Tim's sorrow.",
+  "g1.r18": "Her no ends it.",
+  "g1.r19": "It is owed to the one concerned.",
+  "g1.r20": "He would be used, without consent.",
+  "g1.r21": "The right of the one concerned.",
+  "g1.r22": "The turn belongs to Kofi, and that is the reason.",
+  "g1.r23": "The guest may not be used as a mere means.",
+  "g1.r24": "The consent of those concerned is missing.",
+  "g1.r25": "Three are weighed against thirty.",
+  "g1.r26": "The balance decides.",
+  "g1.r27": "A loss is set against a gain.",
+  "g1.r28": "Two plans are compared by numbers.",
+  "g1.r29": "A gain and a cost are weighed.",
+  "g1.r30": "An account with a clear result.",
+  "g1.r31": "It looks at the effect on all.",
+  "g1.r32": "The harm is added up over all.",
+  "g1.r33": "The gain is smaller than the damage.",
+  "g1.r34": "It counts broken plates.",
+  "g1.r35": "It looks for the place where the most is gained.",
+  "g1.r36": "Fun against trouble.",
+  "g1": "Somebody says no to a plan. Where does the reason start?",
+  "g1.a": "from the doer: what I may do or want to have done (agent-centered)",
+  "g1.p": "from the other: what this person can claim (patient-centered)",
+  "g1.s": "from the sum: how much good or harm comes of it in all",
+  "g2.r1": "Whoever passes has this reason.",
+  "g2.r2": "The child needs somebody. It need not be Omar.",
+  "g2.r3": "The water is lost whoever sees it.",
+  "g2.r4": "Any rider could fall, and anybody could drag it away.",
+  "g2.r5": "It need not be Ben. Anybody could take the bag.",
+  "g2.r6": "The food does not ask who puts it away.",
+  "g2.r7": "More trees are good, whoever plants them.",
+  "g2.r8": "Whoever knows the way could tell it.",
+  "g2.r9": "Letting it out is good, whoever does it.",
+  "g2.r10": "The mistake misleads people, whoever notices it.",
+  "g2.r11": "Everybody with a spare blanket has this reason.",
+  "g2.r12": "The danger speaks to everybody who sees it.",
+  "g2.r13": "That it is worth hearing is so for all.",
+  "g2.r14": "Any passer-by could do it as well.",
+  "g2.r15": "Their need is there for everybody who passes with a can.",
+  "g2.r16": "Tea helps, whoever makes it.",
+  "g2.r17": "The word is hers, not that of a passer-by.",
+  "g2.r18": "A stranger would not have this tie.",
+  "g2.r19": "The one who borrows gives back.",
+  "g2.r20": "Whoever left it there has a special reason to clear it away.",
+  "g2.r21": "The thanks are owed by Ben.",
+  "g2.r22": "It is her project. Others have others.",
+  "g2.r23": "It comes with his job.",
+  "g2.r24": "The trust was placed in her.",
+  "g2.r25": "It speaks to Ola as a friend.",
+  "g2.r26": "It is his work, and his name stands on it.",
+  "g2.r27": "They expect her, not just anybody.",
+  "g2.r28": "The race matters to him in a way in which it does not matter to others.",
+  "g2.r29": "The debt is Nina's.",
+  "g2.r30": "Only he can take back his own lie.",
+  "g2.r31": "Another player would not fulfil this hope.",
+  "g2.r32": "What a host owes the guests, another guest does not.",
+  "g2": "A reason is named. Whose reason is it?",
+  "g2.e": "it speaks to anybody who could do it (agent-neutral)",
+  "g2.o": "it speaks to this person only (agent-relative)"
+ }
+}

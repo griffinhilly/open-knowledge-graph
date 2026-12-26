@@ -1,0 +1,1284 @@
+{
+ "topic": "chord-progressions-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "a chord progression is a row of chords that follow one another",
+  "num": "Roman numerals say on which step of the scale a chord is built: capital = major, small = minor; in a major key I IV V are major, ii iii vi minor",
+  "why": "with numbers you can play one progression in every key",
+  "m": "on a lead sheet, Am means A minor; A alone means A major",
+  "home": "I is home; V likes to go there; if vi comes instead, one is surprised; IV to I closes more gently",
+  "same": "many songs share a progression; tune, rhythm and words make them different",
+  "blues": "the twelve-bar blues has a fixed plan: I I I I, IV IV I I, V IV I I; it was formed by African American musicians",
+  "feel": "what a change makes you feel depends on tempo, tune and habit as well"
+ },
+ "can": {
+  "read": {
+   "claim": "explain",
+   "does": "turns Roman numerals into chords of a key"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "moves a progression to another key"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "names the way a line ends"
+  },
+  "blues": {
+   "claim": "produce",
+   "does": "writes out a twelve-bar blues and a line for it"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "tries orders of chords and says what the end does"
+  }
+ },
+ "errors": {
+  "mixes-major-and-minor": {
+   "looks": "has the right letters but mixes major and minor",
+   "suggests": "capital and small numerals look alike",
+   "next": "which chords have an m behind them?"
+  },
+  "off-by-one-step": {
+   "looks": "counts one step too far",
+   "suggests": "the first note is number 1",
+   "next": "put a finger on the first note and say “one”"
+  },
+  "moves-only-the-start": {
+   "looks": "changes the first chords and leaves the rest",
+   "suggests": "it begins rightly",
+   "next": "write a number under each chord"
+  },
+  "another-progression": {
+   "looks": "takes another progression of the new key",
+   "suggests": "all the chords belong to the key",
+   "next": "are the numbers the same as before?"
+  },
+  "end-as-a": {
+   "looks": "takes it for V to I",
+   "suggests": "it ends on the home chord, or V is in it",
+   "next": "which chord stands before the last one?"
+  },
+  "end-as-h": {
+   "looks": "takes it for a stop on V",
+   "suggests": "V is near the end",
+   "next": "what is the very last chord?"
+  },
+  "end-as-d": {
+   "looks": "takes it for V to vi",
+   "suggests": "a minor chord is there, or V is near the end",
+   "next": "is the last chord the home chord or the 6th?"
+  },
+  "end-as-p": {
+   "looks": "takes it for IV to I",
+   "suggests": "it ends at home, or IV is in it",
+   "next": "count the last chord but one: 4th or 5th step?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "numbers-to-chords",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Key of C major: C D E F G A B.\nPlay I V vi IV.",
+      "a": "C G Am F",
+      "no": {
+       "C Gm Am Fm": "mixes-major-and-minor",
+       "C Am Am G": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Key of G major: G A B C D E F♯.\nPlay I ii IV I.",
+      "a": "G Am C G",
+      "no": {
+       "G A C G": "mixes-major-and-minor",
+       "G Bm D G": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Key of D major: D E F♯ G A B C♯.\nPlay I IV I V.",
+      "a": "D G D A",
+      "no": {
+       "D Gm D Am": "mixes-major-and-minor",
+       "D A D Bm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Key of F major: F G A B♭ C D E.\nPlay I ii IV I.",
+      "a": "F Gm B♭ F",
+      "no": {
+       "F G B♭ F": "mixes-major-and-minor",
+       "F Am C F": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Key of A major: A B C♯ D E F♯ G♯.\nPlay I vi ii V.",
+      "a": "A F♯m Bm E",
+      "no": {
+       "A F♯m Bm Em": "mixes-major-and-minor",
+       "A F♯m C♯m F♯m": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Key of B♭ major: B♭ C D E♭ F G A.\nPlay I ii IV I.",
+      "a": "B♭ Cm E♭ B♭",
+      "no": {
+       "B♭ C E♭ B♭": "mixes-major-and-minor",
+       "B♭ Dm F B♭": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Key of E♭ major: E♭ F G A♭ B♭ C D.\nPlay I IV V I.",
+      "a": "E♭ A♭ B♭ E♭",
+      "no": {
+       "E♭ A♭m B♭m E♭": "mixes-major-and-minor",
+       "E♭ B♭ Cm E♭": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Key of E major: E F♯ G♯ A B C♯ D♯.\nPlay I V IV I.",
+      "a": "E B A E",
+      "no": {
+       "E Bm Am E": "mixes-major-and-minor",
+       "E C♯m B E": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Key of C major: C D E F G A B.\nPlay I V IV I.",
+      "a": "C G F C",
+      "no": {
+       "C Gm Fm C": "mixes-major-and-minor",
+       "C Am G C": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Key of G major: G A B C D E F♯.\nPlay iii vi ii V.",
+      "a": "Bm Em Am D",
+      "no": {
+       "B E A D": "mixes-major-and-minor",
+       "C Em Bm Em": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Key of D major: D E F♯ G A B C♯.\nPlay IV V iii vi.",
+      "a": "G A F♯m Bm",
+      "no": {
+       "Gm Am F♯m Bm": "mixes-major-and-minor",
+       "A Bm G Bm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Key of F major: F G A B♭ C D E.\nPlay I IV V I.",
+      "a": "F B♭ C F",
+      "no": {
+       "F B♭m Cm F": "mixes-major-and-minor",
+       "F C Dm F": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Key of A major: A B C♯ D E F♯ G♯.\nPlay I V vi IV.",
+      "a": "A E F♯m D",
+      "no": {
+       "A Em F♯m Dm": "mixes-major-and-minor",
+       "A F♯m F♯m E": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Key of B♭ major: B♭ C D E♭ F G A.\nPlay ii V I I.",
+      "a": "Cm F B♭ B♭",
+      "no": {
+       "C F B♭ B♭": "mixes-major-and-minor",
+       "Dm Gm B♭ B♭": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Key of E♭ major: E♭ F G A♭ B♭ C D.\nPlay I V IV I.",
+      "a": "E♭ B♭ A♭ E♭",
+      "no": {
+       "E♭ B♭m A♭m E♭": "mixes-major-and-minor",
+       "E♭ Cm B♭ E♭": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Key of E major: E F♯ G♯ A B C♯ D♯.\nPlay I IV I V.",
+      "a": "E A E B",
+      "no": {
+       "E Am E Bm": "mixes-major-and-minor",
+       "E B E C♯m": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Key of C major: C D E F G A B.\nPlay I ii IV I.",
+      "a": "C Dm F C",
+      "no": {
+       "C Dm Fm C": "mixes-major-and-minor",
+       "C Em G C": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Key of G major: G A B C D E F♯.\nPlay I V IV I.",
+      "a": "G D C G",
+      "no": {
+       "G Dm Cm G": "mixes-major-and-minor",
+       "G Em D G": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Key of D major: D E F♯ G A B C♯.\nPlay iii vi ii V.",
+      "a": "F♯m Bm Em A",
+      "no": {
+       "F♯m Bm Em Am": "mixes-major-and-minor",
+       "G Bm F♯m Bm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Key of F major: F G A B♭ C D E.\nPlay I vi ii V.",
+      "a": "F Dm Gm C",
+      "no": {
+       "F D G C": "mixes-major-and-minor",
+       "F Dm Am Dm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Key of A major: A B C♯ D E F♯ G♯.\nPlay I IV V I.",
+      "a": "A D E A",
+      "no": {
+       "A Dm Em A": "mixes-major-and-minor",
+       "A E F♯m A": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Key of B♭ major: B♭ C D E♭ F G A.\nPlay I IV I V.",
+      "a": "B♭ E♭ B♭ F",
+      "no": {
+       "B♭ E♭m B♭ Fm": "mixes-major-and-minor",
+       "B♭ F B♭ Gm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Key of E♭ major: E♭ F G A♭ B♭ C D.\nPlay iii vi ii V.",
+      "a": "Gm Cm Fm B♭",
+      "no": {
+       "Gm Cm Fm B♭m": "mixes-major-and-minor",
+       "A♭ Cm Gm Cm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Key of E major: E F♯ G♯ A B C♯ D♯.\nPlay vi IV I V.",
+      "a": "C♯m A E B",
+      "no": {
+       "C♯ A E B": "mixes-major-and-minor",
+       "C♯m B E C♯m": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Key of C major: C D E F G A B.\nPlay I iii IV V.",
+      "a": "C Em F G",
+      "no": {
+       "C Em Fm Gm": "mixes-major-and-minor",
+       "C F G Am": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Key of G major: G A B C D E F♯.\nPlay I V vi IV.",
+      "a": "G D Em C",
+      "no": {
+       "G D E C": "mixes-major-and-minor",
+       "G Em Em D": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Key of D major: D E F♯ G A B C♯.\nPlay I iii IV V.",
+      "a": "D F♯m G A",
+      "no": {
+       "D F♯m Gm Am": "mixes-major-and-minor",
+       "D G A Bm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Key of F major: F G A B♭ C D E.\nPlay iii vi ii V.",
+      "a": "Am Dm Gm C",
+      "no": {
+       "A D G C": "mixes-major-and-minor",
+       "B♭ Dm Am Dm": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Key of A major: A B C♯ D E F♯ G♯.\nPlay I ii IV I.",
+      "a": "A Bm D A",
+      "no": {
+       "A Bm Dm A": "mixes-major-and-minor",
+       "A C♯m E A": "off-by-one-step"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Key of B♭ major: B♭ C D E♭ F G A.\nPlay iii vi ii V.",
+      "a": "Dm Gm Cm F",
+      "no": {
+       "D G C F": "mixes-major-and-minor",
+       "E♭ Gm Dm Gm": "off-by-one-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-road-other-key",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In B♭ major a song goes B♭ Dm E♭ F.\nThe singer wants it in F major.",
+      "a": "F Am B♭ C",
+      "no": {
+       "F Am E♭ F": "moves-only-the-start",
+       "B♭ C Am Dm": "another-progression"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In G major a song goes G Am C G.\nThe singer wants it in F major.",
+      "a": "F Gm B♭ F",
+      "no": {
+       "F Gm C G": "moves-only-the-start",
+       "F B♭ F C": "another-progression"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In E♭ major a song goes Fm B♭ E♭ E♭.\nThe singer wants it in E major.",
+      "a": "F♯m B E E",
+      "no": {
+       "F♯m B E♭ E♭": "moves-only-the-start",
+       "E B A E": "another-progression"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In E major a song goes G♯m C♯m F♯m B.\nThe singer wants it in E♭ major.",
+      "a": "Gm Cm Fm B♭",
+      "no": {
+       "Gm Cm F♯m B": "moves-only-the-start",
+       "E♭ Cm Fm B♭": "another-progression"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In E major a song goes E B A E.\nThe singer wants it in D major.",
+      "a": "D A G D",
+      "no": {
+       "D A A E": "moves-only-the-start",
+       "D Bm G A": "another-progression"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In D major a song goes D G A D.\nThe singer wants it in E♭ major.",
+      "a": "E♭ A♭ B♭ E♭",
+      "no": {
+       "E♭ A♭ A D": "moves-only-the-start",
+       "E♭ B♭ Cm A♭": "another-progression"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In F major a song goes F Dm Gm C.\nThe singer wants it in A major.",
+      "a": "A F♯m Bm E",
+      "no": {
+       "A F♯m Gm C": "moves-only-the-start",
+       "A C♯m D E": "another-progression"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In B♭ major a song goes Dm Gm Cm F.\nThe singer wants it in E major.",
+      "a": "G♯m C♯m F♯m B",
+      "no": {
+       "G♯m C♯m Cm F": "moves-only-the-start",
+       "C♯m A E B": "another-progression"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In A major a song goes A E D A.\nThe singer wants it in C major.",
+      "a": "C G F C",
+      "no": {
+       "C G D A": "moves-only-the-start",
+       "C Dm F C": "another-progression"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In A major a song goes C♯m F♯m Bm E.\nThe singer wants it in F major.",
+      "a": "Am Dm Gm C",
+      "no": {
+       "Am Dm Bm E": "moves-only-the-start",
+       "F B♭ F C": "another-progression"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In E♭ major a song goes E♭ A♭ E♭ B♭.\nThe singer wants it in G major.",
+      "a": "G C G D",
+      "no": {
+       "G C E♭ B♭": "moves-only-the-start",
+       "G C D G": "another-progression"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In E♭ major a song goes Gm Cm Fm B♭.\nThe singer wants it in C major.",
+      "a": "Em Am Dm G",
+      "no": {
+       "Em Am Fm B♭": "moves-only-the-start",
+       "C G Am F": "another-progression"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In G major a song goes G D C G.\nThe singer wants it in F major.",
+      "a": "F C B♭ F",
+      "no": {
+       "F C C G": "moves-only-the-start",
+       "F B♭ F C": "another-progression"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In B♭ major a song goes B♭ Gm E♭ F.\nThe singer wants it in C major.",
+      "a": "C Am F G",
+      "no": {
+       "C Am E♭ F": "moves-only-the-start",
+       "C Em F G": "another-progression"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In B♭ major a song goes Cm F B♭ B♭.\nThe singer wants it in C major.",
+      "a": "Dm G C C",
+      "no": {
+       "Dm G B♭ B♭": "moves-only-the-start",
+       "C F C G": "another-progression"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In C major a song goes C Em F G.\nThe singer wants it in A major.",
+      "a": "A C♯m D E",
+      "no": {
+       "A C♯m F G": "moves-only-the-start",
+       "F♯m D A E": "another-progression"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In E major a song goes F♯m B E E.\nThe singer wants it in A major.",
+      "a": "Bm E A A",
+      "no": {
+       "Bm E E E": "moves-only-the-start",
+       "A F♯m Bm E": "another-progression"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In E♭ major a song goes E♭ Gm A♭ B♭.\nThe singer wants it in D major.",
+      "a": "D F♯m G A",
+      "no": {
+       "D F♯m A♭ B♭": "moves-only-the-start",
+       "Em A D D": "another-progression"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In F major a song goes Am Dm Gm C.\nThe singer wants it in E major.",
+      "a": "G♯m C♯m F♯m B",
+      "no": {
+       "G♯m C♯m Gm C": "moves-only-the-start",
+       "E A E B": "another-progression"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In B♭ major a song goes Gm E♭ B♭ F.\nThe singer wants it in A major.",
+      "a": "F♯m D A E",
+      "no": {
+       "F♯m D B♭ F": "moves-only-the-start",
+       "C♯m F♯m Bm E": "another-progression"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In D major a song goes F♯m Bm Em A.\nThe singer wants it in A major.",
+      "a": "C♯m F♯m Bm E",
+      "no": {
+       "C♯m F♯m Em A": "moves-only-the-start",
+       "A D E A": "another-progression"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In A major a song goes F♯m D A E.\nThe singer wants it in D major.",
+      "a": "Bm G D A",
+      "no": {
+       "Bm G A E": "moves-only-the-start",
+       "Em A D D": "another-progression"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In E♭ major a song goes Cm A♭ E♭ B♭.\nThe singer wants it in F major.",
+      "a": "Dm B♭ F C",
+      "no": {
+       "Dm B♭ E♭ B♭": "moves-only-the-start",
+       "F Am B♭ C": "another-progression"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In A major a song goes A D A E.\nThe singer wants it in B♭ major.",
+      "a": "B♭ E♭ B♭ F",
+      "no": {
+       "B♭ E♭ A E": "moves-only-the-start",
+       "B♭ Gm Cm F": "another-progression"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In G major a song goes Bm Em Am D.\nThe singer wants it in C major.",
+      "a": "Em Am Dm G",
+      "no": {
+       "Em Am Am D": "moves-only-the-start",
+       "C Am F G": "another-progression"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In A major a song goes A D A E.\nThe singer wants it in G major.",
+      "a": "G C G D",
+      "no": {
+       "G C A E": "moves-only-the-start",
+       "G D C G": "another-progression"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In E♭ major a song goes E♭ A♭ B♭ E♭.\nThe singer wants it in D major.",
+      "a": "D G A D",
+      "no": {
+       "D G B♭ E♭": "moves-only-the-start",
+       "F♯m Bm Em A": "another-progression"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In G major a song goes G C G D.\nThe singer wants it in E♭ major.",
+      "a": "E♭ A♭ E♭ B♭",
+      "no": {
+       "E♭ A♭ G D": "moves-only-the-start",
+       "E♭ B♭ A♭ E♭": "another-progression"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In E major a song goes E C♯m A B.\nThe singer wants it in C major.",
+      "a": "C Am F G",
+      "no": {
+       "C Am A B": "moves-only-the-start",
+       "Am F C G": "another-progression"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In F major a song goes Am Dm Gm C.\nThe singer wants it in E♭ major.",
+      "a": "Gm Cm Fm B♭",
+      "no": {
+       "Gm Cm Gm C": "moves-only-the-start",
+       "E♭ Fm A♭ E♭": "another-progression"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-end",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "a": "V goes home to I",
+     "h": "It stops on V",
+     "d": "V goes to vi instead of I",
+     "p": "IV goes home to I"
+    },
+    "items": [
+     {
+      "t": "C major, last chords: F G C",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "F major, last chords: Gm C F",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E♭ major, last chords: Cm B♭ E♭",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "G major, last chords: C D G",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "A major, last chords: Bm E A",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E major, last chords: C♯m B E",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "D major, last chords: G A D",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "B♭ major, last chords: Cm F B♭",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "h": "end-as-h",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "G major, last chords: G C D",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "A major, last chords: A Bm E",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E major, last chords: C♯m A B",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "D major, last chords: D G A",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "B♭ major, last chords: B♭ Cm F",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "C major, last chords: Am F G",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "F major, last chords: F B♭ C",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E♭ major, last chords: E♭ Fm B♭",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "a": "end-as-a",
+       "d": "end-as-d",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "D major, last chords: G A Bm",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "B♭ major, last chords: Cm F Gm",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "C major, last chords: C G Am",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "F major, last chords: B♭ C Dm",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E♭ major, last chords: Fm B♭ Cm",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "G major, last chords: G D Em",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "A major, last chords: D E F♯m",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "E major, last chords: F♯m B C♯m",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "p": "end-as-p"
+      }
+     },
+     {
+      "t": "F major, last chords: F B♭ F",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "E♭ major, last chords: Cm A♭ E♭",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "G major, last chords: Bm C G",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "A major, last chords: A D A",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "E major, last chords: C♯m A E",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "D major, last chords: F♯m G D",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "B♭ major, last chords: B♭ E♭ B♭",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     },
+     {
+      "t": "C major, last chords: Am F C",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "a": "end-as-a",
+       "h": "end-as-h",
+       "d": "end-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twelve-boxes",
+   "can": "blues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "C",
+      "c": "I = C, IV = F, V = G",
+      "a": "C C C C / F F C C / G F C C"
+     },
+     {
+      "k": "G",
+      "c": "I = G, IV = C, V = D",
+      "a": "G G G G / C C G G / D C G G"
+     },
+     {
+      "k": "A",
+      "c": "I = A, IV = D, V = E",
+      "a": "A A A A / D D A A / E D A A"
+     },
+     {
+      "k": "F",
+      "c": "I = F, IV = B♭, V = C",
+      "a": "F F F F / B♭ B♭ F F / C B♭ F F"
+     }
+    ]
+   },
+   "materials": "paper, pencil; an instrument is an extra",
+   "setup": "key: {k}\n{c}\nplan: I I I I / IV IV I I / V IV I I",
+   "ask": "draw three rows of four boxes; each box is one measure of four beats | write the numerals into the boxes, then the chord names below them | compare: {a} | tap four beats for each box and say the chord name on beat 1; go through it twice without a stop | make up words about something ordinary, such as a late bus: line 1; line 1 again; then a line that answers and rhymes | each line belongs to one row; leave the last measure of each row free | now write out the same plan in another key | check three marks: 12 boxes; the chord changes stand in boxes 5, 7, 9, 10 and 11; your third line answers the first",
+   "watch": [
+    {
+     "see": "you get lost in row 1",
+     "means": "four boxes look alike",
+     "next": "count “1 2 3 4, 2 2 3 4, 3 2 3 4, 4 2 3 4”"
+    },
+    {
+     "see": "your version from a song differs",
+     "means": "there are many variants",
+     "next": "write down where"
+    },
+    {
+     "see": "the words are sad",
+     "means": "they do not have to be",
+     "next": "many blues songs are funny or proud"
+    },
+    {
+     "see": "you play an instrument that can do chords",
+     "means": "then try it slowly",
+     "next": "one stroke on each beat 1"
+    }
+   ],
+   "safety": "tap softly on a table or your knees, not on anything that can break; music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  },
+  {
+   "id": "four-chords-four-orders",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "C",
+      "c": "I = C, IV = F, V = G, vi = Am",
+      "e": "home: … G C; waiting: … G; surprise: … G Am; gentle: … F C"
+     },
+     {
+      "k": "G",
+      "c": "I = G, IV = C, V = D, vi = Em",
+      "e": "home: … D G; waiting: … D; surprise: … D Em; gentle: … C G"
+     },
+     {
+      "k": "D",
+      "c": "I = D, IV = G, V = A, vi = Bm",
+      "e": "home: … A D; waiting: … A; surprise: … A Bm; gentle: … G D"
+     },
+     {
+      "k": "F",
+      "c": "I = F, IV = B♭, V = C, vi = Dm",
+      "e": "home: … C F; waiting: … C; surprise: … C Dm; gentle: … B♭ F"
+     }
+    ]
+   },
+   "materials": "four slips of paper, pencil; an instrument is an extra",
+   "setup": "key: {k}\n{c}",
+   "ask": "write each chord on a slip, the name in front and the numeral on the back | lay them in an order that ends at home; write it down | now one that stops and waits, one with a surprise, and one that closes gently | compare the ends: {e} | turn the slips over: write your best order in numerals only | write it in another key from the numerals | with an instrument, or if somebody plays it for you: write one word for each ending before you talk about it | check two marks: the four endings differ in the last two chords; back in the old key, your numerals give the chords you began with",
+   "watch": [
+    {
+     "see": "two orders sound alike to you",
+     "means": "only the middle differs",
+     "next": "the last two chords do the most"
+    },
+    {
+     "see": "your word differs from your partner’s",
+     "means": "both heard rightly",
+     "next": "what did you listen to: the bass, the tune, the end?"
+    },
+    {
+     "see": "a chord got an m that has none",
+     "means": "small numerals only",
+     "next": "I, IV and V are major here"
+    },
+    {
+     "see": "you have no instrument",
+     "means": "the slips are enough",
+     "next": "sing the note with the name of each chord"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "how a chord is built": "basic-chord-concepts",
+  "keys and signatures": "scales-and-key-signatures",
+  "moving a tune": "transposition-introduction"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chord_progression",
+  "https://en.wikipedia.org/wiki/Cadence",
+  "https://en.wikipedia.org/wiki/Twelve-bar_blues",
+  "all chords worked out by script (mus.js)"
+ ],
+ "lines": {
+  "num.i1": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i1.why": "Count the steps of the scale: I is C, V is G, vi is Am, IV is F.",
+  "num.i2": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i2.why": "Count the steps of the scale: I is G, ii is Am, IV is C.",
+  "num.i3": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i3.why": "Count the steps of the scale: I is D, IV is G, V is A.",
+  "num.i4": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i4.why": "Count the steps of the scale: I is F, ii is Gm, IV is B♭.",
+  "num.i5": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i5.why": "Count the steps of the scale: I is A, vi is F♯m, ii is Bm, V is E.",
+  "num.i6": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i6.why": "Count the steps of the scale: I is B♭, ii is Cm, IV is E♭.",
+  "num.i7": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i7.why": "Count the steps of the scale: I is E♭, IV is A♭, V is B♭.",
+  "num.i8": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i8.why": "Count the steps of the scale: I is E, V is B, IV is A.",
+  "num.i9": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i9.why": "Count the steps of the scale: I is C, V is G, IV is F.",
+  "num.i10": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i10.why": "Count the steps of the scale: iii is Bm, vi is Em, ii is Am, V is D.",
+  "num.i11": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i11.why": "Count the steps of the scale: IV is G, V is A, iii is F♯m, vi is Bm.",
+  "num.i12": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i12.why": "Count the steps of the scale: I is F, IV is B♭, V is C.",
+  "num.i13": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i13.why": "Count the steps of the scale: I is A, V is E, vi is F♯m, IV is D.",
+  "num.i14": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i14.why": "Count the steps of the scale: ii is Cm, V is F, I is B♭.",
+  "num.i15": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i15.why": "Count the steps of the scale: I is E♭, V is B♭, IV is A♭.",
+  "num.i16": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i16.why": "Count the steps of the scale: I is E, IV is A, V is B.",
+  "num.i17": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i17.why": "Count the steps of the scale: I is C, ii is Dm, IV is F.",
+  "num.i18": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i18.why": "Count the steps of the scale: I is G, V is D, IV is C.",
+  "num.i19": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i19.why": "Count the steps of the scale: iii is F♯m, vi is Bm, ii is Em, V is A.",
+  "num.i20": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i20.why": "Count the steps of the scale: I is F, vi is Dm, ii is Gm, V is C.",
+  "num.i21": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i21.why": "Count the steps of the scale: I is A, IV is D, V is E.",
+  "num.i22": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i22.why": "Count the steps of the scale: I is B♭, IV is E♭, V is F.",
+  "num.i23": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i23.why": "Count the steps of the scale: iii is Gm, vi is Cm, ii is Fm, V is B♭.",
+  "num.i24": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i24.why": "Count the steps of the scale: vi is C♯m, IV is A, I is E, V is B.",
+  "num.i25": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i25.why": "Count the steps of the scale: I is C, iii is Em, IV is F, V is G.",
+  "num.i26": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i26.why": "Count the steps of the scale: I is G, V is D, vi is Em, IV is C.",
+  "num.i27": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i27.why": "Count the steps of the scale: I is D, iii is F♯m, IV is G, V is A.",
+  "num.i28": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i28.why": "Count the steps of the scale: iii is Am, vi is Dm, ii is Gm, V is C.",
+  "num.i29": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i29.why": "Count the steps of the scale: I is A, ii is Bm, IV is D.",
+  "num.i30": "Capital numerals are major, small ones minor (m). Which chords are they?",
+  "num.i30.why": "Count the steps of the scale: iii is Dm, vi is Gm, ii is Cm, V is F.",
+  "move.i1": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i1.why": "In numbers it is I iii IV V. In F major that gives F Am B♭ C.",
+  "move.i2": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i2.why": "In numbers it is I ii IV I. In F major that gives F Gm B♭ F.",
+  "move.i3": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i3.why": "In numbers it is ii V I I. In E major that gives F♯m B E E.",
+  "move.i4": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i4.why": "In numbers it is iii vi ii V. In E♭ major that gives Gm Cm Fm B♭.",
+  "move.i5": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i5.why": "In numbers it is I V IV I. In D major that gives D A G D.",
+  "move.i6": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i6.why": "In numbers it is I IV V I. In E♭ major that gives E♭ A♭ B♭ E♭.",
+  "move.i7": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i7.why": "In numbers it is I vi ii V. In A major that gives A F♯m Bm E.",
+  "move.i8": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i8.why": "In numbers it is iii vi ii V. In E major that gives G♯m C♯m F♯m B.",
+  "move.i9": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i9.why": "In numbers it is I V IV I. In C major that gives C G F C.",
+  "move.i10": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i10.why": "In numbers it is iii vi ii V. In F major that gives Am Dm Gm C.",
+  "move.i11": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i11.why": "In numbers it is I IV I V. In G major that gives G C G D.",
+  "move.i12": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i12.why": "In numbers it is iii vi ii V. In C major that gives Em Am Dm G.",
+  "move.i13": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i13.why": "In numbers it is I V IV I. In F major that gives F C B♭ F.",
+  "move.i14": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i14.why": "In numbers it is I vi IV V. In C major that gives C Am F G.",
+  "move.i15": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i15.why": "In numbers it is ii V I I. In C major that gives Dm G C C.",
+  "move.i16": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i16.why": "In numbers it is I iii IV V. In A major that gives A C♯m D E.",
+  "move.i17": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i17.why": "In numbers it is ii V I I. In A major that gives Bm E A A.",
+  "move.i18": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i18.why": "In numbers it is I iii IV V. In D major that gives D F♯m G A.",
+  "move.i19": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i19.why": "In numbers it is iii vi ii V. In E major that gives G♯m C♯m F♯m B.",
+  "move.i20": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i20.why": "In numbers it is vi IV I V. In A major that gives F♯m D A E.",
+  "move.i21": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i21.why": "In numbers it is iii vi ii V. In A major that gives C♯m F♯m Bm E.",
+  "move.i22": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i22.why": "In numbers it is vi IV I V. In D major that gives Bm G D A.",
+  "move.i23": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i23.why": "In numbers it is vi IV I V. In F major that gives Dm B♭ F C.",
+  "move.i24": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i24.why": "In numbers it is I IV I V. In B♭ major that gives B♭ E♭ B♭ F.",
+  "move.i25": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i25.why": "In numbers it is iii vi ii V. In C major that gives Em Am Dm G.",
+  "move.i26": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i26.why": "In numbers it is I IV I V. In G major that gives G C G D.",
+  "move.i27": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i27.why": "In numbers it is I IV V I. In D major that gives D G A D.",
+  "move.i28": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i28.why": "In numbers it is I IV I V. In E♭ major that gives E♭ A♭ E♭ B♭.",
+  "move.i29": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i29.why": "In numbers it is I vi IV V. In C major that gives C Am F G.",
+  "move.i30": "Which chords are the same progression in the new key? (m = minor)",
+  "move.i30.why": "In numbers it is iii vi ii V. In E♭ major that gives Gm Cm Fm B♭.",
+  "end": "How does the line end? (I is the chord with the name of the key, IV the 4th, V the 5th, vi the 6th.)",
+  "end.a": "the usual full close",
+  "end.h": "a half close; it waits for an answer",
+  "end.d": "a surprise close",
+  "end.p": "a gentler close",
+  "end.a1": "In C major that is IV V I.",
+  "end.a2": "In F major that is ii V I.",
+  "end.a3": "In E♭ major that is vi V I.",
+  "end.a4": "In G major that is IV V I.",
+  "end.a5": "In A major that is ii V I.",
+  "end.a6": "In E major that is vi V I.",
+  "end.a7": "In D major that is IV V I.",
+  "end.a8": "In B♭ major that is ii V I.",
+  "end.h1": "In G major that is I IV V.",
+  "end.h2": "In A major that is I ii V.",
+  "end.h3": "In E major that is vi IV V.",
+  "end.h4": "In D major that is I IV V.",
+  "end.h5": "In B♭ major that is I ii V.",
+  "end.h6": "In C major that is vi IV V.",
+  "end.h7": "In F major that is I IV V.",
+  "end.h8": "In E♭ major that is I ii V.",
+  "end.d1": "In D major that is IV V vi.",
+  "end.d2": "In B♭ major that is ii V vi.",
+  "end.d3": "In C major that is I V vi.",
+  "end.d4": "In F major that is IV V vi.",
+  "end.d5": "In E♭ major that is ii V vi.",
+  "end.d6": "In G major that is I V vi.",
+  "end.d7": "In A major that is IV V vi.",
+  "end.d8": "In E major that is ii V vi.",
+  "end.p1": "In F major that is I IV I.",
+  "end.p2": "In E♭ major that is vi IV I.",
+  "end.p3": "In G major that is iii IV I.",
+  "end.p4": "In A major that is I IV I.",
+  "end.p5": "In E major that is vi IV I.",
+  "end.p6": "In D major that is iii IV I.",
+  "end.p7": "In B♭ major that is I IV I.",
+  "end.p8": "In C major that is vi IV I."
+ }
+}

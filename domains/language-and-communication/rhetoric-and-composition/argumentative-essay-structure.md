@@ -29,62 +29,86 @@ status: validated
 # Argumentative Essay Structure
 
 ## Core Idea
-An argumentative essay advances a debatable claim and defends it through structured reasoning that anticipates and addresses opposing views. Beyond the basic introduction-body-conclusion framework, argumentative essays require strategic decisions about where to place the counterargument (early to clear the ground, or late after building a strong case), whether to refute the opposing view outright or concede its partial validity while arguing for a stronger position, and how to arrange supporting points for maximum persuasive impact (weakest-to-strongest, strongest-first, or thematic grouping). The essay's credibility depends not on ignoring opposition but on engaging with it seriously enough to demonstrate that the writer's position survives the strongest available challenge.
+In an argumentative essay, every paragraph has a job: background, a reason with support, the other side with your answer, or the ending. The order depends on your readers and your reasons. The other side may come early or late. Five paragraphs are one way to do it, not a rule.
 
 ## How It's Best Learned
-Outline an argumentative essay twice: once with the counterargument early and once with it late, then evaluate which placement is more persuasive for the specific argument and audience. Practice writing concession-refutation pairs — "While critics argue X, and this concern has merit in cases of Y, the weight of evidence shows Z." Analyze published argumentative essays to map their structural choices and evaluate their effectiveness.
+1. Write your claim.
+2. Write one line for each paragraph.
+3. Beside each line, write its job: background, reason, other side or ending.
+4. Test each reason with “because.”
+5. Put the reasons in an order that you can explain.
+6. Place the doubt early if your readers are against you, and late if they are open. Compare both places.
+7. Check the ending: it brings no new reason.
+8. Read only the job words. Is there a line of thought?
+
+If you are stuck, put each line on a slip and move the slips around. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- The counterargument weakens the essay by giving airtime to the opposition; addressing counterarguments actually strengthens credibility because it shows the writer has considered the full complexity of the issue.
-- There is one correct structure for all argumentative essays; the best structure depends on the claim, the audience's likely objections, and the available evidence, so skilled writers adapt structure to rhetorical situation.
+- “An essay has five paragraphs.” It has as many as it has jobs to do.
+- “The other side always comes last.” It can come first if the readers hold that view.
+- “A new, strong reason makes a good ending.” Then nobody has seen it supported; put it further up.
+- “Background first, as much as possible.” Give only what one needs to understand the case.
+- “The order does not matter if the reasons are good.” A reader may stop before the best one comes.
 
 ## Questions
 
 ```yaml
-- question: "A student excludes all counterarguments from their essay, reasoning that 'giving the opposition airtime weakens my case.' What is wrong with this reasoning?"
+- question: "Claim: “The library should lend tools.” What is the job of this paragraph? “On its first floor the library has a small room. Since the old newspapers were taken out, it has been empty.”"
   type: multiple-choice
   options:
-    - "Nothing — a tightly focused essay that ignores opposition is often more persuasive"
-    - "Essays are required by convention to include counterarguments, even if it does not help rhetorically"
-    - "Engaging with the strongest opposing view demonstrates intellectual honesty and builds credibility; ignoring it makes the argument appear weak or naive"
-    - "Counterarguments are only required in academic essays, not in persuasive writing"
-  answer: 2
-  explanation: "Addressing a counterargument does not give it power — it demonstrates that the writer has taken the opposing view seriously and found it insufficient. Readers who already hold the opposing view will be especially skeptical of an essay that ignores their position; showing that you understand their concern and have a stronger response is what moves them. An essay that sidesteps opposition signals that the writer may not have engaged with the full complexity of the issue. Credibility comes from surviving challenges, not avoiding them."
+    - "background"
+    - "a reason for the claim"
+    - "the other side with an answer"
+    - "the ending"
+  answer: 0
+  explanation: "It tells how things are and takes no side yet. It becomes a reason only if you add why tools should be lent there."
 
-- question: "You are writing to a hostile audience that strongly holds the position opposite to yours. Which structural approach is most likely to keep them reading and open to your argument?"
+- question: "Outline: 1 claim, 2 reason, 3 reason, 4 “Some ask who will water it in summer,” 5 ending. What has to go into paragraph 4 as well?"
   type: multiple-choice
   options:
-    - "Classical arrangement: lead with your strongest evidence before introducing any opposing view"
-    - "Rogerian arrangement: begin by fairly presenting the opposing view to show you understand it, before advancing your own position"
-    - "Weakest-to-strongest ordering: start with your least compelling point to build gradually"
-    - "Strongest-first ordering: hit them immediately with your best argument to overwhelm early resistance"
+    - "a third reason for having the garden"
+    - "an answer to that question"
+    - "the claim once more in other words"
+    - "the history of school gardens"
   answer: 1
-  explanation: "A hostile audience feels dismissed if you launch immediately into arguments they have already rejected. The Rogerian approach — opening by presenting their position fairly and sympathetically — signals that you are not an adversary but a person who genuinely understands their concern. Only after that trust is established can you introduce your own position credibly. Classical and strongest-first arrangements risk losing hostile readers who disengage as soon as they feel unheard. Structure is audience-facing: the same argument needs different arrangements for different audiences."
+  explanation: "If a doubt is raised and left open, it is the last thing the reader hears before the ending. Say who will water, or change the plan."
 
-- question: "A well-constructed argumentative essay always places the counterargument at the end, after the writer's full case has been built."
+- question: "The paragraph on the other side must always come right before the ending."
   type: true-false
   answer: false
-  explanation: "There is no universal rule for counterargument placement. Both Classical arrangement (build your case first, then address opposition) and Rogerian arrangement (present the opposing view first to defuse resistance) are legitimate and effective depending on context. Classical works well for neutral or supportive audiences; Rogerian works better for hostile audiences who need to feel heard before engaging with a contrary argument. The choice is a strategic decision based on the claim, the audience, and the stakes — not a fixed convention."
+  explanation: "It is often put there. But if your readers are against you, it can help to begin with their view. Try both and choose with a reason."
 
-- question: "Conceding partial validity to an opposing view is a stronger rhetorical move than simply refuting it outright."
+- question: "To grant that the other side is right on one point can make your essay stronger."
   type: true-false
   answer: true
-  explanation: "Concession-refutation ('While X is true in circumstances Y, the weight of evidence shows Z') is typically more persuasive than pure refutation because it demonstrates intellectual honesty. It signals that the writer has genuinely engaged with the opposing argument rather than dismissing it — which builds trust with readers who may sympathize with that view. Pure refutation ('The opposing view is simply wrong') can come across as overconfident or dismissive, alienating readers who see genuine merit in the other side. Conceding what is genuinely valid while arguing for a stronger position is what serious argumentative writing does."
+  explanation: "If the point is right, honesty demands it, and readers notice. If it is wrong, do not grant it, but show why."
 
-- question: "What does it mean for argumentative structure to be 'audience-facing' rather than 'writer-facing,' and why does the distinction matter?"
+- question: "Why should the ending not bring in a new reason?"
   type: short-answer
-  answer: "Writer-facing structure organizes arguments in the order that makes logical sense to the writer — how the reasoning naturally unfolds. Audience-facing structure organizes them in the order most likely to persuade a specific reader — accounting for their prior beliefs, likely objections, and reading experience. The distinction matters because the most logically coherent structure is not always the most persuasive one. A hostile reader needs different treatment than a supportive one; a reader who might quit on page two needs your strongest point first. Skilled argumentative writers hold two maps simultaneously: the logical map of the argument and the rhetorical map of the reader's experience."
-  explanation: "The goal of an argumentative essay is not to record the writer's reasoning process but to move the reader toward the writer's conclusion. This requires imagining the reader's experience at each step: where will they be skeptical? Where might they disengage? Where does trust need to be built before an argument can land? Answering these questions is audience-facing design — the difference between an essay that is logically correct and one that is genuinely persuasive."
+  answer: "A new reason needs support, and at the end there is no room for it. The ending says what follows from what the reader has already seen."
+  explanation: "If you find your best reason while writing the ending, that is good luck. Move it up and give it a paragraph of its own."
 ```
 
 ## Explainer
 
-From persuasive writing, you know how to construct a claim and support it with evidence and reasoning. From counterargument and rebuttal, you know how to identify opposing views and respond to them. Argumentative essay structure is the question of how to assemble these skills into a complete essay — specifically, the structural decisions that determine whether the essay's argument is experienced as coherent, credible, and persuasive, rather than merely adequate.
+You have a claim and reasons. Now they need an order.
 
-The most consequential structural decision is **where to place the counterargument**. Two dominant approaches exist. In the **classical (Aristotelian) arrangement**, the writer establishes the claim and builds its case first, then addresses the opposition late — after the reader has been led through the strongest affirmative evidence. The logic: build the argument's strength before introducing the friction. In the **Rogerian arrangement**, the writer begins by presenting the opposing view fairly and sympathetically, demonstrating understanding of the position before advancing their own. The logic: defuse resistance early by showing the writer is not dismissing the opposition. The choice between these is not arbitrary — it depends on your audience. A hostile audience that won't read past page one unless they feel heard needs Rogerian framing. A neutral or friendly audience benefits from the full affirmative case before encountering complications.
+Here is a made-up example. The claim is: “Our school should have a garden.”
 
-The second structural decision is **concession versus refutation**. A **refutation** argues that the opposing view is simply wrong: the evidence doesn't support it, the reasoning is flawed, the framing is misleading. A **concession-refutation** acknowledges that the opposing view has genuine merit in some cases or contexts, and then argues that your position is nevertheless stronger, more applicable, or more important. Concession-refutation is typically more persuasive than pure refutation because it demonstrates intellectual honesty and builds the writer's credibility — audiences are more likely to trust a writer who has genuinely engaged with the strongest version of the opposing case. The formula "While X is true in circumstances Y, the evidence shows Z" is not a rhetorical trick; it is a signal that the writer has done the hard work of distinguishing cases.
+First collect lines. There is an empty strip behind the gym. Pupils learn more by seeing. The kitchen could use herbs. Who waters in summer? Tools cost money. The work could begin in spring.
 
-The third structural decision is **point ordering within the body**. Three common arrangements each serve different purposes. **Weakest-to-strongest** (also called *climactic order*) saves the most compelling evidence for last, leaving the reader with the argument's strongest impression at the moment they form their final judgment. **Strongest-first** (also called *anticlimactic order*) works well when readers may not finish the essay or when the first point needs to establish credibility quickly. **Thematic grouping** clusters points by sub-topic, useful when the argument has multiple independent strands that each need their own development. The test for any ordering is simple: does this sequence feel like it builds toward something, or does it feel like a list?
+Now give each line a job. The strip is background. Learning and herbs are reasons. Summer and tools are doubts. Spring belongs in the ending.
 
-The deepest principle underlying all these choices is that argumentative structure is **audience-facing, not writer-facing**. The structure that makes sense as a logical outline of your thinking is not always the structure most likely to persuade. Skilled argumentative writers hold two maps simultaneously: the logical map of the argument and the rhetorical map of the reader's likely experience as they move through it. Structure is the tool for aligning these two maps so that the reader's experience of the essay recreates the writer's confidence in the conclusion.
+Test each reason with “because.” This works: “Our school should have a garden because pupils learn more by seeing.” This does not: “because there is an empty strip.” That the strip is empty is no reason yet, so it is background.
+
+The doubts need answers. Six families share the summer weeks. The parents’ club lends tools.
+
+One order is: background, learning, herbs, summer and tools, ending. It suits readers who are open.
+
+Another order puts summer and tools first. It suits readers who think “Not that again!” It could begin: “Two years ago the vote failed because nobody knew who would water. Now six families have offered to do it.” Then come the reasons.
+
+Both orders are good. Your readers decide which one is better.
+
+The ending can be: “A strip of land, a few tools and six families: more is not needed.” It gathers what was said and adds no new reason.
+
+For a last check, write one job word beside each paragraph. If a paragraph has two jobs, split it. If it has no job, cut it.

@@ -1,0 +1,619 @@
+{
+ "topic": "systems-elimination",
+ "learner": "self",
+ "understand": {
+  "why": "equal things may be added to equal things: left sides and right sides",
+  "aim": "one letter must have the same or opposite numbers in both equations",
+  "plus": "opposite numbers: add; the same number: subtract every term",
+  "times": "multiply an equation on both sides, every term, to get there",
+  "back": "put the first value back in to find the other, then test in both",
+  "end": "0 = 5 means no solution, 0 = 0 endlessly many"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "solves a system by clearing one letter, multiplying first where needed"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "tells how many solutions a system has"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the next step, reads both special cases and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "solves two orders by comparing them and writes the same steps as equations"
+  }
+ },
+ "errors": {
+  "adds-equal-numbers": {
+   "looks": "adds although the numbers are the same",
+   "suggests": "3x + 3x is 6x; it does not vanish",
+   "next": "subtract, or change all signs first"
+  },
+  "subtracts-opposite-numbers": {
+   "looks": "subtracts although the numbers are opposite",
+   "suggests": "2y − (−2y) is 4y",
+   "next": "add them"
+  },
+  "subtracts-the-first-term-only": {
+   "looks": "changes only the first sign when subtracting",
+   "suggests": "every term of the second equation is taken away",
+   "next": "write the second equation with all signs changed, then add"
+  },
+  "forgets-the-right-side": {
+   "looks": "treats only the left side",
+   "suggests": "both sides must be treated alike",
+   "next": "write the step for the right side as well"
+  },
+  "stops-after-one-letter": {
+   "looks": "stops after the first letter",
+   "suggests": "a solution is a pair",
+   "next": "put the value back into one equation"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "checks-one-equation-only": {
+   "looks": "tests the pair in one equation and stops",
+   "suggests": "it must fit both",
+   "next": "put the pair into the other equation too"
+  },
+  "takes-no-solution-as-zero": {
+   "looks": "takes “no solution” for the number 0",
+   "suggests": "0 is a number like any other and must be tested",
+   "next": "put 0 in and look"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and endlessly many",
+   "suggests": "a false line such as 0 = 5 means none; a true one such as 0 = 0 means all points of the line",
+   "next": "is the last line true or false?"
+  },
+  "adds-without-looking": {
+   "looks": "adds although no letter vanishes",
+   "suggests": "the result still has both letters",
+   "next": "compare the numbers at y first"
+  },
+  "multiplies-by-its-own-number": {
+   "looks": "multiplies each equation by a number that does not make them alike",
+   "suggests": "2x needs times 3 and 3x needs times 2",
+   "next": "work out both new numbers at x"
+  },
+  "adds-instead-of-subtracting": {
+   "looks": "adds where subtracting was needed",
+   "suggests": "the equal parts vanish only when subtracted",
+   "next": "write a minus between the two equations"
+  },
+  "answers-the-other-question": {
+   "looks": "gives the other number",
+   "suggests": "read again what is asked",
+   "next": "write what each letter stands for"
+  },
+  "halves-instead": {
+   "looks": "divides by 2 instead of 3",
+   "suggests": "the sum holds three of each",
+   "next": "count the pens and pads in the sum"
+  },
+  "takes-the-long-way": {
+   "looks": "takes a longer way than needed",
+   "suggests": "it works, but y already stands alone",
+   "next": "look first whether a letter stands alone"
+  },
+  "trusts-the-drawing": {
+   "looks": "takes a drawing as exact",
+   "suggests": "a reading may be a little off",
+   "next": "use algebra, or test the pair"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "make-one-letter-vanish",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "elimination"
+    ]
+   }
+  },
+  {
+   "id": "what-if-both-vanish",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "count"
+    ]
+   }
+  },
+  {
+   "id": "add-subtract-or-multiply",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "syel",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3x + 2y = 16\n5x − 2y = 8",
+      "a": "add them",
+      "no": {
+       "subtract them": "subtracts-opposite-numbers",
+       "multiply one by 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4x + y = 11\n4x − 3y = −1",
+      "a": "subtract them",
+      "no": {
+       "add them": "adds-equal-numbers",
+       "multiply one by 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2x + 3y = 7\nx − y = 1",
+      "a": "multiply the second by 3",
+      "no": {
+       "add them as they are": "adds-without-looking",
+       "multiply the first by 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2x + 5y = 1\n3x + 2y = 7",
+      "a": "first times 3, second times 2",
+      "no": {
+       "first times 2, second times 3": "multiplies-by-its-own-number",
+       "first times 5, second times 2": "multiplies-by-its-own-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x + 2y = 5, times 3",
+      "a": "3x + 6y = 15",
+      "no": {
+       "3x + 6y = 5": "forgets-the-right-side",
+       "3x + 2y = 15": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2x − y = 4, times −1",
+      "a": "−2x + y = −4",
+      "no": {
+       "−2x − y = −4": "minus-reaches-one-part-only",
+       "−2x + y = 4": "forgets-the-right-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(5x + 2y) − (3x − 4y)",
+      "a": "2x + 6y",
+      "no": {
+       "2x − 2y": "subtracts-the-first-term-only",
+       "8x − 2y": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x + y = 10\nx − y = 4",
+      "a": "7 and 3",
+      "no": {
+       "7 and 17": "takes-the-wrong-sign",
+       "3 and 7": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two numbers have the sum 31 and the difference 5.",
+      "a": "18",
+      "no": {
+       "13": "answers-the-other-question",
+       "36": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Adding gives 0 = 9.",
+      "a": "The lines are parallel, no solution.",
+      "no": {
+       "The solution is (0, 9).": "takes-no-solution-as-zero",
+       "It is one line, endlessly many.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Adding gives 0 = 0.",
+      "a": "It is one line, endlessly many.",
+      "no": {
+       "The solution is (0, 0).": "takes-no-solution-as-zero",
+       "The lines are parallel, no solution.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Adding gives 5y = 0.",
+      "a": "y is 0, now find x.",
+      "no": {
+       "There is no solution.": "takes-no-solution-as-zero",
+       "There are endlessly many.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2x − 3y = 4\n4x − 6y = 9",
+      "a": "none",
+      "no": {
+       "one": "may-be-guessing",
+       "endlessly many": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2x − 3y = 4\n6x − 9y = 12",
+      "a": "endlessly many",
+      "no": {
+       "none": "mixes-up-none-and-all",
+       "one": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "2x − 3y = 4\n2x + 3y = 4",
+      "a": "one",
+      "no": {
+       "none": "mixes-up-none-and-all",
+       "endlessly many": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "To solve a system you add its two equations.",
+      "a": "You add equal amounts to both sides.",
+      "no": {
+       "The letters are the same in both.": "may-be-guessing",
+       "Two lines always have a sum.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Zoe adds x + y = 6 and x − y = 2 and gets 2x = 8.",
+      "a": "the crossing point",
+      "no": {
+       "the slope": "may-be-guessing",
+       "nothing": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "3 apples and 2 pears cost 7 dollars. 3 apples and 5 pears cost 13 dollars.",
+      "a": "6 dollars",
+      "no": {
+       "20 dollars": "adds-instead-of-subtracting",
+       "2 dollars": "answers-the-other-question"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "3 apples and 2 pears cost 7 dollars. 3 apples and 5 pears cost 13 dollars.",
+      "a": "1 dollar",
+      "no": {
+       "2 dollars": "answers-the-other-question",
+       "3 dollars": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "2 pens and 1 pad cost 5 dollars. 1 pen and 2 pads cost 7 dollars.",
+      "a": "4 dollars",
+      "no": {
+       "12 dollars": "stops-one-step-early",
+       "6 dollars": "halves-instead"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A boat goes 14 miles an hour with the stream and 8 against it.",
+      "a": "3 miles an hour",
+      "no": {
+       "6 miles an hour": "stops-one-step-early",
+       "11 miles an hour": "answers-the-other-question"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "5x + 2y = 9\n3x + 2y = 7",
+      "a": "1 and 2",
+      "no": {
+       "2 and 1": "swaps-x-and-y",
+       "2 and −0.5": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "x = 3 was found for 2x + y = 10 and 5x − y = 11.",
+      "a": "find y and test the pair in both",
+      "no": {
+       "nothing, x = 3 is the solution": "stops-after-one-letter",
+       "find y and test it in one": "checks-one-equation-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Max clears x. Ina clears y in the same system.",
+      "a": "the same pair",
+      "no": {
+       "two different pairs": "does-not-test-the-claim",
+       "x and y changed around": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "y = 3x − 5\n2x + y = 10",
+      "a": "put 3x − 5 in for y",
+      "no": {
+       "multiply both, then add": "takes-the-long-way",
+       "draw both and read it off": "trusts-the-drawing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 2x + y = 9 and 2x − 3y = 1\nLine 2: subtract: −2y = 8\nLine 3: y = −4",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: x + 3y = 7 and 2x − y = 0\nLine 2: second times 3: 6x − 3y = 0\nLine 3: add: 7x = 7, x = 1, y = 2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: 3x + y = 5 and x − 2y = 4\nLine 2: first times 2: 6x + 2y = 5\nLine 3: add: 7x = 9",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: 4x + 3y = 10 and 4x + y = 6\nLine 2: subtract: 2y = 4, y = 2\nLine 3: 4x + 2 = 6, x = 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "ax + 2y = 8\n3x − 2y = 4\nAdding them gives 5x = 12.",
+      "a": "2",
+      "no": {
+       "5": "stops-one-step-early",
+       "8": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "x + y = 4\nx + y = k",
+      "a": "only k = 4",
+      "no": {
+       "every k": "does-not-test-the-claim",
+       "every k except 4": "mixes-up-none-and-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "compare-two-orders",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 apples and 2 pears cost 13 dollars",
+      "b": "3 apples and 4 pears cost 17 dollars",
+      "p": "apple",
+      "q": "pear",
+      "d": "2 pears for 4 dollars",
+      "k": "pear",
+      "m": "2",
+      "o": "3"
+     },
+     {
+      "a": "2 pens and 1 pad cost 7 dollars",
+      "b": "5 pens and 1 pad cost 13 dollars",
+      "p": "pen",
+      "q": "pad",
+      "d": "3 pens for 6 dollars",
+      "k": "pen",
+      "m": "2",
+      "o": "3"
+     },
+     {
+      "a": "1 cake and 4 teas cost 17 dollars",
+      "b": "1 cake and 6 teas cost 23 dollars",
+      "p": "cake",
+      "q": "tea",
+      "d": "2 teas for 6 dollars",
+      "k": "tea",
+      "m": "3",
+      "o": "5"
+     },
+     {
+      "a": "4 cards and 3 stamps cost 22 dollars",
+      "b": "2 cards and 3 stamps cost 14 dollars",
+      "p": "card",
+      "q": "stamp",
+      "d": "2 cards for 8 dollars",
+      "k": "card",
+      "m": "4",
+      "o": "2"
+     },
+     {
+      "a": "2 plums and 5 kiwis cost 19 dollars",
+      "b": "2 plums and 3 kiwis cost 13 dollars",
+      "p": "plum",
+      "q": "kiwi",
+      "d": "2 kiwis for 6 dollars",
+      "k": "kiwi",
+      "m": "3",
+      "o": "2"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; two kinds of small things to lay, such as coins and buttons",
+   "setup": "order one: {a}; order two: {b}",
+   "ask": "lay order one in a row and order two below it, one coin for each {p} and one button for each {q} | take away pairs that are in both rows; what is left, and what does it cost? ({d}) | so one {k} costs {m} dollars | put this back into order one and find the price of the other: {o} dollars | test both prices in both orders | now write two equations with x for one {p} and y for one {q}, and show each step beside your drawing | change one number so that no price fits both orders",
+   "watch": [
+    {
+     "see": "the prices fit one order only",
+     "means": "the test in the second order was skipped, or a pair was miscounted",
+     "next": "lay both rows again"
+    },
+    {
+     "see": "the difference is wrong",
+     "means": "only one kind was taken away",
+     "next": "take equal things from both rows, and their price too"
+    },
+    {
+     "see": "the last task still has a solution",
+     "means": "the rows still differ",
+     "next": "use the same things in both rows and two different totals"
+    },
+    {
+     "see": "all fits",
+     "means": "subtracting equations is comparing two rows",
+     "next": "try orders where no kind has the same number; how many of each order do you need?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a letter that already stands alone": "systems-substitution",
+  "three equations": "later algebra"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination"
+ ],
+ "lines": {
+  "syel.i1": "What is the quickest first step? Tap one. Then tap the check mark.",
+  "syel.i1.why": "+2y and −2y cancel: 8x = 24.",
+  "syel.i2": "What is the quickest first step? Tap one. Then tap the check mark.",
+  "syel.i2.why": "Both have 4x. The difference is 4y = 12.",
+  "syel.i3": "What is a good first step? Tap one. Then tap the check mark.",
+  "syel.i3.why": "Then 3x − 3y = 3, and adding clears y.",
+  "syel.i4": "How do you clear x? Tap one. Then tap the check mark.",
+  "syel.i4.why": "Both then have 6x. Subtract.",
+  "syel.i5": "What is it now? Tap one. Then tap the check mark.",
+  "syel.i5.why": "Every term on both sides.",
+  "syel.i6": "What is it now? Tap one. Then tap the check mark.",
+  "syel.i6.why": "Every sign changes, also on the right.",
+  "syel.i7": "What is left? Tap one. Then tap the check mark.",
+  "syel.i7.why": "2y − (−4y) = 6y.",
+  "syel.i8": "What are x and y? Tap one. Then tap the check mark.",
+  "syel.i8.why": "Add: 2x = 14. Then y = 10 − 7.",
+  "syel.i9": "What is the greater one? Tap one. Then tap the check mark.",
+  "syel.i9.why": "Add: twice the greater one is 36.",
+  "syel.i10": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i10.why": "A false line: no pair fits both.",
+  "syel.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i11.why": "A true line: every point of the line fits both.",
+  "syel.i12": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i12.why": "y = 0 is an ordinary value.",
+  "syel.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i13.why": "Twice the first is 4x − 6y = 8, but the second says 9.",
+  "syel.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i14.why": "The second is three times the first.",
+  "syel.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i15.why": "Adding gives 4x = 8. The pair is (2, 0).",
+  "syel.i16": "Why is that allowed? Tap one. Then tap the check mark.",
+  "syel.i16.why": "If A = B and C = D, then A + C = B + D.",
+  "syel.i17": "What do the lines x + y = 6 and x = 4 share with the old pair? Tap one. Then tap the check mark.",
+  "syel.i17.why": "(4, 2) fits all of them. The step gives new lines through the same point.",
+  "syel.i18": "What do 3 pears cost? Tap one. Then tap the check mark.",
+  "syel.i18.why": "The apples are the same, so the difference comes from 3 pears.",
+  "syel.i19": "What does one apple cost? Tap one. Then tap the check mark.",
+  "syel.i19.why": "A pear is 2 dollars. 7 − 4 = 3 for 3 apples.",
+  "syel.i20": "What do 1 pen and 1 pad cost together? Tap one. Then tap the check mark.",
+  "syel.i20.why": "Add: 3 pens and 3 pads cost 12. A third of it is 4.",
+  "syel.i21": "How fast is the stream? Tap one. Then tap the check mark.",
+  "syel.i21.why": "b + s = 14 and b − s = 8. The difference is 2s = 6.",
+  "syel.i22": "What are x and y? Tap one. Then tap the check mark.",
+  "syel.i22.why": "Subtract: 2x = 2. Then 5 + 2y = 9.",
+  "syel.i23": "What is left to do? Tap one. Then tap the check mark.",
+  "syel.i23.why": "y = 4: 6 + 4 = 10 and 15 − 4 = 11.",
+  "syel.i24": "What do they get in the end? Tap one. Then tap the check mark.",
+  "syel.i24.why": "There is one crossing point. The road to it does not matter.",
+  "syel.i25": "Which way is shortest? Tap one. Then tap the check mark.",
+  "syel.i25.why": "y already stands alone. x = 3, y = 4.",
+  "syel.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i26.why": "y − (−3y) = 4y, so 4y = 8 and y = 2.",
+  "syel.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i27.why": "3 · 0 is 0. The pair fits: 1 + 6 = 7 and 2 − 2 = 0.",
+  "syel.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i28.why": "The right side is doubled too: 10. Then 7x = 14 and x = 2.",
+  "syel.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i29.why": "4x = 4, so x = 1.",
+  "syel.i30": "What is a? Tap one. Then tap the check mark.",
+  "syel.i30.why": "a + 3 = 5.",
+  "syel.i31": "For which k is there a solution? Tap one. Then tap the check mark.",
+  "syel.i31.why": "Then both are one line. Any other k gives parallel lines."
+ }
+}

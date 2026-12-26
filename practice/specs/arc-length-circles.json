@@ -1,0 +1,838 @@
+{
+ "topic": "arc-length-circles",
+ "learner": "self",
+ "understand": {
+  "part": "arc length = (angle/360) × 2πr: the part of the circle that the angle tells, times the whole way around",
+  "two": "degrees tell which part of the circle, the length tells how far",
+  "scale": "twice the angle or twice the radius gives twice the length",
+  "back": "from the length one finds the part, and from the part the angle or the radius",
+  "one": "an arc as long as the radius has about 57°, on every circle"
+ },
+ "can": {
+  "arc": {
+   "claim": "produce",
+   "does": "finds arc lengths"
+  },
+  "border": {
+   "claim": "transfer",
+   "does": "compares an arc with its radius"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds angle, radius or way in new situations, finds slips"
+  },
+  "string": {
+   "claim": "explain",
+   "does": "lays a string of one radius along circles and explains the equal angle"
+  }
+ },
+ "errors": {
+  "mixes-up-short-and-long-by-the-degrees": {
+   "looks": "goes by the size of the circle",
+   "suggests": "the angle decides whether the arc is longer than the radius: about 57° is the border",
+   "next": "which part of a circle is it?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "mixes-up-degrees-and-length": {
+   "looks": "takes degrees for a length, or the other way around",
+   "suggests": "degrees tell which part of the circle, a length tells how far",
+   "next": "is the question “which part” or “how far”?"
+  },
+  "thinks-equal-angles-mean-equal-lengths": {
+   "looks": "takes arcs or slices of equal angle as equally large",
+   "suggests": "the radius counts too",
+   "next": "what part of which circle is it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "takes-a-close-value-for-exact": {
+   "looks": "takes a rounded value for the exact one",
+   "suggests": "a root that does not come out even stays a root",
+   "next": "square it: do you get the number back?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "along-the-curve",
+   "can": "arc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "arc"
+    ]
+   }
+  },
+  {
+   "id": "longer-than-the-radius",
+   "can": "border",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "less": "shorter than the radius",
+     "more": "longer than the radius",
+     "open": "cannot be decided"
+    },
+    "ask": "rad",
+    "items": [
+     {
+      "g": "less",
+      "t": "a 30° arc, radius 4 cm",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "less",
+      "t": "a 30° arc, radius 40 cm",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "less",
+      "t": "a 45° arc of any circle",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "less",
+      "t": "an arc of 50°, radius not given",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "less",
+      "t": "an arc of 5 cm, radius 6 cm",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "less",
+      "t": "the arc of one of 8 equal pizza slices",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "less",
+      "t": "one tenth of the way around a circle",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "less",
+      "t": "an arc of 9 cm on a circle 20 cm across",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "less",
+      "t": "the way of a clock hand’s tip in 5 minutes, for the minute hand",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "less",
+      "t": "an arc of 2π cm, radius 9 cm",
+      "e": {
+       "more": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "more",
+      "t": "a 60° arc, radius 4 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "more",
+      "t": "a 90° arc, radius 40 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "more",
+      "t": "a 60° arc of any circle",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "more",
+      "t": "a half circle, radius not given",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "more",
+      "t": "an arc of 7 cm, radius 6 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "more",
+      "t": "the arc of one of 5 equal pizza slices",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "more",
+      "t": "one sixth of the way around a circle",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "more",
+      "t": "an arc of 9 cm on a circle 16 cm across",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "more",
+      "t": "the way of a clock hand’s tip in 15 minutes, for the minute hand",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "more",
+      "t": "an arc of 3π cm, radius 9 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "open": "thinks-nothing-can-be-known"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "open",
+      "t": "an arc of 10 cm, nothing else",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "open",
+      "t": "radius 5 cm, no angle and no length given",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "open",
+      "t": "an arc of less than 90°, radius 7 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "open",
+      "t": "an arc longer than 4 cm, radius 6 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "open",
+      "t": "an arc of a circle that is 30 cm around",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "open",
+      "t": "an arc of between 40° and 70°",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "open",
+      "t": "a minor arc, radius 3 cm",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "open",
+      "t": "the crust of a slice from a pizza 30 cm across",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "open",
+      "t": "two arcs together make 120°; one of the two",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "open",
+      "t": "an arc of 8 cm; the circle is at least 10 cm across",
+      "e": {
+       "less": "mixes-up-short-and-long-by-the-degrees",
+       "more": "mixes-up-short-and-long-by-the-degrees"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-around",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "arcl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Radius 12 cm, central angle 60°",
+      "a": "4π cm",
+      "no": {
+       "24π cm": "mixes-up-area-and-circumference",
+       "8π cm": "uses-half-a-turn-as-the-whole"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Radius 10 cm, central angle 45°",
+      "a": "2.5π cm",
+      "no": {
+       "5π cm": "takes-the-diameter-for-the-radius",
+       "12.5π cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An arc is 6π cm long. The radius is 12 cm.",
+      "a": "90°",
+      "no": {
+       "45°": "uses-half-a-turn-as-the-whole",
+       "15°": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An arc of 40° is 4π cm long.",
+      "a": "18 cm",
+      "no": {
+       "6 cm": "mixes-up-area-and-circumference",
+       "9 cm": "uses-half-a-turn-as-the-whole"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An arc of 72° is 5 cm long.",
+      "a": "25 cm",
+      "no": {
+       "12.5 cm": "uses-half-a-turn-as-the-whole",
+       "360 cm": "mixes-up-degrees-and-length"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two runners run the same 180° bend. One is 36 m from the center, the other 37 m.",
+      "a": "3.1 m",
+      "no": {
+       "1 m": "thinks-equal-angles-mean-equal-lengths",
+       "6.3 m": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A swing hangs on 3 m chains. It swings through 60° from one end to the other.",
+      "a": "π m",
+      "no": {
+       "1.5π m": "mixes-up-area-and-circumference",
+       "6π m": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The minute hand of a clock is 15 cm long.",
+      "a": "10π cm",
+      "no": {
+       "30π cm": "takes-the-whole-circle",
+       "75π cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A bicycle wheel has a radius of 35 cm. It turns through 90°.",
+      "a": "55 cm",
+      "no": {
+       "90 cm": "mixes-up-degrees-and-length",
+       "220 cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A cord runs over a wheel with a radius of 5 cm. The wheel turns 180°.",
+      "a": "15.7 cm",
+      "no": {
+       "31.4 cm": "takes-the-whole-circle",
+       "78.5 cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The central angle is made 3 times as large. The radius stays.",
+      "a": "It is 3 times as long.",
+      "no": {
+       "It stays the same.": "may-be-guessing",
+       "It is 9 times as long.": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The radius is doubled, and the angle is halved.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "may-be-guessing",
+       "It is halved.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Arc P: 30° with radius 12 cm. Arc Q: 60° with radius 6 cm.",
+      "a": "neither, both are 2π cm",
+      "no": {
+       "arc P, its circle is larger": "goes-by-the-look",
+       "arc Q, its angle is larger": "mixes-up-degrees-and-length"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Arc P: 80° with radius 9 cm. Arc Q: 50° with radius 18 cm.",
+      "a": "arc Q, 5π to 4π",
+      "no": {
+       "arc P, 80 to 50": "mixes-up-degrees-and-length",
+       "arc Q, 45π to 18π": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two places on the same north-south line are 1/50 of a full circle around the Earth apart. The way is 800 km, a rounded number.",
+      "a": "40,000 km",
+      "no": {
+       "20,000 km": "uses-half-a-turn-as-the-whole",
+       "16,000 km": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A door 1 m wide opens through 120°.",
+      "a": "2/3 π m",
+      "no": {
+       "1/3 π m": "takes-the-radius-for-the-diameter",
+       "2π m": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A slice of pizza has a crust of 12 cm. The pizza has 8 equal slices.",
+      "a": "96 cm",
+      "no": {
+       "48 cm": "uses-half-a-turn-as-the-whole",
+       "20 cm": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A slice has a radius of 6 cm and an angle of 60°.",
+      "a": "2π + 12 cm",
+      "no": {
+       "2π cm": "counts-one-part-only",
+       "2π + 6 cm": "counts-one-part-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A round track is 400 m around. You run an arc of 126°.",
+      "a": "140 m",
+      "no": {
+       "126 m": "mixes-up-degrees-and-length",
+       "35 m": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The arc length is 10 cm and the radius 10 cm.",
+      "a": "57°",
+      "no": {
+       "60°": "takes-a-close-value-for-exact",
+       "36°": "mixes-up-degrees-and-length"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The formula (angle/360) × 2πr",
+      "a": "which part of the circle it is",
+      "no": {
+       "how long the way around is": "mixes-up-degrees-and-length",
+       "how large the circle is": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The formula (angle/360) × 2πr",
+      "a": "180°",
+      "no": {
+       "90°": "may-be-guessing",
+       "360°": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“This arc is 50° long.”",
+      "a": "Degrees do not measure a length.",
+      "no": {
+       "No arc can have exactly 50 degrees.": "may-be-guessing",
+       "It must say how wide the angle is.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A circle has a radius of 7 cm. A chord joins the ends of a 60° arc.",
+      "a": "The arc is longer.",
+      "no": {
+       "Both are 7 cm.": "mixes-up-degrees-and-length",
+       "The chord is longer.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: r = 9, angle 80°\nLine 2: 80/360 = 2/9\nLine 3: 2πr = 18π\nLine 4: the arc is 18π ÷ 2/9 = 81π",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: r = 6, angle 90°\nLine 2: 90/360 = 1/4\nLine 3: the way around: π × 6² = 36π\nLine 4: the arc is 9π",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: d = 20, angle 36°\nLine 2: 36/360 = 1/10\nLine 3: the way around: 2 × π × 20 = 40π\nLine 4: the arc is 4π",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: the arc is 3π, the radius 9\nLine 2: the way around is 18π\nLine 3: 3π ÷ 18π = 1/6\nLine 4: the angle is 180 ÷ 6 = 30°",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An arc is exactly 7π cm long. Someone writes 21.98 cm.",
+      "a": "21.98 is a rounded value.",
+      "no": {
+       "21.98 is more exact.": "takes-a-close-value-for-exact",
+       "7π is not a length.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A curved garden bed is an arc of 150° with a radius of 6 m. Border stones are 50 cm long.",
+      "a": "32",
+      "no": {
+       "16": "takes-the-radius-for-the-diameter",
+       "76": "takes-the-whole-circle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-radius-of-string",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "5",
+      "s": "8",
+      "a": "5.2",
+      "b": "7.9"
+     },
+     {
+      "r": "4",
+      "s": "7",
+      "a": "4.2",
+      "b": "6.3"
+     },
+     {
+      "r": "6",
+      "s": "9",
+      "a": "6.3",
+      "b": "9.4"
+     },
+     {
+      "r": "5",
+      "s": "9",
+      "a": "5.2",
+      "b": "7.9"
+     }
+    ]
+   },
+   "materials": "paper, a compass, a ruler, a protractor, thin string or thread, round-tip scissors",
+   "setup": "draw two circles around the same center, with radius {r} cm and {s} cm; draw one radius to the outer circle",
+   "ask": "cut a string as long as the small radius; lay it along the small circle, from the radius on; mark its end and measure the central angle | bet: with a string of the large radius on the large circle, will the angle be larger? test it (both about 57°) | how many such strings go around a circle? (a little over 6: 2 × 3.14 = 6.28) | draw 60° and 90° in the small circle; calculate both arcs with π ≈ 3.14 (about {a} cm and {b} cm) and check with the string | explain without a formula why the angle was the same on both circles",
+   "watch": [
+    {
+     "see": "the string gives 53° to 61°:",
+     "means": "a string slips on a curve, a few degrees are normal",
+     "next": "stand a thicker thread on the line, lay it bit by bit"
+    },
+    {
+     "see": "60° was expected:",
+     "means": "a straight stick of one radius reaches 60°; the string follows the curve and gets less far",
+     "next": "lay a stick and a string side by side"
+    },
+    {
+     "see": "the larger circle was expected to give a larger angle:",
+     "means": "the string grew just as much as the circle",
+     "next": "which part of the way around is each string?"
+    },
+    {
+     "see": "the angle and its reason are clear:",
+     "means": "you have met the idea behind radians, another unit for angles",
+     "next": "how many degrees has an arc of two radii?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish; put the string away, not around a neck"
+  }
+ ],
+ "left_out": {
+  "angle or radius from the arc length with fresh numbers": "no generator form; the list has five",
+  "minor and major arc, degrees of arcs": "central-angles-and-arcs",
+  "radians": "a later topic; the card only meets the idea"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Circular_arc (from memory; used by the sister page)",
+  "https://en.wikipedia.org/wiki/Inscribed_angle"
+ ],
+ "lines": {
+  "rad": "Compare the length of the arc with the radius of its circle. What is true? Tap one. Then tap the check mark.",
+  "rad.less": "The arc is under 57°, so it is shorter than the radius.",
+  "rad.more": "The arc is over 58°, so it is longer than the radius.",
+  "rad.open": "The arc could be shorter or longer. A second fact is missing.",
+  "rad.w1": "(30/360) × 2 × 3.14 × 4 is about 2.1 cm.",
+  "rad.w2": "It is about 21 cm. The size of the circle does not matter here.",
+  "rad.w3": "An eighth of the way around is about 0.79 radii.",
+  "rad.w4": "(50/360) × 2 × 3.14 is about 0.87, on every circle.",
+  "rad.w6": "Each slice has 45°, so its crust is about 0.79 radii long.",
+  "rad.w7": "2 × 3.14 ÷ 10 is about 0.63 radii.",
+  "rad.w8": "The radius is 10 cm.",
+  "rad.w9": "It turns 30°, and that is about half the length of the hand.",
+  "rad.w10": "2π is about 6.3.",
+  "rad.w11": "(60/360) × 2 × 3.14 × 4 is about 4.2 cm.",
+  "rad.w12": "A quarter of the way around is about 1.57 radii.",
+  "rad.w13": "The chord is as long as the radius, and the arc is longer than its chord.",
+  "rad.w14": "It is about 3.14 radii long.",
+  "rad.w16": "Each slice has 72°, so its crust is about 1.26 radii long.",
+  "rad.w17": "2 × 3.14 ÷ 6 is about 1.05 radii.",
+  "rad.w18": "The radius is 8 cm.",
+  "rad.w19": "It turns 90°, and that is about 1.57 times the length of the hand.",
+  "rad.w20": "3π is about 9.4.",
+  "rad.w21": "On a small circle it is longer than the radius, on a large one shorter.",
+  "rad.w22": "Every arc from a tiny one up to the whole circle is possible.",
+  "rad.w23": "30° gives a shorter arc, 80° a longer one.",
+  "rad.w24": "5 cm is shorter than the radius, 7 cm longer.",
+  "rad.w25": "The radius is about 4.8 cm, but the arc is not given.",
+  "rad.w26": "40° gives a shorter arc, 70° a longer one.",
+  "rad.w27": "Minor means under 180°, so both are possible.",
+  "rad.w28": "The radius is 15 cm, but nobody tells how wide the slice is.",
+  "rad.w29": "One of them could have 20° or 100°.",
+  "rad.w30": "The radius is at least 5 cm. It could be 6 or 60.",
+  "arcl.i1": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i1.why": "A sixth of 24π.",
+  "arcl.i2": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i2.why": "An eighth of 20π.",
+  "arcl.i3": "How large is its angle? Tap one. Then tap the check mark.",
+  "arcl.i3.why": "The way around is 24π, and 6π is a quarter of it.",
+  "arcl.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "arcl.i4.why": "40° is a ninth. The way around is 36π, so the diameter is 36 and the radius 18.",
+  "arcl.i5": "How far is it around the whole circle? Tap one. Then tap the check mark.",
+  "arcl.i5.why": "72° is a fifth: 5 × 5.",
+  "arcl.i6": "About how much farther does the outer one run? Tap one. Then tap the check mark.",
+  "arcl.i6.why": "Half of 2π × 1 more: π, about 3.1.",
+  "arcl.i7": "How long is the way of the seat, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i7.why": "A sixth of 6π.",
+  "arcl.i8": "How far does its tip go in 20 minutes, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i8.why": "20 minutes are a third of 30π.",
+  "arcl.i9": "About how far does the bicycle roll? Tap one. Then tap the check mark.",
+  "arcl.i9.why": "A quarter of 2 × 3.14 × 35, that is about 55.",
+  "arcl.i10": "About how much cord goes over it? Tap one. Then tap the check mark.",
+  "arcl.i10.why": "Half of 10π, that is 5π.",
+  "arcl.i11": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcl.i11.why": "Three times the part of the same circle.",
+  "arcl.i12": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcl.i12.why": "Twice the way around, but half the part of it.",
+  "arcl.i13": "Which is longer? Tap one. Then tap the check mark.",
+  "arcl.i13.why": "A twelfth of 24π, and a sixth of 12π.",
+  "arcl.i14": "Which arc is longer, and which lengths show it? Tap one. Then tap the check mark.",
+  "arcl.i14.why": "80/360 of 18π is 4π, and 50/360 of 36π is 5π.",
+  "arcl.i15": "How far is it around the Earth by these numbers? Tap one. Then tap the check mark.",
+  "arcl.i15.why": "50 times 800.",
+  "arcl.i16": "How long is the way of its outer edge, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i16.why": "A third of 2π.",
+  "arcl.i17": "How long is the whole crust? Tap one. Then tap the check mark.",
+  "arcl.i17.why": "8 × 12.",
+  "arcl.i18": "How far is it once around the slice, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i18.why": "The arc is 2π, and two radii of 6 cm belong to the border too.",
+  "arcl.i19": "How far do you run? Tap one. Then tap the check mark.",
+  "arcl.i19.why": "126/360 = 0.35, and 0.35 × 400 = 140.",
+  "arcl.i20": "About how large is the angle? Tap one. Then tap the check mark.",
+  "arcl.i20.why": "10 ÷ 62.8 is about 0.159, and that part of 360° is about 57°. A chord of one radius has 60°.",
+  "arcl.i21": "What does angle/360 tell? Tap one. Then tap the check mark.",
+  "arcl.i21.why": "360° is the whole circle, so the fraction is the part.",
+  "arcl.i22": "Which angle gives half of the way around? Tap one. Then tap the check mark.",
+  "arcl.i22.why": "180/360 = 1/2.",
+  "arcl.i23": "What is wrong with this sentence? Tap one. Then tap the check mark.",
+  "arcl.i23.why": "50° is the measure of the arc. A length is in cm or m.",
+  "arcl.i24": "What is true of chord and arc? Tap one. Then tap the check mark.",
+  "arcl.i24.why": "The chord is 7 cm, the straight way. The arc is about 7.3 cm.",
+  "arcl.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i25.why": "Take that part: 2/9 × 18π = 4π. An arc is never longer than the whole circle.",
+  "arcl.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i26.why": "The way around is 2 × π × 6 = 12π, so the arc is 3π.",
+  "arcl.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i27.why": "20 is the diameter. The way around is 20π, the arc 2π.",
+  "arcl.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i28.why": "A sixth of the whole circle: 360 ÷ 6 = 60°.",
+  "arcl.i29": "What is true? Tap one. Then tap the check mark.",
+  "arcl.i29.why": "7 × 3.14 = 21.98, but π does not end after two decimals.",
+  "arcl.i30": "How many stones do you need at least? Tap one. Then tap the check mark.",
+  "arcl.i30.why": "150/360 of 12π is 5π, about 15.7 m. That is 31.4 stones, so buy 32."
+ }
+}

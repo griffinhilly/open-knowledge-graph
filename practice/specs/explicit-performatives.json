@@ -1,0 +1,884 @@
+{
+ "topic": "explicit-performatives",
+ "learner": "self",
+ "understand": {
+  "q": "how can a sentence say openly which act is being done with it?",
+  "form": "explicit performative: “I” or “we,” a verb that names the act, in the present: “I promise,” “We invite you”; “hereby” fits",
+  "without": "most acts are done without the verb: “I will be there” can be a promise, a warning or a prediction",
+  "report": "a verb alone does not do it: “She promised,” “I often promise” only tell about it",
+  "why": "the open form helps where a misunderstanding would be bad: contracts, warnings, rules; in daily life it can sound stiff or harsh",
+  "also": "passive forms work too: “Passengers are warned not to cross the tracks”",
+  "twin": "austin-speech-acts asks what makes such an act come off or go wrong; this page asks how one names it"
+ },
+ "can": {
+  "named": {
+   "claim": "recognize",
+   "does": "tells named, unnamed and merely mentioned acts apart"
+  },
+  "openly": {
+   "claim": "produce",
+   "does": "finds the explicit form for an act"
+  },
+  "verbs": {
+   "claim": "explain",
+   "does": "shows that one sentence can be three acts"
+  },
+  "clear": {
+   "claim": "transfer",
+   "does": "weighs what the open form gains and loses"
+  }
+ },
+ "errors": {
+  "hears-it-named-and-done": {
+   "looks": "says: named and done",
+   "suggests": "the verb for the act is there",
+   "next": "ask: does the speaker do it now, with these words?"
+  },
+  "hears-it-unnamed": {
+   "looks": "says: done but not named",
+   "suggests": "it sounds like everyday talk",
+   "next": "look for a verb such as promise, warn, ask in it"
+  },
+  "hears-only-talk-about-it": {
+   "looks": "says: only talk about it",
+   "suggests": "it sounds like a plain statement",
+   "next": "ask: has anything changed between the two people afterwards?"
+  },
+  "takes-the-wrong-act": {
+   "looks": "takes another act",
+   "suggests": "it has the right form, and it takes up the same words",
+   "next": "ask what the listener has now: a tip, a duty, a permit?"
+  },
+  "only-reports": {
+   "looks": "takes a report",
+   "suggests": "it has to do with the same act",
+   "next": "ask: is it done now, by the speaker?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "named-done-or-both",
+   "can": "named",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "nam",
+    "groups": {
+     "e": "the words name the act, and it is done with them",
+     "i": "an act is done, but no word says which",
+     "r": "an act is named, but it is not done here"
+    },
+    "items": [
+     {
+      "t": "“I promise that I will bring the tent.”",
+      "g": "e",
+      "w": "r1",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I warn you: this branch will not hold.”",
+      "g": "e",
+      "w": "r2",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I apologize for the stain.”",
+      "g": "e",
+      "w": "r3",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“We invite you to our summer party.”",
+      "g": "e",
+      "w": "r4",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I bet you two marbles that the snail turns left.”",
+      "g": "e",
+      "w": "r5",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I order you to leave the ice.”",
+      "g": "e",
+      "w": "r6",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I thank you for the soup.”",
+      "g": "e",
+      "w": "r7",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I hereby cancel my order for ten chairs.”",
+      "g": "e",
+      "w": "r8",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I ask you to be quiet for a moment.”",
+      "g": "e",
+      "w": "r9",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I congratulate you on the new job.”",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I give you my word that nobody has seen it.”",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "i": "hears-it-unnamed",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“I will bring the tent, you can count on me.”",
+      "g": "i",
+      "w": "r12",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“This branch will not hold!” calls Ada up to Tom.",
+      "g": "i",
+      "w": "r13",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“Sorry about the stain.”",
+      "g": "i",
+      "w": "r14",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“You simply must come to our summer party!”",
+      "g": "i",
+      "w": "r15",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“Off the ice, all of you!”",
+      "g": "i",
+      "w": "r16",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“How kind of you to bring soup!”",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“We do not need the ten chairs after all,” he tells the shop.",
+      "g": "i",
+      "w": "r18",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“Could you be quiet for a moment?”",
+      "g": "i",
+      "w": "r19",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“Ten points for the green team!” calls the referee.",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“Done, it is yours for five dollars.”",
+      "g": "i",
+      "w": "r21",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“If I were you, I would take the earlier train.”",
+      "g": "i",
+      "w": "r22",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "r": "hears-only-talk-about-it"
+      }
+     },
+     {
+      "t": "“She promised that she would bring the tent.”",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“I warned you yesterday about this branch.”",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“Did he apologize for the stain?”",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“My parents invite the neighbors every summer.”",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“I never bet.”",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“The captain orders far too much.”",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“One ought to thank the cook.”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“Perhaps I will cancel the chairs tomorrow.”",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“Nobody asked me to be quiet.”",
+      "g": "r",
+      "w": "r31",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“Ina congratulates people only when her mother is watching.”",
+      "g": "r",
+      "w": "r32",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     },
+     {
+      "t": "“It is easy to give one's word.”",
+      "g": "r",
+      "w": "r33",
+      "e": {
+       "e": "hears-it-named-and-done",
+       "i": "hears-it-unnamed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-openly-what-you-do",
+   "can": "openly",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "exp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I will be back at six,” says Mom to the crying little one at the door, and kisses him.",
+      "a": "“I promise you that I will be back at six.”",
+      "no": {
+       "“I order you to be back at six.”": "takes-the-wrong-act",
+       "“I am often back at six.”": "only-reports"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The dog is off the leash,” calls the farmer to the hikers at the gate.",
+      "a": "“I warn you: the dog is off the leash.”",
+      "no": {
+       "“I congratulate you: the dog is off the leash.”": "takes-the-wrong-act",
+       "“I have warned many people of the dog.”": "only-reports"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Would you hold my bag?” asks the man with the baby.",
+      "a": "“I ask you to hold my bag.”",
+      "no": {
+       "“I permit you to hold my bag.”": "takes-the-wrong-act",
+       "“People ask others to hold their bags.”": "only-reports"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“You can have the last plum,” says Kai to his sister, who has been looking at it.",
+      "a": "“I allow you to take the last plum.”",
+      "no": {
+       "“I warn you of the last plum.”": "takes-the-wrong-act",
+       "“I allowed you to take plums last week.”": "only-reports"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“It was my fault,” says Omar and holds out the broken cup.",
+      "a": "“I admit that I broke the cup.”",
+      "no": {
+       "“I promise that I broke the cup.”": "takes-the-wrong-act",
+       "“I once admitted something like that.”": "only-reports"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Try it with less salt,” says the cook to the beginner.",
+      "a": "“I advise you to use less salt.”",
+      "no": {
+       "“I thank you for using less salt.”": "takes-the-wrong-act",
+       "“I am known for good advice.”": "only-reports"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Ten to one that it rains before noon!” says Leo. “Done!” says Ira.",
+      "a": "“I bet you, ten to one, that it rains before noon.”",
+      "no": {
+       "“I forbid the rain before noon.”": "takes-the-wrong-act",
+       "“Leo likes to bet on the weather.”": "only-reports"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“You are off the hook,” says the librarian and tears up the slip with the fine.",
+      "a": "“I release you from the fine.”",
+      "no": {
+       "“I sentence you to pay the fine.”": "takes-the-wrong-act",
+       "“Some people get released from fines.”": "only-reports"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Not in my kitchen,” says Grandma to Ben, who comes in with the wet dog.",
+      "a": "“I forbid you to bring the wet dog in here.”",
+      "no": {
+       "“I apologize for bringing in the wet dog.”": "takes-the-wrong-act",
+       "“Yesterday I forbade it.”": "only-reports"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Then it will be Tuesday,” says the boss after both have looked at their calendars, and he writes it down.",
+      "a": "“I agree to Tuesday.”",
+      "no": {
+       "“I doubt that it will be Tuesday.”": "takes-the-wrong-act",
+       "“We agreed on something once before.”": "only-reports"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Eleven chairs, delivery on Friday, please,” says the woman on the phone to the shop.",
+      "a": "“I order eleven chairs for Friday.”",
+      "no": {
+       "“I return eleven chairs on Friday.”": "takes-the-wrong-act",
+       "“I order chairs now and then.”": "only-reports"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“No, that was not me!” says Finn in front of the painted wall.",
+      "a": "“I deny that I painted the wall.”",
+      "no": {
+       "“I admit that I painted the wall.”": "takes-the-wrong-act",
+       "“He always denies everything.”": "only-reports"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“From today you are Team Comet,” says the coach to the five new players.",
+      "a": "“I name you Team Comet.”",
+      "no": {
+       "“I bet that you are Team Comet.”": "takes-the-wrong-act",
+       "“The team was named by somebody.”": "only-reports"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“What luck that you were there!” says the old man to the girl who has caught his hat.",
+      "a": "“I thank you for catching my hat.”",
+      "no": {
+       "“I ask you to catch my hat.”": "takes-the-wrong-act",
+       "“He thanked her for something.”": "only-reports"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“You did it! First place!” cries Rosa and hugs her cousin.",
+      "a": "“I congratulate you on first place.”",
+      "no": {
+       "“I warn you of first place.”": "takes-the-wrong-act",
+       "“She congratulates everybody.”": "only-reports"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I am out,” says Nia and lays her cards on the table.",
+      "a": "“I resign from this round.”",
+      "no": {
+       "“I invite you to this round.”": "takes-the-wrong-act",
+       "“Some players resign early.”": "only-reports"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Come at four, there will be waffles,” says Lu at the fence.",
+      "a": "“I invite you for waffles at four.”",
+      "no": {
+       "“I blame you for the waffles at four.”": "takes-the-wrong-act",
+       "“Lu invites a lot of people.”": "only-reports"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The meeting starts now,” says the chairwoman and rings the bell.",
+      "a": "“I open the meeting.”",
+      "no": {
+       "“I report that meetings start.”": "only-reports",
+       "“I ask if the meeting starts.”": "takes-the-wrong-act"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“It is a real diamond, you have my word,” says the jeweler.",
+      "a": "“I guarantee that the diamond is real.”",
+      "no": {
+       "“I guess that the diamond is real.”": "takes-the-wrong-act",
+       "“Jewelers guarantee a lot.”": "only-reports"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“You took my pen again!” says Tess to her brother.",
+      "a": "“I accuse you of taking my pen.”",
+      "no": {
+       "“I forgive you for taking my pen.”": "takes-the-wrong-act",
+       "“She accused somebody of something.”": "only-reports"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Forget it, it is all right again,” says Ivo and shakes his friend's hand.",
+      "a": "“I forgive you.”",
+      "no": {
+       "“I accuse you.”": "takes-the-wrong-act",
+       "“I have forgiven people before.”": "only-reports"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Nobody goes swimming until the lifeguard is back,” says the camp leader.",
+      "a": "“I forbid you to swim until the lifeguard is back.”",
+      "no": {
+       "“I advise the lifeguard to come back.”": "takes-the-wrong-act",
+       "“In that camp swimming was forbidden.”": "only-reports"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The red house, second floor, that is where I found it,” says the witness to the judge.",
+      "a": "“I testify that I found it in the red house.”",
+      "no": {
+       "“I wish that I had found it in the red house.”": "takes-the-wrong-act",
+       "“Witnesses testify in court.”": "only-reports"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Please, please let me stay up!” says the little one.",
+      "a": "“I beg you to let me stay up.”",
+      "no": {
+       "“I command you to let me stay up.”": "takes-the-wrong-act",
+       "“He begged for hours.”": "only-reports"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Welcome! Hang your coats here,” says Aunt Jo to the guests at the door.",
+      "a": "“I welcome you.”",
+      "no": {
+       "“I dismiss you.”": "takes-the-wrong-act",
+       "“Guests were welcomed there.”": "only-reports"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“We will not play against a team that cheats,” says the captain to the judges and leaves the field.",
+      "a": "“We protest against this game.”",
+      "no": {
+       "“We apologize for this game.”": "takes-the-wrong-act",
+       "“Teams sometimes protest.”": "only-reports"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Take it, you may keep it,” says Kim and puts the red marble into Leo's hand.",
+      "a": "“I give you the red marble.”",
+      "no": {
+       "“I lend you the red marble.”": "takes-the-wrong-act",
+       "“I once gave somebody a marble.”": "only-reports"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“The part goes to Kim,” says the director after the last audition.",
+      "a": "“I choose Kim for the part.”",
+      "no": {
+       "“I ask Kim for the part.”": "takes-the-wrong-act",
+       "“Directors choose people.”": "only-reports"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I take it back, you are not a coward,” says Max.",
+      "a": "“I withdraw what I said.”",
+      "no": {
+       "“I repeat what I said.”": "takes-the-wrong-act",
+       "“He never withdraws a word.”": "only-reports"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“If you need somebody to water the plants, just ring,” says the neighbor.",
+      "a": "“I offer to water your plants.”",
+      "no": {
+       "“I refuse to water your plants.”": "takes-the-wrong-act",
+       "“I offered it to you in May.”": "only-reports"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-three-verbs",
+   "can": "verbs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“I will be there.”",
+      "x": "I promise ... (to a friend)\nI warn you ... (to somebody who wants to cheat)\nI predict ... (a fan about a concert in ten years)"
+     },
+     {
+      "s": "“You can go now.”",
+      "x": "I permit ...\nI order ...\nI advise ..."
+     },
+     {
+      "s": "“It is ten o'clock.”",
+      "x": "I inform ...\nI ask you to go to bed ...\nI declare the shop open ..."
+     },
+     {
+      "s": "“There is one seat left.”",
+      "x": "I offer ...\nI warn you, be quick ...\nI state ..."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence: {s}",
+   "ask": "the sentence does not say which act it is | invent three scenes in which it is three different acts | write for each the explicit form: “I ... you ...” with the verb that names the act | compare: {x} | put “hereby” into each: does it still sound right? | in which scene would it have been better to say it openly? why? | and when does the open form sound stiff, or even threatening?",
+   "watch": [
+    {
+     "see": "you find only two scenes",
+     "means": "change who is speaking",
+     "next": "let once a judge, once a friend and once a stranger say it"
+    },
+    {
+     "see": "“hereby” sounds silly",
+     "means": "at home it does; the test is only if it makes sense",
+     "next": "imagine it on paper with a stamp"
+    },
+    {
+     "see": "the verb describes how it is said, such as “I whisper”",
+     "means": "then it names no act of the kind meant here",
+     "next": "ask: what does the listener have afterwards: a promise, a permit, a tip?"
+    },
+    {
+     "see": "“I inform you” seems no act to you",
+     "means": "to state something is an act too",
+     "next": "ask: may the listener rely on it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "clear-or-kind",
+   "can": "clear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a sign at a pond: “Thin ice!”",
+      "x": "gain: “We warn you” makes plain that somebody means it\nloss: it takes longer to read"
+     },
+     {
+      "t": "a note to a friend: “I will help you move.”",
+      "x": "gain: “I promise” gives more to hold on to\nloss: it sounds as if doubt had come up"
+     },
+     {
+      "t": "the coach: “You could run a little more.”",
+      "x": "gain: with “I order” or “I advise” one would know whether one has a choice\nloss: “I order” sounds harsh"
+     },
+     {
+      "t": "a shop online: a button that says “Next”",
+      "x": "gain: “I order and will pay” tells people what they are doing\nloss: none for the buyer"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "words that do something: {t}",
+   "ask": "which act is it? write it with the verb that names it | what is gained by saying it openly, and what is lost? | compare: {x} | who has an interest in leaving it unclear? | write a version that is both clear and kind | last: name a place where the explicit form should be a must, and one where nobody wants it; give a reason for each",
+   "watch": [
+    {
+     "see": "the act is not clear to you either",
+     "means": "then the text has a problem",
+     "next": "write the two readings and what each of them asks for"
+    },
+    {
+     "see": "you find the open form always better",
+     "means": "try it at breakfast",
+     "next": "say “I hereby ask you for the jam”"
+    },
+    {
+     "see": "you find the open form always stiff",
+     "means": "think of a contract, a will, a train station",
+     "next": "ask who suffers if it is misunderstood"
+    },
+    {
+     "see": "your kind version is unclear again",
+     "means": "that is the difficulty",
+     "next": "keep the verb and change the rest: “I would like to ask you ...”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why an act fails (wrong person, not meant)": "austin-speech-acts has the game",
+  "duress, weddings and other law": "the old page's claims there are too simple; left out",
+  "whether “I state that ...” is true or false": "contested"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/",
+  "https://plato.stanford.edu/entries/pragmatics/"
+ ],
+ "lines": {
+  "nam": "somebody says this and means it. What is going on?",
+  "nam.e": "I + a verb that names the act + now: an explicit performative",
+  "nam.i": "a promise, a request, a warning without the verb for it",
+  "nam.r": "somebody tells about it, asks about it or thinks of it",
+  "nam.r1": "with “I promise” it is promised and called a promise",
+  "nam.r2": "“I warn” says what it is",
+  "nam.r3": "saying it is apologizing, by name",
+  "nam.r4": "“we” works as well as “I”",
+  "nam.r5": "the bet is offered, and it is called one",
+  "nam.r6": "the order names itself",
+  "nam.r7": "thanks, by name",
+  "nam.r8": "“hereby” underlines: with these very words",
+  "nam.r9": "“I ask” names the request",
+  "nam.r10": "the good wish says what it is",
+  "nam.r11": "“I give my word” is a promise by name",
+  "nam.r12": "a promise, though the word does not occur",
+  "nam.r13": "a warning, and it is not called one",
+  "nam.r14": "an apology, without “I apologize”",
+  "nam.r15": "an invitation in other clothes",
+  "nam.r16": "an order, and the word “order” is missing",
+  "nam.r17": "thanks that are not called thanks",
+  "nam.r18": "he cancels without saying so",
+  "nam.r19": "a request in the form of a question",
+  "nam.r20": "the points are given, and no verb says so",
+  "nam.r21": "a sale without “I sell”",
+  "nam.r22": "advice, and nobody has called it advice",
+  "nam.r23": "about a promise that somebody else once made",
+  "nam.r24": "the warning lies in the past",
+  "nam.r25": "a question about an apology",
+  "nam.r26": "a habit is described",
+  "nam.r27": "about bets, and there is none",
+  "nam.r28": "a complaint about orders",
+  "nam.r29": "says what should be done, and does not do it",
+  "nam.r30": "the plan of an act, not the act",
+  "nam.r31": "about a request that never came",
+  "nam.r32": "tells about Ina",
+  "nam.r33": "a remark about promises",
+  "exp.i1": "Which words would say openly what she is doing?",
+  "exp.i1.why": "he needs something to hold on to: it is a promise",
+  "exp.i2": "How would he say openly what he is doing?",
+  "exp.i2.why": "there is a danger, and they are to know it in time",
+  "exp.i3": "Make the act explicit.",
+  "exp.i3.why": "he would like help; it is no favor to the other",
+  "exp.i4": "What does Kai do, in plain words?",
+  "exp.i4.why": "the plum was his, and he lets her have it",
+  "exp.i5": "Which sentence names his act?",
+  "exp.i5.why": "he owns up to something that is over",
+  "exp.i6": "Say openly what it is.",
+  "exp.i6.why": "the beginner may decide; it is a tip",
+  "exp.i7": "What did Leo do, said openly?",
+  "exp.i7.why": "“Done!” shows that a bet was offered",
+  "exp.i8": "Put the act into words.",
+  "exp.i8.why": "with this the fine is gone",
+  "exp.i9": "How would it sound if she named her act?",
+  "exp.i9.why": "he is not to come in with it",
+  "exp.i10": "What has been done here?",
+  "exp.i10.why": "both have settled on a day",
+  "exp.i11": "Name her act.",
+  "exp.i11.why": "the shop will now send them",
+  "exp.i12": "Which words name what he does?",
+  "exp.i12.why": "he says that it is not so",
+  "exp.i13": "Which sentence makes it explicit?",
+  "exp.i13.why": "The team had no name until now.",
+  "exp.i14": "Say it with the verb for it.",
+  "exp.i14.why": "the help is over, and he is glad of it",
+  "exp.i15": "Which act is it, said openly?",
+  "exp.i15.why": "she shares in the joy",
+  "exp.i16": "What is she doing with it?",
+  "exp.i16.why": "from now on the round goes on without her",
+  "exp.i17": "Which words would name it?",
+  "exp.i17.why": "the other may come and is welcome",
+  "exp.i18": "Make the act explicit.",
+  "exp.i18.why": "with her words and the bell it begins",
+  "exp.i19": "What does he do, said with the verb?",
+  "exp.i19.why": "he answers for it if it is not so",
+  "exp.i20": "Which sentence says openly what she is doing?",
+  "exp.i20.why": "she says that he did wrong",
+  "exp.i21": "Name the act.",
+  "exp.i21.why": "with this the quarrel is laid aside",
+  "exp.i22": "How does it sound with the verb for it?",
+  "exp.i22.why": "the leader may say so, and it holds for all",
+  "exp.i23": "What does the witness do, said openly?",
+  "exp.i23.why": "before a judge this statement counts",
+  "exp.i24": "What is it, by name?",
+  "exp.i24.why": "he can only ask, and he asks hard",
+  "exp.i25": "Which sentence names the first part?",
+  "exp.i25.why": "the guests have just come in",
+  "exp.i26": "Which words name the act?",
+  "exp.i26.why": "the captain wants the judges to know that this is not accepted",
+  "exp.i27": "How would the explicit form sound?",
+  "exp.i27.why": "Leo may keep it, so it is a gift.",
+  "exp.i28": "What did she do, said with a verb?",
+  "exp.i28.why": "from this moment Kim has the part",
+  "exp.i29": "Which verb names it?",
+  "exp.i29.why": "the earlier word is not to count any more",
+  "exp.i30": "Say openly what the neighbor does.",
+  "exp.i30.why": "the other may say yes or no to it"
+ }
+}

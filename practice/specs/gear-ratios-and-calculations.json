@@ -1,0 +1,930 @@
+{
+ "topic": "gear-ratios-and-calculations",
+ "learner": "self",
+ "understand": {
+  "ratio": "gear ratio = teeth of the driven gear ÷ teeth of the driving gear; the driving gear is the one that is turned from outside",
+  "turns": "turns of the driven gear = turns of the driving gear ÷ gear ratio; ratio 3 means one turn for every three",
+  "torque": "turning force (torque) grows as many times as the speed falls; ratio 3: a third of the speed, three times the torque, less a little friction",
+  "below": "a ratio below 1 makes it faster and weaker",
+  "ways": "two gears that mesh turn in opposite ways; each further gear in the row turns the way round again; a chain or belt keeps the way",
+  "idler": "a gear in between (an idler) changes only the way, not the ratio",
+  "train": "pairs one after the other multiply: 3 and then 4 make 12",
+  "power": "gears make no power: torque × speed stays the same, less friction"
+ },
+ "can": {
+  "ratio": {
+   "claim": "produce",
+   "does": "works out ratios, turns and torque from teeth"
+  },
+  "prop": {
+   "claim": "produce",
+   "does": "uses “twice the teeth, half the turns”"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "tells which way and how fast the last gear turns"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses gears for a job"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the error in a worked gear problem"
+  }
+ },
+ "errors": {
+  "turns-ratio-round": {
+   "looks": "divides driving by driven",
+   "suggests": "You may have turned the ratio upside down, or multiplied where you divide.",
+   "next": "Put the driven teeth on top. A ratio above 1 means fewer turns and more torque."
+  },
+  "adds-the-teeth": {
+   "looks": "adds or subtracts teeth",
+   "suggests": "what counts is how many times as many",
+   "next": "divide, do not subtract"
+  },
+  "big-means-fast": {
+   "looks": "gives the big gear more turns",
+   "suggests": "the same number of teeth pass, so the big one needs longer for a round",
+   "next": "which one needs more teeth for a full turn?"
+  },
+  "gets-more-of-both": {
+   "looks": "lets speed and torque grow together",
+   "suggests": "You may be letting speed and torque grow together, or changing only one of them.",
+   "next": "If one is three times as large, the other must be a third."
+  },
+  "counts-the-idler": {
+   "looks": "lets a gear in between change the ratio",
+   "suggests": "it takes in and hands on tooth by tooth",
+   "next": "leave it out and compare first and last"
+  },
+  "adds-the-ratios": {
+   "looks": "adds ratios of a train",
+   "suggests": "the second pair works on what the first one gives",
+   "next": "multiply the pairs"
+  },
+  "misses-the-way": {
+   "looks": "gets the direction wrong",
+   "suggests": "each meeting of teeth turns it round; a chain does not",
+   "next": "draw an arrow on each gear"
+  },
+  "tell-as-slow": {
+   "looks": "puts it under “slower and stronger,” wrongly",
+   "suggests": "that needs more teeth on the driven gear",
+   "next": "which gear is turned from outside, and which has more teeth?"
+  },
+  "tell-as-fast": {
+   "looks": "puts it under “faster and weaker,” wrongly",
+   "suggests": "that needs fewer teeth on the driven gear",
+   "next": "count the teeth of the last gear"
+  },
+  "tell-as-same": {
+   "looks": "puts it under “same speed,” wrongly",
+   "suggests": "first and last gear differ in teeth here",
+   "next": "compare the first and the last gear only"
+  }
+ },
+ "tasks": [
+  {
+   "id": "teeth-turns-torque",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A motor gear with 12 teeth drives a wheel gear with 48 teeth.",
+      "a": "4",
+      "no": {
+       "0.25": "turns-ratio-round",
+       "36": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A gear with 20 teeth drives one with 60 teeth.",
+      "a": "3",
+      "no": {
+       "0.33": "turns-ratio-round",
+       "40": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A gear with 30 teeth drives one with 15 teeth.",
+      "a": "0.5",
+      "no": {
+       "2": "turns-ratio-round",
+       "15": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A gear with 40 teeth drives one with 10 teeth.",
+      "a": "0.25",
+      "no": {
+       "4": "turns-ratio-round",
+       "30": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A gear with 16 teeth drives one with 40 teeth.",
+      "a": "2.5",
+      "no": {
+       "0.4": "turns-ratio-round",
+       "24": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The gear ratio is 3. The driving gear turns 12 times.",
+      "a": "4 times",
+      "no": {
+       "36 times": "turns-ratio-round",
+       "9 times": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The gear ratio is 5. The driving gear turns 100 times a minute.",
+      "a": "20 times",
+      "no": {
+       "500 times": "turns-ratio-round",
+       "95 times": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The gear ratio is 0.5. The driving gear turns 10 times.",
+      "a": "20 times",
+      "no": {
+       "5 times": "turns-ratio-round",
+       "10.5 times": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A gear with 10 teeth drives one with 50 teeth. The small one turns 15 times.",
+      "a": "3 times",
+      "no": {
+       "75 times": "big-means-fast",
+       "15 times": "big-means-fast"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A gear with 24 teeth drives one with 8 teeth. The large one turns twice.",
+      "a": "6 times",
+      "no": {
+       "0.67 times": "big-means-fast",
+       "2 times": "big-means-fast"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The gear ratio is 4. The driving gear has a torque of 2 newton meters. No friction.",
+      "a": "8 newton meters",
+      "no": {
+       "0.5 newton meters": "turns-ratio-round",
+       "2 newton meters": "gets-more-of-both"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The gear ratio is 0.5. The driving gear has a torque of 6 newton meters. No friction.",
+      "a": "3 newton meters",
+      "no": {
+       "12 newton meters": "gets-more-of-both",
+       "6 newton meters": "gets-more-of-both"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A ratio triples the torque. There is no friction.",
+      "a": "It falls to a third",
+      "no": {
+       "It triples as well": "gets-more-of-both",
+       "It stays as it was": "gets-more-of-both"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A gear train makes the wheel turn ten times as fast. No friction.",
+      "a": "It falls to a tenth",
+      "no": {
+       "It grows ten times": "gets-more-of-both",
+       "It stays as it was": "gets-more-of-both"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two pairs of gears, one after the other. The first has ratio 3, the second ratio 4.",
+      "a": "12",
+      "no": {
+       "7": "adds-the-ratios",
+       "1.33": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two pairs, one after the other, with ratios 5 and 2.",
+      "a": "10",
+      "no": {
+       "7": "adds-the-ratios",
+       "2.5": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three pairs, one after the other, each with ratio 2.",
+      "a": "8",
+      "no": {
+       "6": "adds-the-ratios",
+       "0.125": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A motor turns 1,200 times a minute. The train has pairs with ratios 4 and 5.",
+      "a": "60 times",
+      "no": {
+       "133 times": "adds-the-ratios",
+       "24,000 times": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Gears in a row: 10 teeth, 30 teeth, 20 teeth. The first one drives.",
+      "a": "2",
+      "no": {
+       "3": "counts-the-idler",
+       "6": "adds-the-ratios"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Gears in a row: 12 teeth, 40 teeth, 36 teeth. The first one drives.",
+      "a": "3",
+      "no": {
+       "3.33": "counts-the-idler",
+       "0.33": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A motor turns 900 times a minute. The wheel should turn 300 times.",
+      "a": "3",
+      "no": {
+       "0.33": "turns-ratio-round",
+       "600": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The driving gear has 12 teeth. The ratio should be 5.",
+      "a": "60",
+      "no": {
+       "17": "adds-the-teeth",
+       "2.4": "turns-ratio-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The driven gear has 45 teeth. The ratio should be 3.",
+      "a": "15",
+      "no": {
+       "135": "turns-ratio-round",
+       "42": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bike: 44 teeth at the pedals, 11 at the rear wheel, joined by a chain.",
+      "a": "4 times",
+      "no": {
+       "0.25 times": "turns-ratio-round",
+       "33 times": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Bike: 44 teeth at the pedals, 11 at the rear wheel.",
+      "a": "0.25",
+      "no": {
+       "4": "turns-ratio-round",
+       "33": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bike: 28 teeth at the pedals, 28 at the rear wheel.",
+      "a": "once",
+      "no": {
+       "twice": "adds-the-teeth",
+       "28 times": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A gear with 15 teeth turns clockwise and meshes with one of 45 teeth.",
+      "a": "Counterclockwise, three times as slow",
+      "no": {
+       "Clockwise, three times as slow": "misses-the-way",
+       "Counterclockwise, three times as fast": "big-means-fast"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three gears in a row. The first turns clockwise.",
+      "a": "Clockwise",
+      "no": {
+       "Counterclockwise": "misses-the-way",
+       "It cannot turn at all": "counts-the-idler"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two wheels are joined by a belt that is not crossed. The first turns clockwise.",
+      "a": "Clockwise",
+      "no": {
+       "Counterclockwise": "misses-the-way",
+       "First one way, then the other": "misses-the-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The ratio is 4, so the torque should be 20 newton meters. Measured: 18.",
+      "a": "Friction takes a little",
+      "no": {
+       "The ratio is really 18": "adds-the-teeth",
+       "Gears add power as they turn": "gets-more-of-both"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A clock: the minute hand turns 12 times while the hour hand turns once.",
+      "a": "12",
+      "no": {
+       "0.083": "turns-ratio-round",
+       "11": "adds-the-teeth"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Pair 1: 10 teeth drive 40. On the same shaft as the 40 sits a gear with 12 teeth; it drives 36.",
+      "a": "12",
+      "no": {
+       "7": "adds-the-ratios",
+       "3.6": "adds-the-ratios"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twice-the-teeth",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-pair-do",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "s": "it turns slower and stronger",
+     "f": "it turns faster and weaker",
+     "e": "it turns just as fast"
+    },
+    "items": [
+     {
+      "t": "12 teeth drive 36 teeth.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "9 teeth drive 45 teeth.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "20 teeth drive 25 teeth.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "In a row: 10, 50, 30 teeth.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "In a row: 16, 8, 24 teeth.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "A chain runs from 22 teeth to 33 teeth.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Ratio 2.4.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 4 and 0.5.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 1.5 and 2.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The first gear turns 14 times, the last one 7 times.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "f": "tell-as-fast",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "36 teeth drive 12 teeth.",
+      "g": "f",
+      "w": "r11",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "50 teeth drive 10 teeth.",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "25 teeth drive 20 teeth.",
+      "g": "f",
+      "w": "r13",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "In a row: 30, 60, 15 teeth.",
+      "g": "f",
+      "w": "r14",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "In a row: 24, 10, 16 teeth.",
+      "g": "f",
+      "w": "r15",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "A chain runs from 48 teeth to 16 teeth.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Ratio 0.6.",
+      "g": "f",
+      "w": "r17",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 0.5 and 0.8.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 0.25 and 2.",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "The first gear turns 6 times, the last one 18 times.",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "s": "tell-as-slow",
+       "e": "tell-as-same"
+      }
+     },
+     {
+      "t": "18 teeth drive 18 teeth.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "In a row: 20, 40, 20 teeth.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "In a row: 14, 7, 14 teeth.",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "In a row: 32, 12, 20, 32 teeth.",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "A chain runs from 26 teeth to 26 teeth.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "Ratio 1.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 2 and 0.5.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 4 and 0.25.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "Two pairs with the ratios 0.2 and 5.",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     },
+     {
+      "t": "The first gear turns 9 times, the last one 9 times, the other way round.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "s": "tell-as-slow",
+       "f": "tell-as-fast"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gears-for-the-job",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "a motor turns 600 times a minute, a fan for a doll's house should turn 1,200 times",
+      "a": "20 drive 10 (or 40 drive 20, or 60 drive 30): ratio 0.5; half the torque"
+     },
+     {
+      "j": "a motor turns 600 times a minute, a toy crane should turn its drum 100 times",
+      "a": "10 drive 60: ratio 6; six times the torque, less friction"
+     },
+     {
+      "j": "a hand crank makes 60 turns a minute, a mixer should make 180",
+      "a": "30 drive 10 (or 60 drive 20): ratio one third; three times the speed, a third of the torque"
+     },
+     {
+      "j": "a motor with a torque of 2 newton meters should give 8",
+      "a": "10 drive 40 (or 15 drive 60): ratio 4; a quarter of the speed"
+     },
+     {
+      "j": "a sign should turn as fast as the motor, but the other way round",
+      "a": "20 drive 20, or any other equal pair: ratio 1, and gears that mesh turn opposite ways"
+     },
+     {
+      "j": "a motor turns 1,200 times a minute, a display should turn 100 times",
+      "a": "no single pair does it; two pairs: 10 drive 30, then on the same shaft 15 drive 60: 3 × 4 = 12"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you have two gears of each size: 10, 15, 20, 30, 40 and 60 teeth | the job: {j}",
+   "ask": "does it need more speed or more torque? | choose two gears, and say which one drives | reckon ratio, speed and torque | draw both as circles, write the teeth into them, and draw an arrow for the way each one turns | compare one solution: {a} | what does your choice give up?",
+   "watch": [
+    {
+     "see": "you put the big gear on the motor to make it stronger",
+     "means": "that makes it faster and weaker",
+     "next": "the small gear drives when you want torque"
+    },
+    {
+     "see": "you forget the direction",
+     "means": "gears that mesh turn opposite ways",
+     "next": "draw the arrows first"
+    },
+    {
+     "see": "no pair fits",
+     "means": "some jobs need two pairs",
+     "next": "multiply two ratios"
+    }
+   ],
+   "safety": "paper only; nobody turns a real motor, chain or bike wheel with fingers near it"
+  },
+  {
+   "id": "mend-the-gear-sum",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "10 teeth drive 30. Ratio 30 ÷ 10 = 3. The driven gear turns 3 times as fast.",
+      "e": "the ratio is right; the driven gear turns a third as fast"
+     },
+     {
+      "x": "Pairs with ratios 3 and 5. Together 3 + 5 = 8.",
+      "e": "the second pair works on what the first one gives: 3 × 5 = 15"
+     },
+     {
+      "x": "In a row: 10, 40, 20 teeth. 40 ÷ 10 = 4 and 20 ÷ 40 = 0.5, so 4 + 0.5 = 4.5.",
+      "e": "multiply: 4 × 0.5 = 2, the same as 20 ÷ 10"
+     },
+     {
+      "x": "40 teeth drive 10. The speed grows 4 times, so the torque grows 4 times.",
+      "e": "the torque falls to a quarter, for torque × speed stays the same"
+     },
+     {
+      "x": "A gear with 25 teeth drives one with 50. The motor turns 80 times, the wheel 160 times.",
+      "e": "the ratio is 2, so the wheel turns 40 times"
+     },
+     {
+      "x": "Four gears in a row. The first turns clockwise, so the last one does, too.",
+      "e": "each meeting turns it round: clockwise, counter, clockwise, counter"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a worked answer: {x} | one step is wrong",
+   "ask": "find the wrong step and say why it is wrong | write the right one | compare: {e} | check with teeth: do as many teeth pass on both sides? | write a hint for the person, with no number in it",
+   "watch": [
+    {
+     "see": "you find the mistake but only write the right number",
+     "means": "the person learns little from that",
+     "next": "say what the wrong step did"
+    },
+    {
+     "see": "you think that the first line must be wrong",
+     "means": "here it is often right",
+     "next": "check line by line"
+    },
+    {
+     "see": "your check with teeth does not come out even",
+     "means": "teeth × turns must be equal on both sides",
+     "next": "write teeth × turns for each gear"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i1.why": "48 ÷ 12",
+  "num.i2": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i2.why": "60 ÷ 20",
+  "num.i3": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i3.why": "15 ÷ 30; below 1, so it gets faster",
+  "num.i4": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i4.why": "10 ÷ 40",
+  "num.i5": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i5.why": "40 ÷ 16",
+  "num.i6": "How often does the driven gear turn? Tap one. Then tap the check mark.",
+  "num.i6.why": "12 ÷ 3",
+  "num.i7": "How often does the driven gear turn each minute? Tap one. Then tap the check mark.",
+  "num.i7.why": "100 ÷ 5",
+  "num.i8": "How often does the driven gear turn? Tap one. Then tap the check mark.",
+  "num.i8.why": "10 ÷ 0.5",
+  "num.i9": "How often does the large one turn? Tap one. Then tap the check mark.",
+  "num.i9.why": "15 × 10 = 150 teeth pass; 150 ÷ 50",
+  "num.i10": "How often does the small one turn? Tap one. Then tap the check mark.",
+  "num.i10.why": "2 × 24 = 48 teeth pass; 48 ÷ 8",
+  "num.i11": "What torque does the driven gear have? Tap one. Then tap the check mark.",
+  "num.i11.why": "2 × 4, at a quarter of the speed",
+  "num.i12": "What torque does the driven gear have? Tap one. Then tap the check mark.",
+  "num.i12.why": "6 × 0.5; the speed doubles",
+  "num.i13": "What happens to the speed? Tap one. Then tap the check mark.",
+  "num.i13.why": "torque × speed stays the same",
+  "num.i14": "What happens to the torque? Tap one. Then tap the check mark.",
+  "num.i14.why": "the power stays the same",
+  "num.i15": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i15.why": "3 × 4",
+  "num.i16": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i16.why": "5 × 2",
+  "num.i17": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i17.why": "2 × 2 × 2",
+  "num.i18": "How often does the last gear turn each minute? Tap one. Then tap the check mark.",
+  "num.i18.why": "1,200 ÷ 20",
+  "num.i19": "What is the ratio from first to last? Tap one. Then tap the check mark.",
+  "num.i19.why": "20 ÷ 10; the one in the middle does not count",
+  "num.i20": "What is the ratio from first to last? Tap one. Then tap the check mark.",
+  "num.i20.why": "36 ÷ 12",
+  "num.i21": "Which ratio does it need? Tap one. Then tap the check mark.",
+  "num.i21.why": "900 ÷ 300",
+  "num.i22": "How many teeth does the driven gear need? Tap one. Then tap the check mark.",
+  "num.i22.why": "12 × 5",
+  "num.i23": "How many teeth does the driving gear need? Tap one. Then tap the check mark.",
+  "num.i23.why": "45 ÷ 3",
+  "num.i24": "How often does the wheel turn for one turn of the pedals? Tap one. Then tap the check mark.",
+  "num.i24.why": "44 ÷ 11 teeth pass for each round of the wheel",
+  "num.i25": "What is the gear ratio, driven ÷ driving? Tap one. Then tap the check mark.",
+  "num.i25.why": "11 ÷ 44: fast, but hard to push",
+  "num.i26": "How often does the wheel turn for one turn of the pedals? Tap one. Then tap the check mark.",
+  "num.i26.why": "the same number of teeth in front and behind",
+  "num.i27": "What does the second one do? Tap one. Then tap the check mark.",
+  "num.i27.why": "teeth that meet push it the other way round",
+  "num.i28": "Which way does the third one turn? Tap one. Then tap the check mark.",
+  "num.i28.why": "turned round twice is as before",
+  "num.i29": "Which way does the second one turn? Tap one. Then tap the check mark.",
+  "num.i29.why": "the belt runs along the same side",
+  "num.i30": "What explains the gap best? Tap one. Then tap the check mark.",
+  "num.i30.why": "real gears rub, so a little less comes out",
+  "num.i31": "Which ratio leads from the minute hand to the hour hand? Tap one. Then tap the check mark.",
+  "num.i31.why": "twelve turns become one",
+  "num.i32": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i32.why": "40 ÷ 10 = 4 and 36 ÷ 12 = 3; 4 × 3",
+  "way": "The first gear is turned from outside. What does the last gear do, compared with the first? Tap one. Then tap the check mark.",
+  "way.s": "the driven gear has more teeth",
+  "way.f": "the driven gear has fewer teeth",
+  "way.e": "the first and the last gear have as many teeth",
+  "way.r1": "36 ÷ 12 = 3: a third of the speed",
+  "way.r2": "45 ÷ 9 = 5: a fifth of the speed",
+  "way.r3": "25 ÷ 20 = 1.25: a little slower",
+  "way.r4": "30 ÷ 10 = 3; the 50 in the middle does not count",
+  "way.r5": "24 ÷ 16 = 1.5; the 8 in the middle does not count",
+  "way.r6": "33 ÷ 22 = 1.5",
+  "way.r7": "more than 1",
+  "way.r8": "4 × 0.5 = 2",
+  "way.r9": "1.5 × 2 = 3",
+  "way.r10": "half as many turns",
+  "way.r11": "12 ÷ 36 = 0.33: three times the speed",
+  "way.r12": "10 ÷ 50 = 0.2: five times the speed",
+  "way.r13": "20 ÷ 25 = 0.8: a little faster",
+  "way.r14": "15 ÷ 30 = 0.5; the 60 in the middle does not count",
+  "way.r15": "16 ÷ 24 = 0.67; the 10 in the middle does not count",
+  "way.r16": "16 ÷ 48 = 0.33",
+  "way.r17": "less than 1",
+  "way.r18": "0.5 × 0.8 = 0.4",
+  "way.r19": "0.25 × 2 = 0.5",
+  "way.r20": "three times as many turns",
+  "way.r21": "18 ÷ 18 = 1",
+  "way.r22": "20 ÷ 20 = 1; the one in the middle does not count",
+  "way.r23": "14 ÷ 14 = 1; the small one in the middle does not count",
+  "way.r24": "32 ÷ 32 = 1; only first and last count",
+  "way.r25": "26 ÷ 26 = 1",
+  "way.r26": "one turn for one turn",
+  "way.r27": "2 × 0.5 = 1",
+  "way.r28": "4 × 0.25 = 1",
+  "way.r29": "0.2 × 5 = 1",
+  "way.r30": "the way does not change the speed"
+ },
+ "jobs": {
+  "number": "teeth-turns-torque",
+  "find the error": "mend-the-gear-sum",
+  "new place": "gears-for-the-job"
+ },
+ "left_out": {
+  "the first look at gears, a string model and a bike": "gears-and-wheels",
+  "bikes with fingers near the chain": "too dangerous"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gear_train"
+ ]
+}

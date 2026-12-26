@@ -20,53 +20,73 @@ status: validated
 # Moral Constructivism
 
 ## Core Idea
-Constructivism holds that moral truths are constructed from a perspective—like what rational agents would endorse under ideal conditions, or what a reflective community practices and refines. Unlike simple expressivism, it treats moral claims as truth-apt; unlike relativism, it anchors truth in structured rational procedures rather than mere preference. Kantian constructivism grounds morality in the structure of rational agency itself.
+When a fair coin decides who starts, the result is right because the way was fair. Many moral constructivists think of right and wrong a little like that. A rule is right, they say, if people would settle on it after clear thinking in which everybody counts. So right answers are made, but not just as anybody likes. A whole village can be wrong, if its custom could not stand up to such thinking.
 
 ## Questions
 
 ```yaml
-- question: "A constructivist is asked whether slavery was morally wrong in a society where it was widely accepted. Which response best reflects the constructivist position?"
+- question: "In a village everybody finds it normal that newcomers get no water from the well. What does a constructivist say?"
   type: multiple-choice
   options:
-    - "Yes — moral facts exist independently of any society, and slavery violated them"
-    - "No — slavery was accepted there, so it was morally permissible within that context"
-    - "Yes — slavery would not be endorsed by ideally rational, impartially situated agents, so it was wrong regardless of what that society believed"
-    - "We cannot say — constructivism holds that moral claims express attitudes, not facts"
-  answer: 2
-  explanation: "Constructivism grounds moral truth in what ideally rational agents would endorse under ideal conditions (impartiality, full reflection, universalizability) — not in what any actual community happens to believe. This gives constructivism critical purchase over actual practices: if those practices would not survive the constructive procedure (e.g., Rawls' veil of ignorance), they are wrong, regardless of social acceptance. Option A describes moral realism. Option B is moral relativism. Option D is expressivism."
-
-- question: "An expressivist says 'Torture is wrong' expresses an attitude of disapproval but is neither true nor false. How would a constructivist respond?"
-  type: multiple-choice
-  options:
-    - "The expressivist is correct — moral language is attitude-expression all the way down"
-    - "Moral claims are true or false, but their truth is constructed through rational procedures rather than discovered from mind-independent facts"
-    - "Moral claims are false, because there are no moral facts of any kind"
-    - "Moral claims are straightforwardly true or false based on natural facts about wellbeing"
+    - "It is right there, since all in the village agree."
+    - "It is wrong there, if fair thinking that includes the newcomers would reject it."
+    - "Nothing: moral sentences only show feelings."
+    - "It is wrong, and this was written into the world before there were any people."
   answer: 1
-  explanation: "Constructivism holds that moral claims are truth-apt — they can be genuinely correct or incorrect — which is what separates it from expressivism. But unlike moral realism, this truth isn't grounded in mind-independent moral facts. It is grounded in what agents would endorse under ideal rational conditions (consistency, impartiality, universalizability). Option C describes error theory. Option D describes naturalistic moral realism. The constructivist position threads between 'just attitudes' and 'external facts.'"
+  explanation: "For a constructivist it is not custom that counts, but what could be defended to everybody concerned, newcomers included. To call it right because all in the village agree is relativism. That moral sentences only show feelings, or that facts were there before us, are other views."
 
-- question: "Moral constructivism holds that a community's actual moral beliefs determine what is morally true within that community."
+- question: "What does a constructivist say about “one ought to share the water in a drought”?"
+  type: multiple-choice
+  options:
+    - "It can be true, and fair and clear thinking makes it so."
+    - "It is neither true nor false, for it is like a cheer."
+    - "It is untrue, like every moral sentence."
+    - "It is true if it is the custom of the place."
+  answer: 0
+  explanation: "Constructivists believe in right answers. What makes them right is the way of thinking that leads there. The other answers belong to other views: that moral talk is like a cheer, that it always misses, or that custom decides."
+
+- question: "For a constructivist, whatever a group happens to believe is right for that group."
   type: true-false
   answer: false
-  explanation: "This is moral relativism, not constructivism. Constructivism grounds moral truth in what ideally rational agents would endorse under ideal conditions — not in what any particular community actually believes. The constructive procedure (e.g., deliberating behind a veil of ignorance, applying universalizable principles) is more demanding than sociological description. This is why constructivism can criticize a community's practices even from within its own framework: if those practices fail the ideal rational test, they are wrong regardless of current belief."
+  explanation: "That is relativism. A constructivist asks whether the belief would survive fair thinking in which all who are concerned count."
 
-- question: "Moral constructivism preserves the idea that moral claims can be genuinely true or false, unlike expressivism."
+- question: "A fair coin toss makes it right that this team starts. It does not find out who had to start."
   type: true-false
   answer: true
-  explanation: "This is one of constructivism's defining features and what makes it more than a version of expressivism. Expressivists hold that moral claims express attitudes and are not truth-apt. Error theorists hold they are truth-apt but systematically false. Constructivists hold that moral claims are truth-apt — they can be genuinely correct or incorrect — but that their truth is constructed through rational procedures, not discovered from mind-independent moral facts. Moral reasoning is real reasoning, not just persuasion or emoting."
+  explanation: "Before the toss neither team had a claim. This is the picture that helps to understand constructivism: a fair way can make a result right."
 
-- question: "How does moral constructivism differ from both moral realism and moral relativism?"
+- question: "Why would you choose fairer rules if you did not know which place you will have under them?"
   type: short-answer
-  answer: "Against moral realism, constructivism denies that moral facts exist independently of minds and rational procedures — morality is answerable to human reason and circumstances, not to a non-natural moral realm. Against moral relativism, constructivism insists that moral truth is not simply whatever a community happens to believe — the constructive procedure (what ideally rational, impartially situated agents would endorse) provides a standard that actual practices can be judged against and found wanting. The middle position: moral facts are constructed (not discovered), but constructed through a demanding rational process (not arbitrary preference)."
-  explanation: "This threading between realism and relativism is the central philosophical achievement constructivism claims for itself. It keeps moral reasoning from collapsing into either metaphysical extravagance (mysterious non-natural facts) or normative emptiness (anything goes as long as someone endorses it). The challenge every constructivist must meet is specifying the constructive procedure with enough determinacy to yield real moral conclusions without smuggling in prior moral commitments as hidden premises."
+  answer: "You could end up in any place, also in the worst one. So you look for a rule that you could accept from every place."
+  explanation: "John Rawls called this the veil of ignorance. Not knowing your own place keeps you from bending the rule to your own advantage."
 ```
 
 ## Explainer
 
-Your prerequisite on moral anti-realism gave you the landscape of views that deny mind-independent moral facts. **Expressivism** says moral claims express attitudes rather than describe reality; **error theory** says moral claims purport to describe facts but systematically fail because no such facts exist; **relativism** says moral claims are true relative to a community or cultural framework. These positions share a common impulse: skepticism about the existence of objective moral truths "out there" waiting to be discovered. Moral **constructivism** occupies a philosophically distinctive position in this landscape — it shares the anti-realist's rejection of spooky, mind-independent moral facts, but it resists the anti-realist's conclusion that moral claims are therefore merely expressive, false, or relative.
+Here are two ways to settle something.
 
-The key move is the **constructive procedure**: moral facts are not discovered by perceiving a moral realm, but neither are they merely invented or relative to preference. They are *constructed* by a structured rational process that any agent can, in principle, engage in. Different constructivists specify the procedure differently. **Kantian constructivism** (as developed by Christine Korsgaard) grounds morality in the structure of rational agency itself: to be an agent who acts for reasons is to commit yourself to principles that you can endorse as universalizable — applicable to all rational agents in relevantly similar circumstances. Moral requirements emerge not from external moral facts but from what rationality *requires* of you once you take yourself to be an agent at all. **Rawlsian constructivism** specifies a different procedure: moral principles are those that would be chosen by rational agents deliberating from behind a **veil of ignorance** — not knowing their position in society, their talents, or their conception of the good. The principles that emerge from this ideal procedure are the correct principles of justice.
+A jury tries to find out who took a painting. The answer was there before the trial began.
 
-What separates constructivism from simple **relativism** is precisely the structure and demands of the constructive procedure. A naive relativist says "moral facts are whatever a community takes them to be," making morality an empirical matter of sociological description with no critical purchase. A constructivist says something more demanding: moral facts are what would be endorsed under *ideal rational conditions* — conditions of impartiality, full reflection, consistency, and universalizability. This means a community's actual moral practices can be criticized even from within the constructivist framework: if those practices would not survive endorsement by ideally rational, impartially situated agents, they are wrong, regardless of what the community currently believes.
+A fair coin settles which team kicks off. Before the toss there was no answer, and the fair toss makes one.
 
-Constructivism thus threads a careful path. Against moral **realism**, it avoids positing non-natural moral facts that float free of minds and practices; morality is answerable to human reason and human circumstances. Against **error theory**, it preserves the truth-aptness of moral claims; moral statements can be genuinely correct or incorrect. Against **expressivism**, it resists deflating moral discourse into mere attitude-expression; moral reasoning is *reasoning*, not just persuasion or emoting. The central challenge it faces is specifying the constructive procedure in a way that is determinate enough to yield substantive moral conclusions without simply smuggling in prior moral commitments as premises — a tension every constructivist theory must navigate.
+Moral constructivists ask: are right and wrong more like the second way? Constructivism is the view that there are right answers about right and wrong, and that they are made, not found. Constructivists do not mean a coin. In the best-known versions they mean clear thinking in which everybody counts. What makes an answer right is that such thinking leads to it.
+
+Here is one example from start to end.
+
+First, six families share one washing machine and need a rule.
+
+Second, one family proposes: “Whoever comes first may wash.” That suits only them.
+
+Third, here is a trick. Nobody knows which family they will be.
+
+Fourth, perhaps you work at night. Perhaps you have three babies.
+
+Fifth, so you look for a rule that fits every place, such as fixed times that can be swapped.
+
+Sixth, the rule is fair, says the constructivist, because it came about in this way.
+
+The trick comes from John Rawls, who used it for the basic rules of a society. He called it the veil of ignorance: you choose without seeing your own place. Others follow Immanuel Kant and ask: could everybody want this as a rule for all?
+
+“Made” does not mean “made as you like”. A talk with threats, false facts or people left out settles nothing. So a whole village can be mistaken about what is right. This sets the view apart from relativism, where the custom of the place decides.
+
+Then comes the hard question. Who says which way of thinking is fair? Was that made as well, or was it there to be found? Realists, who hold that moral facts are there to be found, press this point. Constructivists answer it in different ways. Some say that the answer depends on what each person already cares about.

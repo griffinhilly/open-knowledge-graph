@@ -1,0 +1,574 @@
+{
+ "topic": "simple-interest",
+ "learner": "self",
+ "understand": {
+  "idea": "interest is a price for using money; simple interest is taken from the start amount only, each year the same",
+  "formula": "I = P × r × t: principal P (the start amount), yearly rate r as a decimal, time t in years",
+  "total": "total = start + interest",
+  "line": "the total grows by equal steps, so the dots lie on a straight line",
+  "other": "compound interest is taken from the start and the interest already added; the yearly amount grows"
+ },
+ "can": {
+  "interest-for-some-years": {
+   "claim": "produce",
+   "does": "finds the simple interest for a number of years"
+  },
+  "back-to-rate-and-start": {
+   "claim": "produce",
+   "does": "finds what percent one number is of another, and the whole from a part: the steps back to the rate and the start amount"
+  },
+  "interest-with-a-reason": {
+   "claim": "transfer",
+   "does": "reads the formula, handles months, tells simple from compound, finds slips"
+  },
+  "two-lines-on-one-graph": {
+   "claim": "explain",
+   "does": "draws simple and compound growth and explains the difference"
+  }
+ },
+ "errors": {
+  "leaves-out-a-part-of-the-year": {
+   "looks": "takes a full year where only a part of it is meant",
+   "suggests": "the rate belongs to a whole year",
+   "next": "which part of a year is it?"
+  },
+  "takes-months-for-years": {
+   "looks": "puts the number of months in for years",
+   "suggests": "t counts years",
+   "next": "divide the months by 12"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "mixes-up-simple-and-compound": {
+   "looks": "takes simple interest for compound interest, or the other way around",
+   "suggests": "only the amount from year to year tells them apart",
+   "next": "are the yearly amounts equal, or do they grow?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "forgets-the-years": {
+   "looks": "leaves the number of years out",
+   "suggests": "the rate is for one year",
+   "next": "how much is it for one year?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "takes-the-total-for-the-interest": {
+   "looks": "takes the money at the end for the interest",
+   "suggests": "the total has the start amount in it",
+   "next": "what was there before?"
+  },
+  "mixes-up-the-letters": {
+   "looks": "mixes up what the letters in the formula stand for",
+   "suggests": "P is the start amount, r the rate, t the time",
+   "next": "write the meaning beside each letter"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "mixes-up-percent-and-points": {
+   "looks": "mixes up percent and percentage points",
+   "suggests": "points are the difference of two percents",
+   "next": "from what to what? then compare with the start"
+  }
+ },
+ "tasks": [
+  {
+   "id": "interest-for-some-years",
+   "can": "interest-for-some-years",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "interest"
+    ]
+   }
+  },
+  {
+   "id": "back-to-rate-and-start",
+   "can": "back-to-rate-and-start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate",
+     "whole"
+    ]
+   }
+  },
+  {
+   "id": "interest-with-a-reason",
+   "can": "interest-with-a-reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sint",
+    "items": [
+     {
+      "id": "i1",
+      "show": "300 dollars at 5% simple interest, for 4 years.",
+      "a": "60 dollars",
+      "no": {
+       "15 dollars": "counts-one-year-only",
+       "360 dollars": "adds-the-start-amount"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "800 dollars at 3% simple interest, for 1 year.",
+      "a": "824 dollars",
+      "no": {
+       "24 dollars": "gives-the-change-only",
+       "803 dollars": "adds-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "600 dollars at 4% simple interest a year.",
+      "a": "12 dollars",
+      "no": {
+       "24 dollars": "leaves-out-a-part-of-the-year",
+       "144 dollars": "takes-months-for-years"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The rate is 6% a year. The time is 9 months.",
+      "a": "0.75",
+      "no": {
+       "9": "takes-months-for-years",
+       "0.9": "takes-months-for-years"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "I = P × r × t, and the rate is 4.5%.",
+      "a": "0.045",
+      "no": {
+       "0.45": "decimal-point-off",
+       "4.5": "multiplies-without-the-hundred"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Line 1: I = 400 × 5 × 2\nLine 2: = 2,000 × 2\nLine 3: = 4,000",
+      "a": "in line 1",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Year 1: 20 dollars. Year 2: 20 dollars. Year 3: 20 dollars.",
+      "a": "simple, the amounts are equal",
+      "no": {
+       "compound, it comes every year": "mixes-up-simple-and-compound",
+       "neither, it would have to grow": "mixes-up-simple-and-compound"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Year 1: 50.00 dollars. Year 2: 52.50 dollars. Year 3: 55.13 dollars.",
+      "a": "the interest earns interest too",
+      "no": {
+       "simple interest over 3 years": "mixes-up-simple-and-compound",
+       "a yearly rate of 50 percent": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Simple interest, the same money and the same rate.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "counts-one-year-only",
+       "It is four times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Both the rate and the time are doubled.",
+      "a": "4 times as much",
+      "no": {
+       "2 times as much": "uses-one-fact-only",
+       "8 times as much": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "2,000 dollars brought 160 dollars of simple interest in 2 years.",
+      "a": "4%",
+      "no": {
+       "8%": "forgets-the-years",
+       "80%": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At 5% simple interest, some money brings 40 dollars a year.",
+      "a": "800 dollars",
+      "no": {
+       "2 dollars": "takes-the-percent-of-the-part",
+       "200 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "500 dollars brought 100 dollars of simple interest at 4% a year.",
+      "a": "5 years",
+      "no": {
+       "4 years": "gives-another-number-from-the-story",
+       "25 years": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Simple interest. The start was 400 dollars. After 5 years there are 480 dollars.",
+      "a": "16 dollars",
+      "no": {
+       "80 dollars": "forgets-the-years",
+       "96 dollars": "takes-the-total-for-the-interest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two accounts start with 1,000 dollars at 5% a year. One has simple interest, one has compound interest.",
+      "a": "the one with compound interest",
+      "no": {
+       "the one with simple interest": "mixes-up-simple-and-compound",
+       "Both hold the same amount.": "mixes-up-simple-and-compound"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two accounts start with 1,000 dollars at 5%. Interest is added once a year, once as simple and once as compound interest.",
+      "a": "Both hold 1,050 dollars.",
+      "no": {
+       "Simple interest has less.": "mixes-up-simple-and-compound",
+       "Simple interest has more.": "mixes-up-simple-and-compound"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You draw the total after 0, 1, 2 and 3 years of simple interest.",
+      "a": "on a straight line",
+      "no": {
+       "on a curve that gets steeper": "mixes-up-simple-and-compound",
+       "on a line that stays level": "counts-one-year-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Total = 250 + 10 × t, where t counts the years.",
+      "a": "the money that was there at the start",
+      "no": {
+       "the interest for one year": "mixes-up-the-letters",
+       "the total after 10 years": "mixes-up-the-letters"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Total = 250 + 10 × t dollars, where t counts the years.",
+      "a": "4%",
+      "no": {
+       "10%": "takes-the-amount-as-the-percent",
+       "25%": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A made-up loan: 1,200 dollars at 7% simple interest for 3 years.",
+      "a": "1,452 dollars",
+      "no": {
+       "252 dollars": "gives-the-change-only",
+       "1,284 dollars": "counts-one-year-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "I = P × r × t",
+      "a": "the money that you start with",
+      "no": {
+       "the interest for one year": "mixes-up-the-letters",
+       "start and interest together": "mixes-up-the-letters"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A sign says: 2% a month, simple interest.",
+      "a": "24%",
+      "no": {
+       "2%": "takes-months-for-years",
+       "12%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A: 100 dollars at 6% for 2 years. B: 200 dollars at 3% for 2 years. Both simple.",
+      "a": "Both bring 12 dollars.",
+      "no": {
+       "A, its rate is higher.": "uses-one-fact-only",
+       "B, it has more money.": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“After 3 years at 5% there is 15% more.”",
+      "a": "simple interest",
+      "no": {
+       "compound interest": "mixes-up-simple-and-compound",
+       "both of them": "mixes-up-simple-and-compound"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“At 10% simple interest, money doubles in 10 years.”",
+      "a": "yes, 10 × 10% is 100%",
+      "no": {
+       "no, it takes 20 years": "may-be-guessing",
+       "no, that is only 10% more": "counts-one-year-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "I = 750 × 0.02 × 4",
+      "a": "750 dollars at 2% for 4 years",
+      "no": {
+       "750 dollars at 20% for 4 years": "decimal-point-off",
+       "750 dollars at 2% for 4 months": "takes-months-for-years"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 900 dollars, 4% a year, 3 months\nLine 2: t = 3\nLine 3: I = 900 × 0.04 × 3\nLine 4: = 108",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: 450 dollars, 6%, 2 years, simple\nLine 2: one year: 450 × 0.06 = 27\nLine 3: two years: 2 × 27 = 54",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Start 700 dollars, 5%\nYear 1: 5% of 700 = 35\nYear 2: 5% of 735 = 36.75",
+      "a": "Year 2 must use 700 again.",
+      "no": {
+       "Year 1 must use 735 as well.": "mixes-up-simple-and-compound",
+       "Each year must add 5 dollars.": "adds-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "3,650 dollars at 2% a year. The year has 365 days.",
+      "a": "about 20 cents",
+      "no": {
+       "73 dollars": "leaves-out-a-part-of-the-year",
+       "2 dollars": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A starts with 100 dollars and adds 8 a year. B starts with 150 dollars and adds 3 a year.",
+      "a": "after 10 years",
+      "no": {
+       "after 5 years": "stops-one-step-early",
+       "They never do.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The rate falls from 4% to 3%. Money and time stay the same.",
+      "a": "It falls by a quarter.",
+      "no": {
+       "It falls by one percent.": "mixes-up-percent-and-points",
+       "It falls by one dollar.": "adds-the-percent-as-an-amount"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lines-on-one-graph",
+   "can": "two-lines-on-one-graph",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "200",
+      "r": "10%",
+      "i": "20",
+      "s": "300",
+      "c": "200, 220, 242, 266.20, 292.82, 322.10"
+     },
+     {
+      "p": "500",
+      "r": "10%",
+      "i": "50",
+      "s": "750",
+      "c": "500, 550, 605, 665.50, 732.05, 805.26"
+     },
+     {
+      "p": "1,000",
+      "r": "5%",
+      "i": "50",
+      "s": "1,250",
+      "c": "1,000, 1,050, 1,102.50, 1,157.63, 1,215.51, 1,276.29"
+     },
+     {
+      "p": "400",
+      "r": "5%",
+      "i": "20",
+      "s": "500",
+      "c": "400, 420, 441, 463.05, 486.20, 510.51"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, two colors, a calculator if you like",
+   "setup": "a made-up account: {p} dollars at {r} a year; you will follow it for 5 years in two ways",
+   "ask": "table 1, simple interest: each year adds {i} dollars; write years 0 to 5 (end: {s}) | table 2, compound interest: each year adds {r} of the money that is there now ({c}, rounded to cents) | draw both rows of dots in one graph, years across, dollars up | which dots lie on a straight line, and why? | write two sentences: what does “simple” mean here, and where do the two rows part?",
+   "watch": [
+    {
+     "see": "both rows are the same after year 2",
+     "means": "the second row still uses the start amount",
+     "next": "take {r} of the new total each year"
+    },
+    {
+     "see": "the two rows are the same after year 1",
+     "means": "that is right; there was no interest yet to earn interest",
+     "next": "compare year 2"
+    },
+    {
+     "see": "the simple dots bend",
+     "means": "one step is not {i}",
+     "next": "check the step from each year to the next"
+    },
+    {
+     "see": "the reason names the same start amount each year",
+     "means": "that is the point of the word simple",
+     "next": "find a formula for the total after t years"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "advice to save or to borrow": "not taught here; the sums only",
+  "months and missing t with fresh numbers": "no form; the list has them"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/6-4-solve-simple-interest-applications",
+  "https://www.capitalone.com/learn-grow/money-management/simple-interest-vs-compound-interest/ (summary only)"
+ ],
+ "lines": {
+  "sint.i1": "How much interest is that? Tap one. Then tap the check mark.",
+  "sint.i1.why": "5% of 300 is 15 for each year, and 4 × 15 = 60.",
+  "sint.i2": "What is in the account at the end? Tap one. Then tap the check mark.",
+  "sint.i2.why": "3% of 800 is 24, and 800 + 24 = 824.",
+  "sint.i3": "How much interest comes in half a year? Tap one. Then tap the check mark.",
+  "sint.i3.why": "6 months are half a year: 600 × 0.04 × 0.5 = 12.",
+  "sint.i4": "Which number goes in for t? Tap one. Then tap the check mark.",
+  "sint.i4.why": "t counts years: 9 ÷ 12 = 0.75.",
+  "sint.i5": "Which number goes in for r? Tap one. Then tap the check mark.",
+  "sint.i5.why": "4.5% is 4.5 ÷ 100 = 0.045.",
+  "sint.i6": "The rate is 5%, the time is 2 years. Where is the first mistake? Tap one. Then tap the check mark.",
+  "sint.i6.why": "5% is 0.05, so 400 × 0.05 × 2 = 40.",
+  "sint.i7": "What kind of interest is this? Tap one. Then tap the check mark.",
+  "sint.i7.why": "Equal amounts each year mean that the start amount is used each time.",
+  "sint.i8": "What do these yearly amounts show? Tap one. Then tap the check mark.",
+  "sint.i8.why": "The yearly amount grows, so it is taken from a growing total.",
+  "sint.i9": "The time doubles. What happens to the interest? Tap one. Then tap the check mark.",
+  "sint.i9.why": "In P × r × t one factor doubles, so the product doubles.",
+  "sint.i10": "How does the simple interest change? Tap one. Then tap the check mark.",
+  "sint.i10.why": "Two factors double: 2 × 2 = 4.",
+  "sint.i11": "What was the yearly rate? Tap one. Then tap the check mark.",
+  "sint.i11.why": "160 ÷ 2 = 80 for each year, and 80 of 2,000 is 4%.",
+  "sint.i12": "How much money is it? Tap one. Then tap the check mark.",
+  "sint.i12.why": "40 is 5% of it: 40 ÷ 0.05 = 800.",
+  "sint.i13": "How long did it take? Tap one. Then tap the check mark.",
+  "sint.i13.why": "4% of 500 is 20 for each year, and 100 ÷ 20 = 5.",
+  "sint.i14": "How much interest came in each year? Tap one. Then tap the check mark.",
+  "sint.i14.why": "480 − 400 = 80, and 80 ÷ 5 = 16.",
+  "sint.i15": "Which one holds more after 10 years? Tap one. Then tap the check mark.",
+  "sint.i15.why": "From year 2 on, compound interest is taken from more than 1,000 dollars.",
+  "sint.i16": "How do the two compare after 1 year? Tap one. Then tap the check mark.",
+  "sint.i16.why": "In the first year both take 5% of 1,000. They part in year 2.",
+  "sint.i17": "How do the dots lie? Tap one. Then tap the check mark.",
+  "sint.i17.why": "Each year adds the same amount, so each step up is equal.",
+  "sint.i18": "What does the 250 stand for? Tap one. Then tap the check mark.",
+  "sint.i18.why": "For t = 0 the total is 250.",
+  "sint.i19": "What is the yearly rate? Tap one. Then tap the check mark.",
+  "sint.i19.why": "10 dollars a year are 10 ÷ 250 = 0.04 of the start.",
+  "sint.i20": "What is paid back in all? Tap one. Then tap the check mark.",
+  "sint.i20.why": "3 × 84 = 252 dollars of interest, and 1,200 + 252 = 1,452.",
+  "sint.i21": "What is the principal? Tap one. Then tap the check mark.",
+  "sint.i21.why": "The principal P is the start amount. Simple interest is always taken from it.",
+  "sint.i22": "How much is that in a year? Tap one. Then tap the check mark.",
+  "sint.i22.why": "A year has 12 months: 12 × 2 = 24.",
+  "sint.i23": "Which one brings more interest? Tap one. Then tap the check mark.",
+  "sint.i23.why": "100 × 0.06 × 2 = 12 and 200 × 0.03 × 2 = 12.",
+  "sint.i24": "For which interest is this exactly right? Tap one. Then tap the check mark.",
+  "sint.i24.why": "3 × 5% of the same start are 15%. Compound interest gives about 15.8%.",
+  "sint.i25": "Is that right? Tap one. Then tap the check mark.",
+  "sint.i25.why": "Interest of 100% of the start is as much as the start itself.",
+  "sint.i26": "Which story fits? Tap one. Then tap the check mark.",
+  "sint.i26.why": "0.02 is 2%, and t counts years.",
+  "sint.i27": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "sint.i27.why": "3 months are 0.25 years: 900 × 0.04 × 0.25 = 9.",
+  "sint.i28": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sint.i28.why": "Both sums are right, and simple interest is the same in both years.",
+  "sint.i29": "This should be simple interest. What must change? Tap one. Then tap the check mark.",
+  "sint.i29.why": "Simple interest never counts the interest already added.",
+  "sint.i30": "How much is the interest for one day? Tap one. Then tap the check mark.",
+  "sint.i30.why": "2% of 3,650 is 73 for the year, and 73 ÷ 365 = 0.20.",
+  "sint.i31": "When do both hold the same? Tap one. Then tap the check mark.",
+  "sint.i31.why": "100 + 10 × 8 = 180 and 150 + 10 × 3 = 180.",
+  "sint.i32": "How does the simple interest change? Tap one. Then tap the check mark.",
+  "sint.i32.why": "Of 4 equal parts 3 are left. That is one quarter less."
+ }
+}

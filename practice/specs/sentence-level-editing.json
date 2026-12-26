@@ -1,0 +1,879 @@
+{
+ "topic": "sentence-level-editing",
+ "learner": "self",
+ "understand": {
+  "last": "this stage comes after the claim, the parts and the order are settled",
+  "one": "one thing at a time: first sense (who is “he”?), then rhythm (long and short), then small mistakes",
+  "refer": "a pronoun must point to one thing only: “When Ada met Mia, she was tired” leaves two people",
+  "choppy": "many short sentences of the same build sound chopped; join two or three with a word that says how they belong together: because, although, until, who, so that",
+  "short": "a short sentence can also be meant: after long ones it stops the reader; so choppy is a whole run, not a single one",
+  "tangle": "a sentence that holds three thoughts is cut in two",
+  "spell": "a spell checker finds words that do not exist; it can miss a real word in the wrong place: “form” for “from”",
+  "ear": "read aloud; at the place where you stumble or read again, something is to be done; for small mistakes read the sentences from the last to the first"
+ },
+ "can": {
+  "trouble": {
+   "claim": "recognize",
+   "does": "names what is wrong with a sentence or a run of sentences"
+  },
+  "combine": {
+   "claim": "transfer",
+   "does": "chooses the version that keeps the meaning and the link"
+  },
+  "passes": {
+   "claim": "produce",
+   "does": "edits a text in three passes"
+  },
+  "join-split": {
+   "claim": "produce",
+   "does": "joins and splits sentences and says what changes"
+  }
+ },
+ "errors": {
+  "sees-a-double-pointer": {
+   "looks": "thinks a word points to two things",
+   "suggests": "there is a pronoun in it",
+   "next": "Put in each name: does only one make sense? Then it is clear."
+  },
+  "sees-chopping": {
+   "looks": "thinks it is a chopped run",
+   "suggests": "the sentences are short",
+   "next": "Is there a run of three or more with the same beginning and build?"
+  },
+  "sees-a-wrong-word": {
+   "looks": "thinks there is a wrong word that spell checking lets through",
+   "suggests": "something seems odd",
+   "next": "Look at each word by itself: does it mean what is needed?"
+  },
+  "changes-the-meaning": {
+   "looks": "takes a version that says something else",
+   "suggests": "it sounds smoother",
+   "next": "Compare with the start: same people, same order, same reason?"
+  },
+  "loses-the-link": {
+   "looks": "takes a version in which the link is missing or wrong",
+   "suggests": "all the facts are there",
+   "next": "Which word says how the two facts belong together? Is it the right one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-trouble",
+   "can": "trouble",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "trouble",
+    "groups": {
+     "r": "A word points to two things",
+     "c": "A chopped run: short sentences, all built alike",
+     "v": "A wrong word that a spell checker may miss"
+    },
+    "items": [
+     {
+      "t": "When Ada met Mia at the station, she was very tired.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The bus came. The bus was full. The bus drove on. We waited.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "We got a letter form the mayor yesterday.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "Tom told Ben that his bike had a flat tire.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "I got up. I ate. I packed. I left. I forgot my key.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The team past the ball to the left.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "The vase fell on the glass table, and it broke.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The hall is old. The hall is cold. The hall is loved. The hall is for sale.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The museum is quite on Mondays, and one can hear the clock.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "The players greeted the fans, and then they sang.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "He has a dog. The dog is big. The dog is shy. The dog likes cheese.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "She has more patience then I have.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "Take the lamp off the shelf and clean it.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "It rained. We stayed in. We played cards. We ate soup. It was fine.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "You can chose between soup and salad.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "My aunt wrote to my teacher after her accident.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The path is steep. The path is wet. The path is short. We took it.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The boxes where stacked up to the ceiling.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "If the children don’t like the carrots, cut them into small pieces.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The shop opens at nine. The shop closes at noon. The shop opens again at two. We came at one.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "Please except our thanks for your help.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "Lea’s sister won the race and Lea lost a shoe; this made her famous.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The film was long. The film was loud. The film was about a snail. I liked it.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "I have never scene so many stars.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "Mr. Osei called his brother because he had lost his key.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "Mira has a plan. Mira has a map. Mira has no money. Mira is going all the same.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The whole class was their when the bell rang.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "The cook handed the waiter the soup, and he spilled it.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The snow is deep. The road is closed. The school is closed. We are glad.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "My brother can sing, but he is to shy.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     },
+     {
+      "t": "The cat followed the dog until it lay down.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "c": "sees-chopping",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "The letter came. I read it. I read it again. I put it away. I took it out.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "v": "sees-a-wrong-word"
+      }
+     },
+     {
+      "t": "He has lead the choir for ten years.",
+      "g": "v",
+      "w": "v11",
+      "e": {
+       "r": "sees-a-double-pointer",
+       "c": "sees-chopping"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-version",
+   "can": "combine",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "version",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The rain stopped. We went out.” (They had waited for it.)",
+      "a": "As soon as the rain stopped, we went out.",
+      "no": {
+       "The rain stopped, we went out, and it was a day.": "loses-the-link",
+       "Although the rain stopped, we went out.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The soup was cold. He ate it all.” (One did not expect it.)",
+      "a": "Although the soup was cold, he ate it all.",
+      "no": {
+       "Because the soup was cold, he ate it all.": "changes-the-meaning",
+       "The soup was cold, he ate all of it, and that was that.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“My aunt has a boat. She built it herself. She sails it on the lake.”",
+      "a": "My aunt sails on the lake in a boat that she built herself.",
+      "no": {
+       "My aunt builds boats on the lake and sails.": "changes-the-meaning",
+       "My aunt has a boat and she built it and she sails it.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The gate is locked. The guard has the key. The guard is at lunch.” (Why can’t we get in?)",
+      "a": "We can’t get in until the guard, who has the key, is back from lunch.",
+      "no": {
+       "We can’t get in because the guard has locked himself in at lunch.": "changes-the-meaning",
+       "The gate is locked and the guard has the key and is at lunch.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Ada met Mia when she came out of the library.” Mia came out.",
+      "a": "When Mia came out of the library, Ada met her.",
+      "no": {
+       "When Ada came out of the library, she met Mia.": "changes-the-meaning",
+       "Ada met Mia; she came out of the library.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Tom told Ben that his bike had a flat tire.” It is Ben’s bike.",
+      "a": "Tom told Ben, “Your bike has a flat tire.”",
+      "no": {
+       "Tom told Ben, “My bike has a flat tire.”": "changes-the-meaning",
+       "Tom told Ben about a flat tire on his bike.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“She did not go because she was angry.” She went, but for another reason.",
+      "a": "She went, but not because she was angry.",
+      "no": {
+       "She was angry, and so she did not go.": "changes-the-meaning",
+       "She did not go, because she was angry.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“We tested the bridge that my brother had built from paper with eleven books and it held until the last one, which was the dictionary.”",
+      "a": "We tested my brother’s paper bridge with eleven books. It held until the last one, the dictionary.",
+      "no": {
+       "We tested my brother’s bridge, built from paper and eleven books. The dictionary held it to the last.": "changes-the-meaning",
+       "We tested the bridge. My brother had built it. It was of paper. We took books. There were eleven. It held.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three long sentences on a storm. Then you want the reader to stop at one fact: the whole house lay awake.",
+      "a": "Nobody slept.",
+      "no": {
+       "It was a night in which, on the whole, few people slept.": "loses-the-link",
+       "Nobody woke.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“She walked quietly up the stairs.” You want to say the same with one verb.",
+      "a": "She crept up the stairs.",
+      "no": {
+       "She raced up the stairs.": "changes-the-meaning",
+       "She moved up the stairs somehow.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“He made a decision about the color.”",
+      "a": "He decided on the color.",
+      "no": {
+       "He discussed the color.": "changes-the-meaning",
+       "He made a color decision about it.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The window was broken.” You know who did it and want to say it.",
+      "a": "My cousin broke the window.",
+      "no": {
+       "The window was broken by somebody.": "loses-the-link",
+       "My cousin mended the window.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The window was broken.” You don’t know who did it.",
+      "a": "Leave it, for the window is what matters here.",
+      "no": {
+       "Write “My cousin broke the window,” because it is stronger.": "changes-the-meaning",
+       "Write “Somebody or something has broken it.”": "loses-the-link"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The writer means: two dollars and no more. This is for a report on money.",
+      "a": "I have only two dollars.",
+      "no": {
+       "I only have two dollars.": "loses-the-link",
+       "Only I have two dollars.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Running to the bus, the rain made my notes wet.”",
+      "a": "The rain is not running: “As I ran to the bus, the rain made my notes wet.”",
+      "no": {
+       "There is a comma too many: “Running to the bus the rain made my notes wet.”": "loses-the-link",
+       "The rain is too late: “After I had run to the bus, it began to rain.”": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The mayor opened the hall. The hall was new. The hall was full.” One sentence, with the opening as the main thing.",
+      "a": "The mayor opened the new hall before a full house.",
+      "no": {
+       "The full mayor opened a new hall.": "changes-the-meaning",
+       "The hall was new, full, and it was opened by the mayor.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You read aloud and run out of breath in the middle of a sentence.",
+      "a": "whether there are two thoughts in it",
+      "no": {
+       "whether all the words are spelled correctly": "loses-the-link",
+       "whether the thought is wrong": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You check for small mistakes and read from the last sentence to the first.",
+      "a": "You see each sentence by itself and don’t slide along with the story.",
+      "no": {
+       "You find out whether the order of the paragraphs is right.": "loses-the-link",
+       "You notice what the text wants to say.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The checker marks nothing in: “We walked threw the door.”",
+      "a": "“Threw” is a real word.",
+      "no": {
+       "The checker only looks at names.": "loses-the-link",
+       "The sentence has no mistake.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“This shows it.” The sentence before has three facts.",
+      "a": "put a noun behind “this,” for example “this delay”",
+      "no": {
+       "put “clearly” before “shows”": "loses-the-link",
+       "put “That” in place of “This”": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Lea has a cat. Lea has a sister. The cat likes the sister.” (Nobody else is liked.)",
+      "a": "Lea’s cat likes only Lea’s sister.",
+      "no": {
+       "Only Lea’s cat likes Lea’s sister.": "changes-the-meaning",
+       "Lea has a cat and a sister, and there is liking.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The dog barked. The baby woke up.” The bark was the reason.",
+      "a": "The dog’s barking woke the baby.",
+      "no": {
+       "The baby’s crying made the dog bark.": "changes-the-meaning",
+       "The dog barked, and the baby was awake, too.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“It was dark. I didn’t see the step. I fell.” Nobody is hurt.",
+      "a": "I didn’t see the step in the dark, so I fell.",
+      "no": {
+       "It was dark, and there was a step, and I fell.": "loses-the-link",
+       "I fell in the dark, so I didn’t see the step.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A paragraph of eight sentences, each with nine to eleven words, each beginning with “The.”",
+      "a": "join two of them and begin one of them in another way",
+      "no": {
+       "exchange each “The” for “This”": "loses-the-link",
+       "cut four of the sentences": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“My uncle, my cousin’s father, who has a van, he is coming at six.”",
+      "a": "My uncle, who has a van, is coming at six.",
+      "no": {
+       "My uncle and my cousin’s father are coming at six with a van.": "changes-the-meaning",
+       "My uncle, he has a van, my cousin’s father, is coming at six.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You have changed a sentence and like it.",
+      "a": "read it together with the sentence before and the one after",
+      "no": {
+       "count its words and write the number down": "loses-the-link",
+       "compare it with a sentence in a book": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“We need chairs, tables and to find a room.”",
+      "a": "We need chairs, tables and a room.",
+      "no": {
+       "We need chairs, tables and finding a room.": "loses-the-link",
+       "We need to find chairs and tables in a room.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“She told her sister that she had won.” The sister won.",
+      "a": "She told her sister, “You have won.”",
+      "no": {
+       "She told her sister, “I have won.”": "changes-the-meaning",
+       "She told her sister that she had really won.": "loses-the-link"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You find eleven things in one sentence that could be better.",
+      "a": "write the thought anew without looking",
+      "no": {
+       "correct the eleven things one by one": "loses-the-link",
+       "leave out the sentence and the thought with it": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I like the book. It is not perfect.”",
+      "a": "Although it is not perfect, I like the book.",
+      "no": {
+       "I do not like the book, for it is not perfect.": "changes-the-meaning",
+       "I like the book, although it is not perfect.": "loses-the-link"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-passes",
+   "can": "passes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a page of your own, a few days old"
+     },
+     {
+      "t": "this draft: “My cousin told my brother that he had to help. He was angry. He took the ladder. He went out. He painted the fence with the new paint which was green because it was cheep and he liked it.”"
+     },
+     {
+      "t": "this draft: “The lamp is in the box. It is old. It is heavy. Take it out and clean it. When you have done this which takes about an hour you can put it on the table it should not be near the edge.”"
+     },
+     {
+      "t": "this draft: “We wanted to see the owl. We were quite. We waited. It got dark. My sister told my mother she was cold. Than it came and it was the biggest owl that any of us had ever scene.”"
+     }
+    ]
+   },
+   "materials": "paper, three colors",
+   "setup": "take {t}",
+   "ask": "pass 1, sense: read aloud; mark each “he,” “she,” “it,” “this” that could mean two things, and mend it | pass 2, rhythm: count the words of each sentence and write the numbers in the margin; join where three short ones of one build stand side by side, cut where one sentence holds three thoughts | pass 3, small mistakes: read from the last sentence to the first, one word at a time | write under it in one sentence for each pass what you found most often | check: cover the old version: is anything missing that was in it?",
+   "watch": [
+    {
+     "see": "in pass 1 you corrected spelling",
+     "means": "the head does everything at once and half of each",
+     "next": "make only a dot and go on"
+    },
+    {
+     "see": "after joining, all sentences are long",
+     "means": "the rhythm is flat again",
+     "next": "leave one short one where it matters"
+    },
+    {
+     "see": "in pass 3 you were reading the story",
+     "means": "then the eye slides along",
+     "next": "put a ruler under the line"
+    },
+    {
+     "see": "you found nothing",
+     "means": "you know the text too well",
+     "next": "wait a day or have the computer read it to you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "join-and-split",
+   "can": "join-split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "“The door was open. Nobody was at home. The radio was on.”",
+      "s": "“My grandfather, who had never been on a ship and who could not swim, bought a ticket because he had won a bet and went on board on a Monday with one small bag.”"
+     },
+     {
+      "j": "“Nora trained every day. She came last. She was happy.”",
+      "s": "“The map that we had found in the attic between two old newspapers from the year in which my mother was born showed a path that no one in the village knew and that ended at our garden.”"
+     },
+     {
+      "j": "“The cook tasted the sauce. He said nothing. He put down the spoon.”",
+      "s": "“When the lights went out during the concert, the singer simply went on without a microphone and the people in the last row, who could hear almost nothing, were quieter than ever before.”"
+     },
+     {
+      "j": "“It is my oldest sweater. It has two holes. I wear it on every trip.”",
+      "s": "“The bus driver, whom everyone knows since he has driven line 4 for thirty years and greets all the dogs by name, will stop on Friday and nobody has a present for him yet.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "to join: {j}; to split: {s}",
+   "ask": "join the first into one sentence in two ways, with different links, for example “although” and “because” or “while” | what does each version claim that the other does not? | split the second into two or three sentences; decide which fact may stand alone at the end | read all versions aloud | write which one you would take for a story and which one for a report, and why | check: is every fact still there?",
+   "watch": [
+    {
+     "see": "your two joined versions differ only in “and”",
+     "means": "“and” says nothing about the link",
+     "next": "try although, until, so that, who"
+    },
+    {
+     "see": "after splitting, everything sounds chopped",
+     "means": "you have cut too much",
+     "next": "join two pieces with “who” or “which”"
+    },
+    {
+     "see": "a fact has disappeared",
+     "means": "it was perhaps not needed",
+     "next": "decide it, and don’t let it happen"
+    },
+    {
+     "see": "a new reason has slipped in",
+     "means": "“because” claims something",
+     "next": "ask whether the old text says it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "wordy sentences": "concision-and-clarity",
+  "the big things first": "global-revision-strategies",
+  "long lists of words that sound alike": "spelling and usage topics"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/editing-and-proofreading/",
+  "all sentences and drafts our own; plain reasoning"
+ ],
+ "lines": {
+  "trouble": "One thing should be edited here. What is it?",
+  "trouble.r": "“he,” “she,” “it,” “they” or “this” could mean two people or things",
+  "trouble.c": "three or more short sentences in a row begin alike and stand side by side without a link",
+  "trouble.v": "the word exists but does not belong here",
+  "trouble.r1": "Ada or Mia?",
+  "trouble.c1": "Four short ones, three with the same beginning.",
+  "trouble.v1": "“From” was meant.",
+  "trouble.r2": "Tom’s bike or Ben’s?",
+  "trouble.c2": "Five times “I” and a verb.",
+  "trouble.v2": "“Passed” was meant.",
+  "trouble.r3": "The vase or the table?",
+  "trouble.c3": "Four times the same beginning; “but” or “although” is missing.",
+  "trouble.v3": "“Quiet” was meant.",
+  "trouble.r4": "The players or the fans?",
+  "trouble.c4": "“He has a big, shy dog who likes cheese” would join them.",
+  "trouble.v4": "“Than” was meant.",
+  "trouble.r5": "The lamp or the shelf?",
+  "trouble.c5": "Five short ones; “because” is missing.",
+  "trouble.v5": "“Choose” was meant.",
+  "trouble.r6": "Whose accident?",
+  "trouble.c6": "Why did they take it? A link would say it.",
+  "trouble.v6": "“Were” was meant.",
+  "trouble.r7": "Of course the carrots are meant, but the sentence allows both.",
+  "trouble.c7": "Three times “the shop” and no “so.”",
+  "trouble.v7": "“Accept” was meant.",
+  "trouble.r8": "The win or the shoe? Lea or her sister?",
+  "trouble.c8": "“Although it was long and loud” would link them.",
+  "trouble.v8": "“Seen” was meant.",
+  "trouble.r9": "Who lost whose key?",
+  "trouble.c9": "“Although” is missing among four sentences of one build.",
+  "trouble.v9": "“There” was meant.",
+  "trouble.r10": "The cook or the waiter?",
+  "trouble.c10": "Four statements in a row and no word on how they belong together.",
+  "trouble.v10": "“Too” was meant.",
+  "trouble.r11": "The cat or the dog?",
+  "trouble.c11": "Five short ones; “and then” and “only to” could join them.",
+  "trouble.v11": "“Led” was meant.",
+  "version.i1": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i1.why": "“As soon as” shows that they had been waiting.",
+  "version.i2": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i2.why": "“Although” says: against expectation.",
+  "version.i3": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i3.why": "The clause with “that” takes in the second sentence. One boat remains one boat.",
+  "version.i4": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i4.why": "“Until” and “who” say how the three facts belong together.",
+  "version.i5": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i5.why": "The name now stands where it is needed.",
+  "version.i6": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i6.why": "In direct speech, “your” points to Ben.",
+  "version.i7": "Which version says just that? Tap one. Then tap the check mark.",
+  "version.i7.why": "The sentence could mean both. The new one can only mean one thing.",
+  "version.i8": "Which cut helps most?",
+  "version.i8.why": "Two thoughts, two sentences: the test and the result. The bridge was not made of books.",
+  "version.i9": "Which sentence does it?",
+  "version.i9.why": "After long sentences, two words weigh a lot.",
+  "version.i10": "Which version says it with one verb? Tap one. Then tap the check mark.",
+  "version.i10.why": "“Crept” holds the quiet. “Raced” has a different speed.",
+  "version.i11": "Which version is shorter and says the same?",
+  "version.i11.why": "The act now stands in the verb.",
+  "version.i12": "Which version says who did it? Tap one. Then tap the check mark.",
+  "version.i12.why": "When the doer matters, put the doer first.",
+  "version.i13": "What do you do with the sentence?",
+  "version.i13.why": "The passive is right when the doer is unknown or does not matter.",
+  "version.i14": "Which version can be read in this one way only? Tap one. Then tap the check mark.",
+  "version.i14.why": "In talk, both are fine. Right before “two dollars,” “only” is clearest.",
+  "version.i15": "What is wrong, and which version mends it?",
+  "version.i15.why": "The opening needs the person who runs.",
+  "version.i16": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i16.why": "The small facts became adjectives and stand where they belong.",
+  "version.i17": "What do you check first?",
+  "version.i17.why": "Breath is a good measure. Where you need it, there may be room for a period.",
+  "version.i18": "What is the use of that?",
+  "version.i18.why": "Reading in the normal direction, the head fills in what should be there.",
+  "version.i19": "Why?",
+  "version.i19.why": "Many checkers look at whether a word exists. Whether it fits, you must see for yourself.",
+  "version.i20": "What do you change?",
+  "version.i20.why": "The noun says which of the three is meant.",
+  "version.i21": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i21.why": "The place of “only” decides who is alone with the liking.",
+  "version.i22": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i22.why": "The reason now sits in the verb “woke.”",
+  "version.i23": "Which version shows the chain best?",
+  "version.i23.why": "“So” stands before what followed, not before what came first.",
+  "version.i24": "What will you try first?",
+  "version.i24.why": "The sameness is the trouble, not the number.",
+  "version.i25": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i25.why": "One person, one “who” clause, one verb. “My cousin’s father” is the same man.",
+  "version.i26": "What do you do before you go on? Tap one. Then tap the check mark.",
+  "version.i26.why": "A sentence can be good alone and still not fit its neighbors.",
+  "version.i27": "Which version puts equal things in equal form?",
+  "version.i27.why": "Three nouns in a row. “In a room” would say something new.",
+  "version.i28": "Which version keeps the meaning and says how the parts belong together?",
+  "version.i28.why": "Now “you” makes clear who won.",
+  "version.i29": "What is a good way to begin?",
+  "version.i29.why": "Sometimes a new sentence is quicker than eleven repairs.",
+  "version.i30": "You want to end on praise. Which version does it?",
+  "version.i30.why": "What stands last stays in the ear."
+ }
+}

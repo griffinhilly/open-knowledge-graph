@@ -1,0 +1,978 @@
+{
+ "topic": "logical-equivalence-intro",
+ "learner": "self",
+ "understand": {
+  "def": "two statements are logically equivalent if they agree in every possible case: both true or both false in each row of the table",
+  "sign": "P ≡ Q; some books write P ⇔ Q",
+  "one": "a single row in which they differ is enough: not equivalent",
+  "use": "equivalent statements may stand for one another; so one can take the one that is easier to read, to check or to prove",
+  "laws": "¬¬P ≡ P; P → Q ≡ ¬Q → ¬P; P → Q ≡ ¬P ∨ Q; De Morgan: ¬(P ∧ Q) ≡ ¬P ∨ ¬Q and ¬(P ∨ Q) ≡ ¬P ∧ ¬Q",
+  "words": "in daily talk two such sentences can still sound different, or stress something else"
+ },
+ "can": {
+  "words": {
+   "claim": "explain",
+   "does": "finds the sentence that agrees in every case"
+  },
+  "columns": {
+   "claim": "recognize",
+   "does": "compares the last columns of two expressions"
+  },
+  "rewrite": {
+   "claim": "transfer",
+   "does": "rewrites a clumsy rule and shows that the new one says the same"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "proves an equivalence step by step and checks it with a table"
+  }
+ },
+ "errors": {
+  "keeps-the-and": {
+   "looks": "turns “not both” into “neither,” or “neither” into “not both”",
+   "suggests": "the “not” goes in, but “and” and “or” stay",
+   "next": "ask: what does it take to break the sentence?"
+  },
+  "turns-round": {
+   "looks": "reads the if-sentence backward",
+   "suggests": "both parts are the same",
+   "next": "keep the arrow: which part is the if-part?"
+  },
+  "denies-without-turning": {
+   "looks": "puts a “not” into both parts and leaves the order",
+   "suggests": "it looks like the same thing said the other way",
+   "next": "the right one changes places as well"
+  },
+  "loses-a-not": {
+   "looks": "drops or adds a “not”",
+   "suggests": "two of them are easily miscounted",
+   "next": "write P and Q for the parts and count"
+  },
+  "same-looking": {
+   "looks": "takes them for equivalent",
+   "suggests": "they use the same letters and signs",
+   "next": "look for one row in which they differ"
+  },
+  "different-looking": {
+   "looks": "misses that they always agree, or that they agree somewhere",
+   "suggests": "the signs differ",
+   "next": "work out the last column of each"
+  },
+  "taken-for-opposite": {
+   "looks": "says that they are opposite everywhere",
+   "suggests": "one row was looked at, and there they differ",
+   "next": "look also for a row in which they agree"
+  }
+ },
+ "tasks": [
+  {
+   "id": "says-the-same",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“It is not true that the shop is open and warm.”",
+      "a": "“The shop is closed, or it is not warm.”",
+      "no": {
+       "“The shop is closed, and it is not warm.”": "keeps-the-and",
+       "“The shop is open, or it is warm.”": "loses-a-not"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Neither Ada nor Ben has the key.”",
+      "a": "“It is not true that Ada or Ben has the key.”",
+      "no": {
+       "“It is not true that the two of them have the key.”": "keeps-the-and",
+       "“Ada or Ben has the key.”": "loses-a-not"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“If the lamp is on, somebody is at home.”",
+      "a": "“If nobody is at home, the lamp is off.”",
+      "no": {
+       "“If somebody is at home, the lamp is on.”": "turns-round",
+       "“If the lamp is off, nobody is at home.”": "denies-without-turning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“If it rains, we eat inside.”",
+      "a": "“It does not rain, or we eat inside.”",
+      "no": {
+       "“It rains, or we eat inside.”": "loses-a-not",
+       "“It does not rain, and we eat inside.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“It is not true that Leo did not call.”",
+      "a": "“Leo called.”",
+      "no": {
+       "“Leo did not call.”": "loses-a-not",
+       "“Leo called, or he did not.”": "same-looking"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The soup is hot and not salty.”",
+      "a": "“It is not true that the soup is salty or not hot.”",
+      "no": {
+       "“It is not true that the soup is hot and salty.”": "keeps-the-and",
+       "“The soup is hot, or it is not salty.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“You may enter if you have a ticket or a pass.”",
+      "a": "“A ticket lets you in, and a pass lets you in too.”",
+      "no": {
+       "“You may enter if you have a ticket and a pass as well.”": "keeps-the-and",
+       "“If you may enter, you have a ticket or a pass.”": "turns-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Ina plays the flute, or she sings.”",
+      "a": "“If Ina does not play the flute, she sings.”",
+      "no": {
+       "“If Ina plays the flute, she sings.”": "loses-a-not",
+       "“If Ina sings, she does not play the flute.”": "turns-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“It is not true that the box is red or heavy.”",
+      "a": "“The box is not red, and it is not heavy.”",
+      "no": {
+       "“The box is not red, or else it is not heavy.”": "keeps-the-and",
+       "“The box is red, but it is not heavy.”": "loses-a-not"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“If the bridge is closed, the bus goes round the lake.”",
+      "a": "“If the bus does not go round the lake, the bridge is open.”",
+      "no": {
+       "“If the bridge is open, the bus does not go round the lake.”": "denies-without-turning",
+       "“If the bus goes round the lake, the bridge is closed.”": "turns-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Kim does not have a dog and a cat at the same time.”",
+      "a": "“If Kim has a dog, she has no cat.”",
+      "no": {
+       "“If Kim has no dog, she has a cat.”": "loses-a-not",
+       "“Kim has no dog and no cat.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“If Omar is tired and hungry, he is quiet.”",
+      "a": "“If Omar is tired, then he is quiet if he is hungry too.”",
+      "no": {
+       "“If Omar is tired or hungry, he is quiet.”": "keeps-the-and",
+       "“If Omar is quiet, he is tired and hungry.”": "turns-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The number is even, and it is smaller than ten.”",
+      "a": "“It is not true that the number is odd or ten or more.”",
+      "no": {
+       "“It is not true that the number is odd and ten or more.”": "keeps-the-and",
+       "“If the number is even, it is smaller than ten.”": "same-looking"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“We take the train, or we take the bus, and in both cases we take the dog.”",
+      "a": "“We take the train and the dog, or we take the bus and the dog.”",
+      "no": {
+       "“We take the train, or we take the bus and the dog.”": "same-looking",
+       "“We take the train, the bus and the dog.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“If the seed gets no water, it does not sprout.”",
+      "a": "“If the seed sprouts, it gets water.”",
+      "no": {
+       "“If the seed gets water, it sprouts.”": "denies-without-turning",
+       "“If the seed does not sprout, it gets no water.”": "turns-round"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Rosa is not at home, or she is asleep.”",
+      "a": "“If Rosa is at home, she is asleep.”",
+      "no": {
+       "“If Rosa is asleep, she is at home.”": "turns-round",
+       "“Rosa is not at home, and she is asleep.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“It is not true that the gate is locked and the guard is away.”",
+      "a": "“If the gate is locked, the guard is there.”",
+      "no": {
+       "“If the gate is not locked, the guard is away.”": "denies-without-turning",
+       "“The gate is open, and the guard is there.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Lu has read the book and seen the film.”",
+      "a": "“Lu has seen the film and read the book.”",
+      "no": {
+       "“If Lu has read the book, she has seen the film.”": "same-looking",
+       "“Lu has read the book, or she has seen the film.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The cat is on the roof, or on the roof and asleep.”",
+      "a": "“The cat is on the roof.”",
+      "no": {
+       "“The cat is asleep.”": "same-looking",
+       "“The cat is on the roof and asleep.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“If the light is green, the path is free, and if the path is free, the light is green.”",
+      "a": "“The light is green and the path free, or neither is so.”",
+      "no": {
+       "“The light is green, or the path is free, or perhaps both.”": "same-looking",
+       "“The light is green, and the path is free.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Just one of the two, Mia or Tom, has the ball.”",
+      "a": "“Mia has it and Tom does not, or Tom has it and Mia does not.”",
+      "no": {
+       "“Mia has it, or Tom has it, or both of them.”": "same-looking",
+       "“Mia and Tom do not both have it.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“If you win the game, you get a medal and a cake.”",
+      "a": "“If you win, you get a medal, and if you win, you get a cake.”",
+      "no": {
+       "“If you win, you get a medal or a cake.”": "keeps-the-and",
+       "“If you get a medal and a cake, you have won.”": "turns-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“It is not true that neither window is shut. (There are two.)”",
+      "a": "“At least one window is shut.”",
+      "no": {
+       "“Both of the windows are shut.”": "keeps-the-and",
+       "“Both windows are open.”": "loses-a-not"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If the water is not boiling, the egg is not done.”",
+      "a": "“The water is boiling, or the egg is not done.”",
+      "no": {
+       "“The water is boiling, and the egg is not done.”": "keeps-the-and",
+       "“The water is not boiling, or the egg is done.”": "turns-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“It is not true that if Eli runs, he falls. (Think of one single race.)”",
+      "a": "“Eli runs, and he does not fall.”",
+      "no": {
+       "“If Eli runs, he does not fall.”": "loses-a-not",
+       "“If Eli does not run, he does not fall.”": "denies-without-turning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“The team trains on Monday, and on Tuesday or Friday.”",
+      "a": "“It trains on Monday and Tuesday, or on Monday and Friday.”",
+      "no": {
+       "“It trains on Monday and Tuesday, or it trains on Friday.”": "same-looking",
+       "“It trains on Monday, Tuesday and Friday.”": "keeps-the-and"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“I will come if I am well, and I will come if I am not well.”",
+      "a": "“I will come.”",
+      "no": {
+       "“I am well, and I will come.”": "keeps-the-and",
+       "“If I come, I am well.”": "turns-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Nobody has both a red and a blue ticket; I hold a red one or a blue one.”",
+      "a": "“I hold a red ticket if and only if I hold no blue one.”",
+      "no": {
+       "“If I hold a red ticket, I hold no blue one.”": "same-looking",
+       "“If I hold no red ticket, I hold a blue one.”": "loses-a-not"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The plan fails if the money or the time runs out.”",
+      "a": "“If the plan does not fail, neither the money nor the time has run out.”",
+      "no": {
+       "“If the plan does not fail, the money or the time has not run out.”": "keeps-the-and",
+       "“If the plan fails, the money or the time has run out.”": "turns-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Pia does not swim, and she does not dive.”",
+      "a": "“It is not true that Pia swims or dives.”",
+      "no": {
+       "“If Pia does not swim, she does not dive.”": "same-looking",
+       "“It is not true that Pia swims and dives.”": "keeps-the-and"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-mixed-or-opposite",
+   "can": "columns",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "s": "equivalent: they agree in every row",
+     "d": "mixed: they agree in some rows and differ in others",
+     "o": "opposite: they differ in every row"
+    },
+    "items": [
+     {
+      "t": "P → Q\n¬P ∨ Q",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P → Q\nQ → P",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P → Q\nP ∧ ¬Q",
+      "g": "o",
+      "w": "r3",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "¬(P ∧ Q)\n¬P ∨ ¬Q",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬(P ∧ Q)\n¬P ∧ ¬Q",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬(P ∨ Q)\n¬P ∧ ¬Q",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬(P ∨ Q)\nP ∨ Q",
+      "g": "o",
+      "w": "r7",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P ∧ Q\n¬P ∨ ¬Q",
+      "g": "o",
+      "w": "r8",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P ∨ Q\n¬P ∧ ¬Q",
+      "g": "o",
+      "w": "r9",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "¬¬P\nP",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P ∧ Q\nP ∨ ¬Q",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "¬Q → ¬P\nP → Q",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P → ¬Q\nP → Q",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P → ¬Q\nQ → P",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P → ¬Q\nQ → ¬P",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P → ¬Q\nP ∧ Q",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "¬P → Q\nP ∨ Q",
+      "g": "s",
+      "w": "r17",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P → Q\n¬P ∧ ¬Q",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P ∧ (P ∨ Q)\nP",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P ∨ (P ∧ Q)\nQ",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P ∨ (P ∧ Q)\n¬P",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P ∧ Q\nP ∨ Q",
+      "g": "d",
+      "w": "r22",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P → Q\nP ∧ Q",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P ∧ ¬Q\nP ∧ Q",
+      "g": "d",
+      "w": "r24",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "Q → P\n¬P ∧ Q",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "Q → P\nP ∨ ¬Q",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "(P → Q) ∧ P\nP ∧ Q",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "(P → Q) ∧ (Q → P)\n(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "(P ∨ Q) ∧ ¬(P ∧ Q)\n(P ∧ ¬Q) ∨ (¬P ∧ Q)",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "(P ∨ Q) ∧ ¬Q\nP ∧ ¬Q",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "(P ∨ Q) ∧ ¬Q\nP",
+      "g": "d",
+      "w": "r31",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬P ∨ ¬Q\n¬P → Q",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P ∧ (Q ∨ ¬Q)\n¬P",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P ∨ (¬P ∧ Q)\nP ∨ Q",
+      "g": "s",
+      "w": "r34",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "P ∧ (¬P ∨ Q)\n¬P ∨ ¬Q",
+      "g": "o",
+      "w": "r35",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "P → (P ∧ Q)\nP → Q",
+      "g": "s",
+      "w": "r36",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬(P → Q)\n¬P → ¬Q",
+      "g": "d",
+      "w": "r37",
+      "e": {
+       "s": "same-looking",
+       "o": "taken-for-opposite"
+      }
+     },
+     {
+      "t": "¬(P → Q)\n¬P ∨ Q",
+      "g": "o",
+      "w": "r38",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "¬(¬P ∧ Q)\n¬P ∧ Q",
+      "g": "o",
+      "w": "r39",
+      "e": {
+       "s": "same-looking",
+       "d": "different-looking"
+      }
+     },
+     {
+      "t": "(P ∧ Q) ∨ (P ∧ ¬Q)\nP",
+      "g": "s",
+      "w": "r40",
+      "e": {
+       "d": "different-looking",
+       "o": "taken-for-opposite"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "signs-and-rules",
+   "can": "rewrite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“It is not allowed not to wear a helmet.”",
+      "p": "P: you wear a helmet.",
+      "f": "¬¬P",
+      "x": "“Wear a helmet.”\n¬¬P ≡ P"
+     },
+     {
+      "r": "“It is not true that dogs or bikes are allowed.”",
+      "p": "P: dogs are allowed. Q: bikes are allowed.",
+      "f": "¬(P ∨ Q)",
+      "x": "“No dogs and no bikes.”\n¬(P ∨ Q) ≡ ¬P ∧ ¬Q"
+     },
+     {
+      "r": "“If you have not paid, you do not get a stamp.”",
+      "p": "P: you have paid. Q: you get a stamp.",
+      "f": "¬P → ¬Q",
+      "x": "“Whoever has a stamp has paid.”\n¬P → ¬Q ≡ Q → P"
+     },
+     {
+      "r": "“The door must not be open while the heater is on.”",
+      "p": "P: the door is open. Q: the heater is on.",
+      "f": "¬(P ∧ Q)",
+      "x": "“If the heater is on, shut the door.”\n¬(P ∧ Q) ≡ Q → ¬P"
+     },
+     {
+      "r": "“A bag may come along only if it is small or empty.”",
+      "p": "P: it is small. Q: it is empty. R: it may come.",
+      "f": "R → (P ∨ Q)",
+      "x": "“A bag that is large and not empty stays here.”\nR → (P ∨ Q) ≡ (¬P ∧ ¬Q) → ¬R"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a rule: {r}\n{p}",
+   "ask": "write the rule with the letters and the signs ¬, ∧, ∨, →; compare: {f} | write a version that is easier to read | write your version with signs as well | make the table for both, with all rows; do the last columns agree? | one good version is: {x} | is there anything that the first version stresses and yours does not? equivalent in logic is not the same as equal in tone",
+   "watch": [
+    {
+     "see": "your version sounds better, but one row differs",
+     "means": "then it is another rule",
+     "next": "read this row as a little scene: what is allowed under the one and not under the other?"
+    },
+    {
+     "see": "you turned “not both” into “neither”",
+     "means": "that forbids more",
+     "next": "try the case in which only one of the two is so"
+    },
+    {
+     "see": "your version has the parts of the if-sentence the other way round",
+     "means": "that is right only if both have a “not” put in or taken out",
+     "next": "test: first part true, second false"
+    },
+    {
+     "see": "two of your versions agree with the rule",
+     "means": "many can",
+     "next": "take the one that somebody in a hurry understands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-chain-of-equals",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "¬(P → Q) ≡ P ∧ ¬Q",
+      "x": "¬(P → Q)\n≡ ¬(¬P ∨ Q)   if-sentence as “or”\n≡ ¬¬P ∧ ¬Q   De Morgan\n≡ P ∧ ¬Q   two times “not”"
+     },
+     {
+      "c": "P → (Q → R) ≡ (P ∧ Q) → R",
+      "x": "P → (Q → R)\n≡ ¬P ∨ (¬Q ∨ R)   if-sentence as “or,” twice\n≡ (¬P ∨ ¬Q) ∨ R   other parentheses\n≡ ¬(P ∧ Q) ∨ R   De Morgan\n≡ (P ∧ Q) → R   back to an if-sentence"
+     },
+     {
+      "c": "P → Q ≡ ¬Q → ¬P",
+      "x": "P → Q\n≡ ¬P ∨ Q   if-sentence as “or”\n≡ Q ∨ ¬P   other order\n≡ ¬¬Q ∨ ¬P   two times “not”\n≡ ¬Q → ¬P   back to an if-sentence"
+     },
+     {
+      "c": "¬(P ∨ (¬P ∧ Q)) ≡ ¬P ∧ ¬Q",
+      "x": "¬(P ∨ (¬P ∧ Q))\n≡ ¬P ∧ ¬(¬P ∧ Q)   De Morgan\n≡ ¬P ∧ (P ∨ ¬Q)   De Morgan and two times “not”\n≡ (¬P ∧ P) ∨ (¬P ∧ ¬Q)   multiplied out\n≡ ¬P ∧ ¬Q   since ¬P ∧ P is never true"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "show: {c}",
+   "ask": "the tools: ¬¬P ≡ P; P → Q ≡ ¬P ∨ Q; ¬(P ∧ Q) ≡ ¬P ∨ ¬Q; ¬(P ∨ Q) ≡ ¬P ∧ ¬Q; parts of “or” and of “and” may change places; in a row of only “or” the parentheses may move; P ∧ (Q ∨ R) ≡ (P ∧ Q) ∨ (P ∧ R); a part of an “or” that is never true may go | start with the left side; change one thing in each line, and write the tool beside it | stop when the right side stands there | compare; other ways are fine: {x} | now check with a table: 4 rows for two letters, 8 for three | which way was quicker, and which one tells you why it holds?",
+   "watch": [
+    {
+     "see": "you changed two things in one line",
+     "means": "then a slip is hard to find",
+     "next": "write one line more"
+    },
+    {
+     "see": "you got stuck",
+     "means": "that is normal: a chain does not show the next step",
+     "next": "turn each arrow into “not ..., or ...” first; then only ¬, ∧ and ∨ are left"
+    },
+    {
+     "see": "your table disagrees with your chain",
+     "means": "one of the two has a slip",
+     "next": "work out one row for every line of the chain: where does the value change?"
+    },
+    {
+     "see": "your chain is not the one given",
+     "means": "many ways lead there",
+     "next": "it is right if each line has a tool written beside it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how a table is built": "truth-tables-introduction",
+  "what the four if-sentences are called": "converse-inverse-contrapositive-intro",
+  "“P if and only if Q”": "biconditional-statements-intro",
+  "sentences with all and some": "later pages"
+ },
+ "sources": [
+  "all columns computed by script; plain reasoning",
+  "https://plato.stanford.edu/entries/grice/"
+ ],
+ "lines": {
+  "g1.i1": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i1.why": "“Not both” is true as soon as one of the two is missing.",
+  "g1.i2": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i2.why": "“Neither, nor” denies the one and the other.",
+  "g1.i3": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i3.why": "Both are broken by one case only: lamp on, nobody there.",
+  "g1.i4": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i4.why": "Both rule out the same case: rain, and we do not eat inside.",
+  "g1.i5": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i5.why": "Two times “not” brings you back.",
+  "g1.i6": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i6.why": "To deny “salty or not hot,” deny both parts. Two times “not” falls away.",
+  "g1.i7": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i7.why": "Each of the two is enough by itself.",
+  "g1.i8": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i8.why": "“Or” leaves no room for the case in which both are missing. She may do both.",
+  "g1.i9": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i9.why": "An “or” is broken only when both parts are false.",
+  "g1.i10": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i10.why": "Change places and deny both parts.",
+  "g1.i11": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i11.why": "Only “dog and cat” is ruled out. No pet at all is still allowed.",
+  "g1.i12": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i12.why": "Both speak only of the moments when he is tired and hungry at once.",
+  "g1.i13": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i13.why": "“And” breaks as soon as one part is false.",
+  "g1.i14": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i14.why": "The dog comes along whichever of the two it is.",
+  "g1.i15": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i15.why": "Change places and deny both parts: two times “not” falls away.",
+  "g1.i16": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i16.why": "Both rule out only this: at home and awake.",
+  "g1.i17": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i17.why": "The one case that is ruled out: locked, and no guard.",
+  "g1.i18": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i18.why": "For “and” the order makes no difference in the table.",
+  "g1.i19": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i19.why": "“On the roof and asleep” is a case of “on the roof.” It adds nothing.",
+  "g1.i20": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i20.why": "The two go together: both or none.",
+  "g1.i21": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i21.why": "Two ways are left: only Mia, or only Tom.",
+  "g1.i22": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i22.why": "One promise with two parts is the same as two promises.",
+  "g1.i23": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i23.why": "“Not neither” leaves three cases: the first, the second, or both.",
+  "g1.i24": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i24.why": "Both rule out one case: no boiling, and yet the egg is done.",
+  "g1.i25": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i25.why": "In logic an if-sentence is false in one case only: the first part true, the second false.",
+  "g1.i26": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i26.why": "Monday is certain. One of the other two comes along, or both do.",
+  "g1.i27": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i27.why": "Well or not well: there is no third way. So the coming is certain.",
+  "g1.i28": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i28.why": "Just one of the two colors: red goes with “not blue,” both ways.",
+  "g1.i29": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i29.why": "Change places and deny both parts. The denied “or” becomes “neither, nor.”",
+  "g1.i30": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i30.why": "“Or” is denied by denying both.",
+  "g2.r1": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r2": "With P true, Q false, the first is false and the second true. But with P true, Q true both are true.",
+  "g2.r3": "The first column is T F T T, the second F T F F: always the other one.",
+  "g2.r4": "Both columns, for TT, TF, FT, FF: F T T T.",
+  "g2.r5": "With P true, Q false, the first is true and the second false. But with P true, Q true both are false.",
+  "g2.r6": "Both columns, for TT, TF, FT, FF: F F F T.",
+  "g2.r7": "The first column is F F F T, the second T T T F: always the other one.",
+  "g2.r8": "The first column is T F F F, the second F T T T: always the other one.",
+  "g2.r9": "The first column is T T T F, the second F F F T: always the other one.",
+  "g2.r10": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2.r11": "The first column is F F T F, the second T T F T: always the other one.",
+  "g2.r12": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r13": "With P true, Q false, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r14": "Both columns, for TT, TF, FT, FF: T T F T.",
+  "g2.r15": "Both columns, for TT, TF, FT, FF: F T T T.",
+  "g2.r16": "The first column is F T T T, the second T F F F: always the other one.",
+  "g2.r17": "Both columns, for TT, TF, FT, FF: T T T F.",
+  "g2.r18": "The first column is T T T F, the second F F F T: always the other one.",
+  "g2.r19": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2.r20": "With P true, Q false, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r21": "The first column is T T F F, the second F F T T: always the other one.",
+  "g2.r22": "With P true, Q false, the first is false and the second true. But with P true, Q true both are true.",
+  "g2.r23": "With P false, Q true, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r24": "With P true, Q true, the first is false and the second true. But with P true, Q false both are false.",
+  "g2.r25": "The first column is T T F T, the second F F T F: always the other one.",
+  "g2.r26": "Both columns, for TT, TF, FT, FF: T T F T.",
+  "g2.r27": "Both columns, for TT, TF, FT, FF: T F F F.",
+  "g2.r28": "The first column is T F F T, the second F T T F: always the other one.",
+  "g2.r29": "Both columns, for TT, TF, FT, FF: F T T F.",
+  "g2.r30": "Both columns, for TT, TF, FT, FF: F T F F.",
+  "g2.r31": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r32": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r33": "The first column is T T F F, the second F F T T: always the other one.",
+  "g2.r34": "Both columns, for TT, TF, FT, FF: T T T F.",
+  "g2.r35": "The first column is T F F F, the second F T T T: always the other one.",
+  "g2.r36": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r37": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r38": "The first column is F T F F, the second T F T T: always the other one.",
+  "g2.r39": "The first column is T T F T, the second F F T F: always the other one.",
+  "g2.r40": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2": "Work out both columns. How do the two go together? Tap one. Then tap the check mark.",
+  "g2.s": "equivalent: they agree in every row",
+  "g2.d": "mixed: they agree in some rows and differ in others",
+  "g2.o": "opposite: they differ in every row"
+ }
+}

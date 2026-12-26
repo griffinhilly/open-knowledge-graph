@@ -1,0 +1,878 @@
+{
+ "topic": "counterargument-integration-writing",
+ "learner": "self",
+ "understand": {
+  "voices": "in one paragraph several voices speak: the other side, and you; the reader must always know which one it is",
+  "signals": "signal words for the other side: some say, critics point out, one might object; for granting: it is true that, granted, admittedly; for turning back: but, yet, still, however",
+  "place": "a good place is right after the reason that the objection attacks; an objection against the whole claim can stand at the beginning or near the end",
+  "length": "your answer should get at least as much care as the objection; the paragraph usually ends with your own voice",
+  "no-rule": "no single place is right for every text; it depends on what the reader is already thinking"
+ },
+ "can": {
+  "voice": {
+   "claim": "recognize",
+   "does": "hears who speaks in a sentence of an argument"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "puts an objection where it meets the reason that it attacks"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "builds an objection and its answer into a paragraph"
+  },
+  "move2": {
+   "claim": "transfer",
+   "does": "tries the same objection in three places"
+  }
+ },
+ "errors": {
+  "voice-as-o": {
+   "looks": "hears the other side",
+   "suggests": "the sentence speaks against the claim",
+   "next": "look for who says it: “some say,” or the writer?"
+  },
+  "voice-as-g": {
+   "looks": "hears the writer granting",
+   "suggests": "the sentence sounds friendly",
+   "next": "ask: does it speak against the claim, and is it the writer who agrees?"
+  },
+  "voice-as-a": {
+   "looks": "hears an answer",
+   "suggests": "the sentence sounds sure",
+   "next": "ask: which sentence before it does it reply to?"
+  },
+  "wrong-reason-a": {
+   "looks": "puts it behind a reason that it does not touch",
+   "suggests": "the two share a word or a subject",
+   "next": "suppose the objection is true: which reason gets weaker?"
+  },
+  "wrong-reason-b": {
+   "looks": "puts it behind another reason",
+   "suggests": "it seemed to fit anywhere",
+   "next": "read reason and objection one after the other, without the rest"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-voice-is-it",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "groups": {
+     "o": "It reports what the other side says",
+     "g": "The writer grants something to the other side",
+     "a": "The writer answers"
+    },
+    "items": [
+     {
+      "t": "Claim: keep the old tram.\nSOME SAY THAT THE TRAM IS TOO SLOW. It needs 20 minutes. So does the bus.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: keep the old tram.\nSome call it slow. IT IS TRUE THAT IT NEEDS 20 MINUTES. So does the bus.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: keep the old tram.\nSome call it slow, and it does need 20 minutes. YET THE BUS TAKES JUST AS LONG.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: teach cooking at school.\nPARENTS OF OLDER PUPILS OBJECT THAT THERE IS NO TIME FOR IT. One hour a week is enough.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: teach cooking at school.\nNo time, say some. ADMITTEDLY, THE WEEK IS FULL. But one hour could replace a study hour.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: teach cooking at school.\nThe week is full, as critics say. ONE HOUR OF COOKING, HOWEVER, COULD REPLACE A STUDY HOUR.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: the statue should stay.\nACCORDING TO THE SHOP OWNERS, IT BLOCKS THE VIEW OF THEIR WINDOWS. It could be moved three yards.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the statue should stay.\nThe owners say that it blocks their windows. THEY ARE RIGHT ABOUT THE CORNER SHOP. The other five can be seen.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the statue should stay.\nIt does block one shop window. THREE YARDS TO THE LEFT, IT WOULD BLOCK NONE.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: read the book before the film.\nFILM FANS ARGUE THAT KNOWING THE END SPOILS IT. For a mystery, perhaps. This is no mystery.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: read the book before the film.\nKnowing the end spoils a film, say fans. FOR A MYSTERY, I WOULD AGREE. This story is no mystery.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: read the book before the film.\nIt may spoil a mystery. BUT IN THIS STORY WE LEARN THE END ON PAGE ONE.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: let the field grow wild.\nONE NEIGHBOR FEARS THAT RATS WILL COME. We asked the town that tried it.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: let the field grow wild.\nThe neighbor fears rats. THE FEAR IS NOT SILLY, FOR RATS DO LIKE HIGH GRASS. In Alder none came.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: let the field grow wild.\nRats do like high grass. ALDER LET ITS FIELD GROW FOR FOUR YEARS, AND NONE CAME.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: play without a referee.\n“WITHOUT ONE, THE LOUDEST PLAYER WINS,” THE COACH TOLD ME. We play with calm people.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: play without a referee.\nThe coach thinks the loudest will win. IN BIG GAMES THAT DOES HAPPEN. Ours have six players.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: play without a referee.\nIn big games the loudest may win. WITH SIX PLAYERS WHO KNOW ONE ANOTHER, A SHORT TALK HAS ALWAYS BEEN ENOUGH.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: write letters by hand.\nOTHERS WOULD ANSWER THAT NOBODY CAN READ THEM. Then write slowly.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: write letters by hand.\nNobody can read them, others say. MY OWN HAND, I CONFESS, LOOKS LIKE A HEDGE. Written slowly, it can be read.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: write letters by hand.\nMy hand looks like a hedge. EVEN A HAND THAT LOOKS LIKE A HEDGE CAN BE READ IF IT GOES SLOWLY.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: start with the hardest task.\nMANY TEACHERS ADVISE THE OPPOSITE: SOMETHING EASY FIRST. That may calm you. It also eats your best hour.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: start with the hardest task.\nMany advise an easy start. AN EASY START CAN INDEED CALM YOU DOWN. It also eats your best hour.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: start with the hardest task.\nAn easy start calms you down. STILL, IT EATS UP THE HOUR THAT IS BEST FOR THINKING.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: the bridge needs a rail.\nTHE BUILDERS POINT OUT THAT A RAIL CATCHES SNOW. A thin one catches little.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the bridge needs a rail.\nA rail catches snow, say the builders. SO IT WILL HAVE TO BE CLEARED, I GRANT THAT. A fall costs more.",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the bridge needs a rail.\nIt would have to be cleared of snow. TEN MINUTES WITH A BROOM ARE A SMALL PRICE FOR A SAFE WALK.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: give no homework on Friday.\nTO SOME, A FREE FRIDAY MEANS A LOST WEEKEND FOR LEARNING. Learning can wait until Monday.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: give no homework on Friday.\nSome fear for the learning. A FEW WORDS OF A NEW LANGUAGE WILL BE FORGOTTEN, NO DOUBT. They come back fast.",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: give no homework on Friday.\nA few words will be forgotten. FIVE MINUTES ON MONDAY BRING THEM BACK, AS OUR TEST SHOWED.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     },
+     {
+      "t": "Claim: the museum should lend its old coins.\nTHE GUARD WARNS THAT COINS GET LOST ON THE ROAD. None was lost in ten years.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "g": "voice-as-g",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the museum should lend its old coins.\nCoins get lost, the guard warns. SOMETHING CAN ALWAYS HAPPEN, THAT IS CLEAR. None was lost in ten years.",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "o": "voice-as-o",
+       "a": "voice-as-a"
+      }
+     },
+     {
+      "t": "Claim: the museum should lend its old coins.\nSomething can always happen. IN TEN YEARS OF LENDING, HOWEVER, NOT ONE COIN WAS LOST.",
+      "g": "a",
+      "w": "a11",
+      "e": {
+       "o": "voice-as-o",
+       "g": "voice-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-objection-go",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: Rent the hall by the lake.\nReasons: It is cheap. It is quiet. It is near.\nObjection: “One hears the motorboats until ten.”",
+      "a": "behind “It is quiet”",
+      "no": {
+       "behind “It is cheap”": "wrong-reason-a",
+       "behind “It is near”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: Rent the hall by the lake.\nReasons: It is cheap. It is quiet. It is near.\nObjection: “Heating is extra, and it doubles the bill.”",
+      "a": "behind “It is cheap”",
+      "no": {
+       "behind “It is quiet”": "wrong-reason-a",
+       "behind “It is near”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Rent the hall by the lake.\nReasons: It is cheap. It is quiet. It is near.\nObjection: “The lake road is closed, and the way around takes an hour.”",
+      "a": "behind “It is near”",
+      "no": {
+       "behind “It is quiet”": "wrong-reason-a",
+       "behind “It is cheap”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: Choose Rex as the class dog.\nReasons: He is calm. He is healthy. He likes children.\nObjection: “He barks at every bell.”",
+      "a": "behind “He is calm”",
+      "no": {
+       "behind “He is healthy”": "wrong-reason-a",
+       "behind “He likes children”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Choose Rex as the class dog.\nReasons: He is calm. He is healthy. He likes children.\nObjection: “He lies calmly in his basket because his hip hurts.”",
+      "a": "behind “He is healthy”",
+      "no": {
+       "behind “He is calm”": "wrong-reason-a",
+       "behind “He likes children”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: Choose Rex as the class dog.\nReasons: He is calm. He is healthy. He likes children.\nObjection: “He goes and hides when the little ones come in.”",
+      "a": "behind “He likes children”",
+      "no": {
+       "behind “He is healthy”": "wrong-reason-a",
+       "behind “He is calm”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Print the yearbook on gray paper.\nReasons: It saves money. It is easy to read. It lasts.\nObjection: “Black on gray tires the eyes.”",
+      "a": "behind “It is easy to read”",
+      "no": {
+       "behind “It saves money”": "wrong-reason-a",
+       "behind “It lasts”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Print the yearbook on gray paper.\nReasons: It saves money. It is easy to read. It lasts.\nObjection: “My aunt’s copy fell apart after three years.”",
+      "a": "behind “It lasts”",
+      "no": {
+       "behind “It saves money”": "wrong-reason-a",
+       "behind “It is easy to read”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: Print the yearbook on gray paper.\nReasons: It saves money. It is easy to read. It lasts.\nObjection: “The shop asks two dollars more for each copy.”",
+      "a": "behind “It saves money”",
+      "no": {
+       "behind “It lasts”": "wrong-reason-a",
+       "behind “It is easy to read”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Learn the drum.\nReasons: One can start at once. It needs little space. It trains the ear for time.\nObjection: “A full set fills half a room.”",
+      "a": "behind “It needs little space”",
+      "no": {
+       "behind “One can start at once”": "wrong-reason-a",
+       "behind “It trains the ear for time”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: Learn the drum.\nReasons: One can start at once. It needs little space. It trains the ear for time.\nObjection: “The first weeks are only about how to hold the sticks.”",
+      "a": "behind “One can start at once”",
+      "no": {
+       "behind “It needs little space”": "wrong-reason-a",
+       "behind “It trains the ear for time”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: Learn the drum.\nReasons: One can start at once. It needs little space. It trains the ear for time.\nObjection: “Most beginners speed up and do not notice it.”",
+      "a": "behind “It trains the ear for time”",
+      "no": {
+       "behind “One can start at once”": "wrong-reason-a",
+       "behind “It needs little space”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Go by bike.\nReasons: It is faster than the bus. It is good for us. It costs nothing.\nObjection: “Each of us pays 40 dollars a year for repairs.”",
+      "a": "behind “It costs nothing”",
+      "no": {
+       "behind “It is faster than the bus”": "wrong-reason-a",
+       "behind “It is good for us”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: Go by bike.\nReasons: It is faster than the bus. It is good for us. It costs nothing.\nObjection: “With all the red lights, I needed 25 minutes; the bus took 15.”",
+      "a": "behind “It is faster than the bus”",
+      "no": {
+       "behind “It costs nothing”": "wrong-reason-a",
+       "behind “It is good for us”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: Go by bike.\nReasons: It is faster than the bus. It is good for us. It costs nothing.\nObjection: “Beside the highway we would breathe fumes for free.”",
+      "a": "behind “It is good for us”",
+      "no": {
+       "behind “It costs nothing”": "wrong-reason-a",
+       "behind “It is faster than the bus”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Read “The Glass Boat.”\nReasons: It is short. It is new to everybody. It makes one think.\nObjection: “Half of us read it last year.”",
+      "a": "behind “It is new to everybody”",
+      "no": {
+       "behind “It is short”": "wrong-reason-a",
+       "behind “It makes one think”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: Read “The Glass Boat.”\nReasons: It is short. It is new to everybody. It makes one think.\nObjection: “With the notes, which one needs, it has 500 pages.”",
+      "a": "behind “It is short”",
+      "no": {
+       "behind “It is new to everybody”": "wrong-reason-a",
+       "behind “It makes one think”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: Read “The Glass Boat.”\nReasons: It is short. It is new to everybody. It makes one think.\nObjection: “After each chapter the author says what we should think.”",
+      "a": "behind “It makes one think”",
+      "no": {
+       "behind “It is new to everybody”": "wrong-reason-a",
+       "behind “It is short”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: Put solar lamps in the park.\nReasons: They need no wires. They shine all night. They look good.\nObjection: “In December they went out at nine.”",
+      "a": "behind “They shine all night”",
+      "no": {
+       "behind “They need no wires”": "wrong-reason-a",
+       "behind “They look good”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: Put solar lamps in the park.\nReasons: They need no wires. They shine all night. They look good.\nObjection: “In the shade under the oaks they must be linked by cable to a panel.”",
+      "a": "behind “They need no wires”",
+      "no": {
+       "behind “They look good”": "wrong-reason-a",
+       "behind “They shine all night”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: Put solar lamps in the park.\nReasons: They need no wires. They shine all night. They look good.\nObjection: “By day one sees only a row of gray boxes on poles.”",
+      "a": "behind “They look good”",
+      "no": {
+       "behind “They shine all night”": "wrong-reason-a",
+       "behind “They need no wires”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: Let the older pupils teach chess.\nReasons: They know the game. They have time. The little ones listen to them.\nObjection: “In spring they have exams each week.”",
+      "a": "behind “They have time”",
+      "no": {
+       "behind “They know the game”": "wrong-reason-a",
+       "behind “The little ones listen to them”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Let the older pupils teach chess.\nReasons: They know the game. They have time. The little ones listen to them.\nObjection: “Last time they made up rules that do not exist.”",
+      "a": "behind “They know the game”",
+      "no": {
+       "behind “They have time”": "wrong-reason-a",
+       "behind “The little ones listen to them”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: Let the older pupils teach chess.\nReasons: They know the game. They have time. The little ones listen to them.\nObjection: “When Theo explained the rules, four of them ran around.”",
+      "a": "behind “The little ones listen to them”",
+      "no": {
+       "behind “They know the game”": "wrong-reason-a",
+       "behind “They have time”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: Buy the wooden shelf.\nReasons: It holds a lot. It was made near here. It is easy to move.\nObjection: “It took three of us to push it an inch.”",
+      "a": "behind “It is easy to move”",
+      "no": {
+       "behind “It holds a lot”": "wrong-reason-a",
+       "behind “It was made near here”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: Buy the wooden shelf.\nReasons: It holds a lot. It was made near here. It is easy to move.\nObjection: “Under it is a label from a factory overseas.”",
+      "a": "behind “It was made near here”",
+      "no": {
+       "behind “It is easy to move”": "wrong-reason-a",
+       "behind “It holds a lot”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Buy the wooden shelf.\nReasons: It holds a lot. It was made near here. It is easy to move.\nObjection: “With twenty books on it, the middle board bent.”",
+      "a": "behind “It holds a lot”",
+      "no": {
+       "behind “It was made near here”": "wrong-reason-a",
+       "behind “It is easy to move”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Start a school radio.\nReasons: Everybody can take part. It is quickly set up. People will tune in.\nObjection: “In our survey, 9 of 10 said that they never turn on a radio.”",
+      "a": "behind “People will tune in”",
+      "no": {
+       "behind “Everybody can take part”": "wrong-reason-a",
+       "behind “It is quickly set up”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Start a school radio.\nReasons: Everybody can take part. It is quickly set up. People will tune in.\nObjection: “The permit alone takes eight months.”",
+      "a": "behind “It is quickly set up”",
+      "no": {
+       "behind “People will tune in”": "wrong-reason-a",
+       "behind “Everybody can take part”": "wrong-reason-b"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: Start a school radio.\nReasons: Everybody can take part. It is quickly set up. People will tune in.\nObjection: “There are two microphones for 600 pupils.”",
+      "a": "behind “Everybody can take part”",
+      "no": {
+       "behind “It is quickly set up”": "wrong-reason-a",
+       "behind “People will tune in”": "wrong-reason-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-in",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the class trip should go to the salt mine.",
+      "r": "nobody has been there yet.",
+      "o": "it is two hours by bus.",
+      "a": "the bus passes the old lighthouse, where we could stop."
+     },
+     {
+      "c": "our class should keep a weather log.",
+      "r": "then we can check what people say about our winters.",
+      "o": "on weekends nobody is here to read the thermometer.",
+      "a": "some thermometers keep the highest and the lowest value until Monday."
+     },
+     {
+      "c": "the play should have no costumes.",
+      "r": "the words are what counts in it.",
+      "o": "the audience will mix up the two brothers.",
+      "a": "one brother could wear a hat."
+     }
+    ]
+   },
+   "materials": "paper, two colors of pencil",
+   "setup": "claim: {c} your reason: {r} the objection: {o} what you can say to it: {a}",
+   "ask": "write a paragraph of five or six sentences: your reason, the objection, what is right about it, your answer, and what follows | give the other side a signal such as “Some say” or “One might object” | give your own turn a signal such as “but,” “yet” or “still” | underline the other side in one color and yourself in the other | read only your own color: does the paragraph still make sense? | check three marks: every sentence has one clear speaker; the objection got a reason and not just a label; the last sentence is yours",
+   "watch": [
+    {
+     "see": "a sentence has both colors",
+     "means": "the reader cannot tell who speaks there",
+     "next": "split it, or add “they say”"
+    },
+    {
+     "see": "the objection is longer than your answer",
+     "means": "the reader will remember the objection",
+     "next": "add a fact or a case to the answer"
+    },
+    {
+     "see": "there is no sentence in which you grant something",
+     "means": "not every objection has a true side",
+     "next": "ask once more; if you find nothing, leave it out"
+    },
+    {
+     "see": "the turn comes with “but” three times",
+     "means": "then the paragraph swings to and fro",
+     "next": "collect what speaks against you first, then turn once"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-places",
+   "can": "move2",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "claim: our choir should sing outdoors; an objection: wind carries the voices away; an answer: the yard has walls on three sides"
+     },
+     {
+      "t": "claim: lunch should be later; an objection: the youngest get hungry by eleven; an answer: they could have a snack at ten"
+     },
+     {
+      "t": "a claim of your own with two reasons, one objection and your answer to it"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "{t}",
+   "ask": "write on slips, one sentence each: the claim, reason 1, reason 2, the objection, the answer | lay objection and answer at the beginning, before your reasons, and read it aloud | now lay them right behind the reason that they touch | now at the end, before the last word | write under each version in one line what a doubting reader thinks at each point | choose one place and write why | check two marks: objection and answer lie side by side in each version; your reason speaks of the reader and not only of you",
+   "watch": [
+    {
+     "see": "all three sound fine",
+     "means": "with a short text that is normal",
+     "next": "imagine a reader who thinks of the objection at once: how long do they have to wait?"
+    },
+    {
+     "see": "at the beginning it swallows your claim",
+     "means": "the reader does not yet know what you want",
+     "next": "put the claim in front of it"
+    },
+    {
+     "see": "at the end it feels like an afterthought",
+     "means": "a large objection may not wait that long",
+     "next": "move it forward"
+    },
+    {
+     "see": "objection and answer got separated",
+     "means": "then the doubt stands open for a while",
+     "next": "move them as one piece"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to answer an objection at all": "counterargument-and-rebuttal",
+  "the whole plan of an essay": "argumentative-essay-structure",
+  "link words in general": "transitions-and-cohesion"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "voice": "The writer’s claim is given. What does the sentence IN CAPITALS do? Tap one. Then tap the check mark.",
+  "voice.o": "the words belong to those who disagree; the writer only passes them on",
+  "voice.g": "the writer says in their own voice that a point against the claim is right",
+  "voice.a": "the writer turns back to the claim and deals with the objection",
+  "voice.o1": "“Some say” hands the word to the others.",
+  "voice.g1": "The writer agrees to the number.",
+  "voice.a1": "It turns the point around with a comparison.",
+  "voice.o2": "“Object” tells whose thought it is.",
+  "voice.g2": "“Admittedly” is the writer giving a point away.",
+  "voice.a2": "It shows a way around the objection.",
+  "voice.o3": "“According to” names the ones who speak.",
+  "voice.g3": "The writer agrees for one shop.",
+  "voice.a3": "It takes the trouble away and keeps the statue.",
+  "voice.o4": "The thought is that of the film fans.",
+  "voice.g4": "“I would agree” gives them one kind of film.",
+  "voice.a4": "With this fact the objection no longer fits.",
+  "voice.o5": "The fear belongs to the neighbor.",
+  "voice.g5": "The writer finds a good reason in the other view.",
+  "voice.a5": "A case is set against the fear.",
+  "voice.o6": "The words are quoted from the coach.",
+  "voice.g6": "The writer says that it happens in big games.",
+  "voice.a6": "It says why the worry does not hold here.",
+  "voice.o7": "“Others would answer” gives the word to them.",
+  "voice.g7": "The writer owns up to the trouble.",
+  "voice.a7": "It keeps the claim by showing what helps.",
+  "voice.o8": "It passes on the advice of teachers.",
+  "voice.g8": "“Indeed” agrees with the advice in one respect.",
+  "voice.a8": "It sets a cost against the calm.",
+  "voice.o9": "It says what the builders point out.",
+  "voice.g9": "“I grant that” says it openly.",
+  "voice.a9": "The writer weighs the two and comes back to the rail.",
+  "voice.o10": "“To some” marks it as their view.",
+  "voice.g10": "“No doubt” gives the others a point.",
+  "voice.a10": "A test takes the weight out of the objection.",
+  "voice.o11": "The warning is that of the guard.",
+  "voice.g11": "The writer gives way to the risk in general.",
+  "voice.a11": "Ten years are set against the warning.",
+  "where.i1": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i1.why": "Motorboats speak against the quiet.",
+  "where.i2": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i2.why": "A doubled bill touches the price.",
+  "where.i3": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i3.why": "An hour on the road makes it far.",
+  "where.i4": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i4.why": "Barking at bells is the opposite of calm.",
+  "where.i5": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i5.why": "He is calm all right; the hip speaks against his health.",
+  "where.i6": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i6.why": "Hiding from children does not look like liking them.",
+  "where.i7": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i7.why": "Tired eyes are about reading.",
+  "where.i8": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i8.why": "Falling apart is the opposite of lasting.",
+  "where.i9": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i9.why": "Two dollars more would save nothing.",
+  "where.i10": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i10.why": "Half a room is not little space.",
+  "where.i11": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i11.why": "Weeks of holding sticks are not a start at once.",
+  "where.i12": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i12.why": "Speeding up unnoticed speaks against a trained ear.",
+  "where.i13": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i13.why": "Forty dollars are not nothing.",
+  "where.i14": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i14.why": "The minutes speak about speed.",
+  "where.i15": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i15.why": "“For free” is a joke; the point is the bad air.",
+  "where.i16": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i16.why": "What half have read is not new to everybody.",
+  "where.i17": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i17.why": "Five hundred pages are not short.",
+  "where.i18": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i18.why": "If the author does the thinking, the reader does not have to.",
+  "where.i19": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i19.why": "Going out at nine is not all night.",
+  "where.i20": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i20.why": "A cable is a wire after all.",
+  "where.i21": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i21.why": "Gray boxes are about looks.",
+  "where.i22": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i22.why": "Exams eat up their time.",
+  "where.i23": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i23.why": "Whoever makes up rules does not know them.",
+  "where.i24": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i24.why": "Running around is not listening.",
+  "where.i25": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i25.why": "Three people for an inch is hard work.",
+  "where.i26": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i26.why": "The label says where it was made.",
+  "where.i27": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i27.why": "Bending under twenty books is not holding a lot.",
+  "where.i28": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i28.why": "The survey is about listeners.",
+  "where.i29": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i29.why": "Eight months are not quick.",
+  "where.i30": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i30.why": "With two microphones few get a turn."
+ }
+}

@@ -1,0 +1,217 @@
+{
+  "title": "Right and wrong without outside facts",
+  "intro": "You are learning about views that say right and wrong are not facts apart from people. These views differ from each other.",
+  "errors": {
+    "taken-for-independent": {
+      "means": "Something firm, old or printed can look like part of nature.",
+      "next": "Imagine that no human being had ever lived. Would it still be so?"
+    },
+    "taken-for-made": {
+      "means": "People measure, name and argue about things they did not make.",
+      "next": "Ask: did people make the thing, or only the word or the unit?"
+    },
+    "taken-for-one-persons": {
+      "means": "Somebody is speaking, and speakers have likings.",
+      "next": "Ask: if this person changed their mind, would it change?"
+    },
+    "gives-the-attitude-answer": {
+      "means": "All three views deny facts apart from us, so they are easy to mix up.",
+      "next": "Ask: does this view say that moral sentences state something?"
+    },
+    "gives-the-error-answer": {
+      "means": "Error theory is bold and sticks in the mind.",
+      "next": "Ask: does this view call moral sentences untrue?"
+    },
+    "gives-the-agreement-answer": {
+      "means": "The view built on agreement can sound the most reasonable.",
+      "next": "Ask: does this view hold that there are right answers?"
+    }
+  },
+  "tasks": {
+    "would-it-hold-without-us": {
+      "title": "Would it hold without us?",
+      "about": "This checks whether you can tell what depends on nobody, on people together or on one person."
+    },
+    "three-voices-one-question": {
+      "title": "Three voices",
+      "about": "This checks whether you can tell what each of three views would reply."
+    },
+    "made-but-not-by-me": {
+      "title": "Made by people",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A thing that people have made: {m}.",
+      "say": "Did people make it? Can one person be wrong about it? Who can change it? Can one version be better than another?\nCompare:\n{x}\nSome thinkers say right and wrong are like this. Write their idea so that they would nod.\nFind two ways right and wrong seem different from your example.\nA constructivist says right answers come from fair reasoning. Answer one difference as they might.\nFinish: “People made it, but it does not follow that ...”",
+      "watch": [
+        {
+          "see": "If you wrote that made things are not real:",
+          "means": "Made things can matter a great deal: try to buy bread with a button.",
+          "next": "Write what happens if somebody ignores the made thing."
+        },
+        {
+          "see": "If you found no difference:",
+          "means": "You can leave a game. Can you leave right and wrong?",
+          "next": "Think of somebody who never agreed to the rules."
+        },
+        {
+          "see": "If you found a difference and think the view is beaten:",
+          "means": "Holders of the view know it and have replies.",
+          "next": "Write the best reply first, then your doubt."
+        },
+        {
+          "see": "If better and worse versions were hard to compare:",
+          "means": "Comparing needs a purpose.",
+          "next": "Write what the thing is for, and measure two versions by that."
+        }
+      ],
+      "values": {
+        "made: yes; can one player be wrong? yes; can it be changed? yes, if all agree; are some rules better? yes: nobody plays a game that the first player always wins": "Made: yes. Can one player be wrong? Yes.\nCan it be changed? Yes, if all agree.\nAre some rules better? Yes: nobody enjoys a game the first player always wins.",
+        "made by many; one speaker can be wrong; it changes slowly; some words serve better than others": "Made by many. One speaker can be wrong. It changes slowly. Some words serve better than others.",
+        "made by the five; a sixth person cannot change them by wishing; some hours serve everybody better": "Made by the five. A sixth person cannot change them by wishing. Some hours serve everybody better.",
+        "made by people; whoever drives as he likes is wrong and dangerous; some rules protect better than others": "Made by people. A driver who just does as they like is wrong and dangerous. Some rules protect better."
+      }
+    },
+    "did-we-find-it-or-make-it": {
+      "title": "Found or made?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A change: {c}.",
+      "say": "Many call this progress. Explain it four ways.\nA realist: there are moral facts apart from us.\nThe attitude view: moral talk shows feelings or stands.\nAn error theorist: moral claims are all untrue.\nA constructivist: right answers come from fair reasoning.\nCompare:\n{x}\nWho finds “progress” hardest?\nWhat would all four say about the people who were hurt before?",
+      "watch": [
+        {
+          "see": "If one of your voices said “so it does not matter”:",
+          "means": "None of these views says that.",
+          "next": "Let that voice begin, “I too am against this, and here is how I see it.”"
+        },
+        {
+          "see": "If you mixed up error theory and the attitude view:",
+          "means": "One says a claim fails. The other says there is no claim.",
+          "next": "Write “true?” beside each voice and answer it."
+        },
+        {
+          "see": "If the realist seemed to win easily:",
+          "means": "The realist still has to say how people found it out.",
+          "next": "Write one sentence for the realist's answer."
+        },
+        {
+          "see": "If you thought of something that happened to you:",
+          "means": "You need not write about that. The change on the card is enough.",
+          "next": "If something weighs on you, talk to somebody you trust."
+        }
+      ],
+      "values": {
+        "long ago people here laughed at those who could not hear; today that counts as mean": "Long ago, people here laughed at those who could not hear. Today that counts as mean",
+        "realist: they overlooked a truth\nattitude view: we now feel with those we did not feel with\nerror theorist: beliefs changed, not from false to true\nconstructivist: nobody can defend it to the deaf": "Realist: they missed a truth.\nAttitude view: we now feel with people we did not feel with.\nError theorist: beliefs changed, but not from false to true.\nConstructivist: nobody can defend it to the deaf.",
+        "in one country a shop could once turn people away because of their faith; today that is forbidden there": "In one country, a shop could once turn people away for their faith. Today that is forbidden there",
+        "realist: it was wrong then too\nattitude view: more people stand up for one another\nerror theorist: a useful rule, but no truth was found\nconstructivist: no rule holds if those who are turned away have good reason to reject it": "Realist: it was wrong then too.\nAttitude view: more people stand up for one another.\nError theorist: a useful rule, but no truth was found.\nConstructivist: no rule holds if the people turned away have good reason to reject it.",
+        "in one town animals were kept in tiny cages for show; the town ended it": "In one town, animals were kept in tiny cages for show. The town ended it",
+        "realist: they saw what had always been so\nattitude view: they came to care\nerror theorist: a new custom\nconstructivist: whoever thinks it through cannot justify it": "Realist: they saw what had always been so.\nAttitude view: they came to care.\nError theorist: a new custom.\nConstructivist: whoever thinks it through cannot justify the cages.",
+        "a village used to let only men speak at the meeting; now all speak": "A village used to let only men speak at the meeting. Now all speak",
+        "realist: they corrected a mistake\nattitude view: respect has widened\nerror theorist: other rules, no truer ones\nconstructivist: the old rule could not be defended to the women": "Realist: they corrected a mistake.\nAttitude view: respect has widened.\nError theorist: other rules, but no truer ones.\nConstructivist: the old rule could not be defended to the women."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "It did so before anybody watched.",
+    "g1.r2": "Nobody has to agree to it.",
+    "g1.r3": "Try it with stones. No agreement helps.",
+    "g1.r4": "Lakes froze from the top long before us.",
+    "g1.r5": "They do it without asking us.",
+    "g1.r6": "Light is faster, with or without ears.",
+    "g1.r7": "The shells in the rock are older than any map.",
+    "g1.r8": "A matter between snake and mouse.",
+    "g1.r9": "They did so in forests that nobody ever saw.",
+    "g1.r10": "We measured it, but we did not make it cold.",
+    "g1.r11": "They would do it in an empty world.",
+    "g1.r12": "People made the rule. Whoever moves the piece straight is wrong.",
+    "g1.r13": "The week is a human invention, and still you can get it wrong.",
+    "g1.r14": "Another color would have done. Now it is red, for everybody.",
+    "g1.r15": "Without people who accept it, it would be only paper.",
+    "g1.r16": "The river is nature. That it is a border was agreed.",
+    "g1.r17": "No single speaker decided it, and no single speaker can change it.",
+    "g1.r18": "The rule was written by people, and the referee is bound by it.",
+    "g1.r19": "Somebody set the hour. If you come at seven, your wish does not help.",
+    "g1.r20": "The team elected her. Without the vote she would not be captain.",
+    "g1.r21": "The length of the table is not made by us, but the unit is.",
+    "g1.r22": "A custom: a visitor can get it wrong.",
+    "g1.r23": "If her tongue changed, it would not be so any more.",
+    "g1.r24": "His choosing it is all that makes it the favorite.",
+    "g1.r25": "It is cozy to her. Others lie awake.",
+    "g1.r26": "It hangs on his eye only.",
+    "g1.r27": "Others may laugh.",
+    "g1.r28": "It is her own way.",
+    "g1.r29": "It means that to him, because of his past.",
+    "g1.r30": "It is about what his own ears do to him.",
+    "g1.r31": "The number does nothing. She has chosen it.",
+    "g1.r32": "Tomorrow he may like another one better.",
+    "g1.r33": "Other listeners do not.",
+    "g1": "What does this depend on? Tap one. Then tap the check mark.",
+    "g1.n": "on nobody: it would hold without any people",
+    "g1.p": "on people together: made or agreed, and one person can be wrong about it",
+    "g1.o": "on one person's liking",
+    "g2.i1": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i1.why": "This view takes a stand against cruelty. It does not say that a fact stands behind the stand.",
+    "g2.i2": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i2.why": "An error theorist finds no true moral “must.” Goals and results remain, for they are ordinary facts.",
+    "g2.i3": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i3.why": "Wrong is here what one could not defend to all the others. Such a rule binds each of us.",
+    "g2.i4": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i4.why": "To set one's face against something is to show an attitude. It does not report a fact.",
+    "g2.i5": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i5.why": "For error theory the sentence is a real claim. Nothing in the world makes it true.",
+    "g2.i6": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i6.why": "Here fair agreement settles it. So the sentence speaks of what people would agree on.",
+    "g2.i7": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i7.why": "A sentence that steers does not describe. So this view does not ask whether it fits the world.",
+    "g2.i8": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i8.why": "“It tries to be” means: it is a claim. “Nothing makes it so” means: the claim fails.",
+    "g2.i9": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i9.why": "Here a moral sentence can be true. That every fair-minded person would accept the rule makes it so.",
+    "g2.i10": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i10.why": "Two attitudes can clash as two wishes do. No fact is needed over which they differ.",
+    "g2.i11": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i11.why": "Both make a moral claim. For an error theorist no such claim is true.",
+    "g2.i12": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i12.why": "Fair reasons can show that one answer is better. In that way this view finds what is right.",
+    "g2.i13": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i13.why": "Attitudes can rest on better knowledge and fit together better. That is what getting better means here.",
+    "g2.i14": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i14.why": "If moral claims are all untrue, it is a gain to stop believing in them.",
+    "g2.i15": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i15.why": "What nobody has reason to reject is right, by this view. One can come closer to it.",
+    "g2.i16": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i16.why": "“We are against hurting” shows a stand. No fact is named from which the rule would come.",
+    "g2.i17": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i17.why": "The belief was useful and yet false: so an error theorist explains the rule.",
+    "g2.i18": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i18.why": "People who need one another would settle on it together. So in a way all of them made it.",
+    "g2.i19": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i19.why": "“They are wrong” shows here that the speaker is against what they do.",
+    "g2.i20": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i20.why": "For an error theorist every belief in moral facts is a mistake, whoever holds it.",
+    "g2.i21": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i21.why": "Even a whole people can miss what is fair. The test: could those who suffer accept it?",
+    "g2.i22": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i22.why": "Feelings color what we see. So an attitude can look like a thing out there.",
+    "g2.i23": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i23.why": "It feels like finding, says the error theorist, since we believe in something that is not there.",
+    "g2.i24": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i24.why": "One person alone does not make them. That is why they seem to stand fast.",
+    "g2.i25": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i25.why": "What is missing here is an attitude. It is not a piece of knowledge.",
+    "g2.i26": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i26.why": "An error theorist holds that no moral sentence is true. That cheating does harm is still a fact.",
+    "g2.i27": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i27.why": "The test is whether one could defend it to the others. An exception for oneself fails it.",
+    "g2.i28": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i28.why": "“Helping is good” says yes to helping. “The lake is deep” tells how the lake is.",
+    "g2.i29": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i29.why": "Both sentences claim something. The lake makes the one true, and nothing does so for the other.",
+    "g2.i30": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i30.why": "It can be true, as the lake sentence can. But fair reasoning is what makes it true.",
+    "g2.i31": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i31.why": "Taking sides is what the words are for, by this view. So there is no need to drop them.",
+    "g2.i32": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i32.why": "A story can be useful without being true. So some error theorists would keep the words.",
+    "g2.i33": "What does this person reply? Tap one. Then tap the check mark.",
+    "g2.i33.why": "The words say what people can ask of one another. That is just what this view is about."
+  }
+}

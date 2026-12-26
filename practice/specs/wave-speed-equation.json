@@ -1,0 +1,966 @@
+{
+ "topic": "wave-speed-equation",
+ "learner": "self",
+ "understand": {
+  "rule": "wave speed = frequency × wavelength: so many waves each second, each so many meters long",
+  "speed": "the material sets the speed, not the source",
+  "source": "the thing that shakes sets the frequency",
+  "length": "the wavelength follows from the other two: in the same material, twice the frequency means half the wavelength",
+  "border": "on the way into another material the frequency stays; speed and wavelength change by the same factor"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses that frequency and wavelength go opposite ways"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out speed, frequency, wavelength or time"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether source or material was changed, and what follows"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws waves of different frequency at one speed"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a false claim with a sum"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "forgets-the-seconds": {
+   "looks": "takes all the waves as if they passed in one second",
+   "suggests": "frequency is waves in one second",
+   "next": "divide by the seconds first"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "divides-twice": {
+   "looks": "divides twice",
+   "suggests": "only the speed has changed, the frequency has not",
+   "next": "divide once"
+  },
+  "speeds-up-with-the-pitch": {
+   "looks": "lets the high note run faster",
+   "suggests": "more waves each second, but each is shorter",
+   "next": "the material sets the speed"
+  },
+  "slows-down-with-the-pitch": {
+   "looks": "lets the high note run slower",
+   "suggests": "the waves are shorter, not slower",
+   "next": "the material sets the speed"
+  },
+  "leaves-out-the-length": {
+   "looks": "uses the frequency as if it were the speed",
+   "suggests": "speed takes both, frequency and wavelength",
+   "next": "work out the speed first"
+  },
+  "wv-as-f": {
+   "looks": "puts it under “frequency and wavelength, not the speed”",
+   "suggests": "something about the source or the note is named",
+   "next": "is it still in the same material? then the speed stays"
+  },
+  "wv-as-v": {
+   "looks": "puts it under “speed and wavelength, not the frequency”",
+   "suggests": "a border or a new material is named",
+   "next": "does the wave really go into another material?"
+  },
+  "wv-as-n": {
+   "looks": "puts it under “none of the three”",
+   "suggests": "something about the wave does change",
+   "next": "is it only its height, its direction or its place?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-often-means-shorter",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "waves-each-second",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "6 m/s",
+      "no": {
+       "5 m/s": "adds-instead",
+       "0.67 m/s": "divides-instead"
+      },
+      "show": "Water waves: 2 pass a post every second. Each is 3 m long."
+     },
+     {
+      "id": "i2",
+      "a": "2 m/s",
+      "no": {
+       "1 m/s": "halves-it",
+       "0.08 m/s": "divides-instead"
+      },
+      "show": "Water waves: 5 pass a post every second. Each is 0.4 m long."
+     },
+     {
+      "id": "i3",
+      "a": "4.5 m/s",
+      "no": {
+       "2 m/s": "divides-instead",
+       "0.5 m/s": "divides-instead"
+      },
+      "show": "Water waves: 3 pass a post every second. Each is 1.5 m long."
+     },
+     {
+      "id": "i4",
+      "a": "2 m/s",
+      "no": {
+       "4.5 m/s": "adds-instead",
+       "0.12 m/s": "divides-instead"
+      },
+      "show": "Water waves: 4 pass a post every second. Each is 0.5 m long."
+     },
+     {
+      "id": "i5",
+      "a": "2 m",
+      "no": {
+       "0.5 m": "divides-the-wrong-way",
+       "57,800 m": "multiplies-instead"
+      },
+      "show": "A pipe hums at 170 Hz (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i6",
+      "a": "0.5 m",
+      "no": {
+       "5 m": "slips-a-place",
+       "231,200 m": "multiplies-instead"
+      },
+      "show": "A pipe hums at 680 Hz (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i7",
+      "a": "4 m",
+      "no": {
+       "0.25 m": "divides-the-wrong-way",
+       "40 m": "slips-a-place"
+      },
+      "show": "A pipe hums at 85 Hz (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i8",
+      "a": "10 m",
+      "no": {
+       "100 m": "slips-a-place",
+       "11,560 m": "multiplies-instead"
+      },
+      "show": "A pipe hums at 34 Hz (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i9",
+      "a": "3 Hz",
+      "no": {
+       "12 Hz": "multiplies-instead",
+       "6 Hz": "repeats-a-number"
+      },
+      "show": "Waves run along a rope at 6 m/s. Each is 2 m long."
+     },
+     {
+      "id": "i10",
+      "a": "16 Hz",
+      "no": {
+       "0.06 Hz": "divides-the-wrong-way",
+       "4 Hz": "multiplies-instead"
+      },
+      "show": "Waves run along a rope at 8 m/s. Each is 0.5 m long."
+     },
+     {
+      "id": "i11",
+      "a": "2 Hz",
+      "no": {
+       "1 Hz": "halves-it",
+       "0.5 Hz": "divides-the-wrong-way"
+      },
+      "show": "Waves run along a rope at 3 m/s. Each is 1.5 m long."
+     },
+     {
+      "id": "i12",
+      "a": "2.5 Hz",
+      "no": {
+       "1.25 Hz": "halves-it",
+       "0.4 Hz": "divides-the-wrong-way"
+      },
+      "show": "Waves run along a rope at 10 m/s. Each is 4 m long."
+     },
+     {
+      "id": "i13",
+      "a": "6 m/s",
+      "no": {
+       "1.5 m/s": "divides-the-wrong-way",
+       "2 m/s": "stops-one-step-early"
+      },
+      "show": "In 4 s, 8 full waves pass a boat. They are 3 m long."
+     },
+     {
+      "id": "i14",
+      "a": "4 m/s",
+      "no": {
+       "0.5 m/s": "stops-one-step-early",
+       "48 m/s": "forgets-the-seconds"
+      },
+      "show": "In 12 s, 6 full waves pass a boat. They are 8 m long."
+     },
+     {
+      "id": "i15",
+      "a": "12 m/s",
+      "no": {
+       "3 m/s": "divides-the-wrong-way",
+       "2 m/s": "stops-one-step-early"
+      },
+      "show": "In 5 s, 10 full waves pass a boat. They are 6 m long."
+     },
+     {
+      "id": "i16",
+      "a": "6 m/s",
+      "no": {
+       "1.5 m/s": "stops-one-step-early",
+       "2.67 m/s": "divides-the-wrong-way"
+      },
+      "show": "In 6 s, 9 full waves pass a boat. They are 4 m long."
+     },
+     {
+      "id": "i17",
+      "a": "30 cm",
+      "no": {
+       "120 cm": "turns-the-rule-round",
+       "58 cm": "subtracts-instead"
+      },
+      "show": "A rope is shaken so that its waves are 60 cm long. Now the hand shakes 2 times as often, same rope, same pull."
+     },
+     {
+      "id": "i18",
+      "a": "30 cm",
+      "no": {
+       "87 cm": "subtracts-instead",
+       "270 cm": "turns-the-rule-round"
+      },
+      "show": "A rope is shaken so that its waves are 90 cm long. Now the hand shakes 3 times as often, same rope, same pull."
+     },
+     {
+      "id": "i19",
+      "a": "20 cm",
+      "no": {
+       "320 cm": "turns-the-rule-round",
+       "80 cm": "thinks-nothing-changes"
+      },
+      "show": "A rope is shaken so that its waves are 80 cm long. Now the hand shakes 4 times as often, same rope, same pull."
+     },
+     {
+      "id": "i20",
+      "a": "30 cm",
+      "no": {
+       "150 cm": "thinks-nothing-changes",
+       "145 cm": "subtracts-instead"
+      },
+      "show": "A rope is shaken so that its waves are 150 cm long. Now the hand shakes 5 times as often, same rope, same pull."
+     },
+     {
+      "id": "i21",
+      "a": "6 m",
+      "no": {
+       "3 m": "divides-twice",
+       "12 m": "thinks-nothing-changes"
+      },
+      "show": "Waves 12 m long run from deep into shallow water, where they are only half as fast."
+     },
+     {
+      "id": "i22",
+      "a": "3 m",
+      "no": {
+       "9 m": "thinks-nothing-changes",
+       "27 m": "turns-the-rule-round"
+      },
+      "show": "Waves 9 m long run from deep into shallow water, where they are only one third as fast."
+     },
+     {
+      "id": "i23",
+      "a": "1.5 m",
+      "no": {
+       "0.38 m": "divides-twice",
+       "6 m": "thinks-nothing-changes"
+      },
+      "show": "Waves 6 m long run from deep into shallow water, where they are only one quarter as fast."
+     },
+     {
+      "id": "i24",
+      "a": "2 m",
+      "no": {
+       "8 m": "turns-the-rule-round",
+       "1 m": "divides-twice"
+      },
+      "show": "Waves 4 m long run from deep into shallow water, where they are only half as fast."
+     },
+     {
+      "id": "i25",
+      "a": "340 m/s",
+      "no": {
+       "680 m/s": "speeds-up-with-the-pitch",
+       "342 m/s": "adds-instead"
+      },
+      "show": "A flute note runs through the air at 340 m/s. The next note has 2 times the frequency."
+     },
+     {
+      "id": "i26",
+      "a": "343 m/s",
+      "no": {
+       "114.33 m/s": "slows-down-with-the-pitch",
+       "1,029 m/s": "speeds-up-with-the-pitch"
+      },
+      "show": "A flute note runs through the air at 343 m/s. The next note has 3 times the frequency."
+     },
+     {
+      "id": "i27",
+      "a": "331 m/s",
+      "no": {
+       "82.75 m/s": "slows-down-with-the-pitch",
+       "1,324 m/s": "speeds-up-with-the-pitch"
+      },
+      "show": "A flute note runs through the air at 331 m/s. The next note has 4 times the frequency."
+     },
+     {
+      "id": "i28",
+      "a": "350 m/s",
+      "no": {
+       "352 m/s": "adds-instead",
+       "700 m/s": "speeds-up-with-the-pitch"
+      },
+      "show": "A flute note runs through the air at 350 m/s. The next note has 2 times the frequency."
+     },
+     {
+      "id": "i29",
+      "a": "10 s",
+      "no": {
+       "15 s": "leaves-out-the-length",
+       "3 s": "stops-one-step-early"
+      },
+      "show": "A pond wave has 2 Hz and 1.5 m. The shore is 30 m away."
+     },
+     {
+      "id": "i30",
+      "a": "12 s",
+      "no": {
+       "2 s": "stops-one-step-early",
+       "6 s": "leaves-out-the-length"
+      },
+      "show": "A pond wave has 4 Hz and 0.5 m. The shore is 24 m away."
+     },
+     {
+      "id": "i31",
+      "a": "5 s",
+      "no": {
+       "80 s": "multiplies-instead",
+       "4 s": "stops-one-step-early"
+      },
+      "show": "A pond wave has 5 Hz and 0.8 m. The shore is 20 m away."
+     },
+     {
+      "id": "i32",
+      "a": "5 s",
+      "no": {
+       "405 s": "multiplies-instead",
+       "15 s": "leaves-out-the-length"
+      },
+      "show": "A pond wave has 3 Hz and 3 m. The shore is 45 m away."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changes-in-the-wave",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wv",
+    "groups": {
+     "f": "frequency and wavelength, not the speed",
+     "v": "speed and wavelength, not the frequency",
+     "n": "none of the three"
+    },
+    "items": [
+     {
+      "t": "You shake the same rope more often.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A singer goes from a low note to a high one.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A siren rises from a deep tone to a high one, car at rest.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A fan turns faster, and its hum climbs.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A piano key farther to the right is pressed.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A bee beats its wings faster.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A radio station is given a new place on the dial.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A motor hums lower as it slows down.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Someone whistles an octave lower.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A wave machine in a very shallow tank is set to a faster beat, same depth.",
+      "g": "f",
+      "e": {
+       "v": "wv-as-v",
+       "n": "wv-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A tone passes from air into the water of a pool.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Light enters a window pane.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Sea waves roll from deep water onto a shallow bank.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A knock runs along a steel rail, then through a wooden tie.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Sound drifts from a warm hall to the cold yard.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A shake runs along a thin rope, then along a thick one tied to it.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A whale’s call reaches the steel hull of a ship and goes on in it.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Sunlight leaves a pond and goes on in air.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A tone crosses a balloon full of helium.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An earthquake wave passes from hard rock into loose soil.",
+      "g": "v",
+      "e": {
+       "f": "wv-as-f",
+       "n": "wv-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A radio is turned up while the song goes on.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A stone twice as heavy makes higher ripples of the same beat.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A shout comes back from a cliff.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Water waves bounce off a harbor wall.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "You push the rope farther to the side with each shake, same beat.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A tone gets weaker the farther away you stand.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Light is thrown back by a mirror.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A lamp is dimmed, its color unchanged.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A choir sings the same note louder.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A wave has run ten meters farther along the same canal.",
+      "g": "n",
+      "e": {
+       "f": "wv-as-f",
+       "v": "wv-as-v"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-second-of-wave",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1 Hz",
+      "l": "12 cm"
+     },
+     {
+      "f": "2 Hz",
+      "l": "6 cm"
+     },
+     {
+      "f": "3 Hz",
+      "l": "4 cm"
+     },
+     {
+      "f": "4 Hz",
+      "l": "3 cm"
+     },
+     {
+      "f": "6 Hz",
+      "l": "2 cm"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil; one strip of paper 12 cm long",
+   "setup": "the strip shows how far a wave runs in one second: 12 cm, so its speed is 12 cm/s | the frequency: {f}",
+   "ask": "how many full waves must fit on the strip? | work out the length of one | draw them: up, down, back to the middle, that is one full wave | check with the ruler: {l} | check with frequency × wavelength = 12 | now another rope in which waves run at 24 cm/s: how long is the strip, how long is each wave?",
+   "watch": [
+    {
+     "see": "you draw one hump as a full wave",
+     "means": "a full wave is a crest and a trough",
+     "next": "mark the start and the point where all repeats"
+    },
+    {
+     "see": "the product is not 12",
+     "means": "the number of waves or the length is off",
+     "next": "count again from the first start"
+    },
+    {
+     "see": "you say: more of them, so each shorter",
+     "means": "that is the rule in a picture",
+     "next": "what would 12 Hz look like?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-wave-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "High notes run faster than low ones.",
+      "e": "in air: 170 Hz × 2 m = 340 m/s, 680 Hz × 0.5 m = 340 m/s; at a concert high and low notes reach the last row together"
+     },
+     {
+      "x": "Shake the rope faster and the waves run away faster.",
+      "e": "6 m/s stays: 2 Hz × 3 m, 3 Hz × 2 m; only the length shrinks"
+     },
+     {
+      "x": "A tone gets higher when it goes from air into water.",
+      "e": "the frequency stays; the wave gets longer: 1,480 / 740 = 2 m in water, 340 / 740 is about 0.46 m in air"
+     },
+     {
+      "x": "All waves run at the same speed.",
+      "e": "sound in air about 340 m/s, in water about 1,480 m/s; light about 300,000,000 m/s"
+     },
+     {
+      "x": "A louder tone has a longer wave.",
+      "e": "louder means larger swings; 340 Hz has 340 / 340 = 1 m, soft or loud"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | who decides: the source or the material?",
+   "watch": [
+    {
+     "see": "you change all three at once",
+     "means": "one of them is held fast",
+     "next": "ask first: same material? then the speed is fixed"
+    },
+    {
+     "see": "your two products agree",
+     "means": "that is the proof",
+     "next": "find a third pair"
+    },
+    {
+     "see": "you name source and material apart",
+     "means": "every wave problem opens with this",
+     "next": "try it with a tone that enters a wall"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "waves-each-second, more-often-means-shorter",
+  "new place": "one-second-of-wave",
+  "find the error and counterexample": "mend-the-wave-claim"
+ },
+ "left_out": {
+  "names of the parts of a wave": "wave-properties-conceptual",
+  "sound in other materials": "sound-properties-and-speed",
+  "more-often-means-shorter": "bare x and y with x times y always the same; the about text says: x is the frequency in Hz, y the wavelength in meters, the fixed product is the speed of the wave in m/s"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+  "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+ ],
+ "lines": {
+  "num.i1": "how fast do they run?",
+  "num.i1.why": "frequency × wavelength: 2 × 3 = 6",
+  "num.i2": "how fast do they run?",
+  "num.i2.why": "frequency × wavelength: 5 × 0.4 = 2",
+  "num.i3": "how fast do they run?",
+  "num.i3.why": "frequency × wavelength: 3 × 1.5 = 4.5",
+  "num.i4": "how fast do they run?",
+  "num.i4.why": "frequency × wavelength: 4 × 0.5 = 2",
+  "num.i5": "how long is one wave?",
+  "num.i5.why": "wavelength = speed / frequency: 340 / 170 = 2",
+  "num.i6": "how long is one wave?",
+  "num.i6.why": "wavelength = speed / frequency: 340 / 680 = 0.5",
+  "num.i7": "how long is one wave?",
+  "num.i7.why": "wavelength = speed / frequency: 340 / 85 = 4",
+  "num.i8": "how long is one wave?",
+  "num.i8.why": "wavelength = speed / frequency: 340 / 34 = 10",
+  "num.i9": "how large is the frequency?",
+  "num.i9.why": "frequency = speed / wavelength: 6 / 2 = 3",
+  "num.i10": "how large is the frequency?",
+  "num.i10.why": "frequency = speed / wavelength: 8 / 0.5 = 16",
+  "num.i11": "how large is the frequency?",
+  "num.i11.why": "frequency = speed / wavelength: 3 / 1.5 = 2",
+  "num.i12": "how large is the frequency?",
+  "num.i12.why": "frequency = speed / wavelength: 10 / 4 = 2.5",
+  "num.i13": "how fast do the waves run?",
+  "num.i13.why": "8 / 4 = 2 waves each second; 2 × 3 = 6",
+  "num.i14": "how fast do the waves run?",
+  "num.i14.why": "6 / 12 = 0.5 waves each second; 0.5 × 8 = 4",
+  "num.i15": "how fast do the waves run?",
+  "num.i15.why": "10 / 5 = 2 waves each second; 2 × 6 = 12",
+  "num.i16": "how fast do the waves run?",
+  "num.i16.why": "9 / 6 = 1.5 waves each second; 1.5 × 4 = 6",
+  "num.i17": "how long are the waves now?",
+  "num.i17.why": "the speed stays, so the waves get shorter: 60 / 2 = 30",
+  "num.i18": "how long are the waves now?",
+  "num.i18.why": "the speed stays, so the waves get shorter: 90 / 3 = 30",
+  "num.i19": "how long are the waves now?",
+  "num.i19.why": "the speed stays, so the waves get shorter: 80 / 4 = 20",
+  "num.i20": "how long are the waves now?",
+  "num.i20.why": "the speed stays, so the waves get shorter: 150 / 5 = 30",
+  "num.i21": "how long are they there?",
+  "num.i21.why": "just as many each second, but slower: 12 / 2 = 6",
+  "num.i22": "how long are they there?",
+  "num.i22.why": "just as many each second, but slower: 9 / 3 = 3",
+  "num.i23": "how long are they there?",
+  "num.i23.why": "just as many each second, but slower: 6 / 4 = 1.5",
+  "num.i24": "how long are they there?",
+  "num.i24.why": "just as many each second, but slower: 4 / 2 = 2",
+  "num.i25": "how fast does the next note run?",
+  "num.i25.why": "the air sets the speed: still 340 m/s; only the waves are 2 times shorter",
+  "num.i26": "how fast does the next note run?",
+  "num.i26.why": "the air sets the speed: still 343 m/s; only the waves are 3 times shorter",
+  "num.i27": "how fast does the next note run?",
+  "num.i27.why": "the air sets the speed: still 331 m/s; only the waves are 4 times shorter",
+  "num.i28": "how fast does the next note run?",
+  "num.i28.why": "the air sets the speed: still 350 m/s; only the waves are 2 times shorter",
+  "num.i29": "how long does the wave need to get there?",
+  "num.i29.why": "speed 2 × 1.5 = 3 m/s; time 30 / 3 = 10",
+  "num.i30": "how long does the wave need to get there?",
+  "num.i30.why": "speed 4 × 0.5 = 2 m/s; time 24 / 2 = 12",
+  "num.i31": "how long does the wave need to get there?",
+  "num.i31.why": "speed 5 × 0.8 = 4 m/s; time 20 / 4 = 5",
+  "num.i32": "how long does the wave need to get there?",
+  "num.i32.why": "speed 3 × 3 = 9 m/s; time 45 / 9 = 5",
+  "wv.f": "every item has its own reason",
+  "wv.r1": "source changed, rope the same",
+  "wv.r2": "same air",
+  "wv.r3": "the source shakes faster",
+  "wv.r4": "same water",
+  "wv.r5": "a higher note in the same air",
+  "wv.r6": "the hum gets higher",
+  "wv.r7": "another frequency, still at the speed of light",
+  "wv.r8": "fewer shakes each second, same air",
+  "wv.r9": "half the frequency, twice the wavelength",
+  "wv.r10": "the source has changed",
+  "wv.v": "every item has its own reason",
+  "wv.r11": "new material, same number of waves each second",
+  "wv.r12": "it gets slower there",
+  "wv.r13": "slower in shallow water",
+  "wv.r14": "another material",
+  "wv.r15": "a bit slower in the cold",
+  "wv.r16": "slower in the heavy rope",
+  "wv.r17": "steel carries it faster",
+  "wv.r18": "it gets faster again",
+  "wv.r19": "much faster there",
+  "wv.r20": "slower in soil",
+  "wv.n": "every item has its own reason",
+  "wv.r21": "only louder",
+  "wv.r22": "only the height",
+  "wv.r23": "same air, new direction",
+  "wv.r24": "only turned back",
+  "wv.r25": "higher waves",
+  "wv.r26": "only the height fades",
+  "wv.r27": "it stays in the air",
+  "wv.r28": "less light of the same kind",
+  "wv.r29": "the same beat, stronger",
+  "wv.r30": "another place, the same water",
+  "wv": "what changes about the wave?"
+ }
+}

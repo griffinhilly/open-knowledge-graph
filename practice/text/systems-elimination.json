@@ -1,0 +1,192 @@
+{
+ "title": "Solving systems by elimination",
+ "intro": "You are learning to add or subtract two equations so that one letter disappears.",
+ "errors": {
+  "adds-equal-numbers": {
+   "means": "Adding does not remove equal numbers: 3x + 3x is 6x.",
+   "next": "Subtract, or change all the signs first."
+  },
+  "subtracts-opposite-numbers": {
+   "means": "Subtracting does not remove opposite numbers: 2y − (−2y) is 4y.",
+   "next": "Add them."
+  },
+  "subtracts-the-first-term-only": {
+   "means": "Every term of the second equation is taken away, not only the first.",
+   "next": "Change all its signs, then add."
+  },
+  "forgets-the-right-side": {
+   "means": "Both sides must be treated alike.",
+   "next": "Write the step for the right side as well."
+  },
+  "stops-after-one-letter": {
+   "means": "A solution is a pair.",
+   "next": "Put your value back into one equation."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "checks-one-equation-only": {
+   "means": "The pair must fit both equations.",
+   "next": "Put it into the other equation too."
+  },
+  "takes-no-solution-as-zero": {
+   "means": "0 is a number like any other, not the same as no solution.",
+   "next": "Put 0 in and look."
+  },
+  "mixes-up-none-and-all": {
+   "means": "A false line such as 0 = 5 means none, and a true line such as 0 = 0 means the whole line.",
+   "next": "Ask whether the last line is true or false."
+  },
+  "adds-without-looking": {
+   "means": "The result still has both letters.",
+   "next": "Compare the numbers at y first."
+  },
+  "multiplies-by-its-own-number": {
+   "means": "These factors do not make the numbers alike.",
+   "next": "Work out both new numbers at x."
+  },
+  "adds-instead-of-subtracting": {
+   "means": "Equal parts vanish only when you subtract.",
+   "next": "Write a minus between the two equations."
+  },
+  "answers-the-other-question": {
+   "means": "You gave the other number.",
+   "next": "Write what each letter stands for and read again."
+  },
+  "halves-instead": {
+   "means": "The sum holds three of each, not two.",
+   "next": "Count the pens and pads in the sum."
+  },
+  "takes-the-long-way": {
+   "means": "It works, but y already stands alone.",
+   "next": "Look first whether a letter stands alone."
+  },
+  "trusts-the-drawing": {
+   "means": "A reading from a drawing may be a little off.",
+   "next": "Use algebra, or test the pair."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "make-one-letter-vanish": {
+   "title": "Make one letter vanish",
+   "about": "This checks that you can solve a system by elimination."
+  },
+  "what-if-both-vanish": {
+   "title": "If both letters vanish",
+   "about": "This checks that you can say how many solutions a system has."
+  },
+  "add-subtract-or-multiply": {
+   "title": "Add, subtract or multiply?",
+   "about": "This checks that you can choose the step and read the result."
+  },
+  "compare-two-orders": {
+   "title": "Compare two orders",
+   "materials": "paper, a pencil; two kinds of small things to lay, such as coins and buttons",
+   "setup": "Order one: {a}.\nOrder two: {b}.",
+   "say": "1. Lay order one in a row, order two below. Use a coin for each {p} and a button for each {q}.\n2. Take away pairs that are in both rows. What is left, and what does it cost?\nCheck: {d}.\n3. So one {k} costs {m} dollars.\n4. Put this into order one and find the other price.\nCheck: {o} dollars.\n5. Test both prices in both orders.\n6. Write two equations with x for one {p} and y for one {q}.\n7. Change one number so that no prices fit both.",
+   "watch": [
+    {
+     "see": "If your prices fit one order only:",
+     "means": "You skipped the second test or miscounted a pair.",
+     "next": "Lay both rows again."
+    },
+    {
+     "see": "If your difference is wrong:",
+     "means": "You took away only one kind.",
+     "next": "Take equal things from both rows, and their price too."
+    },
+    {
+     "see": "If your last task still has a solution:",
+     "means": "The rows still differ.",
+     "next": "Use the same things in both rows with two different totals."
+    },
+    {
+     "see": "If all fits:",
+     "means": "Subtracting equations is comparing two rows.",
+     "next": "Try orders where no kind has the same number."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "syel.i1": "What is the quickest first step? Tap one. Then tap the check mark.",
+  "syel.i1.why": "+2y and −2y cancel: 8x = 24.",
+  "syel.i2": "What is the quickest first step? Tap one. Then tap the check mark.",
+  "syel.i2.why": "Both have 4x. The difference is 4y = 12.",
+  "syel.i3": "What is a good first step? Tap one. Then tap the check mark.",
+  "syel.i3.why": "Then 3x − 3y = 3, and adding clears y.",
+  "syel.i4": "How do you clear x? Tap one. Then tap the check mark.",
+  "syel.i4.why": "Both then have 6x. Subtract.",
+  "syel.i5": "What is it now? Tap one. Then tap the check mark.",
+  "syel.i5.why": "Every term on both sides.",
+  "syel.i6": "What is it now? Tap one. Then tap the check mark.",
+  "syel.i6.why": "Every sign changes, also on the right.",
+  "syel.i7": "What is left? Tap one. Then tap the check mark.",
+  "syel.i7.why": "2y − (−4y) = 6y.",
+  "syel.i8": "What are x and y? Tap one. Then tap the check mark.",
+  "syel.i8.why": "Add: 2x = 14. Then y = 10 − 7.",
+  "syel.i9": "What is the greater one? Tap one. Then tap the check mark.",
+  "syel.i9.why": "Add: twice the greater one is 36.",
+  "syel.i10": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i10.why": "A false line: no pair fits both.",
+  "syel.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i11.why": "A true line: every point of the line fits both.",
+  "syel.i12": "What does it tell? Tap one. Then tap the check mark.",
+  "syel.i12.why": "y = 0 is an ordinary value.",
+  "syel.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i13.why": "Twice the first is 4x − 6y = 8, but the second says 9.",
+  "syel.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i14.why": "The second is three times the first.",
+  "syel.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "syel.i15.why": "Adding gives 4x = 8. The pair is (2, 0).",
+  "syel.i16": "Why is that allowed? Tap one. Then tap the check mark.",
+  "syel.i16.why": "If A = B and C = D, then A + C = B + D.",
+  "syel.i17": "What do the lines x + y = 6 and x = 4 share with the old pair? Tap one. Then tap the check mark.",
+  "syel.i17.why": "(4, 2) fits all of them. The step gives new lines through the same point.",
+  "syel.i18": "What do 3 pears cost? Tap one. Then tap the check mark.",
+  "syel.i18.why": "The apples are the same, so the difference comes from 3 pears.",
+  "syel.i19": "What does one apple cost? Tap one. Then tap the check mark.",
+  "syel.i19.why": "A pear is 2 dollars. 7 − 4 = 3 for 3 apples.",
+  "syel.i20": "What do 1 pen and 1 pad cost together? Tap one. Then tap the check mark.",
+  "syel.i20.why": "Add: 3 pens and 3 pads cost 12. A third of it is 4.",
+  "syel.i21": "How fast is the stream? Tap one. Then tap the check mark.",
+  "syel.i21.why": "b + s = 14 and b − s = 8. The difference is 2s = 6.",
+  "syel.i22": "What are x and y? Tap one. Then tap the check mark.",
+  "syel.i22.why": "Subtract: 2x = 2. Then 5 + 2y = 9.",
+  "syel.i23": "What is left to do? Tap one. Then tap the check mark.",
+  "syel.i23.why": "y = 4: 6 + 4 = 10 and 15 − 4 = 11.",
+  "syel.i24": "What do they get in the end? Tap one. Then tap the check mark.",
+  "syel.i24.why": "There is one crossing point. The road to it does not matter.",
+  "syel.i25": "Which way is shortest? Tap one. Then tap the check mark.",
+  "syel.i25.why": "y already stands alone. x = 3, y = 4.",
+  "syel.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i26.why": "y − (−3y) = 4y, so 4y = 8 and y = 2.",
+  "syel.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i27.why": "3 · 0 is 0. The pair fits: 1 + 6 = 7 and 2 − 2 = 0.",
+  "syel.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i28.why": "The right side is doubled too: 10. Then 7x = 14 and x = 2.",
+  "syel.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "syel.i29.why": "4x = 4, so x = 1.",
+  "syel.i30": "What is a? Tap one. Then tap the check mark.",
+  "syel.i30.why": "a + 3 = 5.",
+  "syel.i31": "For which k is there a solution? Tap one. Then tap the check mark.",
+  "syel.i31.why": "Then both are one line. Any other k gives parallel lines."
+ }
+}

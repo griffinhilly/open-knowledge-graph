@@ -1,0 +1,919 @@
+{
+ "topic": "what-is-said-grice",
+ "learner": "self",
+ "understand": {
+  "q": "what exactly has somebody said, if one leaves out everything that was only suggested?",
+  "three": "to get what was said one needs the words, who or what he, here, now point to, and which sense of a word was meant",
+  "more": "what listeners work out beyond that is suggested, not said; Paul Grice, a philosopher of language, drew this line",
+  "test": "what is only suggested can be taken back without a contradiction: “I ate some of the plums. In fact, all of them.”",
+  "true": "what was said can be true and still mislead, and people may hold that against the speaker",
+  "hard": "the line is disputed: does “I have eaten” say “today”? philosophers do not agree on how much belongs to what is said"
+ },
+ "can": {
+  "report": {
+   "claim": "explain",
+   "does": "gives an exact report of what was said, with gaps filled and nothing added"
+  },
+  "honest": {
+   "claim": "transfer",
+   "does": "checks what was said against the facts and sees when a true sentence misleads"
+  },
+  "minutes": {
+   "claim": "produce",
+   "does": "writes down what was said and, apart from it, what was suggested"
+  },
+  "mislead": {
+   "claim": "transfer",
+   "does": "turns a true but misleading sentence into an honest one"
+  }
+ },
+ "errors": {
+  "adds-the-hint": {
+   "looks": "puts into the report what was only suggested",
+   "suggests": "one understood it at once",
+   "next": "could the speaker take it back without contradicting themselves?"
+  },
+  "leaves-the-gap-or-wrong": {
+   "looks": "fills he, here or now wrongly",
+   "suggests": "the nearest person or day was taken",
+   "next": "who speaks, when, and where?"
+  },
+  "wrong-sense": {
+   "looks": "takes the other sense of a word",
+   "suggests": "it is the more common one",
+   "next": "which sense fits the scene?"
+  },
+  "taken-for-false": {
+   "looks": "takes a true sentence for a false one",
+   "suggests": "one feels misled",
+   "next": "check only the words against the facts"
+  },
+  "taken-for-misleading": {
+   "looks": "thinks that it misleads",
+   "suggests": "one expects a trick",
+   "next": "what would the listener believe now? is it so?"
+  },
+  "taken-for-honest": {
+   "looks": "overlooks how the listener is misled",
+   "suggests": "each word is true",
+   "next": "what does the listener believe now, and does it fit the facts?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-exact-report",
+   "can": "report",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Monday. Ada points at Ben: “He was here yesterday.”",
+      "a": "Ben was in that place on Sunday.",
+      "no": {
+       "Ben was there on Sunday and is gone.": "adds-the-hint",
+       "Ben was in that place on Monday.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Leo, about his sister Mia: “She sings.” Somebody had asked who could make music at the party.",
+      "a": "Mia sings.",
+      "no": {
+       "Mia could make music at the party.": "adds-the-hint",
+       "Leo sings.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rosa at the river: “The bank is wet.”",
+      "a": "The edge of the river is wet.",
+      "no": {
+       "One should not sit down there.": "adds-the-hint",
+       "The house with the money is wet.": "wrong-sense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Omar on the phone in Rome, to Tess in Oslo: “It is raining here.”",
+      "a": "It is raining in Rome.",
+      "no": {
+       "Omar is staying at home.": "adds-the-hint",
+       "It is raining in Oslo.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Is there still some soup?” Mom: “The pot is on the stove.”",
+      "a": "The pot is on the stove.",
+      "no": {
+       "There is still some soup.": "adds-the-hint",
+       "The pot is in the oven.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Kai, after the game: “Two of us scored.” His team is the Foxes.",
+      "a": "Two players of the Foxes scored.",
+      "no": {
+       "Exactly two Foxes scored, and Kai.": "adds-the-hint",
+       "Two of the other team scored.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ira to Jo on the evening of May 3: “I will bring you the book tomorrow.”",
+      "a": "Ira will bring Jo the book on May 4.",
+      "no": {
+       "Ira has finished reading the book.": "adds-the-hint",
+       "Jo will bring Ira the book on May 4.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Finn on the baseball field: “My bat is broken.”",
+      "a": "Finn's baseball bat is broken.",
+      "no": {
+       "Finn cannot play on today.": "adds-the-hint",
+       "Finn's flying animal is hurt.": "wrong-sense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Uma: “I tried to open the jar.”",
+      "a": "Uma made an effort to open the jar.",
+      "no": {
+       "Uma did not get the jar open.": "adds-the-hint",
+       "Uma has opened a lot of jars.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gus: “Lena has a cat.” Somebody had asked whether Lena has any pets.",
+      "a": "Lena has a cat.",
+      "no": {
+       "Lena has just this one pet.": "adds-the-hint",
+       "Gus has a cat.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "At a quarter to eight Dan says: “The shop closes in a quarter of an hour.”",
+      "a": "The shop closes at eight.",
+      "no": {
+       "You should hurry now.": "adds-the-hint",
+       "The shop closes at a quarter past.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Amy about the neighbor: “He plays the piano every night at eleven.”",
+      "a": "The neighbor plays at eleven every night.",
+      "no": {
+       "The neighbor is a nuisance to Amy.": "adds-the-hint",
+       "The neighbor played last night only.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pia holds up her glass: “This is empty.”",
+      "a": "The glass that Pia holds is empty.",
+      "no": {
+       "Pia would like some more to drink.": "adds-the-hint",
+       "The bottle in front of Pia is empty.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sol: “Some of my socks are red.”",
+      "a": "At least some of Sol's socks are red.",
+      "no": {
+       "Some of Sol's socks are not red.": "adds-the-hint",
+       "All the red socks belong to Sol.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Vera at the bus stop on Friday: “It did not come the day before yesterday.”",
+      "a": "The bus did not come on Wednesday.",
+      "no": {
+       "The bus is never on time here.": "adds-the-hint",
+       "The bus did not come on Thursday.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A guard in front of the old tower: “It is closed until four.”",
+      "a": "The tower is closed until four.",
+      "no": {
+       "The tower opens at four.": "adds-the-hint",
+       "The gift shop is closed until four.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tom to Nia, who has asked for the way: “There is a map at the corner.”",
+      "a": "At the corner there is a map.",
+      "no": {
+       "The map shows the way that Nia needs.": "adds-the-hint",
+       "At the corner Nia has a map.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lu, a carpenter, at work: “I need new nails.”",
+      "a": "Lu needs new nails of metal.",
+      "no": {
+       "Lu has used up all the old ones.": "adds-the-hint",
+       "Lu's fingernails are broken.": "wrong-sense"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Eli: “If you help me, you get an apple.” He speaks to Zoe.",
+      "a": "If Zoe helps Eli, she gets an apple.",
+      "no": {
+       "Only if Zoe helps Eli does she get one.": "adds-the-hint",
+       "If Eli helps Zoe, she gets an apple.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mei: “My brother or my sister has the key.”",
+      "a": "At least one of the two has the key.",
+      "no": {
+       "Mei does not know which of them has it.": "adds-the-hint",
+       "Both of them have a key of their own.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Raf on June 10: “I have been in the choir since last month.”",
+      "a": "Raf has been in the choir since May.",
+      "no": {
+       "Raf enjoys being in the choir.": "adds-the-hint",
+       "Raf has been in the choir since June.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Jan to her aunt Ina: “Your letter came.”",
+      "a": "Ina's letter came.",
+      "no": {
+       "Jan has read Ina's letter.": "adds-the-hint",
+       "Jan's own letter came.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ben in the orchestra: “The trumpet was too loud.”",
+      "a": "The trumpet was too loud.",
+      "no": {
+       "The other instruments were not too loud.": "adds-the-hint",
+       "The trumpet was not loud enough.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ana in the library, in a whisper: “They are looking at us.” She nods toward two boys.",
+      "a": "The two boys are looking at Ana and her friend.",
+      "no": {
+       "The two boys want Ana to be quieter now.": "adds-the-hint",
+       "Ana and her friend are looking at the boys.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Dina: “I saw a man with a telescope. It was mine, and he was carrying it.”",
+      "a": "A man was carrying Dina's telescope.",
+      "no": {
+       "A man had stolen Dina's telescope.": "adds-the-hint",
+       "Dina saw a man through her telescope.": "wrong-sense"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Noa in the kitchen: “The oven is on.”",
+      "a": "The oven in that kitchen is on.",
+      "no": {
+       "Noa is baking something in the oven.": "adds-the-hint",
+       "The oven stands on something.": "wrong-sense"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Max: “I did not break all the plates.”",
+      "a": "It is not so that Max broke every plate.",
+      "no": {
+       "Max broke some of the plates, not all.": "adds-the-hint",
+       "Max did not break a single plate.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Lea, at the finish: “Ned was faster than me.”",
+      "a": "Ned was faster than Lea.",
+      "no": {
+       "Lea came in second, behind Ned.": "adds-the-hint",
+       "Lea was faster than Ned.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ron on Tuesday: “I have not eaten any sweets today.”",
+      "a": "Ron has eaten no sweets on Tuesday.",
+      "no": {
+       "Ron ate some sweets on Monday.": "adds-the-hint",
+       "Ron never eats any sweets.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Bea, a teacher: “Ivo's handwriting is neat.” Somebody had asked how good his essay was.",
+      "a": "Ivo writes neatly.",
+      "no": {
+       "Ivo's essay is not very good.": "adds-the-hint",
+       "Ivo's essay is neatly built.": "leaves-the-gap-or-wrong"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Cem on the mountain: “We were up here last year, too.” He is with his father.",
+      "a": "Cem and his father were there in the year before.",
+      "no": {
+       "Cem and his father come up there every year.": "adds-the-hint",
+       "Cem and his father were in the valley last year.": "leaves-the-gap-or-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-false-misleading",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "f": "what is said is false",
+     "m": "it is true, but the listener will believe something false",
+     "h": "it is true and does not mislead"
+    },
+    "items": [
+     {
+      "t": "Tom ate all six plums.\nMom: “Who ate the plums?” Tom: “I had only two.”",
+      "g": "f",
+      "w": "r1",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Tom ate all six plums.\nMom: “Who ate the plums?” Tom: “I had two.”",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Tom ate two of six plums, his sister four.\nMom: “Who ate them?” Tom: “I had two.”",
+      "g": "h",
+      "w": "r3",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Ida has not begun her essay.\n“How far are you?” “I have written half of it.”",
+      "g": "f",
+      "w": "r4",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Ida has not begun her essay.\n“How far are you?” “It is not finished yet.”",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Ida has one page left to write.\n“How far are you?” “It is not finished yet.”",
+      "g": "h",
+      "w": "r6",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Leo's bike has new brakes and a flat tire.\nThe buyer: “Is everything all right with it?” Leo: “Everything.”",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Leo's bike has new brakes and a flat tire.\nThe buyer: “Is everything all right with it?” Leo: “The brakes are new.”",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Leo's bike has new brakes and a flat tire.\nThe buyer: “Is everything all right with it?” Leo: “The brakes are new, but one tire is flat.”",
+      "g": "h",
+      "w": "r9",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Kim came last of three.\nGrandpa: “How did the race go?” Kim: “I came in second.”",
+      "g": "f",
+      "w": "r10",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Kim came second of two.\nGrandpa: “How did the race go?” Kim: “I came in second!”",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Kim came second of forty.\nGrandpa: “How did the race go?” Kim: “I came in second!”",
+      "g": "h",
+      "w": "r12",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "The shop is closed today.\nA stranger: “Where can I get bread?” Ana: “The shop at the corner is open.”",
+      "g": "f",
+      "w": "r13",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "The shop is closed today, and Ana knows it.\nA stranger: “Where can I get bread?” Ana: “There is a shop at the corner.”",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "The shop is open.\nA stranger: “Where can I get bread?” Ana: “There is a shop at the corner.”",
+      "g": "h",
+      "w": "r15",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Finn broke the vase.\n“Do you know what happened to it?” Finn: “No idea.”",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "The cat was on the table this morning. Later Finn broke the vase.\n“Do you know what happened to it?” Finn: “The cat was on the table this morning.”",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "This morning the cat jumped on the table and broke the vase. Finn saw it.\n“Do you know what happened to it?” Finn: “The cat was on the table this morning.”",
+      "g": "h",
+      "w": "r18",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Mia has been to Paris once, for a day.\n“Do you know Paris?” Mia: “I go there every year.”",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Mia only changed trains in Paris last summer.\n“Do you know Paris?” Mia: “I was there last summer.”",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Mia spent two weeks in Paris last summer.\n“Do you know Paris?” Mia: “I was there last summer.”",
+      "g": "h",
+      "w": "r21",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Of ten people asked, three like the juice.\nThe poster: “Most people like it!”",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Only three people were asked, and two of them like the juice.\nThe poster: “Two out of three like it!”",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Three thousand people were asked, picked at random. Two thousand like the juice.\nThe poster: “Two out of three of those asked like it!”",
+      "g": "h",
+      "w": "r24",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Omar has not fed the fish.\n“Did you feed them?” Omar: “Yes, just now.”",
+      "g": "f",
+      "w": "r25",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Omar was just at the tank, but he has not fed the fish.\n“Did you feed them?” Omar: “I was standing at the tank just now.”",
+      "g": "m",
+      "w": "r26",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Omar has not fed the fish. He was at the tank, and the food was used up.\n“Did you feed them?” Omar: “I was at the tank, but the food is used up.”",
+      "g": "h",
+      "w": "r27",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "Uma lost the borrowed book.\n“Where is my book?” Uma: “I gave it back to you.”",
+      "g": "f",
+      "w": "r28",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Uma lost the borrowed book.\n“Where is my book?” Uma: “I do not have it with me today.”",
+      "g": "m",
+      "w": "r29",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Uma left the borrowed book at home.\n“Where is my book?” Uma: “I do not have it with me today.”",
+      "g": "h",
+      "w": "r30",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     },
+     {
+      "t": "His aunt drew the horse in Gus's picture.\n“All on your own?” Gus: “All of it.”",
+      "g": "f",
+      "w": "r31",
+      "e": {
+       "m": "taken-for-misleading",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "His aunt drew the horse in the picture. Gus drew the rest, for three hours.\n“All on your own?” Gus: “I drew for three hours!”",
+      "g": "m",
+      "w": "r32",
+      "e": {
+       "f": "taken-for-false",
+       "h": "taken-for-honest"
+      }
+     },
+     {
+      "t": "Gus drew everything in the picture, for three hours.\n“All on your own?” Gus: “I drew for three hours!”",
+      "g": "h",
+      "w": "r33",
+      "e": {
+       "f": "taken-for-false",
+       "m": "taken-for-misleading"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "taking-the-minutes",
+   "can": "minutes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Monday, June 2, in the club room. Ada: “I was here yesterday. The door was open, and some of the paint was gone.”",
+      "r": "Ada was in the club room on Sunday, June 1. The door was open. At least a part of the paint was missing.",
+      "h": "that somebody had taken the paint; that not all of it was gone; that Ada did not leave the door open herself"
+     },
+     {
+      "c": "Friday, in the kitchen. Ben: “If somebody washes up, they get the last piece of cake. I washed up yesterday.”",
+      "r": "Whoever washes up gets the last piece. Ben washed up on Thursday.",
+      "h": "that Ben should not have to do it today; that only the one who washes up gets the cake"
+     },
+     {
+      "c": "Tuesday, on the field. The coach: “Two of you were on time. I am not saying who.”",
+      "r": "At least two of the team were on time. The coach will not name them.",
+      "h": "that the others were late; that the coach is annoyed"
+     },
+     {
+      "c": "Saturday, at the boat. Rosa: “Kim tried to start the motor. Then it got quiet.”",
+      "r": "Kim made an effort to start the motor. After that it was quiet.",
+      "h": "that the motor did not start; that it got quiet because of Kim"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene: {c}",
+   "ask": "you take the minutes; draw two columns: “said” and “suggested” | in the first replace he, here, yesterday, you by names, places and dates | test each line of the first column: could the speaker add “I did not mean that” without contradicting themselves? if so, move it to the second | compare “said”: {r} | compare “suggested”: {h} | which line was hard to place? write why | now write one question to the speaker that settles a suggestion",
+   "watch": [
+    {
+     "see": "almost everything stands in the first column",
+     "means": "one hears what is suggested at once",
+     "next": "test each line with “In fact ...”: “Two were on time. In fact, all of you were.”"
+    },
+    {
+     "see": "“yesterday” still stands in your minutes",
+     "means": "whoever reads them in a month will not know which day",
+     "next": "put in the date"
+    },
+    {
+     "see": "you left out something that was said",
+     "means": "perhaps it seemed unimportant",
+     "next": "minutes do not choose"
+    },
+    {
+     "see": "you cannot decide on one line",
+     "means": "the line is disputed in places, even among philosophers",
+     "next": "write it down with a question mark and your reason"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "true-but",
+   "can": "mislead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“I did not break the window with the ball.”",
+      "f": "the speaker broke it with a stone",
+      "l": "that the speaker did not break it",
+      "h": "“It was me. I did it with a stone.”"
+     },
+     {
+      "s": "“Our tea contains no sugar!” on a package",
+      "f": "this kind of tea never does",
+      "l": "that other teas of this kind have some",
+      "h": "“Like all teas of this kind, without sugar.”"
+     },
+     {
+      "s": "“I have already done some of the dishes.”",
+      "f": "one spoon",
+      "l": "that a good part is done",
+      "h": "“I have washed one spoon so far.”"
+     },
+     {
+      "s": "“Nobody has ever complained about this tent.”",
+      "f": "not one has been sold yet",
+      "l": "that many people are content with it",
+      "h": "“This tent is new. You would be the first to try it.”"
+     },
+     {
+      "s": "“My team has not lost a game this month.”",
+      "f": "there was no game this month",
+      "l": "that the team has won",
+      "h": "“We have not played this month.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the sentence: {s}\nthe facts: {f}",
+   "ask": "is the sentence true, word for word? check it against the facts | what will somebody believe who does not know the facts? write it down; compare: {l} | is that so? if not, the sentence misleads | write an honest sentence, not longer than two lines; compare: {h} | was the first one a lie? write the best reason for yes and the best one for no; many say: to lie one has to say something false | is it better than a lie, just as bad, or worse? say what you think and why | think of one time when you did this yourself; you need not write it down",
+   "watch": [
+    {
+     "see": "you call the sentence false",
+     "means": "read it again, word for word",
+     "next": "what is false is only what one believes after it"
+    },
+    {
+     "see": "your honest sentence is three lines of excuses",
+     "means": "one fact is enough",
+     "next": "cross out all that the listener does not need"
+    },
+    {
+     "see": "you say: “It is their own fault if they believe that”",
+     "means": "the speaker could foresee it",
+     "next": "ask: did you want them to believe it?"
+    },
+    {
+     "see": "you can no longer trust any sentence",
+     "means": "most people do not mean to trick you",
+     "next": "one friendly question often settles it: “All of the dishes?”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "said or suggested, and the maxims behind it": "grice-conversational-implicature",
+  "what stands on a slip of paper that somebody finds": "pragmatics-semantics-boundary",
+  "some, or, warm: scales": "scalar-implicature-pragmatics",
+  "taken for granted": "presupposition-and-assertion"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/grice/",
+  "https://plato.stanford.edu/entries/implicature/",
+  "https://plato.stanford.edu/entries/pragmatics/"
+ ],
+ "lines": {
+  "g1.i1": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i1.why": "“He” is Ben, “yesterday” is Sunday. That he has left again is not in the words.",
+  "g1.i2": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i2.why": "“She” is Mia. That she could sing at the party is only suggested.",
+  "g1.i3": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i3.why": "At the river the edge is meant. The advice is only suggested.",
+  "g1.i4": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i4.why": "“Here” is where the speaker is.",
+  "g1.i5": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i5.why": "The words speak only of the pot. That there is soup in it one works out.",
+  "g1.i6": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i6.why": "“Us” is his team. Whether Kai was one of the two is left open.",
+  "g1.i7": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i7.why": "“I” is Ira, “you” is Jo, “tomorrow” is May 4.",
+  "g1.i8": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i8.why": "On the field the bat for hitting is meant. Perhaps somebody lends him another.",
+  "g1.i9": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i9.why": "One can go on: “... and it was quite easy.” So failing was only suggested.",
+  "g1.i10": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i10.why": "He could add: “And a turtle.” So “only a cat” was not said.",
+  "g1.i11": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Fifteen minutes from a quarter to eight. “Hurry” is the hint.",
+  "g1.i12": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Perhaps she loves to listen. The words leave it open.",
+  "g1.i13": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i13.why": "“This” is what she holds up. The wish is understood along with it.",
+  "g1.i14": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i14.why": "He could add: “In fact, all of them.” It would be no contradiction.",
+  "g1.i15": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Two days before Friday. She speaks of one day only.",
+  "g1.i16": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i16.why": "He could add: “And after that as well, for today there is a wedding.”",
+  "g1.i17": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i17.why": "That it helps her is what one expects. He did not say so.",
+  "g1.i18": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i18.why": "At work the metal ones are meant. The old ones may be bent, or too short.",
+  "g1.i19": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i19.why": "What happens without help was not said.",
+  "g1.i20": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i20.why": "Perhaps it is a riddle and she knows quite well.",
+  "g1.i21": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Last month was May. Whether he enjoys it stays open.",
+  "g1.i22": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i22.why": "“Your” points to Ina. Perhaps the letter is lying there unopened.",
+  "g1.i23": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i23.why": "He could go on: “The drums as well.”",
+  "g1.i24": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i24.why": "“They” are the boys. Why they look is not said.",
+  "g1.i25": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The second sentence settles the sense. He may have been bringing it back.",
+  "g1.i26": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i26.why": "“On” means that it is running. Perhaps it was forgotten.",
+  "g1.i27": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i27.why": "It would also be true if he had broken none.",
+  "g1.i28": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i28.why": "Three others may have come in between.",
+  "g1.i29": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i29.why": "“Today” makes one think of yesterday. Nothing was said about it.",
+  "g1.i30": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i30.why": "She speaks of the writing only. What she leaves out lets one guess.",
+  "g1.i31": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i31.why": "Two years make no habit. “Here” is the mountain.",
+  "g2.r1": "Six are not only two.",
+  "g2.r2": "He did have two, and four more. Mom will believe that somebody else ate the rest.",
+  "g2.r3": "It is so, and Mom believes just what is right.",
+  "g2.r4": "No half is there.",
+  "g2.r5": "Not begun is not finished either. But one believes that she has begun.",
+  "g2.r6": "She has begun and is not done, and that is how one takes it.",
+  "g2.r7": "The tire is not all right.",
+  "g2.r8": "The brakes are. About the tire he is silent, and the buyer thinks it is fine.",
+  "g2.r9": "He names what matters to the buyer.",
+  "g2.r10": "Kim was third.",
+  "g2.r11": "It is so. But Grandpa thinks of a long row of runners behind.",
+  "g2.r12": "Thirty-eight were behind, as Grandpa supposes.",
+  "g2.r13": "It is closed.",
+  "g2.r14": "There is one. But the stranger will walk there for nothing.",
+  "g2.r15": "The stranger will get bread there.",
+  "g2.r16": "He knows quite well.",
+  "g2.r17": "She was. But now the cat is blamed.",
+  "g2.r18": "One thinks of the cat, and rightly.",
+  "g2.r19": "Once is not every year.",
+  "g2.r20": "The station is in Paris. But one imagines streets and towers.",
+  "g2.r21": "She has seen the city, just as one thinks.",
+  "g2.r22": "Three of ten are not most.",
+  "g2.r23": "It was so with these three. One takes it for a large survey.",
+  "g2.r24": "Here the number means what one thinks.",
+  "g2.r25": "He did not.",
+  "g2.r26": "He was. But it sounds like a yes.",
+  "g2.r27": "Now it is clear that they are still hungry.",
+  "g2.r28": "She never gave it back.",
+  "g2.r29": "True for every day to come. One believes that it is lying at her home.",
+  "g2.r30": "It is at home, just as one takes it.",
+  "g2.r31": "The horse is his aunt's.",
+  "g2.r32": "He did. The help he passes over.",
+  "g2.r33": "The answer amounts to yes, and yes is right.",
+  "g2": "First the facts, then what is said. What about it? Tap one. Then tap the check mark.",
+  "g2.f": "what is said is false",
+  "g2.m": "it is true, but the listener will believe something false",
+  "g2.h": "it is true and does not mislead"
+ }
+}

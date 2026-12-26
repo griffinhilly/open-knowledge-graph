@@ -1,0 +1,915 @@
+{
+ "topic": "conclusion-strategies-purposes",
+ "learner": "self",
+ "understand": {
+  "purp": "the ending has to finish what this text set out to do for this reader",
+  "four": "four ways: bring the points together; say what follows; ask the reader to do something; return to the opening",
+  "mix": "they can be combined, and there are others",
+  "earn": "an ending is earned if the text before it has given the reason",
+  "call": "a request needs a reader who can do it",
+  "circle": "going back to the opening only works if the picture now means more",
+  "no": "no new evidence; not the claim word for word"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the strategy of an ending"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "chooses the ending that fits purpose and reader"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "writes different endings for one text and chooses for a reader"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "judges in real texts whether an ending is earned"
+  }
+ },
+ "errors": {
+  "way-as-s": {
+   "looks": "takes it for bringing the points together",
+   "suggests": "it looks back at something from the text",
+   "next": "are there two or more points in it, joined into one thought?"
+  },
+  "way-as-i": {
+   "looks": "takes it for something that follows",
+   "suggests": "it speaks of a time after the text",
+   "next": "does it point to a result, or does it ask, return or join?"
+  },
+  "way-as-a": {
+   "looks": "takes it for a request",
+   "suggests": "it sounds urgent",
+   "next": "is there an action that this reader could do now?"
+  },
+  "way-as-c": {
+   "looks": "takes it for a return to the opening",
+   "suggests": "it names something that you know from the text",
+   "next": "lay it beside the first sentence: is the same thing there again?"
+  },
+  "asks-the-wrong-reader": {
+   "looks": "chooses a request that this reader cannot carry out, or that the text did not lead to",
+   "suggests": "a request sounds strong",
+   "next": "who reads this, and what can they do?"
+  },
+  "leaves-the-job-undone": {
+   "looks": "chooses an ending that is true but does not finish this text",
+   "suggests": "it is short and correct",
+   "next": "what did the writer want from the reader?"
+  },
+  "brings-something-new": {
+   "looks": "chooses an ending with something the text never showed",
+   "suggests": "it is interesting",
+   "next": "was this shown before?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-end",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "s": "It brings the points together into one thought",
+     "i": "It says what follows, or what to see differently",
+     "a": "It asks the reader to do something",
+     "c": "It returns to the picture of the beginning"
+    },
+    "items": [
+     {
+      "t": "Opening: Why did the old mill close?\nEnd: Low water, new machines and one bad summer: no single one closed it, but together they did.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: What makes a good umpire?\nEnd: Knowing the rules, standing close and staying calm are one skill in the end, that of being believed.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Two brothers wrote about the same war.\nEnd: The one counts and the other mourns, and only side by side do they tell the whole.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Our garden plot had three owners.\nEnd: The first dug, the second planted, and the third let it grow, so the garden is the work of all.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: The poem uses three colors.\nEnd: White, gray and black turn out to be one road, on which the light goes slowly out.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: How do crows learn?\nEnd: They watch, they try, they remember; take one away and the other two are of little use.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Is the old sign worth keeping?\nEnd: Its age, its odd spelling and the story of its painter all say the same: it belongs to this street.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Three songs, one singer.\nEnd: What sounded like three moods is a single question, asked louder each time.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "i": "way-as-i",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Sound travels farther at night.\nEnd: Whoever builds a house by a road should therefore think of the night as well as of noon.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Three councils forgot the same street.\nEnd: From now on, a blank spot on a map looks less like nothing and more like a choice.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: How our town got its name.\nEnd: If this is right, the oldest part is not the hill but the harbor.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Why the hero never lies.\nEnd: So when he falls silent in the last act, the silence itself has to be heard as an answer.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Cheap glue lasts as long as the expensive one.\nEnd: A high price, then, is no measure of how long a thing will hold.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Bees visit blue first.\nEnd: That means a gray city roof with blue flowers may be more to them than a green one without.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: The diary was written years later.\nEnd: What it tells us about, then, is less the war than how one man wished to remember it.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Old films used few words.\nEnd: This may be why they can be understood today in countries that they were never made for.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "s": "way-as-s",
+       "a": "way-as-a",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: The night bus is to be cut.\nEnd: The council meets on the 4th. Send it two lines about when you last took that bus.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Half the bread in our cafeteria comes back.\nEnd: Tomorrow, ask for one slice first, and come again for the second.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Nobody reads the notice board.\nEnd: Take down one old sheet each time you pin up a new one.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: The recipe is older than the book.\nEnd: Ask the oldest cook you know how it was made, and write it down this week.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Repairs cost less than we think.\nEnd: Before the next thing goes in the bin, bring it to the table by the door on Friday.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: Our library lends out tools.\nEnd: So leave the drill in the shop, and look on the lowest shelf first.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: The choir has no low voices left.\nEnd: If yours is one, come on Tuesday at six; nobody has to sing alone.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: How a rumor grew in our street.\nEnd: The next time you hear one, ask who saw it before you pass it on.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "c": "way-as-c"
+      }
+     },
+     {
+      "t": "Opening: On my desk lies a key that fits no door.\nEnd: The key still fits no door. I have stopped looking for one.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: “It never snows here,” said the driver.\nEnd: When we left, the driver was sweeping snow off the hood and said nothing at all.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: The clock in the hall is seven minutes slow.\nEnd: It would be easy to set the clock right. After this winter, nobody in the hall wants to.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: A chair stands empty in the photo.\nEnd: Look at the photo once more: the chair is not empty; it is being kept.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: Row 14, seat 3: that is where it began.\nEnd: The theater is a garage today. A blue car stands about where row 14 was.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: The first line of the letter is crossed out.\nEnd: Now one can guess what stood in that crossed-out line, and why it had to go.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: There are eleven steps to the cellar.\nEnd: Eleven steps: I counted them again on the last day, going up.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Opening: My uncle’s map has a hole in the middle.\nEnd: We lived, it turns out, just where the hole is.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "s": "way-as-s",
+       "i": "way-as-i",
+       "a": "way-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-ending-for-this-reader",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Letter to the principal: the back door jams; two people were stuck.",
+      "a": "Could the lock be looked at before Monday?",
+      "no": {
+       "Doors have been locked since ancient times.": "leaves-the-job-undone",
+       "Every pupil should learn to mend a lock.": "asks-the-wrong-reader"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Essay for class: two causes of the flood of 1910, heavy snow and a new wall.",
+      "a": "The snow brought the water, and the wall kept it in the town.",
+      "no": {
+       "Tear down the walls along all of our rivers now, and do it before the next snow falls!": "asks-the-wrong-reader",
+       "A third cause was the mayor, who was on a trip.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A personal piece on learning to bake with a neighbor.",
+      "a": "I still burn the first tray. I think she does it, too, on purpose.",
+      "no": {
+       "Bread was first baked many thousand years ago.": "brings-something-new",
+       "You, too, should visit your neighbors on Sunday and bake a loaf of bread with them.": "asks-the-wrong-reader"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Instructions: how to fold a paper box.",
+      "a": "Press the last flap in: the box now stands by itself.",
+      "no": {
+       "Paper boxes tell us much about our age, which has forgotten how to use its hands.": "leaves-the-job-undone",
+       "Boxes can also be made from sheet metal.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Speech to parents: the school play needs a stage crew.",
+      "a": "The list hangs by the door. Two evenings are enough.",
+      "no": {
+       "Theater has always been a mirror of life.": "leaves-the-job-undone",
+       "The play of last year had a crew of nine, and two of them have moved away since.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Report on a test: three glues, 20 joints each; glue B held longest.",
+      "a": "For wood like ours, glue B is the first choice.",
+      "no": {
+       "Please throw your other glues away today.": "asks-the-wrong-reader",
+       "Glue D, which we did not test, may be better.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Article on a rare beetle that lives only in old logs.",
+      "a": "A tidy forest, it seems, can be an empty one.",
+      "no": {
+       "Go out and turn over every log you find, and count the beetles that you see there.": "asks-the-wrong-reader",
+       "The beetle has six legs, as beetles do.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Review of a museum: great objects, tiny labels.",
+      "a": "Go, and take somebody along who reads small print.",
+      "no": {
+       "The director was born in a small village.": "brings-something-new",
+       "In short, there are objects, and there are labels.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Essay: the poem speaks of rain but means waiting.",
+      "a": "When the rain stops in the last line, so does the hope.",
+      "no": {
+       "Everyone ought to read a poem before breakfast.": "asks-the-wrong-reader",
+       "The poet also wrote two plays and a cookbook, which were printed in the same year.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Note to a new classmate: how our school day works.",
+      "a": "If you get lost, ask for room 12; somebody is always there.",
+      "no": {
+       "Our school day is therefore a complicated thing, with many rooms, many bells and many people.": "leaves-the-job-undone",
+       "A school in another town starts at nine o’clock.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Essay that compares two bridges, one of stone, one of steel.",
+      "a": "The one was built to stay, the other to be there quickly.",
+      "no": {
+       "The two bridges have now been described at length.": "leaves-the-job-undone",
+       "A wooden bridge a mile off has no cars at all, since it is too narrow for them.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Letter to a newspaper: the crossing by the pool needs a light.",
+      "a": "The town decides on the 12th; the meeting is open to all.",
+      "no": {
+       "Crossings are places where two roads meet, and there are many of them in every town.": "leaves-the-job-undone",
+       "Engineers should invent a better kind of light.": "asks-the-wrong-reader"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "History report: why the harbor moved.",
+      "a": "The town did not leave the sea; the sea left the town.",
+      "no": {
+       "Stop the sand before it is too late!": "asks-the-wrong-reader",
+       "The report has now come to its end, in which I have written about the harbor.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A farewell text for a tree that was felled in the yard.",
+      "a": "In June we will notice where the shade used to be.",
+      "no": {
+       "Sign up now and get your own tree delivered.": "asks-the-wrong-reader",
+       "Trees consist of roots, a trunk and branches.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Science text for younger pupils: why ice floats.",
+      "a": "So a lake freezes from the top, and fish can live below.",
+      "no": {
+       "Write to your town and ask for more lakes.": "asks-the-wrong-reader",
+       "Ice cream, by the way, has air in it, too, which is why a full tub weighs so little.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Essay: school should start later; reasons were sleep and bus times.",
+      "a": "An hour later would help the sleepers and the drivers alike.",
+      "no": {
+       "School should start later, and that is my opinion.": "leaves-the-job-undone",
+       "And lunch, by the way, is far too short as well, and the hall is too loud to eat in.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Club newsletter: we need new shelves; the shop gives a discount in May.",
+      "a": "Bring a dollar on Friday, and we can order in time.",
+      "no": {
+       "Shelves are useful, for things can stand on them.": "leaves-the-job-undone",
+       "Shops everywhere ought to give more discounts.": "asks-the-wrong-reader"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Portrait of a clock mender, 81 years old.",
+      "a": "When I leave, he turns the sign to “Back in 5 minutes.” It has said so since 1974.",
+      "no": {
+       "Bring him your clocks, all of you, by tomorrow noon, for he will not be there forever.": "asks-the-wrong-reader",
+       "He is, all in all, a man who mends clocks.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Manual for a lamp: how to change the battery cover.",
+      "a": "The lamp blinks twice when the cover is shut.",
+      "no": {
+       "Light has always meant a lot to human beings.": "leaves-the-job-undone",
+       "Our firm also makes a very good radio.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Essay: the hero lies three times, and each lie is smaller.",
+      "a": "By the third lie he is almost honest, and that is his change.",
+      "no": {
+       "Nobody should tell a lie, not even a small one.": "asks-the-wrong-reader",
+       "He also has a horse, which I have not mentioned, though it stands in the yard the whole time.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Petition for a bench at the bus stop.",
+      "a": "Sign below if you, too, have stood here in the rain.",
+      "no": {
+       "A bench is a seat for more than one person.": "leaves-the-job-undone",
+       "The first benches in our town were made of stone.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Report on noise in the hall: loudest at noon, because of the hard floor.",
+      "a": "A carpet would do more than any sign that says “Quiet.”",
+      "no": {
+       "The hall is loud, as was said at the start, and my numbers have now shown this.": "leaves-the-job-undone",
+       "The kitchen, too, has a floor, but of wood.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Travel story: we missed the last boat and slept in a barn.",
+      "a": "I have forgotten the island. The barn I could draw for you.",
+      "no": {
+       "Always check the timetable before you set out.": "asks-the-wrong-reader",
+       "The boats run from April until the end of October.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Essay: two translations of one line, one close, one free.",
+      "a": "The close one keeps the words, the free one keeps the joke.",
+      "no": {
+       "Learn the language, and you will need neither.": "asks-the-wrong-reader",
+       "There is a third one, which I have not read, since it was out of the library that week.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Info sheet: how to report a broken street lamp.",
+      "a": "Give the number on the pole; then the crew finds it at night.",
+      "no": {
+       "Broken lamps are, of course, no use to anybody, least of all to those who walk home late.": "leaves-the-job-undone",
+       "The town should buy lamps that never break.": "asks-the-wrong-reader"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Speech at a farewell for a coach.",
+      "a": "On Monday someone else will hold the stopwatch. We will still hear you.",
+      "no": {
+       "To conclude, I have now listed your main qualities, of which there were a good many.": "leaves-the-job-undone",
+       "Before you came, the team had a very different coach.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Essay: why the villain gets the best jokes.",
+      "a": "We laugh with him, and notice too late whose side we are on.",
+      "no": {
+       "Authors must stop writing such villains at once and give the good jokes to the good people.": "asks-the-wrong-reader",
+       "The villain wears a green coat in chapter two.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Report on a survey: 6 of 10 pupils skip the salad bar when the line is long.",
+      "a": "A second pair of tongs may change more than a new salad.",
+      "no": {
+       "Pupils should be patient and stand in line gladly, even when it reaches out of the door.": "asks-the-wrong-reader",
+       "The survey was a survey about the salad bar.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Text for a school blog: how we built a raft that sank.",
+      "a": "Next year: fewer nails, more barrels, and the same crew.",
+      "no": {
+       "Rafts were already in use a very long time ago.": "brings-something-new",
+       "Thus we have seen that our raft was a raft that sank.": "leaves-the-job-undone"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Letter to an author after reading the book.",
+      "a": "Did Mara know from the start? I would love to hear from you.",
+      "no": {
+       "This concludes my letter about your latest book.": "leaves-the-job-undone",
+       "All readers should write letters to you every week.": "asks-the-wrong-reader"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-text-four-endings",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Our street has 14 trees. In July it is 9 degrees cooler under them than on the square. Four of them are to go for parking places.”",
+      "r": "the town council; a class that studies heat; a neighbor who moves away"
+     },
+     {
+      "t": "“The old cinema has 90 seats and one screen. On Mondays it shows films that nobody else shows. On Mondays it is full.”",
+      "r": "the owner; readers of a school blog; somebody who has never been there"
+     },
+     {
+      "t": "“For a week I wrote down each time I said ‘sorry.’ It was 61 times. Only 9 times had I done anything wrong.”",
+      "r": "a friend who does the same; a teacher; yourself in a year"
+     },
+     {
+      "t": "“The recipe says: stir until your arm hurts. My machine has no arm. The cream was done in two minutes, and it was not the same.”",
+      "r": "the person who wrote the recipe; a cooking club; the maker of the machine"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a short text, invented: {t}",
+   "ask": "write four endings of one or two sentences each: one that joins the points, one that says what follows, one that asks the reader for an action, one that returns to the first sentence | possible readers: {r}; choose one | which ending suits this reader? put a star beside it and write why in one sentence | check three marks: no ending has a fact that is not in the text; none copies a sentence from it; the action is something this reader can do | change the reader: does the star move?",
+   "watch": [
+    {
+     "see": "two of your endings sound alike",
+     "means": "the four ways can overlap",
+     "next": "cover the text: which one could stand under many texts? sharpen that one"
+    },
+    {
+     "see": "the request is “we should all care more”",
+     "means": "nobody can do that by Monday",
+     "next": "name an action, a place or a day"
+    },
+    {
+     "see": "the return only repeats the first sentence",
+     "means": "then nothing has happened on the way",
+     "next": "change one word in it that shows what we know now"
+    },
+    {
+     "see": "no ending seems right",
+     "means": "it can take a mixture",
+     "next": "join the best halves of two"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "collect-three-endings",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "three articles from a newspaper or magazine",
+      "m": "how many ask you to do something?"
+     },
+     {
+      "w": "the last pages of three nonfiction books or chapters",
+      "m": "does one return to its first page?"
+     },
+     {
+      "w": "three texts from your schoolbooks or your own old papers",
+      "m": "which one simply stops?"
+     }
+    ]
+   },
+   "materials": "paper, pencil, {w}",
+   "setup": "take {w}",
+   "ask": "read the opening and the last paragraph of each | write the way of ending beside it: joins, follows, asks, returns, or something else | read the middle: which sentence there gives the ending its right? copy it | {m} | write a different ending for one of them in two sentences | check three marks: your ending uses only what the text has shown; it differs in its way, not only in its words; somebody who has read the text would say “yes, that follows”",
+   "watch": [
+    {
+     "see": "an ending fits two of the names",
+     "means": "many do both",
+     "next": "name the one that the last sentence does"
+    },
+    {
+     "see": "you find no sentence that gives it its right",
+     "means": "it may not be earned",
+     "next": "what would have to stand in the text?"
+    },
+    {
+     "see": "the text has no ending of its own",
+     "means": "news reports often just stop, so that they can be cut",
+     "next": "note it; that is a way, too"
+    },
+    {
+     "see": "you like yours better",
+     "means": "that can be",
+     "next": "say what yours does for the reader"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "an ending that only repeats or grows too big": "conclusion-writing",
+  "opening strategies": "introduction-writing",
+  "which ending is more beautiful": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "two writing centers (UNC, Harvard) refused the fetch; the four kinds of endings: from memory and from the page itself",
+  "example texts are ours and invented"
+ ],
+ "lines": {
+  "way": "You see how a text begins and how it ends. What does the ending do?",
+  "way.s": "it joins the points that the text made",
+  "way.i": "it looks beyond the text and asks for no action",
+  "way.a": "the reader is to act",
+  "way.c": "the opening comes back and means more now",
+  "way.s1": "Three causes become one answer.",
+  "way.s2": "Three qualities are joined under one word.",
+  "way.s3": "Both brothers’ books are put together.",
+  "way.s4": "Each owner’s part goes into one thought.",
+  "way.s5": "The colors become one movement.",
+  "way.s6": "It shows how the three points hang together.",
+  "way.s7": "Three reasons are led to one claim.",
+  "way.s8": "The three songs are seen as one.",
+  "way.i1": "It draws a result for builders; nobody is asked to act now.",
+  "way.i2": "It changes how one looks at any map.",
+  "way.i3": "It says what else would then be true.",
+  "way.i4": "A new way to read the last act follows.",
+  "way.i5": "It carries the finding over to prices.",
+  "way.i6": "It says what follows for roofs.",
+  "way.i7": "It shifts what the diary is good for.",
+  "way.i8": "It points to a result beyond the films.",
+  "way.a1": "It names an action, a place and a date.",
+  "way.a2": "The reader can do this at once.",
+  "way.a3": "An order with a clear action.",
+  "way.a4": "It sends the reader to somebody.",
+  "way.a5": "It asks for one action on Friday.",
+  "way.a6": "It tells the reader what to do.",
+  "way.a7": "It is an invitation to come.",
+  "way.a8": "It asks for an action in the future.",
+  "way.c1": "The key is back, and it means something new.",
+  "way.c2": "Driver and snow return.",
+  "way.c3": "The slow clock is there again, and now it is loved.",
+  "way.c4": "The same picture is seen with other eyes.",
+  "way.c5": "The seat of the first line returns.",
+  "way.c6": "The crossed-out line comes back.",
+  "way.c7": "The steps return, in the other direction.",
+  "way.c8": "The hole of the first line gets a meaning.",
+  "fit.i1": "Which ending finishes this text for this reader?",
+  "fit.i1.why": "The principal can have the lock looked at, and the letter was written for that.",
+  "fit.i2": "Which ending finishes this text for this reader?",
+  "fit.i2.why": "Two causes ask for a thought that joins them.",
+  "fit.i3": "Which ending finishes this text for this reader?",
+  "fit.i3.why": "A personal piece ends with what the time meant.",
+  "fit.i4": "Which ending finishes this text for this reader?",
+  "fit.i4.why": "Whoever folds wants to know when it is done.",
+  "fit.i5": "Which ending finishes this text for this reader?",
+  "fit.i5.why": "These readers can sign the list tonight.",
+  "fit.i6": "Which ending finishes this text for this reader?",
+  "fit.i6.why": "A report ends with what the result means and how far it goes.",
+  "fit.i7": "Which ending finishes this text for this reader?",
+  "fit.i7.why": "The point about logs leads to a new view of tidy woods.",
+  "fit.i8": "Which ending finishes this text for this reader?",
+  "fit.i8.why": "A reader of reviews wants to know: go or not, and how?",
+  "fit.i9": "Which ending finishes this text for this reader?",
+  "fit.i9.why": "It uses the reading of the poem on its last line.",
+  "fit.i10": "Which ending finishes this text for this reader?",
+  "fit.i10.why": "The newcomer needs help for the first day.",
+  "fit.i11": "Which ending finishes this text for this reader?",
+  "fit.i11.why": "One sentence says what the comparison shows.",
+  "fit.i12": "Which ending finishes this text for this reader?",
+  "fit.i12.why": "Readers of the paper can go to the meeting.",
+  "fit.i13": "Which ending finishes this text for this reader?",
+  "fit.i13.why": "The causes come together in one picture; the sand has long done its work.",
+  "fit.i14": "Which ending finishes this text for this reader?",
+  "fit.i14.why": "It ends with what the loss will feel like, and nobody is sold anything.",
+  "fit.i15": "Which ending finishes this text for this reader?",
+  "fit.i15.why": "It shows what follows from the fact.",
+  "fit.i16": "Which ending finishes this text for this reader?",
+  "fit.i16.why": "Both reasons come back in one thought.",
+  "fit.i17": "Which ending finishes this text for this reader?",
+  "fit.i17.why": "The members can do it, and the date fits.",
+  "fit.i18": "Which ending finishes this text for this reader?",
+  "fit.i18.why": "A last picture leaves the person before our eyes.",
+  "fit.i19": "Which ending finishes this text for this reader?",
+  "fit.i19.why": "The user can see that the job is done.",
+  "fit.i20": "Which ending finishes this text for this reader?",
+  "fit.i20.why": "The three lies are read as one line.",
+  "fit.i21": "Which ending finishes this text for this reader?",
+  "fit.i21.why": "A petition asks for a name.",
+  "fit.i22": "Which ending finishes this text for this reader?",
+  "fit.i22.why": "The cause leads to what would help.",
+  "fit.i23": "Which ending finishes this text for this reader?",
+  "fit.i23.why": "The ending says what stayed with the writer.",
+  "fit.i24": "Which ending finishes this text for this reader?",
+  "fit.i24.why": "It sums the comparison up in one contrast.",
+  "fit.i25": "Which ending finishes this text for this reader?",
+  "fit.i25.why": "The reader leaves with the one thing to have ready.",
+  "fit.i26": "Which ending finishes this text for this reader?",
+  "fit.i26.why": "A farewell looks ahead and speaks to the person.",
+  "fit.i27": "Which ending finishes this text for this reader?",
+  "fit.i27.why": "It says what the jokes do to the reader.",
+  "fit.i28": "Which ending finishes this text for this reader?",
+  "fit.i28.why": "The cause was the line, so the ending turns to the line.",
+  "fit.i29": "Which ending finishes this text for this reader?",
+  "fit.i29.why": "It says with a smile what they learned.",
+  "fit.i30": "Which ending finishes this text for this reader?",
+  "fit.i30.why": "The author can answer a question."
+ }
+}

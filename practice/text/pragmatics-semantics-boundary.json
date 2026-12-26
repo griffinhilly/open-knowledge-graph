@@ -1,0 +1,184 @@
+{
+ "title": "Words and situation",
+ "intro": "You are learning how much of a message the words carry, and how much the situation adds.",
+ "errors": {
+  "reads-it-out-of-the-words": {
+   "means": "You may have pictured a scene at once, and there it was so.",
+   "next": "Ask: could the slip be true and the claim false?"
+  },
+  "thinks-the-words-rule-it-out": {
+   "means": "The claim does not sound like the slip.",
+   "next": "Try to think of a case where both are true."
+  },
+  "thinks-the-words-leave-it-open": {
+   "means": "The claim is not there word for word.",
+   "next": "Go through what each word brings with it."
+  },
+  "credits-the-words": {
+   "means": "You may have understood at once, without noticing a step.",
+   "next": "Ask: would the finder of a slip know it too?"
+  },
+  "credits-the-filling": {
+   "means": "The scene did help, so it may seem to have filled a gap.",
+   "next": "Ask: was the sentence a full claim before?"
+  },
+  "credits-the-conclusion": {
+   "means": "You had to think for a moment.",
+   "next": "Ask: did you need to know why it was said, or only what it speaks about?"
+  }
+ },
+ "tasks": {
+  "the-slip-of-paper": {
+   "title": "The slip of paper",
+   "about": "This checks whether you can tell what bare words say."
+  },
+  "three-steps-to-the-message": {
+   "title": "Three steps",
+   "about": "This checks whether you can tell how a piece of a message reached you."
+  },
+  "one-slip-two-finders": {
+   "title": "One slip, two finders",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Words on a slip:\n{s}",
+   "say": "Finder 1 picked the slip up in the wind and knows only the language. Write all that finder 1 can know.\nFinder 2 saw where it hung. Choose the place and write what finder 2 knows.\nCompare:\n{x}\nMark with F what fills a gap: who, where, which.\nMark with C what is concluded: why it says so here.\nWas there something you could not mark for sure? Why? Experts argue about such cases too.",
+   "watch": [
+    {
+     "see": "If finder 1 knows too much:",
+     "means": "You have thought of a place already.",
+     "next": "Cross out everything that needs a who, a where or a when."
+    },
+    {
+     "see": "If finder 1 knows nothing at all:",
+     "means": "A little is always left.",
+     "next": "Ask: what would make the slip false?"
+    },
+    {
+     "see": "If F and C cannot be told apart:",
+     "means": "At some points they can hardly be.",
+     "next": "Ask: was there a full claim before I added it?"
+    },
+    {
+     "see": "If two people mark it in different ways:",
+     "means": "That is no accident.",
+     "next": "Write both reasons, and let both stand."
+    }
+   ],
+   "values": {
+    "slip: some “we” is open, whatever that means\non a shop door: come in, you can buy something": "Slip: some “we” is open, whatever that means.\nOn a shop door: come in, you can buy something.",
+    "slip: something that comes last belongs to somebody\nbeside a cookie jar: eat it, I saved it for you": "Slip: something that comes last belongs to somebody.\nBeside a cookie jar: eat it, I saved it for you.",
+    "slip: a male person or animal did something not for the first time\nunder a chewed slipper: the dog has chewed a second one": "Slip: a male person or animal did something not for the first time.\nUnder a chewed slipper: the dog has chewed a second one.",
+    "slip: something is not so on a certain day\non the door of the music room: no rehearsal, come another time": "Slip: something is not so on a certain day.\nOn the door of the music room: no rehearsal, come another time."
+   }
+  },
+  "the-border-quarrel": {
+   "title": "The border quarrel",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A case at the border:\n{e}",
+   "say": "One camp keeps what is said close to the words, and the rest is concluded.\nThe other holds that the situation helps to make what is said.\nWrite what each camp says about the case, with a reason.\nCompare:\n{x}\nWrite a second sentence of the same kind. Do both reasons still hold?\nWhat do both camps agree on?\nWhich side do you lean to, and what speaks most against it?",
+   "watch": [
+    {
+     "see": "If one camp looks silly to you:",
+     "means": "Careful people stand in both.",
+     "next": "Write its reason as if it were yours."
+    },
+    {
+     "see": "If you find no second example:",
+     "means": "Change the verb.",
+     "next": "Try “I have washed,” “Nobody was there,” “It is dark”."
+    },
+    {
+     "see": "If you think that it is only a quarrel about words:",
+     "means": "Partly it is.",
+     "next": "Ask: would a judge or a contract care about the difference?"
+    },
+    {
+     "see": "If you do not want to decide:",
+     "means": "You need not.",
+     "next": "Write which new example could tip the balance."
+    }
+   ],
+   "values": {
+    "for it: without “today” the answer would not fit\nagainst it: the words fit someone who last ate a week ago": "For it: without “today” the answer would not fit.\nAgainst it: the words fit someone who last ate a week ago.",
+    "for it: “and” in a tale sounds like “and then”\nagainst it: “They had a child and married, but I do not know in which order” is no contradiction": "For it: “and” in a tale sounds like “and then”.\nAgainst it: “They had a child and married, but I do not know in which order” is no contradiction.",
+    "for it: nobody means all the people in the world\nagainst it: the word “everybody” has no gap that one can see": "For it: nobody means all the people in the world.\nAgainst it: the word “everybody” has no gap that one can see.",
+    "for it: rain without a place cannot be true or false\nagainst it: no word in the sentence stands for a place": "For it: rain without a place cannot be true or false.\nAgainst it: no word in the sentence stands for a place."
+   }
+  }
+ },
+ "lines": {
+  "slp": "A sentence stands on a slip of paper from the street. You know nothing else. What do the bare words tell you about the claim? Tap one. Then tap the check mark.",
+  "slp.y": "Whoever writes this and denies the claim contradicts themselves.",
+  "slp.n": "The sentence and the claim cannot both be true.",
+  "slp.o": "One would have to know who said it, where and to whom.",
+  "slp.r1": "With three brothers she cannot be one.",
+  "slp.r2": "“Widow” holds this in its meaning.",
+  "slp.r3": "A peach is something.",
+  "slp.r4": "“Both” leaves no one out.",
+  "slp.r5": "The whole night has its middle in it.",
+  "slp.r6": "To sell and to buy are two sides of one deal.",
+  "slp.r7": "A square has four corners.",
+  "slp.r8": "“Nobody but” makes her the exception.",
+  "slp.r9": "The same relation, seen from the other end.",
+  "slp.r10": "One can only wake up out of sleep.",
+  "slp.r11": "Seven hold the third.",
+  "slp.r12": "With apples in it, it is not empty.",
+  "slp.r13": "Then she would not be the oldest.",
+  "slp.r14": "“Never” takes in last year too.",
+  "slp.r15": "“Exactly” shuts out twelve.",
+  "slp.r16": "Locked means that pushing is not enough.",
+  "slp.r17": "A bachelor is not married.",
+  "slp.r18": "The first Monday is on May 7 at the latest.",
+  "slp.r19": "A woodpecker is a bird.",
+  "slp.r20": "Then he would not have been before her.",
+  "slp.r21": "“Through and through” includes the middle.",
+  "slp.r22": "“Only” shuts the right one out.",
+  "slp.r23": "Said to guests, perhaps; the slip does not know any.",
+  "slp.r24": "It may be a warning, a joy or a mere report.",
+  "slp.r25": "Some would mean that; the words do not say it.",
+  "slp.r26": "We expect that; the words fit yesterday too.",
+  "slp.r27": "It is likely, but there could have been two weddings.",
+  "slp.r28": "Nothing is said about the reason.",
+  "slp.r29": "It could be the bank of a river.",
+  "slp.r30": "People say it after good days as well.",
+  "slp.r31": "It may be meant in fun.",
+  "slp.r32": "Ready for what? The slip does not say.",
+  "slp.r33": "We often take it so, but the words would fit if all were brown.",
+  "stp": "You hear the sentence and learn the thing in capitals. How did it get to you? Tap one. Then tap the check mark.",
+  "stp.w": "The meanings of the words and the grammar give it.",
+  "stp.f": "Only with this filling does it become clear what is claimed at all.",
+  "stp.b": "The claim is already clear, and you ask why the speaker makes it here.",
+  "stp.r1": "Two parrots are more than one bird.",
+  "stp.r2": "To freeze is to become ice.",
+  "stp.r3": "“Taller than” holds it.",
+  "stp.r4": "It is in the sentence itself.",
+  "stp.r5": "“None” takes in each of them.",
+  "stp.r6": "To walk is to go on foot.",
+  "stp.r7": "“Retired” says it.",
+  "stp.r8": "“Every” leaves none out.",
+  "stp.r9": "The sentence says it of both.",
+  "stp.r10": "One can only stop what one has been doing.",
+  "stp.r11": "The numbers in the sentence give it.",
+  "stp.r12": "“Here” gets its place from where the call comes from.",
+  "stp.r13": "Ready for something: the pool tells you for what.",
+  "stp.r14": "“It” gets its thing from what all are looking at.",
+  "stp.r15": "“They” gets its people from the scene: the class that she is counting.",
+  "stp.r16": "“Bank” has two meanings, and the scene picks one.",
+  "stp.r17": "Short compared with whom? The club answers it.",
+  "stp.r18": "The finger completes the sentence.",
+  "stp.r19": "Two of what? The desk tells you.",
+  "stp.r20": "“Did” takes its content from the question.",
+  "stp.r21": "What needs them? The oven tells you.",
+  "stp.r22": "“She” could be either; the talk decides.",
+  "stp.r23": "The claim about five o'clock is clear; the no is your conclusion.",
+  "stp.r24": "He says something small instead of an answer.",
+  "stp.r25": "About the can all is clear; why does he say it to Ben?",
+  "stp.r26": "You connect two clear things.",
+  "stp.r27": "Warm was not the question.",
+  "stp.r28": "What is missing makes you wonder.",
+  "stp.r29": "You ask what the hill has to do with it.",
+  "stp.r30": "She speaks of taste, and you draw the line to the deed.",
+  "stp.r31": "It is the odd way of answering that makes you conclude something.",
+  "stp.r32": "His report is clear, and it is aimed at you.",
+  "stp.r33": "A fact about the neighbors, and you find the reason for it."
+ }
+}

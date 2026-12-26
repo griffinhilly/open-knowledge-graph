@@ -1,0 +1,978 @@
+{
+ "topic": "power-concept",
+ "learner": "self",
+ "understand": {
+  "what": "power tells how quickly work is done or energy is handed over: energy / time",
+  "unit": "1 watt = 1 joule each second; 1 kilowatt = 1,000 watts",
+  "not": "power is not energy: a small power for a long time can hand over more than a large one for a moment",
+  "not2": "power is not force: the same push can do its work slowly or quickly",
+  "use": "energy = power × time; kilowatt-hours are energy"
+ },
+ "can": {
+  "mul": {
+   "claim": "produce",
+   "does": "finds energy, power or time in P × t = E"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out power, energy or time"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "keeps power, energy and force apart"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "measures the power of a small lifting job"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim with two numbers"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "a slip in the table",
+   "next": "put your answer back into the line and check"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part only",
+   "suggests": "the other part of the number was left out",
+   "next": "take the tens and the ones both"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "takes-power-for-energy": {
+   "looks": "gives the power as if it were energy",
+   "suggests": "watts tell joules for each second",
+   "next": "multiply by the seconds"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "pw-as-p": {
+   "looks": "puts it under “power”",
+   "suggests": "effort, speed or strength is named",
+   "next": "is it an amount for each second?"
+  },
+  "pw-as-e": {
+   "looks": "puts it under “energy or work”",
+   "suggests": "a whole job or a store is named",
+   "next": "is it a total, whatever the time?"
+  },
+  "pw-as-f": {
+   "looks": "puts it under “force”",
+   "suggests": "a push or a pull is named",
+   "next": "newtons, with a direction? if joules or watts, it is another"
+  }
+ },
+ "tasks": [
+  {
+   "id": "watts-times-seconds",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "×",
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     15,
+     90
+    ],
+    "max": 1100,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "joules-each-second",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "200 W",
+      "no": {
+       "180,000 W": "multiplies-instead",
+       "6,000 W": "repeats-a-number"
+      },
+      "show": "A winch does 6,000 J of work in 30 s."
+     },
+     {
+      "id": "i2",
+      "a": "60 W",
+      "no": {
+       "900 W": "repeats-a-number",
+       "885 W": "subtracts-instead"
+      },
+      "show": "A winch does 900 J of work in 15 s."
+     },
+     {
+      "id": "i3",
+      "a": "25 W",
+      "no": {
+       "200 W": "repeats-a-number",
+       "1,600 W": "multiplies-instead"
+      },
+      "show": "A winch does 200 J of work in 8 s."
+     },
+     {
+      "id": "i4",
+      "a": "900 W",
+      "no": {
+       "4,495 W": "subtracts-instead",
+       "4,500 W": "repeats-a-number"
+      },
+      "show": "A winch does 4,500 J of work in 5 s."
+     },
+     {
+      "id": "i5",
+      "a": "1,200 J",
+      "no": {
+       "3 J": "divides-instead",
+       "60 J": "takes-power-for-energy"
+      },
+      "show": "A motor of 60 W runs for 20 s."
+     },
+     {
+      "id": "i6",
+      "a": "1,000 J",
+      "no": {
+       "2,000 J": "doubles-it",
+       "250 J": "takes-power-for-energy"
+      },
+      "show": "A motor of 250 W runs for 4 s."
+     },
+     {
+      "id": "i7",
+      "a": "360 J",
+      "no": {
+       "42 J": "adds-instead",
+       "0.4 J": "divides-instead"
+      },
+      "show": "A motor of 12 W runs for 30 s."
+     },
+     {
+      "id": "i8",
+      "a": "4,000 J",
+      "no": {
+       "805 J": "adds-instead",
+       "160 J": "divides-instead"
+      },
+      "show": "A motor of 800 W runs for 5 s."
+     },
+     {
+      "id": "i9",
+      "a": "300 W",
+      "no": {
+       "3,000 W": "stops-one-step-early",
+       "30 W": "forgets-g"
+      },
+      "show": "A pump lifts 50 kg of water by 6 m in 10 s (g = 10 N/kg)."
+     },
+     {
+      "id": "i10",
+      "a": "150 W",
+      "no": {
+       "600 W": "stops-one-step-early",
+       "15 W": "forgets-g"
+      },
+      "show": "A pump lifts 20 kg of water by 3 m in 4 s (g = 10 N/kg)."
+     },
+     {
+      "id": "i11",
+      "a": "50 W",
+      "no": {
+       "5 W": "forgets-g",
+       "2,000 W": "stops-one-step-early"
+      },
+      "show": "A pump lifts 100 kg of water by 2 m in 40 s (g = 10 N/kg)."
+     },
+     {
+      "id": "i12",
+      "a": "200 W",
+      "no": {
+       "20 W": "forgets-g",
+       "400 W": "stops-one-step-early"
+      },
+      "show": "A pump lifts 8 kg of water by 5 m in 2 s (g = 10 N/kg)."
+     },
+     {
+      "id": "i13",
+      "a": "6 s",
+      "no": {
+       "10,000 s": "subtracts-instead",
+       "24,000,000 s": "multiplies-instead"
+      },
+      "show": "An elevator needs 12,000 J for one trip. Its motor gives 2,000 W."
+     },
+     {
+      "id": "i14",
+      "a": "9 s",
+      "no": {
+       "4,000 s": "subtracts-instead",
+       "2,250,000 s": "multiplies-instead"
+      },
+      "show": "An elevator needs 4,500 J for one trip. Its motor gives 500 W."
+     },
+     {
+      "id": "i15",
+      "a": "20 s",
+      "no": {
+       "45,000,000 s": "multiplies-instead",
+       "28,500 s": "subtracts-instead"
+      },
+      "show": "An elevator needs 30,000 J for one trip. Its motor gives 1,500 W."
+     },
+     {
+      "id": "i16",
+      "a": "10 s",
+      "no": {
+       "6,400,000 s": "multiplies-instead",
+       "7,200 s": "subtracts-instead"
+      },
+      "show": "An elevator needs 8,000 J for one trip. Its motor gives 800 W."
+     },
+     {
+      "id": "i17",
+      "a": "600 W",
+      "no": {
+       "300 W": "thinks-nothing-changes",
+       "150 W": "turns-the-rule-round"
+      },
+      "show": "Two cranes lift equal loads equally high. The slow one has 300 W and needs 2 times as long."
+     },
+     {
+      "id": "i18",
+      "a": "600 W",
+      "no": {
+       "154 W": "adds-instead",
+       "37.5 W": "turns-the-rule-round"
+      },
+      "show": "Two cranes lift equal loads equally high. The slow one has 150 W and needs 4 times as long."
+     },
+     {
+      "id": "i19",
+      "a": "400 W",
+      "no": {
+       "80 W": "thinks-nothing-changes",
+       "16 W": "turns-the-rule-round"
+      },
+      "show": "Two cranes lift equal loads equally high. The slow one has 80 W and needs 5 times as long."
+     },
+     {
+      "id": "i20",
+      "a": "600 W",
+      "no": {
+       "200 W": "thinks-nothing-changes",
+       "66.67 W": "turns-the-rule-round"
+      },
+      "show": "Two cranes lift equal loads equally high. The slow one has 200 W and needs 3 times as long."
+     },
+     {
+      "id": "i21",
+      "a": "2,000 W",
+      "no": {
+       "20,000 W": "slips-a-place",
+       "200 W": "slips-a-place"
+      },
+      "show": "The label of a pump says 2 kW."
+     },
+     {
+      "id": "i22",
+      "a": "600 W",
+      "no": {
+       "60 W": "slips-a-place",
+       "6,000 W": "slips-a-place"
+      },
+      "show": "The label of a pump says 0.6 kW."
+     },
+     {
+      "id": "i23",
+      "a": "1,500 W",
+      "no": {
+       "15,000 W": "slips-a-place",
+       "150 W": "slips-a-place"
+      },
+      "show": "The label of a pump says 1.5 kW."
+     },
+     {
+      "id": "i24",
+      "a": "250 W",
+      "no": {
+       "2.5 W": "slips-a-place",
+       "2,500 W": "slips-a-place"
+      },
+      "show": "The label of a pump says 0.25 kW."
+     },
+     {
+      "id": "i25",
+      "a": "90 W",
+      "no": {
+       "2.5 W": "divides-instead",
+       "21 W": "adds-instead"
+      },
+      "show": "A cyclist pushes against 15 N of drag at a steady 6 m/s."
+     },
+     {
+      "id": "i26",
+      "a": "100 W",
+      "no": {
+       "25 W": "adds-instead",
+       "4 W": "divides-instead"
+      },
+      "show": "A cyclist pushes against 20 N of drag at a steady 5 m/s."
+     },
+     {
+      "id": "i27",
+      "a": "32 W",
+      "no": {
+       "8 W": "repeats-a-number",
+       "2 W": "divides-instead"
+      },
+      "show": "A cyclist pushes against 8 N of drag at a steady 4 m/s."
+     },
+     {
+      "id": "i28",
+      "a": "200 W",
+      "no": {
+       "25 W": "repeats-a-number",
+       "3.12 W": "divides-instead"
+      },
+      "show": "A cyclist pushes against 25 N of drag at a steady 8 m/s."
+     },
+     {
+      "id": "i29",
+      "a": "1,000 J",
+      "no": {
+       "2,000 J": "gives-the-other-part",
+       "300 J": "takes-power-for-energy"
+      },
+      "show": "Motor A: 100 W for 30 s. Motor B: 400 W for 5 s."
+     },
+     {
+      "id": "i30",
+      "a": "1,200 J",
+      "no": {
+       "3,000 J": "gives-the-other-part",
+       "1,800 J": "gives-the-other-part"
+      },
+      "show": "Motor A: 50 W for 60 s. Motor B: 900 W for 2 s."
+     },
+     {
+      "id": "i31",
+      "a": "500 J",
+      "no": {
+       "2,000 J": "gives-the-other-part",
+       "1,500 J": "gives-the-other-part"
+      },
+      "show": "Motor A: 20 W for 100 s. Motor B: 300 W for 5 s."
+     },
+     {
+      "id": "i32",
+      "a": "1,600 J",
+      "no": {
+       "3,600 J": "gives-the-other-part",
+       "460 J": "takes-power-for-energy"
+      },
+      "show": "Motor A: 500 W for 4 s. Motor B: 40 W for 90 s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "power-energy-or-force",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pw",
+    "groups": {
+     "p": "power",
+     "e": "energy or work",
+     "f": "force"
+    },
+    "items": [
+     {
+      "t": "It is counted in watts.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "60 joules in every second",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It is what a stronger motor has more of when both lift the same load, one faster than the other.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Work divided by time gives it.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A climber who needs half the time for the same wall has twice as much of it.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It tells how quickly a kettle can bring energy into the water.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The number 1.5 kW on a drill",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Force times speed gives it.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It is why the fast elevator needs a bigger motor than the slow one.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A sprinter keeps a high one for ten seconds only.",
+      "g": "p",
+      "e": {
+       "e": "pw-as-e",
+       "f": "pw-as-f"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It is counted in joules.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A kilowatt-hour on the bill",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It is the same whether the box is lifted in 2 or in 20 seconds.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Power times time gives it.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "What a battery holds when it is full",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Force times the way along the force gives it.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It doubles when a lamp stays on twice as long.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "What a snack brings to the body, in kilojoules",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It is stored in water behind a dam.",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The total that a motor has handed over by evening",
+      "g": "e",
+      "e": {
+       "p": "pw-as-p",
+       "f": "pw-as-f"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It is counted in newtons.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A spring scale shows it.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It has a direction, such as down or to the left.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "You can use a lot of it on a wall and hand over no energy at all.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Weight is one of these.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It is what a longer lever lets you make smaller.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Friction is one of these.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Mass times acceleration gives it.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Pressure is this, shared out over an area.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A rope passes it on from one end to the other.",
+      "g": "f",
+      "e": {
+       "p": "pw-as-p",
+       "e": "pw-as-e"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift-by-the-clock",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "as slowly as a clock ticks, one lift for every 4 seconds",
+      "q": "what is the power when the same job takes half the time?"
+     },
+     {
+      "p": "one lift for every 2 seconds",
+      "q": "did you do more work than at 4 seconds, or only more quickly?"
+     },
+     {
+      "p": "at your own easy pace",
+      "q": "how many of you would it take to run a 60 W lamp?"
+     },
+     {
+      "p": "one lift for every 3 seconds, with a pack half as heavy, which weighs 2.5 N",
+      "q": "which has the larger power: this, or the full pack at one lift every 6 seconds?"
+     },
+     {
+      "p": "one lift for every 3 seconds, only half as high",
+      "q": "how do work and power change?"
+     }
+    ]
+   },
+   "materials": "a food pack of about 500 g; a table and a chair beside it; a ruler; a clock that shows seconds; g = 10 N/kg",
+   "setup": "measure how much higher the table is than the seat of the chair, in meters | the pace: {p} | one lift: pack from the chair to the table; letting it down does not count",
+   "ask": "lift it ten times at this pace, sitting or standing, and time it all | work: 0.5 × 10 = 5 N; 5 × height × 10 lifts | power: work / seconds | example: 0.3 m, ten lifts in 30 s: 5 × 0.3 × 10 = 15 J; 15 / 30 = 0.5 W | {q} | why does your body use far more than this? muscles turn most of the energy into heat",
+   "watch": [
+    {
+     "see": "the number looks far too small",
+     "means": "lifting half a kilogram is a tiny job",
+     "next": "compare: 60 W are 60 joules in every second"
+    },
+    {
+     "see": "you say the quick round was more work",
+     "means": "same pack, same height, same number of lifts",
+     "next": "write work and time on two lines"
+    },
+    {
+     "see": "you keep total and rate apart",
+     "means": "you will not fall for a large number of watts",
+     "next": "what does a 1,000 W oven use in 3 minutes? 1,000 × 180 = 180,000 J"
+    }
+   ],
+   "safety": "an easy pace, no race; stop if you feel dizzy or anything hurts; a light pack that cannot break"
+  },
+  {
+   "id": "mend-the-power-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "More watts always means more energy used.",
+      "e": "2,000 W for 3 seconds: 6,000 J; 10 W for an hour: 10 × 3,600 = 36,000 J"
+     },
+     {
+      "x": "A 60 watt lamp uses 60 joules.",
+      "e": "60 joules each second: in one minute 60 × 60 = 3,600 J"
+     },
+     {
+      "x": "The strong crane did more work, since it was faster.",
+      "e": "the same load to the same height is the same work; it had more power"
+     },
+     {
+      "x": "Power is another word for force.",
+      "e": "20 N along 2 m in 1 second: 40 W; in 10 seconds: 4 W; the force is the same"
+     },
+     {
+      "x": "A kilowatt-hour is a kind of power.",
+      "e": "it is energy: 1,000 W × 3,600 s = 3,600,000 J"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | find such a slip in an advertisement or a news text",
+   "watch": [
+    {
+     "see": "you compare watts only",
+     "means": "the time is missing",
+     "next": "ask: for how long?"
+    },
+    {
+     "see": "you forget to turn minutes into seconds",
+     "means": "a watt is a joule each second",
+     "next": "1 minute is 60 s, 1 hour 3,600 s"
+    },
+    {
+     "see": "you say total or rate each time",
+     "means": "the two words are clear",
+     "next": "explain it with water: liters each minute, liters in the tub"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "joules-each-second, watts-times-seconds",
+  "new place": "lift-by-the-clock",
+  "find the error and counterexample": "mend-the-power-claim"
+ },
+ "left_out": {
+  "work": "work-as-force-times-distance",
+  "electric devices": "electrical-power-conceptual",
+  "watts-times-seconds": "bare products with a gap; the about text says: the first number is the time in seconds, the second the power in watts, the last the energy in joules"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem"
+ ],
+ "lines": {
+  "num.i1": "how large is its power?",
+  "num.i1.why": "power = work / time: 6,000 / 30 = 200",
+  "num.i2": "how large is its power?",
+  "num.i2.why": "power = work / time: 900 / 15 = 60",
+  "num.i3": "how large is its power?",
+  "num.i3.why": "power = work / time: 200 / 8 = 25",
+  "num.i4": "how large is its power?",
+  "num.i4.why": "power = work / time: 4,500 / 5 = 900",
+  "num.i5": "how much energy does it hand over?",
+  "num.i5.why": "energy = power × time: 60 × 20 = 1,200",
+  "num.i6": "how much energy does it hand over?",
+  "num.i6.why": "energy = power × time: 250 × 4 = 1,000",
+  "num.i7": "how much energy does it hand over?",
+  "num.i7.why": "energy = power × time: 12 × 30 = 360",
+  "num.i8": "how much energy does it hand over?",
+  "num.i8.why": "energy = power × time: 800 × 5 = 4,000",
+  "num.i9": "how large is its power?",
+  "num.i9.why": "work: 50 × 10 × 6 = 3,000; power: 3,000 / 10 = 300",
+  "num.i10": "how large is its power?",
+  "num.i10.why": "work: 20 × 10 × 3 = 600; power: 600 / 4 = 150",
+  "num.i11": "how large is its power?",
+  "num.i11.why": "work: 100 × 10 × 2 = 2,000; power: 2,000 / 40 = 50",
+  "num.i12": "how large is its power?",
+  "num.i12.why": "work: 8 × 10 × 5 = 400; power: 400 / 2 = 200",
+  "num.i13": "how long does the trip take?",
+  "num.i13.why": "time = work / power: 12,000 / 2,000 = 6",
+  "num.i14": "how long does the trip take?",
+  "num.i14.why": "time = work / power: 4,500 / 500 = 9",
+  "num.i15": "how long does the trip take?",
+  "num.i15.why": "time = work / power: 30,000 / 1,500 = 20",
+  "num.i16": "how long does the trip take?",
+  "num.i16.why": "time = work / power: 8,000 / 800 = 10",
+  "num.i17": "how large is the power of the fast one?",
+  "num.i17.why": "the same work in half of the time: 300 × 2 = 600",
+  "num.i18": "how large is the power of the fast one?",
+  "num.i18.why": "the same work in a quarter of the time: 150 × 4 = 600",
+  "num.i19": "how large is the power of the fast one?",
+  "num.i19.why": "the same work in a fifth of the time: 80 × 5 = 400",
+  "num.i20": "how large is the power of the fast one?",
+  "num.i20.why": "the same work in a third of the time: 200 × 3 = 600",
+  "num.i21": "how many watts is that?",
+  "num.i21.why": "1 kW = 1,000 W: 2 × 1,000 = 2,000",
+  "num.i22": "how many watts is that?",
+  "num.i22.why": "1 kW = 1,000 W: 0.6 × 1,000 = 600",
+  "num.i23": "how many watts is that?",
+  "num.i23.why": "1 kW = 1,000 W: 1.5 × 1,000 = 1,500",
+  "num.i24": "how many watts is that?",
+  "num.i24.why": "1 kW = 1,000 W: 0.25 × 1,000 = 250",
+  "num.i25": "how large is the power?",
+  "num.i25.why": "each second 6 m of way against 15 N: 15 × 6 = 90",
+  "num.i26": "how large is the power?",
+  "num.i26.why": "each second 5 m of way against 20 N: 20 × 5 = 100",
+  "num.i27": "how large is the power?",
+  "num.i27.why": "each second 4 m of way against 8 N: 8 × 4 = 32",
+  "num.i28": "how large is the power?",
+  "num.i28.why": "each second 8 m of way against 25 N: 25 × 8 = 200",
+  "num.i29": "how large is the difference in energy?",
+  "num.i29.why": "A: 100 × 30 = 3,000; B: 400 × 5 = 2,000; difference: 3,000 − 2,000 = 1,000",
+  "num.i30": "how large is the difference in energy?",
+  "num.i30.why": "A: 50 × 60 = 3,000; B: 900 × 2 = 1,800; difference: 3,000 − 1,800 = 1,200",
+  "num.i31": "how large is the difference in energy?",
+  "num.i31.why": "A: 20 × 100 = 2,000; B: 300 × 5 = 1,500; difference: 2,000 − 1,500 = 500",
+  "num.i32": "how large is the difference in energy?",
+  "num.i32.why": "A: 500 × 4 = 2,000; B: 40 × 90 = 3,600; difference: 3,600 − 2,000 = 1,600",
+  "pw.p": "every item has its own reason",
+  "pw.r1": "one watt is one joule each second",
+  "pw.r2": "an amount for each second",
+  "pw.r3": "same work, less time",
+  "pw.r4": "that is the rule",
+  "pw.r5": "same work, half the time",
+  "pw.r6": "quickly, not how much in all",
+  "pw.r7": "kilowatts",
+  "pw.r8": "newtons × meters each second",
+  "pw.r9": "the same work in less time",
+  "pw.r10": "a rate that nobody holds for long",
+  "pw.e": "every item has its own reason",
+  "pw.r11": "a total",
+  "pw.r12": "kilowatts × hours: a total, not a rate",
+  "pw.r13": "time is not in it",
+  "pw.r14": "joules each second × seconds",
+  "pw.r15": "a store",
+  "pw.r16": "that is work",
+  "pw.r17": "the rate stays, the total grows",
+  "pw.r18": "a store of joules",
+  "pw.r19": "energy of height",
+  "pw.r20": "a total for the day",
+  "pw.f": "every item has its own reason",
+  "pw.r21": "the unit of force",
+  "pw.r22": "a pull",
+  "pw.r23": "power and energy have none",
+  "pw.r24": "there is no way",
+  "pw.r25": "the pull of Earth",
+  "pw.r26": "the push at the end of the lever",
+  "pw.r27": "it pushes against sliding",
+  "pw.r28": "newton’s second law",
+  "pw.r29": "newtons on each bit of area",
+  "pw.r30": "a pull along the rope",
+  "pw": "which of the three does this tell?"
+ }
+}

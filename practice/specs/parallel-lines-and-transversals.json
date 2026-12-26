@@ -1,0 +1,862 @@
+{
+ "topic": "parallel-lines-and-transversals",
+ "learner": "self",
+ "understand": {
+  "what": "a transversal crosses two lines and makes eight angles, four at each crossing",
+  "four": "corresponding: same place; alternate interior: between the lines, opposite sides; same-side interior: between the lines, same side; alternate exterior: outside, opposite sides",
+  "par": "on parallel lines the first two and the last kind are equal, same-side interior angles make 180° together",
+  "only": "the names hold for any two lines, the equalities only for parallel ones",
+  "one": "on parallel lines one angle gives all eight"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds a second angle on parallel lines"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "names a pair by its place"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the pairs with x, in shapes and in both directions, finds slips"
+  },
+  "eight": {
+   "claim": "explain",
+   "does": "finds all eight angles from one and tests lines that are not parallel"
+  }
+ },
+ "errors": {
+  "mixes-up-the-pairs": {
+   "looks": "mixes up the names of two angle pairs",
+   "suggests": "ask two things: between the lines or outside? same side or opposite sides?",
+   "next": "put a finger on both angles"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "mixes-up-90-and-180": {
+   "looks": "mixes up a right angle and a straight line",
+   "suggests": "complementary: 90° together; supplementary: 180° together",
+   "next": "do they fill a corner or a straight line?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "forgets-that-the-lines-must-be-parallel": {
+   "looks": "uses an angle rule although the lines are not known to be parallel",
+   "suggests": "the names of the pairs always fit, the equal sizes only for parallel lines",
+   "next": "is “parallel” given?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "mixes-up-converse-and-inverse": {
+   "looks": "says no to both parts of the sentence",
+   "suggests": "the converse only lets the two parts change places",
+   "next": "which part stands after “if” now?"
+  },
+  "takes-any-equal-angles": {
+   "looks": "takes any two equal angles as a sign of parallel lines",
+   "suggests": "the two must have matching places at two crossings",
+   "next": "at which crossing is each angle, and where?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-same-or-the-rest",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "corresponding",
+     "alternate",
+     "sameSide"
+    ]
+   }
+  },
+  {
+   "id": "name-the-pair",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "cor": "corresponding",
+     "alt": "alternate interior",
+     "same": "same-side interior",
+     "ext": "alternate exterior"
+    },
+    "ask": "nam",
+    "items": [
+     {
+      "g": "cor",
+      "t": "1 and 5",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "2 and 6",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "7 and 3",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "8 and 4",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "above left at both crossings",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "the two angles right below the bars of a letter F",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "on one side of the crossing line, one between the lines and one outside",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "cor",
+      "t": "you slide one crossing onto the other, and they cover each other",
+      "e": {
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "3 and 6",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "5 and 4",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "below left at the upper crossing, above right at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "the two angles in the corners of a letter Z",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "one left and one right of the crossing line, both between the lines",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "the vertical partners of 2 and 7",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "alt",
+      "t": "a diagonal of a rectangle makes them with two opposite sides, inside",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "below right at the upper crossing, above left at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "3 and 5",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 and 4",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "below left at the upper crossing, above left at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "the two angles inside a square-cornered letter C",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "both left of the crossing line, both between the lines",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "two neighboring corners of a parallelogram",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "same",
+      "t": "below right at the upper crossing, above right at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "same",
+      "t": "the vertical partners of 2 and 8",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "ext": "mixes-up-the-pairs"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "ext",
+      "t": "1 and 8",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "ext",
+      "t": "7 and 2",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "ext",
+      "t": "above left at the upper crossing, below right at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "ext",
+      "t": "the vertical partners of 3 and 6",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "ext",
+      "t": "one left and one right of the crossing line, both outside the lines",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "ext",
+      "t": "the vertical partners of 4 and 5",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "ext",
+      "t": "above right at the upper crossing, below left at the lower one",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "g": "ext",
+      "t": "neither lies between the lines, and the crossing line runs between them",
+      "e": {
+       "cor": "mixes-up-the-pairs",
+       "alt": "mixes-up-the-pairs",
+       "same": "mixes-up-the-pairs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-gives-all",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "plt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two parallel lines are crossed. One of the angles is 65°.",
+      "a": "three have 65°, four have 115°",
+      "no": {
+       "all seven have 65°": "mixes-up-equal-and-180",
+       "three have 65°, four have 25°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two parallel lines are crossed. One of the angles is 90°.",
+      "a": "all are 90°",
+      "no": {
+       "four are 90°, the rest unknown": "leaves-one-out",
+       "half are 90°, half are 45°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "On parallel lines two alternate interior angles are 2x + 10° and 80°.",
+      "a": "35",
+      "no": {
+       "45": "mixes-up-equal-and-180",
+       "70": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On parallel lines two same-side interior angles are 3x and 2x + 40°.",
+      "a": "28",
+      "no": {
+       "40": "mixes-up-equal-and-180",
+       "140": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "On parallel lines two same-side interior angles are 3x and 2x + 40°.",
+      "a": "84° and 96°",
+      "no": {
+       "both 28°": "stops-at-x",
+       "both 120°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On parallel lines two corresponding angles are 4x and x + 60°.",
+      "a": "80°",
+      "no": {
+       "20°": "stops-at-x",
+       "96°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two lines are crossed. Nobody says that they are parallel. One angle is 70°.",
+      "a": "the other three at the same crossing",
+      "no": {
+       "all other seven angles": "forgets-that-the-lines-must-be-parallel",
+       "nothing about any other angle": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Same-side interior angles are 85° and 85°.",
+      "a": "no, together they make 170°",
+      "no": {
+       "yes, the angles are equal": "mixes-up-equal-and-180",
+       "it cannot be known": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Same-side interior angles are 72° and 108°.",
+      "a": "yes, together they make 180°",
+      "no": {
+       "no, the angles differ": "mixes-up-equal-and-180",
+       "it cannot be known": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Alternate interior angles are equal.",
+      "a": "The two lines are parallel.",
+      "no": {
+       "The crossing line is upright.": "may-be-guessing",
+       "Nothing, this is always so.": "forgets-that-the-lines-must-be-parallel"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line crosses two others at 90° each.",
+      "a": "They are parallel.",
+      "no": {
+       "They meet at 90°.": "may-be-guessing",
+       "Nothing for sure.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "a ∥ b and b ∥ c, all on one sheet",
+      "a": "They are parallel.",
+      "no": {
+       "They cross each other.": "may-be-guessing",
+       "Nothing for sure.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "a and b on one sheet are both perpendicular to c.",
+      "a": "They are parallel.",
+      "no": {
+       "They are perpendicular.": "may-be-guessing",
+       "They cross at c.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A parallelogram has one angle of 58°.",
+      "a": "122°",
+      "no": {
+       "58°": "mixes-up-equal-and-180",
+       "32°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A trapezoid has parallel sides at the top and at the bottom. The lower left angle is 64°.",
+      "a": "116°",
+      "no": {
+       "64°": "mixes-up-equal-and-180",
+       "26°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two parallel streets are crossed by a third at 50°.",
+      "a": "50° or 130°",
+      "no": {
+       "only 50°": "leaves-one-out",
+       "40° or 140°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Zigzag: AB runs right, BC slants down to the left, CD runs right again, parallel to AB. The angle at B is 40°.",
+      "a": "40°",
+      "no": {
+       "140°": "mixes-up-equal-and-180",
+       "50°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two parallel lines l and m. Between them lies a point P. A straight way runs from l to P and another from P to m. They make 30° with l and 50° with m, both measured between the lines and to the right.",
+      "a": "80°",
+      "no": {
+       "100°": "mixes-up-equal-and-180",
+       "20°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The angles of a triangle: draw a line through the top corner, parallel to the base.",
+      "a": "the three angles of the triangle",
+      "no": {
+       "three angles of 60°": "claims-more-than-is-given",
+       "the top angle and two right angles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two lines are crossed. Corresponding angles are 70° and 74°.",
+      "a": "They meet on one side.",
+      "no": {
+       "They stay equally far apart.": "takes-close-for-equal",
+       "They meet on both sides.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“If two lines are parallel, corresponding angles are equal.”",
+      "a": "Equal corresponding angles make the lines parallel.",
+      "no": {
+       "Lines that are not parallel have no corresponding angles.": "mixes-up-converse-and-inverse",
+       "Parallel lines have equal same-side interior angles.": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want to show that two lines are parallel.",
+      "a": "two alternate interior angles",
+      "no": {
+       "two vertical angles": "takes-any-equal-angles",
+       "two same-side interior angles": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A line crosses two parallel lines at 1° to them.",
+      "a": "179°",
+      "no": {
+       "89°": "mixes-up-90-and-180",
+       "359°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three parallel lines are crossed by one line. One angle is 48°.",
+      "a": "6",
+      "no": {
+       "3": "leaves-one-out",
+       "4": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two parallel lines are crossed by two lines that are parallel too.",
+      "a": "a parallelogram",
+      "no": {
+       "a trapezoid with unequal bases": "may-be-guessing",
+       "a triangle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: l ∥ m, same-side interior angles x and 110°\nLine 2: x = 110°\nLine 3: the line crosses at 70° or 110°",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: two lines look parallel in the sketch, so they are parallel\nLine 2: so alternate interior angles are equal\nLine 3: one is 63°, so the other is 63°",
+      "a": "in line 1",
+      "no": {
+       "in line 2": "finds-the-slip-too-late",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: corresponding angles 5x and 100° on parallel lines\nLine 2: 5x + 100 = 180\nLine 3: x = 16",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: l ∥ m, one angle is 55°\nLine 2: its corresponding angle is 55°\nLine 3: the neighbor of that one is 125°",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "finds-the-wrong-slip",
+       "Line 3 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You measured eight angles on ruled paper, and they fitted.",
+      "a": "a good check, but no proof",
+      "no": {
+       "a proof for all parallel lines": "takes-examples-for-a-proof",
+       "nothing at all": "thinks-nothing-can-be-known"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eight-from-one",
+   "can": "eight",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "60°",
+      "b": "120°",
+      "c": "70°",
+      "d": "110°"
+     },
+     {
+      "a": "48°",
+      "b": "132°",
+      "c": "58°",
+      "d": "122°"
+     },
+     {
+      "a": "75°",
+      "b": "105°",
+      "c": "85°",
+      "d": "95°"
+     },
+     {
+      "a": "36°",
+      "b": "144°",
+      "c": "46°",
+      "d": "134°"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a ruler, a protractor, a pencil",
+   "setup": "on the first sheet draw a line along each long edge of the ruler, without moving it: two parallel lines; draw a long line across both that makes {a} with the upper one",
+   "ask": "number the angles 1 to 8 | measure only one of them; write down the other seven, each with a reason | now measure the seven: which were right? | how many have {a}, how many {b}? | second sheet: draw a line across; draw one line that makes {a} with it and, a few centimeters lower, one that makes {c} in the same place: these two are not parallel; which sizes do you find at the lower crossing? ({c} and {d}) | which of your rules still hold at one crossing, which fail between the two?",
+   "watch": [
+    {
+     "see": "the last digit differs by 1° or 2°:",
+     "means": "the protractor shows whole degrees, and the pencil line has a width",
+     "next": "hold the center of the protractor exactly on the crossing"
+    },
+    {
+     "see": "same-side interior angles were taken as equal:",
+     "means": "they lie in a letter C and make 180°",
+     "next": "mark the two angles in one color"
+    },
+    {
+     "see": "on the second sheet all eight were filled in from one:",
+     "means": "vertical angles and neighbors still fit, but nothing carries over to the other crossing",
+     "next": "measure one angle at each crossing"
+    },
+    {
+     "see": "reasons are given for all seven:",
+     "means": "you used corresponding angles, vertical angles and neighbors",
+     "next": "could you do it with only these three?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a picture where the pair must be named": "missing generator form, named in the report; the list tells the places in words",
+  "proof of the converse": "corresponding-angles"
+ },
+ "sources": [
+  "summary only: NIU thesis on parallel lines, huskiecommons (learners take any two equal angles as a proof)"
+ ],
+ "lines": {
+  "nam": "A line crosses two other lines that run from left to right. At the upper crossing the angles are 1 (above left), 2 (above right), 3 (below left), 4 (below right). At the lower crossing they are 5 (above left), 6 (above right), 7 (below left), 8 (below right). What is this pair called? Tap one. Then tap the check mark.",
+  "nam.cor": "Both have the same place at their own crossing.",
+  "nam.alt": "Both lie between the two lines, on opposite sides of the crossing line.",
+  "nam.same": "Both lie between the two lines, on the same side of the crossing line.",
+  "nam.ext": "Both lie outside the two lines, on opposite sides of the crossing line.",
+  "nam.w14": "The partner of 2 is 3, the partner of 7 is 6.",
+  "nam.w22": "Two sides are the lines, the side between the corners crosses them.",
+  "nam.w24": "The partner of 2 is 3, the partner of 8 is 5.",
+  "nam.w28": "The partner of 3 is 2, the partner of 6 is 7.",
+  "nam.w30": "The partner of 4 is 1, the partner of 5 is 8.",
+  "plt.i1": "Which sizes do the other seven have? Tap one. Then tap the check mark.",
+  "plt.i1.why": "At each crossing two angles have 65° and two have 180 − 65.",
+  "plt.i2": "What about the others? Tap one. Then tap the check mark.",
+  "plt.i2.why": "180 − 90 = 90, and the second crossing is a copy.",
+  "plt.i3": "What is x? Tap one. Then tap the check mark.",
+  "plt.i3.why": "They are equal: 2x = 70.",
+  "plt.i4": "What is x? Tap one. Then tap the check mark.",
+  "plt.i4.why": "Together they make 180°, so 5x = 140.",
+  "plt.i5": "How large are they? Tap one. Then tap the check mark.",
+  "plt.i5.why": "Together they make 180°, so x = 28. Then 3 × 28 = 84 and 2 × 28 + 40 = 96.",
+  "plt.i6": "How large is each of them? Tap one. Then tap the check mark.",
+  "plt.i6.why": "3x = 60, x = 20, and 4 × 20 = 80.",
+  "plt.i7": "What do you know for sure? Tap one. Then tap the check mark.",
+  "plt.i7.why": "At one crossing: 70°, 110°, 70°, 110°. The other crossing is open.",
+  "plt.i8": "Are the two lines parallel? Tap one. Then tap the check mark.",
+  "plt.i8.why": "Parallel lines need 180° here.",
+  "plt.i9": "Are the two lines parallel? Tap one. Then tap the check mark.",
+  "plt.i9.why": "This is the converse: from the angles to the lines.",
+  "plt.i10": "What follows? Tap one. Then tap the check mark.",
+  "plt.i10.why": "This is the converse. On lines that meet, they are never equal.",
+  "plt.i11": "What follows for these two? Tap one. Then tap the check mark.",
+  "plt.i11.why": "Corresponding angles are equal, both 90°.",
+  "plt.i12": "What about a and c? Tap one. Then tap the check mark.",
+  "plt.i12.why": "One line across all three makes equal corresponding angles.",
+  "plt.i13": "What about a and b? Tap one. Then tap the check mark.",
+  "plt.i13.why": "c crosses both at 90°, so corresponding angles are equal.",
+  "plt.i14": "How large is the angle next to it? Tap one. Then tap the check mark.",
+  "plt.i14.why": "Same-side interior angles between two parallel sides.",
+  "plt.i15": "How large is the upper left angle? Tap one. Then tap the check mark.",
+  "plt.i15.why": "The left side crosses the two parallel ones.",
+  "plt.i16": "At which angles can a car turn from one into the other? Tap one. Then tap the check mark.",
+  "plt.i16.why": "The two neighbors at a crossing make 180°.",
+  "plt.i17": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "plt.i17.why": "The letter Z shows alternate interior angles.",
+  "plt.i18": "How large is the angle at P between the two ways? Tap one. Then tap the check mark.",
+  "plt.i18.why": "A third parallel line through P cuts the angle into 30° and 50°.",
+  "plt.i19": "What are the three angles at the top corner? Tap one. Then tap the check mark.",
+  "plt.i19.why": "The outer two are alternate interior angles of the base angles. Together the three fill a line, 180°.",
+  "plt.i20": "What happens if you draw the lines long enough? Tap one. Then tap the check mark.",
+  "plt.i20.why": "70° is not 74°. Straight lines that are not parallel meet once.",
+  "plt.i21": "Which sentence is its converse? Tap one. Then tap the check mark.",
+  "plt.i21.why": "The two parts change places. Both sentences are true here.",
+  "plt.i22": "Which pair of equal angles helps? Tap one. Then tap the check mark.",
+  "plt.i22.why": "Vertical angles are equal at every crossing, whatever the other line does.",
+  "plt.i23": "How large are the obtuse angles? Tap one. Then tap the check mark.",
+  "plt.i23.why": "180 − 1.",
+  "plt.i24": "How many angles have 48°? Tap one. Then tap the check mark.",
+  "plt.i24.why": "Two at each of the three crossings.",
+  "plt.i25": "Which shape lies in the middle? Tap one. Then tap the check mark.",
+  "plt.i25.why": "Both pairs of opposite sides are parallel.",
+  "plt.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i26.why": "Together they make 180°: x = 70°. Line 3 is true.",
+  "plt.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i27.why": "A look is no reason. It must be given or shown.",
+  "plt.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i28.why": "They are equal: 5x = 100, x = 20.",
+  "plt.i29": "What is true? Tap one. Then tap the check mark.",
+  "plt.i29.why": "180 − 55 = 125.",
+  "plt.i30": "What is that worth? Tap one. Then tap the check mark.",
+  "plt.i30.why": "One drawing is one example. The proof goes from corresponding angles to the others."
+ }
+}

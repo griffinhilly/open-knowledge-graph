@@ -1,0 +1,191 @@
+{
+ "title": "What the situation adds",
+ "intro": "You are learning how one and the same sentence can claim different things in different situations.",
+ "errors": {
+  "misses-a-yardstick": {
+   "means": "Much in life is a matter of more and less.",
+   "next": "Ask: can you say “very” before the word?"
+  },
+  "misses-a-range": {
+   "means": "You could always ask: which ones?",
+   "next": "Ask: does the word count or gather things, such as all, none or three?"
+  },
+  "misses-a-piece": {
+   "means": "Something seems to be missing in each of these sentences.",
+   "next": "Ask: is it a second thing, a measure or a group?"
+  },
+  "sees-two-yardsticks": {
+   "means": "The two speakers are of different kinds.",
+   "next": "Look for a word of more and less. Is there one?"
+  },
+  "sees-two-subjects": {
+   "means": "It would be nice if both could be right.",
+   "next": "Ask: do they point to the same thing?"
+  },
+  "sees-a-real-clash": {
+   "means": "One says yes and the other says no.",
+   "next": "Ask each: compared with what? Among whom? For what?"
+  }
+ },
+ "tasks": {
+  "what-is-still-open": {
+   "title": "What is still open?",
+   "about": "This checks whether you can tell what the situation must supply."
+  },
+  "two-voices-one-question": {
+   "title": "Do they clash?",
+   "about": "This checks whether two people who seem to disagree really do."
+  },
+  "stretch-the-word": {
+   "title": "Stretch the word",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A word:\n{w}",
+   "say": "Find three situations where the word asks for something quite different.\nFor each, write what must be the case for the word to fit.\nCompare:\n{x}\nWrite one sentence with the word. Make it true in one situation and false in another, with the same thing.\nHas the word changed its meaning? What stays the same in all three?\nHow would you explain the word to somebody who is learning English?",
+   "watch": [
+    {
+     "see": "If all three situations ask for the same:",
+     "means": "They lie too close together.",
+     "next": "Choose one that is tiny and one that is huge."
+    },
+    {
+     "see": "If you say that the word means nothing fixed:",
+     "means": "Something stays: “tall” is always about height.",
+     "next": "Write the fixed part in one sentence."
+    },
+    {
+     "see": "If you find no sentence that tips over:",
+     "means": "Let one thing stand in two places.",
+     "next": "Put a pony among dogs and then among horses."
+    },
+    {
+     "see": "If it is hard to give a clear limit:",
+     "means": "Many words have none.",
+     "next": "Write one sure yes, one sure no and one that you cannot decide."
+    }
+   ],
+   "values": {
+    "“tall”": "“Tall”.",
+    "“everybody”": "“Everybody”.",
+    "“near”": "“Near”.",
+    "“clean”": "“Clean”.",
+    "kindergarten: 4 feet\nvolleyball team: more than 6 feet\nskyscrapers: more than 600 feet": "Kindergarten: 4 feet.\nVolleyball team: more than 6 feet.\nSkyscrapers: more than 600 feet.",
+    "at supper: 4 people\nat the school party: 300\nin a law: all in the country": "At supper: 4 people.\nAt the school party: 300.\nIn a law: all in the country.",
+    "for an ant: a hand's breadth\non foot: a few blocks\nfor astronomers: some light-years": "For an ant: a hand's breadth.\nOn foot: a few blocks.\nFor astronomers: some light-years.",
+    "a football shirt: no lumps of mud\na plate: no crumbs\nan operating room: no germs": "A football shirt: no lumps of mud.\nA plate: no crumbs.\nAn operating room: no germs."
+   }
+  },
+  "the-quarrel-doctor": {
+   "title": "The quarrel doctor",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A quarrel:\n{q}",
+   "say": "Is it about a yardstick, a range or a missing piece?\nWrite what each of the two had in mind.\nCompare:\n{x}\nWrite one sentence that would have prevented the quarrel.\nCompare:\n{y}\nWhose task was it to be clearer, the speaker’s or the listener’s? Give one reason for each.\nThink of a mix-up of your own. Which kind was it?",
+   "watch": [
+    {
+     "see": "If one of the two really is wrong:",
+     "means": "Then there is a clash after all.",
+     "next": "Ask if they had the same thing in mind."
+    },
+    {
+     "see": "If your clear sentence is very long:",
+     "means": "Nobody talks like that all day.",
+     "next": "Keep only the piece that was missing."
+    },
+    {
+     "see": "If the example from your own life still hurts:",
+     "means": "Choose a small one.",
+     "next": "Take a mix-up about a time or a place."
+    },
+    {
+     "see": "If you think that you should always say everything:",
+     "means": "Try it for a minute.",
+     "next": "Write “Everybody is here” with nothing left open; how long does it get?"
+    }
+   ],
+   "values": {
+    "yardstick: for whom, for which day?": "Yardstick: for whom, for which day?",
+    "range: nothing for supper, or nothing at all?": "Range: nothing for supper, or nothing at all?",
+    "missing piece: ready for what?": "Missing piece: ready for what?",
+    "range: everybody in the class, or everybody in the family?": "Range: everybody in the class, or everybody in the family?"
+   }
+  }
+ },
+ "lines": {
+  "opn": "One word is in capitals. What must the situation supply before you know what is claimed? Tap one. Then tap the check mark.",
+  "opn.m": "The word speaks of more or less, and one needs to know what it is measured by.",
+  "opn.r": "The word speaks of all, none or some, and one needs to know out of which group.",
+  "opn.p": "The word points to a second thing that is not named.",
+  "opn.r1": "Tall for a six-year-old is not tall for a basketball player.",
+  "opn.r2": "Hot enough to drink is not the same as hot enough to burn.",
+  "opn.r3": "A dollar more is a lot for a pencil and nothing for a car.",
+  "opn.r4": "Small among elephants is still huge beside a dog.",
+  "opn.r5": "Young among grandmothers.",
+  "opn.r6": "Long on foot and short by car.",
+  "opn.r7": "Deep for a duck is not deep for a ship.",
+  "opn.r8": "Warm for a winter is cool for a summer.",
+  "opn.r9": "Heavy for a child is light for a mover.",
+  "opn.r10": "Rich in this village may be poor among the kings of oil.",
+  "opn.r11": "Loud for a library is quiet for a gym.",
+  "opn.r12": "Everybody in the dance class is meant, not in the world.",
+  "opn.r13": "There are shelves and air in it; the range is food.",
+  "opn.r14": "All in this house, not in the whole town.",
+  "opn.r15": "Nobody in our group; in Finland it is otherwise.",
+  "opn.r16": "Everything that was served.",
+  "opn.r17": "The only one on the island.",
+  "opn.r18": "Everywhere in the apartment, not on the moon.",
+  "opn.r19": "Most of those who voted.",
+  "opn.r20": "Every one in the park.",
+  "opn.r21": "Three of the cookies, of the tickets, of the players?",
+  "opn.r22": "Empty of people, or empty of furniture?",
+  "opn.r23": "Ready for the test, for the trip, for bed?",
+  "opn.r24": "Left, seen from where?",
+  "opn.r25": "Finished what: eating, reading, painting?",
+  "opn.r26": "Enough for what: a swing or a truck?",
+  "opn.r27": "Next door to whom?",
+  "opn.r28": "Arrived where?",
+  "opn.r29": "Wrong for which door?",
+  "opn.r30": "Of whom or of what?",
+  "opn.r31": "Different in what: color, size, weight?",
+  "opn.r32": "Of which club or team?",
+  "opn.r33": "Invited to what?",
+  "cla": "Two people seem to contradict each other. Do they? Tap one. Then tap the check mark.",
+  "cla.y": "Both use a word of more and less, and each measures by something else.",
+  "cla.g": "The same words are about something else for each of them.",
+  "cla.c": "Both speak about the same thing in the same sense.",
+  "cla.r1": "Among players and beside a small girl: both can be right.",
+  "cla.r2": "Each compares with what they know from home.",
+  "cla.r3": "Each one means: for me to carry.",
+  "cla.r4": "Young among mountains, old beside a human life.",
+  "cla.r5": "Little for a collector, much for her pocket money.",
+  "cla.r6": "By plane and by bike.",
+  "cla.r7": "Large for a bat, small for an animal.",
+  "cla.r8": "Each speaks of how it is for people of their skill.",
+  "cla.r9": "Loud for the piece, quiet for one who hears little.",
+  "cla.r10": "Small among towns, huge beside a farm.",
+  "cla.r11": "Fast for a snail, slow for nearly all else.",
+  "cla.r12": "Each speaks of a group of their own.",
+  "cla.r13": "A house for money and the edge of a river.",
+  "cla.r14": "Two games.",
+  "cla.r15": "Two people with one name.",
+  "cla.r16": "Nothing to eat; Rosa speaks of things of every kind.",
+  "cla.r17": "The house has two doors.",
+  "cla.r18": "Ready for two different things.",
+  "cla.r19": "Each speaks of one class.",
+  "cla.r20": "Two houses, two dinners.",
+  "cla.r21": "“She” is somebody else for each.",
+  "cla.r22": "The rain has two places here.",
+  "cla.r23": "One clock, one moment, one sense.",
+  "cla.r24": "The bus left once.",
+  "cla.r25": "Counting again will settle it.",
+  "cla.r26": "A person is born once.",
+  "cla.r27": "It is one bird, and a bird book can settle it.",
+  "cla.r28": "There is one map to look at: it has none.",
+  "cla.r29": "One key cannot be in two places.",
+  "cla.r30": "Numbers do not depend on who is speaking; 56 is right.",
+  "cla.r31": "One call, one place.",
+  "cla.r32": "One can play the scene again.",
+  "cla.r33": "A birth date settles it."
+ },
+ "words": {
+  "A collector: “This stamp is cheap.” Kim, with her pocket money: “This stamp is dear.” They look at the same stamp.": "A collector: “This stamp is cheap.” Kim, with her pocket money: “This stamp is expensive.” They look at the same stamp."
+ }
+}

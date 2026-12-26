@@ -1,0 +1,193 @@
+{
+ "title": "Allergies and food rules",
+ "intro": "You are learning why people leave out foods, what each reason needs, and what to do in a severe allergic reaction.",
+ "errors": {
+  "reason-as-a": {
+   "means": "You chose “allergy” where it does not fit. It may be about health, or the rule may be strict.",
+   "next": "Does it say that the immune system reacts to this food, with hives, swelling or hard breathing?"
+  },
+  "reason-as-d": {
+   "means": "You chose “illness or digestion” where it does not fit. The body may be mentioned.",
+   "next": "Swelling and hard breathing point to an allergy. A decision or a commandment points to belief."
+  },
+  "reason-as-f": {
+   "means": "You chose “faith or belief” where it does not fit. The person may have decided to leave the food out.",
+   "next": "Would it do them harm if they ate it? Then it is not a matter of belief."
+  },
+  "table-late": {
+   "means": "The step you chose waits or tries the food out. It is easy not to want to make a fuss.",
+   "next": "With an allergy minutes count, and nobody finds out by tasting."
+  },
+  "table-off": {
+   "means": "You picked something that sounds helpful and is not. You may have heard it somewhere.",
+   "next": "Ask: does it stop the reaction, or respect the person’s rule?"
+  }
+ },
+ "tasks": {
+  "why-does-somebody-leave-it-out": {
+   "title": "Why is it left out?",
+   "about": "This checks that you can tell allergy, another illness and faith or belief apart."
+  },
+  "what-do-you-do-or-say": {
+   "title": "What do you do or say?",
+   "about": "This checks that you can say what to do or say at the table, on a label and in an emergency."
+  },
+  "a-page-for-the-fridge": {
+   "title": "A page for the fridge",
+   "materials": "paper and pencil",
+   "setup": "An invented guest:\n{p}",
+   "say": "Write at the top in large letters which food it is, and under which names it may be on a label.\nWrite the signs: swelling of lips, face, tongue or throat, tight throat, hoarse voice, hard breathing, faint or dizzy.\nWrite the steps in order: grown-up, epinephrine at once, 911, lie down or sit up, a second dose after 5 minutes if no better, to the hospital.\nWho has to be asked, and what? {w}.\nWrite the address, so that one can read it out on the phone.\nRead the page aloud. Is it done in twenty seconds?",
+   "watch": [
+    {
+     "see": "If allergy pills are at the top of your page:",
+     "means": "They never replace epinephrine.",
+     "next": "Cross them out."
+    },
+    {
+     "see": "If your page says “wait and see”:",
+     "means": "Waiting is the dangerous part.",
+     "next": "Put “at once” in its place."
+    },
+    {
+     "see": "If the page is for a real friend:",
+     "means": "Then it needs the friend’s own plan from the doctor.",
+     "next": "Show it to the friend’s parents and to a grown-up in your home."
+    },
+    {
+     "see": "If somebody has eaten something, and lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy:",
+     "means": "It may be a severe allergic reaction. It can get worse within minutes.",
+     "next": "Tell a grown-up at once.\nUse epinephrine at once if it is there, given by the person, a grown-up or someone trained. An old one is better than none.\nThen call 911 at once. If no grown-up is near, call 911 yourself.\nLie down, or sit up if breathing is hard. Do not stand or walk, even when better.\nIf it is no better after 5 minutes, use a second dose, if there is one.\nGo to the hospital even when better. Allergy pills never replace epinephrine."
+    }
+   ],
+   "safety": "Paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little.\nFor a guest with an allergy or celiac disease, plan it with the guest and a grown-up. A grown-up reads each label too, every time.\nIn a reaction (swelling, tight throat, hoarse voice, hard breathing, faint), tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself.\nNobody has to say why they do not eat something."
+  },
+  "a-question-that-fits": {
+   "title": "A question that fits",
+   "materials": "paper and pencil",
+   "setup": "A scene:\n{s}\nWhat goes wrong:\n{b}",
+   "say": "How does it feel for the person? Write one sentence.\nWrite a question or sentence that helps: short, friendly and not in front of everyone.\nThen compare: {k}.\nWhat does one know about the reason? {e}.\nWhich question would be too private?\nWrite what you could say to the one who was rude.",
+   "watch": [
+    {
+     "see": "If your question asks for the reason first:",
+     "means": "Nobody has to explain their faith or their body.",
+     "next": "Ask what the person needs."
+    },
+    {
+     "see": "If you explain the person’s own faith to them:",
+     "means": "People of one faith can keep it differently.",
+     "next": "Ask: “What do you go by?”"
+    },
+    {
+     "see": "If somebody is teased with food, or food is hidden in theirs:",
+     "means": "With an allergy this is dangerous, and it is always bullying.",
+     "next": "Get a grown-up at once. If the first does nothing, get the next."
+    },
+    {
+     "see": "If somebody has eaten something, and lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy:",
+     "means": "It may be a severe allergic reaction. It can get worse within minutes.",
+     "next": "Tell a grown-up at once.\nUse epinephrine at once if it is there, given by the person, a grown-up or someone trained. An old one is better than none.\nThen call 911 at once. If no grown-up is near, call 911 yourself.\nLie down, or sit up if breathing is hard. Do not stand or walk, even when better.\nIf it is no better after 5 minutes, use a second dose, if there is one.\nGo to the hospital even when better. Allergy pills never replace epinephrine."
+    }
+   ],
+   "safety": "Paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little.\nFor a guest with an allergy or celiac disease, plan it with the guest and a grown-up. A grown-up reads each label too, every time.\nIn a reaction (swelling, tight throat, hoarse voice, hard breathing, faint), tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself.\nNobody has to say why they do not eat something.",
+   "values": {
+    "in Ramadan many Muslims neither eat nor drink from dawn to sunset; the sick and children are exempt": "In Ramadan many Muslims neither eat nor drink from dawn to sunset"
+   }
+  }
+ },
+ "lines": {
+  "reason": "Why does this person leave out a food? Tap one. Then tap the check mark.",
+  "reason.w1": "Swelling and hard breathing minutes after eating are signs of an allergy.",
+  "reason.w2": "The immune system takes the egg for an enemy.",
+  "reason.w3": "It is the protein in milk that his body reacts to.",
+  "reason.w4": "A tight throat is a warning sign of a severe reaction.",
+  "reason.w5": "A severe reaction to a trace: that is an allergy.",
+  "reason.w6": "Sesame is one of the nine major allergens.",
+  "reason.w7": "An allergy can begin later in life as well.",
+  "reason.w8": "Wheezing within minutes, from wheat only: a wheat allergy.",
+  "reason.w9": "A swelling tongue is a sign of danger.",
+  "reason.w10": "Two, because one dose is sometimes not enough.",
+  "reason.w11": "That is a lasting illness of its own, and no allergy.",
+  "reason.w12": "She digests milk sugar badly. With an allergy half a glass could be dangerous.",
+  "reason.w13": "The illness sets the rule.",
+  "reason.w14": "The reason is the medicine.",
+  "reason.w15": "It is so common that one can hardly call it an illness. An allergy it is not.",
+  "reason.w16": "All three contain gluten: celiac disease.",
+  "reason.w17": "It is a rare illness of the metabolism.",
+  "reason.w18": "A short time, because his stomach is still weak.",
+  "reason.w19": "An illness that has to do with sugar in the blood.",
+  "reason.w20": "Unpleasant for the digestion, but no danger.",
+  "reason.w21": "A commandment of his faith.",
+  "reason.w22": "So the rules of kosher food ask for it.",
+  "reason.w23": "Jains want to harm living things as little as possible.",
+  "reason.w24": "That is his belief about what is right.",
+  "reason.w25": "It is the fast of Ramadan.",
+  "reason.w26": "She has a reason that has to do with the Earth.",
+  "reason.w27": "A custom of their church.",
+  "reason.w28": "For kosher food both are needed. It is about the commandment, not about taste.",
+  "reason.w29": "A belief that many vegans share.",
+  "reason.w30": "She draws the line where her belief draws it.",
+  "reason.a": "An allergy: the immune system reacts to the food.",
+  "reason.d": "Another illness, or trouble with digestion.",
+  "reason.f": "Their faith or their belief about what is right.",
+  "table.i1": "What happens now? Tap one. Then tap the check mark.",
+  "table.i1.why": "Shout for a grown-up. That person, Mo himself or somebody trained uses it at once. Then 911: you call if no grown-up is near. He lies down, or sits if breathing is hard.",
+  "table.i2": "What comes next? Tap one. Then tap the check mark.",
+  "table.i2.why": "911 is called, also when she feels fine. The reaction can come back hours later, in up to one of five people.",
+  "table.i3": "What now? Tap one. Then tap the check mark.",
+  "table.i3.why": "He stays lying or sitting. Standing up and walking can make it worse.",
+  "table.i4": "What do you do? Tap one. Then tap the check mark.",
+  "table.i4.why": "Shout for a grown-up. That person, Eva or somebody trained uses it at once. An old one is better than none, says FARE. Then 911.",
+  "table.i5": "What is that? Tap one. Then tap the check mark.",
+  "table.i5.why": "Get Theo away from the peanut and tell an adult now. It can put Theo’s life in danger. It is a form of bullying, and it has to stop.",
+  "table.i6": "What can Rosa say? Tap one. Then tap the check mark.",
+  "table.i6.why": "Such tests are done by doctors, with help beside them.",
+  "table.i7": "What is true? Tap one. Then tap the check mark.",
+  "table.i7.why": "Traces count, also when Ben feels nothing.",
+  "table.i8": "What does she do? Tap one. Then tap the check mark.",
+  "table.i8.why": "“May contain” is a warning, and she takes it seriously.",
+  "table.i9": "What does that tell someone with a peanut allergy? Tap one. Then tap the check mark.",
+  "table.i9.why": "In the US this note is voluntary. A grown-up can ask the maker.",
+  "table.i10": "Whom does that concern? Tap one. Then tap the check mark.",
+  "table.i10.why": "Whey is made from milk. US law says that the source has to be named.",
+  "table.i11": "What could you do? Tap one. Then tap the check mark.",
+  "table.i11.why": "Whether it counts is for Omar to say. Company helps.",
+  "table.i12": "What is a good answer? Tap one. Then tap the check mark.",
+  "table.i12.why": "“Not for me” is enough. She may give her reason, and need not.",
+  "table.i13": "What is missing in this thought? Tap one. Then tap the check mark.",
+  "table.i13.why": "Kosher is about more than pork. A seal shows that it was watched.",
+  "table.i14": "Why may that bother Al? Tap one. Then tap the check mark.",
+  "table.i14.why": "If all say “allergic” and mean “I do not like it,” nobody will listen to Al.",
+  "table.i15": "What is right? Tap one. Then tap the check mark.",
+  "table.i15.why": "The emergency plan says what to do. The injector is kept close. With the first signs of a severe reaction: epinephrine, then 911.",
+  "table.i16": "What does that mean in the US? Tap one. Then tap the check mark.",
+  "table.i16.why": "It is a limit set by law. About how healthy it is, it says nothing.",
+  "table.i17": "What is true? Tap one. Then tap the check mark.",
+  "table.i17.why": "She may get a stomachache. How much she can take, she knows herself.",
+  "table.i18": "What is wrong with that? Tap one. Then tap the check mark.",
+  "table.i18.why": "The CDC says that reactions can differ from one time to the next.",
+  "table.i19": "What do you do? Tap one. Then tap the check mark.",
+  "table.i19.why": "It is his to tell. But an adult at school has to know, for his safety.",
+  "table.i20": "What does she do? Tap one. Then tap the check mark.",
+  "table.i20.why": "What is sold unpacked often has no list. Traces from the next tray are possible. If nobody can say for certain, she leaves it.",
+  "table.i21": "What is true? Tap one. Then tap the check mark.",
+  "table.i21.why": "Who suspects the illness gets tested first. Without gluten beforehand, the test may not show it.",
+  "table.i22": "What could he say? Tap one. Then tap the check mark.",
+  "table.i22.why": "He stands by his belief without looking down on hers.",
+  "table.i23": "What is a good plan? Tap one. Then tap the check mark.",
+  "table.i23.why": "Then there can be something for everybody. In the US about 1 in 13 children has a food allergy.",
+  "table.i24": "What is that? Tap one. Then tap the check mark.",
+  "table.i24.why": "Several signs at once, soon after eating, are an alarm. Shout for a grown-up. Epinephrine at once if it is there, then 911. If no grown-up is near, call 911 yourself.",
+  "table.i25": "Why with soap? Tap one. Then tap the check mark.",
+  "table.i25.why": "Sanitizer kills germs. An allergen has to be washed off.",
+  "table.i26": "What do you say? Tap one. Then tap the check mark.",
+  "table.i26.why": "Asking is how he stays safe.",
+  "table.i27": "What could you answer? Tap one. Then tap the check mark.",
+  "table.i27.why": "One need not share a custom to respect it.",
+  "table.i28": "What comes first? Tap one. Then tap the check mark.",
+  "table.i28.why": "Epinephrine first, then 911 without delay. If you find none, call 911 at once. On the phone they tell you what to do. She stays lying down.",
+  "table.i29": "What is this line for? Tap one. Then tap the check mark.",
+  "table.i29.why": "In the US nine allergens have to be named: in the list or in such a line.",
+  "table.i30": "What do you answer? Tap one. Then tap the check mark.",
+  "table.i30.why": "The way home can take longer than one has."
+ }
+}

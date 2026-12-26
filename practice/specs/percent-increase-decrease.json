@@ -1,0 +1,565 @@
+{
+ "topic": "percent-increase-decrease",
+ "learner": "self",
+ "understand": {
+  "base": "percent change = change ÷ start, times 100; the start is the whole",
+  "factor": "up by 15% is × 1.15, down by 25% is × 0.75",
+  "chain": "changes one after the other multiply; each new percent has a new whole",
+  "back": "up 20% and down 20% ends at 96%: 1.2 × 0.8 = 0.96",
+  "points": "from 40% to 50% is 10 percentage points and 25 percent"
+ },
+ "can": {
+  "new-after-a-change": {
+   "claim": "produce",
+   "does": "finds the new number after a rise or a fall"
+  },
+  "change-and-way-back": {
+   "claim": "produce",
+   "does": "finds the percent of change, and the number before a discount"
+  },
+  "up-down-and-back": {
+   "claim": "transfer",
+   "does": "uses factors, chains changes, keeps percent and points apart, finds slips"
+  },
+  "up-and-down-again": {
+   "claim": "explain",
+   "does": "shows with strips why the same percent up and down does not come back"
+  }
+ },
+ "errors": {
+  "reads-the-factor-as-the-change": {
+   "looks": "takes the factor for the change",
+   "suggests": "1.2 means 120% of the old value",
+   "next": "how far is it from 1?"
+  },
+  "adds-percents-of-different-wholes": {
+   "looks": "adds or takes away percents that belong to different wholes",
+   "suggests": "the second percent is taken from a new number",
+   "next": "work out the amount after each step"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-percent-and-points": {
+   "looks": "mixes up percent and percentage points",
+   "suggests": "points are the difference of two percents",
+   "next": "from what to what? then compare with the start"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "takes-the-wrong-whole": {
+   "looks": "takes the percent of another number than the one named",
+   "suggests": "the word after “of” names the whole",
+   "next": "which number is 100%?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "new-after-a-change",
+   "can": "new-after-a-change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "up",
+     "down"
+    ]
+   }
+  },
+  {
+   "id": "change-and-way-back",
+   "can": "change-and-way-back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "change",
+     "reverse"
+    ]
+   }
+  },
+  {
+   "id": "up-down-and-back",
+   "can": "up-down-and-back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pchg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plant grew from 40 cm to 52 cm.",
+      "a": "30%",
+      "no": {
+       "12%": "takes-the-amount-as-the-percent",
+       "about 23%": "compares-with-the-new-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The way to school took 25 minutes. On a new path it takes 20.",
+      "a": "20%",
+      "no": {
+       "25%": "compares-with-the-new-number",
+       "5%": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A club has 60 members. It grows by 15%.",
+      "a": "69",
+      "no": {
+       "9": "gives-the-change-only",
+       "75": "adds-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "× 1.08",
+      "a": "It goes up by 8%.",
+      "no": {
+       "It goes up by 108%.": "reads-the-factor-as-the-change",
+       "It goes up by 80%.": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "× 0.65",
+      "a": "35% down",
+      "no": {
+       "65% down": "reads-the-factor-as-the-change",
+       "6.5% down": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A number falls by 12%.",
+      "a": "× 0.88",
+      "no": {
+       "× 0.12": "gives-the-change-only",
+       "× 1.12": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A number goes up by 250%.",
+      "a": "× 3.5",
+      "no": {
+       "× 2.5": "forgets-the-start",
+       "× 250": "multiplies-without-the-hundred"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A price goes up 20%, then down 20%.",
+      "a": "4% below the start",
+      "no": {
+       "back at the start": "adds-percents-of-different-wholes",
+       "4% above the start": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A: first 20% up, then 20% down. B: first 20% down, then 20% up.",
+      "a": "They are the same.",
+      "no": {
+       "A ends higher than B.": "may-be-guessing",
+       "B ends higher than A.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A pond has lost 50% of its water.",
+      "a": "100%",
+      "no": {
+       "50%": "adds-percents-of-different-wholes",
+       "150%": "reads-the-factor-as-the-change"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A number has fallen by 20%.",
+      "a": "25%",
+      "no": {
+       "20%": "adds-percents-of-different-wholes",
+       "80%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A number goes up by 10%, and then by 10% again.",
+      "a": "up 21%",
+      "no": {
+       "up 20%": "adds-percents-of-different-wholes",
+       "up 11%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a class vote, team A went from 40% to 50%.",
+      "a": "up 10 percentage points",
+      "no": {
+       "up by 10 percent": "mixes-up-percent-and-points",
+       "up by 50 percent": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A team won 4 games last year and 8 this year.",
+      "a": "100% more",
+      "no": {
+       "200% more": "reads-the-factor-as-the-change",
+       "50% more": "compares-with-the-new-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A number is now 3 times as large as before.",
+      "a": "by 200%",
+      "no": {
+       "by 300%": "reads-the-factor-as-the-change",
+       "by 30%": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Line A: from 10 riders to 15. Line B: from 100 riders to 110.",
+      "a": "line A, by 50%",
+      "no": {
+       "line B, by 10 riders": "takes-the-amount-as-the-percent",
+       "Both grew alike.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "After a rise of 25% it is 60.",
+      "a": "48",
+      "no": {
+       "35": "takes-the-percent-as-an-amount",
+       "45": "takes-the-percent-of-the-new-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "After 40% off, a coat costs 90 dollars.",
+      "a": "150 dollars",
+      "no": {
+       "126 dollars": "takes-the-percent-of-the-new-number",
+       "130 dollars": "adds-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A bottle held 2 liters. The new one holds 1.8 liters.",
+      "a": "10%",
+      "no": {
+       "20%": "takes-the-amount-as-the-percent",
+       "90%": "compares-the-two-numbers-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: from 80 to 100\nLine 2: change 20\nLine 3: part of the start: 20 ÷ 100 = 0.2\nLine 4: 20% up",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 90 falls by 40%\nLine 2: 40% of 90 = 36\nLine 3: the new number is 36",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "gives-the-change-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 150 rises by 4%\nLine 2: 150 × 1.4\nLine 3: = 210",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: from 60 to 45\nLine 2: change 15\nLine 3: part of the start: 15 ÷ 60 = 0.25\nLine 4: 25% down",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "in line 4": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“A number cannot rise by more than 100%.”",
+      "a": "from 10 to 25",
+      "no": {
+       "from 10 to 20": "does-not-test-the-claim",
+       "from 20 to 30": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The number of apples in a bowl cannot fall by more than 100%.”",
+      "a": "yes, at 100% none are left",
+      "no": {
+       "no, it can fall by 150%": "does-not-test-the-claim",
+       "no, percents have no limit": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A town has 8,000 people. First 10% more come, then 10% of all leave.",
+      "a": "7,920",
+      "no": {
+       "8,000": "adds-percents-of-different-wholes",
+       "8,080": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First 20% off, then 10% off the new price.",
+      "a": "× 0.72",
+      "no": {
+       "× 0.70": "adds-percents-of-different-wholes",
+       "× 0.02": "gives-the-change-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Frogs counted at a pond: 200, then 150, then 225.",
+      "a": "up by 50%",
+      "no": {
+       "up by 75%": "takes-the-amount-as-the-percent",
+       "up by 12.5%": "takes-the-wrong-whole"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x grows by 6%.",
+      "a": "1.06x",
+      "no": {
+       "x + 6": "adds-the-percent-as-an-amount",
+       "0.06x": "gives-the-change-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A: from 30 dollars to 27. B: from 3 dollars to 2.70.",
+      "a": "Both fell by 10%.",
+      "no": {
+       "A, it fell by 3 dollars.": "takes-the-amount-as-the-percent",
+       "B, it is the lower price.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "One film runs 120 minutes. The second is 25% shorter.",
+      "a": "90 minutes",
+      "no": {
+       "95 minutes": "takes-the-percent-as-an-amount",
+       "30 minutes": "gives-the-change-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A is 25% more than B.",
+      "a": "20%",
+      "no": {
+       "25%": "adds-percents-of-different-wholes",
+       "75%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "new number ÷ old number = 0.9",
+      "a": "It fell by 10%.",
+      "no": {
+       "It fell by 90%.": "reads-the-factor-as-the-change",
+       "It rose by 90%.": "reads-the-factor-as-the-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "up-and-down-again",
+   "can": "up-and-down-again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "10%",
+      "u": "110",
+      "d": "11",
+      "e": "99",
+      "b": "about 1%"
+     },
+     {
+      "p": "20%",
+      "u": "120",
+      "d": "24",
+      "e": "96",
+      "b": "about 4.2%"
+     },
+     {
+      "p": "50%",
+      "u": "150",
+      "d": "75",
+      "e": "75",
+      "b": "about 33%"
+     },
+     {
+      "p": "40%",
+      "u": "140",
+      "d": "56",
+      "e": "84",
+      "b": "about 19%"
+     }
+    ]
+   },
+   "materials": "squared paper or a ruler with millimeters, a pencil",
+   "setup": "draw a strip 100 mm long; this is the start; today it goes up by {p} and then down by {p}",
+   "ask": "bet first: will it end above, at or below 100? | draw the strip after the rise ({u} mm) | how much is {p} of the new strip? ({d} mm) take it away and draw the end ({e} mm) | do it the other way around: first down, then up; compare the ends | explain in two sentences: which whole does each percent belong to? | how much must the end rise to be 100 again? ({b} of itself) | show with factors that it is so for any start",
+   "watch": [
+    {
+     "see": "the second strip loses the same length as it won",
+     "means": "the second percent was taken from the old strip",
+     "next": "ask: {p} of which strip?"
+    },
+    {
+     "see": "the two orders end at the same length",
+     "means": "that is right: the factors only change places",
+     "next": "write both products"
+    },
+    {
+     "see": "the way back is given as the same number that was lost",
+     "means": "the end is a smaller whole than the start",
+     "next": "divide the lost length by the end length"
+    },
+    {
+     "see": "the reason says that the second whole is larger",
+     "means": "that is the heart of it",
+     "next": "test it with a start of 60"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the start after a rise with fresh numbers": "the form has discounts only; the list has a rise",
+  "two changes in a row with fresh numbers": "no form"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/6-3-solve-sales-tax-commission-and-discount-applications"
+ ],
+ "lines": {
+  "pchg.i1": "By what percent did it grow? Tap one. Then tap the check mark.",
+  "pchg.i1.why": "It grew by 12, and 12 ÷ 40 = 0.3.",
+  "pchg.i2": "By what percent is it shorter? Tap one. Then tap the check mark.",
+  "pchg.i2.why": "5 minutes less, and 5 ÷ 25 = 0.2.",
+  "pchg.i3": "How many members are there now? Tap one. Then tap the check mark.",
+  "pchg.i3.why": "15% of 60 is 9, and 60 + 9 = 69.",
+  "pchg.i4": "What does this factor do to a number? Tap one. Then tap the check mark.",
+  "pchg.i4.why": "1.08 is the whole number and 0.08 more.",
+  "pchg.i5": "Which change does this factor make? Tap one. Then tap the check mark.",
+  "pchg.i5.why": "65% are left, so 100 − 65 = 35 percent are gone.",
+  "pchg.i6": "Which factor does that in one step? Tap one. Then tap the check mark.",
+  "pchg.i6.why": "100 − 12 = 88 percent are left.",
+  "pchg.i7": "Which factor does that? Tap one. Then tap the check mark.",
+  "pchg.i7.why": "The old number stays, and 2.5 times as much comes on top: 1 + 2.5 = 3.5.",
+  "pchg.i8": "Where does the price end? Tap one. Then tap the check mark.",
+  "pchg.i8.why": "1.2 × 0.8 = 0.96. The second 20% is taken from a larger number.",
+  "pchg.i9": "How do the two ends compare? Tap one. Then tap the check mark.",
+  "pchg.i9.why": "1.2 × 0.8 and 0.8 × 1.2 are the same product.",
+  "pchg.i10": "Which rise brings the water back? Tap one. Then tap the check mark.",
+  "pchg.i10.why": "Half is left. It must double, so it rises by as much as is there.",
+  "pchg.i11": "Which rise brings it back to the start? Tap one. Then tap the check mark.",
+  "pchg.i11.why": "From 100 to 80. The way back is 20 ÷ 80 = 0.25.",
+  "pchg.i12": "How much is that in all? Tap one. Then tap the check mark.",
+  "pchg.i12.why": "1.1 × 1.1 = 1.21.",
+  "pchg.i13": "What is the exact way to say it? Tap one. Then tap the check mark.",
+  "pchg.i13.why": "50 − 40 = 10 points. In percent of the start it is 10 ÷ 40 = 0.25, so 25 percent.",
+  "pchg.i14": "How do you say the change in percent? Tap one. Then tap the check mark.",
+  "pchg.i14.why": "4 more on top of 4 is all of the start once again.",
+  "pchg.i15": "By how much has it risen? Tap one. Then tap the check mark.",
+  "pchg.i15.why": "300% are there now, and 100% were there before.",
+  "pchg.i16": "Which bus line grew more in percent? Tap one. Then tap the check mark.",
+  "pchg.i16.why": "5 ÷ 10 = 0.5 and 10 ÷ 100 = 0.1.",
+  "pchg.i17": "What was the number before? Tap one. Then tap the check mark.",
+  "pchg.i17.why": "125% are 60, so 60 ÷ 1.25 = 48.",
+  "pchg.i18": "What did it cost before? Tap one. Then tap the check mark.",
+  "pchg.i18.why": "60% are 90, so 90 ÷ 0.6 = 150.",
+  "pchg.i19": "By what percent did the bottle shrink? Tap one. Then tap the check mark.",
+  "pchg.i19.why": "0.2 ÷ 2 = 0.1.",
+  "pchg.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "pchg.i20.why": "Divide by the start: 20 ÷ 80 = 0.25, so 25% up.",
+  "pchg.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "pchg.i21.why": "36 is the change. The new number is 90 − 36 = 54.",
+  "pchg.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "pchg.i22.why": "4% more is × 1.04, and 150 × 1.04 = 156.",
+  "pchg.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "pchg.i23.why": "The change is compared with the start, 60.",
+  "pchg.i24": "Which case shows that this is false? Tap one. Then tap the check mark.",
+  "pchg.i24.why": "15 ÷ 10 = 1.5, a rise of 150%. From 10 to 20 is exactly 100%.",
+  "pchg.i25": "Is that true? Tap one. Then tap the check mark.",
+  "pchg.i25.why": "A fall of 100% takes all of them. More than all cannot go.",
+  "pchg.i26": "How many people live there in the end? Tap one. Then tap the check mark.",
+  "pchg.i26.why": "8,800 after the rise, and 8,800 − 880 = 7,920.",
+  "pchg.i27": "Which single factor does both steps? Tap one. Then tap the check mark.",
+  "pchg.i27.why": "0.8 × 0.9 = 0.72.",
+  "pchg.i28": "What is the change in the second step? Tap one. Then tap the check mark.",
+  "pchg.i28.why": "From 150 to 225: 75 ÷ 150 = 0.5. Each step starts from the number just before.",
+  "pchg.i29": "Which expression gives the new number? Tap one. Then tap the check mark.",
+  "pchg.i29.why": "All of x and 0.06 of x more make 1.06x.",
+  "pchg.i30": "Which price fell more in percent? Tap one. Then tap the check mark.",
+  "pchg.i30.why": "3 ÷ 30 = 0.1 and 0.3 ÷ 3 = 0.1.",
+  "pchg.i31": "How long is the second film? Tap one. Then tap the check mark.",
+  "pchg.i31.why": "120 × 0.75 = 90.",
+  "pchg.i32": "By what percent is B less than A? Tap one. Then tap the check mark.",
+  "pchg.i32.why": "Take B = 100, so A = 125. Then 25 ÷ 125 = 0.2.",
+  "pchg.i33": "What has happened to the number? Tap one. Then tap the check mark.",
+  "pchg.i33.why": "90% are left, so 10% are gone."
+ }
+}

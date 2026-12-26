@@ -1,0 +1,860 @@
+{
+ "topic": "tang-dynasty-china",
+ "learner": "self",
+ "understand": {
+  "when": "618 to 907, interrupted 690 to 705, when Wu Zetian ruled under the name of her own dynasty, the Zhou",
+  "city": "Chang’an: walls around about 30 square miles, about 110 walled wards, two large markets with fixed hours; perhaps 800,000 to a million people inside",
+  "people": "people from Central Asia, Persia, Korea, Japan and elsewhere lived there: traders, and also soldiers, officials, craftsmen, farmers and enslaved people",
+  "exam": "exams for office: 1 to 2 percent of the candidates for the highest degree passed; sons of merchants and artisans, and all women, were shut out",
+  "break_": "An Lushan’s rebellion, 755 to 763: afterward governors kept much power; how many died is disputed",
+  "know": "what we know comes from sources with a view of their own: court histories, poems, contracts, finds"
+ },
+ "can": {
+  "sure": {
+   "claim": "recognize",
+   "does": "says how well a statement is attested: sure, disputed or false"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "draws from a source or number only what it gives"
+  },
+  "voices": {
+   "claim": "explain",
+   "does": "compares two sources on one matter"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "writes a day in Chang’an that keeps to the evidence"
+  }
+ },
+ "errors": {
+  "tang-as-k": {
+   "looks": "chose “well attested” where it does not fit",
+   "suggests": "it is told often, or with an exact number",
+   "next": "ask who could have counted or seen it, and when it was written down"
+  },
+  "tang-as-d": {
+   "looks": "chose “disputed” where it does not fit",
+   "suggests": "it is long ago, so nothing seems certain",
+   "next": "some things are dated, printed or dug up; is there such a proof here?"
+  },
+  "tang-as-f": {
+   "looks": "chose “false” where it does not fit",
+   "suggests": "it surprises, or it is told as disputed",
+   "next": "false needs a source that says otherwise; name it"
+  },
+  "src-over": {
+   "looks": "drew more from it than it gives",
+   "suggests": "one case or one number seems to stand for all",
+   "next": "ask: of whom does it speak, and of whom not?"
+  },
+  "src-miss": {
+   "looks": "read or worked it out wrongly",
+   "suggests": "the words and numbers are all there",
+   "next": "go back: which year, which group, more or less?"
+  }
+ },
+ "jobs": {
+  "counterexample": "traders who came by sea, foreigners who were not traders",
+  "find the error": "false statements in the first game",
+  "new use": "card two-voices-on-one-matter"
+ },
+ "left_out": {
+  "the order of the dynasties": "ancient-chinese-dynasties",
+  "styles that travel": "cultural-exchange-art-trade-routes"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tang_dynasty (opened)",
+  "https://en.wikipedia.org/wiki/Chang%27an (opened)",
+  "https://en.wikipedia.org/wiki/Wu_Zetian (opened)",
+  "https://en.wikipedia.org/wiki/An_Lushan_rebellion (opened)",
+  "https://en.wikipedia.org/wiki/Imperial_examination (opened)",
+  "https://en.wikipedia.org/wiki/Jinshi_(imperial_examination) (opened)",
+  "https://en.wikipedia.org/wiki/Diamond_Sutra (opened)",
+  "https://en.wikipedia.org/wiki/Belitung_shipwreck (opened)",
+  "https://en.wikipedia.org/wiki/Huichang_persecution_of_Buddhism (opened)",
+  "https://en.wikipedia.org/wiki/Du_Fu (opened)",
+  "https://en.wikipedia.org/wiki/Sogdia (opened)",
+  "Metropolitan Museum, Britannica and Smithsonian pages on the Tang: refused or missing on the day of work",
+  "line of Du Fu in the translation of Stephen Owen, as quoted on the opened page"
+ ],
+ "lines": {
+  "tang": "A statement about Tang China. How well is it known? Tap one. Then tap the check mark.",
+  "tang.w1": "The year is printed in the roll itself. It is in the British Library.",
+  "tang.w2": "From 690 to 705 she ruled under it, the only woman in Chinese history to do so.",
+  "tang.w3": "The wreck has been found. Its bowls show where much of the cargo was made.",
+  "tang.w4": "Drums opened the markets at noon, and gongs closed them before dusk.",
+  "tang.w5": "People from many lands brought their faith along.",
+  "tang.w6": "The rules shut them out, however learned they were.",
+  "tang.w7": "He commanded troops at the frontier. In December 755 he marched on the capital.",
+  "tang.w8": "Great numbers of monks and nuns had to leave them.",
+  "tang.w9": "He did not pass, and he is still read as one of the great poets.",
+  "tang.w10": "A contract from Turfan names a young person who was sold for silk and coins. Nobody asked them.",
+  "tang.w11": "They were ended in 1905, almost a thousand years after the Tang.",
+  "tang.w12": "That is the gap between two counts of taxpayers. After the war many were simply no longer counted.",
+  "tang.w13": "Estimates go from 800,000 to a million. Nobody has an exact number.",
+  "tang.w14": "How much of that ancestry there was, and what followed from it, is disputed.",
+  "tang.w15": "Those who wrote her history disliked a woman on the throne. Some of the worst stories turn up centuries later.",
+  "tang.w16": "It is one modern estimate among several. The old counts do not allow a certain number.",
+  "tang.w17": "Much speaks for it, but the sources on his family are thin.",
+  "tang.w18": "It is often said and may be so. For that time there are only estimates.",
+  "tang.w19": "The number is an estimate, and who counts as foreign is hard to say.",
+  "tang.w20": "Among them were soldiers, monks, farmers, glassmakers, officials and enslaved people.",
+  "tang.w21": "Almost 400 years lie between them, and at the end of these the short Sui dynasty.",
+  "tang.w22": "Sons of merchants and artisans were shut out, and so were all women.",
+  "tang.w23": "The wreck near Belitung lay full of Chinese bowls. Sea trade was large.",
+  "tang.w24": "The governors in the provinces kept troops and taxes for themselves.",
+  "tang.w25": "They closed before dusk, and then the gates of the wards were shut.",
+  "tang.w26": "Of a thousand or two thousand a year, one or two in a hundred passed.",
+  "tang.w27": "Clay figures and pictures show them riding, and playing polo too.",
+  "tang.w28": "It is told that thousands of Christian and Zoroastrian clergy were forced out as well.",
+  "tang.w29": "She did so first. Then she took the throne herself.",
+  "tang.w30": "Those were mostly rich women in cities. In the country women worked at the loom and in the house.",
+  "tang.k": "Well attested: sources and finds support it.",
+  "tang.d": "Disputed or only estimated.",
+  "tang.f": "False: sources speak against it.",
+  "src.i1": "How long did the Tang rule without these years? Tap one. Then tap the check mark.",
+  "src.i1.why": "907 − 618 = 289, and 289 − 15 = 274.",
+  "src.i2": "What can one say for certain? Tap one. Then tap the check mark.",
+  "src.i2.why": "Many had fled, and many offices no longer counted. War and hunger killed very many people, and nobody knows how many.",
+  "src.i3": "How many is that? Tap one. Then tap the check mark.",
+  "src.i3.why": "Two of every hundred. Most candidates went home again.",
+  "src.i4": "About how many a year? Tap one. Then tap the check mark.",
+  "src.i4.why": "6,600 ÷ 289 is about 22.8. So most officials came into office in other ways.",
+  "src.i5": "What does it show? Tap one. Then tap the check mark.",
+  "src.i5.why": "A grave like that belonged to a rich family. It tells little about a farmer’s wife.",
+  "src.i6": "What does it show? Tap one. Then tap the check mark.",
+  "src.i6.why": "We hear buyer and seller. What the young person thought is not written.",
+  "src.i7": "What does one learn from it? Tap one. Then tap the check mark.",
+  "src.i7.why": "He wanted to do good for his parents by giving away a holy text.",
+  "src.i8": "What can the line show us? Tap one. Then tap the check mark.",
+  "src.i8.why": "He was held in the city himself. A poem gives us feelings, and no count.",
+  "src.i9": "What follows? Tap one. Then tap the check mark.",
+  "src.i9.why": "A hostile source can still contain facts. Compare it with others.",
+  "src.i10": "What does it show? Tap one. Then tap the check mark.",
+  "src.i10.why": "One ship and two worlds. It does not say how much went by land.",
+  "src.i11": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i11.why": "So a workshop works that produces for far-off buyers.",
+  "src.i12": "What does that show? Tap one. Then tap the check mark.",
+  "src.i12.why": "A curfew keeps order and control. By day the gates were open.",
+  "src.i13": "What may be the reason? Tap one. Then tap the check mark.",
+  "src.i13.why": "After the war distrust of people from Central Asia grew. He himself had fought for the Tang.",
+  "src.i14": "How does that fit with “the open Tang”? Tap one. Then tap the check mark.",
+  "src.i14.why": "Both belong to the picture: the temples in Chang’an and the dead of Yangzhou.",
+  "src.i15": "What does one learn from the order? Tap one. Then tap the check mark.",
+  "src.i15.why": "One seldom forbids what nobody does.",
+  "src.i16": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i16.why": "A law shows what the court wanted. Pictures can show what people did.",
+  "src.i17": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "src.i17.why": "A hard exam can be fair. This one was closed to many from the start.",
+  "src.i18": "What does that show? Tap one. Then tap the check mark.",
+  "src.i18.why": "Rich families could still pay for years of study.",
+  "src.i19": "What does her life show? Tap one. Then tap the check mark.",
+  "src.i19.why": "One life shows what was possible, and not what was usual.",
+  "src.i20": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i20.why": "Nobody writes a book on a drink that no one cares for.",
+  "src.i21": "What does it show? Tap one. Then tap the check mark.",
+  "src.i21.why": "Faith and science were not two camps.",
+  "src.i22": "What else, besides faith, was it about? Tap one. Then tap the check mark.",
+  "src.i22.why": "The treasury was empty after the wars. Dislike of a foreign faith was a reason as well.",
+  "src.i23": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i23.why": "They traded, and settled in many places along the way.",
+  "src.i24": "What is wrong? Tap one. Then tap the check mark.",
+  "src.i24.why": "That they learned the same books is right. The city belongs to a later time.",
+  "src.i25": "What is missing? Tap one. Then tap the check mark.",
+  "src.i25.why": "Such figures are found in graves. They show how some artists saw strangers. Soldiers, monks and mothers with children are missing.",
+  "src.i26": "Who is right? Tap one. Then tap the check mark.",
+  "src.i26.why": "The capital shone, and the war of 755 to 763 destroyed the lives of very many.",
+  "src.i27": "Why do some scholars object? Tap one. Then tap the check mark.",
+  "src.i27.why": "Where each thing lay tells a story. Whoever digs for sale often does not write it down.",
+  "src.i28": "What was the danger in this? Tap one. Then tap the check mark.",
+  "src.i28.why": "The court had wanted a strong frontier, and had made one man too strong.",
+  "src.i29": "What does that show about “The rebellion ended the Tang”? Tap one. Then tap the check mark.",
+  "src.i29.why": "907 − 763 = 144. It was weakened, and it lasted.",
+  "src.i30": "How do you read it? Tap one. Then tap the check mark.",
+  "src.i30.why": "Ask for whom a text was written, and what the writer hoped for."
+ },
+ "tasks": [
+  {
+   "id": "how-well-is-it-known",
+   "can": "sure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tang",
+    "groups": {
+     "k": "well attested: sources and finds support it",
+     "d": "disputed or only estimated",
+     "f": "false: sources speak against it"
+    },
+    "items": [
+     {
+      "t": "A roll of the Diamond Sutra was printed in the year 868.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Wu Zetian took the title that only emperors bore.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A ship with tens of thousands of pieces of cargo, most of them bowls, sank around 830 near the island of Belitung.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In Chang’an the markets opened and closed to the beat of drums and gongs.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Among the houses of worship in Chang’an were Buddhist, Zoroastrian and Christian ones.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Women could not sit for the examinations.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An Lushan was a general in the service of the Tang before he turned against them.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In 845 the emperor had thousands of monasteries closed.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The poet Du Fu failed the examination, although he was learned.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "People were sold in Tang China.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The examinations of old China were held for the last time in the twentieth century.",
+      "g": "k",
+      "e": {
+       "d": "tang-as-d",
+       "f": "tang-as-f"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The rebellion of An Lushan killed 36 million people.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Exactly one million people lived inside the walls of Chang’an.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The Tang were open to foreigners because the emperor’s family had foreign ancestors.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Wu Zetian was more cruel than the emperors before and after her.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "13 million people died in the rebellion of An Lushan.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "An Lushan’s father came from the Sogdians, a people of Central Asia.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "At its height Chang’an was larger than any other city on Earth.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Exactly 25,000 foreigners lived in Chang’an.",
+      "g": "d",
+      "e": {
+       "k": "tang-as-k",
+       "f": "tang-as-f"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "All foreigners in Tang China were rich merchants.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The Tang dynasty followed directly on the Han.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The examinations were open to everybody who was talented.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Trade with the west went by camel only.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "After the rebellion the emperor held all power firmly in his hand again.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The markets of Chang’an were open all night long.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The highest degree was easy: every second candidate passed.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Women in the Tang never rode horses.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "When monasteries were closed in 845, no other religion was touched.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Wu Zetian ruled only as the wife of an emperor.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "All women in the Tang could live as freely as the riders in the pictures.",
+      "g": "f",
+      "e": {
+       "k": "tang-as-k",
+       "d": "tang-as-d"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-tell-us",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "src",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The Tang ruled from 618 to 907. From 690 to 705 Wu Zetian ruled under the name of another dynasty.",
+      "a": "about 274 years",
+      "no": {
+       "about 289 years": "src-miss",
+       "about 304 years": "src-over"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Count of 755: about 53 million people. Count of 764, after the war: about 17 million.",
+      "a": "36 million fewer were counted",
+      "no": {
+       "36 million people had been killed": "src-over",
+       "the land had 36 million more people": "src-miss"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A thousand candidates sat for the highest exam. Two percent passed.",
+      "a": "20",
+      "no": {
+       "200": "src-miss",
+       "2": "src-over"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In all the years of the Tang, about 6,600 men passed the highest exam. The dynasty lasted 289 years.",
+      "a": "about 23",
+      "no": {
+       "about 230": "src-miss",
+       "about 65": "src-over"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A clay figure from a grave shows a woman who is riding a horse.",
+      "a": "that women on horses were known",
+      "no": {
+       "that most women owned a horse": "src-over",
+       "that women were not allowed to ride": "src-miss"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A contract from Turfan: a young person is sold for silk and coins.",
+      "a": "people were bought and sold there",
+      "no": {
+       "people there saw no wrong in it": "src-over",
+       "the young person had asked to be sold": "src-miss"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the printed roll of 868 it says that Wang Jie had it made for his two parents, “for universal free distribution.”",
+      "a": "one reason why texts were printed",
+      "no": {
+       "that most people could read by then": "src-over",
+       "that Wang Jie wanted to sell them": "src-miss"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Du Fu writes during the war, in the occupied capital: “A kingdom smashed, its hills and rivers still here.”",
+      "a": "how one man saw the war",
+      "no": {
+       "how many houses were still standing": "src-over",
+       "that the hills had been destroyed too": "src-miss"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The history of Wu Zetian’s rule was written by court officials after her time. They held that no woman should rule.",
+      "a": "read their blame with care",
+      "no": {
+       "what they wrote must be false": "src-over",
+       "they were her closest friends": "src-miss"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The wreck near Belitung: planks sewn together with fiber, as was usual around the Arabian Sea; bowls from Changsha in China.",
+      "a": "trade by sea between far-off lands",
+      "no": {
+       "that most Chinese trade went by sea": "src-over",
+       "that the bowls had come from Arabia": "src-miss"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Many bowls in the wreck are painted alike, thousands of them.",
+      "a": "they were made in large numbers for sale",
+      "no": {
+       "they were made for an emperor": "src-over",
+       "the painters had very little skill": "src-miss"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Chang’an had about 110 wards, each with a wall and gates. At night the gates were shut.",
+      "a": "the city watched over its people",
+      "no": {
+       "the people in it were prisoners": "src-over",
+       "people could go about freely at night": "src-miss"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "It is told that after the rebellion a man named An Chongzhang asked for another name. He became Li Baoyu. An Lushan had also been called An.",
+      "a": "he did not want to be linked with the rebel",
+      "no": {
+       "the law asked his people to be called Li": "src-over",
+       "he was proud to share a name with the rebel": "src-miss"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "It is told that in 760 soldiers in Yangzhou killed many foreign merchants.",
+      "a": "openness had limits and could end in violence",
+      "no": {
+       "the openness had been a lie until then": "src-over",
+       "the soldiers were protecting the merchants": "src-miss"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "It is told that in 779 the court ordered: Uyghurs in the capital must wear their own dress and may not marry Chinese women.",
+      "a": "that such marriages had taken place",
+      "no": {
+       "that people kept to this order": "src-over",
+       "that Uyghurs were not known there": "src-miss"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "It is told that a law of 671 blamed women for riding out without the long veil. Pictures from later years show them without it.",
+      "a": "the law was not followed much",
+      "no": {
+       "the painters did not know the law": "src-over",
+       "the law demanded that they ride unveiled": "src-miss"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The exams made the Tang a land in which only merit counted.”",
+      "a": "a merchant’s son was not admitted",
+      "no": {
+       "the exams were very hard to pass": "src-over",
+       "there were questions on old books": "src-miss"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Before the exams were widened, families of rank held almost all offices. Later the share of men with a degree grew.",
+      "a": "the old families got rivals, slowly",
+      "no": {
+       "the old families were gone at once": "src-over",
+       "fewer men with degrees took office": "src-miss"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Shangguan Wan’er was born into a family that had fallen from favor. She became a poet and wrote decrees for Wu Zetian.",
+      "a": "some women had influence at court",
+      "no": {
+       "women could become officials then": "src-over",
+       "women were not taught to read": "src-miss"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lu Yu wrote a whole book on tea in the time of the Tang.",
+      "a": "tea mattered to many readers",
+      "no": {
+       "most people drank tea by then": "src-over",
+       "tea was not yet known in China": "src-miss"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "It is told that in 725 the monk Yi Xing built an instrument, driven by water, that showed the movement of the stars.",
+      "a": "monks did science too",
+      "no": {
+       "monasteries usually had a clock": "src-over",
+       "the stars were not watched then": "src-miss"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A tax register of 845 counts monks and nuns who had paid no taxes until then. The emperor wanted their land and metal.",
+      "a": "money and power",
+      "no": {
+       "a quarrel about the calendar": "src-miss",
+       "the love of old books": "src-over"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sogdian letters and graves are found from Central Asia to China.",
+      "a": "their networks reached far",
+      "no": {
+       "most of them lived in China": "src-over",
+       "they stayed in one town": "src-miss"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A web page says: “Officials in Beijing and Canton read the same books in the Tang.”",
+      "a": "the capital was Chang’an, not Beijing",
+      "no": {
+       "officials did not have to read books": "src-miss",
+       "in Canton there were no officials": "src-over"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A picture book shows the foreigner as a man with a big nose who laughs and leads a camel.",
+      "a": "the many who lived quite differently",
+      "no": {
+       "nothing, since foreigners led camels": "src-over",
+       "the camel, which was not known yet": "src-miss"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two teachers. One says: “An age of splendor.” The other: “An age of war.”",
+      "a": "both, for different years and people",
+      "no": {
+       "the first, for splendor lasts longer": "src-over",
+       "neither, for there was no war then": "src-miss"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A museum shows cups from the wreck. A company had raised them quickly, in order to sell them.",
+      "a": "much about the site was lost that way",
+      "no": {
+       "the cups must be forgeries then": "src-over",
+       "cups do not belong in a museum": "src-miss"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Before he rebelled, An Lushan had been given command over three frontier regions, with well over 100,000 soldiers.",
+      "a": "one man had very many soldiers",
+      "no": {
+       "generals want to be emperor": "src-over",
+       "the frontier had no soldiers left": "src-miss"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The dynasty lasted until 907, and the rebellion ended in 763.",
+      "a": "it went on for 144 years",
+      "no": {
+       "it ended in the very same year": "src-miss",
+       "little changed afterward": "src-over"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A poem praises the emperor. It was written for his birthday.",
+      "a": "as a gift meant to please",
+      "no": {
+       "as an exact report on his rule": "src-over",
+       "as a complaint about his rule": "src-miss"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-voices-on-one-matter",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the rebellion of An Lushan",
+      "a": "the tax counts: about 53 million people in 755, about 17 million in 764",
+      "b": "Du Fu, held in the occupied capital: “A kingdom smashed, its hills and rivers still here”",
+      "k": "the numbers show that the state could no longer count its people; they do not show how many died; the poem shows what it was like, for one man"
+     },
+     {
+      "m": "Wu Zetian",
+      "a": "court historians after her time: a cruel woman who had no right to rule",
+      "b": "the facts of her rule: the exams were widened, she held power for decades; a later historian, Sima Guang, also praised her judgment in choosing people",
+      "k": "the first voice judges the woman, the second the work; both can hold something true; ask what each writer wanted"
+     },
+     {
+      "m": "foreigners in Tang China",
+      "a": "temples of several religions stand in Chang’an, and a general named An serves the Tang faithfully",
+      "b": "it is told that in 760 soldiers killed foreign merchants in Yangzhou; the general asks to be called Li",
+      "k": "the time and the place matter; after the rebellion distrust grew; one word such as “open” does not cover it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the matter: {m} | voice A: {a} | voice B: {b}",
+   "ask": "what does each voice know, and from where? | what does it not know, or not say? | where do they agree, and where not? | compare: {k} | write three sentences on the matter: one with “it is certain that,” one with “it is disputed,” one with “we do not know” | whose voice is missing altogether?",
+   "watch": [
+    {
+     "see": "you decide which voice is lying",
+     "means": "often both speak of different things",
+     "next": "ask what question each of them answers"
+    },
+    {
+     "see": "you write a number of dead as certain",
+     "means": "the counts do not allow that",
+     "next": "write “very many” and add why nobody knows"
+    },
+    {
+     "see": "you notice a missing voice, such as that of the enslaved",
+     "means": "that is a gap in the sources and not in their lives",
+     "next": "write a question to one of them; do not invent the answer"
+    }
+   ],
+   "safety": "war and slavery occur here; nobody has to picture cruelty or act it out; whoever has lived through war may leave this card and choose another"
+  },
+  {
+   "id": "one-day-inside-the-walls",
+   "can": "day",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a girl who helps in her family’s tea house by the West Market",
+      "h": "noon, the drums sound: the market opens"
+     },
+     {
+      "p": "a Sogdian interpreter who also writes letters for others",
+      "h": "before dusk, the gong sounds: the market closes"
+     },
+     {
+      "p": "a student from Korea who is learning for the exam",
+      "h": "evening: the gates of the ward are shut"
+     },
+     {
+      "p": "a soldier’s mother who prints and sells small prayer sheets",
+      "h": "morning: the drums, and the ward gates open"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a day in Chang’an, around the year 740: {p} | an hour that has to be in it: {h}",
+   "ask": "list six things from the lesson that are attested: walls, wards, markets, drums, temples, tea ... | write the day in ten sentences; use at least four of them | underline in blue what is attested, and in green what you made up | let the person want something that has nothing to do with being foreign or being a woman | swap with somebody or read it again tomorrow: is there something from the wrong time in it?",
+   "watch": [
+    {
+     "see": "a potato, a clock with hands or a paper cup turns up",
+     "means": "these belong to other times or places",
+     "next": "replace it with something from your list"
+    },
+    {
+     "see": "your person is only “exotic”",
+     "means": "then you see the costume and not the person",
+     "next": "give the person a worry and a joke"
+    },
+    {
+     "see": "more is green than blue",
+     "means": "that is what historical stories are like",
+     "next": "write a note below that says so"
+    }
+   ],
+   "safety": "no accent, no costume and no made-up “foreign” way of speaking when you read it aloud"
+  }
+ ]
+}

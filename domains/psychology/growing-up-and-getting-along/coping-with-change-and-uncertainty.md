@@ -21,63 +21,96 @@ status: draft
 # Coping with Change and Uncertainty
 
 ## Core Idea
-Change is the one constant in life — friendships shift, families change, schools transition, and the world evolves. Uncertainty about the future can trigger anxiety because your brain craves predictability. Coping with change involves acknowledging the discomfort, focusing on what you can control, maintaining routines where possible, and trusting that you have handled change before and can handle it again. Adaptability is not the same as being OK with everything — it is the ability to adjust while staying true to your values.
+A change can be one you wanted or one that others decided. Some of it is yours to decide, some you can ask for, and some is not in your hands. What is not in your hands is not your fault. Mixed feelings are usual, and there is no timetable for them. Help is there to be used now, and there is more than one door.
 
 ## How It's Best Learned
-Map a significant change you have experienced and identify what was hard, what helped, and what you learned. Practice 'circle of control' exercises: distinguish what you can control (your effort, your attitude), what you can influence (your relationships), and what you cannot control (other people's choices, world events). Discuss how some of the best things in life came from unexpected changes.
+1. Take an invented person: Lou, 13, is moving to a town 300 miles away. Your own story is only for you, if you like.
+2. Draw three circles: “mine,” “I can ask” and “not mine.”
+3. Put each part of the move into one circle: which photo Lou takes, when the family drives, that Lou’s mother has a new job.
+4. Pick one thing from the first circle that Lou can do today.
+5. Write a question for the second circle. Whom does Lou ask, and how?
+6. Leave the third circle as it is. Write beside it: “not my fault.”
+7. Add three doors: people Lou could turn to.
+
+If you are stuck, ask of each thing whether Lou could do it today without anybody’s yes.
+
+If you are living through something hard yourself, stop here and go to somebody. The last part of the page says where.
 
 ## Common Misconceptions
-- Thinking that struggling with change means you are weak; adapting to change is hard for everyone, and discomfort is a normal part of the process.
-- Believing you should be able to adjust to any change instantly; healthy adjustment takes time and it is OK to grieve what you lost.
-- Assuming that embracing change means you should not value stability; wanting some things to stay the same is natural and healthy.
+- “Those who find change hard are weak.” It is hard for most people, whether you see it or not.
+- “After some weeks one must be over it.” Grief and homesickness have no timetable.
+- After a separation, an illness or a death, some people think, “I could have prevented it.” It was not in their hands, and it is not their fault.
+- “You have to see the good side.” In fact, a loss needs no good side.
+- “Wanting things to stay as they are is childish.” Habits that stay give you hold.
+- “Asking for help is for emergencies only.” You may ask early.
 
 ## Questions
 
 ```yaml
-- question: "Which is a healthy way to cope with big changes or uncertainty?"
+- question: "Kim’s parents are separating. What is in Kim’s own hands?"
   type: multiple-choice
   options:
-    - "Pretend the change isn't happening"
-    - "Talk to people you trust about your feelings"
-    - "Only focus on things you can't control"
-    - "Avoid the situation entirely"
-  answer: 1
-  explanation: "Talking to trusted people helps you process your feelings, get support, and gain perspective on the change."
+  - "Whether the parents stay together"
+  - "On which days Kim is with Dad"
+  - "Which photo stands beside Kim’s bed"
+  - "Who moves out of the apartment"
+  answer: 2
+  explanation: "That needs nobody’s yes. About the days Kim can say what would be good. The separation itself is the adults’ doing and not Kim’s fault."
 
-- question: "When you're facing uncertainty, it's helpful to focus on things you can control and let go of things you can't."
-  type: true-false
-  answer: true
-  explanation: "True. Spending energy on what you can't control creates stress. Focusing on what you *can* influence helps you feel more grounded and resourceful."
+- question: "A friend writes, “My dad has died.” What is a good answer?"
+  type: multiple-choice
+  options:
+  - "“I am so sorry. I am here.”"
+  - "“Do not cry, it will pass.”"
+  - "“At least he was quite old.”"
+  - "“You must be strong now.”"
+  answer: 0
+  explanation: "It is short and true and asks for nothing. The others brush the sadness aside or put a load on your friend."
 
-- question: "If you're anxious about a change, staying in your room and avoiding people will help you feel better."
+- question: "If somebody laughs a week after a funeral, they did not love the person."
   type: true-false
   answer: false
-  explanation: "False. Isolation usually increases anxiety. Connection, activity, and talking to others tend to help more, though taking time alone is also okay in balance."
+  explanation: "In grief feelings change, sometimes by the hour. One can laugh and miss somebody on the same day."
 
-- question: "You're moving to a new school. What would help you cope with this change?"
-  type: multiple-choice
-  options:
-    - "Decide right now that the new school will be terrible"
-    - "Learn about the school, connect with other students before you start, and remember that change takes time"
-    - "Avoid thinking about it until the day you start"
-    - "Compare yourself to other kids immediately"
-  answer: 1
-  explanation: "Preparing, connecting with people, and being patient with yourself all help you adjust to big changes."
+- question: "If you are worried for weeks and sleep badly, you may ask for help even if nothing terrible has happened."
+  type: true-false
+  answer: true
+  explanation: "Help is there early as well: a parent, a doctor, a school counselor. In the US you can call or text 988, day or night."
 
-- question: "What is one way you could manage anxiety about an uncertain future (like college or a big decision)?"
+- question: "Finn has heard a rumor that his school will close. He reads about it until midnight. What could he do instead?"
   type: short-answer
-  answer: "Examples: Focus on what you can control (studying, skills, interests). Talk to people who've been through it. Break it into smaller, manageable steps. Practice mindfulness or breathing. Remember that you don't need to know everything right now."
-  explanation: "Good answers show practical coping strategies that reduce overwhelm by either managing what you can or accepting what you can't."
+  answer: "He can ask who decides and when it will be known. He can ask his teacher or look at the school’s own page. He can put the phone away at night and make a small plan for both cases."
+  explanation: "A good answer turns fear into a question that somebody can answer, or gives the evening a limit. Saying “it will not happen” does not help, for nobody knows yet."
 ```
 
 ## Explainer
 
-**Change and uncertainty are constant**, especially in adolescence. Your body is changing, your friendships are shifting, you're getting ready for new schools or new stages of life, and you don't always know what the outcome will be. This can feel really uncomfortable, but learning to cope with it now is one of the most valuable skills you can build.
+A letter lies on the table. Lou’s family is moving to a town 300 miles away. Nobody asked Lou.
 
-**First, acknowledge that discomfort is normal**. You don't have to pretend to be excited about a change if you're scared. You don't have to know all the answers. You can sit with the feeling of 'I don't know what's next' and still be okay. That uncertainty doesn't mean something is wrong — it's just part of being human and growing.
+Lou is angry, a little curious and ashamed of being curious. That is usual. Several feelings can be there at once, and they do not follow a timetable.
 
-**The control-versus-acceptance framework helps**. Some things in a change are in your control, some aren't. When you're moving to a new school, you can't control the school's location or which teachers are there — but you *can* control whether you join a club, how much effort you put into making friends, or what you study. Spend your energy on what you can influence. For what you can't control, practice acceptance — it is what it is, and you'll handle it when it comes.
+It helps to draw three circles. One is for what is yours. One is for what you can ask for. One is for what is not in your hands.
 
-**Connection helps more than isolation**. When you're anxious about change, the instinct is sometimes to withdraw and think alone. But talking to friends, family, a counselor, or even people who've been through similar changes gives you perspective and support. You realize you're not the only one feeling this way, and others have handled it and turned out fine. That matters.
+Here is Lou’s move, part by part.
 
-**Change gets easier with practice**. Every time you face something uncertain and get through it, you build a little more confidence that you can handle whatever comes next. You learn that uncomfortable doesn't mean impossible. You develop **resilience** — the ability to bend with changes instead of breaking. And you realize that some of the changes you worried most about turned out to open doors you didn't expect.
+Lou’s mother has a new job. That is not in Lou’s hands.
+
+The parents decide when the family moves. Lou can ask whether they can wait until the school year ends.
+
+What Lou tells a best friend, and when, is Lou’s own. So is the box marked “open first.”
+
+Lou sleeps badly. That is no fault, and it is a reason to tell somebody.
+
+The third circle is no trash can. It says: this is not your fault and not your job.
+
+Sometimes you do not know yet what will happen. Then write what is known, who knows more and when there will be an answer.
+
+Some changes are losses, such as a death, a separation or a flood. Nobody has to find something good in them.
+
+Small things that stay give hold: a lamp, an evening, a phone call. People and sleep help too.
+
+There is more than one door: a parent, a relative, a teacher, a school counselor or a doctor. If the first does not help, go to the next.
+
+If somebody hurts you or you are afraid at home, it is not your fault, and it has to stop. Tell a grown-up who is not part of it right away. In the US, call Childhelp, 1-800-422-4453, day or night, or text GO to that number. Call 911 if there is danger now.
+
+If you think of hurting yourself or of not wanting to live, tell somebody now. In the US, call or text 988, day or night. Call 911 if there is danger now. Elsewhere, call your country’s emergency number.

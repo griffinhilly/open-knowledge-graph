@@ -26,52 +26,73 @@ status: draft
 # Basic Chord Concepts
 
 ## Core Idea
-A chord is three or more notes played at the same time. The most basic chords are triads, built by stacking three notes. Major triads sound bright and stable, while minor triads sound darker and more tense. Chords provide the harmonic foundation that supports melody, much like the foundation of a building supports its structure.
+A chord is three or more different notes that sound together. The most common kind is the triad, a stack in which you skip one letter each time, such as “C, E, G.” The bottom note of the stack is the root, and it gives the chord its name. From C to E are 4 half steps and from E to G are 3, so that is major. With 3 first and then 4, the chord is minor.
 
 ## How It's Best Learned
-Play major and minor triads on a keyboard and listen to the difference. Sing the three notes of a chord, one at a time, then all together. Strum simple major and minor chords on a ukulele or guitar and describe the different feelings each one creates.
+1. Write the letters in a ring: “A B C D E F G.”
+2. Start at C and skip one letter each time: “C, E, G.”
+3. Count half steps. C to E is 4, and E to G is 3. This is C major.
+4. Make it minor. Lower the middle note by a half step: “C, E♭, G.”
+5. Build one stack on F and one on A. “F A C” is F major, and “A C E” is A minor.
+6. With two partners, each hum one note of a stack. Hold the notes together. Then hum them one after another. On your own, hum them one after another.
+
+If you are stuck, remember that between E and F, and between B and C, there is only one half step. You can do the whole task on paper, and an instrument is an extra. If you make sound, keep it low enough to talk over.
 
 ## Common Misconceptions
-- Thinking chords are just random notes played together; chords follow specific interval patterns.
-- Confusing chords with melody; chords are vertical (notes at the same time) while melody is horizontal (notes in sequence).
-- Believing you need to understand complex theory to play chords; many great songs use just three or four simple chords.
+- “Any three notes make a triad.” The letters have to skip one each time, and “C, D, E” are three neighbors.
+- “Two notes together are a chord.” Here a chord needs three different notes, and two make an interval.
+- You may think “The lowest note always gives the name.” “E, G, C” is still C major, as a stack shows.
+- “Minor means sad.” Many people hear it so, but there are fast, merry dances in minor.
+- “C E G played one after another is no longer that chord.” It is that chord, broken up: an arpeggio.
 
 ## Questions
 
 ```yaml
-- question: "A chord is defined as:"
+- question: "Which one is a triad?"
   type: multiple-choice
-  options: ["Three or more notes played one after another in sequence", "Three or more notes played at the same time", "Any two notes played together", "A melody with harmony underneath"]
+  options: ["C D E", "C E G", "C F G", "C C G"]
   answer: 1
-  explanation: "A chord is specifically three or more notes sounding simultaneously. Notes played in sequence are called arpeggios, not chords."
+  explanation: "C (skip D) E (skip F) G. The others have neighbors in them, a gap that is too large, or only two different notes."
 
-- question: "Major chords and minor chords sound the same."
-  type: true-false
-  answer: false
-  explanation: "Major chords sound bright, open, and stable, while minor chords sound darker, more tense, and sometimes sad. The difference comes from the specific intervals that make up each chord."
-
-- question: "What is a triad?"
-  type: multiple-choice
-  options: ["A three-part musical form", "Three musicians playing together", "A chord built by stacking three notes", "A scale with three notes"]
-  answer: 2
-  explanation: "A triad is the most basic type of chord, made of three notes stacked in a specific pattern. Major and minor triads are the foundation of harmonic understanding."
-
-- question: "A chord is the vertical arrangement of notes, while a melody is notes played one at a time in sequence."
+- question: "“C E G” and “C E♭ G” differ in one note only."
   type: true-false
   answer: true
-  explanation: "This correctly describes the fundamental difference: chords are simultaneous (vertical), and melodies are sequential (horizontal)."
+  explanation: "The middle note moves by a half step. “C E G” is C major, and “C E♭ G” is C minor."
 
-- question: "Explain the relationship between chords and melody using an analogy."
+- question: "You hear G, C and E together, with G lowest. What is the root?"
+  type: multiple-choice
+  options: ["G, since it is the lowest", "E, since it is the highest", "C, since the stack is C E G", "None, since the order is wrong"]
+  answer: 2
+  explanation: "Skip one letter each time: C, E, G. The order in which the notes sound does not change the name."
+
+- question: "In a chord the notes sound together, and in a melody they come one after another."
+  type: true-false
+  answer: true
+  explanation: "On paper, the notes of a chord stand above each other. The notes of a melody stand side by side."
+
+- question: "Build a major triad on F. Write how you counted."
   type: short-answer
-  answer: "Chords are like the foundation and walls of a building that support a melody, which is like the roof or the structure we see first. Or: melody is like the main actor in a play, and chords are like the stage set and scenery that support and enhance the performance."
-  explanation: "A good answer uses an analogy or metaphor to show that chords provide harmonic support and context for the melody, making the music fuller and more expressive."
+  answer: "For example: F A C. From F to A are 4 half steps, and from A to C are 3."
+  explanation: "Check two things: the letters skip one each time, and the steps are 4 and 3."
 
 ```
 
 ## Explainer
 
-A **chord** is three or more different notes played at the same time. This simultaneous combination of notes creates harmony and is different from melody, which is notes played one after another. The most basic chords are **triads**, which consist of exactly three notes stacked together in a particular pattern.
+A melody gives you notes one after another. A chord is three or more different notes that sound together. The most common chord is the triad, a stack of three notes.
 
-There are two main types of basic triads: **major** and **minor**. A major triad sounds bright, stable, and generally happy or uplifting. A minor triad sounds darker, more somber, and sometimes sad or introspective. These different feelings come from the specific intervals—the distances between the notes—that make up each chord. When you change the intervals slightly, the emotional quality of the chord changes dramatically.
+Here is one example. You build a triad on D.
 
-Chords serve as the harmonic foundation for music, much like walls and beams support a building. While a melody is the "horizontal" element (notes in sequence), chords are the "vertical" element (notes together). A beautiful melody becomes even more expressive and moving when supported by the right chord progression. Learning to recognize and play simple chords opens up the ability to accompany songs, understand how songs are constructed, and eventually compose your own harmonic progressions.
+Step 1 is to choose the letters. Start with D. Skip E and take F. Skip G and take A. Your stack is “D F A.” The bottom note, D, is the root, so this is a D chord.
+
+Step 2 is to count half steps. A half step is the step from one piano key to the very next one, black keys included. From D to F you pass “D♯, E, F,” which makes 3 half steps. From F to A you pass “F♯, G, G♯, A,” which makes 4. A triad with 3 and then 4 is minor, so “D F A” is D minor.
+
+Step 3 is to turn it into D major. The middle note has to go up by a half step, so F becomes F♯. Now you have “D F♯ A,” with 4 half steps and then 3. The outer notes stay where they were. One half step makes the whole difference.
+
+Many people call major bright and minor dark. Tempo, loudness and habit have a say in that too.
+
+The order in which the notes sound does not change the name. If you hear “A, D, F,” it is still D minor. Put the notes in a stack, and the root is D.
+
+You can also play the notes one after another. That is called a broken chord, or arpeggio. You may hear it on a harp or in a slow guitar song.
+
+Chords often sit under a tune. Say a measure of the tune has “G, B, D, B.” The G chord goes well with it, because it holds all of those notes. Many songs get along with only three or four chords.

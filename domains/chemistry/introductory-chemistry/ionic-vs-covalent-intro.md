@@ -20,30 +20,37 @@ status: validated
 # Ionic and Covalent Bonds: An Introduction
 
 ## Core Idea
-The two main types of chemical bonds are ionic bonds and covalent bonds. Ionic bonds form when one atom transfers electrons to another, creating oppositely charged particles (ions) that attract each other. This typically happens between metals and nonmetals. Covalent bonds form when two atoms share electrons, which usually happens between two nonmetals. The type of bond affects the properties of the resulting substance — ionic compounds tend to be hard, brittle solids with high melting points, while covalent compounds tend to have lower melting points and may be liquids or gases.
+Atoms hold together by two main kinds of bonds. In an ionic bond, one atom gives electrons and another takes them, and the resulting ions attract. In a covalent bond, atoms share pairs of electrons. A metal with a nonmetal is usually ionic, while nonmetals among themselves usually share. Salts melt at high temperatures and small molecules melt easily. But the line is not sharp, and some substances hold both kinds.
 
 ## How It's Best Learned
-Compare two familiar substances: table salt (ionic — NaCl) and water (covalent — H2O). Discuss how salt forms hard crystals that dissolve in water and conduct electricity when dissolved, while water is a liquid at room temperature. Then connect these observable differences to the underlying bond types.
+1. Draw salt as a grid of + and − in turns. Draw water as separate molecules with gaps between them.
+2. On both drawings, mark what must loosen for the substance to melt.
+3. Compare the melting points: 801 °C (1,474 °F) for salt and 0 °C (32 °F) for ice. Say why they differ.
+4. Read food labels without opening anything, and leave cleaner bottles where they are. Find NaCl, NaHCO₃ or CaCO₃, or their names: salt, baking soda, calcium carbonate.
+5. Say for each one: ions, shared pairs, or both.
+
+If you get stuck, ask two questions. Is there a metal in it? Is there a group such as CO₃?
 
 ## Common Misconceptions
-- Ionic bonds are not weaker than covalent bonds — ionic compounds like salt have very high melting points because of the strong attractions between ions in the crystal.
-- Covalent compounds are not always gases or liquids — diamond and quartz are covalent solids with extremely high melting points.
-- The distinction between ionic and covalent is not absolute — many bonds have both ionic and covalent character to varying degrees.
-- Ions are not molecules — ionic compounds form extended lattice structures rather than individual molecules.
+- “Melting ice breaks H₂O apart.” Only the pull between molecules loosens.
+- “Salt is made of NaCl molecules.” Salt is a grid, and each ion has 6 nearest neighbors.
+- “Ionic bonds are weak, because salt dissolves.” Salt melts only at 801 °C (1,474 °F).
+- “Covalent means soft and low melting.” Diamond and quartz are covalent.
+- “A metal always means ionic.” Usually it does, but not always.
 
 ## Questions
 
 ```yaml
-- question: "Which type of bond typically forms between a metal and a nonmetal?"
+- question: "Ice melts at 0 °C (32 °F), salt at 801 °C (1,474 °F). What loosens when ice melts?"
   type: multiple-choice
-  options: ["Covalent bond", "Ionic bond", "Metallic bond", "Hydrogen bond"]
+  options: ["The bonds between hydrogen and oxygen", "The pull between whole water molecules", "The pull between plus and minus ions", "The electrons inside each oxygen atom"]
   answer: 1
-  explanation: "When a metal (which tends to lose electrons) bonds with a nonmetal (which tends to gain electrons), electrons are transferred from the metal to the nonmetal, forming positively and negatively charged ions. The attraction between these opposite charges creates an ionic bond."
+  explanation: "Liquid water is still H₂O, so the bonds inside the molecules hold. Only the weaker pull between molecules loosens. Ions are in salt, not in ice."
 
-- question: "Covalent bonds form when atoms share electrons."
+- question: "A substance without any metal can never be built of ions."
   type: true-false
-  answer: true
-  explanation: "In a covalent bond, two atoms (usually nonmetals) each contribute electrons to a shared pair. Neither atom completely gives up or takes the electrons — they share them, which allows both atoms to achieve a more stable electron arrangement."
+  answer: false
+  explanation: "Ammonium chloride, NH₄Cl, has no metal but is a grid of NH₄⁺ and Cl⁻. “A metal is needed” is a rule of thumb."
 
 - question: "Explain why table salt (NaCl) has a much higher melting point than water (H2O)."
   type: short-answer
@@ -52,12 +59,28 @@ Compare two familiar substances: table salt (ionic — NaCl) and water (covalent
 ```
 
 ## Explainer
-You have learned that atoms bond to achieve more stable electron arrangements. Now it is time to look at the two main types of chemical bonds: **ionic bonds** and **covalent bonds**. Understanding the difference between them explains a great deal about why substances look and behave the way they do.
+Salt and sugar are both white crystals. Yet salt melts only at 801 °C (1,474 °F), while sugar turns brown below 200 °C (392 °F). What makes them so different?
 
-**Ionic bonds** form when one atom transfers electrons to another. This typically happens when a **metal** meets a **nonmetal**. Metals have a few outer electrons that they lose easily. Nonmetals need a few electrons to complete their outer arrangement. So the metal gives its electrons to the nonmetal. When sodium (a metal with 1 outer electron) meets chlorine (a nonmetal that needs 1 electron), sodium transfers its electron to chlorine. Sodium becomes a positively charged ion (Na+) and chlorine becomes a negatively charged ion (Cl-). The opposite charges attract each other powerfully, holding the ions together.
+It is the way their atoms hold together. In an ionic bond, one atom gives an electron, a tiny negative piece, and another takes it. In salt, sodium gives and chlorine takes. This leaves ions, which are atoms with a charge. Opposite charges attract in all directions, so the ions build a grid.
 
-What makes ionic compounds distinctive is that they do not form individual molecules. Instead, billions of positive and negative ions pack together in a repeating three-dimensional pattern called a **crystal lattice**. Table salt is a perfect example: each sodium ion is surrounded by chloride ions, and each chloride ion is surrounded by sodium ions, extending in every direction. This extensive network of attractions is why ionic compounds tend to be **hard, brittle solids** with **high melting points**. Breaking a salt crystal apart requires overcoming many strong attractions at once.
+In a covalent bond, atoms share pairs of electrons. Most substances of this kind are separate molecules, small groups of joined atoms.
 
-**Covalent bonds** form when two atoms share electrons rather than transferring them. This usually happens between two **nonmetals**, because both need to gain electrons and neither is willing to give them up. In a water molecule, oxygen shares electrons with two hydrogen atoms. In an oxygen gas molecule, two oxygen atoms share electrons with each other. The shared electrons hold the atoms together, creating distinct molecules. Covalent compounds tend to have **lower melting points** than ionic compounds because the forces between separate molecules are weaker than the forces inside an ionic crystal lattice. Many covalent compounds are liquids or gases at room temperature — water, carbon dioxide, and methane are all examples.
+Why does ice melt so much more easily than salt?
 
-It is worth noting that the ionic/covalent distinction is not always black and white. Some bonds fall in between, with electrons being shared unequally rather than transferred completely. But for most introductory purposes, asking "is this a metal bonding with a nonmetal (ionic) or nonmetals bonding with each other (covalent)?" gives you a reliable prediction of the bond type and the properties of the resulting substance.
+Step 1: In salt, each ion is held by 6 neighbors of the other charge.
+
+Step 2: Melting must loosen that strong hold, so salt melts at 801 °C (1,474 °F).
+
+Step 3: In ice, the bonds inside each H₂O are strong, but the pull between molecules is weak.
+
+Step 4: Melting loosens only that pull, so ice melts at 0 °C (32 °F).
+
+Step 5: The liquid is still H₂O.
+
+There is another check. Salt water carries electric current, because its ions can move. Sugar water hardly does. Solid salt does not, since its ions are stuck in place.
+
+The grid also explains what a hard knock does to a salt crystal. It shifts one layer by one step. Now like charges sit side by side and push, so the crystal splits along a flat face.
+
+Some substances have both kinds. Chalk, “CaCO₃”, is made of calcium ions and carbonate ions. Inside each carbonate ion, the atoms share pairs.
+
+“A metal with a nonmetal is ionic” is a rule of thumb, a guide that usually works. It has exceptions. Ammonium chloride, “NH₄Cl”, has ions but no metal. Tin chloride, “SnCl₄”, has a metal but is a liquid made of molecules.

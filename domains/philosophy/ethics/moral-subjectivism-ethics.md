@@ -17,59 +17,97 @@ status: validated
 # Moral Subjectivism
 
 ## Core Idea
-Moral subjectivism claims that moral facts depend on individual subjects' attitudes, preferences, or beliefs. A simple version reduces 'X is wrong' to 'I disapprove of X' or 'most people disapprove of X.' More sophisticated versions ground morality in rational agents' coherent preferences or idealized desires. Subjectivism struggles to explain persistent moral disagreement and the intuitive objectivity of some ethical convictions.
+When somebody says “That is wrong”, what makes the sentence true? Simple subjectivism answers: only that the speaker is against it. So “Boasting is wrong” would mean “I am against boasting.” Then two people who say “wrong” and “not wrong” can both be right about themselves. Other views ask the attitude of a group, or of a perfectly fair judge who knows all the facts.
 
 ## How It's Best Learned
-Test the subjectivist account against your own moral reasoning: when you judge something wrong, do you feel you are merely reporting your preference, or responding to something normative beyond it?
+1. Write three sentences with “wrong”, “fair” or “good” that you would really say, about small things.
+
+2. Rewrite each one with “I am against …” or “I am for …”.
+
+3. Ask yourself: did I mean only that?
+
+4. Now let an imagined friend say the opposite, and rewrite that too. Is there still a clash?
+
+5. Rewrite once more: “A fair judge who knew all the facts would be against it.”
+
+6. Write one strong side and one weak side of each version.
+
+If you get stuck, compare this with two people who say “I like spinach” and “I do not like spinach.” Work alone, or talk it through with a partner.
 
 ## Common Misconceptions
-Not all subjectivists accept that individual whim determines morality; many refine the view using idealized preferences, coherence requirements, or rational perspectives to avoid obvious relativistic conclusions.
+- “Subjectivism says: do what you like.” It says what moral words mean. It gives no permission.
+- “It is the same as saying that moral talk is only shouting.” Here a moral sentence is a report, and a report can be true or false.
+- “Everybody who speaks of attitudes means the attitude of the speaker.” Some mean a group, and some an ideal judge.
+- “If I feel strongly, the view says that I am right about the deed.” It only says that you are right about your own attitude.
+- “The view has nothing going for it.” It explains why moral words and feelings go together.
 
 ## Questions
 
 ```yaml
-- question: "Maria says 'factory farming is morally wrong' and Juan says 'factory farming is not morally wrong.' According to simple moral subjectivism, what is actually happening in this exchange?"
+- question: "Maria says “Boasting is wrong.” Juan says “Boasting is not wrong.” What does simple subjectivism say about the two?"
   type: multiple-choice
   options:
-    - "One of them has made a factual error about the conditions in factory farms"
-    - "They are not genuinely contradicting each other — each is simply reporting their own attitude, the way 'I dislike spinach' and 'I don't dislike spinach' said by two people are not contradictory"
-    - "The disagreement proves that objective moral facts exist but are difficult to access"
-    - "Their different cultural backgrounds explain why both statements can be true simultaneously"
+    - "One of them has made a mistake about boasting."
+    - "Each reports an attitude, and both reports can be true."
+    - "Neither has said anything that could be true or false."
+    - "The one with more people on their side is right."
   answer: 1
-  explanation: "Simple subjectivism reduces 'X is wrong' to 'I disapprove of X.' If Maria's statement means 'I disapprove of factory farming' and Juan's means 'I don't disapprove of factory farming,' they are both reporting their own psychological states — like two people reporting different food preferences. There is no contradiction, because they are making claims about different things (their own attitudes). This is the central objection to simple subjectivism: it makes genuine moral disagreement logically impossible."
+  explanation: "“It is wrong” means “I am against it” on this view. Maria is against it and Juan is not, so both can be right about themselves. A mistake about boasting would need something beyond attitudes. That nothing true or false is said is another view, and counting people is a third one."
 
-- question: "An 'ideal observer theory' modifies subjectivism by grounding moral truth in what a fully informed, impartial, rational agent would approve. What problem is this primarily designed to solve?"
+- question: "Some thinkers ask what a well-informed, perfectly fair judge would feel. Which problem of the simple view do they want to solve?"
   type: multiple-choice
   options:
-    - "Simple subjectivism implies that no one can be morally mistaken — your moral beliefs are automatically correct as long as they reflect your actual attitudes"
-    - "Simple subjectivism requires universal agreement on all moral questions"
-    - "Simple subjectivism cannot explain why cultures disagree about ethics"
-    - "Simple subjectivism is indistinguishable from moral realism"
-  answer: 0
-  explanation: "If 'X is wrong' just means 'I disapprove of X,' then you cannot be morally wrong — your disapproval makes the statement true by definition. Ideal observer theory fixes this by introducing a normative standard: your moral beliefs can be *mistaken* relative to what an idealized rational agent would endorse. This allows for moral error and genuine disagreement while still grounding morality in subjects' attitudes rather than mind-independent facts."
+    - "On the simple view people never agree about anything."
+    - "On the simple view moral words have no meaning."
+    - "On the simple view nobody can be mistaken about right and wrong."
+    - "On the simple view only judges may speak about right and wrong."
+  answer: 2
+  explanation: "If “wrong” only means “I am against it,” an honest speaker is always right. A fair judge gives a measure that real people can miss. The simple view does give moral words a meaning, and it does not say that people never agree."
 
-- question: "If moral subjectivism is true, then when you judge that the Holocaust was wrong, you are primarily making a claim about your own psychological state of disapproval, not about events or actions in the external world."
+- question: "On the simple view, “reading my diary was wrong” only reports what the speaker is for or against."
   type: true-false
   answer: true
-  explanation: "This is the direct consequence of simple subjectivism: moral judgments report the speaker's attitudes. 'The Holocaust was wrong' becomes equivalent to 'I disapprove of the Holocaust.' This is what the moral phenomenology problem challenges — the judgment feels like it is tracking something real and binding about those events, not merely reporting a personal reaction. The felt difference between moral conviction and aesthetic preference is exactly what subjectivism struggles to explain."
+  explanation: "It means “I am against it.” Critics object that we seem to say something about the deed itself."
 
-- question: "Sophisticated versions of moral subjectivism — such as ideal observer theories — become equivalent to moral realism because they posit an objective standard that moral judgments must meet."
+- question: "A view that asks an ideal judge no longer has anything to do with attitudes."
   type: true-false
   answer: false
-  explanation: "Ideal observer theories remain anti-realist because the standard is still a feature of minds — the idealized preferences of a hypothetical rational agent — not mind-independent facts about the world. Moral realism claims moral facts hold independently of any mind's attitudes; subjectivism (even sophisticated versions) grounds moral truth in what subjects (idealized or not) would approve. The line between sophisticated subjectivism and constructivism can blur, but both are distinct from realism."
+  explanation: "It asks what the judge would be for or against. The attitude is only a better informed and fairer one."
 
-- question: "What is the 'moral phenomenology problem' for subjectivism, and why does it challenge the theory even if every other objection were resolved?"
+- question: "Kim says: “Last year I thought that copying homework was fine. I was mistaken.” Why is this sentence hard for simple subjectivism?"
   type: short-answer
-  answer: "The moral phenomenology problem is the observation that moral judgments do not feel like reports of personal preferences. When someone judges that torturing children is wrong, the judgment carries a sense of binding, agent-independent normative force — it feels like they are tracking something real about the world that would hold regardless of their own attitudes. This phenomenological character — the felt 'aboutness' of moral judgment directed at actions and their properties, not at the speaker's inner states — is difficult for subjectivism to explain. Even if subjectivism were otherwise coherent, it would have to account for why moral experience feels fundamentally different from reporting preferences, or explain that feeling away."
-  explanation: "This is why many anti-realists who find subjectivism otherwise appealing move to expressivism (moral statements express attitudes rather than report them) or constructivism (moral facts are constructed by rational procedures). Both attempts to preserve anti-realism while capturing the distinctive phenomenology of moral judgment."
+  answer: "Last year Kim had no objection, so “It is fine” was a true report of Kim’s attitude. On the simple view Kim changed, but made no mistake."
+  explanation: "The view can say that Kim has a new attitude. It cannot easily say that the old one was wrong. An ideal judge would help: Kim would have been mistaken about what the judge would approve."
 ```
 
 ## Explainer
 
-You already know that moral anti-realism denies the existence of objective moral facts — facts that hold independently of any mind's attitudes or responses. **Moral subjectivism** is the most direct anti-realist position: it claims that moral statements are made true or false by the attitudes of individual subjects. When you say "cruelty is wrong," the subjectivist interprets this as something like "I disapprove of cruelty" — a report of your psychological state, not a claim about the world independent of you. This makes moral judgments truth-apt (they can be true or false) but grounds their truth entirely in the subject's mental life.
+Mia says: “It was wrong to read the note aloud.” Leo says: “It was not.” What are the two talking about?
 
-The appeal of subjectivism is its explanatory economy. It explains why moral views vary so widely across individuals and cultures without appealing to mysterious moral facts: people simply have different attitudes. It also fits neatly with a naturalistic picture of the world — no special faculty of moral perception is needed, because moral "knowledge" is just self-knowledge about your own preferences. Simple subjectivism says "X is wrong" means "I, the speaker, disapprove of X." But this immediately runs into a problem: it makes it impossible to genuinely disagree about ethics. If you say "torture is wrong" and I say "torture is not wrong," simple subjectivism entails we are both just reporting our attitudes — which means we are *not actually contradicting each other*, just as "I like coffee" and "I don't like coffee" said by two different people aren't contradictory.
+An attitude is what you are for or against. Simple subjectivism answers that each of them is talking about their own attitude. “It is wrong” means “I am against it.”
 
-Sophisticated subjectivists try to rescue the view by refining whose attitudes matter. **Ideal observer theories** ground moral truth in what a fully informed, impartial, rational agent would approve. **Coherentist subjectivism** says moral truths track what follows from your own considered, fully coherent preference set. These moves restore something that looks like moral objectivity — your moral beliefs can be *wrong* relative to your own idealized preferences — while still grounding morality in subjects rather than in mind-independent facts. The cost is that the view becomes increasingly complex and may start to look more like a form of constructivism than a pure subjectivism.
+The view has a good side. When people say “wrong”, they nearly always feel something, and the view explains that at once. It also needs nothing mysterious. We know what attitudes are.
 
-The deepest challenge to all subjectivist positions is the **moral phenomenology problem**: when people make moral judgments, they typically do not *feel* like they are merely reporting a personal attitude. Judging that the Holocaust was wrong does not feel like reporting a distaste for anchovies. The conviction carries a sense of binding, agent-independent normative force that subjectivism struggles to capture. This is why many philosophers who reject full moral realism turn instead to expressivism (which denies that moral statements are truth-apt at all) or constructivism (which grounds moral facts in rational procedures rather than mere attitudes). Understanding where subjectivism succeeds and fails maps the terrain of the whole metaethical debate.
+Here is one example from start to end.
+
+First, rewrite Mia: “I am against reading the note aloud.”
+
+Second, rewrite Leo: “I am not against it.”
+
+Third, compare. Both sentences can be true, as when one person says “I am cold” and another says “I am not cold.”
+
+Fourth, yet Mia and Leo feel that they contradict each other.
+
+Fifth, so either the feeling misleads them, or the view has left something out.
+
+There is a second difficulty. If you know your own mind, you could never be mistaken. Yet we do say “I was wrong about that.”
+
+People who defend the view have replies. One reply is that what clashes is what the two want. Another asks for a better attitude than the one of the moment.
+
+One such answer is called the ideal observer view. Right is what a judge would approve who knows all the facts, takes no side and stays calm. Roderick Firth worked this out in 1952. Now you can be mistaken, because you can misjudge what such a judge would feel. It is still a view about attitudes.
+
+Others ask for the attitudes of a group. This is relativism, which has troubles of its own.
+
+Do not mix up simple subjectivism with the view that moral talk is like a cheer. A cheer cannot be false, and a report can.
+
+Thinkers still argue about it. Here is a good test for any version: what does it make of Mia and Leo?

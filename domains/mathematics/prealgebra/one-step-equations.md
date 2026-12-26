@@ -35,44 +35,66 @@ status: validated
 # One-Step Equations
 
 ## Core Idea
-A one-step equation requires a single inverse operation to isolate the variable. For x + 5 = 12, subtract 5 from both sides to get x = 7. For 3x = 21, divide both sides by 3 to get x = 7. The foundational principle is balance — whatever you do to one side of the equation, you must do to the other. This concept of maintaining equality through inverse operations is the core mechanic of all equation solving in algebra and beyond. One-step equations train students to think about "undoing" operations, which is the essence of algebraic reasoning.
+An equation says that two sides are equal, as in x + 5 = 12. To solve it, find the number that makes it true.
+
+Do the same to both sides, and choose the step that undoes what was done to x. For x + 5 = 12, take 5 from both sides, so x = 7, and check it: 7 + 5 = 12. For 3x = 21, divide both sides by 3, so x = 7.
 
 ## How It's Best Learned
-Use a balance scale model (physical or visual) to show that both sides must stay equal. Start with addition/subtraction equations, then multiplication/division. Have students check their answers by substituting back into the original equation. Introduce equations with negative numbers and fractions once the concept is solid.
+1. Read x + 5 = 12 as a question: which number plus 5 is 12?
+2. Say what was done to x. Here, 5 was added.
+3. Undo it on both sides. Take 5 away, so x = 7.
+4. Put 7 back in: 7 + 5 = 12, which is true.
+5. Now try 3x = 21. Here x was multiplied by 3, so divide both sides by 3.
+6. Then try x/4 = 5. Multiply both sides by 4 and get 20.
+7. Try a negative number: −5x = 20. Divide by −5 and get −4.
+
+If you are stuck, draw a balance and lay the two sides on it. Whatever you do to one side, do to the other.
 
 ## Common Misconceptions
-- Performing the same operation on both sides instead of the inverse operation (adding 5 to both sides of x + 5 = 12).
-- Only operating on one side of the equation.
-- With multiplication equations, subtracting instead of dividing (trying to solve 3x = 21 by subtracting 3).
+- “For x + 5 = 12, add 5.” That is allowed but does not help: x + 10 = 17. Take 5 away.
+- “For 3x = 21, take 3 away.” The term 3x means 3 times x, so divide.
+- “If −x = 8, then x = 8.” It is x = −8.
+- “The equals sign means that the result comes next.” It says that both sides are equal, as in 7 + 3 = 6 + 4.
+- “If x = 0, there is no solution.” The number 0 solves x + 7 = 7.
 
 ## Questions
 
 ```yaml
-- question: "Which operation should you apply to both sides of 4x = 28 to solve for x?"
+- question: "What do you do to both sides of 4x = 28 to find x?"
   type: multiple-choice
-  options: ["Subtract 4", "Add 4", "Multiply by 4", "Divide by 4"]
-  answer: 3
-  explanation: "4x means 4 times x, so the operation attached to x is multiplication by 4. The inverse of multiplication is division, so you divide both sides by 4: 4x ÷ 4 = 28 ÷ 4, giving x = 7. Subtracting 4 would not undo multiplication."
+  options:
+    - "take 4 away"
+    - "divide by 4"
+    - "add 4"
+    - "multiply by 4"
+  answer: 1
+  explanation: "4x means 4 times x. Dividing undoes it, so x = 7."
 
-- question: "To solve x - 9 = 3, you should subtract 9 from both sides."
+- question: "To solve x − 9 = 3, take 9 from both sides."
   type: true-false
   answer: false
-  explanation: "To undo subtraction of 9, you add 9 to both sides: x - 9 + 9 = 3 + 9, giving x = 12. Subtracting 9 again would apply the same operation rather than the inverse, producing x - 18 = -6 and moving further from isolating x."
+  explanation: "That gives x − 18 = −6. Add 9 to both sides instead, and x = 12."
 
-- question: "A student solves 5x = 30 by subtracting 5 from both sides, arriving at 5x - 5 = 25 and concluding x = 5. Is this correct? Explain why or why not."
+- question: "Somebody solves 5x = 30, takes 5 away and says x = 25. Is that right? How can you check?"
   type: short-answer
-  answer: "No. 5x = 30 means 5 times x equals 30. To isolate x, divide both sides by 5: x = 30 ÷ 5 = 6. Subtracting 5 does not undo multiplication — it just shifts the equation without isolating x."
-  explanation: "The student applied the wrong inverse operation. Multiplication is undone by division, not subtraction. Substituting the student's answer back in confirms the error: 5 × 5 = 25, not 30. Checking by substitution is the reliable way to catch this kind of mistake."
+  answer: "No. 5 × 25 = 125, not 30. Divide both sides by 5 to get x = 6, and 5 × 6 = 30."
+  explanation: "Times is undone by dividing. Putting the number back in shows every slip."
 ```
 
 ## Explainer
 
-An equation is a mathematical sentence asserting that two expressions are equal. The equation x + 5 = 12 says "some unknown number, plus 5, equals 12." Solving it means finding which value of x makes the sentence true. The strategy is always the same: get x alone on one side — that is, isolate the variable.
+An equation is a sentence with numbers that can be true or false. The sentence x + 5 = 12 is true for x = 7 and for no other number. Solving an equation means finding all the numbers that make it true.
 
-The governing principle is balance. An equation is like a perfectly level scale. If you add, subtract, multiply, or divide on one side, you must do the identical thing to the other side, or the scale tips and the equation is no longer valid. The operation you choose should be the inverse (opposite) of whatever is currently attached to x. If 5 is being added to x, subtract 5 from both sides. If x is being multiplied by 3, divide both sides by 3.
+Think of a balance. If you do the same thing to both sides, it stays level. So the equation stays true.
 
-A very common mistake is applying the same operation rather than the inverse. Faced with x + 5 = 12, a student might add 5 to both sides, getting x + 10 = 17. The equation is still balanced — but x is no more isolated than before, and the number attached to it just grew. The goal is not merely to do something to both sides; it is to do the thing that undoes the operation on x.
+Here is one example from start to end: x − 9 = −3. First ask what was done to x: 9 was taken away. To undo that, add 9 to both sides. Then x = −3 + 9, so x = 6. Check it in the first equation: 6 − 9 = −3. It is true.
 
-Another frequent error is operating on only one side. Subtracting 5 from the left without subtracting from the right gives x = 7 and 12 — but 7 ≠ 12, so the original equality has been destroyed. This is equivalent to removing weight from one pan of a scale without removing anything from the other: the balance is lost. Whatever you do to one side, you must do to both.
+A second one is −5x = 20. Here x was multiplied by −5. Divide both sides by −5, and x = −4. Check: −5 × (−4) = 20.
 
-Once you find a solution, verify it by substituting back into the original equation. If x = 7 and the equation is x + 5 = 12, check: 7 + 5 = 12. ✓ This habit builds the deeper understanding that a solution is a value that makes the equation true — not just a number produced at the end of a sequence of steps. Every more complex equation you will ever solve uses exactly this same logic of inverse operations on both sides.
+So the steps come in pairs. Plus and minus undo each other, and so do times and divide.
+
+Some steps are allowed but do not help. You may add 5 to both sides of x + 5 = 12, but x is still not alone.
+
+One step is not allowed: you cannot divide by 0. And if you multiply both sides by 0, you get 0 = 0. That is true for every number, so the question is lost.
+
+The x may stand on the right, as in 12 = x + 15. The sides may change places. A solution may be negative, zero or a fraction. Each is a number like any other.

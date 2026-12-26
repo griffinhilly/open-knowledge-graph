@@ -1,0 +1,603 @@
+{
+ "topic": "angles-formed-by-chords-secants-tangents",
+ "learner": "self",
+ "understand": {
+  "on": "corner on the circle: half the arc between the sides; this holds for two chords and for a chord with a tangent",
+  "in": "corner inside: half the sum of the two arcs, the one between the sides and the one across",
+  "out": "corner outside: half the difference of the far and the near arc",
+  "why": "one extra chord makes a triangle; its angles on the circle are known, and the exterior angle rule does the rest",
+  "center": "the center is a special corner inside: there both arcs are equal, so the angle is the arc",
+  "words": "chord: from point to point; secant: a line through two points of the circle; tangent: a line that touches it at one point"
+ },
+ "can": {
+  "half": {
+   "claim": "produce",
+   "does": "finds an angle on the circle or at the center"
+  },
+  "tangent": {
+   "claim": "produce",
+   "does": "uses the right angle of tangent and radius"
+  },
+  "where": {
+   "claim": "transfer",
+   "does": "finds where the corner lies, takes the right arcs and the right rule, finds slips"
+  },
+  "clock": {
+   "claim": "explain",
+   "does": "draws the three cases on a clock circle, measures them and proves one"
+  }
+ },
+ "errors": {
+  "adds-where-to-subtract": {
+   "looks": "adds where to subtract",
+   "suggests": "outside, the near arc is taken away from the far one",
+   "next": "is the corner inside or outside?"
+  },
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "forgets-the-rest-of-the-circle": {
+   "looks": "forgets that both arcs make 360° together",
+   "suggests": "the two arcs differ by twice the angle and add up to 360°",
+   "next": "how large is the other arc with your answer?"
+  },
+  "forgets-to-double-back": {
+   "looks": "forgets that the difference is halved",
+   "suggests": "the difference of the arcs is twice the angle",
+   "next": "test your arcs with the rule"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "gives-the-whole-arc": {
+   "looks": "gives the arc itself",
+   "suggests": "a corner on the circle has half of the arc it faces",
+   "next": "where does the corner lie: at the center or on the circle?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "halves-at-the-center": {
+   "looks": "halves an arc at the center, or takes a crossing for the center",
+   "suggests": "only at the center the angle is as large as its arc",
+   "next": "is this corner at the center?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "mixes-up-the-words": {
+   "looks": "mixes up chord, secant and tangent",
+   "suggests": "a tangent touches, a secant cuts through, a chord ends on the circle",
+   "next": "how many points does the line share with the circle?"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "subtracts-where-to-add": {
+   "looks": "subtracts where to add",
+   "suggests": "inside, both arcs are added",
+   "next": "is the corner inside or outside?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "uses-another-rule": {
+   "looks": "takes a rule that belongs to another case",
+   "suggests": "two rules may look alike",
+   "next": "say what must be given before this rule may be used"
+  },
+  "uses-one-arc-only": {
+   "looks": "uses one arc and leaves the other out",
+   "suggests": "one arc is enough only for a corner on the circle",
+   "next": "make both sides longer: which second arc do they cut out?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "corner-on-the-circle",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inscribed",
+     "central"
+    ]
+   }
+  },
+  {
+   "id": "touching-or-through-the-center",
+   "can": "tangent",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "tangent",
+     "semicircle"
+    ]
+   }
+  },
+  {
+   "id": "on-inside-outside",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "arc",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nFrom 12, chords go to 4 and to 7.",
+      "a": "45°",
+      "no": {
+       "90°": "gives-the-whole-arc",
+       "60°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nThe chords 12–6 and 3–8 cross.",
+      "a": "75°",
+      "no": {
+       "90°": "uses-one-arc-only",
+       "15°": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nThe chords 1–6 and 3–10 cross.",
+      "a": "90°",
+      "no": {
+       "60°": "uses-one-arc-only",
+       "30°": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nThe chords 12–4 and 2–9 cross.",
+      "a": "105°",
+      "no": {
+       "45°": "subtracts-where-to-add",
+       "60°": "uses-one-arc-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nOne line goes through 10 and 1, another through 4 and 3. They meet outside, beyond 1 and 3.",
+      "a": "60°",
+      "no": {
+       "120°": "adds-where-to-subtract",
+       "90°": "uses-one-arc-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nOne line goes through 9 and 12, another through 4 and 1. They meet outside, beyond 12 and 1.",
+      "a": "60°",
+      "no": {
+       "90°": "adds-where-to-subtract",
+       "75°": "uses-one-arc-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nA tangent touches the circle at 12. A chord goes from 12 to 4.",
+      "a": "60°",
+      "no": {
+       "120°": "gives-the-whole-arc",
+       "30°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nA tangent touches the circle at 12. A chord goes from 12 to 6.",
+      "a": "90°",
+      "no": {
+       "180°": "gives-the-whole-arc",
+       "45°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nTangents touch the circle at 12 and at 4. They meet outside.",
+      "a": "60°",
+      "no": {
+       "120°": "gives-the-whole-arc",
+       "180°": "adds-where-to-subtract"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nTangents touch the circle at 2 and at 5. They meet outside.",
+      "a": "90°",
+      "no": {
+       "45°": "may-be-guessing",
+       "180°": "adds-where-to-subtract"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nThree chords join 12, 4 and 8.",
+      "a": "60°",
+      "no": {
+       "120°": "gives-the-whole-arc",
+       "90°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A circle has 12 dots like a clock, 30° apart.\nFrom 12 and from 1, chords go to 5 and to 9.",
+      "a": "both are equal",
+      "no": {
+       "the one at 12": "goes-by-the-look",
+       "the one at 1": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two chords cross. The arcs across from each other are 70° and 110°.",
+      "a": "90°",
+      "no": {
+       "20°": "subtracts-where-to-add",
+       "180°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two secants meet outside. The far arc is 130°, the near arc 50°.",
+      "a": "40°",
+      "no": {
+       "90°": "adds-where-to-subtract",
+       "80°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tangent and a chord meet. The chord cuts off an arc of 140° on the side of the angle.",
+      "a": "70°",
+      "no": {
+       "140°": "gives-the-whole-arc",
+       "110°": "gives-another-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two chords cross. The angle is 80°, one of its arcs is 100°.",
+      "a": "60°",
+      "no": {
+       "80°": "pairs-the-wrong-parts",
+       "20°": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two secants meet outside at 25°. The near arc is 40°.",
+      "a": "90°",
+      "no": {
+       "65°": "forgets-to-double-back",
+       "10°": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two tangents meet at 50°.",
+      "a": "130°",
+      "no": {
+       "50°": "may-be-guessing",
+       "100°": "forgets-the-rest-of-the-circle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A corner lies outside the circle.",
+      "a": "the far one minus the near one",
+      "no": {
+       "the far one only": "uses-one-arc-only",
+       "both added": "adds-where-to-subtract"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A corner lies inside, but not at the center.",
+      "a": "the facing one and the one across",
+      "no": {
+       "the facing one only": "uses-one-arc-only",
+       "the longer minus the shorter": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two chords cross at the center. The arc between them is 80°.",
+      "a": "80°",
+      "no": {
+       "40°": "halves-at-the-center",
+       "160°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A corner moves from inside the circle outward. The two lines still pass through the same circle.",
+      "a": "subtract it",
+      "no": {
+       "add it": "adds-where-to-subtract",
+       "leave it out": "uses-one-arc-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A line touches a circle at one point.",
+      "a": "a tangent",
+      "no": {
+       "a secant": "mixes-up-the-words",
+       "a chord": "mixes-up-the-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Chords AC and BD cross at P. You draw BC.",
+      "a": "it is an exterior angle there",
+      "no": {
+       "it is opposite at a crossing": "uses-another-rule",
+       "the triangle has equal sides": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Chords AC and BD cross at P. In triangle BPC the angle at C faces the arc AB.",
+      "a": "half of the arc AB",
+      "no": {
+       "as large as the arc AB": "gives-the-whole-arc",
+       "half of the arc CD": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone draws one circle with two chords, measures, and finds the rule right.",
+      "a": "an example",
+      "no": {
+       "a proof for all chords": "takes-examples-for-a-proof",
+       "a proof for circles of this size": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1. Two chords cross; the arcs are 60° and 100°.\n2. The angle is (100 − 60)/2 = 20°.",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "nowhere": "subtracts-where-to-add"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1. Two secants meet outside; the arcs are 160° and 40°.\n2. 160 − 40 = 120\n3. The angle is 120°.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1. Two chords cross; the angle faces an arc of 90°.\n2. So the angle is 45°.",
+      "a": "the arc across is left out",
+      "no": {
+       "nothing": "uses-one-arc-only",
+       "the angle must be 90°": "gives-the-whole-arc"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two chords cross at right angles.",
+      "a": "180°",
+      "no": {
+       "90°": "forgets-to-halve",
+       "360°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two parallel chords cut a circle.",
+      "a": "they are equal",
+      "no": {
+       "one is twice the other": "may-be-guessing",
+       "they add up to 180°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "From a point outside, two tangents touch a circle at A and B. The smaller arc AB grows.",
+      "a": "it gets smaller",
+      "no": {
+       "it grows too": "goes-by-the-look",
+       "it stays the same": "uses-one-fact-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "angles-on-a-clock-circle",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "12–6 and 3–8",
+      "n": "75°",
+      "o": "1 and 10, and through 3 and 4",
+      "u": "60°",
+      "t": "4",
+      "v": "60°"
+     },
+     {
+      "i": "1–6 and 3–10",
+      "n": "90°",
+      "o": "12 and 9, and through 1 and 4",
+      "u": "60°",
+      "t": "3",
+      "v": "45°"
+     },
+     {
+      "i": "12–5 and 2–7",
+      "n": "60°",
+      "o": "11 and 8, and through 1 and 4",
+      "u": "30°",
+      "t": "5",
+      "v": "75°"
+     },
+     {
+      "i": "12–4 and 2–9",
+      "n": "105°",
+      "o": "12 and 8, and through 2 and 4",
+      "u": "30°",
+      "t": "2",
+      "v": "30°"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a compass or a round lid 8 cm wide, a ruler, a protractor, a pencil",
+   "setup": "draw a circle with a radius of 4 cm in the middle of an upright sheet; mark 12 dots on it like a clock, one every 30° at the center",
+   "ask": "draw the chords {i}; mark the angle that faces the arc between their first numbers; guess it, work it out from two arcs, then measure ({n}) | draw the lines through {o}, long enough to meet outside; work out the angle there and measure ({u}) | draw a line that touches the circle at 12, at a right angle to the line from the center; draw the chord from 12 to {t}; the angle on this side? ({v}) | write three short rules: on, inside, outside | now prove the rule for “inside”: join two ends of the crossing chords; which exterior angle do you see, and which two angles on the circle?",
+   "watch": [
+    {
+     "see": "the measured angle is 1° or 2° off",
+     "means": "dots and lines have a width",
+     "next": "measure along longer lines"
+    },
+    {
+     "see": "the angle beside it was measured",
+     "means": "the two together make 180°",
+     "next": "which arc does your angle face?"
+    },
+    {
+     "see": "the lines outside do not meet on the sheet",
+     "means": "you follow them to the wrong side",
+     "next": "they come closer on the side of the smaller arc"
+    },
+    {
+     "see": "the proof uses an exterior angle and two halves of arcs",
+     "means": "that is the whole proof",
+     "next": "how would it go for a corner outside?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad and close it when you finish"
+  }
+ ],
+ "left_out": {
+  "lengths of the pieces": "later course",
+  "drawn questions for these three cases": "no generator"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Intersecting_chords_theorem",
+  "https://en.wikipedia.org/wiki/Exterior_angle_theorem",
+  "https://en.wikipedia.org/wiki/Circular_arc",
+  "https://courses.oermn.org/mod/page/view.php?id=12035",
+  "https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/06:_Circles/6.17:_Angles_Outside_a_Circle"
+ ],
+ "lines": {
+  "arc.i1": "How large is the angle at 12? Tap one. Then tap the check mark.",
+  "arc.i1.why": "The corner is on the circle. From 4 to 7 the arc is 90°, and half of it is 45°.",
+  "arc.i2": "How large is the angle that faces the arc from 12 to 3? Tap one. Then tap the check mark.",
+  "arc.i2.why": "The arcs are 90° (12 to 3) and 60° (6 to 8): (90 + 60)/2 = 75.",
+  "arc.i3": "How large is the angle that faces the arc from 1 to 3? Tap one. Then tap the check mark.",
+  "arc.i3.why": "The arcs are 60° (1 to 3) and 120° (6 to 10): (60 + 120)/2 = 90.",
+  "arc.i4": "How large is the angle that faces the arc from 12 to 2? Tap one. Then tap the check mark.",
+  "arc.i4.why": "The arcs are 60° (12 to 2) and 150° (4 to 9): (60 + 150)/2 = 105.",
+  "arc.i5": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i5.why": "The far arc from 4 to 10 is 180°, the near arc from 1 to 3 is 60°: (180 − 60)/2 = 60.",
+  "arc.i6": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i6.why": "The far arc from 4 to 9 is 150°, the near arc is 30°: (150 − 30)/2 = 60.",
+  "arc.i7": "How large is the angle between them on the side of 2? Tap one. Then tap the check mark.",
+  "arc.i7.why": "The chord cuts off the arc from 12 to 4, which is 120°. Half of it is 60°.",
+  "arc.i8": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i8.why": "The chord is a diameter. The arc is 180°, and half of it is 90°.",
+  "arc.i9": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i9.why": "The far arc is 240°, the near one 120°: (240 − 120)/2 = 60.",
+  "arc.i10": "How large is the angle between them? Tap one. Then tap the check mark.",
+  "arc.i10.why": "The far arc is 270°, the near one 90°: (270 − 90)/2 = 90.",
+  "arc.i11": "How large is each angle of the triangle? Tap one. Then tap the check mark.",
+  "arc.i11.why": "Each corner is on the circle and faces an arc of 120°.",
+  "arc.i12": "Which angle is larger, at 12 or at 1? Tap one. Then tap the check mark.",
+  "arc.i12.why": "Both corners are on the circle and face the same arc from 5 to 9.",
+  "arc.i13": "How large is the angle facing them? Tap one. Then tap the check mark.",
+  "arc.i13.why": "(70 + 110)/2 = 90.",
+  "arc.i14": "How large is the angle? Tap one. Then tap the check mark.",
+  "arc.i14.why": "(130 − 50)/2 = 40.",
+  "arc.i15": "How large is the angle? Tap one. Then tap the check mark.",
+  "arc.i15.why": "The corner is on the circle, so take half of the arc.",
+  "arc.i16": "How large is the arc across? Tap one. Then tap the check mark.",
+  "arc.i16.why": "(100 + 60)/2 = 80.",
+  "arc.i17": "How large is the far arc? Tap one. Then tap the check mark.",
+  "arc.i17.why": "(90 − 40)/2 = 25.",
+  "arc.i18": "How large is the smaller arc between the points where they touch? Tap one. Then tap the check mark.",
+  "arc.i18.why": "The angle is 180° minus this arc: 180 − 130 = 50.",
+  "arc.i19": "Which arcs count? Tap one. Then tap the check mark.",
+  "arc.i19.why": "The sides cross the circle twice, so two arcs lie between them.",
+  "arc.i20": "Which arcs count? Tap one. Then tap the check mark.",
+  "arc.i20.why": "Make the sides longer past the corner: they cut out the second arc.",
+  "arc.i21": "How large is the angle there? Tap one. Then tap the check mark.",
+  "arc.i21.why": "The arc across is 80° too: (80 + 80)/2 = 80.",
+  "arc.i22": "What must you do with the arc on the near side once the corner is outside? Tap one. Then tap the check mark.",
+  "arc.i22.why": "On the circle that arc is 0. Beyond it, it is taken away.",
+  "arc.i23": "What is it called? Tap one. Then tap the check mark.",
+  "arc.i23.why": "A secant cuts the circle in two points. A chord ends on the circle.",
+  "arc.i24": "Why does the angle APB equal the angles at B and C of triangle BPC together? Tap one. Then tap the check mark.",
+  "arc.i24.why": "A, P and C lie on one line, so APB lies outside triangle BPC at P.",
+  "arc.i25": "How large is it? Tap one. Then tap the check mark.",
+  "arc.i25.why": "Its corner C lies on the circle, and its sides go to A and B.",
+  "arc.i26": "What is that? Tap one. Then tap the check mark.",
+  "arc.i26.why": "The proof with the exterior angle covers every pair of chords.",
+  "arc.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arc.i27.why": "Inside you add: (100 + 60)/2 = 80.",
+  "arc.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arc.i28.why": "Half of the difference: 120/2 = 60.",
+  "arc.i29": "What is wrong? Tap one. Then tap the check mark.",
+  "arc.i29.why": "Half of one arc holds only for a corner on the circle.",
+  "arc.i30": "What do two arcs across from each other add up to? Tap one. Then tap the check mark.",
+  "arc.i30.why": "Half of their sum is 90°.",
+  "arc.i31": "What is true of the two arcs between them? Tap one. Then tap the check mark.",
+  "arc.i31.why": "Join two ends across. The alternate interior angles are equal, so their arcs are equal too.",
+  "arc.i32": "What happens to the angle outside? Tap one. Then tap the check mark.",
+  "arc.i32.why": "It is 180° minus this arc."
+ }
+}

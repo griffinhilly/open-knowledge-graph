@@ -24,59 +24,86 @@ status: validated
 # Argument Synthesis From Sources
 
 ## Core Idea
-Synthesis combines sources to create a new argument that's more than the sum of its parts. This requires moving beyond summary or quote-heavy writing toward genuinely integrating sources as evidence for your own claims. Effective synthesis identifies points of agreement and disagreement among sources, acknowledges nuance and complexity, and uses sources not to replace your thinking but to strengthen it. A synthesized argument develops an original perspective by bringing sources into dialogue with each other and with your own analysis.
+From several sources you can make a claim that none of them makes. Each part of it must come from a source or follow from them together. Where the sources differ, you decide which one weighs more here, and you say why. You may disagree with an author, as long as your reader learns what the author thinks.
 
 ## How It's Best Learned
-Choose a research question with 4-5 credible sources taking different positions. Create a matrix showing how each source addresses different aspects of your question. Draft an argument that develops your own position using these sources as evidence, integrating them rather than relying on summaries.
+1. Write your question at the top.
+2. For each source, write what it found and what it concludes. These are two things.
+3. Ask: what do I know now that none of them says?
+4. Write it as one sentence.
+5. Draw a line from each part of it to a source. A part without a line goes out or gets “may.”
+6. Decide which source weighs most for this question, and write why.
+7. Bring in the one that differs, and answer it.
+8. Say clearly where an author thinks otherwise than you.
+
+If you are stuck, begin with “Taken together, they suggest that …” You can work alone, or read your sentence to a partner.
 
 ## Common Misconceptions
-Synthesis doesn't mean treating all sources equally; evaluate which are most credible and relevant to your argument. Another misconception is that synthesis requires agreeing with sources; you can synthesize sources and argue against them.
+- “I may not disagree with a source.” You may, if you report it fairly and give your reason.
+- “My own claim needs no support, for it is mine.” Every part of it must lead back to something.
+- “The truth lies in the middle.” Only if there is a reason for it in this case.
+- “Most of my sources say so, so it is right.” Three may have copied from one; ask who looked for themselves.
+- “If I use a number, I have used the source fairly.” Not if the reader would be surprised by what the author makes of it.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'Source A argues that social media harms teenage mental health. Source B argues it depends on how it is used. Source C finds no significant effect in their study. As we can see, there are many perspectives on this issue.' This passage is an example of:"
+- question: "A: “The ferry stops at nine.” B: “The concert ends at ten.” Which sentence follows only from both together?"
   type: multiple-choice
   options:
-    - "Effective argument synthesis — the student has brought multiple sources together"
-    - "Summary juxtaposition — sources are reported side by side, but no original position or argument emerges"
-    - "A strong synthesis argument because the student accurately represents each source"
-    - "Effective analysis because the student has identified points of agreement and disagreement"
-  answer: 1
-  explanation: "This passage summarizes three sources and notes that they differ — but the student never develops a position, never adjudicates between the sources, and never draws an original conclusion from them. The hallmark of argument synthesis is an original claim that uses the sources as evidence. A synthesized version might read: 'The apparent conflict between Sources A and C likely reflects methodological differences in how 'harm' is measured — Source B's conditional finding suggests both could be correct in different contexts, implying that future policy should target specific use patterns rather than social media as a whole.' The original claim (about policy targeting) and the adjudication between sources is the synthesis."
-
-- question: "In argument synthesis, sources function primarily as:"
-  type: multiple-choice
-  options:
-    - "Authors who co-write your argument alongside you"
-    - "Authorities whose conclusions you report and defer to"
-    - "Witnesses who provide evidence, examples, and competing perspectives that your argument adjudicates between"
-    - "Background information that frames your topic before you state your opinion"
+    - "There is no more ferry once it is past nine o’clock"
+    - "The ferry company does not like music at all"
+    - "Whoever stays to the end cannot go home by ferry"
+    - "The concert is over by ten in the evening"
   answer: 2
-  explanation: "Sources in argument synthesis are witnesses — they provide evidence and perspectives that your argument uses, but they do not write the argument for you. This matters because you may use a source's data to support a claim the source itself never made, or cite one source's methodology to evaluate another's findings. You are the author; sources are the raw material. This is distinct from reporting sources as authorities (option B) or letting their conclusions replace your own thinking."
+  explanation: "One needs the end of the concert and the last ferry to see it. Two of the others repeat one source, and one adds something that nobody said."
 
-- question: "Effective argument synthesis requires that your final position agree with the majority of your sources."
+- question: "Rowe finds that half of the pupils read at night, and she wants them in bed earlier. You see a love of books in it. What do you write?"
+  type: multiple-choice
+  options:
+    - "“Half read at night, and Rowe sees a love of books in it.”"
+    - "“Half read at night, and Rowe is glad about their love of books.”"
+    - "“Half read at night; Rowe worries, but I see a love of books.”"
+    - "“Half of all pupils love books more than sleep.”"
+  answer: 2
+  explanation: "The finding, her view and your view are all there and kept apart. The others give her your opinion or claim more than she counted."
+
+- question: "Your claim has to agree with most of your sources."
   type: true-false
   answer: false
-  explanation: "Argument synthesis can and often does involve arguing against sources — using their evidence against their own conclusions, pointing out methodological flaws, or drawing a different inference from shared data. The requirement is accurate representation and rigorous reasoning, not agreement. In fact, some of the most analytically sophisticated synthesis arguments take a minority position, using the sources that disagree as evidence of what the majority view fails to account for."
+  explanation: "It has to be fair to them and supported. Three sources that copied from one are only one voice, and a good reason can weigh more than a majority."
 
-- question: "In argument synthesis, you may legitimately cite Source A's empirical findings to support a claim that Source A's own conclusion explicitly contradicts."
+- question: "You may use the facts of a source for a claim that its author does not share."
   type: true-false
   answer: true
-  explanation: "This is one of the most important and liberating features of argument synthesis. Sources do not own the full implications of their own data. You might cite a study's results to draw a conclusion the authors didn't pursue, use a historical source's description to undermine its own interpretation, or bring empirical findings to bear on a normative question the source never addressed. What is required is accuracy — you must represent what the source actually found — but the inferential work of what those findings imply is yours to perform."
+  explanation: "Facts can lead different people to different conclusions. But tell the reader what the author concludes, and do not put your own view in the author’s mouth."
 
-- question: "What distinguishes argument synthesis from simply summarizing multiple sources, and where does the writer's original contribution appear in a synthesized argument?"
+- question: "A driver says that the night bus is “always packed.” A count on 30 nights gives 11 people on average and 44 on Saturdays. What do you write, and why?"
   type: short-answer
-  answer: "Summary reports what each source says; synthesis shows how sources relate to each other; argument synthesis uses those relationships to develop and support a position that is the writer's own — one that did not exist in any single source. The writer's original contribution appears in the architecture of the argument: which sources are brought in at which points, how conflicts between sources are adjudicated, what the totality of evidence implies, and the claim itself (the Z in 'While A argues X and B argues Y, the evidence from C suggests Z'). The contribution is not a new fact but a judgment about how existing facts hang together."
-  explanation: "A useful test: could any single source be deleted without changing your argument? If yes, you're likely not fully synthesizing — that source isn't woven into the structure. A well-synthesized argument uses sources relationally so that their interactions, not just their individual contents, drive the argument forward."
+  answer: "“On average 11 people take the night bus; only on Saturdays is it full. The driver may have those nights in mind.” The count weighs more, since it covers 30 nights."
+  explanation: "The answer decides between the two and gives a reason. It also explains how the driver could come to say it, and that is fair."
 ```
 
 ## Explainer
 
-From your work with synthesizing multiple sources, you learned to identify relationships between texts — where they agree, where they conflict, and where they address different aspects of the same question. From evidence integration and analysis, you learned to use evidence as support for claims rather than as a substitute for them. Argument synthesis combines these skills toward a single demanding goal: producing an original argument that didn't exist in any of your sources, but is built from them. The key distinction to hold onto is between **summary**, **synthesis**, and **argument synthesis**. Summary reports what sources say. Synthesis shows how sources relate to each other. Argument synthesis uses those relationships to develop and support a position that is your own.
+A report tells what others found. Here you go one step further and say what you make of it.
 
-The first move in argument synthesis is mapping the **intellectual landscape** of your sources. What question are they collectively addressing? Where do they agree — and does that convergence constitute evidence of something? Where do they disagree — and what does the disagreement reveal about what is contested or genuinely uncertain? Where does one source address a dimension that others ignore? A practical tool is the source matrix: a table where rows are sources and columns are the key questions or dimensions of your argument. Filling in the matrix forces you to read each source relationally, asking not just "what does this say?" but "how does this speak to what the others say?" The matrix also reveals gaps — places where no source addresses something important, which can be a finding in itself.
+Here is a made-up example. The question is: should the school library stay open until six?
 
-Once you have mapped the landscape, you need a **position of your own**. This is where many writers stall: it feels presumptuous to take a position when the sources themselves disagree. But that disagreement is precisely the opportunity. Your analysis of the sources — why one is more convincing, what the conflict between them reveals, what a third source's data implies about both — *is* your original contribution. You're not adding a new fact; you're making a judgment about how existing facts hang together. A strong synthesis argument typically sounds like: "While Source A argues X and Source B argues Y, the evidence from Source C suggests that the apparent conflict dissolves once we recognize that X and Y operate at different levels of analysis — and this means Z." The *Z* is yours.
+Source A is a count: after four, 12 pupils a day come.
+Source B is a survey: 60 pupils would come if the bus ran later.
+Source C is the librarian: “An empty room costs as much as a full one. Close it.”
 
-Sources in argument synthesis function as **witnesses, not authors**. They are not writing your argument for you; they are providing evidence, examples, and competing perspectives that your argument adjudicates between. This means using sources in ways that may not match how each source uses itself: you might cite Source A's methodology to support a claim that Source A's own conclusion contradicts, or bring Source B's empirical findings to bear on a question Source B never addressed. This kind of cross-source citation requires care — you must represent each source accurately — but it is the essence of synthesis as an intellectual act. Your voice is not absent from a well-synthesized argument; it is present in the architecture, in which sources appear where, and in the judgments you make about what the totality of evidence implies.
+First, separate what each one found from what it concludes. A and B only give numbers. C also says what to do.
+
+Now ask: what do you know that none of them says? The room is empty because of the bus, not because nobody wants it. Your claim can be:
+“A later library makes sense only together with a later bus.”
+
+Test each part. “A later library”: 60 pupils would come, says B. “Only together with a later bus”: 12 come now, says A, and the 60 in B spoke of a later bus.
+
+Source C differs, so do not hide it:
+“The librarian would close it, since an empty room is expensive. Today she is right. With a later bus, the room would not be empty.”
+
+Which source weighs most? For how many would come, the survey does. But saying “I would come” is easy. So write “may,” or propose a trial of four weeks.
+
+Last, sort the sentences in your draft into three kinds. A source says it. Or it follows from several sources. Or it goes beyond them all. A sentence of the third kind goes out, or it gets a “may.”

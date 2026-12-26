@@ -1,0 +1,182 @@
+{
+ "title": "Congruent right triangles: HL",
+ "intro": "You are learning when two right triangles must be the same shape and size.",
+ "errors": {
+  "mixes-up-hl-and-sas": {
+   "means": "HL needs the hypotenuse and a leg. Two legs around the right angle are SAS.",
+   "next": "Ask whether one of the known sides is the hypotenuse."
+  },
+  "uses-an-angle-that-is-not-given": {
+   "means": "ASA and AAS need two pairs of angles. The right angles are only one.",
+   "next": "Find which other angles are given as equal."
+  },
+  "takes-ssa-for-a-test": {
+   "means": "Two sides and an angle not between them can fit two triangles.",
+   "next": "Look for a right angle and a hypotenuse."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "takes-same-shape-for-same-size": {
+   "means": "Equal angles fix the shape, not the size.",
+   "next": "Look for one length that is known."
+  },
+  "forgets-that-a-length-is-positive": {
+   "means": "You counted a negative length.",
+   "next": "Keep only values that a side can have."
+  },
+  "compares-sides-that-do-not-match": {
+   "means": "You compared a hypotenuse with a leg.",
+   "next": "Name what lies across from each side. Then match like with like."
+  },
+  "leaves-out-the-right-angle": {
+   "means": "HL holds only for right triangles.",
+   "next": "Find where both right angles are given."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-a-rule-that-fits": {
+   "means": "You said that no test fits, but one does.",
+   "next": "Mark each known part in both triangles. Then go through the tests."
+  }
+ },
+ "tasks": {
+  "the-side-that-is-fixed": {
+   "title": "The side that is fixed",
+   "about": "This checks that two sides of a right triangle fix the third."
+  },
+  "which-test-for-right-triangles": {
+   "title": "Which test?",
+   "about": "This checks that you can pick the right test for two right triangles."
+  },
+  "right-angle-and-two-sides": {
+   "title": "A right angle and two sides",
+   "about": "This checks that you can use HL, say why it works and find slips."
+  },
+  "one-place-or-two": {
+   "title": "One place or two",
+   "materials": "two sheets of paper, a ruler, a compass that opens to {q} cm (or a strip of cardboard with two holes), a protractor, a pencil",
+   "setup": "You will draw two triangles from two sides and an angle that is not between them.",
+   "say": "1. Draw a right angle at C and a leg CA of {p} cm. Draw an arc with radius {q} cm around A. Where does it meet the other ray? Mark B.\n2. Measure CB and calculate it. Check: {t} cm.\n3. Could a partner get another triangle?\n4. Draw 60° at A. Make AB 8 cm. Draw an arc with radius 7 cm around B. It meets twice, 3 cm and 5 cm from A.\n5. Draw both triangles.\n6. Say why the right angle leaves one place, with a² + b² = c².",
+   "watch": [
+    {
+     "see": "If the arc seems to touch the 60° ray only once:",
+     "means": "The two places are only 2 cm apart, and a small error can hide one.",
+     "next": "Check AB 8 cm, radius 7 cm and the angle of 60°."
+    },
+    {
+     "see": "If you find a second crossing at the right angle:",
+     "means": "It lies on the other side of C, where the ray does not go. That triangle is a mirror image, so it is congruent.",
+     "next": "Fold the sheet along CA."
+    },
+    {
+     "see": "If your reason is that it looks so:",
+     "means": "The theorem gives a reason: the third side has only one positive value.",
+     "next": "Calculate it before you measure."
+    },
+    {
+     "see": "If you can explain one place and two places:",
+     "means": "You know why HL works and SSA in general does not.",
+     "next": "Try a radius of 9 cm in the second drawing."
+    }
+   ],
+   "safety": "A compass has a sharp point, so close it when you finish."
+  }
+ },
+ "lines": {
+  "hlt": "Both triangles have a right angle, at C and at F. A matches D, B matches E, C matches F. What else is known is in the box. Which test fits? Tap one. Then tap the check mark.",
+  "hlt.hl": "The hypotenuses and one pair of legs are equal.",
+  "hlt.sas": "Both pairs of legs are equal, and the right angle lies between them.",
+  "hlt.ang": "A second pair of angles and one pair of matching sides are equal.",
+  "hlt.no": "The facts leave room for two different triangles.",
+  "hlt.w8": "The leg at B is BC, the leg at E is EF.",
+  "hlt.w9": "All diameters of a circle are equal. They are the hypotenuses here.",
+  "hlt.w12": "Then BC and EF are both 12.",
+  "hlt.w16": "Both legs match.",
+  "hlt.w17": "All four legs are equal.",
+  "hlt.w25": "Angle D is then 90 − 50 = 40°, equal to angle A.",
+  "hlt.w26": "The legs can still have many lengths.",
+  "hlt.w27": "Equal angles fix the shape, not the size.",
+  "hlt.w28": "The other leg is open.",
+  "hlt.w29": "In one triangle 10 is the hypotenuse, in the other a leg.",
+  "hlt.w30": "Equal angles fix the shape, not the size.",
+  "hlt.w31": "Both are half squares, but the size is open.",
+  "hlt.w32": "DE could be 12, but it need not be.",
+  "hlt.w33": "These two legs do not match each other: AC goes with DF.",
+  "hlu.i1": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "hlu.i1.why": "The other leg must be √(169 − 25) = 12.",
+  "hlu.i2": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "hlu.i2.why": "AC can be 3 or 5. The angle is not a right angle.",
+  "hlu.i3": "How long is AC? Tap one. Then tap the check mark.",
+  "hlu.i3.why": "BC is the hypotenuse, so 100 − 36 = 64.",
+  "hlu.i4": "What do the two letters stand for? Tap one. Then tap the check mark.",
+  "hlu.i4.why": "Both belong to a right triangle.",
+  "hlu.i5": "What must you know first? Tap one. Then tap the check mark.",
+  "hlu.i5.why": "Only a right triangle has a hypotenuse and legs.",
+  "hlu.i6": "Which one stands at the end of the proof? Tap one. Then tap the check mark.",
+  "hlu.i6.why": "The Pythagorean theorem gives the third side, and then all three match.",
+  "hlu.i7": "What are BC² and EF²? Tap one. Then tap the check mark.",
+  "hlu.i7.why": "The theorem is used once in each triangle.",
+  "hlu.i8": "How many values can x have? Tap one. Then tap the check mark.",
+  "hlu.i8.why": "A length is positive, which is why the third side is fixed.",
+  "hlu.i9": "Why are ABH and ACH congruent? Tap one. Then tap the check mark.",
+  "hlu.i9.why": "The height makes right angles at H, and AB and AC are the hypotenuses.",
+  "hlu.i10": "How long is BH? Tap one. Then tap the check mark.",
+  "hlu.i10.why": "The two triangles are congruent, so BH = CH.",
+  "hlu.i11": "How long is BC? Tap one. Then tap the check mark.",
+  "hlu.i11.why": "The half base is √(100 − 64) = 6, and CH is equal to BH.",
+  "hlu.i12": "Why are the triangles OAP and OBP congruent? Tap one. Then tap the check mark.",
+  "hlu.i12.why": "A radius meets a tangent at 90°. OP is the hypotenuse of both.",
+  "hlu.i13": "How long is PB? Tap one. Then tap the check mark.",
+  "hlu.i13.why": "The two triangles are congruent by HL.",
+  "hlu.i14": "How do the heights compare that they reach? Tap one. Then tap the check mark.",
+  "hlu.i14.why": "Hypotenuse and leg are equal, so the triangles are congruent.",
+  "hlu.i15": "What follows? Tap one. Then tap the check mark.",
+  "hlu.i15.why": "Ladder and height match, so HL applies and the feet are about 1.9 m out.",
+  "hlu.i16": "Which tests show that ABC and CDA are congruent? Tap one. Then tap the check mark.",
+  "hlu.i16.why": "Opposite sides are equal, the diagonal is shared, and there are two right angles.",
+  "hlu.i17": "Which test needs no extra work? Tap one. Then tap the check mark.",
+  "hlu.i17.why": "The right angle lies between the two legs.",
+  "hlu.i18": "Are they congruent? Tap one. Then tap the check mark.",
+  "hlu.i18.why": "The third sides can be worked out: 8 and 10.",
+  "hlu.i19": "Are they congruent? Tap one. Then tap the check mark.",
+  "hlu.i19.why": "In the second one 10 is a leg, so its hypotenuse is √136, about 11.7.",
+  "hlu.i20": "Which test fits? Tap one. Then tap the check mark.",
+  "hlu.i20.why": "HL needs a right angle in both triangles.",
+  "hlu.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "hlu.i21.why": "“No test in general” still leaves room for a special case.",
+  "hlu.i22": "In how many points does it meet the other ray from C? Tap one. Then tap the check mark.",
+  "hlu.i22.why": "The other crossing lies on the far side of C, behind the start of the ray.",
+  "hlu.i23": "What happens? Tap one. Then tap the check mark.",
+  "hlu.i23.why": "A hypotenuse must be longer than the leg.",
+  "hlu.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i24.why": "Two legs with the right angle between them: that is SAS. Line 4 is true all the same.",
+  "hlu.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i25.why": "Nothing is said about right angles. Every triangle has a longest side.",
+  "hlu.i26": "What is true? Tap one. Then tap the check mark.",
+  "hlu.i26.why": "Hypotenuse and leg match, and both triangles have a right angle.",
+  "hlu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i27.why": "√(625 − 49) = 24. The triangles are congruent, but not for this reason.",
+  "hlu.i28": "How large is angle E? Tap one. Then tap the check mark.",
+  "hlu.i28.why": "Angle E matches angle B, which is 90 − 28 = 62°.",
+  "hlu.i29": "What is true of the pegs? Tap one. Then tap the check mark.",
+  "hlu.i29.why": "Rope = hypotenuse, post = leg: HL.",
+  "hlu.i30": "You check hypotenuse 5 and area 6. Which legs fit? Tap one. Then tap the check mark.",
+  "hlu.i30.why": "The product of the legs is 12 and the sum of their squares 25. Only 3 and 4 do both."
+ }
+}

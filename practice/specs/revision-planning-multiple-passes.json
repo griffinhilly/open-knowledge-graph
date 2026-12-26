@@ -1,0 +1,912 @@
+{
+ "topic": "revision-planning-multiple-passes",
+ "learner": "self",
+ "understand": {
+  "pass": "a pass: one reading of the whole draft with one question in mind",
+  "order": "usual order: whole text, paragraphs, sentences, slips; large before small, since small work on a part that is cut is lost",
+  "note": "what belongs to a later pass gets a mark in the margin and is left alone",
+  "back": "a large fault found late sends you back to the early pass; that is normal",
+  "plan": "a plan has a question, a time and a sign for “done” for each pass",
+  "time": "short of time: fewer passes, the large ones first, five minutes kept for slips and names",
+  "rule": "the order is a help and no law; a slip that takes one second may be mended at once"
+ },
+ "can": {
+  "when": {
+   "claim": "explain",
+   "does": "decides whether a finding belongs to this pass, a later one or an earlier one"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds what is wrong with a plan for revising"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "does separate passes on one draft and compares with a single one"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "writes a plan with question, time and sign for done"
+  }
+ },
+ "errors": {
+  "when-as-n": {
+   "looks": "wants to do it at once",
+   "suggests": "it is easy to do or it catches the eye",
+   "next": "is it the size that this pass looks at?"
+  },
+  "when-as-l": {
+   "looks": "wants to leave it for later",
+   "suggests": "it seems small, or there is a lot of it",
+   "next": "which pass comes next, and would it be the right size?"
+  },
+  "when-as-b": {
+   "looks": "wants to go back",
+   "suggests": "it sounds serious",
+   "next": "would it change the plan of the whole or a paragraph? if not, stay here"
+  },
+  "starts-with-the-small": {
+   "looks": "puts small work before large work",
+   "suggests": "slips are easy to see",
+   "next": "would this work be lost if a paragraph is cut?"
+  },
+  "takes-what-works": {
+   "looks": "changes a part of the plan that is sound",
+   "suggests": "the plan looks unusual",
+   "next": "what would go wrong if it stayed?"
+  },
+  "more-of-everything": {
+   "looks": "adds more passes or minutes than there are",
+   "suggests": "more seems safer",
+   "next": "how much time is there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "now-later-or-back",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "n": "Do it now: this pass is for that",
+     "l": "Mark it for a later pass",
+     "b": "Go back: an earlier pass is not done"
+    },
+    "items": [
+     {
+      "t": "Pass for the whole text. You see: the last page answers another question than the first page asks.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: part 3 only makes sense after part 5.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: two parts make the same point.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: your best reason stands in half a line near the end.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: this paragraph begins with bees and ends with buses.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: a claim with no example or number after it.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: nothing joins this paragraph to the one before.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: one sentence runs over six lines and lost its verb.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: four sentences in a row begin with “Then.”",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: “due to the fact that,” where “because” would do.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: Alder is spelled “Adler” on page 2.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: a quotation has marks at its start and none at its end.",
+      "g": "n",
+      "w": "n12",
+      "e": {
+       "l": "when-as-l",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: “recieve” in line 2.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: three sentences in the opening that all begin with “There is.”",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: a comma that you are not sure about.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: paragraph 4 could do with a second example.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for the whole text. You see: a word you like less than another one.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: a long sentence that trips you when you read it aloud.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: “it’s” where “its” is right.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: the word “very” five times on a page.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: two short sentences that would sound better as one.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: a missing period after the last word of the page.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: a page number that you should look up once more.",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: the author’s name is written in two ways.",
+      "g": "l",
+      "w": "l12",
+      "e": {
+       "n": "when-as-n",
+       "b": "when-as-b"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: the essay never says what it wants to show.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: half of the text belongs to another subject.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for paragraphs. You see: the reasons on page 3 speak against your claim.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: the paragraph you are polishing says the same as the one before.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: this paragraph gives no support for its point.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: you no longer agree with your own ending.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for sentences. You see: the reader needs part 4 before part 2.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: the task asked for two poems, and you wrote about one.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: a paragraph on page 2 ends in the middle of its thought.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: “more on this below,” and there is nothing below.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: the opening promises three reasons, and only two come.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     },
+     {
+      "t": "Pass for slips. You see: a paragraph that belongs to the report you wrote last month.",
+      "g": "b",
+      "w": "b12",
+      "e": {
+       "n": "when-as-n",
+       "l": "when-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-plan",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "40 minutes. Plan: spelling 25, whole text 10, sentences 5.",
+      "a": "whole text first, spelling last",
+      "no": {
+       "spelling first, but for 35 minutes": "starts-with-the-small",
+       "two hours for each of them": "more-of-everything"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plan: read once and look out for everything.",
+      "a": "one question for each reading",
+      "no": {
+       "read once more, and look out for everything again": "more-of-everything",
+       "read only the first page, and leave the rest as it is": "takes-what-works"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plan: pass 1 “make it better,” pass 2 “make it even better.”",
+      "a": "give each pass a question",
+      "no": {
+       "add a pass 3, “make it perfect”": "more-of-everything",
+       "do pass 2 before pass 1, since the order does not matter here": "takes-what-works"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You finished the draft two minutes ago and want to begin revising now. The text is due in three days.",
+      "a": "leave it until tomorrow",
+      "no": {
+       "begin with the commas while it is fresh": "starts-with-the-small",
+       "revise it for three days without a break": "more-of-everything"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You have 10 minutes left before handing in.",
+      "a": "check the main point, then names and slips",
+      "no": {
+       "all four passes, 10 minutes each": "more-of-everything",
+       "polish the title for ten minutes": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Pass 1 showed that part 2 must go. You are fond of a sentence in it.",
+      "a": "cut part 2 and keep the sentence on a sheet",
+      "no": {
+       "keep part 2 for the sake of the sentence": "takes-what-works",
+       "polish the sentence before you decide": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Plan: pass for sentences, and in it you add two new reasons.",
+      "a": "add the reasons first, then do the sentences",
+      "no": {
+       "do the sentences first and the new reasons at the very end": "starts-with-the-small",
+       "add ten reasons, not two": "more-of-everything"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Plan: 1 whole text, 2 paragraphs, 3 sentences, 4 slips. Sign for “done”: none.",
+      "a": "write down when a pass is finished",
+      "no": {
+       "turn the order round, so that the slips come first": "starts-with-the-small",
+       "add passes 5, 6 and 7": "more-of-everything"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three readers gave you 30 notes. You begin with the first note.",
+      "a": "sort the notes by size first",
+      "no": {
+       "begin with the last note": "takes-what-works",
+       "do the shortest notes first, since they are quickly done, and work your way up to the first one": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A reader says: “I liked it.” Your plan was to ask for help.",
+      "a": "ask the reader a question about one thing",
+      "no": {
+       "ask ten more readers whether they like it": "more-of-everything",
+       "ask the reader to count the commas": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You read your draft on the screen for the fourth time and see nothing anymore.",
+      "a": "read it aloud or on paper",
+      "no": {
+       "read it on the screen for the fifth time": "more-of-everything",
+       "check the spelling of the title": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the pass for slips you rewrite half a page.",
+      "a": "read the new half page again as in the earlier passes",
+      "no": {
+       "go on with the slips on the next page, since the half page is new and clean": "starts-with-the-small",
+       "undo it: nothing may change so late": "takes-what-works"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You have an hour today and an hour tomorrow. Plan: slips today, whole text tomorrow.",
+      "a": "whole text today, slips tomorrow",
+      "no": {
+       "slips on both days": "starts-with-the-small",
+       "both passes twice on each day": "more-of-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pass 1: “Does each part help to show my point?” You have not written the point down.",
+      "a": "write the point in one sentence first",
+      "no": {
+       "leave out pass 1": "takes-what-works",
+       "start with the first sentence of each part": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Plan for a thank-you note of four lines: whole, paragraphs, sentences, slips, with a day between.",
+      "a": "one careful look, and check the name",
+      "no": {
+       "add a pass for the envelope and one for the stamp": "more-of-everything",
+       "look at the commas, and send it": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You cut a paragraph in pass 1. The next one begins: “For this reason …”",
+      "a": "mend the link in the pass for paragraphs",
+      "no": {
+       "put the cut paragraph back": "takes-what-works",
+       "check how “reason” is spelled": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Your plan says: “Fix page 3.”",
+      "a": "write down what is wrong with page 3",
+      "no": {
+       "fix pages 1 to 10 as well": "more-of-everything",
+       "begin with the spelling on page 3, since that is where it all began": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have no time for four passes, only for two.",
+      "a": "whole text and slips",
+      "no": {
+       "sentences and slips": "starts-with-the-small",
+       "all four, each at double speed": "more-of-everything"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You marked 40 spelling slips in pass 1 and never got to the main point.",
+      "a": "read once without a pencil",
+      "no": {
+       "mark the slips in red instead of blue": "takes-what-works",
+       "look for more slips, there may be 50": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Pass 1 is done: the parts stand in good order. You feel like changing the order again.",
+      "a": "go on to the paragraphs",
+      "no": {
+       "do pass 1 three more times": "more-of-everything",
+       "skip the paragraphs and do the slips": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Plan: ask a friend to do all the passes.",
+      "a": "do pass 1 yourself, then ask the friend one question",
+      "no": {
+       "ask the friend to do the slips first": "starts-with-the-small",
+       "ask five friends to do all the passes": "more-of-everything"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A teacher wrote “unclear” beside one sentence. You plan to look up a longer word.",
+      "a": "ask what one could misunderstand in it",
+      "no": {
+       "look up two longer words that sound more like a book": "more-of-everything",
+       "check the comma in it": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Your plan has “style” as pass 1.",
+      "a": "move it behind the paragraphs",
+      "no": {
+       "keep it first, but take more time for it": "starts-with-the-small",
+       "write “style” beside every pass": "more-of-everything"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You wrote the text at night and will revise at 7 in the morning, 15 minutes before school.",
+      "a": "look only at the point and the names",
+      "no": {
+       "try to move the parts and rewrite the opening": "more-of-everything",
+       "look only at the commas": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Pass for paragraphs: you check only whether they are equally long.",
+      "a": "check whether each has one point with support",
+      "no": {
+       "check it once more with a ruler": "more-of-everything",
+       "check whether each begins with a capital letter": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You changed the claim in pass 1. The title still names the old one.",
+      "a": "change the title now or put it on the list",
+      "no": {
+       "go back to the old claim, since the title is nice": "takes-what-works",
+       "check the spelling of the title": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Your notes from pass 1: “opening weak.” You plan to add a joke.",
+      "a": "find out what the opening should do",
+      "no": {
+       "add two jokes, to be safe, one at the start and one at the end": "more-of-everything",
+       "mend the commas in the opening": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You print the draft with narrow margins to save paper.",
+      "a": "leave room to write beside the text",
+      "no": {
+       "print it four times": "more-of-everything",
+       "write your notes on slips over the text": "takes-what-works"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Pass 3 turns up the same slip each time: “then” for “than.”",
+      "a": "make a list of your own frequent slips",
+      "no": {
+       "write a text without “than”": "takes-what-works",
+       "look for that slip before anything else from now on": "starts-with-the-small"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You do pass 4 from the first word to the last, and by the end you only skim.",
+      "a": "begin the last pass at another place, or read backward",
+      "no": {
+       "do pass 4 before pass 1": "starts-with-the-small",
+       "do pass 4 six times in a row": "more-of-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-kinds-of-faults",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "“Our Bench\nThe bench by the pond should be mended. It is the only one there. Ducks can sleep while they swim. It is due to the fact that two boards are broken that nobody sits there anymore. In sumer old people used to rest there. The bus stop also needs a clock.”",
+      "k": "whole: the clock belongs to another letter; paragraph: the ducks do not belong here; sentence: “due to the fact that”; slip: “sumer”"
+     },
+     {
+      "d": "“A Good Umpire\nA good umpire stands close to the play. From there one sees more. Umpires often wear blue. What is seen by the umpire who stands close is seen by him more clearly. An umpire also must decide quikly. My cousin is a very good swimmer.”",
+      "k": "whole: the cousin has nothing to do with it; paragraph: the blue clothes do not belong here; sentence: the one with “is seen by … is seen by”; slip: “quikly”"
+     },
+     {
+      "d": "“Why I Bake\nBaking makes me calm. The dough needs time, and so I have to wait. My oven was made in 2009. Waiting is a thing that is something that I have to learn. The smel is my reward. In the next part I will explain how to play chess.”",
+      "k": "whole: the promise of chess; paragraph: the year of the oven; sentence: “is a thing that is something that”; slip: “smel”"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock",
+   "setup": "a draft, invented, with one planted fault of each size:\n{d}",
+   "ask": "reading 1: one minute, look for everything; write down what you found | then four readings of a minute each, one question at a time: does every sentence serve the title? does each belong where it stands? which sentence is hard to follow? which word is misspelled? | count both lists; compare: {k} | write the draft anew in the order of the passes | check three marks: all four faults are gone; nothing sound was lost; the new text can be read aloud without a stop | write down which size of fault you overlooked in reading 1",
+   "watch": [
+    {
+     "see": "reading 1 found all four",
+     "means": "the draft is short",
+     "next": "on a page of your own the difference grows"
+    },
+    {
+     "see": "you mended the slip first",
+     "means": "it jumps at the eye",
+     "next": "see whether its sentence survived"
+    },
+    {
+     "see": "you found faults that are not on the list",
+     "means": "a draft can have more than the planted ones",
+     "next": "say which pass each belongs to"
+    },
+    {
+     "see": "after the cut two sentences do not fit together",
+     "means": "a cut leaves a gap",
+     "next": "write one linking word or sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-own-plan",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a text of your own that has to be handed in",
+      "m": "60 minutes in all"
+     },
+     {
+      "t": "a text of your own of about a page, a few weeks old",
+      "m": "30 minutes in all"
+     },
+     {
+      "t": "a text for a club, a sign or an invitation",
+      "m": "15 minutes in all"
+     }
+    ]
+   },
+   "materials": "paper, pencil, {t}",
+   "setup": "take {t}; you have {m}",
+   "ask": "write the main point of the text in one sentence above the plan | make a table with a line for each pass: question; minutes; done when … | an example: “Does each part help my point?”; 15; each part has a yes beside it | add up the minutes; keep five for names and slips | do the plan; what belongs to a later pass gets only a mark in the margin | check three marks: each question can be answered with yes or no; the minutes add up; after pass 1 something larger than a word has changed, or you can say why nothing had to | write one line for next time: which pass needed more?",
+   "watch": [
+    {
+     "see": "a question says “Is it good?”",
+     "means": "nobody can answer that",
+     "next": "ask about one thing: point, order, support, sound"
+    },
+    {
+     "see": "the first pass eats all the time",
+     "means": "that happens with a young draft",
+     "next": "it was well spent; do slips and names, and hand it in"
+    },
+    {
+     "see": "nothing large changed",
+     "means": "either it was sound, or you did not want to touch it",
+     "next": "ask a partner to tell you your main point"
+    },
+    {
+     "see": "the plan is longer than the text",
+     "means": "then it is too much",
+     "next": "one careful look will do"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how large is a change": "revision-strategies",
+  "questions for the pass over the whole text": "global-revision-strategies",
+  "what a revision should do to a reader": "revision-as-rhetorical-craft"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html",
+  "the UNC writing center page on revising refused the fetch",
+  "drafts and minutes are ours and invented"
+ ],
+ "lines": {
+  "when": "You work by a plan: whole text, paragraphs, sentences, slips. What do you do with what you find?",
+  "when.n": "the finding has the size of this pass",
+  "when.l": "it is smaller than what this pass looks at",
+  "when.b": "it is larger than what this pass looks at",
+  "when.n1": "Question and answer concern the whole text.",
+  "when.n2": "The order of parts belongs here.",
+  "when.n3": "One of them can go, and that is a change to the plan.",
+  "when.n4": "Its place in the whole is wrong.",
+  "when.n5": "One paragraph has two subjects.",
+  "when.n6": "Support is a matter of the paragraph.",
+  "when.n7": "Links between paragraphs belong here.",
+  "when.n8": "The sentence is the size of this pass.",
+  "when.n9": "How sentences begin is looked at here.",
+  "when.n10": "Wordy turns are caught here.",
+  "when.n11": "Names are checked in the last pass.",
+  "when.n12": "Marks are the business of this pass.",
+  "when.l1": "Line 2 may be cut yet; mark it for the last pass.",
+  "when.l2": "Perhaps you will write a new opening.",
+  "when.l3": "The last pass looks at commas.",
+  "when.l4": "First see whether paragraph 4 stays.",
+  "when.l5": "Words come when the parts stand.",
+  "when.l6": "The next pass goes through the sentences.",
+  "when.l7": "It takes a mark in the margin, no more.",
+  "when.l8": "Words are weighed in the pass for sentences.",
+  "when.l9": "Joining sentences is work for the next pass.",
+  "when.l10": "The last pass takes care of it, though nobody minds if you put it in now.",
+  "when.l11": "Checking numbers belongs to the last pass.",
+  "when.l12": "Names wait for the last pass.",
+  "when.b1": "Without the main point no paragraph can be judged.",
+  "when.b2": "That is a hole in the plan of the whole.",
+  "when.b3": "The claim itself has to be thought over.",
+  "when.b4": "One must go before you polish.",
+  "when.b5": "The pass for paragraphs missed it.",
+  "when.b6": "The whole text ends somewhere else now.",
+  "when.b7": "Moving parts comes before mending sentences.",
+  "when.b8": "No spelling can make up for the missing half.",
+  "when.b9": "The thought has to be finished first.",
+  "when.b10": "A promised part is missing.",
+  "when.b11": "Either a reason or the promise has to change.",
+  "when.b12": "It has to go, and its neighbors need a new link.",
+  "plan.i1": "What would mend this plan?",
+  "plan.i1.why": "Spelling in parts that are cut later is work for nothing.",
+  "plan.i2": "What would mend this plan?",
+  "plan.i2.why": "Who looks for everything sees what is easiest to see.",
+  "plan.i3": "What would mend this plan?",
+  "plan.i3.why": "“Better” does not say where to look.",
+  "plan.i4": "What would mend this plan?",
+  "plan.i4.why": "A night between lets you read what stands there and not what you meant.",
+  "plan.i5": "What would mend this plan?",
+  "plan.i5.why": "The two most useful looks fit into ten minutes.",
+  "plan.i6": "What would mend this plan?",
+  "plan.i6.why": "A good sentence can wait for another text.",
+  "plan.i7": "What would mend this plan?",
+  "plan.i7.why": "New reasons bring new sentences that need the pass as well.",
+  "plan.i8": "What would mend this plan?",
+  "plan.i8.why": "Without a sign you never know when to go on.",
+  "plan.i9": "What would mend this plan?",
+  "plan.i9.why": "A large note may make ten small ones needless.",
+  "plan.i10": "What would mend this plan?",
+  "plan.i10.why": "“What is my main point?” tells you more than “Do you like it?”",
+  "plan.i11": "What would mend this plan?",
+  "plan.i11.why": "Another form makes the eye wake up.",
+  "plan.i12": "What would mend this plan?",
+  "plan.i12.why": "New text has had no pass yet.",
+  "plan.i13": "What would mend this plan?",
+  "plan.i13.why": "Large before small, and a night in between helps.",
+  "plan.i14": "What would mend this plan?",
+  "plan.i14.why": "You cannot measure without a measure.",
+  "plan.i15": "What would mend this plan?",
+  "plan.i15.why": "A short text needs no large plan.",
+  "plan.i16": "What would mend this plan?",
+  "plan.i16.why": "After a cut the neighbors have to be joined.",
+  "plan.i17": "What would mend this plan?",
+  "plan.i17.why": "A plan names the fault, not only the place.",
+  "plan.i18": "What would mend this plan?",
+  "plan.i18.why": "The first saves the content, the last what everybody sees.",
+  "plan.i19": "What would mend this plan?",
+  "plan.i19.why": "With empty hands you read for the thought.",
+  "plan.i20": "What would mend this plan?",
+  "plan.i20.why": "A pass that is done is done.",
+  "plan.i21": "What would mend this plan?",
+  "plan.i21.why": "Only you know what you wanted to say.",
+  "plan.i22": "What would mend this plan?",
+  "plan.i22.why": "“Unclear” is about meaning.",
+  "plan.i23": "What would mend this plan?",
+  "plan.i23.why": "How it sounds can wait until you know what stays.",
+  "plan.i24": "What would mend this plan?",
+  "plan.i24.why": "Fifteen minutes are enough for two looks.",
+  "plan.i25": "What would mend this plan?",
+  "plan.i25.why": "Length says nothing about what a paragraph does.",
+  "plan.i26": "What would mend this plan?",
+  "plan.i26.why": "Title and claim belong together.",
+  "plan.i27": "What would mend this plan?",
+  "plan.i27.why": "A joke helps only if a laugh was missing.",
+  "plan.i28": "What would mend this plan?",
+  "plan.i28.why": "A plan needs a place for marks.",
+  "plan.i29": "What would mend this plan?",
+  "plan.i29.why": "A list of your own makes the last pass quick.",
+  "plan.i30": "What would mend this plan?",
+  "plan.i30.why": "Changing the start gives the end fresh eyes."
+ }
+}

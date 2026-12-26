@@ -1,0 +1,142 @@
+{
+ "title": "Simplifying square roots",
+ "intro": "You are learning to write a square root in its simplest form without changing its value.",
+ "errors": {
+  "stops-with-a-square-inside": {
+   "means": "A square number still divides the number under the root.",
+   "next": "Check whether 4, 9, 16 or 25 divides what is left."
+  },
+  "splits-a-sum": {
+   "means": "The rule that splits a root is for times only.",
+   "next": "Try it with 9 and 16."
+  },
+  "takes-out-a-factor-without-a-pair": {
+   "means": "Only a pair of equal factors comes out as one.",
+   "next": "Write the prime factors and circle pairs."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "between-which-numbers": {
+   "title": "Between which numbers?",
+   "about": "This checks that you can tell how large a square root is."
+  },
+  "take-the-square-out": {
+   "title": "Take the square out",
+   "about": "This checks that you can simplify a square root."
+  },
+  "is-it-finished": {
+   "title": "Is it finished?",
+   "about": "This checks that you know when a root is simplest and why."
+  },
+  "slanted-lines-on-squares": {
+   "title": "Slanted lines on squares",
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "Your small box is {p} by {q} squares. The large one is {k} times as wide and {k} times as high.",
+   "say": "1. Draw the small box, {p} across and {q} up, and its slanted line.\n2. Its length in squares is √({p}² + {q}²) = {s}, by the Pythagorean theorem.\n3. From the same corner draw the large box and its slanted line.\n4. That length is {l}. How many small slanted lines fit on the large one?\n5. So {l} = {r}. Now simplify {l} with a square factor and compare.\n6. Measure both lines. Is the large one {k} times as long?\n7. Write one sentence: what does the number in front of the root tell?",
+   "watch": [
+    {
+     "see": "If the lines do not lie on each other:",
+     "means": "The large box may have another shape.",
+     "next": "Multiply the width and the height by the same number."
+    },
+    {
+     "see": "If your square factor gives another answer:",
+     "means": "You may have taken out the square itself, not its root.",
+     "next": "Remember that √4 is 2, √9 is 3 and √16 is 4."
+    },
+    {
+     "see": "If your measured numbers are a little off:",
+     "means": "A pencil line has a width.",
+     "next": "A difference of a millimeter or two is fine."
+    },
+    {
+     "see": "If everything agrees:",
+     "means": "You have drawn the root rule.",
+     "next": "Try a box that is 5 times as large."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rads.i1": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i1.why": "12 = 4 · 3, and √4 is 2.",
+  "rads.i2": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i2.why": "45 = 9 · 5, and √9 is 3.",
+  "rads.i3": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i3.why": "200 = 100 · 2, and √100 is 10.",
+  "rads.i4": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i4.why": "30 = 2 · 3 · 5 has no pair, so nothing comes out.",
+  "rads.i5": "Which one is not finished yet? Tap one. Then tap the check mark.",
+  "rads.i5.why": "9 divides 18, so it goes on: 2 · 3√2 = 6√2. No square number divides 7 or 6.",
+  "rads.i6": "Which one is in simplest form? Tap one. Then tap the check mark.",
+  "rads.i6.why": "24 and 28 can be divided by 4. 21 is 3 · 7.",
+  "rads.i7": "Which one is not in simplest form? Tap one. Then tap the check mark.",
+  "rads.i7.why": "20 = 4 · 5 gives 2√5. 22 = 2 · 11 and 26 = 2 · 13 have no pair.",
+  "rads.i8": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i8.why": "Times may be split: √36 · √5.",
+  "rads.i9": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i9.why": "First add: √100. 6 + 8 = 14 would be too much.",
+  "rads.i10": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i10.why": "First subtract: √16.",
+  "rads.i11": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i11.why": "2 · 7 = 14, and 14² is 196.",
+  "rads.i12": "What is n? Tap one. Then tap the check mark.",
+  "rads.i12.why": "Going back in, the 5 is squared: 25 · 3.",
+  "rads.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i13.why": "3√10 is √90.",
+  "rads.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i14.why": "2√7 is √28, and 5 is √25.",
+  "rads.i15": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i15.why": "4√2 is √32, and 6 is √36.",
+  "rads.i16": "What comes out of √72? Tap one. Then tap the check mark.",
+  "rads.i16.why": "Each pair sends one factor out. One 2 has no partner and stays in: 6√2.",
+  "rads.i17": "What stays inside √90? Tap one. Then tap the check mark.",
+  "rads.i17.why": "The pair of threes comes out as 3. 2 · 5 has no pair.",
+  "rads.i18": "What do they get if both go on to the end? Tap one. Then tap the check mark.",
+  "rads.i18.why": "Pat: 2√18, then 2 · 3√2. Rosa: 6√2 at once.",
+  "rads.i19": "Which pair breaks this? Tap one. Then tap the check mark.",
+  "rads.i19.why": "3 + 4 is 7, but √25 is 5. With a 0 both sides agree.",
+  "rads.i20": "Which n breaks this? Tap one. Then tap the check mark.",
+  "rads.i20.why": "14 = 2 · 7 has no pair. 12 has the factor 4, 18 has the factor 9.",
+  "rads.i21": "How long is its side? Tap one. Then tap the check mark.",
+  "rads.i21.why": "The side is √50 = √25 · √2, about 7.1 cm.",
+  "rads.i22": "How can you check it against √50? Tap one. Then tap the check mark.",
+  "rads.i22.why": "A number a little above 7 has a square a little above 49.",
+  "rads.i23": "What is it? Tap one. Then tap the check mark.",
+  "rads.i23.why": "x³ · x³ = x⁶.",
+  "rads.i24": "What is it? Tap one. Then tap the check mark.",
+  "rads.i24.why": "3x · 3x = 9x².",
+  "rads.i25": "Is Ari finished? Tap one. Then tap the check mark.",
+  "rads.i25.why": "2√12 = 2 · 2√3 = 4√3.",
+  "rads.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i26.why": "√16 is 4, so it is 4√5.",
+  "rads.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i27.why": "A root may not be split over plus. √25 is 5.",
+  "rads.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i28.why": "9 · 7 = 63, √9 = 3, and 7 has no square factor.",
+  "rads.i29": "What is k? Tap one. Then tap the check mark.",
+  "rads.i29.why": "98 = 49 · 2.",
+  "rads.i30": "How long is one side? Tap one. Then tap the check mark.",
+  "rads.i30.why": "√180 = √36 · √5, about 13.4 feet."
+ }
+}

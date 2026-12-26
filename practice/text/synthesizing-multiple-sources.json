@@ -1,0 +1,191 @@
+{
+ "title": "Putting several sources together",
+ "intro": "You are learning to build a paragraph around an idea, with several sources speaking in it.",
+ "errors": {
+  "open-as-i": {
+   "means": "A sentence that sounds complete can seem to give an idea.",
+   "next": "Put “for” after it. Can two sources follow?"
+  },
+  "open-as-s": {
+   "means": "A name stands in it, so you said that it reports one source.",
+   "next": "Ask whether the sentence is about the matter or about who wrote what."
+  },
+  "open-as-e": {
+   "means": "It is short or general, so it may seem empty.",
+   "next": "Try it with another subject. Does it still make sense?"
+  },
+  "more-than-the-table": {
+   "means": "This sounds likely, but the table does not hold it.",
+   "next": "Put your finger on the box that shows it."
+  },
+  "only-one-row": {
+   "means": "One box caught your eye, or two rows got swapped.",
+   "next": "Read the whole column, not only the first box."
+  }
+ },
+ "tasks": {
+  "how-does-the-paragraph-open": {
+   "title": "How does it open?",
+   "about": "This checks that you can tell an idea from a list of sources and from empty words."
+  },
+  "read-the-table": {
+   "title": "Read the table",
+   "about": "This checks that you can read agreement, difference and gaps from a table of sources."
+  },
+  "fill-the-table": {
+   "title": "Fill the table",
+   "materials": "paper, a ruler and pencil",
+   "setup": "Three made-up sources:\nA {a}\nB {b}\nC {c}\nPossible ideas: {i}.",
+   "say": "Draw a table with A, B and C down the side. Across the top, write three ideas that two or more of them speak about.\nFill each box with three to six words. Leave it empty if the source says nothing.\nRead down each column. Write under it: agree, differ, only one or gap.\nChoose the column with the most to say. Write its idea as one sentence of your own.\nWrite the paragraph: your sentence first, then the sources by name, also the one that differs.\nCheck three marks:\nThe first sentence names no source.\nTwo or more sources are in the paragraph.\nNothing stands there that is not in a box.",
+   "watch": [
+    {
+     "see": "If each idea has only one filled box.",
+     "means": "Your ideas are the sources in disguise.",
+     "next": "Look for a word or subject that two of them share."
+    },
+    {
+     "see": "If your boxes are full of long sentences.",
+     "means": "You copied.",
+     "next": "Say it in a few words."
+    },
+    {
+     "see": "If your paragraph goes A, B, C.",
+     "means": "The old order crept back in.",
+     "next": "Begin with the two that agree, or with the one that differs."
+    },
+    {
+     "see": "If a gap is the most interesting thing.",
+     "means": "That happens often.",
+     "next": "Write: “None of the three says …”"
+    }
+   ]
+  },
+  "undo-the-row": {
+   "title": "Undo the row",
+   "materials": "paper, scissors and pencil",
+   "setup": "A made-up paragraph:\n“{p}”",
+   "say": "Write each sentence on a slip.\nLay together the slips that speak about the same thing, whoever says it.\nGive each pile a title of three to five words.\nChoose a pile with two or more sources in it. Write its thought as a sentence. Then compare:\n{k}\nBuild your paragraph on it. Leave out what does not serve it.\nCheck three marks:\nThe sources are named.\nNo two sentences in a row begin with a source’s name.\nA reader of only the first sentence knows what the paragraph is about.",
+   "watch": [
+    {
+     "see": "If every pile holds slips from one source only.",
+     "means": "You may be sorting by name.",
+     "next": "Look at the content, and find two slips that agree."
+    },
+    {
+     "see": "If one slip fits nowhere.",
+     "means": "Not everything has to go in.",
+     "next": "Keep it for another paragraph."
+    },
+    {
+     "see": "If your sentence says only “They agree.”",
+     "means": "The reader cannot see on what.",
+     "next": "Say the thing itself."
+    },
+    {
+     "see": "If you miss a fact.",
+     "means": "You may need another source.",
+     "next": "Write down what you would look for."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "open": "This is the first sentence of a paragraph that uses several sources. What does it do? Tap one. Then tap the check mark.",
+  "open.i": "it says something about the matter itself, and several sources can speak to it",
+  "open.s": "the paragraph will be about this source and not about an idea",
+  "open.e": "put in another subject, and it is still true",
+  "open.i1": "Two or three sources can show dates for it.",
+  "open.s1": "We learn that a book exists, not what is so.",
+  "open.e1": "That could stand in any text at all.",
+  "open.i2": "It says something about the market that sources can confirm.",
+  "open.s2": "It introduces a source and no thought.",
+  "open.e2": "It would fit whales, bridges and soup.",
+  "open.i3": "It compares two forces and calls for facts about both.",
+  "open.s3": "It tells what comes next in the paper.",
+  "open.e3": "Nothing in it tells what “this” is.",
+  "open.i4": "It is a thought about the harbor, with an order in time to show.",
+  "open.s4": "Length and subject of an article are no idea.",
+  "open.e4": "A saying like that fits any quarrel.",
+  "open.i5": "It can be shown with school lists and letters.",
+  "open.s5": "We hear about the letters, not about what they show.",
+  "open.e5": "That is so in nearly every field.",
+  "open.i6": "Two reports on referees could speak to it.",
+  "open.s6": "It hands over one fact from one place.",
+  "open.e6": "How much was written tells nothing about the matter.",
+  "open.i7": "It makes a claim about the recipe that needs several witnesses.",
+  "open.s7": "It tells how long one source is.",
+  "open.e7": "It was true yesterday and says nothing new.",
+  "open.i8": "It turns the matter in a certain direction.",
+  "open.s8": "It says who wrote, not what follows.",
+  "open.e8": "Which subject has not?",
+  "open.i9": "It is a thought that examples from different sources can carry.",
+  "open.s9": "It tells where something was printed.",
+  "open.e9": "That is true of anything.",
+  "open.i10": "It gives an order that old papers can show.",
+  "open.s10": "It describes a report.",
+  "open.e10": "If they did not, one would be enough.",
+  "open.i11": "It ties two things together, and studies or letters can speak to it.",
+  "open.s11": "Similar to what? We only hear where to look.",
+  "open.e11": "Something always has.",
+  "table.i1": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i1.why": "C’s box on noise is empty, and that does not mean “quiet.”",
+  "table.i2": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i2.why": "Slow and fast stand against each other; the use is the same.",
+  "table.i3": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i3.why": "A and C disagree on trees, and B says nothing.",
+  "table.i4": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i4.why": "Two empty boxes make a gap, not a price.",
+  "table.i5": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i5.why": "40 and 38 are near each other; merry and tense are not.",
+  "table.i6": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i6.why": "Digging would explain it, but the table does not say so.",
+  "table.i7": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i7.why": "What helps differs: toads twice, beer once. No box speaks of tests.",
+  "table.i8": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i8.why": "The two boxes on ringing do not match, and no reason is given.",
+  "table.i9": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i9.why": "An empty box tells nothing about what B thinks.",
+  "table.i10": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i10.why": "Why nobody swims stands in no box.",
+  "table.i11": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i11.why": "A sale could be the reason, but no source has it.",
+  "table.i12": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i12.why": "B does not call it hard. No box says “because.”",
+  "table.i13": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i13.why": "They may be two owls; the table does not tell.",
+  "table.i14": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i14.why": "C is silent on the age, and nobody speaks of wandering.",
+  "table.i15": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i15.why": "Nobody gives the hours, and C differs on the staff.",
+  "table.i16": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i16.why": "Twelve and twenty differ; no reason is given.",
+  "table.i17": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i17.why": "B’s box on winter is empty.",
+  "table.i18": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i18.why": "“Unknown” is B’s answer, and why is not told.",
+  "table.i19": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i19.why": "One can say that the two go together here, but not why.",
+  "table.i20": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i20.why": "What would have been is not in the table.",
+  "table.i21": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i21.why": "Age and spreading are in no box.",
+  "table.i22": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i22.why": "A is from 2001, B from 2019; about the building nothing is said.",
+  "table.i23": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i23.why": "B finds the end weak.",
+  "table.i24": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i24.why": "An oven is mentioned nowhere.",
+  "table.i25": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i25.why": "Two boxes on the tail are empty. That may only mean that nobody wrote about it.",
+  "table.i26": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i26.why": "The table shows sizes, not reasons.",
+  "table.i27": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i27.why": "Two clocks would explain it, but that is a guess.",
+  "table.i28": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i28.why": "An empty box is not a thin layer of snow.",
+  "table.i29": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i29.why": "Count the boxes in each column; time is not in the table.",
+  "table.i30": "What can you say from this table? Tap one. Then tap the check mark.",
+  "table.i30.why": "Bell and ships go together here; whether one brought the other is open."
+ }
+}

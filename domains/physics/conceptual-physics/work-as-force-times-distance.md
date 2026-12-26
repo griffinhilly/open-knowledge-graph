@@ -24,16 +24,22 @@ status: validated
 # Work: Force Times Distance
 
 ## Core Idea
-In physics, work is done when a force moves an object through a distance in the direction of the force. The formula is W = Fd, where W is work (in joules), F is force (in newtons), and d is distance (in meters). If you push a box 5 meters with a force of 10 newtons, you do 50 joules of work. Importantly, if there is no movement or if the force is perpendicular to the motion, no work is done.
+In physics, work means that a force hands over energy along a way. You find it as work = force × distance, in joules: 1 newton over 1 meter is 1 joule. Only the way along the force counts. With no motion, or a force square to the motion, there is no work. A force against the motion takes energy away.
 
 ## How It's Best Learned
-Push a book across a desk and calculate the work done. Compare pushing it a short distance vs. a long distance with the same force. Discuss why holding a heavy bag while standing still does zero work in physics, even though your arms get tired. Use spring scales to measure forces and rulers to measure distances.
+1. Take a light book and do four moves: hold, lift, carry and slide.
+2. For each, draw two arrows: your force and the way.
+3. Same direction: work above zero. Square: zero. Opposite: below zero.
+4. Then multiply newtons by meters.
+5. For a lift the force is the weight: kilograms × 10.
+6. Stuck? Ask whether the thing has more energy than before.
 
 ## Common Misconceptions
-- Any effort counts as "work" in physics. (You must move an object in the direction of the force. Holding a heavy box while standing still does zero physics work.)
-- Carrying a box across a flat room does work on the box. (Your upward support force is perpendicular to the horizontal motion, so it does no work on the box in the physics sense.)
-- More force always means more work. (If the object does not move, no work is done regardless of the force applied.)
-- Work can only be positive. (Friction does negative work by opposing motion, removing energy from the system.)
+- “If it makes me tired, it is work.” Holding a box still gives it no energy. The energy turns to heat in your muscles.
+- “More force means more work.” 20 newtons over 6 meters is more work than 50 newtons over 2 meters.
+- “Carrying a box along a level floor is work on the box.” The upward hold is square to the way.
+- “Friction does no work.” It does negative work: it takes energy out of the motion.
+- “A ramp saves work.” It saves force, and the way gets longer.
 
 ## Questions
 
@@ -56,12 +62,28 @@ Push a book across a desk and calculate the work done. Compare pushing it a shor
 ```
 
 ## Explainer
-In everyday language, "work" means any effort — studying, cleaning, thinking. But in physics, **work** has a very specific meaning: it is what happens when a force causes an object to move in the direction of that force. The formula is beautifully simple: **W = Fd**, where W is work measured in **joules** (J), F is force in newtons, and d is distance in meters.
+Homework tires you, but in physics it is hardly work. The word has a narrow meaning there.
 
-Consider pushing a heavy box across a warehouse floor. If you push with 100 N of force and move the box 5 meters, you do W = 100 × 5 = 500 joules of work. Push harder (more force) or push farther (more distance), and you do more work. The joule is the standard unit of energy in physics, named after James Prescott Joule — and one joule is equal to the work done by a one-newton force over one meter.
+**Work** is done when a force acts on a thing while the thing moves along the force. Energy goes over to the thing.
 
-Here is where physics work gets counterintuitive. Imagine holding a 20-kilogram barbell above your head while standing perfectly still. Your arms are straining, your muscles are burning, and it certainly feels like work. But in physics, you are doing zero work on the barbell because it is not moving. Work requires displacement. No movement, no work — no matter how much force you apply.
+W = F × d
 
-The direction of the force relative to the motion also matters. When you carry a box horizontally across a room, the force your arms exert is upward (supporting the box against gravity), but the motion is horizontal. Since the force is perpendicular to the movement, you do no work on the box in the physics sense. Only the component of force along the direction of motion counts.
+Here W is the work in joules (J), F the force in newtons and d the distance in meters.
 
-Work can also be **negative**. When friction acts on a sliding box, it pushes backward while the box moves forward. The force and motion are in opposite directions, so friction does negative work — it removes energy from the box, slowing it down. This concept of positive and negative work becomes essential when tracking how energy flows into and out of a system.
+**A worked example.** You push a box 4 m with 50 N. Friction holds back with 30 N.
+
+1. Your work: 50 × 4 = 200 J.
+2. Friction’s work: −30 × 4 = −120 J.
+3. The box gains 200 − 120 = 80 J of energy of motion.
+
+The other 120 J became heat.
+
+**Lifting.** The force is the weight. To lift 5 kg by 2 m, you need 5 × 10 = 50 N. The work is 50 × 2 = 100 J. It is stored as energy of height.
+
+**Zero work** comes in two ways. There may be no way at all, as when you push a wall. Or the force may be square to the way, as with your upward hold on a tray that you carry.
+
+**Below zero.** A force against the motion takes energy away. Brakes, drag and a hand that lets a bag down all do that.
+
+**Always say who does work on what.** The same box may get work from you and lose some to friction.
+
+**A machine** such as a ramp gives you a smaller force over a longer way. Without friction, force × way stays the same. With friction, you do more work.

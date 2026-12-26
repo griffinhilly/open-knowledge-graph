@@ -1,0 +1,890 @@
+{
+ "topic": "kairos-and-timeliness",
+ "learner": "self",
+ "understand": {
+  "what": "kairos (say KY-ross) is an old Greek word for the right moment to speak; teachers also use it for the way a text fits its time and place",
+  "two": "a moment has two sides: is the matter open now, so that words can still change it? are these people able to listen now?",
+  "three": "too early: the listeners do not see the matter yet, or it is not theirs yet; ripe: something has just made it matter and it can still be decided; too late: it has been decided or is over",
+  "words": "you cannot order a moment, but you can prepare for one that will come, such as a vote, and you can say in your text why it is now",
+  "limits": "a good moment does not make a weak reason strong; and using people’s shock or grief to push them is unfair",
+  "clock": "chronos is clock time, how long; kairos is what kind of moment it is"
+ },
+ "can": {
+  "moment": {
+   "claim": "recognize",
+   "does": "judges from facts whether the time for a request is early, ripe or past"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the sentence or step that uses this moment"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "writes one request for three moments"
+  },
+  "prepare": {
+   "claim": "transfer",
+   "does": "prepares for a moment that will come and says why now"
+  }
+ },
+ "errors": {
+  "jumps-too-soon": {
+   "looks": "takes a matter for ripe or over though nobody can act on it yet",
+   "suggests": "the wish is strong, or the date is known",
+   "next": "Ask what has to happen before these people can decide."
+  },
+  "takes-the-matter-for-open": {
+   "looks": "takes the moment for right",
+   "suggests": "the reasons sound good",
+   "next": "Ask whether these people can still change it, and whether it is theirs yet."
+  },
+  "gives-up-too-early": {
+   "looks": "takes the moment for past",
+   "suggests": "something has already happened",
+   "next": "Look for the decision itself: has it been made?"
+  },
+  "leaves-the-moment-out": {
+   "looks": "chooses words that would fit any day",
+   "suggests": "they sound solid and general",
+   "next": "Ask which words could only be written this week."
+  },
+  "leans-on-the-event-unfairly": {
+   "looks": "uses the event to push, or claims more than it shows",
+   "suggests": "strong feeling looks like good timing",
+   "next": "Ask what the event really shows about your request."
+  }
+ },
+ "tasks": [
+  {
+   "id": "early-ripe-or-late",
+   "can": "moment",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "when",
+    "groups": {
+     "e": "Too early: they cannot take it up yet",
+     "r": "Ripe: it matters now and is still open",
+     "l": "Too late: it is decided or over"
+    },
+    "items": [
+     {
+      "t": "Request: a longer lunch break. The council votes on the new timetable on Thursday and has asked for letters.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: move the picnic to the park. The picnic was yesterday, on the beach.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a bench for the new playground. The town has not yet decided whether to build a playground at all.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a lamp at the back door. Two people tripped there this week, and the repair list closes tomorrow.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: paint the clubhouse blue. The club will get the keys in the fall, if it gets them.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: print the program on yellow paper. The programs came back from the printer this morning, white.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a second rehearsal. The first one went badly, and the hall is free until Friday.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a prize for the best garden. The seeds are to be handed out next month, and nobody has signed up.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: choose Ada as team captain. The team chose Bo an hour ago, for the whole year.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a crossing guard on Mill Street. The street reopened on Monday, cars are fast, and the town plans its guards this week.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a trip to the museum’s whale room. The museum says it will decide next year whether to build one.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a quieter song for the opening. The opening ended ten minutes ago.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: more soup, less salad. The cook has put a card on every table: “Tell me what to change by Sunday.”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a longer loan for the film camera. The library has ordered the camera; it has no loan rules yet and meets about them in spring.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: save the old oak by the gate. The oak was cut down on Tuesday and taken away.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: let the choir use the big hall. The band gave up its hall hours yesterday, and the office is making a new plan.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: change the end of the school play. The writers have three scenes and no end so far.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a later deadline for the photo contest. The winners’ names have been on the wall since noon.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a bin by the bus stop. After the fair the ground was covered in cups, and the street office is taking ideas today.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: let our class name the baby goat. The goat is due to be born in four weeks.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a vegetarian dish at the camp supper. The camp ended on Saturday.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a map at the station. Visitors got lost all weekend, and a new sign is being drawn right now.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a bigger tank for the class fish. The class will hear in May whether it may keep fish.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: buy the red curtains. The green ones were sewn and hung last night; they cannot be given back.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a study room on Saturdays. Exams begin in three weeks, and the head is planning the weekend hours today.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a shelf for the chess cups. The chess team was founded this morning and has its first match in winter.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: add my name to the list of speakers. The last speaker has sat down, and the chairs are being stacked.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: fix the third step. The whole choir saw the director slip on it today, and the carpenter comes at four.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: free tickets for helpers. The show has no date, no place and no ticket price.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: vote no on the new logo. The count was read out last week: yes, by a wide margin.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     },
+     {
+      "t": "Request: a rule about phones at meals. Half the camp complained last night, and the camp talks about its rules after breakfast.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "e": "jumps-too-soon",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a farewell song for our coach. The coach has said nothing about leaving; somebody only thinks it may happen one day.",
+      "g": "e",
+      "w": "e11",
+      "e": {
+       "r": "takes-the-matter-for-open",
+       "l": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "Request: a warning sign for the ice on the path. It is June, the ice melted long ago, and the path was moved in April.",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "e": "jumps-too-soon",
+       "r": "takes-the-matter-for-open"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-why-now",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "now",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want bike racks at the pool. On Sunday forty bikes lay on the grass.",
+      "a": "On Sunday forty bikes lay on the grass; ten racks would hold them.",
+      "no": {
+       "Bike racks have always been a useful thing for any public place in any town.": "leaves-the-moment-out",
+       "Sunday was a disaster, and whoever says no wants people hurt.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want the reading club back. The library asks this week how to use its empty room.",
+      "a": "The room is empty now, and twelve of us would read there on Mondays.",
+      "no": {
+       "Reading is good for people of every age and in every season.": "leaves-the-moment-out",
+       "An empty room proves that the library has failed all the readers of this town.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want a lost-and-found shelf at school. Last week a teacher lost a pair of glasses, and two pupils found them on the stairs.",
+      "a": "Last week two pupils found a teacher’s glasses. A shelf would give every find a place.",
+      "no": {
+       "Lost things are an old problem, and every school in every country has it.": "leaves-the-moment-out",
+       "Our teacher could not read for a whole day because this school does not care.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You wrote in March for a longer break; nobody cared. In May the new timetable cut the break to five minutes.",
+      "a": "the opening: it can now begin with the five minutes",
+      "no": {
+       "nothing at all, because a good letter is always good, whatever the day": "leaves-the-moment-out",
+       "the numbers, so that five minutes sound like two": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The team lost its big match an hour ago. You want them to try a new training plan.",
+      "a": "Say “well played” tonight and bring the plan on Monday.",
+      "no": {
+       "Explain the plan now, since a plan is either right or wrong, whatever the hour.": "leaves-the-moment-out",
+       "Say now that with your plan they would have won.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The town will vote on the new bridge on June 3. That date has been known for months.",
+      "a": "the facts, a draft and a list of who decides",
+      "no": {
+       "nothing, since a good moment cannot be prepared for": "leaves-the-moment-out",
+       "a sad story about the bridge, whether it happened or not": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A speech for the last day of school. The hall is hot, and there have been six speeches.",
+      "a": "I have one story and one thank-you, and then the doors open.",
+      "no": {
+       "Education, as the word itself tells us, has many meanings.": "leaves-the-moment-out",
+       "You are tired because the others talked too long.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "For years nobody read your page on saving water. This summer the wells in your town are low.",
+      "a": "the readers: the matter now touches their own day",
+      "no": {
+       "nothing, for a page has a fixed value of its own": "leaves-the-moment-out",
+       "the facts: low wells make every sentence on the page true": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want to thank the bus driver who retires on Friday.",
+      "a": "On Friday you drive the 7:40 for the last time.",
+      "no": {
+       "Drivers do important work and deserve our thanks.": "leaves-the-moment-out",
+       "Without you nobody in this town will ever get to school.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The council has just said yes to your skate park. Your letter with twenty reasons is ready.",
+      "a": "a short thank-you and an offer to help",
+      "no": {
+       "the letter with twenty reasons, as it is finished": "leaves-the-moment-out",
+       "a letter saying that they said yes far too late": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A storm broke one window in the gym. You want new balls for the gym.",
+      "a": "No. The storm has nothing to do with the balls.",
+      "no": {
+       "It makes no difference what happens around a request.": "leaves-the-moment-out",
+       "Yes. While people worry, they agree to more things.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Your friend is hurrying to catch a train. You want to ask for help with a long form.",
+      "a": "Ask when you may call about the form.",
+      "no": {
+       "Read the whole form out on the way to the platform.": "leaves-the-moment-out",
+       "Say that a true friend would miss the train.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The new head teacher starts today. Your club has wanted a room for two years.",
+      "a": "Somebody new is about to look at the rooms afresh.",
+      "no": {
+       "Two years is a long time, and long waits are rewarded.": "leaves-the-moment-out",
+       "New heads are unsure, so they can be pushed.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A poster says: “Since the beginning of time, people have needed shoes. Shoe swap on Saturday!”",
+      "a": "School starts on Monday. Do last year’s shoes still fit?",
+      "no": {
+       "Shoes come in many sizes and colors, and we will have them all.": "leaves-the-moment-out",
+       "Come on Saturday, or your feet will suffer all winter.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the news: a bridge far away had to close. You want your town to check its own old bridge.",
+      "a": "That bridge was as old as ours. When was ours last checked?",
+      "no": {
+       "Bridges join two sides and should be looked after.": "leaves-the-moment-out",
+       "Our bridge will be next, as anyone can see.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You ask your grandmother for her recipe. She is just taking bread out of the oven.",
+      "a": "She has the bread in her hands and can show you.",
+      "no": {
+       "It is four o’clock, and four is a good hour.": "leaves-the-moment-out",
+       "She is busy, so she will say yes to be left alone.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A writer says: “We have waited three years for a ramp.”",
+      "a": "clock time, how long it has been (chronos)",
+      "no": {
+       "the right moment, since three years is a lot (kairos)": "leaves-the-moment-out",
+       "neither, for waiting is a feeling": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A writer says: “The builders are here until Friday. A ramp now costs half of a ramp later.”",
+      "a": "an opening that will close: the right moment (kairos)",
+      "no": {
+       "a stretch of time and nothing more (chronos)": "leaves-the-moment-out",
+       "a threat, since Friday is close": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Class talk on homework. Somebody has just told, near tears, that their dog died.",
+      "a": "Wait. The talk about homework can go on tomorrow.",
+      "no": {
+       "Go on as planned, for your points are still correct.": "leaves-the-moment-out",
+       "Say that homework is even worse on such a day.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You ask for a recycling corner. The office has a “green week” next month and looks for projects.",
+      "a": "The corner could open on the first day of green week.",
+      "no": {
+       "Recycling saves paper, glass and metal.": "leaves-the-moment-out",
+       "You cannot hold a green week and say no to us.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Everybody is talking about the heat this week, so buy my book on knights.”",
+      "a": "The heat has no link to the book.",
+      "no": {
+       "A book should never be sold at a certain time.": "leaves-the-moment-out",
+       "Nothing: a big topic always helps.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your letter to the paper is about the fair. The fair was in May, the letter is ready in October.",
+      "a": "The plans for next year’s fair start this week.",
+      "no": {
+       "The letter took five months of careful work.": "leaves-the-moment-out",
+       "Pretend that the fair was last week.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want quieter hallways during exams. The exams start on Monday; you write on the Friday before.",
+      "a": "one small rule that can start on Monday",
+      "no": {
+       "a full study of noise in schools, with a history": "leaves-the-moment-out",
+       "a complaint after the exams, when it can be proved": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A classmate says: “If the reason is good, the time does not matter.”",
+      "a": "The same letter failed in spring and won in fall, after the flood.",
+      "no": {
+       "A letter with three good reasons was read, praised and put on the wall for all to see.": "leaves-the-moment-out",
+       "A letter with bad reasons failed twice.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A classmate says: “It was the right moment, so I had to win.”",
+      "a": "The vote was that day, but her reasons did not hold.",
+      "no": {
+       "The vote was that day, and her reasons held.": "leaves-the-moment-out",
+       "There was no vote, and nobody heard of the plan.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You found a mistake in a book that is being printed again next month.",
+      "a": "Before next month’s printing: page 40 has the wrong date.",
+      "no": {
+       "I have always loved your books and read them with care.": "leaves-the-moment-out",
+       "You should be ashamed of page 40.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A family talks about the summer trip after supper. You want to see the caves.",
+      "a": "“We have not booked anything,” says your aunt.",
+      "no": {
+       "The caves have been there for a million years.": "leaves-the-moment-out",
+       "Last year you did not get your wish.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Your request was turned down in January “for lack of money.” In June the club wins a prize of money.",
+      "a": "In January the money was missing. Now there is some.",
+      "no": {
+       "I should like to repeat my request of January.": "leaves-the-moment-out",
+       "You have no excuse left, so say yes.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want people to join the beach cleanup. The poster can hang from tomorrow.",
+      "a": "Saturday at ten the tide is low, and the whole beach lies open.",
+      "no": {
+       "Clean beaches are nice for people and for birds.": "leaves-the-moment-out",
+       "If you stay home, you are part of the dirt.": "leans-on-the-event-unfairly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A singer wants to speak about old folk songs on the radio. Today is an ordinary Tuesday.",
+      "a": "ask what in this week touches the songs, say a local harvest fair",
+      "no": {
+       "say nothing about time, since songs are timeless": "leaves-the-moment-out",
+       "invent an anniversary, for nobody checks": "leans-on-the-event-unfairly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-request-three-moments",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a covered place for bikes at school",
+      "b": "nobody has complained yet; the school plans to buy bikes for trips next year",
+      "n": "it rained all week, and today the school asks for ideas",
+      "a": "the school has just said no, for this year"
+     },
+     {
+      "r": "a quiet room at the youth club",
+      "b": "the club opens in two months",
+      "n": "last night two groups argued about noise, and the club meets tonight",
+      "a": "the rooms have been given out until summer"
+     },
+     {
+      "r": "a day without cars on your street",
+      "b": "nobody on the street has ever heard of such a day",
+      "n": "the street is closed for repairs this week, and children play on it",
+      "a": "the town has just set the dates for this year, without your street"
+     },
+     {
+      "r": "a longer opening time for the library",
+      "b": "the library is being rebuilt",
+      "n": "exams are near, and all chairs were taken yesterday",
+      "a": "the new hours were printed this morning"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your request: {r}",
+   "ask": "write a message of three to five sentences for each moment | moment 1, before: {b} | moment 2, now: {n} | moment 3, after: {a} | mark in each the words that could stand only there | two checks: does each message name something from its own moment? does each ask for something that can still be done?",
+   "watch": [
+    {
+     "see": "the three messages differ only in the date",
+     "means": "the moment has not reached the text",
+     "next": "ask what these people have on their minds and begin there"
+    },
+    {
+     "see": "message 1 asks for the whole thing at once",
+     "means": "they cannot decide it yet",
+     "next": "ask for something small: a talk, a look, a place on the list"
+    },
+    {
+     "see": "message 3 argues against the decision",
+     "means": "it may be true, but it is late",
+     "next": "ask what is still open: next year, a trial, a smaller step"
+    },
+    {
+     "see": "the message for “now” only tells what happened",
+     "means": "the event is not yet a reason",
+     "next": "add one sentence that ties it to the request"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ready-before-it-comes",
+   "can": "prepare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a school council that meets once a month",
+      "t": "something you would like to change at school"
+     },
+     {
+      "m": "a festival that comes back each year",
+      "t": "something that was missing last time"
+     },
+     {
+      "m": "the first weeks of a new teacher, coach or club leader",
+      "t": "a custom you would like to start or keep"
+     },
+     {
+      "m": "a season: the first frost, the first hot week",
+      "t": "something people should do or check at home at that time"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a calendar",
+   "setup": "a moment that will come: {m} | your matter: {t}; an invented case is fine",
+   "ask": "write down when it comes, who can decide or act, and what they will be thinking about on that day | write what you can prepare now: two facts, one example, one small request | leave one gap: “…” for what you cannot know yet | write the opening sentence twice: once if all goes as expected, once if something surprising has happened | check: does the opening answer “why now?” in one line?",
+   "watch": [
+    {
+     "see": "you write “soon”",
+     "means": "nobody can act on “soon”",
+     "next": "put a date or an event in its place"
+    },
+    {
+     "see": "you have prepared every word",
+     "means": "then you may miss what really happens",
+     "next": "keep the gap, and fill it on the day"
+    },
+    {
+     "see": "the opening says that the matter is always important",
+     "means": "then it could wait, too",
+     "next": "say what is different this week"
+    },
+    {
+     "see": "your reason for “now” is somebody’s bad luck",
+     "means": "it can hurt",
+     "next": "use it only if it bears on the matter, and speak of it with respect"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what calls for a text, who can act": "rhetorical-situation-analysis",
+  "fair and foul appeals to feeling": "pathos-and-emotional-appeal",
+  "laws and politics after disasters": "left out; the page’s old examples are taken away"
+ },
+ "sources": [
+  "http://rhetoric.byu.edu/Encompassing%20Terms/kairos.htm",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/aristotles_rhetorical_situation.html",
+  "all scenes invented; plain reasoning; chronos as clock time: from memory and the old page"
+ ],
+ "lines": {
+  "when": "Look only at the facts given. How does the moment stand for this request?",
+  "when.e": "something still has to happen before these people can take it up",
+  "when.r": "something has just made it matter, and it can still be decided",
+  "when.l": "the decision has been made or the event is over",
+  "when.r1": "The vote is close, and letters are wanted.",
+  "when.l1": "The picnic is over.",
+  "when.e1": "First the playground itself has to be decided.",
+  "when.r2": "The falls made it matter, and the list is still open.",
+  "when.e2": "Without the keys there is nothing to paint.",
+  "when.l2": "The printing is done.",
+  "when.r3": "The need is plain, and there is still time.",
+  "when.e3": "There are no gardens and no gardeners so far.",
+  "when.l3": "The choice has been made for a year.",
+  "when.r4": "The danger is new, and the plan is being made.",
+  "when.e4": "The room does not exist yet.",
+  "when.l4": "The song has been sung.",
+  "when.r5": "The cook is asking, and Sunday is still ahead.",
+  "when.e5": "The rules come up for talk only in spring.",
+  "when.l5": "The tree is gone; a new tree would be a new request.",
+  "when.r6": "The hours have just become free.",
+  "when.e6": "There is no end to change yet.",
+  "when.l6": "The contest has been judged.",
+  "when.r7": "The mess is in view, and ideas are wanted today.",
+  "when.e7": "The keepers will think about names when there is a goat.",
+  "when.l7": "That supper will not come back; next year’s camp is another request.",
+  "when.r8": "The sign is still being drawn.",
+  "when.e8": "May comes first.",
+  "when.l8": "The money and the cloth are used up.",
+  "when.r9": "The exams make it matter, and the plan is open.",
+  "when.e9": "No cup has been won so far.",
+  "when.l9": "The evening is over.",
+  "when.r10": "Everybody has just seen it, and the carpenter is on the way.",
+  "when.e10": "Nobody can give away tickets that are not planned yet.",
+  "when.l10": "The vote has been counted.",
+  "when.r11": "The complaint is fresh, and the talk is today.",
+  "when.e11": "There is no farewell to plan.",
+  "when.l11": "Ice and path are both gone.",
+  "now.i1": "Which sentence uses this moment fairly?",
+  "now.i1.why": "It names what everybody saw and ties it to the request.",
+  "now.i2": "Which sentence uses this moment fairly?",
+  "now.i2.why": "It answers the very question that the library is asking.",
+  "now.i3": "Which opening uses the moment and stays fair to the teacher?",
+  "now.i3.why": "The find is why a shelf matters now. Nobody is blamed for losing something.",
+  "now.i4": "What should you change before you send the letter again?",
+  "now.i4.why": "The reasons may stay. The new fact at the front shows why it matters now.",
+  "now.i5": "Which step takes the listeners’ state into account?",
+  "now.i5.why": "The matter is open on Monday, too, and by then the team can listen.",
+  "now.i6": "What can you prepare long before the vote?",
+  "now.i6.why": "You cannot make the moment, but you can be ready for one that has a date.",
+  "now.i7": "Which opening fits this moment?",
+  "now.i7.why": "It takes in the heat and the hour and is kind to the other speakers.",
+  "now.i8": "What has changed?",
+  "now.i8.why": "The page is as good or bad as before. The people who read it have a new reason to care.",
+  "now.i9": "Which sentence could only be written this week?",
+  "now.i9.why": "It names the day and the bus. The general thanks fits any driver in any year.",
+  "now.i10": "What does the moment ask for now?",
+  "now.i10.why": "The question is decided. What is open now is how it will be built.",
+  "now.i11": "Does the storm help your case?",
+  "now.i11.why": "A moment helps only when the event bears on the request.",
+  "now.i12": "What is the best use of this minute?",
+  "now.i12.why": "The person is right, but they cannot listen now. A small question fits into the minute.",
+  "now.i13": "Why may this be a better time than last month?",
+  "now.i13.why": "A new person means that an old question is open again.",
+  "now.i14": "Which opening would say why now?",
+  "now.i14.why": "The start of school makes people think of shoes this very week.",
+  "now.i15": "Which sentence is careful enough?",
+  "now.i15.why": "The other bridge gives a reason to ask. It does not show what state this one is in.",
+  "now.i16": "What makes the moment good?",
+  "now.i16.why": "The kind of moment counts, not the hour on the clock.",
+  "now.i17": "Which kind of time does “three years” measure?",
+  "now.i17.why": "It counts years. Why this week is the right week still has to be said.",
+  "now.i18": "Which kind of time does this speak of?",
+  "now.i18.why": "The builders’ stay makes these days different from others.",
+  "now.i19": "You wanted to speak against homework. What now?",
+  "now.i19.why": "The points stay true. The people in the room are somewhere else right now, and that deserves respect.",
+  "now.i20": "Which sentence ties the two together?",
+  "now.i20.why": "The office needs a project for a date, and yours fits that date.",
+  "now.i21": "What is wrong with this use of the moment?",
+  "now.i21.why": "Naming what people talk about is not enough. It must bear on the request.",
+  "now.i22": "What could make it timely again?",
+  "now.i22.why": "A new opening has come: next year can still be changed.",
+  "now.i23": "Which plan leaves readers time to act?",
+  "now.i23.why": "With one weekend left, only something small can still be done in time.",
+  "now.i24": "Which case speaks against this?",
+  "now.i24.why": "Same letter, same reasons, other result: something besides the reasons counted.",
+  "now.i25": "Which case speaks against this?",
+  "now.i25.why": "The moment was right and the plan still failed: reasons are needed, too.",
+  "now.i26": "Which first line would make the publisher act?",
+  "now.i26.why": "It says at once what is open, until when, and where to look.",
+  "now.i27": "What shows that the matter is still open?",
+  "now.i27.why": "As long as nothing is booked, a reason can still change the plan.",
+  "now.i28": "How should the new letter begin?",
+  "now.i28.why": "The old reason for no has gone, and the letter says so calmly.",
+  "now.i29": "Which line gives the reader a reason to act this week?",
+  "now.i29.why": "The tide gives the date its own reason.",
+  "now.i30": "How could the singer find an honest “why now”?",
+  "now.i30.why": "A real link can often be found. An invented one breaks trust when it comes out."
+ }
+}

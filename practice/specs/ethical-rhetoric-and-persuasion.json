@@ -1,0 +1,913 @@
+{
+ "topic": "ethical-rhetoric-and-persuasion",
+ "learner": "self",
+ "understand": {
+  "free": "fair persuasion gives people what they need to decide for themselves",
+  "choose": "you may choose what you stress; you may not leave out what would change their mind about the main thing",
+  "feel": "feelings are allowed if they fit the facts",
+  "press": "pressure takes the place of a reason: “everybody will laugh at you,” “only today”",
+  "other": "state the other view so that those who hold it would say: yes, that is what we mean; school calls this the steelman, the twisted one the straw man",
+  "ask": "test: would I mind if they knew what I know and how I am doing this?",
+  "win": "fair does not always win; it is still what lets people trust you the next time"
+ },
+ "can": {
+  "fair": {
+   "claim": "recognize",
+   "does": "tells fair persuasion from three kinds of tricks"
+  },
+  "steel": {
+   "claim": "explain",
+   "does": "finds the fair version of another view"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "writes the other side at its strongest and answers one point"
+  },
+  "honest": {
+   "claim": "transfer",
+   "does": "rewrites a pushing text so that it is honest and still wants something"
+  }
+ },
+ "errors": {
+  "fair-as-f": {
+   "looks": "finds it fair",
+   "suggests": "it sounds friendly or has a fact in it",
+   "next": "is anything held back? is somebody pushed?"
+  },
+  "fair-as-l": {
+   "looks": "thinks that something is hidden",
+   "suggests": "not every detail is told",
+   "next": "would the missing thing change what people decide?"
+  },
+  "fair-as-b": {
+   "looks": "thinks that the feeling is too big",
+   "suggests": "there is a feeling in it",
+   "next": "lay the facts beside it: do they carry this feeling?"
+  },
+  "fair-as-p": {
+   "looks": "thinks that somebody is pushed",
+   "suggests": "it asks people to act",
+   "next": "what happens to those who say no?"
+  },
+  "makes-it-silly": {
+   "looks": "chooses a version that makes the other side look foolish",
+   "suggests": "it is easy to answer",
+   "next": "would they nod or protest?"
+  },
+  "puts-in-a-motive": {
+   "looks": "chooses a version that speaks of bad reasons behind it",
+   "suggests": "it seems to see through them",
+   "next": "does it say what they want, or what is wrong with them?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fair-or-a-trick",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "groups": {
+     "f": "Fairly",
+     "l": "It hides something that would change their mind",
+     "b": "It makes the feeling bigger than the facts",
+     "p": "It pushes instead of giving a reason"
+    },
+    "items": [
+     {
+      "t": "You know: the stand sells soup; it takes ten minutes.\nSaid: “It takes ten minutes, but it is freshly cooked. Smell it first!”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the club has 9 members and needs 12.\nSaid: “With three more we can play as a full team. Come and watch on Friday.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the tree fell last night; nobody was hurt.\nSaid: “Last night the old oak fell. I was sad when I saw it. Let us plant a new one.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the bike has a scratch.\nSaid: “It rides well. There is a scratch on the left; see the photo.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: plan A is cheaper, plan B quicker.\nSaid: “I am for plan B. It costs more, but we would be done by May.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: two of five testers did not like the game.\nSaid: “Three of five testers liked it. It is not for people who hate waiting.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the shelter has 14 cats.\nSaid: “Fourteen cats are waiting for a home. If you have room and time, come by.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the deadline is really tomorrow.\nSaid: “The list closes tomorrow at noon. After that we have to order.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "l": "fair-as-l",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the cheap ticket is not valid on weekends.\nSaid: “Half price! Go to the coast this weekend.”",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the lamp works only with a battery that costs more than the lamp.\nSaid: “Only 5 dollars! Lights at once.”",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the house stood in water twice.\nSaid: “Charming house close to the river, dry cellar in summer.”",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: he was the only one who ran.\nSaid: “He came in first in the race.”",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the trip has a climb of four hours.\nSaid: “A walk with wonderful views, for everybody.”",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: she wrote the praise about her own book.\nSaid: “‘A masterpiece,’ writes a reader.”",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the test had 90 bad results and one good one.\nSaid: “In a test, our glue held for ten years.”",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the class voted for it 13 to 12.\nSaid: “The class voted for it.” To the principal, as a proof that all want it.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "f": "fair-as-f",
+       "b": "fair-as-b",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the cafeteria was out of pudding on one day.\nSaid: “Children leave the table hungry and in tears, day after day.”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: a window was broken by a ball.\nSaid: “Nobody is safe in our street anymore!”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the new pen writes a little more smoothly.\nSaid: “This pen will change your life.”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the park loses two of its 80 benches.\nSaid: “They are robbing us of our park.”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: he forgot to say hello once.\nSaid: “He treats us all like dirt.”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the bus was eight minutes late.\nSaid: “That wait has ruined my whole life.” It stands in a letter to the bus company.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: a mouse was seen in the yard.\nSaid: “A plague is coming over our school.”",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: the team lost one match.\nSaid: “This is the darkest day in the history of our town.” It stands in a call to fire the coach.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "p": "fair-as-p"
+      }
+     },
+     {
+      "t": "You know: there are plenty of tickets.\nSaid: “Buy now! In five minutes it is too late!”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: one can also say no.\nSaid: “Whoever does not sign has something against us.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: about half of the class wants to go.\nSaid: “Everybody is coming. Do you want to be the only one who stays at home?”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: she has not decided yet.\nSaid: “I thought we were friends. Then give me your vote.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: the coach picks the team.\nSaid by the coach: “Think about who will play on Sunday before you vote.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: it is about a new color for the wall.\nSaid: “Only somebody without taste could be against green.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: he asked for a day to think.\nSaid: “Are you scared, or can you decide like a grown-up?”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     },
+     {
+      "t": "You know: nobody has to give.\nSaid, with the box held under your nose: “Well? All are looking at you.”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "f": "fair-as-f",
+       "l": "fair-as-l",
+       "b": "fair-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "would-they-sign-it",
+   "can": "steel",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "items": [
+     {
+      "id": "i1",
+      "show": "View: school should start with a quiet half hour.",
+      "a": "Many come tired and need a calm start to learn well.",
+      "no": {
+       "Pupils should sleep in class, and the teachers pay for it.": "makes-it-silly",
+       "They only want to do less for school.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "View: no phones at the table.",
+      "a": "While we eat we want to talk with each other.",
+      "no": {
+       "Phones are the root of all evil in the world.": "makes-it-silly",
+       "They cannot stand it when we have fun.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "View: the old tree must go.",
+      "a": "Its roots lift the path, and people have tripped.",
+      "no": {
+       "Trees are ugly, and concrete is much nicer.": "makes-it-silly",
+       "They hate nature and everything that is green.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "View: we should repeat the play we did last year.",
+      "a": "We know it, and this time we could do it really well.",
+      "no": {
+       "New things are always bad, and old ones are good, whatever the play is.": "makes-it-silly",
+       "They are too lazy to learn new lines.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "View: books should be read to the end.",
+      "a": "Some books show only at the end what they were about.",
+      "no": {
+       "Whoever stops at page 90 should be punished.": "makes-it-silly",
+       "They want to show how much they read.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "View: one may stop reading a book.",
+      "a": "Time is short, and there may be a book that suits me better.",
+      "no": {
+       "Books are boring, and one should not finish any of them, whoever wrote them.": "makes-it-silly",
+       "They cannot keep at anything for long.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "View: the prize should go to the team, not to one person.",
+      "a": "Each part of the work rested on that of the others.",
+      "no": {
+       "Nobody is ever better than anybody else at anything.": "makes-it-silly",
+       "They are jealous of the best one and cannot bear it that he or she was praised.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "View: the shop should stay closed on Sunday.",
+      "a": "People who work there want one day that they share with others.",
+      "no": {
+       "Nobody ever needs anything on a Sunday.": "makes-it-silly",
+       "They want to spoil the day for the rest of us, since they do not like shopping.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "View: the shop should open on Sunday.",
+      "a": "Some have no other day to shop, and some would like the hours.",
+      "no": {
+       "Shopping is the most beautiful thing in life.": "makes-it-silly",
+       "They think of nothing but money.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "View: homework should be done in school.",
+      "a": "There somebody can help, and not everybody has a quiet place at home.",
+      "no": {
+       "Homework is a cruelty that should be forbidden by law.": "makes-it-silly",
+       "They would like to watch films all afternoon instead of learning.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "View: a map on paper belongs in every backpack.",
+      "a": "A battery can run out, and paper needs none.",
+      "no": {
+       "Phones never show the right way, not even in a large town.": "makes-it-silly",
+       "They do not understand modern things.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "View: we should learn poems by heart.",
+      "a": "What you know by heart you can take anywhere.",
+      "no": {
+       "Only those who know 100 poems are educated, and all the others are not.": "makes-it-silly",
+       "They want to torment us because they had to do it, too.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "View: nobody should have to learn poems by heart.",
+      "a": "Understanding a poem takes time that learning lines uses up.",
+      "no": {
+       "Poems are of no use to anybody.": "makes-it-silly",
+       "They have a poor memory and will not admit it.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "View: the class pet should go to a family.",
+      "a": "On weekends it is alone, and nobody can see to it.",
+      "no": {
+       "Animals have no place anywhere near human beings.": "makes-it-silly",
+       "They do not like cleaning the cage when it is their turn.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "View: uniforms are a good idea.",
+      "a": "With them, clothes say less about who has money.",
+      "no": {
+       "All people should look the same, always.": "makes-it-silly",
+       "They like giving orders to the rest of us.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "View: uniforms are a bad idea.",
+      "a": "Choosing clothes is a small freedom that harms nobody.",
+      "no": {
+       "School is a prison, and rules are nonsense.": "makes-it-silly",
+       "They only want to show off their expensive shoes.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "View: the museum should show copies, too.",
+      "a": "People could touch them and see things that are too fragile to show.",
+      "no": {
+       "Nobody can tell a copy from the real thing anyway.": "makes-it-silly",
+       "They want to save money at the cost of art and hope that nobody notices.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "View: referees should use video.",
+      "a": "A wrong call can cost a team a whole season.",
+      "no": {
+       "Referees are blind and do not know the rules at all.": "makes-it-silly",
+       "They always want to have the last word, above all when they have lost.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "View: referees should not use video.",
+      "a": "The game lives by its flow, and long stops kill it.",
+      "no": {
+       "Mistakes are great, and there should be more.": "makes-it-silly",
+       "They profit from wrong calls, that is all there is to it.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "View: the team should let everybody play equally long.",
+      "a": "Only those who play get better, and all come to practice.",
+      "no": {
+       "Winning is bad, and one should lose on purpose.": "makes-it-silly",
+       "They know that they would sit on the bench otherwise for most of the season.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "View: in an important match the best should play longer.",
+      "a": "The whole team has worked for this day and wants a chance to win.",
+      "no": {
+       "Weak players should not be in a team at all, not even as substitutes.": "makes-it-silly",
+       "They look down on the others.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "View: maps should have north at the top.",
+      "a": "If all maps are alike, everybody can read them quickly.",
+      "no": {
+       "The south is less important than the north.": "makes-it-silly",
+       "They are afraid of anything unusual.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "View: old films should not be colored.",
+      "a": "The light was planned for black and white.",
+      "no": {
+       "Color was a mistake from the very beginning.": "makes-it-silly",
+       "They think that they are better than other viewers.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "View: old films may be colored.",
+      "a": "Some who would skip a gray film watch it in color.",
+      "no": {
+       "Black and white is unbearable for normal people.": "makes-it-silly",
+       "They have no respect for art or for history that their grandparents loved.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "View: the river path should be closed to bikes.",
+      "a": "It is narrow, and small children walk there.",
+      "no": {
+       "Everybody who rides a bike is reckless and looks at nobody else.": "makes-it-silly",
+       "They begrudge others their speed.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "View: the river path should stay open to bikes.",
+      "a": "The only other way is a road with heavy trucks.",
+      "no": {
+       "Walkers can jump aside if they have to.": "makes-it-silly",
+       "They think that the town belongs to them and that all others are guests in it.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "View: one should write letters by hand.",
+      "a": "A hand shows a person in a way that print does not.",
+      "no": {
+       "A typed letter is worth nothing at all.": "makes-it-silly",
+       "They live in the past and cannot type with more than one finger.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "View: the menu should name every ingredient.",
+      "a": "People with allergies could choose without having to ask.",
+      "no": {
+       "Cooks are liars, and one must watch them.": "makes-it-silly",
+       "They want to make trouble for the kitchen.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "View: the last page of a mystery must not be told.",
+      "a": "Finding out is half of the pleasure.",
+      "no": {
+       "Whoever tells it has no friends and deserves none.": "makes-it-silly",
+       "They enjoy knowing more than we do.": "puts-in-a-motive"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "View: one may ask how it ends before reading.",
+      "a": "Some read more calmly when they know how it turns out.",
+      "no": {
+       "The ending is the only good part of any book that has ever been written.": "makes-it-silly",
+       "They are too impatient for a real book.": "puts-in-a-motive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-best-case-against-me",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Books in the library should be sorted by color.",
+      "o": "readers look for authors and subjects; small libraries that sort by color have to look things up twice"
+     },
+     {
+      "c": "A party needs a plan.",
+      "o": "the best moments come unplanned; a plan makes guests watch the clock"
+     },
+     {
+      "c": "Everybody should learn to cook one dish.",
+      "o": "not every home has a kitchen or time for it; there are many useful skills, and nobody can learn them all"
+     },
+     {
+      "c": "Games are more fun without a winner.",
+      "o": "without a goal many lose interest; losing can be learned only by losing"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: {c}",
+   "ask": "decide which side you are on; now write for the other one | write its three best reasons, as somebody who believes them; some to begin with: {o} | no mocking word, no “they only want …” | read it aloud: would somebody of that side say “yes, exactly”? ask one if you can | then answer the strongest of the three in your own voice; grant what is right | check three marks: the reasons could stand in a text by the other side; your answer speaks to the strongest one; something in your own claim has become more exact | did you change your mind? you need not, but you may",
+   "watch": [
+    {
+     "see": "the first reason is easy to knock down",
+     "means": "perhaps you built it that way",
+     "next": "what would the cleverest person on that side say?"
+    },
+    {
+     "see": "you agree with the other side now",
+     "means": "that happens to people who listen",
+     "next": "write what convinced you"
+    },
+    {
+     "see": "a “but” slipped into their case",
+     "means": "it is your voice",
+     "next": "move it to your answer"
+    },
+    {
+     "see": "you find no reason at all",
+     "means": "ask who would lose something by your claim",
+     "next": "begin with that person"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "honest-and-still-good",
+   "can": "honest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“THE LAST LAMP YOU WILL EVER NEED! Everybody in your street has one. Only today!”",
+      "f": "the lamp lasts about 8 years; 3 of 40 houses have it; the price is the same all month; its light is warm and it can be repaired"
+     },
+     {
+      "a": "“Still without our notebook? Your friends are already laughing.”",
+      "f": "100 pages, paper from old paper, lies flat when open; costs a dollar more than others"
+     },
+     {
+      "a": "“Save the festival or our town will die!”",
+      "f": "the festival lacks 300 dollars; without it, there will be none this year; the town has other festivals; 25 people play in the band"
+     },
+     {
+      "a": "“Real fans buy the whole set.”",
+      "f": "the set has nine pictures; one can buy them singly; three of them were never printed before"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an advertisement, invented: {a}\nwhat is true: {f}",
+   "ask": "underline each trick and write beside it: hides something, feeling too big, pushes | write a new one of about 30 words that is honest and still makes people curious | put in one thing that speaks against it, or say for whom it is not | leave the reader a way to say no | check three marks: every sentence is covered by the facts; there is no haste that is not real; it still says what is good about the thing | lay both side by side: which would you answer, and which would you believe the second time?",
+   "watch": [
+    {
+     "see": "the honest one sounds dull",
+     "means": "you may have kept only numbers",
+     "next": "which true detail would you tell a friend?"
+    },
+    {
+     "see": "“everybody” is still in it",
+     "means": "it is a small word that pushes",
+     "next": "write how many"
+    },
+    {
+     "see": "you left the flaw out",
+     "means": "would a buyer be angry later?",
+     "next": "one clause is enough: “It costs a dollar more, but …”"
+    },
+    {
+     "see": "you find the first one funny",
+     "means": "exaggeration as an open joke can be fair",
+     "next": "would every reader take it as a joke?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "trust in the writer": "ethos-and-credibility",
+  "which feeling an appeal uses": "pathos-and-emotional-appeal",
+  "false news and fake pictures": "identifying-misinformation-and-bias"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "examples, products and persons are ours and invented; no real party, firm or person"
+ ],
+ "lines": {
+  "fair": "What you know stands first. Then comes what is said. How does it try to win people over?",
+  "fair.f": "reasons, true facts, and room to decide",
+  "fair.l": "what is said is true, but the main thing is left out",
+  "fair.b": "fear, pity or joy beyond what happened",
+  "fair.p": "haste, shame, a threat, or “everybody does”",
+  "fair.f1": "The wait is named, and people can smell and decide.",
+  "fair.f2": "A true reason and an invitation to look.",
+  "fair.f3": "The feeling fits what happened.",
+  "fair.f4": "The flaw is shown.",
+  "fair.f5": "It takes a side and names the price of it.",
+  "fair.f6": "It says how many and for whom it is not.",
+  "fair.f7": "True number, and an “if.”",
+  "fair.f8": "The haste is real and has its reason.",
+  "fair.l1": "The weekend is just what the ticket does not allow.",
+  "fair.l2": "The price of the battery would change many minds.",
+  "fair.l3": "The floods are the main thing for a buyer.",
+  "fair.l4": "That nobody else ran changes everything.",
+  "fair.l5": "The climb matters to everybody who thinks of coming.",
+  "fair.l6": "Who the reader is has been left out.",
+  "fair.l7": "The one good case stands there alone.",
+  "fair.l8": "The narrow result is just what the principal should know.",
+  "fair.b1": "One pudding is not hunger every day.",
+  "fair.b2": "One ball does not make a street dangerous.",
+  "fair.b3": "A smoother pen does not carry so much joy.",
+  "fair.b4": "Two of 80 are not the park.",
+  "fair.b5": "One forgotten greeting becomes contempt for all.",
+  "fair.b6": "Eight minutes cannot ruin a life.",
+  "fair.b7": "One mouse in the yard is no plague.",
+  "fair.b8": "A lost match is made into a disaster.",
+  "fair.p1": "The haste is made up.",
+  "fair.p2": "A no is turned into an insult.",
+  "fair.p3": "Shame takes the place of a reason.",
+  "fair.p4": "Friendship is used as a lever.",
+  "fair.p5": "That is a threat.",
+  "fair.p6": "It shames the others and gives no reason for green.",
+  "fair.p7": "It pushes with his pride.",
+  "fair.p8": "The eyes of the others are to do the work.",
+  "sign.i1": "Which version of this view would those who hold it sign?",
+  "sign.i1.why": "It gives their reason in their words.",
+  "sign.i2": "Which version of this view would those who hold it sign?",
+  "sign.i2.why": "It says what they hope for.",
+  "sign.i3": "Which version of this view would those who hold it sign?",
+  "sign.i3.why": "It names what worries them.",
+  "sign.i4": "Which version of this view would those who hold it sign?",
+  "sign.i4.why": "The wish for quality is their reason.",
+  "sign.i5": "Which version of this view would those who hold it sign?",
+  "sign.i5.why": "It is a reason that one can weigh.",
+  "sign.i6": "Which version of this view would those who hold it sign?",
+  "sign.i6.why": "The other side of the same question, also fair.",
+  "sign.i7": "Which version of this view would those who hold it sign?",
+  "sign.i7.why": "It says why the work was shared.",
+  "sign.i8": "Which version of this view would those who hold it sign?",
+  "sign.i8.why": "It speaks for those who work there.",
+  "sign.i9": "Which version of this view would those who hold it sign?",
+  "sign.i9.why": "Fair to the other side as well.",
+  "sign.i10": "Which version of this view would those who hold it sign?",
+  "sign.i10.why": "Two reasons that can be tested.",
+  "sign.i11": "Which version of this view would those who hold it sign?",
+  "sign.i11.why": "It is their real worry.",
+  "sign.i12": "Which version of this view would those who hold it sign?",
+  "sign.i12.why": "It says what they see in it.",
+  "sign.i13": "Which version of this view would those who hold it sign?",
+  "sign.i13.why": "The time argument is theirs.",
+  "sign.i14": "Which version of this view would those who hold it sign?",
+  "sign.i14.why": "It thinks of the animal.",
+  "sign.i15": "Which version of this view would those who hold it sign?",
+  "sign.i15.why": "It is the reason that supporters give.",
+  "sign.i16": "Which version of this view would those who hold it sign?",
+  "sign.i16.why": "The other side, fairly put.",
+  "sign.i17": "Which version of this view would those who hold it sign?",
+  "sign.i17.why": "It says what copies can do.",
+  "sign.i18": "Which version of this view would those who hold it sign?",
+  "sign.i18.why": "The worry is the cost of a mistake.",
+  "sign.i19": "Which version of this view would those who hold it sign?",
+  "sign.i19.why": "Also fair: the flow of the game.",
+  "sign.i20": "Which version of this view would those who hold it sign?",
+  "sign.i20.why": "It names fairness and learning.",
+  "sign.i21": "Which version of this view would those who hold it sign?",
+  "sign.i21.why": "It holds for the important match and speaks for all.",
+  "sign.i22": "Which version of this view would those who hold it sign?",
+  "sign.i22.why": "The point is being able to read them fast.",
+  "sign.i23": "Which version of this view would those who hold it sign?",
+  "sign.i23.why": "It is about how the films were made.",
+  "sign.i24": "Which version of this view would those who hold it sign?",
+  "sign.i24.why": "It hopes for new viewers.",
+  "sign.i25": "Which version of this view would those who hold it sign?",
+  "sign.i25.why": "A danger that one can check.",
+  "sign.i26": "Which version of this view would those who hold it sign?",
+  "sign.i26.why": "It names their own danger.",
+  "sign.i27": "Which version of this view would those who hold it sign?",
+  "sign.i27.why": "They see something of value in it.",
+  "sign.i28": "Which version of this view would those who hold it sign?",
+  "sign.i28.why": "It says whom it helps.",
+  "sign.i29": "Which version of this view would those who hold it sign?",
+  "sign.i29.why": "It is the pleasure that they defend.",
+  "sign.i30": "Which version of this view would those who hold it sign?",
+  "sign.i30.why": "It speaks of readers who like it that way."
+ }
+}

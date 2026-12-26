@@ -1,0 +1,876 @@
+{
+ "topic": "research-question-thesis-connection",
+ "learner": "self",
+ "understand": {
+  "pair": "question and thesis belong together: the thesis is the answer that you give after looking",
+  "test": "test: read the question aloud, then the thesis; is that an answer to just this question?",
+  "kind": "a question with “why” wants a reason, “how” wants a way, “did it” wants yes, no or partly, “what did it change” wants an effect",
+  "drift": "while you read, the question or the answer shifts; then change the other one, too",
+  "honest": "look for what speaks against your first answer, not only for what speaks for it",
+  "show": "the beginning of the text should state the question that the text really answers"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "tells whether a thesis answers its question"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the question that the finished thesis answers"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "keeps question and answer together while reading"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "makes question and thesis fit in two ways"
+  }
+ },
+ "errors": {
+  "match-as-a": {
+   "looks": "takes it for the answer",
+   "suggests": "it is about the same subject",
+   "next": "which word in the question asks for something: why, how, when, who? is that in the sentence?"
+  },
+  "match-as-o": {
+   "looks": "says that it answers another one",
+   "suggests": "it sounds a bit off",
+   "next": "to which question would it be the answer?"
+  },
+  "match-as-n": {
+   "looks": "finds no answer",
+   "suggests": "the sentence is careful",
+   "next": "even “partly” or “we cannot know, for …” is an answer; does it claim something?"
+  },
+  "keeps-the-old-question": {
+   "looks": "keeps the first question, which is no longer answered",
+   "suggests": "it was the plan",
+   "next": "read question and thesis one after the other"
+  },
+  "makes-it-too-wide": {
+   "looks": "takes a question that is far larger than the answer",
+   "suggests": "it sounds important",
+   "next": "would the reader feel let down by this answer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-it-an-answer",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "match",
+    "groups": {
+     "a": "Yes: it answers just this question",
+     "o": "It answers another question",
+     "n": "It gives no answer at all"
+    },
+    "items": [
+     {
+      "t": "Why did the old theater close?\nIt closed because the new railroad took people to the shows in the city.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Why did the old theater close?\nThe old theater was the largest one in the valley.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Why did the old theater close?\nThis text looks at the closing of the old theater.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "How did the news get to the island?\nFishermen carried the news from boat to boat.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "How did the news get to the island?\nThe news made people on the island angry.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "How did the news get to the island?\nThere were various ways for news to travel.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "Did the new sign make the path easier to find?\nYes, but only by day; at night, as many people as before got lost.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Did the new sign make the path easier to find?\nThe new sign cost more than planned.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Did the new sign make the path easier to find?\nWhether the sign made the path easier to find is an important question.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "What did the school’s move change for the pupils?\nAfter the move, pupils from the hills had an hour less on the road.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "What did the school’s move change for the pupils?\nThe school moved because the roof was falling in.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "What did the school’s move change for the pupils?\nThe school’s move and its effects on pupils in Alder.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "Who decided what was sung at the fair?\nThe two bakers chose the songs, although the mayor signed the program.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Who decided what was sung at the fair?\nAt the fair, people sang mostly songs about the harvest.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Who decided what was sung at the fair?\nMany people had something to do with the songs at the fair.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "When did people here stop speaking the old dialect?\nThey stopped within one generation, between about 1920 and 1950.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "When did people here stop speaking the old dialect?\nThey stopped because the school allowed only the standard language.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "When did people here stop speaking the old dialect?\nAt some point, people here stopped speaking the old dialect.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "How do the two maps differ?\nThe older map shows paths, and the newer one shows owners.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "How do the two maps differ?\nBoth of the maps were drawn by the same family.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "How do the two maps differ?\nIn this essay I will compare the two maps.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "Is the narrator to be trusted?\nOn the weather she can be trusted; on her brother she cannot.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Is the narrator to be trusted?\nThe narrator is about seventy years old.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Is the narrator to be trusted?\nOne can think one way or the other about the narrator.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "Why do people come back to this café?\nThey come back because someone there knows their names.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Why do people come back to this café?\nThe café has 30 seats and opens at seven.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Why do people come back to this café?\nThe reasons why people come back are many and varied.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "What did soldiers eat in the winter of the siege?\nMostly turnips, as three diaries agree; of bread only one of them speaks.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "What did soldiers eat in the winter of the siege?\nThe siege lasted from November until March.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "What did soldiers eat in the winter of the siege?\nFood in the winter of the siege has interested many writers.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     },
+     {
+      "t": "Can one tell from the letters who wrote first?\nNo: the first pages are lost, and neither one mentions it later.",
+      "g": "a",
+      "w": "a11",
+      "e": {
+       "o": "match-as-o",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Can one tell from the letters who wrote first?\nThe letters show that the two were good friends.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "a": "match-as-a",
+       "n": "match-as-n"
+      }
+     },
+     {
+      "t": "Can one tell from the letters who wrote first?\nThe letters will be examined for who wrote first.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "a": "match-as-a",
+       "o": "match-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-question-fits-the-end",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "back",
+    "items": [
+     {
+      "id": "i1",
+      "show": "First question: How old was the bakery?\nThesis at the end: The bakery moved because its cellar was too damp for flour.",
+      "a": "Why did the bakery move?",
+      "no": {
+       "How old was the bakery?": "keeps-the-old-question",
+       "How do people find a good place for a shop?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "First question: Who drew the map?\nThesis at the end: The map was made to show who owned which field.",
+      "a": "What was the map made for?",
+      "no": {
+       "Who drew the map of the village?": "keeps-the-old-question",
+       "What are maps good for, now and in earlier times?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "First question: Are crows clever?\nThesis at the end: Crows in the city park learn from one another how to open boxes.",
+      "a": "How do the crows in the park learn to open boxes?",
+      "no": {
+       "Are crows more clever than other birds?": "keeps-the-old-question",
+       "How do animals learn, and what can we learn from them?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "First question: Why is the song sad?\nThesis at the end: The song was first sung as a dance.",
+      "a": "What was the song first used for?",
+      "no": {
+       "Why is the song so sad?": "keeps-the-old-question",
+       "What do people all over the world use music for?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "First question: When was the school founded?\nThesis at the end: In its first ten years, the school was open only in winter.",
+      "a": "How was the school run in its early years?",
+      "no": {
+       "When was the school founded, and by whom?": "keeps-the-old-question",
+       "What did schools use to be like?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "First question: Did the hero do right?\nThesis at the end: The story never shows the hero’s own thoughts.",
+      "a": "How does the story keep its hero at a distance?",
+      "no": {
+       "Did the hero of the story do right in the end?": "keeps-the-old-question",
+       "What makes a good hero in a story?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "First question: What do bats eat?\nThesis at the end: The bats left the tower when it was lit at night.",
+      "a": "Why did the bats leave the tower?",
+      "no": {
+       "What do the bats in the tower eat at night?": "keeps-the-old-question",
+       "How does light change the life of animals?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "First question: How was the bread made?\nThesis at the end: Bread was used as pay in Holt until about 1870.",
+      "a": "What was bread used for in Holt?",
+      "no": {
+       "How was the bread in Holt made?": "keeps-the-old-question",
+       "What role does bread play in history?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "First question: Is the new path better?\nThesis at the end: Most walkers take the new path in the morning and the old one at noon.",
+      "a": "When do walkers take which path?",
+      "no": {
+       "Is the new path better than the old one?": "keeps-the-old-question",
+       "What makes a path a good one?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "First question: Why did he write so many letters?\nThesis at the end: From 1890 on, his letters become shorter and shorter.",
+      "a": "How do his letters change over the years?",
+      "no": {
+       "Why did he write so many letters to his sister?": "keeps-the-old-question",
+       "What are letters good for, and why do people write them?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "First question: Do pupils like the new menu?\nThesis at the end: Since the new menu, half as much food has been thrown away.",
+      "a": "What has the new menu done to the amount of waste?",
+      "no": {
+       "Do the pupils like the new menu better?": "keeps-the-old-question",
+       "How can the world waste less food?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "First question: Who was the painter?\nThesis at the end: The picture was painted over an older one.",
+      "a": "What lies under the picture?",
+      "no": {
+       "Who was the painter of this picture?": "keeps-the-old-question",
+       "How do pictures come into being?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "First question: Why do people move away from Alder?\nThesis at the end: Those who move away come back when they have children.",
+      "a": "When do people come back to Alder?",
+      "no": {
+       "Why do people move away from Alder?": "keeps-the-old-question",
+       "Where do people like to live, and why?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "First question: Is the witness lying?\nThesis at the end: From where she stood, the witness could not see the door.",
+      "a": "What could the witness see?",
+      "no": {
+       "Is the witness lying about that evening?": "keeps-the-old-question",
+       "Can we ever trust what witnesses tell us?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "First question: How old is the game?\nThesis at the end: In each village the game has another way to win.",
+      "a": "How do the rules differ by village?",
+      "no": {
+       "How old is the game that they play there?": "keeps-the-old-question",
+       "What makes a game a game?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "First question: What does the title mean?\nThesis at the end: The publisher, not the writer, chose the title.",
+      "a": "Who chose the title of the book?",
+      "no": {
+       "What does the title of the book mean?": "keeps-the-old-question",
+       "How do books get their titles?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "First question: Does the tea help against coughing?\nThesis at the end: The tea has been sold under four names since 1900.",
+      "a": "Under which names has the tea been sold?",
+      "no": {
+       "Does the tea help against coughing?": "keeps-the-old-question",
+       "Which old remedies are there, and do they work?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "First question: Why is the river so low?\nThesis at the end: A low river brings the old stepping-stones to light.",
+      "a": "What comes to light when the river is low?",
+      "no": {
+       "Why is the river lower than it used to be?": "keeps-the-old-question",
+       "Why do rivers rise and fall?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "First question: Was the queen loved?\nThesis at the end: On coins, the queen looks younger from year to year.",
+      "a": "How do coins show the queen?",
+      "no": {
+       "Was the queen loved by her people?": "keeps-the-old-question",
+       "What do coins tell about power?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "First question: How do ants find sugar?\nThesis at the end: If the trail is wiped away, the ants need ten minutes to make a new one.",
+      "a": "How fast do the ants replace a lost trail?",
+      "no": {
+       "How do the ants find the sugar in the first place?": "keeps-the-old-question",
+       "How do insects find their way?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "First question: Why did the club split?\nThesis at the end: Both halves of the club kept the same songs.",
+      "a": "What did both halves still share?",
+      "no": {
+       "Why did the club split up in that year?": "keeps-the-old-question",
+       "Why do groups of people so often fall apart?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "First question: Can one learn to whistle?\nThesis at the end: Those who practiced with a mirror learned to whistle sooner.",
+      "a": "Does a mirror help in learning to whistle?",
+      "no": {
+       "Can everybody learn to whistle?": "keeps-the-old-question",
+       "How do we learn anything at all?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "First question: What did the bell cost?\nThesis at the end: The bell was paid for with eggs, wood and days of work.",
+      "a": "How did the village pay for the bell?",
+      "no": {
+       "What did the bell cost in all?": "keeps-the-old-question",
+       "How did people pay before there was money?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "First question: Is the diary real?\nThesis at the end: The diary leaves out all the days on which it rained.",
+      "a": "What does the diary leave out?",
+      "no": {
+       "Is the diary real, or was it made up later?": "keeps-the-old-question",
+       "What can a diary tell us about its writer?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "First question: Why are the houses blue?\nThesis at the end: The blue houses were painted in the same summer.",
+      "a": "When did the houses become blue?",
+      "no": {
+       "Why are the houses in the lane blue?": "keeps-the-old-question",
+       "What do colors mean to people in different countries?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "First question: Do short breaks help?\nThesis at the end: In our class, the break at eleven is used for finishing homework.",
+      "a": "What does our class use the break at eleven for?",
+      "no": {
+       "Do short breaks help our class to learn better?": "keeps-the-old-question",
+       "What are breaks good for?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First question: Where does the word come from?\nThesis at the end: Only people over sixty still use the word.",
+      "a": "Who still uses the word today?",
+      "no": {
+       "Where does the word originally come from?": "keeps-the-old-question",
+       "Why do words come and go?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "First question: Was the wall built against enemies?\nThesis at the end: The wall has gates every hundred steps and no towers.",
+      "a": "How is the wall built?",
+      "no": {
+       "Was the wall built to keep out enemies?": "keeps-the-old-question",
+       "What are walls for, and who builds them?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "First question: Why does the film have no music?\nThesis at the end: In the film, one hears footsteps before each surprise.",
+      "a": "How does the film announce a surprise?",
+      "no": {
+       "Why does the film have no music in it?": "keeps-the-old-question",
+       "What can sound do?": "makes-it-too-wide"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "First question: How many people lived there?\nThesis at the end: The people there cooked outside, in front of their doors.",
+      "a": "Where did the people there cook?",
+      "no": {
+       "How many people lived in that place?": "keeps-the-old-question",
+       "How did people live in the past?": "makes-it-too-wide"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "question-on-top",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "three books or stories you know",
+      "q": "how do stories tell us that somebody is lying?"
+     },
+     {
+      "m": "three people to ask",
+      "q": "why do people keep things that they never use?"
+     },
+     {
+      "m": "three objects with writing on them",
+      "q": "how does a package say that something is fresh?"
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "question: {q}",
+   "ask": "write the question at the top and under it your guess, with the word “guess” | look at three sources, one after the other | after each, write one line: what does it say on the question? and one letter: F for the guess, A against it, O for other | look on purpose for one that is against it | after each A, change the answer or say why you keep it; cross out, do not erase | at the end read the question and the last answer aloud; do they fit? if not, change one of them | check three marks: there is at least one A or O; one can see how the answer changed; the last answer answers the question at the top",
+   "watch": [
+    {
+     "see": "there are only Fs",
+     "means": "you may have looked only where you expected them",
+     "next": "whom would you ask who does not think so?"
+    },
+    {
+     "see": "the answer has become smaller",
+     "means": "that is normal and good",
+     "next": "is the question now too large?"
+    },
+    {
+     "see": "an O was the most interesting",
+     "means": "perhaps it belongs to a better question",
+     "next": "write that question down"
+    },
+    {
+     "see": "you would like to erase the guess",
+     "means": "leave it: it shows what you have learned",
+     "next": "how far is it from the guess to the end?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-pair",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why did the village choir last so long?",
+      "t": "The village choir sang mostly in winter."
+     },
+     {
+      "q": "How do crows find food in the city?",
+      "t": "City crows are bolder than those in the country."
+     },
+     {
+      "q": "Did the new timetable help the pupils?",
+      "t": "The new timetable was made by two teachers in one night."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: “{q}” thesis: “{t}”",
+   "ask": "say aloud what the question asks for: a reason, a way, a time, a person, yes or no | say what the thesis gives | way 1: keep the thesis and write the question that it answers | way 2: keep the question and write a thesis that would answer it; invent the finding and label it “invented” | write for each pair which sources one would need | check two marks: in both pairs the asking word of the question is met in the thesis; neither thesis is only the question turned round",
+   "watch": [
+    {
+     "see": "your new question can be answered with one word",
+     "means": "it is perhaps too small",
+     "next": "add “why” or “how”"
+    },
+    {
+     "see": "the new thesis begins with “There are many …”",
+     "means": "that is not an answer yet",
+     "next": "name one, and say why this one"
+    },
+    {
+     "see": "both ways are possible",
+     "means": "usually they are",
+     "next": "which one would your sources support?"
+    },
+    {
+     "see": "question and thesis use the same words",
+     "means": "that can help the reader",
+     "next": "but is there something new in the thesis?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what makes a good research question": "research-question-formulation",
+  "thesis after the draft": "advanced-thesis-development",
+  "depression and social media": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "match": "Does this sentence answer the question? Tap one. Then tap the check mark.",
+  "match.a": "what the question asks for is in the sentence",
+  "match.o": "the sentence claims something, but not what was asked",
+  "match.n": "it only names the subject, turns the question round or says that one will look at it",
+  "match.a1": "“Because” gives the reason that was asked for.",
+  "match.o1": "That would answer “How large was it?”",
+  "match.n1": "It announces the subject.",
+  "match.a2": "It names the way.",
+  "match.o2": "It tells what the news did, not how it came.",
+  "match.n2": "Which ones? Nothing is said about this news.",
+  "match.a3": "“Yes, but only” is a full answer.",
+  "match.o3": "The question was about finding the path, not about cost.",
+  "match.n3": "The question comes back as it was.",
+  "match.a4": "It names an effect on pupils.",
+  "match.o4": "It answers why, not what changed.",
+  "match.n4": "It is a heading and not even a sentence.",
+  "match.a5": "It says who.",
+  "match.o5": "It says what, not who.",
+  "match.n5": "It leaves open who decided.",
+  "match.a6": "The time is given.",
+  "match.o6": "That is a reason, and the question asks for a time.",
+  "match.n6": "“At some point” is what one knew before.",
+  "match.a7": "It says in what they differ.",
+  "match.o7": "It says what they share.",
+  "match.n7": "It is a plan and no result.",
+  "match.a8": "It says yes for one thing and no for another.",
+  "match.o8": "Her age is not what was asked.",
+  "match.n8": "That is no answer, not even “partly.”",
+  "match.a9": "It names a reason.",
+  "match.o9": "Those facts would answer “What is the café like?”",
+  "match.n9": "It names not a single one.",
+  "match.a10": "It names the food and how one knows.",
+  "match.o10": "It says how long the siege took.",
+  "match.n10": "About the food itself nothing is said.",
+  "match.a11": "“No, for …” is an answer, too.",
+  "match.o11": "It is a finding, but on another question.",
+  "match.n11": "It only says what will be done.",
+  "back.i1": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i1.why": "The thesis gives a reason for the move.",
+  "back.i2": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i2.why": "The thesis names a purpose of this one map.",
+  "back.i3": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i3.why": "It tells how these crows learn.",
+  "back.i4": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i4.why": "It tells of a first use, and not why it is sad.",
+  "back.i5": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i5.why": "The thesis is about the first ten years of one school.",
+  "back.i6": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i6.why": "It is about how the story is told.",
+  "back.i7": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i7.why": "It is about leaving, the tower, and light.",
+  "back.i8": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i8.why": "Pay is a use, not a way of baking.",
+  "back.i9": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i9.why": "The thesis is about times of day.",
+  "back.i10": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i10.why": "A change over time was found.",
+  "back.i11": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i11.why": "Waste was measured, not liking.",
+  "back.i12": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i12.why": "The finding is about the layer below.",
+  "back.i13": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i13.why": "It is about coming back.",
+  "back.i14": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i14.why": "What she could see is known; whether she lies is another matter.",
+  "back.i15": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i15.why": "Differences between villages are the result.",
+  "back.i16": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i16.why": "The thesis answers “Who?”",
+  "back.i17": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i17.why": "Nothing on coughing has been found, only names.",
+  "back.i18": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i18.why": "It names something that then can be seen.",
+  "back.i19": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i19.why": "Only coins have been looked at.",
+  "back.i20": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i20.why": "The ten minutes answer “How fast?”",
+  "back.i21": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i21.why": "It is about what stayed the same.",
+  "back.i22": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i22.why": "It was the mirror that was tested.",
+  "back.i23": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i23.why": "It tells the way it was paid, not the sum.",
+  "back.i24": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i24.why": "A gap was found; whether it is real is still open.",
+  "back.i25": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i25.why": "A time was found and no reason.",
+  "back.i26": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i26.why": "It tells a use of one break.",
+  "back.i27": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i27.why": "“People over sixty” answers “Who?”",
+  "back.i28": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i28.why": "So far only its form is known. It could help to answer the first question later.",
+  "back.i29": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i29.why": "It is about footsteps and surprise.",
+  "back.i30": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i30.why": "A place for cooking is what was found."
+ }
+}

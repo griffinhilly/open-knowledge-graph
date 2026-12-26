@@ -70,6 +70,7 @@ module.exports = (PG, K) => { // K: the kit of test_algebra.js
     standard: Sl((l) => l.m, std), parallel: Sl((l) => l.m, (l, f) => Object.assign(std(l, f), { 'mixes-up-parallel-and-perpendicular': [-1 / l.m], 'divides-run-by-rise': undefined }), { rare: ['divides-run-by-rise'] }),
     perpendicular: Sl(({ m }) => { const a = Math.atan(m) + Math.PI / 2; return Math.tan(a); }, ({ m }) => ({ 'flips-but-keeps-the-sign': [1 / m], 'changes-the-sign-but-does-not-flip': [-m], 'mixes-up-parallel-and-perpendicular': [m] }), { slack: .08 }),
     yIntercept: Sl((l) => l.b, ({ m, b }, { c }) => ({ 'mixes-up-the-two-intercepts': [-b / m], 'stops-one-step-early': [c], 'takes-the-wrong-sign': [-b] }), { slack: .08 }),
+    xStandard: Sl(({ m, b }) => -b / m, ({ m, b }, { c }) => ({ 'mixes-up-the-two-intercepts': [b], 'takes-the-wrong-sign': [b / m], 'stops-one-step-early': [c] }), { slack: .08 }),
     xIntercept: Sl(({ m, b }) => -b / m, ({ m, b }) => ({ 'mixes-up-the-two-intercepts': [b], 'takes-the-wrong-sign': [b / m], 'stops-one-step-early': [-b] }), { slack: .08 }),
   });
   const L = (m, b) => (x) => m * x + b, Le = (get, miss, o) => (f) => G('lineEq', f, (t) => { const l = get(t); return L(l.m, l.b); }, (t) => { const l = get(t), { m, b } = l, [x, y] = l.P[0]; return Object.assign({ 'swaps-slope-and-intercept': [L(b, m)], 'takes-the-point-as-the-intercept': [L(m, y)] }, miss(l, x, y, t)); }, Object.assign({ rare: ['swaps-slope-and-intercept', 'takes-the-point-as-the-intercept'] }, o));

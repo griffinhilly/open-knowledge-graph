@@ -1,0 +1,1039 @@
+{
+ "topic": "truth-tables-introduction",
+ "learner": "self",
+ "understand": {
+  "rows": "a truth table lists every combination of true and false: 2 rows for one letter, 4 for two, 8 for three",
+  "order": "the usual order for P and Q: TT, TF, FT, FF",
+  "signs": "¬ not, ∧ and, ∨ or (both allowed), → if ... then",
+  "rules": "∧ is true only if both are true; ∨ is false only if both are false; → is false only for true, false",
+  "steps": "first what is inside the parentheses, one column for each step",
+  "same": "two expressions with the same last column are equivalent: one can stand for the other",
+  "use": "a table settles for all cases what examples can only suggest"
+ },
+ "can": {
+  "row": {
+   "claim": "recognize",
+   "does": "works out an expression for one row"
+  },
+  "column": {
+   "claim": "explain",
+   "does": "finds the whole column of an expression and equivalent expressions"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a table step by step and reads it back in words"
+  },
+  "repair": {
+   "claim": "transfer",
+   "does": "finds the wrong row in somebody’s table and the thought behind it"
+  }
+ },
+ "errors": {
+  "taken-for-true": {
+   "looks": "works it out as true",
+   "suggests": "a true letter somewhere in it catches the eye",
+   "next": "write the values under the letters and go step by step"
+  },
+  "taken-for-false": {
+   "looks": "works it out as false",
+   "suggests": "a false letter or a “not” catches the eye",
+   "next": "write the values under the letters and go step by step"
+  },
+  "mixes-and-with-or": {
+   "looks": "takes “and” for “or,” or the other way round",
+   "suggests": "the signs ∧ and ∨ look alike",
+   "next": "∧ is true in one row only, ∨ is false in one row only"
+  },
+  "forgets-the-not": {
+   "looks": "leaves the “not” out",
+   "suggests": "the small sign is easily passed over",
+   "next": "give the “not” a column of its own"
+  },
+  "turns-the-arrow": {
+   "looks": "reads the arrow backward",
+   "suggests": "true, false and false, true look alike",
+   "next": "mark the one row that is false: first true, second false"
+  },
+  "stops-at-a-letter": {
+   "looks": "gives the column of a single letter, or its opposite",
+   "suggests": "one step of the work was taken for the end",
+   "next": "ask: have I used every sign in the expression?"
+  },
+  "not-for-the-whole": {
+   "looks": "takes the “not” only for the nearest letter",
+   "suggests": "the parentheses were passed over",
+   "next": "work out the parentheses first, then turn the whole column"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-row",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "t": "true",
+     "f": "false"
+    },
+    "items": [
+     {
+      "t": "P is true, Q is true\nQ → P",
+      "g": "t",
+      "w": "r1",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n¬P → Q",
+      "g": "t",
+      "w": "r2",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is true\n¬(P ∨ Q)",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬Q → ¬P",
+      "g": "t",
+      "w": "r4",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬P → ¬Q",
+      "g": "t",
+      "w": "r5",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is true\nP ∨ ¬Q",
+      "g": "f",
+      "w": "r6",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬P ∨ ¬Q",
+      "g": "t",
+      "w": "r7",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is true\nP → Q",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nP ∨ Q",
+      "g": "t",
+      "w": "r9",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬(P ∨ Q)",
+      "g": "t",
+      "w": "r10",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\nP ∧ (P ∨ Q)",
+      "g": "t",
+      "w": "r11",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is true\nP ∧ (P ∨ Q)",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬(P ∧ Q)",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\nP ∧ ¬Q",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\nP ∧ Q",
+      "g": "f",
+      "w": "r15",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n(P ∧ Q) ∨ ¬P",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is true\n(P → Q) ∧ P",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n(P ∧ Q) ∨ ¬P",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nP ∨ ¬Q",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬P ∧ Q",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n¬P ∧ ¬Q",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nP ∨ (P ∧ Q)",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n¬(P → Q)",
+      "g": "t",
+      "w": "r23",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is true\n¬P ∧ Q",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nP → ¬Q",
+      "g": "f",
+      "w": "r25",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is true\n¬P → ¬Q",
+      "g": "f",
+      "w": "r26",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "g": "f",
+      "w": "r27",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬P ∨ Q",
+      "g": "t",
+      "w": "r28",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is true\n¬(P ∧ Q)",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nP ∧ Q",
+      "g": "t",
+      "w": "r30",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n¬(P → Q)",
+      "g": "f",
+      "w": "r31",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is true\n(P ∨ Q) ∧ ¬Q",
+      "g": "f",
+      "w": "r32",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\nP ∨ (P ∧ Q)",
+      "g": "f",
+      "w": "r33",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is true\nP ∨ ¬P",
+      "g": "t",
+      "w": "r34",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is true\nQ ∧ ¬Q",
+      "g": "f",
+      "w": "r35",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\nP → ¬Q",
+      "g": "t",
+      "w": "r36",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n¬Q → ¬P",
+      "g": "f",
+      "w": "r37",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is false\nP → Q",
+      "g": "f",
+      "w": "r38",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is true\n(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "g": "t",
+      "w": "r39",
+      "e": {
+       "f": "taken-for-false"
+      }
+     },
+     {
+      "t": "P is false, Q is false\nP ∧ ¬Q",
+      "g": "f",
+      "w": "r40",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\n(P → Q) ∧ P",
+      "g": "f",
+      "w": "r41",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is true\n¬P ∨ ¬Q",
+      "g": "f",
+      "w": "r42",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is true, Q is false\n¬P ∨ Q",
+      "g": "f",
+      "w": "r43",
+      "e": {
+       "t": "taken-for-true"
+      }
+     },
+     {
+      "t": "P is false, Q is false\nP ∨ Q",
+      "g": "f",
+      "w": "r44",
+      "e": {
+       "t": "taken-for-true"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-column",
+   "can": "column",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P ∧ Q",
+      "a": "T F F F",
+      "no": {
+       "T T T F": "mixes-and-with-or",
+       "T F T T": "turns-the-arrow",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "P ∨ Q",
+      "a": "T T T F",
+      "no": {
+       "T F F F": "mixes-and-with-or",
+       "T F T T": "turns-the-arrow",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "P → Q",
+      "a": "T F T T",
+      "no": {
+       "T T F T": "turns-the-arrow",
+       "T F F F": "mixes-and-with-or",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Q → P",
+      "a": "T T F T",
+      "no": {
+       "T F T T": "turns-the-arrow",
+       "T F F F": "mixes-and-with-or",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "¬P ∧ Q",
+      "a": "F F T F",
+      "no": {
+       "T F T T": "mixes-and-with-or",
+       "T F F F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P ∧ ¬Q",
+      "a": "F T F F",
+      "no": {
+       "T T F T": "mixes-and-with-or",
+       "T F F F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "¬P ∧ ¬Q",
+      "a": "F F F T",
+      "no": {
+       "F T T T": "mixes-and-with-or",
+       "T F F F": "forgets-the-not",
+       "F T F F": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "¬P ∨ Q",
+      "a": "T F T T",
+      "no": {
+       "F F T F": "mixes-and-with-or",
+       "T T T F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "P ∨ ¬Q",
+      "a": "T T F T",
+      "no": {
+       "F T F F": "mixes-and-with-or",
+       "T T T F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "¬P ∨ ¬Q",
+      "a": "F T T T",
+      "no": {
+       "F F F T": "mixes-and-with-or",
+       "T T T F": "forgets-the-not",
+       "T T F T": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "¬(P ∧ Q)",
+      "a": "F T T T",
+      "no": {
+       "F F F T": "mixes-and-with-or",
+       "F F T F": "not-for-the-whole",
+       "T F F F": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "¬(P ∨ Q)",
+      "a": "F F F T",
+      "no": {
+       "F T T T": "mixes-and-with-or",
+       "T F T T": "not-for-the-whole",
+       "T T T F": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "¬(P → Q)",
+      "a": "F T F F",
+      "no": {
+       "T T T F": "not-for-the-whole",
+       "T F T T": "forgets-the-not",
+       "F T T T": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P → ¬Q",
+      "a": "F T T T",
+      "no": {
+       "T F T T": "forgets-the-not",
+       "T T T F": "turns-the-arrow",
+       "F T F F": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "¬P → Q",
+      "a": "T T T F",
+      "no": {
+       "T F T T": "forgets-the-not",
+       "F T T T": "turns-the-arrow",
+       "F F T F": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "¬Q → ¬P",
+      "a": "T F T T",
+      "no": {
+       "T T F T": "forgets-the-not",
+       "F F F T": "mixes-and-with-or",
+       "F T T T": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "¬P → ¬Q",
+      "a": "T T F T",
+      "no": {
+       "T F T T": "forgets-the-not",
+       "F F F T": "mixes-and-with-or",
+       "F T T T": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "P ∧ (P ∨ Q)",
+      "a": "T T F F",
+      "no": {
+       "F T F T": "stops-at-a-letter",
+       "T F T F": "stops-at-a-letter",
+       "F F T T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "P ∨ (P ∧ Q)",
+      "a": "T T F F",
+      "no": {
+       "F T F T": "stops-at-a-letter",
+       "T F T F": "stops-at-a-letter",
+       "F F T T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(P ∨ Q) ∧ ¬Q",
+      "a": "F T F F",
+      "no": {
+       "T T F T": "mixes-and-with-or",
+       "T F T F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "(P ∧ Q) ∨ ¬P",
+      "a": "T F T T",
+      "no": {
+       "F F T F": "mixes-and-with-or",
+       "T T F F": "forgets-the-not",
+       "F T F T": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(P → Q) ∧ P",
+      "a": "T F F F",
+      "no": {
+       "T T T T": "mixes-and-with-or",
+       "F T F T": "stops-at-a-letter",
+       "T F T F": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "a": "F T T F",
+      "no": {
+       "T F F T": "mixes-and-with-or",
+       "F F T F": "not-for-the-whole",
+       "T F F F": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "P → Q",
+      "a": "¬P ∨ Q",
+      "no": {
+       "¬P ∧ Q": "mixes-and-with-or",
+       "P ∨ Q": "forgets-the-not",
+       "Q → P": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "¬(P ∧ Q)",
+      "a": "¬P ∨ ¬Q",
+      "no": {
+       "¬P ∧ ¬Q": "mixes-and-with-or",
+       "P ∨ Q": "forgets-the-not",
+       "P ∨ ¬Q": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "¬(P ∨ Q)",
+      "a": "¬P ∧ ¬Q",
+      "no": {
+       "¬P ∨ ¬Q": "mixes-and-with-or",
+       "P ∧ Q": "forgets-the-not",
+       "P ∧ ¬Q": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "P ∧ ¬Q",
+      "a": "¬(P → Q)",
+      "no": {
+       "¬P → Q": "not-for-the-whole",
+       "P → Q": "forgets-the-not",
+       "¬(P ∧ Q)": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "P ∨ Q",
+      "a": "¬P → Q",
+      "no": {
+       "P → Q": "forgets-the-not",
+       "Q → ¬P": "turns-the-arrow",
+       "¬P ∧ Q": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Q → P",
+      "a": "P ∨ ¬Q",
+      "no": {
+       "P ∧ ¬Q": "mixes-and-with-or",
+       "P ∨ Q": "forgets-the-not",
+       "P → Q": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "P → ¬Q",
+      "a": "¬P ∨ ¬Q",
+      "no": {
+       "¬P ∧ ¬Q": "mixes-and-with-or",
+       "P ∨ Q": "forgets-the-not",
+       "P ∨ ¬Q": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "P ∨ (P ∧ Q)",
+      "a": "P",
+      "no": {
+       "P ∧ Q": "mixes-and-with-or",
+       "Q": "stops-at-a-letter",
+       "P ∨ Q": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "F F T F",
+      "a": "¬P ∧ Q",
+      "no": {
+       "¬P ∨ Q": "mixes-and-with-or",
+       "P ∧ Q": "forgets-the-not",
+       "Q": "stops-at-a-letter"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "F T T F",
+      "a": "(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "no": {
+       "(P ∧ Q) ∨ ¬(P ∨ Q)": "mixes-and-with-or",
+       "(P ∨ Q) ∧ ¬P ∧ Q": "not-for-the-whole",
+       "(P ∨ Q) ∧ (P ∧ Q)": "forgets-the-not"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-a-table",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "P: Ada comes. Q: Ben comes.",
+      "x": "P ∧ ¬Q",
+      "c": "F T F F",
+      "w": "Ada comes and Ben does not"
+     },
+     {
+      "p": "P: the lamp is on. Q: the door is open.",
+      "x": "¬(P ∨ Q)",
+      "c": "F F F T",
+      "w": "neither: the lamp is off and the door is shut"
+     },
+     {
+      "p": "P: it rains. Q: we stay in.",
+      "x": "¬P ∨ Q",
+      "c": "T F T T",
+      "w": "it does not rain, or we stay in; the same column as “if it rains, we stay in”"
+     },
+     {
+      "p": "P: the soup is hot. Q: the bread is fresh.",
+      "x": "¬(P ∧ Q)",
+      "c": "F T T T",
+      "w": "not both: at least one of them is missing"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "{p}\nthe expression: {x}",
+   "ask": "draw a table with four rows; write P and Q down in the order TT, TF, FT, FF | give each step a column of its own: each “not,” each pair of parentheses, last the whole | fill in column after column, not row after row | compare your last column from top to bottom: {c} | read the rows with a T aloud as sentences; what does the expression say, in one plain sentence? | compare: {w} | find another expression with the same last column, or one with the opposite one",
+   "watch": [
+    {
+     "see": "you have only three rows",
+     "means": "the case in which both are false is the one that gets lost",
+     "next": "count: two letters, 2 times 2 rows"
+    },
+    {
+     "see": "you fill in the last column at once",
+     "means": "with short expressions that works",
+     "next": "with a “not” before parentheses it goes wrong easily; make the extra column"
+    },
+    {
+     "see": "one row differs",
+     "means": "go back to the first column in which it differs",
+     "next": "say the rule for this sign aloud"
+    },
+    {
+     "see": "your sentence sounds different from the one given",
+     "means": "there are many ways to say it",
+     "next": "test it: is it true in just the same rows?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "repair-a-table",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "P ∨ Q",
+      "c": "F T T F",
+      "k": "row 1: “or” is not “only one of them”; both true is true",
+      "y": "“tea or milk,” and somebody takes both"
+     },
+     {
+      "x": "P → Q",
+      "c": "T F F T",
+      "k": "row 3: a false if-part breaks nothing",
+      "y": "“if it snows, I will bake”; no snow, and she bakes"
+     },
+     {
+      "x": "¬(P ∧ Q)",
+      "c": "F F T T",
+      "k": "row 2: P ∧ Q is false there, so “not” makes it true",
+      "y": "“not both of them came”; only Ada came"
+     },
+     {
+      "x": "¬P ∧ ¬Q",
+      "c": "F F T T",
+      "k": "row 3: ¬Q is false there, and “and” needs both",
+      "y": "“neither came”; but Ben was there"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody has worked out {x} for the rows TT, TF, FT, FF\nand has written from top to bottom: {c}",
+   "ask": "work it out for yourself, with a column for each step | one row is wrong; which one? | compare: {k} | what did the person think? write the thought in one sentence | explain the right value with a small scene, for example: {y} | now make up a table with one mistake that people really make, and give it to a partner, or look for it yourself tomorrow",
+   "watch": [
+    {
+     "see": "you find two wrong rows",
+     "means": "exactly one is wrong here",
+     "next": "check your own steps in the other one"
+    },
+    {
+     "see": "you know the right value but not the thought behind the mistake",
+     "means": "most mistakes have a sense of their own",
+     "next": "ask: which daily meaning of or, if or not has slipped in?"
+    },
+    {
+     "see": "your scene fits another row",
+     "means": "write above it who is true and who is false",
+     "next": "P true or false? Q true or false?"
+    },
+    {
+     "see": "your own mistake is just a slip of the pen",
+     "means": "that is hard to find, and nothing is learned from it",
+     "next": "take one that comes from daily talk"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why a false if-part counts as true": "conditional-statements-formal",
+  "the four sentences made from one if-sentence": "converse-inverse-contrapositive-intro",
+  "letters for sentences": "variables-in-logic"
+ },
+ "sources": [
+  "plain reasoning; every table computed by script"
+ ],
+ "lines": {
+  "g1.r1": "The if-part Q is true, and so is P. So the whole is true.",
+  "g1.r2": "¬P is false. The if-part ¬P is false. Then the arrow is true, whatever comes after it.",
+  "g1.r3": "P ∨ Q is true. “Not” turns that round, so the whole is false.",
+  "g1.r4": "¬Q is true and ¬P is true. The if-part ¬Q is true, and so is ¬P. So the whole is true.",
+  "g1.r5": "¬P is true and ¬Q is true. The if-part ¬P is true, and so is ¬Q. So the whole is true.",
+  "g1.r6": "¬Q is false. Both parts of the “or” are false, so the whole is false.",
+  "g1.r7": "¬P is true and ¬Q is true. One true part is enough for “or,” and here both are true. So the whole is true.",
+  "g1.r8": "The if-part P is false. Then the arrow is true, whatever comes after it.",
+  "g1.r9": "One true part is enough for “or,” and here both are true. So the whole is true.",
+  "g1.r10": "P ∨ Q is false. “Not” turns that round, so the whole is true.",
+  "g1.r11": "P ∨ Q is true. Both parts of the “and” are true, so the whole is true.",
+  "g1.r12": "P ∨ Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+  "g1.r13": "P ∧ Q is false. “Not” turns that round, so the whole is true.",
+  "g1.r14": "¬Q is true. Both parts of the “and” are true, so the whole is true.",
+  "g1.r15": "Both parts of the “and” are false, so the whole is false.",
+  "g1.r16": "P ∧ Q is false and ¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+  "g1.r17": "P → Q is true. Both parts of the “and” are true, so the whole is true.",
+  "g1.r18": "P ∧ Q is false and ¬P is false. Both parts of the “or” are false, so the whole is false.",
+  "g1.r19": "¬Q is false. One true part is enough for “or,” and P is true. So the whole is true.",
+  "g1.r20": "¬P is true. “And” needs two true parts, and Q is false. So the whole is false.",
+  "g1.r21": "¬P is false and ¬Q is true. “And” needs two true parts, and ¬P is false. So the whole is false.",
+  "g1.r22": "P ∧ Q is true. One true part is enough for “or,” and here both are true. So the whole is true.",
+  "g1.r23": "P → Q is false. “Not” turns that round, so the whole is true.",
+  "g1.r24": "¬P is true. Both parts of the “and” are true, so the whole is true.",
+  "g1.r25": "¬Q is false. The if-part P is true, but ¬Q is false. That is the one false case of the arrow.",
+  "g1.r26": "¬P is true and ¬Q is false. The if-part ¬P is true, but ¬Q is false. That is the one false case of the arrow.",
+  "g1.r27": "P ∨ Q is false, P ∧ Q is false and ¬(P ∧ Q) is true. “And” needs two true parts, and P ∨ Q is false. So the whole is false.",
+  "g1.r28": "¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+  "g1.r29": "P ∧ Q is true. “Not” turns that round, so the whole is false.",
+  "g1.r30": "Both parts of the “and” are true, so the whole is true.",
+  "g1.r31": "P → Q is true. “Not” turns that round, so the whole is false.",
+  "g1.r32": "P ∨ Q is true and ¬Q is false. “And” needs two true parts, and ¬Q is false. So the whole is false.",
+  "g1.r33": "P ∧ Q is false. Both parts of the “or” are false, so the whole is false.",
+  "g1.r34": "¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+  "g1.r35": "¬Q is false. “And” needs two true parts, and ¬Q is false. So the whole is false.",
+  "g1.r36": "¬Q is true. The if-part P is false. Then the arrow is true, whatever comes after it.",
+  "g1.r37": "¬Q is true and ¬P is false. The if-part ¬Q is true, but ¬P is false. That is the one false case of the arrow.",
+  "g1.r38": "The if-part P is true, but Q is false. That is the one false case of the arrow.",
+  "g1.r39": "P ∨ Q is true, P ∧ Q is false and ¬(P ∧ Q) is true. Both parts of the “and” are true, so the whole is true.",
+  "g1.r40": "¬Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+  "g1.r41": "P → Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+  "g1.r42": "¬P is false and ¬Q is false. Both parts of the “or” are false, so the whole is false.",
+  "g1.r43": "¬P is false. Both parts of the “or” are false, so the whole is false.",
+  "g1.r44": "Both parts of the “or” are false, so the whole is false.",
+  "g1": "What comes out in this row?",
+  "g1.t": "true",
+  "g1.f": "false",
+  "g2.i1": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i1.why": "It is true only in the row TT.",
+  "g2.i2": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i2.why": "It is false only in the row FF.",
+  "g2.i3": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i3.why": "It is false only in the row TF.",
+  "g2.i4": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i4.why": "It is false only in the row FT.",
+  "g2.i5": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i5.why": "It is true only in the row FT.",
+  "g2.i6": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i6.why": "It is true only in the row TF.",
+  "g2.i7": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i7.why": "It is true only in the row FF.",
+  "g2.i8": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i8.why": "It is false only in the row TF.",
+  "g2.i9": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i9.why": "It is false only in the row FT.",
+  "g2.i10": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i10.why": "It is false only in the row TT.",
+  "g2.i11": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i11.why": "It is false only in the row TT.",
+  "g2.i12": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i12.why": "It is true only in the row FF.",
+  "g2.i13": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i13.why": "It is true only in the row TF.",
+  "g2.i14": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i14.why": "It is false only in the row TT.",
+  "g2.i15": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i15.why": "It is false only in the row FF.",
+  "g2.i16": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i16.why": "It is false only in the row TF.",
+  "g2.i17": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i17.why": "It is false only in the row FT.",
+  "g2.i18": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i18.why": "It is true only in the rows TT and TF.",
+  "g2.i19": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i19.why": "It is true only in the rows TT and TF.",
+  "g2.i20": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i20.why": "It is true only in the row TF.",
+  "g2.i21": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i21.why": "It is false only in the row TF.",
+  "g2.i22": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i22.why": "It is true only in the row TT.",
+  "g2.i23": "P and Q run through TT, TF, FT, FF, in this order. Which last column does the expression have?",
+  "g2.i23.why": "It is true only in the rows TF and FT.",
+  "g2.i24": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i24.why": "Both give T F T T. So they are equivalent, and one can stand for the other.",
+  "g2.i25": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i25.why": "Both give F T T T. So they are equivalent, and one can stand for the other.",
+  "g2.i26": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i26.why": "Both give F F F T. So they are equivalent, and one can stand for the other.",
+  "g2.i27": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i27.why": "Both give F T F F. So they are equivalent, and one can stand for the other.",
+  "g2.i28": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i28.why": "Both give T T T F. So they are equivalent, and one can stand for the other.",
+  "g2.i29": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i29.why": "Both give T T F T. So they are equivalent, and one can stand for the other.",
+  "g2.i30": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i30.why": "Both give F T T T. So they are equivalent, and one can stand for the other.",
+  "g2.i31": "Which expression has the same last column as this one, in all four rows?",
+  "g2.i31.why": "Both give T T F F. So they are equivalent, and one can stand for the other.",
+  "g2.i32": "Rows in the order TT, TF, FT, FF. Which expression has this column?",
+  "g2.i32.why": "It is true in one row only: P false and Q true.",
+  "g2.i33": "Rows in the order TT, TF, FT, FF. Which expression has this column?",
+  "g2.i33.why": "It is true when just one of the two is true: the “or” of “soup or salad.”"
+ }
+}

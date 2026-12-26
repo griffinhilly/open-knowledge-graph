@@ -22,62 +22,86 @@ status: validated
 # Cause and Effect Writing
 
 ## Core Idea
-Cause-and-effect writing argues that specific events, conditions, or decisions produce particular outcomes, requiring the writer to establish not just that events co-occur but that a genuine causal mechanism connects them. Writers may focus on causes (what produced a known outcome), effects (what resulted from a known event), or both, and must decide whether to present a single dominant cause, multiple contributing causes, or a causal chain where one effect becomes the cause of the next. The genre demands intellectual honesty: acknowledging alternative explanations, distinguishing correlation from causation, and qualifying claims appropriately. Without these moves, cause-and-effect writing degenerates into post hoc reasoning.
+A cause-and-effect text says what brought something about, or what came of it. It has one of three shapes: several causes and one effect, one cause and several effects, or a chain. Choose verbs that fit what you know: “caused,” “helped to” or “may have.” Name the other explanation that your reader will think of, and answer it.
 
 ## How It's Best Learned
-Outline a causal argument as a flowchart before drafting, identifying each link in the chain and the evidence supporting it. Practice writing paragraphs that explicitly address and dismiss an alternative cause, since this move — preemptive rebuttal — is what gives causal arguments their persuasive force. Analyze published cause-and-effect essays to see how writers handle the inherent uncertainty of causal claims through hedging and qualification.
+1. Write your notes in boxes, one fact in each.
+2. Draw arrows for “made” or “helped to make.”
+3. Put a question mark on arrows that you cannot show.
+4. Name the shape: several causes, several effects, or a chain.
+5. Choose the order: by weight, by time, or near causes first and far ones later.
+6. Write one or two sentences for each arrow.
+7. Choose each verb by its arrow. With a question mark, it gets “may” or “probably.”
+8. Add the other explanation and your answer.
+
+If you are stuck, find each “then” and ask, “And did that make it happen?” You can ask yourself or a partner.
 
 ## Common Misconceptions
-- Identifying a cause is straightforward; most real-world outcomes have multiple interacting causes, and isolating one as primary is an argumentative act that requires justification.
-- Chronological order is the only way to organize a cause-and-effect essay; essays can also be organized by importance of causes, or by grouping immediate and remote causes separately.
+- “One effect has one cause.” Most have several; say which you think weighs most, and why.
+- “I have to tell it in the order of time.” You can also go by weight, or begin with the effect and look back.
+- “‘May have’ makes my text weak.” It makes it true, if you do not know more.
+- “‘Then’ is enough to show a cause.” It only shows an order.
+- “The other explanation is best left out.” Your reader has thought of it already.
 
 ## Questions
 
 ```yaml
-- question: "A writer observes that cities with more coffee shops also have higher rates of tech startup formation, and concludes that coffee shops cause entrepreneurship. What is the primary logical problem?"
+- question: "Which plan fits this text? “The gutter broke. Water ran down the wall, the wall grew damp, and the damp ruined the books.”"
   type: multiple-choice
   options:
-    - "The argument uses a causal chain structure when it should focus on a single cause"
-    - "The argument commits the post hoc fallacy by assuming precedence implies causation"
-    - "The argument confuses correlation with causation — both may result from a third factor like urban density or educated population"
-    - "The evidence is anecdotal and should use statistics instead"
+    - "several causes, one effect"
+    - "one cause, several effects"
+    - "a chain of effects"
+    - "only an order in time"
   answer: 2
-  explanation: "Two things frequently appearing together does not mean one causes the other. Both coffee shops and startups may be effects of a third cause — dense urban environments, high-income neighborhoods, proximity to universities — rather than one producing the other. A genuine causal argument must establish the mechanism: how exactly does coffee shop presence produce entrepreneurship? Without that, the association is correlation only. (Post hoc fallacy specifically involves temporal sequence — A before B — which is not the issue here.)"
+  explanation: "Each step brings on the next: gutter, water, damp, books. If the effects stood side by side, taking one away would not touch the others."
 
-- question: "A cause-and-effect essay argues that social media caused declining teen mental health. Which move is most essential to making the argument rigorous rather than superficial?"
+- question: "Notes: The mill closed in March. In June the inn closed. Nobody has said why. Which sentence fits?"
   type: multiple-choice
   options:
-    - "Providing a detailed history of social media platform development"
-    - "Acknowledging competing explanations (economic stress, sleep deprivation, academic pressure) and explaining why social media is the more powerful or primary cause"
-    - "Using the strongest available correlation data between social media use and mental health outcomes"
-    - "Organizing causes from least to most significant to build toward the thesis"
+    - "The closing of the mill ruined the inn"
+    - "The inn closed three months after the mill"
+    - "The mill and the inn had the same owner"
+    - "The inn closed because its guests were mill workers"
   answer: 1
-  explanation: "Correlation data supports the argument but doesn't establish causation. The most important move in a rigorous causal essay is preemptive rebuttal of alternative causes. If you don't engage competing explanations, readers are left with multiple plausible accounts and no reason to accept yours over theirs. Addressing alternatives and explaining why your account is more complete or more powerful is what converts a correlational observation into a genuine causal argument."
+  explanation: "The notes give an order in time and nothing more. The other sentences add a cause or a fact that stands nowhere in the notes."
 
-- question: "Establishing that one event consistently preceded another across many cases is sufficient to conclude that the first event caused the second."
+- question: "A text that says “first,” “next” and “then” has shown causes and effects."
   type: true-false
   answer: false
-  explanation: "Consistent temporal sequence strengthens a causal hypothesis but does not establish causation. The post hoc fallacy ('after this, therefore because of this') lies in assuming that precedence equals causation. Night consistently precedes day, but night doesn't cause day. What converts sequence into a genuine causal argument is identifying the mechanism — how and why A produces B — and ruling out plausible alternatives. Sequence is evidence; it is not proof of causation."
+  explanation: "These words give an order in time. For a cause you need an arrow: one thing made the next one happen, and you can say how you know."
 
-- question: "Using hedging language like 'contributed to' or 'was a significant factor in' weakens a cause-and-effect argument by signaling lack of confidence."
+- question: "“Helped to cause” can be a better choice than “caused.”"
   type: true-false
-  answer: false
-  explanation: "Hedging language protects the argument from overreach — it does not signal weakness; it signals intellectual honesty. Most real-world outcomes have multiple interacting causes. A claim that one factor was 'the sole cause' is easily refuted by naming any other contributing factor. A qualified claim that names your factor as significant while acknowledging others is more defensible. Appropriate hedging insulates the argument from the post hoc fallacy and from charges of naivety about causal complexity."
+  answer: true
+  explanation: "If several things worked together, “helped to cause” is simply right. “Caused” would claim more than you know, and the first other cause that a reader names would upset your sentence."
 
-- question: "What is the difference between establishing that two events are correlated and establishing that one caused the other? What additional elements does a causal argument need?"
+- question: "Your claim: “The book sold well because of its new cover.” A reader says: “A teacher praised it on the radio.” What do you have to find out, and what could you write?"
   type: short-answer
-  answer: "Correlation shows that two things tend to co-occur or move together — it establishes a pattern but not a mechanism. A causal argument additionally requires: (1) a plausible mechanism explaining how A produces B, (2) evidence that A preceded B (temporal ordering), and (3) elimination of plausible alternative explanations. Without a mechanism, any correlation might reflect a shared third cause. Without ruling out alternatives, the causal claim is just one hypothesis among many."
-  explanation: "This is the core intellectual challenge of cause-and-effect writing. The genre requires more than noticing a pattern — it requires arguing for a specific causal story over competing ones. This is why preemptive rebuttal of alternatives, combined with explaining the causal mechanism, is what distinguishes a rigorous causal essay from a loose correlation observation."
+  answer: "When the praise came. If it came after the sales had gone up, I can write: “The praise came a month after the jump, so it cannot have started it.”"
+  explanation: "The other explanation deserves a fact, not a “no.” If the praise came first, both may have helped, and then the claim has to say so."
 ```
 
 ## Explainer
 
-Cause-and-effect writing is built on a skill you developed in causal reasoning: distinguishing *correlation* from *causation*. Two things that frequently appear together do not necessarily produce each other. Cause-and-effect writing turns that analytical habit into a rhetorical act — you are not merely observing a pattern but *arguing* that a genuine mechanism connects a cause to an outcome. The essay's job is to make that mechanism visible and persuasive.
+You have checked your causes. Now you want to write so that a reader sees them.
 
-The first structural decision is where to focus: on causes, effects, or the full chain connecting them. If the outcome is known (a school's dropout rate spiked), you analyze what produced it. If the initiating event is known (a new attendance policy was introduced), you trace what followed. The most demanding form is the **causal chain**, where A causes B, which causes C, which causes D — and you must defend each link independently. A chain argument fails if any single link is unconvincing; readers will break off there, skeptical of everything downstream.
+Here is a made-up example. Your notes say: the pond dried up. There was no rain all summer. A farmer pumped water out. The frogs left.
 
-From your essay organization prerequisite, you already know that structure is argumentative. In cause-and-effect writing, the sequence you choose encodes a claim about relative importance. Presenting causes in order of increasing significance tells readers that the final cause is primary. Grouping **immediate causes** (proximate, visible triggers) against **remote causes** (structural, background conditions) gives readers a richer picture of how complex outcomes emerge. Neither organization is neutral — each is a rhetorical choice that shapes how the reader understands the problem.
+Draw boxes and arrows. No rain and pumping both point to the dry pond. The dry pond points to the frogs. So the shape is two causes for one effect, and then one more link.
 
-The most important intellectual move in this genre is preemptive rebuttal of alternative causes. Genuine causal arguments are almost always competing with simpler explanations. If you argue that declining civic trust caused low voter turnout, you must acknowledge the competing claim that candidate quality explains it — and explain why your account is more powerful or more complete. Ignoring alternatives makes the essay seem naive; addressing and dismissing them makes it seem rigorous. Qualification language ("contributed to," "was a significant factor in," "in combination with") is not weakness — it is intellectual honesty that protects your argument from the **post hoc** fallacy, the error of assuming that because one thing preceded another, it caused it.
+How much did the pumping matter? Nobody has measured it. Put a question mark there.
 
-Well-organized cause-and-effect essays establish their causal mechanism early and return to it in the conclusion. The opening explains what you will argue caused (or resulted from) what and why the question matters. The body presents evidence for each causal link while countering alternatives. The conclusion synthesizes the chain, often noting what the causal analysis implies about how to respond — prevention, intervention, or further inquiry. The essay's persuasiveness depends not just on the evidence but on the clarity and honesty of the causal reasoning throughout.
+Now choose an order. You can go by weight, with the larger cause first. No rain comes first, since other ponds without a pump dried up too.
+
+Then write:
+“Two things dried up our pond. The main one was the weather: it did not rain from June to August, and ponds without a pump dried up as well. The pump may have made it worse. When the water was gone, the frogs left.”
+
+Look at the verbs. “Dried up” is shown. “May have made it worse” has the question mark. “When … was gone” gives the link.
+
+Deal with the other explanation too:
+“One could think that herons drove the frogs away. But they stayed as long as there was water.”
+
+There are three shapes to remember. Several causes lead to one effect. One cause leads to several effects. Or the causes form a chain, in which each link needs its own ground.
+
+A list with “then” and “then” is a story. Arrows from causes to effects make it a cause-and-effect text.

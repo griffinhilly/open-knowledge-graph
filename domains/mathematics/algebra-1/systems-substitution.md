@@ -21,61 +21,82 @@ status: validated
 # Systems of Equations — Substitution Method
 
 ## Core Idea
-The substitution method solves a system by isolating one variable in one equation and substituting that expression into the other equation. For the system y = 2x + 1 and 3x + y = 11, substitute the first equation into the second: 3x + (2x + 1) = 11, which gives 5x + 1 = 11, so x = 2, then y = 5. Substitution works best when one variable is already isolated or has a coefficient of 1. It always gives an exact answer, unlike graphing. This method is also the algebraic foundation for solving systems involving nonlinear equations.
+The substitution method puts what one letter equals into the other equation. With y = 2x + 1 and 3x + y = 11, you get 3x + (2x + 1) = 11, so x = 2 and y = 5. It is short when a letter stands alone or has 1 or −1 in front. Put the whole expression in, with parentheses. Then find both letters and test the pair in both equations.
 
 ## How It's Best Learned
-Start with systems where one variable is already solved for (y = ... or x = ...). Then practice solving for a variable before substituting. Emphasize substituting the entire expression (with parentheses). Check the solution in both original equations. Show that the no-solution and infinitely-many-solutions cases produce contradictions and identities, respectively.
+1. Solve y = 3x and x + y = 20: x + 3x = 20, so x = 5 and y = 15.
+2. Solve y = x − 4 and 5x − y = 12: 5x − (x − 4) = 12, then 4x + 4 = 12, x = 2 and y = −2.
+3. Free a letter first. With 3x + y = 7 and 2x − 5y = 16, y = 7 − 3x. Then 2x − 35 + 15x = 16, so 17x = 51, x = 3 and y = −2.
+4. When both start with y =, set the right sides equal.
+5. Look at y = 2x + 3 with 4x − 2y = 1. You get −6 = 1: no solution. With 4x − 2y = −6 it is always true.
+6. Test each pair in both equations.
+
+If you are stuck, write ( ) in place of the letter, then fill it.
 
 ## Common Misconceptions
-- Substituting into the same equation instead of the other equation.
-- Forgetting parentheses when substituting (e.g., substituting 2x + 1 for y in 3 − y gives 3 − 2x + 1 instead of 3 − (2x + 1)).
-- Solving for only one variable and forgetting to find the other.
+- “y = x − 4, so 5x − y = 5x − x − 4.” Use parentheses: 5x − (x − 4) = 5x − x + 4.
+- “I put it into the equation it came from.” That gives only 0 = 0, so use the other one.
+- “x = 2, finished.” Find y too.
+- “3 = 8 means x = 3, y = 8.” No pair fits, so there is no solution.
+- “6 = 6 means (6, 6).” Every point of the line fits.
+- “I must free y.” Free the letter that is easiest.
 
 ## Questions
 
 ```yaml
-- question: "Given the system y = 3x − 2 and 2x + y = 13, which step correctly begins the substitution process?"
+- question: "y = 3x − 2 and 5x − y = 8. What do you get when you put the first into the second?"
   type: multiple-choice
-  options:
-    - "Add the two equations together to eliminate y"
-    - "Substitute 3x − 2 in place of y in the second equation: 2x + (3x − 2) = 13"
-    - "Substitute 3x − 2 in place of y in the first equation: (3x − 2) = 3x − 2"
-    - "Solve the second equation for x first before doing anything else"
-  answer: 1
-  explanation: "Since the first equation already isolates y, we use it to replace y in the OTHER equation. Substituting into the same equation (Option C) just gives a tautology and makes no progress. Option A describes elimination, a different method. The whole point of substitution is to reduce the two-equation system to one equation in one unknown: 2x + (3x − 2) = 13 can be solved directly."
+  options: ["5x − 3x − 2 = 8", "5(3x − 2) − y = 8", "5x − (3x − 2) = 8", "3x − 2 = 3x − 2"]
+  answer: 2
+  explanation: "All of 3x − 2 replaces y. Then 5x − 3x + 2 = 8, x = 3 and y = 7. Without parentheses the 2 has the wrong sign."
 
-- question: "A student isolates x from x − y = 3 to get x = y + 3, then substitutes into 2x + y = 9. They write: 2y + 3 + y = 9. What error did they make?"
+- question: "You put one equation into the other and get 5 = 5. What does it mean?"
   type: multiple-choice
-  options:
-    - "They should have substituted into the first equation, not the second"
-    - "They forgot to multiply y + 3 by 2 — it should be 2(y + 3) + y = 9"
-    - "They should have isolated y instead of x"
-    - "They made no error — 2y + 3 + y = 9 is correct"
+  options: ["The solution is the pair (5, 5).", "Both equations give the same line.", "The two lines are parallel.", "One of the steps must be wrong."]
   answer: 1
-  explanation: "When substituting x = y + 3 into 2x + y = 9, the entire expression (y + 3) replaces x, but the coefficient 2 applies to the whole expression: 2(y + 3) + y = 9, giving 2y + 6 + y = 9. Writing 2y + 3 + y treats the 2 as applying only to y but not the constant +3. This missing-parentheses error is the most common mistake in substitution and produces an incorrect value for y that will fail the check step."
+  explanation: "The line is always true, so every point of the line fits both. A false line such as 0 = 5 would mean parallel lines."
 
-- question: "After substituting and simplifying, a student gets the equation 0 = 5. This means the system has infinitely many solutions."
+- question: "y = 7 − 2x in 4x − 3y = 1 gives 4x − 21 − 6x = 1."
   type: true-false
   answer: false
-  explanation: "A false statement like 0 = 5 means the system has NO solution — the two lines are parallel and never intersect. Infinitely many solutions occur when substitution produces a true identity like 0 = 0, meaning the two equations describe the same line. Both cases arise when all variables cancel, but the truth value of the resulting constant equation distinguishes them: false constant = no solution, true constant = infinitely many solutions."
+  explanation: "−3 · (−2x) is +6x, so it is 4x − 21 + 6x = 1. Then x = 2.2 and y = 2.6."
 
-- question: "The substitution method always produces an exact answer, unlike the graphing method."
+- question: "After you have found x, you still need y, and the pair must fit both equations."
   type: true-false
   answer: true
-  explanation: "Graphing finds the intersection visually, requiring you to read coordinates off a drawn grid — a process prone to estimation error, especially for non-integer solutions. Substitution is an algebraic process that produces exact rational (or irrational) values without any visual approximation. This is one of the main advantages of substitution over graphing, and why graphing is best used to understand the concept and check reasonableness rather than as a primary solving method."
+  explanation: "A solution is a point. Put x into the solved equation, then test the pair in the other."
 
-- question: "Explain why substituting an expression for a variable requires parentheses, using a specific example to show what goes wrong without them."
+- question: "Why do you put the expression into the other equation and not back into the same one?"
   type: short-answer
-  answer: "When you substitute an expression like (x + 1) for y in an equation like 3 − y, the expression takes the place of the variable and the operation applies to the whole thing. With parentheses: 3 − (x + 1) = 3 − x − 1 = 2 − x. Without parentheses: 3 − x + 1 = 4 − x — a different expression. The subtraction distributes across all terms inside the parentheses, but without parentheses, only the first term gets the sign, silently dropping the sign change on all remaining terms."
-  explanation: "This is the most mechanical but consequential step in substitution. The variable y has operations applied to it as a single unit; when you replace y with a multi-term expression, those operations apply to the whole expression. Parentheses are the notation that enforces this. Without them, only the leading term gets the operation, producing answers that cannot be verified when checked in both original equations — which is why the check step catches this error."
+  answer: "The same equation only says that the expression equals itself, so you get 0 = 0 for every x. The other equation brings the second condition."
+  explanation: "The solution must fit both equations, so you must use both."
 ```
 
 ## Explainer
 
-From graphing systems, you know that the solution to a system of two equations is the point where both lines intersect — a pair (x, y) that makes both equations true simultaneously. Graphing shows you where that point is, but reading coordinates off a graph is imprecise. Substitution is the algebraic method that finds the exact answer. The core idea is simple: if you know that y equals some expression in x, then wherever y appears in the other equation, you can replace it with that expression. Now you have one equation in one unknown, which you already know how to solve.
+Say you know that y = 2x + 1. Then y and 2x + 1 are the same number. So one may stand in for the other. That is substitution.
 
-Here is the process in full. Given the system y = 2x + 1 and 3x + y = 11: the first equation already tells you what y is. Substitute 2x + 1 in place of y in the second equation: 3x + (2x + 1) = 11. Combine like terms: 5x + 1 = 11. Solve: x = 2. Now substitute back into either equation to find y: y = 2(2) + 1 = 5. The solution is (2, 5). You should always check by plugging (2, 5) into both original equations to confirm. Substitution converts a two-variable problem into a one-variable problem by using one equation to "express" one variable in terms of the other.
+The steps go like this.
+1. Free one letter, if none stands alone yet.
+2. Put what it equals into the other equation, with parentheses.
+3. Solve for the letter that is left.
+4. Go back and find the second letter.
+5. Test the pair in both equations.
 
-When neither equation starts with a variable isolated, you isolate one yourself before substituting. From 2x + y = 7 and x − y = 2, solving the second for x gives x = y + 2. Substitute into the first: 2(y + 2) + y = 7, so 2y + 4 + y = 7, giving y = 1, then x = 3. Notice the parentheses around (y + 2): this is where the most common error occurs. When you substitute an entire expression for a variable, the expression takes the place of the variable — including any coefficient or operation applied to that variable. Treating it as a single unit with parentheses prevents sign errors.
+Here is a full example: x + 2y = 4 and 3x − 4y = 22.
 
-Sometimes the system has no solution or infinitely many solutions, and substitution reveals this algebraically rather than visually. If you substitute and all the variables cancel to produce a false statement like 0 = 7, the lines are parallel — no solution. If you get a true identity like 0 = 0, the equations are the same line in disguise — infinitely many solutions. This is more reliable than squinting at a graph to determine whether lines are parallel. Substitution is also the method you'll use for nonlinear systems later, where one equation might be a parabola and graphing becomes far less useful as a primary method.
+x is easy to free: x = 4 − 2y.
+Put it into the other equation: 3(4 − 2y) − 4y = 22.
+Then 12 − 6y − 4y = 22.
+So −10y = 10, and y = −1.
+Go back: x = 4 − 2 · (−1) = 6.
+
+Check in both: 6 + 2 · (−1) = 4, and 3 · 6 − 4 · (−1) = 22. Both fit.
+
+Which letter should you free? Pick one that stands with 1 or −1. Then no fractions appear.
+
+The main trap is the parentheses. A minus or a number in front of them reaches every term inside.
+
+Sometimes the letters vanish. A false line, such as 0 = 5, means the lines are parallel. A true line, such as 0 = 0, means both equations give one and the same line.
+
+When two terms are opposite, such as 4y and −4y, adding the two equations is shorter than substituting.

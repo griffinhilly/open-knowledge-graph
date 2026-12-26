@@ -20,61 +20,92 @@ status: validated
 # Surface Area of Pyramids and Cones
 
 ## Core Idea
-A pyramid has a polygon base and triangular lateral faces meeting at an apex. Its surface area is the base area plus the lateral area. For a regular pyramid, the lateral area is (1/2) * perimeter * slant height. A cone is the circular analog: SA = pi*r^2 + pi*r*l, where l is the slant height. The slant height, vertical height, and radius form a right triangle (related by the Pythagorean theorem).
+A pyramid has one base and triangles that meet in a tip. A cone has a circle and one curved side. Surface area is the base plus the sides. A square pyramid with side s has s² + 4 × (s × l ÷ 2). A cone has πr² + πrl. Here l is the slant height. It runs down the outside and is longer than the height h inside.
 
 ## How It's Best Learned
-Use nets to visualize the lateral surface. For cones, show that the lateral surface unrolls to a sector of a larger circle. Practice computing slant height from height and radius using the Pythagorean theorem. Work problems in both directions: given surface area, find missing dimensions.
+1. Draw a net: a square with four triangles on its sides.
+2. Mark the slant height l, from the tip to the middle of a side.
+3. If you know only the height h, find l with a right triangle. For a cone, l² = h² + r². For a square base, use half a side in place of r.
+4. Add base and sides: with s = 8 and l = 6, it is 64 + 4 × 24 = 160.
+5. A cone with r = 3 and h = 4 has l = 5: 15π plus 9π is 24π, about 75.4 with π ≈ 3.14.
+6. Ask what is really there. A party hat has no bottom.
+
+If you are stuck, ask whether an ant could walk this line straight up a face to the tip. Then it is l.
 
 ## Common Misconceptions
-- Confusing slant height with vertical height.
-- Forgetting to include the base in the total surface area.
-- For cones, using the height instead of the slant height in the lateral area formula.
+- “A cone 4 high has the side π × 3 × 4.” The side needs the slant height, here 5.
+- “The triangles are the whole surface.” Add the base, if it is there.
+- “A triangle is side × slant height.” It is half of that.
+- “For a side of 10, l² = 10² + 12².” From the middle to a side it is only 5, so l = 13.
+- “A cone has 2 × πr², like a can.” A cone has one circle.
 
 ## Questions
 
 ```yaml
-- question: "A cone has vertical height 4 and base radius 3. What is its lateral surface area?"
+- question: "A cone has a radius of 3 cm and a height of 4 cm. How large is its curved side?"
   type: multiple-choice
   options:
-    - "12π — computed using the vertical height in place of the slant height"
-    - "15π — computed using the correct slant height of 5"
-    - "9π — the base area only, omitting the lateral face"
-    - "25π — computed by adding height and radius before multiplying"
-  answer: 1
-  explanation: "The lateral area of a cone is πrl, where l is the slant height, not the vertical height. First compute slant height using the Pythagorean theorem: l² = h² + r² = 16 + 9 = 25, so l = 5. Lateral area = π(3)(5) = 15π. Option A is the most common error — plugging the vertical height (4) directly into the formula without computing slant height first."
-
-- question: "When the lateral surface of a cone is cut along one edge and unrolled flat, what shape results?"
-  type: multiple-choice
-  options:
-    - "A rectangle, because the surface wraps smoothly around a circular base"
-    - "A triangle, because the cone tapers to a point"
-    - "A sector of a circle, with the slant height as its radius"
-    - "A full circle with the base radius as its radius"
+    - "12π square cm"
+    - "24π square cm"
+    - "15π square cm"
+    - "9π square cm"
   answer: 2
-  explanation: "Cutting the lateral surface of a cone along a straight line from apex to base edge and unrolling it produces a flat sector (pie slice) of a larger circle. The radius of that sector is the slant height l, and the arc length of the sector equals the base circumference 2πr. Working out the area of this sector yields the lateral area formula πrl. This 'net' approach is why the formula works."
+  explanation: "The slant height is √(9 + 16) = 5, so π × 3 × 5 = 15π. The number 12π uses the height, 24π adds the circle, and 9π is the circle alone."
 
-- question: "The slant height of a right cone equals its vertical height."
+- question: "The curved side of a cone is cut in a straight line up to the tip and laid flat. What do you see?"
+  type: multiple-choice
+  options:
+    - "a triangle whose height is the height of the cone"
+    - "a circle whose radius is that of the base"
+    - "a rectangle as long as the way around the base"
+    - "a sector whose radius is the slant height"
+  answer: 3
+  explanation: "Every point of the rim is one slant height away from the tip."
+
+- question: "The slant height of a cone can be as long as its height."
   type: true-false
   answer: false
-  explanation: "The vertical height h drops perpendicularly from the apex to the center of the base. The slant height l runs from the apex diagonally to the rim of the base. Together with the radius r, they form a right triangle where l is the hypotenuse: l² = h² + r². Since r > 0 for any real cone, l is always strictly greater than h."
+  explanation: "The slant height is the hypotenuse of a right triangle, and the radius is more than 0."
 
-- question: "The slant height of a cone is always greater than its vertical height."
+- question: "A pyramid on a square with side 8 cm and slant height 6 cm has a surface of 160 square cm."
   type: true-false
   answer: true
-  explanation: "In the right triangle formed by the vertical height h (vertical leg), radius r (horizontal leg), and slant height l (hypotenuse), the hypotenuse is always longer than either leg when both legs are positive. Since any real cone has r > 0, we have l = √(h² + r²) > h. This is why substituting h for l always underestimates the lateral area."
+  explanation: "The base and four triangles give 64 + 4 × 24 = 160."
 
-- question: "Why must you compute slant height before applying the cone or pyramid surface area formula, even when the problem gives you the vertical height?"
+- question: "You know the radius and the height of a cone. Why must you find the slant height before the surface?"
   type: short-answer
-  answer: "The lateral area formulas (πrl for cones, ½Pl for pyramids) come from the area of the actual slanted faces — the surface you would walk on going up the side. The slant height is the distance from apex to base edge measured along that face. Vertical height is perpendicular to the base and lies entirely inside the solid; it never appears on any lateral face. The Pythagorean theorem l² = h² + r² converts the given vertical height and radius into the slant height the formula needs."
-  explanation: "This is the most common error in these problems. Students see h in the problem and plug it into the formula as if it were l. The fix is to treat every problem as two steps: (1) find l using the Pythagorean theorem, (2) substitute l into the area formula. The error is not algebraic — it is conceptual: confusing a height that points straight up with a height that runs up a slanted face."
+  answer: "The curved side lies along the outside, and the slant height tells how long it is there. The height runs inside the cone. The rule l² = h² + r² gives the slant height."
+  explanation: "With h in place of l, the side comes out too small."
 ```
 
 ## Explainer
 
-From your work on prisms, you know the strategy for surface area: imagine cutting the solid apart and flattening it into a **net**, then add up the areas of all the flat pieces. That same strategy applies to pyramids and cones — the only new challenge is figuring out the shapes you get when you unfold the curved or triangular sides.
+How much paper is in a party hat? Cut it open and you will see.
 
-A **pyramid** has a polygon base and triangular lateral faces that meet at a point called the **apex**. When you unfold a regular pyramid (where the base is a regular polygon and the apex sits directly above its center), each lateral face is an isosceles triangle. The height of each triangle is not the vertical height of the pyramid — it is the distance from the apex down to the midpoint of a base edge, measured along the slant face. This is the **slant height**, usually called *l*. The lateral area of the whole pyramid is just the number of triangular faces times (1/2 × base × slant height), which collapses neatly to (1/2) × perimeter × *l*. Total surface area = base area + (1/2) × P × *l*.
+A **pyramid** has one base and triangles that meet in a tip. A **cone** has a circle as its base and one curved side. The **surface area** is the base plus the sides. Each triangle of a pyramid is half of side × slant height.
 
-A **cone** is the smooth, circular analog of a pyramid. Its lateral surface, when cut along one side and unrolled, becomes a flat sector of a circle (like a pie slice). The radius of that sector is the cone's slant height *l*, and the arc length of the sector equals the circumference of the cone's base circle, 2πr. Working out the area of that sector gives the lateral area as π*r*l. Adding the circular base gives: **SA = πr² + πrl**. The formula looks new, but it comes from the same unrolling idea you used for prisms.
+The **slant height**, l, runs from the tip to the middle of a side, along the outside. The **height**, h, goes straight up inside. Together with half a side they make a right triangle.
 
-The critical quantity in both formulas — and the most common source of errors — is the **slant height**. The slant height is not the vertical height *h* of the solid. If you drop a perpendicular from the apex straight down to the base, you get *h*. The slant height runs from the apex diagonally to the edge of the base. These three lengths form a right triangle: *h* (vertical leg), *r* (horizontal leg, from center to base edge), and *l* (hypotenuse). Your Pythagorean theorem prerequisite is what connects them: **l² = h² + r²**. Whenever a problem gives you *h* and *r* but the formula needs *l*, reach for the Pythagorean theorem first.
+**Worked example.** A pyramid stands on a square with side 10 cm and is 12 cm high.
+
+- Half a side is 5.
+- So l² = 5² + 12² = 169, and l = 13.
+- One triangle has 10 × 13 ÷ 2 = 65.
+- Four triangles have 260.
+- The base has 100.
+- The surface is 360 square cm.
+- Check: with 12 in place of 13 you would get 340, which is too small.
+
+Why is the side of a cone πrl?
+
+- Roll the side flat. It becomes a **sector**, a slice of a circle, with radius l.
+- Its arc was the rim of the cone, so it is 2πr long.
+- A sector has half of arc × radius.
+- So it has half of 2πr × l.
+- That is πrl.
+
+A whole cone has πr² + πrl. Take r = 3 and h = 4. Then l = 5, and the surface is 9π + 15π = 24π.
+
+Always count what is there. A party hat has no bottom, so it has only πrl. A roof has no floor, so you add only its triangles. A post that stands on the ground has no face you can paint underneath.
+
+The two heights answer two questions. The slant height tells how long a face is on the outside. The height tells how far the tip is above the base. For a surface you need the slant height. If you only know h, find l first with the right triangle inside.

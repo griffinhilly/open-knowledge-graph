@@ -1,0 +1,191 @@
+{
+ "title": "Comparing two things",
+ "intro": "You are learning to compare two things by the same measure and to say what the comparison shows.",
+ "errors": {
+  "overlooks-the-other-measure": {
+   "means": "Both halves are true and sound alike, so the comparison may seem sound.",
+   "next": "Name the measure of each half in one word. Is it the same word?"
+  },
+  "sees-two-measures-where-there-is-one": {
+   "means": "The words differ, though they measure the same thing.",
+   "next": "Ask what question each half answers. “Cold” and “ninety degrees” both answer “How warm?”"
+  },
+  "overlooks-the-second-side": {
+   "means": "One side is short or stands far away, so you may have missed it.",
+   "next": "Look for the second thing. Is anything said about it?"
+  },
+  "lists-and-stops": {
+   "means": "A list of likenesses and differences is all true, so it can seem enough.",
+   "next": "Ask “So what?” For whom, or for what question, does it matter?"
+  },
+  "goes-beyond-the-table": {
+   "means": "A strong claim, or a side issue, may have drawn you past the facts.",
+   "next": "Point at the line that shows it. Does it bear on the question?"
+  }
+ },
+ "tasks": {
+  "one-measure-or-two": {
+   "title": "One measure or two?",
+   "about": "This checks that you can see whether both sides share a measure."
+  },
+  "so-what": {
+   "title": "So what?",
+   "about": "This checks that you can say what a comparison shows."
+  },
+  "table-first": {
+   "title": "Table first",
+   "materials": "paper, ruler, pencil",
+   "setup": "Compare {a}.\nYour reader: {r}.",
+   "say": "Draw a table with a column for each thing and a row for each measure, such as {m}. Fill every box with something you could check. For an empty box, find out or strike the row. Strike rows that do not matter to this reader. Write your claim: “For this reader …, because …” Write a paragraph using only the rows that are left. Does each sentence hold both things to one measure? Does your claim follow from the boxes?",
+   "watch": [
+    {
+     "see": "If your claim says that both have good and bad sides:",
+     "means": "That fits any two things.",
+     "next": "Put your reader into the sentence: for someone who …"
+    },
+    {
+     "see": "If one column is full and the other nearly empty:",
+     "means": "You may know one side better.",
+     "next": "Find out about the other side before you judge."
+    },
+    {
+     "see": "If every row speaks for the same thing:",
+     "means": "Maybe it is better, or maybe you picked the rows.",
+     "next": "Look for one row where the other wins."
+    },
+    {
+     "see": "If you want to change the claim while writing:",
+     "means": "The boxes are teaching you something.",
+     "next": "Change your first sentence, too."
+    }
+   ]
+  },
+  "nothing-in-common": {
+   "title": "Nothing in common?",
+   "materials": "paper and pencil",
+   "setup": "Two things: {a} and {b}.",
+   "say": "Write five measures that could fit both, such as what they need or who looks after them. Fill in both sides for each. Choose the likeness that surprises you most. Write five or six sentences: the likeness, one example for each side, where the likeness stops, and what it made you see. Give it a title that names the likeness.",
+   "watch": [
+    {
+     "see": "If you find only that both are “important”:",
+     "means": "That fits everything.",
+     "next": "Ask what each of them does all day."
+    },
+    {
+     "see": "If the likeness is a play on words:",
+     "means": "It can be fun.",
+     "next": "See whether something real stands behind the word."
+    },
+    {
+     "see": "If you forget where they differ:",
+     "means": "Then it is praise, not a comparison.",
+     "next": "Add a sentence that begins “But unlike …”"
+    },
+    {
+     "see": "If you like one side better:",
+     "means": "That is fine here.",
+     "next": "Let your reader see why without saying “better.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "measure": "Is this a comparison on one measure? Tap one. Then tap the check mark.",
+  "measure.s": "Both things are held to the same measure.",
+  "measure.t": "Each half answers another question.",
+  "measure.h": "Nothing is said about the second thing.",
+  "measure.s1": "Measure: time.",
+  "measure.t1": "Time on one side, health on the other.",
+  "measure.h1": "The bike never gets its turn.",
+  "measure.t2": "Noise here, money there.",
+  "measure.s2": "Measure: the cost of food.",
+  "measure.h2": "What cats need is not said.",
+  "measure.s3": "Measure: seats.",
+  "measure.h3": "Not a word on the old hall.",
+  "measure.t3": "Sound and place are two questions.",
+  "measure.s4": "Measure: how well one can read.",
+  "measure.t4": "Smell on one side, work on the other.",
+  "measure.h4": "The lamp is only named.",
+  "measure.h5": "The younger brother is missing.",
+  "measure.s5": "Measure: when they get up.",
+  "measure.t5": "An hour and a hobby.",
+  "measure.s6": "Measure: how long it keeps.",
+  "measure.t6": "Weight here, the baker there.",
+  "measure.h6": "White bread gets no word.",
+  "measure.t7": "Length and color.",
+  "measure.h7": "How the book ends is not told.",
+  "measure.s7": "Measure: the ending.",
+  "measure.s8": "Both halves measure warmth, once as a number and once as a word.",
+  "measure.t8": "Warmth and depth.",
+  "measure.h8": "The well is named, but we learn nothing about it.",
+  "measure.s9": "Measure: time to learn, for both games.",
+  "measure.h9": "How the pieces move in checkers is left out.",
+  "measure.t9": "Pieces here, price there.",
+  "measure.s10": "Measure: the shape of the roof.",
+  "measure.t10": "Roofs and mealtimes.",
+  "measure.h10": "The southern houses are not shown.",
+  "measure.s11": "Measure: how long you can use it.",
+  "measure.h11": "The phone is not looked at.",
+  "measure.t11": "Use in a group, and weight.",
+  "point.i1": "Which one for a two-day hike? Tap one. Then tap the check mark.",
+  "point.i1.why": "It answers the question for this trip. The cabin still wins on price.",
+  "point.i2": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i2.why": "The likeness, the lost school, makes the difference stand out.",
+  "point.i3": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i3.why": "It names what the snow does in each and sets the two against each other.",
+  "point.i4": "Which measure should weigh most here? Tap one. Then tap the check mark.",
+  "point.i4.why": "The place decides. In a factory hall the noise might not matter.",
+  "point.i5": "What does a fair comparison need as well? Tap one. Then tap the check mark.",
+  "point.i5.why": "A table with only one winner has often been picked for that.",
+  "point.i6": "What is wrong with this plan? Tap one. Then tap the check mark.",
+  "point.i6.why": "Age, width and noise of the new bridge are needed, or the reader cannot compare.",
+  "point.i7": "Your reader wants to ride to school in the rain. What do you do? Tap one. Then tap the check mark.",
+  "point.i7.why": "The question picks the measures.",
+  "point.i8": "What should the writer look at? Tap one. Then tap the check mark.",
+  "point.i8.why": "Counting likenesses does not help if they do not matter to the question.",
+  "point.i9": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i9.why": "It says what the difference shows about the two writers.",
+  "point.i10": "What does it lack? Tap one. Then tap the check mark.",
+  "point.i10.why": "It announces the subject and leaves out the point.",
+  "point.i11": "Which sentence turns the likeness into a thought? Tap one. Then tap the check mark.",
+  "point.i11.why": "It says in which way they are alike and why that is worth saying.",
+  "point.i12": "Which claim stays inside the table? Tap one. Then tap the check mark.",
+  "point.i12.why": "Happiness is not in the table.",
+  "point.i13": "Which claim is carried? Tap one. Then tap the check mark.",
+  "point.i13.why": "It ties the difference to the likeness and keeps to these two cakes.",
+  "point.i14": "What must the sentence between the halves do? Tap one. Then tap the check mark.",
+  "point.i14.why": "The bridge tells the reader what to look for in the second half.",
+  "point.i15": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i15.why": "The likeness (20 words) and the difference (going on) together make the point.",
+  "point.i16": "Which answer is right? Tap one. Then tap the check mark.",
+  "point.i16.why": "Different kinds can be held to one measure. The saying means that people forgot to name it.",
+  "point.i17": "Which fact bears on the question? Tap one. Then tap the check mark.",
+  "point.i17.why": "At night light matters. Roses would count in a question about beauty.",
+  "point.i18": "Where is your essay’s point most likely to begin? Tap one. Then tap the check mark.",
+  "point.i18.why": "A difference among likenesses asks for a reason.",
+  "point.i19": "What may you conclude? Tap one. Then tap the check mark.",
+  "point.i19.why": "Two cases that differ in more than one way cannot settle the cause.",
+  "point.i20": "What would make this ending useful? Tap one. Then tap the check mark.",
+  "point.i20.why": "“Good and bad sides” fits any two things. A reader wants to choose.",
+  "point.i21": "What is missing for a comparison? Tap one. Then tap the check mark.",
+  "point.i21.why": "Without the other side and the measure nobody can check it.",
+  "point.i22": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i22.why": "It uses the second sentence to explain the difference.",
+  "point.i23": "Which pair of sentences keeps to the measure? Tap one. Then tap the check mark.",
+  "point.i23.why": "Both halves tell what work is done and for whom.",
+  "point.i24": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i24.why": "It turns the two cases into a thought and does not order all bakers about.",
+  "point.i25": "What must you do before you compare? Tap one. Then tap the check mark.",
+  "point.i25.why": "One measure also means one unit.",
+  "point.i26": "Which question does this comparison raise? Tap one. Then tap the check mark.",
+  "point.i26.why": "Same age, other date: the gap wants a reason.",
+  "point.i27": "What will trouble the reader? Tap one. Then tap the check mark.",
+  "point.i27.why": "Keep the same order in each pair, and the reader can follow without effort.",
+  "point.i28": "Which question tests the comparison? Tap one. Then tap the check mark.",
+  "point.i28.why": "If one trip has twelve stops and the other none, the measure is not the same.",
+  "point.i29": "Which sentence says what this comparison shows? Tap one. Then tap the check mark.",
+  "point.i29.why": "It says what the difference does to the reader.",
+  "point.i30": "What would help the claim more? Tap one. Then tap the check mark.",
+  "point.i30.why": "The claim promises something the reader does not expect. Doors do not keep that promise."
+ }
+}

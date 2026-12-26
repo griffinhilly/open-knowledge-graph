@@ -1,0 +1,195 @@
+{
+ "title": "Objections and answers",
+ "intro": "You are learning to state the strongest reason against your claim and to answer it honestly.",
+ "errors": {
+  "reply-as-r": {
+   "means": "A firm answer can sound like a refutation.",
+   "next": "Ask whether it says “not so” or “yes, but.”"
+  },
+  "reply-as-o": {
+   "means": "An answer that grants something can sound like outweighing.",
+   "next": "Check whether the claim stays the same size. Then look for the heavier reason."
+  },
+  "reply-as-c": {
+   "means": "The answer gives way a little, so you called it narrowing.",
+   "next": "Find the words of the claim that have changed. Are there any?"
+  },
+  "reply-as-m": {
+   "means": "An answer you do not like can seem to miss.",
+   "next": "Put your finger on the objection. Does the answer say anything about it?"
+  },
+  "small-hole": {
+   "means": "This objection may be true, but it touches only a side matter.",
+   "next": "Suppose it is true. Does the claim still stand?"
+  },
+  "not-about-the-reason": {
+   "means": "It sounds sharp, but it is about people, taste or the way something was said.",
+   "next": "Name the reason the claim stands on. Does the objection touch it?"
+  }
+ },
+ "tasks": {
+  "what-does-the-answer-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can tell apart the ways to answer an objection."
+  },
+  "which-one-could-sink-it": {
+   "title": "Which could sink it?",
+   "about": "This checks that you can find the objection that must be answered first."
+  },
+  "steel-man-then-answer": {
+   "title": "Strong, then answered",
+   "materials": "paper and pencil",
+   "setup": "A made-up claim:\n“{c}”\nAn objection, badly put:\n“{b}”",
+   "say": "Write the objection anew, as strong as it honestly can be. Use a fact, a number or a case, and no mocking word. This is called steel-manning. Then compare:\n“{s}”\nRead yours aloud. Would somebody who thinks so nod?\nChoose one honest answer: it is not so; something weighs more; your claim gets smaller; or it is right.\nWrite it in two or three sentences.\nWrite the claim once more, as it stands now.\nCheck three marks:\nThe objection gives a reason.\nYour answer uses a word from the objection.\nThe claim at the end fits the answer.",
+   "watch": [
+    {
+     "see": "If your strong version still sounds a bit silly.",
+     "means": "You may have kept a mocking word.",
+     "next": "Cut every word that judges the person."
+    },
+    {
+     "see": "If your answer begins “But anyway.”",
+     "means": "Such an answer often leaves the objection standing.",
+     "next": "Begin with “It is true that” or “It is not so, for.”"
+    },
+    {
+     "see": "If you now think that the objection is right.",
+     "means": "That is a result, not a defeat.",
+     "next": "Write down what changed your mind."
+    },
+    {
+     "see": "If you only ever outweigh.",
+     "means": "It is the most comfortable of the four answers.",
+     "next": "Try a version with a smaller claim too."
+    }
+   ]
+  },
+  "argue-with-yourself": {
+   "title": "Argue with yourself",
+   "materials": "paper and pencil, and a partner if you like",
+   "setup": "A claim of your own on {t}.",
+   "say": "Write your claim and your best reason.\nOn the other side of the page, be somebody who disagrees. Write three objections.\nAsk of each: if it is true, does your reason still stand?\nPut a star beside the one that would hurt most.\nAnswer that one first, in three sentences.\nWith a partner, let them attack the star. Note what they say that you did not think of.\nCheck two marks:\nThe star touches your reason, not a side matter.\nSomebody who holds the objection would not be annoyed by your answer.",
+   "watch": [
+    {
+     "see": "If all three objections are weak.",
+     "means": "It is hard to argue against oneself.",
+     "next": "Ask who would lose something if you got your way."
+    },
+    {
+     "see": "If you cannot answer the star.",
+     "means": "Your claim may be too large, or wrong.",
+     "next": "Make it smaller and try again."
+    },
+    {
+     "see": "If your answer attacks the person.",
+     "means": "That happens when an objection stings.",
+     "next": "Write first what is true in the objection."
+    },
+    {
+     "see": "If you have more objections than reasons.",
+     "means": "Some claims are like that.",
+     "next": "Compare how heavy they are, not how many there are."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "reply": "What does the answer do with the objection? Tap one. Then tap the check mark.",
+  "reply.r": "the answer gives a fact that takes the objection away",
+  "reply.o": "the objection is granted, and a stronger reason is set against it",
+  "reply.c": "the objection is granted, and the claim is cut down to what still stands",
+  "reply.m": "the objection stands as before",
+  "reply.r1": "The trial shows that people do come.",
+  "reply.o1": "The cost is granted, and the readers are set against it.",
+  "reply.c1": "“On Sunday” has become “on Sunday from October to April.”",
+  "reply.m1": "The staff and its day off are not mentioned.",
+  "reply.r2": "The three trees show that they do grow there.",
+  "reply.o2": "Two weeks of work are weighed against a summer of shade.",
+  "reply.c2": "The claim now covers just one part of the road.",
+  "reply.m2": "Loving trees does not make the sign visible.",
+  "reply.r3": "A look at the list takes the objection away.",
+  "reply.o3": "Bad sleep is granted, and a day weighs more.",
+  "reply.c3": "The night train is now kept for one way only.",
+  "reply.m3": "The age of the line does not help him into bed.",
+  "reply.r4": "A fact shows that she has.",
+  "reply.o4": "Being new is granted, and having time counts more.",
+  "reply.c4": "The claim is cut to the months when she is here.",
+  "reply.m4": "It speaks about the other person, not about what Ada wants.",
+  "reply.r5": "The photo shows that the objection is not true.",
+  "reply.o5": "Marks are granted, and light is said to matter more.",
+  "reply.c5": "Only three walls are now to be white.",
+  "reply.m5": "Where the brushes are says nothing about yellow or white.",
+  "reply.r6": "Line nine takes the objection away.",
+  "reply.o6": "Two lines are granted, and twenty weigh more.",
+  "reply.c6": "The claim is kept for one half of the poem.",
+  "reply.m6": "The number of her poems does not touch the thought about time.",
+  "reply.r7": "The count shows that “always” is not so.",
+  "reply.o7": "Some absent families are granted, but August would be worse.",
+  "reply.c7": "“In June” has shrunk to one week.",
+  "reply.m7": "The band is still booked.",
+  "reply.r8": "Looked at by the day, the objection falls away.",
+  "reply.o8": "The noise is granted, and the water is set against it.",
+  "reply.c8": "One house is taken out of the claim.",
+  "reply.m8": "The color of the old pump does not repair the new one.",
+  "sink.i1": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i1.why": "The claim stands on keeping out water; without rain nothing was shown.",
+  "sink.i2": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i2.why": "If it is longer, the only reason is gone.",
+  "sink.i3": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i3.why": "The claim rests on “every day.”",
+  "sink.i4": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i4.why": "If yellow is seen from farther away, the reason speaks for yellow.",
+  "sink.i5": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i5.why": "With drilling, the garden is not the quieter place.",
+  "sink.i6": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i6.why": "The only reason is the handwriting.",
+  "sink.i7": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i7.why": "If it costs more than it brings, it is not cheap to make.",
+  "sink.i8": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i8.why": "If the test was of another well, nothing is known against this one.",
+  "sink.i9": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i9.why": "Even with a start at six, the bus would be gone.",
+  "sink.i10": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i10.why": "If C has an ending as well, B is not the only one.",
+  "sink.i11": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i11.why": "A locked gate saves nobody ten minutes.",
+  "sink.i12": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i12.why": "Water under the roof takes the reason away.",
+  "sink.i13": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i13.why": "“Everybody can swim” is the whole reason, and it would be false.",
+  "sink.i14": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i14.why": "The letters say that smoke was seen, and by day.",
+  "sink.i15": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i15.why": "Rent is money, so the reason falls.",
+  "sink.i16": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i16.why": "If it always leaves food, that was no plan.",
+  "sink.i17": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i17.why": "Without the tree the reason is gone.",
+  "sink.i18": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i18.why": "Then she does not know the book in question.",
+  "sink.i19": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i19.why": "A test on something else does not show what we know here.",
+  "sink.i20": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i20.why": "A stopped clock is right twice a day, so one match means nothing.",
+  "sink.i21": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i21.why": "The good test speaks about other soil.",
+  "sink.i22": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i22.why": "If it was added later, the date of the book tells nothing.",
+  "sink.i23": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i23.why": "Then she does not live in the middle any more.",
+  "sink.i24": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i24.why": "A box that breaks cannot hold them all.",
+  "sink.i25": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i25.why": "Not laughing is no fault in a sad scene.",
+  "sink.i26": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i26.why": "The claim needs buyers, not people who ask the way.",
+  "sink.i27": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i27.why": "If wood lasted longer here, the reason is turned around.",
+  "sink.i28": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i28.why": "Then it was not the cards that worked.",
+  "sink.i29": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i29.why": "Lost groups show that the signs are not easy to follow.",
+  "sink.i30": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i30.why": "If nine are missing, “all are here” is false."
+ }
+}

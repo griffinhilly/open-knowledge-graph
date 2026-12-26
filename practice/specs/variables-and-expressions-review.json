@@ -1,0 +1,566 @@
+{
+ "topic": "variables-and-expressions-review",
+ "learner": "self",
+ "understand": {
+  "kinds": "an expression has no equals sign and is simplified or worked out; an equation has one and can be solved",
+  "like": "like terms have the same letters with the same exponents",
+  "dist": "the number in front multiplies every term in the parentheses; a minus changes every sign",
+  "put": "put a number in with parentheses around it, above all a negative one",
+  "same": "two expressions are equivalent when they give the same value for every number; one test number can only disprove it"
+ },
+ "can": {
+  "eval": {
+   "claim": "produce",
+   "does": "works out an expression for given numbers"
+  },
+  "simp": {
+   "claim": "produce",
+   "does": "simplifies with like terms and parentheses"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells expressions from equations, judges whether two are equivalent and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "tests two expressions with numbers, simplifies both and says what each of the two can prove"
+  }
+ },
+ "errors": {
+  "solves-an-expression": {
+   "looks": "wants to solve something without an equals sign",
+   "suggests": "nothing fixes the letter there",
+   "next": "look for the equals sign"
+  },
+  "trusts-one-test-number": {
+   "looks": "takes one matching number for a proof",
+   "suggests": "other numbers may give different values",
+   "next": "try a second and a third number"
+  },
+  "squares-without-parentheses": {
+   "looks": "loses the parentheses around a negative number",
+   "suggests": "−3 as a whole is squared: (−3) · (−3)",
+   "next": "write the number in parentheses"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "takes-the-letter-away": {
+   "looks": "cancels the letter or part of the term",
+   "suggests": "4a − a is four of them less one of them",
+   "next": "write a as 1a"
+  },
+  "loses-a-sign": {
+   "looks": "loses one of two minus signs",
+   "suggests": "the minus in front and the minus of the number are two signs",
+   "next": "write − ( ) and put the number in"
+  },
+  "mixes-up-plus-and-times": {
+   "looks": "mixes up adding a letter and multiplying it",
+   "suggests": "adding gives a number of them, multiplying gives a power",
+   "next": "try x = 2"
+  },
+  "takes-no-solution-as-zero": {
+   "looks": "takes “no solution” for x = 0",
+   "suggests": "0 is a number like any other and must be tested",
+   "next": "put 0 in for x"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where something is added",
+   "suggests": "plus joins or counts, times is another step",
+   "next": "say in words what is done with the numbers, then do just that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-the-numbers-in",
+   "can": "eval",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two",
+     "paren",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "shorter-but-the-same",
+   "can": "simp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "like2",
+     "distribute",
+     "minusParen"
+    ]
+   }
+  },
+  {
+   "id": "same-value-or-not",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vexp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5x − 3 and 5x − 3 = 12",
+      "a": "Only the second can be solved.",
+      "no": {
+       "Only the first can be solved.": "solves-an-expression",
+       "Both can be solved.": "solves-an-expression"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4a + 3b − a",
+      "a": "3a + 3b",
+      "no": {
+       "6ab": "joins-unlike-terms",
+       "4 + 3b": "takes-the-letter-away"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "5x² + 2x",
+      "a": "It stays as it is.",
+      "no": {
+       "It is 7x³.": "joins-unlike-terms",
+       "It is 7x².": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−(2x − 4)",
+      "a": "−2x + 4",
+      "no": {
+       "−2x − 4": "minus-reaches-one-part-only",
+       "2x + 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "3(x − 2) + x",
+      "a": "4x − 6",
+      "no": {
+       "4x − 2": "multiplies-one-part-only",
+       "3x² − 6": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "10 − 2(x + 3)",
+      "a": "4 − 2x",
+      "no": {
+       "8x + 24": "works-left-to-right",
+       "16 − 2x": "minus-reaches-one-part-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "6x − (x − 5)",
+      "a": "5x + 5",
+      "no": {
+       "5x − 5": "minus-reaches-one-part-only",
+       "5x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(8x + 12) / 4",
+      "a": "2x + 3",
+      "no": {
+       "2x + 12": "divides-one-part-only",
+       "5x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x² with x = −3",
+      "a": "9",
+      "no": {
+       "−9": "squares-without-parentheses",
+       "−6": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−x² with x = −3",
+      "a": "−9",
+      "no": {
+       "6": "doubles-instead-of-squaring",
+       "9": "squares-the-minus-too"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "−x with x = −5",
+      "a": "5",
+      "no": {
+       "−5": "loses-a-sign",
+       "−10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "2ab with a = 3 and b = −4",
+      "a": "−24",
+      "no": {
+       "24": "loses-the-minus",
+       "−2": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "a − b with a = 2 and b = −6",
+      "a": "8",
+      "no": {
+       "−4": "loses-a-sign",
+       "−8": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sue: 2x and x + 2 are the same, for x = 2 gives 4 both times.",
+      "a": "No, x = 5 gives different values.",
+      "no": {
+       "Yes, one matching number is enough.": "trusts-one-test-number",
+       "No, x = 2 gives different values.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ned tests 3(x + 1) and 3x + 3 with x = 0, 1 and 10. All agree.",
+      "a": "the distributive property",
+      "no": {
+       "the three test numbers": "trusts-one-test-number",
+       "nothing can": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "4(x + 1) and 4x + 1",
+      "a": "every x",
+      "no": {
+       "only x = 0": "multiplies-one-part-only",
+       "no x": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x + x + x",
+      "a": "3x",
+      "no": {
+       "x³": "mixes-up-plus-and-times",
+       "x + 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "7 − (3 − x)",
+      "a": "4 + x",
+      "no": {
+       "4 − x": "minus-reaches-one-part-only",
+       "10 − x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“5 less than twice a number n”",
+      "a": "2n − 5",
+      "no": {
+       "5 − 2n": "writes-it-in-the-order-of-the-words",
+       "2(n − 5)": "groups-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Twice the sum of a number n and 5”",
+      "a": "2(n + 5)",
+      "no": {
+       "2n + 5": "multiplies-one-part-only",
+       "n + 10": "takes-the-letter-away"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "n sheets cost 4 cents each, and a folder costs 90 cents.",
+      "a": "the whole cost in cents",
+      "no": {
+       "the number of sheets": "may-be-guessing",
+       "the cost of one sheet": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A rectangle is x long and 3 wide. A strip 2 long is added to its length.",
+      "a": "3(x + 2)",
+      "no": {
+       "3x + 2": "multiplies-one-part-only",
+       "5x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 5 − 3(x − 2)\nLine 2: 2(x − 2)\nLine 3: 2x − 4",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 4x − 2(x − 5)\nLine 2: 4x − 2x − 10\nLine 3: 2x − 10",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 3x² − 2x + 1 with x = −2\nLine 2: 3 · 4 − 2 · (−2) + 1\nLine 3: 12 − 4 + 1 = 9",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 6a + 2b − 4a − b\nLine 2: 6a − 4a + 2b − b\nLine 3: 2a + b",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x / 2",
+      "a": "0.5x",
+      "no": {
+       "2/x": "divides-the-wrong-way-around",
+       "x − 2": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "6 / (x − 4)",
+      "a": "4",
+      "no": {
+       "0": "does-not-test-the-claim",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "7x, x7, x + 7",
+      "a": "7x and x7",
+      "no": {
+       "7x and x + 7": "adds-instead-of-multiplying",
+       "x7 and x + 7": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "3x + 5 = 3x + 8",
+      "a": "No x makes it true.",
+      "no": {
+       "x = 0 makes it true.": "takes-no-solution-as-zero",
+       "Every x makes it true.": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-number-trick",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3(x + 1) − x",
+      "b": "2x + 3",
+      "v": "7 and 7",
+      "w": "13 and 13 for x = 5, 1 and 1 for x = −1",
+      "s": "both are 2x + 3",
+      "r": "yes, for every x"
+     },
+     {
+      "a": "2x + 3",
+      "b": "x + 5",
+      "v": "7 and 7",
+      "w": "13 and 10 for x = 5, 1 and 4 for x = −1",
+      "s": "2x + 3 and x + 5, already short",
+      "r": "no, of these three only for x = 2"
+     },
+     {
+      "a": "5x − 2(x − 1)",
+      "b": "4x",
+      "v": "8 and 8",
+      "w": "17 and 20 for x = 5, −1 and −4 for x = −1",
+      "s": "3x + 2 and 4x",
+      "r": "no, of these three only for x = 2"
+     },
+     {
+      "a": "4(x + 2) − 8",
+      "b": "4x",
+      "v": "8 and 8",
+      "w": "20 and 20 for x = 5, −4 and −4 for x = −1",
+      "s": "both are 4x",
+      "r": "yes, for every x"
+     },
+     {
+      "a": "10 − (x − 2)",
+      "b": "5x",
+      "v": "10 and 10",
+      "w": "7 and 25 for x = 5, 13 and −5 for x = −1",
+      "s": "12 − x and 5x",
+      "r": "no, of these three only for x = 2"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the two expressions are {a} and {b}",
+   "ask": "put x = 2 into both; you get {v} | do they always give the same? say what you think, before you go on | put x = 5 and x = −1 into both; write −1 in parentheses; you get {w} | simplify both: {s} | are they equal: {r} | write two sentences: what can a test with one number show, and what can only simplifying show? | make a pair of your own that agrees for x = 2 but not for x = 5, and test it",
+   "watch": [
+    {
+     "see": "your values for −1 differ from the check",
+     "means": "a minus was lost when −1 was put in",
+     "next": "write (−1) in place of x and work out the times first"
+    },
+    {
+     "see": "you said after x = 2 that they are equal",
+     "means": "one matching number proves nothing",
+     "next": "look at a pair that agrees for 2 only, such as 2x + 3 and x + 5"
+    },
+    {
+     "see": "your short forms differ although all three tests agree",
+     "means": "a slip when the parentheses were taken away",
+     "next": "multiply every term inside; a minus changes every sign"
+    },
+    {
+     "see": "all fits",
+     "means": "a test can show that two expressions differ; simplifying can show that they are equal",
+     "next": "find the one x for which 3x + 1 and x + 9 agree (it is 4)"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the first steps with letters": "the prealgebra pages variable-expressions, combining-like-terms and distributive-property",
+  "solving equations": "solving-multi-step-equations"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra"
+ ],
+ "lines": {
+  "vexp.i1": "What is the difference? Tap one. Then tap the check mark.",
+  "vexp.i1.why": "The first is an expression. The second is an equation, with x = 3.",
+  "vexp.i2": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i2.why": "4a − a = 3a. The 3b stays apart.",
+  "vexp.i3": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i3.why": "x² and x are not like terms.",
+  "vexp.i4": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "vexp.i4.why": "The minus turns both signs.",
+  "vexp.i5": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i5.why": "3x − 6 + x.",
+  "vexp.i6": "What is it, simplified? Tap one. Then tap the check mark.",
+  "vexp.i6.why": "10 − 2x − 6. The times comes before the minus.",
+  "vexp.i7": "Which short form is right? Tap one. Then tap the check mark.",
+  "vexp.i7.why": "6x − x + 5.",
+  "vexp.i8": "Which short form is right? Tap one. Then tap the check mark.",
+  "vexp.i8.why": "Both terms are divided.",
+  "vexp.i9": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i9.why": "(−3) · (−3).",
+  "vexp.i10": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i10.why": "The square is 9. The minus in front stands outside.",
+  "vexp.i11": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i11.why": "The opposite of −5 is 5. A minus before a letter does not mean a negative value.",
+  "vexp.i12": "What is its value? Tap one. Then tap the check mark.",
+  "vexp.i12.why": "2 · 3 · (−4).",
+  "vexp.i13": "What does it come to? Tap one. Then tap the check mark.",
+  "vexp.i13.why": "2 − (−6) = 2 + 6.",
+  "vexp.i14": "Is Sue right? Tap one. Then tap the check mark.",
+  "vexp.i14.why": "At x = 5 you get 10 and 7.",
+  "vexp.i15": "What makes it sure for every x? Tap one. Then tap the check mark.",
+  "vexp.i15.why": "Tests can show that two differ. A rule shows that they always agree.",
+  "vexp.i16": "Which x shows that they differ? Tap one. Then tap the check mark.",
+  "vexp.i16.why": "4x + 4 is always 3 more than 4x + 1.",
+  "vexp.i17": "Which one is equivalent? Tap one. Then tap the check mark.",
+  "vexp.i17.why": "Three of the same added. x · x · x is x³.",
+  "vexp.i18": "Which one is equivalent? Tap one. Then tap the check mark.",
+  "vexp.i18.why": "7 − 3 + x.",
+  "vexp.i19": "Which expression is it? Tap one. Then tap the check mark.",
+  "vexp.i19.why": "Start with 2n and take 5 away.",
+  "vexp.i20": "Which expression is it? Tap one. Then tap the check mark.",
+  "vexp.i20.why": "First the sum, then twice all of it.",
+  "vexp.i21": "What does 4n + 90 tell? Tap one. Then tap the check mark.",
+  "vexp.i21.why": "4 cents for each of the n sheets, and 90 once.",
+  "vexp.i22": "Which expression is its area? Tap one. Then tap the check mark.",
+  "vexp.i22.why": "The new length is x + 2. The area is 3x + 6.",
+  "vexp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i23.why": "Times comes before minus, so 5 − 3 must not be worked out first.",
+  "vexp.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i24.why": "−2 · (−5) = +10, so it is 2x + 10.",
+  "vexp.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i25.why": "−2 · (−2) = +4, so it is 12 + 4 + 1 = 17.",
+  "vexp.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vexp.i26.why": "Each sign went with its term. 2b − b is b.",
+  "vexp.i27": "Which one always gives the same as x / 2? Tap one. Then tap the check mark.",
+  "vexp.i27.why": "Half of a number is 0.5 times the number. With x = 7 both give 3.5.",
+  "vexp.i28": "Which number may x not be? Tap one. Then tap the check mark.",
+  "vexp.i28.why": "Then the bottom is 0. At x = 0 it is 6 / (−4), and that is fine.",
+  "vexp.i29": "Which two are the same? Tap one. Then tap the check mark.",
+  "vexp.i29.why": "A number beside a letter means times, and the order does not matter. We write 7x.",
+  "vexp.i30": "What about this equation? Tap one. Then tap the check mark.",
+  "vexp.i30.why": "The right side is always 3 more. At x = 0 it says 5 = 8."
+ }
+}

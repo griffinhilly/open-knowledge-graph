@@ -1,0 +1,191 @@
+{
+ "title": "Editing sentence by sentence",
+ "intro": "You are learning to edit your sentences in three passes: first sense, then rhythm, then small mistakes.",
+ "errors": {
+  "sees-a-double-pointer": {
+   "means": "You saw a pronoun and may have taken it to point two ways.",
+   "next": "Put in each name. If only one makes sense, it is clear."
+  },
+  "sees-chopping": {
+   "means": "Short sentences can look like a chopped run.",
+   "next": "Is there a run of three or more with the same beginning and build?"
+  },
+  "sees-a-wrong-word": {
+   "means": "Something seemed odd, so you looked for a wrong word.",
+   "next": "Look at each word on its own. Does it mean what is needed?"
+  },
+  "changes-the-meaning": {
+   "means": "You chose a smoother version that says something else.",
+   "next": "Compare with the start: the same people, the same order, the same reason?"
+  },
+  "loses-the-link": {
+   "means": "All the facts are there, but the link between them is missing or wrong.",
+   "next": "Which word says how the two facts belong together? Is it the right one?"
+  }
+ },
+ "tasks": {
+  "what-is-the-trouble": {
+   "title": "What is the trouble?",
+   "about": "This checks that you can name what needs editing in a sentence."
+  },
+  "best-version": {
+   "title": "The better version",
+   "about": "This checks that you can choose a clear version that keeps the meaning."
+  },
+  "three-passes": {
+   "title": "Three passes",
+   "materials": "paper, three colors",
+   "setup": "Take {t}",
+   "say": "Pass 1, sense: read it aloud and mark each “he,” “she,” “it” or “this” that could mean two things. Mend it. Pass 2, rhythm: write each sentence’s word count in the margin. Join three short ones of one build, and cut one that holds three thoughts. Pass 3, small mistakes: read from the last sentence to the first. What did you find most often in each pass? Cover the old version. Is anything missing?",
+   "watch": [
+    {
+     "see": "If you corrected spelling in pass 1:",
+     "means": "You were doing everything at once.",
+     "next": "Just make a dot and go on."
+    },
+    {
+     "see": "If all your sentences are long after joining:",
+     "means": "The rhythm is flat again.",
+     "next": "Leave one short sentence where it matters."
+    },
+    {
+     "see": "If in pass 3 you were reading the story:",
+     "means": "Then your eye slides along.",
+     "next": "Put a ruler under each line."
+    },
+    {
+     "see": "If you found nothing:",
+     "means": "You may know the text too well.",
+     "next": "Wait a day, or let the computer read it to you."
+    }
+   ]
+  },
+  "join-and-split": {
+   "title": "Join and split",
+   "materials": "paper and pencil",
+   "setup": "To join:\n{j}\nTo split:\n{s}",
+   "say": "Join the first into one sentence in two ways, with different links, such as “although,” “because” or “while.” What does each version claim that the other does not? Split the second into two or three sentences. Which fact should stand alone at the end? Read all versions aloud. Which would you use in a story, and which in a report? Why? Check that every fact is still there.",
+   "watch": [
+    {
+     "see": "If your two joined versions differ only in “and”:",
+     "means": "“And” says nothing about the link.",
+     "next": "Try “although,” “until,” “so that” or “who.”"
+    },
+    {
+     "see": "If everything sounds chopped after splitting:",
+     "means": "You have cut too much.",
+     "next": "Join two pieces with “who” or “which.”"
+    },
+    {
+     "see": "If a fact has disappeared:",
+     "means": "It may not be needed, but that is for you to choose.",
+     "next": "Decide on purpose whether to keep it."
+    },
+    {
+     "see": "If a new reason has slipped in:",
+     "means": "“Because” claims something.",
+     "next": "Ask whether the old text says it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "trouble": "One thing should be edited here. What is it? Tap one. Then tap the check mark.",
+  "trouble.r": "“He,” “she,” “it,” “they” or “this” could mean two people or things.",
+  "trouble.c": "Three or more short sentences in a row begin alike and stand side by side without a link.",
+  "trouble.v": "The word exists but does not belong here.",
+  "trouble.r1": "Ada or Mia?",
+  "trouble.c1": "Four short ones, three with the same beginning.",
+  "trouble.v1": "“From” was meant.",
+  "trouble.r2": "Tom’s bike or Ben’s?",
+  "trouble.c2": "Five times “I” and a verb.",
+  "trouble.v2": "“Passed” was meant.",
+  "trouble.r3": "The vase or the table?",
+  "trouble.c3": "Four times the same beginning; “but” or “although” is missing.",
+  "trouble.v3": "“Quiet” was meant.",
+  "trouble.r4": "The players or the fans?",
+  "trouble.c4": "“He has a big, shy dog who likes cheese” would join them.",
+  "trouble.v4": "“Than” was meant.",
+  "trouble.r5": "The lamp or the shelf?",
+  "trouble.c5": "Five short ones; “because” is missing.",
+  "trouble.v5": "“Choose” was meant.",
+  "trouble.r6": "Whose accident?",
+  "trouble.c6": "Why did they take it? A link would say it.",
+  "trouble.v6": "“Were” was meant.",
+  "trouble.r7": "Of course the carrots are meant, but the sentence allows both.",
+  "trouble.c7": "Three times “the shop” and no “so.”",
+  "trouble.v7": "“Accept” was meant.",
+  "trouble.r8": "The win or the shoe? Lea or her sister?",
+  "trouble.c8": "“Although it was long and loud” would link them.",
+  "trouble.v8": "“Seen” was meant.",
+  "trouble.r9": "Who lost whose key?",
+  "trouble.c9": "“Although” is missing among four sentences of one build.",
+  "trouble.v9": "“There” was meant.",
+  "trouble.r10": "The cook or the waiter?",
+  "trouble.c10": "Four statements in a row and no word on how they belong together.",
+  "trouble.v10": "“Too” was meant.",
+  "trouble.r11": "The cat or the dog?",
+  "trouble.c11": "Five short ones; “and then” and “only to” could join them.",
+  "trouble.v11": "“Led” was meant.",
+  "version.i1": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i1.why": "“As soon as” shows that they had been waiting.",
+  "version.i2": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i2.why": "“Although” says: against expectation.",
+  "version.i3": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i3.why": "The clause with “that” takes in the second sentence. One boat remains one boat.",
+  "version.i4": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i4.why": "“Until” and “who” say how the three facts belong together.",
+  "version.i5": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i5.why": "The name now stands where it is needed.",
+  "version.i6": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i6.why": "In direct speech, “your” points to Ben.",
+  "version.i7": "Which version says just that? Tap one. Then tap the check mark.",
+  "version.i7.why": "The sentence could mean both. The new one can only mean one thing.",
+  "version.i8": "Which cut helps most? Tap one. Then tap the check mark.",
+  "version.i8.why": "Two thoughts, two sentences: the test and the result. The bridge was not made of books.",
+  "version.i9": "Which sentence does it? Tap one. Then tap the check mark.",
+  "version.i9.why": "After long sentences, two words weigh a lot.",
+  "version.i10": "Which version says it with one verb? Tap one. Then tap the check mark.",
+  "version.i10.why": "“Crept” holds the quiet. “Raced” has a different speed.",
+  "version.i11": "Which version is shorter and says the same? Tap one. Then tap the check mark.",
+  "version.i11.why": "The act now stands in the verb.",
+  "version.i12": "Which version says who did it? Tap one. Then tap the check mark.",
+  "version.i12.why": "When the doer matters, put the doer first.",
+  "version.i13": "What do you do with the sentence? Tap one. Then tap the check mark.",
+  "version.i13.why": "The passive is right when the doer is unknown or does not matter.",
+  "version.i14": "Which version can be read in this one way only? Tap one. Then tap the check mark.",
+  "version.i14.why": "In talk, both are fine. Right before “two dollars,” “only” is clearest.",
+  "version.i15": "What is wrong, and which version mends it? Tap one. Then tap the check mark.",
+  "version.i15.why": "The opening needs the person who runs.",
+  "version.i16": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i16.why": "The small facts became adjectives and stand where they belong.",
+  "version.i17": "What do you check first? Tap one. Then tap the check mark.",
+  "version.i17.why": "Breath is a good measure. Where you need it, there may be room for a period.",
+  "version.i18": "What is the use of that? Tap one. Then tap the check mark.",
+  "version.i18.why": "Reading in the normal direction, the head fills in what should be there.",
+  "version.i19": "Why? Tap one. Then tap the check mark.",
+  "version.i19.why": "Many checkers look at whether a word exists. Whether it fits, you must see for yourself.",
+  "version.i20": "What do you change? Tap one. Then tap the check mark.",
+  "version.i20.why": "The noun says which of the three is meant.",
+  "version.i21": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i21.why": "The place of “only” decides who is alone with the liking.",
+  "version.i22": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i22.why": "The reason now sits in the verb “woke.”",
+  "version.i23": "Which version shows the chain best? Tap one. Then tap the check mark.",
+  "version.i23.why": "“So” stands before what followed, not before what came first.",
+  "version.i24": "What will you try first? Tap one. Then tap the check mark.",
+  "version.i24.why": "The sameness is the trouble, not the number.",
+  "version.i25": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i25.why": "One person, one “who” clause, one verb. “My cousin’s father” is the same man.",
+  "version.i26": "What do you do before you go on? Tap one. Then tap the check mark.",
+  "version.i26.why": "A sentence can be good alone and still not fit its neighbors.",
+  "version.i27": "Which version puts equal things in equal form? Tap one. Then tap the check mark.",
+  "version.i27.why": "Three nouns in a row. “In a room” would say something new.",
+  "version.i28": "Which version keeps the meaning and says how the parts belong together? Tap one. Then tap the check mark.",
+  "version.i28.why": "Now “you” makes clear who won.",
+  "version.i29": "What is a good way to begin? Tap one. Then tap the check mark.",
+  "version.i29.why": "Sometimes a new sentence is quicker than eleven repairs.",
+  "version.i30": "You want to end on praise. Which version does it? Tap one. Then tap the check mark.",
+  "version.i30.why": "What stands last stays in the ear."
+ }
+}

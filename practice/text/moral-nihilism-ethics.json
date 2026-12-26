@@ -1,0 +1,198 @@
+{
+ "title": "Moral nihilism",
+ "intro": "You are learning what somebody claims who says that no moral sentence is true, and what does not follow from it. A moral sentence says that something is right or wrong.",
+ "errors": {
+  "thinks-that-nothing-is-there": {
+   "means": "The sentence may be so wrong that the thing in it seems unreal.",
+   "next": "Ask yourself: could somebody show me this thing?"
+  },
+  "thinks-that-the-thing-is-there": {
+   "means": "You may know the word, and a word can stand for nothing.",
+   "next": "Ask yourself: has anybody ever found this thing?"
+  },
+  "thinks-that-nothing-is-claimed": {
+   "means": "The sentence may sound like nonsense, but nonsense can still claim something.",
+   "next": "Ask yourself: could somebody answer “That is not true”?"
+  },
+  "puts-it-into-the-view": {
+   "means": "It may sound dark, and the name of the view sounds dark too.",
+   "next": "Ask: does it speak of moral facts, or of something else?"
+  },
+  "calls-it-a-mix-up": {
+   "means": "The statement may sound too friendly or too strange for the view.",
+   "next": "Ask: does it repeat that there are no moral facts, or argue against it?"
+  },
+  "hears-an-opponent": {
+   "means": "It may sound warm or careful, and nihilists can sound like that too.",
+   "next": "Ask: does the speaker hold that some moral sentence is true?"
+  }
+ },
+ "tasks": {
+  "three-ways-to-miss": {
+   "title": "Three ways to miss",
+   "about": "This checks whether you can tell why a sentence is not true."
+  },
+  "what-it-says-and-what-not": {
+   "title": "View, mix-up, answer",
+   "about": "This checks whether you can tell the view from mix-ups and from answers to it."
+  },
+  "what-still-stands": {
+   "title": "What still stands",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A small deed:\n{c}",
+   "say": "A moral fact would be a fact about right and wrong. Imagine somebody who holds that there are none, and who does this all the same.\nWrite four reasons this person can have, without “right”, “wrong” or “ought”.\nCompare:\n{x}\nDo these reasons rest on feelings, people or plans?\nNow an opponent says: “Something is still missing.” Write what the opponent means.\nWhich side is easier to understand? You need not choose.\nFinish: “There may be no moral facts, but it does not follow that …”",
+   "watch": [
+    {
+     "see": "If you cannot think of a reason:",
+     "means": "Think of the other person.",
+     "next": "Write: what would be different for them tomorrow?"
+    },
+    {
+     "see": "If one of your reasons hides an “ought”:",
+     "means": "That happens easily.",
+     "next": "Replace it by something that the person wants or loves."
+    },
+    {
+     "see": "If it seems to you that the opponent is simply right:",
+     "means": "Many philosophers do believe in some moral truths.",
+     "next": "Write the opponent’s best reason, then the best answer to it."
+    },
+    {
+     "see": "If while you write you feel that nothing matters at all:",
+     "means": "This is a feeling, and it is not what the view says; feelings like this can be heavy, and one need not carry them alone.",
+     "next": "Put the pencil down. Do not stay alone with it. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself. Tell a grown-up you trust right away."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust right away. Outside the US, call your country’s emergency number."
+    }
+   ],
+   "values": {
+    "to give back a bike that a friend has lent you": "To give back a bike that a friend has lent you.",
+    "to help carry the chairs after the party": "To help carry the chairs after the party.",
+    "to listen when somebody tells of a bad day": "To listen when somebody tells of a bad day.",
+    "to play by the rules although nobody is looking": "To play by the rules although nobody is looking.",
+    "the friend needs it; you like the friend; you want to be trusted; you know how it feels": "The friend needs it. You like the friend. You want to be trusted. You know how it feels.",
+    "it goes faster; the others are tired too; you enjoy doing things together; next time they will help you": "It goes faster. The others are tired too. You enjoy doing things together. Next time they will help you.",
+    "you care for this person; it helps; you would want it too; you become closer": "You care for this person. It helps. You would want it too. You become closer.",
+    "only then is it a real win; you want to respect yourself; the others trust you": "Only then is it a real win. You want to respect yourself. The others trust you."
+   }
+  },
+  "the-strange-and-the-plain": {
+   "title": "The strange and the plain",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A moral nihilist holds that there are no moral facts. The nihilist argues:\n{a}",
+   "say": "Say it in your own words, so that a nihilist would nod.\nWrite the best answer you can find.\nCompare:\n{r}\nWhat could the nihilist say to that? Write one sentence.\nHere is another kind of answer: “I am surer that cruelty is wrong than I am of your argument.” Is that a good answer or a dodge? Write one reason for each.\nMark the strongest sentence on your page, whoever says it.",
+   "watch": [
+    {
+     "see": "If the nihilist on your page is a villain:",
+     "means": "The view is about what there is, and not about how to behave.",
+     "next": "Let the nihilist help somebody in the last line."
+    },
+    {
+     "see": "If your answer is only “that is terrible”:",
+     "means": "Whether something is terrible does not show whether it is so.",
+     "next": "Look for the weakest word in the argument."
+    },
+    {
+     "see": "If both sides seem strong:",
+     "means": "So it goes for those who study this.",
+     "next": "Write what you would have to know in order to decide."
+    },
+    {
+     "see": "If the argument makes you feel low:",
+     "means": "A gloomy sentence can weigh on anybody; the best answers to it are on this page too.",
+     "next": "Stop here, and do something with other people. Do not stay alone with it. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself. Tell a grown-up you trust right away."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust right away. Outside the US, call your country’s emergency number."
+    }
+   ],
+   "values": {
+    "strange is not the same as not there: numbers and magnets are strange too": "Strange is not the same as not there: numbers and magnets are strange too.",
+    "one can also explain why we believe in trees; the explanation alone does not make a belief false": "One can also explain why we believe in trees. The explanation alone does not make a belief false.",
+    "on much they agree, for example that needless cruelty is wrong; and people argue about history too": "On much they agree, for example that needless cruelty is wrong. And people argue about history too.",
+    "perhaps the list is too short; or wrongness lies in the way in which the things on it hang together": "Perhaps the list is too short. Or wrongness lies in the way in which the things on it hang together."
+   }
+  }
+ },
+ "lines": {
+  "miss": "None of these is true. Why not? Tap one. Then tap the check mark.",
+  "miss.e": "The sentence claims something, but there is no such thing in the world.",
+  "miss.f": "The thing is there, and the sentence gets it wrong.",
+  "miss.s": "It wishes, asks, greets or orders.",
+  "miss.r1": "The garden is real, and there are no unicorns.",
+  "miss.r2": "Chemists once believed in phlogiston; there is no such stuff.",
+  "miss.r3": "The United States has no king.",
+  "miss.r4": "A triangle has three corners, so there is no seventh.",
+  "miss.r5": "Astronomers once looked for it, and it is not there.",
+  "miss.r6": "People searched for this fountain, and there is none.",
+  "miss.r7": "There is no such day.",
+  "miss.r8": "The hill may be real; the dragon is not.",
+  "miss.r9": "A rainbow has no end at which something could lie.",
+  "miss.r10": "Physicists gave the ether up; nobody has ever found it.",
+  "miss.r11": "One can always add 1, so there is no largest one.",
+  "miss.r12": "The dog exists and is a mammal.",
+  "miss.r13": "The Nile exists, in Africa.",
+  "miss.r14": "Spiders exist and have eight legs.",
+  "miss.r15": "The moon exists and is smaller.",
+  "miss.r16": "Nails exist, and they sink.",
+  "miss.r17": "Whales exist, and their young are born alive in the water.",
+  "miss.r18": "Penguins exist, and they swim.",
+  "miss.r19": "The tower exists, in Paris.",
+  "miss.r20": "The heart exists and beats about a hundred thousand times a day.",
+  "miss.r21": "The month exists and is the shortest.",
+  "miss.r22": "Glass exists; it is made mostly from melted sand.",
+  "miss.r23": "A wish cannot be false.",
+  "miss.r24": "A request claims nothing.",
+  "miss.r25": "A question states nothing.",
+  "miss.r26": "A greeting is neither true nor false.",
+  "miss.r27": "An order can be followed or not, but it cannot be true.",
+  "miss.r28": "A cheer claims nothing.",
+  "miss.r29": "This is a proposal.",
+  "miss.r30": "A wish again.",
+  "miss.r31": "Good wishes are not a report.",
+  "miss.r32": "A request for quiet.",
+  "miss.r33": "In the form of a question it gives a tip.",
+  "nih": "A moral nihilist holds that moral sentences claim facts, and that there are no moral facts. How does this statement stand to that view? Tap one. Then tap the check mark.",
+  "nih.y": "It denies moral facts, or it explains why people believe in them.",
+  "nih.n": "The view is about moral facts; this statement is about something else.",
+  "nih.k": "It defends moral truth and gives a reason.",
+  "nih.r1": "The core of the view: it aims and misses.",
+  "nih.r2": "Praise and blame both claim a moral fact.",
+  "nih.r3": "Sincere, and mistaken: this is the picture the view uses.",
+  "nih.r4": "The feeling is granted, the duty is denied.",
+  "nih.r5": "A typical explanation of the mistake.",
+  "nih.r6": "Some who hold the view propose this.",
+  "nih.r7": "John Mackie argued in this way.",
+  "nih.r8": "It denies that wrongness is there.",
+  "nih.r9": "The view is about facts, and one can hold it and be kind.",
+  "nih.r10": "The claim goes beyond what there is, says the view.",
+  "nih.r11": "Meant as claims: this sets it apart from the view that they are cheers.",
+  "nih.r12": "Love is there whether or not there are moral facts.",
+  "nih.r13": "A view about facts says nothing about warmth.",
+  "nih.r14": "“Morally allowed” would be a moral fact too, and the view denies them all.",
+  "nih.r15": "Laws are made by parliaments; the view does not touch them.",
+  "nih.r16": "That is another view; for the nihilist, moral talk makes claims.",
+  "nih.r17": "That would be a moral truth for each people; the nihilist accepts none.",
+  "nih.r18": "The view denies moral facts, not facts about stars and stones.",
+  "nih.r19": "People, music and friends can be dear to us, and the view does not deny it.",
+  "nih.r20": "That promises are useful is a plain fact, and it stays one.",
+  "nih.r21": "Feelings are facts of life, not moral facts.",
+  "nih.r22": "“Should” would be a moral demand, and the view knows none.",
+  "nih.r23": "A famous kind of answer: the plain case weighs more than the theory.",
+  "nih.r24": "Being strange is no proof of not being there.",
+  "nih.r25": "That a belief can be explained does not make it false.",
+  "nih.r26": "It argues from the way we reason.",
+  "nih.r27": "An answer in the style of a naturalist.",
+  "nih.r28": "An answer in the style of a constructivist.",
+  "nih.r29": "It points to a clear case.",
+  "nih.r30": "It argues from progress.",
+  "nih.r31": "It turns the argument round.",
+  "nih.r32": "It weighs the reasons.",
+  "nih.r33": "An answer in the style of a non-naturalist."
+ }
+}

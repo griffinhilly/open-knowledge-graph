@@ -1,0 +1,203 @@
+{
+ "title": "Revising in passes",
+ "intro": "You are learning to read a draft several times, each time with one question, and to start with the largest things.",
+ "errors": {
+  "when-as-n": {
+   "means": "You may have wanted to do it at once because it is easy or catches the eye.",
+   "next": "Is it the size that this pass looks at?"
+  },
+  "when-as-l": {
+   "means": "You may have left it for later because it seems small, or there is a lot of it.",
+   "next": "Which pass comes next, and would it be the right size?"
+  },
+  "when-as-b": {
+   "means": "You may have wanted to go back because it sounds serious.",
+   "next": "Would it change the plan of the whole or a paragraph? If not, stay here."
+  },
+  "starts-with-the-small": {
+   "means": "You may have put small work first because slips are easy to see.",
+   "next": "Would this work be lost if a paragraph is cut?"
+  },
+  "takes-what-works": {
+   "means": "You may have changed a sound part because it looks unusual.",
+   "next": "What would go wrong if it stayed?"
+  },
+  "more-of-everything": {
+   "means": "You may have added passes or minutes because more seems safer.",
+   "next": "How much time is there?"
+  }
+ },
+ "tasks": {
+  "now-later-or-back": {
+   "title": "Now, later or back?",
+   "about": "This checks that you can decide which pass a finding belongs to."
+  },
+  "mend-the-plan": {
+   "title": "Mend the plan",
+   "about": "This checks that you can find what is wrong with a plan for revising."
+  },
+  "four-kinds-of-faults": {
+   "title": "Four kinds of faults",
+   "materials": "paper, a pencil and a clock",
+   "setup": "An invented draft with one planted fault of each size:\n{d}",
+   "say": "Reading 1: take one minute, look for everything and write down what you find.\nThen do four readings of one minute, one question each. Does every sentence serve the title? Does each belong where it stands? Which sentence is hard to follow? Which word is misspelled?\nCount both lists. Compare: {k}\nWrite the draft anew in the order of the passes.\nCheck three marks: all four faults are gone, nothing sound was lost and the new text reads aloud without a stop.\nWrite which size of fault you missed in reading 1.",
+   "watch": [
+    {
+     "see": "If reading 1 found all four:",
+     "means": "The draft is short.",
+     "next": "On a page of your own the difference grows."
+    },
+    {
+     "see": "If you mended the slip first:",
+     "means": "It jumps at the eye.",
+     "next": "See whether its sentence survived."
+    },
+    {
+     "see": "If you found faults that are not on the list:",
+     "means": "A draft can have more than the planted ones.",
+     "next": "Say which pass each belongs to."
+    },
+    {
+     "see": "If two sentences do not fit after a cut:",
+     "means": "A cut leaves a gap.",
+     "next": "Write one linking word or sentence."
+    }
+   ],
+   "values": {
+    "whole: the clock belongs to another letter; paragraph: the ducks do not belong here; sentence: “due to the fact that”; slip: “sumer”": "\nWhole: the clock belongs to another letter\nParagraph: the ducks do not belong here\nSentence: “due to the fact that”\nSlip: “sumer”",
+    "whole: the cousin has nothing to do with it; paragraph: the blue clothes do not belong here; sentence: the one with “is seen by … is seen by”; slip: “quikly”": "\nWhole: the cousin has nothing to do with it\nParagraph: the blue clothes do not belong here\nSentence: the one with “is seen by … is seen by”\nSlip: “quikly”",
+    "whole: the promise of chess; paragraph: the year of the oven; sentence: “is a thing that is something that”; slip: “smel”": "\nWhole: the promise of chess\nParagraph: the year of the oven\nSentence: “is a thing that is something that”\nSlip: “smel”"
+   }
+  },
+  "my-own-plan": {
+   "title": "My own plan",
+   "materials": "paper, a pencil and your text",
+   "setup": "Take {t}. You have {m}.",
+   "say": "Write the main point of the text in one sentence above the plan.\nMake a table with a line for each pass: question, minutes, done when …\nFor example: “Does each part help my point?”; 15; each part has a yes beside it.\nAdd up the minutes, and keep five for names and slips.\nDo the plan. What belongs to a later pass gets only a mark in the margin.\nCheck three marks: each question takes a yes or no, the minutes add up and after pass 1 something larger than a word has changed, or you can say why not.\nWrite one line for next time: which pass needed more?",
+   "watch": [
+    {
+     "see": "If a question says “Is it good?”:",
+     "means": "Nobody can answer that.",
+     "next": "Ask about one thing: point, order, support or sound."
+    },
+    {
+     "see": "If the first pass eats all the time:",
+     "means": "That happens with a young draft, and the time was well spent.",
+     "next": "Do slips and names, and hand it in."
+    },
+    {
+     "see": "If nothing large changed:",
+     "means": "Either it was sound, or you did not want to touch it.",
+     "next": "Ask a partner to tell you your main point."
+    },
+    {
+     "see": "If the plan is longer than the text:",
+     "means": "Then it is too much.",
+     "next": "Take one careful look."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "when": "You work by a plan: whole text, paragraphs, sentences, slips. What do you do with what you find? Tap one. Then tap the check mark.",
+  "when.n": "The finding has the size of this pass",
+  "when.l": "It is smaller than what this pass looks at",
+  "when.b": "It is larger than what this pass looks at",
+  "when.n1": "Question and answer concern the whole text.",
+  "when.n2": "The order of parts belongs here.",
+  "when.n3": "One of them can go, and that is a change to the plan.",
+  "when.n4": "Its place in the whole is wrong.",
+  "when.n5": "One paragraph has two subjects.",
+  "when.n6": "Support is a matter of the paragraph.",
+  "when.n7": "Links between paragraphs belong here.",
+  "when.n8": "The sentence is the size of this pass.",
+  "when.n9": "How sentences begin is looked at here.",
+  "when.n10": "Wordy turns are caught here.",
+  "when.n11": "Names are checked in the last pass.",
+  "when.n12": "Marks are the business of this pass.",
+  "when.l1": "Line 2 may be cut yet; mark it for the last pass.",
+  "when.l2": "Perhaps you will write a new opening.",
+  "when.l3": "The last pass looks at commas.",
+  "when.l4": "First see whether paragraph 4 stays.",
+  "when.l5": "Words come when the parts stand.",
+  "when.l6": "The next pass goes through the sentences.",
+  "when.l7": "It takes a mark in the margin, no more.",
+  "when.l8": "Words are weighed in the pass for sentences.",
+  "when.l9": "Joining sentences is work for the next pass.",
+  "when.l10": "The last pass takes care of it, though nobody minds if you put it in now.",
+  "when.l11": "Checking numbers belongs to the last pass.",
+  "when.l12": "Names wait for the last pass.",
+  "when.b1": "Without the main point no paragraph can be judged.",
+  "when.b2": "That is a hole in the plan of the whole.",
+  "when.b3": "The claim itself has to be thought over.",
+  "when.b4": "One must go before you polish.",
+  "when.b5": "The pass for paragraphs missed it.",
+  "when.b6": "The whole text ends somewhere else now.",
+  "when.b7": "Moving parts comes before mending sentences.",
+  "when.b8": "No spelling can make up for the missing half.",
+  "when.b9": "The thought has to be finished first.",
+  "when.b10": "A promised part is missing.",
+  "when.b11": "Either a reason or the promise has to change.",
+  "when.b12": "It has to go, and its neighbors need a new link.",
+  "plan.i1": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i1.why": "Spelling in parts that are cut later is work for nothing.",
+  "plan.i2": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i2.why": "Who looks for everything sees what is easiest to see.",
+  "plan.i3": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i3.why": "“Better” does not say where to look.",
+  "plan.i4": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i4.why": "A night between lets you read what stands there and not what you meant.",
+  "plan.i5": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i5.why": "The two most useful looks fit into ten minutes.",
+  "plan.i6": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i6.why": "A good sentence can wait for another text.",
+  "plan.i7": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i7.why": "New reasons bring new sentences that need the pass as well.",
+  "plan.i8": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i8.why": "Without a sign you never know when to go on.",
+  "plan.i9": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i9.why": "A large note may make ten small ones needless.",
+  "plan.i10": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i10.why": "“What is my main point?” tells you more than “Do you like it?”",
+  "plan.i11": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Another form makes the eye wake up.",
+  "plan.i12": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i12.why": "New text has had no pass yet.",
+  "plan.i13": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i13.why": "Large before small, and a night in between helps.",
+  "plan.i14": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i14.why": "You cannot measure without a measure.",
+  "plan.i15": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i15.why": "A short text needs no large plan.",
+  "plan.i16": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i16.why": "After a cut the neighbors have to be joined.",
+  "plan.i17": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i17.why": "A plan names the fault, not only the place.",
+  "plan.i18": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i18.why": "The first saves the content, the last what everybody sees.",
+  "plan.i19": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i19.why": "With empty hands you read for the thought.",
+  "plan.i20": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i20.why": "A pass that is done is done.",
+  "plan.i21": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i21.why": "Only you know what you wanted to say.",
+  "plan.i22": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i22.why": "“Unclear” is about meaning.",
+  "plan.i23": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i23.why": "How it sounds can wait until you know what stays.",
+  "plan.i24": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Fifteen minutes are enough for two looks.",
+  "plan.i25": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Length says nothing about what a paragraph does.",
+  "plan.i26": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i26.why": "Title and claim belong together.",
+  "plan.i27": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i27.why": "A joke helps only if a laugh was missing.",
+  "plan.i28": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i28.why": "A plan needs a place for marks.",
+  "plan.i29": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i29.why": "A list of your own makes the last pass quick.",
+  "plan.i30": "What would mend this plan? Tap one. Then tap the check mark.",
+  "plan.i30.why": "Changing the start gives the end fresh eyes."
+ }
+}

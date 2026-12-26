@@ -1,0 +1,176 @@
+{
+  "title": "Function tables",
+  "intro": "You are learning how to find the rule behind a table of numbers, and how to use it.",
+  "errors": {
+    "checks-the-first-row-only": {
+      "means": "Your rule fits one row but not the others.",
+      "next": "Put the next input into the rule and compare."
+    },
+    "takes-the-output-step": {
+      "means": "The inputs grow by more than 1, so this is not the step for 1.",
+      "next": "Divide the change in the output by the change in the input."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "puts-the-output-in": {
+      "means": "This number came out of the rule, so it does not go in.",
+      "next": "Work backwards from it, undoing the last step first."
+    },
+    "swaps-the-once-and-the-each": {
+      "means": "You mixed up what is added once and what comes with each step.",
+      "next": "Ask what comes out for 0 and what 1 more input adds."
+    },
+    "thinks-zero-gives-zero": {
+      "means": "A rule can add a number at the end, even when the input is 0.",
+      "next": "Put 0 into the rule and work it out."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than the table can show.",
+      "next": "Look for one case that breaks it."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "adds-instead-of-pairing": {
+      "means": "A row is a pair, input then output, so the two numbers stay apart.",
+      "next": "Put the input first in the point."
+    },
+    "takes-any-growth-for-even": {
+      "means": "A table can grow without growing by equal steps.",
+      "next": "Write each step between the rows and compare them."
+    },
+    "ignores-the-gap": {
+      "means": "The inputs are not 1 apart, so one row step covers more than 1.",
+      "next": "Check how far apart the inputs are."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "uses-one-row-only": {
+      "means": "One row alone cannot settle which rule it is.",
+      "next": "Try your rule on all the rows."
+    },
+    "stops-after-one-step": {
+      "means": "The rule has two steps, and only one of them is done.",
+      "next": "Check what still has to be done to the number."
+    },
+    "one-off": {
+      "means": "Your number is one too many or one too few.",
+      "next": "Work it out once more, step by step."
+    }
+  },
+  "tasks": {
+    "two-things-to-each-number": {
+      "title": "The hidden rule",
+      "about": "This checks that you can find a two-step rule in a table and use it."
+    },
+    "write-the-rule": {
+      "title": "Write the rule",
+      "about": "This checks that you can write the rule of a table as y = …"
+    },
+    "does-the-rule-fit": {
+      "title": "Does the rule fit?",
+      "about": "This checks that you test a rule on every row and can find slips."
+    },
+    "the-secret-rule": {
+      "title": "The secret rule",
+      "materials": "paper, a pencil, a second sheet to cover with",
+      "setup": "The secret rule is:\n{r}\nWith a partner, do not show it. Alone, cover it and work from the table a day later.",
+      "say": "1. Make a table for the inputs {i}, in this order.\nCheck: {o}.\n2. Why are the inputs mixed up?\n3. Find the rule from the table. Sort the rows. Find the step for 1, then the output for 0.\n4. Test it on every row.\n5. Backwards: {b} came out. What went in?\nCheck: {k}, since you {w}.\n6. Draw the rows as points. What do you see?\n7. Make a table with a first row that two rules fit.",
+      "watch": [
+        {
+          "see": "If your rule fits only one row:",
+          "means": "The first idea was not tested yet.",
+          "next": "Put in the next input."
+        },
+        {
+          "see": "If you read the step from inputs that are not 1 apart:",
+          "means": "The gap between the inputs was left out.",
+          "next": "Divide the change of the output by the change of the input."
+        },
+        {
+          "see": "If a rule that looks different gives the same table:",
+          "means": "It may be the same rule, such as 2(x + 3) and 2x + 6.",
+          "next": "Test it with three inputs."
+        },
+        {
+          "see": "If you work backwards and get the wrong input:",
+          "means": "The last step must be undone first.",
+          "next": "Run your input forward again."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "ftab.i1": "Which rule fits every row? Tap one. Then tap the check mark.",
+    "ftab.i1.why": "3 × 1 + 2 = 5, 3 × 2 + 2 = 8, 3 × 3 + 2 = 11.",
+    "ftab.i2": "The inputs go up by 2. Which rule fits? Tap one. Then tap the check mark.",
+    "ftab.i2.why": "4 more for 2 steps means 2 for each step: 2 × 2 + 1 = 5, 2 × 4 + 1 = 9.",
+    "ftab.i3": "Which rule makes the output fall? Tap one. Then tap the check mark.",
+    "ftab.i3.why": "7 − 0 = 7, 7 − 1 = 6, 7 − 2 = 5.",
+    "ftab.i4": "What happens from row to row? Tap one. Then tap the check mark.",
+    "ftab.i4.why": "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81. The steps 6, 18, 54 are not equal.",
+    "ftab.i5": "Which rule belongs to this table? Tap one. Then tap the check mark.",
+    "ftab.i5.why": "3x − 2 fits rows 1 and 2, but for 3 it gives 7.",
+    "ftab.i6": "What comes out for x = 5? Tap one. Then tap the check mark.",
+    "ftab.i6.why": "4 × 5 = 20, and 20 − 1 = 19.",
+    "ftab.i7": "33 came out. What went in? Tap one. Then tap the check mark.",
+    "ftab.i7.why": "Go backwards: 33 + 2 = 35, and 35 ÷ 5 = 7.",
+    "ftab.i8": "Is this a function? Tap one. Then tap the check mark.",
+    "ftab.i8.why": "The same output may come again and again.",
+    "ftab.i9": "Can this table belong to a function? Tap one. Then tap the check mark.",
+    "ftab.i9.why": "A function gives each input exactly one output.",
+    "ftab.i10": "By how much does y grow? Tap one. Then tap the check mark.",
+    "ftab.i10.why": "One more x adds 2. The 3 is added only once.",
+    "ftab.i11": "What comes out for input 0? Tap one. Then tap the check mark.",
+    "ftab.i11.why": "The step is 4. Three steps back from 10 are 6, 2 and −2. The rule is y = 4x − 2.",
+    "ftab.i12": "The inputs are tens. Which rule fits? Tap one. Then tap the check mark.",
+    "ftab.i12.why": "20 more for 10 steps is 2 for each. Then 2 × 10 + 5 = 25.",
+    "ftab.i13": "A rule fits the first row. What now? Tap one. Then tap the check mark.",
+    "ftab.i13.why": "4 × 2 = 8, not 6. The rule y = 2x + 2 fits all three.",
+    "ftab.i14": "How many rules send 2 to 8? Tap one. Then tap the check mark.",
+    "ftab.i14.why": "4x, x + 6, x³, 3x + 2, 2x + 4 and so on. One row does not settle the rule.",
+    "ftab.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "ftab.i15.why": "3 for each step means 3x. The rule is y = 3x + 1.",
+    "ftab.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "ftab.i16.why": "6 − 8 = −2.",
+    "ftab.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "ftab.i17.why": "It fits all rows: 6, 11, 16.",
+    "ftab.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "ftab.i18.why": "The inputs go up by 2, so it is 3 for each step: y = 3x + 1.",
+    "ftab.i19": "Which table fits the story? Tap one. Then tap the check mark.",
+    "ftab.i19.why": "For 0 miles you pay 4 already. Then 2 more for each mile.",
+    "ftab.i20": "Which rule fits the candle? Tap one. Then tap the check mark.",
+    "ftab.i20.why": "After 0 hours it is 20 cm, after 1 hour 17 cm.",
+    "ftab.i21": "Which input is missing? Tap one. Then tap the check mark.",
+    "ftab.i21.why": "y = 2x + 5. From 15: 15 − 5 = 10, and 10 ÷ 2 = 5.",
+    "ftab.i22": "How do the points lie? Tap one. Then tap the check mark.",
+    "ftab.i22.why": "Each step to the right goes up by the same amount, 2.",
+    "ftab.i23": "Which point belongs to this row? Tap one. Then tap the check mark.",
+    "ftab.i23.why": "The input goes across and stands first.",
+    "ftab.i24": "In which table does y grow evenly? Tap one. Then tap the check mark.",
+    "ftab.i24.why": "The steps are 2 and 2. In the others they are 3 and 6, or 1 and 3.",
+    "ftab.i25": "The rows are not in order. Which rule fits? Tap one. Then tap the check mark.",
+    "ftab.i25.why": "All three send 5 to 17. Only 3x + 2 also gives 5 and 11.",
+    "ftab.i26": "Which rule fits below zero too? Tap one. Then tap the check mark.",
+    "ftab.i26.why": "−3 × (−1) = 3, −3 × 0 = 0, −3 × 1 = −3.",
+    "ftab.i27": "Does y grow evenly here? Tap one. Then tap the check mark.",
+    "ftab.i27.why": "From 2 to 4 are two steps, and 2 × 3 = 6.",
+    "ftab.i28": "What comes out for −2, −1, 0? Tap one. Then tap the check mark.",
+    "ftab.i28.why": "(−2)² + 1 = 5, (−1)² + 1 = 2, 0² + 1 = 1.",
+    "ftab.i29": "Which outputs belong to 1, 2, 5? Tap one. Then tap the check mark.",
+    "ftab.i29.why": "10 ÷ 1, 10 ÷ 2, 10 ÷ 5.",
+    "ftab.i30": "For which inputs do both rules agree? Tap one. Then tap the check mark.",
+    "ftab.i30.why": "0 and 0, 4 and 4. For 1 they give 2 and 1.",
+    "ftab.i31": "How do these two rules go together? Tap one. Then tap the check mark.",
+    "ftab.i31.why": "2(x + 3) = 2x + 6. For 1 both give 8."
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Calculating with scientific notation",
+  "intro": "You are learning how to multiply, divide, add and subtract numbers written with powers of ten.",
+  "errors": {
+    "front-number-out-of-range": {
+      "means": "The front number must be at least 1 and less than 10.",
+      "next": "Move one 10 into the power."
+    },
+    "takes-times-for-plus": {
+      "means": "You mixed up adding with multiplying.",
+      "next": "Look at the sign between the two numbers again."
+    },
+    "adds-unlike-powers": {
+      "means": "Front numbers may be added only when the powers are equal.",
+      "next": "Write both numbers out, or make the powers equal first."
+    },
+    "squares-the-power-only": {
+      "means": "A square multiplies the whole number by itself.",
+      "next": "Write the number twice with a × between."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is certain.",
+      "next": "Look for one case that breaks it."
+    },
+    "looks-at-the-front-number-only": {
+      "means": "The power of ten counts for more than the front number.",
+      "next": "Compare the exponents first."
+    },
+    "takes-the-difference-for-the-factor": {
+      "means": "Each step in the exponent is a factor of 10.",
+      "next": "Write out the tens and multiply them."
+    },
+    "mixes-up-times-and-divided": {
+      "means": "Times adds the exponents, and divide subtracts them.",
+      "next": "Write the tens out and count them."
+    }
+  },
+  "tasks": {
+    "multiply-and-adjust": {
+      "title": "Multiply and adjust",
+      "about": "This checks that you can multiply in scientific notation."
+    },
+    "times-or-divided": {
+      "title": "Times or divided?",
+      "about": "This checks that you keep the two rules apart."
+    },
+    "powers-at-work": {
+      "title": "Powers at work",
+      "about": "This checks that you can estimate and find slips with powers of ten."
+    },
+    "a-rough-count": {
+      "title": "A rough count",
+      "materials": "paper, a pencil",
+      "setup": "Your question:\n{q}",
+      "say": "1. Guess first. How many digits will the answer have?\n2. Use this rough fact:\n{f}.\nWrite both numbers in scientific notation.\n3. Multiply:\n{c}.\nBring the answer into the right form.\nCheck: {a}.\n4. Say the true number is only half as large as this rough fact. Does that change the front number or the exponent of your answer?\n5. Say your answer as an ordinary number in words.\n6. Make a rough count of your own from two facts. Write how sure you are of each.",
+      "watch": [
+        {
+          "see": "If you multiplied the exponents:",
+          "means": "The powers are factors next to each other.",
+          "next": "Write 10² × 10³ as five tens."
+        },
+        {
+          "see": "If your front number is 10 or more:",
+          "means": "One step is still missing.",
+          "next": "Move one 10 into the power."
+        },
+        {
+          "see": "If you gave the answer with many digits:",
+          "means": "The facts are rough, so the answer is too.",
+          "next": "Keep one or two digits."
+        },
+        {
+          "see": "If your guess missed by one digit or none:",
+          "means": "You have a good sense of size.",
+          "next": "Try it with a larger unit."
+        }
+      ],
+      "values": {
+        "a full page has roughly 1,500 letters": "a full page has roughly 1,500 letters (a rough guess)",
+        "a liter has about 2 × 10⁴ drops": "a liter has about 2 × 10⁴ drops (a rough guess)",
+        "a gram has about 50 grains, and 10 kg are 10⁴ g": "a gram has about 50 grains (a rough guess), and 10 kg are 10⁴ g"
+      }
+    }
+  },
+  "lines": {
+    "scib.i1": "What is the product? Tap one. Then tap the check mark.",
+    "scib.i1.why": "2 × 4 = 8, and 3 + 5 = 8.",
+    "scib.i2": "What is the quotient? Tap one. Then tap the check mark.",
+    "scib.i2.why": "9 ÷ 3 = 3, and 8 − 2 = 6.",
+    "scib.i3": "What is the product in scientific notation? Tap one. Then tap the check mark.",
+    "scib.i3.why": "20 × 10⁹ has the right value, but 20 is not less than 10. In the right form it is 2 × 10¹⁰.",
+    "scib.i4": "What comes out in scientific notation? Tap one. Then tap the check mark.",
+    "scib.i4.why": "0.75 × 10⁵ = 7.5 × 10⁴ = 75,000.",
+    "scib.i5": "What is the product of these small numbers? Tap one. Then tap the check mark.",
+    "scib.i5.why": "18 × 10⁻⁵ = 1.8 × 10⁻⁴. From −5 one step up is −4.",
+    "scib.i6": "What do you get when the exponent below is negative? Tap one. Then tap the check mark.",
+    "scib.i6.why": "3 − (−2) = 5. Dividing by a small number gives a large one.",
+    "scib.i7": "What is the sum? Tap one. Then tap the check mark.",
+    "scib.i7.why": "300,000 + 400,000 = 700,000. The power stays.",
+    "scib.i8": "What do these add up to? Tap one. Then tap the check mark.",
+    "scib.i8.why": "400,000 + 30,000 = 430,000. Make the powers equal first: 4 × 10⁵ + 0.3 × 10⁵.",
+    "scib.i9": "What is left? Tap one. Then tap the check mark.",
+    "scib.i9.why": "5,000,000 − 500,000 = 4,500,000.",
+    "scib.i10": "What is the square of this number? Tap one. Then tap the check mark.",
+    "scib.i10.why": "2,000 × 2,000 = 4,000,000.",
+    "scib.i11": "How long does sunlight take to get here? Tap one. Then tap the check mark.",
+    "scib.i11.why": "1.5 ÷ 3 = 0.5 and 8 − 5 = 3: 0.5 × 10³ = 500 seconds, a little over 8 minutes.",
+    "scib.i12": "How far does light get in a year? Tap one. Then tap the check mark.",
+    "scib.i12.why": "3 × 3 = 9, and 5 + 7 = 12.",
+    "scib.i13": "How many screws is that? Tap one. Then tap the check mark.",
+    "scib.i13.why": "20 × 10⁵ = 2 × 10⁶, two million.",
+    "scib.i14": "How thick is one sheet? Tap one. Then tap the check mark.",
+    "scib.i14.why": "−2 − 2 = −4. That is 0.0001 m, a tenth of a millimeter.",
+    "scib.i15": "Which estimate fits? Tap one. Then tap the check mark.",
+    "scib.i15.why": "4 × 2 = 8, and 7 + 2 = 9.",
+    "scib.i16": "Why does the exponent go up by 1? Tap one. Then tap the check mark.",
+    "scib.i16.why": "The 10 out of the front number goes into the power, and the value stays.",
+    "scib.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "scib.i17.why": "21 = 2.1 × 10, so the exponent grows: 2.1 × 10⁶.",
+    "scib.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "scib.i18.why": "Subtract the exponents: 3 × 10⁴ = 30,000.",
+    "scib.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "scib.i19.why": "−3 + 5 = 2, and 0.002 × 400,000 = 800.",
+    "scib.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "scib.i20.why": "30,000 + 500 = 30,500 = 3.05 × 10⁴.",
+    "scib.i21": "By how many places must you adjust at most? Tap one. Then tap the check mark.",
+    "scib.i21.why": "The product is at least 1 and less than 100. So it has one digit too many at most.",
+    "scib.i22": "What is n? Tap one. Then tap the check mark.",
+    "scib.i22.why": "5 × 2 = 10 gives one 10 more: n + 3 + 1 = 9.",
+    "scib.i23": "What is half of it? Tap one. Then tap the check mark.",
+    "scib.i23.why": "Half of 300,000,000 is 150,000,000. Only the front number is halved.",
+    "scib.i24": "What is 100 times as much? Tap one. Then tap the check mark.",
+    "scib.i24.why": "100 = 10², and −3 + 2 = −1: 0.0025 becomes 0.25.",
+    "scib.i25": "Which product is largest? Tap one. Then tap the check mark.",
+    "scib.i25.why": "4 × 10¹⁰ against 8.1 × 10⁹ and 9 × 10⁹.",
+    "scib.i26": "What does the calculator show for this product? Tap one. Then tap the check mark.",
+    "scib.i26.why": "600,000 × 2,000 = 1,200,000,000.",
+    "scib.i27": "How many Moons have the mass of Earth? Tap one. Then tap the check mark.",
+    "scib.i27.why": "5.97 ÷ 7.35 is about 0.812, and 10²⁴ ÷ 10²² = 100.",
+    "scib.i28": "What is this sum? Tap one. Then tap the check mark.",
+    "scib.i28.why": "1,000 + 1,000 = 2,000. 10⁶ would be the product.",
+    "scib.i29": "When do you add the exponents of 10? Tap one. Then tap the check mark.",
+    "scib.i29.why": "Four tens and three more tens as factors make seven.",
+    "scib.i30": "What is it? Tap one. Then tap the check mark.",
+    "scib.i30.why": "Any number except 0 divided by itself is 1: 1 × 10⁰.",
+    "scib.i31": "What is the result as a plain number? Tap one. Then tap the check mark.",
+    "scib.i31.why": "−6 + 6 = 0, and 10⁰ = 1."
+  }
+}

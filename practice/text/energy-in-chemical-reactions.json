@@ -1,0 +1,222 @@
+{
+ "title": "Energy in chemical reactions",
+ "intro": "You are learning why some reactions give energy off and others take it in. You do this by counting what breaking and forming bonds costs and gives.",
+ "errors": {
+  "breaking-gives": {
+   "means": "You may think that breaking a bond sets energy free.",
+   "next": "Ask whether you have to pull the atoms apart or they snap together."
+  },
+  "turns-the-arrow": {
+   "means": "You may have turned “in” and “out” round.",
+   "next": "Compare what was spent with what came back, and see which is larger."
+  },
+  "adds-both": {
+   "means": "You may have added the cost and the gain.",
+   "next": "Take the difference between what was spent and what came back."
+  },
+  "counts-each-once": {
+   "means": "You may have counted each kind of bond only once.",
+   "next": "Ask how many bonds of that kind there are, and multiply."
+  },
+  "takes-the-other-side": {
+   "means": "You may have used the other side of the equation or graph.",
+   "next": "Remember that bonds on the left are broken and bonds on the right are formed."
+  },
+  "energy-from-nothing": {
+   "means": "You may have let energy appear or vanish.",
+   "next": "Ask where the energy was before, since it is only passed on."
+  },
+  "tell-as-c": {
+   "means": "You may have chosen “it costs energy” because a gain comes later in the reaction.",
+   "next": "Judge this step alone and ask whether a bond is loosened in it."
+  },
+  "tell-as-g": {
+   "means": "You may have chosen “it gives energy off” because the whole reaction gives energy off.",
+   "next": "Judge this step alone and ask whether a bond is formed in it."
+  },
+  "tell-as-n": {
+   "means": "You may have chosen “neither” because it looks like a mere change of place, name or amount.",
+   "next": "Ask whether any bond breaks or forms."
+  }
+ },
+ "tasks": {
+  "bond-accounts": {
+   "title": "Bond accounts",
+   "about": "This checks that you can reckon the energy of a reaction from its bonds."
+  },
+  "costs-gives-neither": {
+   "title": "Costs or gives?",
+   "about": "This checks that you can tell which single steps cost energy and which give it off."
+  },
+  "keep-the-accounts": {
+   "title": "Keep the accounts",
+   "materials": "paper, a pencil and a ruler. Bond numbers in kJ: H–H 436, Cl–Cl 243, H–Cl 432, F–F 160, H–F 569, Br–Br 190, H–Br 370, O=O 498, O–H 464, N≡N 946, N–H 390",
+   "setup": "Take this reaction:\n{q}",
+   "say": "1. Draw all the molecules, with one line for each bond.\n2. Write two columns: spent for breaking, gained by forming.\n3. Work out the balance.\n4. Draw the energy graph: start, hill and end.\n5. Compare: {r}.",
+   "watch": [
+    {
+     "see": "If you count H₂O as one bond:",
+     "means": "It has two O–H bonds, so two molecules have four.",
+     "next": "Draw the lines and count them."
+    },
+    {
+     "see": "If your graph has no hill:",
+     "means": "Some bonds must loosen first.",
+     "next": "Draw a bump, whose height does not follow from this table."
+    },
+    {
+     "see": "When your numbers differ a little from a book:",
+     "means": "The table gives averages.",
+     "next": "Compare the direction and the size, not the last digit."
+    }
+   ],
+   "safety": "Use paper only. Never make or mix these gases at home.",
+   "values": {
+    "H₂ + Cl₂ → 2 HCl": "H₂ + Cl₂ → 2 HCl",
+    "spent 679, gained 864; 185 kJ go out; the end lies lower": "679 spent and 864 gained, so 185 kJ go out and the end lies lower",
+    "H₂ + F₂ → 2 HF": "H₂ + F₂ → 2 HF",
+    "spent 596, gained 1,138; 542 kJ go out": "596 spent and 1,138 gained, so 542 kJ go out",
+    "2 H₂ + O₂ → 2 H₂O": "2 H₂ + O₂ → 2 H₂O",
+    "spent 1,370, gained 1,856; 486 kJ go out": "1,370 spent and 1,856 gained, so 486 kJ go out",
+    "N₂ + 3 H₂ → 2 NH₃": "N₂ + 3 H₂ → 2 NH₃",
+    "spent 2,254, gained 2,340; 86 kJ go out": "2,254 spent and 2,340 gained, so 86 kJ go out",
+    "2 HBr → H₂ + Br₂": "2 HBr → H₂ + Br₂",
+    "spent 740, gained 626; 114 kJ go in; the end lies higher": "740 spent and 626 gained, so 114 kJ go in and the end lies higher",
+    "2 H₂O → 2 H₂ + O₂": "2 H₂O → 2 H₂ + O₂",
+    "spent 1,856, gained 1,370; 486 kJ go in": "1,856 spent and 1,370 gained, so 486 kJ go in"
+   }
+  },
+  "mend-the-energy-account": {
+   "title": "Mend the account",
+   "materials": "paper and a pencil",
+   "setup": "An account reads:\n{x}",
+   "say": "1. Find the first wrong line.\n2. Compare: {e}.\n3. Write the right last line.\n4. Say in one sentence how you would warn a friend about this slip.",
+   "watch": [
+    {
+     "see": "If you mend the last line only:",
+     "means": "The slip may stand earlier.",
+     "next": "Test each line alone."
+    },
+    {
+     "see": "When your warning is only “be careful”:",
+     "means": "That helps nobody.",
+     "next": "Name the trap: count, direction or order."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "1 Burning breaks the bonds in methane. 2 Breaking sets energy free. 3 So the flame is hot.": "1. “Burning breaks the bonds in methane.”\n2. “Breaking sets energy free.”\n3. “So the flame is hot.”",
+    "line 2: breaking costs; the new bonds in CO₂ and H₂O give more back": "line 2 is wrong, since breaking costs energy and the new bonds in CO₂ and H₂O give more back",
+    "1 Spent: 436 + 243 = 679. 2 Gained: 432. 3 So 247 go in.": "1. “Spent: 436 + 243 = 679.”\n2. “Gained: 432.”\n3. “So 247 go in.”",
+    "line 2: two H–Cl form: 864; so 185 go out": "line 2 is wrong, since two H–Cl bonds form and give 864, so 185 go out",
+    "1 Spent 700. 2 Gained 450. 3 So 1,150 go out.": "1. “Spent 700.”\n2. “Gained 450.”\n3. “So 1,150 go out.”",
+    "line 3: subtract: 250 go in": "line 3 is wrong, since you subtract, and 250 go in",
+    "1 The reaction gives off energy. 2 So it needs no push at the start.": "1. “The reaction gives off energy.”\n2. “So it needs no push at the start.”",
+    "line 2: even then some bonds must loosen first": "line 2 is wrong, since even then some bonds must loosen first",
+    "1 A spark of 1 unit starts it. 2 500 units come out. 3 So 499 units were made from nothing.": "1. “A spark of 1 unit starts it.”\n2. “500 units come out.”\n3. “So 499 units were made from nothing.”",
+    "line 3: they were stored in the fuel and the oxygen": "line 3 is wrong, since the units were stored in the fuel and the oxygen"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many kJ does the breaking cost? Tap one. Then tap the check mark.",
+  "num.i1.why": "Breaking costs 1 × 436 + 1 × 243 = 679 kJ.",
+  "num.i2": "How many kJ does the forming set free? Tap one. Then tap the check mark.",
+  "num.i2.why": "Two bonds form, so 2 × 432 = 864 kJ is set free.",
+  "num.i3": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i3.why": "The gain is larger than the cost, and 864 − 679 = 185 kJ.",
+  "num.i4": "How many kJ does the breaking cost? Tap one. Then tap the check mark.",
+  "num.i4.why": "Breaking costs 1 × 436 + 1 × 160 = 596 kJ.",
+  "num.i5": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i5.why": "The cost is larger than the gain, and 1,138 − 596 = 542 kJ.",
+  "num.i6": "How many kJ does the forming set free? Tap one. Then tap the check mark.",
+  "num.i6.why": "Two bonds form, so 2 × 370 = 740 kJ is set free.",
+  "num.i7": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i7.why": "The gain is larger than the cost, and 740 − 626 = 114 kJ.",
+  "num.i8": "How many kJ does the breaking cost? Tap one. Then tap the check mark.",
+  "num.i8.why": "Breaking costs 2 × 436 + 1 × 498 = 1,370 kJ.",
+  "num.i9": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i9.why": "The gain is larger than the cost, and 1,856 − 1,370 = 486 kJ.",
+  "num.i10": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i10.why": "The cost is larger than the gain, and 2,340 − 2,254 = 86 kJ.",
+  "num.i11": "How many kJ does the forming set free? Tap one. Then tap the check mark.",
+  "num.i11.why": "All bonds together give 2 × 799 + 4 × 464 = 3,454 kJ.",
+  "num.i12": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i12.why": "The gain is larger than the cost, and 3,454 − 2,656 = 798 kJ.",
+  "num.i13": "Why does nothing happen? Tap one. Then tap the check mark.",
+  "num.i13.why": "The hill at the start is high, so few meetings get over it until a spark comes.",
+  "num.i14": "What does the way back need? Tap one. Then tap the check mark.",
+  "num.i14.why": "The way back needs the same amount that the way there set free.",
+  "num.i15": "Which step of a reaction is this a picture of? Tap one. Then tap the check mark.",
+  "num.i15.why": "You must pull to part two magnets, and they snap together by themselves.",
+  "num.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i16.why": "Breaking bonds costs energy, and it is set free as the bonds in CO₂ and H₂O form.",
+  "num.i17": "Which one is harder to break? Tap one. Then tap the check mark.",
+  "num.i17.why": "The larger number means a higher cost, and 946 is larger than 436.",
+  "num.i18": "Which number explains it best? Tap one. Then tap the check mark.",
+  "num.i18.why": "The triple bond in N₂ costs much energy to break.",
+  "num.i19": "How high is the hill? Tap one. Then tap the check mark.",
+  "num.i19.why": "The hill runs from the start to the top, so 90 − 50 = 40.",
+  "num.i20": "How much energy goes out in the end? Tap one. Then tap the check mark.",
+  "num.i20.why": "The end lies below the start, and 50 − 20 = 30.",
+  "num.i21": "What kind of reaction is it? Tap one. Then tap the check mark.",
+  "num.i21.why": "The end lies above the start, so 60 − 30 = 30 goes in.",
+  "num.i22": "How high is the hill then? Tap one. Then tap the check mark.",
+  "num.i22.why": "Backward, the climb starts at 60 and ends at 95, so it is 35.",
+  "num.i23": "What does the reaction do to its surroundings? Tap one. Then tap the check mark.",
+  "num.i23.why": "The balance is 500 − 500 = 0.",
+  "num.i24": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i24.why": "More is spent than comes back, so 700 − 450 = 250 goes in.",
+  "num.i25": "What is better? Tap one. Then tap the check mark.",
+  "num.i25.why": "Energy is never made; the stored energy only moves to the surroundings.",
+  "num.i26": "Where is that energy later? Tap one. Then tap the check mark.",
+  "num.i26.why": "The energy is stored in sugar and oxygen and comes out when they react.",
+  "num.i27": "What is the reason? Tap one. Then tap the check mark.",
+  "num.i27.why": "Each fuel has its own balance of bonds broken and formed.",
+  "num.i28": "What is the mistake? Tap one. Then tap the check mark.",
+  "num.i28.why": "The balance is the difference, so 864 − 679 = 185 kJ.",
+  "num.i29": "What is the balance? Tap one. Then tap the check mark.",
+  "num.i29.why": "Breaking costs 590 and forming gives 586, so 4 kJ goes in.",
+  "num.i30": "What does it cost to break them all? Tap one. Then tap the check mark.",
+  "num.i30.why": "There are four bonds, so 4 × 415 = 1,660 kJ.",
+  "num.i31": "What does that mean for a sum from it? Tap one. Then tap the check mark.",
+  "num.i31.why": "The same kind of bond differs a little from molecule to molecule.",
+  "tell.r1": "A bond is pulled apart, so it costs 436 kJ for one mole.",
+  "tell.r2": "A bond is broken, so it costs energy, even in a fire.",
+  "tell.r3": "Bonds loosen here, so this is part of the climb up the hill.",
+  "tell.r4": "Its O–H bonds break, so it costs energy.",
+  "tell.r5": "A bond is torn open, so it costs 946 kJ for one mole.",
+  "tell.r6": "The line goes up the graph, so energy is spent on the climb.",
+  "tell.r7": "A C=O bond breaks, so it costs energy.",
+  "tell.r8": "A bond is broken, so it costs energy, and the light pays for it.",
+  "tell.r9": "A link is opened, so the breaking itself costs energy.",
+  "tell.r10": "A bond is broken, so it costs 415 kJ for one mole.",
+  "tell.r11": "The line goes up the graph, so the reverse reaction is climbing.",
+  "tell.r12": "A new bond forms, so it gives 436 kJ for one mole.",
+  "tell.r13": "A new bond forms, so energy is set free and drives the engine.",
+  "tell.r14": "New C=O bonds form, so energy is set free.",
+  "tell.r15": "The line goes down the graph, so energy is given off.",
+  "tell.r16": "A new bond forms, so it gives 243 kJ for one mole.",
+  "tell.r17": "A new bond forms, so it gives 569 kJ for one mole.",
+  "tell.r18": "A new bond forms, so energy is set free.",
+  "tell.r19": "The ions attract and hold together, so energy is set free.",
+  "tell.r20": "Three new N–H bonds form, so energy is set free.",
+  "tell.r21": "A bond forms anew, so energy is set free.",
+  "tell.r22": "A new bond forms, so it gives 498 kJ for one mole.",
+  "tell.r23": "No bond changes, so no energy is spent or gained by a reaction.",
+  "tell.r24": "No bond forms or breaks, so nothing is spent or gained.",
+  "tell.r25": "Only the writing changes, so no bond breaks or forms.",
+  "tell.r26": "No bonds form between these atoms, so nothing is spent or gained.",
+  "tell.r27": "No bond changes, so nothing is spent or gained.",
+  "tell.r28": "The cost and the gain are equal, so the balance is zero.",
+  "tell.r29": "Only the label changes, so no bond breaks or forms.",
+  "tell.r30": "The cost equals the gain, so the balance is zero.",
+  "tell.r31": "Its bonds stay as they are, so nothing is spent or gained.",
+  "tell.r32": "The bonds stay closed, so nothing is spent or gained.",
+  "tell.r33": "Counting changes nothing in the molecule, so no bond breaks or forms.",
+  "tell": "Taken by itself, does this step cost energy or give it off? Tap one. Then tap the check mark.",
+  "tell.c": "Something that holds together is pulled apart, or something is lifted up the energy graph.",
+  "tell.g": "Something joins and holds together, or goes down the energy graph.",
+  "tell.n": "No bond changes, or cost and gain are equal."
+ }
+}

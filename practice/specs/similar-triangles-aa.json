@@ -1,0 +1,536 @@
+{
+ "topic": "similar-triangles-aa",
+ "learner": "self",
+ "understand": {
+  "similar": "similar means the same shape: equal angles, and all sides multiplied by one number",
+  "aa": "two pairs of equal angles are enough: AA",
+  "why": "the third angles must be equal too, because each sum is 180°",
+  "not": "one pair of equal angles is not enough, unless both triangles are of a special kind",
+  "parallel": "a line parallel to one side cuts off a similar triangle",
+  "same": "similar is not congruent: the size may differ",
+  "pair": "matching sides lie across from equal angles"
+ },
+ "can": {
+  "side": {
+   "claim": "produce",
+   "does": "finds the scale factor and a side"
+  },
+  "decide": {
+   "claim": "recognize",
+   "does": "decides from the angles whether triangles are similar, not similar, or not settled"
+  },
+  "mirror": {
+   "claim": "transfer",
+   "does": "finds a height with a mirror and similar triangles"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the error in a worked answer and explains why two angles are enough"
+  }
+ },
+ "errors": {
+  "forgets-the-third-angle": {
+   "looks": "compares only the angles that are written down",
+   "suggests": "the third angle follows from the other two",
+   "next": "work out the third angle of both triangles"
+  },
+  "matches-one-pair-only": {
+   "looks": "takes one equal angle, or a general likeness, for enough",
+   "suggests": "two pairs of equal angles are needed",
+   "next": "how large are the other two angles?"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-times-as-large",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "factor",
+     "side"
+    ]
+   }
+  },
+  {
+   "id": "same-shape-or-not",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "yes": "similar for sure",
+     "no": "not similar",
+     "open": "not settled yet"
+    },
+    "ask": "aa",
+    "items": [
+     {
+      "g": "yes",
+      "t": "angles 40° and 60°; angles 60° and 80°",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "yes",
+      "t": "angles 35° and 90°; angles 55° and 90°",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "yes",
+      "t": "both have three equal sides",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "yes",
+      "t": "both are right triangles with two equal sides",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "yes",
+      "t": "angles 100° and 30°; angles 50° and 30°",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "yes",
+      "t": "DE is parallel to BC, D on AB, E on AC: triangles ADE and ABC",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "yes",
+      "t": "AB and CD are parallel; AD and BC cross at M: triangles ABM and DCM",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "yes",
+      "t": "a right triangle and a smaller one that shares an acute angle and has a right angle too",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "yes",
+      "t": "angles 25° and 65°; angles 65° and 90°",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "yes",
+      "t": "both have an angle of 20° between two equal sides",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "yes",
+      "t": "angles 72° and 72°; angles 36° and 72°",
+      "e": {
+       "no": "forgets-the-third-angle",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "no",
+      "t": "angles 40° and 60°; angles 40° and 70°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "no",
+      "t": "one has a right angle; the other has angles 50° and 60°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "no",
+      "t": "angles 30° and 60°; angles 45° and 90°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "no",
+      "t": "one has three equal sides; the other has an angle of 50°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "no",
+      "t": "angles 100° and 30°; angles 100° and 40°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "no",
+      "t": "one has an angle of 120°; the other has angles 20° and 80°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "no",
+      "t": "both are right triangles; one has 30°, the other has 50°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "no",
+      "t": "angles 45° and 45°; angles 45° and 60°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "no",
+      "t": "one has an angle of 95°; the other has a right angle",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "no",
+      "t": "angles 10° and 20°; angles 20° and 30°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "no",
+      "t": "angles 70° and 55°; angles 70° and 60°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "open": "forgets-the-third-angle"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "open",
+      "t": "both have an angle of 50°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "open",
+      "t": "both are right triangles",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "open",
+      "t": "both have two equal sides",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "open",
+      "t": "both have two equal sides and an angle of 40°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "open",
+      "t": "one has angles 50° and 60°; the other has an angle of 70°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "open",
+      "t": "both have a side of 6 cm",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "open",
+      "t": "a right triangle with 35°; another right triangle",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "open",
+      "t": "both have an angle over 90°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "open",
+      "t": "both have the same area",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "open",
+      "t": "D lies on AB and E on AC: triangles ADE and ABC",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "open",
+      "t": "one has angles 80° and 20°; the other has an angle of 80°",
+      "e": {
+       "yes": "matches-one-pair-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "height-with-a-mirror",
+   "can": "mirror",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "40 cm",
+      "t": "a door frame"
+     },
+     {
+      "d": "50 cm",
+      "t": "a shelf or a cupboard"
+     },
+     {
+      "d": "60 cm",
+      "t": "a door frame"
+     },
+     {
+      "d": "30 cm",
+      "t": "a lamp switch or a picture"
+     }
+    ]
+   },
+   "materials": "a flat mirror, or a phone with a dark screen; a tape measure; paper; a pencil",
+   "setup": "indoors: lay the mirror flat on the floor, {d} away from the wall below {t}; mark a small point M on its middle with a paper dot",
+   "ask": "step back in a straight line until you see the top edge of {t} exactly at M | measure from M to your feet, and from the floor to your eyes | sketch it from the side: two right triangles that meet at M | light leaves the mirror at the angle at which it came in: which angles are equal? why are the triangles similar? | write: height / {d} = eye height / distance from M to your feet, and work it out | now measure the real height: how close were you? | explain to a partner, or aloud, why two equal angles were enough",
+   "watch": [
+    {
+     "see": "the result is far too large or too small",
+     "means": "the two distances may be swapped",
+     "next": "the height belongs to the distance on the same side of M"
+    },
+    {
+     "see": "only the right angles are named",
+     "means": "that is one pair; two are needed",
+     "next": "what do the two rays do at the mirror?"
+    },
+    {
+     "see": "the result is a few centimeters off",
+     "means": "the point M, the wall or your eyes were not exact",
+     "next": "step back and look once more, then take the mean"
+    },
+    {
+     "see": "somebody adds the difference of the distances",
+     "means": "similar triangles are multiplied, not added to",
+     "next": "how many times as far is the wall as your feet?"
+    }
+   ],
+   "safety": "the mirror lies on the floor where nobody walks, and you step back slowly on a clear floor; no climbing: ask a grown-up to measure what you cannot reach from the floor; never point a mirror at the sun"
+  },
+  {
+   "id": "find-the-slip",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Ben: “Both triangles have an angle of 50°, so they are similar.”",
+      "a": "one pair is not enough: 50°, 60°, 70° and 50°, 50°, 80° have different shapes"
+     },
+     {
+      "w": "Ann: “A and D are equal, B and E are equal. AB = 6, DE = 9, BC = 8, so EF = 8 + 3 = 11.”",
+      "a": "the sides are multiplied: 9 / 6 = 1.5 and 8 · 1.5 = 12"
+     },
+     {
+      "w": "Kim: “Angles 40° and 60°, and angles 40° and 80°. They are not similar, because 60 is not 80.”",
+      "a": "the third angles are 80° and 60°, so all three match"
+     },
+     {
+      "w": "Tom: “The angles are equal in pairs, so the triangles are congruent.”",
+      "a": "the shape is the same, the size is open"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a protractor, a pencil",
+   "setup": "somebody wrote this:\n{w}",
+   "ask": "find the slip and say it in one sentence | draw or work out something that shows it is wrong | write the right answer ({a}) | then explain why two equal angles are enough: what do you know about the third ones?",
+   "watch": [
+    {
+     "see": "the answer is only “wrong”",
+     "means": "name the word or number that fails",
+     "next": "which word must be changed?"
+    },
+    {
+     "see": "the third angle is measured",
+     "means": "it can be worked out",
+     "next": "what do all three add up to?"
+    },
+    {
+     "see": "the reason is 180° minus two equal sums",
+     "means": "that is exactly why AA works",
+     "next": "does this also work for shapes with four corners? try a square and a long rectangle"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "similar by sides": "similar-triangles-sss-sas",
+  "long chains of proportions": "proportions-in-similar-triangles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Similarity_(geometry)"
+ ],
+ "lines": {
+  "aa": "What do the facts tell about the two triangles? Tap one. Then tap the check mark.",
+  "aa.yes": "Two pairs of angles are equal, so the third pair is equal as well.",
+  "aa.no": "At least one angle of the first has no partner in the second.",
+  "aa.open": "Triangles of the same shape and of different shapes both fit the facts.",
+  "aa.w1": "The first has 180 − 40 − 60 = 80 as well.",
+  "aa.w2": "180 − 90 − 35 = 55, so both have 35°, 55° and 90°.",
+  "aa.w3": "All angles are 60° in both.",
+  "aa.w4": "Both have 45°, 45° and 90°.",
+  "aa.w5": "180 − 100 − 30 = 50, and 180 − 50 − 30 = 100.",
+  "aa.w6": "They share the angle at A, and the angles at D and B are equal.",
+  "aa.w7": "The angles at M are equal, and so are the alternate interior angles at A and D.",
+  "aa.w8": "The shared angle and the right angle make two pairs.",
+  "aa.w9": "180 − 25 − 65 = 90 in the first.",
+  "aa.w10": "The other two are (180 − 20) / 2 = 80 in both.",
+  "aa.w11": "180 − 72 − 72 = 36, and 180 − 36 − 72 = 72.",
+  "aa.w12": "The first has 80° left, the second 70°.",
+  "aa.w13": "180 − 50 − 60 = 70, so the second has no right angle.",
+  "aa.w14": "The first has 90° left, the second 45°.",
+  "aa.w15": "The first has only angles of 60°.",
+  "aa.w16": "50° is left in the first, 40° in the second.",
+  "aa.w17": "180 − 20 − 80 = 80, so there is no 120°.",
+  "aa.w18": "The first has 60° left, the second 40°.",
+  "aa.w19": "The first has a right angle, the second has 75° left.",
+  "aa.w20": "A second angle of 95° beside 90° would be more than 180°.",
+  "aa.w21": "150° is left in the first, 130° in the second.",
+  "aa.w22": "55° is left in the first, 50° in the second.",
+  "aa.w23": "The other two share 130° and can do so in many ways.",
+  "aa.w24": "The two acute angles can be 30° and 60° in one, 45° and 45° in the other.",
+  "aa.w25": "The angle between the equal sides may differ.",
+  "aa.w26": "The angles can be 40°, 40°, 100° or 40°, 70°, 70°.",
+  "aa.w27": "The second can have 50° and 60° beside it, or 30° and 80°.",
+  "aa.w28": "A side alone tells nothing about the shape.",
+  "aa.w29": "The second angle of the other one is not known.",
+  "aa.w30": "It may be 100° in one and 140° in the other.",
+  "aa.w31": "A long flat triangle and a compact one can have equal areas.",
+  "aa.w32": "They share the angle at A. Nothing says that DE is parallel to BC.",
+  "aa.w33": "The second can have 20° and 80° beside it, or 50° and 50°."
+ }
+}

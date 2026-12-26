@@ -21,24 +21,40 @@ status: validated
 # Atomic Number: What Makes an Element Unique
 
 ## Core Idea
-The atomic number of an element is the number of protons in the nucleus of its atoms. This number is what makes each element unique — change the number of protons and you have a completely different element. Hydrogen has 1 proton, helium has 2, lithium has 3, and so on. The atomic number also tells you the number of electrons in a neutral atom, since protons and electrons must balance.
+Every atom of an element has the same number of protons, the positive particles in the nucleus, or center. This number is the atomic number. An atom with 6 protons is always carbon, and one with 79 is always gold. A change in neutrons or electrons leaves the element the same. A change in the number of protons makes another element.
 
 ## How It's Best Learned
-Look at a periodic table and notice that the elements are arranged in order of increasing atomic number. Pick several elements and practice identifying their atomic number, then predicting how many protons and electrons a neutral atom of each has.
+1. Take a periodic table and find the whole number over each symbol.
+
+2. Write three atoms on slips: 8 protons and 10 neutrons; 11 protons and 10 electrons; 6 protons and 8 neutrons.
+
+3. Cross out everything but the protons.
+
+4. Look each number up: oxygen, sodium, carbon.
+
+5. Write a riddle without the word “protons”, such as “neutral, 13 electrons”.
+
+6. Check that only one element fits.
+
+If you are stuck, remember that neutral means as many electrons as protons. A charge of 1+ means that one electron is missing.
+
+You can do this alone or with a partner.
 
 ## Common Misconceptions
-- The atomic number is not the same as the mass number — atomic number counts only protons, while mass number counts protons plus neutrons.
-- Changing the number of neutrons does not change the element — only changing the number of protons does.
-- The atomic number is not just a label — it reflects a real physical property (proton count) that determines all of an element's chemical behavior.
+- “Fewer electrons, another element.” No, it is an ion of the same one, an atom with a charge.
+- “More neutrons, another element.” No, it is a heavier atom of the same one.
+- The idea “The table goes by mass” is wrong: it goes by protons. Cobalt comes before nickel although it is slightly heavier.
+- “There may be an element between 7 and 8.” There are no half protons.
+- “With enough heat you can turn lead into gold.” Fire does not touch the nucleus.
 
 ## Questions
 
 ```yaml
-- question: "An atom has 8 protons. What element is it?"
+- question: "An atom has 8 protons, 10 neutrons and 10 electrons. The table says: oxygen 8, neon 10, argon 18. Which element is it?"
   type: multiple-choice
-  options: ["Carbon", "Nitrogen", "Oxygen", "Fluorine"]
-  answer: 2
-  explanation: "Oxygen has an atomic number of 8, meaning every oxygen atom contains exactly 8 protons. Carbon has 6, nitrogen has 7, and fluorine has 9. The number of protons is the defining feature of an element."
+  options: ["neon", "oxygen", "argon", "none of these"]
+  answer: 1
+  explanation: "Only the 8 protons count. With 10 electrons it is an oxygen ion with charge 2−."
 
 - question: "Two atoms with different numbers of protons can be the same element."
   type: true-false
@@ -52,12 +68,22 @@ Look at a periodic table and notice that the elements are arranged in order of i
 ```
 
 ## Explainer
-You have learned that atoms contain protons, neutrons, and electrons. But what makes a gold atom different from an iron atom or a carbon atom? The answer comes down to one number: the **atomic number**, which is simply the count of protons in an atom's nucleus.
+For centuries people tried to make gold from lead with fire and acids. Why could it never work?
 
-Every element on the periodic table has its own unique atomic number. **Hydrogen**, the simplest element, has an atomic number of 1 — every hydrogen atom has exactly 1 proton. **Carbon** has an atomic number of 6, so every carbon atom has 6 protons. **Gold** has an atomic number of 79. There are no exceptions: if an atom has 79 protons, it is gold. If it has 78 protons, it is platinum. If it has 80, it is mercury. The proton count is the identity card of every element.
+An atom has a small center, the nucleus, which holds protons and neutrons. Electrons move around it. Each element has its own number of protons, called its atomic number. Lead has 82 and gold has 79.
 
-This idea has a powerful consequence. You can change the number of neutrons in an atom and it remains the same element (you just get a different **isotope**, which you will learn about soon). You can add or remove electrons and it remains the same element (you get an **ion** with an electrical charge). But if you change the number of protons, you have transformed one element into another entirely. In fact, that is essentially what happens in nuclear reactions — protons are added or removed, turning one element into a different one.
+Try it with one atom. It has 11 protons, 12 neutrons and 10 electrons.
 
-For a neutral atom — one with no overall electrical charge — the atomic number also tells you the electron count. Since each proton contributes a +1 charge and each electron contributes a -1 charge, a neutral atom must have equal numbers of both. So a neutral oxygen atom (atomic number 8) has 8 protons and 8 electrons. This makes the atomic number doubly useful: it identifies the element and, for neutral atoms, immediately tells you how many electrons are present.
+1. Cross out the neutrons and the electrons.
+2. That leaves 11 protons.
+3. Number 11 in the periodic table is sodium.
+4. What do the 10 electrons say? One is missing, so the charge is 1+. It is a sodium ion, an atom with a charge.
+5. What do the neutrons say? 11 + 12 = 23, which is its mass number.
 
-When you look at a periodic table, the elements are arranged in order of increasing atomic number, starting with hydrogen at 1 and continuing through more than 100 known elements. This ordering is not random — it reflects the fundamental structure of atoms and creates patterns in how elements behave, which you will explore as you learn about the periodic table's rows and columns.
+Now change one thing at a time. With one neutron more, it is still sodium. With one electron less, it is still sodium. With one proton more, it is magnesium.
+
+How do we know these numbers? In 1913 the English physicist Henry Moseley measured the X-rays of many elements. The results rose in even steps, one step for each number. So cobalt, number 27, stands before nickel, number 28, although cobalt is a little heavier.
+
+Protons can change after all. It happens in radioactive decay, in stars and in big machines. Element 113 was made in Japan by fusing zinc, number 30, with bismuth, number 83.
+
+The gold makers moved only electrons. The 82 protons of lead stayed where they were.

@@ -1,0 +1,904 @@
+{
+ "topic": "logical-consistency-argument",
+ "learner": "self",
+ "understand": {
+  "what": "a text is consistent when all its sentences can be true together and each does its own work",
+  "clash": "a clash (contradiction): two sentences that cannot both be true at the same time and in the same sense",
+  "not": "no clash: different times, different people, “most” and one exception, a view that is only reported",
+  "circle": "a circle: the reason only says the claim again in other words; school calls it begging the question or circular reasoning",
+  "shift": "a word that changes its meaning on the way; school calls it equivocation",
+  "mend": "mend a clash by saying when, who or how much; mend a circle by a reason that somebody could accept who does not believe the claim yet"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "finds a clash, a circle or a shifting word"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "finds the pair of sentences that clash in a longer text"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends a text so that its parts fit"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "checks a text of their own for clashes and circles"
+  }
+ },
+ "errors": {
+  "fit-as-c": {
+   "looks": "calls it a clash",
+   "suggests": "two parts speak of opposite things",
+   "next": "could both be true, at different times or of different people?"
+  },
+  "fit-as-r": {
+   "looks": "calls it a circle",
+   "suggests": "the same subject comes twice",
+   "next": "does the reason bring anything new that one could check?"
+  },
+  "fit-as-w": {
+   "looks": "blames a word",
+   "suggests": "a word comes twice",
+   "next": "put another word in its place both times: does it still fit?"
+  },
+  "fit-as-o": {
+   "looks": "says that it fits",
+   "suggests": "it reads smoothly",
+   "next": "read it once more, only for the word that comes twice and for the reason"
+  },
+  "only-different": {
+   "looks": "picks two sentences that are different but can both be true",
+   "suggests": "they pull in two directions",
+   "next": "think of a day on which both are true; is there one?"
+  },
+  "one-is-innocent": {
+   "looks": "picks one sentence of the clash and an innocent one",
+   "suggests": "half of it is right",
+   "next": "hold the sentence that you are sure of against each of the others"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-the-parts-fit",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "c": "A clash: two parts cannot both be true",
+     "r": "A circle: the reason only repeats the claim",
+     "w": "A word changes its meaning on the way",
+     "o": "It fits"
+    },
+    "items": [
+     {
+      "t": "“Nobody was in the hall that night. The only person in the hall heard a click.”",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“This path is the shortest, because no other path is as short.”",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“A sentence is made of words. The judge gave him a long sentence. So the judge used many words.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“The hall is cold in the morning. By noon the sun has warmed it, so we take off our coats.”",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“I have never been to Alder. When I was there last year, it rained.”",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“She is telling the truth. After all, she does not lie.”",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“This bank is closed today. We are sitting on the bank of the river. So we must leave.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Most of the lamps were out. The one by the door was burning.”",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“All my brothers are older than I am. The youngest of us three brothers is Leo; I am the middle one.”",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“The book is popular because so many people like it.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Nothing is better than a warm soup. A dry crust is better than nothing. So a dry crust is better than a warm soup.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Some say that the bridge is unsafe. The report shows that it holds.”",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“The game had no winner. Our team, which won it, went home singing.”",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“You should not go in, for going in is something one should not do.”",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Light things rise. A white wall is light. So a white wall will rise.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“He learned his fourth language last year, so now he speaks four.”",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“The door has always been locked. On Sunday it was open, so we went in.”",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Cats sleep a lot because they spend many hours of the day asleep.”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“The end of a thing is its goal. The end of the film was sad. So the film’s goal was sad.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“I like the plan. I would only change the date.”",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“This is my first letter to you. In my last one I told you about the goat.”",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“This knot is not dangerous. So it is safe.”",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“She has a cold heart, they say. What is cold can be warmed on a stove. So put her heart on a stove.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“The soup needs salt. My sister finds it too salty already.”",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“We are open every day of the week. On Mondays we are closed.”",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“He is the best runner, for nobody runs better than he does.”",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“A ruler must be wise. This piece of wood is a ruler. So it must be wise.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“She won the race. She was not the fastest over the first mile.”",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     },
+     {
+      "t": "“Each of the five chapters is short. Chapter three is the longest chapter ever written.”",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "r": "fit-as-r",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“We need more rain, because there has not been as much rain as we need.”",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "c": "fit-as-c",
+       "w": "fit-as-w",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“Everybody has a right to speak. Your answer was not right. So you had no right to speak.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "o": "fit-as-o"
+      }
+     },
+     {
+      "t": "“No dogs may come in, except guide dogs. Bruno is a guide dog, so he may.”",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "c": "fit-as-c",
+       "r": "fit-as-r",
+       "w": "fit-as-w"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-two-cannot-both-be-true",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 The mill stood by the river. 2 It never had a wheel. 3 Its wheel broke in 1840. 4 The miller had two sons.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 Ida is an only child. 2 She lives by the sea. 3 Her brother plays the horn. 4 She likes to be alone.",
+      "a": "1 and 3",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 We left before dawn. 2 The road was empty. 3 The bread was still warm. 4 The noon sun was high when we set out.",
+      "a": "1 and 4",
+      "no": {
+       "2 and 3": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 The island has no trees. 2 Few people live there. 3 In summer, ferries come daily. 4 We ate under its only oak.",
+      "a": "1 and 4",
+      "no": {
+       "2 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1 The recipe takes an hour. 2 It uses no eggs. 3 It is good cold, too. 4 In ten minutes it is on the table.",
+      "a": "1 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 Nobody at the party knew Max. 2 His old teacher greeted him by the stairs. 3 There was dancing. 4 Max came late.",
+      "a": "1 and 2",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 The tower has 99 steps. 2 One can go up on Sundays. 3 From the top one sees the sea. 4 Its stairs were never built.",
+      "a": "1 and 4",
+      "no": {
+       "2 and 3": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 The letter is in green ink. 2 It is addressed to Ana. 3 It has no date. 4 At the top stands “May 3, 1911.”",
+      "a": "3 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1 Our goat eats paper. 2 She is afraid of cars. 3 She has never left the barn. 4 On Monday she stood on the roof of the school.",
+      "a": "3 and 4",
+      "no": {
+       "1 and 2": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 All six windows face north. 2 The rooms are cool. 3 The evening sun shines in through the west window. 4 The walls are white.",
+      "a": "1 and 3",
+      "no": {
+       "2 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 The film is ten minutes long. 2 It is silent. 3 Its hero is a dog. 4 In the last scene one hears him bark.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1 The team has eleven players. 2 Two of them are brothers. 3 They train on Fridays. 4 Each player is an only child.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 2": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1 Lin knows no French. 2 She has been to Paris twice. 3 She translated this French poem by herself. 4 She collects stamps.",
+      "a": "1 and 3",
+      "no": {
+       "1 and 2": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 The bridge was finished in 1900. 2 It is made of iron. 3 In 1905 it was opened to carts. 4 In 1910 its first stone was laid.",
+      "a": "1 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 The box is locked. 2 Its key is lost. 3 I put the ring in it this morning. 4 It has not been opened for a year.",
+      "a": "3 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 I have three cats. 2 The black one is the eldest. 3 None of my cats is black. 4 They sleep all day.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 2": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1 The museum closes at five. 2 It is free. 3 Pupils pay half of the entrance fee. 4 It has a garden.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1 The story is told by a horse. 2 The horse cannot speak. 3 It is set in winter. 4 The narrator is a girl called Una, and she alone tells it.",
+      "a": "1 and 4",
+      "no": {
+       "1 and 2": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 The plant likes the sun. 2 It needs water only once a month. 3 It blooms in May. 4 It must be watered daily.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1 Both twins are left-handed. 2 Tim, the older one, plays the drums. 3 They share a room. 4 Tom, the younger one, does everything with his right hand.",
+      "a": "1 and 4",
+      "no": {
+       "1 and 2": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1 In the village, people get up early. 2 There is only one shop. 3 It opens at six. 4 The two shops of the village are rivals.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1 The lake is deep and cold. 2 Nobody can swim across it. 3 There are pike in it. 4 Ruth swam across it in June.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 4": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1 The song is sad. 2 It has no words. 3 Everybody gets one word in it wrong. 4 It is popular at the harbor.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 4": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1 He was born on March 1. 2 He is a year older than Eve. 3 Eve was born three years before him. 4 They share a room.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 2": "only-different",
+       "3 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1 The ladder was built with ten rungs. 2 The third one is missing. 3 It leans on the barn. 4 It has all of its rungs.",
+      "a": "2 and 4",
+      "no": {
+       "1 and 2": "only-different",
+       "1 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1 We have seen every room. 2 The house is old. 3 One room was locked, and we could not look in. 4 There is a cellar.",
+      "a": "1 and 3",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1 A boy found the coins in a field. 2 They were all made in Rome. 3 They are of silver. 4 One of them was made in Athens.",
+      "a": "2 and 4",
+      "no": {
+       "3 and 4": "only-different",
+       "1 and 2": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 The bread is always sold out by nine. 2 The baker sings at work. 3 On Friday at eleven I bought a loaf there. 4 The shop is small.",
+      "a": "1 and 3",
+      "no": {
+       "1 and 4": "only-different",
+       "2 and 3": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1 On Sundays we never eat meat. 2 We cook together. 3 Last Sunday there was roast beef for all of us. 4 Grandma sets the table.",
+      "a": "1 and 3",
+      "no": {
+       "2 and 3": "only-different",
+       "1 and 4": "one-is-innocent"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1 The bird cannot fly. 2 It has a red beak. 3 It lives on an island. 4 Each fall it flies to Africa.",
+      "a": "1 and 4",
+      "no": {
+       "1 and 3": "only-different",
+       "2 and 4": "one-is-innocent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-clash",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The map shows every path in the wood. It is a useful map, because one can make good use of it. The path to the spring is not on it.",
+      "f": "every path and one path missing; useful because one can use it"
+     },
+     {
+      "x": "Our street is quiet. We need a sign for the cars, because a sign for the cars is needed. All day long one hears brakes and horns.",
+      "f": "quiet and all day horns; the sign is needed because it is needed"
+     },
+     {
+      "x": "Nobody has ever climbed this hill. It is worth climbing, since it pays to climb it. Those who climbed it last year still talk about it.",
+      "f": "nobody and those who climbed it; worth climbing because it pays to climb it"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a text with two faults, invented: “{x}”",
+   "ask": "number the sentences | hold each one against each of the others: can both be true? mark the two that clash | underline the claim and draw a line to its reason: does the reason bring something new? | compare: {f} | mend the clash by saying when, who or how much, or by cutting one sentence | mend the circle by a reason that somebody could accept who does not believe the claim yet | write the whole text anew | check three marks: every pair can be true together; the reason can be checked; the claim is still the one you started with",
+   "watch": [
+    {
+     "see": "you cut both sentences of the clash",
+     "means": "one of them may be right",
+     "next": "ask which of the two you can show"
+    },
+    {
+     "see": "your new reason says the claim again",
+     "means": "circles come back easily in new words",
+     "next": "say claim and reason aloud with “because” between them: does somebody who doubts learn anything?"
+    },
+    {
+     "see": "you found a third fault",
+     "means": "look again whether both sentences can be true",
+     "next": "if they cannot, mend that one, too"
+    },
+    {
+     "see": "it is not clear which sentence the writer meant",
+     "means": "that is what a clash does to a reader",
+     "next": "decide, and make it clear"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-list-of-your-own-claims",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an essay or report of yours of at least half a page"
+     },
+     {
+      "t": "the rules of a club, a game or a room"
+     },
+     {
+      "t": "ten sentences that you write now on what a good friend is"
+     }
+    ]
+   },
+   "materials": "{t}, paper, pencil",
+   "setup": "take {t}",
+   "ask": "write each claim in it as a short numbered line of six words or fewer | go through the pairs: 1 and 2, 1 and 3, and so on; put a dot where you hesitate | look at each dot: is it a clash, or another time, another person, another meaning? | mark each word that comes back, and ask if it means the same each time | mark each “because”: does something new come after it? | mend one spot in the text | check two marks: every dot has an answer; a stranger who reads only the numbered lines would not be confused",
+   "watch": [
+    {
+     "see": "there are no dots",
+     "means": "short texts often fit",
+     "next": "read the first and the last line together; clashes like to hide there"
+    },
+    {
+     "see": "your opinion changed while you were writing",
+     "means": "that is a common reason for a clash",
+     "next": "choose the later one and go back to the beginning"
+    },
+    {
+     "see": "two lines say the same",
+     "means": "that is no clash, but one may be too many",
+     "next": "keep the better one"
+    },
+    {
+     "see": "a word has two meanings on purpose",
+     "means": "in a joke or a poem that can be right",
+     "next": "in an argument choose another word"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "broken steps and false premises": "deductive-argumentation-in-composition",
+  "other fallacies": "logical-fallacies",
+  "the same look for the same job on a page": "consistency-and-coherence",
+  "politicians and violent media as examples": "taken off the page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/fallacies/",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "https://iep.utm.edu/val-snd/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "fit": "Do the parts of this text fit together? Tap one. Then tap the check mark.",
+  "fit.c": "if one of them is true, the other must be false",
+  "fit.r": "whoever doubts the claim must doubt the reason as well, for they say the same",
+  "fit.w": "one word is used in two senses, and the step hangs on it",
+  "fit.o": "all parts can be true together, and the reason is new",
+  "fit.c1": "Nobody and one person: not both.",
+  "fit.r1": "“No other is as short” is what “shortest” means.",
+  "fit.w1": "First a group of words, then a punishment.",
+  "fit.o1": "Morning and noon are different times.",
+  "fit.c2": "Whoever was there last year has been there.",
+  "fit.r2": "Not lying and telling the truth are the same claim twice.",
+  "fit.w2": "A house for money, then the edge of a river.",
+  "fit.o2": "“Most” leaves room for one that burns.",
+  "fit.c3": "If Leo is younger, not all of them are older.",
+  "fit.r3": "Popular means liked by many.",
+  "fit.w3": "First “no thing,” then “having no food.”",
+  "fit.o3": "The first is a reported view, and the writer does not share it.",
+  "fit.c4": "A team that won is a winner.",
+  "fit.r4": "The rule is given as the reason for itself.",
+  "fit.w4": "Light in weight, then light in color.",
+  "fit.o4": "The second sentence says how it came to four.",
+  "fit.c5": "If it was open on Sunday, it was not always locked.",
+  "fit.r5": "Many hours asleep is the same as sleeping a lot.",
+  "fit.w5": "End as an aim, then end as the last part.",
+  "fit.o5": "One can like a plan and still change a part of it.",
+  "fit.c6": "If there was one before, this is not the first.",
+  "fit.r6": "“Not dangerous” only says “safe” again.",
+  "fit.w6": "Cold as unkind, then cold to the touch.",
+  "fit.o6": "Two people can taste differently.",
+  "fit.c7": "Monday is a day of the week.",
+  "fit.r7": "It is the same claim, turned round.",
+  "fit.w7": "A king or queen, then a thing for measuring.",
+  "fit.o7": "One can start slowly and still win.",
+  "fit.c8": "The longest ever cannot be short.",
+  "fit.r8": "Needing more and having too little are one thing.",
+  "fit.w8": "A right one has, then an answer that is correct.",
+  "fit.o8": "The rule names its own exception.",
+  "pair.i1": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i1.why": "A wheel that broke must have been there.",
+  "pair.i2": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i2.why": "An only child has no brother.",
+  "pair.i3": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i3.why": "Before dawn and at noon are two times for one start.",
+  "pair.i4": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i4.why": "An oak is a tree.",
+  "pair.i5": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i5.why": "It cannot take an hour and be ready in ten minutes.",
+  "pair.i6": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i6.why": "His old teacher knew him.",
+  "pair.i7": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i7.why": "Without stairs there are no steps to count. That one sees far from the top says nothing about stairs.",
+  "pair.i8": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i8.why": "“May 3, 1911” is a date.",
+  "pair.i9": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i9.why": "On the roof of the school she is not in the barn.",
+  "pair.i10": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i10.why": "If all face north, there is no west window.",
+  "pair.i11": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i11.why": "In a silent film one hears no barking.",
+  "pair.i12": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i12.why": "Brothers are not only children.",
+  "pair.i13": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i13.why": "One cannot translate it alone without knowing the language. Paris can be visited without it.",
+  "pair.i14": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i14.why": "The first stone comes before the end of building. A finished bridge can open later.",
+  "pair.i15": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i15.why": "To put the ring in, one had to open it.",
+  "pair.i16": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i16.why": "“The black one” is a black cat.",
+  "pair.i17": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i17.why": "Half a fee is still a fee.",
+  "pair.i18": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i18.why": "If Una alone tells it, the horse does not. In a story, a horse that cannot speak may still tell.",
+  "pair.i19": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i19.why": "Once a month and daily are two orders.",
+  "pair.i20": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i20.why": "If both are left-handed, Tom is, too.",
+  "pair.i21": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i21.why": "One shop has no rival in the village.",
+  "pair.i22": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i22.why": "If Ruth did it, somebody can.",
+  "pair.i23": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i23.why": "Without words, there is no word to get wrong.",
+  "pair.i24": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i24.why": "He cannot be both older and younger.",
+  "pair.i25": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i25.why": "One missing rung means that not all are there.",
+  "pair.i26": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i26.why": "A room we could not look into, we have not seen.",
+  "pair.i27": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i27.why": "One and the same coin was not made in two cities.",
+  "pair.i28": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i28.why": "If it is always sold out by nine, there is none at eleven.",
+  "pair.i29": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i29.why": "Roast beef is meat, and it was a Sunday.",
+  "pair.i30": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i30.why": "A bird that flies to Africa can fly."
+ }
+}

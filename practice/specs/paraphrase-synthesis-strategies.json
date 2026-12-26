@@ -1,0 +1,914 @@
+{
+ "topic": "paraphrase-synthesis-strategies",
+ "learner": "self",
+ "understand": {
+  "three": "paraphrase: one passage in your own words, about as long; summary: a longer text cut down to its main point; synthesis: several sources brought together under a thought of yours",
+  "choose": "paraphrase when the details matter; summary when only the main point matters; synthesis when you want to show how sources stand to each other",
+  "cite": "all three name their sources",
+  "side": "two summaries side by side are no synthesis yet: the joining thought is missing",
+  "own": "close the text, tell it, write, then compare: is anything changed, is any phrase still theirs?",
+  "main": "a summary keeps the main point and leaves out examples, numbers and side remarks; it adds nothing"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "tells paraphrase, summary, synthesis and a mere row apart"
+  },
+  "sum": {
+   "claim": "explain",
+   "does": "picks the sentence that sums a passage up"
+  },
+  "do": {
+   "claim": "produce",
+   "does": "writes a paraphrase, a summary and a synthesis"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses paraphrase, summary or synthesis by its use"
+  }
+ },
+ "errors": {
+  "name-as-p": {
+   "looks": "calls it a paraphrase",
+   "suggests": "the words are the writer’s own",
+   "next": "are all the details there, or only the main point?"
+  },
+  "name-as-s": {
+   "looks": "calls it a summary",
+   "suggests": "it is short",
+   "next": "how many sources are there? and are the details really gone?"
+  },
+  "name-as-y": {
+   "looks": "calls it a synthesis",
+   "suggests": "two sources appear",
+   "next": "is there a sentence that says how they belong together?"
+  },
+  "name-as-r": {
+   "looks": "calls it a row",
+   "suggests": "two names stand there",
+   "next": "look for a thought that needs both; is there one?"
+  },
+  "keeps-a-detail": {
+   "looks": "picks a detail that is true but not the main point",
+   "suggests": "it stands in the text",
+   "next": "would the rest of the text still be told by it?"
+  },
+  "brings-something-new": {
+   "looks": "picks something that the text does not say",
+   "suggests": "it sounds like a good conclusion",
+   "next": "where does the text say so? if nowhere, it is yours"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-four",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "p": "Paraphrase: one passage, all of it, in other words",
+     "s": "Summary: only the main point of one text",
+     "y": "Synthesis: sources joined by a thought",
+     "r": "Only a row: sources side by side"
+    },
+    "items": [
+     {
+      "t": "Source: “The ferry left at six. By eight it was at the island. In summer it went twice a day.”\nText: The ferry set off at six, reached the island by eight, and made two trips daily in the warm months (Lund 12).",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: a page on the postman’s bag, boots, dogs and hills.\nText: Lund shows how hard the postman’s work was (14).",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: The harbor never slept: Lund’s ferry left at six in the morning (12), and Reed’s boatmen unloaded flour at night (40).",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Lund says that the ferry left at six in the morning (12). Reed says that the boatmen unloaded flour at night (40).",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “Owls fly without a sound because the edges of their feathers are soft.”\nText: The soft edges of an owl’s feathers make its flight silent (Moss 3).",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: a chapter on the owl’s eyes, ears, feathers and claws.\nText: According to Moss, an owl’s body is made for hunting at night (ch. 2).",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Night hunters rely on more than their eyes: the owl hears a mouse under snow (Moss 5), and the bat finds a moth by echo (Diaz 9).",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Moss writes about owls that hear mice under snow (5). Diaz writes about bats and echoes (9).",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “Of the forty chairs, six were broken, and nobody knew who had ordered them.”\nText: Nobody could say who had ordered the forty chairs, six of which were damaged (Lind 7).",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: “The chairs came late. The bill came twice. Nobody knew where the keys were.”\nText: Lind describes an office in which nobody had an overview (1).",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Lind blames the lack of a list (7), Ortiz the lack of trust (22); both describe an office in which nobody asked.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: For Lind the problem was a missing list (7). For Ortiz it was missing trust (22).",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “The song is short, but each singer adds a verse, so that one evening is hardly enough.”\nText: Since everybody who sings it adds a verse, the short song can fill more than an evening (Kato 15).",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: “He sang of rain. She sang of a war. Their aunt sang of a lost goat.”\nText: Kato tells of a family in which each one had a song.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: While Kato’s songs grow with each singer (15), Berg’s sailors kept theirs unchanged for years (4): it may depend on whether one needs them for work.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: In Kato’s study the songs grow (15). Berg’s study is about sailors (4).",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “In 1902 the lake froze so hard that carts crossed it for five weeks.”\nText: For five weeks in 1902, the ice on the lake was thick enough for carts (Roy 30).",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: a book on the winters from 1890 to 1910, year by year.\nText: Roy’s book tells of twenty winters that were mostly hard.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: The lake was a road in winter: Roy tells of carts on the ice in 1902 (30), and an old bill from the same year charges a toll for it (town archive).",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Roy tells of carts on the ice (30). There is also an old bill in the town archive.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “She never signed her pictures; she put a small snail in the corner.”\nText: Instead of a signature, a little snail in the corner marked her pictures (Tran 8).",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: a report on the painter’s youth, travels, habits and sales.\nText: Tran paints the picture of a woman who did not like to be known.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Both painters hid: she behind a snail in the corner (Tran 8), he behind a false name (Webb 2).",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Tran says that she drew snails (8). Webb says that he had a false name (2).",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “If the dough is cold, wait an hour; if it is warm, begin at once.”\nText: One can begin with warm dough right away, but cold dough needs an hour first (Senn 4).",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: a guide with thirty rules for dough.\nText: Senn’s main advice is to be patient.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Senn wants patience (4) and Obi wants speed (11), but they are thinking of different breads.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: Senn’s guide has thirty rules. Obi’s guide has ten rules, and there are photos in it.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     },
+     {
+      "t": "Source: “The path was closed after the storm and has been open again since May.”\nText: Since May one has been able to use the path again, which had been shut after the storm (Rix 2).",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "name-as-s",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Source: “The roof is on again. The path is clear. The bridge has new rails.”\nText: Rix reports that the storm damage has been repaired.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "p": "name-as-p",
+       "y": "name-as-y",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: The repairs were quick where people helped: Rix’s path was open by May (2), while Bell’s bridge, left to the town, took three years (6).",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "r": "name-as-r"
+      }
+     },
+     {
+      "t": "Text: The path was open by May (Rix 2). The bridge took three years (Bell 6).",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "p": "name-as-p",
+       "s": "name-as-s",
+       "y": "name-as-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-belongs-in-the-summary",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The gate squeaks. The roof lets in rain. Two windows are nailed shut. The bell has lost its clapper.",
+      "a": "The whole house is in very poor repair.",
+      "no": {
+       "The bell of the house has no clapper.": "keeps-a-detail",
+       "The owner does not care about the house.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ida feeds the hens at six. She has school until two. Then she helps in the shop, and at night she reads to her brother.",
+      "a": "Ida’s day is full from morning to night.",
+      "no": {
+       "Ida feeds the hens at six in the morning.": "keeps-a-detail",
+       "Ida would like to have a day off for once.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The first map shows the coast too long, the second too short. The third one leaves out the bay.",
+      "a": "None of the three maps gets the coast right.",
+      "no": {
+       "The bay is missing on the third map.": "keeps-a-detail",
+       "The people who drew the maps never went there.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At first nobody came. In the second week there were six of us, and by spring we needed a larger room.",
+      "a": "The group started slowly and then grew.",
+      "no": {
+       "In the second week, there were six of us.": "keeps-a-detail",
+       "The group will need an even larger room.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Some bees live in large groups. Most kinds live alone. They dig holes in sand or use old stems.",
+      "a": "Most kinds of bees do not live in large groups.",
+      "no": {
+       "Some of the bees dig their holes in the sand.": "keeps-a-detail",
+       "Bees that live alone are in more danger.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The word came from sailors. Traders took it inland. Today children use it for a kind of candy.",
+      "a": "The word has traveled far and changed its meaning.",
+      "no": {
+       "Children use the word for a kind of candy.": "keeps-a-detail",
+       "Sailors would laugh if they heard it today.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "He practiced in the cellar, on the train, and in his head while he was at the dentist.",
+      "a": "He practiced in every place where he was.",
+      "no": {
+       "He practiced on the train as well.": "keeps-a-detail",
+       "He was going to be famous one day.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The soup was cold. The waiter forgot the bread. But the man at the piano played so well that we stayed until midnight.",
+      "a": "In spite of the poor meal, it was a good evening.",
+      "no": {
+       "The waiter forgot to bring bread with the soup.": "keeps-a-detail",
+       "The restaurant should pay the piano player more.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Clay keeps water. Sand lets it through. Garden soil has some of both, and that is why most plants like it.",
+      "a": "A mix of clay and sand suits most plants.",
+      "no": {
+       "Water runs right through sand.": "keeps-a-detail",
+       "One should buy garden soil and not dig it up.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In the north they eat it with salt, in the south with honey. On the islands one gets it with both.",
+      "a": "Each region eats it in its own way.",
+      "no": {
+       "On the islands one gets it with salt and honey.": "keeps-a-detail",
+       "The way of the islands is the best one.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The bridge took nine years. Twice the money ran out. Once a flood carried the scaffold away.",
+      "a": "Building the bridge was long and hard.",
+      "no": {
+       "A flood carried away the scaffold of the bridge.": "keeps-a-detail",
+       "The builders wished that they had never started.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lin draws the pictures, Omar writes the text, and Sara prints it all at her uncle’s shop.",
+      "a": "The three of them share the work among them.",
+      "no": {
+       "Omar is the one who writes the text.": "keeps-a-detail",
+       "Omar has the hardest part of the work.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Crows drop nuts on the road. They wait until a car has cracked them, and then they walk over and eat.",
+      "a": "Crows use passing cars to crack their nuts.",
+      "no": {
+       "Crows wait beside the road.": "keeps-a-detail",
+       "Crows are smarter than dogs.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In 1900 the village had three mills. In 1950 there was one. Today a sign shows where it stood.",
+      "a": "One by one, the village has lost its mills.",
+      "no": {
+       "In 1950 there was one mill left in the village.": "keeps-a-detail",
+       "The village was a happier place with its mills.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The guide praises the view, the food and the beds. Only the stairs, it says, are steep.",
+      "a": "The guide likes nearly all of the place.",
+      "no": {
+       "The stairs in the house are steep, says the guide.": "keeps-a-detail",
+       "The guide was paid by the owner of the place.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "First she read the end. Then she read the middle, and when she knew who had done it, she began at page one.",
+      "a": "She read the book in an order of her own.",
+      "no": {
+       "After the end, she read the middle.": "keeps-a-detail",
+       "She was too impatient to begin at the start.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The tower was a prison, then a store for grain, then a school. Now one can get married there.",
+      "a": "The tower has served many purposes.",
+      "no": {
+       "Grain was once kept in the tower.": "keeps-a-detail",
+       "The tower should become a museum.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Cold water, a towel, a dark room, sleep: each of my aunts swears by something else for a headache.",
+      "a": "My aunts do not agree on what helps.",
+      "no": {
+       "One of my aunts swears by a dark room.": "keeps-a-detail",
+       "My aunts have too many headaches.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At first there was a letter a week. Then it was one a month. In the last year there was a single postcard.",
+      "a": "The two wrote to each other less and less.",
+      "no": {
+       "In the last year there was a single postcard.": "keeps-a-detail",
+       "The two no longer liked each other.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "When it is hot, the asphalt is soft. When it freezes, it cracks. In between it holds quite well.",
+      "a": "Both heat and frost are bad for asphalt.",
+      "no": {
+       "The asphalt becomes soft when it is hot.": "keeps-a-detail",
+       "Roads ought to be made of something else.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tim forgot the tent poles, Ann the matches, and I had left the map on the kitchen table.",
+      "a": "All of us had forgotten something.",
+      "no": {
+       "The map was left on the kitchen table.": "keeps-a-detail",
+       "We had packed in too much of a hurry.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The new rule was read out on Monday, broken on Tuesday and dropped on Friday.",
+      "a": "The new rule did not last a week.",
+      "no": {
+       "The new rule was broken on Tuesday.": "keeps-a-detail",
+       "The new rule was unfair from the start.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Some say that the lake has no bottom. Divers went down in May and stood on it at 80 feet.",
+      "a": "The lake has a bottom, whatever people say.",
+      "no": {
+       "The divers went down into the lake in May.": "keeps-a-detail",
+       "People like to tell stories to frighten guests.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One hears the sea from the kitchen, smells it in the hall and sees it from the bathtub.",
+      "a": "One notices the sea all over the house.",
+      "no": {
+       "From the bathtub one can see the sea.": "keeps-a-detail",
+       "The house must have cost a great deal.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The poem has no rhyme and no title. It has not even got a period at the end.",
+      "a": "The poem does without the usual things.",
+      "no": {
+       "There is no period at the end of the poem.": "keeps-a-detail",
+       "The poet had not yet finished the poem.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Snow fell on the first day, the bus broke down on the second, and on the third we lost Ben’s hat. We laughed all the way.",
+      "a": "A lot went wrong, but we had fun.",
+      "no": {
+       "On the second day, the bus broke down.": "keeps-a-detail",
+       "Next time we will go there in summer.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The stall sells apples in fall, wreaths in winter, eggs in spring and lemonade in summer.",
+      "a": "What the stall sells changes with the season.",
+      "no": {
+       "In the spring one can buy eggs at the stall.": "keeps-a-detail",
+       "The stall earns most of its money in winter.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The coach shouts, the parents shout, and the goalkeeper has earplugs.",
+      "a": "It is very loud at the games.",
+      "no": {
+       "The goalkeeper has earplugs.": "keeps-a-detail",
+       "The team is losing again.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A mouse needs a hole as wide as a pencil. A rat needs one as wide as a thumb. A cat needs an open window.",
+      "a": "The larger the animal, the larger the way in.",
+      "no": {
+       "A mouse needs a hole as wide as a pencil.": "keeps-a-detail",
+       "One should close up every hole in a house.": "brings-something-new"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "She learned to swim at 60, to drive at 70, and at 80 she bought a trumpet.",
+      "a": "Even when she was old, she tried new things.",
+      "no": {
+       "At the age of 70, she learned how to drive.": "keeps-a-detail",
+       "She had missed a lot when she was young.": "brings-something-new"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-with-one-text",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The market opened at five. By seven the fish was gone, and the cats knew it.",
+      "b": "Fish was sold off cheaply after nine, when the cooks had left.",
+      "k": "The two do not agree on when the fish was gone; perhaps they speak of different days."
+     },
+     {
+      "a": "In her first year the captain made each sailor teach the others one thing: a knot, a song, a soup.",
+      "b": "On that ship nobody was called by rank at the table.",
+      "k": "It was a ship on which everybody counted."
+     },
+     {
+      "a": "The seeds were kept in jars of glass, each with a date and a name, and the oldest was from 1911.",
+      "b": "Every spring he gave away more seeds than he sowed.",
+      "k": "He saved the seeds with great care so that he could share them."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "source A, invented: “{a}” source B, invented: “{b}”",
+   "ask": "read A twice, cover it, and write it down in your own words with all its details: a paraphrase | uncover it: has anything been changed? is there a string of words that is still theirs? | write A again in at most eight words: a summary | now read B; write one sentence that needs both A and B: a synthesis; compare: {k} | put (A) and (B) where they belong | check three marks: the paraphrase has every detail; the summary has none; the synthesis falls apart if you take one source away",
+   "watch": [
+    {
+     "see": "the paraphrase is half as long as A",
+     "means": "then it is on the way to being a summary",
+     "next": "which detail got lost?"
+    },
+    {
+     "see": "you only exchanged single words",
+     "means": "the sentence is still theirs",
+     "next": "begin with another part of the thought"
+    },
+    {
+     "see": "the synthesis is “A says …, and B says …”",
+     "means": "that is a row",
+     "next": "write the thought first and the sources after it"
+    },
+    {
+     "see": "you wrote no (A) and (B)",
+     "means": "own words, but not your own facts",
+     "next": "put them in now"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-one-does-the-text-need",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a cookbook",
+      "x": "a certain recipe is a lot of work",
+      "y": "cook it",
+      "z": "the dish"
+     },
+     {
+      "m": "the rules of a game",
+      "x": "the game is hard to learn",
+      "y": "set it up and start",
+      "z": "the game"
+     },
+     {
+      "m": "a book that you have read",
+      "x": "the book is sad",
+      "y": "find the best scene and know what leads up to it",
+      "z": "the ending"
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "three tasks: 1 a friend wants to know whether {x}; 2 a friend wants to {y}; 3 a friend asks what people think about {z}",
+   "ask": "decide for each task: paraphrase, summary or synthesis, and write why in half a sentence | task 1 needs the main point, task 2 the details, task 3 several voices; do you agree? | do all three; for task 3 ask or read at least two people | write under each one where it comes from | check two marks: for task 2 your friend could do it without the original; for task 3 there is a thought of yours that holds the voices together",
+   "watch": [
+    {
+     "see": "your summary has numbers in it",
+     "means": "they may be a detail",
+     "next": "does the friend need them in order to decide?"
+    },
+    {
+     "see": "your friend could not do task 2",
+     "means": "a step is missing",
+     "next": "go back to the original and find it"
+    },
+    {
+     "see": "for task 3 everybody thinks the same",
+     "means": "also a finding",
+     "next": "say it, and say how many you asked"
+    },
+    {
+     "see": "you would rather hand over the original",
+     "means": "sometimes that is the best way",
+     "next": "when is it, and when not?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "too close or bent paraphrases": "evidence-integration-analysis",
+  "when to quote": "source-integration-strategies",
+  "a table of sources": "synthesizing-multiple-sources"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "name": "What has the writer done with the source or sources? Tap one. Then tap the check mark.",
+  "name.p": "the details of the passage are still there, only the words are new",
+  "name.s": "the details are gone, and one source is left with its main point",
+  "name.y": "a thought of the writer’s ties two sources together",
+  "name.r": "two sources are told one after the other, and nothing joins them",
+  "name.p1": "All three details have been kept.",
+  "name.s1": "Four subjects have shrunk to one point.",
+  "name.y1": "“Never slept” holds the ferry and the boatmen together.",
+  "name.r1": "Two facts, and no word on what they have to do with each other.",
+  "name.p2": "Feathers, edges, silence and the reason are all still there.",
+  "name.s2": "The chapter’s many parts are drawn into one main point.",
+  "name.y2": "The first half is the thought, and both animals support it.",
+  "name.r2": "The reader has to find the link alone.",
+  "name.p3": "The numbers and the open question are both kept.",
+  "name.s3": "Chairs, bill and keys are gone; what they add up to is left.",
+  "name.y3": "“Both describe” joins the two views.",
+  "name.r3": "Two views are named, but not weighed or joined.",
+  "name.p4": "Short song, new verses, long evening: nothing is missing.",
+  "name.s4": "Rain, war and goat are gone; the main point has stayed.",
+  "name.y4": "“While” and the last half set the two against each other and explain.",
+  "name.r4": "One does not learn why the sailors stand here.",
+  "name.p5": "Year, weeks and carts have been carried over.",
+  "name.s5": "Year by year is gone, and “mostly hard” is left.",
+  "name.y5": "“A road in winter” needs the carts and the toll.",
+  "name.r5": "What the bill has to do with the ice remains unsaid.",
+  "name.p6": "No signature, snail, corner: everything is there.",
+  "name.s6": "A whole life is brought down to one point.",
+  "name.y6": "“Both painters hid” is a thought about two sources.",
+  "name.r6": "Snail and name stand there without a link.",
+  "name.p7": "Both cases and the hour are there.",
+  "name.s7": "Thirty rules have become one piece of advice.",
+  "name.y7": "The last half explains how the two can both be right.",
+  "name.r7": "Two books are described one after the other.",
+  "name.p8": "Storm, closing and May are kept.",
+  "name.s8": "Only what it comes down to is told.",
+  "name.y8": "The first half draws something from path and bridge together.",
+  "name.r8": "Quick and slow are told but not compared.",
+  "sum.i1": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i1.why": "Gate, roof, windows and bell all point to it. What the owner feels is not said.",
+  "sum.i2": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i2.why": "Hens, school, shop and reading fill a day. Her wishes are not mentioned.",
+  "sum.i3": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i3.why": "Each map has its fault. Why, we do not learn.",
+  "sum.i4": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i4.why": "Nobody, six, a larger room: that is growth. What comes next is not said.",
+  "sum.i5": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i5.why": "How most of them live is the point; sand is a detail, and danger is new.",
+  "sum.i6": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i6.why": "From sailors to children, the word moved and got a new meaning.",
+  "sum.i7": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i7.why": "Three places stand for “everywhere.”",
+  "sum.i8": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i8.why": "“But” turns the text: poor meal, good evening.",
+  "sum.i9": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i9.why": "The two first sentences lead up to the mix.",
+  "sum.i10": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i10.why": "North, south and islands differ; none is called the best.",
+  "sum.i11": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i11.why": "Years, money and flood all tell of trouble.",
+  "sum.i12": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i12.why": "Drawing, writing, printing: each does a part.",
+  "sum.i13": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i13.why": "Dropping, waiting and eating are steps of this one trick.",
+  "sum.i14": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i14.why": "Three, one, none: that is the line.",
+  "sum.i15": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i15.why": "Three things are praised, and one is not.",
+  "sum.i16": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i16.why": "End, middle, beginning is an unusual order. Why she did it is not said.",
+  "sum.i17": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i17.why": "Prison, store, school and weddings are four purposes.",
+  "sum.i18": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i18.why": "“Each … something else” is the point of the list.",
+  "sum.i19": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i19.why": "Week, month, year: the letters get rarer. The reason is open.",
+  "sum.i20": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i20.why": "Both ends do harm; what one ought to do is not in the text.",
+  "sum.i21": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i21.why": "Tim, Ann and I: that is all of us. The hurry is only a guess.",
+  "sum.i22": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i22.why": "Monday to Friday is less than a week. Whether it was fair is not said.",
+  "sum.i23": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i23.why": "The divers’ find answers the talk.",
+  "sum.i24": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i24.why": "Kitchen, hall and bathtub stand for the whole house.",
+  "sum.i25": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i25.why": "Rhyme, title and period are what one often expects.",
+  "sum.i26": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i26.why": "Three mishaps and much laughter make up the text.",
+  "sum.i27": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i27.why": "Four seasons, four goods: the change is the point.",
+  "sum.i28": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i28.why": "Even the earplugs tell of the noise. Nothing is said of the score.",
+  "sum.i29": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i29.why": "Mouse, rat, cat: from small to large.",
+  "sum.i30": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i30.why": "Swimming, driving and the trumpet are three new things late in life."
+ }
+}

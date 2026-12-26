@@ -18,61 +18,89 @@ status: validated
 # Trapezoid Properties
 
 ## Core Idea
-A trapezoid is a quadrilateral with exactly one pair of parallel sides (the bases). The non-parallel sides are the legs. The midsegment (median) of a trapezoid connects the midpoints of the legs and is parallel to both bases with length equal to the average of the base lengths. An isosceles trapezoid has congruent legs, congruent base angles, and congruent diagonals. The area is (1/2)(b1 + b2)(h).
+A trapezoid is a four-sided figure with a pair of parallel sides, the bases. The other two sides are the legs. On this page exactly one pair is parallel. Some books say at least one pair, so check yours. The midsegment joins the middles of the legs. It is parallel to the bases, and its length is their mean, half of their sum. With equal legs it is an isosceles trapezoid, with equal base angles and equal diagonals.
 
 ## How It's Best Learned
-Define and classify trapezoids. Prove the midsegment theorem using coordinate geometry or similar triangles. For isosceles trapezoids, prove the base angle and diagonal congruence theorems. Practice area calculations. Contrast with parallelograms (which some definitions include as special trapezoids).
+1. Mark the two parallel sides first. They are the bases, even if they stand upright.
+2. At each leg the two angles make 180°. So 62° gives 118°.
+3. For the midsegment, add the bases and halve: 6 and 14 give 10.
+4. To go back, double the midsegment and take one base away: 11 and 8 give 14.
+5. The area is midsegment × height. Do not halve again.
+6. Use equal angles or equal diagonals only if the legs are equal.
+
+If you are stuck, draw a diagonal, and you have two triangles.
 
 ## Common Misconceptions
-- Confusion about whether parallelograms are trapezoids (depends on whether the definition says "at least one" or "exactly one" pair of parallel sides; standard US convention uses "exactly one").
-- Assuming all trapezoids are isosceles.
-- Forgetting the midsegment length formula (average of the two bases).
+- “Every trapezoid has equal legs.” Only an isosceles one.
+- “The two angles at the bottom make 180°.” The two at one leg do.
+- “The midsegment is a + b.” It is half of that.
+- “The area is 9.5 × 6 ÷ 2.” The midsegment already has the half in it.
+- “A parallelogram is never a trapezoid.” It depends on the definition. On this page it is not one, in some books it is.
 
 ## Questions
 
 ```yaml
-- question: "A trapezoid has bases of 6 cm and 14 cm. What is the length of its midsegment?"
+- question: "A trapezoid has bases of 6 cm and 14 cm. How long is its midsegment?"
   type: multiple-choice
   options:
-    - "20 cm — the sum of the two bases"
-    - "10 cm — the average of the two bases"
-    - "8 cm — the difference of the two bases"
-    - "7 cm — half the longer base"
-  answer: 1
-  explanation: "The midsegment of a trapezoid equals the average (arithmetic mean) of the two bases: (6 + 14) / 2 = 10 cm. Option A confuses the formula with the perimeter contribution; option D takes half of only the longer base, ignoring the shorter one entirely. The average formula works because the midsegment sits exactly halfway between the two bases, balancing both extremes."
+    - "20 cm"
+    - "8 cm"
+    - "10 cm"
+    - "7 cm"
+  answer: 2
+  explanation: "The mean is (6 + 14) ÷ 2. The number 20 is the sum, 8 the difference, and 7 only half of the longer base."
 
-- question: "A trapezoid is known to have congruent legs. Which additional properties are guaranteed?"
+- question: "A trapezoid has two equal legs and exactly one pair of parallel sides. What else is sure?"
   type: multiple-choice
   options:
-    - "Congruent diagonals and congruent base angles"
-    - "Congruent diagonals only — base angles may differ"
-    - "Congruent base angles only — diagonals are unrelated to leg length"
-    - "Right angles at each vertex of one base"
+    - "equal diagonals and equal angles at each base"
+    - "equal diagonals, but the base angles can differ"
+    - "equal angles at each base, but unequal diagonals"
+    - "right angles at both ends of one of the bases"
   answer: 0
-  explanation: "Congruent legs define an isosceles trapezoid, and symmetry cascades into two further properties: the two base angles sharing each base are congruent, and the diagonals are congruent. These all follow from the line of symmetry that runs through the midpoints of the two bases. Options B and C each grant only half the correct answer, and D is a property of right trapezoids, which are a different special case."
+  explanation: "The figure can be folded onto itself, so sides, angles and diagonals match."
 
-- question: "Under the standard US definition, a parallelogram is a special case of a trapezoid."
+- question: "With the definition on this page, exactly one pair of parallel sides, a parallelogram is a trapezoid."
   type: true-false
   answer: false
-  explanation: "The standard US definition of a trapezoid requires *exactly* one pair of parallel sides, which explicitly excludes parallelograms (which have two pairs of parallel sides). Under an alternative 'at least one pair' definition, parallelograms would be included — but that is not the conventional US classroom definition. Knowing which definition is in play matters because it changes whether squares and rectangles qualify as trapezoids."
+  explanation: "A parallelogram has two pairs. In books that say “at least one pair”, it is a trapezoid."
 
-- question: "The area of a trapezoid equals the average of its two base lengths multiplied by its height."
+- question: "The area of a trapezoid is its midsegment times its height."
   type: true-false
   answer: true
-  explanation: "The area formula A = ½(b₁ + b₂)h is exactly 'average of the bases times the height.' Thinking of it this way makes the formula intuitive: a rectangle with the same height and width equal to the average base would have the same area as the trapezoid, because the trapezoid is wider than the shorter base and narrower than the longer base — so the average is the right representative width."
+  explanation: "The midsegment is the mean of the bases, and area = (a + b) ÷ 2 × h."
 
-- question: "Why does the midsegment of a trapezoid equal the average of the two bases rather than the length of either base or some other value?"
+- question: "Why is the midsegment as long as the mean of the bases? Draw a diagonal."
   type: short-answer
-  answer: "The midsegment connects the midpoints of the two legs and sits exactly halfway between the two bases. Because it divides the trapezoid into two smaller trapezoids of equal height, it must be the value that perfectly balances the shorter and longer base — the arithmetic mean. Formally, using coordinates, if b₁ and b₂ are the base lengths at y = 0 and y = h, the midpoints of the legs lie at y = h/2, and the segment between them has length (b₁ + b₂)/2 by the midpoint formula."
-  explanation: "The key insight is that 'halfway between' corresponds geometrically to the arithmetic average. This is the same logic as the midsegment theorem for triangles (midsegment = half the base), extended to the case where you have two parallel bases instead of one. Students who just memorize the formula miss the intuition: the midsegment is the 'middle' base, and the middle value between two numbers is their average."
+  answer: "The diagonal makes two triangles. In each of them a part of the midsegment is a midsegment of the triangle. So one part is half of the one base, and the other part is half of the other base. Together: (a + b) ÷ 2."
+  explanation: "Both parts run through the middle of the diagonal, parallel to the bases, so they make one straight line."
 ```
 
 ## Explainer
 
-A **trapezoid** is defined by what makes it just barely a quadrilateral with parallel sides: exactly one pair of opposite sides is parallel. Those parallel sides are called the **bases** (typically labeled b₁ and b₂), and the non-parallel sides are the **legs**. The defining property — one pair parallel, one pair not — is what you need to keep in mind when using your knowledge of **parallel lines and transversals**. Because the legs cross both parallel bases, the co-interior (same-side interior) angles between each leg and the two bases are supplementary. This means in any trapezoid, each leg creates two pairs of angles that add to 180° — a useful constraint for finding missing angles.
+A shelf has slanted sides. The bottom board is 60 cm long and the top board 40 cm. How long is a board halfway up?
 
-The **midsegment** (also called the median) connects the midpoints of the two legs. Its two key properties follow from the same parallel-line logic: it is parallel to both bases, and its length equals the *average* of the two base lengths: m = (b₁ + b₂)/2. You can build intuition for this formula by imagining sliding the shorter base partway toward the longer one — halfway across, the midsegment is precisely the arithmetic mean, balancing both extremes.
+The shape is a **trapezoid**: four sides, with one pair parallel. The parallel sides are the **bases**. The other two are the **legs**. On this page exactly one pair is parallel. Some books say at least one pair, and then a parallelogram counts too. The **height** is the straight distance between the bases.
 
-An **isosceles trapezoid** is the symmetric special case: both legs are congruent. Symmetry here has cascading consequences. The base angles are congruent (the two angles sharing each base are equal). The diagonals are congruent. And if you fold the figure along the line of symmetry, both halves match exactly. These properties make isosceles trapezoids especially common in geometry proofs and real-world design (arches, tabletops, certain bridge cross-sections).
+A leg crosses two parallel lines. So the two angles at one leg make 180°.
 
-The area formula **A = ½(b₁ + b₂)h** is best remembered as "average of the bases times height." Think of it this way: if you had a rectangle with width equal to the average base and height h, it would have the same area as the trapezoid. This makes intuitive sense — the trapezoid is "wider than the shorter base and narrower than the longer base," so its average width is the right representative measure.
+The **midsegment** joins the middles of the legs. It is as long as the mean of the bases.
+
+- Call the bases a and b, and the middles of the legs M and N.
+- Draw one diagonal and call its middle P.
+- In the first triangle, MP is a midsegment: parallel to a and half as long.
+- In the second, PN is a midsegment: parallel to b and half as long.
+- The bases are parallel, so MP and PN point the same way and share P. They make one straight line.
+- So MN = a ÷ 2 + b ÷ 2 = (a + b) ÷ 2.
+
+**Worked example.** The bases are 60 and 40.
+
+- Their sum is 100.
+- Half of it is 50, so the board is 50 cm long.
+- Check: 50 lies between 40 and 60.
+
+The area of a trapezoid is midsegment × height.
+
+A trapezoid with equal legs is **isosceles**. A fold line through the middles of the bases lays one half on the other. So the base angles and the diagonals match. With bases 8 and 14 and height 4, the longer base sticks out 3 cm on each side. Each leg is then 5, since 3² + 4² = 25.
+
+Without equal legs, only the angle sum at each leg, the midsegment and the area rule are sure. So check what is given before you use a fact.

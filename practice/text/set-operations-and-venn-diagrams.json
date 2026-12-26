@@ -1,0 +1,205 @@
+{
+ "title": "Sets and Venn diagrams",
+ "intro": "You are learning to name regions with “or,” “and” and “not.” That lets you count without counting anyone twice and prove laws.",
+ "errors": {
+  "and-for-or": {
+   "means": "The signs ∩ and ∪ look alike, so “and” and “or” can get swapped.",
+   "next": "Read ∩ as “and” and ∪ as “or.”"
+  },
+  "forgets-the-prime": {
+   "means": "The little mark after a letter or parentheses is easy to pass over.",
+   "next": "Shade the set first, then turn to everything outside it."
+  },
+  "parentheses": {
+   "means": "The steps may have been done in another order.",
+   "next": "Do what is in the parentheses first, as in arithmetic."
+  },
+  "counts-twice": {
+   "means": "Each circle may have been counted whole, with the overlap twice.",
+   "next": "Put a number into the overlap first."
+  },
+  "stops-early": {
+   "means": "A number or set from the middle of the work can look like the end.",
+   "next": "Read the question again. Which regions does it ask for?"
+  },
+  "taken-for-always": {
+   "means": "The two look alike, or one drawing may have agreed.",
+   "next": "Test all regions, also “neither.”"
+  },
+  "taken-for-not-always": {
+   "means": "Different signs can make two sides look unequal.",
+   "next": "Shade each side in its own drawing and compare."
+  }
+ },
+ "tasks": {
+  "which-region": {
+   "title": "Which set?",
+   "about": "This checks that you can work out set expressions and count regions."
+  },
+  "always-equal": {
+   "title": "Always equal?",
+   "about": "This checks that you can tell laws for sets from equations that only look right."
+  },
+  "eight-regions": {
+   "title": "Eight regions",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The frame U holds the whole numbers from 1 to {n}.\nA: {a}\nB: {b}\nC: {c}",
+   "say": "1. Draw a frame with three circles. Each overlaps both others.\n2. Count the regions, also the one outside all circles. There must be 8.\n3. Put each number into its region. Ask: in A? in B? in C?\n4. Compare:\n{x}\n5. Why might a region be empty?\n6. Find a number in just one of (A ∪ B) ∩ C and A ∪ (B ∩ C), or show there is none.\n7. Ask a question your drawing can answer.",
+   "watch": [
+    {
+     "see": "If you have seven regions:",
+     "means": "The one outside the circles is easy to lose.",
+     "next": "Write “none” in a corner of the frame."
+    },
+    {
+     "see": "If a number does not fit anywhere:",
+     "means": "Each number has exactly one place.",
+     "next": "Answer the three questions one by one with yes or no."
+    },
+    {
+     "see": "If a region stays empty:",
+     "means": "That is no mistake.",
+     "next": "Ask whether it must be empty or only happens to be, up to this number."
+    },
+    {
+     "see": "If your circles do not all overlap:",
+     "means": "Then some regions are missing.",
+     "next": "Draw the third circle over the middle of the other two."
+    }
+   ]
+  },
+  "follow-one-element": {
+   "title": "Follow one element",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Prove this for all sets:\n{l}",
+   "say": "1. Shade each side in its own drawing. Do they agree?\n2. Without a picture: take x in the left side. Show in steps that it is in the right side. Compare:\n{r}\n3. Now start with x in the right side. Compare:\n{b}\n4. Write one sentence: why are both ways needed?\n5. Does each line follow from the one above, by what ∪, ∩ and the mark for “not” mean?",
+   "watch": [
+    {
+     "see": "If you wrote only one way:",
+     "means": "You know only that one side lies inside the other.",
+     "next": "Start again from the other side."
+    },
+    {
+     "see": "If you took a certain number for x:",
+     "means": "That is an example.",
+     "next": "Say only what follows from “x is in the left side.”"
+    },
+    {
+     "see": "If your words differ from the ones shown:",
+     "means": "Many wordings are right.",
+     "next": "Check what gives you the right to write each line."
+    },
+    {
+     "see": "If an “or” made you stop:",
+     "means": "An “or” means two cases.",
+     "next": "Do one case after the other, and end both in the same place."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.i1": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i1.why": "In B, but not in A. That leaves {3, 5, 6}.",
+  "g1.i2": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i2.why": "In A, but not in B. That leaves {3, 8}.",
+  "g1.i3": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i3.why": "First A ∪ B, then everything in U outside it. That leaves {6, 7}.",
+  "g1.i4": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i4.why": "First A ∩ B, then everything in U outside it. That leaves {1, 3, 4, 5, 6, 7, 8}.",
+  "g1.i5": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i5.why": "In B, but not in A. That leaves {4, 5}.",
+  "g1.i6": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i6.why": "In A, but not in B. That leaves {3, 5}.",
+  "g1.i7": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i7.why": "First A ∪ B, then everything in U outside it. That leaves {1}.",
+  "g1.i8": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i8.why": "First A ∩ B, then everything in U outside it. That leaves {1, 4, 5, 6}.",
+  "g1.i9": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i9.why": "In B, but not in A. That leaves {1, 8}.",
+  "g1.i10": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i10.why": "In A, but not in B. That leaves {1, 2}.",
+  "g1.i11": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i11.why": "First A ∪ B, then everything in U outside it. That leaves {2, 6}.",
+  "g1.i12": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i12.why": "First A ∩ B, then everything in U outside it. That leaves {2, 3, 4, 6, 7, 8}.",
+  "g1.i13": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i13.why": "First B ∪ C, then only what is in A too. That gives {6, 7}.",
+  "g1.i14": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i14.why": "First A ∩ B, then everything from C is added. That gives {2, 5, 6, 7}.",
+  "g1.i15": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i15.why": "First A ∪ B, then only what is in C too. That gives {1}.",
+  "g1.i16": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i16.why": "First B ∩ C, then everything from A is added. That gives {2, 3, 4, 6, 8}.",
+  "g1.i17": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i17.why": "First B ∪ C, then only what is in A too. That gives {1, 4, 5}.",
+  "g1.i18": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i18.why": "First A ∩ B, then everything from C is added. That gives {1, 2, 5}.",
+  "g1.i19": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i19.why": "First A ∪ B, then only what is in C too. That gives {2, 6, 7}.",
+  "g1.i20": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i20.why": "First B ∩ C, then everything from A is added. That gives {1, 3, 4, 6, 7}.",
+  "g1.i21": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i21.why": "First B ∪ C, then only what is in A too. That gives {1, 4, 7}.",
+  "g1.i22": "Which set comes out? Tap one. Then tap the check mark.",
+  "g1.i22.why": "First A ∩ B, then everything from C is added. That gives {2, 3, 4, 7}.",
+  "g1.i23": "How many do neither? Tap one. Then tap the check mark.",
+  "g1.i23.why": "In at least one circle: 18 + 12 - 7 = 23. The rest: 30 - 23 = 7.",
+  "g1.i24": "How many buttons are blue or have four holes, but not both? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Only the first: 21 - 9 = 12. Only the second: 16 - 9 = 7. Together 19.",
+  "g1.i25": "How many houses have neither a cellar nor a balcony? Tap one. Then tap the check mark.",
+  "g1.i25.why": "In at least one circle: 14 + 11 - 5 = 20. The rest: 25 - 20 = 5.",
+  "g1.i26": "How many novels are not in Spanish? Tap one. Then tap the check mark.",
+  "g1.i26.why": "Take the overlap out of the first circle: 32 - 13 = 19.",
+  "g1.i27": "How many guests took just one of the two? Tap one. Then tap the check mark.",
+  "g1.i27.why": "Only the first: 35 - 15 = 20. Only the second: 28 - 15 = 13. Together 33.",
+  "g1.i28": "How many are neither even nor divisible by 5? Tap one. Then tap the check mark.",
+  "g1.i28.why": "In at least one circle: 20 + 8 - 4 = 24. The rest: 40 - 24 = 16.",
+  "g1.i29": "How many do just two of the three? Tap one. Then tap the check mark.",
+  "g1.i29.why": "Take 2 out of each pair: 4 + 3 + 5 = 12.",
+  "g1.i30": "How many cooks used none of the three? Tap one. Then tap the check mark.",
+  "g1.i30.why": "In at least one circle: 3 in all three, 7 in just two, 20 in just one, together 30. The rest: 40 - 30 = 10.",
+  "g1.i31": "How many are divisible by 2, but neither by 3 nor by 5? Tap one. Then tap the check mark.",
+  "g1.i31.why": "15 in the circle, and 4 + 2 + 1 = 7 of them lie in an overlap. 15 - 7 = 8.",
+  "g1.i32": "How many streets have only trees, and neither lamps nor benches? Tap one. Then tap the check mark.",
+  "g1.i32.why": "25 in the circle, and 3 + 6 + 4 = 13 of them lie in an overlap. 25 - 13 = 12.",
+  "g2.r1": "“In A or in B” and “in B or in A” ask for the same.",
+  "g2.r2": "Both sides: in A, and in at least one of B and C.",
+  "g2.r3": "Take a thing that is in B and C, but not in A. The right side holds it, the left side does not.",
+  "g2.r4": "Both sides pick just one region: neither in A nor in B.",
+  "g2.r5": "Take a thing that is in A, but not in B. The right side holds it, the left side does not.",
+  "g2.r6": "Both sides pick everything but the overlap.",
+  "g2.r7": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r8": "Both sides: in A, or else in both B and C.",
+  "g2.r9": "Take a thing that is in A and B, but not in C. The left side holds it, the right side does not.",
+  "g2.r10": "The overlap lies inside A already, so it adds nothing.",
+  "g2.r11": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r12": "All of A lies in A ∪ B, and nothing outside A gets through.",
+  "g2.r13": "Everything in the frame is in A or outside it.",
+  "g2.r14": "Take a thing that is in A. The right side holds it, the left side does not.",
+  "g2.r15": "What is not outside A is in A.",
+  "g2.r16": "Take a thing that is in A. The left side holds it, the right side does not.",
+  "g2.r17": "Everything in A lies in the frame anyway.",
+  "g2.r18": "Take a thing that is outside all the circles. The left side holds it, the right side does not.",
+  "g2.r19": "What is in A is either in B too or not in B. Together that is all of A.",
+  "g2.r20": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r21": "Take a thing that is in A and B. The right side holds it, the left side does not.",
+  "g2.r22": "Take a thing that is outside all the circles. The left side holds it, the right side does not.",
+  "g2.r23": "Take a thing that is in A, but not in B. The right side holds it, the left side does not.",
+  "g2.r24": "A' ∩ B is the region “only B.” All the rest is A ∪ B'.",
+  "g2.r25": "A' ∪ B leaves out one region: only A. That is A ∩ B'.",
+  "g2.r26": "Take a thing that is in A, but not in B. The left side holds it, the right side does not.",
+  "g2.r27": "“Not neither” means: in at least one of the two.",
+  "g2.r28": "All of A, and from B what was still missing: that is the whole union.",
+  "g2.r29": "Nothing in A can be in A', so only B counts there.",
+  "g2.r30": "Take a thing that is in A and B. The left side holds it, the right side does not.",
+  "g2.r31": "Both sides ask for things that are in all three.",
+  "g2.r32": "Take a thing that is in A and B, but not in C. The right side holds it, the left side does not.",
+  "g2.r33": "Both sides pick one region of eight: outside all three circles.",
+  "g2.r34": "Take a thing that is in A and B, but not in C. The left side holds it, the right side does not.",
+  "g2.r35": "B' ∩ C' and (B ∪ C)' are the same, by De Morgan.",
+  "g2.r36": "Take a thing that is in A and B, but not in C. The right side holds it, the left side does not.",
+  "g2": "Does this hold for all sets A, B and C in a frame U? Tap one. Then tap the check mark.",
+  "g2.s": "yes, always",
+  "g2.n": "no, not always"
+ }
+}

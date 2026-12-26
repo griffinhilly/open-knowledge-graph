@@ -1,0 +1,1068 @@
+{
+ "topic": "ostensive-definition",
+ "learner": "self",
+ "understand": {
+  "q": "you point at a thing and say a word; how does the other know what the word is for?",
+  "word": "explaining a word by pointing is called ostensive definition",
+  "open": "a finger alone leaves much open: the thing, its color, its shape, the stuff it is made of, the number, the name of this one thing",
+  "help": "it works when the other already knows what sort of word is coming: “this color is called ...”",
+  "more": "more examples help too: what they have in common stays, the rest falls away; but one still has to know what to look for",
+  "wit": "Ludwig Wittgenstein (Philosophical Investigations, printed in 1953) concludes: pointing explains a word only to somebody who can already do something with words",
+  "not": "he does not say that pointing is useless; it is a good way of teaching once the place for the word is there",
+  "later": "what makes a use right or wrong at all is asked in the pages on private language and on rules"
+ },
+ "can": {
+  "sift": {
+   "claim": "explain",
+   "does": "finds out from three examples what a new word can mean, and what stays open"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "hears from the sentence what sort of word is being explained"
+  },
+  "teach": {
+   "claim": "produce",
+   "does": "teaches a made-up word by pointing only and sees what goes wrong"
+  },
+  "open": {
+   "claim": "explain",
+   "does": "lists what a pointed-at word could mean and finds the sentence that settles it"
+  }
+ },
+ "errors": {
+  "fits-only-some": {
+   "looks": "takes a meaning that fits only some of the examples",
+   "suggests": "it was the most striking thing in the first one",
+   "next": "go through all three: does each have it?"
+  },
+  "closes-too-early": {
+   "looks": "takes one meaning though two still fit",
+   "suggests": "one of them was found first",
+   "next": "after the first find, look on: does another fit as well?"
+  },
+  "too-careful": {
+   "looks": "leaves open what the examples have settled",
+   "suggests": "one learns to be careful with pointing",
+   "next": "check the second meaning in each example; does it really stay?"
+  },
+  "taken-for-feature": {
+   "looks": "takes it for a color, a pattern or another feature",
+   "suggests": "the feature strikes the eye",
+   "next": "does the sentence say that a feature is meant?"
+  },
+  "taken-for-kind": {
+   "looks": "takes it for a kind of thing",
+   "suggests": "most words that one learns by pointing are such words",
+   "next": "could one say “another one of these”?"
+  },
+  "taken-for-name": {
+   "looks": "takes it for the name of just this one",
+   "suggests": "only one thing is there",
+   "next": "would a second one like it have the same name?"
+  },
+  "taken-for-open": {
+   "looks": "says that the words leave it open",
+   "suggests": "no sentence says it straight out",
+   "next": "look at the little words: a, this color, he, made of"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-examples",
+   "can": "sift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1. one yellow wooden bird\n2. three yellow glass stars\n3. one yellow wooden star\nEach time: “Tock!”",
+      "a": "“yellow”",
+      "no": {
+       "“one”": "fits-only-some",
+       "still open: “yellow” or “one”": "too-careful",
+       "still open: “one” or “wooden”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1. one black glass cup\n2. four black glass cups\n3. one white glass ball\nEach time: “Blip!”",
+      "a": "“glass”",
+      "no": {
+       "“cup”": "fits-only-some",
+       "still open: “glass” or “cup”": "too-careful",
+       "still open: “cup” or “one”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1. one black wooden bowl\n2. three black wooden bowls\n3. four green clay bowls\nEach time: “Mave!”",
+      "a": "“bowl”",
+      "no": {
+       "“wooden”": "fits-only-some",
+       "still open: “bowl” or “wooden”": "too-careful",
+       "still open: “wooden” or “black”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1. two white wooden cups\n2. two blue clay rings\n3. two blue clay cups\nEach time: “Dorn!”",
+      "a": "“two”",
+      "no": {
+       "“cup”": "fits-only-some",
+       "still open: “two” or “cup”": "too-careful",
+       "still open: “cup” or “blue”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1. three red glass balls\n2. two red glass boxes\n3. two red glass balls\nEach time: “Sull!”",
+      "a": "still open: “red” or “glass”",
+      "no": {
+       "“red”": "closes-too-early",
+       "“glass”": "closes-too-early",
+       "still open: “red” or “ball”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1. two blue glass boxes\n2. two blue wooden boxes\n3. one blue wooden box\nEach time: “Prin!”",
+      "a": "still open: “blue” or “box”",
+      "no": {
+       "“blue”": "closes-too-early",
+       "“box”": "closes-too-early",
+       "still open: “blue” or “wooden”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1. one white glass bird\n2. one white wooden bird\n3. three white glass bowls\nEach time: “Gam!”",
+      "a": "“white”",
+      "no": {
+       "“glass”": "fits-only-some",
+       "still open: “white” or “glass”": "too-careful",
+       "still open: “glass” or “one”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1. three blue wooden balls\n2. one blue wooden ball\n3. one red wooden bird\nEach time: “Fesk!”",
+      "a": "“wooden”",
+      "no": {
+       "“ball”": "fits-only-some",
+       "still open: “wooden” or “ball”": "too-careful",
+       "still open: “ball” or “blue”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1. four green paper bowls\n2. one black glass bowl\n3. four black glass bowls\nEach time: “Lom!”",
+      "a": "“bowl”",
+      "no": {
+       "“four”": "fits-only-some",
+       "still open: “bowl” or “four”": "too-careful",
+       "still open: “four” or “glass”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1. four green wooden balls\n2. one green wooden ball\n3. four white wooden balls\nEach time: “Zite!”",
+      "a": "still open: “wooden” or “ball”",
+      "no": {
+       "“wooden”": "closes-too-early",
+       "“ball”": "closes-too-early",
+       "still open: “wooden” or “green”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1. three yellow wooden bowls\n2. three yellow paper bowls\n3. three yellow paper stars\nEach time: “Arb!”",
+      "a": "still open: “yellow” or “three”",
+      "no": {
+       "“yellow”": "closes-too-early",
+       "“three”": "closes-too-early",
+       "still open: “yellow” or “bowl”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1. one yellow wooden cup\n2. one black tin cup\n3. one yellow tin cup\nEach time: “Noot!”",
+      "a": "still open: “cup” or “one”",
+      "no": {
+       "“cup”": "closes-too-early",
+       "“one”": "closes-too-early",
+       "still open: “cup” or “tin”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1. two yellow wooden boats\n2. two green wooden cups\n3. two green glass cups\nEach time: “Kesh!”",
+      "a": "“two”",
+      "no": {
+       "“green”": "fits-only-some",
+       "still open: “two” or “green”": "too-careful",
+       "still open: “green” or “cup”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1. one green tin cup\n2. three green wooden cups\n3. three green glass boxes\nEach time: “Vill!”",
+      "a": "“green”",
+      "no": {
+       "“cup”": "fits-only-some",
+       "still open: “green” or “cup”": "too-careful",
+       "still open: “cup” or “three”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1. one yellow glass cup\n2. one black glass bird\n3. one blue glass cup\nEach time: “Ound!”",
+      "a": "still open: “glass” or “one”",
+      "no": {
+       "“glass”": "closes-too-early",
+       "“one”": "closes-too-early",
+       "still open: “glass” or “cup”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1. three blue paper cups\n2. one green paper boat\n3. one blue paper boat\nEach time: “Tarp!”",
+      "a": "“paper”",
+      "no": {
+       "“boat”": "fits-only-some",
+       "still open: “paper” or “boat”": "too-careful",
+       "still open: “boat” or “one”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1. four blue paper boxes\n2. four blue clay boxes\n3. three white clay boxes\nEach time: “Tock!”",
+      "a": "“box”",
+      "no": {
+       "“blue”": "fits-only-some",
+       "still open: “box” or “blue”": "too-careful",
+       "still open: “blue” or “four”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1. three yellow paper boats\n2. three blue clay bowls\n3. three yellow clay rings\nEach time: “Blip!”",
+      "a": "“three”",
+      "no": {
+       "“yellow”": "fits-only-some",
+       "still open: “three” or “yellow”": "too-careful",
+       "still open: “yellow” or “clay”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1. two red tin bowls\n2. four red tin birds\n3. one red tin bird\nEach time: “Mave!”",
+      "a": "still open: “red” or “tin”",
+      "no": {
+       "“red”": "closes-too-early",
+       "“tin”": "closes-too-early",
+       "still open: “red” or “bird”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1. two red clay stars\n2. one red glass boat\n3. two red glass boats\nEach time: “Dorn!”",
+      "a": "“red”",
+      "no": {
+       "“two”": "fits-only-some",
+       "still open: “red” or “two”": "too-careful",
+       "still open: “two” or “glass”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1. three green wooden balls\n2. two green wooden boats\n3. two red wooden boats\nEach time: “Sull!”",
+      "a": "“wooden”",
+      "no": {
+       "“green”": "fits-only-some",
+       "still open: “wooden” or “green”": "too-careful",
+       "still open: “green” or “boat”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1. three black clay cups\n2. four white clay cups\n3. two white paper cups\nEach time: “Prin!”",
+      "a": "“cup”",
+      "no": {
+       "“clay”": "fits-only-some",
+       "still open: “cup” or “clay”": "too-careful",
+       "still open: “clay” or “white”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1. one blue glass box\n2. three blue clay boxes\n3. one blue paper box\nEach time: “Gam!”",
+      "a": "still open: “blue” or “box”",
+      "no": {
+       "“blue”": "closes-too-early",
+       "“box”": "closes-too-early",
+       "still open: “blue” or “one”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1. two red wooden cups\n2. two blue paper bowls\n3. two blue wooden cups\nEach time: “Fesk!”",
+      "a": "“two”",
+      "no": {
+       "“cup”": "fits-only-some",
+       "still open: “two” or “cup”": "too-careful",
+       "still open: “cup” or “wooden”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1. three black paper boxes\n2. one black tin bird\n3. three black clay boxes\nEach time: “Lom!”",
+      "a": "“black”",
+      "no": {
+       "“box”": "fits-only-some",
+       "still open: “black” or “box”": "too-careful",
+       "still open: “box” or “three”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1. three blue tin stars\n2. three yellow tin stars\n3. four yellow tin stars\nEach time: “Zite!”",
+      "a": "still open: “tin” or “star”",
+      "no": {
+       "“tin”": "closes-too-early",
+       "“star”": "closes-too-early",
+       "still open: “tin” or “three”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1. three red clay rings\n2. three red clay stars\n3. four yellow clay rings\nEach time: “Arb!”",
+      "a": "“clay”",
+      "no": {
+       "“ring”": "fits-only-some",
+       "still open: “clay” or “ring”": "too-careful",
+       "still open: “ring” or “red”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1. one blue glass boat\n2. one black glass boat\n3. four blue paper boats\nEach time: “Noot!”",
+      "a": "“boat”",
+      "no": {
+       "“one”": "fits-only-some",
+       "still open: “boat” or “one”": "too-careful",
+       "still open: “one” or “blue”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1. four white wooden bowls\n2. four white glass bowls\n3. four white paper balls\nEach time: “Kesh!”",
+      "a": "still open: “white” or “four”",
+      "no": {
+       "“white”": "closes-too-early",
+       "“four”": "closes-too-early",
+       "still open: “white” or “bowl”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1. one black glass star\n2. one black glass box\n3. one yellow wooden box\nEach time: “Vill!”",
+      "a": "“one”",
+      "no": {
+       "“glass”": "fits-only-some",
+       "still open: “one” or “glass”": "too-careful",
+       "still open: “glass” or “box”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "1. one white tin cup\n2. three white clay cups\n3. one white glass star\nEach time: “Ound!”",
+      "a": "“white”",
+      "no": {
+       "“one”": "fits-only-some",
+       "still open: “white” or “one”": "too-careful",
+       "still open: “one” or “cup”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1. one yellow paper bird\n2. one green tin bird\n3. one black paper bird\nEach time: “Tarp!”",
+      "a": "still open: “bird” or “one”",
+      "no": {
+       "“bird”": "closes-too-early",
+       "“one”": "closes-too-early",
+       "still open: “bird” or “paper”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "1. two white tin cups\n2. two black tin cups\n3. two black tin balls\nEach time: “Tock!”",
+      "a": "still open: “tin” or “two”",
+      "no": {
+       "“tin”": "closes-too-early",
+       "“two”": "closes-too-early",
+       "still open: “tin” or “black”": "fits-only-some"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "1. one white wooden cup\n2. three black wooden cups\n3. one blue wooden bird\nEach time: “Blip!”",
+      "a": "“wooden”",
+      "no": {
+       "“cup”": "fits-only-some",
+       "still open: “wooden” or “cup”": "too-careful",
+       "still open: “cup” or “one”": "fits-only-some"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-kind-of-word",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "f": "for a feature: a color, a pattern, a stuff",
+     "k": "for a kind of thing",
+     "n": "the name of just this one",
+     "o": "the sentence leaves it open"
+    },
+    "items": [
+     {
+      "t": "A finger on a scarf: “This color is called mauve.”",
+      "g": "f",
+      "w": "r1",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A hand on a table: “It is made of teak.”",
+      "g": "f",
+      "w": "r2",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a skirt: “The stripes run both ways. One calls that tartan.”",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a wall: “It is almost ocher, only a little darker.”",
+      "g": "f",
+      "w": "r4",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a cup: “It feels the way it does because it is not glazed.”",
+      "g": "f",
+      "w": "r5",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A nod toward the sky: “Not gray, not blue: slate.”",
+      "g": "f",
+      "w": "r6",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a horse: “His coat is dun, and his mane is black.”",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A hand on a sweater: “Mine is mohair too, and yours is cotton.”",
+      "g": "f",
+      "w": "r8",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a floor: “The pattern is called herringbone.”",
+      "g": "f",
+      "w": "r9",
+      "e": {
+       "k": "taken-for-kind",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a tool: “That is an awl. I have three more of them.”",
+      "g": "k",
+      "w": "r10",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a boat: “It is a dhow, and the one behind it is a dhow too.”",
+      "g": "k",
+      "w": "r11",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger into a tree: “An oriole! I have not seen any of those this year.”",
+      "g": "k",
+      "w": "r12",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a plate: “These are called capers. Take some.”",
+      "g": "k",
+      "w": "r13",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a hat: “We call such hats bowlers.”",
+      "g": "k",
+      "w": "r14",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a coin: “A florin. My uncle collects them.”",
+      "g": "k",
+      "w": "r15",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a stone: “Every stone with such a hole in it is a hagstone.”",
+      "g": "k",
+      "w": "r16",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on an instrument: “It is an oud. It is played like a lute.”",
+      "g": "k",
+      "w": "r17",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a chair: “This is a rocker, as opposed to a stool.”",
+      "g": "k",
+      "w": "r18",
+      "e": {
+       "f": "taken-for-feature",
+       "n": "taken-for-name",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a dog: “That is Bosco. His brother is called Bruno.”",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a mountain: “Up there is Old Tom. There is no other mountain like him.”",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A nod toward a woman: “May I introduce you to Mirela?”",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a boat: “She was christened Lark, and the sister ship Finch.”",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a street: “They named it Mill Lane when the mill was still standing.”",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a doll: “She has been Pip since my third birthday.”",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a star: “That one is Vega. The one beside it has another name.”",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a bell: “They call the big one Susanna and the small one Clara.”",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a cat: “Come here, Miso, and say hello.”",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A finger on a cat: “Nilu!”",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on a red box: “Kott.”",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on two nuts: “That is called pim.”",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on a scarf: “Here you see kerra.”",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A hand on a tree: “This, my friend, is quint.”",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A nod toward a house: “Now you know what gadda means.”",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on a bowl of soup: “Look: zurka.”",
+      "g": "o",
+      "w": "r34",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on a bird on a roof: “Over there! Tarn!”",
+      "g": "o",
+      "w": "r35",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on a drum: “Once more, for you to remember: dumbala.”",
+      "g": "o",
+      "w": "r36",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     },
+     {
+      "t": "A finger on three blue balls: “Remember the word: hest.”",
+      "g": "o",
+      "w": "r37",
+      "e": {
+       "f": "taken-for-feature",
+       "k": "taken-for-kind",
+       "n": "taken-for-name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "teach-without-words",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a word for “something round”: rull",
+      "m": "coin, plate, ball, lid",
+      "a": "a flat round thing and a ball are both round; does the word fit both? decide it yourself"
+     },
+     {
+      "w": "a word for “something that can hold water”: kesk",
+      "m": "cup, spoon, bottle cap, bowl",
+      "a": "a cup lying on its side: still kesk?"
+     },
+     {
+      "w": "a word for “two”: dov",
+      "m": "two pencils, two shoes, your two hands",
+      "a": "two different things together, such as a spoon and a book"
+     },
+     {
+      "w": "a word for “empty”: ulm",
+      "m": "an empty glass, an empty page, an empty chair",
+      "a": "a chair with a coat on it"
+     },
+     {
+      "w": "a word for “between”: sen",
+      "m": "a coin between two books, your nose between your eyes",
+      "a": "point at the coin or at the place?"
+     }
+    ]
+   },
+   "materials": "a few small things from the room, paper and pencil",
+   "setup": "your new word: {w}\nthings that could help: {m}",
+   "ask": "do not say what it means, only point and say the word | first a single thing; the partner writes down three meanings that would fit (alone: write them yourself, as a stranger) | now a second thing, and a third; which meanings fall away? | which mistake would a good learner still make? | show something for which the word is wrong, and shake your head; does that help? | an odd case: {a} | last, say one short sentence that settles it at once; why does it work?",
+   "watch": [
+    {
+     "see": "the partner guessed it at the first go",
+     "means": "then you both already shared an idea of what matters",
+     "next": "try a rarer meaning, such as “has an even number of corners”"
+    },
+    {
+     "see": "three examples and still two meanings",
+     "means": "that is normal",
+     "next": "choose the next thing so that only one of the two fits"
+    },
+    {
+     "see": "you began to talk",
+     "means": "then it was not the finger that did the work",
+     "next": "write down which words helped"
+    },
+    {
+     "see": "the odd case makes you quarrel",
+     "means": "your own meaning was not settled there",
+     "next": "one never settles every case; say how you want it here"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-visitor-points",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a visitor from far away points at your red bicycle and says: “Hool!”",
+      "x": "the bicycle, red, a wheel, metal, fast, mine, “I want that,” a name",
+      "s": "“What a beautiful hool! At home I have a green one.”"
+     },
+     {
+      "p": "you point at a white cat that is asleep on a chair and say “cat” to somebody who speaks no English",
+      "x": "the cat, white, asleep, chair, soft, an animal, the name",
+      "s": "“This is a cat, and the black one over there is a cat too.”"
+     },
+     {
+      "p": "a cook points into the pot and says: “Brunoise!”",
+      "x": "the soup, a vegetable, small cubes, hot, ready",
+      "s": "“One calls it brunoise when the vegetables are cut into such small cubes.”"
+     },
+     {
+      "p": "on a hike somebody points up and says: “Col!”",
+      "x": "a mountain, a cloud, a bird, the lowest place between two peaks, “look out”",
+      "s": "“We cross the ridge at the col, the lowest place between the two peaks.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "{p}",
+   "ask": "write down at least five things that the word could be for | compare: {x} | which ones did you leave out? think of number, stuff, color, place, name, and of an exclamation such as “look out!” | write a sentence that settles it; compare: {s} | which part of the sentence did it: “a green one,” “such,” “the lowest place”? | what must the listener already be able to do to understand this sentence? | write in two sentences: why can pointing not be the very first beginning of all language, in Wittgenstein's view?",
+   "watch": [
+    {
+     "see": "you find only two meanings",
+     "means": "the usual one is in the way",
+     "next": "go through a list: whole thing, part, color, shape, stuff, number, place, name"
+    },
+    {
+     "see": "you say: “But everybody knows what is meant!”",
+     "means": "mostly that is so",
+     "next": "then ask what everybody already knows, and since when"
+    },
+    {
+     "see": "you think that pointing is useless",
+     "means": "it works every day",
+     "next": "it works because so much else is clear already"
+    },
+    {
+     "see": "you write: “So nobody can learn a first word”",
+     "means": "that does not follow",
+     "next": "the view says only that the finger alone does not do it; doing things together and much practice belong to it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how names keep their bearer": "reference-determination",
+  "words like this and that": "indexicals-context-sensitivity",
+  "one's own feeling as the thing pointed at": "wittgenstein-private-language-argument",
+  "how small children really learn words": "left out; a question for research, not for this page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/private-language/",
+  "https://plato.stanford.edu/entries/wittgenstein/",
+  "https://en.wikipedia.org/wiki/Ostensive_definition",
+  "all rows of examples computed by script"
+ ],
+ "lines": {
+  "g1.i1": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i1.why": "All three have it. “one” fits only two of them.",
+  "g1.i2": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i2.why": "All three have it. “cup” fits only two of them.",
+  "g1.i3": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i3.why": "All three have it. “wooden” fits only two of them.",
+  "g1.i4": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i4.why": "All three have it. “cup” fits only two of them.",
+  "g1.i5": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i5.why": "Both fit all three examples. “ball” does not. One more example could settle it.",
+  "g1.i6": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Both fit all three examples. “wooden” does not. One more example could settle it.",
+  "g1.i7": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i7.why": "All three have it. “glass” fits only two of them.",
+  "g1.i8": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i8.why": "All three have it. “ball” fits only two of them.",
+  "g1.i9": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i9.why": "All three have it. “four” fits only two of them.",
+  "g1.i10": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Both fit all three examples. “green” does not. One more example could settle it.",
+  "g1.i11": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Both fit all three examples. “bowl” does not. One more example could settle it.",
+  "g1.i12": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Both fit all three examples. “tin” does not. One more example could settle it.",
+  "g1.i13": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i13.why": "All three have it. “green” fits only two of them.",
+  "g1.i14": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i14.why": "All three have it. “cup” fits only two of them.",
+  "g1.i15": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Both fit all three examples. “cup” does not. One more example could settle it.",
+  "g1.i16": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i16.why": "All three have it. “boat” fits only two of them.",
+  "g1.i17": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i17.why": "All three have it. “blue” fits only two of them.",
+  "g1.i18": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i18.why": "All three have it. “yellow” fits only two of them.",
+  "g1.i19": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Both fit all three examples. “bird” does not. One more example could settle it.",
+  "g1.i20": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i20.why": "All three have it. “two” fits only two of them.",
+  "g1.i21": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i21.why": "All three have it. “green” fits only two of them.",
+  "g1.i22": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i22.why": "All three have it. “clay” fits only two of them.",
+  "g1.i23": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i23.why": "Both fit all three examples. “one” does not. One more example could settle it.",
+  "g1.i24": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i24.why": "All three have it. “cup” fits only two of them.",
+  "g1.i25": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i25.why": "All three have it. “box” fits only two of them.",
+  "g1.i26": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i26.why": "Both fit all three examples. “three” does not. One more example could settle it.",
+  "g1.i27": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i27.why": "All three have it. “ring” fits only two of them.",
+  "g1.i28": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i28.why": "All three have it. “one” fits only two of them.",
+  "g1.i29": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i29.why": "Both fit all three examples. “bowl” does not. One more example could settle it.",
+  "g1.i30": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i30.why": "All three have it. “glass” fits only two of them.",
+  "g1.i31": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i31.why": "All three have it. “one” fits only two of them.",
+  "g1.i32": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i32.why": "Both fit all three examples. “paper” does not. One more example could settle it.",
+  "g1.i33": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i33.why": "Both fit all three examples. “black” does not. One more example could settle it.",
+  "g1.i34": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i34.why": "All three have it. “cup” fits only two of them.",
+  "g2.r1": "“This color” says beforehand what sort of word is coming.",
+  "g2.r2": "“Made of” asks for a stuff.",
+  "g2.r3": "The sentence speaks of the stripes, not of the skirt.",
+  "g2.r4": "Something can be a little darker than a color, not than a wall in general.",
+  "g2.r5": "The word tells how the cup was finished. Another cup could be glazed.",
+  "g2.r6": "It stands in a row with gray and blue.",
+  "g2.r7": "A coat can be of a color, and the mane is compared with it.",
+  "g2.r8": "It stands beside cotton, which is a stuff.",
+  "g2.r9": "“The pattern” gives the sort of word.",
+  "g2.r10": "One can have several of them.",
+  "g2.r11": "Two things share the word because they are of one kind.",
+  "g2.r12": "“Any of those” speaks of a kind of bird.",
+  "g2.r13": "Many of them are there, and all are called so.",
+  "g2.r14": "“Such hats” means: this one and all like it.",
+  "g2.r15": "He has many of them.",
+  "g2.r16": "“Every stone with ...” gives the kind at once.",
+  "g2.r17": "“An oud”: one of many.",
+  "g2.r18": "It is set against another kind of seat.",
+  "g2.r19": "A brother with another name: so the word is for this dog alone.",
+  "g2.r20": "It is told of this one mountain only.",
+  "g2.r21": "One introduces a person by name.",
+  "g2.r22": "Each ship was given a name of its own.",
+  "g2.r23": "One street was named, not a kind of street.",
+  "g2.r24": "One doll has been called so since a certain day.",
+  "g2.r25": "Each star has its own.",
+  "g2.r26": "Each bell has its own name.",
+  "g2.r27": "One calls the cat by the word.",
+  "g2.r28": "It could be the name, the kind or the color.",
+  "g2.r29": "It could be red, box, wood, one or the name of the box.",
+  "g2.r30": "Two, nut, brown, round: all of it is possible.",
+  "g2.r31": "Color, wool, pattern or scarf: nothing decides.",
+  "g2.r32": "A stuff, a kind of tree, or perhaps a place? Without knowing the word, one cannot tell.",
+  "g2.r33": "House, roof, white, large: the sentence does not help.",
+  "g2.r34": "It could be the soup, the bowl, hot or red.",
+  "g2.r35": "The bird, the roof, far away, or a name.",
+  "g2.r36": "Saying it again does not tell what it is for.",
+  "g2.r37": "Three, blue, ball or round. More examples would help.",
+  "g2": "Somebody points at something and says this. What sort of word is the new word (or does the sentence leave it open)? Tap one. Then tap the check mark.",
+  "g2.f": "for a feature: a color, a pattern, a stuff",
+  "g2.k": "for a kind of thing",
+  "g2.n": "the name of just this one",
+  "g2.o": "the sentence leaves it open"
+ }
+}

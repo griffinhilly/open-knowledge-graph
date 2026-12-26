@@ -1,0 +1,902 @@
+{
+ "topic": "ethical-frameworks-comparison",
+ "learner": "self",
+ "understand": {
+  "three": "three starting points: what comes of it (consequentialism), what is owed or forbidden (deontology), what a good person would do (virtue ethics); there are others, such as care ethics and religious ethics",
+  "all": "each view can make room for results, rules and character; they differ in what comes first and explains the rest",
+  "same": "views often give the same answer for different reasons; the reasons show what each would say when a fact changes",
+  "fact": "the test: change one fact and ask for whom the news matters most",
+  "help": "someone needs help: one points to the good that comes of it, one to a duty, one to what is kind (the example of the Stanford Encyclopedia)",
+  "strong": "results: takes harm seriously, hard to foresee; duty: protects each single person, two duties can collide; character: sees the whole person, gives less exact orders",
+  "open": "whether one view is right, or each sees a part, is argued"
+ },
+ "can": {
+  "fact": {
+   "claim": "transfer",
+   "does": "sees which view is moved most by a new fact"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares both the verdict and the reason of two speakers"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "changes one fact at a time and watches which view changes its answer"
+  },
+  "weigh": {
+   "claim": "produce",
+   "does": "writes the strongest point and the weakest spot of a view, and the answer of its holders"
+  }
+ },
+ "errors": {
+  "taken-for-results": {
+   "looks": "thinks that the news matters to the view about results",
+   "suggests": "every fact has some result",
+   "next": "ask: does the news change how anybody fares afterward?"
+  },
+  "taken-for-duty": {
+   "looks": "thinks that the news matters to the view about duty",
+   "suggests": "it sounds serious, like something that one must heed",
+   "next": "ask: is there a promise, a consent, a right or a rule in the news?"
+  },
+  "taken-for-character": {
+   "looks": "thinks that the news matters to the view about character",
+   "suggests": "the news is about a person",
+   "next": "ask: does it tell how this person is, or why he or she does it?"
+  },
+  "taken-for-both-same": {
+   "looks": "thinks that verdict and reason are the same",
+   "suggests": "two people speak about one case, and that can sound like full agreement",
+   "next": "ask first: would both do the same? Then compare only the reasons."
+  },
+  "taken-for-other-reason": {
+   "looks": "thinks that only the reasons differ",
+   "suggests": "the reasons sound different, and one stops there",
+   "next": "ask: would both do the same? Do both look at results, at duty or at character?"
+  },
+  "taken-for-other-verdict": {
+   "looks": "thinks that they would act differently",
+   "suggests": "different reasons sound like a quarrel",
+   "next": "ask: what happens tomorrow if each has his or her way?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-fact-changes",
+   "can": "fact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "r": "the view that looks at what comes of it",
+     "d": "the view that looks at duties, rights and consent",
+     "c": "the view that looks at character"
+    },
+    "items": [
+     {
+      "t": "Shall we cut the hedge? News: forty birds would lose their nests.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we keep the shop open at night? News: hardly anybody would come, and the light costs a lot.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Mia tells Dad today about the bad mark. News: he sleeps badly tonight if she does, and nothing is lost by waiting a day.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we plant the new tree here? News: in ten years its roots will lift the path.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "The club buys the big tent. News: with it, twice as many could come along.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we take the shortcut? News: it saves an hour, and nobody is disturbed.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "The baker gives the old bread away. News: it will feed thirty people by tonight.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Nina sings on the balcony. News: the sick neighbor gets better sleep when it is quiet.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we close the road for a day? News: the ambulance would need ten minutes more.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Ivo repairs the radio himself. News: last time it was never the same again.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall the class write to the mayor? News: such letters have changed plans three times.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Ben feeds the ducks bread. News: they get sick from it.",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "d": "taken-for-duty",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we cut the hedge? News: it belongs to the neighbor, and nobody has asked her.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "The shop stays open at night. News: the workers were promised that they would be home by eight.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall I tell Dad today about the bad mark? News: I gave him my word to tell him at once.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Lin prints this photo. News: the girl in it has said no.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall the club buy the big tent? News: the money was given for new instruments only.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we take the shortcut? News: the sign says that the owner does not allow it.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "The baker gives the old bread away. News: he has already sold it to a farmer.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Omar reads the old letters aloud. News: the writer had asked that nobody should.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall Ben hand in the report? News: two pages are Lea's, and she has not given him leave.",
+      "g": "d",
+      "w": "r21",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall the coach leave Tim out? News: the rules give everybody the same playing time.",
+      "g": "d",
+      "w": "r22",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Paul sells the old piano. News: it was only lent to him.",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "The doctor tells the family. News: the patient has forbidden it.",
+      "g": "d",
+      "w": "r24",
+      "e": {
+       "r": "taken-for-results",
+       "c": "taken-for-character"
+      }
+     },
+     {
+      "t": "Shall we honor Tom for giving back the purse? News: he did so only because somebody was watching.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Uma speaks up for the new boy. News: she is shy, and it cost her all her courage.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Shall we thank Leo for praising the picture? News: he says such things to everybody who could be useful to him.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Shall Rosa give away her bike? News: she wants to do so only to be admired.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Sam says sorry. News: he has practiced for a week to swallow his pride.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Shall Kim take over the class trip? News: she would do it out of kindness, and tell nobody how much work it is.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Ola refuses the prize. News: he enjoys it when everybody talks about how modest he is.",
+      "g": "c",
+      "w": "r31",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Shall Ada laugh along at the joke? News: she would do so only because she does not dare to stand apart.",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Omar mends the fence without being asked. News: he hardly notices any more that he does such things.",
+      "g": "c",
+      "w": "r33",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Mei keeps the old dog. News: she has grown patient through him, and wants to stay so.",
+      "g": "c",
+      "w": "r34",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Paul wins and shakes hands. News: inside he is full of scorn.",
+      "g": "c",
+      "w": "r35",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     },
+     {
+      "t": "Shall we praise Ira for the large sum? News: he lets nobody forget it.",
+      "g": "c",
+      "w": "r36",
+      "e": {
+       "r": "taken-for-results",
+       "d": "taken-for-duty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-answer-same-reason",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "s": "the verdict and the kind of reason",
+     "v": "the verdict, but not the kind of reason",
+     "x": "not even the verdict"
+    },
+    "items": [
+     {
+      "t": "“Give it back. It is hers.” “Of course, back with it. She has a right to it.”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Let us wait for Ira, he would be sad otherwise.” “Yes, wait. It spares him a lonely evening.”",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“I would not go in. We have not been asked in.” “Nor I. Nobody gave us leave.”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Do not laugh at him. A decent person does not do that.” “No, do not. It would be mean of us.”",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Turn the music down, the baby is waking.” “Yes, down. She needs the sleep.”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“We said Friday, so it will be Friday.” “Friday, yes. We gave our word.”",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Plant beans. They will feed most.” “Beans, for sure. With them everybody gets enough.”",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Own up. It takes courage, and you have it.” “Own up. That is what an honest person does.”",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“No vote without Lea. She is a member.” “Right. Every member has a say.”",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Mend the step before someone falls.” “Mend it. A broken leg is worse than an hour's work.”",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "v": "taken-for-other-reason",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Give it back. It is hers.” “Give it back. Otherwise she cannot get into her house.”",
+      "g": "v",
+      "w": "r11",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Let us wait for Ira. We promised.” “Yes, wait. He would be sad otherwise.”",
+      "g": "v",
+      "w": "r12",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Do not laugh at him. It hurts him.” “No, do not. It would be mean of us.”",
+      "g": "v",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“I would not go in. We have not been asked in.” “Nor I. The floor is not safe.”",
+      "g": "v",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Own up. Lies only make it worse.” “Own up. That is what an honest person does.”",
+      "g": "v",
+      "w": "r15",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Share the water. That way all will get home.” “Share it. Each of us has the same claim to it.”",
+      "g": "v",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“No vote without Lea. She is a member.” “No vote. She knows most, and we would decide badly.”",
+      "g": "v",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Tell him the truth. He has a right to it.” “Tell him. A friend is somebody who does not pretend.”",
+      "g": "v",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Do not take the photo. She said no.” “Do not. It would cause her trouble at school.”",
+      "g": "v",
+      "w": "r19",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Thank the driver. It is polite, and we want to be polite people.” “Thank him. It makes his day.”",
+      "g": "v",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-both-same",
+       "x": "taken-for-other-verdict"
+      }
+     },
+     {
+      "t": "“Give it back, it is hers.” “Keep it for now, she would only lose it again.”",
+      "g": "x",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“We promised Friday, so we go on Friday.” “Go on Sunday. In the storm nobody would enjoy it.”",
+      "g": "x",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Tell him the truth, he has a right to it.” “Say nothing today. It would only hurt him before the race.”",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Own up, that is what an honest person does.” “Leave it. Nobody was harmed, and it would start a quarrel.”",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Let all six row. That is fair.” “Let the four strongest row. Then we shall be home before dark.”",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Do not open the letter. It is addressed to him.” “Open it. There may be something urgent in it.”",
+      "g": "x",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Give the prize to Mei, she won it.” “Give it to Jon. It would do him more good.”",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“Do not copy it, that is cheating.” “Copy it this once. The team gets its rest, and nobody loses.”",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“A brave person would speak up now.” “A wise person would hold her tongue now.”",
+      "g": "x",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     },
+     {
+      "t": "“He broke the rule, so he sits out.” “Let him play. The rule was made to stop fights, and there was none.”",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-both-same",
+       "v": "taken-for-other-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-one-screw",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "You find a phone on a bench and could take it to the lost and found.",
+      "f": "the owner had thrown it away\nthe way there takes three hours\nyou would do it only for the reward",
+      "x": "1 the right is gone; duty moves\n2 costs grow; results move\n3 the motive shows; character moves"
+     },
+     {
+      "c": "A friend asks you to say that her song is good. You find it dull.",
+      "f": "she sings tomorrow before a hundred people\nyou had promised to be honest\nyou often say nice things to be liked",
+      "x": "1 results move, both ways\n2 duty grows firmer\n3 character has something to say"
+     },
+     {
+      "c": "The team could win if you keep quiet about a point that was counted wrongly.",
+      "f": "the other team has noticed it and lets it pass\nit is only a practice game\nyou have just told the little ones to play fair",
+      "x": "1 duty may loosen: they consent\n2 results shrink\n3 character: do you do what you preach?"
+     },
+     {
+      "c": "The flowers in a neighbor's yard are drying out while the neighbor is away. You could water them through the fence.",
+      "f": "without water they will be dead by tonight\nthe neighbor has asked that nobody touch the garden\nyou would do it only to be thanked",
+      "x": "1 results weigh heavily; call the neighbor or an adult first\n2 duty and rights speak\n3 character asks why you do it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c}",
+   "ask": "make a table: three rows for results, duty, character; the first column for the case as it stands | write in each field what the view would say, with its reason | then three changes, one at a time, always starting from the first case: {f} | for each change: which row changes most? mark it | compare: {x} | is there a change that moves all three? invent one",
+   "watch": [
+    {
+     "see": "all three rows say the same at first",
+     "means": "that is common, and a good sign for the answer",
+     "next": "go on to the changes, there they part"
+    },
+    {
+     "see": "one row never moves",
+     "means": "perhaps you made the view too stiff",
+     "next": "ask: what fact would this view have to take seriously?"
+    },
+    {
+     "see": "a view sounds silly in your table",
+     "means": "then it has not been told well",
+     "next": "write the field again, so that a holder would nod"
+    },
+    {
+     "see": "you want to know which row is right",
+     "means": "the table shows what each sees, not who wins",
+     "next": "write which row you listened to first, and what it overlooks"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "best-friend-worst-spot",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "what counts is what comes of it",
+      "x": "strong: no harm is talked away\nweak spot: who can foresee it all?\nanswer: nobody has to be certain; go by what is likely, and use rules of thumb"
+     },
+     {
+      "v": "some things are owed, others are forbidden",
+      "x": "strong: nobody is sacrificed for a sum\nweak spot: two duties collide\nanswer: then weigh them for this case; the one that gives way still leaves something owed"
+     },
+     {
+      "v": "do what a good person would do",
+      "x": "strong: it sees more than one single act\nweak spot: which act exactly?\nanswer: words such as honest, cruel, fair and vain tell us a lot"
+     },
+     {
+      "v": "care for those who need you",
+      "x": "strong: it sees the ties between people\nweak spot: and the strangers?\nanswer: care can be learned and widened"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a view: {v}",
+   "ask": "write a small case from daily life in which this view shines | write a small case in which it gets into trouble | compare: {x} | write the answer of a holder to the trouble, as strongly as you can | now let another view speak about your second case: what does it see that the first one missed? | last: one sentence on what one would lose if nobody held this view",
+   "watch": [
+    {
+     "see": "the trouble that you found kills the view at once",
+     "means": "each view has been thought about for a very long time",
+     "next": "look for the answer that a clever holder would give"
+    },
+    {
+     "see": "you give the view's trouble to its holders as a fault of character",
+     "means": "the holders are not the view",
+     "next": "write “the view has difficulty with ...”"
+    },
+    {
+     "see": "your case needs a disaster",
+     "means": "small cases show it as well",
+     "next": "take a promise, a gift, a queue or a team"
+    },
+    {
+     "see": "you find that you use several views",
+     "means": "many people do",
+     "next": "write how you decide when they disagree"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the views themselves and their voices": "normative-ethics-overview and the page of each view",
+  "runaway trolleys, organ harvests, torture": "not for a reader of eleven; everyday cases do the same work",
+  "which view is right": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-virtue/",
+  "https://plato.stanford.edu/entries/ethics-deontological/"
+ ],
+ "lines": {
+  "g1.r1": "It tells of harm that would follow.",
+  "g1.r2": "Costs and use are results.",
+  "g1.r3": "It weighs how two people fare, today or tomorrow.",
+  "g1.r4": "It is about what will happen.",
+  "g1.r5": "More people gain by it.",
+  "g1.r6": "A gain, and no harm on the other side.",
+  "g1.r7": "Thirty fed people are a result.",
+  "g1.r8": "It is about the neighbor's health.",
+  "g1.r9": "A delay that could do harm.",
+  "g1.r10": "A forecast from the last result.",
+  "g1.r11": "It tells how much would come of it.",
+  "g1.r12": "A harm that follows.",
+  "g1.r13": "Her right and her missing consent.",
+  "g1.r14": "A promise was given.",
+  "g1.r15": "One's word binds, for this view, apart from the mood.",
+  "g1.r16": "Without her yes one may not, says this view.",
+  "g1.r17": "It is owed to the givers to use it so.",
+  "g1.r18": "It is the owner's right.",
+  "g1.r19": "It is no longer his to give.",
+  "g1.r20": "A request that binds, for this view, though no one is hurt.",
+  "g1.r21": "The pages are hers, and her leave is missing.",
+  "g1.r22": "Tim has a claim to it.",
+  "g1.r23": "One cannot sell what is another's.",
+  "g1.r24": "The patient has the right to decide.",
+  "g1.r25": "It shows what moves him.",
+  "g1.r26": "It shows courage.",
+  "g1.r27": "It shows a flatterer.",
+  "g1.r28": "It shows what moves her. The gift itself stays the same.",
+  "g1.r29": "It tells how he works on himself.",
+  "g1.r30": "It tells what kind of person does the work, not how the trip will go.",
+  "g1.r31": "It is vanity in the dress of modesty.",
+  "g1.r32": "It shows a lack of courage.",
+  "g1.r33": "Goodness that has become a habit.",
+  "g1.r34": "It is about the person that she is becoming.",
+  "g1.r35": "What he feels toward others counts here.",
+  "g1.r36": "It shows how he gives.",
+  "g1": "One new fact comes in. For which view is this the most important news?",
+  "g1.r": "the view that looks at what comes of it",
+  "g1.d": "the view that looks at duties, rights and consent",
+  "g1.c": "the view that looks at character",
+  "g2.r1": "Both say yes, and both name her right.",
+  "g2.r2": "Both wait, and both think of how he fares.",
+  "g2.r3": "Both stay out for lack of consent.",
+  "g2.r4": "Both look at what kind of people they would be.",
+  "g2.r5": "Same answer, both for the baby's good.",
+  "g2.r6": "One promise, named twice.",
+  "g2.r7": "Both count who gets fed.",
+  "g2.r8": "Both call on character.",
+  "g2.r9": "Both rest on Lea's right to vote.",
+  "g2.r10": "Both think of the harm to come.",
+  "g2.r11": "One names a right, the other what happens to her.",
+  "g2.r12": "A promise here, a result there.",
+  "g2.r13": "His pain, or what it says about us.",
+  "g2.r14": "Consent for one, danger for the other.",
+  "g2.r15": "Results for one, character for the other.",
+  "g2.r16": "All get home, or all have a claim.",
+  "g2.r17": "Her right, or the better outcome.",
+  "g2.r18": "His right, or being a true friend.",
+  "g2.r19": "Her no, or the trouble that follows.",
+  "g2.r20": "Who we want to be, or how he feels.",
+  "g2.r21": "Back now, or not yet.",
+  "g2.r22": "Friday against Sunday.",
+  "g2.r23": "Speak now, or be silent now.",
+  "g2.r24": "Own up, or let it be.",
+  "g2.r25": "Six rowers or four.",
+  "g2.r26": "Shut or open.",
+  "g2.r27": "Two different winners.",
+  "g2.r28": "No against yes.",
+  "g2.r29": "Both speak of character, and still one speaks and one is silent.",
+  "g2.r30": "Out, or in.",
+  "g2": "Two people judge a case. What do they share?",
+  "g2.s": "the verdict and the kind of reason",
+  "g2.v": "the verdict, but not the kind of reason",
+  "g2.x": "not even the verdict"
+ }
+}

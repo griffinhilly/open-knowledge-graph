@@ -1,0 +1,200 @@
+{
+  "title": "Must it be, or is it likely?",
+  "intro": "You are learning to tell reasons that settle a matter from reasons that only make it likely.",
+  "errors": {
+    "taken-for-certain": {
+      "means": "The conclusion sounds very likely, or surely true.",
+      "next": "Try to tell a story where the reasons are true and the conclusion false."
+    },
+    "taken-for-likely": {
+      "means": "Doubtful reasons can make it seem only likely. Any reasons can seem to give some support.",
+      "next": "Take the reasons as true. Must the conclusion hold? If not, do they speak for it at all?"
+    },
+    "taken-for-no-support": {
+      "means": "The conclusion is not certain, or a reason sounds false. That can look like no support.",
+      "next": "Ask: is it more likely with these reasons than without them?"
+    },
+    "taken-for-stronger": {
+      "means": "More news can sound like more support.",
+      "next": "Ask: does the news speak for the same conclusion?"
+    },
+    "taken-for-weaker": {
+      "means": "The news is a surprise, so it can seem to weaken the argument.",
+      "next": "Ask: is there now a reason to expect something else?"
+    },
+    "taken-for-no-change": {
+      "means": "The news is about something small.",
+      "next": "Ask: does it say how the cases were chosen, or how alike they are?"
+    }
+  },
+  "tasks": {
+    "must-likely-or-nothing": {
+      "title": "Must, likely or nothing?",
+      "about": "This checks whether you can tell how tightly reasons hold a conclusion."
+    },
+    "what-does-the-news-do": {
+      "title": "What does the news do?",
+      "about": "This checks what a new fact does to an argument from cases."
+    },
+    "find-it-then-prove-it": {
+      "title": "Find it, then prove it",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Look at {r}.",
+      "say": "Try five cases and list them.\nHint: {h}\nGuess: “It is always ...”. How sure are you? Why not quite sure?\nTry two strange cases, very large or very small.\nNow find a reason that uses no numbers of its own: dots, letters or words.\nCompare: {x}.\nMark which part is “inductive” (likely) and which “deductive” (must). What did each give you?",
+      "watch": [
+        {
+          "see": "If you stopped after the five cases:",
+          "means": "Five cases are a guess with support.",
+          "next": "Ask what you would say to somebody who doubts the sixth."
+        },
+        {
+          "see": "If your reason uses the number 5 again:",
+          "means": "Then it is one more case.",
+          "next": "Put a letter or the word “any” in its place."
+        },
+        {
+          "see": "If you found a reason at once:",
+          "means": "A quick reason can hide a slip.",
+          "next": "Test it on a case, and write both parts all the same."
+        },
+        {
+          "see": "If your guess says less than it could:",
+          "means": "It can still be true.",
+          "next": "Check whether something larger always divides it."
+        }
+      ],
+      "values": {
+        "what is the sum of 4, 5, 6? of 10, 11, 12? what can it always be divided by?": "what is 4 + 5 + 6? And 10 + 11 + 12? What always divides it?",
+        "the sum is three times the middle one: take one from the largest and give it to the smallest": "the sum is three times the middle one. Take 1 from the largest and give it to the smallest",
+        "draw odd numbers as pairs of dots with one dot left over": "draw odd numbers as pairs of dots with one dot left over.",
+        "3 x 4, 6 x 7, 9 x 10: odd or even?": "3 x 4, 6 x 7, 9 x 10. Odd or even?",
+        "a two-digit number minus the number with its digits swapped, the larger minus the smaller": "a two-digit number and the same digits swapped, larger minus smaller",
+        "52 - 25, 71 - 17: what can it always be divided by?": "52 - 25 and 71 - 17. What always divides it?",
+        "(10a + b) - (10b + a) = 9a - 9b: always a multiple of 9": "(10a + b) - (10b + a) = 9a - 9b, always a multiple of 9"
+      }
+    },
+    "general-to-special-is-not-the-test": {
+      "title": "Test the saying",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Many people say, “Deductive goes from general to particular. Inductive goes the other way.”\nTwo arguments:\n{x}",
+      "say": "Does each go from general to particular, the other way or neither?\nIf the reasons are true, must the conclusion be true?\nCompare:\n{y}\nDoes the saying sort them rightly?\nWrite a better test.\nMake up an argument with a general rule that is still only likely.",
+      "watch": [
+        {
+          "see": "If you trusted the saying more than your result:",
+          "means": "It fits many textbook cases, which is why it lives on.",
+          "next": "Write the case that it gets wrong."
+        },
+        {
+          "see": "If you called an argument inductive because you doubt its reasons:",
+          "means": "Whether the reasons are true is another question.",
+          "next": "Write “Suppose it is true that ...” above it."
+        },
+        {
+          "see": "If your own argument has “all” in it:",
+          "means": "Then it is probably tight.",
+          "next": "Put “most” or “nearly every” there."
+        },
+        {
+          "see": "If both words are new to you:",
+          "means": "“Must” and “likely” do the same job.",
+          "next": "Write them beside the words."
+        }
+      ],
+      "values": {
+        "All squares have four sides. All figures with four sides have four corners. So all squares have four corners.\nThe first spider had eight legs. So the next spider will have eight legs.": "1. All squares have four sides. All figures with four sides have four corners. So all squares have four corners.\n2. The first spider had eight legs. So the next spider will have eight legs.",
+        "1 goes from general to general and is deductive; 2 goes from one case to the next and is inductive": "1. It goes from general to general and is deductive.\n2. It goes from one case to the next and is inductive.",
+        "Lima is in Peru, and Lina lives in Lima. So Lina lives in Peru.\nAll summers so far have been warm here. So next summer will be warm.": "1. Lima is in Peru, and Lina lives in Lima. So Lina lives in Peru.\n2. All summers so far have been warm here. So next summer will be warm.",
+        "1 goes from single facts to a single fact and is deductive; 2 goes from “all so far” to one case and is inductive": "1. It goes from single facts to a single fact and is deductive.\n2. It goes from “all so far” to one case and is inductive.",
+        "Kofi has two brothers. So Kofi has at least one brother.\nNearly all buses are late when it snows. It is snowing. So this bus will be late.": "1. Kofi has two brothers. So Kofi has at least one brother.\n2. Nearly all buses are late when it snows. It is snowing. So this bus will be late.",
+        "1 has a single case and is deductive; 2 begins with a general rule and is inductive": "1. It has a single case and is deductive.\n2. It begins with a general rule and is inductive.",
+        "No cat barks. So nothing that barks is a cat.\nThis glass broke when it fell, and that one did too. So glasses break when they fall.": "1. No cat barks. So nothing that barks is a cat.\n2. This glass broke when it fell, and that one did too. So glasses break when they fall.",
+        "1 goes from general to general and is deductive; 2 goes from cases to a rule and is inductive": "1. It goes from general to general and is deductive.\n2. It goes from cases to a rule and is inductive."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "If all are blue, no other can come out.",
+    "g1.r2": "There is no way to draw it otherwise.",
+    "g1.r3": "Two places, one struck out.",
+    "g1.r4": "The rule holds, and its if-part is true.",
+    "g1.r5": "The first reason is false. If it were true, the pebble would float.",
+    "g1.r6": "Three rules out four.",
+    "g1.r7": "One child is always left over.",
+    "g1.r8": "The red box is one of those.",
+    "g1.r9": "Later than later is later still.",
+    "g1.r10": "One need not even add them up.",
+    "g1.r11": "A non-member with a key would break the first reason.",
+    "g1.r12": "Three times ten minutes.",
+    "g1.r13": "It was already in the reason.",
+    "g1.r14": "A red one may still be in it.",
+    "g1.r15": "He could fall ill.",
+    "g1.r16": "A burst pipe is possible, but rain is far more likely.",
+    "g1.r17": "It could be the tenth.",
+    "g1.r18": "Number three hundred and one could be different.",
+    "g1.r19": "She could be sitting on the shore.",
+    "g1.r20": "Four can be wrong, though it is not likely.",
+    "g1.r21": "Every series ends at some time.",
+    "g1.r22": "“Most” leaves room for number 12.",
+    "g1.r23": "It may have stopped a minute ago.",
+    "g1.r24": "A good hint from relatives, and no must.",
+    "g1.r25": "“Nearly every” is not every.",
+    "g1.r26": "Page 21 could begin a translation.",
+    "g1.r27": "The one does not touch the other.",
+    "g1.r28": "Color says nothing about number.",
+    "g1.r29": "No path leads from plums to a language.",
+    "g1.r30": "Who asks for it has nothing to do with where it was made.",
+    "g1.r31": "The opening days do not date a picture.",
+    "g1.r32": "The guest does not know that number, and it slows nobody down.",
+    "g1.r33": "A fair coin does not remember.",
+    "g1.r34": "Loud or soft, the claim must be checked.",
+    "g1.r35": "Yellow buses leave at all hours.",
+    "g1.r36": "People do not choose names like that.",
+    "g1.r37": "Eating it does not show the shape of the pan.",
+    "g1.r38": "Clouds are there for everybody.",
+    "g1.r39": "Length and age do not go together.",
+    "g1": "Take the reasons as true. What about the conclusion? Tap one. Then tap the check mark.",
+    "g1.d": "it must be true (deductive)",
+    "g1.i": "it becomes likely, but could be false (inductive)",
+    "g1.n": "the reasons give it no support",
+    "g2.r1": "More cases of the same kind.",
+    "g2.r2": "More cases, and more varied ones.",
+    "g2.r3": "A second trace points the same way.",
+    "g2.r4": "A fair comparison is worth more than five stories.",
+    "g2.r5": "It does not hang on Kim's kitchen.",
+    "g2.r6": "It has passed a harder test.",
+    "g2.r7": "Two sources that do not depend on each other.",
+    "g2.r8": "He must know.",
+    "g2.r9": "Picked by lot they stand better for the whole.",
+    "g2.r10": "Now it also counts that she did not hide on quiet days.",
+    "g2.r11": "A test of the thing itself.",
+    "g2.r12": "A reason why it should be so.",
+    "g2.r13": "The others are not like the ten.",
+    "g2.r14": "They were a special choice.",
+    "g2.r15": "Now they fit many people.",
+    "g2.r16": "The five were picked out afterward.",
+    "g2.r17": "Your case differs from the four.",
+    "g2.r18": "The bridge is not what it was.",
+    "g2.r19": "The source has become weaker.",
+    "g2.r20": "Six voices have become one.",
+    "g2.r21": "The five pages were not chosen fairly.",
+    "g2.r22": "Then hiding tells little about storms.",
+    "g2.r23": "There is now another likely cause.",
+    "g2.r24": "The others are not like the three.",
+    "g2.r25": "Seeds do not mind the string.",
+    "g2.r26": "A scarf hardly touches the matter.",
+    "g2.r27": "Birthdays leave no prints.",
+    "g2.r28": "The picture is not swallowed.",
+    "g2.r29": "The day of finding does no work in the oven.",
+    "g2.r30": "A poem carries no weight.",
+    "g2.r31": "The tube says nothing about wells.",
+    "g2.r32": "The name adds nothing and takes nothing away.",
+    "g2.r33": "Another book, another matter.",
+    "g2.r34": "Paint and storms do not meet here.",
+    "g2.r35": "Age alone does not make water bad or good.",
+    "g2.r36": "Locks do not look at ribbons.",
+    "g2": "Somebody reasons from cases. Then news comes in. What does the news do to the conclusion? Tap one. Then tap the check mark.",
+    "g2.s": "it makes the conclusion more likely",
+    "g2.w": "it makes the conclusion less likely",
+    "g2.n": "it changes hardly anything"
+  }
+}

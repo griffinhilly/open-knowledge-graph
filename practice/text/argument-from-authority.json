@@ -1,0 +1,195 @@
+{
+ "title": "Arguments from authority",
+ "intro": "You are learning when it makes sense to lean on somebody who knows, and when the support is weaker than it sounds.",
+ "errors": {
+  "trusts-the-title": {
+   "means": "A title, a name or a white coat can make a claim sound good.",
+   "next": "Ask: a title in what? And what was really said?"
+  },
+  "sees-the-wrong-field": {
+   "means": "The claim may have seemed strange, so you blamed the field.",
+   "next": "Compare the field with the claim. Does the claim belong there?"
+  },
+  "sees-nobody-named": {
+   "means": "You may not know the name, but someone is named.",
+   "next": "Look again. Could you find this person or office?"
+  },
+  "sees-changed-words": {
+   "means": "Words often change on the way, so you may expect it.",
+   "next": "Lay the two sentences side by side. Is there a second one at all?"
+  },
+  "takes-it-as-proof": {
+   "means": "An expert said it, so it may seem certain.",
+   "next": "Ask how sure the expert was, and what the reasons are."
+  },
+  "throws-it-away": {
+   "means": "No expert knows everything, so the support may seem worthless.",
+   "next": "A good source makes a claim more likely. That is worth something."
+  }
+ },
+ "tasks": {
+  "where-does-it-fail": {
+   "title": "Does it hold?",
+   "about": "This checks that you can find where leaning on an authority fails."
+  },
+  "what-follows": {
+   "title": "What follows?",
+   "about": "This checks that you can say what an expert’s word supports."
+  },
+  "bring-in-an-expert": {
+   "title": "Bring in an expert",
+   "materials": "paper and pencil",
+   "setup": "Your claim: {c}\nA made-up expert: {p}.\nTheir words: {s}",
+   "say": "Write who this person is and why they know this matter. Bring in the words, quoted or in your own words, keeping every “most,” “can” or “I would guess.” In one sentence, say what the words do for your claim and what they do not show. Add a reason that would hold without the expert. Compare your sentence with the words: have you said more than they did? Write “expert made up” under it.",
+   "watch": [
+    {
+     "see": "If you wrote “proves”:",
+     "means": "The expert’s words are more careful than that.",
+     "next": "Take over their care."
+    },
+    {
+     "see": "If you left out the part that does not suit you:",
+     "means": "Your reader would want to know it.",
+     "next": "Mention it in half a sentence."
+    },
+    {
+     "see": "If the quotation stands alone:",
+     "means": "Your reader has to guess what it is for.",
+     "next": "Add a sentence that begins “This means for our …”"
+    },
+    {
+     "see": "If nothing is left without the expert:",
+     "means": "Then you have only a name.",
+     "next": "Look for a reason or an example."
+    }
+   ]
+  },
+  "cross-examine": {
+   "title": "Question the ad",
+   "materials": "paper and pencil",
+   "setup": "A made-up ad:\n{a}",
+   "say": "Write four questions: Who is it? Which field? What exactly was said? Do others agree? Under each, write what the ad tells and what it hides. What could still be true, though the ad gives no good reason? Who would be a good source on {w}, and what would you ask? Look at a real ad on paper or on a package and ask the same questions. Did you judge the reason and not the person?",
+   "watch": [
+    {
+     "see": "If you wrote “It is a lie”:",
+     "means": "A bad reason does not make a claim false.",
+     "next": "Write “not shown.”"
+    },
+    {
+     "see": "If you trust it because of the title:",
+     "means": "A title belongs to one field.",
+     "next": "Write the field beside the title."
+    },
+    {
+     "see": "If you find no good source:",
+     "means": "Some people test many such things and sell none.",
+     "next": "Think of a test magazine, a teacher or a library."
+    },
+    {
+     "see": "If you would now believe nobody:",
+     "means": "Then you would have to test everything yourself.",
+     "next": "Say whom you would trust, and in what."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "holds": "All people here are invented. Somebody leans on an authority. What do you find? Tap one. Then tap the check mark.",
+  "holds.k": "One could find the source, it knows this very matter, and the claim says no more than the source.",
+  "holds.f": "The person is named and knows a lot, but not about this.",
+  "holds.n": "One cannot find out who has said it.",
+  "holds.v": "The claim says more than, or something other than, the words of the source.",
+  "holds.k1": "Owls are her field, and “probably” leaves room.",
+  "holds.f1": "Owls are not banks.",
+  "holds.n1": "Which scientists, where, when?",
+  "holds.v1": "“Some” has been lost.",
+  "holds.k2": "It knows this bridge.",
+  "holds.f2": "Chess says nothing about bridges.",
+  "holds.n2": "Who?",
+  "holds.v2": "The condition has gone.",
+  "holds.f3": "Singing is not dentistry.",
+  "holds.k3": "His field, my teeth, his words.",
+  "holds.n3": "Which ten, who asked them?",
+  "holds.v3": "“May” and “you” are gone.",
+  "holds.n4": "No study is named.",
+  "holds.f4": "Hearts are not Roman history.",
+  "holds.k4": "The field fits and the “probably” was kept.",
+  "holds.v4": "Probable has become proven.",
+  "holds.f5": "Rowing medals do not teach medicine.",
+  "holds.k5": "Medicines are this person’s field, and the next step fits.",
+  "holds.n5": "No doctor is named.",
+  "holds.v5": "The need for more tests has been dropped.",
+  "holds.k6": "It knows the weather, and nothing is claimed as certain.",
+  "holds.f6": "Playing one is not being one.",
+  "holds.n6": "Who are “they”?",
+  "holds.v6": "Thirty percent is no promise.",
+  "holds.f7": "Cars are no school for that.",
+  "holds.k7": "The maker knows its lamp, and 40 is within the words.",
+  "holds.n7": "By whom?",
+  "holds.v7": "A little heavy has become ill.",
+  "holds.f8": "Spelling does not teach about roofs.",
+  "holds.k8": "Field, look, and proof fit.",
+  "holds.n8": "One cannot ask or check.",
+  "holds.v8": "One or two are not many.",
+  "follows.i1": "What may you conclude, or what do you ask next? Tap one. Then tap the check mark.",
+  "follows.i1.why": "Her field makes it likely, and one photo keeps it from being certain.",
+  "follows.i2": "What do you conclude? Tap one. Then tap the check mark.",
+  "follows.i2.why": "Where experts disagree, one name settles nothing.",
+  "follows.i3": "What is a fair way to report this? Tap one. Then tap the check mark.",
+  "follows.i3.why": "It gives both, with their weight.",
+  "follows.i4": "What do you do? Tap one. Then tap the check mark.",
+  "follows.i4.why": "Pay does not make it false, but it is a reason to check.",
+  "follows.i5": "What do you ask first? Tap one. Then tap the check mark.",
+  "follows.i5.why": "A famous name alone does not show that these words are real.",
+  "follows.i6": "What would follow? Tap one. Then tap the check mark.",
+  "follows.i6.why": "The field is another one. What he says may still be right for other reasons.",
+  "follows.i7": "What does this show? Tap one. Then tap the check mark.",
+  "follows.i7.why": "That is why reasons and checking count more than the title.",
+  "follows.i8": "What would you want to know? Tap one. Then tap the check mark.",
+  "follows.i8.why": "The field fits. The words have come through a second mouth.",
+  "follows.i9": "The claim is about vitamins. What do you conclude? Tap one. Then tap the check mark.",
+  "follows.i9.why": "“Doctor” is a degree in many fields. The claim is still open.",
+  "follows.i10": "What counts today? Tap one. Then tap the check mark.",
+  "follows.i10.why": "A name does not outlast a better test.",
+  "follows.i11": "What would make your answer stronger? Tap one. Then tap the check mark.",
+  "follows.i11.why": "Ships vanish from the bottom up, for example. Then anybody can think along.",
+  "follows.i12": "What is the best next question? Tap one. Then tap the check mark.",
+  "follows.i12.why": "With an answer one could find out what they said.",
+  "follows.i13": "What may you conclude? Tap one. Then tap the check mark.",
+  "follows.i13.why": "Agreement within the field adds weight.",
+  "follows.i14": "How many sources do you have? Tap one. Then tap the check mark.",
+  "follows.i14.why": "Copies add no weight. Go to the first page.",
+  "follows.i15": "What do you do? Tap one. Then tap the check mark.",
+  "follows.i15.why": "Such programs can invent names. The claim may be true or not; this gives no support.",
+  "follows.i16": "What may you conclude? Tap one. Then tap the check mark.",
+  "follows.i16.why": "The claim should be as big as the study.",
+  "follows.i17": "What is wise? Tap one. Then tap the check mark.",
+  "follows.i17.why": "The guide knows signs that you do not see. The word counts for today.",
+  "follows.i18": "What is this worth? Tap one. Then tap the check mark.",
+  "follows.i18.why": "Experience with this very tree is knowledge, too. For other trees one asks again.",
+  "follows.i19": "How far does his experience reach? Tap one. Then tap the check mark.",
+  "follows.i19.why": "The person is the same, but the field has changed.",
+  "follows.i20": "What does this tell you? Tap one. Then tap the check mark.",
+  "follows.i20.why": "Knowing where knowledge stops belongs to knowing a field.",
+  "follows.i21": "What does the coat prove? Tap one. Then tap the check mark.",
+  "follows.i21.why": "A coat can be bought. Neither good nor bad follows from it.",
+  "follows.i22": "What do you do? Tap one. Then tap the check mark.",
+  "follows.i22.why": "The expert spoke about the coin in the picture and has never seen yours.",
+  "follows.i23": "What would be a better way to judge? Tap one. Then tap the check mark.",
+  "follows.i23.why": "Age is no reason for or against a claim that can be checked.",
+  "follows.i24": "What helps you? Tap one. Then tap the check mark.",
+  "follows.i24.why": "Reasons can be compared, names cannot.",
+  "follows.i25": "Is that an appeal to an expert? Tap one. Then tap the check mark.",
+  "follows.i25.why": "They may be right. But their being smart is no evidence for this matter.",
+  "follows.i26": "What do you add? Tap one. Then tap the check mark.",
+  "follows.i26.why": "Then the reader can judge why she is a good source here.",
+  "follows.i27": "What have you done? Tap one. Then tap the check mark.",
+  "follows.i27.why": "“May” belongs to what was said.",
+  "follows.i28": "What do you do? Tap one. Then tap the check mark.",
+  "follows.i28.why": "The museum may have the object. But look at its reason, too.",
+  "follows.i29": "What is the trouble with this advice? Tap one. Then tap the check mark.",
+  "follows.i29.why": "We need trust, and we need to know whom to trust in what.",
+  "follows.i30": "What do you answer? Tap one. Then tap the check mark.",
+  "follows.i30.why": "With the reasons, the talk can go on."
+ }
+}

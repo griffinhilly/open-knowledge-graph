@@ -1,0 +1,283 @@
+{
+ "title": "Heat sums",
+ "intro": "You are learning to work out the energy that warms or cools a thing. You calculate it, predict mixtures and find slips.",
+ "errors": {
+  "thinks-mass-does-not-count": {
+   "means": "You may have left out the mass.",
+   "next": "The number for c holds for one kilogram, so multiply by the kilograms."
+  },
+  "forgets-the-degrees": {
+   "means": "You may have left out the change in degrees.",
+   "next": "The number for c holds for one degree."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "takes-the-start-for-the-change": {
+   "means": "You may have used the start temperature as the change.",
+   "next": "Take end minus start."
+  },
+  "adds-instead": {
+   "means": "You may have added the two temperatures.",
+   "next": "A change is end minus start."
+  },
+  "loses-the-minus": {
+   "means": "You may have dropped the minus sign.",
+   "next": "The water cooled, so end minus start is negative."
+  },
+  "takes-the-end-for-the-change": {
+   "means": "You may have used the end temperature as the change.",
+   "next": "Take end minus start."
+  },
+  "takes-the-mean": {
+   "means": "You may have taken the middle of the two temperatures.",
+   "next": "A change is end minus start."
+  },
+  "multiplies-by-the-mass": {
+   "means": "You may have multiplied by the mass where you should divide.",
+   "next": "More mass means a smaller rise: divide by mass × c."
+  },
+  "lets-the-warm-one-win": {
+   "means": "You may have given the warm water’s temperature.",
+   "next": "The cool part takes energy from it, so the mix lies between."
+  },
+  "adds-temperatures": {
+   "means": "You may have added the two temperatures.",
+   "next": "A mix is never warmer than its warmest part."
+  },
+  "takes-the-difference": {
+   "means": "You may have taken the difference of the temperatures.",
+   "next": "The mix lies between the two."
+  },
+  "lets-the-larger-one-win": {
+   "means": "You may have given the larger part’s temperature.",
+   "next": "It changes too, only less."
+  },
+  "swaps-the-amounts": {
+   "means": "You may have given each temperature the wrong amount.",
+   "next": "The end lies nearer to the larger part."
+  },
+  "ignores-the-amounts": {
+   "means": "You may have taken the plain middle.",
+   "next": "With unequal amounts, the larger one pulls the end toward it."
+  },
+  "divides-instead": {
+   "means": "You may have shared the energy by the stone’s mass.",
+   "next": "What one thing takes in, the other gives off."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied by the stone’s mass.",
+   "next": "The mass is not needed here."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the temperature as it was.",
+   "next": "Energy taken in makes the water warmer."
+  },
+  "gives-the-change-only": {
+   "means": "You may have given the rise, not the new temperature.",
+   "next": "Add the rise to the start."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have moved the temperature the wrong way.",
+   "next": "Water that takes in energy gets warmer."
+  },
+  "hq-as-p": {
+   "means": "Something warm nearby can suggest that energy comes in.",
+   "next": "Ask whether the thing named first gets warmer or cooler."
+  },
+  "hq-as-m": {
+   "means": "Something is cooling, so a minus can seem right.",
+   "next": "Ask whether it is the thing named first that cools."
+  },
+  "hq-as-z": {
+   "means": "Two things touch, or nothing seems to happen.",
+   "next": "Ask whether a difference of temperature drives heat."
+  }
+ },
+ "tasks": {
+  "end-minus-start": {
+   "title": "End minus start",
+   "about": "Each difference is a temperature change in °C. The first number is the end and the second is the start. A minus means the thing cooled and gave off energy. Type the number with its sign."
+  },
+  "mass-times-c-times-degrees": {
+   "title": "Mass, c and degrees",
+   "about": "This checks that you can work with Q = m × c × ΔT and with mixtures."
+  },
+  "plus-minus-or-zero": {
+   "title": "Plus, minus or zero?",
+   "about": "This checks that you can give the energy of the thing named first its sign."
+  },
+  "predict-the-mixture": {
+   "title": "Predict the mixture",
+   "materials": "a jug of water from the refrigerator; a jug of water that has stood in the room; a measuring cup; a plastic bowl; a thermometer without mercury; paper",
+   "setup": "The plan: {m}.\nYour two temperatures will differ a little. Write down your own and work with them.",
+   "say": "1. Predict first: milliliters × degrees for each. Add them, and divide by all the milliliters.\n2. Compare the sum in the plan:\n{r}\n3. Pour both together, stir and read after half a minute.\n4. How far off are you? Where did the energy go, or come from? The bowl and air take part.\n5. Which amount pulls the end temperature toward itself?",
+   "watch": [
+    {
+     "see": "If your mix is a little warmer than predicted:",
+     "means": "The bowl and the air gave some energy.",
+     "next": "Let the bowl stand in the cold first."
+    },
+    {
+     "see": "If you took the plain middle for unequal amounts:",
+     "means": "The larger amount counts more.",
+     "next": "Weigh each temperature by its milliliters."
+    },
+    {
+     "see": "If your end lies between the two, near the larger one:",
+     "means": "The sum is right.",
+     "next": "Ask what would change with oil in one half, which needs less energy for each degree."
+    }
+   ],
+   "safety": "Use only cool water from the tap or refrigerator, and water from the room. No hot water, stove or kettle. Do not use a mercury thermometer: silver liquid inside means mercury.",
+   "values": {
+    "100 ml at 10 °C and 100 ml at 24 °C": "100 ml at 10 °C and 100 ml at 24 °C",
+    "100 ml at 10 °C and 300 ml at 22 °C": "100 ml at 10 °C and 300 ml at 22 °C",
+    "200 ml at 8 °C and 100 ml at 23 °C": "200 ml at 8 °C and 100 ml at 23 °C",
+    "50 ml at 12 °C and 150 ml at 24 °C": "50 ml at 12 °C and 150 ml at 24 °C",
+    "100 ml at 6 °C and 100 ml at 26 °C": "100 ml at 6 °C and 100 ml at 26 °C",
+    "(10 + 24) / 2 = 17 °C": "(10 + 24) ÷ 2 = 17 °C.",
+    "(1,000 + 6,600) / 400 = 19 °C": "(1,000 + 6,600) ÷ 400 = 19 °C.",
+    "(1,600 + 2,300) / 300 = 13 °C": "(1,600 + 2,300) ÷ 300 = 13 °C.",
+    "(600 + 3,600) / 200 = 21 °C": "(600 + 3,600) ÷ 200 = 21 °C.",
+    "(600 + 2,600) / 200 = 16 °C": "(600 + 2,600) ÷ 200 = 16 °C."
+   }
+  },
+  "find-the-slip-in-the-sum": {
+   "title": "Find the slip",
+   "materials": "paper and pencil; water 4,200 and iron 450 J for each kilogram and degree",
+   "setup": "A sum from a notebook:\n{x}",
+   "say": "1. Is the answer sensible? Guess first.\n2. Check in this order: change of temperature, kilograms, the right c, the sign, melting or boiling.\n3. Which step went wrong?\n4. Compare:\n{e}\n5. Write a note that would keep others from the same slip.",
+   "watch": [
+    {
+     "see": "If you only work it out again:",
+     "means": "You also need to name the step and the reason.",
+     "next": "Ask what the writer was thinking."
+    },
+    {
+     "see": "If you check units before numbers:",
+     "means": "This finds many slips.",
+     "next": "Write the unit beside each number."
+    },
+    {
+     "see": "If you ask whether the end lies between the two:",
+     "means": "That is a quick test for a mixture.",
+     "next": "Use it on every mixture sum."
+    }
+   ],
+   "values": {
+    "2 kg of water from 20 °C to 50 °C: 2 × 4,200 × 50 = 420,000 J": "2 kg of water goes from 20 °C to 50 °C: 2 × 4,200 × 50 = 420,000 J",
+    "500 g of iron, 10 °C warmer: 500 × 450 × 10 = 2,250,000 J": "500 g of iron gets 10 °C warmer: 500 × 450 × 10 = 2,250,000 J",
+    "Water cools from 40 °C to 25 °C; Q comes out negative, so the sum is wrong.": "Water cools from 40 °C to 25 °C. Q comes out negative, so the sum is wrong.",
+    "1 liter at 10 °C and 3 liters at 30 °C give (10 + 30) / 2 = 20 °C.": "1 liter at 10 °C and 3 liters at 30 °C give (10 + 30) ÷ 2 = 20 °C.",
+    "1 kg of ice at 0 °C takes in 42,000 J, so it warms by 20 °C.": "1 kg of ice at 0 °C takes in 42,000 J, so it warms by 20 °C.",
+    "the change is 30 °C, not 50: 2 × 4,200 × 30 = 252,000 J": "The change is 30 °C, not 50: 2 × 4,200 × 30 = 252,000 J.",
+    "grams must become kilograms: 0.5 × 450 × 10 = 2,250 J": "Grams must become kilograms: 0.5 × 450 × 10 = 2,250 J.",
+    "minus means energy goes out: ΔT = 25 − 40 = −15 °C": "A minus means energy goes out: ΔT = 25 − 40 = −15 °C.",
+    "three parts are warm: (10 + 90) / 4 = 25 °C": "Three parts are warm: (10 + 90) ÷ 4 = 25 °C.",
+    "it melts in part and stays at 0 °C; the rule does not work while something melts": "Part of the ice melts, and it stays at 0 °C. The rule does not work while something melts."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i1.why": "Mass × c × ΔT: 2 × 4,200 × 10 = 84,000 J.",
+  "num.i2": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i2.why": "Mass × c × ΔT: 0.5 × 4,200 × 20 = 42,000 J.",
+  "num.i3": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i3.why": "Mass × c × ΔT: 3 × 4,200 × 5 = 63,000 J.",
+  "num.i4": "How much energy is needed? Tap one. Then tap the check mark.",
+  "num.i4.why": "Mass × c × ΔT: 1.5 × 4,200 × 4 = 25,200 J.",
+  "num.i5": "How large is the change ΔT? Tap one. Then tap the check mark.",
+  "num.i5.why": "End minus start: 40 − 15 = 25 °C.",
+  "num.i6": "How large is the change ΔT? Tap one. Then tap the check mark.",
+  "num.i6.why": "End minus start: 30 − 42 = −12 °C.",
+  "num.i7": "How large is the change ΔT? Tap one. Then tap the check mark.",
+  "num.i7.why": "End minus start: 37 − 22 = 15 °C.",
+  "num.i8": "How large is the change ΔT? Tap one. Then tap the check mark.",
+  "num.i8.why": "End minus start: 18 − 38 = −20 °C.",
+  "num.i9": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i9.why": "For each degree: 0.5 × 450 = 225 J. Then 9,000 ÷ 225 = 40 °C.",
+  "num.i10": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i10.why": "For each degree: 2 × 900 = 1,800 J. Then 18,000 ÷ 1,800 = 10 °C.",
+  "num.i11": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i11.why": "For each degree: 2 × 840 = 1,680 J. Then 8,400 ÷ 1,680 = 5 °C.",
+  "num.i12": "How much warmer does it get? Tap one. Then tap the check mark.",
+  "num.i12.why": "For each degree: 4 × 390 = 1,560 J. Then 7,800 ÷ 1,560 = 5 °C.",
+  "num.i13": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i13.why": "Equal amounts meet in the middle: (10 + 30) ÷ 2 = 20 °C.",
+  "num.i14": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i14.why": "Equal amounts meet in the middle: (12 + 26) ÷ 2 = 19 °C.",
+  "num.i15": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i15.why": "Equal amounts meet in the middle: (8 + 40) ÷ 2 = 24 °C.",
+  "num.i16": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i16.why": "Equal amounts meet in the middle: (14 + 20) ÷ 2 = 17 °C.",
+  "num.i17": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i17.why": "1 × 10 + 3 × 30 = 100. Shared by 4 liters: 100 ÷ 4 = 25 °C.",
+  "num.i18": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i18.why": "1 × 40 + 3 × 20 = 100. Shared by 4 liters: 100 ÷ 4 = 25 °C.",
+  "num.i19": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i19.why": "2 × 12 + 3 × 22 = 90. Shared by 5 liters: 90 ÷ 5 = 18 °C.",
+  "num.i20": "How warm is the mixture? Tap one. Then tap the check mark.",
+  "num.i20.why": "1 × 32 + 2 × 20 = 72. Shared by 3 liters: 72 ÷ 3 = 24 °C.",
+  "num.i21": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i21.why": "2 × 450 × 20 = 18,000 J. With the sign it is −18,000 J.",
+  "num.i22": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i22.why": "0.5 × 450 × 40 = 9,000 J. With the sign it is −9,000 J.",
+  "num.i23": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i23.why": "4 × 450 × 10 = 18,000 J. With the sign it is −18,000 J.",
+  "num.i24": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i24.why": "3 × 450 × 30 = 40,500 J. With the sign it is −40,500 J.",
+  "num.i25": "How much energy has the stone given off? Tap one. Then tap the check mark.",
+  "num.i25.why": "No heat leaks out, so the stone gave off just what the water took in: 12,000 J.",
+  "num.i26": "How much energy has the stone given off? Tap one. Then tap the check mark.",
+  "num.i26.why": "No heat leaks out, so the stone gave off just what the water took in: 8,400 J.",
+  "num.i27": "How much energy has the stone given off? Tap one. Then tap the check mark.",
+  "num.i27.why": "No heat leaks out, so the stone gave off just what the water took in: 25,000 J.",
+  "num.i28": "How much energy has the stone given off? Tap one. Then tap the check mark.",
+  "num.i28.why": "No heat leaks out, so the stone gave off just what the water took in: 6,300 J.",
+  "num.i29": "How warm is it now? Tap one. Then tap the check mark.",
+  "num.i29.why": "The rise is 42,000 ÷ 4,200 = 10 °C. So 20 + 10 = 30 °C.",
+  "num.i30": "How warm is it now? Tap one. Then tap the check mark.",
+  "num.i30.why": "The rise is 21,000 ÷ 4,200 = 5 °C. So 15 + 5 = 20 °C.",
+  "num.i31": "How warm is it now? Tap one. Then tap the check mark.",
+  "num.i31.why": "The rise is 63,000 ÷ 4,200 = 15 °C. So 8 + 15 = 23 °C.",
+  "num.i32": "How warm is it now? Tap one. Then tap the check mark.",
+  "num.i32.why": "The rise is 8,400 ÷ 4,200 = 2 °C. So 30 + 2 = 32 °C.",
+  "hq.p": "Every item has its own reason.",
+  "hq.r1": "The milk warms toward room temperature.",
+  "hq.r2": "The warm soup passes energy to the spoon.",
+  "hq.r3": "The snow’s temperature rises, still below melting.",
+  "hq.r4": "The sun warms the water a little.",
+  "hq.r5": "The noon sun raises the sand’s temperature quickly.",
+  "hq.r6": "The radiator warms the air.",
+  "hq.r7": "Your body warms the bed.",
+  "hq.r8": "The morning sun warms the brick.",
+  "hq.r9": "The warm water passes energy to the cool water.",
+  "hq.r10": "The warm gloves pass energy to your hands.",
+  "hq.m": "Every item has its own reason.",
+  "hq.r11": "The tea cools and warms the room a little.",
+  "hq.r12": "The brick gives energy to the cold water.",
+  "hq.r13": "The water cools slowly toward room temperature.",
+  "hq.r14": "The road cools, and you can feel its warmth.",
+  "hq.r15": "The bread cools on the rack.",
+  "hq.r16": "The cold packs take energy from the bottle.",
+  "hq.r17": "The warm water ends cooler than it began.",
+  "hq.r18": "The pan cools in the air.",
+  "hq.r19": "The stone warms your hand and gets cooler.",
+  "hq.r20": "The sea gives off energy it took in during summer.",
+  "hq.z": "Every item has its own reason.",
+  "hq.r21": "The glass already has the temperature of the room.",
+  "hq.r22": "With no difference of temperature, no heat passes.",
+  "hq.r23": "The chair is at 20 °C, like everything in the room.",
+  "hq.r24": "A perfect vacuum bottle lets no heat in or out.",
+  "hq.r25": "All the coins are equally warm.",
+  "hq.r26": "Book and neighbors have no difference of temperature.",
+  "hq.r27": "Water and air are alike, so nothing changes.",
+  "hq.r28": "The key stays at room temperature.",
+  "hq.r29": "Stone and water match, so no heat passes.",
+  "hq.r30": "The socks are just as warm as the closet.",
+  "hq": "The thing named first: what sign does its Q have? Tap one. Then tap the check mark."
+ }
+}

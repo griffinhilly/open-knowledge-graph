@@ -24,44 +24,78 @@ status: validated
 # Failure Analysis in Engineering
 
 ## Core Idea
-Failure analysis is the systematic process of investigating why an engineering design or component failed, with the goal of understanding the root cause and preventing future failures. It goes beyond identifying what broke to understanding why it broke -- was it a design error, a material defect, improper use, inadequate testing, or a combination? The process involves examining the failed component, reviewing the design and manufacturing records, testing materials, and reconstructing the sequence of events. Failure analysis treats every failure as a learning opportunity that makes future designs safer and more reliable.
+When something breaks, engineers treat it as evidence and ask why. What you see, such as a crack, is the symptom. The deepest reason that somebody can change is the root cause. Reasons can lie in the design, the material, the making, the use or the care, and often in several at once. The aim is to stop the next failure, not to find somebody to blame.
 
 ## How It's Best Learned
-Give students a deliberately flawed structure (a bridge with one weak joint, a container with a thin wall) and have them load-test it to failure. After failure, they examine the break point, hypothesize why it failed there, and propose a fix. Discuss real engineering failures (Tacoma Narrows Bridge, Challenger O-rings) at an age-appropriate level, focusing on the investigation process rather than blame.
+1. Cut two equal strips of tissue paper, 2 cm wide and 15 cm long.
+
+2. Make a small snip in the side of one strip.
+
+3. Guess where each will tear.
+
+4. Lay them on the table and pull slowly at both ends.
+
+5. Look at the torn edges before you touch them again, and draw them.
+
+6. Write what you saw, a possible reason and a clue that speaks against it.
+
+7. Ask why three times. Why there? Why did the pull gather at the snip? Why was the snip there?
+
+8. Change one thing, for example to a round notch, and try again.
+
+If you are stuck, write only what a photograph would show. That is the symptom, and the reason comes after it.
+
+Use only paper, and do not load or break anything heavy. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Failure always means someone made a mistake. (Some failures reveal limitations in current knowledge or materials. Early aviation failures taught engineers about metal fatigue, which was not well understood at the time.)
-- If a design fails, the whole design is bad. (A failure might be caused by a single weak component, a manufacturing defect, or misuse -- the overall design concept might be sound.)
-- Failure analysis is only done after catastrophic events. (Engineers also analyze minor failures, near-misses, and unexpected test results. Small failures caught early prevent large failures later.)
-- The goal of failure analysis is to assign blame. (The goal is to understand the cause and prevent recurrence. Blame-focused cultures discourage reporting failures, which makes future failures more likely.)
+- “Something broke, so somebody was careless.” Sometimes nobody could have known. Around 1950 engineers knew that repeated loads can crack metal, but good ways to test a whole airplane cabin for it were still missing.
+- “The crack is the cause.” It is the symptom, so ask why it began there.
+- The advice to “clean it up first” loses evidence. Dirt, rust and marks on the break are clues.
+- “One part failed, so the whole idea is bad.” Often one joint, one batch or one kind of use is to blame.
+- “We only need to look when there was a disaster.” Small failures and near misses are the cheapest teachers.
+- “It is repaired, so we are done.” Others of the same kind may fail next.
 
 ## Questions
 
 ```yaml
-- question: "A steel beam in a building cracked after 10 years. Which of the following is the best first step in failure analysis?"
+- question: "A steel beam in a building cracked after 10 years. The building has been cleared. What is the best next step?"
   type: multiple-choice
-  options: ["Replace the beam immediately", "Examine the crack to determine where and how it started", "Blame the construction crew", "Redesign the entire building"]
-  answer: 1
-  explanation: "Failure analysis begins with examining the failure itself -- where did the crack start, what direction did it grow, what does the fracture surface look like? This evidence reveals whether the cause was overloading, fatigue, corrosion, a material defect, or something else."
+  options: ["Put in a new beam and take the old one to the scrap yard", "Find out which company put in the beam, and send a bill", "Study the crack closely: where and how did it begin?", "Paint the crack so that no water can get into it"]
+  answer: 2
+  explanation: "The crack itself is the best witness. Scrapping or painting it destroys the evidence. A bill may come later, but it does not say why the beam cracked."
 
 - question: "If an engineer finds the root cause of a failure, they should fix that one product and move on."
   type: true-false
   answer: false
-  explanation: "Finding the root cause should lead to systemic fixes -- changing the design, updating manufacturing procedures, revising inspection schedules, or modifying requirements -- to prevent the same failure in all similar products, not just the one that failed."
+  explanation: "The cause found in one part may sit in all parts of that kind. So the plan, the making or the inspections are changed for all of them, not only for the broken one."
 
 - question: "What is the difference between the symptom of a failure and its root cause?"
   type: short-answer
-  answer: "The symptom is what you observe (a crack, a leak, a collapse). The root cause is the underlying reason it happened (a material was too weak for the load, a joint was improperly welded, a design did not account for vibration). Fixing the symptom without addressing the root cause means the failure will likely recur."
-  explanation: "Effective failure analysis digs past symptoms to find root causes. A cracked beam (symptom) might have failed because of metal fatigue from vibration (root cause). Replacing the beam fixes the symptom; adding vibration dampening fixes the root cause."
+  answer: "The symptom is what you see, such as a crack, a leak or a fall. The root cause is the deepest reason that somebody can change, such as a sharp corner in the plan. If only the symptom is repaired, the failure will likely come back."
+  explanation: "Say a beam cracks because a machine shakes it all day. The crack is the symptom, and the shaking is the reason. A new beam alone would crack again. Stopping the shaking helps for good."
 ```
 
 ## Explainer
-When something breaks in everyday life, the natural response is to fix it or replace it and move on. In engineering, a failure is treated as **evidence** -- a precious source of information about what went wrong and why. **Failure analysis** is the detective work of engineering: examining the wreckage, gathering clues, and reconstructing the sequence of events that led to the failure.
+A bracket under a shelf breaks. You could buy a new one and forget it. Or you could ask what the broken one can tell you.
 
-The process follows a structured approach. First, **preserve the evidence**. Do not clean up, repair, or discard the failed component -- the fracture surface, corrosion patterns, and deformation all contain critical information. Second, **document everything**: photographs, measurements, the conditions at the time of failure, the history of loading and maintenance. Third, **examine the failure** closely, often using magnification or laboratory testing to determine whether the break was sudden (brittle fracture) or gradual (fatigue), whether corrosion played a role, and where the crack originated.
+Step 1: save the evidence. Do not clean it, and do not fit the pieces together. Take pictures.
 
-The goal is to identify the **root cause** -- the fundamental reason the failure occurred. Root causes fall into several categories. **Design errors** mean the component was not strong enough for its intended load. **Material defects** mean the material had flaws (inclusions, voids, wrong alloy) that weakened it. **Manufacturing errors** mean the component was not built to specification (bad welds, incorrect heat treatment). **Misuse** means the product was subjected to conditions beyond what it was designed for. Often, multiple causes combine -- a slightly underdesigned component fails only when a slightly above-normal load is applied.
+Step 2: collect the story. How old is it? What load did it carry? What was the weather? What was repaired?
 
-One of the most important failure analysis concepts is **fatigue** -- the gradual weakening of a material under repeated loading. A paper clip can support a hanging weight indefinitely, but bend it back and forth ten times and it snaps. Metal fatigue caused several catastrophic aircraft failures in the 1950s before engineers understood the phenomenon and learned to design for it. Every time a failure reveals a previously unknown mechanism, engineering knowledge advances.
+Step 3: look at the break. Fine lines like the rings of a shell mean that a crack grew slowly under many loads. This is called fatigue. A rough break all over, with bending, means one load that was too large.
 
-The ultimate purpose of failure analysis is **prevention**. Understanding why a bridge collapsed, a pipeline leaked, or a medical device malfunctioned leads to design changes, new testing protocols, updated safety standards, and better engineering education. The engineering profession's commitment to learning from failure -- rather than hiding it -- is what makes modern structures, vehicles, and devices remarkably safe compared to those of previous centuries.
+Step 4: list possible causes in design, material, making, use and care. For each, look for the clue that speaks against it.
+
+Here is a made-up worked example. A shelf bracket broke after three years.
+
+1. Seen: a crack with fine lines, starting at a sharp inside corner.
+2. The load book shows never more than 10 kg, and the bracket is made for 20 kg. So one overload does not fit.
+3. Fine lines fit fatigue. The door beside the shelf slams some 30 times a day. That is 30 × 365 × 3 = 32,850 small shakes.
+4. Why there? The sharp corner gathers the force.
+5. Test: shake two equal brackets, one with a sharp corner and one with a round corner. If the sharp one cracks first, the idea stands.
+
+The root cause is the sharp corner in the drawing. The fix is a round corner on every bracket of that kind, and a look at those already sold.
+
+Here is a real case. Two Comet airliners were lost in 1954, and all on board died. Investigators put a cabin into a water tank and loaded it with pressure again and again, until it cracked. Since then such cabins are tested with repeated loads.
+
+The aim is prevention, so tell others what you found.

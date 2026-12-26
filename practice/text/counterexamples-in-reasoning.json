@@ -1,0 +1,240 @@
+{
+  "title": "Break a claim",
+  "intro": "You are learning to find the one case that breaks a claim about “every.” That case is a counterexample.",
+  "errors": {
+    "picks-one-that-fits": {
+      "means": "It does belong to the group, and that is half of the job.",
+      "next": "Ask the second question: does it lack the feature?"
+    },
+    "picks-one-from-outside": {
+      "means": "It lacks the feature, and that is half of the job.",
+      "next": "Ask the first question: does it belong to the group at all?"
+    },
+    "sees-no-way-to-break-it": {
+      "means": "The first cases that come to mind all fit.",
+      "next": "Try 0, 1, 2, a large number and an odd one."
+    },
+    "breaks-what-holds": {
+      "means": "You may expect that there is always an exception.",
+      "next": "Take the case and ask both questions once more."
+    },
+    "taken-for-breaking": {
+      "means": "The case looks strange beside the claim.",
+      "next": "Ask: does it belong to the group? Does it lack the feature?"
+    },
+    "taken-for-fitting": {
+      "means": "It belongs to the group, and you may stop there.",
+      "next": "Look at the second half of the claim."
+    },
+    "taken-for-outside": {
+      "means": "The case is unusual, so it can seem to be left out.",
+      "next": "Read only the first half of the claim. Does the case belong there?"
+    }
+  },
+  "tasks": {
+    "which-number-breaks-it": {
+      "title": "Which number breaks it?",
+      "about": "This checks whether you can find a counterexample, or see that there is none."
+    },
+    "breaks-fits-or-outside": {
+      "title": "Breaks, fits or outside?",
+      "about": "This checks what one case does to a claim."
+    },
+    "break-it-mend-it": {
+      "title": "Break it, mend it",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The claim: “{c}”",
+      "say": "Write it as “every ... is ...” or “whenever ..., then ...”.\nSearch with a plan: 0, 1, a fraction, a negative, a very long one, a very flat one.\nShow that your case is in the group and breaks the claim.\nCompare: {x}.\nMend it two ways: shut out bad cases, or claim less.\nOne way: {y}.\nAttack your mended claim for three minutes. If it holds, what do you know?",
+      "watch": [
+        {
+          "see": "If all your cases fit:",
+          "means": "Perhaps they were all of one kind.",
+          "next": "Take one that you would call unfair."
+        },
+        {
+          "see": "If your case does not belong to the group:",
+          "means": "The claim does not speak about it.",
+          "next": "Read the first half of the claim again."
+        },
+        {
+          "see": "If your mended claim shuts out far more than it must:",
+          "means": "It is true, but weak.",
+          "next": "Let one case after another back in."
+        },
+        {
+          "see": "If you found nothing after three minutes:",
+          "means": "That is a good sign and no proof.",
+          "next": "Write what could make it hold always."
+        }
+      ],
+      "values": {
+        "5 and 0; 5 and -2": "5 and 0, or 5 and -2",
+        "for two numbers above 0": "“for two numbers above 0”",
+        "0.125 is smaller than 7; -100 is smaller than 3": "0.125 is smaller than 7, and -100 is smaller than 3",
+        "for whole numbers from 0 up, written without zeros in front": "“for whole numbers from 0 up, written with no zeros in front”",
+        "a strip of 1 by 9: around it 20, area 9; a square of 4 by 4: around it 16, area 16": "a 1 by 9 strip has 20 around it and area 9. A 4 by 4 square has 16 around it and area 16",
+        "among squares: a longer edge, a larger area": "“among squares, a longer edge means a larger area”",
+        "for all numbers above 1 and all numbers below 0; or: the square is never negative": "“for all numbers above 1 and all numbers below 0,” or “the square is never negative”"
+      }
+    },
+    "did-it-really-break": {
+      "title": "Did it really break?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Two talks:\n1. {a}\n2. {b}",
+      "say": "For each talk, write what a case would need in order to break the claim.\nDoes the answer give such a case? If not, what exactly is wrong?\nCompare:\n{x}\nGive a real counterexample if there is one. If there is none, say why.\nWrite a one-sentence rule for people who want to break a claim with a case.",
+      "watch": [
+        {
+          "see": "If you see that an answer is wrong, but not why:",
+          "means": "The two questions help.",
+          "next": "Ask: is the case in the group? Does it lack the feature?"
+        },
+        {
+          "see": "If you treated “some” like “all”:",
+          "means": "One case proves “some,” and only a look at all of them can break it.",
+          "next": "Write how you could show that “some swans are black” is false."
+        },
+        {
+          "see": "If you found a counterexample where there is none:",
+          "means": "Look at the claim again.",
+          "next": "Take your case through both questions aloud."
+        },
+        {
+          "see": "If it is all clear to you:",
+          "means": "Then you can make one of your own.",
+          "next": "Write a talk with a false counterexample and let a partner find the mistake."
+        }
+      ],
+      "values": {
+        "Ben turned the claim round; 9 is not prime, so the claim does not speak of it\nMia: “some” is not broken by a white swan": "1. Ben turned the claim round. 9 is not prime, so the claim does not speak of it.\n2. Mia: “some” is not broken by a white swan.",
+        "Ben: the claim speaks only of those in the choir\nMia: one cat does not break “most”": "1. Ben: the claim speaks only of those in the choir.\n2. Mia: one cat does not break “most.”",
+        "Ben has listed cases that fit; 6 would break it\nMia: two dry days prove no “never”": "1. Ben has listed cases that fit. 6 would break it.\n2. Mia: two dry days do not prove “never.”",
+        "Ben answered another claim\nMia: green has nothing to do with blunt": "1. Ben answered a different claim.\n2. Mia: green has nothing to do with blunt."
+      }
+    }
+  },
+  "lines": {
+    "g1.i1": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i1.why": "28 is a multiple of 4, but it is not a multiple of 8. 72 fits the claim. 35 is not a multiple of 4, so the claim says nothing about it.",
+    "g1.i2": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i2.why": "27 is odd, but it is not prime. 41 fits the claim. 50 is not odd, so the claim says nothing about it.",
+    "g1.i3": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i3.why": "2 is prime, but it is not odd. 11 fits the claim. 32 is not prime, so the claim says nothing about it.",
+    "g1.i4": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i4.why": "23 is a number that ends in 3, but it is not divisible by 3. 123 fits the claim. 41 is not a number that ends in 3, so the claim says nothing about it.",
+    "g1.i5": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i5.why": "27 is divisible by 3, but it is not divisible by 6. 30 fits the claim. 41 is not divisible by 3, so the claim says nothing about it.",
+    "g1.i6": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i6.why": "9 is a square number, but it is not even. 16 fits the claim. 145 is not a square number, so the claim says nothing about it.",
+    "g1.i7": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i7.why": "19 is a number with the digit sum 10, but it is not even. 46 fits the claim. 53 is not a number with the digit sum 10, so the claim says nothing about it.",
+    "g1.i8": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i8.why": "8 is a divisor of 24, but it is not a divisor of 12. 12 fits the claim. 11 is not a divisor of 24, so the claim says nothing about it.",
+    "g1.i9": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i9.why": "22 is even, but it is not divisible by 4. 24 fits the claim. 63 is not even, so the claim says nothing about it.",
+    "g1.i10": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i10.why": "11 is a prime number above 2, but it is not one more than a multiple of 4. 13 fits the claim. 15 is not a prime number above 2, so the claim says nothing about it.",
+    "g1.i11": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i11.why": "23 is between 20 and 30, and only 1 and 23 divide it. 25 fits the claim. 47 is not between 20 and 30, so the claim says nothing about it.",
+    "g1.i12": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i12.why": "42 is divisible by 2 and by 6, but it is not divisible by 12. 72 fits the claim. 46 is not divisible by 2 and by 6, so the claim says nothing about it.",
+    "g1.i13": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i13.why": "44 is a multiple of 4, but it is not a multiple of 8. 72 fits the claim. 39 is not a multiple of 4, so the claim says nothing about it.",
+    "g1.i14": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i14.why": "33 is odd, but it is not prime. 53 fits the claim. 18 is not odd, so the claim says nothing about it.",
+    "g1.i15": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i15.why": "43 is a number that ends in 3, but it is not divisible by 3. 63 fits the claim. 16 is not a number that ends in 3, so the claim says nothing about it.",
+    "g1.i16": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i16.why": "69 is divisible by 3, but it is not divisible by 6. 24 fits the claim. 74 is not divisible by 3, so the claim says nothing about it.",
+    "g1.i17": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i17.why": "81 is a square number, but it is not even. 100 fits the claim. 37 is not a square number, so the claim says nothing about it.",
+    "g1.i18": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i18.why": "73 is a number with the digit sum 10, but it is not even. 28 fits the claim. 87 is not a number with the digit sum 10, so the claim says nothing about it.",
+    "g1.i19": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i19.why": "24 is a divisor of 24, but it is not a divisor of 12. 12 fits the claim. 16 is not a divisor of 24, so the claim says nothing about it.",
+    "g1.i20": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i20.why": "34 is even, but it is not divisible by 4. 64 fits the claim. 27 is not even, so the claim says nothing about it.",
+    "g1.i21": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i21.why": "23 is a prime number above 2, but it is not one more than a multiple of 4. 17 fits the claim. 58 is not a prime number above 2, so the claim says nothing about it.",
+    "g1.i22": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i22.why": "29 is between 20 and 30, and only 1 and 29 divide it. 27 fits the claim. 31 is not between 20 and 30, so the claim says nothing about it.",
+    "g1.i23": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i23.why": "78 is divisible by 2 and by 6, but it is not divisible by 12. 24 fits the claim. 88 is not divisible by 2 and by 6, so the claim says nothing about it.",
+    "g1.i24": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i24.why": "68 is a multiple of 4, but it is not a multiple of 8. 48 fits the claim. 50 is not a multiple of 4, so the claim says nothing about it.",
+    "g1.i25": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i25.why": "39 is odd, but it is not prime. 13 fits the claim. 10 is not odd, so the claim says nothing about it.",
+    "g1.i26": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i26.why": "73 is a number that ends in 3, but it is not divisible by 3. 63 fits the claim. 44 is not a number that ends in 3, so the claim says nothing about it.",
+    "g1.i27": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i27.why": "45 is divisible by 3, but it is not divisible by 6. 36 fits the claim. 34 is not divisible by 3, so the claim says nothing about it.",
+    "g1.i28": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i28.why": "121 is a square number, but it is not even. 36 fits the claim. 105 is not a square number, so the claim says nothing about it.",
+    "g1.i29": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i29.why": "91 is a number with the digit sum 10, but it is not even. 64 fits the claim. 53 is not a number with the digit sum 10, so the claim says nothing about it.",
+    "g1.i30": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i30.why": "42 is even, but it is not divisible by 4. 8 fits the claim. 35 is not even, so the claim says nothing about it.",
+    "g1.i31": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i31.why": "59 is a prime number above 2, but it is not one more than a multiple of 4. 37 fits the claim. 20 is not a prime number above 2, so the claim says nothing about it.",
+    "g1.i32": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i32.why": "90 is divisible by 2 and by 6, but it is not divisible by 12. 72 fits the claim. 77 is not divisible by 2 and by 6, so the claim says nothing about it.",
+    "g1.i33": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i33.why": "A number that ends in 0 is ten times something, and ten is two times five.",
+    "g1.i34": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i34.why": "Six times anything is two times (three times it).",
+    "g1.i35": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i35.why": "Each odd number is a row of pairs and one more. The two ones make a new pair.",
+    "g1.i36": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i36.why": "Nine times something is three times (three times it).",
+    "g1.i37": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i37.why": "The even number holds a 2, and squared it holds 2 times 2.",
+    "g1.i38": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i38.why": "Take one from the largest and give it to the smallest: now all three are equal to the middle one.",
+    "g1.i39": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i39.why": "Two times ten times something is twenty times it.",
+    "g1.i40": "Which one breaks the claim? Tap one. Then tap the check mark.",
+    "g1.i40.why": "Of two neighbors one is even, and that makes the product even.",
+    "g2.r1": "It is a bird, and it cannot fly.",
+    "g2.r2": "It is a bird, and it flies.",
+    "g2.r3": "It flies, but it is a mammal. The claim is about birds.",
+    "g2.r4": "Four sides, and yet no square.",
+    "g2.r5": "Four sides and a square.",
+    "g2.r6": "It has three sides, so the claim does not speak about it.",
+    "g2.r7": "There is an r in April, and it has 30 days.",
+    "g2.r8": "It has an r and 31 days.",
+    "g2.r9": "No r in June: the claim says nothing about it.",
+    "g2.r10": "It begins with i and has three letters.",
+    "g2.r11": "It begins with a and has five letters.",
+    "g2.r12": "It begins with c, so it is not one of those words.",
+    "g2.r13": "Ebony is a wood so heavy that it sinks.",
+    "g2.r14": "Wood, and it floats.",
+    "g2.r15": "It sinks, but it is not of wood.",
+    "g2.r16": "A mammal of the sea, and no whale.",
+    "g2.r17": "A mammal of the sea and a whale.",
+    "g2.r18": "It is a fish. The claim speaks about mammals.",
+    "g2.r19": "It is in Africa and has land on all sides.",
+    "g2.r20": "It is in Africa and lies on the Indian Ocean.",
+    "g2.r21": "It has no coast, but it is in South America.",
+    "g2.r22": "A planet without a moon.",
+    "g2.r23": "A planet with two small moons.",
+    "g2.r24": "It is a star and not a planet.",
+    "g2.r25": "The lamp was on, and the second half is false.",
+    "g2.r26": "Both halves are true.",
+    "g2.r27": "The claim is only about times when the lamp was on.",
+    "g2.r28": "It is red and very sour.",
+    "g2.r29": "It is red and sweet.",
+    "g2.r30": "It is sour, but it is not red.",
+    "g2.r31": "A triangle without a right angle.",
+    "g2.r32": "A triangle with a right angle.",
+    "g2.r33": "It has right angles, but it is no triangle.",
+    "g2.r34": "She trained, and she did not win.",
+    "g2.r35": "He did both.",
+    "g2.r36": "She did not train. The claim does not speak about her.",
+    "g2.r37": "It can be divided by 5 and ends in 0.",
+    "g2.r38": "It can be divided by 5 and ends in 5.",
+    "g2.r39": "It cannot be divided by 5.",
+    "g2": "A claim and a case. What does the case do? Tap one. Then tap the check mark.",
+    "g2.b": "it breaks the claim (a counterexample)",
+    "g2.f": "it goes well with the claim, but proves nothing",
+    "g2.o": "the claim does not speak about it"
+  }
+}

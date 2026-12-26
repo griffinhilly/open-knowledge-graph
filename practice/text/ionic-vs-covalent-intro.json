@@ -1,0 +1,232 @@
+{
+ "title": "Ionic and covalent bonds",
+ "intro": "You are learning two main ways that atoms hold together. You also learn what this has to do with melting and with electric current.",
+ "errors": {
+  "takes-the-bond-for-the-gap": {
+   "means": "You may think the bonds inside molecules break on melting.",
+   "next": "Ask whether the melted stuff is still made of the same molecules."
+  },
+  "solid-carries-current": {
+   "means": "You may think solid salt carries current because it has ions.",
+   "next": "Ask whether the ions can travel."
+  },
+  "rule-of-thumb-as-law": {
+   "means": "You may have trusted “metal means ionic” without a check.",
+   "next": "Ask how the substance behaves, for example how high it melts."
+  },
+  "sees-molecules-in-salt": {
+   "means": "You may have counted pairs in a salt crystal.",
+   "next": "Count how many neighbors one ion has."
+  },
+  "mixes-the-two": {
+   "means": "You may have taken one kind of bond for the other.",
+   "next": "Ask whether ions attract or pairs are shared, and whether a metal is in it."
+  },
+  "tell-as-i": {
+   "means": "You may have chosen “ions only” because you saw a metal.",
+   "next": "Look for a group of nonmetals that shares pairs inside one ion."
+  },
+  "tell-as-c": {
+   "means": "You may have chosen “shared pairs only” because of the nonmetals.",
+   "next": "Check whether there is a metal, or NH₄ with a partner."
+  },
+  "tell-as-b": {
+   "means": "You may have chosen “both in one” because the formula looks long or has small numbers.",
+   "next": "Look for a group such as CO₃, SO₄, NO₃, OH or NH₄."
+  }
+ },
+ "tasks": {
+  "judge-by-behavior": {
+   "title": "Judge by behavior",
+   "about": "This checks that you can tell the kind of bond from how a substance acts."
+  },
+  "ions-pairs-or-both": {
+   "title": "Ions, pairs or both?",
+   "about": "This checks that you can read from a formula what holds a substance together."
+  },
+  "melt-it-on-paper": {
+   "title": "Melt it on paper",
+   "materials": "two sheets of paper, a pencil and 16 paper dots",
+   "setup": "Sheet A: a grid of 4 by 4 dots, marked + and − in turns. Sheet B: draw 6 molecules of {m} with gaps between them.",
+   "say": "1. On each sheet, mark with a dashed line what must loosen for it to melt.\n2. How many neighbors pull on one piece in the middle?\n3. Which sheet needs more heat, and why?\n4. Compare: {r}.\n5. Now answer: {q}",
+   "watch": [
+    {
+     "see": "If your dashed line cuts through a molecule:",
+     "means": "Then you would break the molecule itself.",
+     "next": "Draw the line through the gaps."
+    },
+    {
+     "see": "When you give the + dot only one partner:",
+     "means": "In the grid it is pulled from all sides: by 4 neighbors on paper, by 6 in a real crystal.",
+     "next": "Count the − dots around it."
+    }
+   ],
+   "safety": "Use paper only. Nothing is heated and no current is used.",
+   "values": {
+    "H₂O": "H₂O",
+    "A: the pull between ions on all sides, 801 °C for salt; B: only the gaps between molecules, 0 °C": "on A it is the pull between ions on all sides, 801 °C (1,474 °F) for salt. On B it is only the gaps between molecules, 0 °C (32 °F)",
+    "what is still whole on sheet B after melting? Each H₂O": "What is still whole on sheet B after melting? Then check: each H₂O.",
+    "CO₂": "CO₂",
+    "A melts at 801 °C if it is salt; on B the gaps open far below 0 °C": "sheet A melts at 801 °C (1,474 °F) if it is salt. On B the gaps open far below 0 °C (32 °F)",
+    "what is still whole when dry ice has turned to gas? Each CO₂": "What is still whole when dry ice has turned to gas? Then check: each CO₂.",
+    "CH₄": "CH₄",
+    "B boils at −161 °C: hardly any pull between the pieces": "B boils at −161 °C (−258 °F), so there is hardly any pull between the pieces",
+    "does a low boiling point mean a weak C–H bond? No": "Does a low boiling point mean a weak C–H bond? Then check: no.",
+    "O₂": "O₂",
+    "B boils at −183 °C": "B boils at −183 °C (−297 °F)",
+    "why is that not the end of the O=O bond? Only the gaps opened": "Why is that not the end of the O=O bond? Then check: only the gaps opened.",
+    "NH₃": "NH₃",
+    "B boils at −33 °C": "B boils at −33 °C (−27 °F)",
+    "which sheet carries current when it is melted? A, for its ions can move": "Which sheet carries current when melted? Then check: A, since its ions can move."
+   }
+  },
+  "rule-or-law": {
+   "title": "Rule or law?",
+   "materials": "paper and a pencil",
+   "setup": "A notebook says:\n“{x}”",
+   "say": "1. For which substances does it hold?\n2. Which one breaks it?\n3. Compare: {e}.\n4. Write the line again with “usually”, and give a sign to check it by.",
+   "watch": [
+    {
+     "see": "If you keep the word “always”:",
+     "means": "One counterexample is enough against it.",
+     "next": "Write “usually” and name the exception."
+    },
+    {
+     "see": "When you find the exception but not the reason:",
+     "means": "The smallest pieces hold the reason.",
+     "next": "Ask whether they are ions, molecules or an endless net."
+    }
+   ],
+   "safety": "Use paper only. Dissolve and heat nothing, and build no circuit.",
+   "values": {
+    "Metal plus nonmetal is always ionic.": "Metal plus nonmetal is always ionic.",
+    "tin chloride SnCl₄ is a liquid of molecules": "tin chloride, SnCl₄, is a liquid of molecules",
+    "Without a metal there are no ions.": "Without a metal there are no ions.",
+    "ammonium chloride, NH₄Cl, is built of ions": "ammonium chloride, NH₄Cl, is built of ions",
+    "Covalent substances melt easily.": "Covalent substances melt easily.",
+    "diamond and quartz are held by shared pairs throughout": "diamond and quartz are held by shared pairs throughout",
+    "Salt carries current.": "Salt carries current.",
+    "melted or dissolved, yes; as a solid, no, for the ions are stuck": "melted or dissolved, it does. As a solid it does not, since the ions are stuck",
+    "When water boils, H₂O falls apart into H and O.": "When water boils, H₂O falls apart into H and O.",
+    "the molecules part from each other and stay whole": "the molecules part from each other and stay whole",
+    "A bond is either ionic or covalent.": "A bond is either ionic or covalent.",
+    "many lie between; in H₂O the pairs are shared unequally": "many lie between. In H₂O the pairs are shared unequally"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which bond is most likely? Tap one. Then tap the check mark.",
+  "num.i1.why": "A high melting point and ions that can move fit sodium chloride.",
+  "num.i2": "What is most likely inside? Tap one. Then tap the check mark.",
+  "num.i2.why": "It is ice, which is made of small molecules.",
+  "num.i3": "What is inside? Tap one. Then tap the check mark.",
+  "num.i3.why": "Quartz is covalent and still melts high, since it is one endless net.",
+  "num.i4": "Does a lamp in this circuit light up? Tap one. Then tap the check mark.",
+  "num.i4.why": "The ions are there, but in the solid they cannot move.",
+  "num.i5": "Does it carry current now? Tap one. Then tap the check mark.",
+  "num.i5.why": "The ions are the same, and in the melt they are free to travel.",
+  "num.i6": "Which bonds break? Tap one. Then tap the check mark.",
+  "num.i6.why": "Liquid water is still H₂O, so no bond inside a molecule breaks.",
+  "num.i7": "Which solution carries current well? Tap one. Then tap the check mark.",
+  "num.i7.why": "Sugar stays as whole molecules without charge, while salt gives ions.",
+  "num.i8": "How many nearest neighbors has one sodium ion? Tap one. Then tap the check mark.",
+  "num.i8.why": "The neighbors sit left, right, front, back, above and below.",
+  "num.i9": "What does this formula tell you? Tap one. Then tap the check mark.",
+  "num.i9.why": "In a grid, the formula gives a ratio and not a molecule.",
+  "num.i10": "Which bond would you expect? Tap one. Then tap the check mark.",
+  "num.i10.why": "A group 2 metal and a halogen give ions.",
+  "num.i11": "Which bond would you expect? Tap one. Then tap the check mark.",
+  "num.i11.why": "Two nonmetals usually share pairs.",
+  "num.i12": "What does that show? Tap one. Then tap the check mark.",
+  "num.i12.why": "NH₄Cl is made of NH₄⁺ and Cl⁻ ions, with no metal.",
+  "num.i13": "What does that suggest? Tap one. Then tap the check mark.",
+  "num.i13.why": "It freezes at about −34 °C (−29 °F), as a substance of molecules may.",
+  "num.i14": "What does that suggest? Tap one. Then tap the check mark.",
+  "num.i14.why": "The line between the two kinds of bond is not sharp.",
+  "num.i15": "Why? Tap one. Then tap the check mark.",
+  "num.i15.why": "The knock shifts the grid by one step, so like charges meet and push.",
+  "num.i16": "What does that say? Tap one. Then tap the check mark.",
+  "num.i16.why": "The C–H bond is strong, so the low boiling point shows a weak pull between molecules.",
+  "num.i17": "What loosens? Tap one. Then tap the check mark.",
+  "num.i17.why": "It is still wax, so only the hold between molecules loosens.",
+  "num.i18": "What does it do to the rule “covalent means low melting”? Tap one. Then tap the check mark.",
+  "num.i18.why": "Diamond is an endless net of strong bonds, so it melts very high.",
+  "num.i19": "What is a good reason? Tap one. Then tap the check mark.",
+  "num.i19.why": "Charges of 2+ and 2− pull harder than charges of 1+ and 1−.",
+  "num.i20": "Which kind is it surely? Tap one. Then tap the check mark.",
+  "num.i20.why": "Salts are solids at room temperature, so a gas is no grid of ions.",
+  "num.i21": "What happens in water? Tap one. Then tap the check mark.",
+  "num.i21.why": "In water the HCl molecule splits into ions.",
+  "num.i22": "What is that called? Tap one. Then tap the check mark.",
+  "num.i22.why": "Unequal sharing lies between the two pure cases.",
+  "num.i23": "Which formula follows? Tap one. Then tap the check mark.",
+  "num.i23.why": "One plus charge balances one minus charge.",
+  "num.i24": "Which formula follows? Tap one. Then tap the check mark.",
+  "num.i24.why": "Two minus charges balance one charge of 2+.",
+  "num.i25": "Which formula follows? Tap one. Then tap the check mark.",
+  "num.i25.why": "Two Al³⁺ give 6 plus, and three O²⁻ give 6 minus.",
+  "num.i26": "Which formula follows? Tap one. Then tap the check mark.",
+  "num.i26.why": "Two plus charges balance one charge of 2−.",
+  "num.i27": "What speaks against it? Tap one. Then tap the check mark.",
+  "num.i27.why": "Salt melts only at 801 °C (1,474 °F), so its ions hold each other strongly.",
+  "num.i28": "Which one is likelier to be ionic? Tap one. Then tap the check mark.",
+  "num.i28.why": "A is calcium chloride. B is naphthalene, a stuff from old mothballs that is made of molecules.",
+  "num.i29": "What is it a picture of? Tap one. Then tap the check mark.",
+  "num.i29.why": "In a salt every ion touches several others, with no separate pairs.",
+  "num.i30": "What is it a picture of? Tap one. Then tap the check mark.",
+  "num.i30.why": "Plus and minus taking turns in all directions make a grid.",
+  "num.i31": "What is right? Tap one. Then tap the check mark.",
+  "num.i31.why": "Melting only lets the ions move; they stay ions.",
+  "num.i32": "How do atoms hold together inside HCO₃⁻? Tap one. Then tap the check mark.",
+  "num.i32.why": "Carbon, hydrogen and oxygen are nonmetals and share pairs.",
+  "tell.r1": "It is made of Na⁺ and Cl⁻ ions.",
+  "tell.r2": "It is made of Mg²⁺ and O²⁻ ions.",
+  "tell.r3": "It is made of Ca²⁺ ions, with 2 F⁻ for each.",
+  "tell.r4": "It is made of K⁺ and Br⁻ ions.",
+  "tell.r5": "It is made of Li⁺ and F⁻ ions.",
+  "tell.r6": "It is made of K⁺ and I⁻ ions.",
+  "tell.r7": "It is made of S²⁻ ions, with 2 Na⁺ for each.",
+  "tell.r8": "It is made of Ba²⁺ ions, with 2 Cl⁻ for each.",
+  "tell.r9": "It is made of Ca²⁺ and O²⁻ ions.",
+  "tell.r10": "It is made of Na⁺ and F⁻ ions.",
+  "tell.r11": "It is made of Ca²⁺ ions, with 2 Cl⁻ for each.",
+  "tell.r12": "Oxygen shares a pair with each of two hydrogens.",
+  "tell.r13": "Two nonmetals, carbon and oxygen, share pairs.",
+  "tell.r14": "Nitrogen shares a pair with each of three hydrogens, and no ion is its partner.",
+  "tell.r15": "It is an endless net of shared pairs that melts at about 1,700 °C (3,092 °F).",
+  "tell.r16": "These crystals are made of molecules in which atoms share pairs.",
+  "tell.r17": "Carbon shares a pair with each of four hydrogens.",
+  "tell.r18": "The two nitrogen atoms share three pairs.",
+  "tell.r19": "Sulfur and oxygen, two nonmetals, share pairs.",
+  "tell.r20": "Phosphorus and chlorine, two nonmetals, share pairs.",
+  "tell.r21": "Its atoms all share pairs, and the OH here is no ion.",
+  "tell.r22": "Carbon and sulfur, two nonmetals, share pairs.",
+  "tell.r23": "Ca²⁺ attracts CO₃²⁻, inside which atoms share pairs.",
+  "tell.r24": "Na⁺ attracts HCO₃⁻, inside which atoms share pairs.",
+  "tell.r25": "NH₄⁺ attracts Cl⁻, and inside NH₄⁺ atoms share pairs.",
+  "tell.r26": "K⁺ attracts NO₃⁻, inside which atoms share pairs.",
+  "tell.r27": "Cu²⁺ attracts SO₄²⁻, inside which atoms share pairs.",
+  "tell.r28": "Na⁺ ions, two of them, attract CO₃²⁻, inside which atoms share pairs.",
+  "tell.r29": "Ca²⁺ attracts SO₄²⁻, inside which atoms share pairs.",
+  "tell.r30": "Mg²⁺ attracts two OH⁻, inside which atoms share pairs.",
+  "tell.r31": "Na⁺ attracts OH⁻, inside which atoms share pairs. Drain cleaner is for grown-ups only.",
+  "tell.r32": "Two kinds of ions attract, and inside each group the atoms share pairs.",
+  "tell.r33": "Fe²⁺ attracts CO₃²⁻, inside which atoms share pairs.",
+  "tell": "What holds this substance together, going by its formula? Tap one. Then tap the check mark.",
+  "tell.i": "Single metal ions and single nonmetal ions attract.",
+  "tell.c": "Only nonmetals, or silicon, are in it, and there are no ions.",
+  "tell.b": "Ions attract each other, and inside one of them atoms share pairs."
+ },
+ "words": {
+  "White crystals melt at 801 °C and carry current when dissolved.": "White crystals melt at 801 °C (1,474 °F) and carry current when dissolved.",
+  "A white solid melts at 0 °C to a clear liquid.": "A white solid melts at 0 °C (32 °F) to a clear liquid.",
+  "Clear crystals melt at about 1,700 °C. No ions, only silicon and oxygen.": "Clear crystals melt at about 1,700 °C (3,092 °F). No ions, only silicon and oxygen.",
+  "Salt is melted in a factory at more than 801 °C.": "Salt is melted in a factory at more than 801 °C (1,474 °F).",
+  "Aluminum chloride has a metal, but turns to vapor below 200 °C.": "Aluminum chloride has a metal, but turns to vapor below 200 °C (392 °F).",
+  "Methane boils at −161 °C.": "Methane boils at −161 °C (−258 °F).",
+  "Magnesium oxide melts at 2,800 °C or more, sodium chloride at 801 °C.": "Magnesium oxide melts at 2,800 °C (5,072 °F) or more, salt at 801 °C (1,474 °F).",
+  "Salt melts only at 801 °C.": "Salt melts only at 801 °C (1,474 °F).",
+  "Substance A: brittle, melts at 772 °C. B: soft, melts at 80 °C.": "A is brittle and melts at 772 °C (1,422 °F). B is soft and melts at 80 °C (176 °F).",
+  "LiF, melts at 845 °C": "LiF, melts at 845 °C (1,553 °F)"
+ }
+}

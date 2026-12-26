@@ -24,59 +24,95 @@ status: validated
 # Applied Ethics and Practical Reasoning
 
 ## Core Idea
-Applied ethics uses general ethical theories to address specific real-world issues: whether euthanasia is permissible, how to distribute scarce resources fairly, what environmental obligations we have. Applied reasoning requires translating abstract principles into concrete guidance while respecting the details and context of actual situations.
+“One must not damage what belongs to others” is a rule. “We do not skate on these steps” is a decision. Between the two you need a link: skating wears down the steps. Applied ethics asks of real cases who is concerned, what the facts are and which rules matter. A rule does not decide alone; people do, with reasons.
 
 ## How It's Best Learned
-Work through a complex case: identify the ethical frameworks relevant to it, their verdicts, where they agree and conflict. Notice that applying theory requires judgment—frameworks don't mechanically yield answers.
+1. Choose a small real question, such as cameras at the bike rack.
+
+2. Write down who is concerned. Look for the ones who are easily forgotten.
+
+3. Write what you know, and mark what you only guess.
+
+4. Ask: what will come of it? What is owed or forbidden? What would a good person do?
+
+5. Decide, and write the link: “because in this case …”
+
+6. Write what would change your mind.
+
+If you get stuck, make the case smaller, or ask what the rule was made for. Work alone, or talk it through with a partner.
 
 ## Common Misconceptions
-- Assuming applied ethics is less important than theory (practical guidance is essential to ethics' purpose). - Thinking theory can settle practical questions without further reasoning (theory must be interpreted and applied, leaving room for good-faith disagreement). - Overlooking non-ideal theory (some issues arise from injustice or dysfunction, requiring different reasoning than ideal-theory ethics).
+- “If you know the rule, you know the answer.” You also need to know what kind of case you have.
+- “Two people with the same rule must agree.” They may see the facts or the words of the rule differently.
+- “When all ways of thinking agree, the answer is proved.” It is stronger, but all may have overlooked the same thing.
+- “A rule holds to the letter.” Ask what it was made for. A sign “No dogs” does not mean a guide dog.
+- “If a case stays hard, thinking was useless.” You now know what speaks for each side, and who has to give something up.
 
 ## Questions
 
 ```yaml
-- question: "A consequentialist and a deontologist independently analyze the same policy and both conclude it is permissible. What should we conclude?"
+- question: "One person thinks about the results of a plan, another about duties. Both say: the plan is all right. What can you conclude?"
   type: multiple-choice
   options:
-    - "The policy is definitely correct — framework convergence proves it"
-    - "Framework convergence makes the verdict more robust, but doesn't guarantee it is correct"
-    - "One framework must have been applied incorrectly, since they rarely agree"
-    - "We can ignore the deontological analysis since consequentialism provides a more rigorous method"
-  answer: 1
-  explanation: "When multiple frameworks converge on the same verdict, it provides stronger support for that conclusion — the case has been tested from different angles and held up. But convergence doesn't prove correctness; both frameworks could share the same blind spot or rest on the same questionable assumption. Convergence is evidence, not proof. It does indicate where genuine moral consensus is possible and the verdict is more robust."
+    - "The plan is now proved to be right beyond any doubt."
+    - "One of the two must have made a mistake somewhere on the way."
+    - "The plan stands on firmer ground, but it is not proved."
+    - "Next time it will be enough to ask only one of the two."
+  answer: 2
+  explanation: "Two different ways have led to the same place, and that counts for something. But both may have started from the same false fact, or have forgotten the same person."
 
-- question: "A student believes that once they've adopted consequentialism, every applied ethics question can be resolved by simply calculating expected outcomes. What is the most important thing they are missing?"
+- question: "Rule: “One should do what is best for all.” Why does this rule not settle by itself if the town should build a pool?"
   type: multiple-choice
   options:
-    - "They also need to consult deontological constraints before calculating outcomes"
-    - "Applying consequentialism requires substantial judgment about what counts, whose welfare matters, and how to aggregate — theory underdetermines practice"
-    - "Consequentialism only applies to personal decisions, not policy questions"
-    - "They must first determine whether the question is empirical or normative before applying any framework"
+    - "The rule was made only for families, so it says nothing at all to a town."
+    - "One must still find out who is concerned and what each would gain or lose."
+    - "Rules about what is best for everybody are always false, and so is this one."
+    - "A pool is only a hole with water, so it has nothing to do with right or wrong."
   answer: 1
-  explanation: "Adopting a framework is only the beginning. Every application requires a chain of substantive judgments: whose welfare counts and how much, over what time horizon, how to handle uncertainty, whether to use act or rule consequentialism, how to aggregate competing interests. Different consequentialists answer these questions differently and reach different verdicts on the same case. The framework shapes the questions you ask — it doesn't mechanically yield answers."
+  explanation: "The rule tells you what to look for. What you find depends on facts and on judgment: who counts, for how long, and how much a loss weighs."
 
-- question: "Different consequentialists applying the same consequentialist framework to the same case can reasonably reach different verdicts."
+- question: "Two people can apply the same rule carefully and still come to different decisions."
   type: true-false
   answer: true
-  explanation: "Applying consequentialism requires decisions about how to measure welfare, whose preferences count, over what time frame to evaluate outcomes, and how to aggregate competing interests. These interpretation choices are not determined by the framework itself — the framework underdetermines them. Two committed consequentialists who make different choices about aggregation or time horizon can reach genuinely different conclusions, both reasoning carefully."
+  explanation: "They may judge a fact differently, or read a word of the rule in another way, or give more weight to one person's loss."
 
-- question: "When ethical frameworks genuinely conflict on a practical question with no principled way to rank their verdicts, this represents a failure of applied ethics."
+- question: "If good reasons remain on both sides, thinking about the case was a waste of time."
   type: true-false
   answer: false
-  explanation: "Genuine moral conflict is not a failure — it is an honest description of a genuinely hard case. Applied ethics gives you a map of the moral terrain: which considerations favor which option, which values are in tension, what you sacrifice either way. The goal is not to eliminate judgment by producing a decision algorithm, but to exercise judgment with clarity and rigor. A clear-eyed description of an irresolvable dilemma is more valuable than a false resolution."
+  explanation: "You know then what speaks for each side, who loses something and what they are owed. This makes for a better decision, and a more honest one."
 
-- question: "Why doesn't adopting a single ethical framework — say, consequentialism — eliminate the need for judgment when applying it to real-world cases?"
+- question: "“No dogs in the shop.” A blind woman comes in with her guide dog. How do you apply the rule well?"
   type: short-answer
-  answer: "A framework sets up the right questions (e.g., 'what produces the best outcomes?') but cannot answer the judgment calls required to apply it: whose welfare counts and how much, what counts as a relevant consequence, over what time horizon to evaluate, how to handle uncertainty, and how to aggregate competing interests. Different consequentialists answer these questions differently. The framework is a lens, not an algorithm — it shapes what you look for but requires substantive decisions at every step of application."
-  explanation: "The messiness of real cases — uncertain outcomes, competing stakeholders, long causal chains, contested values — means judgment is irreducible. Applied ethics trains that judgment; it doesn't replace it. As the Explainer notes, 'theory underdetermines practice; judgment is not optional.' Learning an ethical theory gives you a structure for reasoning, not a machine for producing answers."
+  answer: "Ask what the rule is for: it keeps pets out. A guide dog replaces the woman's eyes, so the purpose of the rule does not reach her dog."
+  explanation: "To follow only the wording would shut out a person for no good reason. In many countries the law says so too: guide dogs may come in."
 ```
 
 ## Explainer
 
-You have already studied the major ethical frameworks — consequentialism, deontology, virtue ethics, contractualism — and you know that they disagree about what makes actions right or wrong. Applied ethics is where those frameworks meet actual decisions that have stakes: should this patient be allowed to refuse life-saving treatment? Is it permissible to eat factory-farmed meat? Who bears responsibility for climate harm? The move from theory to practice is not automatic, and understanding why reveals something important about the structure of ethical reasoning itself.
+A rule and a case do not find each other by themselves. Take the rule “Do not damage what belongs to others” and the question “May we skate on the library steps?” The rule says something only with a link: skating wears down the edges.
 
-Theories do not speak for themselves. When you apply consequentialism to a question like euthanasia, you must first decide what counts as a consequence, whose welfare counts and how much, over what time horizon to measure outcomes, and whether to use expected value or some other aggregation method. Different consequentialists will answer these questions differently, generating different verdicts on the same case. **Applying a framework** requires substantive judgment at every step. The same is true for deontology: Kant's categorical imperative, applied to assisted dying, requires determinations about what maxim to universalize, whether the act violates a duty to persons as ends, and whether the relevant duties are perfect or imperfect. Theory underdetermines practice; judgment is not optional.
+Applied ethics is thinking about right and wrong in real cases and real fields. Such fields are medicine, business, animals and technology.
 
-The productive approach is to treat the frameworks as **lenses** rather than algorithms. A consequentialist lens asks: what are the likely outcomes for everyone affected, and which option produces the best total result? A deontological lens asks: does this action treat persons as mere means, and are there rights or duties that constrain what we may do regardless of outcomes? A virtue ethics lens asks: what would a person of good character do here, and what does this choice express about who I am? Applying all three lenses to the same case often reveals where the real disagreement lies — sometimes frameworks converge, making the verdict more robust; sometimes they diverge, pointing to a genuine moral tension that requires further argument.
+Here is one example from start to end. A sports club wants cameras at the gate, because bikes have been stolen.
 
-Your prerequisite on moral pluralism and incommensurability prepares you for the hardest cases: situations where the frameworks genuinely conflict and there is no principled way to rank their verdicts. In these cases, applied ethics does not give you a decision procedure — it gives you a map of the moral terrain. You know which considerations favor which option, which values are in tension, and what you will have to sacrifice regardless of what you choose. This is not a failure of applied ethics; it is an honest description of morally complex situations. The goal is not to eliminate judgment but to exercise it with as much clarity and rigor as possible, with awareness of which assumptions drive which conclusions.
+First, who is concerned? Members, visitors, and the neighbors whose door is in the picture.
+
+Second, what are the facts? Three bikes are gone in two years. Nobody knows yet whether cameras help.
+
+Third, what will come of it? Perhaps there are fewer thefts, and everybody is filmed each day.
+
+Fourth, what is owed? People should know that they are filmed. The neighbors have not agreed.
+
+Fifth, what would a good club do? It would not treat all its members like suspects.
+
+Sixth, the decision: first better locks and a light, and in half a year a new look at the numbers.
+
+Seventh, what would change it? Ten more thefts, or a camera that films only the bikes.
+
+Another club could decide differently with good reasons. Perhaps it counts the thefts as heavier. The rule is the same, and the weights differ.
+
+Three slips are common. You guess a fact. You forget somebody. Or you follow the words against the purpose. A sign says “No dogs”, and a guide dog is sent away.
+
+If several ways of thinking point the same way, you can be surer, but not certain.
+
+Sometimes a loss remains whatever you decide. Then say so, and ask what is owed to the one who bears it.

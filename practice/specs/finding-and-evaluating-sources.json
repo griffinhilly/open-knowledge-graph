@@ -1,0 +1,916 @@
+{
+ "topic": "finding-and-evaluating-sources",
+ "learner": "self",
+ "understand": {
+  "kinds": "a primary source comes from the matter itself (a letter, a count, a photo); a secondary source explains it (a study, a history book); a reference work gives an overview",
+  "use": "a reference work is a good door: it gives names, words and the list of sources at the end",
+  "five": "questions to ask of a source: how old is it, and does that matter? does it fit my question? who is speaking, and do they know it? can what it says be checked? what is it for: to inform, to sell, to win somebody over?",
+  "age": "old is not bad: a letter of 1850 is the best source on 1850; for a timetable, last year is too old",
+  "lateral": "leave the page: open a new tab and see what others say about it before you read on (lateral reading); fact checkers work like this",
+  "trail": "two trails: backward, to the sources it names; forward, to those who later used it",
+  "scholar": "a search engine for studies finds, it does not vouch: it also lists drafts that nobody has checked",
+  "copies": "five pages that copied the same one are one source",
+  "bots": "a chatbot can name a book that does not exist; look for the book itself",
+  "log": "write down at once: who, title, place, date, why useful"
+ },
+ "can": {
+  "doubt": {
+   "claim": "recognize",
+   "does": "says which question about a source is open"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "chooses the next step in a search"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "keeps a source log with reasons"
+  },
+  "trail": {
+   "claim": "transfer",
+   "does": "follows a trail to the first source"
+  }
+ },
+ "errors": {
+  "thinks-of-the-date": {
+   "looks": "asks about the age",
+   "suggests": "there is a date in it",
+   "next": "Would another date make this source fit? If not, the date is not the problem."
+  },
+  "thinks-of-the-fit": {
+   "looks": "asks whether it fits the question",
+   "suggests": "one always has to ask that",
+   "next": "Compare subject and question: are they the same? Then look further."
+  },
+  "thinks-of-the-speaker": {
+   "looks": "asks who is speaking",
+   "suggests": "one often does not know the name",
+   "next": "Is it said who speaks and what they know? Then the doubt lies elsewhere."
+  },
+  "thinks-of-the-aim": {
+   "looks": "asks what the page wants",
+   "suggests": "many pages want something",
+   "next": "Look for something that is sold, asked for or left out. If there is nothing, look further."
+  },
+  "stays-on-the-page": {
+   "looks": "goes on looking at the page itself",
+   "suggests": "it is right in front of you",
+   "next": "What a page says about itself, it can say as it likes. Ask others."
+  },
+  "takes-the-first-good-thing": {
+   "looks": "takes what is there",
+   "suggests": "it looks right and saves time",
+   "next": "What would you do if it were wrong? Then take that step now."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-in-doubt",
+   "can": "doubt",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "doubt",
+    "groups": {
+     "c": "Its age: too old for this question",
+     "l": "Its fit: it answers another question",
+     "a": "Its speaker: nobody knows who, or whether they know it",
+     "p": "Its aim: it wants to sell or to win you over"
+    },
+    "items": [
+     {
+      "t": "Question: when does the last bus leave today? Source: the timetable of three years ago, from the bus company.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: when does the last bus leave today? Source: today’s page of the bus company on the history of its first bus.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: when does the last bus leave today? Source: a line in pencil on the wall of the shelter, today’s date.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: is the bus or the taxi cheaper? Source: this year’s page of a taxi firm: “The bus only looks cheaper.”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: how many people live in our town now? Source: the town’s count of 1990.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: how many people live in our town now? Source: the town’s new list of all streets.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: how many people live in our town now? Source: a new video in which a voice without a name says a number.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: is our town a good place to live? Source: the leaflet of a firm that sells houses here, printed this spring.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: which phone has the best camera this year? Source: a test magazine’s table from eight years ago.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which phone has the best camera this year? Source: a test magazine’s new table of phone batteries.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which phone has the best camera this year? Source: a comment from this morning by “star_77.”",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which phone has the best camera this year? Source: the maker’s new page: “Our best camera ever.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: which moons does Jupiter have, as far as we know today? Source: a school book by two astronomers, 1975.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which moons does Jupiter have, as far as we know today? Source: an astronomer’s new article on the storms of Jupiter.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which moons does Jupiter have, as far as we know today? Source: a new poster in a hallway, no names on it, no sources.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: can a telescope for beginners show the moons of Jupiter? Source: the new catalog of a store that sells them.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: what do pupils at our school read now? Source: the library’s list of loans from 2008.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what do pupils at our school read now? Source: the library’s list of the books it will buy next year.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what do pupils at our school read now? Source: a note in the hallway from this week: “All read comics.”",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: should our library buy more comics? Source: this year’s letter from a publisher of comics.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: which plants in the park are rare today? Source: the park’s own list of 1961.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which plants in the park are rare today? Source: the park’s new list of its birds.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which plants in the park are rare today? Source: a new web page, no name, no contact, no sources.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: does this fertilizer help rare plants? Source: a study of this year, written and paid for by its maker.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: what does a train ticket to the coast cost? Source: my aunt’s ticket from 2011.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what does a train ticket to the coast cost? Source: the railway’s new page on its night trains to the mountains.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what does a train ticket to the coast cost? Source: somebody in the line today, who “has heard it.”",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: is the train to the coast worth it? Source: the railway’s new ad: “The most beautiful ride of your life.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     },
+     {
+      "t": "Question: what are the rules of our chess club? Source: the rule sheet that the club replaced last year.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what are the rules of our chess club? Source: the current rule sheet of the tennis club next door.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "c": "thinks-of-the-date",
+       "a": "thinks-of-the-speaker",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: what are the rules of our chess club? Source: a player who joined yesterday explains them.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "p": "thinks-of-the-aim"
+      }
+     },
+     {
+      "t": "Question: which chess club in town is best? Source: the current flyer of one of the clubs.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "c": "thinks-of-the-date",
+       "l": "thinks-of-the-fit",
+       "a": "thinks-of-the-speaker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "next-move",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You find a polished page on sleep, with footnotes and no names you know.",
+      "a": "Open a new tab and see what others say about the page.",
+      "no": {
+       "Read it to the end and look whether it contradicts itself.": "stays-on-the-page",
+       "Take it, for a page with footnotes has been checked.": "takes-the-first-good-thing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You know nothing at all about lighthouses yet.",
+      "a": "Read an overview in an encyclopedia and note names and words.",
+      "no": {
+       "Take the first study that has the word “lighthouse” in its title.": "takes-the-first-good-thing",
+       "Read one lighthouse fan’s page five times, until you know it by heart.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The encyclopedia names a book for a number that you need.",
+      "a": "Look at the book itself.",
+      "no": {
+       "Take the number and name the book as your source.": "takes-the-first-good-thing",
+       "Read the same encyclopedia article once again.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your class asks for no encyclopedia in the list of sources.",
+      "a": "No, its list of sources led you on.",
+      "no": {
+       "Yes, for one must not even open it.": "stays-on-the-page",
+       "No, just put it in under another name.": "takes-the-first-good-thing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A search engine for studies shows a paper marked “preprint.”",
+      "a": "It has not yet been checked by others; say so or look for the final version.",
+      "no": {
+       "It is fine, since only checked papers are found by such an engine.": "takes-the-first-good-thing",
+       "It is well written, so it will have been checked.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A chatbot gives you three book titles for your subject.",
+      "a": "Look in a library catalog to see whether they exist.",
+      "no": {
+       "Put all three into your list of sources.": "takes-the-first-good-thing",
+       "Ask the chatbot whether it is really sure of all three.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Four pages give the same odd number: 1,247 steps. All four name the same blog.",
+      "a": "Look where the blog got the number.",
+      "no": {
+       "Take it: four pages agree.": "takes-the-first-good-thing",
+       "Compare the four pages word for word.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You want to know how children in 1900 spent their Sundays.",
+      "a": "a diary of a girl from 1900",
+      "no": {
+       "a school book chapter on childhood in 1900": "takes-the-first-good-thing",
+       "a page on how to keep a diary": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You have the diary of a girl from 1900. You want to know whether her Sundays were usual for that time.",
+      "a": "a historian’s study of many diaries",
+      "no": {
+       "reading the same diary a second time": "stays-on-the-page",
+       "a second page by the same girl": "takes-the-first-good-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your question is “Sports.” You get 900 million hits.",
+      "a": "Narrow it: “Why did our town close its ice rink?”",
+      "no": {
+       "Take the first three hits, for they come first.": "takes-the-first-good-thing",
+       "Read hit by hit until something fits.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You search “why are cats bad.” All hits say that cats are bad.",
+      "a": "The search words have asked for this answer.",
+      "no": {
+       "It is proven now that cats are bad.": "takes-the-first-good-thing",
+       "The hits need only be read more carefully.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A good article from 2015 fits your question. You want to know what came after it.",
+      "a": "See who has cited it since then.",
+      "no": {
+       "Look at its own list of sources.": "stays-on-the-page",
+       "Take it: nothing much will have changed since then.": "takes-the-first-good-thing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A page says, “Studies prove it.” No study is named.",
+      "a": "Search for the claim with the word “study” and look for the real one.",
+      "no": {
+       "Write “studies prove it” and name the page.": "takes-the-first-good-thing",
+       "Look at the design of the page: is it neat?": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A museum’s page and a travel blog give different years for a tower.",
+      "a": "Look for what each one names as its ground.",
+      "no": {
+       "Take the year in the middle of the two.": "takes-the-first-good-thing",
+       "Read the travel blog again from top to bottom.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You find a photo “of the storm of 1987.” You want to use it.",
+      "a": "Find out where the picture first appeared.",
+      "no": {
+       "Use it; one can see a storm in it.": "takes-the-first-good-thing",
+       "Look at the photo with a magnifying glass.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A page on bike helmets ends with a button: “Buy now.”",
+      "a": "Look for a test by somebody who sells no helmets.",
+      "no": {
+       "Leave out the button and use all the rest of the page.": "takes-the-first-good-thing",
+       "Judge whether the text sounds honest.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You have five good sources and all of them are of one opinion.",
+      "a": "Search for the best one that sees it differently.",
+      "no": {
+       "Stop, for five are enough for anybody.": "takes-the-first-good-thing",
+       "Read the five once more, more slowly.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You need the opening hours of an archive.",
+      "a": "the archive’s own page, or a call",
+      "no": {
+       "a five-year-old book on archives": "takes-the-first-good-thing",
+       "a blog on beautiful old doors": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to know whether a new game is good.",
+      "a": "the page of the maker",
+      "no": {
+       "three reviews by different players": "takes-the-first-good-thing",
+       "an hour of playing it yourself": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You read a study whose summary you like. The rest is hard.",
+      "a": "Read who was studied, how many, and where it says its limits.",
+      "no": {
+       "Quote the summary; the rest is for experts.": "takes-the-first-good-thing",
+       "Read the title several times over.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You found a page yesterday that was perfect, and now you cannot find it.",
+      "a": "Write down title, address and date at once.",
+      "no": {
+       "Keep all the pages open until the very end.": "takes-the-first-good-thing",
+       "Look at each page longer than before.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A person in your street worked in the old mill. You are writing about the mill.",
+      "a": "a source: ask, and write down name and day",
+      "no": {
+       "nothing, for only printed things count": "takes-the-first-good-thing",
+       "proof that everything in the book is right": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A source is of 1922. Your question: what did people think of radio at that time?",
+      "a": "No, its age is what makes it good here.",
+      "no": {
+       "Yes, sources must be younger than ten years.": "takes-the-first-good-thing",
+       "One can see it by the color of the paper.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You have no internet for a week, but there is a library.",
+      "a": "Ask the librarian and look at the lists in the backs of books.",
+      "no": {
+       "Wait until the week is over.": "takes-the-first-good-thing",
+       "Take the one book that you have at home as your only source.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In an experiment, historians, students and fact checkers judged web pages. The fact checkers were quick and good.",
+      "a": "They soon left the page and looked at what others said about it.",
+      "no": {
+       "They had studied each page from top to bottom with great care.": "stays-on-the-page",
+       "They trusted pages with a good name and a neat design.": "takes-the-first-good-thing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You open three new tabs on a page’s author. All three were written by the author.",
+      "a": "only what the author says about the author",
+      "no": {
+       "that the author is known everywhere": "takes-the-first-good-thing",
+       "that the page is right, for it says the same thing": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One source is easy to read, one is hard. Both seem reliable.",
+      "a": "Begin with the easy one, then try the hard one.",
+      "no": {
+       "Use only the easy one, for hard texts are bad.": "takes-the-first-good-thing",
+       "Use only the hard one, for easy texts are wrong.": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Your log says: “Source 3: good.”",
+      "a": "what for, and why you trust it",
+      "no": {
+       "a grade from one to ten": "takes-the-first-good-thing",
+       "how the page looked": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to use a sentence from a page in your text.",
+      "a": "author, title, place and date",
+      "no": {
+       "the words “from the internet”": "takes-the-first-good-thing",
+       "a picture of the page": "stays-on-the-page"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your source is a law text. You write about what the law says.",
+      "a": "a primary source",
+      "no": {
+       "a reference work": "takes-the-first-good-thing",
+       "an opinion": "stays-on-the-page"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "source-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why do cats purr?",
+      "k": "a book or magazine; a page of a university, zoo or vet; one that contradicts the others"
+     },
+     {
+      "q": "Since when has there been a railway station in our town, or in the next one?",
+      "k": "a local book or the library; an old photo or map; a person who remembers"
+     },
+     {
+      "q": "Does it help to listen to music while learning?",
+      "k": "an overview; a study; an article that reports on a study"
+     },
+     {
+      "q": "How did the sandwich get its name?",
+      "k": "a dictionary; an encyclopedia; a page that doubts the story"
+     }
+    ]
+   },
+   "materials": "paper or a file; library or internet",
+   "setup": "your question: {q}; look for three sources: {k}",
+   "ask": "make a table with six columns: who; title; place and date; what kind (primary, secondary, overview); what it says on my question; what others say about it | fill in a line for each source before you go on to the next | write under each: I use it for …, or: I do not use it, because … | where do the three disagree? | write an answer in four sentences and name the sources | check: could somebody else find each source from your line?",
+   "watch": [
+    {
+     "see": "the column “what others say” is empty",
+     "means": "you have only read the page itself",
+     "next": "search the name of the author or the page"
+    },
+    {
+     "see": "all three say the same in the same words",
+     "means": "they may have copied",
+     "next": "look for the first one"
+    },
+    {
+     "see": "a line says only “website”",
+     "means": "a site has a name, an author, a date",
+     "next": "look at the end of the page or under “About”"
+    },
+    {
+     "see": "you find no answer",
+     "means": "the question may be open",
+     "next": "write: I found no sure answer; sources A and B say …"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "up-the-trail",
+   "can": "trail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a page or article with a number that surprises you",
+      "o": "a printed newspaper or magazine"
+     },
+     {
+      "s": "a famous saying with a famous name under it",
+      "o": "a book of quotations in the library"
+     },
+     {
+      "s": "an “interesting fact” from a calendar, package or video",
+      "o": "an encyclopedia on paper"
+     },
+     {
+      "s": "a school book chapter on a person from history",
+      "o": "the list at the end of the chapter"
+     }
+    ]
+   },
+   "materials": "paper; library or internet",
+   "setup": "start with: {s}; on paper: {o}",
+   "ask": "write down the claim word for word | where does the source say it has it from? go there | go on until you are at the first place you can reach, or until the trail ends | draw the trail as a chain; write on each link what has changed: a number, a word, a “perhaps” | write: The claim goes back to …, there it says … | check: have you seen the last link yourself?",
+   "watch": [
+    {
+     "see": "the source names nobody",
+     "means": "the trail ends at the first step",
+     "next": "search for the claim in quotation marks, or ask in the library"
+    },
+    {
+     "see": "the first source says something else",
+     "means": "that happens often",
+     "next": "use the first one, and say what had changed"
+    },
+    {
+     "see": "you go round in a circle: A names B, and B names A",
+     "means": "nobody has checked",
+     "next": "write “no first source found”"
+    },
+    {
+     "see": "you are at a study in hard language",
+     "means": "read the summary and the numbers",
+     "next": "compare only the claim"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the form of a list of sources": "research-and-citation",
+  "judging a person’s expertise": "argument-from-authority",
+  "medical treatments as examples": "taken off the page"
+ },
+ "sources": [
+  "https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online",
+  "https://library.csuchico.edu/sites/default/files/craap-test.pdf",
+  "https://scholar.google.com/intl/en/scholar/help.html",
+  "more moons of Jupiter found since 1975: from memory"
+ ],
+ "lines": {
+  "doubt": "You want to use this source for this question. Where is the main doubt?",
+  "doubt.c": "the source was right at its time, and things have changed since",
+  "doubt.l": "the source may be good, but it does not speak of what you want to know",
+  "doubt.a": "there is no name, or no sign that the person knows the matter",
+  "doubt.p": "whoever speaks gains if you believe it",
+  "doubt.c1": "The company knows it, but timetables change.",
+  "doubt.l1": "Right company, right day, other subject.",
+  "doubt.a1": "Who wrote it?",
+  "doubt.p1": "The firm gains if you take the taxi.",
+  "doubt.c2": "A good count, long ago.",
+  "doubt.l2": "Streets are not people.",
+  "doubt.a2": "A number from nobody.",
+  "doubt.p2": "It wants to sell houses.",
+  "doubt.c3": "The phones in it are no longer sold.",
+  "doubt.l3": "Batteries are not cameras.",
+  "doubt.a3": "Nobody knows what star_77 has tested.",
+  "doubt.p3": "The maker praises its own.",
+  "doubt.c4": "More have been found since then.",
+  "doubt.l4": "Storms, not moons.",
+  "doubt.a4": "Nobody stands behind it.",
+  "doubt.p4": "The store wants to sell telescopes.",
+  "doubt.c5": "Those pupils left long ago.",
+  "doubt.l5": "Bought is not read.",
+  "doubt.a5": "Who counted, and how?",
+  "doubt.p5": "The publisher earns from it.",
+  "doubt.c6": "What was rare then may be common or gone.",
+  "doubt.l6": "Birds are not plants.",
+  "doubt.a6": "Nobody can be asked.",
+  "doubt.p6": "The maker gains from a good result.",
+  "doubt.c7": "A real ticket, an old price.",
+  "doubt.l7": "Another destination.",
+  "doubt.a7": "Heard from whom?",
+  "doubt.p7": "An ad wants passengers.",
+  "doubt.c8": "It came from the club, but it no longer holds.",
+  "doubt.l8": "Another club.",
+  "doubt.a8": "They cannot know them well yet.",
+  "doubt.p8": "It wants new members.",
+  "move.i1": "What is the best next step?",
+  "move.i1.why": "A page can be well made and still wrong. What others know of it, one sees from outside.",
+  "move.i2": "What is the best next step?",
+  "move.i2.why": "The overview gives you the words for a better search.",
+  "move.i3": "What is the best next step?",
+  "move.i3.why": "Whoever names a book should have seen it. Copying can go wrong.",
+  "move.i4": "Was reading it useless?",
+  "move.i4.why": "It was a door, not the goal.",
+  "move.i5": "What does this mean for you?",
+  "move.i5.why": "A preprint is a version before the check by other experts.",
+  "move.i6": "What is the best next step?",
+  "move.i6.why": "Such programs can invent titles. They confirm them, too, if you ask.",
+  "move.i7": "How do you go on?",
+  "move.i7.why": "Four copies are one source.",
+  "move.i8": "Which find is a primary source?",
+  "move.i8.why": "The diary comes from the time itself. The chapter explains it from later on.",
+  "move.i9": "What helps most?",
+  "move.i9.why": "One voice shows one life. The study compares many.",
+  "move.i10": "What is the best next step?",
+  "move.i10.why": "A question with a place and a “why” leads to better words.",
+  "move.i11": "What is the matter?",
+  "move.i11.why": "Search “cats in the garden: benefits and problems,” and you get another picture.",
+  "move.i12": "What is the best next step?",
+  "move.i12.why": "Its own list leads back in time. Who cites it, leads forward.",
+  "move.i13": "What is the best next step?",
+  "move.i13.why": "If you find none, that is a result, too.",
+  "move.i14": "What is the best next step?",
+  "move.i14.why": "The museum probably has better papers. The ground decides, not the middle.",
+  "move.i15": "What is the best next step?",
+  "move.i15.why": "Old pictures often get new labels. A picture search shows earlier places.",
+  "move.i16": "What is the best next step?",
+  "move.i16.why": "What it says may be right. But you want it from somebody who gains nothing.",
+  "move.i17": "What is the best next step?",
+  "move.i17.why": "If you find none, you may say so. If you find one, your text gets better.",
+  "move.i18": "Which source is best?",
+  "move.i18.why": "For its own hours, the archive is the closest source.",
+  "move.i19": "Which source is weakest for that?",
+  "move.i19.why": "The maker is the best source on the price and the worst one on praise.",
+  "move.i20": "What is the best next step?",
+  "move.i20.why": "These parts often stand in plain words and tell you how far the result goes.",
+  "move.i21": "What helps next time?",
+  "move.i21.why": "A log takes one minute and saves an hour.",
+  "move.i22": "What can they be for you?",
+  "move.i22.why": "An interview is a primary source. Memory can err, so compare it.",
+  "move.i23": "Is the source too old?",
+  "move.i23.why": "The question decides what “too old” means.",
+  "move.i24": "What is the best next step?",
+  "move.i24.why": "Trails also run on paper, and librarians know the way.",
+  "move.i25": "What had they done?",
+  "move.i25.why": "The study is by researchers at Stanford. They call it lateral reading: reading sideways.",
+  "move.i26": "What have you learned?",
+  "move.i26.why": "“Others” must really be others.",
+  "move.i27": "What is the best next step?",
+  "move.i27.why": "How hard a text is says nothing on how good it is.",
+  "move.i28": "What is missing?",
+  "move.i28.why": "In a week you will no longer know what “good” meant.",
+  "move.i29": "What do you need besides the sentence?",
+  "move.i29.why": "Then the reader can go where you have been.",
+  "move.i30": "What is this source for you?",
+  "move.i30.why": "The matter itself is the text of the law. A commentary on it would be secondary."
+ }
+}

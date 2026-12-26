@@ -24,44 +24,68 @@ status: validated
 # Engineering Ethics Basics
 
 ## Core Idea
-Engineering ethics is the set of moral principles that guide engineers' professional decisions, with public safety as the paramount concern. Engineers have a unique responsibility because their designs directly affect people's lives -- a bridge that collapses, a medical device that malfunctions, or a building that cannot withstand an earthquake can cause injury and death. Core ethical principles include: holding public safety above all other considerations (including profit and schedule), being honest about risks and limitations, working only within areas of competence, avoiding conflicts of interest, and reporting safety concerns even when it is difficult or unpopular. Engineering codes of ethics exist in every country, and violating them can result in loss of professional license.
+What engineers build can help or hurt people who never meet them. So their first duty is the safety of the public, before money, speed or the wish of a boss. They do only what they have learned, and they say what is true. If they see a danger, they tell those who can stop it, in writing. They go on until somebody acts.
 
 ## How It's Best Learned
-Present ethical dilemmas based on real engineering situations: a manager pressures you to approve a design you believe is unsafe to meet a deadline; you discover a flaw in a product already on the market; a client asks you to sign off on work outside your expertise. Discuss in groups and compare responses to the code of ethics. Read simplified case studies of engineers who faced ethical dilemmas (Roger Boisjoly and the Challenger O-rings, the Ford Pinto fuel tank). Focus on the decision-making process, not just the outcome.
+1. Take one case: the chain of a swing is worn half through.
+
+2. Write down who could be hurt, and how.
+
+3. Write who can stop it now.
+
+4. Write a warning in four sentences: what, where, what could happen and what should stop now.
+
+5. Read it as a busy person would. Cross out words such as “maybe” and “some issues”.
+
+6. Then ask: what if nobody answers by the evening?
+
+If you are stuck, begin a sentence with “It can”.
+
+You can do this on paper, alone or with a partner. If you find a real danger, stay away from it and tell a grown-up in charge at once.
 
 ## Common Misconceptions
-- Ethics is just about following rules. (Rules (codes, regulations, standards) set minimum requirements. Ethics goes beyond rules to judgment calls in situations where rules are ambiguous or do not exist. An engineer might face a situation that is technically legal but ethically questionable.)
-- Engineers are only responsible for the technical aspects of their work. (Engineers bear responsibility for the societal impact of their designs, including safety, environmental effects, accessibility, and equity. "I was just following the specification" does not absolve responsibility if the specification itself was known to be inadequate.)
-- If a design meets the building code, it is automatically safe. (Building codes set minimum standards. An engineer who knows that local conditions (soil quality, seismicity, flood risk) make the code minimums inadequate has an ethical obligation to design above code requirements.)
-- Whistleblowing always ruins your career. (While whistleblowing can be difficult, many countries have legal protections for engineers who report safety concerns. Professional engineering organizations support members who face retaliation for ethical behavior. Some whistleblowers are later recognized as heroes.)
+- “The rules were kept, so it is safe.” Rules are the least, and what you know counts too.
+- “It is the boss’s decision.” Whoever knows of a danger has to say so.
+- People say “Accidents come from one careless person”, but mostly several checks failed one after another.
+- “You need proof before you speak.” With danger to life, a good reason is enough to pause.
+- “Telling a colleague is reporting it.” The news has to reach those who can stop the danger.
 
 ## Questions
 
 ```yaml
-- question: "An engineer discovers a potential safety issue in a product that has already been shipped to customers. What is the ethically correct first step?"
+- question: "You find that a buckle on a bike helmet opens in the cold. The helmets are already in the stores. What do you do first?"
   type: multiple-choice
-  options: ["Ignore it -- the product passed quality control", "Wait until someone gets hurt to confirm the issue is real", "Report the concern to management immediately with documented evidence", "Post about it on social media to warn the public"]
-  answer: 2
-  explanation: "The first obligation is to report the concern through proper channels with evidence. Management needs to evaluate the risk and decide on corrective action (recall, warning, fix). Ignoring it violates the duty to protect public safety. Waiting for harm is unconscionable. Social media bypasses the proper process and may cause unnecessary panic."
+  options: ["Tell those who can stop the sale, in writing.", "Wait until somebody is hurt, so that you have proof.", "Post it online with the names of your colleagues.", "Nothing more, for the helmet has passed the official test and the rules were kept."]
+  answer: 0
+  explanation: "They can act today. If nothing happens, you go one step higher."
 
 - question: "If a design meets all applicable regulations and building codes, the engineer has no further ethical obligations regarding safety."
   type: true-false
   answer: false
   explanation: "Codes set minimum standards. If an engineer has reason to believe that conditions make those minimums inadequate (unusual soil, extreme weather, higher-than-expected usage), ethics require designing above code. The code is a floor, not a ceiling, for safety."
 
-- question: "What does it mean for an engineer to 'hold public safety paramount'?"
+- question: "A crack is known to one worker, who told a friend at lunch. Why is that not enough?"
   type: short-answer
-  answer: "It means that when any decision involves a conflict between public safety and other concerns (profit, schedule, client wishes, career advancement), safety must take priority. An engineer should never approve a design known to be unsafe, regardless of the pressure to do so."
-  explanation: "This principle is the foundation of every engineering code of ethics worldwide. It recognizes that the public trusts engineers to protect them through competent, honest work, and that engineers have the specialized knowledge to identify risks that the public cannot evaluate for themselves."
+  answer: "It has to reach somebody who can stop the danger, best in writing."
+  explanation: "In many disasters somebody knew. The warning did not get to those who decided."
 ```
 
 ## Explainer
-When a doctor takes the Hippocratic Oath, they pledge to "first, do no harm." Engineers have a similar fundamental commitment: **public safety is paramount**. This is not just a nice idea -- it is written into the code of ethics of every professional engineering organization in the world. Engineers have the specialized knowledge to design systems that can protect or endanger millions of people, and with that knowledge comes responsibility.
+On the evening of January 27, 1986, engineers in Utah looked at the forecast for Florida. It said freezing. They advised against launching the space shuttle Challenger, because rubber seals had shown damage in the cold before. The next morning it was launched. After 73 seconds it broke apart, and all seven people on board died.
 
-The most famous illustration of engineering ethics is the **Challenger space shuttle disaster** of 1986. Engineer Roger Boisjoly discovered that the O-ring seals in the solid rocket boosters became dangerously stiff in cold weather. He argued passionately against launching on a cold January morning, presenting data showing the risk. Management overrode his objections under schedule pressure. The shuttle launched, the O-rings failed, and seven astronauts died. Boisjoly's courage in raising the concern -- and the failure of the system to listen -- has become the most-studied case in engineering ethics.
+A commission studied the disaster. It found that the seals had failed and that the decision to launch was flawed. Those who made it did not know of the first written advice against launching. So ask not only “Who knew?” but also “Whom did it reach?”
 
-Engineering ethics goes beyond dramatic disasters. Everyday ethical decisions include: honestly reporting test results even when they are not what the client wants to hear; refusing to approve work outside your area of competence (a structural engineer should not sign off on electrical design); disclosing conflicts of interest (you should not evaluate a product made by a company you own stock in); and maintaining confidentiality about proprietary information.
+Engineers have written codes of duties. The first is to hold the safety of the public first. They also work only in what they have learned, and they tell the truth.
 
-**Codes of ethics** provide a framework for these decisions. The National Society of Professional Engineers (NSPE) code includes principles like: "hold paramount the safety, health, and welfare of the public," "perform services only in areas of competence," "issue public statements only in an objective and truthful manner," and "act for each employer or client as faithful agents or trustees." These principles seem obvious, but real-world pressures -- tight budgets, aggressive schedules, fear of job loss -- make them genuinely difficult to uphold.
+Here is a second case: the walkways of the Hyatt Regency hotel in Kansas City. They fell on July 17, 1981.
 
-The connection between ethics and the technical concepts in this course is direct. **Factor of safety** exists because ethical engineers acknowledge uncertainty and build in margins for error. **Failure analysis** exists because ethical engineers learn from mistakes rather than covering them up. **Specifications and requirements** exist because ethical engineers define success criteria clearly so that shortcuts are visible. The technical practices of good engineering are, at their core, ethical practices -- they reflect a commitment to honest, careful work that protects the people who depend on it.
+1. The plan: one long rod carries two walkways.
+2. The change: two shorter rods, which were easier to build.
+3. Now the upper connection had to carry both walkways, twice the load. Even the first plan had been too weak.
+4. Nobody reckoned it again.
+5. It gave way, and 114 people died.
+6. The lesson: whoever changes something reckons again, and one name stands beside each check.
+
+What do you do with a danger? See it. Write it down. Tell the one who can stop it. If nothing happens, go higher.
+
+We remember those who died. The codes and checks of today are partly owed to them.

@@ -50,7 +50,7 @@ You can work alone or with any partner. If you are stuck, cover the extra part w
     - "The winner — a girl of twelve thanked her goat."
     - "The winner thanked — her goat and — then."
   answer: 1
-  explanation: "What is left is “The winner thanked her goat.” In one wrong option the verb is locked inside. In another, nobody knows where the insertion ends. In the last, “then” is left over."
+  explanation: "What is left is “The winner thanked her goat.” With “— thanked her —” the verb is locked inside. With only one dash, nobody knows where the insertion ends. With “— then”, the word “then” is left over."
 
 - question: "“We left early (about noon ___” What belongs in the gap?"
   type: multiple-choice

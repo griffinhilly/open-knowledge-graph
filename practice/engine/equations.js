@@ -5,7 +5,7 @@
    factor       forms gcf | gcfx | trinomial | squares | perfect | lead | complete. Type the product.
    phrase       forms more | less | sumTimes | minusOver | away | cost. Words to an expression.
    solve        forms add | times | divide | two | twoOver | both | paren | multi; neg (share of negative numbers, .4), frac (true: answers may be fractions)
-   inequality   forms one | two | flip | both | compound | abs | quadratic; as symbols | graph (compound: always graph; abs, quadratic: always symbols)
+   inequality   forms one | two | flip | flipOne (one step only) | both | compound | abs | quadratic; as symbols | graph (compound: always graph; abs, quadratic: always symbols)
    absSolve     forms plain | shift | lead. Type both answers.
    wrongLine    forms equation | inequality | expand | quadratic. One line does not follow from the line above; tap it.
    radical      forms perfect | between | simplify | add | times | rationalize
@@ -90,6 +90,8 @@
     one(p, R, f) { const a = some(R, -12, 12), x = some(R, -10, 10), op = R.pick(ops); return ineq(p, R, f, poly([1, a]), num(x + a), op, false, x, x + 2 * a, 'does-the-same-instead-of-the-opposite', [`x ${op} ${num(x + a)} ${signs(-a)} ${abs(a)}`], { a: 1, b: a }); },
     two(p, R, f) { const a = R.int(2, 9), b = some(R, -12, 12), x = some(R, -9, 9), op = R.pick(ops), c = a * x + b, k = (c + b) / a; if (!Number.isInteger(k)) return null; return ineq(p, R, f, poly([a, b]), num(c), op, false, x, k, 'does-the-same-instead-of-the-opposite', [`${a}x ${op} ${num(c - b)}`], { a, b }); },
     flip(p, R, f) { const a = -R.int(2, 9), b = R.next() < .3 ? 0 : some(R, -12, 12), x = some(R, -9, 9), op = R.pick(ops), c = a * x + b; return ineq(p, R, f, poly([a, b]), num(c), op, true, x, -x, 'takes-the-wrong-sign', (b ? [`${num(a)}x ${op} ${num(c - b)}`] : []), { a, b }); },
+    // One step only, such as −3x < 12: never a number added.
+    flipOne(p, R, f) { const a = -R.int(2, 9), x = some(R, -9, 9), op = R.pick(ops); return ineq(p, R, f, poly([a, 0]), num(a * x), op, true, x, -x, 'takes-the-wrong-sign', [], { a, b: 0 }); },
     both(p, R, f) { const a = some(R, -9, 9), c = some(R, -9, 9), b = some(R, -12, 12), x = some(R, -9, 9), op = R.pick(ops), d = (a - c) * x + b; if (abs(a - c) < 2 || !d || abs(d) > 60 || !(a + c)) return null; return ineq(p, R, f, poly([a, b]), poly([c, d]), op, a < c, x, -x, 'takes-the-wrong-sign', [`${poly([a - c, b])} ${op} ${num(d)}`, `${num(a - c)}x ${op} ${num(d - b)}`], { a, b, c, d }); },
     compound(p, R, f) { const s = some(R, -9, 9), lo = R.int(-7, 3), hi = lo + R.int(2, 5), u = R.pick(['<', '≤']), v = u === '<' ? '≤' : '<', open = (z) => z === '<', seg = (l, r, a, b) => ({ type: 'rays', min: lo - 3, max: hi + 3, mark: [lo, hi], parts: [{ from: lo, to: hi, openL: open(l), openR: open(r) }].concat([]).slice(0, a ? 1 : 0).concat(b ? [{ at: lo, open: open(l), dir: -1 }, { at: hi, open: open(r), dir: 1 }] : []) }), o = (l, r, inn, error) => ({ value: inn ? span(lo, hi, l, r) : apart(lo, hi, l, r === '<' ? '>' : '≥'), error, face: seg(l, r, inn, !inn) });
       return choose(R, 'inequality', f, {}, math(`${num(lo + s)} ${u} ${poly([1, s])} ${v} ${num(hi + s)}`), o(u, v, true, null), [o(v, u, true, 'mixes-up-open-and-closed-circle'), o(u, v, false, 'mixes-up-and-with-or'), o(v, u, false, 'mixes-up-and-with-or')], { steps: [`${num(lo + s)} ${signs(-s)} ${abs(s)} ${u} x ${v} ${num(hi + s)} ${signs(-s)} ${abs(s)}`, span(lo, hi, u, v)], layout: 'list lines', features: { s, lo, hi, u, v } }); },
@@ -97,7 +99,7 @@
     quadratic(p, R, f) { const a = R.int(-9, 8), b = R.int(a + 1, 9), inside = R.bool(), strict = R.bool(); if (!a || !b || a + b === 0) return null; return twoEnds(R, f, math(`${poly([1, -a - b, a * b])} ${inside ? (strict ? '<' : '≤') : strict ? '>' : '≥'} 0`), a, b, inside, strict, -b, -a, 'takes-the-wrong-sign', [`(${poly([1, -a])})(${poly([1, -b])}) ${inside ? (strict ? '<' : '≤') : strict ? '>' : '≥'} 0`], {}); },
   });
 
-  const SET = '-,/', absTask = (f, left, c, x, y, wrong, steps, features) => typed('absSolve', f, {}, math(`${left} = ${c}`), setOf(x, y), wrong, { judge: 'set', keys: SET, steps, features, say: { key: 'absSolve', vars: {} } });
+  const SET = '-,/', absTask = (f, left, c, x, y, wrong, steps, features) => typed('absSolve', f, {}, math(`${left} = ${num(c)}`), setOf(x, y), wrong, { judge: 'set', keys: SET, steps, features, say: { key: 'absSolve', vars: {} } });
   family('absSolve', {
     plain(p, R, f) { const c = R.int(2, 15), b = some(R, -9, 9), k = c + b; return absTask(f, `|x| ${signs(b)} ${abs(b)}`, k, [-c, 1], [c, 1], [[c, 'finds-one-answer-only'], [setOf(-k, k), 'stops-one-step-early']], [`|x| = ${c}`, `x = ${c}, x = −${c}`], { b, k }); },
     shift(p, R, f) { const a = some(R, -12, 12), c = R.int(1, 12), x = c - a, y = -c - a; if (!x || !y) return null; return absTask(f, `|${poly([1, a])}|`, c, [x, 1], [y, 1], [[x, 'finds-one-answer-only'], [setOf(x, -x), 'just-changes-the-sign-of-the-first-answer'], [setOf(c + a, a - c), 'does-the-same-instead-of-the-opposite']], [`${poly([1, a])} = ${c}, ${poly([1, a])} = −${c}`, `x = ${num(x)}, x = ${num(y)}`], { a, c }); },

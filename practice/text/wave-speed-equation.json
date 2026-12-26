@@ -1,0 +1,266 @@
+{
+ "title": "Waves and their speed",
+ "intro": "You are learning how frequency and wavelength give the speed. You calculate, draw and test claims.",
+ "errors": {
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Wavelength = speed ÷ frequency, and frequency = speed ÷ wavelength."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "forgets-the-seconds": {
+   "means": "You may have counted all the waves as one second’s.",
+   "next": "Divide by the seconds to get waves each second."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "divides-twice": {
+   "means": "You may have divided twice.",
+   "next": "Only the speed changed, so divide once."
+  },
+  "speeds-up-with-the-pitch": {
+   "means": "You may have let the high note run faster.",
+   "next": "The material sets the speed. Each wave is just shorter."
+  },
+  "slows-down-with-the-pitch": {
+   "means": "You may have let the high note run slower.",
+   "next": "The waves are shorter, not slower."
+  },
+  "leaves-out-the-length": {
+   "means": "You may have used the frequency as the speed.",
+   "next": "Speed takes both frequency and wavelength, so work it out first."
+  },
+  "wv-as-f": {
+   "means": "Something about the source or note may be named.",
+   "next": "Ask whether it is still the same material. Then the speed stays."
+  },
+  "wv-as-v": {
+   "means": "A border or new material may be named.",
+   "next": "Ask whether the wave really goes into another material."
+  },
+  "wv-as-n": {
+   "means": "Something about the wave does change.",
+   "next": "Ask whether it is only height, direction or place."
+  }
+ },
+ "tasks": {
+  "more-often-means-shorter": {
+   "title": "More often means shorter",
+   "about": "x is the frequency in hertz and y is the wavelength in meters. x times y is the speed of the wave in m/s. Type the number only."
+  },
+  "waves-each-second": {
+   "title": "Waves each second",
+   "about": "This checks that you can work out speed, frequency, wavelength or time. Some numbers for water and ropes are made up."
+  },
+  "what-changes-in-the-wave": {
+   "title": "What changes in the wave?",
+   "about": "This checks that you can tell whether the source or the material was changed."
+  },
+  "one-second-of-wave": {
+   "title": "One second of wave",
+   "materials": "paper, a ruler and a pencil; one strip of paper 12 cm long",
+   "setup": "The strip shows how far a wave runs in one second: 12 cm. So its speed is 12 cm/s.\nThe frequency: {f}.",
+   "say": "1. How many full waves must fit on the strip?\n2. Work out the length of one.\n3. Draw them. Going up, down and back to the middle makes one full wave.\n4. Check with the ruler: {l}.\n5. Check: frequency × wavelength = 12.\n6. Now take a rope in which waves run at 24 cm/s. How long is the strip, and how long is each wave?",
+   "watch": [
+    {
+     "see": "If you draw one hump as a full wave:",
+     "means": "A full wave is a crest and a trough.",
+     "next": "Mark the start and the point where all repeats."
+    },
+    {
+     "see": "If the product is not 12:",
+     "means": "The number of waves or the length is off.",
+     "next": "Count again from the first start."
+    },
+    {
+     "see": "If you say that more waves must each be shorter:",
+     "means": "That is the rule in a picture.",
+     "next": "Ask what 12 Hz would look like."
+    }
+   ],
+   "values": {
+    "1 Hz": "1 Hz",
+    "2 Hz": "2 Hz",
+    "3 Hz": "3 Hz",
+    "4 Hz": "4 Hz",
+    "6 Hz": "6 Hz",
+    "12 cm": "12 cm",
+    "6 cm": "6 cm",
+    "4 cm": "4 cm",
+    "3 cm": "3 cm",
+    "2 cm": "2 cm"
+   }
+  },
+  "mend-the-wave-claim": {
+   "title": "Mend the wave claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Who decides here: the source or the material?",
+   "watch": [
+    {
+     "see": "If you change all three at once:",
+     "means": "One of them is held fast.",
+     "next": "Ask first whether the material is the same. Then the speed is fixed."
+    },
+    {
+     "see": "If your two products agree:",
+     "means": "That is the proof.",
+     "next": "Find a third pair."
+    },
+    {
+     "see": "If you name source and material apart:",
+     "means": "Every wave problem opens with this.",
+     "next": "Try it with a tone that enters a wall."
+    }
+   ],
+   "values": {
+    "in air: 170 Hz × 2 m = 340 m/s, 680 Hz × 0.5 m = 340 m/s; at a concert high and low notes reach the last row together": "In air, 170 Hz × 2 m = 340 m/s and 680 Hz × 0.5 m = 340 m/s. At a concert high and low notes reach the last row together.",
+    "6 m/s stays: 2 Hz × 3 m, 3 Hz × 2 m; only the length shrinks": "6 m/s stays: 2 Hz × 3 m or 3 Hz × 2 m. Only the length shrinks.",
+    "the frequency stays; the wave gets longer: 1,480 / 740 = 2 m in water, 340 / 740 is about 0.46 m in air": "The frequency stays, and the wave gets longer. In water 1,480 ÷ 740 = 2 m. In air 340 ÷ 740 is about 0.46 m.",
+    "sound in air about 340 m/s, in water about 1,480 m/s; light about 300,000,000 m/s": "Sound runs about 340 m/s in air and 1,480 m/s in water. Light runs about 300,000,000 m/s.",
+    "louder means larger swings; 340 Hz has 340 / 340 = 1 m, soft or loud": "Louder means larger swings. At 340 Hz the wave is 340 ÷ 340 = 1 m, soft or loud.",
+    "High notes run faster than low ones.": "High notes run faster than low ones.",
+    "Shake the rope faster and the waves run away faster.": "Shake the rope faster and the waves run away faster.",
+    "A tone gets higher when it goes from air into water.": "A tone gets higher when it goes from air into water.",
+    "All waves run at the same speed.": "All waves run at the same speed.",
+    "A louder tone has a longer wave.": "A louder tone has a longer wave."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How fast do they run? Tap one. Then tap the check mark.",
+  "num.i1.why": "Frequency × wavelength: 2 × 3 = 6 m/s.",
+  "num.i2": "How fast do they run? Tap one. Then tap the check mark.",
+  "num.i2.why": "Frequency × wavelength: 5 × 0.4 = 2 m/s.",
+  "num.i3": "How fast do they run? Tap one. Then tap the check mark.",
+  "num.i3.why": "Frequency × wavelength: 3 × 1.5 = 4.5 m/s.",
+  "num.i4": "How fast do they run? Tap one. Then tap the check mark.",
+  "num.i4.why": "Frequency × wavelength: 4 × 0.5 = 2 m/s.",
+  "num.i5": "How long is one wave? Tap one. Then tap the check mark.",
+  "num.i5.why": "Wavelength = speed ÷ frequency: 340 ÷ 170 = 2 m.",
+  "num.i6": "How long is one wave? Tap one. Then tap the check mark.",
+  "num.i6.why": "Wavelength = speed ÷ frequency: 340 ÷ 680 = 0.5 m.",
+  "num.i7": "How long is one wave? Tap one. Then tap the check mark.",
+  "num.i7.why": "Wavelength = speed ÷ frequency: 340 ÷ 85 = 4 m.",
+  "num.i8": "How long is one wave? Tap one. Then tap the check mark.",
+  "num.i8.why": "Wavelength = speed ÷ frequency: 340 ÷ 34 = 10 m.",
+  "num.i9": "How large is the frequency? Tap one. Then tap the check mark.",
+  "num.i9.why": "Frequency = speed ÷ wavelength: 6 ÷ 2 = 3 Hz.",
+  "num.i10": "How large is the frequency? Tap one. Then tap the check mark.",
+  "num.i10.why": "Frequency = speed ÷ wavelength: 8 ÷ 0.5 = 16 Hz.",
+  "num.i11": "How large is the frequency? Tap one. Then tap the check mark.",
+  "num.i11.why": "Frequency = speed ÷ wavelength: 3 ÷ 1.5 = 2 Hz.",
+  "num.i12": "How large is the frequency? Tap one. Then tap the check mark.",
+  "num.i12.why": "Frequency = speed ÷ wavelength: 10 ÷ 4 = 2.5 Hz.",
+  "num.i13": "How fast do the waves run? Tap one. Then tap the check mark.",
+  "num.i13.why": "8 ÷ 4 = 2 waves each second; 2 × 3 = 6 m/s.",
+  "num.i14": "How fast do the waves run? Tap one. Then tap the check mark.",
+  "num.i14.why": "6 ÷ 12 = 0.5 waves each second; 0.5 × 8 = 4 m/s.",
+  "num.i15": "How fast do the waves run? Tap one. Then tap the check mark.",
+  "num.i15.why": "10 ÷ 5 = 2 waves each second; 2 × 6 = 12 m/s.",
+  "num.i16": "How fast do the waves run? Tap one. Then tap the check mark.",
+  "num.i16.why": "9 ÷ 6 = 1.5 waves each second; 1.5 × 4 = 6 m/s.",
+  "num.i17": "How long are the waves now? Tap one. Then tap the check mark.",
+  "num.i17.why": "The speed stays, so the waves get shorter: 60 ÷ 2 = 30 cm.",
+  "num.i18": "How long are the waves now? Tap one. Then tap the check mark.",
+  "num.i18.why": "The speed stays, so the waves get shorter: 90 ÷ 3 = 30 cm.",
+  "num.i19": "How long are the waves now? Tap one. Then tap the check mark.",
+  "num.i19.why": "The speed stays, so the waves get shorter: 80 ÷ 4 = 20 cm.",
+  "num.i20": "How long are the waves now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The speed stays, so the waves get shorter: 150 ÷ 5 = 30 cm.",
+  "num.i21": "How long are they there? Tap one. Then tap the check mark.",
+  "num.i21.why": "Just as many each second, but slower: 12 ÷ 2 = 6 m.",
+  "num.i22": "How long are they there? Tap one. Then tap the check mark.",
+  "num.i22.why": "Just as many each second, but slower: 9 ÷ 3 = 3 m.",
+  "num.i23": "How long are they there? Tap one. Then tap the check mark.",
+  "num.i23.why": "Just as many each second, but slower: 6 ÷ 4 = 1.5 m.",
+  "num.i24": "How long are they there? Tap one. Then tap the check mark.",
+  "num.i24.why": "Just as many each second, but slower: 4 ÷ 2 = 2 m.",
+  "num.i25": "How fast does the next note run? Tap one. Then tap the check mark.",
+  "num.i25.why": "The air sets the speed: still 340 m/s; only the waves are 2 times shorter.",
+  "num.i26": "How fast does the next note run? Tap one. Then tap the check mark.",
+  "num.i26.why": "The air sets the speed: still 343 m/s; only the waves are 3 times shorter.",
+  "num.i27": "How fast does the next note run? Tap one. Then tap the check mark.",
+  "num.i27.why": "The air sets the speed: still 331 m/s; only the waves are 4 times shorter.",
+  "num.i28": "How fast does the next note run? Tap one. Then tap the check mark.",
+  "num.i28.why": "The air sets the speed: still 350 m/s; only the waves are 2 times shorter.",
+  "num.i29": "How long does the wave need to get there? Tap one. Then tap the check mark.",
+  "num.i29.why": "Speed 2 × 1.5 = 3 m/s; time 30 ÷ 3 = 10 s.",
+  "num.i30": "How long does the wave need to get there? Tap one. Then tap the check mark.",
+  "num.i30.why": "Speed 4 × 0.5 = 2 m/s; time 24 ÷ 2 = 12 s.",
+  "num.i31": "How long does the wave need to get there? Tap one. Then tap the check mark.",
+  "num.i31.why": "Speed 5 × 0.8 = 4 m/s; time 20 ÷ 4 = 5 s.",
+  "num.i32": "How long does the wave need to get there? Tap one. Then tap the check mark.",
+  "num.i32.why": "Speed 3 × 3 = 9 m/s; time 45 ÷ 9 = 5 s.",
+  "wv.f": "Every item has its own reason.",
+  "wv.r1": "The source changes, and the rope stays the same.",
+  "wv.r2": "The air stays the same.",
+  "wv.r3": "The source shakes faster.",
+  "wv.r4": "The air stays the same.",
+  "wv.r5": "It is a higher note in the same air.",
+  "wv.r6": "The hum gets higher, because the source shakes more often in the same air.",
+  "wv.r7": "It is another frequency, still at the speed of light.",
+  "wv.r8": "There are fewer shakes each second in the same air.",
+  "wv.r9": "Half the frequency gives twice the wavelength.",
+  "wv.r10": "The source has changed.",
+  "wv.v": "Every item has its own reason.",
+  "wv.r11": "The material is new, and as many waves arrive each second.",
+  "wv.r12": "Light gets slower there.",
+  "wv.r13": "Waves run slower in shallow water.",
+  "wv.r14": "The material changes.",
+  "wv.r15": "Sound runs a bit slower in the cold.",
+  "wv.r16": "The shake runs slower in the heavy rope.",
+  "wv.r17": "Steel carries it faster.",
+  "wv.r18": "Light gets faster again.",
+  "wv.r19": "Sound runs much faster there.",
+  "wv.r20": "The wave runs slower in soil.",
+  "wv.n": "Every item has its own reason.",
+  "wv.r21": "Only the loudness changes.",
+  "wv.r22": "Only the height of the ripples changes.",
+  "wv.r23": "The air is the same, and only the direction changes.",
+  "wv.r24": "The waves are only turned back.",
+  "wv.r25": "Only the waves get higher.",
+  "wv.r26": "Only the height of the wave fades.",
+  "wv.r27": "The light stays in the air.",
+  "wv.r28": "There is less light of the same kind.",
+  "wv.r29": "The beat is the same, and the sound is stronger.",
+  "wv.r30": "The place is new, and the water is the same.",
+  "wv": "What changes about the wave? Tap one. Then tap the check mark."
+ }
+}

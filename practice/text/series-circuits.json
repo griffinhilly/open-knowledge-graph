@@ -1,0 +1,276 @@
+{
+ "title": "One loop",
+ "intro": "You are learning how one loop works. You work out ohms, current and shares, and predict what lamps do.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers and the sign in sight.",
+   "next": "Say the whole line aloud, with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "other-sum": {
+   "means": "One place in your sum may have gone wrong.",
+   "next": "Check with a round estimate."
+  },
+  "forgets-the-new-ten": {
+   "means": "You may have forgotten to carry a ten or a hundred.",
+   "next": "Add place by place once more."
+  },
+  "writes-both-digits": {
+   "means": "You may have written two digits in one place.",
+   "next": "A ten belongs one place to the left."
+  },
+  "takes-the-mean": {
+   "means": "You may have taken the middle of the two.",
+   "next": "In one loop the ohms add up."
+  },
+  "takes-the-rule-for-branches": {
+   "means": "You may have used the rule for branches.",
+   "next": "In one loop the current goes through both, so add the ohms."
+  },
+  "counts-one-part-only": {
+   "means": "You may have counted one part only.",
+   "next": "The current goes through every part."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the other part’s share.",
+   "next": "Say in words which part is asked for."
+  },
+  "gives-each-the-full-voltage": {
+   "means": "You may have given one part the full voltage.",
+   "next": "In one loop the shares add up to the battery."
+  },
+  "shares-the-voltage-equally": {
+   "means": "You may have shared the voltage equally.",
+   "next": "Only equal resistances get equal shares."
+  },
+  "uses-the-current-up": {
+   "means": "You may have used up current in the first part.",
+   "next": "Energy is handed over, but the same current comes back."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "thinks-the-battery-gives-a-fixed-current": {
+   "means": "You may have kept the current as it was.",
+   "next": "A battery keeps its voltage. Work out volts ÷ ohms anew."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "ser-as-o": {
+   "means": "Something taken out or broken can suggest that all go dark.",
+   "next": "Ask whether there is still an unbroken way round."
+  },
+  "ser-as-d": {
+   "means": "A change in one place can suggest dimmer lamps.",
+   "next": "Ask whether the current shrinks, stops or grows."
+  },
+  "ser-as-b": {
+   "means": "More going on can seem like more light.",
+   "next": "Ask whether the total ohms fall, or the volts rise."
+  }
+ },
+ "tasks": {
+  "ohms-in-a-row": {
+   "title": "Ohms in a row",
+   "about": "The first two numbers are two resistances in one loop, and the last is the total, all in ohms. Type the number that fills the gap."
+  },
+  "one-loop": {
+   "title": "One loop",
+   "about": "This checks that you can work out total resistance, current and shares of the voltage."
+  },
+  "what-do-the-lamps-do": {
+   "title": "What do the lamps do?",
+   "about": "This checks that you can predict what one change does to all the lamps of a loop."
+  },
+  "voltage-stairs": {
+   "title": "Voltage stairs",
+   "materials": "squared paper, a ruler and a pencil",
+   "setup": "Picture one loop with these parts, one after the other:\n{c}.",
+   "say": "1. Add the ohms first.\n2. Current: voltage ÷ total.\n3. For each step: current × its ohms.\n4. Draw stairs. Start as many squares high as the battery has volts. Go down one step for each part, as high as its share.\n5. Compare: {r}\n6. Do you land exactly on zero? Swap the order of the parts. What changes in the drawing, and what does not?",
+   "watch": [
+    {
+     "see": "If all your steps are equally high:",
+     "means": "Only equal resistances get equal shares.",
+     "next": "Compare 1 Ω with 4 Ω."
+    },
+    {
+     "see": "If you make the current smaller after each part:",
+     "means": "It is the height that goes down, not the flow.",
+     "next": "Write the same amperes on each step."
+    },
+    {
+     "see": "If you land on zero every time:",
+     "means": "The shares add up to the battery.",
+     "next": "Draw a loop with 24 V and four parts."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger.",
+   "values": {
+    "12 V; 2 Ω, 4 Ω": "12 V; 2 Ω and 4 Ω",
+    "9 V; 3 Ω, 3 Ω, 3 Ω": "9 V; 3 Ω, 3 Ω and 3 Ω",
+    "10 V; 1 Ω, 4 Ω": "10 V; 1 Ω and 4 Ω",
+    "6 V; 10 Ω, 20 Ω, 30 Ω": "6 V; 10 Ω, 20 Ω and 30 Ω",
+    "12 V; 4 Ω, 8 Ω, and a gap in the wire": "12 V; 4 Ω, 8 Ω and a gap in the wire",
+    "6 Ω, 2 A; steps of 4 V and 8 V": "6 Ω and 2 A, with steps of 4 V and 8 V.",
+    "9 Ω, 1 A; three steps of 3 V": "9 Ω and 1 A, with three steps of 3 V.",
+    "5 Ω, 2 A; steps of 2 V and 8 V": "5 Ω and 2 A, with steps of 2 V and 8 V.",
+    "60 Ω, 0.1 A; steps of 1 V, 2 V and 3 V": "60 Ω and 0.1 A, with steps of 1 V, 2 V and 3 V.",
+    "no current; no step at the resistors, all 12 V lie across the gap": "No current runs. There is no step at the resistors, and all 12 V lie across the gap."
+   }
+  },
+  "mend-the-loop-claim": {
+   "title": "Mend the loop claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. What do you hold fixed: the battery, the ohms or the current?",
+   "watch": [
+    {
+     "see": "If you think along the wire from lamp to lamp:",
+     "means": "The whole loop acts at once, like a bicycle chain.",
+     "next": "Stop a chain at one link, and ask which links stop."
+    },
+    {
+     "see": "If you mix up current and voltage:",
+     "means": "Current goes through a part, and voltage lies across it.",
+     "next": "Write amperes on the wire and volts over the part."
+    },
+    {
+     "see": "If you prove it with 6 V and 10 Ω:",
+     "means": "That is a clean case.",
+     "next": "Invent a loop in which one part gets nearly all the volts."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger.",
+   "values": {
+    "equal lamps are equally bright: the same amperes run through both": "Equal lamps are equally bright, since the same current runs through both.",
+    "12 V with 2 Ω and 4 Ω: 4 V and 8 V, together 12 V": "12 V with 2 Ω and 4 Ω gives 4 V and 8 V, together 12 V.",
+    "6 V: one lamp of 10 Ω 0.6 A, two 6 / 20 = 0.3 A": "At 6 V, one lamp of 10 Ω gets 0.6 A. Two get 6 ÷ 20 = 0.3 A.",
+    "it works just as well behind it: one loop, one current": "It works just as well behind it: one loop has one current.",
+    "the only path is broken: all are dark": "The only path is broken, so all are dark.",
+    "The first lamp uses up most of the current, so the second is dimmer.": "The first lamp uses up most of the current, so the second is dimmer.",
+    "Each part gets the full voltage of the battery.": "Each part gets the full voltage of the battery.",
+    "More lamps in the loop draw more current.": "More lamps in the loop draw more current.",
+    "The resistor must stand before the lamp to protect it.": "The resistor must stand before the lamp to protect it.",
+    "If one lamp burns out, the others get its share and shine brighter.": "If one lamp burns out, the others get its share and shine brighter."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i1.why": "One after the other the ohms add up: 6 + 3 = 9 Ω.",
+  "num.i2": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i2.why": "One after the other the ohms add up: 20 + 30 = 50 Ω.",
+  "num.i3": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i3.why": "One after the other the ohms add up: 4 + 12 = 16 Ω.",
+  "num.i4": "How large is the total resistance? Tap one. Then tap the check mark.",
+  "num.i4.why": "One after the other the ohms add up: 10 + 15 = 25 Ω.",
+  "num.i5": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 + 4 = 6 Ω; 12 ÷ 6 = 2 A.",
+  "num.i6": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i6.why": "10 + 20 = 30 Ω; 6 ÷ 30 = 0.2 A.",
+  "num.i7": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i7.why": "6 + 12 = 18 Ω; 9 ÷ 18 = 0.5 A.",
+  "num.i8": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i8.why": "5 + 3 = 8 Ω; 24 ÷ 8 = 3 A.",
+  "num.i9": "How large is its share of the voltage? Tap one. Then tap the check mark.",
+  "num.i9.why": "Current: 12 ÷ 6 = 2 A; 2 × 4 = 8 V.",
+  "num.i10": "How large is its share of the voltage? Tap one. Then tap the check mark.",
+  "num.i10.why": "Current: 10 ÷ 10 = 1 A; 1 × 8 = 8 V.",
+  "num.i11": "How large is its share of the voltage? Tap one. Then tap the check mark.",
+  "num.i11.why": "Current: 9 ÷ 3 = 3 A; 3 × 2 = 6 V.",
+  "num.i12": "How large is its share of the voltage? Tap one. Then tap the check mark.",
+  "num.i12.why": "Current: 20 ÷ 5 = 4 A; 4 × 1 = 4 V.",
+  "num.i13": "How much flows back into the battery? Tap one. Then tap the check mark.",
+  "num.i13.why": "One path, one current: 0.6 A before the lamp, between the two and after the motor.",
+  "num.i14": "How much flows back into the battery? Tap one. Then tap the check mark.",
+  "num.i14.why": "One path, one current: 2 A before the lamp, between the two and after the motor.",
+  "num.i15": "How much flows back into the battery? Tap one. Then tap the check mark.",
+  "num.i15.why": "One path, one current: 0.3 A before the lamp, between the two and after the motor.",
+  "num.i16": "How much flows back into the battery? Tap one. Then tap the check mark.",
+  "num.i16.why": "One path, one current: 1.2 A before the lamp, between the two and after the motor.",
+  "num.i17": "How much does the second part take? Tap one. Then tap the check mark.",
+  "num.i17.why": "The shares add up to 12: 12 − 4 = 8 V.",
+  "num.i18": "How much does the second part take? Tap one. Then tap the check mark.",
+  "num.i18.why": "The shares add up to 9: 9 − 2.5 = 6.5 V.",
+  "num.i19": "How much does the second part take? Tap one. Then tap the check mark.",
+  "num.i19.why": "The shares add up to 6: 6 − 1.5 = 4.5 V.",
+  "num.i20": "How much does the second part take? Tap one. Then tap the check mark.",
+  "num.i20.why": "The shares add up to 24: 24 − 10 = 14 V.",
+  "num.i21": "How much voltage does each lamp get? Tap one. Then tap the check mark.",
+  "num.i21.why": "Equal parts, equal shares: 12 ÷ 3 = 4 V.",
+  "num.i22": "How much voltage does each lamp get? Tap one. Then tap the check mark.",
+  "num.i22.why": "Equal parts, equal shares: 24 ÷ 8 = 3 V.",
+  "num.i23": "How much voltage does each lamp get? Tap one. Then tap the check mark.",
+  "num.i23.why": "Equal parts, equal shares: 6 ÷ 4 = 1.5 V.",
+  "num.i24": "How much voltage does each lamp get? Tap one. Then tap the check mark.",
+  "num.i24.why": "Equal parts, equal shares: 120 ÷ 40 = 3 V.",
+  "num.i25": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i25.why": "2 times the ohms: 0.6 ÷ 2 = 0.3 A.",
+  "num.i26": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i26.why": "3 times the ohms: 0.9 ÷ 3 = 0.3 A.",
+  "num.i27": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i27.why": "4 times the ohms: 2 ÷ 4 = 0.5 A.",
+  "num.i28": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i28.why": "2 times the ohms: 0.5 ÷ 2 = 0.25 A.",
+  "num.i29": "How many ohms does the other part have? Tap one. Then tap the check mark.",
+  "num.i29.why": "All together: 12 ÷ 2 = 6 Ω; 6 − 4 = 2 Ω.",
+  "num.i30": "How many ohms does the other part have? Tap one. Then tap the check mark.",
+  "num.i30.why": "All together: 6 ÷ 0.2 = 30 Ω; 30 − 10 = 20 Ω.",
+  "num.i31": "How many ohms does the other part have? Tap one. Then tap the check mark.",
+  "num.i31.why": "All together: 24 ÷ 3 = 8 Ω; 8 − 5 = 3 Ω.",
+  "num.i32": "How many ohms does the other part have? Tap one. Then tap the check mark.",
+  "num.i32.why": "All together: 10 ÷ 0.5 = 20 Ω; 20 − 12 = 8 Ω.",
+  "ser.o": "Every item has its own reason.",
+  "ser.r1": "There is a gap in the only path.",
+  "ser.r2": "It does not matter where the gap is.",
+  "ser.r3": "An empty holder leaves a gap.",
+  "ser.r4": "The loop is open.",
+  "ser.r5": "There is no way round any more.",
+  "ser.r6": "Paper does not conduct.",
+  "ser.r7": "Cotton does not conduct.",
+  "ser.r8": "Even a tiny gap is enough.",
+  "ser.r9": "There is no push and no closed way.",
+  "ser.r10": "Plastic does not conduct.",
+  "ser.d": "Every item has its own reason.",
+  "ser.r11": "More resistance means a smaller current.",
+  "ser.r12": "Less push means a smaller current.",
+  "ser.r13": "It counts for all, wherever it sits.",
+  "ser.r14": "The push is smaller and the ohms are the same.",
+  "ser.r15": "The current is smaller for every lamp.",
+  "ser.r16": "The total resistance is larger.",
+  "ser.r17": "Long, thin wire adds resistance of its own.",
+  "ser.r18": "The rust adds a few ohms.",
+  "ser.r19": "The motor is one more obstacle in the only path.",
+  "ser.r20": "More ohms mean less current.",
+  "ser.b": "Every item has its own reason.",
+  "ser.r21": "Less resistance means a larger current.",
+  "ser.r22": "More push means a larger current.",
+  "ser.r23": "The total resistance is smaller.",
+  "ser.r24": "The current is larger for every lamp.",
+  "ser.r25": "A few ohms are gone.",
+  "ser.r26": "Short, thick wires have less resistance.",
+  "ser.r27": "There are more volts again.",
+  "ser.r28": "There is one obstacle less.",
+  "ser.r29": "Each lamp gets a larger share of the volts.",
+  "ser.r30": "A smaller total lets a larger current through all.",
+  "ser": "Equal lamps in one loop with a battery: what do the lamps do? Tap one. Then tap the check mark."
+ }
+}

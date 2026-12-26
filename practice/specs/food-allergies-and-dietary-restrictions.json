@@ -1,0 +1,872 @@
+{
+ "topic": "food-allergies-and-dietary-restrictions",
+ "learner": "self",
+ "understand": {
+  "idea": "people leave out foods for different reasons: an allergy, another illness or trouble with digestion, or their faith or belief; each reason needs something different from the others",
+  "al": "allergy: the immune system reacts to a protein in food; a trace can be enough; it can become dangerous within minutes",
+  "nine": "nine major allergens in the US: milk, eggs, fish, shellfish such as shrimp, tree nuts, peanuts, wheat, soybeans, sesame",
+  "ce": "celiac disease: gluten damages the small intestine; no allergy, and still each trace counts; lactose intolerance: milk sugar is digested badly; unpleasant, not an allergy",
+  "faith": "faith and belief: halal, kosher, Jain, vegetarian, vegan; rules that deserve the same respect",
+  "now": "signs of a severe reaction: a grown-up, epinephrine at once, then 911",
+  "no": "nobody tests an allergy, and nobody is teased with food"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "tells allergy, other illness or intolerance, and choice by faith or belief apart"
+  },
+  "do_": {
+   "claim": "transfer",
+   "does": "says what to do or say at the table, on a label and in an emergency"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "writes a page for the fridge"
+  },
+  "ask_": {
+   "claim": "explain",
+   "does": "asks in a way that does justice to the other person"
+  }
+ },
+ "errors": {
+  "reason-as-a": {
+   "looks": "chose “allergy” where it does not fit",
+   "suggests": "it is about health, or the rule is strict",
+   "next": "does it say that the immune system reacts to this food, with hives, swelling or hard breathing?"
+  },
+  "reason-as-d": {
+   "looks": "chose “illness or digestion” where it does not fit",
+   "suggests": "the body is mentioned",
+   "next": "swelling and hard breathing point to an allergy; a decision or a commandment to belief"
+  },
+  "reason-as-f": {
+   "looks": "chose “faith or belief” where it does not fit",
+   "suggests": "the person has decided to leave it out",
+   "next": "would it do them harm if they ate it? then it is not a matter of belief"
+  },
+  "table-late": {
+   "looks": "waits or tries it out",
+   "suggests": "one does not want to make a fuss",
+   "next": "with an allergy minutes count, and nobody finds out by tasting"
+  },
+  "table-off": {
+   "looks": "picked something that sounds helpful and is not",
+   "suggests": "one has heard it somewhere",
+   "next": "ask: does it stop the reaction, or respect the person’s rule?"
+  }
+ },
+ "jobs": {
+  "counterexample": "milk left out for three different reasons, in the first game",
+  "find the error": "false sayings about traces and pills in the second game",
+  "new use": "card a-page-for-the-fridge"
+ },
+ "left_out": {
+  "triggers and how the body reacts": "allergies",
+  "how a package is read": "reading-food-labels",
+  "planning and cooking": "cooking-for-dietary-restrictions"
+ },
+ "sources": [
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies (US Food and Drug Administration, opened)",
+  "https://www.foodallergy.org/resources/avoiding-cross-contact (FARE, opened)",
+  "https://www.foodallergy.org/resources/recognizing-and-treating-reaction-symptoms and https://www.foodallergy.org/resources/anaphylaxis (FARE, opened)",
+  "https://www.cdc.gov/school-health-conditions/food-allergies/index.html (opened)",
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition (US National Institutes of Health, opened)",
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts (US National Institutes of Health, opened)",
+  "https://oukosher.org/the-kosher-primer/ (Orthodox Union, opened)",
+  "https://en.wikipedia.org/wiki/Islamic_dietary_laws (opened)",
+  "https://en.wikipedia.org/wiki/Jain_vegetarianism (opened)",
+  "practice/SAFETY-FACTS.md, row Severe allergic reaction",
+  "all persons are invented"
+ ],
+ "lines": {
+  "reason": "Why does this person leave out a food? Tap one. Then tap the check mark.",
+  "reason.w1": "Swelling and hard breathing minutes after eating are signs of an allergy.",
+  "reason.w2": "The immune system takes the egg for an enemy.",
+  "reason.w3": "It is the protein in milk that his body reacts to.",
+  "reason.w4": "A tight throat is a warning sign of a severe reaction.",
+  "reason.w5": "A severe reaction to a trace: that is an allergy.",
+  "reason.w6": "Sesame is one of the nine major allergens.",
+  "reason.w7": "An allergy can begin later in life as well.",
+  "reason.w8": "Wheezing within minutes, from wheat only: a wheat allergy.",
+  "reason.w9": "A swelling tongue is a sign of danger.",
+  "reason.w10": "Two, because one dose is sometimes not enough.",
+  "reason.w11": "That is a lasting illness of its own, and no allergy.",
+  "reason.w12": "She digests milk sugar badly. With an allergy half a glass could be dangerous.",
+  "reason.w13": "The illness sets the rule.",
+  "reason.w14": "The reason is the medicine.",
+  "reason.w15": "It is so common that one can hardly call it an illness. An allergy it is not.",
+  "reason.w16": "All three contain gluten: celiac disease.",
+  "reason.w17": "It is a rare illness of the metabolism.",
+  "reason.w18": "A short time, because his stomach is still weak.",
+  "reason.w19": "An illness that has to do with sugar in the blood.",
+  "reason.w20": "Unpleasant for the digestion, but no danger.",
+  "reason.w21": "A commandment of his faith.",
+  "reason.w22": "So the rules of kosher food ask for it.",
+  "reason.w23": "Jains want to harm living things as little as possible.",
+  "reason.w24": "That is his belief about what is right.",
+  "reason.w25": "It is the fast of Ramadan.",
+  "reason.w26": "She has a reason that has to do with the Earth.",
+  "reason.w27": "A custom of their church.",
+  "reason.w28": "For kosher food both are needed. It is about the commandment, not about taste.",
+  "reason.w29": "A belief that many vegans share.",
+  "reason.w30": "She draws the line where her belief draws it.",
+  "reason.a": "An allergy: the immune system reacts to the food.",
+  "reason.d": "Another illness, or trouble with digestion.",
+  "reason.f": "Their faith or their belief about what is right.",
+  "table.i1": "What happens now? Tap one. Then tap the check mark.",
+  "table.i1.why": "Shout for a grown-up. That person, Mo himself or somebody trained uses it at once. Then 911: you call if no grown-up is near. He lies down, or sits if breathing is hard.",
+  "table.i2": "What comes next? Tap one. Then tap the check mark.",
+  "table.i2.why": "911 is called, also when she feels fine. The reaction can come back hours later, in up to one of five people.",
+  "table.i3": "What now? Tap one. Then tap the check mark.",
+  "table.i3.why": "He stays lying or sitting. Standing up and walking can make it worse.",
+  "table.i4": "What do you do? Tap one. Then tap the check mark.",
+  "table.i4.why": "Shout for a grown-up. That person, Eva or somebody trained uses it at once. An old one is better than none, says FARE. Then 911.",
+  "table.i5": "What is that? Tap one. Then tap the check mark.",
+  "table.i5.why": "Get Theo away from the peanut and tell an adult now. It can put Theo’s life in danger. It is a form of bullying, and it has to stop.",
+  "table.i6": "What can Rosa say? Tap one. Then tap the check mark.",
+  "table.i6.why": "Such tests are done by doctors, with help beside them.",
+  "table.i7": "What is true? Tap one. Then tap the check mark.",
+  "table.i7.why": "Traces count, also when Ben feels nothing.",
+  "table.i8": "What does she do? Tap one. Then tap the check mark.",
+  "table.i8.why": "“May contain” is a warning, and she takes it seriously.",
+  "table.i9": "What does that tell someone with a peanut allergy? Tap one. Then tap the check mark.",
+  "table.i9.why": "In the US this note is voluntary. A grown-up can ask the maker.",
+  "table.i10": "Whom does that concern? Tap one. Then tap the check mark.",
+  "table.i10.why": "Whey is made from milk. US law says that the source has to be named.",
+  "table.i11": "What could you do? Tap one. Then tap the check mark.",
+  "table.i11.why": "Whether it counts is for Omar to say. Company helps.",
+  "table.i12": "What is a good answer? Tap one. Then tap the check mark.",
+  "table.i12.why": "“Not for me” is enough. She may give her reason, and need not.",
+  "table.i13": "What is missing in this thought? Tap one. Then tap the check mark.",
+  "table.i13.why": "Kosher is about more than pork. A seal shows that it was watched.",
+  "table.i14": "Why may that bother Al? Tap one. Then tap the check mark.",
+  "table.i14.why": "If all say “allergic” and mean “I do not like it,” nobody will listen to Al.",
+  "table.i15": "What is right? Tap one. Then tap the check mark.",
+  "table.i15.why": "The emergency plan says what to do. The injector is kept close. With the first signs of a severe reaction: epinephrine, then 911.",
+  "table.i16": "What does that mean in the US? Tap one. Then tap the check mark.",
+  "table.i16.why": "It is a limit set by law. About how healthy it is, it says nothing.",
+  "table.i17": "What is true? Tap one. Then tap the check mark.",
+  "table.i17.why": "She may get a stomachache. How much she can take, she knows herself.",
+  "table.i18": "What is wrong with that? Tap one. Then tap the check mark.",
+  "table.i18.why": "The CDC says that reactions can differ from one time to the next.",
+  "table.i19": "What do you do? Tap one. Then tap the check mark.",
+  "table.i19.why": "It is his to tell. But an adult at school has to know, for his safety.",
+  "table.i20": "What does she do? Tap one. Then tap the check mark.",
+  "table.i20.why": "What is sold unpacked often has no list. Traces from the next tray are possible. If nobody can say for certain, she leaves it.",
+  "table.i21": "What is true? Tap one. Then tap the check mark.",
+  "table.i21.why": "Who suspects the illness gets tested first. Without gluten beforehand, the test may not show it.",
+  "table.i22": "What could he say? Tap one. Then tap the check mark.",
+  "table.i22.why": "He stands by his belief without looking down on hers.",
+  "table.i23": "What is a good plan? Tap one. Then tap the check mark.",
+  "table.i23.why": "Then there can be something for everybody. In the US about 1 in 13 children has a food allergy.",
+  "table.i24": "What is that? Tap one. Then tap the check mark.",
+  "table.i24.why": "Several signs at once, soon after eating, are an alarm. Shout for a grown-up. Epinephrine at once if it is there, then 911. If no grown-up is near, call 911 yourself.",
+  "table.i25": "Why with soap? Tap one. Then tap the check mark.",
+  "table.i25.why": "Sanitizer kills germs. An allergen has to be washed off.",
+  "table.i26": "What do you say? Tap one. Then tap the check mark.",
+  "table.i26.why": "Asking is how he stays safe.",
+  "table.i27": "What could you answer? Tap one. Then tap the check mark.",
+  "table.i27.why": "One need not share a custom to respect it.",
+  "table.i28": "What comes first? Tap one. Then tap the check mark.",
+  "table.i28.why": "Epinephrine first, then 911 without delay. If you find none, call 911 at once. On the phone they tell you what to do. She stays lying down.",
+  "table.i29": "What is this line for? Tap one. Then tap the check mark.",
+  "table.i29.why": "In the US nine allergens have to be named: in the list or in such a line.",
+  "table.i30": "What do you answer? Tap one. Then tap the check mark.",
+  "table.i30.why": "The way home can take longer than one has."
+ },
+ "tasks": [
+  {
+   "id": "why-does-somebody-leave-it-out",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "a": "an allergy: the immune system reacts to the food",
+     "d": "another illness, or trouble with digestion",
+     "f": "their faith or their belief about what is right"
+    },
+    "items": [
+     {
+      "t": "After one cashew Mo’s lips swelled up, and he could hardly breathe. Since then he has carried epinephrine.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rosa gets hives from egg. Her doctor has found out that her immune system reacts to it.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A drop of milk on Theo’s skin leaves red bumps. He must not drink it either.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Shrimp made Ada’s throat tight. The hospital gave her an emergency plan.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Kofi’s class is free of peanuts, because his body once had a severe reaction to a trace.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Eva reads each label for sesame. One bite of a sesame roll made her voice hoarse and her face swell.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Al was tested by a doctor: his immune system reacts to fish, though he had always liked it.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Nora must not have wheat. It makes her wheeze within minutes. Rye does her no harm.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Jun’s grandmother cannot have soy. Her tongue swells from it.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Since a reaction to walnuts Lin has not flown without her two injectors.",
+      "g": "a",
+      "e": {
+       "d": "reason-as-d",
+       "f": "reason-as-f"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Ben has celiac disease. Gluten damages his small intestine, even when he feels nothing.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Milk gives Tess a bloated stomach. Half a glass with a meal does her no harm.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Uncle Raj has sick kidneys. His doctor has told him which foods to leave out for now.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Pia takes a medicine that does not go with grapefruit. So it stays on the shelf.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "About two thirds of all people digest milk sugar less well once they are no longer small. Sam is one of them.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "For Kim rye, barley and wheat are all forbidden, for life. Her intestine heals only without them.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Dan’s sister cannot break down one part of protein. She has had a special diet since birth.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "After the stomach flu, Leo gets rice and bananas for two days, and no cream.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Ina’s father has diabetes. He plans with his doctor what he eats and when.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Beans give Max terrible gas. On school days he leaves them out.",
+      "g": "d",
+      "e": {
+       "a": "reason-as-a",
+       "f": "reason-as-f"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ali eats no pork and drinks no alcohol. So it is written in the Quran.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Noa leaves the cheese off her burger. Her home has two sets of dishes, one for meat and one for milk.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Meena eats no potatoes and no onions. Whoever pulls them up kills the whole plant.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Lou has eaten nothing from animals for a year. He does not want any animal to be kept for him.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Between dawn and sunset Omar neither eats nor drinks. In the evening the whole family sits down together.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Edda leaves out meat because it takes so much land to produce. Cheese she eats.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Finn’s family eats fish on Fridays and no meat. His great-grandparents did so too.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Ruth would like the shrimp, she says. She does not eat it, for it has neither fins nor scales.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Jo stopped eating honey because it belongs to the bees.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Mia’s aunt drinks milk but eats no eggs and no meat. A living being could have come from the egg.",
+      "g": "f",
+      "e": {
+       "a": "reason-as-a",
+       "d": "reason-as-d"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-you-do-or-say",
+   "can": "do_",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "table",
+    "items": [
+     {
+      "id": "i1",
+      "show": "At a party Mo’s lips swell after a cookie. His voice gets hoarse. His injector is in his bag.",
+      "a": "epinephrine at once, then call 911",
+      "no": {
+       "a glass of water and a rest in a quiet room": "table-late",
+       "an allergy pill, and wait a while": "table-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ada has used her epinephrine and feels fine again.",
+      "a": "to the hospital all the same",
+      "no": {
+       "back to the party for the cake": "table-late",
+       "an allergy pill, to be on the safe side": "table-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Kofi has had epinephrine. Five minutes later he still can hardly breathe. 911 has been called.",
+      "a": "the second dose, if there is one",
+      "no": {
+       "wait for ten more minutes": "table-late",
+       "walk up and down with him in the fresh air": "table-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Only an epinephrine pen that ran out last month is there. Eva’s throat is getting tight.",
+      "a": "use it, and call 911",
+      "no": {
+       "do not use it, it is too old": "table-late",
+       "look for a pharmacy that has a new one": "table-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I do not believe in your allergy,” says a boy, and he holds a peanut under Theo’s nose.",
+      "a": "dangerous; get an adult now",
+      "no": {
+       "a joke that one has to be able to take": "table-off",
+       "a test that shows if it is true": "table-late"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Just try a little. Then we will know if you still have it,” says an aunt to Rosa.",
+      "a": "“No. Only my doctor tests that.”",
+      "no": {
+       "“All right, a very small piece.”": "table-late",
+       "“All right, if it has been baked.”": "table-off"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ben has celiac disease. His host says, “I took the bread out of the soup. Now you can eat it.”",
+      "a": "gluten has stayed in the soup",
+      "no": {
+       "it is all right, if he eats slowly": "table-late",
+       "the soup only has to be boiled up again": "table-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lin sees on a package: “Contains: milk, soy.” She is allergic to tree nuts. On the back it says “may contain almonds.”",
+      "a": "leave it on the shelf",
+      "no": {
+       "eat one and see what happens": "table-late",
+       "wash off the chocolate with water": "table-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "There is no “may contain peanuts” on the chocolate.",
+      "a": "nothing for certain",
+      "no": {
+       "that there are no traces in it": "table-off",
+       "that one piece will do no harm": "table-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On a list one reads “whey (milk).”",
+      "a": "those with a milk allergy",
+      "no": {
+       "those with a wheat allergy": "table-off",
+       "nobody, as whey is something else": "table-late"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Omar is fasting. In the lunchroom a boy waves a sandwich in front of him.",
+      "a": "sit with Omar and talk of something else",
+      "no": {
+       "see how long Omar can stand it": "table-late",
+       "tell Omar that one bite does not count": "table-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Meena does not eat your potato salad. She says, “Thank you, not for me.”",
+      "a": "“All right. What would you like?”",
+      "no": {
+       "“But I made it only for you!”": "table-off",
+       "“Take it, and leave some on the plate.”": "table-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A guest who keeps kosher is offered a sausage “of beef, and quite without pork.”",
+      "a": "how it was slaughtered and made",
+      "no": {
+       "how thick the sausage is": "table-off",
+       "nothing, he can try it": "table-late"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your friend says, “I am allergic to school food!” and laughs. Next to him sits Al, who carries an injector.",
+      "a": "It makes the word sound harmless",
+      "no": {
+       "It gives away his illness": "table-off",
+       "It does not, one laughs about it": "table-late"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Pia has eaten something with egg by mistake. She has an egg allergy and feels nothing so far.",
+      "a": "tell an adult now, and stay with her",
+      "no": {
+       "wait at home for the first signs": "table-late",
+       "make her drink a lot of milk": "table-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A label says “gluten-free.”",
+      "a": "less than 20 parts of gluten in a million",
+      "no": {
+       "the food is good for everyone’s health": "table-off",
+       "one may try if one can stand it": "table-late"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tess digests milk sugar badly. Someone says, “So one drop of milk could kill her.”",
+      "a": "That would be about an allergy, not about her",
+      "no": {
+       "Yes, so one has to call 911 right away": "table-off",
+       "It can be tried out with a whole jug": "table-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“My cousin had only hives the last time. So it will be hives again.”",
+      "a": "The next reaction can be much worse",
+      "no": {
+       "Hives are always the worst of all": "table-off",
+       "One can wait until it has got worse": "table-late"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A new boy tells you that he has a nut allergy, and asks you not to tell everybody.",
+      "a": "see that a teacher knows, and tell him so",
+      "no": {
+       "tell the class, so that all look out": "table-off",
+       "keep it to yourself, whatever happens": "table-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "At the bakery the bread has no list. Eva is allergic to sesame.",
+      "a": "ask, with an adult",
+      "no": {
+       "take the one on which there is no sesame to be seen": "table-off",
+       "scrape the crust off and try the inside": "table-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A video says, “Everybody should live without gluten. It cures all.”",
+      "a": "Those who have celiac disease need it",
+      "no": {
+       "Whoever feels tired has celiac disease": "table-off",
+       "One should start at once and see a doctor later": "table-late"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Lou is vegan. At his grandmother’s there is meat on the table. She is hurt.",
+      "a": "“I love it here. May I bring a dish?”",
+      "no": {
+       "“Whoever eats meat is a bad person.”": "table-off",
+       "“I will eat it and say nothing.”": "table-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A teacher wants to celebrate with cake. Three children in the class have allergies.",
+      "a": "ask the families before anything is bought",
+      "no": {
+       "have cake, and let the three watch": "table-off",
+       "let each of them decide in front of the cake": "table-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Hives all over the body, vomiting, and Nora gets dizzy, ten minutes after lunch.",
+      "a": "a severe reaction: epinephrine, 911",
+      "no": {
+       "a stomach bug that has to be slept off": "table-late",
+       "too much sun: she needs a cool cloth": "table-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Raj’s mother says, “I use separate boards, and I wash my hands with soap before I touch your food.”",
+      "a": "sanitizer leaves the allergen on the skin",
+      "no": {
+       "soap smells better than sanitizer": "table-off",
+       "it does not matter which of them it is": "table-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“He only wants attention,” someone says about Theo, who asks what is in the soup.",
+      "a": "“He needs to know. I will ask with him.”",
+      "no": {
+       "“Yes, let him wait for his answer.”": "table-late",
+       "“He can pick out what he does not like.”": "table-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Max was at a friend’s. He says that the friend’s family “has to” pray before eating and that this is silly.",
+      "a": "“It means something to them.”",
+      "no": {
+       "“Then do not go there any more.”": "table-off",
+       "“Laugh along, then they will stop.”": "table-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A girl passes out after eating shrimp. She is alone with you.",
+      "a": "her epinephrine if it is there, then 911 at once",
+      "no": {
+       "look for her parents’ number in her phone": "table-late",
+       "put a wet towel on her face and wait": "table-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You read, “Contains wheat, milk, and soy.”",
+      "a": "to name the major allergens in it",
+      "no": {
+       "to show how good the food tastes": "table-off",
+       "to say that traces are harmless": "table-late"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Dan says, “I have had my injector for years and never needed it. I will leave it at home.”",
+      "a": "“Take it. It only helps if it is there.”",
+      "no": {
+       "“Good, you must be cured by now.”": "table-off",
+       "“We can fetch it if you need it.”": "table-late"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-page-for-the-fridge",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mo, 13, has a severe allergy to cashews and pistachios and comes to your home on Saturdays",
+      "w": "his parents, his doctor’s plan, where his two injectors are"
+     },
+     {
+      "p": "Eva, 12, is allergic to sesame and is coming on the class trip",
+      "w": "the teacher, the kitchen of the hostel, Eva herself"
+     },
+     {
+      "p": "Theo, 14, has a milk allergy and plays on your team",
+      "w": "the coach, the parents who bring snacks, Theo himself"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented guest: {p}",
+   "ask": "write at the top in large letters which food it is, and under which names it may be on a label | write the signs: swelling of lips, face, tongue or throat, tight throat, hoarse voice, hard breathing, faint or dizzy | write the steps in order: grown-up, epinephrine at once, 911, lie down or sit up, a second dose after 5 minutes if it is no better, to the hospital | who has to be asked, and what? {w} | write the address of the place, so that one can read it out on the phone | read it aloud: is it done in twenty seconds?",
+   "watch": [
+    {
+     "see": "allergy pills are at the top of your page",
+     "means": "they never replace epinephrine",
+     "next": "cross them out"
+    },
+    {
+     "see": "your page says “wait and see”",
+     "means": "waiting is the dangerous part",
+     "next": "put “at once” in its place"
+    },
+    {
+     "see": "it is for a real friend",
+     "means": "then it needs their own plan from the doctor",
+     "next": "show it to their parents and to a grown-up in your home"
+    },
+    {
+     "see": "somebody has eaten something, and their lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy",
+     "means": "it may be a severe allergic reaction; it can get worse within minutes",
+     "next": "tell a grown-up at once | epinephrine at once if it is there, by the person, a grown-up or someone trained; an old one is better than none | then 911 at once; no grown-up near: call 911 yourself | lie down, or sit up if breathing is hard; do not stand or walk, even when better | no better after 5 minutes: a second dose, if there is one | to the hospital even when better; allergy pills never replace epinephrine"
+    }
+   ],
+   "safety": "paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little | a guest with an allergy or celiac disease: plan it with the guest and a grown-up; a grown-up reads each label too, every time | a reaction (swelling, tight throat, hoarse voice, hard breathing, faint): grown-up at once, epinephrine at once if it is there, then 911; no grown-up near: call 911 yourself | nobody has to say why they do not eat something"
+  },
+  {
+   "id": "a-question-that-fits",
+   "can": "ask_",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "At a class party Meena puts the samosa with potato back.",
+      "b": "somebody makes a joke about it in front of all",
+      "k": "“Is there something here that you like?” quietly and not in front of all; she may give a reason and need not",
+      "e": "Jains avoid harming living things; strict ones leave out root vegetables too"
+     },
+     {
+      "s": "Omar is fasting, and sports are on the schedule at noon.",
+      "b": "somebody says in front of the group that he should just drink",
+      "k": "“What would help you today?” and to the teacher: can he do something quieter?",
+      "e": "in Ramadan many Muslims neither eat nor drink from dawn to sunset; the sick and children are exempt"
+     },
+     {
+      "s": "Noa brings her own food to the birthday party.",
+      "b": "the host is offended and says so loudly",
+      "k": "“Lovely that you are here. Do you need anything, a plate, a clean knife?”",
+      "e": "kosher food depends on ingredients, on how it was made, and on the dishes too"
+     },
+     {
+      "s": "Ben has celiac disease and asks for the third time what is in the sauce.",
+      "b": "somebody rolls their eyes",
+      "k": "“I will get the bottle, then we can read it together”",
+      "e": "traces of gluten damage his intestine; for him asking is part of eating"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a scene: {s} | what goes wrong: {b}",
+   "ask": "how does it feel for the person? write one sentence | write a question or a sentence that helps; short, friendly and not in front of everyone | compare: {k} | what does one know about the reason? {e} | which question would be too private? | write what you could say to the one who was rude",
+   "watch": [
+    {
+     "see": "your question asks for the reason first",
+     "means": "nobody has to explain their faith or their body",
+     "next": "ask what the person needs"
+    },
+    {
+     "see": "you explain the person’s own faith to them",
+     "means": "people of one faith can keep it differently",
+     "next": "ask: “What do you go by?”"
+    },
+    {
+     "see": "somebody is teased with food, or food is hidden in theirs",
+     "means": "with an allergy this is dangerous, and it is always bullying",
+     "next": "get a grown-up at once; if the first does nothing, the next"
+    },
+    {
+     "see": "somebody has eaten something, and their lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy",
+     "means": "it may be a severe allergic reaction; it can get worse within minutes",
+     "next": "tell a grown-up at once | epinephrine at once if it is there, by the person, a grown-up or someone trained; an old one is better than none | then 911 at once; no grown-up near: call 911 yourself | lie down, or sit up if breathing is hard; do not stand or walk, even when better | no better after 5 minutes: a second dose, if there is one | to the hospital even when better; allergy pills never replace epinephrine"
+    }
+   ],
+   "safety": "paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little | a guest with an allergy or celiac disease: plan it with the guest and a grown-up; a grown-up reads each label too, every time | a reaction (swelling, tight throat, hoarse voice, hard breathing, faint): grown-up at once, epinephrine at once if it is there, then 911; no grown-up near: call 911 yourself | nobody has to say why they do not eat something"
+  }
+ ]
+}

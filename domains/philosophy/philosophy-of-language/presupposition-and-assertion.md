@@ -22,56 +22,93 @@ status: validated
 # Presupposition and Assertion
 
 ## Core Idea
-Presuppositions are semantic contents that must be true for an utterance to have a truth value, distinct from what is asserted. "The king of France is bald" presupposes there is a king of France; if false, the whole utterance fails to be true or false (or context must repair it). Understanding presupposition projection and how it interacts with assertion explains semantic phenomena and communication success.
+“My sister has moved to Rome” claims that she has moved. It takes for granted that there is a sister. Here is the test: say it with “not,” or ask it. What is taken for granted stays. Small words bring such things along, such as “again,” “stop,” “know,” “too,” “my” and “the.”
+
+## How It's Best Learned
+1. Write down “My sister has moved to Rome.”
+2. Write it with “not,” and then as a question.
+3. Underline what is the same in all three: there is a sister.
+4. Do the same with “Tom has stopped playing the drums” and “The cat is on the roof again.”
+5. Which small word brings the point along each time?
+6. Look for a question in an ad, such as “How much do you want to save?” What does it take for granted?
+7. Write an answer that speaks to just that.
+
+Stuck? Ask what had to be so before anyone could say the sentence at all.
+
+## Common Misconceptions
+- “What is taken for granted is part of the claim.” Say the sentence with “not.” The claim falls, and the rest stays.
+- “If I say no, I have denied everything.” To “Have you stopped copying?” a no sounds as if you still copy.
+- “What is taken for granted is true.” The speaker only treats it as true. It can be wrong.
+- “Taking something for granted is always a trick.” Mostly it saves time. “My sister called” does not need “I have a sister” first.
+- “‘Think’ works like ‘know.’” “Ida knows that it is raining” takes the rain for granted. “Ida thinks so” does not.
 
 ## Questions
 
 ```yaml
-- question: "Someone says 'The present king of France is bald,' but France has no king. Which best describes the status of this statement?"
+- question: "“Mia has stopped playing the flute.” Which point stays if you say “Mia has not stopped playing the flute”?"
   type: multiple-choice
   options:
-    - "It is straightforwardly false, because the presupposed king does not exist"
-    - "It fails to have a truth value — it commits presupposition failure and cannot be evaluated as true or false"
-    - "It is meaningless because it uses an empty definite description"
-    - "It is true, because a non-existent king cannot be bald"
+    - "that Mia no longer plays the flute"
+    - "that Mia used to play the flute"
+    - "that Mia never liked the flute"
+    - "that Mia now plays the drums"
   answer: 1
-  explanation: "The sentence presupposes that France has a king. When that presupposition fails, the sentence doesn't simply come out false — it fails to make a determinate truth-apt claim at all. This is presupposition failure: the utterance misfires rather than merely being wrong. Option A represents Russell's original view (the sentence is false); option B reflects Strawson's insight that the sentence fails to get off the ground as a truth-apt assertion when the presupposition is absent."
+  explanation: "“Stopped” takes it for granted that she used to play. Whether she still plays is what is claimed, and the “not” turns that round. The two other points are not in the sentence at all."
 
-- question: "Someone asks: 'Have you stopped cheating on tests?' You have never cheated. Which response correctly targets the presupposition rather than the assertion?"
+- question: "“Have you stopped copying from Ida?” You have never copied from her. Which answer speaks to what the question takes for granted?"
   type: multiple-choice
   options:
-    - "'No, I haven't stopped' — denying the assertion while accepting the presupposition"
-    - "'Yes, I have stopped' — accepting both the presupposition and the assertion"
-    - "'I never cheated on tests in the first place' — denying the presupposition itself"
-    - "'That's an unfair question' — refusing to engage with the structure"
+    - "“No, I have not stopped.”"
+    - "“Yes, I have stopped now.”"
+    - "“I never copied from Ida.”"
+    - "“I would rather not say.”"
   answer: 2
-  explanation: "The question presupposes that you have cheated in the past (that's what 'stopped' requires). Answering 'no' accepts the presupposition and merely denies the assertion — it implies you're still cheating. The only correct response is to deny the presupposition: 'I never cheated.' This is a presupposition denial — it pulls the prop from under the entire question rather than engaging with the assertion on the question's own terms."
+  explanation: "With yes or no you would accept that you used to copy. Say what is wrong with the question itself. Then the matter is settled."
 
-- question: "Negating a sentence eliminates its presuppositions — 'The king of France is not bald' carries no presupposition about France having a king."
+- question: "“My bike is not red” no longer takes for granted that the speaker has a bike."
   type: true-false
   answer: false
-  explanation: "Presuppositions survive negation — this is the definitive diagnostic test distinguishing presupposed from asserted content. Both 'The king of France is bald' and 'The king of France is not bald' presuppose that France has a king. Assertions flip under negation (committing to the positive vs. denying it); presuppositions remain stable through negation, embedding, and questioning. This survival-under-negation test is what separates presupposition from implicature."
+  explanation: "The color is denied, not the bike. What is taken for granted stays when a sentence is denied."
 
-- question: "Factive verbs like 'know,' 'realize,' and 'discover' trigger presuppositions because they assume the truth of their complement clauses."
+- question: "“Ida does not know that the shop is closed” takes for granted that the shop is closed."
   type: true-false
   answer: true
-  explanation: "'Sam knows that it is raining' presupposes that it is raining — the verb 'knows' builds in the truth of its complement. Even 'Sam doesn't know that it is raining' presupposes rain: negating the factive verb doesn't cancel the embedded clause's presupposition. Factive verbs are among the most important presupposition triggers, alongside definite descriptions, change-of-state verbs ('stopped,' 'started'), and iteratives ('again,' 'still')."
+  explanation: "“Know” brings it along, with “not” as well. “Ida does not think that the shop is closed” would leave it open."
 
-- question: "What is the practical difference between asserting something and presupposing it? Use an example to show why the distinction matters for communication."
+- question: "What does “The cat is on the roof again” claim, and what does it take for granted? How do you test it?"
   type: short-answer
-  answer: "An assertion is what the speaker explicitly commits to as true — the main claim, which can be accepted or denied directly. A presupposition is background content the speaker takes for granted without asserting it. Example: 'My sister just graduated' — assertion: a graduation just occurred; presupposition: the speaker has a sister. Denying the assertion ('No, she didn't') accepts the sister exists. Denying the presupposition requires a different move: 'Wait — you have a sister?'"
-  explanation: "The distinction matters because false presuppositions can smuggle unverified content past a listener focused on the main assertion. Political and legal language routinely exploits this: 'When did you stop embezzling funds?' forces the respondent to either accept the presupposition of past embezzlement or explicitly challenge it — and explicitly challenging a presupposition is a more disruptive conversational move than simply denying an assertion. Tracking presuppositional structure reveals how much implicit content shapes communication."
+  answer: "It claims that the cat is on the roof now. It takes for granted that there is this cat and that she has been up there before. The test: “The cat is not on the roof again.” The claim falls, and the rest stays."
+  explanation: "“Again” brings the earlier time along, and “the cat” brings the cat. Someone who says “That is not true!” mostly means only the claim."
 ```
 
 ## Explainer
 
-When you make a statement, you are not just asserting one thing — you are simultaneously taking a background of other things for granted. **Presuppositions** are the background assumptions that a sentence requires to be in place for the main claim to even get off the ground as a truth-apt assertion. The classic example is Bertrand Russell's: "The present king of France is bald." This sentence presupposes that France currently has a king. If it doesn't, the sentence doesn't just come out false — it fails to make a determinate claim at all. Philosophers call this **presupposition failure**: the utterance misfires rather than merely being wrong.
+A stranger on the train says, “Sorry, I have to go and fetch my brother.” Now you know that there is a brother. Nobody has claimed it. It came along quietly.
 
-This is distinct from what the sentence **asserts**, which is the main claim the speaker is committing themselves to as true. Assertion and presupposition carry different semantic weight. If I assert "John has stopped smoking," I presuppose that John was smoking (if he never smoked, the assertion is neither true nor false in a well-defined way), and I assert that he no longer is. You can reject a presupposition with a **presupposition denial**: "John hasn't stopped smoking — he never started." This is different from just saying "that's false." You're not denying the assertion; you're pulling out the presuppositional prop from under it.
+A sentence can do two things at once. It can claim something and take something for granted. In school terms, these are assertion and presupposition.
 
-One of the most diagnostically useful tests for presuppositions is that they **survive negation**. Both "The king of France is bald" and "The king of France is not bald" presuppose that there is a king of France. If negation killed the presupposition, we'd say the negative form lacks it — but it doesn't. Assertions, by contrast, flip under negation: asserting the positive commits you to something the negative denies. This survival-under-negation test distinguishes presupposed content from what is merely conversationally implied (which you may have studied as implicature).
+Test a sentence with “not” and with a question:
 
-**Presupposition projection** is the phenomenon where presuppositions of embedded clauses bubble up to the whole sentence. "Sam knows that there's life on Mars" presupposes that there is life on Mars — the presupposition of the embedded clause "there's life on Mars" projects through the factive verb "knows." Factive verbs (know, realize, discover) are major presupposition triggers. So are definite descriptions, iteratives ("again," "still"), and change-of-state verbs ("stop," "start"). Knowing which constructions trigger presuppositions helps you see how much context-setting is happening implicitly in ordinary conversation, and why removing a false presupposition can feel more disruptive than simply contradicting an assertion.
+- “My sister has moved to Rome.”
+- “My sister has not moved to Rome.”
+- “Has my sister moved to Rome?”
 
-You've already studied the pragmatics-semantics boundary from your prerequisites, and presupposition sits right on that boundary. Some presuppositions are semantic — built into the meaning of the words themselves, regardless of context. Others are **pragmatic presuppositions**: things the speaker takes for granted in the context of utterance, which listeners are expected to accommodate. When context can supply what's missing (a friend has clearly been telling you about a new relationship and then says "he told me he loves me"), listeners automatically **accommodate** the presupposition without even noticing. Presupposition accommodation is ubiquitous, invisible when it succeeds, and disruptive when it fails — which is why tracking presuppositional structure is essential to understanding how communication works and breaks down.
+The move is claimed, then denied, then asked. The sister is there all three times.
+
+Small words do this:
+
+- “Stop” means it went on before.
+- “Again” means it happened before.
+- “Know” means it is so.
+- “Too” means somebody else as well.
+- “My” and “the” mean there is such a thing.
+- “It was Ben who ...” means somebody did it.
+
+“Think” and “say” do not do it. “Ida thinks that it is raining” leaves the rain open.
+
+What if the thing taken for granted is not so? Take “Have you stopped copying from Ida?” If you never did, neither yes nor no helps. Answer the point itself: “I never copied from her.”
+
+And what about a statement? A well-known example is “The king of France is bald.” France has no king. Bertrand Russell said the sentence is then false. Peter Strawson said it is neither true nor false, because the question does not even arise. Philosophers have argued about it for a long time.
+
+Mostly, taking things for granted is harmless and useful. Nobody could begin every talk with “I have a brother.” But with ads, quarrels and questions it pays to ask, “What is being slipped past me here?”
 

@@ -22,59 +22,83 @@ status: validated
 # Austin's Theory of Speech Acts
 
 ## Core Idea
-J.L. Austin argued that utterances are not merely true or false statements about the world—many utterances perform actions. Saying 'I promise to come' is not describing a promise but performing one; saying 'I do' in a wedding ceremony performs the action of getting married. These performative utterances must be evaluated not for truth but for success or felicity. Austin's insight that language is fundamentally action-oriented reshaped philosophy of language and philosophy of mind.
+“It is raining” tells you something. “I promise to come” does something: now there is a promise. The philosopher J. L. Austin called such sentences **performatives**. You do not ask whether they are true, but whether they come off, which means whether they work. The right person must say them in the right place, and should mean them.
 
 ## How It's Best Learned
-Distinguish performative utterances ('I name this ship') from constative ones ('Water boils at 100°C') and see why the truth-conditional account fails for performatives. Then study conditions of felicity (sincerity, authority, etc.).
+1. Write five sentences that you have heard today.
+2. Try to put “hereby” into each. “I hereby thank you” works. “I hereby have a cold” does not.
+3. Take one that works. Who may say it, to whom and when?
+4. Change one condition: somebody else says it, or nobody hears it. What becomes of the act?
+5. Change something else: it is said as it should be, but not meant. What is there now?
+6. Write one sentence on the difference.
+
+If you are stuck, use “The game is over.” Say it as the referee, as somebody watching and as a referee who has been paid to say it.
 
 ## Common Misconceptions
-All utterances are either true or performative—Austin later blurred this distinction, treating all utterances as performing acts. Performatives are exempt from truth-evaluation—they can be evaluated for truthfulness of their presuppositions.
+- “‘I promise’ describes a promise that I have in my head.” It makes the promise. Before it there was only a plan.
+- “A promise that is not meant is none.” It is one, given dishonestly. That is why one can hold the person to it.
+- “Whoever says the right words has done the act.” If a spectator ends the game, it goes on.
+- “Persuading is done by words, so ‘I hereby persuade you’ works.” It depends on what happens in the other person.
+- “Only big formulas count.” Thanks, requests, greetings and bets are acts done by words, every day.
 
 ## Explainer
 
-From your study of meaning and reference, you know that philosophy of language has traditionally focused on how words and sentences relate to the world — how names refer, how sentences have truth conditions, how meaning is compositionally determined. J.L. Austin's theory of speech acts challenges the assumption underlying this entire approach: that the primary function of language is to describe states of affairs that can be evaluated as true or false. Austin argued that a vast range of utterances do not describe anything at all — they **perform actions**.
+A boat lies in the harbor without a name. Its owner breaks a bottle of juice on the front of the boat and says, “I name you Heron.” From then on it is called Heron. Nothing was described. Something was done.
 
-The insight begins with **performative utterances**. When a judge says "I sentence you to five years," they are not reporting a pre-existing sentence — they are imposing one. When you say "I promise to return your book," you are not describing a mental state of intending — you are creating a commitment that did not exist before you spoke. When an authorized official says "I name this ship the *Queen Mary*," a ship gets a name through the utterance itself. In each case, the saying is the doing. These contrast with **constative utterances** — "water boils at 100 degrees Celsius," "the cat is on the mat" — which describe states of affairs and can be straightforwardly evaluated as true or false. Performatives cannot be so evaluated: asking whether "I promise to come" is true or false is a category error. The right question is whether it succeeded.
+J. L. Austin, a philosopher in Oxford, gave lectures about this. They came out as a book called How to Do Things with Words.
 
-The evaluative framework for performatives is **felicity conditions** rather than truth conditions. A performative succeeds (is felicitous) when the right conventional procedure exists, the right people are involved, the circumstances are appropriate, and the procedure is executed correctly and completely. A performative fails (is infelicitous) when these conditions are not met. Austin distinguished two kinds of failure: **misfires**, where the act does not come off at all (a non-judge "sentencing" someone produces no sentence — the utterance is void), and **abuses**, where the act succeeds but something is wrong with the speaker's sincerity (a promise made with no intention of keeping it is still a promise — you really have committed yourself — but it is an abuse of the performative act). Misfires concern the external conditions; abuses concern the internal ones.
+Sentences that do what they name are called **performatives**. Here is a test. Does the word “hereby” fit in? “I hereby name you Heron” works. “I hereby cheer you up” does not.
 
-Austin's later work dissolved the clean performative/constative distinction. He recognized that even apparently constative utterances have a performative dimension: to say "the cat is on the mat" is to perform the act of **stating** — and stating is itself an action with its own felicity conditions (you must be in a position to know, you must not be lying, the context must be appropriate for assertion). This led Austin to replace the binary with a three-part framework applicable to all utterances. The **locutionary act** is what is said — the proposition expressed. The **illocutionary act** is what is done in saying it — asserting, promising, warning, commanding, questioning. The **perlocutionary act** is the effect produced on the audience — convincing, frightening, persuading. Every utterance has all three dimensions, and understanding what a speaker means requires identifying the illocutionary force, not just the propositional content. This framework — subsequently developed by John Searle — became the foundation of speech act theory and transformed how philosophy understands the relationship between language and action.
+Now watch four launches, which means four times a boat is named and put to sea.
+
+1. The owner says the words and means them. The naming comes off.
+2. A boy who has nothing to do with the boat says them. Nothing happens. Austin called this a **misfire**.
+3. A woman who sold the boat yesterday says them today. It is no longer hers, so again it is a misfire.
+4. At the launch the owner promises the guests, “I will take you out on Sunday,” and knows this is untrue. The promise exists, and it is dishonest. Austin called this an **abuse**.
+
+So you ask two questions. Were the conditions met? Was it meant?
+
+A report looks similar and does something else. “She named the boat Heron” tells of a naming and gives no name.
+
+Later Austin went a step further. Whoever says “The boat leaks” does something too, namely states it. Stating can go wrong as well: you can state something with no idea whether it is so. So in all serious talk something is said and something is done.
+
+That is the start of what is now called **speech act theory**, the study of what people do with words.
 
 ## Questions
 
 ```yaml
-- question: "Someone who is not an ordained minister says 'I now pronounce you married' at a wedding ceremony. According to Austin, this utterance is best described as:"
+- question: "A spectator shouts: “The game is over!” What has happened?"
   type: multiple-choice
   options:
-    - "False — the couple is not actually married"
-    - "True — the words were spoken sincerely and publicly"
-    - "Infelicitous — it fails because the speaker lacks the proper authority and conditions"
-    - "A constative — it describes a state of affairs rather than enacting one"
+    - "The game is over, but in a dishonest way."
+    - "Nothing: only the referee can end it."
+    - "The spectator has told everyone a lie."
+    - "The game is over, as the words were right."
+  answer: 1
+  explanation: "The words were right and the person was not. Austin called this a misfire. A lie would need a statement that is meant to be believed."
+
+- question: "Which sentence does what it names?"
+  type: multiple-choice
+  options:
+    - "“She thanked the cook.”"
+    - "“I often thank people late.”"
+    - "“I thank you for the soup.”"
+    - "“I hereby make you happy.”"
   answer: 2
-  explanation: "Austin argues that performative utterances are not evaluated as true or false but as felicitous or infelicitous — successful or failed. A performative fails when its conditions of felicity are not met: the speaker must have the appropriate authority, the correct procedure must be followed, and so on. An unauthorized pronouncement doesn't produce a false marriage — it produces no marriage at all. Option A applies the wrong evaluative framework (truth-value) to a performative."
+  explanation: "With these words the thanks are given. “She thanked the cook” and “I often thank people late” only tell of thanks. Whether somebody becomes happy does not depend on an announcement."
 
-- question: "Why did Austin later question his own constative/performative distinction?"
-  type: multiple-choice
-  options:
-    - "He found that constative utterances are also subject to felicity conditions, not just truth evaluation"
-    - "He realized that performatives could be evaluated as true or false after all"
-    - "He concluded that most ordinary language is neither constative nor performative"
-    - "He decided the distinction was linguistically useful but philosophically trivial"
-  answer: 0
-  explanation: "Austin's mature view (his locutionary/illocutionary/perlocutionary framework) dissolved the original distinction because even 'constative' statements like 'The cat is on the mat' are subject to felicity conditions — they presuppose a context, an audience, appropriate circumstances. If performatives can be evaluated for the presuppositional truth of what they assume, and constatives are always performing some act (asserting, claiming, describing), the sharp line between the two categories collapses."
-
-- question: "'I promise to return your book' performs an action rather than merely describing the speaker's mental state."
+- question: "“I promise to return your book” does something, and does not only report what goes on in the speaker."
   type: true-false
   answer: true
-  explanation: "This is Austin's central insight. Saying 'I promise' does not describe a pre-existing promise or report an inner intention — it creates the promise in the very act of utterance. The same logic applies to 'I apologize,' 'I bet,' 'I name this ship.' These are performative utterances: saying them is doing them. Contrast this with 'She promised to return the book,' which does describe a past act."
+  explanation: "After this sentence there is a promise, and the other person can rely on it."
 
-- question: "Performative utterances are entirely exempt from any form of truth evaluation."
+- question: "A promise that the speaker does not mean is no promise at all."
   type: true-false
   answer: false
-  explanation: "This is a common overgeneralization. While performatives cannot be straightforwardly true or false (a promise isn't true or false), they are not immune to all truth-related assessment. Their presuppositions can be evaluated: 'I hereby bequeath you my estate' presupposes that the speaker owns an estate. If they do not, the utterance misfires, and the presupposition is false. Austin's point is that the primary evaluative framework for performatives is felicity (success/failure), not truth-value — not that truth is entirely irrelevant."
+  explanation: "It is a promise, given dishonestly. Austin called this an abuse. If it were no promise, nobody could complain that it was broken."
 
-- question: "Why does Austin argue that 'I do' in a wedding ceremony cannot be evaluated as true or false, and what criteria should be used to evaluate it instead?"
+- question: "A boat's owner and a passer-by both say, “I name you Heron.” Why does it work for only one of them?"
   type: short-answer
-  answer: "'I do' doesn't describe a fact about the world — it enacts the act of consenting to marriage. There is no proposition to be true or false. It should instead be evaluated by its felicity conditions: Was the proper procedure followed? Did the speaker have standing? Was the context appropriate? If all conditions are met, the utterance succeeds (is felicitous); if conditions fail, it misfires or is void."
-  explanation: "Austin's insight is that the truth/false framework only applies to utterances that make statements about how things are. Many utterances — promises, verdicts, declarations, vows — don't describe reality; they change it. Applying truth-evaluation to 'I do' is a category error. The right question is not 'Is this true?' but 'Did this act succeed?' — which requires checking the conditions under which such acts can be validly performed."
+  answer: "To name a boat one has to be the right person. The owner is, the passer-by is not. So the first gives a name, and the second only says words."
+  explanation: "The question is not whether the sentence is true. The question is whether the conditions are met."
 ```

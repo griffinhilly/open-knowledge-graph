@@ -1,0 +1,881 @@
+{
+ "topic": "inductive-argumentation-in-composition",
+ "learner": "self",
+ "understand": {
+  "what": "an inductive argument goes from cases to a claim that is likely, not certain",
+  "text": "in a text one can put the cases first and the claim last; or the claim first and the cases after; the argument is the same, the reading is not",
+  "when": "cases first can suit a reader who would shake their head at the claim, or a text that wants to discover something; claim first suits a reader in a hurry",
+  "broad": "different kinds of cases carry more than many of one kind",
+  "word": "the claim gets a word of its size: most, often, in the cases we saw",
+  "say": "say the claim at some point; cases alone leave the reader guessing"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds where a text states what its cases show"
+  },
+  "add": {
+   "claim": "transfer",
+   "does": "chooses the case that makes a claim much stronger"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes one argument in both orders"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "collects cases of different kinds and draws a careful claim"
+  }
+ },
+ "errors": {
+  "where-as-f": {
+   "looks": "finds the claim at the start",
+   "suggests": "the first sentence is the first one you read",
+   "next": "is the first sentence larger than the others, or just one more case?"
+  },
+  "where-as-l": {
+   "looks": "finds the claim at the end",
+   "suggests": "a last sentence often sounds final",
+   "next": "does the last sentence speak of all the cases, or only of one?"
+  },
+  "where-as-n": {
+   "looks": "finds no claim",
+   "suggests": "you were looking for a big word",
+   "next": "is there one sentence that covers all the others?"
+  },
+  "one-more-of-the-same": {
+   "looks": "adds a case that is like those already there",
+   "suggests": "more seems to be better",
+   "next": "what kind of case has not been looked at yet?"
+  },
+  "does-not-fit-the-claim": {
+   "looks": "adds something that is no case of the claim",
+   "suggests": "it speaks of the same place or person",
+   "next": "say it aloud: is this a case in which the claim comes true?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-claim",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "groups": {
+     "f": "At the start; the cases follow",
+     "l": "At the end; the cases come first",
+     "n": "Nowhere: there are only cases"
+    },
+    "items": [
+     {
+      "t": "Our town forgets its poets. Rosa Tamm has no street. Nobody mows the grass on Oskar Lind’s grave. The school library has neither of them.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Rosa Tamm has no street. Nobody mows the grass on Oskar Lind’s grave. The school library has neither of them. Our town forgets its poets.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Rosa Tamm has no street. Nobody mows the grass on Oskar Lind’s grave. The school library has neither of them. The reading room closes at five.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "Small shops know things that no list tells. Mr. Aziz remembers my shoe size. The baker puts the burnt roll aside for my father.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Mr. Aziz remembers my shoe size. The baker puts the burnt roll aside for my father. The florist asks about the cat. Small shops know things that no list tells.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Mr. Aziz remembers my shoe size. The baker puts the burnt roll aside for my father. The florist asks about the cat. On Monday all three are closed.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "Water finds the weakest place. In the hut it came in by the nail. In the boat it was a seam. In my boot it was the heel.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "In the hut it came in by the nail. In the boat it was a seam. In my boot it was the heel. Water finds the weakest place.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "In the hut the water came in by the nail. In the boat it was a seam. In my boot it was the heel. I dried my socks on the stove.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "The best ideas in our club came from newcomers. Lin had been there for a week when he thought of the swap table. The night walk was Sara’s, on her first day.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Lin had been in the club for a week when he thought of the swap table. The night walk was Sara’s, on her first day. New eyes see what old members miss.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Lin had been in the club for a week when he thought of the swap table. The night walk was Sara’s, on her first day. Omar joined in May.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "One can hear a storm before one sees it. The swallows go quiet. Doors rattle that were still all day. Far off, something rolls.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The swallows go quiet. Doors rattle that were still all day. Far off, something rolls. One can hear a storm before one sees it.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The swallows go quiet. Doors rattle that were still all day. Far off, something rolls. A cat runs across the yard.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "He never says no; he says “later.” Later he will mend the gate. Later he will call his brother. The gate has hung open since March.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "He will mend the gate later. He will call his brother later. He will answer the letter when things calm down. “Later” is his word for no.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "He will mend the gate later. He will call his brother later. He will answer the letter when things calm down. The gate is green.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "Bread was a kind of money here. The bell ringer got two loaves a week. For a cart of wood one gave twelve.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The bell ringer got two loaves a week. For a cart of wood one gave twelve. The fine for a stray goat was one. Bread was a kind of money here.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The bell ringer got two loaves a week. For a cart of wood one gave twelve. The fine for a stray goat was one. The bakery stood by the well.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "Three times now, the short way was the long one. In May a gate was locked. In June we stood in mud. In July there was a bull.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "In May a gate was locked. In June we stood in mud. In July there was a bull. The short way has turned out to be the long one each time.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "In May a gate was locked. In June we stood in mud. In July there was a bull. In August we stayed at home.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "Good jokes need a short end. Cut the last word of this one, and it is dead. Add two to that one, and nobody laughs.",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Cut the last word of this joke, and it is dead. Add two words to that one, and nobody laughs. A joke lives or dies at its end.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "Cut the last word of this joke, and it is dead. Add two words to that one, and nobody laughs. My uncle tells it with a hat on.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "This road was made for carts. Its curves are wide. The gates are high enough for hay. Every mile there is a trough.",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The curves are wide. The gates are high enough for hay. Every mile there is a trough. This road was made for carts.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The curves are wide. The gates are high enough for hay. Every mile there is a trough. By the third one I ate my lunch.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     },
+     {
+      "t": "You can tell a night worker by small things. The curtains are thick. The bell has been turned off. There is soup at eight in the morning.",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "l": "where-as-l",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The curtains are thick. The bell has been turned off. There is soup at eight in the morning. Here lives somebody who works at night.",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "f": "where-as-f",
+       "n": "where-as-n"
+      }
+     },
+     {
+      "t": "The curtains are thick. The bell has been turned off. There is soup at eight in the morning. A bike leans on the wall.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "f": "where-as-f",
+       "l": "where-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-case-next",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: This glue holds in all weathers.\nCases so far: it held in June, in July and in August.",
+      "a": "It held in a week of frost.",
+      "no": {
+       "It also held in the first week of September.": "one-more-of-the-same",
+       "The glue comes in a tube with a red cap.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: Our town likes the new library.\nCases so far: three pupils like it.",
+      "a": "A baker, a nurse and a retired sailor like it.",
+      "no": {
+       "Two more pupils from the same class like it, too.": "one-more-of-the-same",
+       "The library has a round window over the door.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: The author always kills the kindest person.\nCases so far: three novels from the 1950s.",
+      "a": "It happens in a late play and in a children’s book.",
+      "no": {
+       "It happens in a fourth novel from the 1950s as well.": "one-more-of-the-same",
+       "The author had a garden with old apple trees.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: Crows know faces.\nCases so far: two crows in the park went after the man who had caught them.",
+      "a": "Crows in three other towns did the same.",
+      "no": {
+       "A third crow in the park went after him as well.": "one-more-of-the-same",
+       "Crows like to eat nuts, eggs and old bread.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: This recipe works for beginners.\nCases so far: my two sisters, who bake every week, managed it.",
+      "a": "Somebody who had never baked managed it.",
+      "no": {
+       "My aunt, who bakes for a café, managed it, too.": "one-more-of-the-same",
+       "The recipe is on the back of an old calendar.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The bus is late on most days.\nCases so far: it was late on four Mondays.",
+      "a": "It was late from Tuesday to Friday as well.",
+      "no": {
+       "It was late on a fifth Monday, by nine minutes.": "one-more-of-the-same",
+       "The bus has a new driver and gray seats.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Short words make a warning stronger.\nCases so far: on two signs by the lake, the shorter text was obeyed more.",
+      "a": "The same was seen on medicine boxes and in a mine.",
+      "no": {
+       "The same was seen on a third sign by the lake.": "one-more-of-the-same",
+       "The lake is deepest near the old wooden pier.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Old maps make home look large.\nCases so far: three maps drawn in Alder make Alder large.",
+      "a": "Maps from four other towns make those towns large.",
+      "no": {
+       "A fourth map drawn in Alder makes Alder large, too.": "one-more-of-the-same",
+       "The maps from Alder are kept in a long flat drawer.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The new path is safe for everybody.\nCases so far: twenty runners used it without a fall.",
+      "a": "People with canes and strollers used it without a fall.",
+      "no": {
+       "Ten more runners used it without a fall.": "one-more-of-the-same",
+       "The path is lined with stones from the old quarry.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Singing helps to learn words.\nCases so far: it helped with a French song and a French rhyme.",
+      "a": "It helped with a Turkish list and with the names of bones.",
+      "no": {
+       "It helped with one more French song, a slow one.": "one-more-of-the-same",
+       "French is spoken in more than one country.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: The knight tells lies.\nCases so far: twice he lies to the king.",
+      "a": "He also lies to his friend and to the reader.",
+      "no": {
+       "He lies to the king a third time, about a horse.": "one-more-of-the-same",
+       "He wears a green cloak in the second chapter.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: Our tent keeps out rain.\nCases so far: it stayed dry in two light showers.",
+      "a": "It stayed dry in a night of heavy rain with wind.",
+      "no": {
+       "It stayed dry in a third light shower in the garden.": "one-more-of-the-same",
+       "It takes ten minutes to put up, and two people.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Bees remember colors.\nCases so far: ten bees came back to a blue dish that had held sugar.",
+      "a": "Bees trained on yellow came back to yellow.",
+      "no": {
+       "Two more bees came back to the blue dish.": "one-more-of-the-same",
+       "Bees have four wings and live in large groups.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: Every room in the hotel is noisy.\nCases so far: rooms 11, 12 and 13, all facing the street.",
+      "a": "Rooms that face the garden are noisy as well.",
+      "no": {
+       "Room 14, which faces the street, is noisy, too.": "one-more-of-the-same",
+       "The hotel was once a school for sailors.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: She is good at explaining.\nCases so far: she explained fractions to two friends who like math.",
+      "a": "She explained them to somebody who hates math.",
+      "no": {
+       "She explained them to a third friend from the math club.": "one-more-of-the-same",
+       "She has a clear voice and writes with her left hand.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: The old builders used what lay nearby.\nCases so far: two houses by the river are made of river stone.",
+      "a": "Houses in the forest are of wood, those by the clay pit of brick.",
+      "no": {
+       "A third house by the river is made of river stone, too.": "one-more-of-the-same",
+       "One house by the river has eleven chimneys.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: Laughter spreads.\nCases so far: twice in our class, one laugh set off others.",
+      "a": "It has been seen in a theater, on a bus and in a choir.",
+      "no": {
+       "On Friday it happened in our class once again.": "one-more-of-the-same",
+       "Our class has 26 pupils and two round tables.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: This poet hides her name in her poems.\nCases so far: it is in three poems of her first book.",
+      "a": "It is in poems from each of her five books.",
+      "no": {
+       "It is in a fourth poem of her first book, too.": "one-more-of-the-same",
+       "Her first book has a gray cover and 40 pages.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The machine counts right.\nCases so far: it counted 10, 12 and 15 coins right.",
+      "a": "It counted 4,000 mixed coins right.",
+      "no": {
+       "It counted 11 coins of the same kind right.": "one-more-of-the-same",
+       "It stands on four rubber feet and hums a bit.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: Letters from the front hide the fear.\nCases so far: two sons write to their mothers that all is well.",
+      "a": "Letters to wives, friends and teachers do so, too.",
+      "no": {
+       "A third son writes to his mother that all is well.": "one-more-of-the-same",
+       "The letters are kept in a box made of tin.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: Plants grow toward the light.\nCases so far: three beans on my windowsill did.",
+      "a": "Ivy, grass and a small oak did so, too.",
+      "no": {
+       "A fourth bean on my windowsill did so, too.": "one-more-of-the-same",
+       "My windowsill is of white stone and gets warm.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The players trust the coach.\nCases so far: the two best players say so.",
+      "a": "Those who mostly sit on the bench say so, too.",
+      "no": {
+       "The third-best player of the team says so, too.": "one-more-of-the-same",
+       "The coach has a whistle from her own teacher.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: This lock is hard to open without a key.\nCases so far: two children tried and failed.",
+      "a": "A locksmith needed an hour for it.",
+      "no": {
+       "Two more children tried for a while and failed.": "one-more-of-the-same",
+       "The lock is made of brass and weighs a pound.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The story is loved everywhere.\nCases so far: it is told in three villages in one valley.",
+      "a": "It is told on two islands and in the far north.",
+      "no": {
+       "It is told in a fourth village of the valley as well.": "one-more-of-the-same",
+       "It has a goat, a well and a clever miller in it.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: He keeps his word.\nCases so far: he brought back two books on time.",
+      "a": "He kept a promise that cost him a free day.",
+      "no": {
+       "He brought back a third book on time, a thin one.": "one-more-of-the-same",
+       "He lives in the house beside the fire station.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: The dye does not fade.\nCases so far: a cloth kept in a drawer has stayed red for a year.",
+      "a": "A cloth hung in the sun has stayed red for a year.",
+      "no": {
+       "A second cloth in the drawer has stayed red as well.": "one-more-of-the-same",
+       "The dye is made from the root of a plant.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Our plan for the fair works for large crowds.\nCases so far: it worked with 40 guests, twice.",
+      "a": "It worked with 900 guests at the harbor.",
+      "no": {
+       "It worked with 45 guests in the school yard.": "one-more-of-the-same",
+       "The plan has six steps and a map in two colors.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Small towns were quicker to build a school.\nCases so far: two small towns in the south.",
+      "a": "Small towns in the north, east and west did, too.",
+      "no": {
+       "A third small town in the south did so, too.": "one-more-of-the-same",
+       "The two towns lie on the same small river.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Slow music calms horses.\nCases so far: it calmed two old, quiet horses.",
+      "a": "It calmed a young horse that shies at everything.",
+      "no": {
+       "It calmed a third old and quiet horse in the barn.": "one-more-of-the-same",
+       "The barn has room for twelve horses and a cart.": "does-not-fit-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: Nobody reads the small print.\nCases so far: ten people buying a ticket did not.",
+      "a": "People renting a car and signing for a loan did not.",
+      "no": {
+       "Two more people buying a ticket did not read it.": "one-more-of-the-same",
+       "The small print on the ticket is dark gray.": "does-not-fit-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-round",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "In our building people help one another.",
+      "k": "a stroller is carried up; a key hangs with the neighbor; soup stands at the door of the new tenants"
+     },
+     {
+      "c": "The wind rules the island of Norr.",
+      "k": "the trees all lean to the east; the doors open inward; the ferry stays in port one day in four"
+     },
+     {
+      "c": "My grandfather throws nothing away.",
+      "k": "a jar of bent nails; string in four sizes; a radio that he took apart for a single screw"
+     },
+     {
+      "c": "Good teachers wait.",
+      "k": "one counts to ten after a question; one lets us get stuck first; one reads our second try and not the first"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: “{c}” cases: {k}",
+   "ask": "version A: begin with the claim, then give the cases, one sentence each | version B: begin with the most vivid case, add the others, and let the claim come last | in B do not give the claim away too early: no “This shows that” before the end | read both to somebody or aloud to yourself: at which point does one know what it is about? | write one line for each: for which reader is it better? think of somebody in a hurry, and of somebody who would say “I doubt it” | check three marks: both have the same cases; the claim has a word of its size, such as “often”; in B the last sentence takes in all the cases",
+   "watch": [
+    {
+     "see": "version B feels like a riddle",
+     "means": "the cases may lie too far apart",
+     "next": "let the first case hint at the subject"
+    },
+    {
+     "see": "in version A the cases read like a list",
+     "means": "the reader knows already what they are to show",
+     "next": "say of each case what is special about it"
+    },
+    {
+     "see": "you like only one of the two",
+     "means": "that is taste; the reader decides",
+     "next": "name a reader for whom the other one would be right"
+    },
+    {
+     "see": "you found another claim that fits the same cases",
+     "means": "that can always happen with cases",
+     "next": "which case would decide between the two?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hunt-three-cases",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "three books or magazines",
+      "q": "how do stories begin?"
+     },
+     {
+      "m": "a window with a view or a short walk",
+      "q": "what do people here carry with them?"
+     },
+     {
+      "m": "packages and labels in your kitchen",
+      "q": "how do packages try to make us trust them?"
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "a question: {q}",
+   "ask": "collect six cases and write one line for each | cross out those that are only one more of the same kind; look for a kind that is missing | look on purpose for a case that does not fit | write the claim that the cases carry, with a word of its size: all, most, some, in the ones I saw | write a paragraph with the cases first and the claim last; give the case that does not fit a place of its own | check three marks: at least three kinds of cases; the odd case is in the text; the claim would survive if a reader checked your notes",
+   "watch": [
+    {
+     "see": "all your cases fit nicely",
+     "means": "you may have looked where you expected them",
+     "next": "look for ten minutes where you would not"
+    },
+    {
+     "see": "the odd case spoils the claim",
+     "means": "then the claim was too large",
+     "next": "put in “most” or “except when”"
+    },
+    {
+     "see": "you have only one kind",
+     "means": "that is a start",
+     "next": "say so in the text: “in the comics that I own”"
+    },
+    {
+     "see": "the claim came to you before the cases",
+     "means": "that happens to everybody",
+     "next": "then test it with special care"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "must it be so, or is it likely": "inductive-and-deductive-reasoning",
+  "are the examples typical": "argument-from-example",
+  "health and social media as examples": "taken off the page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/logic-inductive/",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "where": "Where does this text say what its cases show? Tap one. Then tap the check mark.",
+  "where.f": "the first sentence holds the general point, and the rest are cases for it",
+  "where.l": "the last sentence takes the cases together",
+  "where.n": "each sentence tells a single case, and none takes them together",
+  "where.f1": "Street, grave and library are cases of forgetting.",
+  "where.l1": "The last sentence names what the three cases share.",
+  "where.n1": "Four single facts stand side by side.",
+  "where.f2": "Shoe size and burnt roll are two cases of it.",
+  "where.l2": "What the three have in common comes last.",
+  "where.n2": "“All three are closed” is one more fact, not what the cases show.",
+  "where.f3": "Hut, boat and boot are the cases.",
+  "where.l3": "The end is wider than hut, boat and boot.",
+  "where.n3": "The socks end the story; they sum up nothing.",
+  "where.f4": "The first sentence covers Lin and Sara.",
+  "where.l4": "The last sentence says what Lin and Sara have in common.",
+  "where.n4": "Omar is a third name, not a point.",
+  "where.f5": "Swallows, doors and rolling are what one hears.",
+  "where.l5": "The end takes the sounds together.",
+  "where.n5": "The cat is one more thing seen.",
+  "where.f6": "Gate and call are cases of his “later.”",
+  "where.l6": "The last sentence tells how to read the three.",
+  "where.n6": "The color of the gate shows nothing about him.",
+  "where.f7": "Bell ringer and wood show it.",
+  "where.l7": "Wage, price and fine lead up to it.",
+  "where.n7": "Where the bakery stood is just another fact.",
+  "where.f8": "May, June and July are the three times.",
+  "where.l8": "“Each time” takes in all three.",
+  "where.n8": "August only goes on with the list.",
+  "where.f9": "The two trials follow the point.",
+  "where.l9": "The point comes after the two trials.",
+  "where.n9": "The hat is a detail about the uncle.",
+  "where.f10": "Curves, gates and troughs are signs of it.",
+  "where.l10": "After the signs comes what they point to.",
+  "where.n10": "Lunch by the trough does not say what the signs point to.",
+  "where.f11": "The small things are listed after it.",
+  "where.l11": "The last sentence draws the conclusion.",
+  "where.n11": "The bike is a fourth detail; the reader has to guess.",
+  "next.i1": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i1.why": "Summer has been tried; winter has not.",
+  "next.i2": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i2.why": "Other ages and jobs belong to the town as well.",
+  "next.i3": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i3.why": "Other times and kinds of books widen the claim’s ground.",
+  "next.i4": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i4.why": "One park may be special; other towns are a new kind of case.",
+  "next.i5": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i5.why": "The claim is about beginners, and none has tried yet.",
+  "next.i6": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i6.why": "Mondays may be special; the other days have not been looked at.",
+  "next.i7": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i7.why": "Other places and dangers show that it is not only the lake.",
+  "next.i8": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i8.why": "“Home” means other homes as well.",
+  "next.i9": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i9.why": "“Everybody” takes in more than runners.",
+  "next.i10": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i10.why": "Another language and another list are new kinds of cases.",
+  "next.i11": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i11.why": "Lying to others as well shows that it is not only about the king.",
+  "next.i12": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i12.why": "A harder trial says more than one more easy one.",
+  "next.i13": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i13.why": "It might be only blue; yellow shows that it is color.",
+  "next.i14": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i14.why": "The garden side is where one would expect quiet.",
+  "next.i15": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i15.why": "The hard listener tests it more than another easy one.",
+  "next.i16": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i16.why": "New places with other materials show the rule at work.",
+  "next.i17": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i17.why": "Other groups show that it is not only our class.",
+  "next.i18": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i18.why": "All five books say more than one.",
+  "next.i19": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i19.why": "A large, mixed heap is where a mistake would show.",
+  "next.i20": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i20.why": "It might have been only for mothers; other readers widen it.",
+  "next.i21": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i21.why": "“Plants” is more than beans.",
+  "next.i22": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i22.why": "Those with a reason to grumble are the better test.",
+  "next.i23": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i23.why": "Somebody skilled tests it far harder.",
+  "next.i24": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i24.why": "“Everywhere” needs places far apart.",
+  "next.i25": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i25.why": "A promise that costs something shows more.",
+  "next.i26": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i26.why": "Light is what makes many colors fade.",
+  "next.i27": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i27.why": "Forty is no large crowd.",
+  "next.i28": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i28.why": "It might have been something about the south.",
+  "next.i29": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i29.why": "A quiet horse is calm anyway; the nervous one is the test.",
+  "next.i30": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i30.why": "Tickets matter little; loans matter a lot."
+ }
+}

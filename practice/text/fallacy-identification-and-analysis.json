@@ -1,0 +1,194 @@
+{
+ "title": "Taking a fallacy apart",
+ "intro": "You are learning to show where an argument breaks, what is missing and why it still convinces.",
+ "errors": {
+  "really-as-b": {
+   "means": "A reason about a person, a feeling or a habit can look beside the question when it is not.",
+   "next": "Ask whether the claim would be any weaker if the reason were not so."
+  },
+  "really-as-j": {
+   "means": "A strong or unpleasant claim can seem to go too far.",
+   "next": "Compare the size of the claim with the size of what was seen or tested."
+  },
+  "really-as-k": {
+   "means": "A reason can be true and said with care and still not carry this claim.",
+   "next": "Ask whether the reason bears on this very claim."
+  },
+  "about-the-same-thing": {
+   "means": "This fact uses the same words as the argument but does not touch the gap.",
+   "next": "Put it between reason and claim. Does the step hold now?"
+  },
+  "louder-not-firmer": {
+   "means": "More of a reason can feel like more proof.",
+   "next": "Name what was missing. Was it really the size of the reason?"
+  }
+ },
+ "tasks": {
+  "looks-like-one": {
+   "title": "Fallacy or fair?",
+   "about": "This checks that you can tell a real slip from a fair reason of the same kind."
+  },
+  "the-missing-fact": {
+   "title": "The missing fact",
+   "about": "This checks that you can say which fact would turn a slip into a fair argument."
+  },
+  "three-sentences-of-analysis": {
+   "title": "Three sentences of analysis",
+   "materials": "paper and pencil",
+   "setup": "A made-up argument:\n“{x}”",
+   "say": "Copy it and underline the words where the step breaks.\nSentence 1, the place: “It goes from … to …”\nSentence 2, the gap: “This does not show …, because …” Then compare:\n{g}.\nSentence 3, the pull: “It still convinces, since often …” Then compare:\n{p}.\nNow add one fact that would make it a fair argument.\nCheck three marks:\nSentence 1 quotes at least two words.\nSentence 2 would still be true if you liked the conclusion.\nSentence 3 names something that is really often so.",
+   "watch": [
+    {
+     "see": "If sentence 3 says only that people are easily fooled.",
+     "means": "You have not yet found the good pattern that it copies.",
+     "next": "Ask when a step like this is right."
+    },
+    {
+     "see": "If you wrote the name of a fallacy and stopped.",
+     "means": "The name is a label, not an analysis.",
+     "next": "Cover the name, and say in plain words what is missing."
+    },
+    {
+     "see": "If the argument seems fair to you after all.",
+     "means": "It may be a border case.",
+     "next": "Write down what would have to be so for it to hold."
+    },
+    {
+     "see": "If your gap differs from the one given.",
+     "means": "An argument can break in two places.",
+     "next": "Check that yours lies between the reason and the claim."
+    }
+   ]
+  },
+  "make-it-fair-make-it-foul": {
+   "title": "Make it fair, or foul",
+   "materials": "a sheet of paper folded in half, and a pencil",
+   "setup": "A kind of reason:\n{k}",
+   "say": "On the left half, write two sentences in which this kind of reason is fair.\nOn the right half, write two in which it is a fallacy. Keep the same subject if you can.\nAn example pair. Fair: “{f}” Foul: “{u}”\nUnder the two, write the question that decides between them.\nSwap one word or one fact so that the foul one turns fair.\nCheck three marks:\nBoth use the same kind of reason.\nSomebody who does not know the names could tell which is which.\nYour question fits both halves.",
+   "watch": [
+    {
+     "see": "If both halves came out fair.",
+     "means": "You may have added the missing fact without noticing.",
+     "next": "Take it out again on the right."
+    },
+    {
+     "see": "If your fair one still feels wrong.",
+     "means": "The claim may be too large.",
+     "next": "Put “perhaps” or “it is worth checking whether” in front."
+    },
+    {
+     "see": "If your deciding question only asks whether it is true.",
+     "means": "Both can be built on true facts.",
+     "next": "Ask instead whether the fact bears on the claim."
+    },
+    {
+     "see": "If you cannot think of a subject.",
+     "means": "Any small quarrel will do.",
+     "next": "Take a leaking roof, a lost ball or a late bus."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "really": "Fallacy or fair? Does the reason carry the claim? Tap one. Then tap the check mark.",
+  "really.b": "whether the reason is true or false makes no difference to the claim",
+  "really.j": "the reason has to do with the claim but does not reach that far",
+  "really.k": "here the person, the chain, the feeling or the number really bears on the claim",
+  "really.b1": "Singing has nothing to do with counting birds.",
+  "really.k1": "It is about her, and it matters: from there she could not see them.",
+  "really.j1": "One small slip says little about all other counts.",
+  "really.b2": "A hat does not change what the glue does.",
+  "really.k2": "Who paid can shape what is said, and the claim asks only for care.",
+  "really.j2": "Being paid is a reason to check, not proof that it is false.",
+  "really.b3": "How sad it would make me says nothing about who plays it best.",
+  "really.k3": "The fever is a feeling matter and also the very reason why he had no time.",
+  "really.j3": "A day in bed reaches as far as a later date, not a whole year.",
+  "really.b4": "A pretty tin does not tell what the tea does.",
+  "really.j4": "Many colds are gone after a week without tea as well.",
+  "really.k4": "It was compared, and the claim stays small.",
+  "really.b5": "A birthday makes a song neither better nor worse.",
+  "really.k5": "Here the crowd is the right witness, for the claim is about being known.",
+  "really.j5": "A town is not the whole earth.",
+  "really.b6": "How long she has lived here does not touch the crack.",
+  "really.k6": "How she looked at it bears on how sure she can be.",
+  "really.j6": "A crack is a reason to check at once, but it does not tell the day.",
+  "really.b7": "Manners tell nothing about beds and paths.",
+  "really.k7": "It sounds harsh, but it speaks of the plan and can be checked.",
+  "really.j7": "A flaw in one plan does not finish off every other plan.",
+  "really.k8": "It is a chain, and each link is an ordinary thing one can check.",
+  "really.j8": "A tile does matter, but the end is far too large and too soon.",
+  "really.b8": "His voice has nothing to do with the roof.",
+  "really.k9": "Two ways only, but for a simple lamp these really are the ways, and one was ruled out.",
+  "really.j9": "Help is the subject, but somebody can care and have no time.",
+  "really.b9": "Shoes give no reason to help.",
+  "really.k10": "A person is quoted, but on her own field and after a look at the ankle.",
+  "really.j10": "Her advice was for one ankle.",
+  "really.b10": "Her good work with patients does not make her a historian.",
+  "really.k11": "It is about the person, and it bears on whether to check her word.",
+  "really.j11": "A lie is a reason to look, not proof of an empty shed.",
+  "really.b11": "A loud laugh does not tell how many boxes there are.",
+  "really.j12": "Time is the subject, but two cases after an event do not show a cause.",
+  "really.k12": "This names how the clock makes people late, and it can be checked.",
+  "really.b12": "A friend’s kindness does not set a clock.",
+  "missing.i1": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i1.why": "It shows the link from one to many, which was only claimed.",
+  "missing.i2": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i2.why": "Then she would speak about her own field.",
+  "missing.i3": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i3.why": "A comparison tells whether the quiet had another reason.",
+  "missing.i4": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i4.why": "Not having been there bears on what he can know.",
+  "missing.i5": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i5.why": "Then there really are only two ways.",
+  "missing.i6": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i6.why": "Now all the swans were looked at, not only one.",
+  "missing.i7": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i7.why": "The value of the idea is what the vote is about.",
+  "missing.i8": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i8.why": "What he could see decides whether he can know.",
+  "missing.i9": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i9.why": "This ties buying to how long it lasts.",
+  "missing.i10": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i10.why": "A path from the fair to the fish has been found.",
+  "missing.i11": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i11.why": "People run for many reasons; the coat ties her to the key.",
+  "missing.i12": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i12.why": "It gives cases for a link that was only claimed.",
+  "missing.i13": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i13.why": "One yawn may come from a short night; forty answers say more.",
+  "missing.i14": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i14.why": "Only your own words can show that you want this.",
+  "missing.i15": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i15.why": "Surveys check the map; a frame does not.",
+  "missing.i16": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i16.why": "A large group can show what one night cannot.",
+  "missing.i17": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i17.why": "People have to be asked, not dogs.",
+  "missing.i18": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i18.why": "What lay under the wall counts, not how long he has lived there.",
+  "missing.i19": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i19.why": "Choosing by lot rules out other reasons.",
+  "missing.i20": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i20.why": "Coming later is not copying; the same forty notes point to it.",
+  "missing.i21": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i21.why": "To judge a soup one has to be able to taste it.",
+  "missing.i22": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i22.why": "A careful search makes “none” likely; not having seen one does not.",
+  "missing.i23": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i23.why": "Then its paper and ink fit 1810 and hardly any other time.",
+  "missing.i24": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i24.why": "Meeting is not planning; the letter shows a plan.",
+  "missing.i25": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i25.why": "What most pupils manage shows how hard it is.",
+  "missing.i26": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i26.why": "The rope measures what pride cannot.",
+  "missing.i27": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i27.why": "If the reason stays, the plan will fail again.",
+  "missing.i28": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i28.why": "A missing gas line speaks about the idea itself.",
+  "missing.i29": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i29.why": "The film can be laid beside his words.",
+  "missing.i30": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i30.why": "Then many pairs speak for length, and not only your two favorites."
+ }
+}

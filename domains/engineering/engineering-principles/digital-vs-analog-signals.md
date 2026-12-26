@@ -24,44 +24,70 @@ status: validated
 # Digital vs. Analog Signals
 
 ## Core Idea
-Signals carry information in electronic systems, and they come in two fundamental types. Analog signals vary continuously -- like a mercury thermometer that can read any temperature, an analog signal can take any value within its range. Digital signals exist in discrete states -- typically just two: high (on/1) and low (off/0). Analog signals represent the physical world naturally (temperature, pressure, and sound are inherently continuous), while digital signals are more resistant to noise, easier to store and process, and form the basis of all computing. Most modern engineering systems convert analog real-world signals to digital for processing and then convert back to analog for output.
+A signal carries a message. An analog signal can take any value and changes smoothly, like the height of water. A digital signal has only certain steps, mostly two: high and low. Noise changes an analog message a little, but a digital one stays exact while high and low can be told apart. Still, digital has gaps between its steps and between its samples.
 
 ## How It's Best Learned
-Connect a potentiometer (variable resistor) to a voltmeter -- turning the knob smoothly varies the voltage, demonstrating an analog signal. Then connect a push button that outputs either 0V or 5V -- pressed or not, demonstrating a digital signal. Discuss how a microphone produces an analog electrical signal that matches the continuous variations of sound, while a digital recording samples that signal thousands of times per second and stores each sample as a number.
+1. Draw a line of 70 mm on a slip of paper. This is an analog message.
+
+2. Write 1 0 1 1 0 0 1 0 on another slip. This is a digital one.
+
+3. Copy the line by eye. Turn the old slip over and copy the copy, eight times.
+
+4. Do the same with the code, quickly.
+
+5. Measure the last line and read the last code. What has changed?
+
+6. Now be a converter on squared paper. Draw a hill. Take a sample at every fourth square and round it. Then draw the hill again from the numbers only.
+
+7. Say what got lost.
+
+If you are stuck, ask: could the value stand anywhere in between? Then it is analog. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Digital is always better than analog. (Analog is better for some applications. Audio purists prefer analog amplifiers. Some sensor systems work better with analog processing. The choice depends on the application's requirements for noise immunity, precision, processing capability, and cost.)
-- Digital signals are perfectly precise. (Digital signals have finite resolution determined by the number of bits. An 8-bit digital signal can represent only 256 different values, while the original analog signal may vary continuously. Higher bit depth gives more precision but requires more processing and storage.)
-- Analog signals are old-fashioned and obsolete. (Every physical sensor -- temperature, pressure, light, sound -- produces an analog signal. The physical world IS analog. Digital processing is a tool applied to analog signals, not a replacement for them.)
-- A digital signal is either exactly 0V or exactly 5V. (Real digital signals have noise, rise times, and voltage levels that are not perfectly sharp. Digital circuits define voltage ranges -- anything below 0.8V counts as "low" and anything above 2.0V counts as "high" for standard TTL logic, for example.)
+- “Digital is always better.” It stands noise better, but it has steps and gaps in time.
+- “Digital is exact.” 8 bits have 256 steps, and what lies between is rounded.
+- The idea that “analog is out of date” is wrong. Light, sound and warmth change smoothly, so many sensors begin analog.
+- “A dial is analog, a number is digital.” A phone can draw a dial from numbers, so the signal counts, not the look.
+- “Noise cannot hurt digital.” Too much of it turns a 1 into a 0.
 
 ## Questions
 
 ```yaml
-- question: "A temperature sensor outputs a voltage proportional to temperature, smoothly varying from 0V to 5V. This is:"
+- question: "A sensor gives a smooth voltage from 0 to 5 V. A converter with 3 bits turns it into numbers. What gets lost?"
   type: multiple-choice
-  options: ["A digital signal", "An analog signal", "A binary signal", "A power signal"]
-  answer: 1
-  explanation: "The signal varies continuously and can take any value between 0V and 5V. This continuous variation makes it an analog signal. To process it digitally, it would need to be converted by an analog-to-digital converter (ADC)."
+  options: ["Nothing, since a digital number is always exact", "Everything between two of its 3 steps is rounded", "Everything between two of its 8 steps is rounded", "The whole signal, since a voltage is no number"]
+  answer: 2
+  explanation: "3 bits give 2 × 2 × 2 = 8 steps, so one step is about 0.6 V. A change smaller than that may not show. More bits make the steps finer, but never remove them."
 
 - question: "A digital signal can represent any value with perfect accuracy."
   type: true-false
   answer: false
-  explanation: "Digital signals have finite resolution. An 8-bit digital signal can only represent 256 discrete values. If the analog value falls between two digital levels, it is rounded to the nearest one -- this introduces a small error called quantization error. Higher bit depth reduces this error but never eliminates it completely."
+  explanation: "A digital number has steps. A value between two steps is rounded to the nearer one, so a small error stays. More bits make the steps finer, but never zero."
 
 - question: "Why are digital signals more resistant to noise than analog signals?"
   type: short-answer
-  answer: "A digital signal only needs to be recognized as 'high' or 'low' -- noise that shifts the voltage slightly does not change the interpretation. An analog signal's exact voltage IS the information, so any noise directly corrupts the data. As long as noise does not push a digital signal past the threshold between high and low, the information is perfectly preserved."
-  explanation: "This noise immunity is why digital communication has largely replaced analog. A digital signal can be transmitted over long distances, regenerated at relay points (restoring perfect high/low levels), and arrive identical to what was sent. An analog signal degrades with every meter of transmission as noise accumulates."
+  answer: "A digital signal only has to be read as high or low. A little noise does not change that, so the message stays the same. In an analog signal the exact voltage is the message. So each bit of noise changes it."
+  explanation: "A station on the way can read each high or low and send it on fresh. So the copy can be exact, as long as the noise stays small. An analog signal picks up more noise on the way, and nobody can take it all out again."
 ```
 
 ## Explainer
-The physical world speaks in **analog** -- temperature rises smoothly, sound pressure varies continuously, light intensity changes gradually. There are no sudden jumps between distinct levels; nature operates on a continuous spectrum. An analog signal mirrors this reality: a microphone converts sound waves into a continuously varying electrical voltage that rises and falls with the sound pressure.
+Turn a knob slowly, and a lamp gets brighter without steps. That is analog. Press a switch, and the lamp is on or off. That is digital.
 
-**Digital signals** take a fundamentally different approach. Instead of representing information as a continuous value, they use only two states: high and low, on and off, 1 and 0. A light switch is digital -- it is either on or off, with nothing in between. To represent the richness of the analog world, digital systems **sample** the analog signal thousands or millions of times per second and convert each sample into a number (a string of 1s and 0s). A CD records music by sampling the audio waveform 44,100 times per second, with each sample stored as a 16-bit number.
+A signal is a way of carrying a message. An analog signal is like the height of water: any value counts. That is its strength and its weakness. Noise, an unwanted change, makes a small error, and nobody can take it out again.
 
-Why go through this trouble? The answer is **noise immunity**. When an analog signal travels through a wire, it picks up noise -- random electrical interference from nearby motors, radio signals, and other sources. This noise is added to the signal and cannot be perfectly removed, degrading the information. A digital signal, by contrast, only needs to be recognized as "high" or "low." As long as the noise does not push the voltage past the threshold between these two states, the information is perfectly preserved. Digital signals can be **regenerated** at any point -- a relay station reads the 1s and 0s and retransmits a clean, noise-free copy.
+A digital signal knows only certain steps, mostly two: high and low. A slightly weak high is still a high. So a message can be copied a thousand times without change. But if the noise is so large that a high looks like a low, it fails.
 
-The trade-off is **resolution**. An analog signal can take any value -- it has infinite resolution in principle. A digital signal is limited to a finite number of levels determined by its **bit depth**. An 8-bit signal has 256 possible values; a 16-bit signal has 65,536. The gap between levels represents information that is lost in the conversion. Higher bit depth captures more detail but requires more processing power and storage space.
+How does warmth become a number? A converter does it. It reads an analog value and writes a number. Here is a worked example. A sensor gives 0 to 5 V for 0 to 50 °C. The converter has 8 bits.
 
-Modern engineering systems typically work in a three-stage pipeline: **sense** (analog sensors capture real-world data), **process** (analog-to-digital converters feed data to digital processors that analyze, filter, and decide), and **act** (digital-to-analog converters drive analog outputs like motors, speakers, and heaters). Understanding both signal types and how to convert between them is essential for any engineer working with electronic systems.
+1. Each bit doubles the steps: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256.
+2. One step is 5 ÷ 256, about 0.02 V. That is about 0.2 °C.
+3. At 23 °C the sensor gives 2.3 V.
+4. 2.3 ÷ 5 × 256 is about 118. This number is stored.
+5. Going back: 118 × 0.195 is about 23.0 °C.
+6. A change of 0.05 °C would not show, because it is smaller than one step.
+
+With 10 bits there would be 1,024 steps.
+
+The second limit is time. A converter looks only at certain moments. Each look is called a sample. A music CD takes 44,100 samples a second, because sound changes very fast. For the warmth of a lake, one an hour is enough.
+
+Many devices use both kinds. The microphone is analog. The numbers in the phone are digital. The sound from the speaker is analog again.

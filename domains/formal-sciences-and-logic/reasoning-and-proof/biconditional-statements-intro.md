@@ -20,48 +20,74 @@ status: validated
 # Biconditional Statements
 
 ## Core Idea
-A biconditional statement "P if and only if Q" (written P ↔ Q) means that P and Q are true together or false together. It is equivalent to both P → Q and Q → P being true simultaneously — the conditional works in both directions. In mathematics, biconditionals express exact equivalences: "A number is even if and only if it is divisible by 2." The biconditional is stronger than a one-way conditional because it says neither side can be true without the other.
+“P if and only if Q” makes two claims at once: if P, then Q; and if Q, then P. For example, a number is divisible by 10 if and only if it ends in 0. The two parts always go together: both are true or both are false. To break such a sentence, you need just one case where only one part is true.
 
 ## How It's Best Learned
-Start with definitions, which are natural biconditionals: "A triangle is equilateral if and only if all three sides are equal." Show that this means two things: (1) if a triangle is equilateral, then all three sides are equal, and (2) if all three sides are equal, then the triangle is equilateral. Compare with one-way conditionals: "If a shape is a square, then it has four right angles" (true) vs. "A shape is a square if and only if it has four right angles" (false — rectangles also have four right angles).
+1. Write down: “A figure is a square if and only if it has four right angles.”
+2. Split it into two sentences:
+“If it is a square, it has four right angles.”
+“If it has four right angles, it is a square.”
+3. Check each one by itself. Draw a figure that breaks one of them, such as a long rectangle.
+4. Mend it: “A figure is a square if and only if it has four right angles and four equal sides.”
+5. Check both directions again.
+6. Find a definition in a schoolbook. It probably says “if.” Try both directions, because both are meant.
+
+Stuck? Look for a case that has one feature and lacks the other. If you find one, the sentence is broken.
 
 ## Common Misconceptions
-- Thinking "if and only if" means the same as "if." The conditional "if P, then Q" only goes one direction. The biconditional requires both directions.
-- Not recognizing that definitions are biconditionals. When a textbook says "an integer is even if it is divisible by 2," the "if and only if" is implicit.
-- Believing a biconditional is true whenever both P and Q are true. It is also true when both are false — the requirement is that P and Q have the same truth value.
+- “‘If and only if’ is just a grand way to say ‘if.’” It says twice as much: the way there and the way back.
+- “If both parts are false, the sentence is false.” It holds then too. Only one true part with one false part breaks it.
+- “One direction is proved, so I am done.” The other direction needs a proof of its own.
+- “A definition says only ‘if,’ so it goes one way.” In mathematics a definition is meant both ways.
+- “I found a case where both are true, so it holds.” One case that fits is not all cases.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is a true biconditional statement?"
+- question: "Which sentence is true for all whole numbers from 1 up?"
   type: multiple-choice
   options:
-    - "A number is positive if and only if it is greater than 1"
-    - "A number is even if and only if it is divisible by 2"
-    - "A shape is a rectangle if and only if it has four sides"
-    - "An animal is a bird if and only if it can fly"
+    - "A number is prime if and only if it is odd."
+    - "A number is even if and only if it is divisible by 2."
+    - "A number is divisible by 3 if and only if it is divisible by 6."
+    - "A number has two digits if and only if it is larger than 9."
   answer: 1
-  explanation: "A number is even if and only if it is divisible by 2 — both directions hold: even implies divisible by 2, and divisible by 2 implies even. Option A fails because 0.5 is positive but not greater than 1. Option C fails because trapezoids have four sides but are not rectangles. Option D fails because penguins are birds but cannot fly, and bats can fly but are not birds."
+  explanation: "For “even” and “divisible by 2” both directions hold, because that is what even means. The others break. The number 9 is odd and not prime. It is also divisible by 3 and not by 6. The number 100 is larger than 9 and has three digits."
 
-- question: "The statement 'P if and only if Q' is true when P is true and Q is false."
+- question: "“P if and only if Q” is true when P is true and Q is false."
   type: true-false
   answer: false
-  explanation: "A biconditional P ↔ Q is true exactly when P and Q have the same truth value — both true or both false. When P is true and Q is false (or vice versa), the biconditional is false. This is because one of the two directions (P → Q or Q → P) fails."
+  explanation: "It is true only when both parts are true or both are false. If P is true and Q is false, the direction from P to Q is broken."
 
-- question: "Explain why the statement 'A quadrilateral is a square if and only if it has four equal sides' is false, and correct it."
+- question: "Why is this false: “A four-sided figure is a square if and only if it has four equal sides”? Mend it."
   type: short-answer
-  answer: "It is false because a rhombus has four equal sides but is not a square (it may lack right angles). The converse direction fails: four equal sides does not guarantee a square. A correct version: 'A quadrilateral is a square if and only if it has four equal sides and four right angles.'"
-  explanation: "Testing a biconditional requires checking both directions. The forward direction ('if square, then four equal sides') is true. The reverse direction ('if four equal sides, then square') is false — the rhombus is a counterexample. The corrected biconditional adds the condition about right angles, which eliminates the rhombus counterexample."
+  answer: "One direction holds: a square has four equal sides. The other fails: a rhombus that leans over has four equal sides and is no square. Mended: a four-sided figure is a square if and only if it has four equal sides and four right angles."
+  explanation: "Look at each direction by itself. One figure that breaks one direction is enough. After mending, check both directions again."
 ```
 
 ## Explainer
 
-You know that a conditional "If P, then Q" is a one-way street: it guarantees Q when P is true, but says nothing about P when Q is true. A biconditional "P if and only if Q" is a two-way street: it says P guarantees Q and Q guarantees P. Neither can be true without the other, and neither can be false without the other.
+A club has a rule: “You get the badge if you can tie all six knots.” Nia ties five and gets the badge as well. Was the rule broken? No. The rule does not say what happens to the others.
 
-Think of it as two conditionals packaged together. "P if and only if Q" means "If P, then Q" AND "If Q, then P." Both directions must hold. When mathematicians write "A number is prime if and only if it has exactly two distinct factors," they are making two claims at once: every prime has exactly two distinct factors, and every number with exactly two distinct factors is prime. If either direction failed, the biconditional would be false.
+Now change the rule: “You get the badge if and only if you can tie all six knots.” Now it is broken. The new sentence makes two promises. Whoever can tie all six gets the badge. And whoever has the badge can tie all six.
 
-The phrase "if and only if" is so common in mathematics that it has its own abbreviation: "iff" (with two f's). You will also see the symbol ↔ or ⇔. All three mean the same thing: the conditional works in both directions.
+Look at the four cases that can happen:
 
-Biconditionals appear naturally in definitions. When a textbook says "an integer n is even if it is divisible by 2," the unstated implication is "if and only if." Definitions are always biconditional because they establish exact equivalences — the defined term applies precisely when the defining condition holds, and does not apply otherwise. Recognizing this hidden biconditional structure in definitions will help you use them correctly in proofs.
+- All six knots and a badge: the rule is kept.
+- Not all six and no badge: kept.
+- All six and no badge: broken.
+- Not all six and a badge: broken.
 
-To check whether a biconditional is true, you must verify both directions and find counterexamples to test each. "A polygon is a triangle if and only if it has exactly three sides" — forward direction: every triangle has three sides (true); reverse direction: every three-sided polygon is a triangle (true). The biconditional holds. Now try: "A number is a perfect square if and only if it is positive." Forward: every perfect square is positive — but wait, 0 = 0² is a perfect square and is not positive. The forward direction fails, so the biconditional is false. You only need one counterexample in one direction to break a biconditional.
+So the two parts must be both true or both false. A sentence like this is called a biconditional. You can write it as “P ↔ Q” or “P iff Q,” with two f's.
+
+Here is a worked example with numbers. The claim is: “n is odd if and only if n + 1 is even.” Here n and k are whole numbers.
+
+Way 1: let n be odd, so n = 2k + 1. Then n + 1 = 2k + 2 = 2(k + 1). That is even.
+
+Way 2: let n + 1 be even, so n + 1 = 2k. Then n = 2k - 1 = 2(k - 1) + 1. That is odd.
+
+Only now is the claim proved. Way 1 alone would be half a proof.
+
+To break a biconditional, one case is enough. “A number is prime if and only if it is odd” falls with 9, which is odd and not prime. It also falls with 2, which is prime and not odd.
+
+Mathematicians mostly write just “if” in a definition, and they mean both ways. In daily talk, “if” often leaves the other direction open. When you need to be sure, ask.

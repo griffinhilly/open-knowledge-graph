@@ -1,0 +1,217 @@
+{
+  "title": "Meaning outside your head",
+  "intro": "You are learning a view about words. What a word picks out can depend on things outside your head.",
+  "errors": {
+    "taken-for-inside": {
+      "means": "Everything is made of something, so you may look there first.",
+      "next": "Ask: could the same thing be made of something quite different?"
+    },
+    "taken-for-use": {
+      "means": "We use nearly everything for something.",
+      "next": "Ask: would it still be one if nobody used it?"
+    },
+    "taken-for-looks": {
+      "means": "You know the thing by its look, so the look can seem to settle it.",
+      "next": "Ask: could something look just the same and not be one?"
+    },
+    "goes-by-the-look": {
+      "means": "The two look alike, so they can seem to be one and the same.",
+      "next": "Ask: are they the same kind of thing? What did people point to when this speaker learned the word?"
+    },
+    "goes-by-the-other-place": {
+      "means": "The word sounds the same in both places.",
+      "next": "Ask: where has this speaker learned the word?"
+    },
+    "gives-putnams-answer": {
+      "means": "Putnam's story stays in the mind.",
+      "next": "Ask: who is speaking here?"
+    }
+  },
+  "tasks": {
+    "what-settles-it": {
+      "title": "What settles it?",
+      "about": "This checks whether you can tell what settles that a word fits a thing."
+    },
+    "two-lands-one-word": {
+      "title": "Two lands, one word",
+      "about": "This checks what Putnam and a critic would say about one word in two places."
+    },
+    "ask-somebody-who-knows": {
+      "title": "Ask someone who knows",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Four words: {w}.",
+      "say": "For each word, write two things you know for certain.\nCould something look like that and not be one? What?\nWho could settle it, and with what?\nCompare:\n{x}\nCould you use a word rightly though you cannot test it? Write why.\nPutnam called this a division of labor: some use a word, some can test it. Find a word that others could ask you about.",
+      "watch": [
+        {
+          "see": "If you think you must not use a word you cannot test:",
+          "means": "Then we could hardly talk about trees, metals or illnesses.",
+          "next": "Ask whom you are leaning on when you use it."
+        },
+        {
+          "see": "If you found a word for which nobody has to be asked:",
+          "means": "Such words are often about looks, use or games.",
+          "next": "Put it on a list of its own."
+        },
+        {
+          "see": "If experts disagree or move the border:",
+          "means": "That happens too.",
+          "next": "Write what people did with “planet” when Pluto was dropped from the list."
+        },
+        {
+          "see": "If you want to test a stuff yourself:",
+          "means": "Looking, reading and asking are enough here.",
+          "next": "Taste nothing, light nothing and mix nothing."
+        }
+      ],
+      "values": {
+        "nearly everybody can say “elm” and “beech”; few can tell the trees apart; the two words still stand for two kinds": "Nearly everybody can say “elm” and “beech.” Few can tell the trees apart. The words still stand for two kinds.",
+        "many know: a metal, something that makes you ill, a hard stone, a big bird; the exact border is known to experts": "Many know: a metal, a thing that makes you ill, a hard stone, a big bird. Experts know the exact border.",
+        "one often knows a picture; whether this one here is a copper pipe, somebody else has to say": "You often know a picture. Whether this pipe is copper, somebody else has to say.",
+        "for fever a thermometer is enough; for the others one asks somebody who knows, or looks it up": "For fever a thermometer is enough. For the others, ask somebody who knows or look it up."
+      }
+    },
+    "the-twin-and-the-critic": {
+      "title": "Twin and critic",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "{s}: {x}.",
+      "say": "Write the story in eight sentences. Two people, one here and one there, think and feel the same about it.\nNobody can find the difference. Why? When does it happen?\nPutnam would say one word picks out two things. Write that.\nA critic says how they think of it is the same, and that counts. Make that strong.\nLet each ask the other a question. Answer both.\nWould your view change if the two were one kind grown in two places?",
+      "watch": [
+        {
+          "see": "If your two people think differently about it:",
+          "means": "Then the story proves nothing.",
+          "next": "Make them alike in all they know, see and taste."
+        },
+        {
+          "see": "If somebody in the story finds the difference:",
+          "means": "Then the difference is in their heads as well.",
+          "next": "Move the story to a time or place without the test."
+        },
+        {
+          "see": "If your critic only says “that is silly”:",
+          "means": "A critic needs a reason.",
+          "next": "Try: if I ask for “tiko,” I want this song, whatever bird it comes from."
+        },
+        {
+          "see": "If you want to know who has won:",
+          "means": "The question is argued to this day.",
+          "next": "Write which answer seemed weaker to you, and why."
+        }
+      ],
+      "values": {
+        "two islands with a bird called “tiko”": "Two islands with a bird called “tiko”",
+        "the same feathers and song, two kinds that are not related": "the same feathers and song, but two kinds that are not related",
+        "two valleys with a stone called “bren”": "Two valleys with a stone called “bren”",
+        "the same weight in the hand, two different make-ups": "the same weight in the hand, but two different make-ups",
+        "two villages with a spice called “sar”": "Two villages with a spice called “sar”",
+        "the same smell and taste, one from a seed, one from a root": "the same smell and taste, but one from a seed and one from a root",
+        "two planets with a snow called “fil”": "Two planets with a snow called “fil”",
+        "the same cold flakes, two different stuffs": "the same cold flakes, but two different stuffs"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "Fool's gold shines as well. A test of the stuff decides.",
+    "g1.r2": "It could be another clear liquid. What it is made of decides.",
+    "g1.r3": "Paint does not change the animal.",
+    "g1.r4": "Many powders are white. Never taste to find out.",
+    "g1.r5": "Glass can be cut in the same way. The make-up decides.",
+    "g1.r6": "They look alike. What it descends from decides.",
+    "g1.r7": "A thin coat of silver looks the same.",
+    "g1.r8": "It belongs to the kind by descent, even without fruit.",
+    "g1.r9": "It has only the look of one.",
+    "g1.r10": "It no longer looks like one. Its origin decides.",
+    "g1.r11": "One sees nothing. What the gas is made of decides.",
+    "g1.r12": "It is one if the railroad gave it out as one.",
+    "g1.r13": "It becomes one when people use it as one.",
+    "g1.r14": "It is one because the runners have agreed on it.",
+    "g1.r15": "Where people paid with shells, it was.",
+    "g1.r16": "It is one when a group takes it for its sign.",
+    "g1.r17": "It was one if children were taught there.",
+    "g1.r18": "The sun rises as always. People have made the day free.",
+    "g1.r19": "A button could be one, if both players agree.",
+    "g1.r20": "It is one if somebody works with it.",
+    "g1.r21": "The vote made her so, not her looks.",
+    "g1.r22": "It is, since the members have settled on it.",
+    "g1.r23": "One looks in good light, and that is enough.",
+    "g1.r24": "Its shape decides, be it of clay or tin.",
+    "g1.r25": "The hand decides.",
+    "g1.r26": "The ear decides, or a tuning device.",
+    "g1.r27": "Painted, woven or printed: stripes are stripes.",
+    "g1.r28": "One sees and hears it.",
+    "g1.r29": "The finger tells, whatever the wall is made of.",
+    "g1.r30": "A look up is enough.",
+    "g1.r31": "It is if light flashes on it, be it steel or plastic.",
+    "g1.r32": "Touching it is enough, for the word is about how it feels.",
+    "g1.r33": "Sugar or marzipan, the outline decides.",
+    "g1": "Does the word fit this thing? What settles it in the end? Tap one. Then tap the check mark.",
+    "g1.i": "what it is made of or descends from, whatever it looks like",
+    "g1.u": "what people made it for or have agreed on",
+    "g1.l": "how it looks, sounds or feels",
+    "g2.i1": "By Putnam’s view, what does Ada from Oro pick out with “lim”? Tap one. Then tap the check mark.",
+    "g2.i1.why": "Ada learned the word from what is there: the fruit of the Oro trees. That Ada could not tell the two apart does not change this.",
+    "g2.i2": "Ben from Una comes to Oro, sees what is there and says at once: “That is lim!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i2.why": "Ben’s word picks out the fruit of the Una trees. What lies here is the fruit of the Oro trees. Nobody notices the mistake, and it is one all the same.",
+    "g2.i3": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ada and Ben? Tap one. Then tap the check mark.",
+    "g2.i3.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the fruits differ.",
+    "g2.i4": "By Putnam’s view, what does Kim from Hal pick out with “dorn”? Tap one. Then tap the check mark.",
+    "g2.i4.why": "Kim learned the word from what is there: the stone of Hal. That Kim could not tell the two apart does not change this.",
+    "g2.i5": "Leo from Mir comes to Hal, sees what is there and says at once: “That is dorn!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i5.why": "Leo’s word picks out the stone of Mir. What lies here is the stone of Hal. Nobody notices the mistake, and it is one all the same.",
+    "g2.i6": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Kim and Leo? Tap one. Then tap the check mark.",
+    "g2.i6.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i7": "By Putnam’s view, what does Rosa from the Star pick out with “pim”? Tap one. Then tap the check mark.",
+    "g2.i7.why": "Rosa learned the word from what is there: the animals on the Star. That Rosa could not tell the two apart does not change this.",
+    "g2.i8": "Tim from the Sun comes to the Star, sees what is there and says at once: “That is pim!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i8.why": "Tim’s word picks out the animals on the Sun. These are the animals on the Star. Nobody notices the mistake, and it is one all the same.",
+    "g2.i9": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Rosa and Tim? Tap one. Then tap the check mark.",
+    "g2.i9.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the animals differ.",
+    "g2.i10": "By Putnam’s view, what does Omar from Ley pick out with “sol”? Tap one. Then tap the check mark.",
+    "g2.i10.why": "Omar learned the word from what is there: the juice of the root. That Omar could not tell the two apart does not change this.",
+    "g2.i11": "Uma from Bry comes to Ley, sees what is there and says at once: “That is sol!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i11.why": "Uma’s word picks out the juice from the rock. What lies here is the juice of the root. Nobody notices the mistake, and it is one all the same.",
+    "g2.i12": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Omar and Uma? Tap one. Then tap the check mark.",
+    "g2.i12.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i13": "By Putnam’s view, what does Mei from the earth pick out with “water”? Tap one. Then tap the check mark.",
+    "g2.i13.why": "Mei learned the word from what is there: H2O. That Mei could not tell the two apart does not change this.",
+    "g2.i14": "Twin Mei comes to the earth from the far planet and looks. She says at once: “That is water!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i14.why": "Twin Mei’s word picks out XYZ. What lies here is H2O. Nobody notices the mistake, and it is one all the same.",
+    "g2.i15": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Mei and twin Mei? Tap one. Then tap the check mark.",
+    "g2.i15.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i16": "By Putnam’s view, what does Hugo from the north pick out with “fell”? Tap one. Then tap the check mark.",
+    "g2.i16.why": "Hugo learned the word from what is there: the goat wool. That Hugo could not tell the two apart does not change this.",
+    "g2.i17": "Nina from the south comes to the north, sees what is there and says at once: “That is fell!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i17.why": "Nina’s word picks out the bush threads. What lies here is the goat wool. Nobody notices the mistake, and it is one all the same.",
+    "g2.i18": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Hugo and Nina? Tap one. Then tap the check mark.",
+    "g2.i18.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i19": "By Putnam’s view, what does Finn from Tam pick out with “kel”? Tap one. Then tap the check mark.",
+    "g2.i19.why": "Finn learned the word from what is there: the stone that was once wood. That Finn could not tell the two apart does not change this.",
+    "g2.i20": "Lea from Rin comes to Tam, sees what is there and says at once: “That is kel!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i20.why": "Lea’s word picks out the stone that never lived. What lies here is the stone that was once wood. Nobody notices the mistake, and it is one all the same.",
+    "g2.i21": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Finn and Lea? Tap one. Then tap the check mark.",
+    "g2.i21.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i22": "By Putnam’s view, what does Ira from the bay Ost pick out with “arl”? Tap one. Then tap the check mark.",
+    "g2.i22.why": "Ira learned the word from what is there: the silver fish. That Ira could not tell the two apart does not change this.",
+    "g2.i23": "Kofi, from the bay West, visits the bay Ost. Kofi says at once: “That is arl!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i23.why": "Kofi’s word picks out the silver snail. What lies here is the silver fish. Nobody notices the mistake, and it is one all the same.",
+    "g2.i24": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ira and Kofi? Tap one. Then tap the check mark.",
+    "g2.i24.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the animals differ.",
+    "g2.i25": "By Putnam’s view, what does Sol from the land of the beetle pick out with “rosh”? Tap one. Then tap the check mark.",
+    "g2.i25.why": "Sol learned the word from what is there: the dye from the beetle. That Sol could not tell the two apart does not change this.",
+    "g2.i26": "Gita, from the land of the clay, visits the land of the beetle. Gita says at once: “That is rosh!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i26.why": "Gita’s word picks out the dye from the clay. What lies here is the dye from the beetle. Nobody notices the mistake, and it is one all the same.",
+    "g2.i27": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Sol and Gita? Tap one. Then tap the check mark.",
+    "g2.i27.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+    "g2.i28": "By Putnam’s view, what does Paul from Alm pick out with “vey”? Tap one. Then tap the check mark.",
+    "g2.i28.why": "Paul learned the word from what is there: the cousin of the rose. That Paul could not tell the two apart does not change this.",
+    "g2.i29": "Ruta from Bern comes to Alm, sees what is there and says at once: “That is vey!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i29.why": "Ruta’s word picks out the cousin of the bean. What lies here is the cousin of the rose. Nobody notices the mistake, and it is one all the same.",
+    "g2.i30": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Paul and Ruta? Tap one. Then tap the check mark.",
+    "g2.i30.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the flowers differ.",
+    "g2.i31": "By Putnam’s view, what does Ola from Nor pick out with “tam”? Tap one. Then tap the check mark.",
+    "g2.i31.why": "Ola learned the word from what is there: the bark from Nor. That Ola could not tell the two apart does not change this.",
+    "g2.i32": "Dev from Sud comes to Nor, sees what is there and says at once: “That is tam!” What does Putnam’s view say to that? Tap one. Then tap the check mark.",
+    "g2.i32.why": "Dev’s word picks out the bark from Sud. What lies here is the bark from Nor. Nobody notices the mistake, and it is one all the same.",
+    "g2.i33": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ola and Dev? Tap one. Then tap the check mark.",
+    "g2.i33.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ."
+  }
+}

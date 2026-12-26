@@ -1,0 +1,260 @@
+{
+ "title": "Melting, boiling, freezing",
+ "intro": "You are learning where energy goes when something melts, boils or freezes. You calculate it and test claims.",
+ "errors": {
+  "thinks-mass-does-not-count": {
+   "means": "You may have left out the mass.",
+   "next": "The number holds for one kilogram or gram, so multiply."
+  },
+  "takes-the-number-for-boiling": {
+   "means": "You may have used the number for boiling.",
+   "next": "Use 334 for melting, 2,260 for boiling away."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "takes-the-number-for-melting": {
+   "means": "You may have used the number for melting.",
+   "next": "Use 2,260 for boiling away, 334 for melting."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "thinks-less-comes-back": {
+   "means": "You may have given off only part of the energy.",
+   "next": "As much comes out at freezing as went in at melting."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "lets-it-warm-while-melting": {
+   "means": "You may have let the temperature rise during the change.",
+   "next": "While two states are there, the energy changes the state."
+  },
+  "lets-it-get-colder": {
+   "means": "You may have let it get colder.",
+   "next": "Energy comes in while it boils, and the water stays at 100 °C."
+  },
+  "leaves-out-the-melting": {
+   "means": "You may have counted the warming only.",
+   "next": "Melt the ice first, then warm the water."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "ph-as-w": {
+   "means": "Warmth comes in, so it can seem to get warmer.",
+   "next": "Ask whether it melts, boils or dries up at that moment."
+  },
+  "ph-as-c": {
+   "means": "Heating is mentioned, which can suggest a change.",
+   "next": "Ask whether solid turns to liquid, or liquid to gas."
+  },
+  "ph-as-o": {
+   "means": "The thing changes its state, which can seem like giving off.",
+   "next": "Ask whether it is freezing, condensing or cooling."
+  }
+ },
+ "tasks": {
+  "kilograms-and-kilojoules": {
+   "title": "Kilograms and kilojoules",
+   "about": "x is the mass that melts, in kilograms, and y is the energy in kilojoules. The fixed number is what 1 kg of a made-up material takes to melt. Water takes 334. Type the number only."
+  },
+  "melt-boil-freeze": {
+   "title": "Melt, boil, freeze",
+   "about": "This checks that you can work out the energy of a change of state."
+  },
+  "warms-changes-or-gives-off": {
+   "title": "Warms, changes or gives off?",
+   "about": "This checks that you can tell where the energy goes."
+  },
+  "ice-that-stays-at-zero": {
+   "title": "Ice that stays at zero",
+   "materials": "a clear plastic cup; ice cubes; cool water; a thermometer without mercury; a spoon; paper; a towel under the cup",
+   "setup": "The cup: {s}.\nLeave it on the table in the room.",
+   "say": "1. Stir gently and read every 5 minutes. Write down the degrees and “ice” or “no ice”.\n2. Go on for 15 minutes after the last ice has gone.\n3. Draw temperature against time, and mark the flat stretch.\n4. Answer this: {q}\n5. Heat came in from the room all the time. Where did it go in the flat stretch?",
+   "watch": [
+    {
+     "see": "If it shows 2 or 3 degrees while there is ice:",
+     "means": "The water was not stirred, or the thermometer is a little off.",
+     "next": "Stir, and hold the tip among the ice."
+    },
+    {
+     "see": "If you say that no heat came in:",
+     "means": "The ice melted, and something paid for that.",
+     "next": "Feel the cup: it takes warmth from your hand."
+    },
+    {
+     "see": "If your line is flat and then rises:",
+     "means": "That is the whole topic in one picture.",
+     "next": "Sketch the line from ice at −20 °C to steam."
+    }
+   ],
+   "safety": "Take ice with a spoon, not with wet fingers, since it can stick. Ice is a choking risk for a child under 3 or one who mouths things. Keep cubes and thermometers away from them. Do not use a mercury thermometer: silver liquid inside means mercury. Wipe up drips. Heat nothing.",
+   "values": {
+    "cup half full of ice, water poured over it": "cup half full of ice, with water poured over it",
+    "how long does it stay near 0 °C?": "How long does it stay near 0 °C?",
+    "when is the last ice gone?": "When is the last ice gone?",
+    "cup half full of small ice cubes, water poured over them": "cup half full of small ice cubes, with water poured over them",
+    "would large cubes reach 0 °C as soon?": "Would large cubes reach 0 °C as soon?",
+    "a quarter cup of ice, with twice as much water": "a quarter cup of ice, with twice as much water",
+    "cup half full of ice, water poured over it, wrapped in a towel": "cup half full of ice, with water poured over it and a towel wrapped round it",
+    "why does the towel make the ice last longer?": "Why does the towel make the ice last longer?",
+    "cup half full of ice, water poured over it, set in a bowl of cool tap water": "cup half full of ice, with water poured over it, in a bowl of cool tap water",
+    "why does the ice go faster than in air?": "Why does the ice go faster than in air?"
+   }
+  },
+  "mend-the-melting-claim": {
+   "title": "Mend the heat claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Draw a small graph, with energy to the right and temperature up.",
+   "watch": [
+    {
+     "see": "If you say that the heat disappears:",
+     "means": "It is stored in the looser state of the particles.",
+     "next": "Ask where it comes out again. It does so at freezing."
+    },
+    {
+     "see": "If your graph has flat stretches:",
+     "means": "That is right.",
+     "next": "Which one is longer, melting or boiling?"
+    },
+    {
+     "see": "If you explain the steam burn:",
+     "means": "So keep hands and face out of steam.",
+     "next": "Ask why a steam pipe heats a room so well."
+    }
+   ],
+   "safety": "On paper only. Nobody tries anything with boiling water or steam.",
+   "values": {
+    "ice at 0 °C with 334 kJ for each kilogram: water, still at 0 °C": "Ice at 0 °C takes in 334 kJ for each kilogram and becomes water, still at 0 °C.",
+    "it stays at about 100 °C and only boils away faster; a small flame saves energy": "It stays at about 100 °C and only boils away faster. A small flame saves energy.",
+    "each gram of steam gives off about 2,260 J when it condenses, before it even begins to cool": "Each gram of steam gives off about 2,260 J when it condenses, before it even begins to cool.",
+    "freezing gives off energy: 334 J for each gram; the freezer carries it away": "Freezing gives off energy, 334 J for each gram. The freezer carries it away.",
+    "334 against 2,260 kJ for each kilogram: 2,260 / 334 is nearly 7": "It is 334 against 2,260 kJ for each kilogram. 2,260 ÷ 334 is nearly 7.",
+    "When you heat something, it always gets warmer.": "When you heat something, it always gets warmer.",
+    "Turn the stove up under boiling water, and the noodles cook hotter.": "Turn the stove up under boiling water, and the noodles cook hotter.",
+    "Steam at 100 °C burns no worse than water at 100 °C.": "Steam at 100 °C burns no worse than water at 100 °C.",
+    "Freezing takes in cold.": "Freezing takes in cold.",
+    "Melting and boiling away take about the same energy.": "Melting and boiling away take about the same energy."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i1.why": "2 × 334 = 668 kJ.",
+  "num.i2": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i2.why": "0.5 × 334 = 167 kJ.",
+  "num.i3": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i3.why": "10 × 334 = 3,340 kJ.",
+  "num.i4": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i4.why": "3 × 334 = 1,002 kJ.",
+  "num.i5": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 × 2,260 = 4,520 kJ.",
+  "num.i6": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i6.why": "0.1 × 2,260 = 226 kJ.",
+  "num.i7": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i7.why": "0.5 × 2,260 = 1,130 kJ.",
+  "num.i8": "How much energy does it take in? Tap one. Then tap the check mark.",
+  "num.i8.why": "3 × 2,260 = 6,780 kJ.",
+  "num.i9": "How much energy is given off? Tap one. Then tap the check mark.",
+  "num.i9.why": "Freezing gives off what melting takes: 20 × 334 = 6,680 J given off.",
+  "num.i10": "How much energy is given off? Tap one. Then tap the check mark.",
+  "num.i10.why": "Freezing gives off what melting takes: 100 × 334 = 33,400 J given off.",
+  "num.i11": "How much energy is given off? Tap one. Then tap the check mark.",
+  "num.i11.why": "Freezing gives off what melting takes: 5 × 334 = 1,670 J given off.",
+  "num.i12": "How much energy is given off? Tap one. Then tap the check mark.",
+  "num.i12.why": "Freezing gives off what melting takes: 50 × 334 = 16,700 J given off.",
+  "num.i13": "How much of the ice melts? Tap one. Then tap the check mark.",
+  "num.i13.why": "668 ÷ 334 = 2 kg.",
+  "num.i14": "How much of the ice melts? Tap one. Then tap the check mark.",
+  "num.i14.why": "33.4 ÷ 334 = 0.1 kg.",
+  "num.i15": "How much of the ice melts? Tap one. Then tap the check mark.",
+  "num.i15.why": "167 ÷ 334 = 0.5 kg.",
+  "num.i16": "How much of the ice melts? Tap one. Then tap the check mark.",
+  "num.i16.why": "1,002 ÷ 334 = 3 kg.",
+  "num.i17": "How warm is it in there then? Tap one. Then tap the check mark.",
+  "num.i17.why": "The energy melts ice; as long as ice is left, it stays at 0 °C.",
+  "num.i18": "How warm is it in there then? Tap one. Then tap the check mark.",
+  "num.i18.why": "The energy melts ice; as long as ice is left, it stays at 0 °C.",
+  "num.i19": "How warm is it in there then? Tap one. Then tap the check mark.",
+  "num.i19.why": "The energy turns water to steam faster; the water stays at 100 °C.",
+  "num.i20": "How warm is it in there then? Tap one. Then tap the check mark.",
+  "num.i20.why": "The energy turns water to steam faster; the water stays at 100 °C.",
+  "num.i21": "How much energy is needed in all? Tap one. Then tap the check mark.",
+  "num.i21.why": "Melting: 1 × 334 = 334 kJ. Warming: 1 × 4.2 × 10 = 42 kJ. Together: 334 + 42 = 376 kJ.",
+  "num.i22": "How much energy is needed in all? Tap one. Then tap the check mark.",
+  "num.i22.why": "Melting: 2 × 334 = 668 kJ. Warming: 2 × 4.2 × 20 = 168 kJ. Together: 668 + 168 = 836 kJ.",
+  "num.i23": "How much energy is needed in all? Tap one. Then tap the check mark.",
+  "num.i23.why": "Melting: 1 × 334 = 334 kJ. Warming: 1 × 4.2 × 30 = 126 kJ. Together: 334 + 126 = 460 kJ.",
+  "num.i24": "How much energy is needed in all? Tap one. Then tap the check mark.",
+  "num.i24.why": "Melting: 3 × 334 = 1,002 kJ. Warming: 3 × 4.2 × 10 = 126 kJ. Together: 1,002 + 126 = 1,128 kJ.",
+  "num.i25": "How long does it take to melt? Tap one. Then tap the check mark.",
+  "num.i25.why": "1 × 334 = 334 kJ; 334 ÷ 2 = 167 s.",
+  "num.i26": "How long does it take to melt? Tap one. Then tap the check mark.",
+  "num.i26.why": "2 × 334 = 668 kJ; 668 ÷ 4 = 167 s.",
+  "num.i27": "How long does it take to melt? Tap one. Then tap the check mark.",
+  "num.i27.why": "0.5 × 334 = 167 kJ; 167 ÷ 2 = 83.5 s.",
+  "num.i28": "How long does it take to melt? Tap one. Then tap the check mark.",
+  "num.i28.why": "6 × 334 = 2,004 kJ; 2,004 ÷ 3 = 668 s.",
+  "num.i29": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i29.why": "4 × 60 = 240, while the temperature stays.",
+  "num.i30": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i30.why": "3 × 25 = 75, while the temperature stays.",
+  "num.i31": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i31.why": "2 × 110 = 220, while the temperature stays.",
+  "num.i32": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i32.why": "5 × 80 = 400, while the temperature stays.",
+  "ph.w": "Every item has its own reason.",
+  "ph.r1": "The cube warms to 0 °C before it can melt.",
+  "ph.r2": "Water at 40 °C is far from boiling, so it warms.",
+  "ph.r3": "The steam is already a gas, so it only gets hotter.",
+  "ph.r4": "The chocolate warms but does not melt yet.",
+  "ph.r5": "The melting is over, so the water warms.",
+  "ph.r6": "The iron is still firm, so it gets hotter.",
+  "ph.r7": "Frozen soil warms toward 0 °C before it thaws.",
+  "ph.r8": "Wax at 30 °C is still hard, so it only warms.",
+  "ph.r9": "The water stays liquid and only gets warmer.",
+  "ph.r10": "The peas stay frozen and only get less cold.",
+  "ph.c": "Every item has its own reason.",
+  "ph.r11": "The ice melts and stays at about 0 °C.",
+  "ph.r12": "The bubbles of steam take the energy.",
+  "ph.r13": "Solid wax becomes liquid.",
+  "ph.r14": "The snow melts instead of getting warmer.",
+  "ph.r15": "Drying sweat takes energy from the body.",
+  "ph.r16": "Dry ice turns from solid straight to gas.",
+  "ph.r17": "The water in the laundry turns to vapor.",
+  "ph.r18": "The butter changes from solid to liquid.",
+  "ph.r19": "The energy goes into melting the iron.",
+  "ph.r20": "The liquid turns to gas and leaves the skin cool.",
+  "ph.o": "Every item has its own reason.",
+  "ph.r21": "The water freezes and gives off energy, which the freezer carries away.",
+  "ph.r22": "Vapor turns to drops and gives off energy.",
+  "ph.r23": "The steam condenses and hands much energy to the lid.",
+  "ph.r24": "The lava gives energy to air and ground.",
+  "ph.r25": "Vapor turns to liquid and gives off energy.",
+  "ph.r26": "The freezing water gives off energy and keeps the blossoms near 0 °C.",
+  "ph.r27": "The chocolate gives energy to the cool mold.",
+  "ph.r28": "The lake gives energy to the cold air.",
+  "ph.r29": "Vapor turns straight to ice and gives off energy.",
+  "ph.r30": "The soup cools down.",
+  "ph": "The thing named: what does the energy do? Tap one. Then tap the check mark."
+ }
+}

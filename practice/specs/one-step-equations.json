@@ -1,0 +1,576 @@
+{
+ "topic": "one-step-equations",
+ "learner": "self",
+ "understand": {
+  "meaning": "an equation says that both sides are equal; a solution is a number that makes it true",
+  "same": "do the same to both sides and they stay equal",
+  "undo": "choose the step that undoes what was done to x: + and −, × and ÷",
+  "check": "put the number back into the first equation"
+ },
+ "can": {
+  "undo-plus-and-minus": {
+   "claim": "produce",
+   "does": "solves equations such as x + 5 = −3"
+  },
+  "undo-times-and-divided": {
+   "claim": "produce",
+   "does": "solves equations such as −4x = 28 and x/3 = −6"
+  },
+  "same-on-both-sides": {
+   "claim": "transfer",
+   "does": "chooses steps, sets up equations from stories, checks solutions, finds slips"
+  },
+  "cups-and-counters": {
+   "claim": "explain",
+   "does": "lays an equation with cups and counters and explains each step"
+  }
+ },
+ "errors": {
+  "changes-one-side-only": {
+   "looks": "changes one side only",
+   "suggests": "then the sides are no longer equal",
+   "next": "do the same on the other side"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "adds-instead-of-dividing": {
+   "looks": "adds where dividing is right",
+   "suggests": "times is undone by dividing",
+   "next": "what was done to x?"
+  },
+  "thinks-zero-is-no-answer": {
+   "looks": "thinks that 0 or a negative number is no solution, or that there is none",
+   "suggests": "zero is a number like others",
+   "next": "put 0 in and look"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by the signs on the page",
+   "suggests": "commas separate elements",
+   "next": "how many elements does each set have?"
+  },
+  "mixes-up-expression-and-equation": {
+   "looks": "mixes up expression, equation and inequality",
+   "suggests": "an expression says nothing that could be true or false",
+   "next": "which sign stands in it: =, <, or none?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "reads-equals-as-the-result": {
+   "looks": "reads the equals sign as “here comes the result”",
+   "suggests": "it says that both sides are equal",
+   "next": "work out each side"
+  },
+  "thinks-the-solution-moves-too": {
+   "looks": "thinks that x changes when both sides change",
+   "suggests": "the same step on both sides keeps the solution",
+   "next": "solve both"
+  },
+  "divides-instead-of-subtracting": {
+   "looks": "divides where taking away is right",
+   "suggests": "plus is undone by minus",
+   "next": "what was done to x?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "undo-plus-and-minus",
+   "can": "undo-plus-and-minus",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   }
+  },
+  {
+   "id": "undo-times-and-divided",
+   "can": "undo-times-and-divided",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times",
+     "divide"
+    ],
+    "neg": 0.5
+   }
+  },
+  {
+   "id": "same-on-both-sides",
+   "can": "same-on-both-sides",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "eqone",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x + 8 = 13",
+      "a": "take 8 from both sides",
+      "no": {
+       "add 8 to both sides": "does-the-same-instead-of-the-opposite",
+       "take 8 from the left side only": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "6x = 42",
+      "a": "7",
+      "no": {
+       "36": "subtracts-instead-of-dividing",
+       "252": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x/3 = 6",
+      "a": "18",
+      "no": {
+       "2": "does-the-same-instead-of-the-opposite",
+       "9": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x − 7 = −2",
+      "a": "5",
+      "no": {
+       "9": "loses-the-minus",
+       "−9": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "−x = 6",
+      "a": "−6",
+      "no": {
+       "6": "loses-the-minus",
+       "No number fits.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−4x = 12",
+      "a": "−3",
+      "no": {
+       "3": "loses-the-minus",
+       "16": "adds-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x + 9 = 9",
+      "a": "0",
+      "no": {
+       "18": "does-the-same-instead-of-the-opposite",
+       "none": "thinks-zero-is-no-answer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "0.5x = 9",
+      "a": "18",
+      "no": {
+       "4.5": "does-the-same-instead-of-the-opposite",
+       "8.5": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(2/3)x = 8",
+      "a": "12",
+      "no": {
+       "about 5.3": "does-the-same-instead-of-the-opposite",
+       "about 7.3": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "9 = x + 14",
+      "a": "−5",
+      "no": {
+       "5": "turns-the-subtraction-around",
+       "23": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "3x = x + 8",
+      "a": "4",
+      "no": {
+       "2": "does-not-test-the-claim",
+       "8": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x + 4 = 9",
+      "a": "when you know every x that makes it true",
+      "no": {
+       "when x stands on the left": "goes-by-the-look",
+       "when you have found a whole number": "claims-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x stands for a number that you do not know.",
+      "a": "x + 4 = 9",
+      "no": {
+       "x + 4": "mixes-up-expression-and-equation",
+       "9x − 4": "mixes-up-expression-and-equation"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "6x = 0",
+      "a": "0",
+      "no": {
+       "6": "may-be-guessing",
+       "−6": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "0 × x = 5",
+      "a": "none at all",
+      "no": {
+       "0": "does-not-test-the-claim",
+       "5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You spend 14 dollars and have 23 left. x is the money you had.",
+      "a": "x − 14 = 23",
+      "no": {
+       "x + 14 = 23": "adds-instead-of-subtracting",
+       "14 − x = 23": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "8 equal bags weigh 20 kg together. x is the weight of one.",
+      "a": "8 × x = 20",
+      "no": {
+       "x/8 = 20": "divides-instead-of-multiplying",
+       "x + 8 = 20": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A third of the trees are oaks. There are 15 oaks. x is the number of all trees.",
+      "a": "x/3 = 15",
+      "no": {
+       "3x = 15": "multiplies-instead-of-dividing",
+       "x − 3 = 15": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: x + 9 = 4\nLine 2: x = 4 + 9\nLine 3: x = 13",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: −3x = 12\nLine 2: x = 12 ÷ (−3)\nLine 3: x = 4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x/5 = 10\nLine 2: x = 10 × 5\nLine 3: x = 50",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 7x = 21\nLine 2: x = 21 − 7\nLine 3: x = 14",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Somebody says: 2x = 26, so x = 6.",
+      "a": "2 × 6 is 12, not 26.",
+      "no": {
+       "6 is not half of 24.": "misses-the-reason",
+       "26 is an even number.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "7 + 9 = … + 4",
+      "a": "12",
+      "no": {
+       "16": "reads-equals-as-the-result",
+       "20": "reads-equals-as-the-result"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "x + 2 = 5 is turned into x + 12 = 15.",
+      "a": "It stays the same number.",
+      "no": {
+       "x is 10 larger now.": "thinks-the-solution-moves-too",
+       "x is 12 larger now.": "thinks-the-solution-moves-too"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Somebody multiplies both sides of x + 2 = 5 by 0.",
+      "a": "Then every number would be a solution.",
+      "no": {
+       "Then x would be below zero.": "misses-the-reason",
+       "Nobody can multiply by 0.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x + 1/4 = 1",
+      "a": "3/4",
+      "no": {
+       "4": "divides-instead-of-subtracting",
+       "5/4": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−7 + x = −2",
+      "a": "5",
+      "no": {
+       "−9": "does-the-same-instead-of-the-opposite",
+       "−5": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x − (−4) = 10",
+      "a": "6",
+      "no": {
+       "14": "subtracts-instead-of-adding",
+       "−6": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x + 6 = 10",
+      "a": "3x − 2 = 10",
+      "no": {
+       "x − 6 = 10": "goes-by-the-look",
+       "x + 10 = 6": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "240 km at 80 km an hour. x is the number of hours.",
+      "a": "80 × x = 240",
+      "no": {
+       "x + 80 = 240": "adds-instead-of-multiplying",
+       "x/80 = 240": "divides-instead-of-multiplying"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cups-and-counters",
+   "can": "cups-and-counters",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "x + 5 = 12",
+      "c": "one cup",
+      "l": "1 cup and 5 counters",
+      "r": "12 counters",
+      "s": "take 5 from both sides",
+      "v": "7",
+      "f": "x + 12 = 5"
+     },
+     {
+      "e": "3x = 12",
+      "c": "three cups",
+      "l": "3 cups",
+      "r": "12 counters",
+      "s": "share the right side into 3 equal groups, one for each cup",
+      "v": "4",
+      "f": "−3x = 12"
+     },
+     {
+      "e": "x + 8 = 11",
+      "c": "one cup",
+      "l": "1 cup and 8 counters",
+      "r": "11 counters",
+      "s": "take 8 from both sides",
+      "v": "3",
+      "f": "x + 11 = 8"
+     },
+     {
+      "e": "4x = 12",
+      "c": "four cups",
+      "l": "4 cups",
+      "r": "12 counters",
+      "s": "share the right side into 4 equal groups, one for each cup",
+      "v": "3",
+      "f": "−4x = 12"
+     }
+    ]
+   },
+   "materials": "{c}, up to 25 counters (coins, buttons, dried beans), a string or a line on paper; or draw it all",
+   "setup": "the equation is {e}; lay the string down the middle as the equals sign; left: {l}; right: {r}; a cup stands for x, and equal cups hide equal numbers",
+   "ask": "how many counters must hide under each cup? find it with a step that you do on both sides ({s}) | write the step under the equation, then the solution (x = {v}) | check: put {v} counters under each cup and compare both sides | now {f}: why can the cups not show this one? solve it on paper and check | make up a story for {e} and one for an equation with the solution −2",
+   "watch": [
+    {
+     "see": "only one side was changed",
+     "means": "then the sides are no longer equal",
+     "next": "put the counters back and do it on both"
+    },
+    {
+     "see": "counters are taken away where they should be shared",
+     "means": "× is undone by ÷",
+     "next": "how many groups are there?"
+    },
+    {
+     "see": "the solution was never put back in",
+     "means": "the check finds most slips",
+     "next": "read the equation aloud with the number"
+    },
+    {
+     "see": "“you cannot hide less than nothing under a cup”",
+     "means": "right; the model ends there, the rule goes on",
+     "next": "use a number line"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fractions and decimals with fresh numbers": "solve has frac: true; the list has three",
+  "stories with fresh numbers": "no form with one step; the list has five"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality",
+  "https://labweb.education.wisc.edu/knuth/taar/papers_rep_pub/JRME2006.pdf (summary only)"
+ ],
+ "lines": {
+  "eqone.i1": "Which step helps? Tap one. Then tap the check mark.",
+  "eqone.i1.why": "It undoes the + 8, and both sides stay equal: x = 5.",
+  "eqone.i2": "What is x? Tap one. Then tap the check mark.",
+  "eqone.i2.why": "6 times x is 42, so divide: 42 ÷ 6.",
+  "eqone.i3": "Which number is x? Tap one. Then tap the check mark.",
+  "eqone.i3.why": "A third of x is 6, so x is 3 × 6.",
+  "eqone.i4": "What does x have to be? Tap one. Then tap the check mark.",
+  "eqone.i4.why": "−2 + 7 = 5. Check: 5 − 7 = −2.",
+  "eqone.i5": "x is wanted, not −x. What is it? Tap one. Then tap the check mark.",
+  "eqone.i5.why": "The opposite of x is 6, so x is the opposite of 6.",
+  "eqone.i6": "Which value solves it? Tap one. Then tap the check mark.",
+  "eqone.i6.why": "12 ÷ (−4) = −3. Check: −4 × (−3) = 12.",
+  "eqone.i7": "What is the solution? Tap one. Then tap the check mark.",
+  "eqone.i7.why": "0 + 9 = 9. Zero is a number like any other.",
+  "eqone.i8": "Half of x is 9. What is x? Tap one. Then tap the check mark.",
+  "eqone.i8.why": "9 ÷ 0.5 = 18.",
+  "eqone.i9": "What is x here? Tap one. Then tap the check mark.",
+  "eqone.i9.why": "2 thirds are 8, so 1 third is 4 and 3 thirds are 12.",
+  "eqone.i10": "x stands on the right. What is it? Tap one. Then tap the check mark.",
+  "eqone.i10.why": "9 − 14 = −5. The sides of an equation may change places.",
+  "eqone.i11": "Which number makes it true? Just try them. Tap one. Then tap the check mark.",
+  "eqone.i11.why": "12 = 4 + 8. For 2 it is 6 and 10, for 8 it is 24 and 16.",
+  "eqone.i12": "When have you solved an equation? Tap one. Then tap the check mark.",
+  "eqone.i12.why": "x + 4 = 9 is true for 5 and for no other number.",
+  "eqone.i13": "Which of these can you solve for x? Tap one. Then tap the check mark.",
+  "eqone.i13.why": "Only x + 4 = 9 has an equals sign, so only it can be true or false. The others are expressions.",
+  "eqone.i14": "What is the solution of this one? Tap one. Then tap the check mark.",
+  "eqone.i14.why": "0 ÷ 6 = 0, and 6 × 0 = 0 is true.",
+  "eqone.i15": "Which x fits? Tap one. Then tap the check mark.",
+  "eqone.i15.why": "Zero times any number is 0, never 5.",
+  "eqone.i16": "Which equation fits the story? Tap one. Then tap the check mark.",
+  "eqone.i16.why": "14 is taken from x. So x = 37.",
+  "eqone.i17": "Which line fits these bags? Tap one. Then tap the check mark.",
+  "eqone.i17.why": "8 times one bag is the whole: x = 2.5 kg.",
+  "eqone.i18": "How do you write it? Tap one. Then tap the check mark.",
+  "eqone.i18.why": "x is shared into three parts, and one part is 15. So x = 45.",
+  "eqone.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "eqone.i19.why": "Undo + 9 by taking 9 away: x = 4 − 9 = −5.",
+  "eqone.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "eqone.i20.why": "12 ÷ (−3) = −4. Check: −3 × (−4) = 12.",
+  "eqone.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "eqone.i21.why": "Check: 50 ÷ 5 = 10.",
+  "eqone.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "eqone.i22.why": "7x is 7 times x, so divide: x = 3.",
+  "eqone.i23": "How do you see that it is wrong? Tap one. Then tap the check mark.",
+  "eqone.i23.why": "Put the number back in. 2x is 2 times x, not a 2 with a digit behind it.",
+  "eqone.i24": "Which number belongs in the gap? Tap one. Then tap the check mark.",
+  "eqone.i24.why": "Both sides must be equal: 16 = 12 + 4.",
+  "eqone.i25": "What happens to the solution? Tap one. Then tap the check mark.",
+  "eqone.i25.why": "10 was added on both sides. x = 3 solves both.",
+  "eqone.i26": "Why is this step useless? Tap one. Then tap the check mark.",
+  "eqone.i26.why": "It says 0 = 0, and that is true whatever x is. The question is lost.",
+  "eqone.i27": "The number added is a fraction. What is x? Tap one. Then tap the check mark.",
+  "eqone.i27.why": "1 − 1/4 = 3/4.",
+  "eqone.i28": "The x comes second. What is it? Tap one. Then tap the check mark.",
+  "eqone.i28.why": "−2 + 7 = 5. Check: −7 + 5 = −2.",
+  "eqone.i29": "Look at the two minus signs. What is x? Tap one. Then tap the check mark.",
+  "eqone.i29.why": "Taking away −4 is adding 4: x + 4 = 10.",
+  "eqone.i30": "Which one has the same solution? Tap one. Then tap the check mark.",
+  "eqone.i30.why": "Both are true for x = 4.",
+  "eqone.i31": "Which equation gives the time? Tap one. Then tap the check mark.",
+  "eqone.i31.why": "80 km for each hour: x = 3."
+ }
+}

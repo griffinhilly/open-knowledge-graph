@@ -1,0 +1,217 @@
+{
+ "title": "Questions that ask for things",
+ "intro": "You are learning how a question can be a request, an offer or a no. That helps you hear what people want.",
+ "errors": {
+  "hears-only-the-question": {
+   "means": "The question mark may have made it look like a real question.",
+   "next": "Does the speaker know the answer already? What would they do with a “yes”?"
+  },
+  "hears-a-request": {
+   "means": "“Can you” is often a request, but not every time.",
+   "next": "Does the speaker want something done, or want to know something?"
+  },
+  "hears-an-offer": {
+   "means": "Something nice is mentioned, so it can sound like an offer.",
+   "next": "Who would do something here, and for whom?"
+  },
+  "hears-a-refusal": {
+   "means": "No “yes” was said, so it can sound like a no.",
+   "next": "Was anything asked for first? Does this stand in its way?"
+  },
+  "does-what-is-wanted": {
+   "means": "This is the usual, friendly reply, so it may have drawn you.",
+   "next": "Look for the reply that fits the words alone."
+  },
+  "answers-something-else": {
+   "means": "This reply is odd too, but it does not fit the words.",
+   "next": "Does it answer the question as it stands?"
+  }
+ },
+ "tasks": {
+  "what-is-done": {
+   "title": "What is it doing?",
+   "about": "This checks that you can hear if a sentence asks, requests, offers or says no."
+  },
+  "only-the-words": {
+   "title": "Only the words",
+   "about": "This checks that you can find the reply that takes the words and misses the wish."
+  },
+  "from-order-to-hint": {
+   "title": "From order to hint",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your wish:\n{w}",
+   "say": "1. Write five sentences for it: an order, a request with “please,” “Can you ...?,” “Would it be possible ...?” and only a hint.\n2. Compare the order:\n{o}\nThe hint:\n{h}\n3. For each step, how easily can the other say no? How easily can they miss it?\n4. The hint goes wrong:\n{r}\nWhat do you say now, without getting angry?\n5. Which step fits a small child, a stranger, somebody in danger, your best friend?",
+   "watch": [
+    {
+     "see": "If each step only gets longer:",
+     "means": "Longer is not yet more indirect.",
+     "next": "Check whether the wish still stands there word for word."
+    },
+    {
+     "see": "If your hint is a reproach:",
+     "means": "“You never ...” hurts more than an order.",
+     "next": "Speak of the thing, such as the noise, the time or the test."
+    },
+    {
+     "see": "If you want to be indirect in danger too:",
+     "means": "There a few loud words are needed.",
+     "next": "Say “Stop!” right away, since nobody finds that rude."
+    },
+    {
+     "see": "If you find that indirect is always better:",
+     "means": "Some people like a plain word.",
+     "next": "Ask yourself what would please you."
+    }
+   ],
+   "values": {
+    "somebody is to turn down the music": "Somebody is to turn down the music.",
+    "the other says: “Me too,” and sings along": "The other says: “Me too,” and sings along.",
+    "a friend is to give back your calculator": "A friend is to give back your calculator.",
+    "the friend says: “Good luck!”": "The friend says: “Good luck!”",
+    "your brother is to let you have a turn on the swing": "Your brother is to let you have a turn on the swing.",
+    "your brother says: “Yes, it is great!”": "Your brother says: “Yes, it is great!”",
+    "a waiter is to bring the check": "A waiter is to bring the check.",
+    "the waiter says: “Have a good trip!”": "The waiter says: “Have a good trip!”",
+    "your aunt is not to put so much cheese on it": "Your aunt is not to put so much cheese on it.",
+    "your aunt says: “Yes, enjoy it!”": "Your aunt says: “Yes, enjoy it!”"
+   }
+  },
+  "misheard": {
+   "title": "Missed the hint",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene:\n{s}",
+   "say": "1. Write what was taken from the words. Compare:\n{a}\n2. Write what was perhaps meant. Compare:\n{b}\n3. What could have shown it: the place, the voice, a look, a pause?\n4. Write a second thing that may have been meant.\n5. Write one sentence that sets it right and blames nobody. Compare:\n{m}\n6. Do people at home ask straight out or in a roundabout way? What about other families?",
+   "watch": [
+    {
+     "see": "If you look for whose fault it was:",
+     "means": "Neither one did anything wrong.",
+     "next": "Write “I understood ...” instead of “You said ...”"
+    },
+    {
+     "see": "If you are certain what was meant:",
+     "means": "You can guess wrong with hints too.",
+     "next": "Ask “Would you like ...?”"
+    },
+    {
+     "see": "If you write that people somewhere are not honest:",
+     "means": "Another custom is not a lie.",
+     "next": "Write what everybody there understands by it."
+    },
+    {
+     "see": "If you want everybody to speak directly from now on:",
+     "means": "That would be easier for some and harsher for others.",
+     "next": "Agree on it with the people close to you."
+    }
+   ],
+   "values": {
+    "they told me where they live": "They told me where they live.",
+    "they would like to ride with me": "They would like to ride with me.",
+    "she needs a tip about cake": "She needs a tip about cake.",
+    "she would like a visit": "She would like a visit.",
+    "they are not hungry": "They are not hungry.",
+    "they are waiting to be asked once more": "They are waiting to be asked once more.",
+    "they were asked to come swimming": "They were asked to come swimming.",
+    "you were only asking for your list for the class trip": "You were only asking for your list for the class trip."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "She sees that he can. She would like to have it.",
+  "g1.r2": "The doctor wants to know how far the arm goes.",
+  "g1.r3": "She would get it down for him.",
+  "g1.r4": "He cannot, and says so with a question.",
+  "g1.r5": "He would like somebody to open it.",
+  "g1.r6": "She wants to know whether she needs a key.",
+  "g1.r7": "He may come in.",
+  "g1.r8": "Everybody could hear it. So not now.",
+  "g1.r9": "He would like to have the blanket, or the window shut.",
+  "g1.r10": "The other wants to know how good the tent is.",
+  "g1.r11": "The sweater is what matters.",
+  "g1.r12": "It is a reason to stay out.",
+  "g1.r13": "He is to take the bag away.",
+  "g1.r14": "He needs the number of free seats.",
+  "g1.r15": "One may sit down there.",
+  "g1.r16": "The seat is kept for the sister.",
+  "g1.r17": "He is to help carry.",
+  "g1.r18": "It is about how he is holding the cards.",
+  "g1.r19": "He will help her carry.",
+  "g1.r20": "He cannot take any more.",
+  "g1.r21": "There is to be quiet.",
+  "g1.r22": "Dad wants to find out whether Eli can read it.",
+  "g1.r23": "He lends it to her.",
+  "g1.r24": "It is too late for a story.",
+  "g1.r25": "He is hoping for help.",
+  "g1.r26": "The boss wants to find out what somebody has learned.",
+  "g1.r27": "She would have a look at it.",
+  "g1.r28": "About bicycles, not about watches.",
+  "g1.r29": "They are to stop whispering.",
+  "g1.r30": "They want to know what people prefer.",
+  "g1.r31": "He may take some.",
+  "g1.r32": "Thanks, that is enough.",
+  "g1": "What is the last sentence doing here? Tap one. Then tap the check mark.",
+  "g1.q": "it asks: somebody wants to know something",
+  "g1.r": "it requests: somebody is to do something",
+  "g1.o": "it offers something",
+  "g1.n": "it says no to something",
+  "g2.i1": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i1.why": "The question about being able is answered. The bread stays where it is.",
+  "g2.i2": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i2.why": "The caller wants to speak to her, and not only to know where she is.",
+  "g2.i3": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i3.why": "They want to know the way. That you know it helps them only then.",
+  "g2.i4": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i4.why": "One says no and does it all the same. That is odd, if one takes only the words.",
+  "g2.i5": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i5.why": "How many you have was not the point.",
+  "g2.i6": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i6.why": "One who asks this in a shop wants to try them on.",
+  "g2.i7": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i7.why": "“Could” asks whether it is possible. What is wanted is that it happens.",
+  "g2.i8": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i8.why": "The other wants to talk to you.",
+  "g2.i9": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i9.why": "It is a statement. The hand held out shows the request.",
+  "g2.i10": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i10.why": "He does not want to know your plans. He wants the cake.",
+  "g2.i11": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i11.why": "It asks for a name. But the towel is to go.",
+  "g2.i12": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i12.why": "It was an invitation, not a question about reasons.",
+  "g2.i13": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i13.why": "The words ask what you want. She needs help.",
+  "g2.i14": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i14.why": "It asks for permission. It is a joke that takes only the words.",
+  "g2.i15": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i15.why": "She says what is possible and means a request.",
+  "g2.i16": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Whether you have seen them is not what matters to the asker.",
+  "g2.i17": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i17.why": "They are hoping for your help, or at least for names.",
+  "g2.i18": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i18.why": "He cannot reach the button himself.",
+  "g2.i19": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i19.why": "The cup held out says what is wanted.",
+  "g2.i20": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i20.why": "She does not want to test your memory.",
+  "g2.i21": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i21.why": "“Yes” answers the words. The meaning is still missing.",
+  "g2.i22": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i22.why": "It tells of a wish. In a restaurant this is an order.",
+  "g2.i23": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i23.why": "It sounds like a question about having to. She wants quiet.",
+  "g2.i24": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i24.why": "Your opinion was asked for, if one goes by the words. A hand is needed.",
+  "g2.i25": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i25.why": "It is a statement that is meant as a warning.",
+  "g2.i26": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i26.why": "Whether something is possible, the guest knows. He would like to have the menu.",
+  "g2.i27": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i27.why": "It is an invitation. The reply tells only of the plan.",
+  "g2.i28": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i28.why": "It was a warning. When it matters, a short “Stop!” is clearer.",
+  "g2.i29": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i29.why": "She does not want a vote. She wants quiet.",
+  "g2.i30": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i30.why": "It asks for a number. One is to come."
+ }
+}

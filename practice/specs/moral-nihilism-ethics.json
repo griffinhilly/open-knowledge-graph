@@ -1,0 +1,913 @@
+{
+ "topic": "moral-nihilism-ethics",
+ "learner": "self",
+ "understand": {
+  "q": "what does somebody claim who says that no moral sentence is true, and what does not follow from it?",
+  "view": "moral nihilism, here in the form of error theory (J. L. Mackie, 1977): moral sentences claim facts, there are no moral facts, so these claims are never true",
+  "both": "blame and praise miss alike: so it is no permission and no “everything is allowed”",
+  "cheer": "it is not the view that moral talk is only a cheer: a cheer claims nothing and cannot miss",
+  "not": "the name sounds like “nothing matters”; but the view is only about moral facts; it says nothing against love, joy, friends, laws or plans",
+  "against": "many philosophers reject it; strong answers: we are surer of plain cases than of the argument; what is strange can still be there; that we can explain a belief does not make it false",
+  "fixed_rows": "the row “you think of hurting yourself or of not being alive ...” is fixed: copied unchanged from building-a-support-network",
+  "last": "the last word on the page belongs to these answers and to the help line for heavy feelings",
+  "twin": "moral-anti-realism-perspectives gives the overview of the views; here one of them is taken alone, with its limits"
+ },
+ "can": {
+  "miss": {
+   "claim": "recognize",
+   "does": "tells three ways of not being true apart"
+  },
+  "says": {
+   "claim": "explain",
+   "does": "tells the view from mix-ups and from the answers of its opponents"
+  },
+  "stands": {
+   "claim": "transfer",
+   "does": "finds reasons for a kind deed that do not need moral facts"
+  },
+  "weigh": {
+   "claim": "produce",
+   "does": "states an argument fairly and answers it"
+  }
+ },
+ "errors": {
+  "thinks-that-nothing-is-there": {
+   "looks": "says that the thing does not exist",
+   "suggests": "the sentence is so wrong that the thing itself seems unreal",
+   "next": "ask: could I show you one of them?"
+  },
+  "thinks-that-the-thing-is-there": {
+   "looks": "says that the thing exists",
+   "suggests": "you know the word, and words can stand for nothing",
+   "next": "ask: has anybody ever found one?"
+  },
+  "thinks-that-nothing-is-claimed": {
+   "looks": "says that nothing is claimed",
+   "suggests": "it sounds like nonsense, and nonsense is not the same as claiming nothing",
+   "next": "ask: could somebody answer “that is not true”?"
+  },
+  "puts-it-into-the-view": {
+   "looks": "counts it as part of the view",
+   "suggests": "it sounds dark, and the name of the view sounds dark too",
+   "next": "ask: does it speak of moral facts, or of something else?"
+  },
+  "calls-it-a-mix-up": {
+   "looks": "calls it a mix-up",
+   "suggests": "the statement sounds too friendly or too strange for the view",
+   "next": "ask: does it only repeat that moral facts do not exist, or argue against it?"
+  },
+  "hears-an-opponent": {
+   "looks": "hears an opponent",
+   "suggests": "it sounds warm or careful, and nihilists can sound so too",
+   "next": "ask: does the speaker hold that some moral sentence is true?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-ways-to-miss",
+   "can": "miss",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "miss",
+    "groups": {
+     "e": "it speaks of something that does not exist",
+     "f": "the thing exists, but it is not as the sentence says",
+     "s": "it claims nothing, so it can be neither true nor false"
+    },
+    "items": [
+     {
+      "t": "A unicorn has been in our garden, and it ate the roses.",
+      "g": "e",
+      "w": "r1",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "When wood burns, a stuff called phlogiston flies out of it.",
+      "g": "e",
+      "w": "r2",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The king of the United States has bought a new coat.",
+      "g": "e",
+      "w": "r3",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The seventh corner of this triangle is a little blunt.",
+      "g": "e",
+      "w": "r4",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "Vulcan, the planet between Mercury and the sun, is very hot.",
+      "g": "e",
+      "w": "r5",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The water from the fountain of youth tastes of iron.",
+      "g": "e",
+      "w": "r6",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "On May 32 the library will be closed.",
+      "g": "e",
+      "w": "r7",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The dragon under the castle hill sleeps until noon.",
+      "g": "e",
+      "w": "r8",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The gold at the end of the rainbow weighs ten pounds.",
+      "g": "e",
+      "w": "r9",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "Light swims through the ether, a stuff that fills all of space.",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The largest of all whole numbers is even.",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "f": "thinks-that-the-thing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "My dog is a reptile.",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The River Nile flows through Norway.",
+      "g": "f",
+      "w": "r13",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "A spider walks on six legs.",
+      "g": "f",
+      "w": "r14",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The moon is larger than the earth.",
+      "g": "f",
+      "w": "r15",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "An ordinary iron nail floats on fresh water.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "Whales hatch from eggs on the beach.",
+      "g": "f",
+      "w": "r17",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "Penguins cross the ocean by flying.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The Eiffel Tower stands in the middle of Rome.",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "The heart of a human being beats twice a day.",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "February is the longest month of the year.",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "Glass is made by letting milk freeze.",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "s": "thinks-that-nothing-is-claimed"
+      }
+     },
+     {
+      "t": "May the new bridge bring luck to all who cross it!",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Would you be so kind as to hold the door for a moment?",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "How far is it from here to the next village?",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Welcome, all of you, to our little farm!",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Leave the gate the way you found it.",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Hooray for the cook and for whoever peeled the onions!",
+      "g": "s",
+      "w": "r28",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Let us take the boat this time and not the bus.",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "If only it would snow before the weekend!",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Happy birthday, Grandma, and many more of them!",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Not so loud on the stairs, please.",
+      "g": "s",
+      "w": "r32",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     },
+     {
+      "t": "Why not ask your sister for the recipe?",
+      "g": "s",
+      "w": "r33",
+      "e": {
+       "e": "thinks-that-nothing-is-there",
+       "f": "thinks-that-the-thing-is-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-it-says-and-what-not",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "nih",
+    "groups": {
+     "y": "it belongs to the view",
+     "n": "a mix-up: the view does not say it, and it does not follow",
+     "k": "an answer of the opponents: some moral sentences are true"
+    },
+    "items": [
+     {
+      "t": "“Stealing is wrong” aims at a fact, and there is no fact for it to hit.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "“Stealing is noble” misses just as much as “stealing is base.”",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "People sincerely believe in duties, as they once sincerely believed in phlogiston.",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "That people feel guilty is a fact. That the feeling shows them a duty is not.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "The belief in right and wrong helped groups to hold together. That explains why everybody has it, though it is mistaken.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "We can keep moral words as a useful story, as long as we know what they are.",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "A demand that binds everybody, whatever they want, would be a very strange thing. I do not think that the world contains any.",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "You can describe the whole deed without leaving anything out, and wrongness will not turn up in the description.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "I am kind and want to stay so. I only deny that a moral fact commands it.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "To say that a promise morally binds is to say more than is so.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "Moral sentences are meant as claims, and as claims they fail.",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "n": "calls-it-a-mix-up",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "If there are no moral facts, then nobody can love anybody.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "Whoever holds this view has to be a cold person.",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "It means that everything is morally allowed.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "Then the traffic laws are no longer in force.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "On this view moral talk is nothing but shouting “boo” and “hooray.”",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "So right is whatever my own people think is right.",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "If the view were true, science would be a mistake as well.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "After that there is nothing left that anybody could care about.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "It follows that promises will stop being useful.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "A person who holds the view can never again be sad or glad.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "Moral nihilists teach that one should be cruel.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "k": "hears-an-opponent"
+      }
+     },
+     {
+      "t": "I am surer that cruelty is wrong than I am of any clever argument against it.",
+      "g": "k",
+      "w": "r23",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "You call duties strange. Numbers are strange too, and we do not give them up.",
+      "g": "k",
+      "w": "r24",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "You can explain why we believe in duties. One can also explain why we believe in trees, and there are trees.",
+      "g": "k",
+      "w": "r25",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "We correct our judgments and give reasons. This would make no sense if every single one of them were a miss.",
+      "g": "k",
+      "w": "r26",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "Wrongness is nothing mysterious: it is harm that one could have spared somebody.",
+      "g": "k",
+      "w": "r27",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "Rules that all could accept after fair and clear talk are true enough for me.",
+      "g": "k",
+      "w": "r28",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "My promise to Jo bound me even when I no longer felt like it. That is as plain to me as this table.",
+      "g": "k",
+      "w": "r29",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "The world has moved closer to justice in some things. So there must be something that one can move closer to.",
+      "g": "k",
+      "w": "r30",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "If a theory tells me that nothing was ever unfair, I look for the mistake in the theory.",
+      "g": "k",
+      "w": "r31",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "To deny every moral truth is bold. The reasons for it are weaker than what it asks us to give up.",
+      "g": "k",
+      "w": "r32",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     },
+     {
+      "t": "Some things one sees when one thinks carefully, and one of them is that thanks are owed for help.",
+      "g": "k",
+      "w": "r33",
+      "e": {
+       "y": "puts-it-into-the-view",
+       "n": "calls-it-a-mix-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-still-stands",
+   "can": "stands",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "to give back a bike that a friend has lent you",
+      "x": "the friend needs it; you like the friend; you want to be trusted; you know how it feels"
+     },
+     {
+      "c": "to help carry the chairs after the party",
+      "x": "it goes faster; the others are tired too; you enjoy doing things together; next time they will help you"
+     },
+     {
+      "c": "to listen when somebody tells of a bad day",
+      "x": "you care for this person; it helps; you would want it too; you become closer"
+     },
+     {
+      "c": "to play by the rules although nobody is looking",
+      "x": "only then is it a real win; you want to respect yourself; the others trust you"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a small deed: {c}",
+   "ask": "imagine somebody who holds that there are no moral facts and who does this all the same | write four reasons that this person can have, without “right,” “wrong” or “ought” | compare: {x} | what do these reasons rest on? on feelings, on people, on plans | now an opponent speaks: “Something is still missing: ...” Write what is missing for her | which of the two do you find easier to understand? you need not choose a side | last sentence: there may be no moral facts, but it does not follow that ...",
+   "watch": [
+    {
+     "see": "you cannot think of a reason",
+     "means": "think of the other person",
+     "next": "write: what would be different for them tomorrow?"
+    },
+    {
+     "see": "one of your reasons hides an “ought”",
+     "means": "that happens easily",
+     "next": "replace it by something that the person wants or loves"
+    },
+    {
+     "see": "it seems to you that the opponent is simply right",
+     "means": "many philosophers do believe in some moral truths",
+     "next": "write her best reason, then the best answer to it"
+    },
+    {
+     "see": "while you write you feel that nothing matters at all",
+     "means": "this is a feeling, and it is not what the view says; feelings like this can be heavy, and one need not carry them alone",
+     "next": "put the pencil down; do not stay alone with it; if it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night; if there is danger now, call 911; you can do each of these yourself; tell a grown-up you trust right away"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-strange-and-the-plain",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“A demand that binds everybody, whatever they want, would be a very strange thing.”",
+      "r": "strange is not the same as not there: numbers and magnets are strange too"
+     },
+     {
+      "a": "“We can explain why people believe in right and wrong: it helped groups to live together.”",
+      "r": "one can also explain why we believe in trees; the explanation alone does not make a belief false"
+     },
+     {
+      "a": "“People have always argued about right and wrong, and there is no end to it.”",
+      "r": "on much they agree, for example that needless cruelty is wrong; and people argue about history too"
+     },
+     {
+      "a": "“List everything that happened. Wrongness is not on the list.”",
+      "r": "perhaps the list is too short; or wrongness lies in the way in which the things on it hang together"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an argument of a moral nihilist:\n{a}",
+   "ask": "say it in your own words, so that a nihilist would nod | write the best answer that you can find | compare: {r} | what could the nihilist say to that? one sentence | now a different kind of answer: “I am surer that cruelty is wrong than I am of your argument.” Is that a good answer or a way of dodging? write one reason for each | mark the sentence on your page that you find strongest, whoever says it",
+   "watch": [
+    {
+     "see": "the nihilist on your page is a villain",
+     "means": "the view is about what there is, and not about how to behave",
+     "next": "let the nihilist help somebody in the last line"
+    },
+    {
+     "see": "your answer is only “that is terrible”",
+     "means": "whether something is terrible does not show whether it is so",
+     "next": "look for the weakest word in the argument"
+    },
+    {
+     "see": "both sides seem strong",
+     "means": "so it goes for those who study this",
+     "next": "write what you would have to know in order to decide"
+    },
+    {
+     "see": "the argument makes you feel low",
+     "means": "a gloomy sentence can weigh on anybody; the best answers to it are on this page too",
+     "next": "stop here, do something with other people; do not stay alone with it; if it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night; if there is danger now, call 911; you can do each of these yourself; tell a grown-up you trust right away"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether the view is true": "never scored",
+  "murder, slavery, torture": "the old page's examples; replaced by stealing, promises and small deeds",
+  "the meaning of life": "another question; one line in the lesson says so",
+  "fictionalism by name": "only as “a useful story”",
+  "share of philosophers": "“most reject it”: a survey of 2020 gives about 5 percent for error theory (summary only)"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-anti-realism/",
+  "https://iep.utm.edu/metaethi/",
+  "https://dailynous.com/2021/11/01/what-philosophers-believe-results-from-the-2020-philpapers-survey/ (summary only)"
+ ],
+ "lines": {
+  "miss": "none of these is true. Why not?",
+  "miss.e": "the sentence claims something, but there is no such thing in the world",
+  "miss.f": "the thing is there, and the sentence gets it wrong",
+  "miss.s": "it wishes, asks, greets or orders",
+  "miss.r1": "the garden is real, and there are no unicorns",
+  "miss.r2": "chemists once believed in phlogiston; there is no such stuff",
+  "miss.r3": "the United States has no king",
+  "miss.r4": "a triangle has three corners, so there is no seventh",
+  "miss.r5": "astronomers once looked for it, and it is not there",
+  "miss.r6": "people searched for this fountain, and there is none",
+  "miss.r7": "there is no such day",
+  "miss.r8": "the hill may be real; the dragon is not",
+  "miss.r9": "a rainbow has no end at which something could lie",
+  "miss.r10": "physicists gave the ether up; nobody has ever found it",
+  "miss.r11": "one can always add 1, so there is no largest one",
+  "miss.r12": "the dog exists and is a mammal",
+  "miss.r13": "the Nile exists, in Africa",
+  "miss.r14": "spiders exist and have eight legs",
+  "miss.r15": "the moon exists and is smaller",
+  "miss.r16": "nails exist, and they sink",
+  "miss.r17": "whales exist, and their young are born alive in the water",
+  "miss.r18": "penguins exist, and they swim",
+  "miss.r19": "the tower exists, in Paris",
+  "miss.r20": "the heart exists and beats about a hundred thousand times a day",
+  "miss.r21": "the month exists and is the shortest",
+  "miss.r22": "glass exists; it is made mostly from melted sand",
+  "miss.r23": "a wish cannot be false",
+  "miss.r24": "a request claims nothing",
+  "miss.r25": "a question states nothing",
+  "miss.r26": "a greeting is neither true nor false",
+  "miss.r27": "an order can be followed or not, but it cannot be true",
+  "miss.r28": "a cheer claims nothing",
+  "miss.r29": "this is a proposal",
+  "miss.r30": "a wish again",
+  "miss.r31": "good wishes are not a report",
+  "miss.r32": "a request for quiet",
+  "miss.r33": "in the form of a question it gives a tip",
+  "nih": "the moral nihilist holds: moral sentences claim facts, and there are no moral facts. How does this statement stand to the view?",
+  "nih.y": "it denies moral facts, or it explains why people believe in them",
+  "nih.n": "the view is about moral facts; this statement is about something else",
+  "nih.k": "it defends moral truth and gives a reason",
+  "nih.r1": "the core of the view: it aims and misses",
+  "nih.r2": "praise and blame both claim a moral fact",
+  "nih.r3": "sincere, and mistaken: this is the picture the view uses",
+  "nih.r4": "the feeling is granted, the duty is denied",
+  "nih.r5": "a typical explanation of the mistake",
+  "nih.r6": "some who hold the view propose this",
+  "nih.r7": "John Mackie argued in this way",
+  "nih.r8": "it denies that wrongness is there",
+  "nih.r9": "the view is about facts, and one can hold it and be kind",
+  "nih.r10": "the claim goes beyond what there is, says the view",
+  "nih.r11": "meant as claims: this sets it apart from the view that they are cheers",
+  "nih.r12": "love is there whether or not there are moral facts",
+  "nih.r13": "a view about facts says nothing about warmth",
+  "nih.r14": "“morally allowed” would be a moral fact too, and the view denies them all",
+  "nih.r15": "laws are made by parliaments; the view does not touch them",
+  "nih.r16": "that is another view; for the nihilist, moral talk makes claims",
+  "nih.r17": "that would be a moral truth for each people; the nihilist accepts none",
+  "nih.r18": "the view denies moral facts, not facts about stars and stones",
+  "nih.r19": "people, music and friends can be dear to us, and the view does not deny it",
+  "nih.r20": "that promises are useful is a plain fact, and it stays one",
+  "nih.r21": "feelings are facts of life, not moral facts",
+  "nih.r22": "“should” would be a moral demand, and the view knows none",
+  "nih.r23": "a famous kind of answer: the plain case weighs more than the theory",
+  "nih.r24": "being strange is no proof of not being there",
+  "nih.r25": "that a belief can be explained does not make it false",
+  "nih.r26": "it argues from the way we reason",
+  "nih.r27": "an answer in the style of a naturalist",
+  "nih.r28": "an answer in the style of a constructivist",
+  "nih.r29": "it points to a clear case",
+  "nih.r30": "it argues from progress",
+  "nih.r31": "it turns the argument round",
+  "nih.r32": "it weighs the reasons",
+  "nih.r33": "an answer in the style of a non-naturalist"
+ }
+}

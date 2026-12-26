@@ -1,0 +1,239 @@
+{
+ "title": "A first proof",
+ "intro": "You are learning to prove that something holds for endlessly many numbers, in a few lines.",
+ "errors": {
+  "mixes-up-the-form": {
+   "means": "The forms with letters look alike, so two of them can be swapped.",
+   "next": "Put k = 1, 2, 3 into it and see what comes out."
+  },
+  "only-examples": {
+   "means": "The examples are all right, and that can convince.",
+   "next": "Ask: which numbers have not been tried?"
+  },
+  "starts-from-the-goal": {
+   "means": "It is the sentence that you have in mind, so it can slip in first.",
+   "next": "Underline the “if” part, and begin there."
+  },
+  "slips-in-the-algebra": {
+   "means": "The line may look like the right one, yet not come out right.",
+   "next": "Put small numbers into both sides."
+  },
+  "reason-does-not-carry": {
+   "means": "The reason is said with certainty, so it can sound strong.",
+   "next": "Look for a number where the reason holds and the claim does not."
+  },
+  "covers-too-little": {
+   "means": "Assuming more than is given makes the task easier.",
+   "next": "Ask: may this number also be odd?"
+  },
+  "takes-it-for-a-proof": {
+   "means": "The claim is true, and the text sounds sure.",
+   "next": "Go from line to line and ask: why may I write this?"
+  },
+  "sees-only-examples": {
+   "means": "The text has few words or some numbers, so it may look like examples only.",
+   "next": "Ask: do the letters or the dots stand for any number?"
+  },
+  "sees-it-run-backward": {
+   "means": "The end of the claim is mentioned, so it may look backward.",
+   "next": "Look at the first line of the reasoning. Is it the “if” part?"
+  },
+  "sees-a-broken-step": {
+   "means": "The proof may be very short, or the result may look odd.",
+   "next": "Put numbers into each line. Does each of them hold?"
+  }
+ },
+ "tasks": {
+  "line-by-line": {
+   "title": "Line by line",
+   "about": "This checks whether you can choose the right line in a proof."
+  },
+  "proof-or-not": {
+   "title": "Proof or not?",
+   "about": "This checks whether you can tell a proof from what only looks like one."
+  },
+  "prove-it-on-paper": {
+   "title": "Your own proof",
+   "materials": "paper and pencil",
+   "setup": "Prove:\n{c}\nDo not read past “Compare” until you are done.",
+   "say": "Try three examples, and mark them “not a proof”.\nWrite what is given, with letters. Help:\n{h}\nGo step by step to the form you need.\nCompare:\n{x}\nMay each step be taken? Are 0 and large numbers covered?\nWhy does this cover more than a thousand examples?",
+   "watch": [
+    {
+     "see": "If you used the same letter twice:",
+     "means": "Then the two numbers are equal in your proof.",
+     "next": "Take j for the one and k for the other."
+    },
+    {
+     "see": "If you do not know how to go on:",
+     "means": "Look at the form that you want at the end.",
+     "next": "Try to put the 2 or the 3 in front of parentheses."
+    },
+    {
+     "see": "If your last line is right, but one step in between is not:",
+     "means": "Then it is not yet a proof.",
+     "next": "Put j = 1 and k = 2 into each line; where does the value jump?"
+    },
+    {
+     "see": "If your proof looks different from the one here:",
+     "means": "There can be several.",
+     "next": "Check each step; if all hold, it is a proof."
+    }
+   ],
+   "values": {
+    "odd means 2 × (whole number) + 1; use two letters": "Odd means 2 × (whole number) + 1. Use two letters.",
+    "even means 2 × (whole number), odd means one more than that; use two letters": "Even means 2 × (whole number), odd means one more than that. Use two letters.",
+    "divisible by 3 means 3 × (whole number); use two letters": "Divisible by 3 means 3 × (whole number). Use two letters.",
+    "odd means 2 × (whole number) + 1; multiply each part by each part": "Odd means 2 × (whole number) + 1. Multiply each part by each part.",
+    "a = 2j + 1, b = 2k + 1\na + b = 2j + 2k + 2 = 2(j + k + 1)\nj + k + 1 is a whole number, so a + b is even": "Let a = 2j + 1 and b = 2k + 1.\nThen a + b = 2j + 2k + 2 = 2(j + k + 1).\nSince j + k + 1 is a whole number, a + b is even.",
+    "a = 2j, b = 2k + 1\na + b = 2j + 2k + 1 = 2(j + k) + 1\nj + k is a whole number, so a + b is odd": "Let a = 2j and b = 2k + 1.\nThen a + b = 2j + 2k + 1 = 2(j + k) + 1.\nSince j + k is a whole number, a + b is odd.",
+    "a = 3j, b = 3k\na + b = 3j + 3k = 3(j + k)\nj + k is a whole number, so a + b is divisible by 3": "Let a = 3j and b = 3k.\nThen a + b = 3j + 3k = 3(j + k).\nSince j + k is a whole number, a + b is divisible by 3.",
+    "a = 2j + 1, b = 2k + 1\na × b = 4jk + 2j + 2k + 1 = 2(2jk + j + k) + 1\n2jk + j + k is a whole number, so a × b is odd": "Let a = 2j + 1 and b = 2k + 1.\nThen a × b = 4jk + 2j + 2k + 1 = 2(2jk + j + k) + 1.\nSince 2jk + j + k is a whole number, a × b is odd."
+   }
+  },
+  "proof-with-dots": {
+   "title": "A proof with dots",
+   "materials": "paper and pencil; if you like, coins or buttons",
+   "setup": "Show with dots:\n{c}",
+   "say": "Draw it once with small numbers.\nWhat would work the same way with any number? What do you push, pair or move?\nWrite this in two sentences, without naming your numbers.\nCompare:\n{x}\nCould somebody follow your sentences with 1,000 dots without thinking up anything new?\nThen write the same with letters, if you can.\nWhen is a picture a proof, and when only an example?",
+   "watch": [
+    {
+     "see": "If your text says “3 and 5”:",
+     "means": "This is still the example.",
+     "next": "Write “the first number,” “the second number”."
+    },
+    {
+     "see": "If the picture gets too large:",
+     "means": "Small is enough.",
+     "next": "Draw the first pairs, then dots for “and so on,” then the end."
+    },
+    {
+     "see": "If you are not sure if “and so on” is allowed:",
+     "means": "It is, if it is clear what happens at each step.",
+     "next": "Say what happens at the next step."
+    },
+    {
+     "see": "If the letters do not work out:",
+     "means": "The dots already carry the idea.",
+     "next": "One pair = 2, one dot left over = + 1."
+    }
+   ],
+   "values": {
+    "even plus even is even": "Even plus even is even.",
+    "odd plus odd is even": "Odd plus odd is even.",
+    "1 + 3 + 5 + ... (the first n odd numbers) gives n × n": "1 + 3 + 5 + ... (the first n odd numbers) gives n × n.",
+    "the sum of three numbers in a row is three times the middle one": "The sum of three numbers in a row is three times the middle one.",
+    "both are rows of pairs; pushed together they are still all pairs": "Both are rows of pairs. Pushed together they are still all pairs.",
+    "in each, one dot is left over; the two left-over dots make a new pair": "In each, one dot is left over. The two left-over dots make a new pair.",
+    "lay each odd number as a corner around the square before it: 1, then 3 around it, then 5; each time it is a square again, one longer on each side": "Lay each odd number as a corner around the square before it: 1, then 3 around it, then 5. Each time it is a square again, one longer on each side.",
+    "take one dot from the largest and give it to the smallest: now all three are like the middle one": "Take one dot from the largest and give it to the smallest: now all three are like the middle one."
+   }
+  }
+ },
+ "lines": {
+  "lin.i1": "How do you write that with a letter? Tap one. Then tap the check mark.",
+  "lin.i1.why": "Twice something and one more: that is what odd means.",
+  "lin.i2": "What does this mean, written with a letter? Tap one. Then tap the check mark.",
+  "lin.i2.why": "Three times a whole number.",
+  "lin.i3": "What does the first line of the proof assume? Tap one. Then tap the check mark.",
+  "lin.i3.why": "One starts from the “if” part and works toward the “then” part.",
+  "lin.i4": "With which line may the proof begin? Tap one. Then tap the check mark.",
+  "lin.i4.why": "We know that n is odd: this is given.",
+  "lin.i5": "Which line shows that a + b is even? Tap one. Then tap the check mark.",
+  "lin.i5.why": "Twice a whole number.",
+  "lin.i6": "Which line shows that a + b is even? Tap one. Then tap the check mark.",
+  "lin.i6.why": "The two ones make another two, and it goes into the parentheses.",
+  "lin.i7": "What is a + b, and what does it show? Tap one. Then tap the check mark.",
+  "lin.i7.why": "Twice a whole number and one more.",
+  "lin.i8": "What does multiplying out a × b give? Tap one. Then tap the check mark.",
+  "lin.i8.why": "Each part of the first times each part of the second: four parts.",
+  "lin.i9": "How do you see that this is odd? Tap one. Then tap the check mark.",
+  "lin.i9.why": "The first three parts are all twice something.",
+  "lin.i10": "What has been shown about a + b? Tap one. Then tap the check mark.",
+  "lin.i10.why": "Five times a whole number; 10 is one of them and does not end in 5.",
+  "lin.i11": "What has been shown about n × n? Tap one. Then tap the check mark.",
+  "lin.i11.why": "Twice something and one more.",
+  "lin.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "lin.i12.why": "Two different numbers need two letters.",
+  "lin.i13": "What is still missing? Tap one. Then tap the check mark.",
+  "lin.i13.why": "Three sums say nothing about the rest.",
+  "lin.i14": "What is wrong? Tap one. Then tap the check mark.",
+  "lin.i14.why": "Besides, 3 + 5 is even too, and neither 3 nor 5 is.",
+  "lin.i15": "What has he left out? Tap one. Then tap the check mark.",
+  "lin.i15.why": "(2k + 1)(2k + 1) has four parts: 4k × k, 2k, 2k and 1.",
+  "lin.i16": "Why is the second half of the sentence needed? Tap one. Then tap the check mark.",
+  "lin.i16.why": "2 × 1.5 is 3; only twice a whole number is even.",
+  "lin.i17": "Which line shows that their sum is divisible by 3? Tap one. Then tap the check mark.",
+  "lin.i17.why": "Three times a whole number; and it holds for each k.",
+  "lin.i18": "What does k + k + 1 = 2k + 1 show? Tap one. Then tap the check mark.",
+  "lin.i18.why": "The form 2k + 1 is what odd means.",
+  "lin.i19": "Which line shows that n is also divisible by 3? Tap one. Then tap the check mark.",
+  "lin.i19.why": "2k is a whole number, and n is three times this number.",
+  "lin.i20": "Which line shows that a × b is even? Tap one. Then tap the check mark.",
+  "lin.i20.why": "Nothing is known about b, so nothing may be assumed about it.",
+  "lin.i21": "Which line is a good start? Tap one. Then tap the check mark.",
+  "lin.i21.why": "Ends in 0 means: ten times a whole number.",
+  "lin.i22": "How do you go on to show that n is even? Tap one. Then tap the check mark.",
+  "lin.i22.why": "5k is a whole number, and n is twice this number.",
+  "lin.i23": "What does a − b = 7(j − k) show? Tap one. Then tap the check mark.",
+  "lin.i23.why": "Seven times a whole number, and 0 counts too.",
+  "lin.i24": "What is still to be done? Tap one. Then tap the check mark.",
+  "lin.i24.why": "Only this form shows that the product is odd.",
+  "lin.i25": "What does this tell about a claim on all whole numbers? Tap one. Then tap the check mark.",
+  "lin.i25.why": "Nobody can test all of them; a proof covers them all at once.",
+  "lin.i26": "What has this person done? Tap one. Then tap the check mark.",
+  "lin.i26.why": "“If” and “then” have changed places; that both are true does not make them one sentence.",
+  "lin.i27": "How do you show that this number is even, for every k? Tap one. Then tap the check mark.",
+  "lin.i27.why": "Twice a whole number.",
+  "lin.i28": "What follows? Tap one. Then tap the check mark.",
+  "lin.i28.why": "2k is twice a whole number.",
+  "lin.i29": "What would turn this into a proof? Tap one. Then tap the check mark.",
+  "lin.i29.why": "How it looks is no reason; the leftover ones are.",
+  "lin.i30": "Which claim does the picture show, for any length of the rows? Tap one. Then tap the check mark.",
+  "lin.i30.why": "Pushed together, all the dots are still in pairs.",
+  "lin.i31": "Which line shows that a + b is divisible by 5? Tap one. Then tap the check mark.",
+  "lin.i31.why": "10k is 5 × 2k, so the 5 can go in front.",
+  "lin.i32": "What happens through “with j = 3”? Tap one. Then tap the check mark.",
+  "lin.i32.why": "The letter has to stay open so that it stands for every number.",
+  "pro": "Here k, j and m are whole numbers. What has the writer done? Tap one. Then tap the check mark.",
+  "pro.p": "From the “if” to the “then,” each step with its reason.",
+  "pro.e": "However many, others are left.",
+  "pro.c": "The reasoning runs from the “then” to the “if”.",
+  "pro.g": "A slip, or it covers only some cases.",
+  "pro.r1": "The definition, one step of algebra, the definition again.",
+  "pro.r2": "Also a proof without letters: it holds for every odd number.",
+  "pro.r3": "Two letters, no gap.",
+  "pro.r4": "Short, and complete.",
+  "pro.r5": "Three times a whole number.",
+  "pro.r6": "One line is enough.",
+  "pro.r7": "The letter b stays open, and this is right.",
+  "pro.r8": "Five times a whole number.",
+  "pro.r9": "Twice a whole number.",
+  "pro.r10": "True, and only four cases.",
+  "pro.r11": "A million is much, but not all.",
+  "pro.r12": "Nothing was said about those in between.",
+  "pro.r13": "A pattern in three cases may break off.",
+  "pro.r14": "Two cases.",
+  "pro.r15": "Five numbers out of endlessly many.",
+  "pro.r16": "Only the 2, and only up to 500.",
+  "pro.r17": "Friends do not make it all numbers.",
+  "pro.r18": "Four numbers.",
+  "pro.r19": "The goal was “a + b is even,” and here it stands at the start.",
+  "pro.r20": "Begins with the sum; and 4 + 6 has an even sum too.",
+  "pro.r21": "That is the reverse sentence.",
+  "pro.r22": "It starts from the odd sum.",
+  "pro.r23": "Assumes that the sum is 3m.",
+  "pro.r24": "Starts from divisible by 3.",
+  "pro.r25": "Runs from the product back to the factors.",
+  "pro.r26": "From the difference back; 7 − 2 = 5 shows that it does not work.",
+  "pro.r27": "Starts from “even”.",
+  "pro.r28": "The same letter twice: this covers only equal numbers.",
+  "pro.r29": "The two ones have been lost, though the result is right.",
+  "pro.r30": "The same letter twice: only neighbors are covered.",
+  "pro.r31": "This is the product.",
+  "pro.r32": "1 + 2 is 3, not 2; and 3k + 2 is not divisible by 3.",
+  "pro.r33": "Larger is no reason: 7 is larger than 3 as well.",
+  "pro.r34": "Here b was taken to be even, but it may be any number.",
+  "pro.r35": "The minus has become a plus.",
+  "pro.r36": "The letter k need not be even: 30 is 10 × 3."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "title": "Kinds of speech acts",
+ "intro": "You are learning what kinds of things people do in speaking. You may state, ask, promise, thank or declare.",
+ "errors": {
+  "sees-another-act": {
+   "means": "The two sentences sound different in what they want.",
+   "next": "Ask: is it about the same person and the same deed?"
+  },
+  "sees-another-matter": {
+   "means": "Other things turn up in the second sentence.",
+   "next": "Ask: is it both times a question, an order or a promise?"
+  },
+  "sees-both-change": {
+   "means": "The two sentences look quite unlike each other.",
+   "next": "Leave the words aside. Who does what, and what does the speaker do with it?"
+  },
+  "lets-the-words-adjust": {
+   "means": "The sentence speaks of something in the world, so it may seem to report it.",
+   "next": "Ask: would one say “That is false”, or “Do it, then”?"
+  },
+  "lets-the-world-adjust": {
+   "means": "Something could be done about what the sentence speaks of.",
+   "next": "Ask: does somebody owe a deed because of the sentence?"
+  },
+  "lets-saying-do-it": {
+   "means": "The sentence sounds certain, so it may seem to make things so.",
+   "next": "Ask: would it be so if nobody had said it?"
+  },
+  "sees-no-adjusting": {
+   "means": "The sentence may sound friendly or finished.",
+   "next": "Ask: is the matter taken for granted, claimed or asked for?"
+  }
+ },
+ "tasks": {
+  "two-sentences-side-by-side": {
+   "title": "Two sentences",
+   "about": "This checks whether you can tell the matter from the act."
+  },
+  "what-has-to-fit-what": {
+   "title": "What has to fit?",
+   "about": "This checks whether you can tell which side has to adjust, the words or the world."
+  },
+  "one-matter-five-acts": {
+   "title": "Five acts, one deed",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A person and a deed:\n{m}",
+   "say": "Write one sentence of each of Searle’s kinds: statement, request, promise, feeling and declaration.\nCompare:\n{x}\nWhich two can use exactly the same words? How would a listener tell them apart?\nWho may make the declaration, and who may not?\nBeside each, write what a listener may rely on or must do.\nWhich kind was hardest, and why?",
+   "watch": [
+    {
+     "see": "If the declaration sounds like a statement:",
+     "means": "It often does.",
+     "next": "Ask: did the thing become so only through these words?"
+    },
+    {
+     "see": "If you have two requests:",
+     "means": "An order and a tip belong to the same kind.",
+     "next": "Change the speaker: let the person promise it."
+    },
+    {
+     "see": "If no feeling fits:",
+     "means": "The deed has to be over for thanks or regret.",
+     "next": "Let a day go by in your story."
+    },
+    {
+     "see": "If somebody who has no right makes the declaration:",
+     "means": "Then nothing has happened.",
+     "next": "Give the job to the coach, the boss or the group."
+    }
+   ],
+   "values": {
+    "Kai / to open the cage": "Kai and opening the cage.",
+    "Rosa / to be captain": "Rosa and being captain.",
+    "the neighbor / to cut the hedge": "The neighbor and cutting the hedge.",
+    "Ina / to sing the first song": "Ina and singing the first song.",
+    "statement: “Kai is opening the cage.”\nrequest: “Kai, please open the cage.”\npromise: “I will open it,” says Kai.\nthanks: “Thank you for opening it.”\ndeclaration: “I hereby put Kai in charge of the cage.”": "Statement: “Kai is opening the cage.”\nRequest: “Kai, please open the cage.”\nPromise: “I will open it,” says Kai.\nThanks: “Thank you for opening it.”\nDeclaration: “I hereby put Kai in charge of the cage.”",
+    "statement: “Rosa is captain.”\nrequest: “Rosa, be our captain!”\npromise: “I will be your captain,” says Rosa.\ngood wishes: “Congratulations, captain!”\ndeclaration: “Rosa is captain from now on,” says the coach.": "Statement: “Rosa is captain.”\nRequest: “Rosa, be our captain!”\nPromise: “I will be your captain,” says Rosa.\nGood wishes: “Congratulations, captain!”\nDeclaration: “Rosa is captain from now on,” says the coach.",
+    "statement: “He is cutting the hedge.”\nrequest: “Would you cut the hedge?”\npromise: “I will cut it on Friday.”\nthanks: “How nice, the hedge is cut!”\ndeclaration: “The job of the hedge is yours,” says the garden club.": "Statement: “He is cutting the hedge.”\nRequest: “Would you cut the hedge?”\nPromise: “I will cut it on Friday.”\nThanks: “How nice, the hedge is cut!”\nDeclaration: “The job of the hedge is yours,” says the garden club.",
+    "statement: “Ina sings first.”\nrequest: “Ina, please go first.”\npromise: “I will go first,” says Ina.\nregret: “Too bad that Ina sang first.”\ndeclaration: “Ina goes first,” decides the director.": "Statement: “Ina sings first.”\nRequest: “Ina, please go first.”\nPromise: “I will go first,” says Ina.\nRegret: “Too bad that Ina sang first.”\nDeclaration: “Ina goes first,” decides the director."
+   }
+  },
+  "the-two-lists": {
+   "title": "The two lists",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two papers about the same thing:\n{w}",
+   "say": "Suppose both papers hold the same words. Now one does not match what happened.\nMust the paper change, or the world? Answer for each.\nCompare:\n{x}\nWrite a sentence like the first paper and one like the second.\nNow a third kind, where saying makes it so. Who has to speak?\nWhich kind is a promise, and which a forecast? Why?",
+   "watch": [
+    {
+     "see": "If both papers seem to be the same:",
+     "means": "The words are; the job is not.",
+     "next": "Ask: who has made a mistake if they do not match?"
+    },
+    {
+     "see": "If you would always change the paper:",
+     "means": "Then nobody would ever have to keep a promise.",
+     "next": "Think of a plan that somebody relies on."
+    },
+    {
+     "see": "If the third kind works for anybody in your example:",
+     "means": "Try it: say “School is out for today”.",
+     "next": "Write who has the right to say it."
+    },
+    {
+     "see": "If a forecast seems to be a promise:",
+     "means": "Both are about tomorrow.",
+     "next": "Ask: does the speaker have to bring it about?"
+    }
+   ],
+   "values": {
+    "at the market: Dad has a shopping list, a neighbor writes down what he puts into his cart": "At the market: Dad has a shopping list, a neighbor writes down what he puts into his cart.",
+    "at the theater: the director has a plan of who stands where, a reporter notes who stood where": "At the theater: the director has a plan of who stands where, a reporter notes who stood where.",
+    "in the garden: Ada draws where the beds are to go, Ben draws the garden as it is": "In the garden: Ada draws where the beds are to go, Ben draws the garden as it is.",
+    "on a trip: Mom has a timetable that she made for the family, Kai keeps a diary": "On a trip: Mom has a schedule that she made for the family. Kai keeps a diary.",
+    "Dad's list says soap, the cart holds soup: Dad must put it right in the cart; if the neighbor's list is wrong, the neighbor must put it right on the paper": "Dad's list says soap, the cart holds soup: Dad must put it right in the cart. If the neighbor's list is wrong, the neighbor must put it right on the paper.",
+    "plan and stage differ: the actors have to move; note and stage differ: the reporter has to cross something out": "Plan and stage differ: the actors have to move. Note and stage differ: the reporter has to cross something out.",
+    "Ada's drawing and the garden differ: she digs; Ben's drawing and the garden differ: he erases": "Ada's drawing and the garden differ: she digs. Ben's drawing and the garden differ: he erases.",
+    "the family is late: they have to hurry; the diary is wrong: Kai has to correct it": "The family is late: they have to hurry. The diary is wrong: Kai has to correct it."
+   }
+  }
+ },
+ "lines": {
+  "pai": "Each sentence speaks of something and does something with it. What is different in the two? Tap one. Then tap the check mark.",
+  "pai.f": "The same person and the same deed, but once stated, once asked, once ordered ...",
+  "pai.c": "Twice a question, twice an order, twice a promise, but about different things.",
+  "pai.d": "Neither the matter nor the act stays the same.",
+  "pai.r1": "Leo and the goat both times; stated, then asked.",
+  "pai.r2": "An order, then a suggestion.",
+  "pai.r3": "The same person washes; promised, then asked.",
+  "pai.r4": "The same gate and the same Mia; ordered, then reported.",
+  "pai.r5": "The same lateness; stated, then asked.",
+  "pai.r6": "The same snow; wished for, then stated.",
+  "pai.r7": "Omar sings, both times; predicted, then requested.",
+  "pai.r8": "The same jar and the same deed; an apology, then a plain statement.",
+  "pai.r9": "The boat, both times; permitted, then ordered.",
+  "pai.r10": "The red snail's victory; a bet, then a question.",
+  "pai.r11": "The same win; stated, then a good wish.",
+  "pai.r12": "Two statements.",
+  "pai.r13": "Two questions.",
+  "pai.r14": "Two orders.",
+  "pai.r15": "Two promises.",
+  "pai.r16": "Twice thanks, for different things.",
+  "pai.r17": "Two warnings.",
+  "pai.r18": "Two wishes.",
+  "pai.r19": "Two apologies in different words.",
+  "pai.r20": "Two permissions.",
+  "pai.r21": "Two bets.",
+  "pai.r22": "Two pieces of advice.",
+  "pai.r23": "A statement about Leo, a question about soup.",
+  "pai.r24": "An order about a window, a promise about a letter.",
+  "pai.r25": "Thanks, and a question about something else.",
+  "pai.r26": "A statement about a pond, an order about a ladder.",
+  "pai.r27": "A wish about snow, a permission about a boat.",
+  "pai.r28": "A warning, and an apology for something else.",
+  "pai.r29": "A question about Kim, an order about a plant.",
+  "pai.r30": "A bet about rain, a statement about a drum.",
+  "pai.r31": "A good wish, and a question about a pond.",
+  "pai.r32": "A promise about cups, a warning about a bull.",
+  "pai.r33": "A greeting, and a statement about a train.",
+  "fit": "Words and world should match. Which of the two has to adjust? Tap one. Then tap the check mark.",
+  "fit.w": "If they do not match, the sentence was mistaken: statements, reports, guesses.",
+  "fit.o": "If they do not match, somebody still has to do something: requests, orders, promises.",
+  "fit.s": "Words and world match at the moment of saying, if the right person says it: declarations.",
+  "fit.n": "Thanks, regret and good wishes take the matter for granted.",
+  "fit.r1": "If there are ten, the sentence has to be corrected.",
+  "fit.r2": "A statement: it has to match the bakery.",
+  "fit.r3": "A guess about what happened.",
+  "fit.r4": "A report: true or false.",
+  "fit.r5": "A forecast; if it does not snow, the forecast was wrong.",
+  "fit.r6": "One tries it, and the sentence stands or falls.",
+  "fit.r7": "It has to match the whales, and it does.",
+  "fit.r8": "A report on what the guide said.",
+  "fit.r9": "A look at the oak decides.",
+  "fit.r10": "The chairs are out; the listener is to change that.",
+  "fit.r11": "The speaker is to make it so.",
+  "fit.r12": "The cart is to come to fit the list.",
+  "fit.r13": "The ice has to become empty.",
+  "fit.r14": "Whoever swears has to bring it about.",
+  "fit.r15": "The listener is to do it.",
+  "fit.r16": "The cook is to make it so.",
+  "fit.r17": "Advice: the listener's deed would fit the words.",
+  "fit.r18": "The speaker owes the deed.",
+  "fit.r19": "With these words it is closed.",
+  "fit.r20": "From then on it does not count.",
+  "fit.r21": "From this moment it bears the name.",
+  "fit.r22": "With this the person has it.",
+  "fit.r23": "The words themselves set the person free.",
+  "fit.r24": "With the verdict number 12 has won it.",
+  "fit.r25": "The game is over with these words.",
+  "fit.r26": "Now they are the blue team.",
+  "fit.r27": "In the game the call makes it so.",
+  "fit.r28": "The carrying is over; the speaker is glad of it.",
+  "fit.r29": "That it was forgotten is taken for granted.",
+  "fit.r30": "The sister is here, and the speaker shares in the joy.",
+  "fit.r31": "The oak has fallen; regret goes with it.",
+  "fit.r32": "The kite is torn already.",
+  "fit.r33": "Praise for something that is done.",
+  "fit.r34": "The return is taken for granted.",
+  "fit.r35": "Shares in the grief over what has happened.",
+  "fit.r36": "Joy over a performance that one has heard."
+ }
+}

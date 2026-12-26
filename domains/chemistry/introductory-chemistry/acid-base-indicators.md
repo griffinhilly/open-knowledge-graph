@@ -18,46 +18,73 @@ status: validated
 # Indicators: Testing for Acids and Bases
 
 ## Core Idea
-An acid-base indicator is a substance that changes color depending on whether it is in an acidic or basic solution. Litmus paper is the simplest example — blue litmus turns red in acid, and red litmus turns blue in base. Universal indicators and pH strips can show a range of colors corresponding to specific pH values. Some natural substances, like red cabbage juice, also work as indicators. Indicators allow you to test solutions without tasting or touching them, making chemistry much safer.
+An indicator is a dye that has one color in acids and another in bases. Each dye changes in its own range of pH, the scale for acids and bases. Litmus, for example, changes between 4.5 and 8.3. So a color gives you a range, not an exact number. Plants hold such dyes too: red cabbage is pink in acids, purple near 7, and blue to green in bases.
 
 ## How It's Best Learned
-A grown-up makes red cabbage indicator: chopped red cabbage sits in very warm tap water in a bowl or a closed bag for 15 minutes, then the purple liquid is strained and left until cold; the learner does not need to boil anything. Wear goggles. Use no other household product (no bleach, ammonia, drain, oven, toilet or glass cleaner) and never pour one cup into another: bleach with acid or ammonia makes poison gas. Taste nothing in the cups, and wash your hands afterward. Then add drops of the indicator to small open cups that hold only these five things — vinegar, lemon juice, water, baking soda solution, water with a drop of hand soap — and watch the dramatic color changes from red/pink (acidic) through purple (neutral) to green/yellow (basic). This is one of the most memorable chemistry experiments.
+1. Tear a leaf of red cabbage by hand into half a cup of cold water. Skip any food that you are allergic to. Press it with a spoon for 3 minutes and pour off the purple water.
+
+2. Share it out into white paper or plastic cups. One cup stays as it is.
+
+3. Draw a table: what goes in, my guess, what I see.
+
+4. Guess first. Then add a spoon of lemon juice, yogurt or baking soda in water to one of the other cups.
+
+5. Write what the color proves: acidic, near neutral or basic.
+
+If you are stuck, hold the cup next to the first one on white paper.
+
+Use food only, with no cleaner, medicine or soap. Juice stings. If it gets into an eye, rinse at once with lukewarm running water for at least 20 minutes. Tell a grown-up and call Poison Help, 1-800-222-1222. Never pour one cup into another. Taste nothing from the cups.
 
 ## Common Misconceptions
-- Indicators do not make a solution acidic or basic — they just reveal what the solution already is.
-- Litmus only tells you acidic vs. basic — it cannot give you a specific pH number. For that, you need universal indicator or pH paper.
-- Not all color changes mean a chemical is an indicator — some substances change color for other reasons (like cooking vegetables).
-- Natural indicators work the same way as synthetic ones — the color change is caused by the same type of chemical response to H+ and OH- ions.
+- “The dye makes the liquid acidic.” It only shows what is there.
+- When someone says “Red litmus means pH 1”, the answer is that red means below about 4.5.
+- “Colorless means neutral.” Phenolphthalein is colorless in lemon juice too.
+- “One indicator is enough for everything.” Each one has its own range.
+- “Neutral on the strip means safe to drink.” The strip knows nothing of germs or poisons.
 
 ## Questions
 
 ```yaml
-- question: "What happens when you place blue litmus paper into an acidic solution?"
+- question: "Litmus is red below 4.5 and blue above 8.3. It turns red in a drink. What do you know?"
   type: multiple-choice
-  options: ["It stays blue", "It turns red", "It turns green", "It dissolves"]
+  options: ["The pH is exactly 1.", "The pH is below 4.5.", "The pH is above 8.3, on the basic side.", "The drink is not safe."]
   answer: 1
-  explanation: "Blue litmus paper turns red in acidic solutions. This is one of the classic quick tests for acidity. If the blue litmus stays blue, the solution is either neutral or basic. Litmus is a simple indicator that gives a yes/no answer for acidity."
+  explanation: "Red covers everything below 4.5. It gives no exact number and says nothing about safety."
 
 - question: "An acid-base indicator changes the pH of the solution it is testing."
   type: true-false
   answer: false
   explanation: "Indicators are used in very small amounts and do not significantly change the pH of the solution being tested. They simply change color in response to the existing H+ or OH- ion concentration. Think of them as observers, not participants."
 
-- question: "Why is red cabbage juice useful as an acid-base indicator?"
+- question: "Phenolphthalein is colorless below pH 8.3. It stays colorless in a water sample. Why can you not say that the water is neutral?"
   type: short-answer
-  answer: "Red cabbage juice contains natural pigments that change color across a wide range of pH values, turning red/pink in acids, purple in neutral solutions, and green/yellow in bases."
-  explanation: "The pigment in red cabbage (called anthocyanin) is sensitive to pH and produces a wide spectrum of color changes. This makes it a more informative indicator than litmus, which only gives a two-color response. Cabbage juice can roughly estimate pH based on the specific color produced."
+  answer: "Everything below 8.3 looks the same, even lemon juice."
+  explanation: "You need a second indicator that changes lower down, such as bromothymol blue."
 ```
 
 ## Explainer
-You know the pH scale measures how acidic or basic a solution is. But how do you actually *test* a solution's pH without specialized equipment? The answer is **indicators** — substances that change color based on the acidity or basicity of their environment.
+Add lemon juice to purple cabbage water, and it turns pink. Add baking soda to another cup of it, and that one turns blue. The cabbage water is showing you pH, the scale for acids and bases.
 
-The most basic indicator (no pun intended) is **litmus paper**. Litmus comes from lichens and has been used for centuries. It comes in two forms: blue litmus paper and red litmus paper. Dip **blue litmus** into an acidic solution and it turns **red**. Dip **red litmus** into a basic solution and it turns **blue**. If neither paper changes color, the solution is close to neutral. Litmus is quick and easy, but it only gives you a rough answer — acid, base, or neutral — without telling you the specific pH.
+The dyes that do this are called indicators. An indicator molecule takes up a hydrogen ion, written H⁺, or gives it off. An H⁺ is a hydrogen particle with a positive charge. After that change the molecule swallows other colors of light, so you see a new color.
 
-For more detailed information, scientists use **universal indicator** or **pH test strips**. Universal indicator is a mixture of several different indicator chemicals blended together so that the solution turns a different color at every pH level. At low pH (strongly acidic), it turns red. Around pH 4-5, it turns orange or yellow. At neutral pH 7, it turns green. At pH 8-10, it turns blue. At high pH (strongly basic), it turns purple. pH test strips work similarly — you dip the strip in the solution, then compare its color to a printed chart to read off the pH.
+Each dye changes over its own stretch of the scale:
+methyl orange: 3.1 to 4.4
+litmus: 4.5 to 8.3
+bromothymol blue: 6.0 to 7.6
+phenolphthalein: 8.3 to 10
 
-Some of the best indicators come from nature. **Red cabbage juice** is a famous example. The purple pigment in red cabbage, called **anthocyanin**, is remarkably sensitive to pH. In strongly acidic solutions, cabbage juice turns bright red or pink. In neutral solutions, it stays purple. In basic solutions, it turns blue, green, or even yellow. This broad color range makes it one of the most informative natural indicators available. Other natural indicators include turmeric (turns red in bases), beetroot juice, and certain flower petals.
+Outside its stretch a dye keeps one color. So one dye can only say “below”, “between” or “above”. Two dyes together can say more.
 
-Indicators work because the molecules they contain have different structures — and therefore different colors — depending on whether they are surrounded by H+ ions (acidic conditions) or OH- ions (basic conditions). The H+ or OH- ions cause the indicator molecule to rearrange slightly, which changes the wavelengths of light it absorbs and reflects. The small amount of indicator added to a solution does not change the solution's pH in any meaningful way — it is simply reporting what is already there.
+What is the pH of an unknown water?
 
-Indicators are invaluable tools in both the lab and everyday life. Pool test kits use indicators to check water pH. Soil test kits help gardeners determine if their soil is acidic or alkaline. Aquarium owners use pH indicators to keep fish healthy. Medical test strips use indicator chemistry to check urine pH. Understanding how indicators work turns you into someone who can read what a test strip says about a solution. An unknown liquid is never opened, smelled or tested at home: an indicator shows acid or base, not whether something is safe.
+1. Methyl orange turns yellow. The pH is above 4.4.
+2. Bromothymol blue turns yellow. The pH is below 6.0.
+3. Both are true, so the pH lies from 4.4 to 6.0.
+4. The water is slightly acidic. It could be clean rain, which has about 5.6.
+5. You still do not know whether it is clean. A color says nothing about that.
+
+To choose a dye, ask which two values you want to tell apart. The dye’s color change must lie between them. For pH 5 and pH 7, take bromothymol blue.
+
+Some indicators are old friends. Red cabbage from the kitchen holds one. Litmus comes from lichens, crusty growths on rocks and bark, and has been known since the Middle Ages.
+
+Paper with several dyes shows many colors, so it narrows the range more. A meter gives numbers.

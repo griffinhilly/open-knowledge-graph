@@ -19,59 +19,86 @@ status: validated
 # Argument From Definition
 
 ## Core Idea
-Definitional arguments establish that something fits or doesn't fit a particular category by clarifying what that category means. Debates about whether an act is 'terrorism' or 'freedom fighting,' whether someone is 'qualified,' or whether work is 'art' all hinge on definition. Effective definitional arguments distinguish your definition from common misconceptions, establish criteria for the category, or show how something meets those criteria. Definitional arguments can shift the frame of an entire debate.
+Some quarrels are about a word. Both sides know what happened, but not what to call it. First say what something must have to count as that; school calls these marks criteria. Then check the case against each mark, and say why these marks are the right ones here.
 
 ## How It's Best Learned
-Choose a contested term relevant to your field or interests (e.g., 'leadership,' 'innovation,' 'success'). Research how others define it. Propose your own definition, explaining your criteria. Show examples of what fits and doesn't fit your definition. Consider why stakeholders might prefer different definitions.
+1. Find the word on which the quarrel hangs.
+2. Write “To count as …, something must …” with two or three marks.
+3. Test your marks on a clear yes and a clear no.
+4. Check your case, mark by mark: there, missing, or not known.
+5. Mind the little words. With “and,” every mark is needed. With “or,” one is enough.
+6. Write why you chose these marks. What is the word needed for here?
+7. Let somebody ask for other marks, and answer them. You can also play that person yourself.
+
+If you are stuck, ask which fact would end the quarrel. If none would, it is about the word.
 
 ## Common Misconceptions
-Definitions are not neutral; all definitions involve choices about what matters. Another mistake is thinking there's one 'correct' definition; actually, competing definitions can be simultaneously valid in different contexts.
+- “The dictionary settles it.” It tells how a word is used; for a prize or a rule you may need closer marks.
+- “Everybody can define a word as they like.” You may choose, but the clear cases must come out right, and your reader must be told.
+- “To argue about words is a waste of time.” Not if the word decides who wins, who pays or who may come in.
+- “If one mark fits, it is X.” With “and,” all of them must fit.
+- “If the text does not say it, it is missing.” Then it is open; find out.
 
 ## Questions
 
 ```yaml
-- question: "Two legislators debate whether a corporation's data collection practices constitute 'surveillance.' Both agree on exactly what data was collected and how. What kind of argument is this primarily?"
+- question: "A: “Chess is a sport. One trains, and there are winners.” B: “It is not. Nobody moves.” What are they arguing about?"
   type: multiple-choice
   options:
-    - "An empirical argument about whether the data collection actually occurred"
-    - "A definitional argument about what criteria must be met for something to qualify as 'surveillance'"
-    - "A moral argument about whether surveillance causes harm"
-    - "A statistical argument about the scale and reach of the data collection"
-  answer: 1
-  explanation: "When the facts are agreed upon and the disagreement concerns how to categorize them, the argument is definitional. Both sides agree on what happened; they disagree on whether those facts qualify as 'surveillance.' That question — what features must something have to count as surveillance — is not peripheral to the dispute; it determines what legal frameworks apply, which regulatory responses are triggered, and which side wins. Establishing the definition first is not evasion; it is the substantive move."
+    - "whether chess has winners"
+    - "whether chess is fun to play"
+    - "what counts as a sport"
+    - "whether one trains for chess"
+  answer: 2
+  explanation: "Both know how chess is played. A asks for training and winners, and B also asks for movement. They need to settle what the word is to mean here."
 
-- question: "You are writing an argument about whether a specific historical act constitutes 'terrorism.' What is the most important first move?"
+- question: "You want to argue that juggling is a sport. What is the best first move?"
   type: multiple-choice
   options:
-    - "Find the most widely used dictionary or legal definition of terrorism and apply it mechanically"
-    - "Establish criteria for what terrorism means in this context, and defend those criteria as appropriate"
-    - "Demonstrate that the act caused widespread fear and large-scale violence"
-    - "Determine whether the perpetrators intended political change through their actions"
-  answer: 1
-  explanation: "Finding 'the most common definition' only defers the problem — common definitions are often contested, jurisdiction-specific, or politically loaded. The first move in a strong definitional argument is to establish your own criteria (drawn from legal, philosophical, or contextual sources) and defend them as appropriate for this case. Options C and D describe possible criteria but skip the step of establishing and justifying those criteria — which is where the real argument lives."
+    - "Say why you like juggling so much"
+    - "Show how hard it is to juggle five balls"
+    - "Name famous people who can juggle"
+    - "Say what something needs to be a sport"
+  answer: 3
+  explanation: "Without the marks, nobody knows what your facts are to show. “Five balls are hard” helps only if being hard is one of the marks."
 
-- question: "Definitional arguments are a form of evasion — people who argue about what words mean are avoiding the substantive question rather than engaging with it."
+- question: "To argue about what a word means is always a way of dodging the question."
   type: true-false
   answer: false
-  explanation: "This is a common but mistaken view. In many disputes, the definitional question IS the substantive question. Whether waterboarding is 'torture' doesn't hinge on what happened — the physical facts are uncontested. It hinges on whether those facts meet the criteria for torture, which determines what legal and moral frameworks apply. When facts are agreed upon and the real disagreement is about how to categorize them, the definitional argument is not a distraction from the substance — it is the substance."
+  explanation: "Sometimes the word is the question. Whether juggling may enter the sports day depends on what “sport” is to mean there."
 
-- question: "Winning a definitional argument can change what counts as evidence and what would count as a win in the broader debate."
+- question: "A definition says: “over 100 years old or over 80 feet high.” A tree of 60 years and 90 feet fits it."
   type: true-false
   answer: true
-  explanation: "This is the core rhetorical power of definitional arguments: they set the frame within which evidence is evaluated. If you argue that a minimum wage increase 'harms workers' using a definition of 'workers' that means currently employed people, and your opponent redefines 'workers' to include prospective job seekers, suddenly different data matters and different outcomes constitute harm. Winning the definitional move can reorient the entire subsequent argument — which facts are relevant, which outcomes matter, and which side bears the burden of proof."
+  explanation: "With “or,” one mark is enough, and it is over 80 feet high. If the definition said “and,” the tree would fail."
 
-- question: "What are the three moves in a strong definitional argument, and why is defending the definition itself often where the real disagreement lies?"
+- question: "Name the three moves of an argument about a word, with an example."
   type: short-answer
-  answer: "A definitional argument (1) establishes criteria — what properties must something have to qualify as X; (2) applies those criteria to the specific case, showing it does or does not qualify; and (3) defends the criteria themselves against objections that they are biased, too narrow, or too broad. The third move is where real disagreement often lives because criteria reflect values — what features we think are centrally important. Two people can agree on all the facts and still disagree about which features are definitionally decisive."
-  explanation: "Steps 1 and 2 are logical; step 3 is rhetorical and frequently political. If your opponent accepts your criteria, factual disputes are usually resolvable. If they reject your criteria, you must argue at the level of values or purpose — why these criteria are appropriate for this context, this legal system, or this practical goal. Many political disagreements that appear factual are actually unresolved disagreements at step 3, and they persist because participants argue past each other at the evidence level without addressing the definitional dispute underneath."
+  answer: "1 Say what something needs: a gift is given for nothing in return. 2 Check the case: Ben wants homework for his ball, so it is no gift. 3 Say why these marks: a gift should leave the other person free."
+  explanation: "The third move is easily forgotten. Somebody who wants other marks will not be moved by your result until you say why yours are right here."
 ```
 
 ## Explainer
 
-From your work on claim-evidence connection, you know that arguments require both a claim and support that genuinely connects to it. Definitional arguments add a layer of logical complexity: the claim itself depends on first establishing what a word or category *means*. Before you can argue that something is or isn't X, you need a shared, defensible account of what X is. That prior work of establishing the definition is not preliminary throat-clearing — it often is the argument.
+Two people can know the same facts and still disagree. One word means something different to each of them.
 
-Consider how much depends on definition in real disputes. Is waterboarding **torture**? The answer doesn't hinge on what happened — the physical facts are agreed upon. It hinges entirely on whether those facts meet the criteria for "torture." Is a $15 minimum wage **good for workers**? That depends partly on who counts as "workers" (all workers or workers-currently-employed?), what counts as "good" (higher wages or more employment?), and over what timeframe. These aren't evasions — they're the actual contested questions. Arguments from definition make this explicit.
+Here is a made-up case. A school gives a prize for “the best handmade thing.” Ida enters a birdhouse from a kit. Is it handmade?
 
-The structure of a strong definitional argument has three moves. First, **establish criteria**: what properties must something have to qualify as X? These criteria can be drawn from legal definitions, philosophical analysis, commonsense usage, or the argument's own stipulated framework. Second, **apply criteria**: show that the case in question meets (or fails to meet) those criteria, using evidence and reasoning. Third, **defend the definition itself** against likely objections — especially the objection that your criteria are biased, too narrow, or too broad. This third move is where definitional arguments often break open into deeper disagreements about values.
+Some things are not in doubt. The boards came cut from a factory. Ida nailed and painted them.
 
-The rhetorical power of definitional arguments is that they can **reframe a debate entirely**. If your opponent is arguing within a frame that assumes X means A, and you successfully argue that X actually means B, you've changed what counts as evidence and what counts as a win. The civil rights movement's argument that segregation violated American ideals of freedom was partly an argument about what "freedom" means — and winning that definitional argument was inseparable from winning the political argument. Learning to recognize when a dispute is fundamentally definitional — and to argue at that level rather than trading evidence within an unchallenged frame — is one of the most practically powerful skills in rhetoric.
+Move 1 is to name the marks. These marks are also called criteria. Try this one:
+“Handmade means that the maker did the work that gives the thing its form.”
+
+Test it on clear cases. A carved spoon: yes. A plastic cup from a factory: no. That is good.
+
+Move 2 is to check the birdhouse. Who gave it its form? The factory cut the boards, and Ida put them together. So by this mark it is not handmade, although her hands worked on it.
+
+Somebody else says: “Handmade means put together by hand.” By that mark it is handmade.
+
+Move 3 is to ask which mark is right here. Ask what the prize is for. It is meant to honor ideas and skill of one’s own. For that, the first mark fits better.
+
+For another aim, the second mark could be right. A shop may want to say “not put together by a machine.”
+
+So a word can be defined in more than one way, but not in any way you like. The clear cases must come out right, and the marks must serve the aim.
+
+Mind the words “and” and “or.” With “and,” every mark is needed. With “or,” one is enough. And where the facts say nothing, write “we do not know yet.”

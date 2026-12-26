@@ -1,0 +1,203 @@
+{
+ "title": "What makes evidence strong",
+ "intro": "You are learning that how strong a piece of evidence is depends on the claim it should carry. The examples are invented.",
+ "errors": {
+  "weak-as-f": {
+   "means": "You may have thought there are too few because one thing or person is named.",
+   "next": "Would ten more of the same kind mend it?"
+  },
+  "weak-as-o": {
+   "means": "You may have thought it is about something else because the words differ from the claim.",
+   "next": "Is it the same people, thing and question as in the claim?"
+  },
+  "weak-as-g": {
+   "means": "You may have suspected a gain because a person or firm is named.",
+   "next": "What would they get if you believed it?"
+  },
+  "weak-as-a": {
+   "means": "You may have thought it is too old because a year is named.",
+   "next": "Has the thing changed since then?"
+  },
+  "more-of-the-same": {
+   "means": "You may have added one more piece of the kind that is there already.",
+   "next": "Which doubt does it answer that was still open?"
+  },
+  "answers-another-doubt": {
+   "means": "You may have added something true about the subject that does not touch the doubt.",
+   "next": "Say the doubt in one sentence. Does this answer it?"
+  }
+ },
+ "tasks": {
+  "why-is-it-weaker": {
+   "title": "Why is it weaker?",
+   "about": "This checks that you can say what makes a piece of evidence weak for a claim."
+  },
+  "what-would-help-most": {
+   "title": "What would help most?",
+   "about": "This checks that you can choose the piece that answers the doubt that is left."
+  },
+  "same-pieces-two-claims": {
+   "title": "Same pieces, two claims",
+   "materials": "paper, a pencil and ten small slips of paper",
+   "setup": "Invented pieces of evidence: {p}",
+   "say": "Write each piece on a slip.\nClaim 1: {a}\nLay the slips in a row, strongest first. Write a reason beside the first and the last.\nClaim 2: {b}\nLay them again.\nWhich slip moved the farthest? Write why in one sentence. Compare: {k}.\nChoose two slips of different kinds for claim 1 and write three sentences with them.\nCheck three marks: each reason speaks of this claim, the two slips answer two different doubts and your claim is not larger than they carry.",
+   "watch": [
+    {
+     "see": "If the number is on top both times:",
+     "means": "Numbers look strong.",
+     "next": "Ask what was counted, and whether claim 2 speaks of it."
+    },
+    {
+     "see": "If your row differs from another person’s:",
+     "means": "The middle of a row can be argued about.",
+     "next": "Compare the reasons, not the places."
+    },
+    {
+     "see": "If the seller’s word stands at the top:",
+     "means": "Somebody gains by it.",
+     "next": "Move it down, or find somebody who gains nothing."
+    },
+    {
+     "see": "If one slip fits neither claim:",
+     "means": "Some evidence is only near the subject.",
+     "next": "Leave it out."
+    }
+   ],
+   "values": {
+    "a survey of 200 people by lot / a page from Mia’s diary / a police count of thefts on the path / a talk with a lamp seller / what my neighbor says about her walk home": "\nA survey of 200 people by lot\nA page from Mia’s diary\nA police count of thefts on the path\nA talk with a lamp seller\nWhat my neighbor says about her walk home",
+    "for the first the survey, for the second diary and neighbor": "For the first the survey, for the second diary and neighbor",
+    "a test: 20 loaves of each, looked at for six days / three letters from people who moved away / the baker’s advertisement / one loaf in my kitchen / a professor of history on bread in this region": "\nA test: 20 loaves of each, looked at for six days\nThree letters from people who moved away\nThe baker’s advertisement\nOne loaf in my kitchen\nA professor of history on bread in this region",
+    "for the first the test, for the second letters and professor": "For the first the test, for the second letters and professor",
+    "a count over five pages of each book / reviews by four readers / an interview in which she says so / one page from her first book / your own reading notes": "\nA count over five pages of each book\nReviews by four readers\nAn interview in which she says so\nOne page from her first book\nYour own reading notes",
+    "for the first the count, for the second reviews and notes": "For the first the count, for the second reviews and notes"
+   }
+  },
+  "answer-three-doubts": {
+   "title": "Answer three doubts",
+   "materials": "paper and a pencil",
+   "setup": "An invented claim: {c}",
+   "say": "Write three doubts a reader could have. For example: How often? How do you know? What is it like? Has it been tried?\nBeside each doubt, write which kind of evidence would answer it: a count, a test, somebody who knows, one person’s story or an example from elsewhere.\nMake up a piece for each and write “invented” beside it, or find real ones.\nWrite the paragraph: the claim, then doubt by doubt with its piece.\nCheck three marks: no two pieces are of the same kind, each has a sentence that says what it shows and the strongest is not buried in the middle.\nTake one piece away. Which doubt comes back?",
+   "watch": [
+    {
+     "see": "If all your pieces are numbers:",
+     "means": "Then all your doubts are “how many.”",
+     "next": "Let one person speak."
+    },
+    {
+     "see": "If a story stands there alone:",
+     "means": "It moves, but it is one case.",
+     "next": "Put a count beside it."
+    },
+    {
+     "see": "If your paragraph reads like a list:",
+     "means": "The sentences that say what each piece shows are missing.",
+     "next": "After each piece, write “So …”"
+    },
+    {
+     "see": "If you cannot think of a doubt:",
+     "means": "You agree with yourself.",
+     "next": "Play somebody who has to pay for it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "weak": "This evidence is weaker for the claim than it looks. Why? Tap one. Then tap the check mark.",
+  "weak.f": "One or two cases stand for many",
+  "weak.o": "It shows a thing near the claim, not the claim",
+  "weak.g": "Somebody has a stake in the answer",
+  "weak.a": "What was measured has changed since",
+  "weak.f1": "One bike says little about all of them.",
+  "weak.f2": "Two people in one class are far from all left-handers.",
+  "weak.f3": "One story out of all her work.",
+  "weak.f4": "One ride on one day.",
+  "weak.f5": "One man is not a town.",
+  "weak.f6": "One pot is one soil.",
+  "weak.f7": "One night and one morning.",
+  "weak.f8": "One reader, one opening.",
+  "weak.o1": "Fast is not the same as safe.",
+  "weak.o2": "Parents were asked, not pupils.",
+  "weak.o3": "Tickets count visitors, not thoughts.",
+  "weak.o4": "Wood takes glue in another way than glass.",
+  "weak.o5": "Work and happiness are two matters.",
+  "weak.o6": "Kind staff does not show the way.",
+  "weak.o7": "Photos do not measure how it stands.",
+  "weak.o8": "Length does not tell how many people read it.",
+  "weak.g1": "The makers sell more if you believe it.",
+  "weak.g2": "A new floor would be his sale.",
+  "weak.g3": "The goal counts only if he is right.",
+  "weak.g4": "The poster wants to fill seats.",
+  "weak.g5": "The head of the course lives on it.",
+  "weak.g6": "Bakers are fond of their own cake.",
+  "weak.g7": "A present makes it harder to find fault.",
+  "weak.g8": "He is praising himself.",
+  "weak.a1": "Telephones have spread since 1930.",
+  "weak.a2": "People have come and gone since 1965.",
+  "weak.a3": "New roads may have been built.",
+  "weak.a4": "Reading habits have changed greatly since then.",
+  "weak.a5": "Hours change within a generation.",
+  "weak.a6": "New words have come in since.",
+  "weak.a7": "Water can change within weeks.",
+  "weak.a8": "Somebody may have done it since.",
+  "help.i1": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i1.why": "“How often?” asks for a count.",
+  "help.i2": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i2.why": "A case shows what stands behind the number.",
+  "help.i3": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i3.why": "To rule out the sun, compare with and without.",
+  "help.i4": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i4.why": "Here somebody who knows bells has to look.",
+  "help.i5": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i5.why": "A feeling is best told by the one who had it.",
+  "help.i6": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i6.why": "A case shows that it can be done.",
+  "help.i7": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i7.why": "Drawn by lot, the pupils stand for all.",
+  "help.i8": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i8.why": "The hand is a new kind of proof; the ink is settled.",
+  "help.i9": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i9.why": "The doubt is about today’s weight.",
+  "help.i10": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i10.why": "For a claim about a text, the text itself speaks.",
+  "help.i11": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i11.why": "Twenty bags show whether it is a habit.",
+  "help.i12": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i12.why": "A test measures; a survey asks for beliefs.",
+  "help.i13": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i13.why": "Tasting blind answers exactly this doubt.",
+  "help.i14": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i14.why": "The map does not depend on anybody’s memory.",
+  "help.i15": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i15.why": "The other wood shows what happened without the road.",
+  "help.i16": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i16.why": "What happens in the story carries the claim.",
+  "help.i17": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i17.why": "Ordinary days answer the doubt about the fair.",
+  "help.i18": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i18.why": "The town gains nothing by a good result.",
+  "help.i19": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i19.why": "The doubt asks for another worth than money.",
+  "help.i20": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i20.why": "People who study words have looked it up.",
+  "help.i21": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i21.why": "The doubt is about learning.",
+  "help.i22": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i22.why": "The photo shows the move itself.",
+  "help.i23": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i23.why": "The doubt is about who was tested.",
+  "help.i24": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i24.why": "The draft was there when it happened.",
+  "help.i25": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i25.why": "Minutes can be measured.",
+  "help.i26": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i26.why": "Thirty beginners of all kinds answer it.",
+  "help.i27": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i27.why": "She can say what the numbers leave out.",
+  "help.i28": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i28.why": "The lab has no lock to sell.",
+  "help.i29": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i29.why": "“How much” asks for a measure.",
+  "help.i30": "Which piece should the writer add? Tap one. Then tap the check mark.",
+  "help.i30.why": "Before and after shows a change."
+ }
+}

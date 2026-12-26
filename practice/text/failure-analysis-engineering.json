@@ -1,0 +1,235 @@
+{
+ "title": "Why did it break?",
+ "intro": "You are learning how engineers read a broken part and find the cause. The aim is to stop the next failure.",
+ "errors": {
+  "stops-at-the-symptom": {
+   "means": "You may be taking what you see for the reason.",
+   "next": "Ask once more why that happened."
+  },
+  "spoils-the-evidence": {
+   "means": "You may be cleaning, repairing or throwing away too soon.",
+   "next": "Ask what this piece could still tell you."
+  },
+  "blames-a-person": {
+   "means": "You may be looking for somebody at fault.",
+   "next": "Ask what allowed the mistake to happen and stay unseen."
+  },
+  "jumps-to-a-cause": {
+   "means": "You may have settled on a cause without a test.",
+   "next": "Ask which clue would prove it wrong."
+  },
+  "fixes-only-one": {
+   "means": "You may be repairing just the broken piece.",
+   "next": "Ask how many more were made like this."
+  },
+  "tell-as-symptom": {
+   "means": "A line about the part can sound like something that was seen.",
+   "next": "Ask if you could photograph or measure it."
+  },
+  "tell-as-cause": {
+   "means": "A line from the same story can seem to explain it.",
+   "next": "Ask if it answers “why did it break?”"
+  },
+  "tell-as-fix": {
+   "means": "A line that names the part can sound like a change.",
+   "next": "Ask if something gets changed for next time."
+  }
+ },
+ "tasks": {
+  "what-comes-next": {
+   "title": "What comes next?",
+   "about": "This checks that you can choose the step that keeps the evidence and finds the cause."
+  },
+  "seen-reason-remedy": {
+   "title": "Seen, reason or remedy?",
+   "about": "This checks that you can tell what was seen, why it happened and what will change."
+  },
+  "break-detective": {
+   "title": "Break detective",
+   "materials": "Tissue or one napkin layer, blunt scissors, ruler, pencil, tape and a table.",
+   "setup": "Cut two strips, 2 cm by 15 cm, the same way of the sheet. Strip A stays whole. To strip B do this: {d}.\nMark lightly where you expect each to tear.",
+   "say": "1. On the table, hold both ends and pull slowly until it tears.\n2. Draw the torn edges before fitting them together.\n3. Write: seen, possible reason, what speaks against it, what to change.\n4. Compare:\n{w}.\n5. Which strip would you build with, and what would you change?",
+   "watch": [
+    {
+     "see": "If the strip tears where you did not expect:",
+     "means": "One clue speaks against your idea.",
+     "next": "Write it down first, then look for a new idea."
+    },
+    {
+     "see": "If you write “it tore because it was weak”:",
+     "means": "That says the same thing twice.",
+     "next": "Say what made it weak at this very spot."
+    },
+    {
+     "see": "If you pull with a jerk:",
+     "means": "Then any strip may tear anywhere.",
+     "next": "Pull slowly and evenly, and try three strips."
+    }
+   ],
+   "safety": "Use paper only, on the table, and cut away from your fingers. Nothing heavier is loaded or broken. If a real thing is cracked, stop using it and tell a grown-up in charge.",
+   "values": {
+    "make a small straight snip, 5 mm deep, at the middle of one side": "make a small straight snip, 5 mm deep, at the middle of one side",
+    "the tear starts at the tip of the snip, because the pull gathers there; a round notch gathers it less": "The tear starts at the tip of the snip, because the pull gathers there. A round notch gathers it less",
+    "wet a spot the size of a coin with one drop of water": "wet a coin-sized spot with one drop of water",
+    "wet paper is far weaker, so it tears there, though the strip is as wide as before": "Wet paper is far weaker, so it tears there, though the strip is as wide as before",
+    "fold it across the middle, sharply, ten times back and forth": "fold it sharply across the middle, ten times back and forth",
+    "the fold has broken fibers, so many small bends weakened it: that is like fatigue": "The fold has broken fibers, so many small bends weakened it. That is like fatigue",
+    "fold it lengthwise and snip a tiny half circle out of the fold, so that a hole is left in the middle": "fold it lengthwise and snip a tiny half circle out of the fold, to leave a hole in the middle",
+    "less paper is left beside the hole, and the pull gathers at its edges": "Less paper is left beside the hole, and the pull gathers at its edges",
+    "cut the strip through and join it again with one piece of tape": "cut the strip through and join it with one piece of tape",
+    "it often gives at the edge of the tape, where stiff meets soft; if the tape slips off, the joint was the weak place": "It often gives at the edge of the tape, where stiff meets soft. If the tape slips off, the joint was the weak place",
+    "draw a pencil line across the middle": "draw a pencil line across the middle",
+    "a line hardly weakens the paper; if it tears elsewhere, your idea was wrong, and that is a result, too": "A line hardly weakens the paper. If it tears elsewhere, your idea was wrong, and that is a result too"
+   }
+  },
+  "mend-the-investigation": {
+   "title": "Mend the investigation",
+   "materials": "Paper and pencil.",
+   "setup": "Read this short report: “{x}”\nIt has one weak step.",
+   "say": "1. Say in one sentence what was done well.\n2. Find the weak step and name it: too early, blame, symptom only, no test, or only one repaired.\n3. Write a better step.\n4. Compare:\n{e}.\n5. Write the question you would ask next.",
+   "watch": [
+    {
+     "see": "If you find a second weak step:",
+     "means": "Many reports have more than one.",
+     "next": "Start with the one that hides the most."
+    },
+    {
+     "see": "If you write only “do it better”:",
+     "means": "Nobody can act on that.",
+     "next": "Say who does what, and with which part."
+    },
+    {
+     "see": "If you defend the report because the repair worked:",
+     "means": "It worked for this one piece.",
+     "next": "Ask about the others of its kind."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the evidence is gone, so nobody knows whether “stronger” is the right change": "The evidence is gone, so nobody knows whether “stronger” is the right change",
+    "a name prevents nothing; ask what in the plan or the wood let it snap": "A name prevents nothing. Ask what in the plan or the wood let it snap",
+    "the crack is the symptom; ask why it began there": "The crack is the symptom. Ask why it began there",
+    "twice is a hint, not a proof; test equal lamps, dry and damp": "Twice is a hint, not a proof. Test equal lamps, dry and damp",
+    "look at the other wheels from that day, too": "Look at the other wheels from that day too",
+    "age alone does nothing; look for sun, rubbing, knots or too much load": "Age alone does nothing. Look for sun, rubbing, knots or too much load"
+   }
+  }
+ },
+ "lines": {
+  "next.i1": "What should be done first? Tap one. Then tap the check mark.",
+  "next.i1.why": "A photograph keeps what sweeping would destroy.",
+  "next.i2": "What should be done first? Tap one. Then tap the check mark.",
+  "next.i2.why": "The grease may hold metal dust, which is a clue.",
+  "next.i3": "What is missing? Tap one. Then tap the check mark.",
+  "next.i3.why": "The crack is what you see, not why it is there.",
+  "next.i4": "What does this suggest? Tap one. Then tap the check mark.",
+  "next.i4.why": "The same failure again points to a cause that is still there.",
+  "next.i5": "What should be looked at now? Tap one. Then tap the check mark.",
+  "next.i5.why": "Others of the batch were made the same way.",
+  "next.i6": "What would test this idea best? Tap one. Then tap the check mark.",
+  "next.i6.why": "Only the warmth differs, so the result can say yes or no.",
+  "next.i7": "What should settle it? Tap one. Then tap the check mark.",
+  "next.i7.why": "A clue that fits only one idea can separate the two.",
+  "next.i8": "What now? Tap one. Then tap the check mark.",
+  "next.i8.why": "One clue that does not fit can overturn an idea.",
+  "next.i9": "What does this tell? Tap one. Then tap the check mark.",
+  "next.i9.why": "Each line marks where the crack stood for a while.",
+  "next.i10": "What does this tell? Tap one. Then tap the check mark.",
+  "next.i10.why": "No slow growth and a bent part point to one large load.",
+  "next.i11": "What would help most in the next design? Tap one. Then tap the check mark.",
+  "next.i11.why": "A sharp corner gathers the force at one point.",
+  "next.i12": "What is the most useful finding? Tap one. Then tap the check mark.",
+  "next.i12.why": "A check that shows the gap helps to prevent the next one.",
+  "next.i13": "What should it ask next? Tap one. Then tap the check mark.",
+  "next.i13.why": "People slip, and a good design catches the slip.",
+  "next.i14": "Which question looks for the cause? Tap one. Then tap the check mark.",
+  "next.i14.why": "The way the wheel is held can be changed.",
+  "next.i15": "What is the root cause? Tap one. Then tap the check mark.",
+  "next.i15.why": "The heat is the symptom, but the size on the drawing can be changed.",
+  "next.i16": "What is the best reaction? Tap one. Then tap the check mark.",
+  "next.i16.why": "A surprise in a test is a cheap way to learn.",
+  "next.i17": "What should happen? Tap one. Then tap the check mark.",
+  "next.i17.why": "The next bolt may not miss.",
+  "next.i18": "What is lost? Tap one. Then tap the check mark.",
+  "next.i18.why": "The plan and price can be found again, but the surface cannot.",
+  "next.i19": "Which cause fits the clues? Tap one. Then tap the check mark.",
+  "next.i19.why": "Soft, dark wood near holes speaks of rot.",
+  "next.i20": "What should be asked next? Tap one. Then tap the check mark.",
+  "next.i20.why": "Thinner from wear and thin from the start need different fixes.",
+  "next.i21": "Which test comes first? Tap one. Then tap the check mark.",
+  "next.i21.why": "The clue “summer” points to the warmth of the glass. The factory tests it behind a screen, and nobody tries it at home.",
+  "next.i22": "What is the right step? Tap one. Then tap the check mark.",
+  "next.i22.why": "Paint would hide it, and a crack can grow.",
+  "next.i23": "Why? Tap one. Then tap the check mark.",
+  "next.i23.why": "Sharing it can stop a failure elsewhere.",
+  "next.i24": "What do you look for? Tap one. Then tap the check mark.",
+  "next.i24.why": "A pattern in time points to the making.",
+  "next.i25": "Why is this not enough? Tap one. Then tap the check mark.",
+  "next.i25.why": "Age does nothing by itself, but rust, wear or many loads do.",
+  "next.i26": "What is the best plan? Tap one. Then tap the check mark.",
+  "next.i26.why": "The one failure shows where the design is weakest.",
+  "next.i27": "Why should nobody do that? Tap one. Then tap the check mark.",
+  "next.i27.why": "The two faces carry fine marks that rubbing destroys.",
+  "next.i28": "Which clue is most useful? Tap one. Then tap the check mark.",
+  "next.i28.why": "Many more openings mean many more loads.",
+  "next.i29": "What comes next? Tap one. Then tap the check mark.",
+  "next.i29.why": "Ruling out leaves the causes that can still be true.",
+  "next.i30": "What is still missing? Tap one. Then tap the check mark.",
+  "next.i30.why": "The others may carry the same fault.",
+  "tell": "A swing seat at a made-up playground broke. Nobody was hurt. What is this line of the report? Tap one. Then tap the check mark.",
+  "tell.s": "it is a sign that somebody could photograph or measure",
+  "tell.c": "it answers the question “why?”",
+  "tell.f": "it changes something for the next time",
+  "tell.r1": "A photograph could show this.",
+  "tell.r2": "This could be measured on the spot.",
+  "tell.r3": "Anybody could see these stains.",
+  "tell.r4": "This is something that was found there.",
+  "tell.r5": "A look at the break shows it, and it still asks why.",
+  "tell.r6": "This can be seen and photographed on the seat.",
+  "tell.r7": "This is a measurement, not yet a reason for it.",
+  "tell.r8": "This could be seen with a magnifier.",
+  "tell.r9": "This is a mark that could be photographed.",
+  "tell.r10": "This is a length read from a ruler.",
+  "tell.r11": "It tells why: freezing water pushes the plastic apart.",
+  "tell.r12": "It tells why: too little material was left to carry the load.",
+  "tell.r13": "It tells why: the plastic could no longer bend without cracking.",
+  "tell.r14": "It tells why: rust ate the metal away.",
+  "tell.r15": "It tells why: bolts could be loose and work themselves free.",
+  "tell.r16": "It tells why: nobody looked at the holes.",
+  "tell.r17": "It tells why: the real load was larger than the plan.",
+  "tell.r18": "It tells why: many small loads made a crack grow.",
+  "tell.r19": "It tells why: the new plastic was weaker.",
+  "tell.r20": "It tells why: the force sat on a tiny ring.",
+  "tell.r21": "It changes something: riders in other parks are protected too.",
+  "tell.r22": "It changes something: more material will carry the load.",
+  "tell.r23": "It changes something: no water can stay and freeze.",
+  "tell.r24": "It changes something: the new bolts resist salty air.",
+  "tell.r25": "It changes something: a crack will be found early.",
+  "tell.r26": "It changes something: the maker can test a new material first.",
+  "tell.r27": "It changes something: the force no longer sits on one spot.",
+  "tell.r28": "It changes something: the next test covers two riders.",
+  "tell.r29": "It changes something: every seat is built alike.",
+  "tell.r30": "It changes something: seats go before sunlight has weakened them."
+ },
+ "words": {
+  "Photograph it all as it lies": "Photograph it as it lies",
+  "Take pictures before anything is wiped": "Take pictures before wiping",
+  "Something is wearing out the seals": "Something wears out the seals",
+  "The same weld on the other chairs": "That weld on other chairs",
+  "The clue that only one idea explains": "A clue only one idea explains",
+  "Check the idea and the book again": "Check the idea and book again",
+  "The crack grew little by little": "The crack grew bit by bit",
+  "It broke at once under a big load": "One big load broke it",
+  "Nobody would notice a skipped screw": "A skipped screw goes unseen",
+  "What made the error easy to make": "What made the error so easy",
+  "A drawing left too little room": "The drawing left little room",
+  "Find out which number was wrong": "Find which number was wrong",
+  "Look into it as if it had hit": "Study it as if it had hit",
+  "Report it and judge the danger now": "Report it, judge danger now",
+  "Their parts may fail the same way": "Their parts may fail too",
+  "What differs in the making on Mondays": "What Mondays do differently",
+  "Other old ones are still whole": "Other old ones stay whole",
+  "Ask of each: which clue speaks against it?": "Find clues against each one",
+  "A look at all brakes of that kind": "A check of all such brakes"
+ }
+}

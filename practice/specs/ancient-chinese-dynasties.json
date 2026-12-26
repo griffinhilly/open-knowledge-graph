@@ -1,0 +1,893 @@
+{
+ "topic": "ancient-chinese-dynasties",
+ "learner": "self",
+ "understand": {
+  "dates": "Zhou until 256 BC; Qin rules all from 221 BC to 206 BC; Han 202 BC to AD 220, broken by the Xin of Wang Mang, AD 9 to 23",
+  "qin": "Qin: 36 commanderies with officials sent by the emperor instead of local lords; one script, one coin, one set of weights and measures, one width for axles",
+  "hard": "hard laws, forced labor, war; the first emperor died in 210 BC, revolts began, and by 206 BC the house was gone",
+  "han": "Han kept most of the Qin offices but began with lighter burdens and gave some land to princes; later emperors made the teaching of Confucius the learning of the state; an academy from 124 BC",
+  "offices": "officials of the Han were mostly recommended by others; tests existed, but open examinations as the main way came many centuries later",
+  "wall": "walls of earth from several states were joined after 221 BC; most of the stone wall in today's pictures is Ming, 1368 to 1644",
+  "sources": "the story of burned books and buried scholars was written down by Sima Qian about a hundred years later, under the Han; details are doubted; clay soldiers near Xi'an were found in 1974",
+  "wide": "the census of AD 2 counted 57,671,400 people; silk went west; AD 97 the envoy Gan Ying got as far as a great sea in the west but not to Rome; AD 166 men who said they came from Rome's emperor reached the Han court",
+  "paper": "paper was made before AD 105; Cai Lun, an official, improved it"
+ },
+ "can": {
+  "years": {
+   "claim": "produce",
+   "does": "works with years BC and AD and with the numbers of the empire"
+  },
+  "kept": {
+   "claim": "recognize",
+   "does": "tells what Qin began, what Han kept and what Han changed"
+  },
+  "standard": {
+   "claim": "explain",
+   "does": "shows with an invented country why one measure helps, and whom it hurts"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "checks a claim by asking who wrote it, and when"
+  }
+ },
+ "errors": {
+  "crosses-without-adding": {
+   "looks": "subtracts across the change from BC to AD",
+   "suggests": "from BC to AD the two parts are added",
+   "next": "how long to the turn, how long after it?"
+  },
+  "turns-bc-round": {
+   "looks": "takes the larger year BC for the later one",
+   "suggests": "BC years count down",
+   "next": "which lies closer to our time?"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off in the reckoning",
+   "suggests": "write it down once more",
+   "next": "what is asked: a span or a year?"
+  },
+  "mixes-qin-and-han": {
+   "looks": "takes one house for the other",
+   "suggests": "Qin: short and hard; Han: long",
+   "next": "who ruled in this year?"
+  },
+  "trusts-the-later-story": {
+   "looks": "takes a later report for a trace from the time",
+   "suggests": "ask who wrote and when",
+   "next": "how many years after?"
+  },
+  "tell-as-q": {
+   "looks": "puts it under “Qin brought it in”, wrongly",
+   "suggests": "it is older or came later",
+   "next": "does it belong to the years of the first emperor?"
+  },
+  "tell-as-k": {
+   "looks": "puts it under “Han kept it from Qin”, wrongly",
+   "suggests": "it is new under the Han, or it is told only of the Qin",
+   "next": "was it there before, and does it go on?"
+  },
+  "tell-as-h": {
+   "looks": "puts it under “Han did it another way, or did it first”, wrongly",
+   "suggests": "it was already there under Qin",
+   "next": "would you find it in 215 BC?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "years-and-numbers",
+   "can": "years",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Qin rules all from 221 BC to 206 BC.",
+      "a": "15 years",
+      "no": {
+       "427 years": "crosses-without-adding",
+       "25 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Han: from 202 BC to AD 220.",
+      "a": "420 years",
+      "no": {
+       "18 years": "crosses-without-adding",
+       "220 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The first emperor died in 210 BC, the house fell in 206 BC.",
+      "a": "4 years",
+      "no": {
+       "416 years": "crosses-without-adding",
+       "14 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "221 BC, 206 BC, 202 BC.",
+      "a": "202 BC",
+      "no": {
+       "221 BC": "turns-bc-round",
+       "206 BC": "turns-bc-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sima Qian wrote about 100 BC. The burning of the books is dated to 213 BC.",
+      "a": "about 110 years",
+      "no": {
+       "about 310 years": "crosses-without-adding",
+       "about 10 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wang Mang's own house: AD 9 to AD 23.",
+      "a": "14 years",
+      "no": {
+       "32 years": "crosses-without-adding",
+       "9 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Academy founded in 124 BC, Han began in 202 BC.",
+      "a": "78",
+      "no": {
+       "326": "crosses-without-adding",
+       "124": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Cai Lun's paper: AD 105. Han began in 202 BC.",
+      "a": "about 306",
+      "no": {
+       "about 97": "crosses-without-adding",
+       "about 105": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Older paper was found in graves from about 100 BC. Cai Lun: AD 105.",
+      "a": "about 200 years",
+      "no": {
+       "about 5 years": "crosses-without-adding",
+       "about 20 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The clay soldiers were made before 210 BC and found in 1974.",
+      "a": "2,180 years",
+      "no": {
+       "1,760 years": "crosses-without-adding",
+       "210 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The stone wall of the Ming was built from 1368 on, the Qin wall after 221 BC.",
+      "a": "about 1,590 years",
+      "no": {
+       "about 1,150 years": "crosses-without-adding",
+       "about 160 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Three walls: Qin 221 BC, Han 120 BC, Ming AD 1400.",
+      "a": "the Ming wall",
+      "no": {
+       "the Qin wall": "mixes-qin-and-han",
+       "the Han wall": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The census of AD 2 counted 57.7 million people. A house held about 5.",
+      "a": "12 million",
+      "no": {
+       "290 million": "slips-in-reckoning",
+       "1 million": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Han China AD 2: 57.7 million. The Roman empire then: perhaps about as many.",
+      "a": "they were of similar size",
+      "no": {
+       "Rome was ten times larger": "slips-in-reckoning",
+       "China was empty": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "36 commanderies, each with a governor sent for some years.",
+      "a": "the emperor",
+      "no": {
+       "the family of the last governor": "mixes-qin-and-han",
+       "the villages": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Seven states had seven sets of weights. After 221 BC there is one.",
+      "a": "none",
+      "no": {
+       "seven": "slips-in-reckoning",
+       "one for each state": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Year 215 BC.",
+      "a": "the first emperor of Qin",
+      "no": {
+       "an emperor of the Han": "mixes-qin-and-han",
+       "nobody": "turns-bc-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Year 100 BC.",
+      "a": "an emperor of the Han",
+      "no": {
+       "the first emperor of Qin": "turns-bc-round",
+       "Wang Mang": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Year 230 BC.",
+      "a": "nobody yet",
+      "no": {
+       "an emperor of the Han": "mixes-qin-and-han",
+       "the first emperor": "turns-bc-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Year AD 15.",
+      "a": "Wang Mang",
+      "no": {
+       "the first emperor of Qin": "crosses-without-adding",
+       "nobody": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gan Ying went west in AD 97. Men who said that Rome’s emperor had sent them came in AD 166.",
+      "a": "69",
+      "no": {
+       "263": "crosses-without-adding",
+       "31": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Silk went from Chang'an to Rome through many hands.",
+      "a": "hardly anybody",
+      "no": {
+       "one Roman merchant": "trusts-the-later-story",
+       "the Han army": "mixes-qin-and-han"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A Han book says that a Qin worker hated the emperor. It was written 100 years later.",
+      "a": "the writer was not there",
+      "no": {
+       "it is written in Chinese": "slips-in-reckoning",
+       "it names an emperor": "trusts-the-later-story"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bamboo strips with Qin laws were found in a grave of 217 BC.",
+      "a": "they come from that very time",
+      "no": {
+       "they are longer than later books": "slips-in-reckoning",
+       "they are of bamboo": "trusts-the-later-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Sima Qian tells that 460 scholars were put to death. No older text has it.",
+      "a": "“Sima Qian tells that …”",
+      "no": {
+       "“It is certain that …”": "trusts-the-later-story",
+       "“It never happened.”": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In 210 BC a cart with an axle of the set width uses any road. Before, ruts differed.",
+      "a": "no change of carts at borders",
+      "no": {
+       "faster horses": "slips-in-reckoning",
+       "roads without any ruts": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Tax under Qin, says a Han writer: two thirds of the harvest. Under Han: one fifteenth, later one thirtieth.",
+      "a": "the one for Qin",
+      "no": {
+       "the one for Han": "trusts-the-later-story",
+       "neither of them": "trusts-the-later-story"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One fifteenth of the harvest, later one thirtieth.",
+      "a": "it was halved",
+      "no": {
+       "it doubled": "slips-in-reckoning",
+       "it stayed the same": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Han split in AD 220; a new united house came in 280.",
+      "a": "60 years",
+      "no": {
+       "500 years": "crosses-without-adding",
+       "160 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Of the about 420 years from 202 BC to AD 220, the first half was ruled from Chang'an, the second from Luoyang.",
+      "a": "the years of Wang Mang",
+      "no": {
+       "the first emperor's death": "mixes-qin-and-han",
+       "the building of the Ming wall": "turns-bc-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "began-kept-changed",
+   "can": "kept",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "q": "Qin brought it in",
+     "k": "Han kept it from Qin",
+     "h": "Han did it another way, or did it first"
+    },
+    "items": [
+     {
+      "t": "For the first time one man rules from the sea to the western hills and calls himself “first emperor.”",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The signs of all the beaten states are replaced by one way of writing them.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Walls of three northern states are joined by forced labor.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Lords by birth lose their land; the country is cut into 36 parts.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "An army of clay is made for one man's grave.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The axles of carts are given one width.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Old noble families are moved to the capital, where they can be watched.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Round coins with a square hole are to replace knives and spades of bronze.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "In 213 BC books in private hands are to be handed in and burned, we are told.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "One pound and one foot are to be the same in every market of the seven former states.",
+      "g": "q",
+      "e": {
+       "k": "tell-as-k",
+       "h": "tell-as-h"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The emperor sends governors, as they did before the change of house.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Clerks go on writing with the one script that had been ordered.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The title “emperor” is used once more, by a farmer's son.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Many paragraphs of the old laws stand in the new law book, too.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The round coin with the square hole goes on for two thousand years.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The north needs walls and soldiers as before, against riders.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Weights are checked against the set piece, now as then.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The land goes on being counted and taxed house by house.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The roads of the last house carry the messengers of the new one.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Ministers, a chief judge, a keeper of the lists: the same posts, other people.",
+      "g": "k",
+      "e": {
+       "q": "tell-as-q",
+       "h": "tell-as-h"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The books of Confucius become what an official has to know.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An academy for future officials opens in 124 BC.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "At first the land tax falls to a fifteenth of the harvest.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Some of the emperor's brothers and sons get kingdoms of their own.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Local people name “filial and honest” men for office.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Zhang Qian is sent far to the west, and trade with those lands grows.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The state takes over salt and iron.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Cai Lun shows the court a better way to make paper.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A census finds 57,671,400 people.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A historian at court writes down the past, back to the beginnings.",
+      "g": "h",
+      "e": {
+       "q": "tell-as-q",
+       "k": "tell-as-k"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-measure-for-all",
+   "can": "standard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "foot",
+      "d": "cloth merchants and builders",
+      "l": "weavers whose looms are built for the old foot"
+     },
+     {
+      "s": "weights for grain",
+      "d": "the tax office, for no one can cheat with a light stone",
+      "l": "farmers, if the new pound is heavier than theirs"
+     },
+     {
+      "s": "signs for “horse” and “rain”",
+      "d": "messengers and clerks",
+      "l": "old teachers, whose books hardly anybody will read any more"
+     },
+     {
+      "s": "coins",
+      "d": "travelers",
+      "l": "people who have saved the old coins"
+     },
+     {
+      "s": "width of carts",
+      "d": "carters who go far",
+      "l": "villages that must build new carts"
+     },
+     {
+      "s": "calendar",
+      "d": "all who have to meet on a day",
+      "l": "a valley whose feast now falls into harvest time"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors; a strip of paper as long as you like: that is one “foot” of your country",
+   "setup": "you are the new ruler over three valleys; until now each had its own: {s} | cut three strips of different length for the three valleys, or draw three different signs",
+   "ask": "play a trade between two valleys and write down where they quarrel | now order one standard | who gains? {d} | who loses, or has trouble? {l} | write the order in three sentences, and a letter from somebody who is against it | what would make people keep it when you are gone?",
+   "watch": [
+    {
+     "see": "you see only the gain",
+     "means": "somebody pays for each change",
+     "next": "ask: who has to throw something away?"
+    },
+    {
+     "see": "you see only force",
+     "means": "some orders lived on for two thousand years, for they were useful",
+     "next": "who would keep it of their own free will?"
+    },
+    {
+     "see": "you make the letter funny only",
+     "means": "give it one good reason, too",
+     "next": "what does the writer lose?"
+    }
+   ],
+   "safety": "paper only; take care with the scissors"
+  },
+  {
+   "id": "mend-the-chronicle",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The Great Wall in the photo was built by the first emperor.",
+      "e": "he had older earth walls joined; the stone wall in the photo is mostly Ming, 1368 to 1644"
+     },
+     {
+      "x": "The first emperor buried 460 scholars alive.",
+      "e": "first told by Sima Qian over 100 years later; the details are doubted"
+     },
+     {
+      "x": "The Han threw out all that the Qin had made.",
+      "e": "offices, script, coin and measures went on"
+     },
+     {
+      "x": "Under the Han anybody could become an official by passing an examination.",
+      "e": "most were recommended; open examinations became the main way centuries later"
+     },
+     {
+      "x": "Cai Lun invented paper in AD 105.",
+      "e": "older pieces have been found; he improved it"
+     },
+     {
+      "x": "Rome and China knew nothing of each other.",
+      "e": "silk and glass went through many hands; an envoy set out in AD 97, and men from the west came in AD 166"
+     },
+     {
+      "x": "The Qin fell because Heaven punished it.",
+      "e": "that was how the winners told it; hard labor, revolts and a quarrel over the throne are documented reasons"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a film says: “{x}”",
+   "ask": "from what could one know that: a thing dug up, a text of the time, a later text? | how many years lie between? did the writer have a reason to color it? | compare: {e} | write the sentence so that it says how we know it | what find would settle it better?",
+   "watch": [
+    {
+     "see": "you say that a later text is worthless",
+     "means": "it may rest on older ones; Sima Qian could use the archives of the court",
+     "next": "write “tells that”"
+    },
+    {
+     "see": "you take a find for the whole truth",
+     "means": "clay soldiers show wealth and skill, not what the workers thought",
+     "next": "what is missing?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how long is that?",
+  "num.i1.why": "221 − 206",
+  "num.i2": "how long is that, roughly?",
+  "num.i2.why": "202 + 220, less one, for there is no year 0",
+  "num.i3": "how long after his death?",
+  "num.i3.why": "210 − 206",
+  "num.i4": "which one is the latest?",
+  "num.i4.why": "the smaller number BC is later",
+  "num.i5": "how long after the event did he write?",
+  "num.i5.why": "213 − 100",
+  "num.i6": "how long did it break the Han?",
+  "num.i6.why": "23 − 9",
+  "num.i7": "how many years later was that?",
+  "num.i7.why": "202 − 124",
+  "num.i8": "how many years later was that?",
+  "num.i8.why": "202 + 105, less one",
+  "num.i9": "how much older is it?",
+  "num.i9.why": "100 + 105",
+  "num.i10": "how long did they lie there, roughly?",
+  "num.i10.why": "210 + 1974",
+  "num.i11": "how much later is the Ming wall?",
+  "num.i11.why": "221 + 1368",
+  "num.i12": "which one is in most photos today?",
+  "num.i12.why": "stone and brick; the old ones were mostly earth",
+  "num.i13": "how many houses was that, roughly?",
+  "num.i13.why": "57.7 ÷ 5",
+  "num.i14": "what can one say?",
+  "num.i14.why": "the Roman number is an estimate",
+  "num.i15": "who chooses the governor?",
+  "num.i15.why": "that was new: no lord by birth",
+  "num.i16": "how many tables for changing does a merchant need now?",
+  "num.i16.why": "that saves time and quarrels",
+  "num.i17": "who rules?",
+  "num.i17.why": "between 221 and 206",
+  "num.i18": "who rules?",
+  "num.i18.why": "after 202 BC",
+  "num.i19": "who rules the whole land?",
+  "num.i19.why": "the last states were beaten by 221 BC",
+  "num.i20": "who rules?",
+  "num.i20.why": "AD 9 to 23",
+  "num.i21": "how many years lie between?",
+  "num.i21.why": "166 − 97",
+  "num.i22": "who carried it the whole way?",
+  "num.i22.why": "goods traveled farther than people",
+  "num.i23": "what is weak about it?",
+  "num.i23.why": "and the Han had reason to paint the Qin black",
+  "num.i24": "why are they worth so much?",
+  "num.i24.why": "they show the laws at work",
+  "num.i25": "how should one write it?",
+  "num.i25.why": "neither proved nor disproved",
+  "num.i26": "what was the gain?",
+  "num.i26.why": "the wheels fit the ruts everywhere",
+  "num.i27": "which number needs more care?",
+  "num.i27.why": "it was told by those who came after",
+  "num.i28": "what happened to the tax?",
+  "num.i28.why": "1 of 30 is half of 1 of 15",
+  "num.i29": "how long was there no single empire?",
+  "num.i29.why": "280 − 220",
+  "num.i30": "what lies between the halves?",
+  "num.i30.why": "AD 9 to 23",
+  "tell": "what does this tell?",
+  "tell.q": "new with the first emperor, 221 to 210 BC",
+  "tell.k": "it began under Qin and went on after 202 BC",
+  "tell.h": "after 202 BC and not so before",
+  "tell.r1": "a new title, 221 BC",
+  "tell.r2": "one script, by order",
+  "tell.r3": "after 221 BC",
+  "tell.r4": "a new map",
+  "tell.r5": "near today's Xi'an",
+  "tell.r6": "by order",
+  "tell.r7": "so says Sima Qian",
+  "tell.r8": "one coin for all",
+  "tell.r9": "Sima Qian's report",
+  "tell.r10": "one measure",
+  "tell.r11": "the offices went on",
+  "tell.r12": "it stayed",
+  "tell.r13": "Liu Bang took it over",
+  "tell.r14": "milder in places, alike in many",
+  "tell.r15": "it stayed in use",
+  "tell.r16": "the task remained",
+  "tell.r17": "the measure stayed",
+  "tell.r18": "the lists went on",
+  "tell.r19": "they were used again",
+  "tell.r20": "the frame was taken over",
+  "tell.r21": "the learning of the state",
+  "tell.r22": "under Emperor Wu",
+  "tell.r23": "lighter burdens to win people over",
+  "tell.r24": "a step back from the map of 36 parts",
+  "tell.r25": "recommendation, not birth alone",
+  "tell.r26": "from 138 BC",
+  "tell.r27": "from 117 BC, to pay for wars",
+  "tell.r28": "AD 105",
+  "tell.r29": "AD 2",
+  "tell.r30": "Sima Qian, about 100 BC"
+ },
+ "jobs": {
+  "number": "years-and-numbers",
+  "new place": "began-kept-changed",
+  "find the error": "mend-the-chronicle"
+ },
+ "left_out": {
+  "Shang, Zhou, Mandate of Heaven, the Xia": "ancient-china-origins",
+  "traces, stories and conclusions as such": "ancient-china-origins",
+  "killing of scholars": "named once, no details"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gan_Ying",
+  "https://en.wikipedia.org/wiki/Sino-Roman_relations",
+  "https://en.wikipedia.org/wiki/Economy_of_the_Han_dynasty",
+  "https://whc.unesco.org/en/list/438",
+  "https://whc.unesco.org/en/list/441",
+  "https://en.wikipedia.org/wiki/Qin_dynasty",
+  "https://en.wikipedia.org/wiki/Han_dynasty",
+  "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars"
+ ]
+}

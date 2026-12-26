@@ -1,0 +1,917 @@
+{
+ "topic": "ellipses-and-brackets-in-quotations",
+ "learner": "self",
+ "understand": {
+  "promise": "a quotation promises: these are the exact words; two marks let you change something openly",
+  "dots": "an ellipsis, three dots, says: here words have been left out",
+  "brackets": "square brackets say: these words are mine, or: I have changed something here (a name in place of “she,” another ending, another first letter)",
+  "sense": "the marks do not make a false quotation true: with the words left out, the sentence must still say what the source said",
+  "grammar": "read the shortened sentence aloud: it must still be a whole sentence",
+  "ends": "at the beginning and the end of a quotation one usually needs no dots",
+  "sic": "[sic], Latin for “so,” stands behind a mistake that was in the source; use it seldom and never to laugh at somebody",
+  "guides": "guides differ: MLA writes the dots with spaces between them; APA also accepts the single sign “…”; they differ, too, on a fourth dot when a sentence ends inside the gap and on a changed first letter; take the guide of your class",
+  "screen": "on this page the dots are the single sign “…”, since it does not break at the end of a line"
+ },
+ "can": {
+  "honest": {
+   "claim": "recognize",
+   "does": "compares a quotation with its original"
+  },
+  "which-mark": {
+   "claim": "transfer",
+   "does": "chooses the mark or the version that fits"
+  },
+  "trim": {
+   "claim": "produce",
+   "does": "shortens a quotation honestly"
+  },
+  "blurb": {
+   "claim": "transfer",
+   "does": "shows how a cut can turn the sense round, and mends it"
+  }
+ },
+ "errors": {
+  "overlooks-a-change": {
+   "looks": "thinks all is in order",
+   "suggests": "the quotation reads smoothly",
+   "next": "Compare word for word: is each change marked, and is the sense the same?"
+  },
+  "sees-an-unmarked-change": {
+   "looks": "thinks a mark is missing",
+   "suggests": "something is different from the original",
+   "next": "Look for dots or square brackets at just this place."
+  },
+  "sees-a-changed-sense": {
+   "looks": "thinks the sense has changed",
+   "suggests": "something has been left out",
+   "next": "Would the writer of the original agree? If only a detail is gone, the sense stands."
+  },
+  "takes-the-wrong-mark": {
+   "looks": "takes a mark with another job",
+   "suggests": "marks look alike",
+   "next": "Dots: something is gone. Square brackets: something is mine. Round ones: the source put them there."
+  },
+  "breaks-the-sentence-or-sense": {
+   "looks": "takes a version that no longer says the same or is no sentence",
+   "suggests": "it is short",
+   "next": "Read it aloud, then the original: same statement?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-the-quotation-honest",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "honest",
+    "groups": {
+     "k": "In order: every change is marked, and the sense is kept",
+     "u": "A change without a mark",
+     "t": "Marked, but the sense has changed"
+    },
+    "items": [
+     {
+      "t": "Original: “The bridge, built by two sisters, still stands.” Quotation: “The bridge … still stands.”",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The bridge, built by two sisters, still stands.” Quotation: “The bridge still stands.”",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The bridge still stands, but it is no longer safe.” Quotation: “The bridge … is … safe.”",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “She found the coin in the garden.” Quotation: “[Ida] found the coin in the garden.”",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “She found the coin in the garden.” Quotation: “Ida found the coin in the garden.”",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “She found the coin in the garden or in the shed.” Quotation: “She found the coin in the … shed.”",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “I would eat there again if I had to.” Quotation: “I would eat there again …”",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “I would eat there again, for the soup, which had noodles in it, was good.” Quotation: “I would eat there again, for the soup … was good.”",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “I would eat there again, for the soup was good.” Quotation: “I will eat there again, for the soup was good.”",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “We saw nine owls that night.” Quotation: “We saw ninety owls that night.”",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “We saw nine owls that night, and I froze.” Quotation: “We saw nine owls that night …”",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “We hoped for nine owls that night and saw none.” Quotation: “We … saw … nine owls that night …”",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “My father walks to work.” Quotation: The writer says that her father “walk[ed] to work.”",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “My father walks to work.” Quotation: The writer says that her father “walked to work.”",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “My father never walks to work.” Quotation: The writer says that her father “… walks to work.”",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “Few of the players cheated.” Quotation: “… the players cheated.”",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “Few of the players cheated.” Quotation: “A few of the players cheated.”",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “Few of the players, as I know today, cheated.” Quotation: “Few of the players … cheated.”",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “It opened in May.” Quotation: “It [the library] opened in May.”",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “It almost opened in May.” Quotation: “It … opened in May.”",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “It opened in May.” Quotation: “It (the library) opened in May.”",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The test was hard and long.” Quotation: “The test was long and hard.”",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The test was hard for those who had not slept.” Quotation: “The test was hard …”",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “The test, all nine pages of it, was hard.” Quotation: “The test … was hard.”",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “They played until midnight.” Quotation: “They [the drummers] played until midnight.”",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “They played until midnight only once.” Quotation: “They played until midnight …”",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “They played until midnight.” Quotation: “They played until long after midnight.”",
+      "g": "u",
+      "w": "u9",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “Nobody asked me, so I said nothing.” Quotation: “Nobody asked me, and I said nothing.”",
+      "g": "u",
+      "w": "u10",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “Nobody asked me, neither then nor later, so I said nothing.” Quotation: “Nobody asked me … so I said nothing.”",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “Nobody but Tom asked me.” Quotation: “Nobody … asked me.”",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “The dog is old, deaf and happy.” Quotation: “The dog is old and happy.”",
+      "g": "u",
+      "w": "u11",
+      "e": {
+       "k": "overlooks-a-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The dog is old, deaf and happy.” Quotation: “The dog is old … and happy.”",
+      "g": "k",
+      "w": "k11",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The dog is not old, only deaf.” Quotation: “The dog is … old …”",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "k": "overlooks-a-change",
+       "u": "sees-an-unmarked-change"
+      }
+     },
+     {
+      "t": "Original: “They played until midnight.” Quotation: The drummers “played until midnight.”",
+      "g": "k",
+      "w": "k12",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     },
+     {
+      "t": "Original: “The dog is old, deaf and happy.” Quotation: The writer calls the dog “old, deaf and happy.”",
+      "g": "k",
+      "w": "k13",
+      "e": {
+       "u": "sees-an-unmarked-change",
+       "t": "sees-a-changed-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-version",
+   "can": "which-mark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mark",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Original: “He sold the farm in 1911.” The reader does not know who “he” is.",
+      "a": "“[Karl Brandt] sold the farm in 1911.”",
+      "no": {
+       "“(Karl Brandt) sold the farm in 1911.”": "takes-the-wrong-mark",
+       "“He … sold the farm in 1911.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Original: “The storm, which nobody had expected, broke the old mill.” You need only the event.",
+      "a": "“The storm … broke the old mill.”",
+      "no": {
+       "“The storm [ ] broke the old mill.”": "takes-the-wrong-mark",
+       "“The storm, which … the old mill.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Original: “I love this town.” You write: Mrs. Lee says that she …",
+      "a": "“love[s] this town.”",
+      "no": {
+       "“love(s) this town.”": "takes-the-wrong-mark",
+       "“love … this town.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Original: “The hall was bilt in 1890.” You want to copy it exactly and show that the mistake is not yours.",
+      "a": "“The hall was bilt [sic] in 1890.”",
+      "no": {
+       "“The hall was bilt (?) in 1890.”": "takes-the-wrong-mark",
+       "“The hall was … in 1890.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You make fun of a child’s letter by putting [sic] behind every word.",
+      "a": "The sign should help the reader and not laugh at the writer.",
+      "no": {
+       "The sign should stand in front of each word and not behind it.": "takes-the-wrong-mark",
+       "The sign may stand only once on each page of a text.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You quote only the words “a mountain of socks” within your own sentence.",
+      "a": "No, everyone sees that it is only a piece.",
+      "no": {
+       "Yes, for there are other words around it in the source.": "takes-the-wrong-mark",
+       "Yes, but only in front of the piece, never behind it.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Original: “The lake is deep. Nobody swims there. It is also cold.” You leave out the middle sentence.",
+      "a": "Here they differ: some want a fourth dot for the end of a sentence.",
+      "no": {
+       "All of them say the same: three dots, in every case.": "takes-the-wrong-mark",
+       "No dots at all, for a whole sentence is missing.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Original: “Swimming is allowed only with a guard.” Somebody quotes: “Swimming is allowed …”",
+      "a": "The dots are there, but the rule is now another one.",
+      "no": {
+       "It would be right with square brackets in place of the dots.": "takes-the-wrong-mark",
+       "It is in order, since the gap is marked.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Which cut keeps the sense? Original: “The new path is shorter, though steep, and children can use it, too.”",
+      "a": "“The new path is shorter … and children can use it, too.”",
+      "no": {
+       "“The new path is … steep, and children can use it …”": "breaks-the-sentence-or-sense",
+       "“The new path is shorter (…) and children can use it, too.”": "takes-the-wrong-mark"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In the original there are already round brackets: “The cat (a gift) slept.”",
+      "a": "“The cat (a gift) slept.”",
+      "no": {
+       "“The cat [a gift] slept.”": "takes-the-wrong-mark",
+       "“The cat … slept (a gift).”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the original there are already three dots: “I waited … and waited.” You leave out nothing.",
+      "a": "You say so: “dots in the original.”",
+      "no": {
+       "You put the word [sic] behind each dot.": "takes-the-wrong-mark",
+       "You leave out the dots, to be on the safe side.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Original: “We cannot promise that the bus will come.”",
+      "a": "They “cannot promise that the bus will come.”",
+      "no": {
+       "They “… promise that the bus will come.”": "breaks-the-sentence-or-sense",
+       "They “can[ ] promise that the bus will come.”": "takes-the-wrong-mark"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Original: “My uncle warned us.” In your text nobody would know who is meant by “us.”",
+      "a": "“My uncle warned us [the neighbors].”",
+      "no": {
+       "“My uncle warned us (the neighbors).”": "takes-the-wrong-mark",
+       "“My uncle warned … the neighbors.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You have changed so much that five brackets stand in one line.",
+      "a": "Say it in your own words and quote only two or three.",
+      "no": {
+       "Leave out the brackets so that it is easier to read.": "takes-the-wrong-mark",
+       "Put dots in place of the brackets.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Original: “No dogs, except guide dogs, are allowed.” Quotation: “No dogs … are allowed.”",
+      "a": "An important exception is missing.",
+      "no": {
+       "The dots should be square brackets.": "takes-the-wrong-mark",
+       "Nothing, since dogs are not allowed.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You leave out words and write no dots. Your friend says, “Nobody will notice.”",
+      "a": "The quotation marks say that these are the exact words.",
+      "no": {
+       "Dots look better on a page than a plain space does.": "takes-the-wrong-mark",
+       "It is all right if fewer than five words are missing.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Original: “The song is simple, some would say too simple.” For an ad: “The song is simple …”",
+      "a": "No, the critic’s doubt has gone.",
+      "no": {
+       "Yes, if the dots have spaces between them.": "takes-the-wrong-mark",
+       "Yes, since “simple” is in the original.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Original, by Henry David Thoreau, 1854: “I have a great deal of company in my house; especially in the morning, when nobody calls.” Quotation: “I have a great deal of company in my house …”",
+      "a": "the joke: he has company when nobody comes",
+      "no": {
+       "the square brackets around the word “house”": "takes-the-wrong-mark",
+       "nothing; he had many guests": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Original, by Thoreau: “I went to the woods because I wished to live deliberately, to front only the essential facts of life …” You want only the reason, as short as possible.",
+      "a": "Thoreau “wished to live deliberately.”",
+      "no": {
+       "Thoreau (wished) to live “deliberately.”": "takes-the-wrong-mark",
+       "Thoreau “went … to live.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Izaak Walton called his book of 1653 “The Compleat Angler.” You write about it. Today the word is spelled “complete.”",
+      "a": "copy his spelling; it was normal in his time",
+      "no": {
+       "write “complete,” and say nothing about it": "takes-the-wrong-mark",
+       "leave out the word and put dots there": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You change “The Lake” into “the lake,” because the piece stands in the middle of your sentence.",
+      "a": "They differ: some want “[t]he,” others allow the change.",
+      "no": {
+       "All of them forbid changing a letter in a quotation.": "takes-the-wrong-mark",
+       "All of them want dots in front of it.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A quotation has dots at five places in two lines.",
+      "a": "“What did they leave out there?”",
+      "no": {
+       "“This must be from a very old book.”": "takes-the-wrong-mark",
+       "“So the source used many short words.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Original: “The mayor said yes to the plan and no to the money.” You write on the money.",
+      "a": "The mayor said “no to the money.”",
+      "no": {
+       "The mayor said “yes … to the money.”": "breaks-the-sentence-or-sense",
+       "The mayor said “(no) to the money.”": "takes-the-wrong-mark"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Original: “This medicine helps some people a little.” An ad quotes: “This medicine helps … people …”",
+      "a": "the words at the places of the dots",
+      "no": {
+       "whether the dots have the right distance": "takes-the-wrong-mark",
+       "whether “medicine” is spelled correctly": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You add “very” to a quotation in square brackets: “The film is [very] good.”",
+      "a": "No, the reader now takes “very” for the critic’s view.",
+      "no": {
+       "Yes, for all words in square brackets are allowed.": "takes-the-wrong-mark",
+       "Yes, if the film really is very good.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You want to know whether your cut is fair.",
+      "a": "Would the writer nod at the short version?",
+      "no": {
+       "Are there three dots and not four or five?": "takes-the-wrong-mark",
+       "Is the short version nicer than the long one?": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Original: “They’re bringing the old lamp back.” You need a name for “they.”",
+      "a": "“[The museum people are] bringing the old lamp back.”",
+      "no": {
+       "“They’re (the museum people) bringing the old lamp back.”": "takes-the-wrong-mark",
+       "“… bringing the old lamp back … the museum people.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Original: “I was not only tired but also happy.” Quotation: “I was … tired …”",
+      "a": "Every word is from the source, and yet it gives a wrong picture.",
+      "no": {
+       "It is right, because each of the words is in the source.": "takes-the-wrong-mark",
+       "It would be right with [sic] behind “tired.”": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You are unsure whether a letter in the original is a mistake or a rare word.",
+      "a": "Look it up, and copy it exactly.",
+      "no": {
+       "Put [sic] behind it to be safe.": "takes-the-wrong-mark",
+       "Correct it and say nothing.": "breaks-the-sentence-or-sense"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A quotation in your text ends with dots because the source goes on.",
+      "a": "to leave the dots out, unless the reader would misunderstand the end",
+      "no": {
+       "to put dots at the end of every quotation there is": "takes-the-wrong-mark",
+       "to write “and so on” inside the quotation marks": "breaks-the-sentence-or-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trim-it",
+   "can": "trim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“I have a great deal of company in my house; especially in the morning, when nobody calls. Let me suggest a few comparisons, that some one may convey an idea of my situation. I am no more lonely than the loon in the pond that laughs so loud, or than Walden Pond itself.”",
+      "w": "Henry David Thoreau, Walden, 1854",
+      "q": "Was Thoreau lonely?"
+     },
+     {
+      "t": "“Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it …”",
+      "w": "Lewis Carroll, Alice’s Adventures in Wonderland, 1865",
+      "q": "What does Alice want from a book?"
+     },
+     {
+      "t": "“It was cold, bleak, biting weather: foggy withal: and he could hear the people in the court outside, go wheezing up and down, beating their hands upon their breasts, and stamping their feet upon the pavement stones to warm them.”",
+      "w": "Charles Dickens, A Christmas Carol, 1843",
+      "q": "How do the people fight the cold?"
+     },
+     {
+      "t": "“I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.”",
+      "w": "Henry David Thoreau, Walden, 1854",
+      "q": "Why did he go?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "text: {t} ({w}); question: {q}",
+   "ask": "answer in one sentence with a quotation of three to six words, without any mark inside it | answer again with a longer quotation in which dots show a gap | write a third sentence in which you need square brackets: for a name or an ending | test each one: cover the source and read only your sentence: does it say what the source says? | read it aloud: is it a whole sentence? | write which of the three you would use, and why",
+   "watch": [
+    {
+     "see": "after the cut the opposite is there",
+     "means": "a small word has gone: not, never, only, nobody",
+     "next": "take it back in"
+    },
+    {
+     "see": "you have dots at the beginning and the end",
+     "means": "usually they are not needed",
+     "next": "leave them out"
+    },
+    {
+     "see": "you put round brackets",
+     "means": "then they seem to be the source’s",
+     "next": "make them square"
+    },
+    {
+     "see": "the short one says all",
+     "means": "then you need neither dots nor brackets",
+     "next": "the shortest honest quotation is often the best"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-dishonest-poster",
+   "can": "blurb",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“This play could have been great. The songs are wonderful for ten minutes and endless after that. I laughed once, at my own shoes.”",
+      "k": "a play"
+     },
+     {
+      "r": "“A brilliant idea, badly done. You will never forget these pancakes, however hard you try. The best thing about the café is the way out.”",
+      "k": "a café"
+     },
+     {
+      "r": "“If you like waiting, this is the perfect game. My sister was excited until the rules came. It is hardly the hit of the year.”",
+      "k": "a board game"
+     },
+     {
+      "r": "“Nobody could call this film boring who has slept through it. The dog is terrific; the people are not.”",
+      "k": "a film"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an invented review of {k}: {r}",
+   "ask": "write a dishonest poster line: only words from the review, with dots | say which words you had to cut away | write an honest line that the reviewer would accept, and that still makes one curious | write a note of three sentences to the poster maker: what is marked correctly, and what is wrong all the same? | look for a real poster or package with dots or a very short quotation, and ask what could have stood there | write “review invented” under your poster",
+   "watch": [
+    {
+     "see": "the dishonest line works without dots",
+     "means": "then a change is not even marked",
+     "next": "say which rule is broken twice"
+    },
+    {
+     "see": "the honest line is dull",
+     "means": "look for the one thing that the reviewer liked",
+     "next": "“The dog is terrific”"
+    },
+    {
+     "see": "you think that dots make everything fair",
+     "means": "they only show the place",
+     "next": "the sense must be right, too"
+    },
+    {
+     "see": "you can’t find a real example",
+     "means": "many posters quote a single word",
+     "next": "ask of a single word: what came before it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to lead into a quotation": "quotation-integration-writing",
+  "rules of each guide in full": "left out; readers use the guide of their class",
+  "famous people of today": "left out; no invented words for real persons"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_formatting_quotations.html",
+  "https://writingcenter.unc.edu/tips-and-tools/quotations/",
+  "https://writeanswers.royalroads.ca/faq/199105 (APA: three spaced points or the single sign; a fourth when a sentence ends within the gap)",
+  "https://sass.queensu.ca/node/215 (guides differ)",
+  "https://cmosshoptalk.com/2015/11/24/section-13-7-in-the-spotlight/ (Chicago: first letter may change without a sign)",
+  "https://www.montana.edu/writingcenter/writing_resources/quotations.html ([sic], changed endings)",
+  "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+  "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+  "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+  "https://www.gutenberg.org/files/20203/20203-h/20203-h.htm (Franklin: “compleat”)",
+  "not using [sic] for old spelling or to mock: from memory of common advice"
+ ],
+ "lines": {
+  "honest": "Compare the quotation with the original. What do you find?",
+  "honest.k": "dots or square brackets show the change, and the source would agree",
+  "honest.u": "something is different, and neither dots nor square brackets say so",
+  "honest.t": "the marks are there, and yet the source did not say this",
+  "honest.k1": "The insertion is gone, and the statement is the same.",
+  "honest.u1": "Four words are missing, and nothing shows it.",
+  "honest.t1": "“No longer” has disappeared; safe has become the opposite.",
+  "honest.k2": "The name in square brackets tells who “she” is.",
+  "honest.u2": "The name is not in the original, and no brackets show it.",
+  "honest.t2": "From two possible places one has been made.",
+  "honest.t3": "Without “if I had to” it becomes praise.",
+  "honest.k3": "Only the noodles are missing; the praise stays as it was.",
+  "honest.u3": "“Would” has become “will” without any sign.",
+  "honest.u4": "Another number and no sign.",
+  "honest.k4": "The end is left out; the owls stay as they were.",
+  "honest.t4": "The words have been put together into something that never happened.",
+  "honest.k5": "The changed ending stands in brackets.",
+  "honest.u5": "The ending has changed, and nothing shows it.",
+  "honest.t5": "“Never” has been cut away.",
+  "honest.t6": "Few have become all.",
+  "honest.u6": "“A” has been slipped in; “few” and “a few” are not the same.",
+  "honest.k6": "The remark in the middle is gone, and “few” has stayed.",
+  "honest.k7": "The help for the reader stands in brackets.",
+  "honest.t7": "Almost opened is not opened.",
+  "honest.u7": "Round brackets look as if they belonged to the source.",
+  "honest.u8": "The order has been changed, and no sign tells of it.",
+  "honest.t8": "It was hard for some only.",
+  "honest.k8": "The number of pages is not needed for this statement.",
+  "honest.k9": "The added name is marked.",
+  "honest.t9": "“Only once” is missing; it now sounds like every time.",
+  "honest.u9": "“Long after” has been added without a sign.",
+  "honest.u10": "“So” has become “and.”",
+  "honest.k10": "“Nobody asked” holds with and without the addition.",
+  "honest.t10": "Tom did ask.",
+  "honest.u11": "“Deaf” is missing without dots.",
+  "honest.k11": "The dots show the gap, and what is left is true.",
+  "honest.t11": "“Not” has been cut.",
+  "mark.i1": "Which choice is right?",
+  "mark.i1.why": "A name of your own goes into square brackets.",
+  "mark.i2": "Which choice is right?",
+  "mark.i2.why": "The dots stand where the insertion was, and a whole sentence is left.",
+  "mark.i3": "Which choice is right?",
+  "mark.i3.why": "The added letter is yours, so it goes into square brackets.",
+  "mark.i4": "Which choice is right?",
+  "mark.i4.why": "[sic] means: this is how it stands there.",
+  "mark.i5": "What is wrong with this?",
+  "mark.i5.why": "One can also repeat the thought in one’s own words.",
+  "mark.i6": "Are dots needed before and after them?",
+  "mark.i6.why": "Dots at the beginning and end are usually left out.",
+  "mark.i7": "What do guides say about the dots here?",
+  "mark.i7.why": "Look into the guide that your class uses.",
+  "mark.i8": "What do you say?",
+  "mark.i8.why": "A mark shows the gap. It does not show what was lost.",
+  "mark.i9": "Which choice is right?",
+  "mark.i9.why": "If “shorter” is cut, the point is lost. Round brackets are not the usual form in English guides.",
+  "mark.i10": "You quote the whole sentence. What do you write?",
+  "mark.i10.why": "They belong to the source and stay as they are.",
+  "mark.i11": "How can the reader know that the dots are not yours?",
+  "mark.i11.why": "Some guides put your own dots in square brackets in such a case. Saying it in words always works.",
+  "mark.i12": "Which quotation is honest? Tap one. Then tap the check mark.",
+  "mark.i12.why": "“Cannot” is the most important word here.",
+  "mark.i13": "Which choice is right?",
+  "mark.i13.why": "The explanation is yours. Without brackets it would stand in the mouth of the source.",
+  "mark.i14": "What would be better?",
+  "mark.i14.why": "A quotation that has to be repaired so often is not worth its trouble.",
+  "mark.i15": "What is the trouble?",
+  "mark.i15.why": "Somebody with a guide dog would be sent away.",
+  "mark.i16": "What is the best answer?",
+  "mark.i16.why": "Whoever compares will notice, and then trust your other quotations less.",
+  "mark.i17": "Is this fair to the critic?",
+  "mark.i17.why": "The critic wanted to say more than “simple.”",
+  "mark.i18": "What has been lost?",
+  "mark.i18.why": "The cut makes a sociable man out of one who likes being alone.",
+  "mark.i19": "Which choice is right?",
+  "mark.i19.why": "A few exact words in your own sentence often need no mark at all.",
+  "mark.i20": "What is a good way?",
+  "mark.i20.why": "Spelling changes over time, so an old form is not a mistake. [sic] would be out of place.",
+  "mark.i21": "What do guides say?",
+  "mark.i21.why": "Chicago style allows the change of the first letter without a sign. Other guides want the bracket.",
+  "mark.i22": "What will a reader think?",
+  "mark.i22.why": "Many gaps make one suspicious. Two short quotations are often better.",
+  "mark.i23": "Which choice is right?",
+  "mark.i23.why": "The exact piece fits without any change.",
+  "mark.i24": "What do you check first with such an ad?",
+  "mark.i24.why": "“Some” and “a little” are just the words that count.",
+  "mark.i25": "Is it honest?",
+  "mark.i25.why": "Brackets are for explaining, not for improving.",
+  "mark.i26": "Which test is best? Tap one. Then tap the check mark.",
+  "mark.i26.why": "The form can be right and the cut unfair all the same.",
+  "mark.i27": "Which one is right? Tap one. Then tap the check mark.",
+  "mark.i27.why": "What is in the brackets takes the place of “They’re.”",
+  "mark.i28": "What is true about it?",
+  "mark.i28.why": "A quotation can lie with nothing but true words.",
+  "mark.i29": "Which choice is right?",
+  "mark.i29.why": "[sic] behind a right word falls back on you.",
+  "mark.i30": "What is usual? Tap one. Then tap the check mark.",
+  "mark.i30.why": "If the rest changes the sense, then don’t stop there.",
+  "honest.k12": "The words inside the marks are exact, so nothing needs a mark.",
+  "honest.k13": "Every quoted word stands in the original, in the same order."
+ }
+}

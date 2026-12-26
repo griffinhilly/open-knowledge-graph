@@ -1,0 +1,215 @@
+{
+ "title": "Sinking basins",
+ "intro": "You are learning why the ground sinks in some places for a very long time. You read layers like a diary.",
+ "errors": {
+  "slips-a-zero": {
+   "means": "The answer may be off by a power of ten.",
+   "next": "Remember that 1 km in a million years is 1 mm a year."
+  },
+  "takes-the-whole-depth": {
+   "means": "You may have taken a depth from the top as the thickness of a layer.",
+   "next": "Subtract the upper border from the lower one."
+  },
+  "turns-the-order": {
+   "means": "The lower layer may have been taken for the younger one.",
+   "next": "Remember that the lowest layer came first."
+  },
+  "misreads-the-slowing": {
+   "means": "Slowing, speeding up and even sinking may be mixed up.",
+   "next": "Compare the meters in equal times."
+  },
+  "mixes-sinking-and-filling": {
+   "means": "The room made by sinking and the fill may be mixed up.",
+   "next": "Sinking makes room and sand fills it, so ask what is left between them."
+  },
+  "turns-the-share": {
+   "means": "You may have divided the wrong way round.",
+   "next": "Divide the thickness by the time."
+  },
+  "tell-as-s": {
+   "means": "Any valley or broken rock can look like stretching.",
+   "next": "Look for faults with blocks that dropped."
+  },
+  "tell-as-c": {
+   "means": "Any slow, wide sinking can look like cooling.",
+   "next": "Ask whether it is slowing, long after the crust broke."
+  },
+  "tell-as-l": {
+   "means": "A mountain or heavy thing nearby can seem to be the cause.",
+   "next": "Ask where the sinking is deepest, and what stands there."
+  },
+  "tell-as-p": {
+   "means": "A valley with farms or cities can seem to be a case of pumping.",
+   "next": "Ask how fast it sinks, and who is there."
+  }
+ },
+ "tasks": {
+  "read-the-core": {
+   "title": "Read the core",
+   "about": "This checks that you can work out rates of sinking and filling from layers."
+  },
+  "why-did-it-sink": {
+   "title": "Why did it sink?",
+   "about": "This checks that you can tell stretching, cooling, loading and pumping apart."
+  },
+  "diary-of-a-core": {
+   "title": "Diary of a core",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "A drill core gives the depth of the old floor at different times. Each pair is “million years since the start: meters”.\n{d}",
+   "say": "1. Draw the time to the right and the depth downward.\n2. Join the points.\n3. Tell in words: steady, slowing or speeding up? Are there two parts?\n4. Which cause fits, and what else would you want to see in the rocks?\n5. Compare:\n{a}",
+   "watch": [
+    {
+     "see": "If you draw depth upward:",
+     "means": "Then sinking looks like rising.",
+     "next": "Put 0 at the top."
+    },
+    {
+     "see": "If you name one cause for certain:",
+     "means": "A curve is one clue, and the shape of the fill and the faults are others.",
+     "next": "Write “fits best”."
+    },
+    {
+     "see": "If the last points hardly differ:",
+     "means": "That is the slowing.",
+     "next": "Compare the meters in equal steps."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "slowing by half each time: cooling; look for old faults under smooth layers": "It slows by half each time, which fits cooling. Look for old faults under smooth layers.",
+    "speeding up: a load comes nearer; look for a fill that is thickest on one side": "It speeds up, which fits a load that comes nearer. Look for a fill that is thickest on one side.",
+    "steep and even, then a bend and slowing: stretching first, then cooling": "It is steep and even, then bends and slows. That fits stretching first and then cooling.",
+    "steady: the curve alone does not settle it; look for faults and for the shape of the fill": "It is steady, so the curve alone does not settle it. Look for faults and at the shape of the fill.",
+    "dropped, stopped, came up a little: the stretching ended, or the load wore away": "It dropped, stopped and came up a little. The stretching may have ended, or the load wore away.",
+    "slow at first, then a fast part: something new began at 20, perhaps a mountain range": "It is slow at first and then fast. Something new began at 20, perhaps a mountain range."
+   }
+  },
+  "mend-the-basin-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody explains:\n“{x}”",
+   "say": "1. What comes first here, and what follows?\n2. Which place or number speaks against it? Then compare:\n{e}\n3. Write the explanation again, with a cause that starts it.\n4. Draw a small sketch from the side.",
+   "watch": [
+    {
+     "see": "If you turn cause and result round:",
+     "means": "Something had to be there first.",
+     "next": "Ask what made room before the fill came."
+    },
+    {
+     "see": "If you forget the time:",
+     "means": "Most of this takes millions of years.",
+     "next": "Write a number with it."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "something else must first make room; then the weight of the fill helps": "Something else must first make room; then the weight of the fill helps.",
+    "the crust itself has sunk, over millions of years": "The crust itself has sunk, over millions of years.",
+    "the floor sank while the sand came in; the water may have been shallow all the time": "The floor sank while the sand came in; the water may have been shallow all the time.",
+    "cooling slows down, a growing load speeds up, pumping takes only decades": "Cooling slows down, a growing load speeds up, pumping takes only decades.",
+    "it lies next to the mountains, where the plate bends most": "It lies next to the mountains, where the plate bends most.",
+    "often it is ground water that was pumped out": "Often it is ground water that was pumped out.",
+    "a block dropped while the crust was stretched; it is still going on": "A block dropped while the crust was stretched; it is still going on."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How fast did it grow, on average? Tap one. Then tap the check mark.",
+  "num.i1.why": "600 ÷ 6 = 100.",
+  "num.i2": "How fast did it grow, on average? Tap one. Then tap the check mark.",
+  "num.i2.why": "200 ÷ 4 = 50.",
+  "num.i3": "How much is that in one year? Tap one. Then tap the check mark.",
+  "num.i3.why": "1 km is 1 million mm.",
+  "num.i4": "How deep after a million years? Tap one. Then tap the check mark.",
+  "num.i4.why": "3 million mm are 3 km.",
+  "num.i5": "How thick is the sand? Tap one. Then tap the check mark.",
+  "num.i5.why": "1,000 − 400 = 600.",
+  "num.i6": "How thick is the salt? Tap one. Then tap the check mark.",
+  "num.i6.why": "1,500 − 1,200 = 300.",
+  "num.i7": "Which layer is the oldest? Tap one. Then tap the check mark.",
+  "num.i7.why": "The lowest layer came first.",
+  "num.i8": "What came last? Tap one. Then tap the check mark.",
+  "num.i8.why": "The top layer is the youngest.",
+  "num.i9": "How does it go on? Tap one. Then tap the check mark.",
+  "num.i9.why": "Each step is half the one before.",
+  "num.i10": "What comes next? Tap one. Then tap the check mark.",
+  "num.i10.why": "Half of 250 m is 125 m.",
+  "num.i11": "How deep is it after 30 million years? Tap one. Then tap the check mark.",
+  "num.i11.why": "Add all three steps.",
+  "num.i12": "How does it go on so far? Tap one. Then tap the check mark.",
+  "num.i12.why": "Each step is three times the last, as when a mountain range comes nearer.",
+  "num.i13": "How does it go on so far? Tap one. Then tap the check mark.",
+  "num.i13.why": "There are equal steps in equal times.",
+  "num.i14": "What happens to the depth of the water? Tap one. Then tap the check mark.",
+  "num.i14.why": "The new room and the fill are equal.",
+  "num.i15": "What happens to the depth of the water? Tap one. Then tap the check mark.",
+  "num.i15.why": "300 − 100 = 200.",
+  "num.i16": "What is there in the end? Tap one. Then tap the check mark.",
+  "num.i16.why": "150 + 100 − 250 = 0, so the sea is filled up.",
+  "num.i17": "Where did it sink most? Tap one. Then tap the check mark.",
+  "num.i17.why": "A thick fill means much sinking.",
+  "num.i18": "How far does it reach? Tap one. Then tap the check mark.",
+  "num.i18.why": "5,000 ÷ 20 = 250.",
+  "num.i19": "How deep is the solid rock, below sea level? Tap one. Then tap the check mark.",
+  "num.i19.why": "86 + 3,400 = 3,486.",
+  "num.i20": "What is the difference in height? Tap one. Then tap the check mark.",
+  "num.i20.why": "3,368 + 86 = 3,454.",
+  "num.i21": "How fast, on average? Tap one. Then tap the check mark.",
+  "num.i21.why": "3 km in 3 million years is 1 km in a million years.",
+  "num.i22": "How much a year, on average? Tap one. Then tap the check mark.",
+  "num.i22.why": "900 cm ÷ 52 is about 17 cm.",
+  "num.i23": "How many times as fast is the second? Tap one. Then tap the check mark.",
+  "num.i23.why": "100 ÷ 0.1 = 1,000.",
+  "num.i24": "What follows? Tap one. Then tap the check mark.",
+  "num.i24.why": "The lime kept up with the sinking.",
+  "num.i25": "How fast was it between them? Tap one. Then tap the check mark.",
+  "num.i25.why": "600 m built up in 2 million years.",
+  "num.i26": "When did it sink faster? Tap one. Then tap the check mark.",
+  "num.i26.why": "400 m in one million years is more than 100 m.",
+  "num.i27": "How much has it lost? Tap one. Then tap the check mark.",
+  "num.i27.why": "40 of 100 m are lost.",
+  "num.i28": "When is it full? Tap one. Then tap the check mark.",
+  "num.i28.why": "30,000 mm ÷ 2 = 15,000.",
+  "num.i29": "When is it full? Tap one. Then tap the check mark.",
+  "num.i29.why": "The room grows as fast as the fill.",
+  "num.i30": "How thick is it now? Tap one. Then tap the check mark.",
+  "num.i30.why": "The same rock now covers twice the width.",
+  "tell": "Why did the ground sink here? Tap one. Then tap the check mark.",
+  "tell.s": "The crust was pulled apart, got thinner and broke into blocks that dropped.",
+  "tell.c": "After the stretching, the ground sinks slower and slower, without faults.",
+  "tell.l": "The ground sinks deepest beside the weight.",
+  "tell.p": "The ground sinks by meters within decades.",
+  "tell.r1": "The crust is pulled apart there.",
+  "tell.r2": "Room was made as the sides moved, and blocks dropped.",
+  "tell.r3": "The crust is stretched and broken.",
+  "tell.r4": "The crust was drawn out like dough and got thinner.",
+  "tell.r5": "The block between the two faults dropped.",
+  "tell.r6": "The pulling still goes on.",
+  "tell.r7": "Such a crack in a continent is called a rift.",
+  "tell.r8": "These are the first fill of a rift.",
+  "tell.r9": "Heat still leaves the rock below.",
+  "tell.r10": "Things cool fast at first and then slowly.",
+  "tell.r11": "Older rock is colder, heavier and lower.",
+  "tell.r12": "The breaking is over, and cooling goes on.",
+  "tell.r13": "The hot rock beneath grew cold.",
+  "tell.r14": "Cooling is quick at first and then hardly felt.",
+  "tell.r15": "Rock that cools shrinks and gets heavier.",
+  "tell.r16": "This is the typical slowing of cooling.",
+  "tell.r17": "The plate bends like a board.",
+  "tell.r18": "The mountain range weighs on the plate.",
+  "tell.r19": "The range bends the plate, and its gravel fills the trough.",
+  "tell.r20": "The weight beside it grew.",
+  "tell.r21": "Ice is a weight too.",
+  "tell.r22": "The plate bends most beside the weight.",
+  "tell.r23": "The same happens around Hawaii.",
+  "tell.r24": "Less weight means less bending.",
+  "tell.r25": "The ground goes down around the wells.",
+  "tell.r26": "This happened in the San Joaquin Valley.",
+  "tell.r27": "The cause was above ground, at the wells.",
+  "tell.r28": "More water is taken out in dry years.",
+  "tell.r29": "Squeezed clay does not fully swell up again.",
+  "tell.r30": "This is far too fast for cooling rock.",
+  "tell.r31": "The farms beside the canal drew on the wells.",
+  "tell.r32": "The pattern follows the wells."
+ }
+}

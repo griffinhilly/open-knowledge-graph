@@ -24,61 +24,78 @@ status: validated
 # Introduction to Polynomials
 
 ## Core Idea
-A polynomial is an expression consisting of variables and coefficients, combined using addition, subtraction, and non-negative integer exponents. Examples: 3x² + 2x − 5 (a trinomial of degree 2), 7x⁴ (a monomial of degree 4), and x³ − 1 (a binomial of degree 3). The degree of a polynomial is the highest exponent on the variable. Polynomials are classified by degree (linear, quadratic, cubic, quartic, ...) and by number of terms (monomial, binomial, trinomial). Polynomials are the building blocks of algebraic manipulation — factoring, solving, and graphing all depend on understanding their structure.
+A polynomial is a sum of terms, such as 3x² + 2x − 5. Each term is a number times a power of x, and the exponents are whole numbers from 0 up. The degree is the largest exponent, so 3x² + 2x − 5 has degree 2. The terms 1/x and √x are not allowed, but numbers such as 1/2 or √3 may stand in front of x. By the number of terms you call it a monomial (one), binomial (two) or trinomial (three).
 
 ## How It's Best Learned
-Start by identifying whether expressions are polynomials (e.g., 1/x is not, because it involves a negative exponent). Practice identifying the degree, leading coefficient, and number of terms. Write polynomials in standard form (descending order of exponents). Classify by degree and number of terms. Connect to evaluation — a polynomial is a function whose value depends on the input.
+1. Sort these: 4x³ − 2x + 7, 5/x + 2, x/5 + 2, √x + 4 and 8. The first, third and fifth are polynomials.
+2. Put terms in order: 7 + 2x² − x = 2x² − x + 7.
+3. Read the degree 2, the leading coefficient 2 and the three terms.
+4. Add: (x² + 3x) + (2x² − x) = 3x² + 2x.
+5. Subtract, changing every sign in the second: (5x² + 2x) − (3x² − 4x) = 2x² + 6x.
+6. Put a number in: x² − 3x + 2 for x = −1 is 1 + 3 + 2 = 6.
+
+If you are stuck, write every term as a number times xⁿ.
 
 ## Common Misconceptions
-- Thinking 1/x or sqrt(x) are polynomials (they are not because the exponents are negative or fractional).
-- Confusing the degree of a polynomial with the number of terms.
-- Not writing in standard form (terms in descending order of degree).
+- “1/x is a polynomial.” It is x⁻¹, and the exponent is negative.
+- “x/5 is not a polynomial, because it has a fraction.” The 5 is only part of a number: (1/5)x.
+- “Three terms, so degree 3.” x² + x + 1 has degree 2.
+- “6 − x⁴ has the leading coefficient 6.” Look at the largest exponent: it is −1.
+- “x² + 3x = 4x³.” Different powers stay apart.
+- “7 is not a polynomial.” It is one of degree 0.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following expressions is NOT a polynomial?"
+- question: "What are the degree and the number of terms of 5x⁴ − 3x + 1?"
   type: multiple-choice
-  options:
-    - "3x² + 2x − 5"
-    - "7x⁴ − x + 9"
-    - "x³ + √x − 1"
-    - "x³ − 1"
+  options: ["degree 3, four terms", "degree 5, three terms", "degree 4, three terms", "degree 4, five terms"]
   answer: 2
-  explanation: "√x = x^(1/2) has a fractional exponent, which violates the defining rule of polynomials: all exponents on the variable must be non-negative integers. The expressions in options A, B, and D all have exponents that are non-negative integers (0, 1, 2, 3, or 4), so they qualify as polynomials. The constant −1 in option D is simply −1·x⁰, which has exponent 0 — still a non-negative integer."
+  explanation: "The largest exponent is 4. The three terms are 5x⁴, −3x and 1. The 5 is a coefficient."
 
-- question: "A student claims that 1/x is a polynomial because it has only one term — just like 7x⁴, which is a monomial. What is wrong with this reasoning?"
+- question: "Why is 1/x + 2 not a polynomial?"
   type: multiple-choice
-  options:
-    - "The student is correct — having one term is the definition of a monomial, and 1/x qualifies"
-    - "1/x is not a polynomial because it equals x⁻¹, which has a negative exponent — violating the non-negative integer exponent rule"
-    - "1/x is not a polynomial because it has a fraction, and fractions are never allowed in polynomials"
-    - "1/x is not a polynomial because it cannot be evaluated for x = 0, making it undefined"
+  options: ["It has only two terms, not three or more.", "1/x is x⁻¹, a negative power of x.", "It has a fraction in it, and none is allowed.", "It has a number that stands without an x."]
   answer: 1
-  explanation: "The number of terms is irrelevant to whether an expression is a polynomial — what matters is the nature of the exponents. 1/x = x⁻¹ has an exponent of −1, which is negative, making it not a polynomial. The student correctly identifies that number of terms defines monomial/binomial/trinomial classification, but incorrectly applies that to the definition of polynomial itself. Fractions in coefficients (like (1/2)x²) are fine; the restriction applies to the exponents on the variable, not to coefficients."
+  explanation: "Fractions may stand in front of x, as in (1/2)x, and two terms are fine. Only the exponents of x must be whole and not negative."
 
-- question: "The degree of the polynomial 4x³ − 2x + 1 is 3 because it has 3 terms."
+- question: "A polynomial with three terms has degree 3."
   type: true-false
   answer: false
-  explanation: "This is the most common confusion in polynomial vocabulary. The degree is the *highest exponent* on the variable — in 4x³ − 2x + 1, that is 3, making it a cubic. The number of terms (3 in this case) is what makes it a *trinomial*. These are two completely independent descriptions. A polynomial like 5x⁷ has degree 7 but only 1 term (a monomial). Confusing degree with number of terms leads to persistent classification errors."
+  explanation: "x² + x + 1 has three terms and degree 2. The degree is the largest exponent."
 
-- question: "The sum of any two polynomials is always another polynomial."
+- question: "√3 · x² + 1 is a polynomial."
   type: true-false
   answer: true
-  explanation: "This closure property holds because adding non-negative integers always produces non-negative integers. When you add two polynomials, you combine like terms — terms with matching exponents — and the resulting exponents are exactly the same non-negative integers that appeared in the originals (or cancel to zero, which is fine). No negative or fractional exponents can appear. This closure under addition (and also under subtraction and multiplication) is one reason polynomials are so central to algebra: you can manipulate them freely without leaving the polynomial family."
+  explanation: "The root is over the number 3 only. The exponents of x are 2 and 0."
 
-- question: "Why is 1/x not a polynomial, even though it looks like a simple algebraic expression?"
+- question: "You add two polynomials. Why is the sum always a polynomial, while a quotient need not be one?"
   type: short-answer
-  answer: "1/x equals x⁻¹, which has an exponent of −1. Polynomials require all exponents on the variable to be non-negative integers (0, 1, 2, 3, ...). A negative exponent violates this rule. The restriction to non-negative integer exponents is what makes polynomials well-behaved: combining polynomials through addition, subtraction, or multiplication always yields another polynomial. Allowing negative exponents would break this closure property."
-  explanation: "This question targets the core definition rather than surface pattern-matching. A student who merely memorizes 'no fractions' might think (1/2)x² is not a polynomial — it is, because the fraction is in the coefficient, not the exponent. The actual rule is about exponents only. Writing 1/x = x⁻¹ makes the violation explicit and connects back to the exponent rules the student has already studied."
+  answer: "Adding only counts like terms, so the exponents stay whole and not negative. Dividing can bring x below, as in 1 / x = x⁻¹."
+  explanation: "Products work too: whole exponents are added and stay whole."
 ```
 
 ## Explainer
 
-You already know how to work with variables and algebraic expressions, and you've learned exponent rules for products and powers. A **polynomial** is a specific kind of expression built from those tools: it combines non-negative integer powers of a variable with constants, using only addition, subtraction, and multiplication. Think of a polynomial as a list of **terms**, where each term is a coefficient times a power of the variable.
+Polynomials are a family of expressions with one rule. Each term is a number times x raised to a whole power, from 0 up. You add or subtract these terms.
 
-The requirement of non-negative integer exponents is the defining restriction. The expression 3x² + 2x − 5 qualifies as a polynomial: the exponents are 2, 1, and 0 (the constant −5 is really −5x⁰). But 1/x = x⁻¹ has a negative exponent, so it is not a polynomial. And √x = x^(1/2) has a fractional exponent — also not a polynomial. This constraint is what makes polynomials behave so well under arithmetic: the sum, difference, and product of two polynomials always yield another polynomial, because combining non-negative integers through addition and multiplication always produces non-negative integers.
+Some are in and some are out. 3x² + 2x − 5 is in. So is x/5, because it is (1/5)x. √3 · x is in, because the root is over a number. A plain 8 is in as well.
 
-Two measurements describe any polynomial's structure. The **degree** is the highest exponent that appears: the polynomial 4x³ − 2x + 1 has degree 3, making it a **cubic**. A degree-1 polynomial is **linear**, degree-2 is **quadratic**, and degree-4 is **quartic**. The **leading coefficient** is the number multiplied by the highest-degree term; in 4x³ − 2x + 1 it is 4. Polynomials are also classified by number of terms: one term is a **monomial** (like 7x⁴), two terms a **binomial** (like x² − 4), and three terms a **trinomial** (like x² + 3x + 2).
+5/x is out, because x stands below the line. √x is out, because x is under a root. 2ˣ is out, because x is the exponent.
 
-**Standard form** means writing a polynomial with terms in descending order of degree: 3x² + 2x − 5, not −5 + 2x + 3x². This ordering makes it trivial to read off the degree and leading coefficient — they are always the first term. It also makes adding and subtracting polynomials mechanical: you align like terms (same degree) in columns, the same way you align digits when adding numbers. Standard form is the expected starting point for factoring, solving, and graphing, so developing the habit now will save constant reorganization later. Polynomials are the backbone of algebra: every subsequent topic — operations on polynomials, factoring, solving polynomial equations, and graphing — builds directly on the structural vocabulary you are learning here.
+First put the terms in order, from the largest exponent down. Then you can read the degree, which is the largest exponent. You can also read the leading coefficient, the number in front of that term. The constant term is the number without x.
+
+Here is a full example:
+4 − 3x² + 5x + x² − 9.
+
+Join like terms: −3x² + x² = −2x². The 5x stays. 4 − 9 = −5.
+In order it is −2x² + 5x − 5.
+The degree is 2, the leading coefficient is −2 and there are three terms.
+
+Check by putting x = 2 into the first and the last form. The first gives 4 − 12 + 10 + 4 − 9 = −3. The last gives −8 + 10 − 5 = −3. They agree.
+
+Why do unlike terms stay apart? Picture a square x by x and a strip x by 1. They are different pieces, so you cannot count them as one kind.
+
+You already use polynomials when you write numbers. 325 is 3 · 10² + 2 · 10 + 5. That is a polynomial at x = 10.
+
+Adding, subtracting and multiplying polynomials gives polynomials again. Dividing may leave the family.

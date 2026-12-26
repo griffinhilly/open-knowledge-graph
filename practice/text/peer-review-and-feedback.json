@@ -1,0 +1,193 @@
+{
+ "title": "Giving and using feedback",
+ "intro": "You are learning to give comments that a writer can use, and to decide what to do with the comments you get.",
+ "errors": {
+  "takes-any-remark-for-a-report": {
+   "means": "The comment may sound sure or friendly, so it seemed to report a reading.",
+   "next": "Ask: where was the reader, and what happened there?"
+  },
+  "takes-it-for-an-order": {
+   "means": "The comment speaks of one place or one change, so it may sound like a bare order.",
+   "next": "Look for the reader in it. Does it say what they felt, asked or thought?"
+  },
+  "takes-it-for-empty": {
+   "means": "A short or kind comment can seem empty.",
+   "next": "Look for a place in the text. If there is one, the writer can use it."
+  },
+  "obeys-word-by-word": {
+   "means": "You did what the comment said without asking why the reader said it.",
+   "next": "Ask what went wrong for the reader. Then look for your own cure."
+  },
+  "brushes-it-aside": {
+   "means": "You knew what you meant, so explaining or ignoring may seem enough.",
+   "next": "The next reader will not hear you explain. Look at the page."
+  }
+ },
+ "tasks": {
+  "what-does-the-writer-learn": {
+   "title": "Report, order or verdict?",
+   "about": "This checks that you can tell what a comment gives the writer."
+  },
+  "what-now-writer": {
+   "title": "What now?",
+   "about": "This checks that you can choose a good next step with a comment."
+  },
+  "letter-from-a-stranger": {
+   "title": "A stranger's letter",
+   "materials": "paper, two pens",
+   "setup": "The text: {t}",
+   "say": "Read it once without a pen. Then read it as a stranger and dot each place where something happens to you: a stop, a smile, a doubt. Ask these questions: “{q}” Write five or six sentences to the writer: what you think the point is, two places that worked, and two where you stopped, and why. Give no orders; give a reason with any advice. Does each sentence name a place and what happened to you?",
+   "watch": [
+    {
+     "see": "If your letter says “good” or “bad”:",
+     "means": "The writer cannot use it yet.",
+     "next": "Add the line and what it did to you."
+    },
+    {
+     "see": "If you have marked only spelling:",
+     "means": "That is a check of slips.",
+     "next": "Go back to the first question: what is the point?"
+    },
+    {
+     "see": "If you find nothing:",
+     "means": "You may be reading as the writer, who knows it all.",
+     "next": "Cover the title and ask after each paragraph: what do I know now?"
+    },
+    {
+     "see": "If your comment sounds hard:",
+     "means": "It may be aimed at the person.",
+     "next": "Say it about the page, and begin with “In line …, I …”"
+    }
+   ]
+  },
+  "from-comments-to-a-plan": {
+   "title": "From comments to a plan",
+   "materials": "paper and pencil",
+   "setup": "Comments on {d}:\n1. {a}\n2. {b}\n3. {c}\n4. {e}",
+   "say": "Write “large,” “middle” or “small” beside each comment. Write what probably happened to the reader. Put the comments in the order in which you would work. For each, write one line with a verb: what will you do in the text? Say no to one comment, with a reason about purpose or reader. Could someone else follow your plan from these lines?",
+   "watch": [
+    {
+     "see": "If you start with the slip:",
+     "means": "It is quick, but its line may still be cut.",
+     "next": "Put it last."
+    },
+    {
+     "see": "If you say yes to all four:",
+     "means": "One of them may pull the text away from its purpose.",
+     "next": "Ask what the text is for."
+    },
+    {
+     "see": "If you say no because you do not like it:",
+     "means": "That is a feeling, not yet a reason.",
+     "next": "Finish this: “It would hurt the text, since …”"
+    },
+    {
+     "see": "If your plan says “improve the start”:",
+     "means": "That is a wish.",
+     "next": "Say what the start will then do."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "learn": "What does this comment on a text give the writer? Tap one. Then tap the check mark.",
+  "learn.p": "It names a place and says what happened to the reader there.",
+  "learn.a": "It says what to change and leaves out why.",
+  "learn.v": "It judges the whole and points to nothing.",
+  "learn.p1": "Line four, lost: that is a place and what happened.",
+  "learn.a1": "The writer cannot tell what was wrong with it.",
+  "learn.v1": "Kind words, but nothing to keep or change.",
+  "learn.p2": "The place is the first sentence; the reader became curious.",
+  "learn.v2": "No place and no reason.",
+  "learn.a2": "The move may be right, but the reason is missing.",
+  "learn.p3": "The numbers are the place; belief is what happened.",
+  "learn.a3": "It says what to do on page two, not what happened there.",
+  "learn.v3": "Flow could be anything, anywhere.",
+  "learn.p4": "The end is the place, the surprise the event.",
+  "learn.a4": "One change, and no word on why.",
+  "learn.v4": "A mark, not a report.",
+  "learn.p5": "The list was skipped, and the reader says why.",
+  "learn.v5": "The reader is honest, but the writer learns nothing yet.",
+  "learn.a5": "A change of word without a reason.",
+  "learn.p6": "It shows the writer which lines work.",
+  "learn.a6": "The part is named, the reader’s trouble is not.",
+  "learn.v6": "That can be said of any draft.",
+  "learn.p7": "The place is “however”; a hope was not met.",
+  "learn.a7": "Perhaps it hurt, perhaps it was not understood; we are not told.",
+  "learn.v7": "Praise for the whole, with no line to look at.",
+  "learn.p8": "Third step, two readings, one open question.",
+  "learn.v8": "This tells about the other person’s taste.",
+  "learn.a8": "An order; perhaps the start was slow, but that is not said.",
+  "learn.p9": "The writer learns what the reader believed, and up to which line.",
+  "learn.a9": "It names the points but no reason.",
+  "learn.v9": "No place that worked is named.",
+  "learn.p10": "A place and a mix-up.",
+  "learn.a10": "What did the reader miss? We do not know.",
+  "learn.v10": "Both verdicts have no place.",
+  "learn.p11": "One word is named and what it failed to do.",
+  "learn.a11": "The number is exact, the reason is absent.",
+  "learn.v11": "That is about the person, not about the page.",
+  "next.i1": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i1.why": "The reader gives the place. The cause still has to be found in the text.",
+  "next.i2": "What should you find out before you decide? Tap one. Then tap the check mark.",
+  "next.i2.why": "The order hides a reason. When you know it, you can choose the cure yourself.",
+  "next.i3": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i3.why": "They differ on the cause, but both stumbled at one place.",
+  "next.i4": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i4.why": "The wrong reading shows that your text allows it.",
+  "next.i5": "What use is this to you? Tap one. Then tap the check mark.",
+  "next.i5.why": "Praise with a place shows which part does its work.",
+  "next.i6": "Which question would have brought you more? Tap one. Then tap the check mark.",
+  "next.i6.why": "It asks for a place and an event. “Don’t you think …?” would tell the friend what to say.",
+  "next.i7": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i7.why": "The commas can be mended last. First you need to know whether the point arrives.",
+  "next.i8": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i8.why": "A reader can be wrong about the cure. You decide, and you can say why.",
+  "next.i9": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i9.why": "With the line you can find the cause; without it you guess.",
+  "next.i10": "What do you answer first? Tap one. Then tap the check mark.",
+  "next.i10.why": "Answer what was asked. Slips can come later, if the writer wants them.",
+  "next.i11": "What do you mention first? Tap one. Then tap the check mark.",
+  "next.i11.why": "A gap can change whole paragraphs, and the slips may vanish with them.",
+  "next.i12": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i12.why": "What you explain aloud has to go onto the page.",
+  "next.i13": "How do you decide? Tap one. Then tap the check mark.",
+  "next.i13.why": "Purpose and audience settle it. Half of each cure may serve nobody.",
+  "next.i14": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i14.why": "A day’s distance and your own voice make you a little like a stranger.",
+  "next.i15": "What can you still do that keeps the work yours? Tap one. Then tap the check mark.",
+  "next.i15.why": "Feedback points at places; the writing stays yours. What your class allows is the rule.",
+  "next.i16": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i16.why": "If the five words are nearly the same, the reader is right.",
+  "next.i17": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i17.why": "A bare insult holds no information about the text. You need not act on it.",
+  "next.i18": "What do you judge? Tap one. Then tap the check mark.",
+  "next.i18.why": "You can help an argument that you do not agree with.",
+  "next.i19": "Where do you begin? Tap one. Then tap the check mark.",
+  "next.i19.why": "Large before small: what you mend early may fall out later.",
+  "next.i20": "Which comment helps? Tap one. Then tap the check mark.",
+  "next.i20.why": "It says what the ending did and what the reader was waiting for.",
+  "next.i21": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i21.why": "A slip needs a small cure. One slip often has twins.",
+  "next.i22": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i22.why": "The reader does not see the hour, only the sentence.",
+  "next.i23": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i23.why": "One added word closes the wrong door.",
+  "next.i24": "What can you conclude? Tap one. Then tap the check mark.",
+  "next.i24.why": "The comment shows an effect. Whether you want it is your choice.",
+  "next.i25": "Which version keeps your point and helps? Tap one. Then tap the check mark.",
+  "next.i25.why": "It says what the start does and what it made you wait for.",
+  "next.i26": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i26.why": "Often the purpose is in the writer’s head and not on the page.",
+  "next.i27": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i27.why": "If their three sentences differ, you have learned something that “fine” did not tell.",
+  "next.i28": "Which change answers the report? Tap one. Then tap the check mark.",
+  "next.i28.why": "“At once” is the trouble, not the facts.",
+  "next.i29": "What is the best next step for the writer? Tap one. Then tap the check mark.",
+  "next.i29.why": "With both versions on the table you can judge instead of argue.",
+  "next.i30": "What makes your comment useful? Tap one. Then tap the check mark.",
+  "next.i30.why": "One line and its effect can be checked; your annoyance cannot.",
+  "learn.p12": "It asks for a change, but it also gives the line and what happened there.",
+  "learn.p13": "It gives an order together with the place and the reader’s search."
+ }
+}

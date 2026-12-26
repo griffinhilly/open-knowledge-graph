@@ -1,0 +1,178 @@
+{
+ "title": "Rococo art",
+ "intro": "You are learning to know the Rococo style by its features, and to ask who paid for it and who worked for it.",
+ "errors": {
+  "style-as-b": {
+   "means": "You chose “Baroque” where it does not fit. It may have gold or many ornaments.",
+   "next": "Does it want to overwhelm, or to please in a small circle?"
+  },
+  "style-as-r": {
+   "means": "You chose “Rococo” where it does not fit. It may be pretty and rich.",
+   "next": "Look for curves that differ left and right, and for shells, leaves and pale colors."
+  },
+  "style-as-c": {
+   "means": "You chose “classical” where it does not fit. It may look tidy or old.",
+   "next": "Look for straight lines, and for two halves that match exactly."
+  },
+  "claim-sneer": {
+   "means": "You may have taken over the mockery of the style’s enemies. It is an often-told judgment.",
+   "next": "Ask who says so, and what they were against."
+  },
+  "claim-gloss": {
+   "means": "You made it prettier or simpler than it was. The pictures look so cheerful.",
+   "next": "Ask who is not in the picture, and what is not certain."
+  }
+ },
+ "tasks": {
+  "which-style-is-it": {
+   "title": "Which style is it?",
+   "about": "This checks that you can tell Baroque, Rococo and the calm classical style apart."
+  },
+  "is-the-claim-right": {
+   "title": "Is the claim right?",
+   "about": "This checks that you can test claims about Rococo."
+  },
+  "a-room-and-its-bill": {
+   "title": "A room and its bill",
+   "materials": "paper and pencil",
+   "setup": "Plan on paper: {r}.\nThe money comes from: {m}.",
+   "say": "Draw a wall with a door and a mirror, with no two corners alike.\nChoose three pale colors and one metal.\nTake forms from nature: {n}. Let one of them climb over the edge, and hide a small joke.\nNow write the bill. Who carved, who gilded, who scrubbed the floor?\nWhere did the money come from, and who was forced to work for it?\nWrite a label of three sentences that does justice to both: the beauty and the bill.",
+   "watch": [
+    {
+     "see": "If your two halves are the same:",
+     "means": "That is the classical way.",
+     "next": "Let one leaf grow over to the other side."
+    },
+    {
+     "see": "If the bill has only one name on it:",
+     "means": "Nobody builds a room alone.",
+     "next": "Add three trades."
+    },
+    {
+     "see": "If your label mentions the enslaved people or the farmers in half a sentence:",
+     "means": "They are easily overlooked.",
+     "next": "Give them a full sentence with a verb."
+    }
+   ]
+  },
+  "a-critic-and-a-friend": {
+   "title": "A critic and a friend",
+   "materials": "paper and pencil",
+   "setup": "The work: {w}.\nA critic says:\n{a}\nA friend of the style says:\n{b}",
+   "say": "Which measure does each of them use? Finish the sentence for each: “Art should …”\nWrite one more sentence for each, as strong as you can.\nThen compare: {k}.\nWhat would both have to admit?\nWrite your own judgment, with a reason that can be seen in the work.\nWhat else would you want to know: who paid, who made it, who was not let in?",
+   "watch": [
+    {
+     "see": "If one of the two sounds stupid in your version:",
+     "means": "Then the dispute is not fair.",
+     "next": "Give this one the best argument."
+    },
+    {
+     "see": "If you write that taste cannot be argued about:",
+     "means": "One cannot prove it, but one can give reasons.",
+     "next": "Find a reason that another person could check."
+    },
+    {
+     "see": "If you change your mind while writing:",
+     "means": "That happens in good arguments.",
+     "next": "Write down what did it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "style": "An invented work or room. Which style does it follow? Tap one. Then tap the check mark.",
+  "style.w1": "It is to overwhelm whoever looks up.",
+  "style.w2": "Strong light and deep dark, and an action at its height.",
+  "style.w3": "Huge, heavy, and meant to make one feel small.",
+  "style.w4": "Heavy cloth and strong movement show power.",
+  "style.w5": "Drama made of light and movement.",
+  "style.w6": "Force against force, larger than life.",
+  "style.w7": "The size and the victories speak of a king’s power.",
+  "style.w8": "The building itself seems to move, and it is mighty.",
+  "style.w9": "A single light, and danger all around.",
+  "style.w10": "It wants to seize the viewer.",
+  "style.w11": "Pale, round, playful, and uneven.",
+  "style.w12": "Shells and play, in a small format.",
+  "style.w13": "A light scene without a hero.",
+  "style.w14": "A useful thing turned into a joke.",
+  "style.w15": "Soft chalk and a private look.",
+  "style.w16": "Light colors, and a wink.",
+  "style.w17": "A church can be Rococo as well: bright and playful in form.",
+  "style.w18": "Bent forms, and a joke that one sits on.",
+  "style.w19": "It serves pleasure and looks like a shell.",
+  "style.w20": "The emptiness makes it light.",
+  "style.w21": "Straight and the same on both sides.",
+  "style.w22": "Clear lines, strict order, and a duty.",
+  "style.w23": "Rectangles in pairs.",
+  "style.w24": "An old model and few ornaments.",
+  "style.w25": "Calm and dignity, without play.",
+  "style.w26": "The order can be counted.",
+  "style.w27": "Straight and simple, with an eye on old times.",
+  "style.w28": "The same measure all through.",
+  "style.w29": "Clear and still, as if carved in stone.",
+  "style.w30": "Two basic forms are enough.",
+  "style.b": "Baroque: heavy, dark and light, overwhelming.",
+  "style.r": "Rococo: light, curved, uneven, playful.",
+  "style.c": "Classical: calm, straight, the same left and right.",
+  "claim.i1": "What was that? Tap one. Then tap the check mark.",
+  "claim.i1.why": "The name came up only later, and then as mockery.",
+  "claim.i2": "What does that mean for the artists of 1740? Tap one. Then tap the check mark.",
+  "claim.i2.why": "Names of styles often come afterward, and from people who do not like them.",
+  "claim.i3": "What did it do? Tap one. Then tap the check mark.",
+  "claim.i3.why": "“Fête galante” means about: an elegant party outdoors.",
+  "claim.i4": "What do we know? Tap one. Then tap the check mark.",
+  "claim.i4.why": "The title speaks of setting out, and many see a farewell. The picture keeps both open.",
+  "claim.i5": "What do viewers say about it? Tap one. Then tap the check mark.",
+  "claim.i5.why": "The idea of the sad clown was read into it later. The picture itself says nothing.",
+  "claim.i6": "Why, most likely? Tap one. Then tap the check mark.",
+  "claim.i6.why": "When a time changes, its pictures are judged too.",
+  "claim.i7": "What happened there? Tap one. Then tap the check mark.",
+  "claim.i7.why": "That was rare for a woman. Many ordered portraits from her, and others learned to work in pastel.",
+  "claim.i8": "Which name speaks against it? Tap one. Then tap the check mark.",
+  "claim.i8.why": "She painted. Women also gave orders for works and led the talk in salons.",
+  "claim.i9": "Which building speaks against it? Tap one. Then tap the check mark.",
+  "claim.i9.why": "The Wieskirche was built from 1745 to 1754. Farmers prayed there as well.",
+  "claim.i10": "How does this differ from a dark Baroque chapel? Tap one. Then tap the check mark.",
+  "claim.i10.why": "In a dark chapel one beam may pick out one spot. Here all is bright.",
+  "claim.i11": "What does one see from that? Tap one. Then tap the check mark.",
+  "claim.i11.why": "Plaster, paint and wall run into each other. Many craftsmen worked there too.",
+  "claim.i12": "What has that to do with a Rococo salon? Tap one. Then tap the check mark.",
+  "claim.i12.why": "Not every fortune came from there. But a part of the splendor was paid for by people who were not free.",
+  "claim.i13": "Who cannot be seen in it? Tap one. Then tap the check mark.",
+  "claim.i13.why": "A picture shows what the one who ordered it wants to see.",
+  "claim.i14": "What does that tell us? Tap one. Then tap the check mark.",
+  "claim.i14.why": "It is one voice in a dispute. He even describes the ornaments quite well.",
+  "claim.i15": "What did he object to in Rococo? Tap one. Then tap the check mark.",
+  "claim.i15.why": "He had another idea of what art is for. One can argue about that to this day.",
+  "claim.i16": "What came into fashion then? Tap one. Then tap the check mark.",
+  "claim.i16.why": "The dig gave models to those who were tired of curves.",
+  "claim.i17": "What is wrong with that? Tap one. Then tap the check mark.",
+  "claim.i17.why": "“Better” needs a measure. Those who wanted virtue measured in another way than those who wanted joy.",
+  "claim.i18": "What do friends of the style answer? Tap one. Then tap the check mark.",
+  "claim.i18.why": "What a work is about is one question, and how much thought is in it another.",
+  "claim.i19": "What did the architect, Cuvilliés, bring along from Paris? Tap one. Then tap the check mark.",
+  "claim.i19.why": "In Bavaria the ornaments became richer still. A style changes when it travels.",
+  "claim.i20": "What should one look at critically there? Tap one. Then tap the check mark.",
+  "claim.i20.why": "Europe sits there as the crown of all. This shows how its rulers saw the world, and not how it was.",
+  "claim.i21": "What is odd about it? Tap one. Then tap the check mark.",
+  "claim.i21.why": "In the 1800s people liked to copy older styles. It can still be a fine cupboard.",
+  "claim.i22": "What is missing in this proof? Tap one. Then tap the check mark.",
+  "claim.i22.why": "One needs several features: pale colors, curves, shells, uneven sides.",
+  "claim.i23": "What is the reason? Tap one. Then tap the check mark.",
+  "claim.i23.why": "Rococo likes balance without likeness. Classical rooms would show two equal halves.",
+  "claim.i24": "What was new about such portraits? Tap one. Then tap the check mark.",
+  "claim.i24.why": "They hung in private rooms, close to the viewer.",
+  "claim.i25": "What has the speaker noticed? Tap one. Then tap the check mark.",
+  "claim.i25.why": "One is made to awe crowds, the other for a small circle.",
+  "claim.i26": "How exact is that? Tap one. Then tap the check mark.",
+  "claim.i26.why": "Gold, curves and the play of wall and ceiling came from the Baroque. Weight and darkness went.",
+  "claim.i27": "What question would you ask? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Then the farmers who paid rent and the enslaved people overseas come into view.",
+  "claim.i28": "What does the teapot show? Tap one. Then tap the check mark.",
+  "claim.i28.why": "Such pictures were a fashion. They turn real people into ornaments.",
+  "claim.i29": "How does a style travel so far? Tap one. Then tap the check mark.",
+  "claim.i29.why": "Books of patterns were sold, and princes sent for artists. Queens brought their taste with them.",
+  "claim.i30": "What is that? Tap one. Then tap the check mark.",
+  "claim.i30.why": "One may dislike a style and still know what it was after."
+ }
+}

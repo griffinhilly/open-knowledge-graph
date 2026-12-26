@@ -1,0 +1,888 @@
+{
+ "topic": "rights-and-duties",
+ "learner": "self",
+ "understand": {
+  "turn": "a claim has two ends: if Ana has a right that Ben does something, then Ben has a duty to Ana to do it, and the other way round; the two are called correlative, which means that each comes with the other",
+  "three": "to say a right fully, name who holds it, who owes something, and what exactly is owed",
+  "kinds": "some rights ask others to keep off (negative rights), some ask somebody to do or give something (positive rights)",
+  "limit": "the turn works for claims; a freedom or a power (moral-rights-and-entitlements) has no such duty at its other end",
+  "without": "many hold that there are duties that no single person can claim, such as a duty to help the poor with some of what one has",
+  "notdeal": "the duty at the other end belongs to somebody else; a right is not a wage for doing one's own duties",
+  "open": "where rights come from, and which weighs more when two collide, is argued"
+ },
+ "can": {
+  "turn": {
+   "claim": "explain",
+   "does": "turns a right into the duty at its other end, and back"
+  },
+  "full": {
+   "claim": "recognize",
+   "does": "sees which part of a right has been left unsaid"
+  },
+  "charter": {
+   "claim": "produce",
+   "does": "writes rights for a shared place with the duty at the other end of each"
+  },
+  "quarrel": {
+   "claim": "transfer",
+   "does": "puts a quarrel into rights and duties and finds what the sides really differ about"
+  }
+ },
+ "errors": {
+  "turns-it-on-the-holder": {
+   "looks": "gives the duty to the one who has the right",
+   "suggests": "a right and good behavior are often named in one breath",
+   "next": "ask: if this right is broken, who has done wrong?"
+  },
+  "asks-too-much": {
+   "looks": "makes the duty bigger than the right",
+   "suggests": "a kind extra sounds like part of it",
+   "next": "cross out everything the right does not mention"
+  },
+  "wrong-bearer": {
+   "looks": "gives the duty to somebody who has nothing to do with it",
+   "suggests": "the person stands near the case",
+   "next": "ask: against whom does the holder have the right?"
+  },
+  "taken-for-bearer": {
+   "looks": "says that the bearer is missing",
+   "suggests": "a passive sentence hides who acts, so one looks for a missing name first",
+   "next": "ask: at whose door would you knock if it did not happen?"
+  },
+  "taken-for-content": {
+   "looks": "says that the content is missing",
+   "suggests": "the sentence is short, so one expects more",
+   "next": "ask: could one say exactly when it is done?"
+  },
+  "taken-for-complete": {
+   "looks": "takes the sentence for complete",
+   "suggests": "it sounds friendly and official",
+   "next": "ask both questions: who? what exactly?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "turn-it-round",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ana has a right that Ben gives back her drill.",
+      "a": "Ben has a duty to Ana to give back the drill.",
+      "no": {
+       "Ana has a duty to thank Ben when the drill comes back.": "turns-it-on-the-holder",
+       "Ben has a duty to Ana to buy a new drill.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Kofi has a right that nobody opens his letters.",
+      "a": "Everybody has a duty to Kofi to leave his letters shut.",
+      "no": {
+       "Kofi has a duty to keep his letters locked away.": "turns-it-on-the-holder",
+       "Everybody has a duty to carry Kofi's letters up to his door.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The baker owes Lin two loaves that Lin has paid for.",
+      "a": "Lin has a right that the baker hands over two loaves.",
+      "no": {
+       "The baker has a right that Lin eats the two loaves.": "turns-it-on-the-holder",
+       "Lin has a right that the baker adds a small cake for free.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Every player has a right to a turn, and the leader hands out the turns.",
+      "a": "The leader has a duty to give every player a turn.",
+      "no": {
+       "Every player has a duty to take a turn, like it or not.": "turns-it-on-the-holder",
+       "The leader has a duty to let every player win at least once.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The guide has a duty to the hikers to warn them of loose rocks.",
+      "a": "The hikers have a right that the guide warns them of loose rocks.",
+      "no": {
+       "The guide has a right that the hikers carry the rocks away.": "turns-it-on-the-holder",
+       "The hikers have a right that there are no loose rocks.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Mrs. Abe has rented the garden until May.",
+      "a": "The owner has a duty to leave her the garden until May.",
+      "no": {
+       "Mrs. Abe has a duty to use the garden every day.": "turns-it-on-the-holder",
+       "The town has a duty to water the garden until May.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tariq has a right that his doctor keeps his illness private.",
+      "a": "The doctor has a duty to tell nobody about it.",
+      "no": {
+       "Tariq has a duty to tell nobody about it himself.": "turns-it-on-the-holder",
+       "The newspaper has a duty to write about his illness.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The choir promised Noor the solo.",
+      "a": "Noor has a right that the choir lets her sing the solo.",
+      "no": {
+       "The choir has a right that Noor sings without a mistake.": "turns-it-on-the-holder",
+       "Noor has a right that the choir gives her every solo from now on.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Whoever buys a ticket has a right to a seat on the ferry.",
+      "a": "The ferry company has a duty to give each buyer a seat.",
+      "no": {
+       "Each buyer has a duty to stay in the seat all the way.": "turns-it-on-the-holder",
+       "The ferry company has a duty to give each buyer a seat with a view.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Pia has a duty to her brother to let him sleep.",
+      "a": "Pia's brother has a right that Pia lets him sleep.",
+      "no": {
+       "Pia has a right that her brother sleeps.": "turns-it-on-the-holder",
+       "Pia's brother has a right that she sings him to sleep.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The witness has a right to say no word against herself.",
+      "a": "The court has a duty not to force her to do so.",
+      "no": {
+       "The witness has a duty to say nothing at all.": "turns-it-on-the-holder",
+       "The other witnesses have a duty not to speak either.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Omar lent the club his tent for one night.",
+      "a": "The club has a duty to give the tent back after that night.",
+      "no": {
+       "Omar has a duty to put the tent up for the club.": "turns-it-on-the-holder",
+       "The tent maker has a duty to give Omar a new tent after that night.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A patient has a right to refuse a treatment.",
+      "a": "The clinic has a duty not to treat her against her will.",
+      "no": {
+       "A patient has a duty to refuse some treatments.": "turns-it-on-the-holder",
+       "The clinic has a duty to go on until it finds a treatment that she likes.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The editor has a duty to the poet to print her name.",
+      "a": "The poet has a right that the editor prints her name.",
+      "no": {
+       "The editor has a right that the poet prints her name.": "turns-it-on-the-holder",
+       "The poet has a right that the editor praises her poem.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Children have a right to be protected from harm at the pool; the lifeguard is on duty.",
+      "a": "The lifeguard has a duty to the children to watch over them.",
+      "no": {
+       "The children have a duty to the lifeguard to stay away from the pool.": "turns-it-on-the-holder",
+       "The lifeguard has a duty to teach them all to swim.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ravi has a right that his neighbor's goats stay out of his beans.",
+      "a": "The neighbor has a duty to Ravi to keep the goats out.",
+      "no": {
+       "Ravi has a duty to his neighbor to grow something other than beans.": "turns-it-on-the-holder",
+       "The goats have a duty to Ravi to stay out of the beans.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The museum has a duty to the lenders to return each mask.",
+      "a": "The lenders have a right that the museum returns each mask.",
+      "no": {
+       "The museum has a right that the lenders come and fetch each mask.": "turns-it-on-the-holder",
+       "The lenders have a right that the museum buys each mask.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Everybody in the reading room has a right to quiet there.",
+      "a": "Everybody in the reading room has a duty to be quiet there.",
+      "no": {
+       "Everybody in the reading room has a duty to read a book.": "asks-too-much",
+       "Everybody in the street has a duty to enter the reading room.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Gita has hired a painter for Monday, and he has agreed.",
+      "a": "The painter has a duty to Gita to come and paint on Monday.",
+      "no": {
+       "Gita has a duty to paint at least one of the walls herself on Monday.": "turns-it-on-the-holder",
+       "The painter's brother has a duty to come on Tuesday.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The bus driver owes every rider a safe stop before the doors open.",
+      "a": "Every rider has a right that the driver stops safely first.",
+      "no": {
+       "The driver has a right that every rider leaves by the front.": "turns-it-on-the-holder",
+       "Every rider has a right that the driver stops wherever they like.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Leah has a right that nobody copies her drawing without asking.",
+      "a": "Others have a duty to ask Leah before they copy it.",
+      "no": {
+       "Leah has a duty to let everybody copy it.": "turns-it-on-the-holder",
+       "Others have a duty to hang up her drawing where all can see it.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The landlord has a duty to the tenants to mend the roof.",
+      "a": "The tenants have a right that the landlord mends the roof.",
+      "no": {
+       "The landlord has a right that the tenants mend the roof.": "turns-it-on-the-holder",
+       "The tenants have a right that the baker mends the roof.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The referee owes both teams the same rules.",
+      "a": "Both teams have a right that the referee judges them by the same rules.",
+      "no": {
+       "The referee has a right that both teams praise his rules.": "turns-it-on-the-holder",
+       "Both teams have a right that the referee calls the same number of fouls.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sam has a right to see what the school has written about him.",
+      "a": "The school has a duty to show Sam what it has written about him.",
+      "no": {
+       "Sam has a duty to read everything that is written about him.": "turns-it-on-the-holder",
+       "The school has a duty to write only what Sam likes.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two friends share a boat. Each has a right to use it on every second day.",
+      "a": "Each has a duty to leave the boat to the other on every second day.",
+      "no": {
+       "Each has a duty to go out on every second day.": "turns-it-on-the-holder",
+       "Each has a duty to row the other on every second day.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The heirs have a duty to Marta to let her live in the house.",
+      "a": "Marta has a right that the heirs let her live in the house.",
+      "no": {
+       "The heirs have a right that Marta stays in the house.": "turns-it-on-the-holder",
+       "Marta has a right that the heirs live in the house with her.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Whoever finds the lost dog has been promised twenty dollars by its owner. Jun finds it.",
+      "a": "The owner has a duty to pay Jun twenty dollars.",
+      "no": {
+       "Jun has a duty to feed the dog from now on.": "turns-it-on-the-holder",
+       "The neighbors have a duty to pay Jun twenty dollars.": "wrong-bearer"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A speaker at the meeting has a right to finish her three minutes.",
+      "a": "The others have a duty not to cut her off in her three minutes.",
+      "no": {
+       "The speaker has a duty to talk for three full minutes.": "turns-it-on-the-holder",
+       "The others have a duty to agree with her for three minutes.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The library has a right that Ben brings the book back by Friday.",
+      "a": "Ben has a duty to the library to bring the book back by Friday.",
+      "no": {
+       "The library has a duty to fetch the book from Ben by Friday.": "turns-it-on-the-holder",
+       "Ben has a duty to the library to bring two books by Friday.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Nobody may take water from Ada's well without her yes.",
+      "a": "Ada has a right that others leave the water alone unless she agrees.",
+      "no": {
+       "Ada has a duty to say yes to everybody who asks.": "turns-it-on-the-holder",
+       "Ada has a right that others bring water to her well.": "asks-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing",
+   "can": "full",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "b": "who has to do it (the duty bearer)",
+     "c": "what exactly has to be done (the content)",
+     "n": "nothing: who and what are both clear"
+    },
+    "items": [
+     {
+      "t": "Each guest is to get breakfast by eight.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "All bikes left in the yard overnight will be locked up at dusk.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Anybody who is lost in the maze must be led out within ten minutes.",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Lost gloves have to be kept for thirty days.",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Every new member is owed a tour of the workshop in the first week.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The stairs are to be swept each evening at six.",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Each singer has a right to see the notes two days before the concert.",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Wet towels must be hung on the line after every swim.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Riders who wait longer than an hour get their three dollars back.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The old people of the village are to be driven to the market every Friday.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Every letter to this office has to be answered within five days.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "c": "taken-for-content",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The cook owes each guest something nice.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Our captain must do right by the youngest players.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The town gardener has to treat the trees well.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Mr. Osei is to look after the visitors in a fitting way.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The night porter owes the sleepers consideration.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Lena has a duty to give the newcomers proper support.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The host must see to it that people feel welcome.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The coach shall be reasonable about late arrivals.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Ms. Roy, who runs the shop, will be generous with broken toys.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The driver has to show respect to those who wait.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "The club leader owes the parents good information.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "b": "taken-for-bearer",
+       "n": "taken-for-complete"
+      }
+     },
+     {
+      "t": "Between noon and one, Mr. Osei has to leave the piano to the children.",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "The cook must tell every guest which dishes contain nuts.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "Whoever borrows the ladder brings it back on the same day.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "The night porter opens the door to any guest who rings.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "Players on the bench may not shout while somebody serves.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "Ms. Roy, who runs the shop, repairs a broken toy free of charge in the first year.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "Each of the four tenants sweeps the stairs one week in four.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "The coach reads out the names of the team on Thursday at five.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "The captain has to give each player at least ten minutes in every game.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "No visitor may take pictures of the children without asking their parents.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     },
+     {
+      "t": "The ferry company pays back the fare if the boat does not sail.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "b": "taken-for-bearer",
+       "c": "taken-for-content"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "charter-for-a-place",
+   "can": "charter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a workshop with one good saw bench, used by six people",
+      "x": "a turn at the bench: the one who works there leaves it after an hour\nclean tools: the last user wipes them"
+     },
+     {
+      "p": "a garden that five families share",
+      "x": "water: whoever fills the barrel leaves half of it\npeace: nobody picks from a bed that is not theirs"
+     },
+     {
+      "p": "a small room where some read and some play chess",
+      "x": "quiet: the players say their moves softly\nlight: whoever sits by the lamp does not switch it off for the others"
+     },
+     {
+      "p": "a boat that three friends bought together",
+      "x": "the day that is yours: the others keep off\na dry boat: the last one out bails and covers it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p}",
+   "ask": "write four rights that people should have there; begin with “Everybody here has a right ...” | turn each one round: “So ... has a duty to ...”; name who and what | mark each: is it enough to keep off, or must somebody do something? | two examples: {x} | find the right whose duty is hardest to pin on anybody; mend it | now test: one evening it goes wrong; does your charter say whom to speak to, and what about?",
+   "watch": [
+    {
+     "see": "a duty falls on the one who has the right",
+     "means": "that is a second rule, not the other end of this one",
+     "next": "ask: who would have done wrong if this right were broken?"
+    },
+    {
+     "see": "everybody owes everything",
+     "means": "what is everybody's job is often nobody's",
+     "next": "give one duty to one person or to a turn plan"
+    },
+    {
+     "see": "a right cannot be turned round",
+     "means": "it may be a freedom (“may sing”) or a wish",
+     "next": "write “has a right that ... does ...” and see whether a name fits"
+    },
+    {
+     "see": "all four hold",
+     "means": "the charter can be used",
+     "next": "add one right for a guest who is there for one day only"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ends-one-quarrel",
+   "can": "quarrel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Ida: “I have a right to practice my trumpet.” Upstairs, Mr. Lau: “I have a right to sleep.” It is nine in the evening.",
+      "x": "Ida's freedom to play has no duty at its other end; Mr. Lau's claim has one: nobody makes loud noise at night. The question is when night begins."
+     },
+     {
+      "q": "Rosa lent Tim her bike “for a while.” After a week she wants it back. Tim: “You said I had a right to use it.”",
+      "x": "Tim had a permission, and it was hers to end. What is open is only how much notice is fair."
+     },
+     {
+      "q": "Two children both say: “The window seat is my right.” Nobody ever made a rule.",
+      "x": "Neither can name somebody who owes it. It is a wish on both sides, and a turn plan would make it a right."
+     },
+     {
+      "q": "Jo paid for a class. The teacher was ill and sent notes instead. Jo: “I had a right to a class.” Teacher: “I did my duty, you got the notes.”",
+      "x": "Both agree that something was owed. They differ about what: an hour of teaching or the knowledge."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the quarrel: {q}",
+   "ask": "write each side as one full sentence: who has a right that who does what? | does each right have a duty at the other end? whose? | mark what the two really differ about: whether there is a right, who owes, what is owed, or which right weighs more | one way to see it: {x} | write one sentence that both could sign | then write what stays open",
+   "watch": [
+    {
+     "see": "you decide at once who is right",
+     "means": "first the quarrel has to be clear",
+     "next": "write both sentences before you judge"
+    },
+    {
+     "see": "both have a full right and they collide",
+     "means": "that can happen; then one has to give way for the moment",
+     "next": "say what is still owed to the side that gives way"
+    },
+    {
+     "see": "“no rights without duties!”",
+     "means": "a person has some rights in any case; what is owed by others is another matter",
+     "next": "cross out every sentence that sounds like a reward"
+    },
+    {
+     "see": "the difference is only about a word",
+     "means": "that is a good find",
+     "next": "agree on the word and look what is left of the quarrel"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "claim, freedom and power": "moral-rights-and-entitlements",
+  "where duties come from; strict duties and duties with leeway": "duties-and-obligations-foundations",
+  "health care, taxes, school policy": "live politics; everyday cases carry the same step"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/rights/"
+ ],
+ "lines": {
+  "g1.i1": "Which sentence says the same from the other side?",
+  "g1.i1.why": "The drill is the same; it is seen from Ben's end.",
+  "g1.i2": "Which sentence says the same from the other side?",
+  "g1.i2.why": "The right asks others to keep off, and no more.",
+  "g1.i3": "Which sentence says the same from the other side?",
+  "g1.i3.why": "Lin paid for two loaves, so two loaves are her claim.",
+  "g1.i4": "Which sentence says the same from the other side?",
+  "g1.i4.why": "A turn is owed, not a win; and a player may pass.",
+  "g1.i5": "Which sentence says the same from the other side?",
+  "g1.i5.why": "What is owed is the warning, not a mountain without rocks.",
+  "g1.i6": "Which sentence says the same from the other side?",
+  "g1.i6.why": "The owner made the contract, so the owner owes the garden.",
+  "g1.i7": "Which sentence says the same from the other side?",
+  "g1.i7.why": "Tariq himself may tell whom he likes. The doctor may not.",
+  "g1.i8": "Which sentence says the same from the other side?",
+  "g1.i8.why": "One solo was promised, so one solo can be claimed.",
+  "g1.i9": "Which sentence says the same from the other side?",
+  "g1.i9.why": "The ticket was sold by the company, and it was for a seat.",
+  "g1.i10": "Which sentence says the same from the other side?",
+  "g1.i10.why": "Letting somebody sleep means keeping off, not doing something.",
+  "g1.i11": "Which sentence says the same from the other side?",
+  "g1.i11.why": "She may speak if she wants. The court may not make her.",
+  "g1.i12": "Which sentence says the same from the other side?",
+  "g1.i12.why": "The club borrowed it, so the club owes it.",
+  "g1.i13": "Which sentence says the same from the other side?",
+  "g1.i13.why": "A no has to be respected. More does not follow from this right.",
+  "g1.i14": "Which sentence says the same from the other side?",
+  "g1.i14.why": "The name is owed. Praise is a gift.",
+  "g1.i15": "Which sentence says the same from the other side?",
+  "g1.i15.why": "Watching is what the lifeguard has taken on.",
+  "g1.i16": "Which sentence says the same from the other side?",
+  "g1.i16.why": "Goats cannot owe anything. Their keeper can.",
+  "g1.i17": "Which sentence says the same from the other side?",
+  "g1.i17.why": "The masks were lent, so they go back.",
+  "g1.i18": "Which sentence says the same from the other side?",
+  "g1.i18.why": "Here each person stands at both ends: each may ask it and each owes it.",
+  "g1.i19": "Which sentence says the same from the other side?",
+  "g1.i19.why": "He agreed to come, so he owes it to her.",
+  "g1.i20": "Which sentence says the same from the other side?",
+  "g1.i20.why": "A safe stop is owed, not a stop of one's own choice.",
+  "g1.i21": "Which sentence says the same from the other side?",
+  "g1.i21.why": "The right is about asking first.",
+  "g1.i22": "Which sentence says the same from the other side?",
+  "g1.i22.why": "The duty is the landlord's, so the claim goes to the landlord.",
+  "g1.i23": "Which sentence says the same from the other side?",
+  "g1.i23.why": "The same rules can lead to different numbers of fouls.",
+  "g1.i24": "Which sentence says the same from the other side?",
+  "g1.i24.why": "Seeing it is one thing. Liking it is another.",
+  "g1.i25": "Which sentence says the same from the other side?",
+  "g1.i25.why": "On the other's day one keeps off. One need not use one's own day.",
+  "g1.i26": "Which sentence says the same from the other side?",
+  "g1.i26.why": "She may move out if she likes. The heirs may not send her away.",
+  "g1.i27": "Which sentence says the same from the other side?",
+  "g1.i27.why": "The owner made the promise, and Jun did what was asked.",
+  "g1.i28": "Which sentence says the same from the other side?",
+  "g1.i28.why": "They may disagree, after the three minutes.",
+  "g1.i29": "Which sentence says the same from the other side?",
+  "g1.i29.why": "A library, too, can hold a right: one book, by Friday.",
+  "g1.i30": "Which sentence says the same from the other side?",
+  "g1.i30.why": "The others' duty to keep off is Ada's right.",
+  "g2.r1": "Breakfast by eight is clear, but nobody is named who has to make it.",
+  "g2.r2": "The job is exact. Whose job is it?",
+  "g2.r3": "One would not know at whose door to knock.",
+  "g2.r4": "Thirty days is exact. Kept by whom?",
+  "g2.r5": "A tour in week one is clear. The guide is not named.",
+  "g2.r6": "Such a sentence hides the person: swept by whom?",
+  "g2.r7": "The time is exact. Nobody is told to hand the notes out.",
+  "g2.r8": "The swimmers, the staff? The notice leaves it open.",
+  "g2.r9": "Three dollars, one hour: exact. Who pays is not said.",
+  "g2.r10": "The trip is fixed, the driver is not.",
+  "g2.r11": "An office is large. Who in it must write?",
+  "g2.r12": "The cook is named. Something nice can be anything.",
+  "g2.r13": "Doing right by them can mean ten different things.",
+  "g2.r14": "The gardener is named. Would one watering a year be enough?",
+  "g2.r15": "Fitting in whose eyes? What does he have to do?",
+  "g2.r16": "It is a good word, but it does not say what he must do or leave.",
+  "g2.r17": "Support may be a map, a talk or a ride.",
+  "g2.r18": "One could always say that it was done, or that it was not.",
+  "g2.r19": "Is ten minutes fine? The rule does not say.",
+  "g2.r20": "A new toy, half the price, a kind word? It stays open.",
+  "g2.r21": "It names the driver. What he must do could be anything.",
+  "g2.r22": "About what, how often, in which way?",
+  "g2.r23": "Who: Mr. Osei. What: leave the piano, noon to one.",
+  "g2.r24": "Who: the cook. What: say where nuts are.",
+  "g2.r25": "Who: the borrower. What: the ladder, the same day.",
+  "g2.r26": "Who: the porter. What: open the door.",
+  "g2.r27": "A duty to leave something is exact too.",
+  "g2.r28": "Who, what and how long are all there.",
+  "g2.r29": "The bearers are the four, and the job is fixed.",
+  "g2.r30": "Who and what are clear, even the hour.",
+  "g2.r31": "Ten minutes can be counted.",
+  "g2.r32": "The bearer is every visitor. What: ask first.",
+  "g2.r33": "Who: the company. What: the fare.",
+  "g2": "A notice says that something is owed. What is still missing before somebody could be held to it?",
+  "g2.b": "who has to do it (the duty bearer)",
+  "g2.c": "what exactly has to be done (the content)",
+  "g2.n": "nothing: who and what are both clear"
+ }
+}

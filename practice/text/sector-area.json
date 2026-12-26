@@ -1,0 +1,165 @@
+{
+ "title": "Sector area",
+ "intro": "You are learning how large a slice of a circle is.",
+ "errors": {
+  "gives-the-square-not-the-side": {
+   "means": "You mixed up a square and its side.",
+   "next": "Ask which length, times itself, gives your number."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "means": "You scaled an area or a volume like a length.",
+   "next": "Count how many lengths are multiplied in the formula."
+  },
+  "thinks-equal-angles-mean-equal-lengths": {
+   "means": "Equal angles give equal parts, but the circles can differ in size.",
+   "next": "Say what part it is, and of which circle."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "forgets-the-inner-part": {
+   "means": "You used only the outer length, but the part begins farther out.",
+   "next": "Take the outer slice minus the inner slice."
+  },
+  "counts-the-hole-too": {
+   "means": "You counted a part that is cut off or covered.",
+   "next": "Sketch it and cross out the part that is not reached."
+  },
+  "mixes-up-degrees-and-length": {
+   "means": "Degrees tell which part of the circle. A length tells how far.",
+   "next": "Ask whether the question means “which part” or “how far”."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "counts-one-part-only": {
+   "means": "You found the whole sector and left the triangle in it.",
+   "next": "Find the triangle too. Then take it away from the sector."
+  }
+ },
+ "tasks": {
+  "how-much-pie": {
+   "title": "How much pie",
+   "about": "This checks that you can work out the area of a sector."
+  },
+  "slice-or-crust": {
+   "title": "Slice or crust",
+   "about": "This checks that you can tell the area of a sector from the length of its arc."
+  },
+  "slices-compared": {
+   "title": "Slices compared",
+   "about": "This checks that you can compare sectors, use them in real places and find slips."
+  },
+  "slice-into-strips": {
+   "title": "A slice into strips",
+   "materials": "paper, a compass or a round plate, a ruler, round-tip scissors, glue",
+   "setup": "Cut out a sector with radius {r} cm and angle {a}: fold a paper circle once for 180°, twice for 90°, and cut along the folds.",
+   "say": "1. Which part of the circle is it? Calculate (angle/360) × πr² with π ≈ 3.14. Check: about {s} square cm.\n2. Fold the sector in half {n} times. Cut along the folds: {m} thin slices.\n3. Lay them side by side, tips up and down in turn. Which shape do you nearly get?\n4. Measure it. Check: about {w} cm long, {r} cm high.\n5. Multiply and compare.\n6. Explain why the area is half of arc × radius.",
+   "watch": [
+    {
+     "see": "If the shape has wavy edges:",
+     "means": "Thinner slices make them flatter, but never quite straight.",
+     "next": "Say what twice as many slices would look like."
+    },
+    {
+     "see": "If you take the whole arc for the length:",
+     "means": "Half of the arcs are at the top and half at the bottom.",
+     "next": "Count the arcs along one edge."
+    },
+    {
+     "see": "If your two numbers differ a little:",
+     "means": "Cutting and gluing are not exact, and the shape is only nearly a rectangle.",
+     "next": "Say which of the two ways is exact."
+    },
+    {
+     "see": "If both ways fit together:",
+     "means": "(angle/360) × πr² is the same as half of the arc times r.",
+     "next": "Show it with letters."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table. Thick folded paper is hard to cut, so open it first. A compass has a sharp point, so close it when you finish."
+  }
+ },
+ "lines": {
+  "sect.i1": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i1.why": "The sector is a quarter of 36π.",
+  "sect.i2": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i2.why": "The sector is a ninth of 81π.",
+  "sect.i3": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i3.why": "The radius is 6, and a third of 36π is 12π.",
+  "sect.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "sect.i4.why": "The whole circle has 6 × 6π = 36π, so r² = 36.",
+  "sect.i5": "How large is its angle? Tap one. Then tap the check mark.",
+  "sect.i5.why": "10π is a tenth of 100π, and a tenth of 360° is 36°.",
+  "sect.i6": "Which slice is larger? Tap one. Then tap the check mark.",
+  "sect.i6.why": "The areas are 25π and 100/3 π, about 78.5 and 104.7 square cm.",
+  "sect.i7": "How do the areas compare? Tap one. Then tap the check mark.",
+  "sect.i7.why": "The area grows with r², so 3 × 3 = 9.",
+  "sect.i8": "How do the arcs compare? Tap one. Then tap the check mark.",
+  "sect.i8.why": "The arc grows like the radius.",
+  "sect.i9": "What happens to its area? Tap one. Then tap the check mark.",
+  "sect.i9.why": "Half the part of a circle that is 4 times as large.",
+  "sect.i10": "How large is the sector? Tap one. Then tap the check mark.",
+  "sect.i10.why": "A sector is half of arc × radius: 8 × 5 ÷ 2 = 20.",
+  "sect.i11": "How large is the sector, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i11.why": "Half of arc × radius gives 6π × 4 ÷ 2 = 12π.",
+  "sect.i12": "Can you find its area? Tap one. Then tap the check mark.",
+  "sect.i12.why": "Long thin slices and short wide ones can have the same arc.",
+  "sect.i13": "How large is the piece between chord and arc? Tap one. Then tap the check mark.",
+  "sect.i13.why": "The sector is 4π and the triangle 8, so about 4.6 is left.",
+  "sect.i14": "How large is the wet lawn, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i14.why": "The wet part is a third of 36π.",
+  "sect.i15": "How large is the wiped area, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i15.why": "108/360 = 0.3, and 0.3 × 2,500π = 750π.",
+  "sect.i16": "How large is the wiped area, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i16.why": "Half of 2,500π minus half of 400π: 1,250π − 200π.",
+  "sect.i17": "What part of a circle can it graze? Tap one. Then tap the check mark.",
+  "sect.i17.why": "The barn takes away 90° of the 360°.",
+  "sect.i18": "How large is its meadow, in terms of π? Tap one. Then tap the check mark.",
+  "sect.i18.why": "Three quarters of 16π make 12π.",
+  "sect.i19": "What is true of the sector? Tap one. Then tap the check mark.",
+  "sect.i19.why": "25% of 360° is 90°. Angle and area are the same part.",
+  "sect.i20": "Which belongs to the slice of a pie, not to its crust? Tap one. Then tap the check mark.",
+  "sect.i20.why": "The slice is an area, so two lengths are multiplied.",
+  "sect.i21": "Who gets more? Tap one. Then tap the check mark.",
+  "sect.i21.why": "225π ÷ 6 = 37.5π, and 400π ÷ 10 = 40π.",
+  "sect.i22": "What part of the circle’s area is it? Tap one. Then tap the check mark.",
+  "sect.i22.why": "The part is 72/360 = 1/5.",
+  "sect.i23": "How large is its angle? Tap one. Then tap the check mark.",
+  "sect.i23.why": "15/40 = 3/8, and 3/8 of 360° is 135°.",
+  "sect.i24": "How much paper is it, in terms of π, if it is a full sector? Tap one. Then tap the check mark.",
+  "sect.i24.why": "The fan is 150/360 of 144π.",
+  "sect.i25": "About how large is the sector? Tap one. Then tap the check mark.",
+  "sect.i25.why": "The sector is half of π × 1², about 1.57.",
+  "sect.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i26.why": "6² is 36, not 12. The sector is 3π.",
+  "sect.i27": "What is true? Tap one. Then tap the check mark.",
+  "sect.i27.why": "2/5 of 100π is 40π.",
+  "sect.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i28.why": "The circle part is 1/20, and 1/20 of 360° is 18°.",
+  "sect.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sect.i29.why": "Half of 28 is still missing, so the area is 14.",
+  "sect.i30": "How large is it? Tap one. Then tap the check mark.",
+  "sect.i30.why": "Half of arc × radius: r × r ÷ 2.",
+  "sect.i31": "Choose one. Tap one. Then tap the check mark.",
+  "sect.i31.why": "Its straight edge is made of two radii that lie in one line."
+ }
+}

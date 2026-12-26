@@ -20,61 +20,76 @@ status: validated
 # Relations and Functions
 
 ## Core Idea
-A relation is any set of input-output pairs. A function is a relation in which every input is paired with exactly one output. The same output may appear for several inputs, but one input may never lead to two different outputs. On a graph, a relation is a function exactly when no vertical line crosses the graph more than once. This definition underlies every function studied in algebra and calculus.
+A relation is any set of pairs (input, output). It is a function when every input has exactly one output. One output may belong to several inputs: with f(x) = x², both 2 and −2 lead to 4. One input with two outputs breaks it. On a graph, y is a function of x when no upright line meets it more than once. School calls this the vertical line test. Vertical means upright, and horizontal means level.
 
 ## How It's Best Learned
-Show the same relation four ways: as a list of ordered pairs, a table, a mapping diagram with arrows, and a graph. Have students test each one by asking whether any input has two arrows leaving it. Use everyday examples (each student has one birthday, but a birthday can belong to many students) before abstract ones, and include non-examples such as the circle x² + y² = 25.
+1. Write six words, and beside each its number of letters. Draw arrows from word to number.
+2. Ask whether any word has two arrows. None has, so it is a function.
+3. Turn it around, from a number to a word. Now one input may have many arrows.
+4. Test (1, 4), (2, 4). Then test (4, 1), (4, 2).
+5. Draw y = x² with x from −3 to 3. Hold a pencil upright and move it across. It meets the curve once each time.
+6. Do the same with a circle. Inside it, the pencil meets the circle twice.
+7. Take one of your lists. Write its domain, which is all the inputs, and its range, which is all the outputs.
+
+If you are stuck, look only at the inputs and count the arrows that leave each one.
 
 ## Common Misconceptions
-- A function cannot repeat an output. (Repeated outputs are allowed; f(x) = x² gives 4 for both x = 2 and x = -2 and is still a function.)
-- Every equation in x and y describes y as a function of x. (The equation x = y² pairs x = 4 with both y = 2 and y = -2, so y is not a function of x.)
-- The vertical line test works by checking horizontal lines. (Horizontal lines test whether outputs repeat, which is a different question; only vertical lines check for one input with two outputs.)
-- A function must be given by a formula. (A table, a list of pairs or a graph can define a function as long as each input has one output.)
+- “An output may not come twice.” It may: 2 and −2 both give 4 in y = x².
+- “Every equation makes y a function of x.” In y² = x the input 4 leads to 2 and −2.
+- “I test with a level line.” Use an upright line, because it holds one input.
+- “A function needs a formula.” A table, a list or a graph is enough.
+- “f(4) is f times 4.” It is the output for the input 4.
+- “If one way is a function, so is the way back.” Word to length is one, but length to word is not.
 
 ## Questions
 
 ```yaml
-- question: "Which relation is a function?"
+- question: "Which set of pairs is not a function from the first number to the second?"
   type: multiple-choice
-  options:
-    - "{(1, 2), (1, 3), (2, 4)}"
-    - "{(1, 5), (2, 5), (3, 5)}"
-    - "{(0, 0), (4, 2), (4, -2)}"
-    - "{(3, 1), (3, 1), (3, 2)}"
+  options: ["(1, 3), (2, 3), (4, 5)", "(3, 1), (3, 2), (5, 4)", "(1, 1), (2, 2), (3, 3)", "(7, 0), (8, 0), (9, 0)"]
   answer: 1
-  explanation: "In {(1, 5), (2, 5), (3, 5)} each input 1, 2, 3 has exactly one output. All outputs being 5 is allowed. The other options each pair one input with two different outputs: 1 with 2 and 3, 4 with 2 and -2, and 3 with 1 and 2."
+  explanation: "The input 3 leads to 1 and to 2. A repeated output, as with 3 or 0, is allowed."
 
-- question: "A relation in which two different inputs have the same output cannot be a function."
+- question: "If two inputs lead to the same output, the relation is not a function."
   type: true-false
   answer: false
-  explanation: "The definition restricts inputs, not outputs. Each input must have exactly one output, but different inputs may share an output. For example, every input of f(x) = 7 has output 7."
+  explanation: "y = x² gives 9 for 3 and for −3, and it is a function. Only one input with two outputs breaks the rule."
 
-- question: "Does the graph of the circle x² + y² = 25 represent y as a function of x? Explain using the vertical line test."
+- question: "Why does a test with an upright line show whether a graph is a function?"
   type: short-answer
-  answer: "No. The vertical line x = 3 meets the circle at (3, 4) and (3, -4), so the input 3 has two outputs."
-  explanation: "A vertical line that crosses a graph twice shows one x-value paired with two y-values. Most vertical lines through the interior of this circle cross it twice, so the circle fails the test."
+  answer: "All points on an upright line have the same x, so it holds one input. If it meets the graph twice, this input has two outputs."
+  explanation: "A circle is met twice by any upright line that passes through its inside. The curve y = x² is met once by every upright line."
 
-- question: "A table lists inputs 1, 2, 3, 2 with outputs 4, 6, 8, 6. Is this a function?"
+- question: "From a person to the day of birth is a function. What about the way back, from a day to a person?"
   type: multiple-choice
-  options:
-    - "No, because the input 2 appears twice"
-    - "Yes, because the input 2 is paired with the same output both times"
-    - "No, because the output 6 appears twice"
-    - "Yes, because there are four inputs and four outputs"
-  answer: 1
-  explanation: "A repeated row such as (2, 6) listed twice is the same pair, so 2 still has only one output. The relation would fail only if 2 were paired with two different outputs."
+  options: ["It is not a function, since many people share a birthday.", "It is a function, since every person has a birthday.", "It is a function, since the way back always is one.", "It is not a function, since days are not numbers at all."]
+  answer: 0
+  explanation: "One day as the input leads to many people. Inputs do not need to be numbers."
 ```
 
 ## Explainer
 
-In earlier work you built tables from rules like "multiply by 3 and add 1." Each input produced one output. That property has a name, and it is the central idea of algebra from here on.
+Think of a machine. One thing goes in, and one thing comes out. The same input always gives the same output. A machine like this is a function.
 
-Start with the broader idea of a relation, which is simply a collection of input-output pairs. The pairs might come from a rule, a table, a graph or real life. The set {(1, 3), (2, 5), (2, 7)} is a relation. So is the pairing of each person in a room with the people they have met.
+What goes in is the input, and what comes out is the output. A relation is any set of such pairs. You can show one relation in four ways: as pairs, as a table, with arrows or as a graph. They are four pictures of one thing.
 
-A function is a relation with one restriction: each input is paired with exactly one output. The relation above fails, because the input 2 goes to both 5 and 7. The relation {(1, 3), (2, 5), (4, 5)} passes. The output 5 appears twice, but that is fine, since the rule concerns inputs only. A helpful picture is a vending machine: pressing one button should always give the same snack, but two different buttons may give the same snack.
+A relation is a function when every input has exactly one output. Two inputs may share one output. One input with two outputs is not allowed.
 
-A mapping diagram makes the test visual. List inputs in one oval and outputs in another, and draw an arrow from each input to its output. The relation is a function if no input has more than one arrow leaving it.
+Here is a full example. Is y a function of x in this table?
+x: 1, 2, 3, 2
+y: 5, 6, 5, 9
 
-Graphs give a quick test as well. Each point on a graph is an (x, y) pair with x as the input. If some vertical line crosses the graph twice, then one x-value has two y-values, and the graph is not a function. This is the vertical line test. Every non-vertical line passes it, and so does the parabola y = x². A circle such as x² + y² = 25 fails, since the line x = 3 hits both (3, 4) and (3, -4).
+First list the inputs: 1, 2, 3, 2.
+The 2 comes twice. Its outputs are 6 and 9.
+So one input has two outputs, and this is not a function.
+The 5 comes twice as an output, which does no harm.
 
-Why care? When a relation is a function, you can name it, such as f, and write f(x) for the single output that x produces. Without the one-output rule, f(2) would be ambiguous. The set of allowed inputs is called the domain and the set of outputs produced is called the range. Linear, quadratic and exponential functions are all special cases of this one definition.
+You can check this with arrows. Two arrows leave the 2. You can also mark the points. The upright line at x = 2 meets both (2, 6) and (2, 9).
+
+For any graph, hold a pencil upright and move it across. If it ever meets the graph twice at once, y is not a function of x. So y = x² is a function, but y² = x is not one.
+
+You will often see f(x). Here f is the name of the machine and x is its input. It does not mean f times x. With f(x) = 2x + 1, you get f(3) = 2 · 3 + 1 = 7.
+
+Some rules have two bars, as in |x − 1|. The bars give the distance from 0. So |−4| is 4, and |4| is 4 too.
+
+Two more words are useful. The domain is everything that goes in. The range is everything that really comes out. In the table above, the domain is 1, 2 and 3. The range is 5, 6 and 9.

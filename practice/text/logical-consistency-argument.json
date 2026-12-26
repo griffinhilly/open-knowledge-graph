@@ -1,0 +1,195 @@
+{
+ "title": "Keeping a text consistent",
+ "intro": "You are learning to check that the sentences of a text can all be true together. You also check that each one does its own work.",
+ "errors": {
+  "fit-as-c": {
+   "means": "Two parts that speak of opposite things can look like a clash.",
+   "next": "Ask whether both could be true, at different times or of different people."
+  },
+  "fit-as-r": {
+   "means": "The same subject comes twice, so you saw a circle.",
+   "next": "Check whether the reason brings anything new that one could test."
+  },
+  "fit-as-w": {
+   "means": "A word that comes twice can draw the blame.",
+   "next": "Put another word in its place both times. Does it still fit?"
+  },
+  "fit-as-o": {
+   "means": "A text can read smoothly and still have a fault.",
+   "next": "Read it again, only for the word that comes twice and for the reason."
+  },
+  "only-different": {
+   "means": "These two pull in different directions, but both can be true.",
+   "next": "Think of a day on which both are true. Is there one?"
+  },
+  "one-is-innocent": {
+   "means": "One sentence of your pair is part of the clash, and the other is not.",
+   "next": "Hold the sentence you are sure of against each of the others."
+  }
+ },
+ "tasks": {
+  "do-the-parts-fit": {
+   "title": "Do the parts fit?",
+   "about": "This checks that you can find a clash, a circle or a word that changes its meaning."
+  },
+  "which-two-cannot-both-be-true": {
+   "title": "Which two clash?",
+   "about": "This checks that you can find the two sentences that cannot both be true."
+  },
+  "mend-the-clash": {
+   "title": "Mend the clash",
+   "materials": "paper and pencil",
+   "setup": "A made-up text with two faults:\n“{x}”",
+   "say": "Number the sentences.\nHold each one against each of the others. Can both be true? Mark the two that clash.\nUnderline the claim and draw a line to its reason. Does the reason bring something new? Compare:\n{f}.\nMend the clash: say when, who or how much, or cut one sentence.\nMend the circle. Give a reason that somebody could accept who does not believe the claim yet.\nWrite the whole text anew.\nCheck three marks:\nEvery pair can be true together.\nThe reason can be checked.\nThe claim is still the one you started with.",
+   "watch": [
+    {
+     "see": "If you cut both sentences of the clash.",
+     "means": "One of them may be right.",
+     "next": "Ask which of the two you can show."
+    },
+    {
+     "see": "If your new reason says the claim again.",
+     "means": "Circles come back easily in new words.",
+     "next": "Say claim, “because” and reason aloud. Does a doubter learn anything?"
+    },
+    {
+     "see": "If you found a third fault.",
+     "means": "Some texts hold more than you expect.",
+     "next": "Check whether both sentences can be true, and mend it if not."
+    },
+    {
+     "see": "If it is not clear which sentence the writer meant.",
+     "means": "That is what a clash does to a reader.",
+     "next": "Decide, and make it clear."
+    }
+   ]
+  },
+  "a-list-of-your-own-claims": {
+   "title": "Your own claims",
+   "materials": "{t}, paper and pencil",
+   "setup": "Take {t}.",
+   "say": "Write each claim in it as a numbered line of six words or fewer.\nGo through the pairs: 1 and 2, 1 and 3, and so on. Put a dot where you hesitate.\nLook at each dot. Is it a clash, or another time, person or meaning?\nMark each word that comes back. Does it mean the same each time?\nMark each “because.” Does something new come after it?\nMend one spot in the text.\nCheck two marks:\nEvery dot has an answer.\nA stranger who reads only the numbered lines would not be confused.",
+   "watch": [
+    {
+     "see": "If there are no dots.",
+     "means": "Short texts often fit.",
+     "next": "Read the first and the last line together, where clashes like to hide."
+    },
+    {
+     "see": "If your opinion changed while you were writing.",
+     "means": "That is a common reason for a clash.",
+     "next": "Choose the later one and go back to the beginning."
+    },
+    {
+     "see": "If two lines say the same.",
+     "means": "That is no clash, but one may be too many.",
+     "next": "Keep the better one."
+    },
+    {
+     "see": "If a word has two meanings on purpose.",
+     "means": "In a joke or a poem that can be right.",
+     "next": "In an argument, choose another word."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit": "Do the parts of this text fit together? Tap one. Then tap the check mark.",
+  "fit.c": "if one of them is true, the other must be false",
+  "fit.r": "whoever doubts the claim must doubt the reason as well, for they say the same",
+  "fit.w": "one word is used in two senses, and the step hangs on it",
+  "fit.o": "all parts can be true together, and the reason is new",
+  "fit.c1": "Nobody and one person: not both.",
+  "fit.r1": "“No other is as short” is what “shortest” means.",
+  "fit.w1": "First a group of words, then a punishment.",
+  "fit.o1": "Morning and noon are different times.",
+  "fit.c2": "Whoever was there last year has been there.",
+  "fit.r2": "Not lying and telling the truth are the same claim twice.",
+  "fit.w2": "A house for money, then the edge of a river.",
+  "fit.o2": "“Most” leaves room for one that burns.",
+  "fit.c3": "If Leo is younger, not all of them are older.",
+  "fit.r3": "Popular means liked by many.",
+  "fit.w3": "First “no thing,” then “having no food.”",
+  "fit.o3": "The first is a reported view, and the writer does not share it.",
+  "fit.c4": "A team that won is a winner.",
+  "fit.r4": "The rule is given as the reason for itself.",
+  "fit.w4": "Light in weight, then light in color.",
+  "fit.o4": "The second sentence says how it came to four.",
+  "fit.c5": "If it was open on Sunday, it was not always locked.",
+  "fit.r5": "Many hours asleep is the same as sleeping a lot.",
+  "fit.w5": "End as an aim, then end as the last part.",
+  "fit.o5": "One can like a plan and still change a part of it.",
+  "fit.c6": "If there was one before, this is not the first.",
+  "fit.r6": "“Not dangerous” only says “safe” again.",
+  "fit.w6": "Cold as unkind, then cold to the touch.",
+  "fit.o6": "Two people can taste differently.",
+  "fit.c7": "Monday is a day of the week.",
+  "fit.r7": "It is the same claim, turned round.",
+  "fit.w7": "A king or queen, then a thing for measuring.",
+  "fit.o7": "One can start slowly and still win.",
+  "fit.c8": "The longest ever cannot be short.",
+  "fit.r8": "Needing more and having too little are one thing.",
+  "fit.w8": "A right one has, then an answer that is correct.",
+  "fit.o8": "The rule names its own exception.",
+  "pair.i1": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i1.why": "A wheel that broke must have been there.",
+  "pair.i2": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i2.why": "An only child has no brother.",
+  "pair.i3": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i3.why": "Before dawn and at noon are two times for one start.",
+  "pair.i4": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i4.why": "An oak is a tree.",
+  "pair.i5": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i5.why": "It cannot take an hour and be ready in ten minutes.",
+  "pair.i6": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i6.why": "His old teacher knew him.",
+  "pair.i7": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i7.why": "Without stairs there are no steps to count. That one sees far from the top says nothing about stairs.",
+  "pair.i8": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i8.why": "“May 3, 1911” is a date.",
+  "pair.i9": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i9.why": "On the roof of the school she is not in the barn.",
+  "pair.i10": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i10.why": "If all face north, there is no west window.",
+  "pair.i11": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i11.why": "In a silent film one hears no barking.",
+  "pair.i12": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i12.why": "Brothers are not only children.",
+  "pair.i13": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i13.why": "One cannot translate it alone without knowing the language. Paris can be visited without it.",
+  "pair.i14": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i14.why": "The first stone comes before the end of building. A finished bridge can open later.",
+  "pair.i15": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i15.why": "To put the ring in, one had to open it.",
+  "pair.i16": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i16.why": "“The black one” is a black cat.",
+  "pair.i17": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i17.why": "Half a fee is still a fee.",
+  "pair.i18": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i18.why": "If Una alone tells it, the horse does not. In a story, a horse that cannot speak may still tell.",
+  "pair.i19": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i19.why": "Once a month and daily are two orders.",
+  "pair.i20": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i20.why": "If both are left-handed, Tom is, too.",
+  "pair.i21": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i21.why": "One shop has no rival in the village.",
+  "pair.i22": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i22.why": "If Ruth did it, somebody can.",
+  "pair.i23": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i23.why": "Without words, there is no word to get wrong.",
+  "pair.i24": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i24.why": "He cannot be both older and younger.",
+  "pair.i25": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i25.why": "One missing rung means that not all are there.",
+  "pair.i26": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i26.why": "A room we could not look into, we have not seen.",
+  "pair.i27": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i27.why": "One and the same coin was not made in two cities.",
+  "pair.i28": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i28.why": "If it is always sold out by nine, there is none at eleven.",
+  "pair.i29": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i29.why": "Roast beef is meat, and it was a Sunday.",
+  "pair.i30": "Which two sentences cannot both be true? Tap one. Then tap the check mark.",
+  "pair.i30.why": "A bird that flies to Africa can fly."
+ }
+}

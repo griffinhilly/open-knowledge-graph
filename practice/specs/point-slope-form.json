@@ -1,0 +1,557 @@
+{
+ "topic": "point-slope-form",
+ "learner": "self",
+ "understand": {
+  "from": "it is the slope formula with both sides multiplied by x − x₁",
+  "needs": "one point (x₁, y₁) and the slope m: y − y₁ = m(x − x₁)",
+  "signs": "taking away a negative number gives plus: x − (−3) = x + 3",
+  "any": "any point of the line may be used; simplified, all give the same y = mx + b",
+  "read": "from y + 2 = 5(x − 1) you read the point (1, −2) and the slope 5"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "writes the equation from a slope and a point"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "writes the equation from two points"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads and writes the form with all its signs, uses it in stories and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "writes a line from each of its two points and shows why both agree"
+  }
+ },
+ "errors": {
+  "copies-the-sign": {
+   "looks": "copies the sign of the point into the formula",
+   "suggests": "the formula takes the number away: x − (−3) is x + 3",
+   "next": "write x − ( ) first, then put the number in"
+  },
+  "reads-the-sign-as-it-stands": {
+   "looks": "reads the point with the signs that stand there",
+   "suggests": "x + 2 means x − (−2), so the point has −2",
+   "next": "which x makes the parentheses 0?"
+  },
+  "thinks-only-the-first-point-works": {
+   "looks": "thinks the two points give different lines",
+   "suggests": "both lie on the same line",
+   "next": "simplify both equations"
+  },
+  "swaps-the-places-of-x-and-y": {
+   "looks": "puts x₁ beside y and y₁ beside x",
+   "suggests": "y goes with y, x with x",
+   "next": "write x and y over the numbers of the point"
+  },
+  "takes-the-slope-as-a-y": {
+   "looks": "reads the slope as the y of the point",
+   "suggests": "the point stands in the two differences",
+   "next": "which y goes with parentheses that are 0?"
+  },
+  "mixes-the-order-of-the-points": {
+   "looks": "subtracts in one order above and in the other order below",
+   "suggests": "only one of the two signs is turned",
+   "next": "write the second point first in both subtractions"
+  },
+  "forgets-to-take-the-difference": {
+   "looks": "counts the change from 0, not from the known point",
+   "suggests": "only the part after the known point is new",
+   "next": "how far is it from the known x to the new one?"
+  },
+  "counts-one-step-only": {
+   "looks": "adds the change once only",
+   "suggests": "it comes with every single step",
+   "next": "count the steps from the known point"
+  },
+  "mixes-up-zero-and-no-slope": {
+   "looks": "mixes up slope 0 and no slope",
+   "suggests": "a rise of 0 gives 0; a run of 0 cannot be divided by",
+   "next": "ask which is 0, the rise or the run"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slope-and-one-point",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "pointSlope"
+    ]
+   }
+  },
+  {
+   "id": "two-points-and-no-slope",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "points"
+    ]
+   }
+  },
+  {
+   "id": "mind-the-minus",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ptsl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "slope 4, point (2, 7)",
+      "a": "y − 7 = 4(x − 2)",
+      "no": {
+       "y − 2 = 4(x − 7)": "swaps-the-places-of-x-and-y",
+       "y + 7 = 4(x + 2)": "copies-the-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "slope 2, point (−3, 4)",
+      "a": "y − 4 = 2(x + 3)",
+      "no": {
+       "y − 4 = 2(x − 3)": "copies-the-sign",
+       "y + 3 = 2(x − 4)": "swaps-the-places-of-x-and-y"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "slope −5, point (1, −6)",
+      "a": "y + 6 = −5(x − 1)",
+      "no": {
+       "y − 6 = −5(x − 1)": "copies-the-sign",
+       "y + 6 = 5(x − 1)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "slope 1/2, point (0, −3)",
+      "a": "y + 3 = (1/2)x",
+      "no": {
+       "y − 3 = (1/2)x": "copies-the-sign",
+       "y = (1/2)(x + 3)": "swaps-the-places-of-x-and-y"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y − 3 = 4(x + 2)",
+      "a": "(−2, 3)",
+      "no": {
+       "(2, 3)": "reads-the-sign-as-it-stands",
+       "(3, −2)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y + 1 = −(x − 8)",
+      "a": "(8, −1)",
+      "no": {
+       "(−8, 1)": "reads-the-sign-as-it-stands",
+       "(8, 1)": "reads-the-sign-as-it-stands"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y + 1 = −(x − 8)",
+      "a": "−1",
+      "no": {
+       "1": "loses-the-minus",
+       "−8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = 3(x − 5)",
+      "a": "(5, 0)",
+      "no": {
+       "(−5, 0)": "reads-the-sign-as-it-stands",
+       "(5, 3)": "takes-the-slope-as-a-y"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y − 7 = 3(x − 2)",
+      "a": "y = 3x + 1",
+      "no": {
+       "y = 3x + 5": "multiplies-one-part-only",
+       "y = 3x + 13": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y + 4 = −2(x + 1)",
+      "a": "y = −2x − 6",
+      "no": {
+       "y = −2x + 2": "does-the-same-instead-of-the-opposite",
+       "y = −2x − 3": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line has slope 3 and goes through (2, 7).",
+      "a": "at 1",
+      "no": {
+       "at 7": "takes-the-point-as-the-intercept",
+       "at 13": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A line has slope −4 and goes through (3, 5).",
+      "a": "1",
+      "no": {
+       "9": "loses-the-minus",
+       "−11": "forgets-to-take-the-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A line goes through (1, 4) and (3, 10).\nFay uses (1, 4). Cal uses (3, 10).",
+      "a": "the same equation",
+      "no": {
+       "two parallel lines": "thinks-only-the-first-point-works",
+       "only Fay gets the right line": "thinks-only-the-first-point-works"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A line goes through (1, 4) and (3, 10).",
+      "a": "y − 3 = 3(x − 10)",
+      "no": {
+       "y − 4 = 3(x − 1)": "does-not-test-the-claim",
+       "y − 10 = 3(x − 3)": "thinks-only-the-first-point-works"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A line goes through (−2, 9) and (4, −3).",
+      "a": "the slope: −12/6",
+      "no": {
+       "the y-intercept: 9": "takes-the-point-as-the-intercept",
+       "the slope: 6/2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "m = (y − y₁) / (x − x₁)",
+      "a": "multiplying both sides by x − x₁",
+      "no": {
+       "dividing both sides by x − x₁": "divides-instead-of-multiplying",
+       "adding x₁ to both sides": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Jo knows only that a line has slope 6.",
+      "a": "any one point of the line",
+      "no": {
+       "the point where x is 0, no other": "thinks-only-the-first-point-works",
+       "nothing else": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Jo knows only that a line goes through (4, 1).",
+      "a": "its slope or a second point",
+      "no": {
+       "nothing else": "does-not-test-the-claim",
+       "only its length": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "After 3 hours a drain has let out 40 gallons. It lets out 12 gallons an hour.",
+      "a": "y − 40 = 12(x − 3)",
+      "no": {
+       "y − 3 = 12(x − 40)": "swaps-the-places-of-x-and-y",
+       "y = 12x + 40": "takes-the-point-as-the-intercept"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A candle is 14 cm tall after 2 hours of burning. It loses 1.5 cm an hour.",
+      "a": "17 cm",
+      "no": {
+       "14 cm": "takes-the-point-as-the-intercept",
+       "11 cm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A taxi ride of 5 miles costs 19 dollars. Each further mile costs 3 dollars.",
+      "a": "28 dollars",
+      "no": {
+       "43 dollars": "forgets-to-take-the-difference",
+       "22 dollars": "counts-one-step-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: slope 2, point (−1, 5)\nLine 2: y − 5 = 2(x − 1)\nLine 3: y = 2x + 3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: y − 6 = −3(x − 4)\nLine 2: y − 6 = −3x − 12\nLine 3: y = −3x − 6",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: y + 2 = 5(x − 1)\nLine 2: y + 2 = 5x − 5\nLine 3: y = 5x − 3",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: slope 1/3, point (6, 1)\nLine 2: y − 1 = (1/3)(x − 6)\nLine 3: y = (1/3)x − 1",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "y − 2 = 4(x − 5) and y − 6 = 4(x − 6)",
+      "a": "the same line",
+      "no": {
+       "two parallel lines": "thinks-only-the-first-point-works",
+       "two lines that cross": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "y − 2 = 4(x − 5) and y − 3 = 4(x − 5)",
+      "a": "two parallel lines",
+      "no": {
+       "the same line": "does-not-test-the-claim",
+       "two lines that cross": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "y − 1 = 0 · (x − 9)",
+      "a": "level, through (9, 1)",
+      "no": {
+       "upright, through (9, 1)": "mixes-up-zero-and-no-slope",
+       "level, through (1, 9)": "swaps-the-places-of-x-and-y"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A line goes through (4, 2) and (4, 9).",
+      "a": "No, it has no slope.",
+      "no": {
+       "Yes, with slope 0.": "mixes-up-zero-and-no-slope",
+       "Yes, with slope 7.": "gives-the-rise-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y − k = 2(x − 3) goes through (5, 10).",
+      "a": "6",
+      "no": {
+       "10": "takes-the-point-as-the-intercept",
+       "14": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-points-one-line",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(1, 5)",
+      "b": "(4, 11)",
+      "m": "2",
+      "e": "y = 2x + 3"
+     },
+     {
+      "a": "(−2, 7)",
+      "b": "(1, −2)",
+      "m": "−3",
+      "e": "y = −3x + 1"
+     },
+     {
+      "a": "(−4, −1)",
+      "b": "(2, 2)",
+      "m": "1/2",
+      "e": "y = (1/2)x + 1"
+     },
+     {
+      "a": "(−3, 4)",
+      "b": "(2, −1)",
+      "m": "−1",
+      "e": "y = −x + 1"
+     },
+     {
+      "a": "(−1, −6)",
+      "b": "(2, 6)",
+      "m": "4",
+      "e": "y = 4x − 2"
+     }
+    ]
+   },
+   "materials": "paper, squared paper, a pencil",
+   "setup": "the line goes through A = {a} and B = {b}",
+   "ask": "work out the slope: it should be {m} | write the point-slope form with A, then with B: they look different | bring both to y = mx + b: both should be {e} | check: put the x of A in, then the x of B; do you get their y? | find a third point with a whole x and write the point-slope form with it too | explain in two sentences why every point of the line gives the same equation in the end",
+   "watch": [
+    {
+     "see": "the two results differ in the last number",
+     "means": "a sign may have slipped",
+     "next": "write x − ( ) and put the number in with its own sign"
+    },
+    {
+     "see": "the slopes differ",
+     "means": "the points were taken in mixed order",
+     "next": "take B minus A above and below"
+    },
+    {
+     "see": "a check fails for one point only",
+     "means": "the equation was built on the other point with a wrong slope",
+     "next": "work out the slope once more"
+    },
+    {
+     "see": "all agree",
+     "means": "the form does not care which point you use",
+     "next": "which of the two points made the work easier, and why?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks that ask for the form itself, y − y₁ = m(x − x₁)": "no generator; the typed tasks ask for y = mx + b",
+  "choosing the form that fits what is given": "writing-linear-equations"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-6-find-the-equation-of-a-line"
+ ],
+ "lines": {
+  "ptsl.i1": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i1.why": "y₁ = 7 goes with y, x₁ = 2 goes with x.",
+  "ptsl.i2": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i2.why": "x − (−3) is x + 3.",
+  "ptsl.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i3.why": "y − (−6) is y + 6. The slope keeps its own sign.",
+  "ptsl.i4": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i4.why": "x − 0 is just x.",
+  "ptsl.i5": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i5.why": "At x = −2 the parentheses are 0, and then y is 3.",
+  "ptsl.i6": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i6.why": "Both sides are 0 at x = 8 and y = −1.",
+  "ptsl.i7": "What is the slope? Tap one. Then tap the check mark.",
+  "ptsl.i7.why": "A bare minus before the parentheses is −1.",
+  "ptsl.i8": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i8.why": "It is y − 0 = 3(x − 5).",
+  "ptsl.i9": "What is it in the form y = mx + b? Tap one. Then tap the check mark.",
+  "ptsl.i9.why": "y − 7 = 3x − 6, then add 7.",
+  "ptsl.i10": "What is it in the form y = mx + b? Tap one. Then tap the check mark.",
+  "ptsl.i10.why": "y + 4 = −2x − 2, then take 4 away.",
+  "ptsl.i11": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "ptsl.i11.why": "Go 2 back: 7 − 3 · 2 = 1.",
+  "ptsl.i12": "What is y at x = 4? Tap one. Then tap the check mark.",
+  "ptsl.i12.why": "One step to the right, 4 down.",
+  "ptsl.i13": "What do they get when they simplify? Tap one. Then tap the check mark.",
+  "ptsl.i13.why": "Both get y = 3x + 1.",
+  "ptsl.i14": "Which equation does not belong to it? Tap one. Then tap the check mark.",
+  "ptsl.i14.why": "It uses the point (10, 3), with the numbers swapped.",
+  "ptsl.i15": "What comes first? Tap one. Then tap the check mark.",
+  "ptsl.i15.why": "The form needs a slope: (−3 − 9) / (4 − (−2)) = −2.",
+  "ptsl.i16": "What turns this into the point-slope form? Tap one. Then tap the check mark.",
+  "ptsl.i16.why": "It gives m(x − x₁) = y − y₁.",
+  "ptsl.i17": "What else is needed for its equation? Tap one. Then tap the check mark.",
+  "ptsl.i17.why": "Many parallel lines have slope 6. One point picks one of them.",
+  "ptsl.i18": "What else is needed for its equation? Tap one. Then tap the check mark.",
+  "ptsl.i18.why": "Many lines go through one point.",
+  "ptsl.i19": "Which equation gives the gallons y after x hours? Tap one. Then tap the check mark.",
+  "ptsl.i19.why": "The known point is (3, 40), the slope is 12.",
+  "ptsl.i20": "How tall was it at the start? Tap one. Then tap the check mark.",
+  "ptsl.i20.why": "Two hours earlier it had 2 · 1.5 = 3 cm more.",
+  "ptsl.i21": "What does a ride of 8 miles cost? Tap one. Then tap the check mark.",
+  "ptsl.i21.why": "3 miles more: 19 + 3 · 3.",
+  "ptsl.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i22.why": "x − (−1) is x + 1. The line is y = 2x + 7.",
+  "ptsl.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i23.why": "−3 · (−4) = +12. The line is y = −3x + 18.",
+  "ptsl.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i24.why": "Take 2 away on both sides: −5 − 2 = −7.",
+  "ptsl.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i25.why": "1/3 of 6 is 2, and 1 − 2 = −1. At x = 6 it gives 1.",
+  "ptsl.i26": "What do these two equations show? Tap one. Then tap the check mark.",
+  "ptsl.i26.why": "Both simplify to y = 4x − 18. The points are one step apart.",
+  "ptsl.i27": "What do these two equations show? Tap one. Then tap the check mark.",
+  "ptsl.i27.why": "The slope is the same, but at x = 5 one has y = 2 and the other y = 3.",
+  "ptsl.i28": "What line is this? Tap one. Then tap the check mark.",
+  "ptsl.i28.why": "With slope 0 it is just y = 1.",
+  "ptsl.i29": "Can it be written in point-slope form? Tap one. Then tap the check mark.",
+  "ptsl.i29.why": "The run is 0. The line is x = 4.",
+  "ptsl.i30": "What is k? Tap one. Then tap the check mark.",
+  "ptsl.i30.why": "2 · (5 − 3) = 4, so 10 − k = 4."
+ }
+}

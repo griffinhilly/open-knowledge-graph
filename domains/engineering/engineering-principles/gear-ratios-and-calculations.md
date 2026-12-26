@@ -25,44 +25,73 @@ status: validated
 # Gear Ratios and Calculations
 
 ## Core Idea
-A gear ratio describes the relationship between two meshing gears based on their number of teeth. If a driving gear with 20 teeth meshes with a driven gear with 40 teeth, the gear ratio is 40/20 = 2:1. The driven gear rotates at half the speed of the driving gear but with twice the torque. Gear ratios allow engineers to trade speed for torque or vice versa: a low gear ratio (large driving gear, small driven gear) increases speed at the expense of torque, while a high gear ratio (small driving gear, large driven gear) increases torque at the expense of speed. The product of speed and torque -- the power transmitted -- remains approximately constant.
+Two gears that mesh pass on turning, tooth by tooth. The gear ratio is the teeth of the driven gear divided by the teeth of the driving gear. A ratio of 3 means a third of the speed and three times the turning force, called torque. A ratio below 1 gives more speed and less torque. Gears trade one for the other, and they make no power.
 
 ## How It's Best Learned
-Use physical or simulated gears and count teeth. Rotate the driving gear one full turn and count how many turns the driven gear makes. Calculate the ratio from tooth counts and verify it matches the rotation count. Connect to bicycle gears: low gear (small front, large rear) = easy pedaling, slow speed; high gear (large front, small rear) = hard pedaling, fast speed.
+1. Draw a small circle with 10 marks on its rim and a large one with 30.
+
+2. Write “drives” into the small one.
+
+3. Work out the ratio: 30 ÷ 10 = 3.
+
+4. The small gear turns 6 times, so 60 teeth have passed. How often did the large one turn? 60 ÷ 30 = 2.
+
+5. Draw arrows: the two turn opposite ways.
+
+6. Swap the roles, so the large one drives. What is the ratio now, and what happens to speed and torque?
+
+7. Add a gear with 20 teeth between them and work it out again. It changes the way, not the ratio.
+
+If you are stuck, count the teeth that pass. It is the same number on both gears. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- A larger gear always spins faster. (A larger gear has more teeth and spins slower when driven by a smaller gear. Size and speed are inversely related in meshing gears.)
-- Gear ratios create free energy by increasing torque. (When torque increases, speed decreases proportionally. The total power -- torque times speed -- stays approximately the same. Gears redirect energy, not create it.)
-- The gear ratio depends on the physical size of the gears. (It depends on the number of teeth, which correlates with size for gears of the same pitch, but the tooth count is what determines the exact ratio.)
-- You need exactly two gears to create a gear ratio. (Compound gear trains use multiple pairs of gears to achieve very large or very small ratios. Each pair multiplies the overall ratio.)
+- “The bigger gear turns faster.” It needs more teeth to pass for one round, so it turns slower.
+- “Gears give extra power.” More torque is paid for with less speed.
+- The idea that “a gear in between makes it slower still” is wrong. It changes only the direction.
+- “Ratios of two pairs are added.” They multiply: 3 and then 4 make 12.
+- “Every gear turns the same way.” Meshing gears turn opposite ways, but a chain keeps the way.
 
 ## Questions
 
 ```yaml
-- question: "A motor gear with 12 teeth drives a wheel gear with 48 teeth. What is the gear ratio?"
+- question: "A motor gear with 12 teeth drives a wheel gear with 48 teeth. What does the wheel gear do?"
   type: multiple-choice
-  options: ["1:4", "4:1", "12:48", "60:1"]
-  answer: 1
-  explanation: "Gear ratio = driven teeth / driving teeth = 48/12 = 4:1. The wheel gear turns 4 times slower than the motor gear but with 4 times the torque."
+  options: ["It turns 4 times as fast, with 4 times the torque", "It turns 4 times as slowly, with a quarter of the torque", "It turns as fast as the motor gear, but the other way round", "It turns 4 times as slowly, with 4 times the torque"]
+  answer: 3
+  explanation: "The ratio is 48 ÷ 12 = 4. The speed falls to a quarter and the torque grows four times. Both cannot grow, because gears make no power. It does turn the other way round, but not as fast."
 
 - question: "If a gear ratio increases torque, it must also increase speed."
   type: true-false
   answer: false
-  explanation: "Gears trade speed for torque. A higher gear ratio (more torque) means lower output speed. The relationship is inverse: torque × speed is approximately constant (equal to the input power)."
+  explanation: "Gears trade speed for torque. A higher ratio gives more torque and less speed. Torque × speed stays the same, apart from a little lost to rubbing."
 
-- question: "A bicycle's front gear has 44 teeth and the rear gear has 11 teeth. How many times does the rear wheel rotate for each pedal revolution?"
+- question: "A bicycle has 44 teeth at the pedals and 11 at the rear wheel. How often does the wheel turn for one turn of the pedals, and what is the gear ratio, driven ÷ driving?"
   type: short-answer
-  answer: "4 times. The gear ratio is 44/11 = 4, so for every one turn of the pedals, the rear wheel turns 4 times. This is a high gear -- fast but requires more pedaling force."
-  explanation: "The front gear (driving) has more teeth than the rear gear (driven), so the rear wheel spins faster than the pedals. Each pedal revolution turns the rear wheel 44/11 = 4 times. This high gear ratio favors speed over ease of pedaling."
+  answer: "The wheel turns 4 times. The ratio is 11 ÷ 44 = 0.25."
+  explanation: "For one turn of the pedals, 44 teeth of the chain pass. The rear gear has 11, so it makes 44 ÷ 11 = 4 turns. A ratio below 1 means more speed and less torque: fast on flat ground, hard on a hill."
 ```
 
 ## Explainer
-Gears are one of the oldest and most important mechanical inventions. Two toothed wheels mesh together so that when one turns, the other must turn too -- the teeth interlock and force coordinated rotation. But gears do much more than just transmit rotation: by using gears of different sizes, engineers can control the **speed** and **torque** of the output.
+Think of two gears as two circles with teeth. Each tooth of one pushes one tooth of the other. So the same number of teeth pass on both.
 
-The **gear ratio** is determined by counting teeth. If the driving gear (connected to the motor or pedals) has 20 teeth and the driven gear (connected to the output) has 60 teeth, the gear ratio is 60/20 = 3:1. This means the driven gear turns 3 times slower but with 3 times the torque. Think of it as a lever wrapped in a circle: a longer lever arm (bigger gear) gives more force but moves more slowly.
+gear ratio = teeth of the driven gear ÷ teeth of the driving gear
 
-On a bicycle, this is what gear shifting does. When you shift to a **low gear** (small front chainring, large rear sprocket), you get a low gear ratio -- perhaps 1:1 or even lower. Your legs spin fast but the rear wheel turns slowly with high torque, perfect for climbing hills. When you shift to a **high gear** (large front chainring, small rear sprocket), the ratio might be 4:1 -- each pedal revolution turns the rear wheel four times. You can go fast on flat ground, but pushing the pedals is much harder because you must produce more force.
+The driving gear is the one turned from outside. Torque is a turning force, measured in newton meters.
 
-The crucial insight is that **gears do not create power**. Power is the product of torque and rotational speed. When a gear train increases torque by a factor of 3, it decreases speed by a factor of 3, so the power stays the same (minus small friction losses). This is the mechanical equivalent of a conservation law -- you cannot get something for nothing. You can redistribute torque and speed, but the total power passing through the gears is determined by the motor or muscles driving them.
+Here is a worked example. A motor gear with 10 teeth drives a gear with 40. The motor turns 200 times a minute with a torque of 3 newton meters.
 
-**Compound gear trains** chain multiple gear pairs together to achieve extreme ratios. A clock, for example, uses a series of gears to convert the slow unwinding of a spring or weight into the precise rotations of the hour, minute, and second hands -- each turning at a different speed. The total gear ratio of the compound train equals the product of all individual ratios. A pair with ratio 3 followed by a pair with ratio 4 gives a total ratio of 12. This stacking principle lets engineers achieve almost any desired ratio.
+1. Ratio: 40 ÷ 10 = 4.
+2. Speed: 200 ÷ 4 = 50 turns a minute.
+3. Torque: 3 × 4 = 12 newton meters. Real gears give a little less, because they rub.
+4. Check: torque × speed is 3 × 200 = 600 before, and 12 × 50 = 600 after.
+5. Direction: if the motor turns clockwise, the large gear turns counterclockwise.
+
+Swap them, so that 40 drive 10. The ratio is 0.25: four times the speed and a quarter of the torque.
+
+On a bike the pedals drive, and a chain carries the teeth along. With 44 teeth in front and 11 behind, the ratio is 11 ÷ 44 = 0.25. So the wheel turns 4 times for each turn of the pedals. That is fast, but hard to push. For a hill, take a small gear in front and a large one behind. A chain keeps the direction. Cyclists often name the ratio the other way round, so always say which gear drives.
+
+In a gear train, you can put a second pair on the same shaft, the rod the gear sits on. Then the ratios multiply: 4 and then 3 make 12.
+
+A gear in between is called an idler. It changes the direction and nothing else.
+
+Torque × speed is power, and gears do not add any.

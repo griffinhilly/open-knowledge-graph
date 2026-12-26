@@ -23,45 +23,81 @@ status: validated
 # Pythagorean Theorem
 
 ## Core Idea
-In a right triangle with legs a and b and hypotenuse c, a^2 + b^2 = c^2. This is arguably the most important theorem in geometry, connecting side lengths in right triangles and underlying the distance formula in coordinate geometry. There are hundreds of known proofs, from geometric (rearrangement of areas) to algebraic.
+A right triangle has two legs at the right angle and a hypotenuse across from it. The squares of the legs add up to the square of the hypotenuse: a² + b² = c². So two sides give you the third. Without a right angle the rule does not hold.
 
 ## How It's Best Learned
-Start with a visual proof: arrange four copies of the right triangle around a square to show the area relationship. Practice finding the hypotenuse given two legs, and finding a leg given the hypotenuse and the other leg. Apply to coordinate geometry (deriving the distance formula). Introduce Pythagorean triples (3-4-5, 5-12-13, 8-15-17).
+1. Find the right angle. The side that does not touch it is the hypotenuse, c.
+2. Looking for c? Square both legs, add, and take the root. With 9 and 12, 81 + 144 = 225, so c = 15.
+3. Looking for a leg? Subtract. From 26² − 10² = 676 − 100 = 576 you get a leg of 24.
+4. If the root does not come out even, leave it: √41.
+5. Check: the hypotenuse is longer than each leg but shorter than both together.
+6. Lay out the proof with four paper triangles.
+
+If you are stuck, draw the triangle and write the numbers at its sides.
 
 ## Common Misconceptions
-- Using a^2 + b^2 = c^2 with c as a leg instead of the hypotenuse.
-- Forgetting to take the square root at the end.
-- Thinking the theorem applies to non-right triangles (it does not, though the law of cosines generalizes it).
-- Not simplifying radicals in exact answers.
+- “a² + b² = c² works for any triangle.” Only with a right angle.
+- “c = a + b.” The squares add, not the sides: legs 3 and 4 give 5, not 7.
+- “6² = 12.” It is 6 × 6 = 36.
+- “c = 225.” That is c². The side is 15.
+- “For a leg I add too.” For a leg, subtract: c² − a².
 
 ## Questions
 
 ```yaml
-- question: "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?"
+- question: "A right triangle has legs of 5 and 12. How long is the hypotenuse?"
   type: multiple-choice
-  options: ["13", "17", "√119", "60"]
-  answer: 0
-  explanation: "Apply a² + b² = c²: 5² + 12² = 25 + 144 = 169 = 13². So c = 13. This is the classic 5-12-13 Pythagorean triple. Note that 17 is a common distractor (5 + 12), and 60 is the product — neither is correct."
+  options:
+    - "17"
+    - "13"
+    - "169"
+    - "√119"
+  answer: 1
+  explanation: "Here 25 + 144 = 169 = 13². The number 17 adds the sides, 169 is the square, and √119 subtracts."
 
-- question: "The Pythagorean theorem states that for any triangle, a² + b² = c², where c is the longest side."
+- question: "In every triangle a² + b² = c², if c is the longest side."
   type: true-false
   answer: false
-  explanation: "The theorem applies only to right triangles, and c must specifically be the hypotenuse — the side opposite the right angle. For a non-right triangle with sides 4, 5, 6, the equation 4² + 5² = 6² gives 41 ≠ 36, which is false but does not contradict the theorem (it just confirms the triangle is not a right triangle). The generalization to arbitrary triangles requires the law of cosines."
+  explanation: "Only in a right triangle. For 4, 5, 6 you get 16 + 25 = 41, but 6² = 36."
 
-- question: "How does the Pythagorean theorem lead directly to the distance formula between two points in the coordinate plane?"
+- question: "How does the theorem give the distance between the points (1, 2) and (7, 10)?"
   type: short-answer
-  answer: "The horizontal and vertical distances between the two points form the legs of a right triangle, and the straight-line distance is the hypotenuse. Applying a² + b² = c² gives d = √((x₂ − x₁)² + (y₂ − y₁)²)."
-  explanation: "This connection shows that the Pythagorean theorem is not just about triangles drawn on paper — it underlies the very definition of distance in the Cartesian plane. Every time you compute a distance in coordinate geometry, you are applying the Pythagorean theorem."
+  answer: "Go 6 across and 8 up. These are the legs of a right triangle, and the straight way is its hypotenuse. √(36 + 64) = 10."
+  explanation: "Grid lines meet at right angles, so the theorem can be used."
 ```
 
 ## Explainer
 
-The Pythagorean theorem says that in any right triangle, if you label the two shorter sides (legs) as a and b and the longest side (hypotenuse) as c, then a² + b² = c². The hypotenuse is always the side opposite the right angle — identifying it correctly is the first step in every problem.
+A field is 80 m long and 60 m wide. How long is the short cut from one corner to the opposite one?
 
-One of the most convincing proofs is purely visual. Take four identical right triangles and arrange them around a square so that their hypotenuses form the sides of the outer square (side length c) and their corners create a smaller inner square (side length a − b). The area of the outer square is c². The area of the four triangles is 4 · (½ab) = 2ab. The area of the inner square is (a − b)². Setting up the equation: c² = 2ab + (a − b)² = 2ab + a² − 2ab + b² = a² + b². The algebra confirms the picture. This proof requires nothing beyond area and algebra — and that is part of why the theorem has hundreds of known proofs spanning 2,500 years.
+In a **right triangle**, one angle is 90°. The two sides at that angle are the **legs**, a and b. The side across from it is the **hypotenuse**, c. It is the longest side. The **Pythagorean theorem** says:
 
-In practice, there are two kinds of problems: finding the hypotenuse given both legs (add the squares, then square root), and finding a leg given the hypotenuse and the other leg (subtract the squares, then square root). For the second type, students often make the mistake of adding instead of subtracting. If c = 13 and a = 5, then b² = c² − a² = 169 − 25 = 144, so b = 12 — not √(169 + 25).
+a² + b² = c²
 
-Pythagorean triples — integer solutions like (3, 4, 5), (5, 12, 13), and (8, 15, 17) — are worth memorizing because they appear constantly and let you avoid messy radicals. When you see sides 3 and 4, you immediately know the hypotenuse is 5; you don't need to compute √(9 + 16).
+**Worked example.** The field gives legs of 80 and 60.
 
-The theorem's reach extends far beyond triangles drawn in isolation. In coordinate geometry, the distance between points (x₁, y₁) and (x₂, y₂) is exactly the hypotenuse of a right triangle with legs |x₂ − x₁| and |y₂ − y₁|, giving d = √((x₂ − x₁)² + (y₂ − y₁)²). This connection means the Pythagorean theorem is embedded in the very definition of distance — and by extension, in physics, engineering, and every branch of mathematics that uses coordinates.
+- The squares are 80² = 6,400 and 60² = 3,600.
+- Together they make 10,000.
+- So c = √10,000 = 100 m.
+- Along the two sides it is 140 m, so the short cut saves 40 m.
+
+For a missing leg, subtract. Say the hypotenuse is 13 and one leg is 5. Then 169 − 25 = 144, so the other leg is 12.
+
+Why is the rule true? Here is a proof.
+
+- Take a square with side a + b.
+- Lay four equal right triangles with legs a and b into its corners.
+- The free middle has four equal sides, each c.
+- At each point where the middle touches the outer square, two triangle angles and one middle angle make 180°.
+- The two smaller angles of a triangle make 90°, so the middle angle is 90°.
+- So the middle is a square with area c².
+- Now move the triangles together into two rectangles, a by b.
+- Two squares are free: a² and b².
+- Both times the same four triangles were taken from the same square.
+- So a² + b² = c².
+
+Nothing here depends on special numbers. So the proof covers all right triangles. Twenty measured triangles would only be examples.
+
+Some whole-number sides are worth knowing: 3, 4, 5 and 5, 12, 13 and 8, 15, 17. Their multiples work too, such as 6, 8, 10.
+
+One warning: without a right angle the rule does not hold. So find the right angle before you calculate. If a root does not come out even, keep it as a root, such as √41.

@@ -1,0 +1,921 @@
+{
+ "topic": "moral-anti-realism-perspectives",
+ "learner": "self",
+ "understand": {
+  "view": "moral anti-realism: there are no moral facts that hold quite apart from what people feel, think or would agree on",
+  "three": "three roads: moral talk shows attitudes and states no facts (non-cognitivism); it tries to state facts and always misses (error theory); there are moral truths, and they depend on people's reasoning or agreement (often called constructivism)",
+  "made": "what depends on people need not depend on you: the price of a ticket, the rules of chess and a border are made by people, and one person can still be wrong about them",
+  "goes": "so “no facts out there” does not give “anything goes”; the views offer other footings: thinking it through, being consistent, what all could agree on",
+  "hard": "the views have to explain why it feels as if we find right and wrong and do not make them, and what we mean by moral progress",
+  "name": "whether constructivism should be called anti-realism is itself debated"
+ },
+ "can": {
+  "made": {
+   "claim": "recognize",
+   "does": "tells apart: so without us, so because people made it so, so only for one person"
+  },
+  "voices": {
+   "claim": "explain",
+   "does": "gives the reply that a view would give to a question"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "shows with a made thing that made by people does not mean anything goes"
+  },
+  "progress": {
+   "claim": "explain",
+   "does": "explains one moral change four ways"
+  }
+ },
+ "errors": {
+  "taken-for-independent": {
+   "looks": "thinks that it would hold without people",
+   "suggests": "it is firm, old or printed, and that makes it look like nature",
+   "next": "imagine that no human being had ever lived: would it still be so?"
+  },
+  "taken-for-made": {
+   "looks": "thinks that people made it so",
+   "suggests": "people measure it, name it or argue about it",
+   "next": "ask: did they make the thing, or only the word or the unit?"
+  },
+  "taken-for-one-persons": {
+   "looks": "thinks that it hangs on one person's liking",
+   "suggests": "somebody is speaking, and speakers have likings",
+   "next": "ask: if this person changed the mind, would it change?"
+  },
+  "gives-the-attitude-answer": {
+   "looks": "gives the answer of the view on which moral talk shows attitudes",
+   "suggests": "all three deny moral facts apart from us, so they are easy to mix up",
+   "next": "ask: does this view say that moral sentences state something?"
+  },
+  "gives-the-error-answer": {
+   "looks": "gives the answer of error theory",
+   "suggests": "it is the boldest answer and sticks in the mind",
+   "next": "ask: does this view call moral sentences untrue?"
+  },
+  "gives-the-agreement-answer": {
+   "looks": "gives the answer of constructivism",
+   "suggests": "it sounds the most reasonable",
+   "next": "ask: does this view hold that there are right answers?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "would-it-hold-without-us",
+   "can": "made",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "n": "on nobody: it would hold without any people",
+     "p": "on people together: made or agreed, and one person can be wrong about it",
+     "o": "on one person's liking"
+    },
+    "items": [
+     {
+      "t": "Salt dissolves in water.",
+      "g": "n",
+      "w": "r1",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Ada points out that the moon is smaller than the earth.",
+      "g": "n",
+      "w": "r2",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Seven stones cannot be laid out in equal rows, unless you make one row or rows of one.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Ice floats on water, as Kofi knows.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Some birds fly south before winter.",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Lightning comes before its thunder.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "This mountain was once under the sea.",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Ben says that a snake's bite can kill a mouse.",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Trees store the light of many summers in their wood.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Mei reads that it is colder on Mars than here.",
+      "g": "n",
+      "w": "r10",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Two magnets can push each other away.",
+      "g": "n",
+      "w": "r11",
+      "e": {
+       "p": "taken-for-made",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "The bishop in chess moves along the slanting lines.",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Monday comes after Sunday, says Tara.",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "A red light means stop.",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "The piece of paper in Omar's hand is worth ten dollars.",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "The border runs along the river.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Nina learns that “dog” is the English word for this animal.",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "A goal counts only if the whole ball is over the line.",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "The library closes at six.",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Lena is the captain of the team.",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "Ivo writes that a meter has a hundred centimeters.",
+      "g": "p",
+      "w": "r21",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "On this island people greet each other by touching foreheads.",
+      "g": "p",
+      "w": "r22",
+      "e": {
+       "n": "taken-for-independent",
+       "o": "taken-for-one-persons"
+      }
+     },
+     {
+      "t": "For Rosa, the soup is too salty.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "The green cup is Omar's favorite.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Nothing is as cozy as a tent in the rain, says Mei.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Uncle Leo finds the painting ugly.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "This joke is not to Sam's taste.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Ada would rather be early than late.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "To Ben, the smell of the stable means home.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Kofi cannot stand the sound of chalk.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Tara thinks that thirteen is her lucky number.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "The window seat is what Ivo likes best.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     },
+     {
+      "t": "Nina gets bored by long songs.",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "n": "taken-for-independent",
+       "p": "taken-for-made"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-voices-one-question",
+   "can": "voices",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Question: If there are no moral facts out there, is it all the same what I do?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "No. I am against cruelty, and I mean it. A stand needs no fact behind it.",
+      "no": {
+       "Morally speaking there is no true “must.” Still, you have goals, and cruelty has results.": "gives-the-error-answer",
+       "No. What nobody could defend to all the others is wrong, and that is binding.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Question: If there are no moral facts out there, is it all the same what I do?\nThe one who answers is an error theorist.",
+      "a": "Morally speaking there is no true “must.” Still, you have goals, and cruelty has results.",
+      "no": {
+       "No. I am against cruelty, and I mean it. A stand needs no fact behind it.": "gives-the-attitude-answer",
+       "No. What nobody could defend to all the others is wrong, and that is binding.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Question: If there are no moral facts out there, is it all the same what I do?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "No. What nobody could defend to all the others is wrong, and that is binding.",
+      "no": {
+       "No. I am against cruelty, and I mean it. A stand needs no fact behind it.": "gives-the-attitude-answer",
+       "Morally speaking there is no true “must.” Still, you have goals, and cruelty has results.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Question: What are you doing when you say “cruelty is wrong”?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "I set my face against it and ask you to do so too.",
+      "no": {
+       "I claim something about the world, and the claim fails.": "gives-the-error-answer",
+       "I say what people would agree on if they thought it through fairly.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Question: What are you doing when you say “cruelty is wrong”?\nThe one who answers is an error theorist.",
+      "a": "I claim something about the world, and the claim fails.",
+      "no": {
+       "I set my face against it and ask you to do so too.": "gives-the-attitude-answer",
+       "I say what people would agree on if they thought it through fairly.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Question: What are you doing when you say “cruelty is wrong”?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "I say what people would agree on if they thought it through fairly.",
+      "no": {
+       "I set my face against it and ask you to do so too.": "gives-the-attitude-answer",
+       "I claim something about the world, and the claim fails.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Question: Can “you ought to share” be true?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "True or false is not the point. It steers, it does not describe.",
+      "no": {
+       "It tries to be. But nothing in the world makes it so.": "gives-the-error-answer",
+       "Yes, if every fair-minded person would accept it as a rule.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Question: Can “you ought to share” be true?\nThe one who answers is an error theorist.",
+      "a": "It tries to be. But nothing in the world makes it so.",
+      "no": {
+       "True or false is not the point. It steers, it does not describe.": "gives-the-attitude-answer",
+       "Yes, if every fair-minded person would accept it as a rule.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Question: Can “you ought to share” be true?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "Yes, if every fair-minded person would accept it as a rule.",
+      "no": {
+       "True or false is not the point. It steers, it does not describe.": "gives-the-attitude-answer",
+       "It tries to be. But nothing in the world makes it so.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Question: Two people quarrel about a promise. What clashes there?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "Two stands. Each wants the other to join.",
+      "no": {
+       "Two claims, and both of them miss.": "gives-the-error-answer",
+       "Two answers. One may stand up better when both must give fair reasons.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Question: Two people quarrel about a promise. What clashes there?\nThe one who answers is an error theorist.",
+      "a": "Two claims, and both of them miss.",
+      "no": {
+       "Two stands. Each wants the other to join.": "gives-the-attitude-answer",
+       "Two answers. One may stand up better when both must give fair reasons.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Question: Two people quarrel about a promise. What clashes there?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "Two answers. One may stand up better when both must give fair reasons.",
+      "no": {
+       "Two stands. Each wants the other to join.": "gives-the-attitude-answer",
+       "Two claims, and both of them miss.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Question: How can people get better at judging right and wrong?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "Their attitudes can become better informed and fit together better.",
+      "no": {
+       "They can give up a mistake: the belief in moral facts.": "gives-the-error-answer",
+       "They can come closer to rules that nobody has reason to reject.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Question: How can people get better at judging right and wrong?\nThe one who answers is an error theorist.",
+      "a": "They can give up a mistake: the belief in moral facts.",
+      "no": {
+       "Their attitudes can become better informed and fit together better.": "gives-the-attitude-answer",
+       "They can come closer to rules that nobody has reason to reject.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Question: How can people get better at judging right and wrong?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "They can come closer to rules that nobody has reason to reject.",
+      "no": {
+       "Their attitudes can become better informed and fit together better.": "gives-the-attitude-answer",
+       "They can give up a mistake: the belief in moral facts.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Question: A child asks: who made the rule against hurting others?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "Nobody found it written anywhere. We are against hurting, and we teach it.",
+      "no": {
+       "People made it up long ago and took it for a fact. It was useful.": "gives-the-error-answer",
+       "All of us, in a way: it is a rule that people who need one another would settle on.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Question: A child asks: who made the rule against hurting others?\nThe one who answers is an error theorist.",
+      "a": "People made it up long ago and took it for a fact. It was useful.",
+      "no": {
+       "Nobody found it written anywhere. We are against hurting, and we teach it.": "gives-the-attitude-answer",
+       "All of us, in a way: it is a rule that people who need one another would settle on.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Question: A child asks: who made the rule against hurting others?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "All of us, in a way: it is a rule that people who need one another would settle on.",
+      "no": {
+       "Nobody found it written anywhere. We are against hurting, and we teach it.": "gives-the-attitude-answer",
+       "People made it up long ago and took it for a fact. It was useful.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Question: Could a whole people be wrong about something moral?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "I can say so: it means that I oppose what they do.",
+      "no": {
+       "Yes, just as wrong as every other people that believes in moral facts.": "gives-the-error-answer",
+       "Yes, if their custom could not be defended to those who suffer from it.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Question: Could a whole people be wrong about something moral?\nThe one who answers is an error theorist.",
+      "a": "Yes, just as wrong as every other people that believes in moral facts.",
+      "no": {
+       "I can say so: it means that I oppose what they do.": "gives-the-attitude-answer",
+       "Yes, if their custom could not be defended to those who suffer from it.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Question: Could a whole people be wrong about something moral?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "Yes, if their custom could not be defended to those who suffer from it.",
+      "no": {
+       "I can say so: it means that I oppose what they do.": "gives-the-attitude-answer",
+       "Yes, just as wrong as every other people that believes in moral facts.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Question: Why does it feel as if we find right and wrong, and do not make them?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "Because strong attitudes feel like something out there, as fear makes the wood seem dark.",
+      "no": {
+       "Because we all grow up with the same mistake.": "gives-the-error-answer",
+       "Because no single one of us makes them. They come out of thinking that all share.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Question: Why does it feel as if we find right and wrong, and do not make them?\nThe one who answers is an error theorist.",
+      "a": "Because we all grow up with the same mistake.",
+      "no": {
+       "Because strong attitudes feel like something out there, as fear makes the wood seem dark.": "gives-the-attitude-answer",
+       "Because no single one of us makes them. They come out of thinking that all share.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Question: Why does it feel as if we find right and wrong, and do not make them?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "Because no single one of us makes them. They come out of thinking that all share.",
+      "no": {
+       "Because strong attitudes feel like something out there, as fear makes the wood seem dark.": "gives-the-attitude-answer",
+       "Because we all grow up with the same mistake.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Question: What is the matter with somebody who sees nothing wrong in cheating?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "They lack an attitude that I want them to have.",
+      "no": {
+       "They are right that “cheating is wrong” is not true. Cheating can do harm all the same.": "gives-the-error-answer",
+       "They make an exception for themselves that they could not defend to the others.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Question: What is the matter with somebody who sees nothing wrong in cheating?\nThe one who answers is an error theorist.",
+      "a": "They are right that “cheating is wrong” is not true. Cheating can do harm all the same.",
+      "no": {
+       "They lack an attitude that I want them to have.": "gives-the-attitude-answer",
+       "They make an exception for themselves that they could not defend to the others.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Question: What is the matter with somebody who sees nothing wrong in cheating?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "They make an exception for themselves that they could not defend to the others.",
+      "no": {
+       "They lack an attitude that I want them to have.": "gives-the-attitude-answer",
+       "They are right that “cheating is wrong” is not true. Cheating can do harm all the same.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Question: Is “helping is good” like “the lake is deep”?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "No. The second describes, the first is a yes to helping.",
+      "no": {
+       "In form, yes: both claim something. But only the lake is really there to make it true.": "gives-the-error-answer",
+       "Not quite. It can be true, but reasoning makes it so, not a thing like a lake.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Question: Is “helping is good” like “the lake is deep”?\nThe one who answers is an error theorist.",
+      "a": "In form, yes: both claim something. But only the lake is really there to make it true.",
+      "no": {
+       "No. The second describes, the first is a yes to helping.": "gives-the-attitude-answer",
+       "Not quite. It can be true, but reasoning makes it so, not a thing like a lake.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Question: Is “helping is good” like “the lake is deep”?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "Not quite. It can be true, but reasoning makes it so, not a thing like a lake.",
+      "no": {
+       "No. The second describes, the first is a yes to helping.": "gives-the-attitude-answer",
+       "In form, yes: both claim something. But only the lake is really there to make it true.": "gives-the-error-answer"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Question: Should we stop using words like “right” and “wrong”?\nThe one who answers holds that moral talk shows attitudes and states no facts.",
+      "a": "Why? They are the tools with which we take sides.",
+      "no": {
+       "Perhaps keep them as a useful story, but do not believe in it.": "gives-the-error-answer",
+       "No. With them we say what we can ask of each other.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Question: Should we stop using words like “right” and “wrong”?\nThe one who answers is an error theorist.",
+      "a": "Perhaps keep them as a useful story, but do not believe in it.",
+      "no": {
+       "Why? They are the tools with which we take sides.": "gives-the-attitude-answer",
+       "No. With them we say what we can ask of each other.": "gives-the-agreement-answer"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Question: Should we stop using words like “right” and “wrong”?\nThe one who answers holds that right and wrong come out of fair agreement (a constructivist).",
+      "a": "No. With them we say what we can ask of each other.",
+      "no": {
+       "Why? They are the tools with which we take sides.": "gives-the-attitude-answer",
+       "Perhaps keep them as a useful story, but do not believe in it.": "gives-the-error-answer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "made-but-not-by-me",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the rules of a board game",
+      "x": "made: yes; can one player be wrong? yes; can it be changed? yes, if all agree; are some rules better? yes: nobody plays a game that the first player always wins"
+     },
+     {
+      "m": "the words of a language",
+      "x": "made by many; one speaker can be wrong; it changes slowly; some words serve better than others"
+     },
+     {
+      "m": "the hours of a shop that five people run",
+      "x": "made by the five; a sixth person cannot change them by wishing; some hours serve everybody better"
+     },
+     {
+      "m": "the traffic rules of a town",
+      "x": "made by people; whoever drives as he likes is wrong and dangerous; some rules protect better than others"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a thing that people have made: {m}",
+   "ask": "four questions: did people make it? can one person be wrong about it? can it be changed, and by whom? can one version be better than another? | compare: {x} | some thinkers say that right and wrong are like this; write their idea in two sentences, so that they would nod | now find two points at which right and wrong seem different from your example | write what a constructivist could answer to one of them | last: finish this sentence: people made it, but it does not follow that ...",
+   "watch": [
+    {
+     "see": "you write that made things are not real",
+     "means": "try to buy bread with a button",
+     "next": "write what happens if somebody ignores the made thing"
+    },
+    {
+     "see": "you find no difference",
+     "means": "a game can be left; can one leave right and wrong?",
+     "next": "think of somebody who never agreed to the rules"
+    },
+    {
+     "see": "you find a difference and think that the view is refuted",
+     "means": "the holders know it and have replies",
+     "next": "write the best reply first, then your doubt"
+    },
+    {
+     "see": "better and worse versions are hard to compare",
+     "means": "ask what the thing is for",
+     "next": "write its purpose, and measure two versions by it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "did-we-find-it-or-make-it",
+   "can": "progress",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "long ago people here laughed at those who could not hear; today that counts as mean",
+      "x": "realist: they overlooked a truth\nattitude view: we now feel with those we did not feel with\nerror theorist: beliefs changed, not from false to true\nconstructivist: nobody can defend it to the deaf"
+     },
+     {
+      "c": "in one country a shop could once turn people away because of their faith; today that is forbidden there",
+      "x": "realist: it was wrong then too\nattitude view: more people stand up for one another\nerror theorist: a useful rule, but no truth was found\nconstructivist: no rule holds if those who are turned away have good reason to reject it"
+     },
+     {
+      "c": "in one town animals were kept in tiny cages for show; the town ended it",
+      "x": "realist: they saw what had always been so\nattitude view: they came to care\nerror theorist: a new custom\nconstructivist: whoever thinks it through cannot justify it"
+     },
+     {
+      "c": "a village used to let only men speak at the meeting; now all speak",
+      "x": "realist: they corrected a mistake\nattitude view: respect has widened\nerror theorist: other rules, no truer ones\nconstructivist: the old rule could not be defended to the women"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a change: {c}",
+   "ask": "many call this progress; explain it four times, two sentences each: as a realist, as somebody for whom moral talk shows attitudes, as an error theorist, as a constructivist | compare: {x} | for whom is the word progress easy, and for whom is it hard? | let the one who finds it hard give the best answer possible | what do all four agree on when they look at the people who were hurt before?",
+   "watch": [
+    {
+     "see": "one of the voices says “so it does not matter”",
+     "means": "none of the views says that",
+     "next": "let that voice begin with “I too am against ..., and here is how I understand it”"
+    },
+    {
+     "see": "you mix up error theory and the attitude view",
+     "means": "one says: a claim that fails; the other says: no claim",
+     "next": "write “true?” beside each voice and answer it"
+    },
+    {
+     "see": "the realist seems to win easily",
+     "means": "then ask the realist: how did people find it out?",
+     "next": "write one sentence for the realist's answer"
+    },
+    {
+     "see": "you think of something that happened to you",
+     "means": "you need not write about that; the change on this card is enough",
+     "next": "if something weighs on you, talk to somebody you trust"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which position is it, and arguments from disagreement": "moral-facts-and-objectivity-debate",
+  "the if-test for boo views": "moral-non-cognitivism",
+  "slavery as the example of progress": "told in words that keep it serious only where the page has room; the card uses smaller changes",
+  "which view is right": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-anti-realism/"
+ ],
+ "lines": {
+  "g1.r1": "It did so before anybody watched.",
+  "g1.r2": "Nobody has to agree to it.",
+  "g1.r3": "Try it with stones. No agreement helps.",
+  "g1.r4": "Lakes froze from the top long before us.",
+  "g1.r5": "They do it without asking us.",
+  "g1.r6": "Light is faster, with or without ears.",
+  "g1.r7": "The shells in the rock are older than any map.",
+  "g1.r8": "A matter between snake and mouse.",
+  "g1.r9": "They did so in forests that nobody ever saw.",
+  "g1.r10": "We measured it, but we did not make it cold.",
+  "g1.r11": "They would do it in an empty world.",
+  "g1.r12": "People made the rule. Whoever moves the piece straight is wrong.",
+  "g1.r13": "The week is a human invention, and still you can get it wrong.",
+  "g1.r14": "Another color would have done. Now it is red, for everybody.",
+  "g1.r15": "Without people who accept it, it would be only paper.",
+  "g1.r16": "The river is nature. That it is a border was agreed.",
+  "g1.r17": "No single speaker decided it, and no single speaker can change it.",
+  "g1.r18": "The rule was written by people, and the referee is bound by it.",
+  "g1.r19": "Somebody set the hour. If you come at seven, your wish does not help.",
+  "g1.r20": "The team elected her. Without the vote she would not be captain.",
+  "g1.r21": "The length of the table is not made by us, but the unit is.",
+  "g1.r22": "A custom: a visitor can get it wrong.",
+  "g1.r23": "If her tongue changed, it would not be so any more.",
+  "g1.r24": "He alone makes it the favorite.",
+  "g1.r25": "It is cozy to her. Others lie awake.",
+  "g1.r26": "It hangs on his eye only.",
+  "g1.r27": "Others may laugh.",
+  "g1.r28": "It is her own way.",
+  "g1.r29": "It means it to him, because of his past.",
+  "g1.r30": "His ears, his shudder.",
+  "g1.r31": "The number does nothing. She has chosen it.",
+  "g1.r32": "Tomorrow he may like another one better.",
+  "g1.r33": "Other listeners do not.",
+  "g1": "What does this depend on?",
+  "g1.n": "on nobody: it would hold without any people",
+  "g1.p": "on people together: made or agreed, and one person can be wrong about it",
+  "g1.o": "on one person's liking",
+  "g2.i1": "What does this person reply?",
+  "g2.i1.why": "This view takes a stand against cruelty. It does not say that a fact stands behind the stand.",
+  "g2.i2": "What does this person reply?",
+  "g2.i2.why": "An error theorist finds no true moral “must.” Goals and results remain, for they are ordinary facts.",
+  "g2.i3": "What does this person reply?",
+  "g2.i3.why": "Wrong is here what one could not defend to all the others. Such a rule binds each of us.",
+  "g2.i4": "What does this person reply?",
+  "g2.i4.why": "To set one's face against something is to show an attitude. It does not report a fact.",
+  "g2.i5": "What does this person reply?",
+  "g2.i5.why": "For error theory the sentence is a real claim. Nothing in the world makes it true.",
+  "g2.i6": "What does this person reply?",
+  "g2.i6.why": "Here fair agreement settles it. So the sentence speaks of what people would agree on.",
+  "g2.i7": "What does this person reply?",
+  "g2.i7.why": "A sentence that steers does not describe. So this view does not ask whether it fits the world.",
+  "g2.i8": "What does this person reply?",
+  "g2.i8.why": "“It tries to be” means: it is a claim. “Nothing makes it so” means: the claim fails.",
+  "g2.i9": "What does this person reply?",
+  "g2.i9.why": "Here a moral sentence can be true. That every fair-minded person would accept the rule makes it so.",
+  "g2.i10": "What does this person reply?",
+  "g2.i10.why": "Two attitudes can clash as two wishes do. No fact is needed over which they differ.",
+  "g2.i11": "What does this person reply?",
+  "g2.i11.why": "Both make a moral claim. For an error theorist no such claim is true.",
+  "g2.i12": "What does this person reply?",
+  "g2.i12.why": "Fair reasons can show that one answer is better. In that way this view finds what is right.",
+  "g2.i13": "What does this person reply?",
+  "g2.i13.why": "Attitudes can rest on better knowledge and fit together better. That is what getting better means here.",
+  "g2.i14": "What does this person reply?",
+  "g2.i14.why": "If moral claims are all untrue, it is a gain to stop believing in them.",
+  "g2.i15": "What does this person reply?",
+  "g2.i15.why": "What nobody has reason to reject is right, by this view. One can come closer to it.",
+  "g2.i16": "What does this person reply?",
+  "g2.i16.why": "“We are against hurting” shows a stand. No fact is named from which the rule would come.",
+  "g2.i17": "What does this person reply?",
+  "g2.i17.why": "The belief was useful and yet false: so an error theorist explains the rule.",
+  "g2.i18": "What does this person reply?",
+  "g2.i18.why": "People who need one another would settle on it together. So in a way all of them made it.",
+  "g2.i19": "What does this person reply?",
+  "g2.i19.why": "“They are wrong” shows here that the speaker is against what they do.",
+  "g2.i20": "What does this person reply?",
+  "g2.i20.why": "For an error theorist every belief in moral facts is a mistake, whoever holds it.",
+  "g2.i21": "What does this person reply?",
+  "g2.i21.why": "Even a whole people can miss what is fair. The test: could those who suffer accept it?",
+  "g2.i22": "What does this person reply?",
+  "g2.i22.why": "Feelings color what we see. So an attitude can look like a thing out there.",
+  "g2.i23": "What does this person reply?",
+  "g2.i23.why": "It feels like finding, says the error theorist, since we believe in something that is not there.",
+  "g2.i24": "What does this person reply?",
+  "g2.i24.why": "One person alone does not make them. That is why they seem to stand fast.",
+  "g2.i25": "What does this person reply?",
+  "g2.i25.why": "What is missing here is an attitude. It is not a piece of knowledge.",
+  "g2.i26": "What does this person reply?",
+  "g2.i26.why": "An error theorist holds that no moral sentence is true. That cheating does harm is still a fact.",
+  "g2.i27": "What does this person reply?",
+  "g2.i27.why": "The test is whether one could defend it to the others. An exception for oneself fails it.",
+  "g2.i28": "What does this person reply?",
+  "g2.i28.why": "“Helping is good” says yes to helping. “The lake is deep” tells how the lake is.",
+  "g2.i29": "What does this person reply?",
+  "g2.i29.why": "Both sentences claim something. The lake makes the one true, and nothing does so for the other.",
+  "g2.i30": "What does this person reply?",
+  "g2.i30.why": "It can be true, as the lake sentence can. But fair reasoning is what makes it true.",
+  "g2.i31": "What does this person reply?",
+  "g2.i31.why": "Taking sides is what the words are for, by this view. So there is no need to drop them.",
+  "g2.i32": "What does this person reply?",
+  "g2.i32.why": "A story can be useful without being true. So some error theorists would keep the words.",
+  "g2.i33": "What does this person reply?",
+  "g2.i33.why": "The words say what people can ask of one another. That is just what this view is about."
+ }
+}

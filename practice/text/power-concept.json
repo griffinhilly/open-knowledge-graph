@@ -1,0 +1,271 @@
+{
+ "title": "How quickly",
+ "intro": "You are learning what power is and how it differs from energy and force. You calculate it and measure your own.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers and the sign in sight.",
+   "next": "Say the whole line aloud, with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "one-group-off": {
+   "means": "Your answer is one group too many or too few.",
+   "next": "Put it back into the line and check."
+  },
+  "multiplies-one-part-only": {
+   "means": "You may have multiplied only one part of the number.",
+   "next": "Take the tens and the ones both."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "takes-power-for-energy": {
+   "means": "You may have given the watts as if they were joules.",
+   "next": "Watts are joules each second, so multiply by the seconds."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given something other than the difference.",
+   "next": "Find both energies, then subtract."
+  },
+  "pw-as-p": {
+   "means": "Effort, speed or strength can suggest power.",
+   "next": "Ask whether it is an amount for each second."
+  },
+  "pw-as-e": {
+   "means": "A whole job or a store can suggest energy.",
+   "next": "Ask whether it is a total, whatever the time."
+  },
+  "pw-as-f": {
+   "means": "A push or a pull can suggest force.",
+   "next": "Ask whether it is in newtons, with a direction."
+  }
+ },
+ "tasks": {
+  "watts-times-seconds": {
+   "title": "Watts times seconds",
+   "about": "The first number is the time in seconds. The second is the power in watts. The last is the energy in joules. Type the number that fills the gap."
+  },
+  "joules-each-second": {
+   "title": "Joules each second",
+   "about": "This checks that you can work out power, energy or time."
+  },
+  "power-energy-or-force": {
+   "title": "Power, energy or force?",
+   "about": "This checks that you can keep the three apart."
+  },
+  "lift-by-the-clock": {
+   "title": "Lift by the clock",
+   "materials": "a food pack of about 500 g; a table and a chair beside it; a ruler; a clock that shows seconds; g = 10 N/kg",
+   "setup": "Measure how much higher the table is than the seat of the chair, in meters.\nThe pace: {p}.\nOne lift takes the pack from the chair to the table. Letting it down does not count.",
+   "say": "1. Lift it ten times at this pace, sitting or standing, and time it all.\n2. The pack weighs 0.5 × 10 = 5 N. Work: 5 × height × 10 lifts.\n3. Power: work ÷ seconds.\n4. Example: 0.3 m and ten lifts in 30 s give 5 × 0.3 × 10 = 15 J. Then 15 ÷ 30 = 0.5 W.\n5. Answer this: {q}\n6. Why does your body use far more than this? Muscles turn most of the energy into heat.",
+   "watch": [
+    {
+     "see": "If your number looks far too small:",
+     "means": "Lifting half a kilogram is a tiny job.",
+     "next": "Compare it with 60 W, which are 60 joules in every second."
+    },
+    {
+     "see": "If you say that the quick round was more work:",
+     "means": "It was the same pack, height and number of lifts.",
+     "next": "Write work and time on two lines."
+    },
+    {
+     "see": "If you keep total and rate apart:",
+     "means": "A large number of watts will not fool you.",
+     "next": "Work out what a 1,000 W oven uses in 3 minutes: 1,000 × 180 = 180,000 J."
+    }
+   ],
+   "safety": "Keep an easy pace, with no race. Stop if you feel dizzy or anything hurts. Use a light pack that cannot break.",
+   "values": {
+    "as slowly as a clock ticks, one lift for every 4 seconds": "slowly, by the ticking clock, one lift for every 4 seconds",
+    "one lift for every 2 seconds": "one lift for every 2 seconds",
+    "at your own easy pace": "at your own easy pace",
+    "one lift for every 3 seconds, only half as high": "one lift for every 3 seconds, only half as high",
+    "what is the power when the same job takes half the time?": "What is the power when the same job takes half the time?",
+    "did you do more work than at 4 seconds, or only more quickly?": "Did you do more work than at 4 seconds, or only more quickly?",
+    "how many of you would it take to run a 60 W lamp?": "How many of you would it take to run a 60 W lamp?",
+    "which has the larger power: this, or the full pack at one lift every 6 seconds?": "Which has the larger power: this, or the full pack at one lift every 6 seconds?",
+    "how do work and power change?": "How do work and power change?",
+    "one lift for every 3 seconds, with a pack half as heavy, which weighs 2.5 N": "one lift for every 3 seconds, with a pack half as heavy, which weighs 2.5 N"
+   }
+  },
+  "mend-the-power-claim": {
+   "title": "Mend the power claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Find such a slip in an advertisement or a news text.",
+   "watch": [
+    {
+     "see": "If you compare watts only:",
+     "means": "The time is missing.",
+     "next": "Ask for how long."
+    },
+    {
+     "see": "If you forget to turn minutes into seconds:",
+     "means": "A watt is a joule each second.",
+     "next": "Use 1 minute = 60 s and 1 hour = 3,600 s."
+    },
+    {
+     "see": "If you say total or rate each time:",
+     "means": "The two words are clear to you.",
+     "next": "Explain it with water: liters each minute, liters in the tub."
+    }
+   ],
+   "values": {
+    "2,000 W for 3 seconds: 6,000 J; 10 W for an hour: 10 × 3,600 = 36,000 J": "2,000 W for 3 seconds give 6,000 J. 10 W for an hour give 10 × 3,600 = 36,000 J.",
+    "60 joules each second: in one minute 60 × 60 = 3,600 J": "It uses 60 joules each second. In one minute that is 60 × 60 = 3,600 J.",
+    "the same load to the same height is the same work; it had more power": "The same load to the same height is the same work. The faster crane had more power.",
+    "20 N along 2 m in 1 second: 40 W; in 10 seconds: 4 W; the force is the same": "20 N along 2 m in 1 second is 40 W. In 10 seconds it is 4 W. The force is the same.",
+    "it is energy: 1,000 W × 3,600 s = 3,600,000 J": "It is energy: 1,000 W × 3,600 s = 3,600,000 J.",
+    "More watts always means more energy used.": "More watts always means more energy used.",
+    "A 60 watt lamp uses 60 joules.": "A 60 watt lamp uses 60 joules.",
+    "The strong crane did more work, since it was faster.": "The strong crane did more work, since it was faster.",
+    "Power is another word for force.": "Power is another word for force.",
+    "A kilowatt-hour is a kind of power.": "A kilowatt-hour is a kind of power."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i1.why": "Power = work ÷ time: 6,000 ÷ 30 = 200 W.",
+  "num.i2": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i2.why": "Power = work ÷ time: 900 ÷ 15 = 60 W.",
+  "num.i3": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i3.why": "Power = work ÷ time: 200 ÷ 8 = 25 W.",
+  "num.i4": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i4.why": "Power = work ÷ time: 4,500 ÷ 5 = 900 W.",
+  "num.i5": "How much energy does it hand over? Tap one. Then tap the check mark.",
+  "num.i5.why": "Energy = power × time: 60 × 20 = 1,200 J.",
+  "num.i6": "How much energy does it hand over? Tap one. Then tap the check mark.",
+  "num.i6.why": "Energy = power × time: 250 × 4 = 1,000 J.",
+  "num.i7": "How much energy does it hand over? Tap one. Then tap the check mark.",
+  "num.i7.why": "Energy = power × time: 12 × 30 = 360 J.",
+  "num.i8": "How much energy does it hand over? Tap one. Then tap the check mark.",
+  "num.i8.why": "Energy = power × time: 800 × 5 = 4,000 J.",
+  "num.i9": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i9.why": "Work: 50 × 10 × 6 = 3,000; power: 3,000 ÷ 10 = 300 W.",
+  "num.i10": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i10.why": "Work: 20 × 10 × 3 = 600; power: 600 ÷ 4 = 150 W.",
+  "num.i11": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i11.why": "Work: 100 × 10 × 2 = 2,000; power: 2,000 ÷ 40 = 50 W.",
+  "num.i12": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i12.why": "Work: 8 × 10 × 5 = 400; power: 400 ÷ 2 = 200 W.",
+  "num.i13": "How long does the trip take? Tap one. Then tap the check mark.",
+  "num.i13.why": "Time = work ÷ power: 12,000 ÷ 2,000 = 6 s.",
+  "num.i14": "How long does the trip take? Tap one. Then tap the check mark.",
+  "num.i14.why": "Time = work ÷ power: 4,500 ÷ 500 = 9 s.",
+  "num.i15": "How long does the trip take? Tap one. Then tap the check mark.",
+  "num.i15.why": "Time = work ÷ power: 30,000 ÷ 1,500 = 20 s.",
+  "num.i16": "How long does the trip take? Tap one. Then tap the check mark.",
+  "num.i16.why": "Time = work ÷ power: 8,000 ÷ 800 = 10 s.",
+  "num.i17": "How large is the power of the fast one? Tap one. Then tap the check mark.",
+  "num.i17.why": "The same work in half of the time: 300 × 2 = 600 W.",
+  "num.i18": "How large is the power of the fast one? Tap one. Then tap the check mark.",
+  "num.i18.why": "The same work in a quarter of the time: 150 × 4 = 600 W.",
+  "num.i19": "How large is the power of the fast one? Tap one. Then tap the check mark.",
+  "num.i19.why": "The same work in a fifth of the time: 80 × 5 = 400 W.",
+  "num.i20": "How large is the power of the fast one? Tap one. Then tap the check mark.",
+  "num.i20.why": "The same work in a third of the time: 200 × 3 = 600 W.",
+  "num.i21": "How many watts is that? Tap one. Then tap the check mark.",
+  "num.i21.why": "1 kW = 1,000 W: 2 × 1,000 = 2,000 W.",
+  "num.i22": "How many watts is that? Tap one. Then tap the check mark.",
+  "num.i22.why": "1 kW = 1,000 W: 0.6 × 1,000 = 600 W.",
+  "num.i23": "How many watts is that? Tap one. Then tap the check mark.",
+  "num.i23.why": "1 kW = 1,000 W: 1.5 × 1,000 = 1,500 W.",
+  "num.i24": "How many watts is that? Tap one. Then tap the check mark.",
+  "num.i24.why": "1 kW = 1,000 W: 0.25 × 1,000 = 250 W.",
+  "num.i25": "How large is the power? Tap one. Then tap the check mark.",
+  "num.i25.why": "Each second 6 m of way against 15 N: 15 × 6 = 90 W.",
+  "num.i26": "How large is the power? Tap one. Then tap the check mark.",
+  "num.i26.why": "Each second 5 m of way against 20 N: 20 × 5 = 100 W.",
+  "num.i27": "How large is the power? Tap one. Then tap the check mark.",
+  "num.i27.why": "Each second 4 m of way against 8 N: 8 × 4 = 32 W.",
+  "num.i28": "How large is the power? Tap one. Then tap the check mark.",
+  "num.i28.why": "Each second 8 m of way against 25 N: 25 × 8 = 200 W.",
+  "num.i29": "How large is the difference in energy? Tap one. Then tap the check mark.",
+  "num.i29.why": "A: 100 × 30 = 3,000; B: 400 × 5 = 2,000; difference: 3,000 − 2,000 = 1,000 J.",
+  "num.i30": "How large is the difference in energy? Tap one. Then tap the check mark.",
+  "num.i30.why": "A: 50 × 60 = 3,000; B: 900 × 2 = 1,800; difference: 3,000 − 1,800 = 1,200 J.",
+  "num.i31": "How large is the difference in energy? Tap one. Then tap the check mark.",
+  "num.i31.why": "A: 20 × 100 = 2,000; B: 300 × 5 = 1,500; difference: 2,000 − 1,500 = 500 J.",
+  "num.i32": "How large is the difference in energy? Tap one. Then tap the check mark.",
+  "num.i32.why": "A: 500 × 4 = 2,000; B: 40 × 90 = 3,600; difference: 3,600 − 2,000 = 1,600 J.",
+  "pw.p": "Every item has its own reason.",
+  "pw.r1": "One watt is one joule each second.",
+  "pw.r2": "It is an amount for each second.",
+  "pw.r3": "The same work takes less time.",
+  "pw.r4": "Work ÷ time is the rule for power.",
+  "pw.r5": "The same work takes half the time.",
+  "pw.r6": "It tells how quickly, not how much in all.",
+  "pw.r7": "A kilowatt is 1,000 watts.",
+  "pw.r8": "Force × speed is newtons × meters each second.",
+  "pw.r9": "The same work must be done in less time.",
+  "pw.r10": "It is a rate that nobody holds for long.",
+  "pw.e": "Every item has its own reason.",
+  "pw.r11": "A joule counts a total.",
+  "pw.r12": "Kilowatts × hours give a total, not a rate.",
+  "pw.r13": "The time does not change the work.",
+  "pw.r14": "Joules each second × seconds give joules.",
+  "pw.r15": "A full battery is a store of energy.",
+  "pw.r16": "Force × way is work.",
+  "pw.r17": "The rate stays, and the total grows.",
+  "pw.r18": "A snack is a store of joules.",
+  "pw.r19": "Water high up stores energy.",
+  "pw.r20": "It is a total for the day.",
+  "pw.f": "Every item has its own reason.",
+  "pw.r21": "The newton is the unit of force.",
+  "pw.r22": "A spring scale measures a pull.",
+  "pw.r23": "Power and energy have no direction.",
+  "pw.r24": "With no way, there is force but no work.",
+  "pw.r25": "Weight is the pull of Earth.",
+  "pw.r26": "The lever changes the push that you need.",
+  "pw.r27": "Friction pushes against sliding.",
+  "pw.r28": "Mass × acceleration is Newton’s second law.",
+  "pw.r29": "Pressure shares out newtons over bits of area.",
+  "pw.r30": "A rope passes on a pull.",
+  "pw": "Which of the three does this tell? Tap one. Then tap the check mark."
+ }
+}

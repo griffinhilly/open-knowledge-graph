@@ -1,0 +1,174 @@
+{
+ "title": "Proofs on a grid",
+ "intro": "You are learning to prove facts about figures with numbers on a grid.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "forgets-the-shared-point": {
+   "means": "Lines with equal slopes that share a point are one line.",
+   "next": "Ask which point belongs to both."
+  },
+  "goes-by-the-look": {
+   "means": "A drawing can hide a small slope or a small gap.",
+   "next": "Work out the numbers before you decide."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "mixes-up-the-tools": {
+   "means": "Slope is for direction, distance for length and midpoint for the middle.",
+   "next": "Find the word in the claim that picks the tool."
+  },
+  "names-what-not-why": {
+   "means": "Saying the claim again is not a reason.",
+   "next": "Ask yourself once more: how do you know?"
+  },
+  "pairs-the-wrong-parts": {
+   "means": "These two parts do not belong together.",
+   "next": "Write down which points each part joins."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "sees-a-right-angle": {
+   "means": "A right angle needs two slopes that multiply to −1.",
+   "next": "Multiply the slopes of two neighbor sides."
+  },
+  "sees-equal-sides": {
+   "means": "Each length must be worked out before you call it equal.",
+   "next": "Find the steps across and up for each side."
+  },
+  "slope-for-length": {
+   "means": "Slope tells how steep a line is, and distance tells how long.",
+   "next": "Draw two lines of the same slope with different lengths."
+  },
+  "slope-of-an-upright-line": {
+   "means": "A flat line has slope 0. An upright line has none, since you cannot divide by 0.",
+   "next": "Check how far across the line goes."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "lengths-and-middles": {
+   "title": "Lengths and middles",
+   "about": "This checks that you can find lengths and midpoints."
+  },
+  "parallel-or-at-right-angles": {
+   "title": "Parallel or right angle",
+   "about": "This checks that you can find parallel and perpendicular slopes."
+  },
+  "what-the-numbers-prove": {
+   "title": "What do the numbers prove?",
+   "about": "This checks that you can pick a tool, say what follows and find slips."
+  },
+  "middles-of-any-shape": {
+   "title": "Middles of any shape",
+   "materials": "grid paper with at least 15 by 15 boxes, a ruler, a pencil",
+   "setup": "Draw axes and the four corners {q}. Join them in this order.",
+   "say": "1. Guess what shape the middles of the four sides make.\n2. Work out the four midpoints and join them. Check: {m}.\n3. Work out each new side’s slope. Check: {s}, each twice. What does this prove?\n4. Is this a proof for every four-sided shape?\n5. Use the corners (0, 0), (2a, 2b), (2c, 2d), (2e, 2f). Compare opposite new sides.\n6. Say what is proved, and for which shapes.",
+   "watch": [
+    {
+     "see": "If a midpoint lies beside its side:",
+     "means": "One of the two means is off.",
+     "next": "Add both x-values and halve, then do the same for y."
+    },
+    {
+     "see": "If you called the new shape a rectangle or a rhombus:",
+     "means": "Slopes and lengths must show that.",
+     "next": "Multiply two neighbor slopes and look for −1."
+    },
+    {
+     "see": "If you called the one drawing a proof:",
+     "means": "It proves the claim for these four corners only.",
+     "next": "Choose letters that can stand for any corner."
+    },
+    {
+     "see": "When opposite sides get the same steps across and up with letters:",
+     "means": "That is the proof.",
+     "next": "Check it: from the first midpoint to the second is c across and d up."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "coord.i1": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i1.why": "Slope tells the direction. Parallel lines have the same direction.",
+  "coord.i2": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i2.why": "The distance from end to end is the length.",
+  "coord.i3": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i3.why": "If both have the same midpoint, each passes through the middle of the other.",
+  "coord.i4": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i4.why": "3/4 · (−4/3) = −1.",
+  "coord.i5": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i5.why": "2 · 1/2 = 1, not −1. The sign must change too.",
+  "coord.i6": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i6.why": "4/6 = 2/3, so the direction is the same.",
+  "coord.i7": "Why is there a right angle at B? Tap one. Then tap the check mark.",
+  "coord.i7.why": "AB goes only across, BC only up. An upright line has no slope number.",
+  "coord.i8": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i8.why": "AB = √(9 + 16) = 5 and BC = 5, and opposite sides are parallel. No angle is 90°.",
+  "coord.i9": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i9.why": "AB and DC have slope 1/4, BC and AD have slope 3. The product is not −1, and the sides differ.",
+  "coord.i10": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i10.why": "The slopes are 2 and −1/2, and all sides are √20.",
+  "coord.i11": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "coord.i11.why": "AC = BC = √34, but AB = 6. The slopes 5/3 and −5/3 multiply to −25/9.",
+  "coord.i12": "What have you proved? Tap one. Then tap the check mark.",
+  "coord.i12.why": "For all triangles the corners need letters.",
+  "coord.i13": "Why may you use 2b in place of b? Tap one. Then tap the check mark.",
+  "coord.i13.why": "Any length can be written as 2b. It only keeps halves out of the midpoints.",
+  "coord.i14": "Why is this allowed? Tap one. Then tap the check mark.",
+  "coord.i14.why": "You only choose where the axes go. The figure stays the same.",
+  "coord.i15": "What is wrong with it? Tap one. Then tap the check mark.",
+  "coord.i15.why": "It even has a right angle. Other triangles may behave in another way.",
+  "coord.i16": "What stands for any rectangle here? Tap one. Then tap the check mark.",
+  "coord.i16.why": "The corner at (0, 0) and the axes give the right angles.",
+  "coord.i17": "Why are AC and BD equal? Tap one. Then tap the check mark.",
+  "coord.i17.why": "Across it is b in both, up it is c in both.",
+  "coord.i18": "What does this describe? Tap one. Then tap the check mark.",
+  "coord.i18.why": "AB and DC both go b across and nothing up. So they are parallel and equal.",
+  "coord.i19": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i19.why": "A shape whose diagonals halve each other is always a parallelogram.",
+  "coord.i20": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i20.why": "Equal diagonals make a parallelogram a rectangle. The sides may differ.",
+  "coord.i21": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i21.why": "1 · (−1) = −1, so the diagonals make right angles.",
+  "coord.i22": "Are they equally long? Tap one. Then tap the check mark.",
+  "coord.i22.why": "From (0, 0) to (2, 1) and from (0, 0) to (8, 4) the slope is the same.",
+  "coord.i23": "What do the slopes 3/2 and 3/2 show? Tap one. Then tap the check mark.",
+  "coord.i23.why": "Q belongs to both, so the same direction puts them on one line.",
+  "coord.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coord.i24.why": "√25 = 5.",
+  "coord.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coord.i25.why": "4 − (−2) = 6, so the slope is 4/6 = 2/3.",
+  "coord.i26": "What is missing? Tap one. Then tap the check mark.",
+  "coord.i26.why": "3 · 1/3 = 1. A right angle needs −1.",
+  "coord.i27": "What is wrong? Tap one. Then tap the check mark.",
+  "coord.i27.why": "Compare the slopes for that.",
+  "coord.i28": "Are AB and DC parallel? Tap one. Then tap the check mark.",
+  "coord.i28.why": "From (0, 5) to (6, 6) it goes up by 1. A drawing can hide that.",
+  "coord.i29": "How long is MN? Tap one. Then tap the check mark.",
+  "coord.i29.why": "M(1, 3) and N(5, 3) are 4 apart, half of AB.",
+  "coord.i30": "What follows for the line between them? Tap one. Then tap the check mark.",
+  "coord.i30.why": "Both have the height d. The step across is (b + c) − c = b, half of 2b.",
+  "coord.i31": "Is the field a square? Tap one. Then tap the check mark.",
+  "coord.i31.why": "Every side is √(30² + 40²) = 50, and the slopes 4/3 and −3/4 multiply to −1.",
+  "coord.i32": "What should the last line of the proof say? Tap one. Then tap the check mark.",
+  "coord.i32.why": "A proof ends with what the number means for the figure."
+ }
+}

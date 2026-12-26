@@ -1,0 +1,226 @@
+{
+ "title": "Electrical safety by design",
+ "intro": "You are learning why a small current through a body does harm, and which layers protect people. All of it is on paper.",
+ "errors": {
+  "breaker-guards-people": {
+   "means": "You may be trusting the breaker to protect people.",
+   "next": "It waits for 15 A or more. Ask how many amperes can harm a person."
+  },
+  "gfci-guards-from-all": {
+   "means": "You may think that a GFCI stops every shock.",
+   "next": "Ask if the current comes back on the other wire."
+  },
+  "ground-is-for-more-power": {
+   "means": "You may take the third prong to be for power, or to be useless.",
+   "next": "Ask when current flows in the ground wire."
+  },
+  "small-is-harmless": {
+   "means": "You may take a few milliamperes to be harmless.",
+   "next": "About 10 mA can stop a person from letting go. Keep away."
+  },
+  "rushes-to-help": {
+   "means": "You may want to touch the person or the thing.",
+   "next": "Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Volts ÷ ohms = amperes, and × 1,000 gives mA. For leaks, take out minus back."
+  },
+  "tell-as-breaker": {
+   "means": "Any fault can seem to be a job for the breaker.",
+   "next": "Ask if there are more amperes than the wires may carry."
+  },
+  "tell-as-gfci": {
+   "means": "Water or a damp place can make you think of the GFCI.",
+   "next": "Ask if a small part of the current goes astray."
+  },
+  "tell-as-cover": {
+   "means": "A box, a plug or plastic in the story can make you think of a cover.",
+   "next": "Ask if something is kept from being touched at all."
+  }
+ },
+ "tasks": {
+  "milliamperes-that-matter": {
+   "title": "Milliamperes that matter",
+   "about": "This checks that you can work out body and stray currents, and choose what to do."
+  },
+  "which-guard-acts": {
+   "title": "Which guard acts?",
+   "about": "This checks that you can tell a breaker, a GFCI and insulation apart."
+  },
+  "draw-the-way-back": {
+   "title": "Draw the way back",
+   "materials": "Paper and three colored pencils.",
+   "setup": "On paper, draw a panel, an outlet and {d}.\nDraw the wire out in red, back in blue, ground in green.\nThe fault: {f}.",
+   "say": "1. Draw the way the stray current takes.\n2. Is it large or small?\n3. Write: breaker, GFCI, both or neither.\n4. What would happen without the ground wire or the GFCI?\n5. Compare:\n{a}.\n6. Write step by step what people in the room do.",
+   "watch": [
+    {
+     "see": "If you write “breaker” for every fault:",
+     "means": "A breaker waits for 15 A or more.",
+     "next": "Ask how large the stray current is."
+    },
+    {
+     "see": "If your current ends in the ground:",
+     "means": "Current always goes back to its source.",
+     "next": "Draw the way until it is closed."
+    },
+    {
+     "see": "If your steps say “pull the person away”:",
+     "means": "Nobody touches the person.",
+     "next": "Write: Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power."
+    }
+   ],
+   "safety": "Use paper only: no outlet, plug, cord, breaker or appliance is touched, opened or tested. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power. After any electric shock, tell a grown-up, who asks a doctor or nurse.",
+   "values": {
+    "a washing machine with a metal case": "a washing machine with a metal case",
+    "the red wire touches the case": "the red wire touches the case",
+    "case, green wire, panel: large, the breaker trips; without green the case stays live": "The way is case, green wire, panel. It is large, and the breaker trips. Without the green wire the case stays live",
+    "through water and person to the pipe: small; only the GFCI acts": "The way is through water and person to the pipe. It is small, and only the GFCI acts",
+    "straight back: very large, the breaker trips; the GFCI sees no difference": "It goes straight back and is very large, so the breaker trips. The GFCI sees no difference",
+    "through the person to the soil: small and deadly; only the GFCI helps": "It goes through the person to the soil. It is small and deadly, and only the GFCI helps",
+    "nothing to touch outside; no stray current; it is thrown out all the same": "There is nothing to touch outside and no stray current. The drill is thrown out all the same"
+   }
+  },
+  "find-the-missing-layer": {
+   "title": "Find the missing layer",
+   "materials": "Paper and pencil.",
+   "setup": "A made-up plan or message:\n{x}",
+   "say": "1. Which layers are there: cover, ground, breaker, GFCI?\n2. Which one is missing or spoiled?\n3. Say what could happen, with mA or A if you can.\n4. Compare:\n{a}.\n5. Write a short message to the person in charge: what you saw, why it matters, who should come.",
+   "watch": [
+    {
+     "see": "If you plan to look at it more closely:",
+     "means": "Looking from a distance is enough.",
+     "next": "Ask who is trained for it."
+    },
+    {
+     "see": "If you write only “dangerous”:",
+     "means": "A reason makes people act.",
+     "next": "Name the missing layer."
+    },
+    {
+     "see": "If your home has something like this:",
+     "means": "Do not touch it.",
+     "next": "Tell a grown-up now. Smoke, sparks or a burning smell: everyone out, 911 from outside."
+    }
+   ],
+   "safety": "Use paper only: no outlet, plug, cord, breaker or appliance is touched, opened or tested. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.",
+   "values": {
+    "GFCI missing: 0.1 A can kill, and the breaker waits for more than 20 A; an electrician": "The GFCI is missing. 0.1 A can kill, and the breaker waits for more than 20 A. An electrician is needed",
+    "ground gone: a fault makes the case live; throw it out or have it repaired, and an electrician changes the outlet": "The ground is gone, so a fault makes the case live. Throw it out or have it repaired. An electrician changes the outlet",
+    "the wires can burn now; electrician, and nothing runs on that line until then": "The wires can burn now. Call an electrician, and run nothing on that line until then",
+    "cover missing: tell the person in charge at once, keep everybody away": "The cover is missing. Tell the person in charge at once and keep everybody away",
+    "the GFCI has failed: nobody uses it, an electrician replaces it": "The GFCI has failed. Nobody uses it, and an electrician replaces it",
+    "stray current: nobody touches it; a grown-up switches off its breaker, then it is thrown out": "This is stray current, so nobody touches it. A grown-up switches off its breaker, then it is thrown out"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large would the current be? Tap one. Then tap the check mark.",
+  "num.i1.why": "120 ÷ 100,000 is about 0.0012 A, or about 1 mA.",
+  "num.i2": "How large would the current be? Tap one. Then tap the check mark.",
+  "num.i2.why": "120 ÷ 1,000 = 0.12 A, or 120 mA, which can stop a heart.",
+  "num.i3": "How large would the current be? Tap one. Then tap the check mark.",
+  "num.i3.why": "9 ÷ 100,000 is 0.09 mA, far below the 1 mA you can feel.",
+  "num.i4": "How large would the current be? Tap one. Then tap the check mark.",
+  "num.i4.why": "120 ÷ 5,000 = 0.024 A, a current that can stop you letting go.",
+  "num.i5": "How much is it when wet? Tap one. Then tap the check mark.",
+  "num.i5.why": "100 times as much is 1.2 × 100 = 120 mA.",
+  "num.i6": "What does the breaker do? Tap one. Then tap the check mark.",
+  "num.i6.why": "0.1 A is far below 15 A, and yet it can kill.",
+  "num.i7": "Compare breaker and body. Tap one. Then tap the check mark.",
+  "num.i7.why": "15 ÷ 0.1 = 150 times as much.",
+  "num.i8": "How much is missing? Tap one. Then tap the check mark.",
+  "num.i8.why": "8.000 − 7.993 = 0.007 A, which is 7 mA.",
+  "num.i9": "It acts at about 5 mA. What does it do? Tap one. Then tap the check mark.",
+  "num.i9.why": "7 mA is more than the limit of about 5 mA.",
+  "num.i10": "What does it do? Tap one. Then tap the check mark.",
+  "num.i10.why": "Nothing is missing, so the GFCI does nothing.",
+  "num.i11": "What does it do? Tap one. Then tap the check mark.",
+  "num.i11.why": "1 mA is below its limit of about 5 mA.",
+  "num.i12": "Does a GFCI help? Tap one. Then tap the check mark.",
+  "num.i12.why": "All the current comes back, so a GFCI sees nothing wrong.",
+  "num.i13": "How many milliseconds is that? Tap one. Then tap the check mark.",
+  "num.i13.why": "A second has 1,000 milliseconds, and 1,000 ÷ 40 = 25.",
+  "num.i14": "What do you do? Tap one. Then tap the check mark.",
+  "num.i14.why": "Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.",
+  "num.i15": "Think of the way of the current. Tap one. Then tap the check mark.",
+  "num.i15.why": "Whoever touches the person gets the shock too. Stay back and shout for a grown-up, who cuts the power. Call 911.",
+  "num.i16": "What is right? Tap one. Then tap the check mark.",
+  "num.i16.why": "Harm inside may not show. A grown-up asks a doctor or nurse. Call 911 for fainting, trouble breathing, confusion, a seizure, a racing heart or a burn.",
+  "num.i17": "What happens? Tap one. Then tap the check mark.",
+  "num.i17.why": "The ground wire is a very easy way back, so the breaker trips.",
+  "num.i18": "The ground wire is broken off. What now? Tap one. Then tap the check mark.",
+  "num.i18.why": "Without the ground wire, the case can shock. Nobody touches it; fetch a grown-up now.",
+  "num.i19": "Think of what it is for. Tap one. Then tap the check mark.",
+  "num.i19.why": "The ground wire carries current only when there is a fault.",
+  "num.i20": "What do you say? Tap one. Then tap the check mark.",
+  "num.i20.why": "Without the ground, a fault can kill. An electrician can change the outlet.",
+  "num.i21": "Why is it allowed? Tap one. Then tap the check mark.",
+  "num.i21.why": "Double insulation leaves no metal that can get live.",
+  "num.i22": "What is right? Tap one. Then tap the check mark.",
+  "num.i22.why": "Through a wrench, hundreds of amperes can flow, so keep away from its ends.",
+  "num.i23": "What do you do? Tap one. Then tap the check mark.",
+  "num.i23.why": "Nobody touches the cord or plug. A grown-up switches off its breaker first.",
+  "num.i24": "What do you do? Tap one. Then tap the check mark.",
+  "num.i24.why": "Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.",
+  "num.i25": "What do you do? Tap one. Then tap the check mark.",
+  "num.i25.why": "Sparks with smoke mean danger now. Everyone gets out and calls 911 from outside.",
+  "num.i26": "How far do you stay away? Tap one. Then tap the check mark.",
+  "num.i26.why": "Stay at least 35 feet (11 m) from the wire and all it touches. Call 911.",
+  "num.i27": "Why so many? Tap one. Then tap the check mark.",
+  "num.i27.why": "Each layer stops something else, and each one can fail.",
+  "num.i28": "What is the best first choice? Tap one. Then tap the check mark.",
+  "num.i28.why": "With wet hands and damp ground, small stray currents count.",
+  "num.i29": "What happens? Tap one. Then tap the check mark.",
+  "num.i29.why": "A breaker has to fit its wire, and only electricians change it.",
+  "num.i30": "What is more likely? Tap one. Then tap the check mark.",
+  "num.i30.why": "A trip shows too much current. A grown-up finds the cause, or calls an electrician.",
+  "grd": "What protects here? Tap one. Then tap the check mark.",
+  "grd.b": "many amperes flow in the wires, and it cuts them off",
+  "grd.f": "a few milliamperes do not come back, and it cuts off quickly",
+  "grd.c": "nobody can touch a live part in the first place",
+  "grd.r1": "Together the heaters take far too much for the wires.",
+  "grd.r2": "The two wires meet, so a very large current flows.",
+  "grd.r3": "The ground wire lets a large current flow. Nobody touches the stove; fetch a grown-up now.",
+  "grd.r4": "The jammed motor takes too much current for the wires.",
+  "grd.r5": "The two wires meet, so a very large current flows.",
+  "grd.r6": "31 A is more than a 20 A line may carry.",
+  "grd.r7": "The wires are joined, so a very large current flows.",
+  "grd.r8": "All the strings together take too much for the line.",
+  "grd.r9": "The two wires meet, so a very large current flows.",
+  "grd.r10": "The ground wire gives a very easy way back. Nobody touches the oven; fetch a grown-up now.",
+  "grd.r11": "Part of the current does not come back. Nobody reaches in: shout for a grown-up now.",
+  "grd.r12": "Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.",
+  "grd.r13": "8 mA leak away, which is more than about 5 mA. If you see a wet outlet, keep away and tell a grown-up now.",
+  "grd.r14": "Current goes astray through the hand. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.",
+  "grd.r15": "10 mA do not come back from the pool. Nobody goes in or touches the water. Tell a grown-up now; call 911 if someone is hurt.",
+  "grd.r16": "15 mA run astray. Stay away and tell a grown-up now.",
+  "grd.r17": "The current goes astray through a person. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.",
+  "grd.r18": "10 mA are missing between out and back.",
+  "grd.r19": "6 mA are just above the limit of about 5 mA. Nobody touches a wet mixer. Tell a grown-up now.",
+  "grd.r20": "25 mA go to the soil. Keep away from the grass and tell a grown-up now.",
+  "grd.r21": "Thick plastic keeps the copper out of reach, so nobody can touch it.",
+  "grd.r22": "The shutters keep a thing from reaching the live part.",
+  "grd.r23": "Two layers of plastic keep the metal parts away from the wires.",
+  "grd.r24": "Height keeps the lines out of reach.",
+  "grd.r25": "The locked door keeps people out.",
+  "grd.r26": "The hand meets no metal at all.",
+  "grd.r27": "The plate covers the wires, so nobody can touch them.",
+  "grd.r28": "The coating leaves nothing bare to touch halfway in.",
+  "grd.r29": "The closed plastic base has no metal contact at all.",
+  "grd.r30": "Distance is a cover too. Nobody climbs the fence, not even for a ball."
+ },
+ "words": {
+  "It trips a little later": "It trips a bit later",
+  "It cuts off the power": "It cuts the power",
+  "nothing, 1 mA is below its limit": "nothing, 1 mA is too little",
+  "No, all the current comes back": "No, all of it comes back",
+  "It would go through the helper, too": "It would pass into the helper",
+  "A large current flows, the breaker trips": "A large current trips the breaker",
+  "The case can shock whoever touches it": "The case can shock a person",
+  "No metal that you touch can get live": "No metal to touch gets live",
+  "Leave it alone, tell a grown-up": "Leave it, tell a grown-up",
+  "Out of the room, shout for a grown-up": "Leave the room, shout",
+  "Each one stops something else": "Each stops something else"
+ }
+}

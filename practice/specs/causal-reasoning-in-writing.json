@@ -1,0 +1,954 @@
+{
+ "topic": "causal-reasoning-in-writing",
+ "learner": "self",
+ "understand": {
+  "two": "that two things go together, or that one follows the other, does not yet show that one makes the other",
+  "why": "four other explanations to check: a third thing makes both; it is the other way round; it is chance; it is only the order in time",
+  "how": "better grounds: a fair comparison (everything alike but one thing), many tries, taking the cause away, and a known way in which A could make B",
+  "need": "necessary: without it, no effect; sufficient: with it, the effect always comes; many causes are neither: they help or make it more likely",
+  "word": "cause, lead to, make, because, due to, thanks to: each of them claims a cause",
+  "open": "if the cause is not shown, it may still be the cause; say “may”"
+ },
+ "can": {
+  "other": {
+   "claim": "explain",
+   "does": "finds the other explanation that a note points to"
+  },
+  "need": {
+   "claim": "explain",
+   "does": "tells necessary, sufficient and helping causes apart"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests a cause and writes a sentence that fits"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "checks the causal words in a real text"
+  }
+ },
+ "errors": {
+  "else-as-t": {
+   "looks": "says that a third thing is behind it",
+   "suggests": "a new thing turns up in the note",
+   "next": "does this thing touch both, or only one?"
+  },
+  "else-as-r": {
+   "looks": "turns cause and effect round",
+   "suggests": "both seem linked",
+   "next": "ask: which was there first?"
+  },
+  "else-as-g": {
+   "looks": "takes the cause as shown",
+   "suggests": "the claim sounds likely",
+   "next": "ask: was anything else different, too?"
+  },
+  "else-as-c": {
+   "looks": "calls it chance",
+   "suggests": "the note sounds unsure",
+   "next": "count the cases in the note: is there more than a handful?"
+  },
+  "need-as-n": {
+   "looks": "calls it needed",
+   "suggests": "the thing sounds important",
+   "next": "ask: does the text name another way that works without it?"
+  },
+  "need-as-s": {
+   "looks": "calls it enough",
+   "suggests": "the result does come in the example",
+   "next": "ask: does it always come, or only sometimes?"
+  },
+  "need-as-b": {
+   "looks": "calls it both",
+   "suggests": "the link seems very close",
+   "next": "test both halves: with it always? without it never?"
+  },
+  "need-as-h": {
+   "looks": "calls it only a help",
+   "suggests": "other things are named as well",
+   "next": "does the text say “never without it” or “always with it”?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-else-could-it-be",
+   "can": "other",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "else",
+    "groups": {
+     "t": "A third thing could make both",
+     "r": "It could be the other way round",
+     "g": "The cause is well shown",
+     "c": "It could be chance: too few cases"
+    },
+    "items": [
+     {
+      "t": "Claim: Ice cream causes sunburn.\nNote: On hot, sunny days people buy more ice cream and also stay outside longer.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The umbrellas bring the rain.\nNote: People open them when the first drops fall.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The net saves the cherries.\nNote: Of 40 trees alike, 20 drawn by lot got a net. Only those kept their fruit.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The red pen brings good grades.\nNote: She has used it for one test so far.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: Long arms make children write better.\nNote: Older children have longer arms and more years of writing behind them.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The guards make the place dangerous.\nNote: The town sent them there after 4 thefts.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The hum comes from the fridge.\nNote: Each of the twelve times it was unplugged, the hum stopped; plugged in, it came back.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Our dog feels storms coming.\nNote: He howled once, in May, and it stormed that night.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: The cawing of the crows makes the leaves fall.\nNote: When the days get short, crows gather and trees drop their leaves.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Practice makes him love the piano.\nNote: He loved it from the first day, and that is why he practices so much.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Salt keeps the water from freezing at 30 degrees Fahrenheit.\nNote: In 15 tries, two cups stood side by side in the same freezer. Each time only the cup without salt froze.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The new bench draws foxes.\nNote: One fox has been seen near it, on the day it was set up.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: The night bus makes people tired.\nNote: Its riders come from the late shift and have been up for 16 hours.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The thermometer on the wall heats the room.\nNote: It rises only after the room has become warm.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Reading the list aloud helps to remember it.\nNote: 100 pupils were split by lot; the group that read aloud knew more words.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Moving the clock stopped the hiccups.\nNote: It happened on Sunday; nobody has tried it again.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: Streetlights make the houses expensive.\nNote: In the center there are more lamps, and people pay more to live there.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The long line makes the bakery good.\nNote: It was known for its bread for 20 years before people began to line up.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The valve causes the drip.\nNote: With the old valve it dripped on 30 days of 30; with a new one, on none. Nothing else was changed.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Blue shirts help us win.\nNote: We wore them in two games and won both.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: Wearing gloves makes the lake freeze.\nNote: When it gets cold, people put on gloves, and later there is ice.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Being chosen as captain made her calm.\nNote: The team chose her because she was the calmest of all.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The poster brought more guests.\nNote: Ten towns drawn by lot got one, and ten did not; those with a poster had a third more guests.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The new path tires the horses.\nNote: On its first day, one of the horses lay down.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: The rooster and the baker wake each other.\nNote: Both get up when it begins to get light.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: His many letters made them friends.\nNote: They had been friends since school; when he moved away, he began to write.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Shade slows this moss.\nNote: From one patch, 50 bits were set in shade and 50 in light, with the same water. All 50 in shade grew less.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: Whistling makes the bus come.\nNote: This morning at 8 I whistled, and there it was.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     },
+     {
+      "t": "Claim: Homes with a piano have better readers, so the piano does it.\nNote: Homes with more money and time have more pianos and also more books.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "r": "else-as-r",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The scarecrow brings the crows.\nNote: It was set up because so many crows had come to the field.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "t": "else-as-t",
+       "g": "else-as-g",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The glue fails because of damp.\nNote: 60 joints from one jar were set in dry and damp rooms of the same heat; only the damp ones failed.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "c": "else-as-c"
+      }
+     },
+     {
+      "t": "Claim: The ring brings luck in games.\nNote: He put it on last night and won a round of cards.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "t": "else-as-t",
+       "r": "else-as-r",
+       "g": "else-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "needed-enough-or-a-help",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "n": "Needed, but not enough",
+     "s": "Enough, but not needed",
+     "b": "Needed and enough",
+     "h": "A help: neither needed nor enough"
+    },
+    "items": [
+     {
+      "t": "The chest opens only with THE KEY, and one has to press the lever, too.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "The lamp goes on when you press THE LEFT SWITCH, and the right switch works just as well.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "The bell rings whenever THE ROPE IS PULLED, and it never rings otherwise.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "Pupils who take NOTES remember more on average. Some forget all the same, and some remember without them.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "Nobody gets into the finals without WINNING THE FIRST ROUND, but three more rounds must be won.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "TEN POINTS IN ONE THROW wins the game at once. One can also win by collecting them.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "In this game, WHOEVER HOLDS THE BLUE CARD AT THE END has lost, and nobody else has.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A NOTICE IN THE PAPER often brings guests. In May it brought none, and in June they came without one.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "The seeds sprout only if they get WATER, and it must also be warm.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A BUCKET OF WATER puts out the campfire. Sand would do it, too.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "The gate opens when, and only when, THE RIGHT CODE is typed.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "SUNSHINE on the day of the fair usually means more visitors, though last year they came in the rain.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "One needs A TICKET for the show, and one has to be there before the doors close.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "MISSING THREE DEADLINES puts you off the list, and so does one lie.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "The door is unlocked exactly as long as THE GREEN LAMP is on.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A GOOD NIGHT’S SLEEP makes it likelier that you find the mistake. It is no promise, and some find it at midnight.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "No bread rises here without YEAST, but in the cold it will not rise either.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "IF ONE BULB OF THE CHAIN IS BROKEN, the chain is dark. It is also dark when the plug is out.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "You are a member from the moment YOUR NAME IS IN THE BOOK, and not one minute before.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "LONG LEGS help a runner. Yet the record is held by somebody with short ones, and many with long legs are slow.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "A choir of this kind needs LOW VOICES. With low voices alone it is not one yet.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "SMOKE IN THE HALL sets off the alarm every time, and so does the red button.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "In this club, a proposal passes if MORE THAN HALF VOTE FOR IT, and fails if not.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A LOUD VOICE can win a quarrel. Some win it with a whisper, and some shout and lose.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "Without A MAP we would never have found the hut. We also needed three hours of daylight.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A CROSS IN ANY OF THE THREE BOXES sends the letter back. A missing stamp has the same result.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "The number is even whenever ITS LAST DIGIT IS 0, 2, 4, 6 OR 8, and never otherwise.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "KNOWING THE TEACHER WELL may make a talk easier. Some freeze all the same, and some speak well to strangers.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     },
+     {
+      "t": "To play a duet you need A SECOND PLAYER, and the two of you need the notes.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "s": "need-as-s",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "IN THIS LIBRARY, BEING UNDER TWELVE makes the card free. So does being over seventy.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "n": "need-as-n",
+       "b": "need-as-b",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "In this town the ferry runs on days when THE FLAG IS UP, and on those days only.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "h": "need-as-h"
+      }
+     },
+     {
+      "t": "A FAST START often helps in this race. In March the slowest starter won.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "n": "need-as-n",
+       "s": "need-as-s",
+       "b": "need-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-claim-four-doubts",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "pupils who eat breakfast at school are late less often.",
+      "c": "Eating breakfast at school makes pupils punctual.",
+      "t": "an early bus brings some pupils in time for breakfast and for the lesson"
+     },
+     {
+      "n": "on streets with many trees, more people know their neighbors.",
+      "c": "Trees make people friendly.",
+      "t": "where people have lived for a long time, trees have grown and neighbors have met"
+     },
+     {
+      "n": "the more books a class borrows, the more plants stand on its windowsill.",
+      "c": "Plants make a class read.",
+      "t": "a teacher who likes to look after things may bring both"
+     },
+     {
+      "n": "players who own two rackets win more games.",
+      "c": "A second racket helps to win.",
+      "t": "those who play a lot buy a second one and are also in practice"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "notes, invented: {n} a claim: “{c}”",
+   "ask": "draw an arrow from the cause to the effect | now draw the other possibilities: a third thing with arrows to both; the arrow turned round; no arrow at all, only chance | write under each drawing what it would mean here; for the third thing you can compare: {t} | say how one could find out: what would you compare, and what would have to stay the same? | write one sentence for a text that says no more than the notes show; use “may,” “goes together with” or “came after” | check three marks: your third thing touches both sides; in your test only one thing is different; your sentence does not say “because”",
+   "watch": [
+    {
+     "see": "your third thing touches only one side",
+     "means": "then it cannot explain why the two go together",
+     "next": "draw both arrows from it and say each one aloud"
+    },
+    {
+     "see": "you turned the arrow and it makes no sense",
+     "means": "that is good; you can cross this one out",
+     "next": "write why, and go on"
+    },
+    {
+     "see": "your test compares before and after only",
+     "means": "other things change with time, too",
+     "next": "add a second group that gets nothing new"
+    },
+    {
+     "see": "your sentence sounds weak to you",
+     "means": "it is as strong as the notes",
+     "next": "what would you have to find out to write “because”?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hunt-for-because",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a page from a schoolbook on history or nature"
+     },
+     {
+      "t": "a report about a game or a match"
+     },
+     {
+      "t": "a text of your own"
+     }
+    ]
+   },
+   "materials": "{t}, a pencil, paper",
+   "setup": "take {t}",
+   "ask": "underline each word that claims a cause: because, so, due to, thanks to, made, led to, that is why | choose three of them | for each write: A made B | ask: could it be a third thing, the other way round, or chance? does the text tell how it is known? | write beside each: shown, likely, or only said | write the weakest one anew so that it says only what is known | check two marks: each of the three has its two sides A and B; the new sentence uses a more careful word than the old one",
+   "watch": [
+    {
+     "see": "you find no such word",
+     "means": "a cause can also hide in a verb such as “ruined” or “saved”",
+     "next": "look at the verbs"
+    },
+    {
+     "see": "“so” does not mean a cause here",
+     "means": "right: “so tired” and “so far” are other uses",
+     "next": "put “for this reason” in its place and see if it fits"
+    },
+    {
+     "see": "all three are only said",
+     "means": "short texts often leave the proof out",
+     "next": "that does not make them false; note what you would ask the writer"
+    },
+    {
+     "see": "it is a story, not a report",
+     "means": "stories make their own causes",
+     "next": "choose another text"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to build the text: chain, several causes, several effects": "cause-and-effect-writing",
+  "the name of the slip after, so because": "logical-fallacies",
+  "steps in a chain": "cause-and-effect-chains"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/causation-probabilistic/",
+  "https://plato.stanford.edu/entries/necessary-sufficient/",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "else": "Somebody claims a cause. What does the note show? Tap one. Then tap the check mark.",
+  "else.t": "the note names something that works on both sides",
+  "else.r": "the note shows that the supposed effect came first or brings the supposed cause",
+  "else.g": "the note tells of a fair comparison or of many tries in which only this one thing changed",
+  "else.c": "the note shows that it was seen only once or twice",
+  "else.t1": "The sun brings on both.",
+  "else.r1": "The drops come first, then the umbrellas.",
+  "else.g1": "The trees were alike and drawn by lot; only the net was different.",
+  "else.c1": "One test is no pattern.",
+  "else.t2": "Age makes both arms and writing grow.",
+  "else.r2": "The thefts came first and brought the guards.",
+  "else.g2": "Only the plug changed, and it was tried twelve times.",
+  "else.c2": "A dog howls now and then, and once a storm followed.",
+  "else.t3": "Fall brings both.",
+  "else.r3": "The love was there first.",
+  "else.g3": "The cups were alike except for the salt.",
+  "else.c3": "One fox on one day may have come anyway.",
+  "else.t4": "The late shift puts them on the bus and makes them tired.",
+  "else.r4": "The room gets warm first, and the thermometer follows.",
+  "else.g4": "By lot, the two groups were alike to begin with.",
+  "else.c4": "Hiccups stop by themselves, and this was one case.",
+  "else.t5": "Lying in the center brings both lamps and high prices.",
+  "else.r5": "Good bread came first, and the line followed.",
+  "else.g5": "One part was changed, and the drip was gone.",
+  "else.c5": "Two wins can happen in any shirt.",
+  "else.t6": "The cold is behind both.",
+  "else.r6": "She was calm before she was chosen.",
+  "else.g6": "Twenty towns were compared, and chance decided who got a poster.",
+  "else.c6": "One horse on one day tells little.",
+  "else.t7": "The light wakes both of them.",
+  "else.r7": "The friendship is older than the letters.",
+  "else.g7": "The bits came from one patch, and only the light was different.",
+  "else.c7": "The bus comes on most mornings without whistling.",
+  "else.t8": "Money and time can bring both the piano and the books.",
+  "else.r8": "The crows were there before it stood there.",
+  "else.g8": "Heat and glue were the same, so the damp remains.",
+  "else.c8": "Somebody wins every round.",
+  "need": "What is the thing in capitals for the result? Tap one. Then tap the check mark.",
+  "need.n": "without it nothing happens, but it does not do it alone",
+  "need.s": "it always does it, but something else can do it as well",
+  "need.b": "with it the result always comes, and without it never",
+  "need.h": "it makes the result more likely, but the result can come without it and can fail with it",
+  "need.n1": "No key, no opening; but the lever is needed as well.",
+  "need.s1": "Each switch does it alone, so neither one is needed.",
+  "need.b1": "“Whenever” and “never otherwise” are both there.",
+  "need.h1": "It works on average, not always and not only.",
+  "need.n2": "The first round is a must, and it is only a beginning.",
+  "need.s2": "It is enough, and there is another road.",
+  "need.b2": "The card decides it alone, both ways.",
+  "need.h2": "It can fail, and it can be done without.",
+  "need.n3": "Water alone, in the cold, is not enough.",
+  "need.s3": "The bucket is enough; the sand shows that it is not needed.",
+  "need.b3": "“When, and only when” says both.",
+  "need.h3": "“Usually” and last year’s rain show that it is only a help.",
+  "need.n4": "A ticket without being on time does not help.",
+  "need.s4": "It is enough, but the lie is another way off the list.",
+  "need.b4": "Lamp on, door open; lamp off, door locked.",
+  "need.h4": "Likelier is the word for a help.",
+  "need.n5": "Yeast has to be there, and warmth as well.",
+  "need.s5": "One broken bulb does it; the plug could do it, too.",
+  "need.b5": "In the book: member. Not in the book: no member.",
+  "need.h5": "Both exceptions are named.",
+  "need.n6": "They must be there, and others must join them.",
+  "need.s6": "The button shows that there need not be smoke.",
+  "need.b6": "Both cases are ruled by the same thing.",
+  "need.h6": "It is neither always nor only the voice.",
+  "need.n7": "The map was a must, but it was not all.",
+  "need.s7": "The cross is enough, but not the only reason.",
+  "need.b7": "With such a digit always, without it never.",
+  "need.h7": "It helps some people on some days.",
+  "need.n8": "Without a second player there is no duet, and without notes there is none, either.",
+  "need.s8": "Under twelve is enough; the over-seventies show it is not needed.",
+  "need.b8": "Flag and ferry always go together.",
+  "need.h8": "March shows that one can win without it, and “often” is not always."
+ }
+}

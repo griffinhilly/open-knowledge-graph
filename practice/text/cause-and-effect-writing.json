@@ -1,0 +1,195 @@
+{
+ "title": "Cause-and-effect writing",
+ "intro": "You are learning to show in writing what brought something about, or what came of it. Your words should claim as much as you know.",
+ "errors": {
+  "shape-as-m": {
+   "means": "Many things named can look like many causes.",
+   "next": "Ask whether each one leads to the end, or one leads to the next."
+  },
+  "shape-as-o": {
+   "means": "Many things that happen can look like many effects.",
+   "next": "Ask whether the results come from the same thing or from one another."
+  },
+  "shape-as-k": {
+   "means": "Things that follow one another can look like a chain.",
+   "next": "Take one step out. Does the next one still happen?"
+  },
+  "shape-as-z": {
+   "means": "There may be no “because,” and you took it for mere order in time.",
+   "next": "Look for a verb or phrase that says one thing brought about another."
+  },
+  "claims-a-cause": {
+   "means": "A clear, strong sentence may claim a cause, or an only cause, that the notes do not show.",
+   "next": "Find the note that shows this very step."
+  },
+  "says-too-little-or-wrong": {
+   "means": "Careful words can seem right even when they leave out what is shown or add what is not.",
+   "next": "Go through the notes once more. What is certain?"
+  }
+ },
+ "tasks": {
+  "which-shape-has-it": {
+   "title": "Which shape is it?",
+   "about": "This checks that you can see how causes and effects are arranged."
+  },
+  "verb-as-strong-as-the-notes": {
+   "title": "Choose the verb",
+   "about": "This checks that you can choose words that claim as much as is known."
+  },
+  "draw-it-before-you-write": {
+   "title": "Draw before you write",
+   "materials": "paper and pencil",
+   "setup": "Made-up notes:\n{n}",
+   "say": "Draw a box for each note. Draw arrows for “made” or “helped to make.”\nName the shape: several arrows into one box, several out of one box, or a chain. Then compare:\n{s}.\nPut a question mark on each arrow that the notes do not show.\nWrite five or six sentences that follow your arrows. Open with the shape, for example “Two things led to …” or “It began with …”\nUse a careful verb at each question mark.\nCheck three marks:\nEvery arrow is in your text.\nEvery question mark has “may,” “probably” or “seems.”\nNo sentence only says “then.”",
+   "watch": [
+    {
+     "see": "If your drawing has arrows in all directions.",
+     "means": "Real cases are often like that.",
+     "next": "Keep the four boxes that matter most for your point."
+    },
+    {
+     "see": "If your paragraph turned into a story.",
+     "means": "The arrows got lost.",
+     "next": "At each “then,” ask what brought it about."
+    },
+    {
+     "see": "If you have no question mark.",
+     "means": "Perhaps all is shown, or you believed it too fast.",
+     "next": "Ask of each arrow which note says so."
+    },
+    {
+     "see": "If your shape differs from the one given.",
+     "means": "Some notes allow two shapes.",
+     "next": "Say which arrow makes the difference."
+    }
+   ]
+  },
+  "answer-the-other-cause": {
+   "title": "Answer the other cause",
+   "materials": "paper and pencil",
+   "setup": "Your claim: “{c}.”\nYour ground: {g}.\nWhat a reader may think: {r}.",
+   "say": "Write a paragraph. First give your cause and its ground.\nThen let the other explanation speak in one sentence: “One could also think that …”\nAnswer it honestly. Say why it does not fit, or say that it may have helped too. Then compare:\n{a}.\nChoose your verbs again. Does “caused” still stand, or is it now “helped to cause”?\nCheck three marks:\nThe friends of the other explanation would agree with how you state it.\nYour answer gives a fact.\nThe last sentence is only as strong as your facts.",
+   "watch": [
+    {
+     "see": "If your answer is only “That is not so.”",
+     "means": "Your reader now has two claims and no fact.",
+     "next": "Find the note that speaks against it."
+    },
+    {
+     "see": "If you found that both could be true.",
+     "means": "That is often the best result.",
+     "next": "Write “both,” and say which weighs more, if you know."
+    },
+    {
+     "see": "If the other explanation wins.",
+     "means": "It is good that you looked.",
+     "next": "Write the paragraph the other way round."
+    },
+    {
+     "see": "If you think of a third explanation.",
+     "means": "That helps your reader.",
+     "next": "Name it in one sentence, and say what you would need to find out."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "shape": "How are causes and effects arranged here? Tap one. Then tap the check mark.",
+  "shape.m": "different things work together toward one result",
+  "shape.o": "one thing has results that stand side by side",
+  "shape.k": "each step brings on the one after it",
+  "shape.z": "the text tells an order in time and claims no cause",
+  "shape.m1": "Illness, cold and missing posters each did their part.",
+  "shape.o1": "All three come from the bridge.",
+  "shape.k1": "Gutter, water, damp, books: each leads to the next.",
+  "shape.z1": "Three times of day, and none is said to bring on another.",
+  "shape.m2": "Two reasons lead to the dark honey.",
+  "shape.o2": "“It also” leads back to the one drought.",
+  "shape.k2": "Clock, bus, walk, dog: take one away, and the next falls out.",
+  "shape.z2": "It is the order of a walk.",
+  "shape.m3": "Three things side by side explain why it did well.",
+  "shape.o3": "One early start, three results.",
+  "shape.k3": "Each step makes the next one possible.",
+  "shape.z3": "Two dates, and nothing ties them.",
+  "shape.m4": "“Together” joins the three.",
+  "shape.o4": "The question asks for the results of one thing.",
+  "shape.k4": "Each half sentence picks up the one before.",
+  "shape.z4": "“Then” gives only the order.",
+  "shape.m5": "“No single thing” says that there were several causes.",
+  "shape.o5": "All three were gifts of one week.",
+  "shape.k5": "“So … so … which” is a row of links.",
+  "shape.z5": "Paint does not bring parcels, and the text does not say so.",
+  "shape.m6": "Two reasons, one flat bread.",
+  "shape.o6": "Everything goes back to the key.",
+  "shape.k6": "The end of each sentence begins the next.",
+  "shape.z6": "A life in four places, with no reason given.",
+  "shape.m7": "Leaves and ice work on the same path.",
+  "shape.o7": "Silent clocks, ships and schools all feel one strike.",
+  "shape.k7": "Cat, ink, blot, wrong course: one after the other.",
+  "shape.z7": "Three days, three events.",
+  "shape.m8": "The question asks for causes, and there are three.",
+  "shape.o8": "“Has done three things” leads back to the move.",
+  "shape.k8": "High song, hoarse, whisper, closer: one brings on the next.",
+  "shape.z8": "The order of pages is no cause.",
+  "verb.i1": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i1.why": "Only the order is known.",
+  "verb.i2": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i2.why": "The innkeeper gives the reason in the letter.",
+  "verb.i3": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i3.why": "A fair test shows the cause, but nine grew without light.",
+  "verb.i4": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i4.why": "Two reasons are possible, and none is shown.",
+  "verb.i5": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i5.why": "Five times on and off is good ground for a cause.",
+  "verb.i6": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i6.why": "The two go together; what makes what is open.",
+  "verb.i7": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i7.why": "The way from cause to effect was seen.",
+  "verb.i8": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i8.why": "Two things changed at once, so they cannot be told apart.",
+  "verb.i9": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i9.why": "The notes speak of no effect.",
+  "verb.i10": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i10.why": "Soil and water were the same; the place was different, but two are few.",
+  "verb.i11": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i11.why": "She gives the reason herself.",
+  "verb.i12": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i12.why": "There is a known way in which it could happen, but other causes are not ruled out.",
+  "verb.i13": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i13.why": "The lot made the groups alike, yet not all passed.",
+  "verb.i14": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i14.why": "A link is easy to imagine, but it is not in the notes.",
+  "verb.i15": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i15.why": "All of them, on that night only, and a plain way in which it happens.",
+  "verb.i16": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i16.why": "Two things were changed at the same time.",
+  "verb.i17": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i17.why": "They told their reasons, and 50 named others.",
+  "verb.i18": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i18.why": "The dye itself was found in the river.",
+  "verb.i19": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i19.why": "Those who like the subject may choose the front; the seat need not do it.",
+  "verb.i20": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i20.why": "The sinking was measured on just that side.",
+  "verb.i21": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i21.why": "One case after another; the tea may or may not have helped.",
+  "verb.i22": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i22.why": "Two keys are not enough, so something is still missing.",
+  "verb.i23": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i23.why": "The drop came at once, and with fewer trips there is a plain reason.",
+  "verb.i24": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i24.why": "It is so each time, and wind is known to carry sound.",
+  "verb.i25": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i25.why": "Two things changed, and it was one evening.",
+  "verb.i26": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i26.why": "Ten times with and without her.",
+  "verb.i27": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i27.why": "The number was the same without the talk.",
+  "verb.i28": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i28.why": "Only what was open was hit, right after the frost.",
+  "verb.i29": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i29.why": "The road came to where people were, so it could also be the other way round.",
+  "verb.i30": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i30.why": "“None alone” means that they did it together."
+ }
+}

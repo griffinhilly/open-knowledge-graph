@@ -19,59 +19,84 @@ status: validated
 # Revision as Rhetorical Craft
 
 ## Core Idea
-Revision is not just error correction but an opportunity to strengthen rhetorical effect, clarify arguments, and improve persuasiveness. This requires stepping back to ask: What does my audience actually need? What's my strongest evidence and why might I have buried it? Where could I be more concise or detailed? What will make this more compelling? Effective revision involves multiple passes focusing on different concerns: big-picture argument, organization, paragraph coherence, sentence clarity, and sentence-level choices. Professional writers revise extensively; first drafts are rarely final.
+Revising is more than mending mistakes: you ask what your text does to a reader. What will this reader ask first, and is the answer there in time? Is the best thing hidden in the middle? Put it first or last. The facts stay the same, while order, words and details can change.
 
 ## How It's Best Learned
-Revise a completed draft for a single, specific rhetorical purpose: perhaps to strengthen emotional appeal, make it more accessible, or improve logical flow. Notice what changes and what stays. This focused approach develops the ability to revise strategically.
+1. Name your reader and what that person wants to do after reading.
+2. Write down the first three questions this reader will have.
+3. Look for the answers in your draft. Add the missing one, and move the late one forward.
+4. Mark your strongest line. Put it at the beginning or the end.
+5. Cut what this reader knows or does not need.
+6. Turn one judging word into something that can be seen or counted.
+7. Read it as that reader.
+8. Check that no fact has grown.
+
+One goal for each round is enough. If you are stuck, give the page to a partner, who may say only one question. On your own, read it again tomorrow.
 
 ## Common Misconceptions
-Revision is not proofreading; proofreading is just the final step. Another misconception is that you should revise while drafting; separating drafting from revision produces better results because you can't simultaneously invent and critique effectively.
+- “Revising means correcting.” Correcting makes a text clean, and revising makes it work.
+- “A good text is good for everybody.” A visitor by night needs another note than a neighbor.
+- You may think “Stronger means louder.” The right place does more than “very” or “incredible.”
+- “My first sentence must stay first.” It often only warmed you up.
+- “You must never revise while you draft.” Many writers do, so just do not let it stop you.
 
 ## Questions
 
 ```yaml
-- question: "A student finishes a draft, then spends an hour checking for spelling errors, fixing comma splices, and correcting a misquotation. Has she revised her draft?"
+- question: "“We need 40 dollars.” What does the reader ask first?"
   type: multiple-choice
   options:
-    - "Yes — error correction is the core purpose of revision"
-    - "No — this is proofreading, which addresses surface errors; revision requires reconsidering argument, organization, paragraph coherence, and rhetorical effect"
-    - "Partially — error correction is one of several revision passes and counts as revision"
-    - "Yes, if she also checked that each paragraph had a topic sentence"
+    - "How many dollars?"
+    - "What is it for?"
+    - "Who invented the dollar?"
+    - "Is it 40 or more?"
   answer: 1
-  explanation: "Proofreading and revision are distinct operations. Proofreading addresses surface errors (spelling, punctuation, typos) and is typically the final step. Revision addresses the rhetorical effectiveness of the writing — whether the argument is defensible, whether the organization serves the reader, whether evidence is well-positioned, whether paragraphs deliver a clear point. A draft can be perfectly proofread and still fail rhetorically. Treating proofreading as revision is the most common mistake writers make about the revision process."
+  explanation: "The sum is in the sentence, but its purpose is missing. “We need 40 dollars for new strings” answers in time."
 
-- question: "A writer looks at a paragraph and asks: 'What is the one thing I want my reader to take from this paragraph, and does my draft actually deliver it?' She then rebuilds the paragraph around the answer. This approach exemplifies:"
+- question: "Before: “The room was very cold.” After: “In the room one could see one’s breath.” What did the change do?"
   type: multiple-choice
   options:
-    - "Surface revision focused on sentence-level clarity and word choice"
-    - "Reader-oriented revision — testing whether the paragraph delivers its intended rhetorical effect from the reader's perspective"
-    - "Proofreading at the paragraph level"
-    - "Structural revision focused on the document's overall argument"
-  answer: 1
-  explanation: "Reader-oriented revision shifts perspective from 'what did I mean?' to 'what will a reader experience?' The question 'what is the one thing the reader should take from this?' is inherently rhetorical — it asks whether the paragraph's function is being performed. This is different from surface revision (fixing sentences) and from global argument revision (checking the thesis). It's the paragraph-level test of rhetorical effectiveness."
+    - "It cut a word that the reader did not need"
+    - "It answered where the room was"
+    - "It turned a judgment into something to see"
+    - "It moved the point to the end"
+  answer: 2
+  explanation: "“Very cold” is a judgment. Breath in the air is something that the reader can see and judge."
 
-- question: "Separating the drafting phase from the revision phase — completing a draft before beginning to revise — produces better results than revising while drafting."
+- question: "A note about the same bridge can be right for a neighbor and useless for a visitor."
   type: true-false
   answer: true
-  explanation: "Drafting and revising require opposing cognitive orientations. Drafting requires generative openness — getting ideas down without excessive self-criticism. Revising requires critical detachment — evaluating what's already on the page as a reader would. Trying to do both simultaneously creates interference: the critical voice inhibits idea generation, and the generative impulse resists criticism. Completing a draft first then returning with fresh eyes allows each process to do its work fully."
+  explanation: "The neighbor knows the way round. The visitor needs it on a map or in words."
 
-- question: "Professional writers revise extensively because they lack the skill to produce polished first drafts; experienced writers eventually reach a level where first drafts require little revision."
+- question: "To make a text stronger, you may make its numbers a little larger."
   type: true-false
   answer: false
-  explanation: "This inverts the relationship between experience and revision. Professional writers revise *more* than beginners, not less — because they understand that the first draft is raw material, not the product. The drafting phase is for inventing and discovering ideas; the revision phase is where the writing is actually made. The insight that 'writing is rewriting' is not a concession to failure but a description of how good prose is produced. More experienced writers often see more revision opportunities, not fewer."
+  explanation: "Place, words and details may change. The facts may not, or your reader will stop believing you."
 
-- question: "What does it mean to 'think like your reader' during revision, and what specific questions should you ask that you wouldn't ask while drafting?"
+- question: "“The path is closed.” Rewrite it for somebody who walks there every morning. Say what you added and why."
   type: short-answer
-  answer: "Thinking like your reader means temporarily setting aside your own intentions and knowledge and asking what someone who doesn't share them would experience. Specific revision questions include: What does this paragraph raise that my draft doesn't answer? Where does my argument skip a step that's obvious to me but won't be to a reader? What's my strongest point, and is it in a position of emphasis — or buried? What would a skeptical reader object here, and have I answered that objection? What is the one thing this paragraph is trying to deliver?"
-  explanation: "While drafting, you know what you mean, which makes it nearly impossible to see the gap between what you wrote and what a reader will understand. Revision requires manufactured distance — you must read your own draft as if encountering it for the first time. The questions above all probe the gap between authorial intent and reader experience. This is why time between drafting and revision helps: you temporarily forget your intentions and can read the text more like a stranger."
+  answer: "For example: From Monday the river path is closed for two weeks, so go by Mill Street. I added when, how long and the other way."
+  explanation: "A good answer names a question of this reader and answers it. The facts may be invented here."
 ```
 
 ## Explainer
 
-You've learned revision strategies — techniques for rereading your draft with critical distance — and global revision, which addresses large-scale argument and organization rather than surface errors. The next step is understanding revision not as repair but as a craft practice: the stage of writing where you shift from *inventing* ideas to *shaping their effect on a reader*. Professional writers typically spend more time revising than drafting. The first draft is raw material; revision is the making. This distinction reframes what revision is for: not fixing what went wrong, but discovering what the piece is actually trying to do and building the draft that does it.
+While you draft, you know what you mean. Your reader does not. So change chairs, and read as the person who gets the text.
 
-The reframe that unlocks revision as craft is thinking like your reader rather than your draft. When drafting, you know what you mean and you're trying to get it down. When revising, you must temporarily forget your own intentions and ask what a reader who doesn't share them would actually experience. **Reader-oriented revision** asks: What question does this paragraph raise that the draft doesn't answer? Where does the argument skip a step that seems obvious to me but won't be to anyone else? What's my strongest point, and is it in a position of emphasis — or buried in the middle? What would a skeptical reader object here, and have I answered that objection? The answers reveal the gap between the argument you think you made and the argument a reader encounters.
+Here is one example, with invented notes. The old bridge closes for six weeks from May 2. The way round takes ten minutes. The wood is rotten in two places.
 
-**Multi-pass revision** is the practical structure. Different concerns compete for attention simultaneously, and trying to address them all at once typically means addressing none of them well. Separate passes might focus on: argument (Is the thesis defensible? Does every section serve it?), organization (Is the sequence logical? Does each part earn its position?), paragraph coherence (Does each paragraph have a clear claim that its evidence and analysis support?), sentence clarity (Is each sentence unambiguous? Are there wasted words?), and finally surface errors. The passes don't need to be rigid, but the principle — attend to one level of the writing at a time — prevents the blur of trying to fix everything simultaneously.
+The draft says: “It has been decided, after the wood was looked at and found to be rotten in two places, that the bridge, which is old, will be closed, and this from May 2, for six weeks.”
 
-**Rhetorical revision** specifically asks which moments in your draft are doing rhetorical work — building credibility, generating engagement, earning the reader's agreement — and which are merely filling space. A paragraph that competently reports evidence but produces no insight may be accurate but inert. The key revision question is: what is the *one thing* a reader should take from this paragraph? If the draft doesn't deliver that clearly, rebuild the paragraph around it. The test of revision is not that the draft is polished — it's that a reader will experience the argument the way you intend. Everything that fails that test is revision material.
+Your reader crosses the bridge each morning. The first question is “When, and how do I get to work?”
+
+Round 1 puts the answer first: “From May 2 the old bridge is closed for six weeks.”
+
+Round 2 adds what is missing: “The way past the mill takes ten minutes more.”
+
+Round 3 cuts. “It has been decided” and “which is old” do nothing for this reader.
+
+Round 4 gives the reason, last and short: “The wood is rotten in two places.”
+
+A reader in another town would want the reason first. The facts are the same, and the order is different.
+
+The first and the last place in a text are strong. Use them for what matters most to this reader. Nothing in the new note was made larger. You only thought about who was reading.

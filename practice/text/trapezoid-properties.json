@@ -1,0 +1,229 @@
+{
+ "title": "Trapezoids",
+ "intro": "You are learning what one pair of parallel sides settles, and what it leaves open.",
+ "errors": {
+  "stays-with-sometimes": {
+   "means": "The parallel sides settle this one, so “sometimes” does not fit.",
+   "next": "Try to draw one figure where it is true and one where it is false."
+  },
+  "rules-out-too-much": {
+   "means": "You ruled out a figure that can exist.",
+   "next": "Try to draw one that fits all the facts."
+  },
+  "thinks-every-trapezoid-is-isosceles": {
+   "means": "You took a fact of some trapezoids, such as equal legs, for a fact of all.",
+   "next": "Draw a lopsided one and test the sentence on it."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "thinks-the-midsegment-is-the-sum": {
+   "means": "The midsegment is half of the sum of the bases.",
+   "next": "Check that your midsegment is not longer than both bases."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "mixes-up-90-and-180": {
+   "means": "You swapped a right angle, 90°, and a straight line, 180°.",
+   "next": "Ask whether the two angles fill a square corner or a straight line."
+  },
+  "mixes-up-the-angles-of-a-trapezoid": {
+   "means": "You paired two angles that do not belong together.",
+   "next": "Find the two angles at one leg."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "takes-a-special-parallelogram-for-all": {
+   "means": "This holds for rectangles or rhombuses, not for every parallelogram.",
+   "next": "Test your answer on a very slanted one."
+  },
+  "mixes-up-the-two-definitions": {
+   "means": "You answered with the other definition.",
+   "next": "Read whether it says “exactly one” or “at least one”."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "thinks-equal-heights-are-enough": {
+   "means": "Equal heights are not enough when the widths differ.",
+   "next": "Work out the midsegment of each part."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "You started from the other base.",
+   "next": "Find the base named in the question and start there."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "mixes-up-median-and-midsegment": {
+   "means": "A median starts at a corner. A midsegment joins two middles.",
+   "next": "Look at where the line begins and ends."
+  },
+  "takes-the-middle-instead": {
+   "means": "You took the middle of the two numbers in the question.",
+   "next": "Say which length each number is: a base, the midsegment or a height."
+  },
+  "subtracts-the-sides": {
+   "means": "You subtracted where the mean of the bases is needed.",
+   "next": "The midsegment is half of the two bases together. Start from that."
+  },
+  "doubles-instead": {
+   "means": "You doubled the area.",
+   "next": "The midsegment times the height is already the whole area."
+  },
+  "adds-the-sides": {
+   "means": "You added the midsegment and the base.",
+   "next": "Double the midsegment first. Then take away the base you know."
+  }
+ },
+ "tasks": {
+  "the-mean-of-the-bases": {
+   "title": "The mean of the bases",
+   "about": "This checks that you can find a midsegment."
+  },
+  "two-angles-at-a-leg": {
+   "title": "Two angles at a leg",
+   "about": "This checks that you can use the 180° at one leg."
+  },
+  "always-sometimes-never-trapezoid": {
+   "title": "Always, sometimes, never",
+   "about": "This checks what is true for every trapezoid."
+  },
+  "bases-legs-and-diagonals": {
+   "title": "Bases, legs and diagonals",
+   "about": "This checks that you can use midsegments, areas and both definitions."
+  },
+  "cut-on-the-fold": {
+   "title": "Cut on the fold",
+   "materials": "a sheet of paper, a ruler, a sheet corner for right angles, a pencil, round-tip scissors",
+   "setup": "Fold the sheet once. Mark two points {h} cm apart on the fold. At right angles to the fold, draw {p} cm from the upper mark and {q} cm from the lower one. Join the ends. Cut both layers and open.",
+   "say": "1. How long are the bases? Check: {a} and {b} cm.\n2. Which parts must be equal?\n3. Fold the top base onto the bottom one. Measure the crease. Check: {m} cm.\n4. Work out the area, {s} square cm, and the legs, about {l} cm.\n5. Fold along a diagonal. It cuts the first crease in two. Compare each part with a base.\n6. Draw one with unequal legs. What still holds?",
+   "watch": [
+    {
+     "see": "If the crease comes out slanted:",
+     "means": "The bases do not lie on each other in full.",
+     "next": "Match the fold line first, then the bases."
+    },
+    {
+     "see": "If you use the whole difference of the bases for one leg:",
+     "means": "The two sides share it.",
+     "next": "Work out how far the longer base sticks out on one side."
+    },
+    {
+     "see": "If you say that every trapezoid has these equal angles:",
+     "means": "They come from the fold, and only equal legs give a fold line.",
+     "next": "Look at your trapezoid with unequal legs."
+    },
+    {
+     "see": "If you explain the mean with the diagonal:",
+     "means": "Two midsegments of triangles give half of one base and half of the other.",
+     "next": "Say whether this needs equal legs."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "asn": "On this page a trapezoid has exactly one pair of parallel sides. Is the sentence true for every trapezoid, for some, or for none? Tap one. Then tap the check mark.",
+  "asn.always": "It follows from the one pair of parallel sides.",
+  "asn.some": "You can draw one where it is true and one where it is false.",
+  "asn.never": "It would go against exactly one pair of parallel sides.",
+  "asn.w4": "If the parallel sides were equal, it would be a parallelogram.",
+  "asn.w7": "The straight way between the bases is the shortest.",
+  "asn.w9": "Each leg has 180° at its two ends.",
+  "asn.w12": "This needs one leg to stand upright on the bases.",
+  "asn.w13": "This is true only in an isosceles trapezoid.",
+  "asn.w15": "For example sides of 5, 5 and 5 with a base of 8.",
+  "asn.w23": "Then it would be a rectangle.",
+  "asn.w24": "The same leg has a second one, since 180 − 90 = 90.",
+  "asn.w28": "That happens in parallelograms.",
+  "asn.w29": "Two of them would lie at one leg and make less than 180°.",
+  "asn.w30": "Then it would be a parallelogram.",
+  "trz.i1": "How long is the midsegment? Tap one. Then tap the check mark.",
+  "trz.i1.why": "The midsegment is (6 + 14) ÷ 2 = 10.",
+  "trz.i2": "How long is the other base? Tap one. Then tap the check mark.",
+  "trz.i2.why": "Twice 11 is 22, and 22 − 8 = 14.",
+  "trz.i3": "How long is the longer base? Tap one. Then tap the check mark.",
+  "trz.i3.why": "The two bases add up to 26, so x = 10 and the longer one is 16.",
+  "trz.i4": "What is x? Tap one. Then tap the check mark.",
+  "trz.i4.why": "The two bases add up to 26, so 2x + 6 = 26.",
+  "trz.i5": "How large is the angle at the upper left? Tap one. Then tap the check mark.",
+  "trz.i5.why": "Both lie at the same leg: together 180°.",
+  "trz.i6": "What are the other three? Tap one. Then tap the check mark.",
+  "trz.i6.why": "The two at one base are equal, the two at one leg make 180°.",
+  "trz.i7": "What are the upper ones? Tap one. Then tap the check mark.",
+  "trz.i7.why": "Each is 180° minus the angle at its own leg.",
+  "trz.i8": "How large is the area? Tap one. Then tap the check mark.",
+  "trz.i8.why": "The midsegment is already the mean of the bases.",
+  "trz.i9": "How long is the other base? Tap one. Then tap the check mark.",
+  "trz.i9.why": "The midsegment is 60 ÷ 5 = 12, and 24 − 9 = 15.",
+  "trz.i10": "How long are its two parts, if the bases are 6 and 14? Tap one. Then tap the check mark.",
+  "trz.i10.why": "In each triangle the part is a midsegment: half of 6 and half of 14.",
+  "trz.i11": "What follows? Tap one. Then tap the check mark.",
+  "trz.i11.why": "Half of a plus half of b.",
+  "trz.i12": "How long is each leg? Tap one. Then tap the check mark.",
+  "trz.i12.why": "The longer base sticks out by 6 in all, 3 on each side: 3² + 4² = 25.",
+  "trz.i13": "How high is it? Tap one. Then tap the check mark.",
+  "trz.i13.why": "(20 − 10) ÷ 2 = 5, and 169 − 25 = 144.",
+  "trz.i14": "Why are they equal? Tap one. Then tap the check mark.",
+  "trz.i14.why": "Shared base, equal legs, equal base angles: SAS.",
+  "trz.i15": "What changes? Tap one. Then tap the check mark.",
+  "trz.i15.why": "Both books agree on everything that follows from one parallel pair.",
+  "trz.i16": "What does that book say? Tap one. Then tap the check mark.",
+  "trz.i16.why": "At least one means one or two.",
+  "trz.i17": "What is right? Tap one. Then tap the check mark.",
+  "trz.i17.why": "Exactly one means one and no more.",
+  "trz.i18": "What do you know? Tap one. Then tap the check mark.",
+  "trz.i18.why": "180 − 90 = 90.",
+  "trz.i19": "How long is the midsegment of the lower part? Tap one. Then tap the check mark.",
+  "trz.i19.why": "The lower part has the bases 8 and 11.",
+  "trz.i20": "Are the parts equal in area? Tap one. Then tap the check mark.",
+  "trz.i20.why": "With bases 5 and 11, the midsegments are 6.5 and 9.5.",
+  "trz.i21": "Which shape do they make? Tap one. Then tap the check mark.",
+  "trz.i21.why": "So the area of one is half of (a + b) × height.",
+  "trz.i22": "How long must it be? Tap one. Then tap the check mark.",
+  "trz.i22.why": "It is the midsegment.",
+  "trz.i23": "How long must it be? Tap one. Then tap the check mark.",
+  "trz.i23.why": "The width shrinks by 20 cm in all, and a quarter of that is 5 cm.",
+  "trz.i24": "How high is it? Tap one. Then tap the check mark.",
+  "trz.i24.why": "(11 − 5) ÷ 2 = 3 on each side: 25 − 9 = 16.",
+  "trz.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trz.i25.why": "The half is already in the 9.5. The area is 57.",
+  "trz.i26": "What is true? Tap one. Then tap the check mark.",
+  "trz.i26.why": "The four angles add up to 80 + 65 + 100 + 115 = 360.",
+  "trz.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trz.i27.why": "That needs equal legs. Only the upper angle at the same leg is sure.",
+  "trz.i28": "Where is the mistake? Tap one. Then tap the check mark.",
+  "trz.i28.why": "30 − 9 = 21. The mean of 9 and 21 is 15.",
+  "trz.i29": "What is the shorter base in the large triangle? Tap one. Then tap the check mark.",
+  "trz.i29.why": "It is parallel to the longer base and half as long.",
+  "trz.i30": "What do you know? Tap one. Then tap the check mark.",
+  "trz.i30.why": "Then both bases would be equal, and it would be a parallelogram.",
+  "asn.w27": "It is the mean of the two bases, so it lies between them.",
+  "asn.w2": "Every four-sided figure has 360° in all.",
+  "asn.w25": "The fourth would be 360 − 270 = 90° too."
+ }
+}

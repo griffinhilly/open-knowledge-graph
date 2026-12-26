@@ -26,64 +26,86 @@ status: validated
 # Synthesis: Integrating Multiple Sources
 
 ## Core Idea
-Synthesis is the process of bringing multiple sources into conversation with each other and with one's own argument, rather than summarizing them sequentially or in isolation. Synthesized writing demonstrates that the writer has understood how different sources agree, disagree, and complicate each other, and uses those relationships to advance their own position. The signal of synthesis versus summary is the presence of the writer's own analytical voice organizing and evaluating the sources rather than merely reporting them.
+A summary tells what each source says, one after the other. A synthesis says how they stand to each other and what follows from that. They may agree, contradict, set a limit to one another or answer different questions. In a synthesis your own sentence leads, and the sources support it.
 
 ## How It's Best Learned
-Practice by taking three sources on the same topic and writing a paragraph that represents all three without using the word 'says' or 'states' more than once. Force yourself to use connective language that shows relationship: 'While X argues... Y complicates this by... taken together, these positions suggest...'
+1. Write what each source says in four words.
+2. Take them two by two. Do they agree, contradict, set a limit or have no link?
+3. Do they contradict? Ask: same time, same place, same question, counted in the same way?
+4. Write one sentence that no source says alone but that follows from them.
+5. Begin your paragraph with it.
+6. Bring in the sources by name, each for what it adds.
+7. Keep the one that does not fit, and say so.
+8. Check your linking words. Write “similarly” only if it is similar.
+
+If you are stuck, imagine the authors at one table. Who nods, who shakes their head and who says “it depends”?
 
 ## Common Misconceptions
-- Synthesis means agreeing with all your sources; it means understanding their relationship and positioning your argument relative to them — including disagreement.
-- A research paper is a collection of summaries tied together by a topic; a research paper is a single argument that deploys sources as evidence.
+- “Synthesis means that all sources agree.” It also shows where and why they do not.
+- “One paragraph for each source is a synthesis.” It is a row of summaries.
+- You may think “A phrase such as ‘taken together’ does it.” It does only if a thought follows that needs both.
+- “A source that does not fit is better left out.” Your reader may know it, so say what it means.
+- “Two websites with the same sentence are two sources.” One may have copied the other.
 
 ## Questions
 
 ```yaml
-- question: "A student writing a research paper on climate policy writes three paragraphs: one summarizing Source A, one summarizing Source B, one summarizing Source C. Each ends with a quote. What is the main problem with this approach?"
+- question: "A: “Bikes are stolen mostly at night.” B: “The bike stand has no lamp.” Which sentence joins them?"
   type: multiple-choice
   options:
-    - "Three sources are not enough for a research paper"
-    - "The student is summarizing sources sequentially rather than synthesizing — the writer's analytical voice and the relationships between sources are absent"
-    - "The quotations should be paraphrased instead of quoted directly"
-    - "The paragraphs should be organized by theme, not by source"
-  answer: 1
-  explanation: "Sequential summarizing ('Source A says X, Source B says Y, Source C says Z') produces a field report, not an argument. The student has provided information but no analysis of how sources relate to each other or support a thesis. Synthesis requires identifying where sources agree, disagree, and complicate each other, then using the writer's own voice to organize those relationships in service of an argument. The reader receives three isolated dots instead of a map showing how they connect."
-
-- question: "Which paragraph opening BEST demonstrates synthesis rather than summary?"
-  type: multiple-choice
-  options:
-    - "Johnson (2020) argues that carbon pricing reduces emissions. Smith (2021) argues that carbon pricing is ineffective."
-    - "This essay will discuss multiple perspectives on carbon pricing."
-    - "While Johnson (2020) provides evidence that carbon pricing reduces emissions, Smith (2021) complicates this by showing that policy design determines whether the reduction is meaningful — a distinction that reveals the real disagreement is not about pricing itself but about implementation."
-    - "According to three scholars, carbon pricing is a widely debated topic."
+    - "A speaks of thefts at night, and B speaks of the bike stand"
+    - "With a lamp there will be no more thefts"
+    - "A lamp might help, since most thefts happen in the dark"
+    - "Bikes should be stolen in the daytime"
   answer: 2
-  explanation: "Option C demonstrates synthesis: it opens by acknowledging what Johnson argues, immediately introduces Smith as a complicating voice, and then the writer maps the real nature of the disagreement — about implementation, not the mechanism itself. This analytical move (identifying what the disagreement is ACTUALLY about) is the writer's own contribution. Options A and D are sequential summaries. Option B is a thesis-free framing statement that defers analysis entirely."
+  explanation: "It needs both sources and says no more than they allow. One option only lines them up, and one promises too much."
 
-- question: "A research paper that uses synthesis must agree with all its sources — disagreeing with a source while still citing it is contradictory."
+- question: "A: “Bread with sourdough keeps for a week.” B: “In damp air it molds in three days.” How does B stand to A?"
+  type: multiple-choice
+  options:
+    - "It supports A"
+    - "It sets a limit to A"
+    - "It contradicts A wholly"
+    - "It answers another question"
+  answer: 1
+  explanation: "A can still hold in a dry kitchen. B says where it does not."
+
+- question: "If you use a source in your text, you have to agree with it."
   type: true-false
   answer: false
-  explanation: "Synthesis specifically includes the ability to disagree with, qualify, or complicate your sources. A writer can acknowledge that a source makes a valid point while arguing it misses a crucial factor, overstates a case, or fails to account for a complicating example. Articulating WHY you disagree — and mapping where your position diverges from a source — is a form of synthesis. The key is that disagreement must be analytical and positioned, not dismissive."
+  explanation: "You may name a source and say where you see it differently. Say why, for example with a second source that sets a limit to the first."
 
-- question: "The connective language of synthesis ('while X argues... Y complicates this by... taken together, these suggest...') is stylistic decoration rather than evidence of analytical work."
+- question: "If two sources contradict each other, one of them must be false."
   type: true-false
   answer: false
-  explanation: "These relational transitions are NOT decoration — they are the visible evidence of analytical work. Writing 'while X argues... Y complicates this by...' requires the writer to have actually identified a specific relationship between X and Y — agreement, disagreement, qualification, or complication. You cannot write that sentence without thinking analytically. This is why synthesis language signals genuine synthesis to readers: the connector phrases make the writer's analytical moves visible on the page."
+  explanation: "They may speak of different times, places or groups. First check whether they answer the same question."
 
-- question: "What is the difference between a research paper that summarizes sources and one that synthesizes them? Use a spatial metaphor or concrete example to explain."
+- question: "A: “The film follows the book closely.” B: “In the book the dog dies, in the film it lives.” Write one sentence that joins both."
   type: short-answer
-  answer: "Summary gives you a series of isolated dots — Source A at position 1, Source B at position 2, each standing alone. Synthesis draws lines between the dots: showing where A and B agree, where they diverge, and what that pattern means for your argument. The synthesizing writer's thesis is the organizing principle that determines which connections matter. In a paper about urban poverty, simply reporting that one scholar argues housing policy matters and another argues labor markets matter is summary. Synthesis shows that both positions assume different causal mechanisms, that a third scholar's data supports one over the other, and that this pattern supports the writer's particular claim."
-  explanation: "The practical signal of synthesis vs. summary is whether the writer's own voice appears as the organizer. In a synthesized paper, the writer's analysis drives the paragraph — sources are cited as evidence for the writer's characterization of the conversation, not as independent speakers given their own platforms. The writer's voice appears through relational language and through the inferential sentence that ends each synthesis paragraph: not a source's idea, but what the pattern of sources MEANS for the argument being made."
+  answer: "For example: The film stays close to the book until the end, where it lets the dog live."
+  explanation: "A good answer keeps what is true in A and says what B changes."
 ```
 
 ## Explainer
 
-You have already learned how to use evidence and support — how to find sources, cite them properly, and deploy them in an argument. The problem synthesis addresses is what happens when you have multiple sources: most writers, at this stage, handle them sequentially. Source A says X; Source B says Y; Source C says Z. Each source gets its paragraph, its quote, its citation. The reader receives information but no argument. The writer has summarized a field rather than entered into it. Synthesis is the move from passive reporter to active thinker.
+If you have three sources and write three paragraphs, you have a list. The question is always this: what do you know now that no source says alone?
 
-The key concept is that sources exist in **conversation** with each other, whether or not their authors know it. Two historians writing about the same event probably agree on some things, disagree on others, and differ in what they find significant. A synthesizing writer does not simply report both positions but maps the relationship between them: where do they overlap? Where do they contradict? What does each position assume that the other would contest? Identifying these relationships is the intellectual core of synthesis.
+Two sources can stand in four ways. One supports the other, contradicts it, sets a limit to it or answers another question.
 
-Think of it spatially. Summary gives you a series of dots: Source A at position 1, Source B at position 2. Synthesis draws lines between them: A and B agree on this point but diverge on this one; C introduces a complicating case that neither A nor B accounts for. Your own argument is the organizing principle that determines which lines matter. You are not just mapping the field — you are arguing that this particular configuration of agreements, disagreements, and complications supports your thesis. Your voice is what makes the map useful rather than merely accurate.
+Here is one example, with invented sources. The question is: does reading aloud help you to remember?
 
-The language of synthesis is relational. Transitions like "building on X's claim, Y argues..." or "while X focuses on..., Y complicates this by..." or "taken together, these accounts suggest..." signal to readers that you are actively managing the sources rather than reporting them in sequence. These connective phrases are not stylistic decoration — they are the visible evidence of your analytical work. When you find yourself writing a paragraph that contains only one source's ideas, that is a diagnostic signal: either the paragraph needs a second voice in conversation, or you are summarizing rather than synthesizing.
+Gray tested 40 pupils. They kept 8 of 10 words after reading aloud and 6 after silent reading. Ives found no difference with long texts. Hale, a teacher, says pupils like it, but it takes twice as long.
 
-**Positioning your argument relative to sources** is the final move. Synthesis is not merely showing that sources relate to each other — it is showing how those relationships support or complicate or require your particular claim. A strong synthesis paragraph ends not with a source's idea but with your inference: what the pattern of agreements and disagreements *means* for the argument you are making. This is the difference between writing about a conversation and writing from within one.
+Step 1 is to shorten each one. Gray: helps with lists. Ives: not with texts. Hale: liked but slow.
+
+Step 2 is to find the relations. Ives sets a limit to Gray. Hale answers another question, that of time.
+
+Step 3 is to write your own sentence: “Reading aloud seems worth its time for short lists, not for long texts.”
+
+Step 4 is the paragraph: “Reading aloud seems worth its time only for short lists. In a test by Gray, pupils kept eight of ten words that way and six in silence. With long texts, however, Ives found no difference. And it is slow: Hale reports that it takes twice as long.”
+
+This is more than a list because each source has a job for the first sentence.
+
+Be honest. Name what does not fit, and press nothing together that has no link. You still name every source.
 
 

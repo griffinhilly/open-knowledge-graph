@@ -1,0 +1,219 @@
+{
+ "title": "Trends in the periodic table",
+ "intro": "You are learning how the size and reactivity of atoms change across the periodic table. You also learn the reason, and where the rules stop.",
+ "errors": {
+  "turns-the-row": {
+   "means": "You may think atoms grow from left to right in a row.",
+   "next": "Ask how many shells are added within a row, and what more protons do."
+  },
+  "turns-the-column": {
+   "means": "You may think atoms shrink going down a column.",
+   "next": "Count the shells of each atom."
+  },
+  "mixes-metal-and-nonmetal": {
+   "means": "You may have used the metal rule for halogens, or the reverse.",
+   "next": "Ask whether this atom loses or takes electrons."
+  },
+  "rule-without-limits": {
+   "means": "You may have used a rule where it does not hold.",
+   "next": "Ask whether it is a main group, and whether it is a noble gas."
+  },
+  "right-but-wrong-reason": {
+   "means": "You may have given a reason that does not explain it.",
+   "next": "Ask where the outer electrons are and how strong the pull is."
+  },
+  "tell-as-f": {
+   "means": "You may have chosen the first by looking at one direction only.",
+   "next": "Check the row and the column of both atoms."
+  },
+  "tell-as-s": {
+   "means": "You may have chosen the second because of a higher number.",
+   "next": "Ask which one stands lower and which further left."
+  },
+  "tell-as-x": {
+   "means": "You may have chosen “disagree” when the atoms differ in both row and column.",
+   "next": "Check whether each rule really points to a different atom."
+  }
+ },
+ "tasks": {
+  "read-the-trend": {
+   "title": "Read the trend",
+   "about": "This checks that you can predict and explain size and reactivity."
+  },
+  "which-is-larger": {
+   "title": "Which atom is larger?",
+   "about": "This checks that you can use both rules and see when they disagree."
+  },
+  "plot-the-sizes": {
+   "title": "Plot the sizes",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "Draw an upright axis from 0 to 220 picometers. Put these on it, in order of atomic number:\n{d}\nThey come from one table, by Beatriz Cordero and others, from 2008.",
+   "say": "1. Join the points.\n2. Mark where the line falls and where it jumps.\n3. At each place, write one reason with “shell” or “protons”.\n4. Compare: {r}.\n5. Guess one value between or beyond, and write how sure you are.",
+   "watch": [
+    {
+     "see": "If your line goes up along a row:",
+     "means": "The axis may be upside down.",
+     "next": "Check that 0 is at the bottom."
+    },
+    {
+     "see": "When you write “more electrons” as the reason:",
+     "means": "That is true in both cases and explains neither.",
+     "next": "Ask whether it is a new shell or the same shell."
+    },
+    {
+     "see": "If your numbers differ from a book:",
+     "means": "There are several ways to measure an atom.",
+     "next": "Compare the order, not the last digit."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Li 128, Be 96, B 84, C 76, N 71, O 66, F 57": "Li 128, Be 96, B 84, C 76, N 71, O 66, F 57",
+    "falling: 2 shells all the way, more protons": "the line falls, with 2 shells all the way and more protons",
+    "Li 128, Na 166, K 203": "Li 128, Na 166, K 203",
+    "rising: 2, 3, 4 shells": "the line rises, with 2, 3 and 4 shells",
+    "F 57, Cl 102, Br 120, I 139": "F 57, Cl 102, Br 120, I 139",
+    "rising: a new shell each time": "the line rises, with a new shell each time",
+    "O 66, F 57, Na 166, Mg 141": "O 66, F 57, Na 166, Mg 141",
+    "falls, then jumps at sodium: a new shell": "the line falls, then jumps at sodium, where a new shell begins",
+    "Na 166, Mg 141, Al 121, Si 111, P 107, S 105, Cl 102": "Na 166, Mg 141, Al 121, Si 111, P 107, S 105, Cl 102",
+    "falling, in smaller and smaller steps": "the line falls, in smaller and smaller steps",
+    "B 84, Al 121, Ga 122, In 142": "B 84, Al 121, Ga 122, In 142",
+    "rising, but Al to Ga hardly at all: an exception": "the line rises, but hardly at all from Al to Ga, which is an exception"
+   }
+  },
+  "find-the-wrong-step": {
+   "title": "Find the wrong step",
+   "materials": "paper, a pencil and a periodic table",
+   "setup": "A worked prediction:\n{x}",
+   "say": "1. Check it step by step.\n2. Where does the first false step stand?\n3. Compare: {e}.\n4. Write the prediction again, with its limit.",
+   "watch": [
+    {
+     "see": "If you point to the last line only because it is false:",
+     "means": "The slip may lie before it.",
+     "next": "Test each step alone."
+    },
+    {
+     "see": "When you find no slip:",
+     "means": "The rule may not be made for this case.",
+     "next": "Ask: metal or nonmetal, and is it a main group?"
+    }
+   ],
+   "safety": "Use paper only. Never put metals in water to try it.",
+   "values": {
+    "1 Iodine stands below chlorine. 2 So it has more shells. 3 So it reacts more strongly.": "1. “Iodine stands below chlorine.”\n2. “So it has more shells.”\n3. “So it reacts more strongly.”",
+    "step 3: halogens take electrons, and a larger atom pulls more weakly": "step 3 is wrong, since halogens take electrons and a larger atom pulls more weakly",
+    "1 Sulfur has more protons than sodium. 2 Both use 3 shells. 3 So sulfur is larger.": "1. “Sulfur has more protons than sodium.”\n2. “Both use 3 shells.”\n3. “So sulfur is larger.”",
+    "step 3: more protons with equal shells make it smaller": "step 3 is wrong, since more protons with equal shells make the atom smaller",
+    "1 Metals react more strongly downward. 2 Gold stands below copper. 3 So gold reacts more strongly.": "1. “Metals react more strongly downward.”\n2. “Gold stands below copper.”\n3. “So gold reacts more strongly.”",
+    "step 1 is too wide: it holds for groups 1 and 2, not for the middle": "step 1 is too wide, since it holds for groups 1 and 2 and not for the middle",
+    "1 Reactivity of nonmetals grows to the upper right. 2 Helium is at the upper right. 3 So helium is most reactive.": "1. “Reactivity of nonmetals grows to the upper right.”\n2. “Helium is at the upper right.”\n3. “So helium is most reactive.”",
+    "step 2 leaves the rule: noble gases are not included": "step 2 leaves the rule, since noble gases are not included",
+    "1 Magnesium stands lower than lithium. 2 So it has more shells. 3 So it is surely larger.": "1. “Magnesium stands lower than lithium.”\n2. “So it has more shells.”\n3. “So it is surely larger.”",
+    "step 3: magnesium also stands further right; the rules disagree": "step 3 is wrong, since magnesium also stands further right and the rules disagree"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What do they show? Tap one. Then tap the check mark.",
+  "num.i1.why": "These four elements of group 17 get larger from top to bottom.",
+  "num.i2": "Between which two is the largest step? Tap one. Then tap the check mark.",
+  "num.i2.why": "The step from F to Cl is 45, against 18 and 19.",
+  "num.i3": "Which size fits astatine best? Tap one. Then tap the check mark.",
+  "num.i3.why": "Astatine stands below iodine, so it should be larger than 139.",
+  "num.i4": "What follows for their sizes? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each extra shell lies farther out.",
+  "num.i5": "Why is chlorine smaller? Tap one. Then tap the check mark.",
+  "num.i5.why": "Chlorine’s 17 plus charges pull the same shells in harder than sodium’s 11.",
+  "num.i6": "Which pair breaks this rule? Tap one. Then tap the check mark.",
+  "num.i6.why": "Chlorine has more electrons than sodium and is smaller.",
+  "num.i7": "Which one reacts most violently? Tap one. Then tap the check mark.",
+  "num.i7.why": "Potassium’s outer electron is farthest away. Never try this yourself.",
+  "num.i8": "Why? Tap one. Then tap the check mark.",
+  "num.i8.why": "More protons alone would hold it tighter, but distance and inner shells count for more.",
+  "num.i9": "Why? Tap one. Then tap the check mark.",
+  "num.i9.why": "Halogens take electrons, and a small atom pulls a new one harder.",
+  "num.i10": "What do you expect of strontium, below calcium? Tap one. Then tap the check mark.",
+  "num.i10.why": "In group 2 the metals react more strongly further down.",
+  "num.i11": "What does bromine do with iodine salts? Tap one. Then tap the check mark.",
+  "num.i11.why": "Bromine stands above iodine, so it can drive iodine out as well.",
+  "num.i12": "Which one gives its electrons most easily? Tap one. Then tap the check mark.",
+  "num.i12.why": "Sodium has only one electron to lose and the weakest pull.",
+  "num.i13": "Is neon even more reactive? Tap one. Then tap the check mark.",
+  "num.i13.why": "Neon’s outer set is complete, and the rule ends before group 18.",
+  "num.i14": "What does that show? Tap one. Then tap the check mark.",
+  "num.i14.why": "Ten extra protons of the middle block pull gallium in.",
+  "num.i15": "What does that show? Tap one. Then tap the check mark.",
+  "num.i15.why": "The new electrons go into an inner shell, so the sizes barely change.",
+  "num.i16": "What can you predict? Tap one. Then tap the check mark.",
+  "num.i16.why": "Both are group 2 metals, so the lower one is larger and reacts more strongly.",
+  "num.i17": "What can you predict? Tap one. Then tap the check mark.",
+  "num.i17.why": "Group 17 takes electrons, so the lower one reacts more weakly.",
+  "num.i18": "What is the safest guess? Tap one. Then tap the check mark.",
+  "num.i18.why": "Rubidium or cesium would react violently with water.",
+  "num.i19": "Does the rule “lower means more reactive” hold? Tap one. Then tap the check mark.",
+  "num.i19.why": "The rule is made for groups 1 and 2, not for gold.",
+  "num.i20": "Which one is smaller? Tap one. Then tap the check mark.",
+  "num.i20.why": "With equal shells, the stronger pull makes the atom smaller.",
+  "num.i21": "Which one gives it away more easily? Tap one. Then tap the check mark.",
+  "num.i21.why": "Its outer electron is farther out, as in potassium against lithium.",
+  "num.i22": "Which atom is largest? Tap one. Then tap the check mark.",
+  "num.i22.why": "Cs stands lowest and farthest left.",
+  "num.i23": "Which atom is smallest? Tap one. Then tap the check mark.",
+  "num.i23.why": "F stands highest and farthest right.",
+  "num.i24": "Which one takes electrons most readily? Tap one. Then tap the check mark.",
+  "num.i24.why": "Without the noble gases, the upper right takes electrons best.",
+  "num.i25": "What happens at the jump? Tap one. Then tap the check mark.",
+  "num.i25.why": "A new shell begins, as from neon to sodium.",
+  "num.i26": "What pulls the atoms together? Tap one. Then tap the check mark.",
+  "num.i26.why": "All of them use 2 shells, while the number of protons grows.",
+  "num.i27": "What follows for the claim “francium is most reactive”? Tap one. Then tap the check mark.",
+  "num.i27.why": "It decays within minutes, so the claim is a forecast that is hardly tested.",
+  "num.i28": "Why does sodium react faster? Tap one. Then tap the check mark.",
+  "num.i28.why": "One electron is easier to lose than two, and sodium’s nucleus pulls more weakly.",
+  "num.i29": "What did the writer overlook? Tap one. Then tap the check mark.",
+  "num.i29.why": "Li also stands further left, so the two rules disagree.",
+  "num.i30": "Which size fits nitrogen, the next one? Tap one. Then tap the check mark.",
+  "num.i30.why": "The sizes keep falling along the row.",
+  "num.i31": "What is a good reaction? Tap one. Then tap the check mark.",
+  "num.i31.why": "Exceptions often teach something, as with gallium.",
+  "tell.r1": "Sodium stands further left than chlorine, so it is larger.",
+  "tell.r2": "Potassium stands lower than lithium, so it is larger.",
+  "tell.r3": "Iodine stands lower than fluorine, so it is larger.",
+  "tell.r4": "Calcium stands lower than magnesium, so it is larger.",
+  "tell.r5": "Silicon stands further left than sulfur, so it is larger.",
+  "tell.r6": "Barium stands lower than beryllium, so it is larger.",
+  "tell.r7": "Cesium stands lower and further left than oxygen, so it is larger.",
+  "tell.r8": "Lithium stands further left than nitrogen, so it is larger.",
+  "tell.r9": "Strontium stands lower than calcium, so it is larger.",
+  "tell.r10": "Aluminum stands further left than phosphorus, so it is larger.",
+  "tell.r11": "Sulfur stands lower than oxygen, so it is larger.",
+  "tell.r12": "Sodium stands lower and further left than oxygen, so it is larger.",
+  "tell.r13": "Argon stands lower than neon, so it is larger.",
+  "tell.r14": "Silicon stands lower than carbon, so it is larger.",
+  "tell.r15": "Magnesium stands further left than chlorine, so it is larger.",
+  "tell.r16": "Carbon stands further left than fluorine, so it is larger.",
+  "tell.r17": "Selenium stands lower than oxygen, so it is larger.",
+  "tell.r18": "Lithium stands further left than beryllium, so it is larger.",
+  "tell.r19": "Aluminum stands further left than phosphorus, so it is larger.",
+  "tell.r20": "Rubidium stands lower and further left than nitrogen, so it is larger.",
+  "tell.r21": "Potassium stands lower and further left than sulfur, so it is larger.",
+  "tell.r22": "Iodine stands lower than bromine, so it is larger.",
+  "tell.r23": "Sodium stands lower and further left than boron, so it is larger.",
+  "tell.r24": "Magnesium stands lower, but lithium stands further left, so the rules disagree.",
+  "tell.r25": "Calcium stands lower, but sodium stands further left, so the rules disagree.",
+  "tell.r26": "Sulfur stands lower, but carbon stands further left, so the rules disagree.",
+  "tell.r27": "Silicon stands lower, but boron stands further left, so the rules disagree.",
+  "tell.r28": "Argon stands lower, but fluorine stands further left, so the rules disagree.",
+  "tell.r29": "Strontium stands lower, but potassium stands further left, so the rules disagree.",
+  "tell.r30": "Aluminum stands lower, but beryllium stands further left, so the rules disagree.",
+  "tell.r31": "Chlorine stands lower, but oxygen stands further left, so the rules disagree.",
+  "tell.r32": "Selenium stands lower, but nitrogen stands further left, so the rules disagree.",
+  "tell.r33": "Gallium stands lower, but magnesium stands further left, so the rules disagree.",
+  "tell.r34": "Arsenic stands lower, but silicon stands further left, so the rules disagree.",
+  "tell": "Which atom is larger, going by the two rules: larger downward, smaller to the right? Tap one. Then tap the check mark.",
+  "tell.f": "It stands lower, or further left, or both.",
+  "tell.s": "It stands lower, or further left, or both.",
+  "tell.x": "One rule says larger and the other smaller, so only a measurement helps."
+ }
+}

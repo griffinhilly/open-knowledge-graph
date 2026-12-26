@@ -1,0 +1,260 @@
+{
+ "title": "Force on each bit",
+ "intro": "You are learning how force and area make pressure. You calculate it, read designs and test them on a sponge.",
+ "errors": {
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Pressure = force ÷ area, and area = force ÷ pressure."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "thinks-100-cm2-in-m2": {
+   "means": "You may have counted 100 cm² in a square meter.",
+   "next": "It has 100 × 100 = 10,000 cm²."
+  },
+  "counts-one-leg": {
+   "means": "You may have used the area of one leg.",
+   "next": "Four legs share the load, so add all their areas."
+  },
+  "pr-as-s": {
+   "means": "Something sharp, thin or hard can suggest less area.",
+   "next": "Ask whether the force falls on fewer square centimeters."
+  },
+  "pr-as-l": {
+   "means": "Something wide or soft can suggest more area.",
+   "next": "Ask whether the force falls on more square centimeters."
+  },
+  "pr-as-f": {
+   "means": "Weight or a push can suggest that only the force changes.",
+   "next": "Ask whether the touching area changes."
+  }
+ },
+ "tasks": {
+  "area-up-pressure-down": {
+   "title": "Area up, pressure down",
+   "about": "Case 1: x times y stays the same. Then x is the area in cm², with one force. Case 2: y is always x times the same number. Then x is the force in N, on one area. In both, y is the pressure in N/cm². Type the number only."
+  },
+  "newtons-on-each-bit": {
+   "title": "Newtons on each bit",
+   "about": "This checks that you can work out pressure, force or area."
+  },
+  "what-is-the-trick": {
+   "title": "What is the trick?",
+   "about": "This checks that you can tell which part of force ÷ area a design changes."
+  },
+  "dents-in-a-sponge": {
+   "title": "Dents in a sponge",
+   "materials": "a kitchen sponge or folded towel; a small plastic bottle of no more than half a liter, with cold water and a tight cap; stiff card; two books of one size; a ruler",
+   "setup": "Put the sponge on a table.\nFirst: {a}.\nThen: {b}.",
+   "say": "1. Bet first: which dent will be deeper?\n2. Hold the thing upright with a light finger, so that it does not fall.\n3. Look from the side and compare.\n4. Usual result: {r}\n5. Say it with force ÷ area. Which of the two did you change?\n6. Find a pair in which force and area both change, and the dent stays about the same.",
+   "watch": [
+    {
+     "see": "If you say that the thing got heavier when it was turned:",
+     "means": "The weight is the same however it stands.",
+     "next": "Lay it on your palm both ways, or on a scale."
+    },
+    {
+     "see": "If both dents look alike:",
+     "means": "The sponge is too stiff or too soft.",
+     "next": "Use a folded towel, or more water."
+    },
+    {
+     "see": "If you name force and area apart:",
+     "means": "You can now read any design.",
+     "next": "Look at the feet of a chair. What would save the floor?"
+    }
+   ],
+   "safety": "Use cold water and plastic only, and wipe up spills. No pins, needles or knives for this.",
+   "values": {
+    "the closed bottle on its wide bottom": "the closed bottle on its wide bottom",
+    "the bottle on its bottom, half full": "the bottle on its bottom, half full",
+    "the full bottle on its cap": "the full bottle on its cap",
+    "a book lying flat on the sponge": "a book lying flat on the sponge",
+    "one book flat": "one book flat",
+    "the same bottle upside down on its cap": "the same bottle upside down on its cap",
+    "the bottle on its bottom, full": "the bottle on its bottom, full",
+    "the full bottle on its cap with a piece of stiff card under it": "the full bottle on its cap with a piece of stiff card under it",
+    "the same book standing on its edge, held upright": "the same book standing on its edge, held upright",
+    "two such books flat": "two such books flat",
+    "the cap sinks in much deeper: same weight, less area": "The cap sinks in much deeper: same weight, less area.",
+    "the full one sinks in deeper: more weight, same area": "The full one sinks in deeper: more weight, same area.",
+    "the card nearly removes the dent: more area": "The card nearly removes the dent, since it gives more area.",
+    "the edge sinks in deeper": "The edge sinks in deeper.",
+    "the pair sinks in deeper, about as wide as before": "The pair sinks in deeper, and the dent is about as wide as before."
+   }
+  },
+  "mend-the-pressure-claim": {
+   "title": "Mend the pressure claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Draw it: a small square for each square centimeter, with its newtons in it.",
+   "watch": [
+    {
+     "see": "If you compare forces only:",
+     "means": "The area is missing.",
+     "next": "Ask for the patch that really touches."
+    },
+    {
+     "see": "If your squares show the newtons on each one:",
+     "means": "That picture is the rule.",
+     "next": "Draw the same force on twice as many squares."
+    },
+    {
+     "see": "If you find where the claim holds:",
+     "means": "It may be true for equal areas.",
+     "next": "Say for which cases it is right."
+    }
+   ],
+   "values": {
+    "a cupboard of 800 N on 400 cm²: 2 N/cm²; a stool of 60 N on 12 cm²: 5 N/cm²": "A cupboard of 800 N on 400 cm² presses with 2 N/cm². A stool of 60 N on 12 cm² presses with 5 N/cm².",
+    "30 N on 10 cm² is 3 N/cm², 30 N on 1 cm² is 30 N/cm²: one force, two pressures": "30 N on 10 cm² is 3 N/cm², and on 1 cm² it is 30 N/cm². One force gives two pressures.",
+    "a hole in the side of a full carton lets water out sideways; a ball held under water is pushed up": "A hole in the side of a full carton lets water out sideways. A ball held under water is pushed up.",
+    "the bag weighs the same, 60 N on 20 cm² is 3 N/cm², on 60 cm² 1 N/cm²": "The bag weighs the same. 60 N on 20 cm² is 3 N/cm², and on 60 cm² it is 1 N/cm².",
+    "20 N on 4 cm²: 5 N/cm²; 10 N on 2 cm²: 5 N/cm²; it stays": "20 N on 4 cm² gives 5 N/cm². 10 N on 2 cm² gives 5 N/cm² too. It stays.",
+    "The heavier thing always presses harder on each bit of the floor.": "The heavier thing always presses harder on each bit of the floor.",
+    "Pressure is just another word for force.": "Pressure is just another word for force.",
+    "Water presses only downward.": "Water presses only downward.",
+    "A wider strap makes the bag lighter.": "A wider strap makes the bag lighter.",
+    "Half the area and half the force: the pressure is a quarter.": "Half the area and half the force: the pressure is a quarter."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i1.why": "Pressure = force ÷ area: 600 ÷ 0.5 = 1,200 Pa.",
+  "num.i2": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i2.why": "Pressure = force ÷ area: 200 ÷ 0.4 = 500 Pa.",
+  "num.i3": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i3.why": "Pressure = force ÷ area: 900 ÷ 1.5 = 600 Pa.",
+  "num.i4": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i4.why": "Pressure = force ÷ area: 50 ÷ 0.02 = 2,500 Pa.",
+  "num.i5": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i5.why": "Pressure = force ÷ area: 12 ÷ 2 = 6 N/cm².",
+  "num.i6": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i6.why": "Pressure = force ÷ area: 3 ÷ 0.5 = 6 N/cm².",
+  "num.i7": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i7.why": "Pressure = force ÷ area: 8 ÷ 4 = 2 N/cm².",
+  "num.i8": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i8.why": "Pressure = force ÷ area: 9 ÷ 1.5 = 6 N/cm².",
+  "num.i9": "How hard does the air press on this patch? Tap one. Then tap the check mark.",
+  "num.i9.why": "Force = pressure × area: 30 × 5 = 150 N.",
+  "num.i10": "How hard does the air press on this patch? Tap one. Then tap the check mark.",
+  "num.i10.why": "Force = pressure × area: 25 × 8 = 200 N.",
+  "num.i11": "How hard does the air press on this patch? Tap one. Then tap the check mark.",
+  "num.i11.why": "Force = pressure × area: 40 × 12 = 480 N.",
+  "num.i12": "How hard does the air press on this patch? Tap one. Then tap the check mark.",
+  "num.i12.why": "Force = pressure × area: 20 × 3 = 60 N.",
+  "num.i13": "How large must its base be at least? Tap one. Then tap the check mark.",
+  "num.i13.why": "Area = force ÷ pressure: 200 ÷ 5 = 40 cm².",
+  "num.i14": "How large must its base be at least? Tap one. Then tap the check mark.",
+  "num.i14.why": "Area = force ÷ pressure: 60 ÷ 0.5 = 120 cm².",
+  "num.i15": "How large must its base be at least? Tap one. Then tap the check mark.",
+  "num.i15.why": "Area = force ÷ pressure: 300 ÷ 2 = 150 cm².",
+  "num.i16": "How large must its base be at least? Tap one. Then tap the check mark.",
+  "num.i16.why": "Area = force ÷ pressure: 90 ÷ 1.5 = 60 cm².",
+  "num.i17": "How large is the pressure now? Tap one. Then tap the check mark.",
+  "num.i17.why": "The same force on 4 times less area: 0.2 × 4 = 0.8 N/cm².",
+  "num.i18": "How large is the pressure now? Tap one. Then tap the check mark.",
+  "num.i18.why": "The same force on 3 times less area: 0.5 × 3 = 1.5 N/cm².",
+  "num.i19": "How large is the pressure now? Tap one. Then tap the check mark.",
+  "num.i19.why": "The same force on 2 times less area: 0.3 × 2 = 0.6 N/cm².",
+  "num.i20": "How large is the pressure now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The same force on 5 times less area: 0.1 × 5 = 0.5 N/cm².",
+  "num.i21": "How large is the pressure under the box? Tap one. Then tap the check mark.",
+  "num.i21.why": "Force: 4 × 10 = 40; pressure: 40 ÷ 20 = 2 N/cm².",
+  "num.i22": "How large is the pressure under the box? Tap one. Then tap the check mark.",
+  "num.i22.why": "Force: 6 × 10 = 60; pressure: 60 ÷ 300 = 0.2 N/cm².",
+  "num.i23": "How large is the pressure under the box? Tap one. Then tap the check mark.",
+  "num.i23.why": "Force: 10 × 10 = 100; pressure: 100 ÷ 50 = 2 N/cm².",
+  "num.i24": "How large is the pressure under the box? Tap one. Then tap the check mark.",
+  "num.i24.why": "Force: 3 × 10 = 30; pressure: 30 ÷ 60 = 0.5 N/cm².",
+  "num.i25": "How many pascals is that? Tap one. Then tap the check mark.",
+  "num.i25.why": "2 × 10,000 = 20,000 Pa.",
+  "num.i26": "How many pascals is that? Tap one. Then tap the check mark.",
+  "num.i26.why": "0.5 × 10,000 = 5,000 Pa.",
+  "num.i27": "How many pascals is that? Tap one. Then tap the check mark.",
+  "num.i27.why": "10 × 10,000 = 100,000 Pa.",
+  "num.i28": "How many pascals is that? Tap one. Then tap the check mark.",
+  "num.i28.why": "4 × 10,000 = 40,000 Pa.",
+  "num.i29": "How large is the pressure under the legs? Tap one. Then tap the check mark.",
+  "num.i29.why": "Area: 4 × 5 = 20; pressure: 160 ÷ 20 = 8 N/cm².",
+  "num.i30": "How large is the pressure under the legs? Tap one. Then tap the check mark.",
+  "num.i30.why": "Area: 4 × 3 = 12; pressure: 240 ÷ 12 = 20 N/cm².",
+  "num.i31": "How large is the pressure under the legs? Tap one. Then tap the check mark.",
+  "num.i31.why": "Area: 4 × 10 = 40; pressure: 80 ÷ 40 = 2 N/cm².",
+  "num.i32": "How large is the pressure under the legs? Tap one. Then tap the check mark.",
+  "num.i32.why": "Area: 4 × 4 = 16; pressure: 200 ÷ 16 = 12.5 N/cm².",
+  "pr.s": "Every item has its own reason.",
+  "pr.r1": "Grinding makes the edge that touches narrower.",
+  "pr.r2": "A few small studs dig into the grass.",
+  "pr.r3": "A light push on a fine point goes through cloth.",
+  "pr.r4": "All the weight rests on a thin strip.",
+  "pr.r5": "A wire touches less than a wide strip.",
+  "pr.r6": "The blow falls on a tiny spot.",
+  "pr.r7": "Only the narrow rim cuts.",
+  "pr.r8": "A small push on a fine spine hurts.",
+  "pr.r9": "The same push falls on far less area than at the head.",
+  "pr.r10": "A small area lets it go into the ground.",
+  "pr.l": "Every item has its own reason.",
+  "pr.r11": "The same weight rests on more snow.",
+  "pr.r12": "The pull is shared by more of the shoulder.",
+  "pr.r13": "Wide tires press the soil less.",
+  "pr.r14": "The weight is shared by more ground.",
+  "pr.r15": "Broad feet hardly sink into the sand.",
+  "pr.r16": "The ladder spreads the weight, and only trained rescuers go on thin ice.",
+  "pr.r17": "The ties share the load over the gravel.",
+  "pr.r18": "More floor carries the same sofa.",
+  "pr.r19": "A wide band cuts less into the fingers.",
+  "pr.r20": "A long belt puts much ground under the tank.",
+  "pr.f": "Every item has its own reason.",
+  "pr.r21": "Twice the weight rests on the same cover.",
+  "pr.r22": "The stamp stays, and the push grows.",
+  "pr.r23": "Less weight rests on the same bottom.",
+  "pr.r24": "Less weight rests on the same patches.",
+  "pr.r25": "The same jaws push harder.",
+  "pr.r26": "More weight rests on the same sole.",
+  "pr.r27": "More weight rests on the same bottom coin.",
+  "pr.r28": "Less weight rests on the same base.",
+  "pr.r29": "The button stays as large as it is.",
+  "pr.r30": "Less weight rests on the same roof.",
+  "pr": "What is the trick in this design or act? Tap one. Then tap the check mark."
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "title": "Momentum",
+ "intro": "You are learning what mass times velocity tells about a moving thing. You calculate it and follow it through hits and stops.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers and the sign in sight.",
+   "next": "Say the whole line aloud, with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "one-group-off": {
+   "means": "Your answer is one group too many or too few.",
+   "next": "Put it back into the line and check."
+  },
+  "multiplies-one-part-only": {
+   "means": "You may have multiplied only one part of the number.",
+   "next": "Take the tens and the ones both."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "takes-energy-for-momentum": {
+   "means": "You may have worked out energy of motion.",
+   "next": "Momentum has no half and no square: just mass × velocity."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Ask what is shared, and among how many."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "forgets-one-mass": {
+   "means": "You may have divided by one mass only.",
+   "next": "Both move on together, so add the two masses first."
+  },
+  "ignores-the-direction": {
+   "means": "You may have left the directions out.",
+   "next": "Choose one direction as plus. Give the other one a minus."
+  },
+  "leaves-out-one-body": {
+   "means": "You may have counted one cart only.",
+   "next": "Add the momentum of the other one, with its sign."
+  },
+  "thinks-both-alike": {
+   "means": "You may have given both the same velocity.",
+   "next": "The amounts of momentum are equal, so divide by the mass of the one asked for."
+  },
+  "takes-the-other-mass": {
+   "means": "You may have swapped the two masses.",
+   "next": "The lighter cart must be faster."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "mo-as-c": {
+   "means": "A force or a high speed can suggest a change of amount.",
+   "next": "Ask whether the speed or the mass really changes."
+  },
+  "mo-as-s": {
+   "means": "The thing may seem to move evenly.",
+   "next": "Think of the direction as well as the speed."
+  },
+  "mo-as-t": {
+   "means": "It may seem to move on as before.",
+   "next": "Ask whether the speed changes too. Then the amount changes."
+  }
+ },
+ "tasks": {
+  "mass-times-velocity": {
+   "title": "Mass times velocity",
+   "about": "The first number is the velocity in m/s. The second is the mass in kilograms. The last is the momentum in kg·m/s. Type the number that fills the gap."
+  },
+  "kilograms-times-meters-per-second": {
+   "title": "Kilograms times meters per second",
+   "about": "This checks that you can work out momentum, how it changes and what carts do."
+  },
+  "what-happens-to-momentum": {
+   "title": "What happens to the momentum?",
+   "about": "This checks that you can tell whether the amount of momentum changes, only its direction, or nothing."
+  },
+  "slide-a-coin-into-another": {
+   "title": "Slide one coin into another",
+   "materials": "flat coins of one kind; tape; a smooth table; a ruler as a track; paper",
+   "setup": "Lay the ruler down as a guide.\nLet this rest: {b}.\nThis slides toward it along the ruler: {a}.",
+   "say": "1. Write down first what each one will do.\n2. Slide the first one gently along the table. Do not flick it into the air.\n3. Do it five times.\n4. Usual result: {r}\n5. Tell it with mass × velocity. Who gave momentum, and who got it?\n6. Why does everything come to rest soon? Friction from outside takes the momentum, so the total stays only during the short hit.",
+   "watch": [
+    {
+     "see": "If the coins fly or turn:",
+     "means": "The hit was not straight, or too hard.",
+     "next": "Slide more gently, along the ruler."
+    },
+    {
+     "see": "If you say that the momentum was lost at the hit:",
+     "means": "It went over to the other coin.",
+     "next": "Add both up, right after the hit."
+    },
+    {
+     "see": "If you say what friction does afterward:",
+     "means": "You know when the rule holds.",
+     "next": "What would you see on perfect ice?"
+    }
+   ],
+   "safety": "Slide the coins, and never throw or flick them up. Coins are a choking risk for a child under 3 or one who mouths things. Count them and put them away.",
+   "values": {
+    "the first nearly stops, the second goes on nearly as fast": "The first nearly stops. The second goes on nearly as fast.",
+    "the double one moves off slowly; the single one stops or comes back a little": "The double one moves off slowly. The single one stops or comes back a little.",
+    "the single one runs ahead fast, and the double one follows slowly": "The single one runs ahead fast, and the double one follows slowly.",
+    "the last one leaves; the first and the middle one nearly stop": "The last one leaves. The first and the middle one nearly stop.",
+    "if they stick, both go on together about half as fast at first": "If they stick, both go on together, about half as fast at first.",
+    "one coin": "one coin",
+    "the same kind of coin": "the same kind of coin",
+    "two of the coins taped on top of each other": "two of the coins taped on top of each other",
+    "two of the coins taped together": "two of the coins taped together",
+    "two of the coins in a row, touching": "two of the coins in a row, touching",
+    "one coin with a bit of soft clay on its edge": "one coin with a bit of soft clay on its edge"
+   }
+  },
+  "mend-the-momentum-claim": {
+   "title": "Mend the momentum claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. What in daily life makes the false claim look true?",
+   "watch": [
+    {
+     "see": "If you leave out the direction:",
+     "means": "On a line, momentum has a sign.",
+     "next": "Choose right as plus."
+    },
+    {
+     "see": "If you mix it up with energy of motion:",
+     "means": "Energy has a square and no direction. Momentum has a direction and no square.",
+     "next": "Work out both for one case."
+    },
+    {
+     "see": "If you use force × time:",
+     "means": "That is the key to belts, mats and gloves.",
+     "next": "Find two more things that make a stop take longer."
+    }
+   ],
+   "values": {
+    "a parked bus: 10,000 × 0 = 0; a ball of 0.5 kg at 20 m/s: 0.5 × 20 = 10 kg·m/s": "A parked bus has 10,000 × 0 = 0. A ball of 0.5 kg at 20 m/s has 0.5 × 20 = 10 kg·m/s.",
+    "opposite signs: +6 and −6 make 0; if they stick, they stand still": "They have opposite signs: +6 and −6 make 0. If they stick, they stand still.",
+    "floor and mat take the same momentum; the mat takes longer: 100 kg·m/s in 0.1 s is 1,000 N, in 0.5 s 200 N": "Floor and mat take the same momentum, but the mat takes longer. 100 kg·m/s in 0.1 s is 1,000 N, and in 0.5 s it is 200 N.",
+    "2 kg at 3 m/s: 6; at 6 m/s: 12 kg·m/s, twice; the energy of motion is four times as large": "2 kg at 3 m/s has 6 kg·m/s, and at 6 m/s it has 12. That is twice. The energy of motion is four times as large.",
+    "from +4 to −4 is a change of 8 kg·m/s": "From +4 to −4 is a change of 8 kg·m/s.",
+    "The heavier thing always has more momentum.": "The heavier thing always has more momentum.",
+    "Two equal carts come head on at the same speed, so their momentum adds up to twice as much.": "Two equal carts come head on at the same speed, so their momentum adds up to twice as much.",
+    "A padded mat takes momentum away, so a landing on it is softer.": "A padded mat takes momentum away, so a landing on it is softer.",
+    "Twice the speed gives four times the momentum.": "Twice the speed gives four times the momentum.",
+    "A ball of 1 kg at 4 m/s comes back from a wall at 4 m/s, so its momentum has not changed.": "A ball of 1 kg at 4 m/s comes back from a wall at 4 m/s. So its momentum has not changed."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is its momentum? Tap one. Then tap the check mark.",
+  "num.i1.why": "Mass × velocity: 5 × 3 = 15 kg·m/s.",
+  "num.i2": "How large is its momentum? Tap one. Then tap the check mark.",
+  "num.i2.why": "Mass × velocity: 2 × 8 = 16 kg·m/s.",
+  "num.i3": "How large is its momentum? Tap one. Then tap the check mark.",
+  "num.i3.why": "Mass × velocity: 0.5 × 12 = 6 kg·m/s.",
+  "num.i4": "How large is its momentum? Tap one. Then tap the check mark.",
+  "num.i4.why": "Mass × velocity: 30 × 4 = 120 kg·m/s.",
+  "num.i5": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Velocity = momentum ÷ mass: 120 ÷ 20 = 6 m/s.",
+  "num.i6": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i6.why": "Velocity = momentum ÷ mass: 45 ÷ 5 = 9 m/s.",
+  "num.i7": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "Velocity = momentum ÷ mass: 18 ÷ 12 = 1.5 m/s.",
+  "num.i8": "How fast is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Velocity = momentum ÷ mass: 200 ÷ 40 = 5 m/s.",
+  "num.i9": "How much momentum does it get? Tap one. Then tap the check mark.",
+  "num.i9.why": "Change of momentum = force × time: 20 × 3 = 60 kg·m/s.",
+  "num.i10": "How much momentum does it get? Tap one. Then tap the check mark.",
+  "num.i10.why": "Change of momentum = force × time: 50 × 0.5 = 25 kg·m/s.",
+  "num.i11": "How much momentum does it get? Tap one. Then tap the check mark.",
+  "num.i11.why": "Change of momentum = force × time: 8 × 6 = 48 kg·m/s.",
+  "num.i12": "How much momentum does it get? Tap one. Then tap the check mark.",
+  "num.i12.why": "Change of momentum = force × time: 15 × 4 = 60 kg·m/s.",
+  "num.i13": "How large is the mean force on the ball? Tap one. Then tap the check mark.",
+  "num.i13.why": "Force = change of momentum ÷ time: 4 ÷ 0.1 = 40 N.",
+  "num.i14": "How large is the mean force on the ball? Tap one. Then tap the check mark.",
+  "num.i14.why": "Force = change of momentum ÷ time: 6 ÷ 0.5 = 12 N.",
+  "num.i15": "How large is the mean force on the ball? Tap one. Then tap the check mark.",
+  "num.i15.why": "Force = change of momentum ÷ time: 3 ÷ 0.2 = 15 N.",
+  "num.i16": "How large is the mean force on the ball? Tap one. Then tap the check mark.",
+  "num.i16.why": "Force = change of momentum ÷ time: 10 ÷ 0.4 = 25 N.",
+  "num.i17": "How hard does it push now? Tap one. Then tap the check mark.",
+  "num.i17.why": "The same change of momentum in 3 times the time: 60 ÷ 3 = 20 N.",
+  "num.i18": "How hard does it push now? Tap one. Then tap the check mark.",
+  "num.i18.why": "The same change of momentum in 4 times the time: 100 ÷ 4 = 25 N.",
+  "num.i19": "How hard does it push now? Tap one. Then tap the check mark.",
+  "num.i19.why": "The same change of momentum in 2 times the time: 80 ÷ 2 = 40 N.",
+  "num.i20": "How hard does it push now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The same change of momentum in 5 times the time: 45 ÷ 5 = 9 N.",
+  "num.i21": "How fast do they go on? Tap one. Then tap the check mark.",
+  "num.i21.why": "Before: 2 × 6 = 12; now 2 + 1 = 3 kg share it: 12 ÷ 3 = 4 m/s.",
+  "num.i22": "How fast do they go on? Tap one. Then tap the check mark.",
+  "num.i22.why": "Before: 3 × 4 = 12; now 3 + 1 = 4 kg share it: 12 ÷ 4 = 3 m/s.",
+  "num.i23": "How fast do they go on? Tap one. Then tap the check mark.",
+  "num.i23.why": "Before: 1 × 5 = 5; now 1 + 4 = 5 kg share it: 5 ÷ 5 = 1 m/s.",
+  "num.i24": "How fast do they go on? Tap one. Then tap the check mark.",
+  "num.i24.why": "Before: 4 × 3 = 12; now 4 + 2 = 6 kg share it: 12 ÷ 6 = 2 m/s.",
+  "num.i25": "How large is the total momentum? Tap one. Then tap the check mark.",
+  "num.i25.why": "A: 3 × 5 = 15; B: −8; together: 15 − 8 = 7 kg·m/s.",
+  "num.i26": "How large is the total momentum? Tap one. Then tap the check mark.",
+  "num.i26.why": "A: 4 × 2 = 8; B: −3; together: 8 − 3 = 5 kg·m/s.",
+  "num.i27": "How large is the total momentum? Tap one. Then tap the check mark.",
+  "num.i27.why": "A: 10 × 1 = 10; B: −4; together: 10 − 4 = 6 kg·m/s.",
+  "num.i28": "How large is the total momentum? Tap one. Then tap the check mark.",
+  "num.i28.why": "A: 5 × 4 = 20; B: −18; together: 20 − 18 = 2 kg·m/s.",
+  "num.i29": "How fast does the other one go? Tap one. Then tap the check mark.",
+  "num.i29.why": "Both get the same amount of momentum: 2 × 3 = 6; 6 ÷ 1 = 6 m/s to the right.",
+  "num.i30": "How fast does the other one go? Tap one. Then tap the check mark.",
+  "num.i30.why": "Both get the same amount of momentum: 6 × 1 = 6; 6 ÷ 2 = 3 m/s to the right.",
+  "num.i31": "How fast does the other one go? Tap one. Then tap the check mark.",
+  "num.i31.why": "Both get the same amount of momentum: 3 × 4 = 12; 12 ÷ 6 = 2 m/s to the right.",
+  "num.i32": "How fast does the other one go? Tap one. Then tap the check mark.",
+  "num.i32.why": "Both get the same amount of momentum: 5 × 2 = 10; 10 ÷ 4 = 2.5 m/s to the right.",
+  "mo.c": "Every item has its own reason.",
+  "mo.r1": "The rough snow slows it.",
+  "mo.r2": "Its speed grows from the station onward.",
+  "mo.r3": "Gravity adds downward momentum every second.",
+  "mo.r4": "The bricks take a share, so cart and old load slow down.",
+  "mo.r5": "It has less speed and the other direction.",
+  "mo.r6": "Its speed drops to zero.",
+  "mo.r7": "The glove brings the ball to rest.",
+  "mo.r8": "The skater goes from rest to some speed.",
+  "mo.r9": "The ball hands part of its momentum to the pins.",
+  "mo.r10": "The water slows the boat.",
+  "mo.r11": "The engine takes speed away, so it falls more slowly.",
+  "mo.s": "Every item has its own reason.",
+  "mo.r12": "No net force acts, so nothing changes.",
+  "mo.r13": "Its momentum is zero all night.",
+  "mo.r14": "Speed and direction both stay.",
+  "mo.r15": "Nothing pushes or pulls it.",
+  "mo.r16": "Air and gravity cancel, so the speed stays.",
+  "mo.r17": "It has the same speed and direction all the way up.",
+  "mo.r18": "It rides along evenly.",
+  "mo.r19": "The leaf keeps its speed and direction.",
+  "mo.r20": "The book is at rest before and after.",
+  "mo.r21": "Strokes and drag cancel.",
+  "mo.t": "Every item has its own reason.",
+  "mo.r22": "The amount stays, but the direction changes in the bend.",
+  "mo.r23": "The speed hardly changes, while the direction always does.",
+  "mo.r24": "Left instead of right is a change all the same.",
+  "mo.r25": "The horse turns all the time at one speed.",
+  "mo.r26": "The speed stays while the direction turns.",
+  "mo.r27": "Gravity turns it without making it faster.",
+  "mo.r28": "The push of the ice turns it.",
+  "mo.r29": "The number stays and the arrow turns.",
+  "mo.r30": "Only the direction is new.",
+  "mo.r31": "The water pushes the ship round at one speed.",
+  "mo": "What happens to the momentum of the thing named first? Tap one. Then tap the check mark."
+ }
+}

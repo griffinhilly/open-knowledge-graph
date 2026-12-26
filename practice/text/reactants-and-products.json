@@ -1,0 +1,224 @@
+{
+ "title": "Reactants and products",
+ "intro": "You are learning what goes into a chemical reaction and what comes out. You also learn to spot the gases that are easy to miss.",
+ "errors": {
+  "swaps-the-sides": {
+   "means": "You may have taken a product for a reactant, or the reverse.",
+   "next": "Remember that the arrow points at what is new, and ask what was there at the start."
+  },
+  "forgets-the-gas": {
+   "means": "You may have overlooked a gas.",
+   "next": "Ask what goes in from the air and what goes off into it."
+  },
+  "counts-the-bystander": {
+   "means": "You may have put something that does not change into the equation.",
+   "next": "Ask whether it is still there, unchanged."
+  },
+  "makes-new-atoms": {
+   "means": "You may have let elements appear or vanish.",
+   "next": "List the elements you started with, since both sides hold the same ones."
+  },
+  "change-of-state": {
+   "means": "You may have taken melting or dissolving for a reaction.",
+   "next": "Ask whether it is still the same stuff."
+  },
+  "tell-as-r": {
+   "means": "You may have chosen “reactant” because it stands in the scene.",
+   "next": "Ask whether it was there before and whether it gets used up."
+  },
+  "tell-as-p": {
+   "means": "You may have chosen “product” because it is seen at the end.",
+   "next": "Ask whether it was there at the start."
+  },
+  "tell-as-b": {
+   "means": "You may have chosen “neither” because it looks like a bystander, as air or water often do.",
+   "next": "Ask whether it is the same stuff, in the same amount, afterward."
+  }
+ },
+ "tasks": {
+  "complete-the-line": {
+   "title": "Complete the line",
+   "about": "This checks that you can find what is missing from a reaction."
+  },
+  "goes-in-comes-out": {
+   "title": "Goes in or comes out?",
+   "about": "This checks that you can tell reactants, products and bystanders apart."
+  },
+  "scene-to-equation": {
+   "title": "From scene to equation",
+   "materials": "paper, a pencil and small paper circles for atoms",
+   "setup": "Scene:\n{s}.\nThe formulas are {f}.",
+   "say": "1. Write the word equation with an arrow.\n2. Lay the atoms of the left side.\n3. Take the pieces apart and build the right side from exactly these atoms.\n4. How many of each molecule leaves nothing over?\n5. Compare: {r}.",
+   "watch": [
+    {
+     "see": "If you add atoms on the right only:",
+     "means": "Then they come from nowhere.",
+     "next": "Fetch a whole molecule for the left side."
+    },
+    {
+     "see": "When you change H₂O to H₂O₂ to use up an atom:",
+     "means": "That is another substance.",
+     "next": "Change how many molecules, not the molecule."
+    },
+    {
+     "see": "If one side has more pieces than the other:",
+     "means": "That is allowed, since atoms count and not pieces.",
+     "next": "Count the atoms by kind."
+    }
+   ],
+   "safety": "Use paper only. Do none of these reactions at home.",
+   "values": {
+    "hydrogen and chlorine turn into hydrogen chloride": "hydrogen and chlorine turn into hydrogen chloride",
+    "H₂, Cl₂, HCl": "H₂, Cl₂ and HCl",
+    "H₂ + Cl₂ → 2 HCl": "H₂ + Cl₂ → 2 HCl",
+    "hydrogen and oxygen turn into water": "hydrogen and oxygen turn into water",
+    "H₂, O₂, H₂O": "H₂, O₂ and H₂O",
+    "2 H₂ + O₂ → 2 H₂O": "2 H₂ + O₂ → 2 H₂O",
+    "methane burns with plenty of oxygen": "methane burns with plenty of oxygen",
+    "CH₄, O₂, CO₂, H₂O": "CH₄, O₂, CO₂ and H₂O",
+    "CH₄ + 2 O₂ → CO₂ + 2 H₂O": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+    "nitrogen and hydrogen turn into ammonia in a factory": "nitrogen and hydrogen turn into ammonia in a factory",
+    "N₂, H₂, NH₃": "N₂, H₂ and NH₃",
+    "N₂ + 3 H₂ → 2 NH₃": "N₂ + 3 H₂ → 2 NH₃",
+    "limestone turns into quicklime and a gas in a kiln": "limestone turns into quicklime and a gas in a kiln",
+    "CaCO₃, CaO, CO₂": "CaCO₃, CaO and CO₂",
+    "CaCO₃ → CaO + CO₂": "CaCO₃ → CaO + CO₂",
+    "iron and oxygen turn into iron oxide": "iron and oxygen turn into iron oxide",
+    "Fe, O₂, Fe₂O₃": "Fe, O₂ and Fe₂O₃",
+    "4 Fe + 3 O₂ → 2 Fe₂O₃": "4 Fe + 3 O₂ → 2 Fe₂O₃"
+   }
+  },
+  "mend-the-equation": {
+   "title": "Mend the equation",
+   "materials": "paper and a pencil",
+   "setup": "Somebody wrote:\n“{x}”",
+   "say": "1. Which rule does it break: the sides, a forgotten gas, new atoms or no reaction at all?\n2. Compare: {e}.\n3. Write it correctly in words.",
+   "watch": [
+    {
+     "see": "If you find more than one thing to mend:",
+     "means": "One of them breaks a rule, and the rest may be style.",
+     "next": "Name the broken rule first."
+    },
+    {
+     "see": "When you say “equals” would be better than the arrow:",
+     "means": "The atoms are equal, but the substances are not.",
+     "next": "Write both ideas in one sentence."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "iron oxide → iron + oxygen, for a nail that rusts": "iron oxide → iron + oxygen, written for a nail that rusts",
+    "the sides are swapped: iron + oxygen → iron oxide": "the sides are swapped, and it should be iron + oxygen → iron oxide",
+    "wood → ash": "wood → ash",
+    "gases are forgotten: wood + oxygen → ash + carbon dioxide + water vapor": "gases are forgotten, and it should be wood + oxygen → ash + carbon dioxide + water vapor",
+    "ice → water, a reaction with one reactant and one product": "ice → water, a reaction with one reactant and one product",
+    "no reaction: both are H₂O": "this is no reaction, since both are H₂O",
+    "carbon dioxide + water + sunlight → glucose + oxygen, so light is a reactant": "carbon dioxide + water + sunlight → glucose + oxygen, so light is a reactant",
+    "light brings energy, no atoms; it stands above the arrow": "light brings energy and no atoms, so it stands above the arrow",
+    "hydrogen + oxygen → water + nitrogen": "hydrogen + oxygen → water + nitrogen",
+    "nitrogen comes from nowhere": "nitrogen comes from nowhere",
+    "salt + water → salt water, a new compound": "salt + water → salt water, a new compound",
+    "dissolving mixes them; salt comes back when the water dries": "dissolving only mixes them, and salt comes back when the water dries"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What forms? Tap one. Then tap the check mark.",
+  "num.i1.why": "Only iron and oxygen can be in the product.",
+  "num.i2": "What is missing? Tap one. Then tap the check mark.",
+  "num.i2.why": "CO₂ and H₂O need oxygen, and methane has none.",
+  "num.i3": "What is missing? Tap one. Then tap the check mark.",
+  "num.i3.why": "Light brings energy but no atoms, so the other product is oxygen.",
+  "num.i4": "What is missing? Tap one. Then tap the check mark.",
+  "num.i4.why": "Taking CaO from CaCO₃ leaves CO₂.",
+  "num.i5": "What was probably overlooked? Tap one. Then tap the check mark.",
+  "num.i5.why": "A gas is a product too, and it can go off unseen.",
+  "num.i6": "What was probably overlooked? Tap one. Then tap the check mark.",
+  "num.i6.why": "Oxygen atoms from the air join the iron.",
+  "num.i7": "What is the black layer? Tap one. Then tap the check mark.",
+  "num.i7.why": "Silver joins with sulfur and forms silver sulfide.",
+  "num.i8": "What does the arrow say? Tap one. Then tap the check mark.",
+  "num.i8.why": "The substances on the two sides are different.",
+  "num.i9": "Is this a chemical reaction? Tap one. Then tap the check mark.",
+  "num.i9.why": "Only the state changed, and both are H₂O.",
+  "num.i10": "What are the products? Tap one. Then tap the check mark.",
+  "num.i10.why": "Dissolving forms no new substance here.",
+  "num.i11": "Which one is a product? Tap one. Then tap the check mark.",
+  "num.i11.why": "New substances form from flour and sugar in the bread.",
+  "num.i12": "What is water here? Tap one. Then tap the check mark.",
+  "num.i12.why": "Water is used up as the starch is cut.",
+  "num.i13": "Where do its carbon atoms come from? Tap one. Then tap the check mark.",
+  "num.i13.why": "The carbon comes from a reactant, the gas carbon dioxide.",
+  "num.i14": "What comes out? Tap one. Then tap the check mark.",
+  "num.i14.why": "The hydrogen atoms end up in water, and the carbon in carbon dioxide.",
+  "num.i15": "Which ones are the reactants? Tap one. Then tap the check mark.",
+  "num.i15.why": "The reactants stand left of the arrow.",
+  "num.i16": "Which ones are the products? Tap one. Then tap the check mark.",
+  "num.i16.why": "These are the same substances as before, the other way round.",
+  "num.i17": "What is the leftover A? Tap one. Then tap the check mark.",
+  "num.i17.why": "There was more A than B could use.",
+  "num.i18": "What else from the air may join? Tap one. Then tap the check mark.",
+  "num.i18.why": "Green copper carbonate holds carbon, which can come from carbon dioxide.",
+  "num.i19": "What is the gas? Tap one. Then tap the check mark.",
+  "num.i19.why": "Carbon dioxide forms from the powder, so it is a product.",
+  "num.i20": "What became of the wax? Tap one. Then tap the check mark.",
+  "num.i20.why": "With oxygen from the air, the wax turns into carbon dioxide and water.",
+  "num.i21": "Choose the best reading. Tap one. Then tap the check mark.",
+  "num.i21.why": "The arrow points at the new substance.",
+  "num.i22": "What is missing? Tap one. Then tap the check mark.",
+  "num.i22.why": "The name of the product tells it, since oxide holds oxygen.",
+  "num.i23": "Which formula can stand on the right? Tap one. Then tap the check mark.",
+  "num.i23.why": "No new element can appear.",
+  "num.i24": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i24.why": "N must also stand on the left.",
+  "num.i25": "Which one is a reactant? Tap one. Then tap the check mark.",
+  "num.i25.why": "The protein changes, while the water stays water.",
+  "num.i26": "Which list holds only products? Tap one. Then tap the check mark.",
+  "num.i26.why": "The gas is the fizz, and water and a dissolved salt form too.",
+  "num.i27": "What do tiny living things take from the air for it? Tap one. Then tap the check mark.",
+  "num.i27.why": "Tiny living things use oxygen, much as your cells do.",
+  "num.i28": "What does that mean? Tap one. Then tap the check mark.",
+  "num.i28.why": "Conditions stand above the arrow and are no substances.",
+  "num.i29": "What is right? Tap one. Then tap the check mark.",
+  "num.i29.why": "Gases have weight and are only somewhere else.",
+  "num.i30": "How many O atoms must the products hold? Tap one. Then tap the check mark.",
+  "num.i30.why": "There are 3 × 2 = 6 O atoms, for example in 2 Fe₂O₃.",
+  "tell.r1": "Oxygen is used up as it joins the iron.",
+  "tell.r2": "The iron is used up as it turns into rust.",
+  "tell.r3": "It is used up, and its carbon goes into the sugar.",
+  "tell.r4": "It is used up, and its hydrogen goes into the sugar.",
+  "tell.r5": "Methane is used up as it burns.",
+  "tell.r6": "Glucose is used up together with oxygen.",
+  "tell.r7": "Oxygen is used up as the brown forms.",
+  "tell.r8": "The sugar is used up as bacteria turn it into acid.",
+  "tell.r9": "The powder is used up as it gives off gas.",
+  "tell.r10": "Sulfur is used up as it joins the silver.",
+  "tell.r11": "Oxygen is used up as the log burns.",
+  "tell.r12": "The crust is new: it is iron oxide with water in it.",
+  "tell.r13": "This oxygen is newly formed as the leaf works.",
+  "tell.r14": "The vapor is new: hydrogen from the gas, oxygen from the air.",
+  "tell.r15": "The gas is new, with carbon that came from the sugar.",
+  "tell.r16": "The brown stuff is newly formed.",
+  "tell.r17": "The acid is newly formed from the sugar.",
+  "tell.r18": "The gas is new, formed from the powder or the yeast.",
+  "tell.r19": "The black layer is newly formed silver sulfide.",
+  "tell.r20": "The ash is new, and most of the rest left as gas.",
+  "tell.r21": "The quicklime, CaO, is newly formed from CaCO₃.",
+  "tell.r22": "The hydrogen is new as a gas; before it was bound in water.",
+  "tell.r23": "Argon takes no part and stays what it is.",
+  "tell.r24": "The glass only lets light in and stays glass.",
+  "tell.r25": "Nearly all the nitrogen passes through unchanged.",
+  "tell.r26": "The wires give heat and stay what they are.",
+  "tell.r27": "The pan stays metal.",
+  "tell.r28": "The carton only holds the milk and stays a carton.",
+  "tell.r29": "Platinum speeds things up and stays as it is.",
+  "tell.r30": "The wood of the drawer stays wood.",
+  "tell.r31": "The beaker only holds the water and stays a beaker.",
+  "tell.r32": "The plate stays a plate.",
+  "tell.r33": "The bricks get hot and stay bricks.",
+  "tell": "In this scene, what part does the thing in capitals play? Tap one. Then tap the check mark.",
+  "tell.r": "It is there at the start and gets used up.",
+  "tell.p": "It is new at the end.",
+  "tell.b": "It is there but stays what it is."
+ }
+}

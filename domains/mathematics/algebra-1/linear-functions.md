@@ -25,60 +25,80 @@ status: validated
 # Linear Functions
 
 ## Core Idea
-A linear function is a function of the form f(x) = mx + b, where every input x produces exactly one output. Viewing y = mx + b through the lens of functions adds structure: the domain is all real numbers (unless context restricts it), the range is all real numbers (for non-zero slope), and the slope m represents a constant rate of change. Function notation like f(3) = 2(3) + 1 = 7 makes input-output relationships explicit and enables composition, evaluation, and comparison of multiple functions. Linear functions model any situation where a quantity changes at a steady rate — distance over time at constant speed, cost per unit, temperature conversion.
+A linear function has the form f(x) = mx + b. You read f(x) as “f of x”: the output for the input x, so with f(x) = 2x + 1, f(3) = 7. The number m is the steady rate: each step of 1 in x adds m. The number b is the output at x = 0, and you need both. The graph is a straight line that is not upright (vertical). Without a story every number may go in, but a story may allow only some.
 
 ## How It's Best Learned
-Build on students' existing knowledge of slope-intercept form by rewriting y = mx + b as f(x) = mx + b and practicing function evaluation. Compare two linear functions on the same graph to discuss how domain, range, and rate of change differ. Use real-world contexts where students define the function, state its domain, and interpret f(x) values.
+1. Write y = 2x + 1 as f(x) = 2x + 1. Work out f(0), f(1), f(2) and f(−3): you get 1, 3, 5 and −5.
+2. Mark the points (0, 1), (1, 3) and (2, 5).
+3. Test a table. Divide each change of y by the change of x. Is it always the same?
+4. Compare 5, 8, 11, 14 with 1, 2, 4, 8.
+5. Go backward: 2x + 1 = 15 gives x = 7, so f(7) = 15.
+6. From f(2) = 9 and f(5) = 21, find the rate, 12/3 = 4, and f(0) = 1.
+7. Write a story and say which inputs make sense.
+
+If you are stuck, write “in” above x and “out” above f(x).
 
 ## Common Misconceptions
-- Thinking f(x) means "f times x" instead of "the output of function f at input x."
-- Believing the domain of a linear function must be restricted to integers or positive numbers, when in pure math it is all real numbers unless otherwise stated.
+- “f(x) is f times x.” It is the output for the input x.
+- “It grows, so it is linear.” 1, 2, 4, 8 grows, but the steps differ.
+- “Same rate, so the same function.” The starts may differ.
+- “If x doubles, the output doubles.” Only when b is 0.
+- “Only whole or positive numbers may go in.” Without a story every number may.
+- “The range is always all numbers.” For f(x) = 5 it is only 5.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'f(3) = 2x + 1 evaluated at x = 3.' Their answer is f(3) = 7. What is wrong with their reasoning, if anything?"
+- question: "f(x) = 2x + 3. What does f(4) = 11 mean?"
   type: multiple-choice
-  options:
-    - "Nothing is wrong — f(3) = 7 is correct"
-    - "They used the wrong formula; you must substitute before writing f(3)"
-    - "f(3) means f multiplied by 3, so the answer should be 3f, not 7"
-    - "The domain of f(x) = 2x + 1 does not include x = 3"
-  answer: 0
-  explanation: "The reasoning is valid and the answer is correct. f(3) is precisely the question 'what does this function return when the input is 3?' — substituting x = 3 into 2x + 1 gives 7. The common confusion is option C: thinking f(x) means f *times* x. In function notation, f(x) is not multiplication — it means 'the output of function f at input x.' The notation exists specifically to make this input-output relationship explicit."
-
-- question: "A scenario: a phone plan charges $30/month plus $0.10 per text message. Let f(x) = 0.10x + 30, where x is number of texts. A student says 'the domain of this function is all real numbers.' Are they correct?"
-  type: multiple-choice
-  options:
-    - "Yes — as a mathematical function, f(x) = 0.10x + 30 accepts any real number"
-    - "No — the domain must be restricted to positive integers since you can't send a negative or fractional text"
-    - "No — the domain must be restricted to values that make f(x) positive"
-    - "Yes — but only because the slope is positive"
+  options: ["The input 11 gives the output 4.", "The input 4 gives the output 11.", "f times 4 comes to 11 in all.", "The slope of the line at 4 is 11."]
   answer: 1
-  explanation: "In this context, the student is wrong. The real-world scenario restricts the domain: x must be a non-negative integer (you can't send −5 texts or 2.7 texts). The *mathematical* function f(x) = 0.10x + 30 has all real numbers as its domain, but context can and does restrict it. This distinction — between the pure mathematical domain and the contextually constrained domain — is a key skill in linear functions. The answer is B: the context forces a restriction to whole numbers ≥ 0."
+  explanation: "2 · 4 + 3 = 11, so the point (4, 11) lies on the graph. The slope is 2 everywhere."
 
-- question: "For a non-zero linear function f(x) = mx + b, the range is generally a proper subset of the real numbers."
+- question: "c(n) = 0.10n + 5 is the cost in dollars of sending n messages. Which inputs make sense?"
+  type: multiple-choice
+  options: ["all numbers, also negative ones", "only numbers from 5 up", "whole numbers, also negative ones", "whole numbers from 0 up"]
+  answer: 3
+  explanation: "You send 0, 1, 2 or more messages, never half a message or fewer than none. The 5 dollars is part of an output, not an input."
+
+- question: "f(x) means f multiplied by x."
   type: true-false
   answer: false
-  explanation: "False. For f(x) = mx + b with m ≠ 0, the range is *all* real numbers. As x takes every real number value, mx + b hits every real number — the output grows without bound as x increases or decreases. The range is only restricted if m = 0 (a horizontal line), in which case the range is the single value {b}, or if the context restricts the domain. The common misconception is thinking range must be limited the way it is for quadratics or other non-linear functions."
+  explanation: "f is the name of the function, and x in the parentheses is the input. With f(x) = 2x + 1, f(3) is 7."
 
-- question: "The equation y = 3x + 5 and the equation f(x) = 3x + 5 represent fundamentally the same mathematical object."
+- question: "With no story, the range of f(x) = mx + b is all numbers if m is not 0."
   type: true-false
   answer: true
-  explanation: "True — they describe the same relationship. Function notation f(x) = 3x + 5 is simply a rewriting of y = 3x + 5 that makes the input-output structure explicit. The variable y is replaced by f(x) to emphasize that 'y is the output of function f when x is the input.' Both have the same slope (3), the same y-intercept (5), and the same graph. The advantage of function notation is practical: f(3) asks a specific question, whereas 'let x = 3 in y = 3x + 5' is more cumbersome and doesn't generalize as cleanly to comparing multiple functions."
+  explanation: "The line goes up without end on one side and down on the other. For m = 0 only b comes out."
 
-- question: "Why does the slope of a linear function represent a 'constant rate of change,' and why does that constancy matter?"
+- question: "What do m and b tell in f(x) = mx + b, and why do you need both?"
   type: short-answer
-  answer: "For every 1-unit increase in input x, the output increases by exactly m — the slope — no matter where on the domain you are. This is what makes the function linear: the rate never accelerates or decelerates. It matters because it allows prediction from any point: if you know the slope and one output, you can compute any other output without needing to re-examine the function."
-  explanation: "The constancy distinguishes linear functions from all others. In a quadratic, the rate of change itself changes (it speeds up or slows down). In a linear function, the ratio (change in output)/(change in input) is identical at every point. This means real-world linear models — cost per unit, speed at constant velocity, temperature conversion — allow exact prediction without knowing where you 'started.' The slope is the entire story of how the output responds to the input."
+  answer: "m is how much the output changes for each 1 of x, and b is the output at x = 0."
+  explanation: "f(x) = 3x + 1 and g(x) = 3x + 50 have the same rate but never the same output. The rate tells the change, and the start tells where it begins."
 ```
 
 ## Explainer
 
-You already know how to graph y = mx + b and interpret the slope as rise over run. The shift to **function notation** — writing f(x) = mx + b instead of y = mx + b — is not just cosmetic. It turns the equation into a machine: you feed in any value of x, and the machine returns exactly one output. Writing f(3) = 2(3) + 1 = 7 makes the input-output relationship explicit in a way that "let x = 3" does not. The notation f(3) asks a specific question: "what does this function return when the input is 3?" The answer is a number, 7, not a new equation.
+You already know a line such as y = 2x + 1. Now see it as a machine. In goes x, and out comes a result, written f(x). You read it as “f of x”.
 
-The **domain** of a function is the set of allowable inputs, and the **range** is the set of all possible outputs. For f(x) = mx + b with m ≠ 0, the domain is all real numbers — you can plug in any x you like — and the range is also all real numbers, because as x runs over every value, mx + b hits every value too. This is different from, say, a function defined only on positive integers. Pure mathematics uses all real numbers as the default domain unless a real-world context imposes a restriction. If f(x) = 50x models the distance (in miles) driven in x hours, then the context restricts the domain to x ≥ 0, but the mathematical function itself has no such restriction.
+So f(3) = 7 is short for: the input is 3 and the output is 7. On a graph this is the point (3, 7). It does not mean f times 3.
 
-The slope m now carries a precise interpretation: it is the **constant rate of change**. For every 1-unit increase in x, the output increases by exactly m. This constancy is what makes the function linear — the rate never speeds up or slows down. Temperature conversion illustrates this: C = (5/9)(F − 32), which you can write as C(F) = (5/9)F − 160/9. The rate of change is 5/9 degrees Celsius per degree Fahrenheit, everywhere on the domain. Whether you are converting 0°F or 200°F, one additional degree Fahrenheit always adds 5/9 of a degree Celsius.
+The machine is linear when equal steps in give equal steps out. That steady change is the rate, called m. The output at x = 0 is the start, called b. Together they give f(x) = mx + b.
 
-Function notation also lets you compare multiple functions cleanly. If f(x) = 2x + 1 and g(x) = −x + 7, you can find where they agree by solving f(x) = g(x), which gives 2x + 1 = −x + 7, so x = 2. The intersection point is at x = 2, f(2) = g(2) = 5. This framing — two functions whose output values you are equating — is how linear systems get set up, and it extends to all the non-linear functions you will encounter in later courses. The concept of a function as an input-output rule is the foundation everything else builds on.
+Here is a full example. f is linear, f(2) = 9 and f(5) = 21. Find the rule.
+
+First find the rate:
+(21 − 9) / (5 − 2) = 12/3 = 4.
+Next find the start. Go back 2 steps of 4 from f(2):
+9 − 2 · 4 = 1.
+So the rule is f(x) = 4x + 1.
+
+Check it by putting the inputs back in: 4 · 2 + 1 = 9 and 4 · 5 + 1 = 21. Both fit.
+
+You can also go backward. For which x is f(x) = 33? Solve 4x + 1 = 33. You get x = 8.
+
+Not every growing list is linear. Look at 1, 2, 4, 8. The steps are 1, 2 and 4, so they grow. This is not linear.
+
+The domain is everything that may go in. The range is everything that comes out. Without a story, every number may go in. If m is not 0, every number can also come out. If m is 0, only one output comes out.
+
+A story may cut the domain. Tickets come whole, so n is a whole number. A draining tank is empty at some time, so the minutes stop there.

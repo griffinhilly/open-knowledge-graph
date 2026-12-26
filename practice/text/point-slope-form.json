@@ -1,0 +1,166 @@
+{
+ "title": "Point-slope form",
+ "intro": "You are learning to write a line from one point and the slope.",
+ "errors": {
+  "copies-the-sign": {
+   "means": "The formula takes the number away, so x − (−3) is x + 3.",
+   "next": "Write x − ( ) first, then put the number in."
+  },
+  "reads-the-sign-as-it-stands": {
+   "means": "x + 2 means x − (−2), so the point has −2.",
+   "next": "Ask which x makes the parentheses 0."
+  },
+  "thinks-only-the-first-point-works": {
+   "means": "Both points lie on the same line.",
+   "next": "Simplify both equations and compare."
+  },
+  "swaps-the-places-of-x-and-y": {
+   "means": "y goes with y, and x with x.",
+   "next": "Write x and y over the numbers of the point."
+  },
+  "takes-the-slope-as-a-y": {
+   "means": "The slope is not the y of the point.",
+   "next": "Ask which y goes with parentheses that are 0."
+  },
+  "mixes-the-order-of-the-points": {
+   "means": "Only one of the two signs got turned.",
+   "next": "Write the second point first in both subtractions."
+  },
+  "forgets-to-take-the-difference": {
+   "means": "Only the part after the known point is new.",
+   "next": "Ask how far it is from the known x to the new one."
+  },
+  "counts-one-step-only": {
+   "means": "The change comes with every single step, not once.",
+   "next": "Count the steps from the known point."
+  },
+  "mixes-up-zero-and-no-slope": {
+   "means": "A rise of 0 gives slope 0, but a run of 0 gives no slope.",
+   "next": "Ask which is 0, the rise or the run."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "slope-and-one-point": {
+   "title": "Slope and one point",
+   "about": "This checks that you can write a line from a slope and a point. Here “1/3x” means one third of x."
+  },
+  "two-points-and-no-slope": {
+   "title": "Two points",
+   "about": "This checks that you can find the slope first and then the line. Here “1/3x” means one third of x."
+  },
+  "mind-the-minus": {
+   "title": "Mind the minus",
+   "about": "This checks that you can read and use the form with negative numbers."
+  },
+  "two-points-one-line": {
+   "title": "Two points, one line",
+   "materials": "paper, squared paper, a pencil",
+   "setup": "Your line goes through A = {a} and B = {b}.",
+   "say": "1. Work out the slope.\nCheck: {m}.\n2. Write the point-slope form with A, then with B. They look different.\n3. Bring both to y = mx + b.\nCheck: both give {e}.\n4. Put in the x of A, then the x of B. Do you get their y?\n5. Find a third point with a whole x. Write the form with it too.\n6. In two sentences, explain why every point of the line gives the same equation in the end.",
+   "watch": [
+    {
+     "see": "If your two results differ in the last number:",
+     "means": "A sign may have slipped.",
+     "next": "Write x − ( ) and put the number in with its own sign."
+    },
+    {
+     "see": "If your slopes differ:",
+     "means": "You took the points in mixed order.",
+     "next": "Take B minus A above and below."
+    },
+    {
+     "see": "If a check fails for one point only:",
+     "means": "The equation was built on the other point with a wrong slope.",
+     "next": "Work out the slope once more."
+    },
+    {
+     "see": "If all agree:",
+     "means": "The form does not care which point you use.",
+     "next": "Say which point made the work easier, and why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ptsl.i1": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i1.why": "y₁ = 7 goes with y, x₁ = 2 goes with x.",
+  "ptsl.i2": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i2.why": "x − (−3) is x + 3.",
+  "ptsl.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i3.why": "y − (−6) is y + 6. The slope keeps its own sign.",
+  "ptsl.i4": "Which equation is it? Tap one. Then tap the check mark.",
+  "ptsl.i4.why": "x − 0 is just x.",
+  "ptsl.i5": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i5.why": "At x = −2 the parentheses are 0, and then y is 3.",
+  "ptsl.i6": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i6.why": "Both sides are 0 at x = 8 and y = −1.",
+  "ptsl.i7": "What is the slope? Tap one. Then tap the check mark.",
+  "ptsl.i7.why": "A bare minus before the parentheses is −1.",
+  "ptsl.i8": "Which point can you read from it? Tap one. Then tap the check mark.",
+  "ptsl.i8.why": "It is y − 0 = 3(x − 5).",
+  "ptsl.i9": "What is it in the form y = mx + b? Tap one. Then tap the check mark.",
+  "ptsl.i9.why": "y − 7 = 3x − 6, then add 7.",
+  "ptsl.i10": "What is it in the form y = mx + b? Tap one. Then tap the check mark.",
+  "ptsl.i10.why": "y + 4 = −2x − 2, then take 4 away.",
+  "ptsl.i11": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "ptsl.i11.why": "Go 2 back: 7 − 3 · 2 = 1.",
+  "ptsl.i12": "What is y at x = 4? Tap one. Then tap the check mark.",
+  "ptsl.i12.why": "One step to the right, 4 down.",
+  "ptsl.i13": "What do they get when they simplify? Tap one. Then tap the check mark.",
+  "ptsl.i13.why": "Both get y = 3x + 1.",
+  "ptsl.i14": "Which equation does not belong to it? Tap one. Then tap the check mark.",
+  "ptsl.i14.why": "It uses the point (10, 3), with the numbers swapped.",
+  "ptsl.i15": "What comes first? Tap one. Then tap the check mark.",
+  "ptsl.i15.why": "The form needs a slope: (−3 − 9) / (4 − (−2)) = −2.",
+  "ptsl.i16": "What turns this into the point-slope form? Tap one. Then tap the check mark.",
+  "ptsl.i16.why": "It gives m(x − x₁) = y − y₁.",
+  "ptsl.i17": "What else is needed for its equation? Tap one. Then tap the check mark.",
+  "ptsl.i17.why": "Many parallel lines have slope 6. One point picks one of them.",
+  "ptsl.i18": "What else is needed for its equation? Tap one. Then tap the check mark.",
+  "ptsl.i18.why": "Many lines go through one point.",
+  "ptsl.i19": "Which equation gives the gallons y after x hours? Tap one. Then tap the check mark.",
+  "ptsl.i19.why": "The known point is (3, 40), the slope is 12.",
+  "ptsl.i20": "How tall was it at the start? Tap one. Then tap the check mark.",
+  "ptsl.i20.why": "Two hours earlier it had 2 · 1.5 = 3 cm more.",
+  "ptsl.i21": "What does a ride of 8 miles cost? Tap one. Then tap the check mark.",
+  "ptsl.i21.why": "3 miles more: 19 + 3 · 3.",
+  "ptsl.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i22.why": "x − (−1) is x + 1. The line is y = 2x + 7.",
+  "ptsl.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i23.why": "−3 · (−4) = +12. The line is y = −3x + 18.",
+  "ptsl.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i24.why": "Take 2 away on both sides: −5 − 2 = −7.",
+  "ptsl.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ptsl.i25.why": "1/3 of 6 is 2, and 1 − 2 = −1. At x = 6 it gives 1.",
+  "ptsl.i26": "What do these two equations show? Tap one. Then tap the check mark.",
+  "ptsl.i26.why": "Both simplify to y = 4x − 18. The points are one step apart.",
+  "ptsl.i27": "What do these two equations show? Tap one. Then tap the check mark.",
+  "ptsl.i27.why": "The slope is the same, but at x = 5 one has y = 2 and the other y = 3.",
+  "ptsl.i28": "What line is this? Tap one. Then tap the check mark.",
+  "ptsl.i28.why": "With slope 0 it is just y = 1.",
+  "ptsl.i29": "Can it be written in point-slope form? Tap one. Then tap the check mark.",
+  "ptsl.i29.why": "The run is 0. The line is x = 4.",
+  "ptsl.i30": "What is k? Tap one. Then tap the check mark.",
+  "ptsl.i30.why": "2 · (5 − 3) = 4, so 10 − k = 4."
+ }
+}

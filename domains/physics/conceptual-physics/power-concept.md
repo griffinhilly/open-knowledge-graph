@@ -20,16 +20,24 @@ status: validated
 # Power: How Fast Work Gets Done
 
 ## Core Idea
-Power is the rate at which work is done or energy is transferred. The formula is P = W/t, where P is power (in watts), W is work (in joules), and t is time (in seconds). One watt equals one joule per second. Two machines can do the same amount of work, but the one that does it faster has more power. Power tells you how quickly energy is being used or delivered.
+Power tells you how quickly work is done or energy is handed over: power = work ÷ time. One watt is one joule each second. Two machines can do the same work, and the one that needs less time has more power. To get the energy back, multiply the power by the time.
 
 ## How It's Best Learned
-Time two people as they walk up the same flight of stairs one after the other, with no load, no race and a hand on the rail. Compare their power output: weight times height, divided by time. Anybody with a heart or lung problem works from ready numbers. If you feel dizzy or your chest hurts, stop and tell a grown-up at once. Calculate the power of household appliances from their wattage ratings. Discuss why a sports car and an economy car can both climb the same hill, but the sports car does it faster — it has more power.
+1. Lift a pack of 500 grams ten times from a chair to a table and time it.
+2. Work = weight × height × number of lifts. Power = work ÷ seconds.
+3. Do it at half the pace: the same work, half the power.
+4. For every number ask: is it a total, or an amount for each second?
+5. Turn minutes into seconds and kilowatts into watts before you begin.
+6. Stuck? Think of water: liters each minute from the tap, liters in the tub.
+
+Keep an easy pace, with no race.
 
 ## Common Misconceptions
-- More power always means more total work. (Power is about how fast work is done. A low-power motor running for a long time can do the same total work as a high-power motor running briefly.)
-- Power and force are the same thing. (Force is a push or pull. Power is the rate of doing work, which involves both force and speed.)
-- A 100-watt light bulb does 100 joules of work. (It uses 100 joules of energy every second. The total energy used depends on how long it is on.)
-- Watts only measure electrical power. (Watts measure any kind of power — mechanical, thermal, electrical, or otherwise.)
+- “More power means more work.” Only in the same time. A small motor that runs long can do more.
+- “Power is force.” The same push can work slowly or quickly.
+- “A 100 watt lamp uses 100 joules.” It uses 100 joules each second.
+- “Kilowatt-hours are power.” They are energy: power × time.
+- “Watts are only for electricity.” They count every kind: motors, muscles and sunlight.
 
 ## Questions
 
@@ -52,12 +60,26 @@ Time two people as they walk up the same flight of stairs one after the other, w
 ```
 
 ## Explainer
-Imagine two electric hoists that each lift a 50 kg bag of equipment to the next floor. Hoist A does it in 10 seconds. Hoist B needs 30 seconds. They both do the same amount of work (same weight, same height), but Hoist A did it three times faster. In physics, we say Hoist A has three times the **power** of Hoist B.
+Two elevators carry the same load to the same floor. One needs 10 seconds, the other 30. The work is the same, but the power is not.
 
-**Power** is the rate of doing work, defined by the formula **P = W/t** (work divided by time). Its unit is the **watt** (W), named after James Watt, the engineer who improved the steam engine. One watt equals one joule of work done per second. A 100-watt light bulb converts 100 joules of electrical energy into light and heat every second. A human climbing stairs might produce about 200-400 watts of mechanical power.
+**Power** is how quickly work is done:
 
-The concept of power explains why engines and motors are rated in watts (or horsepower, where 1 hp ≈ 746 watts) rather than just force. A small motor might be able to lift a heavy load, but it would take a very long time. A powerful motor lifts the same load much faster. Both can do the same total work, but the powerful motor delivers energy at a higher rate.
+P = W ÷ t
 
-You can also express power in terms of force and speed. Since work equals force times distance (W = Fd), and speed equals distance divided by time (v = d/t), we can write **P = Fv** — power equals force times velocity. This explains why cars need more power to maintain speed on a highway than in a parking lot: at higher speeds, the same resistive forces (air drag, friction) require more power to overcome.
+Here P is the power, W the work in joules and t the time in seconds. The unit is the **watt** (W): 1 watt is 1 joule each second. It is named after James Watt, who improved the steam engine.
 
-Power shows up everywhere in daily life. Your electricity bill is based on kilowatt-hours (kWh), which measure total energy consumed (power × time). A 1,000 W microwave running for one hour uses 1 kWh of energy. Understanding power helps you compare appliances, understand engine performance, and think clearly about how energy gets delivered in any physical process.
+**A worked example.** A hoist, a small crane, lifts 60 kg by 5 m. Use g = 10 N/kg.
+
+1. Work: 60 × 10 × 5 = 3,000 J.
+2. In 10 seconds the power is 3,000 ÷ 10 = 300 W.
+3. In 30 seconds it is 3,000 ÷ 30 = 100 W, a third of the power.
+
+**Back again:** energy = power × time. A 300 W motor that runs for 20 seconds hands over 300 × 20 = 6,000 J.
+
+**Larger units.** A kilowatt is 1,000 watts. A horsepower is about 746 watts.
+
+A **kilowatt-hour** is 1 kilowatt for 1 hour. It is energy: 1,000 × 3,600 = 3,600,000 J.
+
+**Force and speed.** A cyclist pushes against 20 N of drag at 5 m/s. The power is 20 × 5 = 100 W. At twice the speed the drag is larger too. So much more power is needed.
+
+Power is a rate, like liters each minute. Energy is the total, like the liters in the tub.

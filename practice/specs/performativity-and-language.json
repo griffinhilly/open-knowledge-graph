@@ -1,0 +1,898 @@
+{
+ "topic": "performativity-and-language",
+ "learner": "self",
+ "understand": {
+  "q": "what can speaking make true, not at one stroke, but by being repeated?",
+  "once": "some sayings make something so at once, if the right person says them in the right place: “I name this boat Lark”; J. L. Austin described this",
+  "often": "other things come about because many people say and do them again and again: a nickname, “our table,” a way of greeting, what counts as polite",
+  "facts": "and much is so whatever anybody says: the height of a hill, the melting of ice",
+  "name": "the wider idea is called performativity: repeated speaking and doing helps to make the very thing that it seems only to describe",
+  "limits": "nobody can do it alone or just as they like; others have to join in, and habits are there already",
+  "butler": "the philosopher Judith Butler (1990) used the idea for gender: on this view it is a repeated way of acting, not the outward sign of something fixed inside; other philosophers disagree, and the page does not decide it"
+ },
+ "can": {
+  "how": {
+   "claim": "explain",
+   "does": "tells what one saying makes so, what repetition makes so, and what is so anyway"
+  },
+  "view": {
+   "claim": "recognize",
+   "does": "assigns a sentence to Austin’s idea, to the wider idea or to neither"
+  },
+  "history": {
+   "claim": "produce",
+   "does": "traces how a custom came about by being repeated"
+  },
+  "describe": {
+   "claim": "transfer",
+   "does": "asks of a sentence that seems to describe whether it helps to make the thing"
+  }
+ },
+ "errors": {
+  "taken-for-one-stroke": {
+   "looks": "takes it for something made by one saying",
+   "suggests": "there is a sentence that one can remember",
+   "next": "was it settled from that moment on, for all?"
+  },
+  "taken-for-repetition": {
+   "looks": "takes it for something that came about by repeating",
+   "suggests": "many people speak about it",
+   "next": "would it be otherwise if nobody had said it?"
+  },
+  "taken-for-fact": {
+   "looks": "takes it for something that is so anyway",
+   "suggests": "one has always known it so",
+   "next": "what would become of it if from tomorrow on nobody spoke and acted that way?"
+  },
+  "taken-for-austin": {
+   "looks": "assigns it to the one act that works at once",
+   "suggests": "something is brought about by words",
+   "next": "does it rest on one moment and one right person?"
+  },
+  "taken-for-wider": {
+   "looks": "assigns it to the wider idea",
+   "suggests": "it is about words and habits",
+   "next": "is anything said here about repeating?"
+  },
+  "taken-for-neither": {
+   "looks": "assigns it to neither",
+   "suggests": "it does not sound like philosophy",
+   "next": "is something being made here by speaking and doing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "once-often-anyway",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "e": "by one saying, at one stroke",
+     "o": "by many repeated words and deeds, little by little",
+     "x": "it is so, whatever anybody says"
+    },
+    "items": [
+     {
+      "t": "The referee whistles and shows the card. Now KIM IS OUT OF THE GAME.",
+      "g": "e",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "One friend called Theodor “Teddy,” then two, then the class. By now HIS NAME AT SCHOOL IS TEDDY.",
+      "g": "o",
+      "w": "r2",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Teddy has grown over the summer. HE IS FIVE FEET TALL.",
+      "g": "x",
+      "w": "r3",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The aunt breaks a bottle on the bow: “I name you Lark.” THE BOAT IS CALLED LARK.",
+      "g": "e",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "For years four friends have sat at the window. By now THIS IS THEIR TABLE, and others leave it free.",
+      "g": "o",
+      "w": "r5",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "The table at the window is heavy. IT WEIGHS SIXTY POUNDS.",
+      "g": "x",
+      "w": "r6",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The chairwoman: “The meeting is closed.” THE MEETING IS OVER.",
+      "g": "e",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "In this town people say “Moin” instead of “Good day.” MOIN IS A GREETING THERE.",
+      "g": "o",
+      "w": "r8",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "In winter the sun rises late in this town. IN DECEMBER IT IS DARK AT SEVEN.",
+      "g": "x",
+      "w": "r9",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "Mia to Leo: “I promise you.” MIA HAS GIVEN HER WORD.",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Everybody asks Mia when they are stuck with fractions, and she explains. By now SHE IS THE MATH EXPERT OF THE CLASS.",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Mia adds one half and one third. THE SUM IS FIVE SIXTHS.",
+      "g": "x",
+      "w": "r12",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The librarian stamps the form: “You are a member now.” BEN IS A MEMBER OF THE LIBRARY.",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "At the library people have always whispered on the stairs, too. By now WHISPERING IS THE CUSTOM THERE.",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "The stairs of the library echo. SOUND BOUNCES OFF BARE STONE.",
+      "g": "x",
+      "w": "r15",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The two owners sign and say: “Sold.” THE HOUSE BELONGS TO THE NEW FAMILY.",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Neighbors have called the empty lot “the meadow” for so long that it stands on the map. ITS NAME IS THE MEADOW.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Clover grows on the empty lot. CLOVER HAS LEAVES IN THREES, only rarely in fours.",
+      "g": "x",
+      "w": "r18",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The judge of the baking contest: “First prize goes to number seven.” NUMBER SEVEN HAS WON.",
+      "g": "e",
+      "w": "r19",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Every New Year's Eve the family eats lentils, and each time somebody says “as always.” IT IS A FAMILY TRADITION.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Lentils swell in water. DRY LENTILS TAKE UP WATER.",
+      "g": "x",
+      "w": "r21",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "“You are it!” calls Ana and touches Finn. FINN IS IT.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Once a joke, then a habit: the team claps twice before each game. THAT IS PART OF THE GAME FOR THEM.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "The ball flies in an arc. GRAVITY PULLS IT DOWN.",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The mayor cuts the ribbon: “The bridge is open.” THE BRIDGE IS OPEN TO TRAFFIC.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "More and more people wrote “OK” in letters, and others wrote it back. TODAY OK IS A WORD.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "The bridge is made of steel. STEEL GETS LONGER IN THE HEAT.",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "The coach reads out the list: “Goalkeeper: Rosa.” ROSA IS THE GOALKEEPER TODAY.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "They always say to Gus: “You are the funny one!” and laugh before he opens his mouth. GUS COUNTS AS THE JOKER.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "Gus was born in March. HIS BIRTHDAY IS IN MARCH.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     },
+     {
+      "t": "“Checkmate,” says the arbiter and stops the clock. THE GAME HAS BEEN SCORED AS A WIN.",
+      "g": "e",
+      "w": "r31",
+      "e": {
+       "o": "taken-for-repetition",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "First only a few shook hands with the losers, later all of them did. NOT TO DO IT COUNTS AS RUDE NOW.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "x": "taken-for-fact"
+      }
+     },
+     {
+      "t": "The snow on the roof melts in the sun. ICE MELTS ABOVE 32 °F.",
+      "g": "x",
+      "w": "r33",
+      "e": {
+       "e": "taken-for-one-stroke",
+       "o": "taken-for-repetition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-thought",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "a": "Austin: one act, right away",
+     "b": "the wider idea: made by repeating",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "With “I promise” I do not report on a promise. I make it.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "A custom stays alive only as long as people keep it up.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "A good description fits what was there before it.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "“I open the exhibition” works only if the right person says it.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "There was no first day on which the greeting began to be a greeting.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "The word “hill” has four letters.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "If the boat already has a name, a second naming does not take effect.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Each time somebody takes “their” seat, it becomes a bit more their seat.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Whether it is raining is seen by looking out of the window.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "In the moment in which the referee decides it, the point counts.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "What everybody says of somebody can in time become a part that this person plays.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Long sentences are harder to read than short ones.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "Whoever says “I bet you a dollar” has bet, once the other agrees.",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "We follow patterns that were there before us, and by following them we keep them going.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Dolphins call to each other with whistles.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "“I apologize” is already the apology, and not news about one.",
+      "g": "a",
+      "w": "r16",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "A way of dressing for a party counts as proper because people dress like that again and again.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Every language has words for mother and father, somebody claims.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "The words “You are hired” change something from one minute to the next.",
+      "g": "a",
+      "w": "r19",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "One person alone cannot change what counts as polite, but many small changes can.",
+      "g": "b",
+      "w": "r20",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "One can say something true and still mislead.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "A sentence like “I name you Lark” is not true or false. It works or it does not.",
+      "g": "a",
+      "w": "r22",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "What looks as if it had always been so may have been made by constant repeating.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "A map is good if the roads on it are right.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "Without a witness and a signature this one statement would have no effect.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "It is not one sentence that does it, but the thousandth echo of a sentence.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Whoever learns ten words a day knows seventy after a week, if none are forgotten.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     },
+     {
+      "t": "The vote is taken, the chairman says “Accepted,” and the rule is in force.",
+      "g": "a",
+      "w": "r28",
+      "e": {
+       "b": "taken-for-wider",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "A nickname sticks when the others go on using it, even if nobody ever decided it.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "a": "taken-for-austin",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "Children often learn to say “no” before they say “yes,” some parents tell.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "a": "taken-for-austin",
+       "b": "taken-for-wider"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-did-it-become-so",
+   "can": "history",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "your place at the table at home",
+      "f": "somebody once sat down there",
+      "w": "all go on sitting that way, and one says “That is my place”",
+      "e": "somebody simply sits down elsewhere, a week long"
+     },
+     {
+      "c": "a nickname in your class or family",
+      "f": "somebody said it once, perhaps by mistake",
+      "w": "others say it too, and the person turns round",
+      "e": "the person no longer answers to it, or all use the real name again"
+     },
+     {
+      "c": "the way you say hello to your friends",
+      "f": "two of you did it like that for fun",
+      "w": "it is repeated each day, and new ones copy it",
+      "e": "somebody leaves it out, and nobody minds"
+     },
+     {
+      "c": "what one says before eating",
+      "f": "somebody brought it along from their own home",
+      "w": "all wait for it, and something is missing without it",
+      "e": "guests come who do it in another way, and one likes it"
+     },
+     {
+      "c": "a game that is played only in your street",
+      "f": "one made up a rule",
+      "w": "the rule is explained to each new one as “the” rule",
+      "e": "the one who explains it changes it a little"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the custom: {c}",
+   "ask": "write down how it may have begun; compare: {f}; ask somebody who was there, if you can | write three moments in which it is repeated: what is said, what is done? | who joins in? what happens if one does not? | compare: {w} | now suppose that it changes; how could that come about? compare: {e} | could you alone decide that it is different from today on? write why or why not | write one sentence that begins: “It looks as if it had always been so, but ...”",
+   "watch": [
+    {
+     "see": "you find a single day on which it all began",
+     "means": "that may be; often there is a first time",
+     "next": "ask: what would have come of it if nobody had repeated it?"
+    },
+    {
+     "see": "nobody knows how it began",
+     "means": "that is typical of customs",
+     "next": "write “probably” and go on"
+    },
+    {
+     "see": "you think: “So it is not real”",
+     "means": "your place at the table is quite real; others leave it free",
+     "next": "made is not the same as made up"
+    },
+    {
+     "see": "you find that one could change everything at once",
+     "means": "try it in thought: call yourself by a new name tomorrow",
+     "next": "who would have to join in?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "describe-or-make",
+   "can": "describe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“You are the quiet one in this family.”",
+      "w": "nobody asks the person any more what they think, so they say even less",
+      "o": "“What do you think?”; and wait",
+      "t": "“You did not say much today.”"
+     },
+     {
+      "s": "“In our class we help each other.”",
+      "w": "new ones hear it, expect help, and give it",
+      "o": "somebody is left alone with the work and nobody says a word",
+      "t": "“This week eleven of us have helped somebody.”"
+     },
+     {
+      "s": "“That is a game for little ones.”",
+      "w": "the older ones stop playing it, and so only little ones are seen at it",
+      "o": "two older ones simply play it",
+      "t": "“I saw only younger children at it today.”"
+     },
+     {
+      "s": "“She is our best singer.”",
+      "w": "she gets the solo each time, practices more and gets better",
+      "o": "somebody else has a turn, too",
+      "t": "“She hit every note today.”"
+     },
+     {
+      "s": "“Nobody comes here in winter.”",
+      "w": "people hear it and stay at home",
+      "o": "one invites people in January",
+      "t": "“Yesterday there were three guests.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence that is said again and again: {s}",
+   "ask": "at first glance: what does it describe? | now think on: what do people do because they keep hearing it? compare: {w} | does the sentence become truer by being repeated? how could one find that out? | what could break the circle? compare: {o} | write a sentence that only reports what was seen; compare: {t} | compare with “The hill is high”: why does repeating do nothing there? | which sentence of this kind do you hear about yourself? you may keep it to yourself; does it suit you?",
+   "watch": [
+    {
+     "see": "you think that everything becomes true if one says it often enough",
+     "means": "the hill does not grow",
+     "next": "ask: does it depend on what people do?"
+    },
+    {
+     "see": "you find no effect",
+     "means": "not every sentence has one",
+     "next": "think of who hears it and what they do next"
+    },
+    {
+     "see": "you think of a sentence that hurts you",
+     "means": "leave it if you like, and take one from the list",
+     "next": "you can also tell somebody whom you trust"
+    },
+    {
+     "see": "you want to forbid all such sentences",
+     "means": "“We help each other” is one of them too",
+     "next": "ask what the sentence makes, and whether you want that"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "“I promise,” “I bet”: naming what one does": "explicit-performatives",
+  "conditions under which such a saying works": "speech-act pages",
+  "words that hurt; groups and power": "left out: live politics, and no example is needed for the idea",
+  "whether Butler's view of gender is right": "open; never scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/feminism-gender/",
+  "https://plato.stanford.edu/entries/speech-acts/",
+  "https://plato.stanford.edu/entries/social-ontology/"
+ ],
+ "lines": {
+  "g1.r1": "From that moment on. Nobody has to repeat it.",
+  "g1.r2": "No single call did it. With only one it would have been forgotten.",
+  "g1.r3": "The measuring tape does not ask what he is called.",
+  "g1.r4": "She was asked to do it, and it is done with one sentence.",
+  "g1.r5": "There is no sign and no rule. The habit has made it so.",
+  "g1.r6": "Even if all said “light as a feather.”",
+  "g1.r7": "She has the right to say it, and so it is over.",
+  "g1.r8": "It became one because people greeted each other with it.",
+  "g1.r9": "Greeting or not, that is due to the sun.",
+  "g1.r10": "It takes the one sentence, and Leo can rely on it.",
+  "g1.r11": "Asking and explaining, again and again. Nobody has appointed her.",
+  "g1.r12": "An expert could not change it either.",
+  "g1.r13": "With the stamp it holds.",
+  "g1.r14": "The sign speaks only of the reading room. The stairs came by habit.",
+  "g1.r15": "It did so before there was a library.",
+  "g1.r16": "One moment, one signature.",
+  "g1.r17": "The map maker only wrote down what everybody was saying.",
+  "g1.r18": "The plant does not care about names.",
+  "g1.r19": "Until then nothing was decided.",
+  "g1.r20": "The first time it was just a meal.",
+  "g1.r21": "They do it in every family.",
+  "g1.r22": "One touch and one call, and all run from him.",
+  "g1.r23": "It has grown into it from game to game.",
+  "g1.r24": "One may clap or not.",
+  "g1.r25": "One moment before, driving on it was forbidden.",
+  "g1.r26": "A word lives by being used.",
+  "g1.r27": "That is why there are gaps in it.",
+  "g1.r28": "With the list it is settled.",
+  "g1.r29": "He has been made one little by little, and he plays along.",
+  "g1.r30": "No repeating moves it to May.",
+  "g1.r31": "It is in the book from that moment on.",
+  "g1.r32": "Politeness has grown by people doing it and expecting it.",
+  "g1.r33": "Not even the mayor can forbid it.",
+  "g1": "How did the thing in CAPITALS come to be so? Tap one. Then tap the check mark.",
+  "g1.e": "by one saying, at one stroke",
+  "g1.o": "by many repeated words and deeds, little by little",
+  "g1.x": "it is so, whatever anybody says",
+  "g2.r1": "Saying it is doing it, in one moment.",
+  "g2.r2": "If the repeating stops, it is gone.",
+  "g2.r3": "Here nothing is made. It is only pictured.",
+  "g2.r4": "The wrong person can call it out as loudly as they like.",
+  "g2.r5": "It took many times, and none of them was the one.",
+  "g2.r6": "It is about letters. Nothing comes about by saying it.",
+  "g2.r7": "It is about what can go wrong with one act.",
+  "g2.r8": "Little by little: that is the mark of the wider idea.",
+  "g2.r9": "Neither one saying nor a thousand make rain.",
+  "g2.r10": "One decision, and it holds.",
+  "g2.r11": "It is made by repetition, and the person plays along.",
+  "g2.r12": "A remark about reading.",
+  "g2.r13": "Two short sentences, and the bet stands.",
+  "g2.r14": "One is not free to do it just as one likes.",
+  "g2.r15": "A fact about animals.",
+  "g2.r16": "The sentence does what it names.",
+  "g2.r17": "Nobody has decreed it.",
+  "g2.r18": "One would have to check many languages. Nothing is made here.",
+  "g2.r19": "Before them there was no job.",
+  "g2.r20": "It is made by many, so it is changed by many.",
+  "g2.r21": "That belongs to another page.",
+  "g2.r22": "This is how Austin began.",
+  "g2.r23": "That is just what makes the idea exciting to many.",
+  "g2.r24": "Map and road are compared. The map does not make the road.",
+  "g2.r25": "It is about the conditions for one act.",
+  "g2.r26": "The echo stands for the repeating.",
+  "g2.r27": "It is a sum.",
+  "g2.r28": "At one stroke, by the word of the right person.",
+  "g2.r29": "Going on is what makes it stick.",
+  "g2.r30": "It is about learning, and it would have to be tested.",
+  "g2": "Two ideas. Austin: one saying makes something so at once. The wider idea: repeated speaking and doing makes something so over time. Which one does the sentence belong to? Tap one. Then tap the check mark.",
+  "g2.a": "Austin: one act, right away",
+  "g2.b": "the wider idea: made by repeating",
+  "g2.n": "neither of the two"
+ }
+}

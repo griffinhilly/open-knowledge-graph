@@ -1,0 +1,177 @@
+{
+ "title": "Angle sum of a triangle",
+ "intro": "You are learning why the three angles of a triangle make 180°, and how to use that.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or stretched drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "halves-the-sum": {
+   "means": "Each part of a cut triangle is a whole triangle again.",
+   "next": "Count the corners of one part."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "names-what-not-why": {
+   "means": "Saying the claim again is not a reason.",
+   "next": "Ask yourself once more: how do you know?"
+  },
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot all hold together.",
+   "next": "Work out the last angle and compare."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "sees-equal-parts": {
+   "means": "Nothing says that the two parts are equal.",
+   "next": "Look for the word “equal” before you halve."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "takes-similar-for-congruent": {
+   "means": "The same shape can come in many sizes.",
+   "next": "Ask whether any length is known."
+  },
+  "uses-another-rule": {
+   "means": "This rule belongs to another case.",
+   "next": "Say what must be given before you use the rule."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "the-third-angle": {
+   "title": "Find the third angle",
+   "about": "This checks that you can work out the third angle of a triangle."
+  },
+  "equal-or-share-a-sum": {
+   "title": "Equal, or a sum?",
+   "about": "This checks that you keep equal angles apart from angles that add up."
+  },
+  "what-180-tells": {
+   "title": "What 180° tells you",
+   "about": "This checks that you can use the sum, follow the proof and find slips."
+  },
+  "fold-the-corners": {
+   "title": "Fold the corners",
+   "materials": "a sheet of paper, a ruler, a pencil, round-tip scissors, a protractor if you have one",
+   "setup": "Draw a bottom side {b} long. Mark F on it, {l} from the left end. Go up {h} from F at a right angle: the top corner. Join it to both ends. Cut the triangle out at a table.",
+   "say": "1. Mark the three angles 1, 2 and 3.\n2. Fold the top corner down onto F.\n3. Fold the left and right corners in to F.\n4. What do the three angles make together?\n5. Is this a proof? What would a proof have to do?\n6. Draw a triangle ABC and a line through A parallel to BC.\n7. Why are the three angles at A the triangle’s angles? Why 180°?",
+   "watch": [
+    {
+     "see": "If the corners overlap or leave a gap:",
+     "means": "A fold is off, or F is not straight below the top.",
+     "next": "Fold again so that the top corner lands exactly on F."
+    },
+    {
+     "see": "If your reason is “it is always 180°”:",
+     "means": "That is the claim, not the reason.",
+     "next": "Find the two pairs of alternate interior angles."
+    },
+    {
+     "see": "If you called the folding a proof:",
+     "means": "It shows one triangle, and paper is never exact.",
+     "next": "Think about a triangle that nobody has cut out."
+    },
+    {
+     "see": "When your proof names the parallel line, two pairs of equal angles and the straight line:",
+     "means": "That is the whole proof.",
+     "next": "Try the parallel line through another corner."
+    }
+   ],
+   "safety": "Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "sum.i1": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i1.why": "35 + 65 = 100, and 180 − 100 = 80.",
+  "sum.i2": "How large is each? Tap one. Then tap the check mark.",
+  "sum.i2.why": "180 / 3 = 60.",
+  "sum.i3": "How large is each of the two? Tap one. Then tap the check mark.",
+  "sum.i3.why": "180 − 90 = 90, and 90 / 2 = 45.",
+  "sum.i4": "What is x? Tap one. Then tap the check mark.",
+  "sum.i4.why": "6x = 180, so x = 30. The largest angle is 90°.",
+  "sum.i5": "What is x? Tap one. Then tap the check mark.",
+  "sum.i5.why": "3x + 30 = 180, so 3x = 150 and x = 50.",
+  "sum.i6": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i6.why": "90 + 28 = 118, and 180 − 118 = 62.",
+  "sum.i7": "Can there be one on flat paper? Tap one. Then tap the check mark.",
+  "sum.i7.why": "90 + 90 = 180 already.",
+  "sum.i8": "How many obtuse angles can a triangle have? Tap one. Then tap the check mark.",
+  "sum.i8.why": "Two of them would already be more than 180° together.",
+  "sum.i9": "What do you know? Tap one. Then tap the check mark.",
+  "sum.i9.why": "50 + 60 + 80 = 190, and that is not 180.",
+  "sum.i10": "What is the best explanation? Tap one. Then tap the check mark.",
+  "sum.i10.why": "59 + 61 + 61 = 181. A protractor reading can easily be 1° off.",
+  "sum.i11": "Why does the angle at B appear again at A? Tap one. Then tap the check mark.",
+  "sum.i11.why": "Alternate interior angles at parallel lines are equal.",
+  "sum.i12": "Why are they 180° together? Tap one. Then tap the check mark.",
+  "sum.i12.why": "That they belong to a triangle is what the proof has to show, so it cannot be the reason.",
+  "sum.i13": "Has he proved the rule? Tap one. Then tap the check mark.",
+  "sum.i13.why": "There are endlessly many triangles. An argument has to cover them all.",
+  "sum.i14": "What must be added? Tap one. Then tap the check mark.",
+  "sum.i14.why": "Only at parallel lines are alternate interior angles equal.",
+  "sum.i15": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sum.i15.why": "40 + 75 = 115, so x = 65.",
+  "sum.i16": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sum.i16.why": "120 / 3 = 40, not 60.",
+  "sum.i17": "What about their third angles? Tap one. Then tap the check mark.",
+  "sum.i17.why": "180 − 50 − 60 = 70 in both. The size does not matter.",
+  "sum.i18": "What happens at C? Tap one. Then tap the check mark.",
+  "sum.i18.why": "The sum stays 180°, so C gives up what A gains.",
+  "sum.i19": "What is the angle sum of each part? Tap one. Then tap the check mark.",
+  "sum.i19.why": "Each part is a triangle. The cut adds two angles, which together are 180°.",
+  "sum.i20": "What is the sum of its four angles? Tap one. Then tap the check mark.",
+  "sum.i20.why": "Two triangles have 180° each.",
+  "sum.i21": "What does this show? Tap one. Then tap the check mark.",
+  "sum.i21.why": "3 × 90 = 270. On a curved surface the sum is more than 180°.",
+  "sum.i22": "How large is the largest? Tap one. Then tap the check mark.",
+  "sum.i22.why": "2 + 3 + 4 = 9 parts, 180 / 9 = 20, and 4 × 20 = 80.",
+  "sum.i23": "What is true of the other two? Tap one. Then tap the check mark.",
+  "sum.i23.why": "They share 180 − 100 = 80 degrees, and each gets some of it.",
+  "sum.i24": "What holds in every triangle? Tap one. Then tap the check mark.",
+  "sum.i24.why": "If all three were less than 60°, the sum would be less than 180°.",
+  "sum.i25": "What holds in every triangle? Tap one. Then tap the check mark.",
+  "sum.i25.why": "If all three were more than 60°, the sum would be more than 180°.",
+  "sum.i26": "How steep is each side? Tap one. Then tap the check mark.",
+  "sum.i26.why": "180 − 110 = 70, and 70 / 2 = 35.",
+  "sum.i27": "What angle do ramp and wall make? Tap one. Then tap the check mark.",
+  "sum.i27.why": "The wall makes a right angle with the floor: 180 − 90 − 8 = 82.",
+  "sum.i28": "What does that show? Tap one. Then tap the check mark.",
+  "sum.i28.why": "One try with paper is one example, and paper is never exact.",
+  "sum.i29": "How large is the third? Tap one. Then tap the check mark.",
+  "sum.i29.why": "180 − 70 = 110.",
+  "sum.i30": "How large is it? Tap one. Then tap the check mark.",
+  "sum.i30.why": "It is half of the whole sum: 180 / 2 = 90.",
+  "sum.i31": "Is there a triangle with these angles? Tap one. Then tap the check mark.",
+  "sum.i31.why": "Angles that add up to 180° fix the shape. The size is open.",
+  "sum.i32": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i32.why": "47.5 + 62.5 = 110, and 180 − 110 = 70.",
+  "sum.i33": "What follows for the other two? Tap one. Then tap the check mark.",
+  "sum.i33.why": "180 − 70 = 110. How they share it stays open."
+ }
+}

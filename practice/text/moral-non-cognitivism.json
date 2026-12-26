@@ -1,0 +1,188 @@
+{
+ "title": "Cheers, boos and moral words",
+ "intro": "You are learning a view about sentences such as “Stealing is wrong.” It says they mainly show an attitude or tell people what to do.",
+ "errors": {
+  "taken-for-showing": {
+   "means": "A sentence full of feeling can sound like a shout.",
+   "next": "Ask: could somebody answer, “That is not so”?"
+  },
+  "taken-for-self-report": {
+   "means": "A speaker stands behind every sentence, so it can sound like news about them.",
+   "next": "Ask: does it say something about the speaker, and could that be false?"
+  },
+  "taken-for-world-report": {
+   "means": "The thing is named, so it can seem to be described.",
+   "next": "Ask: what would you have to check: the thing, the speaker or nothing?"
+  },
+  "taken-for-judging": {
+   "means": "The word “wrong” or “good” catches the ear, even when nobody judges.",
+   "next": "Ask: could the speaker add, “but I do not think so”?"
+  },
+  "taken-for-left-open": {
+   "means": "Other words stand round the judgment, so it can seem to be left open.",
+   "next": "Ask: does anybody pass the judgment here, the speaker or someone else?"
+  },
+  "taken-for-other-view": {
+   "means": "Another person is named, so the view can seem to be theirs.",
+   "next": "Ask: whose view is it, the speaker's or the other person's?"
+  }
+ },
+ "tasks": {
+  "report-or-show": {
+   "title": "Report or show?",
+   "about": "This checks whether you can tell a shout or a call from a report."
+  },
+  "who-is-judging": {
+   "title": "Who is judging?",
+   "about": "This checks whether the speaker passes a moral judgment or only mentions one."
+  },
+  "boo-and-hooray": {
+   "title": "Boo and hooray",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "1. {a}\n2. {b}\n3. {c}",
+   "say": "Play someone who says moral sentences do not state facts. They cheer, boo or call.\nTurn sentences 1 and 2 into a cheer or a boo. Then turn them into an order for everybody.\nWhat do the new versions catch well? Think of tone, and of what the speaker does next.\nNow try sentence 3.\nCompare:\n{x}\nWrite the best answer you can for a holder of the view. It need not solve everything.",
+   "watch": [
+    {
+     "see": "If you wrote “I do not like ...”:",
+     "means": "That is a report about you, and a report can be false.",
+     "next": "Make it a shout or an order."
+    },
+    {
+     "see": "If all three seemed easy:",
+     "means": "The small words in sentence 3 make trouble.",
+     "next": "Say your version aloud. Is it still one sentence?"
+    },
+    {
+     "see": "If you decided that the view is silly:",
+     "means": "The trouble with “if” is known, and holders have worked on answers for decades.",
+     "next": "Write what the view explains better than its rivals."
+    },
+    {
+     "see": "If you decided that nothing is really wrong:",
+     "means": "That is another claim. This view says what moral talk does, not that it is empty.",
+     "next": "Take the cheer seriously: what do you stand up for?"
+    }
+   ],
+   "values": {
+    "Boo to teasing!\nHooray for Mia!\nthird: “If boo to teasing, then ...” is no sentence any more": "Boo to teasing!\nHooray for Mia!\nThird: “If boo to teasing, then ...” is no longer a sentence.",
+    "Boo to broken promises!\nHooray for your call!\nthird: how can a cheer have been mistaken?": "Boo to broken promises!\nHooray for your call!\nThird: how can a cheer have been mistaken?",
+    "Hooray for sharing!\nBoo to spot keepers!\nthird: “Always hooray for sharing?” is an odd question": "Hooray for sharing!\nBoo to spot keepers!\nThird: “Always hooray for sharing?” is an odd question.",
+    "Boo to such lies!\nHooray for visits!\nthird: what is it that Sam does not know yet?": "Boo to such lies!\nHooray for visits!\nThird: what is it that Sam does not know yet?"
+   }
+  },
+  "clash-without-a-fact": {
+   "title": "Clash without a fact",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two people talk:\n{q}",
+   "say": "List what both of them believe about the facts.\nDo they differ on a fact? If so, how could they check it?\nIf they agreed on every fact, would they stop?\nOne way to see it:\n{x}\nOne voice says, “Then one of them is still mistaken.” Another says, “Then their attitudes clash, and that is real.” Give each voice two sentences.\nWith no fact left, how could they come closer?",
+   "watch": [
+    {
+     "see": "If you found a hidden fact:",
+     "means": "Many moral quarrels have one.",
+     "next": "Settle it in your mind. Is anything left?"
+    },
+    {
+     "see": "If you wrote “then they can never agree”:",
+     "means": "Attitudes can change, through stories or through seeing the other side.",
+     "next": "Write one thing that might move Ira."
+    },
+    {
+     "see": "If you wrote “then it is only taste”:",
+     "means": "With soup nobody minds if you differ. Here each wants something from the other.",
+     "next": "Write what each wants the other to do."
+    },
+    {
+     "see": "If you want to know which voice is right:",
+     "means": "Thinkers are divided about it.",
+     "next": "Write the question you would ask each voice."
+    }
+   ],
+   "values": {
+    "no fact is in dispute; they are for different things: the tree, the light": "No fact is in dispute. They are for different things: the tree and the light.",
+    "the fact may end it: was the dog out?": "The fact may end it: was the dog out?",
+    "the facts are shared; one stands for memory, one for use": "The facts are shared. One stands up for memory, the other for use.",
+    "first read the rule; it may be a matter of fact after all": "First read the rule. It may be a matter of fact after all."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "Nobody could answer “that is false.” It is no statement.",
+  "g1.r2": "A cheer. It says nothing about how the bridge is built.",
+  "g1.r3": "It takes sides against the fence and does not describe it.",
+  "g1.r4": "The disgust is let out, not told.",
+  "g1.r5": "It throws a feeling at somebody. There is nothing in it to check.",
+  "g1.r6": "A call to act. It cannot be true or false.",
+  "g1.r7": "A request. One can follow it or not, but not find it untrue.",
+  "g1.r8": "A wish let out. It does not say whether the rain will end.",
+  "g1.r9": "A wish let out. It cannot be false.",
+  "g1.r10": "A clap of the hands made of one word.",
+  "g1.r11": "An order. No fact would make it true.",
+  "g1.r12": "It wishes something and foretells nothing.",
+  "g1.r13": "The knee is the speaker's own. If it does not hurt, the sentence is false.",
+  "g1.r14": "Much feeling, and still a report: it could be a lie.",
+  "g1.r15": "A friend could answer: “But you did, when you were five!”",
+  "g1.r16": "It tells what the speaker is like. It could be untrue.",
+  "g1.r17": "It tells us that the speaker has a feeling. “Bravo!” would let it out.",
+  "g1.r18": "It reports a hope. One could say it without hoping.",
+  "g1.r19": "It says what happens in the speaker, not what is in the house.",
+  "g1.r20": "A report about the speaker's past, true or false.",
+  "g1.r21": "It tells what the speaker did. It could be untrue.",
+  "g1.r22": "It says how the song strikes the speaker. That could be a fib.",
+  "g1.r23": "It states a wish that the speaker has. An order would sound different.",
+  "g1.r24": "It names a feeling of the speaker's own.",
+  "g1.r25": "One can go there and measure.",
+  "g1.r26": "The list of goals would show whether it is so.",
+  "g1.r27": "The timetable settles it. The rider is mentioned only by the way.",
+  "g1.r28": "Feelings again, but those of others, and one can ask them.",
+  "g1.r29": "Her phone would show it.",
+  "g1.r30": "It is about what is in the pot, not about the cook.",
+  "g1.r31": "It tells what happened. One could have counted it.",
+  "g1.r32": "It may sound like blame. Still, a calendar can settle it.",
+  "g1.r33": "Wet days can be counted.",
+  "g1.r34": "It is about the house, not about a shiver.",
+  "g1.r35": "One can count chords, loved or not.",
+  "g1.r36": "Fear once more, yet reported of somebody else.",
+  "g1.r37": "A clock says so, whatever it feels like.",
+  "g1": "What does the speaker do with this sentence? Tap one. Then tap the check mark.",
+  "g1.s": "shows a feeling or calls on somebody",
+  "g1.i": "reports something about the speaker",
+  "g1.w": "reports something about the world",
+  "g2.r1": "Nothing stands around it: the speaker says it straight.",
+  "g2.r2": "“Since” takes the judgment as settled.",
+  "g2.r3": "The speaker puts the demand forward.",
+  "g2.r4": "Leo may think otherwise. The speaker has judged.",
+  "g2.r5": "“It is good that” is praise by the speaker.",
+  "g2.r6": "An exclamation, and the judgment is in it.",
+  "g2.r7": "Whoever says “I know that” stands behind it.",
+  "g2.r8": "The judgment is the reason for what they do.",
+  "g2.r9": "The sentence takes it for granted.",
+  "g2.r10": "“Not right” is a judgment too.",
+  "g2.r11": "By calling it decent, the speaker praises Kim.",
+  "g2.r12": "It says what would follow. Whether it was wrong stays open.",
+  "g2.r13": "A question passes no judgment yet.",
+  "g2.r14": "“Perhaps” and the second sentence keep it open.",
+  "g2.r15": "An either-or: the speaker has not settled on one side.",
+  "g2.r16": "“Suppose” sets something up to test it.",
+  "g2.r17": "One finds out only what is not yet decided.",
+  "g2.r18": "It waits for a fact.",
+  "g2.r19": "It ties two cases together and judges neither.",
+  "g2.r20": "To wonder is not to judge.",
+  "g2.r21": "“Should it turn out” is an if.",
+  "g2.r22": "It asks. The speaker may well think no.",
+  "g2.r23": "It tells what Ana thinks. The speaker may see it differently.",
+  "g2.r24": "The rules say it. The speaker only quotes them.",
+  "g2.r25": "It is Dad's demand, passed on.",
+  "g2.r26": "It counts what others said.",
+  "g2.r27": "A report about what people believed.",
+  "g2.r28": "It is the neighbors who judge.",
+  "g2.r29": "The complaint is hers.",
+  "g2.r30": "The cousin's view is told, not shared or denied.",
+  "g2.r31": "That is the king's opinion, inside a story.",
+  "g2.r32": "Leo judges himself. The speaker reports it.",
+  "g2.r33": "The judges gave the praise.",
+  "g2": "A moral word stands in the sentence. Does the speaker pass that judgment here? Tap one. Then tap the check mark.",
+  "g2.y": "yes, the speaker judges",
+  "g2.o": "no, the speaker leaves it open",
+  "g2.x": "no, it is somebody else's judgment"
+ }
+}

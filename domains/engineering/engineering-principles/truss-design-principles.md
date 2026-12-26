@@ -24,44 +24,72 @@ status: validated
 # Truss Design Principles
 
 ## Core Idea
-A truss is a structure made of straight members connected at joints, arranged in triangles. Triangles are the fundamental shape in truss design because they are the only polygon that cannot change shape without changing the length of a side -- they are inherently rigid. Truss members carry only tension or compression (not bending), which makes them highly efficient: each member does one job. Common truss types include the Pratt truss (diagonals in tension), the Howe truss (diagonals in compression), and the Warren truss (alternating diagonal directions). Trusses are used for bridges, roofs, towers, and any application requiring light, strong, long-span structures.
+A truss is a frame of straight bars, joined at their ends into triangles. A triangle cannot change its shape, but a square can lean. If the loads sit on the joints, each bar is only pulled or only pressed, never bent. That is why a light truss can carry a heavy load.
 
 ## How It's Best Learned
-Build a square from four popsicle sticks pinned at the corners -- push on one corner and watch it collapse into a parallelogram. Add a diagonal brace to create two triangles -- now it is rigid. This single experiment demonstrates why triangles are the basis of truss design. Then build different truss configurations and load-test them, identifying which members are in tension (they pull apart if you cut them) and which are in compression (they push together).
+1. Cut paper straws to 10 cm.
+
+2. Run a string through three of them and tie it: a triangle.
+
+3. Do the same with four: a square.
+
+4. Push one corner of each with your finger. One is stiff and one leans.
+
+5. Tie a straw of about 14 cm across the square. Now there are two triangles, and it is stiff.
+
+6. Count: 4 joints need 2 × 4 − 3 = 5 bars.
+
+7. Make a ring of five straws, say how many diagonals it needs, and try.
+
+If you are stuck, look for a shape with four or more sides and no diagonal. That is where it leans. You can do this alone or with a partner.
+
+Never put string around a neck, and put it away after.
 
 ## Common Misconceptions
-- Any arrangement of connected sticks forms a truss. (A true truss is composed entirely of triangles. Non-triangulated structures are frames, which behave differently because their members experience bending.)
-- All truss members carry the same force. (Different members carry very different forces depending on their position and the loading. Some members may carry near-zero force in certain loading conditions.)
-- Bigger trusses are always stronger. (A poorly designed large truss can be weaker than a well-designed small one. Strength depends on the arrangement of members, the material, and the connections, not just size.)
-- Trusses are old-fashioned technology. (Trusses are used extensively in modern engineering -- airport terminals, stadium roofs, spacecraft structures, and tower cranes all use truss principles.)
+- “Any frame of bars is a truss.” With pins at the corners, only triangles hold.
+- “All bars carry the same.” Some carry much and some nothing, and it changes with the load.
+- “A bar without force can go.” Wind or another load may need it.
+- The idea that “more bars mean more strength” is too simple. Extra bars weigh and cost, and what counts is where they sit.
+- “A flat, low truss is as good.” Half the height means twice the force in the top and bottom bars.
 
 ## Questions
 
 ```yaml
-- question: "Why are triangles the fundamental shape in truss design?"
+- question: "A flat ring of six bars, pinned at the corners, leans. How many diagonals does it need at least to become stiff?"
   type: multiple-choice
-  options: ["Triangles use the least material", "Triangles are the only polygon that is rigid without bending its members", "Triangles look the best in bridges", "Triangles are easier to manufacture"]
+  options: ["One, for one triangle holds all the others", "Three, for then it is made of triangles only", "Six, one for each of its corners", "None, if the pins are made tighter"]
   answer: 1
-  explanation: "A triangle cannot change shape without changing the length of at least one side. A square, pentagon, or any other polygon can deform into a different shape (parallelogram, etc.) without its sides changing length. This inherent rigidity makes triangles the basis for all truss structures."
+  explanation: "6 joints need 2 × 6 − 3 = 9 bars, and the ring has 6. Three diagonals from one corner cut it into four triangles. With only one, shapes with four or five sides are left, and they lean."
 
-- question: "In a properly designed truss, individual members experience bending forces."
+- question: "In a well-designed truss, the single bars are bent by the load."
   type: true-false
   answer: false
-  explanation: "In an ideal truss (loads applied at joints, frictionless pin connections), members carry only axial forces -- pure tension or pure compression, not bending. This is what makes trusses efficient: each member resists force along its length, which is the strongest direction for a straight member."
+  explanation: "If the loads sit on the joints, each bar is only pulled or only pressed. A straight bar is strongest that way. Hang a load between two joints, and the bar bends."
 
-- question: "A Pratt truss and a Howe truss both span the same distance. What is the key difference between them?"
+- question: "Two bridges have equal trusses, but in A the long diagonals are pulled and in B they are pressed. Why can A use thinner diagonals?"
   type: short-answer
-  answer: "In a Pratt truss, the diagonal members are oriented so they carry tension under typical loading. In a Howe truss, the diagonals carry compression. This matters because tension members can be lighter (cables or thin rods) while compression members must be thicker to resist buckling."
-  explanation: "The Pratt truss is often more efficient for steel structures because steel is equally strong in tension and compression, but tension members can be thinner since they do not buckle. The Howe truss was historically preferred for timber construction where compression members (thick wooden beams) were readily available."
+  answer: "A pulled bar stays straight, so its whole cut face can work. A long pressed bar can bow out sideways, long before the steel is crushed. So B needs thicker or shorter diagonals."
+  explanation: "Bowing out under pressure is called buckling. Short, thick timber can take it well, so older bridges of wood often had pressed diagonals and pulled iron rods."
 ```
 
 ## Explainer
-Build a square out of four sticks connected with pins at the corners. Push on one corner and the whole thing collapses sideways into a diamond shape. Now add a single diagonal stick to create two triangles -- suddenly the structure is rock-solid. You have just discovered the most important principle in structural engineering: **the triangle is the only rigid polygon**.
+Push the corner of a picture frame that has come loose, and it leans. Nail a slat across it, and it is stiff. The slat has made two triangles.
 
-Why are triangles special? Consider a square with four sticks pinned at the corners. The pins allow rotation, so the square can skew into a parallelogram without any stick changing length. A triangle cannot do this. If you pin three sticks together, the only way to change the shape is to change the length of at least one stick -- which means stretching or compressing it. Since structural members strongly resist changing length, the triangle is inherently stable.
+A triangle with pins at its corners cannot change shape unless a bar gets longer or shorter. Builders join many triangles into a truss. Loads go to the joints, so each bar is only pulled or only pressed. A bar is very strong that way, and weak when it is bent.
 
-A **truss** exploits this principle by building an entire structure from connected triangles. The result is a framework where every member carries only **axial force** -- pure tension or pure compression along its length -- with no bending. This is remarkably efficient because materials are strongest along their length. A truss bridge can span much farther than a simple beam bridge of the same weight because the truss distributes forces through many short members rather than concentrating bending in a single long beam.
+You can count the bars. A flat frame with J joints needs 2 × J − 3 bars. So 4 joints need 5 bars, and 6 joints need 9. With fewer, it leans. But the bars must also sit in the right places.
 
-Different **truss configurations** arrange their triangles differently, which affects which members are in tension and which are in compression. The **Pratt truss** angles its diagonals so they carry tension under normal loads -- this is efficient because tension members can be thin (they do not buckle). The **Howe truss** puts diagonals in compression, which requires thicker members to prevent buckling. The **Warren truss** uses alternating diagonals, splitting duties between tension and compression. Each type has advantages depending on the materials, span, and loading conditions.
+Here is a worked example. A roof is 8 m wide and 3 m high. It has two slanted bars of 5 m and one bottom bar of 8 m, with a load of 600 N on top.
 
-Trusses are everywhere in modern engineering. Roof trusses span living rooms and gymnasiums. Bridge trusses cross rivers and highways. Tower cranes use truss booms to lift heavy loads at great heights. The International Space Station is built on a massive truss backbone. Wherever engineers need a structure that is light yet strong and stiff, the triangle-based truss is one of the first solutions they consider.
+1. Each support carries 300 N.
+2. A slanted bar goes up 3 m and across 4 m, and is 5 m long. Its push has the same pattern.
+3. The upward part must be 300 N for 3 m, which is 100 N for each meter.
+4. So the push along the bar is 5 × 100 = 500 N.
+5. The part across is 4 × 100 = 400 N. The feet want to slide apart with it.
+6. The bottom bar holds them, so it is pulled with 400 N.
+
+With half the height the pull would be 800 N. So trusses are high.
+
+In a bridge truss the bars along the top are pressed, and those along the bottom are pulled. The diagonals are pulled or pressed, depending on which way they lean. Pulled ones can be thin. Pressed ones must be thicker, or they bow out.
+
+A flat truss is stiff only in its own plane. So a bridge has two, joined by cross bars.

@@ -1,0 +1,958 @@
+{
+ "topic": "periodic-table-intro",
+ "learner": "self",
+ "understand": {
+  "order": "118 elements, in order of protons; 7 rows (periods) and 18 columns (groups)",
+  "column": "elements in one column have equally many outer electrons and so behave alike: lithium, sodium, potassium react strongly with water; helium, neon, argon hardly react",
+  "sides": "metals to the left and in the middle, nonmetals at the top right, between them a few that are half one, half the other; hydrogen stands on the left but is a nonmetal",
+  "predict": "from the neighbors one can predict: Mendeleev left gaps in his table of 1869 and 1871 and foretold elements; gallium was found in 1875, germanium in 1886",
+  "weight": "he ordered by mass; since Moseley (1913) we order by the number of protons",
+  "open": "113, 115, 117 and 118 got their names in 2016 and filled row 7"
+ },
+ "can": {
+  "place": {
+   "claim": "produce",
+   "does": "finds rows, columns and neighbors by number"
+  },
+  "predict": {
+   "claim": "recognize",
+   "does": "predicts how an element behaves from its place"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "fills a gap from the neighbors, as Mendeleev did"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about the table"
+  }
+ },
+ "errors": {
+  "mixes-row-and-column": {
+   "looks": "takes a row for a column",
+   "suggests": "columns run down; in them the elements behave alike",
+   "next": "down is a group, across is a period"
+  },
+  "takes-the-neighbor-number": {
+   "looks": "goes to the next number instead of the next in the column",
+   "suggests": "the next in the column is a whole row later",
+   "next": "add 8 in the upper rows, 18 further down"
+  },
+  "wrong-jump": {
+   "looks": "adds the wrong step",
+   "suggests": "rows have 2, 8, 8, 18, 18, 32, 32 places",
+   "next": "how long is the row between them?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes up instead of down or left instead of right",
+   "suggests": "say the direction aloud",
+   "next": "larger number: right or down"
+  },
+  "looks-at-the-name": {
+   "looks": "goes by the name or the look",
+   "suggests": "the place decides",
+   "next": "in which column does it stand?"
+  },
+  "tell-as-l": {
+   "looks": "puts it under “far left, column 1 or 2”, wrongly",
+   "suggests": "far left are the metals that react most; this one is duller, or no metal",
+   "next": "does it react strongly with water, and is it a metal?"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “middle block”, wrongly",
+   "suggests": "in the middle are hard or heavy metals of everyday life; this one is not",
+   "next": "would you make a tool, wire or ring from it?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “right side”, wrongly",
+   "suggests": "on the right are gases and nonmetals; this one conducts and shines",
+   "next": "is it a gas, or does it lack the shine of a metal?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-your-way",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lithium is 3, in column 1. Row 2 has 8 places.",
+      "a": "11",
+      "no": {
+       "4": "takes-the-neighbor-number",
+       "21": "wrong-jump"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Sodium is 11. The next row has 8 places.",
+      "a": "19",
+      "no": {
+       "12": "takes-the-neighbor-number",
+       "29": "wrong-jump"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Potassium is 19. Row 4 has 18 places.",
+      "a": "37",
+      "no": {
+       "27": "wrong-jump",
+       "20": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Fluorine is 9. Chlorine stands below it.",
+      "a": "17",
+      "no": {
+       "10": "takes-the-neighbor-number",
+       "1": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Chlorine is 17. From it to bromine it is 18 places.",
+      "a": "35",
+      "no": {
+       "25": "wrong-jump",
+       "18": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Neon is 10. Argon stands below it.",
+      "a": "18",
+      "no": {
+       "11": "takes-the-neighbor-number",
+       "2": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Argon is 18, krypton 36. The next row also has 18 places.",
+      "a": "54",
+      "no": {
+       "44": "wrong-jump",
+       "37": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rows have 2, 8 and 8 places.",
+      "a": "18",
+      "no": {
+       "8": "wrong-jump",
+       "10": "mixes-row-and-column"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rows have 2, 8 and 8 places.",
+      "a": "11",
+      "no": {
+       "10": "goes-the-wrong-way",
+       "9": "wrong-jump"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Silicon is 14. The one above it is in the same column.",
+      "a": "6",
+      "no": {
+       "13": "takes-the-neighbor-number",
+       "22": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Phosphorus is 15.",
+      "a": "7",
+      "no": {
+       "23": "goes-the-wrong-way",
+       "14": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Calcium is 20.",
+      "a": "12",
+      "no": {
+       "19": "takes-the-neighbor-number",
+       "28": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sulfur is 16.",
+      "a": "15",
+      "no": {
+       "17": "goes-the-wrong-way",
+       "8": "mixes-row-and-column"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Iron is 26.",
+      "a": "27",
+      "no": {
+       "44": "mixes-row-and-column",
+       "25": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Beryllium 4, magnesium 12, calcium 20. Row 4 has 18 places.",
+      "a": "38",
+      "no": {
+       "28": "wrong-jump",
+       "21": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Oxygen 8, sulfur 16. From there it is 18 places.",
+      "a": "34",
+      "no": {
+       "24": "wrong-jump",
+       "17": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Copper is 29. Below it, 18 places on, stands silver.",
+      "a": "47",
+      "no": {
+       "37": "wrong-jump",
+       "30": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Silver is 47. Gold stands below it, 32 places on.",
+      "a": "79",
+      "no": {
+       "65": "wrong-jump",
+       "48": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Helium 2, neon 10, argon 18, krypton 36.",
+      "a": "the column",
+      "no": {
+       "the row": "mixes-row-and-column",
+       "the year of discovery": "looks-at-the-name"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sodium 11, magnesium 12, aluminum 13, silicon 14.",
+      "a": "the row",
+      "no": {
+       "the column": "mixes-row-and-column",
+       "the way they react": "mixes-row-and-column"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Number 118 ends row 7.",
+      "a": "32",
+      "no": {
+       "18": "wrong-jump",
+       "204": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Row 5 ended with 54 and row 6 with 86.",
+      "a": "32",
+      "no": {
+       "140": "goes-the-wrong-way",
+       "18": "wrong-jump"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Number 119 has not been made yet. Row 7 ends with 118.",
+      "a": "row 8, column 1",
+      "no": {
+       "row 7, column 19": "mixes-row-and-column",
+       "row 8, column 18": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Oganesson is 118 and closes row 7.",
+      "a": "radon, 86",
+      "no": {
+       "gold, 79": "wrong-jump",
+       "tennessine, 117": "takes-the-neighbor-number"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Zinc weighs 65 and arsenic 75. Two places between them were empty in 1871.",
+      "a": "68",
+      "no": {
+       "80": "goes-the-wrong-way",
+       "60": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Silicon weighs 28 and tin 119. The gap between them stands halfway.",
+      "a": "73",
+      "no": {
+       "147": "wrong-jump",
+       "91": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Calcium weighs 40 and barium 137. Strontium stands between them.",
+      "a": "88",
+      "no": {
+       "177": "wrong-jump",
+       "48": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Chlorine weighs 35.5 and iodine 127. Bromine stands between them.",
+      "a": "81",
+      "no": {
+       "46": "goes-the-wrong-way",
+       "162": "wrong-jump"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Lithium weighs 7 and potassium 39. Sodium stands between them.",
+      "a": "23",
+      "no": {
+       "46": "wrong-jump",
+       "32": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Gallium was foretold in 1871 and found in 1875.",
+      "a": "4",
+      "no": {
+       "15": "goes-the-wrong-way",
+       "40": "wrong-jump"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Germanium was foretold in 1871 and found in 1886.",
+      "a": "15",
+      "no": {
+       "4": "wrong-jump",
+       "25": "goes-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-it-do",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "l": "far left, column 1 or 2",
+     "m": "middle block",
+     "r": "right side"
+    },
+    "items": [
+     {
+      "t": "So soft that you can cut it with a knife, and it fizzes in water.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It is kept under oil, for it reacts with moist air.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It gives away its one outer electron with ease.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Lightest of all metals, it is used in phone batteries.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "In bones and chalk, and as a pure metal it reacts with water.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It behaves like sodium, only more violently.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Its salts are in bananas, and the metal itself burns on water.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It forms ions with 2+ and stands below magnesium.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A light metal that burns with a blinding white flame.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "With chlorine it makes the salt you eat.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "You never find this metal pure in nature; it has 1 outer electron.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Its neighbor above is lithium.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "r": "tell-as-r"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Wires in the wall are made of it.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It rusts, and bridges are built from it.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It hardly reacts at all; rings last for centuries.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Coins, spoons and mirrors were made of it.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Thin threads of it glowed in old light bulbs.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Hard and shiny, it coats faucets.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A magnet attracts it, and it stands beside iron.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "It turns green on old roofs.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "This metal in cars’ exhaust pipes helps gases to react.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Hip joints are made of this light, strong metal.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It is liquid at room temperature and was once in thermometers.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A coat of it keeps iron buckets from rusting.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "r": "tell-as-r"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It fills balloons and burns with nothing.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "You breathe it in, and iron rusts with it.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A yellow powder that does not conduct.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It glows red in signs and otherwise does nothing.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Greenish and poisonous as a gas; it takes one electron.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Most of the air is made of it.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Black in pencils, clear in diamonds.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It has 7 outer electrons and lacks one.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Matches need it, bones too, and it does not shine.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Its outer shell is full.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A violet vapor rises from its dark crystals.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Half metal, half not: chips are made of it.",
+      "g": "r",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mendeleevs-gap",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "between silicon and tin",
+      "n": "silicon: weight 28, gray, brittle; tin: weight 119, soft metal, melts at 232 °C",
+      "r": "germanium, found in 1886: weight 72.6, gray, brittle, melts at 938 °C"
+     },
+     {
+      "g": "between lithium and potassium",
+      "n": "lithium: weight 7, soft, reacts with water; potassium: weight 39, very soft, reacts violently",
+      "r": "sodium: weight 23, soft, fizzes strongly in water"
+     },
+     {
+      "g": "between chlorine and iodine",
+      "n": "chlorine: weight 35.5, gas; iodine: weight 127, solid",
+      "r": "bromine: weight 79.9, a liquid"
+     },
+     {
+      "g": "between calcium and barium",
+      "n": "calcium: weight 40, reacts with water; barium: weight 137, reacts faster",
+      "r": "strontium: weight 87.6, reacts in between"
+     },
+     {
+      "g": "between sulfur and tellurium",
+      "n": "sulfur: weight 32, yellow, does not conduct; tellurium: weight 128, silvery, conducts a little",
+      "r": "selenium: weight 79, gray or red, conducts better in light"
+     },
+     {
+      "g": "between neon and krypton",
+      "n": "neon: weight 20, gas, hardly reacts; krypton: weight 84, gas, hardly reacts",
+      "r": "argon: weight 40, gas, hardly reacts"
+     }
+    ]
+   },
+   "materials": "a sheet of paper; pencil; later a periodic table for checking",
+   "setup": "draw three boxes in a column or row and leave the middle one empty; the gap: {g} | write into the outer boxes: {n}",
+   "ask": "foretell weight, state and behavior of the missing one, and write how sure you are of each | reason only from the neighbors | then look: {r} | where were you close, and where not? | why is a prediction that can fail worth more than one that cannot?",
+   "watch": [
+    {
+     "see": "your weight is off by a few",
+     "means": "the middle is a rough guess; the steps are not even",
+     "next": "say how far off, in percent"
+    },
+    {
+     "see": "you predict only what is always true",
+     "means": "“it has a weight” cannot fail",
+     "next": "name a number"
+    },
+    {
+     "see": "the melting point does not lie in between",
+     "means": "not every property runs smoothly",
+     "next": "mark which ones did and which did not"
+    }
+   ],
+   "safety": "paper only; the real elements are not for the kitchen"
+  },
+  {
+   "id": "mend-the-table-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Elements in the same row behave alike.",
+      "e": "those in a column do; a row runs from a violent metal to a gas that hardly reacts"
+     },
+     {
+      "x": "Mendeleev sorted the elements by protons.",
+      "e": "in 1869 nobody knew of protons; he sorted by weight and by behavior"
+     },
+     {
+      "x": "Mendeleev invented the only table, out of nothing.",
+      "e": "Lothar Meyer worked on a similar one; Mendeleev dared to leave gaps and to foretell"
+     },
+     {
+      "x": "Hydrogen is a metal because it stands on the left.",
+      "e": "it stands there for its one outer electron, but it is a gas and a nonmetal"
+     },
+     {
+      "x": "The table is finished for good.",
+      "e": "row 7 is full since the names of 2016; whether 119 can be made is open"
+     },
+     {
+      "x": "The heaviest elements are the most common.",
+      "e": "iron, oxygen and silicon are common; the last ones exist for moments, a few atoms at a time"
+     },
+     {
+      "x": "Symbols are always the first letters of the English name.",
+      "e": "Na, Fe and Au come from Latin: natrium, ferrum, aurum"
+     }
+    ]
+   },
+   "materials": "a periodic table; paper and pencil",
+   "setup": "a poster says: “{x}”",
+   "ask": "point to the place in the table that the claim is about | what speaks for it, what against? | compare: {e} | write it again for a poster, in one line | which element would you show beside it?",
+   "watch": [
+    {
+     "see": "you find an exception and throw the rule away",
+     "means": "a rule with known exceptions still helps",
+     "next": "write “mostly” and name the exception"
+    },
+    {
+     "see": "you mix up period and group",
+     "means": "across and down",
+     "next": "draw an arrow for each"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "which number stands below lithium?",
+  "num.i1.why": "3 + 8 = 11, sodium",
+  "num.i2": "which number stands below sodium?",
+  "num.i2.why": "11 + 8 = 19, potassium",
+  "num.i3": "which number stands below potassium?",
+  "num.i3.why": "19 + 18 = 37, rubidium",
+  "num.i4": "which number has chlorine?",
+  "num.i4.why": "9 + 8 = 17",
+  "num.i5": "which number has bromine?",
+  "num.i5.why": "17 + 18 = 35",
+  "num.i6": "which number has argon?",
+  "num.i6.why": "10 + 8 = 18",
+  "num.i7": "which number has xenon?",
+  "num.i7.why": "36 + 18 = 54",
+  "num.i8": "with which number does row 3 end?",
+  "num.i8.why": "2 + 8 + 8 = 18, argon",
+  "num.i9": "with which number does row 3 begin?",
+  "num.i9.why": "2 + 8 = 10, so 11 comes next",
+  "num.i10": "which number stands above?",
+  "num.i10.why": "14 − 8 = 6, carbon",
+  "num.i11": "which number stands above it?",
+  "num.i11.why": "15 − 8 = 7, nitrogen",
+  "num.i12": "which number stands above it?",
+  "num.i12.why": "20 − 8 = 12, magnesium",
+  "num.i13": "which number stands directly to its left?",
+  "num.i13.why": "one place left: one number less",
+  "num.i14": "which number stands directly to its right?",
+  "num.i14.why": "one place right: one number more",
+  "num.i15": "which number comes next in the column?",
+  "num.i15.why": "20 + 18 = 38, strontium",
+  "num.i16": "which number comes next in the column?",
+  "num.i16.why": "16 + 18 = 34, selenium",
+  "num.i17": "which number has silver?",
+  "num.i17.why": "29 + 18 = 47",
+  "num.i18": "which number has gold?",
+  "num.i18.why": "47 + 32 = 79",
+  "num.i19": "what do they have in common?",
+  "num.i19.why": "they stand below each other",
+  "num.i20": "what do they have in common?",
+  "num.i20.why": "they stand side by side",
+  "num.i21": "how many places does row 7 have, if row 6 ended with 86?",
+  "num.i21.why": "118 − 86 = 32",
+  "num.i22": "how many elements are in row 6?",
+  "num.i22.why": "86 − 54 = 32",
+  "num.i23": "where would it stand?",
+  "num.i23.why": "a new row begins on the left",
+  "num.i24": "under which element does it stand?",
+  "num.i24.why": "118 − 32 = 86",
+  "num.i25": "which weight fits the first gap best?",
+  "num.i25.why": "it must lie between them; gallium has about 70",
+  "num.i26": "what weight would you foretell?",
+  "num.i26.why": "(28 + 119) ÷ 2 = 73.5; germanium has 72.6",
+  "num.i27": "what weight would you foretell?",
+  "num.i27.why": "(40 + 137) ÷ 2 = 88.5; it has 87.6",
+  "num.i28": "what weight would you foretell?",
+  "num.i28.why": "the middle is 81; it has 79.9",
+  "num.i29": "what weight would you foretell?",
+  "num.i29.why": "the middle is 23, and so it is",
+  "num.i30": "how many years later was that?",
+  "num.i30.why": "1875 − 1871 = 4",
+  "num.i31": "how many years later was that?",
+  "num.i31.why": "1886 − 1871 = 15",
+  "tell": "where would you look for this element?",
+  "tell.l": "soft or light metals that react strongly stand there",
+  "tell.m": "the everyday metals and the precious ones stand there",
+  "tell.r": "nonmetals and gases stand there",
+  "tell.r1": "sodium and its column",
+  "tell.r2": "sodium or potassium",
+  "tell.r3": "column 1",
+  "tell.r4": "lithium",
+  "tell.r5": "calcium, column 2",
+  "tell.r6": "potassium, below it",
+  "tell.r7": "potassium",
+  "tell.r8": "calcium",
+  "tell.r9": "magnesium, column 2",
+  "tell.r10": "sodium",
+  "tell.r11": "it has always reacted already",
+  "tell.r12": "sodium",
+  "tell.r13": "copper",
+  "tell.r14": "iron",
+  "tell.r15": "gold",
+  "tell.r16": "silver",
+  "tell.r17": "tungsten",
+  "tell.r18": "chromium",
+  "tell.r19": "cobalt",
+  "tell.r20": "copper",
+  "tell.r21": "platinum",
+  "tell.r22": "titanium",
+  "tell.r23": "mercury, the odd one there",
+  "tell.r24": "zinc",
+  "tell.r25": "helium",
+  "tell.r26": "oxygen",
+  "tell.r27": "sulfur",
+  "tell.r28": "neon",
+  "tell.r29": "chlorine",
+  "tell.r30": "nitrogen",
+  "tell.r31": "carbon",
+  "tell.r32": "fluorine and its column",
+  "tell.r33": "phosphorus",
+  "tell.r34": "noble gases, the last column",
+  "tell.r35": "iodine",
+  "tell.r36": "silicon stands on the border at the right"
+ },
+ "jobs": {
+  "number": "find-your-way",
+  "new place": "what-will-it-do",
+  "find the error": "mend-the-table-claim"
+ },
+ "left_out": {
+  "protons and identity": "atomic-number-and-identity",
+  "why outer electrons matter": "why-atoms-bond",
+  "trends in size and pull": "later chemistry"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+  "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
+  "https://en.wikipedia.org/wiki/Germanium",
+  "https://en.wikipedia.org/wiki/Gallium",
+  "https://en.wikipedia.org/wiki/Henry_Moseley"
+ ]
+}

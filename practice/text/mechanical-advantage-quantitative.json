@@ -1,0 +1,221 @@
+{
+ "title": "Mechanical advantage",
+ "intro": "You are learning how many times a machine makes a force larger, and what you pay in way.",
+ "errors": {
+  "turns-it-round": {
+   "means": "You may have divided the wrong way round.",
+   "next": "Put out over in, or your way over the load’s way. Ask if the answer should exceed 1."
+  },
+  "adds-or-subtracts": {
+   "means": "You may have added or subtracted.",
+   "next": "An advantage says how many times. Divide."
+  },
+  "mixes-ideal-and-actual": {
+   "means": "You may be taking the shape for the measurement, or the other way round.",
+   "next": "Lengths give the ideal value and forces the actual one."
+  },
+  "wins-work": {
+   "means": "You may let a machine give more work than it gets.",
+   "next": "More force is paid for with more way. Multiply force × way on both sides."
+  },
+  "forgets-friction": {
+   "means": "You may have left out the loss.",
+   "next": "Real machines rub. Ask if the measured force is larger than the ideal one."
+  },
+  "tell-as-ideal": {
+   "means": "Numbers from a machine can look like its shape.",
+   "next": "Ask if there are forces or percents here."
+  },
+  "tell-as-actual": {
+   "means": "Any force or number can seem to give the actual value.",
+   "next": "Ask if both measured forces are given."
+  },
+  "tell-as-efficiency": {
+   "means": "Two numbers from a machine can look like a comparison.",
+   "next": "Ask if something is compared with the best possible."
+  }
+ },
+ "tasks": {
+  "how-many-times-the-force": {
+   "title": "How many times the force?",
+   "about": "This checks that you can work out mechanical advantage, ways, work and efficiency."
+  },
+  "more-force-less-way": {
+   "title": "More force, less way",
+   "about": "This checks that you can work with two amounts where one falls as the other grows."
+  },
+  "what-percent-arrives": {
+   "title": "What percent arrives?",
+   "about": "This checks that you can find a rate in percent."
+  },
+  "shape-force-or-share": {
+   "title": "Shape, force or share?",
+   "about": "This checks that you can tell ideal and actual advantage and efficiency apart."
+  },
+  "coin-lever-numbers": {
+   "title": "A coin lever",
+   "materials": "A stiff 30 cm ruler, round pencil, tape, 12 equal coins, paper and a table.",
+   "setup": "Tape the pencil to the table. Balance the ruler on it, 15 cm mark on top; tape paper bits on the lighter side. Stack {l} coins on one side, middle {d} cm from the pencil: the load.",
+   "say": "1. First work out how many coins are needed {h} cm out on the other side.\n2. Try it, one coin at a time, until the load just lifts.\n3. Write the MA from the distances and from the coins.\n4. Compare:\n{a}.\n5. When the far coins go down 6 mm, how far does the load go up?",
+   "watch": [
+    {
+     "see": "If it tips a little early or late:",
+     "means": "Coins are off their marks, or the ruler was not level.",
+     "next": "Measure to the middle of the coins and level it again."
+    },
+    {
+     "see": "If you need one coin more than you worked out:",
+     "means": "The ruler rubs, and one coin is a big step.",
+     "next": "Note that this gap is what “actual” means."
+    },
+    {
+     "see": "If you count the distance from the end of the ruler:",
+     "means": "Distances go from the pencil.",
+     "next": "Put a finger on the pencil and count from there."
+    }
+   ],
+   "safety": "Use only small coins on a ruler. Put nothing heavy on it, and do not hit the ruler so that coins fly. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "ideal MA 12 ÷ 4 = 3, so 2 coins balance 6; the load goes up 2 mm": "Ideal MA 12 ÷ 4 = 3, so 2 coins balance 6. The load goes up 2 mm",
+    "ideal MA 12 ÷ 3 = 4, so 2 coins balance 8; the load goes up 1.5 mm": "Ideal MA 12 ÷ 3 = 4, so 2 coins balance 8. The load goes up 1.5 mm",
+    "ideal MA 12 ÷ 6 = 2, so 3 coins balance 6; the load goes up 3 mm": "Ideal MA 12 ÷ 6 = 2, so 3 coins balance 6. The load goes up 3 mm",
+    "ideal MA 12 ÷ 4 = 3, so 3 coins balance 9; the load goes up 2 mm": "Ideal MA 12 ÷ 4 = 3, so 3 coins balance 9. The load goes up 2 mm",
+    "ideal MA 14 ÷ 7 = 2, so 2 coins balance 4; the load goes up 3 mm": "Ideal MA 14 ÷ 7 = 2, so 2 coins balance 4. The load goes up 3 mm"
+   }
+  },
+  "is-the-ad-true": {
+   "title": "Is the ad true?",
+   "materials": "Paper and pencil.",
+   "setup": "An invented ad: “{x}”",
+   "say": "1. Write down the numbers: forces, ways, work in and work out.\n2. Is it possible, impossible, or possible but not good?\n3. Compare:\n{e}.\n4. Write the ad again so that it is honest.\n5. Which one measurement would you ask to see?",
+   "watch": [
+    {
+     "see": "If you look only at the force:",
+     "means": "Force alone can grow.",
+     "next": "Multiply force × way on both sides."
+    },
+    {
+     "see": "If you call everything impossible:",
+     "means": "Large forces are fine if the way is short.",
+     "next": "Work out the work before you judge."
+    },
+    {
+     "see": "If you mix N, cm and m:",
+     "means": "Then the joules are wrong.",
+     "next": "Write every way in meters."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "5 J in and 50 J out: impossible; the load can rise 1 cm at most": "5 J go in and 50 J come out, which is impossible. The load can rise 1 cm at most",
+    "400 J in, 360 J out: possible, 90 percent": "400 J go in and 360 J come out. It is possible, at 90 percent",
+    "500 J in, 600 J out: impossible; without friction it takes 120 N": "500 J go in and 600 J come out, which is impossible. Without friction it takes 120 N",
+    "ideal MA 400, so 50 percent efficient: possible, but slow": "The ideal MA is 400, so it is 50 percent efficient. Possible, but slow",
+    "it gives four times the way with a quarter of the force: good for light things far away": "It gives four times the way with a quarter of the force. That is good for light things far away",
+    "impossible; oil can only bring it closer to 100": "Impossible. Oil can only bring a machine closer to 100 percent"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i1.why": "Force out ÷ force in is 250 ÷ 100 = 2.5.",
+  "num.i2": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i2.why": "Force out ÷ force in is 180 ÷ 80 = 2.25.",
+  "num.i3": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i3.why": "10 ÷ 30 is about 0.33: less force, but more way.",
+  "num.i4": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i4.why": "Force out ÷ force in is 100 ÷ 20 = 5.",
+  "num.i5": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i5.why": "Your arm ÷ load arm is 2 ÷ 0.5 = 4.",
+  "num.i6": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i6.why": "Your arm ÷ load arm is 90 ÷ 40 = 2.25.",
+  "num.i7": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i7.why": "Length ÷ height is 6 ÷ 2.5 = 2.4.",
+  "num.i8": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i8.why": "Length ÷ height is 5 ÷ 1 = 5.",
+  "num.i9": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i9.why": "Your way ÷ the load’s way is 8 ÷ 2 = 4.",
+  "num.i10": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i10.why": "The wheel ÷ the axle is 32 ÷ 5 = 6.4.",
+  "num.i11": "How hard must you push? Tap one. Then tap the check mark.",
+  "num.i11.why": "Push = load ÷ MA: 600 ÷ 4 = 150 N.",
+  "num.i12": "What load can you hold? Tap one. Then tap the check mark.",
+  "num.i12.why": "Load = push × MA: 40 × 5 = 200 N.",
+  "num.i13": "How far must your hand move? Tap one. Then tap the check mark.",
+  "num.i13.why": "Three times the force costs three times the way: 60 cm.",
+  "num.i14": "How far does the load move? Tap one. Then tap the check mark.",
+  "num.i14.why": "Your way ÷ 6 is 30 ÷ 6 = 5 cm.",
+  "num.i15": "How much work do you put in? Tap one. Then tap the check mark.",
+  "num.i15.why": "Work is force × way: 100 × 3 = 300 J.",
+  "num.i16": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i16.why": "Height is work ÷ load: 300 ÷ 600 = 0.5 m.",
+  "num.i17": "What happens to the way of the load? Tap one. Then tap the check mark.",
+  "num.i17.why": "Force × way must stay the same, so the load goes a third as far.",
+  "num.i18": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i18.why": "Measured forces give the actual one: 500 ÷ 200 = 2.5.",
+  "num.i19": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i19.why": "Lengths give the ideal one: 3 ÷ 1 = 3.",
+  "num.i20": "What is the efficiency? Tap one. Then tap the check mark.",
+  "num.i20.why": "Actual ÷ ideal is 2.4 ÷ 3 = 0.8, or 80 percent.",
+  "num.i21": "What is the efficiency? Tap one. Then tap the check mark.",
+  "num.i21.why": "Actual ÷ ideal is 4.5 ÷ 5 = 0.9, or 90 percent.",
+  "num.i22": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i22.why": "Ideal × efficiency is 4 × 0.75 = 3.",
+  "num.i23": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i23.why": "Ideal × efficiency is 100 × 0.30 = 30.",
+  "num.i24": "Where are the other 100 J? Tap one. Then tap the check mark.",
+  "num.i24.why": "Energy is not lost, only spread out as warmth.",
+  "num.i25": "What do you say? Tap one. Then tap the check mark.",
+  "num.i25.why": "Ten times the force over the same way would be ten times the work.",
+  "num.i26": "What does that mean? Tap one. Then tap the check mark.",
+  "num.i26.why": "Work cannot come from nowhere, so a number was measured wrong.",
+  "num.i27": "What is the MA of both together? Tap one. Then tap the check mark.",
+  "num.i27.why": "In a chain the advantages multiply: 2 × 3 = 6.",
+  "num.i28": "What do you gain? Tap one. Then tap the check mark.",
+  "num.i28.why": "An MA of about 0.33 gives less force and a longer way.",
+  "num.i29": "How much work does each need? Tap one. Then tap the check mark.",
+  "num.i29.why": "Work is 200 × 2 = 400 J and 100 × 4 = 400 J.",
+  "num.i30": "What changes? Tap one. Then tap the check mark.",
+  "num.i30.why": "The shape is the same, but it rubs more.",
+  "num.i31": "How hard must you press? Tap one. Then tap the check mark.",
+  "num.i31.why": "The MA is 15 ÷ 3 = 5, so you press 200 ÷ 5 = 40 N.",
+  "mam": "What can you work out from these two numbers? Tap one. Then tap the check mark.",
+  "mam.i": "two lengths or two ways of the machine give what it would do without friction",
+  "mam.a": "two measured forces give what it really does",
+  "mam.e": "real result compared with the best possible one",
+  "mam.r1": "Two lengths give what it would do without friction.",
+  "mam.r2": "Two arm lengths give the ideal value.",
+  "mam.r3": "Two ways give the ideal value.",
+  "mam.r4": "Two widths of the same machine give the ideal value.",
+  "mam.r5": "Two ways give the ideal value.",
+  "mam.r6": "Two ways for one turn give the ideal value.",
+  "mam.r7": "Two lengths of a wedge give the ideal value.",
+  "mam.r8": "Counting rope parts works like comparing the ways.",
+  "mam.r9": "Two ways give the ideal value, here below 1.",
+  "mam.r10": "Two distances from the hinge give the ideal value.",
+  "mam.r11": "Two measured forces give what it really does.",
+  "mam.r12": "Both are forces, and the length of the ramp does not matter.",
+  "mam.r13": "Two forces give the actual value.",
+  "mam.r14": "Two forces give the actual value.",
+  "mam.r15": "Two forces give the actual value, here below 1.",
+  "mam.r16": "A scale measures a force, so both are forces.",
+  "mam.r17": "Two forces give the actual value.",
+  "mam.r18": "Two forces give the actual value.",
+  "mam.r19": "Two scales give two forces.",
+  "mam.r20": "Two forces give the actual value.",
+  "mam.r21": "The real value is compared with the best possible.",
+  "mam.r22": "Work out ÷ work in compares real with best.",
+  "mam.r23": "The measured value is set against the frictionless one.",
+  "mam.r24": "Work out ÷ work in is 95 percent.",
+  "mam.r25": "The frictionless pull is set against the measured one.",
+  "mam.r26": "60 of the 100 J are compared with all that went in.",
+  "mam.r27": "The real value is set against the drawing.",
+  "mam.r28": "200 J out of 240 J compares work out with work in.",
+  "mam.r29": "45 of 50 J compares what arrives with what went in.",
+  "mam.r30": "The measured value is set against the ideal one."
+ },
+ "words": {
+  "Something was measured wrong": "A measurement is wrong",
+  "more way and finer control": "more way and control"
+ }
+}

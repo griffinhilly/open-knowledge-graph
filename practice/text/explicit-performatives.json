@@ -1,0 +1,204 @@
+{
+ "title": "Saying what you do",
+ "intro": "You are learning how a sentence can say openly which act is being done with it.",
+ "errors": {
+  "hears-it-named-and-done": {
+   "means": "The verb for the act is there, so it may seem to be done too.",
+   "next": "Ask: does the speaker do it now, with these words?"
+  },
+  "hears-it-unnamed": {
+   "means": "It may sound like everyday talk, although a verb names the act.",
+   "next": "Look for a verb such as “promise”, “warn” or “ask” in it."
+  },
+  "hears-only-talk-about-it": {
+   "means": "It may sound like a plain statement about something.",
+   "next": "Ask: has anything changed between the two people afterwards?"
+  },
+  "takes-the-wrong-act": {
+   "means": "It has the right form and takes up the same words.",
+   "next": "Ask what the listener has now: a tip, a duty or a permit?"
+  },
+  "only-reports": {
+   "means": "It has to do with the same act, so it may seem to fit.",
+   "next": "Ask: is it done now, by the speaker?"
+  }
+ },
+ "tasks": {
+  "named-done-or-both": {
+   "title": "Named, done or both?",
+   "about": "This checks whether you can tell naming an act from doing it."
+  },
+  "say-openly-what-you-do": {
+   "title": "Say it openly",
+   "about": "This checks whether you can find the sentence that names the act."
+  },
+  "one-sentence-three-verbs": {
+   "title": "Three scenes, three acts",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence:\n{s}",
+   "say": "The sentence does not say which act it is. Invent three scenes where it is three different acts.\nFor each, write the open form: “I … you …” with the verb for the act.\nCompare:\n{x}\nPut “hereby” into each. Does it still make sense?\nIn which scene would it have been better to say it openly? Why?\nWhen does the open form sound stiff, or even threatening?",
+   "watch": [
+    {
+     "see": "If you find only two scenes:",
+     "means": "Change who is speaking.",
+     "next": "Let once a judge, once a friend and once a stranger say it."
+    },
+    {
+     "see": "If “hereby” sounds silly:",
+     "means": "At home it does; the test is only if it makes sense.",
+     "next": "Imagine it on paper with a stamp."
+    },
+    {
+     "see": "If the verb describes how it is said, such as “I whisper”:",
+     "means": "Then it names no act of the kind meant here.",
+     "next": "Ask: what does the listener have afterwards: a promise, a permit, a tip?"
+    },
+    {
+     "see": "If “I inform you” seems no act to you:",
+     "means": "To state something is an act too.",
+     "next": "Ask: may the listener rely on it?"
+    }
+   ],
+   "values": {
+    "I promise ... (to a friend)\nI warn you ... (to somebody who wants to cheat)\nI predict ... (a fan about a concert in ten years)": "I promise ... (to a friend).\nI warn you ... (to somebody who wants to cheat).\nI predict ... (a fan about a concert in ten years)."
+   }
+  },
+  "clear-or-kind": {
+   "title": "Clear or kind?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Words that do something:\n{t}",
+   "say": "Which act is it? Write it with the verb that names it.\nWhat is gained by saying it openly, and what is lost?\nCompare:\n{x}\nWho has an interest in leaving it unclear?\nWrite a version that is both clear and kind.\nName a place where the open form should be a must, and one where nobody wants it. Why?",
+   "watch": [
+    {
+     "see": "If the act is not clear to you either:",
+     "means": "Then the text has a problem.",
+     "next": "Write the two readings and what each of them asks for."
+    },
+    {
+     "see": "If you find the open form always better:",
+     "means": "Try it at breakfast.",
+     "next": "Say “I hereby ask you for the jam”."
+    },
+    {
+     "see": "If you find the open form always stiff:",
+     "means": "Think of a contract, a will, a train station.",
+     "next": "Ask who suffers if it is misunderstood."
+    },
+    {
+     "see": "If your kind version is unclear again:",
+     "means": "That is the difficulty.",
+     "next": "Keep the verb and change the rest: “I would like to ask you ...”"
+    }
+   ],
+   "values": {
+    "a sign at a pond: “Thin ice!”": "A sign at a pond: “Thin ice!”",
+    "a note to a friend: “I will help you move.”": "A note to a friend: “I will help you move.”",
+    "the coach: “You could run a little more.”": "The coach: “You could run a little more.”",
+    "a shop online: a button that says “Next”": "A shop online: a button that says “Next”.",
+    "gain: “We warn you” makes plain that somebody means it\nloss: it takes longer to read": "Gain: “We warn you” makes plain that somebody means it.\nLoss: it takes longer to read.",
+    "gain: “I promise” gives more to hold on to\nloss: it sounds as if doubt had come up": "Gain: “I promise” gives more to hold on to.\nLoss: it sounds as if doubt had come up.",
+    "gain: with “I order” or “I advise” one would know whether one has a choice\nloss: “I order” sounds harsh": "Gain: with “I order” or “I advise” one would know whether one has a choice.\nLoss: “I order” sounds harsh.",
+    "gain: “I order and will pay” tells people what they are doing\nloss: none for the buyer": "Gain: “I order and will pay” tells people what they are doing.\nLoss: none for the buyer."
+   }
+  }
+ },
+ "lines": {
+  "nam": "Somebody says this and means it. What is going on? Tap one. Then tap the check mark.",
+  "nam.e": "I + a verb that names the act + now: an explicit performative.",
+  "nam.i": "A promise, a request, a warning without the verb for it.",
+  "nam.r": "Somebody tells about it, asks about it or thinks of it.",
+  "nam.r1": "With “I promise” it is promised and called a promise.",
+  "nam.r2": "“I warn” says what it is.",
+  "nam.r3": "Saying it is apologizing, by name.",
+  "nam.r4": "“We” works as well as “I”.",
+  "nam.r5": "The bet is offered, and it is called one.",
+  "nam.r6": "The order names itself.",
+  "nam.r7": "Thanks, by name.",
+  "nam.r8": "“Hereby” underlines it: with these very words.",
+  "nam.r9": "“I ask” names the request.",
+  "nam.r10": "The good wish says what it is.",
+  "nam.r11": "“I give my word” is a promise by name.",
+  "nam.r12": "A promise, though the word does not occur.",
+  "nam.r13": "A warning, and it is not called one.",
+  "nam.r14": "An apology, without “I apologize”.",
+  "nam.r15": "An invitation in other clothes.",
+  "nam.r16": "An order, and the word “order” is missing.",
+  "nam.r17": "Thanks that are not called thanks.",
+  "nam.r18": "He cancels without saying so.",
+  "nam.r19": "A request in the form of a question.",
+  "nam.r20": "The points are given, and no verb says so.",
+  "nam.r21": "A sale without “I sell”.",
+  "nam.r22": "Advice, and nobody has called it advice.",
+  "nam.r23": "About a promise that somebody else once made.",
+  "nam.r24": "The warning lies in the past.",
+  "nam.r25": "A question about an apology.",
+  "nam.r26": "A habit is described.",
+  "nam.r27": "About bets, and there is none.",
+  "nam.r28": "A complaint about orders.",
+  "nam.r29": "Says what should be done, and does not do it.",
+  "nam.r30": "The plan of an act, not the act.",
+  "nam.r31": "About a request that never came.",
+  "nam.r32": "Tells about Ina.",
+  "nam.r33": "A remark about promises.",
+  "exp.i1": "Which words would say openly what she is doing? Tap one. Then tap the check mark.",
+  "exp.i1.why": "He needs something to hold on to: it is a promise.",
+  "exp.i2": "How would he say openly what he is doing? Tap one. Then tap the check mark.",
+  "exp.i2.why": "There is a danger, and they are to know it in time.",
+  "exp.i3": "Make the act explicit. Tap one. Then tap the check mark.",
+  "exp.i3.why": "He would like help; it is no favor to the other.",
+  "exp.i4": "What does Kai do, in plain words? Tap one. Then tap the check mark.",
+  "exp.i4.why": "The plum was his, and he lets her have it.",
+  "exp.i5": "Which sentence names his act? Tap one. Then tap the check mark.",
+  "exp.i5.why": "He owns up to something that is over.",
+  "exp.i6": "Say openly what it is. Tap one. Then tap the check mark.",
+  "exp.i6.why": "The beginner may decide; it is a tip.",
+  "exp.i7": "What did Leo do, said openly? Tap one. Then tap the check mark.",
+  "exp.i7.why": "“Done!” shows that a bet was offered.",
+  "exp.i8": "Put the act into words. Tap one. Then tap the check mark.",
+  "exp.i8.why": "With this the fine is gone.",
+  "exp.i9": "How would it sound if she named her act? Tap one. Then tap the check mark.",
+  "exp.i9.why": "He is not to come in with it.",
+  "exp.i10": "What has been done here? Tap one. Then tap the check mark.",
+  "exp.i10.why": "Both have settled on a day.",
+  "exp.i11": "Name her act. Tap one. Then tap the check mark.",
+  "exp.i11.why": "The shop will now send them.",
+  "exp.i12": "Which words name what he does? Tap one. Then tap the check mark.",
+  "exp.i12.why": "He says that it is not so.",
+  "exp.i13": "Which sentence makes it explicit? Tap one. Then tap the check mark.",
+  "exp.i13.why": "The team had no name until now.",
+  "exp.i14": "Say it with the verb for it. Tap one. Then tap the check mark.",
+  "exp.i14.why": "The help is over, and he is glad of it.",
+  "exp.i15": "Which act is it, said openly? Tap one. Then tap the check mark.",
+  "exp.i15.why": "She shares in the joy.",
+  "exp.i16": "What is she doing with it? Tap one. Then tap the check mark.",
+  "exp.i16.why": "From now on the round goes on without her.",
+  "exp.i17": "Which words would name it? Tap one. Then tap the check mark.",
+  "exp.i17.why": "The other may come and is welcome.",
+  "exp.i18": "Make the act explicit. Tap one. Then tap the check mark.",
+  "exp.i18.why": "With her words and the bell it begins.",
+  "exp.i19": "What does he do, said with the verb? Tap one. Then tap the check mark.",
+  "exp.i19.why": "He answers for it if it is not so.",
+  "exp.i20": "Which sentence says openly what she is doing? Tap one. Then tap the check mark.",
+  "exp.i20.why": "She says that he did wrong.",
+  "exp.i21": "Name the act. Tap one. Then tap the check mark.",
+  "exp.i21.why": "With this the quarrel is laid aside.",
+  "exp.i22": "How does it sound with the verb for it? Tap one. Then tap the check mark.",
+  "exp.i22.why": "The leader may say so, and it holds for all.",
+  "exp.i23": "What does the witness do, said openly? Tap one. Then tap the check mark.",
+  "exp.i23.why": "Before a judge this statement counts.",
+  "exp.i24": "What is it, by name? Tap one. Then tap the check mark.",
+  "exp.i24.why": "He can only ask, and he asks hard.",
+  "exp.i25": "Which sentence names the first part? Tap one. Then tap the check mark.",
+  "exp.i25.why": "The guests have just come in.",
+  "exp.i26": "Which words name the act? Tap one. Then tap the check mark.",
+  "exp.i26.why": "The captain wants the judges to know that this is not accepted.",
+  "exp.i27": "How would the explicit form sound? Tap one. Then tap the check mark.",
+  "exp.i27.why": "Leo may keep it, so it is a gift.",
+  "exp.i28": "What did she do, said with a verb? Tap one. Then tap the check mark.",
+  "exp.i28.why": "From this moment Kim has the part.",
+  "exp.i29": "Which verb names it? Tap one. Then tap the check mark.",
+  "exp.i29.why": "The earlier word is not to count any more.",
+  "exp.i30": "Say openly what the neighbor does. Tap one. Then tap the check mark.",
+  "exp.i30.why": "The other may say yes or no to it."
+ }
+}

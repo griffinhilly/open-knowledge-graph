@@ -1,0 +1,197 @@
+{
+ "title": "Linking evidence to a claim",
+ "intro": "You are learning to show why your evidence counts for your claim. The examples are invented.",
+ "errors": {
+  "new-as-s": {
+   "means": "You may have called it a help because it fits the subject or sounds favorable.",
+   "next": "Does it close another explanation?"
+  },
+  "new-as-w": {
+   "means": "You may have called it a blow because it sounds bad for somebody.",
+   "next": "Could the evidence now be there without the claim being true?"
+  },
+  "new-as-n": {
+   "means": "You may have set it aside because it seems a small detail.",
+   "next": "Ask whether it matters for how the evidence came about."
+  },
+  "covered-by-the-evidence": {
+   "means": "You may have picked a part that the evidence does cover.",
+   "next": "Put a finger on the evidence. Does it speak of this?"
+  },
+  "sees-no-gap-there": {
+   "means": "You may have picked a harmless part, since the gap can be a small word.",
+   "next": "Which part goes beyond what was seen?"
+  }
+ },
+ "tasks": {
+  "new-fact": {
+   "title": "A new fact comes in",
+   "about": "This checks that you can judge what a new fact does to the link."
+  },
+  "the-word-too-far": {
+   "title": "The word too far",
+   "about": "This checks that you can find the part of a claim that the evidence does not cover."
+  },
+  "build-the-bridge": {
+   "title": "Build the step",
+   "materials": "paper and a pencil",
+   "setup": "An invented claim: {c}\nEvidence: {e}",
+   "say": "Write claim and evidence at the two ends of the page. Between them finish: “This counts only if …” Then compare: {m}.\nA reader asks: “{q}” Write an answer, or say what you would have to find out.\nNow write three sentences for a text: evidence, step, claim. Leave out “this shows that.”\nIf the step is not sure, make one word of the claim smaller, such as “probably” or “some.”\nCheck three marks: your step names something that is in neither claim nor evidence, the reader’s question is answered or left open on purpose, and the claim is no larger than the step.",
+   "watch": [
+    {
+     "see": "If your step says the evidence again in other words:",
+     "means": "This is the commonest slip.",
+     "next": "Ask why that matters for the claim."
+    },
+    {
+     "see": "If your step is obvious to you:",
+     "means": "You have known it from the start.",
+     "next": "Give claim and evidence to somebody who was not there, or read them tomorrow."
+    },
+    {
+     "see": "If the reader’s question knocks the claim over:",
+     "means": "Better now than later.",
+     "next": "Change the claim, or look for other evidence."
+    },
+    {
+     "see": "If three sentences feel too much:",
+     "means": "For a reader who knows the matter, one may be enough.",
+     "next": "Decide who your reader is."
+    }
+   ],
+   "values": {
+    "who says that they are from the night?": "Who says that they are from the night?",
+    "perhaps she is only out of breath?": "Perhaps she is only out of breath?",
+    "who says that they have time on Sunday?": "Who says that they have time on Sunday?",
+    "how old is the photo?": "How old is the photo?"
+   }
+  },
+  "arrows-in-the-margin": {
+   "title": "Arrows in the margin",
+   "materials": "a pencil, a sheet of paper and your text",
+   "setup": "Take {t}. Copy it if you may not write on it.",
+   "say": "Underline one claim. Put a wavy line under each piece of evidence for it.\nDraw an arrow from each piece to the claim. On each arrow, write the step in five words or fewer. If the text gives it, copy it.\nNo words for an arrow? Put a question mark there.\nThen {a}.\nCheck two marks: each arrow has words or a question mark, and your new sentence says why the evidence counts and brings no new fact.",
+   "watch": [
+    {
+     "see": "If an arrow leads to another claim:",
+     "means": "The evidence is good, but in the wrong place.",
+     "next": "Move it there."
+    },
+    {
+     "see": "If there is no evidence to underline:",
+     "means": "Then it is only a claim.",
+     "next": "Ask what one could count, find or quote."
+    },
+    {
+     "see": "If all your arrows say the same thing:",
+     "means": "That is more of one kind.",
+     "next": "Keep one or two."
+    },
+    {
+     "see": "If you find no claim:",
+     "means": "Some texts only inform.",
+     "next": "Choose another text, or ask what it wants you to think."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "new": "A new fact comes in. What does it do to the link between evidence and claim? Tap one. Then tap the check mark.",
+  "new.s": "It closes a way out",
+  "new.w": "It opens another explanation, or shows that the evidence is worth less",
+  "new.n": "The link holds as well or as badly as before",
+  "new.s1": "It joins the empty plate to the dog.",
+  "new.w1": "The dog could not have been there.",
+  "new.n1": "The rim says nothing about who ate.",
+  "new.s2": "Water and soil are ruled out as causes.",
+  "new.w2": "The lamp may have done nothing.",
+  "new.n2": "The day it was bought does not touch the plants.",
+  "new.s3": "So the food was eaten and not thrown out.",
+  "new.w3": "Empty trays may now come from hunger, not from liking.",
+  "new.n3": "The washing comes after eating and says nothing about taste.",
+  "new.s4": "A second sign points to her.",
+  "new.w4": "The name no longer settles who wrote it.",
+  "new.n4": "Anybody can fill two pages.",
+  "new.s5": "Now it was not just one lucky day.",
+  "new.w5": "Her running may explain the time.",
+  "new.n5": "A bakery takes no minutes off or on.",
+  "new.s6": "Now “huge” fits a small person.",
+  "new.w6": "Anybody would call that huge.",
+  "new.n6": "Its length says nothing about who speaks.",
+  "new.s7": "Without the pump there was no noise.",
+  "new.w7": "A second thing begins at the same time.",
+  "new.n7": "Paint makes no noise.",
+  "new.s8": "They stand for the whole place.",
+  "new.w8": "Friends of the bench are not “most people here.”",
+  "new.n8": "Pencil or pen does not change the answer.",
+  "new.s9": "Stones laid on purpose fit a ford.",
+  "new.w9": "The path may be drawn from hearsay.",
+  "new.n9": "Where it hangs says nothing about the river.",
+  "new.s10": "It was not one lucky joint.",
+  "new.w10": "The time may explain the difference.",
+  "new.n10": "The smell does not hold wood.",
+  "new.s11": "The date supports what the snow suggests.",
+  "new.w11": "Then snow in a poem tells no season.",
+  "new.n11": "Rhyme belongs to no season.",
+  "gap.i1": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i1.why": "Two did not raise a hand.",
+  "gap.i2": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i2.why": "One Monday is not always.",
+  "gap.i3": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i3.why": "The number says when, not where.",
+  "gap.i4": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i4.why": "Both are true, but nothing shows that one caused the other.",
+  "gap.i5": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i5.why": "Sooner is not the same as better.",
+  "gap.i6": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i6.why": "He may fear it or have no time.",
+  "gap.i7": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i7.why": "One summer was looked at.",
+  "gap.i8": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i8.why": "One cat and one dog do not stand for all.",
+  "gap.i9": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Shops may be shut, too; the reason was not tested.",
+  "gap.i10": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i10.why": "The other goalkeepers were not looked at.",
+  "gap.i11": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i11.why": "A comparison needs both sides.",
+  "gap.i12": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i12.why": "It was written then, but perhaps sent later.",
+  "gap.i13": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i13.why": "One day shows speed; care would need another look.",
+  "gap.i14": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i14.why": "The test speaks of today.",
+  "gap.i15": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i15.why": "They may come for something else and pass it on the way.",
+  "gap.i16": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Nobody looked at the other rows.",
+  "gap.i17": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i17.why": "She gave no date.",
+  "gap.i18": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i18.why": "There can be two red hats.",
+  "gap.i19": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i19.why": "It also got colder outside, perhaps; the cause is open.",
+  "gap.i20": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Nothing is said about the other villages.",
+  "gap.i21": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i21.why": "My list is not all songs.",
+  "gap.i22": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i22.why": "The one who tells the story is not the one who wrote it.",
+  "gap.i23": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i23.why": "It might have grown as well without it.",
+  "gap.i24": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i24.why": "Before 1950 nobody wrote it down, or nobody looked.",
+  "gap.i25": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i25.why": "A vote shows what the larger part wanted.",
+  "gap.i26": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i26.why": "The papers speak of age, not of visitors.",
+  "gap.i27": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i27.why": "Nothing shows what was in her mind.",
+  "gap.i28": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i28.why": "Three are a beginning.",
+  "gap.i29": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i29.why": "The evidence points to another reason, if any.",
+  "gap.i30": "Which part of the claim is not covered by the evidence? Tap one. Then tap the check mark.",
+  "gap.i30.why": "Two painters can paint one boat."
+ }
+}

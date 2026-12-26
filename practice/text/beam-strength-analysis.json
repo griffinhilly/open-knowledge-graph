@@ -1,0 +1,218 @@
+{
+ "title": "Beams: sag and strength",
+ "intro": "You are learning how much a loaded beam sags and what makes it stiffer. Height and length count most.",
+ "errors": {
+  "doubles-only": {
+   "means": "You may be taking “twice” for every change.",
+   "next": "Height counts three times and length counts three times: 2 × 2 × 2."
+  },
+  "turns-it-round": {
+   "means": "You may have made it better where it gets worse.",
+   "next": "Try it in your mind with a ruler: longer sags more, higher sags less."
+  },
+  "mixes-stiff-and-strong": {
+   "means": "You may be taking stiffness for strength.",
+   "next": "Ask if the question is about sag or about breaking."
+  },
+  "forgets-the-direction": {
+   "means": "You may not have checked which side is upright.",
+   "next": "Ask which side is the height. It counts most."
+  },
+  "goes-by-the-weight": {
+   "means": "You may think that more material is always better.",
+   "next": "Ask how far it sits from the middle line."
+  },
+  "tell-as-less": {
+   "means": "A change that adds or moves material can sound like less sag.",
+   "next": "Think of a long, flat ruler. Ask if this made the beam stiffer."
+  },
+  "tell-as-more": {
+   "means": "A change that takes something away can sound like more sag.",
+   "next": "Think of a short ruler on its edge. Ask if this made the beam softer."
+  },
+  "tell-as-same": {
+   "means": "A small or familiar change can seem to change nothing.",
+   "next": "Check load, length, shape and material one by one."
+  }
+ },
+ "tasks": {
+  "how-many-times": {
+   "title": "How many times?",
+   "about": "This checks that you can work out sag and strength when a beam changes."
+  },
+  "more-or-less-sag": {
+   "title": "More or less sag?",
+   "about": "This checks that you can tell which change makes a beam sag more or less."
+  },
+  "sag-against-span": {
+   "title": "Sag against span",
+   "materials": "Thin card, blunt scissors, ruler, two equal stacks of books, coins, paper and a table.",
+   "setup": "Cut a card strip, 4 cm by 26 cm; {f}. Lay it across the two stacks, with a 10 cm gap. Coins: {c}. Put them in the middle, on a spot of paper.",
+   "say": "1. Measure how far the middle sinks, in mm.\n2. Before trying it, predict the sag for a 20 cm gap.\n3. Try it. Is it eight times as much?\n4. Write what your strip does well, and why the number may be a little off.\n5. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If the sag is not exactly eight times:",
+     "means": "Card creeps, folds open and coins press flat.",
+     "next": "Note that “far more than twice” is already the point."
+    },
+    {
+     "see": "If the strip slips off the books:",
+     "means": "The ends are too short, or it sinks too far.",
+     "next": "Let 3 cm lie on each side and use fewer coins."
+    },
+    {
+     "see": "If you change folds and gap at once:",
+     "means": "Then you cannot tell what helped.",
+     "next": "Make one change at a time."
+    }
+   ],
+   "safety": "Use only card and coins, on low stacks of books on the table. Put nothing heavier on it, and nobody leans on it. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "leave it flat": "leave it flat",
+    "it sinks a lot, and at 20 cm it may even slip through: length counts very strongly": "It sinks a lot, and at 20 cm it may even slip through. Length counts very strongly",
+    "fold up 0.5 cm along both long sides, like a gutter": "fold up 0.5 cm along both long sides, like a gutter",
+    "far stiffer than flat; at 20 cm it sinks several times as much": "Far stiffer than flat. At 20 cm it sinks several times as much",
+    "fold up 1 cm along both long sides, like a gutter": "fold up 1 cm along both long sides, like a gutter",
+    "stiffer again, though it is the same amount of card: height counts": "Stiffer again, though it is the same amount of card. Height counts",
+    "fold it lengthwise into a tent, a V turned over": "fold it lengthwise into a tent, a V turned over",
+    "stiff, until the V spreads flat; tape across its feet helps": "Stiff, until the V spreads flat. Tape across its feet helps",
+    "6, on a small bridge of card": "6, on a small bridge of card",
+    "fold it in zigzag lengthwise, 4 times": "fold it in a zigzag lengthwise, 4 times",
+    "8, on a card laid on top": "8, on a card laid on top",
+    "stiff, with card above and below the middle line": "Stiff, with card above and below the middle line"
+   }
+  },
+  "which-beam-would-you-buy": {
+   "title": "Which beam would you buy?",
+   "materials": "Paper and pencil.",
+   "setup": "Somebody says: “{x}”",
+   "say": "1. Is it about sag or about breaking?\n2. Use factors: height counts three times for sag, two for strength. Length counts three times for sag, once for strength.\n3. Mend the sentence.\n4. Compare:\n{e}.\n5. Draw the cut face you would choose, with the load as an arrow.",
+   "watch": [
+    {
+     "see": "If you mix the two kinds of numbers:",
+     "means": "Sag and breaking follow different rules.",
+     "next": "Write “sag” or “break” at the top."
+    },
+    {
+     "see": "If you work only with the length:",
+     "means": "Height and width count too.",
+     "next": "List what is different."
+    },
+    {
+     "see": "If you want to test a real shelf or plank:",
+     "means": "It may fall on somebody.",
+     "next": "Use paper beams, which show the same."
+    }
+   ],
+   "safety": "Use paper only. No real shelf, plank or beam is loaded, stood on or cut.",
+   "values": {
+    "eight times, with the same load in the middle": "Eight times, with the same load in the middle",
+    "a light I-beam can beat a heavy flat bar: what counts is how far out the material sits": "A light I-beam can beat a heavy flat bar. What counts is how far out the material sits",
+    "on its edge it is far stiffer; but it must be held so that it cannot tip over": "On its edge it is far stiffer, but it must be held so that it cannot tip over",
+    "a floor that sags bounces and cracks the ceiling; stiffness counts, too": "A floor that sags bounces and cracks the ceiling, so stiffness counts too",
+    "four times as strong and eight times as stiff, with the same width": "Four times as strong and eight times as stiff, with the same width",
+    "an eighth belongs to stiffness; the load at which it breaks falls to about half": "An eighth belongs to stiffness. The load at which it breaks falls to about half"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much does it sag now, if it stays elastic? Tap one. Then tap the check mark.",
+  "num.i1.why": "Twice the load gives twice the sag.",
+  "num.i2": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i2.why": "Length counts three times: 2 × 2 × 2 = 8 times the sag.",
+  "num.i3": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i3.why": "3 × 3 × 3 = 27 times the sag.",
+  "num.i4": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i4.why": "Twice the width shares the load, so half the sag.",
+  "num.i5": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 × 2 × 2 = 8 times as stiff, so an eighth of the sag.",
+  "num.i6": "How much does it sag now? Tap one. Then tap the check mark.",
+  "num.i6.why": "3 × 3 × 3 = 27 times as stiff, so 27 ÷ 27 = 1 mm.",
+  "num.i7": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "For strength, height counts twice: 2 × 2 = 4.",
+  "num.i8": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "For strength, height counts twice: 3 × 3 = 9.",
+  "num.i9": "How many times as strong is it? Tap one. Then tap the check mark.",
+  "num.i9.why": "For strength, width counts once, so 2 times.",
+  "num.i10": "What does it hold now, about? Tap one. Then tap the check mark.",
+  "num.i10.why": "Twice the span holds about half the load.",
+  "num.i11": "What does it hold now, about? Tap one. Then tap the check mark.",
+  "num.i11.why": "A third of the span holds three times the load.",
+  "num.i12": "How many times as stiff is it on its edge? Tap one. Then tap the check mark.",
+  "num.i12.why": "4 × 12 × 12 × 12 against 12 × 4 × 4 × 4 gives 9.",
+  "num.i13": "How many times as stiff is it on its edge? Tap one. Then tap the check mark.",
+  "num.i13.why": "10 times as high and a tenth as wide: 1,000 ÷ 10 = 100.",
+  "num.i14": "How many times as stiff is it? Tap one. Then tap the check mark.",
+  "num.i14.why": "Height gives 8 times and width a half, so 4 times.",
+  "num.i15": "How many times as stiff is the first? Tap one. Then tap the check mark.",
+  "num.i15.why": "5 × 25 × 25 × 25 ÷ (12.5 × 10 × 10 × 10) = 6.25.",
+  "num.i16": "How much may it sag? Tap one. Then tap the check mark.",
+  "num.i16.why": "3,600 ÷ 360 = 10 mm.",
+  "num.i17": "How much would it sag over 20 cm, with the same load in the middle? Tap one. Then tap the check mark.",
+  "num.i17.why": "Twice the span gives 8 times the sag: 8 × 5 = 40 mm.",
+  "num.i18": "How much would it sag over 10 cm, with the same load in the middle? Tap one. Then tap the check mark.",
+  "num.i18.why": "Half the span gives an eighth of the sag: 32 ÷ 8 = 4 mm.",
+  "num.i19": "What changes most? Tap one. Then tap the check mark.",
+  "num.i19.why": "Each half is shorter, and a short span sags far less.",
+  "num.i20": "Where does it weaken it least? Tap one. Then tap the check mark.",
+  "num.i20.why": "Near the middle line the wood does little work. A builder decides about real beams.",
+  "num.i21": "What do you get? Tap one. Then tap the check mark.",
+  "num.i21.why": "Steel far from the middle line works more, as in an I-beam.",
+  "num.i22": "Which part is pulled? Tap one. Then tap the check mark.",
+  "num.i22.why": "The bottom gets longer, so it is pulled.",
+  "num.i23": "Which part is pulled? Tap one. Then tap the check mark.",
+  "num.i23.why": "Here the top gets longer, so it is pulled.",
+  "num.i24": "What does it lack? Tap one. Then tap the check mark.",
+  "num.i24.why": "Sag and breaking are two questions, and sag is about stiffness.",
+  "num.i25": "How much does the steel one sag, if pine sags 20 mm? Tap one. Then tap the check mark.",
+  "num.i25.why": "Steel is 20 times as stiff, so 20 ÷ 20 = 1 mm.",
+  "num.i26": "Which one makes it sag more? Tap one. Then tap the check mark.",
+  "num.i26.why": "A load in the middle bends the beam most.",
+  "num.i27": "Which one is stiffer? Tap one. Then tap the check mark.",
+  "num.i27.why": "The pipe’s steel sits farther from the middle.",
+  "num.i28": "What has changed? Tap one. Then tap the check mark.",
+  "num.i28.why": "Folding puts paper above and below a middle line.",
+  "num.i29": "How much stiffer is it, about? Tap one. Then tap the check mark.",
+  "num.i29.why": "1.1 × 1.1 × 1.1 is about 1.33, so 33 percent stiffer.",
+  "num.i30": "How many times as high must it be? Tap one. Then tap the check mark.",
+  "num.i30.why": "Twice the length gives 8 times the sag, and twice the height 8 times the stiffness.",
+  "sag": "One thing is changed. How does the beam sag now? Tap one. Then tap the check mark.",
+  "sag.l": "it became stiffer, shorter or less loaded",
+  "sag.m": "it became softer, longer or more loaded",
+  "sag.e": "load, span, shape and material are the same for the bending",
+  "sag.r1": "It has much more height now.",
+  "sag.r2": "The span is shorter.",
+  "sag.r3": "There is less load.",
+  "sag.r4": "Steel is a stiffer material.",
+  "sag.r5": "Near a support, the load bends the beam less.",
+  "sag.r6": "Two boards give twice the width.",
+  "sag.r7": "The same weight, spread out, bends it less.",
+  "sag.r8": "The steel sits farther from the middle.",
+  "sag.r9": "Glued boards work as one high beam.",
+  "sag.r10": "The folded edges give it height.",
+  "sag.r11": "The span is longer.",
+  "sag.r12": "Half the height gives an eighth of the stiffness.",
+  "sag.r13": "There is more load.",
+  "sag.r14": "The beam has less width.",
+  "sag.r15": "It has less height now.",
+  "sag.r16": "A load in the middle bends it most.",
+  "sag.r17": "Without the post, the span is twice as long.",
+  "sag.r18": "Aluminum gives way about three times as much.",
+  "sag.r19": "Each board now bends alone.",
+  "sag.r20": "The plates far from the middle did most of the work.",
+  "sag.r21": "Paint changes nothing that bends.",
+  "sag.r22": "The picture is the same, as in a mirror.",
+  "sag.r23": "It is the same load at the same place.",
+  "sag.r24": "It is just as high as before.",
+  "sag.r25": "Nothing about the beam has changed.",
+  "sag.r26": "A round pipe is the same from every side.",
+  "sag.r27": "It is the same load on the same foot.",
+  "sag.r28": "The span stays, and nothing lay out there.",
+  "sag.r29": "The same weight on the same mark does the same.",
+  "sag.r30": "The span stays the same."
+ },
+ "words": {
+  "Each half is only half as long": "Each half spans half as far",
+  "a stiffer bar with the same weight": "a stiffer bar, same weight"
+ }
+}

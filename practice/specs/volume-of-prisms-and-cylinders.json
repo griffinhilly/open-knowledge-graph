@@ -1,0 +1,553 @@
+{
+ "topic": "volume-of-prisms-and-cylinders",
+ "learner": "self",
+ "understand": {
+  "layers": "volume of a prism or a cylinder = area of the base × height, V = B × h",
+  "cyl": "the base of a cylinder is a circle, so V = πr²h",
+  "height": "the height is measured straight up, at a right angle to the base, also when the solid leans",
+  "cav": "same height and equal cross-sections at every level: equal volumes (Cavalieri)",
+  "scale": "twice the height gives twice the volume, twice the radius four times"
+ },
+ "can": {
+  "volume": {
+   "claim": "produce",
+   "does": "finds volumes of prisms and cylinders"
+  },
+  "mix": {
+   "claim": "recognize",
+   "does": "tells volume and surface area apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "leaning solids, missing lengths, comparisons, slips"
+  },
+  "roll": {
+   "claim": "explain",
+   "does": "makes two tubes from equal sheets and explains why one holds more"
+  }
+ },
+ "errors": {
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "mixes-up-radius-and-height": {
+   "looks": "mixes up what radius and height do",
+   "suggests": "the radius is squared, the height is not",
+   "next": "write the formula and double one letter"
+  },
+  "gives-the-square-not-the-side": {
+   "looks": "gives the square of a length, or loses the root",
+   "suggests": "a² is the area of a square, a its side",
+   "next": "which length has this square?"
+  },
+  "gives-the-whole-pipe": {
+   "looks": "forgets to take the hole away",
+   "suggests": "only the wall is material",
+   "next": "what is inside the pipe?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "takes-a-close-value-for-exact": {
+   "looks": "takes a rounded value for the exact one",
+   "suggests": "a root that does not come out even stays a root",
+   "next": "square it: do you get the number back?"
+  },
+  "uses-the-wrong-unit": {
+   "looks": "writes a unit that does not fit",
+   "suggests": "lengths, areas and volumes have different units",
+   "next": "how many lengths were multiplied?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "base-times-height",
+   "can": "volume",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "prism",
+     "cylinder"
+    ]
+   }
+  },
+  {
+   "id": "inside-or-outside",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "cylinder",
+     "cylinderSurface"
+    ]
+   }
+  },
+  {
+   "id": "what-fits-inside",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vol",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cylinder: the base has an area of 20 square cm, the height is 7 cm.",
+      "a": "140 cubic cm",
+      "no": {
+       "27 cubic cm": "adds-instead-of-multiplying",
+       "70 cubic cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cylinder: radius 3 cm, height 5 cm",
+      "a": "45π cubic cm",
+      "no": {
+       "15π cubic cm": "forgets-to-square",
+       "30π cubic cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cylinder: diameter 8 cm, height 10 cm",
+      "a": "160π cubic cm",
+      "no": {
+       "640π cubic cm": "takes-the-diameter-for-the-radius",
+       "40π cubic cm": "forgets-to-square"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A prism on a regular hexagon: the base is 50 square cm, the height is 12 cm.",
+      "a": "600 cubic cm",
+      "no": {
+       "300 cubic cm": "halves-without-reason",
+       "3,600 cubic cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A leaning prism has a base of 24 square cm. It is 10 cm high, its slanted edge is 11 cm.",
+      "a": "240 cubic cm",
+      "no": {
+       "264 cubic cm": "takes-the-slanted-side-for-the-height",
+       "2,640 cubic cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A stack of 40 equal coins is pushed until it leans.",
+      "a": "It stays the same.",
+      "no": {
+       "It gets larger.": "takes-the-slanted-side-for-the-height",
+       "It gets smaller.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two solids are equally high. At every level their cross-sections have the same area.",
+      "a": "Their volumes are equal.",
+      "no": {
+       "Their surfaces are equal.": "mixes-up-volume-and-surface",
+       "Their shapes are equal.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The height of a cylinder is doubled. The radius stays.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as large.": "mixes-up-radius-and-height",
+       "It becomes 8 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The radius of a cylinder is doubled. The height stays.",
+      "a": "It becomes 4 times as large.",
+      "no": {
+       "It doubles.": "mixes-up-radius-and-height",
+       "It becomes 8 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The radius of a cylinder is halved, and its height is doubled.",
+      "a": "It is halved.",
+      "no": {
+       "It stays the same.": "mixes-up-radius-and-height",
+       "It doubles.": "mixes-up-radius-and-height"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Can A: radius 5 cm, height 8 cm. Can B: radius 4 cm, height 12 cm.",
+      "a": "A, 200π to 192π",
+      "no": {
+       "B, 48π to 40π": "forgets-to-square",
+       "Both hold the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cylinder has a volume of 90π cubic cm and a radius of 3 cm.",
+      "a": "10 cm",
+      "no": {
+       "30 cm": "forgets-to-square",
+       "15 cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A cylinder has a volume of 100π cubic cm and a height of 4 cm.",
+      "a": "5 cm",
+      "no": {
+       "25 cm": "gives-the-square-not-the-side",
+       "12.5 cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A round pool: radius 2 m, water 1 m deep",
+      "a": "12.6 cubic m",
+      "no": {
+       "6.3 cubic m": "forgets-to-square",
+       "50.3 cubic m": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 liter is 1,000 cubic cm. A pot has a radius of 10 cm and is 15 cm high.",
+      "a": "4.7 liters",
+      "no": {
+       "0.5 liters": "forgets-to-square",
+       "47 liters": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A pipe 10 cm long has an outer radius of 3 cm and an inner radius of 2 cm.",
+      "a": "50π cubic cm",
+      "no": {
+       "10π cubic cm": "forgets-to-square",
+       "90π cubic cm": "gives-the-whole-pipe"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cube has an edge of 10 cm. The largest cylinder that fits in it stands upright.",
+      "a": "250π cubic cm",
+      "no": {
+       "1,000π cubic cm": "takes-the-diameter-for-the-radius",
+       "100π cubic cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A swimming pool is a prism. From the side it is a trapezoid of 30 square m. It is 8 m wide.",
+      "a": "240 cubic m",
+      "no": {
+       "120 cubic m": "halves-without-reason",
+       "38 cubic m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A stone sinks in a round glass with a radius of 4 cm. The water rises 1.5 cm.",
+      "a": "24π cubic cm",
+      "no": {
+       "6π cubic cm": "forgets-to-square",
+       "12π cubic cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sheet of 20 cm by 30 cm is rolled into a tube, without overlap.",
+      "a": "the short wide one, 20 cm high",
+      "no": {
+       "the tall thin one, 30 cm high": "mixes-up-radius-and-height",
+       "neither, the sheet is the same": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want a can that holds twice as much. Its radius must stay.",
+      "a": "make it twice as high",
+      "no": {
+       "make it four times as high": "mixes-up-radius-and-height",
+       "make the label twice as thick": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The formula πr²h",
+      "a": "πr²",
+      "no": {
+       "πr": "forgets-to-square",
+       "2πr": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone writes πrh for the volume of a can. All lengths are in cm.",
+      "a": "It gives square cm.",
+      "no": {
+       "It has no number in it.": "may-be-guessing",
+       "It gives fourth powers.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A box is 6 by 4 by 10. A leaning prism has the same 6 by 4 base and is 10 high too.",
+      "a": "Both are 240.",
+      "no": {
+       "The box has more.": "may-be-guessing",
+       "The leaning one has more.": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A log is 50 cm long and 20 cm thick. It is cut lengthwise through the middle.",
+      "a": "2,500π cubic cm",
+      "no": {
+       "5,000π cubic cm": "forgets-to-halve",
+       "10,000π cubic cm": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: d = 6, h = 5\nLine 2: r = 3\nLine 3: V = π × 3 × 5\nLine 4: V = 15π",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: r = 2, h = 6\nLine 2: r² = 4\nLine 3: V = 4π × 6 = 24π\nLine 4: the can holds 24π square cm",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: base 30, slanted edge 13, height 12\nLine 2: V = B × h\nLine 3: V = 30 × 13 = 390",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cylinder with radius r and height h, and a box with the same height. The box has the base r by 3r.",
+      "a": "the cylinder, π is over 3",
+      "no": {
+       "the box, it has four corners": "goes-by-the-look",
+       "neither, both are equal": "takes-a-close-value-for-exact"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want to know how much paper covers a can, and how much soup fills it.",
+      "a": "square cm and cubic cm",
+      "no": {
+       "cubic cm and square cm": "mixes-up-volume-and-surface",
+       "cm and square cm": "uses-the-wrong-unit"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two cylinders have the same volume. One is 4 times as high as the other.",
+      "a": "The high one has half the radius.",
+      "no": {
+       "The high one has a quarter of it.": "mixes-up-radius-and-height",
+       "Both have the same radius.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sheet-two-tubes",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "14",
+      "b": "21",
+      "v": "490",
+      "w": "330",
+      "q": "1.5"
+     },
+     {
+      "a": "10",
+      "b": "20",
+      "v": "320",
+      "w": "160",
+      "q": "2"
+     },
+     {
+      "a": "16",
+      "b": "20",
+      "v": "510",
+      "w": "410",
+      "q": "1.25"
+     },
+     {
+      "a": "10",
+      "b": "25",
+      "v": "500",
+      "w": "200",
+      "q": "2.5"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a ruler, a pencil, tape, a tray, dry rice or small dry beans",
+   "setup": "cut two equal sheets, {a} cm by {b} cm; roll one the long way and one the short way, edge to edge without overlap, and tape them; stand both on the tray",
+   "ask": "both tubes have the same side area; bet: does one hold more? | put the thin tube inside the wide one and fill the thin one with rice; lift the thin tube out slowly: is the wide one full? | work out each volume: the way around is 2πr, so r = way around ÷ (2 × 3.14) (the wide one holds about {v}, the thin one about {w} cubic cm) | divide the larger volume by the smaller: compare it with {b} ÷ {a} = {q} | explain with πr²h why the wide tube wins",
+   "watch": [
+    {
+     "see": "the rice from the thin tube fills the wide tube only in part:",
+     "means": "the wide tube holds more, although the paper is the same",
+     "next": "work out both volumes"
+    },
+    {
+     "see": "the numbers differ a little from the ones given:",
+     "means": "the overlap of the paper and rounding change them",
+     "next": "measure the way around the finished tube"
+    },
+    {
+     "see": "somebody says that both must hold the same:",
+     "means": "the side areas are equal, not the volumes",
+     "next": "what does each formula count?"
+    },
+    {
+     "see": "the two volumes compare like the two edges of the sheet:",
+     "means": "the drawing of the formula is right: V = (way around)² × height ÷ (4π)",
+     "next": "try to show it with letters"
+    }
+   ],
+   "safety": "dry rice and beans are not for small children or pets: keep them on the tray and sweep up"
+  }
+ ],
+ "left_out": {
+  "prisms on other bases and leaning solids with fresh numbers": "solid has boxes, triangle prisms and upright cylinders only",
+  "layers of cubes": "volume-of-prisms"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Prism_(geometry)"
+ ],
+ "lines": {
+  "vol.i1": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i1.why": "Base × height: 20 × 7.",
+  "vol.i2": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i2.why": "The base is 9π, and 9π × 5 = 45π.",
+  "vol.i3": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i3.why": "The radius is 4, the base 16π, and 16π × 10 = 160π.",
+  "vol.i4": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i4.why": "The shape of the base does not matter: 50 × 12.",
+  "vol.i5": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i5.why": "The height straight up counts: 24 × 10.",
+  "vol.i6": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i6.why": "The same coins are in it, and it is as high as before.",
+  "vol.i7": "What follows? Tap one. Then tap the check mark.",
+  "vol.i7.why": "This is Cavalieri’s principle. The shapes of the slices may differ.",
+  "vol.i8": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i8.why": "Twice as many layers of the same size.",
+  "vol.i9": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i9.why": "The base πr² grows by 2 × 2.",
+  "vol.i10": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i10.why": "A quarter of the base times twice the height is one half.",
+  "vol.i11": "Which holds more? Tap one. Then tap the check mark.",
+  "vol.i11.why": "25π × 8 = 200π, and 16π × 12 = 192π.",
+  "vol.i12": "How high is it? Tap one. Then tap the check mark.",
+  "vol.i12.why": "90π ÷ 9π = 10.",
+  "vol.i13": "How long is its radius? Tap one. Then tap the check mark.",
+  "vol.i13.why": "r² = 100 ÷ 4 = 25, so r = 5.",
+  "vol.i14": "About how much water is in it? Tap one. Then tap the check mark.",
+  "vol.i14.why": "π × 4 × 1 is 4π, about 12.6.",
+  "vol.i15": "About how much does it hold? Tap one. Then tap the check mark.",
+  "vol.i15.why": "π × 100 × 15 is 1,500π, about 4,710 cubic cm.",
+  "vol.i16": "How much material is in it, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i16.why": "90π − 40π = 50π. Subtract the hole from the full cylinder.",
+  "vol.i17": "What is the volume of the cylinder, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i17.why": "The radius is 5, the height 10: 25π × 10.",
+  "vol.i18": "How much water fills it? Tap one. Then tap the check mark.",
+  "vol.i18.why": "The trapezoid is the base, and the width is the height of the prism: 30 × 8.",
+  "vol.i19": "What is the volume of the stone, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i19.why": "The water rises by a cylinder: 16π × 1.5.",
+  "vol.i20": "Which tube holds more? Tap one. Then tap the check mark.",
+  "vol.i20.why": "About 1,430 to 955 cubic cm. The radius counts twice, the height once.",
+  "vol.i21": "What do you change? Tap one. Then tap the check mark.",
+  "vol.i21.why": "With the same base the volume grows like the height.",
+  "vol.i22": "Which part is the area of the base? Tap one. Then tap the check mark.",
+  "vol.i22.why": "The base is a circle, and its area is πr².",
+  "vol.i23": "How can you see that it must be wrong? Tap one. Then tap the check mark.",
+  "vol.i23.why": "Only two lengths are multiplied, r and h. A volume needs three.",
+  "vol.i24": "How do the volumes compare? Tap one. Then tap the check mark.",
+  "vol.i24.why": "Equal slices at every level: 24 × 10.",
+  "vol.i25": "What is the volume of one half, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i25.why": "The full log: 100π × 50 = 5,000π. Half of it is 2,500π.",
+  "vol.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i26.why": "The radius must be squared: π × 9 × 5 = 45π.",
+  "vol.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i27.why": "The number is right, but a volume has cubic cm.",
+  "vol.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i28.why": "The height is 12, so V = 360.",
+  "vol.i29": "Which is a little larger? Tap one. Then tap the check mark.",
+  "vol.i29.why": "πr²h and 3r²h differ only in the first factor: 3.14 and 3.",
+  "vol.i30": "Which two units fit? Tap one. Then tap the check mark.",
+  "vol.i30.why": "Covering is a surface, filling is a volume.",
+  "vol.i31": "How do the radii compare? Tap one. Then tap the check mark.",
+  "vol.i31.why": "4 × h needs a quarter of the base, and that is half the radius."
+ }
+}

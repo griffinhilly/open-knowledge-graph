@@ -1,0 +1,195 @@
+{
+ "title": "Trying, testing, improving",
+ "intro": "You are learning how to improve a design in rounds. You read test results, change one thing at a time and decide when to stop.",
+ "errors": {
+  "two-changes": {
+   "means": "You may be giving the credit to one change when two were made.",
+   "next": "Ask what else was different."
+  },
+  "picks-the-best-try": {
+   "means": "You may be going by the single best try.",
+   "next": "Find the middle one of all the tries."
+  },
+  "reads-the-wrong-end": {
+   "means": "Larger and smaller may be swapped as the better result.",
+   "next": "Ask first what counts as good: time, distance or weight."
+  },
+  "never-stops": {
+   "means": "You may be going on although the goal is met.",
+   "next": "Read again what was asked for."
+  },
+  "stops-too-soon": {
+   "means": "You may be stopping although the goal is not met or nothing was tested.",
+   "next": "Compare the result with the goal and see how much is missing."
+  },
+  "goes-on-past-the-top": {
+   "means": "You may be pushing the same change although the results got worse.",
+   "next": "Find where the row of results turned."
+  },
+  "tell-as-y": {
+   "means": "A test with a clear result can seem to prove any sentence about it.",
+   "next": "Count the changes and the tries."
+  },
+  "tell-as-n": {
+   "means": "A careful sentence can look doubtful because the test was small.",
+   "next": "Ask which part of the sentence was not measured."
+  }
+ },
+ "tasks": {
+  "next-round": {
+   "title": "The next round",
+   "about": "This checks that you can read test results and choose the next step."
+  },
+  "does-the-test-allow-it": {
+   "title": "Does the test allow it?",
+   "about": "This checks that you can tell whether a conclusion follows from a test."
+  },
+  "three-rounds": {
+   "title": "Three rounds",
+   "materials": "paper, scissors, tape, a paper clip, a ruler or tape measure, and {t}",
+   "setup": "Your goal is {g}.\nWrite it at the top.\nBelow it draw a table: round, what I changed, try 1, try 2, try 3, middle one.",
+   "say": "1. Build version 1 in five minutes. It may be rough.\n2. Test it three times from the same spot and write down all three.\n3. Change one thing, for example {c}. Write down what you expect.\n4. Test again, and then do a third round.\n5. Say in two sentences what helped and how you know.\n6. Would a fourth round be worth it?",
+   "watch": [
+    {
+     "see": "If you change three things because you have so many ideas:",
+     "means": "Then you will not know which one helped.",
+     "next": "Write them all down and take one."
+    },
+    {
+     "see": "If you write down only the best try:",
+     "means": "The other tries tell how steady it is.",
+     "next": "Take the middle one of three."
+    },
+    {
+     "see": "If version 2 is worse:",
+     "means": "That is an answer as well.",
+     "next": "Go back to version 1 and change something else."
+    }
+   ],
+   "safety": "Throw things away from faces and eyes. Stand on the floor, not on chairs or stairs. Keep marbles away from small children."
+  },
+  "mend-the-try-again-claim": {
+   "title": "Mend the poster",
+   "materials": "paper and pencil",
+   "setup": "A poster says:\n“{x}”",
+   "say": "1. When would this be good advice, and when bad?\n2. Find a case that speaks against it. Then compare:\n{e}\n3. Write the poster again in ten words or fewer.\n4. What would you write below it in small letters?",
+   "watch": [
+    {
+     "see": "If you find the poster nice and leave it:",
+     "means": "Nice words can cost a year.",
+     "next": "Think of a team with no money left."
+    },
+    {
+     "see": "If you turn it into its opposite:",
+     "means": "“Always give up” helps no one.",
+     "next": "Say when."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "stop when the goal is met or the way leads nowhere; then try another way": "Stop when the goal is met or the way leads nowhere; then try another way.",
+    "only if each round answers a question and changes something": "Only if each round answers a question and changes something.",
+    "fail early and cheaply, and write down what you learned": "Fail early and cheaply, and write down what you learned.",
+    "then you learn nothing about the single parts": "Then you learn nothing about the single parts.",
+    "early tests with rough models find the big mistakes while they are cheap": "Early tests with rough models find the big mistakes while they are cheap.",
+    "they tested over a hundred small wings in 1901 and built on the numbers": "They tested over a hundred small wings in 1901 and built on the numbers.",
+    "they plan for several rounds": "They plan for several rounds."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i1.why": "It still gets better.",
+  "num.i2": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i2.why": "After 2 it gets worse.",
+  "num.i3": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i3.why": "All three tries are over 8.",
+  "num.i4": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i4.why": "One good throw is no proof.",
+  "num.i5": "What do you know? Tap one. Then tap the check mark.",
+  "num.i5.why": "You would have to test each change by itself.",
+  "num.i6": "Where is the best angle, roughly? Tap one. Then tap the check mark.",
+  "num.i6.why": "The row turns after 30.",
+  "num.i7": "Where would you try next, if at all? Tap one. Then tap the check mark.",
+  "num.i7.why": "The top lies there; the gain will be tiny.",
+  "num.i8": "What do the steps look like? Tap one. Then tap the check mark.",
+  "num.i8.why": "The big gains come early.",
+  "num.i9": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i9.why": "Small steps will not bring 40 more coins.",
+  "num.i10": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i10.why": "Version 3 already met it.",
+  "num.i11": "Which one would you build on? Tap one. Then tap the check mark.",
+  "num.i11.why": "A holds 6 each time.",
+  "num.i12": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i12.why": "All three lie inside.",
+  "num.i13": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i13.why": "Steady but off: one change will move all runs.",
+  "num.i14": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i14.why": "It meets the goal with the least material.",
+  "num.i15": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i15.why": "The goal is not met.",
+  "num.i16": "Which version was the fastest? Tap one. Then tap the check mark.",
+  "num.i16.why": "The smallest time is the fastest.",
+  "num.i17": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i17.why": "Keep the best one as a base.",
+  "num.i18": "What is wrong with the plan? Tap one. Then tap the check mark.",
+  "num.i18.why": "Keep one shape.",
+  "num.i19": "What did they do next? Tap one. Then tap the check mark.",
+  "num.i19.why": "Small tests are quick and cheap.",
+  "num.i20": "What do they learn? Tap one. Then tap the check mark.",
+  "num.i20.why": "Only the length differs.",
+  "num.i21": "Who knows more about the problem? Tap one. Then tap the check mark.",
+  "num.i21.why": "Team B has six answers, against one for team A.",
+  "num.i22": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i22.why": "0.1 m is lost in the spread.",
+  "num.i23": "When should most rounds happen? Tap one. Then tap the check mark.",
+  "num.i23.why": "Early changes are cheap.",
+  "num.i24": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i24.why": "The next will bring even less.",
+  "num.i25": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i25.why": "Fewer errors, but ten tries are few.",
+  "num.i26": "What do you know? Tap one. Then tap the check mark.",
+  "num.i26.why": "Undo one of them and look.",
+  "num.i27": "What is still open? Tap one. Then tap the check mark.",
+  "num.i27.why": "Test it as it will be used.",
+  "num.i28": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i28.why": "Rounds are a means.",
+  "num.i29": "What is the best next step? Tap one. Then tap the check mark.",
+  "num.i29.why": "Both parts of the goal count.",
+  "num.i30": "What is lost? Tap one. Then tap the check mark.",
+  "num.i30.why": "Without notes you cannot build on what you did.",
+  "tell": "Does the test allow this conclusion? Tap one. Then tap the check mark.",
+  "tell.y": "One thing was changed, it was measured, and the claim goes no further.",
+  "tell.n": "Too much changed, too few tries, or it says more than was seen.",
+  "tell.r1": "One thing changed, there were many tries and the results do not overlap.",
+  "tell.r2": "One thing changed, and the result repeated.",
+  "tell.r3": "The sentence says just what was seen.",
+  "tell.r4": "The limit found lies below the goal.",
+  "tell.r5": "The version was compared with the goal.",
+  "tell.r6": "The sentence says no more than is known.",
+  "tell.r7": "The tower was the same and only the wind differed.",
+  "tell.r8": "Many people tried one change.",
+  "tell.r9": "The results turn around there.",
+  "tell.r10": "Finding no difference is a result too.",
+  "tell.r11": "The sentence goes by most of the tries.",
+  "tell.r12": "It is honest about what is not known.",
+  "tell.r13": "The claim stays within the test.",
+  "tell.r14": "It follows the row of results and says “probably”.",
+  "tell.r15": "A model has limits, and the sentence says so.",
+  "tell.r16": "There was only one try that far.",
+  "tell.r17": "Three things changed at once.",
+  "tell.r18": "Liking something is no measure.",
+  "tell.r19": "The claim reaches far beyond the test.",
+  "tell.r20": "Another thrower is a second change.",
+  "tell.r21": "The round showed what does not work.",
+  "tell.r22": "Being newer is no measure.",
+  "tell.r23": "The sea has other waves than a bathtub.",
+  "tell.r24": "The two are too close for one throw each.",
+  "tell.r25": "These are only people who know it.",
+  "tell.r26": "Only what was tested is known.",
+  "tell.r27": "The wheels changed too.",
+  "tell.r28": "The number of rounds proves nothing.",
+  "tell.r29": "The results can turn around at a steeper angle.",
+  "tell.r30": "Perhaps only this version is bad."
+ }
+}

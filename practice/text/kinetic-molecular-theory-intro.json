@@ -1,0 +1,233 @@
+{
+ "title": "Particles in motion",
+ "intro": "You are learning that all stuff is made of moving particles. That explains solids, liquids, gases and temperature. The school name is kinetic molecular theory.",
+ "errors": {
+  "particles-like-the-stuff": {
+   "means": "You may have given one particle a trait of the whole stuff, such as wet or swollen.",
+   "next": "Ask what a single particle can do: move, bump and pull."
+  },
+  "motion-stops": {
+   "means": "You may have let the motion stop.",
+   "next": "Ask whether the temperature is above −273 °C (−459 °F)."
+  },
+  "forgets-the-average": {
+   "means": "You may have made all the particles equal.",
+   "next": "Remember that some are slow and some are fast, so only the average is fixed."
+  },
+  "air-in-the-gaps": {
+   "means": "You may have filled the gaps between particles with something.",
+   "next": "Ask what that filling would be made of."
+  },
+  "wrong-cause": {
+   "means": "You may have named something that is not the cause.",
+   "next": "Ask what changed: speed, distance or pull."
+  },
+  "tell-as-a": {
+   "means": "You may have chosen “all three” because the sentence sounds basic.",
+   "next": "Test it on a stone and see whether it still holds."
+  },
+  "tell-as-g": {
+   "means": "You may have chosen “only gases” because it is easiest to see in a gas.",
+   "next": "Test the sentence on water in a glass."
+  },
+  "tell-as-n": {
+   "means": "You may have chosen “none” because the sentence sounds unusual.",
+   "next": "Test it on a solid, a liquid and a gas."
+  }
+ },
+ "tasks": {
+  "explain-by-motion": {
+   "title": "Explain it by motion",
+   "about": "This checks that you can explain things by the way particles move."
+  },
+  "all-gas-or-never": {
+   "title": "All, gas or never?",
+   "about": "This checks that you can tell which statements hold for which stuff."
+  },
+  "share-the-energy": {
+   "title": "Share the energy",
+   "materials": "paper, a pencil, a die and 20 counters such as buttons or paper bits",
+   "setup": "Number 6 boxes on paper. This is a model. The boxes are 6 particles, and the counters are energy. Start with {s}.",
+   "say": "1. Roll twice. Move one counter from the first box rolled to the second. Skip if the first is empty.\n2. Do this 60 times, and draw the boxes after 20, 40 and 60.\n3. Work out the average each time.\n4. Compare: {r}.\n5. Which part stands for temperature, and what would be “warming”?",
+   "watch": [
+    {
+     "see": "If you expect all boxes to end up equal:",
+     "means": "They never stay equal.",
+     "next": "Count how many boxes hold exactly the average."
+    },
+    {
+     "see": "When one box is empty for a long time:",
+     "means": "That is chance.",
+     "next": "Go on, since any box can fill again."
+    },
+    {
+     "see": "If you add a counter by mistake:",
+     "means": "Then you have warmed the boxes.",
+     "next": "Count all counters and take one out."
+    }
+   ],
+   "safety": "Small counters are a choking risk for a child under 3 or one who mouths things, so keep them away. Paper bits will do.",
+   "values": {
+    "3 counters in each box": "3 counters in each box",
+    "the average stays 3, but soon some boxes have 0 and some 6 or more": "the average stays 3, but soon some boxes may have 0 and some 6 or more",
+    "all 18 counters in box 1": "all 18 counters in box 1",
+    "they spread; the average is 3 from the start to the end": "the counters spread, and the average is 3 from start to end",
+    "1 counter in each box": "1 counter in each box",
+    "the average is 1; several boxes are empty at any time": "the average is 1, and often several boxes are empty",
+    "6 counters in each of the first three boxes": "6 counters in each of the first three boxes",
+    "like a hot block touching a cold one: both sides drift toward 3 on average": "it is like a hot block touching a cold one, and both sides drift toward 3 on average",
+    "2 counters in each box; after 30 rounds put 1 more into each": "2 counters in each box. After 30 moves, put 1 more into each",
+    "the average climbs from 2 to 3: that is warming": "the average climbs from 2 to 3, and that is warming"
+   }
+  },
+  "mend-the-particle-sentence": {
+   "title": "Mend the sentence",
+   "materials": "paper and a pencil",
+   "setup": "A schoolbook of 1900 might have said this. The line is made up:\n“{x}”",
+   "say": "1. What is right about it?\n2. Which word gives a particle a trait of the whole stuff, or stops the motion?\n3. Compare: {e}.\n4. Draw it before and after with six circles.",
+   "watch": [
+    {
+     "see": "If your circles are larger after heating:",
+     "means": "That is the very mistake.",
+     "next": "Draw the same circles with longer arrows and wider gaps."
+    },
+    {
+     "see": "When you leave out the slow ones:",
+     "means": "Not all particles are equally fast.",
+     "next": "Give a few circles short arrows, in three lengths."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "When iron is heated, its atoms grow.": "When iron is heated, its atoms grow.",
+    "they keep their size, shake more and stay farther apart": "atoms keep their size, shake more and stay farther apart",
+    "In a frozen lake the molecules stand still.": "In a frozen lake the molecules stand still.",
+    "they shake in place": "the molecules shake in place",
+    "Hot particles rise, cold particles sink.": "Hot particles rise, cold particles sink.",
+    "warm air is less dense and rises as a whole; single molecules fly in all directions": "warm air is less dense and rises as a whole, while single molecules fly in all directions",
+    "A gas is pressed together by squeezing its molecules flat.": "A gas is pressed together by squeezing its molecules flat.",
+    "the gaps get smaller": "the gaps get smaller",
+    "Water molecules are liquid.": "Water molecules are liquid.",
+    "liquid means that many of them slide past each other; one alone is neither": "liquid means that many of them slide past each other, and one alone is neither liquid nor solid",
+    "In warm air all molecules are fast.": "In warm air all molecules are fast.",
+    "on average they are faster; some are slow at any moment": "on average they are faster, but some are slow at any moment"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What moves it about? Tap one. Then tap the check mark.",
+  "num.i1.why": "Water molecules never rest, and they bump the ink about.",
+  "num.i2": "Why? Tap one. Then tap the check mark.",
+  "num.i2.why": "In warmer water the molecules move faster on average.",
+  "num.i3": "What carries it? Tap one. Then tap the check mark.",
+  "num.i3.why": "Molecules fly and bump, and the air molecules push them in zigzags.",
+  "num.i4": "Why does a smell still take minutes to cross a room? Tap one. Then tap the check mark.",
+  "num.i4.why": "They bump and turn all the time, so their path is a long zigzag.",
+  "num.i5": "Choose the best answer. Tap one. Then tap the check mark.",
+  "num.i5.why": "The gaps between the molecules are empty space.",
+  "num.i6": "What changed? Tap one. Then tap the check mark.",
+  "num.i6.why": "The atoms are the same, but their places are a little farther apart.",
+  "num.i7": "Do its molecules move? Tap one. Then tap the check mark.",
+  "num.i7.why": "In a solid the molecules shake in place, so solid does not mean still.",
+  "num.i8": "Choose the best answer. Tap one. Then tap the check mark.",
+  "num.i8.why": "At −273 °C, absolute zero, the motion is as small as it can be.",
+  "num.i9": "What is true of the molecules? Tap one. Then tap the check mark.",
+  "num.i9.why": "Only the average is higher, since the speeds in both cups overlap.",
+  "num.i10": "How can that be? Tap one. Then tap the check mark.",
+  "num.i10.why": "At any time a few molecules are fast enough to break away.",
+  "num.i11": "What happens to the rest? Tap one. Then tap the check mark.",
+  "num.i11.why": "The slower molecules stay behind, so the average falls.",
+  "num.i12": "Which particles are faster on average? Tap one. Then tap the check mark.",
+  "num.i12.why": "The average energy is the same, so the lighter particles move faster.",
+  "num.i13": "Why? Tap one. Then tap the check mark.",
+  "num.i13.why": "In a liquid the molecules already touch, while a gas is mostly empty space.",
+  "num.i14": "Why? Tap one. Then tap the check mark.",
+  "num.i14.why": "The molecules stay close together but are free to slide.",
+  "num.i15": "Why? Tap one. Then tap the check mark.",
+  "num.i15.why": "Hardly any pull holds them, so they fly until they hit a wall.",
+  "num.i16": "Have the molecules slowed down? Tap one. Then tap the check mark.",
+  "num.i16.why": "On average nothing is lost in the bumps at the same temperature.",
+  "num.i17": "What passes on the energy? Tap one. Then tap the check mark.",
+  "num.i17.why": "In the bumps the faster particles lose energy and the slower ones gain it.",
+  "num.i18": "What flows, on the whole? Tap one. Then tap the check mark.",
+  "num.i18.why": "Both have the same average energy of motion, so nothing flows on the whole.",
+  "num.i19": "Which one gives off more energy as it cools to 20 °C (68 °F)? Tap one. Then tap the check mark.",
+  "num.i19.why": "The tub holds far more molecules, although its temperature is lower.",
+  "num.i20": "What happens to its molecules? Tap one. Then tap the check mark.",
+  "num.i20.why": "The molecules shake loose, while a single molecule cannot melt.",
+  "num.i21": "What does that show? Tap one. Then tap the check mark.",
+  "num.i21.why": "Unseen water molecules bump the specks, as Robert Brown saw them jitter in 1827.",
+  "num.i22": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i22.why": "Molecules stay the same size in ice and in steam.",
+  "num.i23": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i23.why": "Only the average is fixed, so the speeds differ.",
+  "num.i24": "What is the same in all three? Tap one. Then tap the check mark.",
+  "num.i24.why": "Ice, water and vapor are all made of H₂O molecules.",
+  "num.i25": "Do its molecules fly? Tap one. Then tap the check mark.",
+  "num.i25.why": "That temperature is far above −273 °C, so the molecules still fly fast.",
+  "num.i26": "Why does it get everywhere? Tap one. Then tap the check mark.",
+  "num.i26.why": "The molecules never rest, and their bumps carry the sugar about.",
+  "num.i27": "What happens to the temperature? Tap one. Then tap the check mark.",
+  "num.i27.why": "The average energy of motion was equal before, so it stays the same.",
+  "num.i28": "Which pair breaks this rule? Tap one. Then tap the check mark.",
+  "num.i28.why": "The spark is hotter, but the bath holds more energy.",
+  "num.i29": "What became smaller? Tap one. Then tap the check mark.",
+  "num.i29.why": "The same molecules are in less space, so the gaps are smaller.",
+  "num.i30": "What does it show about the rule “solids are always packed closest”? Tap one. Then tap the check mark.",
+  "num.i30.why": "The order of the molecules in ice leaves wide gaps.",
+  "tell.r1": "The particles of all stuff move, and in a stone they shake in place.",
+  "tell.r2": "This is what temperature means, for all stuff.",
+  "tell.r3": "In all stuff only the average is fixed, so some are slower.",
+  "tell.r4": "In all stuff the gaps change with warming, not the particles.",
+  "tell.r5": "In all stuff the gaps are empty, whether wide or narrow.",
+  "tell.r6": "Absolute zero is the lowest limit for all stuff.",
+  "tell.r7": "All particles pull on close neighbors, though in gases it hardly shows.",
+  "tell.r8": "All particles have mass, those of air too.",
+  "tell.r9": "Particles of all stuff pass energy on, as a spoon gets warm in soup.",
+  "tell.r10": "Particles of all stuff are tiny, so a speck holds a huge number.",
+  "tell.r11": "Equal temperature means equal average energy of motion, for all stuff.",
+  "tell.r12": "Only in a gas does nothing hold the particles together.",
+  "tell.r13": "Only a gas has gaps wide enough to be pressed so far.",
+  "tell.r14": "Only in a gas are the particles free to fly straight on.",
+  "tell.r15": "Only in a gas are the particles far apart, so nearly all the room is gap.",
+  "tell.r16": "Only a gas takes both its shape and its volume from the vessel.",
+  "tell.r17": "Only in a gas are the particles far apart at room temperature and ordinary pressure.",
+  "tell.r18": "Only gases are this light for their size, air for example.",
+  "tell.r19": "Only a gas mixes freely with the air above an open jar.",
+  "tell.r20": "Only a gas spreads to fill any room.",
+  "tell.r21": "Only in a gas are the particles far apart between bumps.",
+  "tell.r22": "Only gases always mix fully, since their particles are far apart and fly about.",
+  "tell.r23": "Warmed particles move more, but they do not swell.",
+  "tell.r24": "Particles never rest, even when the stuff looks still.",
+  "tell.r25": "Temperature is an average of many particles, so one has none.",
+  "tell.r26": "Wet is a trait of the stuff, not of one molecule.",
+  "tell.r27": "Some particles are slow and some are fast.",
+  "tell.r28": "Air is made of particles itself, so it cannot fill the gaps.",
+  "tell.r29": "Nothing uses up their motion by itself.",
+  "tell.r30": "On melting, particles only let go of their places.",
+  "tell.r31": "In a closed vessel the same particles stay, so the mass stays.",
+  "tell.r32": "The limit is −273 °C (−459 °F).",
+  "tell.r33": "Color comes from many particles together and from light.",
+  "tell": "For which stuff is this true? Tap one. Then tap the check mark.",
+  "tell.a": "It holds for the particles of all stuff.",
+  "tell.g": "The particles are far apart and free to fly.",
+  "tell.n": "It gives a particle something it does not have, or breaks a rule."
+ },
+ "words": {
+  "Ice at −20 °C lies in a freezer.": "Ice at −20 °C (−4 °F) lies in a freezer.",
+  "−273 °C": "−273 °C (−459 °F)",
+  "0 °C": "0 °C (32 °F)",
+  "−100 °C": "−100 °C (−148 °F)",
+  "Two cups of water, one at 20 °C, one at 60 °C": "Two cups of water, one at 20 °C (68 °F), one at 60 °C (140 °F)",
+  "On average those at 60 °C are faster.": "On average those at 60 °C (140 °F) are faster.",
+  "Each one at 60 °C is faster.": "Each one at 60 °C (140 °F) is faster.",
+  "Those at 60 °C are hot balls.": "Those at 60 °C (140 °F) are hot balls.",
+  "A puddle dries at 15 °C, far below boiling.": "A puddle dries at 15 °C (59 °F), far below boiling.",
+  "Two blocks at 20 °C touch each other for an hour.": "Two blocks at 20 °C (68 °F) touch each other for an hour.",
+  "A bathtub at 35 °C and a cup of tea at 70 °C": "A bathtub at 35 °C (95 °F) and a cup of tea at 70 °C (158 °F)",
+  "two equal cups of water at 20 °C": "two equal cups of water at 20 °C (68 °F)",
+  "Air at −50 °C high above the ground": "Air at −50 °C (−58 °F) high above the ground",
+  "At −273 °C it could not get any colder.": "At −273 °C (−459 °F) it could not get any colder.",
+  "It can be cooled to −400 °C.": "It can be cooled to −400 °C (−688 °F)."
+ }
+}

@@ -18,16 +18,24 @@ status: validated
 # Pascal's Principle
 
 ## Core Idea
-Pascal's Principle states that pressure applied to an enclosed fluid is transmitted equally and undiminished in all directions throughout the fluid. This is the basis of hydraulic systems: a small force applied to a small piston creates pressure that acts on a larger piston, producing a much larger force. The trade-off is that the small piston must move a greater distance to compensate, so no extra energy is created.
+Press on a liquid that is closed in, and the added pressure appears everywhere in it, in full. On a larger piston the same pressure gives a larger force. The price is that the larger piston moves a shorter way, so no energy is gained. This is Pascal’s principle, and machines that use it are called hydraulic.
 
 ## How It's Best Learned
-Use two connected syringes of different sizes filled with water. Push the small syringe and observe the large one push out with more force but less distance. Discuss how car brakes, hydraulic lifts, and construction equipment use this principle. Calculate the force multiplication for different piston size ratios.
+1. Press gently on a closed, double zip bag full of cold water. It swells everywhere else.
+2. Lay a light book on it and press one end. The book rises a little, and your thumb goes much farther.
+3. For sums make two columns, small and large piston, and three rows: pressure, force and way.
+4. The pressure row is equal on both sides. Force = pressure × area.
+5. For the way: area × way is equal on both sides.
+6. Stuck? Find the newtons on one square centimeter first.
+
+Wipe up spills. No bag goes near a face.
 
 ## Common Misconceptions
-- Hydraulic systems create extra force from nothing. (They multiply force at the expense of distance. The work input equals the work output — no energy is created.)
-- Pressure in a fluid only acts downward. (Pascal's Principle says pressure is transmitted equally in ALL directions — up, down, sideways.)
-- Only liquids follow Pascal's Principle. (Gases also transmit pressure, but liquids are preferred in hydraulic systems because they are nearly incompressible.)
-- A larger piston always means more pressure. (The larger piston produces more force but the same pressure. Pressure is equal throughout the fluid — force is what changes with area.)
+- “The force is passed on.” The pressure is passed on. The force depends on the area.
+- “It makes force from nothing.” The gain is paid for with way: ten times the force, a tenth of the rise.
+- “The large piston has more pressure.” It has the same added pressure, on more area.
+- “Pressure goes only downward.” It acts on every wall, up, down and sideways.
+- “Air would do just as well.” Air is squeezed first, so the push arrives late and soft.
 
 ## Questions
 
@@ -50,12 +58,29 @@ Use two connected syringes of different sizes filled with water. Push the small 
 ```
 
 ## Explainer
-In 1653, the French scientist Blaise Pascal discovered something remarkable about fluids in enclosed containers: **pressure applied to a confined fluid is transmitted equally in every direction**. This simple idea, known as **Pascal's Principle**, is the foundation of all hydraulic technology — from car brakes to construction cranes.
+How can a small pump raise a car? Not by magic, but with a closed liquid.
 
-Here is how it works. Imagine a U-shaped tube filled with water, with a small piston on one side and a large piston on the other. When you push down on the small piston, you create pressure in the fluid (P = F/A). Pascal's Principle tells us this pressure is transmitted through the fluid and acts on the large piston. Since the large piston has a bigger area, and force equals pressure times area (F = P × A), the large piston experiences a larger force.
+Squeeze a full tube of toothpaste at the end, and it comes out at the front. The pressure goes everywhere.
 
-The **force multiplication** equals the ratio of the piston areas. If the large piston has 10 times the area of the small piston, the output force is 10 times the input force. Push with 50 N on the small side and get 500 N on the large side. This is how a mechanic using a hydraulic lift can raise a 2,000 kg car with a relatively small pump — the hydraulic fluid multiplies the force.
+**Pascal’s principle:** pressure added to a closed liquid appears in full in the whole liquid, in every direction. **Pressure** is force for each unit of area.
 
-But there is no free lunch in physics. While the force is multiplied, the distance is divided by the same ratio. To raise the large piston 1 cm, you must push the small piston down 10 cm (for a 10:1 area ratio). The work done on both sides is equal: **F₁ × d₁ = F₂ × d₂**. You gain force but lose distance, and the total energy transferred remains the same. This is analogous to how a lever works — it multiplies force at the expense of distance, obeying conservation of energy.
+A **hydraulic** lift has two pistons in one closed body of oil. A piston is a plug that slides in a tube. Both pistons feel the same added newtons on each square centimeter.
 
-Hydraulic systems use **liquids** (usually oil) rather than gases because liquids are essentially **incompressible**. When you push on a liquid, the pressure transmits almost instantly to the other end. Gases, by contrast, compress when pressured, absorbing energy and making the system mushy and slow to respond. This is why a small air bubble in brake fluid is dangerous — it introduces a compressible element into a system that needs to transmit force rigidly and immediately. Pascal's Principle is at work every time you press your car's brake pedal, operate a hydraulic jack, or watch an excavator move its massive arm with precision.
+**A worked example.** The small piston has 2 cm², and you push it with 30 N.
+
+1. Pressure: 30 ÷ 2 = 15 N/cm².
+2. The large piston has 40 cm². Force: 15 × 40 = 600 N. That is twenty times your push.
+
+**The price.** Push the small piston down 20 cm.
+
+1. It moves 20 × 2 = 40 cm³ of oil across.
+2. On 40 cm² that oil makes a rise of 40 ÷ 40 = 1 cm.
+3. Check the work: 30 × 20 = 600, and 600 × 1 = 600. It is the same on both sides, if we leave friction aside.
+
+To raise a car by a whole meter, the pump makes many strokes. Valves keep the oil from flowing back.
+
+**Car brakes** use this too. The pedal presses on oil, and every wheel gets the full added pressure.
+
+**Why oil and not air?** A liquid can hardly be squeezed. A bubble of air makes brakes soft. Only trained people work on brakes.
+
+The principle is named after Blaise Pascal, a French thinker of the 1600s.

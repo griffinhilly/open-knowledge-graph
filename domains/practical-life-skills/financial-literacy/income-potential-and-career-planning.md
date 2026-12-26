@@ -24,53 +24,71 @@ status: validated
 # Income Potential and Career Path Planning
 
 ## Core Idea
-Your lifetime earnings potential depends on education, skills, industry, experience, and career decisions. Understanding your income trajectory—the path from entry-level to peak earnings—allows you to model realistic financial futures and align spending with sustainable income levels. Strategic career decisions significantly amplify or constrain lifetime wealth accumulation.
+Pay statistics tell you what people in a job earn today. They do not tell you what you will earn. The median is the middle: half earn more, half earn less. A path also has costs, years of learning, and sometimes pay while you learn. Many people change jobs several times, so nobody has to decide everything at 13.
 
 ## Questions
 
 ```yaml
-- question: "Two workers — one a median software engineer, one a median retail associate — both perform at the 75th percentile in their industry for their entire careers. What most determines the difference in their lifetime earnings?"
+- question: "US electricians had a median pay of $63,190 a year in May 2025. What does that mean?"
   type: multiple-choice
   options:
-    - "Their relative performance within their industry (75th vs. 50th percentile)"
-    - "Their industry selection"
-    - "Their individual savings rate"
-    - "Their geographic location"
+  - "Every electrician earned $63,190"
+  - "Half of them earned more, half less"
+  - "The best of them earned $63,190"
+  - "Beginners start with $63,190 a year"
   answer: 1
-  explanation: "Industry selection is the single biggest lever on lifetime earnings — it dwarfs individual performance within the industry. A median software engineer and a median retail worker accumulate vastly different lifetime incomes regardless of how well either performs relative to their peers. The option about relative performance is tempting because we often think individual effort is the key variable, but the field you enter sets the ceiling and floor that performance operates within."
+  explanation: "The median is the middle value. The lowest tenth earned under $42,640, the highest tenth over $108,510."
 
-- question: "A professional has received 3% annual raises at their current employer for four consecutive years. They receive an outside offer for 20% more. From a lifetime earnings perspective, the most financially sound framing of this situation is:"
+- question: "Path A: $30,000 a year from now on. Path B: two years of learning for $5,000 a year, no pay, then $40,000 a year. When has B brought in as much as A?"
   type: multiple-choice
   options:
-    - "Job security at the current employer offsets the salary difference over the long run"
-    - "The 3% raises will compound significantly and close the gap within a few years"
-    - "The outside offer represents one of the most common routes to significant salary growth, which internal promotions rarely match"
-    - "The decision hinges primarily on comparing benefits packages rather than base salary"
+  - "After two years"
+  - "After three years"
+  - "After nine years"
+  - "After twenty years"
   answer: 2
-  explanation: "Research consistently shows that the largest salary jumps for most workers come from changing employers rather than from internal promotions. Employers tend to anchor raises to current salary; external offers reset the baseline. The compounding framing (option B) is attractive but misleading — 3% compounding from a lower base never catches 20% compounding from a higher one. This doesn't mean every outside offer should be accepted, but the pattern is strong enough to treat external market assessment as a sound financial practice."
+  explanation: "After nine years A has brought 270,000. B has brought seven times 40,000 less 10,000, also 270,000. With pay while learning it goes faster."
 
-- question: "A professional with exceptional individual performance in a low-wage industry will typically out-earn a mediocre performer in a high-wage industry over a full career."
+- question: "A higher wage shows that a job is worth more to other people."
   type: true-false
   answer: false
-  explanation: "Industry selection dominates individual performance in determining lifetime earnings. A top-quartile retail worker and a bottom-quartile software engineer are both constrained by their industry's wage structure. The distribution of wages within an industry is much narrower than the distribution across industries. This is why the most consequential career decisions — which field to enter — are made early and are hard to reverse, making deliberate career planning unusually high-leverage."
+  explanation: "A wage shows what is paid. Preschool teachers had a median of $38,140 in May 2025, and a town would soon notice if nobody did this work."
 
-- question: "A rough lifetime earnings model is most useful for making precise predictions about future income rather than for identifying which career decisions clearly help or hurt long-run wealth accumulation."
+- question: "If a job is expected to grow by 18 percent, its pay will rise by 18 percent too."
   type: true-false
   answer: false
-  explanation: "Precision is not the point of a lifetime earnings model. The future is too uncertain for precise prediction. The model is valuable as a decision tool: given realistic assumptions, does your current trajectory make your financial goals mathematically achievable? Which levers — income growth, savings rate, investment returns — have the most impact? The goal is to surface decisions that clearly help versus clearly hurt, not to predict exact outcomes. This distinction matters because people often reject modeling because it isn't precise, missing the real benefit."
+  explanation: "Growth here counts jobs, not dollars. Home health aide jobs are expected to grow by 18 percent, and the median pay was $35,800 in May 2025."
 
-- question: "Why do early career decisions — such as which industry to enter and which skills to develop — have disproportionately large effects on lifetime wealth compared to decisions made later in your career?"
+- question: "An ad says: “Our people earn $42,400 on average!” The five wages are $28,000, $30,000, $31,000, $33,000 and $90,000. What does the ad not tell you?"
   type: short-answer
-  answer: "Early career decisions set the baseline income from which all future earnings grow. Because both salary and savings compound over time, a higher starting trajectory produces exponentially larger differences over a 40-year career. Additionally, industry and skill choices are often hard to reverse — switching industries mid-career typically involves starting over at an entry level, sacrificing the seniority premium. The compounding of both income growth and investment returns means that a 10-year head start on a high-income trajectory dramatically outperforms a high-income trajectory started later."
-  explanation: "The key insight is that compounding works on income trajectory as well as on investment returns. A modest income advantage in your 20s, sustained and saved, generates wealth that a larger income gain in your 40s cannot fully compensate for — because there are fewer compounding years remaining. This is why the topic frames career planning as a financial decision, not just a professional preference."
+  answer: "Four of the five earn less than the average. The one high wage pulls it up. The median is $31,000."
+  explanation: "The average is worked out correctly: 212,000 divided by 5. For a picture of an ordinary wage the median is better."
 ```
 
 ## Explainer
 
-From your prerequisite work on income sources and tax classifications, you know how different types of income — wages, self-employment, capital gains — are taxed and structured. Career planning adds a time dimension: instead of asking "what do I earn now?", you ask "what will I earn across a 40-year working life, and how do early decisions shape that path?" The concept of an **income trajectory** is central here. Most careers follow a recognizable arc: entry-level wages, rapid growth in early years as skills develop, peak earnings in mid-career, and a plateau or modest growth later. The shape of that arc varies dramatically by field.
+Lena is an invented girl of 13 who likes to take radios apart. Her uncle says, “Become an electrician. They earn $108,000.” Is that right?
 
-Two variables dominate lifetime earnings: **industry selection** and **level of skill development**. Industry selection is the single biggest lever — a median software engineer and a median retail worker both working full careers will accumulate vastly different lifetime incomes regardless of their individual performance. Within an industry, moving from median to top-quartile performance through deliberate skill development typically compounds into meaningful wage differences over time. The practical implication is that career decisions made in your 20s — which field to enter, which skills to develop, which roles to pursue — have outsized long-term consequences because of how income compounds into savings and wealth.
+Look it up. These are numbers of the US Bureau of Labor Statistics for May 2025. The median was $63,190 a year. The lowest tenth earned under $42,640. The highest tenth earned over $108,510.
 
-The concept of **opportunity cost** from your economics prerequisites applies directly to career decisions. Spending two years in graduate school costs not just tuition but the foregone income you could have earned working. That opportunity cost is only worthwhile if the degree shifts your trajectory enough to recoup the gap. Similarly, staying in a stagnant role for comfort costs you the salary growth you'd have captured by moving. Studies consistently show that the largest salary jumps for most workers come from changing employers rather than internal promotions — a pattern that suggests periodic re-evaluation of your market value is a sound financial strategy.
+To find a median, line up all the people by pay. The one in the middle has the median. So the uncle has named the top, not the middle.
 
-A useful exercise is to build a rough **lifetime earnings model**: estimate starting income, expected growth rate, and working years for your likely career path, then compare it against alternative paths. This model lets you connect your career to your financial goals in concrete terms. If your goal is to retire by 60 with a certain level of assets, what income trajectory makes that mathematically achievable given realistic savings rates? If your current trajectory falls short, which levers — income growth, savings rate, investment returns — are most actionable? The point is not to predict the future precisely but to use the model to identify decisions that clearly help and decisions that clearly hurt, and to make those decisions consciously rather than by default.
+Here is one example from start to end. It compares two paths with invented numbers.
+
+Path A: work now for $30,000 a year.
+
+Path B: learn for two years on half pay, $15,000, and then earn $40,000.
+
+After two years, A has $60,000 and B has $30,000.
+
+After five years, A has $150,000. B has $30,000 plus $120,000, which is also $150,000.
+
+From then on B is ahead. If B pays $5,000 a year in fees and earns nothing while learning, it takes nine years.
+
+The numbers leave much out. They do not tell whether you like the work. Your town, your health, luck and money at home play a part. So does whether people are treated fairly.
+
+In the US, more school goes with higher median pay. In 2025 it was $966 a week with a high school diploma and $1,578 with a bachelor’s degree. That is true of large groups and no promise to one person. There are paid ways to learn as well.
+
+Americans born 1957 to 1964 had 12.9 jobs on average between 18 and 58. So you do not choose once and for all.
+
+Pay is not a grade for a person.

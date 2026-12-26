@@ -1,0 +1,899 @@
+{
+ "topic": "grice-cooperative-principle-maxims",
+ "learner": "self",
+ "understand": {
+  "q": "what do we expect of each other in a talk, and what happens when somebody does not keep to it?",
+  "four": "Grice's four expectations (maxims): enough and not too much (Quantity), true (Quality), to the point (Relation), clear (Manner)",
+  "why": "they are no rules of politeness; they are what one expects of people who want to help a talk along",
+  "three": "not keeping to one can happen secretly (it misleads), openly (it says something in a roundabout way), or announced (“I may not say”: opting out)",
+  "purpose": "what is enough depends on the purpose: “almost half past four” is right for a passerby",
+  "places": "some kinds of talk have other rules; habits differ between groups and places",
+  "twin": "grice-conversational-implicature works out what is suggested and which expectation gives it away; here the learner keeps the four, and tells three ways of breaking them apart"
+ },
+ "can": {
+  "helpful": {
+   "claim": "recognize",
+   "does": "finds the answer that keeps to all four"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "tells secret, open and announced breaks apart"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "breaks one expectation openly so that something is understood"
+  },
+  "elsewhere": {
+   "claim": "transfer",
+   "does": "tests the expectations on another kind of talk"
+  }
+ },
+ "errors": {
+  "too-little": {
+   "looks": "picks an answer that says too little",
+   "suggests": "it is true, and that seems to be enough",
+   "next": "ask: can the other person go on with it?"
+  },
+  "too-much": {
+   "looks": "picks an answer that says too much",
+   "suggests": "it holds the right answer, and the rest looks like kindness",
+   "next": "cross out what the other did not need"
+  },
+  "not-true": {
+   "looks": "picks an answer that is not true",
+   "suggests": "it sounds friendly or certain",
+   "next": "read the first lines again: what does the speaker know?"
+  },
+  "off-the-point": {
+   "looks": "picks an answer that misses the point",
+   "suggests": "it is true and sounds nice",
+   "next": "put the question before it once more"
+  },
+  "hard-to-follow": {
+   "looks": "picks an answer that is hard to follow",
+   "suggests": "it is correct if you take it apart",
+   "next": "say it in half as many words"
+  },
+  "sees-a-secret-break": {
+   "looks": "says: secretly",
+   "suggests": "something false or odd was said, and that alone does not make it secret",
+   "next": "ask: would the speaker be sorry if the other noticed?"
+  },
+  "sees-an-open-break": {
+   "looks": "says: openly",
+   "suggests": "you noticed it, because the text told you",
+   "next": "ask: is the listener in the story meant to notice?"
+  },
+  "sees-an-announced-break": {
+   "looks": "says: announced",
+   "suggests": "the speaker holds something back",
+   "next": "ask: does the speaker say that something is held back?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-helpful-answer",
+   "can": "helpful",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "help",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A stranger at the station: “Which platform for Bern?”",
+      "a": "“Platform 6, at the far end of the hall.”",
+      "no": {
+       "“One of the platforms, I am sure.”": "too-little",
+       "“Bern is lovely in spring.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mom on the phone: “Where are you?” Kai is at the pool.",
+      "a": "“At the pool. I will be home at six.”",
+      "no": {
+       "“In a place on this planet.”": "too-little",
+       "“At a place where water has been collected for bodily exercise.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The cook: “How many eggs are left?” There are four.",
+      "a": "“Four.”",
+      "no": {
+       "“Some, I would say.”": "too-little",
+       "“Four. The first is brown, the second has a spot, the third lay on the left.”": "too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A friend: “How was the test?” Ada does not know her mark yet.",
+      "a": "“Hard. I do not know my mark yet.”",
+      "no": {
+       "“I got the best mark in the class.”": "not-true",
+       "“Did you see the moon last night?”": "off-the-point"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The new pupil: “Where is the music room?”",
+      "a": "“Up the stairs, then it is the second door on the left.”",
+      "no": {
+       "“Go left, no, first up, and before that not right.”": "hard-to-follow",
+       "“In the school.”": "too-little"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "At the shop: “Do you have this shirt in blue?” There is none in blue.",
+      "a": "“Not in blue, only in green and gray.”",
+      "no": {
+       "“Yes, of course, all colors.”": "not-true",
+       "“Shirts have been worn for thousands of years.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The doctor: “Since when does the ear hurt?”",
+      "a": "“Since last night.”",
+      "no": {
+       "“For a certain length of time.”": "too-little",
+       "“Since the evening on which we had soup, and Aunt Lu told of her trip to the coast.”": "too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A classmate: “What is the homework?” It is page 12.",
+      "a": "“Page 12, all of it.”",
+      "no": {
+       "“It is something in the book.”": "too-little",
+       "“The page whose number is three times four, if I may say so.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Grandpa: “Who won?” Ivo has not seen the end.",
+      "a": "“I do not know. I left ten minutes before the end.”",
+      "no": {
+       "“The red team, two to one.”": "not-true",
+       "“The grass was very green.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A tourist: “When does the museum open?” It opens at ten.",
+      "a": "“At ten.”",
+      "no": {
+       "“In the morning, most likely.”": "too-little",
+       "“At ten. It was built in 1890, has forty rooms, and my cousin married there.”": "too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The team: “Who has the ball pump?” Nia has it.",
+      "a": "“I have it, in my bag.”",
+      "no": {
+       "“Somebody from our town.”": "too-little",
+       "“Leo has it,” says Nia, who has it herself.": "not-true"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The neighbor: “Is your dog all right with cats?” The dog chases every cat.",
+      "a": "“No, he chases every cat that he sees, so take care.”",
+      "no": {
+       "“He loves cats and never harms them.”": "not-true",
+       "“Dogs were tamed long before cats.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The baker: “What kind of cake would you like?”",
+      "a": "“A plum cake for eight, please.”",
+      "no": {
+       "“One that you can eat.”": "too-little",
+       "“Not one without what is not an apple.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Dad: “Did you lock the door?” Tess did not.",
+      "a": "“No, I forgot. I will go down again and do it now.”",
+      "no": {
+       "“Yes, twice.”": "not-true",
+       "“Doors can be made of oak or of pine.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A little boy in the street: “What time is it?” It is 4:28.",
+      "a": "“Almost half past four.”",
+      "no": {
+       "“It is later than noon.”": "too-little",
+       "“4:28 and eleven seconds, by a watch that I got for my birthday from my uncle.”": "too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The coach: “Can you play on Saturday?” Omar is away that day.",
+      "a": "“No, I am away on Saturday.”",
+      "no": {
+       "“I shall be neither here nor not elsewhere.”": "hard-to-follow",
+       "“Saturday comes after Friday.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Lin: “How do I get the lid off the jam jar?”",
+      "a": "“Hold the jar with one hand, and turn the lid to the left with the other.”",
+      "no": {
+       "“With skill.”": "too-little",
+       "“Turn it, but hold before, though not after, unless it is off.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A guest: “Are there nuts in this?” There are.",
+      "a": "“Yes, there are walnuts in it.”",
+      "no": {
+       "“It has all kinds of good things in it.”": "too-little",
+       "“No, none at all.”": "not-true"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The librarian: “Which book did you lose?”",
+      "a": "“The Blue Island, by Rosa Lind, the second volume.”",
+      "no": {
+       "“One with a cover and pages.”": "too-little",
+       "“I once lost a mitten too.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A friend: “Why are you laughing?” Mei has just read a joke.",
+      "a": "“I have just read a joke. Shall I tell it to you?”",
+      "no": {
+       "“Because of something.”": "too-little",
+       "“I am not laughing.”": "not-true"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The bus driver: “Where do you want to get off?”",
+      "a": "“At the hospital, please.”",
+      "no": {
+       "“Where I want to be.”": "too-little",
+       "“At the building in which persons who are ill receive treatment.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Mr. Park: “Did you see who broke the pot?” Finn saw nobody.",
+      "a": "“No, I only heard the crash.”",
+      "no": {
+       "“It was Max, for sure.”": "not-true",
+       "“The pot was brown and had a handle on each side, and in it there was a fern.”": "too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Aunt Jo: “What would you like for your birthday?”",
+      "a": "“A sketchbook would be great.”",
+      "no": {
+       "“A thing.”": "too-little",
+       "“When is your birthday, by the way?”": "off-the-point"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A hiker: “Is the water in the spring safe to drink?” Ruth has no idea.",
+      "a": "“I do not know, so better not.”",
+      "no": {
+       "“Yes, it is perfectly safe.”": "not-true",
+       "“Springs are where water comes out of the ground.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two friends cook. “What goes in next?”",
+      "a": "“The onions.”",
+      "no": {
+       "“Food.”": "too-little",
+       "“First the oil went in, then we waited, next come the onions, later salt, and at the end parsley.”": "too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The class: “What is a widow?”",
+      "a": "“A woman whose husband or wife has died.”",
+      "no": {
+       "“A person who is not a widower and not unmarried in the usual way.”": "hard-to-follow",
+       "“A kind of woman.”": "too-little"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Kim's brother: “Have you seen my keys?” She has seen them in the kitchen.",
+      "a": "“Yes, they are on the kitchen table, beside the bread.”",
+      "no": {
+       "“Yes.”": "too-little",
+       "“Keys were already used in ancient Egypt.”": "off-the-point"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The teacher: “Why were you late?” The bus broke down.",
+      "a": "“The bus broke down.”",
+      "no": {
+       "“There were reasons.”": "too-little",
+       "“The vehicle meant for many persons ceased to be in motion.”": "hard-to-follow"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A little boy: “Will the shot hurt?” It will, a little.",
+      "a": "“It pricks a little, and then it is over.”",
+      "no": {
+       "“You will not feel anything at all.”": "not-true",
+       "“That depends on many things, such as the needle, the spot, the skin, the weather and the nurse.”": "too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "At the desk: “Your first name, please?” Her name is Ana.",
+      "a": "“Ana.”",
+      "no": {
+       "“It starts with a letter.”": "too-little",
+       "“Ana, after my grandmother, who came from the coast and had three goats.”": "too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hidden-open-or-announced",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brk",
+    "groups": {
+     "h": "secretly: the listener is not to notice",
+     "o": "openly: the listener is to notice and to understand something by it",
+     "d": "announced: the speaker says that they cannot or will not say it"
+    },
+    "items": [
+     {
+      "t": "“The vase? It was already broken,” says Leo to Dad. He broke it himself this morning and hopes that nobody finds out.",
+      "g": "h",
+      "w": "r1",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "The seller says: “The bike rides well.” He keeps to himself that the brakes fail when it rains.",
+      "g": "h",
+      "w": "r2",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "Ina has not read the book. She tells the teacher: “The end was my favorite part.”",
+      "g": "h",
+      "w": "r3",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“I was at the library,” says Ben to Mom. He was there for two minutes and then at the lake until evening.",
+      "g": "h",
+      "w": "r4",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "The ad says: “Now with real fruit!” In the small print stands: one gram in a liter.",
+      "g": "h",
+      "w": "r5",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "Kim uses long, difficult words about the contract, so that Mr. Olsen will not find the bad part.",
+      "g": "h",
+      "w": "r6",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“How is the party money doing?” “Oh, look, it is snowing!” says Tom quickly and hopes that the question is forgotten.",
+      "g": "h",
+      "w": "r7",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“Three people have asked for this flat today,” says the agent. In truth nobody has asked.",
+      "g": "h",
+      "w": "r8",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "Mia tells the coach that she trained every day. Half of the days are invented.",
+      "g": "h",
+      "w": "r9",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“I gave your sister the message,” says Ravi. He forgot it and will do it tonight.",
+      "g": "h",
+      "w": "r10",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "Asked about the hole in the tent, the last user only says: “It was a nice trip.” He is glad that nobody asks further.",
+      "g": "h",
+      "w": "r11",
+      "e": {
+       "o": "sees-an-open-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "The cake is black on all sides. “I see that you like it crisp,” says Ada, and both of them grin.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“How do you like my singing?” “Your shoes are great,” says Jo, winking.",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“Is Uncle Max a good driver?” “He has met every tree in town.”",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "Dad looks at the pile of dishes: “How wonderful, a museum of plates!”",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“What did you think of the film?” “The popcorn was hot.” She raises an eyebrow.",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“Monday is Monday,” sighs the neighbor over the long line at the bakery.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "In front of the little one Mom says: “We are having i-c-e c-r-e-a-m later,” and looks at Finn.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“I have asked you a thousand times,” says Tess to her brother, who knows that it was four.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“Did he sing well?” “He opened his mouth, and sounds came out at the right times.”",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "It has been raining for ten days. “I am so worried that we will run out of water,” says Omar, and the others laugh.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“Your brother is a snail today,” Lena calls to Kai, who is waiting at the corner too.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "h": "sees-a-secret-break",
+       "d": "sees-an-announced-break"
+      }
+     },
+     {
+      "t": "“I know who won, but I have promised not to tell.”",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "A nurse on the phone: “I may not say anything about patients.”",
+      "g": "d",
+      "w": "r24",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“No comment,” says the mayor to the reporter.",
+      "g": "d",
+      "w": "r25",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“I could tell you more, but I would rather not today.”",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "The guide: “I am not certain about the year, so please do not write it down.”",
+      "g": "d",
+      "w": "r27",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“That is a secret between Grandma and me,” says the little one.",
+      "g": "d",
+      "w": "r28",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "A witness: “On this question I shall remain silent.”",
+      "g": "d",
+      "w": "r29",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“I will make it short and leave out the details. Ask me if you want them.”",
+      "g": "d",
+      "w": "r30",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“This has nothing to do with your question, but the soup is boiling over!”",
+      "g": "d",
+      "w": "r31",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“I will have to be a bit technical now,” says the mechanic. “Stop me if you get lost.”",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     },
+     {
+      "t": "“Please do not ask me that,” says Nora. “I would have to say something about a friend.”",
+      "g": "d",
+      "w": "r33",
+      "e": {
+       "h": "sees-a-secret-break",
+       "o": "sees-an-open-break"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-one-keep-three",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“How was the food at camp?”",
+      "x": "enough: “We ate.”\ntrue: “Better than at the king's table!”\nto the point: “The sunsets were lovely.”\nclear: “What was served could be told apart from the plates, most of the time.”"
+     },
+     {
+      "q": "“Can your brother skate?”",
+      "x": "enough: “He owns skates.”\ntrue: “He floats like a feather.” After that he falls.\nto the point: “He swims very well.”\nclear: “He stays upright for periods that are not long.”"
+     },
+     {
+      "q": "“Is the new neighbor nice?”",
+      "x": "enough: “She has a mailbox.”\ntrue: “An angel.” She has just scolded the rain.\nto the point: “Her roses are doing well.”\nclear: “One would not wish to say that one could not wish for less.”"
+     },
+     {
+      "q": "“Did you like the concert?”",
+      "x": "enough: “It had a beginning and an end.”\ntrue: “I have never slept better.”\nto the point: “The chairs were soft.”\nclear: “The musicians moved their arms, and this had consequences for the ear.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a question: {q}",
+   "ask": "the four expectations: say enough and not too much; say what is true; keep to the point; be clear | write one answer for each in which just this expectation is openly broken and the listener understands something by it | compare: {x} | write under each answer what the listener takes from it | now take one of them and turn it into a hidden break that misleads; what did you have to change? | which of the two would you forgive a friend? why?",
+   "watch": [
+    {
+     "see": "your answer breaks two at once",
+     "means": "that happens easily",
+     "next": "keep it to the point and true, and change only the amount"
+    },
+    {
+     "see": "nobody would notice the break",
+     "means": "then it misleads instead of telling",
+     "next": "make the misfit larger, or let the face show it"
+    },
+    {
+     "see": "the joke is at somebody's expense",
+     "means": "the person could overhear it",
+     "next": "make the food, the weather or yourself the subject"
+    },
+    {
+     "see": "you cannot say what the listener takes from it",
+     "means": "then the listener will not know either",
+     "next": "begin with what you want to say, then look for the way round"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rules-of-talk-somewhere-else",
+   "can": "elsewhere",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a quiz show",
+      "x": "enough: not at all, the host keeps something back on purpose"
+     },
+     {
+      "w": "a surprise party that is being planned, with the birthday girl in the room",
+      "x": "to the point: people change the subject openly for some and secretly for her"
+     },
+     {
+      "w": "a talk at a funeral meal",
+      "x": "enough: people say little, and nobody thinks that something is hidden"
+     },
+     {
+      "w": "a fairy tale told at bedtime",
+      "x": "true: a dragon is no lie here, for both know that it is a story"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a kind of talk: {w}",
+   "ask": "the four expectations: enough, true, to the point, clear | go through them: which ones hold here as usual, and which not? | compare: {x} | what is the purpose of this kind of talk? | does the purpose explain why an expectation is dropped? | Grice said that speakers do what the purpose of the talk asks for; test that on your example | think of one more place where people talk by other rules, and write its rules",
+   "watch": [
+    {
+     "see": "you find that all four hold",
+     "means": "look at what is kept back, and from whom",
+     "next": "ask: would the same silence be rude at breakfast?"
+    },
+    {
+     "see": "you call it lying",
+     "means": "a lie wants to be believed",
+     "next": "ask whether the listener is meant to know"
+    },
+    {
+     "see": "people whom you know do it differently",
+     "means": "families, regions and countries have their own habits of talk",
+     "next": "write both ways, and do not call either of them wrong"
+    },
+    {
+     "see": "the purpose explains nothing",
+     "means": "perhaps there are two purposes at once",
+     "next": "write what each of the people wants from the talk"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which expectation is broken, as a game": "grice-conversational-implicature has it",
+  "whether the expectations hold in every culture": "one card and one line; not scored",
+  "taking back what is suggested": "grice-conversational-implicature"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/implicature/",
+  "https://plato.stanford.edu/entries/grice/"
+ ],
+ "lines": {
+  "help.i1": "Which answer keeps to all four?",
+  "help.i1.why": "it tells what the stranger needs, and no more",
+  "help.i2": "What does a helpful Kai say?",
+  "help.i2.why": "short, true and enough to go on",
+  "help.i3": "Pick the answer that helps the cook.",
+  "help.i3.why": "the number is all that is wanted",
+  "help.i4": "Which reply is as it should be?",
+  "help.i4.why": "she says only what she knows",
+  "help.i5": "Which way of telling is the best?",
+  "help.i5.why": "in order, clear and enough",
+  "help.i6": "What should the clerk say?",
+  "help.i6.why": "true, and it helps the customer to go on",
+  "help.i7": "Which answer is of most use to the doctor?",
+  "help.i7.why": "it gives the time and nothing else",
+  "help.i8": "Find the good answer.",
+  "help.i8.why": "plain and complete",
+  "help.i9": "What should Ivo say?",
+  "help.i9.why": "if you do not know, saying so is the best help",
+  "help.i10": "Which answer would you want to get?",
+  "help.i10.why": "one time was asked for",
+  "help.i11": "Which reply keeps the talk going well?",
+  "help.i11.why": "true, and one knows where to look",
+  "help.i12": "What does an honest neighbor say?",
+  "help.i12.why": "true and to the point, so that nobody gets hurt",
+  "help.i13": "Which order can the baker work with?",
+  "help.i13.why": "kind and size: that is what a baker needs",
+  "help.i14": "Which reply is the right kind?",
+  "help.i14.why": "true, and it shows what comes next",
+  "help.i15": "Which one would help most?",
+  "help.i15.why": "exact enough for the purpose",
+  "help.i16": "What should the coach hear?",
+  "help.i16.why": "clear, true and to the point",
+  "help.i17": "Pick the best instruction.",
+  "help.i17.why": "the steps stand in the order of doing",
+  "help.i18": "Which answer is the only good one?",
+  "help.i18.why": "a guest may have an allergy, so it must be true and exact",
+  "help.i19": "Which one lets her go on working?",
+  "help.i19.why": "title and author are what she needs",
+  "help.i20": "What would a friend want to hear?",
+  "help.i20.why": "it answers the question and is open about it",
+  "help.i21": "Find the answer that he can use.",
+  "help.i21.why": "everybody calls the stop by this name",
+  "help.i22": "What should Finn say?",
+  "help.i22.why": "he says what he knows and guesses nothing",
+  "help.i23": "Which answer makes it easy for her?",
+  "help.i23.why": "she knows what to look for",
+  "help.i24": "What must Ruth say?",
+  "help.i24.why": "without knowing, one must not say yes",
+  "help.i25": "Which reply fits the moment?",
+  "help.i25.why": "one step was asked for",
+  "help.i26": "Which explanation is clearest?",
+  "help.i26.why": "it is complete, and all its words are easy",
+  "help.i27": "What would help him?",
+  "help.i27.why": "“yes” alone would be true, but not enough",
+  "help.i28": "Which answer is as it should be?",
+  "help.i28.why": "the reason, in plain words",
+  "help.i29": "What does a fair answer sound like?",
+  "help.i29.why": "true, and it tells him what to expect",
+  "help.i30": "Pick the one that fits.",
+  "help.i30.why": "the desk needs the name only",
+  "brk": "the speaker does not keep to one of the four expectations. In which way?",
+  "brk.h": "it works only as long as the other does not notice; it misleads",
+  "brk.o": "everybody can see that it does not fit, and that is how the real meaning gets across",
+  "brk.d": "the speaker steps out and says so",
+  "brk.r1": "Dad is to believe something false",
+  "brk.r2": "The seller says too little and does not let you know it. Do not ride a bike with bad brakes; tell a grown-up.",
+  "brk.r3": "the teacher is not to notice",
+  "brk.r4": "Mom is to think that he was there all day",
+  "brk.r5": "readers are to overlook how little it is",
+  "brk.r6": "he is not to notice that the words hide something",
+  "brk.r7": "the change of subject is meant to go unnoticed",
+  "brk.r8": "the customer is to believe it and to hurry",
+  "brk.r9": "the coach is to take it as true",
+  "brk.r10": "he hopes that nobody learns of it",
+  "brk.r11": "he leaves out what matters and keeps quiet about it",
+  "brk.r12": "the two of them see that it does not fit",
+  "brk.r13": "Jo wants it to be noticed and says something by it",
+  "brk.r14": "nobody takes it word for word; the message gets across",
+  "brk.r15": "all can see that it is no museum",
+  "brk.r16": "the listener is to conclude what she thinks of the film",
+  "brk.r17": "It seems to say nothing, and all understand what the neighbor means.",
+  "brk.r18": "Finn is to notice why she spells it",
+  "brk.r19": "the number is too large for anybody to be fooled",
+  "brk.r20": "the clumsy words are chosen so that you notice",
+  "brk.r21": "everyone knows that he means the reverse",
+  "brk.r22": "Kai sees that no real snail is meant",
+  "brk.r23": "the speaker says openly that something is missing",
+  "brk.r24": "she steps out and gives the reason",
+  "brk.r25": "an open refusal to answer",
+  "brk.r26": "the listener knows that there is more",
+  "brk.r27": "the guide says that the ground is unsure",
+  "brk.r28": "she tells openly that she will not tell",
+  "brk.r29": "the witness says that no answer will come",
+  "brk.r30": "the listener is told that something is left out",
+  "brk.r31": "the jump to another subject is announced",
+  "brk.r32": "he warns that it will be hard to follow",
+  "brk.r33": "she says that she will not answer, and why"
+ }
+}

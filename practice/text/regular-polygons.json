@@ -1,0 +1,108 @@
+{
+ "title": "Regular polygons",
+ "intro": "You are learning what makes a shape regular, and how large its angles are.",
+ "errors": {
+  "checks-sides-or-angles-only": {
+   "means": "Regular needs equal sides and equal angles, except that a triangle gets both at once.",
+   "next": "Ask which of the two you do not know yet."
+  },
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot hold in a regular shape.",
+   "next": "Work out what a regular one would have."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find what follows from them step by step."
+  },
+  "shuts-out-a-regular-one": {
+   "means": "Nothing more than equal sides and equal angles is asked.",
+   "next": "Check the sides first, then the angles."
+  }
+ },
+ "tasks": {
+  "one-inside-angle": {
+   "title": "One inside angle",
+   "about": "This checks that you can find one inside angle of a regular shape."
+  },
+  "all-angles-or-one": {
+   "title": "All angles, or one?",
+   "about": "This checks that you keep the angle sum and the single angle apart."
+  },
+  "regular-or-not": {
+   "title": "Regular or not?",
+   "about": "This checks that you can decide whether facts make a shape regular."
+  },
+  "draw-by-turning": {
+   "title": "Draw by turning",
+   "materials": "two sheets of paper, a ruler, a protractor, a sharp pencil, round-tip scissors",
+   "setup": "You draw {n} equal sides of {s}, only by going and turning. Begin near the middle of the lower edge and turn left every time.",
+   "say": "1. Work out the turn: 360 / {n}.\n2. Draw a side of {s}. Extend it with a thin line. From that line, turn by {t} and draw on.\n3. Does the shape close?\n4. Measure one inside angle. Is it {i}?\n5. Fold for a mirror line. What does it pass?\n6. Cut it out at a table and trace two more. How many fit around a point? Check: {f}.\n7. When can the shape cover a floor alone?",
+   "watch": [
+    {
+     "see": "If the shape does not close:",
+     "means": "Small errors in each turn add up.",
+     "next": "Turn from the thin line, not from the old side."
+    },
+    {
+     "see": "If it closes much too early or too late:",
+     "means": "The inside angle was taken for the turn.",
+     "next": "Turn by 180° minus the inside angle."
+    },
+    {
+     "see": "If you expected every mirror line to pass two corners:",
+     "means": "With an odd number of sides it passes a corner and a side’s middle.",
+     "next": "With an even number, look for both kinds of line."
+    },
+    {
+     "see": "If your reason was that they do not fit because they are round:",
+     "means": "A reason names the numbers.",
+     "next": "Divide 360 by the inside angle."
+    }
+   ],
+   "safety": "Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "reg": "A closed shape has straight sides and no dent. What do these facts tell? Tap one. Then tap the check mark.",
+  "reg.yes": "These facts force equal sides and equal angles.",
+  "reg.open": "A regular shape fits the facts, and so does another one.",
+  "reg.no": "The sides or the angles cannot all be equal.",
+  "reg.w1": "In a triangle equal sides give equal angles: 60° each.",
+  "reg.w2": "In a triangle equal angles give equal sides.",
+  "reg.w3": "Four equal sides and four right angles.",
+  "reg.w4": "It is a rhombus with a right angle, so a square.",
+  "reg.w5": "That is a square.",
+  "reg.w6": "Both conditions hold.",
+  "reg.w7": "That is just what regular means.",
+  "reg.w8": "Equal angles and equal sides are both given.",
+  "reg.w9": "Equal arcs give equal sides, and equal angles by symmetry.",
+  "reg.w10": "All six sides are equal, and each angle is 60 + 60 = 120.",
+  "reg.w11": "The steps and the turns are equal, and 5 · 72 = 360.",
+  "reg.w12": "A slanted rhombus has them as well.",
+  "reg.w13": "A long rectangle has them as well.",
+  "reg.w14": "You can push such a frame, and its angles change.",
+  "reg.w15": "Sides 1, 2, 1, 2, 1, 2 fit such angles too.",
+  "reg.w16": "Every shape with six sides has this sum.",
+  "reg.w17": "This holds for every shape without a dent.",
+  "reg.w18": "30°, 60°, 90° fits as well.",
+  "reg.w19": "The third side may be longer or shorter.",
+  "reg.w20": "The angles may differ, as in a pushed frame.",
+  "reg.w21": "A kite has one too.",
+  "reg.w22": "Rectangles have this, also long ones.",
+  "reg.w23": "Not all sides are equal.",
+  "reg.w24": "The sides are equal, the angles are not.",
+  "reg.w25": "The angles are equal, the sides are not.",
+  "reg.w26": "A regular triangle has only angles of 60°.",
+  "reg.w27": "A regular one has 540 / 5 = 108 at each corner.",
+  "reg.w28": "A regular one has 720 / 6 = 120 at each corner.",
+  "reg.w29": "One side differs.",
+  "reg.w30": "They are not all equal, although the sum 540° is right.",
+  "reg.w31": "Not all sides are equal.",
+  "reg.w32": "A regular shape with four sides is a square, and a square has two pairs.",
+  "reg.w33": "The turn would be 80°, and 360 / 80 is no whole number."
+ }
+}

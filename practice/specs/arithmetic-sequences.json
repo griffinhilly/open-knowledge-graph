@@ -1,0 +1,604 @@
+{
+ "topic": "arithmetic-sequences",
+ "learner": "self",
+ "understand": {
+  "gap": "each term is the one before plus the same number, the common difference d",
+  "any": "d may be negative, a fraction or 0",
+  "nth": "aₙ = a₁ + (n − 1)d: from term 1 to term n there are n − 1 steps",
+  "line": "the points (n, aₙ) lie on a line with slope d",
+  "back": "from two terms: divide the difference by the number of steps between them",
+  "in": "a number is in the list only if n comes out as a whole number above 0"
+ },
+ "can": {
+  "nth": {
+   "claim": "produce",
+   "does": "finds a term far along the list"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "writes a formula for term n"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts steps right in stories, works backward and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "lays a growing pattern, finds the formula and explains the n − 1"
+  }
+ },
+ "errors": {
+  "wants-it-to-grow": {
+   "looks": "does not accept a falling or level list",
+   "suggests": "the same number is added each time, and it may be negative or 0",
+   "next": "subtract each term from the next"
+  },
+  "checks-one-pair-only": {
+   "looks": "tests one pair of terms and stops",
+   "suggests": "one pair always has some gap",
+   "next": "test every pair of neighbors"
+  },
+  "counts-terms-not-steps": {
+   "looks": "divides by the number of terms, not of steps",
+   "suggests": "between term 4 and term 7 there are 3 steps",
+   "next": "count the arrows between the terms"
+  },
+  "accepts-a-part-of-a-place": {
+   "looks": "takes a number that would need a place such as 6.5",
+   "suggests": "places are 1, 2, 3 and so on",
+   "next": "put the place back into the formula"
+  },
+  "gives-the-first-term": {
+   "looks": "gives a term of the list",
+   "suggests": "the difference is what is added from one term to the next",
+   "next": "subtract a term from the next one"
+  },
+  "divides-instead": {
+   "looks": "divides neighbors",
+   "suggests": "dividing finds a ratio, not a difference",
+   "next": "subtract"
+  },
+  "counts-two-steps": {
+   "looks": "takes the gap over two steps",
+   "suggests": "the difference belongs to one step",
+   "next": "compare neighbors only"
+  },
+  "starts-at-zero": {
+   "looks": "puts in n = 0",
+   "suggests": "the first term has n = 1",
+   "next": "put 1 in for n"
+  },
+  "gives-the-step": {
+   "looks": "gives the step instead of the term",
+   "suggests": "the number at n is the difference",
+   "next": "put 1 in for n"
+  },
+  "gives-the-whole-gap": {
+   "looks": "gives the difference over all the steps",
+   "suggests": "it must be shared among the steps",
+   "next": "how many steps lie between the two terms?"
+  },
+  "counts-one-step-only": {
+   "looks": "goes one step only",
+   "suggests": "there are more steps in between",
+   "next": "count the steps"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where something is added",
+   "suggests": "plus joins or counts, times is another step",
+   "next": "say in words what is done with the numbers, then do just that"
+  },
+  "swaps-the-two-numbers": {
+   "looks": "swaps the step and the number that stands alone",
+   "suggests": "the step comes again for every n, so it stands in front of n",
+   "next": "ask which number is added at every step. That one stands in front of n"
+  }
+ },
+ "tasks": [
+  {
+   "id": "far-along-the-line",
+   "can": "nth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "nth"
+    ]
+   }
+  },
+  {
+   "id": "a-formula-for-every-term",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rule"
+    ]
+   }
+  },
+  {
+   "id": "count-the-steps",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "arit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "4, 11, 18, 25, …",
+      "a": "7",
+      "no": {
+       "4": "gives-the-first-term",
+       "11": "gives-the-first-term"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "30, 24, 18, 12, …",
+      "a": "−6",
+      "no": {
+       "6": "loses-the-minus",
+       "It has none.": "wants-it-to-grow"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2, 2.5, 3, 3.5, …",
+      "a": "0.5",
+      "no": {
+       "1": "counts-two-steps",
+       "1.25": "divides-instead"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "9, 9, 9, 9, …",
+      "a": "Yes, with difference 0.",
+      "no": {
+       "No, nothing changes.": "wants-it-to-grow",
+       "Yes, with difference 9.": "gives-the-first-term"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1, 2, 4, 7, 11, …",
+      "a": "No, the gaps are 1, 2, 3, 4.",
+      "no": {
+       "Yes, it always grows.": "checks-one-pair-only",
+       "Yes, it starts with plus 1.": "checks-one-pair-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "20, 15, 10, 5, 0, …",
+      "a": "Yes, with difference −5.",
+      "no": {
+       "No, it is falling.": "wants-it-to-grow",
+       "No, it ends at 0.": "wants-it-to-grow"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a₁ = 8 and d = 3",
+      "a": "8 + 19 · 3",
+      "no": {
+       "8 + 20 · 3": "counts-one-step-too-many",
+       "8 · 3 · 19": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a₁ = 50 and d = −4",
+      "a": "50 − 40",
+      "no": {
+       "50 − 44": "counts-one-step-too-many",
+       "50 + 40": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "aₙ = 5n + 2",
+      "a": "7",
+      "no": {
+       "2": "starts-at-zero",
+       "5": "gives-the-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "aₙ = 5n + 2",
+      "a": "5",
+      "no": {
+       "2": "swaps-the-two-numbers",
+       "7": "gives-the-first-term"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "aₙ = 40 − 3n",
+      "a": "−3",
+      "no": {
+       "3": "loses-the-minus",
+       "37": "gives-the-first-term"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "6, 10, 14, 18, …",
+      "a": "4n + 2",
+      "no": {
+       "4n + 6": "counts-one-step-too-many",
+       "6n + 4": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Term 4 is 19 and term 7 is 31.",
+      "a": "4",
+      "no": {
+       "3": "counts-terms-not-steps",
+       "12": "gives-the-whole-gap"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Term 4 is 19 and the difference is 4.",
+      "a": "7",
+      "no": {
+       "3": "counts-one-step-too-many",
+       "15": "counts-one-step-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "5, 8, 11, 14, …",
+      "a": "term 21",
+      "no": {
+       "term 20": "counts-one-step-too-few",
+       "term 13": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "4, 10, 16, 22, …",
+      "a": "No, it falls between two terms.",
+      "no": {
+       "Yes, it is term 8.67.": "accepts-a-part-of-a-place",
+       "Yes, all its terms are even.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "100, 93, 86, 79, …",
+      "a": "term 16",
+      "no": {
+       "term 15": "counts-one-step-too-few",
+       "term 14": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Row 1 of a hall has 12 seats. Each row has 2 more than the one before.",
+      "a": "40",
+      "no": {
+       "30": "forgets-the-start",
+       "42": "counts-one-step-too-many"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Parking costs 5 dollars at the gate and 3 dollars for each hour.",
+      "a": "35 dollars",
+      "no": {
+       "32 dollars": "counts-one-step-too-few",
+       "80 dollars": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A fence has a post every 6 feet. The first post is at 0 feet.",
+      "a": "at 48 feet",
+      "no": {
+       "at 54 feet": "counts-one-step-too-many",
+       "at 15 feet": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bus comes at 7:10 and then every 12 minutes.",
+      "a": "at 7:58",
+      "no": {
+       "at 8:10": "counts-one-step-too-many",
+       "at 7:46": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pages 14 to 30 are to be read.",
+      "a": "17",
+      "no": {
+       "16": "counts-one-step-too-few",
+       "30": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A friend uses a₁ + n · d.",
+      "a": "It is one step too far.",
+      "no": {
+       "It is one step behind.": "counts-one-step-too-few",
+       "It is twice too large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The points (n, aₙ) of 5, 8, 11, 14 are drawn.",
+      "a": "points on a line with slope 3",
+      "no": {
+       "points on a line with slope 5": "gives-the-first-term",
+       "points on a curve going up": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 7, 12, 17, …\nLine 2: d = 5\nLine 3: a₃₀ = 7 + 30 · 5 = 157",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 18, 14, 10, …\nLine 2: d = 18 − 14 = 4\nLine 3: a₁₀ = 18 + 9 · 4 = 54",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: a₁ = 3, d = 6\nLine 2: aₙ = 3 + (n − 1) · 6\nLine 3: aₙ = 6n − 3",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ivy: The middle one of three terms in a row is halfway between the other two.",
+      "a": "in every arithmetic list",
+      "no": {
+       "only when d is even": "does-not-test-the-claim",
+       "only when the list grows": "wants-it-to-grow"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x, x + 4, x + 8, …",
+      "a": "x + 20",
+      "no": {
+       "x + 24": "counts-one-step-too-many",
+       "6x + 20": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "8, __, __, 29",
+      "a": "15 and 22",
+      "no": {
+       "14 and 21": "may-be-guessing",
+       "13 and 18": "counts-terms-not-steps"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Plan A gives 48 stickers in week 1 and 3 more each week. Plan B gives 60 every week.",
+      "a": "week 5",
+      "no": {
+       "week 4": "counts-one-step-too-few",
+       "week 20": "forgets-the-start"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "patterns-from-coins",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4",
+      "d": "3",
+      "v": "4, 7, 10",
+      "n": "10",
+      "f": "3n + 1, so 31 for pattern 10",
+      "c": "16",
+      "t": "40"
+     },
+     {
+      "a": "1",
+      "d": "4",
+      "v": "1, 5, 9",
+      "n": "12",
+      "f": "4n − 3, so 45 for pattern 12",
+      "c": "17",
+      "t": "41"
+     },
+     {
+      "a": "6",
+      "d": "2",
+      "v": "6, 8, 10",
+      "n": "20",
+      "f": "2n + 4, so 44 for pattern 20",
+      "c": "14",
+      "t": "34"
+     },
+     {
+      "a": "3",
+      "d": "5",
+      "v": "3, 8, 13",
+      "n": "9",
+      "f": "5n − 2, so 43 for pattern 9",
+      "c": "23",
+      "t": "38"
+     },
+     {
+      "a": "5",
+      "d": "3",
+      "v": "5, 8, 11",
+      "n": "11",
+      "f": "3n + 2, so 35 for pattern 11",
+      "c": "17",
+      "t": "29"
+     }
+    ]
+   },
+   "materials": "about 40 coins, buttons or beans, paper and a pencil",
+   "setup": "coins in pattern 1: {a}; each next pattern has {d} more",
+   "ask": "lay patterns 1, 2 and 3 side by side; put the new {d} in each on one side, so that the old part can still be seen | write how many each has: {v} | without laying it, say how many pattern {n} has; write how you counted | write a formula with n: {f} | check it with n = 1, 2 and 3 | now lay or draw pattern 5 and count: {c} | in which pattern would you need {t} coins? | explain with your coins why the {d} coins are added n − 1 times, not n times",
+   "watch": [
+    {
+     "see": "the formula is {d} too high for every pattern",
+     "means": "one step too many was counted",
+     "next": "how many times was {d} added to get pattern 1?"
+    },
+    {
+     "see": "the answer to the last search is not a whole number",
+     "means": "a slip in the subtraction",
+     "next": "take the {a} coins of the start away first, then divide by {d}"
+    },
+    {
+     "see": "the coins are pushed together in a heap",
+     "means": "the pattern cannot be seen",
+     "next": "lay the start in one color or one row, and each step in its own row"
+    },
+    {
+     "see": "all checks fit",
+     "means": "three checks and the picture together make a good reason",
+     "next": "invent a pattern that loses coins; what is d now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sums of arithmetic sequences": "arithmetic-sequences-and-series",
+  "finding d and a₁ from two far terms, fresh": "no generator; two items have it"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/12-2-arithmetic-sequences"
+ ],
+ "lines": {
+  "arit.i1": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i1.why": "11 − 4, 18 − 11 and 25 − 18 are all 7.",
+  "arit.i2": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i2.why": "The next minus the one before: 24 − 30.",
+  "arit.i3": "What is added each time? Tap one. Then tap the check mark.",
+  "arit.i3.why": "2.5 − 2 = 0.5.",
+  "arit.i4": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i4.why": "The same number, 0, is added each time.",
+  "arit.i5": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i5.why": "The gap must stay the same.",
+  "arit.i6": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i6.why": "It may go on with −5, −10.",
+  "arit.i7": "Which expression gives term 20? Tap one. Then tap the check mark.",
+  "arit.i7.why": "From term 1 to term 20 there are 19 steps.",
+  "arit.i8": "Which expression gives term 11? Tap one. Then tap the check mark.",
+  "arit.i8.why": "10 steps of −4.",
+  "arit.i9": "What is the first term? Tap one. Then tap the check mark.",
+  "arit.i9.why": "Put n = 1: 5 + 2.",
+  "arit.i10": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i10.why": "7, 12, 17: each n brings one more 5.",
+  "arit.i11": "What is added from term to term? Tap one. Then tap the check mark.",
+  "arit.i11.why": "37, 34, 31.",
+  "arit.i12": "Which formula fits? Tap one. Then tap the check mark.",
+  "arit.i12.why": "n = 1 gives 6, n = 2 gives 10.",
+  "arit.i13": "How large is one step? Tap one. Then tap the check mark.",
+  "arit.i13.why": "31 − 19 = 12 over 3 steps.",
+  "arit.i14": "What is term 1? Tap one. Then tap the check mark.",
+  "arit.i14.why": "3 steps back: 19 − 12.",
+  "arit.i15": "Which term is 65? Tap one. Then tap the check mark.",
+  "arit.i15.why": "(65 − 5) / 3 = 20 steps, so it is term 21.",
+  "arit.i16": "Is 50 in the list? Tap one. Then tap the check mark.",
+  "arit.i16.why": "46 is term 8 and 52 is term 9.",
+  "arit.i17": "Which is the first term below 0? Tap one. Then tap the check mark.",
+  "arit.i17.why": "After 14 steps it is 2, after 15 steps −5. That is term 16.",
+  "arit.i18": "How many seats has row 15? Tap one. Then tap the check mark.",
+  "arit.i18.why": "12 + 14 · 2.",
+  "arit.i19": "What have you paid after 10 hours? Tap one. Then tap the check mark.",
+  "arit.i19.why": "After 1 hour it is 8. Then 9 more steps of 3: 8 + 27.",
+  "arit.i20": "Where is post 9? Tap one. Then tap the check mark.",
+  "arit.i20.why": "Between 9 posts there are 8 gaps.",
+  "arit.i21": "When does the 5th bus come? Tap one. Then tap the check mark.",
+  "arit.i21.why": "4 steps of 12 minutes are 48 minutes.",
+  "arit.i22": "How many pages are that? Tap one. Then tap the check mark.",
+  "arit.i22.why": "30 − 14 = 16 steps, and one more page than steps.",
+  "arit.i23": "What is wrong with every term? Tap one. Then tap the check mark.",
+  "arit.i23.why": "Test n = 1: it gives a₁ + d, which is the second term.",
+  "arit.i24": "What do they show? Tap one. Then tap the check mark.",
+  "arit.i24.why": "Each step to the right goes 3 up.",
+  "arit.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i25.why": "There are 29 steps: 7 + 145 = 152.",
+  "arit.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i26.why": "Next minus before: 14 − 18 = −4. Term 10 is −18.",
+  "arit.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i27.why": "3 + 6n − 6 = 6n − 3. For n = 1 it is 3.",
+  "arit.i28": "When is this true? Tap one. Then tap the check mark.",
+  "arit.i28.why": "It is d above one and d below the other, whatever d is.",
+  "arit.i29": "What is term 6? Tap one. Then tap the check mark.",
+  "arit.i29.why": "Five steps of 4.",
+  "arit.i30": "Which two numbers make it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i30.why": "21 over 3 steps is 7 each.",
+  "arit.i31": "In which week is A equal to B? Tap one. Then tap the check mark.",
+  "arit.i31.why": "12 more are needed: 4 steps after week 1."
+ }
+}

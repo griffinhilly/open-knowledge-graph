@@ -1,0 +1,921 @@
+{
+ "topic": "plagiarism-and-citation-ethics",
+ "learner": "self",
+ "understand": {
+  "what": "plagiarism: somebody else’s words, ideas or findings stand in your text as if they were yours, on purpose or by accident",
+  "kinds": "words can be borrowed, and so can an idea, a plan or order of steps, a number, a picture",
+  "why": "naming the source is fair to the person, and it lets your reader check",
+  "mend": "most cases are slips and can be mended: add marks, add the source, write it anew",
+  "known": "what your readers all know needs no source; this depends on the readers; in doubt, name it",
+  "own": "handing in an old paper of your own as new: ask first and say so",
+  "help": "help is fine where it is allowed; say who helped and how; the rules are the teacher’s",
+  "list": "a list at the end does not show which sentence comes from whom"
+ },
+ "can": {
+  "spot": {
+   "claim": "explain",
+   "does": "sees what a text has borrowed without saying so"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "chooses the step that puts it right"
+  },
+  "notes": {
+   "claim": "produce",
+   "does": "takes notes in which each line shows whose it is"
+  },
+  "thanks": {
+   "claim": "transfer",
+   "does": "writes an honest note on sources and help"
+  }
+ },
+ "errors": {
+  "what-as-w": {
+   "looks": "says that words were copied",
+   "suggests": "the subject is the same",
+   "next": "lay both side by side: are there several words in a row that match?"
+  },
+  "what-as-i": {
+   "looks": "says that a thought was borrowed",
+   "suggests": "the texts deal with the same thing",
+   "next": "is there a thought or an order that the pupil could not have got elsewhere? is the source named?"
+  },
+  "what-as-n": {
+   "looks": "says that a finding was borrowed",
+   "suggests": "there is a number or a fact in it",
+   "next": "who counted it? does the text say so?"
+  },
+  "what-as-z": {
+   "looks": "finds nothing missing",
+   "suggests": "the text reads smoothly",
+   "next": "ask of each part: who said, counted or thought this first?"
+  },
+  "covers-it-over": {
+   "looks": "chooses a step that hides the source better",
+   "suggests": "it looks tidier",
+   "next": "would the reader now know whose it is?"
+  },
+  "throws-too-much-away": {
+   "looks": "chooses a step that is harsher than needed",
+   "suggests": "it feels safe",
+   "next": "what is the smallest honest change?"
+  },
+  "mends-the-wrong-spot": {
+   "looks": "chooses a step that changes something else",
+   "suggests": "it is a good habit in other places",
+   "next": "what exactly was missing here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-was-borrowed",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "what",
+    "groups": {
+     "w": "The very words",
+     "i": "The idea or the plan of steps",
+     "n": "A number or a finding",
+     "z": "Nothing: all is named or their own"
+    },
+    "items": [
+     {
+      "t": "Source (Marlow): “Fog is the sea on a visit.”\nPupil: I like our coast, where fog is the sea on a visit.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Ito): “The old men played chess as if time were a dog asleep.”\nPupil: In the park they played chess as if time were a dog asleep.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Bell): “A map is a promise.”\nPupil: As Bell shows, a map is a promise.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Adler): “Nobody owns a river, but many own its noise.”\nPupil: Our town proves it: nobody owns a river, but many own its noise.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Rowe): “rust, that slow and patient fire”\nPupil: The bridge was full of rust, that slow and patient fire.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (a web page, no author): “The tower leans because the ground is lazy.”\nPupil: The tower leans because the ground is lazy.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Lind): “They counted sheep, then hours, then nothing.”\nPupil: On night watch they counted sheep, then hours, then nothing. (List at the end: Lind.)",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Okoro): “Bread is a clock you can eat.”\nPupil: My grandmother always says that bread is a clock you can eat.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "i": "what-as-i",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Marlow): towns grow in rings, like trees, and a wall marks each hard time.\nPupil: You can read our town like a trunk: one ring for each age, and walls for the bad years.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Ito) explains a joke in three steps: trust, turn, relief.\nPupil: I have found that a joke goes in three steps: we believe, it flips, we breathe out.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Bell): the villain is really the hero’s fear.\nPupil: To me the villain stands for what the hero is afraid of.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Adler) sorts noise into three kinds: made, borrowed, stolen.\nPupil: I divide noise into three kinds: what we make, borrow or steal.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Rowe): kitchens became small when fuel became expensive.\nPupil: My guess is that costly fuel made people build smaller kitchens.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (a friend, at lunch): the poem is a recipe in disguise.\nPupil: Reading it again, I saw that the poem hides a recipe.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Lind) goes from the shoe to the street to the state.\nPupil: My essay starts with a shoe, moves to its street and ends with the state.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (an AI chat) suggests: treat the two letters as one talk.\nPupil: I had the idea to read both letters as one talk.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "w": "what-as-w",
+       "n": "what-as-n",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Marlow) counted 214 wells in the old town.\nPupil: The old town had 214 wells.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Ito) measured the hall: the echo lasts 2.4 seconds.\nPupil: The echo in the hall lasts 2.4 seconds.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Bell) found in the files that the clock was paid for by the bakers.\nPupil: It was the bakers who paid for the clock.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (a survey by a school paper): 61 percent walk to school.\nPupil: Here, 61 percent of the pupils walk to school.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Adler) dates the letter to 1871 by its paper.\nPupil: The letter is from 1871, as one can tell from the paper.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Rowe) weighed 50 loaves: 740 grams on average.\nPupil: A loaf there weighs 740 grams on average.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Lind) compared the maps: the road moved 30 meters.\nPupil: Between the two maps the road moved by 30 meters.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Okoro) timed the ferries: they are late more often in May than in fall.\nPupil: In May the ferries are late more often than in fall.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "z": "what-as-z"
+      }
+     },
+     {
+      "t": "Source (Marlow): “Fog is the sea on a visit.”\nPupil: Marlow calls fog “the sea on a visit” (12).",
+      "g": "z",
+      "w": "z1",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (Ito): a joke has three steps.\nPupil: I use the three steps that Ito finds in a joke and test them on my uncle’s (30).",
+      "g": "z",
+      "w": "z2",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (Bell) counted 40 lamps.\nPupil: Last night I counted the lamps myself: there are 37.",
+      "g": "z",
+      "w": "z3",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (Adler): “Nobody owns a river.”\nPupil: Rivers flow into the sea.",
+      "g": "z",
+      "w": "z4",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (a friend) had the idea of the recipe.\nPupil: My friend Jo saw it first: the poem is a recipe.",
+      "g": "z",
+      "w": "z5",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (Rowe): kitchens became small when fuel became expensive.\nPupil: Rowe blames expensive fuel (88). I think that small families mattered more.",
+      "g": "z",
+      "w": "z6",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (Lind) measured 30 meters.\nPupil: By Lind’s measure the road moved 30 meters (5).",
+      "g": "z",
+      "w": "z7",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     },
+     {
+      "t": "Source (the pupil’s paper from last year) is about bees.\nPupil: This builds on my own paper of last year; the part on wasps is new. My teacher agreed.",
+      "g": "z",
+      "w": "z8",
+      "e": {
+       "w": "what-as-w",
+       "i": "what-as-i",
+       "n": "what-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-it",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Your notes hold a fine sentence, and you no longer know if it is yours.",
+      "a": "look it up in the book you read that day",
+      "no": {
+       "take it as yours, since it is in your own notebook": "covers-it-over",
+       "change two of its words, so that nobody can tell where it is from": "covers-it-over"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The night before: a paragraph is copied from a site, and you have used it whole.",
+      "a": "put in marks and name the site, or write it anew",
+      "no": {
+       "swap every third word for another one": "covers-it-over",
+       "delete the whole essay and hand in nothing": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A count of 214 wells stands in your text without a source; it is from Marlow.",
+      "a": "add Marlow and the page after the number",
+      "no": {
+       "put quotation marks around the number 214": "mends-the-wrong-spot",
+       "write “about 200” instead": "covers-it-over"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You name Bell, but five of Bell’s words in a row have no marks.",
+      "a": "put quotation marks around the five words",
+      "no": {
+       "name Bell a second time at the end of the page": "mends-the-wrong-spot",
+       "leave out the name as well": "covers-it-over"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want to use last year’s paper on bees for a new class.",
+      "a": "ask the teacher and say that it is an old one",
+      "no": {
+       "change the title and the date on the first page": "covers-it-over",
+       "never write about bees again": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Your friend explained the poem to you, and you use her idea.",
+      "a": "write in the text that the idea is hers",
+      "no": {
+       "use it silently, since friends share everything": "covers-it-over",
+       "put her sentence at the top as a motto of your essay, in large letters": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You handed the text in and see now that one source is missing.",
+      "a": "tell the teacher and send the line",
+      "no": {
+       "say nothing and hope for the best": "covers-it-over",
+       "ask for the grade to be set to zero": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Your paraphrase follows the source sentence by sentence.",
+      "a": "close the book and tell it in your own order, with the source",
+      "no": {
+       "replace the longest words by shorter ones": "covers-it-over",
+       "put the whole page into one pair of quotation marks": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The list at the end has nine books; no name stands in the text.",
+      "a": "put a name wherever a source is used",
+      "no": {
+       "add three more books to make the list look complete": "mends-the-wrong-spot",
+       "take the list away, since nobody reads it": "covers-it-over"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your group report was written by four; one did the drawings.",
+      "a": "write who did what",
+      "no": {
+       "put only the name of the one who typed it": "covers-it-over",
+       "leave out the drawings, since they are by one person only": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You took the photo for your title page from a website.",
+      "a": "name the maker and the place, and check that you may use it",
+      "no": {
+       "cut off the corner in which the name stands": "covers-it-over",
+       "never use pictures in a report again, not even your own ones": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You used a chat tool to find three headings; the class rules allow it.",
+      "a": "say that the tool gave the headings",
+      "no": {
+       "change one of the three, so that they count as yours": "covers-it-over",
+       "cite the first web page that has similar headings": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You are not sure if the class rules allow a chat tool.",
+      "a": "ask before you use it",
+      "no": {
+       "use it and mention it if someone asks you": "covers-it-over",
+       "use it for half of the text only, which must be fair": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Marlow quotes Ito; you read only Marlow.",
+      "a": "write that you have Ito’s words from Marlow",
+      "no": {
+       "name Ito alone, since they are Ito’s words": "covers-it-over",
+       "leave the quotation out, whatever it says": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You wonder if “water boils at 100 °C at sea level” needs a source in a school report.",
+      "a": "no: every reader of the report knows it",
+      "no": {
+       "yes: each number in the world needs a source": "throws-too-much-away",
+       "yes: put it in quotation marks, with the name of a scientist": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You wonder if “the town had 214 wells” needs a source.",
+      "a": "yes: no reader could know it",
+      "no": {
+       "no: it is a fact, and facts belong to everybody": "covers-it-over",
+       "no: it stands on several web pages, word for word": "covers-it-over"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Your cousin wrote half of your essay to help you.",
+      "a": "write your own version and name the help",
+      "no": {
+       "hand it in, since your cousin agreed to it": "covers-it-over",
+       "thank your cousin in a letter and tell him or her how good it was": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your cousin found eight spelling slips in your essay.",
+      "a": "correct them; say thanks, or name the help if asked to",
+      "no": {
+       "write the whole essay again from the beginning": "throws-too-much-away",
+       "put your cousin down as a second author of it": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You used a comparison from Adler: “noise is weather made by people.” You changed one word.",
+      "a": "give the exact words in marks, with Adler’s name",
+      "no": {
+       "change a second word as well, to be on the safe side": "covers-it-over",
+       "keep it: one changed word makes it new": "covers-it-over"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your source has no author.",
+      "a": "name its title",
+      "no": {
+       "leave the source out, since there is nobody to name": "covers-it-over",
+       "write your own name in the place of the author": "covers-it-over"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The same fact stands on four pages, and each copied the last.",
+      "a": "look for the one who found it, and name that one",
+      "no": {
+       "name all four, for four are better than one": "mends-the-wrong-spot",
+       "name none, since it is everywhere by now": "covers-it-over"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You wrote “studies show” and had no study in mind.",
+      "a": "find one and name it, or take the words out",
+      "no": {
+       "write “many studies show,” which sounds more certain": "covers-it-over",
+       "write “studies show” in quotation marks": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You agree with a thought by Lind that you had yourself before you read it.",
+      "a": "keep it and say that Lind says so, too",
+      "no": {
+       "drop your thought, for Lind was first": "throws-too-much-away",
+       "keep it and do not mention that you have read Lind": "covers-it-over"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In your slides you show a graph from a website.",
+      "a": "put the source in small print under the graph",
+      "no": {
+       "say nothing, since slides are not an essay": "covers-it-over",
+       "draw it again in other colors, then it is yours": "covers-it-over"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You copied a definition from the class textbook.",
+      "a": "marks around it, and the name of the book",
+      "no": {
+       "no source, since all of us own the same book": "covers-it-over",
+       "write a new textbook definition for each word": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You have the thought from a talk that you heard.",
+      "a": "name the speaker, the place and the day",
+      "no": {
+       "name no one, for a talk is not printed": "covers-it-over",
+       "look for a book on the subject, and name that instead of the talk": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Half of your page is quoted, all with marks and names.",
+      "a": "keep the best two and say the rest yourself",
+      "no": {
+       "remove the marks so that it reads more smoothly": "covers-it-over",
+       "it cannot be mended: choose another subject": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You translated a sentence from a Spanish website.",
+      "a": "name the website and say that you translated it",
+      "no": {
+       "call it yours, for the English words are yours": "covers-it-over",
+       "write it in Spanish without a source, as it was": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A classmate asks to see your finished essay before writing his.",
+      "a": "talk about ideas with him, not hand over the text",
+      "no": {
+       "send it, if he promises to change the words": "covers-it-over",
+       "stop talking to him about the class altogether": "throws-too-much-away"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You find your own words, unnamed, in a friend’s report.",
+      "a": "tell your friend calmly and ask for your name to be added",
+      "no": {
+       "copy something from him, so that you are even": "covers-it-over",
+       "put your own report away and never write again": "throws-too-much-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "notes-that-tell",
+   "can": "notes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“The bell of Alder was cast in 1702 from melted cannon. Old people say that it still sounds angry. In truth its low note comes from a crack, which the bell founder heard at once and kept quiet about.” (Marlow, page 7)",
+      "f": "cast in 1702 from cannon; the crack makes the low note",
+      "p": "still sounds angry"
+     },
+     {
+      "s": "“When the first elevator came to our street, nobody trusted it. For a year people sent their shopping up in it and took the stairs themselves. The elevator was the best-fed resident of the house.” (Ito, page 22)",
+      "f": "for a year people let only their shopping ride",
+      "p": "the best-fed resident of the house"
+     },
+     {
+      "s": "“Honey is the only food in the shop with a biography. The jar names the hill, the year and the man. The bread beside it says only: bread.” (Lind, page 3)",
+      "f": "the jar names place, year and person; the bread does not",
+      "p": "the only food in the shop with a biography"
+     }
+    ]
+   },
+   "materials": "paper, pencil; two colors if you like",
+   "setup": "a passage, ours and invented: {s}",
+   "ask": "make three columns: their words; their thought in my words; my own thought | put one phrase in the first column, exact, with quotation marks and page; a good one: {p} | close or cover the passage; put one finding in the second, with name and page; compare: {f} | write one thought of your own in the third: a question, a doubt, something it reminds you of | fold the passage away, or wait until tomorrow; now write four sentences for a report from your notes alone | check three marks: every copied word has marks; every borrowed thought has a name; a reader could tell which sentence is yours",
+   "watch": [
+    {
+     "see": "the second column has four words in a row from the passage",
+     "means": "the text was still in your head",
+     "next": "say it aloud to somebody, then write that down"
+    },
+    {
+     "see": "the third column is empty",
+     "means": "you have only listened so far",
+     "next": "begin with “I wonder” or “I doubt”"
+    },
+    {
+     "see": "the sentences sound like one voice, and you cannot tell what is whose",
+     "means": "smooth is not the goal here",
+     "next": "put the name at the start: “Marlow says …”"
+    },
+    {
+     "see": "you wrote down the finding without a page",
+     "means": "it happens to everybody",
+     "next": "go back now; in a week it takes ten times as long"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-who-helped",
+   "can": "thanks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "you got the idea from a film, the numbers from a library book, and an aunt checked the spelling",
+      "k": "idea: film; numbers: book, with page; spelling: a word of thanks, if you like"
+     },
+     {
+      "h": "you built on your own report of last year, and a friend drew the map",
+      "k": "own old work: say so; map: the friend’s name under it"
+     },
+     {
+      "h": "a chat tool made a list of questions, which the class rules allow, and you answered them from two websites",
+      "k": "the tool: say what it did; websites: named where they are used"
+     },
+     {
+      "h": "two of you did the test together, and each wrote a report",
+      "k": "the test: both names; the text: your own"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an invented case: {h}",
+   "ask": "write three or four sentences to stand at the end of the work: where the idea, the facts and the help came from | begin with facts, not with excuses: “The numbers in part 2 are from …” | mark which of these must also stand in the text itself, at the place where they are used | compare: {k} | check two marks: a reader could find each source; nobody who gave something is left out | last: write one question about rules that you would ask a teacher before starting",
+   "watch": [
+    {
+     "see": "your note is longer than a page",
+     "means": "it lists every little thing",
+     "next": "keep what changed the content"
+    },
+    {
+     "see": "it sounds like a confession",
+     "means": "naming help is a normal thing",
+     "next": "write it as a list of thanks"
+    },
+    {
+     "see": "you are unsure whether something counts as help",
+     "means": "rules differ from class to class",
+     "next": "that is your question for the teacher"
+    },
+    {
+     "see": "you left out the friend",
+     "means": "a person is a source, too",
+     "next": "name, and what he or she gave"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "does a sentence need a source at all": "research-and-citation",
+  "paraphrase or patchwork, sentence by sentence": "evidence-integration-analysis",
+  "the forms of MLA and APA": "citation-formats-mla-apa"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/avoiding_plagiarism/index.html",
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/paraphrasing.html",
+  "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_in_text_citations_the_basics.html",
+  "reuse of your own paper and help from others: a matter for the school or teacher (plain reasoning, no page opened)",
+  "all sample texts and names are ours and invented"
+ ],
+ "lines": {
+  "what": "Look at the source and at the pupil’s text. What is borrowed there without being named?",
+  "what.w": "words in a row are taken over without quotation marks",
+  "what.i": "the thought or its order comes from the source, in other words",
+  "what.n": "somebody had to count, measure or find it out",
+  "what.z": "the reader can see what comes from whom",
+  "what.w1": "The seven words are Marlow’s and stand without marks or name.",
+  "what.w2": "The comparison is copied word for word.",
+  "what.w3": "Bell is named, but the reader cannot see that the words are Bell’s: the marks are missing.",
+  "what.w4": "A whole sentence is taken over.",
+  "what.w5": "The phrase is Rowe’s; it needs marks and the name.",
+  "what.w6": "Words without an author are still not the pupil’s.",
+  "what.w7": "A list at the end does not show that these words are copied.",
+  "what.w8": "The words are credited to the wrong person.",
+  "what.i1": "The comparison with a tree is Marlow’s thought, though each word is new.",
+  "what.i2": "The three steps are Ito’s plan in other words.",
+  "what.i3": "“To me” claims a reading that is Bell’s.",
+  "what.i4": "The way of sorting is Adler’s.",
+  "what.i5": "It is Rowe’s explanation, not a guess of the pupil’s own.",
+  "what.i6": "A friend’s idea is an idea, too: name the friend.",
+  "what.i7": "The path of the argument is Lind’s.",
+  "what.i8": "The idea came from the tool; the text says otherwise.",
+  "what.n1": "Somebody had to count them, and it was Marlow.",
+  "what.n2": "The measurement is Ito’s.",
+  "what.n3": "That is a finding from Bell’s work in the files.",
+  "what.n4": "The reader must know who asked, and whom.",
+  "what.n5": "Adler worked this out.",
+  "what.n6": "The average comes from Rowe’s scale.",
+  "what.n7": "It was Lind who compared and measured.",
+  "what.n8": "The words differ, but the result is Okoro’s.",
+  "what.z1": "Marks, name and page are there.",
+  "what.z2": "The plan is Ito’s, and the text says so.",
+  "what.z3": "The pupil’s own count needs no source; it is good to say when.",
+  "what.z4": "Everybody knows this; it is not taken from Adler.",
+  "what.z5": "The friend is named.",
+  "what.z6": "Rowe’s thought and the pupil’s own are kept apart.",
+  "what.z7": "The finding has its owner and its page.",
+  "what.z8": "The old work is named as old, and the teacher knows.",
+  "mend.i1": "What puts this right?",
+  "mend.i1.why": "Only the book can tell you.",
+  "mend.i2": "What puts this right?",
+  "mend.i2.why": "It can still be mended tonight.",
+  "mend.i3": "What puts this right?",
+  "mend.i3.why": "The finding is Marlow’s; no words were copied.",
+  "mend.i4": "What puts this right?",
+  "mend.i4.why": "The name is there; what is missing is the sign for “these very words.”",
+  "mend.i5": "What puts this right?",
+  "mend.i5.why": "Reuse may be allowed; hiding it is the trouble.",
+  "mend.i6": "What puts this right?",
+  "mend.i6.why": "A friend’s idea has an owner, too.",
+  "mend.i7": "What puts this right?",
+  "mend.i7.why": "A slip that you report is a small one.",
+  "mend.i8": "What puts this right?",
+  "mend.i8.why": "A real paraphrase starts from your understanding, and still names the source.",
+  "mend.i9": "What puts this right?",
+  "mend.i9.why": "The reader must see which thought comes from where.",
+  "mend.i10": "What puts this right?",
+  "mend.i10.why": "Each person’s share gets named.",
+  "mend.i11": "What puts this right?",
+  "mend.i11.why": "A picture has a maker; some may not be used without permission.",
+  "mend.i12": "What puts this right?",
+  "mend.i12.why": "Allowed help is named as help.",
+  "mend.i13": "What puts this right?",
+  "mend.i13.why": "Only the teacher can say.",
+  "mend.i14": "What puts this right?",
+  "mend.i14.why": "The reader should know what you had before you.",
+  "mend.i15": "What puts this right?",
+  "mend.i15.why": "Shared knowledge needs none.",
+  "mend.i16": "What puts this right?",
+  "mend.i16.why": "Somebody found it out, and the reader may want to check.",
+  "mend.i17": "What puts this right?",
+  "mend.i17.why": "An essay with your name says: I wrote this.",
+  "mend.i18": "What puts this right?",
+  "mend.i18.why": "Finding slips is ordinary help.",
+  "mend.i19": "What puts this right?",
+  "mend.i19.why": "The comparison is Adler’s, with or without the changed word.",
+  "mend.i20": "What puts this right?",
+  "mend.i20.why": "The title leads the reader there.",
+  "mend.i21": "What puts this right?",
+  "mend.i21.why": "Four copies are one source.",
+  "mend.i22": "What puts this right?",
+  "mend.i22.why": "The words promise a source.",
+  "mend.i23": "What puts this right?",
+  "mend.i23.why": "Both can be true, and the reader learns more.",
+  "mend.i24": "What puts this right?",
+  "mend.i24.why": "The numbers in the graph belong to somebody, whatever the form.",
+  "mend.i25": "What puts this right?",
+  "mend.i25.why": "They are the book’s words, in class as well.",
+  "mend.i26": "What puts this right?",
+  "mend.i26.why": "What is spoken has an author, too.",
+  "mend.i27": "What puts this right?",
+  "mend.i27.why": "It is honest, but your own voice is missing.",
+  "mend.i28": "What puts this right?",
+  "mend.i28.why": "The thought is the site’s; the translation is yours: say both.",
+  "mend.i29": "What puts this right?",
+  "mend.i29.why": "Talking helps both; two essays from one text cause trouble for both.",
+  "mend.i30": "What puts this right?",
+  "mend.i30.why": "It may be a slip that is mended in a minute."
+ }
+}

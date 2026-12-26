@@ -22,30 +22,45 @@ status: validated
 # Iterative Design and Continuous Improvement
 
 ## Core Idea
-Iterative design is the practice of repeating the design-build-test cycle multiple times, with each iteration producing a better version based on data from the previous round. Rather than trying to get everything right on the first attempt, engineers deliberately plan for multiple rounds of prototyping and testing. Each iteration narrows the gap between the current design and the requirements. The key principle is that testing reveals problems that analysis alone cannot predict, and each round of testing provides data that drives targeted improvements.
+Hardly anything works well the first time. So you build something rough, test it, change one thing and test again. Each round answers one question, and this way of working in rounds is called iteration. You stop when the goal is reached or when the next round is not worth its cost.
 
 ## How It's Best Learned
-Assign a multi-round design challenge where students build, test against quantitative criteria, record results, identify the weakest performance area, redesign only that area, and test again. Track performance across iterations on a graph to visualize improvement. Discuss diminishing returns -- early iterations produce big gains, later ones produce smaller refinements. Compare to how video games release patches or how cars improve across model years.
+1. Write a goal with a number: a paper plane that flies 6 m in all three tries.
+
+2. Fold version 1 in five minutes.
+
+3. Throw it three times from the same spot and write down all three.
+
+4. Change one thing: put a paper clip at the nose.
+
+5. Throw three times again and compare the middle results.
+
+6. Is it worse? Go back and change something else.
+
+If you are stuck because two things have changed, undo one.
+
+Throw away from faces and stay on the floor. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Iteration means starting over from scratch each time. (Each iteration builds on the previous one, changing only what the test data says needs changing. Starting over wastes all the learning from earlier rounds.)
-- If the first prototype works, iteration is unnecessary. (Even a working first prototype can usually be improved. Iteration finds optimizations that make the design lighter, cheaper, more reliable, or more efficient.)
-- More iterations always produce a better result. (There are diminishing returns. At some point, further iteration costs more than the improvement is worth. Knowing when to stop is an engineering judgment.)
-- Iteration is a sign of poor planning. (Iteration is a deliberate strategy, not a failure of planning. Even the best-planned designs benefit from real-world testing and refinement.)
+- “Trying again means starting from zero.” You keep the best version and change one thing.
+- “A failed test is lost time.” It tells you what does not work.
+- People say “The more rounds the better”, but that holds only while each one answers a question.
+- “You stop when it is perfect.” You stop when the goal is met.
+- “If it worked once, it works.” Once can be luck.
 
 ## Questions
 
 ```yaml
-- question: "An engineer builds three prototypes of a water pump, each one better than the last. What drove the improvements between versions?"
+- question: "A team changes the wheels and the axle of a model car at once. It gets faster. What do they know?"
   type: multiple-choice
-  options: ["Random changes to see what happens", "Test data from the previous version showing where performance fell short", "Making the pump bigger each time", "Copying a competitor's design"]
-  answer: 1
-  explanation: "Iterative design uses test data to identify specific weaknesses. Each new version targets those weaknesses while preserving what already works. Changes are driven by evidence, not guessing."
+  options: ["The new wheels made it faster, for wheels matter most.", "The new axle made it faster.", "One of the two changes helped, or both.", "Nothing was gained by it."]
+  answer: 2
+  explanation: "With two changes at once you cannot tell which one did it. Undo one and test again."
 
-- question: "The goal of iterative design is to achieve a perfect final product."
+- question: "A lunch box has to keep food cool for 5 hours. Version 3 does so every time. The team should go on until nothing can be improved."
   type: true-false
   answer: false
-  explanation: "The goal is to achieve a product that meets all requirements within the given constraints. Perfection is not achievable -- engineers iterate until the design is good enough, then stop. Knowing when to stop is part of the skill."
+  explanation: "The goal is met. Each further round costs time and money and brings less and less."
 
 - question: "Why do early iterations of a design typically show larger improvements than later ones?"
   type: short-answer
@@ -54,12 +69,22 @@ Assign a multi-round design challenge where students build, test against quantit
 ```
 
 ## Explainer
-The Wright brothers did not build one airplane and fly it perfectly. They built gliders, tested them, measured lift and drag, redesigned the wings, tested again, built a wind tunnel to get better data, redesigned again, and only after years of iterating did they achieve powered flight. This is **iterative design** -- the practice of deliberately cycling through design, build, test, and improve multiple times to converge on a solution that works.
+In 1901 two brothers from Dayton, Ohio, tested a glider at Kitty Hawk, North Carolina. A glider is a plane without a motor. Theirs lifted only a third of what the printed tables promised. What now?
 
-The power of iteration comes from a fundamental truth: **you cannot predict everything from analysis alone**. No matter how carefully you calculate stress in a beam or airflow over a wing, real materials behave in ways that surprise you. Joints loosen. Heat warps components. Users hold the product differently than you expected. Testing reveals these surprises, and each round of iteration addresses them.
+Wilbur and Orville Wright did not just build a bigger one. At home they made a wind tunnel, a box with a fan that blows air past a model. In it they tested one to two hundred small wings, changing one thing at a time.
 
-A disciplined iterative process has a clear structure. After each test, engineers ask three questions: **What worked?** (keep it), **What failed?** (change it), and **What do we still not know?** (test for it next time). This prevents random tinkering. You do not change everything at once -- you change the weakest link, retest, and see if performance improves. Changing one variable at a time also makes it clear what caused any improvement.
+In 1902 the glider built on these numbers flew well. On December 17, 1903, they flew with a motor. The first flight went about 120 feet. The last one went 852 feet in 59 seconds.
 
-One important concept is **diminishing returns**. Your first prototype of a solar water heater might achieve 30% efficiency. After one round of testing and redesign, you might jump to 55%. Another round gets you to 65%. Then 70%. Then 72%. Each iteration costs time and money, but the improvements shrink. At some point, the cost of further iteration exceeds the value of the improvement. Engineers use their requirements to define "good enough" -- when the design meets all requirements, iteration stops, even if further improvement is theoretically possible.
+Their pattern was: set a goal, build, test, read the result, make one change and test again. This is called iteration.
 
-Professional engineering uses different **fidelity levels** across iterations. Early prototypes might be rough cardboard models that test only the basic concept. Middle iterations use more realistic materials and test specific subsystems. Late iterations are near-final versions tested under realistic conditions. This progression from low-fidelity to high-fidelity prototyping saves enormous resources -- it is far cheaper to discover a fundamental flaw using a cardboard model than a precision-machined prototype.
+Try it with a paper plane. The goal is 6 m in all three tries.
+
+1. Version 1 flies 3, 4 and 3 m.
+2. With a clip at the nose it flies 5, 6 and 5 m.
+3. With two clips it flies 6, 7 and 6 m. The goal is met.
+4. With three clips it flies 4, 3 and 4 m. That is too many.
+5. Go back to two clips and stop.
+
+Why one change at a time? If you change two things, you do not know which one helped.
+
+The early rounds usually bring the most, because you find the big mistakes first. Later steps bring little, yet each costs as much as before. So a good designer also asks whether the next round is worth it.

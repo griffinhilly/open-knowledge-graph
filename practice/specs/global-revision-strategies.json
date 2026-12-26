@@ -1,0 +1,909 @@
+{
+ "topic": "global-revision-strategies",
+ "learner": "self",
+ "understand": {
+  "big": "revise the big things first: what the text claims, what belongs in it, the order, what is missing; sentences and commas come last",
+  "why": "a sentence polished today may be cut tomorrow",
+  "far": "look from far away: write one line for each paragraph and read only these lines",
+  "four": "four moves: cut or join, move, add, change the claim",
+  "claim": "often the last paragraph knows more than the first; then the claim at the start has to follow",
+  "reader": "another reader needs another text: other examples, another order, other things explained",
+  "wait": "a night between draft and revision helps you to see what is on the page, not what you meant",
+  "save": "keep the old version; then cutting is easy"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "reads an outline and names the move it needs"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "chooses the claim, order or first step for a draft"
+  },
+  "shuffle": {
+   "claim": "transfer",
+   "does": "tests order and claim with cards"
+  },
+  "reader": {
+   "claim": "produce",
+   "does": "changes a text for another reader"
+  }
+ },
+ "errors": {
+  "cuts-what-is-needed": {
+   "looks": "wants to cut or join",
+   "suggests": "the text seems long",
+   "next": "Would a reader miss this point? Then it stays."
+  },
+  "moves-only": {
+   "looks": "wants to move something",
+   "suggests": "one feels that something is wrong",
+   "next": "Would it be right in any place? If not, moving does not help."
+  },
+  "adds-more": {
+   "looks": "wants to add something",
+   "suggests": "more seems safer",
+   "next": "Say which question of the reader is still open. If there is none, add nothing."
+  },
+  "blames-the-claim": {
+   "looks": "wants to change the claim",
+   "suggests": "the claim and the text do not agree",
+   "next": "Look at all paragraphs: do most of them serve the claim?"
+  },
+  "polishes-too-early": {
+   "looks": "works on sentences or commas first",
+   "suggests": "small mistakes are easy to see",
+   "next": "Ask whether this sentence will still be there tomorrow."
+  },
+  "keeps-the-old-plan": {
+   "looks": "holds on to the first plan or to what cost effort",
+   "suggests": "it was hard work",
+   "next": "Look at what the draft shows now, not at what you had planned."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-move",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "groups": {
+     "c": "Cut or join: something is there twice or serves nothing",
+     "m": "Move: all is there, in an order that does not help",
+     "a": "Add: the reader has a question that nothing answers",
+     "t": "Change the claim: the paragraphs show something else"
+    },
+    "items": [
+     {
+      "t": "Claim: the club needs a new room. 1 the roof drips. 2 water comes through the roof. 3 there is no light in winter.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the club needs a new room. 1 what the new room costs. 2 the roof drips. 3 there is no light in winter.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the club needs a new room, and there is one. 1 the roof drips. 2 there is no light in winter.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the club needs a new room. 1 the roof was mended in May. 2 the new lamps are fine. 3 the members like the room.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: my grandmother was strict. 1 she let us sleep in the hay. 2 she laughed when the vase broke. 3 she gave us the key.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: my grandmother was generous. 1 she let us sleep in the hay. 2 how hay is made. 3 she gave us the key.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: my grandmother was generous. 1 what the lost key led to. 2 how she gave us the key. 3 who she was.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: my grandmother was generous even to people she did not like. 1 she let us sleep in the hay. 2 she gave us the key.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: board games are better than we think, for three reasons. 1 one talks. 2 one learns to lose.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: board games are for bad weather. 1 we play in the park. 2 we play at the lake. 3 we play on the train.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: board games bring people together. 1 one talks. 2 my aunt’s visit. 3 my first game was blue. 4 one laughs.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: board games bring people together. 1 the evening ends in laughter. 2 at first nobody wants to play. 3 the first round is quiet.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "How to plant a bulb. 1 water it. 2 put it into the hole. 3 dig a hole.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "How to plant a bulb. 1 dig a hole. 2 put the bulb into it. 3 done.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "How to plant a bulb. 1 dig a hole. 2 my neighbor’s car. 3 put the bulb in. 4 cover it and water it.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: planting bulbs is hard. 1 the hole takes a minute. 2 one cannot do much wrong. 3 the rain does the rest.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: the bus is cheaper than the car. 1 what the bus costs in a year. 2 how much a yearly ticket saves on the bus.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the bus is cheaper than the car. 1 so we save 900 dollars. 2 what the car costs. 3 what the bus costs.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the bus is cheaper than the car. 1 on the bus I read. 2 on the bus I meet friends. 3 on the bus I sleep.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: the bus is cheaper than the car. 1 what the bus costs. 2 what the car costs. 3 once more what the bus costs.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the hero lies out of fear. 1 the first lie. 2 the second lie. 3 the writer’s birthday. 4 the last lie.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the hero lies out of fear. 1 he lies to protect his brother. 2 he lies to save the dog. 3 he lies to cheer up his mother.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: the hero lies out of fear and pays for it. 1 the first lie. 2 the second lie.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: the hero lies more and more easily. 1 the last lie. 2 the first lie. 3 the second lie.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Letter: may we use the hall? 1 thanks in advance. 2 who we are. 3 which day we mean. 4 what we ask for.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Letter: may we use the hall? 1 who we are and what we ask for. 2 which day. 3 the history of the hall. 4 who cleans up.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Letter: may we use the hall? 1 the yard is bigger. 2 the yard is free on Friday. 3 the yard costs nothing.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Letter: may we use the hall? 1 what we ask for. 2 who we are. 3 who cleans up.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: our town has no history. 1 the old mill. 2 the hidden cellar. 3 the letter of 1790.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "a": "adds-more"
+      }
+     },
+     {
+      "t": "Claim: our town once had a river that is now gone. 1 the old mill. 2 the three bridges.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "m": "moves-only",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: our town once had a river. 1 the old mill. 2 the three bridges. 3 the bridges, seen from the mill.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "m": "moves-only",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     },
+     {
+      "t": "Claim: our town lost its river. 1 today there is a road. 2 the old mill used the water. 3 in 1902 the water was led away.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "c": "cuts-what-is-needed",
+       "a": "adds-more",
+       "t": "blames-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-revision",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Draft: “Cooking is a duty.” The paragraphs: the song while stirring, the joke with the flour, the smell in the hall.",
+      "a": "Our kitchen is where we are happiest.",
+      "no": {
+       "Cooking is a duty that takes a lot of time.": "keeps-the-old-plan",
+       "Cooking has a long history in all countries of the world.": "adds-more"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Draft: “The new bell is good.” The paragraphs: nobody hears it, two classes came late, it sounds like a phone.",
+      "a": "The new bell does not do its job.",
+      "no": {
+       "The new bell is good, but it cost a lot of money.": "keeps-the-old-plan",
+       "The new bell is very, very good.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Your draft has no clear claim, two paragraphs are the same, and there are nine spelling mistakes.",
+      "a": "with the claim",
+      "no": {
+       "with the nine spelling mistakes, since they are quick": "polishes-too-early",
+       "with cutting a third of every paragraph": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your friend has 20 minutes for you.",
+      "a": "“What do you think I want to say?”",
+      "no": {
+       "“Are all the commas in the right place?”": "polishes-too-early",
+       "“Do you like it as much as I do?”": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You wrote for your class. Now your grandmother’s choir will read the same text on your trip.",
+      "a": "what has to be explained and which examples you choose",
+      "no": {
+       "the length of the sentences and the size of the letters": "polishes-too-early",
+       "nothing, since the trip was the same trip": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The best sentence of the draft stands in the last paragraph: “We had not been lost; we had been slow.”",
+      "a": "The draft has found its claim at the end.",
+      "no": {
+       "The last paragraph is too long.": "cuts-what-is-needed",
+       "The sentence needs a comma in place of the semicolon.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "At the end of your draft you find its best sentence: “We had not been lost; we had been slow.” You try it at the start. The paragraphs still tell how you got lost.",
+      "a": "read each paragraph: does it show “slow” or “lost”?",
+      "no": {
+       "correct the mistakes in the first paragraph": "polishes-too-early",
+       "put the sentence back, for the paragraphs were there first": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "One paragraph cost you a whole evening. It does not serve the claim.",
+      "a": "Put it into another file and take it out here.",
+      "no": {
+       "Keep it, because so much work is in it.": "keeps-the-old-plan",
+       "Put it in the middle, where it is less noticeable.": "moves-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You write one line for each paragraph. For paragraph 4 you need three lines.",
+      "a": "There are three thoughts in one paragraph.",
+      "no": {
+       "It is the most important paragraph of the text.": "keeps-the-old-plan",
+       "It has too many commas in it.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "For paragraph 5 you cannot find a line at all.",
+      "a": "It may have no job in this text.",
+      "no": {
+       "It is too short and needs more examples.": "adds-more",
+       "Its first word should be a stronger one.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Order of three reasons for a longer break: the weakest is about the weather, the strongest about eating.",
+      "a": "a good one first, the weakest in the middle, the strongest last",
+      "no": {
+       "the order in which they came to your mind while writing": "keeps-the-old-plan",
+       "the weakest last, since the reader is tired by then": "moves-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The reader says, “I was lost after the second paragraph.” You look: paragraph 3 uses a word that is explained in 6.",
+      "a": "Move the explanation to the first use.",
+      "no": {
+       "Cut the word and also paragraph 3.": "cuts-what-is-needed",
+       "Print the word in bold in paragraph 3.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The reader asks, “And what did the others think?” Your text is about a quarrel.",
+      "a": "a sign that something is missing",
+      "no": {
+       "a sign that the text is too long": "cuts-what-is-needed",
+       "a sign that your friend has read badly": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You have changed the claim. The title is still the old one.",
+      "a": "Change it, too, and the first and last sentence with it.",
+      "no": {
+       "Leave it, for titles have nothing to do with the claim.": "keeps-the-old-plan",
+       "See whether it is spelled correctly.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want to test the order without the computer.",
+      "a": "one card per paragraph, and shuffle them",
+      "no": {
+       "one color for each kind of spelling mistake": "polishes-too-early",
+       "read the text as you wrote it, twice in a row": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You shuffle the cards of a story, and every order works equally well.",
+      "a": "the links: because, therefore, until",
+      "no": {
+       "the shortest of the cards": "cuts-what-is-needed",
+       "the numbers on the cards": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three paragraphs each have a small remark on money. The claim: “We can afford the trip.”",
+      "a": "bring the three remarks into one paragraph",
+      "no": {
+       "write a fourth remark at the end of the text": "adds-more",
+       "leave them, since they came to you there": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have an evening for the revision, and the text is due the next morning.",
+      "a": "first claim and order, then one look at the spelling",
+      "no": {
+       "first each comma, then the claim if there is time": "polishes-too-early",
+       "write it all again from the start with a new subject": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The text explains a card game to beginners. In paragraph 1 you tell a trick for experts.",
+      "a": "Put it at the end or leave it out.",
+      "no": {
+       "Leave it there, since it is a very good trick.": "keeps-the-old-plan",
+       "Add two more tricks for experts.": "adds-more"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You read aloud and stumble five times over long sentences. The order and the claim are right.",
+      "a": "Now it is time for the sentences.",
+      "no": {
+       "It is time to look for a new claim.": "keeps-the-old-plan",
+       "It is time to change the order again.": "moves-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A draft begins with a paragraph on how hard it was to find a subject.",
+      "a": "for the writer, not for the reader",
+      "no": {
+       "for the reader, if it gets longer": "adds-more",
+       "for the title, if you shorten it": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your claim: “All pets make us calm.” One paragraph tells how the parrot screams at night.",
+      "a": "narrow the claim: “Some pets make us calm.”",
+      "no": {
+       "cut the parrot and tell nobody": "cuts-what-is-needed",
+       "call the parrot “lively” instead": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You have cut so much that the text jumps.",
+      "a": "write a linking sentence at each jump",
+      "no": {
+       "put back all that you have cut": "keeps-the-old-plan",
+       "cut the places before and after the jump": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The computer marks a word in red while you move paragraphs.",
+      "a": "Go on moving; the word can wait.",
+      "no": {
+       "Stop and look for all red words in the text.": "polishes-too-early",
+       "Cut the paragraph with the red word.": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two friends give opposite advice: “more examples” and “fewer examples.”",
+      "a": "the claim: which example shows it best?",
+      "no": {
+       "the friend whom you have known longer": "keeps-the-old-plan",
+       "the number of words that you have now": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Plan: five paragraphs. In the draft, paragraph 2 has become a page, the others three lines each.",
+      "a": "Your real subject may be in paragraph 2.",
+      "no": {
+       "You must shorten paragraph 2 to three lines.": "cuts-what-is-needed",
+       "You should number the paragraphs.": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You ask a program to “improve” your draft. It makes the sentences smooth. The claim is still missing.",
+      "a": "the last step before the first",
+      "no": {
+       "all that a draft needs": "keeps-the-old-plan",
+       "a revision of the whole": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The text is right for your class. Your teacher asks for a version for the parents’ evening.",
+      "a": "What do the parents want to know or decide?",
+      "no": {
+       "Which words could I make more polite?": "polishes-too-early",
+       "How can I keep as much as possible?": "keeps-the-old-plan"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You find that paragraph 1 and the last paragraph say the same, word for word.",
+      "a": "saying what the reader knows now that was open at the start",
+      "no": {
+       "cutting the first paragraph and starting at once with the second": "cuts-what-is-needed",
+       "replacing five words by others with the same meaning": "polishes-too-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have revised the big things. What proves that it worked?",
+      "a": "A new reader can say your claim in one sentence.",
+      "no": {
+       "There is not one mistake in the spelling.": "polishes-too-early",
+       "You like the text better than the day before.": "keeps-the-old-plan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paragraph-cards",
+   "can": "shuffle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a finished text of yours with at least five paragraphs"
+     },
+     {
+      "d": "a printed article with six to ten paragraphs"
+     },
+     {
+      "d": "this outline: Claim: “Our street needs a bench.” 1 Mrs. Lee is 80. 2 benches come in many colors. 3 the way from the bus to the shop is long. 4 Mrs. Lee has to rest on the way. 5 a bench costs 300 dollars. 6 where it could stand."
+     },
+     {
+      "d": "this outline: Claim: “Camping is relaxing.” 1 the tent fell down. 2 we laughed until midnight. 3 it rained. 4 the soup had sand in it. 5 my brother, who never talks, talked. 6 we want to go again."
+     }
+    ]
+   },
+   "materials": "paper for cards, scissors, pencil",
+   "setup": "take {d}",
+   "ask": "write one line per paragraph on a card, and the claim on a card of its own | turn the claim over; read only the paragraph cards: what do they show together? write it down | turn the claim up: does it agree? if not, write a new claim | lay out two other orders and choose the best; say why | take one card out: does anyone miss it? | write a card for what is missing | write down your plan in three lines: cut …, move …, add …",
+   "watch": [
+    {
+     "see": "the old order seems the only right one",
+     "means": "you are used to it",
+     "next": "begin with the last card for a try"
+    },
+    {
+     "see": "you sort out no card at all",
+     "means": "ask of each one: what would the reader not know without it?",
+     "next": "two similar cards can become one"
+    },
+    {
+     "see": "the claim fits only half of the cards",
+     "means": "you have two texts or a claim that is too narrow",
+     "next": "choose, or widen it"
+    },
+    {
+     "see": "you begin to correct words on the cards",
+     "means": "that is the next stage",
+     "next": "turn the cards over and tell the text aloud"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "another-reader",
+   "can": "reader",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a report on a trip, written for those who came along",
+      "n": "somebody who will go next year"
+     },
+     {
+      "o": "the rules of a game that you play often",
+      "n": "somebody of eight who has never played it"
+     },
+     {
+      "o": "a letter asking your class to bring books for a swap",
+      "n": "the librarian, who fears for the books"
+     },
+     {
+      "o": "a text on why you like a certain song",
+      "n": "your grandfather, who does not know this kind of music"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "first version: {o}; new reader: {n}",
+   "ask": "write the first version in six to eight sentences, or take one that you have | write three questions that the new reader would ask | mark in the first version: still needed, not needed, must be explained | write the new version without copying whole sentences; begin with what this reader wants to know | lay both side by side: what has gone, what is new, what has moved? | check: does the new version answer all three questions?",
+   "watch": [
+    {
+     "see": "you only changed the greeting",
+     "means": "the reader has not changed the text yet",
+     "next": "answer their first question in the first sentence"
+    },
+    {
+     "see": "the new version is twice as long",
+     "means": "you explain everything",
+     "next": "explain only what this reader needs"
+    },
+    {
+     "see": "you talk down to the reader",
+     "means": "short words are fine, praise and warnings are not",
+     "next": "write as to a guest"
+    },
+    {
+     "see": "both versions have the same order",
+     "means": "perhaps, but the questions are others",
+     "next": "begin with the question that is most urgent"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one line per paragraph with reasons beside it": "essay-organization",
+  "stages of writing in general": "revision-and-editing",
+  "sentences and commas": "sentence-level-editing"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/revising-drafts/",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
+  "all drafts invented; plain reasoning"
+ ],
+ "lines": {
+  "move": "An outline: the claim and what each paragraph does. Which move helps most?",
+  "move.c": "one part repeats another or has nothing to do with the claim",
+  "move.m": "nothing is missing or too much, but the reader gets something too early or too late",
+  "move.a": "the claim promises something that no paragraph gives",
+  "move.t": "the paragraphs agree with one another but not with the claim",
+  "move.c1": "Paragraphs 1 and 2 say the same.",
+  "move.m1": "The price comes before the reader knows why.",
+  "move.a1": "Which room is there? Nobody says.",
+  "move.t1": "All three speak for the old room.",
+  "move.t2": "These stories show someone generous.",
+  "move.c2": "How hay is made says nothing about her.",
+  "move.m2": "The end of the story comes before its beginning.",
+  "move.a2": "No paragraph shows somebody she did not like.",
+  "move.a3": "The third reason has been promised.",
+  "move.t3": "The draft shows that they go everywhere.",
+  "move.c3": "The color of the first game serves nothing.",
+  "move.m3": "The end of the evening stands first.",
+  "move.m4": "All steps are there, back to front.",
+  "move.a4": "Which side is up? Is earth put on it, and water?",
+  "move.c4": "The car does not belong here.",
+  "move.t4": "The paragraphs show how easy it is.",
+  "move.a5": "What does the car cost?",
+  "move.m5": "The result stands before the sums.",
+  "move.t5": "The draft is about time and people, not about money.",
+  "move.c5": "The first price is told twice.",
+  "move.c6": "The birthday explains no lie.",
+  "move.t6": "He lies for others, not from fear.",
+  "move.a6": "Nothing shows how he pays.",
+  "move.m6": "“More and more” needs the order in time.",
+  "move.m7": "The request comes last; thanks come first.",
+  "move.c7": "The person who gives the key knows the hall.",
+  "move.t7": "The letter really asks for the yard.",
+  "move.a7": "On which day?",
+  "move.t8": "The draft shows a lot of history.",
+  "move.a8": "What happened to the river?",
+  "move.c8": "Paragraph 3 brings nothing new.",
+  "move.m8": "Today stands before the past that explains it.",
+  "plan.i1": "Which claim fits the paragraphs?",
+  "plan.i1.why": "All three show joy.",
+  "plan.i2": "Which claim fits the paragraphs?",
+  "plan.i2.why": "The draft has shown the opposite of the plan.",
+  "plan.i3": "Where do you begin?",
+  "plan.i3.why": "The claim decides which paragraphs stay, and so which mistakes stay, too.",
+  "plan.i4": "Which question brings you most at this stage?",
+  "plan.i4.why": "If your friend names something else, the big things need work.",
+  "plan.i5": "What changes first?",
+  "plan.i5.why": "The class was there. The choir was not.",
+  "plan.i6": "What does this tell you?",
+  "plan.i6.why": "Now look whether the beginning leads there.",
+  "plan.i7": "What is the next step?",
+  "plan.i7.why": "A new claim puts new questions to every paragraph.",
+  "plan.i8": "What do you do?",
+  "plan.i8.why": "Work is no reason for the reader. In another file, nothing is lost.",
+  "plan.i9": "What does this suggest?",
+  "plan.i9.why": "Divide it, or keep the thought that serves.",
+  "plan.i10": "What does this suggest?",
+  "plan.i10.why": "First find out what it is for. If it is for nothing, it goes.",
+  "plan.i11": "Which order often works?",
+  "plan.i11.why": "The beginning and the end stay in the mind.",
+  "plan.i12": "What fits best here?",
+  "plan.i12.why": "The explanation exists. It comes too late.",
+  "plan.i13": "What is this question?",
+  "plan.i13.why": "In a quarrel, one side alone leaves a hole.",
+  "plan.i14": "What do you do?",
+  "plan.i14.why": "Title, beginning and end make the promise.",
+  "plan.i15": "What is quick?",
+  "plan.i15.why": "Cards can lie in ten orders within ten minutes.",
+  "plan.i16": "What may be missing?",
+  "plan.i16.why": "If nothing leads to the next thing, the order does not matter to anyone.",
+  "plan.i17": "What helps the reader?",
+  "plan.i17.why": "Together they become an argument.",
+  "plan.i18": "How do you use it?",
+  "plan.i18.why": "If time runs out, the bigger part is done.",
+  "plan.i19": "What do you do?",
+  "plan.i19.why": "Beginners cannot use it before they know the rules.",
+  "plan.i20": "What stage are you at?",
+  "plan.i20.why": "The big things stand. Now polishing is worth it.",
+  "plan.i21": "What is this paragraph for?",
+  "plan.i21.why": "Many drafts have such a run-up. Cut it.",
+  "plan.i22": "What is an honest way out?",
+  "plan.i22.why": "The draft has found a limit of the claim. That makes it better.",
+  "plan.i23": "What do you do now?",
+  "plan.i23.why": "After big moves the joints need care.",
+  "plan.i24": "What do you do?",
+  "plan.i24.why": "The paragraph may still disappear.",
+  "plan.i25": "What helps you to decide?",
+  "plan.i25.why": "Perhaps one strong example takes the place of three weak ones.",
+  "plan.i26": "What does the draft tell you?",
+  "plan.i26.why": "Where one has much to say, there is often something to find.",
+  "plan.i27": "What has been done?",
+  "plan.i27.why": "Smooth sentences can hide that a text says nothing. What to say is still your decision.",
+  "plan.i28": "What do you ask yourself first?",
+  "plan.i28.why": "The question of the reader sets the new order.",
+  "plan.i29": "What would make the end better?",
+  "plan.i29.why": "An end may come back to the beginning, with something won on the way.",
+  "plan.i30": "What fits best here?",
+  "plan.i30.why": "That was the aim of the big changes."
+ }
+}

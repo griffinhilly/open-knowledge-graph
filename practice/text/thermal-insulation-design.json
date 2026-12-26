@@ -1,0 +1,206 @@
+{
+ "title": "Thermal insulation design",
+ "intro": "You are learning how to slow down heat. You add the values of layers, see which way of heat a part blocks and plan a cover.",
+ "errors": {
+  "multiplies-r": {
+   "means": "You may have multiplied the R-values.",
+   "next": "Add them, because the layers stand one behind the other."
+  },
+  "saves-the-same": {
+   "means": "You may think that each layer saves the same amount.",
+   "next": "Ask how much is still being lost when the next layer goes on."
+  },
+  "turns-it-round": {
+   "means": "You may have taken a higher R to mean more loss.",
+   "next": "Remember that R stands for resistance, like a thicker coat."
+  },
+  "forgets-a-part": {
+   "means": "The area or the difference in temperature may be missing.",
+   "next": "Write down area, difference and R before you reckon."
+  },
+  "slips-in-reckoning": {
+   "means": "The answer may be off by a factor.",
+   "next": "Reckon area × difference first, and then divide by R."
+  },
+  "tell-as-d": {
+   "means": "Any solid part can seem to work against conduction.",
+   "next": "Ask whether two things touch and heat passes through, or whether something flows or shines."
+  },
+  "tell-as-v": {
+   "means": "A cover or layer can seem to work against moving air.",
+   "next": "Ask whether air or water would carry the heat off here."
+  },
+  "tell-as-r": {
+   "means": "A shiny, light or thin part can seem to be about radiation.",
+   "next": "Ask whether it would also help in empty space."
+  }
+ },
+ "tasks": {
+  "add-the-layers": {
+   "title": "Add the layers",
+   "about": "This checks that you can add R-values and work out what a layer saves."
+  },
+  "what-does-this-part-do": {
+   "title": "What does this part do?",
+   "about": "This checks that you can tell which way of heat a part blocks."
+  },
+  "design-on-a-budget": {
+   "title": "Design on a budget",
+   "materials": "paper, pencil and ruler\nPrice list (made up): newspaper layer R 1, 1 coin; wool R 3, 2 coins; foam R 5, 4 coins; foil against shine, 1 coin; tape against drafts, 1 coin",
+   "setup": "Draw a cover for {t}. You have 10 coins.\nMind this: {p}.",
+   "say": "1. Name the ways by which heat gets in or out.\n2. Choose layers and add up R and coins.\n3. Draw it from the side, with every layer named.\n4. Compare with one solution:\n{a}\n5. Which coin did you spend last, and did it bring as much as the first?",
+   "watch": [
+    {
+     "see": "If you spend everything on R and nothing on tape:",
+     "means": "A draft carries heat past the best foam.",
+     "next": "Close the gaps first."
+    },
+    {
+     "see": "If you squeeze thick wool into a thin gap:",
+     "means": "Without its air it is worth little.",
+     "next": "Draw it loose."
+    },
+    {
+     "see": "If you want as much as possible in every case:",
+     "means": "The last layer saves least.",
+     "next": "Ask whether two coins less would do."
+    }
+   ],
+   "safety": "Use paper only. Nothing is heated or put near a stove. Real animals need air as well as warmth.",
+   "values": {
+    "foil 1, tape 1, foam 4, wool 2 and 2: R 11 for 10 coins": "Foil 1, tape 1, foam 4, and two wool layers at 2 coins each give R 11 for 10 coins.",
+    "tape 1, foil 1, wool 2 four times: R 12 for 10 coins": "Tape 1, foil 1, and four wool layers at 2 coins each give R 12 for 10 coins.",
+    "foam 4 below, wool 2 and 2 in the walls, tape 1, newspaper 1, kept dry: R 12 for 10 coins": "Foam at 4 coins goes below and two wool layers at 2 coins each in the walls. Add tape 1 and newspaper 1, and keep it dry. This gives R 12 for 10 coins.",
+    "wool curtains 2 twice, foil 1, tape 1, foam board 4 for the night: R 11 for 10 coins": "Two wool curtains at 2 coins each, foil 1, tape 1 and a foam board at 4 coins for the night give R 11 for 10 coins.",
+    "foam 4 twice, tape 1, foil 1: R 10 for 10 coins": "Two foam layers at 4 coins each, tape 1 and foil 1 give R 10 for 10 coins.",
+    "foil 1 and foam 4 on the roof, wool 2 on the sunny side; leave the shady side open: 7 coins are enough": "Foil 1 and foam 4 go on the roof and wool 2 on the sunny side. The shady side stays open, and 7 coins are enough."
+   }
+  },
+  "mend-the-warm-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. What does this person feel or see that makes them say so?\n2. Where does the heat go, from where to where? Then compare:\n{e}\n3. Write the claim again with the word “heat” in it.\n4. Think of a test on paper: what would you compare with what?",
+   "watch": [
+    {
+     "see": "If you say “cold comes in”:",
+     "means": "People talk like that, but it is the heat that goes out.",
+     "next": "Draw an arrow from warm to cold."
+    },
+    {
+     "see": "If you agree because you have felt it:",
+     "means": "Your hand feels how fast heat leaves, not the temperature.",
+     "next": "Ask what a thermometer would say."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "it makes no heat; it slows down the loss of yours": "It makes no heat; it slows down the loss of yours.",
+    "the blanket keeps the heat out, so it melts more slowly": "The blanket keeps the heat out, so it melts more slowly.",
+    "cold does not move; heat goes from warm to cold and is slowed down": "Cold does not move; heat goes from warm to cold and is slowed down.",
+    "the loss falls to half; the next 10 cm save only a third of what is left": "The loss falls to half; the next 10 cm save only a third of what is left.",
+    "both have the temperature of the room; metal takes heat from your hand faster": "Both have the temperature of the room; metal takes heat from your hand faster.",
+    "4 cm of foam can hold as much as 72 cm of brick": "4 cm of foam can hold as much as 72 cm of brick.",
+    "stuffed tight it loses the air that does the work": "Stuffed tight it loses the air that does the work."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the total R-value? Tap one. Then tap the check mark.",
+  "num.i1.why": "1 + 10 + 1 = 12.",
+  "num.i2": "What is the total R-value? Tap one. Then tap the check mark.",
+  "num.i2.why": "13 + 5 = 18.",
+  "num.i3": "What is the total R-value? Tap one. Then tap the check mark.",
+  "num.i3.why": "19 + 30 = 49.",
+  "num.i4": "What is the total R-value? Tap one. Then tap the check mark.",
+  "num.i4.why": "2 + 2 + 2 = 6.",
+  "num.i5": "How much is missing? Tap one. Then tap the check mark.",
+  "num.i5.why": "20 − 6 = 14 is missing.",
+  "num.i6": "How many inches make R 30? Tap one. Then tap the check mark.",
+  "num.i6.why": "30 ÷ 5 = 6 inches.",
+  "num.i7": "How many more inches? Tap one. Then tap the check mark.",
+  "num.i7.why": "48 are missing, and 48 ÷ 3 = 16.",
+  "num.i8": "What happens to the heat loss? Tap one. Then tap the check mark.",
+  "num.i8.why": "Twice the resistance means half the loss.",
+  "num.i9": "What happens to the heat loss? Tap one. Then tap the check mark.",
+  "num.i9.why": "Four times the resistance means a quarter of the loss.",
+  "num.i10": "What is it at R 40? Tap one. Then tap the check mark.",
+  "num.i10.why": "100 ÷ 4 = 25.",
+  "num.i11": "What is it at R 3? Tap one. Then tap the check mark.",
+  "num.i11.why": "120 ÷ 3 = 40.",
+  "num.i12": "How much does the step from 4 to 6 save? Tap one. Then tap the check mark.",
+  "num.i12.why": "30 − 20 = 10.",
+  "num.i13": "Will the second, equal layer save as much? Tap one. Then tap the check mark.",
+  "num.i13.why": "The second layer only works on what is still being lost.",
+  "num.i14": "How much is lost each hour? Tap one. Then tap the check mark.",
+  "num.i14.why": "4,000 ÷ 20 = 200.",
+  "num.i15": "How much is lost each hour? Tap one. Then tap the check mark.",
+  "num.i15.why": "1,500 ÷ 10 = 150.",
+  "num.i16": "How much is lost each hour? Tap one. Then tap the check mark.",
+  "num.i16.why": "The difference is 50, and 3,000 ÷ 15 = 200.",
+  "num.i17": "How does Tuesday's loss compare? Tap one. Then tap the check mark.",
+  "num.i17.why": "The difference is 20 instead of 10.",
+  "num.i18": "Which one loses more? Tap one. Then tap the check mark.",
+  "num.i18.why": "10 ÷ 2 = 5 and 90 ÷ 18 = 5.",
+  "num.i19": "Which one loses more? Tap one. Then tap the check mark.",
+  "num.i19.why": "10 comes from 20 ÷ 2, against 5 from 80 ÷ 16.",
+  "num.i20": "Which one insulates best? Tap one. Then tap the check mark.",
+  "num.i20.why": "The smallest number lets the least through.",
+  "num.i21": "How many times as well does water conduct? Tap one. Then tap the check mark.",
+  "num.i21.why": "0.6 ÷ 0.024 = 25, so wet wool is poor.",
+  "num.i22": "How many times as good is foam for each cm? Tap one. Then tap the check mark.",
+  "num.i22.why": "72 ÷ 4 = 18.",
+  "num.i23": "Which gives more R for each dollar? Tap one. Then tap the check mark.",
+  "num.i23.why": "A gives 0.4 of R for each dollar, against 0.3 for B.",
+  "num.i24": "After how many years is it paid for? Tap one. Then tap the check mark.",
+  "num.i24.why": "300 ÷ 60 = 5 years.",
+  "num.i25": "After how many years is step 2 paid for? Tap one. Then tap the check mark.",
+  "num.i25.why": "100 ÷ 10 = 10 years, while step 1 took 2.",
+  "num.i26": "How much R was lost? Tap one. Then tap the check mark.",
+  "num.i26.why": "12 − 7 = 5 is lost, because the trapped air is gone.",
+  "num.i27": "By how much, roughly, with R 8? Tap one. Then tap the check mark.",
+  "num.i27.why": "With twice the R, half the heat gets in.",
+  "num.i28": "How much heat do you lose now? Tap one. Then tap the check mark.",
+  "num.i28.why": "You now have R 4 instead of R 2.",
+  "num.i29": "Which R does it need? Tap one. Then tap the check mark.",
+  "num.i29.why": "400 ÷ 50 = 8.",
+  "num.i30": "How many sheets of board are as good as the foam? Tap one. Then tap the check mark.",
+  "num.i30.why": "10 ÷ 0.5 = 20 sheets.",
+  "num.i31": "Which one holds the heat better? Tap one. Then tap the check mark.",
+  "num.i31.why": "Through the hole, air carries the heat past the wall.",
+  "tell": "Which way of heat does this part mainly stop? Tap one. Then tap the check mark.",
+  "tell.d": "It keeps heat from being passed on through matter.",
+  "tell.v": "It keeps air or water from moving and carrying heat.",
+  "tell.r": "It throws back heat that travels like light.",
+  "tell.r1": "Wood passes little heat on.",
+  "tell.r2": "Cork is full of tiny air cells and passes little on.",
+  "tell.r3": "Bare metal would pass the heat on.",
+  "tell.r4": "The rug passes less heat on than stone takes.",
+  "tell.r5": "The strip breaks the metal bridge.",
+  "tell.r6": "The pad lies between you and the cold bench.",
+  "tell.r7": "The frozen ground would draw heat from you.",
+  "tell.r8": "A wet glove would pass far more heat on.",
+  "tell.r9": "Less heat goes into the ground.",
+  "tell.r10": "Paper and air lie between your hand and the cup.",
+  "tell.r11": "No draft gets through.",
+  "tell.r12": "The wind cannot blow the warm air away.",
+  "tell.r13": "Warm air and steam cannot rise off.",
+  "tell.r14": "Without the wool, the air would turn round and round.",
+  "tell.r15": "Cold air from the window cannot flow into the room.",
+  "tell.r16": "The gap is too narrow for a flow.",
+  "tell.r17": "Without the flap, warm air would rise out.",
+  "tell.r18": "Your body has to warm that water only once.",
+  "tell.r19": "The warm air stays below.",
+  "tell.r20": "Warm air cannot rise out at the neck.",
+  "tell.r21": "The foil throws their heat back.",
+  "tell.r22": "Heat is thrown back like light.",
+  "tell.r23": "Sunlight is thrown back.",
+  "tell.r24": "White throws back sunlight.",
+  "tell.r25": "In empty space, heat can only shine away.",
+  "tell.r26": "The sheet throws heat back into the room.",
+  "tell.r27": "The film throws back heat and still lets you look out.",
+  "tell.r28": "Light colors take up less sunlight.",
+  "tell.r29": "The leaves no longer shine their heat to the cold sky.",
+  "tell.r30": "Sunlight is thrown back, layer by layer."
+ }
+}

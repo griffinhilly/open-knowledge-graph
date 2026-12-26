@@ -1,0 +1,576 @@
+{
+ "topic": "dilations",
+ "learner": "self",
+ "understand": {
+  "def": "a dilation moves every point along the line from a center, to k times its distance from the center",
+  "k": "k over 1: larger; between 0 and 1: smaller; negative: on the other side of the center, like a half turn and then scaled",
+  "keep": "angles, shape and directions stay; each side is parallel to the old one, or on the same line",
+  "len": "lengths are multiplied by the size of k, areas by k · k",
+  "rule": "with the center (0, 0): (x, y) goes to (kx, ky)",
+  "other": "with another center: take the steps from the center, multiply them, and go from the center again",
+  "fix": "only the center stays (unless k = 1)"
+ },
+ "can": {
+  "point": {
+   "claim": "produce",
+   "does": "finds the new point for center (0, 0)"
+  },
+  "area": {
+   "claim": "produce",
+   "does": "finds how areas change"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "works with other centers, negative factors, backward, and finds slips"
+  },
+  "rays": {
+   "claim": "produce",
+   "does": "enlarges a drawing by rays from a center and tests it"
+  }
+ },
+ "errors": {
+  "drops-the-minus-of-k": {
+   "looks": "leaves out the minus of the factor",
+   "suggests": "a negative factor sends the point to the other side of the center",
+   "next": "on which side of the center should it land?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "forgets-the-center": {
+   "looks": "forgets that the center stays",
+   "suggests": "its distance from itself is 0",
+   "next": "what is 5 · 0?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "keeps-a-minus-in-the-area": {
+   "looks": "keeps the minus for the area",
+   "suggests": "the area grows by k · k, and that is positive",
+   "next": "what is (−2) · (−2)?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "scales-the-angles": {
+   "looks": "changes the angles together with the lengths",
+   "suggests": "the shape stays, so the angles stay",
+   "next": "what do the angles of a triangle add up to?"
+  },
+  "scales-the-slope": {
+   "looks": "scales the slope",
+   "suggests": "up and across grow alike, so the slope stays",
+   "next": "what are the new steps up and across?"
+  },
+  "squares-a-length": {
+   "looks": "squares the factor for a length",
+   "suggests": "only areas grow by the square",
+   "next": "is a side a length or an area?"
+  },
+  "takes-a-fraction-for-a-minus": {
+   "looks": "takes a factor under 1 for a negative one",
+   "suggests": "a fraction brings closer; only a minus changes the side",
+   "next": "is the factor below 0 or between 0 and 1?"
+  },
+  "takes-a-minus-for-a-mirror": {
+   "looks": "takes a negative factor for a mirror flip",
+   "suggests": "it is a half turn around the center",
+   "next": "can you turn the figure to get it, or must you flip the paper?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "uses-the-wrong-center": {
+   "looks": "works as if the center were another point",
+   "suggests": "the center stays in place; all steps are counted from it",
+   "next": "how many steps is it from the center to the point?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-the-point-lands",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "dilate"
+    ]
+   }
+  },
+  {
+   "id": "how-the-area-changes",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "area",
+     "factor"
+    ]
+   }
+  },
+  {
+   "id": "center-and-factor",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "dil",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Center (0, 0), factor 3. A(2, −1)",
+      "a": "(6, −3)",
+      "no": {
+       "(5, 2)": "adds-instead-of-scaling",
+       "(6, −1)": "changes-one-number-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Center (0, 0), factor 1/2. A(−6, 8)",
+      "a": "(−3, 4)",
+      "no": {
+       "(−12, 16)": "scales-the-wrong-way",
+       "(3, 4)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Center (0, 0), factor −2. A(3, 1)",
+      "a": "(−6, −2)",
+      "no": {
+       "(6, 2)": "drops-the-minus-of-k",
+       "(1, −1)": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Center (1, 1), factor 2. A(4, 3)",
+      "a": "(7, 5)",
+      "no": {
+       "(8, 6)": "uses-the-wrong-center",
+       "(6, 5)": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Center (2, 0), factor 3. A(2, 5)",
+      "a": "(2, 15)",
+      "no": {
+       "(6, 15)": "uses-the-wrong-center",
+       "(2, 8)": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Center (5, 5), factor 1/2. A(1, 9)",
+      "a": "(3, 7)",
+      "no": {
+       "(0.5, 4.5)": "uses-the-wrong-center",
+       "(−3, 13)": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A is 5 cm from the center. The factor is 3/4.",
+      "a": "3.75 cm",
+      "no": {
+       "4.25 cm": "adds-instead-of-scaling",
+       "6 2/3 cm": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A lands on A′. The center is O. OA = 4, OA′ = 10, on the same side.",
+      "a": "2.5",
+      "no": {
+       "6": "adds-instead-of-scaling",
+       "0.4": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Center (0, 0). A(4, 6) lands on (6, 9).",
+      "a": "1.5",
+      "no": {
+       "2": "adds-instead-of-scaling",
+       "2/3": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A(2, 3) and B(4, 3) land on A′(4, 6) and B′(8, 6).",
+      "a": "(0, 0) and 2",
+      "no": {
+       "(2, 3) and 2": "uses-the-wrong-center",
+       "(0, 0) and 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A triangle is dilated with factor 3.",
+      "a": "they stay the same",
+      "no": {
+       "they are 3 times as large": "scales-the-angles",
+       "they get smaller": "scales-the-angles"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A rectangle of 2 by 5 is dilated with factor 3.",
+      "a": "90",
+      "no": {
+       "30": "scales-the-area-like-a-length",
+       "60": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A shape of 12 square cm is dilated with a factor over 0. The new area is 3 square cm.",
+      "a": "1/2",
+      "no": {
+       "1/4": "scales-the-area-like-a-length",
+       "−9": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A side points to the upper right with slope 2/3. The factor is 4.",
+      "a": "2/3",
+      "no": {
+       "8/3": "scales-the-slope",
+       "1/6": "scales-the-slope"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A side does not lie on a line through the center.",
+      "a": "parallel to the old one",
+      "no": {
+       "at a right angle to it": "may-be-guessing",
+       "turned a little": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A dilation has a factor of 1/3.",
+      "a": "it makes the figure smaller",
+      "no": {
+       "it turns the figure over": "takes-a-fraction-for-a-minus",
+       "it makes it larger": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A dilation has a factor of −1.",
+      "a": "a half turn around the center",
+      "no": {
+       "a mirror flip across a line": "takes-a-minus-for-a-mirror",
+       "no move at all": "drops-the-minus-of-k"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A dilation has a factor of 1.",
+      "a": "nothing changes",
+      "no": {
+       "each point moves by 1": "adds-instead-of-scaling",
+       "all lengths become 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A dilation with factor 5",
+      "a": "the center",
+      "no": {
+       "no point at all": "forgets-the-center",
+       "the corner nearest to the center": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A figure is moved 3 right and 2 up.",
+      "a": "no, the size stays and no point is fixed",
+      "no": {
+       "yes, with factor 3": "may-be-guessing",
+       "no, the angles change": "scales-the-angles"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two figures are similar, but one is flipped over.",
+      "a": "not alone, a flip is needed too",
+      "no": {
+       "yes, with a negative factor": "takes-a-minus-for-a-mirror",
+       "no, they are not similar": "says-impossible-although-it-works"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Every length of a figure becomes twice as long, and the angles stay.",
+      "a": "the figures are similar",
+      "no": {
+       "the figures are congruent": "takes-similar-for-congruent",
+       "the center is (0, 0)": "uses-the-wrong-center"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1. Center (2, 1), factor 3, A(4, 2)\n2. Steps from the center: 2 and 1\n3. Three times: 6 and 3\n4. A lands on (6, 3).",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1. A(3, 4), center (0, 0), factor 2\n2. OA = 5\n3. A′ = (5, 6)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1. The factor is 3.\n2. Each side is 3 times as long.\n3. The area is 3 times as large.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "scales-the-area-like-a-length"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A dilation with factor 2, then one with factor 3, same center",
+      "a": "6",
+      "no": {
+       "5": "adds-instead-of-scaling",
+       "2/3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A dilation with factor 4 was done.",
+      "a": "1/4",
+      "no": {
+       "4": "scales-the-wrong-way",
+       "−4": "takes-a-fraction-for-a-minus"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The projector stands 2 m from the wall. The picture is 1 m wide. The light spreads evenly.",
+      "a": "1.5 m",
+      "no": {
+       "2 m": "adds-instead-of-scaling",
+       "0.67 m": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A small paper shape is held 10 cm from a small lamp. Its shadow on a wall 50 cm from the lamp is parallel to it.",
+      "a": "5 times",
+      "no": {
+       "4 times": "adds-instead-of-scaling",
+       "25 times": "squares-a-length"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pentagon with an area of 7 is dilated with factor −2.",
+      "a": "28",
+      "no": {
+       "−14": "scales-the-area-like-a-length",
+       "−28": "keeps-a-minus-in-the-area"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "You enlarge a drawing with the center inside the figure.",
+      "a": "it goes around the old one",
+      "no": {
+       "it moves to the right": "goes-by-the-look",
+       "it turns around": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "You measured one enlarged triangle: all its angles stayed the same.",
+      "a": "its sides are parallel to the old ones",
+      "no": {
+       "one test is enough": "takes-examples-for-a-proof",
+       "large triangles have large angles": "scales-the-angles"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "enlarge-with-rays",
+   "can": "rays",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "2",
+      "l": "twice as long",
+      "a": "4 times"
+     },
+     {
+      "k": "3",
+      "l": "3 times as long",
+      "a": "9 times"
+     },
+     {
+      "k": "1.5",
+      "l": "one and a half times as long",
+      "a": "2.25 times"
+     },
+     {
+      "k": "2.5",
+      "l": "two and a half times as long",
+      "a": "6.25 times"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a sharp pencil",
+   "setup": "draw a small shape with straight sides, a house or an arrow, about 3 cm wide; put a point O about 3 cm to its left, near the left edge of a sheet that lies crosswise; nothing of the shape should be farther than 7 cm from O",
+   "ask": "draw thin lines from O through each corner, right across the sheet | measure from O to a corner, take {k} times that length, and mark the new corner on the same line, measured from O | join the new corners | compare: is each new side {l}? lay the ruler along both: are they parallel? | how many times as large is the area? ({a}) | what changes if O lies inside the shape? guess, then sketch it | explain why no angle has changed",
+   "watch": [
+    {
+     "see": "the new sides are not parallel to the old ones",
+     "means": "one mark was measured from the old corner, not from O",
+     "next": "start each measurement at O"
+    },
+    {
+     "see": "the new shape is too small by a step",
+     "means": "the length was added on in a wrong way",
+     "next": "the mark lies at {k} times the way from O, not {k} times further on from the corner"
+    },
+    {
+     "see": "the area is said to be {k} times as large",
+     "means": "both directions have grown",
+     "next": "cut the new shape into copies of the old one, or count boxes"
+    },
+    {
+     "see": "the reason names parallel sides",
+     "means": "parallel sides make the same angles",
+     "next": "would it work with a negative factor too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "similar figures in general": "similar-triangles-aa, proportions-in-similar-triangles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Homothety"
+ ],
+ "lines": {
+  "dil.i1": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i1.why": "Both numbers are multiplied by 3.",
+  "dil.i2": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i2.why": "Half of −6 is −3, half of 8 is 4.",
+  "dil.i3": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i3.why": "Both numbers are multiplied by −2. A lands on the other side of the center.",
+  "dil.i4": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i4.why": "From the center it is 3 across and 2 up. Twice that is 6 and 4: (1 + 6, 1 + 4).",
+  "dil.i5": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i5.why": "From the center it is 0 across and 5 up. Three times that is 0 and 15.",
+  "dil.i6": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i6.why": "The steps are −4 and 4. Half of them: −2 and 2.",
+  "dil.i7": "How far is the new point from the center? Tap one. Then tap the check mark.",
+  "dil.i7.why": "5 · 3/4 = 15/4 = 3.75.",
+  "dil.i8": "What is the factor? Tap one. Then tap the check mark.",
+  "dil.i8.why": "10/4 = 2.5.",
+  "dil.i9": "What is the factor? Tap one. Then tap the check mark.",
+  "dil.i9.why": "6/4 = 9/6 = 1.5.",
+  "dil.i10": "Which center and factor fit? Tap one. Then tap the check mark.",
+  "dil.i10.why": "All numbers are doubled. The center itself would stay in place.",
+  "dil.i11": "What happens to its angles? Tap one. Then tap the check mark.",
+  "dil.i11.why": "The shape stays the same. Only lengths change.",
+  "dil.i12": "What is its new area? Tap one. Then tap the check mark.",
+  "dil.i12.why": "It is 6 by 15 now. 10 · 9 = 90.",
+  "dil.i13": "What was the factor? Tap one. Then tap the check mark.",
+  "dil.i13.why": "3/12 = 1/4, and 1/2 · 1/2 = 1/4.",
+  "dil.i14": "What is the slope of the new side? Tap one. Then tap the check mark.",
+  "dil.i14.why": "Up and across are both 4 times as long, so their ratio stays.",
+  "dil.i15": "How does the new side lie? Tap one. Then tap the check mark.",
+  "dil.i15.why": "Directions stay the same under a dilation.",
+  "dil.i16": "What does it do? Tap one. Then tap the check mark.",
+  "dil.i16.why": "A factor between 0 and 1 brings each point closer to the center.",
+  "dil.i17": "Which move is the same? Tap one. Then tap the check mark.",
+  "dil.i17.why": "Each point goes just as far to the other side of the center.",
+  "dil.i18": "What happens? Tap one. Then tap the check mark.",
+  "dil.i18.why": "Each point keeps its distance from the center.",
+  "dil.i19": "Which point stays where it is? Tap one. Then tap the check mark.",
+  "dil.i19.why": "Its distance is 0, and 5 · 0 = 0.",
+  "dil.i20": "Is that a dilation? Tap one. Then tap the check mark.",
+  "dil.i20.why": "That is a translation. In a dilation with a factor other than 1 the distances change.",
+  "dil.i21": "Can a dilation alone turn one into the other? Tap one. Then tap the check mark.",
+  "dil.i21.why": "A negative factor turns by 180°, it does not flip. Dilation and mirror together do it.",
+  "dil.i22": "What do you know? Tap one. Then tap the check mark.",
+  "dil.i22.why": "Same shape, other size. The center may lie anywhere.",
+  "dil.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i23.why": "The steps start at the center: (2 + 6, 1 + 3) = (8, 4).",
+  "dil.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i24.why": "Multiply, do not add: (6, 8). Its distance is 10 = 2 · 5.",
+  "dil.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i25.why": "Length and width both grow: 3 · 3 = 9 times.",
+  "dil.i26": "Which single factor does the same? Tap one. Then tap the check mark.",
+  "dil.i26.why": "Each distance is doubled, then tripled: 2 · 3 = 6.",
+  "dil.i27": "Which factor brings the figure back, with the same center? Tap one. Then tap the check mark.",
+  "dil.i27.why": "4 · 1/4 = 1.",
+  "dil.i28": "How wide is it from 3 m? Tap one. Then tap the check mark.",
+  "dil.i28.why": "3/2 = 1.5 times as far, so 1.5 times as wide.",
+  "dil.i29": "How many times as large is each side of the shadow? Tap one. Then tap the check mark.",
+  "dil.i29.why": "50/10 = 5. The lamp is the center.",
+  "dil.i30": "What is the new area? Tap one. Then tap the check mark.",
+  "dil.i30.why": "(−2) · (−2) = 4 and 7 · 4 = 28. An area is never negative.",
+  "dil.i31": "What does the new figure do? Tap one. Then tap the check mark.",
+  "dil.i31.why": "Every point moves outward from the center.",
+  "dil.i32": "Why is this so for every triangle? Tap one. Then tap the check mark.",
+  "dil.i32.why": "Parallel lines keep the same angles between them."
+ }
+}

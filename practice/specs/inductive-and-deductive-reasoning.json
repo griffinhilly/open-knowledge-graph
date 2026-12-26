@@ -1,0 +1,903 @@
+{
+ "topic": "inductive-and-deductive-reasoning",
+ "learner": "self",
+ "understand": {
+  "ded": "deductive: if the lines before are all true, the conclusion must be true",
+  "ind": "inductive: the cases make the conclusion likely, never certain",
+  "crude": "“from the general to the single case” fits many examples but is no definition: “every spider so far had eight legs, so the next one will” goes from cases to a case and is inductive",
+  "valid": "valid: the conclusion follows; sound: it follows and the premises are true",
+  "hid": "writers often leave a premise out; the hidden one is where the doubt belongs",
+  "word": "the wording shows the strength: must, all, never; probably, most, in what we saw",
+  "both": "a text usually uses both: cases build a rule, the rule is used on a new case"
+ },
+ "can": {
+  "must": {
+   "claim": "explain",
+   "does": "tells what must be so from what is only likely"
+  },
+  "strong": {
+   "claim": "transfer",
+   "does": "chooses a sentence that says as much as the notes carry"
+  },
+  "hidden": {
+   "claim": "produce",
+   "does": "writes out the premise that a step leaves unsaid and tests it"
+  },
+  "sample": {
+   "claim": "transfer",
+   "does": "builds a general sentence from counted cases and names its limits"
+  }
+ },
+ "errors": {
+  "must-as-d": {
+   "looks": "calls a conclusion certain that is not",
+   "suggests": "every case so far went one way, or the conclusion sounds sensible",
+   "next": "try to tell a story in which the lines are true and the conclusion is false"
+  },
+  "must-as-i": {
+   "looks": "calls it only likely",
+   "suggests": "it speaks of one day or one thing, or you doubt the first line",
+   "next": "the question takes the lines as true: is there any way out?"
+  },
+  "must-as-n": {
+   "looks": "sees no reason in the lines",
+   "suggests": "the conclusion surprises, or the cases seem few",
+   "next": "do the lines name many like cases, or a rule that covers this one?"
+  },
+  "says-too-much": {
+   "looks": "chooses a sentence that is stronger than the notes",
+   "suggests": "it sounds sure and clear",
+   "next": "look for all, never, proves, because: do the notes cover them?"
+  },
+  "says-too-little": {
+   "looks": "chooses a sentence that hides what the notes do show",
+   "suggests": "careful words feel safe",
+   "next": "what did they count or read? say that much"
+  },
+  "says-something-else": {
+   "looks": "chooses a sentence about another matter",
+   "suggests": "it sounds like something that belongs to the subject",
+   "next": "is this in the notes at all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "must-or-likely",
+   "can": "must",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "must",
+    "groups": {
+     "d": "It must be true",
+     "i": "It is likely, not certain",
+     "n": "The lines give no good reason"
+    },
+    "items": [
+     {
+      "t": "Every key on this ring opens a door in the school. The brass key is on this ring. So the brass key opens a door in the school.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "No boat leaves when the red flag is up. The red flag is up. So no boat leaves now.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The prize went to Ines or to Omar. It did not go to Omar. So it went to Ines.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Lena is taller than Max. Max is taller than Joe. So Lena is taller than Joe.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "If the alarm is set, the lamp blinks. The lamp does not blink. So the alarm is not set.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "All the letters in the box were written before 1950. This letter is from the box. So it was written before 1950.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The train stops only at towns with a platform. It stops at Alder. So Alder has a platform.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The shelf holds 40 books. 25 of them are novels. So 15 books on it are not novels.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Every poem in the book has fourteen lines. “Rust” has twelve lines. So “Rust” is not in the book.",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The museum is shut on every holiday. Friday is a holiday. So the museum is shut on Friday.",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Nobody under 12 may steer the ferry. Ruth is 11. So Ruth may not steer the ferry.",
+      "g": "d",
+      "w": "d11",
+      "e": {
+       "i": "must-as-i",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "I have opened thirty of the forty boxes, and each held cups. So the next box will hold cups.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The bus has been late on nine of the last ten Mondays. So it will be late next Monday.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "In all six letters he complains about the cold. So he disliked the cold.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "We asked 200 readers picked by lot, and 150 liked the new cover. So most of the readers like it.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Each winter for twenty years the lake froze. So it will freeze this winter.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The first eight chapters each end with a question. So the ninth will end with one, too.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The crumbs by the cage are gone each morning, and small droppings lie there. So a mouse comes at night.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Every bread I have baked in this oven was done in 40 minutes. So this one will be done in 40 minutes.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Three clocks from different makers all say noon. So it is about noon.",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "The word “sea” stands on almost every page. So the sea matters to this writer.",
+      "g": "i",
+      "w": "i10",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "Nobody in town has seen a wolf for ninety years. So there are no wolves near the town.",
+      "g": "i",
+      "w": "i11",
+      "e": {
+       "d": "must-as-d",
+       "n": "must-as-n"
+      }
+     },
+     {
+      "t": "All the swimmers on the team have a locker. Ada has a locker. So Ada is a swimmer.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "If it rains, the match is moved. The match was moved. So it rained.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "Some of the paintings are copies. This is one of the paintings. So it is a copy.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "I met one sailor, and he hated fish. So sailors hate fish.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "The mayor rides a bike. The mayor likes jazz. So people who ride bikes like jazz.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "If you have a ticket, you may go in. Sam has no ticket. So Sam may not go in.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "The choir sang on Monday. The window broke on Tuesday. So the choir broke the window.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "Most of the mugs are blue. Most of the mugs have a chip. So most of the blue mugs are not chipped.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "Both books are long. The first one is dull. So the second one is dull.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "The poet was born in a port. So she could swim well.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     },
+     {
+      "t": "Nobody has shown that the letter is real. So the letter is a fake.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "d": "must-as-d",
+       "i": "must-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "as-strong-as-the-notes",
+   "can": "strong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "strong",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Notes: 50 of the 60 poems in the book mention water.",
+      "a": "Most of the poems in the book mention water.",
+      "no": {
+       "Poems by nature deal with water.": "says-too-much",
+       "A few poems might mention water now and then.": "says-too-little"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Notes: we watched the crossing on one Friday, 3 to 4 p.m. 12 cars ran the red light.",
+      "a": "On one Friday afternoon, 12 cars ran the light in an hour.",
+      "no": {
+       "Drivers in this town never stop at a red light, whatever the day or the hour.": "says-too-much",
+       "It is hard to say anything about the crossing.": "says-too-little"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Notes: all 18 stories in the volume are told by a child.",
+      "a": "Each story in the volume has a child as its narrator.",
+      "no": {
+       "The author always lets a child tell her stories from beginning to end.": "says-too-much",
+       "Some of the stories seem to have a child in them.": "says-too-little"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Notes: 30 seeds with light: 27 grew. 30 without: 26 grew.",
+      "a": "In this test, light made hardly any difference.",
+      "no": {
+       "Light is of no use to any seed in the world.": "says-too-much",
+       "The seeds with light grew into taller plants.": "says-something-else"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Notes: 4 of 5 letters from the war years do not name the war.",
+      "a": "In most of these five letters the war is not named.",
+      "no": {
+       "The writer did not know that there was a war at all when he sent these.": "says-too-much",
+       "The letters were all sent from the same town.": "says-something-else"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Notes: 300 pupils picked by lot were asked; 210 want a later start.",
+      "a": "About 70 percent of the pupils asked want a later start.",
+      "no": {
+       "A later start would give everybody better grades, in every subject and every year.": "says-something-else",
+       "Perhaps somebody or other wants a later start.": "says-too-little"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Notes: in 9 of 10 tries the paper bridge broke in the middle.",
+      "a": "This kind of bridge usually broke in the middle.",
+      "no": {
+       "Bridges break in the middle, as our test proves.": "says-too-much",
+       "Where it broke was different on every single try.": "says-something-else"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Notes: the diary has no entry between May 3 and May 20.",
+      "a": "For more than two weeks the diary is silent.",
+      "no": {
+       "Something terrible must have happened in May.": "says-too-much",
+       "The diary was kept without any longer breaks.": "says-something-else"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Notes: two of the 40 lamps in the park are broken.",
+      "a": "Nearly all the lamps in the park work.",
+      "no": {
+       "The park at night is as bright as day.": "says-too-much",
+       "It is unclear whether any lamp works.": "says-too-little"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Notes: on 6 of 7 days the cat came at dusk.",
+      "a": "That week the cat mostly came at dusk.",
+      "no": {
+       "Cats come home when it gets dark.": "says-too-much",
+       "The cat came and went as it liked, at any time of day.": "says-too-little"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Notes: three witnesses, asked one by one, all name a green car.",
+      "a": "The car was very probably green.",
+      "no": {
+       "It is now beyond any doubt that the car was green.": "says-too-much",
+       "What color the car had cannot be guessed at.": "says-too-little"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Notes: the king speaks 120 lines, his cook 15.",
+      "a": "The king speaks eight times as many lines.",
+      "no": {
+       "The cook is of no importance to the play.": "says-too-much",
+       "The king and the cook speak a fair amount.": "says-too-little"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Notes: the shop sold 80 cakes in the rainy week and 82 in the dry one.",
+      "a": "In these two weeks the rain changed little.",
+      "no": {
+       "Weather has no effect on what people buy.": "says-too-much",
+       "In the rainy week people bought more cake.": "says-something-else"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Notes: 11 of 12 songs on the record are in a minor key.",
+      "a": "The record has only one song that is not in minor.",
+      "no": {
+       "The band is unable to write anything in major.": "says-too-much",
+       "There is some minor here and there on the record.": "says-too-little"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Notes: rule of the pool: no diving. Tom dived.",
+      "a": "Tom broke a rule of the pool.",
+      "no": {
+       "Tom does not care about any rules.": "says-too-much",
+       "Tom may have broken some rule or other.": "says-too-little"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Notes: the ferry holds 90. 120 people are waiting.",
+      "a": "At least 30 cannot come along on this trip.",
+      "no": {
+       "The ferry company must have made a mistake.": "says-something-else",
+       "It might be that not everybody finds a seat.": "says-too-little"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Notes: 14 of 20 readers cried at the last page.",
+      "a": "The last page moved most of these readers to tears.",
+      "no": {
+       "Nobody can read the last page without crying.": "says-too-much",
+       "It is possible that one reader or two cried a little at the last page.": "says-too-little"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Notes: in 1900 the village had 800 people, in 2000 it had 200.",
+      "a": "In a century the village lost three quarters of its people.",
+      "no": {
+       "In 2100 there will be nobody left in the village.": "says-too-much",
+       "The number of people went up and down a little over the hundred years.": "says-too-little"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Notes: both editions were checked line by line; they differ in one comma.",
+      "a": "Except for one comma, the two editions are the same.",
+      "no": {
+       "All the editions of the book have the same text.": "says-too-much",
+       "The two editions are not quite unlike each other.": "says-too-little"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Notes: five of my friends have read it; all five liked it.",
+      "a": "My five friends who read it liked it.",
+      "no": {
+       "Everybody who opens this book likes it.": "says-too-much",
+       "It is not known if anyone liked it.": "says-too-little"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Notes: the tower is older than the church. The church was built in 1210.",
+      "a": "The tower was there before 1210.",
+      "no": {
+       "The tower is the oldest in the country.": "says-too-much",
+       "The tower may be older than the church.": "says-too-little"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Notes: 100 throws of the coin gave 52 heads.",
+      "a": "This fits what a fair coin would do.",
+      "no": {
+       "This proves that the coin is perfectly fair.": "says-too-much",
+       "This shows that the coin falls on heads.": "says-something-else"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Notes: the tide was high at 6:10, and the next day at 7:00.",
+      "a": "High tide came 50 minutes later the next day.",
+      "no": {
+       "High tide comes 50 minutes later every day.": "says-too-much",
+       "High tide is at a new time now and then.": "says-too-little"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Notes: every survey since 2010 finds fewer swifts; the methods are alike.",
+      "a": "The swifts have very likely become fewer.",
+      "no": {
+       "In ten years there will be no swifts at all.": "says-too-much",
+       "There are surveys that deal with swifts.": "says-too-little"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Notes: she signs “your sister” in two letters and “A.” in one.",
+      "a": "She signs in more than one way.",
+      "no": {
+       "She was angry when she wrote “A.”": "says-too-much",
+       "She signs her letters differently each time.": "says-something-else"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Notes: 9 out of 10 toasters of this kind still worked after 5 years.",
+      "a": "A toaster of this kind will probably last 5 years.",
+      "no": {
+       "A toaster of this kind is sure to last 5 years.": "says-too-much",
+       "How long such a toaster lasts is pure chance.": "says-too-little"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Notes: the speaker used “we” 31 times and “I” twice.",
+      "a": "The speaker says “we” far more often than “I.”",
+      "no": {
+       "The speaker is a modest and friendly person.": "says-too-much",
+       "The speaker uses both “we” and “I” in the talk.": "says-too-little"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Notes: all three maps from before 1800 show the island; none after 1850 does.",
+      "a": "The island is gone from the maps after 1850.",
+      "no": {
+       "The island sank in the sea in the year 1850.": "says-too-much",
+       "Some maps show things that others do not.": "says-too-little"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Notes: the lock opens only with a card. The lock was opened at 9:14.",
+      "a": "Somebody used a card at 9:14.",
+      "no": {
+       "The owner of the room came in at 9:14.": "says-too-much",
+       "A card may have been used that day.": "says-too-little"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Notes: 7 of 8 plants by the window lean toward the glass.",
+      "a": "Most plants by the window lean to the light.",
+      "no": {
+       "Plants everywhere always lean to the light.": "says-too-much",
+       "The plants by the window look rather mixed.": "says-too-little"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-hidden-line",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“This novel was written in prison, so it is about freedom.”",
+      "h": "every novel written in prison is about freedom",
+      "c": "a love story or a joke book written there"
+     },
+     {
+      "s": "“She is a doctor, so what she says about bridges is right.”",
+      "h": "a doctor is right about everything",
+      "c": "bridges are not her field"
+     },
+     {
+      "s": "“The word is in the dictionary, so it is good English for a letter.”",
+      "h": "every word in a dictionary fits every letter",
+      "c": "dictionaries also list slang and rude words"
+     },
+     {
+      "s": "“The painting is old, so it is worth a lot.”",
+      "h": "whatever is old is worth a lot",
+      "c": "an old shopping list"
+     },
+     {
+      "s": "“Nobody asked a question, so everybody understood.”",
+      "h": "whoever does not understand asks",
+      "c": "somebody who is shy, or too lost to ask"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody writes: {s}",
+   "ask": "write the step on three lines: what is said first, an empty line, what follows | fill the empty line with the sentence that makes the step certain; compare: {h} | is that sentence true? look for one case that breaks it, for example: {c} | make the hidden line smaller until it is true: “often,” “in many cases,” “if …” | now write the conclusion again so that it is no stronger than your line | check three marks: with your first line the conclusion had to follow; your case really breaks it; the new conclusion has a word that shows how sure you are",
+   "watch": [
+    {
+     "see": "your hidden line only repeats the conclusion",
+     "means": "it does not yet join the two",
+     "next": "use a word from the first line and a word from the last"
+    },
+    {
+     "see": "you find no case that breaks it",
+     "means": "it may be a safe rule, or your line may be smaller than the one that was needed",
+     "next": "does the conclusion still have to follow from it?"
+    },
+    {
+     "see": "your new conclusion is so careful that it says nothing",
+     "means": "caution can be overdone",
+     "next": "say what usually happens, and leave the rest open"
+    },
+    {
+     "see": "your line differs from the one given",
+     "means": "several lines can do the job",
+     "next": "test yours: with it, must the conclusion be true?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-rule-from-one-page",
+   "can": "sample",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "any book",
+      "c": "the first word of 20 sentences: does it begin with “the,” “a” or a name?",
+      "o": "the first 20 sentences of another chapter"
+     },
+     {
+      "w": "a newspaper, a magazine or a leaflet",
+      "c": "10 headlines: is there a verb in them?",
+      "o": "10 headlines from another page or another day"
+     },
+     {
+      "w": "a book of poems or song texts",
+      "c": "10 line ends: does the line end with a comma, a period or nothing?",
+      "o": "10 lines by another writer"
+     },
+     {
+      "w": "a cookbook or a manual",
+      "c": "the first word of 15 steps: is it an order such as “mix” or “press”?",
+      "o": "15 steps from another part"
+     }
+    ]
+   },
+   "materials": "paper, pencil, {w}",
+   "setup": "take {w}; you will count: {c}",
+   "ask": "guess first and write the guess down | count and write the numbers | write one general sentence that your numbers carry, with a word such as most, about half, in this chapter | write one that goes too far, and underline the word that does it | test it: count {o}; does your sentence hold? mend it if not | now turn round: use your rule on the next case (“So the next one will probably …”) and look | check three marks: the number stands in your text; the sentence says where you looked; it does not say “always” or “proves”",
+   "watch": [
+    {
+     "see": "the second count breaks your rule",
+     "means": "that is what a test is for",
+     "next": "name the difference: another writer, another kind of text?"
+    },
+    {
+     "see": "all your cases went one way",
+     "means": "then “all of the ones I counted” is right",
+     "next": "still leave the next one open"
+    },
+    {
+     "see": "you chose the cases that fit",
+     "means": "the count is then worth little",
+     "next": "take them in a row, as they come"
+    },
+    {
+     "see": "you are unsure how to count one",
+     "means": "the rule for counting was not clear",
+     "next": "write down how you decide, then do the same each time"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of fallacies": "logos-and-logical-reasoning",
+  "valid forms with letters": "valid-vs-invalid-arguments",
+  "conjectures and counterexamples in mathematics": "counterexamples-in-reasoning, conjectures-and-testing"
+ },
+ "sources": [
+  "https://iep.utm.edu/deductive-inductive-arguments/",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/index.html",
+  "example texts and numbers are ours and invented"
+ ],
+ "lines": {
+  "must": "Take every line before “So” as true. What about the line after it?",
+  "must.d": "the conclusion cannot be false if the lines are true",
+  "must.i": "the cases speak for it, and one new case could break it",
+  "must.n": "the lines leave the conclusion open",
+  "must.d1": "The first line speaks of every key on the ring, and the brass key is one.",
+  "must.d2": "The rule covers exactly this moment.",
+  "must.d3": "Two were possible and one is ruled out.",
+  "must.d4": "Taller passes along the row.",
+  "must.d5": "With the alarm set, the lamp would blink.",
+  "must.d6": "“All” leaves out none.",
+  "must.d7": "“Only” makes the platform a must for each stop.",
+  "must.d8": "40 minus 25 leaves 15 and no other number.",
+  "must.d9": "A poem with twelve lines breaks the rule of the book.",
+  "must.d10": "The rule names every holiday.",
+  "must.d11": "Eleven is under twelve, and the rule has no gap.",
+  "must.i1": "Thirty cases speak for it, but box 31 may hold plates.",
+  "must.i2": "One Monday was already different.",
+  "must.i3": "That is the best reading; he might have been joking.",
+  "must.i4": "A fair sample of 200 speaks for it, and a sample can still miss.",
+  "must.i5": "A long row of cases, but winters can change.",
+  "must.i6": "The author may break the habit.",
+  "must.i7": "A good guess, though another small animal could do it as well.",
+  "must.i8": "This dough could be wetter or thicker.",
+  "must.i9": "Three that agree are strong support, but all could be wrong.",
+  "must.i10": "The count supports it; only reading can show how.",
+  "must.i11": "Not being seen for so long speaks for it but settles nothing.",
+  "must.n1": "Others may have lockers, too: the rule does not run backward.",
+  "must.n2": "A match can be moved for other reasons.",
+  "must.n3": "“Some” does not say which.",
+  "must.n4": "One case says next to nothing about all sailors.",
+  "must.n5": "One person joins the two things by chance.",
+  "must.n6": "There may be another way in, such as working there.",
+  "must.n7": "Coming later is not the same as being caused by it.",
+  "must.n8": "Nothing says how the two groups overlap that way.",
+  "must.n9": "Length is all the two are known to share.",
+  "must.n10": "Living near water and swimming well are two things.",
+  "must.n11": "A missing proof is no proof of the opposite.",
+  "strong.i1": "Which sentence says just what these notes can carry?",
+  "strong.i1.why": "50 of 60 is most, and the notes speak of this book only.",
+  "strong.i2": "Which sentence says just what these notes can carry?",
+  "strong.i2.why": "One hour gives a count for that hour.",
+  "strong.i3": "Which sentence says just what these notes can carry?",
+  "strong.i3.why": "All 18 were read, so “each” is right for this volume, but not for all she wrote.",
+  "strong.i4": "Which sentence says just what these notes can carry?",
+  "strong.i4.why": "27 and 26 are nearly the same; height was not noted.",
+  "strong.i5": "Which sentence says just what these notes can carry?",
+  "strong.i5.why": "Four of five is most; why he was silent is another question.",
+  "strong.i6": "Which sentence says just what these notes can carry?",
+  "strong.i6.why": "210 of 300 is 70 percent; nobody asked about grades.",
+  "strong.i7": "Which sentence says just what these notes can carry?",
+  "strong.i7.why": "Nine of ten is “usually,” for this kind of bridge.",
+  "strong.i8": "Which sentence says just what these notes can carry?",
+  "strong.i8.why": "The gap is a fact; its reason is unknown.",
+  "strong.i9": "Which sentence says just what these notes can carry?",
+  "strong.i9.why": "38 of 40 work.",
+  "strong.i10": "Which sentence says just what these notes can carry?",
+  "strong.i10.why": "One cat, one week, six evenings of seven.",
+  "strong.i11": "Which sentence says just what these notes can carry?",
+  "strong.i11.why": "Three who did not talk to each other are strong support, not certainty.",
+  "strong.i12": "Which sentence says just what these notes can carry?",
+  "strong.i12.why": "120 is 8 times 15; importance is more than lines.",
+  "strong.i13": "Which sentence says just what these notes can carry?",
+  "strong.i13.why": "80 and 82 are close, for two weeks in one shop.",
+  "strong.i14": "Which sentence says just what these notes can carry?",
+  "strong.i14.why": "12 minus 11 leaves one.",
+  "strong.i15": "Which sentence says just what these notes can carry?",
+  "strong.i15.why": "The rule covers him, so this much is certain.",
+  "strong.i16": "Which sentence says just what these notes can carry?",
+  "strong.i16.why": "120 minus 90 is 30: here “at least” is certain.",
+  "strong.i17": "Which sentence says just what these notes can carry?",
+  "strong.i17.why": "14 of 20 is most of these readers.",
+  "strong.i18": "Which sentence says just what these notes can carry?",
+  "strong.i18.why": "From 800 to 200, 600 are gone; the future is not in the notes.",
+  "strong.i19": "Which sentence says just what these notes can carry?",
+  "strong.i19.why": "Every line was checked, so the sentence may be firm.",
+  "strong.i20": "Which sentence says just what these notes can carry?",
+  "strong.i20.why": "Five friends are not a sample of all readers.",
+  "strong.i21": "Which sentence says just what these notes can carry?",
+  "strong.i21.why": "Older than 1210 follows for certain.",
+  "strong.i22": "Which sentence says just what these notes can carry?",
+  "strong.i22.why": "A coin that is a little unfair could give 52 as well.",
+  "strong.i23": "Which sentence says just what these notes can carry?",
+  "strong.i23.why": "Two tides give one gap, not a rule.",
+  "strong.i24": "Which sentence says just what these notes can carry?",
+  "strong.i24.why": "Many like surveys agree: strong, not certain.",
+  "strong.i25": "Which sentence says just what these notes can carry?",
+  "strong.i25.why": "Two are alike, so not each time; the mood is a guess.",
+  "strong.i26": "Which sentence says just what these notes can carry?",
+  "strong.i26.why": "One in ten did not, so “probably.”",
+  "strong.i27": "Which sentence says just what these notes can carry?",
+  "strong.i27.why": "The count shows words; character would need more.",
+  "strong.i28": "Which sentence says just what these notes can carry?",
+  "strong.i28.why": "Maps can drop an island for many reasons.",
+  "strong.i29": "Which sentence says just what these notes can carry?",
+  "strong.i29.why": "“Only” makes the card certain, not whose it was.",
+  "strong.i30": "Which sentence says just what these notes can carry?",
+  "strong.i30.why": "Seven of eight at this window."
+ }
+}

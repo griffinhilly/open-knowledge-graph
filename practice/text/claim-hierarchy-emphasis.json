@@ -1,0 +1,188 @@
+{
+ "title": "Ranking claims and placing weight",
+ "intro": "You are learning which claims carry your text and which only help. You also learn to build sentences that show what matters.",
+ "errors": {
+  "level-as-m": {
+   "means": "A sentence that sounds important can seem to sit right under the thesis.",
+   "next": "Say the thesis, then “because,” then the sentence. Does it work without the claim beside it?"
+  },
+  "level-as-s": {
+   "means": "A detail may seem to belong under the major claim.",
+   "next": "Ask whether it answers “How do you know?” after the major claim."
+  },
+  "level-as-b": {
+   "means": "A small or odd claim can look like a side remark.",
+   "next": "Check whether one of the two claims gets weaker without it."
+  },
+  "puts-the-weight-on-the-other": {
+   "means": "Both points are in the sentence, but the other one is in the main clause.",
+   "next": "Cover the part with “although” or “while.” Which point is left?"
+  },
+  "puts-both-side-by-side": {
+   "means": "Nothing is wrong with the sentence, but both points weigh the same.",
+   "next": "Ask whether the build tells the reader which point matters more."
+  }
+ },
+ "tasks": {
+  "major-minor-or-beside": {
+   "title": "Where does it belong?",
+   "about": "This checks that you can find the level of a claim."
+  },
+  "where-is-the-weight": {
+   "title": "Place the weight",
+   "about": "This checks that you can build a sentence so that your main point carries the weight."
+  },
+  "claims-on-a-ladder": {
+   "title": "Claims on a ladder",
+   "materials": "paper, scissors and pencil",
+   "setup": "Thesis:\n“{t}”\nClaims:\n{c}",
+   "say": "Write each claim on a slip.\nTry each one: thesis, then “because,” then the claim. Those that work go in the second row.\nFor each of the others, ask which slip it supports. Lay it under that one.\nA slip that supports nothing goes to the edge.\nFor each pile, write two or three sentences: the major claim first, then the minor ones.\nDecide which major claim gets the most room, and write why.\nCheck three marks:\nEvery slip in the third row answers “How do you know?”\nNothing from the edge is in your text.\nThe claim that carries most has the most words.",
+   "watch": [
+    {
+     "see": "If all your slips are in the second row.",
+     "means": "It is a list.",
+     "next": "Ask whether one of them is an example of another."
+    },
+    {
+     "see": "If a slip fits under two others.",
+     "means": "One of the two needs it more.",
+     "next": "Put it there, or say it once and point back to it."
+    },
+    {
+     "see": "If a nice slip lies at the edge.",
+     "means": "Being nice is not the question here.",
+     "next": "Ask whether it would carry something under another thesis."
+    },
+    {
+     "see": "If the smallest claim has the longest text.",
+     "means": "That often happens with things that are easy to tell.",
+     "next": "Cut it to one sentence."
+    }
+   ]
+  },
+  "turn-the-weight": {
+   "title": "Turn the weight",
+   "materials": "paper and pencil",
+   "setup": "Two points:\nA: {a}\nB: {b}",
+   "say": "Write a sentence with A in the main clause, the part that can stand alone. Put B after “although” or “while.”\nWrite one with B in the main clause.\nWrite one with both side by side, joined by “and.”\nRead all three aloud. What would you expect next after each one? Write it down.\nChoose the one that suits this aim: you want to {w}.\nTake a page of your own. Find a sentence with its weight on the wrong half, and turn it.\nCheck two marks:\nThe main clause can stand alone.\nThe point you want is in it.",
+   "watch": [
+    {
+     "see": "If both versions sound the same to you.",
+     "means": "Covering one half can show the difference.",
+     "next": "Cover the half with “although,” and say only the other half."
+    },
+    {
+     "see": "If you joined the points with “but.”",
+     "means": "What comes after “but” usually weighs more.",
+     "next": "Try both orders."
+    },
+    {
+     "see": "If you need three points in one sentence.",
+     "means": "Two of them will fight.",
+     "next": "Make two sentences."
+    },
+    {
+     "see": "If your text now sounds pushy.",
+     "means": "Not every sentence has to stress something.",
+     "next": "Keep the stress for the points that carry the text."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "level": "What does the last sentence do in this argument? Tap one. Then tap the check mark.",
+  "level.m": "it is a reason of its own for the thesis",
+  "level.s": "it shows that the major claim is true",
+  "level.b": "one could take it away, and no claim would be weaker",
+  "level.m1": "Free buses are a second reason for Sunday.",
+  "level.s1": "The number shows that it is many.",
+  "level.b1": "Brick has nothing to do with opening hours.",
+  "level.m2": "Tricks are another sign that they are clever.",
+  "level.s2": "The hook is a tool, so it supports the major claim.",
+  "level.b2": "What tales tell does not make a raven clever or not.",
+  "level.m3": "From morning to night: a second sign of time.",
+  "level.s3": "One of the clocks is shown.",
+  "level.b3": "Her sisters support neither claim.",
+  "level.m4": "Knowing the boat is a reason of its own.",
+  "level.s4": "The two prices show “three times.”",
+  "level.b4": "How lovely the lake is does not depend on the boat.",
+  "level.m5": "Letting another take the blame is a second sign.",
+  "level.s5": "It tells of one of the two times.",
+  "level.b5": "The year says nothing about his courage.",
+  "level.m6": "New listeners are a further reason.",
+  "level.s6": "Those thirty show that it is too small.",
+  "level.b6": "What it once was does not make it small.",
+  "level.m7": "The paper is evidence of its own.",
+  "level.s7": "It says where the railroad can be seen.",
+  "level.b7": "Where it hangs says nothing about its age.",
+  "level.m8": "That it is quickly learned is another reason.",
+  "level.s8": "The coats show what could be saved.",
+  "level.b8": "What they are made of supports neither claim.",
+  "level.m9": "Bikes and carts are a reason of their own.",
+  "level.s9": "Fifty minutes show how far it is.",
+  "level.b9": "A name is no reason and no support.",
+  "level.m10": "A short round is good for families in another way.",
+  "level.s10": "The rounds show the equal chance.",
+  "level.b10": "The color carries nothing.",
+  "stress.i1": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i1.why": "The main clause is “it has lasted.”",
+  "stress.i2": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i2.why": "Now “the paint was cheap” is the main clause.",
+  "stress.i3": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i3.why": "Take away the middle, and “The hall is too small” is left.",
+  "stress.i4": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i4.why": "Without the middle: “The hall is beautiful.”",
+  "stress.i5": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i5.why": "“While” pushes the lie into the background.",
+  "stress.i6": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i6.why": "“He lies” can stand alone.",
+  "stress.i7": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i7.why": "“Everybody would go again” is the main clause.",
+  "stress.i8": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i8.why": "The part with “which” steps back.",
+  "stress.i9": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i9.why": "What is left without “although” is “she won.”",
+  "stress.i10": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i10.why": "The main clause tells of her illness.",
+  "stress.i11": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i11.why": "“The path is safe” stands in the main clause.",
+  "stress.i12": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i12.why": "“The path is steep” remains if one covers the first part.",
+  "stress.i13": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i13.why": "“Nobody came” is the main clause.",
+  "stress.i14": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i14.why": "Here the work is what counts.",
+  "stress.i15": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i15.why": "“The letter is real” carries the sentence.",
+  "stress.i16": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i16.why": "Without the “which” part: “The date of the letter is wrong.”",
+  "stress.i17": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i17.why": "The soup stands in the main clause.",
+  "stress.i18": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i18.why": "Now the waiter stands in the main clause.",
+  "stress.i19": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i19.why": "Without the middle, “The machine is quick” is left.",
+  "stress.i20": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i20.why": "Without the middle, “The machine is loud” is left.",
+  "stress.i21": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i21.why": "“The plan worked” is no longer behind “although.”",
+  "stress.i22": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i22.why": "This time the doubt is in the main clause.",
+  "stress.i23": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i23.why": "What stands after “which” steps back.",
+  "stress.i24": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i24.why": "The main clause: “The island is far away.”",
+  "stress.i25": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i25.why": "“The bridge holds” can stand alone.",
+  "stress.i26": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i26.why": "The result is in the main clause.",
+  "stress.i27": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i27.why": "How it played is in the main clause.",
+  "stress.i28": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i28.why": "A customer needs to know the main clause: the shop is open.",
+  "stress.i29": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i29.why": "A driver needs this one.",
+  "stress.i30": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i30.why": "Take away the middle: “The poem is short.”"
+ }
+}

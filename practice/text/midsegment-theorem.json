@@ -1,0 +1,191 @@
+{
+ "title": "The midsegment theorem",
+ "intro": "You are learning about the line from the middle of one side of a triangle to the middle of another.",
+ "errors": {
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "takes-a-third-for-a-quarter": {
+   "means": "You took a third, but there are four equal small triangles.",
+   "next": "Count the small triangles, also the one in the middle."
+  },
+  "misses-that-both-ends-must-be-midpoints": {
+   "means": "The rule needs both ends to be middles of sides.",
+   "next": "Check both sides: are the two pieces equal?"
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "mixes-up-median-and-midsegment": {
+   "means": "A median starts at a corner. A midsegment joins two middles.",
+   "next": "Look at where the line begins and ends."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "takes-same-shape-for-same-size": {
+   "means": "Equal angles fix the shape, not the size.",
+   "next": "Look for one length that is known."
+  },
+  "mixes-up-area-and-length": {
+   "means": "You gave an area for a length, or a length for an area.",
+   "next": "Ask whether a line or a surface is wanted."
+  },
+  "takes-one-pair-for-both": {
+   "means": "You used one pair where both are needed, or mixed the two pairs.",
+   "next": "Draw a second figure that fits your one fact."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took a small error of measuring for a fault of the theorem.",
+   "next": "A ruler is never exact. Ask how large the difference was."
+  },
+  "thinks-nothing-moves": {
+   "means": "One end of the midsegment lies on a side that changes.",
+   "next": "Find the new middle of that side."
+  },
+  "halves-twice": {
+   "means": "You halved twice.",
+   "next": "Each midsegment is already half a side. Add the three as they are."
+  },
+  "subtracts-the-sides": {
+   "means": "You subtracted to find a middle point.",
+   "next": "To find a middle, add the two ends and halve each number."
+  },
+  "leaves-one-out": {
+   "means": "You counted only one midsegment.",
+   "next": "There is one for each pair of sides. Count the pairs."
+  }
+ },
+ "tasks": {
+  "half-of-the-third-side": {
+   "title": "Half of the third side",
+   "about": "This checks that you can find a midsegment from its triangle."
+  },
+  "middle-of-two-points": {
+   "title": "Middle of two points",
+   "about": "This checks that you can find the point halfway between two points."
+  },
+  "from-middle-to-middle": {
+   "title": "From middle to middle",
+   "about": "This checks that you can use the theorem, its limits and its proof."
+  },
+  "fold-the-top-down": {
+   "title": "Fold the top down",
+   "materials": "a sheet of paper, a ruler, a sheet corner for right angles, a pencil, round-tip scissors",
+   "setup": "Draw a base of {b} cm. At {f} cm from its left end, go up {h} cm at a right angle. Join this top to both ends. Cut out the triangle.",
+   "say": "1. Mark the point F on the base below the top.\n2. Fold the top down onto F, with a level crease.\n3. Unfold. Measure where the crease meets the sides.\n4. Measure the crease. Check: {m} cm. Compare with the base.\n5. Fold the top down again, then both other corners in to F. Which shape is it? Check: {m} by {g} cm, {r} square cm.\n6. Compare with the area of the triangle.\n7. Explain why the crease halves both sides and is half the base.",
+   "watch": [
+    {
+     "see": "If the crease is slanted:",
+     "means": "The top did not land on the point straight below it.",
+     "next": "Lay a sheet corner on the base and find F again."
+    },
+    {
+     "see": "If the crease does not meet the sides in their middles:",
+     "means": "The fold must bring the top exactly to the base line.",
+     "next": "Measure from the top along each side."
+    },
+    {
+     "see": "If you give the rectangle as the reason for the half:",
+     "means": "That is a good start. Its long side is made of half of each part of the base.",
+     "next": "Say it with the two parts of the base, left and right of F."
+    },
+    {
+     "see": "If the three corners meet at F without a gap:",
+     "means": "Three angles there make a straight line.",
+     "next": "Name the theorem about angles that you see."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "mid.i1": "How long is MN? Tap one. Then tap the check mark.",
+  "mid.i1.why": "The midsegment is half of the third side, so 18 ÷ 2 = 9.",
+  "mid.i2": "How long is BC? Tap one. Then tap the check mark.",
+  "mid.i2.why": "The third side is twice as long.",
+  "mid.i3": "What is x? Tap one. Then tap the check mark.",
+  "mid.i3.why": "The third side is twice the midsegment, so 4x = x + 12.",
+  "mid.i4": "How long is BC? Tap one. Then tap the check mark.",
+  "mid.i4.why": "Here x is 4, and 4 + 12 = 16.",
+  "mid.i5": "How large is the angle AMN? Tap one. Then tap the check mark.",
+  "mid.i5.why": "MN ∥ BC, and AB crosses both: corresponding angles.",
+  "mid.i6": "How long is it around the triangle made by its three midsegments? Tap one. Then tap the check mark.",
+  "mid.i6.why": "The new sides are 5, 6 and 8. Their sum is half of 38.",
+  "mid.i7": "How long is it around the large triangle? Tap one. Then tap the check mark.",
+  "mid.i7.why": "The sides are 8, 10 and 14, twice the midsegments.",
+  "mid.i8": "How large is the triangle in the middle? Tap one. Then tap the check mark.",
+  "mid.i8.why": "Four congruent triangles share the area.",
+  "mid.i9": "How large is the rest below it? Tap one. Then tap the check mark.",
+  "mid.i9.why": "The small triangle has a quarter, 12, so the rest is 48 − 12 = 36.",
+  "mid.i10": "What do you know about MN? Tap one. Then tap the check mark.",
+  "mid.i10.why": "Both ends must be middles.",
+  "mid.i11": "What do you know about N? Tap one. Then tap the check mark.",
+  "mid.i11.why": "This is a converse: a middle and a parallel give the second middle.",
+  "mid.i12": "Is DE a midsegment? Tap one. Then tap the check mark.",
+  "mid.i12.why": "Parallel alone is not enough. D lies a third of the way from A to B.",
+  "mid.i13": "Count them. Tap one. Then tap the check mark.",
+  "mid.i13.why": "One for each side that it is parallel to.",
+  "mid.i14": "What is it? Tap one. Then tap the check mark.",
+  "mid.i14.why": "It begins at a corner. A midsegment begins and ends in the middle of a side.",
+  "mid.i15": "Where are M and N? Tap one. Then tap the check mark.",
+  "mid.i15.why": "Take the mean of both coordinates: (0 + 2) ÷ 2 = 1 and (8 + 2) ÷ 2 = 5.",
+  "mid.i16": "What do the points show? Tap one. Then tap the check mark.",
+  "mid.i16.why": "Both have equal second coordinates. Lengths: 4 and 8.",
+  "mid.i17": "How wide is the pond from B to C? Tap one. Then tap the check mark.",
+  "mid.i17.why": "BC is twice MN.",
+  "mid.i18": "How long is the beam? Tap one. Then tap the check mark.",
+  "mid.i18.why": "The beam is a midsegment, so it is half of 9 m.",
+  "mid.i19": "What do you always get? Tap one. Then tap the check mark.",
+  "mid.i19.why": "Two opposite new sides are midsegments over the same diagonal: both parallel to it and half as long.",
+  "mid.i20": "What follows for the triangles AMN and ABC? Tap one. Then tap the check mark.",
+  "mid.i20.why": "Two sides in the same ratio and the angle between them equal.",
+  "mid.i21": "Why is MN parallel to BC? Tap one. Then tap the check mark.",
+  "mid.i21.why": "They are corresponding angles at the crossing line AB. Equal ones make the lines parallel.",
+  "mid.i22": "Why is the triangle AMN congruent to CPN? Tap one. Then tap the check mark.",
+  "mid.i22.why": "SAS. Then CP equals AM, and so it equals MB.",
+  "mid.i23": "What is the figure MBCP? Tap one. Then tap the check mark.",
+  "mid.i23.why": "So MP = BC, and MN is half of MP.",
+  "mid.i24": "How long is it around the third triangle? Tap one. Then tap the check mark.",
+  "mid.i24.why": "Each step halves the way around: 40, then 20, then 10.",
+  "mid.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mid.i25.why": "Half the length and half the height: a quarter of the area.",
+  "mid.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mid.i26.why": "Twice MN: 6x = 4x + 10, so x = 5.",
+  "mid.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mid.i27.why": "6 is not 7, so N is not the middle of AC.",
+  "mid.i28": "What is true? Tap one. Then tap the check mark.",
+  "mid.i28.why": "The theorem gives both, the length and the direction.",
+  "mid.i29": "What is true? Tap one. Then tap the check mark.",
+  "mid.i29.why": "Measured lengths are never exact, and other triangles remain.",
+  "mid.i30": "What happens to the midsegment parallel to BC? Tap one. Then tap the check mark.",
+  "mid.i30.why": "The middle of AB moves half as far as B."
+ }
+}

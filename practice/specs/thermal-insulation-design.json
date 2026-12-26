@@ -1,0 +1,898 @@
+{
+ "topic": "thermal-insulation-design",
+ "learner": "self",
+ "understand": {
+  "flow": "heat goes from warm to cold; insulation only slows it down",
+  "air": "the trick is trapped air: still air conducts badly (0.024), about 25 times worse than water (0.6) and some 16,000 times worse than copper (385)",
+  "ways": "three ways: conduction through matter, convection by moving air or water, radiation without matter; each needs its own answer",
+  "sum": "R-values of layers add up; more R, less heat lost",
+  "law": "heat loss per hour = area × temperature difference ÷ R; twice the R, half the loss",
+  "less": "each further layer saves less than the one before",
+  "gaps": "gaps, wet or squeezed insulation and metal through the layer spoil it",
+  "both": "what keeps warm also keeps cold; a jacket makes no heat"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "adds R-values and works out what a layer saves"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "tells which way of heat a part of a design blocks"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "designs a cover within a budget and defends it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about insulation"
+  }
+ },
+ "errors": {
+  "multiplies-r": {
+   "looks": "multiplies R-values",
+   "suggests": "layers stand one behind the other: add",
+   "next": "what does the second layer add?"
+  },
+  "saves-the-same": {
+   "looks": "thinks each layer saves the same",
+   "suggests": "halving a half is less",
+   "next": "how much is still lost to be saved?"
+  },
+  "turns-it-round": {
+   "looks": "takes more R for more loss",
+   "suggests": "R stands for resistance",
+   "next": "thicker coat: warmer or colder?"
+  },
+  "forgets-a-part": {
+   "looks": "leaves out the area or the difference in temperature",
+   "suggests": "all three count: area, difference, R",
+   "next": "write the three numbers down"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off by a factor",
+   "suggests": "reckon in two steps",
+   "next": "area × difference first, then ÷ R"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “conduction”, wrongly",
+   "suggests": "something is moving or shining here, nothing is touching",
+   "next": "do two things touch, and does heat go through?"
+  },
+  "tell-as-v": {
+   "looks": "puts it under “convection”, wrongly",
+   "suggests": "nothing flows here",
+   "next": "would air or water carry the heat off?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “radiation”, wrongly",
+   "suggests": "it is not about shining",
+   "next": "would it also help in empty space?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-the-layers",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Wall: brick R 1, foam R 10, board R 1.",
+      "a": "12",
+      "no": {
+       "10": "forgets-a-part",
+       "21": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Wall: wool R 13, foam R 5.",
+      "a": "18",
+      "no": {
+       "65": "multiplies-r",
+       "13": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Roof: R 19 lies there. A second layer of R 30 goes on top.",
+      "a": "49",
+      "no": {
+       "30": "forgets-a-part",
+       "570": "multiplies-r"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three blankets of R 2 each.",
+      "a": "6",
+      "no": {
+       "8": "multiplies-r",
+       "2": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A wall has R 6. It needs R 20.",
+      "a": "14",
+      "no": {
+       "26": "slips-in-reckoning",
+       "3.3": "multiplies-r"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Foam has R 5 for each inch.",
+      "a": "6",
+      "no": {
+       "25": "slips-in-reckoning",
+       "150": "multiplies-r"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Loose wool has R 3 for each inch. The attic has R 12 and needs R 60.",
+      "a": "16",
+      "no": {
+       "20": "forgets-a-part",
+       "48": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A wall goes from R 10 to R 20.",
+      "a": "it falls to half",
+      "no": {
+       "it doubles": "turns-it-round",
+       "it falls by 10 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A wall goes from R 5 to R 20.",
+      "a": "it falls to a quarter",
+      "no": {
+       "it falls to half": "slips-in-reckoning",
+       "it grows four times": "turns-it-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Heat loss is 100 at R 10.",
+      "a": "25",
+      "no": {
+       "400": "turns-it-round",
+       "70": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Loss at R 1: 120. At R 2: 60.",
+      "a": "40",
+      "no": {
+       "0": "saves-the-same",
+       "30": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Loss at R 2: 60. At R 4: 30. At R 6: 20.",
+      "a": "10",
+      "no": {
+       "30": "saves-the-same",
+       "20": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The first layer saves 60.",
+      "a": "no, less",
+      "no": {
+       "yes, just as much": "saves-the-same",
+       "no, more": "turns-it-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Loss = area × difference ÷ R. Area 100, difference 40, R 20.",
+      "a": "200",
+      "no": {
+       "5": "forgets-a-part",
+       "80,000": "multiplies-r"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Loss = area × difference ÷ R. Area 50, difference 30, R 10.",
+      "a": "150",
+      "no": {
+       "1,500": "forgets-a-part",
+       "90": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Loss = area × difference ÷ R. Inside 70, outside 20, area 60, R 15.",
+      "a": "200",
+      "no": {
+       "280": "forgets-a-part",
+       "3,000": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Inside 20 °C. Monday 10 °C outside, Tuesday 0 °C.",
+      "a": "twice as much",
+      "no": {
+       "half as much": "turns-it-round",
+       "just as much": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Window: area 10, R 2. Wall: area 90, R 18. Difference the same.",
+      "a": "both the same",
+      "no": {
+       "the wall": "forgets-a-part",
+       "the window": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Window: area 20, R 2. Wall: area 80, R 16. Difference the same.",
+      "a": "the window",
+      "no": {
+       "the wall": "forgets-a-part",
+       "both the same": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Copper 385, wood 0.1, still air 0.024 (how well they conduct).",
+      "a": "still air",
+      "no": {
+       "copper": "turns-it-round",
+       "wood": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Water conducts with 0.6, still air with 0.024.",
+      "a": "25",
+      "no": {
+       "0.04": "turns-it-round",
+       "250": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Foam 4 cm thick holds as well as brick 72 cm thick.",
+      "a": "18",
+      "no": {
+       "68": "slips-in-reckoning",
+       "288": "multiplies-r"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Layer A: R 8 for $20. Layer B: R 15 for $50.",
+      "a": "A",
+      "no": {
+       "B": "turns-it-round",
+       "both the same": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Insulation costs $300 and saves $60 a year.",
+      "a": "5",
+      "no": {
+       "240": "slips-in-reckoning",
+       "18": "multiplies-r"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Step 1 costs $100 and saves $50 a year. Step 2 costs $100 and saves $10.",
+      "a": "10",
+      "no": {
+       "2": "saves-the-same",
+       "90": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Wool of R 12 was squeezed into half the space and now has R 7.",
+      "a": "5",
+      "no": {
+       "19": "slips-in-reckoning",
+       "6": "saves-the-same"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cooler with R 4 warms by 8 degrees in a day.",
+      "a": "4 degrees",
+      "no": {
+       "16 degrees": "turns-it-round",
+       "8 degrees": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A jacket has R 2. You pull on a second one of R 2.",
+      "a": "half as much",
+      "no": {
+       "twice as much": "turns-it-round",
+       "just as much": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A box is to lose at most 50. Area 10, difference 40.",
+      "a": "8",
+      "no": {
+       "2,000": "forgets-a-part",
+       "0.8": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Plasterboard has R 0.5, foam R 10.",
+      "a": "20",
+      "no": {
+       "5": "multiplies-r",
+       "10": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two walls: R 20 without a gap; R 20 with a hand-wide hole.",
+      "a": "the one without a gap",
+      "no": {
+       "the one with a hole": "turns-it-round",
+       "both alike": "forgets-a-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-part-do",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "d": "conduction",
+     "v": "convection",
+     "r": "radiation"
+    },
+    "items": [
+     {
+      "t": "A pan has a wooden handle.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A mat of cork lies between a hot pot and the table.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The window frame is made of plastic instead of bare metal.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "You stand on a rug instead of on stone.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A strip of rubber keeps two metal beams of a balcony from touching.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You sit on a foam pad on a cold bench.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A sleeping mat keeps you off the frozen ground.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "An oven glove is thick and dry.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Snow boots have a thick sole.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The cup has a sleeve of ridged cardboard.",
+      "g": "d",
+      "e": {
+       "v": "tell-as-v",
+       "r": "tell-as-r"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A strip of felt lies along the crack under the door.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A windbreaker goes over your sweater.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The lid stays on the soup.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Wool in the wall holds the air in tiny pockets, so it cannot circle.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Heavy curtains reach down to the floor.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two panes stand so close that the air between them cannot turn.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The chimney has a flap that is shut in summer.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A diver's suit holds a thin layer of water that cannot flow off.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Greenhouse roof flaps are shut at night.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A scarf closes the collar.",
+      "g": "v",
+      "e": {
+       "d": "tell-as-d",
+       "r": "tell-as-r"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Runners wrap themselves in shiny foil after the race.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The inside of a thermos bottle is like a mirror.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A shiny shade lies behind the windshield in summer.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The roof is painted white in a hot city.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A satellite wears gold-colored foil.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Behind the radiator hangs a sheet that shines like silver.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Window glass has a very thin metal film that you cannot see.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Desert robes and tents are often light in color.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "On a clear night a cloth over the bed of lettuce keeps off frost.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A space telescope stands behind a sunshade of five shiny layers.",
+      "g": "r",
+      "e": {
+       "d": "tell-as-d",
+       "v": "tell-as-v"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "design-on-a-budget",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a lunch box that stays cool until noon",
+      "p": "the sun shines on it",
+      "a": "foil 1, tape 1, foam 4, wool 2 and 2: R 11 for 10 coins"
+     },
+     {
+      "t": "a pot of soup on the way to a neighbor",
+      "p": "the pot itself is hot, so no foam that melts next to it",
+      "a": "tape 1, foil 1, wool 2 four times: R 12 for 10 coins"
+     },
+     {
+      "t": "a doghouse in winter",
+      "p": "the floor is wet",
+      "a": "foam 4 below, wool 2 and 2 in the walls, tape 1, newspaper 1, kept dry: R 12 for 10 coins"
+     },
+     {
+      "t": "a window at night",
+      "p": "you still want to open it by day",
+      "a": "wool curtains 2 twice, foil 1, tape 1, foam board 4 for the night: R 11 for 10 coins"
+     },
+     {
+      "t": "a box for ice cream, for two hours",
+      "p": "every opening lets cold air fall out",
+      "a": "foam 4 twice, tape 1, foil 1: R 10 for 10 coins"
+     },
+     {
+      "t": "a rabbit hutch in summer",
+      "p": "heat must stay out, but fresh air must get in",
+      "a": "foil 1 and foam 4 on the roof, wool 2 on the sunny side; leave the shady side open: 7 coins are enough"
+     }
+    ]
+   },
+   "materials": "paper, pencil and ruler; price list (invented): newspaper layer R 1, 1 coin; wool R 3, 2 coins; foam R 5, 4 coins; foil against shine, 1 coin; tape against drafts, 1 coin",
+   "setup": "draw a cover for: {t} | you have 10 coins | mind this: {p}",
+   "ask": "name the ways by which heat gets in or out | choose layers and add up R and coins | draw it from the side, with every layer named | compare one solution: {a} | which coin did you spend last, and did it bring as much as the first?",
+   "watch": [
+    {
+     "see": "you spend everything on R and nothing on tape",
+     "means": "a draft carries heat past the best foam",
+     "next": "close the gaps first"
+    },
+    {
+     "see": "you squeeze thick wool into a thin gap",
+     "means": "without its air it is worth little",
+     "next": "draw it loose"
+    },
+    {
+     "see": "you want as much as possible in every case",
+     "means": "the last layer saves least",
+     "next": "ask whether two coins less would do"
+    }
+   ],
+   "safety": "paper only; nothing is heated or put near a stove, and real animals need air as well as warmth"
+  },
+  {
+   "id": "mend-the-warm-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "My down jacket is warm.",
+      "e": "it makes no heat; it slows down the loss of yours"
+     },
+     {
+      "x": "Wrap the ice in a blanket and it will melt faster.",
+      "e": "the blanket keeps the heat out, so it melts more slowly"
+     },
+     {
+      "x": "Insulation keeps the cold out.",
+      "e": "cold does not move; heat goes from warm to cold and is slowed down"
+     },
+     {
+      "x": "If 10 cm are good, 20 cm save twice as much.",
+      "e": "the loss falls to half; the next 10 cm save only a third of what is left"
+     },
+     {
+      "x": "Metal is colder than wood in the same room.",
+      "e": "both have the temperature of the room; metal takes heat from your hand faster"
+     },
+     {
+      "x": "A thicker wall is always better.",
+      "e": "4 cm of foam can hold as much as 72 cm of brick"
+     },
+     {
+      "x": "The more wool you stuff into the wall, the better.",
+      "e": "stuffed tight it loses the air that does the work"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what does this person feel or see that makes them say so? | where does the heat go, from where to where? | compare: {e} | write the claim again with the word “heat” in it | think of a test on paper: what would you compare with what?",
+   "watch": [
+    {
+     "see": "you say “cold comes in”",
+     "means": "people talk like that, but the heat goes out",
+     "next": "draw an arrow from warm to cold"
+    },
+    {
+     "see": "you agree because you have felt it",
+     "means": "your hand feels how fast heat leaves, not the temperature",
+     "next": "what would a thermometer say?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the total R-value?",
+  "num.i1.why": "1 + 10 + 1",
+  "num.i2": "what is the total R-value?",
+  "num.i2.why": "13 + 5",
+  "num.i3": "what is the total R-value?",
+  "num.i3.why": "19 + 30",
+  "num.i4": "what is the total R-value?",
+  "num.i4.why": "2 + 2 + 2",
+  "num.i5": "how much is missing?",
+  "num.i5.why": "20 − 6",
+  "num.i6": "how many inches make R 30?",
+  "num.i6.why": "30 ÷ 5",
+  "num.i7": "how many more inches?",
+  "num.i7.why": "48 are missing; 48 ÷ 3",
+  "num.i8": "what happens to the heat loss?",
+  "num.i8.why": "twice the resistance, half the loss",
+  "num.i9": "what happens to the heat loss?",
+  "num.i9.why": "four times the resistance",
+  "num.i10": "what is it at R 40?",
+  "num.i10.why": "100 ÷ 4",
+  "num.i11": "what is it at R 3?",
+  "num.i11.why": "120 ÷ 3",
+  "num.i12": "how much does the step from 4 to 6 save?",
+  "num.i12.why": "30 − 20",
+  "num.i13": "will the second, equal layer save as much?",
+  "num.i13.why": "it works on what is still being lost",
+  "num.i14": "how much is lost each hour?",
+  "num.i14.why": "4,000 ÷ 20",
+  "num.i15": "how much is lost each hour?",
+  "num.i15.why": "1,500 ÷ 10",
+  "num.i16": "how much is lost each hour?",
+  "num.i16.why": "difference 50; 3,000 ÷ 15",
+  "num.i17": "how does Tuesday's loss compare?",
+  "num.i17.why": "the difference is 20 instead of 10",
+  "num.i18": "which one loses more?",
+  "num.i18.why": "10 ÷ 2 = 5 and 90 ÷ 18 = 5",
+  "num.i19": "which one loses more?",
+  "num.i19.why": "20 ÷ 2 = 10 against 80 ÷ 16 = 5",
+  "num.i20": "which one insulates best?",
+  "num.i20.why": "the smallest number lets the least through",
+  "num.i21": "how many times as well does water conduct?",
+  "num.i21.why": "0.6 ÷ 0.024; so wet wool is poor",
+  "num.i22": "how many times as good is foam for each cm?",
+  "num.i22.why": "72 ÷ 4",
+  "num.i23": "which gives more R for each dollar?",
+  "num.i23.why": "0.4 against 0.3",
+  "num.i24": "after how many years is it paid for?",
+  "num.i24.why": "300 ÷ 60",
+  "num.i25": "after how many years is step 2 paid for?",
+  "num.i25.why": "100 ÷ 10; the first one took 2",
+  "num.i26": "how much R was lost?",
+  "num.i26.why": "12 − 7; the trapped air is gone",
+  "num.i27": "by how much, roughly, with R 8?",
+  "num.i27.why": "half the heat gets in",
+  "num.i28": "how much heat do you lose now?",
+  "num.i28.why": "R 4 instead of R 2",
+  "num.i29": "which R does it need?",
+  "num.i29.why": "400 ÷ 50",
+  "num.i30": "how many sheets of board are as good as the foam?",
+  "num.i30.why": "10 ÷ 0.5",
+  "num.i31": "which one holds the heat better?",
+  "num.i31.why": "through the hole air carries the heat past",
+  "tell": "which way of heat does this part mainly stop?",
+  "tell.d": "it keeps heat from being passed on through matter",
+  "tell.v": "it keeps air or water from moving and carrying heat",
+  "tell.r": "it throws back heat that travels like light",
+  "tell.r1": "wood passes little on",
+  "tell.r2": "cork full of tiny air cells",
+  "tell.r3": "metal would pass it on",
+  "tell.r4": "the rug passes less on",
+  "tell.r5": "it breaks the metal bridge",
+  "tell.r6": "the pad lies between you and the stone",
+  "tell.r7": "the ground would draw heat from you",
+  "tell.r8": "wet it would pass far more on",
+  "tell.r9": "less goes into the ground",
+  "tell.r10": "paper and air between hand and cup",
+  "tell.r11": "no draft gets through",
+  "tell.r12": "the wind cannot blow the warm air away",
+  "tell.r13": "warm air and steam cannot rise off",
+  "tell.r14": "without it the air would turn round and round",
+  "tell.r15": "cold air from the window cannot flow in",
+  "tell.r16": "too narrow for a flow",
+  "tell.r17": "else warm air would rise out",
+  "tell.r18": "your body warms it only once",
+  "tell.r19": "the warm air stays below",
+  "tell.r20": "warm air cannot rise out at the neck",
+  "tell.r21": "it throws their heat back",
+  "tell.r22": "heat is thrown back like light",
+  "tell.r23": "sunlight is thrown back",
+  "tell.r24": "white throws back sunlight",
+  "tell.r25": "in empty space heat can only shine away",
+  "tell.r26": "it throws heat back into the room",
+  "tell.r27": "it throws back heat, yet lets you look out",
+  "tell.r28": "they take up less sunlight",
+  "tell.r29": "the leaves no longer shine their heat to the cold sky",
+  "tell.r30": "sunlight is thrown back, layer by layer"
+ },
+ "jobs": {
+  "number": "add-the-layers",
+  "new place": "what-does-this-part-do",
+  "find the error": "mend-the-warm-claim"
+ },
+ "left_out": {
+  "ice races": "thermal-insulators",
+  "leaks in a house": "insulation-and-air-sealing",
+  "hot water tests": "only with a grown-up, and not needed"
+ },
+ "sources": [
+  "http://hyperphysics.phy-astr.gsu.edu/hbase/Tables/thrcn.html",
+  "https://www.energystar.gov/saveathome/seal_insulate/identify_problems_you_want_fix/diy_checks_inspections/insulation_r_values",
+  "https://www.engineeringtoolbox.com/thermal-conductivity-d_429.html"
+ ]
+}

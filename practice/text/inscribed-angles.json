@@ -1,0 +1,172 @@
+{
+ "title": "Inscribed angles",
+ "intro": "You are learning about angles with their corner on a circle.",
+ "errors": {
+  "mixes-up-inscribed-and-central": {
+   "means": "You mixed up the angle at the center with the angle on the circle.",
+   "next": "Find the corner. At the center take the whole arc, on the circle half."
+  },
+  "thinks-the-angle-changes-when-it-moves": {
+   "means": "The angle stays while its corner moves along the same arc.",
+   "next": "Name the arc it cuts out before and after."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "takes-the-other-arc": {
+   "means": "You took the arc on the other side.",
+   "next": "Find the arc that lies inside the angle."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "mixes-up-degrees-and-length": {
+   "means": "Degrees tell which part of the circle. A length tells how far.",
+   "next": "Ask whether the question means “which part” or “how far”."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "turns-the-theorem-round": {
+   "means": "You swapped a sentence with its converse, the one with its two parts exchanged.",
+   "next": "Say what is given and what is to be shown."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "halves-twice": {
+   "means": "You halved one time too many.",
+   "next": "Halve the arc once. Take half only after you know how large the arc is."
+  }
+ },
+ "tasks": {
+  "on-the-circle-or-at-the-center": {
+   "title": "On the circle or at the center",
+   "about": "This checks that you can tell the two kinds of angle apart."
+  },
+  "triangle-on-a-diameter": {
+   "title": "Triangle on a diameter",
+   "about": "This checks that you can use the right angle over a diameter."
+  },
+  "half-the-arc": {
+   "title": "Half the arc",
+   "about": "This checks that you can use the rule, its reasons and its limits."
+  },
+  "center-with-a-paper-corner": {
+   "title": "Find a center with paper",
+   "materials": "{o}, less than 18 cm across, two sheets of paper, a pencil, a ruler, a protractor",
+   "setup": "Trace {o} on one sheet. Its center is unknown.",
+   "say": "1. Put a corner of the second sheet on the circle. Mark where its two edges cross the circle. Join the marks.\n2. Do it again from another place. Where the two lines cross is the center.\n3. Measure to four points of the circle to check.\n4. Say why: how large is the arc of a right angle on the circle?\n5. Draw two radii with {c} between them. From two points on the long arc, draw lines to their ends. Check: each angle about {h}.\n6. Test a point on the short arc. Check: about {s}.\n7. Prove the case with one side through the center.",
+   "watch": [
+    {
+     "see": "If the lines from two places do not cross at the center:",
+     "means": "The corner of the sheet was not exactly on the circle.",
+     "next": "Slide the corner until its tip touches the circle line."
+    },
+    {
+     "see": "If the two lines lie almost on each other:",
+     "means": "The two places of the corner were too close together.",
+     "next": "Start the second time about a quarter of the way around."
+    },
+    {
+     "see": "If the angles differ by a degree or two:",
+     "means": "Hands and pencils are not exact. The proof does not depend on measuring.",
+     "next": "Measure again with longer lines."
+    },
+    {
+     "see": "If both angles are half of the angle at the center:",
+     "means": "Your drawing agrees with the theorem.",
+     "next": "Say which arc each angle cuts out."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "insc.i1": "How large is the angle? Tap one. Then tap the check mark.",
+  "insc.i1.why": "The angle is half of its arc: 80 ÷ 2 = 40.",
+  "insc.i2": "How large is its arc? Tap one. Then tap the check mark.",
+  "insc.i2.why": "The arc is twice as large as the inscribed angle.",
+  "insc.i3": "How large is the inscribed angle? Tap one. Then tap the check mark.",
+  "insc.i3.why": "The inscribed angle is half of the central angle: 124 ÷ 2.",
+  "insc.i4": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "insc.i4.why": "Its arc is a half circle, 180°. Half of that is 90°.",
+  "insc.i5": "How large is the angle at B? Tap one. Then tap the check mark.",
+  "insc.i5.why": "The angle at C is 90°, so the angle at B is 90 − 28 = 62°.",
+  "insc.i6": "What happens to the angle ACB? Tap one. Then tap the check mark.",
+  "insc.i6.why": "It cuts out the same arc AB from every place on the long arc.",
+  "insc.i7": "How large is the angle ADB? Tap one. Then tap the check mark.",
+  "insc.i7.why": "Both angles cut out the same arc AB.",
+  "insc.i8": "How large are the angles ACB and ADB? Tap one. Then tap the check mark.",
+  "insc.i8.why": "From D you see the other arc, 260°. Half of 100 is 50, half of 260 is 130.",
+  "insc.i9": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "insc.i9.why": "The two arcs make 360°, so the two angles make 180°.",
+  "insc.i10": "What follows for the angle at D? Tap one. Then tap the check mark.",
+  "insc.i10.why": "Opposite angles make 180°: 180 − 90 = 90.",
+  "insc.i11": "Can all four corners lie on one circle? Tap one. Then tap the check mark.",
+  "insc.i11.why": "On a circle opposite angles make 180°. Every four-sided figure has 360° in all.",
+  "insc.i12": "How large is the angle? Tap one. Then tap the check mark.",
+  "insc.i12.why": "At the center, the angle and its arc have the same number of degrees.",
+  "insc.i13": "What does the theorem say about it? Tap one. Then tap the check mark.",
+  "insc.i13.why": "The theorem speaks of corners on the circle only.",
+  "insc.i14": "What is x? Tap one. Then tap the check mark.",
+  "insc.i14.why": "The angle is half of 90°, so 3x = 45.",
+  "insc.i15": "What is x? Tap one. Then tap the check mark.",
+  "insc.i15.why": "Twice the angle is the arc: 2x + 20 = 3x. The angle is 30°, the arc 60°.",
+  "insc.i16": "How large is the angle at point 1? Tap one. Then tap the check mark.",
+  "insc.i16.why": "It cuts out one arc, from 3 to 4: 360 ÷ 5 = 72, and half of 72 is 36.",
+  "insc.i17": "How large is each angle of the triangle? Tap one. Then tap the check mark.",
+  "insc.i17.why": "Each angle cuts out 4 hours, 120°. Half of that is 60°.",
+  "insc.i18": "How large is the angle at 12? Tap one. Then tap the check mark.",
+  "insc.i18.why": "From 3 to 5 the arc is 2 × 30 = 60°. Half of it is 30°.",
+  "insc.i19": "How large is it from another seat on the same rim? Tap one. Then tap the check mark.",
+  "insc.i19.why": "All seats on the rim have inscribed angles over the same arc.",
+  "insc.i20": "What is PQ? Tap one. Then tap the check mark.",
+  "insc.i20.why": "A right angle on the circle cuts out an arc of 180°.",
+  "insc.i21": "How do you find the center? Tap one. Then tap the check mark.",
+  "insc.i21.why": "Every diameter goes through the center, so two of them cross there.",
+  "insc.i22": "What have you shown? Tap one. Then tap the check mark.",
+  "insc.i22.why": "Three triangles are examples. A proof must cover every place of the corner.",
+  "insc.i23": "Which sentence do you need to show that AB is a diameter? Tap one. Then tap the check mark.",
+  "insc.i23.why": "The angle is given and the arc is wanted. That is the converse of the half circle rule.",
+  "insc.i24": "Why are the angles at P and at A in triangle OPA equal? Tap one. Then tap the check mark.",
+  "insc.i24.why": "Two equal sides have equal angles across from them.",
+  "insc.i25": "How large is the central angle AOB? Tap one. Then tap the check mark.",
+  "insc.i25.why": "AOB is an exterior angle of triangle OPA. It equals x + x.",
+  "insc.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i26.why": "A corner on the circle gives half of the arc: 70°.",
+  "insc.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i27.why": "Opposite angles make 180° here, so C is 116°.",
+  "insc.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i28.why": "The three angles make 180°: 180 − 90 − 35 = 55.",
+  "insc.i29": "What happens to the angle? Tap one. Then tap the check mark.",
+  "insc.i29.why": "A quarter of any circle is 90°, and half of 90° is 45°.",
+  "insc.i30": "What do you know about its arc? Tap one. Then tap the check mark.",
+  "insc.i30.why": "The arc is twice the angle, so it is more than 180°.",
+  "insc.i31": "Which angle equals the angle at B in triangle ABD? Tap one. Then tap the check mark.",
+  "insc.i31.why": "The angles ABD and ACD cut out the same arc AD."
+ }
+}

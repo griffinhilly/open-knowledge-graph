@@ -1,0 +1,1019 @@
+{
+ "topic": "complement-of-a-set-intro",
+ "learner": "self",
+ "understand": {
+  "def": "the complement of A holds everything in the universal set U that is not in A",
+  "sign": "written A' or Aᶜ; other books put a line above the A",
+  "u": "without U the question has no answer: “not a cat” among the pets of a house, or among all things in the world",
+  "two": "A and its complement share nothing and together make U; the complement of the complement is A again",
+  "size": "number of A' = number of U - number of A; counting what is not meant is often shorter",
+  "border": "in words the border counts: the opposite of “older than 10” is “10 or younger”",
+  "all": "the opposite of “all” is “not all,” not “none”",
+  "dm": "not in (A or B) is: not in A and not in B"
+ },
+ "can": {
+  "lists": {
+   "claim": "recognize",
+   "does": "finds the complement inside a given U"
+  },
+  "words": {
+   "claim": "transfer",
+   "does": "says the complement of a feature exactly, with its border"
+  },
+  "game": {
+   "claim": "produce",
+   "does": "plays a guessing game in which every no leaves a complement"
+  },
+  "laws": {
+   "claim": "explain",
+   "does": "finds out how “not” acts on or and on and"
+  }
+ },
+ "errors": {
+  "gives-the-set-itself": {
+   "looks": "gives A and not its complement",
+   "suggests": "the letters of A are right there",
+   "next": "read the little mark aloud as “not”"
+  },
+  "goes-outside-u": {
+   "looks": "takes in something that is not in U",
+   "suggests": "it is surely not in A",
+   "next": "first ask: is it in U at all?"
+  },
+  "leaves-one-out": {
+   "looks": "leaves out something that belongs to it",
+   "suggests": "one or two have been skipped",
+   "next": "go through U one by one and strike out what is in A"
+  },
+  "border-lost": {
+   "looks": "forgets the case on the border",
+   "suggests": "“older” and “younger” sound like a complete pair",
+   "next": "ask: and what about exactly this number?"
+  },
+  "jumps-to-none": {
+   "looks": "goes from “all” to “none,” or from one end to the other",
+   "suggests": "the opposite end is the first thing that comes to mind",
+   "next": "ask: what is the least that must happen for the sentence to be false?"
+  },
+  "other-kind": {
+   "looks": "names something of another kind",
+   "suggests": "it is different, and that sounds like the opposite",
+   "next": "put both side by side: does each case fall under one of the two, and never under both?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-left-of-u",
+   "can": "lists",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {1, 3, 8, 2, 4, 5}\nA' = ?",
+      "a": "{6, 7}",
+      "no": {
+       "{1, 2, 3, 4, 5, 8}": "gives-the-set-itself",
+       "{6}": "leaves-one-out",
+       "{6, 7, 9}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}\nA = {1, 5, 6, 4, 9, 10}\nA' = ?",
+      "a": "{2, 3, 7, 8}",
+      "no": {
+       "{1, 4, 5, 6, 9, 10}": "gives-the-set-itself",
+       "{3, 7, 8}": "leaves-one-out",
+       "{2, 3, 7, 8, 12}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "U = {a, b, c, d, e, f, g}\nA = {g, d, c, e, a, b}\nA' = ?",
+      "a": "{f}",
+      "no": {
+       "{a, b, c, d, e, g}": "gives-the-set-itself",
+       "∅": "leaves-one-out",
+       "{f, h}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "U = {Mon, Tue, Wed, Thu, Fri, Sat, Sun}\nA = {Mon, Fri, Thu, Sat}\nA' = ?",
+      "a": "{Tue, Wed, Sun}",
+      "no": {
+       "{Mon, Thu, Fri, Sat}": "gives-the-set-itself",
+       "{Wed, Sun}": "leaves-one-out",
+       "{Tue, Wed, Sun, May}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "U = {red, blue, green, pink, gray}\nA = {green, red, gray, pink}\nA' = ?",
+      "a": "{blue}",
+      "no": {
+       "{red, green, pink, gray}": "gives-the-set-itself",
+       "∅": "leaves-one-out",
+       "{blue, black}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "U = {2, 4, 6, 8, 10, 12}\nA = {10, 12, 2, 8}\nA' = ?",
+      "a": "{4, 6}",
+      "no": {
+       "{2, 8, 10, 12}": "gives-the-set-itself",
+       "{6}": "leaves-one-out",
+       "{4, 6, 7}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "U = {0, 1, 2, 3, 4, 5, 6}\nA = {6, 4, 2, 0, 1}\nA' = ?",
+      "a": "{3, 5}",
+      "no": {
+       "{0, 1, 2, 4, 6}": "gives-the-set-itself",
+       "{3}": "leaves-one-out",
+       "{3, 5, 8}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "U = {ant, bee, cat, dog, eel, fox}\nA = {cat, fox, ant, bee, dog}\nA' = ?",
+      "a": "{eel}",
+      "no": {
+       "{ant, bee, cat, dog, fox}": "gives-the-set-itself",
+       "∅": "leaves-one-out",
+       "{eel, gnu}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "U = {10, 20, 30, 40, 50, 60, 70}\nA = {50, 70, 60, 30}\nA' = ?",
+      "a": "{10, 20, 40}",
+      "no": {
+       "{30, 50, 60, 70}": "gives-the-set-itself",
+       "{20, 40}": "leaves-one-out",
+       "{10, 20, 40, 15}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "U = {do, re, mi, fa, so, la, ti}\nA = {la, do}\nA' = ?",
+      "a": "{re, mi, fa, so, ti}",
+      "no": {
+       "{do, la}": "gives-the-set-itself",
+       "{re, mi, so, ti}": "leaves-one-out",
+       "{re, mi, fa, so, ti, ho}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "U = {-3, -2, -1, 0, 1, 2, 3}\nA = {0, 2, -1, -2}\nA' = ?",
+      "a": "{-3, 1, 3}",
+      "no": {
+       "{-2, -1, 0, 2}": "gives-the-set-itself",
+       "{-3, 3}": "leaves-one-out",
+       "{-3, 1, 3, 4}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "U = {p, q, r, s, t, u}\nA = {q, p}\nA' = ?",
+      "a": "{r, s, t, u}",
+      "no": {
+       "{p, q}": "gives-the-set-itself",
+       "{r, t, u}": "leaves-one-out",
+       "{r, s, t, u, v}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8}\nA = {5, 6, 3, 1, 8}\nA' = ?",
+      "a": "{2, 4, 7}",
+      "no": {
+       "{1, 3, 5, 6, 8}": "gives-the-set-itself",
+       "{2, 4}": "leaves-one-out",
+       "{2, 4, 7, 9}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}\nA = {8, 5, 7, 4, 3}\nA' = ?",
+      "a": "{1, 2, 6, 9, 10}",
+      "no": {
+       "{3, 4, 5, 7, 8}": "gives-the-set-itself",
+       "{1, 2, 6, 9}": "leaves-one-out",
+       "{1, 2, 6, 9, 10, 12}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "U = {a, b, c, d, e, f, g}\nA = {d, g}\nA' = ?",
+      "a": "{a, b, c, e, f}",
+      "no": {
+       "{d, g}": "gives-the-set-itself",
+       "{a, b, c, e}": "leaves-one-out",
+       "{a, b, c, e, f, h}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "U = {Mon, Tue, Wed, Thu, Fri, Sat, Sun}\nA = {Mon, Wed}\nA' = ?",
+      "a": "{Tue, Thu, Fri, Sat, Sun}",
+      "no": {
+       "{Mon, Wed}": "gives-the-set-itself",
+       "{Thu, Fri, Sat, Sun}": "leaves-one-out",
+       "{Tue, Thu, Fri, Sat, Sun, May}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "U = {red, blue, green, pink, gray}\nA = {blue, pink}\nA' = ?",
+      "a": "{red, green, gray}",
+      "no": {
+       "{blue, pink}": "gives-the-set-itself",
+       "{red, green}": "leaves-one-out",
+       "{red, green, gray, black}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "U = {2, 4, 6, 8, 10, 12}\nA = {8, 6, 2}\nA' = ?",
+      "a": "{4, 10, 12}",
+      "no": {
+       "{2, 6, 8}": "gives-the-set-itself",
+       "{4, 10}": "leaves-one-out",
+       "{4, 10, 12, 7}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "U = {0, 1, 2, 3, 4, 5, 6}\nA = {0, 3, 4, 2}\nA' = ?",
+      "a": "{1, 5, 6}",
+      "no": {
+       "{0, 2, 3, 4}": "gives-the-set-itself",
+       "{5, 6}": "leaves-one-out",
+       "{1, 5, 6, 8}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "U = {ant, bee, cat, dog, eel, fox}\nA = {eel, dog}\nA' = ?",
+      "a": "{ant, bee, cat, fox}",
+      "no": {
+       "{dog, eel}": "gives-the-set-itself",
+       "{bee, cat, fox}": "leaves-one-out",
+       "{ant, bee, cat, fox, gnu}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "U = {10, 20, 30, 40, 50, 60, 70}\nA = {50, 10, 40, 30}\nA' = ?",
+      "a": "{20, 60, 70}",
+      "no": {
+       "{10, 30, 40, 50}": "gives-the-set-itself",
+       "{60, 70}": "leaves-one-out",
+       "{20, 60, 70, 15}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "U = {do, re, mi, fa, so, la, ti}\nA = {do, so, ti}\nA' = ?",
+      "a": "{re, mi, fa, la}",
+      "no": {
+       "{do, so, ti}": "gives-the-set-itself",
+       "{re, mi, fa}": "leaves-one-out",
+       "{re, mi, fa, la, ho}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "U = {-3, -2, -1, 0, 1, 2, 3}\nA = {0, -2}\nA' = ?",
+      "a": "{-3, -1, 1, 2, 3}",
+      "no": {
+       "{-2, 0}": "gives-the-set-itself",
+       "{-3, -1, 1, 2}": "leaves-one-out",
+       "{-3, -1, 1, 2, 3, 4}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "U = {p, q, r, s, t, u}\nA = {p}\nA' = ?",
+      "a": "{q, r, s, t, u}",
+      "no": {
+       "{p}": "gives-the-set-itself",
+       "{r, s, t, u}": "leaves-one-out",
+       "{q, r, s, t, u, v}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "U = the whole numbers from 1 to 10\nA = the even numbers in U\nA' = ?",
+      "a": "{1, 3, 5, 7, 9}",
+      "no": {
+       "{2, 4, 6, 8, 10}": "gives-the-set-itself",
+       "{1, 3, 7, 9}": "leaves-one-out",
+       "{1, 3, 5, 7, 9, 11}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "U = the whole numbers from 1 to 12\nA = the numbers divisible by 3 in U\nA' = ?",
+      "a": "{1, 2, 4, 5, 7, 8, 10, 11}",
+      "no": {
+       "{3, 6, 9, 12}": "gives-the-set-itself",
+       "{1, 2, 4, 5, 8, 10, 11}": "leaves-one-out",
+       "{1, 2, 4, 5, 7, 8, 10, 11, 13}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "U = the whole numbers from 1 to 9\nA = the prime numbers in U\nA' = ?",
+      "a": "{1, 4, 6, 8, 9}",
+      "no": {
+       "{2, 3, 5, 7}": "gives-the-set-itself",
+       "{1, 4, 8, 9}": "leaves-one-out",
+       "{1, 4, 6, 8, 9, 10}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "U = the whole numbers from 1 to 11\nA = the numbers above 6 in U\nA' = ?",
+      "a": "{1, 2, 3, 4, 5, 6}",
+      "no": {
+       "{7, 8, 9, 10, 11}": "gives-the-set-itself",
+       "{1, 2, 3, 5, 6}": "leaves-one-out",
+       "{1, 2, 3, 4, 5, 6, 12}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "U = the whole numbers from 1 to 14\nA = the divisors of 12 in U\nA' = ?",
+      "a": "{5, 7, 8, 9, 10, 11, 13, 14}",
+      "no": {
+       "{1, 2, 3, 4, 6, 12}": "gives-the-set-itself",
+       "{5, 7, 8, 9, 11, 13, 14}": "leaves-one-out",
+       "{5, 7, 8, 9, 10, 11, 13, 14, 15}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "U = the whole numbers from 1 to 8\nA = the numbers below 4 in U\nA' = ?",
+      "a": "{4, 5, 6, 7, 8}",
+      "no": {
+       "{1, 2, 3}": "gives-the-set-itself",
+       "{4, 5, 7, 8}": "leaves-one-out",
+       "{4, 5, 6, 7, 8, 9}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "U = the whole numbers from 1 to 12\nA = the even numbers in U\nA' = ?",
+      "a": "{1, 3, 5, 7, 9, 11}",
+      "no": {
+       "{2, 4, 6, 8, 10, 12}": "gives-the-set-itself",
+       "{1, 3, 5, 9, 11}": "leaves-one-out",
+       "{1, 3, 5, 7, 9, 11, 13}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "U = the whole numbers from 1 to 10\nA = the numbers divisible by 3 in U\nA' = ?",
+      "a": "{1, 2, 4, 5, 7, 8, 10}",
+      "no": {
+       "{3, 6, 9}": "gives-the-set-itself",
+       "{1, 2, 4, 7, 8, 10}": "leaves-one-out",
+       "{1, 2, 4, 5, 7, 8, 10, 11}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "U = the whole numbers from 1 to 14\nA = the prime numbers in U\nA' = ?",
+      "a": "{1, 4, 6, 8, 9, 10, 12, 14}",
+      "no": {
+       "{2, 3, 5, 7, 11, 13}": "gives-the-set-itself",
+       "{1, 4, 6, 8, 10, 12, 14}": "leaves-one-out",
+       "{1, 4, 6, 8, 9, 10, 12, 14, 15}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "U = the whole numbers from 1 to 9\nA = the numbers above 6 in U\nA' = ?",
+      "a": "{1, 2, 3, 4, 5, 6}",
+      "no": {
+       "{7, 8, 9}": "gives-the-set-itself",
+       "{1, 2, 3, 5, 6}": "leaves-one-out",
+       "{1, 2, 3, 4, 5, 6, 10}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "U = the whole numbers from 1 to 10\nA = the divisors of 12 in U\nA' = ?",
+      "a": "{5, 7, 8, 9, 10}",
+      "no": {
+       "{1, 2, 3, 4, 6}": "gives-the-set-itself",
+       "{5, 7, 9, 10}": "leaves-one-out",
+       "{5, 7, 8, 9, 10, 11}": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "U = the whole numbers from 1 to 13\nA = the numbers below 4 in U\nA' = ?",
+      "a": "{4, 5, 6, 7, 8, 9, 10, 11, 12, 13}",
+      "no": {
+       "{1, 2, 3}": "gives-the-set-itself",
+       "{4, 5, 6, 7, 8, 10, 11, 12, 13}": "leaves-one-out",
+       "{4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}": "goes-outside-u"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-exact-opposite",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "older than 10 (children in a club)",
+      "a": "those who are 10 or younger",
+      "no": {
+       "those who are younger than 10": "border-lost",
+       "those who are 11 or older": "gives-the-set-itself",
+       "those who are 9 or younger": "border-lost"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "at least 3 goals (the games of a season)",
+      "a": "the games with 2 goals or fewer",
+      "no": {
+       "the games with 3 goals or fewer": "border-lost",
+       "the games with no goals at all": "jumps-to-none",
+       "the games with more than 3 goals": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "all windows shut (the houses of a street)",
+      "a": "houses with a window open",
+      "no": {
+       "houses with all their windows open": "jumps-to-none",
+       "houses that have no windows at all": "other-kind",
+       "houses with just one window open": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "no spelling mistake (the letters in a box)",
+      "a": "letters with one mistake or more",
+      "no": {
+       "letters with a mistake in every word": "jumps-to-none",
+       "letters with exactly one mistake": "leaves-one-out",
+       "letters written by hand": "other-kind"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "taller than the door (the guests of a party)",
+      "a": "guests of the same height or less",
+      "no": {
+       "guests who are shorter than the door": "border-lost",
+       "guests who are very short": "jumps-to-none",
+       "guests who have to bend down": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "plays the drums (the members of a band)",
+      "a": "members who do not play the drums",
+      "no": {
+       "members who play the flute": "other-kind",
+       "members who do not play any instrument at all": "jumps-to-none",
+       "members who play only the drums": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "fewer than 5 legs (the toy animals on a shelf)",
+      "a": "toy animals with 5 legs or more",
+      "no": {
+       "toy animals with more than 5 legs": "border-lost",
+       "toy animals with no legs": "gives-the-set-itself",
+       "toy animals with exactly 6 legs": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "came by bus (the visitors of a museum)",
+      "a": "visitors who came in another way",
+      "no": {
+       "visitors who came on foot or by train": "leaves-one-out",
+       "visitors who went home by bus": "other-kind",
+       "visitors who stayed at home": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "red and round (the buttons in a tin)",
+      "a": "buttons that lack one or both",
+      "no": {
+       "buttons that are neither red nor round": "jumps-to-none",
+       "buttons that are red but not round": "leaves-one-out",
+       "buttons that are blue and square": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "red or round (the buttons in a tin)",
+      "a": "buttons that are neither red nor round",
+      "no": {
+       "buttons that lack at least one of the two": "other-kind",
+       "buttons that are red but not round": "gives-the-set-itself",
+       "buttons that are blue": "other-kind"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "won every game (the teams of a league)",
+      "a": "teams with a game not won",
+      "no": {
+       "teams that lost every one of their games": "jumps-to-none",
+       "teams that failed to win just one game": "leaves-one-out",
+       "teams that have played no other league": "other-kind"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "later than 8:00 (the trains of a morning)",
+      "a": "trains at 8:00 or earlier",
+      "no": {
+       "trains that go before 8:00": "border-lost",
+       "trains that go at 8:00 on the dot": "leaves-one-out",
+       "trains that go in the evening": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "has a sister (the pupils of a class)",
+      "a": "pupils without a sister",
+      "no": {
+       "pupils who have a brother": "other-kind",
+       "pupils without brother or sister": "leaves-one-out",
+       "pupils with two sisters": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "at most 2 pets (the families in a house)",
+      "a": "families with 3 pets or more",
+      "no": {
+       "families with 2 pets or more": "border-lost",
+       "families with no pets": "gives-the-set-itself",
+       "families with exactly 3 pets": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "some pages torn (the books on a table)",
+      "a": "books with no torn page",
+      "no": {
+       "books in which not all pages are torn": "other-kind",
+       "books with all their pages torn": "gives-the-set-itself",
+       "books with one torn page": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "can swim and dive (the people in a boat)",
+      "a": "people who lack one or both",
+      "no": {
+       "people who can do neither of the two": "jumps-to-none",
+       "people who can swim but not dive": "leaves-one-out",
+       "people who are afraid of water": "other-kind"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "between 10 and 20, with both ends (the numbers from 1 to 30)",
+      "a": "1 to 9 and 21 to 30",
+      "no": {
+       "1 to 10 and 20 to 30": "border-lost",
+       "1 to 9": "leaves-one-out",
+       "21 to 30": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "ate soup or salad (the guests at a table)",
+      "a": "guests who ate neither of the two",
+      "no": {
+       "guests who ate only one of the two": "gives-the-set-itself",
+       "guests who left out at least one of the two": "other-kind",
+       "guests who ate cake": "other-kind"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "more than half full (the jars on a shelf)",
+      "a": "jars half full or less",
+      "no": {
+       "jars that are less than half full": "border-lost",
+       "jars that are quite empty": "jumps-to-none",
+       "jars that are full to the rim": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "every pupil has a pen (the classes of a school)",
+      "a": "classes in which some pupil has no pen",
+      "no": {
+       "classes in which no pupil has a pen": "jumps-to-none",
+       "classes in which just one has no pen": "leaves-one-out",
+       "classes in which every pupil has a book": "other-kind"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "begins with a vowel (the words of a list)",
+      "a": "words that begin with any other letter",
+      "no": {
+       "words that end with a vowel": "other-kind",
+       "words that have no vowel": "other-kind",
+       "words that begin with b": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "never late (the workers of a shop)",
+      "a": "workers who have been late at least once",
+      "no": {
+       "workers who are late every day": "jumps-to-none",
+       "workers who have been late just once": "leaves-one-out",
+       "workers who go home early": "other-kind"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "divisible by 3 (the numbers from 1 to 20)",
+      "a": "numbers that leave 1 or 2 when divided by 3",
+      "no": {
+       "numbers that are not divisible by 2": "other-kind",
+       "numbers that leave 1 when divided by 3": "leaves-one-out",
+       "numbers above 20": "goes-outside-u"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "sold on or before Friday (the tickets of a show)",
+      "a": "tickets sold after Friday, or not at all",
+      "no": {
+       "tickets sold after Friday": "leaves-one-out",
+       "tickets sold on Thursday": "gives-the-set-itself",
+       "tickets for the Friday show": "other-kind"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "more boys than girls (the teams of a league)",
+      "a": "teams with no more boys than girls",
+      "no": {
+       "teams that have more girls than boys": "border-lost",
+       "teams with no boys at all": "jumps-to-none",
+       "teams with just as many of both": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "open on Sunday (the shops of a town)",
+      "a": "shops that are shut on Sunday",
+      "no": {
+       "shops that are open on Monday": "other-kind",
+       "shops that are shut all week": "jumps-to-none",
+       "shops that are open only on Sunday": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "at least one twin (the families of a village)",
+      "a": "families with no twins",
+      "no": {
+       "families with one child": "other-kind",
+       "families in which all are twins": "gives-the-set-itself",
+       "families with two pairs of twins": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "lighter than 1 kilogram (the parcels in a van)",
+      "a": "parcels of 1 kilogram or more",
+      "no": {
+       "parcels of more than 1 kilogram": "border-lost",
+       "parcels of exactly 1 kilogram": "leaves-one-out",
+       "parcels of half a kilogram": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "neither salt nor pepper (the soups on a menu)",
+      "a": "soups with one of them or both",
+      "no": {
+       "soups with both salt and pepper": "jumps-to-none",
+       "soups with salt but no pepper": "leaves-one-out",
+       "soups with no salt": "gives-the-set-itself"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "exactly two wheels (the vehicles in a yard)",
+      "a": "vehicles with any other number",
+      "no": {
+       "vehicles with more than two wheels": "leaves-one-out",
+       "vehicles with no wheels at all": "jumps-to-none",
+       "vehicles with two wheels and a bell": "gives-the-set-itself"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-my-animal",
+   "can": "game",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "16 animals of your choice",
+      "q": "does it live in water?",
+      "x": "16 = those in water + those not in water"
+     },
+     {
+      "u": "the numbers from 1 to 16",
+      "q": "is it larger than 8?",
+      "x": "larger than 8: 9 to 16; the rest: 1 to 8, with 8 in it"
+     },
+     {
+      "u": "16 things that can be seen from here",
+      "q": "is it made by people?",
+      "x": "made by people + not made by people; a planted tree makes one think"
+     },
+     {
+      "u": "16 words from a page of this lesson",
+      "q": "does it have an e in it?",
+      "x": "with e + without e"
+     }
+    ]
+   },
+   "materials": "16 slips of paper, pencil",
+   "setup": "U: {u}\nwrite each on a slip of paper\nfirst question: {q}",
+   "ask": "one person thinks of a slip, the other asks questions with yes or no; alone: draw a slip and lay it face down, let the questions work on the others | after each answer take away the half that is out; the taken ones are the complement of what is left | write after each question: number left + number taken away = number before | check with the first question: {x} | which questions halve the pile? with how few questions can one always do it with 16? | play again with U changed: put in four new slips; does the same question still have the same complement?",
+   "watch": [
+    {
+     "see": "your question has a border that is not clear",
+     "means": "“is it big?” has none",
+     "next": "ask with a number or with something one can see"
+    },
+    {
+     "see": "yes and no do not make up all",
+     "means": "then some slip belongs to neither half",
+     "next": "mend the question until each slip has its place"
+    },
+    {
+     "see": "you need more than four questions",
+     "means": "halves are best: 16, 8, 4, 2, 1",
+     "next": "count before you ask how many are on each side"
+    },
+    {
+     "see": "you forget what U is",
+     "means": "the question only sorts the slips on the table",
+     "next": "point at the pile and say: “from these”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "neither-nor-on-paper",
+   "can": "laws",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "divisible by 2",
+      "b": "divisible by 3",
+      "x": "outside both: 1, 5, 7, 11\nnot in the overlap: all but 6 and 12"
+     },
+     {
+      "a": "less than 7",
+      "b": "odd",
+      "x": "outside both: 8, 10, 12\nnot in the overlap: all but 1, 3, 5"
+     },
+     {
+      "a": "prime",
+      "b": "larger than 4",
+      "x": "outside both: 1, 4\nnot in the overlap: all but 5, 7, 11"
+     },
+     {
+      "a": "divisor of 12",
+      "b": "even",
+      "x": "outside both: 5, 7, 9, 11\nnot in the overlap: all but 2, 4, 6, 12"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "U: the whole numbers from 1 to 12\nA: {a}\nB: {b}",
+   "ask": "draw a frame for U and in it two circles that overlap; put every number in its place | shade lightly everything that is not in A ∪ B | list the numbers that are not in A, and those that are not in B; which stand in both lists? | compare them with the shaded ones | now the same for A ∩ B: which numbers are not in the overlap? which stand in at least one of the two lists? | compare: {x} | finish the two sentences: “not (A or B) is the same as not A ... not B”; “not (A and B) is the same as not A ... not B” | say both with an example from the kitchen",
+   "watch": [
+    {
+     "see": "numbers are missing from your drawing",
+     "means": "those outside both circles are the ones that get lost",
+     "next": "count: there must be 12"
+    },
+    {
+     "see": "you write “or” in both sentences",
+     "means": "the “not” turns the little word over",
+     "next": "test it on one number that is only in A"
+    },
+    {
+     "see": "the kitchen example sounds odd",
+     "means": "that comes from daily “or”",
+     "next": "take: “There is no milk or sugar here”; what is missing?"
+    },
+    {
+     "see": "it works in your case; does it always?",
+     "means": "a drawing without numbers would show it",
+     "next": "shade both sides in two empty drawings and compare"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "union and intersection": "union-and-intersection-intro",
+  "sets inside sets": "subsets-and-supersets-intro"
+ },
+ "sources": [
+  "plain reasoning; every list and count by script"
+ ],
+ "lines": {
+  "g1.i1": "Which set is the complement of A in U?",
+  "g1.i1.why": "Strike 1, 2, 3, 4, 5, 8 from U, and this is left. 9 is not in U, so it cannot come in.",
+  "g1.i2": "Which set is the complement of A in U?",
+  "g1.i2.why": "Strike 1, 4, 5, 6, 9, 10 from U, and this is left. 12 is not in U, so it cannot come in.",
+  "g1.i3": "Which set is the complement of A in U?",
+  "g1.i3.why": "Strike a, b, c, d, e, g from U, and this is left. h is not in U, so it cannot come in.",
+  "g1.i4": "Which set is the complement of A in U?",
+  "g1.i4.why": "Strike Mon, Thu, Fri, Sat from U, and this is left. May is not in U, so it cannot come in.",
+  "g1.i5": "Which set is the complement of A in U?",
+  "g1.i5.why": "Strike red, green, pink, gray from U, and this is left. black is not in U, so it cannot come in.",
+  "g1.i6": "Which set is the complement of A in U?",
+  "g1.i6.why": "Strike 2, 8, 10, 12 from U, and this is left. 7 is not in U, so it cannot come in.",
+  "g1.i7": "Which set is the complement of A in U?",
+  "g1.i7.why": "Strike 0, 1, 2, 4, 6 from U, and this is left. 8 is not in U, so it cannot come in.",
+  "g1.i8": "Which set is the complement of A in U?",
+  "g1.i8.why": "Strike ant, bee, cat, dog, fox from U, and this is left. gnu is not in U, so it cannot come in.",
+  "g1.i9": "Which set is the complement of A in U?",
+  "g1.i9.why": "Strike 30, 50, 60, 70 from U, and this is left. 15 is not in U, so it cannot come in.",
+  "g1.i10": "Which set is the complement of A in U?",
+  "g1.i10.why": "Strike do, la from U, and this is left. ho is not in U, so it cannot come in.",
+  "g1.i11": "Which set is the complement of A in U?",
+  "g1.i11.why": "Strike -2, -1, 0, 2 from U, and this is left. 4 is not in U, so it cannot come in.",
+  "g1.i12": "Which set is the complement of A in U?",
+  "g1.i12.why": "Strike p, q from U, and this is left. v is not in U, so it cannot come in.",
+  "g1.i13": "Which set is the complement of A in U?",
+  "g1.i13.why": "Strike 1, 3, 5, 6, 8 from U, and this is left. 9 is not in U, so it cannot come in.",
+  "g1.i14": "Which set is the complement of A in U?",
+  "g1.i14.why": "Strike 3, 4, 5, 7, 8 from U, and this is left. 12 is not in U, so it cannot come in.",
+  "g1.i15": "Which set is the complement of A in U?",
+  "g1.i15.why": "Strike d, g from U, and this is left. h is not in U, so it cannot come in.",
+  "g1.i16": "Which set is the complement of A in U?",
+  "g1.i16.why": "Strike Mon, Wed from U, and this is left. May is not in U, so it cannot come in.",
+  "g1.i17": "Which set is the complement of A in U?",
+  "g1.i17.why": "Strike blue, pink from U, and this is left. black is not in U, so it cannot come in.",
+  "g1.i18": "Which set is the complement of A in U?",
+  "g1.i18.why": "Strike 2, 6, 8 from U, and this is left. 7 is not in U, so it cannot come in.",
+  "g1.i19": "Which set is the complement of A in U?",
+  "g1.i19.why": "Strike 0, 2, 3, 4 from U, and this is left. 8 is not in U, so it cannot come in.",
+  "g1.i20": "Which set is the complement of A in U?",
+  "g1.i20.why": "Strike dog, eel from U, and this is left. gnu is not in U, so it cannot come in.",
+  "g1.i21": "Which set is the complement of A in U?",
+  "g1.i21.why": "Strike 10, 30, 40, 50 from U, and this is left. 15 is not in U, so it cannot come in.",
+  "g1.i22": "Which set is the complement of A in U?",
+  "g1.i22.why": "Strike do, so, ti from U, and this is left. ho is not in U, so it cannot come in.",
+  "g1.i23": "Which set is the complement of A in U?",
+  "g1.i23.why": "Strike -2, 0 from U, and this is left. 4 is not in U, so it cannot come in.",
+  "g1.i24": "Which set is the complement of A in U?",
+  "g1.i24.why": "Strike p from U, and this is left. v is not in U, so it cannot come in.",
+  "g1.i25": "Which set is the complement of A in U?",
+  "g1.i25.why": "A = {2, 4, 6, 8, 10}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i26": "Which set is the complement of A in U?",
+  "g1.i26.why": "A = {3, 6, 9, 12}. All the other numbers from 1 to 12 make up the complement. 13 is not in U.",
+  "g1.i27": "Which set is the complement of A in U?",
+  "g1.i27.why": "A = {2, 3, 5, 7}. All the other numbers from 1 to 9 make up the complement. 10 is not in U.",
+  "g1.i28": "Which set is the complement of A in U?",
+  "g1.i28.why": "A = {7, 8, 9, 10, 11}. All the other numbers from 1 to 11 make up the complement. 12 is not in U.",
+  "g1.i29": "Which set is the complement of A in U?",
+  "g1.i29.why": "A = {1, 2, 3, 4, 6, 12}. All the other numbers from 1 to 14 make up the complement. 15 is not in U.",
+  "g1.i30": "Which set is the complement of A in U?",
+  "g1.i30.why": "A = {1, 2, 3}. All the other numbers from 1 to 8 make up the complement. 9 is not in U.",
+  "g1.i31": "Which set is the complement of A in U?",
+  "g1.i31.why": "A = {2, 4, 6, 8, 10, 12}. All the other numbers from 1 to 12 make up the complement. 13 is not in U.",
+  "g1.i32": "Which set is the complement of A in U?",
+  "g1.i32.why": "A = {3, 6, 9}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i33": "Which set is the complement of A in U?",
+  "g1.i33.why": "A = {2, 3, 5, 7, 11, 13}. All the other numbers from 1 to 14 make up the complement. 15 is not in U.",
+  "g1.i34": "Which set is the complement of A in U?",
+  "g1.i34.why": "A = {7, 8, 9}. All the other numbers from 1 to 9 make up the complement. 10 is not in U.",
+  "g1.i35": "Which set is the complement of A in U?",
+  "g1.i35.why": "A = {1, 2, 3, 4, 6}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i36": "Which set is the complement of A in U?",
+  "g1.i36.why": "A = {1, 2, 3}. All the other numbers from 1 to 13 make up the complement. 14 is not in U.",
+  "g2.i1": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i1.why": "Whoever is just 10 is not older than 10, so 10 belongs to it.",
+  "g2.i2": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i2.why": "“At least 3” begins at 3. All below it is the rest: 0, 1, 2.",
+  "g2.i3": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i3.why": "One open window is enough to make “all shut” false. Two or ten do so as well.",
+  "g2.i4": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i4.why": "“None” has “at least one” for its rest.",
+  "g2.i5": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i5.why": "Whoever is exactly as tall is not taller.",
+  "g2.i6": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i6.why": "Not the drums: that can be a flute, a harp or nothing at all.",
+  "g2.i7": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i7.why": "A starfish with 5 legs does not have fewer than 5.",
+  "g2.i8": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i8.why": "On foot, by train, by bike: all of these. But only those who did come.",
+  "g2.i9": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i9.why": "A red square one is not “red and round,” and neither is a blue round one.",
+  "g2.i10": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i10.why": "Whatever is red is in, and whatever is round is in. Only the ones with neither are left.",
+  "g2.i11": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i11.why": "One game not won, by a loss or a draw, is enough.",
+  "g2.i12": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i12.why": "The 8:00 train is not later than 8:00.",
+  "g2.i13": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i13.why": "Whoever has only brothers belongs to it, and so does an only child.",
+  "g2.i14": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i14.why": "“At most 2” is 0, 1, 2. The rest begins at 3.",
+  "g2.i15": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i15.why": "“Some torn” is false only if there is not one torn page.",
+  "g2.i16": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i16.why": "Whoever can only swim does not have both.",
+  "g2.i17": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i17.why": "The ends 10 and 20 belong to the feature. So the rest has two pieces that stop just before them.",
+  "g2.i18": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i18.why": "One of the two is enough to be in. Only those with neither are out.",
+  "g2.i19": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i19.why": "A jar that is just half full is not more than half full.",
+  "g2.i20": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i20.why": "One pupil without a pen is enough. Three or all without do it as well.",
+  "g2.i21": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i21.why": "Only the first letter counts, and it may be any letter that is no vowel.",
+  "g2.i22": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i22.why": "A single late morning ends the “never.”",
+  "g2.i23": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i23.why": "Divided by 3, a number leaves 0, 1 or 2. The 0 is A, the other two are the rest.",
+  "g2.i24": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i24.why": "A ticket still lying in the drawer has not been sold by Friday either.",
+  "g2.i25": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i25.why": "Equal numbers are not “more boys.”",
+  "g2.i26": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i26.why": "Only Sunday counts. What a shop does on other days is open.",
+  "g2.i27": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i27.why": "“At least one” is false only when there is none.",
+  "g2.i28": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i28.why": "A parcel of just 1 kilogram is not lighter than that.",
+  "g2.i29": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i29.why": "One of the two in the soup is enough to end the “neither.”",
+  "g2.i30": "A feature, and those who are asked. Who makes up the complement, no more and no less?",
+  "g2.i30.why": "A sled with none, a one-wheeler, a cart with four: all of them are not “exactly two.”"
+ }
+}

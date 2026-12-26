@@ -1,0 +1,259 @@
+{
+ "title": "How sound runs",
+ "intro": "You are learning what sound is and how fast it runs. You reckon distances and test claims.",
+ "errors": {
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Time = way ÷ speed."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "forgets-the-way-back": {
+   "means": "You may have given the way there and back.",
+   "next": "The sound went to the far side and returned, so take half."
+  },
+  "takes-the-speed-in-air": {
+   "means": "You may have used the speed in air.",
+   "next": "This tone runs through water, so use its speed."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "gives-the-change-only": {
+   "means": "You may have given only the change.",
+   "next": "Add it to the speed at 0 °C."
+  },
+  "adds-the-degrees": {
+   "means": "You may have added the degrees as they are.",
+   "next": "Each degree adds 0.6 m/s, so multiply first."
+  },
+  "forgets-the-seconds": {
+   "means": "You may have counted all swings as one second’s.",
+   "next": "Frequency is swings each second, so divide by the seconds."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "lets-loud-run-faster": {
+   "means": "You may have let the loud sound run faster.",
+   "next": "Loud means stronger swings. The material sets the speed."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the time for one path only.",
+   "next": "Find both times, then subtract."
+  },
+  "snd-as-p": {
+   "means": "Music or a voice can suggest pitch.",
+   "next": "Ask whether the source shakes more or less often each second."
+  },
+  "snd-as-l": {
+   "means": "A change of distance or effort can suggest loudness.",
+   "next": "Ask whether it is the same note, only stronger or weaker."
+  },
+  "snd-as-t": {
+   "means": "A named distance or material can suggest arrival.",
+   "next": "Ask whether the way or the speed has changed."
+  }
+ },
+ "tasks": {
+  "seconds-and-meters": {
+   "title": "Seconds and meters",
+   "about": "x is the time in seconds and y is the way of the sound in hundreds of meters. The fixed number says how many hundred meters it runs each second. It is about 3 in air, 15 in water and 60 in steel. The numbers here are made up. Type the number only."
+  },
+  "listen-and-reckon": {
+   "title": "Listen and reckon",
+   "about": "This checks that you can work out way, time, frequency or speed of a sound."
+  },
+  "pitch-loudness-or-arrival": {
+   "title": "Pitch, loudness or arrival?",
+   "about": "This checks that you can keep pitch, loudness and the time of arrival apart."
+  },
+  "map-the-storm": {
+   "title": "Map a storm",
+   "materials": "paper, a ruler and a pencil; a made-up storm",
+   "setup": "Somebody inside a house wrote down the seconds between flash and thunder:\n{a}.\nSound runs at 340 m/s, and the light arrives at once.",
+   "say": "1. Work out the three or two distances.\n2. Draw the house and a scale of 1 cm for 1,000 m. Draw a ring for each distance.\n3. Compare: {r}\n4. Why a ring and not a point? The seconds do not tell the direction.\n5. Is it safe to go out at any of these? No. If you hear thunder at all, you are near enough to be struck.",
+   "watch": [
+    {
+     "see": "If you divide 340 by the seconds:",
+     "means": "The way is speed × time.",
+     "next": "Check with 1 second, which gives 340 m."
+    },
+    {
+     "see": "If you want to go out when the storm is far:",
+     "means": "Lightning can strike far from the rain.",
+     "next": "Go in at the first thunder, and out 30 minutes after the last."
+    },
+    {
+     "see": "If you ask about the three seconds for each kilometer:",
+     "means": "340 × 3 = 1,020 makes a handy rule.",
+     "next": "Use it for the other numbers."
+    }
+   ],
+   "safety": "Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder. Never under a tree. Indoors stay away from windows, doors, taps, bath and plugged-in things. Never go out to measure.",
+   "values": {
+    "12 s, 9 s, 6 s": "12 s, 9 s, 6 s",
+    "5 s, 10 s, 15 s": "5 s, 10 s, 15 s",
+    "20 s, 20 s, 20 s": "20 s, 20 s, 20 s",
+    "30 s, 15 s, 3 s": "30 s, 15 s, 3 s",
+    "8 s, 4 s, then no more thunder": "8 s, 4 s, then no more thunder",
+    "4,080 m, 3,060 m, 2,040 m: coming nearer": "4,080 m, 3,060 m, 2,040 m. It is coming nearer.",
+    "1,700 m, 3,400 m, 5,100 m: moving away": "1,700 m, 3,400 m, 5,100 m. It is moving away.",
+    "6,800 m each time: perhaps passing by at the side": "6,800 m each time. Perhaps it passes by at the side.",
+    "10,200 m, 5,100 m, 1,020 m: coming fast": "10,200 m, 5,100 m, 1,020 m. It is coming fast.",
+    "2,720 m, 1,360 m, then quiet: stay in all the same": "2,720 m, 1,360 m, then quiet. Stay in all the same."
+   }
+  },
+  "mend-the-sound-claim": {
+   "title": "Mend the sound claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. What in daily life makes the false claim look true?",
+   "watch": [
+    {
+     "see": "If you say that solids are faster because they are denser:",
+     "means": "Density alone makes sound slower, and stiffness makes it faster.",
+     "next": "Compare lead and steel."
+    },
+    {
+     "see": "If you mix up loud and high:",
+     "means": "Loud means how strongly, and high means how often.",
+     "next": "Say both for a drum and a whistle."
+    },
+    {
+     "see": "If you give a counterexample from daily life:",
+     "means": "That is worth more than a number.",
+     "next": "Find one for the last claim."
+    }
+   ],
+   "values": {
+    "at a parade the soft flute and the loud drum stay together, however far off you stand": "At a parade the soft flute and the loud drum stay together, however far off you stand.",
+    "lead is denser than steel, but sound runs at about 1,960 m/s in lead and about 5,960 in steel; stiffness counts too": "Lead is denser than steel, but sound runs at about 1,960 m/s in lead and 5,960 in steel. Stiffness counts too.",
+    "hardly any particles between here and there: nothing passes the shaking on": "There are hardly any particles between here and there, so nothing passes the shaking on.",
+    "the air shakes to and fro and passes the shaking on; else a call would be a wind of 340 m/s": "The air shakes to and fro and passes the shaking on. Else a call would be a wind of 340 m/s.",
+    "air at 0 °C 331, at 20 °C 343; helium 965; water 1,480; steel 5,960 m/s": "Air at 0 °C: 331 m/s. Air at 20 °C: 343 m/s. Helium: 965 m/s. Water: 1,480 m/s. Steel: 5,960 m/s.",
+    "Loud sounds arrive sooner than soft ones.": "Loud sounds arrive sooner than soft ones.",
+    "The heavier and denser the stuff, the faster the sound.": "The heavier and denser the stuff, the faster the sound.",
+    "In space you would hear a huge blast from very far.": "In space you would hear a huge blast from very far.",
+    "Sound is carried by air that streams from the mouth to the ear.": "Sound is carried by air that streams from the mouth to the ear.",
+    "Sound has one speed: 340 m/s.": "Sound has one speed: 340 m/s."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far away was the lightning? Tap one. Then tap the check mark.",
+  "num.i1.why": "The light comes at once: 340 × 3 = 1,020 m.",
+  "num.i2": "How far away was the lightning? Tap one. Then tap the check mark.",
+  "num.i2.why": "The light comes at once: 340 × 5 = 1,700 m.",
+  "num.i3": "How far away was the lightning? Tap one. Then tap the check mark.",
+  "num.i3.why": "The light comes at once: 340 × 10 = 3,400 m.",
+  "num.i4": "How far away was the lightning? Tap one. Then tap the check mark.",
+  "num.i4.why": "The light comes at once: 340 × 6 = 2,040 m.",
+  "num.i5": "After how many seconds do you hear it? Tap one. Then tap the check mark.",
+  "num.i5.why": "680 ÷ 340 = 2 s.",
+  "num.i6": "After how many seconds do you hear it? Tap one. Then tap the check mark.",
+  "num.i6.why": "1,700 ÷ 340 = 5 s.",
+  "num.i7": "After how many seconds do you hear it? Tap one. Then tap the check mark.",
+  "num.i7.why": "170 ÷ 340 = 0.5 s.",
+  "num.i8": "After how many seconds do you hear it? Tap one. Then tap the check mark.",
+  "num.i8.why": "3,400 ÷ 340 = 10 s.",
+  "num.i9": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i9.why": "There and back: 340 × 2 = 680; one way: 680 ÷ 2 = 340 m.",
+  "num.i10": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i10.why": "There and back: 340 × 4 = 1,360; one way: 1,360 ÷ 2 = 680 m.",
+  "num.i11": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i11.why": "There and back: 340 × 3 = 1,020; one way: 1,020 ÷ 2 = 510 m.",
+  "num.i12": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i12.why": "There and back: 340 × 5 = 1,700; one way: 1,700 ÷ 2 = 850 m.",
+  "num.i13": "How deep is the sea there? Tap one. Then tap the check mark.",
+  "num.i13.why": "1,500 × 2 = 3,000 there and back; half is 1,500.",
+  "num.i14": "How deep is the sea there? Tap one. Then tap the check mark.",
+  "num.i14.why": "1,500 × 6 = 9,000 there and back; half is 4,500.",
+  "num.i15": "How deep is the sea there? Tap one. Then tap the check mark.",
+  "num.i15.why": "1,500 × 4 = 6,000 there and back; half is 3,000.",
+  "num.i16": "How deep is the sea there? Tap one. Then tap the check mark.",
+  "num.i16.why": "1,500 × 3 = 4,500 there and back; half is 2,250.",
+  "num.i17": "How fast does it run today? Tap one. Then tap the check mark.",
+  "num.i17.why": "0.6 × 10 = 6; 331 + 6 = 337 m/s.",
+  "num.i18": "How fast does it run today? Tap one. Then tap the check mark.",
+  "num.i18.why": "0.6 × 30 = 18; 331 + 18 = 349 m/s.",
+  "num.i19": "How fast does it run today? Tap one. Then tap the check mark.",
+  "num.i19.why": "0.6 × 25 = 15; 331 + 15 = 346 m/s.",
+  "num.i20": "How fast does it run today? Tap one. Then tap the check mark.",
+  "num.i20.why": "0.6 × 35 = 21; 331 + 21 = 352 m/s.",
+  "num.i21": "How large is its frequency? Tap one. Then tap the check mark.",
+  "num.i21.why": "Hertz means swings each second: 880 ÷ 2 = 440 Hz.",
+  "num.i22": "How large is its frequency? Tap one. Then tap the check mark.",
+  "num.i22.why": "Hertz means swings each second: 1,320 ÷ 3 = 440 Hz.",
+  "num.i23": "How large is its frequency? Tap one. Then tap the check mark.",
+  "num.i23.why": "Hertz means swings each second: 2,000 ÷ 4 = 500 Hz.",
+  "num.i24": "How large is its frequency? Tap one. Then tap the check mark.",
+  "num.i24.why": "Hertz means swings each second: 1,500 ÷ 5 = 300 Hz.",
+  "num.i25": "How fast does the call run? Tap one. Then tap the check mark.",
+  "num.i25.why": "Loudness does not change the speed: still 340 m/s.",
+  "num.i26": "How fast does the call run? Tap one. Then tap the check mark.",
+  "num.i26.why": "Loudness does not change the speed: still 343 m/s.",
+  "num.i27": "How fast does the call run? Tap one. Then tap the check mark.",
+  "num.i27.why": "Loudness does not change the speed: still 346 m/s.",
+  "num.i28": "How fast does the call run? Tap one. Then tap the check mark.",
+  "num.i28.why": "Loudness does not change the speed: still 337 m/s.",
+  "num.i29": "How much sooner does the tap arrive through the steel? Tap one. Then tap the check mark.",
+  "num.i29.why": "Air: 600 ÷ 300 = 2 s; steel: 600 ÷ 6,000 = 0.1 s; difference: 2 − 0.1 = 1.9 s.",
+  "num.i30": "How much sooner does the tap arrive through the steel? Tap one. Then tap the check mark.",
+  "num.i30.why": "Air: 1,200 ÷ 300 = 4 s; steel: 1,200 ÷ 6,000 = 0.2 s; difference: 4 − 0.2 = 3.8 s.",
+  "num.i31": "How much sooner does the tap arrive through the steel? Tap one. Then tap the check mark.",
+  "num.i31.why": "Air: 3,000 ÷ 300 = 10 s; steel: 3,000 ÷ 6,000 = 0.5 s; difference: 10 − 0.5 = 9.5 s.",
+  "num.i32": "How much sooner does the tap arrive through the steel? Tap one. Then tap the check mark.",
+  "num.i32.why": "Air: 1,800 ÷ 300 = 6 s; steel: 1,800 ÷ 6,000 = 0.3 s; difference: 6 − 0.3 = 5.7 s.",
+  "snd.p": "Every item has its own reason.",
+  "snd.r1": "The string swings more often.",
+  "snd.r2": "The shorter string swings faster.",
+  "snd.r3": "Longer and thicker cords swing more slowly.",
+  "snd.r4": "Less air inside swings faster.",
+  "snd.r5": "Its wings beat more often.",
+  "snd.r6": "Every swing comes sooner, so there are more each second.",
+  "snd.r7": "A longer tube swings more slowly.",
+  "snd.r8": "The air above the water gets shorter.",
+  "snd.r9": "Longer strings swing more slowly.",
+  "snd.r10": "The short end swings faster.",
+  "snd.l": "Every item has its own reason.",
+  "snd.r11": "The swings are wider, with the same number each second.",
+  "snd.r12": "The swings are smaller.",
+  "snd.r13": "Less of the shaking gets out.",
+  "snd.r14": "Less of the shaking gets through.",
+  "snd.r15": "The bowl throws more of the sound toward you.",
+  "snd.r16": "The loudspeaker swings more weakly.",
+  "snd.r17": "The swings are stronger.",
+  "snd.r18": "The eardrum gets less of the sound.",
+  "snd.r19": "More of the sound is caught.",
+  "snd.r20": "The body of the violin swings less.",
+  "snd.t": "Every item has its own reason.",
+  "snd.r21": "Sound runs about four times as fast in water.",
+  "snd.r22": "The sound has a longer way.",
+  "snd.r23": "Steel carries sound much faster.",
+  "snd.r24": "Warm air passes it on a little faster.",
+  "snd.r25": "The sound has a longer way there and back.",
+  "snd.r26": "Light particles pass sound on faster.",
+  "snd.r27": "The sound from the farther one comes later.",
+  "snd.r28": "The way is twice as long.",
+  "snd.r29": "Heavier particles pass it on more slowly.",
+  "snd.r30": "The way to the far row is longer.",
+  "snd": "What is different about the sound afterward? Leave out that sound gets weaker on a longer way. Tap one. Then tap the check mark."
+ }
+}

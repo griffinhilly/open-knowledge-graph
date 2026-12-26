@@ -1,0 +1,181 @@
+{
+ "title": "Setting and atmosphere",
+ "intro": "You are learning how a writer gives a place a feeling, called atmosphere, by choosing its details.",
+ "errors": {
+  "air-as-w": {
+   "means": "You chose “welcoming” where it does not fit. A bright, pretty or quiet place can sound friendly.",
+   "next": "Ask what the details do. Do they take care of somebody, or do they warn?"
+  },
+  "air-as-t": {
+   "means": "You chose “threatening” where it does not fit. A dark, old or silent place can sound dangerous.",
+   "next": "Look for something that could harm. Darkness alone is no danger."
+  },
+  "air-as-l": {
+   "means": "You chose “lonely” where it does not fit. Perhaps nobody is seen there at the moment.",
+   "next": "Ask whether somebody is missed, or has only just gone out."
+  },
+  "detail-plain": {
+   "means": "The detail you picked gives no feeling. It is true and could stand in any description.",
+   "next": "Ask: would the place feel different without this detail?"
+  },
+  "detail-other": {
+   "means": "The detail you picked pulls the other way. A vivid detail does not always fit.",
+   "next": "Say the wanted feeling aloud, then the detail. Do they go together?"
+  }
+ },
+ "tasks": {
+  "what-air-does-it-have": {
+   "title": "What feeling is here?",
+   "about": "This checks that you can say which feeling a described place gives off."
+  },
+  "which-detail-does-it": {
+   "title": "Which detail does it?",
+   "about": "This checks that you can pick the detail that makes a place feel as wanted."
+  },
+  "one-room-two-airs": {
+   "title": "One place, two feelings",
+   "materials": "paper and pencil",
+   "setup": "The place:\n{p}\nFirst time it feels {a}, second time {b}.",
+   "say": "Write down six things you can see, hear, smell or touch there. Keep the list for both versions.\nWrite version one in four sentences. Do not use the word “{a}.”\nWrite version two in four sentences. Do not use the word “{b}.”\nAt least two things from the list stand in both versions, in other words.\nCover one version. Could somebody say what the other one feels like?",
+   "watch": [
+    {
+     "see": "If both versions differ only in the weather:",
+     "means": "Weather is the easiest tool, but not the only one.",
+     "next": "Keep the weather the same and change a sound."
+    },
+    {
+     "see": "If the wanted word stands in your text:",
+     "means": "Then the reader is told and does not feel it.",
+     "next": "Cross it out and put one thing there instead."
+    },
+    {
+     "see": "If one thing, such as a lamp, does two different jobs:",
+     "means": "That is the heart of it: the place is the same, but the words are not.",
+     "next": "Underline the words that turned it around."
+    }
+   ]
+  },
+  "one-line-too-many": {
+   "title": "One line too many",
+   "materials": "paper and pencil",
+   "setup": "Three of these four sentences pull the same way:\n“{x}”",
+   "say": "Which feeling do the three give? Cross out the sentence that breaks it. Write another sentence that pulls with the rest.\nThen compare: {k}.\nNow read this old line:\n{o}\nWhich words do the work there, and how?\nThen compare: {h}.",
+   "watch": [
+    {
+     "see": "If you crossed out a line because it is dark or sad:",
+     "means": "The question is not whether it is nice, but whether it fits.",
+     "next": "Name the feeling of the others first."
+    },
+    {
+     "see": "If you found a reason to keep the odd line:",
+     "means": "A line that breaks the feeling on purpose can be a joke or a warning.",
+     "next": "Write what the next sentence would have to do then."
+    },
+    {
+     "see": "If you only wrote “it sounds spooky”:",
+     "means": "That names the effect.",
+     "next": "Add the word that causes it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "air": "A place in a story. What feeling does it give off? Tap one. Then tap the check mark.",
+  "air.w1": "It is dark, but the blanket and the apples take care of whoever comes.",
+  "air.w2": "The bad weather stays outside. The shared pot draws you in.",
+  "air.w3": "The room is tight, and the laugh makes it friendly.",
+  "air.w4": "The free hook looks as if it had been waiting for a guest.",
+  "air.w5": "Somebody makes room for her unasked.",
+  "air.w6": "The hut is poor, and the bowl says that strangers are thought of.",
+  "air.w7": "The lamp is placed there for those who are still on their way.",
+  "air.w8": "Hospitals can frighten, but here everything is arranged for somebody.",
+  "air.w9": "The free half is an invitation.",
+  "air.w10": "One sees nothing, and yet smell and music lead to people.",
+  "air.w11": "Even the leak has become part of the fun.",
+  "air.w12": "A neat lawn, and it is made for watching.",
+  "air.w13": "The light is no comfort: whoever goes in cannot get out.",
+  "air.w14": "It looks lovely, but the birds have noticed something.",
+  "air.w15": "Pretty flowers behave as if they were staring.",
+  "air.w16": "Barking would be ordinary. The silence means they are ready.",
+  "air.w17": "A party, and the knives are not where they belong.",
+  "air.w18": "The crack is faster than they are. The ice is about to give.",
+  "air.w19": "White is no dark color, but it hides what goes on there.",
+  "air.w20": "The comfort stops, and something seeps in.",
+  "air.w21": "Warmth is pleasant until you ask what is burning.",
+  "air.w22": "Everybody knows what the drum means, except us.",
+  "air.w23": "Somebody takes care of it, and nobody comes to use it.",
+  "air.w24": "Eleven chairs tell of people who no longer sit there.",
+  "air.w25": "It keeps time for nobody.",
+  "air.w26": "The party is over, and everybody has gone home.",
+  "air.w27": "Music without dancers makes the gap plain.",
+  "air.w28": "The unused bed shows who is missing.",
+  "air.w29": "One child has written the names of others who are not there.",
+  "air.w30": "The light is friendly, but nobody plays and nobody reads.",
+  "air.w31": "One guest in the whole house.",
+  "air.w32": "Only the echo plays along.",
+  "air.w33": "Nobody has ever put much into it.",
+  "air.w": "Welcoming: one would like to stay.",
+  "air.t": "Threatening: one is on guard.",
+  "air.l": "Lonely: somebody or something is missing.",
+  "detail.i1": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i1.why": "A pool is a cheerful place. What cannot be seen makes it uneasy.",
+  "detail.i2": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i2.why": "Somebody cares for something here.",
+  "detail.i3": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i3.why": "One hears the clock only when nobody speaks.",
+  "detail.i4": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i4.why": "The sand does something kind for them.",
+  "detail.i5": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i5.why": "The joke turns the fear around.",
+  "detail.i6": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i6.why": "Columns and low voices belong to a church.",
+  "detail.i7": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i7.why": "The promise was never kept.",
+  "detail.i8": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i8.why": "The shirt shows how little room there is, without a number.",
+  "detail.i9": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i9.why": "The echo makes people small.",
+  "detail.i10": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i10.why": "Locks and keys together make you want to begin.",
+  "detail.i11": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i11.why": "Somebody keeps watch.",
+  "detail.i12": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i12.why": "A merry-go-round without light or children should stand still.",
+  "detail.i13": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i13.why": "The danger stays outside, and the door is stronger.",
+  "detail.i14": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i14.why": "One can be alone among a thousand people.",
+  "detail.i15": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i15.why": "The plants act, almost under your eyes.",
+  "detail.i16": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i16.why": "The hand reaches across thousands of years.",
+  "detail.i17": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i17.why": "Whoever has his coat on has finished listening.",
+  "detail.i18": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i18.why": "The joke shows how quiet it is. The cut rope would warn us.",
+  "detail.i19": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i19.why": "A strange rule makes us ask why.",
+  "detail.i20": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i20.why": "Shoes beside a bed say that he will get up.",
+  "detail.i21": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i21.why": "Washing on a line is something everybody knows.",
+  "detail.i22": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i22.why": "The animals avoid the water, so something is wrong with it.",
+  "detail.i23": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i23.why": "The whisper lets us wait too.",
+  "detail.i24": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i24.why": "Even the chairs forbid something.",
+  "detail.i25": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i25.why": "Miners once kept birds because gas killed the birds first.",
+  "detail.i26": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i26.why": "Cushions in rank and file forbid sitting down.",
+  "detail.i27": "Which detail does most to make the place feel lifeless? Tap one. Then tap the check mark.",
+  "detail.i27.why": "“Even the grass” says that not one thing was spared.",
+  "detail.i28": "Which detail makes it mysterious? Tap one. Then tap the check mark.",
+  "detail.i28.why": "What is shut in has been kept from somebody.",
+  "detail.i29": "Which words let the wood act against him? Tap one. Then tap the check mark.",
+  "detail.i29.why": "He could trip over logs. Here the logs do it to him.",
+  "detail.i30": "Which word makes the sky weigh on you? Tap one. Then tap the check mark.",
+  "detail.i30.why": "To oppress means to press down. The clouds do not just hang low."
+ }
+}

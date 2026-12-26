@@ -1,0 +1,600 @@
+{
+ "topic": "operations-with-radicals",
+ "learner": "self",
+ "understand": {
+  "like": "roots with the same number inside combine like terms with the same letter: 3√5 + 7√5 = 10√5",
+  "first": "simplify first: √12 + √27 = 2√3 + 3√3",
+  "unlike": "√2 + √3 cannot be joined",
+  "times": "times always works: √a · √b = √(a · b), for a and b not below 0",
+  "square": "√a · √a = a",
+  "both": "numbers in front multiply with each other, roots with roots"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds and subtracts roots after simplifying them"
+  },
+  "times": {
+   "claim": "produce",
+   "does": "multiplies roots and simplifies the product"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "keeps the rules for plus and times apart, uses them for lengths and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "lays root lengths end to end and measures that they add as the rule says"
+  }
+ },
+ "errors": {
+  "joins-roots-that-differ": {
+   "looks": "joins roots of different numbers",
+   "suggests": "they are different kinds, like x and y",
+   "next": "work both out with decimals"
+  },
+  "thinks-only-like-roots-multiply": {
+   "looks": "will not multiply different roots",
+   "suggests": "that limit holds for plus and minus only",
+   "next": "try √4 · √9"
+  },
+  "gives-up-before-simplifying": {
+   "looks": "calls roots different before simplifying them",
+   "suggests": "they may hide the same root",
+   "next": "does 4 or 9 divide the numbers inside?"
+  },
+  "mixes-inside-and-outside": {
+   "looks": "multiplies a number in front with a number inside",
+   "suggests": "outside goes with outside, inside with inside",
+   "next": "write 3√2 as 3 · √2"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "takes-the-root-away": {
+   "looks": "loses a factor or a root on the way",
+   "suggests": "a bare root counts as one of its kind",
+   "next": "write the 1 in front"
+  },
+  "mixes-up-plus-and-times": {
+   "looks": "uses the rule for times with plus, or the other way round",
+   "suggests": "only times may go under one root",
+   "next": "try 9 and 16"
+  },
+  "splits-a-sum": {
+   "looks": "takes √(a + b) for √a + √b",
+   "suggests": "the rule is for times only",
+   "next": "try 9 and 16"
+  },
+  "leaves-a-factor-out": {
+   "looks": "squares one factor only",
+   "suggests": "both the number and the root are squared",
+   "next": "write (2√5) · (2√5)"
+  },
+  "takes-the-area": {
+   "looks": "multiplies the sides",
+   "suggests": "around means adding all four sides",
+   "next": "draw the rectangle and walk along it"
+  },
+  "uses-half-of-it": {
+   "looks": "adds one length and one width only",
+   "suggests": "there are two of each",
+   "next": "count the sides"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where something is added",
+   "suggests": "plus joins or counts, times is another step",
+   "next": "say in words what is done with the numbers, then do just that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "make-them-alike-and-add",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   }
+  },
+  {
+   "id": "multiply-and-tidy-up",
+   "can": "times",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times"
+    ]
+   }
+  },
+  {
+   "id": "plus-is-not-times",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "oprd",
+    "items": [
+     {
+      "id": "i1",
+      "show": "4√7 + 5√7",
+      "a": "9√7",
+      "no": {
+       "9√14": "adds-under-the-root",
+       "20√7": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "8√3 − √3",
+      "a": "7√3",
+      "no": {
+       "8": "takes-the-root-away",
+       "9√3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "√5 + √5",
+      "a": "2√5",
+      "no": {
+       "5": "multiplies-instead",
+       "√10": "adds-under-the-root"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "√5 · √5",
+      "a": "5",
+      "no": {
+       "25": "forgets-to-take-the-root",
+       "√10": "adds-under-the-root"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "√2 + √7",
+      "a": "No, it stays √2 + √7.",
+      "no": {
+       "Yes, it is √9, so 3.": "adds-under-the-root",
+       "Yes, it is √14.": "mixes-up-plus-and-times"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "√2 · √7",
+      "a": "Yes, it is √14.",
+      "no": {
+       "Yes, it is √9, so 3.": "adds-under-the-root",
+       "No, it stays √2 · √7.": "thinks-only-like-roots-multiply"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "√12 + √75",
+      "a": "7√3",
+      "no": {
+       "√87": "adds-under-the-root",
+       "29√3": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "√50 − √18",
+      "a": "2√2",
+      "no": {
+       "√32": "adds-under-the-root",
+       "16√2": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "√8 + √18 + √3",
+      "a": "5√2 + √3",
+      "no": {
+       "5√5": "joins-roots-that-differ",
+       "6√3": "joins-roots-that-differ"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "√20 + √45 and √20 + √30",
+      "a": "only the first",
+      "no": {
+       "both of them": "joins-roots-that-differ",
+       "neither of them": "gives-up-before-simplifying"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "2√3 · 5√2",
+      "a": "10√6",
+      "no": {
+       "10√5": "adds-under-the-root",
+       "7√6": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "3 · √8",
+      "a": "6√2",
+      "no": {
+       "√24": "mixes-inside-and-outside",
+       "3√2": "takes-the-root-away"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(2√5)²",
+      "a": "20",
+      "no": {
+       "10": "leaves-a-factor-out",
+       "100": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "√6 · √10",
+      "a": "2√15",
+      "no": {
+       "4": "adds-under-the-root",
+       "4√15": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "√40 / √10",
+      "a": "2",
+      "no": {
+       "4": "forgets-to-take-the-root",
+       "√30": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "√3(√3 + 4)",
+      "a": "3 + 4√3",
+      "no": {
+       "3 + 4": "multiplies-one-part-only",
+       "√3 + 4√3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(4 + √2)(4 − √2)",
+      "a": "14",
+      "no": {
+       "18": "takes-the-wrong-sign",
+       "16 − 2√2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(1 + √3)²",
+      "a": "4 + 2√3",
+      "no": {
+       "4": "squares-each-part-only",
+       "1 + 2√3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mila: Different roots cannot be put together.",
+      "a": "for plus, not for times",
+      "no": {
+       "for times, not for plus": "mixes-up-plus-and-times",
+       "for plus and for times": "thinks-only-like-roots-multiply"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Jin: √a + √b is always larger than √(a + b), for a and b above 0.",
+      "a": "It holds: 3 + 4 is more than 5.",
+      "no": {
+       "It fails: both are always equal.": "splits-a-sum",
+       "It fails for a = b.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bea: A root plus a root is never a whole number.",
+      "a": "√4 + √9",
+      "no": {
+       "√2 + √3": "does-not-test-the-claim",
+       "√5 + √5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Cy: A root times a root can be a whole number, even if both are not.",
+      "a": "√2 · √8",
+      "no": {
+       "√2 · √6": "does-not-test-the-claim",
+       "√3 · √5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A rectangle is √18 cm long and √8 cm wide.",
+      "a": "10√2 cm",
+      "no": {
+       "12 cm": "takes-the-area",
+       "5√2 cm": "uses-half-of-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A rectangle is √18 cm long and √8 cm wide.",
+      "a": "12 square cm",
+      "no": {
+       "10√2 square cm": "goes-around-instead",
+       "26 square cm": "adds-under-the-root"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two pieces of wood are √50 and √32 inches long. They are laid end to end.",
+      "a": "9√2 inches",
+      "no": {
+       "√82 inches": "adds-under-the-root",
+       "40 inches": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: √27 + √12\nLine 2: 3√3 + 2√3\nLine 3: 5√6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: √48 − √3\nLine 2: √45\nLine 3: 3√5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: 2√6 · √3\nLine 2: 2√18\nLine 3: 6√2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: √5(2 + √5)\nLine 2: 2√5 + 5\nLine 3: 7√5",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "√n · √2 = 6",
+      "a": "18",
+      "no": {
+       "3": "forgets-the-square",
+       "12": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "k√3 + √27 = 10√3",
+      "a": "7",
+      "no": {
+       "1": "forgets-to-take-the-root",
+       "13": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-the-sum",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "1",
+      "q": "2",
+      "a": "√2",
+      "b": "√8",
+      "r": "3",
+      "w": "√2 + √8 = √2 + 2√2 = 3√2 = √18",
+      "x": "√10",
+      "d": "4.2"
+     },
+     {
+      "p": "2",
+      "q": "3",
+      "a": "√8",
+      "b": "√18",
+      "r": "5",
+      "w": "√8 + √18 = 2√2 + 3√2 = 5√2 = √50",
+      "x": "√26",
+      "d": "7.1"
+     },
+     {
+      "p": "1",
+      "q": "3",
+      "a": "√2",
+      "b": "√18",
+      "r": "4",
+      "w": "√2 + √18 = √2 + 3√2 = 4√2 = √32",
+      "x": "√20",
+      "d": "5.7"
+     },
+     {
+      "p": "2",
+      "q": "4",
+      "a": "√8",
+      "b": "√32",
+      "r": "6",
+      "w": "√8 + √32 = 2√2 + 4√2 = 6√2 = √72",
+      "x": "√40",
+      "d": "8.5"
+     },
+     {
+      "p": "3",
+      "q": "4",
+      "a": "√18",
+      "b": "√32",
+      "r": "7",
+      "w": "√18 + √32 = 3√2 + 4√2 = 7√2 = √98",
+      "x": "√50",
+      "d": "9.9"
+     }
+    ]
+   },
+   "materials": "squared paper with squares of 1 cm or 0.5 cm, a ruler, a strip of paper, a pencil, a calculator if you like",
+   "setup": "you will add {a} and {b}, both as slanted lines on squared paper",
+   "ask": "draw a square {p} by {p} and one {q} by {q}; their slanted lines, corner to corner, are {a} and {b} squares long | copy both lengths end to end onto the edge of a paper strip | guess first: which single square has a slanted line as long as the strip? | draw the square {r} by {r} and compare: its slanted line should match | write it with roots: {w} | now show that adding under the root is wrong: work out {x} as a decimal and compare with the strip, about {d} squares | write one sentence: which part is added and which part stays?",
+   "watch": [
+    {
+     "see": "the strip is a little longer or shorter",
+     "means": "pencil marks have a width",
+     "next": "a difference of a millimeter or two is fine"
+    },
+    {
+     "see": "the strip matches no square",
+     "means": "the lines may not have been laid end to end",
+     "next": "mark the end of the first before you add the second"
+    },
+    {
+     "see": "the sentence says “the numbers inside are added”",
+     "means": "the measuring says something else",
+     "next": "compare {x} with the strip once more"
+    },
+    {
+     "see": "everything fits",
+     "means": "a root behaves like a unit here",
+     "next": "try 1 by 1 and 4 by 4"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "roots in the denominator": "rationalizing-denominators",
+  "parentheses with roots as fresh tasks": "no generator; five items have them"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/9-3-add-and-subtract-square-roots",
+  "https://openstax.org/books/elementary-algebra-2e/pages/9-2-simplify-square-roots"
+ ],
+ "lines": {
+  "oprd.i1": "What is it? Tap one. Then tap the check mark.",
+  "oprd.i1.why": "4 of a kind and 5 of the same kind.",
+  "oprd.i2": "What is it? Tap one. Then tap the check mark.",
+  "oprd.i2.why": "A bare √3 is 1√3.",
+  "oprd.i3": "What is it? Tap one. Then tap the check mark.",
+  "oprd.i3.why": "Two of the same kind. √5 · √5 would be 5.",
+  "oprd.i4": "What is it? Tap one. Then tap the check mark.",
+  "oprd.i4.why": "A root times itself is the number inside.",
+  "oprd.i5": "Can it be written with one root? Tap one. Then tap the check mark.",
+  "oprd.i5.why": "About 1.41 + 2.65 = 4.06. Neither 3 nor √14, about 3.74, fits.",
+  "oprd.i6": "Can it be written with one root? Tap one. Then tap the check mark.",
+  "oprd.i6.why": "Times may go under one root. 14 = 2 · 7 has no square factor.",
+  "oprd.i7": "What does it come to? Tap one. Then tap the check mark.",
+  "oprd.i7.why": "2√3 + 5√3.",
+  "oprd.i8": "What does it come to? Tap one. Then tap the check mark.",
+  "oprd.i8.why": "5√2 − 3√2.",
+  "oprd.i9": "What does it come to? Tap one. Then tap the check mark.",
+  "oprd.i9.why": "2√2 + 3√2 = 5√2. √3 is another kind.",
+  "oprd.i10": "Which sum can become one term? Tap one. Then tap the check mark.",
+  "oprd.i10.why": "√20 = 2√5 and √45 = 3√5, but √30 stays √30.",
+  "oprd.i11": "What does it come to? Tap one. Then tap the check mark.",
+  "oprd.i11.why": "2 · 5 = 10 and √3 · √2 = √6.",
+  "oprd.i12": "Which one is the same number? Tap one. Then tap the check mark.",
+  "oprd.i12.why": "√8 = 2√2, and 3 · 2√2 = 6√2.",
+  "oprd.i13": "Which one is the same number? Tap one. Then tap the check mark.",
+  "oprd.i13.why": "2² · (√5)² = 4 · 5.",
+  "oprd.i14": "Which one is the same number? Tap one. Then tap the check mark.",
+  "oprd.i14.why": "√60 = √4 · √15.",
+  "oprd.i15": "Which one is the same number? Tap one. Then tap the check mark.",
+  "oprd.i15.why": "√(40/10) = √4.",
+  "oprd.i16": "How can it be written? Tap one. Then tap the check mark.",
+  "oprd.i16.why": "√3 · √3 = 3 and √3 · 4 = 4√3.",
+  "oprd.i17": "How can it be written? Tap one. Then tap the check mark.",
+  "oprd.i17.why": "16 − 4√2 + 4√2 − 2: the roots cancel.",
+  "oprd.i18": "How can it be written? Tap one. Then tap the check mark.",
+  "oprd.i18.why": "1 + √3 + √3 + 3.",
+  "oprd.i19": "Where is Mila right? Tap one. Then tap the check mark.",
+  "oprd.i19.why": "√2 + √3 stays, √2 · √3 is √6.",
+  "oprd.i20": "What do numbers say? Tap one. Then tap the check mark.",
+  "oprd.i20.why": "With 9 and 16: 7 and 5. For a = b = 4: 4 and about 2.8. Squaring shows why: (√a + √b)² has 2√a√b more than a + b.",
+  "oprd.i21": "What breaks this? Tap one. Then tap the check mark.",
+  "oprd.i21.why": "It is 2 + 3 = 5. The other two are not whole numbers.",
+  "oprd.i22": "What shows this? Tap one. Then tap the check mark.",
+  "oprd.i22.why": "It is √16 = 4. The others are √12 and √15.",
+  "oprd.i23": "What is the distance around it? Tap one. Then tap the check mark.",
+  "oprd.i23.why": "3√2 + 2√2 = 5√2, and twice that.",
+  "oprd.i24": "What is its area? Tap one. Then tap the check mark.",
+  "oprd.i24.why": "√18 · √8 = √144.",
+  "oprd.i25": "How long is that? Tap one. Then tap the check mark.",
+  "oprd.i25.why": "5√2 + 4√2.",
+  "oprd.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "oprd.i26.why": "The number inside stays: 5√3.",
+  "oprd.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "oprd.i27.why": "Roots may not be subtracted inside: 4√3 − √3 = 3√3.",
+  "oprd.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "oprd.i28.why": "√18 = 3√2, and 2 · 3 = 6.",
+  "oprd.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "oprd.i29.why": "2√5 and the plain number 5 are different kinds. Stop at line 2.",
+  "oprd.i30": "What is n? Tap one. Then tap the check mark.",
+  "oprd.i30.why": "√36 = 6, and 36/2 = 18.",
+  "oprd.i31": "What is k? Tap one. Then tap the check mark.",
+  "oprd.i31.why": "√27 = 3√3, and 7 + 3 = 10."
+ }
+}

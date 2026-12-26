@@ -1,0 +1,191 @@
+{
+ "title": "Building objections into your text",
+ "intro": "You are learning where an objection belongs in your text, and how to show who is speaking.",
+ "errors": {
+  "voice-as-o": {
+   "means": "A sentence that speaks against the claim can sound like the other side.",
+   "next": "Look for who says it: “some say,” or the writer?"
+  },
+  "voice-as-g": {
+   "means": "A friendly sentence can sound like granting.",
+   "next": "Ask whether it speaks against the claim, and whether the writer is the one who agrees."
+  },
+  "voice-as-a": {
+   "means": "A sure sentence can sound like an answer.",
+   "next": "Find the sentence before it that it replies to."
+  },
+  "wrong-reason-a": {
+   "means": "The two share a word or a subject, but the objection does not touch this reason.",
+   "next": "Suppose the objection is true. Which reason gets weaker?"
+  },
+  "wrong-reason-b": {
+   "means": "It may seem to fit anywhere, so you put it behind another reason.",
+   "next": "Read each reason and the objection one after the other, without the rest."
+  }
+ },
+ "tasks": {
+  "whose-voice-is-it": {
+   "title": "Whose voice?",
+   "about": "This checks that you can hear who speaks in a sentence of an argument."
+  },
+  "where-does-the-objection-go": {
+   "title": "Where does it go?",
+   "about": "This checks that you can put an objection beside the reason it attacks."
+  },
+  "build-it-in": {
+   "title": "Build it in",
+   "materials": "paper and two colors of pencil",
+   "setup": "Claim: {c}\nYour reason: {r}\nThe objection: {o}\nWhat you can say to it: {a}",
+   "say": "Write a paragraph of five or six sentences. Give your reason, the objection, what is right about it, your answer and what follows.\nGive the other side a signal such as “Some say” or “One might object.”\nGive your own turn a signal such as “but,” “yet” or “still.”\nUnderline the other side in one color and yourself in the other.\nRead only your own color. Does the paragraph still make sense?\nCheck three marks:\nEvery sentence has one clear speaker.\nThe objection got a reason, not just a label.\nThe last sentence is yours.",
+   "watch": [
+    {
+     "see": "If a sentence has both colors.",
+     "means": "The reader cannot tell who speaks there.",
+     "next": "Split it, or add “they say.”"
+    },
+    {
+     "see": "If the objection is longer than your answer.",
+     "means": "The reader will remember the objection.",
+     "next": "Add a fact or a case to the answer."
+    },
+    {
+     "see": "If there is no sentence in which you grant something.",
+     "means": "Not every objection has a true side.",
+     "next": "Look once more; if you find nothing, leave that sentence out."
+    },
+    {
+     "see": "If “but” turns up three times.",
+     "means": "The paragraph swings to and fro.",
+     "next": "Collect what speaks against you first, then turn once."
+    }
+   ]
+  },
+  "three-places": {
+   "title": "Three places",
+   "materials": "paper, scissors and pencil",
+   "setup": "Your material:\n{t}",
+   "say": "Write one sentence on each slip: the claim, reason 1, reason 2, the objection and the answer.\nPut objection and answer at the beginning, before your reasons. Read it aloud.\nNow put them right behind the reason that they touch.\nNow put them at the end, before the last word.\nUnder each version, write what a doubting reader thinks at each point.\nChoose one place and write why.\nCheck two marks:\nObjection and answer lie side by side in each version.\nYour reason for the place speaks of the reader, not only of you.",
+   "watch": [
+    {
+     "see": "If all three versions sound fine.",
+     "means": "With a short text that is normal.",
+     "next": "Imagine a reader who thinks of the objection at once. How long do they wait?"
+    },
+    {
+     "see": "If the pair at the beginning swallows your claim.",
+     "means": "The reader does not yet know what you want.",
+     "next": "Put the claim in front of it."
+    },
+    {
+     "see": "If the pair at the end feels like an afterthought.",
+     "means": "A large objection may not wait that long.",
+     "next": "Move it forward."
+    },
+    {
+     "see": "If objection and answer got separated.",
+     "means": "The doubt stands open for a while.",
+     "next": "Move them as one piece."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "voice": "The writer’s claim is given. What does the sentence IN CAPITALS do? Tap one. Then tap the check mark.",
+  "voice.o": "the words belong to those who disagree; the writer only passes them on",
+  "voice.g": "the writer says in their own voice that a point against the claim is right",
+  "voice.a": "the writer turns back to the claim and deals with the objection",
+  "voice.o1": "“Some say” hands the word to the others.",
+  "voice.g1": "The writer agrees to the number.",
+  "voice.a1": "It turns the point around with a comparison.",
+  "voice.o2": "“Object” tells whose thought it is.",
+  "voice.g2": "“Admittedly” is the writer giving a point away.",
+  "voice.a2": "It shows a way around the objection.",
+  "voice.o3": "“According to” names the ones who speak.",
+  "voice.g3": "The writer agrees for one shop.",
+  "voice.a3": "It takes the trouble away and keeps the statue.",
+  "voice.o4": "The thought is that of the film fans.",
+  "voice.g4": "“I would agree” gives them one kind of film.",
+  "voice.a4": "With this fact the objection no longer fits.",
+  "voice.o5": "The fear belongs to the neighbor.",
+  "voice.g5": "The writer finds a good reason in the other view.",
+  "voice.a5": "A case is set against the fear.",
+  "voice.o6": "The words are quoted from the coach.",
+  "voice.g6": "The writer says that it happens in big games.",
+  "voice.a6": "It says why the worry does not hold here.",
+  "voice.o7": "“Others would answer” gives the word to them.",
+  "voice.g7": "The writer owns up to the trouble.",
+  "voice.a7": "It keeps the claim by showing what helps.",
+  "voice.o8": "It passes on the advice of teachers.",
+  "voice.g8": "“Indeed” agrees with the advice in one respect.",
+  "voice.a8": "It sets a cost against the calm.",
+  "voice.o9": "It says what the builders point out.",
+  "voice.g9": "“I grant that” says it openly.",
+  "voice.a9": "The writer weighs the two and comes back to the rail.",
+  "voice.o10": "“To some” marks it as their view.",
+  "voice.g10": "“No doubt” gives the others a point.",
+  "voice.a10": "A test takes the weight out of the objection.",
+  "voice.o11": "The warning is that of the guard.",
+  "voice.g11": "The writer gives way to the risk in general.",
+  "voice.a11": "Ten years are set against the warning.",
+  "where.i1": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i1.why": "Motorboats speak against the quiet.",
+  "where.i2": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i2.why": "A doubled bill touches the price.",
+  "where.i3": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i3.why": "An hour on the road makes it far.",
+  "where.i4": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i4.why": "Barking at bells is the opposite of calm.",
+  "where.i5": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i5.why": "He is calm all right; the hip speaks against his health.",
+  "where.i6": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i6.why": "Hiding from children does not look like liking them.",
+  "where.i7": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i7.why": "Tired eyes are about reading.",
+  "where.i8": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i8.why": "Falling apart is the opposite of lasting.",
+  "where.i9": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i9.why": "Two dollars more would save nothing.",
+  "where.i10": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i10.why": "Half a room is not little space.",
+  "where.i11": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i11.why": "Weeks of holding sticks are not a start at once.",
+  "where.i12": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i12.why": "Speeding up unnoticed speaks against a trained ear.",
+  "where.i13": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i13.why": "Forty dollars are not nothing.",
+  "where.i14": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i14.why": "The minutes speak about speed.",
+  "where.i15": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i15.why": "“For free” is a joke; the point is the bad air.",
+  "where.i16": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i16.why": "What half have read is not new to everybody.",
+  "where.i17": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i17.why": "Five hundred pages are not short.",
+  "where.i18": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i18.why": "If the author does the thinking, the reader does not have to.",
+  "where.i19": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i19.why": "Going out at nine is not all night.",
+  "where.i20": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i20.why": "A cable is a wire after all.",
+  "where.i21": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i21.why": "Gray boxes are about looks.",
+  "where.i22": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i22.why": "Exams eat up their time.",
+  "where.i23": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i23.why": "Whoever makes up rules does not know them.",
+  "where.i24": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i24.why": "Running around is not listening.",
+  "where.i25": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i25.why": "Three people for an inch is hard work.",
+  "where.i26": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i26.why": "The label says where it was made.",
+  "where.i27": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i27.why": "Bending under twenty books is not holding a lot.",
+  "where.i28": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i28.why": "The survey is about listeners.",
+  "where.i29": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i29.why": "Eight months are not quick.",
+  "where.i30": "The objection should stand right after the reason that it attacks. Where is that? Tap one. Then tap the check mark.",
+  "where.i30.why": "With two microphones few get a turn."
+ }
+}

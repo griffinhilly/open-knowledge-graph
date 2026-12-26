@@ -1,0 +1,887 @@
+{
+ "topic": "imagery-in-stories",
+ "learner": "self",
+ "understand": {
+  "idea": "imagery is language that lets you see, hear, smell, taste or feel something in your mind",
+  "two": "two ways: name what is there so exactly that it appears (literal), or compare it with something else (figurative: simile, metaphor, personification)",
+  "more": "a good image says more than it shows: about a person, a danger, a wish",
+  "not_": "a judgment such as beautiful, or a bare fact, makes no picture",
+  "less": "one exact image can do more than five; plain words can make a strong image"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells an exact picture, a comparison and a plain statement apart"
+  },
+  "says": {
+   "claim": "explain",
+   "does": "says what an image tells beyond what it shows"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes images for a plain sentence"
+  },
+  "clash": {
+   "claim": "explain",
+   "does": "finds images that do not fit together"
+  }
+ },
+ "errors": {
+  "img-as-s": {
+   "looks": "chose “really there” where it does not fit",
+   "suggests": "one can see it before one, and so it seems to be there",
+   "next": "ask: is this thing truly in the scene, or does it only stand for another?"
+  },
+  "img-as-c": {
+   "looks": "chose “it compares” where it does not fit",
+   "suggests": "the line is striking, and that sounds like a comparison",
+   "next": "name the two things that are compared; if there is only one, it is no comparison"
+  },
+  "img-as-n": {
+   "looks": "chose “states or judges” where it does not fit",
+   "suggests": "the words are plain and short",
+   "next": "close your eyes: is there something to see, hear or feel?"
+  },
+  "more-word": {
+   "looks": "took the picture word for word",
+   "suggests": "the words do say so",
+   "next": "ask why the writer chose this picture and not another"
+  },
+  "more-free": {
+   "looks": "read something into it that no word supports",
+   "suggests": "it would make a good story",
+   "next": "point to the word that says so; if there is none, let it go"
+  }
+ },
+ "jobs": {
+  "counterexample": "plain sentences that make strong pictures, in both games",
+  "find the error": "card pictures-that-bump",
+  "new use": "card three-pictures-for-one-line"
+ },
+ "left_out": {
+  "which sense a detail speaks to": "sensory-details-description",
+  "the feeling of a whole passage": "mood-in-storytelling"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/46 (Dickens, A Christmas Carol, opened)",
+  "https://www.gutenberg.org/ebooks/910 (London, White Fang, opened)",
+  "https://www.gutenberg.org/ebooks/120 (Stevenson, Treasure Island, opened)",
+  "https://www.gutenberg.org/ebooks/113 (Burnett, The Secret Garden, opened)",
+  "https://www.gutenberg.org/ebooks/146 (Burnett, A Little Princess, opened)",
+  "https://www.gutenberg.org/ebooks/768 (E. Brontë, Wuthering Heights, opened)",
+  "https://www.gutenberg.org/ebooks/45 (Montgomery, Anne of Green Gables, opened)",
+  "all other lines are our own samples"
+ ],
+ "lines": {
+  "img": "What does this line do? Tap one. Then tap the check mark.",
+  "img.w1": "The mitten is truly there, and nothing is compared.",
+  "img.w2": "A plain act that one sees and hears.",
+  "img.w3": "It is real flour in real light.",
+  "img.w4": "One hears it, and it is just what happens.",
+  "img.w5": "An exact detail, and no second thing beside it.",
+  "img.w6": "Bucket and frog are both there.",
+  "img.w7": "Nothing is likened to anything. One simply sees him.",
+  "img.w8": "You can feel it on your teeth. The apple stands only for itself.",
+  "img.w9": "The ship is a real scratch in real wood.",
+  "img.w10": "He names what one sees on the hands.",
+  "img.w11": "The color of real grass.",
+  "img.w12": "A rumor has no legs. It is spoken of as if it could run.",
+  "img.w13": "A voice is not a drawer. The comparison comes without “like.”",
+  "img.w14": "A bus is treated as if it were a sick person.",
+  "img.w15": "“Like” sets the lights beside the beads.",
+  "img.w16": "Two things that are both weak are set side by side.",
+  "img.w17": "Fear behaves as if it were a person.",
+  "img.w18": "A question cannot hang. It is spoken of like a lamp or a cloud.",
+  "img.w19": "They finish each other’s sentences, so the picture calls them one.",
+  "img.w20": "Night does what only a guest can do.",
+  "img.w21": "Trees do not frown. He gives them a face.",
+  "img.w22": "Bushes beg like poor people who hold out their hands.",
+  "img.w23": "We learn her opinion. There is nothing to see.",
+  "img.w24": "A number, and no picture.",
+  "img.w25": "The feeling is named and not shown.",
+  "img.w26": "It leaves everything to you, even what kind of land it is.",
+  "img.w27": "A judgment about many years. No moment is shown.",
+  "img.w28": "A fact without anything for the senses.",
+  "img.w29": "The line promises a picture and does not give one.",
+  "img.w30": "Fun is the sum. The splashing is missing.",
+  "img.w31": "True perhaps, but the eye finds nothing.",
+  "img.w32": "“Good” could be soup or cake.",
+  "img.w33": "A comparison of times, but nothing one could see.",
+  "img.s": "It shows something that is really there.",
+  "img.c": "It compares: something is spoken of as if it were something else.",
+  "img.n": "It states or judges, and makes no picture.",
+  "more.i1": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i1.why": "Medals belong on a uniform. In bed they show what he clings to.",
+  "more.i2": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i2.why": "Packed, and never used: she wanted to go and stayed.",
+  "more.i3": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i3.why": "They need a go-between even for the salt. No child has to carry messages between grown-ups: you may say, “Please tell each other yourselves.”",
+  "more.i4": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i4.why": "The picture tells how it felt to her. It proves no plan.",
+  "more.i5": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i5.why": "One makes small what one cannot bear to see.",
+  "more.i6": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i6.why": "He gives the sign for laughing. Nobody has found anything funny yet.",
+  "more.i7": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i7.why": "Restless hands give her thoughts away.",
+  "more.i8": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i8.why": "The house is made into a stranger who still has to get to know them.",
+  "more.i9": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i9.why": "Snow is a poor place for a name.",
+  "more.i10": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i10.why": "An umbrella is meant to protect. This one does not.",
+  "more.i11": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i11.why": "Whoever counts wallpaper flowers has nothing else to do.",
+  "more.i12": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i12.why": "The gap can be measured, and it is one of feeling.",
+  "more.i13": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i13.why": "What has a price is not given freely.",
+  "more.i14": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i14.why": "One carries sleeping things so as not to wake them.",
+  "more.i15": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i15.why": "The chalk stands for a life he has not laid aside.",
+  "more.i16": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i16.why": "Others look inward at this word, or toward a door.",
+  "more.i17": "Four words about an apartment. What do they tell? Tap one. Then tap the check mark.",
+  "more.i17.why": "Plain words, no comparison, and one sees who counts for more.",
+  "more.i18": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i18.why": "A door that is held has something pushing behind it.",
+  "more.i19": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i19.why": "An unordered fish: nobody wants it, and it smells.",
+  "more.i20": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i20.why": "The second half carries the picture of the sea on to him.",
+  "more.i21": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i21.why": "The stopped clock has become a memorial.",
+  "more.i22": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i22.why": "A tie stands for what is proper.",
+  "more.i23": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i23.why": "Paint that is worn down to the wood has been rubbed for a long time.",
+  "more.i24": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i24.why": "It has picked this coat, which smells of him.",
+  "more.i25": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i25.why": "The two fires show who counts for what, without a word of blame.",
+  "more.i26": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i26.why": "She sees a bee and at once has a bed that rocks.",
+  "more.i27": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i27.why": "Thick and heavy fog makes noon into night, and a newcomer feels it.",
+  "more.i28": "Which line shows that this is wrong? Tap one. Then tap the check mark.",
+  "more.i28.why": "Without one adjective one sees everything. The piled-up words stay pale.",
+  "more.i29": "What has the writer done? Tap one. Then tap the check mark.",
+  "more.i29.why": "The first picture prepares us: now time rushes.",
+  "more.i30": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i30.why": "Cold materials, and even the fruit is not real."
+ },
+ "tasks": [
+  {
+   "id": "picture-comparison-or-statement",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "img",
+    "groups": {
+     "s": "it shows something that is really there",
+     "c": "it compares: something is spoken of as if it were something else",
+     "n": "it states or judges, and makes no picture"
+    },
+    "items": [
+     {
+      "t": "A single red mitten stuck on the fence post.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He stirred his tea long after the sugar had gone.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Flour hung in the light above the table.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The dog’s claws clicked across the kitchen tiles.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Her thumb was black from the newspaper.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bucket came up half full, with a frog in it.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "On the last step he took off his shoes and carried them.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The apple was cold right through to the core.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Someone had scratched a tiny ship into the bench.",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Stevenson about the old sailor: “his hands ragged and scarred, with black, broken nails.”",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Burnett about the garden: “All the ground was covered with grass of a wintry brown.”",
+      "g": "s",
+      "e": {
+       "c": "img-as-c",
+       "n": "img-as-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The rumor had grown legs by lunchtime.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Her voice was a drawer full of knives.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The old bus coughed twice and gave up.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The city lay below them like a spilled box of beads.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "His courage was as thin as the soup.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Fear sat down beside him and put an arm around him.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The question hung over the table all through dinner.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The twins were two halves of one long sentence.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Night came in through the keyhole and made itself at home.",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Jack London: “Dark spruce forest frowned on either side the frozen waterway.”",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Emily Brontë about thorn bushes: “all stretching their limbs one way, as if craving alms of the sun.”",
+      "g": "c",
+      "e": {
+       "s": "img-as-s",
+       "n": "img-as-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It was one of the most interesting evenings of her life.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The town has forty thousand inhabitants.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "He was really very sad about the whole thing.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The landscape was beautiful beyond words.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She had always been a reliable friend.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The meeting was moved from Tuesday to Thursday.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Something about the house was strange.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "They had a lot of fun at the lake.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "It was a difficult decision for all of them.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The food was good and there was enough of it.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "In those days travel was slower than it is today.",
+      "g": "n",
+      "e": {
+       "s": "img-as-s",
+       "c": "img-as-c"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-more-does-it-say",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "more",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“He wore his medals on his pajamas.”",
+      "a": "He cannot let go of his great days",
+      "no": {
+       "He has only one set of clothes": "more-word",
+       "He stole the medals from his brother": "more-free"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Her suitcase stood packed behind the door for eleven years.”",
+      "a": "A part of her was always about to leave",
+      "no": {
+       "She has forgotten where the suitcase is": "more-word",
+       "She once lived in another country": "more-free"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The two of them passed the salt by way of the child.”",
+      "a": "They no longer speak to each other",
+      "no": {
+       "The table is too long for their arms": "more-word",
+       "The child is not really their son": "more-free"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“His handshake was a wet glove.”",
+      "a": "It leaves a bad impression",
+      "no": {
+       "He has been out in the rain with gloves on": "more-word",
+       "He has a secret plan to take her money": "more-free"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“She folded the letter smaller and smaller, until it would not fold any more.”",
+      "a": "She would like it not to exist",
+      "no": {
+       "She wants to save room in her pocket": "more-word",
+       "The letter comes from her brother": "more-free"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The boss’s laugh arrived a little before the joke did.”",
+      "a": "He wants others to laugh",
+      "no": {
+       "He has very good ears for jokes": "more-word",
+       "He will be dismissed within the week": "more-free"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Grandmother’s hands talked while she was silent.”",
+      "a": "One can see what she does not say",
+      "no": {
+       "She has learned to speak in sign language": "more-word",
+       "She once was a famous actress": "more-free"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The new house had not yet learned their names.”",
+      "a": "They do not feel at home there",
+      "no": {
+       "There is no nameplate at the door": "more-word",
+       "The house is haunted by those before": "more-free"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“He wrote his name in the snow, and by noon it was water.”",
+      "a": "What he does will not last",
+      "no": {
+       "The day has turned rather warm": "more-word",
+       "He is going to die in the spring": "more-free"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The mayor’s promises were umbrellas full of holes.”",
+      "a": "One cannot rely on them",
+      "no": {
+       "He gives away old umbrellas": "more-word",
+       "He plans to flee the town by night": "more-free"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“All the flowers on the wallpaper had been counted.”",
+      "a": "Somebody has lain there bored for long",
+      "no": {
+       "Somebody is interested in plants": "more-word",
+       "Somebody chose the wallpaper with care": "more-free"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“They walked side by side, with room for a third between them.”",
+      "a": "They have grown apart",
+      "no": {
+       "The path is very wide at this point": "more-word",
+       "They are waiting for a third friend": "more-free"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Her smile had a price tag on it.”",
+      "a": "She wants something in return",
+      "no": {
+       "She works in a shop for gifts": "more-word",
+       "She has just inherited a fortune": "more-free"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The boy carried the cake as if it were asleep.”",
+      "a": "It is precious to him",
+      "no": {
+       "The cake is very soft and tired": "more-word",
+       "He has taken it without asking": "more-free"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The old teacher still had chalk on his sleeves, nine years after his last lesson.”",
+      "a": "At heart he is still a teacher",
+      "no": {
+       "He never washes his jacket": "more-word",
+       "He was the best teacher in town": "more-free"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“At the word ‘home’ he looked at the map.”",
+      "a": "He is not sure where he belongs",
+      "no": {
+       "He has a weakness for geography": "more-word",
+       "He is planning a crime abroad": "more-free"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Two chairs, one cushion.”",
+      "a": "One of the two gets the better part",
+      "no": {
+       "Cushions are expensive there": "more-word",
+       "One of the two is moving out": "more-free"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“She laughed like a door that is being kept shut.”",
+      "a": "She is holding something back",
+      "no": {
+       "The door behind her is jammed": "more-word",
+       "She has told her friends a lie": "more-free"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The apology lay between them like a fish nobody had ordered.”",
+      "a": "It is unwelcome and embarrassing",
+      "no": {
+       "They are sitting in a fish restaurant": "more-word",
+       "One of them is allergic to fish": "more-free"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The crowd was a sea, and he had never learned to swim.”",
+      "a": "He feels lost among so many",
+      "no": {
+       "He is standing on the beach": "more-word",
+       "He will drown on the last page": "more-free"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The clock on the tower had stopped at the hour of the flood, and no one had it mended.”",
+      "a": "The town does not want to forget",
+      "no": {
+       "The town has no clockmaker left": "more-word",
+       "The town will be flooded again": "more-free"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“His jokes wore a tie.”",
+      "a": "He is stiff, even when he is funny",
+      "no": {
+       "He tells his jokes only at the office": "more-word",
+       "He used to work as a clown": "more-free"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“By winter her patience was down to the wood.”",
+      "a": "She has hardly any patience left",
+      "no": {
+       "She is burning the furniture": "more-word",
+       "She has lost a great deal of money": "more-free"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The dog lay down on the coat the soldier had left behind.”",
+      "a": "It misses him",
+      "no": {
+       "It is cold and wants a blanket": "more-word",
+       "It knows that the war is lost": "more-free"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Dickens: “Scrooge had a very small fire, but the clerk’s fire was so very much smaller that it looked like one coal.”",
+      "a": "Scrooge is mean, and to his clerk above all",
+      "no": {
+       "Coal burns badly in this weather": "more-word",
+       "The clerk has stolen the rest of it": "more-free"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Montgomery lets Anne say: “Fancy going to sleep in it when the wind was rocking it.” She means an apple blossom.",
+      "a": "Anne turns small things into whole worlds",
+      "no": {
+       "Anne has slept badly the night before": "more-word",
+       "Anne will run away to live in trees": "more-free"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Burnett: “the yellow fog hung so thick and heavy in the streets of London that the lamps were lighted” by day.",
+      "a": "The city weighs on whoever arrives",
+      "no": {
+       "The lamps of London are new": "more-word",
+       "The fog has been sent by an enemy": "more-free"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Somebody says: “An image must be full of adjectives, or one sees nothing.”",
+      "a": "“He set the table for two and sat down alone.”",
+      "no": {
+       "“It was a very, very, very big and high hall.”": "more-word",
+       "“It was lovely, dreamy, magical and deep.”": "more-free"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Time was a slow river” stands on page one. On page ninety a dam breaks.",
+      "a": "carried one picture through the whole story",
+      "no": {
+       "written about water twice by mistake": "more-word",
+       "shown that all rivers are dangerous": "more-free"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A wealthy house: “marble, glass, steel, and a bowl of lemons that were made of wax.”",
+      "a": "It is rich and without life",
+      "no": {
+       "Lemons are out of season": "more-word",
+       "The owner wants to sell it soon": "more-free"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-pictures-for-one-line",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The old man was lonely.",
+      "b": "a mitten, a mailbox, a second cup"
+     },
+     {
+      "s": "The wind was strong.",
+      "b": "a hat, a door, a flag"
+     },
+     {
+      "s": "She was proud of her work.",
+      "b": "a fingerprint wiped away, a step back, a sleeve"
+     },
+     {
+      "s": "The school was strict.",
+      "b": "shoes in a row, a clock, a whisper"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the plain sentence: {s}",
+   "ask": "write a picture of something that is really there; do not use the word itself; things that may help: {b} | write a comparison: ... like ..., or ... is a ... | write a line for the ear or the skin, not the eye | read all three: what does each one say beyond the plain sentence? | keep the best one and put it into a scene of three sentences",
+   "watch": [
+    {
+     "see": "your comparison is one that everybody uses, such as “as cold as ice”",
+     "means": "it has been used so often that nobody sees it any more",
+     "next": "ask what is cold in this very place"
+    },
+    {
+     "see": "the picture explains itself afterward: “which showed how sad he was”",
+     "means": "the picture had already said it",
+     "next": "cross out the explanation"
+    },
+    {
+     "see": "the plainest line is the strongest",
+     "means": "that happens often",
+     "next": "write why the others are weaker"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pictures-that-bump",
+   "can": "clash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The idea was a seed that caught fire and sailed into every harbor.",
+      "k": "seed, fire, ship: three pictures that cancel each other",
+      "g": "one that grows: seed, root, shade",
+      "y": "The kitchen was a ship. Pans knocked at each stop.",
+      "h": "“at each stop” belongs to a train; in a swell would keep the ship"
+     },
+     {
+      "x": "With an iron fist the queen poured oil on the waves.",
+      "k": "a fist cannot pour; force and soothing at once",
+      "g": "one for her calm: her open hand, her low voice",
+      "y": "His mind was a tidy desk. Now somebody had left the tap running.",
+      "h": "no desk has a tap; a gust of wind over the papers would fit"
+     },
+     {
+      "x": "The silence was so loud that you could cut it with a knife.",
+      "k": "two worn pictures stuck together; one hears nothing any more",
+      "g": "what can one hear when nobody speaks: a fridge, a watch",
+      "y": "The rumor was a fox. It built its nest in every ear.",
+      "h": "a fox has a den and no nest; digging or slipping in would fit"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a line whose pictures bump into each other: {x} | a second one: {y}",
+   "ask": "draw the first line exactly as it is written; what goes wrong? | compare: {k} | choose one picture and keep to it for two sentences; an idea: {g} | now the second line: which word falls out of the picture? | compare: {h} | write it anew | is a mixed picture always a mistake? think of a clown or a very excited person who speaks",
+   "watch": [
+    {
+     "see": "you like the wild version",
+     "means": "it can be right for a comic figure",
+     "next": "write who would talk like that"
+    },
+    {
+     "see": "you mended it by leaving out all the pictures",
+     "means": "that is safe and pale",
+     "next": "put one back"
+    },
+    {
+     "see": "you kept to one picture and it began to tell a story",
+     "means": "this is called an extended metaphor",
+     "next": "see how far it carries before it becomes silly"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

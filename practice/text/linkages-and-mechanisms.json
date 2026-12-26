@@ -1,0 +1,229 @@
+{
+ "title": "Linkages",
+ "intro": "You are learning how stiff bars joined by pivots pass on motion and change it. You build some from card.",
+ "errors": {
+  "forgets-the-frame": {
+   "means": "You may be counting only the bars that move.",
+   "next": "The frame is a bar too. Ask which bar is held still."
+  },
+  "adds-the-wrong-pair": {
+   "means": "You may have compared the wrong sums.",
+   "next": "Put shortest and longest on one side, the other two on the other."
+  },
+  "all-bars-turn": {
+   "means": "You may think that every loop of bars can go round.",
+   "next": "Turn it in your mind and ask where it would lock."
+  },
+  "takes-stiff-for-moving": {
+   "means": "You may be taking a triangle to move, or a loop to be stiff.",
+   "next": "Three bars are stiff and four can lean. Count the bars."
+  },
+  "gets-something-for-nothing": {
+   "means": "You may be letting force and distance both grow.",
+   "next": "More way means less force. Compare how far each end moves."
+  },
+  "mixes-the-motions": {
+   "means": "You may be mixing turning, swinging and sliding.",
+   "next": "Follow one joint with your finger: circle, arc or line?"
+  },
+  "tell-as-turn-swing": {
+   "means": "Any motor or pivot can suggest turning into swinging.",
+   "next": "Ask if the first part makes full circles."
+  },
+  "tell-as-turn-slide": {
+   "means": "A part that goes up and down can look as if it slides.",
+   "next": "Ask if it goes straight to and fro on a line."
+  },
+  "tell-as-swing-swing": {
+   "means": "A machine with several arms can look as if all of them swing.",
+   "next": "Ask if each part only goes to and fro in an arc."
+  }
+ },
+ "tasks": {
+  "will-it-go-round": {
+   "title": "Will it go round?",
+   "about": "This checks that you can say from the lengths and the layout what each bar can do."
+  },
+  "motion-in-motion-out": {
+   "title": "Motion in, motion out",
+   "about": "This checks that you can tell turning, swinging and sliding apart."
+  },
+  "four-bars-of-card": {
+   "title": "Four bars of card",
+   "materials": "Stiff card, ruler, pencil, blunt scissors, tape, four short strings and paper.",
+   "setup": "Draw four bars 2 cm wide, with a dot 1 cm from each end. Dot to dot: {l}. Cut them out. A grown-up makes the holes, or hold the joints with a fingertip.",
+   "say": "1. Join them in a loop with knotted short strings. Tape the first bar down: the frame.\n2. Predict: shortest + longest against the other two.\n3. Guide the second bar slowly. What does the fourth do?\n4. Compare:\n{a}.\n5. Change one length by 2 cm and predict again.",
+   "watch": [
+    {
+     "see": "If it gets stuck though the sums say it turns:",
+     "means": "Bars may catch on tape or each other, or strings are loose.",
+     "next": "Lay some bars above, some below, and shorten the strings."
+    },
+    {
+     "see": "If you measured from end to end:",
+     "means": "What counts is the length from dot to dot.",
+     "next": "Measure again."
+    },
+    {
+     "see": "If your prediction was wrong:",
+     "means": "The fault is in the sums or in the build.",
+     "next": "Check the sums first and write down which it was."
+    }
+   ],
+   "safety": "A grown-up makes the holes, or you use none. Use short strings only, never put string around a neck and put it away after. Paper fasteners, if you use them, are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "frame 10, crank 3, rod 9, last bar 7 cm": "Frame 10, crank 3, rod 9, last bar 7 cm",
+    "3 + 10 = 13 is less than 16: the crank turns, the last bar swings": "3 + 10 = 13 is less than 16. The crank turns and the last bar swings",
+    "4 + 10 = 14 is less than 17: the crank turns, the last bar swings": "4 + 10 = 14 is less than 17. The crank turns and the last bar swings",
+    "5 + 10 = 15 is more than 14: the crank gets stuck before it is round": "5 + 10 = 15 is more than 14. The crank gets stuck before it is round",
+    "4 + 10 = 14 is less than 17, and the shortest is the frame: both arms can turn": "4 + 10 = 14 is less than 17, and the shortest bar is the frame. Both arms can turn",
+    "5 + 10 = 15 and 15: a parallelogram; the last bar follows the crank, and the rod stays level": "Both sums are 15, a parallelogram. The last bar follows the crank, and the rod stays level",
+    "frame 9, crank 4, rod 10, last bar 8 cm": "Frame 9, crank 4, rod 10, last bar 8 cm",
+    "frame 8, crank 5, rod 10, last bar 6 cm": "Frame 8, crank 5, rod 10, last bar 6 cm",
+    "frame 4, first arm 9, rod 8, last arm 10 cm": "Frame 4, first arm 9, rod 8, last arm 10 cm",
+    "frame 10, crank 5, rod 10, last bar 5 cm": "Frame 10, crank 5, rod 10, last bar 5 cm"
+   }
+  },
+  "invent-a-linkage": {
+   "title": "Invent a linkage",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "The job: {j}.",
+   "say": "1. Which motion goes in, and which comes out?\n2. Draw the frame first, then the crank or handle, the rod and the last bar.\n3. Write a length on each and check the sums.\n4. Show with dotted lines where the last bar is a quarter turn later.\n5. Compare one idea:\n{a}.\n6. What would jam it?",
+   "watch": [
+    {
+     "see": "If your drawing has no part that is held still:",
+     "means": "Then nothing is certain.",
+     "next": "Draw the frame thick."
+    },
+    {
+     "see": "If the last bar turns all the way when it should swing:",
+     "means": "The wrong bar is the shortest.",
+     "next": "Make the crank the shortest one."
+    },
+    {
+     "see": "If you drew a triangle:",
+     "means": "A triangle cannot move.",
+     "next": "Add one bar to the loop."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "a short crank, a rod, and the tail as last bar with its pivot at the body": "A short crank, a rod, and the tail as last bar with its pivot at the body",
+    "the tab slides; it is pinned to the arm a little below the arm's pivot: the closer, the larger the wave": "The tab slides and is pinned to the arm a little below the arm’s pivot. The closer, the larger the wave",
+    "two equal arms on the wall and two pivots in the tray: a parallelogram": "Two equal arms on the wall and two pivots in the tray make a parallelogram",
+    "one bar joined to both wings, on opposite sides of their pivots": "One bar joined to both wings, on opposite sides of their pivots",
+    "crank 3, frame 10, rod 9, wiper arm 7 up to the rod; the blade goes on beyond the joint": "Crank 3, frame 10, rod 9 and a wiper arm of 7 up to the rod. The blade goes on beyond the joint",
+    "turning a handle makes a paper fish wag its tail": "Turning a handle makes a paper fish wag its tail",
+    "pushing a tab makes a card hand wave": "Pushing a tab makes a card hand wave",
+    "a tray stays level while it is lifted": "A tray stays level while it is lifted",
+    "a shutter in a doll's house opens left and right at once": "A shutter in a doll’s house opens left and right at once",
+    "a motor lets a paper wiper clean a paper window": "A motor lets a paper wiper clean a paper window"
+   }
+  }
+ },
+ "lines": {
+  "bar.i1": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i1.why": "Shortest plus longest, 11, is less than the other two, 13.",
+  "bar.i2": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i2.why": "4 + 9 = 13 is more than 5 + 6 = 11.",
+  "bar.i3": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i3.why": "2 + 7 = 9 is less than 6 + 5 = 11.",
+  "bar.i4": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i4.why": "5 + 10 = 15 is more than 6 + 7 = 13.",
+  "bar.i5": "Which two sums do you compare? Tap one. Then tap the check mark.",
+  "bar.i5.why": "Compare shortest plus longest with the other two.",
+  "bar.i6": "Which x lets a bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i6.why": "The other two, 8 + x, must be more than 4 + 10 = 14.",
+  "bar.i7": "What does the 3 cm crank do? Tap one. Then tap the check mark.",
+  "bar.i7.why": "3 + 10 = 13 is less than 9 + 6 = 15.",
+  "bar.i8": "What does the last bar do? Tap one. Then tap the check mark.",
+  "bar.i8.why": "The shortest bar turns, so the opposite arm swings.",
+  "bar.i9": "What do the two arms do? Tap one. Then tap the check mark.",
+  "bar.i9.why": "With the shortest bar held still, the others go round it.",
+  "bar.i10": "What do the two arms do? Tap one. Then tap the check mark.",
+  "bar.i10.why": "Only the short bar in the middle can go all the way round.",
+  "bar.i11": "What happens? Tap one. Then tap the check mark.",
+  "bar.i11.why": "A triangle cannot change shape unless a bar changes length.",
+  "bar.i12": "What happens? Tap one. Then tap the check mark.",
+  "bar.i12.why": "With one bar held, one push decides where all bars go.",
+  "bar.i13": "Is it clear where all the others go? Tap one. Then tap the check mark.",
+  "bar.i13.why": "Five bars in a loop have two ways to move.",
+  "bar.i14": "What have you built? Tap one. Then tap the check mark.",
+  "bar.i14.why": "The new bar makes two triangles, which cannot move.",
+  "bar.i15": "Which part is the frame? Tap one. Then tap the check mark.",
+  "bar.i15.why": "Both arms turn on pivots that sit in the body.",
+  "bar.i16": "Why does the shade keep its angle? Tap one. Then tap the check mark.",
+  "bar.i16.why": "Equal opposite bars make a parallelogram.",
+  "bar.i17": "What happens to the force? Tap one. Then tap the check mark.",
+  "bar.i17.why": "Five times the way means a fifth of the force.",
+  "bar.i18": "What happens to the force? Tap one. Then tap the check mark.",
+  "bar.i18.why": "An eighth of the way means eight times the force.",
+  "bar.i19": "How long is the way of the slider from end to end? Tap one. Then tap the check mark.",
+  "bar.i19.why": "The crank goes once to each side, so twice 4 cm.",
+  "bar.i20": "How long must the crank be? Tap one. Then tap the check mark.",
+  "bar.i20.why": "The crank is half of the way: 12 ÷ 2 = 6 cm.",
+  "bar.i21": "Which way does the motion change? Tap one. Then tap the check mark.",
+  "bar.i21.why": "The burning gas pushes the piston first.",
+  "bar.i22": "Which way does the motion change? Tap one. Then tap the check mark.",
+  "bar.i22.why": "The motor turns first, and the needle slides.",
+  "bar.i23": "What helps most surely? Tap one. Then tap the check mark.",
+  "bar.i23.why": "A shorter crank makes shortest plus longest smaller.",
+  "bar.i24": "Which length counts for the rule? Tap one. Then tap the check mark.",
+  "bar.i24.why": "The rule counts from hole to hole: 10 − 2 = 8 cm.",
+  "bar.i25": "What path does the mark draw? Tap one. Then tap the check mark.",
+  "bar.i25.why": "The mark moves with both ends of the rod at once.",
+  "bar.i26": "What happens to its height? Tap one. Then tap the check mark.",
+  "bar.i26.why": "The crossed bars lean over, so the gate gets lower.",
+  "bar.i27": "Which loop of bars is there? Tap one. Then tap the check mark.",
+  "bar.i27.why": "Two bars with one pivot do not close a loop.",
+  "bar.i28": "What must be inside? Tap one. Then tap the check mark.",
+  "bar.i28.why": "The crank turns, and the wing swings.",
+  "bar.i29": "What do the two sums say? Tap one. Then tap the check mark.",
+  "bar.i29.why": "5 + 9 = 14 and 5 + 9 = 14, so they are equal.",
+  "bar.i30": "Which motion goes in? Tap one. Then tap the check mark.",
+  "bar.i30.why": "The ring runs straight along the stick.",
+  "mot": "Which motion goes in, and which comes out? Tap one. Then tap the check mark.",
+  "mot.a": "one part makes full circles, the other goes to and fro in an arc",
+  "mot.b": "one part makes full circles, the other runs to and fro on a line",
+  "mot.c": "both parts go to and fro in an arc",
+  "mot.r1": "A small crank turns, and a long arm swings.",
+  "mot.r2": "A crank turns, and the head swings left and right.",
+  "mot.r3": "The handle turns, and the wing swings round its joint.",
+  "mot.r4": "The motor turns, and the cradle tips to and fro.",
+  "mot.r5": "The crank turns, and the hand swings about the wrist.",
+  "mot.r6": "The wheel turns, and the head tips about the neck.",
+  "mot.r7": "The motor turns, and the sign swings round one pin.",
+  "mot.r8": "The wheel turns, and the arm swings about its pivot.",
+  "mot.r9": "The crank turns, and the fin moves in an arc.",
+  "mot.r10": "The motor turns, and the tray tips about its middle.",
+  "mot.r11": "The piston goes straight, and the crankshaft goes round.",
+  "mot.r12": "The motor turns, and the needle goes straight up and down.",
+  "mot.r13": "The piston goes straight, and the wheels go round.",
+  "mot.r14": "The motor turns, and the blade runs in a line.",
+  "mot.r15": "The crank turns, and the drawer runs on rails.",
+  "mot.r16": "The motor turns, and the plunger goes straight.",
+  "mot.r17": "The wheel turns, and the rod runs in a line.",
+  "mot.r18": "The disk turns, and the slide stays in its groove.",
+  "mot.r19": "The motor turns, and the sieve moves straight.",
+  "mot.r20": "The rod goes straight, and the crank goes round.",
+  "mot.r21": "Handles and jaws both swing about the pivot.",
+  "mot.r22": "The lever and the brake arm each move in an arc.",
+  "mot.r23": "Head and arms each turn only a little about a joint.",
+  "mot.r24": "Lid and bars each go only part of the way round.",
+  "mot.r25": "Pedal and lid both tip up or down.",
+  "mot.r26": "Every bar turns only a little to and fro.",
+  "mot.r27": "Elbow and hand both move in arcs.",
+  "mot.r28": "Both ends move in arcs about the middle.",
+  "mot.r29": "Both arms move in arcs.",
+  "mot.r30": "The arm and the door each make an arc."
+ },
+ "words": {
+  "It turns all the way round": "It makes full turns",
+  "No, a second one must be guided": "No, guide a second one",
+  "It is five times as large there": "It is five times that",
+  "It is eight times as large at the jaws": "The jaws get eight times as much",
+  "a closed curve, seldom a circle": "a loop, seldom a circle",
+  "none, it is a pair of levers": "none, only two levers",
+  "a crank with a rod to the wing": "a crank and rod to the wing"
+ }
+}

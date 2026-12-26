@@ -22,59 +22,85 @@ status: validated
 # Moral Cognitivism: Truth and Moral Claims
 
 ## Core Idea
-Moral cognitivism is the view that moral judgments express propositions that can be true or false. Under cognitivism, 'stealing is wrong' asserts a fact about stealing, just as 'snow is white' asserts a fact about snow, making moral disputes matters of truth rather than preference.
+Some sentences can be true or false. “The bus is late” is one of them. **Cognitivism** says that “It was unfair to leave Jo out” is one too. It does not say which moral sentences are true. It does not say that the truth is easy to find. Other people think that such a sentence states nothing and takes a stand.
 
 ## How It's Best Learned
-Reflect on how moral disagreement feels: we argue as if one of us is mistaken about a fact, not merely expressing different tastes. This intuition drives cognitivism. Compare to disagreements about taste ('chocolate is good') to notice the difference.
+1. Write one sentence about the weather, one about soup and one about a fair or unfair deed.
+2. Answer each with “That is not true.” Where does it sound natural?
+3. Now answer each with “To your taste, maybe.” Where does that sound natural?
+4. Write what your ear tells you about the third sentence, the one about the deed.
+5. Then write how somebody would explain it who thinks that your ear is misled.
+6. Try saying “I used to think it was fair, but I was mistaken.” Does it make sense?
+
+If you are stuck, ask: “Could a person get this wrong?” You can do all the steps alone or talk them over with any partner.
 
 ## Common Misconceptions
-- Confusing cognitivism with realism (cognitivism only requires truth-values; realism additionally requires objective facts). - Thinking cognitivism must mean all moral statements have obvious truth conditions. - Assuming non-cognitivism means morality is arbitrary or baseless.
+- “Cognitivism says that right and wrong are the same for everybody.” That is more than it says. It only says that moral sentences can be true or false.
+- “What cannot be proved is neither true nor false.” The number of birds on earth right now has a value, though nobody knows it.
+- “A cognitivist thinks that all moral sentences are true.” Some can be false. Error theorists even hold that all are untrue, and they are cognitivists as well.
+- “Everything with a feeling in it is only a feeling.” “The dam is breaking!” is full of feeling, and it is true or false.
+- “If you doubt cognitivism, you think that morals do not matter.” The other side takes morals seriously too, and explains moral talk in another way.
 
 ## Questions
 
 ```yaml
-- question: "J.L. Mackie's 'error theory' holds that all moral statements are false because there are no objective moral facts in the world. Is error theory a cognitivist or non-cognitivist position?"
+- question: "What does cognitivism say about “It was unfair to leave Jo out”?"
   type: multiple-choice
   options:
-    - "Non-cognitivist, because it denies that moral statements accurately describe reality"
-    - "Cognitivist, because it treats moral statements as genuine propositions that can be true or false"
-    - "Neither — error theory rejects the cognitivism/non-cognitivism distinction entirely"
-    - "Realist, because it takes the content of moral claims seriously enough to evaluate them"
+    - "It is true for everybody on earth."
+    - "It can be true or false."
+    - "It is a shout, like “Boo!”"
+    - "It is false, like every moral sentence."
   answer: 1
-  explanation: "Error theory is cognitivist — it agrees with cognitivism that moral sentences express genuine propositions (truth-apt claims). Where error theory diverges from moral realism is in holding that all those propositions are false, because there are no objective moral facts for them to describe. This illustrates that cognitivism is the weaker, more minimal commitment: it only says moral claims have truth values, leaving entirely open whether any of them are actually true."
+  explanation: "The view says only that the sentence can be true or false. Whether it is true, and for whom, are further questions."
 
-- question: "What most clearly distinguishes a moral disagreement from a disagreement about taste, according to the intuitive case for cognitivism?"
+- question: "Which talk treats its difference as one in which somebody is mistaken?"
   type: multiple-choice
   options:
-    - "Moral disagreements involve stronger emotions and more personal investment"
-    - "In moral disagreements, people treat each other as mistaken about a fact and offer reasons to change minds; taste disagreements are recognized as having no objective fact at issue"
-    - "Moral disagreements can be resolved by evidence, while taste disagreements cannot be resolved at all"
-    - "Taste disagreements involve individual preferences, while moral disagreements involve cultural rules"
-  answer: 1
-  explanation: "The phenomenology of moral disagreement is the intuitive starting point for cognitivism. When two people disagree about capital punishment, they cite principles, appeal to consistency, and try to change each other's minds — they behave as if one of them is factually mistaken. Compare: if you prefer chocolate and I prefer vanilla, we don't argue; we recognize there is no objective fact at issue. Moral disagreement has the structure of a factual dispute in a way that taste disagreement doesn't. Cognitivism takes this seriously by treating moral sentences as genuine assertions."
+    - "“Too much pepper for me.” “Just right for me.”"
+    - "“Leave the window shut.” “Open it, please.”"
+    - "“We owe them money.” “No, read the letter.”"
+    - "“I love rain.” “Rain puts me right to sleep.”"
+  answer: 2
+  explanation: "The letter is meant to show who has it wrong. The others tell of two tastes, or of two wishes for one window."
 
-- question: "Accepting moral cognitivism is compatible with also believing that all moral statements are false — a position known as error theory."
+- question: "A person can be a cognitivist and still hold that every moral sentence is untrue."
   type: true-false
   answer: true
-  explanation: "Cognitivism only claims that moral sentences express propositions that can be true or false — it makes no claim about whether any of those propositions are actually true. Error theory accepts cognitivism's claim (moral sentences are truth-apt) while denying that any moral claims succeed in being true, because there are no objective moral facts in the world. This combination is perfectly coherent: you can believe moral statements have truth values while believing all those truth values are 'false.'"
+  explanation: "Whoever says that the sentences are untrue treats them as statements. This view is called error theory."
 
-- question: "Moral cognitivism and moral realism are the same view — both hold that moral claims express objective facts about the world independent of human attitudes."
+- question: "If nobody can check a sentence, it is neither true nor false."
   type: true-false
   answer: false
-  explanation: "This is the most important distinction in metaethics at this level. Cognitivism is a claim about the *form* of moral judgments: they are propositions (truth-apt). Realism is a further claim about the *status* of those propositions: some are objectively true, independent of what anyone thinks or feels. You can be a cognitivist without being a realist — error theorists (like Mackie) and constructivists both accept cognitivism while rejecting realism in different ways. Cognitivism is a necessary but not sufficient condition for realism."
+  explanation: "How many leaves an oak had a hundred years ago cannot be checked now, and yet there was some number. Being true and being checked are two things."
 
-- question: "Why is moral cognitivism described as a 'gatekeeper' concept for metaethics — what debates does accepting or rejecting it unlock or foreclose?"
+- question: "Think of “I used to think it was fair, but I was mistaken.” Why do many count it for cognitivism?"
   type: short-answer
-  answer: "If you accept cognitivism (moral claims are truth-apt), the debate moves to realism vs. anti-realism: are any of those propositions objectively true? This opens debates between moral realists (yes, independently of human minds), error theorists (they are all false), and constructivists (moral truths are constructed through reason or agreement). If you reject cognitivism — if moral sentences don't have truth values at all — the entire realism debate is moot: there is nothing to be objective about. Non-cognitivist positions (emotivism, prescriptivism) bypass the truth question entirely by denying moral sentences are assertions."
-  explanation: "The gatekeeper role explains why cognitivism is typically the first major fork in metaethics. It is the minimal question: what kind of thing is a moral sentence? Every subsequent debate about moral objectivity, moral knowledge, and moral metaphysics presupposes an answer to this question. Getting it right lets you map the rest of the territory correctly."
+  answer: "One can be mistaken only about something that can be true or false. So whoever says this treats the moral sentence as a statement."
+  explanation: "Non-cognitivists answer that the speaker has changed sides and only uses the words of true and false."
 ```
 
 ## Explainer
 
-From your study of moral language, you know that the question of what moral sentences *mean* is prior to the question of whether they are true. **Moral cognitivism** is the answer to the meaning question: it holds that moral sentences like "lying is wrong" or "you should keep your promises" are genuine **assertions** — speech acts that express propositions, which are the kind of things that can be true or false. This might seem obvious (what else would a sentence be doing?), but it is a substantive claim because the alternative — **non-cognitivism** — holds that moral sentences do not assert propositions at all. On non-cognitivist accounts, "lying is wrong" expresses an attitude (emotivism), issues a command (prescriptivism), or endorses a norm, but does not describe any fact of the matter.
+Jo was left out of a game. Pia says, “That was unfair.” Max says, “No, it was not.” What kind of quarrel is this?
 
-The intuitive case for cognitivism starts with how moral discourse actually functions. When two people disagree about whether capital punishment is just, they behave as if one of them is mistaken — they offer evidence, cite principles, appeal to consistency, and try to change each other's minds. This is the structure of a factual dispute, not a disagreement of taste. Compare: if you say "chocolate ice cream is the best flavor" and I say "no, vanilla is," we recognize there is no objective fact at issue — we are expressing preferences. But "this policy is unjust" does not feel like that. We hold each other accountable for moral claims in ways we do not for taste preferences. Cognitivism takes this phenomenology seriously by treating moral sentences as genuine truth-apt claims.
+Compare two others. “The soup is too hot for me.” “Not for me.” Both people can be right, because each speaks of their own taste. Now try this one. “The bus goes at eight.” “No, at nine.” Here one of them is mistaken.
 
-A critical distinction to keep sharp: cognitivism is *not* the same as **moral realism**. Cognitivism is a claim about the *form* of moral judgments — they are propositions. Realism is a further claim about the *status* of those propositions — that some of them are objectively true, independent of what anyone thinks or feels. You can be a cognitivist without being a realist: an **error theorist** like J.L. Mackie held that moral sentences do express genuine propositions (cognitivism), but that all those propositions are false because there are no objective moral facts for them to describe (anti-realism). Cognitivism is therefore the weaker, more minimal commitment — it only says moral claims are truth-evaluable, leaving open whether any of them are actually true.
+**Cognitivism** is a view about sentences like Pia's. It says that the quarrel over Jo is like the one over the bus in one way. What Pia says can be true or false.
 
-This distinction has practical consequences for where the philosophical action is. If you accept cognitivism, the next debate is between **moral realists** (there are objective moral facts, independent of human minds) and anti-realists like error theorists or constructivists (moral truths, if any, are constructed or relative). If you reject cognitivism — if moral sentences do not have truth values at all — then the entire realism debate is moot: there is nothing to be objective about. Getting cognitivism right is therefore the gatekeeper for understanding the rest of metaethics. Every subsequent debate in the field presupposes a stance, implicit or explicit, on whether moral claims are the kind of thing that can be true or false.
+Watch how the quarrel might go on.
+
+1. Max says, “There were only six places.” That is a reason. People do not usually give reasons against a taste.
+2. Pia says, “Jo came first.” That is a reason too, and it can be checked.
+3. Max finds out that she is right. He says, “Then I was mistaken.”
+4. Nobody talks like that about soup being too hot for them.
+
+Cognitivists take this as a sign that something was stated, and that it could be false.
+
+The view is small. It does not say who is right about Jo. It does not say how we find out. It does not say what makes a moral sentence true. Those are further questions.
+
+People who share the view can go different ways. A **realist** adds that some moral sentences are true whatever anybody thinks. An **error theorist**, someone who thinks moral talk always misses, adds that none of them is true. J. L. Mackie was one. Both are cognitivists.
+
+**Non-cognitivists**, who say moral sentences do not mainly state facts, answer back. The talk sounds like a talk about facts, they say, but what clashes are two stands. They also ask a question. If unfairness is a fact, where is it, and why does it move us to act?
+
+The matter is open. A good next step is to try both views on the same small quarrel.

@@ -22,60 +22,91 @@ status: validated
 # Concision and Clarity
 
 ## Core Idea
-Concise writing communicates its meaning in the fewest words necessary without sacrificing nuance, precision, or voice. Common sources of wordiness include nominalizations (turning verbs into nouns, as in "make a decision" instead of "decide"), expletive constructions ("there are many reasons why..." instead of leading with the reasons), redundant pairs ("each and every"), and passive constructions that obscure the agent of action. Clarity and concision are related but distinct: a sentence can be short yet unclear, or long yet perfectly clear if every word earns its place. The revision process of cutting unnecessary words is one of the highest-leverage editing skills because it simultaneously improves readability, strengthens argument, and sharpens the writer's own thinking.
+A concise text has no word that could go without loss. Take a word out, and if nothing is missing, leave it out. If a fact, a limit or a doubt is missing, put it back. Words like “seemed” or “about” can be the truth of a sentence. Short is not the same as clear: your reader must also know who and what.
 
 ## How It's Best Learned
-Take a paragraph from a draft and challenge yourself to cut it by one-third without losing any meaning. Circle every preposition and "to be" verb — these often signal opportunities for tighter construction. Compare a wordy passage with a revised version to train the eye to spot unnecessary words. Read concise stylists (George Orwell, Joan Didion) and imitate their sentence structures in practice exercises.
+1. Take a paragraph of yours that is at least a day old.
+2. Look for things said twice, as in “7 p.m. in the evening.”
+3. Look for empty openings, such as “It is a fact that.”
+4. Look for verbs hidden in nouns: “make a decision” becomes “decide.”
+5. Take each find out and read the sentence again. Is something lost?
+6. Put back whatever carries a fact, a limit or a doubt.
+7. Last, look for fog. Can a stranger tell who “she” is?
+
+If you are stuck, write the thought as if you paid for each word, and stop at twelve words. Then add only what a reader would miss. You can do all this alone. A partner can also read your new version and tell you what it says.
 
 ## Common Misconceptions
-- Longer sentences are more sophisticated; complexity of thought and complexity of expression are different things, and the clearest thinkers often write the shortest sentences.
-- Concision means stripping all detail; it means removing words that do not contribute to meaning, not removing specificity, nuance, or evidence.
+- “Longer sounds smarter.” Extra words make the reader dig for your thought.
+- “Concise means as short as possible.” It means with nothing useless, so “only on dry days” must stay.
+- “Short is always clear.” “He told him he was late” is short, but who was late?
+- “‘There is’ is wrong.” “There is a fly in my soup” is good English, while “There are many people who think” can be “Many people think.”
+- “Never repeat a word.” Repeating can be a tool in a story and a safeguard on a sign.
 
 ## Questions
 
 ```yaml
-- question: "Which revision best demonstrates concision without loss of meaning?"
+- question: "“The team made a decision to stay.” Which version is shorter and says the same?"
   type: multiple-choice
   options:
-    - "Original: 'She made the decision to resign.' → Revised: 'She decided to resign.'"
-    - "Original: 'She seemed to hesitate before answering.' → Revised: 'She hesitated before answering.'"
-    - "Original: 'The report was thorough and comprehensive.' → Revised: 'The report.'"
-    - "Original: 'He ran quickly to the exit.' → Revised: 'He moved rapidly toward the exit.'"
-  answer: 0
-  explanation: "'She made the decision to resign' is a classic nominalization — the verb 'decide' has been turned into the noun 'decision,' requiring the helper phrase 'made the.' Removing the nominalization recovers the original verb and eliminates three words. Option B changes meaning: 'seemed to hesitate' signals uncertainty about whether she hesitated, which 'hesitated' removes. Option C strips meaning, not just words. Option D is no shorter."
-
-- question: "A student argues that their 800-word essay is better than a 400-word essay on the same topic because 'more writing shows more understanding.' Which response best identifies the flaw in this reasoning?"
-  type: multiple-choice
-  options:
-    - "Length is always inversely related to quality; shorter writing is inherently superior"
-    - "Word count is a valid proxy for effort, but not for understanding"
-    - "Complexity of thought and complexity of expression are different things; extra words may reduce clarity rather than demonstrate depth"
-    - "An 800-word essay is better only if it contains twice as much evidence"
+    - "The team stayed."
+    - "The team made a choice to stay."
+    - "The team decided to stay."
+    - "The team wanted to stay."
   answer: 2
-  explanation: "The student confuses verbal complexity with intellectual complexity. The clearest, most sophisticated thinkers often write the shortest sentences precisely because they know what they mean. Length that comes from cutting unnecessary words into useful ones improves the reader's experience; length that comes from nominalization, expletive constructions, and redundant pairs wastes the reader's attention. The 400-word essay could be the stronger argument."
+  explanation: "The verb “decide” was hidden in the noun “decision.” “Stayed” tells what they did later, and “wanted” is weaker."
 
-- question: "Concision requires judgment: sometimes the longer phrasing is the more accurate one."
-  type: true-false
-  answer: true
-  explanation: "True. 'She seemed to hesitate' is not equivalent to 'she hesitated' — the word 'seemed' carries genuine meaning about the observer's uncertainty. Removing it changes the claim. Concision means removing words that do NOT contribute to meaning, not removing words mechanically. A word that adds nuance, precision, or voice is earning its place, even if it makes the sentence longer. This is the judgment the skilled editor develops."
+- question: "“The path is safe in dry weather.” Why should an editor keep “in dry weather”?"
+  type: multiple-choice
+  options:
+    - "because longer sentences sound more careful"
+    - "because every sentence needs a time or a place"
+    - "because it would promise too much without it"
+    - "because three short words are never too many"
+  answer: 2
+  explanation: "Without the words the path would be safe in rain, too. They hold a limit."
 
-- question: "Cutting words from a sentence always improves concision."
+- question: "“She seemed to recognize me” says the same as “She recognized me.”"
   type: true-false
   answer: false
-  explanation: "False. Cutting words that carry meaning makes the sentence less precise, not more concise in any useful sense. 'The very large building' might correctly become 'the skyscraper,' but 'he ran quickly' doesn't always become 'he sprinted' — if the pace matters (not just speed), the original may be more accurate. Concision is about eliminating words that don't contribute, not about achieving minimum length. Indiscriminate cutting can produce obscurity."
+  explanation: "“Seemed” says that the writer is not sure. If you cut it, you claim more than you know."
 
-- question: "What question should a writer ask about each word to decide whether it should be cut during revision?"
+- question: "A sentence can be short and still unclear."
+  type: true-false
+  answer: true
+  explanation: "“Tom told Ben he had the wrong key” is short, and we do not know who had it. Clear comes first."
+
+- question: "Shorten without loss: “In spite of the fact that it was raining, about forty people came to the park.”"
   type: short-answer
-  answer: "The test is: 'What would be lost if I removed this word?' If the answer is nothing — the meaning remains identical — cut it. If the answer is nuance, precision, or evidence — a word that adds specificity, qualifies a claim accurately, or distinguishes this case from others — keep it. The goal is that every surviving word is earning its place by doing work that no other word is already doing."
-  explanation: "This question forces the writer to articulate what each word contributes rather than cutting blindly or keeping by default. It also reveals when a redundant word is hiding a vague claim — removing filler sometimes exposes that the underlying point is weaker than it seemed, which is itself useful diagnostic information during revision."
+  answer: "Although it was raining, about forty people came to the park."
+  explanation: "“Although” replaces six words and keeps the contrast. “About” stays, because nobody counted."
 ```
 
 ## Explainer
 
-From your work with revision strategies, you know that revision is not just proofreading — it involves rethinking at the level of structure, argument, and language. Concision is a specific revision target: the removal of words that consume the reader's attention without adding meaning. The goal is not shortness for its own sake but **signal density** — every word should be doing work. A sentence full of filler makes the reader work harder to extract the same information. A concise sentence respects that work.
+Imagine you are packing a rucksack for a long walk. You lift each thing out and ask, “Will I miss it?” You can do the same with words.
 
-The most common wordiness patterns are mechanical and learnable. **Nominalization** converts a verb into a noun phrase, which then requires a helper verb: "make a decision" instead of "decide," "conduct an investigation" instead of "investigate," "provide assistance" instead of "help." The nominalized version adds syllables and weakens the action. **Expletive constructions** delay the subject: "There are many historians who believe..." instead of "Many historians believe..." The phrase "there are" contributes nothing — cut it and lead with the noun. **Redundant pairs** like "each and every," "null and void," "first and foremost" say the same thing twice; pick one. **Weak passive constructions** like "mistakes were made" hide the agent of action and add auxiliary verbs; "the committee made mistakes" is more direct.
+Take a word out and read the sentence again. If nothing is lost for your reader, leave it out. If a fact, a limit or a doubt is lost, put it back.
 
-Clarity is related to concision but distinct. A long sentence is not automatically unclear, and a short sentence is not automatically clear. Clarity fails when the logical relationship between ideas is obscured — when pronouns lack clear referents, when subordinate clauses pile up without signaling their relationship to the main clause, or when technical vocabulary appears without context. The clearest sentences follow a simple structure: subject, verb, object — with the most important information placed at the end (the position of greatest emphasis). Sentences that bury the main point in a subordinate clause lose the reader's attention before delivering the payload.
+Four kinds of extra words turn up often. The first says a thing twice, as in “free gift.” The second is an empty opening, such as “It is a fact that.” The third hides a verb in a noun. “Carried out an inspection of” can be “inspected.” The fourth stretches one small word into many. “In the event that” means “if.”
 
-The practical test for a word is: what would be lost if I removed it? If the answer is nothing, cut it. If the answer is nuance or precision, keep it. "He ran quickly" can become "he sprinted." "The very large building" becomes "the skyscraper." But "she seemed to hesitate" is not the same as "she hesitated" — the uncertainty is the point, and removing "seemed" changes the meaning. Concision requires judgment, not mechanical subtraction. The writer who has internalized this distinction can cut a paragraph by a third and make it stronger, not emptier.
+Here is one sentence from start to end:
+
+“It was the opinion of the majority of the members that the fee was too high.”
+
+Step 1: Who is it about? “The majority of the members” can be “most members.”
+
+Step 2: What do they do? The word “opinion” hides the verb “thought.”
+
+Step 3: The opening “It was” does no work, so it goes.
+
+Step 4: Now you have “Most members thought that the fee was too high.”
+
+Step 5: Check it. “Most” is still there, and so is “too.” Nothing is lost.
+
+Some small words must stay. Watch for “about,” “seemed,” “only,” “some” and “except.” In “The bridge is open to walkers only,” the last word keeps cars off.
+
+A short sentence can still be foggy. In “Tom told Ben he had the wrong key,” who had it? Mend it like this: “‘You have the wrong key,’ Tom told Ben.” The new sentence is clear, and clear comes first.
+
+Not every text needs to be as short as possible. A letter of comfort may say “so, so sorry.” A story may repeat a word to make you feel it. A report usually should not.
+
+You are not hunting words. You are clearing the way for the ones that count.

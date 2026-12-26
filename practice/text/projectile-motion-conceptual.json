@@ -1,0 +1,287 @@
+{
+ "title": "Two motions at once",
+ "intro": "You are learning how a thrown thing moves. You keep sideways and up-and-down apart and test your ideas.",
+ "errors": {
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "gives-the-fall": {
+   "means": "You may have given how far it falls.",
+   "next": "The question asks for the way sideways: speed × time."
+  },
+  "mixes-up-the-two-motions": {
+   "means": "You may have given the downward speed.",
+   "next": "The question asks for the sideways speed. Keep two columns."
+  },
+  "thinks-the-throw-fades": {
+   "means": "You may have let the sideways speed fade.",
+   "next": "Only a force from the air could do that, and it is left out."
+  },
+  "adds-gravity-sideways": {
+   "means": "You may have let gravity work sideways.",
+   "next": "Gravity pulls straight down."
+  },
+  "mixes-up-the-sideways": {
+   "means": "You may have given the sideways speed.",
+   "next": "The question asks for the downward speed."
+  },
+  "thinks-falling-speed-is-fixed": {
+   "means": "You may have let it fall at one fixed speed.",
+   "next": "It gains 10 m/s in each second."
+  },
+  "adds-the-two-motions": {
+   "means": "You may have added the two speeds.",
+   "next": "They point in different directions, so keep them apart."
+  },
+  "thinks-sideways-holds-up": {
+   "means": "You may have let the thrown ball land later.",
+   "next": "B has a longer path, but it is also faster. Compare heights only."
+  },
+  "thinks-sideways-speeds-the-fall": {
+   "means": "You may have let the thrown ball land sooner.",
+   "next": "Sideways speed does not pull it down."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "counts-the-way-down-too": {
+   "means": "You may have counted the way up and down.",
+   "next": "The top is where the upward speed is 0."
+  },
+  "counts-the-way-up-only": {
+   "means": "You may have stopped at the top.",
+   "next": "The ball still has to come down, which takes as long again."
+  },
+  "gives-the-speed-at-the-end": {
+   "means": "You may have given the speed at the end.",
+   "next": "The question asks for the height. Use 5 × seconds × seconds."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "forgets-to-square-time": {
+   "means": "You may have used the time only once.",
+   "next": "The fall gets faster: 5 × seconds × seconds."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "squares-the-change": {
+   "means": "You may have squared the change of speed.",
+   "next": "Sideways it is plain speed × time, and the time is unchanged."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "two-as-s": {
+   "means": "The path runs sideways, so this can seem to belong there.",
+   "next": "Ask whether it also holds for a ball dropped straight down."
+  },
+  "two-as-v": {
+   "means": "Falling catches the eye.",
+   "next": "Ask whether gravity changes this. If not, it is the sideways part."
+  },
+  "two-as-n": {
+   "means": "The sentence may sound familiar.",
+   "next": "Ask which force could do that after the throw."
+  }
+ },
+ "tasks": {
+  "sideways-column": {
+   "title": "The sideways column",
+   "about": "x is the time in seconds and y is the way sideways in meters. The fixed number is the sideways speed in m/s. Type the number only."
+  },
+  "two-columns": {
+   "title": "Two columns",
+   "about": "This checks that you can keep sideways and up-and-down apart in sums."
+  },
+  "sideways-or-down": {
+   "title": "Sideways or up-and-down?",
+   "about": "This checks that you can tell which part of the motion a sentence is about."
+  },
+  "draw-the-path": {
+   "title": "Draw the path",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "A ball leaves a shelf level at {v}. Leave air drag out.\nFall from rest: 0.05 m after 0.1 s, 0.2 m after 0.2 s, 0.45 m after 0.3 s. Then 0.8 m after 0.4 s, 1.25 m after 0.5 s, 1.8 m after 0.6 s.",
+   "say": "1. Make a table: time, way sideways (speed × time) and way down.\n2. Draw it. Use one square for 0.1 m if there is room, else for 0.2 m. Sideways goes to the right, and down goes down.\n3. Join the points with a smooth curve.\n4. Answer this: {q}\n5. Draw the path of a dropped ball beside it, and mark both at 0.3 s. What do you see?",
+   "watch": [
+    {
+     "see": "If your points lie on a straight line:",
+     "means": "The way down was taken as even.",
+     "next": "Look at the table: the steps down grow."
+    },
+    {
+     "see": "If you draw a flat piece at the start:",
+     "means": "Gravity acts from the first moment.",
+     "next": "Check the point at 0.1 s. It is already 5 cm lower."
+    },
+    {
+     "see": "If you see that at equal times both balls are equally high:",
+     "means": "That is the whole secret.",
+     "next": "Explain it to someone who bets on the dropped ball."
+    }
+   ],
+   "values": {
+    "2 m/s": "2 m/s",
+    "3 m/s": "3 m/s",
+    "4 m/s": "4 m/s",
+    "1 m/s": "1 m/s",
+    "0 m/s": "0 m/s",
+    "where does a ball at 4 m/s stand at the same times?": "Where does a ball at 4 m/s stand at the same times?",
+    "at which time has it fallen as far as it went sideways? (at 0.6 s: 1.8 m and 1.8 m)": "At which time has it fallen as far as it went sideways? Check afterward: at 0.6 s, both are 1.8 m.",
+    "how far sideways has it gone when it has fallen 1.25 m? (at 0.5 s: 2 m)": "How far sideways has it gone when it has fallen 1.25 m? Check afterward: at 0.5 s it is 2 m.",
+    "is the path flatter or steeper than for 3 m/s? why?": "Is the path flatter or steeper than for 3 m/s? Why?",
+    "what is the path of this ball called in daily words? (a straight fall)": "What would you call the path of this ball in daily words?"
+   }
+  },
+  "two-coins-off-the-edge": {
+   "title": "Two coins off the edge",
+   "materials": "a table; three equal coins; tape; a ruler; a folded cloth; a clear floor",
+   "setup": "Lay the ruler flat on the table at a slant, so that one end sticks out over the edge. Lay coin B on that end.\nLay coin A right at the table edge. Put it close beside the ruler, in the narrow corner between the ruler and the edge.\nThe tap: {s}.",
+   "say": "1. Write your guess first: together, or one after the other?\n2. Hold the ruler lightly in the middle with one finger. Tap its other end, short and quick, from the side on which coin A lies. Coin A is pushed off. The ruler slips out from under coin B, and B drops nearly straight down.\n3. Listen, ten times.\n4. Answer this: {q}\n5. In two columns, write what is alike for the coins, and what is not.",
+   "watch": [
+    {
+     "see": "If you hear two clicks:",
+     "means": "Often one coin was lifted or turned at the start.",
+     "next": "Keep the ruler flat and count only clean goes."
+    },
+    {
+     "see": "If you say that the pushed coin has a longer way, so it needs longer:",
+     "means": "It is also faster along its way.",
+     "next": "Compare only the heights."
+    },
+    {
+     "see": "If you say “same height, same time”:",
+     "means": "You keep the two motions apart.",
+     "next": "Predict it for a table twice as high."
+    }
+   ],
+   "safety": "Use only a table edge, no higher. Tap just hard enough for coin A to drop near the table. Never flick it across the room. Stand while you do it. Nobody sits or lies on the floor there. Coins are a choking risk for a child under 3 or one who mouths things. Count them back.",
+   "values": {
+    "do you hear one click or two?": "Do you hear one click or two?",
+    "which coin lands farther away? do they still click together?": "Which coin lands farther away? Do they still click together?",
+    "does the heavier one click first?": "Does the heavier one click first?",
+    "does it matter which one gets the push?": "Does it matter which one gets the push?",
+    "can you see both arrive?": "Can you see both arrive?",
+    "one short, soft tap": "one short, soft tap",
+    "a slightly stronger tap": "a slightly stronger tap",
+    "coin A twice as heavy (two coins taped together)": "a soft tap, with coin A twice as heavy, made of two coins taped together",
+    "the two coins change places": "a soft tap, after the two coins change places",
+    "a soft tap, with a folded cloth on the floor and your eyes on it from where you stand": "a soft tap, with a folded cloth on the floor and your eyes on it from where you stand"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far from the ledge does it land? Tap one. Then tap the check mark.",
+  "num.i1.why": "Sideways nothing changes: 3 × 0.4 = 1.2 m.",
+  "num.i2": "How far from the ledge does it land? Tap one. Then tap the check mark.",
+  "num.i2.why": "Sideways nothing changes: 5 × 0.6 = 3 m.",
+  "num.i3": "How far from the ledge does it land? Tap one. Then tap the check mark.",
+  "num.i3.why": "Sideways nothing changes: 2 × 0.5 = 1 m.",
+  "num.i4": "How far from the ledge does it land? Tap one. Then tap the check mark.",
+  "num.i4.why": "Sideways nothing changes: 8 × 1.5 = 12 m.",
+  "num.i5": "How fast does it move sideways then? Tap one. Then tap the check mark.",
+  "num.i5.why": "No force sideways: still 4 m/s.",
+  "num.i6": "How fast does it move sideways then? Tap one. Then tap the check mark.",
+  "num.i6.why": "No force sideways: still 6 m/s.",
+  "num.i7": "How fast does it move sideways then? Tap one. Then tap the check mark.",
+  "num.i7.why": "No force sideways: still 3 m/s.",
+  "num.i8": "How fast does it move sideways then? Tap one. Then tap the check mark.",
+  "num.i8.why": "No force sideways: still 12 m/s.",
+  "num.i9": "How fast does it move downward then? Tap one. Then tap the check mark.",
+  "num.i9.why": "Down it starts from 0 and gains 10 m/s each second: 10 × 2 = 20 m/s.",
+  "num.i10": "How fast does it move downward then? Tap one. Then tap the check mark.",
+  "num.i10.why": "Down it starts from 0 and gains 10 m/s each second: 10 × 3 = 30 m/s.",
+  "num.i11": "How fast does it move downward then? Tap one. Then tap the check mark.",
+  "num.i11.why": "Down it starts from 0 and gains 10 m/s each second: 10 × 1.5 = 15 m/s.",
+  "num.i12": "How fast does it move downward then? Tap one. Then tap the check mark.",
+  "num.i12.why": "Down it starts from 0 and gains 10 m/s each second: 10 × 1 = 10 m/s.",
+  "num.i13": "After how many seconds does B hit the floor? Tap one. Then tap the check mark.",
+  "num.i13.why": "Both start downward from 0: B lands after 0.6 s too, only farther away.",
+  "num.i14": "After how many seconds does B hit the floor? Tap one. Then tap the check mark.",
+  "num.i14.why": "Both start downward from 0: B lands after 1.2 s too, only farther away.",
+  "num.i15": "After how many seconds does B hit the floor? Tap one. Then tap the check mark.",
+  "num.i15.why": "Both start downward from 0: B lands after 2 s too, only farther away.",
+  "num.i16": "After how many seconds does B hit the floor? Tap one. Then tap the check mark.",
+  "num.i16.why": "Both start downward from 0: B lands after 0.8 s too, only farther away.",
+  "num.i17": "After how many seconds is it at the top? Tap one. Then tap the check mark.",
+  "num.i17.why": "It loses 10 m/s upward each second: 30 ÷ 10 = 3 s.",
+  "num.i18": "After how many seconds is it at the top? Tap one. Then tap the check mark.",
+  "num.i18.why": "It loses 10 m/s upward each second: 15 ÷ 10 = 1.5 s.",
+  "num.i19": "After how many seconds is it at the top? Tap one. Then tap the check mark.",
+  "num.i19.why": "It loses 10 m/s upward each second: 8 ÷ 10 = 0.8 s.",
+  "num.i20": "After how many seconds is it at the top? Tap one. Then tap the check mark.",
+  "num.i20.why": "It loses 10 m/s upward each second: 22 ÷ 10 = 2.2 s.",
+  "num.i21": "How far away does it land? Tap one. Then tap the check mark.",
+  "num.i21.why": "Up 10 ÷ 10 = 1 s and just as long down: 2 s; 2 × 6 = 12 m.",
+  "num.i22": "How far away does it land? Tap one. Then tap the check mark.",
+  "num.i22.why": "Up 20 ÷ 10 = 2 s and just as long down: 4 s; 4 × 5 = 20 m.",
+  "num.i23": "How far away does it land? Tap one. Then tap the check mark.",
+  "num.i23.why": "Up 15 ÷ 10 = 1.5 s and just as long down: 3 s; 3 × 4 = 12 m.",
+  "num.i24": "How far away does it land? Tap one. Then tap the check mark.",
+  "num.i24.why": "Up 5 ÷ 10 = 0.5 s and just as long down: 1 s; 1 × 12 = 12 m.",
+  "num.i25": "How high is the wall? Tap one. Then tap the check mark.",
+  "num.i25.why": "5 × 1 × 1 = 5 m.",
+  "num.i26": "How high is the wall? Tap one. Then tap the check mark.",
+  "num.i26.why": "5 × 2 × 2 = 20 m.",
+  "num.i27": "How high is the wall? Tap one. Then tap the check mark.",
+  "num.i27.why": "5 × 0.6 × 0.6 = 1.8 m.",
+  "num.i28": "How high is the wall? Tap one. Then tap the check mark.",
+  "num.i28.why": "5 × 3 × 3 = 45 m.",
+  "num.i29": "How far away does it land now? Tap one. Then tap the check mark.",
+  "num.i29.why": "The same time in the air, 3 times the sideways speed: 0.4 × 3 = 1.2 m.",
+  "num.i30": "How far away does it land now? Tap one. Then tap the check mark.",
+  "num.i30.why": "The same time in the air, 2 times the sideways speed: 1 × 2 = 2 m.",
+  "num.i31": "How far away does it land now? Tap one. Then tap the check mark.",
+  "num.i31.why": "The same time in the air, 2 times the sideways speed: 0.6 × 2 = 1.2 m.",
+  "num.i32": "How far away does it land now? Tap one. Then tap the check mark.",
+  "num.i32.why": "The same time in the air, 3 times the sideways speed: 0.8 × 3 = 2.4 m.",
+  "two.s": "Every item has its own reason.",
+  "two.r1": "No force acts in this direction.",
+  "two.r2": "It is even motion: speed × time.",
+  "two.r3": "The time in the air stays, so three times the speed gives three times the way.",
+  "two.r4": "Gravity pulls straight down, not sideways.",
+  "two.r5": "From above, only the sideways part shows.",
+  "two.r6": "Equal stretches in equal times mean an even speed.",
+  "two.r7": "The up-and-down part is zero there for a moment.",
+  "two.r8": "A dropped ball lands right below, with no sideways motion.",
+  "two.r9": "Way = sideways speed × time.",
+  "two.r10": "Cart and ball share only the sideways part.",
+  "two.v": "Every item has its own reason.",
+  "two.r11": "Gravity changes this part.",
+  "two.r12": "At the top the ball stops rising and starts to come down.",
+  "two.r13": "The flight ends when the ball reaches the ground.",
+  "two.r14": "Both fall alike, so they land together.",
+  "two.r15": "Falling gets faster and faster.",
+  "two.r16": "Gravity works against the upward motion.",
+  "two.r17": "More height means more time to gain speed.",
+  "two.r18": "First the ball goes up, then down.",
+  "two.r19": "Gravity pulls only up-and-down.",
+  "two.r20": "From behind, the ball seems to go straight up and down.",
+  "two.n": "Every item has its own reason.",
+  "two.r21": "A push ends when the hand lets go.",
+  "two.r22": "Gravity acts from the first moment.",
+  "two.r23": "The path bends from the start.",
+  "two.r24": "Gravity pulls at the top just as before.",
+  "two.r25": "Without drag, mass does not matter.",
+  "two.r26": "From a level start, the time depends on the height alone.",
+  "two.r27": "Nothing pushes the ball along after the throw.",
+  "two.r28": "Its weight is the only force on it, and it still has weight.",
+  "two.r29": "Both start downward from zero, so they land together.",
+  "two.r30": "Only a force from the air could slow it, and here there is none.",
+  "two": "A ball flies after a throw, no drag; which part is this about? Tap one. Then tap the check mark."
+ }
+}

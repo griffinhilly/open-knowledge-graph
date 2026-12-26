@@ -1,0 +1,551 @@
+{
+ "topic": "volume-of-pyramids-and-cones",
+ "learner": "self",
+ "understand": {
+  "third": "a pyramid or a cone holds one third of the prism or cylinder with the same base and height: V = 1/3 × B × h",
+  "base": "B is the area of the base: s² for a square, half of base × height for a triangle, πr² for a circle",
+  "height": "h goes straight up from the base to the tip, not along a slanted face",
+  "find": "from the slant height one finds h with the Pythagorean theorem",
+  "scale": "all lengths twice as long: 8 times the volume; so half the height of a cone is only 1/8 full"
+ },
+ "can": {
+  "volume": {
+   "claim": "produce",
+   "does": "finds volumes of pyramids and cones"
+  },
+  "solids": {
+   "claim": "transfer",
+   "does": "chooses between full solid and a third"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "heights from slant heights, half-full cones, comparisons, slips"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "builds a cube from three equal pyramids and explains the third"
+  }
+ },
+ "errors": {
+  "takes-the-slant-height-for-the-height": {
+   "looks": "uses the slant height where the height straight up is needed",
+   "suggests": "the volume needs the height at a right angle to the base",
+   "next": "which line stands straight up?"
+  },
+  "gives-the-square-not-the-side": {
+   "looks": "gives the square of a length, or loses the root",
+   "suggests": "a² is the area of a square, a its side",
+   "next": "which length has this square?"
+  },
+  "mixes-up-radius-and-height": {
+   "looks": "mixes up what radius and height do",
+   "suggests": "the radius is squared, the height is not",
+   "next": "write the formula and double one letter"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "looks": "scales an area or a volume like a length",
+   "suggests": "an area grows with the square of the lengths, a volume with the cube",
+   "next": "how many lengths are multiplied?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "takes-the-base-for-the-volume": {
+   "looks": "stops at the area of the base",
+   "suggests": "a volume needs the height too",
+   "next": "how high is it?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-third",
+   "can": "volume",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "pyramid",
+     "cone"
+    ]
+   }
+  },
+  {
+   "id": "with-a-tip-or-without",
+   "can": "solids",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "cylinder",
+     "cone",
+     "prism",
+     "pyramid"
+    ]
+   }
+  },
+  {
+   "id": "up-to-the-tip",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pyramid: the base has an area of 30 square cm, the height is 8 cm.",
+      "a": "80 cubic cm",
+      "no": {
+       "38 cubic cm": "adds-instead-of-multiplying",
+       "120 cubic cm": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cone: radius 3 cm, height 7 cm",
+      "a": "21π cubic cm",
+      "no": {
+       "63π cubic cm": "forgets-the-third",
+       "7π cubic cm": "forgets-to-square"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cone: diameter 12 cm, height 5 cm",
+      "a": "60π cubic cm",
+      "no": {
+       "240π cubic cm": "takes-the-diameter-for-the-radius",
+       "10π cubic cm": "forgets-to-square"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pyramid on a square with side 6 cm. Its slant height is 5 cm.",
+      "a": "4 cm",
+      "no": {
+       "5 cm": "takes-the-slant-height-for-the-height",
+       "5.8 cm": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pyramid on a square with side 6 cm. Its slant height is 5 cm.",
+      "a": "48 cubic cm",
+      "no": {
+       "60 cubic cm": "takes-the-slant-height-for-the-height",
+       "144 cubic cm": "forgets-the-third"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cone: radius 5 cm, slant height 13 cm",
+      "a": "100π cubic cm",
+      "no": {
+       "325/3 π cubic cm": "takes-the-slant-height-for-the-height",
+       "20π cubic cm": "forgets-to-square"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cone and a cylinder have the same base and the same height. The cylinder holds 270 ml.",
+      "a": "90 ml",
+      "no": {
+       "135 ml": "takes-a-half-for-a-third",
+       "180 ml": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You pour a full cone of water into an empty cylinder with the same base and height.",
+      "a": "one third",
+      "no": {
+       "one half": "takes-a-half-for-a-third",
+       "two thirds": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cylinder with radius 4 and height 9 is made of wood. The largest cone with the same base is cut out of it.",
+      "a": "96π",
+      "no": {
+       "48π": "gives-the-other-part",
+       "72π": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The base of a pyramid is a right triangle with legs 6 and 8. Its height is 10.",
+      "a": "80",
+      "no": {
+       "160": "forgets-to-halve",
+       "240": "forgets-the-third"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pyramid has a volume of 50 cubic cm and a base of 25 square cm.",
+      "a": "6 cm",
+      "no": {
+       "2 cm": "forgets-the-third",
+       "4 cm": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cone has a volume of 12π and a height of 4.",
+      "a": "3",
+      "no": {
+       "9": "gives-the-square-not-the-side",
+       "1.7": "forgets-the-third"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The height of a cone is doubled. The radius stays.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as large.": "mixes-up-radius-and-height",
+       "It grows by one third.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The radius of a cone is tripled. The height stays.",
+      "a": "It becomes 9 times as large.",
+      "no": {
+       "It becomes 3 times as large.": "uses-one-step-of-the-radius-too-few",
+       "It becomes 27 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "All lengths of a pyramid are doubled.",
+      "a": "It becomes 8 times as large.",
+      "no": {
+       "It doubles.": "uses-one-step-of-the-radius-too-few",
+       "It becomes 4 times as large.": "uses-one-step-of-the-radius-too-few"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A paper cone stands on its tip. Water fills it up to half of its height.",
+      "a": "1/8",
+      "no": {
+       "1/2": "uses-one-step-of-the-radius-too-few",
+       "1/4": "uses-one-step-of-the-radius-too-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Cone A: radius 6, height 3. Cone B: radius 3, height 6.",
+      "a": "A, 36π to 18π",
+      "no": {
+       "B, it is higher": "goes-by-the-look",
+       "neither, 6 × 3 = 3 × 6": "forgets-to-square"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cube has an edge of 9 cm. A pyramid has the same base and the same height.",
+      "a": "243 cubic cm",
+      "no": {
+       "81 cubic cm": "takes-the-base-for-the-volume",
+       "364.5 cubic cm": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The tip of a pyramid is moved sideways. Base and height stay.",
+      "a": "It stays the same.",
+      "no": {
+       "It gets smaller.": "may-be-guessing",
+       "It gets larger.": "takes-the-slant-height-for-the-height"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cone is cut across at half of its height, parallel to the base.",
+      "a": "a quarter of it",
+      "no": {
+       "half of it": "uses-one-step-of-the-radius-too-few",
+       "a third of it": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The four corners of a cube’s floor are joined to the middle of its ceiling. This makes a pyramid on the floor.",
+      "a": "one third",
+      "no": {
+       "one half": "takes-a-half-for-a-third",
+       "one sixth": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The center of a cube is joined to all 8 corners. This makes 6 equal pyramids.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "forgets-to-halve",
+       "2 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The center of a cube is joined to all 8 corners. This makes 6 equal pyramids. The edge is 6 cm.",
+      "a": "36 cubic cm",
+      "no": {
+       "72 cubic cm": "may-be-guessing",
+       "108 cubic cm": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A tent is a pyramid. The floor is 3 m by 3 m, the pole in the middle is 2 m high.",
+      "a": "6 cubic m",
+      "no": {
+       "18 cubic m": "forgets-the-third",
+       "9 cubic m": "takes-a-half-for-a-third"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A heap of sand is a cone, 6 m across and 2 m high.",
+      "a": "18.8 cubic m",
+      "no": {
+       "6.3 cubic m": "forgets-to-square",
+       "75.4 cubic m": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: r = 4, h = 6\nLine 2: base: π × 4² = 16π\nLine 3: 16π × 6 = 96π\nLine 4: the cone has the volume 96π",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: square base with side 10, slant height 13\nLine 2: h = 13\nLine 3: V = 100 × 13 ÷ 3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: d = 6, h = 4\nLine 2: r = 3\nLine 3: V = 1/3 × π × 9 × 4\nLine 4: V = 12π",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "finds-the-wrong-slip",
+       "Line 3 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Three equal pyramids fill a cube exactly.",
+      "a": "Each of them is 1/3 of the cube.",
+      "no": {
+       "Every solid with a tip is 1/3 of a cube.": "claims-more-than-is-given",
+       "Nothing, you must fill it with water.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A cone is filled with rice three times. Each time the rice goes into a cylinder with the same base and height, and at the end it looks full.",
+      "a": "1/3 fits well, but it is no proof.",
+      "no": {
+       "It proves the 1/3 for every cone.": "takes-examples-for-a-proof",
+       "It shows that 1/3 is only a guess.": "thinks-nothing-can-be-known"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-make-a-cube",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "5",
+      "d": "7.1",
+      "v": "125",
+      "t": "41.7"
+     },
+     {
+      "s": "4",
+      "d": "5.7",
+      "v": "64",
+      "t": "21.3"
+     },
+     {
+      "s": "6",
+      "d": "8.5",
+      "v": "216",
+      "t": "72"
+     },
+     {
+      "s": "5.5",
+      "d": "7.8",
+      "v": "166",
+      "t": "55.5"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, a ruler, a set square or a sheet corner, a pencil, round-tip scissors, tape",
+   "setup": "draw this net on each sheet: a square ABCD with side {s} cm in the middle; go on in the line DA beyond A for {s} cm and join the end to B; go on in the line BA beyond A for {s} cm and join the end to D; go on in the line AB beyond B for {d} cm and join the end to C; go on in the line AD beyond D for {d} cm and join the end to C",
+   "ask": "cut out the net along its outer edge, fold along the four sides of the square, tape: a pyramid whose tip is straight above corner A | make three equal ones | now fit them together to a cube with edge {s} cm: all three tips meet in one corner of the cube | how large is the cube? ({v} cubic cm) and each pyramid? (about {t}) | compare with 1/3 × base × height | which part of this is a proof, and for which pyramids?",
+   "watch": [
+    {
+     "see": "the three do not close to a cube:",
+     "means": "put the three square bases on three faces of the cube that do not touch the common tip",
+     "next": "hold two together at their tips first"
+    },
+    {
+     "see": "a side does not meet its neighbor when folded:",
+     "means": "one of the longer edges is not {d} cm, or an angle is not 90°",
+     "next": "check the four edges that go out from the square"
+    },
+    {
+     "see": "the third is taken as proved for all pyramids:",
+     "means": "the three equal parts prove it for this one kind",
+     "next": "which other step is needed? equal cross-sections at every level"
+    },
+    {
+     "see": "the cube closes:",
+     "means": "three equal parts, so each is exactly one third",
+     "next": "what about a pyramid with the same base and its tip above the middle?"
+    }
+   ],
+   "safety": "round-tip scissors at a table"
+  }
+ ],
+ "left_out": {
+  "height from the slant height with fresh numbers": "solid gives the height straight up; the list has four",
+  "surface area": "surface-area-of-pyramids-and-cones"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pyramid_(geometry)",
+  "https://en.wikipedia.org/wiki/Cone"
+ ],
+ "lines": {
+  "tip.i1": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i1.why": "A third of 30 × 8.",
+  "tip.i2": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i2.why": "The base is 9π, and 9π × 7 ÷ 3 = 21π.",
+  "tip.i3": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i3.why": "The radius is 6: 36π × 5 ÷ 3.",
+  "tip.i4": "How high is the pyramid, straight up? Tap one. Then tap the check mark.",
+  "tip.i4.why": "From the middle of the base to the middle of a side it is 3 cm. So h² = 25 − 9 = 16.",
+  "tip.i5": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i5.why": "The height is 4 cm: 36 × 4 ÷ 3.",
+  "tip.i6": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i6.why": "The height is 12 cm, since 13² − 5² = 144. Then 25π × 12 ÷ 3.",
+  "tip.i7": "How much does the cone hold? Tap one. Then tap the check mark.",
+  "tip.i7.why": "A third of 270.",
+  "tip.i8": "How full is the cylinder now? Tap one. Then tap the check mark.",
+  "tip.i8.why": "The cone holds a third of the cylinder.",
+  "tip.i9": "How much wood is cut away, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i9.why": "Cylinder 144π, cone 48π, so 96π is cut away.",
+  "tip.i10": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i10.why": "The base has 24, and 24 × 10 ÷ 3 = 80.",
+  "tip.i11": "How high is it? Tap one. Then tap the check mark.",
+  "tip.i11.why": "The full prism would have 3 × 50 = 150, and 150 ÷ 25 = 6.",
+  "tip.i12": "How long is its radius? Tap one. Then tap the check mark.",
+  "tip.i12.why": "r² = 3 × 12 ÷ 4 = 9.",
+  "tip.i13": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i13.why": "The height is one factor of the product.",
+  "tip.i14": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i14.why": "r² grows by 3 × 3.",
+  "tip.i15": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i15.why": "2 × 2 for the base and 2 for the height.",
+  "tip.i16": "What part of the full cone is that? Tap one. Then tap the check mark.",
+  "tip.i16.why": "The water is a cone with half the radius and half the height: 1/2 × 1/2 × 1/2.",
+  "tip.i17": "Which holds more? Tap one. Then tap the check mark.",
+  "tip.i17.why": "The radius is squared: 36 × 3 ÷ 3 and 9 × 6 ÷ 3.",
+  "tip.i18": "What is the volume of the pyramid? Tap one. Then tap the check mark.",
+  "tip.i18.why": "A third of 9 × 9 × 9 = 729.",
+  "tip.i19": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i19.why": "At every level the cross-section keeps its size.",
+  "tip.i20": "How large is this cut, compared with the base? Tap one. Then tap the check mark.",
+  "tip.i20.why": "Its radius is half as long, so its area is 1/2 × 1/2 of the base.",
+  "tip.i21": "What part of the cube is this pyramid? Tap one. Then tap the check mark.",
+  "tip.i21.why": "It has the base and the height of the cube.",
+  "tip.i22": "How high is each of them, if the edge is 6 cm? Tap one. Then tap the check mark.",
+  "tip.i22.why": "The center is half an edge away from each face.",
+  "tip.i23": "What is the volume of each? Tap one. Then tap the check mark.",
+  "tip.i23.why": "216 ÷ 6 = 36. The formula agrees: 36 × 3 ÷ 3.",
+  "tip.i24": "How much air is in it? Tap one. Then tap the check mark.",
+  "tip.i24.why": "9 × 2 ÷ 3.",
+  "tip.i25": "About how much sand is it? Tap one. Then tap the check mark.",
+  "tip.i25.why": "9π × 2 ÷ 3 = 6π, about 18.8.",
+  "tip.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tip.i26.why": "96π is the cylinder. The cone has a third of it, 32π.",
+  "tip.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tip.i27.why": "13 lies along the face. Straight up it is √(13² − 5²) = 12, so V = 400.",
+  "tip.i28": "What is true? Tap one. Then tap the check mark.",
+  "tip.i28.why": "36π ÷ 3 = 12π.",
+  "tip.i29": "What does that prove? Tap one. Then tap the check mark.",
+  "tip.i29.why": "Equal parts that fill a whole share it equally. Other pyramids need one more step.",
+  "tip.i30": "What does this show? Tap one. Then tap the check mark.",
+  "tip.i30.why": "One trial with one cone, seen by eye, supports the rule. It does not cover every cone."
+ }
+}

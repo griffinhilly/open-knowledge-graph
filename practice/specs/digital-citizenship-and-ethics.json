@@ -1,0 +1,904 @@
+{
+ "topic": "digital-citizenship-and-ethics",
+ "learner": "self",
+ "understand": {
+  "idea": "online, too, one asks: whom does it touch, did they agree, is it true, would I stand by it?",
+  "four": "four questions: true? mine to share? whom does it hurt? what can I still mend?",
+  "check": "before passing something on: who says so, how do they know, what do others say",
+  "delete": "deleting helps and does not reach every copy; it is still worth doing",
+  "threat": "whoever threatens with a picture is to blame, not the one in it; pay nothing, keep the messages, tell somebody",
+  "mend": "a mistake can be made smaller: delete it, tell the person, correct it in the same place"
+ },
+ "can": {
+  "wrong": {
+   "claim": "recognize",
+   "does": "says what is wrong with a deed: untrue, not theirs to share, hurtful"
+  },
+  "next_": {
+   "claim": "transfer",
+   "does": "picks the next step in a new case, also in an emergency"
+  },
+  "case": {
+   "claim": "explain",
+   "does": "weighs a case in which two good things collide"
+  },
+  "code": {
+   "claim": "produce",
+   "does": "writes a small code for a group"
+  }
+ },
+ "errors": {
+  "post-as-u": {
+   "looks": "chose “is it true?” where it does not fit",
+   "suggests": "something about it seems wrong",
+   "next": "suppose every word were true: would it be all right then?"
+  },
+  "post-as-s": {
+   "looks": "chose “is it theirs?” where it does not fit",
+   "suggests": "another person occurs in it",
+   "next": "did that person agree, or is it about the person’s public work?"
+  },
+  "post-as-o": {
+   "looks": "chose “it is fair” where it does not fit",
+   "suggests": "it is meant kindly or as a joke",
+   "next": "ask the one it is about: did they agree? and ask how they know it"
+  },
+  "step-worse": {
+   "looks": "chose a step that makes it bigger",
+   "suggests": "it feels fair or quick",
+   "next": "count how many people know of it after your step"
+  },
+  "step-alone": {
+   "looks": "chose a step that leaves somebody alone with it",
+   "suggests": "one does not want to be a bother",
+   "next": "ask who could help, and whether they know of it"
+  }
+ },
+ "jobs": {
+  "counterexample": "things that are true and still not theirs to share, in the first game",
+  "find the error": "posts with a false or missing proof in both games",
+  "new use": "card when-two-good-things-collide"
+ },
+ "left_out": {
+  "rules for use, help or hurt in comments": "digital-citizenship-responsibility",
+  "traces and who left them": "managing-digital-identity-footprint",
+  "bullying": "bullying-awareness-and-response"
+ },
+ "sources": [
+  "https://www.missingkids.org/theissues/sextortion (National Center for Missing and Exploited Children, opened)",
+  "https://takeitdown.ncmec.org/ (opened)",
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html (opened)",
+  "practice/SAFETY-FACTS.md (help lines)",
+  "all cases are invented"
+ ],
+ "lines": {
+  "post": "Somebody does this online. What is the main question about it? Tap one. Then tap the check mark.",
+  "post.w1": "Nobody in this chain has checked it.",
+  "post.w2": "The picture exists. What she says about it is false.",
+  "post.w3": "A judgment without having tried it is made up.",
+  "post.w4": "It sounds scientific and is a well-known mistake.",
+  "post.w5": "Readers take it for the word of a guest.",
+  "post.w6": "300 percent of what? Nothing here can be checked.",
+  "post.w7": "Being on the safe side would be to ask first. With health this can do harm.",
+  "post.w8": "It never happened. It also makes a real person look bad.",
+  "post.w9": "Four friends are not a city.",
+  "post.w10": "It was true once. Without the date it is misleading.",
+  "post.w11": "He claims to be a witness and is none.",
+  "post.w12": "The photo is real. The boy has said no.",
+  "post.w13": "It is the friend’s message, true or not.",
+  "post.w14": "It is true and belongs to Paul alone.",
+  "post.w15": "The stranger could not say yes or no.",
+  "post.w16": "The drawing has an author, and she has not agreed.",
+  "post.w17": "It is not his key.",
+  "post.w18": "Famous people have a home of their own too.",
+  "post.w19": "They show him, and he may say no. His wish counts.",
+  "post.w20": "Where a child is, is nobody’s joke. It can be dangerous as well.",
+  "post.w21": "It lay open and is still not his.",
+  "post.w22": "Lovely and true, and it was the sister’s news.",
+  "post.w23": "An opinion with a reason, about a work.",
+  "post.w24": "He asked, and he acted on the answer.",
+  "post.w25": "She mends it where the mistake was.",
+  "post.w26": "Permission and name are both there.",
+  "post.w27": "She does not spread it as a fact. She asks.",
+  "post.w28": "He acts and does not leave the other one alone.",
+  "post.w29": "Nobody is misled.",
+  "post.w30": "Leaving something out can be the right deed.",
+  "post.w31": "Hers, true, and nobody is hurt.",
+  "post.w32": "It is about public work, and the proof is there.",
+  "post.w33": "Nobody owes a stranger an answer online.",
+  "post.u": "Is it true? It is false, or spread without proof.",
+  "post.s": "Is it theirs to share? It belongs to somebody else.",
+  "post.o": "Nothing is wrong with it. It is fair.",
+  "step.i1": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i1.why": "The blackmailer is to blame, not Leo. Paying rarely stops it. Tell an adult now. In the US: report.cybertip.org or 1-800-843-5678, day and night.",
+  "step.i2": "What does Mo do? Tap one. Then tap the check mark.",
+  "step.i2.why": "Passing it on harms her again and is against the law. Ana needs people who help. takeitdown.ncmec.org helps to get such pictures removed for free.",
+  "step.i3": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i3.why": "Deleting does not reach each copy, and it still helps. The apology has to reach Eva.",
+  "step.i4": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i4.why": "Somebody who asks you to keep a secret from your parents is not safe. Tell an adult right away, then report the account and block it.",
+  "step.i5": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i5.why": "A life counts more than a secret. In the US call or text 988, day or night, and 911 if there is danger now.",
+  "step.i6": "What could she do first? Tap one. Then tap the check mark.",
+  "step.i6.why": "Ben learns that he is not alone, and somebody can stop it.",
+  "step.i7": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i7.why": "With health one asks those who know. Nobody eats a mushroom because of a post. In case of poisoning in the US, call 1-800-222-1222 at once.",
+  "step.i8": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i8.why": "First the proof, then the report. If somebody has to write to him, an adult does it.",
+  "step.i9": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i9.why": "Close the door first, then explain. An adult can help with it.",
+  "step.i10": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i10.why": "Whoever read the false one should be able to read the true one.",
+  "step.i11": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i11.why": "The brother has done nothing wrong. Keep the messages; they are proof.",
+  "step.i12": "What can Lou suggest? Tap one. Then tap the check mark.",
+  "step.i12.why": "With sixty watching nobody can give in.",
+  "step.i13": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i13.why": "It is not her fault, and it has to stop. A teacher, a parent, a counselor: if the first does not help, the next.",
+  "step.i14": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i14.why": "A game needs none of that. His friend’s data are not his to give.",
+  "step.i15": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i15.why": "Her friends then know which one is real. Keep a screenshot.",
+  "step.i16": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i16.why": "It is her blog and her sister’s illness.",
+  "step.i17": "What is that? Tap one. Then tap the check mark.",
+  "step.i17.why": "Gifts and flattery from a stranger who knows her age are often a beginning. She has done nothing wrong, and she can tell an adult right away.",
+  "step.i18": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i18.why": "He is not to blame, and he can get help early: takeitdown.ncmec.org, free and without a name.",
+  "step.i19": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i19.why": "“If it is true” spreads it all the same. Pictures can be faked.",
+  "step.i20": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i20.why": "The code is the key. No real service asks for it.",
+  "step.i21": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i21.why": "Saying no keeps her out of it. Telling somebody helps those who are on the page.",
+  "step.i22": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i22.why": "It has to stop, and it is not his fault. Writing to the father could put him in danger. In the US, call Childhelp, 1-800-422-4453, day or night, or text GO to that number. Call 911 if there is danger now.",
+  "step.i23": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i23.why": "Using a source is fine if one names it.",
+  "step.i24": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i24.why": "It is criticism of the work, with a reason, and friendly.",
+  "step.i25": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i25.why": "It is a fraud. If the number has already been sent: tell an adult and the bank at once.",
+  "step.i26": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i26.why": "Help comes first. Keep well away from the fight while you call. The film may be proof for the police; it does not belong online.",
+  "step.i27": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i27.why": "“From nine I am asleep” is a clear sentence. Real friends can wait.",
+  "step.i28": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i28.why": "The one who decides is the best source.",
+  "step.i29": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i29.why": "Somebody will read it and think of their own body.",
+  "step.i30": "What can Lea do? Tap one. Then tap the check mark.",
+  "step.i30.why": "It should not be left to Omar to speak up on his own."
+ },
+ "tasks": [
+  {
+   "id": "what-is-wrong-with-it",
+   "can": "wrong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "post",
+    "groups": {
+     "u": "Is it true? It is false, or spread without proof",
+     "s": "Is it theirs to share? It belongs to somebody else",
+     "o": "Nothing is wrong with it. It is fair"
+    },
+    "items": [
+     {
+      "t": "“They are going to cancel the summer vacation!” Tim passes it on. A cousin’s friend told him.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A picture of a shark in a flooded street. Ana shares it with “Today in our town!” It is from a movie.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Jo gives the new cafe one star, “disgusting.” Jo has never been there.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A quiz video says that people use only a tenth of their brain. Leo reposts it as a fact.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Mia writes a hotel review with her aunt’s text. The aunt owns the hotel, and Mia does not say so.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A graph without numbers or a source: “Our drink makes you 300 percent more awake.” Ben sends it to the class.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Doctors keep this from you,” says a post on a miracle cure. Eva forwards it to be on the safe side.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Raj has a computer make a photo of the principal asleep at his desk. He posts it with “Seen today.”",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Lin gives a poll with her four friends as “what teenagers in our city think.”",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "An old news story about a storm. Omar shares it, and everyone takes it for today.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“I saw with my own eyes how he cheated,” writes Sam. He was at home sick that day.",
+      "g": "u",
+      "e": {
+       "s": "post-as-s",
+       "o": "post-as-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Kim posts a class photo. One boy had asked not to be in any pictures online.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Theo reads aloud, live, a message that a friend sent him in confidence.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Ina tells the group why Paul was in the hospital. She knows it from her mother, who works there.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Lou films a stranger who has fallen asleep on the bus, and uploads it.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Noa puts a drawing by a girl from an art forum on her page and cuts off the name.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Al lends his friend’s password to a third person, “just for one game.”",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Rosa posts the address of a singer whom she has seen carry groceries home.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A mother has put baby photos online. Her son Eli, 13, asks her to take them down. She laughs.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Finn shares the location of his little brother with his players, so that they can all laugh at where he is.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Dan sends around the list with everybody’s grades. Someone had left it on the screen.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Edda announces the news of her sister’s baby before the sister has told anyone.",
+      "g": "s",
+      "e": {
+       "u": "post-as-u",
+       "o": "post-as-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Pia writes, “The second half of the movie bored me,” and says why.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Mo asks each one in the photo before he posts it. Two say no, and he cuts them out.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Nora corrects her own post: “I was wrong. The bus does run on Sunday. Here is the schedule.”",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Jun uses a song by a band that allows it, and writes the name of the band below.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“I do not know if this is true. Does anyone have a source?” Tess writes under a rumor.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Kofi reports an account that sends insults to a classmate, and writes to the classmate, “I have seen it. Are you all right?”",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Ada makes a drawing with a computer program and writes below it, “made with a program.”",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Max does not post anything about the party. Someone had asked for that.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Lea shares her own recipe, with a photo of her own cake, slightly burned.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The student paper writes that the mayor broke his promise, and prints the promise and the vote.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Ruth turns down a request from a stranger and blocks him. She gives no reason.",
+      "g": "o",
+      "e": {
+       "u": "post-as-u",
+       "s": "post-as-s"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-next-step",
+   "can": "next_",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Someone writes to Leo, 13: “Pay $200, or I will send your picture to all your friends.”",
+      "a": "Pay nothing, keep the messages, tell an adult",
+      "no": {
+       "Pay at once, so that it is over and his friends never hear of it": "step-worse",
+       "Delete it all and keep it to himself": "step-alone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A picture of Ana without clothes is going around. A boy sends it to Mo.",
+      "a": "He passes it on to nobody, and tells an adult",
+      "no": {
+       "He sends it to Ana and her friends, so that they know": "step-worse",
+       "He deletes it and tells nobody at all": "step-alone"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Noor has posted something mean about Eva. An hour later she is sorry.",
+      "a": "Delete it, and say to Eva that it was wrong",
+      "no": {
+       "Post a longer text on why she had been right about Eva": "step-worse",
+       "Hope that Eva has not seen it": "step-alone"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An online friend whom Tim has never seen wants to meet him alone in the park. “Do not tell your parents.”",
+      "a": "He does not go, and shows it to an adult",
+      "no": {
+       "He goes, but takes his phone and an old friend with him": "step-worse",
+       "He just stops replying and forgets it": "step-alone"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A classmate writes at night, “Soon I will not be here any more. Do not tell anyone.”",
+      "a": "Get an adult now, even if it is night already",
+      "no": {
+       "Post it in the class chat and ask for advice": "step-worse",
+       "Keep the promise and wait for the morning": "step-alone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the class chat twelve people laugh at a photo of Ben. Kim does not laugh.",
+      "a": "Write to Ben and tell a teacher",
+      "no": {
+       "Put up a photo of the worst of the twelve": "step-worse",
+       "Leave the chat without a word": "step-alone"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A post says that a certain mushroom cures the flu. Al’s grandmother wants to try it.",
+      "a": "Ask a doctor or a pharmacist first",
+      "no": {
+       "Share the post and ask if it works": "step-worse",
+       "Say nothing, as she is grown up": "step-alone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rosa finds her own drawing on a stranger’s page, under his name.",
+      "a": "Save the proof, then report it to the site",
+      "no": {
+       "Call him a thief on all of her pages": "step-worse",
+       "Never again show one of her drawings to anyone": "step-alone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sam has lent a friend his password. Now somebody is writing insults from his account.",
+      "a": "Change the password and tell people",
+      "no": {
+       "Insult the friend from another account": "step-worse",
+       "Wait till the insults stop": "step-alone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Mia shared a rumor about a teacher. It turns out to be false.",
+      "a": "Correct it where she had shared it",
+      "no": {
+       "Share a second rumor to distract": "step-worse",
+       "Take it down quietly and tell no one": "step-alone"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Finn sees that his brother, 9, is chatting with a stranger who asks for photos.",
+      "a": "Go and fetch a parent without blaming him",
+      "no": {
+       "Write threats to the stranger himself": "step-worse",
+       "Tell the brother to handle it on his own": "step-alone"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two friends quarrel in a chat with sixty people.",
+      "a": "that they talk it over in private",
+      "no": {
+       "that all sixty vote on who is right": "step-worse",
+       "that they work it out some time or other": "step-alone"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Edda has been getting forty messages a day from a girl who calls her ugly.",
+      "a": "Keep them, block, and tell somebody",
+      "no": {
+       "Send forty back to the girl each day": "step-worse",
+       "Read them all and say nothing": "step-alone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A website asks Jun, 13, for his full name, address and birthday so that he can play.",
+      "a": "Close the page, or ask a grown-up before typing anything",
+      "no": {
+       "Give his friend’s address in place of his own": "step-worse",
+       "Fill it in, for everybody does so": "step-alone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone has made a false account with Pia’s name and photo.",
+      "a": "Report it to the site and tell others",
+      "no": {
+       "Open a false account of the other person": "step-worse",
+       "Give up her own account and stay offline": "step-alone"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ada wants to write about her sister’s illness in her blog.",
+      "a": "Ask her sister first, and accept it if she says no",
+      "no": {
+       "Write it with a different name but the same photo": "step-worse",
+       "Decide it all by herself, as it is her own blog": "step-alone"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“You are thirteen? I would have thought sixteen,” writes a man in a game, and he sends gifts.",
+      "a": "a warning sign; tell an adult about it",
+      "no": {
+       "a compliment that needs an answer": "step-worse",
+       "something she must sort out by herself": "step-alone"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Theo has sent a picture of himself and now regrets it. Nobody has threatened him so far.",
+      "a": "Ask for it to be deleted, and tell an adult",
+      "no": {
+       "Send another one, so that the first is forgotten": "step-worse",
+       "Think of it at night and tell nobody": "step-alone"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A photo shows a politician who is said to have hit a child. Lin cannot find it on any news page.",
+      "a": "Look for the source before anything else",
+      "no": {
+       "Share it with “Terrible, if it is true!”": "step-worse",
+       "Believe it and say nothing about it": "step-alone"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Eli’s game account is worth much. A stranger offers “help” if he tells him the code from his phone.",
+      "a": "He gives the code to no one, whatever is offered",
+      "no": {
+       "He gives half of the code to test him": "step-worse",
+       "He gives it, and hopes for the best": "step-alone"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A class wants to make a page with “The ugliest teachers.” Ruth is asked for a photo.",
+      "a": "Say no, and tell someone of the plan",
+      "no": {
+       "Send one, but of a teacher who is nice": "step-worse",
+       "Say no, and leave it at that": "step-alone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Max’s friend writes that his father hits him. “Do not tell anybody.”",
+      "a": "Believe him, and get a grown-up to help",
+      "no": {
+       "Write to the father that he should stop": "step-worse",
+       "Keep the secret, as he has asked for it": "step-alone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Dan has copied half of his talk from a website. The talk is tomorrow.",
+      "a": "Name the website in the talk as the source",
+      "no": {
+       "Copy the other half from another site": "step-worse",
+       "Say nothing and hope that nobody checks": "step-alone"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Tess reads a comment below her video: “The sound is too low, but the idea is great.”",
+      "a": "Thank them and turn it up next time",
+      "no": {
+       "Make fun of the comment in a new video": "step-worse",
+       "Take down the video and film no more": "step-alone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ina sees an ad: “Earn $500 a week from home, for ages 12 and up! Send us your bank card number.”",
+      "a": "Send nothing and tell an adult",
+      "no": {
+       "Send it to three friends to try it out": "step-worse",
+       "Send only the number of an old card": "step-alone"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On the bus Kofi films a fight. Somebody is on the ground and is bleeding.",
+      "a": "Call for help or 911 at once",
+      "no": {
+       "Upload it, so that the whole world sees what happened": "step-worse",
+       "Put the phone away and get off the bus": "step-alone"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Nora’s friends want her to be reachable at all times. She sleeps badly.",
+      "a": "Tell them clearly at what time she goes offline",
+      "no": {
+       "Answer even faster, so they are content": "step-worse",
+       "Put up with it and say nothing to them": "step-alone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A false message says that school is closed tomorrow. Jo’s little brother is glad.",
+      "a": "Look at what the school’s own page says about it",
+      "no": {
+       "Pass it on, so that all of them may sleep in": "step-worse",
+       "Stay at home and see what happens": "step-alone"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Raj finds a bad photo of a famous singer. “She will never see it,” he thinks, and he wants to write something nasty.",
+      "a": "Leave it, for others will read it",
+      "no": {
+       "Write it, but without his name": "step-worse",
+       "Write it to her alone, in private": "step-alone"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A friend has shared a joke about people of a certain faith. Omar, who shares that faith, is in the group.",
+      "a": "say it is not all right, and write to Omar",
+      "no": {
+       "answer with an even better joke on another faith": "step-worse",
+       "wait and see if Omar himself complains about it": "step-alone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-two-good-things-collide",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Ina has seen on a friend’s page that he is writing about wanting to die. He has asked all readers to keep it to themselves.",
+      "a": "he trusts his readers",
+      "b": "his life is in danger",
+      "k": "his life comes first: tell a grown-up now; in the US call or text 988, day or night, and 911 if there is danger now; one can be honest with him: “I am getting help because you matter to me”"
+     },
+     {
+      "c": "The student paper has found out that the cafeteria served spoiled food. The cook, who is kind to all, may lose his job.",
+      "a": "readers have a right to know what they eat",
+      "b": "one person could be hurt",
+      "k": "report the matter, not the person: what was served, when, what proof there is; ask the cook for his side; the school needs to know at once"
+     },
+     {
+      "c": "Mo has a video in which a guard is rude to a homeless man. Mo wants to show it to everybody.",
+      "a": "wrong should be seen",
+      "b": "the man has not agreed to be shown",
+      "k": "ask the man; without his yes make his face and voice unrecognizable, or give the video to someone who can deal with a complaint"
+     },
+     {
+      "c": "A friend’s blog has a mistake in it, on medicine. She is proud of it and has a thousand readers.",
+      "a": "she would be ashamed in front of all",
+      "b": "somebody could follow the wrong advice",
+      "k": "write to her in private first, with a source, and today; if she leaves it, answer in public, friendly and with the source"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a case: {c} | on the one side: {a} | on the other: {b}",
+   "ask": "whom does it touch? list all of them, also those who say nothing | what is the best that could happen if one acts, and the worst? | what is the best and the worst if one does nothing? | is there a third way that does justice to both sides? | write what you would do, and the first sentence you would say | compare: {k}",
+   "watch": [
+    {
+     "see": "you took one side and did not look at the other",
+     "means": "then it seems easy",
+     "next": "write the best sentence for the other side"
+    },
+    {
+     "see": "your way differs from the comparison, and you can give reasons",
+     "means": "in some of these cases there are several good ways",
+     "next": "check one thing: is anybody in danger? then help comes first"
+    },
+    {
+     "see": "you were in such a case yourself",
+     "means": "then it is not an exercise",
+     "next": "you need not write about it; talk to a grown-up you trust"
+    },
+    {
+     "see": "somebody hurts, threatens or touches you, or you are afraid at home",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one right away; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  },
+  {
+   "id": "a-code-of-six-lines",
+   "can": "code",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a class chat with twenty-six members",
+      "t": "at eleven at night somebody posts a photo of a sleeping classmate"
+     },
+     {
+      "g": "a family group with grandparents and cousins",
+      "t": "an uncle shares a cure from the internet"
+     },
+     {
+      "g": "a team that films its games",
+      "t": "a player from the other team does not want to be seen"
+     },
+     {
+      "g": "a game group with people whom nobody knows",
+      "t": "somebody asks a twelve-year-old for his address"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write a code for: {g}",
+   "ask": "write six lines; each says what one does, not only what is forbidden | one line on photos, one on rumors, one on quarrels, one on night time | one line on what happens after a mistake: how is it mended? | one line on real danger: whom do we tell, and who does it? | test it with a case: {t} | mend the line that did not help",
+   "watch": [
+    {
+     "see": "all six begin with “Never”",
+     "means": "then nobody knows what to do instead",
+     "next": "turn two of them round: “Ask before ...”"
+    },
+    {
+     "see": "there is no line for mistakes",
+     "means": "people will make some",
+     "next": "write how one can put things right without being laughed at"
+    },
+    {
+     "see": "your line for danger says “Tell a grown-up”",
+     "means": "that is good",
+     "next": "add: and if the first does not help, the next"
+    },
+    {
+     "see": "somebody hurts, threatens or touches you, or you are afraid at home",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one right away; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ]
+}

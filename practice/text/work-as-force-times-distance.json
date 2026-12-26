@@ -1,0 +1,283 @@
+{
+ "title": "Force along a way",
+ "intro": "You are learning what work means in physics. You calculate it and decide who gives energy to what.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers and the sign in sight.",
+   "next": "Say the whole line aloud, with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "one-group-off": {
+   "means": "Your answer is one group too many or too few.",
+   "next": "Put it back into the line and check."
+  },
+  "multiplies-one-part-only": {
+   "means": "You may have multiplied only one part of the number.",
+   "next": "Take the tens and the ones both."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Distance = work ÷ force."
+  },
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "leaves-out-one-force": {
+   "means": "You may have counted one force only.",
+   "next": "List every force before you add."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given one force’s work, not what is left.",
+   "next": "Take friction’s share from your work."
+  },
+  "ignores-the-direction-of-force": {
+   "means": "You may have multiplied a force by a way square to it.",
+   "next": "Only a way along the force counts."
+  },
+  "ignores-the-direction": {
+   "means": "You may have left the minus out.",
+   "next": "Friction points against the way, so its work is below zero."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "wk-as-p": {
+   "means": "Effort or a strong force can suggest work.",
+   "next": "Ask whether the thing moves, and along the force."
+  },
+  "wk-as-z": {
+   "means": "The force may seem gentle, or the thing seems to rest.",
+   "next": "Ask whether there is any way along the force."
+  },
+  "wk-as-n": {
+   "means": "A force that hinders can suggest energy taken.",
+   "next": "Ask whether the thing really moves against the force."
+  }
+ },
+ "tasks": {
+  "force-times-way": {
+   "title": "Force times way",
+   "about": "The first number is the distance in meters. The second is the force in newtons. The last is the work in joules. Type the number that fills the gap."
+  },
+  "joules-of-work": {
+   "title": "Joules of work",
+   "about": "This checks that you can work out work, force or distance, also when work is zero or below."
+  },
+  "work-or-no-work": {
+   "title": "Work or no work?",
+   "about": "This checks that you can tell work above zero, zero work and work below zero."
+  },
+  "five-moves-with-a-book": {
+   "title": "Five moves with a book",
+   "materials": "a light book, weighed or taken as 0.6 kg; a ruler; paper and pencil",
+   "setup": "Clear some space.\nThe move: {m}.",
+   "say": "1. Do the move.\n2. Draw the book as a dot, with an arrow for your force and a second arrow for the way.\n3. Are they the same way, square or opposite?\n4. Work out the joules that your force gives the book. Use g = 10 N/kg.\n5. Compare: {e}\n6. Why does your body feel something else than the rule says?",
+   "watch": [
+    {
+     "see": "If you count your tiredness as work on the book:",
+     "means": "The energy went into your muscles and became heat there.",
+     "next": "Ask whether the book has more energy than before."
+    },
+    {
+     "see": "If you multiply force and way although they are square:",
+     "means": "Only the way along the force counts.",
+     "next": "Check whether the two arrows share a direction."
+    },
+    {
+     "see": "If you name the force, the way and the thing:",
+     "means": "That settles every case.",
+     "next": "Find a move in which two forces do opposite work."
+    }
+   ],
+   "safety": "Use a light book and hold it low. Nobody climbs.",
+   "values": {
+    "hold it still at the height of your chest while you count to twenty": "hold it still at the height of your chest while you count to twenty",
+    "lift it slowly from the table to a shelf or up by 50 cm": "lift it slowly from the table up by 50 cm",
+    "carry it at the same height across the room": "carry it at the same height across the room",
+    "slide it 1 m over the table and stop": "slide it 1 m over the table and stop",
+    "let it down slowly by 50 cm in your hands": "let it down slowly by 50 cm in your hands",
+    "0 J on the book: no way; your muscles still use energy, so you get tired": "0 J on the book, since there is no way. Your muscles still use energy, so you get tired.",
+    "weight × height: a 0.6 kg book, 6 N × 0.5 m = 3 J": "Weight × height: for a 0.6 kg book, 6 N × 0.5 m = 3 J.",
+    "0 J by the upward push: it is square to the way": "0 J from the upward push, since it is square to the way.",
+    "your push gives energy, friction takes the same amount: the book ends as it began, table and book a little warmer": "Your push gives energy and friction takes the same amount. The book ends as it began, a little warmer, like the table.",
+    "your push is up, the way is down: −3 J for a 6 N book; gravity gives 3 J": "Your push is up and the way is down: −3 J for a 6 N book. Gravity gives 3 J."
+   }
+  },
+  "mend-the-work-claim": {
+   "title": "Mend the work claim",
+   "materials": "paper and pencil; g = 10 N/kg",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Who gave energy, and who got it?",
+   "watch": [
+    {
+     "see": "If you argue with tiredness:",
+     "means": "The body has its own losses.",
+     "next": "Ask for the energy of the thing before and after."
+    },
+    {
+     "see": "If you forget which force is meant:",
+     "means": "Each force has its own work.",
+     "next": "Name the force first."
+    },
+    {
+     "see": "If your numbers settle it:",
+     "means": "You use the rule as a test.",
+     "next": "Make up a case with a small force and a lot of work."
+    }
+   ],
+   "values": {
+    "0 J: the crate did not move; the body used energy to keep the muscles tight": "0 J, since the crate did not move. Your body used energy to keep the muscles tight.",
+    "without friction it is the same work: 200 N × 2 m = 400 J straight up, 100 N × 4 m = 400 J along the ramp; only the push gets smaller": "Without friction it is the same work. Straight up: 200 N × 2 m = 400 J. Along the ramp: 100 N × 4 m = 400 J. Only the push gets smaller.",
+    "it does negative work: 10 N against 5 m of way takes 50 J, which become heat": "Friction does negative work. 10 N against 5 m of way takes 50 J, which become heat.",
+    "50 × 2 = 100 J, 20 × 6 = 120 J": "50 × 2 = 100 J, but 20 × 6 = 120 J.",
+    "the force points up and the way goes along: 0 J from the upward push; lifting it 1 m at the start took 100 × 1 = 100 J": "The force points up and the way goes along, so the upward push does 0 J. Lifting it 1 m at the start took 100 × 1 = 100 J.",
+    "I held the crate for an hour, so I did a lot of work on it.": "I held the crate for an hour, so I did a lot of work on it.",
+    "A ramp saves work.": "A ramp saves work.",
+    "Friction does no work, since it moves nothing.": "Friction does no work, since it moves nothing.",
+    "A force of 50 N over 2 m does more work than 20 N over 6 m, since it is stronger.": "A force of 50 N over 2 m does more work than 20 N over 6 m. It is stronger.",
+    "I carried a 10 kg pack 100 m along a level road: 100 N × 100 m = 10,000 J on the pack.": "I carried a 10 kg pack 100 m along a level road. That is 100 N × 100 m = 10,000 J on the pack."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much work do you do? Tap one. Then tap the check mark.",
+  "num.i1.why": "Work = force × distance: 40 × 3 = 120 J.",
+  "num.i2": "How much work do you do? Tap one. Then tap the check mark.",
+  "num.i2.why": "Work = force × distance: 25 × 8 = 200 J.",
+  "num.i3": "How much work do you do? Tap one. Then tap the check mark.",
+  "num.i3.why": "Work = force × distance: 60 × 0.5 = 30 J.",
+  "num.i4": "How much work do you do? Tap one. Then tap the check mark.",
+  "num.i4.why": "Work = force × distance: 15 × 12 = 180 J.",
+  "num.i5": "How much work does it do on the load? Tap one. Then tap the check mark.",
+  "num.i5.why": "The force is the weight: 20 × 10 = 200; work: 200 × 4 = 800 J.",
+  "num.i6": "How much work does it do on the load? Tap one. Then tap the check mark.",
+  "num.i6.why": "The force is the weight: 50 × 10 = 500; work: 500 × 3 = 1,500 J.",
+  "num.i7": "How much work does it do on the load? Tap one. Then tap the check mark.",
+  "num.i7.why": "The force is the weight: 8 × 10 = 80; work: 80 × 2.5 = 200 J.",
+  "num.i8": "How much work does it do on the load? Tap one. Then tap the check mark.",
+  "num.i8.why": "The force is the weight: 300 × 10 = 3,000; work: 3,000 × 6 = 18,000 J.",
+  "num.i9": "How large was the pull? Tap one. Then tap the check mark.",
+  "num.i9.why": "Force = work ÷ distance: 240 ÷ 8 = 30 N.",
+  "num.i10": "How large was the pull? Tap one. Then tap the check mark.",
+  "num.i10.why": "Force = work ÷ distance: 90 ÷ 6 = 15 N.",
+  "num.i11": "How large was the pull? Tap one. Then tap the check mark.",
+  "num.i11.why": "Force = work ÷ distance: 500 ÷ 20 = 25 N.",
+  "num.i12": "How large was the pull? Tap one. Then tap the check mark.",
+  "num.i12.why": "Force = work ÷ distance: 75 ÷ 5 = 15 N.",
+  "num.i13": "How far does the cart go? Tap one. Then tap the check mark.",
+  "num.i13.why": "Distance = work ÷ force: 120 ÷ 15 = 8 m.",
+  "num.i14": "How far does the cart go? Tap one. Then tap the check mark.",
+  "num.i14.why": "Distance = work ÷ force: 200 ÷ 50 = 4 m.",
+  "num.i15": "How far does the cart go? Tap one. Then tap the check mark.",
+  "num.i15.why": "Distance = work ÷ force: 45 ÷ 30 = 1.5 m.",
+  "num.i16": "How far does the cart go? Tap one. Then tap the check mark.",
+  "num.i16.why": "Distance = work ÷ force: 360 ÷ 40 = 9 m.",
+  "num.i17": "How much energy of motion does the box gain? Tap one. Then tap the check mark.",
+  "num.i17.why": "You: 50 × 4 = 200; friction takes 30 × 4 = 120; left: 200 − 120 = 80 J.",
+  "num.i18": "How much energy of motion does the box gain? Tap one. Then tap the check mark.",
+  "num.i18.why": "You: 80 × 2 = 160; friction takes 65 × 2 = 130; left: 160 − 130 = 30 J.",
+  "num.i19": "How much energy of motion does the box gain? Tap one. Then tap the check mark.",
+  "num.i19.why": "You: 45 × 10 = 450; friction takes 20 × 10 = 200; left: 450 − 200 = 250 J.",
+  "num.i20": "How much energy of motion does the box gain? Tap one. Then tap the check mark.",
+  "num.i20.why": "You: 30 × 5 = 150; friction takes 24 × 5 = 120; left: 150 − 120 = 30 J.",
+  "num.i21": "How much work does the upward push of the hand do on the tray? Tap one. Then tap the check mark.",
+  "num.i21.why": "The hand pushes up, the way goes sideways: the upward push does no work on the tray, 0 J.",
+  "num.i22": "How much work does the upward push of the hand do on the tray? Tap one. Then tap the check mark.",
+  "num.i22.why": "The hand pushes up, the way goes sideways: the upward push does no work on the tray, 0 J.",
+  "num.i23": "How much work does friction do on the box? Tap one. Then tap the check mark.",
+  "num.i23.why": "Force and way are opposite, so the work is below zero: −20 × 3 = −60 J.",
+  "num.i24": "How much work does friction do on the box? Tap one. Then tap the check mark.",
+  "num.i24.why": "Force and way are opposite, so the work is below zero: −8 × 5 = −40 J.",
+  "num.i25": "How much work does friction do on the box? Tap one. Then tap the check mark.",
+  "num.i25.why": "Force and way are opposite, so the work is below zero: −15 × 10 = −150 J.",
+  "num.i26": "How much work does friction do on the box? Tap one. Then tap the check mark.",
+  "num.i26.why": "Force and way are opposite, so the work is below zero: −6 × 4 = −24 J.",
+  "num.i27": "Over how many meters must you push now? Tap one. Then tap the check mark.",
+  "num.i27.why": "Work stays: 200 × 2 = 400; with 50 N: 400 ÷ 50 = 8 m.",
+  "num.i28": "Over how many meters must you push now? Tap one. Then tap the check mark.",
+  "num.i28.why": "Work stays: 120 × 3 = 360; with 60 N: 360 ÷ 60 = 6 m.",
+  "num.i29": "Over how many meters must you push now? Tap one. Then tap the check mark.",
+  "num.i29.why": "Work stays: 300 × 1 = 300; with 60 N: 300 ÷ 60 = 5 m.",
+  "num.i30": "Over how many meters must you push now? Tap one. Then tap the check mark.",
+  "num.i30.why": "Work stays: 90 × 4 = 360; with 30 N: 360 ÷ 30 = 12 m.",
+  "wk.p": "Every item has its own reason.",
+  "wk.r1": "Force and way point the same way.",
+  "wk.r2": "The push is up and the box goes up.",
+  "wk.r3": "Gravity pulls down and the apple goes down.",
+  "wk.r4": "The ball moves the way it is pushed.",
+  "wk.r5": "The door moves along the push.",
+  "wk.r6": "The pull and the way both point up.",
+  "wk.r7": "The boat goes with the wind.",
+  "wk.r8": "The spring pushes along the way of the toy.",
+  "wk.r9": "The cart is slow, but it moves along the push.",
+  "wk.r10": "Gravity pulls down and the water gets lower.",
+  "wk.z": "Every item has its own reason.",
+  "wk.r11": "There is a force but no way.",
+  "wk.r12": "It tires your muscles, but the box gets no energy.",
+  "wk.r13": "The force points up and the way goes sideways.",
+  "wk.r14": "The floor pushes square to the way.",
+  "wk.r15": "Gravity pulls down and the ball goes sideways.",
+  "wk.r16": "The lamp does not move.",
+  "wk.r17": "The push lasts all year, but the way is zero.",
+  "wk.r18": "The pull is always square to the way.",
+  "wk.r19": "However hard the pull, there is no way.",
+  "wk.r20": "The pull is square to the way at every point.",
+  "wk.n": "Every item has its own reason.",
+  "wk.r21": "Friction points against the way.",
+  "wk.r22": "The brakes hold back while the bicycle moves on.",
+  "wk.r23": "Gravity pulls down while the ball goes up.",
+  "wk.r24": "The drag is always against the motion.",
+  "wk.r25": "You push up while the bag goes down.",
+  "wk.r26": "The water holds the boat back.",
+  "wk.r27": "The net pushes back while it gives way.",
+  "wk.r28": "The snow slows the sled.",
+  "wk.r29": "The pull is up and the way is down.",
+  "wk.r30": "You push against the drawer’s way.",
+  "wk": "What work does the force named first do on the thing? Tap one. Then tap the check mark."
+ }
+}

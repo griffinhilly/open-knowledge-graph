@@ -1,0 +1,893 @@
+{
+ "topic": "gothic-architecture-and-aesthetics",
+ "learner": "self",
+ "understand": {
+  "path": "the way of the load: roof and vault, ribs, piers and flying buttresses, ground; the wall between them carries little, so it can be glass",
+  "arch": "a pointed arch pushes less to the side than a round one of the same width, and one can make wide and narrow bays equally high",
+  "old": "pointed arches and rib vaults are older than Gothic (Durham, begun 1093); new is that all work together, first at Saint-Denis near Paris, choir 1140 to 1144, under Abbot Suger",
+  "spread": "Notre-Dame de Paris, begun 1163; Chartres, rebuilt after the fire of 1194; Reims, begun 1211; Amiens, begun 1220, vault about 42 m",
+  "limit": "Beauvais: vault about 48 m; part of it fell in 1284; its tower of 153 m fell in 1573",
+  "light": "Suger wrote of light as a way toward God; structure and meaning went together, neither was a mere cover for the other",
+  "name": "“Gothic” was a word of scorn from Italians of the Renaissance; the Goths did not build it; then it was called French work",
+  "later": "Notre-Dame burned on April 15, 2019 and reopened in December 2024"
+ },
+ "can": {
+  "load": {
+   "claim": "produce",
+   "does": "follows the load and works with heights, widths and dates"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "tells Romanesque and Gothic apart by what they do, and finds what no building could prove"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "feels thrust with the body or with books and links it to the building"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about Gothic churches"
+  }
+ },
+ "errors": {
+  "takes-the-wall-for-the-carrier": {
+   "looks": "lets the wall carry the vault",
+   "suggests": "in Gothic the piers and buttresses do it",
+   "next": "what would fall if the glass were taken out?"
+  },
+  "turns-push-round": {
+   "looks": "sends the push inward or upward",
+   "suggests": "a vault pushes out and down",
+   "next": "which way do your feet slide when you lean on a wall?"
+  },
+  "mixes-the-dates": {
+   "looks": "puts the buildings in the wrong order",
+   "suggests": "write the years on a line",
+   "next": "which number is smaller?"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off in the reckoning",
+   "suggests": "write it down in one line",
+   "next": "is it a difference or a share?"
+  },
+  "mixes-the-parts": {
+   "looks": "takes one part for another",
+   "suggests": "name what each part does",
+   "next": "ribs, pier, buttress: which one stands outside?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “Romanesque, before about 1150”, wrongly",
+   "suggests": "here the load has left the wall, or it is no matter of style",
+   "next": "is the wall doing the work?"
+  },
+  "tell-as-g": {
+   "looks": "puts it under “Gothic, from about 1140 on”, wrongly",
+   "suggests": "here the wall carries, or both ages know it",
+   "next": "what stands between the windows?"
+  },
+  "tell-as-b": {
+   "looks": "puts it under “both, it does not decide”, wrongly",
+   "suggests": "this does set the two apart",
+   "next": "would it surprise you in the other age?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "follow-the-load",
+   "can": "load",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The vault presses on the ribs.",
+      "a": "to the piers",
+      "no": {
+       "into the window glass": "takes-the-wall-for-the-carrier",
+       "up to the spire": "turns-push-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A vault pushes outward against the top of a pier.",
+      "a": "the flying buttress",
+      "no": {
+       "the stained glass": "takes-the-wall-for-the-carrier",
+       "the rib": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A flying buttress takes up the push.",
+      "a": "to a heavy pier outside, and down",
+      "no": {
+       "back up into the roof of the nave": "turns-push-round",
+       "into the glass": "takes-the-wall-for-the-carrier"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Workers take the glass out of a Gothic window for cleaning.",
+      "a": "nothing; it rests on piers",
+      "no": {
+       "it sinks, for the glass helped to carry it": "takes-the-wall-for-the-carrier",
+       "it rises": "turns-push-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In a church with thick walls somebody breaks a wide hole for a window.",
+      "a": "the wall carries, so it may give way",
+      "no": {
+       "the glass will be too heavy for the roof": "mixes-the-parts",
+       "none": "takes-the-wall-for-the-carrier"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Heavy stone tops stand on the outer piers.",
+      "a": "their weight turns the push downward",
+      "no": {
+       "they are ornament and do nothing else at all": "mixes-the-parts",
+       "they pull the pier up": "turns-push-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two arches, both 8 m wide: one round, one pointed.",
+      "a": "the pointed one",
+      "no": {
+       "the round one": "turns-push-round",
+       "both push alike": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A round arch 10 m wide.",
+      "a": "5 m",
+      "no": {
+       "10 m": "slips-in-reckoning",
+       "20 m": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Round arches: one 6 m wide, one 10 m.",
+      "a": "2 m",
+      "no": {
+       "4 m": "slips-in-reckoning",
+       "none": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bays 6 m and 10 m wide shall have equally high arches.",
+      "a": "pointed arches",
+      "no": {
+       "only round arches": "mixes-the-parts",
+       "neither kind": "turns-push-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Amiens: vault 42 m high, nave about 14 m wide.",
+      "a": "3",
+      "no": {
+       "28": "slips-in-reckoning",
+       "0.3": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Beauvais: vault about 48 m. Amiens: 42 m.",
+      "a": "6 m",
+      "no": {
+       "90 m": "slips-in-reckoning",
+       "60 cm": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A story of a house is 3 m high. The vault of Amiens is 42 m.",
+      "a": "14",
+      "no": {
+       "39": "slips-in-reckoning",
+       "126": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Amiens: begun 1220, mostly done by 1288.",
+      "a": "68 years",
+      "no": {
+       "32 years": "slips-in-reckoning",
+       "168 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Chartres burned in 1194. The new church took about 26 years.",
+      "a": "about 1220",
+      "no": {
+       "about 1168": "slips-in-reckoning",
+       "about 1294": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Saint-Denis 1140, Chartres 1194, Amiens 1220.",
+      "a": "Saint-Denis",
+      "no": {
+       "Chartres": "mixes-the-dates",
+       "Amiens": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Notre-Dame de Paris 1163, Reims 1211, Amiens 1220.",
+      "a": "Notre-Dame",
+      "no": {
+       "Reims": "mixes-the-dates",
+       "Amiens": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Durham has rib vaults from 1093 on. Saint-Denis dates from 1140.",
+      "a": "ribs are older than Gothic",
+      "no": {
+       "Saint-Denis has no ribs": "mixes-the-parts",
+       "Durham copied Saint-Denis": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Beauvais: part of the vault fell in 1284. It had stood for 12 years.",
+      "a": "1272",
+      "no": {
+       "1296": "slips-in-reckoning",
+       "1284": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Beauvais: the tower of 1569 was 153 m high and fell in 1573.",
+      "a": "4 years",
+      "no": {
+       "153 years": "slips-in-reckoning",
+       "40 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "After the fall at Beauvais extra piers were set between the old ones.",
+      "a": "shorter spans, less load on each",
+      "no": {
+       "larger windows": "takes-the-wall-for-the-carrier",
+       "more push to the sides": "turns-push-round"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Notre-Dame burned in April 2019 and reopened in December 2024.",
+      "a": "between 5 and 6 years",
+      "no": {
+       "nearly 4 years": "slips-in-reckoning",
+       "just over 6 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Wall A is 3 m thick with small windows. Wall B: thin piers, glass between, arches outside.",
+      "a": "B",
+      "no": {
+       "A": "takes-the-wall-for-the-carrier",
+       "both": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A pier leans outward by a few centimeters over the centuries.",
+      "a": "the push of the vault",
+      "no": {
+       "the pull of the windows": "takes-the-wall-for-the-carrier",
+       "the weight of the floor": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Amiens, 1498: an iron chain was laid around the church, inside the wall.",
+      "a": "piers being pushed outward",
+      "no": {
+       "piers sinking into the soft ground": "turns-push-round",
+       "thieves": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The ribs of a vault are built first, then the thin stone between them.",
+      "a": "less wood and lighter stone",
+      "no": {
+       "a vault that no longer pushes": "turns-push-round",
+       "thicker walls": "takes-the-wall-for-the-carrier"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A window is 12 m high and 4 m wide.",
+      "a": "48",
+      "no": {
+       "16": "slips-in-reckoning",
+       "480": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Somebody from the year 1100 enters a church of 1250.",
+      "a": "the height and the colored light",
+      "no": {
+       "the first pointed arch in the world": "mixes-the-dates",
+       "that it is made of stone": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A church in Italy, 1300, has pointed arches but few flying buttresses.",
+      "a": "Gothic looks different from place to place",
+      "no": {
+       "it is a Roman building": "mixes-the-dates",
+       "it must fall down soon": "turns-push-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A builder wants a higher vault.",
+      "a": "the support against the push",
+      "no": {
+       "only the windows": "takes-the-wall-for-the-carrier",
+       "only the spire": "mixes-the-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "round-or-pointed-age",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "r": "Romanesque, before about 1150",
+     "g": "Gothic, from about 1140 on",
+     "b": "both, it does not decide"
+    },
+    "items": [
+     {
+      "t": "Walls three meters thick, with windows like slits.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Heavy round arches march along the nave.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The vault is a half barrel that lies on the wall along its whole length.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "To get more light, one would have to cut into what holds the roof.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "From outside it looks like a fortress; nothing stands away from the wall.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The nave is dim, and candles are needed at noon.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Where a bay is wider, its arch is higher too.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The builders made it safe by making it thick.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Begun in 1030, finished in 1080.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The corners are short, square towers, and the arch over the door is a half circle.",
+      "g": "r",
+      "e": {
+       "g": "tell-as-g",
+       "b": "tell-as-b"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "More glass than stone between the piers.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Stone arms reach over the side aisle and prop the high wall.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Thin ribs cross overhead and run down the piers to the floor.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The load is led to a few points, and the rest stays open.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Narrow and wide bays end at the same height.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The masons of Beauvais went up to 48 m, and part of it fell.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Abbot Suger praised the light in his new choir.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The rose window fills nearly the whole front above the doors.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Little stone spires weigh down the outer piers.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Italians later named this style after the Goths, to mock it.",
+      "g": "g",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The plan is a cross.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It is built of stone and took decades.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Bells hang in a tower.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Figures of saints stand beside the door.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The altar lies toward the east.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Pilgrims came to see relics here.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "There is a crypt below the choir.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Masons left small marks on their stones.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Monks sang here several times a day.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It was changed again and again over the years.",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "g": "tell-as-g"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "feel-the-push",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "two equal books and a sheet of stiff paper",
+      "o": "bend the paper into an arch between the books and press lightly on top; then take one book away",
+      "b": "the books are the piers with their buttresses; without them the arch slides apart"
+     },
+     {
+      "h": "your own hands",
+      "o": "press the fingertips together, elbows out, and let somebody push down gently on them, or imagine it",
+      "b": "your forearms are the ribs, your elbows feel the push to the side"
+     },
+     {
+      "h": "two strips of stiff paper, equally long, and two books",
+      "o": "bend one strip round and one with a sharp fold on top, set each between the books, press lightly",
+      "b": "the pointed one pushes the books apart less"
+     },
+     {
+      "h": "two playing cards and a rug",
+      "o": "lean the cards against each other on the rug, then on a smooth table",
+      "b": "the rug is the outer pier: it keeps the feet from sliding"
+     },
+     {
+      "h": "a paper ring and a thread",
+      "o": "stand the ring up, press on top and watch it grow wide; then tie the thread across",
+      "b": "the thread is the iron chain that was laid around Amiens in 1498"
+     },
+     {
+      "h": "three equal books and a pencil",
+      "o": "stand one book up and push at its top; then lay a second book flat at its foot, then lean the third against it",
+      "b": "the leaning book is the flying buttress"
+     }
+    ]
+   },
+   "materials": "{h}; paper and pencil",
+   "setup": "do it on the floor or on a low table: {o}",
+   "ask": "say first what will happen | do it, slowly | where does it push, and what holds it? | find the same thing in the church: {b} | draw the church from the side and mark the way of the load with arrows, down to the ground",
+   "watch": [
+    {
+     "see": "the arch slides flat at once",
+     "means": "nothing holds its feet",
+     "next": "move the books closer and try again: that is the lesson"
+    },
+    {
+     "see": "you press too hard",
+     "means": "paper is weak",
+     "next": "one finger is enough"
+    },
+    {
+     "see": "you say that the wall holds it",
+     "means": "there is no wall here at all",
+     "next": "what does hold it?"
+    }
+   ],
+   "safety": "use light books on the floor or a low table; do not climb and do not stack heavy things"
+  },
+  {
+   "id": "mend-the-cathedral-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Pointed arches were invented for the cathedrals.",
+      "e": "they are older; new was how arch, ribs and buttresses work together"
+     },
+     {
+      "x": "The arches outside are only ornament.",
+      "e": "they hold the push of the vault; without them the high wall would lean outward"
+     },
+     {
+      "x": "The Goths built this.",
+      "e": "they lived centuries earlier; the name was a mockery from Italy"
+     },
+     {
+      "x": "The large windows were possible because the glass was so strong.",
+      "e": "glass carries nothing; the load runs beside it"
+     },
+     {
+      "x": "All of it was for faith; nobody reckoned anything.",
+      "e": "Suger wrote of holy light, and the masons tried, measured and learned from collapses"
+     },
+     {
+      "x": "Higher was always better.",
+      "e": "at Beauvais part of the vault fell in 1284, and the tower in 1573"
+     },
+     {
+      "x": "What you see is exactly as it was in 1250.",
+      "e": "nearly all have been repaired; the spire of Notre-Dame in Paris was built new after the fire of 2019"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a guide says to the visitors: “{x}”",
+   "ask": "what is right in it? | which part of the building, or which year, speaks against it? | compare: {e} | write one better sentence for the guide | what could you point to while you say it?",
+   "watch": [
+    {
+     "see": "you have to choose between faith and technology",
+     "means": "people of that time wanted both",
+     "next": "write “and”"
+    },
+    {
+     "see": "you name a building without place or year",
+     "means": "others cannot look it up",
+     "next": "add both"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "where does the load go next?",
+  "num.i1.why": "ribs end on piers",
+  "num.i2": "what holds against it from outside?",
+  "num.i2.why": "it carries the push over the side aisle",
+  "num.i3": "where does it lead it?",
+  "num.i3.why": "from there into the ground",
+  "num.i4": "what happens to the vault?",
+  "num.i4.why": "the window filled a gap",
+  "num.i5": "what is the danger?",
+  "num.i5.why": "here the wall itself holds the vault",
+  "num.i6": "what are they good for?",
+  "num.i6.why": "more weight, steeper way of the load",
+  "num.i7": "which pushes less to the sides?",
+  "num.i7.why": "it is steeper, so more goes down",
+  "num.i8": "how high is it above its springing?",
+  "num.i8.why": "half its width, always",
+  "num.i9": "how much higher is the wide one?",
+  "num.i9.why": "5 m against 3 m; pointed ones can be made equally high",
+  "num.i10": "which kind can do that?",
+  "num.i10.why": "their height does not hang on the width",
+  "num.i11": "how many times as high as wide?",
+  "num.i11.why": "42 ÷ 14",
+  "num.i12": "how much higher is Beauvais?",
+  "num.i12.why": "48 − 42",
+  "num.i13": "how many stories fit below it?",
+  "num.i13.why": "42 ÷ 3",
+  "num.i14": "how long did it take?",
+  "num.i14.why": "1288 − 1220",
+  "num.i15": "when was it mostly done?",
+  "num.i15.why": "1194 + 26",
+  "num.i16": "which one shows the first Gothic choir?",
+  "num.i16.why": "the earliest of the three",
+  "num.i17": "which one was begun first?",
+  "num.i17.why": "1163",
+  "num.i18": "what follows?",
+  "num.i18.why": "new was how the parts work together",
+  "num.i19": "when was it finished?",
+  "num.i19.why": "1284 − 12",
+  "num.i20": "how long did it stand?",
+  "num.i20.why": "1573 − 1569",
+  "num.i21": "what did that change?",
+  "num.i21.why": "twice as many piers share the load",
+  "num.i22": "how long was that?",
+  "num.i22.why": "5 years and 8 months",
+  "num.i23": "which one is Gothic?",
+  "num.i23.why": "the load has left the wall",
+  "num.i24": "which force did that?",
+  "num.i24.why": "vaults push out as well as down",
+  "num.i25": "against what?",
+  "num.i25.why": "like a belt",
+  "num.i26": "what is the gain?",
+  "num.i26.why": "the ribs guide the load",
+  "num.i27": "how many square meters of glass, roughly?",
+  "num.i27.why": "12 × 4",
+  "num.i28": "what surprises them most?",
+  "num.i28.why": "the glass where a wall used to be",
+  "num.i29": "what follows?",
+  "num.i29.why": "walls and iron ties do part of the work there",
+  "num.i30": "what must grow with it?",
+  "num.i30.why": "higher means more leverage and more wind",
+  "tell": "where does this belong?",
+  "tell.r": "thick walls carry; round arches, small windows",
+  "tell.g": "a skeleton of ribs, piers and buttresses carries; the wall opens",
+  "tell.b": "found in churches of both ages",
+  "tell.r1": "the wall is the support",
+  "tell.r2": "the round arch rules",
+  "tell.r3": "so no wide gap may be cut",
+  "tell.r4": "the wall carries",
+  "tell.r5": "the support is inside the wall",
+  "tell.r6": "small openings",
+  "tell.r7": "half circles cannot do otherwise",
+  "tell.r8": "mass instead of skeleton",
+  "tell.r9": "well before Saint-Denis",
+  "tell.r10": "round and solid",
+  "tell.r11": "the wall has nothing to carry",
+  "tell.r12": "flying buttresses",
+  "tell.r13": "one line from top to bottom",
+  "tell.r14": "a skeleton",
+  "tell.r15": "pointed arches allow it",
+  "tell.r16": "the race for height, 1284",
+  "tell.r17": "Saint-Denis, 1144",
+  "tell.r18": "glass in place of wall",
+  "tell.r19": "they press the push downward",
+  "tell.r20": "the Goths had no part in it",
+  "tell.r21": "common for centuries",
+  "tell.r22": "in both ages",
+  "tell.r23": "old and new alike",
+  "tell.r24": "in both ages",
+  "tell.r25": "an old habit",
+  "tell.r26": "in both ages",
+  "tell.r27": "many have one",
+  "tell.r28": "in both ages",
+  "tell.r29": "in both ages",
+  "tell.r30": "hardly one is all of one piece"
+ },
+ "jobs": {
+  "number": "follow-the-load",
+  "new place": "round-or-pointed-age",
+  "find the error": "mend-the-cathedral-claim"
+ },
+ "left_out": {
+  "the strip and coins arch": "architectural-styles",
+  "what the glass pictures show": "other art pages",
+  "symbols of faith in detail": "named once"
+ },
+ "sources": [
+  "https://whc.unesco.org/en/list/81",
+  "https://whc.unesco.org/en/list/162",
+  "https://en.wikipedia.org/wiki/Gothic_architecture",
+  "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+  "https://en.wikipedia.org/wiki/Beauvais_Cathedral",
+  "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+  "https://en.wikipedia.org/wiki/Amiens_Cathedral",
+  "https://projects.mcah.columbia.edu/amiens-arthum/detail-page-ids/ironwork.html",
+  "https://cathedrale-beauvais.fr/en/historical-overview-of-beauvais-cathedral/"
+ ]
+}

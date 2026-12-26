@@ -19,61 +19,91 @@ status: validated
 # Angle Pairs: Complementary, Supplementary, and Vertical
 
 ## Core Idea
-Special angle relationships arise from geometric configurations. Complementary angles sum to 90 degrees. Supplementary angles sum to 180 degrees (forming a linear pair when adjacent). Vertical angles are formed by two intersecting lines and are always congruent. These relationships allow us to determine unknown angle measures and form the basis for reasoning about parallel lines and polygons.
+Some pairs of angles belong together, so one tells you the other. Complementary angles make 90° together, and supplementary angles make 180°. A linear pair lies side by side on a straight line and makes 180°. Where two lines cross, the angles across from each other are called vertical angles. Vertical angles are equal.
 
 ## How It's Best Learned
-Start with visual identification of each type. Set up and solve algebraic equations: if two angles are supplementary and one is 3x + 10, the other is 180 - (3x + 10). Emphasize the difference between complementary/supplementary (a relationship between measures) and vertical angles (a geometric configuration that guarantees congruence). Prove that vertical angles are congruent using supplementary angle reasoning.
+1. Draw two lines that cross. Number the angles 1 to 4 in a circle.
+2. Measure angle 1. Work out the other three before you measure them.
+3. For each pair, ask: equal, together 180°, together 90°, or nothing known?
+4. With x, write the sentence first: “together 180°”. Then write the equation: 3x + x + 20 = 180, so x = 40.
+5. Answer what was asked: the angle, not x. The larger one is 3 × 40 = 120°.
+6. Check that the pair gives the right sum.
+
+If you are stuck, put a finger on the straight line. Look which angles fill it.
 
 ## Common Misconceptions
-- Confusing complementary (sum to 90) with supplementary (sum to 180).
-- Thinking vertical angles must be "vertical" (up-down); the name refers to the vertex they share.
-- Assuming adjacent angles are always supplementary; they are only supplementary if they form a linear pair.
+- “Vertical angles make 180°.” They are equal. Neighbors make 180°.
+- “Supplementary angles must touch.” Only the sum counts. A linear pair is the kind that touches.
+- “x = 40, done.” The angle was asked: 3x = 120°.
+- “They share a side, so they make 180°.” Only if the other two sides make a straight line.
+- “Complementary means 180°.” Complementary angles make 90°.
 
 ## Questions
 
 ```yaml
-- question: "Two lines intersect, forming four angles. One angle measures (4x + 10)° and the angle directly across from it (vertical angle) measures (6x − 30)°. What is the measure of each of these two angles?"
+- question: "Two lines cross. One angle is 38°. How large is the angle beside it?"
   type: multiple-choice
   options:
-    - "x = 20, so each angle measures 90°"
-    - "x = 10, so each angle measures 50°"
-    - "x = 20, so each angle measures 70°"
-    - "Cannot be determined without knowing the other two angles"
+    - "38°"
+    - "52°"
+    - "142°"
+    - "322°"
+  answer: 2
+  explanation: "The two lie side by side on a line, so 180 − 38 = 142. The angle across has 38°. An answer of 52° would complete a right angle, and 322° a full turn."
+
+- question: "A linear pair has the angles 3x and x + 20°. How large is the larger one?"
+  type: multiple-choice
+  options:
+    - "120 degrees"
+    - "40 degrees"
+    - "60 degrees"
+    - "10 degrees"
   answer: 0
-  explanation: "Vertical angles are congruent, so set them equal: 4x + 10 = 6x − 30. Solving: 40 = 2x, so x = 20. Substituting: 4(20) + 10 = 90° and 6(20) − 30 = 90°. Each angle is 90°, which also means these two lines are perpendicular. You can verify: the adjacent angles must each be 180° − 90° = 90° as well, which is consistent."
+  explanation: "Together 4x + 20 = 180, so x = 40. The angles are 120° and 60°. The number 40 is only x, and x = 10 comes from setting the two equal."
 
-- question: "Which of the following correctly explains why vertical angles are always congruent?"
-  type: multiple-choice
-  options:
-    - "Vertical angles are defined as right angles, so they always measure 90°"
-    - "Both vertical angles are each supplementary to the same adjacent angle, so they must be equal to each other"
-    - "Vertical angles always sum to 180°, so if one is known the other can be computed"
-    - "Two intersecting lines must be perpendicular, which forces opposite angles to be equal"
-  answer: 1
-  explanation: "The proof uses supplementary angle reasoning: if angle A and angle B are supplementary (A + B = 180°), and angle C and angle B are also supplementary (C + B = 180°), then A = C. This is the logical chain: each vertical angle is supplementary to the same adjacent angle, so both must equal 180° minus that shared angle — making them equal. Vertical angles are NOT necessarily right angles, and intersecting lines are NOT necessarily perpendicular."
-
-- question: "Any two adjacent angles — angles that share a vertex and a side — must be supplementary (sum to 180°)."
+- question: "Two supplementary angles always lie side by side."
   type: true-false
   answer: false
-  explanation: "Adjacent angles are supplementary only if they form a linear pair — meaning together they make a straight angle (180°). But two adjacent angles could instead form part of a larger angle without summing to 180°. For example, a 30° angle and a 40° angle can be adjacent (sharing a side) while summing to only 70°. The condition for supplementary is their sum, not their adjacency."
+  explanation: "Only their sum of 180° counts. When they lie side by side on a line, they are a linear pair."
 
-- question: "The term 'vertical angles' refers to the shared vertex point of the two angles, not to their orientation in space — vertical angles can point in any direction."
+- question: "Vertical angles are always equal."
   type: true-false
   answer: true
-  explanation: "This is a common confusion: students assume vertical angles must be oriented up and down. The name comes from the Latin 'vertex' (top point), referring to the shared intersection point, not the spatial direction. When two lines cross at any angle or orientation, the two pairs of opposite angles are called vertical angles regardless of whether they point up, sideways, or diagonally."
+  explanation: "Both make 180° together with the same neighbor."
 
-- question: "Explain the logical chain that proves vertical angles are congruent. What geometric relationships does the proof use?"
+- question: "Why are vertical angles equal? Use the angle between them."
   type: short-answer
-  answer: "When two lines intersect at a point, any angle and its adjacent angle form a linear pair that sums to 180°. Both vertical angles are adjacent to the same third angle, so each equals 180° minus that same value — making them equal to each other. The proof uses the supplementary angle relationship (linear pairs sum to 180°) and the transitive property of equality."
-  explanation: "This is a student's first exposure to geometric proof by chaining known relationships. The structure — two things that are each equal to the same third thing must be equal to each other — recurs constantly in geometry. Understanding this proof also clarifies that vertical angle congruence is not a definition but a theorem: it follows necessarily from the supplementary angle relationship."
+  answer: "Angles 1 and 2 make 180° on one line. Angles 2 and 3 make 180° on the other line. So 1 and 3 are both 180° minus angle 2."
+  explanation: "This holds for every pair of crossing lines, without any measuring."
 ```
 
 ## Explainer
 
-You already know how to classify individual angles — acute, right, obtuse, straight — and how to write and solve equations with variables on both sides. Angle pairs combine both skills: geometry tells you the *relationship* between two angle measures, and algebra lets you find the actual measures.
+Open a pair of scissors. As the blades open, the handles open just as much. Angle pairs tell you why.
 
-**Complementary angles** sum to 90°. You can think of them as two angles that together "complete" a right angle — the root is the same Latin word as in "complete." **Supplementary angles** sum to 180°, forming a straight line when placed adjacent to each other. A **linear pair** is the most common way supplementary angles appear: when two lines intersect or a ray stands on a line, the two adjacent angles formed are supplementary because together they make a straight angle (180°). The relationship here is a *constraint on their sum*, not their individual values. So if one angle in a supplementary pair is (3x + 10)°, the other must be (180 − (3x + 10))° = (170 − 3x)°.
+Four names help. **Complementary** angles make 90° together, such as 30° and 60°. **Supplementary** angles make 180° together, such as 110° and 70°. A **linear pair** is two angles side by side on a straight line. **Vertical angles** are the angles across from each other where two lines cross.
 
-**Vertical angles** are a different kind of relationship — they arise from a geometric configuration rather than a sum constraint. When two lines cross, they create four angles. The two pairs of angles that are directly opposite each other (across the vertex) are vertical angles, and they are always **congruent** (equal in measure). You can prove this using supplementary reasoning: both angles in a vertical pair are each supplementary to the same adjacent angle, so they must equal each other. This is your first example of a geometric proof by logical chaining, a pattern that recurs constantly in geometry.
+Two of these words sound alike, so watch them. “Supplementary” asks only for the sum. The two angles may lie far apart. A linear pair also lies on a line. So every linear pair is supplementary, but not the other way around.
 
-The algebra you practiced with equations on both sides pays off here directly. A typical problem might say: "Two vertical angles measure (5x − 20)° and (3x + 40)°." Because vertical angles are equal, you set them equal: 5x − 20 = 3x + 40, solve to get x = 30, and substitute back to find both angles measure 130°. You can check: 130° + 50° = 180° with its supplement, confirming the configuration. This template — identify the geometric relationship, write an equation, solve — is the core pattern for parallel lines, triangles, and polygon angle sums ahead.
+Vertical angles are always equal. Here is the proof. Two lines cross and make angles 1, 2, 3 and 4 in a circle.
+
+- Angles 1 and 2 fill one line: 1 + 2 = 180°.
+- Angles 2 and 3 fill the other line: 2 + 3 = 180°.
+- So angle 1 = 180° − angle 2.
+- And angle 3 = 180° − angle 2.
+- So angle 1 = angle 3.
+
+At the scissors, the handles and the blades make vertical angles. That is why they open together.
+
+**Worked example.** A linear pair has the angles 3x and x + 20°.
+
+- A linear pair makes 180°.
+- So 3x + x + 20 = 180.
+- Then 4x = 160.
+- So x = 40.
+- The angles are 3 × 40 = 120° and 40 + 20 = 60°.
+- Check: 120 + 60 = 180.
+
+The question decides what you answer. It may ask for x, the smaller angle or the larger one.
+
+Now suppose the same two angles were vertical. Then they are equal: 3x = x + 20. So x = 10, and both angles are 30°. The same two expressions give quite another answer. So ask first which pair you have. Look at the lines, not at how large the angles seem. Use only what is given or follows from it.

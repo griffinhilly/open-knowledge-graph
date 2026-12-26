@@ -1,0 +1,207 @@
+{
+ "title": "Honest persuasion",
+ "intro": "You are learning to persuade people in a way that leaves them free to decide. The examples are invented.",
+ "errors": {
+  "fair-as-f": {
+   "means": "You may have found it fair because it sounds friendly or has a fact in it.",
+   "next": "Is anything held back? Is somebody pushed?"
+  },
+  "fair-as-l": {
+   "means": "You may have thought something is hidden because not every detail is told.",
+   "next": "Would the missing thing change what people decide?"
+  },
+  "fair-as-b": {
+   "means": "You may have thought the feeling is too big because there is a feeling in it.",
+   "next": "Lay the facts beside it. Do they carry this feeling?"
+  },
+  "fair-as-p": {
+   "means": "You may have thought somebody is pushed because it asks people to act.",
+   "next": "What happens to those who say no?"
+  },
+  "makes-it-silly": {
+   "means": "You may have chosen a version that is easy to answer.",
+   "next": "Would the people who hold the view nod or protest?"
+  },
+  "puts-in-a-motive": {
+   "means": "You may have chosen a version that seems to see through them.",
+   "next": "Does it say what they want, or what is wrong with them?"
+  }
+ },
+ "tasks": {
+  "fair-or-a-trick": {
+   "title": "Fair or a trick?",
+   "about": "This checks that you can tell fair persuasion from three kinds of tricks."
+  },
+  "would-they-sign-it": {
+   "title": "Would they sign it?",
+   "about": "This checks that you can find the fair version of a view."
+  },
+  "the-best-case-against-me": {
+   "title": "The best case against me",
+   "materials": "paper and a pencil",
+   "setup": "An invented claim: {c}",
+   "say": "Decide which side you are on. Now write for the other one.\nWrite its three best reasons, as somebody who believes them. Some to begin with: {o}.\nUse no mocking word, and no “they only want …”\nRead it aloud. Would somebody on that side say “yes, exactly”? Ask one if you can.\nThen answer the strongest reason in your own voice, and grant what is right.\nCheck three marks: the reasons could stand in a text by the other side, your answer speaks to the strongest one and your claim has become more exact.\nDid you change your mind? You need not, but you may.",
+   "watch": [
+    {
+     "see": "If your first reason is easy to knock down:",
+     "means": "Perhaps you built it that way.",
+     "next": "Ask what the cleverest person on that side would say."
+    },
+    {
+     "see": "If you now agree with the other side:",
+     "means": "That happens to people who listen.",
+     "next": "Write what convinced you."
+    },
+    {
+     "see": "If a “but” slipped into their case:",
+     "means": "That is your voice.",
+     "next": "Move it to your answer."
+    },
+    {
+     "see": "If you find no reason at all:",
+     "means": "Somebody would lose something by your claim.",
+     "next": "Begin with that person."
+    }
+   ],
+   "values": {
+    "readers look for authors and subjects; small libraries that sort by color have to look things up twice": "Readers look for authors and subjects; small libraries that sort by color have to look things up twice",
+    "the best moments come unplanned; a plan makes guests watch the clock": "The best moments come unplanned; a plan makes guests watch the clock",
+    "not every home has a kitchen or time for it; there are many useful skills, and nobody can learn them all": "Not every home has a kitchen or time for it; there are many useful skills, and nobody can learn them all",
+    "without a goal many lose interest; losing can be learned only by losing": "Without a goal many lose interest; losing can be learned only by losing"
+   }
+  },
+  "honest-and-still-good": {
+   "title": "Honest and still good",
+   "materials": "paper and a pencil",
+   "setup": "An invented advertisement: {a}\nWhat is true: {f}.",
+   "say": "Underline each trick. Beside it write: hides something, feeling too big, or pushes.\nWrite a new advertisement of about 30 words that is honest and still makes people curious.\nPut in one thing that speaks against it, or say for whom it is not.\nLeave the reader a way to say no.\nCheck three marks: the facts cover every sentence, there is no haste that is not real and it still says what is good about the thing.\nLay both side by side. Which would you answer? Which would you believe the second time?",
+   "watch": [
+    {
+     "see": "If your honest one sounds dull:",
+     "means": "You may have kept only numbers.",
+     "next": "Ask which true detail you would tell a friend."
+    },
+    {
+     "see": "If “everybody” is still in it:",
+     "means": "It is a small word that pushes.",
+     "next": "Write how many."
+    },
+    {
+     "see": "If you left out the flaw:",
+     "means": "A buyer might be angry later.",
+     "next": "One clause is enough, such as “It costs a dollar more, but …”"
+    },
+    {
+     "see": "If you find the first one funny:",
+     "means": "Exaggeration as an open joke can be fair.",
+     "next": "Ask whether every reader would take it as a joke."
+    }
+   ],
+   "values": {
+    "the lamp lasts about 8 years; 3 of 40 houses have it; the price is the same all month; its light is warm and it can be repaired": "The lamp lasts about 8 years; 3 of 40 houses have it; the price is the same all month; its light is warm and it can be repaired",
+    "100 pages, paper from old paper, lies flat when open; costs a dollar more than others": "100 pages, paper from old paper, lies flat when open; costs a dollar more than others",
+    "the festival lacks 300 dollars; without it, there will be none this year; the town has other festivals; 25 people play in the band": "The festival lacks 300 dollars; without it, there will be none this year; the town has other festivals; 25 people play in the band",
+    "the set has nine pictures; one can buy them singly; three of them were never printed before": "The set has nine pictures; one can buy them singly; three of them were never printed before"
+   }
+  }
+ },
+ "lines": {
+  "fair": "What you know stands first. Then comes what is said. How does it try to win people over? Tap one. Then tap the check mark.",
+  "fair.f": "Reasons, true facts, and room to decide",
+  "fair.l": "What is said is true, but the main thing is left out",
+  "fair.b": "Fear, pity or joy beyond what happened",
+  "fair.p": "Haste, shame, a threat, or “everybody does”",
+  "fair.f1": "The wait is named, and people can smell and decide.",
+  "fair.f2": "A true reason and an invitation to look.",
+  "fair.f3": "The feeling fits what happened.",
+  "fair.f4": "The flaw is shown.",
+  "fair.f5": "It takes a side and names the price of it.",
+  "fair.f6": "It says how many and for whom it is not.",
+  "fair.f7": "True number, and an “if.”",
+  "fair.f8": "The haste is real and has its reason.",
+  "fair.l1": "The weekend is just what the ticket does not allow.",
+  "fair.l2": "The price of the battery would change many minds.",
+  "fair.l3": "The floods are the main thing for a buyer.",
+  "fair.l4": "That nobody else ran changes everything.",
+  "fair.l5": "The climb matters to everybody who thinks of coming.",
+  "fair.l6": "Who the reader is has been left out.",
+  "fair.l7": "The one good case stands there alone.",
+  "fair.l8": "The narrow result is just what the principal should know.",
+  "fair.b1": "One pudding is not hunger every day.",
+  "fair.b2": "One ball does not make a street dangerous.",
+  "fair.b3": "A smoother pen does not carry so much joy.",
+  "fair.b4": "Two of 80 are not the park.",
+  "fair.b5": "One forgotten greeting becomes contempt for all.",
+  "fair.b6": "Eight minutes cannot ruin a life.",
+  "fair.b7": "One mouse in the yard is no plague.",
+  "fair.b8": "A lost match is made into a disaster.",
+  "fair.p1": "The haste is made up.",
+  "fair.p2": "A no is turned into an insult.",
+  "fair.p3": "Shame takes the place of a reason.",
+  "fair.p4": "Friendship is used as a lever.",
+  "fair.p5": "That is a threat.",
+  "fair.p6": "It shames the others and gives no reason for green.",
+  "fair.p7": "It pushes with his pride.",
+  "fair.p8": "The eyes of the others are to do the work.",
+  "sign.i1": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i1.why": "It gives their reason in their words.",
+  "sign.i2": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i2.why": "It says what they hope for.",
+  "sign.i3": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i3.why": "It names what worries them.",
+  "sign.i4": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i4.why": "The wish for quality is their reason.",
+  "sign.i5": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i5.why": "It is a reason that one can weigh.",
+  "sign.i6": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i6.why": "The other side of the same question, also fair.",
+  "sign.i7": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i7.why": "It says why the work was shared.",
+  "sign.i8": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i8.why": "It speaks for those who work there.",
+  "sign.i9": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i9.why": "Fair to the other side as well.",
+  "sign.i10": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i10.why": "Two reasons that can be tested.",
+  "sign.i11": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i11.why": "It is their real worry.",
+  "sign.i12": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i12.why": "It says what they see in it.",
+  "sign.i13": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i13.why": "The time argument is theirs.",
+  "sign.i14": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i14.why": "It thinks of the animal.",
+  "sign.i15": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i15.why": "It is the reason that supporters give.",
+  "sign.i16": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i16.why": "The other side, fairly put.",
+  "sign.i17": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i17.why": "It says what copies can do.",
+  "sign.i18": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i18.why": "The worry is the cost of a mistake.",
+  "sign.i19": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i19.why": "Also fair: the flow of the game.",
+  "sign.i20": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i20.why": "It names fairness and learning.",
+  "sign.i21": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i21.why": "It holds for the important match and speaks for all.",
+  "sign.i22": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i22.why": "The point is being able to read them fast.",
+  "sign.i23": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i23.why": "It is about how the films were made.",
+  "sign.i24": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i24.why": "It hopes for new viewers.",
+  "sign.i25": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i25.why": "A danger that one can check.",
+  "sign.i26": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i26.why": "It names their own danger.",
+  "sign.i27": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i27.why": "They see something of value in it.",
+  "sign.i28": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i28.why": "It says whom it helps.",
+  "sign.i29": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i29.why": "It is the pleasure that they defend.",
+  "sign.i30": "Which version of this view would those who hold it sign? Tap one. Then tap the check mark.",
+  "sign.i30.why": "It speaks of readers who like it that way."
+ }
+}

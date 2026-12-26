@@ -1,0 +1,174 @@
+{
+ "title": "Dilations",
+ "intro": "You are learning to make a figure larger or smaller from one fixed point.",
+ "errors": {
+  "drops-the-minus-of-k": {
+   "means": "A negative factor sends the point to the other side of the center.",
+   "next": "Ask on which side of the center it should land."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "forgets-the-center": {
+   "means": "The center is 0 away from itself, so it stays.",
+   "next": "Work out 5 · 0."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or flipped drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "keeps-a-minus-in-the-area": {
+   "means": "The area grows by k · k, and that is positive.",
+   "next": "Work out (−2) · (−2)."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "scales-the-angles": {
+   "means": "Only lengths grow or shrink. The angles stay.",
+   "next": "Add up the angles of any triangle."
+  },
+  "scales-the-slope": {
+   "means": "Up and across grow alike, so the slope stays.",
+   "next": "Count the new steps up and across."
+  },
+  "squares-a-length": {
+   "means": "Only areas grow by the factor squared.",
+   "next": "Ask whether you want a length or an area."
+  },
+  "takes-a-fraction-for-a-minus": {
+   "means": "A factor between 0 and 1 brings points closer. Only a minus changes the side.",
+   "next": "Check whether the factor is below 0."
+  },
+  "takes-a-minus-for-a-mirror": {
+   "means": "A negative factor is a half turn around the center, not a mirror flip.",
+   "next": "Turn the figure on your desk and compare."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "takes-similar-for-congruent": {
+   "means": "The same shape can come in many sizes.",
+   "next": "Ask whether any length is known."
+  },
+  "uses-the-wrong-center": {
+   "means": "The center stays put, and all steps are counted from it.",
+   "next": "Count the steps from the center to the point."
+  }
+ },
+ "tasks": {
+  "where-the-point-lands": {
+   "title": "Where does it land?",
+   "about": "This checks that you can find a new point for the center (0, 0)."
+  },
+  "how-the-area-changes": {
+   "title": "How does the area change?",
+   "about": "This checks that you can find how areas change under a dilation."
+  },
+  "center-and-factor": {
+   "title": "Center and factor",
+   "about": "This checks that you can use other centers and negative factors, go backward and find slips."
+  },
+  "enlarge-with-rays": {
+   "title": "Enlarge with rays",
+   "materials": "a sheet of paper, a ruler, a sharp pencil",
+   "setup": "Lay the sheet crosswise. Mark O near the middle of the left edge. Level with it, 3 cm to the right, draw a straight-sided shape. Make it at most 3 cm wide and 3 cm high.",
+   "say": "1. Draw thin lines from O through each corner, across the sheet.\n2. Measure from O to a corner. Mark the new corner {k} times as far from O, on the same line.\n3. Join the new corners.\n4. Is each new side {l}? Are old and new sides parallel?\n5. How many times as large is the area? Check: {a}.\n6. What changes if O lies inside? Guess, then sketch.\n7. Why has no angle changed?",
+   "watch": [
+    {
+     "see": "If new and old sides are not parallel:",
+     "means": "One mark was measured from the old corner, not from O.",
+     "next": "Start every measurement at O."
+    },
+    {
+     "see": "If your new shape came out the wrong size:",
+     "means": "A length was laid off in a wrong way.",
+     "next": "Put each mark {k} times as far from O as its corner."
+    },
+    {
+     "see": "If you said the area is {k} times as large:",
+     "means": "Both width and height have grown.",
+     "next": "Cut up the new shape into copies of the old one, or count boxes."
+    },
+    {
+     "see": "When your reason names the parallel sides:",
+     "means": "Parallel sides make the same angles.",
+     "next": "On a new sheet, put O in the middle and try a negative factor."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dil.i1": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i1.why": "Both numbers are multiplied by 3.",
+  "dil.i2": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i2.why": "Half of −6 is −3, half of 8 is 4.",
+  "dil.i3": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i3.why": "Both numbers are multiplied by −2. A lands on the other side of the center.",
+  "dil.i4": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i4.why": "From the center it is 3 across and 2 up. Twice that is 6 and 4: (1 + 6, 1 + 4).",
+  "dil.i5": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i5.why": "From the center it is 0 across and 5 up. Three times that is 0 and 15.",
+  "dil.i6": "Where does A land? Tap one. Then tap the check mark.",
+  "dil.i6.why": "The steps are −4 and 4. Half of them: −2 and 2.",
+  "dil.i7": "How far is the new point from the center? Tap one. Then tap the check mark.",
+  "dil.i7.why": "5 · 3/4 = 15/4 = 3.75.",
+  "dil.i8": "What is the factor? Tap one. Then tap the check mark.",
+  "dil.i8.why": "10/4 = 2.5.",
+  "dil.i9": "What is the factor? Tap one. Then tap the check mark.",
+  "dil.i9.why": "6/4 = 9/6 = 1.5.",
+  "dil.i10": "Which center and factor fit? Tap one. Then tap the check mark.",
+  "dil.i10.why": "All numbers are doubled. The center itself would stay in place.",
+  "dil.i11": "What happens to its angles? Tap one. Then tap the check mark.",
+  "dil.i11.why": "The shape stays the same. Only lengths change.",
+  "dil.i12": "What is its new area? Tap one. Then tap the check mark.",
+  "dil.i12.why": "It is 6 by 15 now. 10 · 9 = 90.",
+  "dil.i13": "What was the factor? Tap one. Then tap the check mark.",
+  "dil.i13.why": "3/12 = 1/4, and 1/2 · 1/2 = 1/4.",
+  "dil.i14": "What is the slope of the new side? Tap one. Then tap the check mark.",
+  "dil.i14.why": "Up and across are both 4 times as long, so their ratio stays.",
+  "dil.i15": "How does the new side lie? Tap one. Then tap the check mark.",
+  "dil.i15.why": "Directions stay the same under a dilation.",
+  "dil.i16": "What does it do? Tap one. Then tap the check mark.",
+  "dil.i16.why": "A factor between 0 and 1 brings each point closer to the center.",
+  "dil.i17": "Which move is the same? Tap one. Then tap the check mark.",
+  "dil.i17.why": "Each point goes just as far to the other side of the center.",
+  "dil.i18": "What happens? Tap one. Then tap the check mark.",
+  "dil.i18.why": "Each point keeps its distance from the center.",
+  "dil.i19": "Which point stays where it is? Tap one. Then tap the check mark.",
+  "dil.i19.why": "Its distance is 0, and 5 · 0 = 0.",
+  "dil.i20": "Is that a dilation? Tap one. Then tap the check mark.",
+  "dil.i20.why": "That is a translation. In a dilation with a factor other than 1 the distances change.",
+  "dil.i21": "Can a dilation alone turn one into the other? Tap one. Then tap the check mark.",
+  "dil.i21.why": "A negative factor turns by 180°, it does not flip. Dilation and mirror together do it.",
+  "dil.i22": "What do you know? Tap one. Then tap the check mark.",
+  "dil.i22.why": "Same shape, other size. The center may lie anywhere.",
+  "dil.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i23.why": "The steps start at the center: (2 + 6, 1 + 3) = (8, 4).",
+  "dil.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i24.why": "Multiply, do not add: (6, 8). Its distance is 10 = 2 · 5.",
+  "dil.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dil.i25.why": "Length and width both grow: 3 · 3 = 9 times.",
+  "dil.i26": "Which single factor does the same? Tap one. Then tap the check mark.",
+  "dil.i26.why": "Each distance is doubled, then tripled: 2 · 3 = 6.",
+  "dil.i27": "Which factor brings the figure back, with the same center? Tap one. Then tap the check mark.",
+  "dil.i27.why": "4 · 1/4 = 1.",
+  "dil.i28": "How wide is it from 3 m? Tap one. Then tap the check mark.",
+  "dil.i28.why": "3/2 = 1.5 times as far, so 1.5 times as wide.",
+  "dil.i29": "How many times as large is each side of the shadow? Tap one. Then tap the check mark.",
+  "dil.i29.why": "50/10 = 5. The lamp is the center.",
+  "dil.i30": "What is the new area? Tap one. Then tap the check mark.",
+  "dil.i30.why": "(−2) · (−2) = 4 and 7 · 4 = 28. An area is never negative.",
+  "dil.i31": "What does the new figure do? Tap one. Then tap the check mark.",
+  "dil.i31.why": "Every point moves outward from the center.",
+  "dil.i32": "Why is this so for every triangle? Tap one. Then tap the check mark.",
+  "dil.i32.why": "Parallel lines keep the same angles between them."
+ }
+}

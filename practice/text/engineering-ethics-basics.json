@@ -1,0 +1,214 @@
+{
+ "title": "Engineering ethics",
+ "intro": "You are learning what engineers owe to people who use what they build. You study how warnings got lost and how to write one that works.",
+ "errors": {
+  "blames-one-person": {
+   "means": "You may be putting it down to one careless person.",
+   "next": "Ask where the next person could have caught it."
+  },
+  "misses-the-message": {
+   "means": "You may be taking a warning that was never passed on for one that was heard.",
+   "next": "Ask who learned of it, and when."
+  },
+  "takes-rules-for-enough": {
+   "means": "You may think that all is well because the rules were kept.",
+   "next": "Ask what somebody knew that the rules do not cover."
+  },
+  "acts-too-late": {
+   "means": "You may be waiting for proof or for harm.",
+   "next": "With danger to life, doubt is enough to stop and ask."
+  },
+  "leaps-too-far": {
+   "means": "You may be going to the public or walking off as a first step.",
+   "next": "First tell those who can stop it today, in writing."
+  },
+  "tell-as-s": {
+   "means": "Any wrong in engineering can seem to be about safety.",
+   "next": "Ask who could be hurt, and how."
+  },
+  "tell-as-k": {
+   "means": "A case with an expert in it can seem to be about the limit of their skill.",
+   "next": "Ask whether the person is working in their own field."
+  },
+  "tell-as-h": {
+   "means": "A careless or risky act can look like something hidden.",
+   "next": "Ask who believes something that is not so."
+  }
+ },
+ "tasks": {
+  "where-did-it-stop": {
+   "title": "Where did it stop?",
+   "about": "This checks that you can see what would have helped when a warning or a check failed."
+  },
+  "which-duty": {
+   "title": "Which duty?",
+   "about": "This checks that you can tell which duty of the code a case is about."
+  },
+  "a-warning-that-works": {
+   "title": "A warning that works",
+   "materials": "paper and pencil",
+   "setup": "You work on this: {c}.\nYou have found something and must tell the person who can stop it.",
+   "say": "1. Write at most six sentences: what I saw, where and when; what could happen, to whom; what should stop until when; how I can be reached.\n2. Cross out every word that softens, such as “perhaps a little”.\n3. Compare with this core:\n{k}\n4. Read it as a busy person. Do you know after ten seconds what to do?\n5. Whom would you write to if no answer came by the evening?",
+   "watch": [
+    {
+     "see": "If you write “there might be some issues”:",
+     "means": "Nobody can act on that.",
+     "next": "Say what can happen to whom."
+    },
+    {
+     "see": "If you look for somebody to blame:",
+     "means": "That starts a quarrel and costs time.",
+     "next": "Write what was seen, not who was bad."
+    },
+    {
+     "see": "If you ask for everything at once:",
+     "means": "The first thing is to stop the danger.",
+     "next": "Put one demand at the top."
+    }
+   ],
+   "safety": "Use paper only. If you find a real danger, stay away from it and tell a grown-up in charge at once.",
+   "values": {
+    "the chain can break under a rider: close the swing now": "The chain can break under a rider, so close the swing now.",
+    "people can be trapped: out of use until the cause is found": "People can be trapped, so take it out of use until the cause is found.",
+    "it can fly off in a crash: stop the sale and tell the buyers": "The helmet can fly off in a crash, so stop the sale and tell the buyers.",
+    "it can give way: nobody on it until it is checked": "The stage can give way, so nobody goes on it until it is checked.",
+    "it can start a fire: unplug all of them and stop shipping": "The charger can start a fire, so unplug all of them and stop shipping.",
+    "it can sink on one side: close it at both ends now": "The bridge can sink on one side, so close it at both ends now."
+   }
+  },
+  "two-duties-pull": {
+   "title": "Two duties pull",
+   "materials": "paper and pencil",
+   "setup": "Two duties pull in different directions here:\n{x}",
+   "say": "1. Name both duties.\n2. Who is touched by each choice, and how badly?\n3. Which step comes first, and which only if that one fails?\n4. Compare one way:\n{y}\n5. Write your decision in three sentences, and one sentence on what would change your mind.",
+   "watch": [
+    {
+     "see": "If you find one duty and forget the other:",
+     "means": "A hard case has two.",
+     "next": "Write both at the top of the page."
+    },
+    {
+     "see": "If you go straight to the newspaper:",
+     "means": "First tell those who can stop it today, and go further only if they do nothing.",
+     "next": "Draw the steps as a ladder."
+    },
+    {
+     "see": "If you ask what the law says and stop there:",
+     "means": "The law is the least that is asked.",
+     "next": "Ask what you would want if your family used it."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "your boss wants it kept secret that a car seat fails one crash test in fifty": "Your boss wants it kept secret that a car seat fails one crash test in fifty.",
+    "a client asks you not to tell others about a clever new hinge": "A client asks you not to tell others about a clever new hinge.",
+    "a friend at work has copied a test result instead of measuring it": "A friend at work has copied a test result instead of measuring it.",
+    "stopping the machine costs 50 jobs for a week, going on risks one hand": "Stopping the machine costs 50 jobs for a week, going on risks one hand.",
+    "a poor town can afford only a simple bridge, not the best one": "A poor town can afford only a simple bridge, not the best one.",
+    "you are nearly sure of a danger, but the proof will take a month": "You are nearly sure of a danger, but the proof will take a month.",
+    "loyalty ends where life is in danger: report inside in writing, ask for a stop, then go further": "Loyalty ends where life is in danger: report inside in writing, ask for a stop, then go further.",
+    "nobody is in danger: here you keep the secret": "Nobody is in danger: here you keep the secret.",
+    "talk to the friend first, but the result must be measured again now, and the chief must know": "Talk to the friend first, but the result must be measured again now, and the chief must know.",
+    "stop; then work on how the week can be paid for": "Stop; then work on how the week can be paid for.",
+    "a simple bridge can be safe: say clearly which loads it carries, and mark it": "A simple bridge can be safe: say clearly which loads it carries, and mark it.",
+    "the graver the harm, the less proof is needed to pause; say openly what you know and what you do not": "The graver the harm, the less proof is needed to pause; say openly what you know and what you do not."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i1.why": "The crack was known, but the news was not passed on.",
+  "num.i2": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i2.why": "The commission found that those who decided did not know of the advice.",
+  "num.i3": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i3.why": "The change doubled the load on the connection.",
+  "num.i4": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i4.why": "People were on the bridge the whole time.",
+  "num.i5": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i5.why": "A warning in a footnote is hardly a warning.",
+  "num.i6": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i6.why": "The rule is the least.",
+  "num.i7": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i7.why": "An engineer works only in what they have learned.",
+  "num.i8": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i8.why": "There was a gap between two teams.",
+  "num.i9": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i9.why": "Whoever sees it must be able to say so.",
+  "num.i10": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i10.why": "An alarm that always cries is not heard.",
+  "num.i11": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i11.why": "The burden lies with safety.",
+  "num.i12": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i12.why": "The code says to tell whoever else is fitting.",
+  "num.i13": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i13.why": "Safe always means safe for something.",
+  "num.i14": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i14.why": "A question costs a minute.",
+  "num.i15": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i15.why": "Test it as it will be used.",
+  "num.i16": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i16.why": "A vague warning stops nothing.",
+  "num.i17": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i17.why": "A swallowed magnet is a grave danger. Whoever may have swallowed one goes to the hospital emergency room at once, even if nothing hurts.",
+  "num.i18": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i18.why": "The change did not reach the last hand.",
+  "num.i19": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i19.why": "Luck is no test.",
+  "num.i20": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i20.why": "One bad weld in ten can mean that there are more.",
+  "num.i21": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i21.why": "The code allows no hidden interests.",
+  "num.i22": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i22.why": "A warning counts when it is understood.",
+  "num.i23": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i23.why": "A thousand uses come quickly.",
+  "num.i24": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i24.why": "The danger is the same whoever looks at it.",
+  "num.i25": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i25.why": "A near miss is a free warning.",
+  "num.i26": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i26.why": "The public comes before the client.",
+  "num.i27": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i27.why": "Knowing is not telling.",
+  "num.i28": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i28.why": "A signature must stand for something.",
+  "num.i29": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i29.why": "Trust in the check would be gone.",
+  "num.i30": "What would have helped most at this point? Tap one. Then tap the check mark.",
+  "num.i30.why": "First stop the danger, then report it.",
+  "tell": "Which duty of the engineers’ code is this about? Tap one. Then tap the check mark.",
+  "tell.s": "Somebody could be hurt.",
+  "tell.k": "It turns on whether somebody has the skill for the job.",
+  "tell.h": "Somebody is misled, or a hidden interest is in play.",
+  "tell.r1": "People ride in the elevator.",
+  "tell.r2": "Children run against school doors.",
+  "tell.r3": "A hot slide can burn skin.",
+  "tell.r4": "Worn brakes put passengers and others on the road at risk.",
+  "tell.r5": "Nobody could get out through a blocked exit.",
+  "tell.r6": "The battery could catch fire in a pocket.",
+  "tell.r7": "People below could be hurt, so that comes first.",
+  "tell.r8": "Sooner or later, two buttons will be pressed together.",
+  "tell.r9": "The bridge has to be reckoned for crowds.",
+  "tell.r10": "The exhaust can be a poisonous gas.",
+  "tell.r11": "A heart pump belongs to another field.",
+  "tell.r12": "Reading is not the same as training.",
+  "tell.r13": "Turning down work outside the field is what this duty asks.",
+  "tell.r14": "He learns first and does the work after.",
+  "tell.r15": "Wiring is not the field of this engineer.",
+  "tell.r16": "This engineer knows the limit and asks for help.",
+  "tell.r17": "Somebody who knows ice has to be brought in.",
+  "tell.r18": "Signing means answering for the work.",
+  "tell.r19": "A handbook does not replace training in the field.",
+  "tell.r20": "She keeps to her subject and says where it ends.",
+  "tell.r21": "The number is false.",
+  "tell.r22": "An interest is hidden.",
+  "tell.r23": "True numbers can still give a false picture.",
+  "tell.r24": "Saying what is true about your own mistake is what this duty asks.",
+  "tell.r25": "Each client believes the report is theirs alone.",
+  "tell.r26": "He claims work that is not his.",
+  "tell.r27": "The date is known to be false.",
+  "tell.r28": "The expert is open about being paid.",
+  "tell.r29": "The degree is a false claim.",
+  "tell.r30": "The photo misleads, even beside a true text."
+ }
+}

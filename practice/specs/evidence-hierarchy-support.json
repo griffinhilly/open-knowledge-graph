@@ -1,0 +1,913 @@
+{
+ "topic": "evidence-hierarchy-support",
+ "learner": "self",
+ "understand": {
+  "rel": "no kind of evidence is always the strongest; it depends on the claim",
+  "ask": "three questions: does it fit the claim? how many and which cases? who says it, and what do they gain?",
+  "one": "one case shows that something can happen; it does not show how often",
+  "num": "a number needs: of how many, chosen how, when",
+  "exp": "an expert counts in his or her own field, and more so if others in the field agree",
+  "cause": "for “because of,” compare with and without",
+  "layer": "several kinds together answer several doubts; more of one kind answers only one",
+  "feel": "for a claim about how something felt, the person who lived it is the best source"
+ },
+ "can": {
+  "weak": {
+   "claim": "explain",
+   "does": "says what makes a piece of evidence weak for a claim"
+  },
+  "layer": {
+   "claim": "transfer",
+   "does": "chooses the piece that answers the doubt that is left"
+  },
+  "rank": {
+   "claim": "explain",
+   "does": "ranks the same evidence for two claims and explains the change"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "writes a paragraph in which each piece answers a doubt"
+  }
+ },
+ "errors": {
+  "weak-as-f": {
+   "looks": "thinks that there are too few",
+   "suggests": "one thing or person is named",
+   "next": "would ten more of the same kind mend it?"
+  },
+  "weak-as-o": {
+   "looks": "thinks that it is about something else",
+   "suggests": "the words differ from the claim",
+   "next": "is it the same people, thing and question as in the claim?"
+  },
+  "weak-as-g": {
+   "looks": "suspects that somebody gains",
+   "suggests": "a person or a firm is named",
+   "next": "what would they get if you believed it?"
+  },
+  "weak-as-a": {
+   "looks": "thinks that it is too old",
+   "suggests": "a year is named",
+   "next": "has the thing changed since then?"
+  },
+  "more-of-the-same": {
+   "looks": "adds another piece of the kind that is there already",
+   "suggests": "it makes the pile higher",
+   "next": "which doubt does it answer that was still open?"
+  },
+  "answers-another-doubt": {
+   "looks": "adds something that does not touch the doubt",
+   "suggests": "it is true and belongs to the subject",
+   "next": "say the doubt in one sentence: does this answer it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-is-it-weaker",
+   "can": "weak",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weak",
+    "groups": {
+     "f": "Too few cases",
+     "o": "It is about something else",
+     "g": "The one who says it gains by it",
+     "a": "It is out of date"
+    },
+    "items": [
+     {
+      "t": "Claim: Bikes from this shop break fast.\nEvidence: Mine broke after a week.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Left-handers draw better.\nEvidence: The two best drawers in our class are left-handed.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The author always writes in the present tense.\nEvidence: Her first story is in the present tense.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: This bus line is never on time.\nEvidence: I took it on Friday, and it came late.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: People in that town are unfriendly.\nEvidence: A man at the station did not greet us.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The seed grows on any soil.\nEvidence: It grew in the pot on my windowsill.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Cold nights bring clear mornings.\nEvidence: Last night was cold, and this morning is clear.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Readers skip long openings.\nEvidence: My brother skipped this one.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "o": "weak-as-o",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The new road is safer.\nEvidence: On the new road, cars go through in half the time.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Pupils want a longer lunch break.\nEvidence: 80 percent of the parents asked want one.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The film made people think.\nEvidence: It sold two million tickets.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: This glue holds glass.\nEvidence: In 50 tests it held wood.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The poet was happy in Rome.\nEvidence: Three friends say that he worked hard in Rome.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Our library is easy to find.\nEvidence: Every visitor said the staff was kind.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The tower is stable.\nEvidence: It is the most photographed tower in the country.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The medicine book was widely read.\nEvidence: The book is 900 pages long.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "f": "weak-as-f",
+       "g": "weak-as-g",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The Zephyr pen writes the longest.\nEvidence: “Ours writes the longest,” say the makers of Zephyr.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The hall needs a new floor.\nEvidence: The man who sells floors looked at it and says so.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The goal was no foul.\nEvidence: The player who scored is certain of it.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Everybody loved the show.\nEvidence: The poster of the show says: “Loved by all!”",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The course is worth its price.\nEvidence: The head of the course calls it “worth every cent.”",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Our cake was the best at the fair.\nEvidence: All four of us who baked it agree.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The new phone is quicker to repair.\nEvidence: A blogger who got it as a present from the firm writes so.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: The mayor did a fine job on the pool.\nEvidence: The mayor’s own yearly letter praises the work.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "a": "weak-as-a"
+      }
+     },
+     {
+      "t": "Claim: Most homes here have no telephone.\nEvidence: A count from 1930 found one in only 12 of 100 homes.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: The village has 900 people.\nEvidence: The sign from 1965 says 900.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: This is the fastest way to the coast.\nEvidence: A guidebook of 1988 calls it the fastest.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: Few people read news on a screen.\nEvidence: In a survey of 2001, only 9 percent did.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: The shop opens at eight.\nEvidence: That is what the sign said when my mother was at school.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: The word is not in any dictionary.\nEvidence: It is missing from the dictionary of 1951 that I own.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: The lake is clean enough to swim.\nEvidence: The last test, eleven years ago, was good.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     },
+     {
+      "t": "Claim: Nobody has ever climbed the north wall.\nEvidence: The club’s book, printed in 1974, says so.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "f": "weak-as-f",
+       "o": "weak-as-o",
+       "g": "weak-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-help-most",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "help",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The crossing is dangerous. There so far: Lina’s story of her near miss. Doubt: “That is one person.”",
+      "a": "the count of accidents there last year",
+      "no": {
+       "a second story, by Lina’s brother, who saw it all": "more-of-the-same",
+       "a photo of the crossing at noon": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The crossing is dangerous. There so far: 14 accidents a year. Doubt: “What does that mean for people?”",
+      "a": "the story of one of the 14",
+      "no": {
+       "the count for the year before, and for the one before that": "more-of-the-same",
+       "the price of a traffic light": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: The new lamp makes plants grow faster. There so far: three gardeners praise it. Doubt: “Perhaps it was the sun.”",
+      "a": "a test with and without the lamp, in the same place",
+      "no": {
+       "a fourth gardener with a very large garden and forty years of practice": "more-of-the-same",
+       "the date on which the lamp was invented": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The bell has a crack. There so far: it sounds dull to me. Doubt: “Can you tell?”",
+      "a": "what a bell founder says after looking",
+      "no": {
+       "that it sounds dull to my friends, too": "more-of-the-same",
+       "how much the bell weighs": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: The move was hard for the children of the village. There so far: 40 families had to move. Doubt: “How did it feel?”",
+      "a": "a line from a child’s diary",
+      "no": {
+       "the number of carts and horses": "more-of-the-same",
+       "a map of the new village, with all its streets and wells": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: Our plan can work. There so far: experts think so. Doubt: “Has anybody done it?”",
+      "a": "a school that has done it for two years",
+      "no": {
+       "two more experts from other towns who think so as well": "more-of-the-same",
+       "the names of those who drew up the plan": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Most pupils want the change. There so far: ten of my friends do. Doubt: “They are your friends.”",
+      "a": "a survey of 100 pupils drawn by lot",
+      "no": {
+       "ten more friends": "more-of-the-same",
+       "a speech by the class president, who is for it and will vote for it": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: The letter is real. There so far: the ink is old. Doubt: “Old ink can be bought.”",
+      "a": "the same handwriting in a letter that is known to be real",
+      "no": {
+       "a second test that finds the ink old": "more-of-the-same",
+       "the price paid for the letter": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The bridge will hold the trucks. There so far: it has stood for 80 years. Doubt: “Trucks are heavier now.”",
+      "a": "the engineer’s test with today’s weights",
+      "no": {
+       "a photo that shows it standing in 1950": "more-of-the-same",
+       "how many people cross it on foot": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: The poem is about loss. There so far: a professor says so. Doubt: “Where does it say that?”",
+      "a": "two lines from the poem",
+      "no": {
+       "a second professor, from another university, who agrees": "more-of-the-same",
+       "the year of the poet’s birth": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: The shop cheats with weights. There so far: my bag was too light. Doubt: “It may be an accident.”",
+      "a": "twenty bags weighed on another scale",
+      "no": {
+       "how angry I was when I found out": "answers-another-doubt",
+       "that my bag was too light by 12 grams, not ten": "more-of-the-same"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: Sleep helps memory. There so far: a survey in which good sleepers say they remember well. Doubt: “They only believe so.”",
+      "a": "a memory test after long and short nights",
+      "no": {
+       "a larger survey with the same questions": "more-of-the-same",
+       "the opinion of a mattress shop": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: The old recipe is better. There so far: my aunt prefers it. Doubt: “She knows which one is which.”",
+      "a": "a tasting in which nobody is told",
+      "no": {
+       "my uncle, who prefers it as well": "more-of-the-same",
+       "where she found the recipe": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: The river used to run here. There so far: an old man remembers it. Doubt: “Memory can fail.”",
+      "a": "a map from that time",
+      "no": {
+       "his brother, who remembers it, too, and tells it in the same words": "more-of-the-same",
+       "how long the river is today": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The noise harms the birds. There so far: fewer birds since the road was built. Doubt: “There may be fewer everywhere.”",
+      "a": "the count from a like wood without a road",
+      "no": {
+       "the count for one more month in this wood": "more-of-the-same",
+       "a recording of the road": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: The hero is brave. There so far: the back cover says so. Doubt: “What does he do?”",
+      "a": "the scene in which he goes back into the cave",
+      "no": {
+       "a review that also calls him brave and gives him five stars": "more-of-the-same",
+       "the name of his village": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: Many people use the path. There so far: a photo with twelve people on it. Doubt: “Perhaps there was a fair that day.”",
+      "a": "a count on ten ordinary days",
+      "no": {
+       "a second photo from the same day": "more-of-the-same",
+       "what the path is made of": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: The factory’s filter works. There so far: the factory says so. Doubt: “They would.”",
+      "a": "a measurement by the town",
+      "no": {
+       "a second letter from the factory, with a stamp": "more-of-the-same",
+       "the size of the factory": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The town should keep its market. There so far: it earns 9,000 dollars a year. Doubt: “Is it only about money?”",
+      "a": "what an old man says who meets his friends there",
+      "no": {
+       "that it earned 8,500 the year before": "more-of-the-same",
+       "how a cash register works": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The word comes from Dutch. There so far: it sounds Dutch to me. Doubt: “Many words do.”",
+      "a": "a dictionary that gives the origin",
+      "no": {
+       "three more words that sound Dutch to me, and one that sounds a little Danish": "more-of-the-same",
+       "a list of towns in Holland": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: The class trip was worth it. There so far: it cost less than planned. Doubt: “Did you learn anything?”",
+      "a": "what three pupils can explain now",
+      "no": {
+       "what we saved on the bus and on the tickets for the museum": "more-of-the-same",
+       "how long the trip took": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The statue was moved. There so far: the base looks newer than the statue. Doubt: “A base can be renewed.”",
+      "a": "an old photo that shows it on another square",
+      "no": {
+       "that the base is of newer stone, says a mason": "more-of-the-same",
+       "the name of the horse": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Speaking slowly helps listeners. There so far: a study with 60 adults. Doubt: “And children?”",
+      "a": "the same test with a class of ten-year-olds",
+      "no": {
+       "a second study with 90 adults": "more-of-the-same",
+       "how fast the speaker spoke": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The story was written in haste. There so far: a friend of the author says so. Doubt: “The friend was not there.”",
+      "a": "the first draft, with the date of each page",
+      "no": {
+       "another friend who heard the same": "more-of-the-same",
+       "how much the author was paid for it by the magazine": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The new timetable saves time. There so far: the drivers like it. Doubt: “That is a feeling.”",
+      "a": "the times before and after, in minutes",
+      "no": {
+       "that the passengers like it, too, above all in the evening": "more-of-the-same",
+       "who printed the timetable": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: Everyone could learn to juggle. There so far: my sister learned it in a week. Doubt: “She is good at such things.”",
+      "a": "a course with 30 beginners and what they could do at the end",
+      "no": {
+       "my cousin, who is good at it as well": "more-of-the-same",
+       "how heavy the balls were": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: The dam changed the village. There so far: the number of houses, before and after. Doubt: “What did people lose?”",
+      "a": "a talk with a woman who grew up there",
+      "no": {
+       "the number of barns, before and after": "more-of-the-same",
+       "the height of the dam": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: The lock can be opened without a key. There so far: the maker says that it cannot. Doubt about the maker: “He would say that.”",
+      "a": "what an independent testing lab found",
+      "no": {
+       "a second page by the maker, with more details": "more-of-the-same",
+       "what the lock costs": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: The mountain has lost ice. There so far: it looks smaller to the villagers. Doubt: “How much?”",
+      "a": "two measurements, thirty years apart",
+      "no": {
+       "what the people in the next village think about how it looks": "more-of-the-same",
+       "the name of the mountain in another language": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: The speech changed minds. There so far: the applause was long. Doubt: “They may have agreed before.”",
+      "a": "what people answered before and after it",
+      "no": {
+       "how loud the applause was": "more-of-the-same",
+       "how long the speech was and in which hall it was held": "answers-another-doubt"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-pieces-two-claims",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Many people here are afraid of the dark path.”",
+      "b": "“Being afraid on that path feels like walking on ice.”",
+      "p": "a survey of 200 people by lot / a page from Mia’s diary / a police count of thefts on the path / a talk with a lamp seller / what my neighbor says about her walk home",
+      "k": "for the first the survey, for the second diary and neighbor"
+     },
+     {
+      "a": "“The new bread keeps longer.”",
+      "b": "“The old bread is part of what home means to people here.”",
+      "p": "a test: 20 loaves of each, looked at for six days / three letters from people who moved away / the baker’s advertisement / one loaf in my kitchen / a professor of history on bread in this region",
+      "k": "for the first the test, for the second letters and professor"
+     },
+     {
+      "a": "“This author uses fewer adjectives in her later books.”",
+      "b": "“Her later books feel colder.”",
+      "p": "a count over five pages of each book / reviews by four readers / an interview in which she says so / one page from her first book / your own reading notes",
+      "k": "for the first the count, for the second reviews and notes"
+     }
+    ]
+   },
+   "materials": "paper, pencil; ten small slips of paper",
+   "setup": "invented pieces of evidence: {p}",
+   "ask": "write each piece on a slip | claim 1: {a} lay the slips in a row, strongest first; write one reason beside the first and the last | claim 2: {b} lay them anew | which slip moved the farthest? write why in one sentence; compare: {k} | choose two slips of different kinds for claim 1 and write three sentences with them | check three marks: each reason speaks of this claim; the two slips answer two different doubts; your claim is not larger than they carry",
+   "watch": [
+    {
+     "see": "the number is on top both times",
+     "means": "numbers look strong",
+     "next": "what was counted? is that what claim 2 speaks of?"
+    },
+    {
+     "see": "your row differs from another person’s",
+     "means": "the middle of a row can be argued about",
+     "next": "compare the reasons, not the places"
+    },
+    {
+     "see": "the seller’s word stands at the top",
+     "means": "who gains by it?",
+     "next": "move it down, or find somebody who gains nothing"
+    },
+    {
+     "see": "one slip fits neither claim",
+     "means": "some evidence is only near the subject",
+     "next": "leave it out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-three-doubts",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our stairwell needs a second light."
+     },
+     {
+      "c": "The small bakery should get a stand at the school fair."
+     },
+     {
+      "c": "Reading a story twice is worth the time."
+     },
+     {
+      "c": "The park needs a tap for drinking water."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: {c}",
+   "ask": "write three doubts a reader could have: How often? How do you know? What is it like? Has it been tried? | for each doubt write down which kind of evidence would answer it: a count, a test, somebody who knows, one person’s story, an example from elsewhere | make up a piece for each and write “invented” beside it; or find real ones | write the paragraph: claim, then piece and doubt by doubt | check three marks: no two pieces are of the same kind; each has a sentence that says what it shows; the strongest does not stand in the middle, where it is overlooked | take one piece away: which doubt comes back?",
+   "watch": [
+    {
+     "see": "all your pieces are numbers",
+     "means": "then all doubts are “how many”",
+     "next": "let one person speak"
+    },
+    {
+     "see": "a story stands there alone",
+     "means": "it moves, but it is one",
+     "next": "put a count beside it"
+    },
+    {
+     "see": "the paragraph reads like a list",
+     "means": "the sentences that say what it shows are missing",
+     "next": "after each piece: “So …”"
+    },
+    {
+     "see": "you cannot think of a doubt",
+     "means": "you agree with yourself",
+     "next": "play somebody who has to pay for it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling number, case, expert and analogy apart": "evidence-types-in-writing",
+  "judging a website": "evaluating-source-credibility-online",
+  "the step from evidence to claim": "claim-evidence-connection"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "which study design answers which question: plain reasoning, no page opened",
+  "all claims, numbers and persons are ours and invented"
+ ],
+ "lines": {
+  "weak": "This evidence is weaker for the claim than it looks. Why?",
+  "weak.f": "one or two cases stand for many",
+  "weak.o": "it shows a thing near the claim, not the claim",
+  "weak.g": "somebody has a stake in the answer",
+  "weak.a": "what was measured has changed since",
+  "weak.f1": "One bike says little about all of them.",
+  "weak.f2": "Two people in one class are far from all left-handers.",
+  "weak.f3": "One story out of all her work.",
+  "weak.f4": "One ride on one day.",
+  "weak.f5": "One man is not a town.",
+  "weak.f6": "One pot is one soil.",
+  "weak.f7": "One night and one morning.",
+  "weak.f8": "One reader, one opening.",
+  "weak.o1": "Fast is not the same as safe.",
+  "weak.o2": "Parents were asked, not pupils.",
+  "weak.o3": "Tickets count visitors, not thoughts.",
+  "weak.o4": "Wood takes glue in another way than glass.",
+  "weak.o5": "Work and happiness are two matters.",
+  "weak.o6": "Kind staff does not show the way.",
+  "weak.o7": "Photos do not measure how it stands.",
+  "weak.o8": "Length does not tell how many people read it.",
+  "weak.g1": "The makers sell more if you believe it.",
+  "weak.g2": "A new floor would be his sale.",
+  "weak.g3": "The goal counts only if he is right.",
+  "weak.g4": "The poster wants to fill seats.",
+  "weak.g5": "The head of the course lives on it.",
+  "weak.g6": "Bakers are fond of their own cake.",
+  "weak.g7": "A present makes it harder to find fault.",
+  "weak.g8": "He is praising himself.",
+  "weak.a1": "Telephones have spread since 1930.",
+  "weak.a2": "People have come and gone since 1965.",
+  "weak.a3": "New roads may have been built.",
+  "weak.a4": "Reading habits have changed greatly since then.",
+  "weak.a5": "Hours change within a generation.",
+  "weak.a6": "New words have come in since.",
+  "weak.a7": "Water can change within weeks.",
+  "weak.a8": "Somebody may have done it since.",
+  "help.i1": "Which piece should the writer add?",
+  "help.i1.why": "“How often?” asks for a count.",
+  "help.i2": "Which piece should the writer add?",
+  "help.i2.why": "A case shows what stands behind the number.",
+  "help.i3": "Which piece should the writer add?",
+  "help.i3.why": "To rule out the sun, compare with and without.",
+  "help.i4": "Which piece should the writer add?",
+  "help.i4.why": "Here somebody who knows bells has to look.",
+  "help.i5": "Which piece should the writer add?",
+  "help.i5.why": "A feeling is best told by the one who had it.",
+  "help.i6": "Which piece should the writer add?",
+  "help.i6.why": "A case shows that it can be done.",
+  "help.i7": "Which piece should the writer add?",
+  "help.i7.why": "Drawn by lot, the pupils stand for all.",
+  "help.i8": "Which piece should the writer add?",
+  "help.i8.why": "The hand is a new kind of proof; the ink is settled.",
+  "help.i9": "Which piece should the writer add?",
+  "help.i9.why": "The doubt is about today’s weight.",
+  "help.i10": "Which piece should the writer add?",
+  "help.i10.why": "For a claim about a text, the text itself speaks.",
+  "help.i11": "Which piece should the writer add?",
+  "help.i11.why": "Twenty bags show whether it is a habit.",
+  "help.i12": "Which piece should the writer add?",
+  "help.i12.why": "A test measures; a survey asks for beliefs.",
+  "help.i13": "Which piece should the writer add?",
+  "help.i13.why": "Tasting blind answers exactly this doubt.",
+  "help.i14": "Which piece should the writer add?",
+  "help.i14.why": "The map does not depend on anybody’s memory.",
+  "help.i15": "Which piece should the writer add?",
+  "help.i15.why": "The other wood shows what happened without the road.",
+  "help.i16": "Which piece should the writer add?",
+  "help.i16.why": "What happens in the story carries the claim.",
+  "help.i17": "Which piece should the writer add?",
+  "help.i17.why": "Ordinary days answer the doubt about the fair.",
+  "help.i18": "Which piece should the writer add?",
+  "help.i18.why": "The town gains nothing by a good result.",
+  "help.i19": "Which piece should the writer add?",
+  "help.i19.why": "The doubt asks for another worth than money.",
+  "help.i20": "Which piece should the writer add?",
+  "help.i20.why": "People who study words have looked it up.",
+  "help.i21": "Which piece should the writer add?",
+  "help.i21.why": "The doubt is about learning.",
+  "help.i22": "Which piece should the writer add?",
+  "help.i22.why": "The photo shows the move itself.",
+  "help.i23": "Which piece should the writer add?",
+  "help.i23.why": "The doubt is about who was tested.",
+  "help.i24": "Which piece should the writer add?",
+  "help.i24.why": "The draft was there when it happened.",
+  "help.i25": "Which piece should the writer add?",
+  "help.i25.why": "Minutes can be measured.",
+  "help.i26": "Which piece should the writer add?",
+  "help.i26.why": "Thirty beginners of all kinds answer it.",
+  "help.i27": "Which piece should the writer add?",
+  "help.i27.why": "She can say what the numbers leave out.",
+  "help.i28": "Which piece should the writer add?",
+  "help.i28.why": "The lab has no lock to sell.",
+  "help.i29": "Which piece should the writer add?",
+  "help.i29.why": "“How much” asks for a measure.",
+  "help.i30": "Which piece should the writer add?",
+  "help.i30.why": "Before and after shows a change."
+ }
+}

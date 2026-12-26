@@ -1,0 +1,203 @@
+{
+ "title": "Atomic number and identity",
+ "intro": "You are learning why the number of protons settles which element an atom is. Neutrons and electrons can differ, and the element stays.",
+ "errors": {
+  "takes-the-mass": {
+   "means": "You may have added protons and neutrons.",
+   "next": "Cross out the neutrons, because only protons count for the element."
+  },
+  "takes-the-electrons": {
+   "means": "You may be going by the electrons.",
+   "next": "Find how many protons the text gives, since electrons come and go."
+  },
+  "takes-the-neutrons": {
+   "means": "You may be going by the neutrons.",
+   "next": "Look for the atomic number, which counts protons."
+  },
+  "off-by-one": {
+   "means": "You may have landed on the neighbor.",
+   "next": "Put your finger on the number and count along the row again."
+  },
+  "charge-the-wrong-way": {
+   "means": "The charge may have been counted the wrong way round.",
+   "next": "Remember that plus means fewer electrons than protons."
+  },
+  "tell-as-y": {
+   "means": "A clue that sounds exact can seem to name one element.",
+   "next": "Try to name two elements that fit it."
+  },
+  "tell-as-n": {
+   "means": "A question without the word “protons” can look unsettled.",
+   "next": "Check whether the protons can be worked out from a neutral atom or a mass number."
+  }
+ },
+ "tasks": {
+  "who-am-i": {
+   "title": "Who am I?",
+   "about": "This checks that you can find the element, the protons or the electrons from what is given."
+  },
+  "is-it-settled": {
+   "title": "Is it settled?",
+   "about": "This checks that you can tell whether the facts are enough to name the element."
+  },
+  "riddle-with-one-answer": {
+   "title": "One-answer riddle",
+   "materials": "a periodic table, printed or in a book; five slips of paper; a pencil",
+   "setup": "Write riddles about elements. Do not use the word “protons”.\nThis time every riddle must use {w}.",
+   "say": "1. Write three clues for one element.\n2. Search the table for a second element that fits. If you find one, add a clue.\n3. Write the solution on the back. Here is an example:\n{r}\n4. Leave the slips for a day and solve them again, or give them to a partner.",
+   "watch": [
+    {
+     "see": "If your clue fits three elements:",
+     "means": "It does not yet fix the number of protons.",
+     "next": "Add a charge, a mass number or a neighbor."
+    },
+    {
+     "see": "If you use color or weight as the only clue:",
+     "means": "Such things describe but do not settle.",
+     "next": "Keep them as an extra clue."
+    },
+    {
+     "see": "If you take the decimal number in the table for the atomic number:",
+     "means": "The decimal number is the average atomic mass.",
+     "next": "Use the whole number."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "“neutral, 13 electrons”: aluminum": "“Neutral, 13 electrons.” The answer is aluminum.",
+    "“2+ and 10 electrons”: magnesium": "“Charge 2+ and 10 electrons.” The answer is magnesium.",
+    "“mass number 31, 16 neutrons”: phosphorus": "“Mass number 31, 16 neutrons.” The answer is phosphorus.",
+    "“right after argon”: potassium": "“Right after argon.” The answer is potassium.",
+    "“was number 7, took in one proton”: oxygen": "“I was number 7 and took in one proton.” The answer is oxygen.",
+    "“three times the atomic number of oxygen (8)”: chromium": "“Three times the atomic number of oxygen, which is 8.” The answer is chromium."
+   }
+  },
+  "mend-the-element-claim": {
+   "title": "Mend the claim",
+   "materials": "a periodic table, paper and pencil",
+   "setup": "Somebody writes:\n“{x}”",
+   "say": "1. Name the two things that are mixed up.\n2. Find an example in the table that breaks the claim. Then compare:\n{e}\n3. Write one true sentence with “protons” in it.\n4. What would have to happen in the atom for the first version to come true?",
+   "watch": [
+    {
+     "see": "If you say “the atom has changed, so the element has changed”:",
+     "means": "It depends on what has changed: electrons, neutrons or protons.",
+     "next": "Make a small table with those three rows."
+    },
+    {
+     "see": "If you ask whether protons can change at all:",
+     "means": "They can, in radioactive decay, in stars and in accelerators.",
+     "next": "Look up how element 113 was made."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "it has 10 electrons like neon but still 11 protons: it is a sodium ion": "It has 10 electrons like neon but still 11 protons: it is a sodium ion.",
+    "both have 6 protons; only the neutrons differ": "Both have 6 protons; only the neutrons differ.",
+    "of protons: cobalt (27) is slightly heavier than nickel (28) and yet comes first": "Of protons: cobalt (27) is slightly heavier than nickel (28) and yet comes first.",
+    "there are no half protons; new ones can only come at the end": "There are no half protons; new ones can only come at the end.",
+    "fire moves only electrons and whole atoms; the protons in the nucleus stay": "Fire moves only electrons and whole atoms; the protons in the nucleus stay.",
+    "argon, potassium and calcium all have atoms with mass number 40": "Argon, potassium and calcium all have atoms with mass number 40.",
+    "each gold atom keeps its 79 protons wherever it is": "Each gold atom keeps its 79 protons wherever it is."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i1.why": "8 protons make it oxygen.",
+  "num.i2": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i2.why": "11 protons make it sodium, here as an ion.",
+  "num.i3": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i3.why": "7 protons make it nitrogen.",
+  "num.i4": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i4.why": "9 protons make it fluorine, here as an ion.",
+  "num.i5": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i5.why": "12 protons make it magnesium, here as an ion.",
+  "num.i6": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i6.why": "6 protons make it carbon.",
+  "num.i7": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i7.why": "13 protons make it aluminum, here as an ion.",
+  "num.i8": "Which element is it? C 6, N 7, O 8, F 9, Ne 10, Na 11, Mg 12, Al 13. Tap one. Then tap the check mark.",
+  "num.i8.why": "10 protons make it neon.",
+  "num.i9": "Oxygen is number 8. How many protons does this atom have for certain? Tap one. Then tap the check mark.",
+  "num.i9.why": "Atomic number 8 means 8 protons.",
+  "num.i10": "How many electrons? Tap one. Then tap the check mark.",
+  "num.i10.why": "A neutral atom has as many electrons as protons.",
+  "num.i11": "How many protons? Tap one. Then tap the check mark.",
+  "num.i11.why": "The atomic number counts the protons.",
+  "num.i12": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i12.why": "It is neutral, so 47 electrons mean 47 protons.",
+  "num.i13": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i13.why": "Two electrons are missing: 18 + 2 = 20.",
+  "num.i14": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i14.why": "There is one electron too many: 18 − 1 = 17.",
+  "num.i15": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i15.why": "One electron is missing: 10 + 1 = 11.",
+  "num.i16": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i16.why": "There are two electrons too many: 10 − 2 = 8.",
+  "num.i17": "What is its atomic number? Tap one. Then tap the check mark.",
+  "num.i17.why": "Three electrons are missing: 10 + 3 = 13.",
+  "num.i18": "How many electrons does the ion have? Tap one. Then tap the check mark.",
+  "num.i18.why": "A 1+ ion has one electron fewer than protons.",
+  "num.i19": "How many electrons does the ion have? Tap one. Then tap the check mark.",
+  "num.i19.why": "A 2− ion has two electrons more than protons.",
+  "num.i20": "How many electrons does the ion have? Tap one. Then tap the check mark.",
+  "num.i20.why": "26 − 3 = 23.",
+  "num.i21": "What is the atomic number? Tap one. Then tap the check mark.",
+  "num.i21.why": "40 − 22 = 18.",
+  "num.i22": "What is the atomic number? Tap one. Then tap the check mark.",
+  "num.i22.why": "64 − 35 = 29.",
+  "num.i23": "What is its new number? Tap one. Then tap the check mark.",
+  "num.i23.why": "15 − 1 = 14, so it is another element now.",
+  "num.i24": "What is its number now? Tap one. Then tap the check mark.",
+  "num.i24.why": "Neutrons do not change the number.",
+  "num.i25": "What is its new number? Tap one. Then tap the check mark.",
+  "num.i25.why": "Only the 2 protons count: 88 − 2 = 86.",
+  "num.i26": "Which number is the new nucleus? Tap one. Then tap the check mark.",
+  "num.i26.why": "7 + 2 − 1 = 8, oxygen.",
+  "num.i27": "How many protons came together? Tap one. Then tap the check mark.",
+  "num.i27.why": "83 + 30 = 113.",
+  "num.i28": "Which one comes first? Tap one. Then tap the check mark.",
+  "num.i28.why": "The order follows the protons, not the weight.",
+  "num.i29": "How many elements are these? Tap one. Then tap the check mark.",
+  "num.i29.why": "Both have 17 protons: chlorine.",
+  "num.i30": "How many elements are these? Tap one. Then tap the check mark.",
+  "num.i30.why": "Three proton numbers, three elements.",
+  "num.i31": "How many elements are these? Tap one. Then tap the check mark.",
+  "num.i31.why": "All have 26 protons: iron.",
+  "tell": "Do these facts settle which element it is? Tap one. Then tap the check mark.",
+  "tell.y": "The protons are given, or can be worked out.",
+  "tell.n": "More than one element fits.",
+  "tell.r1": "50 protons make it tin.",
+  "tell.r2": "Then it has 36 protons.",
+  "tell.r3": "Atomic number 3 is lithium.",
+  "tell.r4": "39 − 20 = 19 protons, which is potassium.",
+  "tell.r5": "It has 55 protons.",
+  "tell.r6": "It is number 79, gold.",
+  "tell.r7": "It is number 22.",
+  "tell.r8": "23 − 12 = 11 protons, which is sodium.",
+  "tell.r9": "It has 34 protons.",
+  "tell.r10": "Now it is carbon.",
+  "tell.r11": "It has 7 electrons and so 7 protons.",
+  "tell.r12": "It has 12 protons.",
+  "tell.r13": "Moseley’s X-ray method gives the number of protons.",
+  "tell.r14": "Each proton brings one positive charge, so there are 92.",
+  "tell.r15": "Then it is silver.",
+  "tell.r16": "Electrons do not matter for that.",
+  "tell.r17": "Argon, potassium and calcium can all have 20 neutrons.",
+  "tell.r18": "It could be argon, potassium or calcium.",
+  "tell.r19": "It could be sodium, fluorine, magnesium or another.",
+  "tell.r20": "Most metals do both.",
+  "tell.r21": "Many gases are like that.",
+  "tell.r22": "It could be magnesium, calcium, iron or another.",
+  "tell.r23": "That holds for any element.",
+  "tell.r24": "Very many kinds of atoms have an odd mass number.",
+  "tell.r25": "It could be chlorine, potassium, calcium or another.",
+  "tell.r26": "Nitrogen 14 and carbon 14 both fit.",
+  "tell.r27": "The protons before are not given.",
+  "tell.r28": "Many light atoms are like that.",
+  "tell.r29": "Dozens of elements are heavier than iron.",
+  "tell.r30": "Sulfur and gold are both yellow.",
+  "tell.r31": "Nearly all heavy atoms do.",
+  "tell.r32": "Many elements did."
+ }
+}

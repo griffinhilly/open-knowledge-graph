@@ -1,0 +1,160 @@
+{
+  "title": "Writing expressions",
+  "intro": "You are learning to turn words into an expression, and an expression back into words.",
+  "errors": {
+    "mixes-up-less-than-and-is-less-than": {
+      "means": "“Less than” takes away, but “is less than” compares.",
+      "next": "Try the words with 12 in place of the letter."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "takes-the-letter-for-a-thing": {
+      "means": "A letter stands for a number, not for a thing.",
+      "next": "Say “the number of” before the thing."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "forgets-the-units": {
+      "means": "The units are mixed here.",
+      "next": "Change everything to one unit first."
+    },
+    "takes-the-area-for-the-way-around": {
+      "means": "This gives the area, but the question asks for the way around.",
+      "next": "Add all four sides."
+    },
+    "gives-another-number-from-the-story": {
+      "means": "This is not the number the question asks for.",
+      "next": "Read the question again and name its unit."
+    },
+    "swaps-the-once-and-the-each": {
+      "means": "You mixed up what comes once and what comes each time.",
+      "next": "Ask what happens for 0 and for 1 more."
+    },
+    "takes-times-for-plus": {
+      "means": "You mixed up multiplying with adding.",
+      "next": "Try the words with a small number."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "mixes-up-expression-and-equation": {
+      "means": "Only an equation says that two sides are equal.",
+      "next": "Look for the word “is” and the equals sign."
+    },
+    "does-not-see-the-same-thing": {
+      "means": "Two ways of writing can mean the same thing.",
+      "next": "Put the same number into both."
+    }
+  },
+  "tasks": {
+    "words-to-an-expression": {
+      "title": "Words to an expression",
+      "about": "This checks that you can write phrases and prices as expressions."
+    },
+    "which-part-is-the-group": {
+      "title": "Which part is the group?",
+      "about": "This checks that you know where parentheses are needed."
+    },
+    "words-and-letters-both-ways": {
+      "title": "Both ways",
+      "about": "This checks that you can translate both ways and find slips."
+    },
+    "why-the-trick-works": {
+      "title": "Why the trick works",
+      "materials": "paper, a pencil; a partner if you like",
+      "setup": "The trick: think of a number, {t}.",
+      "say": "1. Try it with 7.\nCheck: {z}.\nThen try 0 and −2.\n2. What does the end have to do with the start? Guess a rule.\n3. Write the trick as one expression for the number n, step by step.\nCheck: {e}.\n4. Why are parentheses needed?\n5. Simplify it.\nCheck: {r}.\n6. Say why the trick works for every number.\n7. Invent a trick whose end is always the start number. Write its expression.",
+      "watch": [
+        {
+          "see": "If you left out the parentheses:",
+          "means": "Then the next step reaches only a part.",
+          "next": "Put in 7 and compare with your trial."
+        },
+        {
+          "see": "If you say it worked for three numbers, so it always works:",
+          "means": "Examples do not cover all numbers, but the expression does.",
+          "next": "Simplify it and see."
+        },
+        {
+          "see": "If your new trick ends at the same number for everybody:",
+          "means": "The number n was taken away on the way.",
+          "next": "Say what happened to n, since that is a trick too."
+        },
+        {
+          "see": "If you undid the steps one by one:",
+          "means": "That is a good way to invent a trick.",
+          "next": "Add one step that is harder to see through."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "wexp.i1": "Which expression is it? Tap one. Then tap the check mark.",
+    "wexp.i1.why": "Start with n and take 8 away. For n = 12 it is 4.",
+    "wexp.i2": "Which one says this whole sentence? Tap one. Then tap the check mark.",
+    "wexp.i2.why": "With “is” it compares two numbers. Nothing is taken away.",
+    "wexp.i3": "How do you write that? Tap one. Then tap the check mark.",
+    "wexp.i3.why": "“The sum of n and 2” is one number. All of it is tripled.",
+    "wexp.i4": "Which expression fits these words? Tap one. Then tap the check mark.",
+    "wexp.i4.why": "Only n is tripled. The 2 comes after the comma.",
+    "wexp.i5": "How does it look with signs? Tap one. Then tap the check mark.",
+    "wexp.i5.why": "First divide n by 3. Then take 2 away.",
+    "wexp.i6": "What is that as an expression? Tap one. Then tap the check mark.",
+    "wexp.i6.why": "“From 12” tells you where you start.",
+    "wexp.i7": "Which words fit? Tap one. Then tap the check mark.",
+    "wexp.i7.why": "The difference x − 7 stands in parentheses, so all of it is tripled.",
+    "wexp.i8": "How do you read this one? Tap one. Then tap the check mark.",
+    "wexp.i8.why": "Only x is divided by 2.",
+    "wexp.i9": "How much does Ben have? Tap one. Then tap the check mark.",
+    "wexp.i9.why": "Twice as much is 2a, and 8 more is + 8.",
+    "wexp.i10": "How many pencils are in that cup? Tap one. Then tap the check mark.",
+    "wexp.i10.why": "First the share, then 2 more.",
+    "wexp.i11": "Which whole number comes right after n? Tap one. Then tap the check mark.",
+    "wexp.i11.why": "One more than n: for n = 7 it must be 8. A letter is not a place in the alphabet here.",
+    "wexp.i12": "Which one is even for every whole number n? Tap one. Then tap the check mark.",
+    "wexp.i12.why": "Twice a whole number is even. For n = 1 the others give 3 and 5.",
+    "wexp.i13": "Which one is odd for every whole number n? Tap one. Then tap the check mark.",
+    "wexp.i13.why": "2n is even, and one more is odd. For n = 1, the expression n + 1 gives 2. For n = 2, the expression 3n gives 6.",
+    "wexp.i14": "How many days is that? Tap one. Then tap the check mark.",
+    "wexp.i14.why": "Each week has 7 days.",
+    "wexp.i15": "How many cents is that? Tap one. Then tap the check mark.",
+    "wexp.i15.why": "q + n counts the coins, not the cents.",
+    "wexp.i16": "How old is the younger brother? Tap one. Then tap the check mark.",
+    "wexp.i16.why": "Three years are taken from the age of Mia.",
+    "wexp.i17": "How long is it all the way around? Tap one. Then tap the check mark.",
+    "wexp.i17.why": "Two sides w and two sides w + 5: 2w + 2w + 10.",
+    "wexp.i18": "What does the line tell you? Tap one. Then tap the check mark.",
+    "wexp.i18.why": "2b is what they cost. It is taken from the 15.",
+    "wexp.i19": "What does the 3 mean here? Tap one. Then tap the check mark.",
+    "wexp.i19.why": "7 chairs belong to each table. The 3 are added once.",
+    "wexp.i20": "Which phrase needs parentheses? Tap one. Then tap the check mark.",
+    "wexp.i20.why": "6(x + 2). The others are both 6x + 2.",
+    "wexp.i21": "What is that in letters? Tap one. Then tap the check mark.",
+    "wexp.i21.why": "The product comes first, then 4 is added.",
+    "wexp.i22": "How can you test it? Tap one. Then tap the check mark.",
+    "wexp.i22.why": "5 less than 12 is 7. Only n − 5 gives that.",
+    "wexp.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "wexp.i23.why": "Start with 2n and take 3 away: 2n − 3.",
+    "wexp.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "wexp.i24.why": "The whole sum is divided: (x + 6)/2.",
+    "wexp.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "wexp.i25.why": "You start with 10 and take 4k away. For k = 2 it is 2.",
+    "wexp.i26": "What must be mended? Tap one. Then tap the check mark.",
+    "wexp.i26.why": "A letter stands for a number. Say which number before you write the expression.",
+    "wexp.i27": "What do you pay now? Tap one. Then tap the check mark.",
+    "wexp.i27.why": "80% are left to pay. 0.2p is what you save.",
+    "wexp.i28": "Which expression is it? Tap one. Then tap the check mark.",
+    "wexp.i28.why": "First the sum, then its square. For 1 and 2 it is 9, and a² + b² is 5.",
+    "wexp.i29": "Which line says all of it? Tap one. Then tap the check mark.",
+    "wexp.i29.why": "“Is” becomes an equals sign. n + 6 alone says nothing about 20.",
+    "wexp.i30": "How many kilometers is that in each hour? Tap one. Then tap the check mark.",
+    "wexp.i30.why": "For t = 2 it must be 30.",
+    "wexp.i31": "Which one does not belong? Tap one. Then tap the check mark.",
+    "wexp.i31.why": "For n = 20 the share is 5. 4/n would be 4 ÷ 20 = 0.2."
+  }
+}

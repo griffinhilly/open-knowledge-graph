@@ -1,0 +1,214 @@
+{
+  "title": "Turning “if” sentences round",
+  "intro": "You are learning to make three new sentences from “if P, then Q.” Then you ask which of them must be true.",
+  "errors": {
+    "taken-for-converse": {
+      "means": "The two parts have changed places, which is what the converse does.",
+      "next": "Look for a “not.” The converse has none."
+    },
+    "taken-for-inverse": {
+      "means": "There is a “not” in both parts, which is what the inverse has.",
+      "next": "Look whether the parts have changed places too."
+    },
+    "taken-for-contrapositive": {
+      "means": "It is the longest word, so it can seem to fit the most changes.",
+      "next": "It needs both: places changed and “not” in both parts."
+    },
+    "fits-both-ways": {
+      "means": "A case with both parts true comes to mind first.",
+      "next": "A case that fits breaks nothing. Look for one that does not."
+    },
+    "outside-both": {
+      "means": "A case with neither part true does not look like the rule at all.",
+      "next": "Ask: is the if-part of the converse true here?"
+    },
+    "no-exception-seen": {
+      "means": "The original is true, and turned round it sounds just as good.",
+      "next": "Look for a case with the second feature and without the first."
+    },
+    "believes-in-an-exception": {
+      "means": "Converses are often false, so this one can seem false too.",
+      "next": "Not always. Go through both parts."
+    }
+  },
+  "tasks": {
+    "which-form": {
+      "title": "Which form?",
+      "about": "This checks whether you can tell the converse, the inverse and the contrapositive apart."
+    },
+    "does-it-hold-turned-round": {
+      "title": "Turned round",
+      "about": "This checks whether you can find a case that breaks the converse, or see that none does."
+    },
+    "four-corners": {
+      "title": "Four corners",
+      "materials": "two sheets of paper, pencil",
+      "setup": "The original: {o}",
+      "say": "Fold a sheet twice into four fields.\nWrite the original, converse (turned round), inverse (both denied) and contrapositive (turned and denied).\nIn each field, write a case that breaks it, or “holds.” Try: {c}.\nLink the fields with the same result.\nCompare: {x}.\nFill a second sheet with your own sentence. What would a case need to break the original? The contrapositive?",
+      "watch": [
+        {
+          "see": "If the “not” slipped to a wrong place:",
+          "means": "“Not all sides are equal” differs from “all sides are not equal.”",
+          "next": "Read the denied part alone. Is it true just when the part is false?"
+        },
+        {
+          "see": "If the converse holds in your example:",
+          "means": "That can happen.",
+          "next": "Take another original, such as “If it is a dog, ...”."
+        },
+        {
+          "see": "If the diagonal fields have different results:",
+          "means": "That cannot be.",
+          "next": "Take the case that breaks one and check it on the other."
+        },
+        {
+          "see": "If the last question is hard:",
+          "means": "A small table helps: first part true or false, second part true or false.",
+          "next": "Which line breaks which field?"
+        }
+      ],
+      "values": {
+        "original and contrapositive true; converse and inverse broken by the rhombus": "original and contrapositive true, converse and inverse broken by the rhombus",
+        "original and contrapositive true; converse and inverse broken by 6": "original and contrapositive true, converse and inverse broken by 6",
+        "all four false; 2 breaks original and contrapositive; 9 breaks converse and inverse": "all four false. 2 breaks original and contrapositive, and 9 breaks converse and inverse",
+        "all four are true: one may say “if and only if”": "all four are true, so you may say “if and only if”"
+      }
+    },
+    "turned-round-in-daily-life": {
+      "title": "Turned round at home",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Somebody says:\n{t}",
+      "say": "Write the rule as “if ..., then ...”. Write what the speaker makes of it the same way.\nIs that the converse (turned round), the inverse (both denied) or the contrapositive (both)?\nCompare: {w}.\nDoes it follow from the rule? Find a case that shows it, or say why there is none.\nCompare: {x}.\nWrite a friendly answer. Then listen today for a sentence somebody turns round.",
+      "watch": [
+        {
+          "see": "If the rule on the poster has no “if”:",
+          "means": "Many rules hide it.",
+          "next": "Write “Champions eat oats” as “If somebody is a champion, then ...”."
+        },
+        {
+          "see": "If the conclusion seems likely all the same:",
+          "means": "A wet street often does mean rain, but likely is not “follows.”",
+          "next": "Write what else could have made it wet."
+        },
+        {
+          "see": "If you mixed up converse and inverse:",
+          "means": "Turning round and denying both can feel alike.",
+          "next": "Converse means turned. Inverse means denied."
+        },
+        {
+          "see": "If all turned sentences look wrong to you now:",
+          "means": "The contrapositive is right.",
+          "next": "Look at the cake once more."
+        }
+      ],
+      "values": {
+        "if champion, then oats; not: if oats, then champion": "if champion, then oats, but not: if oats, then champion",
+        "a cleaning truck also makes it wet": "a cleaning truck also makes the street wet",
+        "he may train on Friday with another group": "Tim may train on Friday with another group",
+        "right: if not clean, then not done": "it is right: if not clean, then not done"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The parts have changed places, with no “not” added: “a figure has four corners” now comes first.",
+    "g1.r2": "Same order as before, but each part is denied: “a figure is not a square” still comes first.",
+    "g1.r3": "Places changed and each part denied: “a figure does not have four corners” now comes first.",
+    "g1.r4": "The parts have changed places, with no “not” added: “the dog barks” now comes first.",
+    "g1.r5": "Same order as before, but each part is denied: “the bell does not ring” still comes first.",
+    "g1.r6": "Places changed and each part denied: “the dog does not bark” now comes first.",
+    "g1.r7": "The parts have changed places, with no “not” added: “a number is even” now comes first.",
+    "g1.r8": "Same order as before, but each part is denied: “a number does not end in 0” still comes first.",
+    "g1.r9": "Places changed and each part denied: “a number is not even” now comes first.",
+    "g1.r10": "The parts have changed places, with no “not” added: “the shop is shut” now comes first.",
+    "g1.r11": "Same order as before, but each part is denied: “it is not Sunday” still comes first.",
+    "g1.r12": "Places changed and each part denied: “the shop is not shut” now comes first.",
+    "g1.r13": "The parts have changed places, with no “not” added: “Leo is here” now comes first.",
+    "g1.r14": "Same order as before, but each part is denied: “Kim is not here” still comes first.",
+    "g1.r15": "Places changed and each part denied: “Leo is not here” now comes first.",
+    "g1.r16": "The parts have changed places, with no “not” added: “an animal has whiskers” now comes first.",
+    "g1.r17": "Same order as before, but each part is denied: “an animal is not a cat” still comes first.",
+    "g1.r18": "Places changed and each part denied: “an animal does not have whiskers” now comes first.",
+    "g1.r19": "The parts have changed places, with no “not” added: “the switch is down” now comes first.",
+    "g1.r20": "Same order as before, but each part is denied: “the lamp is not on” still comes first.",
+    "g1.r21": "Places changed and each part denied: “the switch is not down” now comes first.",
+    "g1.r22": "The parts have changed places, with no “not” added: “you live in Peru” now comes first.",
+    "g1.r23": "Same order as before, but each part is denied: “you do not live in Lima” still comes first.",
+    "g1.r24": "Places changed and each part denied: “you do not live in Peru” now comes first.",
+    "g1.r25": "The parts have changed places, with no “not” added: “the flag is red” now comes first.",
+    "g1.r26": "Same order as before, but each part is denied: “the ice is not thin” still comes first.",
+    "g1.r27": "Places changed and each part denied: “the flag is not red” now comes first.",
+    "g1.r28": "The parts have changed places, with no “not” added: “a word has six letters” now comes first.",
+    "g1.r29": "Same order as before, each part denied: “a word is not rhythm” still comes first.",
+    "g1.r30": "Places changed and each part denied: “a word does not have six letters” now comes first.",
+    "g1.r31": "The parts have changed places, with no “not” added: “the cup is warm” now comes first.",
+    "g1.r32": "Same order as before, but each part is denied: “the tea is not hot” still comes first.",
+    "g1.r33": "Places changed and each part denied: “the cup is not warm” now comes first.",
+    "g1.r34": "The parts have changed places, with nothing denied: “a plant has no flowers” now comes first.",
+    "g1.r35": "Same order as before, but each part is denied: “a plant is not a fern” still comes first.",
+    "g1.r36": "Places changed and each part denied: “a plant has flowers” now comes first.",
+    "g1": "The first sentence is the original. What is the new one? Tap one. Then tap the check mark.",
+    "g1.c": "converse: places changed",
+    "g1.i": "inverse: both parts denied, same places",
+    "g1.t": "contrapositive: places changed and both parts denied",
+    "g2.i1": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i1.why": "Converse: if it is an animal, it is a dog. A horse is an animal and no dog.",
+    "g2.i2": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i2.why": "Converse: if it is even, it is divisible by 6. 8 is even, and 6 does not go into it.",
+    "g2.i3": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i3.why": "Converse: if it ends in one of these digits, it is even. That always holds.",
+    "g2.i4": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i4.why": "Whoever is in Luxor is in Egypt and not in Cairo.",
+    "g2.i5": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i5.why": "Converse: three equal angles, then three equal sides. In triangles this holds.",
+    "g2.i6": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i6.why": "An oak is a plant and no rose.",
+    "g2.i7": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i7.why": "Tuesday always has a Monday before it.",
+    "g2.i8": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i8.why": "“Fish” has an i and does not end in “-ing.”",
+    "g2.i9": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i9.why": "The rectangle has four right angles and is no square.",
+    "g2.i10": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i10.why": "Converse: if x = 7, then x + 3 = 10. That is right as well.",
+    "g2.i11": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i11.why": "-5 times -5 is 25, and yet x is not 5.",
+    "g2.i12": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i12.why": "Only February has fewer than 30 days, 28 or 29.",
+    "g2.i13": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i13.why": "September has 30 days and is not June.",
+    "g2.i14": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i14.why": "A whole number that ends in 0 is ten times something.",
+    "g2.i15": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i15.why": "On a frosty night it is cold, and no snow falls.",
+    "g2.i16": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i16.why": "A truck has wheels and is no bus.",
+    "g2.i17": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i17.why": "Both say the same thing, seen from two sides.",
+    "g2.i18": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i18.why": "On its edge it does not show tails, and it does not show heads.",
+    "g2.i19": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i19.why": "The drummer plays an instrument and no violin.",
+    "g2.i20": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i20.why": "4 + 6 = 10 is even, and the two are not odd.",
+    "g2.i21": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i21.why": "Whatever is multiplied by 0 gives 0.",
+    "g2.i22": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i22.why": "A trout lives in water and is no whale.",
+    "g2.i23": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i23.why": "2024 was a leap year, and 400 does not go into it.",
+    "g2.i24": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i24.why": "Parallel lines never meet: that is what the word means.",
+    "g2.i25": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i25.why": "Half full is not empty, and not full either.",
+    "g2.i26": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i26.why": "70 is above 50 and not above 100.",
+    "g2.i27": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i27.why": "2020 was a leap year, and people were born on its other days, too.",
+    "g2.i28": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i28.why": "An odd number is never even. 0 is even, so it does not break anything.",
+    "g2.i29": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i29.why": "“Level” reads the same backward and is another word.",
+    "g2.i30": "The sentence is true. Now turn it round. Which case breaks the converse? Tap one. Then tap the check mark.",
+    "g2.i30.why": "By day we mean just this: the sun is up, behind clouds or not."
+  }
+}

@@ -1,0 +1,562 @@
+{
+ "topic": "geometric-sequences",
+ "learner": "self",
+ "understand": {
+  "ratio": "each term is the one before times the same number, the common ratio r",
+  "find": "r is any term divided by the term before it",
+  "nth": "aₙ = a₁ · rⁿ⁻¹: from term 1 to term n there are n − 1 steps",
+  "kinds": "r above 1 grows, r between 0 and 1 shrinks toward 0 (positive start), r negative changes the sign each time",
+  "compare": "adding the same number is arithmetic, multiplying by the same number is geometric"
+ },
+ "can": {
+  "ratio": {
+   "claim": "produce",
+   "does": "finds the common ratio"
+  },
+  "nth": {
+   "claim": "produce",
+   "does": "finds a term far down in the list"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells geometric from other sequences, uses the formula in stories and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "draws a branching tree, predicts a far row and explains the exponent"
+  }
+ },
+ "errors": {
+  "takes-a-factor-for-a-step": {
+   "looks": "mixes up adding a number and multiplying by it",
+   "suggests": "the gaps grow or shrink here, the ratio stays",
+   "next": "divide each term by the one before it"
+  },
+  "checks-one-pair-only": {
+   "looks": "tests one pair of terms and stops",
+   "suggests": "one pair always has some ratio",
+   "next": "test every pair of neighbors"
+  },
+  "multiplies-start-and-ratio-first": {
+   "looks": "multiplies the start by the ratio before the power",
+   "suggests": "only the ratio has the exponent",
+   "next": "work out the power first"
+  },
+  "mixes-up-sign-and-size": {
+   "looks": "reads growing or shrinking from the sign of the ratio",
+   "suggests": "the sign makes the terms switch, the size makes them grow or shrink",
+   "next": "write the first four terms"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "swaps-the-two-numbers": {
+   "looks": "takes the ratio for the first term",
+   "suggests": "the number under the power is the ratio; the number in front is term 1",
+   "next": "put 1 in for n and work it out"
+  },
+  "misses-the-second-answer": {
+   "looks": "gives one ratio where two fit",
+   "suggests": "a negative ratio gives the same third term",
+   "next": "a negative number times itself is positive too. Test both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "by-what-is-it-multiplied",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "ratio"
+    ]
+   }
+  },
+  {
+   "id": "far-down-the-list",
+   "can": "nth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "nthGeo"
+    ]
+   }
+  },
+  {
+   "id": "add-or-multiply",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "geom",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5, 15, 45, 135, …",
+      "a": "geometric, times 3",
+      "no": {
+       "arithmetic, plus 10": "checks-one-pair-only",
+       "neither of the two": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "5, 15, 25, 35, …",
+      "a": "arithmetic, plus 10",
+      "no": {
+       "geometric, times 3": "checks-one-pair-only",
+       "neither of the two": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1, 4, 9, 16, …",
+      "a": "neither of the two",
+      "no": {
+       "geometric, times 4": "checks-one-pair-only",
+       "arithmetic, plus 3": "checks-one-pair-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "7, 7, 7, 7, …",
+      "a": "both kinds at once",
+      "no": {
+       "neither of the two": "does-not-test-the-claim",
+       "only arithmetic": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "80, 40, 20, 10, …",
+      "a": "1/2",
+      "no": {
+       "2": "divides-the-wrong-way-around",
+       "−40": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2, −6, 18, −54, …",
+      "a": "−3",
+      "no": {
+       "3": "loses-the-minus",
+       "−8": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "8, 12, 18, 27, …",
+      "a": "1.5",
+      "no": {
+       "4": "takes-a-factor-for-a-step",
+       "2/3": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The first term is 6, the ratio is 2.",
+      "a": "6 · 2⁴",
+      "no": {
+       "6 · 2⁵": "counts-one-step-too-many",
+       "12⁴": "multiplies-start-and-ratio-first"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a₁ = 3 and r = 5",
+      "a": "3 · 5ⁿ⁻¹",
+      "no": {
+       "3 · 5ⁿ": "counts-one-step-too-many",
+       "3 + 5(n − 1)": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "aₙ = 4 · 3ⁿ⁻¹",
+      "a": "4",
+      "no": {
+       "3": "swaps-the-two-numbers",
+       "12": "counts-one-step-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "aₙ = 2 · 10ⁿ⁻¹",
+      "a": "term 4",
+      "no": {
+       "term 3": "counts-one-step-too-few",
+       "term 200": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Term 1 is 5. Term 3 is 45. All terms are positive.",
+      "a": "15",
+      "no": {
+       "9": "may-be-guessing",
+       "25": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Term 1 is 4. Term 3 is 36.",
+      "a": "3 or −3",
+      "no": {
+       "only 3": "misses-the-second-answer",
+       "only 9": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "r = −1/2 and the first term is 40.",
+      "a": "They switch signs and shrink in size.",
+      "no": {
+       "They all are negative and grow.": "mixes-up-sign-and-size",
+       "They switch signs and grow in size.": "mixes-up-sign-and-size"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "r = 0.9 and the first term is 100.",
+      "a": "They shrink but never reach 0.",
+      "no": {
+       "They shrink and reach 0 at term 11.": "takes-a-factor-for-a-step",
+       "They grow, because 0.9 is positive.": "mixes-up-sign-and-size"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Hal: With a negative ratio the terms get smaller and smaller toward 0.",
+      "a": "−2",
+      "no": {
+       "−0.5": "does-not-test-the-claim",
+       "−0.1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mei: A geometric sequence with ratio above 1 always grows.",
+      "a": "−3",
+      "no": {
+       "0.1": "does-not-test-the-claim",
+       "1,000": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The first term and the ratio of a geometric sequence are not 0.",
+      "a": "No, a product of such factors is never 0.",
+      "no": {
+       "Yes, when the ratio is below 1.": "mixes-up-sign-and-size",
+       "Yes, when the ratio is negative.": "mixes-up-sign-and-size"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Offer A: 100 dollars more each week.\nOffer B: 1 dollar in week 1, doubled each week.\nA starts at 100 dollars.",
+      "a": "A: 1,100, B: 1,024",
+      "no": {
+       "A: 1,100, B: 22": "takes-a-factor-for-a-step",
+       "A: 1,100, B: 2,048": "counts-one-step-too-many"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A copy is 80% as large as its original. Then a copy of the copy is made, and so on.\nThe first drawing is 100 mm wide.",
+      "a": "51.2 mm",
+      "no": {
+       "40 mm": "takes-a-factor-for-a-step",
+       "64 mm": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "One person tells 3 people. Each of them tells 3 new people, and so on.\nRound 1 reaches 3 people.",
+      "a": "243",
+      "no": {
+       "15": "takes-a-factor-for-a-step",
+       "81": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A ball bounces back to half its height each time. It is dropped from 64 inches.",
+      "a": "4 inches",
+      "no": {
+       "8 inches": "counts-one-step-too-few",
+       "2 inches": "counts-one-step-too-many"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 4, 20, 100, …\nLine 2: r = 20 − 4 = 16\nLine 3: next term 1,600",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: a₁ = 2, r = 3\nLine 2: a₆ = 2 · 3⁵\nLine 3: a₆ = 6⁵ = 7,776",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 96, 48, 24, …\nLine 2: r = 96/48 = 2\nLine 3: next term 48",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "6, __, 24, 48, …",
+      "a": "12",
+      "no": {
+       "15": "takes-a-factor-for-a-step",
+       "18": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "__, 10, 50, 250, …",
+      "a": "2",
+      "no": {
+       "5": "takes-a-factor-for-a-step",
+       "−30": "takes-a-factor-for-a-step"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You graph term number across and term up for 1, 2, 4, 8, 16.",
+      "a": "a curve that gets steeper",
+      "no": {
+       "a straight line going up": "takes-a-factor-for-a-step",
+       "a curve that gets flatter": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x, 3x, 9x, 27x, …",
+      "a": "3",
+      "no": {
+       "2x": "takes-a-factor-for-a-step",
+       "3x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Term 10 of a sequence with ratio 2 is 1,536.",
+      "a": "768",
+      "no": {
+       "1,534": "takes-a-factor-for-a-step",
+       "3,072": "goes-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tree-of-branches",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 line",
+      "r": "2",
+      "k": "5",
+      "v": "1, 2, 4, 8, 16",
+      "n": "9",
+      "f": "1 · 2⁸",
+      "x": "256",
+      "l": "9"
+     },
+     {
+      "a": "1 line",
+      "r": "3",
+      "k": "4",
+      "v": "1, 3, 9, 27",
+      "n": "7",
+      "f": "1 · 3⁶",
+      "x": "729",
+      "l": "13"
+     },
+     {
+      "a": "3 lines",
+      "r": "2",
+      "k": "4",
+      "v": "3, 6, 12, 24",
+      "n": "8",
+      "f": "3 · 2⁷",
+      "x": "384",
+      "l": "24"
+     },
+     {
+      "a": "2 lines",
+      "r": "3",
+      "k": "4",
+      "v": "2, 6, 18, 54",
+      "n": "6",
+      "f": "2 · 3⁵",
+      "x": "486",
+      "l": "22"
+     },
+     {
+      "a": "1 line",
+      "r": "4",
+      "k": "3",
+      "v": "1, 4, 16",
+      "n": "6",
+      "f": "1 · 4⁵",
+      "x": "1,024",
+      "l": "16"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a pencil",
+   "setup": "you will draw a tree in which each branch splits into {r}",
+   "ask": "draw {a} at the bottom of the page: that is row 1 | from the end of each line draw {r} new lines: row 2; go on until row {k} | count the lines in each row and write them down: {v} | guess the number in row {n} before you work it out | write it with a power: {f} = {x} | why is the exponent one less than the row number? write one sentence | compare: how many would row {n} have if you only added the same number each time, as from row 1 to row 2? ({l})",
+   "watch": [
+    {
+     "see": "one row has too few lines",
+     "means": "a branch may have been forgotten",
+     "next": "every line of the row before needs {r} new ones"
+    },
+    {
+     "see": "the power gives the number of the next row",
+     "means": "one step too many was counted",
+     "next": "how often did you branch to get from row 1 to row 2?"
+    },
+    {
+     "see": "the guess was far too low",
+     "means": "almost everybody expects equal steps",
+     "next": "look at how much each row adds"
+    },
+    {
+     "see": "the numbers agree",
+     "means": "you found a term without drawing it",
+     "next": "which row is the first with more than 1,000 lines?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sums of geometric sequences": "geometric-series",
+  "exponential functions": "later topic"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/12-3-geometric-sequences-and-series"
+ ],
+ "lines": {
+  "geom.i1": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i1.why": "15/5, 45/15 and 135/45 are all 3.",
+  "geom.i2": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i2.why": "Only the first pair fits times 3. The gaps are all 10.",
+  "geom.i3": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i3.why": "The gaps are 3, 5, 7, and 9/4 is not 4. These are the square numbers.",
+  "geom.i4": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i4.why": "You can add 0 each time or multiply by 1 each time.",
+  "geom.i5": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i5.why": "Each term divided by the one before: 40/80.",
+  "geom.i6": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i6.why": "−6/2 = −3 and 18/−6 = −3.",
+  "geom.i7": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i7.why": "12/8 = 18/12 = 27/18 = 1.5.",
+  "geom.i8": "Which expression gives term 5? Tap one. Then tap the check mark.",
+  "geom.i8.why": "From term 1 to term 5 there are 4 steps.",
+  "geom.i9": "Which expression gives term n? Tap one. Then tap the check mark.",
+  "geom.i9.why": "Test n = 1: 3 · 5⁰ = 3.",
+  "geom.i10": "What is the first term? Tap one. Then tap the check mark.",
+  "geom.i10.why": "n = 1 gives 4 · 3⁰ = 4 · 1.",
+  "geom.i11": "Which term is 2,000? Tap one. Then tap the check mark.",
+  "geom.i11.why": "2 · 10³ = 2,000, and n − 1 = 3.",
+  "geom.i12": "What is term 2? Tap one. Then tap the check mark.",
+  "geom.i12.why": "Two equal steps make 9, so each is times 3.",
+  "geom.i13": "What can the ratio be? Tap one. Then tap the check mark.",
+  "geom.i13.why": "4 · r² = 36, so r² = 9. Both 4, 12, 36 and 4, −12, 36 fit.",
+  "geom.i14": "What do the terms do? Tap one. Then tap the check mark.",
+  "geom.i14.why": "40, −20, 10, −5: the size halves each time.",
+  "geom.i15": "What do the terms do? Tap one. Then tap the check mark.",
+  "geom.i15.why": "You take a tenth of what is left, so something is always left.",
+  "geom.i16": "Which ratio breaks this? Tap one. Then tap the check mark.",
+  "geom.i16.why": "1, −2, 4, −8: the sizes grow. Only a size below 1 leads toward 0.",
+  "geom.i17": "Which first term breaks this? Tap one. Then tap the check mark.",
+  "geom.i17.why": "With ratio 2 it goes −3, −6, −12: down.",
+  "geom.i18": "Can a later term be 0? Tap one. Then tap the check mark.",
+  "geom.i18.why": "A product is 0 only when one of its factors is 0.",
+  "geom.i19": "What is paid in week 11? Tap one. Then tap the check mark.",
+  "geom.i19.why": "A: 100 + 10 · 100. B: 2¹⁰. One week later B is ahead.",
+  "geom.i20": "How wide is the third copy? Tap one. Then tap the check mark.",
+  "geom.i20.why": "100 · 0.8³ = 51.2. The sizes are 80, 64, 51.2.",
+  "geom.i21": "How many new people hear it in round 5? Tap one. Then tap the check mark.",
+  "geom.i21.why": "3 · 3⁴ = 3⁵ = 243.",
+  "geom.i22": "How high is bounce 4? Tap one. Then tap the check mark.",
+  "geom.i22.why": "32, 16, 8, 4.",
+  "geom.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i23.why": "The ratio is a quotient: 20/4 = 5. The next term is 500.",
+  "geom.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i24.why": "The power comes first: 3⁵ = 243, and 2 · 243 = 486.",
+  "geom.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i25.why": "Divide a term by the one before it: 48/96 = 1/2. The next term is 12.",
+  "geom.i26": "What is missing in this geometric sequence? Tap one. Then tap the check mark.",
+  "geom.i26.why": "48/24 = 2, and 6 · 2 = 12, 12 · 2 = 24.",
+  "geom.i27": "What stands at the start of this geometric sequence? Tap one. Then tap the check mark.",
+  "geom.i27.why": "Going back means dividing by 5: 10/5.",
+  "geom.i28": "What do the points show? Tap one. Then tap the check mark.",
+  "geom.i28.why": "The gaps double: 1, 2, 4, 8.",
+  "geom.i29": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i29.why": "3x / x = 3 and 9x / 3x = 3.",
+  "geom.i30": "What is term 9? Tap one. Then tap the check mark.",
+  "geom.i30.why": "One step back is one halving."
+ }
+}

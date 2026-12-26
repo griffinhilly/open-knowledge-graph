@@ -1,0 +1,939 @@
+{
+ "topic": "specifications-and-requirements",
+ "learner": "self",
+ "understand": {
+  "what": "a requirement says what the thing must do or be, so that anybody can check it: number, unit, condition",
+  "kinds": "functional: what it does; performance: how well; constraint: what limits it (size, price, rules)",
+  "open": "it says what, not how; the way there stays open",
+  "words": "“shall” marks what must be, “should” a wish, “will” a fact (NASA)",
+  "tolerance": "nothing is made exactly; a tolerance says how far off is still good",
+  "check": "four ways to check: inspect it, measure or test it, reckon it, show it in use",
+  "right": "built right (it meets the list) and the right thing (it is what people need) are two questions",
+  "units": "a number without a unit is a trap: Mars Climate Orbiter was lost in 1999 because one program gave English units and the other expected metric ones"
+ },
+ "can": {
+  "limit": {
+   "claim": "produce",
+   "does": "judges measured values against a limit and works out allowed ranges"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells function, performance and limits apart, and finds the ones that cannot be checked"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "turns a wish into requirements with a check for each"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a requirement that is wrong in one way"
+  }
+ },
+ "errors": {
+  "misreads-the-border": {
+   "looks": "takes a value outside for inside, or the reverse",
+   "suggests": "write both borders down",
+   "next": "middle minus, middle plus"
+  },
+  "turns-the-side": {
+   "looks": "says too small for too large",
+   "suggests": "compare again",
+   "next": "on which side of the range does it lie?"
+  },
+  "forgets-the-unit": {
+   "looks": "compares numbers with different units",
+   "suggests": "bring both to one unit",
+   "next": "how many mm are a cm?"
+  },
+  "forgets-the-condition": {
+   "looks": "leaves out a condition in the text",
+   "suggests": "it holds only under that condition",
+   "next": "read the part after “at” or “if”"
+  },
+  "takes-one-side-only": {
+   "looks": "uses only half of the tolerance",
+   "suggests": "plus or minus goes both ways",
+   "next": "how far is it from the lowest to the highest?"
+  },
+  "tell-as-f": {
+   "looks": "puts it under “what it does”, wrongly",
+   "suggests": "it names a measure, a limit or only a wish",
+   "next": "which action does it name?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “how well it does it”, wrongly",
+   "suggests": "no measure of its work is given",
+   "next": "is there a number for the work itself?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “a limit from outside”, wrongly",
+   "suggests": "nobody from outside sets a limit here",
+   "next": "who says so: the job, or the shop, law or space?"
+  },
+  "tell-as-v": {
+   "looks": "puts it under “cannot be checked”, wrongly",
+   "suggests": "it can be checked: there is a clear action or number",
+   "next": "how would you test it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "inside-the-limits",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bolt: 10 mm, plus or minus 0.2. Measured: 10.15 mm.",
+      "a": "pass",
+      "no": {
+       "too large": "misreads-the-border",
+       "too small": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bolt: 10 mm, plus or minus 0.2. Measured: 10.3 mm.",
+      "a": "too large",
+      "no": {
+       "pass": "misreads-the-border",
+       "too small": "turns-the-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Shelf: 80 cm, plus or minus 0.5. Measured: 79.4 cm.",
+      "a": "too small",
+      "no": {
+       "pass": "misreads-the-border",
+       "too large": "turns-the-side"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Shelf: 80 cm, plus or minus 0.5. Measured: 79.5 cm.",
+      "a": "pass",
+      "no": {
+       "too large": "misreads-the-border",
+       "too small": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lid: 62 mm, plus or minus 0.3. Measured: 62.4 mm.",
+      "a": "too large",
+      "no": {
+       "pass": "misreads-the-border",
+       "too small": "turns-the-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lid: 62 mm, plus or minus 0.3. Measured: 61.6 mm.",
+      "a": "too small",
+      "no": {
+       "pass": "misreads-the-border",
+       "too large": "turns-the-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Bottle: 500 ml, plus or minus 5. Measured: 496 ml.",
+      "a": "pass",
+      "no": {
+       "too large": "misreads-the-border",
+       "too small": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Battery: 1.5 volts, plus or minus 0.1. Measured: 1.62 volts.",
+      "a": "too large",
+      "no": {
+       "pass": "misreads-the-border",
+       "too small": "turns-the-side"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Door: 90 cm, plus or minus 0.4. Measured: 89.5 cm.",
+      "a": "too small",
+      "no": {
+       "pass": "misreads-the-border",
+       "too large": "turns-the-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A box must weigh at most 2 kg. It weighs 1,900 g.",
+      "a": "pass",
+      "no": {
+       "fail": "forgets-the-unit",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pipe must be at least 25 mm wide. It is 2.4 cm wide.",
+      "a": "fail",
+      "no": {
+       "pass": "forgets-the-unit",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A lamp must burn for at least 8 hours. It burned for 450 minutes.",
+      "a": "fail",
+      "no": {
+       "pass": "forgets-the-unit",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A phone must survive a fall from 1 m onto wood. It survived 1.5 m onto a carpet.",
+      "a": "cannot be told",
+      "no": {
+       "pass": "forgets-the-condition",
+       "fail": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A pump must move 10 liters a minute at 5 °C. In the warm lab it moved 12.",
+      "a": "cannot be told",
+      "no": {
+       "pass": "forgets-the-condition",
+       "fail": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A chair must hold 120 kg for 10 minutes. It held 150 kg for 10 minutes.",
+      "a": "pass",
+      "no": {
+       "fail": "misreads-the-border",
+       "cannot be told": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A chair must hold 120 kg for 10 minutes. It held 150 kg for 1 minute.",
+      "a": "cannot be told",
+      "no": {
+       "pass": "forgets-the-condition",
+       "fail": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A door must close in under 3 seconds, ten times in a row. Nine times 2.5, once 3.2.",
+      "a": "fail",
+      "no": {
+       "pass": "forgets-the-condition",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A part must be 40 mm, plus or minus 0.5 mm.",
+      "a": "40.5 mm",
+      "no": {
+       "41 mm": "misreads-the-border",
+       "45 mm": "forgets-the-unit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A part must be 40 mm, plus or minus 0.5 mm.",
+      "a": "1 mm",
+      "no": {
+       "0.5 mm": "takes-one-side-only",
+       "40.5 mm": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A hole: 12 mm, plus or minus 0.1. A pin: 11.8 mm, plus or minus 0.1.",
+      "a": "just so: both are 11.9",
+      "no": {
+       "easily: 0.2 to spare": "takes-one-side-only",
+       "no: 0.2 too thick": "turns-the-side"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A hole: 12 mm, plus or minus 0.2. A pin: 11.8 mm, plus or minus 0.2.",
+      "a": "no: 0.2 too thick",
+      "no": {
+       "just so: both are 12": "takes-one-side-only",
+       "yes: 0.2 to spare": "turns-the-side"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Five boards of 20 cm, each plus or minus 0.1 cm, side by side.",
+      "a": "100.5 cm",
+      "no": {
+       "100.1 cm": "takes-one-side-only",
+       "105 cm": "forgets-the-unit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bridge must hold 5 metric tons. The rule says: test with twice as much.",
+      "a": "10,000 kg",
+      "no": {
+       "5,000 kg": "forgets-the-condition",
+       "2,500 kg": "turns-the-side"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Speed: at least 20 km/h. The robot goes 5 m each second.",
+      "a": "fail",
+      "no": {
+       "pass": "forgets-the-unit",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Price: under $30 for each piece. 200 pieces cost $5,800.",
+      "a": "pass",
+      "no": {
+       "fail": "misreads-the-border",
+       "cannot be told": "forgets-the-unit"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The tent must weigh under 3 kg with its bag. The tent alone weighs 2.8 kg.",
+      "a": "cannot be told",
+      "no": {
+       "pass": "forgets-the-condition",
+       "fail": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The rail must be at least 100 cm high. It measures 1.1 m.",
+      "a": "pass",
+      "no": {
+       "fail": "forgets-the-unit",
+       "cannot be told": "misreads-the-border"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Of 200 screws at most 1 % may be bad. Three are bad.",
+      "a": "fail",
+      "no": {
+       "pass": "misreads-the-border",
+       "cannot be told": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Of 500 screws at most 1 % may be bad. Four are bad.",
+      "a": "pass",
+      "no": {
+       "fail": "misreads-the-border",
+       "cannot be told": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A force of 100 pounds was read as 100 newtons. 1 pound is about 4.4 newtons.",
+      "a": "440 newtons",
+      "no": {
+       "23 newtons": "turns-the-side",
+       "100 newtons": "forgets-the-unit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-kind-of-line",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "f": "what it does",
+     "p": "how well it does it",
+     "c": "a limit from outside",
+     "v": "cannot be checked"
+    },
+    "items": [
+     {
+      "t": "The pump moves water from the well to the tank.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The alarm sounds when the door opens.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The lock opens with the right card.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The lamp switches off by itself at dawn.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The cup keeps its lid on when it tips over.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The app sends the parents a message at arrival.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The scale shows the weight in grams.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The brake holds the wheelchair on a slope.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The pump moves 12 liters each minute.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The alarm is heard at 30 m.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The battery lasts 10 hours at full light.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The lock opens within 1 second.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The scale is off by 2 g at most.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The umbrella stands a wind of 60 km/h.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The lid stays tight through 1,000 openings.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The heater warms the room by 5 degrees in an hour.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "c": "tell-as-c",
+       "v": "tell-as-v"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It fits through a door of 80 cm.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Each one costs less than $15 to make.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It keeps to the law for toys: no small parts.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The maker may use only wood from the region.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It must be ready by June 1.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It weighs no more than an airline allows: 10 kg.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It runs on the sockets of the country, 120 volts.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It uses the screws that are already in stock.",
+      "g": "c",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "v": "tell-as-v"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The chair is comfortable.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The menu is easy to use.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It looks modern.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The bag is light enough for everyday life.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The bridge is strong.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It breaks as seldom as possible.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The noise stays within reason.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It works in bad weather.",
+      "g": "v",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p",
+       "c": "tell-as-c"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-wish-to-line",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "I want a backpack that lasts.",
+      "l": "carries 8 kg on 200 school days without a seam opening; test: 8 kg, 2,000 lifts"
+     },
+     {
+      "w": "The new bench should be good for old people.",
+      "l": "seat 45 to 48 cm high, with arm rests that hold 100 kg; measure, then load"
+     },
+     {
+      "w": "We need a quiet fan for the classroom.",
+      "l": "at most 35 decibels at a distance of 2 m on the highest step; measure"
+     },
+     {
+      "w": "Make us a lunch box that does not leak.",
+      "l": "filled with 300 ml of water it stands upside down for 10 minutes and loses no drop; test"
+     },
+     {
+      "w": "I want a night light that is safe for my little brother.",
+      "l": "the surface stays below 40 °C after 8 hours, and no part is smaller than 4 cm; measure"
+     },
+     {
+      "w": "The bus stop needs better light.",
+      "l": "the timetable can be read at midnight from 1 m by 9 of 10 people; show it in use"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a customer says: “{w}”",
+   "ask": "write three questions that you would ask back | turn the wish into four lines: one on what it does, two on how well, one limit; each with number, unit and condition | write beside each how you would check it: look, measure or test, reckon, or show it in use | compare one line: {l} | cross out every line that already says how to build it",
+   "watch": [
+    {
+     "see": "your line says “with a strong zipper”",
+     "means": "that is already an answer",
+     "next": "write what must stay in, and how long"
+    },
+    {
+     "see": "you leave out the condition",
+     "means": "a lamp that lasts 10 hours may do so only on the weakest step",
+     "next": "add “at” or “when”"
+    },
+    {
+     "see": "you ask for more than is needed",
+     "means": "each extra costs money",
+     "next": "ask the customer: what happens if it is only half as much?"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-requirement",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The rope shall hold about 100.",
+      "e": "100 what, and about? better: at least 100 kg for 5 minutes"
+     },
+     {
+      "x": "The bottle shall not be too heavy when full.",
+      "e": "give a number: at most 900 g when full"
+     },
+     {
+      "x": "The robot shall use a blue motor from the store on Main Street.",
+      "e": "that says how, not what: which speed and force are needed?"
+     },
+     {
+      "x": "The gate shall open quickly and close quickly and be cheap.",
+      "e": "three lines in one: split it, with a number for each"
+     },
+     {
+      "x": "The board shall be exactly 60 cm long.",
+      "e": "nothing is exact: 60 cm, plus or minus 1 mm"
+     },
+     {
+      "x": "The window shall never break.",
+      "e": "nobody can test “never”: holds a ball of 400 g at 50 km/h"
+     },
+     {
+      "x": "The tank shall hold 50, the pump gives 12 gallons a minute.",
+      "e": "two units, one of them missing: use liters for both"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "this line stands in a list: “{x}”",
+   "ask": "could two people check it and get different answers? why? | what is wrong: a word, the number, the unit, the condition, or does it say how to build it? | compare: {e} | write a better line | write what could go wrong if the first one stayed",
+   "watch": [
+    {
+     "see": "you add numbers but no way to check",
+     "means": "a line is as good as its test",
+     "next": "write: how, with what, how often"
+    },
+    {
+     "see": "the number comes out of the air",
+     "means": "a wrong number does harm, too",
+     "next": "ask who uses it, where and how often"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "does it pass?",
+  "num.i1.why": "allowed: 9.8 to 10.2",
+  "num.i2": "does it pass?",
+  "num.i2.why": "allowed: 9.8 to 10.2",
+  "num.i3": "does it pass?",
+  "num.i3.why": "allowed: 79.5 to 80.5",
+  "num.i4": "does it pass?",
+  "num.i4.why": "allowed: 79.5 to 80.5",
+  "num.i5": "does it pass?",
+  "num.i5.why": "allowed: 61.7 to 62.3",
+  "num.i6": "does it pass?",
+  "num.i6.why": "allowed: 61.7 to 62.3",
+  "num.i7": "does it pass?",
+  "num.i7.why": "allowed: 495 to 505",
+  "num.i8": "does it pass?",
+  "num.i8.why": "allowed: 1.4 to 1.6",
+  "num.i9": "does it pass?",
+  "num.i9.why": "allowed: 89.6 to 90.4",
+  "num.i10": "does it pass?",
+  "num.i10.why": "1,900 g = 1.9 kg",
+  "num.i11": "does it pass?",
+  "num.i11.why": "2.4 cm = 24 mm",
+  "num.i12": "does it pass?",
+  "num.i12.why": "450 minutes = 7.5 hours",
+  "num.i13": "does it pass?",
+  "num.i13.why": "the floor was another one",
+  "num.i14": "does it pass?",
+  "num.i14.why": "it was not tested at 5 °C",
+  "num.i15": "does it pass?",
+  "num.i15.why": "more than was asked, for the full time",
+  "num.i16": "does it pass?",
+  "num.i16.why": "the time was too short",
+  "num.i17": "does it pass?",
+  "num.i17.why": "one of the ten was too slow",
+  "num.i18": "what is the largest that passes?",
+  "num.i18.why": "40 + 0.5",
+  "num.i19": "how far apart are the smallest and the largest?",
+  "num.i19.why": "40.5 − 39.5",
+  "num.i20": "does the thickest pin fit into the narrowest hole?",
+  "num.i20.why": "11.8 + 0.1 and 12 − 0.1",
+  "num.i21": "does the thickest pin fit into the narrowest hole?",
+  "num.i21.why": "12.0 against 11.8",
+  "num.i22": "what is the greatest width?",
+  "num.i22.why": "five times 20.1",
+  "num.i23": "with how much is it tested?",
+  "num.i23.why": "5 metric tons = 5,000 kg, times 2",
+  "num.i24": "does it pass?",
+  "num.i24.why": "5 × 3.6 = 18 km/h",
+  "num.i25": "does it pass?",
+  "num.i25.why": "5,800 ÷ 200 = 29",
+  "num.i26": "does it pass?",
+  "num.i26.why": "nobody weighed the bag",
+  "num.i27": "does it pass?",
+  "num.i27.why": "1.1 m = 110 cm",
+  "num.i28": "does it pass?",
+  "num.i28.why": "1 % of 200 is 2",
+  "num.i29": "does it pass?",
+  "num.i29.why": "1 % of 500 is 5",
+  "num.i30": "how large was it really?",
+  "num.i30.why": "100 × 4.4: such a slip cost a Mars probe",
+  "tell": "what kind of line is this?",
+  "tell.f": "a task: something happens",
+  "tell.p": "a measure of its work: how fast, how much, how long",
+  "tell.c": "size, price, rules or material that the maker must keep to",
+  "tell.v": "two people could judge it differently",
+  "tell.r1": "an action",
+  "tell.r2": "it happens or not",
+  "tell.r3": "an action",
+  "tell.r4": "an action",
+  "tell.r5": "it does so or not",
+  "tell.r6": "an action",
+  "tell.r7": "an action",
+  "tell.r8": "what it is for",
+  "tell.r9": "how much",
+  "tell.r10": "how far",
+  "tell.r11": "how long",
+  "tell.r12": "how fast",
+  "tell.r13": "how exact",
+  "tell.r14": "how strong",
+  "tell.r15": "how often",
+  "tell.r16": "how quickly",
+  "tell.r17": "the space is given",
+  "tell.r18": "the price is given",
+  "tell.r19": "a rule from outside",
+  "tell.r20": "the material is given",
+  "tell.r21": "the time is given",
+  "tell.r22": "the airline sets it",
+  "tell.r23": "the net is given",
+  "tell.r24": "the store sets it",
+  "tell.r25": "for whom, and how would you test it?",
+  "tell.r26": "how many can do it in which time?",
+  "tell.r27": "taste",
+  "tell.r28": "how many grams?",
+  "tell.r29": "which load?",
+  "tell.r30": "how seldom?",
+  "tell.r31": "how loud, at what distance?",
+  "tell.r32": "which rain, which wind, how cold?"
+ },
+ "jobs": {
+  "number": "inside-the-limits",
+  "new place": "what-kind-of-line",
+  "find the error": "mend-the-requirement"
+ },
+ "left_out": {
+  "weighing requirements against each other": "constraints-and-tradeoffs",
+  "stages of design": "formal-engineering-design-cycle"
+ },
+ "sources": [
+  "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/",
+  "https://www.nasa.gov/reference/5-3-product-verification/",
+  "https://science.nasa.gov/mission/mars-climate-orbiter/"
+ ]
+}

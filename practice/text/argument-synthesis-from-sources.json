@@ -1,0 +1,191 @@
+{
+ "title": "Making a claim from several sources",
+ "intro": "You are learning to make a claim of your own out of several sources. Each part of it must come from them.",
+ "errors": {
+  "status-as-s": {
+   "means": "The words may sound familiar, so you said that one source has it already.",
+   "next": "Cover source A. Does B alone say it? Then try the other way round."
+  },
+  "status-as-f": {
+   "means": "A sentence can sound like a conclusion and still not follow.",
+   "next": "Which part comes from A, and which from B? Is any part from nowhere?"
+  },
+  "status-as-b": {
+   "means": "A bold sound may have led you to say that it goes too far.",
+   "next": "Underline what A and B do not cover."
+  },
+  "puts-words-in-the-mouth": {
+   "means": "The facts may seem to say it, but the author concluded something else.",
+   "next": "Read the author’s own conclusion. Would the author sign your sentence?"
+  },
+  "hides-the-difference": {
+   "means": "The number may be right, but the reader does not learn what the author concludes.",
+   "next": "What would surprise a reader who opened the source?"
+  }
+ },
+ "tasks": {
+  "said-follows-or-too-far": {
+   "title": "Said, follows or beyond?",
+   "about": "This checks that you can tell what a source says, what follows, and what goes too far."
+  },
+  "against-its-own-author": {
+   "title": "Fair to the source",
+   "about": "This checks that you can use a source’s facts for your own conclusion without bending the source."
+  },
+  "the-sentence-that-nobody-wrote": {
+   "title": "The sentence nobody wrote",
+   "materials": "paper and pencil",
+   "setup": "Your question:\n{q}\nThree made-up sources:\nA {a}\nB {b}\nC {c}",
+   "say": "For each source, write one line: what did it find, and what does it conclude?\nAsk: what do I now know that none of them says? Write it as a sentence. One possible one:\n{k}\nDraw a line from each part of your sentence to a source. A part without a line goes out, or gets “may.”\nDecide which source carries most for this question. Write why in one sentence.\nWrite a paragraph: your claim, its support, the source that differs and your answer to it.\nCheck three marks:\nYour claim stands in no source.\nEach part has a line.\nThe author who differs would agree with your report.",
+   "watch": [
+    {
+     "see": "If your claim is the same as the claim in C.",
+     "means": "The source read last often wins.",
+     "next": "Ask what A and B add or take away."
+    },
+    {
+     "see": "If you do not dare to say anything.",
+     "means": "You are allowed to, for you have read three sources.",
+     "next": "Begin with “Taken together, they suggest that …”"
+    },
+    {
+     "see": "If you left out the source that differs.",
+     "means": "Your reader may know it.",
+     "next": "Say in one sentence why it weighs less here, or change your claim."
+    },
+    {
+     "see": "If your sentence begins “Everybody knows.”",
+     "means": "It does not come from your sources.",
+     "next": "Go back to your lines."
+    }
+   ]
+  },
+  "who-weighs-more": {
+   "title": "Who weighs more?",
+   "materials": "paper and pencil",
+   "setup": "Your question:\n{q}\nA: {a}\nB: {b}",
+   "say": "Write in one line what the two really disagree about. Is it a fact, a time, a place, a word, or what should be done?\nAsk of each: were they there? Did they count, or guess? What would they like to be true?\nDecide: A weighs more, B weighs more, or both can be right in their own way. Then compare:\n{k}.\nWrite two or three sentences for a text. Say what A says, what B says, what you make of it and why.\nSay what you would look for to be surer.\nCheck two marks:\nYour reason is about this question, not about who sounds nicer.\nNeither one was made to look stupid.",
+   "watch": [
+    {
+     "see": "If you chose the longer one.",
+     "means": "Length is no sign of being right.",
+     "next": "Ask what each of them looked at."
+    },
+    {
+     "see": "If you wrote “the truth is in the middle.”",
+     "means": "Sometimes it is, but not because it is the middle.",
+     "next": "Give a reason for it in this case."
+    },
+    {
+     "see": "If both can be right.",
+     "means": "Each one holds for its own time or place.",
+     "next": "Write “while” or “on weekdays” to say which."
+    },
+    {
+     "see": "If you changed your mind while writing.",
+     "means": "That is good, since writing is for that.",
+     "next": "Start again with the new thought."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "status": "Two sources are given. Where does the sentence under them come from? Tap one. Then tap the check mark.",
+  "status.s": "it repeats, in other words, what one of the two says",
+  "status.f": "neither says it, but with both one can see it",
+  "status.b": "something in it stands in neither source and does not follow",
+  "status.s1": "That is A in other words.",
+  "status.f1": "A gives the ferry, B the end; only together do they say it.",
+  "status.b1": "Nobody speaks about what the company likes.",
+  "status.s2": "A has the price already.",
+  "status.f2": "The price is from A, the leaving from B; “may” keeps it honest.",
+  "status.b2": "That others would have stayed is in neither.",
+  "status.s3": "Only A is needed for it.",
+  "status.f3": "Moths join the two.",
+  "status.b3": "Why towns put up lamps is not said.",
+  "status.s4": "It says B again.",
+  "status.f4": "A tells when she lost her sight, B when the sounds came. It does not say why.",
+  "status.b4": "Two facts about one poet say nothing about all poets.",
+  "status.s5": "B says just that.",
+  "status.f5": "One has to compare A and B to see it.",
+  "status.b5": "What the town should have done is a judgment that needs much more.",
+  "status.s6": "Seventy of a hundred, that is A.",
+  "status.f6": "The reason is from A, the closing from B.",
+  "status.b6": "That number spoke of 100 guests who were asked, not of the winter.",
+  "status.s7": "A says it.",
+  "status.f7": "The weakness is from A, the boat from B.",
+  "status.b7": "What he wanted, nobody knows from this.",
+  "status.s8": "The road is in B.",
+  "status.f8": "Two and one have to be laid side by side.",
+  "status.b8": "No reason is given in A or B.",
+  "status.s9": "It is B, turned round.",
+  "status.f9": "The proposal needs both facts, and “may” says that it is a try.",
+  "status.b9": "“Nobody” and “ever” are not covered.",
+  "status.s10": "B says that they were away.",
+  "status.f10": "Poor sight from A, no glasses from B.",
+  "status.b10": "Seeing badly is not the same as lying.",
+  "status.s11": "That is B.",
+  "status.f11": "Age is from A, the way from B.",
+  "status.b11": "Neither one looks ten years ahead.",
+  "honest.i1": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i1.why": "Her finding and her worry are both told, and your view has your name on it.",
+  "honest.i2": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i2.why": "Lund’s own conclusion is there, and the turn is marked with “I.”",
+  "honest.i3": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i3.why": "She wants it down, and the reader is told so.",
+  "honest.i4": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i4.why": "What Bell wants and what you make of it are kept apart.",
+  "honest.i5": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i5.why": "Her reading comes first, and yours is marked as another one.",
+  "honest.i6": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i6.why": "The reader learns that Ruiz herself is for the old one.",
+  "honest.i7": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i7.why": "His word is planning; yours is trying out.",
+  "honest.i8": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i8.why": "That Diaz wants to end them is not hidden.",
+  "honest.i9": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i9.why": "“To me” marks where Weiss ends and you begin.",
+  "honest.i10": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i10.why": "She counted questions, not enjoyment.",
+  "honest.i11": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i11.why": "Her “too long” stays in the text.",
+  "honest.i12": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i12.why": "His reason and the other possible one stand side by side.",
+  "honest.i13": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i13.why": "The count is hers, and so is “lazy”; the stairs are your point.",
+  "honest.i14": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i14.why": "Berg does not praise, and the reader must know that.",
+  "honest.i15": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i15.why": "Her conclusion about the tea is told before yours.",
+  "honest.i16": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i16.why": "He advises against it, and that is said.",
+  "honest.i17": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i17.why": "What Olin thinks and what you noticed are both there.",
+  "honest.i18": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i18.why": "“May also” leaves room for both.",
+  "honest.i19": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i19.why": "Tellers for Quist, listeners for you.",
+  "honest.i20": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i20.why": "His advice is told, and then your doubt.",
+  "honest.i21": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i21.why": "Soto does miss them.",
+  "honest.i22": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i22.why": "Without the first half, the reader would think that Tran is for keeping it.",
+  "honest.i23": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i23.why": "The hard judgment is hers, the mild one yours.",
+  "honest.i24": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i24.why": "Voss does not suspect that; you do.",
+  "honest.i25": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i25.why": "Two answers to one finding, each with its owner.",
+  "honest.i26": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i26.why": "“Some” and “may” are honest as well.",
+  "honest.i27": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i27.why": "Her “unsafe” is important for the reader to know.",
+  "honest.i28": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i28.why": "The count is shared, the reading is not.",
+  "honest.i29": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i29.why": "A second possible reason, and Boyd’s own is kept.",
+  "honest.i30": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i30.why": "He says left, and the text admits that you do the opposite."
+ }
+}

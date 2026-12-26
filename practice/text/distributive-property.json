@@ -1,0 +1,153 @@
+{
+  "title": "Distributive property",
+  "intro": "You are learning how a factor reaches every part inside parentheses, and how to take it out again.",
+  "errors": {
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "mixes-up-the-places": {
+      "means": "A digit lost its place value: the 2 in 23 means 20.",
+      "next": "Write the number as tens plus ones, then multiply each."
+    },
+    "counts-the-common-factor-twice": {
+      "means": "The common factor stays once, and only the other factors are added.",
+      "next": "Draw two rectangles side by side with the same width."
+    },
+    "multiplies-where-adding-fits": {
+      "means": "You multiplied two parts that must be added.",
+      "next": "Look at the sign between the two products."
+    },
+    "distributes-over-a-product": {
+      "means": "The rule needs plus or minus inside, not a times sign.",
+      "next": "Put in x = 1 and work out both sides."
+    },
+    "doubles-where-half-fits": {
+      "means": "Your answer is larger, but half of something positive is smaller.",
+      "next": "Ask whether 0.5 makes a number larger or smaller."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    }
+  },
+  "tasks": {
+    "open-the-parentheses": {
+      "title": "Open the parentheses",
+      "about": "This checks that you can multiply out a factor or a minus."
+    },
+    "take-the-factor-out": {
+      "title": "Take the factor out",
+      "about": "This checks that you can take out the greatest common factor."
+    },
+    "every-part-gets-the-factor": {
+      "title": "Every part gets it",
+      "about": "This checks that you can use the rule and find where it fails."
+    },
+    "one-rectangle-two-ways": {
+      "title": "One rectangle, two ways",
+      "materials": "squared paper, scissors with round tips, a pencil",
+      "setup": "You need a rectangle {w} boxes wide and {x} long.\nTake x = 5 for the drawing.",
+      "say": "1. Draw it. Mark where the x part ends, and write both lengths above.\n2. Find the area in one go and in two parts.\nCheck: {v}.\n3. Cut along the mark. How wide is each part?\n4. Now write both ways for any x:\n{w}({x}) and {p}.\n5. Somebody writes {f}. Which piece of paper is missing? Test with x = 5.\nCheck: {s}.\n6. Write why each part gets the factor.\n7. If you can, make a rectangle for {p} with another whole-number width.",
+      "watch": [
+        {
+          "see": "If you drew the second part only 1 box wide:",
+          "means": "The width does not change along the rectangle.",
+          "next": "Lay both parts side by side."
+        },
+        {
+          "see": "If {f} seems right to you too:",
+          "means": "One number can show that it is not.",
+          "next": "Put x = 5 into both sides."
+        },
+        {
+          "see": "If your new rectangle has the width 1:",
+          "means": "That always works, but it takes no factor out.",
+          "next": "Look for a larger number that divides both terms."
+        },
+        {
+          "see": "If your reason speaks of the common width:",
+          "means": "That is the heart of the rule.",
+          "next": "Try the same with three parts."
+        }
+      ],
+      "safety": "Cut with scissors while you sit at a table, and cut away from your body."
+    }
+  },
+  "lines": {
+    "dist.i1": "What is it without parentheses? Tap one. Then tap the check mark.",
+    "dist.i1.why": "Both parts get the 5: 5 × x and 5 × 3.",
+    "dist.i2": "A minus stands outside. What comes out? Tap one. Then tap the check mark.",
+    "dist.i2.why": "−3 × x = −3x and −3 × (−4) = 12.",
+    "dist.i3": "Is it right? Test it with x = 1. Tap one. Then tap the check mark.",
+    "dist.i3.why": "4 × 3 = 12, but 4 + 2 = 6. One number that fails is enough.",
+    "dist.i4": "What does the minus do here? Tap one. Then tap the check mark.",
+    "dist.i4.why": "It is −1 times each part: −x and + 5.",
+    "dist.i5": "Which one is factored as far as it goes? Tap one. Then tap the check mark.",
+    "dist.i5.why": "4 is the largest number that divides 20 and 12.",
+    "dist.i6": "What is left inside? Tap one. Then tap the check mark.",
+    "dist.i6.why": "8 ÷ 8 = 1, and the 1 must stay.",
+    "dist.i7": "Take 5 out. What is it? Tap one. Then tap the check mark.",
+    "dist.i7.why": "10 ÷ 5 = 2 and 15 ÷ 5 = 3. Multiply out to check.",
+    "dist.i8": "Which is a quick way? Tap one. Then tap the check mark.",
+    "dist.i8.why": "97 = 100 − 3, and 6 × 3 = 18: 582.",
+    "dist.i9": "How do you split this product? Tap one. Then tap the check mark.",
+    "dist.i9.why": "120 + 18 = 138.",
+    "dist.i10": "Which single product is it? Tap one. Then tap the check mark.",
+    "dist.i10.why": "13 fifteens and 7 fifteens are 20 fifteens, so 300. The 15 is written only once.",
+    "dist.i11": "There is no plus inside. What is it? Tap one. Then tap the check mark.",
+    "dist.i11.why": "Three numbers are multiplied: 2 × 5 × x. The 2 is used only once.",
+    "dist.i12": "What is the area? Tap one. Then tap the check mark.",
+    "dist.i12.why": "Two parts: 5 by x and 5 by 6.",
+    "dist.i13": "Three parts inside. What comes out? Tap one. Then tap the check mark.",
+    "dist.i13.why": "Each of the three parts gets the 3.",
+    "dist.i14": "The factor stands behind. What is it? Tap one. Then tap the check mark.",
+    "dist.i14.why": "The side does not matter: 4 × x and 4 × 5.",
+    "dist.i15": "The factor is a letter. What is it? Tap one. Then tap the check mark.",
+    "dist.i15.why": "x × x = x² and x × 3 = 3x.",
+    "dist.i16": "Half of it all is asked. What is it? Tap one. Then tap the check mark.",
+    "dist.i16.why": "Half of 8x is 4x, half of 6 is 3.",
+    "dist.i17": "What is the quotient? Tap one. Then tap the check mark.",
+    "dist.i17.why": "Dividing by 3 reaches both parts: 6x ÷ 3 and 9 ÷ 3.",
+    "dist.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "dist.i18.why": "4 × 3 = 12: 8x − 12 + 1 = 8x − 11.",
+    "dist.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "dist.i19.why": "× comes before −: 10 − 3x − 3 = 7 − 3x.",
+    "dist.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "dist.i20.why": "−3 × (−2) = 6: −3x + 6 + 1 = −3x + 7.",
+    "dist.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "dist.i21.why": "For x = 1 the first and the last line both give 10.",
+    "dist.i22": "When does the wrong rule give the right value? Tap one. Then tap the check mark.",
+    "dist.i22.why": "2(3 + c) = 6 + 2c, and 6 + 2c = 6 + c only for c = 0. One lucky case proves nothing.",
+    "dist.i23": "Why must both parts be multiplied? Tap one. Then tap the check mark.",
+    "dist.i23.why": "The cut goes across, so each part keeps the full width.",
+    "dist.i24": "Which line fits the story? Tap one. Then tap the check mark.",
+    "dist.i24.why": "4 times the apples and 4 times the pears.",
+    "dist.i25": "Which product is it? Tap one. Then tap the check mark.",
+    "dist.i25.why": "18 ÷ 6 = 3 and 6x ÷ 6 = x, in the same order.",
+    "dist.i26": "Take −4 out. What is left inside? Tap one. Then tap the check mark.",
+    "dist.i26.why": "−8 ÷ (−4) = 2. Check: −4 × 2 = −8.",
+    "dist.i27": "How do you find the price quickly? Tap one. Then tap the check mark.",
+    "dist.i27.why": "19.90 = 20 − 0.10, and 3 × 0.10 = 0.30: 59.70.",
+    "dist.i28": "Does the same rule work for this? Tap one. Then tap the check mark.",
+    "dist.i28.why": "12 ÷ 6 = 2, but 6 + 3 = 9. The sum may be split on top, not below.",
+    "dist.i29": "What do both give for x = 10? Tap one. Then tap the check mark.",
+    "dist.i29.why": "3 × 14 = 42 and 30 + 12 = 42.",
+    "dist.i30": "What is it in letters? Tap one. Then tap the check mark.",
+    "dist.i30.why": "The factor goes to both parts, and the minus stays between them.",
+    "dist.i31": "What must stand in front? Tap one. Then tap the check mark.",
+    "dist.i31.why": "3 × 2x = 6x and 3 × 5 = 15."
+  }
+}

@@ -19,45 +19,80 @@ status: validated
 # Combinations
 
 ## Core Idea
-A combination is a selection of objects where order does not matter. The number of combinations of n objects taken r at a time is C(n,r) = n!/(r!(n-r)!). C(n,r) = P(n,r)/r! because each combination of r objects can be arranged in r! ways. C(n,r) = C(n, n-r) by symmetry. Combinations count subsets, committee selections, and any scenario where only the group membership matters, not the arrangement.
+A pizza with corn, ham and onion is the same as one with onion, corn and ham. The order does not matter. A choice in which only the group counts is called a combination. You count as if the order mattered, and then divide by the number of orders of one group. C(8, 3), read “8 choose 3”, is the number of groups of 3 out of 8: 56.
 
 ## How It's Best Learned
-Contrast directly with permutations using the same scenario: choosing 3 people from 10 for a committee (combination) vs. choosing president, VP, and secretary (permutation). Derive C(n,r) from P(n,r) by dividing out the redundant orderings. Practice identifying whether a problem requires permutations or combinations. Connect to Pascal's Triangle and the binomial coefficients.
+1. Write five first letters: A, B, C, D, E.
+
+2. List all pairs with a plan: first all with A, then all others with B, and so on.
+
+3. Count them. There are 10.
+
+4. Compare with 5 × 4 = 20, and find each pair twice in it.
+
+5. Write beside each pair the three letters that are left. Now you have all the groups of three.
+
+6. Do it again with six letters, first by the rule, then by a list.
+
+If you get stuck, take 2 out of 3 and write everything down. Work alone, or check your lists with a partner.
 
 ## Common Misconceptions
-- Using permutations when combinations are appropriate (and vice versa).
-- Thinking C(n,r) and P(n,r) are the same.
-- Forgetting that C(n,0) = 1 (there is exactly one way to choose nothing).
-- Not recognizing the symmetry C(n,r) = C(n, n-r).
+- “8 × 7 × 6 is the number of groups of 3.” This counts each group six times, once for each order.
+- “For groups of 3 I divide by 3.” Three things have 3 × 2 × 1 = 6 orders.
+- “C(9, 0) is 0.” To take nothing is one way to choose, so it is 1.
+- “C(10, 7) is much larger than C(10, 3).” Whoever takes 7 leaves 3. Both are 120.
+- “The word choose means that the order does not matter.” Look at what is done with the chosen. A captain and a deputy have different jobs.
 
 ## Questions
 
 ```yaml
-- question: "A committee of 3 is chosen from 8 candidates. Which expression gives the number of possible committees?"
+- question: "Out of 8 people 3 are to carry the chairs. How many groups are possible?"
   type: multiple-choice
-  options: ["8 × 7 × 6", "8! / (3! × 5!)", "8! / 5!", "3! / 8!"]
+  options:
+    - "336"
+    - "56"
+    - "112"
+    - "24"
   answer: 1
-  explanation: "C(8,3) = 8!/(3! × 5!) = 56. Option A (8 × 7 × 6 = 336) is P(8,3), which counts ordered selections — it overcounts because committee {Alice, Bob, Carol} and {Carol, Bob, Alice} are treated as different. Dividing by 3! = 6 corrects for this: 336/6 = 56. Option C omits the r! in the denominator; Option D inverts the formula entirely."
+  explanation: "8 × 7 × 6 = 336 counts each group six times. 336 / 6 = 56."
 
-- question: "C(10, 3) and P(10, 3) give the same count when choosing 3 people from 10."
+- question: "For 3 out of 10 people there are as many groups as there are ways to give out gold, silver and bronze."
   type: true-false
   answer: false
-  explanation: "P(10,3) = 720 counts ordered arrangements; C(10,3) = 120 counts unordered groups. C(10,3) = P(10,3)/3! = 720/6 = 120. They are equal only in the trivial case r = 1, where there is only one way to arrange a single item."
+  explanation: "With medals the order counts: 10 × 9 × 8 = 720. Each group of 3 can get them in 6 ways, so there are 720 / 6 = 120 groups."
 
-- question: "Explain why C(10, 7) = C(10, 3) without computing either value."
+- question: "Explain without working it out why C(10, 7) = C(10, 3)."
   type: short-answer
-  answer: "Choosing 7 items from 10 is equivalent to choosing which 3 items to leave out. Every selection of 7 items corresponds to exactly one set of 3 rejected items, so the two counts must be equal. This is the symmetry C(n,r) = C(n, n-r)."
-  explanation: "This symmetry — C(n,r) = C(n, n-r) — follows from the formula: n!/(r!(n-r)!) = n!/((n-r)!r!). The two denominators are the same, just written in reverse order. Conceptually, selecting a subset is the same decision as selecting its complement."
+  answer: "Whoever chooses 7 of 10 leaves 3. To each group of 7 belongs exactly one group of 3, the rest. So there are equally many."
+  explanation: "That is handy: C(10, 3) is quicker to work out. 10 × 9 × 8 / 6 = 120, and so C(10, 7) is 120 too."
 ```
 
 ## Explainer
 
-When you studied permutations, order mattered. Choosing a president, vice-president, and secretary from 10 people gives 10 × 9 × 8 = 720 distinct outcomes, because switching the president and VP produces a different result. Combinations address a different question: what if order does not matter? Choosing 3 people for a committee — where all three members have equal standing — counts as one outcome regardless of the order you name them. Combinations count groups, not arrangements.
+Three of eight friends may ride along. How many groups are there? It does not matter who is named first: “Ana, Ben, Kim” is the same group as “Kim, Ana, Ben”.
 
-The formula follows directly from permutations. P(n, r) counts all ordered selections. But each group of r people can be arranged in r! ways, and all r! of those arrangements represent the *same* committee. So P(n, r) overcounts each combination exactly r! times. Dividing corrects for this: C(n, r) = P(n, r) / r! = n! / (r! × (n−r)!). For the committee example: P(10, 3) = 720, divided by 3! = 6 gives C(10, 3) = 120. There are 120 distinct committees.
+Start with a case that you can list: 2 out of the 5 letters A, B, C, D, E.
 
-The most important skill in combinatorics is identifying which formula applies. The question to ask is: does the order of selection matter for the outcome? If switching two elements produces a *different* valid outcome (first vs. second place, lock combinations, phone PINs), use permutations. If the group membership is all that matters (teams, committees, card hands, subsets), use combinations. This distinction is the source of the most common errors in counting problems.
+With A: AB, AC, AD, AE. Others with B: BC, BD, BE. With C: CD, CE. With D: DE.
 
-A beautiful property of combinations is the symmetry C(n, r) = C(n, n−r). Choosing 3 items from 10 gives the same count as choosing 7 items from 10, because selecting a group of 3 is exactly equivalent to deciding which 7 to leave out. Every choice of 3 "picked" corresponds to exactly one group of 7 "not picked," so the two counts must match. This symmetry often provides a faster path to an answer: if you need C(20, 17), computing C(20, 3) is much easier.
+Together that is 4 + 3 + 2 + 1 = 10.
 
-Combinations also appear throughout Pascal's Triangle: the entry in row n, position r (counting from 0) is exactly C(n, r). This is why the binomial theorem — which you will see next — involves combinations as coefficients. The connection runs deep: combinations count the ways to choose which terms to multiply when expanding (x + y)^n, making combinatorics the bridge between counting and algebra.
+Now use a rule. You have five choices for the first and four for the second: 5 × 4 = 20. But AB and BA have both been counted. Each pair is there twice, so 20 / 2 = 10.
+
+Here is one example from start to end: 3 out of 8.
+
+First, count as if the order mattered: 8 × 7 × 6 = 336.
+
+Second, in how many orders can you write a group of three? ABC, ACB, BAC, BCA, CAB, CBA: 3 × 2 × 1 = 6.
+
+Third, each group was counted 6 times: 336 / 6 = 56.
+
+One writes C(8, 3) = 56 and reads it “8 choose 3”. Such a choice is called a combination, a group in which the order does not count.
+
+When may you count like this? Swap two of the chosen. Does anything change? On a pizza nothing changes. On a winners’ stand it does, and then you must not divide.
+
+There is also a mirror image. Whoever takes 3 of 8 leaves 5. So there are as many groups of 5 as of 3: C(8, 5) = C(8, 3) = 56. This saves work: C(20, 18) is C(20, 2) = 20 × 19 / 2 = 190.
+
+At the edges, there is one way to take none and one way to take all. So C(8, 0) = 1 and C(8, 8) = 1.
+
+With a condition, deal with the condition first. Does Ana have to come along? Then choose 2 more out of the other 7: C(7, 2) = 21.

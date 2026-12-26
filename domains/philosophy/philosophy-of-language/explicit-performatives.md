@@ -22,53 +22,71 @@ status: validated
 # Explicit Performatives
 
 ## Core Idea
-Some utterances perform acts in their very utterance: "I promise to pay" constitutes a promise; "I declare you married" constitutes a marriage. Austin's notion of explicit performatives shows that language doesn't merely describe—it acts. Explicit performatives highlight the conventional conditions that must be satisfied for successful performance and illustrate the normative force of language.
+“I will be there” can be a promise, a warning or a guess. “I promise that I will be there” says itself what it is. Such a sentence is called an explicit performative. Its pattern is “I” or “we”, then a verb that names the act, in the present, and “hereby” fits in. “She promised” names a promise too, but does not make one.
 
 ## Questions
 
 ```yaml
-- question: "A student says 'I sentence you to ten years' to a classmate as a joke. Why does this NOT constitute a genuine sentencing under Austin's theory?"
+- question: "Which of these is said openly to be a request, and is one?"
   type: multiple-choice
   options:
-    - "Because it was spoken in a joking tone, which cancels illocutionary force"
-    - "Because the student lacks the institutional authority to sentence anyone — the felicity conditions fail"
-    - "Because the sentence was not spoken in a courtroom"
-    - "Because the classmate did not consent to being sentenced"
+    - "“She asked me for the salt.”"
+    - "“I ask you for the salt.”"
+    - "“The salt is far away from me.”"
+    - "“Do people ask for salt here?”"
   answer: 1
-  explanation: "Austin's framework focuses on whether the conventional procedure was properly executed by a qualified person in appropriate circumstances — not on tone or intention alone. A licensed judge in the wrong context might also fail to execute a sentencing correctly. The key felicity condition here is institutional authority: only a person empowered by the legal system to sentence can perform this act. Without that authority, the performative misfires regardless of tone, setting, or consent."
+  explanation: "“I ask you” names the act and does it. The sentence about the far salt can be a request too, but no word says so. The other two only speak about asking."
 
-- question: "When a judge says 'I hereby find the defendant guilty,' this utterance is best described as:"
+- question: "“I will be there,” says Lena. Why might her friend ask: “Is that a promise?”"
   type: multiple-choice
   options:
-    - "A constative statement that accurately describes a verdict already reached by the jury"
-    - "A false statement if the judge privately believes the defendant is innocent"
-    - "An explicit performative that constitutes the verdict by being uttered in the correct institutional circumstances"
-    - "A locutionary act with no illocutionary dimension"
-  answer: 2
-  explanation: "This is a paradigm case of an explicit performative: the utterance does not report a verdict happening elsewhere — it enacts the verdict. The key feature is that saying IS doing. It cannot sensibly be evaluated as true or false (unlike a constative), but can succeed or fail based on whether the appropriate conditions are met: the right person, the right procedure, the right context. Option A confuses performatives with constatives by treating the utterance as a description rather than an action."
+    - "The sentence does not say which act it is."
+    - "Lena has used the wrong tense for a promise."
+    - "Promises may only ever be made in writing."
+    - "The friend has simply not heard the sentence."
+  answer: 0
+  explanation: "It could also be a plan or a guess. With “I promise” Lena would have made it plain."
 
-- question: "Explicit performative utterances like 'I promise' or 'I declare you married' can be evaluated as true or false, just like ordinary descriptive statements."
+- question: "“Yesterday I promised to come” is itself a promise."
   type: true-false
   answer: false
-  explanation: "This is the central distinction Austin draws. Constative utterances — 'He promised to pay' or 'They are married' — describe states of affairs and are subject to truth or falsity. But explicit performatives are not in the business of describing: they are doing. 'I promise to pay' doesn't describe a promise; it constitutes one. The appropriate evaluation dimension is felicity (did the act succeed or misfire?) rather than truth-value. You can ask whether a promise was felicitous; you cannot ask whether it was true."
+  explanation: "It tells about a promise that was made yesterday. To make one now, Lena would say “I promise.”"
 
-- question: "For an explicit performative to succeed, the speaker must have the relevant institutional authority and the conventional procedure must be executed correctly and completely."
+- question: "One can promise something without using the word “promise.”"
   type: true-false
   answer: true
-  explanation: "This captures Austin's conditions for felicity. He identified several ways performatives can misfire: the procedure may not exist, the participants may not be qualified, the procedure may be executed incorrectly or incompletely, or the required intentions may be absent. A marriage performed by an unlicensed officiant, a contract signed by someone without authority, or a promise extracted under duress — each fails for a different felicity condition. The utterance happens, but the social-institutional reality it was supposed to create does not come into being."
+  explanation: "“You can count on me” does it as well. The explicit form only makes it plain which act it is."
 
-- question: "What is the difference between a constative and a performative utterance, and why can't you ask whether 'I promise to pay you back' is true?"
+- question: "“Passengers are warned not to cross the tracks.” There is no “I” in it. Why is it still a warning that names itself?"
   type: short-answer
-  answer: "A constative describes a state of affairs and can be true or false (e.g., 'He promised to pay' can be evaluated against what actually happened). A performative enacts an action in the very saying of it — it doesn't describe, it does. 'I promise to pay' isn't reporting a promise; uttering it under the right conditions IS the promise. You can't ask if it's true because it's not making a claim about the world — it's creating a new normative reality."
-  explanation: "The distinction reveals that language is not only a mirror of the world but one of the primary tools through which social reality is constructed. Marriages, verdicts, appointments, and promises exist because people use the right words in the right circumstances. Asking whether 'I promise' is true is a category error — it's like asking whether a handshake is accurate. The relevant question is whether the promise was genuinely made (felicitous) or somehow defective (infelicitous)."
+  answer: "The sentence warns the passengers by saying that they are warned. One could put in “hereby.”"
+  explanation: "Compare “Passengers were warned yesterday”: this only tells about it. So “I” is not a must; what matters is that the act is done with these words, now."
 ```
 
 ## Explainer
 
-From your study of Austin's speech act theory, you know that utterances can be analyzed along three dimensions: the locutionary act (what is literally said), the illocutionary act (what the speaker is doing in saying it — asserting, promising, warning, ordering), and the perlocutionary act (the effect produced on the hearer). **Explicit performatives** are a special and illuminating subset of illocutionary acts: utterances in which the verb itself *names* the act being performed at the moment of utterance.
+Lena says “I will be there” to her friend before a big day. That is a promise.
 
-When a judge says "I sentence you to five years," she is not reporting a sentencing that is happening elsewhere — the saying *is* the sentencing. When a ship's captain says "I now name this vessel the *Queen Mary*," the utterance doesn't describe a naming; it enacts one. This is what makes explicit performatives philosophically striking: they collapse the gap between saying and doing. The verb "I promise," "I order," "I declare," "I hereby certify" performs the act rather than describing it. This stands in direct contrast to **constative** utterances, which describe states of affairs and can be evaluated as true or false. You cannot sensibly ask whether "I promise to pay" is true or false in the way you can ask whether "He promised to pay" is true or false.
+A guard says the same words to somebody who wants to climb a fence. That is a warning.
 
-But Austin's key insight was that explicit performatives can succeed or fail — not in the truth/falsity dimension but in the dimension of **felicity**. For a performative to come off, certain conditions must be met. Austin called the failure modes **infelicities**. The conventional procedure must exist (you can't actually knight someone if you have no authority to do so). The participants must be qualified (only a licensed officiant can perform a legally binding marriage). The procedure must be executed correctly and completely. And the participants must have the requisite intentions and follow-through. If a promise is extracted under duress, or if a contract is signed by someone without authority, the act misfires or is void. The language was used, but the social-institutional reality it was supposed to create did not come into being.
+A fan says them about a concert in ten years. That is a guess. The same words do three acts. An act here is something you do by speaking.
 
-This framework matters because it reveals that language is not merely a mirror of reality — it is one of the primary tools through which social reality is constructed. Marriages, contracts, appointments, verdicts, declarations of war, and countless other institutional facts exist because human beings have developed conventional procedures in which the right words, said by the right people, in the right circumstances, create new normative realities. Explicit performatives are the most transparent case of this: they wear the act on their sleeve, making visible what is implicit in a much wider range of speech acts.
+If you want to be clear, you can name the act: “I promise that I will be there.” J. L. Austin called such sentences explicit performatives. They are performative, because something is done with them. They are explicit, because they say what.
+
+The pattern has three parts: “I” or “we”, a verb that names the act, and the present, which means now. Such verbs are “promise”, “warn”, “ask”, “invite” and “thank”. Here is a test: “hereby” fits, as in “I hereby invite you.”
+
+Here is one example from start to end, with three sentences.
+
+First, “I warn you: the ice is thin.” It has “I”, “warn” and the present. It warns, and it says so.
+
+Second, “The ice is thin!” This warns as well, but no word says so. It could also be a remark.
+
+Third, “I warned you yesterday.” The verb is there, but the warning is over. This one only tells about it.
+
+The pattern has exceptions. “Passengers are warned not to cross the tracks” has no “I” and still does what it says.
+
+When is the open form worth it? It helps where a mix-up would be bad. Contracts and wills often use it, and so does a warning at the edge of a platform. A button in a shop should say “I order and pay”, and not only “Next”.
+
+And when not? At breakfast nobody says “I hereby ask you for the jam.” Between friends “I promise” can even sound as if somebody had doubts, and “I order you” is harsh.
+
+When you are not sure which act it was, ask: “Is that a promise?”

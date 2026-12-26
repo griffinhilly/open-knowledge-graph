@@ -1,0 +1,191 @@
+{
+ "title": "Arguing from examples",
+ "intro": "You are learning when a few examples can speak for a whole group. What counts is how many there are and how they were picked.",
+ "errors": {
+  "stand-as-w": {
+   "means": "The number may look small to you, so you said there are too few.",
+   "next": "Check the way they were chosen. Forty can also be a bad pick."
+  },
+  "stand-as-h": {
+   "means": "Something may seem odd about these cases, so you called them special.",
+   "next": "Say how they differ from the rest. Does the text tell you?"
+  },
+  "stand-as-j": {
+   "means": "A large number or a likely claim can make examples look fair.",
+   "next": "Ask how they were found. Who had no chance to be picked?"
+  },
+  "holds-on": {
+   "means": "You kept the claim or made an excuse, perhaps because the other examples are so many.",
+   "next": "If the new case belongs to the group, the old claim is false."
+  },
+  "drops-it-all": {
+   "means": "One case seems to spoil everything, so you gave up more than you had to.",
+   "next": "Ask what the other examples still show."
+  }
+ },
+ "tasks": {
+  "do-they-stand-for-the-rest": {
+   "title": "Can they speak?",
+   "about": "This checks that you can judge whether examples can speak for a group."
+  },
+  "after-the-counterexample": {
+   "title": "After the odd case",
+   "about": "This checks that you can change a claim so that it fits a case that did not fit."
+  },
+  "pick-them-fairly": {
+   "title": "Pick them fairly",
+   "materials": "{m}, paper and pencil",
+   "setup": "A claim to test:\n“{c}”\nUse {m}.",
+   "say": "Write down which group the claim speaks about.\nMake a picking rule that you cannot bend. Take every third one, or draw names without looking.\nTake ten. Note for each one: fits or does not fit. Then count.\nWrite three sentences: how you picked, what you counted, and a claim that fits the count.\nLook at one case that did not fit. Say what is different about it.\nCheck three marks:\nYou wrote the rule before you looked.\nThe number is in the text.\nThe claim has a word of the right size, such as “most” or “7 of 10.”",
+   "watch": [
+    {
+     "see": "If you wanted to skip one because it was odd.",
+     "means": "The rule has saved you from cheating yourself.",
+     "next": "Count it, and say that it is odd."
+    },
+    {
+     "see": "If all ten fit.",
+     "means": "That is a good sign, and it is still not “all.”",
+     "next": "Write “all ten that I picked.”"
+    },
+    {
+     "see": "If half fit and half do not.",
+     "means": "The claim does not hold as it stands.",
+     "next": "Look for a difference between the halves."
+    },
+    {
+     "see": "If your ten are all alike.",
+     "means": "Your group was perhaps too narrow.",
+     "next": "Say in your text where you picked them."
+    }
+   ]
+  },
+  "one-good-one-odd": {
+   "title": "One typical, one odd",
+   "materials": "paper and pencil",
+   "setup": "A claim:\n“{c}”",
+   "say": "Write two examples that you would call typical, and one that is vivid but rare.\nAsk of each: is it like most of the others? Put the rare one aside.\nFind a counterexample, a case that does not fit. For this claim perhaps:\n{k}\nWrite a paragraph. Give the claim, one typical example in two sentences, and a second in half a sentence. Then give the exception and what it means.\nRead the claim again. Change it if the exception calls for that.\nCheck three marks:\nThe reader learns why your example is typical.\nThe exception is there.\nThe claim and the exception can both be true.",
+   "watch": [
+    {
+     "see": "If the rare example is much more fun.",
+     "means": "It catches the eye, but it does not carry the claim.",
+     "next": "Use it at the start, and say that it is rare."
+    },
+    {
+     "see": "If you cannot say why an example is typical.",
+     "means": "So far you only feel it.",
+     "next": "Count how many others like it you know."
+    },
+    {
+     "see": "If the exception eats up the whole paragraph.",
+     "means": "One or two sentences are enough for it.",
+     "next": "Say what it changes, and go back to your claim."
+    },
+    {
+     "see": "If your claim says “all.”",
+     "means": "Then no exception may exist.",
+     "next": "Write “most,” or name the exception in the claim."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stand": "Can these examples speak for the whole group? Tap one. Then tap the check mark.",
+  "stand.w": "one or two cases were looked at, picked in no special way",
+  "stand.h": "the way they were found brings in one sort of case and leaves out others",
+  "stand.j": "the way of picking gives every kind a chance",
+  "stand.w1": "One bus on one morning is not “never.”",
+  "stand.h1": "Those in that line love it already; the others were not there.",
+  "stand.j1": "The lot gave every house the same chance.",
+  "stand.w2": "One cousin cannot speak for all left-handed people.",
+  "stand.h2": "Prize winners learn faster than most.",
+  "stand.j2": "Each tree had its say.",
+  "stand.w3": "One postcard may have lain in the sun.",
+  "stand.h3": "A book of farewells holds only that kind.",
+  "stand.j3": "Nearly every shop was looked at.",
+  "stand.w4": "One snail in one glass may have fallen in.",
+  "stand.h4": "The ones who make the noise mind it least.",
+  "stand.j4": "Everybody was counted, and not just on one day.",
+  "stand.w5": "One soup on one night can go wrong for anybody.",
+  "stand.h5": "The bad ones from 1700 fell down long ago.",
+  "stand.j5": "Every shelf was included, by a fixed rule.",
+  "stand.w6": "Two players are too few for a rule about tall people.",
+  "stand.h6": "Those who are unhappy may have stayed away from the party.",
+  "stand.j6": "Two from every box is a fair look.",
+  "stand.w7": "One famous poet is quickly thought of, and many others grew old.",
+  "stand.h7": "Those in the museum are the ones who made it.",
+  "stand.j7": "Each month had its turn.",
+  "stand.w8": "Two birthdays are few for “always.”",
+  "stand.h8": "Other dogs do not know cats.",
+  "stand.j8": "The spots were not picked by how they look.",
+  "stand.w9": "One lunch may have been a calm one anyway.",
+  "stand.h9": "Those who had trouble were still writing.",
+  "stand.j9": "Every guest counted, not only those who stayed long.",
+  "stand.w10": "One stolen bike says nothing about the color.",
+  "stand.h10": "Small children were never the readers of the paper.",
+  "stand.j10": "All were read, so nothing was left out.",
+  "stand.w11": "One night in one tent is little to go by.",
+  "stand.h11": "Those who write are mostly those who are upset.",
+  "stand.j11": "Each class had the same number of voices, and the names were drawn.",
+  "counter.i1": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i1.why": "Eleven of twelve still run.",
+  "counter.i2": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i2.why": "The odd case is from her schooldays, and that can be said.",
+  "counter.i3": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i3.why": "One known case can be named.",
+  "counter.i4": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i4.why": "The four cases differ in where the water comes from.",
+  "counter.i5": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i5.why": "“Anything” falls with one case, “many things” does not.",
+  "counter.i6": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i6.why": "The odd case is a day of another kind.",
+  "counter.i7": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i7.why": "The number says just what is known.",
+  "counter.i8": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i8.why": "Five of six is “most of those we read.”",
+  "counter.i9": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i9.why": "The ferns are plants, and three others still failed.",
+  "counter.i10": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i10.why": "Twelve of thirteen is a lot, but it is not all.",
+  "counter.i11": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i11.why": "We know what stands on them, and no more.",
+  "counter.i12": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i12.why": "Ten nights against one morning make “mostly.”",
+  "counter.i13": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i13.why": "One sad one does not undo the eight funny ones.",
+  "counter.i14": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i14.why": "Rules of language often have exceptions, and one can say so.",
+  "counter.i15": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i15.why": "Day and night differ, and the claim can say so.",
+  "counter.i16": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i16.why": "One of ninety-one is “hardly anyone.”",
+  "counter.i17": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i17.why": "The number tells the reader how rare it is.",
+  "counter.i18": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i18.why": "One early year does not make a new rule.",
+  "counter.i19": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i19.why": "All were tested, so the one exception can be named.",
+  "counter.i20": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i20.why": "One heavy, fast ship shows that something else matters, too.",
+  "counter.i21": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i21.why": "What was tried can be counted.",
+  "counter.i22": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i22.why": "The odd one went another way.",
+  "counter.i23": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i23.why": "Six of seven is still a strong record.",
+  "counter.i24": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i24.why": "Fifteen of sixteen is “most of those we read.”",
+  "counter.i25": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i25.why": "One wet week leaves many dry ones.",
+  "counter.i26": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i26.why": "The exception has a name and can be given it.",
+  "counter.i27": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i27.why": "With four pairs, the numbers say it best.",
+  "counter.i28": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i28.why": "One case is enough to show that it can happen.",
+  "counter.i29": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i29.why": "Five of six is “usually.”",
+  "counter.i30": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i30.why": "The exception has a reason and can be named."
+ }
+}

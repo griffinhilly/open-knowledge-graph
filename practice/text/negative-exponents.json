@@ -1,0 +1,146 @@
+{
+ "title": "Negative exponents",
+ "intro": "You are learning what an exponent below zero means, and why it does not make a number negative.",
+ "errors": {
+  "moves-too-much": {
+   "means": "You moved the number in front along with the letter.",
+   "next": "Circle what the small number touches."
+  },
+  "turns-the-pattern-around": {
+   "means": "You went the wrong way in the pattern.",
+   "next": "Write 2², 2¹ and 2⁰ with their values and divide on."
+  },
+  "thinks-always-below-one": {
+   "means": "A value below 1 comes only for bases above 1.",
+   "next": "Try the base 1/2."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "makes-the-number-negative": {
+   "means": "The minus in the exponent does not make the value negative.",
+   "next": "Write 1 over the power, then look at the base for the sign."
+  }
+ },
+ "tasks": {
+  "one-over-the-power": {
+   "title": "One over the power",
+   "about": "This checks that you can write a negative exponent as a fraction."
+  },
+  "subtract-below-zero": {
+   "title": "Subtract below zero",
+   "about": "This checks that you can divide powers when the exponent goes below 0."
+  },
+  "not-a-negative-number": {
+   "title": "Not a negative number",
+   "about": "This checks what a negative exponent does and does not do."
+  },
+  "cut-the-strip-again": {
+   "title": "Cut the strip again",
+   "materials": "a long strip of paper, a ruler, a pencil",
+   "setup": "Your strip is {l} long. It is 1 whole, so it stands for {b}⁰.",
+   "say": "1. Write a list: {b}², {b}¹, {b}⁰, {b}⁻¹, {b}⁻².\n2. Fold and tear the strip into {b} equal parts. One part is {b}⁻¹ of the strip.\nCheck: {f}.\n3. Divide one part into {b} equal parts again.\nCheck: one small part is {b}⁻², which is {g}.\n4. Measure a small part. It should be about {s} long.\n5. Fill in the list as numbers.\nCheck: {v}.\n6. Say what each step to the right does to the number.\n7. Write two sentences to somebody who thinks {b}⁻² is negative.",
+   "watch": [
+    {
+     "see": "If a minus stands before your fraction:",
+     "means": "You read the small minus as a minus of the number.",
+     "next": "Ask whether paper can have a length below 0."
+    },
+    {
+     "see": "If a small part is longer or shorter than expected:",
+     "means": "Tearing is not exact.",
+     "next": "A small difference is fine, so compare the fractions and not the paper."
+    },
+    {
+     "see": "If your list has 0 after {b}⁰:",
+     "means": "You took one away instead of dividing.",
+     "next": "Divide 1 by {b}."
+    },
+    {
+     "see": "If your list is right:",
+     "means": "The pattern goes on without end and never reaches 0.",
+     "next": "Find the fraction for {b}⁻³."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "nege.i1": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i1.why": "1 divided by 5², and 5² is 25.",
+  "nege.i2": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i2.why": "1 divided by 1,000.",
+  "nege.i3": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i3.why": "1 divided by 1/8 is 8.",
+  "nege.i4": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i4.why": "(−3)² is 9, so it is 1/9.",
+  "nege.i5": "Which statement is true? Tap one. Then tap the check mark.",
+  "nege.i5.why": "(−2)³ is −8, and 1 / −8 = −1/8. The minus comes from the base, not from the exponent.",
+  "nege.i6": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i6.why": "The exponent touches only the x. The 4 stays on top.",
+  "nege.i7": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i7.why": "Here the exponent belongs to the whole 4x, and (4x)² is 16x².",
+  "nege.i8": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i8.why": "x⁻⁵ is 1/x⁵, and 1 divided by that is x⁵.",
+  "nege.i9": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i9.why": "Only x has a negative exponent, so only x moves.",
+  "nege.i10": "Which power is it? Tap one. Then tap the check mark.",
+  "nege.i10.why": "49 is 7², so 1/49 is 7⁻².",
+  "nege.i11": "Which power is it? Tap one. Then tap the check mark.",
+  "nege.i11.why": "0.01 is 1/100.",
+  "nege.i12": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i12.why": "1/8 is more than 1/32.",
+  "nege.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i13.why": "3⁻¹ is 1/3, a positive number.",
+  "nege.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i14.why": "1 divided by 1/9 is 9.",
+  "nege.i15": "What comes next, and why? Tap one. Then tap the check mark.",
+  "nege.i15.why": "Each step down divides by 2.",
+  "nege.i16": "What does this show? Tap one. Then tap the check mark.",
+  "nege.i16.why": "Two right ways must give the same, so the new sign gets this meaning.",
+  "nege.i17": "Which one breaks this? Tap one. Then tap the check mark.",
+  "nege.i17.why": "It is 4. For a base between 0 and 1 the value is more than 1.",
+  "nege.i18": "When does this hold? Tap one. Then tap the check mark.",
+  "nege.i18.why": "aⁿ · 1/aⁿ = 1, whatever the sign of a. Only 0 is left out, because 1/0 does not exist.",
+  "nege.i19": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i19.why": "4 + (−6) = −2.",
+  "nege.i20": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i20.why": "−3 · 2 = −6.",
+  "nege.i21": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i21.why": "2 − (−4) = 6.",
+  "nege.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i22.why": "x⁻³ moves down, y⁻² moves up, the 2 stays. 2 · 9 / 1 = 18.",
+  "nege.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i23.why": "3⁻² is 1/9, so the sum is 1 1/9.",
+  "nege.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i24.why": "6 · 1/2 is 3. Only the 2 goes below, not the 6.",
+  "nege.i25": "How many millimeters are in a meter? Tap one. Then tap the check mark.",
+  "nege.i25.why": "1 / 10⁻³ = 10³.",
+  "nege.i26": "How do they compare? Tap one. Then tap the check mark.",
+  "nege.i26.why": "10⁻⁴ / 10⁻⁵ = 10¹.",
+  "nege.i27": "Which part is one piece? Tap one. Then tap the check mark.",
+  "nege.i27.why": "Each halving divides by 2: 1/16.",
+  "nege.i28": "What happens? Tap one. Then tap the check mark.",
+  "nege.i28.why": "It would be 1/0, and you cannot divide by 0.",
+  "nege.i29": "What is it? Tap one. Then tap the check mark.",
+  "nege.i29.why": "1/6 · 1/6 = 1/36, which is 6⁻².",
+  "nege.i30": "What is it? Tap one. Then tap the check mark.",
+  "nege.i30.why": "Turn the fraction over and square it: (3/2)²."
+ }
+}

@@ -25,16 +25,24 @@ status: validated
 # Conservation of Energy with Numbers
 
 ## Core Idea
-The law of conservation of energy states that the total energy in a closed system stays constant — energy changes form but is never created or destroyed. In problems involving gravity and motion, this means the total of kinetic energy (½mv²) and gravitational potential energy (mgh) stays the same: KE₁ + PE₁ = KE₂ + PE₂. This lets you calculate speeds and heights without knowing the forces involved at every point.
+Energy is never made and never lost; it only changes its form or its place. So you can add it up before and after, and both totals must be equal. Without friction, height energy plus motion energy stays the same. With friction, count the heat too. This is called the law of conservation of energy.
 
 ## How It's Best Learned
-Track a ball rolling down a ramp: calculate PE at the top and KE at the bottom, and verify they are equal. Work through roller coaster problems where you find the speed at different heights by setting total energy equal at each point. Use simulation software to watch energy bar charts change in real time.
+1. Bend a sheet of card into a wide U. Let a ball roll down one side and up the other.
+2. It never gets above the start. The missing height tells how much went into heat.
+3. For every problem, make a table. The rows are start and end. The columns are height, motion and heat.
+4. Fill in what you know. Both rows must have the same total.
+5. For a fall from rest: speed × speed = 2 × 10 × height.
+6. Stuck? Choose the lowest point as height zero.
+
+Keep marbles away from small children.
 
 ## Common Misconceptions
-- Energy conservation means energy stays in the same form. (Energy freely converts between forms — PE to KE to heat — but the total remains constant.)
-- You always need to know the forces to find the speed at the bottom of a hill. (Energy conservation lets you bypass force analysis entirely, using only heights and speeds.)
-- Conservation of energy only works when there is no friction. (It always works; friction just converts mechanical energy to thermal energy. If you account for all forms, total energy is still conserved.)
-- The mass cancels out in every energy conservation problem. (Mass cancels when comparing PE and KE of the same object, but not when different objects or additional energy forms are involved.)
+- “Friction destroys energy.” It turns motion into heat. Count the heat, and the total is right.
+- “The heavier one is faster at the foot.” Without friction and drag, the mass drops out.
+- “You need every force on the way.” Without friction, heights and speeds at two points are enough.
+- “Conserved means it stays in one form.” The form changes, but the total stays.
+- “A rolling ball turns all its height into forward motion.” Some goes into the spin.
 
 ## Questions
 
@@ -50,19 +58,36 @@ Track a ball rolling down a ramp: calculate PE at the top and KE at the bottom, 
   answer: true
   explanation: "By conservation of energy, all the PE at the top converts to KE at the bottom when friction is ignored. Total energy stays at 50,000 J."
 
-- question: "A skateboarder rolls down a 3 m ramp starting from rest. What is their speed at the bottom? (Use g = 10 m/s²)"
+- question: "A sled starts from rest and slides down an icy hill 3.2 m high. How fast is it at the foot? (No friction, g = 10 m/s².)"
   type: short-answer
-  answer: "About 7.7 m/s. Using mgh = ½mv², the mass cancels, giving v = √(2 × 10 × 3) = √60 ≈ 7.7 m/s."
-  explanation: "Setting PE at top equal to KE at bottom: mgh = ½mv². Mass cancels. v = √(2gh) = √(2 × 10 × 3) = √60 ≈ 7.7 m/s."
+  answer: "8 m/s: speed² = 2 × 10 × 3.2 = 64, and 8 × 8 = 64."
+  explanation: "Height energy becomes energy of motion. The mass stands on both sides and drops out."
 ```
 
 ## Explainer
-Conservation of energy is one of the most powerful principles in all of physics. It says that **energy cannot be created or destroyed, only converted from one form to another**. In mechanics, the two main forms are **kinetic energy** (KE = ½mv²) and **gravitational potential energy** (PE = mgh). When an object rises, KE converts to PE as it slows down. When it falls, PE converts to KE as it speeds up. The total — KE + PE — stays the same throughout the motion.
+A roller coaster car is pulled up the first hill. After that, no motor touches it. Why can no later hill be higher?
 
-Here is why this is so useful. Suppose a ball is dropped from 20 meters. You want to find its speed just before hitting the ground. Using forces and kinematics, you would need to know the acceleration and apply motion equations. Using energy conservation, you just write: PE at the top equals KE at the bottom. Since the ball starts at rest (KE₁ = 0) and ends at ground level (PE₂ = 0), you get **mgh = ½mv²**. The mass cancels on both sides, leaving v = √(2gh). Plug in: v = √(2 × 9.8 × 20) ≈ 19.8 m/s. Done.
+Because the books must balance. Energy is never made and never lost. This is the **law of conservation of energy**.
 
-Notice that the mass canceled out. This means that a heavy ball and a light ball dropped from the same height reach the same speed — consistent with what Galileo demonstrated centuries ago. The energy method does not care about the path or the time; it only cares about the starting and ending conditions. A ball sliding down a curvy ramp from 20 meters high reaches the same speed at the bottom as one dropped straight down from 20 meters (assuming no friction).
+Two forms matter here:
 
-For more complex problems, you use the full equation: **KE₁ + PE₁ = KE₂ + PE₂**. On a roller coaster, if you know the speed and height at one point, you can find the speed at any other point. At the top of a 40-meter hill moving at 5 m/s, the coaster has both KE and PE. At the bottom, all that energy is KE. Halfway up the next hill, the energy is split between KE and PE. You can solve for unknown speeds or heights at any location.
+- **Height energy**: m × g × h (mass × g × height)
+- **Energy of motion**: ½ × m × v² (half of mass × speed × speed)
 
-When friction is present, some mechanical energy converts to **thermal energy** (heat). The total energy is still conserved — you just need to account for the heat: KE₁ + PE₁ = KE₂ + PE₂ + heat lost to friction. This means the object ends up with less KE than the frictionless case, which matches your experience — real roller coasters slow down over time and need the first hill to be the tallest.
+The total at the start equals the total at the end.
+
+**A worked example.** A sled of 20 kg starts from rest, 5 m high. Take g = 10 N/kg.
+
+1. Height energy at the start: 20 × 10 × 5 = 1,000 J. Motion: 0.
+2. At the foot, with no friction: height 0, so motion is 1,000 J.
+3. ½ × 20 × v² = 1,000. So v² = 100, and v = 10 m/s.
+
+The mass drops out. A sled of 10 kg or 40 kg reaches 10 m/s too.
+
+**With friction**, suppose there is only 640 J of motion at the foot. Then 1,000 − 640 = 360 J became heat. Now v² = 640 ÷ 10 = 64, and v = 8 m/s.
+
+**Halfway down**, at 2.5 m and without friction, the sled has 500 J of height and 500 J of motion.
+
+**The path does not matter** without friction. Steep or gentle, the speed at the foot is the same.
+
+**Rolling is different.** Part of the energy goes into turning. So a rolling ball is slower at the foot than a sled on perfect ice.

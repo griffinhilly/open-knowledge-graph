@@ -29,61 +29,81 @@ status: validated
 # Combining Like Terms
 
 ## Core Idea
-Like terms are terms that have the same variable raised to the same power. For example, 3x and 5x are like terms (both have x to the first power), but 3x and 3x² are not. Combining like terms means adding or subtracting their coefficients: 3x + 5x = 8x, and 7y² − 2y² = 5y². This is the algebraic version of the idea that you can only add things of the same kind — you can add 3 apples and 5 apples to get 8 apples, but you cannot combine 3 apples and 5 oranges. Simplifying expressions by combining like terms is a fundamental skill used in every subsequent algebra topic.
+Like terms have the same letters with the same exponents. So 3x and 5x are like terms, but 3x and 3x² are not.
+
+You combine like terms by adding the numbers in front: 3x + 5x = 8x. The letter stays as it is, because you are counting how many x there are. Plain numbers go together too: 4x + 2 + 3x + 5 = 7x + 7.
 
 ## How It's Best Learned
-Use algebra tiles or color-coded cards to make the concept concrete — same shape/color means "like." Sort terms into groups before combining. Practice with expressions that have multiple variable types (e.g., 3x + 2y + 5x − y = 8x + y). Emphasize that constants are like terms with each other.
+1. Write 4x + 7 − x + 2.
+2. Underline the x terms with their signs: 4x and −x.
+3. Circle the plain numbers: 7 and 2.
+4. Combine each kind. You get 3x and 9.
+5. Write the result: 3x + 9.
+6. Test it with x = 2. The first line gives 8 + 7 − 2 + 2 = 15. The result gives 6 + 9 = 15.
+7. Now try two letters: 4x + 2y + 3x − y = 7x + y.
+
+If you are stuck, say “x means one x” and count the x again. Then do the same for each other kind.
 
 ## Common Misconceptions
-- Combining unlike terms: adding 3x + 4y to get 7xy.
-- Forgetting that a variable with no written coefficient has a coefficient of 1 (x means 1x).
-- Adding exponents when combining like terms: writing 3x + 5x = 8x² instead of 8x.
+- “3x + 5x = 8x².” You count x here and do not multiply them: 8x.
+- “3x + 4 = 7x.” For x = 0 the left side is 4, and 7x is 0.
+- “6a − a = 6.” The letter a means 1a, so the result is 5a.
+- “3x² + 5x = 8x².” The terms x² and x are different kinds.
+- “6k − 2 − 4k = 10k − 2.” The minus belongs to 4k, so the result is 2k − 2.
 
 ## Questions
 
 ```yaml
-- question: "Simplify 3x² + 5x. Which answer is correct?"
+- question: "What is the simplest form of 3x² + 5x?"
   type: multiple-choice
   options:
-    - "8x²"
-    - "8x³"
-    - "8x"
-    - "3x² + 5x — it cannot be simplified further"
-  answer: 3
-  explanation: "3x² and 5x are NOT like terms — x² and x have different exponents, so they represent different 'units' (copies of x-squared vs. copies of x). They cannot be combined, just as you cannot add 3 square feet and 5 feet into a single measurement. The most common wrong answer is 8x², which incorrectly adds the coefficients as if the terms were alike."
-
-- question: "Simplify: 4x + 2y + 3x − y"
-  type: multiple-choice
-  options:
-    - "9xy"
-    - "9x"
-    - "7x + y"
-    - "7x + 3y"
+    - "Together 8x²"
+    - "Together 8x³"
+    - "Still 3x² + 5x"
+    - "Together 15x³"
   answer: 2
-  explanation: "Group like terms separately: (4x + 3x) = 7x, and (2y − y) = 2y − 1y = 1y = y. Result: 7x + y. Key trap: 'y' alone means 1y (an invisible coefficient of 1), so 2y − y = 1y = y, not 2y. Option A wrongly multiplies variables together. Option D incorrectly handles the subtraction, treating −y as though it were +y."
+  explanation: "The terms x² and x are different kinds. For x = 2 the expression is 22, but 8x² is 32 and 8x³ is 64. For x = 1, 15x³ gives 15 instead of 8."
 
-- question: "The expression 6a − a simplifies to 5a, because 'a' has an implied coefficient of 1."
+- question: "Simplify 6x + 5y + 2x − y."
+  type: multiple-choice
+  options:
+    - "8x + 6y"
+    - "8x + 4y"
+    - "12xy"
+    - "8x + 5"
+  answer: 1
+  explanation: "6x + 2x = 8x, and 5y − y = 4y, because y means 1y. The answer 8x + 6y misses the minus."
+
+- question: "6a − a = 5a, because a means 1a."
   type: true-false
   answer: true
-  explanation: "Correct. Any variable written without a visible coefficient has a coefficient of 1: a = 1a. So 6a − a = 6a − 1a = (6 − 1)a = 5a. This applies universally — x means 1x, y² means 1y², and so on. Forgetting the invisible 1 is one of the most common errors in simplifying expressions."
+  explanation: "6 − 1 = 5. For a = 2 it is 12 − 2 = 10."
 
-- question: "When combining like terms such as 3x³ + 5x³, you add the exponents to get 8x⁶."
+- question: "3x³ + 5x³ = 8x⁶."
   type: true-false
   answer: false
-  explanation: "Exponents are never added when combining like terms. 3x³ + 5x³ = (3 + 5)x³ = 8x³ — the exponent stays the same because you are adding the counts of copies of x³, not multiplying. Exponents add only when you multiply terms (e.g., x³ · x³ = x⁶). Combining like terms is coefficient addition, which leaves the variable and its exponent unchanged."
+  explanation: "You count how many x³ there are, so the sum is 8x³. Exponents are added only when you multiply."
 
-- question: "Explain why 3x and 5x can be combined into 8x, but 3x and 5x² cannot be combined. Use the idea of 'counting copies.'"
+- question: "Why is 3x + 5x = 8x, while 3x + 5x² cannot be combined?"
   type: short-answer
-  answer: "3x means '3 copies of x' and 5x means '5 copies of x' — they count the same unit, so you add the counts: 3 + 5 = 8 copies of x, giving 8x. But 3x means '3 copies of x' and 5x² means '5 copies of x-squared,' which are different units entirely (like feet vs. square feet). You cannot add counts of different things into a single number, so the expression stays as 3x + 5x²."
-  explanation: "The underlying mechanism is the distributive property: 3x + 5x = (3 + 5)x = 8x. The variable is the common factor being 'counted'; the coefficients are the counts. Different exponents mean different variables in the sense that x and x² are different quantities — just as distance and area are different even though they both measure physical things."
+  answer: "3x and 5x count the same thing, x, so there are 8 of it. But x and x² are different numbers: for x = 2 they are 2 and 4."
+  explanation: "The distributive property gives 3x + 5x = (3 + 5)x. For x and x² there is no such common count."
 ```
 
 ## Explainer
 
-You already know how to add and subtract integers, and you know that a variable expression like 3x means "3 times x" — the **coefficient** counts how many copies of the variable you have. Combining like terms builds directly on this: it is just adding and subtracting counts of the same thing.
+An expression can be long and still say something simple. To shorten it, you combine like terms. A term is one part of a sum, with its sign.
 
-Think of it in terms of fruit, an analogy that makes the logic transparent. Three apples plus five apples equals eight apples — you add the counts because the units match. But three apples plus five oranges cannot be simplified to a single number; you must keep them separate as "3 apples + 5 oranges." Variable terms work identically: 3x + 5x = 8x because both measure copies of x. But 3x + 5y cannot be simplified — x and y are different "units," and merging them would be like adding apples and oranges.
+Start with 3x + 5x. The term 3x means three times the number x, and 5x means five times x. Together you have x eight times, so 3x + 5x = 8x. The reason is the distributive property: 3x + 5x = (3 + 5) × x.
 
-The underlying mechanism is the **distributive property** (from your properties-of-operations work): 3x + 5x = (3 + 5)x = 8x. You are factoring out the variable and adding the coefficients. This is why you add the coefficients and leave the variable unchanged — the variable is the common unit, and the coefficients are the counts being summed. Subtraction works the same way: 7y² − 2y² = (7 − 2)y² = 5y².
+Terms are alike when they have the same letters with the same exponents. So 2ab and 5ba are like terms, because the order of factors does not matter. Also 3x² and −x² are like terms. Plain numbers are like each other too.
 
-With multiple variable types, the strategy is to sort before you simplify. Given 4x + 2y + 3x − y, group by type: (4x + 3x) + (2y − y) = 7x + y. Work one group at a time. And remember: **powers are part of the term's identity**. The terms 3x² and 5x are not like terms. x² is "copies of x-squared" and x is "copies of x" — they measure completely different quantities, just like square feet and feet are different units. You cannot combine them, and you must never add the exponents (3x + 5x ≠ 8x², because you are counting copies, not multiplying).
+A letter alone has a hidden 1: x is 1x, and −x is −1x.
+
+Here is one example from start to end: 5 − 3x + 2x² + x + 4. First find the kinds. The plain numbers are 5 and 4. The x terms are −3x and x. There is one x² term, 2x². Each sign travels with its term. Now combine each kind. The numbers give 9, the x terms give −2x, and 2x² stays. The result is 2x² − 2x + 9.
+
+Test it with x = 2. The first line gives 5 − 6 + 8 + 2 + 4 = 13. The result gives 8 − 4 + 9 = 13. They agree. One test is no proof, but it finds most slips.
+
+Some things cannot be joined. The sums 3x + 4, 3x + 4y and 3x² + 5x stay as they are. If you doubt it, put in a number. For x = 2, 3x + 4 is 10, but 7x is 14.
+
+Also keep times and plus apart. The product x × x is x², but the sum x + x is 2x. For x = 5 these are 25 and 10.

@@ -1,0 +1,222 @@
+{
+ "title": "Instruments of the orchestra",
+ "intro": "You are learning the four sections of the orchestra, what makes a sound begin in each, and how the size of an orchestra is written down.",
+ "errors": {
+  "section-as-s": {
+   "means": "You may have taken it for the strings because it carries tunes or is made of wood.",
+   "next": "Does a string sound?"
+  },
+  "section-as-w": {
+   "means": "You may have taken it for a woodwind because it is blown.",
+   "next": "Is there an edge or a reed, or do the lips buzz?"
+  },
+  "section-as-b": {
+   "means": "You may have taken it for brass because it is of metal, or loud.",
+   "next": "Do the player’s lips make the sound?"
+  },
+  "section-as-p": {
+   "means": "You may have taken it for percussion because it is hit, or stands at the back.",
+   "next": "Is it struck, shaken or scraped to make its sound?"
+  },
+  "off-by-one-place": {
+   "means": "You may have read the number beside the right one.",
+   "next": "Put a finger on each number and say the names."
+  },
+  "wrong-group": {
+   "means": "You may have looked in the other group, since both have four places.",
+   "next": "Woodwinds come first, then brass."
+  },
+  "adds-everything": {
+   "means": "You may have added both groups.",
+   "next": "Which four numbers belong to the question?"
+  }
+ },
+ "tasks": {
+  "whose-seat-is-it": {
+   "title": "Whose seat is it?",
+   "about": "This checks that you can find a section from a clue."
+  },
+  "read-the-code": {
+   "title": "Read the code",
+   "about": "This checks that you can read the shorthand for the size of an orchestra."
+  },
+  "who-plays-the-scene": {
+   "title": "Who plays the scene?",
+   "materials": "paper and a pencil",
+   "setup": "A silent scene in four parts:\n{s2}",
+   "say": "Draw a table with four columns for the parts and four rows: strings, woodwinds, brass, percussion.\nDecide who plays in each part, and name one instrument that stands out. Leave at least one box in each column empty, since silence is a color.\nWrite how they play: plucked, muted, one stroke, all together or very soft.\nWrite the code for your winds, using only what is in your table: flutes.oboes.clarinets.bassoons – horns.trumpets.trombones.tubas.\nCheck three marks: each instrument is in its section, the code agrees with the table and a reader can say where the scene changes.\nExtra: listen to an orchestra and note when only one section plays.",
+   "watch": [
+    {
+     "see": "If all four sections play all the time:",
+     "means": "A full sound works best when it is rare.",
+     "next": "Keep “all together” for one moment."
+    },
+    {
+     "see": "If a saxophone stands in your brass row:",
+     "means": "It is made of brass.",
+     "next": "Look at how it starts its sound: a reed makes it a woodwind."
+    },
+    {
+     "see": "If your code has numbers for instruments you do not use:",
+     "means": "2.2.2.2 is a common start.",
+     "next": "Write 0 where nobody plays."
+    },
+    {
+     "see": "If you have never heard some of them:",
+     "means": "Then you choose by the look.",
+     "next": "Listen to a minute of each."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "1. A gate opens. 2. Nobody is there. 3. Far away someone is running. 4. The runner arrives.": "1. A gate opens.\n2. Nobody is there.\n3. Far away someone is running.\n4. The runner arrives.",
+    "1. Fog on the water. 2. A bell buoy. 3. A ship comes out of the fog. 4. It is gone.": "1. Fog on the water.\n2. A bell buoy.\n3. A ship comes out of the fog.\n4. It is gone.",
+    "1. A shop full of clocks. 2. One stops. 3. All stop. 4. One begins again.": "1. A shop full of clocks.\n2. One stops.\n3. All stop.\n4. One begins again."
+   }
+  },
+  "plan-the-seats": {
+   "title": "Plan the seats",
+   "materials": "paper, a pencil and crayons if you like",
+   "setup": "Your orchestra: {o}",
+   "say": "Draw the conductor at the bottom, with half circles around that place.\nOne common order, seen from the conductor, left to right: first violins, second violins, violas, cellos. The basses stand behind the cellos. Woodwinds sit in the middle behind the strings, brass behind them and percussion at the back.\nDraw one dot for each player and one color for each section.\nCount: {n}.\nNow change one thing, for example second violins on the right. Write what a listener on the right would hear better.\nCheck three marks: the numbers agree, soft instruments sit before loud ones and each section sits together.",
+   "watch": [
+    {
+     "see": "If your plan looks different from one you saw:",
+     "means": "Orchestras sit in several ways.",
+     "next": "Ask who should hear whom."
+    },
+    {
+     "see": "If your brass sits in front:",
+     "means": "You may want to see it.",
+     "next": "Ask what the violins would hear then."
+    },
+    {
+     "see": "If the numbers do not agree:",
+     "means": "One group was forgotten.",
+     "next": "Add up section by section."
+    },
+    {
+     "see": "If the harp has no place:",
+     "means": "It is not in this list.",
+     "next": "Put it at the side, where it often sits."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "8 first violins, 6 second violins, 4 violas, 4 cellos, 2 double basses; 2.2.2.2 – 2.2.0.0 – timpani": "\n8 first violins, 6 second violins, 4 violas, 4 cellos, 2 double basses\n2.2.2.2 – 2.2.0.0 – timpani",
+    "14 first violins, 12 second violins, 10 violas, 8 cellos, 6 double basses; 3.3.3.3 – 4.3.3.1 – timpani and three percussion players": "\n14 first violins, 12 second violins, 10 violas, 8 cellos, 6 double basses\n3.3.3.3 – 4.3.3.1 – timpani and three percussion players"
+   }
+  }
+ },
+ "lines": {
+  "section": "Which section of the orchestra does this player sit in? Tap one. Then tap the check mark.",
+  "section.s": "A string sounds, bowed or plucked",
+  "section.w": "Air over an edge, or a reed",
+  "section.b": "The lips buzz in a cup",
+  "section.p": "Struck, shaken or scraped",
+  "section.s1": "The bow needs rosin to grip the string.",
+  "section.s2": "The concertmaster sits at the front of the violins.",
+  "section.s3": "That is a cello, between the knees.",
+  "section.s4": "A harp has seven pedals, one for each letter.",
+  "section.s5": "The double bass.",
+  "section.s6": "The viola.",
+  "section.s7": "Plucking instead of bowing.",
+  "section.s8": "Only here do so many play one part together.",
+  "section.s9": "A mute on the bridge.",
+  "section.w1": "The flute has an edge, not a cup.",
+  "section.w2": "That is usually the oboe.",
+  "section.w3": "A double reed: oboe or bassoon.",
+  "section.w4": "The bassoon.",
+  "section.w5": "A single reed: clarinet or saxophone.",
+  "section.w6": "The saxophone belongs here because of its reed.",
+  "section.w7": "The piccolo.",
+  "section.w8": "The English horn has a double reed.",
+  "section.w9": "A clarinet player changes between them.",
+  "section.b1": "The trombone.",
+  "section.b2": "The horn.",
+  "section.b3": "The trumpet.",
+  "section.b4": "The tuba.",
+  "section.b5": "The breath turns to water in a long metal tube.",
+  "section.b6": "A mute in the bell.",
+  "section.b7": "The bell of the horn points backward.",
+  "section.b8": "Four horns in F.",
+  "section.b9": "Tighter lips, higher note.",
+  "section.p1": "The timpani.",
+  "section.p2": "Cymbals or gong often wait like that.",
+  "section.p3": "The snare drum.",
+  "section.p4": "Xylophone or marimba.",
+  "section.p5": "One player changes between many things.",
+  "section.p6": "The triangle.",
+  "section.p7": "The tambourine.",
+  "section.p8": "The gong, or tam-tam.",
+  "section.p9": "The glockenspiel, struck with small mallets.",
+  "code.i1": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i1.why": "Bassoons stand in place 4 of the first group.",
+  "code.i2": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i2.why": "Tubas stand in place 4 of the second group.",
+  "code.i3": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i3.why": "2 + 2 + 2 + 2 = 8.",
+  "code.i4": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i4.why": "Trumpets stand in place 2 of the second group.",
+  "code.i5": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i5.why": "Trombones stand in place 3 of the second group.",
+  "code.i6": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i6.why": "Oboes stand in place 2 of the first group.",
+  "code.i7": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i7.why": "2 + 0 + 1 + 0 = 3.",
+  "code.i8": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i8.why": "Bassoons stand in place 4 of the first group.",
+  "code.i9": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i9.why": "Horns stand in place 1 of the second group.",
+  "code.i10": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i10.why": "Tubas stand in place 4 of the second group.",
+  "code.i11": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i11.why": "Horns stand in place 1 of the second group.",
+  "code.i12": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i12.why": "Oboes stand in place 2 of the first group.",
+  "code.i13": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i13.why": "2 + 0 + 0 + 0 = 2.",
+  "code.i14": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i14.why": "Trumpets stand in place 2 of the second group.",
+  "code.i15": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i15.why": "Flutes stand in place 1 of the first group.",
+  "code.i16": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i16.why": "Horns stand in place 1 of the second group.",
+  "code.i17": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i17.why": "2 + 3 + 2 + 1 = 8.",
+  "code.i18": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i18.why": "Flutes stand in place 1 of the first group.",
+  "code.i19": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i19.why": "Horns stand in place 1 of the second group.",
+  "code.i20": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i20.why": "Trumpets stand in place 2 of the second group.",
+  "code.i21": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i21.why": "6 + 3 + 4 + 2 = 15.",
+  "code.i22": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i22.why": "Clarinets stand in place 3 of the first group.",
+  "code.i23": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i23.why": "Trombones stand in place 3 of the second group.",
+  "code.i24": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i24.why": "1 + 1 + 2 + 2 = 6.",
+  "code.i25": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i25.why": "Oboes stand in place 2 of the first group.",
+  "code.i26": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i26.why": "2 + 4 + 0 + 0 = 6.",
+  "code.i27": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i27.why": "Flutes stand in place 1 of the first group.",
+  "code.i28": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i28.why": "Bassoons stand in place 4 of the first group.",
+  "code.i29": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i29.why": "Horns stand in place 1 of the second group.",
+  "code.i30": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i30.why": "0 + 2 + 2 + 3 = 7.",
+  "code.i31": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i31.why": "Clarinets stand in place 3 of the first group.",
+  "code.i32": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i32.why": "Oboes stand in place 2 of the first group.",
+  "code.i33": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i33.why": "Horns stand in place 1 of the second group.",
+  "code.i34": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas. Tap one. Then tap the check mark.",
+  "code.i34.why": "3 + 2 + 5 + 1 = 11."
+ }
+}

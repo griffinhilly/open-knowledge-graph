@@ -1,0 +1,1003 @@
+{
+ "topic": "direct-proof-introduction",
+ "learner": "self",
+ "understand": {
+  "q": "how can a few lines show something for endlessly many numbers?",
+  "def": "even = 2 × a whole number; odd = 2 × a whole number + 1; divisible by 3 = 3 × a whole number; 0 is even",
+  "way": "direct proof of “if P, then Q”: write down P with letters, go on in steps that each have a reason, arrive at Q",
+  "ex": "examples help to believe and to find the idea; however many, they prove nothing about all; one counterexample is enough to break a claim",
+  "letter": "two numbers need two letters, or else one proves it only for equal ones",
+  "back": "who starts from Q and arrives at P has proved another sentence",
+  "dots": "a picture can be a proof if it is clear how it goes with any number",
+  "twin": "counterexamples-in-reasoning breaks claims, conjectures-and-testing tests them; here one is shown for good"
+ },
+ "can": {
+  "lines": {
+   "claim": "explain",
+   "does": "finds the step that is right, missing or wrong"
+  },
+  "judge": {
+   "claim": "recognize",
+   "does": "tells a proof from examples, backward reasoning and broken steps"
+  },
+  "paper": {
+   "claim": "produce",
+   "does": "writes a proof and checks it line by line"
+  },
+  "dots": {
+   "claim": "transfer",
+   "does": "proves with dots and says why it holds for all"
+  }
+ },
+ "errors": {
+  "mixes-up-the-form": {
+   "looks": "mixes up what a form means",
+   "suggests": "the letters look alike",
+   "next": "put k = 1, 2, 3 into it and see what comes out"
+  },
+  "only-examples": {
+   "looks": "takes examples for enough",
+   "suggests": "they are all right, and that convinces",
+   "next": "ask: which numbers have not been tried?"
+  },
+  "starts-from-the-goal": {
+   "looks": "starts from what is to be shown",
+   "suggests": "it is the sentence that one has in mind",
+   "next": "underline the “if” part; begin there"
+  },
+  "slips-in-the-algebra": {
+   "looks": "takes a line that does not come out right",
+   "suggests": "it looks like the right one",
+   "next": "put in small numbers on both sides"
+  },
+  "reason-does-not-carry": {
+   "looks": "takes a reason that does not carry",
+   "suggests": "it is said with certainty",
+   "next": "look for a number for which the reason holds and the claim does not"
+  },
+  "covers-too-little": {
+   "looks": "assumes more than is given",
+   "suggests": "with this it becomes easier",
+   "next": "ask: may this number also be odd?"
+  },
+  "takes-it-for-a-proof": {
+   "looks": "takes it for a proof",
+   "suggests": "the claim is true, and the text sounds sure",
+   "next": "go from line to line: why may I write this?"
+  },
+  "sees-only-examples": {
+   "looks": "sees only examples",
+   "suggests": "numbers or few words are there",
+   "next": "ask: do the letters or the dots stand for any number?"
+  },
+  "sees-it-run-backward": {
+   "looks": "says that it runs backward",
+   "suggests": "the end of the claim is mentioned",
+   "next": "look at the first line of the reasoning: is it the “if” part?"
+  },
+  "sees-a-broken-step": {
+   "looks": "says that a step is broken",
+   "suggests": "the proof is very short, or the result looks odd",
+   "next": "put numbers into each line; does each of them hold?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "line-by-line",
+   "can": "lines",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "n is an odd number.",
+      "a": "n = 2k + 1, with k a whole number",
+      "no": {
+       "n = k + 1, with k a whole number": "mixes-up-the-form",
+       "n = 1, 3, 5, 7": "only-examples"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "n is divisible by 3.",
+      "a": "n = 3k, with k a whole number",
+      "no": {
+       "n = k + 3, with k a whole number": "mixes-up-the-form",
+       "n = 3, 6, 9, 12": "only-examples"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: If a and b are even, then a + b is even.",
+      "a": "that a and b are even",
+      "no": {
+       "that a + b is already even": "starts-from-the-goal",
+       "that a = 2 and b = 4": "only-examples"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: If n is odd, then n × n is odd.",
+      "a": "Let n = 2k + 1.",
+      "no": {
+       "Let n × n = 2k + 1.": "starts-from-the-goal",
+       "Let n = 5.": "only-examples"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "a = 2j and b = 2k",
+      "a": "a + b = 2(j + k)",
+      "no": {
+       "a + b = 2j + 2": "slips-in-the-algebra",
+       "a + b = 6 + 8 = 14 = 2 × 7": "only-examples"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "a = 2j + 1 and b = 2k + 1",
+      "a": "a + b = 2(j + k + 1)",
+      "no": {
+       "a + b = 2(j + k) + 1": "slips-in-the-algebra",
+       "a + b = 2j + 2k": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a = 2j and b = 2k + 1",
+      "a": "2(j + k) + 1, so it is odd",
+      "no": {
+       "2(j + k + 1), so it is even": "slips-in-the-algebra",
+       "2 + 3 = 5, so it is odd": "only-examples"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a = 2j + 1 and b = 2k + 1",
+      "a": "4jk + 2j + 2k + 1",
+      "no": {
+       "4jk + 1": "slips-in-the-algebra",
+       "2jk + 2j + 2k + 2": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "4jk + 2j + 2k + 1",
+      "a": "It is 2(2jk + j + k) + 1.",
+      "no": {
+       "For j = 1 and k = 4 it is 27, and 27 is odd.": "only-examples",
+       "It has a 1 at the end, as 21 does.": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A proof ends with: a + b = 5(j + k).",
+      "a": "It is divisible by 5.",
+      "no": {
+       "It is 5.": "mixes-up-the-form",
+       "It ends in 5.": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A proof ends with: n × n = 2(2k × k + 2k) + 1.",
+      "a": "It is odd.",
+      "no": {
+       "It is even, since there is a 2 in front.": "reason-does-not-carry",
+       "It is a square, so it can be even or odd.": "mixes-up-the-form"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Kim: “a and b are even. So a = 2k and b = 2k. So a + b = 4k.”",
+      "a": "It covers only the case that a and b are equal.",
+      "no": {
+       "2k + 2k is not 4k.": "slips-in-the-algebra",
+       "One must not write even numbers with the same letter as odd ones.": "mixes-up-the-form"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Leo: “2 + 4 = 6, 8 + 10 = 18, 6 + 20 = 26. So even plus even is always even.”",
+      "a": "a reason that holds for all even numbers",
+      "no": {
+       "some more examples, among them very large numbers": "only-examples",
+       "a check that 18 is right": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mia: “a + b is to be even, so a + b = 2m. Then a and b are even too.” Claim: even plus even is even.",
+      "a": "She starts from what is to be shown.",
+      "no": {
+       "She uses the letter m and not k.": "mixes-up-the-form",
+       "She gives no example.": "only-examples"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "n = 2k + 1. Omar: “So n × n = 4k × k + 1.”",
+      "a": "the middle part, 4k",
+      "no": {
+       "the letter n": "mixes-up-the-form",
+       "an example with k = 1": "only-examples"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“a + b = 2(j + k), and j + k is a whole number.”",
+      "a": "Twice something else need not be even.",
+      "no": {
+       "Whole numbers are always even, so it helps.": "reason-does-not-carry",
+       "So that a and b become equal.": "mixes-up-the-form"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three numbers in a row: k, k + 1, k + 2.",
+      "a": "3k + 3 = 3(k + 1)",
+      "no": {
+       "1 + 2 + 3 = 6": "only-examples",
+       "k + k + 1 + k + 2 = 3k + 2": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two neighbors: k and k + 1.",
+      "a": "that the sum of two neighbors is always odd",
+      "no": {
+       "that the sum is always 2 more than k": "slips-in-the-algebra",
+       "that one of the two neighbors has to be 1": "mixes-up-the-form"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "n is divisible by 6, so n = 6k.",
+      "a": "n = 3 × 2k",
+      "no": {
+       "n = 6 + 3": "slips-in-the-algebra",
+       "n = 3k": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "a is even and b is any whole number.",
+      "a": "a × b = 2j × b = 2(j × b)",
+      "no": {
+       "a × b = 2j × 2k = 4jk": "covers-too-little",
+       "a × b = 6 × 7 = 42": "only-examples"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: If a number ends in 0, it is even.",
+      "a": "n = 10k",
+      "no": {
+       "n = 2k": "starts-from-the-goal",
+       "n = 40": "only-examples"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "n = 10k",
+      "a": "n = 2 × 5k",
+      "no": {
+       "n = 10 × 2k": "slips-in-the-algebra",
+       "n = 5 × 2k, so n is odd": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "a = 7j and b = 7k",
+      "a": "that the difference is divisible by 7",
+      "no": {
+       "that the difference is always just 7": "mixes-up-the-form",
+       "that a is larger than b": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: Odd times odd is odd. Proof so far: a = 2j + 1, b = 2k + 1, a × b = 4jk + 2j + 2k + 1.",
+      "a": "write it as 2 × (...) + 1",
+      "no": {
+       "try it with 3 × 5": "only-examples",
+       "write “a × b is odd, as was assumed at the start”": "starts-from-the-goal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“It has been tested up to ten million.”",
+      "a": "It is not proved, for more numbers come after that.",
+      "no": {
+       "It is proved, for ten million cases are more than enough.": "only-examples",
+       "It is false, or one would have a proof.": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“If n is even, then n × n is even.” Somebody proves: if n × n is even, then n is even.",
+      "a": "proved another sentence",
+      "no": {
+       "proved the same sentence, only from the other side": "starts-from-the-goal",
+       "given an example": "only-examples"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "4k + 6",
+      "a": "4k + 6 = 2(2k + 3)",
+      "no": {
+       "4k + 6 = 10k": "slips-in-the-algebra",
+       "for k = 1 it is 10": "only-examples"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“n is odd, so n = 2k + 1. Then n − 1 = 2k.”",
+      "a": "The number before an odd number is even.",
+      "no": {
+       "The number before an odd number is odd.": "slips-in-the-algebra",
+       "n − 1 is half of n.": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ada writes: “It is obvious that odd plus odd is even.”",
+      "a": "reasons: each odd number has 1 left over, and the two make a pair",
+      "no": {
+       "the word “clearly” in front of “even”": "reason-does-not-carry",
+       "the example 3 + 5 = 8, and a second one with larger numbers, 21 + 35 = 56": "only-examples"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A picture: 2 rows of dots, all in pairs, and next to it another 2 rows of dots, all in pairs.",
+      "a": "even plus even is even",
+      "no": {
+       "odd plus odd is odd": "mixes-up-the-form",
+       "even times even is even": "reason-does-not-carry"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "a = 5j and b = 10k",
+      "a": "a + b = 5(j + 2k)",
+      "no": {
+       "a + b = 15jk": "slips-in-the-algebra",
+       "a + b = 5j + 10": "slips-in-the-algebra"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Nia wants to show it for all even numbers. She writes: “Let a = 2j, with j = 3.”",
+      "a": "It becomes a single example, a = 6.",
+      "no": {
+       "The proof becomes more exact than before.": "only-examples",
+       "a becomes odd, since 3 is odd.": "reason-does-not-carry"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "proof-or-not",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pro",
+    "groups": {
+     "p": "proved it for all such numbers",
+     "e": "only tried some numbers",
+     "c": "started from what was to be shown",
+     "g": "started right, but one step does not hold"
+    },
+    "items": [
+     {
+      "t": "Even plus even is even. “a = 2j, b = 2k. a + b = 2j + 2k = 2(j + k). This is twice a whole number.”",
+      "g": "p",
+      "w": "r1",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Odd plus odd is even. “Lay each number out in pairs. In each, one dot is left over. The two leftover dots make a pair.”",
+      "g": "p",
+      "w": "r2",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus odd is odd. “a = 2j, b = 2k + 1. a + b = 2(j + k) + 1. This is twice a whole number and one more.”",
+      "g": "p",
+      "w": "r3",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Two neighbors add up to an odd number. “Let them be m and m + 1. Then the sum is 2m + 1.”",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Three numbers in a row add up to a number divisible by 3. “Let the first be m. Then the sum is m + (m + 1) + (m + 2) = 3m + 3 = 3(m + 1).”",
+      "g": "p",
+      "w": "r5",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "What is divisible by 6 is divisible by 3. “Let n = 6m. Then n = 3 × 2m, and 2m is a whole number.”",
+      "g": "p",
+      "w": "r6",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even times any whole number is even. “a = 2j. a × b = 2j × b = 2 × (j × b), whatever b is.”",
+      "g": "p",
+      "w": "r7",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "The difference of two numbers divisible by 5 is divisible by 5. “5j − 5k = 5(j − k), and j − k is a whole number.”",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "A number that ends in 0 is even. “It is 10k, and 10k = 2 × 5k.”",
+      "g": "p",
+      "w": "r9",
+      "e": {
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus even is even. “2 + 2 = 4, 4 + 6 = 10, 12 + 20 = 32, 100 + 48 = 148. All of them are even.”",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Odd plus odd is even. “I had a computer add a million pairs of odd numbers. Every sum was even.”",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus odd is odd. “Take a small one, 2 + 1 = 3, and a large one, 400 + 77 = 477. If it holds for both, it holds for those in between.”",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Two neighbors add up to an odd number. “1 + 2 = 3, 2 + 3 = 5, 3 + 4 = 7. One sees the pattern.”",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Three numbers in a row add up to a number divisible by 3. “1 + 2 + 3 = 6, 10 + 11 + 12 = 33. That will do.”",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "What is divisible by 6 is divisible by 3. “6, 12, 18, 24, 30: I have divided each of them by 3, and it worked out.”",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even times any whole number is even. “I tested 2 with all numbers from 1 to 500.”",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "The difference of two numbers divisible by 5 is divisible by 5. “95 − 20 = 75, 40 − 5 = 35. My friend tried ten more.”",
+      "g": "e",
+      "w": "r17",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "A number that ends in 0 is even. “10, 70, 230 and 1,000 can all be halved.”",
+      "g": "e",
+      "w": "r18",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "c": "sees-it-run-backward",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus even is even. “Let a + b be even, so a + b = 2m. Then one can split it into two even numbers.”",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Odd plus odd is even. “The sum is even, say 2k. Its halves are k and k, and so a and b are odd.”",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus odd is odd. “a + b = 2k + 1 is odd. So one of the two must be even and the other odd.”",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Two neighbors add up to an odd number. “Take an odd sum, 2k + 1. One can split it into k and k + 1, and these are neighbors.”",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Three numbers in a row add up to a number divisible by 3. “Let the sum be 3m. Then the middle one is m, and the others are m − 1 and m + 1.”",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "What is divisible by 6 is divisible by 3. “Let n = 3k. Then n is in the 3 times table, and so are 6, 12 and 18.”",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even times any whole number is even. “The product is even, so it is 2k. One of the factors must have been even.”",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "The difference of two numbers divisible by 5 is divisible by 5. “We have a − b = 5k, that is, a = b + 5k. So both belong to the 5 times table.”",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "A number that ends in 0 is even. “Let n be even, so n = 2k. Even numbers end in 0, 2, 4, 6 or 8, so 0 is among them.”",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "g": "sees-a-broken-step"
+      }
+     },
+     {
+      "t": "Even plus even is even. “Let a = 2m and b = 2m. Then a + b = 4m = 2 × 2m.”",
+      "g": "g",
+      "w": "r28",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "Odd plus odd is even. “a = 2j + 1, b = 2k + 1. a + b = 2(j + k), so it is even.”",
+      "g": "g",
+      "w": "r29",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "Even plus odd is odd. “a = 2j, b = 2j + 1. a + b = 4j + 1.”",
+      "g": "g",
+      "w": "r30",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "Two neighbors add up to an odd number. “Let them be m and m + 1. Then the sum is m × (m + 1).”",
+      "g": "g",
+      "w": "r31",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "Three numbers in a row add up to a number divisible by 3. “k + (k + 1) + (k + 2) = 3k + 2. There is a 3 in it.”",
+      "g": "g",
+      "w": "r32",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "What is divisible by 6 is divisible by 3. “Let n = 6m. Then n is divisible by 3 too, for 6 is larger than 3.”",
+      "g": "g",
+      "w": "r33",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "Even times any whole number is even. “a = 2j, b = 2k. a × b = 4jk = 2 × 2jk.”",
+      "g": "g",
+      "w": "r34",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "The difference of two numbers divisible by 5 is divisible by 5. “5j − 5k = 5(j + k).”",
+      "g": "g",
+      "w": "r35",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     },
+     {
+      "t": "A number that ends in 0 is even. “It is 10k. 10 is even, and k is even too, so it is even.”",
+      "g": "g",
+      "w": "r36",
+      "e": {
+       "p": "takes-it-for-a-proof",
+       "e": "sees-only-examples",
+       "c": "sees-it-run-backward"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prove-it-on-paper",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Odd plus odd is even.",
+      "h": "odd means 2 × (whole number) + 1; use two letters",
+      "x": "a = 2j + 1, b = 2k + 1\na + b = 2j + 2k + 2 = 2(j + k + 1)\nj + k + 1 is a whole number, so a + b is even"
+     },
+     {
+      "c": "Even plus odd is odd.",
+      "h": "even means 2 × (whole number), odd means one more than that; use two letters",
+      "x": "a = 2j, b = 2k + 1\na + b = 2j + 2k + 1 = 2(j + k) + 1\nj + k is a whole number, so a + b is odd"
+     },
+     {
+      "c": "If a and b are divisible by 3, then a + b is divisible by 3.",
+      "h": "divisible by 3 means 3 × (whole number); use two letters",
+      "x": "a = 3j, b = 3k\na + b = 3j + 3k = 3(j + k)\nj + k is a whole number, so a + b is divisible by 3"
+     },
+     {
+      "c": "Odd times odd is odd.",
+      "h": "odd means 2 × (whole number) + 1; multiply each part by each part",
+      "x": "a = 2j + 1, b = 2k + 1\na × b = 4jk + 2j + 2k + 1 = 2(2jk + j + k) + 1\n2jk + j + k is a whole number, so a × b is odd"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "prove: {c}\ncover the last lines of step 4 until you are done",
+   "ask": "try three examples, so that you believe it; mark them “not a proof” | write what is given, with letters; help: {h} | go on step by step until the last line has the form that you need | now compare: {x} | go through your own proof with a red pencil: may each step be taken? is each number covered, 0 and large ones too? | say in one sentence why this proof covers more than a thousand examples",
+   "watch": [
+    {
+     "see": "you used the same letter twice",
+     "means": "then the two numbers are equal in your proof",
+     "next": "take j for the one and k for the other"
+    },
+    {
+     "see": "you do not know how to go on",
+     "means": "look at the form that you want at the end",
+     "next": "try to put the 2 or the 3 in front of parentheses"
+    },
+    {
+     "see": "your last line is right, but one step in between is not",
+     "means": "then it is not yet a proof",
+     "next": "put j = 1 and k = 2 into each line; where does the value jump?"
+    },
+    {
+     "see": "your proof looks different from the one here",
+     "means": "there can be several",
+     "next": "check each step; if all hold, it is a proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "proof-with-dots",
+   "can": "dots",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "even plus even is even",
+      "x": "both are rows of pairs; pushed together they are still all pairs"
+     },
+     {
+      "c": "odd plus odd is even",
+      "x": "in each, one dot is left over; the two left-over dots make a new pair"
+     },
+     {
+      "c": "1 + 3 + 5 + ... (the first n odd numbers) gives n × n",
+      "x": "lay each odd number as a corner around the square before it: 1, then 3 around it, then 5; each time it is a square again, one longer on each side"
+     },
+     {
+      "c": "the sum of three numbers in a row is three times the middle one",
+      "x": "take one dot from the largest and give it to the smallest: now all three are like the middle one"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, coins or buttons",
+   "setup": "show with dots: {c}",
+   "ask": "draw it once with small numbers | look for what would work in the same way with any number: what do you push, pair or move? | write this in two sentences, without naming your numbers | compare: {x} | test your sentences: could somebody carry them out with 1,000 dots without thinking up anything new? | then write the same with letters, if you can | when is a picture a proof, and when is it only an example?",
+   "watch": [
+    {
+     "see": "your text says “3 and 5”",
+     "means": "this is still the example",
+     "next": "write “the first number,” “the second number”"
+    },
+    {
+     "see": "the picture gets too large",
+     "means": "small is enough",
+     "next": "draw the first pairs, then dots for “and so on,” then the end"
+    },
+    {
+     "see": "you are not sure if “and so on” is allowed",
+     "means": "it is, if it is clear what happens at each step",
+     "next": "say what happens at the next step"
+    },
+    {
+     "see": "the letters do not work out",
+     "means": "the dots already carry the idea",
+     "next": "one pair = 2, one dot left over = + 1"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "proof by contradiction or by contrapositive": "pages of their own",
+  "whole numbers and minus": "j − k may be negative; “whole number” is used in the wide sense there",
+  "primes, geometry": "left out"
+ },
+ "sources": [
+  "definitions and proofs checked by script and by hand"
+ ],
+ "lines": {
+  "lin.i1": "How do you write that with a letter?",
+  "lin.i1.why": "twice something and one more: that is what odd means",
+  "lin.i2": "What does this mean, written with a letter?",
+  "lin.i2.why": "three times a whole number",
+  "lin.i3": "What does the first line of the proof assume?",
+  "lin.i3.why": "one starts from the “if” part and works toward the “then” part",
+  "lin.i4": "With which line may the proof begin?",
+  "lin.i4.why": "n is odd: this is given",
+  "lin.i5": "Which line shows that a + b is even?",
+  "lin.i5.why": "twice a whole number",
+  "lin.i6": "Which line shows that a + b is even?",
+  "lin.i6.why": "the two ones make another two, and it goes into the parentheses",
+  "lin.i7": "What is a + b, and what does it show?",
+  "lin.i7.why": "twice a whole number and one more",
+  "lin.i8": "What does multiplying out a × b give?",
+  "lin.i8.why": "each part of the first times each part of the second: four parts",
+  "lin.i9": "How do you see that this is odd?",
+  "lin.i9.why": "the first three parts are all twice something",
+  "lin.i10": "What has been shown about a + b?",
+  "lin.i10.why": "five times a whole number; 10 is one of them and does not end in 5",
+  "lin.i11": "What has been shown about n × n?",
+  "lin.i11.why": "twice something and one more",
+  "lin.i12": "What is wrong?",
+  "lin.i12.why": "two different numbers need two letters",
+  "lin.i13": "What is still missing?",
+  "lin.i13.why": "three sums say nothing about the rest",
+  "lin.i14": "What is wrong?",
+  "lin.i14.why": "besides, 3 + 5 is even too, and neither 3 nor 5 is",
+  "lin.i15": "What has he left out?",
+  "lin.i15.why": "(2k + 1)(2k + 1) has four parts: 4k × k, 2k, 2k and 1",
+  "lin.i16": "Why is the second half of the sentence needed?",
+  "lin.i16.why": "2 × 1.5 is 3; only twice a whole number is even",
+  "lin.i17": "Which line shows that their sum is divisible by 3?",
+  "lin.i17.why": "three times a whole number; and it holds for each k",
+  "lin.i18": "What does k + k + 1 = 2k + 1 show?",
+  "lin.i18.why": "the form 2k + 1 is what odd means",
+  "lin.i19": "Which line shows that n is also divisible by 3?",
+  "lin.i19.why": "2k is a whole number, and n is three times this number",
+  "lin.i20": "Which line shows that a × b is even?",
+  "lin.i20.why": "nothing is known about b, so nothing may be assumed about it",
+  "lin.i21": "Which line is a good start?",
+  "lin.i21.why": "ends in 0 means: ten times a whole number",
+  "lin.i22": "How do you go on to show that n is even?",
+  "lin.i22.why": "5k is a whole number, and n is twice this number",
+  "lin.i23": "What does a − b = 7(j − k) show?",
+  "lin.i23.why": "seven times a whole number, and 0 counts too",
+  "lin.i24": "What is still to be done?",
+  "lin.i24.why": "only this form shows that the product is odd",
+  "lin.i25": "What does this tell about a claim on all whole numbers?",
+  "lin.i25.why": "nobody can test all of them; a proof covers them all at once",
+  "lin.i26": "What has this person done?",
+  "lin.i26.why": "“if” and “then” have changed places; that both are true does not make them one sentence",
+  "lin.i27": "How do you show that this number is even, for every k?",
+  "lin.i27.why": "twice a whole number",
+  "lin.i28": "What follows?",
+  "lin.i28.why": "2k is twice a whole number",
+  "lin.i29": "What would turn this into a proof?",
+  "lin.i29.why": "how it looks is no reason; the leftover ones are",
+  "lin.i30": "Which claim does the picture show, for any length of the rows?",
+  "lin.i30.why": "pushed together, all the dots are still in pairs",
+  "lin.i31": "Which line shows that a + b is divisible by 5?",
+  "lin.i31.why": "10k is 5 × 2k, so the 5 can go in front",
+  "lin.i32": "What happens through “with j = 3”?",
+  "lin.i32.why": "the letter has to stay open so that it stands for every number",
+  "pro": "k, j, m are whole numbers. What has the writer done?",
+  "pro.p": "from the “if” to the “then,” each step with its reason",
+  "pro.e": "however many, others are left",
+  "pro.c": "the reasoning runs from the “then” to the “if”",
+  "pro.g": "a slip, or it covers only some cases",
+  "pro.r1": "the definition, one step of algebra, the definition again",
+  "pro.r2": "also a proof without letters: it holds for every odd number",
+  "pro.r3": "two letters, no gap",
+  "pro.r4": "short, and complete",
+  "pro.r5": "three times a whole number",
+  "pro.r6": "one line is enough",
+  "pro.r7": "b stays open, and this is right",
+  "pro.r8": "five times a whole number",
+  "pro.r9": "twice a whole number",
+  "pro.r10": "true, and only four cases",
+  "pro.r11": "a million is much, but not all",
+  "pro.r12": "nothing was said about those in between",
+  "pro.r13": "a pattern in three cases may break off",
+  "pro.r14": "two cases",
+  "pro.r15": "five numbers out of endlessly many",
+  "pro.r16": "only the 2, and only up to 500",
+  "pro.r17": "friends do not make it all numbers",
+  "pro.r18": "four numbers",
+  "pro.r19": "The goal was “a + b is even,” and here it stands at the start.",
+  "pro.r20": "begins with the sum; and 4 + 6 has an even sum too",
+  "pro.r21": "that is the reverse sentence",
+  "pro.r22": "it starts from the odd sum",
+  "pro.r23": "assumes that the sum is 3m",
+  "pro.r24": "starts from divisible by 3",
+  "pro.r25": "runs from the product back to the factors",
+  "pro.r26": "from the difference back; 7 − 2 = 5 shows that it does not work",
+  "pro.r27": "starts from “even”",
+  "pro.r28": "the same letter twice: this covers only equal numbers",
+  "pro.r29": "the two ones have been lost, though the result is right",
+  "pro.r30": "the same letter twice: only neighbors are covered",
+  "pro.r31": "this is the product",
+  "pro.r32": "1 + 2 is 3, not 2; and 3k + 2 is not divisible by 3",
+  "pro.r33": "larger is no reason: 7 is larger than 3 as well",
+  "pro.r34": "here b was taken to be even, but it may be any number",
+  "pro.r35": "the minus has become a plus",
+  "pro.r36": "k need not be even: 30 is 10 × 3"
+ }
+}

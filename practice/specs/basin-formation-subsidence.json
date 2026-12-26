@@ -1,0 +1,945 @@
+{
+ "topic": "basin-formation-subsidence",
+ "learner": "self",
+ "understand": {
+  "what": "a basin is a part of the crust that has sunk over a long time and is filled with sand, mud, lime or salt; some fills are 1 km thick, some almost 20",
+  "stretch": "stretching: the crust is pulled apart, gets thinner, breaks into blocks that drop: East Africa, the Rio Grande, Death Valley",
+  "cool": "cooling: after the stretching the hot rock below cools and gets heavier; the ground sinks fast first, then ever more slowly, over tens of millions of years",
+  "load": "loading: a growing mountain range presses the plate down beside it, deepest next to the mountains: the Ganges plain, the land north of the Alps",
+  "fill": "the weight of the sand and mud makes a basin deeper, but does not begin it",
+  "water": "sinking by people is another matter: where much ground water is pumped, the ground can sink by meters in decades: San Joaquin Valley, up to 9 m from 1925 to 1977",
+  "read": "layers are the diary: thickness and age give the speed of sinking, if the place stayed near sea level"
+ },
+ "can": {
+  "rate": {
+   "claim": "produce",
+   "does": "works out rates of sinking and filling from layers"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "tells stretching, cooling, loading and pumping apart"
+  },
+  "diary": {
+   "claim": "explain",
+   "does": "draws a curve of sinking from a drill core and reads its cause"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about basins"
+  }
+ },
+ "errors": {
+  "slips-a-zero": {
+   "looks": "is off by a power of ten",
+   "suggests": "1 km in a million years is 1 mm a year",
+   "next": "how many mm are a km?"
+  },
+  "takes-the-whole-depth": {
+   "looks": "takes depth from the top for the thickness of a layer",
+   "suggests": "subtract the upper border",
+   "next": "from where to where does the layer reach?"
+  },
+  "turns-the-order": {
+   "looks": "takes the lower layer for the younger",
+   "suggests": "the lowest came first",
+   "next": "what was there before?"
+  },
+  "misreads-the-slowing": {
+   "looks": "takes slowing for speeding up, or for even",
+   "suggests": "compare the meters in equal times",
+   "next": "how much in each step?"
+  },
+  "mixes-sinking-and-filling": {
+   "looks": "takes the room for the fill",
+   "suggests": "sinking makes room; sand fills it",
+   "next": "what is left between them?"
+  },
+  "turns-the-share": {
+   "looks": "divides the wrong way",
+   "suggests": "rate = thickness ÷ time",
+   "next": "which number stands above the line?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “the crust was stretched”, wrongly",
+   "suggests": "nothing is pulled apart here",
+   "next": "are there faults with dropped blocks?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “the rock below cooled”, wrongly",
+   "suggests": "nothing hot is cooling here",
+   "next": "is it slowing, long after the breaking?"
+  },
+  "tell-as-l": {
+   "looks": "puts it under “a load pressed it down”, wrongly",
+   "suggests": "no heavy load lies beside it",
+   "next": "where is it deepest, and what stands there?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “people pumped out water”, wrongly",
+   "suggests": "nobody pumps here; it takes thousands of years or more",
+   "next": "how fast is it, and who is there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-core",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A layer is 600 m thick and took 6 million years.",
+      "a": "100 m in a million years",
+      "no": {
+       "3,600 m in a million years": "turns-the-share",
+       "10 m in a million years": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A layer is 200 m thick and took 4 million years.",
+      "a": "50 m in a million years",
+      "no": {
+       "800 m in a million years": "turns-the-share",
+       "5 m in a million years": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 km in a million years.",
+      "a": "1 mm",
+      "no": {
+       "1 cm": "slips-a-zero",
+       "1 m": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The ground sinks 3 mm a year.",
+      "a": "3 km",
+      "no": {
+       "30 km": "slips-a-zero",
+       "300 m": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A core: mud from 0 to 400 m, sand from 400 to 1,000 m.",
+      "a": "600 m",
+      "no": {
+       "1,000 m": "takes-the-whole-depth",
+       "1,400 m": "turns-the-share"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A core: salt from 1,200 to 1,500 m down.",
+      "a": "300 m",
+      "no": {
+       "1,500 m": "takes-the-whole-depth",
+       "1,200 m": "takes-the-whole-depth"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A core: lime from 0 to 200 m, sand to 500 m, salt to 550 m.",
+      "a": "the salt",
+      "no": {
+       "the lime": "turns-the-order",
+       "the sand": "takes-the-whole-depth"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A core: river gravel at the bottom, lake mud above, sea lime on top.",
+      "a": "the sea",
+      "no": {
+       "a river": "turns-the-order",
+       "a lake": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sinking in steps of 10 million years: 1,000 m, 500 m, 250 m.",
+      "a": "more slowly",
+      "no": {
+       "faster": "misreads-the-slowing",
+       "evenly": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sinking in steps of 10 million years: 1,000 m, 500 m, 250 m.",
+      "a": "125 m",
+      "no": {
+       "0 m": "misreads-the-slowing",
+       "250 m": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sinking in steps of 10 million years: 1,000 m, 500 m, 250 m.",
+      "a": "1,750 m",
+      "no": {
+       "250 m": "takes-the-whole-depth",
+       "3,000 m": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Sinking in steps of 5 million years: 100 m, 300 m, 900 m.",
+      "a": "ever faster",
+      "no": {
+       "ever more slowly": "misreads-the-slowing",
+       "evenly": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sinking in steps of 5 million years: 400 m, 400 m, 400 m.",
+      "a": "evenly",
+      "no": {
+       "ever faster": "misreads-the-slowing",
+       "ever more slowly": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sinks 200 m in a million years, is filled with 200 m of sand.",
+      "a": "it stays the same",
+      "no": {
+       "it grows by 200 m": "mixes-sinking-and-filling",
+       "it shrinks by 200 m": "mixes-sinking-and-filling"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sinks 300 m in a million years, is filled with 100 m of mud.",
+      "a": "it grows by 200 m",
+      "no": {
+       "it grows by 400 m": "mixes-sinking-and-filling",
+       "it shrinks by 200 m": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sinks 100 m in a million years; 250 m of sand arrive in a sea 150 m deep.",
+      "a": "land at sea level",
+      "no": {
+       "a sea 300 m deep": "mixes-sinking-and-filling",
+       "a sea 150 m deep": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Beside the mountains the fill is 6 km thick, 200 km away 1 km.",
+      "a": "near the mountains",
+      "no": {
+       "far from the mountains": "turns-the-order",
+       "evenly everywhere": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Fill beside the range 5,000 m; it gets 20 m thinner each km.",
+      "a": "250 km",
+      "no": {
+       "100 km": "turns-the-share",
+       "2,500 km": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Badwater lies 86 m below sea level, with about 3,400 m of fill below it.",
+      "a": "about 3,500 m",
+      "no": {
+       "about 3,300 m": "mixes-sinking-and-filling",
+       "about 86 m": "takes-the-whole-depth"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Telescope Peak: 3,368 m above the sea. Badwater: 86 m below it.",
+      "a": "3,454 m",
+      "no": {
+       "3,282 m": "mixes-sinking-and-filling",
+       "3,368 m": "takes-the-whole-depth"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Death Valley: 3 km of fill in about 3 million years.",
+      "a": "1 mm a year",
+      "no": {
+       "1 cm a year": "slips-a-zero",
+       "9 mm a year": "turns-the-share"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pumping made the ground sink 9 m in 52 years.",
+      "a": "about 17 cm",
+      "no": {
+       "about 2 cm": "slips-a-zero",
+       "about 6 m": "turns-the-share"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Cooling sinks this place 0.1 mm a year. Pumping sinks that one 100 mm.",
+      "a": "1,000",
+      "no": {
+       "100": "slips-a-zero",
+       "10": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sea lime grows only near the surface. A core holds 800 m of it.",
+      "a": "the floor sank while it grew",
+      "no": {
+       "the sea was 800 m deep": "mixes-sinking-and-filling",
+       "the sea level fell 800 m": "turns-the-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ash layers in a core: at 300 m, 3 million years; at 900 m, 5 million years.",
+      "a": "300 m in a million years",
+      "no": {
+       "180 m in a million years": "takes-the-whole-depth",
+       "600 m in a million years": "turns-the-share"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ash at 100 m is 1 million years old, at 500 m 2 million.",
+      "a": "in the older million",
+      "no": {
+       "in the younger million": "turns-the-order",
+       "both the same": "misreads-the-slowing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Mud is pressed together: 100 m of it became 60 m of rock.",
+      "a": "40 %",
+      "no": {
+       "60 %": "takes-the-whole-depth",
+       "4 %": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A lake is 30 m deep. Mud: 2 mm a year, no sinking.",
+      "a": "after 15,000 years",
+      "no": {
+       "after 1,500 years": "slips-a-zero",
+       "after 60 years": "turns-the-share"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A lake is 30 m deep. Mud: 2 mm a year. The floor sinks 2 mm a year.",
+      "a": "not at all this way",
+      "no": {
+       "after 15,000 years": "mixes-sinking-and-filling",
+       "after 7,500 years": "turns-the-share"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Crust 30 km thick is stretched to twice its width.",
+      "a": "15 km",
+      "no": {
+       "60 km": "turns-the-share",
+       "28 km": "misreads-the-slowing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-sink",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "s": "the crust was stretched",
+     "c": "the rock below cooled",
+     "l": "a load pressed it down",
+     "p": "people pumped out water"
+    },
+    "items": [
+     {
+      "t": "A long valley with steep walls, and volcanoes beside it: East Africa.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Blocks have slipped down along faults like books on a half-empty shelf.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Death Valley drops while the range beside it tilts up.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The crust here is only half as thick as next door.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The upper Rhine flows in a trough between two parallel faults.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two stations on both sides of the valley move apart, a little each year.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The Rio Grande follows a crack in the continent.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Lava, gravel and lake mud lie on dropped blocks.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The faults have been quiet for 50 million years, yet the coast keeps sinking slowly.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Fast first, then slower and slower, for tens of millions of years.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The sea floor lies deeper the older it is.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Wide, smooth layers lie like a blanket over broken blocks.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "After the split the edges of the Atlantic sank without quakes.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The curve bends like that of cocoa in a cup that loses its heat.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The hot mantle that had risen here has had time to lose its heat.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Sinking halves with each equal step of time, and no mountains are near.",
+      "g": "c",
+      "e": {
+       "s": "tell-as-s",
+       "l": "tell-as-l",
+       "p": "tell-as-p"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Deepest right beside the mountains, shallow 200 km away.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The Ganges plain south of the Himalaya.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Gravel from the Alps fills the trough north of them.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "As the range came nearer, it went down faster and faster.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "An ice sheet 3 km thick stood here, and the ground went down.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The fill is a wedge: thick on the side of the peaks.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A chain of volcanoes grew, and the plate under it bent.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Once the range had worn away, the ground came up again.",
+      "g": "l",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "p": "tell-as-p"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The well casings stick out of the ground more each year.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Nine meters in fifty years, in a farming valley.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Since the wells were shut, it has almost stopped.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "In dry years, when the fields need more, it goes down faster.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Clay layers were squeezed after the water had been drawn out of them.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The city sinks 10 cm a year, and the water pipes crack.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A canal built to run downhill now sags in the middle.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Satellites show a bowl exactly where the most wells are.",
+      "g": "p",
+      "e": {
+       "s": "tell-as-s",
+       "c": "tell-as-c",
+       "l": "tell-as-l"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "diary-of-a-core",
+   "can": "diary",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "0: 0, 10: 1,000, 20: 1,500, 30: 1,750, 40: 1,875",
+      "a": "slowing by half each time: cooling; look for old faults under smooth layers"
+     },
+     {
+      "d": "0: 0, 5: 100, 10: 400, 15: 1,300, 20: 3,000",
+      "a": "speeding up: a load comes nearer; look for a fill that is thickest on one side"
+     },
+     {
+      "d": "0: 0, 5: 1,500, 10: 3,000, 15: 3,600, 20: 3,900",
+      "a": "steep and even, then a bend and slowing: stretching first, then cooling"
+     },
+     {
+      "d": "0: 0, 10: 300, 20: 600, 30: 900, 40: 1,200",
+      "a": "steady: the curve alone does not settle it; look for faults and for the shape of the fill"
+     },
+     {
+      "d": "0: 0, 5: 800, 10: 1,600, 15: 1,600, 20: 1,500",
+      "a": "dropped, stopped, came up a little: the stretching ended, or the load wore away"
+     },
+     {
+      "d": "0: 0, 10: 200, 20: 300, 30: 1,500, 40: 2,900",
+      "a": "slow at first, then a fast part: something new began at 20, perhaps a mountain range"
+     }
+    ]
+   },
+   "materials": "squared paper; pencil; ruler",
+   "setup": "a drill core gives the depth of the old floor at different times (million years since the start: meters): {d}",
+   "ask": "draw the time to the right and the depth downward | join the points | tell in words: steady, slowing or speeding up? are there two parts? | which cause fits, and what else would you want to see in the rocks? | compare: {a}",
+   "watch": [
+    {
+     "see": "you draw depth upward",
+     "means": "then sinking looks like rising",
+     "next": "put 0 at the top"
+    },
+    {
+     "see": "you name one cause for certain",
+     "means": "a curve is one clue; the shape of the fill and the faults are others",
+     "next": "write “fits best”"
+    },
+    {
+     "see": "the last points hardly differ",
+     "means": "that is the slowing",
+     "next": "compare the meters in equal steps"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-basin-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Sand and mud pushed the ground down, and so the basin began.",
+      "e": "something else must first make room; then the weight of the fill helps"
+     },
+     {
+      "x": "A basin is a hole that the sea has washed out.",
+      "e": "the crust itself has sunk, over millions of years"
+     },
+     {
+      "x": "5 km of sand means that the sea was once 5 km deep.",
+      "e": "the floor sank while the sand came in; the water may have been shallow all the time"
+     },
+     {
+      "x": "All basins sink at the same rate.",
+      "e": "cooling slows down, a growing load speeds up, pumping takes only decades"
+     },
+     {
+      "x": "The deepest part of a basin beside mountains is in its middle.",
+      "e": "it lies next to the mountains, where the plate bends most"
+     },
+     {
+      "x": "When the ground sinks in a city, plates are at work.",
+      "e": "often it is ground water that was pumped out"
+     },
+     {
+      "x": "Death Valley is so low because rivers cut it.",
+      "e": "a block dropped while the crust was stretched; it is still going on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody explains: “{x}”",
+   "ask": "what comes first here, and what follows? | which place or number speaks against it? | compare: {e} | write the explanation again, with a cause that starts it | draw a small sketch from the side",
+   "watch": [
+    {
+     "see": "you turn cause and result round",
+     "means": "ask what had to be there first",
+     "next": "room before fill"
+    },
+    {
+     "see": "you forget the time",
+     "means": "most of this takes millions of years",
+     "next": "write a number with it"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how fast did it grow, on average?",
+  "num.i1.why": "600 ÷ 6",
+  "num.i2": "how fast did it grow, on average?",
+  "num.i2.why": "200 ÷ 4",
+  "num.i3": "how much is that in one year?",
+  "num.i3.why": "1 km = 1 million mm",
+  "num.i4": "how deep after a million years?",
+  "num.i4.why": "3 million mm = 3 km",
+  "num.i5": "how thick is the sand?",
+  "num.i5.why": "1,000 − 400",
+  "num.i6": "how thick is the salt?",
+  "num.i6.why": "1,500 − 1,200",
+  "num.i7": "which layer is the oldest?",
+  "num.i7.why": "the lowest came first",
+  "num.i8": "what came last?",
+  "num.i8.why": "the top is the youngest",
+  "num.i9": "how does it go on?",
+  "num.i9.why": "each step is half the one before",
+  "num.i10": "what comes next?",
+  "num.i10.why": "half again",
+  "num.i11": "how deep is it after 30 million years?",
+  "num.i11.why": "add all three steps",
+  "num.i12": "how does it go on so far?",
+  "num.i12.why": "each step is three times the last: a mountain range comes nearer",
+  "num.i13": "how does it go on so far?",
+  "num.i13.why": "equal steps in equal times",
+  "num.i14": "what happens to the depth of the water?",
+  "num.i14.why": "room and fill are equal",
+  "num.i15": "what happens to the depth of the water?",
+  "num.i15.why": "300 − 100",
+  "num.i16": "what is there in the end?",
+  "num.i16.why": "150 + 100 − 250 = 0",
+  "num.i17": "where did it sink most?",
+  "num.i17.why": "thick fill means much sinking",
+  "num.i18": "how far does it reach?",
+  "num.i18.why": "5,000 ÷ 20",
+  "num.i19": "how deep is the solid rock, below sea level?",
+  "num.i19.why": "86 + 3,400",
+  "num.i20": "what is the difference in height?",
+  "num.i20.why": "3,368 + 86",
+  "num.i21": "how fast, on average?",
+  "num.i21.why": "1 km in a million years",
+  "num.i22": "how much a year, on average?",
+  "num.i22.why": "900 cm ÷ 52",
+  "num.i23": "how many times as fast is the second?",
+  "num.i23.why": "100 ÷ 0.1",
+  "num.i24": "what follows?",
+  "num.i24.why": "the lime kept up with the sinking",
+  "num.i25": "how fast was it between them?",
+  "num.i25.why": "600 m in 2 million years",
+  "num.i26": "when did it sink faster?",
+  "num.i26.why": "400 m against 100 m",
+  "num.i27": "how much has it lost?",
+  "num.i27.why": "40 of 100 m",
+  "num.i28": "when is it full?",
+  "num.i28.why": "30,000 mm ÷ 2",
+  "num.i29": "when is it full?",
+  "num.i29.why": "the room grows as fast as the fill",
+  "num.i30": "how thick is it now?",
+  "num.i30.why": "the same rock over twice the width",
+  "tell": "why did the ground sink here?",
+  "tell.s": "pulled apart, thinner, broken into blocks that drop",
+  "tell.c": "after the stretching: slower and slower, without faults",
+  "tell.l": "deepest beside the weight",
+  "tell.p": "meters within decades",
+  "tell.r1": "the crust is pulled apart",
+  "tell.r2": "room was made at the sides",
+  "tell.r3": "stretched and broken",
+  "tell.r4": "drawn out like dough",
+  "tell.r5": "the block between them dropped",
+  "tell.r6": "it still goes on",
+  "tell.r7": "a rift",
+  "tell.r8": "the first fill of a rift",
+  "tell.r9": "heat leaves the rock below",
+  "tell.r10": "that is how things get cold",
+  "tell.r11": "colder, heavier, lower",
+  "tell.r12": "the breaking is over",
+  "tell.r13": "the hot rock beneath grew cold",
+  "tell.r14": "quick at first, then hardly",
+  "tell.r15": "it shrinks and gets heavier",
+  "tell.r16": "typical slowing",
+  "tell.r17": "the plate bends like a board",
+  "tell.r18": "the range weighs on the plate",
+  "tell.r19": "bent by the range, filled from it",
+  "tell.r20": "the weight grew",
+  "tell.r21": "ice is a weight too",
+  "tell.r22": "most bending beside the weight",
+  "tell.r23": "as around Hawaii",
+  "tell.r24": "less weight, less bending",
+  "tell.r25": "the ground goes down around them",
+  "tell.r26": "San Joaquin Valley",
+  "tell.r27": "the cause was above ground",
+  "tell.r28": "more is taken out",
+  "tell.r29": "they do not swell up again fully",
+  "tell.r30": "far too fast for cooling rock",
+  "tell.r31": "the farms beside it drew on the wells",
+  "tell.r32": "the pattern follows the wells"
+ },
+ "jobs": {
+  "number": "read-the-core",
+  "new place": "why-did-it-sink",
+  "find the error": "mend-the-basin-claim"
+ },
+ "left_out": {
+  "floating crust": "isostasy",
+  "formulas for the curves": "too early",
+  "oil and gas": "named once"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sedimentary_basin",
+  "https://en.wikipedia.org/wiki/Tectonic_subsidence",
+  "https://www.nps.gov/deva/learn/nature/geology.htm",
+  "https://www.usgs.gov/mission-areas/water-resources/science/land-subsidence"
+ ]
+}

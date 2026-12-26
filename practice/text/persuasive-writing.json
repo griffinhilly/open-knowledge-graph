@@ -1,0 +1,188 @@
+{
+ "title": "Persuasive writing",
+ "intro": "You are learning to ask one reader for something that they can do, and to answer their first doubt.",
+ "errors": {
+  "ask-as-d": {
+   "means": "It sounds firm, so it seemed clear.",
+   "next": "Ask what this reader will do tomorrow because of this sentence."
+  },
+  "ask-as-v": {
+   "means": "A friendly or grand sentence can still name an act.",
+   "next": "Look for a verb that one can carry out: write, move, lend, open."
+  },
+  "ask-as-x": {
+   "means": "It is a lot to ask, so it may seem out of reach.",
+   "next": "Find who has the key, the money or the say in this matter."
+  },
+  "only-louder": {
+   "means": "This says the wish again, only louder. Force can feel like strength.",
+   "next": "Ask whether the reader now knows anything new."
+  },
+  "answers-another-doubt": {
+   "means": "It is a good point, but it answers a doubt that this reader does not have.",
+   "next": "Read the doubt again. Is it about money, time, work or fairness?"
+  }
+ },
+ "tasks": {
+  "can-the-reader-do-it": {
+   "title": "Can they do it?",
+   "about": "This checks that you can judge whether a reader can act on a request."
+  },
+  "answer-the-doubt": {
+   "title": "Answer the doubt",
+   "about": "This checks that you can answer the doubt that your reader has."
+  },
+  "a-request-to-one-person": {
+   "title": "A request to one reader",
+   "materials": "paper and pencil",
+   "setup": "You write to {r}.\nYou want {w}.",
+   "say": "Write the request first: who, what and by when.\nWrite three doubts this reader could have, each beginning with “But …” One may be:\n{d}\nChoose the strongest. Answer it with a fact, a plan or a small trial.\nWrite your text: why you are writing, the reason that matters to this reader, the answer and the request.\nCross out every “very,” “absolutely” and exclamation mark. Is anything lost?\nCheck three marks:\nThe request names an act that this reader can do.\nThe doubt is answered, not only mentioned.\nNo sentence is a threat or untrue.",
+   "watch": [
+    {
+     "see": "If your reason matters to you alone.",
+     "means": "The reader asks, “What is it to me?”",
+     "next": "Think about what this reader cares about."
+    },
+    {
+     "see": "If your request asks for a lot at once.",
+     "means": "Then saying no is easy.",
+     "next": "Make it a trial: two weeks, one table, one evening."
+    },
+    {
+     "see": "If the doubt was stronger than your answer.",
+     "means": "You have learned something.",
+     "next": "Change the request so that the doubt goes away."
+    },
+    {
+     "see": "If you would like to send it.",
+     "means": "A real letter may say more about you than you mean to.",
+     "next": "Let a grown-up you trust read it first, and cut anything private."
+    }
+   ]
+  },
+  "same-wish-two-readers": {
+   "title": "Same wish, two readers",
+   "materials": "paper and pencil",
+   "setup": "A made-up wish: {w}.\nReader 1: {a}.\nReader 2: {b}.",
+   "say": "For each reader, write what they care about, their first doubt and what they can do about the wish.\nWrite three or four sentences to reader 1, ending with a request.\nWrite to reader 2. The wish is the same, but reason, answer and request are new.\nMark what is the same in both. The facts must be.\nSwap the two texts in your mind. Which sentence would now sound wrong?\nCheck three marks:\nEach request is something that this reader can do.\nNo fact changed from one text to the other.\nNeither text says anything that the other reader should not see.",
+   "watch": [
+    {
+     "see": "If both texts are nearly the same.",
+     "means": "You wrote to nobody in particular.",
+     "next": "Ask what reader 2 would ask first."
+    },
+    {
+     "see": "If you promised each reader something else.",
+     "means": "One of them will be let down.",
+     "next": "Keep only what is true for both."
+    },
+    {
+     "see": "If you flattered reader 1.",
+     "means": "Most people notice.",
+     "next": "Say a true thing that this reader has done."
+    },
+    {
+     "see": "If there is no request for reader 2.",
+     "means": "Even “Tell me what stands in the way” is a request.",
+     "next": "Think of what they can do, and ask for it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ask": "This is the request at the end of a text. Can its reader act on it? Tap one. Then tap the check mark.",
+  "ask.d": "an act is named, and this reader has it in hand",
+  "ask.v": "the reader may agree and still not know what to do",
+  "ask.x": "somebody else has to decide or do that",
+  "ask.d1": "Saving a book for a reader is a librarian’s work.",
+  "ask.v1": "Nobody is asked to do anything.",
+  "ask.x1": "A librarian does not decide about the pool.",
+  "ask.d2": "Day, time and act are named, and the company makes the timetable.",
+  "ask.v2": "Thinking in a new way is no act that one could check.",
+  "ask.x2": "Homework is up to the teachers.",
+  "ask.d3": "Everybody has a chair and a plate.",
+  "ask.v3": "It is a wish; nobody knows where to begin.",
+  "ask.x3": "The neighbors do not set the fee.",
+  "ask.d4": "Parents who have a tent can lend it.",
+  "ask.v4": "So much of what?",
+  "ask.x4": "The teacher sets the day, not the parents.",
+  "ask.d5": "Sheet, day and act are clear.",
+  "ask.v5": "One can nod and go on as before.",
+  "ask.x5": "Pupils do not pay the guard.",
+  "ask.d6": "It is the owner’s own sign.",
+  "ask.v6": "What the owner should do is left open.",
+  "ask.x6": "The stop does not belong to the shop.",
+  "ask.d7": "She knows the story and can tell it.",
+  "ask.v7": "A fine sentence without a request.",
+  "ask.x7": "She has no say over the harbor.",
+  "ask.d8": "The coach decides on it, and two weeks are a clear trial.",
+  "ask.v8": "By doing what?",
+  "ask.x8": "The league makes the rules, not the coach.",
+  "ask.d9": "Benches on the town’s path are the council’s matter.",
+  "ask.v9": "To remember them is not yet to do something.",
+  "ask.x9": "Only the author can do that.",
+  "ask.d10": "An editor can print it, and the words are there.",
+  "ask.v10": "True, perhaps, but nothing is asked for.",
+  "ask.x10": "The paper reports on the fair but does not hold it.",
+  "doubt.i1": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i1.why": "The doubt is about the smell.",
+  "doubt.i2": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i2.why": "The doubt is about work.",
+  "doubt.i3": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i3.why": "A list of names answers “nobody.”",
+  "doubt.i4": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i4.why": "The doubt is about the drivers and their hours.",
+  "doubt.i5": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i5.why": "Only the first one speaks about money.",
+  "doubt.i6": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i6.why": "The doubt is about the lost lesson.",
+  "doubt.i7": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i7.why": "She worries about the wet cloth.",
+  "doubt.i8": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i8.why": "The doubt is about the date.",
+  "doubt.i9": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i9.why": "With one room left for music, the doubt goes away.",
+  "doubt.i10": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i10.why": "A trial shows how many came.",
+  "doubt.i11": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i11.why": "The vote gives a way out.",
+  "doubt.i12": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i12.why": "The doubt is about copies.",
+  "doubt.i13": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i13.why": "A brighter photo takes care of “too dark.”",
+  "doubt.i14": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i14.why": "The question is whether they agreed.",
+  "doubt.i15": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i15.why": "Another bench that has lasted answers that fear.",
+  "doubt.i16": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i16.why": "A gift answers the question of money.",
+  "doubt.i17": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i17.why": "He asked about the cold and not about the size.",
+  "doubt.i18": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i18.why": "If you do the carrying, the work is no longer his.",
+  "doubt.i19": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i19.why": "What you can already sing answers “too hard.”",
+  "doubt.i20": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i20.why": "It is the notes that are missing.",
+  "doubt.i21": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i21.why": "He does not want one more job, and he would get none.",
+  "doubt.i22": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i22.why": "Measuring answers the question of room.",
+  "doubt.i23": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i23.why": "Short and during work: that suits her lack of time.",
+  "doubt.i24": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i24.why": "She fears mistakes, and reading it first helps.",
+  "doubt.i25": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i25.why": "The new day takes the piano lesson into account.",
+  "doubt.i26": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i26.why": "The question was about the field.",
+  "doubt.i27": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i27.why": "A fixed end answers “all night.”",
+  "doubt.i28": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i28.why": "For rain, there is a second place.",
+  "doubt.i29": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i29.why": "How long it takes is her worry, not how hard it is.",
+  "doubt.i30": "The reader has this doubt. Which sentence answers it? Tap one. Then tap the check mark.",
+  "doubt.i30.why": "If all play together, nobody loses alone."
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "title": "Revising the big things",
+ "intro": "You are learning to revise a whole draft: its claim, its parts, its order and its gaps. Sentences and commas come after.",
+ "errors": {
+  "cuts-what-is-needed": {
+   "means": "The text may seem long, so cutting or joining looks right.",
+   "next": "Would a reader miss this point? Then it stays."
+  },
+  "moves-only": {
+   "means": "You may feel that something is wrong and try a new place.",
+   "next": "Would it be right in any place? If not, moving will not help."
+  },
+  "adds-more": {
+   "means": "Adding more can seem safer.",
+   "next": "Say which question of your reader is still open. If there is none, add nothing."
+  },
+  "blames-the-claim": {
+   "means": "You saw that claim and text may not agree.",
+   "next": "Look at all the paragraphs. Do most of them serve the claim?"
+  },
+  "polishes-too-early": {
+   "means": "Small mistakes are easy to see, so you may have started with sentences or commas.",
+   "next": "Ask whether this sentence will still be there tomorrow."
+  },
+  "keeps-the-old-plan": {
+   "means": "It can be hard to let go of your first plan or of hard work.",
+   "next": "Look at what the draft shows now, not at what you planned."
+  }
+ },
+ "tasks": {
+  "which-move": {
+   "title": "Which move?",
+   "about": "This checks that you can choose whether to cut, move, add or change the claim."
+  },
+  "plan-the-revision": {
+   "title": "Plan the revision",
+   "about": "This checks that you can plan what to do first with a draft."
+  },
+  "paragraph-cards": {
+   "title": "Cards for paragraphs",
+   "materials": "paper for cards, scissors, pencil",
+   "setup": "Take {d}",
+   "say": "Write one line per paragraph on a card, and the claim on its own card. Turn the claim over. What do the other cards show together? Write it down. Turn the claim up. Does it agree? If not, write a new one. Try two other orders and say why one is best. Take one card out: does anyone miss it? Write a card for what is missing. Write your plan: cut, move, add.",
+   "watch": [
+    {
+     "see": "If the old order seems the only right one:",
+     "means": "You are used to it.",
+     "next": "Try beginning with the last card."
+    },
+    {
+     "see": "If you take out no card at all:",
+     "means": "Two cards may be saying nearly the same.",
+     "next": "Ask of each: what would the reader not know without it?"
+    },
+    {
+     "see": "If the claim fits only half of the cards:",
+     "means": "You may have two texts, or a claim that is too narrow.",
+     "next": "Choose one, or widen the claim."
+    },
+    {
+     "see": "If you begin to correct words on the cards:",
+     "means": "That is the next stage.",
+     "next": "Turn the cards over and tell the text aloud."
+    }
+   ]
+  },
+  "another-reader": {
+   "title": "Another reader",
+   "materials": "paper and pencil",
+   "setup": "First version: {o}.\nNew reader: {n}.",
+   "say": "Write the first version in six to eight sentences, or take one you have. Write three questions the new reader would ask. In the first version, mark what is still needed, what is not, and what must be explained. Write the new version without copying whole sentences. Begin with what this reader wants to know. Lay both side by side. What is gone, new or moved? Are all three questions answered?",
+   "watch": [
+    {
+     "see": "If you only changed the greeting:",
+     "means": "The new reader has not changed the text yet.",
+     "next": "Answer their first question in your first sentence."
+    },
+    {
+     "see": "If the new version is twice as long:",
+     "means": "You may be explaining everything.",
+     "next": "Explain only what this reader needs."
+    },
+    {
+     "see": "If you talk down to the reader:",
+     "means": "Short words are fine, but praise and warnings can sound like talking down.",
+     "next": "Write as you would to a guest."
+    },
+    {
+     "see": "If both versions have the same order:",
+     "means": "The order may still suit, but the questions are different.",
+     "next": "Begin with the most urgent question."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "move": "An outline: the claim and what each paragraph does. Which move helps most? Tap one. Then tap the check mark.",
+  "move.c": "One part repeats another or has nothing to do with the claim.",
+  "move.m": "Nothing is missing or too much, but the reader gets something too early or too late.",
+  "move.a": "The claim promises something that no paragraph gives.",
+  "move.t": "The paragraphs agree with one another but not with the claim.",
+  "move.c1": "Paragraphs 1 and 2 say the same.",
+  "move.m1": "The price comes before the reader knows why.",
+  "move.a1": "Which room is there? Nobody says.",
+  "move.t1": "All three speak for the old room.",
+  "move.t2": "These stories show someone generous.",
+  "move.c2": "How hay is made says nothing about her.",
+  "move.m2": "The end of the story comes before its beginning.",
+  "move.a2": "No paragraph shows somebody she did not like.",
+  "move.a3": "The third reason has been promised.",
+  "move.t3": "The draft shows that they go everywhere.",
+  "move.c3": "The color of the first game serves nothing.",
+  "move.m3": "The end of the evening stands first.",
+  "move.m4": "All steps are there, back to front.",
+  "move.a4": "Which side is up? Is earth put on it, and water?",
+  "move.c4": "The car does not belong here.",
+  "move.t4": "The paragraphs show how easy it is.",
+  "move.a5": "What does the car cost?",
+  "move.m5": "The result stands before the sums.",
+  "move.t5": "The draft is about time and people, not about money.",
+  "move.c5": "The first price is told twice.",
+  "move.c6": "The birthday explains no lie.",
+  "move.t6": "He lies for others, not from fear.",
+  "move.a6": "Nothing shows how he pays.",
+  "move.m6": "“More and more” needs the order in time.",
+  "move.m7": "The request comes last; thanks come first.",
+  "move.c7": "The person who gives the key knows the hall.",
+  "move.t7": "The letter really asks for the yard.",
+  "move.a7": "On which day?",
+  "move.t8": "The draft shows a lot of history.",
+  "move.a8": "What happened to the river?",
+  "move.c8": "Paragraph 3 brings nothing new.",
+  "move.m8": "Today stands before the past that explains it.",
+  "plan.i1": "Which claim fits the paragraphs? Tap one. Then tap the check mark.",
+  "plan.i1.why": "All three show joy.",
+  "plan.i2": "Which claim fits the paragraphs? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The draft has shown the opposite of the plan.",
+  "plan.i3": "Where do you begin? Tap one. Then tap the check mark.",
+  "plan.i3.why": "The claim decides which paragraphs stay, and so which mistakes stay, too.",
+  "plan.i4": "Which question brings you most at this stage? Tap one. Then tap the check mark.",
+  "plan.i4.why": "If your friend names something else, the big things need work.",
+  "plan.i5": "What changes first? Tap one. Then tap the check mark.",
+  "plan.i5.why": "The class was there. The choir was not.",
+  "plan.i6": "What does this tell you? Tap one. Then tap the check mark.",
+  "plan.i6.why": "Now look whether the beginning leads there.",
+  "plan.i7": "What is the next step? Tap one. Then tap the check mark.",
+  "plan.i7.why": "A new claim puts new questions to every paragraph.",
+  "plan.i8": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i8.why": "Work is no reason for the reader. In another file, nothing is lost.",
+  "plan.i9": "What does this suggest? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Divide it, or keep the thought that serves.",
+  "plan.i10": "What does this suggest? Tap one. Then tap the check mark.",
+  "plan.i10.why": "First find out what it is for. If it is for nothing, it goes.",
+  "plan.i11": "Which order often works? Tap one. Then tap the check mark.",
+  "plan.i11.why": "The beginning and the end stay in the mind.",
+  "plan.i12": "What fits best here? Tap one. Then tap the check mark.",
+  "plan.i12.why": "The explanation exists. It comes too late.",
+  "plan.i13": "What is this question? Tap one. Then tap the check mark.",
+  "plan.i13.why": "In a quarrel, one side alone leaves a hole.",
+  "plan.i14": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Title, beginning and end make the promise.",
+  "plan.i15": "What is quick? Tap one. Then tap the check mark.",
+  "plan.i15.why": "Cards can lie in ten orders within ten minutes.",
+  "plan.i16": "What may be missing? Tap one. Then tap the check mark.",
+  "plan.i16.why": "If nothing leads to the next thing, the order does not matter to anyone.",
+  "plan.i17": "What helps the reader? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Together they become an argument.",
+  "plan.i18": "How do you use it? Tap one. Then tap the check mark.",
+  "plan.i18.why": "If time runs out, the bigger part is done.",
+  "plan.i19": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Beginners cannot use it before they know the rules.",
+  "plan.i20": "What stage are you at? Tap one. Then tap the check mark.",
+  "plan.i20.why": "The big things stand. Now polishing is worth it.",
+  "plan.i21": "What is this paragraph for? Tap one. Then tap the check mark.",
+  "plan.i21.why": "Many drafts have such a run-up. Cut it.",
+  "plan.i22": "What is an honest way out? Tap one. Then tap the check mark.",
+  "plan.i22.why": "The draft has found a limit of the claim. That makes it better.",
+  "plan.i23": "What do you do now? Tap one. Then tap the check mark.",
+  "plan.i23.why": "After big moves the joints need care.",
+  "plan.i24": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i24.why": "The paragraph may still disappear.",
+  "plan.i25": "What helps you to decide? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Perhaps one strong example takes the place of three weak ones.",
+  "plan.i26": "What does the draft tell you? Tap one. Then tap the check mark.",
+  "plan.i26.why": "Where one has much to say, there is often something to find.",
+  "plan.i27": "What has been done? Tap one. Then tap the check mark.",
+  "plan.i27.why": "Smooth sentences can hide that a text says nothing. What to say is still your decision.",
+  "plan.i28": "What do you ask yourself first? Tap one. Then tap the check mark.",
+  "plan.i28.why": "The question of the reader sets the new order.",
+  "plan.i29": "What would make the end better? Tap one. Then tap the check mark.",
+  "plan.i29.why": "An end may come back to the beginning, with something won on the way.",
+  "plan.i30": "What fits best here? Tap one. Then tap the check mark.",
+  "plan.i30.why": "That was the aim of the big changes."
+ }
+}

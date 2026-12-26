@@ -1,0 +1,584 @@
+{
+ "topic": "square-roots-intro",
+ "learner": "self",
+ "understand": {
+  "idea": "√49 asks: which number, not negative, times itself is 49? 7",
+  "two": "x² = 49 has two answers, 7 and −7; the sign √ stands for the one that is not negative",
+  "square": "√A is the side of a square with area A",
+  "between": "other roots lie between two whole numbers: 7² = 49 < 50 < 64 = 8²",
+  "small": "for numbers between 0 and 1 the root is larger than the number: √0.25 = 0.5",
+  "none": "no real number has the square −9"
+ },
+ "can": {
+  "roots-that-come-out": {
+   "claim": "produce",
+   "does": "finds the root of a perfect square"
+  },
+  "between-two-numbers": {
+   "claim": "produce",
+   "does": "finds the whole number just below a root"
+  },
+  "roots-with-sense": {
+   "claim": "transfer",
+   "does": "uses roots for squares, compares and estimates, tests claims, finds slips"
+  },
+  "draw-a-square-with-this-area": {
+   "claim": "explain",
+   "does": "finds the side of a square with a given area by trying and explains the limits"
+  }
+ },
+ "errors": {
+  "divides-by-four": {
+   "looks": "divides by 4, the number of sides",
+   "suggests": "the area is side times side",
+   "next": "which number times itself?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "takes-both-roots-for-the-sign": {
+   "looks": "gives two values for the root sign",
+   "suggests": "√ means the root that is not negative",
+   "next": "is it √25 or x² = 25?"
+  },
+  "takes-a-root-of-a-negative": {
+   "looks": "gives a root for a negative number",
+   "suggests": "no number of this course has a negative square",
+   "next": "square your answer"
+  },
+  "mixes-up-the-two-minus-signs": {
+   "looks": "mixes up a minus in the exponent with a minus in front, or two different minus signs",
+   "suggests": "a negative exponent makes a small number, not a negative one",
+   "next": "where does the minus stand?"
+  },
+  "takes-the-root-of-one-part": {
+   "looks": "takes the root of one part only",
+   "suggests": "the root belongs to all that stands under it",
+   "next": "square your answer"
+  },
+  "adds-the-roots": {
+   "looks": "adds the roots in place of the numbers under the sign",
+   "suggests": "√9 + √16 is not √25",
+   "next": "work out what stands under the sign first"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by the signs on the page",
+   "suggests": "commas separate elements",
+   "next": "how many elements does each set have?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "halves-instead-of-squaring": {
+   "looks": "halves or doubles where a root or a square is meant",
+   "suggests": "the root of 16 is not the half of 16 by rule",
+   "next": "which number times itself?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "scales-the-root-like-the-number": {
+   "looks": "thinks that the root grows as much as the number",
+   "suggests": "4 times the number is only 2 times the root",
+   "next": "try 9 and 36"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "roots-that-come-out",
+   "can": "roots-that-come-out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "perfect"
+    ]
+   }
+  },
+  {
+   "id": "between-two-numbers",
+   "can": "between-two-numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "between"
+    ]
+   }
+  },
+  {
+   "id": "roots-with-sense",
+   "can": "roots-with-sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "root",
+    "items": [
+     {
+      "id": "i1",
+      "show": "√121",
+      "a": "11",
+      "no": {
+       "60.5": "halves-instead-of-taking-the-root",
+       "14,641": "squares-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A square has an area of 81 square cm.",
+      "a": "9 cm",
+      "no": {
+       "20.25 cm": "divides-by-four",
+       "40.5 cm": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x × x = 49, and x is negative.",
+      "a": "−7",
+      "no": {
+       "7": "uses-one-fact-only",
+       "There is none.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "√36",
+      "a": "6 only",
+      "no": {
+       "6 and −6": "takes-both-roots-for-the-sign",
+       "−6 only": "takes-both-roots-for-the-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "√(−16)",
+      "a": "no real number",
+      "no": {
+       "4": "loses-the-minus",
+       "−4": "takes-a-root-of-a-negative"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−√25",
+      "a": "−5",
+      "no": {
+       "5": "loses-the-minus",
+       "no real number": "mixes-up-the-two-minus-signs"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "√0.09",
+      "a": "0.3",
+      "no": {
+       "0.03": "decimal-point-off",
+       "0.045": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "√(9/16)",
+      "a": "3/4",
+      "no": {
+       "3/16": "takes-the-root-of-one-part",
+       "81/256": "squares-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "√(25 + 144)",
+      "a": "13",
+      "no": {
+       "17": "adds-the-roots",
+       "84.5": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "√40",
+      "a": "6 and 7",
+      "no": {
+       "19 and 21": "halves-instead-of-taking-the-root",
+       "36 and 49": "gives-the-square"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "√90",
+      "a": "9",
+      "no": {
+       "10": "gives-the-number-above",
+       "45": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "√30 or 5.5",
+      "a": "5.5",
+      "no": {
+       "√30": "goes-by-the-look",
+       "They are equal.": "takes-nearly-for-exactly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "√a = 11",
+      "a": "a = 121",
+      "no": {
+       "a = 22": "doubles-instead-of-squaring",
+       "a = 5.5": "halves-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Its root is 1/2.",
+      "a": "1/4",
+      "no": {
+       "1": "doubles-instead-of-squaring",
+       "1/8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "√n = n",
+      "a": "0 and 1",
+      "no": {
+       "only 1": "finds-one-answer-only",
+       "every n below 1": "claims-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“A root is always smaller than the number under it.”",
+      "a": "0.16",
+      "no": {
+       "16": "does-not-test-the-claim",
+       "1.6": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The number under it grows from 16 to 64.",
+      "a": "It doubles.",
+      "no": {
+       "It gets 4 times as large.": "scales-the-root-like-the-number",
+       "It grows by 48.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Square garden A has 100 square meters, square garden B has 200.",
+      "a": "about 14.1 m",
+      "no": {
+       "20 m": "scales-the-root-like-the-number",
+       "50 m": "divides-by-four"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "√2 × √2",
+      "a": "2",
+      "no": {
+       "1": "halves-instead-of-taking-the-root",
+       "4": "drops-the-root-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A calculator shows 1.414213562 for √2.",
+      "a": "No, the digits go on.",
+      "no": {
+       "Yes, machines are exact.": "takes-nearly-for-exactly",
+       "No, it should be 1.": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1.4 × 1.4 = 1.96\n1.5 × 1.5 = 2.25",
+      "a": "√2 is between 1.4 and 1.5.",
+      "no": {
+       "√2 is exactly 1.45.": "takes-nearly-for-exactly",
+       "√2 is between 1.96 and 2.25.": "gives-the-square"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: √144\nLine 2: = 144 ÷ 2\nLine 3: = 72",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: √70\nLine 2: 64 < 70 < 81\nLine 3: √70 is between 64 and 81",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "gives-the-square"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: √(36 + 64)\nLine 2: = √36 + √64\nLine 3: = 6 + 8\nLine 4: = 14",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: a square has 196 square cm\nLine 2: 14 × 14 = 196\nLine 3: its side is 14 cm",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "√(5²)",
+      "a": "5",
+      "no": {
+       "25": "gives-the-square",
+       "2.5": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "(√7)²",
+      "a": "7",
+      "no": {
+       "14": "doubles-instead-of-squaring",
+       "49": "squares-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A perfect square is a whole number times itself.",
+      "a": "225",
+      "no": {
+       "200": "may-be-guessing",
+       "250": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 …",
+      "a": "7",
+      "no": {
+       "6": "does-not-test-the-claim",
+       "9": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have 72 equal square tiles.",
+      "a": "8 by 8, and 8 tiles are left",
+      "no": {
+       "9 by 9, with none left": "gives-the-number-above",
+       "36 by 36, with none left": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "√10,000",
+      "a": "100",
+      "no": {
+       "1,000": "counts-the-zeros",
+       "5,000": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "√20,000",
+      "a": "141",
+      "no": {
+       "1,410": "scales-the-root-like-the-number",
+       "28.2": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-a-square-with-this-area",
+   "can": "draw-a-square-with-this-area",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "20",
+      "b": "4 and 5",
+      "c": "4.4 × 4.4 = 19.36, 4.5 × 4.5 = 20.25",
+      "e": "4.47"
+     },
+     {
+      "a": "10",
+      "b": "3 and 4",
+      "c": "3.1 × 3.1 = 9.61, 3.2 × 3.2 = 10.24",
+      "e": "3.16"
+     },
+     {
+      "a": "30",
+      "b": "5 and 6",
+      "c": "5.4 × 5.4 = 29.16, 5.5 × 5.5 = 30.25",
+      "e": "5.48"
+     },
+     {
+      "a": "50",
+      "b": "7 and 8",
+      "c": "7 × 7 = 49, 7.1 × 7.1 = 50.41",
+      "e": "7.07"
+     }
+    ]
+   },
+   "materials": "squared or millimeter paper, a ruler, a pencil",
+   "setup": "you want a square with an area of {a} square centimeters; no calculator at first",
+   "ask": "which two whole numbers must the side lie between? ({b}) say why | draw the smaller and the larger square into the same corner | try one decimal: which two sides are just too small and just too large? ({c}) | draw the square as well as your ruler allows | check with a calculator: about {e} | write down: why is half of {a} not the side? why will your drawing never be exact?",
+   "watch": [
+    {
+     "see": "the side is given as half of {a}",
+     "means": "the root got mixed up with halving",
+     "next": "multiply your side by itself"
+    },
+    {
+     "see": "the side is a quarter of {a}",
+     "means": "area got mixed up with the way around",
+     "next": "count the squares inside"
+    },
+    {
+     "see": "the try stops at the first decimal",
+     "means": "one more decimal comes closer",
+     "next": "try the middle of the two sides"
+    },
+    {
+     "see": "“the digits go on, so no ruler can show it”",
+     "means": "the drawing is close and the number is exact",
+     "next": "name an area for which the side comes out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "roots of fractions and decimals with fresh numbers": "no form; the list has them",
+  "x² = 49 with both answers": "told in the lesson; practiced in quadratic equations later"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots"
+ ],
+ "lines": {
+  "root.i1": "What is it? Tap one. Then tap the check mark.",
+  "root.i1.why": "11 × 11 = 121.",
+  "root.i2": "How long is one side? Tap one. Then tap the check mark.",
+  "root.i2.why": "9 × 9 = 81. 20.25 would be the side if 81 cm were the way around.",
+  "root.i3": "Which number is x? Tap one. Then tap the check mark.",
+  "root.i3.why": "(−7) × (−7) = 49.",
+  "root.i4": "Which number does the sign stand for? Tap one. Then tap the check mark.",
+  "root.i4.why": "The sign √ stands for the root that is not negative. The other one is written −√36.",
+  "root.i5": "What is the root of a negative number? Tap one. Then tap the check mark.",
+  "root.i5.why": "4 × 4 and (−4) × (−4) both give 16, never −16.",
+  "root.i6": "What is the value? Tap one. Then tap the check mark.",
+  "root.i6.why": "First the root, 5. Then the minus in front.",
+  "root.i7": "What is the root of this decimal? Tap one. Then tap the check mark.",
+  "root.i7.why": "0.3 × 0.3 = 0.09.",
+  "root.i8": "Which fraction is it? Tap one. Then tap the check mark.",
+  "root.i8.why": "3/4 × 3/4 = 9/16.",
+  "root.i9": "What comes out? Tap one. Then tap the check mark.",
+  "root.i9.why": "First the sum: √169 = 13.",
+  "root.i10": "Between which numbers does it lie? Tap one. Then tap the check mark.",
+  "root.i10.why": "36 < 40 < 49, and the roots of 36 and 49 are 6 and 7.",
+  "root.i11": "Which whole number is nearest? Tap one. Then tap the check mark.",
+  "root.i11.why": "9.5 × 9.5 = 90.25 is already too much, so √90 is below 9.5.",
+  "root.i12": "Which of the two is larger? Tap one. Then tap the check mark.",
+  "root.i12.why": "5.5 × 5.5 = 30.25, a little more than 30.",
+  "root.i13": "Which number stands under the root? Tap one. Then tap the check mark.",
+  "root.i13.why": "11 × 11 = 121.",
+  "root.i14": "Which number has this root? Tap one. Then tap the check mark.",
+  "root.i14.why": "1/2 × 1/2 = 1/4.",
+  "root.i15": "For which numbers is that so? Tap one. Then tap the check mark.",
+  "root.i15.why": "0 × 0 = 0 and 1 × 1 = 1. For 0.25 the root is 0.5.",
+  "root.i16": "Which number breaks the claim? Tap one. Then tap the check mark.",
+  "root.i16.why": "√0.16 = 0.4, and 0.4 is larger than 0.16.",
+  "root.i17": "What happens to the root? Tap one. Then tap the check mark.",
+  "root.i17.why": "From √16 = 4 to √64 = 8.",
+  "root.i18": "How long is the side of the larger garden? Tap one. Then tap the check mark.",
+  "root.i18.why": "14.1 × 14.1 = 198.81, close to 200. 20 × 20 would be 400.",
+  "root.i19": "What is the product? Tap one. Then tap the check mark.",
+  "root.i19.why": "√2 is the number that gives 2 when multiplied by itself.",
+  "root.i20": "Is this the exact value? Tap one. Then tap the check mark.",
+  "root.i20.why": "The display has room for only a few digits.",
+  "root.i21": "What do these two lines tell you? Tap one. Then tap the check mark.",
+  "root.i21.why": "2 lies between the two squares, so its root lies between the two numbers.",
+  "root.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "root.i22.why": "A root is not a half: 12 × 12 = 144.",
+  "root.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "root.i23.why": "The roots of 64 and 81 are 8 and 9, so √70 is between 8 and 9.",
+  "root.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "root.i24.why": "Add first: √100 = 10. A root may not be split over a plus.",
+  "root.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "root.i25.why": "The side of a square is the root of its area.",
+  "root.i26": "What is the root of a square? Tap one. Then tap the check mark.",
+  "root.i26.why": "5² = 25, and √25 = 5: the root undoes the square.",
+  "root.i27": "What is left after squaring? Tap one. Then tap the check mark.",
+  "root.i27.why": "√7 times itself is 7.",
+  "root.i28": "Which one is a perfect square? Tap one. Then tap the check mark.",
+  "root.i28.why": "15 × 15 = 225. 14 × 14 = 196 and 16 × 16 = 256.",
+  "root.i29": "Which last digit can no perfect square have? Tap one. Then tap the check mark.",
+  "root.i29.why": "The last digits are 0, 1, 4, 5, 6 or 9. Only the last digit of the factor decides.",
+  "root.i30": "What is the largest full square you can lay? Tap one. Then tap the check mark.",
+  "root.i30.why": "8 × 8 = 64 fits, 9 × 9 = 81 is too many.",
+  "root.i31": "What is it? Tap one. Then tap the check mark.",
+  "root.i31.why": "100 × 100 = 10,000.",
+  "root.i32": "√200 is about 14.1. About how much is this? Tap one. Then tap the check mark.",
+  "root.i32.why": "The number is 100 times as large, so its root is 10 times as large."
+ }
+}

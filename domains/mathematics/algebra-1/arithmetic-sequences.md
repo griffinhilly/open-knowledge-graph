@@ -33,61 +33,81 @@ status: validated
 # Arithmetic Sequences
 
 ## Core Idea
-An arithmetic sequence is a list of numbers where the difference between consecutive terms is constant. This constant is called the common difference (d). The sequence 3, 7, 11, 15, 19, ... has a common difference of 4. The nth term formula is aₙ = a₁ + (n − 1)d, where a₁ is the first term. Arithmetic sequences are discrete versions of linear functions — if you plot the term number against the term value, the points fall on a line with slope d and y-intercept a₁ − d. They appear in salary schedules, seating arrangements, and any context with a constant rate of change applied in steps.
+In an arithmetic sequence you add the same number each time: 3, 7, 11, 15, …. That number is the common difference d, and here d = 4. It may also be negative or 0. Term n is aₙ = a₁ + (n − 1)d, because from term 1 to term n there is one step fewer than n. Drawn as points, the terms lie on a straight line with slope d.
 
 ## How It's Best Learned
-Start with patterns: give sequences and ask students to find the common difference. Then use the formula to find specific terms (what is the 50th term?). Connect to linear equations: the common difference is the slope, and the first term determines the intercept. Practice finding d given two terms, writing the explicit formula, and determining whether a given number is in the sequence.
+1. Write 5, 8, 11, 14. Subtract neighbors: you always get 3.
+2. Count the steps to term 10. There are 9, so it is 5 + 9 · 3 = 32. Write the list to check.
+3. Make a formula: 5 + (n − 1) · 3 = 3n + 2. Test n = 1 and n = 2.
+4. Do a falling list: 20, 15, 10. Here d = −5.
+5. Go backward. Term 4 is 19 and term 7 is 31. That is 12 over 3 steps, so d = 4. Term 1 is 19 − 3 · 4 = 7.
+6. Ask whether 65 is in your first list. 5 + (n − 1) · 3 = 65 gives n = 21, a whole number, so yes.
+7. Mark the points (1, 5), (2, 8) and (3, 11). They lie on a line.
+
+If you are stuck, draw an arrow from each term to the next and count the arrows.
 
 ## Common Misconceptions
-- Using n instead of (n − 1) in the formula (off by one error — the first term is a₁, not a₁ + d).
-- Confusing arithmetic sequences with geometric sequences (adding vs. multiplying).
-- Not recognizing negative common differences (decreasing sequences are still arithmetic).
+- “Term 20 is a₁ + 20 · d.” There are only 19 steps.
+- “20, 15, 10 is not arithmetic, because it falls.” It is, with d = −5.
+- “18, 14, 10: d is 4.” Take next minus before: d is −4.
+- “Term 4 is 19 and term 7 is 31, so d is 12.” That gap covers 3 steps, so d is 4.
+- “50 is term 8.67.” Places are whole numbers, so 50 is not in the list 4, 10, 16, ….
+- “1, 2, 4, 7 is arithmetic, because it always grows.” The gaps must be equal.
 
 ## Questions
 
 ```yaml
-- question: "The explicit formula for an arithmetic sequence is aₙ = a₁ + (n − 1)d. A student mistakenly writes aₙ = a₁ + nd instead. What specific error does this introduce?"
+- question: "Somebody uses a₁ + n · d for term n. What happens?"
   type: multiple-choice
-  options:
-    - "The formula now calculates the sum of the sequence instead of a single term"
-    - "The formula produces a result that is exactly d too large — it adds d one extra time, as if the first term had already had d added to it"
-    - "The formula breaks down only for large values of n"
-    - "The formula confuses the common difference with the first term"
+  options: ["Every term comes out twice as large.", "Every term comes out one step too far.", "Only the terms far along the list are wrong.", "It gives the sum of the terms, not one term."]
   answer: 1
-  explanation: "The (n − 1) exists because to reach the nth term you add d exactly (n − 1) times — the first term is reached with zero additions of d. Using nd instead adds d one extra time, producing a result that is always d larger than the correct answer. For example, in the sequence 3, 7, 11, 15... with a₁ = 3 and d = 4: the 3rd term should be 11. The correct formula gives 3 + (3−1)×4 = 11; the wrong formula gives 3 + 3×4 = 15 — that's the 4th term, not the 3rd."
+  explanation: "With n = 1 you get a₁ + d, which is already term 2. In 3, 7, 11 the third term is 3 + 2 · 4 = 11, not 3 + 3 · 4 = 15."
 
-- question: "You plot the terms of the arithmetic sequence 5, 8, 11, 14, 17, ... with term number n on the x-axis and term value on the y-axis. What does the graph look like, and what determines its slope?"
+- question: "You draw 5, 8, 11, 14, 17 as points, place across and term up. What do you see?"
   type: multiple-choice
-  options:
-    - "A curved (parabolic) line, because the values keep increasing"
-    - "Points falling on a straight line with slope 5, since a₁ = 5"
-    - "Points falling on a straight line with slope 3, since the common difference d = 3"
-    - "A scatter plot with no pattern, since sequences are discrete"
+  options: ["points on a line with slope 5", "points on a curve that bends up", "points on a line with slope 3", "points without any pattern"]
   answer: 2
-  explanation: "Arithmetic sequences are discrete linear functions. When plotted, the points fall exactly on a straight line. The slope of that line is the common difference d — in this case, 3. The first term a₁ determines the y-intercept (specifically, the y-intercept of the underlying line is a₁ − d = 5 − 3 = 2). Option B is the classic confusion: a₁ is the value of the first term, not the slope. The rate of change between terms — which is what slope measures — is d."
+  explanation: "Each step across goes 3 up, the common difference. The 5 is only the first term, so it is not the slope."
 
-- question: "A decreasing arithmetic sequence (where each term is smaller than the previous) is not truly arithmetic because the common difference must be positive."
+- question: "A list that falls, such as 20, 15, 10, cannot be arithmetic."
   type: true-false
   answer: false
-  explanation: "A sequence is arithmetic if the difference between consecutive terms is constant — regardless of sign. A negative common difference (d < 0) produces a decreasing sequence that is perfectly arithmetic. For example, 20, 15, 10, 5, 0, −5, ... has d = −5 and is arithmetic. The formula aₙ = a₁ + (n − 1)d works exactly the same way; d being negative simply means the sequence decreases rather than increases."
+  explanation: "The same number is added each time, here −5. A common difference may be negative."
 
-- question: "An arithmetic sequence is a discrete version of a linear function: the common difference plays the same role as slope."
+- question: "The common difference of an arithmetic sequence is the slope of the line through its points."
   type: true-false
   answer: true
-  explanation: "The explicit formula aₙ = a₁ + (n − 1)d can be rewritten as aₙ = d·n + (a₁ − d), which is exactly slope-intercept form y = mx + b. The common difference d is the slope (the constant rate of change per step), and (a₁ − d) is the y-intercept. The only difference from a continuous linear function is that n is restricted to positive integers — you only hit discrete points on the line rather than every real x-value."
+  explanation: "aₙ = d · n + (a₁ − d) looks like y = mx + b with m = d. Only whole places n count."
 
-- question: "A job starts at a salary of $48,000 and increases by $3,000 every year. Explain why this is an arithmetic sequence and calculate the salary in the 6th year."
+- question: "Row 1 of a theater has 48 seats, and each row has 3 more than the one before. Why is this arithmetic, and how many seats has row 6?"
   type: short-answer
-  answer: "This is arithmetic because the salary increases by a constant amount ($3,000) each year — that constant is the common difference d = 3,000. Using the explicit formula: a₆ = a₁ + (n − 1)d = 48,000 + (6 − 1)(3,000) = 48,000 + 15,000 = $63,000."
-  explanation: "The key check for arithmetic sequences is whether the difference between any two consecutive terms is always the same. Here, year 1 to year 2 increases by $3,000, year 2 to year 3 increases by $3,000, and so on — constant difference, arithmetic sequence. The (n − 1) in the formula accounts for the fact that you add d five times to get from year 1 to year 6, not six times."
+  answer: "The same number, 3, is added each time. There are 5 steps: 48 + 5 · 3 = 63."
+  explanation: "From row 1 to row 6 there are 5 steps, not 6. List them to check: 48, 51, 54, 57, 60, 63."
 ```
 
 ## Explainer
 
-An arithmetic sequence is what you get when you apply a constant rate of change one step at a time. Consider a parking garage that charges $5 to enter and $3 for each hour. After 1 hour you've paid $8, after 2 hours $11, after 3 hours $14. Each term is exactly $3 more than the last — that $3 is the **common difference** d. The sequence 8, 11, 14, 17, 20, ... is arithmetic because the gap between consecutive terms never changes. You already know variable expressions; the sequence is really a rule: start at a₁ and keep adding d.
+Think of a parking lot. You pay 5 dollars at the gate and then 3 dollars for each hour. After 1 hour you have paid 8 dollars. After 2 hours it is 11, and after 3 hours it is 14.
 
-The explicit formula aₙ = a₁ + (n − 1)d lets you jump directly to any term without computing all the ones before it. The "(n − 1)" rather than "n" reflects a simple fact: to reach the nth term you add d exactly (n − 1) times, because the first term is reached with zero additions. For the parking garage, the 10th hour costs 8 + (10 − 1) × 3 = 8 + 27 = $35. Notice this formula is secretly a linear equation: rewrite it as aₙ = d · n + (a₁ − d). If you already know slope from graphing linear equations, you'll recognize d as the slope and (a₁ − d) as the y-intercept. The "term number" n plays the role of x, and the term value aₙ plays the role of y.
+The list 8, 11, 14, … adds the same number, 3, each time. A list like this is an arithmetic sequence. The number you add is the common difference, called d. Here d = 3.
 
-This connection to linear functions is the key insight. If you plot (n, aₙ) on a graph — term number on the horizontal axis, term value on the vertical — the points fall exactly on a straight line. The slope of that line is d, the common difference. Arithmetic sequences are discrete linear functions: instead of a continuous line through all real x-values, you only hit the integer points n = 1, 2, 3, .... This is why arithmetic sequences build toward linear functions: they're the same mathematical structure, just restricted to whole-number inputs.
+Each number in the list is a term. To reach a term, you start at the first one and take steps. The first term needs no step. The second term needs one step, and the third needs two. So term n needs n − 1 steps.
 
-You can also work backward. If you know two terms but not a₁ or d, you can find both. Suppose the 4th term is 19 and the 7th term is 31. The difference of 31 − 19 = 12 spans 3 steps (from n = 4 to n = 7), so d = 12/3 = 4. Then a₁ = 19 − (4 − 1) × 4 = 19 − 12 = 7. To check whether a specific number is in the sequence, solve aₙ = target for n and check whether the answer is a positive whole number. This algebraic thinking — using the formula as an equation to solve — is what connects sequences to the broader toolkit of algebra you've been building.
+Here is a full example. The list is 8, 11, 14, …. What have you paid after 10 hours?
+
+The first term is 8, and d = 3.
+To get from term 1 to term 10, you take 9 steps.
+8 + 9 · 3 = 8 + 27 = 35.
+You have paid 35 dollars.
+
+You can check this in another way. You pay 5 at the gate and 10 · 3 for the hours. That is 5 + 30 = 35, the same amount.
+
+You can also write one formula for any term:
+8 + (n − 1) · 3 = 3n + 5.
+The 3 works like the slope of a line.
+
+You can go backward too. Say term 4 is 19 and term 7 is 31. The terms differ by 12, and there are 3 steps between them. So d = 4. Term 1 lies 3 steps before term 4, so it is 19 − 12 = 7.
+
+Is 50 in the list 4, 10, 16, …? Here d = 6. Term 8 is 4 + 7 · 6 = 46, and term 9 is 52. No term lies between them, so 50 is not in the list.
+
+The difference d may also be negative. Then the list falls, as in 20, 15, 10. You still add the same number each time.

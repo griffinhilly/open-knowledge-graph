@@ -21,61 +21,92 @@ status: validated
 # Midsegment Theorem
 
 ## Core Idea
-A midsegment of a triangle connects the midpoints of two sides. The Midsegment Theorem states that a midsegment is parallel to the third side and half its length. Every triangle has three midsegments, forming a medial triangle that is similar to the original with ratio 1:2. This theorem connects midpoints, parallelism, and proportionality.
+A midsegment joins the middles of two sides of a triangle. It is parallel to the third side and exactly half as long. A triangle has three midsegments. They cut it into four congruent triangles, which have the same shape and size. Both ends must be middles, or the theorem does not apply.
 
 ## How It's Best Learned
-Use coordinate geometry to verify: place a triangle on the coordinate plane, compute midpoints, then check that the midsegment is parallel (same slope) and half the length. Also prove it using similar triangles or the properties of parallelograms. Apply to finding unknown side lengths.
+1. Cut out a paper triangle. Fold the top corner straight down to the base. The crease is a midsegment.
+2. Measure the crease and the base. You find half and whole.
+3. In each new drawing, mark the middles before you write anything.
+4. Going to the midsegment, halve: BC = 18 gives 9.
+5. Going to the third side, double: MN = 7 gives 14.
+6. With x, remember that 2 × MN = BC. If MN = 2x and BC = x + 12, then 4x = x + 12, so x = 4.
+
+If you are stuck, write “half” at the short side and “whole” at the long one.
 
 ## Common Misconceptions
-- Confusing midsegment with median (a median goes from a vertex to the midpoint of the opposite side; a midsegment connects midpoints of two sides).
-- Forgetting the factor of 1/2 and thinking the midsegment equals the third side.
-- Not recognizing that the midsegment creates two similar figures.
+- “It is parallel to the base, so it is half.” Only if it runs from middle to middle.
+- “In the equation, MN = BC.” BC is twice MN.
+- “Half as long, so half the area.” The small triangle has a quarter of the area.
+- “A median is a midsegment.” A median begins at a corner.
+- “MN = 7, so BC = 3.5.” The third side is the longer one: 14.
 
 ## Questions
 
 ```yaml
-- question: "In triangle PQR, M is the midpoint of PQ and N is the midpoint of PR. If MN = 9 cm, what is QR?"
+- question: "M and N are the middles of the sides AB and AC. MN = 7 cm. How long is BC?"
   type: multiple-choice
   options:
-    - "4.5 cm, because the midsegment is twice the third side"
-    - "9 cm, because the midsegment equals the third side"
-    - "18 cm, because the third side is twice the midsegment"
-    - "Cannot be determined without knowing the angles"
+    - "3.5 cm"
+    - "7 cm"
+    - "14 cm"
+    - "21 cm"
   answer: 2
-  explanation: "By the Midsegment Theorem, the segment connecting midpoints of two sides of a triangle is exactly half the length of the third side. If MN = 9, then QR = 2 × 9 = 18 cm. Option A reverses the relationship. Option B applies the theorem to say midsegment = third side (forgetting the factor of 1/2). Option D is wrong because the theorem gives an exact result regardless of angles — it depends only on the midpoint condition, which fixes the proportional relationship completely."
+  explanation: "The third side is twice as long as the midsegment. The answer 3.5 cm halves in the wrong direction."
 
-- question: "A student confuses a midsegment with a median. What is the correct distinction between them?"
+- question: "M is the middle of AB, and N lies somewhere on AC. When is MN sure to be half of BC and parallel to it?"
   type: multiple-choice
   options:
-    - "A midsegment goes from a vertex to the midpoint of the opposite side; a median connects midpoints of two sides"
-    - "A median goes from a vertex to the midpoint of the opposite side; a midsegment connects midpoints of two sides"
-    - "Both terms describe the same segment — the difference is only in which textbook you use"
-    - "A midsegment connects midpoints of two sides and passes through the triangle's centroid"
+    - "always, since M is a middle"
+    - "when N is the middle of AC"
+    - "when AB and AC are equal"
+    - "never, only for right triangles"
   answer: 1
-  explanation: "A median connects a vertex to the midpoint of the opposite side — it starts at a corner and ends at the midpoint of the far side. A midsegment connects the midpoints of two sides — both endpoints are midpoints, and no vertex is involved. These are completely different segments with different properties. A triangle has three medians (all meeting at the centroid) and three midsegments (forming the medial triangle). The Midsegment Theorem applies only to midsegments. A median is not half the length of any side in general."
+  explanation: "Both ends must be middles of sides."
 
-- question: "In any triangle, a midsegment connecting two side midpoints is always parallel to the third side."
+- question: "The three midsegments cut a triangle into four congruent triangles."
   type: true-false
   answer: true
-  explanation: "Parallelism is one of the two guaranteed properties in the Midsegment Theorem, and it holds for any triangle regardless of shape (scalene, isosceles, right, obtuse). The coordinate proof makes this clear: when you compute the slopes of the midsegment and the third side, they are always equal. This parallelism is not a coincidence — it follows directly from the halving of coordinates at midpoints, which produces vectors in exactly the same direction as the full side."
+  explanation: "Each of the four has the halves of the three sides as its sides. That is the test SSS."
 
-- question: "The midsegment of a triangle is equal in length to the third side, since both the midsegment and the third side span the same width of the triangle."
+- question: "The small triangle above a midsegment has half the area of the whole triangle."
   type: true-false
   answer: false
-  explanation: "This is the most common error with the Midsegment Theorem. Although the midsegment is parallel to the third side (spanning the same 'direction'), it is exactly half the length — not equal. The midpoints of two sides lie at the halfway position along each side, so every horizontal and vertical component of the midsegment vector is exactly half of the corresponding component of the third side. The intuitive confusion arises because parallel segments that span the 'same' space can have different lengths — the midsegment is higher up in the triangle and therefore shorter."
+  explanation: "It has half the base and half the height, so 1/2 × 1/2 = 1/4 of the area."
 
-- question: "Using the coordinate proof approach, explain why the midsegment is exactly half the length of the third side."
+- question: "Why is a midsegment half as long as the third side? Use similar triangles."
   type: short-answer
-  answer: "Because midpoints halve all coordinate differences. If the two endpoints of the third side differ by (Δx, Δy), then the midpoints of the two adjacent sides have x-coordinates and y-coordinates that each differ by half as much: (Δx/2, Δy/2). The length of a segment depends on its coordinate differences via the distance formula: √((Δx)² + (Δy)²). Halving each coordinate difference gives √((Δx/2)² + (Δy/2)²) = (1/2)√((Δx)² + (Δy)²), which is exactly half the length of the third side."
-  explanation: "The factor of 1/2 is not a coincidence or something to memorize — it follows inevitably from the definition of midpoint (which halves each coordinate difference) combined with the distance formula (which is proportional to the coordinate differences). This is also why the medial triangle has exactly 1/4 the area of the original: each dimension is halved, and area scales as the square of linear dimensions, so (1/2)² = 1/4."
+  answer: "The small triangle and the large one share the angle at A. AM is half of AB, and AN is half of AC. So they are similar with the factor 1/2, and MN is half of BC."
+  explanation: "The angles at M and B are equal too, so MN ∥ BC."
 ```
 
 ## Explainer
 
-A **midsegment** of a triangle is the segment connecting the midpoints of two of its sides. Using your prerequisite knowledge of the midpoint formula, you can find these midpoints precisely: if two vertices are at (x₁, y₁) and (x₂, y₂), the midpoint is ((x₁+x₂)/2, (y₁+y₂)/2). The Midsegment Theorem then makes a striking claim about this segment: it is parallel to the triangle's third side and exactly half as long. One segment connecting midpoints produces two results at once — a parallelism and a length relationship.
+How wide is a pond that you cannot cross? Choose a point A on land. Picture the straight ways from A to the two ends of the pond. Walk to the middle of each way. Measure from one middle to the other and double it.
 
-The coordinate proof makes this completely transparent. Place a triangle with vertices at A = (0, 0), B = (2a, 0), and C = (2b, 2c) for any values a, b, c. The midpoints of AB and AC are M₁ = (a, 0) and M₂ = (b, c). The midsegment M₁M₂ has slope (c - 0)/(b - a), and the third side BC has slope (2c - 0)/(2b - 2a) = c/(b - a) — identical slopes, confirming parallelism. The length of the midsegment is √((b-a)² + c²), while BC has length √((2b-2a)² + (2c)²) = 2√((b-a)² + c²) — exactly twice as long. The 1/2 ratio is not a coincidence; it flows directly from the midpoint having halved every coordinate difference.
+That way is a **midsegment**: it joins the middles of two sides of a triangle. Do not mix it up with a **median**, which runs from a corner to the middle of the opposite side.
 
-The **medial triangle** is the figure formed by connecting all three midsegments — one for each pair of sides. It divides the original triangle into four congruent triangles, each similar to the original with ratio 1:2. This is a powerful structure: the medial triangle has exactly one-quarter the area of the original, and each small triangle is a scaled-down copy. This is also connected to what you know about similar triangles via AA similarity — the midsegment creates a small triangle at the top that shares an angle with the original and has a parallel side, giving the AA condition automatically.
+The **Midsegment Theorem** says two things. A midsegment is parallel to the third side. It is also half as long.
 
-This theorem is a stepping stone to **coordinate geometry proofs** (proving quadrilateral properties by placing them on a coordinate plane and using midpoints) and **trapezoid properties** (the midsegment of a trapezoid is parallel to both bases and has length equal to their average). Whenever you need to reason about proportional relationships involving midpoints, the Midsegment Theorem is your anchor — it turns a midpoint condition into a length and parallelism condition, making otherwise difficult problems tractable.
+Here is the proof.
+
+- Take triangle ABC, with M the middle of AB and N the middle of AC.
+- So AM = 1/2 × AB and AN = 1/2 × AC.
+- The triangles AMN and ABC share the angle at A.
+- Two sides are in the same ratio and the angle between them is equal. So the triangles are similar with factor 1/2 (same shape, half the size).
+- So MN = 1/2 × BC.
+- The angles at M and B are equal too.
+- They are corresponding angles at the line AB, so MN ∥ BC.
+
+This works however the triangle lies on the paper. No coordinates are needed.
+
+**Worked example.** A midsegment is 2x long, and the third side is x + 12.
+
+- Twice the midsegment is the third side.
+- So 4x = x + 12.
+- Then 3x = 12.
+- So x = 4.
+- The midsegment is 8, and the third side is 16. Check: 8 is half of 16.
+
+A triangle has three midsegments. Together they cut it into four congruent triangles, so each has a quarter of the area. The inner triangle has half the perimeter of the large one.
+
+Both ends must be middles. If only one end is a middle, or if a line is only parallel to the third side, you cannot be sure of the half.

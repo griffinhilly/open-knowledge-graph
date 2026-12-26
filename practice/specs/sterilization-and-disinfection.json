@@ -1,0 +1,892 @@
+{
+ "topic": "sterilization-and-disinfection",
+ "learner": "self",
+ "understand": {
+  "clean": "cleaning takes away dirt and most germs with it; soap and water",
+  "disinfect": "disinfecting kills many or all of the germs that make people ill, but not bacterial spores; it is done on things, not on people",
+  "sterile": "sterilizing destroys all microbes, spores included; a thing is sterile or it is not",
+  "pasteur": "pasteurized milk has been heated so that the harmful germs die; it is not sterile, so it stays in the fridge",
+  "spore": "some bacteria make spores, a resting form with a tough coat that survives heat and many chemicals",
+  "steam": "steam under pressure at 121 °C for at least 30 minutes for wrapped instruments in one common kind of machine, 132 °C for 4 minutes in another: time and temperature belong together",
+  "need": "what a thing touches decides: inside the body, sterile; mucous membranes, high-level disinfection; whole skin, cleaned or low-level disinfection",
+  "first": "dirt comes off first, for it shields germs",
+  "home": "at home cleaning is mostly enough; disinfecting is for when somebody is ill, by a grown-up, by the label, never mixed",
+  "tens": "heat kills by shares: in each equal span nine of ten die"
+ },
+ "can": {
+  "tens": {
+   "claim": "produce",
+   "does": "reckons with tenths left after equal spans"
+  },
+  "level": {
+   "claim": "recognize",
+   "does": "tells cleaned, disinfected and sterile apart"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "chooses the level for a thing and gives the reason"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about germs and cleanliness"
+  }
+ },
+ "errors": {
+  "subtracts-the-same-number": {
+   "looks": "takes away the same number each time",
+   "suggests": "it is a share that dies, not a number",
+   "next": "what is a tenth of what is left?"
+  },
+  "one-span-too-few": {
+   "looks": "stops one span too early",
+   "suggests": "count the spans again",
+   "next": "write the number under each span"
+  },
+  "one-span-too-many": {
+   "looks": "goes one span too far",
+   "suggests": "count the spans again",
+   "next": "write the number under each span"
+  },
+  "gives-the-minutes": {
+   "looks": "gives the minutes as the number of tens",
+   "suggests": "how long is one span?",
+   "next": "divide the time by the span"
+  },
+  "calls-it-none": {
+   "looks": "says none are left",
+   "suggests": "a tenth of a tenth is small, but not nothing",
+   "next": "what do you get for less than 1?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “cleaned”, wrongly",
+   "suggests": "here something was done to kill germs, not only to carry them off",
+   "next": "was it washed, or was it treated to kill?"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “disinfected”, wrongly",
+   "suggests": "either it was only washed, or even the spores are dead",
+   "next": "could a spore still be alive?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “sterile”, wrongly",
+   "suggests": "something may still be alive on it, so the word is too strong",
+   "next": "was it treated so that even spores die, and is it still sealed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "nine-of-ten",
+   "can": "tens",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1,000,000 spores. In each minute nine of ten die. After 1 minute:",
+      "a": "100,000",
+      "no": {
+       "900,000": "subtracts-the-same-number",
+       "10,000": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1,000,000 spores. In each minute nine of ten die. After 3 minutes:",
+      "a": "1,000",
+      "no": {
+       "100": "one-span-too-many",
+       "10,000": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1,000,000 spores. In each minute nine of ten die. After 6 minutes:",
+      "a": "1",
+      "no": {
+       "10": "one-span-too-few",
+       "100": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "50,000 germs. In each minute nine of ten die. After 2 minutes:",
+      "a": "500",
+      "no": {
+       "5,000": "one-span-too-few",
+       "40,000": "subtracts-the-same-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2,000 germs. In every 5 seconds nine of ten die. After 10 seconds:",
+      "a": "20",
+      "no": {
+       "200": "one-span-too-few",
+       "2": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "80,000 germs. In every 2 minutes nine of ten die. After 8 minutes:",
+      "a": "8",
+      "no": {
+       "80": "one-span-too-few",
+       "0": "calls-it-none"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "300,000 spores. In every 1.5 minutes nine of ten die. After 6 minutes:",
+      "a": "30",
+      "no": {
+       "300": "one-span-too-few",
+       "3": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1,000 spores. In each minute nine of ten die.",
+      "a": "3",
+      "no": {
+       "4": "one-span-too-many",
+       "10": "gives-the-minutes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "100,000 spores. In every 2 minutes nine of ten die.",
+      "a": "10",
+      "no": {
+       "5": "gives-the-minutes",
+       "8": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "10,000 spores. In every 1.5 minutes nine of ten die.",
+      "a": "6",
+      "no": {
+       "4": "gives-the-minutes",
+       "7.5": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A machine runs 12 minutes. One span is 1.5 minutes.",
+      "a": "8",
+      "no": {
+       "12": "gives-the-minutes",
+       "18": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A machine runs 9 minutes. One span is 3 minutes.",
+      "a": "3",
+      "no": {
+       "9": "gives-the-minutes",
+       "27": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "From 1,000,000 down to 100.",
+      "a": "4",
+      "no": {
+       "3": "one-span-too-few",
+       "10,000": "gives-the-minutes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "From 40,000 down to 4.",
+      "a": "4",
+      "no": {
+       "5": "one-span-too-many",
+       "10": "gives-the-minutes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A: 1,000 spores. B: 1,000,000 spores. Same heat, same time.",
+      "a": "B",
+      "no": {
+       "A": "subtracts-the-same-number",
+       "both have none": "calls-it-none"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Dirty tool: 1,000,000 germs. Washed first: 1,000. Then three spans of heat each.",
+      "a": "1",
+      "no": {
+       "1,000": "one-span-too-few",
+       "100": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Dirty tool: 1,000,000 germs, not washed. Three spans of heat.",
+      "a": "1,000",
+      "no": {
+       "10": "one-span-too-many",
+       "0": "calls-it-none"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "100 cans, in each 1 spore. One more span of heat follows.",
+      "a": "10",
+      "no": {
+       "0": "calls-it-none",
+       "99": "subtracts-the-same-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "100 cans, in each 1 spore. Two more spans follow.",
+      "a": "1",
+      "no": {
+       "10": "one-span-too-few",
+       "0": "calls-it-none"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A span at 111 °C is 10 minutes, at 121 °C 1 minute.",
+      "a": "10 times",
+      "no": {
+       "100 times": "one-span-too-many",
+       "1.1 times": "gives-the-minutes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "At 121 °C a span is 1 minute. Ten degrees less makes it ten times as long.",
+      "a": "100 minutes",
+      "no": {
+       "20 minutes": "subtracts-the-same-number",
+       "10 minutes": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Label: “kills 99.9 %.” There were 1,000,000.",
+      "a": "1,000",
+      "no": {
+       "0": "calls-it-none",
+       "100": "one-span-too-many"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Label: “kills 99 %.” There were 50,000.",
+      "a": "500",
+      "no": {
+       "50": "one-span-too-many",
+       "5,000": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Label: “kills 99.9 %.”",
+      "a": "1 in 1,000",
+      "no": {
+       "1 in 100": "one-span-too-few",
+       "none at all": "calls-it-none"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Product A kills 99 %, product B 99.99 %.",
+      "a": "100",
+      "no": {
+       "1.01": "subtracts-the-same-number",
+       "10": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Milk: 100,000 harmful germs in a tank. Five spans of heat.",
+      "a": "1",
+      "no": {
+       "0": "calls-it-none",
+       "10": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Label: “keep the surface wet for 4 minutes.” It was wiped dry after 1.",
+      "a": "the label's promise does not hold",
+      "no": {
+       "a quarter is enough": "gives-the-minutes",
+       "it works anyway": "calls-it-none"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Wrapped tools: at least 30 minutes at 121 °C. The clock started at 100 °C.",
+      "a": "when 121 °C is reached",
+      "no": {
+       "when the door is shut": "gives-the-minutes",
+       "at 100 °C": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "After 4 spans 7 spores are left.",
+      "a": "70,000",
+      "no": {
+       "28": "subtracts-the-same-number",
+       "7,000": "one-span-too-few"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "After 2 spans 30 germs are left.",
+      "a": "3,000",
+      "no": {
+       "300": "one-span-too-few",
+       "60": "subtracts-the-same-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-level-is-it",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "c": "cleaned",
+     "d": "disinfected",
+     "s": "sterile"
+    },
+    "items": [
+     {
+      "t": "Hands after 20 seconds with soap and running water.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A plate, washed with a product that lifts fat, dried in the rack.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An apple rubbed under running water.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The kitchen table after soapy water and a cloth.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A shirt from a cool, short wash.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A clinic floor, swept and mopped with water.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The scissors from the drawer, wiped with a wet cloth.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A surgeon's tool after the brush and the rinse, before the machine.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A lunch box rinsed and wiped.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A toy car after a bath with dish soap.",
+      "g": "c",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A door handle in a clinic, kept wet with the product for the time on the label.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The bathroom of a sick family, treated by a grown-up according to the label.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A tube for looking into the stomach, after a strong bath in the clinic.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A blood pressure cuff wiped with a hospital product between two patients.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "City water with a little chlorine.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A swimming pool with the right amount of chlorine.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A gym mat, washed and then treated with a product with a government number.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A clinic floor after the evening round with the approved product.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A thermometer for the mouth, treated in the clinic after washing.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A counter where the label's 4 minutes were kept, and the label says “not for spores.”",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A needle in its unopened package.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A bandage for deep wounds, in its unbroken wrapper.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Wrapped tools after 30 minutes in steam at 121 °C, still wrapped.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A new hip joint in its sealed box.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A scalpel blade in its unopened foil.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A drip bag of salt water, seal unbroken.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Plastic syringes treated with radiation in the closed bag.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A lab bottle straight out of the pressure steamer, lid shut.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Thread for stitches, fresh from its double wrapper.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Heart valve, double sealed, date not passed.",
+      "g": "s",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-level-and-why",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a scalpel; a crutch; a doorknob at home",
+      "a": "scalpel sterile, it cuts into the body; crutch cleaned and low-level disinfected; doorknob cleaned"
+     },
+     {
+      "t": "a stitch needle; a bedpan rail; a family's dinner table",
+      "a": "needle sterile; rail low-level disinfected; table washed with soap and water"
+     },
+     {
+      "t": "a tube for looking into the gut; a blood pressure cuff; school desks",
+      "a": "tube high-level disinfected; cuff low-level; desks cleaned"
+     },
+     {
+      "t": "an artificial knee; a stethoscope; a toy box",
+      "a": "knee sterile; stethoscope low-level; toys washed"
+     },
+     {
+      "t": "a drip needle; a mask for breathing; a bathroom while somebody has stomach flu",
+      "a": "needle sterile; mask high-level disinfected; bathroom washed, then disinfected by a grown-up"
+     },
+     {
+      "t": "dental drill tips; a waiting-room chair; a cutting board after raw chicken",
+      "a": "tips sterile; chair cleaned; a grown-up washes the board hot with soap and decides about more"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "paper only; you plan for a small clinic and a home: {t}",
+   "ask": "what does each thing touch: whole skin, the mouth or gut, or the inside of the body? | choose for each: clean, disinfect or sterilize, and write “because” | which step comes first for all of them? | compare: {a} | where would you do too much, and what would it cost?",
+   "watch": [
+    {
+     "see": "you want everything sterile",
+     "means": "nobody can keep a floor or a hand sterile, and it is not needed",
+     "next": "ask what the thing touches"
+    },
+    {
+     "see": "you leave out washing",
+     "means": "dirt shields germs and uses up the product",
+     "next": "write it as step one"
+    },
+    {
+     "see": "you call a wiped table sterile",
+     "means": "the word means: no living microbe at all",
+     "next": "say cleaned or disinfected"
+    }
+   ],
+   "safety": "paper only: do not handle disinfectants or bleach, do not mix any products, and do not grow germs from things around you, not even to look"
+  },
+  {
+   "id": "mend-the-germ-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Kills 99.9 % of germs, so your kitchen is sterile.",
+      "e": "one of a thousand is left, and spores may be; sterile means none"
+     },
+     {
+      "x": "Heating always makes food sterile.",
+      "e": "pasteurized milk has lost its harmful germs but still turns sour"
+     },
+     {
+      "x": "Two products together work better than one.",
+      "e": "mixed products can give poisonous gas; one product, by its label, used by a grown-up"
+     },
+     {
+      "x": "Spray and wipe at once.",
+      "e": "the label gives a time during which the surface must stay wet"
+     },
+     {
+      "x": "Clean enough to see, clean enough to operate.",
+      "e": "the eye sees dirt, not spores"
+     },
+     {
+      "x": "Home-canned beans are safe once the jar has boiled.",
+      "e": "spores of the germ of botulism live through boiling; beans need a pressure canner and a tested recipe, a job for grown-ups"
+     },
+     {
+      "x": "All germs are bad and must go.",
+      "e": "most do no harm, and your gut needs many of them; it is about the few that make people ill"
+     },
+     {
+      "x": "This knife is rather sterile.",
+      "e": "sterile or not: there is no “rather”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an advertisement or a friend says: “{x}”",
+   "ask": "which of the three words fits: cleaned, disinfected or sterile? | what does the claim leave out? | compare: {e} | write an honest version of it | who would be harmed by the first version?",
+   "watch": [
+    {
+     "see": "you say 99.9 % is as good as all",
+     "means": "of a million a thousand are left",
+     "next": "reckon it once with a big number"
+    },
+    {
+     "see": "you want to test it at home",
+     "means": "growing germs can grow the wrong ones",
+     "next": "leave it to labs and reckon on paper"
+    }
+   ],
+   "safety": "paper only; cleaners and disinfectants belong to grown-ups, one at a time, as the label says; never mix them"
+  }
+ ],
+ "lines": {
+  "num.i1": "how many spores are left?",
+  "num.i1.why": "a tenth of a million",
+  "num.i2": "how many spores are left?",
+  "num.i2.why": "three times a tenth",
+  "num.i3": "how many spores are left?",
+  "num.i3.why": "six zeros fall away",
+  "num.i4": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i4.why": "5,000, then 500",
+  "num.i5": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i5.why": "two spans: 200, then 20",
+  "num.i6": "How many germs are left? Tap one. Then tap the check mark.",
+  "num.i6.why": "four spans",
+  "num.i7": "how many spores are left?",
+  "num.i7.why": "four spans",
+  "num.i8": "after how many minutes is about 1 left?",
+  "num.i8.why": "100, 10, 1",
+  "num.i9": "after how many minutes is about 1 left?",
+  "num.i9.why": "five spans of 2 minutes",
+  "num.i10": "after how many minutes is about 1 left?",
+  "num.i10.why": "four spans of 1.5",
+  "num.i11": "how many times does it cut to a tenth?",
+  "num.i11.why": "12 ÷ 1.5",
+  "num.i12": "how many times does it cut to a tenth?",
+  "num.i12.why": "9 ÷ 3",
+  "num.i13": "how many times cut to a tenth?",
+  "num.i13.why": "four zeros fewer",
+  "num.i14": "how many times cut to a tenth?",
+  "num.i14.why": "4,000, 400, 40, 4",
+  "num.i15": "which one has more left?",
+  "num.i15.why": "the share is equal, the start is not",
+  "num.i16": "how many are left on the washed one?",
+  "num.i16.why": "that is why washing comes first",
+  "num.i17": "how many are left?",
+  "num.i17.why": "three zeros fewer",
+  "num.i18": "in how many cans is still a spore, on average?",
+  "num.i18.why": "nine of ten die, whichever can they sit in",
+  "num.i19": "in how many cans is still a spore, on average?",
+  "num.i19.why": "10, then 1",
+  "num.i20": "how much faster at the higher heat?",
+  "num.i20.why": "10 ÷ 1",
+  "num.i21": "how long is a span at 101 °C?",
+  "num.i21.why": "two steps of ten degrees: 10 × 10",
+  "num.i22": "how many are left?",
+  "num.i22.why": "one of a thousand",
+  "num.i23": "how many are left?",
+  "num.i23.why": "one of a hundred",
+  "num.i24": "which share is left?",
+  "num.i24.why": "0.1 % is one thousandth",
+  "num.i25": "how many times as many does A leave?",
+  "num.i25.why": "1 % against 0.01 %",
+  "num.i26": "how many are left, on average?",
+  "num.i26.why": "five zeros fall away",
+  "num.i27": "what follows?",
+  "num.i27.why": "the time belongs to the result",
+  "num.i28": "when does the time begin to count?",
+  "num.i28.why": "time and temperature belong together",
+  "num.i29": "how many were there?",
+  "num.i29.why": "four zeros more",
+  "num.i30": "how many were there?",
+  "num.i30.why": "two zeros more",
+  "tell": "what is true of this thing now?",
+  "tell.c": "dirt is gone, and most germs with it, but nothing was meant to kill them all",
+  "tell.d": "most harmful germs are dead, but spores may live",
+  "tell.s": "no living microbe is left, spores included",
+  "tell.r1": "germs are carried off, not all killed",
+  "tell.r2": "washed only",
+  "tell.r3": "dirt and some germs are gone",
+  "tell.r4": "enough for most days",
+  "tell.r5": "dirt is out, germs partly",
+  "tell.r6": "no germ killer was used",
+  "tell.r7": "they look good, no more",
+  "tell.r8": "the first step, never left out",
+  "tell.r9": "food for germs is gone",
+  "tell.r10": "carried off with the dirt",
+  "tell.r11": "many germs are dead, spores may live",
+  "tell.r12": "first washed, then treated",
+  "tell.r13": "high-level: nearly all but some spores",
+  "tell.r14": "it only touches skin",
+  "tell.r15": "harmful germs are dead, not every microbe",
+  "tell.r16": "kept low, never empty of life",
+  "tell.r17": "the label says which germs",
+  "tell.r18": "no floor stays free of germs",
+  "tell.r19": "it touches mucous membrane",
+  "tell.r20": "the label tells the limit",
+  "tell.r21": "treated and sealed",
+  "tell.r22": "sealed after the treatment",
+  "tell.r23": "even spores are dead",
+  "tell.r24": "it stays inside the body",
+  "tell.r25": "It was treated and sealed so that no living microbe is left.",
+  "tell.r26": "it goes straight into the blood",
+  "tell.r27": "cold, but it reaches spores too",
+  "tell.r28": "until somebody opens it",
+  "tell.r29": "it stays in the wound",
+  "tell.r30": "nothing alive may be on it"
+ },
+ "jobs": {
+  "number": "nine-of-ten",
+  "new place": "which-level-is-it",
+  "find the error": "mend-the-germ-claim"
+ },
+ "left_out": {
+  "how bacteria grow": "bacterial-growth",
+  "growing germs": "never at home, not on this page either",
+  "disinfectants by name": "grown-ups read the label"
+ },
+ "sources": [
+  "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html",
+  "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+  "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
+  "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+  "https://www.epa.gov/coronavirus/whats-difference-between-products-disinfect-sanitize-and-clean-surfaces",
+  "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/dangers-raw-milk-unpasteurized-milk-can-pose-serious-health-risk",
+  "https://www.law.cornell.edu/cfr/text/21/1240.61"
+ ]
+}

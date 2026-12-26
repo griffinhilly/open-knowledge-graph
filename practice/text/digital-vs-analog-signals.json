@@ -1,0 +1,221 @@
+{
+ "title": "Digital and analog signals",
+ "intro": "You are learning how a message travels as a smooth value or as fixed steps. You find what each one loses.",
+ "errors": {
+  "digital-is-perfect": {
+   "means": "You may take digital to mean exact.",
+   "next": "Ask what lies between two steps, and between two samples."
+  },
+  "analog-is-old": {
+   "means": "You may take analog to be worse or out of date.",
+   "next": "Light, sound and warmth change smoothly. Ask what a microphone gives."
+  },
+  "counts-bits-as-steps": {
+   "means": "You may have taken bits for steps, or counted the doubling wrongly.",
+   "next": "Each bit doubles the steps: 2, 4, 8, 16."
+  },
+  "noise-ruins-all": {
+   "means": "You may think that a little noise spoils a digital message.",
+   "next": "Ask if the signal is still past the line for high."
+  },
+  "noise-does-nothing": {
+   "means": "You may think that noise can never harm this message.",
+   "next": "Ask how large the noise is."
+  },
+  "goes-by-the-look": {
+   "means": "You may be judging by a screen or a dial.",
+   "next": "Ask if the value could stand anywhere in between."
+  },
+  "tell-as-analog": {
+   "means": "A thing that moves can look smooth even when it has steps.",
+   "next": "Ask if there are values in between."
+  },
+  "tell-as-digital": {
+   "means": "A thing with marks or a number can look like steps.",
+   "next": "Ask if you could count all its possible values."
+  },
+  "tell-as-converter": {
+   "means": "A machine or a chip can look like it changes a signal.",
+   "next": "Ask if there is a smooth side and a number side."
+  }
+ },
+ "tasks": {
+  "bits-steps-samples": {
+   "title": "Bits, steps and samples",
+   "about": "This checks that you can work with steps and samples, and say what noise does."
+  },
+  "smooth-steps-or-between": {
+   "title": "Smooth or steps?",
+   "about": "This checks that you can tell analog, digital and converters apart."
+  },
+  "copy-of-a-copy": {
+   "title": "A copy of a copy",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a line {l} mm long on a slip: the analog message.\nWrite this code on another slip: {c}. That is the digital message.",
+   "say": "1. Copy the line by eye onto a new slip, with no ruler.\n2. Turn the old slip over and copy the copy.\n3. Go on until you have {n} copies.\n4. Do the same with the code, in quick, ugly writing.\n5. Measure the last line. Compare the last code with the first.\n6. Compare:\n{a}.\n7. Explain why the code did so well or badly.",
+   "watch": [
+    {
+     "see": "If your line hardly changed:",
+     "means": "Errors can cancel out by luck.",
+     "next": "Make ten more copies, or compare each one with the first."
+    },
+    {
+     "see": "If a sign of the code flipped:",
+     "means": "It was too unclear to be read.",
+     "next": "Add a check: count the ones and write that number too."
+    },
+    {
+     "see": "If you measure while you copy:",
+     "means": "The ruler then does the work, in steps.",
+     "next": "Copy by eye only."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "0 0 1 0 1 1 1 0, written so small and fast that you can hardly read it": "0 0 1 0 1 1 1 0, written so small and fast that you can hardly read it",
+    "the line has drifted by some millimeters; the code is most likely the same": "The line may have drifted by some millimeters. The code is most likely the same",
+    "errors in the line can go up and down, but nobody can take them out again": "Errors in the line can go up and down, but nobody can take them out again",
+    "longer lines drift more": "Longer lines drift more",
+    "letters are digital, too: one of a certain set": "Letters are digital too: each is one of a fixed set",
+    "now a sign may flip: digital has a limit, too": "Now a sign may flip: digital has a limit too"
+   }
+  },
+  "steps-and-moments": {
+   "title": "Steps and moments",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "Draw a smooth line for this: {s}.\nTime runs to the right for 24 squares. The value goes up for 16 squares.",
+   "say": "1. Take a sample at every {k}th square and round it to a whole square.\n2. Write the numbers in a row.\n3. Hide the smooth line and draw it again from the numbers.\n4. What got lost?\n5. Compare:\n{a}.\n6. Choose better numbers for this job: how many steps, how often, and why not more?",
+   "watch": [
+    {
+     "see": "If you want samples everywhere:",
+     "means": "Each one costs memory and time.",
+     "next": "Ask how fast the thing changes."
+    },
+    {
+     "see": "If you blame the rounding for a missed peak:",
+     "means": "Rounding is one limit and time is the other.",
+     "next": "Ask which of the two it was here."
+    },
+    {
+     "see": "If your new line joins the dots in a zigzag:",
+     "means": "Nobody knows what lay between.",
+     "next": "Mark those parts with dots."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the warmth of a day, with a short cold shower at noon": "the warmth of a day, with a short cold shower at noon",
+    "the slow rise is there, the shower may be gone": "The slow rise is there, but the shower may be gone",
+    "it looks like a slower swing, or like none at all: far too few samples": "It looks like a slower swing, or like none at all: far too few samples",
+    "even few samples are enough: nothing happens in between": "Even a few samples are enough: nothing happens in between",
+    "most peaks are missed: samples must be closer than a peak is wide": "Most peaks are missed: samples must be closer than a peak is wide",
+    "all the numbers are 7 or 8: here finer steps help, not more samples": "All the numbers are 7 or 8: here finer steps help, not more samples"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i1.why": "3 bits give 2 × 2 × 2 = 8 steps.",
+  "num.i2": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i2.why": "Double five times: 2, 4, 8, 16, 32.",
+  "num.i3": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i3.why": "Doubling eight times gives 256 steps.",
+  "num.i4": "How many times as many steps does it have? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each bit doubles the steps, so 2 more bits give 2 × 2 = 4.",
+  "num.i5": "How many bits is that at least? Tap one. Then tap the check mark.",
+  "num.i5.why": "6 bits give 64 steps, but 7 bits give 128.",
+  "num.i6": "How large is one step, about? Tap one. Then tap the check mark.",
+  "num.i6.why": "5 ÷ 256 is about 0.02 V.",
+  "num.i7": "How large is one step? Tap one. Then tap the check mark.",
+  "num.i7.why": "6 bits give 64 steps, and 64 ÷ 64 = 1 °C.",
+  "num.i8": "The room warms up by 0.3 °C. What does the number show? Tap one. Then tap the check mark.",
+  "num.i8.why": "A change smaller than one step may not show.",
+  "num.i9": "How many are that in 10 seconds, for one channel? Tap one. Then tap the check mark.",
+  "num.i9.why": "44,100 × 10 = 441,000 samples.",
+  "num.i10": "How many samples are that in 2 hours? Tap one. Then tap the check mark.",
+  "num.i10.why": "2 hours are 120 minutes, and 120 ÷ 5 = 24.",
+  "num.i11": "A door opens for 1 minute and lets cold air in. What will the log show? Tap one. Then tap the check mark.",
+  "num.i11.why": "A short event can fall between two samples.",
+  "num.i12": "How is it read? Tap one. Then tap the check mark.",
+  "num.i12.why": "4.3 V is far above 2 V, so it is still high.",
+  "num.i13": "A pulse of 5 V arrives with 0.6 V. How is it read? Tap one. Then tap the check mark.",
+  "num.i13.why": "0.6 V is below 0.8 V, so digital has its limit too.",
+  "num.i14": "What does the other side read? Tap one. Then tap the check mark.",
+  "num.i14.why": "3.05 V stands for 30.5 °C, since noise changes the message.",
+  "num.i15": "What happens to it? Tap one. Then tap the check mark.",
+  "num.i15.why": "In a drawing, small errors in size and place add up.",
+  "num.i16": "What happens to it? Tap one. Then tap the check mark.",
+  "num.i16.why": "An A in ugly writing is still an A.",
+  "num.i17": "What does this do to the noise? Tap one. Then tap the check mark.",
+  "num.i17.why": "Each station starts again with clean highs and lows.",
+  "num.i18": "Think of noise. Tap one. Then tap the check mark.",
+  "num.i18.why": "Any value could be right, so noise cannot be told apart.",
+  "num.i19": "What makes it analog? Tap one. Then tap the check mark.",
+  "num.i19.why": "Between two marks there is always another place.",
+  "num.i20": "Is the signal behind it analog? Tap one. Then tap the check mark.",
+  "num.i20.why": "What counts is the signal, not the look.",
+  "num.i21": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i21.why": "The voltage follows the air smoothly.",
+  "num.i22": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i22.why": "A switch has two states and nothing between.",
+  "num.i23": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i23.why": "The lamp can stand at any brightness.",
+  "num.i24": "What is right? Tap one. Then tap the check mark.",
+  "num.i24.why": "Between two steps and two samples, something is left out.",
+  "num.i25": "What is right? Tap one. Then tap the check mark.",
+  "num.i25.why": "Below the noise, nobody can read the finest detail.",
+  "num.i26": "Would 1,000,000 steps look better on paper? Tap one. Then tap the check mark.",
+  "num.i26.why": "A job needs enough steps, not as many as possible.",
+  "num.i27": "How many bytes does it need for an hour? Tap one. Then tap the check mark.",
+  "num.i27.why": "An hour has 3,600 seconds, and 3,600 × 2 = 7,200 bytes.",
+  "num.i28": "Which plan fits? Tap one. Then tap the check mark.",
+  "num.i28.why": "Samples must be fast enough for the change, and no faster.",
+  "num.i29": "What is the trouble? Tap one. Then tap the check mark.",
+  "num.i29.why": "It needs more than two samples for each wave.",
+  "num.i30": "Follow the signal. Tap one. Then tap the check mark.",
+  "num.i30.why": "Warmth changes something smoothly at the sensor, before it becomes a number.",
+  "sig": "What is this? Tap one. Then tap the check mark.",
+  "sig.a": "it can take any value in its range",
+  "sig.d": "it has only certain steps",
+  "sig.c": "one side is smooth, the other side is steps or numbers",
+  "sig.r1": "The water can stand at any height.",
+  "sig.r2": "The shape of the groove follows the sound smoothly.",
+  "sig.r3": "The needle can stop anywhere between two marks.",
+  "sig.r4": "The voltage follows the sound smoothly.",
+  "sig.r5": "The liquid can stand at any height.",
+  "sig.r6": "The tap can be turned to any angle.",
+  "sig.r7": "The shadow creeps on without steps.",
+  "sig.r8": "The pull grows smoothly.",
+  "sig.r9": "The knob can stop at any place in between.",
+  "sig.r10": "The sky fades without steps.",
+  "sig.r11": "Each switch has only two states.",
+  "sig.r12": "Each letter is one of a fixed set.",
+  "sig.r13": "The count jumps in whole steps, with no 2.5.",
+  "sig.r14": "There are only a few fixed signs.",
+  "sig.r15": "Each dot is one of two kinds.",
+  "sig.r16": "A die has only six states.",
+  "sig.r17": "Each key is pressed or not.",
+  "sig.r18": "The file holds numbers with a fixed set of digits.",
+  "sig.r19": "The light has only three states.",
+  "sig.r20": "Each place is a hole or no hole.",
+  "sig.r21": "A smooth voltage goes in and numbers come out.",
+  "sig.r22": "A smooth needle goes in and a number comes out.",
+  "sig.r23": "Numbers go in and a smooth voltage comes out.",
+  "sig.r24": "A smooth picture goes in and numbers come out.",
+  "sig.r25": "A smooth push goes in and a number comes out.",
+  "sig.r26": "Smooth light goes in and numbers come out.",
+  "sig.r27": "Smooth shaking goes in and a count comes out.",
+  "sig.r28": "A smooth angle goes in and one of 256 numbers comes out.",
+  "sig.r29": "A smooth water level goes in and a count comes out.",
+  "sig.r30": "Numbers go in and a smooth push comes out."
+ },
+ "words": {
+  "Small errors add up": "Small errors pile up",
+  "It can stay exactly the same": "It can stay the same",
+  "It is left behind at each station": "Each station drops it",
+  "It is as good as its bits and samples": "Its bits and samples limit it",
+  "Noise hides the finest detail": "Noise hides fine detail",
+  "Most of the waves fall between samples": "Waves slip between samples",
+  "The hand can stand anywhere": "Its hand can be anywhere"
+ }
+}

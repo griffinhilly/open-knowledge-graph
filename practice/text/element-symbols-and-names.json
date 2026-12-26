@@ -1,0 +1,221 @@
+{
+ "title": "Element symbols and names",
+ "intro": "You are learning to read and write the symbols of the elements. You also learn why the size of each letter matters.",
+ "errors": {
+  "splits-the-symbol": {
+   "means": "You may have counted a small letter as an element of its own.",
+   "next": "Count the capitals, since a small letter belongs to the capital before it."
+  },
+  "joins-two": {
+   "means": "You may have read two capitals as one element.",
+   "next": "Look where the next capital begins, because each one starts a new element."
+  },
+  "counts-atoms": {
+   "means": "You may have given the number of atoms.",
+   "next": "Ask which symbols are different, since the question is about kinds of elements."
+  },
+  "english-guess": {
+   "means": "You may have guessed from the English name.",
+   "next": "Think of the old name of the element."
+  },
+  "takes-a-neighbor": {
+   "means": "You may have taken a symbol that looks alike.",
+   "next": "Ask which other letter of the name belongs in the symbol."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may have taken a symbol or a name that starts alike.",
+   "next": "Think of the older name behind it, as with sodium, Na, and sulfur, S."
+  }
+ },
+ "tasks": {
+  "read-the-line": {
+   "title": "Read the line",
+   "about": "This checks that you can read symbols and count the elements in them."
+  },
+  "name-and-symbol": {
+   "title": "Name and symbol",
+   "about": "This checks that you can match element names and symbols both ways."
+  },
+  "write-a-spec-line": {
+   "title": "Spell with symbols",
+   "materials": "paper, a pencil and a periodic table to look at",
+   "setup": "Spell these words with element symbols:\n{w}",
+   "say": "1. Find symbols that spell each word, with capitals and small letters exactly right.\n2. Write the element names under them.\n3. Compare: {r}.\n4. Find your own word that needs at least three symbols.\n5. Find a word that cannot be spelled, and say why.",
+   "watch": [
+    {
+     "see": "If you write a symbol with two capitals:",
+     "means": "Then it names two elements.",
+     "next": "Make the second letter small."
+    },
+    {
+     "see": "When you say at once that it cannot be done:",
+     "means": "Another cut of the word may work.",
+     "next": "Try one letter first, then two."
+    },
+    {
+     "see": "If you find two ways:",
+     "means": "That can happen.",
+     "next": "Write both, since the capitals show which one you mean."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Bacon, Snow": "“Bacon” and “Snow”",
+    "Ba C O N, Ba Co N or B Ac O N; Sn O W, S No W or S N O W": "Ba C O N, Ba Co N or B Ac O N, then Sn O W, S No W or S N O W",
+    "Cocoa, Phone": "“Cocoa” and “Phone”",
+    "every cut leaves the last A over, so cocoa cannot be spelled; P H O Ne or P Ho Ne works": "every cut leaves the last A over, so “Cocoa” cannot be spelled. P H O Ne or P Ho Ne works",
+    "Nose, Chin": "“Nose” and “Chin”",
+    "No Se or N O Se; C H In or C H I N": "No Se or N O Se, then C H In or C H I N",
+    "Lion, Swan": "“Lion” and “Swan”",
+    "Li O N; S W and then A fails, so swan cannot be spelled": "Li O N works, but S W is followed by an A that fails, so “Swan” cannot be spelled",
+    "Brain, Bones": "“Brain” and “Bones”",
+    "B Ra In or B Ra I N; B O Ne S or B O N Es": "B Ra In or B Ra I N, then B O Ne S or B O N Es",
+    "Pirate, Crab": "“Pirate” and “Crab”",
+    "P Ir At leaves an E over, but P I Ra Te works; Cr and then A fails, but C Ra B works": "P Ir At leaves an E over, but P I Ra Te works. Cr is followed by an A that fails, but C Ra B works"
+   }
+  },
+  "mend-the-label": {
+   "title": "Mend the label",
+   "materials": "paper, a pencil and a periodic table to look at",
+   "setup": "Somebody wrote:\n“{x}”",
+   "say": "1. Read the line letter by letter. What does it really say?\n2. What was probably meant?\n3. Compare: {e}.\n4. Write it correctly.\n5. Add one sentence on why the size of the letters matters.",
+   "watch": [
+    {
+     "see": "If you say that everybody knows what is meant:",
+     "means": "With CO and Co the reader cannot know.",
+     "next": "Name both meanings."
+    },
+    {
+     "see": "When you correct it but cannot say why:",
+     "means": "The rule is short: one capital for each element.",
+     "next": "Count the capitals before and after."
+    }
+   ],
+   "safety": "Use paper only. CO, carbon monoxide, is a poisonous gas, and nothing here is made or tried.",
+   "values": {
+    "CO is carbon and oxygen, a poisonous gas; the metal cobalt is Co": "CO is carbon and oxygen, a poisonous gas, while the metal cobalt is Co",
+    "NACL would be N, A, C, L, and there is no A or L; it is NaCl": "NACL would be N, A, C and L, and there is no element A or L. Table salt is NaCl",
+    "Ag is silver; gold is Au": "Ag is silver, and gold is Au",
+    "P is phosphorus; potassium is K": "P is phosphorus, and potassium is K",
+    "kitchen foil is aluminum today; tin is Sn": "kitchen foil is aluminum today, and tin is Sn",
+    "not all: Na, K, Fe, Cu, Ag, Sn, Sb, W, Au, Hg and Pb come from other names": "not all of them: Na, K, Fe, Cu, Ag, Sn, Sb, W, Au, Hg and Pb come from other names"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many elements are named here? Tap one. Then tap the check mark.",
+  "num.i1.why": "There are two capitals, so CO is carbon and oxygen.",
+  "num.i2": "How many elements are named here? Tap one. Then tap the check mark.",
+  "num.i2.why": "There is one capital with a small letter, so Co is cobalt alone.",
+  "num.i3": "How many elements are named here? Tap one. Then tap the check mark.",
+  "num.i3.why": "Na is sodium and Cl is chlorine.",
+  "num.i4": "How many different elements is it made of? Tap one. Then tap the check mark.",
+  "num.i4.why": "The elements are carbon, hydrogen and oxygen.",
+  "num.i5": "How many different elements is it made of? Tap one. Then tap the check mark.",
+  "num.i5.why": "The elements are sodium, hydrogen, carbon and oxygen.",
+  "num.i6": "What is the difference? Tap one. Then tap the check mark.",
+  "num.i6.why": "HF is hydrogen with fluorine, while Hf is hafnium.",
+  "num.i7": "Which one is tin? Tap one. Then tap the check mark.",
+  "num.i7.why": "Sn is tin, while SN would be sulfur and nitrogen.",
+  "num.i8": "How should copper be written? Tap one. Then tap the check mark.",
+  "num.i8.why": "The first letter is a capital and the second is small.",
+  "num.i9": "How is it written correctly? Tap one. Then tap the check mark.",
+  "num.i9.why": "Mg is magnesium, while Mn is manganese.",
+  "num.i10": "What is right? Tap one. Then tap the check mark.",
+  "num.i10.why": "Au comes from “aurum”, while Ag is silver.",
+  "num.i11": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i11.why": "Ag comes from “argentum”, while Si is silicon.",
+  "num.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i12.why": "K comes from “kalium”, while P is phosphorus.",
+  "num.i13": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i13.why": "Tin is Sn, while Ti is titanium.",
+  "num.i14": "What is it made of? Tap one. Then tap the check mark.",
+  "num.i14.why": "Pb comes from “plumbum”, and the word “plumber” comes from it too.",
+  "num.i15": "What is in it? Tap one. Then tap the check mark.",
+  "num.i15.why": "Hg comes from “hydrargyrum”, which means water-silver.",
+  "num.i16": "Which metal is it? Tap one. Then tap the check mark.",
+  "num.i16.why": "W stands for “wolfram”, the name of tungsten in many languages.",
+  "num.i17": "Which element is meant? Tap one. Then tap the check mark.",
+  "num.i17.why": "Fe comes from “ferrum”, the old name of iron.",
+  "num.i18": "Which two are they? Tap one. Then tap the check mark.",
+  "num.i18.why": "Na comes from “natrium”, and Ca is calcium.",
+  "num.i19": "Which three are meant? Tap one. Then tap the check mark.",
+  "num.i19.why": "N is nitrogen, P is phosphorus and K is potassium.",
+  "num.i20": "Which symbol do chemists use there? Tap one. Then tap the check mark.",
+  "num.i20.why": "Symbols are the same all over the world.",
+  "num.i21": "What differs? Tap one. Then tap the check mark.",
+  "num.i21.why": "The small number belongs to the symbol just before it.",
+  "num.i22": "How many elements does this spell? Tap one. Then tap the check mark.",
+  "num.i22.why": "The symbols are barium, carbon, oxygen and nitrogen.",
+  "num.i23": "Which elements does it spell? Tap one. Then tap the check mark.",
+  "num.i23.why": "Sn is tin, O is oxygen and W is tungsten.",
+  "num.i24": "What does the table say? Tap one. Then tap the check mark.",
+  "num.i24.why": "J and Q are the two letters that no symbol uses.",
+  "num.i25": "Which metal is in it? Tap one. Then tap the check mark.",
+  "num.i25.why": "K alone is potassium, and Cl is chlorine.",
+  "num.i26": "Which element stands first? Tap one. Then tap the check mark.",
+  "num.i26.why": "The a is small, so Ca is one symbol, calcium.",
+  "num.i27": "Which metal is in it? Tap one. Then tap the check mark.",
+  "num.i27.why": "Mn is manganese, while Mg is magnesium.",
+  "num.i28": "What did they overlook? Tap one. Then tap the check mark.",
+  "num.i28.why": "The s is small, so Cs is cesium; CS₂ would be carbon with sulfur.",
+  "num.i29": "What is No? Tap one. Then tap the check mark.",
+  "num.i29.why": "No is element 102, nobelium, named for Alfred Nobel.",
+  "num.i30": "What is its symbol? Tap one. Then tap the check mark.",
+  "num.i30.why": "“Nihon” is a name of Japan, while NH would be nitrogen and hydrogen.",
+  "num.i31": "Which element is it? Tap one. Then tap the check mark.",
+  "num.i31.why": "Sb comes from “stibium”, the old name of antimony.",
+  "num.i32": "Which one is silicon? Tap one. Then tap the check mark.",
+  "num.i32.why": "Si is silicon, while S is sulfur and Sn is tin.",
+  "num.i33": "Which metal is in it? Tap one. Then tap the check mark.",
+  "num.i33.why": "Ag is silver, while Au is gold and Ar is argon.",
+  "sym": "Which symbol belongs to this element? Tap one. Then tap the check mark.",
+  "sym.why": "Look at the first letter of the name, then think of the old names.",
+  "sym.flip": "Which element has this symbol? Tap one. Then tap the check mark.",
+  "sym.r1": "Na comes from the old name “natrium”.",
+  "sym.r2": "S is the first letter of the name.",
+  "sym.r3": "K comes from the old name “kalium”.",
+  "sym.r4": "P is the first letter of the name.",
+  "sym.r5": "Fe comes from the old name “ferrum”.",
+  "sym.r6": "I is the first letter of the name.",
+  "sym.r7": "Ag comes from the old name “argentum”.",
+  "sym.r8": "Au comes from the old name “aurum”.",
+  "sym.r9": "Cu comes from the old name “cuprum”.",
+  "sym.r10": "Co takes the first letter of the name and a later “o”.",
+  "sym.r11": "C is the first letter of the name.",
+  "sym.r12": "Ca takes the first letter of the name and a later “a”.",
+  "sym.r13": "Cl takes the first letter of the name and a later “l”.",
+  "sym.r14": "Cr takes the first letter of the name and a later “r”.",
+  "sym.r15": "Mg takes the first letter of the name and a later “g”.",
+  "sym.r16": "Mn takes the first letter of the name and a later “n”.",
+  "sym.r17": "Hg comes from the old name “hydrargyrum”.",
+  "sym.r18": "Pb comes from the old name “plumbum”.",
+  "sym.r19": "Li takes the first letter of the name and a later “i”.",
+  "sym.r20": "Sn comes from the old name “stannum”.",
+  "sym.r21": "Ti takes the first letter of the name and a later “i”.",
+  "sym.r22": "W comes from the old name “wolfram”.",
+  "sym.r23": "N is the first letter of the name.",
+  "sym.r24": "Ni takes the first letter of the name and a later “i”.",
+  "sym.r25": "Ne takes the first letter of the name and a later “e”.",
+  "sym.r26": "Ar takes the first letter of the name and a later “r”.",
+  "sym.r27": "Al takes the first letter of the name and a later “l”.",
+  "sym.r28": "Si takes the first letter of the name and a later “i”.",
+  "sym.r29": "He takes the first letter of the name and a later “e”.",
+  "sym.r30": "H is the first letter of the name.",
+  "sym.r31": "B is the first letter of the name.",
+  "sym.r32": "Br takes the first letter of the name and a later “r”.",
+  "sym.r33": "Ba takes the first letter of the name and a later “a”.",
+  "sym.r34": "Zn takes the first letter of the name and a later “n”.",
+  "sym.r35": "O is the first letter of the name.",
+  "sym.r36": "F is the first letter of the name.",
+  "sym.r37": "Kr takes the first letter of the name and a later “r”.",
+  "sym.r38": "Sb comes from the old name “stibium”.",
+  "sym.r39": "Pt takes the first letter of the name and a later “t”.",
+  "sym.r40": "U is the first letter of the name.",
+  "sym.r41": "As takes the first letter of the name and a later “s”.",
+  "sym.r42": "Rn takes the first letter of the name and a later “n”.",
+  "sym.r43": "Ra takes the first letter of the name and a later “a”.",
+  "sym.r44": "Xe takes the first letter of the name and a later “e”.",
+  "sym.r45": "In takes the first letter of the name and a later “n”."
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "title": "Synthesis and decomposition",
+ "intro": "You are learning two patterns of reaction: substances joining into one, and one substance splitting. You also learn when a reaction is neither.",
+ "errors": {
+  "loses-atoms": {
+   "means": "You may have chosen a product that does not hold all the atoms.",
+   "next": "Count each element on both sides and find the missing one."
+  },
+  "turns-it-round": {
+   "means": "You may have taken joining for splitting.",
+   "next": "Count how many substances stand left and how many right."
+  },
+  "judges-by-the-energy": {
+   "means": "You may have decided the type by heat or light.",
+   "next": "Count the substances on each side, since the pattern decides."
+  },
+  "number-of-atoms": {
+   "means": "You may have counted atoms instead of substances.",
+   "next": "Count the plus signs, which separate substances."
+  },
+  "wrong-formula": {
+   "means": "You may have written a formula that does not fit the ions.",
+   "next": "Check that the charges come out equal."
+  },
+  "tell-as-s": {
+   "means": "You may have chosen “synthesis” because something useful gets made.",
+   "next": "Check whether there is exactly one product."
+  },
+  "tell-as-d": {
+   "means": "You may have chosen “decomposition” because something disappears.",
+   "next": "Check whether there is exactly one reactant."
+  },
+  "tell-as-o": {
+   "means": "You may have chosen “neither” because the change looks unusual.",
+   "next": "Ask whether only one substance stands on one side."
+  }
+ },
+ "tasks": {
+  "finish-the-equation": {
+   "title": "Finish the equation",
+   "about": "This checks that you can find what is missing and name the pattern."
+  },
+  "join-split-other": {
+   "title": "Join, split or neither?",
+   "about": "This checks that you can tell the pattern of a change."
+  },
+  "both-ways-on-paper": {
+   "title": "Both ways on paper",
+   "materials": "paper, a pencil and small paper circles with symbols",
+   "setup": "Lay the left side with paper atoms:\n{l}.",
+   "say": "1. Take it apart and build the right side: {r}.\n2. Name the type by counting substances, not atoms.\n3. Run it backward and name that type.\n4. Compare: {c}.\n5. In the real process, where does energy go in? Check: {e}.",
+   "watch": [
+    {
+     "see": "If you call it decomposition because bonds break:",
+     "means": "Bonds break in every reaction.",
+     "next": "Count the substances left and right."
+    },
+    {
+     "see": "When one atom is left over:",
+     "means": "A big number is missing.",
+     "next": "Take one more molecule on the left."
+    },
+    {
+     "see": "If you make single O atoms:",
+     "means": "Oxygen gas comes in pairs, O₂.",
+     "next": "Join two of them."
+    }
+   ],
+   "safety": "Use paper only. Never handle mercury oxide, mercury or these gases.",
+   "values": {
+    "two H₂ and one O₂": "two H₂ and one O₂",
+    "only water": "only water",
+    "synthesis; backward decomposition: 2 H₂O → 2 H₂ + O₂": "it is synthesis, and backward it is decomposition: 2 H₂O → 2 H₂ + O₂",
+    "for splitting water: electric current": "splitting water takes electric current",
+    "one CaCO₃": "one CaCO₃",
+    "CaO and a gas": "CaO and a gas",
+    "decomposition; backward synthesis: CaO + CO₂ → CaCO₃": "it is decomposition, and backward it is synthesis: CaO + CO₂ → CaCO₃",
+    "for splitting: the heat of a kiln": "splitting takes the heat of a kiln",
+    "one N₂ and three H₂": "one N₂ and three H₂",
+    "only ammonia, NH₃": "only ammonia, NH₃",
+    "synthesis of 2 NH₃; backward decomposition": "it is synthesis of 2 NH₃, and backward it is decomposition",
+    "to start: breaking the strong bond in N₂": "to start, the strong bond in N₂ must be broken",
+    "two HgO": "two HgO",
+    "mercury and a gas": "mercury and a gas",
+    "decomposition; backward synthesis: 2 Hg + O₂ → 2 HgO": "it is decomposition, and backward it is synthesis: 2 Hg + O₂ → 2 HgO",
+    "for splitting: heat": "splitting takes heat",
+    "four Al and three O₂": "four Al and three O₂",
+    "only Al₂O₃": "only Al₂O₃",
+    "synthesis of 2 Al₂O₃; backward decomposition": "it is synthesis of 2 Al₂O₃, and backward it is decomposition",
+    "for splitting: current in a factory": "splitting takes current in a factory"
+   }
+  },
+  "mend-the-type": {
+   "title": "Mend the label",
+   "materials": "paper and a pencil",
+   "setup": "A study sheet says:\n“{x}”",
+   "say": "1. Count the substances on both sides.\n2. Is the label right?\n3. Is the reason right?\n4. Compare: {e}.\n5. Write a label and a reason that both hold.",
+   "watch": [
+    {
+     "see": "If the label is right and you stop there:",
+     "means": "A right label can rest on a wrong reason.",
+     "next": "Check the reason on another example."
+    },
+    {
+     "see": "When you look for a third label:",
+     "means": "“Neither” is a fair answer.",
+     "next": "Write how many became how many."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "C + O₂ → CO₂ is a decomposition, because coal gets less.": "C + O₂ → CO₂ is a decomposition, because coal gets less.",
+    "synthesis: two become one; that coal gets less is true of every reactant": "it is synthesis, since two become one. That coal gets less is true of every reactant",
+    "CaCO₃ → CaO + CO₂ is a decomposition, because heat is used.": "CaCO₃ → CaO + CO₂ is a decomposition, because heat is used.",
+    "the label is right, the reason is not: one becomes two": "the label is right and the reason is not, since it is decomposition because one becomes two",
+    "Photosynthesis is a synthesis, because the word says so.": "Photosynthesis is a synthesis, because the word says so.",
+    "by the pattern it is neither: two become two; the word is older and wider": "by the pattern it is neither, since two become two. The word is older and wider",
+    "CaO + H₂O → Ca(OH)₂ is no synthesis, because water is no element.": "CaO + H₂O → Ca(OH)₂ is no synthesis, because water is no element.",
+    "it is one: compounds may join as well": "it is a synthesis, since compounds may join as well",
+    "2 HgO → 2 Hg + O₂ is a synthesis, because a 2 stands in front.": "2 HgO → 2 Hg + O₂ is a synthesis, because a 2 stands in front.",
+    "decomposition: one substance becomes two; the big number counts pieces, not substances": "it is decomposition, since one substance becomes two. The big number counts pieces, not substances",
+    "Digestion is a decomposition, because food gets smaller.": "Digestion is a decomposition, because food gets smaller.",
+    "water joins in when starch or protein is cut, so by the pattern it is neither": "water joins in when starch or protein is cut, so by the pattern it is neither"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i1.why": "Mg²⁺ pairs with O²⁻, and there are 2 of each.",
+  "num.i2": "What is missing? Tap one. Then tap the check mark.",
+  "num.i2.why": "Two O atoms are left, and they form one molecule, O₂.",
+  "num.i3": "What is missing? Tap one. Then tap the check mark.",
+  "num.i3.why": "One C and two O are left, which is CO₂.",
+  "num.i4": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i4.why": "All the atoms go into one compound.",
+  "num.i5": "What is missing? Tap one. Then tap the check mark.",
+  "num.i5.why": "Two O atoms are left, and they form O₂.",
+  "num.i6": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i6.why": "There are 2 N and 6 H, which make 2 NH₃.",
+  "num.i7": "What is missing? Tap one. Then tap the check mark.",
+  "num.i7.why": "There are 4 O on the left and 2 in the water, so 2 are left.",
+  "num.i8": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i8.why": "There is one Cl for each Na.",
+  "num.i9": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i9.why": "There is one atom of each.",
+  "num.i10": "What is missing? Tap one. Then tap the check mark.",
+  "num.i10.why": "This happens as soda water goes flat.",
+  "num.i11": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i11.why": "It holds 2 H, 1 S and 4 O, an acid found in rain clouds.",
+  "num.i12": "What is missing? Tap one. Then tap the check mark.",
+  "num.i12.why": "Two H and one O are left, which is water.",
+  "num.i13": "How many substances stand on the right? Tap one. Then tap the check mark.",
+  "num.i13.why": "AB is one substance.",
+  "num.i14": "What pattern is this? Tap one. Then tap the check mark.",
+  "num.i14.why": "One substance splits into two, which is decomposition.",
+  "num.i15": "Which type is it? Tap one. Then tap the check mark.",
+  "num.i15.why": "Two substances become one, so it is synthesis.",
+  "num.i16": "Which type is it? Tap one. Then tap the check mark.",
+  "num.i16.why": "Compounds can join too, not only elements.",
+  "num.i17": "Which type is it? Tap one. Then tap the check mark.",
+  "num.i17.why": "One substance becomes several, and three are allowed.",
+  "num.i18": "Is this a synthesis by the pattern? Tap one. Then tap the check mark.",
+  "num.i18.why": "Two substances become two, although the word photosynthesis suggests joining.",
+  "num.i19": "Which type is it? Tap one. Then tap the check mark.",
+  "num.i19.why": "Two substances become two, as in this burning.",
+  "num.i20": "What does the light do? Tap one. Then tap the check mark.",
+  "num.i20.why": "Light brings the energy that splits the compound.",
+  "num.i21": "What is missing, in a school-book equation? Tap one. Then tap the check mark.",
+  "num.i21.why": "There are 6 O atoms, which make three O₂.",
+  "num.i22": "What stands on the right? Tap one. Then tap the check mark.",
+  "num.i22.why": "There are 4 Fe and 6 O, which make 2 Fe₂O₃.",
+  "num.i23": "How many molecules of O₂ form? Tap one. Then tap the check mark.",
+  "num.i23.why": "Two H₂O give one O₂, so 20 give 10.",
+  "num.i24": "How many molecules of H₂ form? Tap one. Then tap the check mark.",
+  "num.i24.why": "Each H₂O holds one pair of H, so 20 give 20.",
+  "num.i25": "How much gas goes off? Tap one. Then tap the check mark.",
+  "num.i25.why": "The mass that goes off is 100 − 56 = 44 g.",
+  "num.i26": "How much iron sulfide forms? Tap one. Then tap the check mark.",
+  "num.i26.why": "The masses add up: 56 + 32 = 88 g.",
+  "num.i27": "What is it then? Tap one. Then tap the check mark.",
+  "num.i27.why": "AB → A + B is the mirror image.",
+  "num.i28": "What do you predict? Tap one. Then tap the check mark.",
+  "num.i28.why": "One new compound, ZnO, forms.",
+  "num.i29": "What can it not be? Tap one. Then tap the check mark.",
+  "num.i29.why": "Joining needs at least two substances on the left.",
+  "num.i30": "What is right for most of them? Tap one. Then tap the check mark.",
+  "num.i30.why": "Most need heat, light or current, though a few, such as hydrogen peroxide, split slowly.",
+  "tell.r1": "Two substances become one.",
+  "tell.r2": "Two substances become one.",
+  "tell.r3": "Two compounds become one.",
+  "tell.r4": "Two elements become one compound.",
+  "tell.r5": "Two substances become one: N₂ + 3 H₂ → 2 NH₃.",
+  "tell.r6": "Two substances become one.",
+  "tell.r7": "Two elements become one compound.",
+  "tell.r8": "Two substances become one: 4 Al + 3 O₂ → 2 Al₂O₃.",
+  "tell.r9": "Two substances become one: CaO + H₂O → Ca(OH)₂.",
+  "tell.r10": "Two substances become one.",
+  "tell.r11": "Two substances become one: 2 Mg + O₂ → 2 MgO.",
+  "tell.r12": "One substance becomes two.",
+  "tell.r13": "One substance becomes two: CaCO₃ → CaO + CO₂.",
+  "tell.r14": "One substance becomes two: 2 H₂O → 2 H₂ + O₂.",
+  "tell.r15": "One substance becomes two.",
+  "tell.r16": "One substance becomes three.",
+  "tell.r17": "One substance becomes two: 2 H₂O₂ → 2 H₂O + O₂.",
+  "tell.r18": "One compound becomes silver and chlorine.",
+  "tell.r19": "One solid becomes a metal and a lot of gas.",
+  "tell.r20": "One substance becomes two.",
+  "tell.r21": "One substance becomes two: 2 Al₂O₃ → 4 Al + 3 O₂, told simply.",
+  "tell.r22": "One substance becomes two.",
+  "tell.r23": "Two substances become two.",
+  "tell.r24": "Two substances become two, in spite of the name photosynthesis.",
+  "tell.r25": "Two substances become two.",
+  "tell.r26": "Two substances become two.",
+  "tell.r27": "No new substance forms.",
+  "tell.r28": "No new substance forms, since both are H₂O.",
+  "tell.r29": "No new substance forms, only smaller pieces.",
+  "tell.r30": "Two substances become two.",
+  "tell.r31": "Two substances become two.",
+  "tell.r32": "Three substances become two.",
+  "tell.r33": "No new substance forms, since only the state changes.",
+  "tell": "Which pattern has this change? Tap one. Then tap the check mark.",
+  "tell.s": "Several substances become one.",
+  "tell.d": "One substance becomes several.",
+  "tell.o": "Several become several, or no new substance forms."
+ }
+}

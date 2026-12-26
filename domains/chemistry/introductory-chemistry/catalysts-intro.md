@@ -18,30 +18,38 @@ status: validated
 # Catalysts: Speeding Up Reactions
 
 ## Core Idea
-A catalyst is a substance that speeds up a chemical reaction without being used up in the process. Catalysts work by providing an alternative pathway for the reaction that requires less energy to get started. After the reaction, the catalyst is still there and can be used again. Enzymes are biological catalysts that speed up the chemical reactions in living organisms. Without catalysts, many important reactions would happen too slowly to be useful.
+A catalyst is a substance that makes a reaction faster and is there again at the end. It opens another path with a lower hill of energy, so more meetings of particles succeed. It gives no energy and no extra product. The catalysts in living things are called enzymes, and each one fits only certain substances.
 
 ## How It's Best Learned
-A teacher or other grown-up demonstrates this with goggles on, while learners wear goggles too and look from an arm's length. The grown-up puts 2 tablespoons of 3% hydrogen peroxide from a drugstore in a wide open cup on a tray and adds half a teaspoon of dry yeast stirred into a little warm water. Never use a stronger peroxide: stronger ones burn skin and eyes. Never use a closed or narrow bottle, because gas builds up, and keep flames away, because oxygen makes fire burn stronger. If any gets in an eye, rinse at once with running water for at least 20 minutes and call Poison Help, 1-800-222-1222. Watch the manganese dioxide version only on a video. Yeast holds a catalyst, the enzyme catalase: the bubbles are oxygen, and the catalase is not used up. This shows the catalyst speeding up the reaction without being consumed.
+1. Draw an energy curve on paper. Mark the start, the hill and the end.
+2. Draw a second curve with the same start and end, but a lower hill. That is the path with a catalyst.
+3. Cut a card with a notch in it. This card is your model of an enzyme.
+4. Cut ten pairs of paper slips. Lay one pair into the notch, join the two slips and take them out. Do the same with the next pair.
+5. Count what you have: ten joined pairs and still one enzyme.
+
+If you get stuck, ask what is still there at the end. The show with hydrogen peroxide is for a teacher or a film. At home, mix hydrogen peroxide with nothing.
 
 ## Common Misconceptions
-- A catalyst does not make a reaction happen that otherwise could not — it speeds up a reaction that would eventually happen anyway, just much more slowly.
-- Catalysts are not consumed or used up — they are recovered unchanged at the end of the reaction.
-- A catalyst does not increase the amount of product — it just makes the product form faster.
-- Enzymes are catalysts, but not all catalysts are enzymes — many catalysts are metals or other inorganic substances.
+- “A catalyst takes no part.” It does take part, and it is set free again.
+- “It gives energy.” A catalyst gives none. It gets you a lower hill.
+- “More catalyst means more product.” The amounts of the reactants set how much you get.
+- “It lasts forever.” Real catalysts can get dirty or poisoned.
+- “It makes the impossible possible.” It only speeds up a reaction that could go anyway.
+- “Heat is a catalyst.” A catalyst is a substance, and heat is not.
 
 ## Questions
 
 ```yaml
-- question: "What is the defining characteristic of a catalyst?"
+- question: "A reaction makes 60 mL of gas in 30 minutes. With a catalyst it ends after 3 minutes. How much gas forms?"
   type: multiple-choice
-  options: ["It is consumed during the reaction", "It speeds up a reaction without being used up", "It increases the amount of product formed", "It changes the products of a reaction"]
+  options: ["6 mL", "60 mL", "180 mL", "600 mL"]
   answer: 1
-  explanation: "A catalyst speeds up a reaction without being permanently changed or consumed. It participates in the reaction process but is regenerated at the end, so it can catalyze the same reaction many times. It does not change what products form or how much product is made."
+  explanation: "The amounts of the reactants are the same, so the amount of gas is too. A catalyst only shortens the time."
 
-- question: "A catalyst increases the total amount of product that a reaction can produce."
+- question: "A catalyst gives the reaction the energy that it needs to start."
   type: true-false
   answer: false
-  explanation: "A catalyst speeds up the rate at which products form but does not change the total amount of product. The same amount of product would eventually form without the catalyst — it would just take much longer. Catalysts affect speed, not quantity."
+  explanation: "It gives no energy. It opens another path with a lower hill, so more of the meetings are hard enough."
 
 - question: "What is the name for catalysts that speed up chemical reactions in living organisms?"
   type: short-answer
@@ -50,14 +58,26 @@ A teacher or other grown-up demonstrates this with goggles on, while learners we
 ```
 
 ## Explainer
-You have learned that temperature, concentration, and surface area can all speed up chemical reactions by increasing the number or energy of particle collisions. But there is another way to make reactions faster that works by a completely different mechanism: using a **catalyst**.
+Nearly every reaction has a hill at the start. The particles need enough energy to get over it before they can change. The school word for this hill is activation energy.
 
-A **catalyst** is a substance that increases the rate of a chemical reaction without being used up. It is still present and unchanged when the reaction is over, ready to work again. This might sound almost magical, but the mechanism is straightforward. Every reaction requires a minimum amount of energy to get started — called **activation energy** — like the push you need to get a ball over a hill. A catalyst provides an alternative reaction pathway that has a lower "hill" (lower activation energy). The reaction still happens, produces the same products, but requires less energy to get going. More particle collisions now have enough energy to trigger the reaction, so it proceeds faster.
+A catalyst is a substance that makes a reaction faster and is there again at the end. Think of a tunnel through a mountain. The two valleys stay where they are, but the way between them gets easier. In the same way, the catalyst offers a path with a lower hill, so more meetings of particles succeed.
 
-A classic laboratory demonstration uses **manganese dioxide** (MnO2) as a catalyst for the decomposition of hydrogen peroxide (H2O2). Hydrogen peroxide naturally decomposes into water and oxygen gas, but on its own the process is extremely slow. When a chemist adds a little manganese dioxide in a laboratory, the reaction takes off: oxygen bubbles pour out, and it gets hot. This is not a home experiment. When the reaction is finished, the chemist can filter out the manganese dioxide and find it completely unchanged. It did its job and is ready to do it again.
+The catalyst does not just stand by. It takes part: it holds one piece, brings the partner to it, and lets go.
 
-In the world of biology, catalysts are so important that life itself depends on them. **Enzymes** are biological catalysts — they are protein molecules that speed up the chemical reactions inside living cells. Your body contains thousands of different enzymes, each specialized for a particular reaction. Digestive enzymes break down food molecules. DNA polymerase helps copy your genetic information. Without enzymes, these reactions would take thousands of years to complete at body temperature. With enzymes, they happen in fractions of a second.
+Here is an example with two substances, A and B, and a catalyst K.
 
-Catalysts are equally important in industry. The catalytic converter in a car uses platinum and palladium catalysts to convert toxic exhaust gases into less harmful substances. The Haber process, which produces ammonia for fertilizers, uses an iron catalyst. Oil refining, plastic manufacturing, and pharmaceutical production all depend heavily on catalysts. By some estimates, catalysts are involved in 90% of all commercially produced chemical products.
+Step 1: “A + K → AK”. The catalyst takes hold of A.
 
-The key insight about catalysts is what they do not do: they do not make impossible reactions possible, they do not change the products, and they do not increase the total amount of product. They make reactions that would happen anyway happen **faster** — and in chemistry and in life, speed often makes the difference between useful and useless.
+Step 2: “AK + B → AB + K”. B joins A, and K is set free.
+
+Step 3: Add both steps. Cross out what stands on both sides: AK and K.
+
+Step 4: What is left is “A + B → AB”. K is the catalyst: it went in at the start and came out at the end.
+
+Because it comes out again, a few grams can work for years. The converter in a car holds a small amount of platinum metals that change harmful exhaust gases.
+
+Your body has catalysts too. They are called enzymes, and they work in cells and in juices such as saliva. Nearly all of them are proteins. One of them, amylase, is in your saliva and splits starch. An enzyme works through its shape, and strong heat can spoil that shape.
+
+Catalysts are choosy. One enzyme fits only certain substances. In a factory, a catalyst can favor one product over another when several are possible.
+
+Some things a catalyst cannot do. It cannot give you more product from the same reactants. It gives no energy. It cannot start a reaction that could not go at all.

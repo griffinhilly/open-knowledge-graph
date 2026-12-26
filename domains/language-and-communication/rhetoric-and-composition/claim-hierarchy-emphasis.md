@@ -25,62 +25,87 @@ status: validated
 # Claim Hierarchy and Emphasis in Arguments
 
 ## Core Idea
-Strong arguments organize claims along a hierarchy, with a central claim supported by subordinate claims, each supported by evidence and reasoning. Writers must decide which claims deserve major paragraphs, which can be embedded or mentioned, and which are best left implicit. Claim hierarchy is linked to thesis strength and determines how readers experience the argument's development and persuasiveness.
+The claims in a text stand on levels. Major claims support the thesis, minor claims support a major claim, and a side remark supports nothing. What carries more gets more room and a better place. In a sentence, the main clause carries the weight, and what follows “although” steps back.
 
 ## How It's Best Learned
-Outline an argument and label each claim as central, major, or minor. Experiment by reordering major claims and discuss how position affects persuasiveness. Compare the effectiveness of different hierarchies.
+1. Write your thesis at the top.
+2. Test each claim: thesis, “because,” claim. If it works, it is a major claim.
+3. Test the rest. For which major claim does it answer “How do you know?” That makes it minor.
+4. What supports nothing goes out.
+5. Give major claims a paragraph, and minor ones a sentence or two.
+6. Choose an order and say why.
+7. In important sentences, put the point that matters into the main clause.
+
+If you are stuck, write the claims on slips and move them up and down. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Every point that supports the thesis deserves its own full paragraph. (Minor claims and qualifications often fit in a clause or sentence inside a larger paragraph. Giving one a full paragraph tells readers it matters more than it does.)
-- More supporting points make a stronger argument. (A long run of loosely related points reads as a list. A few ranked claims that visibly build toward the thesis are easier to follow and harder to dismiss.)
-- Paragraph order does not matter as long as each paragraph supports the thesis. (Position shapes emphasis, and some claims only make sense once another claim is established. Order tells readers which claims carry the argument.)
+- “Every point deserves its own paragraph.” A minor one gets a sentence.
+- “More points make it stronger.” Five loose ones are weaker than two that carry.
+- “The detail I know most about gets the most room.” It gets the room that its job needs.
+- “‘Although the paint was cheap, it lasted’ and ‘Although it lasted, the paint was cheap’ say the same.” The facts are the same, but the weight is not.
+- “A side remark does no harm.” The reader looks for its reason and loses the thread.
 
 ## Questions
 
 ```yaml
-- question: "An essay argues that social media harms teenage mental health. Three full body paragraphs develop a minor qualification ('some studies show benefits for isolated teens'); one short paragraph covers the main causal mechanism. What structural problem does this create?"
+- question: "Thesis: “The library should open on Sundays.” Major claim: “Many people work on Saturdays.” What does this one do? “Of 80 people we asked, 35 work then.”"
   type: multiple-choice
   options:
-    - "The qualification is too detailed and should be removed entirely from the essay"
-    - "Devoting more space to the qualification than to the main mechanism signals to readers that the qualification is more central than the thesis"
-    - "The body paragraphs need more evidence — the issue is support, not hierarchy"
-    - "Qualifications should never appear in argumentative essays"
+    - "It supports the thesis directly"
+    - "It supports the major claim"
+    - "It supports neither of the two"
+    - "It speaks against the thesis"
   answer: 1
-  explanation: "In writing, proportion signals importance. Giving three full paragraphs to a minor qualification and only one short paragraph to the main causal mechanism tells readers — falsely — that the qualification is the heart of the argument. This is the classic 'bottom-heavy' failure: peripheral claims receiving more real estate than load-bearing ones. A qualification can and should appear in a strong argument, but it should be embedded or briefly noted rather than awarded more space than the central line of reasoning."
+  explanation: "The number answers “How do you know that it is many?” By itself it would be no reason for Sundays. So it stands one level below."
 
-- question: "Which claims in an argument typically deserve positions at the start or end of a section?"
+- question: "You want to stress that the picture has lasted. Which sentence does it by its build?"
   type: multiple-choice
   options:
-    - "Minor claims, so they establish context before the major claims appear"
-    - "Evidence, because it is the most persuasive element and should anchor each section"
-    - "Major claims, because the beginning and end of a section receive the most reader attention"
-    - "Qualifications, to demonstrate intellectual honesty before asserting the main argument"
+    - "“Although it has lasted, the paint was cheap.”"
+    - "“The paint was cheap, and it has lasted.”"
+    - "“Although the paint was cheap, it has lasted.”"
+    - "“The paint, which has lasted, was cheap.”"
   answer: 2
-  explanation: "The positions of maximum emphasis in writing are the beginning and end — of a paragraph, a section, and the essay. Major claims should occupy these positions because readers process them with heightened attention. Minor claims and qualifications are better embedded mid-paragraph, where they receive appropriately less emphasis. This is what it means for claim hierarchy to be 'linked to emphasis': controlling which claims get the high-attention positions controls how readers rank their importance."
+  explanation: "Its main clause is “it has lasted.” What stands after “although” or “which” steps back. With “and,” both have the same weight."
 
-- question: "A hierarchical argument and a list argument can both support the same thesis, so they are equally persuasive."
+- question: "Every claim in your text should get about the same amount of room."
   type: true-false
   answer: false
-  explanation: "A hierarchical argument has a visible logical shape: major claims explicitly derive from or build on each other, subordinate claims are nested within them, and the architecture is mappable. A list argument is a collection of points that happen to support the thesis, with no explicit relationships between them. Hierarchical arguments are more persuasive because readers can follow the development, see which claims matter most, and understand how evidence builds toward the central idea. 'Equally effective' conflates sharing a thesis with having equivalent argumentative structure."
+  explanation: "Room tells the reader what matters. If a small remark fills a page, the reader takes it for the main thing."
 
-- question: "Reverse-outlining an essay means writing a brief summary sentence at the end of each paragraph as you draft it."
+- question: "If a sentence supports no claim, you can usually take it out."
   type: true-false
-  answer: false
-  explanation: "Reverse-outlining means reading a completed draft and writing one sentence per paragraph capturing what that paragraph actually argues — then analyzing the resulting outline. The goal is to diagnose whether the actual claim hierarchy matches the intended one: which sentences represent major claims? Minor ones? Are important claims buried? The technique works on existing drafts to reveal structural problems invisible from inside the drafting process."
+  answer: true
+  explanation: "Try it: read the text without it. If nothing gets weaker or harder to follow, it was a side remark. A sentence that explains a word or joins two parts has a job, too."
 
-- question: "What is the difference between a 'list' argument and a 'hierarchical' argument, and why does the distinction matter for persuasion?"
+- question: "What is the difference between a list of reasons and reasons on levels? Use an example."
   type: short-answer
-  answer: "A list argument offers several points that each support the thesis independently, with no explicit relationship between them. A hierarchical argument organizes claims into levels — major claims directly support the thesis, minor claims support the major claims — so the logical architecture is visible. The distinction matters because hierarchical arguments let readers see which claims matter most, follow the argument's development, and understand how evidence builds toward the thesis. List arguments feel scattered because there is no structure to map."
-  explanation: "A useful analogy is a legal brief: every supporting argument explicitly derives from or adds to the central legal claim. The claims carve up the logical territory and jointly establish the central argument. This differs from a collection of examples that all point at the same thesis without relating to each other. Readers experience hierarchical argument as logical progression; they experience list argument as accumulation — and progression is more persuasive."
+  answer: "In a list, everything stands side by side: path too dark, four lamps broken, a detour takes long. On levels, “four lamps broken” goes under “path too dark,” for it shows it."
+  explanation: "On levels the reader sees what depends on what. If somebody doubts “too dark,” the four lamps are ready right there."
 ```
 
 ## Explainer
 
-From your work on argumentative essay structure, you already know that a thesis is the central claim an essay defends. Claim hierarchy takes that knowledge further: it asks not only what you are arguing but how every other claim in the essay relates to that central one. Think of a well-structured argument as a pyramid. At the apex sits the **central claim** — the thesis. Supporting it directly are **major claims**, each of which could anchor its own paragraph (or block of paragraphs). Nested under each major claim are **minor claims**, sub-points and specifications that flesh out the major one. Further down still sits the raw evidence. The hierarchy determines how readers experience the argument: if your major claims feel equal in weight and clearly subordinate to the thesis, readers sense forward momentum. If the claims have no clear rank — if minor qualifications are given as much space as load-bearing assertions — the argument feels scattered.
+You have many good points. But which ones carry the text?
 
-The concept of **emphasis** is inseparable from hierarchy. In writing, emphasis is largely a function of position and proportion. Major claims tend to appear at the start or end of sections — the positions of maximum stress — and receive the most developed support. Minor claims, by contrast, can often be embedded in a sentence or a qualifying clause rather than awarded a full paragraph. Body paragraph development, your prerequisite concept, gives you tools for developing a single claim; claim hierarchy tells you which claims deserve full development and which deserve only mention. A common failure in student writing is giving a peripheral qualification the same real estate as a central supporting argument — signaling to readers, falsely, that the qualification is as important as the main line of reasoning.
+Here is a made-up example. The thesis is: “Our choir should sing outdoors.” You have four points. The hall is too small. Last time, thirty people stood in the hallway. People who pass by will listen. The hall was once a stable.
 
-Claim hierarchy also shapes the **logical structure** of an argument. When you subordinate claims correctly, the relationship between them becomes visible: this major claim follows because of that major claim; this minor specification applies only within the scope of the major claim above it. Think of a legal brief: the central legal argument appears first, and each supporting argument explicitly derives from it or adds to it. The subordinate claims are not merely additional examples — they carve up the logical territory of the central claim and jointly establish it. This is different from a list of loosely related points that happen to support the same thesis. A hierarchical argument has a shape that a reader can map; a list argument does not.
+Test each point with “because.”
+“We should sing outdoors because the hall is too small.” That works, so it is a major claim.
+“Because people who pass by will listen.” That works too. It is a major claim.
+“Because thirty stood in the hallway.” This works only if you add “so it is too small.” So it stands under the first major claim. It is a minor claim.
+“Because the hall was once a stable.” This supports nothing. It is a side remark, so it goes out.
 
-One practical technique is to **reverse-outline** a draft by writing one sentence for each paragraph, then asking: which of these are major claims? Which are minor? Does the order reflect the intended hierarchy, or have important claims been buried? Often this exercise reveals that the essay is bottom-heavy — rich with evidence but thin on the explicit claims that give that evidence argumentative meaning. Claim hierarchy is ultimately a tool for deliberate emphasis: once you know which claims you most need readers to accept, you can ensure those claims receive the structural attention they demand.
+Now you have a small tree: the thesis, two major claims, and one minor claim under the first.
+
+The second major claim has nothing under it yet. Look for support: how many people pass by on a Saturday?
+
+Next, give out room. Each major claim gets a paragraph. The thirty in the hallway get a sentence.
+
+A sentence has levels too. The main clause is the part that can stand alone, and it weighs more.
+“Although rain is possible, the hall is too small” stresses the hall.
+“Although the hall is too small, rain is possible” stresses the rain.
+The facts are the same, but the weight is not.
+
+For a last check, cover all the minor claims. Does the text still say why? Then cover the major claims. Does it fall apart? If so, your levels are right.
 

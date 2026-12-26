@@ -1,0 +1,195 @@
+{
+ "title": "Who, whom, whose, what and which",
+ "intro": "You are learning which question word asks for which part of a sentence. You also learn when formal writing uses “whom.”",
+ "errors": {
+  "takes-it-for-the-doer": {
+   "means": "The gap is about a person, and “who” sounds normal.",
+   "next": "Answer with “he” or “him.” If it is “him,” formal English takes “whom.”"
+  },
+  "takes-it-for-the-goal": {
+   "means": "You may have chosen “whom” because it sounds finer.",
+   "next": "Answer with “he” or “him.” If it is “he,” the word is “who.”"
+  },
+  "takes-it-for-the-owner": {
+   "means": "“Whose” sounds the same as “who’s.”",
+   "next": "Say “who is” or “who has.” If that fits, write “who’s.”"
+  },
+  "takes-it-for-the-short-form": {
+   "means": "The “’s” may look like a sign of an owner.",
+   "next": "Say “who is.” If that does not fit, write “whose.”"
+  },
+  "misses-the-group": {
+   "means": "You may have mixed up an open question and a choice. Often both words are heard.",
+   "next": "Ask: is there a known group to pick from?"
+  },
+  "answers-another-question": {
+   "means": "You chose a question that asks for another part of the same scene.",
+   "next": "Put the answer into a full sentence. Which gap does it fill?"
+  }
+ },
+ "tasks": {
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "about": "This checks that you can choose who, whom, whose or who’s in formal writing."
+  },
+  "question-and-answer": {
+   "title": "Question and answer",
+   "about": "This checks that you can match a question to what it asks for."
+  },
+  "five-questions": {
+   "title": "Five questions",
+   "materials": "paper and pencil",
+   "setup": "A scene:\n{s}",
+   "say": "Write five questions about it, one each with “who,” “whom,” “whose,” “what” and “which.” Write short answers on the back. Test “who” and “whom” with “he” and “him.” For “which,” what group does one choose from? Wait an hour and answer your own questions without looking, or let a partner answer. Then write a question that the scene does not answer.",
+   "watch": [
+    {
+     "see": "If two questions have the same answer:",
+     "means": "They ask for the same part.",
+     "next": "Choose another part of the sentence."
+    },
+    {
+     "see": "If your “whom” question can be answered with “he”:",
+     "means": "Then it asks for the doer.",
+     "next": "Write “who.”"
+    },
+    {
+     "see": "If there is no group for your “which”:",
+     "means": "The choice is open, or the group is not yet named.",
+     "next": "Use “what,” or name the group, as in “which of the two.”"
+    },
+    {
+     "see": "If you wrote “who’s” before a noun:",
+     "means": "It may stand where an owner word belongs.",
+     "next": "Say “who is”; if it does not fit, write “whose.”"
+    }
+   ]
+  },
+  "chat-and-letter": {
+   "title": "A chat and a letter",
+   "materials": "paper and pencil",
+   "setup": "You want to know {q}.",
+   "say": "Write a chat message to {c}, as people really write to each other. Then write a formal letter of four to six sentences to {a}, with at least two questions. Underline “who,” “whom,” “whose” and “who’s” in both. Test each with “he,” “him,” “his” or “who is.” In one sentence, say what differs and why both are right. Does any “whom” in the letter need to be “who”?",
+   "watch": [
+    {
+     "see": "If your letter is full of “whom”:",
+     "means": "The word is not a decoration.",
+     "next": "Test each one with “him.”"
+    },
+    {
+     "see": "If your chat sounds like your letter:",
+     "means": "People rarely write that way to someone close.",
+     "next": "Move “to” or “with” to the end."
+    },
+    {
+     "see": "If you are not sure about a “whom”:",
+     "means": "You can build the sentence another way.",
+     "next": "Ask, for example, “Who will receive the package?”"
+    },
+    {
+     "see": "If both texts ask for something different:",
+     "means": "The setting changes the words, not the question.",
+     "next": "Compare the answers you would get."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "form": "Which word fits in formal written English? Tap one. Then tap the check mark.",
+  "form.s": "The answer would be “he,” “she” or “they”: the doer.",
+  "form.o": "The answer would be “him,” “her” or “them.”",
+  "form.w": "It asks for the owner; the thing owned stands beside it or is understood.",
+  "form.c": "One can say “who is” or “who has” in its place.",
+  "form.s1": "She wrote it.",
+  "form.o1": "It invited them.",
+  "form.w1": "The owner of the umbrella is asked for.",
+  "form.c1": "Who is coming?",
+  "form.o2": "To him or to her; after “to” formal English has whom.",
+  "form.s2": "He has seen it. “Has” is there already, so no ’s is needed.",
+  "form.c2": "Who is allowed?",
+  "form.w2": "The turn belongs to somebody.",
+  "form.s3": "You think that she will win: she is the one who wins.",
+  "form.o3": "You saw him.",
+  "form.w3": "They belong to somebody; the boots stand later in the question.",
+  "form.c3": "Who has been sleeping there?",
+  "form.o4": "With her.",
+  "form.s4": "He is going to tell her.",
+  "form.c4": "Who is afraid?",
+  "form.w4": "The idea was somebody’s.",
+  "form.s5": "They can read it.",
+  "form.o5": "The jury has chosen her; the jury is the doer.",
+  "form.w5": "The handwriting belongs to somebody.",
+  "form.c5": "Who is that?",
+  "form.o6": "About him.",
+  "form.s6": "She taught me.",
+  "form.c6": "Who has eaten it?",
+  "form.w6": "Somebody’s brother.",
+  "form.o7": "You would ask them.",
+  "form.s7": "He did it. The doer stands right before “did this.”",
+  "form.w7": "In somebody’s garden.",
+  "form.c7": "Who is going to believe it?",
+  "form.o8": "It followed her; the dog is the doer.",
+  "form.s8": "He will open it.",
+  "form.c8": "Who is ready?",
+  "form.w8": "The dog has an owner; it is the owner who is asked for.",
+  "ask.i1": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i1.why": "The answer picks from two bags.",
+  "ask.i2": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i2.why": "An owner is named.",
+  "ask.i3": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i3.why": "Ben is the one who gets it.",
+  "ask.i4": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i4.why": "Ada is the doer.",
+  "ask.i5": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i5.why": "The thing is asked for.",
+  "ask.i6": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i6.why": "The group is known: these four.",
+  "ask.i7": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i7.why": "Anything can be the answer.",
+  "ask.i8": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i8.why": "Three are on offer, and one is chosen.",
+  "ask.i9": "Which word fits, and why? Tap one. Then tap the check mark.",
+  "ask.i9.why": "“Which” works with five as well as with two.",
+  "ask.i10": "Which word fits? Tap one. Then tap the check mark.",
+  "ask.i10.why": "“Which” can ask about people when one picks from a group. “Who of the sisters” is rare.",
+  "ask.i11": "What is true? Tap one. Then tap the check mark.",
+  "ask.i11.why": "The setting decides here, not right or wrong.",
+  "ask.i12": "What is true? Tap one. Then tap the check mark.",
+  "ask.i12.why": "“Whom” is the form for the object, the one something is done to, and not a finer “who.”",
+  "ask.i13": "Why is it “who”? Tap one. Then tap the check mark.",
+  "ask.i13.why": "The teacher asked the whole question. Inside it, “who” is the doer.",
+  "ask.i14": "Why is it “who” in formal English, too? Tap one. Then tap the check mark.",
+  "ask.i14.why": "Take “do you think” out: Who stole the pie?",
+  "ask.i15": "What fits better? Tap one. Then tap the check mark.",
+  "ask.i15.why": "Many people say “which” here as well. If you see a pile in front of you, it is the better one.",
+  "ask.i16": "What should be changed? Tap one. Then tap the check mark.",
+  "ask.i16.why": "The owner is asked for.",
+  "ask.i17": "What should be changed? Tap one. Then tap the check mark.",
+  "ask.i17.why": "Say “who is” aloud: it fits.",
+  "ask.i18": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i18.why": "“What … for” asks for a reason or a purpose.",
+  "ask.i19": "How would one say it in a chat? Tap one. Then tap the check mark.",
+  "ask.i19.why": "In talk, “to” moves to the end, and “who” is normal.",
+  "ask.i20": "How does a formal letter ask? Tap one. Then tap the check mark.",
+  "ask.i20.why": "When the preposition stands in front, formal English has “whom.”",
+  "ask.i21": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i21.why": "“Nobody’s” names an owner that does not exist.",
+  "ask.i22": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i22.why": "“Either” and “both” belong to a choice of two.",
+  "ask.i23": "What did the question ask for? Tap one. Then tap the check mark.",
+  "ask.i23.why": "“Who is your aunt?” would ask for the person.",
+  "ask.i24": "Which question fits here? Tap one. Then tap the check mark.",
+  "ask.i24.why": "Three people are the known group.",
+  "ask.i25": "Which answer has the right order? Tap one. Then tap the check mark.",
+  "ask.i25.why": "“Who” asks for the winner, “whom” for the beaten team.",
+  "ask.i26": "What is the difference? Tap one. Then tap the check mark.",
+  "ask.i26.why": "Not the order of the words but their jobs tell who does what.",
+  "ask.i27": "Why “which”? Tap one. Then tap the check mark.",
+  "ask.i27.why": "The group stands in the question. By the way, they weigh the same.",
+  "ask.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "ask.i28.why": "The question word says what kind of answer is wanted.",
+  "ask.i29": "Which question leaves no doubt? Tap one. Then tap the check mark.",
+  "ask.i29.why": "“Which of the two” names the group; the doer is asked for.",
+  "ask.i30": "Are both spelled correctly? Tap one. Then tap the check mark.",
+  "ask.i30.why": "“Whose bike,” “who is going”: both tests fit."
+ }
+}

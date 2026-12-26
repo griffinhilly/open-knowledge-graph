@@ -21,29 +21,43 @@ status: validated
 # Why Atoms Bond
 
 ## Core Idea
-Atoms form chemical bonds because bonding makes them more stable. Most atoms are more stable when their outer electron arrangement resembles that of a noble gas (the far-right column of the periodic table), which typically means having a full set of outer electrons. Atoms achieve this by transferring electrons to other atoms, sharing electrons with other atoms, or a combination of both. The drive toward a more stable electron arrangement is the fundamental reason chemical bonds exist.
+Atoms often stay together because the joined state has less energy. Such a hold between atoms is called a chemical bond. For many atoms the energy is lower when the outer shell of electrons is full. That is 2 for hydrogen, 8 for many others. In one main way an atom gives electrons and another takes them, and in the other both share pairs. Noble gases such as neon have full shells and hardly bond at all.
 
 ## How It's Best Learned
-Start by looking at noble gases and asking why they almost never react. Then compare them to reactive elements like sodium or chlorine and notice what is different about their electron counts. The idea that atoms bond to reach a more stable arrangement becomes intuitive when you see the pattern.
+1. Lay out 8 beans or paper dots for electrons. Keep them away from small children, who can choke on them. Use them twice. Sodium has 1 outside and chlorine 7. Water needs 6, 1 and 1.
+
+2. Write Na on one sheet and Cl on another. Lay the outer electrons around them.
+
+3. Find the shortest way to full shells: does sodium give 1, or take 7?
+
+4. Write the charges.
+
+5. Do the same with oxygen and two hydrogens. This time they share pairs, which lie on the border.
+
+If you are stuck, remember that a shared pair counts for both. Circle each atom and count inside the circle.
+
+You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Atoms do not bond because they "want" to — bonding is driven by energy considerations. Bonded atoms are in a lower-energy, more stable state.
-- Not every atom needs exactly 8 outer electrons — hydrogen only needs 2 to be stable, and some elements beyond the second row can have more than 8.
-- Atoms do not always completely transfer or completely share electrons — there is a spectrum between purely ionic and purely covalent bonding.
+- “Atoms want eight electrons.” They want nothing. The full shell goes with less energy.
+- “Breaking bonds gives energy.” Breaking them costs energy, and forming them gives it.
+- Noble gases are often said never to bond. They hardly ever do, but the first xenon compound was made in 1962.
+- “All atoms need eight.” Hydrogen is full with 2.
+- “Losing an electron makes an atom negative.” It makes it positive, for the electron was negative.
 
 ## Questions
 
 ```yaml
-- question: "Why do most atoms form chemical bonds?"
+- question: "Sodium has 1 outer electron, chlorine has 7. How do they both reach a full shell most easily?"
   type: multiple-choice
-  options: ["To become radioactive", "To increase their mass", "To reach a more stable electron arrangement", "To change their atomic number"]
-  answer: 2
-  explanation: "Atoms form bonds to achieve a more stable arrangement of electrons, typically resembling the full outer electron configuration of a noble gas. Bonding does not change the number of protons (atomic number) or make atoms radioactive."
+  options: ["Sodium gives 1 electron to chlorine.", "Chlorine gives 7 electrons to sodium, one after another.", "They share all 8 electrons equally.", "Both throw away their outer electrons."]
+  answer: 0
+  explanation: "One electron moves. Sodium becomes 1+, chlorine 1−, and they attract each other."
 
-- question: "Noble gases are unreactive because they already have a stable electron arrangement."
+- question: "Energy is set free when you break the bond between two atoms."
   type: true-false
-  answer: true
-  explanation: "Noble gases (helium, neon, argon, etc.) have completely filled outer electron levels, which is an extremely stable configuration. Because they are already stable, they have little tendency to gain, lose, or share electrons — and therefore they rarely form bonds."
+  answer: false
+  explanation: "It costs energy to pull bonded atoms apart. Energy is set free when a bond forms."
 
 - question: "What are the two main ways atoms can achieve a stable electron arrangement through bonding?"
   type: short-answer
@@ -52,14 +66,20 @@ Start by looking at noble gases and asking why they almost never react. Then com
 ```
 
 ## Explainer
-You already know that atoms have protons and neutrons in the nucleus, with electrons surrounding it. But why do atoms stick together to form molecules and compounds in the first place? The answer lies in the behavior of **electrons**, particularly the ones in the outermost region of the atom.
+Sodium is a soft metal that reacts violently with water. Chlorine is a poisonous gas. Together they make the salt on your fries. How can that be?
 
-Look at the far-right column of the periodic table: the **noble gases** — helium, neon, argon, krypton, xenon, and radon. These elements almost never react with anything. They do not form compounds under normal conditions. The reason is that their outermost electrons are arranged in a completely filled, very stable configuration. Think of it like a completed puzzle — there is no gap to fill and no extra piece to get rid of, so there is no drive to change.
+An atom has a center, the nucleus, with electrons around it. Look at the outermost electrons. Sodium has 1 and chlorine has 7. A full outer shell here holds 8.
 
-Most other elements are not so lucky. Their outermost electrons are in an incomplete arrangement — like a puzzle with missing pieces. This makes them less stable and gives them a tendency to interact with other atoms to reach a more stable state. **Chemical bonding** is the process by which atoms achieve that stability. There are two main strategies atoms use.
+1. Sodium could take 7 electrons or give away 1. Giving 1 is the short way.
+2. Chlorine could give away 7 or take 1. Taking 1 is the short way.
+3. So one electron goes over from sodium to chlorine.
+4. Count the charges. Sodium now has 11 protons and 10 electrons, so it is 1+. Chlorine has 17 protons and 18 electrons, so it is 1−.
+5. Plus and minus attract each other. That hold is called an ionic bond. An atom with a charge is an ion.
 
-The first strategy is **transferring electrons**. An atom with just one or two outer electrons can give them away to an atom that needs one or two to complete its arrangement. This is what happens between metals (which tend to lose electrons) and nonmetals (which tend to gain them). The result is an **ionic bond**, held together by the attraction between the positively charged atom that lost electrons and the negatively charged atom that gained them. Sodium chloride (table salt) forms this way: sodium gives one electron to chlorine, and both end up with stable arrangements.
+Two chlorine atoms cannot do that, because both are short of 1. Instead they share a pair of electrons, and each one counts 8. This is a covalent bond.
 
-The second strategy is **sharing electrons**. Two nonmetal atoms that both need electrons can pool their resources, with each atom contributing electrons to a shared pair. This creates a **covalent bond**. Water forms this way: each hydrogen atom shares one electron with the oxygen atom, and the oxygen shares one electron with each hydrogen. All three atoms end up with more stable electron arrangements than they started with.
+Why do atoms bond at all? Joined, they have less energy. Hydrogen shows it. When one mole of bonds between two hydrogen atoms forms, 436 kJ are set free. A mole is a very large, fixed number, and kJ, or kilojoules, measure energy. Breaking the same bonds costs 436 kJ again.
 
-The key insight is that bonding is driven by **stability**. Bonded atoms are in a lower-energy state than isolated atoms — similar to how a ball rolling downhill settles into the lowest point. Atoms do not choose to bond; they end up bonded because the bonded arrangement is the most energetically favorable outcome.
+Neon already has 8 outer electrons, so it stays alone.
+
+Eight is a good first rule, not a law. Hydrogen is content with 2, and xenon, a noble gas, does form a few compounds.

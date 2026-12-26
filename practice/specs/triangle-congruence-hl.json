@@ -1,0 +1,874 @@
+{
+ "topic": "triangle-congruence-hl",
+ "learner": "self",
+ "understand": {
+  "hl": "two right triangles with equal hypotenuses and one pair of equal legs are congruent: HL",
+  "why": "the Pythagorean theorem fixes the third side, so all three sides match: SSS",
+  "three": "three things must be known: both have a right angle, the hypotenuses are equal, one pair of legs is equal",
+  "ssa": "HL has the pattern side-side-angle, which is no test in general; the right angle makes it work",
+  "other": "two legs with the right angle between them is SAS; it needs no HL"
+ },
+ "can": {
+  "third": {
+   "claim": "produce",
+   "does": "finds the third side that is already fixed"
+  },
+  "test": {
+   "claim": "recognize",
+   "does": "chooses the test that fits two right triangles"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses HL in circles, isosceles triangles and rectangles, finds slips"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws a triangle from a right angle and from another angle and compares"
+  }
+ },
+ "errors": {
+  "mixes-up-hl-and-sas": {
+   "looks": "mixes up HL and SAS",
+   "suggests": "two legs with the right angle between them: SAS; hypotenuse and a leg: HL",
+   "next": "is one of the sides the hypotenuse?"
+  },
+  "uses-an-angle-that-is-not-given": {
+   "looks": "chooses ASA or AAS without a second pair of equal angles",
+   "suggests": "both tests need two pairs of angles; the right angles are only one",
+   "next": "which other angles are given as equal?"
+  },
+  "takes-ssa-for-a-test": {
+   "looks": "takes two sides and an angle not between them for a test",
+   "suggests": "that fits two triangles in many cases; a right angle or a longer side across from the angle changes this",
+   "next": "is there a right angle, and is one side the hypotenuse?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "takes-same-shape-for-same-size": {
+   "looks": "takes equal shape for equal size",
+   "suggests": "equal angles leave the size open",
+   "next": "is any length known?"
+  },
+  "forgets-that-a-length-is-positive": {
+   "looks": "counts a negative length",
+   "suggests": "a side is longer than 0",
+   "next": "can a side be −12 cm long?"
+  },
+  "compares-sides-that-do-not-match": {
+   "looks": "compares a hypotenuse with a leg",
+   "suggests": "hypotenuse goes with hypotenuse, leg with leg",
+   "next": "what lies across from each side?"
+  },
+  "leaves-out-the-right-angle": {
+   "looks": "uses HL without knowing the right angles",
+   "suggests": "HL is for right triangles only",
+   "next": "where are the two right angles given?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-side-that-is-fixed",
+   "can": "third",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "leg"
+    ]
+   }
+  },
+  {
+   "id": "which-test-for-right-triangles",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "hl": "HL",
+     "sas": "SAS",
+     "ang": "ASA or AAS",
+     "no": "no test fits"
+    },
+    "ask": "hlt",
+    "items": [
+     {
+      "g": "hl",
+      "t": "AB = DE and AC = DF",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "AB = DE and BC = EF",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "AB = DE = 13 and AC = DF = 5",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "the hypotenuses are 10, the legs BC and EF are 6",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "AB = 17, BC = 8 and DE = 17, EF = 8",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "AC = DF, and the sides across from C and F are equal",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "the longest sides are equal, and BC = EF",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "hl",
+      "t": "AB = DE = 9, and one leg of 4 at B and at E",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "hl",
+      "t": "AB and DE are both diameters of one circle, and AC = DF",
+      "e": {
+       "sas": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "sas",
+      "t": "AC = DF and BC = EF",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "sas",
+      "t": "AC = DF = 7 and BC = EF = 9",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "sas",
+      "t": "the legs are 5 and 12 in both, AC = DF = 5",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "sas",
+      "t": "the two legs at C equal the two legs at F, each to its match",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "sas",
+      "t": "BC = EF = 4 and CA = FD = 4",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "sas",
+      "t": "the sides that form the right angles match in pairs",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "sas",
+      "t": "AC = DF, and BC = EF = 2 × AC",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "sas",
+      "t": "AC = BC = DF = EF",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "ang": "uses-an-angle-that-is-not-given",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "ang",
+      "t": "angle A = angle D and AB = DE",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "angle B = angle E and BC = EF",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "angle A = angle D and BC = EF",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "angle A = angle D = 35° and AC = DF = 8",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "the angles at B and E are 50°, AB = DE = 11",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "angle B = angle E and AC = DF",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "the hypotenuses are equal, and so are the angles at A and D",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "ang",
+      "t": "angle A = 40°, angle E = 50°, and AB = DE",
+      "e": {
+       "hl": "mixes-up-hl-and-sas",
+       "sas": "mixes-up-hl-and-sas",
+       "no": "misses-a-rule-that-fits"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "no",
+      "t": "AB = DE, nothing else",
+      "e": {
+       "hl": "claims-more-than-is-given",
+       "sas": "claims-more-than-is-given",
+       "ang": "uses-an-angle-that-is-not-given"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "no",
+      "t": "angle A = angle D and angle B = angle E",
+      "e": {
+       "hl": "takes-same-shape-for-same-size",
+       "sas": "takes-same-shape-for-same-size",
+       "ang": "takes-same-shape-for-same-size"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "no",
+      "t": "AC = DF, nothing else",
+      "e": {
+       "hl": "claims-more-than-is-given",
+       "sas": "claims-more-than-is-given",
+       "ang": "uses-an-angle-that-is-not-given"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "no",
+      "t": "AB = 10, AC = 6 and DF = 10, EF = 6",
+      "e": {
+       "hl": "compares-sides-that-do-not-match",
+       "sas": "compares-sides-that-do-not-match",
+       "ang": "uses-an-angle-that-is-not-given"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "no",
+      "t": "all three angles are equal",
+      "e": {
+       "hl": "takes-same-shape-for-same-size",
+       "sas": "takes-same-shape-for-same-size",
+       "ang": "takes-same-shape-for-same-size"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "no",
+      "t": "angle A = angle D = 45°",
+      "e": {
+       "hl": "takes-same-shape-for-same-size",
+       "sas": "takes-same-shape-for-same-size",
+       "ang": "takes-same-shape-for-same-size"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "no",
+      "t": "AB = 12, and DE is longer than 10",
+      "e": {
+       "hl": "claims-more-than-is-given",
+       "sas": "claims-more-than-is-given",
+       "ang": "uses-an-angle-that-is-not-given"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "no",
+      "t": "AC = 5 and EF = 5",
+      "e": {
+       "hl": "compares-sides-that-do-not-match",
+       "sas": "compares-sides-that-do-not-match",
+       "ang": "uses-an-angle-that-is-not-given"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-angle-and-two-sides",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hlu",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A right triangle has a hypotenuse of 13 and a leg of 5.",
+      "a": "one",
+      "no": {
+       "two": "takes-ssa-for-a-test",
+       "as many as you like": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The angle at A is 60°, AB = 8, BC = 7.",
+      "a": "two",
+      "no": {
+       "one": "takes-ssa-for-a-test",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The angle at A is 90°, AB = 6, BC = 10.",
+      "a": "8",
+      "no": {
+       "4": "subtracts-the-sides",
+       "11.7": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "HL",
+      "a": "hypotenuse and leg",
+      "no": {
+       "height and length": "may-be-guessing",
+       "half and long side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want to use HL.",
+      "a": "that both triangles have a right angle",
+      "no": {
+       "that all three pairs of angles are equal": "claims-more-than-is-given",
+       "that the third pair of sides is equal too": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "HL is proved with another test.",
+      "a": "SSS",
+      "no": {
+       "SSA": "takes-ssa-for-a-test",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Triangles ABC and DEF have right angles at C and F, AB = DE = c, AC = DF = b.",
+      "a": "both are c² − b²",
+      "no": {
+       "both are c² + b²": "takes-the-longest-side-for-a-short-one",
+       "both are c − b": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x² = 144, and x is the length of a side.",
+      "a": "one, 12",
+      "no": {
+       "two, 12 and −12": "forgets-that-a-length-is-positive",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Triangle ABC has AB = AC. The height from A meets BC at H.",
+      "a": "HL: AB = AC, and AH is shared",
+      "no": {
+       "SSS: all sides are given as equal": "claims-more-than-is-given",
+       "AAA: all angles are equal": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Triangle ABC has AB = AC. The height from A meets BC at H. BC = 14.",
+      "a": "7",
+      "no": {
+       "14": "forgets-to-halve",
+       "28": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Triangle ABC has AB = AC = 10. The height from A is 8 and meets BC at H.",
+      "a": "12",
+      "no": {
+       "2": "subtracts-the-sides",
+       "6": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "PA and PB touch a circle with center O at A and B.",
+      "a": "HL: OP is shared, OA = OB",
+      "no": {
+       "SAS: the angles at O are given": "claims-more-than-is-given",
+       "SSS: PA = PB is given": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "PA and PB touch a circle with center O at A and B. PA = 9.",
+      "a": "9",
+      "no": {
+       "18": "doubles-instead-of-halving",
+       "4.5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two ladders of 4 m lean on a wall. The foot of each is 1 m from the wall.",
+      "a": "Both reach equally high.",
+      "no": {
+       "It depends on the slant.": "thinks-nothing-can-be-known",
+       "The one with more rungs reaches higher.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two ladders of 4 m lean on a wall. Both reach a height of 3.5 m.",
+      "a": "Their feet are equally far from the wall.",
+      "no": {
+       "Their feet may be at any distance.": "thinks-nothing-can-be-known",
+       "Their feet are 0.5 m from the wall.": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A rectangle ABCD is cut along the diagonal AC.",
+      "a": "HL, SAS and SSS all fit",
+      "no": {
+       "only HL fits": "misses-a-rule-that-fits",
+       "none, it must be measured": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two right triangles have the legs 6 and 8, each.",
+      "a": "SAS",
+      "no": {
+       "HL": "mixes-up-hl-and-sas",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Right triangle 1: hypotenuse 10, leg 6. Right triangle 2: legs 6 and 8.",
+      "a": "yes, both are 6, 8, 10",
+      "no": {
+       "no, HL does not fit the second": "misses-a-rule-that-fits",
+       "no, 10 is not 8": "compares-sides-that-do-not-match"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Right triangle 1: hypotenuse 10, leg 6. Right triangle 2: legs 10 and 6.",
+      "a": "no, the hypotenuse of the second is longer",
+      "no": {
+       "yes, two sides and an angle are equal": "compares-sides-that-do-not-match",
+       "yes, that is HL": "leaves-out-the-right-angle"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two triangles have sides of 10 and 6. One has a right angle, of the other no angle is known.",
+      "a": "none",
+      "no": {
+       "HL": "leaves-out-the-right-angle",
+       "SAS": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“SSA is no test, so HL is no test.”",
+      "a": "With a right angle SSA fits only one triangle.",
+      "no": {
+       "HL has nothing to do with two sides.": "may-be-guessing",
+       "SSA is a test for all triangles.": "takes-ssa-for-a-test"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You draw a right angle at C and a leg CA of 5 cm. Then a circle with radius 13 cm around A.",
+      "a": "in one",
+      "no": {
+       "in two": "takes-ssa-for-a-test",
+       "in none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You draw a right angle at C and a leg CA of 5 cm. Then a circle with radius 4 cm around A.",
+      "a": "It does not reach the other ray.",
+      "no": {
+       "It meets the ray in one point.": "compares-sides-that-do-not-match",
+       "It meets the ray in two points.": "takes-ssa-for-a-test"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: right angles at C and F\nLine 2: AC = DF, BC = EF\nLine 3: so HL\nLine 4: so AB = DE",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: AB = DE and AC = DF\nLine 2: AB and DE are the longest sides\nLine 3: so HL\nLine 4: so ABC and DEF are congruent",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: right angles at H\nLine 2: AB = AC\nLine 3: AH = AH\nLine 4: ABH and ACH are congruent by HL",
+      "a": "All lines are right.",
+      "no": {
+       "Line 3 says nothing useful.": "finds-the-wrong-slip",
+       "Line 4 needs a third side.": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: c = 25, one leg 7, in both right triangles\nLine 2: the other leg is 25 − 7 = 18\nLine 3: so all sides match\nLine 4: SSS",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Congruent triangles: ABC and DEF, right angles at C and F. Angle A is 28°.",
+      "a": "62°",
+      "no": {
+       "28°": "compares-sides-that-do-not-match",
+       "152°": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two posts are equally high and stand upright on flat ground. Equal ropes run from their tops to the ground.",
+      "a": "Both are equally far from their posts.",
+      "no": {
+       "The peg of the older post is nearer.": "may-be-guessing",
+       "It cannot be known without measuring.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two right triangles have equal hypotenuses and equal areas.",
+      "a": "only 3 and 4",
+      "no": {
+       "2 and 6": "may-be-guessing",
+       "1 and 12": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-place-or-two",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "5",
+      "q": "13",
+      "t": "12"
+     },
+     {
+      "p": "6",
+      "q": "10",
+      "t": "8"
+     },
+     {
+      "p": "4.5",
+      "q": "7.5",
+      "t": "6"
+     },
+     {
+      "p": "9",
+      "q": "15",
+      "t": "12"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a ruler, a compass that opens to {q} cm (or a strip of cardboard with two holes), a protractor, a pencil",
+   "setup": "you will draw two triangles from two sides and an angle that is not between them",
+   "ask": "first: draw a right angle at C; make the leg CA {p} cm long; draw a circle around A with radius {q} cm: in how many places does it meet the other ray? join: that is B | measure CB, then calculate it ({t} cm) | could a partner get another triangle from the same numbers? | second: draw an angle of 60° at A with two long rays; make AB 8 cm; draw a circle around B with radius 7 cm: in how many places does it meet the other ray? (two, at 3 cm and at 5 cm from A) | draw both triangles | say why the right angle leaves one place only, with a² + b² = c²",
+   "watch": [
+    {
+     "see": "the circle seems to touch the 60° ray at one place only:",
+     "means": "the two places are only 2 cm apart, and a small error hides one",
+     "next": "check: AB 8 cm, radius 7 cm, angle exactly 60°"
+    },
+    {
+     "see": "a second crossing is found at the right angle:",
+     "means": "it lies on the ray made longer beyond C; that triangle is the mirror image, so it is congruent",
+     "next": "fold the sheet along CA"
+    },
+    {
+     "see": "the reason given is “it looks so”:",
+     "means": "the theorem gives a reason: the third side has only one positive value",
+     "next": "calculate it before you measure"
+    },
+    {
+     "see": "one place and two places are explained:",
+     "means": "you know why HL works and SSA in general does not",
+     "next": "what happens for a radius of 9 cm in the second drawing?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "a drawing with right angles and marks, where HL is one of the answers": "missing generator form, named in the report: congruent has SSS, SAS, ASA, AAS and none",
+  "the other tests": "triangle-congruence-sss, -sas"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Congruence_(geometry) (from memory; used by the sister pages)",
+  "https://en.wikipedia.org/wiki/Tangent_lines_to_circles"
+ ],
+ "lines": {
+  "hlt": "Both triangles have a right angle, at C and at F. A matches D, B matches E, C matches F. What else is known is in the box. Which test fits? Tap one. Then tap the check mark.",
+  "hlt.hl": "The hypotenuses and one pair of legs are equal.",
+  "hlt.sas": "Both pairs of legs are equal, and the right angle lies between them.",
+  "hlt.ang": "A second pair of angles and one pair of matching sides are equal.",
+  "hlt.no": "The facts leave room for two different triangles.",
+  "hlt.w8": "The leg at B is BC, the leg at E is EF.",
+  "hlt.w9": "All diameters of a circle are equal. They are the hypotenuses here.",
+  "hlt.w12": "Then BC = EF = 12.",
+  "hlt.w16": "Both legs match.",
+  "hlt.w17": "All four legs are equal.",
+  "hlt.w25": "Then angle D is 90 − 50 = 40°, equal to angle A.",
+  "hlt.w26": "The legs can still have many lengths.",
+  "hlt.w27": "Equal angles fix the shape, not the size.",
+  "hlt.w28": "The other leg is open.",
+  "hlt.w29": "In one triangle 10 is the hypotenuse, in the other a leg.",
+  "hlt.w30": "Equal angles fix the shape, not the size.",
+  "hlt.w31": "Both are half squares, but the size is open.",
+  "hlt.w32": "DE could be 12, but it need not be.",
+  "hlt.w33": "These two legs do not match each other: AC goes with DF.",
+  "hlu.i1": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "hlu.i1.why": "The other leg must be √(169 − 25) = 12.",
+  "hlu.i2": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "hlu.i2.why": "AC can be 3 or 5. The angle is not a right angle.",
+  "hlu.i3": "How long is AC? Tap one. Then tap the check mark.",
+  "hlu.i3.why": "BC is the hypotenuse: 100 − 36 = 64.",
+  "hlu.i4": "What do the two letters stand for? Tap one. Then tap the check mark.",
+  "hlu.i4.why": "Both belong to a right triangle.",
+  "hlu.i5": "What must you know first? Tap one. Then tap the check mark.",
+  "hlu.i5.why": "Only a right triangle has a hypotenuse and legs.",
+  "hlu.i6": "Which one stands at the end of the proof? Tap one. Then tap the check mark.",
+  "hlu.i6.why": "The Pythagorean theorem gives the third side, and then all three match.",
+  "hlu.i7": "What are BC² and EF²? Tap one. Then tap the check mark.",
+  "hlu.i7.why": "The theorem is used once in each triangle.",
+  "hlu.i8": "How many values can x have? Tap one. Then tap the check mark.",
+  "hlu.i8.why": "A length is positive. That is why the third side is fixed.",
+  "hlu.i9": "Why are ABH and ACH congruent? Tap one. Then tap the check mark.",
+  "hlu.i9.why": "The height makes right angles at H. AB and AC are the hypotenuses.",
+  "hlu.i10": "How long is BH? Tap one. Then tap the check mark.",
+  "hlu.i10.why": "ABH and ACH are congruent, so BH = CH.",
+  "hlu.i11": "How long is BC? Tap one. Then tap the check mark.",
+  "hlu.i11.why": "BH = √(100 − 64) = 6, and CH is equal.",
+  "hlu.i12": "Why are the triangles OAP and OBP congruent? Tap one. Then tap the check mark.",
+  "hlu.i12.why": "A radius meets a tangent at 90°. OP is the hypotenuse of both.",
+  "hlu.i13": "How long is PB? Tap one. Then tap the check mark.",
+  "hlu.i13.why": "The triangles OAP and OBP are congruent by HL.",
+  "hlu.i14": "How do the heights compare that they reach? Tap one. Then tap the check mark.",
+  "hlu.i14.why": "Hypotenuse and leg are equal, so the triangles are congruent.",
+  "hlu.i15": "What follows? Tap one. Then tap the check mark.",
+  "hlu.i15.why": "HL again: ladder and height match. The distance is √(16 − 12.25), about 1.9 m.",
+  "hlu.i16": "Which tests show that ABC and CDA are congruent? Tap one. Then tap the check mark.",
+  "hlu.i16.why": "Opposite sides are equal, the diagonal is shared, and there are two right angles.",
+  "hlu.i17": "Which test needs no extra work? Tap one. Then tap the check mark.",
+  "hlu.i17.why": "The right angle lies between the two legs.",
+  "hlu.i18": "Are they congruent? Tap one. Then tap the check mark.",
+  "hlu.i18.why": "The third sides can be worked out: 8 and 10.",
+  "hlu.i19": "Are they congruent? Tap one. Then tap the check mark.",
+  "hlu.i19.why": "In the second one 10 is a leg, so its hypotenuse is √136, about 11.7.",
+  "hlu.i20": "Which test fits? Tap one. Then tap the check mark.",
+  "hlu.i20.why": "HL needs a right angle in both triangles.",
+  "hlu.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "hlu.i21.why": "“No test in general” still leaves room for a special case.",
+  "hlu.i22": "In how many points does it meet the other ray from C? Tap one. Then tap the check mark.",
+  "hlu.i22.why": "The other crossing lies on the far side of C, behind the start of the ray.",
+  "hlu.i23": "What happens? Tap one. Then tap the check mark.",
+  "hlu.i23.why": "A hypotenuse must be longer than the leg.",
+  "hlu.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i24.why": "Two legs with the right angle between them: that is SAS. Line 4 is true all the same.",
+  "hlu.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i25.why": "Nothing is said about right angles. Every triangle has a longest side.",
+  "hlu.i26": "What is true? Tap one. Then tap the check mark.",
+  "hlu.i26.why": "Hypotenuse and leg match, and both triangles have a right angle.",
+  "hlu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hlu.i27.why": "√(625 − 49) = 24. The triangles are congruent, but not for this reason.",
+  "hlu.i28": "How large is angle E? Tap one. Then tap the check mark.",
+  "hlu.i28.why": "E matches B, and B is 90 − 28.",
+  "hlu.i29": "What is true of the pegs? Tap one. Then tap the check mark.",
+  "hlu.i29.why": "Rope = hypotenuse, post = leg: HL.",
+  "hlu.i30": "You check hypotenuse 5 and area 6. Which legs fit? Tap one. Then tap the check mark.",
+  "hlu.i30.why": "The product of the legs is 12 and the sum of their squares 25. Only 3 and 4 do both."
+ }
+}

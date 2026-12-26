@@ -1,0 +1,193 @@
+{
+ "title": "An emergency fund",
+ "intro": "You are learning about money kept apart for costs that nobody expected and that cannot wait.",
+ "errors": {
+  "cost-as-e": {
+   "means": "You chose “emergency” where it does not fit. The sum may be large, or it may be urgent today.",
+   "next": "Could they have seen it coming months ago?"
+  },
+  "cost-as-p": {
+   "means": "You chose “planned cost” where it does not fit. One knows that such things happen some day.",
+   "next": "Some day is no date. Could they have known when, or how much?"
+  },
+  "cost-as-w": {
+   "means": "You chose “wish” where it does not fit. The sum may be small, or somebody would like to have it.",
+   "next": "Ask what happens if they do not pay for it this month."
+  },
+  "far-miss": {
+   "means": "You left out a part of the task. The first step already gives a number, so it is easy to stop there.",
+   "next": "Underline all the numbers and conditions. Has each one been used or put aside on purpose?"
+  },
+  "far-way": {
+   "means": "You went the wrong way around. The numbers can be put together like that too.",
+   "next": "Guess first: must the answer be larger or smaller than the fund?"
+  }
+ },
+ "tasks": {
+  "emergency-plan-or-wish": {
+   "title": "Emergency, plan or wish?",
+   "about": "This checks that you can tell an emergency, a planned cost and a wish apart."
+  },
+  "how-far-does-it-reach": {
+   "title": "How far does it reach?",
+   "about": "This checks that you can work out how far a fund reaches and how long filling it takes."
+  },
+  "three-things-in-one-week": {
+   "title": "Three costs, one week",
+   "materials": "paper and pencil",
+   "setup": "An invented household has a fund of {f}.\nIn one week come:\n{c}",
+   "say": "Mark each one: emergency, planned cost or wish.\nWhat is paid from the fund, and in which order?\nHow much is left, or how much is missing?\nIf it is not enough, who could be asked, and what could wait?\nThen compare: {k}.\nThe household can put $15 a week aside. How long does it take to fill the fund again? Compare: {r}.",
+   "watch": [
+    {
+     "see": "If you pay the largest bill first:",
+     "means": "Large is not the same as urgent.",
+     "next": "Ask what happens if it is not paid until next week."
+    },
+    {
+     "see": "If you leave something open because the fund is too small:",
+     "means": "That is how it is for many. It is no mistake in planning.",
+     "next": "Write down a way to ask for more time."
+    },
+    {
+     "see": "If you sorted one cost differently and have a reason:",
+     "means": "The line is not always sharp.",
+     "next": "Write the reason in one sentence."
+    },
+    {
+     "see": "If you are worried because there is not enough money, food or heat at home:",
+     "means": "That happens in many families. It is not your fault, and it is not your job to solve it.",
+     "next": "Tell a grown-up you trust: a relative, a teacher or a school counselor. Many schools give meals.\nIn the US anybody can call 211. It finds food and help with bills near you."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  },
+  "rules-for-a-small-fund": {
+   "title": "Rules for a small fund",
+   "materials": "paper and pencil",
+   "setup": "Write the rules of a fund for:\n{w}",
+   "say": "List five things that could break or be missing without warning. For a start: {n}.\nGuess what each costs. Circle the one that would hurt most.\nChoose a first goal that covers the smallest one, and a second goal.\nWrite four rules: what it is for, what it is not for, who decides, how it is filled again.\nTest the rules with a case at the edge, such as something half broken.\nWrite a sentence for a month in which nothing can be put in.",
+   "watch": [
+    {
+     "see": "If your rules forbid almost everything:",
+     "means": "Then nobody will dare to use the fund when it is needed.",
+     "next": "Add an example in which it may be used at once."
+    },
+    {
+     "see": "If the goal is so high that nobody would begin:",
+     "means": "The first small sum already helps.",
+     "next": "Divide the goal by ten and start there."
+    },
+    {
+     "see": "If your sentence for the thin month is friendly:",
+     "means": "A thin month is not a failure.",
+     "next": "Keep it at the top of the page."
+    },
+    {
+     "see": "If you are worried because there is not enough money, food or heat at home:",
+     "means": "That happens in many families. It is not your fault, and it is not your job to solve it.",
+     "next": "Tell a grown-up you trust: a relative, a teacher or a school counselor. Many schools give meals.\nIn the US anybody can call 211. It finds food and help with bills near you."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  }
+ },
+ "lines": {
+  "cost": "A household has to pay for something. What kind of cost is it? Tap one. Then tap the check mark.",
+  "cost.w1": "Nobody knew the day, and cold cannot wait.",
+  "cost.w2": "The wage is gone all at once.",
+  "cost.w3": "It has to be closed today.",
+  "cost.w4": "Without them she can neither work nor read.",
+  "cost.w5": "A small sum, and it cannot wait.",
+  "cost.w6": "No car, no wage, so it is necessary.",
+  "cost.w7": "Pain like that needs a dentist now.",
+  "cost.w8": "A door has to shut. Nobody plans a burglary.",
+  "cost.w9": "The medicine makes it urgent.",
+  "cost.w10": "Each hour makes the damage larger.",
+  "cost.w11": "Warm things are necessary, and the flood came overnight.",
+  "cost.w12": "The date is known a year ahead.",
+  "cost.w13": "Same bill, same months.",
+  "cost.w14": "Somebody has told them when.",
+  "cost.w15": "Ten months are time to put something aside.",
+  "cost.w16": "It comes back each winter.",
+  "cost.w17": "Necessary, and one has months to get ready.",
+  "cost.w18": "The letter gives time to plan.",
+  "cost.w19": "The date is printed in the passport.",
+  "cost.w20": "One can write it in the calendar.",
+  "cost.w21": "A cost with a fixed month.",
+  "cost.w22": "It has been on the list since the first day.",
+  "cost.w23": "The old one does what it has to do.",
+  "cost.w24": "“Only until Sunday” makes haste, not need.",
+  "cost.w25": "The wish is real. It can wait.",
+  "cost.w26": "Urgent and lovely, and still not necessary.",
+  "cost.w27": "One can cook in a green kitchen.",
+  "cost.w28": "The season will still be there later.",
+  "cost.w29": "One can sit on a stain.",
+  "cost.w30": "A good price does not make it an emergency.",
+  "cost.w31": "The game makes the hurry on purpose.",
+  "cost.w32": "Baking at home also makes a birthday. The wish is allowed.",
+  "cost.w33": "What rides well need not be replaced.",
+  "cost.e": "Emergency: unexpected, and it cannot wait.",
+  "cost.p": "Planned cost: one could see it coming.",
+  "cost.w": "Wish: it can wait or be left out.",
+  "far.i1": "How long does the fund last if no income comes in? Tap one. Then tap the check mark.",
+  "far.i1.why": "2,700 ÷ 1,800 = 1.5. Divide the fund by the costs.",
+  "far.i2": "How much a month is that? Tap one. Then tap the check mark.",
+  "far.i2.why": "900 + 450 + 100 + 50 = 1,500. Restaurants and streaming can pause.",
+  "far.i3": "What range does that give? Tap one. Then tap the check mark.",
+  "far.i3.why": "3 × 1,500 = 4,500 and 6 × 1,500 = 9,000. It is a rule of thumb, not a test one passes or fails.",
+  "far.i4": "How long does it take? Tap one. Then tap the check mark.",
+  "far.i4.why": "300 ÷ 10 = 30.",
+  "far.i5": "How many more weeks? Tap one. Then tap the check mark.",
+  "far.i5.why": "600 − 150 = 450, and 450 ÷ 15 = 30.",
+  "far.i6": "After how many weeks is the fund full again? Tap one. Then tap the check mark.",
+  "far.i6.why": "520 are missing. 520 ÷ 20 = 26. The 280 are still in it.",
+  "far.i7": "Does the fund last? Tap one. Then tap the check mark.",
+  "far.i7.why": "350 − 200 = 150 a week are missing. 6 × 150 = 900. The rules differ from state to state, and the first payment can take some time.",
+  "far.i8": "How many out of 100 would have done it in another way, or could not? Tap one. Then tap the check mark.",
+  "far.i8.why": "100 − 63 = 37. So it is more than one in three.",
+  "far.i9": "How many is that in a street with 50 adults, if it were like the whole country? Tap one. Then tap the check mark.",
+  "far.i9.why": "12 percent of 50 is 6. Nobody can tell by looking who they are.",
+  "far.i10": "What does this number show? Tap one. Then tap the check mark.",
+  "far.i10.why": "100 − 55 = 45. Having less than that is common.",
+  "far.i11": "About how much interest is due for the month? Tap one. Then tap the check mark.",
+  "far.i11.why": "24 percent a year is 2 percent a month. 2 percent of 400 is 8. The longer it takes, the more it costs.",
+  "far.i12": "What does B cost more? Tap one. Then tap the check mark.",
+  "far.i12.why": "420 − 400 = 20. If there is no fund, a loan can still be the right way.",
+  "far.i13": "What speaks against it? Tap one. Then tap the check mark.",
+  "far.i13.why": "The US consumer bureau CFPB writes that even a small amount can provide some financial security.",
+  "far.i14": "What do you say? Tap one. Then tap the check mark.",
+  "far.i14.why": "The CFPB says one should not be afraid to use it when one needs it. After that it is filled again.",
+  "far.i15": "Which one fits? Tap one. Then tap the check mark.",
+  "far.i15.why": "Shares can lose value just then. A watch has to be sold first.",
+  "far.i16": "Up to which sum, at least? Tap one. Then tap the check mark.",
+  "far.i16.why": "So says the FDIC, which insures banks. Shares and crypto coins are not covered.",
+  "far.i17": "What is the best way to deal with it? Tap one. Then tap the check mark.",
+  "far.i17.why": "480 ÷ 12 = 40. Whatever comes each year is a planned cost.",
+  "far.i18": "What should be paid from it? Tap one. Then tap the check mark.",
+  "far.i18.why": "The door has to shut. A scratch can wait. $60 are left for the next surprise.",
+  "far.i19": "Which one needs the larger fund? Tap one. Then tap the check mark.",
+  "far.i19.why": "The more income swings, the longer the fund may have to last.",
+  "far.i20": "How long does the fund last? Tap one. Then tap the check mark.",
+  "far.i20.why": "800 − 400 = 400 are missing each month. 2,400 ÷ 400 = 6.",
+  "far.i21": "How much is in it after 90 days? Tap one. Then tap the check mark.",
+  "far.i21.why": "1.40 × 90 = 126.",
+  "far.i22": "Which way leaves most in the fund? Tap one. Then tap the check mark.",
+  "far.i22.why": "500 − 180 = 320. The new one would cost more than there is. Whether the repair holds is another question.",
+  "far.i23": "How much is in the fund? Tap one. Then tap the check mark.",
+  "far.i23.why": "7 × 25 = 175. The thin months are not a failure.",
+  "far.i24": "About how long does it last now? Tap one. Then tap the check mark.",
+  "far.i24.why": "It was 1,000 a month and is now 1,100. 3,000 ÷ 1,100 is about 2.7.",
+  "far.i25": "What speaks against it? Tap one. Then tap the check mark.",
+  "far.i25.why": "If rent, food and the way to work take the whole wage, care does not make money.",
+  "far.i26": "What is that number for? Tap one. Then tap the check mark.",
+  "far.i26.why": "It also finds food near you. Asking for help early is sensible and nothing to be ashamed of.",
+  "far.i27": "How much would be in it if they had used it only for emergencies? Tap one. Then tap the check mark.",
+  "far.i27.why": "Only the heater was an emergency. 1,200 − 200 = 1,000.",
+  "far.i28": "How much is that? Tap one. Then tap the check mark.",
+  "far.i28.why": "4 × 1,250 = 5,000.",
+  "far.i29": "How much is in it? Tap one. Then tap the check mark.",
+  "far.i29.why": "10 × 12 = 120, and 120 − 70 = 50. It has done its work.",
+  "far.i30": "What is it? Tap one. Then tap the check mark.",
+  "far.i30.why": "No bank asks for a password. Do not answer, and show it to a grown-up at once."
+ }
+}

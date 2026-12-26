@@ -23,60 +23,89 @@ status: validated
 # The Tang Dynasty
 
 ## Core Idea
-The Tang Dynasty (618–907 CE) is often considered China's most cosmopolitan imperial era — its capital Chang'an was among the world's largest cities and a crossroads of Silk Road commerce, hosting merchants, monks, and artists from Central Asia, Persia, India, and Korea. The Tang refined the imperial examination system, linking merit-based bureaucratic recruitment to Confucian education, and produced landmark achievements in poetry, sculpture, and governance. Tang collapse in the late 9th century through rebellion and fragmentation set the stage for the Song reconstitution.
+The Tang ruled China from 618 to 907. From 690 to 705 Wu Zetian made herself emperor and broke their rule. Their capital, Chang’an, one of the largest cities in the world, held people of many lands and religions. Exams led to office, but many were shut out from them. The rebellion of An Lushan, 755 to 763, shook the state, and its death toll is disputed.
 
 ## How It's Best Learned
-Reading Tang poetry (Du Fu, Li Bai) alongside material evidence from Tang tombs showing foreign figures, musical instruments, and trade goods builds a vivid picture of cosmopolitan culture. Comparing the Tang examination system with contemporary European guild and church-based education reveals fundamentally different paths to elite status.
+1. Draw a line from 600 to 950.
+2. Mark 618, 690, 705, 755, 763, 845, 868 and 907.
+3. Write a word beside each: beginning, Wu, Tang again, rebellion, end of the war, monasteries closed, printed book, end.
+4. Choose one source: the printed roll of 868, a poem, a contract or a shipwreck.
+5. Write what it shows, and what it cannot show.
+6. Choose one claim from this page and ask: how do we know that?
+7. Write a sentence with “it is disputed.”
+
+You can do this alone or with a partner.
+
+If you are stuck, ask who made this source, and for whom.
 
 ## Common Misconceptions
-- The Tang imperial family (Li clan) had significant non-Han ancestry and cultural influences, complicating nationalist narratives of pure Chinese civilization.
-- The examination system, though admirable, operated alongside aristocratic privilege and did not create a fully meritocratic society.
+- “The Silk Road was one road, for camels.” There were many ways, and ships as well.
+- “All foreigners were merchants.” There were soldiers, monks, farmers, officials and enslaved people.
+- Some say that “with the exams only talent counted.” Sons of merchants and artisans, and all women, were shut out.
+- “36 million people died in the rebellion.” That is the gap between two counts, and it does not show how many died.
+- “The rebellion ended the Tang.” The dynasty went on for 144 years.
+- “Women in the Tang were free.” Some rich women in cities rode and wrote, but most women worked hard at home and in the fields.
 
 ## Questions
 
 ```yaml
-- question: "The Tang imperial family's mixed non-Han ancestry is historically significant primarily because it:"
+- question: "In 755, about 53 million people were counted, in 764 only about 17 million. What does one know for certain from this?"
   type: multiple-choice
   options:
-    - "Caused repeated succession crises throughout the dynasty"
-    - "Helps explain the dynasty's exceptional openness to foreign cultural exchange, compared to dynasties with more ethnically exclusive self-definitions"
-    - "Proved that China had always been a multiethnic state"
-    - "Undermined confidence in the imperial examination system's legitimacy"
+  - "That 36 million people were killed"
+  - "That 36 million fewer were counted"
+  - "That 36 million had left the country"
+  - "That the first count was a mistake"
   answer: 1
-  explanation: "Chang'an's cosmopolitanism was not accidental. The Li clan's roots in the northwestern steppe frontier meant the Tang ruling class was personally more comfortable with cultural mixing than dynasties that later defined Chinese civilization in more exclusive ethnic terms. The foreign temples, bazaars, and artistic influences in Chang'an reflected the dynasty's own self-understanding. This is why the 'nationalist narrative of pure Chinese civilization' is one of the listed misconceptions — the Tang example directly complicates it."
+  explanation: "After the war many had fled, and many offices no longer counted. Very many people did die. Nobody knows the number."
 
-- question: "The Song dynasty systematically weakened its military commanders relative to civilian officials. This was most directly a response to:"
+- question: "Who could sit for the highest exam in the Tang?"
   type: multiple-choice
   options:
-    - "Confucian ideology's traditional preference for scholarly governance over military leadership"
-    - "Pressure from neighboring states that demanded China reduce its military capacity"
-    - "The An Lushan Rebellion, which showed how powerful frontier generals could nearly destroy the dynasty"
-    - "The examination system producing insufficient numbers of qualified military officers"
+  - "Everybody who could read well"
+  - "Women, if their father agreed"
+  - "Some men, but no merchants’ sons"
+  - "Only sons of the emperor’s family"
   answer: 2
-  explanation: "The Song drew explicit lessons from the Tang's collapse: the An Lushan Rebellion was launched by a powerful frontier general whose regional autonomy had grown unchecked. After the rebellion, Tang recovery required granting even more military autonomy to regional governors, accelerating fragmentation. The Song's institutional response was deliberate — trade military effectiveness for political stability by ensuring civilian officials outranked commanders. This made the Song culturally brilliant but ultimately vulnerable to conquest, illustrating the trade-off rather than resolving it."
+  explanation: "Sons of merchants and artisans were shut out, and so were all women. Of those who came, one or two in a hundred passed."
 
-- question: "The Tang imperial examination system created a genuinely meritocratic society in which aristocratic birth conferred no significant advantage over talented commoners."
-  type: true-false
-  answer: false
-  explanation: "This is one of the topic's explicit misconceptions. The examination system was a real institutional achievement — it created a shared intellectual culture and did allow talented commoners to rise — but it operated alongside persistent aristocratic privilege. Wealthy families could afford the years of classical education required to prepare for the jinshi exam; pass rates below 5% still favored those with resources and connections. True meritocracy overstates what the system delivered, even at its best."
-
-- question: "The Tang examination system's most lasting structural effect was creating a shared intellectual culture across China, since officials from every region had mastered the same classical texts."
+- question: "Trade between China and the west went by sea as well in the time of the Tang."
   type: true-false
   answer: true
-  explanation: "The unifying effect of a shared curriculum is one of the examination system's most important and durable consequences. A mandarin in Canton and one in Beijing who had both passed the jinshi could correspond in the same literary Chinese, reason from the same canonical texts, and share a common intellectual reference world. This cultural cohesion persisted even during political fragmentation. The system lasted, with modifications, until 1905 — over 1,200 years — which testifies to this integrating function."
+  explanation: "Around 830 a ship with tens of thousands of pieces of cargo sank near Belitung. Most of them were Chinese bowls."
 
-- question: "How did the An Lushan Rebellion expose a fundamental tension in Tang governance, and what does it reveal about the structural trade-offs of imperial rule?"
+- question: "Old court histories on Wu Zetian can be read like a neutral report."
+  type: true-false
+  answer: false
+  explanation: "They were written by officials who held that no woman should rule. There can be facts in them, but their blame has to be checked."
+
+- question: "Was Tang China open to foreigners? Give one fact for it and one against it."
   type: short-answer
-  answer: "The rebellion revealed the tension between military effectiveness and political control: defending China's vast frontiers required empowering regional commanders, but powerful commanders could become threats to the center. Tang recovery from the rebellion required ceding even more autonomy to regional governors, accelerating the fragmentation that eventually destroyed the dynasty. The Song's response — weakening commanders to prevent recurrence — solved the fragmentation problem but left China militarily vulnerable to nomadic conquest."
-  explanation: "This question tests whether students understand the structural dynamic, not just the event. The An Lushan Rebellion is not just a biographical story about one general's ambition; it illustrates a recurring problem in large territorial states: the agents needed to defend the periphery must be strong enough to be dangerous to the center. Different dynasties resolved this tension differently, with different trade-offs. The Tang-to-Song transition is one of history's clearest case studies in this dilemma."
+  answer: "For it: in Chang’an there were Buddhist, Zoroastrian and Christian houses of worship. Against it: it is told that in 760 soldiers killed many foreign merchants in Yangzhou."
+  explanation: "Other good facts: foreigners served as generals; it is told that in 779 Uyghurs were forbidden to marry Chinese women; in 845 foreign clergy were forced out. The answer depends on the year and the place."
 ```
 
 ## Explainer
 
-From your study of ancient Chinese dynasties, you know that China's political history is structured by a recurring cycle: a dynasty rises through military conquest, establishes centralized bureaucratic control, faces fragmentation as provincial powers grow and court factions weaken the center, then collapses into civil war until a new unifier emerges. The Tang (618–907 CE) followed the short-lived Sui dynasty, which had reunified China after nearly four centuries of division but exhausted itself through overambitious military campaigns and canal construction. The Tang inherited both the Sui's administrative infrastructure and the warning of its collapse — which shaped their approach to governance throughout.
+It is noon in Chang’an, around the year 740. The drums sound, and the West Market opens. There is a baker, a Sogdian with silver cups, a monk and a girl with tea. The Sogdians were a people of Central Asia.
 
-The Tang's defining achievement was turning **Chang'an** into the world's largest city and the pivot of a Eurasian trading network. Estimates place its population at around one million at its peak. Unlike the inward-looking capitals of earlier dynasties, Chang'an had designated foreign quarters — Zoroastrian fire temples, Nestorian Christian churches, Buddhist monasteries funded by Central Asian merchants, and bazaars selling goods from as far as Persia and Byzantium. This cosmopolitanism was not accidental: it reflected the Tang imperial family's (the Li clan's) own mixed ancestry and cultural background, with roots in the northwestern steppe frontier. The Tang ruling class was more comfortable with foreign cultural exchange than dynasties that later sought to define Chinese civilization in more ethnically exclusive terms.
+The city had walls around about 30 square miles. It had about 110 wards, walled districts with gates, and a curfew at night. Perhaps 800,000 to a million people lived there.
 
-The **imperial examination system** is the Tang's most consequential institutional legacy. Earlier dynasties had used recommendation and inherited status to staff the bureaucracy; the Tang systematized competitive written examinations based on mastery of the Confucian classics. The critical exam was the **jinshi** degree, which tested literary composition and policy reasoning. Passing it was extraordinarily difficult — pass rates were often below 5% — and success brought immediate social elevation. This system created a shared intellectual culture among officials across China's vast territory: a mandarin in Canton and one in Beijing had both memorized the same texts and could correspond in the same literary Chinese. The examination system persisted, with modifications, until 1905.
+Besides Chinese families, there were people from Central Asia, Persia, Korea and Japan. They were traders, soldiers, officials and craftsmen. There were also enslaved people, who had been sold there.
 
-The Tang's collapse illustrates the structural fragility that lay beneath its brilliance. The **An Lushan Rebellion** (755–763 CE), launched by a powerful frontier general of Central Asian origin, nearly destroyed the dynasty; recovery required ceding effective military control to regional governors who became increasingly autonomous. The late Tang was a period of warlordism and peasant rebellion, culminating in the dynasty's fall and the "Five Dynasties and Ten Kingdoms" period of renewed fragmentation. The Song dynasty that eventually reunified China drew direct lessons from the Tang's fall: it systematically weakened military commanders relative to civilian officials, trading military strength for political stability — a trade-off that made the Song wealthy and culturally brilliant but ultimately vulnerable to conquest.
+Wu Zetian was first the wife of an emperor. From 690 to 705 she was emperor herself, the only woman with this title in Chinese history. She widened the exams. Her history was written by men who disapproved of her.
+
+The exams led to office and asked for long study of old books. One or two in a hundred passed. Merchants’ sons and all women were shut out. These exams ended only in 1905.
+
+Then came a break. In December 755 General An Lushan marched on the capital. The war lasted until 763. The poet Du Fu, held in the city, wrote: “A kingdom smashed, its hills and rivers still here.” Afterward governors kept much power, and distrust of people from Central Asia grew.
+
+Here is one example from start to end: how many died?
+
+Step 1: the count of 755 was about 53 million.
+Step 2: the count of 764 was about 17 million.
+Step 3: the gap is about 36 million.
+Step 4: ask who was counted. It was households that paid taxes.
+Step 5: after the war many had fled, and many offices sent no lists.
+Step 6: so the gap shows that the state had lost sight of its people. The number of dead is disputed.
+
+Some things remain. There is a roll printed in 868, the oldest printed book that bears a date. There are poems that are still learned, and bowls from a wreck at sea. In 907 the last Tang emperor lost the throne.

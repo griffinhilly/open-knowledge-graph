@@ -1,0 +1,894 @@
+{
+ "topic": "trapezoid-properties",
+ "learner": "self",
+ "understand": {
+  "what": "a trapezoid has a pair of parallel sides, the bases; the other two sides are the legs",
+  "def": "on this page exactly one pair is parallel; some books say at least one pair, and then parallelograms are trapezoids too",
+  "leg": "at each leg the two angles make 180° together",
+  "mid": "the midsegment joins the middles of the legs; it is parallel to the bases, and its length is their mean",
+  "area": "area = midsegment × height",
+  "iso": "an isosceles trapezoid has equal legs, equal base angles, equal diagonals and a fold line"
+ },
+ "can": {
+  "mid": {
+   "claim": "produce",
+   "does": "finds the midsegment or a base"
+  },
+  "angle": {
+   "claim": "produce",
+   "does": "finds the second angle at a leg"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "decides what is true always, sometimes, never"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the properties with x, area and proofs, finds slips"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "cuts a folded trapezoid and explains why its parts match"
+  }
+ },
+ "errors": {
+  "stays-with-sometimes": {
+   "looks": "says “sometimes” although a reason settles it",
+   "suggests": "the parallel sides force some things and forbid others",
+   "next": "can you draw one where it is true, and one where it is false?"
+  },
+  "rules-out-too-much": {
+   "looks": "rules out a figure that is possible",
+   "suggests": "one drawing that fits is enough to show that it can be",
+   "next": "can you draw one that fits?"
+  },
+  "thinks-every-trapezoid-is-isosceles": {
+   "looks": "takes the two legs as equal",
+   "suggests": "only an isosceles trapezoid has equal legs",
+   "next": "are the legs given as equal?"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "thinks-the-midsegment-is-the-sum": {
+   "looks": "sets the midsegment equal to the sum of the bases",
+   "suggests": "it is half of that sum",
+   "next": "is the midsegment longer than both bases?"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "mixes-up-90-and-180": {
+   "looks": "mixes up a right angle and a straight line",
+   "suggests": "complementary: 90° together; supplementary: 180° together",
+   "next": "do they fill a corner or a straight line?"
+  },
+  "mixes-up-the-angles-of-a-trapezoid": {
+   "looks": "pairs the wrong angles",
+   "suggests": "the two angles at one leg make 180°",
+   "next": "which two angles lie at the same leg?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "takes-a-special-parallelogram-for-all": {
+   "looks": "gives every parallelogram a rule of the rectangle or the rhombus",
+   "suggests": "a slanted parallelogram has diagonals of different length",
+   "next": "try it with a very slanted one"
+  },
+  "mixes-up-the-two-definitions": {
+   "looks": "answers with the other definition",
+   "suggests": "exactly one and at least one are two different rules",
+   "next": "which words does the question use?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "thinks-equal-heights-are-enough": {
+   "looks": "compares the heights only",
+   "suggests": "the parts have different widths",
+   "next": "which part has the longer midsegment?"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "starts at the wrong base",
+   "suggests": "the way begins at the base that is named",
+   "next": "is the board near the longer or the shorter base?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "mixes-up-median-and-midsegment": {
+   "looks": "mixes up the midsegment and the median",
+   "suggests": "a median starts at a corner, a midsegment joins two midpoints",
+   "next": "is one end a corner?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-mean-of-the-bases",
+   "can": "mid",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "trapezoid"
+    ]
+   }
+  },
+  {
+   "id": "two-angles-at-a-leg",
+   "can": "angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sameSide"
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never-trapezoid",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "always": "always",
+     "some": "sometimes",
+     "never": "never"
+    },
+    "ask": "asn",
+    "items": [
+     {
+      "g": "always",
+      "t": "The two angles at each leg make 180° together.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "always",
+      "t": "The four angles make 360° together.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "always",
+      "t": "The midsegment is parallel to both bases.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "always",
+      "t": "The two bases differ in length.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "always",
+      "t": "The midsegment is longer than the shorter base.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "always",
+      "t": "The area is midsegment × height.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "always",
+      "t": "The height is not longer than either leg.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "always",
+      "t": "Twice the midsegment is the sum of the bases.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "always",
+      "t": "At most two of its angles are acute.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "always",
+      "t": "The two diagonals cross inside.",
+      "e": {
+       "some": "stays-with-sometimes",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "The two legs are equal.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "It has two right angles.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "some",
+      "t": "The diagonals are equal.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "some",
+      "t": "It has a fold line.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "Three of its sides are equal.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "some",
+      "t": "One leg is as long as the shorter base.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "The height is longer than the midsegment.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "A leg is longer than the longer base.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "The diagonals cross at 90°.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "some",
+      "t": "The two angles at the longer base are equal.",
+      "e": {
+       "always": "thinks-every-trapezoid-is-isosceles",
+       "never": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "never",
+      "t": "Both pairs of opposite sides are parallel.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      }
+     },
+     {
+      "g": "never",
+      "t": "All four sides are equal.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      }
+     },
+     {
+      "g": "never",
+      "t": "All four angles are equal.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "never",
+      "t": "It has exactly one right angle.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "stays-with-sometimes"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "never",
+      "t": "It has exactly three right angles.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "stays-with-sometimes"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "never",
+      "t": "The two bases are equal.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      }
+     },
+     {
+      "g": "never",
+      "t": "The midsegment is longer than the longer base.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "stays-with-sometimes"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "never",
+      "t": "The two diagonals cut each other in half.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "never",
+      "t": "Three of its angles are acute.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "stays-with-sometimes"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "never",
+      "t": "Both pairs of opposite angles are equal.",
+      "e": {
+       "always": "may-be-guessing",
+       "some": "mixes-up-the-two-definitions"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bases-legs-and-diagonals",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trz",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The bases are 6 and 14.",
+      "a": "10",
+      "no": {
+       "8": "subtracts-the-sides",
+       "20": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The midsegment is 11, one base is 8.",
+      "a": "14",
+      "no": {
+       "19": "adds-the-sides",
+       "9.5": "takes-the-middle-instead"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bases are x and x + 6. The midsegment is 13.",
+      "a": "16",
+      "no": {
+       "10": "stops-at-x",
+       "13": "gives-the-other-of-the-two"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The bases are x and x + 6. The midsegment is 13.",
+      "a": "10",
+      "no": {
+       "7": "subtracts-the-sides",
+       "3.5": "thinks-the-midsegment-is-the-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The angle at the lower left is 62°. The bases are at the top and at the bottom.",
+      "a": "118°",
+      "no": {
+       "62°": "mixes-up-equal-and-180",
+       "28°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An isosceles trapezoid. One angle at the longer base is 70°.",
+      "a": "70°, 110°, 110°",
+      "no": {
+       "70°, 70°, 70°": "mixes-up-equal-and-180",
+       "110°, 110°, 110°": "mixes-up-the-angles-of-a-trapezoid"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A trapezoid with bases at top and bottom. The lower angles are 50° and 75°.",
+      "a": "130° and 105°, in the same order",
+      "no": {
+       "50° and 75°, in the same order": "mixes-up-equal-and-180",
+       "105° and 130°, in the same order": "mixes-up-the-angles-of-a-trapezoid"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The midsegment is 9 cm and the height is 4 cm.",
+      "a": "36 square cm",
+      "no": {
+       "18 square cm": "halves-without-reason",
+       "72 square cm": "doubles-instead"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The area is 60 square cm, the height 5 cm. One base is 9 cm.",
+      "a": "15 cm",
+      "no": {
+       "12 cm": "stops-one-step-early",
+       "3 cm": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A diagonal cuts a trapezoid into two triangles. The midsegment crosses both.",
+      "a": "3 and 7",
+      "no": {
+       "5 and 5": "thinks-the-sides-are-equal",
+       "6 and 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Proof with a diagonal: one part of the midsegment is half of base a, the other half of base b.",
+      "a": "midsegment = (a + b) ÷ 2",
+      "no": {
+       "midsegment = a + b": "forgets-to-halve",
+       "midsegment = a × b ÷ 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An isosceles trapezoid has bases of 8 and 14 and a height of 4.",
+      "a": "5",
+      "no": {
+       "4": "may-be-guessing",
+       "7.2": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An isosceles trapezoid has bases of 10 and 20 and legs of 13.",
+      "a": "12",
+      "no": {
+       "13": "takes-the-slanted-side-for-the-height",
+       "8.3": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Both diagonals of an isosceles trapezoid",
+      "a": "They are sides of two congruent triangles.",
+      "no": {
+       "They look equal in the drawing.": "goes-by-the-look",
+       "They cut each other in half.": "takes-a-special-parallelogram-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One book: exactly one pair of parallel sides. Another book: at least one pair.",
+      "a": "whether a parallelogram is a trapezoid",
+      "no": {
+       "whether the midsegment is the mean": "may-be-guessing",
+       "whether the angles at a leg make 180°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "With “at least one pair”, is a square a trapezoid?",
+      "a": "yes, it has a parallel pair",
+      "no": {
+       "no, it has two parallel pairs": "mixes-up-the-two-definitions",
+       "no, all its sides are equal": "mixes-up-the-two-definitions"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On this page: exactly one pair. Is a rectangle a trapezoid here?",
+      "a": "no, two pairs are parallel",
+      "no": {
+       "yes, one pair is parallel": "mixes-up-the-two-definitions",
+       "yes, if it is not a square": "mixes-up-the-two-definitions"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A trapezoid has a right angle.",
+      "a": "It has a second one at the same leg.",
+      "no": {
+       "All its angles are right angles.": "claims-more-than-is-given",
+       "Its two legs are equally long.": "thinks-every-trapezoid-is-isosceles"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A trapezoid has a base of 5 at the top and a base of 11 at the bottom. It is cut along its midsegment.",
+      "a": "9.5",
+      "no": {
+       "8": "gives-the-other-of-the-two",
+       "5.5": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A trapezoid is cut along its midsegment into two parts of equal height.",
+      "a": "no, the part at the longer base is larger",
+      "no": {
+       "yes, both are equally high": "thinks-equal-heights-are-enough",
+       "yes, the cut is in the middle": "thinks-equal-heights-are-enough"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two equal trapezoids, one of them turned upside down, are put together leg to leg.",
+      "a": "a parallelogram with base a + b",
+      "no": {
+       "a rectangle with base a + b": "claims-more-than-is-given",
+       "a larger trapezoid": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A shelf has parallel top and bottom boards of 40 cm and 60 cm. A board is put in, halfway up between the slanted sides.",
+      "a": "50 cm",
+      "no": {
+       "100 cm": "forgets-to-halve",
+       "20 cm": "subtracts-the-sides"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A board is put a quarter of the way up from the 60 cm base toward the 40 cm base, between straight slanted sides.",
+      "a": "55 cm",
+      "no": {
+       "50 cm": "takes-the-middle-instead",
+       "45 cm": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A trapezoid has sides 5, 5, 5 and 11. The base of 11 is parallel to a side of 5.",
+      "a": "4",
+      "no": {
+       "3": "gives-the-other-of-the-two",
+       "5": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: bases 7 and 12, height 6\nLine 2: midsegment 19 ÷ 2 = 9.5\nLine 3: area = 9.5 × 6 ÷ 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: angles at the bottom 80° and 65°\nLine 2: top left 180 − 80 = 100°\nLine 3: top right 180 − 65 = 115°\nLine 4: sum 360°",
+      "a": "All lines are right.",
+      "no": {
+       "Line 3 is wrong.": "finds-the-wrong-slip",
+       "Line 4 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: a trapezoid has a base angle of 72°\nLine 2: so the other angle at this base is 72°\nLine 3: so the upper angles are 108°",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "thinks-every-trapezoid-is-isosceles"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: midsegment 15, one base 9\nLine 2: other base = 15 − 9 = 6",
+      "a": "in line 2: twice 15, then minus 9",
+      "no": {
+       "in line 2: 15 + 9 is right": "adds-the-sides",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The legs of a trapezoid are made longer until they meet at P. The shorter base is half of the longer one.",
+      "a": "its midsegment",
+      "no": {
+       "its median": "mixes-up-median-and-midsegment",
+       "its height": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The midsegment is exactly as long as the shorter base.",
+      "a": "This is no trapezoid on this page.",
+      "no": {
+       "It is an isosceles trapezoid.": "thinks-every-trapezoid-is-isosceles",
+       "The longer base is twice as long.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-on-the-fold",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "4",
+      "q": "7",
+      "h": "8",
+      "a": "8",
+      "b": "14",
+      "m": "11",
+      "l": "8.5",
+      "s": "88"
+     },
+     {
+      "p": "3",
+      "q": "8",
+      "h": "9",
+      "a": "6",
+      "b": "16",
+      "m": "11",
+      "l": "10.3",
+      "s": "99"
+     },
+     {
+      "p": "5",
+      "q": "9",
+      "h": "12",
+      "a": "10",
+      "b": "18",
+      "m": "14",
+      "l": "12.6",
+      "s": "168"
+     },
+     {
+      "p": "4",
+      "q": "8",
+      "h": "6",
+      "a": "8",
+      "b": "16",
+      "m": "12",
+      "l": "7.2",
+      "s": "72"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a sheet corner for right angles, a pencil, round-tip scissors",
+   "setup": "fold the sheet once; on the fold mark two points {h} cm apart; from the upper one draw {p} cm at a right angle to the fold, from the lower one {q} cm; join the two ends; cut through both layers and open",
+   "ask": "how long are the bases? ({a} cm and {b} cm) | which sides, angles and diagonals must be equal, because one half lies on the other? | fold the top base down onto the bottom base: the crease joins the middles of the legs; measure it ({m} cm) and compare with the mean of the bases | calculate the area ({s} square cm) and the legs (about {l} cm) | fold along one diagonal: where do you see half of each base on the midsegment? | draw a trapezoid with unequal legs next to it: which of your results still hold?",
+   "watch": [
+    {
+     "see": "the crease comes out slanted:",
+     "means": "the bases do not lie on each other in full",
+     "next": "match the fold line first, then the bases"
+    },
+    {
+     "see": "the legs are calculated with the whole difference of the bases:",
+     "means": "it is shared by both sides",
+     "next": "how far does the longer base stick out on one side?"
+    },
+    {
+     "see": "equal angles are claimed for every trapezoid:",
+     "means": "they come from the fold, and only equal legs give a fold line",
+     "next": "look at the trapezoid with unequal legs"
+    },
+    {
+     "see": "the mean is explained with the diagonal:",
+     "means": "two midsegments of triangles: half of one base and half of the other",
+     "next": "does this need equal legs?"
+    }
+   ],
+   "safety": "round-tip scissors at a table"
+  }
+ ],
+ "left_out": {
+  "first look at trapezoids and their area": "area-of-trapezoids",
+  "sorting all four-sided figures": "classifying-quadrilaterals"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trapezoid"
+ ],
+ "lines": {
+  "asn": "On this page a trapezoid has exactly one pair of parallel sides. Is the sentence true for every trapezoid, for some, or for none? Tap one. Then tap the check mark.",
+  "asn.always": "It follows from the one pair of parallel sides.",
+  "asn.some": "You can draw one where it is true and one where it is false.",
+  "asn.never": "It would go against exactly one pair of parallel sides.",
+  "asn.w4": "If the parallel sides were equal, it would be a parallelogram.",
+  "asn.w7": "The straight way between the bases is the shortest.",
+  "asn.w9": "Each leg has 180° at its two ends.",
+  "asn.w12": "Only if one leg stands upright on the bases.",
+  "asn.w13": "Only in an isosceles trapezoid.",
+  "asn.w15": "For example sides of 5, 5 and 5 with a base of 8.",
+  "asn.w23": "Then it would be a rectangle.",
+  "asn.w24": "At the same leg there is a second one: 180 − 90 = 90.",
+  "asn.w28": "That happens in parallelograms.",
+  "asn.w29": "Two of them would lie at one leg and make less than 180°.",
+  "asn.w30": "Then it would be a parallelogram.",
+  "trz.i1": "How long is the midsegment? Tap one. Then tap the check mark.",
+  "trz.i1.why": "(6 + 14) ÷ 2.",
+  "trz.i2": "How long is the other base? Tap one. Then tap the check mark.",
+  "trz.i2.why": "Twice 11 is 22, and 22 − 8 = 14.",
+  "trz.i3": "How long is the longer base? Tap one. Then tap the check mark.",
+  "trz.i3.why": "x + (x + 6) = 26, so x = 10.",
+  "trz.i4": "What is x? Tap one. Then tap the check mark.",
+  "trz.i4.why": "2x + 6 = 26.",
+  "trz.i5": "How large is the angle at the upper left? Tap one. Then tap the check mark.",
+  "trz.i5.why": "Both lie at the same leg: together 180°.",
+  "trz.i6": "What are the other three? Tap one. Then tap the check mark.",
+  "trz.i6.why": "The two at one base are equal, the two at one leg make 180°.",
+  "trz.i7": "What are the upper ones? Tap one. Then tap the check mark.",
+  "trz.i7.why": "Each is 180° minus the angle at its own leg.",
+  "trz.i8": "How large is the area? Tap one. Then tap the check mark.",
+  "trz.i8.why": "The midsegment is already the mean of the bases.",
+  "trz.i9": "How long is the other base? Tap one. Then tap the check mark.",
+  "trz.i9.why": "The midsegment is 60 ÷ 5 = 12, and 24 − 9 = 15.",
+  "trz.i10": "How long are its two parts, if the bases are 6 and 14? Tap one. Then tap the check mark.",
+  "trz.i10.why": "In each triangle the part is a midsegment: half of 6 and half of 14.",
+  "trz.i11": "What follows? Tap one. Then tap the check mark.",
+  "trz.i11.why": "Half of a plus half of b.",
+  "trz.i12": "How long is each leg? Tap one. Then tap the check mark.",
+  "trz.i12.why": "The longer base sticks out by 6 in all, 3 on each side: 3² + 4² = 25.",
+  "trz.i13": "How high is it? Tap one. Then tap the check mark.",
+  "trz.i13.why": "(20 − 10) ÷ 2 = 5, and 169 − 25 = 144.",
+  "trz.i14": "Why are they equal? Tap one. Then tap the check mark.",
+  "trz.i14.why": "Shared base, equal legs, equal base angles: SAS.",
+  "trz.i15": "What changes? Tap one. Then tap the check mark.",
+  "trz.i15.why": "Both books agree on everything that follows from one parallel pair.",
+  "trz.i16": "What does that book say? Tap one. Then tap the check mark.",
+  "trz.i16.why": "At least one means one or two.",
+  "trz.i17": "What is right? Tap one. Then tap the check mark.",
+  "trz.i17.why": "Exactly one means one and no more.",
+  "trz.i18": "What do you know? Tap one. Then tap the check mark.",
+  "trz.i18.why": "180 − 90 = 90.",
+  "trz.i19": "How long is the midsegment of the lower part? Tap one. Then tap the check mark.",
+  "trz.i19.why": "The lower part has the bases 8 and 11.",
+  "trz.i20": "Are the parts equal in area? Tap one. Then tap the check mark.",
+  "trz.i20.why": "With bases 5 and 11: midsegments 6.5 and 9.5.",
+  "trz.i21": "Which shape do they make? Tap one. Then tap the check mark.",
+  "trz.i21.why": "So the area of one is half of (a + b) × height.",
+  "trz.i22": "How long must it be? Tap one. Then tap the check mark.",
+  "trz.i22.why": "It is the midsegment.",
+  "trz.i23": "How long must it be? Tap one. Then tap the check mark.",
+  "trz.i23.why": "The width shrinks evenly, by 20 cm in all. A quarter of that is 5.",
+  "trz.i24": "How high is it? Tap one. Then tap the check mark.",
+  "trz.i24.why": "(11 − 5) ÷ 2 = 3 on each side: 25 − 9 = 16.",
+  "trz.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trz.i25.why": "The half is already in the 9.5. The area is 57.",
+  "trz.i26": "What is true? Tap one. Then tap the check mark.",
+  "trz.i26.why": "80 + 65 + 100 + 115 = 360.",
+  "trz.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trz.i27.why": "That needs equal legs. Only the upper angle at the same leg is sure.",
+  "trz.i28": "Where is the mistake? Tap one. Then tap the check mark.",
+  "trz.i28.why": "30 − 9 = 21. The mean of 9 and 21 is 15.",
+  "trz.i29": "What is the shorter base in the large triangle? Tap one. Then tap the check mark.",
+  "trz.i29.why": "It is parallel to the longer base and half as long.",
+  "trz.i30": "What do you know? Tap one. Then tap the check mark.",
+  "trz.i30.why": "Then both bases would be equal, and it would be a parallelogram.",
+  "asn.w27": "It is the mean of the two bases, so it lies between them.",
+  "asn.w2": "Every four-sided figure has 360° in all.",
+  "asn.w25": "The fourth would be 360 − 270 = 90° too."
+ }
+}

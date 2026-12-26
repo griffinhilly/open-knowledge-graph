@@ -1,0 +1,599 @@
+{
+ "topic": "polynomials-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a sum of terms; each is a number times a power of x with a whole exponent from 0 up",
+  "not": "no x in a denominator, under a root or in an exponent; a number under a root is fine",
+  "degree": "the largest exponent left after combining; a number other than 0 has degree 0",
+  "order": "standard form goes from the largest exponent down",
+  "names": "one, two, three terms: monomial, binomial, trinomial",
+  "closed": "adding, subtracting and multiplying polynomials gives polynomials; dividing need not"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads the degree and the leading coefficient, whatever the order"
+  },
+  "simp": {
+   "claim": "produce",
+   "does": "combines like terms with x²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "judges expressions, reads degree and terms, and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "lays polynomials with paper pieces and sees why unlike terms stay apart"
+  }
+ },
+ "errors": {
+  "counts-terms-for-the-degree": {
+   "looks": "counts the terms instead of reading the exponent",
+   "suggests": "the degree is the largest exponent",
+   "next": "circle the exponents"
+  },
+  "takes-the-first-term": {
+   "looks": "reads the first term, not the one with the largest exponent",
+   "suggests": "the terms may stand in any order",
+   "next": "put them in order first"
+  },
+  "shuts-out-odd-numbers": {
+   "looks": "rejects fractions, roots or negative numbers as coefficients",
+   "suggests": "only the exponents of x must be whole and not negative",
+   "next": "look at x, not at the numbers"
+  },
+  "reads-before-combining": {
+   "looks": "reads the degree before like terms are combined",
+   "suggests": "the largest terms may cancel",
+   "next": "combine first"
+  },
+  "misses-a-hidden-exponent": {
+   "looks": "does not see that x below or under a root is not allowed",
+   "suggests": "1/x is x⁻¹, and √x is no whole power",
+   "next": "write it as a power"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "thinks-all-powers-are-needed": {
+   "looks": "expects every power to appear",
+   "suggests": "a missing power has the coefficient 0",
+   "next": "write 0x² in the gap"
+  },
+  "mixes-up-base-and-exponent": {
+   "looks": "takes x in the exponent like x in the base",
+   "suggests": "2ˣ and x² are different things",
+   "next": "work out both for x = 3"
+  },
+  "thinks-x-must-appear": {
+   "looks": "rejects a plain number",
+   "suggests": "it is a number times x⁰",
+   "next": "write 8 as 8 · x⁰"
+  },
+  "takes-the-number-for-the-degree": {
+   "looks": "takes a coefficient for the degree",
+   "suggests": "the degree is an exponent",
+   "next": "circle the exponents"
+  },
+  "takes-the-exponent-for-the-count": {
+   "looks": "takes the degree for the number of terms",
+   "suggests": "terms are counted between plus and minus signs",
+   "next": "underline each term"
+  },
+  "keeps-the-numbers-in-place": {
+   "looks": "moves the powers but not their numbers",
+   "suggests": "a number belongs to its power",
+   "next": "draw a ring around each whole term, then move it"
+  },
+  "forgets-that-terms-can-cancel": {
+   "looks": "forgets that leading terms can cancel",
+   "suggests": "x³ and −x³ add up to 0",
+   "next": "add x³ + x and −x³"
+  },
+  "takes-the-letter-away": {
+   "looks": "loses the letters on the way",
+   "suggests": "like terms keep their letters",
+   "next": "write each term with its letter"
+  },
+  "loses-a-sign": {
+   "looks": "loses one of two minus signs",
+   "suggests": "−3 · (−1) is +3",
+   "next": "put parentheses around −1"
+  },
+  "multiplies-before-the-power": {
+   "looks": "multiplies first and takes the power after",
+   "suggests": "the power belongs to x only",
+   "next": "work out 2³ first"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where something is added",
+   "suggests": "plus joins or counts, times is another step",
+   "next": "say in words what is done with the numbers, then do just that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "degree-and-leading-number",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "degree",
+     "leading"
+    ]
+   }
+  },
+  {
+   "id": "combine-and-order",
+   "can": "simp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "likeSq"
+    ]
+   }
+  },
+  {
+   "id": "is-it-a-polynomial",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "poly",
+    "items": [
+     {
+      "id": "i1",
+      "show": "4x³ − 2x + 7",
+      "a": "yes",
+      "no": {
+       "no, x² is missing": "thinks-all-powers-are-needed",
+       "no, it has a minus": "shuts-out-odd-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "5/x + 2",
+      "a": "no, x stands below",
+      "no": {
+       "yes, it has two terms": "misses-a-hidden-exponent",
+       "no, 5 is not a power": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x/5 + 2",
+      "a": "yes",
+      "no": {
+       "no, it has a fraction": "shuts-out-odd-numbers",
+       "no, x is divided": "shuts-out-odd-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "√3 · x² − 1",
+      "a": "yes",
+      "no": {
+       "no, it has a root": "shuts-out-odd-numbers",
+       "no, only whole numbers may stand at x": "shuts-out-odd-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "√x + 4",
+      "a": "no, x is under a root",
+      "no": {
+       "yes, x has no exponent": "misses-a-hidden-exponent",
+       "yes, like √3 · x + 4": "misses-a-hidden-exponent"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2ˣ + 1",
+      "a": "no, x is the exponent",
+      "no": {
+       "yes, 2 is a whole number": "mixes-up-base-and-exponent",
+       "yes, like x² + 1": "mixes-up-base-and-exponent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "8",
+      "a": "yes, of degree 0",
+      "no": {
+       "no, x is missing": "thinks-x-must-appear",
+       "yes, of degree 8": "takes-the-number-for-the-degree"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "6 − x⁴ + 3x",
+      "a": "4",
+      "no": {
+       "0": "takes-the-first-term",
+       "3": "counts-terms-for-the-degree"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6 − x⁴ + 3x",
+      "a": "−1",
+      "no": {
+       "1": "loses-the-minus",
+       "6": "takes-the-first-term"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5x² + x³ − 9",
+      "a": "x³ + 5x² − 9",
+      "no": {
+       "5x³ + x² − 9": "keeps-the-numbers-in-place",
+       "x³ + 5x² + 9": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "4x² + 3x − 4x² + 1",
+      "a": "1",
+      "no": {
+       "2": "reads-before-combining",
+       "4": "takes-the-number-for-the-degree"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² + 5x + 5x + 2",
+      "a": "3",
+      "no": {
+       "2": "takes-the-exponent-for-the-count",
+       "4": "reads-before-combining"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x⁵ − 1",
+      "a": "a binomial of degree 5",
+      "no": {
+       "a monomial of degree 5": "may-be-guessing",
+       "a binomial of degree 2": "counts-terms-for-the-degree"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "−2x⁷",
+      "a": "a monomial of degree 7",
+      "no": {
+       "a monomial of degree −2": "takes-the-number-for-the-degree",
+       "a binomial of degree 7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Pia: A trinomial always has degree 3.",
+      "a": "x² + x + 1",
+      "no": {
+       "x³ + x + 1": "does-not-test-the-claim",
+       "x³ + 1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pia: The largest number is the leading coefficient.",
+      "a": "2x³ + 9x",
+      "no": {
+       "9x³ + 2x": "does-not-test-the-claim",
+       "9x³ + 9x": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(x² + 3x) + (2x² − x)",
+      "a": "3x² + 2x",
+      "no": {
+       "3x⁴ + 2x²": "adds-the-exponents",
+       "5x²": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(5x² + 2x) − (3x² − 4x)",
+      "a": "2x² + 6x",
+      "no": {
+       "2x² − 2x": "minus-reaches-one-part-only",
+       "2x + 6": "takes-the-letter-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two polynomials of degree 3 are added.",
+      "a": "4",
+      "no": {
+       "1": "forgets-that-terms-can-cancel",
+       "3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two polynomials of degree 3 are multiplied.",
+      "a": "6",
+      "no": {
+       "3": "may-be-guessing",
+       "9": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A polynomial is divided by a polynomial.",
+      "a": "sometimes a polynomial",
+      "no": {
+       "always a polynomial": "claims-too-much",
+       "never a polynomial": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "p(x) = x² − 3x + 2",
+      "a": "6",
+      "no": {
+       "0": "loses-a-sign",
+       "4": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "p(x) = 2x³ − x",
+      "a": "14",
+      "no": {
+       "10": "multiplies-base-and-exponent",
+       "62": "multiplies-before-the-power"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "3x² + 2x + 5 for x = 10",
+      "a": "325",
+      "no": {
+       "85": "multiplies-base-and-exponent",
+       "3,025": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A square with side x and a strip x long and 4 wide",
+      "a": "x² + 4x",
+      "no": {
+       "4x³": "multiplies-instead",
+       "2x + 4": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 7 + 2x² − x\nLine 2: standard form: 2x² + x + 7\nLine 3: degree 2, three terms",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 3x² + 5x + x²\nLine 2: 4x² + 5x\nLine 3: 9x³",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: x³ − 4x + x³ + 1\nLine 2: 2x³ − 4x + 1\nLine 3: leading coefficient 2, degree 3",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: (x + 2) − (x² − x)\nLine 2: x + 2 − x² − x\nLine 3: −x² + 2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "kx² + 3x − 5x² has degree 1.",
+      "a": "5",
+      "no": {
+       "0": "reads-before-combining",
+       "−5": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "area-pieces",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "x² + 2x + 3",
+      "q": "2x² + x + 1",
+      "s": "3x² + 3x + 4",
+      "d": "degree 2, three terms"
+     },
+     {
+      "p": "2x² + 4x",
+      "q": "x² + 5",
+      "s": "3x² + 4x + 5",
+      "d": "degree 2, three terms"
+     },
+     {
+      "p": "3x + 2",
+      "q": "4x + 6",
+      "s": "7x + 8",
+      "d": "degree 1, two terms"
+     },
+     {
+      "p": "x² + 6",
+      "q": "3x² + 2",
+      "s": "4x² + 8",
+      "d": "degree 2, two terms"
+     },
+     {
+      "p": "2x² + x + 4",
+      "q": "2x² + 5x + 1",
+      "s": "4x² + 6x + 5",
+      "d": "degree 2, three terms"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, scissors; cut 6 large squares (side as long as you like, the same for all; this side is x), 10 strips (x long, 1 cm wide) and 10 small squares (1 cm by 1 cm); pick a side that is not a whole number of cm",
+   "setup": "the polynomials are {p} and {q}",
+   "ask": "name the pieces by their area: x², x and 1 | lay {p}, then {q} beside it | push them together and sort: the sum is {s} | why can you not trade a strip for a large square, or strips for small squares? | name the degree and the number of terms of the sum: {d} | now take {p} away from the sum again; what is left? | write one sentence: what do “like terms” look like in paper?",
+   "watch": [
+    {
+     "see": "strips were traded for small squares",
+     "means": "the side x happened to be a whole number of cm",
+     "next": "x stands for any length; the pieces must stay apart"
+    },
+    {
+     "see": "the sum has x⁴ in it",
+     "means": "the exponents were added",
+     "next": "two large squares are still two large squares"
+    },
+    {
+     "see": "the degree is given as the number of pieces",
+     "means": "pieces were counted",
+     "next": "which kind of piece has the largest exponent?"
+    },
+    {
+     "see": "all fits",
+     "means": "like terms are pieces of one shape",
+     "next": "lay a rectangle from one large square, 3 strips and 2 small squares"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "multiplying polynomials": "its own page",
+  "fresh tasks “polynomial or not”": "no generator; the game has them"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials"
+ ],
+ "lines": {
+  "poly.i1": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i1.why": "Whole exponents 3, 1 and 0. A power may be missing.",
+  "poly.i2": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i2.why": "5/x is 5x⁻¹.",
+  "poly.i3": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i3.why": "x/5 is (1/5) · x. Only a letter below is not allowed.",
+  "poly.i4": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i4.why": "The root is only over the 3, which is a number.",
+  "poly.i5": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i5.why": "The root of x is not a whole power of x.",
+  "poly.i6": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i6.why": "In a polynomial x is the base.",
+  "poly.i7": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i7.why": "8 = 8x⁰.",
+  "poly.i8": "What is the degree? Tap one. Then tap the check mark.",
+  "poly.i8.why": "The largest exponent counts, wherever it stands.",
+  "poly.i9": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "poly.i9.why": "It belongs to −x⁴, which is −1 · x⁴.",
+  "poly.i10": "Which one is in standard form? Tap one. Then tap the check mark.",
+  "poly.i10.why": "From the largest exponent down. Each term keeps its sign.",
+  "poly.i11": "What is the degree? Tap one. Then tap the check mark.",
+  "poly.i11.why": "The terms with x² cancel: 3x + 1.",
+  "poly.i12": "How many terms has it, simplified? Tap one. Then tap the check mark.",
+  "poly.i12.why": "x² + 10x + 2.",
+  "poly.i13": "What is it called? Tap one. Then tap the check mark.",
+  "poly.i13.why": "Two terms, largest exponent 5.",
+  "poly.i14": "What is it called? Tap one. Then tap the check mark.",
+  "poly.i14.why": "It is one term, and its exponent is 7. The −2 is the coefficient.",
+  "poly.i15": "What breaks this? Tap one. Then tap the check mark.",
+  "poly.i15.why": "Three terms, but degree 2. The last one has only two terms.",
+  "poly.i16": "What breaks this? Tap one. Then tap the check mark.",
+  "poly.i16.why": "The leading coefficient is 2, at x³.",
+  "poly.i17": "What is the sum? Tap one. Then tap the check mark.",
+  "poly.i17.why": "Like terms are counted. The exponents stay.",
+  "poly.i18": "What is the difference? Tap one. Then tap the check mark.",
+  "poly.i18.why": "Every sign in the second parentheses changes: + 4x.",
+  "poly.i19": "Which degree can the sum not have? Tap one. Then tap the check mark.",
+  "poly.i19.why": "The terms with x³ may cancel, but no larger power can appear.",
+  "poly.i20": "Which degree has the product? Tap one. Then tap the check mark.",
+  "poly.i20.why": "The leading terms give x³ · x³ = x⁶, and nothing cancels it.",
+  "poly.i21": "What comes out? Tap one. Then tap the check mark.",
+  "poly.i21.why": "x² / x = x (for x not 0), but 1 / x is not one.",
+  "poly.i22": "What is p(−1)? Tap one. Then tap the check mark.",
+  "poly.i22.why": "1 + 3 + 2.",
+  "poly.i23": "What is p(2)? Tap one. Then tap the check mark.",
+  "poly.i23.why": "2 · 8 − 2.",
+  "poly.i24": "What is its value? Tap one. Then tap the check mark.",
+  "poly.i24.why": "300 + 20 + 5. A number like 325 is built the same way.",
+  "poly.i25": "Which polynomial is the whole area? Tap one. Then tap the check mark.",
+  "poly.i25.why": "x · x for the square and 4 · x for the strip.",
+  "poly.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i26.why": "The term is −x: 2x² − x + 7.",
+  "poly.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i27.why": "x² and x are not like terms. Stop at line 2.",
+  "poly.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i28.why": "x³ + x³ is 2x³.",
+  "poly.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i29.why": "−(−x) = +x, so it is −x² + 2x + 2.",
+  "poly.i30": "What is k? Tap one. Then tap the check mark.",
+  "poly.i30.why": "The terms with x² must cancel."
+ }
+}

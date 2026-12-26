@@ -1,0 +1,180 @@
+{
+ "title": "Writing about causes",
+ "intro": "You are learning to check a claim that one thing made another. Two things that go together may have another explanation.",
+ "errors": {
+  "else-as-t": {
+   "means": "A new thing in the note may look like a third cause.",
+   "next": "Check whether it touches both sides or only one."
+  },
+  "else-as-r": {
+   "means": "Two linked things can look as if the arrow goes either way.",
+   "next": "Ask which one was there first."
+  },
+  "else-as-g": {
+   "means": "A likely claim can seem shown.",
+   "next": "Ask whether anything else was different too."
+  },
+  "else-as-c": {
+   "means": "A careful note may sound like chance.",
+   "next": "Count the cases in the note. Are there more than a few?"
+  },
+  "need-as-n": {
+   "means": "An important thing can sound needed.",
+   "next": "Check whether the text names another way that works without it."
+  },
+  "need-as-s": {
+   "means": "The result comes in this example, so you called the thing enough.",
+   "next": "Ask whether it always comes or only sometimes."
+  },
+  "need-as-b": {
+   "means": "A close link can feel like both.",
+   "next": "Test both halves. Does it always work with it? Never without it?"
+  },
+  "need-as-h": {
+   "means": "Other things are named too, so you called it only a help.",
+   "next": "Look for “never without it” or “always with it.”"
+  }
+ },
+ "tasks": {
+  "what-else-could-it-be": {
+   "title": "What else could it be?",
+   "about": "This checks that you can find the other explanation that a note points to."
+  },
+  "needed-enough-or-a-help": {
+   "title": "Needed or enough?",
+   "about": "This checks that you can tell needed causes, enough causes and helping causes apart."
+  },
+  "one-claim-four-doubts": {
+   "title": "One claim, four doubts",
+   "materials": "paper and pencil",
+   "setup": "Made-up notes:\n{n}\nA claim:\n“{c}”",
+   "say": "Draw an arrow from the cause to the effect.\nDraw the other possibilities: a third thing with arrows to both, the arrow turned round, or only chance.\nUnder each drawing, write what it would mean here. For the third thing, compare:\n{t}.\nSay how one could find out. What would you compare, and what would stay the same?\nWrite one sentence that says no more than the notes show. Use “may,” “goes together with” or “came after.”\nCheck three marks:\nYour third thing touches both sides.\nYour test changes only one thing.\nYour sentence does not say “because.”",
+   "watch": [
+    {
+     "see": "If your third thing touches only one side.",
+     "means": "It cannot explain why the two go together.",
+     "next": "Draw both arrows from it, and say each one aloud."
+    },
+    {
+     "see": "If you turned the arrow and it makes no sense.",
+     "means": "That is good, for you can cross this one out.",
+     "next": "Write why, and go on."
+    },
+    {
+     "see": "If your test only compares before and after.",
+     "means": "Other things change with time too.",
+     "next": "Add a second group that gets nothing new."
+    },
+    {
+     "see": "If your sentence sounds weak to you.",
+     "means": "It is as strong as the notes.",
+     "next": "Ask what you would need to find out to write “because.”"
+    }
+   ]
+  },
+  "hunt-for-because": {
+   "title": "Hunt for “because”",
+   "materials": "{t}, paper and pencil",
+   "setup": "Take {t}.",
+   "say": "Underline each word that claims a cause: “because,” “so,” “due to,” “thanks to,” “made,” “led to” or “that is why.”\nChoose three of them. For each, write: “A made B.”\nAsk: could it be a third thing, the other way round, or chance? Does the text tell how this is known?\nWrite beside each one: shown, likely or only said.\nRewrite the weakest one so that it says only what is known.\nCheck two marks:\nEach of the three has its two sides, A and B.\nThe new sentence uses a more careful word than the old one.",
+   "watch": [
+    {
+     "see": "If you find no such word.",
+     "means": "A cause can also hide in a verb such as “ruined” or “saved.”",
+     "next": "Look at the verbs."
+    },
+    {
+     "see": "If “so” does not mean a cause here.",
+     "means": "Phrases like “so tired” and “so far” use it in other ways.",
+     "next": "Put “for this reason” in its place, and see whether it fits."
+    },
+    {
+     "see": "If all three are only said.",
+     "means": "Short texts often leave the proof out, which does not make them false.",
+     "next": "Note what you would ask the writer."
+    },
+    {
+     "see": "If it is a story, not a report.",
+     "means": "Stories make their own causes.",
+     "next": "Choose another text."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "else": "Somebody claims a cause. What does the note show? Tap one. Then tap the check mark.",
+  "else.t": "the note names something that works on both sides",
+  "else.r": "the note shows that the supposed effect came first or brings the supposed cause",
+  "else.g": "the note tells of a fair comparison or of many tries in which only this one thing changed",
+  "else.c": "the note shows that it was seen only once or twice",
+  "else.t1": "The sun brings on both.",
+  "else.r1": "The drops come first, then the umbrellas.",
+  "else.g1": "The trees were alike and drawn by lot; only the net was different.",
+  "else.c1": "One test is no pattern.",
+  "else.t2": "Age makes both arms and writing grow.",
+  "else.r2": "The thefts came first and brought the guards.",
+  "else.g2": "Only the plug changed, and it was tried twelve times.",
+  "else.c2": "A dog howls now and then, and once a storm followed.",
+  "else.t3": "Fall brings both.",
+  "else.r3": "The love was there first.",
+  "else.g3": "The cups were alike except for the salt.",
+  "else.c3": "One fox on one day may have come anyway.",
+  "else.t4": "The late shift puts them on the bus and makes them tired.",
+  "else.r4": "The room gets warm first, and the thermometer follows.",
+  "else.g4": "By lot, the two groups were alike to begin with.",
+  "else.c4": "Hiccups stop by themselves, and this was one case.",
+  "else.t5": "Lying in the center brings both lamps and high prices.",
+  "else.r5": "Good bread came first, and the line followed.",
+  "else.g5": "One part was changed, and the drip was gone.",
+  "else.c5": "Two wins can happen in any shirt.",
+  "else.t6": "The cold is behind both.",
+  "else.r6": "She was calm before she was chosen.",
+  "else.g6": "Twenty towns were compared, and chance decided who got a poster.",
+  "else.c6": "One horse on one day tells little.",
+  "else.t7": "The light wakes both of them.",
+  "else.r7": "The friendship is older than the letters.",
+  "else.g7": "The bits came from one patch, and only the light was different.",
+  "else.c7": "The bus comes on most mornings without whistling.",
+  "else.t8": "Money and time can bring both the piano and the books.",
+  "else.r8": "The crows were there before it stood there.",
+  "else.g8": "Heat and glue were the same, so the damp remains.",
+  "else.c8": "Somebody wins every round.",
+  "need": "What is the thing in capitals for the result? Tap one. Then tap the check mark.",
+  "need.n": "without it nothing happens, but it does not do it alone",
+  "need.s": "it always does it, but something else can do it as well",
+  "need.b": "with it the result always comes, and without it never",
+  "need.h": "it makes the result more likely, but the result can come without it and can fail with it",
+  "need.n1": "No key, no opening; but the lever is needed as well.",
+  "need.s1": "Each switch does it alone, so neither one is needed.",
+  "need.b1": "“Whenever” and “never otherwise” are both there.",
+  "need.h1": "It works on average, not always and not only.",
+  "need.n2": "The first round is a must, and it is only a beginning.",
+  "need.s2": "It is enough, and there is another road.",
+  "need.b2": "The card decides it alone, both ways.",
+  "need.h2": "It can fail, and it can be done without.",
+  "need.n3": "Water alone, in the cold, is not enough.",
+  "need.s3": "The bucket is enough; the sand shows that it is not needed.",
+  "need.b3": "“When, and only when” says both.",
+  "need.h3": "“Usually” and last year’s rain show that it is only a help.",
+  "need.n4": "A ticket without being on time does not help.",
+  "need.s4": "It is enough, but the lie is another way off the list.",
+  "need.b4": "Lamp on, door open; lamp off, door locked.",
+  "need.h4": "Likelier is the word for a help.",
+  "need.n5": "Yeast has to be there, and warmth as well.",
+  "need.s5": "One broken bulb does it; the plug could do it, too.",
+  "need.b5": "In the book: member. Not in the book: no member.",
+  "need.h5": "Both exceptions are named.",
+  "need.n6": "They must be there, and others must join them.",
+  "need.s6": "The button shows that there need not be smoke.",
+  "need.b6": "Both cases are ruled by the same thing.",
+  "need.h6": "It is neither always nor only the voice.",
+  "need.n7": "The map was a must, but it was not all.",
+  "need.s7": "The cross is enough, but not the only reason.",
+  "need.b7": "With such a digit always, without it never.",
+  "need.h7": "It helps some people on some days.",
+  "need.n8": "Without a second player there is no duet, and without notes there is none, either.",
+  "need.s8": "Under twelve is enough; the over-seventies show it is not needed.",
+  "need.b8": "Flag and ferry always go together.",
+  "need.h8": "March shows that one can win without it, and “often” is not always."
+ }
+}

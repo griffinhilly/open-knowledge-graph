@@ -1,0 +1,977 @@
+{
+ "topic": "wittgenstein-language-games",
+ "learner": "self",
+ "understand": {
+  "q": "what do we do with a word? a word such as “Water!” does different work in different situations",
+  "name": "Ludwig Wittgenstein called such ways of using words, together with what people do meanwhile, language games",
+  "builders": "his example: a builder calls out “block,” “pillar,” “slab,” “beam,” and a helper brings the right stone",
+  "many": "his book Philosophical Investigations (printed in 1953) lists giving orders, describing, telling a story, making a joke, asking, thanking, greeting and more",
+  "family": "what do all games have in common? he answers: look and see; there are likenesses that overlap, as in a family, and no one feature in all of them",
+  "use": "for a large class of cases, he says, the meaning of a word is its use in the language; he does not say this of every case",
+  "not": "“game” does not mean that talk is not serious, or that anybody may use words as they please"
+ },
+ "can": {
+  "look": {
+   "claim": "explain",
+   "does": "finds the game that breaks a claim about all games"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sees from the situation what one and the same word is doing"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "makes one word do several kinds of work and says what the situation adds"
+  },
+  "family": {
+   "claim": "transfer",
+   "does": "looks for a common feature of all cases of a word and finds overlapping ones"
+  }
+ },
+ "errors": {
+  "breaks-nothing": {
+   "looks": "names a game that has the feature",
+   "suggests": "it is a well-known game",
+   "next": "does this game have the feature? then it does not break the claim"
+  },
+  "only-one-example": {
+   "looks": "takes a game that lacks another feature",
+   "suggests": "the lack strikes the eye",
+   "next": "read the claim again: which feature does it speak of?"
+  },
+  "taken-for-asking": {
+   "looks": "takes it for asking for something or ordering",
+   "suggests": "one word called out often is that",
+   "next": "would anybody have to bring or do something now?"
+  },
+  "taken-for-telling": {
+   "looks": "takes it for telling how things are",
+   "suggests": "the word names a thing that is there",
+   "next": "does somebody answer a question or describe something?"
+  },
+  "taken-for-warning": {
+   "looks": "takes it for a warning",
+   "suggests": "it is called out loudly",
+   "next": "is anybody in danger or about to make a mistake?"
+  },
+  "taken-for-practice": {
+   "looks": "takes it for practicing or explaining the word",
+   "suggests": "the word stands alone",
+   "next": "is it about the word itself here, or about the thing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "look-and-see",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“In every game somebody wins or loses.”",
+      "a": "ring-around-the-rosy",
+      "no": {
+       "chess with a clock": "breaks-nothing",
+       "bingo in a big hall": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“In every game somebody wins or loses.”",
+      "a": "tossing a ball to and fro",
+      "no": {
+       "beach volleyball": "breaks-nothing",
+       "checkers for two": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“In every game somebody wins or loses.”",
+      "a": "playing store",
+      "no": {
+       "ludo with four players": "breaks-nothing",
+       "tennis on grass": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“In every game at least two people play.”",
+      "a": "solitaire",
+      "no": {
+       "war, the card game": "breaks-nothing",
+       "tic-tac-toe on paper": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“In every game at least two people play.”",
+      "a": "playing with dolls",
+      "no": {
+       "tag in the schoolyard": "breaks-nothing",
+       "checkers for two": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“In every game at least two people play.”",
+      "a": "ball against a wall",
+      "no": {
+       "table tennis": "breaks-nothing",
+       "war, the card game": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“In every game a ball is used.”",
+      "a": "chess with a clock",
+      "no": {
+       "soccer on a big field": "breaks-nothing",
+       "bowling with ten pins": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“In every game a ball is used.”",
+      "a": "tag in the schoolyard",
+      "no": {
+       "tennis on grass": "breaks-nothing",
+       "beach volleyball": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“In every game a ball is used.”",
+      "a": "snakes and ladders",
+      "no": {
+       "basketball in a gym": "breaks-nothing",
+       "table tennis": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“In every game dice or cards bring in luck.”",
+      "a": "checkers for two",
+      "no": {
+       "snakes and ladders": "breaks-nothing",
+       "ludo with four players": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“In every game dice or cards bring in luck.”",
+      "a": "hopscotch by oneself",
+      "no": {
+       "ludo with four players": "breaks-nothing",
+       "war, the card game": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“In every game dice or cards bring in luck.”",
+      "a": "tennis on grass",
+      "no": {
+       "solitaire": "breaks-nothing",
+       "snakes and ladders": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“In every game one has to move about a lot.”",
+      "a": "tic-tac-toe on paper",
+      "no": {
+       "tag in the schoolyard": "breaks-nothing",
+       "beach volleyball": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“In every game one has to move about a lot.”",
+      "a": "solitaire",
+      "no": {
+       "ring-around-the-rosy": "breaks-nothing",
+       "soccer on a big field": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“In every game one has to move about a lot.”",
+      "a": "ludo with four players",
+      "no": {
+       "basketball in a gym": "breaks-nothing",
+       "tag in the schoolyard": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“In every game it is settled when the game is over.”",
+      "a": "tossing a ball to and fro",
+      "no": {
+       "chess with a clock": "breaks-nothing",
+       "beach volleyball": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“In every game it is settled when the game is over.”",
+      "a": "playing with dolls",
+      "no": {
+       "tic-tac-toe on paper": "breaks-nothing",
+       "bingo in a big hall": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“In every game it is settled when the game is over.”",
+      "a": "ball against a wall",
+      "no": {
+       "bowling with ten pins": "breaks-nothing",
+       "checkers for two": "breaks-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Chess with a clock and tennis on grass",
+      "a": "somebody wins or loses",
+      "no": {
+       "a ball is used": "only-one-example",
+       "one has to move about a lot": "only-one-example"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tennis on grass and ball against a wall",
+      "a": "a ball is used",
+      "no": {
+       "somebody wins or loses": "only-one-example",
+       "at least two people play": "only-one-example"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ring-around-the-rosy and tag in the schoolyard",
+      "a": "one has to move about a lot",
+      "no": {
+       "somebody wins or loses": "only-one-example",
+       "a ball is used": "only-one-example"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Solitaire and snakes and ladders",
+      "a": "dice or cards bring in luck",
+      "no": {
+       "at least two people play": "only-one-example",
+       "one has to move about a lot": "only-one-example"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Playing store and chess with a clock",
+      "a": "at least two people play",
+      "no": {
+       "somebody wins or loses": "only-one-example",
+       "it is settled when the game is over": "only-one-example"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bowling with ten pins and checkers for two",
+      "a": "it is settled when the game is over",
+      "no": {
+       "a ball is used": "only-one-example",
+       "dice or cards bring in luck": "only-one-example"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(Chess: somebody wins. Tennis: somebody wins, and there is a ball. Playing ball alone: there is a ball.)",
+      "a": "chess and playing ball alone need not share any",
+      "no": {
+       "all three of them must share the winner": "only-one-example",
+       "all three of them must share the ball": "only-one-example"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a family some have the same nose, others the same walk, others the same eyes. Nobody has all of it.",
+      "a": "likenesses that overlap",
+      "no": {
+       "one feature that all share": "breaks-nothing",
+       "games that are played at home": "only-one-example"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A builder calls out “Slab!” The helper brings one. They have only four words, and each is used in this way.",
+      "a": "it gets the slab brought",
+      "no": {
+       "it only describes the slab": "only-one-example",
+       "it asks what a slab is": "only-one-example"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(He writes about this in Philosophical Investigations, number 66.)",
+      "a": "to look and see whether it is so",
+      "no": {
+       "to make a rule that settles it for good": "only-one-example",
+       "to give up the word “game”": "only-one-example"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Wittgenstein's list has orders, reports, jokes, thanks, greetings and more.",
+      "a": "words together with what people do",
+      "no": {
+       "only play with words, such as puns": "only-one-example",
+       "only talk that is not meant seriously": "only-one-example"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(Philosophical Investigations, number 43)",
+      "a": "in many cases, though not all, meaning is use",
+      "no": {
+       "each person settles for themselves what a word means": "only-one-example",
+       "a word means the thing that it names, always": "only-one-example"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-many-uses",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "a": "it gets somebody to bring or do something",
+     "s": "it tells how something is, or answers a question about things",
+     "w": "it warns",
+     "p": "it is about the word itself: learning, spelling, rhyming, translating"
+    },
+    "items": [
+     {
+      "t": "“Water!”\nAt the table Mia holds out her empty glass to her brother.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Water!”\n“Anything in this bottle?” asks the guard. Mia answers.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Water!”\nMia sees that her friend is about to set the paper bag down in a puddle.",
+      "g": "w",
+      "w": "r3",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Water!”\nThe teacher holds up a card in the language class, and all say it together.",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“Scissors!”\nThe doctor holds out a hand without looking up.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Scissors!”\n“What did you forget?” asks Dad in the car. Tom slaps his forehead.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Scissors!”\nTom is about to sit down on the sofa where they lie open.",
+      "g": "w",
+      "w": "r7",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Scissors!”\n“How do you spell that, with s or with sc?” Tom says it slowly to himself.",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“Ball!”\nOn the field Lea stands free and waves both arms.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Ball!”\n“Guess what is in the parcel!” Lea feels it and guesses.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Ball!”\nSomething round flies toward the people on the blanket. Lea shouts.",
+      "g": "w",
+      "w": "r11",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Ball!”\nA small child is learning to talk and says “baw.” Lea says it once more, very clearly.",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“The door!”\nIt is cold. Grandpa looks at Finn and rubs his arms.",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The door!”\n“Which part of the house is still to be painted?” Finn answers.",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The door!”\nFinn walks backward with a box and does not see that it is swinging toward him.",
+      "g": "w",
+      "w": "r15",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The door!”\n“Say it with the th at the front of the mouth,” says the speech teacher.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“Light!”\nEverybody is in place on the stage. The director calls toward the back.",
+      "g": "a",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Light!”\n“Is the suitcase heavy or light?” Ana lifts it with one finger.",
+      "g": "s",
+      "w": "r18",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Light!”\nAna wants to cross. Her aunt pulls her back and points at the red signal.",
+      "g": "w",
+      "w": "r19",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Light!”\n“It rhymes with night,” says Ana, and writes it into her poem.",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“Bread!”\nIn the kitchen all hands are busy. The cook calls toward the pantry.",
+      "g": "a",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Bread!”\n“Mm, I smell something good. Guess?” Omar beams and answers.",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Bread!”\nOmar has put slices into the toaster and forgotten them. Smoke comes. His sister calls.",
+      "g": "w",
+      "w": "r23",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Bread!”\n“What is brot in English?” asks the guest from Vienna. Omar tells her.",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“The rope!”\nThe boat drifts to the landing. The skipper stretches out an arm toward Kim.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The rope!”\n“What did the thief use to climb up?” Kim has found it out.",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The rope!”\nIt is stretched across the path, and Kim is running toward it in the dark.",
+      "g": "w",
+      "w": "r27",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The rope!”\nKim turns the page of the sailing book and learns the names of the parts by heart.",
+      "g": "p",
+      "w": "r28",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“Music!”\nThe dancers are ready. Rosa nods to the man at the piano.",
+      "g": "a",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Music!”\n“And your favorite subject?” Rosa does not have to think.",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“Music!”\n“With c or with ck at the end?” Rosa mumbles it and writes.",
+      "g": "p",
+      "w": "r31",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“The step!”\nGrandma is reading as she walks and does not see that the floor goes down here.",
+      "g": "w",
+      "w": "r32",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The step!”\n“Where did you lose the key?” Ben remembers: it was in front of the house.",
+      "g": "s",
+      "w": "r33",
+      "e": {
+       "a": "taken-for-asking",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The step!”\n“Is it step or stair when I mean just one?” asks a girl who is learning English. Ben tells her.",
+      "g": "p",
+      "w": "r34",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "w": "taken-for-warning"
+      }
+     },
+     {
+      "t": "“The ladder!”\nUp on the roof the roofer finds that somebody has carried it off. She calls down.",
+      "g": "a",
+      "w": "r35",
+      "e": {
+       "s": "taken-for-telling",
+       "w": "taken-for-warning",
+       "p": "taken-for-practice"
+      }
+     },
+     {
+      "t": "“The ladder!”\nIt begins to slide while a painter is standing under it.",
+      "g": "w",
+      "w": "r36",
+      "e": {
+       "a": "taken-for-asking",
+       "s": "taken-for-telling",
+       "p": "taken-for-practice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-play",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "“Coat!”",
+      "s": "a cloakroom; a cold street; a word test; paint on a wall",
+      "x": "asking for one; reminding somebody; practicing; telling about the layer of paint"
+     },
+     {
+      "w": "“Ten!”",
+      "s": "an auction; a countdown; a shop; a dance contest",
+      "x": "offering; counting; saying how many; giving a mark"
+     },
+     {
+      "w": "“Out!”",
+      "s": "a baseball field; a kitchen with a wet dog in it; a hospital desk",
+      "x": "a ruling; an order; an answer to “Is the doctor in?”"
+     },
+     {
+      "w": "“Well?”",
+      "s": "after a test; at a door; beside a hole in the ground",
+      "x": "asking for news; urging somebody; asking what it is"
+     },
+     {
+      "w": "“Table.”",
+      "s": "a furniture store; a restaurant by telephone; a riddle",
+      "x": "telling what one wants; asking for a place; giving the answer"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one word or call: {w}\nplaces: {s}",
+   "ask": "write for each place a tiny scene of two sentences in which somebody says this and nothing else | write beside it what the word does there; compare: {x} | find one more place in which it does something new | what did you have to know about the scene: who, where, what are they doing together? | choose one scene and swap the word for a whole sentence that does the same | would a dictionary have helped you? with what, and with what not?",
+   "watch": [
+    {
+     "see": "all your scenes are orders",
+     "means": "a word called out alone tempts you to that",
+     "next": "let somebody ask a question first; then the word is an answer"
+    },
+    {
+     "see": "you explain the word instead of the scene",
+     "means": "today it is about what happens",
+     "next": "write what the other does after hearing it"
+    },
+    {
+     "see": "you find a place where nobody would understand it",
+     "means": "good",
+     "next": "what is missing there so that one could go on?"
+    },
+    {
+     "see": "you say: “Then a word can mean anything”",
+     "means": "try it: can “Coat!” mean “Thank you” in your street?",
+     "next": "what stands in the way is the shared custom"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "family-of-a-word",
+   "can": "family",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "game",
+      "e": "chess, tag, solitaire, ring-around-the-rosy, tennis",
+      "f": "winner, ball, several players, rules, fun, moving"
+     },
+     {
+      "w": "tool",
+      "e": "hammer, glue, ruler, tape measure, sandpaper, a computer program",
+      "f": "one holds it, it changes something, it measures, it is hard"
+     },
+     {
+      "w": "sport",
+      "e": "running, chess, fishing, dancing, sailing",
+      "f": "one gets out of breath, winner, rules, team, equipment"
+     },
+     {
+      "w": "music",
+      "e": "a lullaby, drumming, a film score, birdsong, an alarm tune",
+      "f": "melody, beat, made by people, one listens for pleasure"
+     },
+     {
+      "w": "vehicle",
+      "e": "bicycle, sled, elevator, ship, skateboard",
+      "f": "wheels, motor, carries people, goes from place to place"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the word: {w}\ncases: {e}",
+   "ask": "draw a table: the cases down the side, features across the top; for a start: {f} | put a cross where a case has the feature; add two features of your own | is there a column with a cross everywhere? if so: does something else also have this feature that does not belong here? | join the cases that share a feature with a line; is there a way from each to each? | write down what you see: one common feature, overlapping likenesses, or something in between | think of an odd case that some would count in and others not; does this make the word useless?",
+   "watch": [
+    {
+     "see": "you find a feature that all have",
+     "means": "that can happen; Wittgenstein says: look and see",
+     "next": "test it with a stranger case, then with something that does not belong"
+    },
+    {
+     "see": "a cross is hard to decide",
+     "means": "so the feature itself has blurred edges",
+     "next": "write “partly” and go on"
+    },
+    {
+     "see": "everything seems to hang together with everything",
+     "means": "features such as “exists” are too wide",
+     "next": "take only features that some things do not have"
+    },
+    {
+     "see": "you think: “A word without a definition is no good”",
+     "means": "you have used it well for years",
+     "next": "ask yourself what a sharp border would be needed for: a contest, a law?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one point, one word: what does it mean?": "ostensive-definition",
+  "what makes a use right": "rule-following-and-meaning",
+  "a private word": "wittgenstein-private-language-argument",
+  "making something so by saying it": "performativity-and-language and the speech-act pages"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/wittgenstein/",
+  "https://iep.utm.edu/wittgens/",
+  "table of games and features gone through by script"
+ ],
+ "lines": {
+  "g1.i1": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i1.why": "Everybody turns and falls down. Nobody wins and nobody loses.",
+  "g1.i2": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i2.why": "One throws, one catches, and nobody counts.",
+  "g1.i3": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i3.why": "One sells, one buys. When all is sold one can begin again.",
+  "g1.i4": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i4.why": "One lays out the cards, and nobody else is needed.",
+  "g1.i5": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i5.why": "The dolls do not count as players here.",
+  "g1.i6": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i6.why": "The wall sends the ball back. Nobody else is needed.",
+  "g1.i7": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i7.why": "Board and pieces are enough.",
+  "g1.i8": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i8.why": "One runs and touches. No ball is needed.",
+  "g1.i9": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i9.why": "A board, dice and pieces are enough.",
+  "g1.i10": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Nothing is drawn or thrown. Each move is chosen.",
+  "g1.i11": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i11.why": "One hops. No dice or cards are there.",
+  "g1.i12": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i12.why": "There may be lucky shots, but no dice and no cards.",
+  "g1.i13": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i13.why": "One sits and draws circles and crosses.",
+  "g1.i14": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Only the hands move.",
+  "g1.i15": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i15.why": "The pieces go round the board. The players sit.",
+  "g1.i16": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i16.why": "One can stop after any throw. Nothing is settled then.",
+  "g1.i17": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i17.why": "There is no point at which the game is done.",
+  "g1.i18": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i18.why": "One stops when one has had enough.",
+  "g1.i19": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Tennis has a ball and running, chess has neither. But both know a winner.",
+  "g1.i20": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i20.why": "The one has a winner and needs two. The other does not.",
+  "g1.i21": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Both take a lot of moving, and neither has a ball or a winner at the end.",
+  "g1.i22": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i22.why": "One player or several: cards here, dice there.",
+  "g1.i23": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i23.why": "In playing store nothing is won. But both need more than one player.",
+  "g1.i24": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i24.why": "The ball belongs to the one, the board to the other. Both have an end.",
+  "g1.i25": "Chess shares something with tennis. Tennis shares something with playing ball alone. What follows? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The likenesses go from link to link, as in a chain.",
+  "g1.i26": "What does the word “family” stand for in this thought of Wittgenstein's? Tap one. Then tap the check mark.",
+  "g1.i26.why": "No single feature runs through all. And yet one sees that they belong together.",
+  "g1.i27": "What does the call “Slab!” do in the game of the builders? Tap one. Then tap the check mark.",
+  "g1.i27.why": "One sees the use in what happens: the helper goes and fetches.",
+  "g1.i28": "What does Wittgenstein advise when somebody says that all games must have one thing in common? Tap one. Then tap the check mark.",
+  "g1.i28.why": "He goes through board games, card games and ball games, and sees likenesses come and go.",
+  "g1.i29": "Which one does the word “language game” cover? Tap one. Then tap the check mark.",
+  "g1.i29.why": "A report in court belongs to it as well. “Game” here means a doing with rules and customs.",
+  "g1.i30": "What does he say about meaning and use? Tap one. Then tap the check mark.",
+  "g1.i30.why": "He speaks of a large class of cases. He does not claim it for every one.",
+  "g2.r1": "He is to pour some for her.",
+  "g2.r2": "She tells what is in it.",
+  "g2.r3": "The friend is to stop before the bag gets wet.",
+  "g2.r4": "They practice the word. Nobody is thirsty.",
+  "g2.r5": "The nurse is to hand them over.",
+  "g2.r6": "He answers the question.",
+  "g2.r7": "He would hurt himself. The word stops him.",
+  "g2.r8": "It is about the word and its spelling.",
+  "g2.r9": "She wants it passed to her.",
+  "g2.r10": "She says what she thinks is in it.",
+  "g2.r11": "They are to duck.",
+  "g2.r12": "The child is to learn the word.",
+  "g2.r13": "Finn is to shut it.",
+  "g2.r14": "He names the part.",
+  "g2.r15": "Somebody calls out so that he will not be hit.",
+  "g2.r16": "It is about the sound.",
+  "g2.r17": "Somebody is to switch it on.",
+  "g2.r18": "She answers how heavy it is.",
+  "g2.r19": "She is to stay where she is.",
+  "g2.r20": "She looks for a rhyme, so it is about the word.",
+  "g2.r21": "Somebody is to fetch some.",
+  "g2.r22": "He tells what it is.",
+  "g2.r23": "He is to look after it at once.",
+  "g2.r24": "She wants the word, not a slice.",
+  "g2.r25": "Kim is to throw it.",
+  "g2.r26": "She gives the answer.",
+  "g2.r27": "Without the call she would fall.",
+  "g2.r28": "She is learning what it is called.",
+  "g2.r29": "He is to begin.",
+  "g2.r30": "She tells which one it is.",
+  "g2.r31": "She thinks about the spelling.",
+  "g2.r32": "She is to look before she falls.",
+  "g2.r33": "He names the place.",
+  "g2.r34": "She asks for the right word.",
+  "g2.r35": "She wants it back.",
+  "g2.r36": "He is to jump aside.",
+  "g2": "What is the word doing here? Tap one. Then tap the check mark.",
+  "g2.a": "it gets somebody to bring or do something",
+  "g2.s": "it tells how something is, or answers a question about things",
+  "g2.w": "it warns",
+  "g2.p": "it is about the word itself: learning, spelling, rhyming, translating"
+ }
+}

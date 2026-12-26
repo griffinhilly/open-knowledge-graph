@@ -1,0 +1,222 @@
+{
+ "title": "Joining sources",
+ "intro": "You are learning to say how sources stand to each other and what follows from them together. The sources here are invented.",
+ "errors": {
+  "rel-as-s": {
+   "means": "You may have called it support because both deal with one subject.",
+   "next": "Does B come to the same result as A?"
+  },
+  "rel-as-c": {
+   "means": "You may have called it a contradiction because B says something else.",
+   "next": "Could both be true at once?"
+  },
+  "rel-as-l": {
+   "means": "You may have called it a limit because B sounds like a “but.”",
+   "next": "Does B say where or when A holds?"
+  },
+  "rel-as-d": {
+   "means": "You may have said they answer different questions because the words differ.",
+   "next": "Write each question down. Is it the same?"
+  },
+  "only-lines-them-up": {
+   "means": "You may have chosen a sentence because both sources are in it.",
+   "next": "What do we know now that neither says alone?"
+  },
+  "presses-too-much-out": {
+   "means": "You may have chosen a sentence because it sounds like a result.",
+   "next": "Which source says this?"
+  },
+  "drops-one": {
+   "means": "You may have chosen a sentence because it is clear and short.",
+   "next": "Would it still stand if source B did not exist?"
+  }
+ },
+ "tasks": {
+  "how-do-they-stand": {
+   "title": "How do they stand?",
+   "about": "This checks that you can name the relation between two sources."
+  },
+  "the-sentence-that-joins": {
+   "title": "The sentence that joins",
+   "about": "This checks that you can choose what two sources mean together."
+  },
+  "three-in-one-room": {
+   "title": "Three in one room",
+   "materials": "paper and a pencil",
+   "setup": "Question: {q}\nThree sources, all invented:{s}",
+   "say": "Write what each source says in three or four words.\nDraw a triangle with a source at each corner. On each side write: agrees, contradicts, sets a limit or no link.\nWrite one sentence that no source says but that follows from two or three. Compare: {k}.\nMake it the first sentence of a paragraph, and bring in each source by name to support it.\nDo not begin two sentences with a source’s name.\nCheck three marks: the first sentence is yours, all three names are there and a phrase such as “only if,” “by contrast” or “both” shows a relation that is really there.",
+   "watch": [
+    {
+     "see": "If you wrote three sentences, one for each source:",
+     "means": "That is a summary in a row.",
+     "next": "Ask which two would argue if they sat at one table."
+    },
+    {
+     "see": "If your thought is one that a source already says:",
+     "means": "Then it leads and you follow.",
+     "next": "Add what a second source changes in it."
+    },
+    {
+     "see": "If one source does not fit:",
+     "means": "That is worth saying.",
+     "next": "Give it a sentence with “but.”"
+    },
+    {
+     "see": "If you solved it by a compromise:",
+     "means": "That can be good, but it is not a must.",
+     "next": "Check that each source really allows it."
+    }
+   ],
+   "values": {
+    "Ames (gardener): a hedge takes five years to grow, then it lasts for fifty. / Bird (builder): a fence stands in a day and needs paint every four years. / Cole (pupil, survey of 90): 60 want “something green”; 70 want it “now.”": "\nAmes (gardener): a hedge takes five years to grow, then it lasts for fifty.\nBird (builder): a fence stands in a day and needs paint every four years.\nCole (pupil, survey of 90): 60 want “something green”; 70 want it “now.”",
+    "Ames and Bird agree that time decides; Cole shows that the pupils want both; so perhaps a fence with a hedge behind it": "Ames and Bird agree that time decides; Cole shows that the pupils want both; so perhaps a fence with a hedge behind it",
+    "Dahl (tickets): 200 sold each night until 1931. / Eno (letters): “cold, and the seats bite.” / Falk (newspaper): when it closed, people sang in front of it for an hour.": "\nDahl (tickets): 200 sold each night until 1931.\nEno (letters): “cold, and the seats bite.”\nFalk (newspaper): when it closed, people sang in front of it for an hour.",
+    "Eno complains, Dahl and Falk show that they came all the same; liking a place and finding it comfortable are two things": "Eno complains, Dahl and Falk show that they came all the same; liking a place and finding it comfortable are two things",
+    "Gray (test, 40 pupils): 8 of 10 words kept after reading aloud, 6 after silent reading. / Hale (teacher): “They enjoy it, but it takes twice as long.” / Ives (test, long texts): no difference.": "\nGray (test, 40 pupils): 8 of 10 words kept after reading aloud, 6 after silent reading.\nHale (teacher): “They enjoy it, but it takes twice as long.”\nIves (test, long texts): no difference.",
+    "it helps with word lists, not with long texts, and costs time; Ives sets a limit to Gray": "It helps with word lists, not with long texts, and costs time; Ives sets a limit to Gray"
+   }
+  },
+  "two-accounts-of-one-thing": {
+   "title": "Two accounts of one thing",
+   "materials": "paper, a pencil and two real accounts",
+   "setup": "Take {w}.",
+   "say": "Make three columns: only in A, in both, only in B. Fill them in. {l}\nWrite one sentence with “both.”\nWrite one with “while” or “only” that names the most interesting difference and a possible reason.\nWrite one that says what you would tell somebody who has no time to read either.\nName the two sources.\nCheck two marks: the third sentence needs both sources, and no difference that matters was left out.",
+   "watch": [
+    {
+     "see": "If the middle column is empty:",
+     "means": "The two may treat different things.",
+     "next": "Ask whether it is really one subject."
+    },
+    {
+     "see": "If a number differs:",
+     "means": "Somebody counted in another way or at another time.",
+     "next": "Look for a date."
+    },
+    {
+     "see": "If they agree word for word:",
+     "means": "One may have copied the other.",
+     "next": "Count them as one source."
+    },
+    {
+     "see": "If you wrote which one is better:",
+     "means": "That is a judgment.",
+     "next": "Say better for whom or for what."
+    }
+   ],
+   "values": {
+    "what do both do? where do they part? what may the reason be?": "What do both do? Where do they part? What may the reason be?",
+    "which facts are in both? which only in one? does any number differ?": "Which facts are in both? Which only in one? Does any number differ?",
+    "what do both expect? how sure is each?": "What do both expect? How sure is each?",
+    "what do both praise? what does only one mention?": "What do both praise? What does only one mention?"
+   }
+  }
+ },
+ "lines": {
+  "rel": "How do the two sources stand to each other? Tap one. Then tap the check mark.",
+  "rel.s": "Both come to the same result, each in its own way",
+  "rel.c": "Both cannot be right about the same thing",
+  "rel.l": "A holds, but not everywhere, not always or not for all",
+  "rel.d": "Neither helps nor hurts the other",
+  "rel.s1": "Tickets and survey point to the same thing.",
+  "rel.s2": "A poor harvest fits a dry year.",
+  "rel.s3": "Test and experience agree.",
+  "rel.s4": "B names a sign of what A says.",
+  "rel.s5": "The count fits what the teacher says.",
+  "rel.s6": "Snail shells fit a lake.",
+  "rel.s7": "The study finds what the coach says.",
+  "rel.s8": "The date fits her memory.",
+  "rel.c1": "“Never” and “on the 9th of May” cannot both be right.",
+  "rel.c2": "Alone or not: one of them is mistaken.",
+  "rel.c3": "Both speak of the same picture and exclude each other.",
+  "rel.c4": "The list says the opposite.",
+  "rel.c5": "Who writes letters can read.",
+  "rel.c6": "40 and no less than 55 exclude each other.",
+  "rel.c7": "Either it was changed or it was not.",
+  "rel.c8": "It cannot be open before its floor is there.",
+  "rel.l1": "A holds as long as the roof is left alone.",
+  "rel.l2": "It depends on the kind of work.",
+  "rel.l3": "A holds outside the summer.",
+  "rel.l4": "A holds for the books, not for these letters.",
+  "rel.l5": "The air decides.",
+  "rel.l6": "One group is left out of the general finding.",
+  "rel.l7": "Salt air sets the limit.",
+  "rel.l8": "A needs the words “most” or “who can enter.”",
+  "rel.d1": "Building and price are two matters.",
+  "rel.d2": "One asks for a reason, the other for a number of books.",
+  "rel.d3": "Counting and nesting do not touch each other.",
+  "rel.d4": "Material and time say nothing about one another.",
+  "rel.d5": "The year answers no question about sleep or wishes.",
+  "rel.d6": "Speed and praise can stand side by side.",
+  "rel.d7": "Height and date answer different questions.",
+  "rel.d8": "Who invented it does not change the time.",
+  "join.i1": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i1.why": "It joins time and darkness and stays careful.",
+  "join.i2": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i2.why": "B changes how we read A.",
+  "join.i3": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i3.why": "It names what they share and how they differ.",
+  "join.i4": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i4.why": "Both can be right if the island was of sand.",
+  "join.i5": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i5.why": "It says what the two facts mean side by side.",
+  "join.i6": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i6.why": "A holds with one exception that matters.",
+  "join.i7": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i7.why": "The dates fit; that it was the cause is likely, not shown.",
+  "join.i8": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i8.why": "Both actions make one plan.",
+  "join.i9": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i9.why": "The difference has a simple reason.",
+  "join.i10": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i10.why": "It says what the two facts mean for us.",
+  "join.i11": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i11.why": "Two opposite cases show the same pattern.",
+  "join.i12": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i12.why": "A and B make one chain.",
+  "join.i13": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i13.why": "They do not fit, and the sentence says so.",
+  "join.i14": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i14.why": "B gives the quiet of A another meaning.",
+  "join.i15": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i15.why": "Gain and price are named together.",
+  "join.i16": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i16.why": "One thing has two sides, and both are named.",
+  "join.i17": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i17.why": "Both can be true if the night was the end of the work.",
+  "join.i18": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i18.why": "It looks for a reason why both can be true.",
+  "join.i19": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i19.why": "It says what the change from A to B means.",
+  "join.i20": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i20.why": "B opens a second explanation for A.",
+  "join.i21": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i21.why": "It uses the one listener for one listener.",
+  "join.i22": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i22.why": "A copy adds no support.",
+  "join.i23": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i23.why": "Gain and cost are put into one thought.",
+  "join.i24": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i24.why": "It compares and stays with the two tests.",
+  "join.i25": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i25.why": "It finds what lies under the quarrel.",
+  "join.i26": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i26.why": "It explains how the two can live together, and says “may.”",
+  "join.i27": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i27.why": "It joins the poor start and the late success.",
+  "join.i28": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i28.why": "It weighs the sources and does not only count them.",
+  "join.i29": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i29.why": "B turns the meaning of A.",
+  "join.i30": "Which sentence brings both sources together honestly? Tap one. Then tap the check mark.",
+  "join.i30.why": "Three times the price for four times the years: that is worked out from both."
+ },
+ "words": {
+  "The film is close to the book, and a dog is in it.": "The film is close to the book, and in both of them there is a dog in the story.",
+  "The factory threw 288 weavers out of work in 1880.": "The new factory threw all 288 of those weavers out of their work in 1880.",
+  "The poet was unhappy with everything that she wrote.": "The poet was always unhappy with every single thing that she ever wrote.",
+  "A hero who loses always sells better in print.": "A story in which the hero loses always sells much better in print.",
+  "The dam brought light, and four villages moved.": "The dam brought light to the valley, and four villages had to move for it.",
+  "Pupils say yes, teachers say no, and that is all.": "The older pupils say yes, the teachers say no, and that is all there is to it.",
+  "The hero laughs in every chapter, and he is alone in every chapter.": "The hero laughs in every chapter of the book, and in every one of them he is alone."
+ }
+}

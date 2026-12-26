@@ -1,0 +1,921 @@
+{
+ "topic": "hydraulic-systems-engineering",
+ "learner": "self",
+ "understand": {
+  "pascal": "push on a liquid that is shut in, and the pressure is the same everywhere at the same height, in every direction (Pascal's principle)",
+  "pressure": "pressure = force ÷ area",
+  "gain": "force on the large piston = pressure × its area; mechanical advantage = large area ÷ small area",
+  "way": "the same amount of oil moves on both sides: small piston × its way = large piston × its way; more force, less way",
+  "area": "the area counts, not the width: a piston twice as wide has four times the area",
+  "liquid": "a liquid hardly gives way when pressed; air does: air in a brake line makes the pedal soft",
+  "route": "hoses can go round corners, so the pump can sit far away from the piston",
+  "danger": "real systems work with very high pressure: a jet from a tiny leak can go through skin; nobody feels for a leak with a hand, nobody works under a load that only oil holds up"
+ },
+ "can": {
+  "force": {
+   "claim": "produce",
+   "does": "reckons pressure, force and way"
+  },
+  "ratio": {
+   "claim": "produce",
+   "does": "solves the equation of two equal pressures"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells what is equal, larger or smaller on the two sides"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows the trade of force and way with counted squares"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim or a plan"
+  }
+ },
+ "errors": {
+  "multiplies-by-the-width": {
+   "looks": "uses widths instead of areas",
+   "suggests": "twice as wide is four times the area",
+   "next": "which area does the oil push on?"
+  },
+  "turns-the-ratio-round": {
+   "looks": "divides instead of multiplying, or the other way",
+   "suggests": "the large piston gets the larger force",
+   "next": "is your answer larger than your push?"
+  },
+  "force-the-same-everywhere": {
+   "looks": "thinks that the force is the same on both sides",
+   "suggests": "the pressure is the same; force = pressure × area",
+   "next": "how much area is there?"
+  },
+  "forgets-the-way": {
+   "looks": "forgets that the way gets shorter",
+   "suggests": "the same oil fills a wider tube less high",
+   "next": "how far does the large one rise?"
+  },
+  "thinks-air-does-as-well": {
+   "looks": "treats air like a liquid",
+   "suggests": "air can be squeezed together",
+   "next": "what happens to the pedal?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "first the pressure, then the force",
+   "next": "write N per cm²"
+  },
+  "tell-as-equal": {
+   "looks": "puts it under “the same,” wrongly",
+   "suggests": "this changes with the area",
+   "next": "does the size of the piston matter here?"
+  },
+  "tell-as-large": {
+   "looks": "puts it under “more at the large one,” wrongly",
+   "suggests": "the large piston has more force, not more way or speed",
+   "next": "which one needs more oil for one centimeter?"
+  },
+  "tell-as-small": {
+   "looks": "puts it under “more at the small one,” wrongly",
+   "suggests": "the small one has more way and speed, not more force",
+   "next": "think of the force and the area"
+  }
+ },
+ "tasks": [
+  {
+   "id": "oil-under-pressure",
+   "can": "force",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Small piston 10 cm², large piston 200 cm². You push with 50 N.",
+      "a": "1,000 N",
+      "no": {
+       "10,000 N": "slips-in-reckoning",
+       "50 N": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Small piston 4 cm², large piston 40 cm². You push with 30 N.",
+      "a": "300 N",
+      "no": {
+       "1,200 N": "slips-in-reckoning",
+       "30 N": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Small piston 5 cm², large piston 100 cm². You push with 80 N.",
+      "a": "1,600 N",
+      "no": {
+       "4 N": "turns-the-ratio-round",
+       "80 N": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You push with 60 N on a piston of 12 cm².",
+      "a": "5 N per cm²",
+      "no": {
+       "720 N per cm²": "slips-in-reckoning",
+       "0.2 N per cm²": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You push with 100 N on a piston of 2 cm².",
+      "a": "50 N per cm²",
+      "no": {
+       "200 N per cm²": "slips-in-reckoning",
+       "100 N per cm²": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The pressure is 8 N per cm². The piston has 25 cm².",
+      "a": "200 N",
+      "no": {
+       "3.1 N": "turns-the-ratio-round",
+       "2,000 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Small piston 5 cm², large piston 60 cm².",
+      "a": "12",
+      "no": {
+       "55": "slips-in-reckoning",
+       "300": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Small piston 2 cm wide, large piston 6 cm wide, both round.",
+      "a": "9",
+      "no": {
+       "3": "multiplies-by-the-width",
+       "4": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Small piston 3 cm wide, large piston 12 cm wide, both round.",
+      "a": "16",
+      "no": {
+       "4": "multiplies-by-the-width",
+       "9": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A round piston is replaced by one twice as wide. The pressure stays.",
+      "a": "It grows four times",
+      "no": {
+       "It doubles with the width": "multiplies-by-the-width",
+       "It stays, like the pressure": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Mechanical advantage 20. The load should rise 1 cm.",
+      "a": "20 cm",
+      "no": {
+       "1 cm": "forgets-the-way",
+       "0.05 cm": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Small piston 5 cm², large piston 50 cm². The small one goes down 30 cm.",
+      "a": "3 cm",
+      "no": {
+       "30 cm": "forgets-the-way",
+       "300 cm": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Small piston 4 cm², way 25 cm.",
+      "a": "100 cm³",
+      "no": {
+       "6.25 cm³": "slips-in-reckoning",
+       "29 cm³": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Push 50 N over 20 cm. The large piston lifts 1,000 N. No friction.",
+      "a": "1 cm",
+      "no": {
+       "20 cm": "forgets-the-way",
+       "400 cm": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A load of 2,400 N stands on a piston of 80 cm². The small one has 4 cm².",
+      "a": "120 N",
+      "no": {
+       "48,000 N": "turns-the-ratio-round",
+       "2,400 N": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A load of 900 N stands on 90 cm². You can push with 50 N.",
+      "a": "5 cm²",
+      "no": {
+       "18 cm²": "slips-in-reckoning",
+       "1,620 cm²": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A gauge on the small side shows 6 N per cm².",
+      "a": "6 N per cm², as on the small side",
+      "no": {
+       "more, for the piston is larger": "force-the-same-everywhere",
+       "less, for the oil has more room": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A brake pedal feels soft, like a sponge.",
+      "a": "air bubbles",
+      "no": {
+       "too much oil in it": "slips-in-reckoning",
+       "a second piston": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One brake line feeds four equal wheel pistons.",
+      "a": "the same pressure",
+      "no": {
+       "a quarter of the pressure each": "turns-the-ratio-round",
+       "no force, for it is shared out": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A front brake piston has 20 cm², a rear one 10 cm². The pressure is 100 N per cm².",
+      "a": "2,000 N",
+      "no": {
+       "1,000 N": "force-the-same-everywhere",
+       "100 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The hose to an excavator's shovel runs round three corners.",
+      "a": "It arrives just as large as it started",
+      "no": {
+       "A part is lost at each corner": "force-the-same-everywhere",
+       "It works only in a straight hose": "thinks-air-does-as-well"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Water would be cheaper than oil in a digger.",
+      "a": "It greases and does not rust the metal",
+      "no": {
+       "It can be squeezed much more easily": "thinks-air-does-as-well",
+       "It makes more force from nothing": "forgets-the-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A small motor lifts 20,000 N with oil.",
+      "a": "It lifts only slowly",
+      "no": {
+       "The load gets lighter on the way": "force-the-same-everywhere",
+       "There is none, that is the trick": "forgets-the-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A valve lets less oil flow to the piston each second. The load stays.",
+      "a": "the speed of the piston",
+      "no": {
+       "the weight of the load": "force-the-same-everywhere",
+       "the area of the piston": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A safety valve opens at 1,000 N per cm². The piston has 50 cm².",
+      "a": "50,000 N",
+      "no": {
+       "1,000 N": "force-the-same-everywhere",
+       "20 N": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“With a large enough piston you get work for free.”",
+      "a": "More force always costs a longer way",
+      "no": {
+       "Large pistons are always too heavy": "slips-in-reckoning",
+       "Oil can only push downward": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A mechanic sees a drop of oil on a hose under pressure.",
+      "a": "Shut the machine off first, and then look",
+      "no": {
+       "Feel along the hose with a hand": "force-the-same-everywhere",
+       "Tape it up while it is running": "thinks-air-does-as-well"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A machine's arm is up, held only by oil.",
+      "a": "Stay out from under it",
+      "no": {
+       "Pass below it quickly": "forgets-the-way",
+       "Hold it up with a hand": "force-the-same-everywhere"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You push 40 N on 8 cm². The large piston has 56 cm² and gives 252 N.",
+      "a": "90 percent",
+      "no": {
+       "111 percent": "turns-the-ratio-round",
+       "100 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Both pistons have 30 cm². You push with 70 N.",
+      "a": "70 N",
+      "no": {
+       "2,100 N": "slips-in-reckoning",
+       "140 N": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Small piston 6 cm², and you push with 90 N. The other side must give 1,800 N.",
+      "a": "120 cm²",
+      "no": {
+       "0.3 cm²": "turns-the-ratio-round",
+       "20 cm²": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-equal-pressures",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "solve"
+    ]
+   }
+  },
+  {
+   "id": "same-or-more",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cmp",
+    "groups": {
+     "e": "the same on both sides",
+     "l": "more at the large piston",
+     "s": "more at the small piston"
+    },
+    "items": [
+     {
+      "t": "the pressure at the same height",
+      "g": "e",
+      "w": "r1",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the push on one square centimeter of piston",
+      "g": "e",
+      "w": "r2",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the oil that leaves one side and arrives on the other, in cubic centimeters",
+      "g": "e",
+      "w": "r3",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the work, force times way",
+      "g": "e",
+      "w": "r4",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the number on a pressure gauge, at the same height",
+      "g": "e",
+      "w": "r5",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the push on a fingernail-sized patch of the wall",
+      "g": "e",
+      "w": "r6",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the time during which the pistons move",
+      "g": "e",
+      "w": "r7",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the joules that go in or come out",
+      "g": "e",
+      "w": "r8",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the kind of oil",
+      "g": "e",
+      "w": "r9",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "force divided by area",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "l": "tell-as-large",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the force on the piston",
+      "g": "l",
+      "w": "r11",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the weight that it can hold up",
+      "g": "l",
+      "w": "r12",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the area that the oil presses on",
+      "g": "l",
+      "w": "r13",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the oil needed to move the piston by one centimeter",
+      "g": "l",
+      "w": "r14",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the width of the piston",
+      "g": "l",
+      "w": "r15",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the reading of a kitchen scale pressed by the piston",
+      "g": "l",
+      "w": "r16",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the newtons that arrive at the load",
+      "g": "l",
+      "w": "r17",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the push that a wall would feel from the piston",
+      "g": "l",
+      "w": "r18",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the number of coins that the piston could carry",
+      "g": "l",
+      "w": "r19",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the strength that its piston rod needs",
+      "g": "l",
+      "w": "r20",
+      "e": {
+       "e": "tell-as-equal",
+       "s": "tell-as-small"
+      }
+     },
+     {
+      "t": "the way that the piston goes",
+      "g": "s",
+      "w": "r21",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the speed of the piston",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the centimeters read on a ruler beside it",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "how often it must go down and up for one lift",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the length of tube that it empties",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the meters per second of its rod",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the turns of a wheel that rolls along beside its rod",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the height that one cup of oil would fill",
+      "g": "s",
+      "w": "r28",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "how far your hand has to move to work it",
+      "g": "s",
+      "w": "r29",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     },
+     {
+      "t": "the mark that a pen on its rod draws, in length",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "e": "tell-as-equal",
+       "l": "tell-as-large"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "squares-of-oil",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "w": "4",
+      "d": "8",
+      "a": "8 bits, 2 rows; 40 N; 10 × 8 = 40 × 2"
+     },
+     {
+      "n": "2",
+      "w": "6",
+      "d": "6",
+      "a": "12 bits, 2 rows; 30 N; 10 × 6 = 30 × 2"
+     },
+     {
+      "n": "1",
+      "w": "6",
+      "d": "12",
+      "a": "12 bits, 2 rows; 60 N; 10 × 12 = 60 × 2"
+     },
+     {
+      "n": "2",
+      "w": "8",
+      "d": "12",
+      "a": "24 bits, 3 rows; 40 N; 10 × 12 = 40 × 3"
+     },
+     {
+      "n": "3",
+      "w": "9",
+      "d": "6",
+      "a": "18 bits, 2 rows; 30 N; 10 × 6 = 30 × 2"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, scissors with blunt tips; or 24 equal coins",
+   "setup": "draw two tubes standing side by side: a narrow one, {n} squares wide, and a wide one, {w} squares wide; each square is a bit of oil | push the narrow piston down by {d} squares: so many bits have to go over",
+   "ask": "count the bits that leave the narrow tube | fill them into the wide tube, row by row: how many rows does the wide piston rise? | you push with 10 N on the narrow one: how much does each square of its width carry, and what does the wide piston give? | multiply force × way on both sides | compare: {a}",
+   "watch": [
+    {
+     "see": "you let the wide piston rise as far as the narrow one goes down",
+     "means": "then oil would appear from nowhere",
+     "next": "count the bits"
+    },
+    {
+     "see": "you say that the pressure is larger on the wide side",
+     "means": "each square carries the same",
+     "next": "force ÷ squares on both sides"
+    },
+    {
+     "see": "in the drawing the force grows with the width",
+     "means": "real pistons are round: twice as wide has four times the area",
+     "next": "draw two circles on squared paper and count the squares inside"
+    }
+   ],
+   "safety": "paper only; no syringes, no pump and no hose under pressure; with coins: coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "mend-the-oil-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The force is the same all through the oil.",
+      "e": "the pressure is; the force depends on the area"
+     },
+     {
+      "x": "My second piston is three times as wide, so it gives three times the force.",
+      "e": "nine times: the area counts"
+     },
+     {
+      "x": "The brakes feel soft, so I need more oil pressure.",
+      "e": "soft speaks of air in the line; a mechanic lets it out"
+     },
+     {
+      "x": "The oil goes round a corner, so it pushes less behind it.",
+      "e": "in oil at rest the pressure is the same behind every corner"
+     },
+     {
+      "x": "A jack turns my small push into a big one: free strength!",
+      "e": "your hand goes a long way while the load rises a little"
+     },
+     {
+      "x": "Air would do as well as oil in a digger.",
+      "e": "air gives way like a spring; the shovel would bounce and sink"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what is right about it? | make up numbers for two pistons and check | mend the sentence | compare: {e} | name one machine where it matters",
+   "watch": [
+    {
+     "see": "you say “it is wrong” and stop",
+     "means": "the word “force” is often just the wrong word",
+     "next": "try the word “pressure”"
+    },
+    {
+     "see": "your numbers do not show the fault",
+     "means": "equal pistons hide it",
+     "next": "take 2 cm² and 20 cm²"
+    },
+    {
+     "see": "you want to try it with a real jack or a brake",
+     "means": "these can crush a hand",
+     "next": "stay with paper"
+    }
+   ],
+   "safety": "paper only: no jack, no brake, no digger; nobody touches a leaking hose; oil shot into the skin looks like a tiny prick and needs the emergency room at once"
+  }
+ ],
+ "lines": {
+  "num.i1": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i1.why": "5 N per cm² × 200 cm²",
+  "num.i2": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i2.why": "7.5 N per cm² × 40",
+  "num.i3": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i3.why": "16 N per cm² × 100",
+  "num.i4": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i4.why": "60 ÷ 12",
+  "num.i5": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i5.why": "100 ÷ 2",
+  "num.i6": "What force acts on it? Tap one. Then tap the check mark.",
+  "num.i6.why": "8 × 25",
+  "num.i7": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i7.why": "60 ÷ 5",
+  "num.i8": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i8.why": "three times as wide: 3 × 3 times the area",
+  "num.i9": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i9.why": "four times as wide: 4 × 4",
+  "num.i10": "What happens to its force? Tap one. Then tap the check mark.",
+  "num.i10.why": "twice as wide, four times the area",
+  "num.i11": "How far must the small piston go in all? Tap one. Then tap the check mark.",
+  "num.i11.why": "the same amount of oil",
+  "num.i12": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i12.why": "150 cm³ of oil on 50 cm²",
+  "num.i13": "How much oil does it push over? Tap one. Then tap the check mark.",
+  "num.i13.why": "4 × 25",
+  "num.i14": "How far does it rise? Tap one. Then tap the check mark.",
+  "num.i14.why": "50 × 20 = 1,000 × 1",
+  "num.i15": "How hard must you push, without friction? Tap one. Then tap the check mark.",
+  "num.i15.why": "30 N per cm² × 4",
+  "num.i16": "How large may the small piston be at most? Tap one. Then tap the check mark.",
+  "num.i16.why": "10 N per cm²; 50 ÷ 10",
+  "num.i17": "What does one on the large side show, at the same height? Tap one. Then tap the check mark.",
+  "num.i17.why": "the pressure is the same everywhere",
+  "num.i18": "What may be in the line? Tap one. Then tap the check mark.",
+  "num.i18.why": "air is squeezed together before it pushes",
+  "num.i19": "What do the four have in common? Tap one. Then tap the check mark.",
+  "num.i19.why": "pressure is not used up by sharing",
+  "num.i20": "What force does the front one get? Tap one. Then tap the check mark.",
+  "num.i20.why": "100 × 20",
+  "num.i21": "What happens to the push in it, at rest? Tap one. Then tap the check mark.",
+  "num.i21.why": "in oil at rest, corners do not matter",
+  "num.i22": "Why is oil used? Tap one. Then tap the check mark.",
+  "num.i22.why": "also it does not freeze so soon",
+  "num.i23": "What is the price? Tap one. Then tap the check mark.",
+  "num.i23.why": "much force, little way each second",
+  "num.i24": "What changes? Tap one. Then tap the check mark.",
+  "num.i24.why": "the flow sets the speed, the pressure the force",
+  "num.i25": "What is the largest force it can give? Tap one. Then tap the check mark.",
+  "num.i25.why": "1,000 × 50",
+  "num.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i26.why": "force × way stays the same",
+  "num.i27": "What is right for a trained person? Tap one. Then tap the check mark.",
+  "num.i27.why": "A thin jet can go through skin, so nobody feels for leaks. Even a tiny mark that hardly hurts means the hospital emergency room at once.",
+  "num.i28": "What does everybody do? Tap one. Then tap the check mark.",
+  "num.i28.why": "if a hose bursts, it comes down",
+  "num.i29": "How efficient is it? Tap one. Then tap the check mark.",
+  "num.i29.why": "without friction 5 × 56 = 280; 252 ÷ 280",
+  "num.i30": "What does the other one give, without friction? Tap one. Then tap the check mark.",
+  "num.i30.why": "equal areas: only the place changes",
+  "num.i31": "Which area does it need? Tap one. Then tap the check mark.",
+  "num.i31.why": "15 N per cm²; 1,800 ÷ 15",
+  "cmp": "A small and a large piston are joined by a hose with oil. No friction. Where is there more? Tap one. Then tap the check mark.",
+  "cmp.e": "pressure, amount of oil and work do not depend on the size of the piston",
+  "cmp.l": "more area means more force",
+  "cmp.s": "the same oil in a narrower tube goes farther",
+  "cmp.r1": "it is the same all through the oil",
+  "cmp.r2": "that is what pressure means",
+  "cmp.r3": "none is lost, and it does not get smaller",
+  "cmp.r4": "what goes in comes out",
+  "cmp.r5": "gauges read pressure",
+  "cmp.r6": "equal areas, equal push",
+  "cmp.r7": "they move together",
+  "cmp.r8": "without friction no warmth is made",
+  "cmp.r9": "it is one and the same oil",
+  "cmp.r10": "another way to say pressure",
+  "cmp.r11": "same pressure, more area",
+  "cmp.r12": "it has the larger force",
+  "cmp.r13": "that is why it is called large",
+  "cmp.r14": "a wider tube takes more",
+  "cmp.r15": "a larger circle",
+  "cmp.r16": "a scale shows force",
+  "cmp.r17": "pressure × larger area",
+  "cmp.r18": "more force",
+  "cmp.r19": "more force, more coins",
+  "cmp.r20": "it carries the larger force",
+  "cmp.r21": "the same oil makes a longer way in a narrow tube",
+  "cmp.r22": "longer way in the same time",
+  "cmp.r23": "it goes farther",
+  "cmp.r24": "a hand pump needs many strokes",
+  "cmp.r25": "the same volume, less width",
+  "cmp.r26": "longer way, same time",
+  "cmp.r27": "a longer way gives more turns",
+  "cmp.r28": "narrow means high",
+  "cmp.r29": "you pay with way",
+  "cmp.r30": "a longer line"
+ },
+ "jobs": {
+  "number": "oil-under-pressure",
+  "find the error": "mend-the-oil-claim",
+  "new place": "mend-the-oil-claim"
+ },
+ "left_out": {
+  "air instead of oil": "pneumatic-systems-engineering",
+  "syringes and pumps": "a hose can come off, and forces hide the idea"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pascal%27s_law",
+  "https://msdmanuals.com/professional/special-subjects/occupational-and-environmental-medicine/high-pressure-injection-injuries (summary only)"
+ ]
+}

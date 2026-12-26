@@ -1,0 +1,916 @@
+{
+ "topic": "source-credibility-assessment",
+ "learner": "self",
+ "understand": {
+  "near": "trust has reasons: the person was there, measured it, has the papers, works in just this field, or says openly how they know",
+  "look": "a fine look, a firm tone and fame are no such reasons",
+  "differ": "two honest sources can differ: they speak of different times, they count or mean different things, or one saw only a part",
+  "then": "so first ask what each of them measured, when and where; only then ask who is wrong",
+  "left": "if no such difference is found, one of them must be wrong; look for a third that knows on its own",
+  "claim": "one judges a source for one question, not once and for all"
+ },
+ "can": {
+  "differ": {
+   "claim": "explain",
+   "does": "finds out why two honest sources differ"
+  },
+  "trust": {
+   "claim": "explain",
+   "does": "tells a reason for trust from a mere look"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares two sources that differ before judging them"
+  },
+  "weigh": {
+   "claim": "produce",
+   "does": "writes a reasoned judgment on a source"
+  }
+ },
+ "errors": {
+  "differ-as-t": {
+   "looks": "blames the time",
+   "suggests": "a year or a day is named",
+   "next": "do both name the same time? then it is something else"
+  },
+  "differ-as-m": {
+   "looks": "blames the meaning",
+   "suggests": "the numbers are far apart",
+   "next": "what exactly did each of them count? is it the same?"
+  },
+  "differ-as-p": {
+   "looks": "blames the part",
+   "suggests": "one of them seems to know less",
+   "next": "did one look at fewer places, hours or people? does the text say so?"
+  },
+  "differ-as-w": {
+   "looks": "thinks that one must be wrong",
+   "suggests": "they contradict each other",
+   "next": "look once more for a time, a word or a part that differs"
+  },
+  "trusts-the-look": {
+   "looks": "goes by the look, the tone or the fame",
+   "suggests": "it makes a good impression",
+   "next": "would a wrong page be able to look like that, too?"
+  },
+  "trusts-the-wrong-strength": {
+   "looks": "names a real strength that does not help with this question",
+   "suggests": "it is truly a good thing about the source",
+   "next": "read the question again: does this strength bear on it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-do-they-differ",
+   "can": "differ",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "differ",
+    "groups": {
+     "t": "They speak of different times",
+     "m": "They count or mean different things",
+     "p": "One of them saw only a part",
+     "w": "Nothing here explains it: one must be wrong"
+    },
+    "items": [
+     {
+      "t": "A, 1950: “The village has a school.”\nB, 2010: “The village has no school.”",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The river is 90 miles long.” (from the spring to the sea)\nB: “The same river is 60 miles long.” (the part for ships)",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A watched one of the two feeders and counted 12 birds.\nB watched both and counted 31.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “Ida Tamm was born on May 3, 1880.”\nB: “Ida Tamm, the painter, was born on May 9, 1880.” (A means her, too.)",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, in March: “The lake is full.”\nB, in September: “The lake is half empty.”",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “Forty people live in the house.”\nB: “There are twelve in the house.” (B counts families.)",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A read the first three chapters: “It is a cheerful book.”\nB read all twenty: “It is a sad book.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The hall has 300 seats.”\nB: “The hall has 320 seats.” (Both counted all of them today.)",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, at eight in the morning: “The square was empty.”\nB, at noon: “The square was packed.”",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The hero is young.”\nB: “The hero is not young.” (Each knows that he is 30.)",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A asked the night shift: “They are content.”\nB asked every shift: “Half are content.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The letter is signed with an R.”\nB: “The letter is not signed at all.” (They had the whole letter in hand.)",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, before the repair: “The clock is slow.”\nB, after the repair: “The clock is right.”",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The rope is 20 feet long.” (folded double)\nB: “It is 40.” (laid out)",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A saw the north side: “The house has no windows.”\nB walked around it: “It has nine.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The final ended 3 to 1.”\nB: “The final ended 2 to 1.” (It was played once.)",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, map of 1700: “There is a forest here.”\nB, map of 1900: “There are fields here.”",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The book has 200 pages.”\nB: “It has 212.” (B counts the index as well.)",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A tasted the apples from one tree: “They are sour.”\nOn the same day, B tasted some from every tree: “Most are sweet.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The coin shows a ship.”\nB: “This very coin shows a horse.” (Both mean the front.)",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, in 1990: “Nobody here has heard of the game.”\nB, in 2005: “Everybody here plays it.”",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “It was a warm day.” (for January)\nB: “It was a cold day.” (for a picnic)",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A looked through one box of letters: “He never wrote to his sister.”\nB went through all six: “He wrote to her every week.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “She crossed the line first.”\nB: “She crossed the line second.” (There was one race.)",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, first edition: “The author thanks nobody.”\nB, third edition: “The author thanks her aunt.”",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “Half of the pupils were late.” (by any amount)\nB: “One in ten was late.” (by more than five minutes)",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A watched on Mondays: “The pool is never busy.”\nB watched on all days: “It is busy on weekends.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The gate has six bars.”\nB: “It has seven.” (Each stood in front of it on Sunday.)",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     },
+     {
+      "t": "A, in winter: “The hotel is closed.”\nB, in summer: “The hotel is open.”",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "m": "differ-as-m",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “We sold 100 tickets.”\nB: “There were 160 guests.” (Children came in free.)",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "t": "differ-as-t",
+       "p": "differ-as-p",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A heard the speech from the second half on: “She had no example.”\nB heard all of it: “She had three.”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "w": "differ-as-w"
+      }
+     },
+     {
+      "t": "A: “The first word of the diary is ‘Rain.’”\nB: “It is ‘Snow.’” (Each has the original.)",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "t": "differ-as-t",
+       "m": "differ-as-m",
+       "p": "differ-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-reason-counts",
+   "can": "trust",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trust",
+    "items": [
+     {
+      "id": "i1",
+      "show": "How deep is the lake?\nSource: a page by the lake’s boat club.",
+      "a": "They measured the depth in ten spots in May.",
+      "no": {
+       "A photo of the lake fills the whole screen.": "trusts-the-look",
+       "The club has taught swimming for fifty years.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Did the actor sing the song herself?\nSource: the sound engineer’s diary.",
+      "a": "He has the date and names of all who were in the room.",
+      "no": {
+       "His diary has been printed on fine paper.": "trusts-the-look",
+       "He could play four instruments very well.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Which bird has left this feather?\nSource: a woman at the museum.",
+      "a": "She has laid it beside the museum’s own feathers.",
+      "no": {
+       "She is sure of herself and never hesitates for a moment.": "trusts-the-look",
+       "She can make a pen from a feather.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "When was the church built?\nSource: a leaflet at the door.",
+      "a": "It names the building bill it relies on.",
+      "no": {
+       "It is colorful and has gold letters.": "trusts-the-look",
+       "It lists the times of all the concerts.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "What do bats eat?\nSource: a book by A. Moss.",
+      "a": "She has studied what is left under their roosts.",
+      "no": {
+       "Her book is in every shop window this year.": "trusts-the-look",
+       "She has also written about the history of caves.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Why was the match stopped?\nSource: a report by the referee.",
+      "a": "She stopped it herself and gives her reason.",
+      "no": {
+       "She writes in short, firm sentences.": "trusts-the-look",
+       "She has been playing chess since her school days.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "How many words does a child of two know?\nSource: a study.",
+      "a": "It explains how the words were counted.",
+      "no": {
+       "Its cover is thick, and there are many tables.": "trusts-the-look",
+       "It also has a chapter on the songs that children like.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Who wrote the letter?\nSource: a librarian.",
+      "a": "He compared it with forty letters by the same person.",
+      "no": {
+       "He is often on television and is well liked there.": "trusts-the-look",
+       "He can keep old paper from falling apart.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Is the shop open on holidays?\nSource: the sign on the door.",
+      "a": "The shop’s own owner put it up just last week.",
+      "no": {
+       "It is written in beautiful, curved letters.": "trusts-the-look",
+       "It also says how long the shop has existed.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "How hot does the oven get?\nSource: a repairman.",
+      "a": "He put a thermometer in it this morning.",
+      "no": {
+       "His uniform is clean and his voice friendly.": "trusts-the-look",
+       "He can mend washing machines as well.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "What did the word mean in 1600?\nSource: a dictionary.",
+      "a": "It quotes sentences from that time.",
+      "no": {
+       "It is the heaviest book on the shelf.": "trusts-the-look",
+       "It shows how the word is pronounced today.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Did the horse limp before the race?\nSource: a stable boy.",
+      "a": "He himself led the horse to the start.",
+      "no": {
+       "He swears that he has never been wrong about anything.": "trusts-the-look",
+       "He knows which hay is the best.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "What does the author say about the ending?\nSource: an interview.",
+      "a": "It prints her answers in full.",
+      "no": {
+       "It appeared in a famous magazine.": "trusts-the-look",
+       "It also tells about the house where she was born.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "How long do these shoes last?\nSource: a test in a consumer magazine.",
+      "a": "Twenty people wore them for a year.",
+      "no": {
+       "A large golden medal shines on the page.": "trusts-the-look",
+       "It says in which shops one can buy them.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Why did the bridge fall?\nSource: a report.",
+      "a": "Engineers examined the broken parts.",
+      "no": {
+       "It was on the front page on that day.": "trusts-the-look",
+       "It has a fine chapter on the men who built it.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Is the painting real?\nSource: a restorer.",
+      "a": "She found the painter’s first sketch under the paint.",
+      "no": {
+       "She speaks in a way that leaves no room for doubt.": "trusts-the-look",
+       "She can clean a painting without harming it.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "How did people travel here in 1850?\nSource: a set of letters.",
+      "a": "The writers describe their own trips.",
+      "no": {
+       "The letters are kept in a precious box.": "trusts-the-look",
+       "The letters show how well people could spell.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Do cats see colors?\nSource: a page by an animal hospital.",
+      "a": "It names the studies it relies on, with the year.",
+      "no": {
+       "A cat on it winks when you click.": "trusts-the-look",
+       "It tells when one can come without an appointment.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "How many visitors came?\nSource: the museum.",
+      "a": "It has a counter at the door that notes each guest.",
+      "no": {
+       "Its website won a prize for its look.": "trusts-the-look",
+       "Its paintings are among the oldest in the country.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Is the path safe for strollers?\nSource: a mother of two.",
+      "a": "She pushed one along all of it on Sunday.",
+      "no": {
+       "She has more than 9,000 followers.": "trusts-the-look",
+       "She knows the names of the flowers along the path.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "What did the king eat?\nSource: a historian.",
+      "a": "She read the kitchen’s shopping lists.",
+      "no": {
+       "She is called “the queen of history.”": "trusts-the-look",
+       "She knows all of his battles by date.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Which team won in 1932?\nSource: a newspaper.",
+      "a": "It was printed on the day after the game.",
+      "no": {
+       "It is one of the largest newspapers in the world.": "trusts-the-look",
+       "It also has the weather for that day.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Does the new plant food work?\nSource: a study.",
+      "a": "Half of the beds got it, and half did not.",
+      "no": {
+       "It was done at a very old university.": "trusts-the-look",
+       "It describes in detail how the plant food is made.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "How do you say “snow” in this language?\nSource: a teacher.",
+      "a": "She grew up in a home where it was spoken.",
+      "no": {
+       "She explains things in a calm way.": "trusts-the-look",
+       "She has written a book on teaching math.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Was the door locked?\nSource: the night guard.",
+      "a": "He tried the handle of the door at ten.",
+      "no": {
+       "He is a tall man, and people respect him.": "trusts-the-look",
+       "He knows each of the guests by name.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "How old is this tree?\nSource: a forester.",
+      "a": "She counted the rings in a thin core of its wood.",
+      "no": {
+       "She has been in three films about forests.": "trusts-the-look",
+       "She knows which birds nest in the tree.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "What is the train’s name?\nSource: a photo.",
+      "a": "It has the name on the engine in clear letters.",
+      "no": {
+       "It hangs in a silver frame.": "trusts-the-look",
+       "One can see how the station looked then.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Can one hear the sea from the hotel?\nSource: a guest.",
+      "a": "She slept there with the window open.",
+      "no": {
+       "She writes the wittiest reviews of all.": "trusts-the-look",
+       "She has stayed at more than ninety hotels.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "What did the speaker really say?\nSource: a recording.",
+      "a": "It has the speech from beginning to end.",
+      "no": {
+       "It has been played a million times.": "trusts-the-look",
+       "One can also hear how loud the applause was.": "trusts-the-wrong-strength"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "How many moons does the planet have?\nSource: a page by an observatory.",
+      "a": "It gives the date of its last update and the list.",
+      "no": {
+       "A sky slowly turns in the background.": "trusts-the-look",
+       "It tells how to book a tour of the observatory.": "trusts-the-wrong-strength"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-voices-one-question",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how long is the trail around the lake?",
+      "a": "the sign at the start: “6 miles.” (measured along the shore)",
+      "b": "a hiker: “More like 8.” (with the side path to the tower)",
+      "k": "one counts only the way along the shore, the other the side path as well"
+     },
+     {
+      "q": "was the old mill loud?",
+      "a": "the miller’s wife: “One could sleep well there.” (after 30 years)",
+      "b": "a guest: “I did not sleep at all.” (one night)",
+      "k": "both speak of themselves; one was used to it"
+     },
+     {
+      "q": "who built the tower?",
+      "a": "a sign on the wall: “Built by J. Roth.”",
+      "b": "the account book: “To A. Lind for building the tower: 300 crowns.”",
+      "k": "nothing explains it yet; perhaps one planned and one built it, but for that you need a third source"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q} A: {a} B: {b}",
+   "ask": "write for each source: when? where? what exactly was counted or meant? how do they know? | mark the lines in which they differ | say what explains it: time, meaning, a part, or nothing; compare: {k} | write two sentences that do justice to both; or, if one must be wrong, say what a third source would have to know | check two marks: you did not call anybody wrong before you had filled in the four lines; your sentence says when, where or what was meant",
+   "watch": [
+    {
+     "see": "one line stays empty",
+     "means": "the source does not say it",
+     "next": "write “not said”; that is a point against it"
+    },
+    {
+     "see": "you knew at once who was right",
+     "means": "perhaps, but why?",
+     "next": "fill in the four lines for the other one with the same care"
+    },
+    {
+     "see": "both seem to be right",
+     "means": "then say for what each one is right",
+     "next": "use “while,” “before” or “if one counts”"
+    },
+    {
+     "see": "nothing explains the difference",
+     "means": "then one is wrong",
+     "next": "whom could you ask who did not copy from A or B?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "reasons-on-a-scale",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the back of a package of food",
+      "q": "what is in it?",
+      "z": "is it the best of its kind?"
+     },
+     {
+      "s": "a printed guide to a town or museum",
+      "q": "when was the building built?",
+      "z": "is the town worth a visit?"
+     },
+     {
+      "s": "a nonfiction book from your shelf",
+      "q": "something from its main subject",
+      "z": "something that it mentions only in passing"
+     }
+    ]
+   },
+   "materials": "{s}, paper, pencil",
+   "setup": "a source: {s}; a question for it: {q}",
+   "ask": "fold the paper: on the left “reasons for trust,” on the right “only looks good” | put everything that strikes you on one side or the other | look for one fact that you can check, and check it somewhere else | write three sentences: for this question I trust it a lot, somewhat or little; because …; what I would still need | now ask it another question: {z}; does your judgment change? | check three marks: each reason on the left has to do with the question; one fact was checked; the judgment names the question",
+   "watch": [
+    {
+     "see": "the left side is empty",
+     "means": "then you have only an impression so far",
+     "next": "who made it, and how do they know?"
+    },
+    {
+     "see": "you cannot check any fact",
+     "means": "that belongs in your judgment",
+     "next": "say what is missing: a name, a date, a source"
+    },
+    {
+     "see": "your judgment is the same for both questions",
+     "means": "can it know both equally well?",
+     "next": "think of the maker once more"
+    },
+    {
+     "see": "one thing in it is wrong",
+     "means": "a single slip is not the end",
+     "next": "is it a slip of the pen, or does the answer hang on it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "copies and independent sources; who can know": "evaluating-source-credibility-online",
+  "how old, does it fit, who speaks": "finding-and-evaluating-sources",
+  "what to do with a weak source in a text": "evaluating-sources-writing",
+  "think tanks and health claims as examples": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/general_guidelines.html",
+  "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "differ": "Each source comes from careful people. Why do they differ? Tap one. Then tap the check mark.",
+  "differ.t": "between the two, time has passed, and things can have changed",
+  "differ.m": "the same word or number stands for two things",
+  "differ.p": "one looked at a part of the whole and spoke of all of it",
+  "differ.w": "same time, same thing, same whole, and two answers",
+  "differ.t1": "Sixty years lie between them.",
+  "differ.m1": "One measures all of it, the other what ships can use.",
+  "differ.p1": "A could not see who came to the other feeder.",
+  "differ.w1": "Nobody is born twice.",
+  "differ.t2": "A summer lies between the two.",
+  "differ.m2": "People and families are two ways to count.",
+  "differ.p2": "A does not know how it goes on.",
+  "differ.w2": "The same seats on the same day have only one number.",
+  "differ.t3": "Four hours can fill a square.",
+  "differ.m3": "They agree on 30 and differ on what “young” means.",
+  "differ.p3": "The night shift is only one of them.",
+  "differ.w3": "The same sheet cannot have an R and no R.",
+  "differ.t4": "The repair lies in between.",
+  "differ.m4": "“Long” is not measured in the same way by both.",
+  "differ.p4": "A looked at only one wall.",
+  "differ.w4": "One match has one final score.",
+  "differ.t5": "In 200 years a forest can be cut down.",
+  "differ.m5": "The index makes the difference.",
+  "differ.p5": "One tree is not the whole orchard.",
+  "differ.w5": "On one side of one coin there is only one of them.",
+  "differ.t6": "Fifteen years are enough for a game to spread.",
+  "differ.m6": "Each one measures by something else.",
+  "differ.p6": "The letters to her were in the other boxes.",
+  "differ.w6": "In one race she has only one place.",
+  "differ.t7": "Between two editions something can be added.",
+  "differ.m7": "“Late” begins at different points.",
+  "differ.p7": "Mondays are only one part of the week.",
+  "differ.w7": "Bars do not come and go on a Sunday.",
+  "differ.t8": "Many hotels follow the seasons.",
+  "differ.m8": "Tickets and guests are not the same number.",
+  "differ.p8": "The examples came in the first half.",
+  "differ.w8": "A diary has only one first word.",
+  "trust.i1": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i1.why": "Measuring answers “how deep.”",
+  "trust.i2": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i2.why": "Being there is what lets him know.",
+  "trust.i3": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i3.why": "Laying it beside known feathers answers just this question.",
+  "trust.i4": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i4.why": "One can look the bill up.",
+  "trust.i5": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i5.why": "What is left under the roost shows what they ate.",
+  "trust.i6": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i6.why": "The one who stopped it knows why.",
+  "trust.i7": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i7.why": "If you know how they counted, you can judge the number.",
+  "trust.i8": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i8.why": "Comparing the hand and words bears on who wrote it.",
+  "trust.i9": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i9.why": "New and from the owner: that is what counts here.",
+  "trust.i10": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i10.why": "A thermometer answers the question.",
+  "trust.i11": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i11.why": "Old sentences show the old use.",
+  "trust.i12": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i12.why": "He had the horse beside him just then.",
+  "trust.i13": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i13.why": "Her full answers let you read it for yourself.",
+  "trust.i14": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i14.why": "A year on twenty pairs of feet is a test of lasting.",
+  "trust.i15": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i15.why": "The broken parts can show where it gave way.",
+  "trust.i16": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i16.why": "A sketch under the paint is a sign one can check.",
+  "trust.i17": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i17.why": "Whoever made the trip can tell about it.",
+  "trust.i18": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i18.why": "With the studies named, one can check.",
+  "trust.i19": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i19.why": "The counter counts visitors.",
+  "trust.i20": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i20.why": "She has tried just that.",
+  "trust.i21": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i21.why": "Shopping lists are about food.",
+  "trust.i22": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i22.why": "It was close in time and reported on the game.",
+  "trust.i23": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i23.why": "Only the comparison shows whether it works.",
+  "trust.i24": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i24.why": "It is her own language.",
+  "trust.i25": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i25.why": "Trying the handle tells it.",
+  "trust.i26": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i26.why": "Rings tell the age.",
+  "trust.i27": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i27.why": "The name itself is in the picture.",
+  "trust.i28": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i28.why": "For this question she had to be there and listen.",
+  "trust.i29": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i29.why": "All of it is there, and nothing was cut.",
+  "trust.i30": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i30.why": "New moons are still being found, so the date matters."
+ }
+}

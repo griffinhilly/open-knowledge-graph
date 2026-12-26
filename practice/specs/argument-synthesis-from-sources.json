@@ -1,0 +1,891 @@
+{
+ "topic": "argument-synthesis-from-sources",
+ "learner": "self",
+ "understand": {
+  "what": "you make a claim that none of the sources makes, but that follows from them together",
+  "three": "three kinds of sentences: a source says it; it follows from several; it goes beyond all of them",
+  "judge": "where sources differ, you decide which one carries more for this question, and say why",
+  "against": "you may use the facts of a source for a claim that its author does not share, if you say so openly",
+  "size": "the claim gets the size that the facts allow",
+  "honest": "report each source as it is, also the part that speaks against you"
+ },
+ "can": {
+  "status": {
+   "claim": "explain",
+   "does": "tells what is said, what follows, and what goes too far"
+  },
+  "honest": {
+   "claim": "transfer",
+   "does": "uses a source’s facts for another conclusion without bending the source"
+  },
+  "claim": {
+   "claim": "produce",
+   "does": "finds a claim of their own that several sources carry"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "decides between two sources that differ and gives the reason"
+  }
+ },
+ "errors": {
+  "status-as-s": {
+   "looks": "says that a source has it already",
+   "suggests": "the words sound familiar",
+   "next": "cover source A: does B alone say it? then the other way round"
+  },
+  "status-as-f": {
+   "looks": "says that it follows from both",
+   "suggests": "it sounds like a conclusion",
+   "next": "which part comes from A, and which from B? is there a part from nowhere?"
+  },
+  "status-as-b": {
+   "looks": "says that it goes too far",
+   "suggests": "it sounds bold",
+   "next": "underline what is not covered by A or B"
+  },
+  "puts-words-in-the-mouth": {
+   "looks": "makes the author say what you think",
+   "suggests": "the facts seem to say it",
+   "next": "read the author’s own conclusion: would the author sign your sentence?"
+  },
+  "hides-the-difference": {
+   "looks": "uses the facts and is silent about what the author concludes",
+   "suggests": "the number is right",
+   "next": "what would a reader be surprised to find in the source?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "said-follows-or-too-far",
+   "can": "status",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "status",
+    "groups": {
+     "s": "One source says it already",
+     "f": "It follows from both together",
+     "b": "It goes beyond them"
+    },
+    "items": [
+     {
+      "t": "A: The ferry stops at nine.\nB: The concert ends at ten.\nSentence: After nine there is no more ferry.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The ferry stops at nine.\nB: The concert ends at ten.\nSentence: Those who stay to the end cannot take the ferry home.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The ferry stops at nine.\nB: The concert ends at ten.\nSentence: The ferry company does not like music.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: In the wet years 1816 and 1817, bread cost twice as much.\nB: In the same years, many left the valley.\nSentence: In 1816 the price of bread was high.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: In the wet years 1816 and 1817, bread cost twice as much.\nB: In the same years, many left the valley.\nSentence: Dear bread may have been one reason to leave.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: In the wet years 1816 and 1817, bread cost twice as much.\nB: In the same years, many left the valley.\nSentence: Without the rain, nobody would have left.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: Bats hunt more when it is warm.\nB: Streetlamps draw moths.\nSentence: On warm nights, bats go hunting more.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Bats eat moths.\nB: Streetlamps draw moths.\nSentence: Near streetlamps, bats find something to eat.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Bats eat moths.\nB: Streetlamps draw moths.\nSentence: Towns put up lamps to feed the bats.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: The poet lost her sight at 40.\nB: Only the poems she wrote after 40 are full of sounds.\nSentence: There is a lot to hear in the poems of her later years.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The poet lost her sight at 40.\nB: Only the poems she wrote after 40 are full of sounds.\nSentence: The sounds came into her poems when she could no longer see.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The poet lost her sight at 40.\nB: Only the poems she wrote after 40 are full of sounds.\nSentence: Blind poets write better than those who can see.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: The bridge can carry ten tons.\nB: The new buses weigh twelve.\nSentence: Twelve tons is the weight of the new buses.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The bridge can carry ten tons.\nB: The new buses weigh twelve.\nSentence: The new buses are too heavy for this bridge.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The bridge can carry ten tons.\nB: The new buses weigh twelve.\nSentence: The town should never have bought buses.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: Of 100 guests, 70 came because of the garden.\nB: The garden is closed from November on.\nSentence: Most guests named the garden as their reason.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Of 100 guests, 70 came because of the garden.\nB: The garden is closed from November on.\nSentence: In winter, what drew most of the guests is closed.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Of 100 guests, 70 came because of the garden.\nB: The garden is closed from November on.\nSentence: In winter exactly 70 guests will stay away.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: Glue made from fish softens in water.\nB: The boat was built with fish glue.\nSentence: Fish glue does not stand water well.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Glue made from fish softens in water.\nB: The boat was built with fish glue.\nSentence: This boat had a weak point as soon as it got wet.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Glue made from fish softens in water.\nB: The boat was built with fish glue.\nSentence: The builder wanted the boat to sink.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: The older map shows two wells.\nB: The newer one shows one well and a new road.\nSentence: On the newer map one finds a road.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The older map shows two wells.\nB: The newer one shows one well and a new road.\nSentence: Between the two maps, one well disappeared or was no longer drawn.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The older map shows two wells.\nB: The newer one shows one well and a new road.\nSentence: The water of the second well had gone bad.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: Beginners stop most often in the third week.\nB: In the third week the first hard piece comes.\nSentence: Week three brings the first hard piece.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Beginners stop most often in the third week.\nB: In the third week the first hard piece comes.\nSentence: It may be worth trying the hard piece a little later.",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: Beginners stop most often in the third week.\nB: In the third week the first hard piece comes.\nSentence: With easy pieces only, nobody would ever stop.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: The witness is near-sighted.\nB: On the day of the theft her glasses were being repaired.\nSentence: That day she did not have her glasses.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The witness is near-sighted.\nB: On the day of the theft her glasses were being repaired.\nSentence: That day, things far away were blurred for her.",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The witness is near-sighted.\nB: On the day of the theft her glasses were being repaired.\nSentence: She has made the whole story up.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     },
+     {
+      "t": "A: The village has 90 people and no shop.\nB: The next shop is an hour away on foot.\nSentence: One walks an hour to the next shop.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "f": "status-as-f",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The village has 90 people, and many are too old to drive.\nB: The next shop is an hour away on foot.\nSentence: For many there, shopping must be hard.",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "s": "status-as-s",
+       "b": "status-as-b"
+      }
+     },
+     {
+      "t": "A: The village has 90 people and no shop.\nB: The next shop is an hour away on foot.\nSentence: In ten years the village will be empty.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "s": "status-as-s",
+       "f": "status-as-f"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "against-its-own-author",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "honest",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Source (Rowe): Half of the pupils read at night. She concludes: they should go to bed earlier.\nYou: they love to read.",
+      "a": "Half read at night (Rowe); she worries, but I see a love of books.",
+      "no": {
+       "Rowe finds that pupils love books, for half of them read at night.": "puts-words-in-the-mouth",
+       "Half of the pupils read at night (Rowe), which shows a love of books.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Source (Lund): 30 of 40 shops closed. He concludes: the street is dead.\nYou: the ten that stayed show what works.",
+      "a": "For Lund the street is dead; I would look at the ten shops that stayed.",
+      "no": {
+       "Lund points to ten shops that show what works on this street, and I would start with those.": "puts-words-in-the-mouth",
+       "Ten of the 40 shops stayed (Lund); I would look at them to see what works on this street.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Source (Okoro): The tower leans two feet. She concludes: take it down.\nYou: it has stood for 300 years like that.",
+      "a": "Okoro wants it taken down; I would add that it has stood like this for 300 years.",
+      "no": {
+       "Okoro reports that the tower can stand well although it leans, and I would add that she is right.": "puts-words-in-the-mouth",
+       "The tower leans by only two feet (Okoro); it has long been safe.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Source (Bell): Players run 10 percent less in the heat. He concludes: ban games in July.\nYou: play in the evening.",
+      "a": "Bell would ban July games; his own numbers would also fit evening games.",
+      "no": {
+       "Bell’s numbers on the heat are a plea for games in the evening, and I would gladly join him in it.": "puts-words-in-the-mouth",
+       "Players run less in the heat (Bell), so let us play in the evening.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Source (Tamm): Only 4 of 90 letters are happy. She concludes: he was unhappy.\nYou: letters are written in bad hours.",
+      "a": "Tamm reads him as unhappy; it could also be that he wrote in bad hours.",
+      "no": {
+       "Tamm shows that he wrote his letters mostly in bad hours; I agree with her on that.": "puts-words-in-the-mouth",
+       "Only 4 of 90 letters are happy (Tamm); it could be that he also wrote in good hours, but not often.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Source (Ruiz): The new path costs twice as much. She concludes: keep the old one.\nYou: it also lasts four times as long.",
+      "a": "Ruiz is for the old path; if one counts the years, her prices speak for the new one.",
+      "no": {
+       "As Ruiz shows, the new path is the cheaper one in the long run.": "puts-words-in-the-mouth",
+       "The new path costs twice as much (Ruiz); it also lasts four times as long.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Source (Hahn): Crows open boxes in ten seconds. He concludes: crows can plan.\nYou: they may only be trying things out.",
+      "a": "Hahn sees planning in it; ten seconds would also be enough for trying things out.",
+      "no": {
+       "Hahn has found that crows try things out until a box opens; to me, too, that is not planning.": "puts-words-in-the-mouth",
+       "Crows open boxes in ten seconds (Hahn); to me, that would also be enough time for trying things out.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Source (Diaz): Only 20 people came to the reading. She concludes: end the readings.\nYou: all 20 came back.",
+      "a": "Diaz would end them; I find it telling that all 20 came again.",
+      "no": {
+       "Diaz makes clear that the readings have loyal guests; I find it good that she would go on with them.": "puts-words-in-the-mouth",
+       "The readings have 20 loyal guests (Diaz); they should go on.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Source (Weiss): The song changed its tune in every village. He concludes: the true one is lost.\nYou: each one is a true one.",
+      "a": "Weiss looks for the one true tune (to me, his list shows many).",
+      "no": {
+       "Weiss lists the many true tunes of the song.": "puts-words-in-the-mouth",
+       "The song has a tune in every village (Weiss), and all are true.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Source (Kaya): Children asked 200 questions a day. She concludes: they need more answers.\nYou: they enjoy asking.",
+      "a": "Kaya thinks of answers; her count could also mean that asking is fun.",
+      "no": {
+       "Kaya has counted how much children enjoy asking questions; I see it just as she does.": "puts-words-in-the-mouth",
+       "Children asked 200 questions a day (Kaya); that could also mean that asking is fun.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Source (Moss): The old town wall is a mile long. She concludes: too long to repair.\nYou: repair it bit by bit.",
+      "a": "Moss calls it too long to repair; perhaps it could be done bit by bit.",
+      "no": {
+       "Moss has worked out that the wall can be repaired bit by bit.": "puts-words-in-the-mouth",
+       "The wall is a mile long (Moss); it can be repaired bit by bit.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Source (Finch): Most of the birds left the island. He concludes: the cats drove them out.\nYou: the trees were cut that year.",
+      "a": "The cats did it, says Finch (but in the same year, the trees were cut).",
+      "no": {
+       "Finch reports that the birds left when the trees were cut.": "puts-words-in-the-mouth",
+       "Most of the birds left the island (Finch); in the same year, the trees there were cut.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Source (Amin): 9 of 10 guests take the elevator. She concludes: people are lazy.\nYou: the stairs are hard to find.",
+      "a": "Amin puts it down to laziness; but the stairs there are hard to find.",
+      "no": {
+       "Amin’s count proves that the stairs are hard to find; she would put up more signs.": "puts-words-in-the-mouth",
+       "Nobody finds the stairs (Amin); that is why 9 of 10 guests take the elevator there.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Source (Berg): The play has 40 short scenes. He concludes: it is badly built.\nYou: it feels like flipping through photos.",
+      "a": "Berg finds it badly built; I read the 40 scenes like an album of photos.",
+      "no": {
+       "Berg praises the play for scenes that are like photos.": "puts-words-in-the-mouth",
+       "The play has 40 short scenes (Berg); I read them like an album full of photos.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Source (Cole): In the trial, tea and water helped alike. She concludes: the tea is useless.\nYou: drinking something helps.",
+      "a": "The tea is useless (Cole); one could also say that both drinks helped.",
+      "no": {
+       "Cole shows that drinking something helps.": "puts-words-in-the-mouth",
+       "Tea helped just as well as water did (Cole), so drinking helps.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Source (Nagy): It rained on 200 days. He concludes: a bad place for a garden.\nYou: ferns love it.",
+      "a": "Nagy advises against a garden; for ferns, his 200 days of rain sound good.",
+      "no": {
+       "Nagy recommends the place for ferns, with 200 days of rain.": "puts-words-in-the-mouth",
+       "With 200 days of rain (Nagy), it is a fine place for a garden.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Source (Olin): Only 3 in 100 answered the survey. She concludes: nobody cares.\nYou: the survey was too long.",
+      "a": "Olin thinks that nobody cares; the survey, however, had 90 questions.",
+      "no": {
+       "Olin found that her survey was too long for most people.": "puts-words-in-the-mouth",
+       "Only 3 in 100 answered (Olin); the survey, however, had 90 questions in all.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Source (Pratt): The painter used cheap paint. He concludes: she was poor.\nYou: she liked how dull it looks.",
+      "a": "Pratt takes it as a sign that she was poor; she may also have liked the dull look.",
+      "no": {
+       "Pratt takes the cheap paint as a sign of taste; she may also have liked its dull look, he says.": "puts-words-in-the-mouth",
+       "She used cheap paint (Pratt) because she liked its dull look.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Source (Quist): In 50 fairy tales, the youngest wins 38 times. She concludes: the teller was the youngest.\nYou: listeners like a surprise.",
+      "a": "Quist thinks of the tellers; I think of listeners who like to be surprised.",
+      "no": {
+       "Quist explains the 38 wins by the listeners’ love of surprise.": "puts-words-in-the-mouth",
+       "In 38 of 50 tales the youngest wins (Quist); I think of listeners who like to be surprised.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Source (Reed): The lake was full of weeds in May. He concludes: clean it out.\nYou: young fish hide there.",
+      "a": "Clean the lake out, says Reed (but young fish hide in the weeds).",
+      "no": {
+       "Reed describes the weeds as a good hiding place for young fish; but he would like even more of them.": "puts-words-in-the-mouth",
+       "The lake has plenty of weeds (Reed), so it is good for fish.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Source (Soto): Two of three streets have no name plate. She concludes: put them up.\nYou: people know their way without them.",
+      "a": "Soto asks for name plates; so far people seem to have managed without.",
+      "no": {
+       "Soto finds that people know their way without name plates.": "puts-words-in-the-mouth",
+       "Two of three streets have no name plate (Soto); so far people seem to have managed without.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Source (Tran): The clock was repaired 60 times in 100 years. He concludes: buy a new one.\nYou: the town loves it.",
+      "a": "Tran would buy a new one; to me, 60 repairs also tell of love.",
+      "no": {
+       "Tran writes of a town that loves its clock; to me, too, 60 repairs tell of love.": "puts-words-in-the-mouth",
+       "The town has loved its clock enough to repair it 60 times in all (Tran).": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Source (Ueda): In 12 of 14 letters he asks for money. She concludes: he used his brother.\nYou: he had nobody else.",
+      "a": "Ueda says that he used his brother; perhaps he had nobody else to ask.",
+      "no": {
+       "Ueda tells us that he had nobody else to ask for money.": "puts-words-in-the-mouth",
+       "In 12 of 14 letters he asks for money (Ueda); perhaps he had nobody else to ask.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Source (Voss): Half of the maps show a lake. He concludes: there was one.\nYou: they copied one another.",
+      "a": "There was a lake (Voss); but the maps may have copied one another.",
+      "no": {
+       "Voss suspects that the maps copied one another.": "puts-words-in-the-mouth",
+       "Half of the maps show a lake (Voss), copied from one another.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Source (Webb): Pupils forgot half of the words in a week. She concludes: use fewer words.\nYou: repeat them sooner.",
+      "a": "Webb would teach fewer words; one could also repeat them sooner.",
+      "no": {
+       "Webb’s numbers are a call to repeat the words sooner.": "puts-words-in-the-mouth",
+       "Pupils forgot half of the words in a week (Webb); one could repeat them sooner.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Source (Yilmaz): The market is loud. He concludes: move it out of town.\nYou: the noise is what people come for.",
+      "a": "Yilmaz wants to move it; some people may come just for that noise.",
+      "no": {
+       "Yilmaz shows that some people come just for the noise, and he may well be right.": "puts-words-in-the-mouth",
+       "The market is loud (Yilmaz); that very noise is what so many people come for.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Source (Zell): The bridge was closed 9 times last year. She concludes: it is unsafe.\nYou: it is looked after well.",
+      "a": "The bridge is unsafe (Zell); nine closings can also mean that somebody looks closely.",
+      "no": {
+       "Zell confirms that the bridge is looked after very well.": "puts-words-in-the-mouth",
+       "The bridge was closed nine times (Zell); that can mean that somebody looks closely.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Source (Adler): The hero speaks only 12 times. He concludes: he is a minor figure.\nYou: silence is his strength.",
+      "a": "He is a minor figure (Adler); I would say that his silence is his strength.",
+      "no": {
+       "Adler counts 12 lines and finds strength in the silence; I would say the same.": "puts-words-in-the-mouth",
+       "The hero’s strength is his silence: he speaks 12 times (Adler).": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Source (Boyd): One in five seeds did not come up. She concludes: poor seeds.\nYou: the frost did it.",
+      "a": "Boyd blames the seeds; in that week, however, there was frost.",
+      "no": {
+       "Boyd found that frost had killed one in five seeds.": "puts-words-in-the-mouth",
+       "One in five seeds did not come up (Boyd); in that week, however, there was frost.": "hides-the-difference"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Source (Chen): Most visitors turn left at the door. He concludes: put the best painting there.\nYou: put it on the right, to lead them on.",
+      "a": "Chen would hang it on the left; I would use his finding the other way round.",
+      "no": {
+       "Chen’s finding tells us to hang the best painting on the right.": "puts-words-in-the-mouth",
+       "Most visitors turn left (Chen), so the best one belongs on the right.": "hides-the-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sentence-that-nobody-wrote",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "should the town bring back the evening market?",
+      "a": "(count): last summer 300 people came on warm evenings and 20 on cold ones.",
+      "b": "(survey): most visitors come for the food.",
+      "c": "(trader): “Standing in an empty square costs me money. Drop it.”",
+      "k": "An evening market makes sense only in the warm months."
+     },
+     {
+      "q": "why did the village choir last for 100 years?",
+      "a": "(diary): “We sang badly, and then we ate.”",
+      "b": "(list of members): in most families, two or three belonged to it.",
+      "c": "(critic, 1950): “The only thing that held it together was its leader.”",
+      "k": "It lasted because it was a gathering of families as well as a choir."
+     },
+     {
+      "q": "is the old path better than the new one?",
+      "a": "(runner): the new one is faster.",
+      "b": "(count): on hot days, three of four walkers take the old one.",
+      "c": "(town): “The new one is better, for it is wider.”",
+      "k": "Which one is better depends on the day and on what you want there."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q} sources, invented: A {a} B {b} C {c}",
+   "ask": "write for each source one line: what did it find, and what does it conclude? | ask: what do I now know that none of them says? write it as a sentence; one possible one: {k} | test it: draw a line from each part of the sentence to a source; is there a part without a line? take it out or put “may” in front | decide which source carries most for this question, and write why in one sentence | write the paragraph: your claim, the support, the source that differs and your answer to it | check three marks: your claim stands in no source; each part has a line; the one that differs is reported so that its author would nod",
+   "watch": [
+    {
+     "see": "your claim is the same as that of C",
+     "means": "the last one read often wins",
+     "next": "what do A and B add or take away?"
+    },
+    {
+     "see": "you do not dare to say anything",
+     "means": "you are allowed to; you have read three sources",
+     "next": "begin with “Taken together, they suggest that …”"
+    },
+    {
+     "see": "you left out the one that differs",
+     "means": "the reader may know it",
+     "next": "say in one sentence why it weighs less here, or change your claim"
+    },
+    {
+     "see": "your sentence begins “Everybody knows”",
+     "means": "then it does not come from the sources",
+     "next": "go back to your lines"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-weighs-more",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how full is the swimming pool in the morning?",
+      "a": "the lifeguard: “It is always packed.”",
+      "b": "a count on 30 mornings: 14 people on average, 50 on holidays",
+      "k": "the count weighs more; the lifeguard may be thinking of the holidays"
+     },
+     {
+      "q": "what was the first school like?",
+      "a": "a visitor’s report from one morning: “Quiet and orderly.”",
+      "b": "a pupil’s diary over two years: “Loud when no visitors came.”",
+      "k": "on this question the diary weighs more; the visitor saw one special morning"
+     },
+     {
+      "q": "is the hill hard to climb?",
+      "a": "a mountain guide: “A stroll.”",
+      "b": "a family with small children: “Hard, with three breaks.”",
+      "k": "both are right for people like themselves"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q} A: {a} B: {b}",
+   "ask": "write in one line what they really disagree about: a fact, a time, a place, a word, or what should be done | ask of each: were they there? did they count, or guess? what would they like to be true? | decide: A weighs more, B weighs more, or both can be right in their own way; compare: {k} | write two or three sentences for a text: what A says, what B says, what you make of it and why | say what you would look for to be surer | check two marks: your reason is about this question and not about who sounds nicer; neither one was made to look stupid",
+   "watch": [
+    {
+     "see": "you chose the longer one",
+     "means": "length is no sign of being right",
+     "next": "what did each of them look at?"
+    },
+    {
+     "see": "you wrote “the truth is in the middle”",
+     "means": "sometimes, but not because it is the middle",
+     "next": "is there a reason for it here?"
+    },
+    {
+     "see": "both can be right",
+     "means": "then say for which time or place each one is",
+     "next": "write “while” or “on weekdays”"
+    },
+    {
+     "see": "you changed your mind while writing",
+     "means": "good; that is what writing is for",
+     "next": "start again with the new thought"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the table, paragraphs by idea": "synthesizing-multiple-sources",
+  "two sources, one joining sentence": "synthesis-in-writing",
+  "social media and health": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html",
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "status": "Two sources are given. Where does the sentence under them come from? Tap one. Then tap the check mark.",
+  "status.s": "it repeats, in other words, what one of the two says",
+  "status.f": "neither says it, but with both one can see it",
+  "status.b": "something in it stands in neither source and does not follow",
+  "status.s1": "That is A in other words.",
+  "status.f1": "A gives the ferry, B the end; only together do they say it.",
+  "status.b1": "Nobody speaks about what the company likes.",
+  "status.s2": "A has the price already.",
+  "status.f2": "The price is from A, the leaving from B; “may” keeps it honest.",
+  "status.b2": "That others would have stayed is in neither.",
+  "status.s3": "Only A is needed for it.",
+  "status.f3": "Moths join the two.",
+  "status.b3": "Why towns put up lamps is not said.",
+  "status.s4": "It says B again.",
+  "status.f4": "A tells when she lost her sight, B when the sounds came. It does not say why.",
+  "status.b4": "Two facts about one poet say nothing about all poets.",
+  "status.s5": "B says just that.",
+  "status.f5": "One has to compare A and B to see it.",
+  "status.b5": "What the town should have done is a judgment that needs much more.",
+  "status.s6": "Seventy of a hundred, that is A.",
+  "status.f6": "The reason is from A, the closing from B.",
+  "status.b6": "That number spoke of 100 guests who were asked, not of the winter.",
+  "status.s7": "A says it.",
+  "status.f7": "The weakness is from A, the boat from B.",
+  "status.b7": "What he wanted, nobody knows from this.",
+  "status.s8": "The road is in B.",
+  "status.f8": "Two and one have to be laid side by side.",
+  "status.b8": "No reason is given in A or B.",
+  "status.s9": "It is B, turned round.",
+  "status.f9": "The proposal needs both facts, and “may” says that it is a try.",
+  "status.b9": "“Nobody” and “ever” are not covered.",
+  "status.s10": "B says that they were away.",
+  "status.f10": "Poor sight from A, no glasses from B.",
+  "status.b10": "Seeing badly is not the same as lying.",
+  "status.s11": "That is B.",
+  "status.f11": "Age is from A, the way from B.",
+  "status.b11": "Neither one looks ten years ahead.",
+  "honest.i1": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i1.why": "Her finding and her worry are both told, and your view has your name on it.",
+  "honest.i2": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i2.why": "Lund’s own conclusion is there, and the turn is marked with “I.”",
+  "honest.i3": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i3.why": "She wants it down, and the reader is told so.",
+  "honest.i4": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i4.why": "What Bell wants and what you make of it are kept apart.",
+  "honest.i5": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i5.why": "Her reading comes first, and yours is marked as another one.",
+  "honest.i6": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i6.why": "The reader learns that Ruiz herself is for the old one.",
+  "honest.i7": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i7.why": "His word is planning; yours is trying out.",
+  "honest.i8": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i8.why": "That Diaz wants to end them is not hidden.",
+  "honest.i9": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i9.why": "“To me” marks where Weiss ends and you begin.",
+  "honest.i10": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i10.why": "She counted questions, not enjoyment.",
+  "honest.i11": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i11.why": "Her “too long” stays in the text.",
+  "honest.i12": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i12.why": "His reason and the other possible one stand side by side.",
+  "honest.i13": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i13.why": "The count is hers, and so is “lazy”; the stairs are your point.",
+  "honest.i14": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i14.why": "Berg does not praise, and the reader must know that.",
+  "honest.i15": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i15.why": "Her conclusion about the tea is told before yours.",
+  "honest.i16": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i16.why": "He advises against it, and that is said.",
+  "honest.i17": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i17.why": "What Olin thinks and what you noticed are both there.",
+  "honest.i18": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i18.why": "“May also” leaves room for both.",
+  "honest.i19": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i19.why": "Tellers for Quist, listeners for you.",
+  "honest.i20": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i20.why": "His advice is told, and then your doubt.",
+  "honest.i21": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i21.why": "Soto does miss them.",
+  "honest.i22": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i22.why": "Without the first half, the reader would think that Tran is for keeping it.",
+  "honest.i23": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i23.why": "The hard judgment is hers, the mild one yours.",
+  "honest.i24": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i24.why": "Voss does not suspect that; you do.",
+  "honest.i25": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i25.why": "Two answers to one finding, each with its owner.",
+  "honest.i26": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i26.why": "“Some” and “may” are honest as well.",
+  "honest.i27": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i27.why": "Her “unsafe” is important for the reader to know.",
+  "honest.i28": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i28.why": "The count is shared, the reading is not.",
+  "honest.i29": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i29.why": "A second possible reason, and Boyd’s own is kept.",
+  "honest.i30": "You draw another conclusion from the same facts. Which sentence shows honestly who concludes what? Tap one. Then tap the check mark.",
+  "honest.i30.why": "He says left, and the text admits that you do the opposite."
+ }
+}

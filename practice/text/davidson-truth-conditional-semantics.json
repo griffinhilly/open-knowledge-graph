@@ -1,0 +1,254 @@
+{
+ "title": "When is it true?",
+ "intro": "You are learning how knowing when a sentence is true can tell you what it means.",
+ "errors": {
+  "misplaces-the-not": {
+   "means": "One half has a “not”, and it is easy to move it.",
+   "next": "Underline the part that the little word stands before."
+  },
+  "mixes-up-the-names": {
+   "means": "Both names occur, and the answers look alike.",
+   "next": "Write the real name above each foreign one."
+  },
+  "mixes-up-the-verbs": {
+   "means": "Both verbs belong to the language.",
+   "next": "Write the meaning above each verb."
+  },
+  "checks-only-one-half": {
+   "means": "One half does fit, so the whole may seem to fit.",
+   "next": "With “both”, put a check mark on each half."
+  },
+  "takes-some-for-all": {
+   "means": "There is one that fits, so the sentence may seem right.",
+   "next": "Look for one that does not fit."
+  },
+  "turns-it-round": {
+   "means": "“Every cup is red” and “Only cups are red” sound alike.",
+   "next": "Ask: which things do I have to look at, the cups or the red ones?"
+  },
+  "overlooks-the-little-word": {
+   "means": "The big words all fit, so “not” or “no” can slip past.",
+   "next": "Read the sentence aloud and stress the little words."
+  },
+  "counts-the-wrong-things": {
+   "means": "The color or the thing is there, but not in the right place.",
+   "next": "Point to what the sentence speaks about, and count only that."
+  },
+  "mixes-the-pairs": {
+   "means": "Both colors and both things are there.",
+   "next": "Read color and thing together, as one pair."
+  }
+ },
+ "tasks": {
+  "a-tiny-language": {
+   "title": "A tiny language",
+   "about": "This checks whether you can work out when a sentence is true from its parts."
+  },
+  "which-kitchen": {
+   "title": "Which kitchen?",
+   "about": "This checks whether you can tell where a sentence would be true."
+  },
+  "new-sentences-from-old-parts": {
+   "title": "New sentences",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A small box of words:\n{w}",
+   "say": "How many sentences can you make from one name and one verb?\nCompare:\n{x}\nWrite one with “and” that surely nobody has said. How do you still understand it?\nWrite: “This sentence is true exactly if …”\nMake the longest sentence you can. Is there a longest one? Why?\nA dictionary lists words, not sentences. What else must you know to understand them all?",
+   "watch": [
+    {
+     "see": "If your condition only repeats the sentence:",
+     "means": "In one's own language it always looks like that.",
+     "next": "Write the sentence in another language and the condition in English."
+    },
+    {
+     "see": "If you found a longest sentence:",
+     "means": "Then hang one more “and” on it.",
+     "next": "Ask: does this ever have to stop?"
+    },
+    {
+     "see": "If your sentence is funny but false:",
+     "means": "Truth does not matter here.",
+     "next": "Write how the world would have to be for it to be true."
+    },
+    {
+     "see": "If “or” can be read in two ways:",
+     "means": "So it is in everyday talk.",
+     "next": "Say if both may be true, and stay with it."
+    }
+   ],
+   "values": {
+    "names: Ana, the owl, the moon\nverbs: sleeps, shines, sings\nlittle words: not, and, or": "Names: Ana, the owl, the moon.\nVerbs: sleeps, shines, sings.\nLittle words: not, and, or.",
+    "names: Leo, the train\nverbs: waits, whistles, sleeps, leaves\nlittle words: not, and, or": "Names: Leo, the train.\nVerbs: waits, whistles, sleeps, leaves.\nLittle words: not, and, or.",
+    "names: the baker, the goat, Grandma, Kai\nverbs: laughs, jumps\nlittle words: not, and, or": "Names: the baker, the goat, Grandma, Kai.\nVerbs: laughs, jumps.\nLittle words: not, and, or.",
+    "names: the king, the frog\nverbs: jumps, sings, snores\nlittle words: not, and, or": "Names: the king, the frog.\nVerbs: jumps, sings, snores.\nLittle words: not, and, or.",
+    "without little words: 3 times 3, that is 9 sentences": "Without little words: 3 times 3, that is 9 sentences.",
+    "without little words: 2 times 4, that is 8 sentences": "Without little words: 2 times 4, that is 8 sentences.",
+    "without little words: 4 times 2, that is 8 sentences": "Without little words: 4 times 2, that is 8 sentences.",
+    "without little words: 2 times 3, that is 6 sentences": "Without little words: 2 times 3, that is 6 sentences."
+   }
+  },
+  "where-the-idea-gets-stuck": {
+   "title": "Where it gets stuck",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An example:\n{s}",
+   "say": "The idea: whoever knows when a sentence is true knows what it means.\nWrite a sentence where this works well, and give its condition.\nNow try the example. What gets in the way?\nCompare:\n{x}\nWrite the best rescue you can, then the best objection to it.\nDoes the example show that the idea is false, or that it misses some things?",
+   "watch": [
+    {
+     "see": "If you say that it does not work, and stop there:",
+     "means": "A hole in an idea is where the work begins.",
+     "next": "Ask: is there a sentence close by that is true or false?"
+    },
+    {
+     "see": "If you say that it works everywhere:",
+     "means": "Then the example has slipped past you.",
+     "next": "Ask: could anybody answer “that is not true”?"
+    },
+    {
+     "see": "If your rescue sounds forced:",
+     "means": "Perhaps it is.",
+     "next": "Write what it costs: which simple thing becomes complicated?"
+    },
+    {
+     "see": "If you want to know who is right:",
+     "means": "People who study language still argue about it.",
+     "next": "Write what would have to come out for you to change your mind."
+    }
+   ],
+   "values": {
+    "it is not true or false; one could say when the request is fulfilled: if the window gets shut": "It is not true or false. One could say when the request is fulfilled: if the window gets shut.",
+    "it has no condition of truth; it shows something": "It has no condition of truth. It shows something.",
+    "the question is not true, but its answers are: “yes” is true exactly if it is raining": "The question is not true, but its answers are: “yes” is true exactly if it is raining.",
+    "both are true in the same case; “alas” adds a feeling and no new condition": "Both are true in the same case; “alas” adds a feeling and no new condition."
+   }
+  }
+ },
+ "lines": {
+  "rul.i1": "When is “ne mo sut ke lo dar” true? Tap one. Then tap the check mark.",
+  "rul.i1.why": "The word “ne” belongs to the first half only, and each name stands beside its own verb.",
+  "rul.i2": "Mia is sleeping. Leo is not dancing. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i2.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i3": "Which sentence is true exactly if Leo is sleeping, and Mia is not sleeping? Tap one. Then tap the check mark.",
+  "rul.i3.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i4": "Take “lo dar ke ne lo dar.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i4.why": "The one half needs just what the other half rules out.",
+  "rul.i5": "When is “bel nam at ul fip hos” true? Tap one. Then tap the check mark.",
+  "rul.i5.why": "The word “ul” belongs to the second half only, and each name stands beside its own verb.",
+  "rul.i6": "The cat is not eating. The dog is running. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i6.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i7": "Which sentence is true exactly if the dog is eating, and the cat is not eating? Tap one. Then tap the check mark.",
+  "rul.i7.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i8": "Nobody has ever said “ul ul fip hos.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i8.why": "The second “ul” turns round what the first one did; so the rules cover new sentences too.",
+  "rul.i9": "When is “ma kiri pel so ana tor” true? Tap one. Then tap the check mark.",
+  "rul.i9.why": "The word “ma” belongs to the first half only, and each name stands beside its own verb.",
+  "rul.i10": "Kim is not singing. Ada is not reading. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i10.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i11": "Which sentence is true exactly if Ada is singing, and Kim is not singing? Tap one. Then tap the check mark.",
+  "rul.i11.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i12": "Take “ana tor so ma ana tor.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i12.why": "The one half needs just what the other half rules out.",
+  "rul.i13": "When is “grum vik og ikk stip olt” true? Tap one. Then tap the check mark.",
+  "rul.i13.why": "The word “ikk” belongs to the second half only, and each name stands beside its own verb.",
+  "rul.i14": "The bear is swimming. The fox is fishing. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i14.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i15": "Which sentence is true exactly if the fox is swimming, and the bear is not swimming? Tap one. Then tap the check mark.",
+  "rul.i15.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i16": "Nobody has ever said “ikk ikk stip olt.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i16.why": "The second “ikk” turns round what the first one did; so the rules cover new sentences too.",
+  "rul.i17": "When is “po ru zan du ti mil” true? Tap one. Then tap the check mark.",
+  "rul.i17.why": "The word “po” belongs to the first half only, and each name stands beside its own verb.",
+  "rul.i18": "Rosa is cooking. Tim is not laughing. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i18.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i19": "Which sentence is true exactly if Tim is cooking, and Rosa is not cooking? Tap one. Then tap the check mark.",
+  "rul.i19.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i20": "Take “ti mil du po ti mil.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i20.why": "The one half needs just what the other half rules out.",
+  "rul.i21": "When is “ovo dem lim xa ush gar” true? Tap one. Then tap the check mark.",
+  "rul.i21.why": "The word “xa” belongs to the second half only, and each name stands beside its own verb.",
+  "rul.i22": "The bird is not sitting in the tree. The snake is lying in the sun. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i22.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i23": "The snake is sitting in the tree, and the bird is not. Which sentence says exactly this? Tap one. Then tap the check mark.",
+  "rul.i23.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i24": "Nobody has ever said “xa xa ush gar.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i24.why": "The second “xa” turns round what the first one did; so the rules cover new sentences too.",
+  "rul.i25": "When is “non oma fal et ira sel” true? Tap one. Then tap the check mark.",
+  "rul.i25.why": "The word “non” belongs to the first half only, and each name stands beside its own verb.",
+  "rul.i26": "The queen is not digging. The gardener is not humming. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i26.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i27": "Which sentence is true exactly if the gardener is digging, and the queen is not digging? Tap one. Then tap the check mark.",
+  "rul.i27.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i28": "Take “ira sel et non ira sel.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i28.why": "The one half needs just what the other half rules out.",
+  "rul.i29": "When is “tak run plus off tik bim” true? Tap one. Then tap the check mark.",
+  "rul.i29.why": "The word “off” belongs to the second half only, and each name stands beside its own verb.",
+  "rul.i30": "The big clock is running. The small clock is striking. Which sentence is true now? Tap one. Then tap the check mark.",
+  "rul.i30.why": "Both halves have to fit; in each of the others one half does not.",
+  "rul.i31": "Which sentence is true exactly if the small clock is running, and the big clock is not running? Tap one. Then tap the check mark.",
+  "rul.i31.why": "Name by name and verb by verb the parts give the whole.",
+  "rul.i32": "Nobody has ever said “off off tik bim.” When is it true? Tap one. Then tap the check mark.",
+  "rul.i32.why": "The second “off” turns round what the first one did; so the rules cover new sentences too.",
+  "kit.i1": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i1.why": "Look at each cup: all of them are red; the rest does not matter.",
+  "kit.i2": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i2.why": "Look at each red thing: it is a cup; a cup of another color does no harm.",
+  "kit.i3": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i3.why": "There are cups, and there is something red, but nothing is both.",
+  "kit.i4": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i4.why": "One cup of another color is enough.",
+  "kit.i5": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i5.why": "Some cup breaks the rule, and that is all the sentence says.",
+  "kit.i6": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i6.why": "Count the cups first, and then the red ones among them.",
+  "kit.i7": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i7.why": "For “or” one of the two is enough, but color and thing must come together.",
+  "kit.i8": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i8.why": "The kitchen has a cup, so the blue plate has to be there, and it is.",
+  "kit.i9": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i9.why": "Look at each bowl: all of them are green; the rest does not matter.",
+  "kit.i10": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i10.why": "Look at each green thing: it is a bowl; a bowl of another color does no harm.",
+  "kit.i11": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i11.why": "There are bowls, and there is something green, but nothing is both.",
+  "kit.i12": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i12.why": "One bowl of another color is enough.",
+  "kit.i13": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i13.why": "Some bowl breaks the rule, and that is all the sentence says.",
+  "kit.i14": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i14.why": "Count the bowls first, and then the green ones among them.",
+  "kit.i15": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i15.why": "For “or” one of the two is enough, but color and thing must come together.",
+  "kit.i16": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i16.why": "The kitchen has a bowl, so the white spoon has to be there, and it is.",
+  "kit.i17": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i17.why": "Look at each plate: all of them are white; the rest does not matter.",
+  "kit.i18": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i18.why": "Look at each white thing: it is a plate; a plate of another color does no harm.",
+  "kit.i19": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i19.why": "There are plates, and there is something white, but nothing is both.",
+  "kit.i20": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i20.why": "One plate of another color is enough.",
+  "kit.i21": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i21.why": "Some plate breaks the rule, and that is all the sentence says.",
+  "kit.i22": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i22.why": "Count the plates first, and then the white ones among them.",
+  "kit.i23": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i23.why": "For “or” one of the two is enough, but color and thing must come together.",
+  "kit.i24": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i24.why": "The kitchen has a plate, so the red bowl has to be there, and it is.",
+  "kit.i25": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i25.why": "Look at each spoon: all of them are blue; the rest does not matter.",
+  "kit.i26": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i26.why": "Look at each blue thing: it is a spoon; a spoon of another color does no harm.",
+  "kit.i27": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i27.why": "There are spoons, and there is something blue, but nothing is both.",
+  "kit.i28": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i28.why": "One spoon of another color is enough.",
+  "kit.i29": "Where would the sentence be true? Tap one. Then tap the check mark.",
+  "kit.i29.why": "Some spoon breaks the rule, and that is all the sentence says.",
+  "kit.i30": "In which kitchen is the sentence true? Tap one. Then tap the check mark.",
+  "kit.i30.why": "Count the spoons first, and then the blue ones among them.",
+  "kit.i31": "Which kitchen makes the sentence true? Tap one. Then tap the check mark.",
+  "kit.i31.why": "For “or” one of the two is enough, but color and thing must come together.",
+  "kit.i32": "Which kitchen fits the sentence? Tap one. Then tap the check mark.",
+  "kit.i32.why": "The kitchen has a spoon, so the green cup has to be there, and it is."
+ }
+}

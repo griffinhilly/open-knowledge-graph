@@ -1,0 +1,880 @@
+{
+ "topic": "resolution-intro",
+ "learner": "self",
+ "understand": {
+  "idea": "the resolution is the part in which the main question of the story is settled and all comes to rest",
+  "settled": "settled does not mean happy: yes, no, or another answer than expected",
+  "open_": "some stories leave the main question open on purpose; readers can still say which question it is",
+  "not_all": "small questions may stay open",
+  "epi": "an epilogue is an extra look at a later time, after the story has come to rest",
+  "fair": "a good ending grows out of what the story has set up"
+ },
+ "can": {
+  "settle": {
+   "claim": "recognize",
+   "does": "says whether the main question is settled, and how"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "finds the last line that answers the main question"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes several endings for one story"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "argues for or against an ending with reasons from the story"
+  }
+ },
+ "errors": {
+  "end-as-y": {
+   "looks": "chose “comes true” where it does not fit",
+   "suggests": "the ending has a friendly tone",
+   "next": "read the question again: has this very thing happened?"
+  },
+  "end-as-a": {
+   "looks": "chose “does not come true” where it does not fit",
+   "suggests": "the ending is quiet or sad",
+   "next": "a sad tone is no answer; look for what is said about the question"
+  },
+  "end-as-o": {
+   "looks": "chose “stays open” where it does not fit",
+   "suggests": "not everything is told",
+   "next": "perhaps a small thing is open and the main question is not"
+  },
+  "last-beside": {
+   "looks": "picked a line that ends the scene, but answers another question",
+   "suggests": "it sounds like a last line",
+   "next": "say the main question aloud and then the line: is that an answer?"
+  },
+  "last-breaks": {
+   "looks": "picked a line that breaks what the story has set up",
+   "suggests": "it does give an answer",
+   "next": "ask: could this happen in this story, with this person?"
+  }
+ },
+ "jobs": {
+  "counterexample": "endings that are sad and settled, or merry and open, in the first game",
+  "find the error": "card is-this-ending-fair",
+  "new use": "card three-ways-to-end-it"
+ },
+ "left_out": {
+  "the way down from the climax": "falling-action-consequence",
+  "the thought behind a story": "theme-identification-intro and universal-themes-across-stories"
+ },
+ "sources": [
+  "all stories are our own samples",
+  "https://www.gutenberg.org/ebooks/11 (Carroll, Alice’s Adventures in Wonderland, opened: the last paragraph)",
+  "https://www.gutenberg.org/ebooks/46 (Dickens, A Christmas Carol, opened)"
+ ],
+ "lines": {
+  "end": "The main question, and the ending. How is the question settled? Tap one. Then tap the check mark.",
+  "end.w1": "He has found him, though nobody says “brother.”",
+  "end.w2": "It is cracked and late, but it is back.",
+  "end.w3": "She has sung. The mistakes do not matter for the question.",
+  "end.w4": "It has arrived, whatever it looks like.",
+  "end.w5": "He listens now. What Tom says is another matter.",
+  "end.w6": "The rope shows that they share it.",
+  "end.w7": "Who writes can read as well.",
+  "end.w8": "She is out. The shoes are the price.",
+  "end.w9": "The hook says: you live here.",
+  "end.w10": "It was close, but the last nail is in.",
+  "end.w11": "The bowl says what she does not.",
+  "end.w12": "He has not won. We know what he did instead.",
+  "end.w13": "The theater is lost. That is settled, and sad.",
+  "end.w14": "She leaves for good. He begins to live with it.",
+  "end.w15": "There is no gold. The question has an answer.",
+  "end.w16": "She did not become what she hoped, and found something else.",
+  "end.w17": "He does not come back. The street is named in his memory.",
+  "end.w18": "The thief has got away, and Bo has stopped.",
+  "end.w19": "Too late is an answer as well.",
+  "end.w20": "They part. The handshake makes it final.",
+  "end.w21": "There is no one. He makes his peace with it.",
+  "end.w22": "He has melted. A small thing remains of him.",
+  "end.w23": "She might go in and tell, or not.",
+  "end.w24": "It sounds merry, and nothing has been decided.",
+  "end.w25": "Is he on it, or has he gone home? The text does not say.",
+  "end.w26": "Two explanations are left standing.",
+  "end.w27": "Perhaps he knows, perhaps it was he. We never learn it.",
+  "end.w28": "It all hangs on the last envelope.",
+  "end.w29": "“Ah” may mean that she has it, or that she sees her mistake.",
+  "end.w30": "The question is asked and not answered.",
+  "end.w31": "Today is quiet. About tomorrow we are told nothing.",
+  "end.w32": "He counts to guard them, or for another reason.",
+  "end.w33": "It has not fallen when the story ends.",
+  "end.y": "Settled: what was hoped for comes true.",
+  "end.a": "Settled: it does not come true, and we know how it stands.",
+  "end.o": "Not settled: the main question stays open.",
+  "last.i1": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i1.why": "The saddle answers in Ruth’s own way. The cry would not be hers.",
+  "last.i2": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i2.why": "He speaks, and he stays himself: to his shoes.",
+  "last.i3": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i3.why": "A wet rope is enough. A wizard has not been set up.",
+  "last.i4": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i4.why": "He makes it, and at the last moment his hands know the way.",
+  "last.i5": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i5.why": "The one field shows it. The swallows come in any story.",
+  "last.i6": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i6.why": "She bears his name: that is an answer.",
+  "last.i7": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i7.why": "The cold has been there since page one. Now it gives him away.",
+  "last.i8": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i8.why": "The drums stop. After so many knots a yawn would not be hers.",
+  "last.i9": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i9.why": "A scratch, and all is said.",
+  "last.i10": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i10.why": "He makes room for someone. “Never again” would not fit such a friendship.",
+  "last.i11": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i11.why": "It has learned that one has to wait.",
+  "last.i12": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i12.why": "The crayfish are back. They were gone so long that he does not know them.",
+  "last.i13": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i13.why": "A sign with his name on it is a confession.",
+  "last.i14": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i14.why": "The same picture, seen from the other side.",
+  "last.i15": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i15.why": "They breathe in together: they can do it. He does not come back in our world.",
+  "last.i16": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i16.why": "It is the first true sentence. A banner would undo all her care.",
+  "last.i17": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i17.why": "Two steps behind means: you go first.",
+  "last.i18": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i18.why": "All the others stood with their faces to the wall.",
+  "last.i19": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i19.why": "Wet socks: she has waded through.",
+  "last.i20": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i20.why": "It is returned without a word. That is how peace begins.",
+  "last.i21": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i21.why": "One answer is all she was looking for.",
+  "last.i22": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i22.why": "He gives it back, and he is still too ashamed to ring the bell.",
+  "last.i23": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i23.why": "He does not fight, and he does not give way.",
+  "last.i24": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i24.why": "She has heard the end, and the cold is gone.",
+  "last.i25": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i25.why": "Four words. The cows are the only witnesses.",
+  "last.i26": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i26.why": "The name does not come. That he is hers, she knows. The illness is real and no joke.",
+  "last.i27": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i27.why": "They stand on the hill, so they have believed her.",
+  "last.i28": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i28.why": "Half a map each: they will go on side by side.",
+  "last.i29": "Why do many readers feel cheated? Tap one. Then tap the check mark.",
+  "last.i29.why": "If it was only a dream, he has never had to say no.",
+  "last.i30": "What does this ending do? Tap one. Then tap the check mark.",
+  "last.i30.why": "The dream is over. This is a look ahead, as in an epilogue."
+ },
+ "tasks": [
+  {
+   "id": "how-is-it-settled",
+   "can": "settle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "y": "settled: what was hoped for comes true",
+     "a": "settled: it does not come true, and we know how it stands",
+     "o": "not settled: the main question stays open"
+    },
+    "items": [
+     {
+      "t": "Will Nuru find his brother? At the last stop a man gets on, sees him and drops his bag. “You have grown,” he says.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Will the village get its bell back? It rings on New Year’s Eve, cracked, an hour late, and all of them stand in the snow.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Will Pia dare to sing? “That was wrong in two places,” she says after the song, and she laughs.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Will the old ship reach the harbor? They tie it up without a mast, and the captain sleeps for two days.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Will Tom’s father listen to him? He switches off the engine, turns around and says, “From the beginning.”",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Will the two enemies share the well? In the evening two buckets hang on one rope.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Will the dragon learn to read? Under the last picture is written, in burned letters: THE END, by me.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Will Ines get out of the maze? She steps out of the hedge, muddy and without her shoes, and it is only noon.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Will the robot be allowed to stay? Somebody has painted a fifth hook in the hall, low down, for its cable.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Will Amir finish the bridge before the rain? The first drop falls on the last nail.",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Will she forgive him? She pushes the second bowl across the table and says, “Eat, it is getting cold.”",
+      "g": "y",
+      "e": {
+       "a": "end-as-a",
+       "o": "end-as-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Will Leo win the race? He comes in ninth, with the shoe of another boy in his hand, and gives it back to him.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Will they save the theater? On Monday the wrecking ball comes. Each of them takes a seat home, with its number.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Will the king get his daughter back? She waves from the ship until it is a dot, and he goes home and opens the windows.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Will the treasure make them rich? The chest is full of letters. They read them aloud until it is light.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Will Mara become a dancer? She has six pupils now who are better than she ever was, and she tells them so.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Will the astronaut come home? The last message is a song. A year later a street bears his name.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Will Bo catch the thief? The thief is over the border by morning. Bo hangs up his badge and buys a boat.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Will she get the letter in time? It lies in the box when the house has long been sold.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Will the band stay together? They play one last song, each at a different speed, and shake hands.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Will the giant find someone of his size? “No,” he says to the mountain, “but you will do.”",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Will the snowman see the summer? In June a girl finds a carrot in the grass, and she plants it.",
+      "g": "a",
+      "e": {
+       "y": "end-as-y",
+       "o": "end-as-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Will Sofi tell her mother? She stands before the door with the key in her hand. Inside, the radio is playing.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Will the climbers get down alive? The guide laughs, passes the chocolate around and looks at the sky.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Will Hugo take the job in the city? The train comes in. The train goes out. We see the empty platform.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Will the machine wake up? A light goes on. It could be the sun on the glass.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Will they find out who wrote the poem? They argue until the cafe closes, and the waiter smiles and says nothing.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Will the vote save the forest? Two hundred to two hundred. One envelope has not been opened yet.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Will Rana find her way back? She turns the map upside down. “Ah,” she says.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Will the two marry? He asks. She looks at the rain for a long time, and there the book stops.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Will the island be saved? The children build the wall one stone higher. The sea is quiet today.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Will the wolf keep his promise? The sheep sleep. He sits on the hill and counts them, again and again.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Will the coin decide? It spins on the table, it leans, it spins on.",
+      "g": "o",
+      "e": {
+       "y": "end-as-y",
+       "a": "end-as-a"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-line-settles-it",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "last",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Will Ruth forgive her sister, who sold the horse? Ruth never says what she feels; she shows it.",
+      "a": "She put a second saddle on the fence.",
+      "no": {
+       "The sun went down behind the barn.": "last-beside",
+       "“I forgive you with all my heart!” she cried.": "last-breaks"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Will the shy boy speak up for his friend?",
+      "a": "“It was not her,” he said to his shoes.",
+      "no": {
+       "The bell rang, and school was out for the summer.": "last-beside",
+       "He gave a brilliant two-hour speech.": "last-breaks"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Will the village find water? The story takes place in our own world.",
+      "a": "On the ninth day the rope came up wet.",
+      "no": {
+       "The old mule had always liked Tuesdays.": "last-beside",
+       "A wizard turned all the sand into a lake.": "last-breaks"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Will the clockmaker finish the clock before he goes blind?",
+      "a": "He set the last wheel with his eyes closed.",
+      "no": {
+       "His daughter’s shop had always sold hats as well.": "last-beside",
+       "He bought a finished clock in a store.": "last-breaks"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Will the two brothers share the farm? Neither has ever given in.",
+      "a": "In spring two plows stood in one field.",
+      "no": {
+       "In spring the swallows came back.": "last-beside",
+       "In spring both gave everything to a stranger.": "last-breaks"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Will Dina find out who her grandfather was?",
+      "a": "The name on the back of the photo was her own.",
+      "no": {
+       "The attic really needed a new window, she thought.": "last-beside",
+       "She lost interest and took up tennis.": "last-breaks"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Will the thief be caught? He has had a cold in every chapter.",
+      "a": "The curtain sneezed.",
+      "no": {
+       "It was going to be a mild winter.": "last-beside",
+       "The thief had been the moon all along.": "last-breaks"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Will the queen end the war? For each dead soldier she ties a knot in a string.",
+      "a": "She laid the string down, and the drums stopped.",
+      "no": {
+       "The palace cook had made pea soup again that day.": "last-beside",
+       "She sent for a longer string and yawned.": "last-breaks"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Will the lost dog get home?",
+      "a": "At six something scratched at the kitchen door.",
+      "no": {
+       "The kitchen door had just been painted a dark green.": "last-beside",
+       "The dog wrote them a letter from Spain.": "last-breaks"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Will Samir find his feet after his best friend has moved away?",
+      "a": "On the bus he took his bag off the empty seat.",
+      "no": {
+       "The bus was an electric one, and quite new.": "last-beside",
+       "He never once thought of his friend again.": "last-breaks"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Will the robot understand what a joke is?",
+      "a": "“Knock, knock,” it said, and it waited.",
+      "no": {
+       "Its new battery lasted for a full nine days.": "last-beside",
+       "It had been a human being from the start.": "last-breaks"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Will the river be clean again? The work has taken thirty years.",
+      "a": "The boy held up a crayfish. “What is that?”",
+      "no": {
+       "The factory had a very high chimney.": "last-beside",
+       "On the next morning all was as in paradise.": "last-breaks"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Will the baker tell the town that he put sawdust in the bread?",
+      "a": "He hung a sign on the door, and signed it.",
+      "no": {
+       "The new oven came by train on Friday.": "last-beside",
+       "The sawdust had turned to gold in the bread.": "last-breaks"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Will Lin leave the island? Each chapter ends with her looking at the ferry.",
+      "a": "This time she saw the island from the ferry.",
+      "no": {
+       "This time the ferry had a new coat of paint.": "last-beside",
+       "This time she built a castle on the moon.": "last-breaks"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Will the choir sing without its leader, who has died?",
+      "a": "Nobody lifted a hand. They all breathed in.",
+      "no": {
+       "The hall could be rented for weddings.": "last-beside",
+       "The leader walked in and picked up the baton.": "last-breaks"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Will the spy tell her son who she is? He has asked in each chapter.",
+      "a": "“Sit down,” she said. “My name is not Anna.”",
+      "no": {
+       "He was good at chess, and better at checkers.": "last-beside",
+       "“I am a spy,” she wrote on a banner in the square.": "last-breaks"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Will the old lion still be king?",
+      "a": "The young one lay down two steps behind him.",
+      "no": {
+       "The grass was yellow at that time of year.": "last-beside",
+       "The animals held an election with posters.": "last-breaks"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Will the painter ever like one of his own pictures?",
+      "a": "He turned the last one around, to face the room.",
+      "no": {
+       "He bought blue paint, for it was on sale.": "last-beside",
+       "He had really been a baker all his life.": "last-breaks"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Will the girl who is afraid of water cross the river?",
+      "a": "On the other side she wrung out her socks.",
+      "no": {
+       "On the other side lived a man with a goat.": "last-beside",
+       "On the other side she became a dolphin.": "last-breaks"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Will the feud between the two streets end? It began with a stolen ladder.",
+      "a": "One morning the ladder leaned at the old wall.",
+      "no": {
+       "One morning it rained on both of the streets.": "last-beside",
+       "One morning nobody knew what a ladder was.": "last-breaks"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Will the last speaker of the language find somebody to talk to?",
+      "a": "From the back of the bus came the right answer.",
+      "no": {
+       "From the back of the bus one saw the sea.": "last-beside",
+       "From then on all the world spoke only it.": "last-breaks"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Will the boy give back the stolen kite?",
+      "a": "In the morning it hung in the tree by her window.",
+      "no": {
+       "In the morning there were rolls and plum jam.": "last-beside",
+       "In the morning kites were forbidden by law.": "last-breaks"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Will the knight keep his oath never to fight again? A bully blocks the bridge.",
+      "a": "He sat down on the bridge and unpacked his lunch.",
+      "no": {
+       "He had crossed eleven bridges in the last month alone.": "last-beside",
+       "He cut the man in two and whistled.": "last-breaks"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Will the ghost find peace? She only wanted to hear the end of a fairy tale.",
+      "a": "“And they lived on,” he read. The room grew warm.",
+      "no": {
+       "“And here is the bill,” said the plumber.": "last-beside",
+       "“And now, a new haunting!” she shouted.": "last-breaks"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Will the inventor’s flying machine fly? He tests it only when nobody is there.",
+      "a": "The cows looked up.",
+      "no": {
+       "The shed had a tin roof and two windows.": "last-beside",
+       "He gave up inventing a day before the test.": "last-breaks"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Will the grandmother remember Kai’s name? She has been forgetting more and more.",
+      "a": "“You,” she said, and held on to his hand.",
+      "no": {
+       "The nurse wore shoes with thick soles.": "last-beside",
+       "“I was only joking all year!” she said.": "last-breaks"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Will the town believe the girl who saw the wave coming?",
+      "a": "From the hill they saw the water take the square.",
+      "no": {
+       "From the hill one could count the chimneys.": "last-beside",
+       "From the hill they flew off on carpets.": "last-breaks"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Will the two rivals finish the race as enemies? One has lost his map.",
+      "a": "He tore his own map down the middle.",
+      "no": {
+       "He had paid three coins for the map.": "last-beside",
+       "He was the other one’s twin, and a prince as well.": "last-breaks"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A story asks: will he find the courage to say no? The writer ends: “And then he woke up.”",
+      "a": "The question was never answered",
+      "no": {
+       "Dreams last only a few minutes": "last-beside",
+       "He should have won a medal as well": "last-breaks"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Carroll ends Alice with her sister, who pictures how Alice will one day tell children “many a strange tale.”",
+      "a": "It gives a look into later years",
+      "no": {
+       "It begins a second dream at once": "last-breaks",
+       "It explains how the rabbit got a watch": "last-beside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-to-end-it",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Noah has promised his grandmother to bring the old violin back to the village where it was made. On the way he learns to play it.",
+      "q": "Will he give it back?"
+     },
+     {
+      "s": "In a town where everybody whispers, a girl finds a trumpet.",
+      "q": "Will she play it?"
+     },
+     {
+      "s": "Two lighthouse keepers have not spoken for ten years. Tonight one lamp has failed, and a ship is coming.",
+      "q": "Will they talk?"
+     },
+     {
+      "s": "A machine can answer any question, but only one more. The whole class is standing before it.",
+      "q": "What will they ask, and will it help?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story so far: {s} | the main question: {q}",
+   "ask": "ending one: what was hoped for comes true, but it costs something | ending two: it does not come true, and we still know how it stands | ending three: the question stays open, on purpose; there have to be two answers that are both possible | each has three or four sentences; the last sentence is a picture, not an explanation | which one fits the story best? give a reason from the story, not from your taste",
+   "watch": [
+    {
+     "see": "the open ending just stops",
+     "means": "open does not mean unfinished",
+     "next": "put in one sign for each of the two answers"
+    },
+    {
+     "see": "somebody new turns up and solves all of it",
+     "means": "then the people of the story did not matter",
+     "next": "let the solution come from something that was there from the start"
+    },
+    {
+     "see": "the last sentence says what one should learn",
+     "means": "the reader would like to find that",
+     "next": "cut it and see if it is missed"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-this-ending-fair",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "For the whole book Mira trains for the great climb. On the last page a helicopter sets her down on the top.",
+      "a": "“It is a happy ending, so it is good.”",
+      "b": "“She has reached the top, but her question was whether she could climb it.”",
+      "k": "B looks at the main question; the helicopter gives her the place and takes away the answer"
+     },
+     {
+      "s": "For the whole book two friends look for a cure for the sick tree. It dies. On the last page they plant its seeds.",
+      "a": "“The tree is dead, so nothing is resolved.”",
+      "b": "“The question is answered: no. And we see what they do with the no.”",
+      "k": "B; settled does not mean happy; one may still find it sad"
+     },
+     {
+      "s": "A detective story. On the last page it says: it was somebody whom you have not met.",
+      "a": "“I did not expect that, so it is a good surprise.”",
+      "b": "“The surprise is cheap, for no clue could lead us there.”",
+      "k": "most readers of such stories side with B: a fair surprise has been hidden in the text before; whoever loves nonsense may see it otherwise"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story and its ending: {s} | A says: {a} | B says: {b}",
+   "ask": "write the main question of the story | does the ending answer it? | who has the better reason, A or B? compare: {k} | what would have to stand earlier in the story to make this ending fair? | write a better last page in three sentences, or defend this one | what about the ending is a matter of taste, and what is not?",
+   "watch": [
+    {
+     "see": "you wrote “I like it” or “I do not like it”",
+     "means": "that is allowed, and it is no reason yet",
+     "next": "add: because the story had ..."
+    },
+    {
+     "see": "you defended the odd ending with something from the story",
+     "means": "that is how good arguments about books work",
+     "next": "find the best objection to yourself"
+    },
+    {
+     "see": "you asked for a happy ending",
+     "means": "one may wish for it",
+     "next": "ask if this story has earned it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+ "topic": "source-integration-strategies",
+ "learner": "self",
+ "understand": {
+  "three": "three ways to bring a source in: quote (their exact words), paraphrase (one passage in your words), summarize (the main point of much text)",
+  "when": "quote only when the exact wording matters: you want to look at the words, the wording is the evidence, or it is a rule or a definition; otherwise use your own words",
+  "who": "at the first mention say who is speaking and why this person can speak about it",
+  "after": "after it, say in your own words what it does for your point",
+  "limit": "your own voice carries the text; the sources support it",
+  "name": "every way needs the source"
+ },
+ "can": {
+  "way": {
+   "claim": "explain",
+   "does": "chooses how to bring in a source by what is needed"
+  },
+  "who": {
+   "claim": "transfer",
+   "does": "introduces a speaker by what matters for the claim"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "brings one source in by three ways and chooses"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "checks who does the talking in a text"
+  }
+ },
+ "errors": {
+  "way-as-q": {
+   "looks": "chooses a quotation",
+   "suggests": "the source says it well",
+   "next": "would something be lost if you said it in your own words?"
+  },
+  "way-as-p": {
+   "looks": "chooses a paraphrase",
+   "suggests": "you want to use your own words",
+   "next": "is it one passage with details, or the main point of a lot of text?"
+  },
+  "way-as-s": {
+   "looks": "chooses a summary",
+   "suggests": "it should be short",
+   "next": "does the reader need the single steps or numbers here?"
+  },
+  "true-but-beside-the-claim": {
+   "looks": "tells something about the person that has nothing to do with the claim",
+   "suggests": "it sounds respectful",
+   "next": "what does the reader need to know in order to trust this person on this matter?"
+  },
+  "only-praise": {
+   "looks": "praises instead of saying what the person knows",
+   "suggests": "big words sound like knowledge",
+   "next": "could one check it? what exactly has this person done or seen?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "quote-paraphrase-or-sum-up",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "q": "Quote: the exact words matter",
+     "p": "Paraphrase: the details of one passage matter",
+     "s": "Sum up: the main point of much text is enough"
+    },
+    "items": [
+     {
+      "t": "You want to show that the poet uses the word “cold” three times in one line.",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to tell how the potter mixes her clay, in four steps.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "Your readers need one sentence on what “Salt and Smoke” is about, a book of 300 pages.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "Your readers need to see that a rule says “may” and not “must.”",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "The figures from one paragraph of a report should go in: 40 beds, two nurses, one stove.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to mention that three long studies all found nothing.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "A witness changed one word between two statements, and you want to compare them.",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "A passage explains in hard terms how the lock works. Your readers need each part of it.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "Before you get to your point, readers should know the plot of the novel in two sentences.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "You want to ask whether the king’s sentence “I never said no” is an excuse.",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "A letter tells in a tangled way who sat where at the table. You need the order.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to show in passing that a long debate about the bridge took place.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "You explain how a writer makes a sentence limp on purpose.",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You retell exactly how the bird builds its nest, as one paragraph in the source describes it.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You give the position of a whole book in a single sentence, so that you can answer it.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "A contract says “by Friday,” and two people quarrel about whether Friday is included.",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "One paragraph of the source gives three reasons for the closing. All three should go in.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to give the background: what the newspapers wrote during that whole year.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "You want to show what a rude tone the letter has.",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "An old recipe is written in a way hardly anybody understands. Your reader wants to cook it.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You list in one paragraph what has been written on your subject so far: five books.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "The dictionary gives a definition, and your argument hangs on the word “usually” in it.",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "A scientist describes the path of one drop through the pipe. Each station matters to you.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to say what the committee came to after twelve meetings.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "You write about a slogan and why its rhyme sticks.",
+      "g": "q",
+      "w": "q9",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "“Down the Wide River” tells on half a page how they crossed: rope, raft, two trips. All of that should go in.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "A biography tells a whole childhood in sixty pages. For you it is enough that it was a poor one.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "Two translations of the same line differ, and you compare them.",
+      "g": "q",
+      "w": "q10",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "One paragraph lists what stood in the room. You want to draw the room.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "You want to tell a friend what a two-hour talk came down to.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     },
+     {
+      "t": "You claim that the ad promises nothing: it says only “helps you feel ready.”",
+      "g": "q",
+      "w": "q11",
+      "e": {
+       "p": "way-as-p",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "A passage tells in which order the lights go on. For your plan you need the same order.",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "q": "way-as-q",
+       "s": "way-as-s"
+      }
+     },
+     {
+      "t": "In your introduction you want to say in one sentence what the long report found.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "q": "way-as-q",
+       "p": "way-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-speaking",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The bridge shakes in the wind.",
+      "a": "Ana Ruiz, who has crossed it daily for ten years, …",
+      "no": {
+       "Ana Ruiz, who has written two cookbooks for children, …": "true-but-beside-the-claim",
+       "Ana Ruiz, one of the most wonderful people in town, …": "only-praise"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The poem was changed before it was printed.",
+      "a": "Leo Tamm, who has seen both handwritten copies, …",
+      "no": {
+       "Leo Tamm, who was born in the same month as the poet, …": "true-but-beside-the-claim",
+       "Leo Tamm, the great man of letters whom all admire, …": "only-praise"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Goats need company.",
+      "a": "Mei Wu, who has kept goats for thirty years, …",
+      "no": {
+       "Mei Wu, who won a big prize for her red roses in 2015, …": "true-but-beside-the-claim",
+       "Mei Wu, who truly knows everything about everything, …": "only-praise"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The town was poorer than the photos show.",
+      "a": "Omar Reed, who has read the town’s old tax lists, …",
+      "no": {
+       "Omar Reed, who himself owns a very fine old camera, …": "true-but-beside-the-claim",
+       "Omar Reed, a brilliant mind and a born storyteller, …": "only-praise"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Glass bends a little before it breaks.",
+      "a": "Ida Sand, who tests windows in a laboratory, …",
+      "no": {
+       "Ida Sand, who has very large windows at home, …": "true-but-beside-the-claim",
+       "Ida Sand, a scientist of the highest rank, …": "only-praise"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: Beginners stop in the third week.",
+      "a": "Tom Bell, who counted the pupils in forty courses, …",
+      "no": {
+       "Tom Bell, who plays the flute and the drums, …": "true-but-beside-the-claim",
+       "Tom Bell, whose word is gold in the world of music, …": "only-praise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: The storm came without warning.",
+      "a": "Eve Lund, who was on the pier when it began, …",
+      "no": {
+       "Eve Lund, who studied law in the capital, …": "true-but-beside-the-claim",
+       "Eve Lund, whom nobody at all would ever dare to doubt, …": "only-praise"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: In this dialect, one says “yonder.”",
+      "a": "Raj Moss, who recorded sixty speakers of it, …",
+      "no": {
+       "Raj Moss, who speaks four other languages, …": "true-but-beside-the-claim",
+       "Raj Moss, the unforgettable king of words, …": "only-praise"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The first soup kitchen stood by the harbor.",
+      "a": "Kim Olin, who found its lease in the archive, …",
+      "no": {
+       "Kim Olin, who very much likes to cook soup herself, …": "true-but-beside-the-claim",
+       "Kim Olin, a historian like no other, …": "only-praise"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Old paper turns yellow in the light.",
+      "a": "Finn Voss, who repairs books in a library, …",
+      "no": {
+       "Finn Voss, who has borrowed more than 900 books, …": "true-but-beside-the-claim",
+       "Finn Voss, a true legend among librarians, …": "only-praise"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: The team was tired in the last ten minutes.",
+      "a": "Noor Aziz, who measured how far each player ran, …",
+      "no": {
+       "Noor Aziz, who wore the team’s colors that day, …": "true-but-beside-the-claim",
+       "Noor Aziz, the true heart and soul of our whole club, …": "only-praise"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The recipe is older than the book.",
+      "a": "Pia Senn, who found it in a letter of 1702, …",
+      "no": {
+       "Pia Senn, who has eaten it at her grandmother’s, …": "true-but-beside-the-claim",
+       "Pia Senn, the queen of all kitchens, …": "only-praise"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Crows remember faces.",
+      "a": "Sam Obi, who worked with marked crows for six years, …",
+      "no": {
+       "Sam Obi, who remembers every face himself, …": "true-but-beside-the-claim",
+       "Sam Obi, the most respected friend of the birds, …": "only-praise"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: The painter used cheap paint.",
+      "a": "Una Berg, who looked at it under a microscope, …",
+      "no": {
+       "Una Berg, who likes to paint in watercolor in her free time, …": "true-but-beside-the-claim",
+       "Una Berg, whose eye for beauty is famous, …": "only-praise"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The path floods each April.",
+      "a": "Ben Hahn, who looks after the trails there, …",
+      "no": {
+       "Ben Hahn, who once ran a marathon in April, …": "true-but-beside-the-claim",
+       "Ben Hahn, a guide you can trust with anything, …": "only-praise"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: The new schedule leaves gaps for some pupils.",
+      "a": "Lea Cole, who compared the plans of all the classes, …",
+      "no": {
+       "Lea Cole, who has not once in her life been late for a class, …": "true-but-beside-the-claim",
+       "Lea Cole, by far the cleverest pupil of the school, …": "only-praise"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The well was dug by hand.",
+      "a": "Jan Roy, who went down and saw the marks of the tools, …",
+      "no": {
+       "Jan Roy, who drinks from it whenever he passes, …": "true-but-beside-the-claim",
+       "Jan Roy, a man of rare and deep understanding, …": "only-praise"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: The song was sung at work.",
+      "a": "Mina Kato, who recorded it among net menders, …",
+      "no": {
+       "Mina Kato, who has a beautiful low voice, …": "true-but-beside-the-claim",
+       "Mina Kato, a treasure of our musical life, …": "only-praise"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The clock runs four minutes slow each week.",
+      "a": "Ivo Pratt, who winds it every Sunday, …",
+      "no": {
+       "Ivo Pratt, who collects stamps with clocks on them, …": "true-but-beside-the-claim",
+       "Ivo Pratt, who is never wrong about anything, …": "only-praise"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The two letters are by the same hand.",
+      "a": "Dana Webb, who examines handwriting for courts, …",
+      "no": {
+       "Dana Webb, who writes long letters to her friends, …": "true-but-beside-the-claim",
+       "Dana Webb, an expert without equal in the world, …": "only-praise"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: The island had more trees once.",
+      "a": "Eli Nagy, who studied old pollen from its lake, …",
+      "no": {
+       "Eli Nagy, who spent a summer camping there, …": "true-but-beside-the-claim",
+       "Eli Nagy, a giant in the world of science, …": "only-praise"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: In this story, the names mean something.",
+      "a": "Zoe Diaz, who has traced each name to its origin, …",
+      "no": {
+       "Zoe Diaz, whose own name means “life” in Greek, …": "true-but-beside-the-claim",
+       "Zoe Diaz, the finest reader that I know of, …": "only-praise"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: The old oven lost most of its heat.",
+      "a": "Max Rix, who measured it on five baking days, …",
+      "no": {
+       "Max Rix, who likes his bread with a dark crust, …": "true-but-beside-the-claim",
+       "Max Rix, a master before whom others bow, …": "only-praise"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The words in this ad promise nothing.",
+      "a": "Amy Zell, who checks ads for a consumer office, …",
+      "no": {
+       "Amy Zell, who has often bought the product, …": "true-but-beside-the-claim",
+       "Amy Zell, a sharp and widely loved critic, …": "only-praise"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The sheep know their shepherd’s voice.",
+      "a": "Cem Kaya, who tried it with recordings of five voices, …",
+      "no": {
+       "Cem Kaya, who sings in the choir of his village, …": "true-but-beside-the-claim",
+       "Cem Kaya, by far the very best and wisest of all shepherds, …": "only-praise"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: The street got its name from a dog.",
+      "a": "Ruth Adler, who read the council’s minutes of 1888, …",
+      "no": {
+       "Ruth Adler, who walks two dogs there every day, …": "true-but-beside-the-claim",
+       "Ruth Adler, who is truly a living, walking book of history, …": "only-praise"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: The chair was made for a child.",
+      "a": "Hugo Lind, who builds and measures chairs, …",
+      "no": {
+       "Hugo Lind, who has three children of his own, …": "true-but-beside-the-claim",
+       "Hugo Lind, a craftsman blessed with magic hands, …": "only-praise"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Most guests stayed for less than an hour.",
+      "a": "Gia Finch, who noted when each guest came and left, …",
+      "no": {
+       "Gia Finch, who herself stayed on until the very end that night, …": "true-but-beside-the-claim",
+       "Gia Finch, the most gracious host of them all, …": "only-praise"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: The dye comes from a root.",
+      "a": "Oskar Moor, who made it himself after an old recipe, …",
+      "no": {
+       "Oskar Moor, who wears a red scarf all year round, …": "true-but-beside-the-claim",
+       "Oskar Moor, an artist through and through, …": "only-praise"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: The mill closed because of the flood.",
+      "a": "Vera Holm, who kept the mill’s account books, …",
+      "no": {
+       "Vera Holm, who learned to swim in the millpond, …": "true-but-beside-the-claim",
+       "Vera Holm, whose memory is simply perfect, …": "only-praise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bring-it-in-three-ways",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the inn was not a place for sleeping",
+      "s": "Ada Holm, a guest, in a letter of 1891: “We did not sleep a wink: singing until three, then the goats.”"
+     },
+     {
+      "p": "the old school was colder than people say today",
+      "s": "Per Lind, a pupil there from 1920 to 1926, in his notes: “The ink froze. We wrote in gloves, and the teacher burned the broken chairs.”"
+     },
+     {
+      "p": "the machine was hard to use",
+      "s": "Rosa Diaz, who worked at it for nine years, in an interview: “You needed three hands and a good ear, and on Mondays a hammer.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your point: {p} your source, invented: {s}",
+   "ask": "write one sentence of your own that leads to the source and says who is speaking | A: quote at most six words that matter | B: tell the passage in your own words, with its details | C: give only the main point in half a sentence | read your point with A, then with B, then with C; choose one and write why | add a sentence that says what it does for your point | check three marks: the reader knows who is speaking and why that person; the quoted words are exact; the last word on the matter is yours",
+   "watch": [
+    {
+     "see": "you quoted the whole passage",
+     "means": "then the source is doing the talking",
+     "next": "which six words can you not replace?"
+    },
+    {
+     "see": "A, B and C seem equally good",
+     "means": "then your point is not clear yet",
+     "next": "what should the reader take from it: the wording, the facts, or the gist?"
+    },
+    {
+     "see": "you stop after the quotation",
+     "means": "a quotation does not explain itself",
+     "next": "begin the next sentence with “That shows …” or, better, with the thing itself"
+    },
+    {
+     "see": "you do not know who is speaking",
+     "means": "then the reader will not know either",
+     "next": "look it up, or say openly that it is not known"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "whose-voice-is-louder",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a report or essay of yours with at least two sources"
+     },
+     {
+      "t": "a newspaper article that lets people speak"
+     },
+     {
+      "t": "a page from a nonfiction book with quotations"
+     }
+    ]
+   },
+   "materials": "{t}, two colors",
+   "setup": "take {t}",
+   "ask": "underline what is yours in one color and what comes from sources in the other | look at each paragraph: with whose sentence does it begin, and with whose does it end? | put a cross where a source is named for the first time without a word on who it is | put a circle where a quotation could just as well be told in the writer’s own words | mend one cross and one circle | write in one line: who carries this text? | check two marks: at each cross the reader now knows why this person; at each circle nothing important was lost",
+   "watch": [
+    {
+     "see": "one color covers nearly everything",
+     "means": "either the sources are talking alone or nobody supports the writer",
+     "next": "add what is missing in two places"
+    },
+    {
+     "see": "you cannot tell which color",
+     "means": "then the source has not been marked clearly",
+     "next": "that must be mended first"
+    },
+    {
+     "see": "the paragraph ends with a quotation",
+     "means": "it can, but the reader is left alone with it",
+     "next": "try one more sentence of your own"
+    },
+    {
+     "see": "there are no sources in it",
+     "means": "then this text rests on you alone",
+     "next": "is there a place where a reader would ask “How do you know?”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fitting a quotation into a sentence": "quotation-integration-writing",
+  "paraphrase, summary, synthesis": "paraphrase-synthesis-strategies",
+  "citation forms": "citation-formats-mla-apa",
+  "climate reports as the example": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "way": "What suits this purpose best? Tap one. Then tap the check mark.",
+  "way.q": "the reader has to see the wording itself",
+  "way.p": "the reader needs all the details of a passage, but not its wording",
+  "way.s": "a long text is to be brought down to one or two sentences",
+  "way.q1": "One can only see the three words in the line itself.",
+  "way.p1": "Four steps are needed, but not her way of saying them.",
+  "way.s1": "Three hundred pages come down to one point.",
+  "way.q2": "All hangs on that little word.",
+  "way.p2": "The numbers matter; the wording does not.",
+  "way.s2": "The result is enough; how they went about it is not needed.",
+  "way.q3": "The changed word can be seen only in the original wording.",
+  "way.p3": "Each part is needed, in simpler words.",
+  "way.s3": "A whole plot in two sentences leaves out the details.",
+  "way.q4": "One must look at how he put it.",
+  "way.p4": "The order is a detail; the tangle can go.",
+  "way.s4": "That it took place, and about what, is enough.",
+  "way.q5": "The limping has to be heard.",
+  "way.p5": "One paragraph with all its steps, in your words.",
+  "way.s5": "A position is the main point of the book.",
+  "way.q6": "The quarrel is about these very words.",
+  "way.p6": "Three reasons are details; put them in your own way.",
+  "way.s6": "A year of newspapers has to become very short.",
+  "way.q7": "If you soften it with your own words, the proof is gone.",
+  "way.p7": "All amounts and steps are needed, in words of today.",
+  "way.s7": "One line for each book leaves room only for the main point.",
+  "way.q8": "“Usually” must be there in the original.",
+  "way.p8": "The stations count, not the style.",
+  "way.s8": "The result of twelve meetings is one point.",
+  "way.q9": "Without the slogan itself, there is no rhyme to look at.",
+  "way.p9": "It is half a page with details that matter.",
+  "way.s9": "Sixty pages become “a poor childhood.”",
+  "way.q10": "The difference lies in the words.",
+  "way.p10": "To draw it, you need each thing, but not the writer’s sentences.",
+  "way.s10": "Two hours in a sentence is a summary.",
+  "way.q11": "The careful wording is your evidence.",
+  "way.p11": "The order is taken over exactly, in your own words.",
+  "way.s11": "Only the finding is needed there.",
+  "who.i1": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i1.why": "Crossing it daily is why she can know.",
+  "who.i2": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i2.why": "The handwritten copies show the change.",
+  "who.i3": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i3.why": "Thirty years with goats count for goats.",
+  "who.i4": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i4.why": "Tax lists tell about money.",
+  "who.i5": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i5.why": "Testing glass is what the claim is about. A rank says nothing on glass.",
+  "who.i6": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i6.why": "He counted, and the claim is about a number.",
+  "who.i7": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i7.why": "She was there when it began.",
+  "who.i8": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i8.why": "Sixty recordings of this dialect are the point; other languages are not.",
+  "who.i9": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i9.why": "A lease shows where the kitchen stood.",
+  "who.i10": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i10.why": "He works with old paper; borrowing alone teaches little about it.",
+  "who.i11": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i11.why": "How far they ran in those minutes can show it.",
+  "who.i12": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i12.why": "A letter with a date can show age.",
+  "who.i13": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i13.why": "His work was with crows, one by one.",
+  "who.i14": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i14.why": "What kind of paint it is can be seen under the microscope.",
+  "who.i15": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i15.why": "He is there year after year because of his job.",
+  "who.i16": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i16.why": "One finds gaps by comparing plans.",
+  "who.i17": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i17.why": "Marks of tools show how it was dug.",
+  "who.i18": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i18.why": "She heard it where it was sung.",
+  "who.i19": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i19.why": "Winding it each Sunday, he sees how far it is off.",
+  "who.i20": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i20.why": "Comparing handwriting is her work.",
+  "who.i21": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i21.why": "Old pollen tells which plants grew there. One summer now does not.",
+  "who.i22": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i22.why": "She has looked into these very names.",
+  "who.i23": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i23.why": "Five days of measuring speak about heat.",
+  "who.i24": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i24.why": "What an ad does and does not promise is her daily work.",
+  "who.i25": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i25.why": "He tried just that, with other voices to compare.",
+  "who.i26": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i26.why": "Minutes from that time can tell how the name came about.",
+  "who.i27": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i27.why": "Measuring chairs lets him say for whom one was made.",
+  "who.i28": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i28.why": "Her notes have the times.",
+  "who.i29": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i29.why": "Whoever has made it knows what went in.",
+  "who.i30": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i30.why": "The account books show what happened to the mill."
+ }
+}

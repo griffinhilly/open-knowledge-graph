@@ -1,0 +1,205 @@
+{
+  "title": "Rights and duties: two ends",
+  "intro": "You are learning about rights that are claims. They have two ends: what one person can claim, somebody else owes.",
+  "errors": {
+    "turns-it-on-the-holder": {
+      "means": "A right and good behavior are often named in one breath.",
+      "next": "Ask: if this right is broken, who has done wrong?"
+    },
+    "asks-too-much": {
+      "means": "A kind extra can sound like part of the right.",
+      "next": "Cross out everything the right does not mention."
+    },
+    "wrong-bearer": {
+      "means": "Somebody who stands near the case can seem to owe something.",
+      "next": "Ask: against whom does the holder have the right?"
+    },
+    "taken-for-bearer": {
+      "means": "A passive sentence hides who acts, so a name seems to be missing.",
+      "next": "Ask: at whose door would you knock if it did not happen?"
+    },
+    "taken-for-content": {
+      "means": "A short sentence can seem to leave out what must be done.",
+      "next": "Ask: could you say exactly when it is done?"
+    },
+    "taken-for-complete": {
+      "means": "A friendly, official tone can make a sentence sound complete.",
+      "next": "Ask two things: who must do it, and what exactly?"
+    }
+  },
+  "tasks": {
+    "turn-it-round": {
+      "title": "Turn it round",
+      "about": "This checks whether you can say a right as the duty at its other end."
+    },
+    "what-is-missing": {
+      "title": "What is missing?",
+      "about": "This checks whether a notice says who owes something and what is owed."
+    },
+    "charter-for-a-place": {
+      "title": "A charter of rights",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The place: {p}.",
+      "say": "A charter is a short list of rights.\nWrite four rights people there should have. Begin, “Everybody here has a right ...”\nTurn each round: “So ... has a duty to ...” Name who and what.\nIs keeping off enough, or must somebody act?\nExamples:\n{x}\nWhich duty is hardest to pin on anybody? Mend it.\nOne evening it goes wrong. Does your charter say whom to speak to?",
+      "watch": [
+        {
+          "see": "If a duty falls on the person who has the right:",
+          "means": "That is a second rule, not the other end of this one.",
+          "next": "Ask who would have done wrong if this right were broken."
+        },
+        {
+          "see": "If everybody owes everything:",
+          "means": "A job for everybody often gets done by nobody.",
+          "next": "Give one duty to one person or to a turn plan."
+        },
+        {
+          "see": "If a right will not turn round:",
+          "means": "It may be a freedom, such as “may sing,” or a wish.",
+          "next": "Write “has a right that ... does ...” and see whether a name fits."
+        },
+        {
+          "see": "If all four rights hold:",
+          "means": "Your charter can be used.",
+          "next": "Add one right for a guest who is there for one day only."
+        }
+      ],
+      "values": {
+        "a turn at the bench: the one who works there leaves it after an hour\nclean tools: the last user wipes them": "A turn at the bench: whoever works there leaves it after an hour.\nClean tools: the last user wipes them.",
+        "water: whoever fills the barrel leaves half of it\npeace: nobody picks from a bed that is not theirs": "Water: whoever uses the barrel leaves half of the water.\nPeace: nobody picks from a bed that is not theirs.",
+        "quiet: the players say their moves softly\nlight: whoever sits by the lamp does not switch it off for the others": "Quiet: the players say their moves softly.\nLight: whoever sits by the lamp does not switch it off for the others.",
+        "the day that is yours: the others keep off\na dry boat: the last one out bails and covers it": "The day that is yours: the others keep off.\nA dry boat: the last one out bails and covers it."
+      }
+    },
+    "two-ends-one-quarrel": {
+      "title": "One quarrel, two ends",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The quarrel: {q}",
+      "say": "Write each side as one sentence: who has a right that who does what?\nDoes each right have a duty at its other end? Whose?\nWhat do they differ about: whether there is a right, who owes, what is owed or which right counts more?\nOne way to see it:\n{x}\nWrite one sentence that both could sign. Then write what stays open.",
+      "watch": [
+        {
+          "see": "If you decided at once who is right:",
+          "means": "First the quarrel has to be clear.",
+          "next": "Write both sentences before you judge."
+        },
+        {
+          "see": "If both have a full right and the rights collide:",
+          "means": "That can happen. Then one has to give way for now.",
+          "next": "Say what is still owed to the side that gives way."
+        },
+        {
+          "see": "If you wrote “no rights without duties”:",
+          "means": "You have some rights in any case. What others owe you is not a reward.",
+          "next": "Cross out every sentence that sounds like a reward."
+        },
+        {
+          "see": "If the difference is only about a word:",
+          "means": "That is a good find.",
+          "next": "Agree on the word and see what is left of the quarrel."
+        }
+      ],
+      "values": {
+        "Ida's freedom to play has no duty at its other end; Mr. Lau's claim has one: nobody makes loud noise at night. The question is when night begins.": "Ida's freedom to play has no duty at its other end. Mr. Lau's claim has one: nobody makes loud noise at night. The question is when night begins.",
+        "Tim had a permission, and it was hers to end. What is open is only how much notice is fair.": "Tim had a permission, and it was Rosa's to end. What is open is only how much notice is fair."
+      }
+    }
+  },
+  "lines": {
+    "g1.i1": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i1.why": "The drill is the same; it is seen from Ben's end.",
+    "g1.i2": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i2.why": "The right asks others to keep off, and no more.",
+    "g1.i3": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i3.why": "Lin paid for two loaves, so two loaves are her claim.",
+    "g1.i4": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i4.why": "A turn is owed, not a win, and a player may pass.",
+    "g1.i5": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i5.why": "What is owed is the warning, not a mountain without rocks.",
+    "g1.i6": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i6.why": "The owner made the contract, so the owner owes the garden.",
+    "g1.i7": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i7.why": "Tariq himself may tell whom he likes. The doctor may not.",
+    "g1.i8": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i8.why": "One solo was promised, so one solo can be claimed.",
+    "g1.i9": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i9.why": "The ticket was sold by the company, and it was for a seat.",
+    "g1.i10": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i10.why": "Letting somebody sleep means keeping off, not doing something.",
+    "g1.i11": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i11.why": "She may speak if she wants. The court may not make her.",
+    "g1.i12": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i12.why": "The club borrowed it, so the club owes it.",
+    "g1.i13": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i13.why": "A no has to be respected. More does not follow from this right.",
+    "g1.i14": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i14.why": "The name is owed. Praise is a gift.",
+    "g1.i15": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i15.why": "Watching is what the lifeguard has taken on.",
+    "g1.i16": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i16.why": "Goats cannot owe anything. Their keeper can.",
+    "g1.i17": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i17.why": "The masks were lent, so they go back.",
+    "g1.i18": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i18.why": "Here each person stands at both ends: each may ask it and each owes it.",
+    "g1.i19": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i19.why": "He agreed to come, so he owes it to her.",
+    "g1.i20": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i20.why": "A safe stop is owed, not a stop of one's own choice.",
+    "g1.i21": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i21.why": "The right is about asking first.",
+    "g1.i22": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i22.why": "The duty is the landlord's, so the claim goes to the landlord.",
+    "g1.i23": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i23.why": "The same rules can lead to different numbers of fouls.",
+    "g1.i24": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i24.why": "Seeing it is one thing. Liking it is another.",
+    "g1.i25": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i25.why": "On the other's day one keeps off. One need not use one's own day.",
+    "g1.i26": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i26.why": "She may move out if she likes. The heirs may not send her away.",
+    "g1.i27": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i27.why": "The owner made the promise, and Jun did what was asked.",
+    "g1.i28": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i28.why": "They may disagree, after the three minutes.",
+    "g1.i29": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i29.why": "A library, too, can hold a right: one book, by Friday.",
+    "g1.i30": "Which sentence says the same from the other side? Tap one. Then tap the check mark.",
+    "g1.i30.why": "The others' duty to keep off is Ada's right.",
+    "g2.r1": "Breakfast by eight is clear, but nobody is named who has to make it.",
+    "g2.r2": "The job is exact. Whose job is it?",
+    "g2.r3": "One would not know at whose door to knock.",
+    "g2.r4": "Thirty days is exact. Kept by whom?",
+    "g2.r5": "A tour in week one is clear. The guide is not named.",
+    "g2.r6": "Such a sentence hides the person: swept by whom?",
+    "g2.r7": "The time is exact. Nobody is told to hand the notes out.",
+    "g2.r8": "The swimmers, the staff? The notice leaves it open.",
+    "g2.r9": "Three dollars, one hour: exact. Who pays is not said.",
+    "g2.r10": "The trip is fixed, the driver is not.",
+    "g2.r11": "An office is large. Who in it must write?",
+    "g2.r12": "The cook is named. Something nice can be anything.",
+    "g2.r13": "Doing right by them can mean ten different things.",
+    "g2.r14": "The gardener is named. Would one watering a year be enough?",
+    "g2.r15": "Fitting in whose eyes? What does the person have to do?",
+    "g2.r16": "It is a good word, but it does not say what to do or leave.",
+    "g2.r17": "Support may be a map, a talk or a ride.",
+    "g2.r18": "One could always say that it was done, or that it was not.",
+    "g2.r19": "Is ten minutes fine? The rule does not say.",
+    "g2.r20": "A new toy, half the price, a kind word? It stays open.",
+    "g2.r21": "It names the driver. What the driver must do could be anything.",
+    "g2.r22": "About what, how often, in which way?",
+    "g2.r23": "Who: Mr. Osei. What: leave the piano, noon to one.",
+    "g2.r24": "Who: the cook. What: say where nuts are.",
+    "g2.r25": "Who: the borrower. What: the ladder, the same day.",
+    "g2.r26": "Who: the porter. What: open the door.",
+    "g2.r27": "A duty to leave something is exact too.",
+    "g2.r28": "Who, what and how long are all there.",
+    "g2.r29": "The bearers are the four, and the job is fixed.",
+    "g2.r30": "Who and what are clear, even the hour.",
+    "g2.r31": "Ten minutes can be counted.",
+    "g2.r32": "The bearer is every visitor. What: ask first.",
+    "g2.r33": "Who: the company. What: the fare.",
+    "g2": "A notice says that something is owed. What is still missing before somebody could be held to it? Tap one. Then tap the check mark.",
+    "g2.b": "who has to do it (the duty bearer)",
+    "g2.c": "what exactly has to be done (the content)",
+    "g2.n": "nothing: who and what are both clear"
+  }
+}

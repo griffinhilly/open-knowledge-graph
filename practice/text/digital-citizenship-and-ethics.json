@@ -1,0 +1,198 @@
+{
+ "title": "Being a good digital citizen",
+ "intro": "You are learning questions to ask before you post or share, how to mend a mistake, and where to get help online.",
+ "errors": {
+  "post-as-u": {
+   "means": "You chose “is it true?” where it does not fit. Something about the post may seem wrong.",
+   "next": "Suppose every word were true. Would it be all right then?"
+  },
+  "post-as-s": {
+   "means": "You chose “is it theirs?” where it does not fit. Another person may appear in it.",
+   "next": "Ask: did that person agree, or is it about the person’s public work?"
+  },
+  "post-as-o": {
+   "means": "You chose “it is fair” where it does not fit. It may be meant kindly or as a joke.",
+   "next": "Ask whether the one it is about agreed. Ask how the poster knows it."
+  },
+  "step-worse": {
+   "means": "The step you chose makes it bigger. It may feel fair or quick.",
+   "next": "Count how many people know of it after your step."
+  },
+  "step-alone": {
+   "means": "The step you chose leaves somebody alone with it. It is easy to feel that one should not be a bother.",
+   "next": "Ask who could help, and whether they know of it."
+  }
+ },
+ "tasks": {
+  "what-is-wrong-with-it": {
+   "title": "What is wrong with it?",
+   "about": "This checks that you can say what is wrong with a deed online, or that nothing is."
+  },
+  "what-is-the-next-step": {
+   "title": "What is the next step?",
+   "about": "This checks that you can pick the next step in a new case, also in an emergency."
+  },
+  "when-two-good-things-collide": {
+   "title": "Two good things collide",
+   "materials": "paper and pencil",
+   "setup": "A case:\n{c}\nOn the one side: {a}.\nOn the other: {b}.",
+   "say": "Whom does it touch? List all of them, also those who say nothing.\nWhat is the best that could happen if one acts, and the worst?\nWhat is the best and the worst if one does nothing?\nIs there a third way that does justice to both sides?\nWrite what you would do, and the first sentence you would say.\nThen compare: {k}.",
+   "watch": [
+    {
+     "see": "If you took one side and did not look at the other:",
+     "means": "Then it seems easy.",
+     "next": "Write the best sentence for the other side."
+    },
+    {
+     "see": "If your way differs from the comparison and you can give reasons:",
+     "means": "In some of these cases there are several good ways.",
+     "next": "Check one thing: is anybody in danger? Then help comes first."
+    },
+    {
+     "see": "If you were in such a case yourself:",
+     "means": "Then it is not an exercise.",
+     "next": "Talk to a grown-up you trust. You need not write about it."
+    },
+    {
+     "see": "If somebody hurts, threatens or touches you, or you are afraid at home:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing and do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one right away. If the first one does not help, tell another.\nIn the US, go to report.cybertip.org or call 1-800-843-5678, day and night. If you have no adult to turn to, write to gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nIf a person is hurting you, at home or elsewhere, call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nIf you have thoughts of dying or of hurting yourself, call or text 988, day or night.\nCall 911 if there is danger now."
+  },
+  "a-code-of-six-lines": {
+   "title": "A code of six lines",
+   "materials": "paper and pencil",
+   "setup": "Write a code for:\n{g}",
+   "say": "Write six lines. Each says what one does, not only what is forbidden.\nWrite one line on photos, one on rumors, one on quarrels and one on night time.\nAdd one line on what happens after a mistake. How is it mended?\nAdd one line on real danger. Whom do we tell, and who does it?\nTest your code with this case: {t}.\nMend the line that did not help.",
+   "watch": [
+    {
+     "see": "If all six begin with “Never”:",
+     "means": "Then nobody knows what to do instead.",
+     "next": "Turn two of them around, so that they begin with “Ask before …”"
+    },
+    {
+     "see": "If there is no line for mistakes:",
+     "means": "People will make some.",
+     "next": "Write how one can put things right without being laughed at."
+    },
+    {
+     "see": "If your line for danger says “Tell a grown-up”:",
+     "means": "That is good.",
+     "next": "Add that if the first does not help, you tell the next."
+    },
+    {
+     "see": "If somebody hurts, threatens or touches you, or you are afraid at home:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing and do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one right away. If the first one does not help, tell another.\nIn the US, go to report.cybertip.org or call 1-800-843-5678, day and night. If you have no adult to turn to, write to gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nIf a person is hurting you, at home or elsewhere, call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nIf you have thoughts of dying or of hurting yourself, call or text 988, day or night.\nCall 911 if there is danger now."
+  }
+ },
+ "lines": {
+  "post": "Somebody does this online. What is the main question about it? Tap one. Then tap the check mark.",
+  "post.w1": "Nobody in this chain has checked it.",
+  "post.w2": "The picture exists. What she says about it is false.",
+  "post.w3": "A judgment without having tried it is made up.",
+  "post.w4": "It sounds scientific and is a well-known mistake.",
+  "post.w5": "Readers take it for the word of a guest.",
+  "post.w6": "300 percent of what? Nothing here can be checked.",
+  "post.w7": "Being on the safe side would be to ask first. With health this can do harm.",
+  "post.w8": "It never happened. It also makes a real person look bad.",
+  "post.w9": "Four friends are not a city.",
+  "post.w10": "It was true once. Without the date it is misleading.",
+  "post.w11": "He claims to be a witness and is none.",
+  "post.w12": "The photo is real. The boy has said no.",
+  "post.w13": "It is the friend’s message, true or not.",
+  "post.w14": "It is true and belongs to Paul alone.",
+  "post.w15": "The stranger could not say yes or no.",
+  "post.w16": "The drawing has an author, and she has not agreed.",
+  "post.w17": "It is not his key.",
+  "post.w18": "Famous people have a home of their own too.",
+  "post.w19": "They show him, and he may say no. His wish counts.",
+  "post.w20": "Where a child is, is nobody’s joke. It can be dangerous as well.",
+  "post.w21": "It lay open and is still not his.",
+  "post.w22": "Lovely and true, and it was the sister’s news.",
+  "post.w23": "An opinion with a reason, about a work.",
+  "post.w24": "He asked, and he acted on the answer.",
+  "post.w25": "She mends it where the mistake was.",
+  "post.w26": "Permission and name are both there.",
+  "post.w27": "She does not spread it as a fact. She asks.",
+  "post.w28": "He acts and does not leave the other one alone.",
+  "post.w29": "Nobody is misled.",
+  "post.w30": "Leaving something out can be the right deed.",
+  "post.w31": "Hers, true, and nobody is hurt.",
+  "post.w32": "It is about public work, and the proof is there.",
+  "post.w33": "Nobody owes a stranger an answer online.",
+  "post.u": "Is it true? It is false, or spread without proof.",
+  "post.s": "Is it theirs to share? It belongs to somebody else.",
+  "post.o": "Nothing is wrong with it. It is fair.",
+  "step.i1": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i1.why": "The blackmailer is to blame, not Leo. Paying rarely stops it. Tell an adult now. In the US: report.cybertip.org or 1-800-843-5678, day and night.",
+  "step.i2": "What does Mo do? Tap one. Then tap the check mark.",
+  "step.i2.why": "Passing it on harms her again and is against the law. Ana needs people who help. takeitdown.ncmec.org helps to get such pictures removed for free.",
+  "step.i3": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i3.why": "Deleting does not reach each copy, and it still helps. The apology has to reach Eva.",
+  "step.i4": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i4.why": "Somebody who asks you to keep a secret from your parents is not safe. Tell an adult right away, then report the account and block it.",
+  "step.i5": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i5.why": "A life counts more than a secret. In the US call or text 988, day or night, and 911 if there is danger now.",
+  "step.i6": "What could she do first? Tap one. Then tap the check mark.",
+  "step.i6.why": "Ben learns that he is not alone, and somebody can stop it.",
+  "step.i7": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i7.why": "With health one asks those who know. Nobody eats a mushroom because of a post. In case of poisoning in the US, call 1-800-222-1222 at once.",
+  "step.i8": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i8.why": "First the proof, then the report. If somebody has to write to him, an adult does it.",
+  "step.i9": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i9.why": "Close the door first, then explain. An adult can help with it.",
+  "step.i10": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i10.why": "Whoever read the false one should be able to read the true one.",
+  "step.i11": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i11.why": "The brother has done nothing wrong. Keep the messages; they are proof.",
+  "step.i12": "What can Lou suggest? Tap one. Then tap the check mark.",
+  "step.i12.why": "With sixty watching nobody can give in.",
+  "step.i13": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i13.why": "It is not her fault, and it has to stop. A teacher, a parent, a counselor: if the first does not help, the next.",
+  "step.i14": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i14.why": "A game needs none of that. His friend’s data are not his to give.",
+  "step.i15": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i15.why": "Her friends then know which one is real. Keep a screenshot.",
+  "step.i16": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i16.why": "It is her blog and her sister’s illness.",
+  "step.i17": "What is that? Tap one. Then tap the check mark.",
+  "step.i17.why": "Gifts and flattery from a stranger who knows her age are often a beginning. She has done nothing wrong, and she can tell an adult right away.",
+  "step.i18": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i18.why": "He is not to blame, and he can get help early: takeitdown.ncmec.org, free and without a name.",
+  "step.i19": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i19.why": "“If it is true” spreads it all the same. Pictures can be faked.",
+  "step.i20": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i20.why": "The code is the key. No real service asks for it.",
+  "step.i21": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i21.why": "Saying no keeps her out of it. Telling somebody helps those who are on the page.",
+  "step.i22": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i22.why": "It has to stop, and it is not his fault. Writing to the father could put him in danger. In the US, call Childhelp, 1-800-422-4453, day or night, or text GO to that number. Call 911 if there is danger now.",
+  "step.i23": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i23.why": "Using a source is fine if one names it.",
+  "step.i24": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i24.why": "It is criticism of the work, with a reason, and friendly.",
+  "step.i25": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i25.why": "It is a fraud. If the number has already been sent: tell an adult and the bank at once.",
+  "step.i26": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i26.why": "Help comes first. Keep well away from the fight while you call. The film may be proof for the police; it does not belong online.",
+  "step.i27": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i27.why": "“From nine I am asleep” is a clear sentence. Real friends can wait.",
+  "step.i28": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i28.why": "The one who decides is the best source.",
+  "step.i29": "What is the best next step? Tap one. Then tap the check mark.",
+  "step.i29.why": "Somebody will read it and think of their own body.",
+  "step.i30": "What can Lea do? Tap one. Then tap the check mark.",
+  "step.i30.why": "It should not be left to Omar to speak up on his own."
+ }
+}

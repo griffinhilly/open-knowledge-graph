@@ -1,0 +1,899 @@
+{
+ "topic": "moral-subjectivism-ethics",
+ "learner": "self",
+ "understand": {
+  "q": "what would it mean if “that is wrong” only said something about the one who says it?",
+  "simple": "simple subjectivism: “it is wrong” means “I am against it”; a report about the speaker, true if the speaker is against it",
+  "follows": "then nobody who knows their own mind can be mistaken, and two people who say “wrong” and “not wrong” do not contradict each other; critics see this as the weak spot",
+  "other": "other views ask other attitudes: those of a group (cultural relativism), or those of an ideal judge who is well informed and fair (ideal observer theory; Roderick Firth, 1952)",
+  "strong": "its strong side: it explains why moral words are so close to our feelings, and it needs no mysterious facts",
+  "not": "to report an attitude is not to shout it: the view that moral talk only shows feelings is another one (moral-non-cognitivism)",
+  "twin": "moral-anti-realism-perspectives gives the overview; here one view is taken at its word"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "tells whose attitude is meant to decide"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "works out what follows from the simple view, what it rules out and what it leaves open"
+  },
+  "quarrel": {
+   "claim": "explain",
+   "does": "rewrites a quarrel by the view and says what is lost"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "builds an ideal judge for a new question"
+  }
+ },
+ "errors": {
+  "stops-at-the-speaker": {
+   "looks": "takes the speaker's own attitude",
+   "suggests": "somebody says “I,” but the word “I” alone does not make it the simple view",
+   "next": "ask: would the sentence stay true if this one person felt otherwise?"
+  },
+  "counts-the-group": {
+   "looks": "takes the attitude of a group",
+   "suggests": "several people or a place are mentioned",
+   "next": "ask: does the group decide here, or is it only mentioned?"
+  },
+  "calls-in-the-ideal-judge": {
+   "looks": "takes the attitude of an ideal judge",
+   "suggests": "words such as fair or wise sound like an ideal",
+   "next": "ask: does the speaker demand full knowledge and no favorites?"
+  },
+  "thinks-that-it-follows": {
+   "looks": "says that the claim follows",
+   "suggests": "the claim may well be true, but the view does not give it",
+   "next": "put “I am against it” in the place of “it is wrong” and read again"
+  },
+  "thinks-that-it-is-ruled-out": {
+   "looks": "says that the view rules it out",
+   "suggests": "the claim may sound odd, and odd is not the same as ruled out",
+   "next": "try to imagine the view and the claim both true"
+  },
+  "leaves-it-open": {
+   "looks": "says that the view is silent",
+   "suggests": "the claim names people and feelings, and that looks like a question for a survey",
+   "next": "ask whether the claim is about what the words mean"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-attitude-decides",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "s": "the attitude of the one who is speaking",
+     "m": "the attitude that is usual in a group",
+     "i": "the attitude of somebody ideal: well informed and fair to all"
+    },
+    "items": [
+     {
+      "t": "“It was mean” tells you how things stand with me. That is all it says.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "To check whether my “that is wrong” is true, look into my heart and nowhere else.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "When Lena calls a trick unfair, she reports that Lena is against it.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "If you and I judge the same prank differently, each of us has described his own feelings correctly.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "My “good” and your “good” are like my hunger and your hunger.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "Boasting became wrong, in my mouth, on the day I began to dislike it.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "The whole town may cheer. As long as it leaves me cold, “it was noble” is false when I say it.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "No one can correct me about right and wrong, just as no one can when I say that I am bored.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "“You ought to share” means: sharing has my blessing.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "What would make “gossip is bad” true for Omar? That Omar is against gossip.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "I need no survey and no wise man. I ask myself, and there is the answer.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "m": "counts-the-group",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "Eating with your hands is rude there and fine here, because people there mind and people here do not.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "A single person cannot make a deed wrong by disliking it. It takes a people that disapproves.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "“That is not done” is the whole of it: among us, it is frowned upon.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "To find out whether it is right, ask around in the village.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "When customs change, right and wrong change with them.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "Ravi likes to jump the line. It is wrong all the same, since hardly anybody in his town accepts it.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "What our people honor is good for us, and what your people honor is good for you.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "A newcomer can be mistaken about what is right here, until she has learned what everyone here feels.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "Moral words sum up the feelings of a community, as an average sums up numbers.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "He may feel as he likes. If the rest of the island is against it, “it is wrong” is true on the island.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "Two tribes, two moralities, and each is right at home.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "i": "calls-in-the-ideal-judge"
+      }
+     },
+     {
+      "t": "My anger proves little: I had not heard the other side. A person with all the facts at hand would decide it.",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "Even all of us together may be wrong, if we overlook something that a wiser and calmer mind would see.",
+      "g": "i",
+      "w": "r24",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "Think of a judge with no friends in the quarrel and with every fact on the table. What she would approve is right.",
+      "g": "i",
+      "w": "r25",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "An act is wrong if it would displease someone who cares for all alike and is never deceived.",
+      "g": "i",
+      "w": "r26",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "I used to be for it. Had I known who paid the price, I would have been against it, and that is what counts.",
+      "g": "i",
+      "w": "r27",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "Attitudes decide, but not the hasty ones: only those that would survive full knowledge and a cool head.",
+      "g": "i",
+      "w": "r28",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "The question is not who feels what today. It is what one would feel without any favorites.",
+      "g": "i",
+      "w": "r29",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "The custom is popular, and I like it too. A spectator who knew what the stable boys go through would not.",
+      "g": "i",
+      "w": "r30",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "Imagine someone able to step into every pair of shoes in turn. Her final feeling settles it.",
+      "g": "i",
+      "w": "r31",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "People may err about right and wrong, since they can misjudge what a perfectly fair mind would welcome.",
+      "g": "i",
+      "w": "r32",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     },
+     {
+      "t": "Neither the crowd nor I have the last word. It belongs to a feeling that no gap in knowledge has spoiled.",
+      "g": "i",
+      "w": "r33",
+      "e": {
+       "s": "stops-at-the-speaker",
+       "m": "counts-the-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-follow",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fol",
+    "groups": {
+     "y": "yes, that follows from the view",
+     "n": "no, the view rules it out",
+     "o": "neither: the view does not say"
+    },
+    "items": [
+     {
+      "t": "Ana says that whispering is wrong. Ben says that it is not. Both may be telling the truth.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "“Boasting is wrong” can be true when Mia says it and false when Leo says it.",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Ivo no longer minds betting. From now on “betting is wrong” is false when he says it.",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "To find out whether Mia's “that was unfair” is true, you must find out what Mia feels.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Kim is against singing at table. So Kim speaks the truth when she says that it is wrong.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Somebody who only pretends to be against a thing says something false with “it is wrong.”",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "A moral sentence can be true, and it can be false.",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Grandma and Tom both say “cheating is wrong.” Strictly speaking, they speak about two different things.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "No special sense is needed to find out whether my own “it is wrong” is true. Knowing my attitude is enough.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "In a world in which nobody was for or against anything, nobody's “it is wrong” would be true.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "“I am against it, but it is not wrong,” said in earnest by one person, contradicts itself.",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "n": "thinks-that-it-is-ruled-out",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Kim is against the joke with all her heart and says so: “It is wrong.” Yet what she says is false.",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "When Ana says “wrong” and Ben says “not wrong,” at least one of them must be saying something false.",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Omar honestly says that it is wrong. Nobody else feels like that, and this makes his sentence false.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "“It is wrong” means the same as “most people here are against it.”",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "What makes Leo's “it is wrong” true is the harm done, whatever Leo feels.",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Moral sentences are like “ouch” or “hooray”: they are neither true nor false.",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "All moral sentences are false, for there is nothing that they could be true of.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "“Littering is wrong” is true in everybody's mouth, or in nobody's.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Rosa is against lying. Whether her “lying is wrong” is true still has to be settled by looking at lies.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "The last word belongs to a perfectly fair judge, also when the speaker feels otherwise.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Pia and Sam quarrel: “It was right!” “It was not!” On this view one of them must have made a mistake about the deed.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "o": "leaves-it-open"
+      }
+     },
+     {
+      "t": "Leo will still be against fishing next year, when he turns twelve and gets his own boat.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "If you asked everybody in town, more people would be against littering than for it.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Children mostly take over the attitudes of their parents, whether they notice it or not.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "After a long, calm talk people tend to end up with the same attitude.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Pia is against teasing because she was teased once, on her very first day in the choir.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Tom's attitude is so strong that he would give up his free Saturday for it.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "People argue less about music than about right and wrong.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Dogs, too, can be against something, for example against a bath on a cold morning.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "In the last hundred years attitudes to wild animals have changed a great deal.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Ina has thought about it for longer than her brother has.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     },
+     {
+      "t": "Some people find it hard to say what they are for and what they are against.",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "y": "thinks-that-it-follows",
+       "n": "thinks-that-it-is-ruled-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-left-of-the-quarrel",
+   "can": "quarrel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Mia: “It was wrong to read the note aloud.”\nLeo: “It was not wrong.”",
+      "x": "Mia: I am against it. Leo: I am not against it. Both can be true, and the clash is gone"
+     },
+     {
+      "q": "Omar: “It is unfair that the goalkeeper never gets to choose.”\nTess: “It is fair.”",
+      "x": "Omar: I am against it. Tess: I am for it. Two reports, no contradiction"
+     },
+     {
+      "q": "Ivo: “One must not promise what one cannot keep.”\nAda: “Sometimes one may.”",
+      "x": "Ivo: I am against it, always. Ada: I am not always against it. Both can be true"
+     },
+     {
+      "q": "Kim, last year: “Copying homework is fine.”\nKim, today: “Copying homework is wrong. I was mistaken.”",
+      "x": "last year: I do not mind. Today: I am against it. Then “I was mistaken” has nothing to be about: last year's report was true"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two sentences that clash:\n{q}",
+   "ask": "rewrite both with “I am against it” or “I am not against it” | read your two sentences: can both be true? | compare: {x} | what does the rewriting catch well? write one thing | what gets lost? write one thing | a defender could answer: “Something still clashes: what the two want to happen.” Does that answer satisfy you? one sentence and a reason | last: rewrite once more with “a fair judge who knew everything would be against it”: is there a clash again?",
+   "watch": [
+    {
+     "see": "your two rewritten sentences still contradict each other",
+     "means": "one of them is probably still about the deed",
+     "next": "begin both with “I”"
+    },
+    {
+     "see": "you find nothing that gets lost",
+     "means": "the two people themselves would probably not nod",
+     "next": "ask: what would each say to “fine, then you are both right”?"
+    },
+    {
+     "see": "you find nothing good in the view",
+     "means": "it has a strong point: it explains why moral talk is so close to the heart",
+     "next": "write what a person who says “it is wrong” nearly always feels"
+    },
+    {
+     "see": "with the fair judge the clash comes back",
+     "means": "that is the reason why some thinkers take this step",
+     "next": "say in one sentence what the two now disagree about"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-the-fair-judge",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Who may use the only table tennis table at noon?",
+      "k": "who has waited, who could not come yesterday, how long a game lasts"
+     },
+     {
+      "c": "May the band practice until nine in the evening?",
+      "k": "who lives next door, when the baby sleeps, whether there is another room"
+     },
+     {
+      "c": "Should the team wait for a player who is late again?",
+      "k": "why she is late, who has to catch a train, what was agreed"
+     },
+     {
+      "c": "May a photo of the whole group be printed in the school paper?",
+      "k": "who was asked, who said no, what the photo shows"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a question on which feelings differ: {c}",
+   "ask": "write your first feeling: for, against or unsure | some thinkers say: do not ask what somebody happens to feel; think of a judge who knows all the facts, takes no side and stays calm; ask what this judge would feel | write a list of what this judge would have to know (for example: {k}) | write which people the judge must imagine being | go through your list: could one of the points change your first feeling? mark it | what does the judge still need besides knowledge, in order to feel anything about it at all? | last sentence: “This is still a view about attitudes, because ...”",
+   "watch": [
+    {
+     "see": "your judge simply feels what you feel",
+     "means": "it is hard to leave one's own shoes",
+     "next": "write one fact that would speak against you, and let the judge look at it first"
+    },
+    {
+     "see": "your judge knows everything and feels nothing",
+     "means": "then nothing is approved and nothing disapproved",
+     "next": "give the judge one thing: she cares how it goes for each person"
+    },
+    {
+     "see": "you get stuck at the last sentence",
+     "means": "the trick lies in the word “feel”",
+     "next": "it could end: “... what decides is what a mind would be for or against”"
+    },
+    {
+     "see": "your first feeling stays the same",
+     "means": "that can happen, and now it stands on more",
+     "next": "write which point supports it best"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether the view is true": "never scored",
+  "factory farming, the Holocaust, torture": "the old page's examples; replaced by pranks, promises and boasting",
+  "cultural relativism in full": "moral-universalism-ethics and moral-pluralism-incommensurability",
+  "coherent preferences": "too hard; the ideal judge stands for the refined versions"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-anti-realism/",
+  "https://iep.utm.edu/metaethi/"
+ ],
+ "lines": {
+  "who": "the speaker thinks that attitudes make a moral sentence true. Whose attitude?",
+  "who.s": "it looks only at the speaker: this is simple subjectivism",
+  "who.m": "it looks at what a group is for or against",
+  "who.i": "it looks at what a perfectly fair and well-informed judge would feel",
+  "who.r1": "“with me”: only the speaker's own attitude counts here",
+  "who.r2": "the check stops at the speaker",
+  "who.r3": "the sentence is about Lena, who says it",
+  "who.r4": "two speakers, two attitudes, two true reports",
+  "who.r5": "each word belongs to the one who utters it",
+  "who.r6": "it changed with the speaker alone",
+  "who.r7": "neither the town nor a judge counts, only the speaker",
+  "who.r8": "only the speaker's own mind is asked",
+  "who.r9": "it is the speaker's blessing that counts",
+  "who.r10": "Omar speaks, and Omar's attitude decides",
+  "who.r11": "it rules out the group and the ideal judge",
+  "who.r12": "it hangs on what is usual in each place",
+  "who.r13": "one speaker is not enough here",
+  "who.r14": "“among us” points to a group",
+  "who.r15": "the village is asked, not one person and not a perfect judge",
+  "who.r16": "customs belong to groups",
+  "who.r17": "the town's attitude outvotes Ravi's",
+  "who.r18": "each people is its own measure",
+  "who.r19": "she can be wrong about the group's attitude",
+  "who.r20": "a community, not a single mind",
+  "who.r21": "the island decides, not he",
+  "who.r22": "each group's attitude counts at home",
+  "who.r23": "it asks for one who knows all the facts",
+  "who.r24": "neither speaker nor group decides",
+  "who.r25": "no side taken, all facts known",
+  "who.r26": "nobody real is like that, so it is an ideal",
+  "who.r27": "the better-informed attitude counts, not the one he had",
+  "who.r28": "attitudes, but cleaned of mistakes",
+  "who.r29": "having no favorites is part of the ideal",
+  "who.r30": "popular and liked is not enough here",
+  "who.r31": "she knows how it is for each person",
+  "who.r32": "the measure is an ideal mind, and real people can miss it",
+  "who.r33": "full knowledge is the condition",
+  "fol": "take simple subjectivism: when a person says “it is wrong,” this means “I am against it.” What does this view say to the claim?",
+  "fol.y": "put “I am against it” in the place of “it is wrong,” and the claim comes out",
+  "fol.n": "put “I am against it” in the place of “it is wrong,” and the claim breaks down",
+  "fol.o": "the view says what moral words mean; this is another question",
+  "fol.r1": "Ana is against it, Ben is not: the two reports fit together",
+  "fol.r2": "Mia may be against it, and Leo not",
+  "fol.r3": "the sentence changes its truth with his attitude",
+  "fol.r4": "the sentence is about her attitude",
+  "fol.r5": "it means: Kim is against it, and she is",
+  "fol.r6": "the report about the attitude is false",
+  "fol.r7": "a report about an attitude can be either",
+  "fol.r8": "about Grandma's attitude and about Tom's",
+  "fol.r9": "it only reports that attitude",
+  "fol.r10": "with no attitudes, every such report is false",
+  "fol.r11": "it would mean: I am against it, and I am not",
+  "fol.r12": "if she is against it, the sentence is true",
+  "fol.r13": "both reports can be true at once",
+  "fol.r14": "other people's attitudes do not count in this view",
+  "fol.r15": "that is the view that asks the group",
+  "fol.r16": "on this view only Leo's attitude makes it true",
+  "fol.r17": "here they are reports, and reports are true or false",
+  "fol.r18": "they are true of attitudes",
+  "fol.r19": "it depends on each speaker",
+  "fol.r20": "looking at Rosa is enough on this view",
+  "fol.r21": "that is the view of the ideal observer",
+  "fol.r22": "Each only reports what its speaker is for or against, so neither has to be mistaken.",
+  "fol.r23": "how attitudes develop is a question for next year, not for a view about meaning",
+  "fol.r24": "one would have to ask people",
+  "fol.r25": "that is a question for research",
+  "fol.r26": "the view does not say how talks end",
+  "fol.r27": "the view does not say where an attitude comes from",
+  "fol.r28": "how strong it is, the view does not say",
+  "fol.r29": "this must be counted, not concluded",
+  "fol.r30": "the view speaks about what people mean by words",
+  "fol.r31": "this is a question about history",
+  "fol.r32": "how well an attitude is thought out is left out of the simple view",
+  "fol.r33": "possible, but no view about meaning tells us"
+ }
+}

@@ -1,0 +1,917 @@
+{
+ "topic": "energy-in-chemical-reactions",
+ "learner": "self",
+ "understand": {
+  "break": "pulling bonded atoms apart always costs energy",
+  "form": "a new bond always sets energy free",
+  "balance": "forming minus breaking: more given than spent means exothermic, less means endothermic",
+  "hill": "most reactions need a push at the start, for some bonds must loosen first: the activation energy",
+  "sum": "H₂ + Cl₂ → 2 HCl: 436 + 243 = 679 kJ spent, 2 × 432 = 864 kJ gained, 185 kJ go out",
+  "limits": "table values are averages, so such sums are close but not exact; energy is never made, only passed on"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works out the balance from bond numbers and energy graphs"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells steps that cost from steps that give"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws the graph and keeps the accounts"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the error in an energy account"
+  }
+ },
+ "errors": {
+  "breaking-gives": {
+   "looks": "says that breaking sets energy free",
+   "suggests": "breaking always costs",
+   "next": "do you have to pull, or does it snap together?"
+  },
+  "turns-the-arrow": {
+   "looks": "turns in and out round",
+   "suggests": "compare the two sums",
+   "next": "which one is larger?"
+  },
+  "adds-both": {
+   "looks": "adds cost and gain",
+   "suggests": "the balance is the difference",
+   "next": "what was spent, what came back?"
+  },
+  "counts-each-once": {
+   "looks": "forgets that there are several bonds of a kind",
+   "suggests": "multiply by the number of bonds",
+   "next": "how many of them are there?"
+  },
+  "takes-the-other-side": {
+   "looks": "uses the wrong side of the equation or graph",
+   "suggests": "left is broken, right is formed",
+   "next": "which side is asked?"
+  },
+  "energy-from-nothing": {
+   "looks": "lets energy appear or vanish",
+   "suggests": "it is only passed on",
+   "next": "where was it before?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “it costs energy”, wrongly",
+   "suggests": "a later gain does not count; judge this step alone",
+   "next": "is a bond loosened here?"
+  },
+  "tell-as-g": {
+   "looks": "puts it under “it gives energy off”, wrongly",
+   "suggests": "that a reaction as a whole gives off energy says nothing about its breaking steps",
+   "next": "is a bond formed here?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “neither”, wrongly",
+   "suggests": "a change of place, name or amount is not a change of energy",
+   "next": "does any bond break or form?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bond-accounts",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "H₂ + Cl₂ → 2 HCl. Broken: 1 × H–H (436) and 1 × Cl–Cl (243)",
+      "a": "679",
+      "no": {
+       "193": "counts-each-once",
+       "864": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "H₂ + Cl₂ → 2 HCl. Formed: 2 × H–Cl (432)",
+      "a": "864",
+      "no": {
+       "432": "counts-each-once",
+       "679": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "H₂ + Cl₂ → 2 HCl: breaking costs 679 kJ, forming gives 864 kJ.",
+      "a": "185 kJ go out",
+      "no": {
+       "185 kJ go in": "turns-the-arrow",
+       "1,543 kJ go out": "adds-both"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "H₂ + F₂ → 2 HF. Broken: 1 × H–H (436) and 1 × F–F (160)",
+      "a": "596",
+      "no": {
+       "276": "counts-each-once",
+       "1,138": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2 HF → H₂ + F₂: breaking costs 1,138 kJ, forming gives 596 kJ.",
+      "a": "542 kJ go in",
+      "no": {
+       "542 kJ go out": "turns-the-arrow",
+       "1,734 kJ go in": "adds-both"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "H₂ + Br₂ → 2 HBr. Formed: 2 × H–Br (370)",
+      "a": "740",
+      "no": {
+       "370": "counts-each-once",
+       "626": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "H₂ + Br₂ → 2 HBr: breaking costs 626 kJ, forming gives 740 kJ.",
+      "a": "114 kJ go out",
+      "no": {
+       "114 kJ go in": "turns-the-arrow",
+       "1,366 kJ go out": "adds-both"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2 H₂ + O₂ → 2 H₂O. Broken: 2 × H–H (436) and 1 × O=O (498)",
+      "a": "1,370",
+      "no": {
+       "934": "counts-each-once",
+       "1,856": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "2 H₂ + O₂ → 2 H₂O: breaking costs 1,370 kJ, forming gives 1,856 kJ.",
+      "a": "486 kJ go out",
+      "no": {
+       "486 kJ go in": "turns-the-arrow",
+       "3,226 kJ go out": "adds-both"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "2 NH₃ → N₂ + 3 H₂: breaking costs 2,340 kJ, forming gives 2,254 kJ.",
+      "a": "86 kJ go in",
+      "no": {
+       "86 kJ go out": "turns-the-arrow",
+       "4,594 kJ go in": "adds-both"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Formed: 2 × C=O in CO₂ (799) and 4 × H–O (464)",
+      "a": "3,454",
+      "no": {
+       "1,263": "counts-each-once",
+       "2,656": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "CH₄ + 2 O₂ → CO₂ + 2 H₂O: breaking costs 2,656 kJ, forming gives 3,454 kJ.",
+      "a": "798 kJ go out",
+      "no": {
+       "798 kJ go in": "turns-the-arrow",
+       "6,110 kJ go out": "adds-both"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mixture of hydrogen and oxygen sits in a lab flask for years.",
+      "a": "Few meetings get over the hill.",
+      "no": {
+       "Its products lie higher.": "turns-the-arrow",
+       "It has no energy stored.": "energy-from-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Splitting 2 H₂O back into 2 H₂ + O₂: forming them set 486 kJ free.",
+      "a": "486 kJ",
+      "no": {
+       "0 kJ, for splitting gives energy": "breaking-gives",
+       "972 kJ": "adds-both"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two magnets snap together.",
+      "a": "forming a bond",
+      "no": {
+       "breaking a bond": "breaking-gives",
+       "the hill at the start": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Sugar holds energy in its bonds, and breaking them sets it free.”",
+      "a": "Breaking costs; new bonds give.",
+      "no": {
+       "Sugar has no bonds.": "energy-from-nothing",
+       "Only the breaking of O₂ gives.": "breaking-gives"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "N≡N costs 946 kJ, H–H 436 kJ.",
+      "a": "N≡N",
+      "no": {
+       "H–H": "turns-the-arrow",
+       "both alike": "counts-each-once"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nitrogen in the air hardly reacts.",
+      "a": "946 kJ for N≡N",
+      "no": {
+       "436 kJ for H–H": "takes-the-other-side",
+       "1,400 kJ for everything": "adds-both"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A diagram: start 50, top 90, end 20.",
+      "a": "40",
+      "no": {
+       "90": "takes-the-other-side",
+       "70": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A diagram: start 50, top 90, end 20.",
+      "a": "30",
+      "no": {
+       "70": "adds-both",
+       "40": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A diagram: start 30, top 95, end 60.",
+      "a": "one that takes 30 in",
+      "no": {
+       "one that gives 30 off": "turns-the-arrow",
+       "one that gives 35 off": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A diagram: start 30, top 95, end 60. The reaction runs backward.",
+      "a": "35",
+      "no": {
+       "65": "takes-the-other-side",
+       "30": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Breaking costs 500, forming gives 500.",
+      "a": "neither warm nor cool them",
+      "no": {
+       "warm them by 1,000": "adds-both",
+       "cool them by 500": "breaking-gives"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Breaking costs 700, forming gives 450.",
+      "a": "250 go in",
+      "no": {
+       "250 go out": "turns-the-arrow",
+       "1,150 go out": "adds-both"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“An exothermic reaction makes new energy.”",
+      "a": "Stored energy moves to the surroundings.",
+      "no": {
+       "Energy comes out of nothing.": "energy-from-nothing",
+       "Broken bonds turn into heat.": "breaking-gives"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A leaf makes sugar, and light goes in.",
+      "a": "in the sugar and oxygen",
+      "no": {
+       "nowhere, the leaf used it up": "energy-from-nothing",
+       "in the broken bonds of water": "breaking-gives"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two fuels, 1 g each: one gives 50 kJ, one 30 kJ.",
+      "a": "the balance of their bonds",
+      "no": {
+       "the size of the spark": "energy-from-nothing",
+       "the number of flames": "counts-each-once"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Somebody adds: H–H 436 + Cl–Cl 243 + 2 × H–Cl 432 = 1,543 kJ given off.",
+      "a": "Cost and gain were added.",
+      "no": {
+       "One bond was forgotten.": "counts-each-once",
+       "Chlorine has no bond.": "energy-from-nothing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two HI molecules turn into H₂ and I₂. H–I 295, H–H 436, I–I 150.",
+      "a": "4 kJ go in",
+      "no": {
+       "4 kJ go out": "turns-the-arrow",
+       "291 kJ go out": "counts-each-once"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One mole of methane has 4 C–H bonds of 415 kJ.",
+      "a": "1,660 kJ",
+      "no": {
+       "415 kJ": "counts-each-once",
+       "0 kJ, it gives energy": "breaking-gives"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A bond table gives averages.",
+      "a": "It is close, not exact.",
+      "no": {
+       "It is worthless.": "energy-from-nothing",
+       "It is exact to 1 kJ.": "counts-each-once"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "costs-gives-neither",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "c": "it costs energy",
+     "g": "it gives energy off",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "H–H is pulled into two H atoms.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "O=O breaks as a fire burns.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The first bonds loosen as a spark strikes.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A water molecule is split by current.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "N≡N is torn open in a factory.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "From the start of the graph up to its top",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "CO₂ gives up one of its O atoms in a leaf.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cl–Cl falls into two Cl atoms in ultraviolet light.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A long starch chain has one link opened, counting only the breaking.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "C–H is broken as gas burns.",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "From the products back up to the top of the graph",
+      "g": "c",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two H atoms meet and stay together.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "O–H forms in a rocket engine.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Single C and O atoms join to CO₂.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "From the top of the graph down to the products",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two Cl atoms become Cl₂.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "An H atom and an F atom join.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The last O–H bond closes, and a water molecule is ready.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A sodium ion and a chloride ion come together.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "N and H atoms close to NH₃.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two halves of a broken molecule find each other again.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Two O atoms high in the air become O₂.",
+      "g": "g",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A gas is carried from one room to another.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Two helium atoms bump and part.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The equation is written with twice the paper size.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Argon is mixed with neon.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "An H₂ molecule flies straight on in empty space.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Two equal bonds are swapped: one breaks, an equal one forms.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A flask of oxygen gets a new label.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A reaction with 300 spent and 300 gained, taken as a whole",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A water molecule turns round once.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A sealed bottle of nitrogen stands on a shelf for a year.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "You count the bonds in a drawing of methane.",
+      "g": "n",
+      "e": {
+       "c": "tell-as-c",
+       "g": "tell-as-g"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-the-accounts",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "H₂ + Cl₂ → 2 HCl",
+      "r": "spent 679, gained 864; 185 kJ go out; the end lies lower"
+     },
+     {
+      "q": "H₂ + F₂ → 2 HF",
+      "r": "spent 596, gained 1,138; 542 kJ go out"
+     },
+     {
+      "q": "2 H₂ + O₂ → 2 H₂O",
+      "r": "spent 1,370, gained 1,856; 486 kJ go out"
+     },
+     {
+      "q": "N₂ + 3 H₂ → 2 NH₃",
+      "r": "spent 2,254, gained 2,340; 86 kJ go out"
+     },
+     {
+      "q": "2 HBr → H₂ + Br₂",
+      "r": "spent 740, gained 626; 114 kJ go in; the end lies higher"
+     },
+     {
+      "q": "2 H₂O → 2 H₂ + O₂",
+      "r": "spent 1,856, gained 1,370; 486 kJ go in"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; a table of bond numbers in kJ: H–H 436, Cl–Cl 243, H–Cl 432, F–F 160, H–F 569, Br–Br 190, H–Br 370, O=O 498, O–H 464, N≡N 946, N–H 390",
+   "setup": "take this reaction: {q}",
+   "ask": "draw all molecules with one line for each bond | write two columns: spent for breaking, gained by forming | work out the balance | draw the energy graph with start, hill and end | compare: {r}",
+   "watch": [
+    {
+     "see": "you count H₂O as one bond",
+     "means": "it has two O–H bonds, so two molecules have four",
+     "next": "draw the lines and count them"
+    },
+    {
+     "see": "your graph has no hill",
+     "means": "some bonds must loosen first",
+     "next": "draw a bump; its height does not follow from this table"
+    },
+    {
+     "see": "your numbers differ a little from a book",
+     "means": "the table gives averages",
+     "next": "compare the sign and the size, not the last digit"
+    }
+   ],
+   "safety": "paper only; these gases are never made or mixed at home"
+  },
+  {
+   "id": "mend-the-energy-account",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1 Burning breaks the bonds in methane. 2 Breaking sets energy free. 3 So the flame is hot.",
+      "e": "line 2: breaking costs; the new bonds in CO₂ and H₂O give more back"
+     },
+     {
+      "x": "1 Spent: 436 + 243 = 679. 2 Gained: 432. 3 So 247 go in.",
+      "e": "line 2: two H–Cl form: 864; so 185 go out"
+     },
+     {
+      "x": "1 Spent 700. 2 Gained 450. 3 So 1,150 go out.",
+      "e": "line 3: subtract: 250 go in"
+     },
+     {
+      "x": "1 The reaction gives off energy. 2 So it needs no push at the start.",
+      "e": "line 2: even then some bonds must loosen first"
+     },
+     {
+      "x": "1 A spark of 1 unit starts it. 2 500 units come out. 3 So 499 units were made from nothing.",
+      "e": "line 3: they were stored in the fuel and the oxygen"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an account reads: {x}",
+   "ask": "which line is the first wrong one? | compare: {e} | write the right last line | say in one sentence how you would warn a friend of this slip",
+   "watch": [
+    {
+     "see": "you mend the last line only",
+     "means": "the slip may stand earlier",
+     "next": "test each line alone"
+    },
+    {
+     "see": "your warning is “be careful”",
+     "means": "that helps nobody",
+     "next": "name the trap: count, sign, or order"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how many kJ does the breaking cost? | Tap one. Then tap the check mark.",
+  "num.i1.why": "1 × 436 + 1 × 243 = 679",
+  "num.i2": "how many kJ does the forming set free? | Tap one. Then tap the check mark.",
+  "num.i2.why": "2 × 432 = 864",
+  "num.i3": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i3.why": "864 − 679",
+  "num.i4": "how many kJ does the breaking cost? | Tap one. Then tap the check mark.",
+  "num.i4.why": "1 × 436 + 1 × 160 = 596",
+  "num.i5": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i5.why": "The cost is larger than the gain, and 1,138 − 596 = 542 kJ.",
+  "num.i6": "how many kJ does the forming set free? | Tap one. Then tap the check mark.",
+  "num.i6.why": "2 × 370 = 740",
+  "num.i7": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i7.why": "740 − 626",
+  "num.i8": "how many kJ does the breaking cost? | Tap one. Then tap the check mark.",
+  "num.i8.why": "2 × 436 + 1 × 498 = 1,370",
+  "num.i9": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i9.why": "1,856 − 1,370",
+  "num.i10": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i10.why": "The cost is larger than the gain, and 2,340 − 2,254 = 86 kJ.",
+  "num.i11": "how many kJ does the forming set free? | Tap one. Then tap the check mark.",
+  "num.i11.why": "All bonds together give 2 × 799 + 4 × 464 = 3,454 kJ.",
+  "num.i12": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i12.why": "The gain is larger than the cost, and 3,454 − 2,656 = 798 kJ.",
+  "num.i13": "why does nothing happen? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the hill at the start is high; a spark would be enough",
+  "num.i14": "what does the way back need? | Tap one. Then tap the check mark.",
+  "num.i14.why": "the same amount, the other way",
+  "num.i15": "which step of a reaction is this a picture of? | Tap one. Then tap the check mark.",
+  "num.i15.why": "to part them you must pull",
+  "num.i16": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i16.why": "the energy is set free as CO₂ and H₂O form",
+  "num.i17": "which one is harder to break? | Tap one. Then tap the check mark.",
+  "num.i17.why": "the larger number costs more",
+  "num.i18": "which number explains it best? | Tap one. Then tap the check mark.",
+  "num.i18.why": "its triple bond costs a lot to break",
+  "num.i19": "how high is the hill? | Tap one. Then tap the check mark.",
+  "num.i19.why": "90 − 50",
+  "num.i20": "how much energy goes out in the end? | Tap one. Then tap the check mark.",
+  "num.i20.why": "50 − 20",
+  "num.i21": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i21.why": "60 − 30",
+  "num.i22": "how high is the hill then? | Tap one. Then tap the check mark.",
+  "num.i22.why": "95 − 60",
+  "num.i23": "what does the reaction do to its surroundings? | Tap one. Then tap the check mark.",
+  "num.i23.why": "the balance is 0",
+  "num.i24": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i24.why": "700 − 450",
+  "num.i25": "what is better? | Tap one. Then tap the check mark.",
+  "num.i25.why": "the sum of all energy stays the same",
+  "num.i26": "where is that energy later? | Tap one. Then tap the check mark.",
+  "num.i26.why": "it comes out again when sugar and oxygen react",
+  "num.i27": "what is the reason? | Tap one. Then tap the check mark.",
+  "num.i27.why": "broken against formed",
+  "num.i28": "what is the mistake? | Tap one. Then tap the check mark.",
+  "num.i28.why": "864 − 679 = 185",
+  "num.i29": "what is the balance? | Tap one. Then tap the check mark.",
+  "num.i29.why": "590 spent, 586 gained",
+  "num.i30": "what does it cost to break them all? | Tap one. Then tap the check mark.",
+  "num.i30.why": "4 × 415",
+  "num.i31": "what does that mean for a sum from it? | Tap one. Then tap the check mark.",
+  "num.i31.why": "the same kind of bond differs a little from molecule to molecule",
+  "tell.r1": "436 kJ for one mole",
+  "tell.r2": "it costs, even in a fire",
+  "tell.r3": "the hill at the start",
+  "tell.r4": "O–H bonds break",
+  "tell.r5": "946 kJ for one mole",
+  "tell.r6": "the climb",
+  "tell.r7": "a C=O bond breaks",
+  "tell.r8": "the light pays for it",
+  "tell.r9": "the link itself costs",
+  "tell.r10": "415 kJ for one mole",
+  "tell.r11": "the climb of the reverse reaction",
+  "tell.r12": "436 kJ for one mole",
+  "tell.r13": "that is what drives it",
+  "tell.r14": "new C=O bonds",
+  "tell.r15": "the way down",
+  "tell.r16": "243 kJ for one mole",
+  "tell.r17": "569 kJ for one mole",
+  "tell.r18": "forming",
+  "tell.r19": "they attract each other",
+  "tell.r20": "three new N–H bonds",
+  "tell.r21": "the bond forms anew",
+  "tell.r22": "498 kJ for one mole",
+  "tell.r23": "no bond changes",
+  "tell.r24": "no bond forms",
+  "tell.r25": "only the writing",
+  "tell.r26": "nothing bonds",
+  "tell.r27": "nothing happens to it",
+  "tell.r28": "cost and gain are equal",
+  "tell.r29": "no change in it",
+  "tell.r30": "the balance is 0",
+  "tell.r31": "its bonds stay as they are",
+  "tell.r32": "the bonds stay closed",
+  "tell.r33": "counting changes nothing",
+  "tell": "taken by itself, does this step cost energy or give it off? | Tap one. Then tap the check mark.",
+  "tell.c": "something that holds together is pulled apart, or something is lifted up the energy graph",
+  "tell.g": "something joins and holds together, or goes down the energy graph",
+  "tell.n": "no bond changes, or cost and gain are equal"
+ },
+ "jobs": {
+  "number or prediction": "bond-accounts",
+  "sorting with counterexamples": "costs-gives-neither",
+  "make": "keep-the-accounts",
+  "find the error": "mend-the-energy-account"
+ },
+ "left_out": {
+  "in and out in daily life": "endothermic-exothermic-intro",
+  "exact heats": "later course"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds",
+  "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+  "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Bond_Energies (opened: C=O in CO₂ 799)"
+ ]
+}

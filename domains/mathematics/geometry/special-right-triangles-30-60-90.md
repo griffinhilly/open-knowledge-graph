@@ -21,20 +21,29 @@ status: validated
 # Special Right Triangles: 30-60-90
 
 ## Core Idea
-A 30-60-90 triangle has sides in the ratio 1 : sqrt(3) : 2. The shortest side (opposite 30) is half the hypotenuse, and the longer leg (opposite 60) is sqrt(3) times the shorter leg. This triangle arises from bisecting an equilateral triangle. Knowing these ratios allows exact computation without a calculator and provides the exact values for sin/cos/tan of 30 and 60 degrees.
+Cut a triangle with three equal sides in half, and you get angles of 30°, 60° and 90°. The short leg is half of the hypotenuse. The long leg is √3 times the short leg. So the sides are as 1 : √3 : 2. The short leg is across from 30°, and the long leg is across from 60°.
 
 ## How It's Best Learned
-Derive the ratios by cutting an equilateral triangle in half and applying the Pythagorean theorem to find the altitude. Practice scaling: if the hypotenuse is 10, the short leg is 5 and the long leg is 5*sqrt(3). Work problems in both directions (given any one side, find the others).
+1. Fold a triangle with three equal sides in half. Write the angles into one half.
+2. Say why the short leg is half of the hypotenuse.
+3. Find the long leg with a² + b² = c². Since 2² − 1² = 3, it is √3.
+4. With any side given, find the short leg first: hypotenuse ÷ 2, or long leg ÷ √3.
+5. Try a hypotenuse of 14. The short leg is 7, and the long leg is 7√3, about 12.1.
+6. Leave the root in the answer unless a rounded number is asked.
+
+If you are stuck, order the sides from shortest to longest: 1, √3 (about 1.73), 2.
 
 ## Common Misconceptions
-- Putting sqrt(3) with the wrong side (it goes with the longer leg, opposite 60, not the shorter leg).
-- Confusing 30-60-90 ratios with 45-45-90 ratios.
-- Thinking the ratio 1:sqrt(3):2 means the sides are literally 1, sqrt(3), and 2 rather than being scalable by any factor.
+- “The √3 goes with the longest side.” The hypotenuse is 2, and √3 is less than 2.
+- “Double the angle, double the side.” 60° is twice 30°, but the long leg is √3 times the short one.
+- “The sides are 1, √3 and 2.” They are in this ratio, as in 5, 5√3, 10 too.
+- “The long leg is 7√2.” The number √2 belongs to the triangle with 45°, 45° and 90°.
+- “8.66 is the exact value.” The exact value is 5√3. Both 8.66 (two decimals) and 8.7 (one decimal) are rounded.
 
 ## Questions
 
 ```yaml
-- question: "A 30-60-90 triangle has a hypotenuse of 14. What is the length of the longer leg?"
+- question: "A 30-60-90 triangle has a hypotenuse of 14. How long is the longer leg?"
   type: multiple-choice
   options:
     - "7"
@@ -42,40 +51,66 @@ Derive the ratios by cutting an equilateral triangle in half and applying the Py
     - "14√3"
     - "7√2"
   answer: 1
-  explanation: "The scale factor is 7 (hypotenuse = 2 × scale factor, so 14 ÷ 2 = 7). The longer leg is opposite the 60° angle and equals √3 × scale factor = 7√3. Option D (7√2) is the error of applying 45-45-90 ratios; option C forgets to apply the scale factor correctly."
+  explanation: "Half of 14 is the short leg, 7. Times √3 that gives 7√3, about 12.1. The number 14√3 is longer than the hypotenuse, and √2 belongs to 45°."
 
-- question: "A student claims: 'In a 30-60-90 triangle with short leg 5, the side opposite 60° has length 5√2.' What is wrong?"
+- question: "The short leg of a 30-60-90 triangle is 5. Someone writes 5√2 for the side across from 60°. What is right?"
   type: multiple-choice
   options:
-    - "Nothing — √2 applies when you double the short leg"
-    - "The side opposite 60° is 5√3, not 5√2 — √2 belongs to the 45-45-90 triangle"
-    - "The short leg should be 10 for this computation to work"
-    - "The hypotenuse is 5√2, not the longer leg"
-  answer: 1
-  explanation: "The 30-60-90 ratios are 1 : √3 : 2. The longer leg (opposite 60°) is always √3 times the shorter leg — here, 5√3. The student confused this with the 45-45-90 triangle, whose ratio is 1 : 1 : √2. This is the single most common error on problems involving special right triangles."
+    - "The side is 5√3."
+    - "The side is 10."
+    - "5√2 is right."
+    - "The side is 2.5."
+  answer: 0
+  explanation: "The side across from 60° is √3 times the short leg. The number √2 comes from the triangle with two angles of 45°."
 
-- question: "In a 30-60-90 triangle, the hypotenuse is exactly twice the length of the shortest side."
+- question: "In a 30-60-90 triangle the hypotenuse is exactly twice as long as the shortest side."
   type: true-false
   answer: true
-  explanation: "This follows directly from the 1 : √3 : 2 ratio. The shortest side (opposite 30°) corresponds to ratio 1, and the hypotenuse corresponds to ratio 2 — always double, regardless of the scale factor. Deriving this from the equilateral triangle construction makes it unforgettable: the short leg is half the original equilateral triangle's side, and the hypotenuse is the full side."
+  explanation: "The shortest side is half a side of a triangle with three equal sides."
 
-- question: "The ratio 1 : √3 : 2 in a 30-60-90 triangle means the sides must measure exactly 1, √3, and 2 units."
+- question: "The sides of a 30-60-90 triangle always measure 1, √3 and 2."
   type: true-false
   answer: false
-  explanation: "The ratio is scalable by any positive factor. A 30-60-90 triangle with hypotenuse 10 has sides 5, 5√3, and 10. The ratio describes the proportional relationship, not the literal measurements. Thinking the ratios are fixed values (not a scalable template) is one of the most common misconceptions with special right triangles."
+  explanation: "These numbers are a ratio. Sides of 5, 5√3 and 10 fit too."
 
-- question: "How can you derive the 30-60-90 side ratios from scratch without memorizing them?"
+- question: "How do you find the ratio 1 : √3 : 2 without knowing it by heart?"
   type: short-answer
-  answer: "Start with an equilateral triangle with all sides of length 2. Cut it in half with an altitude from one vertex to the midpoint of the opposite side. Each half is a right triangle with hypotenuse 2 (one original side), short leg 1 (half the base), and a 30-60-90 degree angle arrangement. Apply the Pythagorean theorem to find the altitude: 1² + h² = 2², so h = √3. The ratio is therefore 1 : √3 : 2."
-  explanation: "This derivation matters because it ties the ratios to geometry you already know, making them impossible to forget. It also reveals why √3 goes with the 60° angle — it is the altitude of the equilateral triangle — which prevents the common error of putting √3 on the wrong side."
+  answer: "Halve a triangle with three equal sides of 2. One half has the hypotenuse 2 and the short leg 1. The third side is √(4 − 1) = √3."
+  explanation: "The height halves both the base and the top angle: 60° becomes 30°."
 ```
 
 ## Explainer
 
-You know the Pythagorean theorem: in a right triangle, a² + b² = c². The 30-60-90 triangle gives you a specific set of side ratios you can derive once and then use forever — no calculator required. Start with an equilateral triangle where every side has length 2 and every angle is 60°. Cut it straight down the middle from one vertex to the opposite side's midpoint. This produces two congruent right triangles. Each right triangle has a hypotenuse of 2 (one full side of the equilateral triangle), a short leg of 1 (half the base), and angles of 30°, 60°, and 90°. The long leg — the altitude you just cut along — can be found with the Pythagorean theorem: 1² + h² = 2², so h² = 3, and h = √3. The sides are in ratio 1 : √3 : 2.
+How high is a triangle with three equal sides of 10 cm? It is less than 10 cm, but by how much?
 
-The mnemonic for which side goes where: the **short leg** (length 1) is opposite the **30° angle**, the **long leg** (length √3) is opposite the **60° angle**, and the **hypotenuse** (length 2) is opposite the **90° angle**. Opposite the biggest angle is the longest side — that ordering is consistent with everything you know about triangles. The √3 always belongs to the 60° side; many mistakes come from accidentally swapping the two legs.
+Such a triangle holds two special right triangles, with angles of 30°, 60° and 90°. Their sides are always in the same ratio. Here is why.
 
-These ratios are scalable. If the hypotenuse is 10, multiply every ratio value by 5: short leg = 5, long leg = 5√3. If the short leg is 7, the hypotenuse is 14 and the long leg is 7√3. The scale factor is whatever you need to match the given side. The only rule: identify which side you're given and which position (short leg / long leg / hypotenuse) it occupies, then compute the scale factor from there.
+- Take a triangle with three equal sides of 2. All its angles are 60°.
+- Draw the height from the top corner.
+- Two right triangles share the height and have equal hypotenuses. So by HL they are congruent (same shape and size).
+- So the base is halved into 1 and 1. The top angle is halved too, into 30° and 30°.
+- In one half the hypotenuse is 2 and one leg is 1.
+- Then height² = 2² − 1² = 3.
+- So the height is √3.
 
-The payoff extends into trigonometry. The sine, cosine, and tangent of 30° and 60° come directly from this triangle. sin(30°) = opposite/hypotenuse = 1/2; cos(30°) = adjacent/hypotenuse = √3/2; tan(30°) = 1/√3. For 60°, the roles of the legs swap: sin(60°) = √3/2; cos(60°) = 1/2; tan(60°) = √3. These are the exact values you'll use throughout trigonometry and precalculus — knowing their origin in the 30-60-90 triangle makes them impossible to forget and easy to re-derive when needed.
+The sides are 1, √3 and 2. Every triangle with these angles has the same shape, so the ratio stays.
+
+Which side goes where? The shortest side, 1, is across from 30°. The side √3 is across from 60°. The hypotenuse, 2, is across from 90°.
+
+**Worked example.** A triangle has three equal sides of 10 cm.
+
+- Half of the base is 5 cm, the short leg.
+- The height is 5√3 cm, about 8.7 cm.
+- Check: 5² + (5√3)² = 25 + 75 = 100 = 10².
+- The area is 10 × 5√3 ÷ 2 = 25√3, about 43.3 square cm.
+
+You can go the other way too. Say the long leg is 12.
+
+- The short leg is 12 ÷ √3 = 4√3, about 6.9.
+- The hypotenuse is 8√3, about 13.9.
+
+The ratio also runs backward. Suppose a right triangle has a hypotenuse twice as long as one leg. Then the angle across from that leg is 30°.
+
+A rounded number such as 8.7 is fine for measuring. The exact value keeps the root, 5√3.
+
+Find the short leg first, whatever side you are given. Then the other two follow at once.

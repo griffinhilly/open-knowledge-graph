@@ -1,0 +1,187 @@
+{
+ "title": "The rhombus",
+ "intro": "You are learning what is special about a shape with four equal sides.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "doubles-both": {
+   "means": "Only one diagonal changes here.",
+   "next": "Try it with 6 and 8, then with 12 and 8."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "forgets-half-diagonals": {
+   "means": "The diagonals halve each other, so the legs are their halves.",
+   "next": "Label one small triangle in the middle."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or stretched drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "halves-where-it-stays": {
+   "means": "Nothing is halved here.",
+   "next": "Work out the other two angles of the small triangle."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "These two parts do not belong together.",
+   "next": "Write both triangles with the corners in matching order."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "says-settled-although-it-is-open": {
+   "means": "Another shape fits these facts too.",
+   "next": "Try to draw a second, different figure with them."
+  },
+  "takes-similar-for-congruent": {
+   "means": "The same shape can come in many sizes.",
+   "next": "Ask whether any length is known."
+  },
+  "takes-the-mean": {
+   "means": "A side and two half diagonals make a right triangle.",
+   "next": "Square the halves, add them and take the root."
+  },
+  "thinks-a-square-is-none": {
+   "means": "A square has four equal sides, so it is a rhombus too.",
+   "next": "Ask which condition of a rhombus a square breaks."
+  },
+  "thinks-sides-fix-the-area": {
+   "means": "Equal sides do not give equal areas.",
+   "next": "Picture a frame of four sticks pushed nearly flat."
+  },
+  "turns-the-sentence-around": {
+   "means": "The sentence turned around is a new claim and needs its own reason.",
+   "next": "Say first what is given, then what follows."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "area-from-the-diagonals": {
+   "title": "Area from the diagonals",
+   "about": "This checks that you can find the area of a rhombus."
+  },
+  "half-diagonals-and-side": {
+   "title": "Sides and half diagonals",
+   "about": "This checks that you can use the right triangle inside a rhombus."
+  },
+  "what-makes-a-rhombus": {
+   "title": "What makes a rhombus?",
+   "about": "This checks that you can use the diagonals, tell what forces a rhombus and find slips."
+  },
+  "cut-a-rhombus": {
+   "title": "Cut a rhombus",
+   "materials": "a sheet of paper, a ruler, a pencil, round-tip scissors",
+   "setup": "Fold the sheet in half, then in half again, so the folds make a right angle. From the corner where all folds meet, mark {a} along one fold and {b} along the other.",
+   "say": "1. Guess the shape you get from one cut, mark to mark.\n2. At a table, cut through all four layers and open it.\n3. Why are all four sides equal?\n4. Measure the diagonals and a side. Check: {d}; {s}.\n5. Work out the area (check: {f}). Cut along the diagonals and make a rectangle of the pieces. How long and wide is it?\n6. How must you cut to get a square?\n7. Why do the diagonals make right angles?",
+   "watch": [
+    {
+     "see": "If it falls into pieces:",
+     "means": "The marks were on the open edges, not on the folds.",
+     "next": "Find the corner that has no loose edges."
+    },
+    {
+     "see": "If your area comes out twice as large:",
+     "means": "That is the rectangle around the shape.",
+     "next": "Ask which part of it the rhombus fills."
+    },
+    {
+     "see": "If your reason was how you folded it:",
+     "means": "It holds for this one, not for every rhombus.",
+     "next": "Find two triangles with three equal sides."
+    },
+    {
+     "see": "If you made the square by equal marks:",
+     "means": "A square is a rhombus too.",
+     "next": "Ask what is special about its diagonals."
+    }
+   ],
+   "safety": "Cut with the scissors at a table. Four layers are thick: cut slowly, with your other hand away from the blades."
+  }
+ },
+ "lines": {
+  "rho.i1": "What is its area? Tap one. Then tap the check mark.",
+  "rho.i1.why": "6 · 8 / 2 = 24.",
+  "rho.i2": "How long is each side? Tap one. Then tap the check mark.",
+  "rho.i2.why": "The halves are 3 and 4: 3² + 4² = 25 = 5².",
+  "rho.i3": "How long is the other diagonal? Tap one. Then tap the check mark.",
+  "rho.i3.why": "13² − 5² = 144, so the half is 12 and the whole is 24.",
+  "rho.i4": "How long is a side? Tap one. Then tap the check mark.",
+  "rho.i4.why": "36 / 4 = 9. All four sides are equal.",
+  "rho.i5": "How large is the angle next to it? Tap one. Then tap the check mark.",
+  "rho.i5.why": "Neighbor angles of a parallelogram add up to 180°.",
+  "rho.i6": "Which angle does it make with a side there? Tap one. Then tap the check mark.",
+  "rho.i6.why": "The diagonal halves the angle: 70 / 2 = 35.",
+  "rho.i7": "How large is the whole angle at this corner? Tap one. Then tap the check mark.",
+  "rho.i7.why": "The diagonal halves the angle, so it is 2 · 25 = 50.",
+  "rho.i8": "Is it a rhombus? Tap one. Then tap the check mark.",
+  "rho.i8.why": "Every parallelogram has this, also one with sides 3 and 7.",
+  "rho.i9": "Is it a rhombus? Tap one. Then tap the check mark.",
+  "rho.i9.why": "The four triangles inside are then congruent by SAS, so all sides are equal.",
+  "rho.i10": "Is it a rhombus? Tap one. Then tap the check mark.",
+  "rho.i10.why": "A kite has such diagonals, and its sides may be 3, 3, 5 and 5.",
+  "rho.i11": "Is it a rhombus? Tap one. Then tap the check mark.",
+  "rho.i11.why": "Opposite sides are equal as well, so all four are 7.",
+  "rho.i12": "Is it a rhombus? Tap one. Then tap the check mark.",
+  "rho.i12.why": "The other two sides may have any length.",
+  "rho.i13": "What is it always? Tap one. Then tap the check mark.",
+  "rho.i13.why": "Four equal sides make a rhombus. The angles can still change.",
+  "rho.i14": "Which is true? Tap one. Then tap the check mark.",
+  "rho.i14.why": "A rhombus needs four equal sides. A square has them.",
+  "rho.i15": "What is it? Tap one. Then tap the check mark.",
+  "rho.i15.why": "Its other angles are then 90° too.",
+  "rho.i16": "What is it? Tap one. Then tap the check mark.",
+  "rho.i16.why": "A parallelogram with equal diagonals has right angles.",
+  "rho.i17": "Why are ABE and ADE congruent? Tap one. Then tap the check mark.",
+  "rho.i17.why": "AB = AD, BE = DE, and AE belongs to both.",
+  "rho.i18": "Why is the angle at E 90°? Tap one. Then tap the check mark.",
+  "rho.i18.why": "Equal angles that make a straight line are 180 / 2 = 90 each.",
+  "rho.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rho.i19.why": "5² + 12² = 169 = 13². The side is 13.",
+  "rho.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rho.i20.why": "Each triangle has legs 3 and 5, so an area of 7.5. The rhombus has 30.",
+  "rho.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "rho.i21.why": "Line 1 starts from a rhombus. It does not tell what follows from right angles.",
+  "rho.i22": "How long is the other? Tap one. Then tap the check mark.",
+  "rho.i22.why": "8 · 10 / 2 = 40.",
+  "rho.i23": "What happens to the area? Tap one. Then tap the check mark.",
+  "rho.i23.why": "2 · 2 = 4. Half of the product grows in the same way.",
+  "rho.i24": "What happens to the area of the rhombus? Tap one. Then tap the check mark.",
+  "rho.i24.why": "The area is half of the product, and one factor has doubled.",
+  "rho.i25": "Which has the larger area? Tap one. Then tap the check mark.",
+  "rho.i25.why": "The height of the flat one is less than 5 cm.",
+  "rho.i26": "What is its area? Tap one. Then tap the check mark.",
+  "rho.i26.why": "2 · 2 / 2 = 2. It is a square standing on a corner.",
+  "rho.i27": "What is the side of this shape? Tap one. Then tap the check mark.",
+  "rho.i27.why": "From A to B it is 4 across and 3 down: √(16 + 9) = 5. The same holds for all four.",
+  "rho.i28": "How many square cm does it cover? Tap one. Then tap the check mark.",
+  "rho.i28.why": "12 · 20 / 2 = 120.",
+  "rho.i29": "Which fold lines work for every rhombus? Tap one. Then tap the check mark.",
+  "rho.i29.why": "Each diagonal is a mirror line, because neighbor sides are equal.",
+  "rho.i30": "How long is the short diagonal? Tap one. Then tap the check mark.",
+  "rho.i30.why": "It cuts off a triangle with two sides of 8 and 60° between them: all sides are 8.",
+  "rho.i31": "What happens to its height? Tap one. Then tap the check mark.",
+  "rho.i31.why": "The bars stay equal. When one half diagonal gets shorter, the other gets longer.",
+  "rho.i32": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "rho.i32.why": "Opposite angles of a parallelogram are equal."
+ }
+}

@@ -1,0 +1,921 @@
+{
+ "topic": "noble-gases-and-stability",
+ "learner": "self",
+ "understand": {
+  "who": "helium, neon, argon, krypton, xenon, radon: group 18",
+  "full": "their outer set is complete: 2 for helium, 8 for the others; there is little to gain by giving, taking or sharing",
+  "word": "stable means here: a lot of energy is needed to change it; atoms have no feelings",
+  "limit": "xenon and krypton form some compounds; the first true noble gas compound was made by Neil Bartlett in 1962; none that last are known for helium and neon",
+  "air": "argon is close to 1 in 100 parts of dry air, the third most common gas in it",
+  "use": "they are used where nothing should react: lamps, welding, double windows",
+  "danger": "a gas that does not react can still harm: it takes the place of the oxygen; radon is radioactive"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "explains uses and numbers from the full outer set"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what holds for all, for some and for none of the noble gases"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "argues for or against a use of a noble gas"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends sentences that give atoms feelings or say “never”"
+  }
+ },
+ "errors": {
+  "thinks-it-is-weight": {
+   "looks": "explains by weight what the outer electrons explain",
+   "suggests": "light or heavy says nothing about reacting",
+   "next": "what does the outer shell hold?"
+  },
+  "gives-it-feelings": {
+   "looks": "speaks of atoms as if they felt something",
+   "suggests": "say it with electrons and energy",
+   "next": "what would a change cost?"
+  },
+  "says-never": {
+   "looks": "makes the rule too strong",
+   "suggests": "heavier noble gases do react a little",
+   "next": "is there an exception among the heavy ones?"
+  },
+  "harmless-because-inert": {
+   "looks": "takes “does not react” for “safe”",
+   "suggests": "breathing needs oxygen, not only the absence of poison",
+   "next": "where is the oxygen?"
+  },
+  "miscounts-shells": {
+   "looks": "counts the electrons wrongly",
+   "suggests": "first shell 2, then 8",
+   "next": "fill the shells from inside"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “all six”, wrongly",
+   "suggests": "one exception is enough to leave this group: test helium, xenon and radon",
+   "next": "does it hold for helium and for radon as well?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “only some”, wrongly",
+   "suggests": "a statement about shells often holds for all; look for a gas that breaks it",
+   "next": "which one breaks it?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “none”, wrongly",
+   "suggests": "rare is not the same as never: remember xenon",
+   "next": "is there an exception among the heavy ones?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-this-gas",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Neon has 10 electrons.",
+      "a": "8",
+      "no": {
+       "10": "miscounts-shells",
+       "2": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Helium has 2 electrons.",
+      "a": "0",
+      "no": {
+       "6": "miscounts-shells",
+       "8": "gives-it-feelings"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Argon has 18 electrons.",
+      "a": "2, 8, 8",
+      "no": {
+       "2, 16": "miscounts-shells",
+       "8, 8, 2": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A sodium ion, Na⁺, has 10 electrons.",
+      "a": "neon",
+      "no": {
+       "argon": "miscounts-shells",
+       "helium": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A chloride ion, Cl⁻, has 18 electrons.",
+      "a": "argon",
+      "no": {
+       "neon": "miscounts-shells",
+       "krypton": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The thin wire in an old light bulb glows white-hot.",
+      "a": "The hot wire cannot react with it.",
+      "no": {
+       "It cools the wire like water.": "thinks-it-is-weight",
+       "It feeds the glow like fuel.": "gives-it-feelings"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A blimp could be filled with hydrogen or helium.",
+      "a": "It does not burn.",
+      "no": {
+       "It is the lightest gas of all.": "thinks-it-is-weight",
+       "It is friendly to people.": "gives-it-feelings"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Argon is heavier than air, helium lighter.",
+      "a": "helium",
+      "no": {
+       "argon": "thinks-it-is-weight",
+       "both, for neither reacts": "says-never"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Welders blow argon over the hot metal.",
+      "a": "It keeps oxygen away.",
+      "no": {
+       "It melts into the metal.": "thinks-it-is-weight",
+       "It burns with a hot flame.": "says-never"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A museum keeps an old document in argon.",
+      "a": "Paper and ink age more slowly.",
+      "no": {
+       "The paper becomes lighter.": "thinks-it-is-weight",
+       "The argon seals the ink by bonding.": "says-never"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Double windows hold argon between the panes.",
+      "a": "It passes heat on poorly.",
+      "no": {
+       "It reacts with the cold.": "gives-it-feelings",
+       "It is the lightest gas.": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Noble gases are rare.”",
+      "a": "argon",
+      "no": {
+       "oxygen": "miscounts-shells",
+       "xenon": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Noble gases never react.”",
+      "a": "xenon",
+      "no": {
+       "helium": "says-never",
+       "chlorine": "miscounts-shells"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“All noble gases have 8 outer electrons.”",
+      "a": "helium",
+      "no": {
+       "radon": "miscounts-shells",
+       "hydrogen": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Noble gases are harmless, for they do nothing.”",
+      "a": "radon",
+      "no": {
+       "neon": "harmless-because-inert",
+       "nitrogen": "miscounts-shells"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A room fills with argon from a leak.",
+      "a": "It takes the place of the oxygen.",
+      "no": {
+       "It burns the lungs like acid.": "says-never",
+       "It is not, for argon does nothing.": "harmless-because-inert"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Helium from balloons is breathed in for a funny voice.",
+      "a": "The lungs get no oxygen.",
+      "no": {
+       "It sticks to the vocal cords.": "says-never",
+       "None, helium cannot react.": "harmless-because-inert"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Neon is happy with 8 electrons.”",
+      "a": "Changing its shell would cost much energy.",
+      "no": {
+       "Neon wants to be left alone.": "gives-it-feelings",
+       "Neon is too light to react.": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Sodium tries to become neon.”",
+      "a": "It loses one electron easily.",
+      "no": {
+       "It dreams of a full shell.": "gives-it-feelings",
+       "It turns into the element neon.": "miscounts-shells"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Xenon reacts with fluorine, neon does not.",
+      "a": "Its outer electrons are farther out.",
+      "no": {
+       "It has room for a ninth electron.": "miscounts-shells",
+       "It is braver than neon.": "gives-it-feelings"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "For years books said “inert gases”.",
+      "a": "A xenon compound was made.",
+      "no": {
+       "Neon was found in the air.": "thinks-it-is-weight",
+       "Argon was made into gold.": "says-never"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Krypton, 36 electrons, stands below argon.",
+      "a": "8",
+      "no": {
+       "18": "miscounts-shells",
+       "36": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Neon signs glow orange-red.",
+      "a": "They get energy and give off light.",
+      "no": {
+       "They burn up slowly.": "says-never",
+       "They bond with the glass.": "miscounts-shells"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A sign glows blue.",
+      "a": "Another gas is in the tube.",
+      "no": {
+       "The neon has gone bad.": "gives-it-feelings",
+       "The neon has frozen.": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Neon gas is written Ne, oxygen gas O₂.",
+      "a": "Its atoms stay single.",
+      "no": {
+       "Its atoms are too small to count.": "thinks-it-is-weight",
+       "The 2 was forgotten.": "miscounts-shells"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Liquid helium boils at −269 °C.",
+      "a": "Its atoms hardly hold on to each other.",
+      "no": {
+       "Its atoms are bonded very tightly.": "says-never",
+       "It reacts with cold things.": "gives-it-feelings"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Element Q: gas of single atoms, 8 outer electrons, 3 shells",
+      "a": "argon",
+      "no": {
+       "neon": "miscounts-shells",
+       "chlorine": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Lamp A holds air, lamp B argon. The wire is the same.",
+      "a": "the wire in lamp B",
+      "no": {
+       "the wire in lamp A": "says-never",
+       "both the same": "harmless-because-inert"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Chlorine has 7 outer electrons, argon 8.",
+      "a": "chlorine",
+      "no": {
+       "argon": "miscounts-shells",
+       "both do": "says-never"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A chart gives argon 0.93%, neon 0.0018% of dry air.",
+      "a": "500 times",
+      "no": {
+       "50 times": "miscounts-shells",
+       "5 times": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A tank says “Argon. Not flammable.”",
+      "a": "No, a leak could push out the oxygen.",
+      "no": {
+       "Yes, nothing can catch fire.": "harmless-because-inert",
+       "Yes, argon is part of the air.": "thinks-it-is-weight"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "An atom has 2 shells: 2 and 8. A different one: 2 and 6.",
+      "a": "the one with 2 and 6",
+      "no": {
+       "the one with 2 and 8": "miscounts-shells",
+       "neither, both have 2 inside": "says-never"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-some-none",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "a": "all six",
+     "s": "only some",
+     "n": "none"
+    },
+    "items": [
+     {
+      "t": "It stands in the last column of the table.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "At room temperature it is a gas.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Its gas is made of single atoms.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Its outer set of electrons is complete.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It has as many protons as electrons when it is neutral.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You cannot smell it.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It could push the oxygen out of a closed room.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Its neighbor to the left in the table lacks one electron.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It becomes a liquid if it is cooled enough.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Salt and water leave it alone at room temperature.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It is colorless as a gas, as long as no current runs through it.",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "It has 8 outer electrons.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A compound of it has been made that can be kept in a jar.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It is lighter than air.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It is radioactive and comes out of the ground.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A party balloon rises when filled with it.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It has only one shell.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It makes up almost 1 part in 100 of dry air.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It glows orange-red in a tube.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "It has more than 50 protons.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It is heavier than air.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It has exactly 10 electrons.",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It takes one electron to become stable.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It burns with a blue flame.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It is a metal.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Its atoms pair up, two and two, as in O₂.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It has 7 outer electrons.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It fizzes when dropped into water.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It rusts iron, as oxygen does.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It feels content because its shell is full.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It gives two electrons away as easily as magnesium.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "You must breathe it to stay alive.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It is a green gas with a sharp smell.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "choose-a-gas",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "filling a weather balloon that must not burn",
+      "r": "helium: complete shell, and lighter than air; argon would sink"
+     },
+     {
+      "j": "shielding hot metal while it is welded",
+      "r": "argon: complete shell, heavier than air, and cheap; helium also works but drifts up"
+     },
+     {
+      "j": "a bright orange-red sign",
+      "r": "neon: it glows in that color and does not react with the tube"
+     },
+     {
+      "j": "the gap in a double window",
+      "r": "argon or krypton: they do not react and pass heat on poorly"
+     },
+     {
+      "j": "keeping a very old document from aging",
+      "r": "argon: no oxygen reaches the paper; the case must not leak"
+     },
+     {
+      "j": "cooling a magnet in a hospital scanner to −269 °C",
+      "r": "liquid helium: no other substance boils so low"
+     }
+    ]
+   },
+   "materials": "paper and pencil; the list of the six noble gases with their shells",
+   "setup": "somebody plans this: {j}",
+   "ask": "which gas would you take, and which would be wrong? | give one reason from the outer electrons and one from another property | compare: {r} | write the strongest argument against your choice and answer it",
+   "watch": [
+    {
+     "see": "your reason is only “it does not react”",
+     "means": "that fits all six",
+     "next": "add a property that sets one apart: weight, glow, price"
+    },
+    {
+     "see": "you choose radon",
+     "means": "it is radioactive",
+     "next": "cross it out for every use at home"
+    }
+   ],
+   "safety": "paper only; gases are never breathed in or let out; helium from balloons can make a person pass out and die"
+  },
+  {
+   "id": "mend-the-wish",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Neon is happy because it has eight electrons.",
+      "e": "neon’s outer set is complete; changing it would cost much energy"
+     },
+     {
+      "x": "Every atom wants to be a noble gas.",
+      "e": "many atoms end up with a noble gas number of electrons, because that state has less energy; they stay their own element"
+     },
+     {
+      "x": "Noble gases never form compounds.",
+      "e": "helium and neon form none that last; xenon has formed many since 1962"
+     },
+     {
+      "x": "Helium is unhappy with only two electrons.",
+      "e": "its first shell holds only two, so it is full"
+     },
+     {
+      "x": "Noble gases are safe to breathe because they are lazy.",
+      "e": "they do not react, but they take the place of oxygen; never breathe them in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a book for children says: “{x}”",
+   "ask": "underline the word that gives atoms a feeling or says too much | say it with electrons and energy | compare: {e} | check that your sentence also fits helium and xenon",
+   "watch": [
+    {
+     "see": "you change “wants” into “tries”",
+     "means": "that is the same picture",
+     "next": "use “loses”, “takes”, “costs energy”"
+    },
+    {
+     "see": "your sentence got twice as long",
+     "means": "it may still be clearer",
+     "next": "read it aloud and cut one part"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how many are in its outer shell? | Tap one. Then tap the check mark.",
+  "num.i1.why": "2 inside, 8 outside",
+  "num.i2": "how many more would its shell hold? | Tap one. Then tap the check mark.",
+  "num.i2.why": "the first shell is full with 2",
+  "num.i3": "how are they laid out? | Tap one. Then tap the check mark.",
+  "num.i3.why": "from inside: 2, 8, 8",
+  "num.i4": "which noble gas has as many? | Tap one. Then tap the check mark.",
+  "num.i4.why": "sodium has 11 and lost one",
+  "num.i5": "which noble gas has as many? | Tap one. Then tap the check mark.",
+  "num.i5.why": "chlorine has 17 and took one",
+  "num.i6": "why is argon around it? | Tap one. Then tap the check mark.",
+  "num.i6.why": "in air the hot tungsten would burn through",
+  "num.i7": "why helium? | Tap one. Then tap the check mark.",
+  "num.i7.why": "hydrogen is even lighter, but it burns",
+  "num.i8": "which one keeps a balloon up? | Tap one. Then tap the check mark.",
+  "num.i8.why": "floating depends on density, not on reacting",
+  "num.i9": "what does the argon do? | Tap one. Then tap the check mark.",
+  "num.i9.why": "hot metal would react with the oxygen of the air",
+  "num.i10": "what is that good for? | Tap one. Then tap the check mark.",
+  "num.i10.why": "without oxygen many reactions cannot run",
+  "num.i11": "what makes it useful? | Tap one. Then tap the check mark.",
+  "num.i11.why": "heavier atoms are slower and carry less heat",
+  "num.i12": "which gas in dry air breaks this rule? | Tap one. Then tap the check mark.",
+  "num.i12.why": "close to 1 in 100; oxygen is no noble gas",
+  "num.i13": "which one breaks this rule? | Tap one. Then tap the check mark.",
+  "num.i13.why": "more than 100 xenon compounds have been made",
+  "num.i14": "which one breaks this rule? | Tap one. Then tap the check mark.",
+  "num.i14.why": "helium has 2; hydrogen is no noble gas",
+  "num.i15": "which one breaks this most clearly? | Tap one. Then tap the check mark.",
+  "num.i15.why": "radon is radioactive",
+  "num.i16": "why is that dangerous? | Tap one. Then tap the check mark.",
+  "num.i16.why": "a person needs oxygen in each breath; you smell nothing",
+  "num.i17": "what is the danger? | Tap one. Then tap the check mark.",
+  "num.i17.why": "people have passed out and died; never breathe it in",
+  "num.i18": "what is the better sentence? | Tap one. Then tap the check mark.",
+  "num.i18.why": "that says why, without feelings",
+  "num.i19": "what is the better sentence? | Tap one. Then tap the check mark.",
+  "num.i19.why": "it keeps its 11 protons and stays sodium",
+  "num.i20": "what is the best reason? | Tap one. Then tap the check mark.",
+  "num.i20.why": "far from the nucleus they are held less tightly",
+  "num.i21": "what changed in 1962? | Tap one. Then tap the check mark.",
+  "num.i21.why": "by Neil Bartlett",
+  "num.i22": "how many outer electrons has it? | Tap one. Then tap the check mark.",
+  "num.i22.why": "2, 8, 18, 8",
+  "num.i23": "what happens to the neon atoms? | Tap one. Then tap the check mark.",
+  "num.i23.why": "the same neon glows for years",
+  "num.i24": "what is most likely? | Tap one. Then tap the check mark.",
+  "num.i24.why": "pure neon glows orange-red",
+  "num.i25": "why no small 2 for neon? | Tap one. Then tap the check mark.",
+  "num.i25.why": "no shared pairs are needed",
+  "num.i26": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i26.why": "a little warmth is enough to part them",
+  "num.i27": "which one is it? | Tap one. Then tap the check mark.",
+  "num.i27.why": "neon has 2 shells",
+  "num.i28": "which wire lasts longer? | Tap one. Then tap the check mark.",
+  "num.i28.why": "in lamp A the hot wire meets oxygen",
+  "num.i29": "which one takes an electron from sodium? | Tap one. Then tap the check mark.",
+  "num.i29.why": "argon’s outer set is complete",
+  "num.i30": "about how many times as much argon is there? | Tap one. Then tap the check mark.",
+  "num.i30.why": "0.93 ÷ 0.0018 is about 517",
+  "num.i31": "does that make it safe in a closed room? | Tap one. Then tap the check mark.",
+  "num.i31.why": "not burning is only one kind of safety",
+  "num.i32": "which one shares electrons more readily? | Tap one. Then tap the check mark.",
+  "num.i32.why": "oxygen is two short, neon is complete",
+  "tell.r1": "group 18",
+  "tell.r2": "even radon, the heaviest of the six",
+  "tell.r3": "no shared pairs",
+  "tell.r4": "2 or 8",
+  "tell.r5": "true of every atom",
+  "tell.r6": "none of the six has a smell",
+  "tell.r7": "any other gas could do that",
+  "tell.r8": "hydrogen for helium, halogens for the others",
+  "tell.r9": "helium only at −269 °C",
+  "tell.r10": "no reaction",
+  "tell.r11": "the glow needs electricity",
+  "tell.r12": "helium has 2",
+  "tell.r13": "xenon; none that last are known for helium and neon",
+  "tell.r14": "helium and neon",
+  "tell.r15": "radon",
+  "tell.r16": "helium in practice",
+  "tell.r17": "helium",
+  "tell.r18": "argon",
+  "tell.r19": "neon",
+  "tell.r20": "xenon and radon",
+  "tell.r21": "argon, krypton, xenon, radon",
+  "tell.r22": "neon",
+  "tell.r23": "that is what halogens do",
+  "tell.r24": "none of them burns",
+  "tell.r25": "all are nonmetals",
+  "tell.r26": "they stay single",
+  "tell.r27": "those are the halogens",
+  "tell.r28": "no reaction",
+  "tell.r29": "it takes no electrons from iron",
+  "tell.r30": "atoms feel nothing",
+  "tell.r31": "its electrons are held tightly",
+  "tell.r32": "oxygen is what you need",
+  "tell.r33": "that is chlorine",
+  "tell": "for how many of the six noble gases, helium to radon, is this true? | Tap one. Then tap the check mark.",
+  "tell.a": "it follows from the complete outer set or from the place in the table",
+  "tell.s": "at least one fits and at least one does not",
+  "tell.n": "no noble gas does this"
+ },
+ "jobs": {
+  "number or prediction": "why-this-gas",
+  "sorting with counterexamples": "all-some-none",
+  "make": "choose-a-gas",
+  "find the error": "mend-the-wish"
+ },
+ "left_out": {
+  "how bonds form": "why-atoms-bond",
+  "radon tests at home": "a grown-up orders a test; not a task"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+  "https://periodic-table.rsc.org/element/54/xenon",
+  "https://periodic-table.rsc.org/element/18/argon",
+  "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+  "https://www.epa.gov/radon/what-radon"
+ ]
+}

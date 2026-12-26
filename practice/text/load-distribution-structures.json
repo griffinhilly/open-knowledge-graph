@@ -1,0 +1,228 @@
+{
+ "title": "Where the load goes",
+ "intro": "You are learning how a load travels down to the ground, and how supports share it.",
+ "errors": {
+  "halves-everything": {
+   "means": "You may be giving each support half.",
+   "next": "That holds only for a load in the middle. Ask which support is nearer."
+  },
+  "gives-it-to-the-far-one": {
+   "means": "You may be giving the larger share to the far support.",
+   "next": "Ask what would happen if the load stood right above one."
+  },
+  "loses-part-of-the-load": {
+   "means": "Your shares may not add up to the load.",
+   "next": "Together the supports carry all of it. Add them."
+  },
+  "spreading-makes-it-lighter": {
+   "means": "You may think that a spread load weighs less.",
+   "next": "Only the pressure falls. Ask what a scale would show."
+  },
+  "stops-halfway": {
+   "means": "You may have forgotten where the load goes next.",
+   "next": "Every load ends in the ground. Ask what holds that part up."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Use force ÷ area, or load × distance ÷ span, and write the units."
+  },
+  "tell-as-left": {
+   "means": "A thing on the left can seem to give the left support more.",
+   "next": "Find the middle of the load and measure to both supports."
+  },
+  "tell-as-right": {
+   "means": "A thing on the right can seem to give the right support more.",
+   "next": "Find the middle of the load and measure to both supports."
+  },
+  "tell-as-equal": {
+   "means": "Matching things or numbers can look like an even load.",
+   "next": "Ask if the middle of the load is in the middle of the span."
+  }
+ },
+ "tasks": {
+  "who-carries-what": {
+   "title": "Who carries what?",
+   "about": "This checks that you can share a load between supports and work out pressure."
+  },
+  "share-in-a-ratio": {
+   "title": "Share in a ratio",
+   "about": "This checks that you can split an amount in a given ratio."
+  },
+  "which-support": {
+   "title": "Which support?",
+   "about": "This checks that you can say which of two supports carries more."
+  },
+  "follow-the-load": {
+   "title": "Follow the load",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Think of this on its way to the ground: {l}.",
+   "say": "1. Write each part that passes the load on, from the top, ending with “soil”.\n2. Draw an arrow at each step.\n3. Circle where the most loads come together.\n4. Write what would happen without that part.\n5. Compare:\n{a}.\n6. Now add wind from the side. Which parts pass it on?",
+   "watch": [
+    {
+     "see": "If you stop at the floor:",
+     "means": "A floor is held up too.",
+     "next": "Ask what holds it, until you reach the soil."
+    },
+    {
+     "see": "If you leave out the ends of the cables:",
+     "means": "A pulled cable needs something that holds it.",
+     "next": "Show where it is tied."
+    },
+    {
+     "see": "If you draw one arrow for wind, straight down:",
+     "means": "Wind pushes sideways.",
+     "next": "Ask which part stops the frame from leaning."
+    }
+   ],
+   "safety": "Use paper only. Nobody loads, climbs or takes anything apart.",
+   "values": {
+    "mattress, slats, side rails, posts, floor, beams, walls, foundation, soil": "Mattress, slats, side rails, posts, floor, beams, walls, foundation, soil",
+    "roof cover, rafters, beams, posts, foundation, soil; bracing for the wind": "Roof cover, rafters, beams, posts, foundation, soil, with bracing for the wind",
+    "tires, slab, beams, posts of each level below, foundation, soil": "Tires, slab, beams, posts of each level below, foundation, soil",
+    "deck, thin hangers, big cables; then towers and anchors at the ends, soil and rock": "Deck, thin hangers, big cables, then towers and anchors at the ends, soil and rock",
+    "bell, axle, wooden frame, walls, foundation, soil": "Bell, axle, wooden frame, walls, foundation, soil",
+    "water, tank floor, ring beam, legs, foundation, soil; bars across the legs for the wind": "Water, tank floor, ring beam, legs, foundation, soil, with bars across the legs for the wind",
+    "somebody asleep in the upper bed of a bunk bed": "Somebody asleep in the upper bed of a bunk bed",
+    "snow on the roof of a barn": "Snow on the roof of a barn",
+    "a car on the top level of a parking garage": "A car on the top level of a parking garage",
+    "a person in the middle of a hanging bridge": "A person in the middle of a hanging bridge",
+    "a bell in a stone tower": "A bell in a stone tower",
+    "a water tank on tall legs": "A water tank on tall legs"
+   }
+  },
+  "two-scales-of-paper": {
+   "title": "Two supports on paper",
+   "materials": "A stiff 30 cm ruler, pencil, 10 equal coins, paper and a table.",
+   "setup": "Draw a plank of {s} cm on two supports, with {n} coins {d} cm from the left one.",
+   "say": "1. For each support: coins × distance to the other support ÷ span.\n2. Check that both add up.\n3. Move the load 5 cm to the right and work it out again.\n4. Compare the first case:\n{a}.\n5. Put coins on one end of the ruler. Rest both ends on your forefingers, just above the table. Compare.",
+   "watch": [
+    {
+     "see": "If your shares do not add up:",
+     "means": "Part of the load is lost.",
+     "next": "Work out the second one again, from its own side."
+    },
+    {
+     "see": "If you use the distance to the same support:",
+     "means": "That gives the shares the wrong way round.",
+     "next": "Check that the nearer one gets more."
+    },
+    {
+     "see": "If your fingers feel no difference:",
+     "means": "A coin weighs only a few grams.",
+     "next": "Put all 10 coins at one end and compare."
+    }
+   ],
+   "safety": "Use only coins on a ruler, a hand’s width above the table. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "left 8 × 15 ÷ 20 = 6 coins, right 2": "Left 8 × 15 ÷ 20 = 6 coins, right 2",
+    "left 9 × 20 ÷ 30 = 6 coins, right 3": "Left 9 × 20 ÷ 30 = 6 coins, right 3",
+    "left 10 × 12 ÷ 20 = 6 coins, right 4": "Left 10 × 12 ÷ 20 = 6 coins, right 4",
+    "left 10 × 20 ÷ 25 = 8 coins, right 2": "Left 10 × 20 ÷ 25 = 8 coins, right 2",
+    "left 6 × 8 ÷ 24 = 2 coins, right 4": "Left 6 × 8 ÷ 24 = 2 coins, right 4",
+    "middle: 5 and 5": "The load is in the middle: 5 and 5"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What does the left support carry? Tap one. Then tap the check mark.",
+  "num.i1.why": "The far support is 3 m away: 1,000 × 3 ÷ 4 = 750 N.",
+  "num.i2": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i2.why": "The right one carries the rest: 1,000 − 750 = 250 N.",
+  "num.i3": "What does the left support carry? Tap one. Then tap the check mark.",
+  "num.i3.why": "The right support is 3 m away: 600 × 3 ÷ 5 = 360 N.",
+  "num.i4": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i4.why": "The left support is 5 m away: 900 × 5 ÷ 6 = 750 N.",
+  "num.i5": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i5.why": "The left support is 4 m away from the load, and 400 × 4 ÷ 10 = 160 N.",
+  "num.i6": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i6.why": "A load in the middle is shared half and half.",
+  "num.i7": "What does the right support carry of it? Tap one. Then tap the check mark.",
+  "num.i7.why": "The whole load goes straight down into the left support.",
+  "num.i8": "What does the right one carry? Tap one. Then tap the check mark.",
+  "num.i8.why": "Together they carry it all: 500 − 320 = 180 N.",
+  "num.i9": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i9.why": "Load and beam are shared: (200 + 600) ÷ 2 = 400 N.",
+  "num.i10": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i10.why": "6 × 500 = 3,000 N in all, and half goes to each end.",
+  "num.i11": "What does Ana carry? Tap one. Then tap the check mark.",
+  "num.i11.why": "The bag is 1.5 m from the other end: 120 × 1.5 ÷ 2 = 90 N.",
+  "num.i12": "How can they share it half and half? Tap one. Then tap the check mark.",
+  "num.i12.why": "In the middle it is 1 m from each, so they share alike.",
+  "num.i13": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i13.why": "The two sides are mirror images, so each carries 100 N.",
+  "num.i14": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i14.why": "Pressure is force ÷ area: 200 ÷ 100 = 2.",
+  "num.i15": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i15.why": "Pressure is force ÷ area: 200 ÷ 400 = 0.5.",
+  "num.i16": "What does the scale show? Tap one. Then tap the check mark.",
+  "num.i16.why": "The load is the same, only spread over more area.",
+  "num.i17": "How large is the pressure with snowshoes? Tap one. Then tap the check mark.",
+  "num.i17.why": "600 ÷ 2,400 = 0.25 N per cm².",
+  "num.i18": "How many times smaller is the pressure with snowshoes? Tap one. Then tap the check mark.",
+  "num.i18.why": "The area is 2,400 ÷ 300 = 8 times as large.",
+  "num.i19": "What holds up the posts? Tap one. Then tap the check mark.",
+  "num.i19.why": "The load path goes on through the foundation into the ground.",
+  "num.i20": "Think of the load path. Tap one. Then tap the check mark.",
+  "num.i20.why": "Each floor adds its load on the way down.",
+  "num.i21": "What must be answered first? Tap one. Then tap the check mark.",
+  "num.i21.why": "The load path must not be cut.",
+  "num.i22": "What changes? Tap one. Then tap the check mark.",
+  "num.i22.why": "The same weight sits nearer to the supports, so it sags less.",
+  "num.i23": "What stays the same? Tap one. Then tap the check mark.",
+  "num.i23.why": "The two ends still carry all the books.",
+  "num.i24": "Where does it bend most? Tap one. Then tap the check mark.",
+  "num.i24.why": "An even load still bends a beam most in the middle.",
+  "num.i25": "Is the place good? Tap one. Then tap the check mark.",
+  "num.i25.why": "The nearer support takes the larger share.",
+  "num.i26": "How does this push get to the ground? Tap one. Then tap the check mark.",
+  "num.i26.why": "Bracing gives the sideways push a path to the ground.",
+  "num.i27": "What helps without changing the load? Tap one. Then tap the check mark.",
+  "num.i27.why": "More area under the same load means less pressure.",
+  "num.i28": "How large is the load with the beam? Tap one. Then tap the check mark.",
+  "num.i28.why": "All shares together make the load: 200 + 500 + 300 = 1,000 N.",
+  "num.i29": "Where is the load? Tap one. Then tap the check mark.",
+  "num.i29.why": "The nearer support shows the larger reading.",
+  "num.i30": "How large is the pressure under each wheel, if they share alike? Tap one. Then tap the check mark.",
+  "num.i30.why": "3,000 ÷ 3 = 1,000 N on each wheel, and 1,000 ÷ 2 = 500.",
+  "num.i31": "What do the cups change? Tap one. Then tap the check mark.",
+  "num.i31.why": "A wider foot spreads the same load.",
+  "sup": "A light plank lies on two supports, 4 m apart. Which one carries more? Tap one. Then tap the check mark.",
+  "sup.l": "the load is nearer to the left support",
+  "sup.r": "the load is nearer to the right support",
+  "sup.e": "the load sits evenly between the two",
+  "sup.r1": "It is 1 m from the left and 3 m from the right.",
+  "sup.r2": "3 m from the right is only 1 m from the left.",
+  "sup.r3": "It is 1.5 m from the left and 2.5 m from the right.",
+  "sup.r4": "Both bags hang on the left half.",
+  "sup.r5": "1.9 m is just left of the middle at 2 m.",
+  "sup.r6": "Both are equally far out, and the heavier one is on the left.",
+  "sup.r7": "The middle of the three stones is at about 1.83 m.",
+  "sup.r8": "The painter is now nearer to the left.",
+  "sup.r9": "The middle of the sand is 1 m from the left.",
+  "sup.r10": "All of it goes into the left support.",
+  "sup.r11": "It is 1 m from the right and 3 m from the left.",
+  "sup.r12": "At 2.5 m it is past the middle, 1.5 m from the right end.",
+  "sup.r13": "It is only 1 m from the right end.",
+  "sup.r14": "The middle of the two bags is at 2.5 m.",
+  "sup.r15": "1.9 m from the right is just right of the middle.",
+  "sup.r16": "Both are equally far out, and the heavier one is on the right.",
+  "sup.r17": "The middle of the three stones is at about 2.33 m.",
+  "sup.r18": "The barrel is now nearer to the right.",
+  "sup.r19": "The middle of the snow is 3 m from the left.",
+  "sup.r20": "Almost all of it goes to the near support.",
+  "sup.r21": "2 m from the left is the middle of the plank.",
+  "sup.r22": "The middle of the snow is the middle of the plank.",
+  "sup.r23": "The two bags are mirror images.",
+  "sup.r24": "The middle of the four boxes is at 2 m.",
+  "sup.r25": "The plank’s own weight is centered in the middle.",
+  "sup.r26": "The middle of the pipe is at 2 m.",
+  "sup.r27": "The middle of the two cats is at 2 m.",
+  "sup.r28": "Books spread evenly have their middle in the middle.",
+  "sup.r29": "There is 60 N on each side, equally far out.",
+  "sup.r30": "The middle of the three stones is at 2 m."
+ },
+ "words": {
+  "through bracing in walls and roof": "through braces in walls and roof",
+  "nothing, for posts stand by themselves": "nothing, posts just stand"
+ }
+}

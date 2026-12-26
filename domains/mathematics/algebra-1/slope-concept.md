@@ -31,44 +31,68 @@ status: validated
 # Slope of a Line
 
 ## Core Idea
-Slope measures the steepness and direction of a line. It is the ratio of vertical change (rise) to horizontal change (run) between any two points on the line: m = (y₂ − y₁) / (x₂ − x₁). A positive slope means the line rises from left to right; a negative slope means it falls. A slope of zero is a horizontal line, and an undefined slope (division by zero) is a vertical line. Slope is identical to the concept of rate of change — it tells you how much y changes for each unit increase in x. Slope is one of the most important concepts in algebra because it characterizes every linear relationship.
+Slope tells how steep a line is and which way it goes. It is rise over run: the change in y divided by the change in x between two points. In letters, m = (y₂ − y₁) / (x₂ − x₁), and it tells how much y changes when x grows by 1. A positive slope goes up from left to right, and a negative one goes down. A level line, also called horizontal, has slope 0. An upright line, also called vertical, has no slope, because you cannot divide by 0. School says its slope is undefined.
 
 ## How It's Best Learned
-Start with physical models: ramps, staircases, hills. Count rise and run on a graph before using the formula. Plot several lines with different slopes and build intuition for what "steeper" means numerically. Practice computing slope from two points, from a graph, and from a table. Include all four cases: positive, negative, zero, and undefined.
+1. Draw a line through (1, 2) and (5, 10) on squared paper.
+2. Count 4 to the right and 8 up. The slope is 8/4 = 2.
+3. Check with the formula: (10 − 2) / (5 − 1) = 2.
+4. Take the points the other way round: (2 − 10) / (1 − 5) = 2 again.
+5. Draw a falling line through (0, 6) and (3, 0). The slope is −6/3 = −2.
+6. Draw a level line and an upright line. Write rise and run beside each.
+7. Make a table where x goes up by 5 and y by 2. The slope is 2/5, not 2.
+
+If you are stuck, put a finger on the left point, go across first, then up or down.
 
 ## Common Misconceptions
-- Computing run/rise instead of rise/run.
-- Subtracting coordinates in inconsistent order: (y₂ − y₁) / (x₁ − x₂) gives the wrong sign.
-- Thinking a vertical line has slope of zero (it is undefined) or a horizontal line has undefined slope (it is zero).
+- “Slope is run over rise.” Rise comes first: the change in y divided by the change in x.
+- “(9 − 3) / (1 − 5) is fine.” Begin with the same point above and below.
+- “An upright line has slope 0.” Its run is 0, so it has no slope. A level line has slope 0.
+- “Slope −5 is less steep than slope 2.” The sign shows the direction, and 5 down for each 1 across is steeper than 2 up.
+- “y goes up by 2 in the table, so the slope is 2.” Divide by the step in x as well.
+- “Points farther apart give a greater slope.” Rise and run grow together.
 
 ## Questions
 
 ```yaml
-- question: "Which statement about slope is correct?"
+- question: "Which sentence about slope is true?"
   type: multiple-choice
-  options: ["A vertical line has a slope of 0", "A horizontal line has an undefined slope", "A line with a negative slope falls from left to right", "A steeper line always has a larger slope value"]
+  options: ["An upright line has the slope 0.", "A level line has no slope at all.", "A line with a negative slope goes down from left to right.", "Of two lines, the steeper one always has the greater slope."]
   answer: 2
-  explanation: "A negative slope means y decreases as x increases, so the line falls from left to right — this is correct. A vertical line has undefined slope (division by zero in rise/run), not zero. A horizontal line has slope 0, not undefined. 'Steeper' means larger absolute value: a slope of -5 is steeper than a slope of 1, even though -5 < 1."
+  explanation: "With a negative slope, y falls while x grows. An upright line has no slope, and a level line has slope 0. A slope of −5 is steeper than 1, although −5 is less than 1."
 
-- question: "If you calculate slope as run/rise instead of rise/run, you get the reciprocal of the correct slope."
+- question: "If you divide run by rise, you get the slope turned over: 1/2 instead of 2."
   type: true-false
   answer: true
-  explanation: "Slope = rise/run. Flipping to run/rise gives the reciprocal. For example, between points with rise 4 and run 2, the correct slope is 4/2 = 2, but run/rise gives 2/4 = 1/2. This reciprocal corresponds to a different (less steep) line — confirming that the order of rise and run matters."
+  explanation: "With rise 4 and run 2 the slope is 4/2 = 2. Run over rise is 2/4 = 1/2, the reciprocal, which belongs to another line."
 
-- question: "Student A computes slope between (2, 5) and (6, 13) as (13 − 5)/(6 − 2) = 2. Student B uses (5 − 13)/(2 − 6) = 2. Why do they get the same answer even though they subtracted in opposite orders?"
+- question: "For (2, 5) and (6, 13), one person writes (13 − 5) / (6 − 2) and another writes (5 − 13) / (2 − 6). Why do both get the same slope?"
   type: short-answer
-  answer: "Both students subtracted consistently — they both flipped the order of subtraction in both numerator and denominator simultaneously, which is equivalent to multiplying both by -1. The negatives cancel: (-8)/(-4) = 8/4 = 2. Slope is a property of the line, not of which point is labeled first."
-  explanation: "The slope formula works with either point as (x₁, y₁) because swapping both subtractions multiplies both rise and run by -1, leaving the ratio unchanged. What causes errors is inconsistency — using (y₂ − y₁) on top but (x₁ − x₂) on the bottom, which flips only one sign and gives the wrong sign for the slope."
+  answer: "Both get 2. The second person turned both subtractions around, so both signs change: −8 / −4 = 8/4 = 2."
+  explanation: "The slope belongs to the line, not to the order of the points. Only mixing the order, one way above and the other way below, gives the wrong sign."
 ```
 
 ## Explainer
 
-Slope is the mathematical language for steepness and direction. You have experienced slope physically — walking up a steep hill feels different from a gentle ramp, and a downhill slope feels different from an uphill one. Slope captures all of this in a single number: how much does the line go up (or down) for each step to the right?
+A hill, a ramp and a line on paper can be steep or gentle. They can go up or down. Slope puts both of these in one number.
 
-The formula m = rise/run answers that question. Rise is the vertical change (y goes up: positive; y goes down: negative). Run is the horizontal change (almost always taken left to right, so positive). A slope of 3 means "for every 1 unit right, the line goes up 3 units." A slope of -2 means "for every 1 unit right, the line goes down 2 units." A slope of 0 means the line doesn't go up or down at all — it's perfectly horizontal. Notice that a vertical line has no defined slope because its run is zero, and you cannot divide by zero.
+The number is rise over run. The rise is the change in y. It is negative when the line goes down. The run is the change in x.
 
-Slope is exactly the same concept as unit rate from your prior work with proportional relationships. If a car travels 60 miles per hour, the slope of its distance-vs-time graph is 60: for every 1 hour (run), distance increases by 60 miles (rise). This is why slope appears in every linear relationship — it is the rate at which one quantity changes per unit of another.
+Here is a full example. Find the slope of the line through (−2, 7) and (4, −5).
 
-When computing slope from two points, the biggest pitfall is inconsistency in subtraction order. The formula is (y₂ − y₁)/(x₂ − x₁): whichever point you call "point 2," use it in the numerator and denominator. If you flip both subtractions, you get the same answer (negatives cancel). If you flip only one, you get the wrong sign. A reliable habit: compute rise first (top point minus bottom point's y), then run (right point minus left point's x), and check that positive slope means the line goes up-right and negative slope means it goes down-right before moving on.
+Keep one order: second point minus first point, above and below.
+Rise: −5 − 7 = −12.
+Run: 4 − (−2) = 6.
+Slope: −12/6 = −2.
 
-Understanding slope deeply — not just as a formula but as a rate of change — is the foundation for everything that follows in algebra. Slope-intercept form (y = mx + b) uses slope directly. Parallel lines have equal slopes. Perpendicular lines have slopes that are negative reciprocals of each other. Every linear relationship you encounter, in mathematics or in the world, is characterized by its slope.
+Check it by walking. Start at (−2, 7). Go 6 to the right, and 6 times 2 down. Since 7 − 12 = −5, you land on (4, −5).
+
+Look at the picture as well. The line falls, and the slope is negative. Both fit.
+
+A level line has a rise of 0, so its slope is 0. An upright line has a run of 0. You cannot divide by 0, so its slope is undefined: it has no slope at all.
+
+Slope is also a rate. Picture hours across and miles up. A slope of 60 means 60 miles for each hour. This is the unit rate you already know.
+
+To compare how steep two lines are, leave the signs away. A line with slope −5 is steeper than a line with slope 2.
+
+Any two points of the line will do, near or far apart. Rise and run grow together, so their ratio stays the same.

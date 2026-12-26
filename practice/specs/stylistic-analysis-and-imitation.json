@@ -1,0 +1,891 @@
+{
+ "topic": "stylistic-analysis-and-imitation",
+ "learner": "self",
+ "understand": {
+  "style": "style is the sum of choices that come back: how long the sentences are, where the main clause stands, what kinds of words, what is repeated",
+  "main": "three places for the main clause: first, with details added after it (loose or cumulative sentence); last, after the details (periodic sentence); split, with something pushed in between",
+  "proof": "a word such as “gloomy” or “lively” is a feeling about a style; a count or a quoted word is a proof",
+  "effect": "ask what the choice does here: details first make you wait; a short sentence after long ones stops you",
+  "swap": "the test of a choice: change it, and see what is lost",
+  "imitate": "write on another subject after the model’s choices; then name the model",
+  "old": "the old lines on this page are from books more than a hundred years old, copied exactly"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds the main clause in a sentence"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "says which choice a passage makes and what it does there"
+  },
+  "portrait": {
+   "claim": "produce",
+   "does": "describes a style with counts and quoted words"
+  },
+  "after": {
+   "claim": "transfer",
+   "does": "writes after a model on another subject and mixes two models"
+  }
+ },
+ "errors": {
+  "takes-the-opening-for-the-main-clause": {
+   "looks": "thinks the sentence begins with its main clause",
+   "suggests": "the first words look important",
+   "next": "Cover the first part: can the rest stand alone?"
+  },
+  "waits-for-the-end": {
+   "looks": "thinks the main clause comes last",
+   "suggests": "the end is strong or long",
+   "next": "Cover the end: can the first part stand alone already?"
+  },
+  "takes-a-list-or-aside-for-a-split": {
+   "looks": "thinks something splits the main clause",
+   "suggests": "there are commas in the sentence",
+   "next": "Find the subject and its verb: do the commas stand between them?"
+  },
+  "names-a-mood-not-a-choice": {
+   "looks": "gives an impression instead of a choice",
+   "suggests": "the passage makes you feel it",
+   "next": "Which word, or which number of words, makes you feel it?"
+  },
+  "sees-what-is-not-there": {
+   "looks": "names a choice that the passage does not make",
+   "suggests": "one often finds it in such texts",
+   "next": "Put your finger on it; if you cannot, it is not there."
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-main-clause",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "main",
+    "groups": {
+     "f": "First, and the details follow",
+     "l": "Last, after the details",
+     "m": "Split: something stands between subject and verb"
+    },
+    "items": [
+     {
+      "t": "The boat came in, low in the water, its sail torn, its lamp still burning.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "Low in the water, with its sail torn and its lamp still burning, the boat came in.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The boat, low in the water and with a torn sail, came in.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "When the last guest had gone and the plates were dry, my aunt sang.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "My aunt sang when the last guest had gone and the plates were dry.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "My aunt, when the last guest had gone and the plates were dry, sang.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "The key, which nobody had seen for eleven years, lay in the flour.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "He ran down the hill, past the mill, past the well, past everything he knew.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "Down the hill, past the mill, past the well, past everything he knew, he ran.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The market was full of voices, buyers calling, sellers laughing, a goose complaining to nobody.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "With buyers calling and sellers laughing, with a goose complaining to nobody, the market opened.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The market, with its buyers, its sellers and one complaining goose, opened at six.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "If the letter comes, and if it says what I hope, I will dance.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "My plan, if the letter comes and says what I hope, is simple.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "I will dance if the letter comes, and if it says what I hope.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The house stood empty, its doors open, its curtains out in the wind.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "Because the doors were open and the curtains blew out in the wind, we knew.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The house, its doors open and its curtains out in the wind, waited.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "She painted the fence blue, a blue so bright that bees came to look.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "So blue that the bees came to look, so bright that people stopped, her fence shone.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The fence, painted in a blue that made the bees come and look, was hers.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "Old Mr. Haddad, who had never missed a train in his life, missed this one.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "After sixty years of never missing a train, on a dry and quiet Monday, Mr. Haddad missed one.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "Mr. Haddad missed the train, for the first time in sixty years, on a dry and quiet Monday.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "Not for money, not for fame, not even for the cake, but for the noise, he came.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "He came for the noise, not for money, not for fame, not even for the cake.",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The noise, not the money or the fame or the cake, brought him.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "Snow fell on the roofs, on the bridge, on the cat that would not go in.",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "On the roofs, on the bridge, on the cat that would not go in, fell the snow.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The snow, soft at first and then very sharp, fell until noon.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "The orchestra began too early, two violins, a drum, and a trumpet that had lost its page.",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "l": "waits-for-the-end",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     },
+     {
+      "t": "The orchestra, two violins, a drum and a lost trumpet, began too early.",
+      "g": "m",
+      "w": "m11",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "l": "waits-for-the-end"
+      }
+     },
+     {
+      "t": "Before the lights were down, before the coats were off, before anyone had found a seat, the orchestra began.",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "f": "takes-the-opening-for-the-main-clause",
+       "m": "takes-a-list-or-aside-for-a-split"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-choice-do",
+   "can": "choice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "choice",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness …” (Charles Dickens, 1859)",
+      "a": "Each part begins with “it was,” and the parts are opposites in pairs.",
+      "no": {
+       "The writer was in a bad mood when he put these words down on paper.": "names-a-mood-not-a-choice",
+       "The parts become shorter and shorter toward the end.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand …” (Henry David Thoreau, 1854)",
+      "a": "He says one word three times and then sets small numbers against large ones.",
+      "no": {
+       "He was surely a very simple and likable man who lived a quiet life.": "names-a-mood-not-a-choice",
+       "He asks the reader three questions, one after another.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“… a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner!” (Charles Dickens on Scrooge, 1843)",
+      "a": "Most of them come from verbs for what a hand does.",
+      "no": {
+       "They are unpleasant to read and make one feel a little sad.": "names-a-mood-not-a-choice",
+       "Each one begins with the same letter as the one before.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“External heat and cold had little influence on Scrooge. No warmth could warm, no wintry weather chill him.” (Dickens, 1843)",
+      "a": "It says the first one again, in pictures and with “no … no …”",
+      "no": {
+       "It takes back what the first one says about heat and cold": "sees-what-is-not-there",
+       "It is colder than the first one and has less feeling": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do …” (Lewis Carroll, 1865)",
+      "a": "at the start; what she is tired of comes after it",
+      "no": {
+       "at the end, after we have been kept waiting for it": "sees-what-is-not-there",
+       "in a lazy place, since Alice is a lazy girl": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow …” (Robert Louis Stevenson, 1883)",
+      "a": "It lets you see a heavy, slow step.",
+      "no": {
+       "It says at what time he came.": "sees-what-is-not-there",
+       "It makes the book more interesting for its readers.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.” (Jane Austen, 1813)",
+      "a": "the opening: “a truth universally acknowledged”",
+      "no": {
+       "the name of the man, which is given at once": "sees-what-is-not-there",
+       "the charm of the writer, which nobody can resist": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.” (Thoreau, 1854)",
+      "a": "perhaps",
+      "no": {
+       "different": "names-a-mood-not-a-choice",
+       "never": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Text: “The door closed. Nobody had touched it. We looked at the cat. The cat looked at the door.”",
+      "a": "All four sentences have six words or fewer.",
+      "no": {
+       "The passage is spooky and also a little bit funny.": "names-a-mood-not-a-choice",
+       "The passage uses one long sentence among short ones.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Text: “We had waited the whole morning in the rain with our boxes, our dog and my grandmother’s clock. Nobody came.”",
+      "a": "It stops the reader: two words after eighteen.",
+      "no": {
+       "It adds one more thing to the list of boxes, dog and clock.": "sees-what-is-not-there",
+       "It is a sad sentence, and sad ones are always short.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Text: “My uncle’s car is a potato with doors.”",
+      "a": "the picture that turns a car into a potato",
+      "no": {
+       "the feeling that the writer is a nice person": "names-a-mood-not-a-choice",
+       "the exact numbers and dates that the writer gives us": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Passage A has 5 sentences and 100 words. Passage B has 20 sentences and 100 words.",
+      "a": "A has long sentences and B very short ones.",
+      "no": {
+       "A is hard to read, and B was written by somebody younger.": "names-a-mood-not-a-choice",
+       "A and B have the same style, since they have the same length.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Text: “She bought bread. And milk. And, because it was Friday, a very small cake.”",
+      "a": "the pauses in which she adds one thing after the other",
+      "no": {
+       "the fact that it was a Friday and that the cake was small": "sees-what-is-not-there",
+       "the kindness of the woman, which we could feel before": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A pupil writes: “The author uses good words that make you feel like you are there.”",
+      "a": "quoting one word and saying what it shows",
+      "no": {
+       "saying that the words are very, very good": "sees-what-is-not-there",
+       "saying how one feels while reading the text": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You imitate “No warmth could warm, no wintry weather chill him.”",
+      "a": "No joke could cheer, no silly song amuse her.",
+      "no": {
+       "She did not laugh at the jokes, nor at the songs.": "sees-what-is-not-there",
+       "She was as cold as ice, and nothing made her warm.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You imitate “Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do.”",
+      "a": "The clock was growing very bored of hanging in the hall, and of being right.",
+      "no": {
+       "Alice was beginning to get very tired of sitting by the river, and of having no book.": "names-a-mood-not-a-choice",
+       "Sitting by a river with your sister can be a tiring thing for a girl like Alice.": "sees-what-is-not-there"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You imitate “It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.”",
+      "a": "Everyone agrees that a person with an umbrella must be hoping for rain.",
+      "no": {
+       "Some men who have money do not want to have a wife at all.": "sees-what-is-not-there",
+       "It is sad when people talk so much about money and marriage.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Text: “First the paint. Then the smell of the paint. Then my brother, blue to the elbows.”",
+      "a": "None of them has a verb, though each one ends with a period.",
+      "no": {
+       "Each of them has the same number of words in it.": "sees-what-is-not-there",
+       "Each of them makes a cheerful impression on us.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Text: “One must consider, in this regard, the question of whether, all things being equal, soup is a meal.”",
+      "a": "solemn words for a small question",
+      "no": {
+       "a mistake in the grammar of the sentence": "sees-what-is-not-there",
+       "the fact that soup is a funny food in itself": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three passages by one writer: in each the last sentence is the shortest.",
+      "a": "This writer likes to end short, at least in these three.",
+      "no": {
+       "This writer ends each text of a lifetime with a short sentence.": "sees-what-is-not-there",
+       "This writer must be a person of few words.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Text: “Grandpa salted the soup. He tasted it. He salted the soup.”",
+      "a": "that the soup did not have enough salt for him yet",
+      "no": {
+       "that Grandpa has made a mistake with the pepper": "sees-what-is-not-there",
+       "that Grandpa is a dear old man whom we like": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You counted: 12 of 60 words in a passage name colors.",
+      "a": "ask what all these colors do in this passage",
+      "no": {
+       "say that the writer uses only colors": "sees-what-is-not-there",
+       "say that the passage is a beautiful one": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Text: “I came late. I left late. I was, on the whole, late.”",
+      "a": "“late,” at the end of each sentence",
+      "no": {
+       "“I,” in the middle of each sentence": "sees-what-is-not-there",
+       "“whole,” since it sounds the nicest here": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Somebody imitates a comic writer by copying her jokes.",
+      "a": "The build of a joke can be used, but its words are hers.",
+      "no": {
+       "The jokes should have been copied in another order.": "sees-what-is-not-there",
+       "Comic writers do not like it when people laugh at them.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Model: long sentence with three “and,” then one of three words. You write about a bus.",
+      "a": "We ran and waved and shouted and dropped a shoe in the wet street. The bus left.",
+      "no": {
+       "The bus left. We ran and waved and shouted and dropped a shoe in the wet street.": "sees-what-is-not-there",
+       "It is always annoying when one misses the bus and has to stand in the wet street.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Text: “Perhaps he forgot. Perhaps he fell asleep. Perhaps, my sister said, he was never going to come.”",
+      "a": "The people who wait are guessing and getting more worried.",
+      "no": {
+       "The people who wait know exactly why he is late.": "sees-what-is-not-there",
+       "The people who wait are not very patient by nature.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You describe a style with the words “simple, clear and beautiful.”",
+      "a": "Nothing yet, because each of the three still needs a proof.",
+      "no": {
+       "All three, since everyone knows what is meant.": "sees-what-is-not-there",
+       "The third one, since beauty can be felt.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Text: “The mayor, who hated speeches, and who had written this one on a napkin, in the car, with a green crayon, spoke for an hour.”",
+      "a": "It makes us wait for the verb, as the guests wait for the end.",
+      "no": {
+       "It tells us what the mayor spoke about for so long.": "sees-what-is-not-there",
+       "It shows that the writer had too much time that day.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Text: “She did not say yes. She did not say no. She said, ‘Tuesday.’”",
+      "a": "It drops the “did not” of the first two.",
+      "no": {
+       "It is the longest of the three sentences.": "sees-what-is-not-there",
+       "It is the most honest thing one could say.": "names-a-mood-not-a-choice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A friend says, “Style is what you add at the end, like icing.”",
+      "a": "“He salted the soup,” said twice, tells us something new the second time.",
+      "no": {
+       "A cake without any icing can still taste good when it is fresh from the oven.": "sees-what-is-not-there",
+       "Some writers have a lot of style, and others have none of it at all.": "names-a-mood-not-a-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "style-portrait",
+   "can": "portrait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "ten sentences of a story that you like",
+      "f": "length of the sentences"
+     },
+     {
+      "t": "ten sentences from a book or paper that explains something",
+      "f": "how many verbs, and which kind"
+     },
+     {
+      "t": "ten sentences that you wrote yourself",
+      "f": "how each sentence opens"
+     },
+     {
+      "t": "ten sentences from an old book, for example Alice’s Adventures in Wonderland",
+      "f": "where the main clause stands"
+     }
+    ]
+   },
+   "materials": "paper, pencil, the printed text",
+   "setup": "take {t}; first look: {f}",
+   "ask": "count what you look for and write the numbers in a row | choose two more things: words that come back, pictures, questions, very short sentences | write a portrait of the style in four or five sentences; behind each statement put a number or a quoted word | write one sentence again without its main choice: what is lost? | cover the name and reread your portrait: does it fit this text better than a text by somebody else?",
+   "watch": [
+    {
+     "see": "you wrote “lively” or “boring”",
+     "means": "an impression, and a good start",
+     "next": "add the word or the number that makes it so"
+    },
+    {
+     "see": "your portrait would fit any book",
+     "means": "it names what all texts have",
+     "next": "look for what comes back three times here"
+    },
+    {
+     "see": "the numbers show nothing special",
+     "means": "that is a result, too",
+     "next": "take another look: openings, or the last words"
+    },
+    {
+     "see": "you think that one style is better",
+     "means": "the style fits a purpose or does not",
+     "next": "ask what this text wants to do"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "after-an-old-master",
+   "can": "after",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“No warmth could warm, no wintry weather chill him.”",
+      "w": "Charles Dickens, A Christmas Carol, 1843",
+      "s": "a stubborn door, or somebody who cannot be made to laugh"
+     },
+     {
+      "m": "“Our life is frittered away by detail.” and “Simplify, simplify.”",
+      "w": "Henry David Thoreau, Walden, 1854",
+      "s": "a too-full desk, or a too-full program for a day"
+     },
+     {
+      "m": "“It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness …”",
+      "w": "Charles Dickens, A Tale of Two Cities, 1859",
+      "s": "the first day somewhere, or a match"
+     },
+     {
+      "m": "“I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow …”",
+      "w": "Robert Louis Stevenson, Treasure Island, 1883",
+      "s": "somebody who gets off a bus, or a dog who moves in"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "model: {m} ({w}); your subject: {s}",
+   "ask": "say the build in words: how it opens, what returns, where the main clause stands, how it ends | write two to four sentences on your subject after this build | check with a finger, part by part: same build? no main word of the model? | take a second model from this page or a book and write one more sentence after it | join both into one small text; change what does not fit you | write under it: after … (the names)",
+   "watch": [
+    {
+     "see": "a main word of the model has slipped in",
+     "means": "it happens",
+     "next": "replace it by something from your own scene"
+    },
+    {
+     "see": "it sounds stiff or old",
+     "means": "some choices belong to their time",
+     "next": "keep the build and take words of today"
+    },
+    {
+     "see": "the build does not suit the subject",
+     "means": "now you know what it is made for",
+     "next": "choose a subject with a contrast, or another model"
+    },
+    {
+     "see": "you like the mixed text best",
+     "means": "that is how a style of one’s own begins",
+     "next": "read it again tomorrow"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "same build or copied words; three models for one scene": "imitation-stylistic-study",
+  "names of devices": "rhetorical-devices-in-prose",
+  "living or recent writers": "taken off the page, since their lines cannot be printed here"
+ },
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+  "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+  "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+  "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+  "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+  "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+  "quotations checked by script against these texts; years of first printing from memory"
+ ],
+ "lines": {
+  "main": "Where does the main clause stand, the part that could be a sentence by itself?",
+  "main.f": "the sentence could stop early and would still be whole",
+  "main.l": "you have to wait for the subject and its verb until the end",
+  "main.m": "the subject comes, then something is pushed in, and only then the verb",
+  "main.f1": "“The boat came in” is already whole.",
+  "main.l1": "“The boat came in” ends the sentence.",
+  "main.m1": "The state of the boat stands between “boat” and “came.”",
+  "main.l2": "“My aunt sang” comes after all the rest.",
+  "main.f2": "She sings at once; the time follows.",
+  "main.m2": "The time is pushed between “aunt” and “sang.”",
+  "main.m3": "“The key lay” is split by the eleven years.",
+  "main.f3": "“He ran down the hill” could stand alone.",
+  "main.l3": "Subject and verb are the last two words.",
+  "main.f4": "The first six words are whole; the voices come one by one.",
+  "main.l4": "The market opens at the very end.",
+  "main.m4": "The crowd stands between “market” and “opened.”",
+  "main.l5": "Two conditions, and then the main clause.",
+  "main.m5": "“My plan is simple” is split by the condition.",
+  "main.f5": "The dance is promised first.",
+  "main.f6": "“The house stood empty” needs nothing more.",
+  "main.l6": "“We knew” is what the sentence has been going toward.",
+  "main.m6": "Doors and curtains stand between “house” and “waited.”",
+  "main.f7": "The blue is described after the main clause.",
+  "main.l7": "“Her fence shone” comes after both descriptions.",
+  "main.m7": "“The fence was hers” is split.",
+  "main.m8": "The clause with “who” stands in between.",
+  "main.l8": "The event comes last.",
+  "main.f8": "The event comes first; the rest makes it bigger.",
+  "main.l9": "“He came” closes it.",
+  "main.f9": "“He came for the noise” is whole.",
+  "main.m9": "“The noise brought him” is split.",
+  "main.f10": "“Snow fell” opens the sentence.",
+  "main.l10": "Verb and subject are the last three words.",
+  "main.m10": "Two descriptions stand between “snow” and “fell.”",
+  "main.f11": "It could stop after “early.”",
+  "main.m11": "The players stand between subject and verb.",
+  "main.l11": "Three times “before,” and then the main clause.",
+  "choice.i1": "Which statement can you prove from the words of this passage?",
+  "choice.i1.why": "The same opening and the pairs best and worst, wisdom and foolishness can be pointed at.",
+  "choice.i2": "Which statement can you prove from the words of this passage?",
+  "choice.i2.why": "The word stands there three times; two or three stand against a hundred or a thousand.",
+  "choice.i3": "What do the words before “old sinner” have in common?",
+  "choice.i3.why": "Squeeze, wrench, grasp, scrape, clutch: one sees the hand that will not let go.",
+  "choice.i4": "What does the second sentence do?",
+  "choice.i4.why": "Heat and cold return as warmth and wintry weather, and “no” opens both halves.",
+  "choice.i5": "Where does the main clause stand?",
+  "choice.i5.why": "“Alice was beginning to get very tired” comes first, then “of …, and of …”",
+  "choice.i6": "What does the verb “plodding” do that “coming” would not?",
+  "choice.i6.why": "Swap the word, and the weight of the step is gone.",
+  "choice.i7": "Which choice makes this sound like a law of nature?",
+  "choice.i7.why": "Such words belong to science or law, and what follows is gossip. That is the joke.",
+  "choice.i8": "Which small word keeps this from being a flat claim?",
+  "choice.i8.why": "“Perhaps” makes it a guess and invites the reader to think along.",
+  "choice.i9": "Which statement can you prove from the words of this passage?",
+  "choice.i9.why": "Count: three, four, five and six words. “Spooky” is an effect that you would still have to explain.",
+  "choice.i10": "What does the second sentence do after the first?",
+  "choice.i10.why": "The length can be counted; the sudden stop comes from the change.",
+  "choice.i11": "You want to prove that the style is playful. What do you point at?",
+  "choice.i11.why": "A picture can be quoted. The writer’s character cannot be seen in one line.",
+  "choice.i12": "What do the numbers show?",
+  "choice.i12.why": "Twenty words a sentence against five. Whether it is hard to read depends on more.",
+  "choice.i13": "What would be lost in “She bought bread, milk and a very small cake because it was Friday”?",
+  "choice.i13.why": "All facts are still there. The periods made us shop along with her.",
+  "choice.i14": "What would turn this into analysis?",
+  "choice.i14.why": "“Plodding shows a heavy step” is a sentence that others can check.",
+  "choice.i15": "Which sentence follows its choices on another subject?",
+  "choice.i15.why": "“No” with a noun, a verb; then “no,” a noun, a verb without “could,” and the person at the end.",
+  "choice.i16": "Which sentence takes the build and leaves the words?",
+  "choice.i16.why": "A main clause at the start, then “of …, and of …” with new content.",
+  "choice.i17": "Which one keeps the joke?",
+  "choice.i17.why": "A solemn opening, then a claim that is only gossip.",
+  "choice.i18": "What is unusual about all three sentences?",
+  "choice.i18.why": "They are fragments, chosen on purpose: things come into view one by one.",
+  "choice.i19": "What makes this funny?",
+  "choice.i19.why": "“In this regard” and “all things being equal” belong to a court, not to soup.",
+  "choice.i20": "What may you say now?",
+  "choice.i20.why": "Three cases show a habit in these three. They prove nothing on the rest or on the person.",
+  "choice.i21": "What does the third sentence tell without saying it?",
+  "choice.i21.why": "The first sentence comes back word for word, and the reader draws the conclusion.",
+  "choice.i22": "What is a fair next step?",
+  "choice.i22.why": "A count shows that something is there. Then comes the question what for.",
+  "choice.i23": "Which word carries the pattern?",
+  "choice.i23.why": "Three times the same word closes the sentence.",
+  "choice.i24": "What has been missed?",
+  "choice.i24.why": "You may learn how the surprise is set up and then set up your own.",
+  "choice.i25": "Which one follows the model?",
+  "choice.i25.why": "Three times “and” first, and three words to end it.",
+  "choice.i26": "What do the three openings show?",
+  "choice.i26.why": "“Perhaps” three times: one guess after another, each worse than the last.",
+  "choice.i27": "What could a reader check?",
+  "choice.i27.why": "Add a count or a quoted word to each: “simple: of 50 words, 41 have one syllable.”",
+  "choice.i28": "What does the long part in the middle do?",
+  "choice.i28.why": "Between “mayor” and “spoke” stand nineteen words.",
+  "choice.i29": "What makes the third sentence stand out?",
+  "choice.i29.why": "The pattern leads us to expect a third “did not,” and it does not come.",
+  "choice.i30": "Which example speaks against this?",
+  "choice.i30.why": "The repeating is style, and it carries a piece of the story. It cannot be scraped off."
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "title": "Exterior angles of a triangle",
+ "intro": "You are learning how the angle outside a triangle links to two angles inside it.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "counts-one-side-only": {
+   "means": "Two sides meet at a corner, and each can be made longer.",
+   "next": "Make the other side longer too."
+  },
+  "counts-the-lines-only": {
+   "means": "Each straight line holds an inside angle as well.",
+   "next": "Take the 180° inside away."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "keeps-the-shared-angle": {
+   "means": "The angle C stands in both sums, so it drops out of both.",
+   "next": "Write what is left when C goes."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot all hold together.",
+   "next": "Work out the last angle and compare."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "The rule uses two particular angles.",
+   "next": "Point to the two angles that do not touch the outside angle."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "subtracts-the-far-angles": {
+   "means": "The outside angle is both far angles together.",
+   "next": "Ask whether it is larger than each far angle."
+  },
+  "takes-both-as-equal": {
+   "means": "The angles beside each other share 180°, so they are equal only at 90°.",
+   "next": "Find the angles that lie on one line."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "takes-the-near-angle": {
+   "means": "The angle beside the outside angle is not one of the far two.",
+   "next": "Name the corners away from the longer side’s end."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "the-angle-outside": {
+   "title": "The angle outside",
+   "about": "This checks that you can find an exterior angle of a triangle."
+  },
+  "inside-outside-or-line": {
+   "title": "Inside, outside or line?",
+   "about": "This checks that you pick the right rule for the angle asked."
+  },
+  "far-angles-together": {
+   "title": "Two far angles",
+   "about": "This checks that you can use the rule backward, follow its proof and find slips."
+  },
+  "two-corners-outside": {
+   "title": "Corners into the gap",
+   "materials": "two sheets of paper, a ruler, a protractor, a pencil, round-tip scissors",
+   "setup": "Draw triangle ABC: AB is {s}, the angles at A and B are {a}. Copy it onto the second sheet and cut it out at a table. On the first make AC longer past C.",
+   "say": "1. Mark the angle outside at C.\n2. Tear off corners A and B of the cut triangle.\n3. Lay them side by side into the outside angle. How well do they fill it?\n4. Work out the outside angle (check: {e}) and the angle inside at C (check: {c}).\n5. Make BC longer instead of AC. Is that outside angle the same size? Why?\n6. Prove it in three lines. What makes 180° twice?",
+   "watch": [
+    {
+     "see": "If a gap or an overlap stays:",
+     "means": "An angle was drawn or torn a little off.",
+     "next": "Measure the two paper corners again."
+    },
+    {
+     "see": "If you used corner C too:",
+     "means": "Corner C lies beside the outside angle, not in it.",
+     "next": "Take the two corners far away from it."
+    },
+    {
+     "see": "If your proof uses the numbers of this triangle:",
+     "means": "Then it holds for this triangle only.",
+     "next": "Write E, A, B and C in place of the numbers."
+    },
+    {
+     "see": "When you have written E + C = 180° and A + B + C = 180°:",
+     "means": "One step is left.",
+     "next": "Take C away from both and read what remains."
+    }
+   ],
+   "safety": "Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "ext.i1": "How large is the exterior angle at C? Tap one. Then tap the check mark.",
+  "ext.i1.why": "48 + 57 = 105. The angle inside at C is 75°.",
+  "ext.i2": "How large is the angle at B? Tap one. Then tap the check mark.",
+  "ext.i2.why": "50 + 70 = 120.",
+  "ext.i3": "How large is the angle inside at C? Tap one. Then tap the check mark.",
+  "ext.i3.why": "They make a straight line: 180 − 110 = 70.",
+  "ext.i4": "How large is each? Tap one. Then tap the check mark.",
+  "ext.i4.why": "100 / 2 = 50.",
+  "ext.i5": "Which two angles do you add? Tap one. Then tap the check mark.",
+  "ext.i5.why": "The far angles do not touch the exterior angle.",
+  "ext.i6": "What follows? Tap one. Then tap the check mark.",
+  "ext.i6.why": "Take C away from both sums. The rest is equal.",
+  "ext.i7": "What is the reason for this line? Tap one. Then tap the check mark.",
+  "ext.i7.why": "The side was made longer, so both angles lie on one line.",
+  "ext.i8": "What does he have? Tap one. Then tap the check mark.",
+  "ext.i8.why": "A proof starts from any triangle, with letters in place of numbers.",
+  "ext.i9": "What is always true? Tap one. Then tap the check mark.",
+  "ext.i9.why": "It is the angle at A plus the angle at B, and that one is more than 0°.",
+  "ext.i10": "Which is larger? Tap one. Then tap the check mark.",
+  "ext.i10.why": "If the inner one is over 90°, the outer one is under 90°.",
+  "ext.i11": "How many exterior angles does it have? Tap one. Then tap the check mark.",
+  "ext.i11.why": "Either side can be made longer. The two angles lie opposite at a crossing.",
+  "ext.i12": "How large is each exterior angle? Tap one. Then tap the check mark.",
+  "ext.i12.why": "60 + 60 = 120.",
+  "ext.i13": "What do the three add up to? Tap one. Then tap the check mark.",
+  "ext.i13.why": "3 · 180 = 540 on the lines, minus 180 inside, leaves 360.",
+  "ext.i14": "How large is the third? Tap one. Then tap the check mark.",
+  "ext.i14.why": "360 − 130 − 110 = 120.",
+  "ext.i15": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "ext.i15.why": "The angle beside it is 180 − 90 = 90.",
+  "ext.i16": "What do you know about the triangle? Tap one. Then tap the check mark.",
+  "ext.i16.why": "180 − 40 = 140. The other two share 40°.",
+  "ext.i17": "What is x? Tap one. Then tap the check mark.",
+  "ext.i17.why": "3x = 96, so x = 32.",
+  "ext.i18": "What is x? Tap one. Then tap the check mark.",
+  "ext.i18.why": "x + 40 = 3x, so 2x = 40 and x = 20.",
+  "ext.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ext.i19.why": "Line 2 has the answer already: 101°. The 79° is the angle inside.",
+  "ext.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ext.i20.why": "180 − 125 = 55. Then B is 125 − 70 = 55.",
+  "ext.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "ext.i21.why": "45 + 65 = 110. In a real triangle that sum and the outer angle agree.",
+  "ext.i22": "What is meant in this rule? Tap one. Then tap the check mark.",
+  "ext.i22.why": "The exterior angle lies between one side and the longer other side: 180 − 60 = 120.",
+  "ext.i23": "What angle do you turn? Tap one. Then tap the check mark.",
+  "ext.i23.why": "You would go straight on along the longer side. The turn starts from there.",
+  "ext.i24": "What angle is between ladder and wall, below the ladder? Tap one. Then tap the check mark.",
+  "ext.i24.why": "The exterior angle beside the 70° is 110°, and 110 − 90 = 20.",
+  "ext.i25": "How large is the angle ADC? Tap one. Then tap the check mark.",
+  "ext.i25.why": "ADC is the exterior angle of ABD at D: 35 + 40 = 75.",
+  "ext.i26": "What does the exterior angle at C come close to? Tap one. Then tap the check mark.",
+  "ext.i26.why": "It is 80° plus the small angle at A.",
+  "ext.i27": "How large is the exterior angle? Tap one. Then tap the check mark.",
+  "ext.i27.why": "90 + 30 = 120.",
+  "ext.i28": "Minus what? Tap one. Then tap the check mark.",
+  "ext.i28.why": "Those two lie on the line. The far angles are added, not subtracted.",
+  "ext.i29": "Which is no exterior angle of it? Tap one. Then tap the check mark.",
+  "ext.i29.why": "They are 180 − 50 = 130, 180 − 60 = 120 and 180 − 70 = 110.",
+  "ext.i30": "What do you know? Tap one. Then tap the check mark.",
+  "ext.i30.why": "A + B = 2 · A, so B = A.",
+  "ext.i31": "How large is the one inside? Tap one. Then tap the check mark.",
+  "ext.i31.why": "Together they are three equal parts of 180°: 180 / 3 = 60.",
+  "ext.i32": "What do you say? Tap one. Then tap the check mark.",
+  "ext.i32.why": "In a square every exterior angle is 90°, and any two inside angles make 180°."
+ }
+}

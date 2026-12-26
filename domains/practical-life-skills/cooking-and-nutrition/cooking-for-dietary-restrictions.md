@@ -23,61 +23,85 @@ status: validated
 # Cooking for Dietary Restrictions
 
 ## Core Idea
-Cooking for dietary restrictions means understanding not just what to remove from a recipe but what to replace it with and why the original ingredient was there. Substitutions must account for the functional role of each ingredient: eggs provide binding, leavening, and moisture; dairy adds fat and tenderness; gluten gives structure. A flax egg replaces binding but not leavening; oat milk substitutes liquid dairy but behaves differently when heated. Cross-contamination is a serious concern for allergies — shared cutting boards, oil, or utensils can transfer allergens even in trace amounts.
+Start with the guest and not with the recipe: what do they not eat, and how strict is it? With an allergy or celiac disease a trace is enough to do harm. With halal and kosher food it also matters how something was made. Often one dish that all can eat is the simplest answer. For a guest with an allergy, a grown-up plans, reads each label and cooks.
 
 ## How It's Best Learned
-Pick a familiar recipe and adapt it for one restriction at a time (e.g., make a cookie recipe vegan, then separately make it gluten-free). Taste the results side-by-side with the original to understand what each substitution changes. Practice reading ingredient labels for hidden allergens (whey in crackers, soy lecithin in chocolate, wheat in soy sauce).
+Paper is enough for this. Nothing is cooked or tasted.
+
+1. Invent a guest: vegan, kosher, halal, with celiac disease or with an allergy.
+2. Write the question you would ask: “What do you not eat, and what do I have to look out for?”
+3. Take a recipe and go through it line by line, oil, broth and spices too.
+4. Mark what does not fit, and what you would have to ask or read.
+5. Replace it, or choose another dish that needs no replacing.
+6. Follow knife, board and pot. Could a bit of something else get in?
+
+If you are stuck, begin with rice, beans, vegetables and oil, and see whom they suit.
+
+For a real guest with an allergy, a grown-up cooks, reads each label and has the emergency plan at hand.
 
 ## Common Misconceptions
-- Gluten-free flour is a one-to-one swap for all-purpose flour — gluten-free flours lack the protein network that provides structure, so recipes typically need binders like xanthan gum or different ratios.
-- Vegan food is automatically healthier — vegan junk food exists in abundance; removing animal products does not inherently improve nutritional quality.
-- A small amount of an allergen is harmless — for people with true allergies (not intolerances), even trace amounts can trigger serious or life-threatening reactions.
+- “A little of it does no harm.” With an allergy a trace can be enough for a severe reaction.
+- “Cooking makes an allergen harmless.” Heat kills germs and does not remove an allergen.
+- Some think that “without meat it is vegetarian.” Broth, gelatin and some sauces come from animals.
+- “Vegan or gluten-free means healthier.” It says what is left out, not how good the food is for you.
+- “Gluten-free flour works just like wheat flour.” It lacks the stretchy gluten, so recipes often need something that binds.
+- “Kosher means without pork.” There is more to it, such as keeping meat and milk apart.
 
 ## Questions
 
 ```yaml
-- question: "A baker wants to make a vegan chocolate cake. The original recipe uses 2 eggs, which in this recipe primarily provide binding and structure. Which substitution is most likely to succeed?"
+- question: "Gluten-free pasta for a guest with celiac disease was cooked in the water from the wheat noodles. What is true?"
   type: multiple-choice
   options:
-    - "2 tablespoons of aquafaba (chickpea liquid), because it is a liquid and can replace any egg function"
-    - "2 flax eggs (ground flaxseed + water), because they form a gel that replicates binding"
-    - "2 tablespoons of melted coconut oil, because fat provides richness similar to eggs"
-    - "Nothing — eggs cannot be substituted in baking without fundamentally changing the recipe"
-  answer: 1
-  explanation: "Substitutions must match the functional role of the replaced ingredient. In this recipe, eggs are serving as binders — proteins coagulate when heated and hold the structure together. Flax eggs form a gel that replicates binding reasonably well. Aquafaba (Option A) is excellent for replacing egg whites whipped for lift (meringues), but provides poor binding — the function matters, not just that it's a liquid. Coconut oil (Option C) replaces fat/richness, not binding. Option D understates the range of successful substitutions when the functional role is correctly matched."
-
-- question: "Someone with celiac disease comes to dinner. The host used separate gluten-free pasta but cooked it in the same water just used to boil regular wheat pasta. Is this dish safe?"
-  type: multiple-choice
-  options:
-    - "Yes — the gluten-free pasta was not itself contaminated, and boiling water dilutes any gluten"
-    - "Yes — cooking temperatures destroy gluten proteins, making cross-contamination irrelevant"
-    - "No — even trace amounts of gluten from the pasta water can trigger a reaction in someone with celiac disease"
-    - "Only if the water was changed while still hot — cooling it first would have increased contamination"
+  - "It is fine, because the water was boiling"
+  - "It is fine, if the water still looks clear"
+  - "It does not fit, as gluten is in the water"
+  - "It fits, if the guest eats only half of it"
   answer: 2
-  explanation: "Celiac disease is an autoimmune condition triggered by even trace amounts of gluten — not the large amounts that would visibly contaminate food. Gluten is a protein; boiling does not destroy it. The pasta water from wheat pasta contains dissolved gluten, which transfers to the gluten-free pasta. For someone with celiac disease, this dish would likely trigger a reaction. Cooking safely for allergies means treating the preparation environment with the same care as the ingredient list: separate pots, clean surfaces, dedicated utensils."
+  explanation: "Boiling does not remove gluten. Fresh water and a clean pot are needed, and a colander without old noodles in it."
 
-- question: "Gluten-free flour can be substituted one-to-one for all-purpose flour in most baking recipes because both are powder-based and behave the same way when combined with liquid."
+- question: "A guest keeps kosher. Which dish does not fit, even though each ingredient has a kosher seal?"
+  type: multiple-choice
+  options:
+  - "Rice with beans and tomatoes"
+  - "Beef with a cheese sauce"
+  - "Trout with lemon and potatoes"
+  - "A salad of apples and melon"
+  answer: 1
+  explanation: "Meat and dairy are not eaten together. The seals say only that each one by itself is all right."
+
+- question: "If you wipe a knife well after the peanut butter, it is safe for a guest with a peanut allergy."
   type: true-false
   answer: false
-  explanation: "All-purpose flour contains gluten proteins that form an elastic network when hydrated and worked — giving bread its chew, holding rising bubbles, and giving pasta its bite. Gluten-free flours (rice, almond, oat) lack these proteins entirely. Swapping one-to-one produces crumbly, dense results. Successful gluten-free baking requires structural binders (xanthan gum, psyllium husk) to partially mimic the protein network, and often different hydration ratios. It is a different chemistry, not a simple substitution."
+  explanation: "Wiping leaves traces that nobody can see. Soap and water removes them. With a real guest a grown-up takes care of it."
 
-- question: "For a person with a true food allergy (not a food intolerance), even trace amounts of the allergen transferred through shared utensils or cooking surfaces can trigger a serious reaction."
+- question: "A vegetable soup can be unsuitable for a vegetarian."
   type: true-false
   answer: true
-  explanation: "This is the key distinction between allergies and intolerances, and it determines whether cross-contamination is a safety issue or merely a quality issue. Food intolerance is a digestive difficulty — unpleasant but not dangerous, and usually dose-dependent. True food allergy involves an immune response that can be triggered by minute quantities of the allergen — proteins transferred via a shared cutting board, oil that fried something containing nuts, or even airborne flour particles. For someone with a severe allergy, trace amounts may trigger anaphylaxis."
+  explanation: "If it is cooked in chicken or beef broth, there is meat in it, even if one sees only carrots."
 
-- question: "Why is it essential to understand the functional role of an ingredient before choosing a substitution, rather than simply finding a 'dairy-free' or 'vegan' alternative?"
+- question: "A new friend is coming to dinner and says, “I have a milk allergy.” What do you and a grown-up do before the grown-up cooks?"
   type: short-answer
-  answer: "Every ingredient performs a specific functional role — binding, leavening, emulsification, moisture, structure, flavor. A substitution that replaces the ingredient's identity but not its function will produce a different result. Dairy contributes fat, protein, and moisture — each replaceable by different substitutes. Eggs can serve as binders, leavening agents, emulsifiers, or moisture sources depending on the recipe. Choosing the right substitution requires first identifying which function matters most in that specific recipe, then finding what best replicates that function."
-  explanation: "The practical consequence of getting this wrong is a recipe that fails in a specific, diagnosable way. A flax egg used in a recipe that needed leavening (egg whites beaten for lift) will produce a flat, dense result. Aquafaba used where binding was needed will produce a crumbly result. The question 'what is this ingredient doing?' leads directly to the correct substitution and also helps with novel restrictions: even if you've never cooked for a specific allergy before, functional thinking gives you a framework for reasoning about what to use instead."
+  answer: "We ask the friend and their parents what to look out for and what the emergency plan is. We choose a dish without milk, butter or cheese. The grown-up reads each label with me. The grown-up cooks this food first, with clean pots, boards and spoons."
+  explanation: "A good answer asks, reads and prevents cross-contact. Trying out how much is all right is never part of it. With signs of a reaction: shout for a grown-up, epinephrine at once if it is there, then 911."
 ```
 
 ## Explainer
 
-From your study of food allergies and dietary restrictions, you know what needs to be avoided and why. The next question — the one this topic addresses — is how to replace what you've removed without losing what made the dish work. The key mental shift is learning to think about ingredients in terms of their **functional roles** rather than their names. Every ingredient in a recipe is doing something structural, chemical, or textural. Before you can substitute successfully, you need to ask: what job was this ingredient doing?
+Five guests sit at one table. One is vegan, one has celiac disease, one keeps halal and two eat everything. Do you need five pots, or one?
 
-Take eggs as an example. A recipe that uses eggs might be relying on them for binding (proteins coagulate when heated, holding the structure together), leavening (beaten egg whites trap air), moisture, richness, or emulsification. A **flax egg** (ground flaxseed mixed with water, which forms a gel) replicates binding reasonably well but provides no lift. Aquafaba (the liquid from canned chickpeas) whips into foam and can replace egg whites for meringues. No single substitute replicates every function of an egg in every context — the right choice depends on which function matters most in that specific recipe. This is why "just use a flax egg" fails in some recipes: the substitution matched the wrong function.
+First ask each guest, “What do you not eat, and what must I look out for?” Nobody has to say why.
 
-Gluten is another instructive case. Wheat flour contains proteins (glutenin and gliadin) that, when hydrated and worked, form a stretchy, elastic network called **gluten**. This network gives bread its chew, holds the carbon dioxide bubbles that make it rise, and gives pasta its bite. Gluten-free flours (rice, almond, oat) simply don't have these proteins — you get a powder that bakes up crumbly and dense if you swap one-to-one. Successful gluten-free baking typically adds structural binders like **xanthan gum** or **psyllium husk** to partially mimic gluten's network, and often adjusts hydration since gluten-free flours absorb water differently. This is not a simple swap; it is a different chemistry.
+Each rule has its own logic. An allergy is about a certain food, also in traces. Celiac disease is about gluten, which is in wheat, barley and rye, also in traces. Vegan means nothing from animals, no honey either. Vegetarian means no meat, and some eat eggs and milk. Halal means no pork, no alcohol and meat from an animal slaughtered by the rules. Kosher allows certain animals only, slaughtered by the rules, with meat and milk kept apart. People of the same faith can keep the rules differently.
 
-Cross-contamination is the element that makes cooking for true allergies (as opposed to preferences) a safety issue rather than just a quality issue. An allergen protein can transfer from one food to another via shared surfaces, utensils, cooking oil, or even airborne particles in flour-heavy environments. For someone with celiac disease, a cutting board that was used for bread and then wiped down may still cause a reaction. For someone with a nut allergy, oil used to fry something containing nuts can trigger a response even if the nuts themselves are absent. Cooking safely for allergies means treating the preparation environment with the same care as the ingredient list: separate cutting boards, dedicated utensils, clean surfaces, and awareness of what you cooked in that pan or pot before.
+Here is one example from start to end. The plan is noodles with cream and ham. The vegan cannot have cream or ham. Celiac disease rules out wheat noodles. Halal rules out ham. What is left? Nothing.
+
+So do not mend the dish. Choose anew: rice with beans, tomatoes, onions and oil. Check it line by line. It has nothing from animals, no gluten and no alcohol. The spice mix is still open, so read the label.
+
+Cross-contact means that a bit of one food gets onto another, by knife, board, oil, water or toaster. Cooking does not remove an allergen. Soap and water does, and wiping and hand sanitizer do not. Make the food for this guest first.
+
+For a guest with an allergy, a grown-up cooks and reads each label. Nobody tests by tasting.
+
+If lips or throat swell, the voice gets hoarse or breathing gets hard after eating, tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself. The person lies down, or sits up if breathing is hard, and goes to the hospital even when it gets better.
+
+A good table is one at which nobody has to sit in front of an empty plate.

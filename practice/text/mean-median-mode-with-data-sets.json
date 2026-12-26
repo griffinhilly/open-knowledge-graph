@@ -1,0 +1,178 @@
+{
+  "title": "Mean, median and mode",
+  "intro": "You are learning three ways to describe a whole list with one number, and when each fits.",
+  "errors": {
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "thinks-the-median-follows": {
+      "means": "Only the place in the sorted list decides the median.",
+      "next": "Write the new list in order and find the middle again."
+    },
+    "lets-one-far-value-decide": {
+      "means": "A far value pulls the mean, but seldom the median.",
+      "next": "Cover that value and look at the rest."
+    },
+    "writes-zero-for-none": {
+      "means": "A mode of 0 would mean that 0 is the most frequent value.",
+      "next": "Write “no mode” when no value comes more often."
+    },
+    "forgets-that-words-cannot-be-added": {
+      "means": "Words cannot be added, so they have no mean.",
+      "next": "Ask which word comes most often."
+    },
+    "averages-the-averages": {
+      "means": "The groups differ in size, so the two means count unequally.",
+      "next": "Find both sums, add them, and share by all members."
+    },
+    "adds-instead-of-sharing": {
+      "means": "This is the sum, and the mean shares it out.",
+      "next": "Divide by how many values there are."
+    },
+    "changes-the-sum-only": {
+      "means": "A value that comes or goes also changes how many there are.",
+      "next": "Count the values again before you divide."
+    },
+    "thinks-the-median-stays": {
+      "means": "A new or removed value can move the middle place.",
+      "next": "Write the new list and find its middle."
+    },
+    "leaves-the-zeros-out": {
+      "means": "A zero adds nothing to the sum, but it is still a value.",
+      "next": "Count every value, zeros too."
+    },
+    "mixes-up-the-three": {
+      "means": "Mean, median and mode answer different questions.",
+      "next": "Say whether you share out, take the middle or count the most frequent."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than the facts make certain.",
+      "next": "Look for one list that breaks it."
+    },
+    "ignores-how-often": {
+      "means": "A value that comes several times counts each time.",
+      "next": "Write out the whole list before you average."
+    }
+  },
+  "tasks": {
+    "find-the-mean": {
+      "title": "Find the mean",
+      "about": "This checks that you can find the mean of a list."
+    },
+    "middle-or-most-frequent": {
+      "title": "Median and mode",
+      "about": "This checks that you can find the median and the mode."
+    },
+    "which-average-and-why": {
+      "title": "Which average, and why?",
+      "about": "This checks that you can choose an average and test claims."
+    },
+    "one-giant-word": {
+      "title": "One giant word",
+      "materials": "paper, a pencil, a text",
+      "setup": "Take {n} words in a row from {s}. Write down how many letters each one has.",
+      "say": "1. Sort the numbers. Find the mean, the median and the mode, if there is one.\nThe median is {h}.\n2. Now a giant moves in: add {a} letters to the longest word.\n3. Guess first: which of the three will change?\n4. Find all three again.\nCheck: the mean rose by {m}. Why exactly that much?\n5. Somebody says, “The average is the average.” Write two sentences to them. Which number would you give for a usual word, before and after?",
+      "watch": [
+        {
+          "see": "If you took the median from the unsorted row:",
+          "means": "The middle place counts only after sorting.",
+          "next": "Write the row again from small to large."
+        },
+        {
+          "see": "If you found no number that comes most often:",
+          "means": "When all numbers differ, there is no mode.",
+          "next": "Write “no mode”, not 0."
+        },
+        {
+          "see": "If the mean did not rise by {m}:",
+          "means": "One of the two sums has a slip.",
+          "next": "Share the {a} extra letters among the {n} words."
+        },
+        {
+          "see": "If the median stayed and the mean moved:",
+          "means": "The middle does not care how far the end is.",
+          "next": "Find a change that moves the median too."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "avg.i1": "What is the mean? Tap one. Then tap the check mark.",
+    "avg.i1.why": "The sum is 45, and 45 ÷ 5 = 9.",
+    "avg.i2": "What is the median? Tap one. Then tap the check mark.",
+    "avg.i2.why": "Sorted: 3, 4, 9, 12. Halfway between 4 and 9 is 6.5.",
+    "avg.i3": "What is the fourth number? Tap one. Then tap the check mark.",
+    "avg.i3.why": "All four add up to 40, and 40 − 29 = 11.",
+    "avg.i4": "What is the sum of the numbers? Tap one. Then tap the check mark.",
+    "avg.i4.why": "6 × 7 = 42. The mean shares the sum evenly.",
+    "avg.i5": "What changes? Tap one. Then tap the check mark.",
+    "avg.i5.why": "The sum grows, so the mean grows. The middle number is still 6.",
+    "avg.i6": "Which number shows best what is usual here? Tap one. Then tap the check mark.",
+    "avg.i6.why": "Four of five numbers lie near 10. No number lies near 20.",
+    "avg.i7": "What is the mode? Tap one. Then tap the check mark.",
+    "avg.i7.why": "3 and 7 each come twice, more often than 5.",
+    "avg.i8": "What is the mode? Tap one. Then tap the check mark.",
+    "avg.i8.why": "No number comes more often than the others. “0” would mean that zero is most frequent.",
+    "avg.i9": "Which of the three can you find? Tap one. Then tap the check mark.",
+    "avg.i9.why": "Colors can be counted. They cannot be added or put in order by size.",
+    "avg.i10": "What is the mean of all 40? Tap one. Then tap the check mark.",
+    "avg.i10.why": "40 + 240 = 280, and 280 ÷ 40 = 7. The larger group weighs more.",
+    "avg.i11": "What happens to the mean? Tap one. Then tap the check mark.",
+    "avg.i11.why": "The sum grows by 15, and 15 ÷ 5 = 3.",
+    "avg.i12": "What happens to the median? Tap one. Then tap the check mark.",
+    "avg.i12.why": "The order stays, and the middle number is doubled as well.",
+    "avg.i13": "What does the new number do to the mean? Tap one. Then tap the check mark.",
+    "avg.i13.why": "A number equal to the mean changes neither side of the balance.",
+    "avg.i14": "Which number came in? Tap one. Then tap the check mark.",
+    "avg.i14.why": "5 × 8 = 40, and 40 − 28 = 12.",
+    "avg.i15": "What is the mean number of goals? Tap one. Then tap the check mark.",
+    "avg.i15.why": "10 ÷ 5 = 2. A game without a goal is a game too.",
+    "avg.i16": "What is the 200,000? Tap one. Then tap the check mark.",
+    "avg.i16.why": "The number with half below and half above is the median.",
+    "avg.i17": "The answer is right. What is wrong all the same? Tap one. Then tap the check mark.",
+    "avg.i17.why": "It worked by luck. Sorted first, 1, 2, 5, 8, 9 has 5 in the middle too.",
+    "avg.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "avg.i18.why": "Halfway between them: (7 + 11) ÷ 2 = 9.",
+    "avg.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "avg.i19.why": "Both fours count: 4 + 4 + 10 = 18, and 18 ÷ 3 = 6.",
+    "avg.i20": "Which list shows that this is false? Tap one. Then tap the check mark.",
+    "avg.i20.why": "The mean of 1, 2, 6 is 3, and 3 is not in the list.",
+    "avg.i21": "Which list breaks this claim? Tap one. Then tap the check mark.",
+    "avg.i21.why": "(4 + 8) ÷ 2 = 6 is not in the list. In 1, 4, 4, 7 the median is 4.",
+    "avg.i22": "Which list proves this wrong? Tap one. Then tap the check mark.",
+    "avg.i22.why": "Its mean is 3, and only one of four numbers lies above it.",
+    "avg.i23": "What must be true? Tap one. Then tap the check mark.",
+    "avg.i23.why": "The middle one and the two after it are 20 or more. Some may equal 20.",
+    "avg.i24": "What may the data look like? Tap one. Then tap the check mark.",
+    "avg.i24.why": "Far values at the top pull the mean up and leave the median.",
+    "avg.i25": "What is the mean now? Tap one. Then tap the check mark.",
+    "avg.i25.why": "45 − 1 = 44 for four numbers: 44 ÷ 4 = 11.",
+    "avg.i26": "What does that tell you for sure? Tap one. Then tap the check mark.",
+    "avg.i26.why": "20 × 1.4 = 28. How they are spread stays open: one person could have many.",
+    "avg.i27": "What is the mean per game? Tap one. Then tap the check mark.",
+    "avg.i27.why": "1 + 1 + 1 + 2 + 4 = 9 goals in 5 games: 9 ÷ 5 = 1.8.",
+    "avg.i28": "What is the median here? Tap one. Then tap the check mark.",
+    "avg.i28.why": "Written out: 1, 1, 1, 2, 4. The middle one is 1.",
+    "avg.i29": "Which list has both? Tap one. Then tap the check mark.",
+    "avg.i29.why": "24 ÷ 4 = 6 and (4 + 6) ÷ 2 = 5. The other lists have only one of the two.",
+    "avg.i30": "What do the two lists share? Tap one. Then tap the check mark.",
+    "avg.i30.why": "Both have the mean 20 and the median 20. How far they spread is another question.",
+    "avg.i31": "Which number shows the usual time? Tap one. Then tap the check mark.",
+    "avg.i31.why": "Four of five runs took about 61 seconds. The shoe pulls the mean up.",
+    "avg.i32": "What is x? Tap one. Then tap the check mark.",
+    "avg.i32.why": "3 × 6 = 18, and 18 − 3 − 5 = 10."
+  }
+}

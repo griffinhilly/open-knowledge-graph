@@ -1,0 +1,1306 @@
+{
+ "topic": "texture-polyphonic",
+ "learner": "self",
+ "understand": {
+  "what": "polyphony: two or more tunes at once, each of which could be sung alone",
+  "imit": "imitation: the voices sing the same tune, one after the other, as in a round or canon",
+  "free": "or the voices have different tunes that fit together",
+  "not": "a tune with chords is not polyphony, nor many people on one tune",
+  "count": "it needs neither many people nor loudness; two are enough",
+  "move": "two lines can move in parallel, in similar, in contrary or in oblique motion; contrary motion makes them easy to tell apart",
+  "where": "the Aka in the southwest of the Central African Republic sing in four parts that everybody knows; in Georgia each region has its own way of singing in three parts; Bach wrote fugues",
+  "mix": "many pieces change between textures; pop songs, too, can lay two tunes over each other"
+ },
+ "can": {
+  "round": {
+   "claim": "transfer",
+   "does": "works out what each voice of a round sings"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells kinds of polyphony from other textures"
+  },
+  "move": {
+   "claim": "recognize",
+   "does": "names the motion between two voices"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "tests whether a line works as a round"
+  }
+ },
+ "errors": {
+  "sings-with-the-first": {
+   "looks": "lets the voice sing with the first one",
+   "suggests": "all sing the same tune",
+   "next": "when did this voice begin?"
+  },
+  "one-start-off": {
+   "looks": "is off by one start, or has the voices in the wrong order",
+   "suggests": "the starts lie close together",
+   "next": "make a table: voices in rows, measures in columns"
+  },
+  "tex-as-i": {
+   "looks": "takes it for one tune in turn",
+   "suggests": "one tune follows the other",
+   "next": "is it the same tune in all the voices?"
+  },
+  "tex-as-d": {
+   "looks": "takes it for different tunes",
+   "suggests": "several things sound at once",
+   "next": "could each part be sung alone as a tune?"
+  },
+  "tex-as-u": {
+   "looks": "takes it for a tune over a pattern or held note",
+   "suggests": "one layer seems to matter more",
+   "next": "does the lower layer go on repeating or lie still?"
+  },
+  "tex-as-n": {
+   "looks": "finds no polyphony here",
+   "suggests": "it sounds like one piece",
+   "next": "are there really no two layers that go their own ways?"
+  },
+  "move-as-p": {
+   "looks": "takes it for parallel motion",
+   "suggests": "both go the same way",
+   "next": "count the distance before and after"
+  },
+  "move-as-s": {
+   "looks": "takes it for similar motion",
+   "suggests": "both seem to go one way",
+   "next": "does the distance change? do both really move?"
+  },
+  "move-as-c": {
+   "looks": "takes it for contrary motion",
+   "suggests": "the two do different things",
+   "next": "does one go up while the other goes down?"
+  },
+  "move-as-o": {
+   "looks": "takes it for oblique motion",
+   "suggests": "one of them hardly moves",
+   "next": "does one voice stay on the very same note?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-voice-three",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "round",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 3 sing in measure 6?",
+      "a": "D",
+      "no": {
+       "B": "sings-with-the-first",
+       "A": "one-start-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 4 begin?",
+      "a": "4",
+      "no": {
+       "1": "sings-with-the-first",
+       "5": "one-start-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat do voices 1 to 3 sing together in measure 9, in this order?",
+      "a": "A G E",
+      "no": {
+       "A A A": "sings-with-the-first",
+       "E G A": "one-start-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat does voice 4 sing in measure 7?",
+      "a": "A",
+      "no": {
+       "G": "sings-with-the-first",
+       "C": "one-start-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nIn which measure does voice 3 begin?",
+      "a": "5",
+      "no": {
+       "1": "sings-with-the-first",
+       "7": "one-start-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 2 sing together in measure 3, in this order?",
+      "a": "C B",
+      "no": {
+       "C C": "sings-with-the-first",
+       "B C": "one-start-off"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 4 sing in measure 7?",
+      "a": "D",
+      "no": {
+       "G": "sings-with-the-first",
+       "E": "one-start-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nIn which measure does voice 4 begin?",
+      "a": "7",
+      "no": {
+       "1": "sings-with-the-first",
+       "9": "one-start-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 4 sing together in measure 6, in this order?",
+      "a": "B A D C",
+      "no": {
+       "B B B B": "sings-with-the-first",
+       "C D A B": "one-start-off"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 4 sing in measure 9?",
+      "a": "A",
+      "no": {
+       "D": "sings-with-the-first",
+       "B": "one-start-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 4 begin?",
+      "a": "4",
+      "no": {
+       "1": "sings-with-the-first",
+       "5": "one-start-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 4 sing together in measure 8, in this order?",
+      "a": "B A F E",
+      "no": {
+       "B B B B": "sings-with-the-first",
+       "E F A B": "one-start-off"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat does voice 3 sing in measure 8?",
+      "a": "D",
+      "no": {
+       "B": "sings-with-the-first",
+       "F": "one-start-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 3 begin?",
+      "a": "3",
+      "no": {
+       "1": "sings-with-the-first",
+       "4": "one-start-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 3 sing together in measure 3, in this order?",
+      "a": "C B A",
+      "no": {
+       "C C C": "sings-with-the-first",
+       "A B C": "one-start-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat does voice 3 sing in measure 8?",
+      "a": "D",
+      "no": {
+       "C": "sings-with-the-first",
+       "A": "one-start-off"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 3 begin?",
+      "a": "3",
+      "no": {
+       "1": "sings-with-the-first",
+       "4": "one-start-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat do voices 1 to 2 sing together in measure 8, in this order?",
+      "a": "B F",
+      "no": {
+       "B B": "sings-with-the-first",
+       "F B": "one-start-off"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 4 sing in measure 9?",
+      "a": "B",
+      "no": {
+       "A": "sings-with-the-first",
+       "C": "one-start-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nIn which measure does voice 2 begin?",
+      "a": "3",
+      "no": {
+       "1": "sings-with-the-first",
+       "5": "one-start-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 2 measures after the one before.\nWhat do voices 1 to 2 sing together in measure 6, in this order?",
+      "a": "F D",
+      "no": {
+       "F F": "sings-with-the-first",
+       "D F": "one-start-off"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 3 sing in measure 9?",
+      "a": "B",
+      "no": {
+       "D": "sings-with-the-first",
+       "C": "one-start-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 2 begin?",
+      "a": "2",
+      "no": {
+       "1": "sings-with-the-first",
+       "3": "one-start-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 4 sing together in measure 7, in this order?",
+      "a": "A F E D",
+      "no": {
+       "A A A A": "sings-with-the-first",
+       "D E F A": "one-start-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 3 sing in measure 3?",
+      "a": "A",
+      "no": {
+       "C": "sings-with-the-first",
+       "B": "one-start-off"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 3 begin?",
+      "a": "3",
+      "no": {
+       "1": "sings-with-the-first",
+       "4": "one-start-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A round has 8 lines, A B C D E F G H, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 2 sing together in measure 3, in this order?",
+      "a": "C B",
+      "no": {
+       "C C": "sings-with-the-first",
+       "B C": "one-start-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A round has 6 lines, A B C D E F, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat does voice 3 sing in measure 6?",
+      "a": "D",
+      "no": {
+       "F": "sings-with-the-first",
+       "E": "one-start-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A round has 5 lines, A B C D E, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nIn which measure does voice 2 begin?",
+      "a": "2",
+      "no": {
+       "1": "sings-with-the-first",
+       "3": "one-start-off"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A round has 4 lines, A B C D, one line per measure, and it goes round and round.\nEach voice begins 1 measure after the one before.\nWhat do voices 1 to 3 sing together in measure 4, in this order?",
+      "a": "D C B",
+      "no": {
+       "D D D": "sings-with-the-first",
+       "B C D": "one-start-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-are-they-doing",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tex",
+    "groups": {
+     "i": "One tune, taken up in turn",
+     "d": "Different tunes at once",
+     "u": "A tune over a pattern or a held note",
+     "n": "Not polyphony"
+    },
+    "items": [
+     {
+      "t": "The first group starts; when it reaches line 2, the second group starts from the beginning.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The flute plays a tune, and two beats later the clarinet begins the very same tune.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The left hand plays what the right hand played one measure before, all through the piece.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Three violins play the same line, each two measures behind the one before.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Voice 2 begins later and five notes lower, but its tune has the same shape.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "One theme enters in the alto, then in the soprano, then in the bass; the others go on.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Four friends sing “Night is on the lake,” one starting after the other, until all four sing at once.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "A singer sings with a recording of his own voice that lags one line behind.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "d": "tex-as-d",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The left-hand group sings a slow lullaby while the right-hand group sings a quick market call.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "At the end of the play, two songs from act one are sung at the same time.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Flute and cello each have a line; if you leave out one, the other still sounds complete.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Three men sing, each his own line, and every one of them changes it a little as he goes.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "In a small jazz band, trumpet, clarinet and trombone all make up tunes at once.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The soprano goes up while the bass sings another tune downward.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Every singer in the village knows all four parts; tonight each takes a different one.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "During the last chorus the backing singers sing the tune of the verse.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "i": "tex-as-i",
+       "u": "tex-as-u",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "A bagpipe holds one low note under its tune.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The bass repeats four notes, and above it a voice sings verse after verse.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The choir hums one long note; one person sings the story over it.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "A hand taps the same rhythm on the table while somebody whistles.",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "A loop runs on the computer, and a clarinet plays freely over it.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "One string of the fiddle sounds all the time while the tune is played on the next one.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "Two girls sing “ding dong, ding dong” through the whole piece, under the tune of the others.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "The organist holds down one pedal for a whole page, and the right hand plays the tune.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "n": "tex-as-n"
+      }
+     },
+     {
+      "t": "A hundred people sing the same tune in the stadium.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "One person sings, and a guitar strums the chords.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "A flute plays alone.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "Four voices sing the hymn word by word at the same time; you hear a tune with chords.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "Men and women sing one tune, an octave apart.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "The band plays loud chords between the lines of the singer.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "One group sings a line and stops; then the other group answers.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     },
+     {
+      "t": "Piano and violin play the tune together, note for note.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "i": "tex-as-i",
+       "d": "tex-as-d",
+       "u": "tex-as-u"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-two-lines-move",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "groups": {
+     "p": "Parallel",
+     "s": "Similar",
+     "c": "Contrary",
+     "o": "Oblique"
+    },
+    "items": [
+     {
+      "t": "Upper voice: G5 to C6. Lower voice: E5 to A5.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to F6. Lower voice: E5 to A5.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: B5 to E6. Lower voice: D5 to G5.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: G5 to B5. Lower voice: C5 to E5.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to G6. Lower voice: F5 to C6.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to G4. Lower voice: G4 to C4.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: B5 to E6. Lower voice: E5 to A5.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to E5. Lower voice: F4 to G4.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: A5 to E6. Lower voice: D5 to A5.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "s": "move-as-s",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: F5 to C5. Lower voice: B4 to G4.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: E5 to F5. Lower voice: A4 to C5.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to F5. Lower voice: D4 to E4.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: E5 to C5. Lower voice: A4 to E4.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C5 to D5. Lower voice: C4 to F4.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: A5 to C6. Lower voice: F5 to G5.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to E5. Lower voice: G4 to B4.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: E5 to G5. Lower voice: G4 to D5.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C5 to G4. Lower voice: F4 to E4.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to C5. Lower voice: F4 to A4.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: A5 to F5. Lower voice: A4 to D5.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: A5 to E5. Lower voice: A4 to C5.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to F6. Lower voice: F5 to D5.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to A5. Lower voice: D4 to C4.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: B5 to G5. Lower voice: E5 to F5.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: E5 to G5. Lower voice: G4 to D4.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: G5 to A5. Lower voice: B4 to A4.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to F6. Lower voice: E5 to C5.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "o": "move-as-o"
+      }
+     },
+     {
+      "t": "Upper voice: E5 to B5. Lower voice: C5 to C5.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: F5 to F5. Lower voice: A4 to D4.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: G5 to A5. Lower voice: B4 to B4.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: D5 to A4. Lower voice: F4 to F4.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: A5 to A5. Lower voice: D5 to F5.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to C6. Lower voice: C5 to E5.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: C6 to C6. Lower voice: A5 to B5.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: C5 to C5. Lower voice: E4 to C4.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Upper voice: B5 to B5. Lower voice: D5 to G4.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "p": "move-as-p",
+       "s": "move-as-s",
+       "c": "move-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "round-on-paper",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "C E G E",
+      "b": "E G C G",
+      "c": "C C G C",
+      "k": "beat 1: C E C; beat 2: C G E; beat 3: G C G; beat 4: C G E"
+     },
+     {
+      "a": "G B D B",
+      "b": "B D G D",
+      "c": "G G D G",
+      "k": "beat 1: G B G; beat 2: G D B; beat 3: D G D; beat 4: G D B"
+     },
+     {
+      "a": "F A C A",
+      "b": "A C F C",
+      "c": "F F C F",
+      "k": "beat 1: F A F; beat 2: F C A; beat 3: C F C; beat 4: F C A"
+     }
+    ]
+   },
+   "materials": "paper, pencil; two partners or none",
+   "setup": "a round in three lines, four beats each:\nline 1: {a}\nline 2: {b}\nline 3: {c}",
+   "ask": "make a table: three rows for the voices, five columns for measures 1 to 5 | voice 1 begins in measure 1, voice 2 in measure 2, voice 3 in measure 3; write the lines into the boxes | measure 3 is the first one in which all three sing: write the three notes for each beat, from voice 1 to voice 3 | compare: {k} | all notes belong to one chord; so every beat fits | now change one note in line 2 to a neighbor; which beats rub now? | sing it with two partners, or hum one line and tap when the next voice would start | check three marks: each voice sings the lines in the same order; the starts are one measure apart; you know which beat you changed",
+   "watch": [
+    {
+     "see": "all voices stand in the same column",
+     "means": "that is singing together",
+     "next": "move each row by one box"
+    },
+    {
+     "see": "your new note sounds rough",
+     "means": "it lies beside a chord note",
+     "next": "some like that; make it short"
+    },
+    {
+     "see": "in singing, everybody ends up on one line",
+     "means": "that happens to all beginners",
+     "next": "each hums very softly; the counting goes on"
+    },
+    {
+     "see": "you are alone",
+     "means": "the table does the work",
+     "next": "a phone can play one line back softly"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "one tune, or a tune with chords": "texture-monophonic-and-homophonic",
+  "singing a second part": "singing-in-harmony",
+  "pattern that repeats": "ostinato-introduction"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polyphony",
+  "https://en.wikipedia.org/wiki/Contrapuntal_motion",
+  "https://ich.unesco.org/en/RL/polyphonic-singing-of-the-aka-pygmies-of-central-africa-00082",
+  "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
+  "rounds and lines in the games are ours, worked out by script"
+ ],
+ "lines": {
+  "round.i1": "Work it out measure by measure.",
+  "round.i1.why": "Voice 3 begins in measure 3, so measure 6 is its measure 4: D.",
+  "round.i2": "Work it out measure by measure.",
+  "round.i2.why": "Voice 1 begins in measure 1; 3 × 1 = 3 later is measure 4.",
+  "round.i3": "Work it out measure by measure.",
+  "round.i3.why": "Each voice is 2 lines behind the one before: A G E.",
+  "round.i4": "Work it out measure by measure.",
+  "round.i4.why": "Voice 4 begins in measure 7, so measure 7 is its measure 1: A.",
+  "round.i5": "Work it out measure by measure.",
+  "round.i5.why": "Voice 1 begins in measure 1; 2 × 2 = 4 later is measure 5.",
+  "round.i6": "Work it out measure by measure.",
+  "round.i6.why": "Each voice is 1 line behind the one before: C B.",
+  "round.i7": "Work it out measure by measure.",
+  "round.i7.why": "Voice 4 begins in measure 4, so measure 7 is its measure 4: D.",
+  "round.i8": "Work it out measure by measure.",
+  "round.i8.why": "Voice 1 begins in measure 1; 3 × 2 = 6 later is measure 7.",
+  "round.i9": "Work it out measure by measure.",
+  "round.i9.why": "Each voice is 1 line behind the one before: B A D C.",
+  "round.i10": "Work it out measure by measure.",
+  "round.i10.why": "Voice 4 begins in measure 4, so measure 9 is its measure 6: A.",
+  "round.i11": "Work it out measure by measure.",
+  "round.i11.why": "Voice 1 begins in measure 1; 3 × 1 = 3 later is measure 4.",
+  "round.i12": "Work it out measure by measure.",
+  "round.i12.why": "Each voice is 1 line behind the one before: B A F E.",
+  "round.i13": "Work it out measure by measure.",
+  "round.i13.why": "Voice 3 begins in measure 5, so measure 8 is its measure 4: D.",
+  "round.i14": "Work it out measure by measure.",
+  "round.i14.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i15": "Work it out measure by measure.",
+  "round.i15.why": "Each voice is 1 line behind the one before: C B A.",
+  "round.i16": "Work it out measure by measure.",
+  "round.i16.why": "Voice 3 begins in measure 5, so measure 8 is its measure 4: D.",
+  "round.i17": "Work it out measure by measure.",
+  "round.i17.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i18": "Work it out measure by measure.",
+  "round.i18.why": "Each voice is 2 lines behind the one before: B F.",
+  "round.i19": "Work it out measure by measure.",
+  "round.i19.why": "Voice 4 begins in measure 4, so measure 9 is its measure 6: B.",
+  "round.i20": "Work it out measure by measure.",
+  "round.i20.why": "Voice 1 begins in measure 1; 1 × 2 = 2 later is measure 3.",
+  "round.i21": "Work it out measure by measure.",
+  "round.i21.why": "Each voice is 2 lines behind the one before: F D.",
+  "round.i22": "Work it out measure by measure.",
+  "round.i22.why": "Voice 3 begins in measure 3, so measure 9 is its measure 7: B.",
+  "round.i23": "Work it out measure by measure.",
+  "round.i23.why": "Voice 1 begins in measure 1; 1 × 1 = 1 later is measure 2.",
+  "round.i24": "Work it out measure by measure.",
+  "round.i24.why": "Each voice is 1 line behind the one before: A F E D.",
+  "round.i25": "Work it out measure by measure.",
+  "round.i25.why": "Voice 3 begins in measure 3, so measure 3 is its measure 1: A.",
+  "round.i26": "Work it out measure by measure.",
+  "round.i26.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i27": "Work it out measure by measure.",
+  "round.i27.why": "Each voice is 1 line behind the one before: C B.",
+  "round.i28": "Work it out measure by measure.",
+  "round.i28.why": "Voice 3 begins in measure 3, so measure 6 is its measure 4: D.",
+  "round.i29": "Work it out measure by measure.",
+  "round.i29.why": "Voice 1 begins in measure 1; 1 × 1 = 1 later is measure 2.",
+  "round.i30": "Work it out measure by measure.",
+  "round.i30.why": "Each voice is 1 line behind the one before: D C B.",
+  "tex": "What are the voices doing?",
+  "tex.i": "the same tune with different starts",
+  "tex.d": "each voice has a tune of its own",
+  "tex.u": "one tune, and beneath it something that stays",
+  "tex.n": "one tune, alone or with chords",
+  "tex.i1": "A round.",
+  "tex.i2": "A canon for two.",
+  "tex.i3": "One hand follows the other.",
+  "tex.i4": "That is how the violins in Pachelbel’s Canon go.",
+  "tex.i5": "A canon can begin on another note.",
+  "tex.i6": "So a fugue begins.",
+  "tex.i7": "One tune with four starts.",
+  "tex.i8": "A round with only one person.",
+  "tex.d1": "Two tunes with two rhythms.",
+  "tex.d2": "Each of them was a song before.",
+  "tex.d3": "Both can stand alone.",
+  "tex.d4": "Three free lines, as in the west of Georgia.",
+  "tex.d5": "Three inventions side by side.",
+  "tex.d6": "Two directions, two tunes.",
+  "tex.d7": "The four parts sound together, as with the Aka.",
+  "tex.d8": "Verse and chorus lie on top of each other.",
+  "tex.u1": "The drone lies still.",
+  "tex.u2": "Tune over ostinato.",
+  "tex.u3": "A held note, as with the iso in Albania.",
+  "tex.u4": "A rhythm that repeats, and a tune.",
+  "tex.u5": "The loop stays, the clarinet moves.",
+  "tex.u6": "The open string is a drone.",
+  "tex.u7": "The two bells repeat.",
+  "tex.u8": "A long pedal note under the tune.",
+  "tex.n1": "Many people, one line.",
+  "tex.n2": "A tune with chords.",
+  "tex.n3": "There is only one line.",
+  "tex.n4": "All move together in blocks.",
+  "tex.n5": "It counts as one tune.",
+  "tex.n6": "Tune and chords in turn.",
+  "tex.n7": "They take turns; nothing sounds at once.",
+  "tex.n8": "Two instruments on one line.",
+  "move": "How do the two voices move? (The higher the number, the higher the octave. C5 lies just above B4.)",
+  "move.p": "same direction, same distance in half steps",
+  "move.s": "same direction, another distance",
+  "move.c": "one up, one down",
+  "move.o": "one stays, one moves",
+  "move.p1": "Both go up by 5 half steps, and the distance stays 3.",
+  "move.p2": "Both go up by 5 half steps, and the distance stays 8.",
+  "move.p3": "Both go up by 5 half steps, and the distance stays 9.",
+  "move.p4": "Both go up by 4 half steps, and the distance stays 7.",
+  "move.p5": "Both go up by 7 half steps, and the distance stays 7.",
+  "move.p6": "Both go down by 7 half steps, and the distance stays 7.",
+  "move.p7": "Both go up by 5 half steps, and the distance stays 7.",
+  "move.p8": "Both go up by 2 half steps, and the distance stays 9.",
+  "move.p9": "Both go up by 7 half steps, and the distance stays 7.",
+  "move.s1": "Both go down, but the distance changes from 6 to 5 half steps.",
+  "move.s2": "Both go up, but the distance changes from 7 to 5 half steps.",
+  "move.s3": "Both go up, but the distance changes from 12 to 13 half steps.",
+  "move.s4": "Both go down, but the distance changes from 7 to 8 half steps.",
+  "move.s5": "Both go up, but the distance changes from 12 to 9 half steps.",
+  "move.s6": "Both go up, but the distance changes from 4 to 5 half steps.",
+  "move.s7": "Both go up, but the distance changes from 7 to 5 half steps.",
+  "move.s8": "Both go up, but the distance changes from 9 to 5 half steps.",
+  "move.s9": "Both go down, but the distance changes from 7 to 3 half steps.",
+  "move.c1": "One goes down, the other one goes up.",
+  "move.c2": "One goes down, the other one goes up.",
+  "move.c3": "One goes down, the other one goes up.",
+  "move.c4": "One goes up, the other one goes down.",
+  "move.c5": "One goes up, the other one goes down.",
+  "move.c6": "One goes down, the other one goes up.",
+  "move.c7": "One goes up, the other one goes down.",
+  "move.c8": "One goes up, the other one goes down.",
+  "move.c9": "One goes up, the other one goes down.",
+  "move.o1": "One stays, and the other one goes up.",
+  "move.o2": "One stays, and the other one goes down.",
+  "move.o3": "One stays, and the other one goes up.",
+  "move.o4": "One stays, and the other one goes down.",
+  "move.o5": "One stays, and the other one goes up.",
+  "move.o6": "One stays, and the other one goes up.",
+  "move.o7": "One stays, and the other one goes up.",
+  "move.o8": "One stays, and the other one goes down.",
+  "move.o9": "One stays, and the other one goes down."
+ }
+}

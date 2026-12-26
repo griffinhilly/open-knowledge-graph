@@ -1,0 +1,183 @@
+{
+ "title": "If and only if",
+ "intro": "You are learning what “if and only if” says: two claims, one in each direction. That helps you test rules and write proofs.",
+ "errors": {
+  "one-way-for-both": {
+   "means": "You may have checked one direction and stopped there.",
+   "next": "Look for a case that has the second feature and lacks the first."
+  },
+  "wrong-direction": {
+   "means": "“If P, then Q” and “if Q, then P” sound alike, and it is easy to swap them.",
+   "next": "Take one real example of P. Does it have Q?"
+  },
+  "misses-a-direction": {
+   "means": "A strange case may have come to mind that does not really break the direction.",
+   "next": "Check the case: does it have the one feature and lack the other?"
+  },
+  "taken-for-kept-true": {
+   "means": "The sentence was kept, so you may have pictured two things that happen.",
+   "next": "Look at each part by itself. Did it happen?"
+  },
+  "taken-for-kept-false": {
+   "means": "One “not” in the story may have caught your eye.",
+   "next": "Look at each part by itself."
+  },
+  "taken-for-broken": {
+   "means": "Nothing happened, and that can look like a failure.",
+   "next": "Two false parts still go together."
+  }
+ },
+ "tasks": {
+  "which-directions-hold": {
+   "title": "Which way does it go?",
+   "about": "This checks that you can test both directions of a sentence."
+  },
+  "together-or-not": {
+   "title": "Kept or broken?",
+   "about": "This checks that you can read an “if and only if” sentence in one case."
+  },
+  "prove-both-ways": {
+   "title": "Prove both ways",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Prove this for whole numbers:\n“{c}”",
+   "say": "1. Write both directions as two “if ..., then ...” sentences.\n2. Begin with the one that looks easier. Compare:\n{a}\n3. Now prove the other one, with a start of its own. Compare:\n{b}\n4. Last line: both directions hold, so “if and only if” is true.\n5. Test two numbers: one where both parts are true, one where both are false.",
+   "watch": [
+    {
+     "see": "If you stop after one direction:",
+     "means": "You have proved only half.",
+     "next": "Write “from left to right” and “from right to left” as headings first."
+    },
+    {
+     "see": "If the second direction does not get going:",
+     "means": "It is often easier turned around.",
+     "next": "Start from “not” the end, and show “not” the beginning."
+    },
+    {
+     "see": "If you read the same lines backward:",
+     "means": "That works only if each step can be taken back.",
+     "next": "Ask at each line whether the line above follows from it too."
+    },
+    {
+     "see": "If your two test numbers fit:",
+     "means": "That is good, but it proves nothing.",
+     "next": "Trust the lines with letters for the proof."
+    }
+   ]
+  },
+  "if-or-iff": {
+   "title": "Just “if”?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Here are some words with an “if”:\n{s}",
+   "say": "1. Write the two directions as two sentences.\n2. Which one is said for certain? Which one do listeners add? Compare:\n{x}\n3. Write it so that nobody can misunderstand. Compare:\n{y}\n4. Is it a definition, a promise or a rule? In which does “if” usually mean both directions?\n5. Find another “if” on a sign or in a game rule. Do the same.",
+   "watch": [
+    {
+     "see": "If you think that “if” always means both directions:",
+     "means": "In mathematics definitions it does, but not everywhere.",
+     "next": "In daily talk, ask what happens if the first part is not so."
+    },
+    {
+     "see": "If you think that “if” never means both directions:",
+     "means": "Logic reads it one way, but people often mean more.",
+     "next": "Ask the speaker what they want in the other case."
+    },
+    {
+     "see": "If your sentence is exact but stiff:",
+     "means": "“If and only if” is rare in daily talk.",
+     "next": "Try “only then,” “in that case only” or a second sentence."
+    },
+    {
+     "see": "If your new definition lets in something that does not belong:",
+     "means": "A definition must be tested with odd cases.",
+     "next": "Try very long, very thin, tilted, 0 and 1."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.r1": "What ends in 0 is so many tens, and the other way round.",
+  "g1.r2": "9 is divisible by 3 and not by 6.",
+  "g1.r3": "10 is divisible by 5 and does not end in 5.",
+  "g1.r4": "4 is only the first, 9 only the second.",
+  "g1.r5": "One step from an odd number is always an even one, and back again.",
+  "g1.r6": "2 is prime and not odd. 9 is odd and not prime.",
+  "g1.r7": "6 is even and not divisible by 4.",
+  "g1.r8": "15 is larger than 10 and not larger than 20.",
+  "g1.r9": "9 is too short and 100 too long. All numbers in between have two digits.",
+  "g1.r10": "11 ends in 1 and is no square.",
+  "g1.r11": "Even times even is even, and odd times odd is odd.",
+  "g1.r12": "That is just what the word prime means. 1 has only one divisor.",
+  "g1.r13": "4 is divisible by 2 and not by 6.",
+  "g1.r14": "2 and 3 share no factor, so together they give 6 = 2 × 3.",
+  "g1.r15": "12 is divisible by 4 and by 6 and not by 24.",
+  "g1.r16": "Doubling keeps the order, and so does halving.",
+  "g1.r17": "Every triangle is like that, and every such figure is a triangle.",
+  "g1.r18": "A long rectangle has the second and not the first.",
+  "g1.r19": "A leaning rhombus has four equal sides and is no square.",
+  "g1.r20": "A long rectangle has only the first, a leaning rhombus only the second.",
+  "g1.r21": "The one never comes without the other. In other figures that is different.",
+  "g1.r22": "The days always come in the same order.",
+  "g1.r23": "A day in January is winter there too.",
+  "g1.r24": "A bee has wings and is no swan.",
+  "g1.r25": "A bat flies and is no bird. A penguin is a bird and cannot fly.",
+  "g1.r26": "Chile is in South America, and its capital is Santiago.",
+  "g1.r27": "June has 30 days and is not May.",
+  "g1.r28": "Both sentences compare the same two heights.",
+  "g1.r29": "“Bread” has five letters and not seven.",
+  "g1.r30": "“Apple” is only the first, “bread” neither, “bear” only the second.",
+  "g1.r31": "With two positions, not down means up.",
+  "g1.r32": "A box with one red ball fits only the second.",
+  "g1.r33": "A small bag of stones and a large bag of feathers break the two directions.",
+  "g1.r34": "3 + 5 = 8, and both are odd.",
+  "g1.r35": "Even plus even and odd plus odd are even.",
+  "g1.r36": "With two numbers other than 0 the product is never 0, and one 0 is enough.",
+  "g1.r37": "0 × 5 = 0, and 5 is not 0.",
+  "g1.r38": "5 and 5 have only the sum, 3 and 8 only the product.",
+  "g1.r39": "In a leap year people are born in July too.",
+  "g1.r40": "Many live in Ghana or in Egypt.",
+  "g1": "Which of the two directions always hold? Tap one. Then tap the check mark.",
+  "g1.b": "P if and only if Q: both directions hold",
+  "g1.r": "only “if P, then Q” holds",
+  "g1.l": "only “if Q, then P” holds",
+  "g1.n": "neither direction holds",
+  "g2.r1": "Both parts are true, so the two go together.",
+  "g2.r2": "No flag and no swimming: both parts are false, and the two still go together.",
+  "g2.r3": "Swimming is allowed without the flag.",
+  "g2.r4": "Omar is there and Lea is not.",
+  "g2.r5": "Neither has come. So they went together here too.",
+  "g2.r6": "Both have come.",
+  "g2.r7": "9 is not prime, and it has three divisors: 1, 3 and 9.",
+  "g2.r8": "7 is prime, and its divisors are 1 and 7.",
+  "g2.r9": "1 is not prime, and it has one divisor only.",
+  "g2.r10": "2 is prime and not odd.",
+  "g2.r11": "15 is odd and not prime.",
+  "g2.r12": "8 is not prime and not odd. This case breaks nothing; others do.",
+  "g2.r13": "11 is prime and odd. One such case does not yet make the sentence true for all.",
+  "g2.r14": "She can do it and has no badge: one half of the promise was not kept.",
+  "g2.r15": "He has the badge and cannot do all six.",
+  "g2.r16": "Not all six, and no badge. That is what was agreed.",
+  "g2.r17": "All six, and the badge.",
+  "g2.r18": "No light, no heat.",
+  "g2.r19": "Only one part is true. Perhaps something is out of order.",
+  "g2.r20": "The oven is heating without the light.",
+  "g2.r21": "It is a square, and it has both features.",
+  "g2.r22": "It is no square, and its sides are not all equal.",
+  "g2.r23": "It has four right angles and is no square.",
+  "g2.r24": "Calm lake, and we take the boat.",
+  "g2.r25": "The lake is calm, and the boat stays on land.",
+  "g2.r26": "Not calm, and no boat.",
+  "g2.r27": "Sunday the 3rd is the first Sunday, and the entry is free.",
+  "g2.r28": "It is free, though this is the second Sunday.",
+  "g2.r29": "Not the first Sunday, and not free.",
+  "g2.r30": "The 7th can only be the first Sunday, and yet people pay.",
+  "g2.r31": "A stranger, and barking.",
+  "g2.r32": "Barking without a stranger.",
+  "g2.r33": "No stranger and no barking.",
+  "g2.r34": "6 is even, and so is 36.",
+  "g2.r35": "5 is odd, and so is 25.",
+  "g2.r36": "She loses, and she pays.",
+  "g2": "The sentence says “if and only if.” What about it in this case? Tap one. Then tap the check mark.",
+  "g2.t": "it holds: both parts are true",
+  "g2.f": "it holds: both parts are false",
+  "g2.x": "it is broken: only one part is true"
+ }
+}

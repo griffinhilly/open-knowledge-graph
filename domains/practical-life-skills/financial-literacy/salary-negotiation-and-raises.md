@@ -68,7 +68,7 @@ If you are stuck, ask: “What does the other side get for the money?”
     - "I now train the new people."
     - "You would not want to lose me."
   answer: 2
-  explanation: "It comes from the work and can be checked. Rent and waiting say nothing about the work, and the last one is pressure."
+  explanation: "It comes from the work and can be checked. Rent and waiting say nothing about the work. “You would not want to lose me” is pressure."
 
 - question: "Whoever asks politely about pay usually loses the job for it."
   type: true-false

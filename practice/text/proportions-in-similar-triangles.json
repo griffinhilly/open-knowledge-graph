@@ -1,0 +1,166 @@
+{
+ "title": "Proportions in similar triangles",
+ "intro": "You are learning to find missing lengths in triangles of the same shape.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or flipped drawing keeps its facts.",
+   "next": "Match the corners by equal angles, not by place."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "multiplies-the-factors": {
+   "means": "One and the same factor serves every side, so factors are not multiplied.",
+   "next": "Name the number that multiplies each side."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "These two parts do not belong together.",
+   "next": "Write both triangles with the corners in matching order."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "scales-the-angles": {
+   "means": "Only lengths grow or shrink. The angles stay.",
+   "next": "Add up the three angles of any triangle."
+  },
+  "squares-a-length": {
+   "means": "Only areas grow by the factor squared.",
+   "next": "Ask whether the way around is a length or an area."
+  },
+  "takes-a-part-for-the-whole": {
+   "means": "The small triangle has the side AD, and the large one the whole side AB.",
+   "next": "Say which triangle each side belongs to."
+  },
+  "takes-similar-for-congruent": {
+   "means": "The same shape can come in many sizes.",
+   "next": "Ask whether any length is known."
+  },
+  "thinks-it-halves-the-side": {
+   "means": "A line that halves an angle cuts the side in the ratio of the other two sides.",
+   "next": "Ask which of the two sides is longer."
+  }
+ },
+ "tasks": {
+  "the-matching-side": {
+   "title": "The matching side",
+   "about": "This checks that you can find a missing side in similar triangles."
+  },
+  "solve-the-proportion": {
+   "title": "Solve the proportion",
+   "about": "This checks that you can solve a proportion."
+  },
+  "part-or-whole": {
+   "title": "Part or whole?",
+   "about": "This checks that you can set up the right proportion and find slips."
+  },
+  "equal-parts-with-lines": {
+   "title": "Equal parts with lines",
+   "materials": "lined paper with equal spaces, a strip of plain paper, a ruler, a pencil",
+   "setup": "Cut {w}. You will mark {p} equal parts on it, without dividing or measuring.",
+   "say": "1. Lay one end of the strip on a line. Turn it until the other end lies {p} spaces further.\n2. Mark where each line crosses it.\n3. Measure the parts. Divide the length by {p} and compare.\n4. Sketch the triangles between the first line, the strip and a line at right angles. Why are they similar?\n5. Now span twice as many spaces. What happens?\n6. Finish the rule: “Parallel lines cut …”",
+   "watch": [
+    {
+     "see": "If the parts are not equal:",
+     "means": "An end missed its line, or the strip slipped.",
+     "next": "Hold the strip at both ends and mark again."
+    },
+    {
+     "see": "If the strip does not reach:",
+     "means": "It is too short for that many spaces.",
+     "next": "Use paper with narrower lines, or a longer strip."
+    },
+    {
+     "see": "If you counted the lines and not the spaces:",
+     "means": "Equal parts need one line more than there are parts.",
+     "next": "Count the spaces."
+    },
+    {
+     "see": "When your reason names equal angles at parallel lines and a shared angle:",
+     "means": "That is AA, so the ratios are equal.",
+     "next": "Ask whether the spaces between the lines must be equal."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "prop.i1": "How long is QR? Tap one. Then tap the check mark.",
+  "prop.i1.why": "9/6 = 1.5, and 8 · 1.5 = 12.",
+  "prop.i2": "Which side matches CA? Tap one. Then tap the check mark.",
+  "prop.i2.why": "C is the third letter, A the first. So take the third and the first: R and P.",
+  "prop.i3": "Which is true? Tap one. Then tap the check mark.",
+  "prop.i3.why": "Each fraction has a side of ABC on top and its partner below.",
+  "prop.i4": "How long is EC? Tap one. Then tap the check mark.",
+  "prop.i4.why": "4/6 = 5/EC, so EC = 5 · 6/4 = 7.5.",
+  "prop.i5": "How long is BC? Tap one. Then tap the check mark.",
+  "prop.i5.why": "AB = 4 + 6 = 10, and 10/4 = 2.5. So 5 · 2.5 = 12.5.",
+  "prop.i6": "How long is DE? Tap one. Then tap the check mark.",
+  "prop.i6.why": "3/9 = 1/3, and 12/3 = 4.",
+  "prop.i7": "How long is EC? Tap one. Then tap the check mark.",
+  "prop.i7.why": "AE = 15/3 = 5, and EC = 15 − 5 = 10.",
+  "prop.i8": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "prop.i8.why": "Equal ratios on both sides make the line parallel. That is the converse, and it is true as well.",
+  "prop.i9": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "prop.i9.why": "A parallel line would cut both sides in the same ratio.",
+  "prop.i10": "How long is DC? Tap one. Then tap the check mark.",
+  "prop.i10.why": "BD/DC = AB/AC = 6/9, so DC = 4 · 9/6 = 6.",
+  "prop.i11": "How long is BD? Tap one. Then tap the check mark.",
+  "prop.i11.why": "The ratio is 8 : 12 = 2 : 3, so 5 parts. 10/5 = 2, and 2 · 2 = 4.",
+  "prop.i12": "When does it meet BC in its middle? Tap one. Then tap the check mark.",
+  "prop.i12.why": "BD/DC = AB/AC. This is 1 only when both sides are equal.",
+  "prop.i13": "How tall is the tree? Tap one. Then tap the check mark.",
+  "prop.i13.why": "12/1.5 = 8 times as long a shadow, so 8 times as tall.",
+  "prop.i14": "How long is the shadow of the wall at that moment? Tap one. Then tap the check mark.",
+  "prop.i14.why": "3/2 = 1.5, and 3 · 1.5 = 4.5.",
+  "prop.i15": "Why may you not compare them? Tap one. Then tap the check mark.",
+  "prop.i15.why": "The angle of the light must be the same in both triangles.",
+  "prop.i16": "What is true of their angles? Tap one. Then tap the check mark.",
+  "prop.i16.why": "Only lengths are multiplied.",
+  "prop.i17": "How far is it around the large one? Tap one. Then tap the check mark.",
+  "prop.i17.why": "Each side is 3 times as long, so the way around is too.",
+  "prop.i18": "What is x? Tap one. Then tap the check mark.",
+  "prop.i18.why": "9/6 = 12/8 = 1.5, and 12 · 1.5 = 18.",
+  "prop.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i19.why": "For BC you need the whole side: 2/8 = 3/BC, so BC = 12.",
+  "prop.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i20.why": "AC matches DF, not EF. So DF is 15.",
+  "prop.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i21.why": "6 · 10 = 60 and 60/4 = 15. Check: 4/6 = 10/15.",
+  "prop.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i22.why": "Every shadow is twice as long as the thing: 14/2 = 7 m.",
+  "prop.i23": "What do they do to the strip? Tap one. Then tap the check mark.",
+  "prop.i23.why": "Parallel lines cut two lines in the same ratio, here 1 : 1.",
+  "prop.i24": "What helps? Tap one. Then tap the check mark.",
+  "prop.i24.why": "Lay it slanted so that it just reaches over 3 spaces.",
+  "prop.i25": "What is AC/DF? Tap one. Then tap the check mark.",
+  "prop.i25.why": "One number multiplies all sides of a triangle.",
+  "prop.i26": "What is true of DE? Tap one. Then tap the check mark.",
+  "prop.i26.why": "AB is twice AD, so BC is twice DE.",
+  "prop.i27": "Do these sides match? Tap one. Then tap the check mark.",
+  "prop.i27.why": "One triangle may be turned or flipped.",
+  "prop.i28": "How tall is it then? Tap one. Then tap the check mark.",
+  "prop.i28.why": "25/10 = 2.5, and 15 · 2.5 = 37.5.",
+  "prop.i29": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "prop.i29.why": "3/9 = 4/12 = 1/3.",
+  "prop.i30": "What is AD/DB? Tap one. Then tap the check mark.",
+  "prop.i30.why": "Of 5 parts AD has 2, so DB has 3.",
+  "prop.i31": "How high is it after 3 m? Tap one. Then tap the check mark.",
+  "prop.i31.why": "3/12 = 1/4, so a quarter of the height.",
+  "prop.i32": "How long is the second pole? Tap one. Then tap the check mark.",
+  "prop.i32.why": "0.75/1.5 = 1/2, so half as tall."
+ }
+}

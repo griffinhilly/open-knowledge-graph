@@ -1,0 +1,181 @@
+{
+ "title": "Imagery in stories",
+ "intro": "You are learning imagery: words that let you see, hear, smell, taste or feel something in your mind.",
+ "errors": {
+  "img-as-s": {
+   "means": "You chose “really there” where it does not fit. You can picture the thing, so it may seem to be in the scene.",
+   "next": "Ask: is this thing truly in the scene, or does it only stand for another?"
+  },
+  "img-as-c": {
+   "means": "You chose “it compares” where it does not fit. A striking line can sound like a comparison.",
+   "next": "Name the two things that are compared. If there is only one, it is no comparison."
+  },
+  "img-as-n": {
+   "means": "You chose “states or judges” where it does not fit. Plain, short words can still make a picture.",
+   "next": "Close your eyes. Is there something to see, hear or feel?"
+  },
+  "more-word": {
+   "means": "You may have taken the picture word for word.",
+   "next": "Ask why the writer chose this picture and not another."
+  },
+  "more-free": {
+   "means": "You may have read something into the line that no word supports.",
+   "next": "Point to the word that says so. If there is none, let the idea go."
+  }
+ },
+ "tasks": {
+  "picture-comparison-or-statement": {
+   "title": "Picture or comparison?",
+   "about": "This checks that you can tell an exact picture, a comparison and a plain statement apart."
+  },
+  "what-more-does-it-say": {
+   "title": "What more does it say?",
+   "about": "This checks that you can say what an image tells beyond what it shows."
+  },
+  "three-pictures-for-one-line": {
+   "title": "Three pictures, one line",
+   "materials": "paper and pencil",
+   "setup": "The plain sentence:\n“{s}”",
+   "say": "Write a picture of something that is really there. Do not use the sentence’s own feeling or quality word. Things that may help: {b}.\nWrite a comparison: “… like …” or “… is a …”\nWrite a line for the ear or the skin, not the eye.\nRead all three. What does each one say beyond the plain sentence?\nKeep the best one and put it into a scene of three sentences.",
+   "watch": [
+    {
+     "see": "If your comparison is one that everybody uses, such as “as cold as ice”:",
+     "means": "It has been used so often that nobody sees it any more.",
+     "next": "Ask what is cold in this very place."
+    },
+    {
+     "see": "If your picture explains itself afterward, as in “which showed how sad he was”:",
+     "means": "The picture had already said it.",
+     "next": "Cross out the explanation."
+    },
+    {
+     "see": "If your plainest line is the strongest:",
+     "means": "That happens often.",
+     "next": "Write why the others are weaker."
+    }
+   ]
+  },
+  "pictures-that-bump": {
+   "title": "Pictures that bump",
+   "materials": "paper and pencil",
+   "setup": "A line whose pictures bump into each other:\n“{x}”\nA second one:\n“{y}”",
+   "say": "Draw the first line exactly as it is written. What goes wrong?\nThen compare: {k}.\nChoose one picture and keep to it for two sentences. An idea: {g}.\nNow look at the second line. Which part falls out of the picture?\nThen compare: {h}.\nWrite the line anew.\nIs a mixed picture always a mistake? Think of a clown, or a very excited speaker.",
+   "watch": [
+    {
+     "see": "If you like the wild version:",
+     "means": "It can be right for a comic figure.",
+     "next": "Write who would talk like that."
+    },
+    {
+     "see": "If you mended it by leaving out all the pictures:",
+     "means": "That is safe and pale.",
+     "next": "Put one picture back."
+    },
+    {
+     "see": "If you kept to one picture and it began to tell a story:",
+     "means": "This is called an extended metaphor, a comparison that goes on.",
+     "next": "See how far it carries before it turns silly."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "img": "What does this line do? Tap one. Then tap the check mark.",
+  "img.w1": "The mitten is truly there, and nothing is compared.",
+  "img.w2": "A plain act that one sees and hears.",
+  "img.w3": "It is real flour in real light.",
+  "img.w4": "One hears it, and it is just what happens.",
+  "img.w5": "An exact detail, and no second thing beside it.",
+  "img.w6": "Bucket and frog are both there.",
+  "img.w7": "Nothing is likened to anything. One simply sees him.",
+  "img.w8": "You can feel it on your teeth. The apple stands only for itself.",
+  "img.w9": "The ship is a real scratch in real wood.",
+  "img.w10": "He names what one sees on the hands.",
+  "img.w11": "The color of real grass.",
+  "img.w12": "A rumor has no legs. It is spoken of as if it could run.",
+  "img.w13": "A voice is not a drawer. The comparison comes without “like.”",
+  "img.w14": "A bus is treated as if it were a sick person.",
+  "img.w15": "“Like” sets the lights beside the beads.",
+  "img.w16": "Two things that are both weak are set side by side.",
+  "img.w17": "Fear behaves as if it were a person.",
+  "img.w18": "A question cannot hang. It is spoken of like a lamp or a cloud.",
+  "img.w19": "They finish each other’s sentences, so the picture calls them one.",
+  "img.w20": "Night does what only a guest can do.",
+  "img.w21": "Trees do not frown. He gives them a face.",
+  "img.w22": "Bushes beg like poor people who hold out their hands.",
+  "img.w23": "We learn her opinion. There is nothing to see.",
+  "img.w24": "A number, and no picture.",
+  "img.w25": "The feeling is named and not shown.",
+  "img.w26": "It leaves everything to you, even what kind of land it is.",
+  "img.w27": "A judgment about many years. No moment is shown.",
+  "img.w28": "A fact without anything for the senses.",
+  "img.w29": "The line promises a picture and does not give one.",
+  "img.w30": "Fun is the sum. The splashing is missing.",
+  "img.w31": "True perhaps, but the eye finds nothing.",
+  "img.w32": "“Good” could be soup or cake.",
+  "img.w33": "A comparison of times, but nothing one could see.",
+  "img.s": "It shows something that is really there.",
+  "img.c": "It compares: something is spoken of as if it were something else.",
+  "img.n": "It states or judges, and makes no picture.",
+  "more.i1": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i1.why": "Medals belong on a uniform. In bed they show what he clings to.",
+  "more.i2": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i2.why": "Packed, and never used: she wanted to go and stayed.",
+  "more.i3": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i3.why": "They need a go-between even for the salt. No child has to carry messages between grown-ups: you may say, “Please tell each other yourselves.”",
+  "more.i4": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i4.why": "The picture tells how it felt to her. It proves no plan.",
+  "more.i5": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i5.why": "One makes small what one cannot bear to see.",
+  "more.i6": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i6.why": "He gives the sign for laughing. Nobody has found anything funny yet.",
+  "more.i7": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i7.why": "Restless hands give her thoughts away.",
+  "more.i8": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i8.why": "The house is made into a stranger who still has to get to know them.",
+  "more.i9": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i9.why": "Snow is a poor place for a name.",
+  "more.i10": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i10.why": "An umbrella is meant to protect. This one does not.",
+  "more.i11": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i11.why": "Whoever counts wallpaper flowers has nothing else to do.",
+  "more.i12": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i12.why": "The gap can be measured, and it is one of feeling.",
+  "more.i13": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i13.why": "What has a price is not given freely.",
+  "more.i14": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i14.why": "One carries sleeping things so as not to wake them.",
+  "more.i15": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i15.why": "The chalk stands for a life he has not laid aside.",
+  "more.i16": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i16.why": "Others look inward at this word, or toward a door.",
+  "more.i17": "Four words about an apartment. What do they tell? Tap one. Then tap the check mark.",
+  "more.i17.why": "Plain words, no comparison, and one sees who counts for more.",
+  "more.i18": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i18.why": "A door that is held has something pushing behind it.",
+  "more.i19": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i19.why": "An unordered fish: nobody wants it, and it smells.",
+  "more.i20": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i20.why": "The second half carries the picture of the sea on to him.",
+  "more.i21": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i21.why": "The stopped clock has become a memorial.",
+  "more.i22": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i22.why": "A tie stands for what is proper.",
+  "more.i23": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i23.why": "Paint that is worn down to the wood has been rubbed for a long time.",
+  "more.i24": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i24.why": "It has picked this coat, which smells of him.",
+  "more.i25": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i25.why": "The two fires show who counts for what, without a word of blame.",
+  "more.i26": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i26.why": "She sees a bee and at once has a bed that rocks.",
+  "more.i27": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i27.why": "Thick and heavy fog makes noon into night, and a newcomer feels it.",
+  "more.i28": "Which line shows that this is wrong? Tap one. Then tap the check mark.",
+  "more.i28.why": "Without one adjective one sees everything. The piled-up words stay pale.",
+  "more.i29": "What has the writer done? Tap one. Then tap the check mark.",
+  "more.i29.why": "The first picture prepares us: now time rushes.",
+  "more.i30": "What does the picture tell us beyond what it shows? Tap one. Then tap the check mark.",
+  "more.i30.why": "Cold materials, and even the fruit is not real."
+ }
+}

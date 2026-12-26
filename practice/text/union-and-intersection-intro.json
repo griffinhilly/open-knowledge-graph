@@ -1,0 +1,270 @@
+{
+ "title": "Union and intersection",
+ "intro": "You are learning about two overlapping sets: what is in either one, and what is in both.",
+ "errors": {
+  "takes-the-other-operation": {
+   "means": "The two signs are the same shape, turned over.",
+   "next": "Say it aloud: ∪ is “in one or the other,” ∩ is “in both.”"
+  },
+  "leaves-out-the-shared": {
+   "means": "“Or” can sound like “one of them, but not both.”",
+   "next": "Ask: is this thing in A? Then it is in A or B."
+  },
+  "takes-one-set-only": {
+   "means": "The other set can get lost on the way.",
+   "next": "Go through both lists with a finger."
+  },
+  "writes-the-shared-twice": {
+   "means": "It stands in both lists.",
+   "next": "A set only says in or out, so once is enough."
+  },
+  "keeps-the-shared-in": {
+   "means": "The ones in both do belong to the first group.",
+   "next": "Ask about “but not in the second”: who has to go?"
+  },
+  "answers-at-least-one": {
+   "means": "This is the sum you have practiced most.",
+   "next": "Read the question again: at least one, or exactly this one?"
+  },
+  "counts-the-shared-twice": {
+   "means": "Adding the two numbers comes to mind first.",
+   "next": "Draw two circles and write the number for both in the middle first."
+  },
+  "takes-away-twice": {
+   "means": "You remember that something must be taken away.",
+   "next": "Ask: how often has each of those in both been counted now?"
+  },
+  "gives-the-shared": {
+   "means": "The number for both stands there ready.",
+   "next": "Read the question again: both, or at least one?"
+  },
+  "gives-those-inside": {
+   "means": "It is the number you work out on the way.",
+   "next": "One step is left: take it from all."
+  }
+ },
+ "tasks": {
+  "which-set-comes-out": {
+   "title": "Which set comes out?",
+   "about": "This checks whether you can find a union and an intersection."
+  },
+  "how-many-in-the-circles": {
+   "title": "How many in the circles?",
+   "about": "This checks whether you count those in both groups only once."
+  },
+  "two-loops-on-the-table": {
+   "title": "Two loops",
+   "materials": "a large sheet of paper, small slips, pencil",
+   "setup": "Two large overlapping circles.\nCircle A: {a}\nCircle B: {b}",
+   "say": "Write at least ten examples on slips and place each in its region: only A, only B, both or outside.\nExamples:\n{e}\nPoint at A ∩ B, the middle. Read it with “and.”\nTrace round A ∪ B, both circles. Read it with “or.”\nCount A, B and the middle. Work out the union, then count to check.\nFind a pair of circles whose middle must stay empty.",
+   "watch": [
+    {
+     "see": "If you left out the middle when you traced the union:",
+     "means": "“Or” can sound like “only one of them.”",
+     "next": "Put a slip in the middle and ask: is it in A? Then it is in A or B."
+    },
+    {
+     "see": "If A plus B is more than the number of slips:",
+     "means": "Those in the middle were counted twice.",
+     "next": "Take their number away once."
+    },
+    {
+     "see": "If a slip fits nowhere:",
+     "means": "It belongs outside, and outside is a region too.",
+     "next": "Draw a line round everything."
+    },
+    {
+     "see": "If one circle lies inside the other:",
+     "means": "That happens when every A is a B.",
+     "next": "Write what A ∪ B and A ∩ B are then."
+    }
+   ],
+   "values": {
+    "in both: bread, stone, table\ne only: tree\nfive letters only: plant\noutside: dog": "In both: bread, stone, table.\nE only: tree.\nFive letters only: plant.\nOutside: dog.",
+    "in both: 6, 12, 18\nonly by 2: 4, 8\nonly by 3: 9, 15\noutside: 5, 7": "In both: 6, 12, 18.\nOnly by 2: 4, 8.\nOnly by 3: 9, 15.\nOutside: 5, 7.",
+    "in both: a wooden chair\nwood only: a pencil\nlegs only: a metal stool\noutside: a cup": "In both: a wooden chair.\nWood only: a pencil.\nLegs only: a metal stool.\nOutside: a cup.",
+    "in both: April, September, November\n30 days only: June\nr only: January, October\noutside: July, August": "In both: April, September, November.\n30 days only: June.\nR only: January, October.\nOutside: July, August."
+   }
+  },
+  "or-in-real-life": {
+   "title": "Or in real life",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence with “or”: {o}\nA count: {n}",
+   "say": "Does this “or” allow both? Do the words tell you, or the thing itself?\nWhich “or” does the union, all in either set, use?\nRewrite it so nobody can misread it: “at least one” or “exactly one.”\nDraw two circles for the count. Fill the middle first.\nCompare:\n{x}\nTell the person who counted wrong what was counted twice.\nMake up a wrong count of your own that sounds right.",
+   "watch": [
+    {
+     "see": "If you said “or” always means only one:",
+     "means": "Think of “Do you have a brother or a sister?”",
+     "next": "What does somebody answer who has both?"
+    },
+    {
+     "see": "If you do not know the number for both:",
+     "means": "Then you can only give a range.",
+     "next": "Work out the smallest and the largest that is possible."
+    },
+    {
+     "see": "If you took the shared number away twice:",
+     "means": "Then those people are gone altogether.",
+     "next": "Count them once, not never."
+    },
+    {
+     "see": "If your wrong count convinces a partner:",
+     "means": "That shows how easily it happens.",
+     "next": "Let your partner draw the circles."
+    }
+   ],
+   "values": {
+    "Lea gets in free: this “or” lets both in\n18 + 14 - 7 = 25": "Lea gets in free, because this “or” lets both in.\n18 + 14 - 7 = 25.",
+    "here “or” mostly means only one\n45 houses out of 40 cannot be; at least 5 have both": "Here “or” mostly means only one.\n45 houses out of 40 cannot be. At least 5 have both.",
+    "both are allowed\n12 + 9 - 5 = 16": "Both are allowed.\n12 + 9 - 5 = 16.",
+    "both cannot happen\nonly if nobody does both": "Both cannot happen.\nThe survey is right only if nobody does both."
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i1.why": "The union takes all that is in A or in B. What is in both, 8, is written once.",
+  "g1.i2": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i2.why": "Only f can be found in both lists.",
+  "g1.i3": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i3.why": "The union takes all that is in A or in B. What is in both, ant and fox, is written once.",
+  "g1.i4": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i4.why": "Only -3 and 2 can be found in both lists.",
+  "g1.i5": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i5.why": "The union takes all that is in A or in B. What is in both, 5 and 10, is written once.",
+  "g1.i6": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Only black and white can be found in both lists.",
+  "g1.i7": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i7.why": "The union takes all that is in A or in B. What is in both, 3 and 7, is written once.",
+  "g1.i8": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i8.why": "Only re and la can be found in both lists.",
+  "g1.i9": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i9.why": "The union takes all that is in A or in B. What is in both, W, is written once.",
+  "g1.i10": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Only 1/4 can be found in both lists.",
+  "g1.i11": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Only 5 can be found in both lists.",
+  "g1.i12": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i12.why": "The union takes all that is in A or in B. What is in both, e and f, is written once.",
+  "g1.i13": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Only ant and hen can be found in both lists.",
+  "g1.i14": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i14.why": "The union takes all that is in A or in B. What is in both, 0 and 1, is written once.",
+  "g1.i15": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Only 5 can be found in both lists.",
+  "g1.i16": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i16.why": "The union takes all that is in A or in B. What is in both, red and pink, is written once.",
+  "g1.i17": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i17.why": "Only 13 can be found in both lists.",
+  "g1.i18": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i18.why": "The union takes all that is in A or in B. What is in both, re and fa, is written once.",
+  "g1.i19": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Only S and NE can be found in both lists.",
+  "g1.i20": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i20.why": "The union takes all that is in A or in B. What is in both, 3/4, is written once.",
+  "g1.i21": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i21.why": "The union takes all that is in A or in B. What is in both, 7, is written once.",
+  "g1.i22": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i22.why": "Only c and k can be found in both lists.",
+  "g1.i23": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i23.why": "The union takes all that is in A or in B. What is in both, dog and eel, is written once.",
+  "g1.i24": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Only -4 and -1 can be found in both lists.",
+  "g1.i25": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The union takes all that is in A or in B. What is in both, 20 and 35, is written once.",
+  "g1.i26": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i26.why": "Only red can be found in both lists.",
+  "g1.i27": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i27.why": "The union takes all that is in A or in B. What is in both, 3 and 5, is written once.",
+  "g1.i28": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i28.why": "Only la and ti can be found in both lists.",
+  "g1.i29": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i29.why": "The union takes all that is in A or in B. What is in both, E and NE, is written once.",
+  "g1.i30": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i30.why": "Only 1/4 and 1 can be found in both lists.",
+  "g1.i31": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i31.why": "Only 2 and 3 can be found in both lists.",
+  "g1.i32": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i32.why": "The union takes all that is in A or in B. What is in both, c and j, is written once.",
+  "g1.i33": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i33.why": "Only bee can be found in both lists.",
+  "g1.i34": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i34.why": "The union takes all that is in A or in B. What is in both, 2, is written once.",
+  "g1.i35": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i35.why": "Only 25 and 30 can be found in both lists.",
+  "g1.i36": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i36.why": "The union takes all that is in A or in B. What is in both, red and blue, is written once.",
+  "g1.i37": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i37.why": "Only 11 and 17 can be found in both lists.",
+  "g1.i38": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i38.why": "The union takes all that is in A or in B. What is in both, so, is written once.",
+  "g1.i39": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i39.why": "Only E and SW can be found in both lists.",
+  "g1.i40": "∪ is the union, all in either set. ∩ is the intersection, only what is in both. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i40.why": "The union takes all that is in A or in B. What is in both, 1/2 and 3/4, is written once.",
+  "g2.i1": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i1.why": "15 + 17 = 32 counts the 6 twice. 32 - 6 = 26.",
+  "g2.i2": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i2.why": "14 + 26 = 40 counts the 8 twice. 40 - 8 = 32.",
+  "g2.i3": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i3.why": "17 + 28 = 45 counts the 6 twice. 45 - 6 = 39.",
+  "g2.i4": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i4.why": "13 + 13 = 26 counts the 4 twice. 26 - 4 = 22.",
+  "g2.i5": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i5.why": "16 + 16 = 32 counts the 13 twice. 32 - 13 = 19.",
+  "g2.i6": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i6.why": "15 + 26 = 41 counts the 11 twice. 41 - 11 = 30.",
+  "g2.i7": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i7.why": "16 + 25 = 41 counts the 5 twice. 41 - 5 = 36.",
+  "g2.i8": "How many are in at least one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i8.why": "12 + 13 = 25 counts the 6 twice. 25 - 6 = 19.",
+  "g2.i9": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i9.why": "Of the 9 in the first group, 4 are in the second as well. 9 - 4 = 5.",
+  "g2.i10": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i10.why": "Of the 19 in the first group, 7 are in the second as well. 19 - 7 = 12.",
+  "g2.i11": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i11.why": "Of the 17 in the first group, 3 are in the second as well. 17 - 3 = 14.",
+  "g2.i12": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i12.why": "Of the 14 in the first group, 8 are in the second as well. 14 - 8 = 6.",
+  "g2.i13": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i13.why": "Of the 18 in the first group, 12 are in the second as well. 18 - 12 = 6.",
+  "g2.i14": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i14.why": "Of the 25 in the first group, 12 are in the second as well. 25 - 12 = 13.",
+  "g2.i15": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i15.why": "Of the 24 in the first group, 16 are in the second as well. 24 - 16 = 8.",
+  "g2.i16": "How many are in the first group, but not in the second? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Of the 9 in the first group, 4 are in the second as well. 9 - 4 = 5.",
+  "g2.i17": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i17.why": "Only the first: 15 - 12 = 3. Only the second: 17 - 12 = 5. Together 8.",
+  "g2.i18": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i18.why": "Only the first: 14 - 5 = 9. Only the second: 16 - 5 = 11. Together 20.",
+  "g2.i19": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i19.why": "Only the first: 15 - 9 = 6. Only the second: 13 - 9 = 4. Together 10.",
+  "g2.i20": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i20.why": "Only the first: 24 - 4 = 20. Only the second: 11 - 4 = 7. Together 27.",
+  "g2.i21": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i21.why": "Only the first: 21 - 13 = 8. Only the second: 27 - 13 = 14. Together 22.",
+  "g2.i22": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i22.why": "Only the first: 20 - 8 = 12. Only the second: 24 - 8 = 16. Together 28.",
+  "g2.i23": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i23.why": "Only the first: 9 - 4 = 5. Only the second: 21 - 4 = 17. Together 22.",
+  "g2.i24": "How many are in exactly one of the two groups? Tap one. Then tap the check mark.",
+  "g2.i24.why": "Only the first: 15 - 7 = 8. Only the second: 18 - 7 = 11. Together 19.",
+  "g2.i25": "There are 52 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i25.why": "In at least one: 30 + 13 - 4 = 39. Neither: 52 - 39 = 13.",
+  "g2.i26": "There are 34 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i26.why": "In at least one: 18 + 19 - 10 = 27. Neither: 34 - 27 = 7.",
+  "g2.i27": "There are 42 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i27.why": "In at least one: 10 + 22 - 4 = 28. Neither: 42 - 28 = 14.",
+  "g2.i28": "There are 33 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i28.why": "In at least one: 18 + 26 - 15 = 29. Neither: 33 - 29 = 4.",
+  "g2.i29": "There are 41 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i29.why": "In at least one: 12 + 21 - 4 = 29. Neither: 41 - 29 = 12.",
+  "g2.i30": "There are 41 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i30.why": "In at least one: 27 + 13 - 8 = 32. Neither: 41 - 32 = 9.",
+  "g2.i31": "There are 37 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i31.why": "In at least one: 12 + 16 - 6 = 22. Neither: 37 - 22 = 15.",
+  "g2.i32": "There are 45 in all. How many are in neither group? Tap one. Then tap the check mark.",
+  "g2.i32.why": "In at least one: 27 + 16 - 12 = 31. Neither: 45 - 31 = 14."
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "topic": "plate-tectonics-driving-forces",
+ "learner": "self",
+ "understand": {
+  "pull": "slab pull: old sea floor has cooled and become heavier than the mantle below; where it sinks it drags the rest of the plate along",
+  "push": "ridge push: at a ridge the plate lies high and slides down and away under its own weight; weaker than slab pull",
+  "drag": "the mantle below creeps, too; it can brake a plate or take it along",
+  "speed": "plates with long sinking edges are the fastest (Pacific, Nazca, Australian: about 6 to 7 cm a year on average); plates with few or none, such as the African, North American and Antarctic, move about 1.5 to 3; size does not decide (averages against a fixed frame, Argus and others 2011)",
+  "energy": "behind it all stands the heat of the Earth, inherited and from radioactive decay; the plates are the cool top of the turning mantle, not luggage on a belt",
+  "open": "how much each force does is still argued about; slab pull counts as the largest",
+  "rate": "1 cm a year is 10 km in a million years"
+ },
+ "can": {
+  "rate": {
+   "claim": "produce",
+   "does": "compares speeds and forces with numbers"
+  },
+  "force": {
+   "claim": "recognize",
+   "does": "tells which force a fact speaks for"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "argues from a table of plates which force counts most"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about what drives the plates"
+  }
+ },
+ "errors": {
+  "slips-a-zero": {
+   "looks": "is off by a power of ten",
+   "suggests": "1 cm a year is 10 km in a million years",
+   "next": "how many cm are a km?"
+  },
+  "forgets-the-double": {
+   "looks": "forgets that both plates move away from a ridge",
+   "suggests": "each side goes its own way",
+   "next": "draw two arrows"
+  },
+  "halves-instead": {
+   "looks": "halves where nothing is to be halved",
+   "suggests": "ask whose speed is meant",
+   "next": "one plate or the gap?"
+  },
+  "goes-by-size": {
+   "looks": "takes the larger plate for the faster",
+   "suggests": "size does not decide; the sinking edge does",
+   "next": "which plate has a sinking edge?"
+  },
+  "turns-the-balance": {
+   "looks": "takes the brake for the drive",
+   "suggests": "list what pulls and what holds",
+   "next": "which arrows point forward?"
+  },
+  "takes-the-neighbor": {
+   "looks": "reads the wrong line",
+   "suggests": "put a finger on the line",
+   "next": "which plate is asked?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “slab pull”, wrongly",
+   "suggests": "the sinking end of a plate is not in it",
+   "next": "is something cold and heavy going down?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “ridge push”, wrongly",
+   "suggests": "no high ridge comes into it",
+   "next": "is something sliding down from a height?"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “the moving mantle below”, wrongly",
+   "suggests": "it is not about what lies under the plate",
+   "next": "does the thing below the plate act on it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "speeds-and-forces",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plate moves 7 cm a year.",
+      "a": "70 km",
+      "no": {
+       "7 km": "slips-a-zero",
+       "700 km": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A plate moves 2 cm a year.",
+      "a": "100 km",
+      "no": {
+       "20 km": "takes-the-neighbor",
+       "10 km": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A plate has moved 400 km in 10 million years.",
+      "a": "4",
+      "no": {
+       "40": "slips-a-zero",
+       "0.4": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At a ridge each plate moves off at 3 cm a year.",
+      "a": "6 cm",
+      "no": {
+       "3 cm": "forgets-the-double",
+       "9 cm": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sea widens by 10 cm a year, evenly on both sides.",
+      "a": "5 cm a year",
+      "no": {
+       "10 cm a year": "forgets-the-double",
+       "20 cm a year": "halves-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Sea floor 60 km from the ridge is 3 million years old.",
+      "a": "2 cm a year",
+      "no": {
+       "4 cm a year": "forgets-the-double",
+       "20 cm a year": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Sea floor 300 km from the ridge, moving 5 cm a year.",
+      "a": "6 million years",
+      "no": {
+       "60 million years": "slips-a-zero",
+       "3 million years": "halves-instead"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Plate P: long sinking edge, 8 cm a year. Plate Q: none, 2 cm a year.",
+      "a": "the sinking edge",
+      "no": {
+       "the larger size": "goes-by-size",
+       "the ridge": "turns-the-balance"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Plate A: 103 million km², no sinking edge. Plate B: 16 million km², long sinking edge.",
+      "a": "B",
+      "no": {
+       "A": "goes-by-size",
+       "both alike": "turns-the-balance"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Plate C: old, cold edge sinks. Plate D: young, warm edge sinks.",
+      "a": "C",
+      "no": {
+       "D": "turns-the-balance",
+       "both alike": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Forward: slab pull 10, ridge push 2. Holding back: 7. (made-up units)",
+      "a": "5",
+      "no": {
+       "19": "turns-the-balance",
+       "3": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Forward: ridge push 3. Holding back: 3. (made-up units)",
+      "a": "keeps its speed",
+      "no": {
+       "speeds up": "turns-the-balance",
+       "has stopped": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Forward: slab pull 8, ridge push 2. The slab breaks off. (made-up units)",
+      "a": "2",
+      "no": {
+       "10": "takes-the-neighbor",
+       "6": "turns-the-balance"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Slab pull 9, ridge push 3. (made-up units)",
+      "a": "three quarters",
+      "no": {
+       "one quarter": "turns-the-balance",
+       "one third": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A slab sinks 50 km in a million years.",
+      "a": "5",
+      "no": {
+       "50": "slips-a-zero",
+       "2.5": "halves-instead"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A slab sinks 6 cm a year.",
+      "a": "600 km",
+      "no": {
+       "60 km": "slips-a-zero",
+       "300 km": "halves-instead"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A slab loses its shape below about 700 km. It sinks 7 cm a year.",
+      "a": "10 million",
+      "no": {
+       "100 million": "slips-a-zero",
+       "1 million": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Table: Pacific 7, Nazca 7, African 3, North American 2 cm a year.",
+      "a": "Pacific and Nazca",
+      "no": {
+       "African and Nazca": "takes-the-neighbor",
+       "African and North American": "turns-the-balance"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Table: plate, share of the edge that sinks: K 40 %, L 5 %, M 25 %.",
+      "a": "K, M, L",
+      "no": {
+       "L, M, K": "turns-the-balance",
+       "M, K, L": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sea floor cools: age 10 million years, 2 % too light; age 100 million, 1 % too heavy. (made-up numbers)",
+      "a": "the older one",
+      "no": {
+       "the younger one": "turns-the-balance",
+       "neither of them": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The ridge stands 2.5 km above the deep sea floor.",
+      "a": "ridge push",
+      "no": {
+       "slab pull": "takes-the-neighbor",
+       "drag": "turns-the-balance"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Mantle below moves 1 cm a year, the plate above 8, same direction.",
+      "a": "it brakes it",
+      "no": {
+       "it drives it": "turns-the-balance",
+       "nothing at all": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mantle below moves 5 cm a year, the plate above 2, same direction.",
+      "a": "it takes it along",
+      "no": {
+       "it brakes it": "turns-the-balance",
+       "nothing at all": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "East side of a ridge 2 cm, west side 4 cm a year.",
+      "a": "60 km",
+      "no": {
+       "20 km": "takes-the-neighbor",
+       "30 km": "halves-instead"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Fingernails grow about 4 cm a year. A plate moves 80 km in a million years.",
+      "a": "twice as fast",
+      "no": {
+       "half as fast": "turns-the-balance",
+       "just as fast": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The Atlantic: 2.5 cm wider each year.",
+      "a": "2 m",
+      "no": {
+       "20 m": "slips-a-zero",
+       "1 m": "halves-instead"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The Atlantic is about 5,000 km wide here and grows 2.5 cm a year.",
+      "a": "200 million years",
+      "no": {
+       "100 million years": "forgets-the-double",
+       "20 million years": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Speed 15 cm a year at one ridge, 2.5 at another.",
+      "a": "6",
+      "no": {
+       "12.5": "takes-the-neighbor",
+       "37.5": "slips-a-zero"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A plate slows from 16 to 5 cm a year when it meets a continent.",
+      "a": "11",
+      "no": {
+       "21": "turns-the-balance",
+       "5": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "GPS: station moves 3 cm east in one year, 6 cm in two, 9 cm in three.",
+      "a": "30 cm",
+      "no": {
+       "12 cm": "takes-the-neighbor",
+       "300 cm": "slips-a-zero"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-force",
+   "can": "force",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "p": "slab pull",
+     "r": "ridge push",
+     "m": "the moving mantle below"
+    },
+    "items": [
+     {
+      "t": "Fast plates have long edges that dive under others.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Old sea floor is colder and heavier than the mantle under it.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Like a tablecloth that slides off once enough of it hangs over the edge.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "When the diving end tore off, the plate changed its speed.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Quakes 600 km down show a tilted sheet of cold rock.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Nazca, not a big plate, is among the fastest: it goes down under South America.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The deep trench lies where the weight goes down.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The older the sea floor at the trench, the harder it draws.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The Pacific plate has long trenches on several sides and is among the fastest.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "This force counts as the largest today.",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "m": "tell-as-m"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "New sea floor lies high because it is hot and swollen.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Like a sled on a very gentle slope 2,000 km long.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The Atlantic has hardly any trenches, yet its floor keeps moving apart.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The middle of the ocean stands 2.5 km higher than its deep plains.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It works from the back of the plate, away from the crest.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It is weight, not pressure from magma, that does it at the crest.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "As the floor cools and sinks away from the crest, the slope stays.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "In the balance it is the smaller of the two drives at the ends of a plate.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The African plate has little diving edge and is nearly ringed by crests.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Without any trench a plate still has this one, if it touches a spreading crest.",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Hot rock creeps under the plate a few centimeters a year.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "If it goes slower than the plate, it acts as a brake.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Continents have deep keels, and these stick into the creeping rock.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Old schoolbooks show it as a belt with luggage on it.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Here hot rock rises, there cool rock sinks, and the lid feels it.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "How firmly the plate is coupled to what flows below it is still argued about.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Softer rock underneath lets the plate glide more easily.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A broad stream of rising rock under Africa may carry it along.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Where the flow is faster than the plate, it helps.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Far from any crest or trench, creeping rock still tugs from beneath.",
+      "g": "m",
+      "e": {
+       "p": "tell-as-p",
+       "r": "tell-as-r"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-pulls-hardest",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "big plates are the fastest",
+      "v": "the Pacific fits, but small Nazca is just as fast and big North American is slow"
+     },
+     {
+      "s": "small plates are the fastest",
+      "v": "Nazca fits, the Pacific does not"
+     },
+     {
+      "s": "plates with trenches are the fastest",
+      "v": "all six fit; that speaks for slab pull, but six plates are few"
+     },
+     {
+      "s": "ridge push alone does it",
+      "v": "then plates with much ridge and no trench would be fast; the African one is slow"
+     },
+     {
+      "s": "a belt of flowing mantle carries all alike",
+      "v": "then neighbors would have much the same speed; they do not"
+     },
+     {
+      "s": "plates with continents on them are the slowest",
+      "v": "North American and African fit, but Australian carries one and is fast"
+     }
+    ]
+   },
+   "materials": "paper and pencil; this table (rough values): Pacific: many trenches, 7 cm a year; Nazca: long trench, 7; Australian: long trenches, 6; African: few trenches, 3; North American: hardly any, 2; Antarctic: hardly any, 1.5; area in million km²: Pacific 105, Nazca 16, Australian 37, African 58, North American 55, Antarctic 58",
+   "setup": "a friend says: “{s}” | test it with the table, not with a feeling",
+   "ask": "which plates should be the fastest if your friend is right? | check line by line: which fit, which do not? | compare: {v} | what would you have to measure to be surer? | write a verdict of three sentences: what the table shows, what it does not show, what is still open",
+   "watch": [
+    {
+     "see": "you count only the lines that fit",
+     "means": "the others decide",
+     "next": "mark each line with yes or no"
+    },
+    {
+     "see": "you say it is proved",
+     "means": "six plates are a small number, and things that go together need not cause each other",
+     "next": "write “speaks for”"
+    },
+    {
+     "see": "you ask how anybody measures 2 cm a year",
+     "means": "with satellites, year after year",
+     "next": "ten years make 20 cm"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-driver-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Currents in the mantle carry the plates like a conveyor belt.",
+      "e": "plates are the cool top of the turning mantle and pull themselves along where they sink; the flow below may help or brake"
+     },
+     {
+      "x": "Magma at the ridge pushes the plates apart.",
+      "e": "the plates move away and magma fills the gap; the push there comes from the weight of the high ridge"
+     },
+     {
+      "x": "The larger a plate, the faster it is.",
+      "e": "small Nazca is fast, large Eurasian is slow"
+     },
+     {
+      "x": "Plates float on a sea of magma.",
+      "e": "they move over solid rock that is weak and creeps"
+     },
+     {
+      "x": "Sea floor is pushed down at the trench.",
+      "e": "it sinks because it has cooled and is heavier than the mantle"
+     },
+     {
+      "x": "We know exactly what drives the plates.",
+      "e": "slab pull counts as the strongest, but how much each part does is still studied"
+     },
+     {
+      "x": "The Earth's heat has nothing to do with it if gravity pulls.",
+      "e": "without heat no hot rock would rise and cool; gravity then works on the difference in weight"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an old schoolbook says: “{x}”",
+   "ask": "which picture stands behind it? | which observation does not fit? | compare: {e} | write the sentence again for a new edition | add one thing that is still open",
+   "watch": [
+    {
+     "see": "you replace one cause by another single cause",
+     "means": "several forces act at once",
+     "next": "write which is the largest and which others act"
+    },
+    {
+     "see": "you throw convection out altogether",
+     "means": "the sinking slab is part of it",
+     "next": "say: the plate is the top of the flow"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how far in a million years?",
+  "num.i1.why": "7 million cm = 70 km",
+  "num.i2": "how far in 5 million years?",
+  "num.i2.why": "20 km each million, 5 times",
+  "num.i3": "how fast is it, in cm a year?",
+  "num.i3.why": "40 km each million years = 4 cm a year",
+  "num.i4": "how much wider does the sea get each year?",
+  "num.i4.why": "both sides: 3 + 3",
+  "num.i5": "how fast is each plate?",
+  "num.i5.why": "half on each side",
+  "num.i6": "how fast did this side move?",
+  "num.i6.why": "20 km each million years",
+  "num.i7": "how old is it?",
+  "num.i7.why": "50 km each million years",
+  "num.i8": "which fact fits the speed?",
+  "num.i8.why": "the pull from the sinking end is the strongest",
+  "num.i9": "which one will be faster?",
+  "num.i9.why": "size does not decide",
+  "num.i10": "which one is pulled harder?",
+  "num.i10.why": "cold rock is heavier",
+  "num.i11": "what is left over forward?",
+  "num.i11.why": "10 + 2 − 7",
+  "num.i12": "what does the plate do?",
+  "num.i12.why": "forces in balance change no speed",
+  "num.i13": "how much drive is left?",
+  "num.i13.why": "only the ridge push remains",
+  "num.i14": "what share of the drive comes from the slab?",
+  "num.i14.why": "9 of 12",
+  "num.i15": "how fast does it sink, in cm a year?",
+  "num.i15.why": "50 km each million years = 5 cm a year",
+  "num.i16": "how deep is its tip after 10 million years, straight down?",
+  "num.i16.why": "60 km each million years, 10 times",
+  "num.i17": "after how many years is its tip there?",
+  "num.i17.why": "70 km each million years",
+  "num.i18": "which two have long sinking edges?",
+  "num.i18.why": "the fast ones",
+  "num.i19": "which order of speed do you expect?",
+  "num.i19.why": "more sinking edge, more pull",
+  "num.i20": "which one sinks more easily?",
+  "num.i20.why": "only the heavier one can sink by itself",
+  "num.i21": "which force comes from that?",
+  "num.i21.why": "the high plate slides away under its own weight",
+  "num.i22": "what does the mantle do to the plate?",
+  "num.i22.why": "the slower one holds the faster one back",
+  "num.i23": "what does the mantle do to the plate?",
+  "num.i23.why": "the faster one drags the slower one",
+  "num.i24": "how much wider does the sea get in a million years?",
+  "num.i24.why": "6 cm a year together",
+  "num.i25": "how does the plate compare?",
+  "num.i25.why": "80 km in a million years = 8 cm a year",
+  "num.i26": "how much in a life of 80 years?",
+  "num.i26.why": "2.5 × 80 = 200 cm",
+  "num.i27": "how old is it at this rate?",
+  "num.i27.why": "25 km each million years",
+  "num.i28": "how many times as fast is the first?",
+  "num.i28.why": "15 ÷ 2.5",
+  "num.i29": "by how much did it slow, in cm a year?",
+  "num.i29.why": "16 − 5",
+  "num.i30": "how far after ten years?",
+  "num.i30.why": "3 cm each year",
+  "tell": "which force does this speak for?",
+  "tell.p": "the heavy sinking end drags the plate along",
+  "tell.r": "the plate slides off the high ridge under its own weight",
+  "tell.m": "the creeping rock under the plate brakes it or takes it along",
+  "tell.r1": "the table of speeds shows it",
+  "tell.r2": "that is why it goes down by itself",
+  "tell.r3": "the hanging end draws the rest",
+  "tell.r4": "the pull was gone",
+  "tell.r5": "the diving slab",
+  "tell.r6": "the edge counts, not the size",
+  "tell.r7": "trenches mark the diving edge",
+  "tell.r8": "older means colder and heavier",
+  "tell.r9": "much sinking edge",
+  "tell.r10": "most geologists see it so",
+  "tell.r11": "from the height comes the slide",
+  "tell.r12": "gravity along the slope",
+  "tell.r13": "without much pull this one is left",
+  "tell.r14": "height gives the drive",
+  "tell.r15": "at the end where the plate is born",
+  "tell.r16": "a common mix-up",
+  "tell.r17": "the slope keeps the slide going",
+  "tell.r18": "much weaker than the pull",
+  "tell.r19": "so it is slow and slides from all sides",
+  "tell.r20": "slide from the height",
+  "tell.r21": "solid, yet it flows",
+  "tell.r22": "like honey under a moving plate",
+  "tell.r23": "keels feel more drag",
+  "tell.r24": "too simple, but this force was meant",
+  "tell.r25": "the turning mantle",
+  "tell.r26": "open question",
+  "tell.r27": "the weak layer lowers the drag",
+  "tell.r28": "the force from below",
+  "tell.r29": "then it takes the plate along",
+  "tell.r30": "it works on the whole underside"
+ },
+ "jobs": {
+  "number": "speeds-and-forces",
+  "new place": "which-force",
+  "find the error": "mend-the-driver-claim"
+ },
+ "left_out": {
+  "kinds of plate edges": "plate-boundaries-intro",
+  "floating plates": "isostasy",
+  "formulas for the forces": "too early"
+ },
+ "sources": [
+  "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+  "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+  "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+  "https://opentextbc.ca/physicalgeology2ed/chapter/10-5-mechanisms-for-plate-motion/",
+  "https://www.eps.mcgill.ca/~courses/c350/ProbSets/Argus_2011_G3.pdf"
+ ]
+}

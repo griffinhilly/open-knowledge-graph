@@ -1,0 +1,180 @@
+{
+ "title": "Baroque art and drama",
+ "intro": "You are learning how Baroque art tries to move a viewer, who paid for it and who worked on it.",
+ "errors": {
+  "means-as-l": {
+   "means": "You chose “light” where it does not fit. Every scene is seen in some light.",
+   "next": "Is the light the point here, or could it be any light?"
+  },
+  "means-as-m": {
+   "means": "You chose “movement” where it does not fit. Somebody may do something in the scene.",
+   "next": "Is it the moment at which all is about to tip over, or are they sitting still?"
+  },
+  "means-as-r": {
+   "means": "You chose “space” where it does not fit. The work may be large or stand in a room.",
+   "next": "Does it cross the border to the one who is looking, or stay behind it?"
+  },
+  "whom-taste": {
+   "means": "You may have explained it by taste or genius alone. It is easy to tell of artists that way.",
+   "next": "Ask who paid, who was to see it, and what it was to do."
+  },
+  "whom-over": {
+   "means": "You claimed more than is known. The claim may sound exciting.",
+   "next": "Look for the proof. Is it a fact, a guess or a legend?"
+  }
+ },
+ "tasks": {
+  "by-which-means": {
+   "title": "By which means?",
+   "about": "This checks that you can say by which means a work moves the viewer."
+  },
+  "who-wanted-what": {
+   "title": "Who wanted what?",
+   "about": "This checks that you can link a work with those who paid for it, made it and saw it."
+  },
+  "make-it-baroque": {
+   "title": "Make it Baroque",
+   "materials": "paper and pencil",
+   "setup": "A calm scene: {s}.\nAs it looks now: {c}.",
+   "say": "Sketch it calmly first, with stick figures. Then make it Baroque.\nLight: from where does one strong light come, and what does it hit? Shade all the rest.\nMovement: choose the moment just before or just after. Turn bodies and let something fall.\nSpace: let one thing reach over the frame, or leave a place free for the viewer.\nWrite below it whom the picture is for, and what that person is to feel.\nHold both sketches side by side. What has been gained, and what lost?",
+   "watch": [
+    {
+     "see": "If everything in your sketch is dark:",
+     "means": "Then the light has nothing to pick out.",
+     "next": "Leave one spot quite white."
+    },
+    {
+     "see": "If all the figures shout:",
+     "means": "If all are loud, nobody is.",
+     "next": "Let one stay still."
+    },
+    {
+     "see": "If the calm sketch pleases you more:",
+     "means": "That is a judgment one can defend.",
+     "next": "Write a reason."
+    }
+   ],
+   "safety": "Use pencil on paper. No candle, lamp or fire is needed to try out light."
+  },
+  "test-what-the-guide-says": {
+   "title": "Test the guide",
+   "materials": "paper and pencil",
+   "setup": "A work that museums or their websites show:\n{w}\nA guide says:\n{c}",
+   "say": "If you can, look at a picture of it on a museum’s website or in a book. If not, work with the words.\nWrite four things that one sees, without judging.\nIn the guide’s sentence, what can be seen, what has to be known and what is guessed?\nCompare: {k}.\nWrite a better sentence, with “probably” or “it is disputed” where that belongs.\nWho is not named in it? Think of helpers, those who paid and those who had to work.",
+   "watch": [
+    {
+     "see": "If you wrote “beautiful” or “dramatic” first:",
+     "means": "That is a judgment.",
+     "next": "Write what in the picture leads you to it."
+    },
+    {
+     "see": "If you took the guide’s word because guides know:",
+     "means": "Often they do, and still they make things simple.",
+     "next": "Ask: how do we know that?"
+    },
+    {
+     "see": "If you are angry about what the word “assistant” hides:",
+     "means": "That is a good reason to write better labels.",
+     "next": "Write one that says it in plain words."
+    }
+   ],
+   "safety": "Some art of this time shows violence or naked bodies. You need none of it for this card. Close a picture that you do not want to see."
+  }
+ },
+ "lines": {
+  "means": "A scene from an artist’s plan. By which means does it want to move the viewer? Tap one. Then tap the check mark.",
+  "means.w1": "The beam leads the eye to the hand.",
+  "means.w2": "One flame decides what we see.",
+  "means.w3": "The light betrays him.",
+  "means.w4": "Nothing moves, and the light makes a drama of it.",
+  "means.w5": "The stripe is the event.",
+  "means.w6": "Bright and dark meet without a step in between.",
+  "means.w7": "The glow is the only lamp.",
+  "means.w8": "What counts lies in the light.",
+  "means.w9": "The source of the light is concealed.",
+  "means.w10": "The ember paints the face.",
+  "means.w11": "A moment later there would be only pieces.",
+  "means.w12": "Nobody could hold this pose.",
+  "means.w13": "The turn has begun and is not over.",
+  "means.w14": "All the force is gathered before the throw.",
+  "means.w15": "In the next second it will go down the other side.",
+  "means.w16": "The ring is about to tear.",
+  "means.w17": "One can hear him, almost.",
+  "means.w18": "Three actions at their height.",
+  "means.w19": "The wind of the landing can be seen.",
+  "means.w20": "The painter picks the instant of tipping.",
+  "means.w21": "One no longer knows where the building ends.",
+  "means.w22": "The visitor stands inside the work.",
+  "means.w23": "He steps across the border.",
+  "means.w24": "The visitors see themselves in the splendor.",
+  "means.w25": "The place is meant for us.",
+  "means.w26": "They and we make up one audience.",
+  "means.w27": "The things reach into our room.",
+  "means.w28": "It comes to fetch the visitor.",
+  "means.w29": "It guides the way people walk.",
+  "means.w30": "His sign is for us.",
+  "means.l": "Light: one strong light, and deep dark around it.",
+  "means.m": "Movement: an action caught at its height.",
+  "means.r": "Space: the work reaches into the viewer’s own room.",
+  "whom.i1": "What could that do for churchgoers? Tap one. Then tap the check mark.",
+  "whom.i1.why": "The scene moves from long ago into the viewer’s own time.",
+  "whom.i2": "What followed for artists? Tap one. Then tap the check mark.",
+  "whom.i2.why": "The council gave aims. How it was done was left to artists and those who paid.",
+  "whom.i3": "What do scholars say? Tap one. Then tap the check mark.",
+  "whom.i3.why": "Some see Matthew in the boy who counts the coins. It is still argued about.",
+  "whom.i4": "What was the quarrel about? Tap one. Then tap the check mark.",
+  "whom.i4.why": "To the painter Matthew was a man of the people. Others wanted more dignity.",
+  "whom.i5": "What kind of pearl? Tap one. Then tap the check mark.",
+  "whom.i5.why": "That is the usual account; some scholars name other roots. The word was long used to make fun of the style.",
+  "whom.i6": "Who made it? Tap one. Then tap the check mark.",
+  "whom.i6.why": "One name stands on it, and a large workshop did the work.",
+  "whom.i7": "How certain is that? Tap one. Then tap the check mark.",
+  "whom.i7.why": "It was told at the time to mock the pope. How much of the bronze came from there is not clear.",
+  "whom.i8": "What was it for? Tap one. Then tap the check mark.",
+  "whom.i8.why": "Mirrors were costly. Whoever walked through saw the king’s glory and himself in it.",
+  "whom.i9": "What does one see at a museum, and what must one be told? Tap one. Then tap the check mark.",
+  "whom.i9.why": "The picture gives him dignity. The law gave him none.",
+  "whom.i10": "What did Pareja do as a free man? Tap one. Then tap the check mark.",
+  "whom.i10.why": "In 1661 he painted The Calling of Saint Matthew and put himself in it. It hangs in Madrid.",
+  "whom.i11": "What may he be saying with it? Tap one. Then tap the check mark.",
+  "whom.i11.why": "His name stands on the sheet, so it marks him as the painter. For a man who had been owned, that is a strong sign.",
+  "whom.i12": "What came of it? Tap one. Then tap the check mark.",
+  "whom.i12.why": "They mixed European models with their own birds, plants and gold. The Spanish had conquered the land by force.",
+  "whom.i13": "What does that show? Tap one. Then tap the check mark.",
+  "whom.i13.why": "Many painters in Europe worked from prints as well.",
+  "whom.i14": "Who bought paintings there? Tap one. Then tap the check mark.",
+  "whom.i14.why": "That is one reason for the small, quiet pictures of rooms, fruit and faces.",
+  "whom.i15": "Which work of the same age speaks against it? Tap one. Then tap the check mark.",
+  "whom.i15.why": "The age had both. It depended on who paid and for which room.",
+  "whom.i16": "What should one ask first? Tap one. Then tap the check mark.",
+  "whom.i16.why": "One asks for the aim before one guesses.",
+  "whom.i17": "Whose arms? Tap one. Then tap the check mark.",
+  "whom.i17.why": "He spoke of “the maternal arms of Mother Church.” The building itself is to welcome people.",
+  "whom.i18": "What is the picture meant to do? Tap one. Then tap the check mark.",
+  "whom.i18.why": "It stood in for the king when he was not in the room.",
+  "whom.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "whom.i19.why": "Leonardo and others worked with soft shadow. Caravaggio let the dark swallow the room.",
+  "whom.i20": "What is wrong with “because”? Tap one. Then tap the check mark.",
+  "whom.i20.why": "Many are wild and paint nothing. His skill came from years of work.",
+  "whom.i21": "What is it meant to do? Tap one. Then tap the check mark.",
+  "whom.i21.why": "One looks up, and the roof seems to be gone.",
+  "whom.i22": "What is wrong with that? Tap one. Then tap the check mark.",
+  "whom.i22.why": "One can ask both: what was it for, and how well is it made?",
+  "whom.i23": "What will probably differ? Tap one. Then tap the check mark.",
+  "whom.i23.why": "Money and wishes decide much before the first stroke.",
+  "whom.i24": "What does that tell you? Tap one. Then tap the check mark.",
+  "whom.i24.why": "Workshops were usual. Apprentices painted clothes, skies or whole pictures.",
+  "whom.i25": "What follows for a painting in church? Tap one. Then tap the check mark.",
+  "whom.i25.why": "We see thousands of pictures. For them it was something rare.",
+  "whom.i26": "What was a picture then? Tap one. Then tap the check mark.",
+  "whom.i26.why": "With each altar painting one also said: we hold on to pictures.",
+  "whom.i27": "What do you say? Tap one. Then tap the check mark.",
+  "whom.i27.why": "A claim about an aim needs a source. What one can see is what the dark does.",
+  "whom.i28": "What belongs on the label too? Tap one. Then tap the check mark.",
+  "whom.i28.why": "A work can be splendid and have a cruel story in it.",
+  "whom.i29": "How did he mean it? Tap one. Then tap the check mark.",
+  "whom.i29.why": "It was a word of blame. Only later did it become the name of a period.",
+  "whom.i30": "What does that show? Tap one. Then tap the check mark.",
+  "whom.i30.why": "The artist can plan an effect. Each viewer brings something along."
+ }
+}

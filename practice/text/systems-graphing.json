@@ -1,0 +1,178 @@
+{
+ "title": "Systems by graphing",
+ "intro": "You are learning that where two lines cross, both equations are true.",
+ "errors": {
+  "trusts-the-drawing": {
+   "means": "A line drawn by hand may be off by half a square.",
+   "next": "Put the pair into both equations."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "checks-one-equation-only": {
+   "means": "The pair must fit both equations.",
+   "next": "Put it into the other equation too."
+  },
+  "takes-no-solution-as-zero": {
+   "means": "0 is a number like any other, not the same as no solution.",
+   "next": "Put 0 in and look."
+  },
+  "mixes-up-none-and-all": {
+   "means": "Parallel lines share no point, and one line written twice shares all its points.",
+   "next": "Compare the slopes, then the crossings with the y-axis."
+  },
+  "thinks-lines-always-cross": {
+   "means": "Parallel lines never meet, and one line in two forms meets everywhere.",
+   "next": "Compare the slopes and the crossings with the y-axis."
+  },
+  "thinks-same-intercept-means-parallel": {
+   "means": "Equal slopes make lines parallel, while an equal y-intercept is a common point.",
+   "next": "Compare the numbers at x."
+  },
+  "splits-the-pair": {
+   "means": "The pair belongs together and must fit each equation.",
+   "next": "Put both numbers into the first, then into the second."
+  },
+  "uses-one-rate-only": {
+   "means": "Both sides change at the same time.",
+   "next": "Make a table with both."
+  },
+  "looks-at-one-number-only": {
+   "means": "A total has a start and a rate.",
+   "next": "Work out both totals for 1, 5 and 10 months."
+  },
+  "reads-the-point-as-a-slope": {
+   "means": "A point tells a time and a place, not a speed.",
+   "next": "Say across first, then up."
+  },
+  "leaves-a-number-out": {
+   "means": "Each muffin costs something too.",
+   "next": "Write costs and income as two equations."
+  },
+  "changes-one-side-only": {
+   "means": "Both sides must be treated alike.",
+   "next": "Divide every term by the same number."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "read-the-crossing": {
+   "title": "Read the crossing",
+   "about": "This checks that you can read where two lines meet."
+  },
+  "one-none-or-all": {
+   "title": "One, none or all?",
+   "about": "This checks that you can tell how many solutions a system has."
+  },
+  "what-the-crossing-tells": {
+   "title": "What the crossing tells",
+   "about": "This checks that you know what a crossing means."
+  },
+  "two-jars-that-meet": {
+   "title": "Two jars that meet",
+   "materials": "squared paper, a ruler, a pencil; about 40 coins or buttons if you like",
+   "setup": "Jar A: {a}.\nJar B: {b}.\nx counts the days.",
+   "say": "1. Write an equation for each jar.\nCheck: {e}.\n2. Guess the day on which both hold the same.\n3. With a ruler, draw both lines on one sheet from day 0.\n4. Read the crossing as (day, coins).\n5. Test the pair in both equations.\nCheck: {s}.\n6. What is true before this day, and after it?\n7. Change one jar so the two never match. How do equation and drawing show it?",
+   "watch": [
+    {
+     "see": "If the pair fits one equation only:",
+     "means": "One line is off.",
+     "next": "Work out a third point of each line."
+    },
+    {
+     "see": "If the crossing lies between the squares:",
+     "means": "A point or the ruler may have slipped a little.",
+     "next": "Use sharper points, then let the equations decide."
+    },
+    {
+     "see": "If your new jars still meet:",
+     "means": "The daily numbers still differ.",
+     "next": "Give both the same daily change and another start."
+    },
+    {
+     "see": "If all fits:",
+     "means": "You found the pair and proved it.",
+     "next": "Make two jars that meet on day 10."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sygr.i1": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i1.why": "2 + 1 = 3 and −2 + 5 = 3. (1, 2) fits only the first, (3, 2) only the second.",
+  "sygr.i2": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i2.why": "The level line y = 6 meets the other where 2x = 6.",
+  "sygr.i3": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i3.why": "4 + 3 = 7 and 4 − 3 = 1. (5, 2) fits only the first.",
+  "sygr.i4": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i4.why": "Same slope, different crossings with the y-axis: parallel lines.",
+  "sygr.i5": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i5.why": "Half of the second is the first. It is one line.",
+  "sygr.i6": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i6.why": "Different slopes. Both cross the y-axis at 1, so the pair is (0, 1).",
+  "sygr.i7": "Where do the lines cross? Tap one. Then tap the check mark.",
+  "sygr.i7.why": "Both have y = 1 at x = 0. Only equal slopes would make them parallel.",
+  "sygr.i8": "What does this say about the equations? Tap one. Then tap the check mark.",
+  "sygr.i8.why": "The pair belongs together, and it lies on both lines.",
+  "sygr.i9": "What is the solution of their system? Tap one. Then tap the check mark.",
+  "sygr.i9.why": "No point lies on both. (0, 0) would be a point.",
+  "sygr.i10": "What should Ella do next? Tap one. Then tap the check mark.",
+  "sygr.i10.why": "A drawing can be off a little. The equations decide.",
+  "sygr.i11": "What is the exact x where they cross? Tap one. Then tap the check mark.",
+  "sygr.i11.why": "x + 2 = −2x + 3 gives 3x = 1. y is 7/3.",
+  "sygr.i12": "After how many hours do they hold the same? Tap one. Then tap the check mark.",
+  "sygr.i12.why": "100 + 80 = 180 and 220 − 40 = 180.",
+  "sygr.i13": "From when on is B cheaper? Tap one. Then tap the check mark.",
+  "sygr.i13.why": "Both cost 60 dollars after 5 months. Then B adds less each month.",
+  "sygr.i14": "What does the crossing tell? Tap one. Then tap the check mark.",
+  "sygr.i14.why": "They share the place at that time. Their speeds differ, or the lines would not cross.",
+  "sygr.i15": "Where do these two lines cross? Tap one. Then tap the check mark.",
+  "sygr.i15.why": "One is level, the other upright.",
+  "sygr.i16": "How many solutions does this system have? Tap one. Then tap the check mark.",
+  "sygr.i16.why": "Two upright lines side by side. x cannot be 2 and 7 at once.",
+  "sygr.i17": "Which second equation gives no solution? Tap one. Then tap the check mark.",
+  "sygr.i17.why": "Same slope, another crossing. The third is the same line.",
+  "sygr.i18": "Which second equation gives endlessly many solutions? Tap one. Then tap the check mark.",
+  "sygr.i18.why": "Divide by 3: y = 2x + 1.",
+  "sygr.i19": "Which second equation has exactly one common point with it? Tap one. Then tap the check mark.",
+  "sygr.i19.why": "Only a different slope makes them cross once.",
+  "sygr.i20": "How often can they cross? Tap one. Then tap the check mark.",
+  "sygr.i20.why": "Two common points would make them one line. Parallel lines never cross.",
+  "sygr.i21": "Is there a pair that solves all three equations? Tap one. Then tap the check mark.",
+  "sygr.i21.why": "Each crossing lies on two of the lines, not on the third.",
+  "sygr.i22": "Is (2, 2) the solution? Tap one. Then tap the check mark.",
+  "sygr.i22.why": "1 + 1 = 2 and −2 + 4 = 2.",
+  "sygr.i23": "Is (2, 5) the solution? Tap one. Then tap the check mark.",
+  "sygr.i23.why": "3 · 2 − 1 = 5, but 2 + 5 = 7. The solution is (3, 8).",
+  "sygr.i24": "What can you say? Tap one. Then tap the check mark.",
+  "sygr.i24.why": "They may meet beyond the edge of the paper.",
+  "sygr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i25.why": "The pair was read and then tested in both equations.",
+  "sygr.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i26.why": "Parallel lines share no point. There is no solution.",
+  "sygr.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i27.why": "For y = 2x the point is (1, 2), not (2, 1). The lines cross at (2, 4).",
+  "sygr.i28": "What does it mean? Tap one. Then tap the check mark.",
+  "sygr.i28.why": "At the crossing both amounts are equal. After it something is left over.",
+  "sygr.i29": "How many must be sold to cover the costs? Tap one. Then tap the check mark.",
+  "sygr.i29.why": "15 + 5 = 20 and 2 · 10 = 20.",
+  "sygr.i30": "What is k? Tap one. Then tap the check mark.",
+  "sygr.i30.why": "The slopes must be equal, and 3 is not −1."
+ }
+}

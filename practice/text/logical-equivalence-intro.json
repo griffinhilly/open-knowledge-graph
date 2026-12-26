@@ -1,0 +1,206 @@
+{
+ "title": "Logically equivalent",
+ "intro": "You are learning when two sentences say the same thing in every case. That lets you swap a clumsy rule for a clear one.",
+ "errors": {
+  "keeps-the-and": {
+   "means": "When a “not” goes in, “and” and “or” may need to change, and that step is easy to miss.",
+   "next": "Ask what it takes to break the sentence."
+  },
+  "turns-round": {
+   "means": "The same parts appear, so the backward if-sentence can feel the same.",
+   "next": "Keep the arrow straight. Which part comes after “if”?"
+  },
+  "denies-without-turning": {
+   "means": "Putting “not” into both parts can look like saying the same thing the other way.",
+   "next": "For an equivalent if-sentence, the two parts also change places."
+  },
+  "loses-a-not": {
+   "means": "A “not” may have been dropped or added, since several are easy to miscount.",
+   "next": "Write P and Q for the parts, then count each “not.”"
+  },
+  "same-looking": {
+   "means": "The same letters and signs may have made them look equivalent.",
+   "next": "Look for one row in which they differ."
+  },
+  "different-looking": {
+   "means": "The signs differ, so you may not expect the columns to meet.",
+   "next": "Work out the last column of each."
+  },
+  "taken-for-opposite": {
+   "means": "You may have looked at one row where the two differ.",
+   "next": "Look for a row in which they agree as well."
+  }
+ },
+ "tasks": {
+  "says-the-same": {
+   "title": "Same in every case",
+   "about": "This checks that you can find the sentence that is true in just the same cases."
+  },
+  "same-mixed-or-opposite": {
+   "title": "Compare the columns",
+   "about": "This checks that you can compare the last columns of two expressions."
+  },
+  "signs-and-rules": {
+   "title": "Make a rule clearer",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Here is a rule:\n{r}\n{p}",
+   "say": "1. Write the rule with letters and the signs ¬, ∧, ∨, →. Compare:\n{f}\n2. Write an easier version, then put it in signs too.\n3. Make a table for both, with all rows. Do the last columns agree?\n4. One good version is:\n{x}\n5. Does the first version stress something that yours does not? Equal in logic is not equal in tone.",
+   "watch": [
+    {
+     "see": "If your version sounds better but one row differs:",
+     "means": "Then it is a different rule.",
+     "next": "Turn that row into a little scene. What does each rule allow there?"
+    },
+    {
+     "see": "If you turned “not both” into “neither”:",
+     "means": "“Neither” forbids more.",
+     "next": "Try the case in which only one of the two is so."
+    },
+    {
+     "see": "If your version swaps the two parts of the if-sentence:",
+     "means": "That works only if each part also gains or loses a “not.”",
+     "next": "Test the case: first part true, second false."
+    },
+    {
+     "see": "If two of your versions agree with the rule:",
+     "means": "Many versions can.",
+     "next": "Keep the one that somebody in a hurry would understand."
+    }
+   ]
+  },
+  "a-chain-of-equals": {
+   "title": "A chain of equals",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Show this:\n“{c}”",
+   "say": "1. Your tools:\n¬¬P ≡ P\nP → Q ≡ ¬P ∨ Q\n¬(P ∧ Q) ≡ ¬P ∨ ¬Q\n¬(P ∨ Q) ≡ ¬P ∧ ¬Q\nParts of “or” and of “and” may change places.\nIn a row of only “or,” the parentheses may move.\nP ∧ (Q ∨ R) ≡ (P ∧ Q) ∨ (P ∧ R)\nA part of an “or” that is never true may go.\n2. Start with the left side. Change one thing per line and name the tool.\n3. Stop at the right side. Compare:\n{x}\n4. Check with a table: 4 rows for two letters, 8 for three.\n5. Which way tells you why it holds?",
+   "watch": [
+    {
+     "see": "If you changed two things in one line:",
+     "means": "A slip is then hard to find.",
+     "next": "Write one line more."
+    },
+    {
+     "see": "If you got stuck:",
+     "means": "That is normal, since a chain does not show the next step.",
+     "next": "Turn each arrow into “not ..., or ...” first."
+    },
+    {
+     "see": "If your table disagrees with your chain:",
+     "means": "One of the two has a slip.",
+     "next": "Work out one row for every line and find where the value changes."
+    },
+    {
+     "see": "If your chain differs from the one shown:",
+     "means": "Many ways lead there.",
+     "next": "Check that each line has a tool written beside it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.i1": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i1.why": "“Not both” is true as soon as one of the two is missing.",
+  "g1.i2": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i2.why": "“Neither, nor” denies the one and the other.",
+  "g1.i3": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i3.why": "Both are broken by one case only: lamp on, nobody there.",
+  "g1.i4": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i4.why": "Both rule out the same case: rain, and we do not eat inside.",
+  "g1.i5": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i5.why": "Two times “not” brings you back.",
+  "g1.i6": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i6.why": "To deny “salty or not hot,” deny both parts. Two times “not” falls away.",
+  "g1.i7": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i7.why": "Each of the two is enough by itself.",
+  "g1.i8": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i8.why": "“Or” leaves no room for the case in which both are missing. She may do both.",
+  "g1.i9": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i9.why": "An “or” is broken only when both parts are false.",
+  "g1.i10": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i10.why": "Change places and deny both parts.",
+  "g1.i11": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i11.why": "Only “dog and cat” is ruled out. No pet at all is still allowed.",
+  "g1.i12": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i12.why": "Both speak only of the moments when he is tired and hungry at once.",
+  "g1.i13": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i13.why": "“And” breaks as soon as one part is false.",
+  "g1.i14": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i14.why": "The dog comes along whichever of the two it is.",
+  "g1.i15": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i15.why": "Change places and deny both parts: two times “not” falls away.",
+  "g1.i16": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i16.why": "Both rule out only this: at home and awake.",
+  "g1.i17": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i17.why": "The one case that is ruled out: locked, and no guard.",
+  "g1.i18": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i18.why": "For “and” the order makes no difference in the table.",
+  "g1.i19": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i19.why": "“On the roof and asleep” is a case of “on the roof.” It adds nothing.",
+  "g1.i20": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i20.why": "The two go together: both or none.",
+  "g1.i21": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i21.why": "Two ways are left: only Mia, or only Tom.",
+  "g1.i22": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i22.why": "One promise with two parts is the same as two promises.",
+  "g1.i23": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i23.why": "“Not neither” leaves three cases: the first, the second, or both.",
+  "g1.i24": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i24.why": "Both rule out one case: no boiling, and yet the egg is done.",
+  "g1.i25": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i25.why": "In logic an if-sentence is false in one case only: the first part true, the second false.",
+  "g1.i26": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i26.why": "Monday is certain. One of the other two comes along, or both do.",
+  "g1.i27": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i27.why": "Well or not well: there is no third way. So the coming is certain.",
+  "g1.i28": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i28.why": "Just one of the two colors: red goes with “not blue,” both ways.",
+  "g1.i29": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i29.why": "Change places and deny both parts. The denied “or” becomes “neither, nor.”",
+  "g1.i30": "Which sentence is true in just the same cases? Read “or” so that both may be true, and “if” as in logic. Tap one. Then tap the check mark.",
+  "g1.i30.why": "“Or” is denied by denying both.",
+  "g2.r1": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r2": "With P true, Q false, the first is false and the second true. But with P true, Q true both are true.",
+  "g2.r3": "The first column is T F T T, the second F T F F: always the other one.",
+  "g2.r4": "Both columns, for TT, TF, FT, FF: F T T T.",
+  "g2.r5": "With P true, Q false, the first is true and the second false. But with P true, Q true both are false.",
+  "g2.r6": "Both columns, for TT, TF, FT, FF: F F F T.",
+  "g2.r7": "The first column is F F F T, the second T T T F: always the other one.",
+  "g2.r8": "The first column is T F F F, the second F T T T: always the other one.",
+  "g2.r9": "The first column is T T T F, the second F F F T: always the other one.",
+  "g2.r10": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2.r11": "The first column is F F T F, the second T T F T: always the other one.",
+  "g2.r12": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r13": "With P true, Q false, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r14": "Both columns, for TT, TF, FT, FF: T T F T.",
+  "g2.r15": "Both columns, for TT, TF, FT, FF: F T T T.",
+  "g2.r16": "The first column is F T T T, the second T F F F: always the other one.",
+  "g2.r17": "Both columns, for TT, TF, FT, FF: T T T F.",
+  "g2.r18": "The first column is T T T F, the second F F F T: always the other one.",
+  "g2.r19": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2.r20": "With P true, Q false, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r21": "The first column is T T F F, the second F F T T: always the other one.",
+  "g2.r22": "With P true, Q false, the first is false and the second true. But with P true, Q true both are true.",
+  "g2.r23": "With P false, Q true, the first is true and the second false. But with P true, Q true both are true.",
+  "g2.r24": "With P true, Q true, the first is false and the second true. But with P true, Q false both are false.",
+  "g2.r25": "The first column is T T F T, the second F F T F: always the other one.",
+  "g2.r26": "Both columns, for TT, TF, FT, FF: T T F T.",
+  "g2.r27": "Both columns, for TT, TF, FT, FF: T F F F.",
+  "g2.r28": "The first column is T F F T, the second F T T F: always the other one.",
+  "g2.r29": "Both columns, for TT, TF, FT, FF: F T T F.",
+  "g2.r30": "Both columns, for TT, TF, FT, FF: F T F F.",
+  "g2.r31": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r32": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r33": "The first column is T T F F, the second F F T T: always the other one.",
+  "g2.r34": "Both columns, for TT, TF, FT, FF: T T T F.",
+  "g2.r35": "The first column is T F F F, the second F T T T: always the other one.",
+  "g2.r36": "Both columns, for TT, TF, FT, FF: T F T T.",
+  "g2.r37": "With P true, Q true, the first is false and the second true. But with P true, Q false both are true.",
+  "g2.r38": "The first column is F T F F, the second T F T T: always the other one.",
+  "g2.r39": "The first column is T T F T, the second F F T F: always the other one.",
+  "g2.r40": "Both columns, for TT, TF, FT, FF: T T F F.",
+  "g2": "Work out both columns. How do the two go together? Tap one. Then tap the check mark.",
+  "g2.s": "equivalent: they agree in every row",
+  "g2.d": "mixed: they agree in some rows and differ in others",
+  "g2.o": "opposite: they differ in every row"
+ }
+}

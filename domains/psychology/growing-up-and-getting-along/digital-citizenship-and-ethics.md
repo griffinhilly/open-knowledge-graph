@@ -20,63 +20,87 @@ status: draft
 # Digital Citizenship and Ethics
 
 ## Core Idea
-Digital citizenship means behaving responsibly, ethically, and safely in online spaces. This includes thinking before you post (would you say this to someone's face?), protecting your privacy and others', understanding that online actions have real-world consequences, and standing up against cyberbullying. The same values that make you a good person offline — respect, empathy, honesty — apply online, even when anonymity makes it tempting to act differently.
+Online you have to do with real people, even if you do not see them. Before you post or share, ask: is it true, and is it mine to share? Ask whom it could hurt, and whether you would stand by it. Mistakes happen, and most can be made smaller if you act without waiting. If somebody threatens you or presses you for pictures, it is not your fault, and there is help now.
 
 ## How It's Best Learned
-Analyze real cases of digital behavior gone wrong (without shaming individuals) and discuss what could have been done differently. Create a personal digital citizenship code. Discuss digital footprints — how what you post today can affect you years later. Practice evaluating online information for accuracy and bias.
+1. Take this post: “They are going to close the pool! Pass it on!”
+2. Ask: who says so? How do they know? What does the pool itself say?
+3. Now take a photo of three friends, one of them with closed eyes. Whose yes do you need?
+4. Write a sentence with which you ask for it, and one with which you accept a no.
+5. Invent a mistake, such as a false rumor that you have shared.
+6. Write the correction in two sentences, for the same place.
+7. Write down two adults to whom you could go if something online frightens you.
+
+If you are stuck, imagine that the person it is about stands beside you and reads along.
+
+Use invented cases. Nobody has to show their own messages.
 
 ## Common Misconceptions
-- Thinking that what you do online does not count because it is not 'real life'; online actions have real consequences for real people.
-- Believing that if you delete something, it is gone forever; screenshots and archives can preserve anything shared online.
-- Assuming that anonymous behavior online has no impact; cyberbullying and harassment cause real psychological harm regardless of anonymity.
+- “It is only the internet.” The person at the other end is real.
+- “If it is true, I may share it.” Why Paul was in the hospital is true, and it belongs to Paul.
+- Some say that “deleting is useless, for the net forgets nothing.” Copies may exist, but deleting still makes it smaller, and there is help to get pictures removed.
+- “Whoever sent a picture is to blame for the threat.” In fact, the one who threatens is to blame.
+- “I only passed it on.” That is how a rumor grows.
 
 ## Questions
 
 ```yaml
-- question: "What does digital citizenship mean?"
+- question: "Ina knows from her mother why Paul was in the hospital. She writes it in the class chat. It is true. What is wrong?"
   type: multiple-choice
   options:
-    - "Having a computer and internet"
-    - "Being responsible, respectful, and ethical when you use technology and social media"
-    - "Never going online"
-    - "Anything goes on the internet with no consequences"
+  - "Nothing, since it is true"
+  - "It is Paul’s to tell, not hers"
+  - "It should have had a source"
+  - "It ought to go to his friends only"
   answer: 1
-  explanation: "Digital citizenship means using technology in ways that are responsible, respectful, safe, and honest — the same values that matter offline."
+  explanation: "True is not enough. What concerns Paul’s health is his to share, or not."
 
-- question: "Once you post something online, you can always delete it and it will be completely gone."
-  type: true-false
-  answer: false
-  explanation: "False. Even deleted posts can be screenshot, shared, or recovered. It's better to assume anything you post could last forever."
-
-- question: "It's okay to cyberbully someone if you're doing it anonymously or as a joke."
-  type: true-false
-  answer: false
-  explanation: "False. Anonymous bullying or 'joking' cruelty is still harmful and wrong. The person still feels hurt, and it's still your responsibility."
-
-- question: "What is a good digital citizenship practice?"
+- question: "Somebody writes, “Pay $200, or I will send your picture to all your friends.” What is the best first step?"
   type: multiple-choice
   options:
-    - "Share other people's personal information without asking"
-    - "Think before you post, consider how your words affect others, and respect privacy"
-    - "Believe everything you see online"
-    - "Use the same password for everything"
-  answer: 1
-  explanation: "Good digital citizenship includes thinking before posting, respecting others' privacy and feelings, and being skeptical of information."
+  - "Pay, so that it is over quickly"
+  - "Delete it all and tell nobody"
+  - "Pay nothing and tell an adult"
+  - "Send a threat of your own"
+  answer: 2
+  explanation: "The one who threatens is to blame, not you. Paying rarely stops it. Keep the messages as proof. In the US there is help at report.cybertip.org and at 1-800-843-5678, day and night."
 
-- question: "Describe one way you could be a more ethical digital citizen."
+- question: "If you write “if it is true” below a rumor, you are not spreading it."
+  type: true-false
+  answer: false
+  explanation: "It reaches new people all the same. Look for the source first, or ask without passing it on."
+
+- question: "Deleting a post that you regret makes sense, even if somebody may have a copy."
+  type: true-false
+  answer: true
+  explanation: "Fewer people see it. Then tell the person concerned and correct what was false."
+
+- question: "You have shared a rumor about a teacher. Now you learn that it is false. What do you do?"
   type: short-answer
-  answer: "Examples: Think before posting mean comments. Respect others' privacy by not sharing their info. Check sources before sharing 'facts.' Tell an adult if you see cyberbullying. Use strong, unique passwords. Don't impersonate others online."
-  explanation: "Good answers show specific actions that reflect respect, honesty, and care for others — the same values that matter in face-to-face relationships."
+  answer: "Delete it, correct it in the same place where you shared it, and tell the teacher that you are sorry."
+  explanation: "Those who read the false one should have a chance to read the true one. Only deleting it in silence leaves the rumor in their heads."
 ```
 
 ## Explainer
 
-**Digital citizenship** is basically being a good person online. The internet can feel like a different world from real life, but the values that matter off-screen matter on-screen too. Kindness, honesty, respect for others, and thinking about consequences — they all apply when you're texting, posting, gaming, or scrolling.
+At eight in the evening a message arrives: “The pool is closing for good! Pass it on!” At nine half the town knows it. At ten the pool writes: we are closed on Monday for cleaning.
 
-**The permanence problem**: Things you post can last forever, even if you delete them. Someone can screenshot, save, or share what you write. Before you post something mean, embarrassing, or overly personal, ask: 'Would I be okay if this popped up three years from now at a job interview? What if everyone at school saw this?' If the answer is no, don't post it.
+Before you post or share, ask four questions. Is it true? Is it mine to share? Whom could it hurt? Would I stand by it?
 
-**Cyberbullying has real consequences**. Typing mean comments or sending cruel messages from your phone feels different than saying something mean face-to-face, but it's not. The person on the other end *feels* that hurt. Cyberbullying can follow someone for years, damage their mental health, and, in some cases, get you in legal trouble. Anonymity doesn't make cruelty okay — it just makes you invisible to the person you're hurting.
+To check whether it is true, ask who says so. Ask how they know and what others say. Old pictures and pictures made by programs can look quite real.
 
-**Information online is not always true**. People exaggerate on social media. Fake news spreads. Ads try to convince you of things. Not everything you see online is real or reliable. Before you share a 'fact' or believe a story, think: Where did this come from? Is the source reliable? Is this actually true, or just what someone wanted me to believe? Being a good digital citizen means being skeptical.
+Here is one example from start to end. Mo has a funny photo of three friends.
 
-**Privacy and security matter**. Respect others by not sharing their personal information, their location, or embarrassing photos without permission. Protect yourself by using strong passwords (different ones for different sites), not oversharing personal details, and being careful about who you talk to. Being a good digital citizen means protecting yourself and others from harm.
+Is it true? Yes. Is it Mo’s? Mo took it, but it shows other people.
+
+Whom could it hurt? One friend has closed eyes and may be laughed at. Would Mo stand by it? Only if the friends know.
+
+So Mo asks. Two say yes, and one says no. Mo cuts that friend out, or leaves the photo where it is.
+
+If something has gone wrong, delete it, tell the person and correct it in the same place. Deleting does not reach every copy, and it still helps.
+
+If others are being hurt, write to the person, “I have seen it. Are you all right?” Then tell somebody who can stop it.
+
+Somebody may threaten you with a picture, ask for one or want to meet you in secret. It is not your fault, also if you answered or sent something. Send nothing more, pay nothing and do not go. Keep the messages, report and block. Tell an adult now, and if the first does not help, another. In the US, go to report.cybertip.org or call 1-800-843-5678, day and night. The site takeitdown.ncmec.org helps to get pictures removed, free and without your name.
+
+If somebody writes that they want to die, or you think of it yourself, tell a grown-up now. In the US, call or text 988, day or night. Call 911 if there is danger now. Outside the US, call the emergency number of your country.

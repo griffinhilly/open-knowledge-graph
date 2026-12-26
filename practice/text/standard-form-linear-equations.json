@@ -1,0 +1,150 @@
+{
+ "title": "Standard form",
+ "intro": "You are learning the form Ax + By = C and what it makes easy.",
+ "errors": {
+  "reads-a-coefficient-as-an-intercept": {
+   "means": "The number at x or y is not a crossing: the total must first be divided by it.",
+   "next": "Put 0 in for the other letter."
+  },
+  "mixes-up-count-and-price": {
+   "means": "The number is the price of one, and the letter is how many.",
+   "next": "Write “x is the number of …”."
+  },
+  "moves-a-term-without-changing-its-sign": {
+   "means": "A term taken away on both sides shows up with the opposite sign.",
+   "next": "Write the step under both sides."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "forgets-that-things-are-whole": {
+   "means": "Some things come only whole.",
+   "next": "Ask whether you can buy or count that."
+  },
+  "changes-one-side-only": {
+   "means": "Both sides must be treated alike.",
+   "next": "Test one point in both equations."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "slope-hidden-in-the-form": {
+   "title": "The hidden slope",
+   "about": "This checks that you can find the slope from this form."
+  },
+  "where-it-meets-the-axes": {
+   "title": "Where it meets the axes",
+   "about": "This checks that you can find the crossings."
+  },
+  "two-kinds-one-total": {
+   "title": "Two kinds, one total",
+   "about": "This checks that you can use this form in stories and rewrite it."
+  },
+  "all-the-ways-with-two-coins": {
+   "title": "All the ways with two coins",
+   "materials": "coins or paper circles marked with their value, squared paper, a pencil",
+   "setup": "x {p} and y {q} make exactly {t} cents.",
+   "say": "1. Write the equation.\nCheck: {e}.\n2. Find all ways with whole coins. Begin with no {q} and go in order.\n3. How many ways are there?\nCheck: {n}: {w}.\n4. Mark each way as a point (x, y). What do you see?\n5. Find both crossings from the equation.\n6. What does a step between points mean in coins?\nCheck: {s}.\n7. Is every point of the line a way to pay? Write two sentences.",
+   "watch": [
+    {
+     "see": "If some ways are missing:",
+     "means": "Your list was not made in order.",
+     "next": "Go up by one {q_one} at a time."
+    },
+    {
+     "see": "If your points do not lie on one line:",
+     "means": "One way has a wrong value.",
+     "next": "Add up its cents again."
+    },
+    {
+     "see": "If a crossing is no way with whole coins:",
+     "means": "The line crosses there, but part of a coin does not exist.",
+     "next": "Say what the equation allows and what the story allows."
+    },
+    {
+     "see": "If all ways lie on the line:",
+     "means": "The equation holds them together.",
+     "next": "Count the ways for twice the sum."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stan.i1": "Where does the line cross the x-axis? Tap one. Then tap the check mark.",
+  "stan.i1.why": "Put y = 0: 4x = 24.",
+  "stan.i2": "Where does the line cross the y-axis? Tap one. Then tap the check mark.",
+  "stan.i2.why": "Put x = 0: −2y = 20.",
+  "stan.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "stan.i3.why": "5 · 3 = 15 and 3 · 5 = 15. In 3x + 5y = 15 the crossings are 5 and 3.",
+  "stan.i4": "Where does the line cross the axes? Tap one. Then tap the check mark.",
+  "stan.i4.why": "With x = 0 you get y = 0, so you need another point to draw it, such as (7, −2).",
+  "stan.i5": "Which one is the same line? Tap one. Then tap the check mark.",
+  "stan.i5.why": "Take y away and add 8 on both sides: 8 = 3x − y.",
+  "stan.i6": "Which one is the same line? Tap one. Then tap the check mark.",
+  "stan.i6.why": "Add 2x on both sides.",
+  "stan.i7": "What do you do first to get rid of the fraction? Tap one. Then tap the check mark.",
+  "stan.i7.why": "Then 3y = 2x − 12, and 2x − 3y = 12.",
+  "stan.i8": "Which one is another line? Tap one. Then tap the check mark.",
+  "stan.i8.why": "The left side was doubled, but the 7 was not.",
+  "stan.i9": "x is the number of grown-ups, y the number of children. Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i9.why": "Each grown-up brings 8 dollars, each child 5.",
+  "stan.i10": "Which pair is possible? Tap one. Then tap the check mark.",
+  "stan.i10.why": "24 + 25 = 49. (0, 9.8) fits the equation, but nobody buys 0.8 ticket.",
+  "stan.i11": "Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i11.why": "The value of one coin times how many there are.",
+  "stan.i12": "What does the crossing (12, 0) say? Tap one. Then tap the check mark.",
+  "stan.i12.why": "x comes first, and 12 · 5 = 60.",
+  "stan.i13": "You take one dime more. What must happen? Tap one. Then tap the check mark.",
+  "stan.i13.why": "The dime brings 10 cents, and two nickels are 10 cents.",
+  "stan.i14": "Which of these can you read off without any work? Tap one. Then tap the check mark.",
+  "stan.i14.why": "The number at x is the slope when y stands alone.",
+  "stan.i15": "Which of these is quickest to find? Tap one. Then tap the check mark.",
+  "stan.i15.why": "30/6 = 5 on the x-axis, 30/5 = 6 on the y-axis.",
+  "stan.i16": "What is the slope? Tap one. Then tap the check mark.",
+  "stan.i16.why": "5y = −6x + 30, then divide by 5.",
+  "stan.i17": "What is the slope? Tap one. Then tap the check mark.",
+  "stan.i17.why": "By = −Ax + C, then divide by B.",
+  "stan.i18": "Is this in standard form? Tap one. Then tap the check mark.",
+  "stan.i18.why": "1x + 0y = 4, an upright line. This form can write every line.",
+  "stan.i19": "Many books want a positive number at x. What do you get? Tap one. Then tap the check mark.",
+  "stan.i19.why": "Multiply every term by −1, on both sides.",
+  "stan.i20": "Which one is the same line with whole numbers? Tap one. Then tap the check mark.",
+  "stan.i20.why": "Multiply every term by 4.",
+  "stan.i21": "What do you know about their graphs? Tap one. Then tap the check mark.",
+  "stan.i21.why": "Twice every term keeps every point: (6, 0) and (0, 4) lie on both.",
+  "stan.i22": "What does the test say? Tap one. Then tap the check mark.",
+  "stan.i22.why": "x = −1 gives −3, y = 5 gives 10.",
+  "stan.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i23.why": "Taking 2x away gives −2x + 10. The line is y = (2/5)x − 2.",
+  "stan.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i24.why": "−x is divided by 4 as well: y = −(1/4)x + 2.",
+  "stan.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i25.why": "Every term was doubled. Then 2y and 6 went to the other sides.",
+  "stan.i26": "Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i26.why": "Miles of the walk plus miles of the ride.",
+  "stan.i27": "Which pair fits? Tap one. Then tap the check mark.",
+  "stan.i27.why": "6 + 20 = 26.",
+  "stan.i28": "Why is there no way with whole boxes? Tap one. Then tap the check mark.",
+  "stan.i28.why": "6x and 4y are even, and so is their sum. 35 is odd.",
+  "stan.i29": "What is x? Tap one. Then tap the check mark.",
+  "stan.i29.why": "2x + 10 = 20, so 2x = 10.",
+  "stan.i30": "What is quicker? Tap one. Then tap the check mark.",
+  "stan.i30.why": "14/7 = 2 and 14/2 = 7. Two points give the line, a third is a check."
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "topic": "perlocutionary-effects",
+ "learner": "self",
+ "understand": {
+  "q": "what do words bring about in the people who hear them, and how much of that is in the speaker's hands?",
+  "three": "three things in one utterance: the saying (how, with which words), what one does in saying it (warn, promise), what comes of it in the hearer (convince, frighten, cheer up)",
+  "word": "the third is called the perlocutionary effect (J. L. Austin)",
+  "test": "“She warned them, but they did not care” is fine; “She convinced them, but they did not believe it” is not; “I hereby convince you” does not work",
+  "aim": "effects can come as intended, fail to come, or come unintended; so nobody has them fully in hand",
+  "care": "but one can often foresee them; how far a speaker answers for them is a serious question, left open here",
+  "twin": "austin-speech-acts asks if the act itself comes off; here the act has been done, and the question is what follows"
+ },
+ "can": {
+  "verb": {
+   "claim": "recognize",
+   "does": "tells verbs for acts, effects and manner apart"
+  },
+  "aim": {
+   "claim": "explain",
+   "does": "says if an effect was intended and if it came"
+  },
+  "hearers": {
+   "claim": "transfer",
+   "does": "finds the effects of one sentence on five hearers"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "tests pairs of verbs and finds more"
+  }
+ },
+ "errors": {
+  "takes-it-for-the-act": {
+   "looks": "takes it for an act of the speaker",
+   "suggests": "the speaker is the subject of the sentence",
+   "next": "ask: can it be so if the hearer is left quite cold?"
+  },
+  "takes-it-for-the-effect": {
+   "looks": "takes it for an effect",
+   "suggests": "something will most likely happen in the hearer as well",
+   "next": "try: “..., but nobody cared.” Does it still make sense?"
+  },
+  "takes-it-for-the-manner": {
+   "looks": "takes it for the way of speaking",
+   "suggests": "one can picture the voice",
+   "next": "ask: could it be done in writing too?"
+  },
+  "sees-a-hit": {
+   "looks": "says that it came as intended",
+   "suggests": "something did happen",
+   "next": "ask: is it what the speaker was after?"
+  },
+  "sees-a-miss": {
+   "looks": "says that it did not come",
+   "suggests": "it did not end well, or the end seems odd",
+   "next": "ask: what did the speaker want? did it happen?"
+  },
+  "sees-a-side-effect": {
+   "looks": "says that it was not intended",
+   "suggests": "the effect surprises",
+   "next": "look for the words that tell what the speaker wanted"
+  }
+ },
+ "tasks": [
+  {
+   "id": "done-by-the-speaker-or-in-the-hearer",
+   "can": "verb",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "vrb",
+    "groups": {
+     "d": "as soon as the other has understood the words",
+     "e": "only when something happens in the hearer",
+     "h": "it tells only how the voice was used"
+    },
+    "items": [
+     {
+      "t": "Ada WARNED the hikers of the bull.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Omar PROMISED his aunt to write.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The guard ORDERED them to leave the ice.",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Mia INVITED the new neighbors.",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Tom APOLOGIZED to his sister.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Kim ASKED the man for the way.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The doctor ADVISED Grandpa to rest.",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Rosa CONGRATULATED the winner.",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Ivo TOLD them that the bridge was closed.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The boss FORBADE them to use the crane.",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Lu THANKED the driver.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "e": "takes-it-for-the-effect",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Ada CONVINCED the hikers that the bull was dangerous.",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Omar CALMED his aunt with a few words.",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The guard FRIGHTENED them with his shout.",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Mia CHEERED UP the new neighbors with a joke.",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Tom INSPIRED his sister to take up the drum.",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Kim ANNOYED the man with ten questions.",
+      "g": "e",
+      "w": "r17",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The doctor GOT Grandpa TO rest for a week by talking to him.",
+      "g": "e",
+      "w": "r18",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Rosa BORED the winner with a long speech.",
+      "g": "e",
+      "w": "r19",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Ivo SURPRISED them with the news about the bridge.",
+      "g": "e",
+      "w": "r20",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "The boss IMPRESSED them with her answer.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Lu AMUSED the driver with a story.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "h": "takes-it-for-the-manner"
+      }
+     },
+     {
+      "t": "Ada WHISPERED something about a bull.",
+      "g": "h",
+      "w": "r23",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Omar STAMMERED a few words to his aunt.",
+      "g": "h",
+      "w": "r24",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "The guard SHOUTED across the ice.",
+      "g": "h",
+      "w": "r25",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Mia MUMBLED her name.",
+      "g": "h",
+      "w": "r26",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Tom SANG his answer.",
+      "g": "h",
+      "w": "r27",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Kim PRONOUNCED the man's name with a long “o.”",
+      "g": "h",
+      "w": "r28",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "The doctor SPOKE slowly and in a low voice.",
+      "g": "h",
+      "w": "r29",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Rosa RATTLED OFF the names of all the winners.",
+      "g": "h",
+      "w": "r30",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Ivo SPELLED the word “bridge.”",
+      "g": "h",
+      "w": "r31",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "The boss HISSED two words into the telephone.",
+      "g": "h",
+      "w": "r32",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     },
+     {
+      "t": "Lu CROAKED a greeting, hoarse as she was.",
+      "g": "h",
+      "w": "r33",
+      "e": {
+       "d": "takes-it-for-the-act",
+       "e": "takes-it-for-the-effect"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "aimed-and-hit",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "aim",
+    "groups": {
+     "h": "it came as intended",
+     "m": "it was intended and did not come",
+     "u": "it came without being intended"
+    },
+    "items": [
+     {
+      "t": "Mom tells a story, so that the little one will fall asleep. After three pages he is asleep.",
+      "g": "h",
+      "w": "r1",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "“Look, a rainbow!” says Leo, to take his friend's mind off her sore knee. She looks up and forgets it for a while.",
+      "g": "h",
+      "w": "r2",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The coach praises the shy goalkeeper before the game to give her courage. She walks onto the field with her head up.",
+      "g": "h",
+      "w": "r3",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "“There is cake in the kitchen,” calls Dad. He wants the kids to come in, and they come running.",
+      "g": "h",
+      "w": "r4",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The guide lowers his voice to make the group curious. They crowd closer to hear what comes next.",
+      "g": "h",
+      "w": "r5",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Tess explains the rule with nuts, so that her brother will understand it. “Oh, so that is how it works!” he says.",
+      "g": "h",
+      "w": "r6",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The seller wants people to laugh and stop at his stand. He calls: “Carrots, sharper than all my jokes!” Six people stop, laughing.",
+      "g": "h",
+      "w": "r7",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Kai begs for one more song. He would love to make Grandma sing. Grandma sighs and sings.",
+      "g": "h",
+      "w": "r8",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The speaker wants to win people for the new park. After the speech forty of them sign.",
+      "g": "h",
+      "w": "r9",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Nia says sorry and hopes that Ben will not be angry any more. Ben nods, and they go swimming together.",
+      "g": "h",
+      "w": "r10",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "“I would not dare to sing alone,” says Ina to her brother, to spur him on. At once he signs up for the solo.",
+      "g": "h",
+      "w": "r11",
+      "e": {
+       "m": "sees-a-miss",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Dad sings, so that the baby will calm down. The baby cries even louder.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Leo tells his best joke to cheer up the class. Nobody laughs, and someone yawns.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The mayor explains for an hour why the bridge must close. In the end nobody is convinced.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "“Boo!” cries Kim from behind the door, to scare her uncle. He goes on drinking his tea.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The guide wants to hurry the group: “The last boat leaves at five!” They stroll on and look at the ducks.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Ada praises the soup to get a second plate. “I am glad,” says the cook and puts the pot away.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Omar tells his sister how lovely the lake is, so that she will come along. “Have fun!” she says and stays in bed.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "The teacher tells of her trip to make the class want to travel. When she looks up, two of them are doodling, and the rest are watching the clock.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "“You can do it,” says Rosa, to give her friend courage. The friend shakes her head and sits down again.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Mr. Lund explains the machine, so that Ivo can use it alone. An hour later Ivo asks which button is the first.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "An ad is to make people buy blue bread. After a month the bread is still on the shelf.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "h": "sees-a-hit",
+       "u": "sees-a-side-effect"
+      }
+     },
+     {
+      "t": "Mia only asks what time it is. The old man bursts into tears: his watch was his brother's.",
+      "g": "u",
+      "w": "r23",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "“My train is at six,” says the guest, because Tom has asked. Tom takes fright: he has to catch the same one!",
+      "g": "u",
+      "w": "r24",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "Lu reads the menu aloud for her grandmother. At the next table three people get hungry and order fish.",
+      "g": "u",
+      "w": "r25",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "The teacher mentions in passing that she once kept bees. Years later Sol becomes a beekeeper because of it.",
+      "g": "u",
+      "w": "r26",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "Finn tells about his trip and has no idea that Kim was not allowed to go. Kim goes quiet and sad.",
+      "g": "u",
+      "w": "r27",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "The clerk reads out the numbers, as he does each day. A baby in the hall laughs and laughs at his voice.",
+      "g": "u",
+      "w": "r28",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "“The house is from 1850,” says the agent, because somebody has asked. The visitors think of ghosts and shiver.",
+      "g": "u",
+      "w": "r29",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "Ben hums while he is washing up. His neighbor, who has heard it through the wall, at last remembers the song that she has been looking for.",
+      "g": "u",
+      "w": "r30",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "The doctor tells a colleague a long Latin word. The patient overhears it and turns pale. It means a harmless mole.",
+      "g": "u",
+      "w": "r31",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "Ira asks a question because he has not understood. The whole class breathes easier: nobody else had either.",
+      "g": "u",
+      "w": "r32",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     },
+     {
+      "t": "Dad reads the weather report for the coast. His daughter starts to dream of ships.",
+      "g": "u",
+      "w": "r33",
+      "e": {
+       "h": "sees-a-hit",
+       "m": "sees-a-miss"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-words-five-hearers",
+   "can": "hearers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“There is a dog at the gate.”",
+      "x": "a boy who loves dogs: joy\nthe mail carrier: caution\nthe owner: relief, there he is!\nsomebody who has been bitten: fear\nthe painter: she gets her brush"
+     },
+     {
+      "s": "“The last bus has left.”",
+      "x": "a traveler: alarm\na host: joy, the guest will stay\na taxi driver: hope for a fare\na child in bed: nothing\nthe bus driver: time to go home"
+     },
+     {
+      "s": "“It will snow tonight.”",
+      "x": "a boy with a sled: joy\na farmer: worry about the blossoms\nthe snowplow driver: sets the alarm clock\na traveler: changes the plan\na dog: nothing"
+     },
+     {
+      "s": "“We are looking for someone who can sing.”",
+      "x": "a shy singer: a beating heart\nher friend: nudges her\nsomeone who sings badly: looks at the floor\na pianist: hopes to play along\nthe caretaker: thinks of the noise"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence: {s}",
+   "ask": "think of five people who hear it | write for each what the words bring about: a feeling, a thought, a deed | compare: {x} | the speaker did only one thing: told them something; mark which effects the speaker could have wanted, and which not | which effect could the speaker have foreseen? | does the speaker answer for the ones that could be foreseen? write one reason for and one against | change one word, so that one of the effects goes away",
+   "watch": [
+    {
+     "see": "all five react alike",
+     "means": "they are too much alike",
+     "next": "let one of them have had a bad experience, and one be waiting for just this"
+    },
+    {
+     "see": "you hold the speaker to blame for everything",
+     "means": "what nobody could know, nobody could avoid",
+     "next": "ask: what did the speaker know about this hearer?"
+    },
+    {
+     "see": "you say that words cannot do anything",
+     "means": "then look at the five again",
+     "next": "ask what each would have done without the sentence"
+    },
+    {
+     "see": "your example is about something that hurt you",
+     "means": "you need not write about it",
+     "next": "take another sentence; if it weighs on you, tell somebody whom you trust"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "try-or-succeed",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "“to argue” and “to convince”",
+      "x": "“She argued for an hour and convinced nobody.”"
+     },
+     {
+      "v": "“to threaten” and “to frighten”",
+      "x": "“The wolf in the play threatened them all and frightened nobody.”"
+     },
+     {
+      "v": "“to explain” and “to make clear”",
+      "x": "“He explained it twice, and it did not become clear to me.”"
+     },
+     {
+      "v": "“to comfort somebody with words” and “to say kind words”",
+      "x": "“He said many kind words, and they did not comfort her.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two verbs: {v}",
+   "ask": "which of the two can the speaker do alone, and for which is something needed in the hearer? | test: write “She ... but nothing happened in the other”; with which verb does it sound wrong? | compare: {x} | put “I hereby” before each: with which one does it work? | find two more pairs of this kind | a friend says: “I tried to convince you, so you have to be convinced.” What do you answer? | what can a speaker do to make the effect more likely, without tricks? write two things",
+   "watch": [
+    {
+     "see": "both verbs seem to work alone",
+     "means": "the second one sounds like praise for the first",
+     "next": "ask the hearer: did it work?"
+    },
+    {
+     "see": "“hereby” goes with neither",
+     "means": "not every act of speech has such a form",
+     "next": "use the other test"
+    },
+    {
+     "see": "you find no more pairs",
+     "means": "start from the effect: calm, proud, curious",
+     "next": "ask which speaking goes before it"
+    },
+    {
+     "see": "you write down a trick",
+     "means": "a trick works only as long as the other does not see it",
+     "next": "ask: could I tell the other what I am doing?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "law and free speech": "the old page claims more than it can show; left out",
+  "insults and threats as material": "only a wolf in a play",
+  "whether speakers answer for effects": "a card; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/",
+  "https://plato.stanford.edu/entries/pragmatics/"
+ ],
+ "lines": {
+  "vrb": "look at the verb in capitals. When does it apply?",
+  "vrb.d": "warning, asking, promising: the speaker has done it, whatever the hearer does next",
+  "vrb.e": "convincing, frightening, cheering up: without the effect it was not done",
+  "vrb.h": "whispering, stammering, shouting: neither act nor effect",
+  "vrb.r1": "they were warned even if they walked on",
+  "vrb.r2": "promised is promised, also if she does not believe it",
+  "vrb.r3": "the order was given, whether they obeyed or not",
+  "vrb.r4": "invited, even if they do not come",
+  "vrb.r5": "he has done it, also if she is still angry",
+  "vrb.r6": "asked, whether he knew it or not",
+  "vrb.r7": "advice is given, and he may ignore it",
+  "vrb.r8": "done with the words, even if the winner did not care",
+  "vrb.r9": "told, also if nobody believed him",
+  "vrb.r10": "it was forbidden, whether they liked it or not",
+  "vrb.r11": "thanked, whatever the driver felt",
+  "vrb.r12": "if they had not believed it, she would only have tried",
+  "vrb.r13": "she has to have become calmer",
+  "vrb.r14": "without fear there is no frightening",
+  "vrb.r15": "they had to feel better",
+  "vrb.r16": "she had to catch fire",
+  "vrb.r17": "the man had to be annoyed",
+  "vrb.r18": "he had to do it in the end",
+  "vrb.r19": "the winner had to be bored",
+  "vrb.r20": "if they had known it, it would not be a surprise",
+  "vrb.r21": "the impression arises in them",
+  "vrb.r22": "the driver had to find it funny",
+  "vrb.r23": "it says how loud she spoke",
+  "vrb.r24": "it says how the words came out",
+  "vrb.r25": "loud, and nothing more is told",
+  "vrb.r26": "it says that it was hard to hear",
+  "vrb.r27": "the voice, not the effect",
+  "vrb.r28": "it is about a sound",
+  "vrb.r29": "it is about speed and pitch",
+  "vrb.r30": "it says how fast she spoke",
+  "vrb.r31": "letter by letter: a way of saying it",
+  "vrb.r32": "it says how it sounded",
+  "vrb.r33": "the greeting aside, “croaked” is about the voice",
+  "aim": "what became of the effect?",
+  "aim.h": "the speaker wanted it, and it happened",
+  "aim.m": "the speaker wanted it, and it failed to happen",
+  "aim.u": "something happened that the speaker had not been after",
+  "aim.r1": "falling asleep was the aim",
+  "aim.r2": "to take her mind off it was the aim",
+  "aim.r3": "she got the courage that she was meant to get",
+  "aim.r4": "they are to come, and they come",
+  "aim.r5": "curiosity was wanted, and there it is",
+  "aim.r6": "understanding was the goal",
+  "aim.r7": "laughing and stopping, as planned",
+  "aim.r8": "she sings, as he had hoped",
+  "aim.r9": "they are won for it",
+  "aim.r10": "his anger is gone, as she had hoped",
+  "aim.r11": "she wanted to spur him on, and it worked",
+  "aim.r12": "calm was wanted, and it did not come",
+  "aim.r13": "he had hoped for laughter",
+  "aim.r14": "conviction was the aim",
+  "aim.r15": "he was to be scared and is not",
+  "aim.r16": "they were to go faster",
+  "aim.r17": "no second plate",
+  "aim.r18": "she was to come along",
+  "aim.r19": "they were to feel like traveling",
+  "aim.r20": "courage did not come",
+  "aim.r21": "he was to understand it and has not",
+  "aim.r22": "the buying did not happen",
+  "aim.r23": "she had wanted the time and nothing else",
+  "aim.r24": "the guest had meant to answer, not to frighten",
+  "aim.r25": "she was reading for her grandmother only",
+  "aim.r26": "nobody had planned that",
+  "aim.r27": "he did not want to make her sad",
+  "aim.r28": "he was not trying to be funny",
+  "aim.r29": "The agent only answered a question. Nobody was to be scared.",
+  "aim.r30": "he did not know that anyone was listening",
+  "aim.r31": "the patient was not meant to be scared",
+  "aim.r32": "he only wanted to understand",
+  "aim.r33": "he was reading about the weather"
+ }
+}

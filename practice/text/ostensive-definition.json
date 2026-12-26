@@ -1,0 +1,230 @@
+{
+ "title": "Meaning by pointing",
+ "intro": "You are learning what pointing can and cannot tell about a new word. That helps you teach and learn words well.",
+ "errors": {
+  "fits-only-some": {
+   "means": "You may have taken what stood out most in the first example.",
+   "next": "Go through all three. Does each one have it?"
+  },
+  "closes-too-early": {
+   "means": "One meaning was found first, so the search may have stopped there.",
+   "next": "After the first find, look on for another that fits."
+  },
+  "too-careful": {
+   "means": "Pointing can be tricky, so you may leave open what the examples settled.",
+   "next": "Check the second meaning in each example. Does it really stay?"
+  },
+  "taken-for-feature": {
+   "means": "A color or pattern may have caught your eye.",
+   "next": "Does the sentence say that a feature is meant?"
+  },
+  "taken-for-kind": {
+   "means": "Most words learned by pointing are words for kinds, so that may feel natural.",
+   "next": "Could you say “another one of these”?"
+  },
+  "taken-for-name": {
+   "means": "Only one thing is there, so the word can sound like its name.",
+   "next": "Would a second one like it have the same name?"
+  },
+  "taken-for-open": {
+   "means": "No sentence says it straight out, so it can seem open.",
+   "next": "Look at the small words, such as “a,” “this color,” “he” or “made of.”"
+  }
+ },
+ "tasks": {
+  "three-examples": {
+   "title": "Three pointings",
+   "about": "This checks that you can find what a new word can mean from three examples."
+  },
+  "what-kind-of-word": {
+   "title": "What sort of word?",
+   "about": "This checks that you can tell from the sentence what sort of word is explained."
+  },
+  "teach-without-words": {
+   "title": "Teach by pointing",
+   "materials": "a few small things from the room, paper and pencil",
+   "setup": "Your new word:\n{w}\nThings that could help:\n{m}",
+   "say": "1. Do not say what it means. Only point and say the word.\n2. Show one thing. Your partner writes three meanings that fit. Alone, write them as a stranger would.\n3. Show a second and a third. Which meanings fall away?\n4. What mistake could a good learner still make?\n5. Show something the word does not fit, and shake your head.\n6. An odd case:\n{a}\n7. Say one short sentence that settles it. Why does it work?",
+   "watch": [
+    {
+     "see": "If your partner guesses it at once:",
+     "means": "You both already shared an idea of what matters.",
+     "next": "Try a rarer meaning, such as “has an even number of corners.”"
+    },
+    {
+     "see": "If three examples still leave two meanings:",
+     "means": "That is normal.",
+     "next": "Choose a next thing that fits only one of the two."
+    },
+    {
+     "see": "If you began to talk:",
+     "means": "Then the finger did not do the work.",
+     "next": "Write down which words helped."
+    },
+    {
+     "see": "If the odd case starts a quarrel:",
+     "means": "Your own meaning was not settled there.",
+     "next": "Say how you want it here, since no one settles every case."
+    }
+   ],
+   "values": {
+    "a word for “something round”: rull": "A word for “something round”: rull.",
+    "coin, plate, ball, lid": "Coin, plate, ball, lid.",
+    "a word for “something that can hold water”: kesk": "A word for “something that can hold water”: kesk.",
+    "cup, spoon, bottle cap, bowl": "Cup, spoon, bottle cap, bowl.",
+    "a word for “two”: dov": "A word for “two”: dov.",
+    "two pencils, two shoes, your two hands": "Two pencils, two shoes, your two hands.",
+    "a word for “empty”: ulm": "A word for “empty”: ulm.",
+    "an empty glass, an empty page, an empty chair": "An empty glass, an empty page, an empty chair.",
+    "a word for “between”: sen": "A word for “between”: sen.",
+    "a coin between two books, your nose between your eyes": "A coin between two books, your nose between your eyes."
+   }
+  },
+  "a-visitor-points": {
+   "title": "A visitor points",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "{p}",
+   "say": "1. Write at least five things the word could be for. Compare:\n{x}\n2. What did you leave out? Think of number, stuff, color, place, name and “Look out!”\n3. Write a sentence that settles it. Compare:\n{s}\n4. Which part of the sentence did it?\n5. What must the listener already be able to do to understand it?\n6. In two sentences: why, in Wittgenstein’s view, can pointing not be the very first start of language?",
+   "watch": [
+    {
+     "see": "If you find only two meanings:",
+     "means": "The usual one is in the way.",
+     "next": "Go through the list: thing, part, color, shape, stuff, number, place, name."
+    },
+    {
+     "see": "If you say “But everybody knows what is meant!”:",
+     "means": "Mostly that is so.",
+     "next": "Ask what everybody already knows, and since when."
+    },
+    {
+     "see": "If you think that pointing is useless:",
+     "means": "It works every day.",
+     "next": "Notice that it works because so much else is already clear."
+    },
+    {
+     "see": "If you write “So nobody can learn a first word”:",
+     "means": "That does not follow.",
+     "next": "Add that the view means the finger alone does not do it."
+    }
+   ],
+   "values": {
+    "a visitor from far away points at your red bicycle and says: “Hool!”": "A visitor from far away points at your red bicycle and says: “Hool!”",
+    "you point at a white cat that is asleep on a chair and say “cat” to somebody who speaks no English": "You point at a white cat that is asleep on a chair and say “cat” to somebody who speaks no English.",
+    "a cook points into the pot and says: “Brunoise!”": "A cook points into the pot and says: “Brunoise!”",
+    "on a hike somebody points up and says: “Col!”": "On a hike somebody points up and says: “Col!”"
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i1.why": "All three have it. “one” fits only two of them.",
+  "g1.i2": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i2.why": "All three have it. “cup” fits only two of them.",
+  "g1.i3": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i3.why": "All three have it. “wooden” fits only two of them.",
+  "g1.i4": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i4.why": "All three have it. “cup” fits only two of them.",
+  "g1.i5": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i5.why": "Both fit all three examples. “ball” does not. One more example could settle it.",
+  "g1.i6": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Both fit all three examples. “wooden” does not. One more example could settle it.",
+  "g1.i7": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i7.why": "All three have it. “glass” fits only two of them.",
+  "g1.i8": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i8.why": "All three have it. “ball” fits only two of them.",
+  "g1.i9": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i9.why": "All three have it. “four” fits only two of them.",
+  "g1.i10": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Both fit all three examples. “green” does not. One more example could settle it.",
+  "g1.i11": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Both fit all three examples. “bowl” does not. One more example could settle it.",
+  "g1.i12": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Both fit all three examples. “tin” does not. One more example could settle it.",
+  "g1.i13": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i13.why": "All three have it. “green” fits only two of them.",
+  "g1.i14": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i14.why": "All three have it. “cup” fits only two of them.",
+  "g1.i15": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Both fit all three examples. “cup” does not. One more example could settle it.",
+  "g1.i16": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i16.why": "All three have it. “boat” fits only two of them.",
+  "g1.i17": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i17.why": "All three have it. “blue” fits only two of them.",
+  "g1.i18": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i18.why": "All three have it. “yellow” fits only two of them.",
+  "g1.i19": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Both fit all three examples. “bird” does not. One more example could settle it.",
+  "g1.i20": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i20.why": "All three have it. “two” fits only two of them.",
+  "g1.i21": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i21.why": "All three have it. “green” fits only two of them.",
+  "g1.i22": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i22.why": "All three have it. “clay” fits only two of them.",
+  "g1.i23": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i23.why": "Both fit all three examples. “one” does not. One more example could settle it.",
+  "g1.i24": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i24.why": "All three have it. “cup” fits only two of them.",
+  "g1.i25": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i25.why": "All three have it. “box” fits only two of them.",
+  "g1.i26": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i26.why": "Both fit all three examples. “three” does not. One more example could settle it.",
+  "g1.i27": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i27.why": "All three have it. “ring” fits only two of them.",
+  "g1.i28": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i28.why": "All three have it. “one” fits only two of them.",
+  "g1.i29": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i29.why": "Both fit all three examples. “bowl” does not. One more example could settle it.",
+  "g1.i30": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i30.why": "All three have it. “glass” fits only two of them.",
+  "g1.i31": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i31.why": "All three have it. “one” fits only two of them.",
+  "g1.i32": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i32.why": "Both fit all three examples. “paper” does not. One more example could settle it.",
+  "g1.i33": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i33.why": "Both fit all three examples. “black” does not. One more example could settle it.",
+  "g1.i34": "Somebody points three times. You know: the word is for a color, a stuff, a kind of thing or a number. What does it mean? Tap one. Then tap the check mark.",
+  "g1.i34.why": "All three have it. “cup” fits only two of them.",
+  "g2.r1": "“This color” says beforehand what sort of word is coming.",
+  "g2.r2": "“Made of” asks for a stuff.",
+  "g2.r3": "The sentence speaks of the stripes, not of the skirt.",
+  "g2.r4": "Something can be a little darker than a color, not than a wall in general.",
+  "g2.r5": "The word tells how the cup was finished. Another cup could be glazed.",
+  "g2.r6": "It stands in a row with gray and blue.",
+  "g2.r7": "A coat can be of a color, and the mane is compared with it.",
+  "g2.r8": "It stands beside cotton, which is a stuff.",
+  "g2.r9": "“The pattern” gives the sort of word.",
+  "g2.r10": "One can have several of them.",
+  "g2.r11": "Two things share the word because they are of one kind.",
+  "g2.r12": "“Any of those” speaks of a kind of bird.",
+  "g2.r13": "Many of them are there, and all are called so.",
+  "g2.r14": "“Such hats” means: this one and all like it.",
+  "g2.r15": "He has many of them.",
+  "g2.r16": "“Every stone with ...” gives the kind at once.",
+  "g2.r17": "“An oud”: one of many.",
+  "g2.r18": "It is set against another kind of seat.",
+  "g2.r19": "A brother with another name: so the word is for this dog alone.",
+  "g2.r20": "It is told of this one mountain only.",
+  "g2.r21": "One introduces a person by name.",
+  "g2.r22": "Each ship was given a name of its own.",
+  "g2.r23": "One street was named, not a kind of street.",
+  "g2.r24": "One doll has been called so since a certain day.",
+  "g2.r25": "Each star has its own.",
+  "g2.r26": "Each bell has its own name.",
+  "g2.r27": "One calls the cat by the word.",
+  "g2.r28": "It could be the name, the kind or the color.",
+  "g2.r29": "It could be red, box, wood, one or the name of the box.",
+  "g2.r30": "Two, nut, brown, round: all of it is possible.",
+  "g2.r31": "Color, wool, pattern or scarf: nothing decides.",
+  "g2.r32": "A stuff, a kind of tree, or perhaps a place? Without knowing the word, one cannot tell.",
+  "g2.r33": "House, roof, white, large: the sentence does not help.",
+  "g2.r34": "It could be the soup, the bowl, hot or red.",
+  "g2.r35": "The bird, the roof, far away, or a name.",
+  "g2.r36": "Saying it again does not tell what it is for.",
+  "g2.r37": "Three, blue, ball or round. More examples would help.",
+  "g2": "Somebody points at something and says this. What sort of word is the new word (or does the sentence leave it open)? Tap one. Then tap the check mark.",
+  "g2.f": "for a feature: a color, a pattern, a stuff",
+  "g2.k": "for a kind of thing",
+  "g2.n": "the name of just this one",
+  "g2.o": "the sentence leaves it open"
+ }
+}

@@ -21,30 +21,38 @@ status: validated
 # Metals, Nonmetals, and Metalloids
 
 ## Core Idea
-Elements on the periodic table can be broadly classified into three categories: metals, nonmetals, and metalloids. Metals (found on the left and center) are typically shiny, conduct heat and electricity well, and can be bent or shaped. Nonmetals (found on the right) tend to be dull, poor conductors, and brittle as solids. Metalloids (along the staircase boundary) have properties somewhere in between, which makes them useful in electronics as semiconductors.
+Elements fall into three kinds: metals, nonmetals and metalloids. Metals mostly shine, bend and carry current and heat well. Nonmetals mostly carry little current; many are gases, and the solid ones crumble. Metalloids such as silicon lie between, carrying a little current that can be tuned. There are exceptions: mercury is a liquid metal, and hydrogen stands at the left but is a nonmetal.
 
 ## How It's Best Learned
-Examine real samples or images of elements from each category — iron or copper (metals), sulfur or carbon (nonmetals), silicon (metalloid). Test or discuss conductivity, luster, and flexibility. Then locate each on the periodic table to see the spatial pattern.
+1. Write ten elements on paper slips.
+2. Look up each one. Is it solid, liquid or gas? Does it carry current? Does it bend or break?
+3. Sort the slips by these signs, not by their place in the table.
+4. Now find each one in the periodic table and draw the staircase, the zigzag line between the kinds.
+5. Look for the slips that surprised you, such as mercury, hydrogen or graphite.
+
+If you get stuck, ask first about electric current. Test nothing with a battery or an outlet, because the facts stand in tables. Never handle mercury or sodium.
 
 ## Common Misconceptions
-- Not all metals are hard and heavy — mercury is a liquid at room temperature, and sodium is soft enough to cut with a knife.
-- Not all nonmetals are gases — carbon and sulfur are solid nonmetals.
-- Metalloids are not a 50/50 blend of metal and nonmetal properties — they have their own distinct behavior, particularly as semiconductors.
-- The metal/nonmetal boundary is not a sharp dividing line — some elements near the boundary can behave more like metals or nonmetals depending on conditions.
+- “All metals are hard solids.” Mercury is a liquid, and sodium is soft.
+- “Nonmetals are gases.” Carbon and sulfur are solids, and bromine is a liquid.
+- “Shiny means metal.” Iodine and silicon gleam too.
+- “Metalloids are a mixture of metal and nonmetal.” Each one is a pure element.
+- “Left side means metal.” Hydrogen is the exception.
+- “The border is exact.” Books differ on a few elements.
 
 ## Questions
 
 ```yaml
-- question: "Which property is most characteristic of metals?"
+- question: "A gray, shiny element shatters under a hammer and carries only a little current. What is the best guess?"
   type: multiple-choice
-  options: ["They are brittle", "They are poor conductors of heat", "They conduct electricity well", "They are always gases at room temperature"]
-  answer: 2
-  explanation: "Metals are excellent conductors of electricity and heat. This is one of their defining characteristics, caused by the way metal atoms share electrons. Metals are generally not brittle (they are malleable), and most are solids at room temperature."
+  options: ["It is a metal, because it is shiny.", "It is a metalloid, because of all three signs.", "It is a nonmetal, because it is not a liquid.", "It is a noble gas, because it is an element."]
+  answer: 1
+  explanation: "Shine alone does not decide. Metals mostly bend and carry a lot of current. Brittle with a small current fits a metalloid such as silicon."
 
-- question: "Metalloids are found along the staircase-shaped boundary between metals and nonmetals on the periodic table."
+- question: "Every element on the far left side of the periodic table is a metal."
   type: true-false
-  answer: true
-  explanation: "The periodic table has a zigzag line (often called a staircase) running diagonally from boron to astatine. Elements along this boundary — such as boron, silicon, germanium, and arsenic — are metalloids. They have intermediate properties between metals and nonmetals."
+  answer: false
+  explanation: "Hydrogen stands at the top left, but it is a nonmetal gas. All others in the first column are metals."
 
 - question: "Why is silicon, a metalloid, used in computer chips?"
   type: short-answer
@@ -53,12 +61,30 @@ Examine real samples or images of elements from each category — iron or copper
 ```
 
 ## Explainer
-The periodic table contains more than 100 elements, but you can start making sense of them by sorting them into three broad categories: **metals**, **nonmetals**, and **metalloids**. This classification is based on physical and chemical properties, and the periodic table is arranged so you can see the grouping at a glance.
+Chemists know 118 elements, and most of them are metals. The metals fill the left side and the middle of the periodic table, the chart of the elements.
 
-**Metals** make up the majority of elements — roughly three-quarters of the periodic table. They occupy the left side and the middle of the table. You are surrounded by metals every day: iron in bridges, copper in electrical wires, aluminum in soda cans, gold in jewelry. Most metals share a set of recognizable properties. They are **shiny** (lustrous) when polished. They conduct **heat** and **electricity** very well, which is why copper and aluminum are used in wiring and cookware. They are **malleable** (can be hammered into sheets) and **ductile** (can be drawn into wires). Most metals are solids at room temperature, with mercury being the notable exception — it is a liquid.
+A metal carries current and heat well. It bends instead of shattering, and it often shines. Its atoms give their outer electrons away. Electrons are the tiny negative pieces of an atom.
 
-**Nonmetals** are found on the right side of the periodic table. They include familiar elements like oxygen, nitrogen, carbon, and sulfur. Nonmetals tend to have the opposite properties of metals: they are usually **dull**, **poor conductors** of heat and electricity, and **brittle** when solid. Many nonmetals are gases at room temperature (oxygen, nitrogen, helium), a few are solids (carbon, sulfur, phosphorus), and one — bromine — is a liquid. Despite being fewer in number, nonmetals are incredibly important. Oxygen and nitrogen make up almost all of the air you breathe, and carbon is the backbone of every living molecule.
+The nonmetals sit at the upper right. Eleven elements are gases, counting the noble gases. One nonmetal, bromine, is a liquid. Others are solids that mostly crumble.
 
-**Metalloids** occupy a narrow band along the staircase-shaped boundary between metals and nonmetals. Elements like **silicon**, germanium, boron, and arsenic fall in this zone. They have some properties of metals and some of nonmetals. The most important property of metalloids is that they are **semiconductors** — they conduct electricity better than nonmetals but not as well as metals. This makes them essential for modern electronics. Silicon, the second most abundant element in Earth's crust, is the basis of nearly every computer chip and solar cell in the world.
+Between the two lies a zigzag line called the staircase. The elements along it, such as silicon, are metalloids.
 
-Knowing whether an element is a metal, nonmetal, or metalloid gives you an instant set of predictions about how it behaves. When you see an unfamiliar element on the periodic table, just check which side of the staircase it falls on, and you already know a great deal about its physical and chemical personality.
+Now test an unknown gray, shiny lump.
+
+Test 1, shine: It gleams. So it could be a metal, a metalloid or a nonmetal such as iodine.
+
+Test 2, hammer: It shatters. So it is probably not a metal.
+
+Test 3, current: It carries a little. When an engineer adds a trace of another element, it carries much more.
+
+All three signs together point to a metalloid: silicon.
+
+Why does that matter? A computer chip needs tiny parts that switch current on and off. A stuff whose current can be tuned is just right for that.
+
+A cooking pan shows why these signs matter. Copper carries heat quickly, so it can go on the bottom. A plastic handle hardly passes heat on. For wires in a wall, copper is the usual choice, because it carries current with little loss.
+
+Some elements are odd ones. Mercury is a metal that flows. Sodium is a metal that a knife can cut. Graphite, a form of carbon, is a nonmetal that carries current. Hydrogen stands at the left but is a gas.
+
+The border is drawn by agreement. Books sort polonium differently.
+
+So do not trust one sign. Use several together.

@@ -1,0 +1,1019 @@
+{
+ "topic": "grice-conversational-implicature",
+ "learner": "self",
+ "understand": {
+  "gap": "what is said and what is meant can be two things; what a speaker suggests without saying it, H. P. Grice called an implicature (lectures of 1967, printed in 1975)",
+  "how": "we assume that the other wants to help the talk along; if the words alone do not fit, we look for what would make them fit",
+  "four": "four expectations (Grice called them maxims): say enough and not too much (quantity); say what you believe to be true (quality); keep to the point (relation); be clear (manner)",
+  "some": "“Some of the cookies are gone” suggests: not all; it does not say so",
+  "cancel": "the test: one can take a suggestion back without contradicting oneself (“some, in fact all”); what has been said one cannot take back like this",
+  "reword": "the suggestion mostly stays when one says the same thing in other words; it hangs on what is said and not on the wording",
+  "slip": "a listener can hear a suggestion that was not meant; asking helps",
+  "true": "somebody can mislead with true words; whether that is as bad as a lie is argued"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "tells apart what was said, what was suggested and what one adds oneself"
+  },
+  "maxim": {
+   "claim": "explain",
+   "does": "finds the expectation that a speaker plays with"
+  },
+  "cancel": {
+   "claim": "transfer",
+   "does": "uses the test of taking back to tell saying from suggesting"
+  },
+  "honest": {
+   "claim": "produce",
+   "does": "finds true sentences that mislead, and makes them honest"
+  }
+ },
+ "errors": {
+  "taken-for-said": {
+   "looks": "thinks that it was said",
+   "suggests": "one hears it so clearly that it seems to be in the words",
+   "next": "ask: could the speaker add “but that is not so” without contradiction?"
+  },
+  "taken-for-suggested": {
+   "looks": "thinks that it was suggested",
+   "suggests": "it would fit the scene",
+   "next": "ask: would a listener take it from these words, or do you add it yourself?"
+  },
+  "taken-for-neither": {
+   "looks": "thinks that it is not in the talk at all",
+   "suggests": "the words do not mention it",
+   "next": "ask: why does the speaker say just this, and no more?"
+  },
+  "taken-for-quantity": {
+   "looks": "thinks that too little or too much was said",
+   "suggests": "most hints leave something out",
+   "next": "ask: does the sentence answer the question, only too weakly?"
+  },
+  "taken-for-quality": {
+   "looks": "thinks that something plainly untrue was said",
+   "suggests": "the sentence sounds exaggerated",
+   "next": "ask: taken word for word, could it be true?"
+  },
+  "taken-for-relation": {
+   "looks": "thinks that the speaker has left the subject",
+   "suggests": "the answer comes in from the side",
+   "next": "ask: is it about something else, or about the same thing in an odd way?"
+  },
+  "taken-for-manner": {
+   "looks": "thinks that it is the roundabout wording",
+   "suggests": "the sentence is striking",
+   "next": "ask: would there be a much shorter way to say the same?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "said-suggested-or-neither",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "s": "said: it is in the words or follows from them",
+     "m": "suggested: one gathers it, and it could be taken back",
+     "n": "neither: the talk gives no ground for it"
+    },
+    "items": [
+     {
+      "t": "“Three of the five cookies are gone.” Claim: Two cookies are left.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“My brother is a baker in Lima.” Claim: The speaker has a brother.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“All windows are shut, the small one too.” Claim: The small window is not open.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Ira came before Kim, and Kim came before Leo.” Claim: Leo did not come before Ira.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Do you still have the bike?” “I sold it yesterday.” Claim: The bike was sold.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Nobody but Ana knew the code.” Claim: Ana knew the code.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“She has stopped collecting stamps.” Claim: She does not collect stamps any more.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“When did it rain?” “On Monday and on Tuesday.” Claim: It rained on Tuesday.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Do your sisters sing?” “Both of them do.” Claim: The speaker has two sisters.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“The lake is deeper than the pond, and the pond is three meters deep.” Claim: The lake is deeper than three meters.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“I am older than you.” Claim: You are younger than the speaker.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "m": "taken-for-suggested",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Some of the cookies are gone.” Claim: Not all of them are gone.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“How was the concert?” “The seats were comfortable.” Claim: The music was not very good.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Is there a shop near here?” “There is one around the corner.” Claim: As far as the speaker knows, it is open.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Are you coming to the lake?” “I have a cold.” Claim: The speaker is not coming.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Did you water the plants?” “I watered the ones in the kitchen.” Claim: The others are still dry.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“The soup is warm.” Claim: It could be hotter.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Kim opened the letter and began to cry.” Claim: Kim cried because of the letter.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Whose cup is this?” “Ben was sitting there.” Claim: It may be Ben's cup.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“I have two dollars on me.” Claim: The speaker is not carrying ten dollars.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“You may have the apple or the pear.” Claim: You may not have both.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“He tried to lift the box.” Claim: The box stayed on the floor.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-said",
+       "n": "taken-for-neither"
+      }
+     },
+     {
+      "t": "“Three of the five cookies are gone.” Claim: Ben took them.",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“How were the seats at the concert?” “Comfortable.” Claim: The seats were red.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“How are you?” “I have a cold.” Claim: The speaker does not like Kim.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“Is there a shop near here?” “There is one around the corner.” Claim: The shop sells fish.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“What does your brother do?” “He is a baker in Lima.” Claim: He is not married.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“The soup is warm.” Claim: The cook is in a bad mood.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“Both of my sisters sing.” Claim: They sing at weddings.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“I sold the bike yesterday.” Claim: The bike was blue.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“He tried to lift the box.” Claim: There were books in the box.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“Ira came before Kim.” Claim: Ira had taken the bus.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     },
+     {
+      "t": "“It rained on Monday and on Tuesday.” Claim: It will rain tomorrow.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "s": "taken-for-said",
+       "m": "taken-for-suggested"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-expectation",
+   "can": "maxim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "q": "to say enough (quantity)",
+     "t": "to say what one believes (quality)",
+     "r": "to keep to the point (relation)",
+     "m": "to be clear and brief (manner)"
+    },
+    "items": [
+     {
+      "t": "“How is the new teacher?” “She is punctual.”",
+      "g": "q",
+      "w": "r1",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“What do you think of my poem?” “It has twelve lines.”",
+      "g": "q",
+      "w": "r2",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Where does your uncle live?” “Somewhere in the south.”",
+      "g": "q",
+      "w": "r3",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Did you like the food?” “I liked the bread.”",
+      "g": "q",
+      "w": "r4",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Who was at the party?” “A few people.”",
+      "g": "q",
+      "w": "r5",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Rules are rules.”",
+      "g": "q",
+      "w": "r6",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“What did you do all day?” “This and that.”",
+      "g": "q",
+      "w": "r7",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“How did the team play?” “They were on the field for ninety minutes.”",
+      "g": "q",
+      "w": "r8",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Which book shall I read?” “One with pages.”",
+      "g": "q",
+      "w": "r9",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“A deal is a deal.”",
+      "g": "q",
+      "w": "r10",
+      "e": {
+       "t": "taken-for-quality",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "Tim has dropped the third plate. “You are a born waiter,” says Ada.",
+      "g": "t",
+      "w": "r11",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Did you tell me about the party?” “I have told you a million times!”",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "It is pouring. “Lovely weather for a picnic,” says Leo.",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Does your sister know a lot?” “My sister is a library on two legs.”",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“I am so hungry that I could eat the table.”",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“I have seen a ghost.” “Sure, and I am the queen of the moon.”",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Can you lift my suitcase?” “It is made of lead!”",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“He waited a hundred years for the bus.”",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“How was the test?” “It was a piece of cake.”",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Oh, thank you for eating my lunch.”",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "q": "taken-for-quantity",
+       "r": "taken-for-relation",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“What do you think of Mrs. Roy?” “Nice day today, isn't it?”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Can I borrow ten dollars?” “Have you seen my new kite?”",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Did you break the vase?” “When is supper?”",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Is Kim in love?” “The bus leaves in five minutes.”",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Did Leo pass?” “Pass me the salt, please.”",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“How much did the coat cost?” “I love the color of your hat.”",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Shall we go home?” “Look, a heron!”",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Who left the gate open?” “My shoelace is undone.”",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Will you come to my recital?” “Did you know that snails can sleep for months?”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“Have you finished?” “What a big moon tonight.”",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "m": "taken-for-manner"
+      }
+     },
+     {
+      "t": "“How was her song?” “She produced a series of sounds that followed the notes.”",
+      "g": "m",
+      "w": "r31",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“He moved the car forward and backward for ten minutes until it stood between the lines.”",
+      "g": "m",
+      "w": "r32",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "In front of the little brother: “Shall we go for some I-C-E C-R-E-A-M?”",
+      "g": "m",
+      "w": "r33",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“Will you come?” “It is not impossible that I shall come.”",
+      "g": "m",
+      "w": "r34",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“My aunt caused the soup to boil over by way of a long telephone call.”",
+      "g": "m",
+      "w": "r35",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“Did you get my cake?” “The object that you call a cake has been received.”",
+      "g": "m",
+      "w": "r36",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“Has he left?” “He put one foot in front of the other in the direction of school.”",
+      "g": "m",
+      "w": "r37",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“There was a certain person who shall not be named, with crumbs on a certain chin.”",
+      "g": "m",
+      "w": "r38",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“She made the door go shut in such a way that the pictures came down.”",
+      "g": "m",
+      "w": "r39",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     },
+     {
+      "t": "“Are you tired?” “I would not say that I was not tired.”",
+      "g": "m",
+      "w": "r40",
+      "e": {
+       "q": "taken-for-quantity",
+       "t": "taken-for-quality",
+       "r": "taken-for-relation"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-it-back",
+   "can": "cancel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Some of the guests have gone.”",
+      "b": "“Two of the seven chairs are broken.”",
+      "x": "1: “some, in fact all” works: suggested\n2: “two are broken, and none is broken” does not: said"
+     },
+     {
+      "a": "“I have read the first chapter.”",
+      "b": "“I have read every chapter.”",
+      "x": "1: “... and all the others too” works\n2: “... but not the last one” does not"
+     },
+     {
+      "a": "“Ada went home, and it began to snow.”",
+      "b": "“Ada went home before it began to snow.”",
+      "x": "1: “... though the other way round” works\n2: here the order is said"
+     },
+     {
+      "a": "“If you mow the lawn, you get five dollars.”",
+      "b": "“You get five dollars only if you mow the lawn.”",
+      "x": "1: “... and if you do not, you get them too” is odd, but no contradiction\n2: here it is one"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two sentences\n1 {a}\n2 {b}",
+   "ask": "write what a listener takes from each sentence, as many things as you find | now take each thing back: say the sentence and add “but that is not so” | does it sound like a correction, or like a contradiction? mark: suggested or said | compare: {x} | say sentence 1 in quite other words that mean the same; does the suggestion stay? | invent a scene in which sentence 1 does not suggest anything of the kind",
+   "watch": [
+    {
+     "see": "taking back sounds odd to you in every case",
+     "means": "odd is not yet contradictory",
+     "next": "ask: could both halves be true at the same time?"
+    },
+    {
+     "see": "you find only one thing",
+     "means": "there is mostly more: who, when, how many, why",
+     "next": "let a partner say what he or she would conclude"
+    },
+    {
+     "see": "the suggestion disappears when you reword it",
+     "means": "then it may have hung on a special word",
+     "next": "compare “she sang” with the roundabout version"
+    },
+    {
+     "see": "in your scene it is still suggested",
+     "means": "the scene has to give another reason for the weak word",
+     "next": "let the speaker know only a part, for example"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "true-and-misleading",
+   "can": "honest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Did you finish the soup?” “I had two plates of it.” The rest was poured away.",
+      "x": "taken from it: the soup was eaten\nhonest: “I had two plates and poured the rest away.”"
+     },
+     {
+      "t": "An ad: “Nine out of ten people who wrote to us love our soap.” Ten people wrote.",
+      "x": "taken from it: nearly everybody loves it\nhonest: “Ten people wrote to us, and nine of them love it.”"
+     },
+     {
+      "t": "“Was anybody in my room?” “I saw the cat go in.” The speaker had been in there too.",
+      "x": "taken from it: only the cat\nhonest: “The cat, and I was in there too.”"
+     },
+     {
+      "t": "A label: “With real fruit!” There is one berry in the jar.",
+      "x": "taken from it: a lot of fruit\nhonest: “Contains 1 berry”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a true sentence: {t}",
+   "ask": "write what was said, and beside it what a listener takes from it | which expectation did the listener rely on: enough, true, to the point, clear? | compare: {x} | write the sentence so that it no longer misleads | one voice: “I did not lie, every word was true”; another: “You knew what I would believe”; write three sentences for each | write two questions that a careful listener could ask before relying on such a sentence",
+   "watch": [
+    {
+     "see": "you call it a lie",
+     "means": "many would say so, many not; a lie is mostly taken to be a false statement",
+     "next": "write what is the same and what is different"
+    },
+    {
+     "see": "you blame the listener",
+     "means": "the listener did what we all do in a talk",
+     "next": "write what the listener was entitled to expect"
+    },
+    {
+     "see": "your honest version is very long",
+     "means": "one more fact is often enough",
+     "next": "cross out what does not change the picture"
+    },
+    {
+     "see": "you find such sentences everywhere",
+     "means": "they are not always meant badly",
+     "next": "write one that came about by mistake"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "hints as requests": "speech-acts-and-communication",
+  "fair reading of arguments": "charitable-interpretation-practice",
+  "“but” and other words that carry a hint of their own": "named in one line on the page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/implicature/"
+ ],
+ "lines": {
+  "g1.r1": "Five less three: it follows from the words.",
+  "g1.r2": "One cannot have a baker for a brother without having a brother.",
+  "g1.r3": "Shut is not open: it was said.",
+  "g1.r4": "It follows from the order.",
+  "g1.r5": "That is just what was said.",
+  "g1.r6": "“Nobody but Ana” includes it.",
+  "g1.r7": "To stop means not to go on.",
+  "g1.r8": "It is one half of the answer.",
+  "g1.r9": "“Both” says that there are two.",
+  "g1.r10": "It follows from the two halves.",
+  "g1.r11": "The same thing from the other end.",
+  "g1.r12": "One would have said “all.” Yet “some, in fact all” is no contradiction.",
+  "g1.r13": "The answer avoids the music.",
+  "g1.r14": "A closed shop would be no help. It was not said.",
+  "g1.r15": "The cold is given in place of a no.",
+  "g1.r16": "Otherwise a yes would have been enough.",
+  "g1.r17": "For hot soup one would use the stronger word.",
+  "g1.r18": "Said was only one after the other.",
+  "g1.r19": "Why else mention Ben?",
+  "g1.r20": "One names what one has. It could be taken back.",
+  "g1.r21": "Whoever meant both could have said “and.”",
+  "g1.r22": "Otherwise one would say “he lifted it.”",
+  "g1.r23": "Nobody mentioned who it was.",
+  "g1.r24": "The talk is not about colors.",
+  "g1.r25": "Kim is not mentioned at all.",
+  "g1.r26": "It could sell anything.",
+  "g1.r27": "Of a marriage nothing is said.",
+  "g1.r28": "No path leads from the soup to the mood.",
+  "g1.r29": "Where they sing nobody has said.",
+  "g1.r30": "About the bike one learns only that it has been sold.",
+  "g1.r31": "What was in it stays open.",
+  "g1.r32": "How Ira came was not the subject.",
+  "g1.r33": "The sentence looks back, not forward.",
+  "g1": "A short talk, then a claim. Is the claim said, suggested or neither?",
+  "g1.s": "said: it is in the words or follows from them",
+  "g1.m": "suggested: one gathers it, and it could be taken back",
+  "g1.n": "neither: the talk gives no ground for it",
+  "g2.r1": "True, but far too little for this question.",
+  "g2.r2": "A number instead of a judgment.",
+  "g2.r3": "Much too vague for this question. Perhaps the speaker does not want to say more.",
+  "g2.r4": "Of five dishes only one is named.",
+  "g2.r5": "No name, though names were asked for.",
+  "g2.r6": "Taken word for word it says nothing at all. So one looks for more.",
+  "g2.r7": "The question asks for details and gets none.",
+  "g2.r8": "That much is known in advance.",
+  "g2.r9": "Every book has pages. The hint: choose for yourself.",
+  "g2.r10": "It repeats itself, and means: you have to keep to it.",
+  "g2.r11": "Nobody believes that, and Ada shows that she does not either.",
+  "g2.r12": "A million it was not. It means: very often.",
+  "g2.r13": "Everybody sees that it is not true.",
+  "g2.r14": "Taken word for word it is false. She knows a lot.",
+  "g2.r15": "Nobody would believe it.",
+  "g2.r16": "An untruth on purpose: I do not believe you.",
+  "g2.r17": "It is not, but it is heavy.",
+  "g2.r18": "Nobody lives that long at a bus stop.",
+  "g2.r19": "A test is no cake. It was easy.",
+  "g2.r20": "There is no thanks in it. The speaker is angry.",
+  "g2.r21": "The sudden change of subject means: not here, not now.",
+  "g2.r22": "The kite has nothing to do with it. That is the no.",
+  "g2.r23": "Whoever turns to supper does not want to answer.",
+  "g2.r24": "The timetable does not answer the question about Kim.",
+  "g2.r25": "Suddenly it is about salt: better not to ask.",
+  "g2.r26": "From the price to a hat: the price stays secret.",
+  "g2.r27": "The heron is in place of an answer.",
+  "g2.r28": "A shoelace has nothing to do with gates.",
+  "g2.r29": "Snails instead of a yes or a no.",
+  "g2.r30": "The moon helps to get past the question.",
+  "g2.r31": "One could say “she sang.” So something was not right with the singing.",
+  "g2.r32": "“He parked” would be enough. So it was hard work.",
+  "g2.r33": "Spelled out, so that he does not understand it.",
+  "g2.r34": "Two denials in place of “I may come”: do not count on it.",
+  "g2.r35": "Such a detour has a purpose: a smile about the aunt.",
+  "g2.r36": "So stiff a sentence for a cake makes one listen.",
+  "g2.r37": "For “he went to school” that is long. He did not like to go.",
+  "g2.r38": "Everybody at the table knows who it is.",
+  "g2.r39": "The long way round shows how she shut it.",
+  "g2.r40": "Two nots to be untied. Said plainly: tired.",
+  "g2": "The speaker breaks an expectation on purpose, so that you look further. Which one?",
+  "g2.q": "to say enough (quantity)",
+  "g2.t": "to say what one believes (quality)",
+  "g2.r": "to keep to the point (relation)",
+  "g2.m": "to be clear and brief (manner)"
+ }
+}

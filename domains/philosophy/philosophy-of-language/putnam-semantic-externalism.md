@@ -23,61 +23,82 @@ status: validated
 # Putnam's Semantic Externalism
 
 ## Core Idea
-Putnam argued that the contents of our thoughts and words are not determined solely by what goes on inside our heads—external worldly facts matter. Two individuals could be physically identical (molecule-for-molecule duplicates) yet have thoughts with different contents if they are in different environments. The extension of 'water' depends on what water actually is in the world, not on how we internally represent it. This externalist conclusion challenges traditional views that meaning is 'in the head.'
+You can say “gold” without being able to tell gold from fool's gold. Still, your word stands for gold, not for everything that shines. The philosopher Hilary Putnam took this as a sign that meaning is not only in the speaker's head. What is out there, and what others know, counts as well.
 
 ## How It's Best Learned
-Work through Putnam's thought experiments about XYZ (a substance chemically identical to water but with different atomic structure) and consider whether your Twin Earth twin thinks about H2O or XYZ when they think 'water.' Notice how external facts determine content.
+1. Write down what you know about water, without looking it up.
+2. Could another stuff have all these features? Imagine one.
+3. Suppose that far away such a stuff fills the lakes, and people there call it “water.”
+4. With whom do you share the picture in your head? What do your words stand for?
+5. Now the other side: write why one could still say that you both mean the same.
+6. Try it with “chair” and “round”: does the story work there too?
+
+If you are stuck, draw two columns, “in the head” and “out there,” and sort what you have written.
 
 ## Common Misconceptions
-Externalism denies the existence of internal representational states—externalism claims internal states don't determine content; internal states still exist. Putnam proved externalism is true—he presented influential arguments, but internalists offer replies and alternative theories.
+- “Putnam says that there is nothing in the head.” He says that what is in the head does not settle everything.
+- “If I cannot test it, I do not mean anything by it.” Others can test it, and your word leans on them.
+- “If it looks the same, it is the same.” Fool's gold shines too.
+- “The story shows how things are on another planet.” It is made up. It is meant to test what we would say.
+- “The matter has been proved.” Critics have good replies: the way of thinking about it is the same, after all.
 
 ## Questions
 
 ```yaml
-- question: "On Twin Earth, XYZ is superficially identical to water but chemically different. In 1750, an Earthling and their Twin Earth counterpart are psychologically identical — same beliefs, same experiences — and both use the word 'water.' Putnam concludes:"
+- question: "Grandma calls a brass ring “gold,” in good faith. What would Putnam say?"
   type: multiple-choice
   options:
-    - "They mean the same thing, since meaning is determined by internal mental states which are identical"
-    - "Their words 'water' have different extensions — one refers to H₂O, the other to XYZ — despite their identical mental states"
-    - "Neither person really refers to anything, since chemistry hadn't yet discovered the difference"
-    - "The Earthling's 'water' refers to both H₂O and XYZ, since the terms were indistinguishable at the time"
+    - "For her, “gold” means whatever shines, so what she says is true."
+    - "Her word stands for gold, and she is mistaken about the ring."
+    - "She may not use the word at all, since she cannot test it."
+    - "The ring really is gold, since she believes that it is."
   answer: 1
-  explanation: "This is the core conclusion of the Twin Earth argument: same mental state, different reference. The Earthling's 'water' tracks H₂O (the substance in their environment), and the Twin Earther's tracks XYZ. Because their mental states are identical yet their words refer to different things, mental states alone cannot determine meaning and reference. Something outside the head — the actual nature of the substance — is doing the semantic work."
+  explanation: "Her word is tied to the stuff and to people who know it. So she can be mistaken about her ring. If “gold” meant everything that shines, she would not be mistaken."
 
-- question: "Putnam says we 'divide the linguistic labor' with respect to natural kind terms. This means:"
+- question: "What is meant by the division of linguistic labor?"
   type: multiple-choice
   options:
-    - "Expert and non-expert speakers use natural kind terms with different, incompatible meanings"
-    - "Most speakers don't need to know the chemical or scientific nature of what they refer to — their words defer to experts whose knowledge fixes the extension for the whole community"
-    - "Only chemists and scientists can use natural kind terms with genuine reference"
-    - "Natural kind terms should be replaced with technical vocabulary to avoid ambiguity"
-  answer: 1
-  explanation: "The division of linguistic labor explains how ordinary speakers can competently use words like 'gold' or 'water' without personally knowing the science. When you say 'that ring is gold,' your word 'gold' refers to whatever the experts determine gold really is (atomic number 79), even if you couldn't pass a chemistry test. Reference is socially distributed — the community defers to the relevant experts, and this collective practice fixes the extension. Your individual ignorance doesn't prevent you from referring correctly."
+    - "Some people talk a lot, and others mostly listen to them."
+    - "Each land has its own words for the things that are there."
+    - "Many use a word, and some can test what it fits."
+    - "Difficult words should only ever be used by experts."
+  answer: 2
+  explanation: "We say “elm” or “gold,” and rely on others who can tell. Nobody has to stop using the word for that reason."
 
-- question: "According to Putnam's semantic externalism, two people with exactly the same internal mental states must have words with exactly the same meaning and reference."
+- question: "By Putnam’s view two people who think exactly the same must pick out the same stuff with the same word."
   type: true-false
   answer: false
-  explanation: "This is precisely what the Twin Earth thought experiment refutes. The Earthling and Twin Earther are molecule-for-molecule identical — same mental states, same internal representations — yet their word 'water' has different extensions (H₂O vs. XYZ). If meanings were entirely in the head, identical mental states would guarantee identical meanings. The fact that they don't is Putnam's key evidence that external, worldly facts co-determine meaning."
+  explanation: "In his story two girls think the same about “water,” and the lakes around them are filled with different stuffs."
 
-- question: "Putnam's argument implies that natural kind terms like 'water' refer to the underlying nature of a substance (discovered by science), not merely to the observable descriptions speakers associate with it."
+- question: "Whether something is a chair depends less on what it is made of than on what people use it for."
   type: true-false
   answer: true
-  explanation: "This is the direct reference component of semantic externalism. 'Water' doesn't mean 'the clear, tasteless liquid we drink' — it refers to whatever stuff our samples of water actually are, which science discovered to be H₂O. The reference was fixed by ostension ('that stuff') and then tracks the underlying nature. This explains why 'water is H₂O' is a discovery rather than a definition: we weren't just unpacking our mental concept, we were learning what water really is."
+  explanation: "A chair can be of wood, steel or ice. For gold it is the other way round. So Putnam’s story fits some words better than others."
 
-- question: "What is the philosophical significance of the Twin Earth thought experiment? What does it show — or strongly suggest — about how meaning and reference work?"
+- question: "Think of the Twin Earth story. Name one point for Putnam and one for his critics."
   type: short-answer
-  answer: "It suggests that meaning cannot be entirely determined by what is in the speaker's head. Two mentally identical people can have words with different extensions if their environments differ, showing that external, worldly facts (what the substance actually is) partly constitute meaning. This challenges the internalist view that meaning is purely a function of the speaker's internal mental or descriptive content."
-  explanation: "The thought experiment's force comes from the combination of: (1) stipulating identical mental states, and (2) showing different reference — which proves the mental states alone cannot be what fixes reference. The conclusion — 'meanings ain't in the head' — redirects philosophical attention from the speaker's mind to the world the speaker is embedded in. This has ripple effects in philosophy of mind (is mental content also externally determined?), epistemology (can you know your own thoughts by introspection?), and theory of reference."
+  answer: "For Putnam: the thoughts are the same, yet the words stand for two stuffs. So something outside counts. For critics: how the two think is part of the meaning."
+  explanation: "The question is open. The story is a test for our way of speaking, not a report about a planet."
 ```
 
 ## Explainer
 
-From your study of meaning and reference, you know that words refer to things in the world — "water" refers to water, "Aristotle" refers to Aristotle. The classical view of how this works, going back at least to Frege, is that reference is mediated by **sense** or **descriptive content** in the mind of the speaker: you refer to Aristotle because you associate the name with a description ("the teacher of Alexander," "the author of the Nicomachean Ethics") that uniquely picks him out. On this picture, what your words mean is determined by what's in your head. Putnam's semantic externalism is a systematic attack on this picture.
+A ring lies in a drawer. Grandma always said, “Gold.” A jeweler tests it and finds brass. Did Grandma mean something else by “gold” than the jeweler does? No. She was mistaken about the ring.
 
-The central argument deploys the **Twin Earth** thought experiment. Imagine a planet, Twin Earth, that is exactly like Earth in every respect except one: where Earth has water (H₂O), Twin Earth has a superficially identical substance — same appearance, same taste, same behavior in every observable circumstance — but a different chemical composition: XYZ. In 1750, before chemistry could distinguish H₂O from XYZ, an Earthling and their Twin Earth counterpart would be psychologically identical. Their internal mental states would be molecule-for-molecule the same. Yet when the Earthling uses the word "water," they refer to H₂O; when the Twin Earther uses "water," they refer to XYZ. Same mental state, different extension (different set of things the word applies to). Putnam's conclusion: **meanings ain't in the head**.
+Her word stood for gold all the time, although she could not test it. So it was tied to something outside her head: to the stuff itself, and to people who know it well.
 
-Why does this follow? Because if meanings were entirely determined by internal mental states, two people with the same internal states would have words with the same meaning. But our Twin Earth duo demonstrates the opposite: their words "water" have different extensions despite identical mental states. What determines reference, Putnam argues, is the actual chemical nature of the substance in the speaker's environment — a fact about the external world, not the mind. This is **semantic externalism**: the content of our words and thoughts is partly constituted by external, worldly facts that may be unknown to the speaker.
+The philosopher Hilary Putnam made up a story about this in the 1970s. Far away is a planet called Twin Earth. Everything is as here, but what runs from the taps is made of something else, which he called XYZ. It is clear and wet and stops thirst. People there call it “water.”
 
-The argument has a further dimension involving **natural kind terms**. Words like "water," "gold," "tiger" are not purely descriptive — they pick out natural kinds, types of things that share an underlying nature discoverable by science. When we say "water is H₂O," we are not just reporting a definition we have in our heads; we are reporting a scientific discovery about what water *really is*. The reference of "water" was fixed originally by **ostension** — pointing at samples and saying "that stuff" — and then the word tracked the underlying nature of those samples. This is why Putnam says we "divide the linguistic labor": most of us don't know the chemical structure of gold, but we defer to experts who do. Our word "gold" has the extension it has because of this social and scientific division of expertise.
+Follow the steps.
 
-The implications of externalism are far-reaching. For philosophy of mind, it suggests that **mental content** — what your thoughts are *about* — is not purely a function of your brain states. This challenges internalist theories of mind and connects to debates about intentionality and cognitive science. For epistemology, it raises questions about self-knowledge: if your mental contents are partly determined by factors outside your head, can you know what you think simply by introspection? For philosophy of language, it motivates **direct reference theories**, on which names and natural kind terms refer directly to their referents rather than via descriptive meaning in the mind. Putnam's argument is not universally accepted — internalists like Searle have pushed back vigorously — but it permanently changed how philosophers think about the relationship between language, thought, and world.
+1. It is the year 1750. Nobody can test stuffs yet.
+2. Mei lives here. A girl there is just like her. Both say “water” and think the same: clear, wet and good for thirst.
+3. What does Mei's word stand for? It stands for what is in our lakes, which is H2O.
+4. And the other girl's word? It stands for XYZ.
+5. Their thoughts are the same, and the things are different. So the thoughts alone did not settle what the word stands for.
+
+Putnam's point was that meanings are not all in the head. This view is called **semantic externalism**. “External” means outside, and “semantic” means about meaning.
+
+Critics answer back. How both girls think of the stuff, and what they do with it, matters too. You may also doubt the whole story. People are full of water, so the two girls could not be quite alike.
+
+The story works well for words for stuffs and living kinds, such as “water,” “gold” and “tiger.” Many think that it works less well for “chair” or “round.” A chair is whatever people use as one.

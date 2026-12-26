@@ -1,0 +1,188 @@
+{
+ "title": "Writing a report others can check",
+ "intro": "You are learning to write reports that claim just as much as you found, in plain and exact words.",
+ "errors": {
+  "thinks-it-fits": {
+   "means": "The claim sounds reasonable, so it may seem to fit.",
+   "next": "Lay your finger on each word of the claim. Where is it in the evidence?"
+  },
+  "sees-too-much-claimed": {
+   "means": "The sentence sounds sure, so it may seem to go too far.",
+   "next": "Look again. Did the count cover all the cases it speaks of?"
+  },
+  "sees-too-little-claimed": {
+   "means": "There is a careful word in it, so it may seem too weak.",
+   "next": "Ask how much was really looked at. Perhaps the care is needed."
+  },
+  "takes-big-words-for-good-ones": {
+   "means": "You chose the longer or grander sentence, which may sound like school writing.",
+   "next": "Say it in plain words. If nothing is left, nothing was there."
+  },
+  "stays-in-talk": {
+   "means": "You chose a sentence that would suit a chat. It is lively and easy to follow.",
+   "next": "Ask what a stranger could check in it."
+  }
+ },
+ "tasks": {
+  "does-the-claim-fit": {
+   "title": "Does the claim fit?",
+   "about": "This checks that you can match the size of a claim to the evidence."
+  },
+  "for-the-report": {
+   "title": "For the report",
+   "about": "This checks that you can choose sentences that suit a report."
+  },
+  "count-and-claim": {
+   "title": "Count, then claim",
+   "materials": "paper, pencil, a clock if needed",
+   "setup": "Your question: {q}",
+   "say": "Do it: {h}. Write a report of six to eight sentences. Give the question, what you did so that somebody else could repeat it, the numbers, what they show and where they stop. For example, you might stop at “{l}.” Underline each claiming word: “all,” “most,” “shows,” “because.” Does your count cover it? Read it aloud. Could a stranger repeat your work from your text?",
+   "watch": [
+    {
+     "see": "If you wrote “proves”:",
+     "means": "A few tries show something only about these tries.",
+     "next": "Write “in this test.”"
+    },
+    {
+     "see": "If you wrote “maybe” beside a number you counted:",
+     "means": "That is too careful.",
+     "next": "Give the number plainly."
+    },
+    {
+     "see": "If something went wrong during the count:",
+     "means": "That happens in every study.",
+     "next": "Write it down in one sentence."
+    },
+    {
+     "see": "If your report sounds stiff:",
+     "means": "Long words may have crept in.",
+     "next": "Say it as you would to a polite stranger."
+    }
+   ]
+  },
+  "from-talk-to-report": {
+   "title": "From talk to report",
+   "materials": "paper and pencil",
+   "setup": "Somebody says: {t}",
+   "say": "Underline what is claimed. Think about these questions: “{q}” Write what you would need to find out. Make up fitting results and label them as made up. Write the claim for a report in one or two sentences. Under it, note what changed: only the tone, or also the size of the claim? Is there still an “always,” “nobody” or “because” that nothing supports?",
+   "watch": [
+    {
+     "see": "If you changed only the words and not the claim:",
+     "means": "“The stairs are never used owing to the lighting” claims just as much.",
+     "next": "Make the claim as small as the evidence."
+    },
+    {
+     "see": "If nothing is left of the claim:",
+     "means": "Perhaps there was only an impression.",
+     "next": "Say whose it is, as in “Several pupils find the stairs dark.”"
+    },
+    {
+     "see": "If you like the spoken version more:",
+     "means": "In a talk it does its work well.",
+     "next": "Remember that the report has another reader."
+    },
+    {
+     "see": "If your sentence is longer than before:",
+     "means": "Care can cost a few words.",
+     "next": "Cut whatever does not help a reader to check it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit": "Does the claim fit the evidence? Tap one. Then tap the check mark.",
+  "fit.e": "The claim says what was found, and where it stops.",
+  "fit.o": "The claim speaks of more than was looked at, or of a cause that was not tested.",
+  "fit.u": "The evidence is firm, and the claim hides it.",
+  "fit.e1": "Most of twenty, in this trial.",
+  "fit.o1": "From twenty beans to all plants.",
+  "fit.u1": "All forty were tested.",
+  "fit.e2": "Six of thirty is one in five.",
+  "fit.o2": "Nobody asked what they like, and thirty are not all children.",
+  "fit.u2": "A reading of 90, taken twice, can be given as it is.",
+  "fit.e3": "One letter allows a “may.”",
+  "fit.o3": "One mention does not feed a town.",
+  "fit.u3": "Forty-one entries are more than “could have.”",
+  "fit.e4": "“Went together” says what was seen and no cause.",
+  "fit.o4": "Together is not because of, and one test is not cleverness.",
+  "fit.u4": "Three equal results can be stated.",
+  "fit.e5": "Nine of ten, and the ten are named.",
+  "fit.o5": "One of them did.",
+  "fit.u5": "The film shows more.",
+  "fit.e6": "The same number, the same month.",
+  "fit.o6": "One July is not every summer.",
+  "fit.u6": "Two counts agree on 63.",
+  "fit.e7": "It says who agrees, and on what.",
+  "fit.o7": "Three diaries tell of one storm.",
+  "fit.u7": "All were tried, none fits.",
+  "fit.e8": "Seven times is often, for one poem.",
+  "fit.o8": "A word in a poem is no life story.",
+  "fit.u8": "Anyone can find it there.",
+  "fit.e9": "It gives the order in time and claims no more.",
+  "fit.o9": "The mended path may have helped.",
+  "fit.u9": "It weighs four pounds.",
+  "fit.e10": "It says who was asked, and seven is more than half of twelve.",
+  "fit.o10": "Twelve neighbors are not the town.",
+  "fit.u10": "Ten of ten is more than now and then.",
+  "rep.i1": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i1.why": "It gives time, place and a number, in plain words.",
+  "rep.i2": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i2.why": "It says how many were asked and how many said yes.",
+  "rep.i3": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i3.why": "It keeps to the test and to the two tapes.",
+  "rep.i4": "Which sentence treats the other view fairly? Tap one. Then tap the check mark.",
+  "rep.i4.why": "It says what the other side fears and answers with a case.",
+  "rep.i5": "Which version is clearest? Tap one. Then tap the check mark.",
+  "rep.i5.why": "Who did what stands at the front.",
+  "rep.i6": "What is true? Tap one. Then tap the check mark.",
+  "rep.i6.why": "Customs differ from subject to subject and from teacher to teacher.",
+  "rep.i7": "Which sentence is honest? Tap one. Then tap the check mark.",
+  "rep.i7.why": "The reader sees where the number comes from.",
+  "rep.i8": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i8.why": "First what was seen, then a careful guess that is marked as one.",
+  "rep.i9": "What do you write about them? Tap one. Then tap the check mark.",
+  "rep.i9.why": "A reader who wants to repeat it needs to know this.",
+  "rep.i10": "Which change fits? Tap one. Then tap the check mark.",
+  "rep.i10.why": "The new sentence is smaller, and all of it is true.",
+  "rep.i11": "Which change fits? Tap one. Then tap the check mark.",
+  "rep.i11.why": "You saw it, so say it, and say where.",
+  "rep.i12": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i12.why": "Three lies and one listener can be found in the book.",
+  "rep.i13": "What makes the sentence fit for a report? Tap one. Then tap the check mark.",
+  "rep.i13.why": "The reader must be able to go back to it.",
+  "rep.i14": "You want to say what the test eaters thought. Which sentence works? Tap one. Then tap the check mark.",
+  "rep.i14.why": "It tells what the eaters did, and that can be counted.",
+  "rep.i15": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i15.why": "“Probably” comes with its ground.",
+  "rep.i16": "Which title tells the reader most? Tap one. Then tap the check mark.",
+  "rep.i16.why": "Subject and method are both in it.",
+  "rep.i17": "What does a good report do? Tap one. Then tap the check mark.",
+  "rep.i17.why": "The reader learns that the question is open and why.",
+  "rep.i18": "What do you do when it is a technical word there? Tap one. Then tap the check mark.",
+  "rep.i18.why": "One thing, one name, one explanation.",
+  "rep.i19": "What will a reader of a report ask? Tap one. Then tap the check mark.",
+  "rep.i19.why": "“Many” without a source cannot be checked.",
+  "rep.i20": "Which sentence stays with the study? Tap one. Then tap the check mark.",
+  "rep.i20.why": "Rats, one study, one food. Nothing is said about you.",
+  "rep.i21": "What is the custom? Tap one. Then tap the check mark.",
+  "rep.i21.why": "Work by others gets its name, pictures too.",
+  "rep.i22": "What do you do? Tap one. Then tap the check mark.",
+  "rep.i22.why": "The rules differ from class to class. Saying it plainly is always possible.",
+  "rep.i23": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i23.why": "The number speaks for itself.",
+  "rep.i24": "What still belongs in the report? Tap one. Then tap the check mark.",
+  "rep.i24.why": "Agreement is no evidence. Later readers may not agree.",
+  "rep.i25": "Which sentence claims just enough? Tap one. Then tap the check mark.",
+  "rep.i25.why": "Two counts are given. Whether frogs are vanishing needs more than two counts.",
+  "rep.i26": "What do you change? Tap one. Then tap the check mark.",
+  "rep.i26.why": "“As high as two buses” tells more than any “very.”",
+  "rep.i27": "What helps the reader? Tap one. Then tap the check mark.",
+  "rep.i27.why": "A report may hold hard things. It should not be hard on purpose.",
+  "rep.i28": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i28.why": "With the rule in hand somebody else can choose the same houses.",
+  "rep.i29": "Where does this belong? Tap one. Then tap the check mark.",
+  "rep.i29.why": "It tells the reader where the letters are, too.",
+  "rep.i30": "Which sentence belongs in a school report? Tap one. Then tap the check mark.",
+  "rep.i30.why": "It says where the work stops and what could come next."
+ }
+}

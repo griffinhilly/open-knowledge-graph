@@ -1,0 +1,228 @@
+{
+ "title": "What a word is doing",
+ "intro": "You are learning how one word can do many kinds of work. That helps you hear what people are really doing.",
+ "errors": {
+  "breaks-nothing": {
+   "means": "It is a well-known game, so it comes to mind.",
+   "next": "Check it. Does this game have the feature? If so, it breaks no claim."
+  },
+  "only-one-example": {
+   "means": "One feature that is missing may catch your eye.",
+   "next": "Read the claim again. Which feature does it speak of?"
+  },
+  "taken-for-asking": {
+   "means": "One word called out often asks for something.",
+   "next": "Would anybody have to bring or do something now?"
+  },
+  "taken-for-telling": {
+   "means": "The word may name a thing that is there.",
+   "next": "Does somebody answer a question or describe something?"
+  },
+  "taken-for-warning": {
+   "means": "It may be called out loudly.",
+   "next": "Is anybody in danger or about to make a mistake?"
+  },
+  "taken-for-practice": {
+   "means": "The word stands alone.",
+   "next": "Is it about the word itself here, or about the thing?"
+  }
+ },
+ "tasks": {
+  "look-and-see": {
+   "title": "Look and see",
+   "about": "This checks that you can test a claim about all games."
+  },
+  "one-word-many-uses": {
+   "title": "One word, many uses",
+   "about": "This checks that you can tell from the scene what a word is doing."
+  },
+  "one-word-play": {
+   "title": "One word, many jobs",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One word or call:\n{w}\nPlaces:\n{s}",
+   "say": "1. For each place, write a scene of two sentences. Somebody says this and nothing else.\n2. Beside each, write what the word does. Compare:\n{x}\n3. Find one more place where it does something new.\n4. What did you need to know about the scene?\n5. Pick one scene. Swap the word for a whole sentence that does the same.\n6. Would a dictionary have helped? With what, and with what not?",
+   "watch": [
+    {
+     "see": "If all your scenes are orders:",
+     "means": "A word called out alone tempts you to that.",
+     "next": "Let somebody ask a question first, so that the word answers it."
+    },
+    {
+     "see": "If you explain the word instead of the scene:",
+     "means": "Today it is about what happens.",
+     "next": "Write what the other person does after hearing it."
+    },
+    {
+     "see": "If you find a place where nobody would understand it:",
+     "means": "That is a good find.",
+     "next": "Ask what is missing there so that one could go on."
+    },
+    {
+     "see": "If you say “Then a word can mean anything”:",
+     "means": "Shared custom stands in the way.",
+     "next": "Ask if “Coat!” could mean “Thank you” in your street."
+    }
+   ],
+   "values": {
+    "a cloakroom; a cold street; a word test; paint on a wall": "A cloakroom; a cold street; a word test; paint on a wall.",
+    "asking for one; reminding somebody; practicing; telling about the layer of paint": "Asking for one; reminding somebody; practicing; telling about the layer of paint.",
+    "an auction; a countdown; a shop; a dance contest": "An auction; a countdown; a shop; a dance contest.",
+    "offering; counting; saying how many; giving a mark": "Offering; counting; saying how many; giving a mark.",
+    "a baseball field; a kitchen with a wet dog in it; a hospital desk": "A baseball field; a kitchen with a wet dog in it; a hospital desk.",
+    "a ruling; an order; an answer to “Is the doctor in?”": "A ruling; an order; an answer to “Is the doctor in?”",
+    "after a test; at a door; beside a hole in the ground": "After a test; at a door; beside a hole in the ground.",
+    "asking for news; urging somebody; asking what it is": "Asking for news; urging somebody; asking what it is.",
+    "a furniture store; a restaurant by telephone; a riddle": "A furniture store; a restaurant by telephone; a riddle.",
+    "telling what one wants; asking for a place; giving the answer": "Telling what one wants; asking for a place; giving the answer."
+   }
+  },
+  "family-of-a-word": {
+   "title": "The family of a word",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The word:\n{w}\nCases:\n{e}",
+   "say": "1. Draw a table. Put the cases down the side and features across the top. Start with:\n{f}\n2. Put a cross where a case has the feature. Add two features.\n3. Is there a column with crosses everywhere? Does something that does not belong have it too?\n4. Join cases that share a feature with a line. Can you get from each to each?\n5. Is it one common feature, overlapping likenesses, or something between?\n6. Find an odd case some would count. Does this make the word useless?",
+   "watch": [
+    {
+     "see": "If you find a feature that all have:",
+     "means": "That can happen, and Wittgenstein says to look and see.",
+     "next": "Test a stranger case, then something that does not belong."
+    },
+    {
+     "see": "If a cross is hard to decide:",
+     "means": "The feature itself has blurred edges.",
+     "next": "Write “partly” and go on."
+    },
+    {
+     "see": "If everything seems to hang together with everything:",
+     "means": "Features such as “exists” are too wide.",
+     "next": "Keep only features that some things do not have."
+    },
+    {
+     "see": "If you think “A word without a definition is no good”:",
+     "means": "You have used this word well for years.",
+     "next": "Ask what a sharp border is needed for, such as a contest or a law."
+    }
+   ],
+   "values": {
+    "game": "Game.",
+    "chess, tag, solitaire, ring-around-the-rosy, tennis": "Chess, tag, solitaire, ring-around-the-rosy, tennis.",
+    "winner, ball, several players, rules, fun, moving": "Winner, ball, several players, rules, fun, moving.",
+    "tool": "Tool.",
+    "hammer, glue, ruler, tape measure, sandpaper, a computer program": "Hammer, glue, ruler, tape measure, sandpaper, a computer program.",
+    "one holds it, it changes something, it measures, it is hard": "One holds it, it changes something, it measures, it is hard.",
+    "sport": "Sport.",
+    "running, chess, fishing, dancing, sailing": "Running, chess, fishing, dancing, sailing.",
+    "one gets out of breath, winner, rules, team, equipment": "One gets out of breath, winner, rules, team, equipment.",
+    "music": "Music.",
+    "a lullaby, drumming, a film score, birdsong, an alarm tune": "A lullaby, drumming, a film score, birdsong, an alarm tune.",
+    "melody, beat, made by people, one listens for pleasure": "Melody, beat, made by people, one listens for pleasure.",
+    "vehicle": "Vehicle.",
+    "bicycle, sled, elevator, ship, skateboard": "Bicycle, sled, elevator, ship, skateboard.",
+    "wheels, motor, carries people, goes from place to place": "Wheels, motor, carries people, goes from place to place."
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i1.why": "Everybody turns and falls down. Nobody wins and nobody loses.",
+  "g1.i2": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i2.why": "One throws, one catches, and nobody counts.",
+  "g1.i3": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i3.why": "One sells, one buys. When all is sold one can begin again.",
+  "g1.i4": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i4.why": "One lays out the cards, and nobody else is needed.",
+  "g1.i5": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i5.why": "The dolls do not count as players here.",
+  "g1.i6": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i6.why": "The wall sends the ball back. Nobody else is needed.",
+  "g1.i7": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i7.why": "Board and pieces are enough.",
+  "g1.i8": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i8.why": "One runs and touches. No ball is needed.",
+  "g1.i9": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i9.why": "A board, dice and pieces are enough.",
+  "g1.i10": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Nothing is drawn or thrown. Each move is chosen.",
+  "g1.i11": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i11.why": "One hops. No dice or cards are there.",
+  "g1.i12": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i12.why": "There may be lucky shots, but no dice and no cards.",
+  "g1.i13": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i13.why": "One sits and draws circles and crosses.",
+  "g1.i14": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Only the hands move.",
+  "g1.i15": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i15.why": "The pieces go round the board. The players sit.",
+  "g1.i16": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i16.why": "One can stop after any throw. Nothing is settled then.",
+  "g1.i17": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i17.why": "There is no point at which the game is done.",
+  "g1.i18": "Which game shows that this is not so? Tap one. Then tap the check mark.",
+  "g1.i18.why": "One stops when one has had enough.",
+  "g1.i19": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Tennis has a ball and running, chess has neither. But both know a winner.",
+  "g1.i20": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i20.why": "The one has a winner and needs two. The other does not.",
+  "g1.i21": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Both take a lot of moving, and neither has a ball or a winner at the end.",
+  "g1.i22": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i22.why": "One player or several: cards here, dice there.",
+  "g1.i23": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i23.why": "In playing store nothing is won. But both need more than one player.",
+  "g1.i24": "What do these two have in common? Tap one. Then tap the check mark.",
+  "g1.i24.why": "The ball belongs to the one, the board to the other. Both have an end.",
+  "g1.i25": "Chess shares something with tennis. Tennis shares something with playing ball alone. What follows? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The likenesses go from link to link, as in a chain.",
+  "g1.i26": "What does the word “family” stand for in this thought of Wittgenstein's? Tap one. Then tap the check mark.",
+  "g1.i26.why": "No single feature runs through all. And yet one sees that they belong together.",
+  "g1.i27": "What does the call “Slab!” do in the game of the builders? Tap one. Then tap the check mark.",
+  "g1.i27.why": "One sees the use in what happens: the helper goes and fetches.",
+  "g1.i28": "What does Wittgenstein advise when somebody says that all games must have one thing in common? Tap one. Then tap the check mark.",
+  "g1.i28.why": "He goes through board games, card games and ball games, and sees likenesses come and go.",
+  "g1.i29": "Which one does the word “language game” cover? Tap one. Then tap the check mark.",
+  "g1.i29.why": "A report in court belongs to it as well. “Game” here means a doing with rules and customs.",
+  "g1.i30": "What does he say about meaning and use? Tap one. Then tap the check mark.",
+  "g1.i30.why": "He speaks of a large class of cases. He does not claim it for every one.",
+  "g2.r1": "He is to pour some for her.",
+  "g2.r2": "She tells what is in it.",
+  "g2.r3": "The friend is to stop before the bag gets wet.",
+  "g2.r4": "They practice the word. Nobody is thirsty.",
+  "g2.r5": "The nurse is to hand them over.",
+  "g2.r6": "He answers the question.",
+  "g2.r7": "He would hurt himself. The word stops him.",
+  "g2.r8": "It is about the word and its spelling.",
+  "g2.r9": "She wants it passed to her.",
+  "g2.r10": "She says what she thinks is in it.",
+  "g2.r11": "They are to duck.",
+  "g2.r12": "The child is to learn the word.",
+  "g2.r13": "Finn is to shut it.",
+  "g2.r14": "He names the part.",
+  "g2.r15": "Somebody calls out so that he will not be hit.",
+  "g2.r16": "It is about the sound.",
+  "g2.r17": "Somebody is to switch it on.",
+  "g2.r18": "She answers how heavy it is.",
+  "g2.r19": "She is to stay where she is.",
+  "g2.r20": "She looks for a rhyme, so it is about the word.",
+  "g2.r21": "Somebody is to fetch some.",
+  "g2.r22": "He tells what it is.",
+  "g2.r23": "He is to look after it at once.",
+  "g2.r24": "She wants the word, not a slice.",
+  "g2.r25": "Kim is to throw it.",
+  "g2.r26": "She gives the answer.",
+  "g2.r27": "Without the call she would fall.",
+  "g2.r28": "She is learning what it is called.",
+  "g2.r29": "He is to begin.",
+  "g2.r30": "She tells which one it is.",
+  "g2.r31": "She thinks about the spelling.",
+  "g2.r32": "She is to look before she falls.",
+  "g2.r33": "He names the place.",
+  "g2.r34": "She asks for the right word.",
+  "g2.r35": "She wants it back.",
+  "g2.r36": "He is to jump aside.",
+  "g2": "What is the word doing here? Tap one. Then tap the check mark.",
+  "g2.a": "it gets somebody to bring or do something",
+  "g2.s": "it tells how something is, or answers a question about things",
+  "g2.w": "it warns",
+  "g2.p": "it is about the word itself: learning, spelling, rhyming, translating"
+ }
+}

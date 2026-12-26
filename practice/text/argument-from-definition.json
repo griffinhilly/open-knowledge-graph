@@ -1,0 +1,191 @@
+{
+ "title": "Arguing from a definition",
+ "intro": "You are learning to argue about what to call something. You say what it takes, check the case, and say why those marks are right.",
+ "errors": {
+  "meet-as-y": {
+   "means": "The case may feel like the word, so you said that it fits.",
+   "next": "Put a finger on each mark in turn. Where in the case is it?"
+  },
+  "meet-as-n": {
+   "means": "The case may feel odd for the word, so you said that it does not fit.",
+   "next": "Name the missing mark. Point to the words that show it is missing."
+  },
+  "meet-as-u": {
+   "means": "The case may seem doubtful, so you left it open.",
+   "next": "Check whether the words of the case already decide every mark."
+  },
+  "a-question-of-fact": {
+   "means": "Facts seem to end every quarrel. Here both sides know the facts, or one more would settle nothing.",
+   "next": "Ask whether the two would agree if they knew the answer."
+  },
+  "beside-the-word": {
+   "means": "The question belongs to the subject, but it is not about the word.",
+   "next": "Find the word they use differently. Which mark does one ask for and the other not?"
+  }
+ },
+ "tasks": {
+  "does-it-meet-the-definition": {
+   "title": "Does it fit?",
+   "about": "This checks that you can test a case against each mark of a definition."
+  },
+  "what-does-the-quarrel-hang-on": {
+   "title": "What is the quarrel?",
+   "about": "This checks that you can find the question on which a quarrel about a word depends."
+  },
+  "three-moves": {
+   "title": "Three moves",
+   "materials": "paper and pencil",
+   "setup": "Your question:\n{q}",
+   "say": "Move 1: write “To count as {w}, something must …” with two or three marks.\nTest the marks on a clear yes and a clear no:\n{t}.\nMend the marks if they get one wrong.\nMove 2: check your case, mark by mark. Is each one there, missing or not known?\nMove 3: write why these marks are the right ones here. What is the word needed for?\nWrite what somebody with other marks would say. Answer in one sentence.\nCheck three marks:\nThe clear yes and the clear no come out right.\nYou checked each mark.\nYou gave a reason for your marks, not only for your result.",
+   "watch": [
+    {
+     "see": "If your marks were made to get the result you want.",
+     "means": "Readers notice that quickly.",
+     "next": "Write the marks for somebody who does not know the case yet."
+    },
+    {
+     "see": "If one mark is “good” or “real.”",
+     "means": "Nobody can check such a mark.",
+     "next": "Say what you would look at."
+    },
+    {
+     "see": "If the clear no passes your test.",
+     "means": "Your marks are too wide.",
+     "next": "Add what the clear no lacks."
+    },
+    {
+     "see": "If both answers seem possible.",
+     "means": "The word is open at this edge.",
+     "next": "Say what each choice would lead to."
+    }
+   ]
+  },
+  "settle-the-word-first": {
+   "title": "Settle the word first",
+   "materials": "paper and pencil, and a partner if you like",
+   "setup": "A made-up quarrel:\n{a}",
+   "say": "Under each speaker, write the facts that they agree on.\nWrite the word that they use differently. Beside each name, write what it means to that person.\nWrite the question on which the quarrel hangs. Then compare it with this one:\n{h}\nWrite four more lines of talk. In them, they notice the problem and settle what they need the word for.\nWith a partner, read it in two voices.\nCheck two marks:\nLooking at the thing once more cannot answer your question.\nAt the end, both know what they agree on, even if they still choose differently.",
+   "watch": [
+    {
+     "see": "If they now agree about everything.",
+     "means": "That can happen when only the word was in the way.",
+     "next": "Say in one sentence what the quarrel was really about."
+    },
+    {
+     "see": "If your question can be looked up.",
+     "means": "It is a question of fact.",
+     "next": "Ask what they would still quarrel about afterward."
+    },
+    {
+     "see": "If one of them looks stupid.",
+     "means": "The talk is not fair yet.",
+     "next": "Give that one a good reason for their use of the word."
+    },
+    {
+     "see": "If your talk ends with “It is just words.”",
+     "means": "Words can decide who gets the prize or who has to pay.",
+     "next": "Write what hangs on the word here."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "meet": "By this definition, what follows for the case? Tap one. Then tap the check mark.",
+  "meet.y": "each needed mark can be found in the case",
+  "meet.n": "the case shows that one needed mark is not there",
+  "meet.u": "about one needed mark the case says nothing",
+  "meet.y1": "Given, and nothing wanted: both marks are there.",
+  "meet.n1": "Ben wants something back.",
+  "meet.u1": "We are not told if she wanted something for it.",
+  "meet.y2": "Far more than ten times, and the cup is there.",
+  "meet.n2": "The cup with a name is missing.",
+  "meet.u2": "Neither the number nor the cup is told.",
+  "meet.y3": "Water on every side, at any time.",
+  "meet.n3": "On one side there is land.",
+  "meet.u3": "What lies behind it we do not see.",
+  "meet.y4": "All three marks are named.",
+  "meet.n4": "No second person has read it.",
+  "meet.u4": "Nothing is said about printing.",
+  "meet.y5": "Two voices, so two singers.",
+  "meet.n5": "Two hands, but only one player.",
+  "meet.u5": "How many violins is left open.",
+  "meet.y6": "“Or”: the height alone is enough.",
+  "meet.n6": "Neither the age nor the height is reached.",
+  "meet.u6": "It is not high enough, but its age might do.",
+  "meet.y7": "A thing to be done, said to the one it matters to.",
+  "meet.n7": "She told only her diary, not Lee.",
+  "meet.u7": "To whom he said it is not told.",
+  "meet.y8": "Count them: 5, 7 and 5.",
+  "meet.n8": "The lines have 1, 4 and 4 syllables.",
+  "meet.u8": "We would have to count the syllables.",
+  "meet.y9": "Next door is near enough, and the flour is from the valley.",
+  "meet.n9": "The flour comes from far away.",
+  "meet.u9": "Where the flour comes from is not said.",
+  "meet.y10": "The deed is named, and nobody else is blamed.",
+  "meet.n10": "It puts part of the blame on the other.",
+  "meet.u10": "What stands inside, we do not know.",
+  "meet.y11": "Better than all before, and a teacher measured it.",
+  "meet.n11": "Friends, not a teacher, held the tape.",
+  "meet.u11": "We are not told what the best was so far.",
+  "hinge.i1": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i1.why": "A asks for training and winning, B also for movement.",
+  "hinge.i2": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i2.why": "A looks at the crack, B at the use.",
+  "hinge.i3": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i3.why": "New to me is not the same as never used.",
+  "hinge.i4": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i4.why": "A asks for writing, B for being printed.",
+  "hinge.i5": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i5.why": "The points are known; what makes a win is not agreed on.",
+  "hinge.i6": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i6.why": "B asks for one more mark than A.",
+  "hinge.i7": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i7.why": "Both know that B kept silent.",
+  "hinge.i8": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i8.why": "The kitchen is A’s mark, the dough is B’s.",
+  "hinge.i9": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i9.why": "Clear water can hold germs, so the word has to be settled.",
+  "hinge.i10": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i10.why": "B asks for a mark that A does not.",
+  "hinge.i11": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i11.why": "Each one measures by something else.",
+  "hinge.i12": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i12.why": "A counts the time, B asks for trust.",
+  "hinge.i13": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i13.why": "Beat or tune: which mark does the word need?",
+  "hinge.i14": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i14.why": "B’s “done” has one more step in it.",
+  "hinge.i15": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i15.why": "Ten minutes are not in doubt, only what they count for.",
+  "hinge.i16": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i16.why": "The bite is a fact; the size that counts is not agreed on.",
+  "hinge.i17": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i17.why": "A looks at planting, B at any care at all.",
+  "hinge.i18": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i18.why": "Time and skill point in different directions here.",
+  "hinge.i19": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i19.why": "The rule of the shop is known; the word is not settled.",
+  "hinge.i20": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i20.why": "Both know that it was not sent.",
+  "hinge.i21": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i21.why": "Both know that he jumped. B thinks that fear belongs to bravery.",
+  "hinge.i22": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i22.why": "Looking alike is agreed; how it came about is B’s mark.",
+  "hinge.i23": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i23.why": "One counts heads, the other looks for a document.",
+  "hinge.i24": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i24.why": "They agree on what A did in the car.",
+  "hinge.i25": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i25.why": "B asks for knowledge as well as a yes.",
+  "hinge.i26": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i26.why": "The spelling is clear; the word “mistake” is not.",
+  "hinge.i27": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i27.why": "Being the fastest is agreed; the conditions are not.",
+  "hinge.i28": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i28.why": "Each means another kind of empty.",
+  "hinge.i29": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i29.why": "Both know who had the idea.",
+  "hinge.i30": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i30.why": "The shirt is A’s mark, playing together is B’s."
+ }
+}

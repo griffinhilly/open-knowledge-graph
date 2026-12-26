@@ -1,0 +1,182 @@
+{
+ "title": "Made or found?",
+ "intro": "You are learning about moral constructivism. This view says that fair and clear thinking can make a rule right.",
+ "errors": {
+  "lets-the-way-make-it": {
+   "means": "People decide something together here, and that can look like making the answer.",
+   "next": "Ask: could all of them have been wrong about it?"
+  },
+  "lets-the-way-find-it": {
+   "means": "There is a result in the end, and it can look like something that was found.",
+   "next": "Ask: what was the right answer one minute before they began?"
+  },
+  "calls-the-way-spoiled": {
+   "means": "Not everybody may be happy with the result, or you see that the way can miss.",
+   "next": "Look for something unfair or false. A way that only may miss is not spoiled."
+  },
+  "thinks-that-anybody-could-say-it": {
+   "means": "The reason sounds sensible, and it is said in general words.",
+   "next": "Give yourself the worst place, and read it again."
+  },
+  "hears-one-place-only": {
+   "means": "A certain person or group is mentioned, so it may sound like a reason for them alone.",
+   "next": "Ask: could you not land in this place yourself?"
+  },
+  "hears-only-a-report": {
+   "means": "The sentence begins with a fact, so it may sound like a mere report.",
+   "next": "Ask: does it also say why the rule would be good for people?"
+  }
+ },
+ "tasks": {
+  "made-or-found": {
+   "title": "Made or found?",
+   "about": "This checks whether you can tell a way that makes an answer right from a way that finds it."
+  },
+  "without-knowing-your-place": {
+   "title": "Behind the veil",
+   "about": "This checks whether you can tell a reason for everybody from a reason for one place."
+  },
+  "rule-behind-the-veil": {
+   "title": "A rule without seats",
+   "materials": "paper, pencil and 4 slips of paper",
+   "setup": "A rule is needed:\n{c}\nFour of the people:\n{p}",
+   "say": "Write the four people on slips. Turn them face down: one is you.\nWrite a rule in two sentences.\nTurn up each slip: could you accept the rule as this person?\nIf not, mend the rule and start again.\nNow draw a slip. Are you tempted to change the rule? What would that show?\nJohn Rawls called this trick a veil of ignorance. Why does not knowing your place make a rule fairer?\nDid you find the fair rule or make it?",
+   "watch": [
+    {
+     "see": "If the rule is best for the person you would like to be:",
+     "means": "That is just what the trick is meant to stop.",
+     "next": "Read the rule as the person with the least luck."
+    },
+    {
+     "see": "If nobody can get everything:",
+     "means": "Fair does not mean that all wishes come true.",
+     "next": "Ask whether each could say: “I see why”."
+    },
+    {
+     "see": "If the rule becomes very long:",
+     "means": "You try to foresee everything.",
+     "next": "Keep two sentences and add: “and we look at it again after a month”."
+    },
+    {
+     "see": "If you cannot say whether you found it or made it:",
+     "means": "This is the question that constructivists answer in their own way.",
+     "next": "Write what stood fixed before you began, and what did not."
+    }
+   ],
+   "values": {
+    "how twelve people share three laptops": "How twelve people share three laptops.",
+    "how a choir gives out the solo parts": "How a choir gives out the solo parts.",
+    "how a group of hikers sets its pace": "How a group of hikers sets its pace.",
+    "how six families use one washing machine": "How six families use one washing machine.",
+    "one types slowly, one has no computer at home, one needs large letters, one is always done first": "One types slowly, one has no computer at home, one needs large letters, one is always done first.",
+    "one is new, one is shy, one has sung solo four times, one can only come every other week": "One is new, one is shy, one has sung solo four times, one can only come every other week.",
+    "one has short legs, one carries the tent, one wants to photograph birds, one is in training": "One has short legs, one carries the tent, one wants to photograph birds, one is in training.",
+    "one works at night, one has three babies, one is away in summer, one lives on the top floor": "One works at night, one has three babies, one is away in summer, one lives on the top floor."
+   }
+  },
+  "found-made-or-just-usual": {
+   "title": "Three voices",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence:\n“{s}”",
+   "say": "Let three voices say why it is right, two sentences each.\nThe realist says it was true before anybody thought about it.\nThe constructivist says clear thinkers, treating all as equals, would settle on it.\nThe relativist says it is right here, because people here hold it.\nNow a village says: “With us it is the other way round.” What does each voice answer?\nWhich two can call the village mistaken, and why?\nWrite a hard question for the constructivist.",
+   "watch": [
+    {
+     "see": "If your constructivist says “We took a vote”:",
+     "means": "A real vote can be thoughtless or unfair.",
+     "next": "Let this voice speak of what all could accept after fair and clear thinking."
+    },
+    {
+     "see": "If your realist and constructivist sound alike:",
+     "means": "Both believe in right answers.",
+     "next": "Start the realist with “It was so already” and the constructivist with “It comes out when”."
+    },
+    {
+     "see": "If your relativist says that the village is mistaken:",
+     "means": "For this voice the village has its own measure.",
+     "next": "Let this voice say: “Right there, wrong here.”"
+    },
+    {
+     "see": "If you find no hard question for the constructivist:",
+     "means": "Try the rules of the fair talk themselves.",
+     "next": "Ask: who says which way of thinking is fair, and is that found or made?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "People settle something in a certain way. How does the way stand to the right answer? Tap one. Then tap the check mark.",
+  "way.m": "Nothing was right or wrong about the result before; coming out of a fair way is what makes it right.",
+  "way.f": "The way can miss, for the thing was so or not so before anybody began.",
+  "way.x": "Something in the way was unfair or broken, so its result does not count as right.",
+  "way.r1": "Neither team had a claim before the coin fell.",
+  "way.r2": "The straw gives the ticket; nobody had it before.",
+  "way.r3": "Blue was not the right color before the vote.",
+  "way.r4": "Tuesday becomes right because they agreed on it.",
+  "way.r5": "There were no right rules to look up.",
+  "way.r6": "No name was the correct one before.",
+  "way.r7": "The roll gives the turn; it does not find it.",
+  "way.r8": "No plot was anybody’s before the lots were drawn.",
+  "way.r9": "White belonged to nobody before.",
+  "way.r10": "The vote gives the bridge its name.",
+  "way.r11": "What they agree on is the plan; there was none before.",
+  "way.r12": "Somebody took it, or nobody did, before the trial began.",
+  "way.r13": "The jar holds a certain number, whatever they guess.",
+  "way.r14": "The cause is there before they talk.",
+  "way.r15": "102 does not wait for votes.",
+  "way.r16": "It was over or it was not.",
+  "way.r17": "North lies where it lies.",
+  "way.r18": "The jump had its length before.",
+  "way.r19": "Someone painted it long ago.",
+  "way.r20": "The year is what it was.",
+  "way.r21": "The ballots in the box fix the number.",
+  "way.r22": "Tomorrow will be as it will be, and the ten can all be wrong.",
+  "way.r23": "With such a coin one side could not win.",
+  "way.r24": "Some of those concerned had no say.",
+  "way.r25": "The draw was not fair.",
+  "way.r26": "People could not speak freely.",
+  "way.r27": "They decided on false facts.",
+  "way.r28": "This agreement rests on fear.",
+  "way.r29": "The die prefers one number.",
+  "way.r30": "The others were left out.",
+  "way.r31": "Half of them were not asked.",
+  "way.r32": "This person did not know what they agreed to.",
+  "way.r33": "Nobody can check the count, so it settles nothing yet.",
+  "veil": "A group makes a rule. Imagine that nobody knows yet which place they will have under it. What kind of reason is this? Tap one. Then tap the check mark.",
+  "veil.a": "It holds in every place that one might get.",
+  "veil.o": "It speaks for one place, and one could end up in another.",
+  "veil.c": "It tells what people do or did, and not why it should be so.",
+  "veil.r1": "Whoever you are, it could be you.",
+  "veil.r2": "Nobody can be sure of never being new.",
+  "veil.r3": "The place of the small one could be yours.",
+  "veil.r4": "In the place of the one who is blamed, all would ask for it.",
+  "veil.r5": "On every side one is better off knowing the rule.",
+  "veil.r6": "Nobody knows whether they will need it.",
+  "veil.r7": "The job could fall to anybody.",
+  "veil.r8": "Mistakes happen in every place.",
+  "veil.r9": "This uncertainty is the same for all.",
+  "veil.r10": "It weighs all the places.",
+  "veil.r11": "It asks for the same for everybody.",
+  "veil.r12": "The slow readers have another view.",
+  "veil.r13": "Those with a long way would not say so.",
+  "veil.r14": "It is made for one player's sake.",
+  "veil.r15": "If Max did not know who was tallest, Max could not say it.",
+  "veil.r16": "Others do lose things.",
+  "veil.r17": "The rule is chosen because of one's own gift.",
+  "veil.r18": "Somebody else may have to know.",
+  "veil.r19": "The reason rests on having a garden oneself.",
+  "veil.r20": "With another birthday, the speaker would not propose it.",
+  "veil.r21": "Those on later buses would disagree.",
+  "veil.r22": "Those with a dry well stand in another place.",
+  "veil.r23": "Age alone is no reason; one can ask whether it was fair.",
+  "veil.r24": "This counts schools; it does not say why it is right.",
+  "veil.r25": "That it is written does not say why it should be.",
+  "veil.r26": "Perhaps they did not dare; it is only a report.",
+  "veil.r27": "The date tells where it comes from, not whether it is fair.",
+  "veil.r28": "That is news, not a reason.",
+  "veil.r29": "The order of a list says nothing about what is fair.",
+  "veil.r30": "A count of what happened.",
+  "veil.r31": "Habit tells us what is, not what should be.",
+  "veil.r32": "It tells how things were found.",
+  "veil.r33": "This describes the sheet on the wall, and not a reason for what is on it."
+ }
+}

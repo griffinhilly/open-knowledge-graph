@@ -15,6 +15,7 @@ Usage:
 import sys
 import re
 import json
+import hashlib
 import html as html_mod
 import urllib.parse
 from pathlib import Path
@@ -342,6 +343,32 @@ def parse_questions_yaml(text):
         return []
 
 
+# Words that tie a question to the order of its options: such a question keeps its order.
+_OPTION_PLACE = re.compile(
+    r"\b(?:options?|choices?|answers?)\s*\(?[A-F1-6]\b|(?:^|[\s\"'])\([A-F]\)"
+    r"|\b(?:first|second|third|fourth|last|other|previous|next)\s+(?:\w+\s+)?(?:options?|choices?|answers?)\b"
+    r"|\b(?:all|none|both|neither|either|any|two) of (?:the above|the below|these|them|the (?:options|choices|answers))\b"
+    r"|\b(?:above|below)\W*$|\b[Bb]oth [A-F] and [A-F]\b",
+    re.IGNORECASE | re.MULTILINE)
+
+
+def _mixed_options(tid, q):
+    """Options and answer index of a multiple-choice question, in a mixed but fixed order.
+
+    In the source files the right option stands second or third in most questions. Lessons with a
+    practice page are read by children, who would learn to guess the place, so the order is mixed by
+    a hash of the question: the same on every build, and different from question to question.
+    """
+    options, answer = q.get("options", []), q.get("answer", 0)
+    if not _practice_card(tid) or not isinstance(answer, int) or not 0 <= answer < len(options):
+        return options, answer
+    if _OPTION_PLACE.search("\n".join(str(x) for x in [q.get("question", ""), *options, q.get("explanation", "")])):
+        return options, answer
+    seed = f"{tid}|{q.get('question', '')}|"
+    order = sorted(range(len(options)), key=lambda j: hashlib.sha256(f"{seed}{j}".encode("utf-8")).digest())
+    return [options[j] for j in order], order.index(answer)
+
+
 def generate_questions_page(tid, all_data, all_sections, questions):
     """Generate a standalone HTML page for a topic's question set."""
     data = all_data[tid]
@@ -356,8 +383,7 @@ def generate_questions_page(tid, all_data, all_sections, questions):
         explanation = html_mod.escape(q.get("explanation", ""))
 
         if qtype == "multiple-choice":
-            options = q.get("options", [])
-            answer_idx = q.get("answer", 0)
+            options, answer_idx = _mixed_options(tid, q)
             options_html = ""
             for j, opt in enumerate(options):
                 letter = chr(65 + j)  # A, B, C, D

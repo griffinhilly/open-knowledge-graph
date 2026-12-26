@@ -21,53 +21,81 @@ status: validated
 # Reference Determination: How Words Hook onto the World
 
 ## Core Idea
-Reference-determination addresses the fundamental question: what makes a word or expression pick out a particular object or set of objects in the world? Theories include descriptive content, causal history, use conventions, and speaker intentions. No single mechanism explains all cases—some terms may be referentially fixed by description, others by causal chains, others by social convention.
+“The tallest tree in this forest” picks out a tree by fitting it. “Plato” picks out a man because he was given that name and people have handed it on. “That one!” picks out a thing because you point. So words have different ways of getting to their things. Which way names take is argued.
+
+## How It's Best Learned
+1. Take three expressions: a description, a name and a pointing word.
+2. Ask of each: what would have to change for it to pick out something else?
+3. Now take a name of which you know only one thing, such as “the one who built the bridge.”
+4. Suppose that somebody else built it. Of whom have you been speaking?
+5. Answer twice: once by fitting, once by handing on.
+6. Say which answer sounds more natural, and what the other side could reply.
+
+If you are stuck, think of a street still called Mill Lane though the mill has gone.
+
+## Common Misconceptions
+- “A name picks out whoever fits my idea of that person.” That is one view, and it has trouble when the idea is false.
+- “If all I know of her is false, I speak of nobody.” Then of whom was it false?
+- “Names describe.” A dog called Prince need not be a prince.
+- You may think that a name “can never slip.” Names have been misheard and moved.
+- “One way must do for all words.” “The next train” goes by fitting. “Plato” hardly does.
 
 ## Questions
 
 ```yaml
-- question: "According to the causal-historical theory of reference, if it turns out that a man named Schmidt actually proved the incompleteness theorems and Gödel merely stole the proof, then our uses of 'Gödel' refer to:"
+- question: "People know of Old Marn only that he built the bridge. In truth his sister Ilse built it. Whom does “Old Marn” pick out by the chain view?"
   type: multiple-choice
   options:
-    - "Schmidt, because 'Gödel' picks out whoever actually proved the incompleteness theorems"
-    - "No one, because the name's descriptive content fails to fit any real person"
-    - "Gödel, because reference tracks the causal chain back to the original naming, not descriptive fit"
-    - "Both men equally, since the reference is ambiguous"
-  answer: 2
-  explanation: "On the causal-historical theory (Kripke), reference is fixed by a causal chain tracing back to the original dubbing event, not by whatever descriptions speakers associate with the name. Most people associate 'Gödel' with 'proved the incompleteness theorems' — but if that description fits Schmidt, not Gödel, the causal theory says we're still talking about Gödel. The name hooks onto the man who was originally called 'Gödel,' regardless of whether our beliefs about him are correct. This is exactly the kind of case that shows why the description theory fails: it would wrongly predict we're talking about Schmidt."
+    - "Ilse, for she fits the description of the builder"
+    - "Marn, for the name was given to him"
+    - "both of them, for nobody can decide which one"
+    - "nobody at all, for the old story is false"
+  answer: 1
+  explanation: "The chain view goes by the naming and by handing on. That Ilse fits would count for the description view."
 
-- question: "Putnam's semantic externalism argues that what 'water' refers to is determined by:"
+- question: "Which expression picks out its thing by fitting?"
   type: multiple-choice
   options:
-    - "The descriptions and beliefs speakers associate with the word 'water'"
-    - "Social conventions established by linguistic communities over time"
-    - "The real nature of the stuff in the environment, even when speakers don't know its chemical structure"
-    - "The intentions of the original speaker who introduced the term"
+    - "“Plato,” the name of a philosopher"
+    - "“that one there,” said with a finger"
+    - "“the first person to arrive tomorrow”"
+    - "“our dog Prince,” who is at home"
   answer: 2
-  explanation: "Putnam's externalism holds that 'water' refers to H₂O even among speakers who had no idea water was H₂O. Reference is partly determined by the environment — by what is actually there — not solely by internal mental content. Before chemistry, people used 'water' to refer to H₂O without knowing it. The reference was already fixed by the nature of the substance in the world. This is why Putnam says 'meanings ain't in the head': what a word picks out can depend on facts outside the speaker's mind."
+  explanation: "Whoever comes first will fit, and nobody knows yet who it is. The names were given, and “that one there” needs a finger."
 
-- question: "On the description theory of reference, if everyone who uses the name 'Aristotle' associates it only with 'the teacher of Alexander,' then it is necessarily true that Aristotle taught Alexander."
+- question: "You can speak of a person by name even if you know nothing about her but the name."
   type: true-false
   answer: true
-  explanation: "True — and this is precisely Kripke's devastating objection to the description theory. If 'Aristotle' just *means* 'the teacher of Alexander,' then by definition, Aristotle taught Alexander — it's analytically true, hence necessarily true. But intuitively, Aristotle *might* never have met Alexander; it's a contingent historical fact. The description theory generates a false necessity by conflating the reference-fixing description with the meaning of the name. This shows that names cannot simply mean their associated descriptions."
+  explanation: "“Who was Zita?” is a sensible question about Zita. The one who asks has the name from others."
 
-- question: "Semantic externalism implies that two speakers with identical internal mental states could mean different things by the same word."
+- question: "A dog can only be called Prince if he is a prince."
   type: true-false
-  answer: true
-  explanation: "True, and this is Putnam's 'Twin Earth' thought experiment. Imagine a planet exactly like Earth where the substance that fills rivers, falls as rain, and is called 'water' has a different chemical structure (XYZ instead of H₂O). A person on Twin Earth and their mental duplicate on Earth have identical internal states, but their uses of 'water' refer to different substances — H₂O vs. XYZ. This shows that reference is determined at least partly by the environment, not solely by what is in the speaker's head. Meaning is not purely internal."
+  answer: false
+  explanation: "A name is given. It need not describe its bearer."
 
-- question: "Why does the causal-historical theory say reference is stable even when speakers hold false beliefs about the referent?"
+- question: "Suppose everything people tell about a queen is false. Why do many thinkers say that people still spoke of her?"
   type: short-answer
-  answer: "Because on the causal-historical theory, what determines reference is the chain of communication tracing back to an original naming event, not the accuracy of speakers' subsequent descriptions. Each speaker inherits their use from prior speakers, who inherited it from others, all the way back to whoever first introduced the name for the object. Even if beliefs associated with the name are wrong, the referential chain remains anchored to the original object."
-  explanation: "This is the deepest advantage of the causal-historical view over description theories. Reference doesn't require descriptive knowledge of the referent — it requires only participation in a communicative tradition that links back to an original grounding. This explains how ordinary people can refer to 'gold' or 'Aristotle' even if their beliefs about gold's chemistry or Aristotle's biography are largely mistaken. The chain does the referential work; speakers need not know the exact nature of what they're talking about."
+  answer: "The name was given to her and has been handed on. So the false things were told about her."
+  explanation: "Whoever goes only by fitting would have to say that the name picks out nobody, or somebody else."
 ```
 
 ## Explainer
 
-From your prerequisite work on meaning and reference basics, you know the Fregean starting point: there's a difference between **sense** (the mode of presentation, *how* you think about something) and **reference** (the object itself, *what* is picked out). The morning star and the evening star have different senses but the same reference — Venus. But this raises a deeper question: what makes it the case that any expression refers to anything at all? What's the mechanism by which the word "gold" hooks onto actual gold in the world, rather than something else?
+People in a village speak of Old Marn. They know one thing about him: he built the bridge. Then a letter turns up. His sister Ilse built it. Of whom did the village speak all these years?
 
-The classical answer, the **description theory**, says a name or term refers to whatever uniquely satisfies the descriptions associated with it. "Aristotle" refers to the person who was the teacher of Alexander, the student of Plato, the author of the *Nicomachean Ethics*, and so on. The reference is fixed by the descriptive content speakers associate with the name. This view has intuitive appeal — it explains how we can think about absent and non-existent objects using descriptive content. But it runs into severe problems. Kripke's modal argument: if "Aristotle" meant "the teacher of Alexander," then it would be *necessarily* true that Aristotle taught Alexander, since that's what "Aristotle" picks out. But it seems clearly *contingent* — Aristotle might never have met Alexander. The description theory conflates the reference-fixing description with the meaning, generating false necessities.
+There are two answers. The **description view** says that a name stands for what people link with it. Whoever fits that is meant. The **chain view** says that a name goes back to a naming. It has then been handed on from mouth to mouth, like links in a chain.
 
-Kripke's alternative is the **causal-historical theory**: names refer because of a causal chain linking present use back to an original dubbing or naming event. "Aristotle" refers to Aristotle because someone introduced that name while pointing to (or talking directly about) the man, and subsequent uses of the name inherited their reference through a chain of communication back to that original event. This explains why reference is stable even when speakers associate wrong descriptions with a name. Most people associate "Gödel" with "the man who proved the incompleteness theorems" — but if it turned out a man named Schmidt actually proved those theorems and Gödel stole the proof, we'd say our uses of "Gödel" still referred to the man called Gödel, not to Schmidt. Reference tracks causal origin, not descriptive fit.
+Work through the case.
 
-Natural kind terms like "water" and "gold" introduce a third variation: **semantic externalism**. Putnam argued that "water" refers to H₂O even when speakers didn't know water's chemical structure, because what the term picks out is determined by the real nature of the stuff, not by speakers' internal descriptions. Reference is partly determined by the *environment* — by what is actually there — not just by what's in the speaker's head. Together these theories show that reference-determination is a heterogeneous phenomenon: different mechanisms may operate for proper names, natural kind terms, and ordinary descriptions, which is why this course builds toward Kripke, Putnam, and Davidson as three distinct frameworks, not one unified theory.
+1. What do people link with the name? “The builder of the bridge.”
+2. Of whom is that true? Of Ilse. So on the description view, “Old Marn” picked out Ilse.
+3. How did the name come to the village? Marn's parents gave it to him. Neighbors took it over, and then their children. So on the chain view, “Old Marn” picked out Marn, and people believed something false about him.
+4. Now try your ear. “Old Marn did not build the bridge at all!” That sounds like news about Marn. This speaks for the chain view. Holders of the description view reply that people link more with the name: “the one our grandparents called Old Marn.” Marn fits that.
+
+The American philosopher Saul Kripke gave examples like this. Since then many people follow the chain view for names.
+
+But chains can slip. A name for one place can come to stand for another because somebody misheard. The philosopher Gareth Evans pointed to the name Madagascar. So a chain may need more than handing on. Perhaps what speakers mean by the name counts too.
+
+Not all words are names. “The next train” goes by fitting. “That one!” goes by your finger.
+
+So the question of how a word gets to its thing may have more than one answer.

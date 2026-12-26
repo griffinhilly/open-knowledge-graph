@@ -22,61 +22,79 @@ status: validated
 # Performativity and Language Beyond Austin
 
 ## Core Idea
-Beyond Austin's explicit performatives, performativity describes how language itself can constitute social realities through repeated utterances and practices. Butler's notion of performative gender argues that identities like gender are constituted through performed speech acts and embodied linguistic practices. This extends philosophy of language into social theory and gender studies, showing how normative categories emerge linguistically.
+“I name this boat Lark.” One sentence, and it is so. Your nickname came about another way: many people said it, again and again. So speaking and doing can make something at one stroke or little by little. The second is called performativity. People keep saying that something is so, and by saying it they help to make it so. Nobody can do that alone.
 
 ## How It's Best Learned
-Move beyond explicit performatives like "I promise" to implicit performativity: how repeated acts like naming constitute identity and social position. Study Butler's argument that gender is performatively constituted rather than expressing an inner essence. Examine how insults, slurs, and injurious speech can wound (Austin), and how this connects to social structures. Consider how silencing and epistemic injustice operate linguistically.
+1. Write three headings: “one saying,” “many times” and “so anyway.”
+2. Put in the referee’s decision, your nickname and the height of your door.
+3. Find two more examples for each heading.
+4. Take one from the middle heading. What would happen if from tomorrow on nobody said or did it?
+5. Ask the same about the height of the door.
+6. Write down who has to join in so that it lasts.
+
+Stuck? Think of your place at the table, a greeting or a family tradition.
 
 ## Common Misconceptions
-- Thinking performativity means language creates everything freely; it operates within social constraints.
-- Confusing Austin's performatives with contemporary performativity theory; the latter is much broader.
-- Assuming performativity applies equally to all identity categories; some are more fragile or contested than others.
+- “Then one can make anything true by saying it.” No. The hill does not get higher, and a nickname needs others who use it.
+- “What people have made is not real.” Money, birthday cake and good manners are made by people, and you can rely on them.
+- “It is the same as a promise.” A promise is made with one sentence. A custom needs a great many times.
+- “If it was made, I can change it tomorrow.” Not alone. It has grown through many people, and it changes through many.
 
 ## Questions
 
 ```yaml
-- question: "A student reads Butler and concludes: 'Since gender is performatively constituted through speech acts, people can simply declare themselves any gender identity and it immediately becomes so.' What does this student misunderstand about Butler's account?"
+- question: "At school everybody has been calling Theodor “Teddy” for years. By now it is his name there. How did that come about?"
   type: multiple-choice
   options:
-    - "Butler argues that only authorized officials (like doctors) can confer gender identity through speech acts"
-    - "Performativity operates under social constraints that preexist individual choices — not all performances are recognized as legitimate by the social structures that confer recognition"
-    - "Butler's theory only applies to gender assigned at birth, not to subsequent self-identification"
-    - "The student is correct; Butler's point is precisely that individuals have this freedom"
+    - "One person decided it, and from then on it was valid."
+    - "Many people have said it, again and again."
+    - "It was so all along, and somebody discovered it."
+    - "He has it in writing from the town hall."
   answer: 1
-  explanation: "This is the key misconception the topic explicitly addresses. Performativity does not mean individuals are free to constitute any identity through mere verbal or symbolic acts. The process operates under social constraints — historical power relations that determine which performances are recognized as felicitous. You cannot simply perform yourself into or out of a social category at will; the conditions governing which performances are recognized as legitimate preexist individual agency."
+  explanation: "No single call made the name. If nobody had repeated it, it would have been forgotten. This is the kind of making that the page is about."
 
-- question: "What is the most important difference between Austin's 'explicit performatives' (e.g., 'I promise') and Butler's extended notion of performativity?"
+- question: "Austin wrote about sentences such as “I name this boat Lark.” What is different in the wider idea of performativity?"
   type: multiple-choice
   options:
-    - "Austin's performatives require spoken language; Butler's performativity includes only embodied practices, not speech"
-    - "Austin describes single discrete speech acts with immediate effects; Butler describes a process of sedimented repetition over time that gradually constitutes identity — with no single originating moment"
-    - "Austin's performatives apply to social institutions; Butler's apply only to personal identity"
-    - "They are equivalent — Butler simply applies Austin's speech act theory directly to the domain of gender"
-  answer: 1
-  explanation: "Austin's performatives are individual speech acts (a judge pronouncing sentence, a speaker making a promise) that work in an instant when the right conditions are met. Butler transforms this: instead of a single discrete act, performativity describes an iterative, distributed process — the accumulated weight of countless repeated acts over time that become sedimented as taken-for-granted social facts. There is no single moment at which gender is 'constituted'; it is an ongoing process."
+    - "It is about written words, and not about spoken ones."
+    - "It says that words can never bring about anything."
+    - "It is about what repetition makes over time."
+    - "It holds only for boats, games and other things."
+  answer: 2
+  explanation: "The naming works at one stroke, if the right person does it. The wider idea looks at what comes about slowly, through many repeated words and deeds."
 
-- question: "According to Butler, gender identity is a pre-linguistic inner essence that language and behavior merely express and report on."
+- question: "If enough people keep saying that a hill is higher, it becomes higher."
   type: true-false
   answer: false
-  explanation: "This is precisely the view Butler's account opposes. On the performativity account, saying a child is a girl at birth initiates a set of normative expectations and repeated practices that, over time, produce the gendered identity they seem merely to name. Identity is constituted through performative practice — linguistic and embodied — not expressed from a prior inner essence. The claim that identity is pre-linguistic and that language merely describes it is the 'expressivist' view that Butler's theory directly challenges."
+  explanation: "The height does not depend on what people say and do. Repetition can make things such as names, customs and what counts as polite."
 
-- question: "In Butler's account, every performance of gender 'cites' prior norms — which means performances can potentially destabilize those norms by recontextualizing or parodying them."
+- question: "One person alone can decide today what counts as polite in a whole town."
   type: true-false
-  answer: true
-  explanation: "Butler draws on Derrida's notion of the citational character of signs: each performance gains meaning by connecting to established patterns (citation). But citation is also the site of possible subversion — a performance can appropriate, recontextualize, or parody norms in ways that expose their constructed character and destabilize them. This is why drag, for example, can be politically significant on Butler's account: it cites gendered norms while making visible their performative, constructed nature."
+  answer: false
+  explanation: "It has grown because many people do it and expect it. It can change, but again only through many."
 
-- question: "Why does Butler's account of performativity not mean that individuals are free to constitute any identity they choose through verbal or symbolic acts?"
+- question: "“You are the quiet one,” Uma hears again and again at home. How can the sentence help to make what it seems only to describe?"
   type: short-answer
-  answer: "Performativity operates under social constraints that preexist individual choices. Which performances are recognized as legitimate — which speech acts are 'felicitous' — is determined by historical power relations, not by the individual performer's intentions. One cannot simply declare oneself into or out of a social category; the social structures that confer recognition must cooperate. Individual performances are constrained by the norms they cite, even as they also have the potential to gradually alter those norms through repeated recontextualization."
-  explanation: "This is the critical qualification that prevents Butler's theory from collapsing into a naive voluntarism (the view that identity is freely chosen). The power of performativity lies in the accumulated weight of social repetition — which also means it cannot be undone by a single speech act or individual declaration. Understanding this constraint is essential to understanding what Butler's theory actually claims."
+  answer: "The others no longer ask Uma, since she is said to be quiet. She herself gets used to it and says less. So the sentence becomes truer by being repeated. It would be different if somebody asked her and waited."
+  explanation: "It need not happen this way. You could find out by watching what the others do and what Uma does."
 ```
 
 ## Explainer
 
-From speech acts, you know Austin's distinction between **performative** and **constative** utterances — where a constative describes a state of affairs, a performative *does* something. "I promise to return the book" doesn't describe a promise; it *makes* one. And from explicit performatives, you know that these speech acts require appropriate conditions to succeed: the right speaker, the right context, the right uptake. What the broader theory of **performativity** does is take this insight about speech acts and extend it far beyond explicit verbal formulas like "I promise" or "I now pronounce you" into the fabric of social life itself.
+Here are two names. A boat got its name in one minute. The aunt broke a bottle on it and said, “I name you Lark.” Theodor got his name at school little by little. One child said “Teddy,” then three did, then everybody did. Nobody decided it.
 
-The key move, developed most influentially by Judith Butler, is to ask: what if identity categories — like gender — are not pre-linguistic facts that language merely reports, but are *constituted* through linguistic and embodied practice? On this view, saying a child is a girl at birth is not a simple constative description of a biological fact — it is the initiation of a set of **normative expectations**, practices, and repeated acts that, over time, produce the very identity they seem merely to name. **Performativity** in this extended sense means that the repeated citing and performance of gendered norms — through language, dress, gesture, behavior — constitutes gendered identity rather than expressing some pre-existing inner essence. Butler draws on Austin's speech act theory but transforms it: instead of a single discrete act, performativity describes a *process* of sedimented repetition over time.
+The philosopher J. L. Austin described the first case. With some sentences you do not report anything. You do something. The right person says it in the right place, and it is so.
 
-This has deep implications for how we think about the relationship between language and social reality. Where Austin's performatives required an individual with authority speaking in appropriate circumstances (a judge pronouncing sentence, an official solemnizing a marriage), Butler's performativity describes a **distributed** and **iterative** process with no single originating moment. The power doesn't reside in any one speech act but in the accumulated weight of countless repetitions that have become taken-for-granted social facts. **Social ontology** — the study of what social entities (roles, institutions, identities) are and how they come to exist — is thus deeply implicated in philosophy of language: language isn't just how we talk about social reality, it is partly constitutive of it.
+The second case needs no right person. It needs many people and many times.
 
-A critical qualification, which addresses one of the key misconceptions: performativity does not mean individuals are free to constitute any identity they choose through mere verbal or symbolic acts. The process operates under **social constraints** that preexist any individual's choices. One cannot simply perform oneself into or out of a social category at will — the conditions governing which speech acts are felicitous, and which performances are recognized as legitimate, are themselves products of historical power relations. Butler draws on Derrida's notion of the **citational** character of signs: each performance cites prior norms, and this citation is both necessary (performances gain meaning only by connecting to established patterns) and the site of possible subversion (every citation can be appropriated, recontextualized, or parodied in ways that destabilize the norms being cited).
+Other things are of this kind: “our table” in the café, a greeting, the lentils eaten every New Year’s Eve, and what counts as rude.
+
+Philosophers call this performativity. Repeated speaking and doing helps to make what it seems only to describe. That is why such things look as if they had always been so.
+
+There are two limits. A hill does not grow because people talk about it. And nobody can do it alone. Others have to join in, and old habits are there already.
+
+The idea is used for larger questions too. In 1990 the philosopher Judith Butler wrote about gender. On this view, being a woman or a man is a way of acting that is repeated over and over. It is not the outward sign of something fixed inside. The view does not say that one person can simply decide it alone, because the patterns are there before.
+
+Other philosophers disagree, some about the whole view and some about parts of it. You do not have to settle that here.
+
+When a sentence is said again and again, ask not only “Is it true?” Ask also “What does it do?”

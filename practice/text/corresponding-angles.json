@@ -1,0 +1,196 @@
+{
+ "title": "Corresponding angles",
+ "intro": "You are learning about angles in the same place at two crossings, and what they show about two lines.",
+ "errors": {
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "mixes-up-the-pairs": {
+   "means": "You took the name of another angle pair.",
+   "next": "Put a finger on each angle. Ask: between the lines or outside, same side or opposite sides?"
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "mixes-up-90-and-180": {
+   "means": "You swapped a right angle, 90°, and a straight line, 180°.",
+   "next": "Ask whether the two angles fill a square corner or a straight line."
+  },
+  "turns-the-theorem-round": {
+   "means": "You swapped a sentence with its converse, the one with its two parts exchanged.",
+   "next": "Say what is given and what is to be shown."
+  },
+  "forgets-what-the-name-means": {
+   "means": "The name of the pair tells only where the angles lie.",
+   "next": "Point to each angle and say where it lies."
+  },
+  "forgets-that-the-lines-must-be-parallel": {
+   "means": "You used a rule for parallel lines on lines not known to be parallel.",
+   "next": "Find the words that say the lines are parallel."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "takes-any-equal-angles": {
+   "means": "Two equal angles count only if their places match in the right way.",
+   "next": "Say at which crossing each angle is, and where."
+  },
+  "compares-different-places": {
+   "means": "You compared angles that are not in the same place.",
+   "next": "Take 180° minus one angle to move to its neighbor. Then compare."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "takes-close-for-equal": {
+   "means": "The two angles are close, but they are not equal.",
+   "next": "Lines are parallel only if the angles are exactly equal."
+  },
+  "adds-instead-of-subtracting": {
+   "means": "You added the two angles.",
+   "next": "The larger one is an outside angle, so it is already a sum. Take the other angle away from it."
+  }
+ },
+ "tasks": {
+  "same-place-next-crossing": {
+   "title": "Same place, next crossing",
+   "about": "This checks that you can carry an angle from one crossing to the other."
+  },
+  "parallel-or-not": {
+   "title": "Parallel or not",
+   "about": "This checks whether the facts make two lines parallel."
+  },
+  "both-directions": {
+   "title": "Both directions",
+   "about": "This checks the theorem and its converse, and that you find slips."
+  },
+  "slide-the-crossing": {
+   "title": "Slide the crossing",
+   "materials": "a sheet of ruled paper, thin paper you can see through, a ruler, a protractor, a pencil",
+   "setup": "On ruled paper make two printed lines darker, about 6 cm apart. Draw a line across both, with {a} above right at the upper crossing.",
+   "say": "1. Trace the upper crossing with its four angles.\n2. Slide the tracing down the crossing line to the lower crossing, without turning it.\n3. Name the four pairs that cover each other.\n4. Now draw a line that is not on a printed one. Give it {b} above right with the crossing line. Slide again.\n5. What differs? On which side would it meet the upper dark line?\n6. Say one sentence that begins “If the lines are parallel” and one that begins “If the angles are equal”.",
+   "watch": [
+    {
+     "see": "If the tracing turns while it slides:",
+     "means": "The crossing line on the tracing left the drawn one.",
+     "next": "Hold a ruler along the crossing line as a rail."
+    },
+    {
+     "see": "If you name only one pair:",
+     "means": "Each of the four places has a partner.",
+     "next": "Go around the crossing: above left, above right, below left, below right."
+    },
+    {
+     "see": "If your two sentences say the same:",
+     "means": "One begins with the lines, the other with the angles.",
+     "next": "Say what you know and what you want in each."
+    },
+    {
+     "see": "If you take the sliding as a proof:",
+     "means": "It shows well what is meant. Books take the first sentence as a starting point, or prove it from another one.",
+     "next": "Say which sentences can be proved from it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pnp": "Two lines lie on one sheet, and a third line crosses both. Are the two lines parallel? Tap one. Then tap the check mark.",
+  "pnp.yes": "The facts force it.",
+  "pnp.no": "On parallel lines these numbers cannot happen.",
+  "pnp.open": "The facts fit parallel lines and other lines too.",
+  "pnp.w8": "The other is 180 − 80 = 100°.",
+  "pnp.w10": "Vertical angles are equal, so both corresponding angles are equal.",
+  "pnp.w14": "They make 140°, not 180°.",
+  "pnp.w15": "Here 3 × 30 = 90, and 90 is not 60.",
+  "pnp.w18": "Together they make 190°, not 180°.",
+  "pnp.w21": "They are equal at every crossing.",
+  "pnp.w22": "That holds at every crossing.",
+  "pnp.w24": "They may meet farther out.",
+  "pnp.w28": "50° and 60° would be possible.",
+  "coa.i1": "Where is its corresponding angle? Tap one. Then tap the check mark.",
+  "coa.i1.why": "Same place at the other crossing.",
+  "coa.i2": "How many pairs of corresponding angles are there? Tap one. Then tap the check mark.",
+  "coa.i2.why": "Each of the four places at one crossing has its partner at the other.",
+  "coa.i3": "What is x? Tap one. Then tap the check mark.",
+  "coa.i3.why": "The angles are equal, so x + 25 = 3x − 15 and 40 = 2x.",
+  "coa.i4": "How large is each angle? Tap one. Then tap the check mark.",
+  "coa.i4.why": "Here x is 20, and 20 + 25 = 45.",
+  "coa.i5": "What is x? Tap one. Then tap the check mark.",
+  "coa.i5.why": "The two angles must be equal, so 2x = 130.",
+  "coa.i6": "What sizes do they have? Tap one. Then tap the check mark.",
+  "coa.i6.why": "Each crossing has two angles of 65° and two of 115°.",
+  "coa.i7": "What do you use? Tap one. Then tap the check mark.",
+  "coa.i7.why": "From the lines to the angles.",
+  "coa.i8": "What do you use? Tap one. Then tap the check mark.",
+  "coa.i8.why": "From the angles to the lines. The converse belongs to the theorem about parallel lines.",
+  "coa.i9": "Why are the lines parallel? Tap one. Then tap the check mark.",
+  "coa.i9.why": "The edge crosses both lines, each at 60° in the same place.",
+  "coa.i10": "What stays the same? Tap one. Then tap the check mark.",
+  "coa.i10.why": "Equal corresponding angles make the two lines parallel.",
+  "coa.i11": "What follows for the rungs? Tap one. Then tap the check mark.",
+  "coa.i11.why": "The rail crosses them all at the same angle. The right rail could still slant.",
+  "coa.i12": "What is true of the angle above left at both crossings? Tap one. Then tap the check mark.",
+  "coa.i12.why": "The name tells the place. Equal needs parallel lines.",
+  "coa.i13": "What is a postulate? Tap one. Then tap the check mark.",
+  "coa.i13.why": "Other sentences are proved from it. Some books begin elsewhere and prove this one.",
+  "coa.i14": "What follows for 4 and 5? Tap one. Then tap the check mark.",
+  "coa.i14.why": "Both are equal to angle 1. They are alternate interior angles.",
+  "coa.i15": "What follows for 3 and 5? Tap one. Then tap the check mark.",
+  "coa.i15.why": "Angle 5 equals angle 1, and 1 + 3 = 180°. They are same-side interior angles.",
+  "coa.i16": "What do the two crossings and P make? Tap one. Then tap the check mark.",
+  "coa.i16.why": "Its sides lie on the three lines.",
+  "coa.i17": "Why can they not be equal? Tap one. Then tap the check mark.",
+  "coa.i17.why": "So the lines cannot meet. They are parallel.",
+  "coa.i18": "At what angle do the other two sides meet? Tap one. Then tap the check mark.",
+  "coa.i18.why": "An outside angle is the sum of the two far inside angles: 75 − 70.",
+  "coa.i19": "At what angle do the two lines meet? Tap one. Then tap the check mark.",
+  "coa.i19.why": "The difference is the angle at the meeting point.",
+  "coa.i20": "How large is the angle in the same place at the midsegment? Tap one. Then tap the check mark.",
+  "coa.i20.why": "The side of the triangle crosses two parallel lines.",
+  "coa.i21": "Are they parallel? Tap one. Then tap the check mark.",
+  "coa.i21.why": "In the same place the angles are 30° and 150°.",
+  "coa.i22": "Are a and b parallel? Tap one. Then tap the check mark.",
+  "coa.i22.why": "Above left and above right are neighbors: 180 − 85 = 95.",
+  "coa.i23": "Are a and b parallel? Tap one. Then tap the check mark.",
+  "coa.i23.why": "Compare the same place: 95° and 180 − 95 = 85°.",
+  "coa.i24": "They were parallel. Are they still? Tap one. Then tap the check mark.",
+  "coa.i24.why": "Both angles change by the same amount.",
+  "coa.i25": "Which line has a wrong reason? Tap one. Then tap the check mark.",
+  "coa.i25.why": "It is the converse that goes from angles to lines. The result itself is true.",
+  "coa.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coa.i26.why": "They are equal: 2x = x + 40, x = 40.",
+  "coa.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coa.i27.why": "The number 15 is x, and both angles are 90°.",
+  "coa.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coa.i28.why": "Both angles are at the same crossing: vertical angles.",
+  "coa.i29": "Is the converse shown by this? Tap one. Then tap the check mark.",
+  "coa.i29.why": "You began with parallel lines each time. And examples prove neither of the two.",
+  "coa.i30": "How large is the angle above left at the other crossing? Tap one. Then tap the check mark.",
+  "coa.i30.why": "Three equal parts make 180°: 60° and 120°.",
+  "pnp.w20": "Parallel lines never meet."
+ }
+}

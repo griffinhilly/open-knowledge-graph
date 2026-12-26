@@ -1,0 +1,215 @@
+{
+ "title": "What was said, what was suggested",
+ "intro": "You are learning to tell what a speaker said from what they only suggested. That helps you spot true words that mislead.",
+ "errors": {
+  "adds-the-hint": {
+   "means": "You understood it at once, so it may seem to have been said.",
+   "next": "Could the speaker take it back without contradicting themselves?"
+  },
+  "leaves-the-gap-or-wrong": {
+   "means": "The nearest person, place or day may have been taken.",
+   "next": "Who speaks, when and where?"
+  },
+  "wrong-sense": {
+   "means": "The more common sense of a word may have come to mind.",
+   "next": "Which sense fits the scene?"
+  },
+  "taken-for-false": {
+   "means": "Feeling misled can make a true sentence seem false.",
+   "next": "Check only the words against the facts."
+  },
+  "taken-for-misleading": {
+   "means": "You may expect a trick.",
+   "next": "What would the listener believe now? Is it so?"
+  },
+  "taken-for-honest": {
+   "means": "Each word is true, so the misleading part is easy to overlook.",
+   "next": "What does the listener believe now, and does it fit the facts?"
+  }
+ },
+ "tasks": {
+  "the-exact-report": {
+   "title": "The exact report",
+   "about": "This checks that you can report just what was said, with gaps filled."
+  },
+  "true-false-misleading": {
+   "title": "True, false, misleading",
+   "about": "This checks that you can see when a true sentence misleads."
+  },
+  "taking-the-minutes": {
+   "title": "Take the minutes",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene:\n{c}",
+   "say": "1. Draw two columns, “said” and “suggested.”\n2. Under “said,” replace he, here, yesterday and you by names, places and dates.\n3. Could the speaker add “I did not mean that” with no contradiction? Then move the line.\n4. Compare “said”:\n{r}\n5. Compare “suggested”:\n{h}\n6. Which line was hard to place? Why?\n7. Write one question that settles a suggestion.",
+   "watch": [
+    {
+     "see": "If almost everything stands in the first column:",
+     "means": "What is suggested is heard at once.",
+     "next": "Test each line, as in “Two were on time. In fact, all of you were.”"
+    },
+    {
+     "see": "If “yesterday” still stands in your minutes:",
+     "means": "A reader in a month will not know which day.",
+     "next": "Put in the date."
+    },
+    {
+     "see": "If you left out something that was said:",
+     "means": "It may have seemed unimportant.",
+     "next": "Keep it, since minutes do not choose."
+    },
+    {
+     "see": "If you cannot decide on one line:",
+     "means": "Some lines are disputed, even among philosophers.",
+     "next": "Write it with a question mark and your reason."
+    }
+   ],
+   "values": {
+    "that somebody had taken the paint; that not all of it was gone; that Ada did not leave the door open herself": "That somebody had taken the paint; that not all of it was gone; that Ada did not leave the door open herself.",
+    "that Ben should not have to do it today; that only the one who washes up gets the cake": "That Ben should not have to do it today; that only the one who washes up gets the cake.",
+    "that the others were late; that the coach is annoyed": "That the others were late; that the coach is annoyed.",
+    "that the motor did not start; that it got quiet because of Kim": "That the motor did not start; that it got quiet because of Kim."
+   }
+  },
+  "true-but": {
+   "title": "True, but",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The sentence:\n{s}\nThe facts:\n{f}",
+   "say": "1. Is the sentence true word for word?\n2. What would someone believe who does not know the facts? Compare:\n{l}\n3. Is that so? If not, the sentence misleads.\n4. Write an honest sentence, two lines at most. Compare:\n{h}\n5. Was the first a lie? Give the best reason for yes and for no. Many say a lie must say something false.\n6. Is it better than a lie, as bad or worse? Why?\n7. Think of a time you did this. You need not write it down.",
+   "watch": [
+    {
+     "see": "If you call the sentence false:",
+     "means": "What is false is only what one believes after it.",
+     "next": "Read it again, word for word."
+    },
+    {
+     "see": "If your honest sentence is three lines of excuses:",
+     "means": "One fact is enough.",
+     "next": "Cross out all that the listener does not need."
+    },
+    {
+     "see": "If you say “It is their own fault if they believe that”:",
+     "means": "The speaker could foresee it.",
+     "next": "Ask whether you wanted them to believe it."
+    },
+    {
+     "see": "If you can no longer trust any sentence:",
+     "means": "Most people do not mean to trick you.",
+     "next": "Ask one friendly question, such as “All of the dishes?”"
+    }
+   ],
+   "values": {
+    "that the speaker did not break it": "That the speaker did not break it.",
+    "this kind of tea never does": "This kind of tea never does.",
+    "that other teas of this kind have some": "That other teas of this kind have some.",
+    "one spoon": "One spoon.",
+    "that a good part is done": "That a good part is done.",
+    "not one has been sold yet": "Not one has been sold yet.",
+    "that many people are content with it": "That many people are content with it.",
+    "there was no game this month": "There was no game this month.",
+    "that the team has won": "That the team has won.",
+    "the speaker broke it with a stone": "The speaker broke it with a stone."
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i1.why": "“He” is Ben, “yesterday” is Sunday. That he has left again is not in the words.",
+  "g1.i2": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i2.why": "“She” is Mia. That she could sing at the party is only suggested.",
+  "g1.i3": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i3.why": "At the river the edge is meant. The advice is only suggested.",
+  "g1.i4": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i4.why": "“Here” is where the speaker is.",
+  "g1.i5": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i5.why": "The words speak only of the pot. That there is soup in it one works out.",
+  "g1.i6": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i6.why": "“Us” is his team. Whether Kai was one of the two is left open.",
+  "g1.i7": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i7.why": "“I” is Ira, “you” is Jo, “tomorrow” is May 4.",
+  "g1.i8": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i8.why": "On the field the bat for hitting is meant. Perhaps somebody lends him another.",
+  "g1.i9": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i9.why": "One can go on: “... and it was quite easy.” So failing was only suggested.",
+  "g1.i10": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i10.why": "He could add: “And a turtle.” So “only a cat” was not said.",
+  "g1.i11": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Fifteen minutes from a quarter to eight. “Hurry” is the hint.",
+  "g1.i12": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Perhaps she loves to listen. The words leave it open.",
+  "g1.i13": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i13.why": "“This” is what she holds up. The wish is understood along with it.",
+  "g1.i14": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i14.why": "He could add: “In fact, all of them.” It would be no contradiction.",
+  "g1.i15": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Two days before Friday. She speaks of one day only.",
+  "g1.i16": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i16.why": "He could add: “And after that as well, for today there is a wedding.”",
+  "g1.i17": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i17.why": "That it helps her is what one expects. He did not say so.",
+  "g1.i18": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i18.why": "At work the metal ones are meant. The old ones may be bent, or too short.",
+  "g1.i19": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i19.why": "What happens without help was not said.",
+  "g1.i20": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i20.why": "Perhaps it is a riddle and she knows quite well.",
+  "g1.i21": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Last month was May. Whether he enjoys it stays open.",
+  "g1.i22": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i22.why": "“Your” points to Ina. Perhaps the letter is lying there unopened.",
+  "g1.i23": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i23.why": "He could go on: “The drums as well.”",
+  "g1.i24": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i24.why": "“They” are the boys. Why they look is not said.",
+  "g1.i25": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The second sentence settles the sense. He may have been bringing it back.",
+  "g1.i26": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i26.why": "“On” means that it is running. Perhaps it was forgotten.",
+  "g1.i27": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i27.why": "It would also be true if he had broken none.",
+  "g1.i28": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i28.why": "Three others may have come in between.",
+  "g1.i29": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i29.why": "“Today” makes one think of yesterday. Nothing was said about it.",
+  "g1.i30": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i30.why": "She speaks of the writing only. What she leaves out lets one guess.",
+  "g1.i31": "Which report gives exactly what was said, with nothing added? Tap one. Then tap the check mark.",
+  "g1.i31.why": "Two years make no habit. “Here” is the mountain.",
+  "g2.r1": "Six are not only two.",
+  "g2.r2": "He did have two, and four more. Mom will believe that somebody else ate the rest.",
+  "g2.r3": "It is so, and Mom believes just what is right.",
+  "g2.r4": "No half is there.",
+  "g2.r5": "Not begun is not finished either. But one believes that she has begun.",
+  "g2.r6": "She has begun and is not done, and that is how one takes it.",
+  "g2.r7": "The tire is not all right.",
+  "g2.r8": "The brakes are. About the tire he is silent, and the buyer thinks it is fine.",
+  "g2.r9": "He names what matters to the buyer.",
+  "g2.r10": "Kim was third.",
+  "g2.r11": "It is so. But Grandpa thinks of a long row of runners behind.",
+  "g2.r12": "Thirty-eight were behind, as Grandpa supposes.",
+  "g2.r13": "It is closed.",
+  "g2.r14": "There is one. But the stranger will walk there for nothing.",
+  "g2.r15": "The stranger will get bread there.",
+  "g2.r16": "He knows quite well.",
+  "g2.r17": "She was. But now the cat is blamed.",
+  "g2.r18": "One thinks of the cat, and rightly.",
+  "g2.r19": "Once is not every year.",
+  "g2.r20": "The station is in Paris. But one imagines streets and towers.",
+  "g2.r21": "She has seen the city, just as one thinks.",
+  "g2.r22": "Three of ten are not most.",
+  "g2.r23": "It was so with these three. One takes it for a large survey.",
+  "g2.r24": "Here the number means what one thinks.",
+  "g2.r25": "He did not.",
+  "g2.r26": "He was. But it sounds like a yes.",
+  "g2.r27": "Now it is clear that they are still hungry.",
+  "g2.r28": "She never gave it back.",
+  "g2.r29": "True for every day to come. One believes that it is lying at her home.",
+  "g2.r30": "It is at home, just as one takes it.",
+  "g2.r31": "The horse is his aunt's.",
+  "g2.r32": "He did. The help he passes over.",
+  "g2.r33": "The answer amounts to yes, and yes is right.",
+  "g2": "First the facts, then what is said. What about it? Tap one. Then tap the check mark.",
+  "g2.f": "what is said is false",
+  "g2.m": "it is true, but the listener will believe something false",
+  "g2.h": "it is true and does not mislead"
+ }
+}

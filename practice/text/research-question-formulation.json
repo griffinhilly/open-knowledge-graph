@@ -1,0 +1,211 @@
+{
+ "title": "Asking a research question",
+ "intro": "You are learning to ask a question that you do not know the answer to yet, and that you can find out.",
+ "errors": {
+  "fit-as-b": {
+   "means": "You may have found it too big because it asks “how” or “why.”",
+   "next": "Are place, time or group already cut down?"
+  },
+  "fit-as-l": {
+   "means": "You may have thought one look is enough because it is short and exact.",
+   "next": "Would the answer be one word or one number?"
+  },
+  "fit-as-a": {
+   "means": "You may have thought the answer is built in because you can guess which way it leans.",
+   "next": "Is there a judgment in it that nobody has shown yet?"
+  },
+  "fit-as-f": {
+   "means": "You may have thought it fits because it sounds like a real question.",
+   "next": "Could you answer it in three pages, and not in one line?"
+  },
+  "jumps-away": {
+   "means": "You may have chosen a good question on another matter.",
+   "next": "What of your find is still in it?"
+  },
+  "stays-too-wide": {
+   "means": "You may have chosen a question that holds everything.",
+   "next": "Would it fit three pages?"
+  },
+  "turns-into-an-answer": {
+   "means": "You may have chosen a sentence that sounds decided.",
+   "next": "Could you still be surprised?"
+  }
+ },
+ "tasks": {
+  "which-question-carries": {
+   "title": "Which question carries?",
+   "about": "This checks that you can judge whether a question fits a short report."
+  },
+  "the-next-question": {
+   "title": "The next question",
+   "about": "This checks that you can change a question by one step after a first find."
+  },
+  "ten-questions-one-thing": {
+   "title": "Ten questions, one thing",
+   "materials": "paper, a pencil, a clock and the thing or a picture of it",
+   "setup": "Your thing: {o}",
+   "say": "Write ten questions about it in five minutes. Do not judge yet.\nMark them: 1 for “one look answers it,” B for “too big,” J for “holds a judgment.”\nChoose one that you would really like to know.\nCut or widen it: add a place, a time or a group, or turn “when” into “why then.”\nBelow it, write two places where an answer could stand, and one word you would search for.\nCheck three marks: one word cannot answer it, it could turn out otherwise than you think and you named two places.\nLook for ten minutes and write one thing you found. Does the question stay as it is?",
+   "watch": [
+    {
+     "see": "If all ten can be looked up:",
+     "means": "“What” and “when” come first.",
+     "next": "Begin three with “how,” “why” or “what changed.”"
+    },
+    {
+     "see": "If your question is still very large:",
+     "means": "It has no place and no time.",
+     "next": "Ask where, when and for whom."
+    },
+    {
+     "see": "If you know the answer already:",
+     "means": "Then it is a check, not a search.",
+     "next": "Ask what would surprise you."
+    },
+    {
+     "see": "If you find nothing in ten minutes:",
+     "means": "Other words may be used for it.",
+     "next": "Try a wider word, or ask somebody at a library."
+    }
+   ]
+  },
+  "question-under-test": {
+   "title": "Question under test",
+   "materials": "paper and a pencil",
+   "setup": "Question: “{q}”\nYour first two finds, invented:{f}",
+   "say": "What is wrong with the question: too big, one look or a judgment inside? Write it down.\nWrite what each find tells that you did not expect.\nWrite a new question that both finds help with. Compare: “{g}” Yours may be another one.\nWrite what you need next: a number, a person, a picture or a text?\nWrite one possible answer and its opposite. Both must be thinkable.\nCheck three marks: the new question has a place or a time, it has no judging word and both finds are of use.",
+   "watch": [
+    {
+     "see": "If the new question fits only one find:",
+     "means": "The other one may be the more interesting.",
+     "next": "Ask where the two rub against each other."
+    },
+    {
+     "see": "If you wrote an answer instead of a question:",
+     "means": "That will be your thesis, later.",
+     "next": "Put “how” or “why” in front of it and leave the end open."
+    },
+    {
+     "see": "If your question differs from the one given:",
+     "means": "There are many good ones.",
+     "next": "Test it with the three marks."
+    },
+    {
+     "see": "If the opposite is not thinkable:",
+     "means": "The answer is built in.",
+     "next": "Find the word that gives it away."
+    }
+   ],
+   "values": {
+    "a letter of 1928: “It rattles so that my hat falls off.” / the count of riders: 4,000 a day, and 900 in its last year": "\nA letter of 1928: “It rattles so that my hat falls off.”\nThe count of riders: 4,000 a day, and 900 in its last year",
+    "what did riders praise and dislike about the tram, and why did their number fall?": "What did riders praise and dislike about the tram, and why did their number fall?",
+    "a list of the festivals in Alder in 1950 / a talk with the woman who plans the harbor festival today": "\nA list of the festivals in Alder in 1950\nA talk with the woman who plans the harbor festival today",
+    "how does the harbor festival today differ from that of 1950?": "How does the harbor festival today differ from that of 1950?",
+    "a page of the harbor office: “light on every night, no keeper since 1984” / a memory of the last keeper": "\nA page of the harbor office: “light on every night, no keeper since 1984”\nA memory of the last keeper",
+    "what changed at the lighthouse when it no longer had a keeper?": "What changed at the lighthouse when it no longer had a keeper?"
+   }
+  }
+ },
+ "lines": {
+  "fit": "You have two weeks, a library and three pages. What about this question? Tap one. Then tap the check mark.",
+  "fit.b": "A whole shelf could not answer it",
+  "fit.l": "A number, a name or yes and no",
+  "fit.a": "It takes for granted what should be found out",
+  "fit.f": "Open, cut to size, with places to look",
+  "fit.b1": "All ships, all times, the whole world.",
+  "fit.b2": "All people of all times.",
+  "fit.b3": "Several thousand years of it.",
+  "fit.b4": "There are far too many kinds of animals.",
+  "fit.b5": "All stories and all readers.",
+  "fit.b6": "Neither place nor time is named.",
+  "fit.b7": "Every city has reasons of its own.",
+  "fit.b8": "The whole world is too much for three pages.",
+  "fit.b9": "“Weather” and “lives” hold nearly everything.",
+  "fit.l1": "One date.",
+  "fit.l2": "One number: 88.",
+  "fit.l3": "One name.",
+  "fit.l4": "Yes, and that is all.",
+  "fit.l5": "One number from an atlas.",
+  "fit.l6": "A yes or a no.",
+  "fit.l7": "One word.",
+  "fit.l8": "One year.",
+  "fit.l9": "Two; the search is over.",
+  "fit.a1": "“So much better” has not been shown yet.",
+  "fit.a2": "“Greedy” and “ruin” are judgments before the search.",
+  "fit.a3": "That it was one is taken for granted.",
+  "fit.a4": "It looks only for proof, never for doubt.",
+  "fit.a5": "Perhaps somebody does.",
+  "fit.a6": "It is not asked whether they do.",
+  "fit.a7": "“Foolishly” is an answer already.",
+  "fit.a8": "One would first have to ask whether they are.",
+  "fit.a9": "“Better” and “everybody” are settled in advance.",
+  "fit.f1": "One place, one event, two sides.",
+  "fit.f2": "You can ask people and compare.",
+  "fit.f3": "Two sources lie side by side.",
+  "fit.f4": "The answer is in the text and needs more than a line.",
+  "fit.f5": "A map and a town history are enough to begin.",
+  "fit.f6": "Place, time and one effect are named.",
+  "fit.f7": "Letters and minutes can be read.",
+  "fit.f8": "Three texts, one clear comparison.",
+  "fit.f9": "You can watch, count and look things up.",
+  "next.i1": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i1.why": "The find cuts the question down.",
+  "next.i2": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i2.why": "The quarrel of the sources becomes the question.",
+  "next.i3": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i3.why": "One part of thinking can be handled.",
+  "next.i4": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i4.why": "The answer raised a better question.",
+  "next.i5": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i5.why": "From yes or no it goes to how.",
+  "next.i6": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i6.why": "A source that you have in hand sets the size.",
+  "next.i7": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i7.why": "One trace leads through the whole book.",
+  "next.i8": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i8.why": "One street and one moment can be asked about.",
+  "next.i9": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i9.why": "The odd thing in the find is worth asking about.",
+  "next.i10": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i10.why": "“Fair” gets a place where one can look at it.",
+  "next.i11": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i11.why": "Seven rings can be explained one after the other.",
+  "next.i12": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i12.why": "The question of taste becomes one about reasons.",
+  "next.i13": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i13.why": "The moves have left traces that one can look for.",
+  "next.i14": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i14.why": "The letters set size and place.",
+  "next.i15": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i15.why": "The “it depends” is now in the question.",
+  "next.i16": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i16.why": "What cannot be found gives way to what can.",
+  "next.i17": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i17.why": "From what one sees to what it does.",
+  "next.i18": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i18.why": "Twenty boxes can really be looked at.",
+  "next.i19": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i19.why": "It stays fair to both.",
+  "next.i20": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i20.why": "The photos give place and time.",
+  "next.i21": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i21.why": "The difference between two numbers asks for a reason.",
+  "next.i22": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i22.why": "One can ask the schools that have tried it.",
+  "next.i23": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i23.why": "The surprising part is worth a closer look.",
+  "next.i24": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i24.why": "One detail opens a how-question.",
+  "next.i25": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i25.why": "The clash itself becomes the question.",
+  "next.i26": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i26.why": "Six names are a good size.",
+  "next.i27": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i27.why": "One book gives many short answers.",
+  "next.i28": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i28.why": "Eleven pictures can be compared.",
+  "next.i29": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i29.why": "Where the trail ends, another one begins.",
+  "next.i30": "You began with a question and found something. Which question is the best next step? Tap one. Then tap the check mark.",
+  "next.i30.why": "Single words can be collected."
+ }
+}

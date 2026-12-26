@@ -1,0 +1,905 @@
+{
+ "topic": "moral-cognitivism",
+ "learner": "self",
+ "understand": {
+  "view": "cognitivism: a moral sentence such as “stealing is wrong” states something, and what it states can be true or false",
+  "small": "it is a small claim: it does not say which moral sentences are true, nor that we can find out easily, nor that the truth is the same whatever people think",
+  "more": "whoever adds “and some are true, whatever anybody thinks” is a realist; whoever adds “and they are all untrue” is an error theorist; both are cognitivists",
+  "for": "people argue as if one side were mistaken, give reasons, say “I was wrong about that”, and use moral sentences in arguments with if and so",
+  "against": "it has to say what makes a moral sentence true, and why a moral belief moves us to act (moral-non-cognitivism has the other view)",
+  "taste": "about soup two people can differ and neither has to be mistaken"
+ },
+ "can": {
+  "differ": {
+   "claim": "recognize",
+   "does": "hears from the talk how two people treat their difference"
+  },
+  "small": {
+   "claim": "explain",
+   "does": "sees what the small claim says and what somebody adds to it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends the school rule of fact or opinion with two questions"
+  },
+  "reasons": {
+   "claim": "produce",
+   "does": "writes what speaks for and against a moral claim as one does for a factual claim"
+  }
+ },
+ "errors": {
+  "taken-for-mistake": {
+   "looks": "hears a quarrel over the truth",
+   "suggests": "both speak with force, and that sounds as if one must be wrong",
+   "next": "look for words such as mistaken, proof, reason, look it up"
+  },
+  "taken-for-liking": {
+   "looks": "hears two tastes",
+   "suggests": "the two seem relaxed or do not give reasons",
+   "next": "ask: does either say that the other has it wrong?"
+  },
+  "taken-for-plans": {
+   "looks": "hears two plans that cross",
+   "suggests": "both want something, as people in a quarrel do",
+   "next": "ask: is it about what is so, or about what we shall do now?"
+  },
+  "taken-for-core": {
+   "looks": "takes a stronger or an opposite claim for cognitivism",
+   "suggests": "the word true stands in the sentence",
+   "next": "ask: does it say more than “can be true or false”?"
+  },
+  "taken-for-more": {
+   "looks": "sees an addition where there is none",
+   "suggests": "the sentence is long or sounds bold",
+   "next": "cross out all words that the core does not need; is anything left over?"
+  },
+  "taken-for-against": {
+   "looks": "takes it for the other side",
+   "suggests": "it admits a doubt or a difficulty",
+   "next": "ask: does it deny that a moral sentence can be true or false?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-do-they-differ",
+   "can": "differ",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "m": "as a question on which one of them is mistaken",
+     "t": "as two tastes, where both may be fine",
+     "p": "as two plans, of which only one can be carried out"
+    },
+    "items": [
+     {
+      "t": "“You had no right to open it.” “I had. The parcel was addressed to both of us, look!”",
+      "g": "m",
+      "w": "r1",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Hiding the map was unfair.” “No, and I can give you three reasons.”",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“I still say it was no lie.” “Then you have not understood what a lie is.”",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“The lake is deeper than the church is high.” “Never. Let us look it up.”",
+      "g": "m",
+      "w": "r4",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“It was brave of her.” “It was reckless. Think again: she knew that the ice was thin.”",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“We owe them the money.” “We do not, and you would see it if you read the letter.”",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“This painting is by her teacher.” “You are wrong, it is her own.”",
+      "g": "m",
+      "w": "r7",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Grandpa was right to refuse.” “I thought so too, until I heard the other side.”",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“A whale is a fish.” “It breathes air. So it cannot be.”",
+      "g": "m",
+      "w": "r9",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“One may break such a promise.” “That does not follow from what you said.”",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“It is unjust to count her twice.” “Show me where we did, and I will admit it.”",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "t": "taken-for-liking",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Too much pepper for me.” “Just right for me.”",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Green suits this room.” “I would have loved blue. Well, everyone to their own.”",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Mornings are the best part of the day.” “Ha, evenings are, if you ask me.”",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“I could listen to rain for hours.” “It puts me to sleep.”",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Chess is dull.” “Funny, I never get enough of it.”",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“The sea is more beautiful than the mountains.” “You are a sea person, I am a mountain person.”",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Raisins spoil a cake.” “More for me, then!”",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“That hat is a dream.” “It would not be mine, but wear it by all means.”",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“I like him best in sad parts.” “And I in funny ones.”",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Nothing beats a hot bath.” “I am happier under a cold shower.”",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“Old songs are nicer than new ones.” “To your ears, maybe. Mine like the new ones.”",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "m": "taken-for-mistake",
+       "p": "taken-for-plans"
+      }
+     },
+     {
+      "t": "“We take the boat.” “No, we take the bus.”",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“The tree stays.” “The tree goes.” Both know everything about the tree.",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“Tonight we play cards.” “Tonight we go out, and you come along.”",
+      "g": "p",
+      "w": "r25",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“Paint the gate red!” “Leave the gate alone!”",
+      "g": "p",
+      "w": "r26",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“I am going to invite all of them.” “I will not have more than six.”",
+      "g": "p",
+      "w": "r27",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“Let us stop here for the night.” “Let us walk on to the next village.”",
+      "g": "p",
+      "w": "r28",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“Let us keep the tools in this drawer.” “No, let us keep the games in it.”",
+      "g": "p",
+      "w": "r29",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“We sing it slowly on Friday.” “On Friday we sing it fast.”",
+      "g": "p",
+      "w": "r30",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“Keep the window shut.” “Open it, please.”",
+      "g": "p",
+      "w": "r31",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“You carry the bag and I carry the baby.” “The other way round!”",
+      "g": "p",
+      "w": "r32",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     },
+     {
+      "t": "“I mean to sell the piano.” “And I mean to keep it.”",
+      "g": "p",
+      "w": "r33",
+      "e": {
+       "m": "taken-for-mistake",
+       "t": "taken-for-liking"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "only-that-much",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "c": "only this: moral sentences can be true or false (cognitivism)",
+     "m": "that, and something more besides",
+     "n": "that moral sentences are not true or false (non-cognitivism)"
+    },
+    "items": [
+     {
+      "t": "“Lying is wrong” makes a statement. Which statements of this kind are true, I leave open.",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "A moral sentence can be right or mistaken, just as a sentence about the weather can.",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "When Ana says that the deed was unjust, she says something that is either so or not so.",
+      "g": "c",
+      "w": "r3",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Moral judgments are beliefs. A belief can be false.",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "It makes sense to answer “that is not true” to somebody who calls a deed good.",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "To call an act fair is to claim something about it. Whether the claim holds is the next question.",
+      "g": "c",
+      "w": "r6",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "I do not know whether it was right. But there is something here that one can get wrong.",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "“Stealing is bad” belongs on the list of sentences that can be true. I do not say that it is easy to check.",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Whoever says “you ought to” puts forward a claim, and a claim can fail.",
+      "g": "c",
+      "w": "r9",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "You can believe that a deed was wrong and find out later that your belief was false.",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "True or false: this is what a moral sentence is made for. More I do not say.",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "m": "taken-for-more",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Moral sentences state something, and some of them are true whatever anybody thinks.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "They claim to state facts. But there are no such facts, so each of them misses.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Of course they are true or false, and we can read off which by looking into our hearts.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "A moral sentence is true when the customs of the speaker's people agree with it.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "They are true or false, and God's will decides which.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Such sentences can be true, and the true ones are the same for every people on earth.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "It is a statement, and it is true if everybody could agree to it in a fair talk.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "“Cruelty is wrong” states a fact, as firm as a rock, older than any human being.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "A moral claim is true if following it makes people's lives go better.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "They can be true or false, and most of those that my grandmother taught me are true.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "Moral sentences aim at the truth, and so far nobody has hit it.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "c": "taken-for-core",
+       "n": "taken-for-against"
+      }
+     },
+     {
+      "t": "“Stealing is wrong” is no more true than “Hands off!”",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "Look for the fact behind “that was mean” and you look in vain, for the sentence never meant to state one.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "When I call it good, I raise my hand for it. A raised hand is not false.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "Moral talk is steering, not describing.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "To judge a deed is to take a stand, and one does not check a stand against the world.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "“You ought to share” belongs with “Share!” and not with “She shares.”",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "He thinks he is reporting something when he says “unfair.” In fact he is letting off steam.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "A moral word is like a smile or a frown put into language.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "There is nothing here that could be believed. There is only something to be for or against.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "Asking whether “cheating is bad” is true is like asking whether a sigh is true.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     },
+     {
+      "t": "We do not find out that something is right. We side with it.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-core",
+       "m": "taken-for-more"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-or-opinion-mended",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The bus leaves at 8:10.",
+      "b": "There are more stars than grains of sand.",
+      "c": "It was unfair to leave Jo out.",
+      "x": "1 can be checked; 2 can be true or false though nobody has counted; 3 cognitivists: it can be true or false; others: it takes a stand"
+     },
+     {
+      "a": "Mount Kenya is higher than Mount Fuji.",
+      "b": "It rained here on this day a thousand years ago.",
+      "c": "It is wrong to read somebody's diary.",
+      "x": "1 can be checked; 2 has an answer that nobody knows; 3 cognitivists: it can be true, and we can have good reasons for it"
+     },
+     {
+      "a": "Soup is best with a lot of pepper.",
+      "b": "Somewhere there is life on another planet.",
+      "c": "You ought to return what you borrow.",
+      "x": "1 speaks of taste; 2 has an answer, not yet known; 3 cognitivists: a claim that can hold or fail"
+     },
+     {
+      "a": "This page has more than 100 words.",
+      "b": "The first person who ever danced was a child.",
+      "c": "It was generous of Kemal to give up his turn.",
+      "x": "1 can be counted; 2 has an answer that is lost; 3 cognitivists: true or false; praise is in it as well"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a common rule says: “a fact can be proved, everything else is only an opinion”\nthree sentences\n1 {a}\n2 {b}\n3 {c}",
+   "ask": "ask two questions of each sentence: can it be true or false? can we check it now? | make a small table: sentences down the side, the two questions across the top | where do the two answers come apart? | now sentence 3: what does a cognitivist write in the first column, and what does somebody write who thinks that it only takes a stand? | compare: {x} | write a better rule than the one at the top, in two sentences",
+   "watch": [
+    {
+     "see": "you write “cannot be proved, so not true or false”",
+     "means": "that is the slip in the old rule",
+     "next": "think of the number of leaves on a tree a hundred years ago"
+    },
+    {
+     "see": "you write “opinion” for sentence 3 and stop",
+     "means": "an opinion is a belief that somebody has, and beliefs can be true",
+     "next": "ask: can one have a reason for it?"
+    },
+    {
+     "see": "you are sure what sentence 3 is",
+     "means": "thinkers differ on it",
+     "next": "write the other answer as well, so that its holder would nod"
+    },
+    {
+     "see": "your new rule speaks of true, of checked and of who thinks so as three things",
+     "means": "that is the point of the task",
+     "next": "try it on “chocolate is better than vanilla”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "reasons-on-the-table",
+   "can": "reasons",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "It was right of Mira to tell the teacher that the lock was broken, though she had promised to keep quiet.",
+      "x": "for: somebody could have been locked in\nagainst: a promise\nto find out: did she tell her friend first?"
+     },
+     {
+      "k": "It was unfair that the last group got only ten minutes.",
+      "x": "for: the others had twenty\nagainst: it had come late\nto find out: did it know the time?"
+     },
+     {
+      "k": "It was wrong of Joel to throw away the old letters.",
+      "x": "for: his sister wanted them\nagainst: they were addressed to him\nto find out: did he know of her wish?"
+     },
+     {
+      "k": "It was fine that Ayla sold the bike she had been given.",
+      "x": "for: a gift belongs to the one who gets it\nagainst: the giver had built it himself\nto find out: had he said anything about it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a claim: {k}",
+   "ask": "treat it as a claim that could be true or false; you are to weigh it, not to vote | write two reasons for it, two against it | write one thing that you would like to find out first, and how it could change the answer | some thoughts: {x} | say how sure you are after that: nearly certain, rather yes, open, rather no | now step back: when you weighed, did it feel like finding something out or like taking a stand? a cognitivist and a non-cognitivist will each use your answer; write one sentence for each",
+   "watch": [
+    {
+     "see": "you write only how you feel about it",
+     "means": "a feeling can point to a reason",
+     "next": "ask: what about the case makes me feel so?"
+    },
+    {
+     "see": "the thing to find out would not change your answer",
+     "means": "then it is not the important one",
+     "next": "look for a fact that would"
+    },
+    {
+     "see": "you end with “open”",
+     "means": "that can be the honest result",
+     "next": "write what is missing"
+    },
+    {
+     "see": "both voices at the end say the same",
+     "means": "the difference is small but real",
+     "next": "the first says “you came closer to the truth”, the second “you got clearer about where you stand”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which theory speaks": "moral-language-meaning",
+  "the four positions on moral facts": "moral-facts-and-objectivity-debate",
+  "capital punishment as an example": "not for this age; small everyday quarrels",
+  "whether cognitivism is right": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-cognitivism/"
+ ],
+ "lines": {
+  "g1.r1": "A proof is held up to show that the other has it wrong.",
+  "g1.r2": "Reasons are offered against a mistake.",
+  "g1.r3": "One tells the other that he has it wrong.",
+  "g1.r4": "What can be looked up can be mistaken.",
+  "g1.r5": "A fact is named to correct the other's judgment.",
+  "g1.r6": "“You would see it” means: you are in error.",
+  "g1.r7": "Who painted it has one answer.",
+  "g1.r8": "The second speaker corrected an old view.",
+  "g1.r9": "An argument with “so” is meant to settle it.",
+  "g1.r10": "The step is criticized, as in any argument.",
+  "g1.r11": "The second is ready to be proved wrong.",
+  "g1.r12": "“For me,” says each, and that is the end of it.",
+  "g1.r13": "The last words let both stand.",
+  "g1.r14": "“If you ask me” does not call the other wrong.",
+  "g1.r15": "They tell each other how they are.",
+  "g1.r16": "Neither asks the other to change his mind.",
+  "g1.r17": "The difference is put down to the two persons.",
+  "g1.r18": "A joke closes it. Nobody is proved wrong.",
+  "g1.r19": "The other may gladly keep the view.",
+  "g1.r20": "Two likings side by side.",
+  "g1.r21": "Each speaks of the own comfort.",
+  "g1.r22": "Ears differ, and both leave it at that.",
+  "g1.r23": "It is about what they will do, and they cannot do both.",
+  "g1.r24": "They want different things done with it.",
+  "g1.r25": "One evening, two wishes for it.",
+  "g1.r26": "Two orders. Orders are not mistaken, they clash.",
+  "g1.r27": "It is about what shall happen at the table.",
+  "g1.r28": "Two proposals for the same night.",
+  "g1.r29": "Each wants to use the one drawer.",
+  "g1.r30": "Only one speed will be heard.",
+  "g1.r31": "A window cannot be both.",
+  "g1.r32": "They have to settle who does what.",
+  "g1.r33": "Two intentions for one piano.",
+  "g1": "Listen to how the two talk. As what do they treat their difference?",
+  "g1.m": "as a question on which one of them is mistaken",
+  "g1.t": "as two tastes, where both may be fine",
+  "g1.p": "as two plans, of which only one can be carried out",
+  "g2.r1": "The rest is left open in so many words.",
+  "g2.r2": "It compares and adds nothing.",
+  "g2.r3": "“So or not so” is the whole claim.",
+  "g2.r4": "Beliefs are what can be true or false.",
+  "g2.r5": "That makes sense only of statements. It does not say which are true.",
+  "g2.r6": "The next question is kept apart.",
+  "g2.r7": "Not knowing goes well with the view.",
+  "g2.r8": "Hard to check is not the same as neither true nor false.",
+  "g2.r9": "It says only that such a claim can fail.",
+  "g2.r10": "Finding out an error needs true or false.",
+  "g2.r11": "“More I do not say” settles it.",
+  "g2.r12": "“Whatever anybody thinks” is the addition of the realist.",
+  "g2.r13": "“Each misses” is the addition of error theory.",
+  "g2.r14": "How we find out is a second claim.",
+  "g2.r15": "It adds what makes the sentence true.",
+  "g2.r16": "It adds a ground of the truth.",
+  "g2.r17": "“The same for every people” goes further.",
+  "g2.r18": "It adds a test for the truth.",
+  "g2.r19": "Older than all human beings: that is far more than the core.",
+  "g2.r20": "It adds which feature makes it true.",
+  "g2.r21": "It adds which ones are true.",
+  "g2.r22": "The second half is a claim about our success.",
+  "g2.r23": "An order is neither true nor false.",
+  "g2.r24": "It never meant to state anything: that is the other view.",
+  "g2.r25": "A gesture is no statement.",
+  "g2.r26": "Steering is neither true nor false.",
+  "g2.r27": "A stand instead of a statement.",
+  "g2.r28": "It is put with the orders.",
+  "g2.r29": "Letting off steam is not stating.",
+  "g2.r30": "A frown has no truth.",
+  "g2.r31": "It denies that a belief is at stake.",
+  "g2.r32": "A sigh states nothing.",
+  "g2.r33": "Siding with something is not finding a truth.",
+  "g2": "What does this speaker say?",
+  "g2.c": "only this: moral sentences can be true or false (cognitivism)",
+  "g2.m": "that, and something more besides",
+  "g2.n": "that moral sentences are not true or false (non-cognitivism)"
+ }
+}

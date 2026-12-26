@@ -22,48 +22,69 @@ status: validated
 # Gas Behavior: Pressure, Volume, and Temperature
 
 ## Core Idea
-The behavior of gases is determined by three connected properties: pressure, volume, and temperature. Pressure is the force gas particles exert when they collide with the walls of their container. When you increase the temperature of a gas, the particles move faster and hit the walls harder and more often, increasing the pressure (if the volume stays the same) or expanding the volume (if the pressure stays the same). When you decrease the volume, the particles are pushed closer together and hit the walls more frequently, increasing the pressure. These relationships form the basis of the gas laws.
+A gas presses on its walls because its particles hit them all the time. Less room means more hits, so more pressure. In a fixed room, warmer particles hit harder and more often. If a wall can move, as in a balloon, a warmer gas takes more room instead. More particles in the same room also mean more pressure.
 
 ## How It's Best Learned
-Use a sealed syringe to explore gas behavior hands-on. Push the plunger in (decrease volume) and feel the resistance increase (pressure rises). Inflate a balloon and put it in a freezer — it shrinks as the gas cools (lower temperature, lower volume). These physical experiences build intuition for gas law relationships before any equations are introduced.
+1. Draw a box with 12 dots, and give each dot an arrow. The dots are particles, and the arrows show how fast they move.
+2. Draw the box again with half the room. Keep the same dots, and notice that they hit the walls more often.
+3. Draw it warmer, with longer arrows.
+4. Fill in a table. 1 bar goes with 12 L and 2 bar with 6 L. What goes with 4 bar?
+5. Say each result aloud with the word “because”.
+6. Watch a film of a balloon that is cooled and warmed again.
+
+If you get stuck, ask which of the three changed: the room, the warmth or the number of particles. Do not heat, chill or press anything that holds pressure at home.
 
 ## Common Misconceptions
-- Gas pressure is not caused by gas particles pushing on each other — it is caused by particles colliding with the walls of their container.
-- Heating a gas does not make the particles bigger — it makes them move faster.
-- Compressing a gas does not change the number of particles — it pushes the same particles into a smaller space.
-- Gases do not have a fixed volume — they expand and compress depending on conditions, unlike solids and liquids.
+- “Particles push each other, and that is pressure.” The pressure comes from their hits on the walls.
+- “Warm particles are bigger.” They are faster.
+- “Less room means less pressure.” It means more, because the hits come more often.
+- “20 °C is twice as warm as 10 °C.” Count from −273 °C: it is 293 K against 283 K.
+- “A straw pulls.” The air outside pushes.
+- “Warm gas always has more pressure.” That holds only in a fixed room.
 
 ## Questions
 
 ```yaml
-- question: "What happens to the pressure of a gas in a sealed, rigid container when the temperature increases?"
+- question: "A gas at 1 bar fills 6 L. It is pressed into 2 L at the same temperature. What is its pressure now?"
   type: multiple-choice
-  options: ["Pressure decreases", "Pressure stays the same", "Pressure increases", "The gas escapes"]
-  answer: 2
-  explanation: "In a sealed, rigid container (fixed volume), increasing the temperature makes gas particles move faster. Faster particles hit the container walls more often and with greater force, which increases the pressure. Since the container is rigid and sealed, the volume cannot change and no gas escapes."
+  options: ["One third of a bar", "3 bar", "4 bar", "5 bar"]
+  answer: 1
+  explanation: "The room is three times smaller, so the walls are hit three times as often. Check: 1 × 6 = 3 × 2. The answer 5 bar comes from adding the 4 L that were lost."
 
 - question: "Compressing a gas into a smaller volume decreases its pressure."
   type: true-false
   answer: false
   explanation: "Compressing a gas into a smaller volume increases its pressure. With the same number of particles squeezed into less space, the particles collide with the container walls more frequently, producing more force per unit area — which is higher pressure."
 
-- question: "Explain why a balloon shrinks when placed in a freezer."
+- question: "A shut steel tank warms from 10 °C to 20 °C (50 to 68 °F). Why does its pressure not double?"
   type: short-answer
-  answer: "Cooling the gas inside the balloon makes the particles move slower. They hit the balloon walls less often and with less force, so the pressure inside decreases and the balloon shrinks as the outside air pressure pushes in."
-  explanation: "A balloon is flexible, so its volume adjusts when the internal pressure changes. Cooling the gas lowers the kinetic energy of the particles, reducing the frequency and force of their collisions with the balloon walls. The internal pressure drops below the external atmospheric pressure, and the balloon contracts until the pressures balance again."
+  answer: "Because 20 °C is not twice as warm as 10 °C. Counted from −273 °C it is 293 against 283, only about 3.5% more."
+  explanation: "Pressure goes with the temperature counted from absolute zero, in kelvins. The 0 of the Celsius scale is only the melting point of ice."
 ```
 
 ## Explainer
-Kinetic molecular theory told you that gas particles are in constant, rapid motion, bouncing off each other and the walls of their container. Now it is time to see how this motion connects to three measurable properties of gases: **pressure**, **volume**, and **temperature** — and how these properties are linked.
+A tire is hard, yet it holds only air. What presses so firmly from inside?
 
-**Pressure** is the force that gas particles exert on the walls of their container as they collide with it. Billions of tiny particles slamming into the walls every second create a steady, measurable force. Pressure is measured in units like atmospheres (atm), pascals (Pa), or pounds per square inch (psi). The air around you right now exerts a pressure of about 1 atmosphere — the weight of the entire column of air above you pushing down. You do not feel it because you are accustomed to it, and the pressure inside your body pushes outward to balance it.
+Air is a gas. A gas is made of particles, tiny pieces that fly around with wide gaps between them. All the time, countless particles hit the walls. Each hit is a tiny push, and all the pushes together are the pressure.
 
-The three properties — pressure, volume, and temperature — are interconnected, and changing one affects the others. Here are the key relationships:
+Three things can change the pressure: the room, the warmth and the number of particles.
 
-**Temperature and pressure** (at constant volume): If you heat a gas in a sealed, rigid container, the particles move faster and collide with the walls more forcefully and more frequently. The pressure increases. This is why aerosol cans carry warnings about not heating them — the pressure buildup inside the sealed container can make them explode. Cooling the gas has the opposite effect: slower particles, fewer forceful collisions, lower pressure.
+Try one with numbers. A gas at 1 bar, a unit of pressure, fills 6 L. It is pressed into 2 L at the same warmth.
 
-**Volume and pressure** (at constant temperature): If you push a gas into a smaller space — like pressing down on a sealed syringe — the same number of particles now has less room. They collide with the walls more often, so the pressure increases. Pull the syringe plunger out, and the particles have more space, collide with the walls less often, and the pressure drops. This is why it gets harder to push the plunger of a sealed syringe the further you compress the gas.
+Step 1: The room is now a third of what it was.
 
-**Temperature and volume** (at constant pressure): If a gas can expand freely — like the gas inside a balloon — then heating it makes the particles move faster and push harder on the flexible walls. The balloon expands. Cooling the gas makes the particles move slower, and the balloon shrinks. This is why a balloon left in a cold car looks deflated but returns to its normal size in a warm room.
+Step 2: Each bit of wall is hit three times as often.
 
-These relationships might seem like three separate facts, but they all stem from the same underlying idea: **gas behavior is determined by how fast particles move and how much space they have to move in**. Temperature controls the speed. Volume controls the space. Pressure is the result of particles hitting the walls. As you continue in chemistry, these qualitative relationships will be expressed as precise mathematical equations called the gas laws — but the particle-level reasoning you have built here will make those equations feel logical rather than arbitrary.
+Step 3: So the pressure is 3 bar.
+
+Step 4: Check it: “1 × 6 = 6” and “3 × 2 = 6”. Pressure times volume stays the same.
+
+Now warm a gas in a steel tank. The wall cannot move. The particles hit harder and more often, so the pressure rises. That is why a spray can must not get hot: it can burst.
+
+In a balloon the wall gives way. A warmer gas takes more room, and the volume, the space it fills, grows. In the cold the balloon shrinks, and no particle is lost.
+
+There is a trap with degrees. From 10 to 20 °C (50 to 68 °F) is not twice as warm. Count from −273 °C (−459 °F). That count is in kelvins: add 273. You get 283 and 293, only about 3.5% more.
+
+The air presses on you too, with about 1 bar. You do not get squashed, because the inside of your body presses back just as hard.
+
+At very high pressure, or close to turning into a liquid, gases stop following these simple rules.

@@ -1,0 +1,213 @@
+{
+ "title": "Which rule did you mean?",
+ "intro": "You are learning why a few examples do not fix a rule. That helps you see what following a rule takes.",
+ "errors": {
+  "sees-only-the-usual": {
+   "means": "The usual next number comes to mind first.",
+   "next": "Put the first four places into the rule, one by one."
+  },
+  "rejects-the-strange": {
+   "means": "The rule may look made up.",
+   "next": "Does it give the starting numbers or not?"
+  },
+  "does-not-check-the-start": {
+   "means": "The first numbers fit, so the rest can seem to fit too.",
+   "next": "Check every number of the start."
+  },
+  "taken-for-following": {
+   "means": "What is done looks right.",
+   "next": "Would they correct themselves by the rule?"
+  },
+  "taken-for-chance": {
+   "means": "Nobody says the rule aloud.",
+   "next": "Ask whether the rule guides them. One can follow it without saying it."
+  },
+  "taken-for-thinks-so": {
+   "means": "A mistake may seem to be near.",
+   "next": "Compare what they do with the rule itself."
+  },
+  "taken-for-breaking": {
+   "means": "What is done differs from the rule.",
+   "next": "Do they know that it differs?"
+  }
+ },
+ "tasks": {
+  "fits-the-start": {
+   "title": "Fits the start?",
+   "about": "This checks that you can test a rule against the start of a row."
+  },
+  "following-or-not": {
+   "title": "Following or not?",
+   "about": "This checks that you can tell following a rule from only seeming to."
+  },
+  "plus-or-quus": {
+   "title": "Plus or a stranger rule",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A rule with the name {n}:\n{r}",
+   "say": "1. Work out by this rule:\n{e}\n2. Compare:\n{x}\n3. A story: Mia has only used numbers so small that both rules agree. She says, “I have always added.”\n4. Does any sum show that she meant plus? Why or why not?\n5. She says, “I had the rule in my head!” Must those words be understood rightly too?\n6. One answer: it shows in how she goes on, and what adders call right. Another: something in Mia settles it.\n7. Give the best reason for each. Which convinces you more? Both have friends among philosophers.",
+   "watch": [
+    {
+     "see": "If you say “The strange rule is wrong”:",
+     "means": "It is another rule, not a wrong one.",
+     "next": "Ask how we know which one she had."
+    },
+    {
+     "see": "If you say “Then 68 + 57 is perhaps not 125”:",
+     "means": "Nobody claims that.",
+     "next": "Ask which rule somebody meant, not what plus gives."
+    },
+    {
+     "see": "If you say “She could simply explain it”:",
+     "means": "She can, with words.",
+     "next": "Ask how one knows these words are meant in the usual way."
+    },
+    {
+     "see": "If the question seems silly to you:",
+     "means": "Many feel that way at first.",
+     "next": "Say exactly what settles it, for that is the whole task."
+    }
+   ],
+   "values": {
+    "if both numbers are below 57, add them as usual; if one of them is 57 or more, the answer is 5": "If both numbers are below 57, add them as usual; if one of them is 57 or more, the answer is 5.",
+    "20 and 30; 68 and 57": "20 and 30; 68 and 57.",
+    "if both numbers are below 10, add them as usual; if one of them is 10 or more, the answer is 3": "If both numbers are below 10, add them as usual; if one of them is 10 or more, the answer is 3.",
+    "6 and 3; 12 and 4": "6 and 3; 12 and 4.",
+    "if both numbers are below 100, add them as usual; if one of them is 100 or more, the answer is 1": "If both numbers are below 100, add them as usual; if one of them is 100 or more, the answer is 1.",
+    "40 and 50; 100 and 50": "40 and 50; 100 and 50.",
+    "if both numbers are below 30, add them as usual; if one of them is 30 or more, the answer is 0": "If both numbers are below 30, add them as usual; if one of them is 30 or more, the answer is 0.",
+    "12 and 17; 31 and 2": "12 and 17; 31 and 2."
+   }
+  },
+  "sign-without-words": {
+   "title": "A sign without words",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sign:\n{s}",
+   "say": "1. Write how you would go on, or what you would do.\n2. Now play a stranger who takes it another way. Compare:\n{o}\n3. Draw a second sign to explain the first. Can the stranger take that one oddly too?\n4. Try a third sign to explain the second.\n5. What ends this row? Compare:\n{w}\n6. In two sentences: why can explaining alone not hold rules up?",
+   "watch": [
+    {
+     "see": "If you think your second sign cannot be misread:",
+     "means": "Someone who never saw a sign might misread it.",
+     "next": "Think what you would have to show them, and how often."
+    },
+    {
+     "see": "If you say “Then nobody can follow signs”:",
+     "means": "But we do it every day without trouble.",
+     "next": "Ask what this rests on, if not on new explanations."
+    },
+    {
+     "see": "If your stranger is quite silly:",
+     "means": "That is allowed here.",
+     "next": "Check only that the sign does not forbid it."
+    },
+    {
+     "see": "If you answer “Practice, and people who correct you”:",
+     "means": "That is close to what Wittgenstein points to.",
+     "next": "Give an example of how somebody learned it."
+    }
+   ],
+   "values": {
+    "an arrow painted on a path: →": "An arrow painted on a path: →.",
+    "one could walk toward the feathers of the arrow, or stop, or walk along the line to the left": "One could walk toward the feathers of the arrow, or stop, or walk along the line to the left.",
+    "we have all been shown by others how arrows are used": "We have all been shown by others how arrows are used.",
+    "a row of numbers beside a recipe: 1, 2, 3": "A row of numbers beside a recipe: 1, 2, 3.",
+    "one could cook step 3 first, or do each step so many times": "One could cook step 3 first, or do each step so many times.",
+    "we have learned to read lists from the top": "We have learned to read lists from the top.",
+    "a red circle with a bar across a drawing of a dog": "A red circle with a bar across a drawing of a dog.",
+    "one could think: only here, red dogs, or dogs may pass": "One could think: only here, red dogs, or dogs may pass.",
+    "we know such signs from many places": "We know such signs from many places.",
+    "a knitting pattern: two empty boxes, one black box, and “and so on”": "A knitting pattern: two empty boxes, one black box, and “and so on”",
+    "one could go on with three empty ones, or stop after ten": "One could go on with three empty ones, or stop after ten.",
+    "whoever has knitted a while just goes on in the usual way": "Whoever has knitted a while just goes on in the usual way."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "It gives 2, 4, 6, 8, 10. The next number is the expected one.",
+  "g1.r2": "It gives 2, 4, 6, 8 as well, and then 12. The start does not rule it out.",
+  "g1.r3": "It gives 2, 4, 8, 16. Already number 3 is another one.",
+  "g1.r4": "It gives 2, 4, 6, 8 as well, and then 20. The start does not rule it out.",
+  "g1.r5": "Other words, but the same row: next comes 10.",
+  "g1.r6": "It gives 2, 4, 7, 11. Already number 3 is another one.",
+  "g1.r7": "It gives 1, 2, 4, 8. The next number is the expected one.",
+  "g1.r8": "It gives 1, 2, 4 as well, and then 7. The start does not rule it out.",
+  "g1.r9": "It gives 1, 2, 4 as well, and then 7. The start does not rule it out.",
+  "g1.r10": "It gives 1, 2, 3. Already number 3 is another one.",
+  "g1.r11": "Other words, but the same row: next comes 8.",
+  "g1.r12": "It gives 3, 6, 9, 12. The next number is the expected one.",
+  "g1.r13": "It gives 3, 6, 9 as well, and then 3. The start does not rule it out.",
+  "g1.r14": "It gives 3, 6, 12. Already number 3 is another one.",
+  "g1.r15": "It gives 3, 6, 9 as well, and then 33. The start does not rule it out.",
+  "g1.r16": "It gives 3, 6, 10. Already number 3 is another one.",
+  "g1.r17": "It gives 1, 4, 9, 16. The next number is the expected one.",
+  "g1.r18": "It gives 1, 4, 9 as well, and then 12. The start does not rule it out.",
+  "g1.r19": "It gives 1, 4, 7. Already number 3 is another one.",
+  "g1.r20": "Other words, but the same row: next comes 16.",
+  "g1.r21": "This too leads to 16. One row can be told in several ways.",
+  "g1.r22": "It gives 1, 4, 9 as well, and then 9. The start does not rule it out.",
+  "g1.r23": "It gives 5, 5, 5, 5. The next number is the expected one.",
+  "g1.r24": "It gives 5, 5, 5 as well, and then 6. The start does not rule it out.",
+  "g1.r25": "It gives 5, 10, 15. Already number 2 is another one.",
+  "g1.r26": "Other words, but the same row: next comes 5.",
+  "g1.r27": "It gives 5, 5, 5 as well, and then 0. The start does not rule it out.",
+  "g1.r28": "It gives 1, 3, 5, 7. The next number is the expected one.",
+  "g1.r29": "It gives 1, 9, 15. Already number 2 is another one.",
+  "g1.r30": "It gives 1, 3, 5 as well, and then 15. The start does not rule it out.",
+  "g1.r31": "It gives 1, 3, 5 as well, and then 9. The start does not rule it out.",
+  "g1.r32": "Other words, but the same row: next comes 7.",
+  "g1.r33": "It gives 1, 2, 4. Already number 2 is another one.",
+  "g1.r34": "It gives 10, 9, 8, 7. The next number is the expected one.",
+  "g1.r35": "It gives 10, 9, 8 as well, and then 10. The start does not rule it out.",
+  "g1.r36": "It gives 10, 8, 6. Already number 2 is another one.",
+  "g1.r37": "Other words, but the same row: next comes 7.",
+  "g1.r38": "It gives 10, 9, 7. Already number 3 is another one.",
+  "g1.r39": "It gives 2, 3, 5, 7. The next number is the expected one.",
+  "g1.r40": "It gives 2, 3, 5 as well, and then 8. The start does not rule it out.",
+  "g1.r41": "It gives 2, 3, 5 as well, and then 8. The start does not rule it out.",
+  "g1.r42": "It gives 3, 5, 7. Already number 1 is another one.",
+  "g1": "Somebody has written the start. Does the rule fit, and how does it go on? Tap one. Then tap the check mark.",
+  "g1.u": "it fits, and the next number is the expected one",
+  "g1.s": "it fits, but the next number is another one",
+  "g1.n": "it does not even fit the start",
+  "g2.r1": "She measures what she wrote against the rule and mends it.",
+  "g2.r2": "One can follow a rule from habit. Asked why, he would name it.",
+  "g2.r3": "She asks just where the rule leaves something open.",
+  "g2.r4": "They do it because it is the rule.",
+  "g2.r5": "She lets the rule guide her.",
+  "g2.r6": "He does it again and again and would hear a slip. One need not be able to say the rule.",
+  "g2.r7": "He goes back because of the rule.",
+  "g2.r8": "She would like to play and still does what the rule says.",
+  "g2.r9": "The rule is her reason.",
+  "g2.r10": "It fits, but the parrot would say something wrong just as gladly.",
+  "g2.r11": "Next time she may stand on the left. The poster led her.",
+  "g2.r12": "It looks the same and is something else.",
+  "g2.r13": "The wind follows no rules of ours.",
+  "g2.r14": "The gate is shut, but nobody has shut it.",
+  "g2.r15": "He sits out because of the phone.",
+  "g2.r16": "The cat keeps away from the wet, not from what is forbidden.",
+  "g2.r17": "She is silent because of her voice.",
+  "g2.r18": "He would whisper in any other room as well.",
+  "g2.r19": "From 10 to 12 it is only two. He has not noticed.",
+  "g2.r20": "She means to follow it. What she does is something else.",
+  "g2.r21": "She has another rule in mind and takes it for this one.",
+  "g2.r22": "14 ÷ 2 = 7. The adding came first.",
+  "g2.r23": "“Unicorn” begins with the sound of “you.” It is the sound that counts.",
+  "g2.r24": "That is every third day.",
+  "g2.r25": "She believes that it is shut. It is not.",
+  "g2.r26": "He has put the day first.",
+  "g2.r27": "She means to keep the rule. But it speaks of a seven.",
+  "g2.r28": "She knows what should have come there.",
+  "g2.r29": "He has read the rule and does otherwise.",
+  "g2.r30": "She knows the custom and refuses.",
+  "g2.r31": "He has seen the sign.",
+  "g2.r32": "“Just this once” shows that she knows better.",
+  "g2.r33": "He hides it because he knows what it means.",
+  "g2.r34": "“All the same” means: although I know.",
+  "g2.r35": "He waits until nobody is looking. So he knows it.",
+  "g2.r36": "She says it herself.",
+  "g2": "A rule and what somebody does. What is going on? Tap one. Then tap the check mark.",
+  "g2.r": "the rule is being followed",
+  "g2.m": "it fits the rule, but only by chance or for another reason",
+  "g2.t": "they think that they follow it, but they do not",
+  "g2.b": "they know the rule and break it on purpose"
+ }
+}

@@ -1,0 +1,1077 @@
+{
+ "topic": "rule-following-and-meaning",
+ "learner": "self",
+ "understand": {
+  "q": "what makes it so that you follow this rule, and not another one that has fitted up to now?",
+  "rows": "a few numbers fit endlessly many rules; 2, 4, 6, 8 can go on with 10, and by another rule with 12",
+  "quus": "Saul Kripke (1982, in a book on Wittgenstein) made up a strange rule, quus: add as usual if both numbers are below 57; otherwise the answer is 5. So 68 quus 57 is 5, though 68 + 57 = 125",
+  "who": "how do we know that somebody who has only added smaller numbers so far meant plus and not quus? their earlier sums fit both",
+  "not": "Kripke does not doubt that 68 + 57 = 125",
+  "expl": "an explanation of the rule consists of words and signs again, which one also has to understand rightly; so explaining cannot be the last ground",
+  "answers": "one answer: training and a shared way of going on; what counts as right is seen in what people who know the practice do; others look for the answer in the person; this is argued to this day",
+  "think": "to think that one follows a rule is not yet to follow it; and acting in the same way by chance is not following it either"
+ },
+ "can": {
+  "rows": {
+   "claim": "explain",
+   "does": "checks strange rules against the start of a row"
+  },
+  "follow": {
+   "claim": "recognize",
+   "does": "tells following a rule from fitting it by chance and from only thinking so"
+  },
+  "quus": {
+   "claim": "explain",
+   "does": "works with a strange rule and asks what shows which rule somebody meant"
+  },
+  "sign": {
+   "claim": "transfer",
+   "does": "finds out how much one must already know to follow a sign"
+  }
+ },
+ "errors": {
+  "sees-only-the-usual": {
+   "looks": "takes the usual continuation for the only one",
+   "suggests": "it comes to mind first",
+   "next": "put the first four numbers into the rule, one by one"
+  },
+  "rejects-the-strange": {
+   "looks": "says that the rule does not fit",
+   "suggests": "it looks made up",
+   "next": "strange is no objection: does it give the four numbers or not?"
+  },
+  "does-not-check-the-start": {
+   "looks": "accepts a rule that fails at the start",
+   "suggests": "the first two numbers fit",
+   "next": "check all of them"
+  },
+  "taken-for-following": {
+   "looks": "says that the rule is being followed",
+   "suggests": "what is done looks right",
+   "next": "ask: would they correct themselves by the rule?"
+  },
+  "taken-for-chance": {
+   "looks": "says that it only happens to fit",
+   "suggests": "nobody says the rule aloud",
+   "next": "one can follow a rule without saying it"
+  },
+  "taken-for-thinks-so": {
+   "looks": "says that they only think they follow it",
+   "suggests": "a mistake seems near",
+   "next": "compare what they do with the rule itself"
+  },
+  "taken-for-breaking": {
+   "looks": "says that the rule is broken on purpose",
+   "suggests": "what is done differs from the rule",
+   "next": "do they know that it differs?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fits-the-start",
+   "can": "rows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "u": "it fits, and the next number is the expected one",
+     "s": "it fits, but the next number is another one",
+     "n": "it does not even fit the start"
+    },
+    "items": [
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: Two times the place.",
+      "g": "u",
+      "w": "r1",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: Always 2 more; from 8 on always 4 more.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: Always twice the number before.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: Even numbers in order, but numbers with a 1 in them are left out.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: The place, added to itself.",
+      "g": "u",
+      "w": "r5",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 4, 6, 8. Expected next: 10.\nRule: First 2 more, then 3 more, then 4 more, and so on.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 1, 2, 4. Expected next: 8.\nRule: Always twice the number before.",
+      "g": "u",
+      "w": "r7",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 2, 4. Expected next: 8.\nRule: First 1 more, then 2 more, then 3 more, and so on.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 2, 4. Expected next: 8.\nRule: The divisors of 28 in order.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 2, 4. Expected next: 8.\nRule: The divisors of 12 in order.",
+      "g": "n",
+      "w": "r10",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 1, 2, 4. Expected next: 8.\nRule: The divisors of 8 in order.",
+      "g": "u",
+      "w": "r11",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 3, 6, 9. Expected next: 12.\nRule: The numbers that 3 divides, in order.",
+      "g": "u",
+      "w": "r12",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 3, 6, 9. Expected next: 12.\nRule: Count by threes; after 9 comes 3 again.",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 3, 6, 9. Expected next: 12.\nRule: Always twice the number before.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 3, 6, 9. Expected next: 12.\nRule: Numbers that 3 divides, but only those with one digit or with two equal digits.",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 3, 6, 9. Expected next: 12.\nRule: Triangle numbers from 3 on: 1 + 2, 1 + 2 + 3, and so on.",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: The place times itself.",
+      "g": "u",
+      "w": "r17",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: First 3 more, then 5 more, then 3 more, then 5 more, and so on.",
+      "g": "s",
+      "w": "r18",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: Always 3 more.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: First 3 more, then 5 more, then 7 more, and so on.",
+      "g": "u",
+      "w": "r20",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: The sum of the first odd numbers: 1, 1 + 3, 1 + 3 + 5, ...",
+      "g": "u",
+      "w": "r21",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 4, 9. Expected next: 16.\nRule: Square numbers, but no number above 9: then it stays at 9.",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 5, 5, 5. Expected next: 5.\nRule: Always 5.",
+      "g": "u",
+      "w": "r23",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 5, 5, 5. Expected next: 5.\nRule: 5 three times, then 6 three times, and so on.",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 5, 5, 5. Expected next: 5.\nRule: 5 times the place.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 5, 5, 5. Expected next: 5.\nRule: 10 minus 5.",
+      "g": "u",
+      "w": "r26",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 5, 5, 5. Expected next: 5.\nRule: 5 on weekdays, 0 at the weekend; the third 5 was written on a Friday.",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: The odd numbers in order.",
+      "g": "u",
+      "w": "r28",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: Odd numbers that are not prime.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: First 2 more, then 2 more, then always 10 more.",
+      "g": "s",
+      "w": "r30",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: The divisors of 45 in order.",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: Twice the place, minus 1.",
+      "g": "u",
+      "w": "r32",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 1, 3, 5. Expected next: 7.\nRule: First 1 more, then 2 more, and so on.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 10, 9, 8. Expected next: 7.\nRule: Always 1 less.",
+      "g": "u",
+      "w": "r34",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 10, 9, 8. Expected next: 7.\nRule: Count down from 10; whoever reaches 8 starts again at 10.",
+      "g": "s",
+      "w": "r35",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 10, 9, 8. Expected next: 7.\nRule: Always 2 less.",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 10, 9, 8. Expected next: 7.\nRule: First 1 less, then 1 less again, and so on.",
+      "g": "u",
+      "w": "r37",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 10, 9, 8. Expected next: 7.\nRule: First 1 less, then 2 less, then 3 less, and so on.",
+      "g": "n",
+      "w": "r38",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     },
+     {
+      "t": "The start: 2, 3, 5. Expected next: 7.\nRule: The prime numbers in order.",
+      "g": "u",
+      "w": "r39",
+      "e": {
+       "s": "does-not-check-the-start",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 3, 5. Expected next: 7.\nRule: From the third on: the sum of the two before.",
+      "g": "s",
+      "w": "r40",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 3, 5. Expected next: 7.\nRule: First 1 more, then 2 more, then 3 more, and so on.",
+      "g": "s",
+      "w": "r41",
+      "e": {
+       "u": "sees-only-the-usual",
+       "n": "rejects-the-strange"
+      }
+     },
+     {
+      "t": "The start: 2, 3, 5. Expected next: 7.\nRule: The prime numbers, but only the odd ones.",
+      "g": "n",
+      "w": "r42",
+      "e": {
+       "u": "sees-only-the-usual",
+       "s": "does-not-check-the-start"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "following-or-not",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "r": "the rule is being followed",
+     "m": "it fits the rule, but only by chance or for another reason",
+     "t": "they think that they follow it, but they do not",
+     "b": "they know the rule and break it on purpose"
+    },
+    "items": [
+     {
+      "t": "Rule: in this row always add 3.\nAna writes 4, 7, 10, 14, stops, crosses out the 14 and writes 13.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: on the escalator stand on the right.\nTom steps to the right as he always does, without thinking of it.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: the shorter word comes first in the list.\nLu puts “cat” before “horse” and asks about “dog” and “cat.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: bow before the match.\nBoth players bow, for that is the custom.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: in chess the king moves one square.\nMei takes her hand off the king when she sees that it would be two.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: say “an” before a vowel sound.\nOmar says “an apple” and “a pear.” He cannot explain why.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: shut the garden gate.\nFinn goes back twenty steps because he left it open.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: whoever draws a seven misses a turn.\nRosa draws a seven, sighs and passes the dice on.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: divide first, then add.\nKim works out 6 + 8 ÷ 2 and says: “10, for the division comes first.”",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: in this row always add 3.\nA parrot says “four, seven, ten,” as it has heard it.",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: on the escalator stand on the right.\nNia does not know the rule. She stands on the right to look at a poster.",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: bow before the match.\nOne player bends down to tie a shoe.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: the shorter word comes first in the list.\nThe wind has blown the slips about. Now “cat” lies before “horse.”",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: shut the garden gate.\nA gust slams the gate as Leo walks on.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: whoever draws a seven misses a turn.\nEli draws a seven, but he is called to the phone and does not play anyway.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: walk around the flower bed.\nA cat walks around it because the soil is wet.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: no singing after ten.\nUma is hoarse today and does not sing.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: in the quiet room one whispers.\nMax whispers, for he wants to scare his sister with a ghost story.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "r": "taken-for-following",
+       "t": "taken-for-thinks-so",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: in this row always add 3.\nBen writes 4, 7, 10, 12, 15 and says: “Always plus three.”",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: on the escalator stand on the right.\nIna stands on the left. She mixes up left and right and is quite content.",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: the shorter word comes first in the list.\nTess puts “horse” before “cat,” since she takes it for a list by the alphabet turned round.",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: divide first, then add.\nSol works out 6 + 8 ÷ 2, gets 7 and says: “I did the division first.”",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: say “an” before a vowel sound.\nJo writes “an unicorn” and says: “It begins with u!”",
+      "g": "t",
+      "w": "r23",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: water the plant every second day.\nIra waters it on Monday, Thursday and Sunday and calls this “every second day.”",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: shut the garden gate.\nPia pushes it and goes on. She does not hear that it springs open again.",
+      "g": "t",
+      "w": "r25",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: write the date as month, day, year.\nKai writes 25/12 for Christmas Day and is sure that he has done it right.",
+      "g": "t",
+      "w": "r26",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: whoever draws a seven misses a turn.\nAda draws a one that looks like a seven and sits out.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "b": "taken-for-breaking"
+      }
+     },
+     {
+      "t": "Rule: in this row always add 3.\nNoa writes 4, 7, 10, 100 and laughs: “Surprise!”",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: on the escalator stand on the right.\nRaf reads the sign, shrugs and stands on the left.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: bow before the match.\nLea does not bow. “I do not like that custom,” she says.",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: no singing after ten.\nAt eleven Dan sings under the window and grins at the sign.",
+      "g": "b",
+      "w": "r31",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: walk around the flower bed.\n“Just this once,” says Zoe, looks round and jumps across it.",
+      "g": "b",
+      "w": "r32",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: whoever draws a seven misses a turn.\nRon hides his seven under the table and plays on.",
+      "g": "b",
+      "w": "r33",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: in the quiet room one whispers.\n“I will say it aloud all the same!” calls Amy.",
+      "g": "b",
+      "w": "r34",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: the king moves one square.\nGus moves it two while nobody is looking.",
+      "g": "b",
+      "w": "r35",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     },
+     {
+      "t": "Rule: one cookie each.\nVera has had hers. She takes a second one and says: “I know, I know.”",
+      "g": "b",
+      "w": "r36",
+      "e": {
+       "r": "taken-for-following",
+       "m": "taken-for-chance",
+       "t": "taken-for-thinks-so"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plus-or-quus",
+   "can": "quus",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "“quus”",
+      "r": "if both numbers are below 57, add them as usual; if one of them is 57 or more, the answer is 5",
+      "e": "20 and 30; 68 and 57",
+      "x": "20 quus 30 = 50, just like plus\n68 quus 57 = 5, but 68 + 57 = 125"
+     },
+     {
+      "n": "“blus”",
+      "r": "if both numbers are below 10, add them as usual; if one of them is 10 or more, the answer is 3",
+      "e": "6 and 3; 12 and 4",
+      "x": "6 blus 3 = 9, just like plus\n12 blus 4 = 3, but 12 + 4 = 16"
+     },
+     {
+      "n": "“trus”",
+      "r": "if both numbers are below 100, add them as usual; if one of them is 100 or more, the answer is 1",
+      "e": "40 and 50; 100 and 50",
+      "x": "40 trus 50 = 90, just like plus\n100 trus 50 = 1, but 100 + 50 = 150"
+     },
+     {
+      "n": "“snus”",
+      "r": "if both numbers are below 30, add them as usual; if one of them is 30 or more, the answer is 0",
+      "e": "12 and 17; 31 and 2",
+      "x": "12 snus 17 = 29, just like plus\n31 snus 2 = 0, but 31 + 2 = 33"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a rule with the name {n}: {r}",
+   "ask": "work it out by this rule: {e} | compare: {x} | now a story: Mia has only ever worked with numbers so small that both rules give the same; she says: “I have always added” | does any of her sums so far show that she meant plus and not the strange rule? write yes or no and why | she says: “But I had the rule in my head!” what would she have to say to rule out the other one? would these words have to be understood rightly too? | two answers that have been given: 1 it shows in how she goes on, and in what all who have learned to add call right; 2 there is something in Mia herself that settles it, though it is hard to say what | write the best reason for each; which one convinces you more? both have friends among philosophers",
+   "watch": [
+    {
+     "see": "you say: “The strange rule is wrong”",
+     "means": "it is another rule, not a wrong one",
+     "next": "the question is only: how do we know which one she had?"
+    },
+    {
+     "see": "you say: “Then 68 + 57 is perhaps not 125”",
+     "means": "nobody claims that",
+     "next": "what is asked is which rule somebody meant, not what plus gives"
+    },
+    {
+     "see": "you say: “She could simply explain it”",
+     "means": "she can, with words",
+     "next": "ask yourself how one knows that these words are meant in the usual way"
+    },
+    {
+     "see": "the question seems silly to you",
+     "means": "many feel that way at first",
+     "next": "then say exactly what settles it; that is the whole task"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sign-without-words",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "an arrow painted on a path: →",
+      "o": "one could walk toward the feathers of the arrow, or stop, or walk along the line to the left",
+      "w": "we have all been shown by others how arrows are used"
+     },
+     {
+      "s": "a row of numbers beside a recipe: 1, 2, 3",
+      "o": "one could cook step 3 first, or do each step so many times",
+      "w": "we have learned to read lists from the top"
+     },
+     {
+      "s": "a red circle with a bar across a drawing of a dog",
+      "o": "one could think: only here, red dogs, or dogs may pass",
+      "w": "we know such signs from many places"
+     },
+     {
+      "s": "a knitting pattern: two empty boxes, one black box, and “and so on”",
+      "o": "one could go on with three empty ones, or stop after ten",
+      "w": "whoever has knitted a while just goes on in the usual way"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sign: {s}",
+   "ask": "write how you would go on or what you would do | now play the stranger who takes it in quite another way; compare: {o} | write a second sign that explains the first; can the stranger take that one in a strange way too? | try once more: a third sign that explains the second | what ends this row? compare: {w} | write in two sentences: why can explaining alone not be the ground on which rules stand?",
+   "watch": [
+    {
+     "see": "your second sign cannot be misunderstood, you think",
+     "means": "look at it as somebody who has never seen a sign",
+     "next": "what would you have to show this person, and how often?"
+    },
+    {
+     "see": "you conclude: “Then nobody can follow signs”",
+     "means": "but we do it every day without trouble",
+     "next": "the question is what this rests on, if not on ever new explanations"
+    },
+    {
+     "see": "your stranger is quite silly",
+     "means": "that is allowed here",
+     "next": "what counts is that the sign itself does not forbid it"
+    },
+    {
+     "see": "you answer: “Practice, and other people who correct you”",
+     "means": "that is close to what Wittgenstein points to",
+     "next": "give an example of how somebody learned it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which rule survives new examples": "conjectures-and-testing",
+  "words for one's own feelings": "wittgenstein-private-language-argument",
+  "which answer to Kripke is right": "open; a card, not scored",
+  "the old line “125 as the continuation of 2, 4, 6, 8”": "a slip on the page; removed"
+ },
+ "sources": [
+  "https://iep.utm.edu/kripkes-wittgenstein/",
+  "https://plato.stanford.edu/entries/rule-following/",
+  "https://plato.stanford.edu/entries/private-language/",
+  "all rows of numbers computed by script"
+ ],
+ "lines": {
+  "g1.r1": "It gives 2, 4, 6, 8, 10. The next number is the expected one.",
+  "g1.r2": "It gives 2, 4, 6, 8 as well, and then 12. The start does not rule it out.",
+  "g1.r3": "It gives 2, 4, 8, 16. Already number 3 is another one.",
+  "g1.r4": "It gives 2, 4, 6, 8 as well, and then 20. The start does not rule it out.",
+  "g1.r5": "Other words, but the same row: next comes 10.",
+  "g1.r6": "It gives 2, 4, 7, 11. Already number 3 is another one.",
+  "g1.r7": "It gives 1, 2, 4, 8. The next number is the expected one.",
+  "g1.r8": "It gives 1, 2, 4 as well, and then 7. The start does not rule it out.",
+  "g1.r9": "It gives 1, 2, 4 as well, and then 7. The start does not rule it out.",
+  "g1.r10": "It gives 1, 2, 3. Already number 3 is another one.",
+  "g1.r11": "Other words, but the same row: next comes 8.",
+  "g1.r12": "It gives 3, 6, 9, 12. The next number is the expected one.",
+  "g1.r13": "It gives 3, 6, 9 as well, and then 3. The start does not rule it out.",
+  "g1.r14": "It gives 3, 6, 12. Already number 3 is another one.",
+  "g1.r15": "It gives 3, 6, 9 as well, and then 33. The start does not rule it out.",
+  "g1.r16": "It gives 3, 6, 10. Already number 3 is another one.",
+  "g1.r17": "It gives 1, 4, 9, 16. The next number is the expected one.",
+  "g1.r18": "It gives 1, 4, 9 as well, and then 12. The start does not rule it out.",
+  "g1.r19": "It gives 1, 4, 7. Already number 3 is another one.",
+  "g1.r20": "Other words, but the same row: next comes 16.",
+  "g1.r21": "This too leads to 16. One row can be told in several ways.",
+  "g1.r22": "It gives 1, 4, 9 as well, and then 9. The start does not rule it out.",
+  "g1.r23": "It gives 5, 5, 5, 5. The next number is the expected one.",
+  "g1.r24": "It gives 5, 5, 5 as well, and then 6. The start does not rule it out.",
+  "g1.r25": "It gives 5, 10, 15. Already number 2 is another one.",
+  "g1.r26": "Other words, but the same row: next comes 5.",
+  "g1.r27": "It gives 5, 5, 5 as well, and then 0. The start does not rule it out.",
+  "g1.r28": "It gives 1, 3, 5, 7. The next number is the expected one.",
+  "g1.r29": "It gives 1, 9, 15. Already number 2 is another one.",
+  "g1.r30": "It gives 1, 3, 5 as well, and then 15. The start does not rule it out.",
+  "g1.r31": "It gives 1, 3, 5 as well, and then 9. The start does not rule it out.",
+  "g1.r32": "Other words, but the same row: next comes 7.",
+  "g1.r33": "It gives 1, 2, 4. Already number 2 is another one.",
+  "g1.r34": "It gives 10, 9, 8, 7. The next number is the expected one.",
+  "g1.r35": "It gives 10, 9, 8 as well, and then 10. The start does not rule it out.",
+  "g1.r36": "It gives 10, 8, 6. Already number 2 is another one.",
+  "g1.r37": "Other words, but the same row: next comes 7.",
+  "g1.r38": "It gives 10, 9, 7. Already number 3 is another one.",
+  "g1.r39": "It gives 2, 3, 5, 7. The next number is the expected one.",
+  "g1.r40": "It gives 2, 3, 5 as well, and then 8. The start does not rule it out.",
+  "g1.r41": "It gives 2, 3, 5 as well, and then 8. The start does not rule it out.",
+  "g1.r42": "It gives 3, 5, 7. Already number 1 is another one.",
+  "g1": "Somebody has written the start. Does the rule fit, and how does it go on? Tap one. Then tap the check mark.",
+  "g1.u": "it fits, and the next number is the expected one",
+  "g1.s": "it fits, but the next number is another one",
+  "g1.n": "it does not even fit the start",
+  "g2.r1": "She measures what she wrote against the rule and mends it.",
+  "g2.r2": "One can follow a rule from habit. Asked why, he would name it.",
+  "g2.r3": "She asks just where the rule leaves something open.",
+  "g2.r4": "They do it because it is the rule.",
+  "g2.r5": "She lets the rule guide her.",
+  "g2.r6": "He does it again and again and would hear a slip. One need not be able to say the rule.",
+  "g2.r7": "He goes back because of the rule.",
+  "g2.r8": "She would like to play and still does what the rule says.",
+  "g2.r9": "The rule is her reason.",
+  "g2.r10": "It fits, but the parrot would say something wrong just as gladly.",
+  "g2.r11": "Next time she may stand on the left. The poster led her.",
+  "g2.r12": "It looks the same and is something else.",
+  "g2.r13": "The wind follows no rules of ours.",
+  "g2.r14": "The gate is shut, but nobody has shut it.",
+  "g2.r15": "He sits out because of the phone.",
+  "g2.r16": "The cat keeps away from the wet, not from what is forbidden.",
+  "g2.r17": "She is silent because of her voice.",
+  "g2.r18": "He would whisper in any other room as well.",
+  "g2.r19": "From 10 to 12 it is only two. He has not noticed.",
+  "g2.r20": "She means to follow it. What she does is something else.",
+  "g2.r21": "She has another rule in mind and takes it for this one.",
+  "g2.r22": "14 ÷ 2 = 7. The adding came first.",
+  "g2.r23": "“Unicorn” begins with the sound of “you.” It is the sound that counts.",
+  "g2.r24": "That is every third day.",
+  "g2.r25": "She believes that it is shut. It is not.",
+  "g2.r26": "He has put the day first.",
+  "g2.r27": "She means to keep the rule. But it speaks of a seven.",
+  "g2.r28": "She knows what should have come there.",
+  "g2.r29": "He has read the rule and does otherwise.",
+  "g2.r30": "She knows the custom and refuses.",
+  "g2.r31": "He has seen the sign.",
+  "g2.r32": "“Just this once” shows that she knows better.",
+  "g2.r33": "He hides it because he knows what it means.",
+  "g2.r34": "“All the same” means: although I know.",
+  "g2.r35": "He waits until nobody is looking. So he knows it.",
+  "g2.r36": "She says it herself.",
+  "g2": "A rule and what somebody does. What is going on? Tap one. Then tap the check mark.",
+  "g2.r": "the rule is being followed",
+  "g2.m": "it fits the rule, but only by chance or for another reason",
+  "g2.t": "they think that they follow it, but they do not",
+  "g2.b": "they know the rule and break it on purpose"
+ }
+}

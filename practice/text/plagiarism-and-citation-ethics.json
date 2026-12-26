@@ -1,0 +1,210 @@
+{
+ "title": "Saying whose it is",
+ "intro": "You are learning to show what in your text comes from somebody else, and to mend it when a source is missing. The sources are made up.",
+ "errors": {
+  "what-as-w": {
+   "means": "You may have said words were copied because the subject is the same.",
+   "next": "Lay both side by side. Do several words in a row match?"
+  },
+  "what-as-i": {
+   "means": "You may have said a thought was borrowed because the texts deal with the same thing.",
+   "next": "Is there a thought or order the pupil could not have got elsewhere, and is the source named?"
+  },
+  "what-as-n": {
+   "means": "You may have said a finding was borrowed because there is a number or fact in it.",
+   "next": "Who counted it? Does the text say so?"
+  },
+  "what-as-z": {
+   "means": "You may have found nothing missing because the text reads smoothly.",
+   "next": "For each part, ask who said, counted or thought it first."
+  },
+  "covers-it-over": {
+   "means": "You may have chosen a step that looks tidier but hides the source better.",
+   "next": "Would the reader now know whose it is?"
+  },
+  "throws-too-much-away": {
+   "means": "You may have chosen a harsher step than needed because it feels safe.",
+   "next": "What is the smallest honest change?"
+  },
+  "mends-the-wrong-spot": {
+   "means": "You may have chosen a habit that is good elsewhere.",
+   "next": "What exactly was missing here?"
+  }
+ },
+ "tasks": {
+  "what-was-borrowed": {
+   "title": "What was borrowed?",
+   "about": "This checks that you can see what a text has borrowed without saying so."
+  },
+  "mend-it": {
+   "title": "Mend it",
+   "about": "This checks that you can choose the step that puts it right."
+  },
+  "notes-that-tell": {
+   "title": "Notes that tell whose it is",
+   "materials": "paper and a pencil, and two colors if you like",
+   "setup": "A made-up passage:\n{s}",
+   "say": "Make three columns: their words, their thought in my words, my own thought.\nPut one phrase in the first, exact, with quotation marks and page. A good one: “{p}.”\nCover the passage. Put one finding in the second, with name and page. Compare: {f}.\nWrite one thought of your own in the third: a question, a doubt or something it reminds you of.\nCover the passage again, or wait until tomorrow. Write four sentences for a report from your notes alone.\nCheck three marks: every copied word has marks, every borrowed thought has a name and a reader could tell which sentence is yours.",
+   "watch": [
+    {
+     "see": "If your second column has four words in a row from the passage:",
+     "means": "The text was still in your head.",
+     "next": "Say it aloud to a partner or to yourself, then write that down."
+    },
+    {
+     "see": "If your third column is empty:",
+     "means": "You have only listened so far.",
+     "next": "Begin with “I wonder” or “I doubt.”"
+    },
+    {
+     "see": "If you cannot tell what is whose:",
+     "means": "Smooth is not the goal here.",
+     "next": "Put the name at the start: “Marlow says …”"
+    },
+    {
+     "see": "If you wrote the finding without a page:",
+     "means": "It happens to everybody.",
+     "next": "Go back now, since it takes much longer in a week."
+    }
+   ],
+   "values": {
+    "cast in 1702 from cannon; the crack makes the low note": "Cast in 1702 from cannon; the crack makes the low note",
+    "for a year people let only their shopping ride": "For a year people let only their shopping ride",
+    "the jar names place, year and person; the bread does not": "The jar names place, year and person; the bread does not"
+   }
+  },
+  "say-who-helped": {
+   "title": "Say who helped",
+   "materials": "paper and a pencil",
+   "setup": "A made-up case: {h}.",
+   "say": "Write three or four sentences to stand at the end of the work. Say where the idea, the facts and the help came from.\nBegin with facts, not excuses: “The numbers in part 2 are from …”\nMark which of these must also stand in the text, where they are used.\nCompare: {k}.\nCheck two marks: a reader could find each source, and nobody who gave something is left out.\nLast, write one question about rules that you would ask a teacher before starting.",
+   "watch": [
+    {
+     "see": "If your note is longer than a page:",
+     "means": "It lists every little thing.",
+     "next": "Keep what changed the content."
+    },
+    {
+     "see": "If it sounds like a confession:",
+     "means": "Naming help is a normal thing.",
+     "next": "Write it as a list of thanks."
+    },
+    {
+     "see": "If you are not sure that something counts as help:",
+     "means": "Rules differ from class to class.",
+     "next": "Make that your question for the teacher."
+    },
+    {
+     "see": "If you left out the friend:",
+     "means": "A person is a source, too.",
+     "next": "Give the name and say what your friend gave."
+    }
+   ],
+   "values": {
+    "idea: film; numbers: book, with page; spelling: a word of thanks, if you like": "Idea: film; numbers: book, with page; spelling: a word of thanks, if you like",
+    "own old work: say so; map: the friend’s name under it": "Own old work: say so; map: the friend’s name under it",
+    "the tool: say what it did; websites: named where they are used": "The tool: say what it did; websites: named where they are used",
+    "the test: both names; the text: your own": "The test: both names; the text: your own"
+   }
+  }
+ },
+ "lines": {
+  "what": "Look at the source and at the pupil’s text. What is borrowed there without being named? Tap one. Then tap the check mark.",
+  "what.w": "Words in a row are taken over without quotation marks",
+  "what.i": "The thought or its order comes from the source, in other words",
+  "what.n": "Somebody had to count, measure or find it out",
+  "what.z": "The reader can see what comes from whom",
+  "what.w1": "The seven words are Marlow’s and stand without marks or name.",
+  "what.w2": "The comparison is copied word for word.",
+  "what.w3": "Bell is named, but the reader cannot see that the words are Bell’s: the marks are missing.",
+  "what.w4": "A whole sentence is taken over.",
+  "what.w5": "The phrase is Rowe’s; it needs marks and the name.",
+  "what.w6": "Words without an author are still not the pupil’s.",
+  "what.w7": "A list at the end does not show that these words are copied.",
+  "what.w8": "The words are credited to the wrong person.",
+  "what.i1": "The comparison with a tree is Marlow’s thought, though each word is new.",
+  "what.i2": "The three steps are Ito’s plan in other words.",
+  "what.i3": "“To me” claims a reading that is Bell’s.",
+  "what.i4": "The way of sorting is Adler’s.",
+  "what.i5": "It is Rowe’s explanation, not a guess of the pupil’s own.",
+  "what.i6": "A friend’s idea is an idea, too: name the friend.",
+  "what.i7": "The path of the argument is Lind’s.",
+  "what.i8": "The idea came from the tool; the text says otherwise.",
+  "what.n1": "Somebody had to count them, and it was Marlow.",
+  "what.n2": "The measurement is Ito’s.",
+  "what.n3": "That is a finding from Bell’s work in the files.",
+  "what.n4": "The reader must know who asked, and whom.",
+  "what.n5": "Adler worked this out.",
+  "what.n6": "The average comes from Rowe’s scale.",
+  "what.n7": "It was Lind who compared and measured.",
+  "what.n8": "The words differ, but the result is Okoro’s.",
+  "what.z1": "Marks, name and page are there.",
+  "what.z2": "The plan is Ito’s, and the text says so.",
+  "what.z3": "The pupil’s own count needs no source; it is good to say when.",
+  "what.z4": "Everybody knows this; it is not taken from Adler.",
+  "what.z5": "The friend is named.",
+  "what.z6": "Rowe’s thought and the pupil’s own are kept apart.",
+  "what.z7": "The finding has its owner and its page.",
+  "what.z8": "The old work is named as old, and the teacher knows.",
+  "mend.i1": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i1.why": "Only the book can tell you.",
+  "mend.i2": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i2.why": "It can still be mended tonight.",
+  "mend.i3": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i3.why": "The finding is Marlow’s; no words were copied.",
+  "mend.i4": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i4.why": "The name is there; what is missing is the sign for “these very words.”",
+  "mend.i5": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i5.why": "Reuse may be allowed; hiding it is the trouble.",
+  "mend.i6": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i6.why": "A friend’s idea has an owner, too.",
+  "mend.i7": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i7.why": "A slip that you report is a small one.",
+  "mend.i8": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i8.why": "A real paraphrase starts from your understanding, and still names the source.",
+  "mend.i9": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i9.why": "The reader must see which thought comes from where.",
+  "mend.i10": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i10.why": "Each person’s share gets named.",
+  "mend.i11": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i11.why": "A picture has a maker; some may not be used without permission.",
+  "mend.i12": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i12.why": "Allowed help is named as help.",
+  "mend.i13": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i13.why": "Only the teacher can say.",
+  "mend.i14": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i14.why": "The reader should know what you had before you.",
+  "mend.i15": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Shared knowledge needs none.",
+  "mend.i16": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i16.why": "Somebody found it out, and the reader may want to check.",
+  "mend.i17": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i17.why": "An essay with your name says: I wrote this.",
+  "mend.i18": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i18.why": "Finding slips is ordinary help.",
+  "mend.i19": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i19.why": "The comparison is Adler’s, with or without the changed word.",
+  "mend.i20": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i20.why": "The title leads the reader there.",
+  "mend.i21": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i21.why": "Four copies are one source.",
+  "mend.i22": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i22.why": "The words promise a source.",
+  "mend.i23": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i23.why": "Both can be true, and the reader learns more.",
+  "mend.i24": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i24.why": "The numbers in the graph belong to somebody, whatever the form.",
+  "mend.i25": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i25.why": "They are the book’s words, in class as well.",
+  "mend.i26": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i26.why": "What is spoken has an author, too.",
+  "mend.i27": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i27.why": "It is honest, but your own voice is missing.",
+  "mend.i28": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i28.why": "The thought is the site’s; the translation is yours: say both.",
+  "mend.i29": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i29.why": "Talking helps both; two essays from one text cause trouble for both.",
+  "mend.i30": "What puts this right? Tap one. Then tap the check mark.",
+  "mend.i30.why": "It may be a slip that is mended in a minute."
+ }
+}

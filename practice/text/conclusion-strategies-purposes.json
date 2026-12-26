@@ -1,0 +1,204 @@
+{
+ "title": "Endings and their jobs",
+ "intro": "You are learning to end a text so that it finishes the job it began. The example texts are invented.",
+ "errors": {
+  "way-as-s": {
+   "means": "You may have thought it joins the points because it looks back at the text.",
+   "next": "Are there two or more points in it, joined into one thought?"
+  },
+  "way-as-i": {
+   "means": "You may have thought it says what follows because it speaks of a later time.",
+   "next": "Does it point to a result, or does it ask, return or join?"
+  },
+  "way-as-a": {
+   "means": "You may have taken it for a request because it sounds urgent.",
+   "next": "Is there an action that this reader could do now?"
+  },
+  "way-as-c": {
+   "means": "You may have taken it for a return because it names something you know from the text.",
+   "next": "Lay it beside the first sentence. Is the same thing there again?"
+  },
+  "asks-the-wrong-reader": {
+   "means": "You may have chosen a request because it sounds strong.",
+   "next": "Who reads this, and what can that reader do?"
+  },
+  "leaves-the-job-undone": {
+   "means": "You may have chosen an ending because it is short and correct.",
+   "next": "What did the writer want from the reader?"
+  },
+  "brings-something-new": {
+   "means": "You may have chosen an ending because it brings something interesting.",
+   "next": "Was this shown before?"
+  }
+ },
+ "tasks": {
+  "which-way-does-it-end": {
+   "title": "Which way does it end?",
+   "about": "This checks that you can name what an ending does."
+  },
+  "an-ending-for-this-reader": {
+   "title": "An ending for this reader",
+   "about": "This checks that you can choose the ending that fits the purpose and the reader."
+  },
+  "one-text-four-endings": {
+   "title": "One text, four endings",
+   "materials": "paper and a pencil",
+   "setup": "A short invented text:\n{t}",
+   "say": "Write four endings of one or two sentences each. One joins the points, one says what follows, one asks the reader for an action and one returns to the first sentence.\nPossible readers: {r}. Choose one.\nWhich ending suits this reader? Put a star beside it and write why in one sentence.\nCheck three marks: no ending has a fact that is not in the text, none copies a sentence from it and the action is something this reader can do.\nChange the reader. Does the star move?",
+   "watch": [
+    {
+     "see": "If two of your endings sound alike:",
+     "means": "The four ways can overlap.",
+     "next": "Cover the text. Find the one that could stand under many texts, and sharpen it."
+    },
+    {
+     "see": "If your request is “we should all care more”:",
+     "means": "Nobody can do that by Monday.",
+     "next": "Name an action, a place or a day."
+    },
+    {
+     "see": "If your return only repeats the first sentence:",
+     "means": "Then nothing has happened on the way.",
+     "next": "Change one word in it that shows what you know now."
+    },
+    {
+     "see": "If no ending seems right:",
+     "means": "An ending can take a mixture.",
+     "next": "Join the best halves of two."
+    }
+   ]
+  },
+  "collect-three-endings": {
+   "title": "Collect three endings",
+   "materials": "paper, a pencil and three real texts",
+   "setup": "Take {w}.",
+   "say": "Read the opening and the last paragraph of each. Beside each, write its way of ending: joins, follows, asks, returns or something else.\nRead the middle. Which sentence there gives the ending its right? Copy it.\n{m}\nWrite a different ending for one of the texts in two sentences.\nCheck three marks: your ending uses only what the text has shown, it differs in its way and not only in its words, and somebody who has read the text would say “yes, that follows.”",
+   "watch": [
+    {
+     "see": "If an ending fits two of the names:",
+     "means": "Many endings do both.",
+     "next": "Name the one that the last sentence does."
+    },
+    {
+     "see": "If you find no sentence that gives it its right:",
+     "means": "The ending may not be earned.",
+     "next": "Ask what would have to stand in the text."
+    },
+    {
+     "see": "If the text has no ending of its own:",
+     "means": "News reports often just stop, so that they can be cut.",
+     "next": "Note it, for that is a way, too."
+    },
+    {
+     "see": "If you like yours better:",
+     "means": "That can be.",
+     "next": "Say what yours does for the reader."
+    }
+   ],
+   "values": {
+    "how many ask you to do something?": "How many ask you to do something?",
+    "does one return to its first page?": "Does one return to its first page?",
+    "which one simply stops?": "Which one simply stops?"
+   }
+  }
+ },
+ "lines": {
+  "way": "You see how a text begins and how it ends. What does the ending do? Tap one. Then tap the check mark.",
+  "way.s": "It joins the points that the text made",
+  "way.i": "It looks beyond the text and asks for no action",
+  "way.a": "The reader is to act",
+  "way.c": "The opening comes back and means more now",
+  "way.s1": "Three causes become one answer.",
+  "way.s2": "Three qualities are joined under one word.",
+  "way.s3": "Both brothers’ books are put together.",
+  "way.s4": "Each owner’s part goes into one thought.",
+  "way.s5": "The colors become one movement.",
+  "way.s6": "It shows how the three points hang together.",
+  "way.s7": "Three reasons are led to one claim.",
+  "way.s8": "The three songs are seen as one.",
+  "way.i1": "It draws a result for builders; nobody is asked to act now.",
+  "way.i2": "It changes how one looks at any map.",
+  "way.i3": "It says what else would then be true.",
+  "way.i4": "A new way to read the last act follows.",
+  "way.i5": "It carries the finding over to prices.",
+  "way.i6": "It says what follows for roofs.",
+  "way.i7": "It shifts what the diary is good for.",
+  "way.i8": "It points to a result beyond the films.",
+  "way.a1": "It names an action, a place and a date.",
+  "way.a2": "The reader can do this at once.",
+  "way.a3": "An order with a clear action.",
+  "way.a4": "It sends the reader to somebody.",
+  "way.a5": "It asks for one action on Friday.",
+  "way.a6": "It tells the reader what to do.",
+  "way.a7": "It is an invitation to come.",
+  "way.a8": "It asks for an action in the future.",
+  "way.c1": "The key is back, and it means something new.",
+  "way.c2": "Driver and snow return.",
+  "way.c3": "The slow clock is there again, and now it is loved.",
+  "way.c4": "The same picture is seen with other eyes.",
+  "way.c5": "The seat of the first line returns.",
+  "way.c6": "The crossed-out line comes back.",
+  "way.c7": "The steps return, in the other direction.",
+  "way.c8": "The hole of the first line gets a meaning.",
+  "fit.i1": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i1.why": "The principal can have the lock looked at, and the letter was written for that.",
+  "fit.i2": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i2.why": "Two causes ask for a thought that joins them.",
+  "fit.i3": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i3.why": "A personal piece ends with what the time meant.",
+  "fit.i4": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i4.why": "Whoever folds wants to know when it is done.",
+  "fit.i5": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i5.why": "These readers can sign the list tonight.",
+  "fit.i6": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i6.why": "A report ends with what the result means and how far it goes.",
+  "fit.i7": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i7.why": "The point about logs leads to a new view of tidy woods.",
+  "fit.i8": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i8.why": "A reader of reviews wants to know: go or not, and how?",
+  "fit.i9": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i9.why": "It uses the reading of the poem on its last line.",
+  "fit.i10": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i10.why": "The newcomer needs help for the first day.",
+  "fit.i11": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i11.why": "One sentence says what the comparison shows.",
+  "fit.i12": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i12.why": "Readers of the paper can go to the meeting.",
+  "fit.i13": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i13.why": "The causes come together in one picture; the sand has long done its work.",
+  "fit.i14": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i14.why": "It ends with what the loss will feel like, and nobody is sold anything.",
+  "fit.i15": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i15.why": "It shows what follows from the fact.",
+  "fit.i16": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i16.why": "Both reasons come back in one thought.",
+  "fit.i17": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i17.why": "The members can do it, and the date fits.",
+  "fit.i18": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i18.why": "A last picture leaves the person before our eyes.",
+  "fit.i19": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i19.why": "The user can see that the job is done.",
+  "fit.i20": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i20.why": "The three lies are read as one line.",
+  "fit.i21": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i21.why": "A petition asks for a name.",
+  "fit.i22": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i22.why": "The cause leads to what would help.",
+  "fit.i23": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i23.why": "The ending says what stayed with the writer.",
+  "fit.i24": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i24.why": "It sums the comparison up in one contrast.",
+  "fit.i25": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i25.why": "The reader leaves with the one thing to have ready.",
+  "fit.i26": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i26.why": "A farewell looks ahead and speaks to the person.",
+  "fit.i27": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i27.why": "It says what the jokes do to the reader.",
+  "fit.i28": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i28.why": "The cause was the line, so the ending turns to the line.",
+  "fit.i29": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i29.why": "It says with a smile what they learned.",
+  "fit.i30": "Which ending finishes this text for this reader? Tap one. Then tap the check mark.",
+  "fit.i30.why": "The author can answer a question."
+ }
+}

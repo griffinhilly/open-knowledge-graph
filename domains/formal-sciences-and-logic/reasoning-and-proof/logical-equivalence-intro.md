@@ -23,48 +23,80 @@ status: validated
 # Logical Equivalence
 
 ## Core Idea
-Two logical statements are logically equivalent if they have the same truth value in every possible situation — their truth tables produce identical output columns. The notation is P ≡ Q or P ⇔ Q. Key equivalences include: a conditional and its contrapositive (P → Q ≡ ¬Q → ¬P), double negation (¬¬P ≡ P), and De Morgan's Laws (¬(P ∧ Q) ≡ ¬P ∨ ¬Q). Logical equivalence lets you replace one statement with another in proofs and arguments, confident that the substitution preserves truth.
+Some sentences look different and still say the same in every case. Logic calls them “logically equivalent.” To test two sentences, make a table for each and compare the last columns. If every row agrees, one may stand for the other. One different row is enough to say no. For example, “not both” equals “the one is missing, or the other is missing.”
 
 ## How It's Best Learned
-Have students build truth tables for pairs of statements and compare the output columns. If every row matches, the statements are equivalent. Start with obvious cases (¬¬P and P), then move to the conditional/contrapositive equivalence, then introduce De Morgan's Laws as a discovery exercise. Contrast with non-equivalences: P → Q and Q → P have different truth tables, proving they are not equivalent.
+1. Take these two sentences:
+“It is not true that it is cold and wet.”
+“It is not cold, or it is not wet.”
+2. Let P be “it is cold” and Q be “it is wet.”
+3. Write the four cases: TT, TF, FT, FF. T means true, and F means false.
+4. The first sentence gives F, T, T, T. The second gives F, T, T, T too. All four agree, so they are equivalent.
+5. Now compare “It is not cold, and it is not wet.” It gives F, F, F, T. It differs in the second row: cold and dry.
+6. Say that row as a little scene.
+
+Stuck? Ask of each sentence: in which case is it false? Equivalent sentences are false in the same cases.
 
 ## Common Misconceptions
-- Confusing logical equivalence with equality. Two equivalent statements are not the same statement — they are different expressions that happen to always agree in truth value.
-- Thinking equivalence means the statements "look similar." P → Q and ¬P ∨ Q look completely different but are logically equivalent.
-- Assuming equivalence can be checked with a few examples. You must verify all rows of the truth table, or use a known logical law, to establish equivalence.
+- “Equivalent sentences look alike.” “If it rains, we stay in” and “It does not rain, or we stay in” look different and agree in every case.
+- “Three rows of four agree, so they are nearly the same.” Nearly does not count. One row can be just the case that matters.
+- “‘Not (P and Q)’ is ‘not P and not Q.’” The second is stricter. “Not both” leaves room for one of them.
+- “Equivalent means that nothing is different.” In logic only true and false count. Tone and stress can still differ.
+- “‘If P, then Q’ means ‘if Q, then P.’” One can be true while the other is false.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is logically equivalent to P → Q?"
+- question: "Which sentence is logically equivalent to “If the alarm rings, the dog barks”?"
   type: multiple-choice
   options:
-    - "Q → P"
-    - "¬P → ¬Q"
-    - "¬P ∨ Q"
-    - "P ∧ Q"
+    - "If the dog barks, the alarm rings."
+    - "If the alarm does not ring, the dog does not bark."
+    - "The alarm does not ring, or the dog barks."
+    - "The alarm rings, and the dog barks."
   answer: 2
-  explanation: "The truth table for ¬P ∨ Q matches the truth table for P → Q in every row. When P is true, ¬P is false, so ¬P ∨ Q depends entirely on Q — matching P → Q. When P is false, ¬P is true, so ¬P ∨ Q is true — matching the vacuous truth of P → Q. Option A is the converse (not equivalent). Option B is the inverse (not equivalent). Option D is conjunction, which is false whenever either is false."
+  explanation: "Both are false in one case only: the alarm rings and the dog is quiet. In signs: P → Q ≡ ¬P ∨ Q. The other sentences are false in other cases. For example, a dog that barks at a cat breaks “If the dog barks, the alarm rings.”"
 
-- question: "If two statements have the same truth value for three out of four rows in their truth tables but differ in one row, they are logically equivalent."
+- question: "Two sentences agree in three of the four rows of their tables. So they are logically equivalent."
   type: true-false
   answer: false
-  explanation: "Logical equivalence requires identical truth values in EVERY row. Even one row of disagreement means the statements are not equivalent. There exists a scenario — the one corresponding to the differing row — where one statement is true and the other is false. Equivalence is an all-or-nothing property."
+  explanation: "They have to agree in every row. The one row in which they differ is a case where one is true and the other false."
 
-- question: "Use De Morgan's Law to write an expression equivalent to ¬(P ∨ Q), and verify with a truth table."
+- question: "Write ¬(P ∨ Q) without parentheses, and check it with a table."
   type: short-answer
-  answer: "By De Morgan's Law, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q. Verification: P=T,Q=T: ¬(T∨T)=¬T=F; ¬T∧¬T=F∧F=F. P=T,Q=F: ¬(T∨F)=¬T=F; ¬T∧¬F=F∧T=F. P=F,Q=T: ¬(F∨T)=¬T=F; ¬F∧¬T=T∧F=F. P=F,Q=F: ¬(F∨F)=¬F=T; ¬F∧¬F=T∧T=T. All rows match."
-  explanation: "De Morgan's Laws are among the most useful equivalences in logic. ¬(P ∨ Q) ≡ ¬P ∧ ¬Q says 'not (P or Q)' is the same as 'not P and not Q.' The companion law is ¬(P ∧ Q) ≡ ¬P ∨ ¬Q. Negation distributes over connectives by swapping AND with OR."
+  answer: "¬P ∧ ¬Q. The columns for TT, TF, FT, FF: P ∨ Q is T, T, T, F, so ¬(P ∨ Q) is F, F, F, T. And ¬P ∧ ¬Q is F, F, F, T as well."
+  explanation: "This is one of De Morgan’s laws. The “not” goes into both parts, and “or” turns into “and.” In words, “not the one or the other” is “neither the one nor the other.”"
 ```
 
 ## Explainer
 
-You already know that a conditional and its contrapositive always have the same truth value. Logical equivalence is the general name for this relationship: two statements are logically equivalent when they agree in every possible scenario. No matter what truth values you assign to the variables, both statements come out the same — both true, or both false.
+Two pools have two signs. One says “No running with a drink in your hand.” The other says “If you have a drink in your hand, do not run.” Do they forbid the same thing?
 
-The simplest way to verify equivalence is to build truth tables for both statements and compare the final columns. If every row matches, the statements are equivalent. If even one row differs, they are not. This is a mechanical procedure — no cleverness required, just careful bookkeeping. For two variables, you check four rows. For three, eight rows. It scales, though it gets tedious for many variables.
+Let P be “you run” and Q be “you have a drink.” The first sign is ¬(P ∧ Q). The signs ¬ and ∧ mean “not” and “and.” The second sign is Q → ¬P, where → means “if ..., then.”
 
-Some equivalences are so fundamental that they have names and are used as building blocks. Double negation: ¬¬P ≡ P (negating a negation gives the original). Contrapositive: P → Q ≡ ¬Q → ¬P. Conditional as disjunction: P → Q ≡ ¬P ∨ Q (this one is surprising — "if P then Q" is equivalent to "not P or Q," which means a conditional is really a disguised OR statement). And De Morgan's Laws: ¬(P ∧ Q) ≡ ¬P ∨ ¬Q and ¬(P ∨ Q) ≡ ¬P ∧ ¬Q, which tell you how negation interacts with AND and OR.
+Take the four cases in order:
 
-The practical value of equivalences is substitution. In a proof or argument, you can replace any statement with a logically equivalent one without changing the truth of the overall argument. If you need to prove P → Q and find it difficult, you can instead prove ¬Q → ¬P (the contrapositive) or ¬P ∨ Q, whichever is easier. The equivalence guarantees that proving any one of them proves all of them.
+1. You run with a drink.
+2. You run without one.
+3. You do not run and have a drink.
+4. You do neither.
 
-Logical equivalence is closely related to the biconditional. In fact, P ≡ Q if and only if P ↔ Q is a tautology (true in every row). The biconditional asks "do P and Q have the same truth value in this particular case?" and logical equivalence asks "do they have the same truth value in every case?" Equivalence is the stronger claim — it is a biconditional that holds universally, not just in one scenario. This distinction will become important as you move into formal proof and the deeper study of propositional logic.
+For the first sign, P ∧ Q is T, F, F, F. So ¬(P ∧ Q) is F, T, T, T.
+
+The second sign is an if-sentence. It is false only when its first part is true and its second is false. That means you have a drink and you run, which is case 1. So it gives F, T, T, T.
+
+The columns agree. The signs are logically equivalent, and whoever keeps one keeps the other. You can write this as ¬(P ∧ Q) ≡ Q → ¬P. The sign ≡ means “is equivalent to.”
+
+Now a third sign says “No running and no drinks.” That is ¬P ∧ ¬Q, with the column F, F, F, T. It forbids more. With a drink in your hand, you may not even walk.
+
+Some pairs come up again and again, and they have names:
+
+- Two times “not”: ¬¬P ≡ P
+- Contrapositive: P → Q ≡ ¬Q → ¬P
+- De Morgan's laws: ¬(P ∧ Q) ≡ ¬P ∨ ¬Q and ¬(P ∨ Q) ≡ ¬P ∧ ¬Q
+
+In the second law, ∨ means “or.” This helps in proofs. You may replace a sentence with an equivalent one. Sometimes the new form is easier to prove.
+
+If two sentences are equivalent, joining them with “if and only if” gives a sentence that is true in every row.
+
+Everyday “if” often says more than the arrow of logic. Logic looks only at true and false.

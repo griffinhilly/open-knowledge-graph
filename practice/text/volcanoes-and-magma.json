@@ -1,0 +1,211 @@
+{
+ "title": "Volcanoes and magma",
+ "intro": "You are learning why some volcanoes flow and others explode. You also learn what comes down from a volcano and how people keep out of its way.",
+ "errors": {
+  "turns-silica-round": {
+   "means": "You may have taken much silica to mean runny magma.",
+   "next": "Remember that more silica means stickier, and think of honey and water."
+  },
+  "reads-the-wrong-row": {
+   "means": "You may have taken a neighbor in the key.",
+   "next": "Find the two limits that your number lies between."
+  },
+  "forgets-hours-and-minutes": {
+   "means": "Hours and minutes may be mixed up.",
+   "next": "Remember that an hour has 60 minutes."
+  },
+  "divides-the-wrong-way": {
+   "means": "Distance and speed may be turned round.",
+   "next": "Divide the distance by the speed, and ask whether it is over an hour."
+  },
+  "takes-one-sign-for-all": {
+   "means": "You may have left out silica or gas.",
+   "next": "Check both, and ask what happens to the gas."
+  },
+  "tell-as-l": {
+   "means": "Anything that comes down a slope or burns can seem to be lava.",
+   "next": "Ask whether melted rock is moving, or a cloud, mud or dust."
+  },
+  "tell-as-p": {
+   "means": "A fast or deadly event can seem to be a hot cloud.",
+   "next": "Ask how hot and how fast it is."
+  },
+  "tell-as-m": {
+   "means": "Something that flows or buries can seem to be mud.",
+   "next": "Look for water, and see whether it follows a valley."
+  },
+  "tell-as-a": {
+   "means": "Anything gray or gritty can seem to be falling ash.",
+   "next": "Ask whether it comes from above or along the ground."
+  }
+ },
+ "tasks": {
+  "numbers-of-a-volcano": {
+   "title": "Numbers of a volcano",
+   "about": "This checks that you can read magma, speeds and arrival times from numbers."
+  },
+  "which-hazard": {
+   "title": "Which hazard?",
+   "about": "This checks that you can tell lava flows, hot clouds, mudflows and ash apart."
+  },
+  "hazard-map": {
+   "title": "Hazard map",
+   "materials": "a big sheet of paper, a pencil and three colored pencils",
+   "setup": "Draw a made-up volcano from above, with two rivers, a town in one valley, a village on a ridge, a road and a school.\nYour volcano: {v}.\nThe wind blows mostly {w}.",
+   "say": "1. Color where lava, mud and ash are likely, each in its own color.\n2. Mark where the town goes if the warning comes, and draw the way with an arrow.\n3. Check:\n{r}\n4. Which place on your map is safer than it looks, and which is less safe?\n5. Write three calm, clear lines for a notice board.",
+   "watch": [
+    {
+     "see": "If you draw the same circle around everything:",
+     "means": "Each hazard has its own way: valleys, wind or slope.",
+     "next": "Ask of each one what moves it."
+    },
+    {
+     "see": "If you send people down the valley along the river:",
+     "means": "Mud takes the same way.",
+     "next": "Send them uphill and across."
+    },
+    {
+     "see": "If the drawing makes you uneasy:",
+     "means": "Most volcanoes give signs for weeks, and people watch them.",
+     "next": "Look up whether you live near one at all. Most readers do not."
+    }
+   ],
+   "safety": "Use paper only. If you live near a volcano, the advice of your local officials counts. Leave early when told, keep out of river valleys and stay inside during ash fall.",
+   "values": {
+    "lava comes first here: slow, so houses may be lost but people can walk away": "Lava comes first here. It is slow, so houses may be lost, but people can walk away.",
+    "mud can fill both valleys; the ridge is safer than the river bank": "Mud can fill both valleys, so the ridge is safer than the river bank.",
+    "hot clouds can race down on the side of the dome; everybody near leaves early": "Hot clouds can race down on the side of the dome. Everybody near leaves early.",
+    "quiet does not mean dead; watch the quakes and the swelling and plan now": "Quiet does not mean dead. Watch the quakes and the swelling, and plan now.",
+    "ash reaches the city: stay inside, keep the roofs clear, and grown-ups do that work": "Ash reaches the city. Stay inside. The roofs are kept clear, and grown-ups do that work.",
+    "water and magma together can explode; the lake shore is no place to watch": "Water and magma together can explode, so the lake shore is no place to watch."
+   }
+  },
+  "mend-the-volcano-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "A film or a friend tells:\n“{x}”",
+   "say": "1. What is right in it?\n2. Which fact stands against it? Then compare:\n{e}\n3. Write it again in one or two sentences.\n4. Would the first version put somebody in danger, or only make them wrong?",
+   "watch": [
+    {
+     "see": "If you correct only the word “lava”:",
+     "means": "The reason may be wrong as well.",
+     "next": "Say what melts, or what moves."
+    },
+    {
+     "see": "If you go from “always” to “never”:",
+     "means": "Nature seldom works like that.",
+     "next": "Write “mostly” and name an exception."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the water it gives off lowers the melting point of the hot mantle above it; that melts": "The water it gives off lowers the melting point of the hot mantle above it; that melts.",
+    "people can mostly walk away from it; hot clouds and mudflows are far faster": "People can mostly walk away from it; hot clouds and mudflows are far faster.",
+    "the mantle is almost all solid rock that creeps; only small parts are melted": "The mantle is almost all solid rock that creeps; only small parts are melted.",
+    "silica and gas decide; Hawaii's volcanoes are huge and mostly flow": "Silica and gas decide; Hawaii's volcanoes are huge and mostly flow.",
+    "Pinatubo had been quiet for about 500 years before 1991": "Pinatubo had been quiet for about 500 years before 1991.",
+    "most give signs, such as small quakes and swelling, though not always long before": "Most give signs, such as small quakes and swelling, though not always long before.",
+    "it is powdered rock and glass; it scratches, and wet it is heavy": "It is powdered rock and glass; it scratches, and wet it is heavy."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is it? Tap one. Then tap the check mark.",
+  "num.i1.why": "In this key, 50 % lies below 53 %.",
+  "num.i2": "What is it? Tap one. Then tap the check mark.",
+  "num.i2.why": "In this key, 60 % lies between 53 % and 63 %.",
+  "num.i3": "What is it? Tap one. Then tap the check mark.",
+  "num.i3.why": "In this key, 64 % lies between 63 % and 68 %.",
+  "num.i4": "What is it? Tap one. Then tap the check mark.",
+  "num.i4.why": "In this key, 74 % lies above 68 %.",
+  "num.i5": "Which one is runnier? Tap one. Then tap the check mark.",
+  "num.i5.why": "Less silica makes magma less sticky.",
+  "num.i6": "Which one holds gas longer? Tap one. Then tap the check mark.",
+  "num.i6.why": "Sticky magma holds its bubbles.",
+  "num.i7": "Which one explodes more easily? Tap one. Then tap the check mark.",
+  "num.i7.why": "Without gas, sticky lava only squeezes out as a dome.",
+  "num.i8": "Which one explodes more easily? Tap one. Then tap the check mark.",
+  "num.i8.why": "Water turns to steam in a flash.",
+  "num.i9": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i9.why": "3 km ÷ 0.5 km/h = 6 hours.",
+  "num.i10": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i10.why": "10 km at 30 km/h takes a third of an hour.",
+  "num.i11": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i11.why": "8 ÷ 80 is a tenth of an hour, or 6 minutes.",
+  "num.i12": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i12.why": "12 ÷ 120 is a tenth of an hour, or 6 minutes.",
+  "num.i13": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i13.why": "60 km/h is 1 km each minute.",
+  "num.i14": "When does it arrive? Tap one. Then tap the check mark.",
+  "num.i14.why": "60 km at 40 km/h takes one and a half hours.",
+  "num.i15": "How many minutes are there to spare? Tap one. Then tap the check mark.",
+  "num.i15.why": "30 − 10 = 20, so go up and not along the valley.",
+  "num.i16": "When does it get there? Tap one. Then tap the check mark.",
+  "num.i16.why": "200 ÷ 50 = 4 hours.",
+  "num.i17": "When does it get there? Tap one. Then tap the check mark.",
+  "num.i17.why": "Ash goes with the wind.",
+  "num.i18": "Which is faster? Tap one. Then tap the check mark.",
+  "num.i18.why": "You can walk away from that lava, sideways and uphill.",
+  "num.i19": "Which is faster? Tap one. Then tap the check mark.",
+  "num.i19.why": "So people must leave before the flow starts.",
+  "num.i20": "Which one lies closer to the hot spot now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The plate carries the old ones away.",
+  "num.i21": "How far after a million years? Tap one. Then tap the check mark.",
+  "num.i21.why": "10 million cm are 100 km.",
+  "num.i22": "How fast, in cm per year? Tap one. Then tap the check mark.",
+  "num.i22.why": "300 km in 3 million years is 100 km per million years, or 10 cm a year.",
+  "num.i23": "Which one melts? Tap one. Then tap the check mark.",
+  "num.i23.why": "1,000 lies above 900 but below 1,200.",
+  "num.i24": "Which one melts? Tap one. Then tap the check mark.",
+  "num.i24.why": "1,300 lies above both.",
+  "num.i25": "What does it tell? Tap one. Then tap the check mark.",
+  "num.i25.why": "It is a warning sign, not a date.",
+  "num.i26": "What does it tell? Tap one. Then tap the check mark.",
+  "num.i26.why": "Many times magma stops on the way.",
+  "num.i27": "How much lower? Tap one. Then tap the check mark.",
+  "num.i27.why": "2,950 − 2,549 = 401 m.",
+  "num.i28": "Where is it safer? Tap one. Then tap the check mark.",
+  "num.i28.why": "Higher than the highest known mark.",
+  "num.i29": "What may follow? Tap one. Then tap the check mark.",
+  "num.i29.why": "The plug holds until it breaks.",
+  "num.i30": "How much for each square meter? Tap one. Then tap the check mark.",
+  "num.i30.why": "10 cm on a square meter is a tenth of a cubic meter, and wet ash weighs more.",
+  "tell": "Which hazard is this? Tap one. Then tap the check mark.",
+  "tell.l": "Melted rock that runs downhill and burns what stands in its way.",
+  "tell.p": "A hot cloud of gas, ash and rock that rushes down.",
+  "tell.m": "Mud of ash and water that follows the valleys.",
+  "tell.a": "Fine bits of rock that come down from the sky.",
+  "tell.r1": "It is slow, melted rock that burns what it meets.",
+  "tell.r2": "Basalt lava flows are mostly slow.",
+  "tell.r3": "This is the cooled skin of a basalt flow.",
+  "tell.r4": "A channel keeps lava hot and fast.",
+  "tell.r5": "This is melted rock meeting water.",
+  "tell.r6": "The rock hardened around the trunks.",
+  "tell.r7": "Runny basalt spreads far.",
+  "tell.r8": "A thick flow cools slowly.",
+  "tell.r9": "A hot cloud can rush faster than 80 km/h at 200 to 700 °C.",
+  "tell.r10": "The column gets too heavy and falls.",
+  "tell.r11": "It is fast and moves on a cushion of gas.",
+  "tell.r12": "Hot clouds from Vesuvius overran the town.",
+  "tell.r13": "It is too fast and too hot.",
+  "tell.r14": "This is what such a cloud is made of.",
+  "tell.r15": "The gas in the dome is set free at once.",
+  "tell.r16": "It was hot and quick.",
+  "tell.r17": "Water and loose ash make the mud.",
+  "tell.r18": "Melted snow and ash make the mud.",
+  "tell.r19": "It runs along the river and carries what it meets.",
+  "tell.r20": "This happened at Pinatubo after 1991.",
+  "tell.r21": "Mud follows the valley.",
+  "tell.r22": "This is mud, not fire.",
+  "tell.r23": "Water from the lake turns loose rock into a stream.",
+  "tell.r24": "Sensors give people time to go up.",
+  "tell.r25": "Fine rock is coming down from above.",
+  "tell.r26": "The fine glass in the ash melts in the engines.",
+  "tell.r27": "Wet ash is very heavy.",
+  "tell.r28": "Fine bits hurt eyes and lungs.",
+  "tell.r29": "The finest bits travel farthest with the wind.",
+  "tell.r30": "Ash is powdered rock.",
+  "tell.r31": "Driving stirs up the fine rock.",
+  "tell.r32": "As the bits weather, they release minerals."
+ }
+}

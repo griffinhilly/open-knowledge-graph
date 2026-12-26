@@ -20,25 +20,33 @@ status: validated
 # Archimedes' Principle: Buoyancy
 
 ## Core Idea
-Archimedes' Principle states that any object in a fluid experiences an upward buoyant force equal to the weight of the fluid it displaces. If the buoyant force equals the object's weight, it floats. If the object weighs more than the fluid it displaces, it sinks. This explains why heavy steel ships float — they are shaped to displace a huge volume of water, creating a buoyant force large enough to support their weight.
+A thing in water pushes some water aside, and the water pushes the thing up. This push is as strong as the weight of the water pushed aside. If the push can match the weight of the thing, it floats. If not, it sinks. This is Archimedes’ principle, and it holds for all liquids and gases, also for air.
 
 ## How It's Best Learned
-Weigh an object in air and then while submerged in water using a spring scale — the difference is the buoyant force. Mold a ball of clay (which sinks) into a boat shape (which floats) to demonstrate how shape affects the volume of displaced water. Measure the volume of water displaced and verify it matches the predicted buoyant force.
+1. Float a light box with straight walls in shallow cold water. Mark the water line.
+2. Measure its base. Predict: 100 grams on 100 square centimeters make it go 1 centimeter deeper.
+3. Load the box and check your prediction.
+4. In every problem, ask first: how many liters are pushed aside? Then multiply by 10 newtons.
+5. Draw two arrows: the weight down and the push of the water up.
+6. Stuck? Fully under water, the volume of the thing is the volume of the water pushed aside.
+
+Empty the tub right after.
 
 ## Common Misconceptions
-- Heavy objects always sink. (A steel aircraft carrier weighing thousands of tons floats because its hollow shape displaces enough water to create a buoyant force equal to its weight.)
-- Buoyancy depends on an object's weight alone. (Buoyancy depends on the weight of displaced fluid, which depends on the object's volume and the fluid's density, not just the object's weight.)
-- Objects float because they are "lighter than water." (More precisely, objects float when their average density is less than the fluid's density. A hollow steel ball has a low average density even though steel itself is denser than water.)
-- The buoyant force increases the deeper an object sinks. (For a fully submerged object, the buoyant force is constant regardless of depth, because the displaced volume does not change.)
+- “Heavy things sink.” A log of 200 kilograms floats, and a grain of sand sinks.
+- “Deeper water pushes harder.” Once all of a thing is under, the push stays the same.
+- “The push depends on the weight of the thing.” It depends on the water pushed aside.
+- “A floating thing has lost its weight.” The water carries it.
+- “Only water does this.” Air does it too: a helium balloon rises.
 
 ## Questions
 
 ```yaml
-- question: "A solid block displaces 0.5 m³ of water when fully submerged. What is the buoyant force? (Density of water = 1,000 kg/m³, g = 10 m/s²)"
+- question: "A block of 5 liters is held fully under water. 1 liter of water weighs 10 N. How hard does the water push it up?"
   type: multiple-choice
-  options: ["500 N", "5,000 N", "50 N", "50,000 N"]
+  options: ["5 N", "50 N", "0.5 N", "500 N"]
   answer: 1
-  explanation: "Buoyant force = weight of displaced water = ρVg = 1,000 × 0.5 × 10 = 5,000 N."
+  explanation: "The block pushes 5 liters aside: 5 × 10 = 50 N. What the block itself weighs does not matter for the push."
 
 - question: "A ball of clay sinks in water, but the same clay shaped into a bowl can float."
   type: true-false
@@ -52,12 +60,27 @@ Weigh an object in air and then while submerged in water using a spring scale �
 ```
 
 ## Explainer
-The story goes that the ancient Greek scientist Archimedes was taking a bath when he noticed the water level rise as he settled in. He leaped out shouting "Eureka!" — "I have found it!" What he found was the principle of **buoyancy**: when an object is placed in a fluid, the fluid pushes up on it with a force equal to the weight of the fluid that the object pushes aside (displaces).
+Press an empty closed bottle under water. It pushes back. Let go, and it comes up. Where does the push come from?
 
-Mathematically, the **buoyant force** equals the weight of displaced fluid: F_buoyant = ρ_fluid × V_displaced × g, where ρ is the fluid's density, V is the volume of fluid displaced, and g is gravitational acceleration. A beach ball pushed underwater displaces a large volume of water, so the buoyant force is substantial — you can feel the water pushing the ball back up. A marble displaces very little water, so the buoyant force on it is tiny.
+Water presses harder the deeper you go. So the bottom of a thing is pressed up harder than its top is pressed down. The difference is an upward push, called **buoyancy**.
 
-Whether an object floats or sinks comes down to a comparison: **if the buoyant force equals the object's weight, it floats.** This happens when the object's average density is less than the fluid's density. Wood floats in water because wood is less dense than water. Iron sinks because iron is denser. But density is average density, not the density of the material alone. A steel ship has a hull filled with air, making its **average** density much less than water's. The ship's hollow shape displaces an enormous volume of water — enough that the buoyant force supports the ship's entire weight.
+How strong is it? As strong as the weight of the water that was in that place before. This is **Archimedes’ principle**. The thing “pushes aside”, or displaces, that water.
 
-This is why shaping matters so much. A solid ball of clay sinks because it displaces a small volume of water relative to its weight. But mold that same clay into a wide, shallow bowl, and it displaces much more water. If the bowl displaces enough water for the buoyant force to match the clay's weight, it floats — even though the material has not changed at all.
+1 liter of water has a mass of 1 kilogram and weighs about 10 newtons.
 
-Archimedes' Principle applies to all fluids, not just water. Hot air balloons float in the atmosphere because the warm air inside the balloon is less dense than the cooler air outside, so the balloon's total weight (including the basket, passengers, and envelope) is less than the weight of the air it displaces. Submarines control their buoyancy by flooding or emptying ballast tanks — adding water makes them denser than the surrounding seawater (they sink), and expelling water makes them less dense (they rise). Buoyancy is one of the most practical and intuitive applications of fluid physics.
+**A worked example.** A stone of 2 liters weighs 50 N.
+
+1. Under water it pushes 2 liters aside.
+2. The water pushes it up with 2 × 10 = 20 N.
+3. Its weight, 50 N, is more than 20 N, so it sinks.
+4. In your hand under water it seems to weigh 50 − 20 = 30 N.
+
+Now take a wooden block of 2 liters that weighs 12 N. Held fully under, it would be pushed up with 20 N. That is more than 12 N, so it rises. It rises until only 1.2 liters are under water: 1.2 × 10 = 12 N. Now push and weight match, and it floats.
+
+**Ships.** Steel is heavy, but a ship’s hull is hollow and can push aside a huge amount of water. The ship sinks in until the water pushed aside weighs as much as the ship. A steel bolt is solid and cannot do that.
+
+The shape matters in the same way for clay. A ball of clay sinks. The same clay shaped as a bowl pushes more water aside and can float.
+
+**Air** does it too. A balloon with helium or hot air rises when it weighs less than the air it pushes aside.
+
+An old tale says that Archimedes jumped out of his bath and shouted “Eureka”, which means “I have found it”. Nobody knows whether that happened.

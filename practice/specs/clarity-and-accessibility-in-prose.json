@@ -1,0 +1,909 @@
+{
+ "topic": "clarity-and-accessibility-in-prose",
+ "learner": "self",
+ "understand": {
+  "two": "clear: each step follows from the last, and one can see who does what; accessible: it starts from what this reader knows",
+  "three": "three common faults: a word that the reader does not know, a jump over a step, a doer who is hidden",
+  "word": "explain a word when you first need it, in half a sentence; or do without it",
+  "jump": "a jump is mended by the missing step, not by a “therefore”",
+  "doer": "“It was decided” hides who decided; name the doer if the reader needs to know",
+  "reader": "for another reader another place is unclear; explaining everything to experts tires them",
+  "test": "let somebody read it once and tell you what it says"
+ },
+ "can": {
+  "trip": {
+   "claim": "explain",
+   "does": "finds what makes a passage hard for its reader"
+  },
+  "bridge": {
+   "claim": "produce",
+   "does": "finds the missing step between two sentences"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a text on a reader and mends the places"
+  },
+  "adapt": {
+   "claim": "transfer",
+   "does": "explains one thing to a beginner and to an expert"
+  }
+ },
+ "errors": {
+  "trip-as-w": {
+   "looks": "blames a word",
+   "suggests": "a rare word is in it",
+   "next": "can the reader work out from the text what it means? then it is not the word"
+  },
+  "trip-as-j": {
+   "looks": "blames a jump",
+   "suggests": "the thoughts seem far apart",
+   "next": "say what lies between the two sentences; is it in the text?"
+  },
+  "trip-as-d": {
+   "looks": "blames a hidden doer",
+   "suggests": "no person is named",
+   "next": "does the reader need to know who? “Snow fell” hides nobody"
+  },
+  "trip-as-c": {
+   "looks": "finds it clear",
+   "suggests": "it sounds simple",
+   "next": "look at each “so” and at each rare word: is what you need there?"
+  },
+  "says-the-first-again": {
+   "looks": "says more about the first sentence but does not lead to the second",
+   "suggests": "it fits the first one well",
+   "next": "read all three aloud: do you now know why the last one follows?"
+  },
+  "strengthens-the-end": {
+   "looks": "says more about the last sentence but not why it follows",
+   "suggests": "it fits the last one well",
+   "next": "does it say what the first has to do with the last?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-trips-the-reader",
+   "can": "trip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trip",
+    "groups": {
+     "w": "A word that is not explained",
+     "j": "A jump: a step is missing",
+     "d": "A hidden doer: who does it?",
+     "c": "Nothing: it is clear"
+    },
+    "items": [
+     {
+      "t": "“Before you knead the dough, let it autolyze for half an hour.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Our cellar is damp. So I bought a cat.”",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“On Monday the keys must be handed in, all of them, with their labels on.”",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Before you knead the dough, let flour and water rest for half an hour. The dough will then be easier to stretch.”",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“The boat has too much leeway, so we will not reach the pier.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The moon is full tonight. We should count the turtles tomorrow.”",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“It has been decided that the club room will close at six.”",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The wind pushes our boat to the side. Sailors call that leeway. So we have to steer a little against the wind.”",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“He plays the piece rubato, and that is why it sounds so free.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Grandpa was born in a leap year. That is why there are only 19 candles.”",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Mistakes were made with the tickets, and money will be paid back.”",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“He speeds up and slows down as he likes. In music this is called rubato.”",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“For this knot you need a bight in the rope. Make it about a foot from the end, and hold it with your left hand.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The baker is ill. Take the long way to school.”",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The plants in room 12 are to be watered over the vacation. Twice a week is enough, and the cactus needs none at all.”",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Lin waters the plants in the first week, and Omar does it in the second.”",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“The old deed was a palimpsest.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The bridge is made of iron. In summer it is a hand longer.”",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The photo was taken off the wall during the night, and we want to talk to that person.”",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Iron grows a little when it gets warm. So in summer the bridge is a hand longer.”",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“Cut the paper along the deckle. Then fold it twice, and put the sheets into one another.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“She has sharp ears. She left the room when we tuned the guitar.”",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The story had been changed before it was printed, against the writer’s will.”",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“In the old book, one text had been scraped off and another written over it. Later, the first one could be read again.”",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“The play has a deus ex machina, and I did not like that.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“It had rained for three days. Nobody could hear the actors.”",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“Please note that complaints have been received about the drums.”",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“At the end, a rich uncle turns up out of nowhere and pays all the debts. I found that too easy.”",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     },
+     {
+      "t": "“In the second verse there is a caesura after ‘never.’”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "j": "trip-as-j",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The library has a new cat. Please keep your sandwiches in your bag, and all the windows on the second floor stay shut.”",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "w": "trip-as-w",
+       "d": "trip-as-d",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“The last page is to be signed and returned by Friday.”",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "c": "trip-as-c"
+      }
+     },
+     {
+      "t": "“After ‘never’ the poet leaves a gap. When you read it aloud, wait there for a moment.”",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "w": "trip-as-w",
+       "j": "trip-as-j",
+       "d": "trip-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bridge-the-jump",
+   "can": "bridge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bridge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Our cellar is damp.\n…\nSo we got a cat.",
+      "a": "Damp cellars draw mice.",
+      "no": {
+       "One can see the water on the walls.": "says-the-first-again",
+       "The cat is gray and very quick.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bridge is made of iron.\n…\nIn summer it is a hand longer.",
+      "a": "Iron grows when it gets warm.",
+      "no": {
+       "The iron came from a mine nearby.": "says-the-first-again",
+       "One measures it each year in July.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Grandpa was born on February 29.\n…\nThat is why he has had only 19 real birthdays.",
+      "a": "That day comes only in leap years.",
+      "no": {
+       "It was a cold and snowy day.": "says-the-first-again",
+       "He blows out all the candles in one go.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The theater has a tin roof.\n…\nWhen it rains, one cannot hear the actors.",
+      "a": "Drops on tin are as loud as drums.",
+      "no": {
+       "The old roof was made of straw.": "says-the-first-again",
+       "They have to say every line twice.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Turtles find the sea by its glow.\n…\nSo the hotels turn off their lamps in June.",
+      "a": "Bright lamps lead them the wrong way.",
+      "no": {
+       "They hatch from eggs in the sand.": "says-the-first-again",
+       "The guests get candles for that time.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The baker is ill.\n…\nSo take the long way to school.",
+      "a": "His shop lights the short way in the morning.",
+      "no": {
+       "He has had a very bad cold since Sunday.": "says-the-first-again",
+       "The long way takes ten more minutes.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The ink was made from oak galls.\n…\nSo the letter must be kept away from metal clips.",
+      "a": "Such ink eats into iron.",
+      "no": {
+       "Galls are small balls on oak leaves.": "says-the-first-again",
+       "A paper folder does the job as well.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mei plays the horn.\n…\nShe sits at the back in the rehearsal.",
+      "a": "A horn would drown out the quiet strings.",
+      "no": {
+       "She has been playing the horn for four years.": "says-the-first-again",
+       "One sees the whole room from there.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The village lies in a deep valley.\n…\nIn December the lamps are on at two.",
+      "a": "The sun is behind the mountain by then.",
+      "no": {
+       "A river runs right through the middle of it.": "says-the-first-again",
+       "The lamps were put up in 1920.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The paint has egg in it.\n…\nThe painter mixed only a little at a time.",
+      "a": "After only a day, it already goes bad.",
+      "no": {
+       "One uses only the yolk for it.": "says-the-first-again",
+       "She had a small bowl made of glass.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Our goat can open the gate.\n…\nThe roses by the road are gone.",
+      "a": "Roses are what she likes best.",
+      "no": {
+       "She lifts the latch with her nose.": "says-the-first-again",
+       "They had bloomed there for ten years.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The clock is powered by a weight.\n…\nOn Sundays the caretaker climbs the tower.",
+      "a": "After a week the weight has reached the floor.",
+      "no": {
+       "The weight is a block of iron.": "says-the-first-again",
+       "He takes 99 steps to get to the top.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In this language, the verb comes last.\n…\nOne must let people finish speaking.",
+      "a": "Only at the end does one know what is meant.",
+      "no": {
+       "Most of its words are quite short.": "says-the-first-again",
+       "To interrupt is rude in any language.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The old map has no date.\n…\nThe railroad on it helps us.",
+      "a": "We know in which year the line was built.",
+      "no": {
+       "There are only four names on it.": "says-the-first-again",
+       "It is drawn in red with small strokes.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "There is a wedding in the square on Saturday.\n…\nSo bring your bikes home on Friday.",
+      "a": "All the bike racks will be taken away for it.",
+      "no": {
+       "The bride is from the next village.": "says-the-first-again",
+       "A bike in the hall is safe from rain.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The potter lives by the forest.\n…\nHer cups are cheaper than others.",
+      "a": "She burns wood that costs her nothing.",
+      "no": {
+       "She moved into that house nine years ago.": "says-the-first-again",
+       "They are sold at the market in Holt.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The library has a new cat.\n…\nSo the windows on the second floor stay shut.",
+      "a": "She likes to climb out onto the roof.",
+      "no": {
+       "She is black with a white paw.": "says-the-first-again",
+       "They are old and hard to open anyway.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "He learned to write with a feather.\n…\nTo this day he lifts his hand after every few words.",
+      "a": "A feather had to be dipped again and again.",
+      "no": {
+       "The feathers came from geese.": "says-the-first-again",
+       "His writing is easy to read.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The well is salty.\n…\nThe village must once have stood closer to the sea.",
+      "a": "Salt water seeps in only near the coast.",
+      "no": {
+       "One can taste it from the very first sip.": "says-the-first-again",
+       "Today it is an hour on foot.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The hall has a wooden floor.\n…\nAfter the concert, everybody had to dance in socks.",
+      "a": "Hard shoes leave marks in the wood.",
+      "no": {
+       "The wood is from the forest near Alder.": "says-the-first-again",
+       "It got late, and nobody wanted to leave.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bees do not fly when it is cold.\n…\nSo the pears were small in number this year.",
+      "a": "Hardly any blossoms were visited.",
+      "no": {
+       "They sit close together in the hive.": "says-the-first-again",
+       "A pear costs twice as much as last year.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The actor is left-handed.\n…\nThe door had to be put on the other side of the stage.",
+      "a": "He has to open it while he fights.",
+      "no": {
+       "He has been so since he was a child.": "says-the-first-again",
+       "It took two people a whole day.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Paper was expensive.\n…\nIn the old letters, the lines run crosswise over one another.",
+      "a": "So each sheet of it was filled twice.",
+      "no": {
+       "It was made from old rags.": "says-the-first-again",
+       "They are hard to read for us.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "There are only three singers this year.\n…\nWe will not sing “The Four Winds.”",
+      "a": "That song needs four voices.",
+      "no": {
+       "Last year there were eleven of them.": "says-the-first-again",
+       "It is a beautiful but long song.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The school stands on a hill.\n…\nThe mail comes on foot in January.",
+      "a": "Its cart cannot climb the icy road.",
+      "no": {
+       "One sees the whole town from up there.": "says-the-first-again",
+       "It often arrives after lunch.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The poem was written for a queen.\n…\nThe first letters of the lines spell “ANNA.”",
+      "a": "Poets liked to hide a name as a present.",
+      "no": {
+       "It was read aloud in her garden.": "says-the-first-again",
+       "One reads such poems from top to bottom.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "My sister has a night job.\n…\nWe have a sign with a moon on our door.",
+      "a": "It asks people not to ring while she sleeps.",
+      "no": {
+       "She works in a large bakery.": "says-the-first-again",
+       "My brother painted it in blue.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The lake freezes from the edge.\n…\nThe ducks sleep in the middle.",
+      "a": "It is there that the water stays open longest.",
+      "no": {
+       "One hears the ice crack at night.": "says-the-first-again",
+       "They put their heads under their wings.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The first page is missing.\n…\nWe do not know who wrote the book.",
+      "a": "The name would have been on it.",
+      "no": {
+       "It must have been torn out long ago.": "says-the-first-again",
+       "Two people are often guessed at.": "strengthens-the-end"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The two villages share one doctor.\n…\nOn Tuesdays the ferry leaves an hour earlier.",
+      "a": "That is her day on the other side.",
+      "no": {
+       "She has been a doctor for 30 years.": "says-the-first-again",
+       "It is a small ferry with one deck.": "strengthens-the-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-reader-one-reading",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "how a trick or a game works"
+     },
+     {
+      "x": "how to look after a certain animal or plant"
+     },
+     {
+      "x": "why something in your street or school is the way it is"
+     },
+     {
+      "x": "how something in the kitchen turns out well"
+     }
+    ]
+   },
+   "materials": "a text of yours of about half a page, paper, pencil; a reader, or yourself tomorrow",
+   "setup": "your text is about something that you know better than others do, for example {x}",
+   "ask": "write or choose the text | mark three places where somebody who knows nothing of it could stop: W for a word, J for a jump, D for a hidden doer | let your reader read it once and tell you, without looking, what it says | compare: where did they say something else, or nothing? | mend each place: explain the word in half a sentence, write the missing step, name the doer | ask the reader to read the mended place only: “What do you understand now?” | check three marks: no rare word stands alone; each “so” has its step; one knows who is to do what",
+   "watch": [
+    {
+     "see": "the reader says, “I got it all”",
+     "means": "people are polite",
+     "next": "ask, “What happens first, and why?”"
+    },
+    {
+     "see": "they stumble where you had no mark",
+     "means": "that is the most valuable place",
+     "next": "what did you take for granted there?"
+    },
+    {
+     "see": "you explain by talking",
+     "means": "the text has to do it alone",
+     "next": "write down what you have just said"
+    },
+    {
+     "see": "you are alone",
+     "means": "let the text lie overnight",
+     "next": "read it aloud as if you were a stranger"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-readers-one-thing",
+   "can": "adapt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "how to thread a needle",
+      "a": "has never sewn",
+      "b": "sews every week"
+     },
+     {
+      "s": "offside in soccer, or a rule of a game that you know",
+      "a": "has never watched it",
+      "b": "plays it in a club"
+     },
+     {
+      "s": "what a rhyme is",
+      "a": "is six years old",
+      "b": "writes songs"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "explain {s}; reader 1 {a}; reader 2 {b}",
+   "ask": "write what reader 1 knows already, and what reader 2 knows already | write four or five sentences for reader 1; start from something they know | write two or three for reader 2; leave out what they know | compare: which word did you explain in one and not in the other? which step did you leave out? | exchange the readers in your mind: where would each one be bored or lost? | check three marks: reader 1 meets no term without help; reader 2 is not told what they know; both texts say the same thing about the matter",
+   "watch": [
+    {
+     "see": "both texts have the same length",
+     "means": "did you see two people before you?",
+     "next": "cross out for reader 2 what they would nod at"
+    },
+    {
+     "see": "the text for reader 1 sounds like baby talk",
+     "means": "not knowing is not the same as being slow",
+     "next": "use the same tone for both"
+    },
+    {
+     "see": "you cannot explain it simply",
+     "means": "perhaps a step is not yet clear to you",
+     "next": "which one? look it up"
+    },
+    {
+     "see": "a comparison came to your mind",
+     "means": "good for a beginner",
+     "next": "where does it stop being true?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "knots within one sentence": "clarity-and-conciseness",
+  "word, fact and tone for a reader": "audience-and-purpose-analysis",
+  "simple or hard sentences": "sentence-variety-and-complexity"
+ },
+ "sources": [
+  "https://digital.gov/guides/plain-language/writing",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "trip": "The reader is a classmate who knows nothing of the matter. What will trip them up? Tap one. Then tap the check mark.",
+  "trip.w": "the text needs a term that this reader cannot know",
+  "trip.j": "the reader knows each word but not how one gets from the first thought to the next",
+  "trip.d": "something is done or to be done, and one is not told by whom, though one needs to know",
+  "trip.c": "words, steps and persons are all there",
+  "trip.w1": "What is it to do for half an hour? The term is left alone.",
+  "trip.j1": "What lies between them: the damp draws mice.",
+  "trip.d1": "Without the persons, nobody will move.",
+  "trip.c1": "What, how long and what for: all is there.",
+  "trip.w2": "Only sailors know what that is: being pushed sideways by the wind.",
+  "trip.j2": "How moon and turtles are connected is left out.",
+  "trip.d2": "One would like to know who decided, so as to ask.",
+  "trip.c2": "The word comes after its meaning.",
+  "trip.w3": "Without music lessons one does not know this word.",
+  "trip.j3": "That his birthday is February 29 is not said.",
+  "trip.d3": "Who made them, and who pays?",
+  "trip.c3": "First the thing, then its name.",
+  "trip.w4": "It is a loop, but the reader cannot guess that.",
+  "trip.j4": "What does the baker have to do with the way? Something is missing.",
+  "trip.d4": "Each reader will think that somebody else is meant.",
+  "trip.c4": "Two names and two weeks: nobody has to ask.",
+  "trip.w5": "Most people have never met this word.",
+  "trip.j5": "That heat makes iron grow is the missing step.",
+  "trip.d5": "To which person? The text hides the doer that it needs.",
+  "trip.c5": "The step between iron and longer is there.",
+  "trip.w6": "Which edge that is, only paper makers know.",
+  "trip.j6": "The missing step is that notes a little off hurt sharp ears.",
+  "trip.d6": "By whom? That is what the reader asks at once.",
+  "trip.c6": "A rare thing is told in words that all know.",
+  "trip.w7": "The reader would have to know that a sudden rescue from outside is meant.",
+  "trip.j7": "The rain drummed on a tin roof, but nobody tells us.",
+  "trip.d7": "From whom? One cannot even answer.",
+  "trip.c7": "What happened and what the writer thinks are both plain.",
+  "trip.w8": "A break in the line is meant, but the word does not say so.",
+  "trip.j8": "Sandwiches one understands, but why the windows? The step is missing.",
+  "trip.d8": "Signed by the pupil or by a parent? One has to know.",
+  "trip.c8": "One knows what to look at and what to do.",
+  "bridge.i1": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i1.why": "Mice are what joins cellar and cat.",
+  "bridge.i2": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i2.why": "Warmth and growing lead from iron to summer.",
+  "bridge.i3": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i3.why": "Without the leap years one cannot see why there are so few.",
+  "bridge.i4": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i4.why": "The noise of the drops joins roof and rain.",
+  "bridge.i5": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i5.why": "Now one sees what lamps have to do with turtles.",
+  "bridge.i6": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i6.why": "If the shop is dark, the short way is, too.",
+  "bridge.i7": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i7.why": "What ink and metal do to each other was missing.",
+  "bridge.i8": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i8.why": "The loud horn explains the place.",
+  "bridge.i9": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i9.why": "Valley, mountain and early dusk belong together.",
+  "bridge.i10": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i10.why": "What spoils quickly is made in small amounts.",
+  "bridge.i11": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i11.why": "That she eats roses is the missing link.",
+  "bridge.i12": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i12.why": "Somebody has to pull it up again.",
+  "bridge.i13": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i13.why": "If the verb comes last, so does the meaning.",
+  "bridge.i14": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i14.why": "The year of the line tells how old the map is at most.",
+  "bridge.i15": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i15.why": "The racks join wedding and bikes.",
+  "bridge.i16": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i16.why": "Wood for the oven is part of the price.",
+  "bridge.i17": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i17.why": "The roof explains the windows.",
+  "bridge.i18": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i18.why": "Lifting the hand came from dipping.",
+  "bridge.i19": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i19.why": "What salt tells about the sea was missing.",
+  "bridge.i20": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i20.why": "Marks in the wood explain the socks.",
+  "bridge.i21": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i21.why": "No visits, few pears: that is the step.",
+  "bridge.i22": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i22.why": "His left hand must be free or used for something.",
+  "bridge.i23": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i23.why": "Filled twice, once across: that saves paper.",
+  "bridge.i24": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i24.why": "Three singers and four voices do not go together.",
+  "bridge.i25": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i25.why": "Ice on the hill stops the cart.",
+  "bridge.i26": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i26.why": "A hidden name as a present joins queen and letters.",
+  "bridge.i27": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i27.why": "Her sleep by day explains the sign.",
+  "bridge.i28": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i28.why": "Open water in the middle is why they are there.",
+  "bridge.i29": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i29.why": "What was on the page is the step.",
+  "bridge.i30": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i30.why": "Doctor, Tuesday, other side: now one understands the ferry."
+ }
+}

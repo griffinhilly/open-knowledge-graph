@@ -1,0 +1,904 @@
+{
+ "topic": "revision-as-rhetorical-craft",
+ "learner": "self",
+ "understand": {
+  "q": "the question is not “what is wrong?” but “what does this do to my reader?”",
+  "reader": "the same facts need another order, other words and other details for another reader",
+  "place": "the first and the last place in a sentence, a paragraph or a text weigh most",
+  "answer": "a reader has questions; the draft that answers them in time is easy to follow",
+  "see": "a word that one can see or check does more than a judging word",
+  "cut": "what this reader knows or does not need can go",
+  "honest": "stronger effect, same truth: revision never makes a fact larger than it is",
+  "one": "choose one goal for each round"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "names what a revision does for the reader"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "sees the question a certain reader is left with"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "rewrites one note for two readers"
+  },
+  "dig": {
+   "claim": "transfer",
+   "does": "finds the strongest line in a draft and builds around it"
+  }
+ },
+ "errors": {
+  "move-as-p": {
+   "looks": "thinks that something was moved",
+   "suggests": "the order of words looks different",
+   "next": "are the same facts there, only elsewhere?"
+  },
+  "move-as-a": {
+   "looks": "thinks that a missing answer was added",
+   "suggests": "the new version seems clearer",
+   "next": "is there a fact now that was not there before?"
+  },
+  "move-as-c": {
+   "looks": "thinks that something was cut",
+   "suggests": "the new version sounds tighter",
+   "next": "is anything gone, with nothing in its place?"
+  },
+  "move-as-v": {
+   "looks": "thinks that a judgment became a fact",
+   "suggests": "the new version is livelier",
+   "next": "which judging word went out, and what came in for it?"
+  },
+  "asks-what-is-there": {
+   "looks": "asks for something that the text already says",
+   "suggests": "it is the main thing",
+   "next": "read the text again as this reader"
+  },
+  "asks-from-another-chair": {
+   "looks": "asks what another reader would ask, or what does not matter here",
+   "suggests": "the question is interesting",
+   "next": "what does this person want to do after reading?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-change-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "groups": {
+     "p": "It moved the point to a strong place",
+     "a": "It answers a question the reader would have",
+     "c": "It cut what the reader does not need",
+     "v": "It put something one can see or count for a judgment"
+    },
+    "items": [
+     {
+      "t": "Before: The pool will close on Friday, after 60 years, for good, says a note by the door.\nAfter: After 60 years, says a note by the door, the pool will close for good on Friday.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The bridge is not safe, which we found on page 9 of the report, after many tables.\nAfter: The bridge is not safe. We found this on page 9 of the report, after many tables.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: There are, as the count of last spring, done by the class, shows, no more frogs in the pond.\nAfter: No more frogs are in the pond, as the class’s count of last spring shows.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: He left his violin, among other things such as pots and chairs, to me.\nAfter: Among other things such as pots and chairs, he left me his violin.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: Please bring the forms, for otherwise we lose the bus, by Monday.\nAfter: Please bring the forms by Monday, for otherwise we lose the bus.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: We won, although it rained, two of us were ill and the ball was flat.\nAfter: Although it rained, two of us were ill and the ball was flat, we won.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: One thing, the key, was missing when we counted everything twice.\nAfter: When we counted everything twice, one thing was missing: the key.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The soup needs salt, I think, having tasted it three times.\nAfter: Having tasted it three times, I think the soup needs salt.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "a": "move-as-a",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The meeting is on Tuesday.\nAfter: The meeting is on Tuesday at five in room 12.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: We need 40 dollars.\nAfter: We need 40 dollars for new strings.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: Press the red button.\nAfter: Press the red button until you hear a click.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: My uncle fixed it.\nAfter: My uncle, who repairs clocks for a living, fixed it.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The path is closed.\nAfter: The path is closed until the end of March.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: She refused the prize.\nAfter: She refused the prize, since her partner had not been named.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The test failed.\nAfter: The test failed: the paper tore at the fold.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: Take the second street.\nAfter: Take the second street on the left, by the pharmacy.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "p": "move-as-p",
+       "c": "move-as-c",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: As everybody in our class knows, our class has 26 pupils, and we want a trip.\nAfter: We want a trip.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The machine, which I will describe in what follows, folds paper.\nAfter: The machine folds paper.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: I would just like to say that I am sorry.\nAfter: I am sorry.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: It was raining, and rain was falling on the roof.\nAfter: Rain was falling on the roof.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The hall is large in size and round in shape.\nAfter: The hall is large and round.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: Dear all, I hope this finds you well and that you had a good week. The key is under the mat.\nAfter: The key is under the mat.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: At this point in time the shop is shut.\nAfter: The shop is shut.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: In my opinion I think that the ending works.\nAfter: I think that the ending works.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "v": "move-as-v"
+      }
+     },
+     {
+      "t": "Before: The room was very cold.\nAfter: In the room one could see one’s breath.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: Many people came.\nAfter: 212 people came.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: The dog was happy to see me.\nAfter: The dog’s tail knocked against the door.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: The food was awful.\nAfter: The spoon stood upright in the soup.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: It was a long way.\nAfter: It was an hour uphill.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: He was a careful man.\nAfter: He locked the door and came back to try the handle.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: The town is dull at night.\nAfter: At nine the last light in the square goes out.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "Before: The old bus was in a bad state.\nAfter: The old bus had string where the door handle should be.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "p": "move-as-p",
+       "a": "move-as-a",
+       "c": "move-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-reader-ask",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ask",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Rehearsal moved to 6 p.m. The piano is being repaired.” Reader: a singer.",
+      "a": "Is it still in the same room?",
+      "no": {
+       "Why is there no 5 p.m. rehearsal?": "asks-what-is-there",
+       "What does a piano repair cost on average?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Lost: gray cat. Please call us!” Reader: somebody who has just seen a gray cat.",
+      "a": "What is the number?",
+      "no": {
+       "What color is it?": "asks-what-is-there",
+       "How old is your street?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Our raft carried four people across the pond.” Reader: a class that wants to build one.",
+      "a": "What was it made of?",
+      "no": {
+       "How many people did it carry when you crossed the pond?": "asks-what-is-there",
+       "Who owns the pond by law?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The hero comes home, and nobody knows him.” Reader: somebody who has not read the book.",
+      "a": "How long was he away?",
+      "no": {
+       "Does he come home?": "asks-what-is-there",
+       "Which edition did you use when you were reading it?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Mix flour, water and salt, let it rest, bake it.” Reader: a beginner.",
+      "a": "How long and how hot?",
+      "no": {
+       "What do I mix?": "asks-what-is-there",
+       "Who grew the wheat?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I would like to borrow the hall for our concert.” Reader: the caretaker of the hall.",
+      "a": "On which day?",
+      "no": {
+       "What do you want?": "asks-what-is-there",
+       "Who wrote the songs that will be played on that evening?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The new glue is better than the old one.” Reader: a carpenter.",
+      "a": "Better at what: holding, drying, price?",
+      "no": {
+       "Which of the two do you like better, the new one or the old one?": "asks-what-is-there",
+       "What does the word “glue” come from?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“We counted 31 bikes.” Reader: the town’s planner.",
+      "a": "Where and when?",
+      "no": {
+       "How many?": "asks-what-is-there",
+       "What colors were they?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Turn left at the big tree.” Reader: a visitor in a strange town, at night.",
+      "a": "How do I know the tree in the dark?",
+      "no": {
+       "Which way do I turn there when I come to it?": "asks-what-is-there",
+       "How old is the tree by now?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Everyone had a great time at the fair.” Reader: a parent who could not come.",
+      "a": "What did you do there?",
+      "no": {
+       "Was it nice?": "asks-what-is-there",
+       "How is a fair paid for when all is said and done?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The report is late because of the printer.” Reader: the teacher.",
+      "a": "When will it come?",
+      "no": {
+       "What went wrong?": "asks-what-is-there",
+       "Which firm made the printer?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The bell is from 1702.” Reader: a child on a tour.",
+      "a": "Can we hear it?",
+      "no": {
+       "How old is the bell?": "asks-what-is-there",
+       "Which archive proves it, and on which page?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The bell is from 1702.” Reader: a historian.",
+      "a": "How do you know?",
+      "no": {
+       "Which year is it from, did you say?": "asks-what-is-there",
+       "Can we ring it, please?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Our club needs members. Come along!” Reader: a shy newcomer.",
+      "a": "What happens when I come in?",
+      "no": {
+       "Do you want members?": "asks-what-is-there",
+       "How many clubs are in the country at the moment?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The window sticks. Push hard.” Reader: somebody who is not strong.",
+      "a": "Is there another way?",
+      "no": {
+       "What is wrong with it?": "asks-what-is-there",
+       "When was glass invented, and by whom?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The poem is sad.” Reader: a classmate who found it funny.",
+      "a": "Which line makes you say so?",
+      "no": {
+       "Do you find the poem sad, or did it leave you cold?": "asks-what-is-there",
+       "How long are most poems?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Bring warm clothes.” Reader: somebody who packs for the camp.",
+      "a": "Will we be outside at night?",
+      "no": {
+       "Should I bring clothes?": "asks-what-is-there",
+       "Where is wool made?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The shop will close.” Reader: a regular customer.",
+      "a": "When is the last day?",
+      "no": {
+       "Will it stay open as it always has?": "asks-what-is-there",
+       "What is a shop, strictly speaking?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The experiment worked.” Reader: a pupil who was ill that day.",
+      "a": "What was it about?",
+      "no": {
+       "Did it go well?": "asks-what-is-there",
+       "Is it in a schoolbook of 1950?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Choose plan B; it is cheaper.” Reader: the club’s treasurer.",
+      "a": "By how much?",
+      "no": {
+       "Which plan is cheaper?": "asks-what-is-there",
+       "Who thought of the name “plan B”, and when was that?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“My grandfather’s watch stopped at noon.” Reader: a stranger who reads your story.",
+      "a": "What happened at noon?",
+      "no": {
+       "What stopped?": "asks-what-is-there",
+       "What is the watch worth today?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Take the pills as before.” Reader: a new nurse.",
+      "a": "How was it before?",
+      "no": {
+       "Should they be taken at all by the patient?": "asks-what-is-there",
+       "Do pills taste bitter?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Parking behind the house.” Reader: a guest who comes by bus.",
+      "a": "Where is the stop?",
+      "no": {
+       "Where do cars park?": "asks-what-is-there",
+       "Who built the house?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The song has a strange chord in it.” Reader: a guitarist.",
+      "a": "Which one, and where?",
+      "no": {
+       "Is there something strange in it, or did I mishear you?": "asks-what-is-there",
+       "Is the singer married?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“We cut the third scene.” Reader: the actor who plays only there.",
+      "a": "Do I still have a part?",
+      "no": {
+       "Which scene was cut, the third or some other one?": "asks-what-is-there",
+       "How long is an average play?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“You can fold the box in no time.” Reader: somebody who failed twice.",
+      "a": "Which step is the hard one?",
+      "no": {
+       "Can it be folded?": "asks-what-is-there",
+       "How are boxes made in a factory, and how many a day?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The trip costs a little more this year.” Reader: a family that has to plan.",
+      "a": "How much, and until when?",
+      "no": {
+       "Will the trip cost more?": "asks-what-is-there",
+       "What did it cost in 1990, when my parents went on it?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“The film is a must.” Reader: a friend who does not like sad films.",
+      "a": "Is it sad?",
+      "no": {
+       "Do you like it?": "asks-what-is-there",
+       "How heavy is a film camera?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The well is deep.” Reader: the person who buys the rope.",
+      "a": "How many meters?",
+      "no": {
+       "Is it deep or not, in your opinion?": "asks-what-is-there",
+       "Who dug it?": "asks-from-another-chair"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I disagree with your letter.” Reader: the one who wrote the letter.",
+      "a": "With what in it?",
+      "no": {
+       "Do you agree?": "asks-what-is-there",
+       "Did you use a pen?": "asks-from-another-chair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-fact-two-readers",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "the pond in the park has no more frogs; last year there were about 40; since spring a pipe leads water from the parking lot into it",
+      "r": "the town’s gardener / pupils of eight"
+     },
+     {
+      "n": "the school library lends out games now; two weeks; if a piece is lost, bring a new one; 25 games so far",
+      "r": "a new pupil who speaks little English / the principal, who paid for the games"
+     },
+     {
+      "n": "the old bridge will be closed for six weeks from May 2; the way round takes ten minutes; the wood is rotten in two places",
+      "r": "somebody who crosses it every morning / a newspaper reader in another town"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "notes, invented: {n}\ntwo readers: {r}",
+   "ask": "write for each reader the first question he or she will have | write a text of three to five sentences for reader 1; the answer to that question comes first | do the same for reader 2 without looking at the first text | lay them side by side: what stands first? what did you leave out? which word did you change? | underline the last sentence of each: does it leave the reader with something to do or to know? | check three marks: the first sentence answers the first question; no fact has become larger or smaller; at least two things differ, and you can say why",
+   "watch": [
+    {
+     "see": "both texts are nearly the same",
+     "means": "you wrote for yourself twice",
+     "next": "what does reader 2 do tomorrow morning?"
+    },
+    {
+     "see": "the text for the younger or the new reader sounds babyish",
+     "means": "easy is not childish",
+     "next": "short sentences, real facts"
+    },
+    {
+     "see": "one text has a fact that the notes do not have",
+     "means": "you filled a gap",
+     "next": "cut it or mark it as a guess"
+    },
+    {
+     "see": "you left out the pipe or the rotten wood for one reader",
+     "means": "leaving out is a choice",
+     "next": "would this reader feel misled?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "dig-out-the-best-line",
+   "can": "dig",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a draft of your own of half a page or more"
+     },
+     {
+      "t": "this draft, invented: “Our street is quite nice. There are houses and some shops. In summer it is warm. Once the baker carried the bread to all the doors, since the snow was so high that nobody could get out. There is a school, too. We like it here.”"
+     },
+     {
+      "t": "this draft, invented: “Clocks are important. There are many kinds. My uncle repairs them. He says he can hear on the phone what is wrong with a clock. He has a small shop. It is open on weekdays. I hope that you have learned something about clocks.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "take {t}",
+   "ask": "read it as somebody who has never heard of you; mark the one line that you would tell a friend about | why this line? write it in one sentence | put it at the beginning or at the very end of a new version | throw out every sentence that it does not need | add two facts that a reader now wants to know; in an invented draft you may invent them | check three marks: the marked line stands first or last; no empty word such as nice, many or important is left; read aloud, you look up at the best place",
+   "watch": [
+    {
+     "see": "you chose the first sentence of the draft",
+     "means": "it is seldom the strongest",
+     "next": "which line could only be about this street or this uncle?"
+    },
+    {
+     "see": "the new version is much shorter",
+     "means": "good",
+     "next": "is it now clear who, where and when?"
+    },
+    {
+     "see": "you wanted to keep a sentence because it was hard work",
+     "means": "everybody knows that",
+     "next": "move it to a sheet for later"
+    },
+    {
+     "see": "you find no strong line",
+     "means": "then it is still in your head",
+     "next": "what would you say if someone asked: “And then?”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the order of the passes": "revision-planning-multiple-passes",
+  "size of a change": "revision-strategies",
+  "word choice and wordiness as such": "concision-and-clarity"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html",
+  "the UNC writing center page refused the fetch",
+  "sample texts are ours and invented"
+ ],
+ "lines": {
+  "move": "Compare before and after. What did the change do for the reader?",
+  "move.p": "the main thing now stands first or last",
+  "move.a": "a missing fact was added",
+  "move.c": "fewer words, and nothing is lost",
+  "move.v": "a judging word became a fact",
+  "move.p1": "The closing now stands at the end, where it weighs most.",
+  "move.p2": "The finding has a short sentence of its own at the front.",
+  "move.p3": "The frogs come first now.",
+  "move.p4": "The violin waits for the last place.",
+  "move.p5": "The date now stands beside the request, before the reason.",
+  "move.p6": "“We won” now comes as the last stroke.",
+  "move.p7": "The key stands at the end, after a pause.",
+  "move.p8": "The verdict stands last now.",
+  "move.a1": "When and where exactly? Now the reader knows.",
+  "move.a2": "What for? That was the open question.",
+  "move.a3": "How long? The click tells.",
+  "move.a4": "Why should he be able to? Now it is said.",
+  "move.a5": "Until when? The reader can plan now.",
+  "move.a6": "Why? The reason was missing.",
+  "move.a7": "How? The colon brings the answer.",
+  "move.a8": "Which side? The stranger needs to know.",
+  "move.c1": "To a reader from the class the number is no news.",
+  "move.c2": "The announcement told nothing.",
+  "move.c3": "The run-up is gone.",
+  "move.c4": "The same thing was said twice.",
+  "move.c5": "“In size” and “in shape” added nothing.",
+  "move.c6": "On a note at the door the greeting is not needed.",
+  "move.c7": "“Is” already says that it is now.",
+  "move.c8": "“In my opinion” and “I think” say one thing.",
+  "move.v1": "“Cold” became something one can see.",
+  "move.v2": "“Many” became a number.",
+  "move.v3": "The feeling became a sound and a movement.",
+  "move.v4": "The verdict became a picture.",
+  "move.v5": "“Long” became an hour.",
+  "move.v6": "“Careful” became something he does.",
+  "move.v7": "“Dull” became something one could film.",
+  "move.v8": "“Bad state” became one thing to look at.",
+  "ask.i1": "This text goes to this reader. What will the reader ask first?",
+  "ask.i1.why": "The singer has to find the place.",
+  "ask.i2": "This text goes to this reader. What will the reader ask first?",
+  "ask.i2.why": "Without a number nobody can call.",
+  "ask.i3": "This text goes to this reader. What will the reader ask first?",
+  "ask.i3.why": "Builders need the materials.",
+  "ask.i4": "This text goes to this reader. What will the reader ask first?",
+  "ask.i4.why": "The long time explains why nobody knows him.",
+  "ask.i5": "This text goes to this reader. What will the reader ask first?",
+  "ask.i5.why": "Times and heat are what a beginner lacks.",
+  "ask.i6": "This text goes to this reader. What will the reader ask first?",
+  "ask.i6.why": "The caretaker looks into a calendar.",
+  "ask.i7": "This text goes to this reader. What will the reader ask first?",
+  "ask.i7.why": "“Better” means nothing without a measure.",
+  "ask.i8": "This text goes to this reader. What will the reader ask first?",
+  "ask.i8.why": "A count without place and time cannot be used.",
+  "ask.i9": "This text goes to this reader. What will the reader ask first?",
+  "ask.i9.why": "The sign does not work for this reader.",
+  "ask.i10": "This text goes to this reader. What will the reader ask first?",
+  "ask.i10.why": "“Great” gives no picture.",
+  "ask.i11": "This text goes to this reader. What will the reader ask first?",
+  "ask.i11.why": "The teacher needs a date.",
+  "ask.i12": "This text goes to this reader. What will the reader ask first?",
+  "ask.i12.why": "A child wants to do or hear something.",
+  "ask.i13": "This text goes to this reader. What will the reader ask first?",
+  "ask.i13.why": "The same line, another chair: the historian wants the proof.",
+  "ask.i14": "This text goes to this reader. What will the reader ask first?",
+  "ask.i14.why": "The first minute worries a newcomer most.",
+  "ask.i15": "This text goes to this reader. What will the reader ask first?",
+  "ask.i15.why": "The advice does not help this person.",
+  "ask.i16": "This text goes to this reader. What will the reader ask first?",
+  "ask.i16.why": "Two readings can only be compared by lines.",
+  "ask.i17": "This text goes to this reader. What will the reader ask first?",
+  "ask.i17.why": "The packer wants to know how warm.",
+  "ask.i18": "This text goes to this reader. What will the reader ask first?",
+  "ask.i18.why": "The customer may want to come once more.",
+  "ask.i19": "This text goes to this reader. What will the reader ask first?",
+  "ask.i19.why": "Whoever missed it knows nothing yet.",
+  "ask.i20": "This text goes to this reader. What will the reader ask first?",
+  "ask.i20.why": "A treasurer needs the numbers.",
+  "ask.i21": "This text goes to this reader. What will the reader ask first?",
+  "ask.i21.why": "The line raises an expectation.",
+  "ask.i22": "This text goes to this reader. What will the reader ask first?",
+  "ask.i22.why": "“As before” only helps those who were there.",
+  "ask.i23": "This text goes to this reader. What will the reader ask first?",
+  "ask.i23.why": "The note forgot this guest.",
+  "ask.i24": "This text goes to this reader. What will the reader ask first?",
+  "ask.i24.why": "The guitarist wants to try it out.",
+  "ask.i25": "This text goes to this reader. What will the reader ask first?",
+  "ask.i25.why": "For this reader the line is about the part.",
+  "ask.i26": "This text goes to this reader. What will the reader ask first?",
+  "ask.i26.why": "“In no time” does not help; the hard step does.",
+  "ask.i27": "This text goes to this reader. What will the reader ask first?",
+  "ask.i27.why": "“A little” cannot be planned.",
+  "ask.i28": "This text goes to this reader. What will the reader ask first?",
+  "ask.i28.why": "This friend looks for one thing.",
+  "ask.i29": "This text goes to this reader. What will the reader ask first?",
+  "ask.i29.why": "A rope needs a length.",
+  "ask.i30": "This text goes to this reader. What will the reader ask first?",
+  "ask.i30.why": "An answer needs the point."
+ }
+}

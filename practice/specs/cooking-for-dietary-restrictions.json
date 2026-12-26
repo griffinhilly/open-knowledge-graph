@@ -1,0 +1,881 @@
+{
+ "topic": "cooking-for-dietary-restrictions",
+ "learner": "self",
+ "understand": {
+  "idea": "begin with the guest: ask what they do not eat and how strict it is; then plan the dish",
+  "rules": "each rule has its own logic: an allergy or celiac disease is about traces, kosher and halal also about how something was made, vegan about where it comes from",
+  "cross": "cross-contact: a bit of one food gets onto another, by knife, board, oil, toaster or hands; one often cannot see it; cooking does not remove an allergen",
+  "wash": "soap and water removes it, wiping alone does not, and hand sanitizer does not",
+  "one": "a dish that all can eat is often simpler than five versions",
+  "never": "for an allergy or celiac disease a grown-up plans and reads along; nobody tests by tasting"
+ },
+ "can": {
+  "fits": {
+   "claim": "recognize",
+   "does": "checks a dish against the rule of a guest"
+  },
+  "path": {
+   "claim": "transfer",
+   "does": "finds where a bit of food crossed over, and how to prevent it"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "plans one table for several guests on paper"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "draws the way of a crumb through a kitchen"
+  }
+ },
+ "errors": {
+  "dish-as-y": {
+   "looks": "chose “yes” where it does not fit",
+   "suggests": "the main thing is all right",
+   "next": "go through each ingredient, and think of sauce, broth and gelatin"
+  },
+  "dish-as-n": {
+   "looks": "chose “no” where it does not fit",
+   "suggests": "the rule sounds strict",
+   "next": "name the ingredient that breaks it; if you find none, it is not a no"
+  },
+  "dish-as-a": {
+   "looks": "chose “ask first” where it does not fit",
+   "suggests": "asking is never wrong",
+   "next": "is anything really open here? if all is said, you can decide"
+  },
+  "cross-see": {
+   "looks": "trusts the eye",
+   "suggests": "it looks clean",
+   "next": "could a bit too small to see have come along?"
+  },
+  "cross-wrong": {
+   "looks": "looks in the wrong place",
+   "suggests": "that is a rule of the kitchen too, but for another problem",
+   "next": "follow the allergen or the gluten: what did it touch, and what touched that?"
+  }
+ },
+ "jobs": {
+  "counterexample": "dishes without meat that still do not fit, in the first game",
+  "find the error": "plans with a hole, in the second game",
+  "new use": "card one-table-five-guests"
+ },
+ "left_out": {
+  "what an egg or flour does in a dough": "recipe-adaptation-and-substitutions and ingredient-substitution-and-flexibility",
+  "reasons and first aid": "food-allergies-and-dietary-restrictions",
+  "reading packages": "reading-food-labels"
+ },
+ "sources": [
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies (US Food and Drug Administration, opened)",
+  "https://www.foodallergy.org/resources/avoiding-cross-contact (FARE, opened)",
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition (US National Institutes of Health, opened)",
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts (US National Institutes of Health, opened)",
+  "https://oukosher.org/the-kosher-primer/ (Orthodox Union, opened)",
+  "https://en.wikipedia.org/wiki/Islamic_dietary_laws (opened)",
+  "https://en.wikipedia.org/wiki/Jain_vegetarianism (opened)",
+  "practice/SAFETY-FACTS.md, row Severe allergic reaction",
+  "usual ingredients of soy sauce, pesto, marshmallows and Worcestershire sauce: common kitchen knowledge, not from an opened page",
+  "all guests are invented"
+ ],
+ "lines": {
+  "dish": "A guest and a dish. Does it fit? Tap one. Then tap the check mark.",
+  "dish.w1": "Nothing in it comes from an animal.",
+  "dish.w2": "Eggs and milk are fine for this guest, and the cheese is all right too.",
+  "dish.w3": "Fresh whole fruit is neither meat nor dairy.",
+  "dish.w4": "No meat, no alcohol, all from plants.",
+  "dish.w5": "There is no pork in any of it.",
+  "dish.w6": "Fish is all right for this guest.",
+  "dish.w7": "Peas and tomatoes grow above the ground, and nothing comes from an animal.",
+  "dish.w8": "Corn, oil and salt come from plants or the sea.",
+  "dish.w9": "Lactose is in milk. There is none here.",
+  "dish.w10": "After sunset one eats again, and nothing in it is forbidden.",
+  "dish.w11": "Honey comes from bees, and vegans do not eat it.",
+  "dish.w12": "The broth is made from chicken.",
+  "dish.w13": "Meat and dairy are not eaten together, whatever the seals say.",
+  "dish.w14": "Barley contains gluten, as wheat and rye do.",
+  "dish.w15": "Wine is not permitted, also when it is cooked.",
+  "dish.w16": "Both grow in the ground. Pulling them up kills the plant.",
+  "dish.w17": "Butter is made from milk.",
+  "dish.w18": "Gelatin is made from animals.",
+  "dish.w19": "Spelt is a kind of wheat.",
+  "dish.w20": "Only fish with fins and scales is allowed. Shrimp have neither.",
+  "dish.w21": "One egg is too much. A small amount can cause a severe reaction.",
+  "dish.w22": "The food fits, and the hour does not. He eats after sunset.",
+  "dish.w23": "It depends on how the animal was slaughtered. Look for a halal seal and ask the guest.",
+  "dish.w24": "Oats must be labeled gluten-free, and even then not all with this illness eat them.",
+  "dish.w25": "A note such as “may contain” is voluntary. Its absence proves nothing.",
+  "dish.w26": "Some cheese is made with rennet from calves. Some guests mind, others do not.",
+  "dish.w27": "What is sold unpacked often has no list. A grown-up asks the baker. If nobody can say for certain, the guest does not eat it.",
+  "dish.w28": "Many can take a certain amount. How much, only the guest knows.",
+  "dish.w29": "It may have cream or egg in it. The name does not say.",
+  "dish.w30": "Some eat fish and some do not. Ask in a friendly way.",
+  "dish.w31": "Many soy sauces are brewed with wheat. If nobody can find out what was in this one, the guest does not get the stew.",
+  "dish.w32": "The seal shows that someone has watched how it was made. Ask what the guest goes by.",
+  "dish.y": "Yes, by all that is said here.",
+  "dish.n": "No, something in it breaks the rule.",
+  "dish.a": "One must ask or read first.",
+  "cross.i1": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i1.why": "Wiping leaves traces. Soap and water removes them. For this guest one starts afresh with clean things and a new jar of jam.",
+  "cross.i2": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i2.why": "Boiling does not remove gluten. Fresh water, a clean pot.",
+  "cross.i3": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i3.why": "Heat does not take the allergen away.",
+  "cross.i4": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i4.why": "For somebody with celiac disease it does matter. A toaster of their own helps.",
+  "cross.i5": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i5.why": "Sanitizer kills germs. Soap and water washes an allergen off.",
+  "cross.i6": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i6.why": "For a vegan it is about respect. With a milk allergy it would be dangerous.",
+  "cross.i7": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i7.why": "It has to be made new, in a clean bowl.",
+  "cross.i8": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i8.why": "The spoon carries egg into the beans.",
+  "cross.i9": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i9.why": "It is not about germs. Ask the family what is to be done now.",
+  "cross.i10": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i10.why": "Sesame is one of the nine major allergens. A mix-up is quickly made. Safest of all is a table without sesame on that day.",
+  "cross.i11": "What would be better? Tap one. Then tap the check mark.",
+  "cross.i11.why": "First the ones without, then the others.",
+  "cross.i12": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i12.why": "Flour hangs in the air. Work with it at another time or in another room.",
+  "cross.i13": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i13.why": "Neither little nor baked is all right here. The guest does not eat it.",
+  "cross.i14": "What is true? Tap one. Then tap the check mark.",
+  "cross.i14.why": "FARE says that soap and water removes the allergen. Worn boards with deep cuts are better replaced, or kept apart.",
+  "cross.i15": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i15.why": "Nobody tests an allergy. Tell the friend at once not to eat it.",
+  "cross.i16": "What did the cook not think of? Tap one. Then tap the check mark.",
+  "cross.i16.why": "The fish hides in a ready-made sauce. Read each bottle.",
+  "cross.i17": "What did the cook not think of? Tap one. Then tap the check mark.",
+  "cross.i17.why": "Gelatin is made from animals. There are others without it.",
+  "cross.i18": "What does one have to know? Tap one. Then tap the check mark.",
+  "cross.i18.why": "It is often wheat flour. Cornstarch would do as well.",
+  "cross.i19": "What has to be done? Tap one. Then tap the check mark.",
+  "cross.i19.why": "A maker can change a recipe and leave the packet as it was. A grown-up reads it too.",
+  "cross.i20": "What should a guest with a nut allergy do? Tap one. Then tap the check mark.",
+  "cross.i20.why": "“I think” is no answer here. Nobody tastes to find out.",
+  "cross.i21": "What is the simplest plan? Tap one. Then tap the check mark.",
+  "cross.i21.why": "Rice, beans, tomatoes and oil: with clean pots and labels that have been read, all five can eat together.",
+  "cross.i22": "What does she check first? Tap one. Then tap the check mark.",
+  "cross.i22.why": "Pesto often has pine nuts, cashews or walnuts in it, and cheese too.",
+  "cross.i23": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i23.why": "A scoop for each, and the gluten-free jar on the shelf above.",
+  "cross.i24": "What does a guest with a nut allergy ask? Tap one. Then tap the check mark.",
+  "cross.i24.why": "One scoop often goes through all the flavors.",
+  "cross.i25": "How can they be kept apart? Tap one. Then tap the check mark.",
+  "cross.i25.why": "Then neither fat nor tongs get from one to the other. A grown-up does the grilling.",
+  "cross.i26": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i26.why": "What is used for frying is in the food. Butter comes from milk, so the soup is not vegan.",
+  "cross.i27": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i27.why": "Tell the guest before the meal. Then he can choose something else.",
+  "cross.i28": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i28.why": "A clean thing needs a clean towel.",
+  "cross.i29": "What is true? Tap one. Then tap the check mark.",
+  "cross.i29.why": "An allergen is a protein in food. It is nothing living that one could kill.",
+  "cross.i30": "What do you do? Tap one. Then tap the check mark.",
+  "cross.i30.why": "Each minute counts. She stops eating. With signs of a reaction: epinephrine at once if it is there, then 911."
+ },
+ "tasks": [
+  {
+   "id": "does-the-dish-fit-the-guest",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dish",
+    "groups": {
+     "y": "yes, by all that is said here",
+     "n": "no, something in it breaks the rule",
+     "a": "one must ask or read first"
+    },
+    "items": [
+     {
+      "t": "A vegan guest. Lentils, carrots, olive oil, salt, thyme.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A vegetarian guest who eats eggs and milk. An omelet with cheese made without animal rennet.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A guest who keeps kosher. A whole raw apple and a glass of water.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A Muslim guest. Chickpeas, tomatoes, onions and rice, cooked in water with olive oil and salt.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A guest who eats no pork. Bean soup with water, beans, corn and pepper.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A guest who eats fish but no meat. Baked trout with potatoes, oil and lemon.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A strict Jain guest who eats no root vegetables. Rice with peas, tomatoes, oil and salt.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A vegan guest. Popcorn with oil and salt.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A guest who does not digest lactose well. Rice, beans, oil and tomatoes.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A Muslim guest during Ramadan. Dates and lentil soup with oil, after sunset.",
+      "g": "y",
+      "e": {
+       "n": "dish-as-n",
+       "a": "dish-as-a"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A vegan guest. Oatmeal with honey and apples.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A vegetarian guest. Vegetable soup, cooked in chicken broth.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A guest who keeps kosher. A cheeseburger, both parts with a kosher seal.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A guest with celiac disease. Barley soup with vegetables.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A Muslim guest. Pears cooked in red wine.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A strict Jain guest. Potato curry with onions, no meat.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A guest with a milk allergy. Bread rolls brushed with butter.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A vegan guest. Fruit jelly made with gelatin.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A guest with celiac disease. Noodles made from spelt.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A guest who keeps kosher. Shrimp with rice.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A guest with an egg allergy. A cake whose recipe says “only one egg.”",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A Muslim guest. A fine lunch at noon in Ramadan, all halal. He is fasting.",
+      "g": "n",
+      "e": {
+       "y": "dish-as-y",
+       "a": "dish-as-a"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A Muslim guest. Chicken with rice, bought at the corner store.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A guest with celiac disease. Oat cookies, homemade.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A guest with a peanut allergy. Chocolate without any note on peanuts.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A vegetarian guest. A hard cheese, no word on how it is made.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A guest with a sesame allergy. Bread from the bakery, not packed.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A guest who does not digest lactose well. Yogurt.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A vegan guest. “Vegetable sauce” from a jar without a list.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A guest says, “I do not eat meat.” There is tuna.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A guest with a wheat allergy. A stew with soy sauce; the bottle has been thrown away.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A guest who keeps kosher. Cookies without a seal, bought at the store.",
+      "g": "a",
+      "e": {
+       "y": "dish-as-y",
+       "n": "dish-as-n"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-cross-over",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cross",
+    "items": [
+     {
+      "id": "i1",
+      "show": "For a guest with a peanut allergy there is bread with jam. The knife was in the peanut butter before. It has been wiped with a paper towel.",
+      "a": "The knife has only been wiped, not washed",
+      "no": {
+       "The jam has been in the fridge too long": "cross-wrong",
+       "The knife is fine, for it shines": "cross-see"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Gluten-free pasta for a guest with celiac disease. It is boiled in the water in which wheat noodles were cooked.",
+      "a": "Gluten from the noodles is in the water",
+      "no": {
+       "The water is no longer hot enough": "cross-wrong",
+       "The water looks clear, so it is all right": "cross-see"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Fries for a guest with a shellfish allergy. The oil was used for shrimp before.",
+      "a": "Bits of the shrimp are in the oil",
+      "no": {
+       "The oil has too much salt in it": "cross-wrong",
+       "The hot oil has made it harmless": "cross-see"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gluten-free bread is toasted. The toaster is used for all the bread in the house.",
+      "a": "Crumbs of other bread are in the toaster",
+      "no": {
+       "Toast loses its vitamins this way": "cross-wrong",
+       "A crumb that small does not matter": "cross-see"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The cook has touched nuts. He cleans his hands with hand sanitizer.",
+      "a": "It does not take the allergen off",
+      "no": {
+       "It has to dry for much longer": "cross-wrong",
+       "His hands smell clean, so it is fine": "cross-see"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cheese pizza and a vegan pizza share an oven tray. Cheese has run across.",
+      "a": "The vegan guest should get another one",
+      "no": {
+       "The oven was set much too low": "cross-wrong",
+       "One can take the cheese off, and it is gone": "cross-see"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "There is a salad for a guest with a nut allergy. The nuts are “only on top.” Somebody picks them off.",
+      "a": "Traces of the nuts stay on the leaves",
+      "no": {
+       "Without nuts it no longer tastes good": "cross-wrong",
+       "All of the nuts are gone, one can see it": "cross-see"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "At a buffet, one spoon is used for the egg salad and the bean salad.",
+      "a": "Each bowl needs its own spoon",
+      "no": {
+       "The bowls are standing too far apart": "cross-wrong",
+       "The spoon has no egg on it any more": "cross-see"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A kosher kitchen has two sets of pots. A helper takes the milk pot for the meat soup.",
+      "a": "Meat and milk are kept apart, pots as well",
+      "no": {
+       "The pot is too small for all that soup": "cross-wrong",
+       "The pot is washed, so it does not matter": "cross-see"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two bowls of hummus. One has sesame paste in it, the other has none. A guest is allergic to sesame. They look alike.",
+      "a": "They need labels, and separate spoons",
+      "no": {
+       "They need more lemon and more salt": "cross-wrong",
+       "One can tell them apart by looking": "cross-see"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The cookies for a guest with an egg allergy are baked last, after the ones with egg, on the same sheet.",
+      "a": "bake them first, on a clean sheet",
+      "no": {
+       "bake them longer, until they are brown": "cross-wrong",
+       "take a sheet that looks clean": "cross-see"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Flour is dusted on the table. Next to it stands an open bowl of gluten-free dough.",
+      "a": "Flour dust drifts into the bowl",
+      "no": {
+       "The dough must rest in a cool place": "cross-wrong",
+       "No flour can be seen in the bowl": "cross-see"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A guest with a milk allergy is told: “It has only a little butter in it, and that is baked.”",
+      "a": "Baked butter is still made of milk",
+      "no": {
+       "Butter burns if the oven is too hot": "cross-wrong",
+       "One does not see any butter in it": "cross-see"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I have washed the cutting board with soap and hot water, rinsed and dried it.” Before that there was cheese on it.",
+      "a": "That is the right way to do it",
+      "no": {
+       "Cold water would be much better": "cross-wrong",
+       "A quick wipe would have been the same": "cross-see"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A father wants to try whether his daughter’s friend “really” cannot have egg. He puts some into the dough and says nothing.",
+      "a": "That puts a life in danger; tell another adult",
+      "no": {
+       "That is a good way to find out": "cross-wrong",
+       "If nothing can be seen, nothing will happen": "cross-see"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A sauce for a vegetarian guest contains Worcestershire sauce.",
+      "a": "that it is often made with anchovies",
+      "no": {
+       "that it ought to be served very cold": "cross-wrong",
+       "that it is brown and not red": "cross-see"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A vegan guest gets a dessert with marshmallows.",
+      "a": "that they often contain gelatin",
+      "no": {
+       "that they melt when they get warm": "cross-wrong",
+       "that they are white, as milk is": "cross-see"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A guest with celiac disease is served potatoes with gravy. The gravy was thickened.",
+      "a": "what it was thickened with",
+      "no": {
+       "how long it was on the stove": "cross-wrong",
+       "if there are lumps to be seen in it": "cross-see"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The label says “milk-free.” Two weeks later the same cookies are bought again.",
+      "a": "read the label again",
+      "no": {
+       "count how many cookies there are": "cross-wrong",
+       "nothing, as the package looks the same": "cross-see"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "At the party somebody says: “The cake has no nuts. I think.”",
+      "a": "leave it, and eat what is certain",
+      "no": {
+       "take a very small piece to try it": "cross-wrong",
+       "look closely whether there are any": "cross-see"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Five guests: one vegan, one with celiac disease, one who keeps halal, two who eat all.",
+      "a": "one dish that suits all five",
+      "no": {
+       "five dishes, all in the same pan": "cross-wrong",
+       "noodles, for they look harmless": "cross-see"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Mia’s father cooks for a guest with a nut allergy. The recipe has pesto in it.",
+      "a": "what is in the pesto",
+      "no": {
+       "how green the pesto still is": "cross-see",
+       "how much the pesto costs": "cross-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The gluten-free flour is in a jar beside the wheat flour. One scoop is used for both.",
+      "a": "The scoop carries wheat into the other jar",
+      "no": {
+       "Flour has to be kept in the fridge": "cross-wrong",
+       "Both are white, so nobody can tell": "cross-see"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“We cook without nuts here,” says a restaurant. “But the ice cream comes from outside.”",
+      "a": "what is in the ice cream, and how it is served",
+      "no": {
+       "whether the ice cream is soft enough": "cross-wrong",
+       "whether one can see nuts in it": "cross-see"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A grill at a street party: sausages, and beside them corn for the vegetarian guests.",
+      "a": "corn in foil, with its own tongs",
+      "no": {
+       "corn on the grill, after the sausages": "cross-wrong",
+       "corn at the edge, where it looks clean": "cross-see"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A cook writes “vegan” on the soup. The carrots were fried in butter.",
+      "a": "Butter counts as an ingredient as well",
+      "no": {
+       "The carrots ought to be cut smaller": "cross-wrong",
+       "The soup is clear, so it is vegan": "cross-see"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A guest who eats halal is told, “There is no pork in it. Only a dash of rum for the taste.”",
+      "a": "Alcohol is not permitted either",
+      "no": {
+       "Rum has no taste after cooking": "cross-wrong",
+       "Nobody will notice that dash": "cross-see"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Somebody has washed the pan for the guest with an allergy, but has dried it with the towel that wiped the nut board.",
+      "a": "The towel brings the traces back",
+      "no": {
+       "The pan is still too warm for that": "cross-wrong",
+       "The towel has no stains on it": "cross-see"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I cook at high heat, that kills every allergen.”",
+      "a": "Heat kills germs, it does not remove allergens",
+      "no": {
+       "Heat works only with the lid on": "cross-wrong",
+       "What is brown all over is harmless": "cross-see"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The guest with a milk allergy has already begun to eat. Then you notice that there is cream in the sauce.",
+      "a": "Say it at once, and get a grown-up",
+      "no": {
+       "Wait and see how she looks": "cross-see",
+       "Quickly clear the plates away": "cross-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-table-five-guests",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "Noa keeps kosher; Ali eats halal; Tess is vegan; Ben has celiac disease; Kim eats everything",
+      "w": "baked potatoes with a bean and tomato stew, and fruit",
+      "k": "no meat and no milk, so kosher and halal rules do not collide; nothing from animals; no wheat, barley or rye; still to ask: seals for ready-made things, clean pots, what Noa goes by"
+     },
+     {
+      "g": "Meena is a strict Jain; Sam has a milk allergy; Jo is vegetarian; Lou eats no pork; Ada eats everything",
+      "w": "rice with peas, tomatoes and oil, and melon",
+      "k": "no root vegetables, no onion; no milk; no meat; still to ask: what is in the spice mix, whether Meena eats after dark"
+     },
+     {
+      "g": "Omar fasts because it is Ramadan; Finn has an egg allergy; Rosa does not digest lactose well; Al is vegan; Mia eats everything",
+      "w": "lentil soup and dates, after sunset",
+      "k": "after sunset Omar can eat too; no egg; no milk; nothing from animals; still to ask: what is in the broth and the spices?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "five invented guests: {g}",
+   "ask": "write for each guest what breaks the rule | find one dish that all five can eat, and write each ingredient, oil and spice too | an idea to compare: {w} | for whom is a trace enough? mark that guest in red | what has to be asked or read before anybody cooks? | compare: {k}",
+   "watch": [
+    {
+     "see": "there is a special plate for one guest, and it is a sad one",
+     "means": "nobody likes to sit in front of dry rice while the others feast",
+     "next": "change the dish for all of them"
+    },
+    {
+     "see": "you wrote “just a little of it”",
+     "means": "with an allergy or celiac disease a little is too much",
+     "next": "cross it out and choose another ingredient"
+    },
+    {
+     "see": "you do not know a rule exactly",
+     "means": "people of the same faith can keep it differently",
+     "next": "write the question to the guest: “What do you go by?”"
+    },
+    {
+     "see": "somebody has eaten something, and their lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy",
+     "means": "it may be a severe allergic reaction; it can get worse within minutes",
+     "next": "tell a grown-up at once | epinephrine at once if it is there, by the person, a grown-up or someone trained; an old one is better than none | then 911 at once; no grown-up near: call 911 yourself | lie down, or sit up if breathing is hard; do not stand or walk, even when better | no better after 5 minutes: a second dose, if there is one | to the hospital even when better; allergy pills never replace epinephrine"
+    }
+   ],
+   "safety": "paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little | a guest with an allergy or celiac disease: plan it with the guest and a grown-up; a grown-up reads each label too, every time | a reaction (swelling, tight throat, hoarse voice, hard breathing, faint): grown-up at once, epinephrine at once if it is there, then 911; no grown-up near: call 911 yourself | nobody has to say why they do not eat something"
+  },
+  {
+   "id": "the-way-of-a-crumb",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "peanut butter bread is made for a small brother, and jam bread for a guest with a peanut allergy",
+      "o": "knife, board, hands, towel, jam jar, table"
+     },
+     {
+      "k": "wheat noodles for all, and gluten-free ones for a guest with celiac disease",
+      "o": "pot, water, spoon, colander, plates, stove"
+     },
+     {
+      "k": "pancakes with egg, and some without for a guest with an egg allergy",
+      "o": "bowl, whisk, ladle, pan, spatula, oil"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "on paper: {k}",
+   "ask": "draw the kitchen from above, with these things: {o} | follow the crumb or the drop in red: what does it touch, and what touches that? | mark each place where it reaches the guest’s plate | now change the order and the tools until no red line reaches the plate | write the plan in six steps; step one is for clean hands: soap and water | show it to a grown-up; for a real guest the grown-up cooks and reads each label",
+   "watch": [
+    {
+     "see": "you rely on wiping or on sanitizer",
+     "means": "they do not take an allergen away",
+     "next": "soap and water, rinse, clean towel"
+    },
+    {
+     "see": "the guest’s food is made last",
+     "means": "by then the crumbs are everywhere",
+     "next": "make it first and cover it"
+    },
+    {
+     "see": "no red line is left",
+     "means": "that is a good plan, and it is a drawing",
+     "next": "go through it with the guest; they know their own case best"
+    },
+    {
+     "see": "somebody has eaten something, and their lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy",
+     "means": "it may be a severe allergic reaction; it can get worse within minutes",
+     "next": "tell a grown-up at once | epinephrine at once if it is there, by the person, a grown-up or someone trained; an old one is better than none | then 911 at once; no grown-up near: call 911 yourself | lie down, or sit up if breathing is hard; do not stand or walk, even when better | no better after 5 minutes: a second dose, if there is one | to the hospital even when better; allergy pills never replace epinephrine"
+    }
+   ],
+   "safety": "paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little | a guest with an allergy or celiac disease: plan it with the guest and a grown-up; a grown-up reads each label too, every time | a reaction (swelling, tight throat, hoarse voice, hard breathing, faint): grown-up at once, epinephrine at once if it is there, then 911; no grown-up near: call 911 yourself | nobody has to say why they do not eat something"
+  }
+ ]
+}

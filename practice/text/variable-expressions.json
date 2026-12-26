@@ -1,0 +1,181 @@
+{
+  "title": "Variable expressions",
+  "intro": "You are learning what a letter stands for, and how to work out an expression.",
+  "errors": {
+    "mixes-up-expression-and-equation": {
+      "means": "An equation has an equals sign, and an expression does not.",
+      "next": "Look for the sign between two sides."
+    },
+    "counts-the-letters-only": {
+      "means": "A number without a letter is a term too.",
+      "next": "Mark each part between plus and minus signs."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "overlooks-the-hidden-one": {
+      "means": "A letter alone has a hidden 1 or −1 in front.",
+      "next": "Write x as 1x and −x as −1x."
+    },
+    "takes-the-plain-number": {
+      "means": "The factor is the number that stands with the letter.",
+      "next": "Find the term that holds the letter."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "claims-too-much": {
+      "means": "Your choice says always or never, but it is not that certain.",
+      "next": "Try a negative number and zero."
+    },
+    "multiplies-where-adding-fits": {
+      "means": "These parts are added, not multiplied.",
+      "next": "Check whether the parts are put together or repeated."
+    },
+    "takes-the-letter-for-a-thing": {
+      "means": "A letter stands for a number, not for a thing or a word.",
+      "next": "Say “the number of” before the thing."
+    },
+    "gives-another-number-from-the-story": {
+      "means": "This number is not the one the question asks for.",
+      "next": "Read the question again and name its unit."
+    },
+    "adds-one-each-time": {
+      "means": "The number in front of the letter sets the step.",
+      "next": "Put in 1, then 2, and compare."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "uses-one-fact-only": {
+      "means": "Your choice uses one fact and leaves out another.",
+      "next": "Check it against both."
+    },
+    "overlooks-the-zero": {
+      "means": "Anything times zero is zero.",
+      "next": "Look for a zero first."
+    },
+    "takes-the-area-for-the-way-around": {
+      "means": "This is the area, but the question asks for the way around.",
+      "next": "Add the lengths of all four sides."
+    }
+  },
+  "tasks": {
+    "put-the-number-in": {
+      "title": "Put the number in",
+      "about": "This checks that you can work out an expression for a given number."
+    },
+    "squares-and-two-letters": {
+      "title": "Squares and two letters",
+      "about": "This checks that you can work with squares, parentheses and two letters."
+    },
+    "what-the-letter-means": {
+      "title": "What the letter means",
+      "about": "This checks that you read letters as numbers and can test claims."
+    },
+    "a-rule-for-a-pattern": {
+      "title": "A rule for a pattern",
+      "materials": "toothpicks, or a pencil and paper to draw on",
+      "setup": "Build or draw {f}.",
+      "say": "1. Count the sticks for 1, 2 and 3 shapes.\nCheck: {s}.\n2. How many for 10 shapes? Guess first. Then find a way without drawing them all.\n3. Write an expression for n shapes.\nCheck: {e}.\n4. Say what each part means in your picture.\nCheck: {m}.\n5. Work it out for n = 10.\nCheck: {t}.\n6. Work it out for n = 3. Does it agree with your count?\n7. What does n stand for: a shape, a stick or a number?\n8. Invent a pattern for 2n + 2.",
+      "watch": [
+        {
+          "see": "If your count for 10 is ten times your first count:",
+          "means": "You counted the shared sticks twice.",
+          "next": "Build two shapes and look at the shared stick."
+        },
+        {
+          "see": "If you said that n means shapes:",
+          "means": "A letter stands for a number, here how many shapes.",
+          "next": "Read it as “the number of shapes”."
+        },
+        {
+          "see": "If your expression looks different but fits:",
+          "means": "It may be the same, such as 4 + 3(n − 1) for the squares.",
+          "next": "Test both for n = 1, 2 and 10."
+        },
+        {
+          "see": "If your expression fits only for n = 1:",
+          "means": "One test is not enough.",
+          "next": "Try n = 3."
+        }
+      ],
+      "values": {
+        "shapes with six equal sides in a row; neighbors share one stick": "shapes with six equal sides in a row; neighbors share one stick"
+      }
+    }
+  },
+  "lines": {
+    "vexp.i1": "What is it for x = 5? Tap one. Then tap the check mark.",
+    "vexp.i1.why": "2x = 2 × 5 = 10, and 3 + 10 = 13.",
+    "vexp.i2": "What is the value for n = 3? Tap one. Then tap the check mark.",
+    "vexp.i2.why": "4 × 3 = 12, and 12 − 1 = 11.",
+    "vexp.i3": "x is 5. What is this worth? Tap one. Then tap the check mark.",
+    "vexp.i3.why": "Only the 5 is squared: 2 × 25.",
+    "vexp.i4": "What do you get for x = −4? Tap one. Then tap the check mark.",
+    "vexp.i4.why": "10 − (−4) = 10 + 4.",
+    "vexp.i5": "What is the value? Tap one. Then tap the check mark.",
+    "vexp.i5.why": "Two letters side by side are multiplied: 3 × 5.",
+    "vexp.i6": "What is it when x is 12? Tap one. Then tap the check mark.",
+    "vexp.i6.why": "12 ÷ 4 = 3, and 3 + 1 = 4.",
+    "vexp.i7": "Which one is an expression, not an equation? Tap one. Then tap the check mark.",
+    "vexp.i7.why": "An expression has a value but says nothing. An equation claims that two values are equal.",
+    "vexp.i8": "How many terms does it have? Tap one. Then tap the check mark.",
+    "vexp.i8.why": "Terms are the parts between plus and minus: 7, 2x and y.",
+    "vexp.i9": "Which number multiplies x? Tap one. Then tap the check mark.",
+    "vexp.i9.why": "−x means −1 × x.",
+    "vexp.i10": "For which x is 3x larger than x + 10? Tap one. Then tap the check mark.",
+    "vexp.i10.why": "18 is more than 16. For 5 both are 15, for 1 it is 3 and 11.",
+    "vexp.i11": "What is true of −x? Tap one. Then tap the check mark.",
+    "vexp.i11.why": "For x = −3, −x = 3. The sign in front means the opposite.",
+    "vexp.i12": "Which is shorter for the same thing? Tap one. Then tap the check mark.",
+    "vexp.i12.why": "Four times the same number. For y = 3 it is 12, while y⁴ is 81.",
+    "vexp.i13": "Which one has the same value for every x? Tap one. Then tap the check mark.",
+    "vexp.i13.why": "The order of the factors does not matter. We write the number first.",
+    "vexp.i14": "What does n stand for? Tap one. Then tap the check mark.",
+    "vexp.i14.why": "A letter stands for a number.",
+    "vexp.i15": "Which line is right? Tap one. Then tap the check mark.",
+    "vexp.i15.why": "Try it: 2 teachers, 12 students, and 12 = 6 × 2.",
+    "vexp.i16": "Which values come out for n = 1, 2, 3? Tap one. Then tap the check mark.",
+    "vexp.i16.why": "2 × 1 + 1, 2 × 2 + 1, 2 × 3 + 1.",
+    "vexp.i17": "What is it for x = −3? Tap one. Then tap the check mark.",
+    "vexp.i17.why": "(−3)² = 9, and 9 − (−3) = 12.",
+    "vexp.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "vexp.i18.why": "2x belongs together: 4 + 10 = 14.",
+    "vexp.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "vexp.i19.why": "Taking away −1 is adding 1: 6 + 1 = 7.",
+    "vexp.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "vexp.i20.why": "2x = 2 × 7 = 14, and 20 − 14 = 6.",
+    "vexp.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "vexp.i21.why": "4² = 16, and 16 ÷ 2 = 8.",
+    "vexp.i22": "What does the whole line tell you? Tap one. Then tap the check mark.",
+    "vexp.i22.why": "3c is for the candles. The 5 is added once.",
+    "vexp.i23": "How do these two go together? Tap one. Then tap the check mark.",
+    "vexp.i23.why": "Which letter you choose does not matter. Only the number counts.",
+    "vexp.i24": "May a and b be the same number? Tap one. Then tap the check mark.",
+    "vexp.i24.why": "Different letters may stand for equal numbers.",
+    "vexp.i25": "By how much does it grow? Tap one. Then tap the check mark.",
+    "vexp.i25.why": "One more x is five more. The −2 stays as it is.",
+    "vexp.i26": "x gets larger and larger. What about this? Tap one. Then tap the check mark.",
+    "vexp.i26.why": "More and more is taken from 100.",
+    "vexp.i27": "What is it for x = 0? Tap one. Then tap the check mark.",
+    "vexp.i27.why": "7 × 0 = 0, and 0 + 9 = 9.",
+    "vexp.i28": "x is −8. What is this? Tap one. Then tap the check mark.",
+    "vexp.i28.why": "Half of −8.",
+    "vexp.i29": "What is the product here? Tap one. Then tap the check mark.",
+    "vexp.i29.why": "2 × 3 × 0 = 0.",
+    "vexp.i30": "How far is it around? Tap one. Then tap the check mark.",
+    "vexp.i30.why": "14 + 8 = 22. 7 × 4 = 28 would be the area.",
+    "vexp.i31": "What is x³ for x = −2? Tap one. Then tap the check mark.",
+    "vexp.i31.why": "(−2) × (−2) × (−2) = 4 × (−2).",
+    "vexp.i32": "Think of 3. What comes out? Tap one. Then tap the check mark.",
+    "vexp.i32.why": "(3 + 5) × 2 = 16, written as 2(n + 5)."
+  }
+}

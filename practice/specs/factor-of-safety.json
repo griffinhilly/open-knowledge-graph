@@ -1,0 +1,887 @@
+{
+ "topic": "factor-of-safety",
+ "learner": "self",
+ "understand": {
+  "def": "factor of safety (FoS) = load at which it fails ÷ largest load that is expected",
+  "allowed": "allowed load = strength ÷ factor; needed strength = expected load × factor",
+  "one": "FoS 1 means no reserve; below 1 it fails",
+  "why": "the reserve covers what nobody knows exactly: larger loads, weaker material, wear, small faults in making",
+  "size": "it is larger where people could be hurt, where loads are hard to know or tests are few; smaller where weight counts and everything is tested and inspected often",
+  "cost": "more is not always better: weight, money, and more load from its own weight",
+  "limit": "it is no promise: rust, fatigue, a changed use or a mistake in the plan can eat it up",
+  "weakest": "a chain of parts has the factor of its weakest part"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "finds factor, allowed load and needed strength"
+  },
+  "reason": {
+   "claim": "recognize",
+   "does": "tells what calls for a larger or a smaller factor"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests paper bridges and sets a load"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "judges a plan or a claim"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "divides load by strength",
+   "suggests": "the factor of a safe thing is more than 1",
+   "next": "strength on top"
+  },
+  "subtracts": {
+   "looks": "takes the difference",
+   "suggests": "a factor says how many times",
+   "next": "divide"
+  },
+  "uses-up-the-reserve": {
+   "looks": "allows the full strength as load",
+   "suggests": "the reserve is for the unknown, not for use",
+   "next": "what is left for surprises?"
+  },
+  "more-is-always-better": {
+   "looks": "wants the largest number for all",
+   "suggests": "weight and cost grow, too",
+   "next": "what does the extra weight do?"
+  },
+  "a-high-number-cannot-fail": {
+   "looks": "trusts the number alone",
+   "suggests": "rust, wear and changes eat it up",
+   "next": "when was it last inspected?"
+  },
+  "forgets-the-weakest": {
+   "looks": "takes the strongest part, or an average",
+   "suggests": "the weakest one fails first",
+   "next": "which part has the smallest factor?"
+  },
+  "tell-as-up": {
+   "looks": "puts it under “larger,” wrongly",
+   "suggests": "this makes the unknown smaller, or changes nothing",
+   "next": "do we know more now, or less?"
+  },
+  "tell-as-down": {
+   "looks": "puts it under “smaller,” wrongly",
+   "suggests": "this makes the unknown or the harm larger, or changes nothing",
+   "next": "what if it failed?"
+  },
+  "tell-as-no-matter": {
+   "looks": "puts it under “no matter,” wrongly",
+   "suggests": "it changes the load, the harm or what we know",
+   "next": "could it make the part fail?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "strength-over-load",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cable breaks at 6,000 N. The largest load is 1,500 N.",
+      "a": "4",
+      "no": {
+       "0.25": "turns-it-round",
+       "4,500": "subtracts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A shelf fails at 900 N. It is loaded with 300 N at most.",
+      "a": "3",
+      "no": {
+       "0.33": "turns-it-round",
+       "600": "subtracts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A hook fails at 500 N. A bag of 400 N hangs on it.",
+      "a": "1.25",
+      "no": {
+       "0.8": "turns-it-round",
+       "100": "subtracts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A rope breaks at 2,000 N. It carries 2,500 N in the plan.",
+      "a": "0.8",
+      "no": {
+       "1.25": "turns-it-round",
+       "500": "subtracts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A beam fails at 24,000 N. The factor must be 3.",
+      "a": "8,000 N",
+      "no": {
+       "72,000 N": "turns-it-round",
+       "24,000 N": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A chain breaks at 10,000 N. The factor must be 5.",
+      "a": "2,000 N",
+      "no": {
+       "50,000 N": "turns-it-round",
+       "9,995 N": "subtracts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A bolt fails at 7,500 N. The factor must be 2.5.",
+      "a": "3,000 N",
+      "no": {
+       "18,750 N": "turns-it-round",
+       "7,500 N": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A swing must carry 1,200 N. The factor must be 6.",
+      "a": "7,200 N",
+      "no": {
+       "200 N": "turns-it-round",
+       "1,206 N": "subtracts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A floor carries 400 kg at most in use. The factor must be 2.",
+      "a": "800 kg",
+      "no": {
+       "200 kg": "turns-it-round",
+       "400 kg": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An aircraft part meets 80,000 N at most. The rules ask for 1.5.",
+      "a": "120,000 N",
+      "no": {
+       "53,333 N": "turns-it-round",
+       "80,000 N": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A scaffold in the US must hold its own weight and 4 times the largest load meant for it. That load is 3,000 N.",
+      "a": "12,000 N",
+      "no": {
+       "750 N": "turns-it-round",
+       "3,000 N": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A lift with a factor of 8 is loaded with twice what is written on its sign.",
+      "a": "4",
+      "no": {
+       "8": "a-high-number-cannot-fail",
+       "6": "subtracts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bracket has a factor of 3. Rust takes away a third of its strength.",
+      "a": "2",
+      "no": {
+       "3": "a-high-number-cannot-fail",
+       "1": "subtracts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A bridge had a factor of 2.4. New traffic makes the load 1.5 times as large.",
+      "a": "1.6",
+      "no": {
+       "0.9": "subtracts",
+       "3.6": "turns-it-round"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Parts of a crane have the factors 6, 5 and 3.",
+      "a": "3",
+      "no": {
+       "6": "forgets-the-weakest",
+       "4.7": "forgets-the-weakest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Parts of a crane have the factors 6, 5 and 3.",
+      "a": "3",
+      "no": {
+       "12": "forgets-the-weakest",
+       "6": "forgets-the-weakest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One rope has a factor of 2. A second equal rope takes half of the load.",
+      "a": "4",
+      "no": {
+       "2": "forgets-the-weakest",
+       "1": "turns-it-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three test pieces fail at 820 N, 900 N and 860 N.",
+      "a": "820 N, or a little less",
+      "no": {
+       "900 N, for one piece held it": "uses-up-the-reserve",
+       "2,580 N, the sum of all": "subtracts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A part has a factor of exactly 1.",
+      "a": "It holds, with nothing in reserve",
+      "no": {
+       "It is as safe as a part can be": "more-is-always-better",
+       "It will never fail in use": "a-high-number-cannot-fail"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An airplane is built with a factor of 8 in every part.",
+      "a": "It gets too heavy to fly well",
+      "no": {
+       "It becomes the safest of all": "more-is-always-better",
+       "It will never need an inspection": "a-high-number-cannot-fail"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Aircraft use about 1.5, far less than scaffolds.",
+      "a": "Loads are known, and it is inspected often",
+      "no": {
+       "Safety counts less in the air": "turns-it-round",
+       "The numbers mean different things": "subtracts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A sign says: 6 people at most. The factor is 5.",
+      "a": "6",
+      "no": {
+       "30, for the factor is 5": "uses-up-the-reserve",
+       "11, for 6 and 5 make 11": "subtracts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A glass shelf and a steel shelf have the same strength. Glass breaks without a sign.",
+      "a": "the glass one",
+      "no": {
+       "the steel one, for steel is heavy": "more-is-always-better",
+       "both the same, for they are as strong": "a-high-number-cannot-fail"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A new kind of plastic has been tested only twice.",
+      "a": "Take a larger factor, and test more",
+      "no": {
+       "Take a smaller one, since it is new": "turns-it-round",
+       "Trust the better one of the tests": "uses-up-the-reserve"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Factor 4, so nobody has to inspect it.”",
+      "a": "Rust and wear eat up the reserve",
+      "no": {
+       "Nothing, 4 is a very high number": "a-high-number-cannot-fail",
+       "It ought to be 40, then it is true": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A toy crane holds 60 coins before it breaks. It shall carry 12.",
+      "a": "5",
+      "no": {
+       "0.2": "turns-it-round",
+       "48": "subtracts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A string breaks at 45 N. The factor must be 9, for it hangs above people.",
+      "a": "5 N",
+      "no": {
+       "405 N": "turns-it-round",
+       "36 N": "subtracts"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The plan says 500 N. In truth people jump, which counts like 1,000 N. The factor in the plan is 3.",
+      "a": "1.5",
+      "no": {
+       "3": "a-high-number-cannot-fail",
+       "6": "turns-it-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A beam weighs 2,000 N itself and carries 6,000 N. It fails at 24,000 N in all.",
+      "a": "3",
+      "no": {
+       "4": "forgets-the-weakest",
+       "16,000": "subtracts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A bridge has stood for 30 years with a factor of 2.",
+      "a": "Only an inspection can tell",
+      "no": {
+       "Yes, a factor never changes": "a-high-number-cannot-fail",
+       "No, it grows with every year": "more-is-always-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "larger-or-smaller",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fos",
+    "groups": {
+     "u": "larger",
+     "d": "smaller is all right",
+     "n": "it does not matter"
+    },
+    "items": [
+     {
+      "t": "It hangs above a school yard.",
+      "g": "u",
+      "w": "r1",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "Nobody knows how many people will crowd onto it.",
+      "g": "u",
+      "w": "r2",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "The wood comes from many forests, and each piece is different.",
+      "g": "u",
+      "w": "r3",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "The material breaks without bending first.",
+      "g": "u",
+      "w": "r4",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It stands in salty air, and nobody can look inside.",
+      "g": "u",
+      "w": "r5",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "Only two pieces were ever tested.",
+      "g": "u",
+      "w": "r6",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "A single part holds everything, with no second one.",
+      "g": "u",
+      "w": "r7",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "People will surely climb on it, though they should not.",
+      "g": "u",
+      "w": "r8",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It must last 60 years with little care.",
+      "g": "u",
+      "w": "r9",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "A sudden jerk could load it, not only a slow pull.",
+      "g": "u",
+      "w": "r10",
+      "e": {
+       "d": "tell-as-down",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "Each piece is tested with the full load before it is sold.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "A sensor shows the load at every moment.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It is looked at closely before every flight.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "Each gram has to be carried into space, and all loads were measured.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "A second part takes over at once if the first one fails.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "A stop prevents any load above the limit.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It is used once, for ten minutes, on a test bench with nobody near.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "The steel comes with a tested strength for each batch.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "Thousands of the same kind have been measured for years.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It bends far, and everybody can see it long before it breaks.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "u": "tell-as-up",
+       "n": "tell-as-no-matter"
+      }
+     },
+     {
+      "t": "It is painted green instead of gray.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "Its drawing was made on a computer, with the same numbers.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The factory has a new name.",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The part has the number 17 in the list.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The team met on a Tuesday.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The price tag is printed on blue paper.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The owner likes round shapes, and the part stays as it is.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "It was planned in inches and then written in centimeters, both correct.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "The report has ten pages instead of eight.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     },
+     {
+      "t": "A photo of it hangs in the hall.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "u": "tell-as-up",
+       "d": "tell-as-down"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-bridge-reserve",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "strips of card, 4 cm by 20 cm, with 1 cm folded up along both long sides",
+      "n": "4",
+      "a": "the three numbers differ: that is why the smallest one counts"
+     },
+     {
+      "b": "sheets of paper, 20 cm long, folded in zigzag with folds 1 cm high",
+      "n": "5",
+      "a": "it holds until a fold gives way, often all at once"
+     },
+     {
+      "b": "flat strips of card, 6 cm by 20 cm",
+      "n": "1",
+      "a": "it sags early; the factor may be below 3, so change the shape, not only the width"
+     },
+     {
+      "b": "paper tubes, rolled from half a sheet and taped, 3 cm wide, two side by side",
+      "n": "4",
+      "a": "strong for its weight; the coins need a strip of card to lie on"
+     },
+     {
+      "b": "strips of card, 4 cm by 20 cm, bent into a flat arch between the books, which hold its feet",
+      "n": "3",
+      "a": "if the books slide, the plan was wrong, not the card"
+     }
+    ]
+   },
+   "materials": "thin card or paper, scissors with blunt tips, ruler, two equal low stacks of books, up to 30 equal coins, a table",
+   "setup": "build three equal bridges: {b} | lay one across a gap of 12 cm between the stacks, on the table | the job: it has to carry {n} coins",
+   "ask": "put coins on the middle, one at a time, until it touches the table or slips through; count | do the same with the other two | take the smallest of the three numbers: that is its strength | factor = strength ÷ {n} | is it at least 3? if not, change one thing and test again | compare: {a}",
+   "watch": [
+    {
+     "see": "the three results differ much",
+     "means": "building by hand is uneven",
+     "next": "take the smallest, and say how far apart they were"
+    },
+    {
+     "see": "you count the best one",
+     "means": "the next bridge may be a weak one",
+     "next": "which number would you trust with a real load?"
+    },
+    {
+     "see": "you divide the job by the strength",
+     "means": "then you get less than 1 for a good bridge",
+     "next": "strength on top"
+    }
+   ],
+   "safety": "paper and coins, a few centimeters above the table; no sticks, no heavy things, nobody leans or stands on anything; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "is-the-reserve-enough",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a swing for a park: chains fail at 9,000 N together, planned load 1,000 N",
+      "a": "9; needed, for people jump and more than one may sit on it; the official rules decide"
+     },
+     {
+      "p": "a rope for a drying line: breaks at 600 N, wet clothes 200 N",
+      "a": "3; enough, for nobody is hurt if it breaks"
+     },
+     {
+      "p": "a lamp of 50 N above a stage, on a hook for 100 N",
+      "a": "2 is little above people; a stronger hook and a second safety rope"
+     },
+     {
+      "p": "a kite rod that must be light: fails at 45 N, largest pull 30 N, tested ten times",
+      "a": "1.5 is all right: tested, and no harm if it breaks"
+     },
+     {
+      "p": "a stage of last year, factor 4, now with a band and three times the load",
+      "a": "4 ÷ 3 is about 1.3, which is too little. A builder has to work it out again"
+     },
+     {
+      "p": "“a very strong shelf” without any number",
+      "a": "strength and load are missing; “very strong” is no number"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read this plan: {p}",
+   "ask": "work out the factor of safety, or say what is missing | name two things that nobody knows exactly here | is the factor large enough? give your reason | compare: {a} | write one rule for the people who use it",
+   "watch": [
+    {
+     "see": "you look at the number only",
+     "means": "3 can be plenty or too little",
+     "next": "who gets hurt if it fails?"
+    },
+    {
+     "see": "you use up the reserve",
+     "means": "it is there for surprises",
+     "next": "keep to the planned load"
+    },
+    {
+     "see": "you want to try out a real swing, shelf or hook",
+     "means": "it could fall on somebody",
+     "next": "these are tested by trained people"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i1.why": "6,000 ÷ 1,500",
+  "num.i2": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i2.why": "900 ÷ 300",
+  "num.i3": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i3.why": "500 ÷ 400: little reserve",
+  "num.i4": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i4.why": "2,000 ÷ 2,500: below 1, so it would break",
+  "num.i5": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i5.why": "24,000 ÷ 3",
+  "num.i6": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i6.why": "10,000 ÷ 5",
+  "num.i7": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i7.why": "7,500 ÷ 2.5",
+  "num.i8": "How strong must its chains be, together? Tap one. Then tap the check mark.",
+  "num.i8.why": "1,200 × 6",
+  "num.i9": "At which load may it fail at the earliest? Tap one. Then tap the check mark.",
+  "num.i9.why": "400 × 2",
+  "num.i10": "Which load must it stand? Tap one. Then tap the check mark.",
+  "num.i10.why": "80,000 × 1.5",
+  "num.i11": "How much load must it hold beside its own weight? Tap one. Then tap the check mark.",
+  "num.i11.why": "3,000 × 4",
+  "num.i12": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i12.why": "8 ÷ 2; the sign has to be kept all the same",
+  "num.i13": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i13.why": "3 × 2/3",
+  "num.i14": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i14.why": "2.4 ÷ 1.5",
+  "num.i15": "What is the factor of the crane? Tap one. Then tap the check mark.",
+  "num.i15.why": "the weakest part fails first",
+  "num.i16": "The part with 6 is made twice as strong. What is the crane's factor now? Tap one. Then tap the check mark.",
+  "num.i16.why": "the weakest part is the same as before",
+  "num.i17": "What factor do they have together? Tap one. Then tap the check mark.",
+  "num.i17.why": "twice the strength for the same load",
+  "num.i18": "Which number is the careful one for the plan? Tap one. Then tap the check mark.",
+  "num.i18.why": "the next piece may be a weak one",
+  "num.i19": "What does that mean? Tap one. Then tap the check mark.",
+  "num.i19.why": "the smallest surprise breaks it",
+  "num.i20": "What happens? Tap one. Then tap the check mark.",
+  "num.i20.why": "in the air each kilogram has to be lifted",
+  "num.i21": "How can that be safe? Tap one. Then tap the check mark.",
+  "num.i21.why": "less unknown needs less reserve",
+  "num.i22": "How many may get in? Tap one. Then tap the check mark.",
+  "num.i22.why": "the reserve is for surprises, not for guests",
+  "num.i23": "Which one gets the larger factor? Tap one. Then tap the check mark.",
+  "num.i23.why": "steel bends first and warns",
+  "num.i24": "What does the engineer do? Tap one. Then tap the check mark.",
+  "num.i24.why": "few tests mean much unknown",
+  "num.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i25.why": "a reserve gets smaller with time",
+  "num.i26": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i26.why": "60 ÷ 12",
+  "num.i27": "What may hang on it? Tap one. Then tap the check mark.",
+  "num.i27.why": "45 ÷ 9",
+  "num.i28": "What is it in truth? Tap one. Then tap the check mark.",
+  "num.i28.why": "1,500 ÷ 1,000",
+  "num.i29": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i29.why": "its own weight is a load, too: 24,000 ÷ 8,000",
+  "num.i30": "Is it still 2? Tap one. Then tap the check mark.",
+  "num.i30.why": "rust and heavier trucks change it",
+  "fos": "Which way does this push the factor that an engineer chooses? Tap one. Then tap the check mark.",
+  "fos.u": "the harm is greater, or less is known",
+  "fos.d": "more is known, or weight counts and it is watched closely",
+  "fos.n": "neither the load nor the strength nor the harm changes",
+  "fos.r1": "people could be hurt",
+  "fos.r2": "the load is unknown",
+  "fos.r3": "the strength is uncertain",
+  "fos.r4": "no sign before it fails",
+  "fos.r5": "hidden rust",
+  "fos.r6": "little is known",
+  "fos.r7": "nothing takes over",
+  "fos.r8": "a load beyond the plan",
+  "fos.r9": "time for wear and rust",
+  "fos.r10": "a jerk can be a much larger load",
+  "fos.r11": "its strength is known",
+  "fos.r12": "the load is known",
+  "fos.r13": "faults are found early",
+  "fos.r14": "weight counts, and much is known",
+  "fos.r15": "less harm from one failure",
+  "fos.r16": "the load cannot get larger",
+  "fos.r17": "no harm to people",
+  "fos.r18": "the strength is known",
+  "fos.r19": "much is known",
+  "fos.r20": "a sign in time",
+  "fos.r21": "color carries nothing",
+  "fos.r22": "the same plan",
+  "fos.r23": "a name carries nothing",
+  "fos.r24": "only a label",
+  "fos.r25": "a day carries nothing",
+  "fos.r26": "it says nothing about load or strength",
+  "fos.r27": "nothing changes",
+  "fos.r28": "the same size",
+  "fos.r29": "paper adds no strength",
+  "fos.r30": "a picture changes nothing"
+ },
+ "jobs": {
+  "number": "strength-over-load",
+  "find the error": "is-the-reserve-enough",
+  "new place": "is-the-reserve-enough"
+ },
+ "left_out": {
+  "why reserves have failed": "engineering-failures-and-lessons",
+  "testing sticks until they break": "splinters fly; paper shows the same"
+ },
+ "sources": [
+  "https://www.law.cornell.edu/cfr/text/14/25.303",
+  "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.451",
+  "https://en.wikipedia.org/wiki/Factor_of_safety"
+ ]
+}

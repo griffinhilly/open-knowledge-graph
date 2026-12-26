@@ -1,0 +1,247 @@
+{
+ "title": "Reading food labels",
+ "intro": "You are learning to read what a food package tells and what it does not. The foods here are invented.",
+ "errors": {
+  "takes-the-amount-for-percent": {
+   "means": "You may have taken the amount as if it were the percent.",
+   "next": "Divide by the Daily Value first."
+  },
+  "takes-the-rest": {
+   "means": "You may have answered with what is left of the Daily Value.",
+   "next": "Which part is in the food?"
+  },
+  "compares-unlike-servings": {
+   "means": "You may have compared servings of different size.",
+   "next": "Work out both for 100 g."
+  },
+  "slips-by-half": {
+   "means": "You may have the right way but be off by half.",
+   "next": "Do the sum backward. Does it give the first number again?"
+  },
+  "trusts-the-small-serving": {
+   "means": "You may have taken the food with the smaller serving.",
+   "next": "It often holds more in 100 g, but not always. Work out both."
+  },
+  "guesses-equal": {
+   "means": "You may have taken them for equal without a sum.",
+   "next": "Divide each by its grams, then compare."
+  },
+  "claim-as-y": {
+   "means": "You may have thought the label shows it because it sounds likely.",
+   "next": "Which line tells you? Put your finger on it."
+  },
+  "claim-as-n": {
+   "means": "You may have thought the label speaks against it because it sounds wrong.",
+   "next": "Is there a line that says something else?"
+  },
+  "claim-as-q": {
+   "means": "You may have thought the label does not tell because the exact words are not there.",
+   "next": "Could you work it out from two lines?"
+  },
+  "all-as-y": {
+   "means": "You may have taken it for a sure ingredient because the word is on the package.",
+   "next": "Is it an ingredient, or only “may contain”?"
+  },
+  "all-as-m": {
+   "means": "You may have taken it for a warning about traces because another food is named.",
+   "next": "Is it named as an ingredient, or is nothing said at all?"
+  },
+  "all-as-s": {
+   "means": "You may have thought it is not named because the word does not catch the eye.",
+   "next": "Look inside the parentheses and after “Contains.”"
+  },
+  "all-as-r": {
+   "means": "You may have wanted to read more, since one can always look closer.",
+   "next": "Was the list or the “Contains” line read already?"
+  }
+ },
+ "tasks": {
+  "sums-behind-the-percent": {
+   "title": "Sums behind the percent",
+   "about": "This checks that you can work out percents, amounts and fair comparisons."
+  },
+  "what-can-this-label-say": {
+   "title": "What can this label say?",
+   "about": "This checks that you can test a statement against a label."
+  },
+  "answer-an-allergy-question": {
+   "title": "An allergy question",
+   "about": "This checks that you can read a package for somebody with an allergy."
+  },
+  "front-against-back": {
+   "title": "Front against back",
+   "materials": "paper and a pencil",
+   "setup": "The front of an invented package: {f}\nThe back: {b}",
+   "say": "Is the front true? Find the line on the back.\nWhat would a hurried reader believe that does not stand there?\nWork out one number for the whole package or for 100 g, if the back allows it. Compare: {k}.\nWrite a new front of at most ten words that is true, does not mislead and still makes people curious.\nWrite a question that this label cannot answer.\nCheck three marks: your front agrees with the back, it says for which amount a number holds and it calls no food good or bad.",
+   "watch": [
+    {
+     "see": "If you called the front a lie:",
+     "means": "It may be true word by word.",
+     "next": "Ask what it leaves out."
+    },
+    {
+     "see": "If your front is a full table:",
+     "means": "That is too much for a front.",
+     "next": "Keep one fact."
+    },
+    {
+     "see": "If your front says “healthy”:",
+     "means": "That is a judgment about somebody’s whole way of eating.",
+     "next": "Name an amount instead."
+    },
+    {
+     "see": "If the sum for 100 g does not work:",
+     "means": "You need the grams of one serving.",
+     "next": "Divide by them, then multiply by 100."
+    }
+   ],
+   "safety": "Use only invented packages. Nobody adds up what they or others eat, and nothing is weighed. Allergies: read each real package anew and ask a grown-up.",
+   "values": {
+    "true for 15 g; the package holds 900 mg; 100 g hold 600 mg": "True for 15 g; the package holds 900 mg; 100 g hold 600 mg",
+    "true; four ingredients weigh more than the blueberries": "True; four ingredients weigh more than the blueberries",
+    "true; the sugars come from the juices themselves": "True; the sugars come from the juices themselves",
+    "true against the old kind; 7% is neither low (5% or less) nor high (20% or more)": "True against the old kind; 7% is neither low (5% or less) nor high (20% or more)"
+   }
+  }
+ },
+ "lines": {
+  "sum.i1": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i1.why": "390 ÷ 1,300 × 100 = 30.",
+  "sum.i2": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i2.why": "1.8 ÷ 18 × 100 = 10.",
+  "sum.i3": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i3.why": "460 ÷ 2,300 × 100 = 20.",
+  "sum.i4": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i4.why": "4.2 ÷ 28 × 100 = 15.",
+  "sum.i5": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i5.why": "575 ÷ 2,300 × 100 = 25.",
+  "sum.i6": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i6.why": "1,410 ÷ 4,700 × 100 = 30.",
+  "sum.i7": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i7.why": "5 ÷ 20 × 100 = 25.",
+  "sum.i8": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i8.why": "690 ÷ 2,300 × 100 = 30.",
+  "sum.i9": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i9.why": "3.6 ÷ 18 × 100 = 20.",
+  "sum.i10": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i10.why": "470 ÷ 4,700 × 100 = 10.",
+  "sum.i11": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i11.why": "195 ÷ 1,300 × 100 = 15.",
+  "sum.i12": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i12.why": "25 ÷ 100 × 28 = 7.",
+  "sum.i13": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i13.why": "30 ÷ 100 × 50 = 15.",
+  "sum.i14": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i14.why": "5 ÷ 100 × 4,700 = 235.",
+  "sum.i15": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i15.why": "10 ÷ 100 × 2,300 = 230.",
+  "sum.i16": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i16.why": "10 ÷ 100 × 1,300 = 130.",
+  "sum.i17": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i17.why": "5 ÷ 100 × 20 = 1.",
+  "sum.i18": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i18.why": "5 ÷ 100 × 2,300 = 115.",
+  "sum.i19": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i19.why": "12 ÷ 100 × 50 = 6.",
+  "sum.i20": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i20.why": "20 ÷ 100 × 4,700 = 940.",
+  "sum.i21": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i21.why": "In 100 g: Quarry bread 400 mg, Night Ferry noodles 200 mg.",
+  "sum.i22": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i22.why": "In 100 g: Tin Roof tomatoes 600 mg, Cedar crackers 600 mg.",
+  "sum.i23": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i23.why": "In 100 g: Tin Roof tomatoes 600 mg, Harbor bean dip 200 mg.",
+  "sum.i24": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i24.why": "In 100 g: Tin Roof tomatoes 300 mg, Lamp Street yogurt 400 mg.",
+  "sum.i25": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i25.why": "In 100 g: Tin Roof tomatoes 700 mg, Harbor bean dip 500 mg.",
+  "sum.i26": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i26.why": "In 100 g: Old Tram oat drink 200 mg, Bell Tower cheese 200 mg.",
+  "sum.i27": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i27.why": "In 100 g: Lamp Street yogurt 500 mg, Harbor bean dip 300 mg.",
+  "sum.i28": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i28.why": "In 100 g: Lamp Street yogurt 300 mg, Old Tram oat drink 500 mg.",
+  "sum.i29": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i29.why": "In 100 g: Bell Tower cheese 300 mg, Harbor bean dip 300 mg.",
+  "sum.i30": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i30.why": "In 100 g: Tin Roof tomatoes 800 mg, Harbor bean dip 300 mg.",
+  "sum.i31": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i31.why": "In 100 g: Old Tram oat drink 300 mg, Lamp Street yogurt 600 mg.",
+  "sum.i32": "%DV = amount ÷ Daily Value × 100. All foods are invented. Tap one. Then tap the check mark.",
+  "sum.i32.why": "In 100 g: Bell Tower cheese 300 mg, Night Ferry noodles 300 mg.",
+  "claim": "Alder lentil soup (invented; some lines left out). Serving size 1 cup (240 g), 2 servings per container. Total fat 3 g 4%. Sodium 460 mg 20%. Carbohydrate 22 g 8%. Fiber 7 g 25%. Total sugars 4 g, includes 1 g added sugars 2%. Protein 9 g. Iron 2.7 mg 15%. Ingredients: water, lentils, carrots, tomato paste, onions, wheat flour, salt, thyme. Contains: wheat. Tap one. Then tap the check mark.",
+  "claim.y": "It stands there or can be worked out from it",
+  "claim.n": "A line speaks against it",
+  "claim.q": "No line speaks of it",
+  "claim.y1": "2 × 7 g.",
+  "claim.y2": "Lentils stand before carrots.",
+  "claim.y3": "Half of 460 mg.",
+  "claim.y4": "4 g in all, and 1 g of them added.",
+  "claim.y5": "2 × 240 g.",
+  "claim.y6": "25% is more than 20%.",
+  "claim.y7": "Wheat stands in the list and behind “Contains.”",
+  "claim.y8": "4% is less than 5%.",
+  "claim.y9": "It stands first.",
+  "claim.y10": "Thyme comes last in the list.",
+  "claim.y11": "2 × 15%.",
+  "claim.n1": "It says 2 servings per container.",
+  "claim.n2": "It includes 1 g of added sugars.",
+  "claim.n3": "Onions stand before salt.",
+  "claim.n4": "It has 20%; 40% are in the whole container.",
+  "claim.n5": "Wheat flour is on the list.",
+  "claim.n6": "That is one cup; two have 18 g.",
+  "claim.n7": "Water, lentils and carrots stand before it.",
+  "claim.n8": "It is one cup.",
+  "claim.n9": "25 is the percent; it is 7 g.",
+  "claim.n10": "Thyme is on the list.",
+  "claim.n11": "4% against 15%.",
+  "claim.q1": "A label has no line for taste.",
+  "claim.q2": "It does not say where they come from.",
+  "claim.q3": "That nothing is said about it is no promise.",
+  "claim.q4": "There is no price on it.",
+  "claim.q5": "The list gives the order, not the grams.",
+  "claim.q6": "A label measures food; it does not know you.",
+  "claim.q7": "The list tells what is in it, not how it was cooked.",
+  "claim.q8": "Nobody was asked, as far as the label shows.",
+  "claim.q9": "Nothing is said about its history.",
+  "claim.q10": "Cooking time is not on the label.",
+  "claim.q11": "These lines speak of the food only.",
+  "all": "A guest has an allergy. What does this package tell? (A grown-up and the guest decide in the end. In the United States nine allergens must be named.) Tap one. Then tap the check mark.",
+  "all.y": "The allergen is in the food",
+  "all.m": "A warning about traces",
+  "all.s": "You read it all and did not find it",
+  "all.r": "Only a part of the package was read",
+  "all.y1": "Whey is made from milk, and the parentheses say so.",
+  "all.y2": "“Contains” names what is in it.",
+  "all.y3": "Peanut flour is peanut.",
+  "all.y4": "Tahini is ground sesame.",
+  "all.y5": "Semolina is made from wheat.",
+  "all.y6": "The parentheses name the source.",
+  "all.y7": "Anchovies are fish.",
+  "all.y8": "Almonds belong to the tree nuts.",
+  "all.m1": "Traces are possible.",
+  "all.m2": "Some may have been left in the machine.",
+  "all.m3": "Only wheat is sure; nuts are possible.",
+  "all.m4": "A note about traces.",
+  "all.m5": "Possible, so for this guest it matters.",
+  "all.m6": "Grains can mix in the mill.",
+  "all.m7": "Milk is in it; soy may have got in.",
+  "all.m8": "Shrimp is a shellfish.",
+  "all.s1": "Warnings about traces are voluntary; the maker can be asked.",
+  "all.s2": "Nothing is named; whoever wants to be sure asks the maker.",
+  "all.s3": "No word about the factory is not a promise.",
+  "all.s4": "No fish is named, and there is no note about traces.",
+  "all.s5": "Sesame would have to be named as an ingredient.",
+  "all.s6": "One ingredient, and no word on traces.",
+  "all.s7": "All was read, and nothing was found.",
+  "all.s8": "Not named; the maker knows more.",
+  "all.r1": "The front is advertising; read the back.",
+  "all.r2": "A picture is no list.",
+  "all.r3": "The rest may hold it.",
+  "all.r4": "Recipes change; read each package.",
+  "all.r5": "The friend is not the label.",
+  "all.r6": "Lift it, or leave the food.",
+  "all.r7": "Another size can come from another factory.",
+  "all.r8": "Without a list you know nothing."
+ }
+}

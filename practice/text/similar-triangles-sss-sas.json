@@ -1,0 +1,171 @@
+{
+ "title": "Similar triangles from the sides",
+ "intro": "You are learning to tell from side lengths whether two triangles have the same shape.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or stretched drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "The sides that match are paired by size.",
+   "next": "Write both lists from shortest to longest."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find the part you can work out first."
+  },
+  "scales-the-angles": {
+   "means": "Sides grow or shrink, but the shape and its angles stay.",
+   "next": "Add up the three angles of any triangle."
+  },
+  "splits-off-the-special-case": {
+   "means": "Congruent triangles have the same shape, so they are similar too.",
+   "next": "Name the number that multiplies the sides."
+  },
+  "takes-equal-for-needed": {
+   "means": "Similar triangles need equal ratios, not equal sides.",
+   "next": "Find the number that multiplies each side."
+  },
+  "takes-similar-for-congruent": {
+   "means": "The same shape can come in many sizes.",
+   "next": "Ask whether any length is known."
+  },
+  "uses-another-rule": {
+   "means": "This rule belongs to another case.",
+   "next": "Say what must be given before you use the rule."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  },
+  "uses-the-triangle-test-for-four": {
+   "means": "Only in a triangle do the sides fix the angles.",
+   "next": "Think of a frame of four sticks that you push."
+  }
+ },
+ "tasks": {
+  "same-ratio": {
+   "title": "Same ratio",
+   "about": "This checks that you can simplify and compare ratios."
+  },
+  "the-scale-factor": {
+   "title": "The scale factor",
+   "about": "This checks that you can find the scale factor from a drawing."
+  },
+  "same-shape-from-the-sides": {
+   "title": "Same shape from the sides",
+   "about": "This checks that you can use SSS and SAS for similar triangles and find slips."
+  },
+  "model-from-three-sides": {
+   "title": "Draw it larger",
+   "materials": "three sheets of paper, a ruler, a compass or a cardboard strip with holes, a protractor, a pencil, round-tip scissors",
+   "setup": "Draw three triangles. Sides: {a}; then {b}; then {p}. Draw the longest side first, then arcs around its ends.",
+   "say": "1. Before measuring: which larger one has the small one’s shape?\n2. Divide matching sides. Which triangle has three equal ratios? (check: {k})\n3. Cut out the small one. Lay its corners into the other corners.\n4. Each side of the third is longer by the same amount. What happened to its angles?\n5. Why does adding change the shape, while multiplying does not?\n6. With only two ratios, which angle would you need?",
+   "watch": [
+    {
+     "see": "If the arcs do not cross:",
+     "means": "One compass opening is wrong.",
+     "next": "Measure the compass against the ruler again."
+    },
+    {
+     "see": "If you called the third triangle similar:",
+     "means": "Its angles are only a little different.",
+     "next": "Divide its shortest and longest sides by those of the small one."
+    },
+    {
+     "see": "When the corners fit at all three places:",
+     "means": "Equal ratios gave equal angles.",
+     "next": "Lay the small one along two sides and compare the third sides."
+    },
+    {
+     "see": "If you named just any angle for the last question:",
+     "means": "It must be the one between the two sides.",
+     "next": "Find where those two sides meet."
+    }
+   ],
+   "safety": "A compass has a point: work on a pad and close it when you finish. Cut with the scissors at a table."
+  }
+ },
+ "lines": {
+  "ssim.i1": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i1.why": "6/4 = 9/6 = 12/8 = 3/2. Three equal ratios are enough.",
+  "ssim.i2": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i2.why": "5/3, 6/4 and 7/5 are three different numbers.",
+  "ssim.i3": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i3.why": "Pair by size: 5 with 10, 7 with 14, 10 with 20.",
+  "ssim.i4": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i4.why": "6/4 = 9/6 = 1.5, but 13/8 = 1.625.",
+  "ssim.i5": "Are they similar? Tap one. Then tap the check mark.",
+  "ssim.i5.why": "Equal sides already give angles of 60°.",
+  "ssim.i6": "How long is x? Tap one. Then tap the check mark.",
+  "ssim.i6.why": "6/2 = 3 and 9/3 = 3, so 4 · 3 = 12.",
+  "ssim.i7": "Are PQR and XYZ similar? Tap one. Then tap the check mark.",
+  "ssim.i7.why": "6/4 = 9/6 = 3/2, and the 50° lie between the sides.",
+  "ssim.i8": "Does SAS show that they are similar? Tap one. Then tap the check mark.",
+  "ssim.i8.why": "XY and XZ meet at X, so the angle at X is needed.",
+  "ssim.i9": "Are PQR and XYZ similar? Tap one. Then tap the check mark.",
+  "ssim.i9.why": "2 and 1.8 differ, so the shape differs.",
+  "ssim.i10": "What are the triangles? Tap one. Then tap the check mark.",
+  "ssim.i10.why": "Ratio 1 means equal sides. Congruent triangles have the same shape too.",
+  "ssim.i11": "By what number is each side of the first multiplied? Tap one. Then tap the check mark.",
+  "ssim.i11.why": "9/6 = 12/8 = 15/10 = 1.5.",
+  "ssim.i12": "Does it keep its shape? Tap one. Then tap the check mark.",
+  "ssim.i12.why": "From 3, 4, 5 you get 6, 7, 8, a new shape. From 5, 5, 5 you get 8, 8, 8, the old one.",
+  "ssim.i13": "What happens to its angles? Tap one. Then tap the check mark.",
+  "ssim.i13.why": "The three ratios are equal, so the triangles are similar.",
+  "ssim.i14": "Why are ADE and ABC similar? Tap one. Then tap the check mark.",
+  "ssim.i14.why": "AD/AB = AE/AC = 1/2, and both share the angle at A.",
+  "ssim.i15": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "ssim.i15.why": "ADE and ABC are similar by SAS. So the angles at D and B are equal.",
+  "ssim.i16": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "ssim.i16.why": "With a parallel line both ratios would be equal.",
+  "ssim.i17": "Why are MAB and MCD similar? Tap one. Then tap the check mark.",
+  "ssim.i17.why": "The angles at M lie opposite at a crossing, and between the sides.",
+  "ssim.i18": "How long is CD? Tap one. Then tap the check mark.",
+  "ssim.i18.why": "MAB and MCD are similar with the number 2, so 5 · 2 = 10.",
+  "ssim.i19": "Are they similar? Tap one. Then tap the check mark.",
+  "ssim.i19.why": "9/6 = 12/8, and the right angle lies between the legs.",
+  "ssim.i20": "Are they similar for sure? Tap one. Then tap the check mark.",
+  "ssim.i20.why": "A square and a pushed frame have equal sides but different angles. The test is for triangles.",
+  "ssim.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i21.why": "Line 3 divides the other way around. 14/7 = 2 fits.",
+  "ssim.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i22.why": "Line 2 is true, but the same shape needs equal ratios: 5/3 is not 8/6.",
+  "ssim.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i23.why": "The shortest side belongs to the shortest: 8/4 = 10/5 = 12/6 = 2.",
+  "ssim.i24": "How long is its third side? Tap one. Then tap the check mark.",
+  "ssim.i24.why": "5 m = 500 cm, and 500/20 = 25. 25 · 30 = 750 cm.",
+  "ssim.i25": "How long is its longest side? Tap one. Then tap the check mark.",
+  "ssim.i25.why": "5 + 6 + 7 = 18, and 54/18 = 3. So 7 · 3 = 21.",
+  "ssim.i26": "What must the third pair have for SSS? Tap one. Then tap the check mark.",
+  "ssim.i26.why": "All three must be the same number.",
+  "ssim.i27": "Is that enough? Tap one. Then tap the check mark.",
+  "ssim.i27.why": "The two sides can open wider in the other triangle.",
+  "ssim.i28": "Is the new triangle similar for sure? Tap one. Then tap the check mark.",
+  "ssim.i28.why": "An upright side would stay, a flat one would grow.",
+  "ssim.i29": "Which number turns the first into the second? Tap one. Then tap the check mark.",
+  "ssim.i29.why": "1.5 · 2 = 3, 2 · 2 = 4, 2.5 · 2 = 5.",
+  "ssim.i30": "Which ratio have they, first to second? Tap one. Then tap the check mark.",
+  "ssim.i30.why": "10/4 = 15/6 = 20/8 = 5/2.",
+  "ssim.i31": "What could complete the proof? Tap one. Then tap the check mark.",
+  "ssim.i31.why": "SAS needs the angle between the sides. SSS needs all three ratios.",
+  "ssim.i32": "Which is true? Tap one. Then tap the check mark.",
+  "ssim.i32.why": "Every side has the same ratio. The angles are equal."
+ }
+}

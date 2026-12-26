@@ -1,0 +1,852 @@
+{
+ "topic": "parallelogram-properties",
+ "learner": "self",
+ "understand": {
+  "def": "a parallelogram is a four-sided figure with both pairs of opposite sides parallel",
+  "props": "opposite sides are equal, opposite angles are equal, neighboring angles make 180°, the diagonals cut each other in half",
+  "proof": "a diagonal makes two congruent triangles by ASA; the rest follows",
+  "tests": "tests that show a parallelogram: both pairs of opposite sides equal; both pairs of opposite angles equal; diagonals that halve each other; one pair both parallel and equal",
+  "special": "equal diagonals or right angles between them are not general: they belong to rectangles and rhombuses"
+ },
+ "can": {
+  "angle": {
+   "claim": "produce",
+   "does": "finds the other angles"
+  },
+  "test": {
+   "claim": "recognize",
+   "does": "decides whether a figure must be a parallelogram"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses sides, angles and diagonals with x, orders proofs, finds slips"
+  },
+  "cross": {
+   "claim": "explain",
+   "does": "lays two strips crossed at their middles and explains"
+  }
+ },
+ "errors": {
+  "rules-out-too-much": {
+   "looks": "rules out a figure that is possible",
+   "suggests": "one drawing that fits is enough to show that it can be",
+   "next": "can you draw one that fits?"
+  },
+  "takes-one-pair-for-both": {
+   "looks": "takes one pair where both are needed, or mixes the two pairs",
+   "suggests": "some rules need both pairs, or one pair with both facts",
+   "next": "can you draw another figure that fits?"
+  },
+  "multiplies-instead-of-adding": {
+   "looks": "multiplies the sides",
+   "suggests": "the way around is a sum",
+   "next": "what do you walk along?"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-opposite-and-next": {
+   "looks": "mixes up opposite and neighboring parts",
+   "suggests": "opposite sides do not touch, neighbors share a corner",
+   "next": "which corners do the two parts share?"
+  },
+  "takes-a-special-parallelogram-for-all": {
+   "looks": "gives every parallelogram a rule of the rectangle or the rhombus",
+   "suggests": "a slanted parallelogram has diagonals of different length",
+   "next": "try it with a very slanted one"
+  },
+  "uses-what-is-to-be-shown": {
+   "looks": "uses the right angle that is still to be shown",
+   "suggests": "a proof may use only what is known",
+   "next": "what do you know about both triangles already?"
+  },
+  "takes-same-shape-for-same-size": {
+   "looks": "takes equal shape for equal size",
+   "suggests": "equal angles leave the size open",
+   "next": "is any length known?"
+  },
+  "mixes-up-converse-and-inverse": {
+   "looks": "says no to both parts of the sentence",
+   "suggests": "the converse only lets the two parts change places",
+   "next": "which part stands after “if” now?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "mixes-up-rectangle-and-rhombus": {
+   "looks": "mixes up rectangle and rhombus",
+   "suggests": "a rectangle has four equal angles, a rhombus four equal sides",
+   "next": "are the sides or the angles special here?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "opposite-or-next",
+   "can": "angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "parallelogram"
+    ]
+   }
+  },
+  {
+   "id": "must-it-be-one",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "must": "it must be one",
+     "may": "it may be one or not",
+     "cannot": "it cannot be one"
+    },
+    "ask": "mst",
+    "items": [
+     {
+      "g": "must",
+      "t": "AB ∥ CD and BC ∥ DA",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "AB = CD and BC = DA",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "AB ∥ CD and AB = CD",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "must",
+      "t": "The diagonals cut each other in half.",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "angle A = angle C and angle B = angle D",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "All four sides are equal.",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "must",
+      "t": "All four angles are 90°.",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "A and B make 180° together, and so do B and C.",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "must",
+      "t": "Half a turn around one point brings the figure onto itself.",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "must",
+      "t": "A = 70°, B = 110°, C = 70°",
+      "e": {
+       "may": "misses-a-rule-that-fits",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "may",
+      "t": "AB ∥ CD",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "may",
+      "t": "AB = CD",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "may",
+      "t": "The diagonals are equal.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "may",
+      "t": "The diagonals make right angles.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "may",
+      "t": "BC ∥ DA and AB = CD",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "may",
+      "t": "angle A = angle C",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "may",
+      "t": "One diagonal cuts the other in half.",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "may",
+      "t": "A and B make 180° together.",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "may",
+      "t": "AB = BC and CD = DA",
+      "e": {
+       "must": "takes-one-pair-for-both",
+       "cannot": "rules-out-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "may",
+      "t": "At least two of its angles are 90°.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "cannot": "rules-out-too-much"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "The sides are 3, 4, 5 and 6.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "AB is longer than CD.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "A = 60° and B = 100°",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "cannot",
+      "t": "A = 80°, B = 80°, C = 100°, D = 100°",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "cannot",
+      "t": "It has exactly one right angle.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "cannot",
+      "t": "Exactly one pair of sides is parallel.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "One angle inside is more than 180°.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "Three sides are 5 and one is 7.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "Its angles are 70°, 110°, 80° and 100°.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "g": "cannot",
+      "t": "The diagonals cross, and one of them is cut into 3 and 5.",
+      "e": {
+       "must": "claims-more-than-is-given",
+       "may": "misses-a-rule-that-fits"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opposite-parts-and-diagonals",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pgr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "ABCD is a parallelogram. AB = 9 and BC = 5.",
+      "a": "28",
+      "no": {
+       "14": "counts-one-part-only",
+       "45": "multiplies-instead-of-adding"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "ABCD is a parallelogram. AB = 3x − 4 and CD = x + 10.",
+      "a": "7",
+      "no": {
+       "14": "stops-one-step-early",
+       "43.5": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "ABCD is a parallelogram. AB = 3x − 4 and CD = x + 10.",
+      "a": "17",
+      "no": {
+       "7": "stops-at-x",
+       "14": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "ABCD is a parallelogram. A = 2x and B = x + 30°.",
+      "a": "100°",
+      "no": {
+       "60°": "mixes-up-equal-and-180",
+       "50°": "stops-at-x"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "ABCD is a parallelogram. A = 4x and C = x + 90°.",
+      "a": "120°",
+      "no": {
+       "30°": "stops-at-x",
+       "72°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The diagonals of the parallelogram ABCD cross at M. AC = 18.",
+      "a": "9",
+      "no": {
+       "18": "forgets-to-halve",
+       "36": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The diagonals of the parallelogram ABCD cross at M. AM = 2y + 1 and MC = 15.",
+      "a": "7",
+      "no": {
+       "8": "may-be-guessing",
+       "14.5": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The diagonals of a parallelogram are 10 and 16. They cross at M.",
+      "a": "5, 8, 5, 8",
+      "no": {
+       "5, 5, 8, 8, in this order around": "mixes-up-opposite-and-next",
+       "6.5, 6.5, 6.5, 6.5": "takes-a-special-parallelogram-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two corners of a parallelogram are A(1, 1) and C(7, 5), opposite each other.",
+      "a": "at (4, 3)",
+      "no": {
+       "at (6, 4)": "subtracts-the-sides",
+       "at (8, 6)": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A(0, 0), B(5, 1), C(7, 4). ABCD is a parallelogram.",
+      "a": "(2, 3)",
+      "no": {
+       "(12, 5)": "adds-the-sides",
+       "(−2, −3)": "mixes-up-opposite-and-next"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "ABCD is a parallelogram with the diagonal AC.",
+      "a": "DCA, alternate interior angles",
+      "no": {
+       "DAC, the diagonal halves the angle": "takes-a-special-parallelogram-for-all",
+       "BCA, both touch the diagonal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the triangles ABC and CDA two pairs of angles are equal, and AC is shared.",
+      "a": "ASA",
+      "no": {
+       "SSS": "uses-what-is-to-be-shown",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "ABC and CDA are congruent.",
+      "a": "AB = CD and BC = DA",
+      "no": {
+       "AB = BC and CD = DA": "mixes-up-opposite-and-next",
+       "all four sides are equal": "takes-a-special-parallelogram-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "To show that the diagonals halve each other: AB = CD is known, and AB ∥ CD.",
+      "a": "ABM and CDM",
+      "no": {
+       "ABM and BCM": "mixes-up-opposite-and-next",
+       "ABC and ABM": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“In a parallelogram the diagonals halve each other.”",
+      "a": "Diagonals that halve each other make a parallelogram.",
+      "no": {
+       "Other figures have no diagonals that halve each other.": "mixes-up-converse-and-inverse",
+       "The diagonals of a parallelogram are equal and halve each other.": "takes-a-special-parallelogram-for-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A folding table has two legs that cross. They are joined at the middle of both.",
+      "a": "The four ends make a parallelogram.",
+      "no": {
+       "The two legs are perpendicular.": "claims-more-than-is-given",
+       "The legs are made of one piece.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The diagonals of a parallelogram are equal.",
+      "a": "a rectangle",
+      "no": {
+       "a rhombus": "mixes-up-rectangle-and-rhombus",
+       "a kite": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The diagonals of a parallelogram make right angles.",
+      "a": "a rhombus",
+      "no": {
+       "a rectangle": "mixes-up-rectangle-and-rhombus",
+       "a trapezoid": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One angle of a parallelogram is 90°.",
+      "a": "All four are 90°.",
+      "no": {
+       "Only the opposite one is 90°.": "leaves-one-out",
+       "All four sides are equal.": "mixes-up-rectangle-and-rhombus"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two neighboring sides of a parallelogram are equal.",
+      "a": "All four sides are equal.",
+      "no": {
+       "All four angles are equal.": "mixes-up-rectangle-and-rhombus",
+       "Nothing about the other two.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A parallelogram has sides 6 and 10. One angle is not known.",
+      "a": "the way around, 32",
+      "no": {
+       "the area, 60": "takes-the-slanted-side-for-the-height",
+       "the diagonals, both 16": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You push a frame of four bars, joined at the corners, so that it leans more.",
+      "a": "the sides",
+      "no": {
+       "the angles": "may-be-guessing",
+       "the diagonals": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "AB ∥ CD and AB = CD. The diagonal AC is drawn.",
+      "a": "SAS",
+      "no": {
+       "SSS": "uses-what-is-to-be-shown",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One pair of sides is parallel, the other pair is equal.",
+      "a": "no, it can be an isosceles trapezoid",
+      "no": {
+       "yes, one pair of each is enough": "takes-one-pair-for-both",
+       "yes, that is one of the tests": "takes-one-pair-for-both"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: A = 65°\nLine 2: C = 65°\nLine 3: B = 65°\nLine 4: D = 360 − 195 = 165°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: AB = 5x, BC = 2x, around 56\nLine 2: 5x + 2x = 56\nLine 3: x = 8",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: ABCD is a parallelogram\nLine 2: so AC = BD\nLine 3: AC = 12, so BD = 12",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-a-special-parallelogram-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: AC and BD cross at M\nLine 2: AM = MC = 6\nLine 3: BM = 4, MD = 5\nLine 4: so ABCD is a parallelogram",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You measured 15 parallelograms. Opposite sides were equal each time.",
+      "a": "reasons that fit every parallelogram",
+      "no": {
+       "at least 100 more parallelograms": "takes-examples-for-a-proof",
+       "a ruler that measures more exactly": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A figure has sides 4, 7, 4 and 7, in this order around, and none of them cross.",
+      "a": "yes, opposite sides are equal",
+      "no": {
+       "only if it has a right angle": "claims-more-than-is-given",
+       "no, neighboring sides differ": "mixes-up-opposite-and-next"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-strips-one-middle",
+   "can": "cross",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "18",
+      "q": "12",
+      "u": "9",
+      "v": "6",
+      "w": "16",
+      "x": "8"
+     },
+     {
+      "p": "16",
+      "q": "10",
+      "u": "8",
+      "v": "5",
+      "w": "14",
+      "x": "7"
+     },
+     {
+      "p": "14",
+      "q": "12",
+      "u": "7",
+      "v": "6",
+      "w": "10",
+      "x": "5"
+     },
+     {
+      "p": "20",
+      "q": "14",
+      "u": "10",
+      "v": "7",
+      "w": "16",
+      "x": "8"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, four paper strips, a ruler, a sheet corner, a pencil, round-tip scissors",
+   "setup": "cut a strip of {p} cm, one of {q} cm and two of {w} cm; mark the middle of each",
+   "ask": "lay the strips of {p} and {q} cm across each other, middle on middle ({u} cm and {v} cm to each side); mark the four ends and join them in turn: which figure is it? test its sides | turn one strip a little and draw again: which facts stay, which change? | when are all four sides equal? find that place with a sheet corner | now take the two strips of {w} cm and cross them in their middles ({x} cm to each side); what is special now? | lay the first two strips so that they do not cross in their middles: is it still a parallelogram? | explain with two triangles why opposite sides are equal",
+   "watch": [
+    {
+     "see": "the figure is a little off:",
+     "means": "the middles did not lie on each other when the ends were marked",
+     "next": "hold the strips with one finger at the middle"
+    },
+    {
+     "see": "only one drawing was looked at:",
+     "means": "one position is one example",
+     "next": "what stays the same when you turn a strip?"
+    },
+    {
+     "see": "“the sides are equal” is said for every position:",
+     "means": "opposite sides, yes; all four only when the strips make a right angle",
+     "next": "measure two sides that touch"
+    },
+    {
+     "see": "the triangles are named:",
+     "means": "two equal pieces, and vertical angles between them: SAS",
+     "next": "which angles are then equal, and which sides are parallel?"
+    }
+   ],
+   "safety": "round-tip scissors at a table"
+  }
+ ],
+ "left_out": {
+  "the area": "area pages",
+  "sorting all four-sided figures": "classifying-quadrilaterals"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Parallelogram"
+ ],
+ "lines": {
+  "mst": "ABCD is a four-sided figure whose sides do not cross. Going around, its corners are A, B, C, D. Must it be a parallelogram? Tap one. Then tap the check mark.",
+  "mst.must": "The facts are one of the tests, or they lead to one.",
+  "mst.may": "You can draw a parallelogram and another figure that both fit.",
+  "mst.cannot": "The facts go against a property of every parallelogram.",
+  "mst.w3": "One pair that is both parallel and equal is enough.",
+  "mst.w6": "Then both pairs of opposite sides are equal.",
+  "mst.w8": "Then BC ∥ DA and AB ∥ CD.",
+  "mst.w11": "A trapezoid fits too.",
+  "mst.w13": "A rectangle fits, and an isosceles trapezoid too.",
+  "mst.w14": "A rhombus fits, and a kite too.",
+  "mst.w15": "An isosceles trapezoid fits too.",
+  "mst.w18": "This gives only one parallel pair.",
+  "mst.w19": "A kite fits too.",
+  "mst.w23": "Neighbors must make 180°.",
+  "mst.w24": "A and C are opposite and differ.",
+  "mst.w25": "One right angle would make all four right.",
+  "pgr.i1": "How far is it around? Tap one. Then tap the check mark.",
+  "pgr.i1.why": "CD = 9 and DA = 5.",
+  "pgr.i2": "What is x? Tap one. Then tap the check mark.",
+  "pgr.i2.why": "Opposite sides are equal: 2x = 14.",
+  "pgr.i3": "How long is AB? Tap one. Then tap the check mark.",
+  "pgr.i3.why": "x = 7, and 21 − 4 = 17.",
+  "pgr.i4": "How large is A? Tap one. Then tap the check mark.",
+  "pgr.i4.why": "Neighbors make 180°: 3x = 150, x = 50.",
+  "pgr.i5": "How large is A? Tap one. Then tap the check mark.",
+  "pgr.i5.why": "Opposite angles are equal: 3x = 90, x = 30.",
+  "pgr.i6": "How long is AM? Tap one. Then tap the check mark.",
+  "pgr.i6.why": "M halves both diagonals.",
+  "pgr.i7": "What is y? Tap one. Then tap the check mark.",
+  "pgr.i7.why": "AM = MC: 2y = 14.",
+  "pgr.i8": "How far is M from the four corners? Tap one. Then tap the check mark.",
+  "pgr.i8.why": "Opposite corners are equally far from M.",
+  "pgr.i9": "Where do its diagonals cross? Tap one. Then tap the check mark.",
+  "pgr.i9.why": "In the middle of AC: (1 + 7) ÷ 2 and (1 + 5) ÷ 2.",
+  "pgr.i10": "Where is D? Tap one. Then tap the check mark.",
+  "pgr.i10.why": "From B to C it is 2 right and 3 up. The same step leads from A to D.",
+  "pgr.i11": "Which angle equals BAC, and why? Tap one. Then tap the check mark.",
+  "pgr.i11.why": "AC crosses the parallel sides AB and DC.",
+  "pgr.i12": "Which test is it? Tap one. Then tap the check mark.",
+  "pgr.i12.why": "AC lies between the two angles. Equal sides are what we want to show.",
+  "pgr.i13": "What follows for the sides? Tap one. Then tap the check mark.",
+  "pgr.i13.why": "Matching sides of congruent triangles.",
+  "pgr.i14": "Which two triangles do you compare? Tap one. Then tap the check mark.",
+  "pgr.i14.why": "ASA: equal alternate interior angles at both ends of AB and CD. So AM = CM and BM = DM.",
+  "pgr.i15": "What is the converse? Tap one. Then tap the check mark.",
+  "pgr.i15.why": "The parts change places. This converse is true and has its own proof.",
+  "pgr.i16": "Why is the top parallel to the floor? Tap one. Then tap the check mark.",
+  "pgr.i16.why": "Diagonals that halve each other are a test.",
+  "pgr.i17": "Which special parallelogram is it? Tap one. Then tap the check mark.",
+  "pgr.i17.why": "The triangles ABC and BAD are congruent by SSS. So A = B, and both are 90°.",
+  "pgr.i18": "Which special parallelogram is it? Tap one. Then tap the check mark.",
+  "pgr.i18.why": "M halves both diagonals. By SAS all four sides are equal.",
+  "pgr.i19": "What do you know? Tap one. Then tap the check mark.",
+  "pgr.i19.why": "The next one is 180 − 90, the opposite one is equal.",
+  "pgr.i20": "What do you know? Tap one. Then tap the check mark.",
+  "pgr.i20.why": "Opposite sides are equal too. It is a rhombus.",
+  "pgr.i21": "What is sure? Tap one. Then tap the check mark.",
+  "pgr.i21.why": "The area is 60 only with right angles. The figure can lean.",
+  "pgr.i22": "What stays the same? Tap one. Then tap the check mark.",
+  "pgr.i22.why": "It stays a parallelogram, but angles, diagonals and area change.",
+  "pgr.i23": "Which test shows that ABC and CDA are congruent? Tap one. Then tap the check mark.",
+  "pgr.i23.why": "AB = CD, equal alternate interior angles, AC shared. Then the other sides are parallel too.",
+  "pgr.i24": "Is that enough for a parallelogram? Tap one. Then tap the check mark.",
+  "pgr.i24.why": "The same pair must be parallel and equal.",
+  "pgr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i25.why": "B is next to A: 180 − 65 = 115°, and D too.",
+  "pgr.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i26.why": "Each side is there twice: 14x = 56, x = 4.",
+  "pgr.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i27.why": "Only rectangles have equal diagonals.",
+  "pgr.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pgr.i28.why": "Both diagonals must be halved, and 4 is not 5.",
+  "pgr.i29": "What do you still need for a proof? Tap one. Then tap the check mark.",
+  "pgr.i29.why": "The diagonal and ASA give such reasons.",
+  "pgr.i30": "Is it a parallelogram? Tap one. Then tap the check mark.",
+  "pgr.i30.why": "Both pairs of opposite sides are equal. That is a test."
+ }
+}

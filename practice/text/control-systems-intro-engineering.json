@@ -1,0 +1,232 @@
+{
+ "title": "Control loops",
+ "intro": "You are learning how a machine holds warmth, speed or a level where we want it. You work out what goes wrong too.",
+ "errors": {
+  "sign-the-wrong-way": {
+   "means": "You may have taken actual value minus set point.",
+   "next": "Error = set point − actual value. Ask if too cold needs more heat or less."
+  },
+  "mixes-up-the-parts": {
+   "means": "You may be swapping the sensor, the controller and the actuator.",
+   "next": "Say measure, decide, act. Ask which part moves something."
+  },
+  "all-or-nothing": {
+   "means": "You may be giving full power whatever the size of the error.",
+   "next": "A proportional controller gives gain × error. Ask how large the error is."
+  },
+  "error-goes-to-zero": {
+   "means": "You may think that proportional control ends exactly on the target.",
+   "next": "With no error there is no push. Ask what holds the heat then."
+  },
+  "more-gain-is-better": {
+   "means": "You may be turning the gain up to fix everything.",
+   "next": "Ask what happens near the target: it can overshoot and swing."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Take the error first, then times the gain, then check the limit of 100 percent."
+  },
+  "tell-as-set-point": {
+   "means": "A number or a rule can sound like a wish.",
+   "next": "Ask if it is a wish, a reading, a decision or an action."
+  },
+  "tell-as-sensor": {
+   "means": "Something that stands near the thing can look like a sensor.",
+   "next": "Ask if it finds out how things are."
+  },
+  "tell-as-controller": {
+   "means": "A part that reacts can seem to be deciding.",
+   "next": "Ask if it compares a wish with a reading."
+  },
+  "tell-as-actuator": {
+   "means": "A part that moves can seem to act on the thing.",
+   "next": "Ask if it moves, heats, cools or lets something through."
+  }
+ },
+ "tasks": {
+  "gain-times-error": {
+   "title": "Gain times error",
+   "about": "This checks that you can find the error and the output, and say what a loop will do."
+  },
+  "parts-of-the-loop": {
+   "title": "Parts of the loop",
+   "about": "This checks that you can tell set point, sensor, controller and actuator apart."
+  },
+  "be-the-loop": {
+   "title": "Be the loop",
+   "materials": "Squared paper, a pencil, a ruler and a calculator if you like.",
+   "setup": "You play a water tank on paper.\nSet point: 20 cm. Start: 10 cm. Each minute 4 cm run out.\nYour rule each minute: {r}.\nLess than 0 never goes in.",
+   "say": "1. Each minute, read the level.\n2. Error = 20 − level.\n3. Work out what goes in, add it, then take off 4.\n4. Go on for 10 minutes.\n5. Draw the levels as dots and the set point as a line.\n6. Compare:\n{a}.\n7. Say in one sentence what the rule does well, and what badly.",
+   "watch": [
+    {
+     "see": "If your level goes below zero or your error has the wrong sign:",
+     "means": "Take the set point minus the level.",
+     "next": "20 − 26 = −6, so nothing goes in."
+    },
+    {
+     "see": "If you correct twice in one minute:",
+     "means": "The loop reads only once a minute.",
+     "next": "Read first, then act, then take off 4."
+    },
+    {
+     "see": "If you think the lasting gap is your mistake:",
+     "means": "At gain 1, an error of 4 just fills the loss of 4.",
+     "next": "Note it as the known weakness of this rule."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "on-off: below 20, 8 cm go in; at 20 or above, nothing": "on-off: below 20, 8 cm go in. At 20 or above, nothing goes in",
+    "proportional, gain 1: as many cm go in as the error is large": "proportional, gain 1: as many cm go in as the error is large",
+    "proportional, gain 2: twice the error goes in": "proportional, gain 2: twice the error goes in",
+    "proportional, gain 3: three times the error goes in": "proportional, gain 3: three times the error goes in",
+    "a timer: 4 cm go in each minute, whatever the level is": "a timer: 4 cm go in each minute, whatever the level is",
+    "10, 14, 18, 22, 18, 22, 18 … : it swings around 20": "10, 14, 18, 22, 18, 22, 18 … It swings around 20",
+    "10, 16, 16, 16 … : smooth, but it stays 4 too low": "10, 16, 16, 16 … It is smooth, but it stays 4 too low",
+    "10, 26, 22, 18, 18, 18 … : overshoots once, then stays 2 too low": "10, 26, 22, 18, 18, 18 … It overshoots once, then stays 2 too low",
+    "10, 36, 32, 28, 24, 20, 16, 24, 20, 16, 24 … : it swings and never settles": "10, 36, 32, 28, 24, 20, 16, 24, 20, 16, 24 … It swings and never settles",
+    "10, 10, 10 … : no feedback, so it never gets to 20": "10, 10, 10 … There is no feedback, so it never gets to 20"
+   }
+  },
+  "why-does-it-misbehave": {
+   "title": "Why does it misbehave?",
+   "materials": "Paper and pencil.",
+   "setup": "A machine misbehaves: {x}.",
+   "say": "1. Draw the loop as four boxes: set point, sensor, controller, actuator.\n2. Which box is the likely cause?\n3. Say what you would measure to make sure.\n4. Change one thing.\n5. Compare:\n{a}.\n6. What should the machine do by itself if this happens at night?",
+   "watch": [
+    {
+     "see": "If you change three things at once:",
+     "means": "Then you do not know what helped.",
+     "next": "Make one change, then one test."
+    },
+    {
+     "see": "If you turn the gain up at once:",
+     "means": "More gain makes swinging worse.",
+     "next": "Ask if it swings or creeps."
+    },
+    {
+     "see": "If you forget the safe side:",
+     "means": "Sensors and wires fail.",
+     "next": "Ask which state harms nobody: on or off."
+    }
+   ],
+   "safety": "Use paper only. No heater, oven, pump or fan is opened or tried out.",
+   "values": {
+    "on-off with a slow sensor, or too much gain: a weaker correction near the target": "On-off with a slow sensor, or too much gain. Use a weaker correction near the target",
+    "proportional with a low gain: more gain, or a part that adds up the error over time": "Proportional with a low gain. Use more gain, or a part that adds up the error over time",
+    "no dead band: on at 18, off at 22": "There is no dead band. Switch on at 18 and off at 22",
+    "sensor: sun or a warm lamp near it, or a broken wire": "The sensor: sun or a warm lamp near it, or a broken wire",
+    "actuator: stuck, or without power": "The actuator is stuck, or has no power",
+    "sensor failed: a second float high up that shuts everything": "The sensor failed. Add a second float high up that shuts everything"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the error, set point − actual? Tap one. Then tap the check mark.",
+  "num.i1.why": "22 − 19 = 3, so it is too cold and needs heat.",
+  "num.i2": "What is the error, set point − actual? Tap one. Then tap the check mark.",
+  "num.i2.why": "100 − 104 is −4, so the car is too fast.",
+  "num.i3": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i3.why": "Power is gain times error: 10 × 4 = 40 percent.",
+  "num.i4": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i4.why": "The error is 1.5 °C, and 10 × 1.5 = 15 percent.",
+  "num.i5": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i5.why": "25 × 6 = 150, but the heater has no more than 100 percent.",
+  "num.i6": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i6.why": "The error is −3 °C, so there is nothing to heat.",
+  "num.i7": "How much power does the heater get? Tap one. Then tap the check mark.",
+  "num.i7.why": "The room is below the set point, so on-off gives full power.",
+  "num.i8": "How far does the valve open? Tap one. Then tap the check mark.",
+  "num.i8.why": "Opening is gain times error: 5 × 12 = 60 percent.",
+  "num.i9": "How large is the gain? Tap one. Then tap the check mark.",
+  "num.i9.why": "Gain is power divided by error: 30 ÷ 2 = 15.",
+  "num.i10": "How far below the set point does it stay? Tap one. Then tap the check mark.",
+  "num.i10.why": "20 percent of power needs an error of 20 ÷ 10 = 2 degrees.",
+  "num.i11": "The gain becomes 40 percent for each degree. How far below now? Tap one. Then tap the check mark.",
+  "num.i11.why": "With 40 percent per degree, 20 ÷ 40 = 0.5 degrees.",
+  "num.i12": "Think of an error of zero. Tap one. Then tap the check mark.",
+  "num.i12.why": "It needs a small error to go on heating.",
+  "num.i13": "What is the danger? Tap one. Then tap the check mark.",
+  "num.i13.why": "A tiny error already gets full power, so it overshoots.",
+  "num.i14": "Why not both at 20? Tap one. Then tap the check mark.",
+  "num.i14.why": "The gap is called a dead band, and it spares the machine.",
+  "num.i15": "What does the loop do? Tap one. Then tap the check mark.",
+  "num.i15.why": "A hill is a disturbance, and the loop corrects it.",
+  "num.i16": "What is this for the loop? Tap one. Then tap the check mark.",
+  "num.i16.why": "The wish is the same, but the room loses more heat.",
+  "num.i17": "Which part of the loop is this number? Tap one. Then tap the check mark.",
+  "num.i17.why": "The number on the dial says what we want.",
+  "num.i18": "Which part of the loop is this wire? Tap one. Then tap the check mark.",
+  "num.i18.why": "The glowing wire acts on the oven.",
+  "num.i19": "What does a simple loop do? Tap one. Then tap the check mark.",
+  "num.i19.why": "The error seems large for ever, so a second switch must stop it.",
+  "num.i20": "What should the designer choose as the safe side? Tap one. Then tap the check mark.",
+  "num.i20.why": "A cold room does less harm than a fire.",
+  "num.i21": "What is likely? Tap one. Then tap the check mark.",
+  "num.i21.why": "It corrects too strongly, so it swings both ways.",
+  "num.i22": "What is likely? Tap one. Then tap the check mark.",
+  "num.i22.why": "Weak corrections make a loop slow and leave it far off.",
+  "num.i23": "Which control would be better? Tap one. Then tap the check mark.",
+  "num.i23.why": "A little drift should get only a little turn.",
+  "num.i24": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i24.why": "It is on half of the time: 1,000 ÷ 2 = 500 W.",
+  "num.i25": "What were the balls? Tap one. Then tap the check mark.",
+  "num.i25.why": "The balls showed the speed, without any computer.",
+  "num.i26": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i26.why": "Each reading gets closer and none passes the target.",
+  "num.i27": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i27.why": "Each swing is larger than the last, which can break a machine.",
+  "num.i28": "What does this loop do? Tap one. Then tap the check mark.",
+  "num.i28.why": "A lasting error is typical of proportional control alone.",
+  "num.i29": "At which error does the level stand still? Tap one. Then tap the check mark.",
+  "num.i29.why": "2 × 2 = 4 liters come in and 4 go out.",
+  "num.i30": "Which part is the controller? Tap one. Then tap the check mark.",
+  "num.i30.why": "The brain compares and decides.",
+  "prt": "Which part of the control loop is this? Tap one. Then tap the check mark.",
+  "prt.w": "a wish with a number",
+  "prt.m": "it finds out how things are",
+  "prt.k": "it works out what has to be done",
+  "prt.a": "it changes the thing itself",
+  "prt.r1": "It is a wish for warmth, in degrees.",
+  "prt.r2": "It is a wish for speed.",
+  "prt.r3": "It is a wish for the oven.",
+  "prt.r4": "It is a wish for the soil.",
+  "prt.r5": "It is a wish for height.",
+  "prt.r6": "It is a wish for the water level.",
+  "prt.r7": "It is a wish for the water’s warmth.",
+  "prt.r8": "It is a wish for light.",
+  "prt.r9": "It finds out the water level.",
+  "prt.r10": "It finds out how warm it is.",
+  "prt.r11": "It finds out how fast the shaft turns.",
+  "prt.r12": "It finds out that a box is there.",
+  "prt.r13": "It finds out how hot the bath is.",
+  "prt.r14": "It finds out how fast the engine turns.",
+  "prt.r15": "It finds out how the phone is held.",
+  "prt.r16": "It finds out how far the wall is.",
+  "prt.r17": "It works out the answer from the error and the gain.",
+  "prt.r18": "It compares the reading with limits and decides.",
+  "prt.r19": "It compares where you are with where you want to be.",
+  "prt.r20": "It compares the speed with the wish and decides.",
+  "prt.r21": "It works out what the valve should get.",
+  "prt.r22": "It compares the taste with the wish and decides.",
+  "prt.r23": "It compares two readings and picks an answer.",
+  "prt.r24": "It compares a count with a limit and decides.",
+  "prt.r25": "It lets more through.",
+  "prt.r26": "It heats the oven.",
+  "prt.r27": "It moves the rudder.",
+  "prt.r28": "It cools the engine.",
+  "prt.r29": "It changes how much water flows.",
+  "prt.r30": "It moves the water.",
+  "prt.r31": "It slows the wheel.",
+  "prt.r32": "It changes the light in the room."
+ },
+ "words": {
+  "With no error it would not heat": "With no error it has no heat",
+  "It overshoots and swings to and fro": "It overshoots and swings",
+  "It would switch on and off all the time": "It would switch nonstop",
+  "It gives more gas, as the error grows": "It gives more gas",
+  "It waits until the hill is over": "It waits for the top of the hill",
+  "It heats without stopping": "It heats on and on",
+  "It settles without overshoot": "It settles smoothly"
+ }
+}

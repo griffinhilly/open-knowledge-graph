@@ -25,62 +25,85 @@ status: validated
 # Comparing Ethical Frameworks
 
 ## Core Idea
-Different normative ethical theories—consequentialism (act by results), deontology (follow duties and rules), virtue ethics (cultivate good character), and others—identify different moral fundamentals and give different verdicts on ethical dilemmas. Comparing frameworks reveals what each takes as primary and how they handle conflicts.
+Ask three people why you should help somebody who has fallen. One says, “Because it does good.” One says, “Because you owe help.” One says, “Because it is kind.” The answer is the same, and the reasons differ. To compare views, look at what they say and why. Then change one fact and see whose answer moves.
 
 ## How It's Best Learned
-Apply different frameworks to a single case: lying to save a life. Consequentialists may endorse the lie if it produces better outcomes; deontologists may forbid it because lying is wrong; virtue ethicists ask what a person of practical wisdom would do. See how frameworks differ and why.
+1. Take a small case, such as a found phone, a promise or a point counted wrongly.
+2. Write one sentence about results, one about duty and one about character.
+3. Mark your sheet: do the three say the same? Do they say it for the same reason?
+4. Change one fact and write the three sentences again.
+5. Now look for a case in which they part.
+6. Give the view you like least the best sentence of all.
+
+If you are stuck, ask each view what it would want to know first about the case.
 
 ## Common Misconceptions
-- Assuming frameworks are entirely incommensurable (they often agree on concrete cases even when they disagree in theory). - Thinking one framework must be correct (many philosophers believe frameworks capture different moral truths that sometimes conflict). - Overlooking hybrid views (many ethicists blend frameworks, e.g., consequentialists who accept some deontological constraints).
+- “Different views always give different answers.” They often agree. The reasons differ.
+- “Same answer, so it is the same view.” Change one fact, and they may part.
+- “People who look at results do not care about promises.” Broken promises have results too: lost trust.
+- “Virtue ethics says: do as you feel.” It asks what an honest, brave and fair person would do. That can go against your feeling.
+- “You must pick one view before you can judge anything.” Many people use several, and some thinkers hold that each sees a part of the truth.
 
 ## Questions
 
 ```yaml
-- question: "In the classic trolley problem, a runaway trolley will kill five people unless you divert it onto a side track, killing one. How do consequentialism and deontology most clearly diverge here?"
+- question: "“Give the key back. It is hers.” “Give it back. Otherwise she cannot get into her house.” What do the two share?"
   type: multiple-choice
   options:
-    - "Consequentialism forbids diverting because it causes the one person's death; deontology permits it because five lives outweigh one"
-    - "Consequentialism permits diverting because five saved outweighs one lost; deontology may prohibit it because it uses the one person as a means to save the five"
-    - "Both frameworks prohibit the action, but for entirely different reasons"
-    - "Deontology endorses diverting because rules about saving lives are absolute; consequentialism prohibits it to protect individual rights"
+    - "the verdict and also the kind of reason"
+    - "the verdict, but not the kind of reason"
+    - "the kind of reason, but not the verdict"
+    - "neither the verdict nor the kind of reason"
   answer: 1
-  explanation: "Consequentialism (act-utilitarianism) favors the action producing the best net outcome: five lives saved vs. one lost. Deontology — particularly Kantian ethics — asks whether the action violates a duty. Some deontologists argue that diverting the trolley makes you morally responsible for using the one person as a means to save others, which violates the categorical imperative regardless of the outcome. This is the paradigmatic case showing how the frameworks identify different features of a situation as morally fundamental."
+  explanation: "Both want the key given back. One names her right, the other what would happen to her."
 
-- question: "A student claims: 'Once I determine which ethical theory is correct, I can derive the right answer to any moral question.' Which response best reflects the sophisticated pluralist view?"
+- question: "You could cut a hedge. For whom is this the most important news: “The hedge belongs to the neighbor, and nobody has asked her”?"
   type: multiple-choice
   options:
-    - "This is correct — the right theory provides a complete decision procedure for all cases"
-    - "This underestimates complexity — even the correct theory requires judgment in application"
-    - "Each framework captures different moral truths; treating them as lenses rather than competitors helps identify what each reveals that the others miss"
-    - "This is wrong because ethics is entirely subjective and no framework is more valid than another"
+    - "for a view that looks at character"
+    - "for a view that looks at results"
+    - "for a view that looks at rights"
+    - "for no view of these three at all"
   answer: 2
-  explanation: "The sophisticated position is pluralism: using frameworks as complementary lenses rather than picking one winner. Consequentialism focuses attention on outcomes and welfare; deontology on rights and duties; virtue ethics on character and motivation. When they agree, you have strong grounds for confidence; when they diverge, you face a genuine conflict requiring judgment. Claiming one framework provides all the answers ignores both the characteristic blind spots of each theory and the genuine moral insights the others contribute."
+  explanation: "The news is about her right and her missing yes. Forty nests in the hedge would be news about results. That you love to show off with the saw would be news about character."
 
-- question: "Two ethical frameworks can give the same verdict on a moral case — both prohibiting the same action — while giving completely different reasons, and those different reasons still matter for analyzing harder cases."
+- question: "Two views can agree about a case and still part as soon as one fact changes."
   type: true-false
   answer: true
-  explanation: "The organ harvest example illustrates this: consequentialism, deontology, and virtue ethics all prohibit harvesting the healthy patient's organs, but for different reasons. This matters because in a slightly different case — say, where the numbers are more extreme — the frameworks may diverge. The reasoning carries predictive power for edge cases even when it doesn't change a given verdict. Understanding why each framework prohibits the action is the starting point for reasoning about harder dilemmas."
+  explanation: "They agree on the answer for different reasons. When a fact takes one reason away, the other may still stand."
 
-- question: "Virtue ethics is better suited than other frameworks for resolving large-scale policy and institutional ethics questions because its focus on character gives it superior practical guidance."
+- question: "Whoever judges by results has no reason to keep a promise."
   type: true-false
   answer: false
-  explanation: "Virtue ethics faces what the literature calls the 'guidance problem': it tells you to act as a person of practical wisdom would act, which is unhelpful if you're still developing that wisdom. It also struggles with institutional questions where individual character isn't the operative variable — designing a tax policy or regulating AI requires attending to aggregate outcomes and rights-based constraints more directly than to the character of the decision-maker. Each framework has characteristic blind spots, and virtue ethics' is large-scale institutional and policy reasoning."
+  explanation: "A broken promise has results: somebody waits in vain and trusts less. A careful look at results counts that."
 
-- question: "What is the 'guidance problem' in virtue ethics, and what does it reveal about the limits of relying on a single ethical framework?"
+- question: "Two people give the same answer. Why is it still useful to ask each one for the reason?"
   type: short-answer
-  answer: "The guidance problem is that virtue ethics tells you to act as a person of good character with practical wisdom would act — but this is circular for someone still developing moral judgment. You cannot identify the right action by asking 'what would a virtuous person do?' if you don't already have enough virtue to recognize the answer. This reveals a broader limitation: each framework excels at illuminating certain moral features but fails to cover all cases. A sophisticated ethical thinker uses frameworks as complementary lenses rather than relying on one theory to answer every question."
-  explanation: "The guidance problem is not a fatal flaw — virtue ethics remains enormously valuable for questions of character, motivation, and contextual judgment. But it shows why ethical reasoning requires judgment rather than algorithm-following, and why comparing frameworks matters. Knowing what each framework sees and what it misses is the beginning of genuine moral reasoning about hard cases."
+  answer: "The reason shows what they would say in a similar case with another fact. Two people who agree today may disagree tomorrow, and the reason tells you why."
+  explanation: "Views are not lists of answers. Each has something that comes first and explains the rest."
 ```
 
 ## Explainer
 
-You've studied the three major normative ethical frameworks individually — consequences, duties, and virtue — and now the task is to understand how they relate to each other, where they agree, where they diverge, and what each reveals that the others obscure. Comparing frameworks is not about picking a winner; it is about developing a mature moral vocabulary that can engage with complexity.
+You have promised to help Mr. Lau with his garden on Saturday. Then a friend gets you a concert ticket for the same afternoon. What should you do?
 
-Start with a case: a doctor has five patients dying who each need a different organ transplant, and one healthy patient in the waiting room whose organs could save all five. Should the doctor harvest the healthy patient's organs? **Consequentialism** (specifically act-utilitarianism) appears to say yes: five lives saved outweigh one life lost, and the calculus seems clear. **Deontology** says no, and says it forcefully: the healthy patient has rights that cannot be violated regardless of the outcomes, and using a person merely as a means to others' ends is impermissible by Kant's categorical imperative. **Virtue ethics** asks what a physician of good character would do and notes that a doctor who harvested organs from healthy patients would be corrupting both the institution of medicine and their own moral character, regardless of outcomes. Here, the frameworks converge on the same verdict (don't harvest) but for entirely different reasons, which reveals something important: they don't always diverge, and when they agree, their reasoning still differs in ways that matter for harder cases.
+Three views start from different places.
 
-Each framework has a characteristic **strength and characteristic blind spot**. Consequentialism's strength is that it takes outcomes seriously — the world really does matter, and actions that make things worse really are morally suspect, whatever the rules say. Its weakness is that it can in principle justify virtually any atrocity if the numbers work out right (torturing an innocent person to prevent a catastrophe with enough victims). This is the **demandingness objection** and the problem of **agent-neutrality**: consequentialism seems to require you to always maximize aggregate welfare, even at enormous personal sacrifice, and it treats your own projects and relationships as no more morally significant than anyone else's. Deontology's strength is that it protects individuals from being sacrificed for aggregate benefit — it captures the intuition that some things are simply not done, regardless of consequences. Its weakness is **rule worship**: what do you do when following a rule produces catastrophic outcomes? And whose rules — Kant's categorical imperative, divine commands, natural law?
+1. **Results** (the long word is consequentialism): what comes of it? Mr. Lau would stand there alone with forty plants, and would trust you less. The concert would be fun for two. More good comes of going to Mr. Lau.
+2. **Duty** (deontology): what is owed or forbidden? You gave your word, and he has a claim to it.
+3. **Character** (virtue ethics): what would a good person do? A reliable person goes. A friendly one tells the friend at once.
 
-Virtue ethics sidesteps both problems by refusing to make rules or calculations the center of moral life. Its central question — "what would a person of good character do?" — is contextually flexible in a way rigid rules aren't. A virtuous person has **practical wisdom** (phronesis), the ability to discern what morality requires in particular circumstances without mechanical application of principles. But virtue ethics faces the **guidance problem**: when facing a new moral dilemma, it doesn't give you a procedure. It tells you to be like a wise person, which is useful if you are already wise and unhelpful if you're not. It also has difficulty handling large-scale institutional or policy questions where character isn't the operative variable.
+Three views give one answer, for three reasons.
 
-The sophisticated move, which many working ethicists make, is **pluralism**: treating the frameworks not as competing full theories, one of which must be correct, but as lenses that illuminate different morally relevant features of situations. Consequentialism makes you attend to outcomes and welfare. Deontology makes you attend to rights, duties, and the treatment of persons. Virtue ethics makes you attend to character, motivation, and what kind of person this choice is making you. When the lenses agree, you have strong grounds for confidence. When they diverge, you face a genuine moral conflict that requires judgment — and the ability to articulate what each framework sees and what it misses is the beginning of that judgment.
+Now change one fact. Mr. Lau calls and says, “Sunday would even suit me better.” Duty changes: he lets you off, and the claim is gone. Results: nobody loses anything. Character: a reliable person now makes a firm plan for Sunday. Again they agree, but duty moved the most.
+
+Change another fact. Mr. Lau has not called. But you hear that his grandson will visit, and the two would be glad of an afternoon alone. Now results speak for staying away. Duty says to ask him, because only he can let you off. Here the views pull apart.
+
+That is why it is worth asking for reasons. The same “yes” can rest on different ground.
+
+Each view has a strength. Results let no harm be talked away. Duty protects each single person. Character looks at the whole person.
+
+Each has a difficulty too. Results are hard to foresee. Two duties can collide. Character does not always say what exactly to do. Holders of each view have answers to these.
+
+Some thinkers hold that one view is right. Others hold that each sees part of the truth. That question is open. There are also other views, such as ethics of care and religious ethics.
 

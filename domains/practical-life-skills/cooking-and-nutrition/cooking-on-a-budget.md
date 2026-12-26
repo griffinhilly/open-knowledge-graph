@@ -33,61 +33,80 @@ status: validated
 # Cooking on a Budget
 
 ## Core Idea
-Budget cooking is built on three strategies: mastering cheap staple ingredients, shopping by unit price rather than package price, and planning meals that share ingredients across the week. Dried beans, rice, eggs, canned tomatoes, frozen vegetables, and whole chickens form the backbone of affordable cooking worldwide. Seasonal produce is cheaper and better-tasting because supply is high and transportation costs are low. Buying in bulk saves money only when you can store and use the quantity before it spoils — otherwise bulk buying creates waste that offsets the savings.
+Cooking with little money is normal, and it is a skill. Ask what a portion that really gets eaten costs. Cheap basics are dry beans, lentils, rice, oats, potatoes, cabbage, carrots, onions, eggs, canned tomatoes and frozen vegetables. One pot can become several different dinners. A large pack saves money only if it is used up in time.
 
 ## How It's Best Learned
-Plan a week of meals for a fixed budget (e.g., $50) and shop for it, comparing unit prices rather than package prices. Learn three to five versatile base recipes (stir-fry, soup, grain bowl, pasta, sheet pan) that adapt to whatever ingredients are cheapest that week. Track actual food spending for a month alongside what gets thrown away to find the real cost of meals.
+1. Choose a dish. Write down its ingredients with their prices, invented or from a store flyer.
+2. Add them up and divide by the portions.
+3. Find the most expensive ingredient. What does it do in the dish?
+4. Look for a cheaper one with the same job, such as cabbage for bell pepper in a stir-fry.
+5. Plan a second dinner from the same pot, with other spices.
+6. Write the last day on it. Cooked beans go into the refrigerator within 2 hours (1 when it is hotter than 90°F). They keep 3 to 4 days there. What is for later is frozen on the first day. A grown-up heats leftovers until they are 165°F (74°C).
+7. Cooked rice goes into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F). Eat it within a day. Heat it once, steaming all through.
+
+A grown-up does the hot part and handles sharp blades. Ask about allergies first. If you are stuck, begin with what is already in the cupboard.
 
 ## Common Misconceptions
-- Eating well on a budget means eating boring, repetitive food — global cuisines like Indian, Mexican, and Mediterranean are built on inexpensive staples (lentils, beans, rice, spices) and are among the most flavorful in the world.
-- Fresh produce is always better than frozen — frozen vegetables are flash-frozen at peak ripeness and often retain more nutrients than fresh produce that has spent days in transit and on shelves.
-- Buying in bulk always saves money — bulk purchases only save money if you consume everything before it expires; spoiled bulk food is more expensive per serving than smaller quantities used completely.
+- “Cheap food is dull.” Dal from India, frijoles from Mexico and pasta e fagioli from Italy are made from beans or lentils and good spices.
+- “Large packs always save.” They do not if part of the pack spoils.
+- “Frozen vegetables are second best.” They keep for months, and studies find about as many vitamins in them as in fresh ones.
+- You may think “The lowest price on the sign is the best buy.” Divide by the portions first.
+- “Soup keeps all week.” It keeps 3 to 4 days in the refrigerator, so freeze the rest on the first day.
+- “Whoever has to save has done something wrong.” Prices, wages and family size decide that.
 
 ## Questions
 
 ```yaml
-- question: "A shopper is comparing two chicken options: a pack of chicken breasts for $6 that yields 3 servings, and a whole chicken for $10 that yields 6 servings. Which is the better budget choice and why?"
+- question: "A pot of stew costs $6.40 and makes 8 portions. A second one costs $4.50 and makes 5. Which one costs less for a portion?"
   type: multiple-choice
   options:
-    - "The chicken breasts — lower upfront cost means less money spent at the register"
-    - "The whole chicken — at $1.67 per serving versus $2.00 per serving, it costs less per meal"
-    - "They are equivalent — larger packages always offer proportional savings"
-    - "The chicken breasts — convenience items are worth paying more for since they save time"
-  answer: 1
-  explanation: "The core skill in budget cooking is calculating cost per serving rather than comparing package prices. $6 ÷ 3 servings = $2.00 per serving for the chicken breasts. $10 ÷ 6 servings = $1.67 per serving for the whole chicken. The whole chicken is cheaper per meal despite costing more at checkout. Package price tells you what you spend once; cost per serving tells you what a meal actually costs. This same logic applies across all grocery decisions: a $3 can that yields 2 servings versus a $2 can that yields 1 serving are not equally priced."
+    - "The first, 80 cents"
+    - "The second, 90 cents"
+    - "The second, $4.50"
+    - "Both the same"
+  answer: 0
+  explanation: "$6.40 ÷ 8 = 80 cents, and $4.50 ÷ 5 = 90 cents. The lower price on the bill belongs to the more expensive portion."
 
-- question: "A shopper buys a 5 kg bag of rice for $8, reasoning that the per-kg price is much lower than the 1 kg bag. They cook from it for two months and then throw out 2 kg that has become stale and infested. What actually happened to their per-serving cost?"
+- question: "You buy 10 oranges for $4.00. Two of them spoil. What did each orange that was eaten cost?"
   type: multiple-choice
   options:
-    - "They still saved money — the per-kg price advantage of buying in bulk holds regardless of waste"
-    - "Their effective cost per serving increased because waste offset the unit price savings"
-    - "Their cost per serving was unchanged — waste does not affect the price already paid"
-    - "Bulk buying always produces savings as long as you use at least half the quantity purchased"
-  answer: 1
-  explanation: "Bulk buying only saves money when you consume everything before it spoils. Here, the shopper paid for 5 kg but only used 3 kg. Their effective cost is $8 ÷ 3 kg = $2.67/kg — more expensive than the 1 kg bag they were trying to beat. This is the central caveat to bulk buying: the unit price advantage is real only if you fully use the quantity purchased. Spoilage transforms a seeming savings into an overpayment. The honest accounting question is always: how much of this will I actually use?"
+    - "32 cents"
+    - "40 cents"
+    - "50 cents"
+    - "80 cents"
+  answer: 2
+  explanation: "Only 8 were eaten: $4.00 ÷ 8 = 50 cents. Waste makes the rest cost more."
 
-- question: "Fresh vegetables are almost always more nutritious than frozen vegetables because fresh produce is unprocessed and closer to its natural state."
+- question: "A large pack is always the cheaper choice."
   type: true-false
   answer: false
-  explanation: "This is a widespread misconception that steers budget shoppers away from an excellent option. Frozen vegetables are flash-frozen shortly after harvest, at peak ripeness, which locks in nutrients very effectively. Fresh produce, by contrast, may spend days in transit and on store shelves, during which time vitamins degrade — particularly water-soluble vitamins like C and B vitamins. In many cases, frozen vegetables retain more nutrients than 'fresh' produce that has traveled long distances. Frozen vegetables are also cheaper, consistently available year-round, and produce no waste. They are not a nutritional compromise — they are a legitimate and often superior alternative."
+  explanation: "It is cheaper only if the price for a portion is lower and all of it is eaten in time."
 
-- question: "Planning a week of meals around shared ingredients — using a pot of beans as soup on Monday, in tacos on Wednesday, and in a grain bowl on Friday — reduces both food spending and waste."
+- question: "Beans cooked on Sunday can be planned for Friday if that part was frozen on Sunday."
   type: true-false
   answer: true
-  explanation: "Shared-ingredient meal planning addresses the biggest source of food waste in home cooking: buying specialty items for one recipe and discarding the rest. When you plan meals around a common base (beans, grains, a roasted vegetable), each ingredient earns its cost across multiple meals rather than appearing in one dish and spoiling. This also reduces prep time: cooking a large batch of beans once and drawing from it all week is faster than preparing each meal from scratch. The combination — lower purchase cost per serving, less waste, and reduced time — makes ingredient-sharing the most powerful structural habit in budget cooking."
+  explanation: "In the refrigerator cooked beans keep 3 to 4 days. What is for later goes into the freezer on the first day."
 
-- question: "Why is cost per serving a more useful metric than package price when comparing two grocery items, and how do you calculate it?"
+- question: "Bean soup: beans $1.60, carrots 80 cents, onions 60 cents, canned tomatoes $1.80. It makes 6 portions. What does one cost, and how could it be cheaper?"
   type: short-answer
-  answer: "Package price tells you what you pay at checkout; cost per serving tells you what each meal actually costs. Two products with different package prices can have the same or reversed cost per serving once you account for portion size. To calculate: divide the total price by the number of servings the package yields. For example, a $4 bag of dried lentils yielding 10 servings costs $0.40/serving; a $3 can of lentils yielding 3.5 servings costs $0.86/serving. The dried lentils are cheaper per meal despite requiring more preparation. The same calculation applies to protein (a whole chicken versus chicken breasts), produce (bulk versus pre-cut), and pantry staples (store brand versus name brand). Without this calculation, package price creates misleading impressions about which option is actually more affordable."
-  explanation: "This connects to the prerequisite skill of unit rates from math: cost per serving is simply a unit rate applied to food. It is also the metric that makes visible the true cost of convenience — pre-cut, pre-marinated, or single-serving packaged foods are almost always the most expensive per serving, because you are paying for labor and packaging that you could provide yourself."
+  answer: "For example: $4.80 ÷ 6 = 80 cents. If you already have onions, you pay $4.20, which is 70 cents a portion."
+  explanation: "Check the sum first, then see whether your change keeps six portions."
 ```
 
 ## Explainer
 
-From grocery shopping and budgeting, you know how to navigate a store and compare prices. Budget cooking extends this by showing that *which* foods you buy matters as much as *where* or *how much* you buy. Certain ingredients — dried legumes, whole grains, eggs, canned tomatoes, root vegetables, cabbage, frozen vegetables — are inexpensive not because they're nutritionally inferior, but because they're abundant, shelf-stable, and require minimal processing. These **staple ingredients** have formed the backbone of global cuisines for centuries precisely because they're reliable, versatile, and affordable. Indian dal, Mexican frijoles, Italian pasta e fagioli, and Japanese onigiri all center inexpensive staples — and all are deeply flavorful.
+Cooking with little money takes a sum and an idea.
 
-Unit price is the fundamental metric for budget shopping, and your math skills (unit rates, comparing decimals, money word problems) apply directly. A 400g can of chickpeas for $1.20 costs $3.00/kg; a 1kg bag of dried chickpeas for $2.50 costs $2.50/kg raw and roughly triples in weight when cooked, making the effective cost under $1.00/kg. Always calculate **cost per serving**, not cost per package. A $10 whole chicken that yields four meals is cheaper per serving than a $5 pack of chicken breasts that yields two. Processed convenience foods are typically the most expensive per serving and the least nutritious — the budget cook's default question is: can I buy this as a raw ingredient and transform it myself?
+The sum is this: the price of what gets eaten, divided by the number of portions.
 
-Meal planning is the bridge between smart shopping and actual savings. When you plan meals around shared ingredients, you eliminate the biggest source of food waste: buying a bunch of herbs for one recipe and throwing away the rest. A weekly plan might use a pot of beans three ways — Monday as a soup, Wednesday in tacos, Friday mixed into a grain bowl. Each meal draws from the same inexpensive base, reducing both spending and prep time. This is the logic behind **batch cooking**: investing two hours on a Sunday to prepare large quantities of grains, legumes, and roasted vegetables creates the raw material for fast weeknight meals all week.
+Here is one example with invented prices. One pound of dry beans costs $2.00 and gives about 6 cups. You add onions for 60 cents, carrots for 80 cents, canned tomatoes for $1.80 and spices for 40 cents. That is $5.60. For 8 portions, each one costs 70 cents.
 
-Seasonal produce is the most dynamic variable in budget cooking. When a crop is in season locally, supply is high and transportation costs are low — prices drop and quality peaks simultaneously. Strawberries in June cost a fraction of their January price and taste dramatically better. Frozen vegetables are a reliable year-round alternative: they're flash-frozen at peak ripeness and often retain more nutrients than fresh produce that has spent days in transit and on store shelves. Learning the seasonal calendar for your region — or simply watching for sudden price drops at the store — lets you pivot your cooking toward whatever is cheapest and freshest each week, with staple ingredients as the stable foundation.
+Now the idea: one pot gives three dinners. On Sunday you have soup with carrots. On Tuesday you have tacos with lime and cumin. A part is frozen on Sunday for a bowl on Friday. Why freeze it? Cooked beans keep 3 to 4 days in the refrigerator.
+
+Rice is cooked fresh on the day. It goes into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F). Eat it within a day. Heat it once, steaming all through.
+
+Dry kidney beans are poisonous until they have been boiled. A grown-up soaks them for at least 5 hours, throws the water out and boils them in fresh water for at least 30 minutes. Never put raw ones into a slow cooker. Canned ones are cooked already.
+
+To save more, find the most expensive ingredient. Ask what its job is, then look for something cheaper that does it. When much is harvested nearby, prices often fall. With frozen vegetables you take what you need, and nothing wilts. A large pack helps only if it is used up.
+
+Cheap food can also cost time, and not every kitchen has a freezer or an oven. Plan with the kitchen you have. A grown-up does the hot part, and you ask about allergies before you cook.

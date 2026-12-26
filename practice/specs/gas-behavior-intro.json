@@ -1,0 +1,916 @@
+{
+ "topic": "gas-behavior-intro",
+ "learner": "self",
+ "understand": {
+  "cause": "gas pressure comes from countless hits of particles on the walls",
+  "room": "half the room, same warmth: twice the pressure; pressure times volume stays the same",
+  "warm": "warmer in a fixed room: harder and more hits, so more pressure; with a wall that can move, more volume",
+  "count": "more particles in the same room: more pressure",
+  "kelvin": "for “twice as warm” count from −273 °C, in kelvins: 20 °C is not twice 10 °C",
+  "limits": "these simple rules fit thin gases well; under very high pressure or near turning liquid they fail"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works out pressure and volume and explains them by hits"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells whether a pressure climbs, falls or stays"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws a gas before and after and counts hits"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the slip in a gas argument"
+  }
+ },
+ "errors": {
+  "goes-the-same-way": {
+   "looks": "lets pressure and volume go the same way, or turns a change round",
+   "suggests": "less room, more pressure",
+   "next": "are the particles closer to the walls or farther?"
+  },
+  "adds-instead": {
+   "looks": "adds or subtracts",
+   "suggests": "it goes by times, not by plus",
+   "next": "what does pressure times volume give?"
+  },
+  "celsius-trap": {
+   "looks": "counts with °C as if 0 were nothing",
+   "suggests": "add 273 first",
+   "next": "how far is it from −273 °C?"
+  },
+  "thinks-nothing-changes": {
+   "looks": "overlooks the effect",
+   "suggests": "room, warmth or number of particles changed",
+   "next": "which one of the three?"
+  },
+  "particles-change": {
+   "looks": "changes the size or number of the particles",
+   "suggests": "they stay the same in a shut vessel",
+   "next": "could any get in or out?"
+  },
+  "wrong-cause": {
+   "looks": "names another cause",
+   "suggests": "pressure is hits on a wall",
+   "next": "what hits what?"
+  },
+  "tell-as-u": {
+   "looks": "puts it under “it goes up”, wrongly",
+   "suggests": "warmer means more pressure only if the room is fixed",
+   "next": "what changed: room, warmth, number?"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “it goes down”, wrongly",
+   "suggests": "getting smaller by cold is not the same as being pressed",
+   "next": "what changed: room, warmth, number?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “it stays the same”, wrongly",
+   "suggests": "look again for a hidden change in warmth or in the number of particles",
+   "next": "can the wall move freely, or did anything change at all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gas-numbers",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Gas behind a piston: 1 bar in 6 L, now 2 L, same warmth.",
+      "a": "3 bar",
+      "no": {
+       "0.33 bar": "goes-the-same-way",
+       "5 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Gas behind a piston: 2 bar in 3 L, now 1 L, same warmth.",
+      "a": "6 bar",
+      "no": {
+       "0.67 bar": "goes-the-same-way",
+       "4 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Gas in a stretchy bag: 6 bar in 2 L, now 4 L, same warmth.",
+      "a": "3 bar",
+      "no": {
+       "12 bar": "goes-the-same-way",
+       "8 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Air in a diver’s bag: 1 bar in 8 L, now 2 L, same warmth.",
+      "a": "4 bar",
+      "no": {
+       "0.25 bar": "goes-the-same-way",
+       "7 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A shut steel tank: 2 bar at 300 K. It warms to 450 K.",
+      "a": "3 bar",
+      "no": {
+       "2 bar": "thinks-nothing-changes",
+       "152 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A shut steel tank: 4 bar at 200 K. It warms to 300 K.",
+      "a": "6 bar",
+      "no": {
+       "4 bar": "thinks-nothing-changes",
+       "104 bar": "adds-instead"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A shut gas goes from 10 °C to 20 °C.",
+      "a": "No, it rises by about 3.5%.",
+      "no": {
+       "Yes, for 20 is twice as much as 10.": "celsius-trap",
+       "No, it does not change.": "thinks-nothing-changes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A gas is at 27 °C.",
+      "a": "300",
+      "no": {
+       "27": "celsius-trap",
+       "−246": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Half of the gas is let out of a rigid tank at 8 bar, same warmth.",
+      "a": "4 bar",
+      "no": {
+       "8 bar": "thinks-nothing-changes",
+       "16 bar": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "What makes the pressure of a gas?",
+      "a": "hits of particles on the wall",
+      "no": {
+       "particles that grow in the heat": "particles-change",
+       "particles that push each other": "wrong-cause"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The same gas in half the room, same warmth",
+      "a": "twice as many each second",
+      "no": {
+       "twice as hard each time": "wrong-cause",
+       "half as many each second": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The same gas in the same steel tank, but warmer",
+      "a": "harder and more often",
+      "no": {
+       "only more particles": "particles-change",
+       "softer and more often": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bag of chips from the valley is puffed up on a mountain.",
+      "a": "The air outside presses less.",
+      "no": {
+       "More gas has formed in it.": "particles-change",
+       "The bag has become warmer inside.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A drink bottle emptied and shut on a mountain is dented in the valley.",
+      "a": "The air outside presses more.",
+      "no": {
+       "Air leaked out of it.": "particles-change",
+       "It got colder inside only.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tire shows 2.2 bar on a cold morning and 2.5 bar after a long drive.",
+      "a": "The air in it got warmer.",
+      "no": {
+       "Air came in from the road.": "particles-change",
+       "The tire got smaller.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A spray can says: keep away from heat.",
+      "a": "raise the pressure until it bursts",
+      "no": {
+       "turn the gas in it slowly into water": "particles-change",
+       "make the can suck in air": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A ball is soft on a frosty field and firm indoors.",
+      "a": "the number of particles in it",
+      "no": {
+       "the pressure in it": "thinks-nothing-changes",
+       "the speed of its particles": "celsius-trap"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Shut syringe in a film: the plunger gets harder and harder to push.",
+      "a": "Less room, more hits on the plunger.",
+      "no": {
+       "The particles in it get harder and harder.": "particles-change",
+       "New air flows in.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sealed balloon in a film goes into the cold and shrinks.",
+      "a": "slower particles, fewer hard hits",
+      "no": {
+       "particles leaked away": "wrong-cause",
+       "particles became smaller": "particles-change"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The balloon comes back into the warm room.",
+      "a": "It gets its old size back.",
+      "no": {
+       "It stays small.": "thinks-nothing-changes",
+       "It gets twice as large.": "celsius-trap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pressure 1, 2, 4 bar with 12, 6, 3 L",
+      "a": "pressure times volume",
+      "no": {
+       "pressure plus volume": "adds-instead",
+       "pressure divided by volume": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pressure 1, 2, 4 bar with 12, 6, 3 L",
+      "a": "2 L",
+      "no": {
+       "1 L": "adds-instead",
+       "18 L": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Volume 300 mL at 300 K, the pressure stays",
+      "a": "400 mL",
+      "no": {
+       "300 mL": "thinks-nothing-changes",
+       "225 mL": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Weather balloon: small at the start, huge high up",
+      "a": "the pressure outside is far lower",
+      "no": {
+       "the cold up there makes the gas swell": "celsius-trap",
+       "it takes in thin air": "particles-change"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You drink with a straw.",
+      "a": "the air on the drink outside",
+      "no": {
+       "the empty mouth that pulls": "wrong-cause",
+       "the drink’s own particles": "particles-change"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A diver at 10 m has 2 bar around them. A bubble of 1 L rises to the top, 1 bar.",
+      "a": "2 L",
+      "no": {
+       "1 L": "thinks-nothing-changes",
+       "half a liter": "goes-the-same-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two equal steel flasks, same warmth: A holds twice as many particles as B.",
+      "a": "A has twice that of B.",
+      "no": {
+       "B has twice that of A.": "goes-the-same-way",
+       "Both are the same.": "thinks-nothing-changes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A closed bottle of air is carried from one table to another.",
+      "a": "nothing",
+      "no": {
+       "The pressure rises by the motion.": "wrong-cause",
+       "Some particles stay behind.": "particles-change"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Gas and liquid water are both pressed hard in a lab.",
+      "a": "The gas shrinks, the water hardly.",
+      "no": {
+       "The water shrinks more than the gas.": "goes-the-same-way",
+       "Neither ever shrinks.": "thinks-nothing-changes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A gas is warmed AND pressed into half the room.",
+      "a": "It more than doubles.",
+      "no": {
+       "It stays the same.": "thinks-nothing-changes",
+       "It falls by half.": "goes-the-same-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "up-down-or-same",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "u": "it goes up",
+     "d": "it goes down",
+     "s": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "A shut steel tank lies in the hot sun.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The plunger of a shut syringe is pushed in, in a film.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A cyclist pumps air into a tire.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A piston in an engine squeezes the air before the fuel comes.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Popcorn is heated: the steam inside the hard shell.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A diver sinks deeper: the air in their mask before they add any.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A spray can gets warm in a parked car.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Two bottles of gas are emptied into one of the same size.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A tire after a fast hour on the road",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Air is shut into a pipe, and water rises in the pipe.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A shut can of soda warms up, and more gas leaves the liquid.",
+      "g": "u",
+      "e": {
+       "d": "tell-as-d",
+       "s": "tell-as-s"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A shut steel tank is moved into a cold cellar.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A bike valve is opened, and the tire hisses.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The plunger of a shut syringe is pulled out, in a film.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A hot jar of jam is shut and then cools: the gas under the lid",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "You widen your chest to breathe in: the air in your lungs, for a moment.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A vacuum pump works on a glass bell in a lab.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "You suck at a straw: the air in it",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A football stands in the frost overnight.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A bubble rises in a lake: the gas in it",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A small tank of gas is opened into a large empty one.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A spray can is used until almost nothing comes.",
+      "g": "d",
+      "e": {
+       "u": "tell-as-u",
+       "s": "tell-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Air in an open jar is warmed slowly.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A shut bottle is turned upside down.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A gas is warmed under a piston that slides up freely with a fixed weight on it.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A steel flask of gas travels on a truck at steady warmth.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A gas in a steel ball gets a new coat of paint on the outside.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Two equal flasks at 3 bar and 20 °C are joined by an open tube.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A shut steel tank stands on a shelf for a week at 20 °C.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A soft balloon is moved from one side of a room to the other.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Half the gas is let out, and the room is cut to half as well.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The gas in a shut flask is stirred gently at steady warmth.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The room of a gas is doubled, and twice the gas is put in.",
+      "g": "s",
+      "e": {
+       "u": "tell-as-u",
+       "d": "tell-as-d"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-hits",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "air in a syringe that is shut",
+      "c": "the plunger goes in to half the room",
+      "r": "more hits, equally hard: up, twice as high"
+     },
+     {
+      "s": "air in a steel tank",
+      "c": "it is warmed",
+      "r": "longer arrows; harder and more hits: up"
+     },
+     {
+      "s": "air in a balloon",
+      "c": "it gets cold",
+      "r": "shorter arrows, so fewer and softer hits; the air outside presses the wall in until it balances"
+     },
+     {
+      "s": "air in a tire",
+      "c": "half of it is let out, same shape",
+      "r": "6 dots; half as many hits: half as high"
+     },
+     {
+      "s": "air in a chip bag",
+      "c": "it is carried up a mountain",
+      "r": "the box gets larger; fewer hits, until it balances the thinner air outside"
+     },
+     {
+      "s": "gas under a piston that slides",
+      "c": "it is warmed",
+      "r": "longer arrows and more room; the pressure stays, the volume grows"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "draw a box of 8 by 4 cm with 12 dots, each with an arrow, some short, some long: {s}",
+   "ask": "draw the box again after this change: {c} | keep the dots at 12 unless some got in or out | mark a wall of 4 cm and guess: more hits, fewer, harder, softer? | compare: {r} | write one sentence that begins with “The pressure ... because ...”",
+   "watch": [
+    {
+     "see": "you draw larger dots for the warm gas",
+     "means": "the particles keep their size",
+     "next": "make the arrows longer"
+    },
+    {
+     "see": "some dots are missing",
+     "means": "in a shut vessel all stay",
+     "next": "count to 12"
+    },
+    {
+     "see": "all your arrows are equal",
+     "means": "some particles are slow, some fast",
+     "next": "draw three lengths"
+    }
+   ],
+   "safety": "paper only; no spray can, no shut bottle and no balloon is heated or put into cold: vessels under pressure can burst"
+  },
+  {
+   "id": "mend-the-gas-argument",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1 The tank went from 10 °C to 20 °C. 2 That is twice as warm. 3 So the pressure doubled.",
+      "e": "line 2: from 283 K to 293 K, about 3.5% more"
+     },
+     {
+      "x": "1 The balloon shrank in the cold. 2 So particles got out.",
+      "e": "line 2: the same particles move slower, and the air outside presses it in"
+     },
+     {
+      "x": "1 I halved the room. 2 So the pressure is half.",
+      "e": "line 2: twice; the same particles hit the smaller walls more often"
+     },
+     {
+      "x": "1 A straw pulls the drink up. 2 On the Moon it would pull just as well.",
+      "e": "line 1: the air outside pushes; without air there is no push"
+     },
+     {
+      "x": "1 Warm gas has bigger particles. 2 Bigger ones need more room. 3 So it spreads.",
+      "e": "line 1: they are the same size and faster"
+     },
+     {
+      "x": "1 The gas was warmed. 2 Warm gas always has more pressure.",
+      "e": "line 2: only if the room is fixed; under a sliding piston it takes more room"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an argument: {x}",
+   "ask": "name the three: room, warmth, number of particles | which one changed? | which line is the first wrong one? | compare: {e} | write a right last line",
+   "watch": [
+    {
+     "see": "you mend the sum and not the reason",
+     "means": "write the hits into your sentence",
+     "next": "which wall is hit, how often, how hard?"
+    },
+    {
+     "see": "you say that line 1 is wrong because it is odd",
+     "means": "check whether it could happen",
+     "next": "only then go on"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i1.why": "1 × 6 = 3 × 2",
+  "num.i2": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i2.why": "2 × 3 = 6 × 1",
+  "num.i3": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i3.why": "6 × 2 = 3 × 4",
+  "num.i4": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i4.why": "1 × 8 = 4 × 2",
+  "num.i5": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i5.why": "450 ÷ 300 = 1.5 times",
+  "num.i6": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i6.why": "300 ÷ 200 = 1.5 times",
+  "num.i7": "does its pressure double? | Tap one. Then tap the check mark.",
+  "num.i7.why": "count from −273 °C: 283 K to 293 K",
+  "num.i8": "how many kelvins is that? | Tap one. Then tap the check mark.",
+  "num.i8.why": "27 + 273",
+  "num.i9": "what is the pressure now? | Tap one. Then tap the check mark.",
+  "num.i9.why": "half as many hits",
+  "num.i10": "choose the best answer. | Tap one. Then tap the check mark.",
+  "num.i10.why": "each hit is a tiny push",
+  "num.i11": "what happens to the hits on each bit of wall? | Tap one. Then tap the check mark.",
+  "num.i11.why": "The speed is the same, but the particles are twice as crowded, so each bit of wall is hit twice as often.",
+  "num.i12": "what happens to the hits? | Tap one. Then tap the check mark.",
+  "num.i12.why": "faster particles",
+  "num.i13": "why? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the gas inside spreads until both sides balance",
+  "num.i14": "why? | Tap one. Then tap the check mark.",
+  "num.i14.why": "the valley has a higher air pressure",
+  "num.i15": "why? | Tap one. Then tap the check mark.",
+  "num.i15.why": "faster particles in nearly the same room",
+  "num.i16": "what could heat do? | Tap one. Then tap the check mark.",
+  "num.i16.why": "a grown-up keeps it cool; never throw one into a fire",
+  "num.i17": "what is the same? | Tap one. Then tap the check mark.",
+  "num.i17.why": "only the warmth differs",
+  "num.i18": "why? | Tap one. Then tap the check mark.",
+  "num.i18.why": "the pressure climbs",
+  "num.i19": "what happened inside? | Tap one. Then tap the check mark.",
+  "num.i19.why": "the air outside presses it in",
+  "num.i20": "what happens? | Tap one. Then tap the check mark.",
+  "num.i20.why": "the same particles at the old speed",
+  "num.i21": "what stays the same in each pair? | Tap one. Then tap the check mark.",
+  "num.i21.why": "12 each time",
+  "num.i22": "what volume belongs to 6 bar? | Tap one. Then tap the check mark.",
+  "num.i22.why": "12 ÷ 6",
+  "num.i23": "what is the volume at 400 K? | Tap one. Then tap the check mark.",
+  "num.i23.why": "400 ÷ 300 of it",
+  "num.i24": "what makes it grow, though it is colder there? | Tap one. Then tap the check mark.",
+  "num.i24.why": "the lower pressure outweighs the cold",
+  "num.i25": "what pushes the drink up? | Tap one. Then tap the check mark.",
+  "num.i25.why": "you lower the pressure inside",
+  "num.i26": "how large is it there? | Tap one. Then tap the check mark.",
+  "num.i26.why": "half the pressure, twice the room",
+  "num.i27": "which pressure is higher? | Tap one. Then tap the check mark.",
+  "num.i27.why": "twice as many hits",
+  "num.i28": "what changes? | Tap one. Then tap the check mark.",
+  "num.i28.why": "same room, same warmth, same gas",
+  "num.i29": "what is the difference? | Tap one. Then tap the check mark.",
+  "num.i29.why": "a gas has wide gaps",
+  "num.i30": "what happens to its pressure? | Tap one. Then tap the check mark.",
+  "num.i30.why": "both changes push it up",
+  "tell.r1": "warmer, same room",
+  "tell.r2": "less room",
+  "tell.r3": "more particles",
+  "tell.r4": "less room",
+  "tell.r5": "warmer, and more of it",
+  "tell.r6": "the water presses it into less room",
+  "tell.r7": "warmer, same room: it can burst",
+  "tell.r8": "twice the particles",
+  "tell.r9": "warmer",
+  "tell.r10": "less room",
+  "tell.r11": "warmer, and more particles in the gas; keep soda cans out of the heat",
+  "tell.r12": "colder, same room",
+  "tell.r13": "fewer particles",
+  "tell.r14": "more room",
+  "tell.r15": "colder, and vapor turns to water",
+  "tell.r16": "more room",
+  "tell.r17": "fewer particles",
+  "tell.r18": "more room in the mouth",
+  "tell.r19": "colder",
+  "tell.r20": "less water presses on it; it takes more room",
+  "tell.r21": "more room",
+  "tell.r22": "fewer particles",
+  "tell.r23": "some air leaves; it stays at the pressure of the room",
+  "tell.r24": "room, warmth and number are the same",
+  "tell.r25": "it takes more room instead",
+  "tell.r26": "nothing changed",
+  "tell.r27": "nothing changed inside",
+  "tell.r28": "nothing flows on the whole",
+  "tell.r29": "nothing changed",
+  "tell.r30": "same warmth, same air outside",
+  "tell.r31": "the two changes cancel",
+  "tell.r32": "the hits stay as they are on average",
+  "tell.r33": "the two changes cancel",
+  "tell": "what happens to the pressure of the gas? | Tap one. Then tap the check mark.",
+  "tell.u": "less room, warmer, or more particles",
+  "tell.d": "more room, colder, or fewer particles",
+  "tell.s": "none of the three changed, or a wall that can move keeps the balance"
+ },
+ "jobs": {
+  "number or prediction": "gas-numbers",
+  "sorting with counterexamples": "up-down-or-same",
+  "make": "draw-the-hits",
+  "find the error": "mend-the-gas-argument"
+ },
+ "left_out": {
+  "formula pV = nRT": "later course",
+  "particles in liquids": "kinetic-molecular-theory-intro"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/9-1-gas-pressure",
+  "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+  "https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory"
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "topic": "volcanoes-and-magma",
+ "learner": "self",
+ "understand": {
+  "magma": "melted rock with gas and crystals below ground; once it comes out it is called lava",
+  "why": "rock melts mostly because water lowers its melting point (above a sinking plate) or because hot rock rises and the pressure drops (ridges, hot spots); the sinking plate itself hardly melts",
+  "silica": "more silica makes magma stickier; basalt has less than about 53 %, andesite about 53 to 63, dacite 63 to 68, rhyolite more",
+  "gas": "in runny magma gas gets out; in sticky magma it is held until the pressure tears the magma to pieces: ash and pumice",
+  "hazards": "lava flows are mostly slow (basalt under 1 km/h on gentle slopes, over 30 km/h in channels); pyroclastic flows run faster than 80 km/h at 200 to 700 °C; lahars, mud from ash and water, can pass 200 km/h on steep ground and follow valleys; ash travels with the wind",
+  "signs": "small quakes, swelling and gas often come weeks to months before; so people can be moved in time, as at Pinatubo in 1991",
+  "act": "follow the order to leave, early; avoid river valleys and places downwind; in ash fall stay inside with doors and windows shut"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads magma, speed and arrival times from numbers"
+  },
+  "hazard": {
+   "claim": "recognize",
+   "does": "tells which volcanic hazard is described"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "draws a hazard map for an invented volcano and gives reasons"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about volcanoes"
+  }
+ },
+ "errors": {
+  "turns-silica-round": {
+   "looks": "takes much silica for runny magma",
+   "suggests": "more silica means stickier",
+   "next": "honey or water: which holds bubbles?"
+  },
+  "reads-the-wrong-row": {
+   "looks": "takes a neighbor in the table",
+   "suggests": "find the row by the number",
+   "next": "between which two limits does it lie?"
+  },
+  "forgets-hours-and-minutes": {
+   "looks": "mixes hours and minutes",
+   "suggests": "an hour has 60 minutes",
+   "next": "how far does it get in one hour?"
+  },
+  "divides-the-wrong-way": {
+   "looks": "turns distance and speed round",
+   "suggests": "time = distance ÷ speed",
+   "next": "is it longer or shorter than an hour?"
+  },
+  "takes-one-sign-for-all": {
+   "looks": "leaves out one of the two facts, silica or gas",
+   "suggests": "both decide",
+   "next": "what happens to the gas?"
+  },
+  "tell-as-l": {
+   "looks": "puts it under “a lava flow”, wrongly",
+   "suggests": "here no melted rock comes down the slope",
+   "next": "is it glowing liquid, a cloud, mud or dust?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “a pyroclastic flow”, wrongly",
+   "suggests": "the hot, rushing cloud is missing",
+   "next": "how hot and how fast is it?"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “a lahar”, wrongly",
+   "suggests": "water is missing here, or it is not a stream of mud",
+   "next": "is there water in it, and does it follow a valley?"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “falling ash”, wrongly",
+   "suggests": "here nothing comes down from the sky",
+   "next": "does it come from above or along the ground?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "numbers-of-a-volcano",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Key: basalt below 53 % silica, andesite 53 to 63, dacite 63 to 68, rhyolite above 68. A sample has 50 %.",
+      "a": "basalt",
+      "no": {
+       "andesite": "reads-the-wrong-row",
+       "rhyolite": "turns-silica-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Key: basalt below 53 % silica, andesite 53 to 63, dacite 63 to 68, rhyolite above 68. A sample has 60 %.",
+      "a": "andesite",
+      "no": {
+       "dacite": "reads-the-wrong-row",
+       "basalt": "turns-silica-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Key: basalt below 53 % silica, andesite 53 to 63, dacite 63 to 68, rhyolite above 68. St. Helens, 1980: 64 %.",
+      "a": "dacite",
+      "no": {
+       "andesite": "reads-the-wrong-row",
+       "basalt": "turns-silica-round"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Key: basalt below 53 % silica, andesite 53 to 63, dacite 63 to 68, rhyolite above 68. A sample has 74 %.",
+      "a": "rhyolite",
+      "no": {
+       "dacite": "reads-the-wrong-row",
+       "basalt": "turns-silica-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Magma A has 49 % silica, magma B 71 %.",
+      "a": "A",
+      "no": {
+       "B": "turns-silica-round",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Magma A has 66 % silica, magma B 51 %.",
+      "a": "A",
+      "no": {
+       "B": "turns-silica-round",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A has 70 % silica and much gas. B has 70 % and has lost its gas.",
+      "a": "A",
+      "no": {
+       "B": "turns-silica-round",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A has 50 % silica and little gas. B has 50 % and meets ground water.",
+      "a": "B",
+      "no": {
+       "A": "turns-silica-round",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Basalt lava runs 0.5 km/h over a gentle slope. The road is 3 km away.",
+      "a": "in 6 hours",
+      "no": {
+       "in 90 minutes": "divides-the-wrong-way",
+       "in 6 minutes": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lava in a channel runs 30 km/h. The bridge is 10 km away.",
+      "a": "in 20 minutes",
+      "no": {
+       "in 3 hours": "divides-the-wrong-way",
+       "in 33 minutes": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pyroclastic flow runs 80 km/h. The ridge is 8 km away.",
+      "a": "in 6 minutes",
+      "no": {
+       "in 10 minutes": "divides-the-wrong-way",
+       "in 1 hour": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pyroclastic flow runs 120 km/h. The forest edge is 12 km away.",
+      "a": "in 6 minutes",
+      "no": {
+       "in 10 minutes": "divides-the-wrong-way",
+       "in 1 hour": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mudflow runs 60 km/h in a valley. The town is 40 km away.",
+      "a": "in 40 minutes",
+      "no": {
+       "in 90 minutes": "divides-the-wrong-way",
+       "in 100 minutes": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A mudflow runs 40 km/h in a valley. The town is 60 km away.",
+      "a": "in 90 minutes",
+      "no": {
+       "in 40 minutes": "divides-the-wrong-way",
+       "in 24 minutes": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A mudflow is 30 minutes away. Walking up the valley side takes 10.",
+      "a": "20",
+      "no": {
+       "40": "divides-the-wrong-way",
+       "3": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ash drifts with a wind of 50 km/h. The city is 200 km downwind.",
+      "a": "in 4 hours",
+      "no": {
+       "in 15 minutes": "divides-the-wrong-way",
+       "in 150 minutes": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ash drifts east at 40 km/h. The village lies 40 km west.",
+      "a": "not with this wind",
+      "no": {
+       "in 1 hour": "reads-the-wrong-row",
+       "in 2 hours": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Walking: 5 km/h. Basalt lava on a gentle slope: 1 km/h.",
+      "a": "walking",
+      "no": {
+       "the lava": "reads-the-wrong-row",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Running: 15 km/h. A pyroclastic flow: 100 km/h.",
+      "a": "the flow",
+      "no": {
+       "running": "reads-the-wrong-row",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kauai is about 5.5 million years old, the big island less than 1 million.",
+      "a": "the big island",
+      "no": {
+       "Kauai": "reads-the-wrong-row",
+       "both the same": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An island is 10 cm farther from the hot spot each year.",
+      "a": "100 km",
+      "no": {
+       "10 km": "forgets-hours-and-minutes",
+       "1,000 km": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An island was made 3 million years ago and has moved 300 km.",
+      "a": "10",
+      "no": {
+       "100": "divides-the-wrong-way",
+       "1": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Dry rock melts at 1,200 °C, the same rock with water at 900 °C. Here it has 1,000 °C.",
+      "a": "the one with water",
+      "no": {
+       "the dry one": "reads-the-wrong-row",
+       "neither of them": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dry rock melts at 1,200 °C, the same rock with water at 900 °C. Here it has 1,300 °C.",
+      "a": "both of them",
+      "no": {
+       "only the wet one": "reads-the-wrong-row",
+       "only the dry one": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Quakes under a volcano: 5 a day in March, 40 in April, 200 in May.",
+      "a": "magma may be rising",
+      "no": {
+       "the day of the eruption": "reads-the-wrong-row",
+       "nothing at all": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Quakes under a volcano have stopped after two months, and the ground sinks again.",
+      "a": "it may not erupt now",
+      "no": {
+       "it will never erupt": "reads-the-wrong-row",
+       "it erupts today": "turns-silica-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "St. Helens was 2,950 m high before May 18, 1980, and 2,549 m after.",
+      "a": "401 m",
+      "no": {
+       "5,499 m": "divides-the-wrong-way",
+       "41 m": "forgets-hours-and-minutes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Lahar valley: walls 30 m high. A past mudflow reached 20 m up.",
+      "a": "above 30 m",
+      "no": {
+       "at 15 m, near the road": "reads-the-wrong-row",
+       "on the bridge": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A dome of thick lava plugs the vent. Below it the gas pressure grows.",
+      "a": "an explosion",
+      "no": {
+       "a calm lava river": "turns-silica-round",
+       "nothing, for it is shut": "takes-one-sign-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ash weighs 1,000 kg for each cubic meter. On the roof lie 10 cm.",
+      "a": "100 kg",
+      "no": {
+       "10 kg": "forgets-hours-and-minutes",
+       "1,000 kg": "reads-the-wrong-row"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-hazard",
+   "can": "hazard",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "l": "a lava flow",
+     "p": "a pyroclastic flow",
+     "m": "a lahar",
+     "a": "falling ash"
+    },
+    "items": [
+     {
+      "t": "It creeps over the road at walking speed and sets a house on fire.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You could walk away from it, but the garden is lost.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Later it is black rock with ropes and wrinkles.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "In a channel it glows orange and passes 30 km/h.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It reaches the sea, and steam rises where new land grows.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Its front moves a few meters an hour, and tree trunks remain as hollow molds.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It is thin and runs far because it holds little silica.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A month later its crust is black, but a meter down it still glows.",
+      "g": "l",
+      "e": {
+       "p": "tell-as-p",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "At 500 °C it rushes down faster than a car.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A tall ash column collapses, and the slope vanishes in a hot cloud.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It crosses a low ridge as if it were nothing.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "In the year 79 it overran the people of Herculaneum.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nobody can outrun or outdrive it; one must have left before.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It hugs the ground: gas, pumice and broken rock, all hot.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A lava dome breaks off, and a glowing cloud races downhill.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It leaves charred wood under thick, loose pumice.",
+      "g": "p",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m",
+       "a": "tell-as-a"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Rain falls on last year's ash, and the river turns to wet concrete.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The summit snow melts in the heat, and mud roars down the valley.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It carries boulders and bridges 60 km from the peak.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Years after the eruption it still comes with each big storm.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The siren in the valley means: go uphill, not along the river.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Hot or cold, it flows in between the houses and sets hard around them.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A crater lake breaks out, and the stream below thickens with rock.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Sensors along the river feel the ground tremble and warn the town.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "a": "tell-as-a"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Day turns to night, and it crunches between your teeth.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A plane loses its engines at great height.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Flat roofs break under a gray layer after a wet night.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "People stay in, shut the windows and lay wet cloths on the sill.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It drifts with the wind and settles 300 km away.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It covers fields like gray snow, but it does not melt.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Cars should stay put, for it clogs filters and hides the road.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Years later the fields are more fertile for it.",
+      "g": "a",
+      "e": {
+       "l": "tell-as-l",
+       "p": "tell-as-p",
+       "m": "tell-as-m"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hazard-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "basalt, runny, little gas",
+      "w": "to the east",
+      "r": "lava comes first here: slow, so houses may be lost but people can walk away"
+     },
+     {
+      "v": "andesite, sticky, snow on the top",
+      "w": "to the south",
+      "r": "mud can fill both valleys; the ridge is safer than the river bank"
+     },
+     {
+      "v": "dacite with a dome that is growing",
+      "w": "to the north",
+      "r": "hot clouds can race down on the side of the dome; everybody near leaves early"
+     },
+     {
+      "v": "quiet for 400 years, small quakes for a month",
+      "w": "to the west",
+      "r": "quiet does not mean dead; watch the quakes and the swelling and plan now"
+     },
+     {
+      "v": "sticky and rich in gas, close to a large city",
+      "w": "to the northeast",
+      "r": "ash reaches the city: stay inside, keep the roofs clear, and grown-ups do that work"
+     },
+     {
+      "v": "basalt that meets a lake",
+      "w": "to the southeast",
+      "r": "water and magma together can explode; the lake shore is no place to watch"
+     }
+    ]
+   },
+   "materials": "a big sheet of paper; pencil; three colored pencils",
+   "setup": "draw an invented volcano from above, with two rivers, a town in one valley, a village on a ridge, a road and a school | your volcano: {v} | the wind blows mostly {w}",
+   "ask": "color where lava, mud and ash are likely, each in its own color | mark where the town goes if the warning comes, and draw the way with an arrow | check: {r} | which place on your map is safer than it looks, and which is less safe? | write three lines for a notice board: calm, clear, without fear",
+   "watch": [
+    {
+     "see": "you draw the same circle around everything",
+     "means": "each hazard has its own way: valleys, wind, slope",
+     "next": "ask of each: what moves it?"
+    },
+    {
+     "see": "you send people down the valley along the river",
+     "means": "mud takes the same way",
+     "next": "send them uphill and across"
+    },
+    {
+     "see": "the drawing makes you uneasy",
+     "means": "most volcanoes give signs for weeks, and people watch them",
+     "next": "look up whether you live near one at all; most readers do not"
+    }
+   ],
+   "safety": "paper only; if you live near a volcano, the advice of your local officials counts: leave early when told, keep out of river valleys, stay inside during ash fall"
+  },
+  {
+   "id": "mend-the-volcano-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The sinking plate melts and comes up again as lava.",
+      "e": "the water it gives off lowers the melting point of the hot mantle above it; that melts"
+     },
+     {
+      "x": "Lava is the deadliest part.",
+      "e": "people can mostly walk away from it; hot clouds and mudflows are far faster"
+     },
+     {
+      "x": "Under us lies a sea of magma.",
+      "e": "the mantle is almost all solid rock that creeps; only small parts are melted"
+     },
+     {
+      "x": "Big volcanoes explode, small ones flow.",
+      "e": "silica and gas decide; Hawaii's volcanoes are huge and mostly flow"
+     },
+     {
+      "x": "A volcano that has slept for 500 years is dead.",
+      "e": "Pinatubo had been quiet for about 500 years before 1991"
+     },
+     {
+      "x": "Eruptions come without any warning.",
+      "e": "most give signs, such as small quakes and swelling, though not always long before"
+     },
+     {
+      "x": "Ash is soft, like ash from paper.",
+      "e": "it is powdered rock and glass; it scratches, and wet it is heavy"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a film or a friend tells: “{x}”",
+   "ask": "what is right in it? | which fact stands against it? | compare: {e} | write it again in one or two sentences | would the first version put somebody in danger, or only make them wrong?",
+   "watch": [
+    {
+     "see": "you correct only the word “lava”",
+     "means": "look at the reason as well",
+     "next": "say what melts, or what moves"
+    },
+    {
+     "see": "you go from “always” to “never”",
+     "means": "nature seldom works like that",
+     "next": "write “mostly” and name an exception"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is it?",
+  "num.i1.why": "50 lies below 53",
+  "num.i2": "what is it?",
+  "num.i2.why": "60 lies between 53 and 63",
+  "num.i3": "what is it?",
+  "num.i3.why": "64 lies between 63 and 68",
+  "num.i4": "what is it?",
+  "num.i4.why": "74 lies above 68",
+  "num.i5": "which one is runnier?",
+  "num.i5.why": "less silica, less sticky",
+  "num.i6": "which one holds gas longer?",
+  "num.i6.why": "sticky magma holds bubbles",
+  "num.i7": "which one explodes more easily?",
+  "num.i7.why": "without gas sticky lava only squeezes out as a dome",
+  "num.i8": "which one explodes more easily?",
+  "num.i8.why": "water turns to steam in a flash",
+  "num.i9": "when does it arrive?",
+  "num.i9.why": "3 ÷ 0.5 = 6",
+  "num.i10": "when does it arrive?",
+  "num.i10.why": "a third of an hour",
+  "num.i11": "when does it arrive?",
+  "num.i11.why": "8 ÷ 80 = a tenth of an hour",
+  "num.i12": "when does it arrive?",
+  "num.i12.why": "12 ÷ 120 = a tenth of an hour",
+  "num.i13": "when does it arrive?",
+  "num.i13.why": "60 km/h is 1 km each minute",
+  "num.i14": "when does it arrive?",
+  "num.i14.why": "one and a half hours",
+  "num.i15": "how many minutes are there to spare?",
+  "num.i15.why": "30 − 10 = 20, so go up, not along the valley",
+  "num.i16": "when does it get there?",
+  "num.i16.why": "200 ÷ 50 = 4",
+  "num.i17": "when does it get there?",
+  "num.i17.why": "ash goes with the wind",
+  "num.i18": "which is faster?",
+  "num.i18.why": "you can walk away from it, sideways and uphill",
+  "num.i19": "which is faster?",
+  "num.i19.why": "so people must leave before the eruption",
+  "num.i20": "which one lies closer to the hot spot now?",
+  "num.i20.why": "the plate carries the old ones away",
+  "num.i21": "how far after a million years?",
+  "num.i21.why": "10 million cm are 100 km",
+  "num.i22": "how fast, in cm per year?",
+  "num.i22.why": "100 km in a million years are 10 cm a year",
+  "num.i23": "which one melts?",
+  "num.i23.why": "1,000 lies above 900 but below 1,200",
+  "num.i24": "which one melts?",
+  "num.i24.why": "1,300 lies above both",
+  "num.i25": "what does it tell?",
+  "num.i25.why": "it is a warning sign, not a date",
+  "num.i26": "what does it tell?",
+  "num.i26.why": "many times magma stops on the way",
+  "num.i27": "how much lower?",
+  "num.i27.why": "2,950 − 2,549 = 401",
+  "num.i28": "where is it safer?",
+  "num.i28.why": "higher than the highest known mark",
+  "num.i29": "what may follow?",
+  "num.i29.why": "the plug holds until it breaks",
+  "num.i30": "how much for each square meter?",
+  "num.i30.why": "a tenth of a cubic meter; wet ash weighs more",
+  "tell": "which hazard is this?",
+  "tell.l": "melted rock that runs downhill and burns what stands in its way",
+  "tell.p": "a hot cloud of gas, ash and rock that rushes down",
+  "tell.m": "mud of ash and water that follows the valleys",
+  "tell.a": "fine bits of rock that come down from the sky",
+  "tell.r1": "slow, glowing, burning",
+  "tell.r2": "basalt flows are mostly slow",
+  "tell.r3": "a cooled skin of basalt",
+  "tell.r4": "channels keep it hot and fast",
+  "tell.r5": "melted rock against water",
+  "tell.r6": "rock hardened around the trunks",
+  "tell.r7": "runny basalt",
+  "tell.r8": "thick flows cool slowly",
+  "tell.r9": "over 80 km/h, 200 to 700 °C",
+  "tell.r10": "the column gets too heavy and falls",
+  "tell.r11": "it is fast and moves on a cushion of gas",
+  "tell.r12": "hot clouds from Vesuvius",
+  "tell.r13": "too fast and too hot",
+  "tell.r14": "that is what it is made of",
+  "tell.r15": "the gas is set free at once",
+  "tell.r16": "hot and quick",
+  "tell.r17": "water and loose ash",
+  "tell.r18": "melted snow and ash",
+  "tell.r19": "it runs along the river",
+  "tell.r20": "as at Pinatubo after 1991",
+  "tell.r21": "it follows the valley",
+  "tell.r22": "mud, not fire",
+  "tell.r23": "water from the lake",
+  "tell.r24": "so there is time to go up",
+  "tell.r25": "fine rock from above",
+  "tell.r26": "the fine glass melts in the engines",
+  "tell.r27": "wet, it is very heavy",
+  "tell.r28": "fine bits hurt eyes and lungs",
+  "tell.r29": "the lightest of them all travels farthest",
+  "tell.r30": "it is powdered rock",
+  "tell.r31": "driving stirs it up",
+  "tell.r32": "weathered bits release minerals"
+ },
+ "jobs": {
+  "number": "numbers-of-a-volcano",
+  "new place": "which-hazard",
+  "find the error": "mend-the-volcano-claim"
+ },
+ "left_out": {
+  "sticky and runny as words": "volcanoes-basics",
+  "soda bottles": "not needed; the live page asks for a shaken can",
+  "deaths in detail": "only where they explain a rule"
+ },
+ "sources": [
+  "https://pubs.usgs.gov/gip/volc/eruptions.html",
+  "https://www.usgs.gov/programs/VHP/lava-flows-destroy-everything-their-path",
+  "https://www.usgs.gov/programs/VHP/pyroclastic-flows-move-fast-and-destroy-everything-their-path",
+  "https://www.usgs.gov/programs/VHP/lahars-move-rapidly-down-valleys-rivers-concrete",
+  "https://www.ready.gov/volcanoes",
+  "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+  "https://en.wikipedia.org/wiki/1991_eruption_of_Mount_Pinatubo",
+  "https://pubs.usgs.gov/gip/volcus/page42.html"
+ ]
+}

@@ -21,25 +21,33 @@ status: validated
 # Projectile Motion
 
 ## Core Idea
-Projectile motion is the curved path an object follows when launched into the air and affected only by gravity (ignoring air resistance). The key insight is that horizontal and vertical motions are independent: the object moves at a constant horizontal speed while simultaneously accelerating downward due to gravity. This combination of constant horizontal velocity and increasing vertical velocity creates a parabolic path.
+Throw a ball, and two motions go on at once: sideways and up-and-down. Sideways nothing pushes after the throw, so that speed stays the same, if we leave air drag out. Up and down, gravity changes the speed by about 10 m/s in each second. Together they bend the path into an arc. This is projectile motion.
 
 ## How It's Best Learned
-Toss a ball horizontally off a table and observe its curved path. Compare the landing point when you throw it gently vs. hard — the harder throw goes farther horizontally but hits the ground at the same time. Use a video camera or slow-motion replay to see the parabolic arc. Discuss how basketball shots and soccer kicks are real-world examples.
+1. Push one coin off a table edge sideways while another drops straight down beside it. Listen: you hear one click.
+2. Make a table with three columns: time, way sideways, way down.
+3. Sideways it is speed × time. Down from rest it is 5 × seconds × seconds, in meters.
+4. Draw the points on squared paper and join them.
+5. In every problem ask first: which column does the question belong to?
+6. Stuck? Work out the time from the up-and-down column first.
+
+Push the coins gently, and keep everyone away from where they land.
 
 ## Common Misconceptions
-- A projectile's horizontal velocity changes during flight. (Without air resistance, the horizontal velocity remains constant — only the vertical velocity changes due to gravity.)
-- An object dropped straight down reaches the ground sooner than one thrown horizontally from the same height. (They hit the ground at the same time because vertical acceleration is the same for both; the horizontal motion does not affect the vertical fall.)
-- A projectile moves in a straight line until gravity "takes over." (Gravity acts from the instant the object is launched. The curve begins immediately.)
-- A ball thrown at an angle goes up because the throwing force continues to push it upward. (The force of the throw only exists during contact. Once released, only gravity acts on the ball.)
+- “The dropped ball lands first.” Both start downward from zero, so they land together.
+- “It flies straight until the throw runs out, then it falls.” The path bends from the first moment.
+- “The force of the throw carries it on.” No force of the hand is left after it lets go. The ball keeps its sideways speed.
+- “At the top there is no gravity.” It pulls there just as hard. Only the upward speed is zero.
+- “Sideways it gets slower.” Only the air can do that, and here it is left out.
 
 ## Questions
 
 ```yaml
-- question: "A ball is thrown horizontally from a cliff. At the same moment, another ball is dropped straight down from the same height. Which hits the ground first?"
+- question: "Coin A is pushed sideways off a table. At the same moment coin B drops straight down from the same edge. No drag. Which hits the floor first?"
   type: multiple-choice
-  options: ["The dropped ball", "The thrown ball", "They hit at the same time", "It depends on how hard the ball was thrown"]
+  options: ["Coin A, since it was pushed", "Coin B, since its way is shorter", "Neither, they land together", "The one with the larger mass"]
   answer: 2
-  explanation: "Both balls have the same initial vertical velocity (zero) and the same gravitational acceleration. The horizontal throw does not affect vertical fall time, so they hit the ground simultaneously."
+  explanation: "Both start downward from zero and gain 10 m/s each second. A has a longer way but is also faster along it. Without drag, mass does not matter."
 
 - question: "During projectile motion (ignoring air resistance), the horizontal speed of the object remains constant."
   type: true-false
@@ -53,12 +61,26 @@ Toss a ball horizontally off a table and observe its curved path. Compare the la
 ```
 
 ## Explainer
-When a basketball player shoots a three-pointer, the ball traces a beautiful arc through the air. That arc is a **projectile** path, and understanding it requires a powerful idea: the horizontal and vertical parts of the ball's motion are completely independent of each other.
+A ball rolls off a table while another drops from the same edge. Which lands first? Most people say the dropped one. In fact they land together.
 
-Once the ball leaves the player's hands, the only force acting on it (ignoring air resistance) is **gravity**, which pulls straight down. There is no horizontal force. This means the ball's horizontal speed stays exactly the same throughout the flight, while its vertical speed changes constantly — increasing on the way down (or decreasing on the way up, if the ball was launched at an angle).
+Gravity pulls both down in the same way. The sideways motion does not hold the rolling ball up or pull it down.
 
-Here is a thought experiment that reveals this independence. Imagine standing on a cliff holding two balls. You drop one straight down and throw the other horizontally at the same instant. Which one hits the ground first? Surprisingly, they both hit at the same time. The dropped ball falls straight down, while the thrown ball curves outward and downward — but both experience the same vertical acceleration due to gravity. The thrown ball lands farther from the cliff, but not later.
+So keep two columns, one for each motion:
 
-The shape of a projectile's path is a **parabola** — a specific mathematical curve that results from constant horizontal velocity combined with constant vertical acceleration. The launch angle determines the shape: a ball launched straight horizontally makes a half-parabola downward, while a ball launched at an angle makes a symmetric arc that goes up, reaches a peak, and comes back down.
+- **Sideways:** the same speed all the time.
+- **Down:** after 0, 1, 2 and 3 seconds the speed is 0, 10, 20 and 30 m/s. Gravity changes it by 9.8 m/s each second, here rounded to 10.
 
-This independence of horizontal and vertical motion is what makes projectile problems manageable. Instead of trying to analyze the full curved path all at once, you can separate it into two simpler problems: a constant-velocity problem horizontally and a constant-acceleration problem vertically. Solve each one independently, then combine the results to find where and when the projectile lands. It is one of the most elegant problem-solving techniques in physics.
+**A worked example.** A ball leaves a ledge level at 4 m/s and lands after 0.5 s. We leave air drag out.
+
+1. Sideways: 4 × 0.5 = 2 m from the ledge.
+2. Down: 5 × 0.5 × 0.5 = 1.25 m, the height of the ledge.
+3. Downward speed at the end: 10 × 0.5 = 5 m/s.
+4. Sideways speed at the end: still 4 m/s.
+
+**Twice as fast sideways**, at 8 m/s, it lands 8 × 0.5 = 4 m away. It still takes 0.5 s.
+
+**A throw upward at an angle.** The upward speed shrinks by 10 m/s each second. At the top it is zero. Then the ball gains downward speed. If it lands at the height where it began, up and down take equal times.
+
+The arc is called a **parabola**.
+
+**Real air** pushes back. A paper ball drops short of the arc. A small, heavy ball keeps close to it.

@@ -1,0 +1,229 @@
+{
+  "title": "Truth tables",
+  "intro": "You are learning to list every case for sentences P and Q. Then you work out what a longer sentence says in each.",
+  "errors": {
+    "taken-for-true": {
+      "means": "A true letter somewhere in the expression can catch the eye.",
+      "next": "Write the values under the letters and go step by step."
+    },
+    "taken-for-false": {
+      "means": "A false letter or a “not” sign can catch the eye.",
+      "next": "Write the values under the letters and go step by step."
+    },
+    "mixes-and-with-or": {
+      "means": "The signs ∧ (“and”) and ∨ (“or”) look alike.",
+      "next": "Remember: ∧ is true in one row only, and ∨ is false in one row only."
+    },
+    "forgets-the-not": {
+      "means": "The small “not” sign, ¬, is easy to pass over.",
+      "next": "Give the “not” a column of its own."
+    },
+    "turns-the-arrow": {
+      "means": "For the arrow, “true, false” and “false, true” look alike.",
+      "next": "Mark the one false row: first part true, second part false."
+    },
+    "stops-at-a-letter": {
+      "means": "One step of the work can be taken for the end.",
+      "next": "Ask: have I used every sign in the expression?"
+    },
+    "not-for-the-whole": {
+      "means": "The parentheses are easy to pass over.",
+      "next": "Work out the parentheses first, then turn over the whole column."
+    }
+  },
+  "tasks": {
+    "one-row": {
+      "title": "One row",
+      "about": "This checks whether you can work out one row. ¬ is “not,” ∧ is “and,” ∨ is “or,” → is “if ... then.”"
+    },
+    "which-column": {
+      "title": "Which column?",
+      "about": "This checks whether you can work out all four rows of an expression."
+    },
+    "build-a-table": {
+      "title": "Build a table",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "{p}\nThe expression: {x}\n(¬ is “not,” ∧ is “and,” ∨ is “or.”)",
+      "say": "Draw a table with four rows. Write P and Q in the order TT, TF, FT, FF.\nGive each step its own column: each “not,” each pair of parentheses, then the whole.\nFill one column at a time.\nCompare your last column, top to bottom: {c}\nRead the T rows aloud. What does the expression say in one plain sentence?\nCompare: {w}.\nFind another expression with the same last column, or the opposite one.",
+      "watch": [
+        {
+          "see": "If you have only three rows:",
+          "means": "The row where both are false is the one that gets lost.",
+          "next": "Count: two letters give 2 times 2 rows."
+        },
+        {
+          "see": "If you filled in the last column at once:",
+          "means": "A “not” before parentheses makes that go wrong easily.",
+          "next": "Make the extra column."
+        },
+        {
+          "see": "If one row differs:",
+          "means": "The mistake started in an earlier column.",
+          "next": "Go back to the first column that differs and say its rule aloud."
+        },
+        {
+          "see": "If your sentence sounds different from the one given:",
+          "means": "There are many ways to say it.",
+          "next": "Test it: is it true in just the same rows?"
+        }
+      ],
+      "values": {
+        "neither: the lamp is off and the door is shut": "neither one: the lamp is off and the door is shut",
+        "it does not rain, or we stay in; the same column as “if it rains, we stay in”": "it does not rain, or we stay in. “If it rains, we stay in” has the same column",
+        "not both: at least one of them is missing": "not both: the soup is not hot, or the bread is not fresh, or neither"
+      }
+    },
+    "repair-a-table": {
+      "title": "Repair a table",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Somebody worked out {x} for the rows TT, TF, FT, FF.\nTop to bottom they wrote: {c}\n(¬ is “not,” ∧ is “and,” ∨ is “or,” → is “if ... then.”)",
+      "say": "Work it out yourself, with a column for each step.\nOne row is wrong. Which one?\nCompare: {k}.\nWrite the person's thought in one sentence.\nExplain the right value with a small scene, such as: {y}.\nNow make a table with one mistake people really make. Give it to a partner, or check it yourself tomorrow.",
+      "watch": [
+        {
+          "see": "If you found two wrong rows:",
+          "means": "Exactly one row is wrong here.",
+          "next": "Check your own steps in the other row."
+        },
+        {
+          "see": "If you know the right value but not the thought behind the mistake:",
+          "means": "Most mistakes have a sense of their own.",
+          "next": "Ask which everyday meaning of “or,” “if” or “not” slipped in."
+        },
+        {
+          "see": "If your scene fits another row:",
+          "means": "The scene needs to match the row you are explaining.",
+          "next": "Write above it: P true or false? Q true or false?"
+        },
+        {
+          "see": "If your own mistake is only a slip of the pen:",
+          "means": "Little is learned from a slip.",
+          "next": "Take one that comes from everyday talk."
+        }
+      ],
+      "values": {
+        "row 1: “or” is not “only one of them”; both true is true": "row 1. In logic, “or” is also true when both parts are true",
+        "row 3: a false if-part breaks nothing": "row 3. A false if-part breaks nothing",
+        "“if it snows, I will bake”; no snow, and she bakes": "“If it snows, I will bake.” It does not snow, and she bakes",
+        "row 2: P ∧ Q is false there, so “not” makes it true": "row 2. P ∧ Q is false there, so “not” makes it true",
+        "“not both of them came”; only Ada came": "“Not both of them came,” when only Ada came",
+        "row 3: ¬Q is false there, and “and” needs both": "row 3. ¬Q is false there, and “and” needs both parts true",
+        "“neither came”; but Ben was there": "“Neither came,” but Ben was there"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The if-part Q is true, and so is P. So the whole is true.",
+    "g1.r2": "¬P is false. The if-part ¬P is false. Then the arrow is true, whatever comes after it.",
+    "g1.r3": "P ∨ Q is true. “Not” turns that round, so the whole is false.",
+    "g1.r4": "¬Q is true and ¬P is true. The if-part ¬Q is true, and so is ¬P. So the whole is true.",
+    "g1.r5": "¬P is true and ¬Q is true. The if-part ¬P is true, and so is ¬Q. So the whole is true.",
+    "g1.r6": "¬Q is false. Both parts of the “or” are false, so the whole is false.",
+    "g1.r7": "¬P is true and ¬Q is true. One true part is enough for “or,” and here both are true. So the whole is true.",
+    "g1.r8": "The if-part P is false. Then the arrow is true, whatever comes after it.",
+    "g1.r9": "One true part is enough for “or,” and here both are true. So the whole is true.",
+    "g1.r10": "P ∨ Q is false. “Not” turns that round, so the whole is true.",
+    "g1.r11": "P ∨ Q is true. Both parts of the “and” are true, so the whole is true.",
+    "g1.r12": "P ∨ Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+    "g1.r13": "P ∧ Q is false. “Not” turns that round, so the whole is true.",
+    "g1.r14": "¬Q is true. Both parts of the “and” are true, so the whole is true.",
+    "g1.r15": "Both parts of the “and” are false, so the whole is false.",
+    "g1.r16": "P ∧ Q is false and ¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+    "g1.r17": "P → Q is true. Both parts of the “and” are true, so the whole is true.",
+    "g1.r18": "P ∧ Q is false and ¬P is false. Both parts of the “or” are false, so the whole is false.",
+    "g1.r19": "¬Q is false. One true part is enough for “or,” and P is true. So the whole is true.",
+    "g1.r20": "¬P is true. “And” needs two true parts, and Q is false. So the whole is false.",
+    "g1.r21": "¬P is false and ¬Q is true. “And” needs two true parts, and ¬P is false. So the whole is false.",
+    "g1.r22": "P ∧ Q is true. One true part is enough for “or,” and here both are true. So the whole is true.",
+    "g1.r23": "P → Q is false. “Not” turns that round, so the whole is true.",
+    "g1.r24": "¬P is true. Both parts of the “and” are true, so the whole is true.",
+    "g1.r25": "¬Q is false. The if-part P is true, but ¬Q is false. That is the one false case of the arrow.",
+    "g1.r26": "¬P is true and ¬Q is false. The if-part ¬P is true, but ¬Q is false. That is the one false case of the arrow.",
+    "g1.r27": "P ∨ Q is false, P ∧ Q is false and ¬(P ∧ Q) is true. “And” needs two true parts, and P ∨ Q is false. So the whole is false.",
+    "g1.r28": "¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+    "g1.r29": "P ∧ Q is true. “Not” turns that round, so the whole is false.",
+    "g1.r30": "Both parts of the “and” are true, so the whole is true.",
+    "g1.r31": "P → Q is true. “Not” turns that round, so the whole is false.",
+    "g1.r32": "P ∨ Q is true and ¬Q is false. “And” needs two true parts, and ¬Q is false. So the whole is false.",
+    "g1.r33": "P ∧ Q is false. Both parts of the “or” are false, so the whole is false.",
+    "g1.r34": "¬P is true. One true part is enough for “or,” and ¬P is true. So the whole is true.",
+    "g1.r35": "¬Q is false. “And” needs two true parts, and ¬Q is false. So the whole is false.",
+    "g1.r36": "¬Q is true. The if-part P is false. Then the arrow is true, whatever comes after it.",
+    "g1.r37": "¬Q is true and ¬P is false. The if-part ¬Q is true, but ¬P is false. That is the one false case of the arrow.",
+    "g1.r38": "The if-part P is true, but Q is false. That is the one false case of the arrow.",
+    "g1.r39": "P ∨ Q is true, P ∧ Q is false and ¬(P ∧ Q) is true. Both parts of the “and” are true, so the whole is true.",
+    "g1.r40": "¬Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+    "g1.r41": "P → Q is true. “And” needs two true parts, and P is false. So the whole is false.",
+    "g1.r42": "¬P is false and ¬Q is false. Both parts of the “or” are false, so the whole is false.",
+    "g1.r43": "¬P is false. Both parts of the “or” are false, so the whole is false.",
+    "g1.r44": "Both parts of the “or” are false, so the whole is false.",
+    "g1": "¬ means “not,” ∧ “and,” ∨ “or,” → “if ... then.” What comes out in this row? Tap one. Then tap the check mark.",
+    "g1.t": "true",
+    "g1.f": "false",
+    "g2.i1": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i1.why": "It is true only in the row TT.",
+    "g2.i2": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i2.why": "It is false only in the row FF.",
+    "g2.i3": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i3.why": "It is false only in the row TF.",
+    "g2.i4": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i4.why": "It is false only in the row FT.",
+    "g2.i5": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i5.why": "It is true only in the row FT.",
+    "g2.i6": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i6.why": "It is true only in the row TF.",
+    "g2.i7": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i7.why": "It is true only in the row FF.",
+    "g2.i8": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i8.why": "It is false only in the row TF.",
+    "g2.i9": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i9.why": "It is false only in the row FT.",
+    "g2.i10": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i10.why": "It is false only in the row TT.",
+    "g2.i11": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i11.why": "It is false only in the row TT.",
+    "g2.i12": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i12.why": "It is true only in the row FF.",
+    "g2.i13": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i13.why": "It is true only in the row TF.",
+    "g2.i14": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i14.why": "It is false only in the row TT.",
+    "g2.i15": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i15.why": "It is false only in the row FF.",
+    "g2.i16": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i16.why": "It is false only in the row TF.",
+    "g2.i17": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i17.why": "It is false only in the row FT.",
+    "g2.i18": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i18.why": "It is true only in the rows TT and TF.",
+    "g2.i19": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i19.why": "It is true only in the rows TT and TF.",
+    "g2.i20": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i20.why": "It is true only in the row TF.",
+    "g2.i21": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i21.why": "It is false only in the row TF.",
+    "g2.i22": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i22.why": "It is true only in the row TT.",
+    "g2.i23": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which last column does the expression have? Tap one. Then tap the check mark.",
+    "g2.i23.why": "It is true only in the rows TF and FT.",
+    "g2.i24": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i24.why": "Both give T F T T. So they are equivalent, and one can stand for the other.",
+    "g2.i25": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i25.why": "Both give F T T T. So they are equivalent, and one can stand for the other.",
+    "g2.i26": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i26.why": "Both give F F F T. So they are equivalent, and one can stand for the other.",
+    "g2.i27": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i27.why": "Both give F T F F. So they are equivalent, and one can stand for the other.",
+    "g2.i28": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i28.why": "Both give T T T F. So they are equivalent, and one can stand for the other.",
+    "g2.i29": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i29.why": "Both give T T F T. So they are equivalent, and one can stand for the other.",
+    "g2.i30": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i30.why": "Both give F T T T. So they are equivalent, and one can stand for the other.",
+    "g2.i31": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Which expression has the same last column as this one, in all four rows? Tap one. Then tap the check mark.",
+    "g2.i31.why": "Both give T T F F. So they are equivalent, and one can stand for the other.",
+    "g2.i32": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which expression has this column? Tap one. Then tap the check mark.",
+    "g2.i32.why": "It is true in one row only: P false and Q true.",
+    "g2.i33": "¬ is “not,” ∧ is “and,” ∨ is “or.” → is “if ... then.” Rows go TT, TF, FT, FF. Which expression has this column? Tap one. Then tap the check mark.",
+    "g2.i33.why": "It is true when just one of the two is true: the “or” of “soup or salad.”"
+  }
+}

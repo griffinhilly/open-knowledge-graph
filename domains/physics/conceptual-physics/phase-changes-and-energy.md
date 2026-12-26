@@ -24,25 +24,33 @@ status: validated
 # Phase Changes and Energy
 
 ## Core Idea
-When a substance changes phase (solid to liquid, liquid to gas, or the reverse), it absorbs or releases energy without changing temperature. This energy, called latent heat, is used to break or form bonds between particles rather than to increase their speed. The heat of fusion is the energy needed to melt a substance, and the heat of vaporization is the energy needed to boil it. For water, vaporization requires about seven times more energy than melting.
+When a material melts or boils, it takes in energy, but its temperature stays the same. The energy loosens the hold of the particles on each other. Freezing and condensing give the same energy off again. For water, boiling away takes nearly seven times as much as melting. This hidden energy is called latent heat.
 
 ## How It's Best Learned
-A teacher or other grown-up, with goggles on, heats ice from well below 0°C in a heat-proof beaker on a hot plate; learners read or hear the temperature from a distance and graph it over time. No hands or faces go over the steam, and the grown-up turns the plate off before the beaker boils dry. Or use a ready data table. Observe the flat plateaus where temperature stays constant during melting (0°C) and boiling (100°C) even though heat is being added continuously. Calculate the energy needed for each stage of the process.
+1. Half fill a clear plastic cup with ice and pour cool water over it. Stir, and read a thermometer without mercury every 5 minutes.
+2. Go on until 15 minutes after the last ice has gone.
+3. Draw temperature against time: first flat, then rising.
+4. For boiling, use the numbers in the lesson: the line is flat at 100 °C.
+5. For sums, multiply kilograms by 334 for melting and by 2,260 for boiling away. That gives kilojoules.
+6. Stuck? Ask whether two states are there at the same time. Then the line is flat.
+
+Take the ice with a spoon. Heat nothing: boiling and steam stay on paper.
 
 ## Common Misconceptions
-- Temperature always rises when you add heat. (During a phase change, temperature stays constant. All added energy goes into changing the particle arrangement, not increasing kinetic energy.)
-- Boiling water is hotter than 100°C. (At standard atmospheric pressure, water boils at 100°C and stays at 100°C throughout the boiling process, no matter how long you heat it.)
-- Steam at 100°C and water at 100°C have the same energy. (Steam has much more energy because of the latent heat of vaporization absorbed during boiling — this is why steam burns are worse than hot water burns.)
-- Melting and boiling require the same amount of energy. (For water, the heat of vaporization (2,260 kJ/kg) is about 6.7 times greater than the heat of fusion (334 kJ/kg). Breaking molecules completely apart requires far more energy than just loosening them.)
+- “Heat always raises the temperature.” Not while something melts or boils.
+- “Boiling water gets hotter on a higher flame.” It only boils away faster.
+- “Steam at 100 °C is like water at 100 °C.” It holds about 2,260 kJ more in each kilogram. That is why steam burns so badly.
+- “Freezing takes in cold.” Freezing gives off energy.
+- “Melting and boiling take the same energy.” It is 334 against about 2,260 kJ for each kilogram.
 
 ## Questions
 
 ```yaml
-- question: "While ice is melting at 0°C, what happens to the heat energy being added?"
+- question: "Ice at 0 °C melts in a warm room. Where does the energy from the room go?"
   type: multiple-choice
-  options: ["It increases the temperature of the ice", "It escapes to the surroundings", "It breaks bonds between water molecules, changing solid to liquid", "It is stored as kinetic energy in the ice"]
-  answer: 2
-  explanation: "During melting, added heat energy goes into breaking the intermolecular bonds that hold the solid structure together. Temperature remains at 0°C until all the ice has melted."
+  options: ["Into faster motion of the molecules", "Into loosening their mutual hold", "Back into the room, as cold air", "Nowhere: no energy comes in at 0 °C"]
+  answer: 1
+  explanation: "The temperature stays at 0 °C, so the molecules do not get faster on average. The energy loosens the fixed order of the ice."
 
 - question: "Steam at 100°C can cause a worse burn than liquid water at 100°C."
   type: true-false
@@ -56,12 +64,29 @@ A teacher or other grown-up, with goggles on, heats ice from well below 0°C in 
 ```
 
 ## Explainer
-Picture a pot of ice heating on a stove while a thermometer tracks its temperature. The graph shows something surprising. The temperature rises steadily through the frozen phase, then **stops rising** when the ice begins to melt. Heat keeps flowing in from the stove, but the temperature stays stubbornly at 0°C until every last bit of ice has melted. Then the temperature starts climbing again through the liquid phase — until it reaches 100°C, where it stops once more as the water boils. Temperature holds at 100°C until all the liquid has become steam.
+A glass of ice water stands on a warm day. Heat comes in all the time, yet the water stays near 0 °C until the last ice has gone. Where does the heat go?
 
-Those flat spots on the temperature graph reveal one of the most important ideas in thermal physics: **energy and temperature are not the same thing**. During a phase change, all the heat energy you add goes into rearranging how the molecules are connected — breaking the rigid bonds of a solid to create the flowing structure of a liquid, or tearing molecules completely free from each other to create a gas. This energy is called **latent heat** (from the Latin word for "hidden") because it is absorbed without any visible temperature change.
+In ice, the water **molecules**, the tiny pieces of water, hold each other in a fixed order. To melt the ice, that hold must be loosened. This takes energy. The molecules do not get faster, so the temperature stays.
 
-The energy required to melt a substance is called the **heat of fusion** (L_f). For water, it is about **334 kJ/kg** — meaning it takes 334,000 joules to melt 1 kg of ice at 0°C into water at 0°C. The energy required to boil a substance is the **heat of vaporization** (L_v). For water, this is a whopping **2,260 kJ/kg** — nearly seven times more than melting. The formula for phase-change energy is simple: **Q = mL**, where m is mass and L is the appropriate latent heat.
+This energy is called **latent heat**. Latent means hidden.
 
-Why does vaporization require so much more energy? When ice melts, molecules loosen from their fixed positions but remain close together, still attracted to one another. Only some bonds are broken. When water boils, molecules must completely separate and fly apart, overcoming all remaining attractive forces. Tearing molecules completely free takes far more energy than merely loosening them.
+For water at normal air pressure:
 
-This has practical consequences. **Steam burns** are far worse than hot water burns because when steam at 100°C condenses on your skin, it releases all that latent heat of vaporization directly into your tissue — on top of then being hot water at 100°C. Similarly, sweating cools you so effectively because each gram of sweat that evaporates absorbs about 2,260 joules of heat from your skin. Phase changes are nature's most powerful way of absorbing and releasing large quantities of energy, and understanding them is essential for everything from weather prediction to cooking to industrial cooling systems.
+- Melting takes 334 kJ for each kilogram, at 0 °C.
+- Boiling away takes about 2,260 kJ for each kilogram, at 100 °C.
+
+**A worked example.** You turn 1 kg of ice at −10 °C into water at 20 °C.
+
+1. Warm the ice: 1 × 2.1 × 10 = 21 kJ. Ice takes 2.1 kJ for each kilogram and degree, and water takes 4.2.
+2. Melt it: 334 kJ.
+3. Warm the water: 1 × 4.2 × 20 = 84 kJ.
+
+Together that is 21 + 334 + 84 = 439 kJ. Most of it goes into melting.
+
+**Backward,** freezing and condensing give the same amounts off. Farmers spray fruit trees on frosty nights. The freezing water keeps the blossoms near 0 °C.
+
+**Sweat** takes energy from your skin when it dries. That cools you.
+
+**Steam** hands over its hidden energy when it condenses on skin. So keep your hands and face out of it.
+
+High on a mountain, water boils below 100 °C, since the air presses less.

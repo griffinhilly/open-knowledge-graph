@@ -1,0 +1,124 @@
+{
+ "title": "Ratios in right triangles",
+ "intro": "You are learning to name the sides of a right triangle and to see what their ratios depend on.",
+ "errors": {
+  "loses-the-right-angle": {
+   "means": "The hypotenuse lies across from the right angle and is the longest side.",
+   "next": "Find the right angle first."
+  },
+  "mixes-up-the-two-legs": {
+   "means": "The opposite side does not touch the named angle.",
+   "next": "Put a finger on the angle and find the side it does not touch."
+  },
+  "takes-the-long-side-for-the-neighbor": {
+   "means": "Two sides touch the angle, and the longer one is the hypotenuse.",
+   "next": "Ask which of the two ends at the right angle."
+  }
+ },
+ "tasks": {
+  "opposite-adjacent-hypotenuse": {
+   "title": "Name the side",
+   "about": "This checks that you can name a side as seen from an angle."
+  },
+  "two-ratios-from-a-drawing": {
+   "title": "Ratios from a drawing",
+   "about": "This checks that you can read sine and cosine from a drawing."
+  },
+  "three-sizes-one-angle": {
+   "title": "Three sizes, one angle",
+   "materials": "a sheet of paper, a ruler, a protractor, a pencil, a calculator",
+   "setup": "Draw a long flat line and, from its left end A, a ray at {d}. Mark points {x} from A. Go straight up from each to the ray.",
+   "say": "1. Guess: in which triangle is opposite / adjacent largest?\n2. Measure the upright sides. Check: {o}.\n3. Divide each by its flat side. Check: about {r}.\n4. Measure the slanted sides. Divide opposite by hypotenuse (about {s}).\n5. Why are the triangles similar (AA), and the ratios equal?\n6. Make the angle larger. What happens to the ratio?\n7. Where else could you use this number?",
+   "watch": [
+    {
+     "see": "If your ratios differ in the second decimal:",
+     "means": "You measured to about half a millimeter.",
+     "next": "Say which triangle gives the best value, and why."
+    },
+    {
+     "see": "If you expected the largest triangle to have the largest ratio:",
+     "means": "Both sides were multiplied by the same number.",
+     "next": "Compare 2 · 3 divided by 2 · 5 with 3 divided by 5."
+    },
+    {
+     "see": "If you called the slanted side adjacent:",
+     "means": "It touches the angle, but it is the hypotenuse.",
+     "next": "Find the side across from the right angle."
+    },
+    {
+     "see": "When your reason is AA, from the right angle and the shared angle:",
+     "means": "Each ratio belongs to the angle.",
+     "next": "Think about what a table for all angles would need."
+    }
+   ]
+  },
+  "who-is-right": {
+   "title": "Who is right?",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "Somebody says:\n{w}",
+   "say": "1. Draw triangle ABC with the right angle at C and sides 3, 4 and 5 cm. Write opposite, adjacent and hypotenuse, seen from A.\n2. Is the speaker right? Test it with your triangle.\n3. Answer in two sentences. Check: {a}\n4. Write a true sentence that sounds almost the same.",
+   "watch": [
+    {
+     "see": "If your answer is only yes or no:",
+     "means": "A reason uses the names of the sides.",
+     "next": "Say which two sides are divided."
+    },
+    {
+     "see": "If you wrote the names once for both angles:",
+     "means": "The names belong to one angle.",
+     "next": "Write them again, seen from B, in another color."
+    },
+    {
+     "see": "If you used a triangle without a right angle:",
+     "means": "Then no side is the hypotenuse.",
+     "next": "Find the right angle first."
+    }
+   ],
+   "values": {
+    "no: both sides are doubled, the ratio stays": "No. Both sides are doubled, so the ratio stays.",
+    "no: it is opposite A, but adjacent to B": "No. It is opposite A, but adjacent to B.",
+    "no: the names and the table need a right angle": "No. The names and the table need a right angle.",
+    "yes: the hypotenuse is the longest side, so opposite/hypotenuse is less than 1 for an acute angle": "Yes. The hypotenuse is the longest side, so for an acute angle opposite/hypotenuse is less than 1."
+   }
+  }
+ },
+ "lines": {
+  "side": "Which side is it, seen from the angle that is named? Tap one. Then tap the check mark.",
+  "side.opp": "It lies across from the angle and does not touch it.",
+  "side.adj": "It joins the angle and the right angle.",
+  "side.hyp": "It lies across from the right angle.",
+  "side.w1": "BC does not touch A.",
+  "side.w2": "AC does not touch B.",
+  "side.w3": "PR does not touch Q.",
+  "side.w4": "XY does not touch Z.",
+  "side.w5": "The wall does not touch the foot of the ladder.",
+  "side.w6": "The height stands at the far end.",
+  "side.w7": "The floor does not touch the top.",
+  "side.w8": "The side 3 does not touch this corner.",
+  "side.w9": "The side 12 does not touch this corner.",
+  "side.w10": "The height is measured under the kite, away from your hand.",
+  "side.w11": "The tree stands at the other end of the shadow.",
+  "side.w12": "AC touches A and ends at the right angle.",
+  "side.w13": "BC touches B and ends at the right angle.",
+  "side.w14": "PQ touches Q and ends at the right angle.",
+  "side.w15": "YZ touches Z and ends at the right angle.",
+  "side.w16": "The floor touches the foot and ends at the right angle.",
+  "side.w17": "The wall touches the top and ends at the right angle.",
+  "side.w18": "The floor begins at the low end and runs to the right angle.",
+  "side.w19": "4 touches this corner and is not the longest.",
+  "side.w20": "5 touches this corner and is not the longest.",
+  "side.w21": "The shadow runs from its tip to the right angle at the tree.",
+  "side.w22": "It starts at your hand and ends at the right angle.",
+  "side.w23": "AB does not touch C, where the right angle is.",
+  "side.w24": "From B it is the same side as from A: the longest one.",
+  "side.w25": "QR does not touch P.",
+  "side.w26": "XZ does not touch Y.",
+  "side.w27": "The right angle is between wall and floor. The ladder lies across from it.",
+  "side.w28": "The board lies across from the right angle.",
+  "side.w29": "It is the longest side.",
+  "side.w30": "It is the longest side.",
+  "side.w31": "The right angle is on the ground below the kite.",
+  "side.w32": "The right angle of each half is at the corner across.",
+  "side.w33": "It lies across from the right angle at the foot of the tree."
+ }
+}

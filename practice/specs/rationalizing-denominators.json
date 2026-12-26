@@ -1,0 +1,592 @@
+{
+ "topic": "rationalizing-denominators",
+ "learner": "self",
+ "understand": {
+  "one": "multiply top and bottom by the same root; that is times 1, so the value stays",
+  "root": "√3 · √3 = 3 takes the root out of the bottom",
+  "pair": "for 2 + √3 use its partner 2 − √3: the middle terms cancel",
+  "why": "the form is a custom that makes numbers easy to compare; 1/√2 was not wrong",
+  "last": "at the end divide top and bottom by a common factor"
+ },
+ "can": {
+  "times": {
+   "claim": "produce",
+   "does": "multiplies roots, the step that clears a denominator"
+  },
+  "rat": {
+   "claim": "produce",
+   "does": "writes a fraction without a root in the denominator"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses what to multiply by, keeps the value and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "divides by hand in both forms and says why the value stays"
+  }
+ },
+ "errors": {
+  "multiplies-the-bottom-only": {
+   "looks": "multiplies the denominator only",
+   "suggests": "that changes the value of the fraction",
+   "next": "do the same to the top"
+  },
+  "squares-the-fraction": {
+   "looks": "squares top and bottom",
+   "suggests": "squaring changes the value, unless it is 0 or 1",
+   "next": "compare the decimals before and after"
+  },
+  "uses-the-same-sum-again": {
+   "looks": "multiplies by the same sum instead of the partner",
+   "suggests": "the middle terms double instead of canceling",
+   "next": "change the sign between the two parts"
+  },
+  "cancels-inside-the-root": {
+   "looks": "shortens a number outside with one inside a root",
+   "suggests": "the root is taken of the number inside only",
+   "next": "write the root as a decimal"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "multiplies-by-the-number-inside": {
+   "looks": "multiplies by the number inside the root",
+   "suggests": "then the root is still below",
+   "next": "multiply by the root itself"
+  },
+  "multiplies-the-top-only": {
+   "looks": "multiplies the top and forgets to divide",
+   "suggests": "the bottom must change as well",
+   "next": "write both new numbers"
+  },
+  "divides-by-the-number-inside": {
+   "looks": "divides by the number inside as if there were no root",
+   "suggests": "√3 is about 1.73, not 3",
+   "next": "multiply top and bottom by the root"
+  },
+  "uses-a-larger-root-than-needed": {
+   "looks": "takes a longer way than needed",
+   "suggests": "it leads there, but leaves more to simplify",
+   "next": "simplify the root below first"
+  },
+  "uses-a-single-root-for-a-sum": {
+   "looks": "uses one root for a denominator with two parts",
+   "suggests": "the other part then gets a root",
+   "next": "use the partner with the other sign"
+  },
+  "thinks-the-form-is-the-value": {
+   "looks": "takes another form for another number",
+   "suggests": "multiplying by 1 changes only the look",
+   "next": "work out both decimals"
+  },
+  "forgets-the-zero-below": {
+   "looks": "allows 0 in the denominator",
+   "suggests": "dividing by 0 has no value",
+   "next": "put b = 0 in"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where something is added",
+   "suggests": "plus joins or counts, times is another step",
+   "next": "say in words what is done with the numbers, then do just that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-root-times-itself",
+   "can": "times",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times"
+    ]
+   }
+  },
+  {
+   "id": "no-root-below",
+   "can": "rat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rationalize"
+    ]
+   }
+  },
+  {
+   "id": "times-one-in-disguise",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rati",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1/√5",
+      "a": "√5",
+      "no": {
+       "5": "multiplies-by-the-number-inside",
+       "1/√5": "squares-the-fraction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1/√5",
+      "a": "√5/5",
+      "no": {
+       "1/5": "multiplies-the-bottom-only",
+       "√5": "multiplies-the-top-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "6/√3",
+      "a": "2√3",
+      "no": {
+       "2": "divides-by-the-number-inside",
+       "6√3": "multiplies-the-top-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "10/√2",
+      "a": "5√2",
+      "no": {
+       "5": "divides-by-the-number-inside",
+       "10√2": "multiplies-the-top-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "√2/√3",
+      "a": "√6/3",
+      "no": {
+       "√2/3": "multiplies-the-bottom-only",
+       "2/3": "squares-the-fraction"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "√7/√7",
+      "a": "1",
+      "no": {
+       "7": "multiplies-the-top-only",
+       "√7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "√6/2",
+      "a": "No, the 6 is under the root.",
+      "no": {
+       "Yes, it is √3.": "cancels-inside-the-root",
+       "Yes, it is 3.": "cancels-inside-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "4√6/2",
+      "a": "2√6",
+      "no": {
+       "2√3": "cancels-inside-the-root",
+       "4√3": "cancels-inside-the-root"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1/√8",
+      "a": "√2",
+      "no": {
+       "√8": "uses-a-larger-root-than-needed",
+       "√4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1/√8",
+      "a": "√2/4",
+      "no": {
+       "√8/4": "multiplies-the-top-only",
+       "√2/8": "multiplies-the-bottom-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "3/(2√5)",
+      "a": "√5",
+      "no": {
+       "2": "may-be-guessing",
+       "5": "multiplies-by-the-number-inside"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1/(3 + √2)",
+      "a": "3 − √2",
+      "no": {
+       "√2": "uses-a-single-root-for-a-sum",
+       "3 + √2": "uses-the-same-sum-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(5 + √3)(5 − √3)",
+      "a": "22",
+      "no": {
+       "28": "takes-the-wrong-sign",
+       "25 − 10√3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(5 + √3)(5 + √3)",
+      "a": "It stays: 28 + 10√3.",
+      "no": {
+       "It goes: 28.": "squares-each-part-only",
+       "It goes: 22.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1/(√5 − 2)",
+      "a": "√5 + 2",
+      "no": {
+       "√5 − 2": "may-be-guessing",
+       "(√5 + 2)/3": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "2/(√3 + 1)",
+      "a": "√3 − 1",
+      "no": {
+       "2√3 − 2": "multiplies-the-top-only",
+       "√3 + 1": "uses-the-same-sum-again"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Deb: 1/√2 is a wrong answer.",
+      "a": "No, only the form differs.",
+      "no": {
+       "Yes, √2/2 is another number.": "thinks-the-form-is-the-value",
+       "Yes, a root must never stand below.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Tia: 1/√2 is smaller than √2/2, since 1 is less than √2.",
+      "a": "The bottoms differ too.",
+      "no": {
+       "Nothing, Tia is right.": "thinks-the-form-is-the-value",
+       "1 is greater than √2.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 divided by 1.414, and 1.414 divided by 2",
+      "a": "the second",
+      "no": {
+       "the first": "may-be-guessing",
+       "both are the same work": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You square 1/√3 and get 1/3.",
+      "a": "No, the value has changed.",
+      "no": {
+       "Yes, the root is gone.": "squares-the-fraction",
+       "Yes, but only for 3.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1/√9",
+      "a": "write 1/3 at once",
+      "no": {
+       "multiply by √9/√9": "uses-a-larger-root-than-needed",
+       "multiply by 9/9": "multiplies-by-the-number-inside"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "√(3/5)",
+      "a": "√15/5",
+      "no": {
+       "√3/5": "multiplies-the-bottom-only",
+       "√15": "multiplies-the-top-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "a/√b",
+      "a": "greater than 0",
+      "no": {
+       "0 or greater": "forgets-the-zero-below",
+       "any number": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 4/√6\nLine 2: 4√6/6\nLine 3: 2√6/3",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 9/√3\nLine 2: 9/3\nLine 3: 3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 5/√10\nLine 2: 5√10/10\nLine 3: 5",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 1/(4 + √7)\nLine 2: (4 − √7)/(16 + 7)\nLine 3: (4 − √7)/23",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A rectangle has the area 6 square cm and one side √3 cm.",
+      "a": "2√3 cm",
+      "no": {
+       "6√3 cm": "multiplies-the-top-only",
+       "2 cm": "divides-by-the-number-inside"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1/√2 + 1/√2",
+      "a": "√2",
+      "no": {
+       "2√2": "multiplies-the-top-only",
+       "1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "12/√n = 4√3",
+      "a": "3",
+      "no": {
+       "9": "divides-by-the-number-inside",
+       "27": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-is-easier",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1/√2",
+      "r": "2",
+      "t": "1",
+      "d": "1.414",
+      "f": "√2/2",
+      "h": "1.414 divided by 2",
+      "v": "0.71"
+     },
+     {
+      "n": "1/√3",
+      "r": "3",
+      "t": "1",
+      "d": "1.732",
+      "f": "√3/3",
+      "h": "1.732 divided by 3",
+      "v": "0.58"
+     },
+     {
+      "n": "3/√5",
+      "r": "5",
+      "t": "3",
+      "d": "2.236",
+      "f": "3√5/5",
+      "h": "3 times 2.236, divided by 5",
+      "v": "1.34"
+     },
+     {
+      "n": "2/√3",
+      "r": "3",
+      "t": "2",
+      "d": "1.732",
+      "f": "2√3/3",
+      "h": "2 times 1.732, divided by 3",
+      "v": "1.15"
+     },
+     {
+      "n": "2/√5",
+      "r": "5",
+      "t": "2",
+      "d": "2.236",
+      "f": "2√5/5",
+      "h": "2 times 2.236, divided by 5",
+      "v": "0.89"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; no calculator until the last step",
+   "setup": "the number is {n}; √{r} is about {d}",
+   "ask": "way one: write {n} as a long division, {t} divided by {d}, and do it by hand to two decimals | way two: multiply top and bottom by √{r}; write the new fraction: {f} | now work it out by hand: {h} | compare both results: about {v} | which one was less work? | write why multiplying by √{r}/√{r} cannot change the number | check with a calculator if you have one",
+   "watch": [
+    {
+     "see": "the two results are far apart",
+     "means": "the top or the bottom was forgotten",
+     "next": "write √{r}/√{r} as a whole fraction beside {n}"
+    },
+    {
+     "see": "they differ in the last digit",
+     "means": "{d} is rounded",
+     "next": "that is fine"
+    },
+    {
+     "see": "the reason given is “because it is the rule”",
+     "means": "the point is still missing",
+     "next": "what number is √{r} divided by √{r}?"
+    },
+    {
+     "see": "both fit and the reason is clear",
+     "means": "you know why the form was invented",
+     "next": "try 1/√7, with √7 about 2.646"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks with a sum such as 2 + √3 below": "no generator; six items have them",
+  "letters under the root": "later algebra"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/9-5-divide-square-roots"
+ ],
+ "lines": {
+  "rati.i1": "What do you multiply top and bottom by, so that no root is left below? Tap one. Then tap the check mark.",
+  "rati.i1.why": "√5 · √5 = 5, so the root below is gone.",
+  "rati.i2": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i2.why": "Times √5/√5, which is 1.",
+  "rati.i3": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i3.why": "6√3/3, then divide 6 by 3.",
+  "rati.i4": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i4.why": "10√2/2.",
+  "rati.i5": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rati.i5.why": "√2 · √3 = √6 and √3 · √3 = 3.",
+  "rati.i6": "What number is it? Tap one. Then tap the check mark.",
+  "rati.i6.why": "A number divided by itself. That is why multiplying by it changes nothing.",
+  "rati.i7": "Can the 6 and the 2 be shortened? Tap one. Then tap the check mark.",
+  "rati.i7.why": "√6/2 is about 1.22, √3 about 1.73.",
+  "rati.i8": "What does it come to? Tap one. Then tap the check mark.",
+  "rati.i8.why": "The 4 stands outside, so 4/2 = 2.",
+  "rati.i9": "What is the smallest root that clears the bottom? Tap one. Then tap the check mark.",
+  "rati.i9.why": "√8 · √2 = √16 = 4. √8 works too, but it leaves more to shorten.",
+  "rati.i10": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i10.why": "√8/8 with √8 = 2√2 gives 2√2/8.",
+  "rati.i11": "What do you multiply top and bottom by? Tap one. Then tap the check mark.",
+  "rati.i11.why": "Then the bottom is 2 · 5 = 10 and the fraction 3√5/10.",
+  "rati.i12": "What do you multiply top and bottom by? Tap one. Then tap the check mark.",
+  "rati.i12.why": "(3 + √2)(3 − √2) = 9 − 2 = 7. With √2 the bottom is 3√2 + 2.",
+  "rati.i13": "What number is it? Tap one. Then tap the check mark.",
+  "rati.i13.why": "25 − 5√3 + 5√3 − 3.",
+  "rati.i14": "What happens to the root? Tap one. Then tap the check mark.",
+  "rati.i14.why": "25 + 5√3 + 5√3 + 3. The middle terms add up.",
+  "rati.i15": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i15.why": "The bottom becomes 5 − 4 = 1.",
+  "rati.i16": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i16.why": "2(√3 − 1) over 3 − 1 = 2.",
+  "rati.i17": "What is fair to say? Tap one. Then tap the check mark.",
+  "rati.i17.why": "Both are about 0.707. Many books ask for the form without a root below.",
+  "rati.i18": "What does Tia forget? Tap one. Then tap the check mark.",
+  "rati.i18.why": "√2 is also less than 2. One is the other times √2/√2, so they are equal.",
+  "rati.i19": "Which is easier by hand? Tap one. Then tap the check mark.",
+  "rati.i19.why": "Halving 1.414 gives 0.707 at once. This is an old reason for the custom.",
+  "rati.i20": "Is this a way to clear the bottom? Tap one. Then tap the check mark.",
+  "rati.i20.why": "1/√3 is about 0.58, 1/3 about 0.33.",
+  "rati.i21": "What is the quickest way? Tap one. Then tap the check mark.",
+  "rati.i21.why": "√9 is the whole number 3. No trick is needed.",
+  "rati.i22": "What is it without a root below? Tap one. Then tap the check mark.",
+  "rati.i22.why": "√3/√5, times √5/√5.",
+  "rati.i23": "What must b be? Tap one. Then tap the check mark.",
+  "rati.i23.why": "No root of a negative number here, and no 0 in the bottom.",
+  "rati.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i24.why": "Times √6/√6, then 4/6 = 2/3.",
+  "rati.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i25.why": "Only the bottom was multiplied. It is 9√3/3 = 3√3.",
+  "rati.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i26.why": "√10/10 is not 1. Shorten 5/10: √10/2.",
+  "rati.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rati.i27.why": "√7 · (−√7) = −7, so the bottom is 16 − 7 = 9.",
+  "rati.i28": "How long is the other side? Tap one. Then tap the check mark.",
+  "rati.i28.why": "6/√3 = 6√3/3.",
+  "rati.i29": "What does it come to? Tap one. Then tap the check mark.",
+  "rati.i29.why": "√2/2 + √2/2 is one whole √2.",
+  "rati.i30": "What is n? Tap one. Then tap the check mark.",
+  "rati.i30.why": "12√3/3 = 4√3."
+ }
+}

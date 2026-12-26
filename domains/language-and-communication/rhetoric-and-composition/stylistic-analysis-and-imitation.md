@@ -24,59 +24,93 @@ status: validated
 # Stylistic Analysis and Imitation
 
 ## Core Idea
-Stylistic imitation involves studying how successful writers construct sentences, choose words, and structure paragraphs, then deliberately practicing those patterns in your own writing. By analyzing and imitating the style of master writers, you internalize the rhetorical choices that create specific effects. This method develops stylistic flexibility and helps you expand your own compositional repertoire.
+A style is made of choices that come back. Sentences may be long or short, and words may return. To describe a style, name the choice and prove it with a word or a number. Then ask what it does there, for example whether it makes you wait. To learn a style, write on your own subject after the same choices.
 
 ## How It's Best Learned
-Select a brief passage from a writer whose style you admire. Analyze the passage for syntactic patterns, diction choices, and rhythm. Then write an original passage on a different topic that imitates these stylistic features. Compare your imitation to the original and to classmates' work to see how the same patterns serve different purposes.
+1. Take five sentences that you like.
+2. Count the words in each. Mark the main clause: first, last or split.
+3. Underline what returns: a word, an opening or a picture.
+4. Write one statement with proof, such as “Four of five sentences begin with ‘I.’”
+5. Change one choice and see what is lost.
+6. Write two sentences on another subject after the same choices.
+7. Write the name of the model under them.
+
+If you are stuck, finish “The sentence makes me wait, because …” or “It stops me, because …”
+
+You can do all of this alone, or swap sentences with a partner.
 
 ## Common Misconceptions
-Imitation is not copying; it's learning underlying principles. Another misconception is that there's one 'correct' way to imitate a style; successful imitation adapts patterns to new contexts.
+- “Style is decoration.” “Grandpa salted the soup. He tasted it. He salted the soup.” The repeating tells us something.
+- “‘Lively’ describes a style.” It names your impression; add the word or number behind it.
+- “One finds the writer’s character in a sentence.” One finds choices; the person is another matter.
+- “After three passages I know how this writer always writes.” You know it for these three.
+- “Imitating means taking the same subject.” On another subject you see what is build and what is content.
 
 ## Questions
 
 ```yaml
-- question: "A student imitates Joan Didion's style by writing a new passage on a different subject using Didion's characteristic fragments, long accumulating clauses, and concrete detail placed against abstraction. What has the student produced?"
+- question: "“Low in the water, with its sail torn, the boat came in.” Where does the main clause stand?"
   type: multiple-choice
   options:
-    - "A plagiarized version of Didion's work, since the structural patterns are borrowed"
-    - "An original passage that enacts Didion's syntactic architecture with entirely new content"
-    - "A paraphrase of Didion that replaces her subject matter with a new one"
-    - "A summary of Didion's stylistic choices rather than a demonstration of them"
+    - "at the start"
+    - "at the end"
+    - "split in two by the sail"
+    - "nowhere, for it is missing"
   answer: 1
-  explanation: "Stylistic imitation separates structure from content: the subject is entirely the student's own, while the sentence-level architecture (fragment patterns, clause structure, rhythm, concrete-to-abstract movement) is borrowed for practice. This is neither plagiarism nor paraphrase — it is enacting a style on new material, which reveals that style is a transferable set of choices that can be abstracted from any particular content."
+  explanation: "“The boat came in” could stand alone, and it comes last. The details before it make you wait."
 
-- question: "What does repeated stylistic imitation develop that simply reading many authors closely does not?"
+- question: "Which statement about a passage can be checked by others?"
   type: multiple-choice
   options:
-    - "A larger vocabulary of literary terms for describing prose effects"
-    - "Kinesthetic knowledge of how stylistic choices feel when you produce them — building a personal repertoire of moves you can deploy intentionally"
-    - "A more accurate memory of the original passages you studied"
-    - "The ability to identify which author wrote an anonymous passage"
-  answer: 1
-  explanation: "Reading analyzes style from the outside — you can identify what a writer does but haven't necessarily felt what it's like to make those choices. Imitation forces you to enact the choices, building the kind of embodied, procedural knowledge that reading alone doesn't produce. After imitating many models, you develop meta-awareness: you begin to perceive your own writing as a set of active choices rather than a stream of words."
+    - "The passage has a lively and warm style."
+    - "The writer was in a good mood that day."
+    - "Four of its five sentences open with “I.”"
+    - "The passage makes you feel that you are there."
+  answer: 2
+  explanation: "Anyone can count the openings. The other three are impressions or guesses about the person."
 
-- question: "Stylistic imitation threatens a writer's originality by filling their writing with borrowed patterns."
+- question: "Three passages by one writer end with a short sentence, so this writer always ends short."
   type: true-false
   answer: false
-  explanation: "The opposite is true: stylistic imitation is a precondition for originality. You cannot make deliberate stylistic choices until you know what choices are available. Writers who imitate many models selectively absorb patterns that resonate with their sensibility and discard others, eventually developing a personal repertoire — not a patchwork of borrowed styles but characteristic moves used with intention."
+  explanation: "Three cases show a habit in these three. About the rest you do not know yet."
 
-- question: "Style is transferable because it consists of structural choices that can be separated from the specific content of any passage."
+- question: "If you change the order “details first, main clause last,” the facts can stay the same."
   type: true-false
   answer: true
-  explanation: "This is the key insight that makes stylistic imitation possible. A sentence pattern — a fragment that lands like a blow, a long accumulation of parallel clauses, an appositive that redefines a noun mid-sentence — works regardless of whether the subject is California highways or a Chicago neighborhood. The sentence skeleton is separable from its content, which is why imitating it on a different subject reveals the structure clearly."
+  explanation: "“The boat came in, its sail torn” has the same facts as “Its sail torn, the boat came in.” What changes is when the reader gets them."
 
-- question: "Why is it important to imitate a model passage on a different subject rather than on the same subject as the original?"
+- question: "Dickens wrote of Scrooge: “No warmth could warm, no wintry weather chill him.” Write a sentence with the same build on another subject."
   type: short-answer
-  answer: "Imitating on a different subject forces you to isolate the structural choices — syntax, rhythm, sentence architecture — from the content of the original. If you write on the same subject, you risk unconsciously reproducing ideas, phrases, or images from the model. Writing on a new subject proves that what you've extracted is the style itself (transferable structure) rather than the content (non-transferable)."
-  explanation: "This is the pedagogical core of the method. By changing the subject, you demonstrate to yourself that style is a set of choices independent of content. The moment you write a fragment that lands with the same weight as Didion's on a completely different topic, you understand something about fragments that no description could teach. The new subject is both a constraint and a proof of concept."
+  answer: "For example: “No joke could cheer, no silly song amuse her.”"
+  explanation: "Check part by part: “no” and a noun, “could” and a verb, “no” and a noun, a verb, the person at the end. No main word of Dickens should be left."
 ```
 
 ## Explainer
 
-From your study of rhetorical devices in prose, you already know how to identify tools like anaphora, chiasmus, periodic sentences, and apposition when you encounter them. Stylistic analysis takes that skill one level deeper: it asks not just "what device is this?" but "why does this device work here, what effect does it create, and how does the writer's systematic choices across a whole passage add up to a recognizable voice?" Style is not an ornament added to content; it is a way of structuring thought and controlling the reader's experience at the sentence level.
+You can often know a friend by the walk before you see the face. A text can be known by its walk, too.
 
-**Stylistic imitation** is the classical method for internalizing these patterns — and it is very different from paraphrase or summary. When you imitate a passage from Joan Didion, you are not describing how she writes; you are enacting it. You study the syntactic architecture of her sentences: the fragments that land like blows, the long accumulating clauses that defer resolution, the way she places a precise concrete detail against a wide abstraction. Then you write a new passage — on a different subject — that reproduces those structural choices. The subject is yours; the sentence skeleton is hers. This separation reveals something important: style is transferable because it is a set of choices that can be abstracted from content.
+Style is made of choices you can point at. Look at sentence length, the place of the main clause, repeats and kinds of words. The main clause is the part that could be a sentence by itself. It can come first: “The boat came in, its sail torn.” It can come last: “Its sail torn, the boat came in.” Or it can be split: “The boat, its sail torn, came in.”
 
-The value of this method lies in what happens when it is repeated. After imitating Hemingway's stripped declaratives, Didion's recursive subordination, Orwell's concrete-to-abstract movement, and Woolf's free indirect discourse, you do not simply have four new techniques in your toolkit. You develop a meta-awareness of how sentence-level decisions control pace, emphasis, tone, and the reader's cognitive experience. You begin to perceive your own writing as a set of active choices rather than a stream of words. The imitation has taught you not just the model's style but the logic of *having* a style.
+Charles Dickens wrote of Scrooge in 1843, “No warmth could warm, no wintry weather chill him.”
 
-The final stage — developing your own voice — comes from this accumulated awareness. A writer who has imitated many models selectively absorbs patterns that resonate with their sensibility and discards others. The result is not a patchwork of borrowed styles but a personal repertoire: a set of characteristic moves that you use with intention, knowing what they do and when to deploy them. This is why stylistic analysis and imitation are not threats to originality but its preconditions. You cannot make deliberate stylistic choices until you know what choices are available, and imitation is the fastest way to build that knowledge through practice rather than abstract description.
+Step 1: What returns? “No,” twice.
+
+Step 2: Look at the pairs: “warmth” and “warm,” “weather” and “chill.”
+
+Step 3: The second half leaves out “could,” so it is quicker.
+
+Step 4: The person comes last: “him.”
+
+Step 5: What does this do? It shuts one door after another, until only Scrooge is left.
+
+Step 6: Write after it: “No joke could cheer, no silly song amuse her.”
+
+“Cold” is an impression. “No” twice is a proof.
+
+Try a swap. “Neither warm nor cold weather affected him” has much the same fact, but the shutting doors are gone.
+
+Three passages with one habit show it in those three only, not in everything the writer did.
+
+Always ask what a choice does. Details that come first make you wait for the end. A short sentence after long ones stops you. To test a choice, change it and read both versions side by side.
+
+Name your model under your text. Then try mixing two models, and later write without one.

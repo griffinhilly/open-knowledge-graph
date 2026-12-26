@@ -21,46 +21,65 @@ status: validated
 # Noble Gases: Why Some Elements Don't React
 
 ## Core Idea
-Noble gases — helium, neon, argon, krypton, xenon, and radon — are the elements in Group 18 (the far-right column) of the periodic table. They are remarkable because they almost never form chemical bonds with other elements. Their stability comes from having completely filled outer electron levels, which means they have no tendency to gain, lose, or share electrons. The electron arrangement of noble gases represents the "goal" that other elements are trying to reach when they form chemical bonds.
+The noble gases are helium, neon, argon, krypton, xenon and radon, which form group 18. They hardly react, because their outer set of electrons is complete: 2 for helium, 8 for the others. Chemists call this stable, meaning that a change would cost much energy, and atoms want nothing. Still, some do form compounds, xenon above all.
 
 ## How It's Best Learned
-Start by asking: if atoms bond to become more stable, what does maximum stability look like? The answer is a noble gas — an atom so satisfied with its electron arrangement that it has no reason to bond. Then discuss how other elements try to achieve a noble gas-like arrangement by transferring or sharing electrons.
+1. Write the shells of helium, neon and argon: 2; 2, 8; and 2, 8, 8.
+2. Beside them, write those of sodium, 2, 8, 1, and chlorine, 2, 8, 7.
+3. Say what sodium loses and what chlorine takes.
+4. Compare the ions you get with neon and argon. Count the electrons on both sides.
+5. Look up one use of argon and explain why that gas suits the job.
+
+If you get stuck, ask what would be gained by one electron more or less. Never breathe in a gas to try it out, because a person can pass out and die. Paper and a periodic table are all you need.
 
 ## Common Misconceptions
-- Noble gases are not completely incapable of reacting — a few compounds of heavier noble gases (xenon, krypton) have been made under extreme conditions, but these are rare exceptions.
-- Noble gases are not rare in nature — argon makes up about 1% of Earth's atmosphere, making it the third most abundant atmospheric gas.
-- "Inert" does not mean useless — noble gases have many practical applications precisely because of their unreactivity.
-- Helium having 2 outer electrons (not 8) does not break the pattern — helium's first and only energy level can only hold 2 electrons, so 2 is its full arrangement.
+- “Noble gases never react.” Xenon has formed more than 100 compounds.
+- “They are happy with eight.” Atoms feel nothing, but a change would cost energy.
+- “Noble gases are rare.” Argon is almost 1 part in 100 of dry air.
+- “Helium should have eight.” Its only shell is full with two.
+- “What does not react cannot hurt.” These gases push out oxygen, and radon is radioactive. Never breathe helium from a balloon.
 
 ## Questions
 
 ```yaml
-- question: "Why are noble gases so unreactive?"
+- question: "Chlorine reacts with sodium, argon does not. What explains this best?"
   type: multiple-choice
-  options: ["They have no electrons", "They are too heavy to react", "Their outer electron levels are completely filled", "They exist only at very low temperatures"]
-  answer: 2
-  explanation: "Noble gases have completely filled outer electron energy levels. Since they have no tendency to gain, lose, or share electrons, they have no chemical driving force to form bonds. This full arrangement is the most stable electron configuration possible."
+  options: ["Argon is much heavier than chlorine gas.", "Argon’s outer set of electrons is complete.", "Argon atoms are content and stay very calm.", "Argon has no electrons at all in its shells."]
+  answer: 1
+  explanation: "Chlorine has 7 outer electrons and takes one. Argon has a complete set of 8. The two weigh about the same, and atoms have no feelings."
 
 - question: "Helium is a noble gas even though it has only 2 outer electrons instead of 8."
   type: true-false
   answer: true
   explanation: "Helium's first (and only) energy level can hold a maximum of 2 electrons. Since its outer level is completely filled with 2 electrons, helium has the same stability as other noble gases that have 8 outer electrons in their higher energy levels. A full outer level — regardless of whether that means 2 or 8 — is what defines noble gas stability."
 
-- question: "Name two practical uses of noble gases that take advantage of their unreactivity."
+- question: "A friend says: “Helium does not react, so breathing it is safe.” What is wrong?"
   type: short-answer
-  answer: "Argon is used to fill incandescent light bulbs to prevent the filament from reacting with air, and helium is used to fill balloons and blimps because it is lighter than air and does not catch fire."
-  explanation: "Noble gases are ideal for applications requiring a non-reactive environment. Argon in light bulbs prevents the hot tungsten filament from oxidizing. Helium fills balloons and airships safely because, unlike hydrogen (which is also light), helium will never ignite. Neon is used in illuminated signs. Krypton and xenon are used in certain high-performance light sources."
+  answer: "Helium takes the place of the oxygen you need, so a person can pass out and die."
+  explanation: "Not reacting is only one kind of safety. Your lungs need oxygen in each breath. Never breathe in helium, from a balloon or a tank."
 ```
 
 ## Explainer
-You have learned that atoms form bonds to achieve more stable electron arrangements — and that the noble gases already have the most stable arrangement possible. This makes the **noble gases** a fascinating group of elements that sit quietly in the far-right column of the periodic table while everything around them reacts.
+Most elements are found bonded to other elements. Six gases are found alone: helium, neon, argon, krypton, xenon and radon. They are the noble gases.
 
-The noble gases are **helium** (He), **neon** (Ne), **argon** (Ar), **krypton** (Kr), **xenon** (Xe), and **radon** (Rn). What makes them unique is that their outermost electron energy levels are completely filled. Neon has 8 electrons in its outer level. Argon has 8 in its outer level. Krypton, xenon, and radon follow the same pattern. Helium is a special case — its first energy level can only hold 2 electrons, and it has exactly 2. In every case, the outer level is as full as it can be.
+Look at their shells, the layers where electrons sit. Helium has 2. Neon has 2 and 8. Argon has 2, 8 and 8. In each case the outer set is complete.
 
-This complete outer level is what makes noble gases so remarkably **stable**. When other elements form bonds, they are essentially trying to achieve an electron arrangement that looks like a noble gas. Sodium loses one electron to look like neon. Chlorine gains one electron to also look like neon. Oxygen shares electrons to fill its outer level like neon. The noble gases are already at the finish line — they have nothing to gain, nothing to lose, and no reason to share. So they almost never form bonds.
+So why does argon not react with sodium, while chlorine does?
 
-For a long time, scientists believed noble gases were completely incapable of reacting, which is why they were originally called "inert gases." In 1962, chemist Neil Bartlett shocked the scientific world by creating the first known compound of xenon. Since then, a handful of xenon and krypton compounds have been made, but they require extreme conditions and are unstable. For all practical purposes, noble gases are unreactive.
+Step 1: Sodium has 2, 8, 1. It loses the single outer electron easily.
 
-Their unreactivity makes noble gases incredibly useful. **Argon** fills incandescent light bulbs — inside the bulb, the tungsten filament glows white-hot, and oxygen would cause it to burn up instantly. Argon surrounds the filament and prevents any reaction. **Helium** fills balloons and weather observation blimps — it is lighter than air (so it floats) and unlike hydrogen, it cannot catch fire. **Neon** glows bright orange-red when electricity passes through it, which is why "neon signs" bear its name (though signs of other colors use different gases). **Argon** is also used in welding to shield hot metal from reacting with air.
+Step 2: Chlorine has 2, 8, 7. One more electron completes its set of eight, and energy is set free as salt forms.
 
-The noble gas arrangement — a filled outer electron level — is often called the **"octet rule"** because most noble gases have 8 outer electrons (helium, with 2, being the exception). This concept will come up repeatedly as you learn more about bonding: atoms tend to form bonds in whatever way gets them to an electron arrangement resembling a noble gas. Understanding noble gases is understanding the target that drives all of chemical bonding.
+Step 3: Argon has 2, 8, 8. An extra electron would have to start a new shell, far out and weakly held.
+
+Step 4: Nothing is gained, so nothing happens.
+
+That is what chemists mean by “stable”: a lot of energy would be needed to change the atom.
+
+The rule has a limit. In xenon, the outer electrons are far from the nucleus, the center of the atom. So they are held less tightly. In 1962, Neil Bartlett made a xenon compound.
+
+Because they react so little, these gases are useful. Argon surrounds the hot wire in a lamp, or hot metal in welding. Helium fills balloons, because it does not burn. Neon glows in bright signs.
+
+Double windows can hold argon between the panes, since argon passes heat on poorly and does not react. A museum can keep an old document in argon, so that paper and ink age more slowly.
+
+Here is a warning. Not reacting is not the same as being safe. In a closed room, these gases push out the oxygen you need. If that happens, get out at once and call 911 from outside. Never breathe in helium, from a balloon or a tank. People have passed out and died.

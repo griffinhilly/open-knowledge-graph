@@ -1,0 +1,853 @@
+{
+ "topic": "tangent-lines-to-circles",
+ "learner": "self",
+ "understand": {
+  "what": "a tangent touches a circle at exactly one point and otherwise stays outside",
+  "right": "the radius to that point makes a right angle with the tangent",
+  "conv": "the converse: a line at a right angle to a radius, at its end on the circle, is a tangent",
+  "dist": "compare the distance from the center with the radius: smaller two points, equal one, larger none",
+  "two": "the two tangent segments from one outside point are equally long",
+  "pyt": "outside point, center and touching point make a right triangle; the way to the center is its hypotenuse"
+ },
+ "can": {
+  "angle": {
+   "claim": "produce",
+   "does": "uses the right angle at the touching point"
+  },
+  "many": {
+   "claim": "recognize",
+   "does": "tells how many points a line and a circle share"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds tangent segments, keeps theorem and converse apart, finds slips"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "constructs two tangents and says why they are tangents"
+  }
+ },
+ "errors": {
+  "compares-with-the-wrong-length": {
+   "looks": "compares the distance with the diameter, or with a wrong length",
+   "suggests": "the distance from the center is compared with the radius",
+   "next": "what is the radius?"
+  },
+  "subtracts-the-radius-only": {
+   "looks": "takes the way to the edge for the tangent segment",
+   "suggests": "the tangent segment is a leg of a right triangle",
+   "next": "where is the right angle?"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "turns-the-theorem-round": {
+   "looks": "takes a theorem for its converse, or the other way around",
+   "suggests": "“if P, then Q” and “if Q, then P” are two different sentences",
+   "next": "what is given, and what is to be shown?"
+  },
+  "thinks-a-tangent-goes-through-the-center": {
+   "looks": "mixes up tangent, radius and a line through the center",
+   "suggests": "a tangent touches at one point and stays outside",
+   "next": "how far is the line from the center?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "at-the-touching-point",
+   "can": "angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "tangent"
+    ]
+   }
+  },
+  {
+   "id": "cut-touch-or-miss",
+   "can": "many",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "two": "two points",
+     "one": "one point",
+     "none": "no point"
+    },
+    "ask": "cut",
+    "items": [
+     {
+      "g": "two",
+      "t": "radius 5 cm, the line is 4 cm from the center",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "two",
+      "t": "diameter 12 cm, the line is 5 cm from the center",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "two",
+      "t": "radius 7 cm, the line goes through the center",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "two",
+      "t": "a chord, made longer on both sides",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "two",
+      "t": "radius 3.5 cm, the line is 3.4 cm from the center",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "two",
+      "t": "diameter 9 cm, the line is 4 cm from the center",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "two",
+      "t": "center (0, 0), radius 5, the line y = 3",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "two",
+      "t": "center (2, 1), radius 3, the line x = 4",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "two",
+      "t": "a line through a point inside the circle",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "two",
+      "t": "it meets a radius at its end on the circle, at 80°",
+      "e": {
+       "one": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "one",
+      "t": "radius 5 cm, the line is 5 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "one",
+      "t": "diameter 12 cm, the line is 6 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "one",
+      "t": "it meets a radius at its end on the circle, at 90°",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "one",
+      "t": "one side of a square, made longer; the circle touches all four sides from inside",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "one",
+      "t": "radius 3.5 cm, the line is 3.5 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "one",
+      "t": "diameter 9 cm, the line is 4.5 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "one",
+      "t": "center (0, 0), radius 5, the line y = 5",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "one",
+      "t": "center (2, 1), radius 3, the line x = 5",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "one",
+      "t": "straight flat ground under a round wheel",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "one",
+      "t": "center (0, 4), radius 4, the line y = 0",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "none": "compares-with-the-wrong-length"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "none",
+      "t": "radius 5 cm, the line is 6 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "none",
+      "t": "diameter 12 cm, the line is 11 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "none",
+      "t": "the nearest point of the line is outside the circle",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "none",
+      "t": "radius 3.5 cm, the line is 3.6 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "none",
+      "t": "diameter 9 cm, the line is 5 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "none",
+      "t": "center (0, 0), radius 5, the line y = −6",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "none",
+      "t": "center (2, 1), radius 3, the line x = 6",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "none",
+      "t": "radius 8 cm, the line is 9 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      }
+     },
+     {
+      "g": "none",
+      "t": "diameter 7 cm, the line is 4 cm from the center",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "none",
+      "t": "center (0, 4), radius 3, the line y = 0",
+      "e": {
+       "two": "compares-with-the-wrong-length",
+       "one": "compares-with-the-wrong-length"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-a-point-outside",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P is 13 cm from the center of a circle with radius 5 cm.",
+      "a": "12 cm",
+      "no": {
+       "8 cm": "subtracts-the-radius-only",
+       "13.9 cm": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "P is 13 cm from the center of a circle with radius 5 cm.",
+      "a": "8 cm",
+      "no": {
+       "12 cm": "gives-the-other-of-the-two",
+       "18 cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A tangent segment from P is 15 cm long. The radius is 8 cm.",
+      "a": "17 cm",
+      "no": {
+       "23 cm": "adds-the-sides",
+       "12.7 cm": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "P is 10 cm from the center. A tangent segment from P is 6 cm long.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "subtracts-the-sides",
+       "5 cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "PA and PB are tangent segments. PA = 3x + 1 and PB = 16.",
+      "a": "5",
+      "no": {
+       "4": "may-be-guessing",
+       "16": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "PA and PB are tangent segments. PA = 2x + 3 and PB = 4x − 7.",
+      "a": "13",
+      "no": {
+       "5": "stops-at-x",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "PA and PB are tangent segments. The angle at P between them is 50°.",
+      "a": "130°",
+      "no": {
+       "50°": "mixes-up-equal-and-180",
+       "100°": "doubles-instead"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "PA and PB are tangent segments. The angle at P between them is 60°.",
+      "a": "All its sides are equal.",
+      "no": {
+       "It has a right angle.": "claims-more-than-is-given",
+       "Nothing is special.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A line touches a circle with center O at A. B is another point of the line.",
+      "a": "OB",
+      "no": {
+       "OA": "compares-with-the-wrong-length",
+       "Both are equal.": "thinks-the-sides-are-equal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A line touches a circle at A.",
+      "a": "A",
+      "no": {
+       "the end of the line": "may-be-guessing",
+       "no point, all are equally near": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The line meets the circle at A only.",
+      "a": "the theorem: tangent, so right angle",
+      "no": {
+       "the converse: right angle, so tangent": "turns-the-theorem-round",
+       "neither, 90° must be measured": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A is on the circle. The line through A makes 90° with OA.",
+      "a": "the converse: right angle, so tangent",
+      "no": {
+       "the theorem: tangent, so right angle": "turns-the-theorem-round",
+       "neither, one point is not enough": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "OA = 6, AB = 8, OB = 10. A is on the circle with center O.",
+      "a": "yes, 36 + 64 = 100, so 90° at A",
+      "no": {
+       "no, AB is longer than OA": "may-be-guessing",
+       "no, 6 + 8 is not 10": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "OA = 5, AB = 9, OB = 10. A is on the circle with center O.",
+      "a": "no, 25 + 81 is not 100",
+      "no": {
+       "yes, B is outside the circle": "claims-more-than-is-given",
+       "yes, 10 is the longest side": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A circle and a point inside it",
+      "a": "none",
+      "no": {
+       "one": "thinks-a-tangent-goes-through-the-center",
+       "two": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A circle and a point on it",
+      "a": "one",
+      "no": {
+       "two": "claims-more-than-is-given",
+       "as many as you like": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A circle and a point outside it",
+      "a": "two",
+      "no": {
+       "one": "leaves-one-out",
+       "as many as you like": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A triangle has a circle inside that touches all three sides. From corner A to the touching points it is 4, from B 5, from C 6.",
+      "a": "30",
+      "no": {
+       "15": "forgets-to-double",
+       "120": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A four-sided figure has a circle inside that touches all sides. AB = 7, BC = 9 and CD = 10.",
+      "a": "8",
+      "no": {
+       "6": "may-be-guessing",
+       "26": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two tangents touch a circle at the two ends of a diameter.",
+      "a": "parallel",
+      "no": {
+       "perpendicular": "may-be-guessing",
+       "They meet far outside.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You stand on a tower 50 m high. The Earth is taken as a ball with a radius of 6,400 km, rounded.",
+      "a": "25 km",
+      "no": {
+       "50 km": "may-be-guessing",
+       "2.5 km": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A belt runs straight from one wheel to another.",
+      "a": "a tangent",
+      "no": {
+       "a radius": "thinks-a-tangent-goes-through-the-center",
+       "a chord": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A line goes through the center of a circle.",
+      "a": "no, it cuts the circle twice",
+      "no": {
+       "yes, if it is a diameter": "thinks-a-tangent-goes-through-the-center",
+       "yes, if it is upright": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two circles have the same center, with radius 5 and radius 13. A chord of the large one touches the small one.",
+      "a": "24",
+      "no": {
+       "12": "forgets-to-double",
+       "16": "subtracts-the-radius-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: OP = 10, r = 6\nLine 2: the angle at A is 90°\nLine 3: PA² = 100 + 36\nLine 4: PA is about 11.7",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: PA is a tangent segment, PA = 12\nLine 2: r = 5\nLine 3: PO = 12 + 5 = 17",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: the angle at P in triangle OAP is 35°\nLine 2: the angle at A is 90°\nLine 3: so the angle at O is 145°",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: PA and PB are tangents\nLine 2: OA = OB, OP = OP\nLine 3: right angles at A and B\nLine 4: HL, so PA = PB",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is not given.": "finds-the-wrong-slip",
+       "Line 4 needs SSS.": "misses-a-rule-that-fits"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The shortest way from a point to a line meets the line at 90°.",
+      "a": "OA is that shortest way, so 90° at A.",
+      "no": {
+       "OA is the longest way, so 90° at A.": "may-be-guessing",
+       "Every way from O has 90° there.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You drew three tangents and measured 90° each time.",
+      "a": "It fits the theorem, but proves nothing.",
+      "no": {
+       "It proves the theorem for all circles.": "takes-examples-for-a-proof",
+       "It proves the converse of the theorem.": "turns-the-theorem-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-tangents-with-a-compass",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "3",
+      "d": "5",
+      "t": "4",
+      "m": "2.5"
+     },
+     {
+      "r": "5",
+      "d": "13",
+      "t": "12",
+      "m": "6.5"
+     },
+     {
+      "r": "6",
+      "d": "10",
+      "t": "8",
+      "m": "5"
+     },
+     {
+      "r": "4.5",
+      "d": "7.5",
+      "t": "6",
+      "m": "3.75"
+     }
+    ]
+   },
+   "materials": "paper, a compass, a ruler, a sheet corner or a set square, a pencil",
+   "setup": "draw a circle with center O and a radius of {r} cm, near one side of the sheet; mark P {d} cm from O",
+   "ask": "by eye: draw a line from P that just touches the circle; how sure are you of the touching point? | now exactly: mark the middle of OP, {m} cm from O; draw a circle around it through O and P; it crosses the first circle at A and B | draw PA and PB; test the angles at A and B with a sheet corner | measure PA and PB; calculate them (√({d}² − {r}²) = {t} cm) | explain why the angle at A is 90° (hint: OP is a diameter of the second circle) | explain why a right angle at A makes PA a tangent, and why PA = PB",
+   "watch": [
+    {
+     "see": "the second circle does not go through O:",
+     "means": "its center is not the middle of OP",
+     "next": "measure both halves"
+    },
+    {
+     "see": "the angle at A was only measured:",
+     "means": "there is a reason: an angle on a circle over a diameter is 90°",
+     "next": "which circle, which diameter?"
+    },
+    {
+     "see": "theorem and converse were mixed up:",
+     "means": "here the right angle comes first, then “so it is a tangent”",
+     "next": "what did you know before you drew PA?"
+    },
+    {
+     "see": "PA and PB are equal and all reasons are named:",
+     "means": "you used three theorems in one drawing",
+     "next": "what happens when P comes closer to the circle?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "tangent segments with fresh numbers in a circle drawing": "missing generator form, named in the report; the list has eight",
+  "angles between tangents and chords": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tangent_lines_to_circles",
+  "https://en.wikipedia.org/wiki/Inscribed_angle"
+ ],
+ "lines": {
+  "cut": "How many points do the line and the circle have in common? Tap one. Then tap the check mark.",
+  "cut.two": "The line is closer to the center than one radius, so it cuts the circle.",
+  "cut.one": "The line is exactly one radius away from the center, so it touches the circle.",
+  "cut.none": "The line is farther from the center than one radius, so it misses the circle.",
+  "cut.w2": "The radius is 6 cm, and 5 is less.",
+  "cut.w3": "The distance is 0.",
+  "cut.w4": "Both ends of the chord lie on the circle.",
+  "cut.w6": "The radius is 4.5 cm.",
+  "cut.w7": "The line is 3 above the center.",
+  "cut.w8": "The line is 2 to the right of the center.",
+  "cut.w9": "It must come out of the circle on both sides.",
+  "cut.w10": "Only 90° gives a tangent. A slanted line runs into the circle.",
+  "cut.w12": "The radius is 6 cm.",
+  "cut.w13": "This is the converse: the nearest point of the line is one radius away.",
+  "cut.w14": "The side is half the width of the square away from the center.",
+  "cut.w16": "The radius is 4.5 cm.",
+  "cut.w17": "The line is 5 above the center.",
+  "cut.w18": "The line is 3 to the right of the center.",
+  "cut.w19": "The wheel touches the ground at its lowest point.",
+  "cut.w20": "The line is 4 below the center.",
+  "cut.w22": "The radius is 6 cm, not 12.",
+  "cut.w23": "Then all its other points are outside too.",
+  "cut.w25": "The radius is 4.5 cm.",
+  "cut.w26": "The line is 6 below the center.",
+  "cut.w27": "The line is 4 to the right of the center.",
+  "cut.w29": "The radius is 3.5 cm.",
+  "cut.w30": "The line is 4 below the center.",
+  "tan.i1": "How long is a tangent segment from P to the circle? Tap one. Then tap the check mark.",
+  "tan.i1.why": "The radius meets it at 90°: 169 − 25 = 144.",
+  "tan.i2": "How far is P from the nearest point of the circle? Tap one. Then tap the check mark.",
+  "tan.i2.why": "Straight toward the center: 13 − 5.",
+  "tan.i3": "How far is P from the center? Tap one. Then tap the check mark.",
+  "tan.i3.why": "225 + 64 = 289 = 17².",
+  "tan.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "tan.i4.why": "100 − 36 = 64.",
+  "tan.i5": "What is x? Tap one. Then tap the check mark.",
+  "tan.i5.why": "Both are equally long: 3x + 1 = 16.",
+  "tan.i6": "How long is each? Tap one. Then tap the check mark.",
+  "tan.i6.why": "2x + 3 = 4x − 7 gives x = 5, and 2 × 5 + 3 = 13.",
+  "tan.i7": "How large is the central angle AOB? Tap one. Then tap the check mark.",
+  "tan.i7.why": "In PAOB two angles are 90°. The other two make 180°.",
+  "tan.i8": "What is special about triangle PAB? Tap one. Then tap the check mark.",
+  "tan.i8.why": "PA = PB, so the other two angles are equal: 60° each.",
+  "tan.i9": "Which is longer, OA or OB? Tap one. Then tap the check mark.",
+  "tan.i9.why": "B lies outside the circle, so OB is longer than a radius.",
+  "tan.i10": "Which point of the line is nearest to the center? Tap one. Then tap the check mark.",
+  "tan.i10.why": "All other points lie outside, so they are farther away.",
+  "tan.i11": "Which sentence says that OA stands at 90° to it? Tap one. Then tap the check mark.",
+  "tan.i11.why": "You know that it is a tangent, and you want the angle.",
+  "tan.i12": "Which sentence says that the line is a tangent? Tap one. Then tap the check mark.",
+  "tan.i12.why": "You know the angle, and you want to know that it is a tangent.",
+  "tan.i13": "Is the line AB a tangent? Tap one. Then tap the check mark.",
+  "tan.i13.why": "The sides show a right angle at A. Then the converse for tangents is used.",
+  "tan.i14": "Is the line AB a tangent? Tap one. Then tap the check mark.",
+  "tan.i14.why": "Without a right angle at A the line runs into the circle.",
+  "tan.i15": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i15.why": "Every line through an inside point cuts the circle twice.",
+  "tan.i16": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i16.why": "Only one line there makes 90° with the radius.",
+  "tan.i17": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i17.why": "One on each side of the way to the center.",
+  "tan.i18": "How far is it around the triangle? Tap one. Then tap the check mark.",
+  "tan.i18.why": "Each length is there twice: 2 × (4 + 5 + 6).",
+  "tan.i19": "How long is DA? Tap one. Then tap the check mark.",
+  "tan.i19.why": "Equal tangent segments give AB + CD = BC + DA: 17 = 9 + 8.",
+  "tan.i20": "What are the tangents to each other? Tap one. Then tap the check mark.",
+  "tan.i20.why": "Both make 90° with the same diameter.",
+  "tan.i21": "Your view just touches the Earth. How far away is that point, roughly? Tap one. Then tap the check mark.",
+  "tan.i21.why": "√(6,400.05² − 6,400²) is about 25.3 km. The view is a tangent.",
+  "tan.i22": "What is the straight part of the belt for each wheel? Tap one. Then tap the check mark.",
+  "tan.i22.why": "It leaves each wheel at one point and does not cut in.",
+  "tan.i23": "Can it be a tangent? Tap one. Then tap the check mark.",
+  "tan.i23.why": "Its distance from the center is 0, not one radius.",
+  "tan.i24": "How long is the chord? Tap one. Then tap the check mark.",
+  "tan.i24.why": "Half of it is √(169 − 25) = 12.",
+  "tan.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i25.why": "OP is the hypotenuse, so subtract: PA = 8.",
+  "tan.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i26.why": "The way over A has a corner of 90°. PO = √(144 + 25) = 13.",
+  "tan.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i27.why": "180 − 90 − 35 = 55.",
+  "tan.i28": "What is true? Tap one. Then tap the check mark.",
+  "tan.i28.why": "OA and OB are radii, OP is shared, and the tangents give the right angles.",
+  "tan.i29": "What does this give for a tangent at A? Tap one. Then tap the check mark.",
+  "tan.i29.why": "A is the only point of the line on the circle. All others are farther from O.",
+  "tan.i30": "What is true? Tap one. Then tap the check mark.",
+  "tan.i30.why": "Three drawings are examples, and a protractor is not exact."
+ }
+}

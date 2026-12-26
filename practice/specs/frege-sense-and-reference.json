@@ -1,0 +1,903 @@
+{
+ "topic": "frege-sense-and-reference",
+ "learner": "self",
+ "understand": {
+  "three": "three things to keep apart (Gottlob Frege, 1892): the reference, that is the thing itself; the sense, that is the way in which it is given; and the idea, that is the picture in one person's mind",
+  "moon": "Frege's comparison: somebody looks at the moon through a telescope; the moon is the reference; the image in the telescope is like the sense: it shows one side, but everybody who looks through can see it; the image in the eye is like the idea: each has his own",
+  "public": "sense is shared: two people can grasp the same sense, though one thinks of the smell of hay at the word horse and the other of a fall",
+  "empty": "an expression can have a sense and no reference: “the largest number”",
+  "puzzle": "“a = a” teaches nothing, “a = b” can be a discovery: two senses, one reference",
+  "sentence": "a whole sentence has a thought as its sense; as its reference Frege took its being true or false; many find this second step odd",
+  "open": "later thinkers doubt that names have a sense"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells apart: another thing, another way of giving it, another private picture"
+  },
+  "empty": {
+   "claim": "explain",
+   "does": "tells apart: sense and thing, sense without a thing, no sense"
+  },
+  "moon": {
+   "claim": "explain",
+   "does": "uses the picture of the telescope to tell thing, sense and idea apart"
+  },
+  "discovery": {
+   "claim": "produce",
+   "does": "writes a small story of a discovery of the form a = b"
+  }
+ },
+ "errors": {
+  "taken-for-idea": {
+   "looks": "thinks that only the private picture is different",
+   "suggests": "every word calls up pictures",
+   "next": "ask: could two people argue about it, or does each simply have his own?"
+  },
+  "taken-for-sense": {
+   "looks": "thinks that the way of giving is different",
+   "suggests": "two people think of it in two ways",
+   "next": "ask: is there another expression, or only another feeling at the same one?"
+  },
+  "taken-for-reference": {
+   "looks": "thinks that another thing is meant",
+   "suggests": "it is seen or felt so differently",
+   "next": "ask: if both pointed to it, where would the fingers go?"
+  },
+  "taken-for-both": {
+   "looks": "thinks that there is a thing which fits",
+   "suggests": "one understands the words, so there seems to be something",
+   "next": "go and look: has anybody or anything all these features?"
+  },
+  "taken-for-empty": {
+   "looks": "thinks that nothing fits",
+   "suggests": "one does not know what fits",
+   "next": "not known is not the same as not there: ask whether something must fit"
+  },
+  "taken-for-senseless": {
+   "looks": "thinks that the words say nothing",
+   "suggests": "nothing fits, so they seem to be empty talk",
+   "next": "ask: do you know what you would have to look for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "thing-sense-or-picture",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "r": "the thing itself (reference)",
+     "s": "only the way in which one and the same thing is given (sense)",
+     "i": "only the picture or feeling in the mind (idea)"
+    },
+    "items": [
+     {
+      "t": "Lena says “my mother.” Omar says “my mother.”",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The first man on the moon” and “the second man on the moon.”",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The capital of Peru” and “the capital of Chile.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The square of 3” and “the cube of 3.”",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The mouse” beside the computer, “the mouse” in the cellar.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The author of this book” on two different books.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The winner,” said after the first race, and “the winner,” said after the second, which another runner won.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The planet nearest the sun” and “the planet farthest from the sun.”",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“Paris” in France and “Paris” in Texas.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“Half of eight” and “eight and a half.”",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“Yesterday,” said on Monday, and “yesterday,” said on Tuesday.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "s": "taken-for-sense",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The top of the stairs” and, said from above, “the place where the stairs begin to go down.”",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The glass is half full” and “the glass is half empty.”",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The point where line A crosses line B” and “the point where line B crosses line C,” if all three meet in one point.",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The day after Christmas Day” and “the 360th day of a common year.”",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“Lea's teacher” and “the woman who lives above the bakery”; she is both.",
+      "g": "s",
+      "w": "r16",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The biggest animal alive today” and “the animal on the museum's poster,” which is a blue whale.",
+      "g": "s",
+      "w": "r17",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The road to the lake” and “the road from the lake.”",
+      "g": "s",
+      "w": "r18",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The inventor of the game” and “the winner of the first game”; it was the same girl.",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“6 times 7” and “50 minus 8.”",
+      "g": "s",
+      "w": "r20",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“Mark Twain” and “Samuel Clemens.”",
+      "g": "s",
+      "w": "r21",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "“The bird that sings at four in the morning” and “the bird with the nest in our gutter,” which is the same blackbird.",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "r": "taken-for-reference",
+       "i": "taken-for-idea"
+      }
+     },
+     {
+      "t": "Two friends hear “horse.” One smells hay, the other remembers a fall.",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "At “the sea” Ada sees waves, and Finn hears gulls.",
+      "g": "i",
+      "w": "r24",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "For Kim the word “Monday” is gray, for Leo it is yellow.",
+      "g": "i",
+      "w": "r25",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "“The number seven” makes Ira think of a bent nail. Uma thinks of nothing at all.",
+      "g": "i",
+      "w": "r26",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "At “our old school” Rosa feels warm, and her brother feels a knot in his stomach.",
+      "g": "i",
+      "w": "r27",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "Two people read “a red house.” One imagines it with a chimney, one without.",
+      "g": "i",
+      "w": "r28",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "Mei learned “bread” as the dark loaf at home. When she hears the word, she sees just that loaf.",
+      "g": "i",
+      "w": "r29",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "A sailor and a farmer hear “rain.” One is glad, the other is not.",
+      "g": "i",
+      "w": "r30",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "The word “violin” sounds sweet to Paul, since his aunt played one.",
+      "g": "i",
+      "w": "r31",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "When the teacher says “triangle,” half the class imagine it standing on its base, the others on a corner.",
+      "g": "i",
+      "w": "r32",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     },
+     {
+      "t": "For Hugo “the moon” has a face. For Nina it does not.",
+      "g": "i",
+      "w": "r33",
+      "e": {
+       "r": "taken-for-reference",
+       "s": "taken-for-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-anything-fit",
+   "can": "empty",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "b": "a sense, and something that fits",
+     "e": "a sense, but nothing that fits",
+     "n": "no sense: the words do not come together"
+    },
+    "items": [
+     {
+      "t": "the longest river in Africa",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the person who was born first in the year 1650",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the smallest even number above 100",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the exact number of birds alive on earth right now",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the highest mountain on earth",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the day on which the Second World War ended in Europe",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the third letter of the word “lemon”",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the woman who won two Nobel Prizes, one in physics and one in chemistry",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the deepest place in the oceans",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the only even prime number",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the year in which the Eiffel Tower was finished",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "e": "taken-for-empty",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the largest number of all",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the king of the United States in the year 2000",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the four-cornered triangle on this page",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the fastest elephant on the moon",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the last odd number before 9 and after 7",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the city on the bottom of the sun",
+      "g": "e",
+      "w": "r17",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the only month with 32 days",
+      "g": "e",
+      "w": "r18",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the brother of a man who never had brothers or sisters",
+      "g": "e",
+      "w": "r19",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the winged horse Pegasus, as an animal in a zoo",
+      "g": "e",
+      "w": "r20",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the northernmost point of the earth from which one can go farther north",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the smallest fraction greater than zero",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "b": "taken-for-both",
+       "n": "taken-for-senseless"
+      }
+     },
+     {
+      "t": "the very of between slowly",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the if tall under and",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the seven of quickly beside or",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the green because of nevertheless",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the most of the than river",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the is with a without",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the to whose never lake up",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the which higher but not mountain of",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the nor nor nor bridge",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the two between the of into",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     },
+     {
+      "t": "the as as until inside year",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "b": "taken-for-both",
+       "e": "taken-for-empty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "moon-telescope-eye",
+   "can": "moon",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "“the oldest house in our street”",
+      "x": "thing: the house, with door and roof\nsense: found by age, the same for all who know the words\nideas: warm light, creaking stairs, or nothing at all"
+     },
+     {
+      "w": "“the largest animal on earth”",
+      "x": "thing: the blue whale\nsense: found by size\nideas: a dark back, a spray, a picture in a book"
+     },
+     {
+      "w": "“the river that flows through Cairo”",
+      "x": "thing: the Nile\nsense: found by a city\nideas: heat, boats, a film"
+     },
+     {
+      "w": "“the first day of the year”",
+      "x": "thing: January 1\nsense: found by the calendar\nideas: snow, noise, a late breakfast"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an expression: {w}",
+   "ask": "draw three things side by side: the moon, a telescope with a small image inside, an eye | the moon stands for the thing itself; the image in the telescope for the sense: it shows one side only, and anybody may look through; the image in the eye for the idea: it belongs to one person | write under each what it is for your expression | compare: {x} | ask a partner, or invent three people: what is the same for all? what is different for each? | turn the telescope: write another expression that leads to the same thing from another side",
+   "watch": [
+    {
+     "see": "under the telescope there is a feeling",
+     "means": "feelings belong to the eye",
+     "next": "ask: could one teach it to somebody who does not feel like that?"
+    },
+    {
+     "see": "you think that different ideas mean that people do not understand one another",
+     "means": "they can share the sense and still picture different things",
+     "next": "let two of your people agree on a sentence about the thing"
+    },
+    {
+     "see": "the sense seems to be the same as the words",
+     "means": "another language can carry the same sense",
+     "next": "write the expression in another language or with other words"
+    },
+    {
+     "see": "you find that the comparison limps",
+     "means": "every comparison does somewhere",
+     "next": "write one thing that the telescope does not show"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-meet",
+   "can": "discovery",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“the thief of the apples”",
+      "b": "“the guard of the orchard”",
+      "x": "what one looks for by the bite marks, the other sees every evening"
+     },
+     {
+      "a": "“the lake behind the wood”",
+      "b": "“the lake on Grandpa's old photo”",
+      "x": "an unusual rock turns up in both"
+     },
+     {
+      "a": "“the player with the best score on the board”",
+      "b": "“the quiet boy from the kitchen”",
+      "x": "the board shows only initials"
+     },
+     {
+      "a": "“the bird that wakes me”",
+      "b": "“the bird that the neighbor has been feeding all winter”",
+      "x": "a white feather gives it away"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two expressions for one and the same: {a} and {b}",
+   "ask": "write a story of ten sentences: somebody knows the first way, somebody knows the second, and nobody knows that they lead to the same | a clue: {x} | at the turning point stands one sentence of the form “... is ...” | write beside it: what is new in this sentence? what would “{a} is {a}” have told them? | now explain with the words sense and reference why the one is news and the other is not | last: somebody who knew all along hears the sentence; is it news for him too? what does that say about news?",
+   "watch": [
+    {
+     "see": "the reader knows it from the start",
+     "means": "good stories may do that; the people in it must not know",
+     "next": "write what each of them believes just before the turn"
+    },
+    {
+     "see": "your sentence says only that both are alike",
+     "means": "it must be one and the same",
+     "next": "put “is no other than” in its place"
+    },
+    {
+     "see": "you say that the names have changed their meaning",
+     "means": "nothing in the words has changed",
+     "next": "say what somebody knows now that he did not know before"
+    },
+    {
+     "see": "the explanation uses reference for the news",
+     "means": "the reference is the same on both sides; it cannot make the difference",
+     "next": "ask: what is different on the two sides?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sorting pairs by thing and sense; swapping names after believes": "meaning-and-reference-basics",
+  "news or no news in identity sentences": "philosophy-of-language-intro",
+  "the morning star": "told once on the page, since every book has it; the games use other cases"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/frege/",
+  "https://iep.utm.edu/frege/",
+  "https://www2.lawrence.edu/fast/ryckmant/On%20Sense%20and%20Reference.pdf (summary only)"
+ ],
+ "lines": {
+  "g1.r1": "The same words, two women.",
+  "g1.r2": "Two men, Armstrong and Aldrin.",
+  "g1.r3": "Lima and Santiago.",
+  "g1.r4": "9 and 27.",
+  "g1.r5": "One has a cable or a battery, the other a tail.",
+  "g1.r6": "Two books, two authors.",
+  "g1.r7": "Two winners.",
+  "g1.r8": "Mercury and Neptune.",
+  "g1.r9": "Two towns with one name.",
+  "g1.r10": "4 and 8.5.",
+  "g1.r11": "Sunday and Monday.",
+  "g1.r12": "One spot, described from below and from above.",
+  "g1.r13": "The same amount of water, given from two sides.",
+  "g1.r14": "One point, two ways to find it. It is Frege's own kind of example.",
+  "g1.r15": "December 26, once by the feast, once by counting.",
+  "g1.r16": "One woman, two ways to her.",
+  "g1.r17": "One kind of animal, found by size or by a poster.",
+  "g1.r18": "One strip of asphalt, seen from two ends.",
+  "g1.r19": "One girl, two descriptions.",
+  "g1.r20": "42 both times, by two sums.",
+  "g1.r21": "One writer under two names. By Frege's view each name gives him in its own way.",
+  "g1.r22": "One bird, known by ear and by eye.",
+  "g1.r23": "The word leads both to the same animals in the same way.",
+  "g1.r24": "Each has a picture of their own. Neither has misunderstood.",
+  "g1.r25": "A color in the mind belongs to one person.",
+  "g1.r26": "The number is the same with a nail and without.",
+  "g1.r27": "One school, one expression, two feelings.",
+  "g1.r28": "The words say nothing about a chimney. Each reader adds something.",
+  "g1.r29": "The word covers all bread. The loaf is her private picture.",
+  "g1.r30": "They expect the same drops with other feelings.",
+  "g1.r31": "The sweetness comes from the aunt, not from the meaning.",
+  "g1.r32": "Both kinds of picture show a triangle. The word does not choose.",
+  "g1.r33": "They speak of one moon, with the same word.",
+  "g1": "By Frege's view, what is different here?",
+  "g1.r": "the thing itself (reference)",
+  "g1.s": "only the way in which one and the same thing is given (sense)",
+  "g1.i": "only the picture or feeling in the mind (idea)",
+  "g2.r1": "One knows what to look for, and there is one: the Nile.",
+  "g2.r2": "Nobody knows who it was. Yet there was one, if we do not split seconds.",
+  "g2.r3": "It is 102.",
+  "g2.r4": "Nobody has counted them. Still there is a number.",
+  "g2.r5": "One knows what to look for, and Everest fits.",
+  "g2.r6": "It is a date in May 1945.",
+  "g2.r7": "It is m.",
+  "g2.r8": "Marie Curie fits.",
+  "g2.r9": "It lies in the Pacific, deeper than any diver goes on a tank of air.",
+  "g2.r10": "It is 2.",
+  "g2.r11": "One can look it up: 1889.",
+  "g2.r12": "One understands it. But you can always add one.",
+  "g2.r13": "One knows what a king is. There was none.",
+  "g2.r14": "One can look for it corner by corner. Nothing can have three corners and four.",
+  "g2.r15": "It is clear what is asked for. No elephant lives there.",
+  "g2.r16": "One can check it: between them there is only 8.",
+  "g2.r17": "The words make a picture. No city could be there.",
+  "g2.r18": "One goes through the calendar and finds none.",
+  "g2.r19": "One understands every step, and at the end there is nobody.",
+  "g2.r20": "In the old tale he flies. No zoo has him.",
+  "g2.r21": "One understands the task. At the North Pole every way leads south.",
+  "g2.r22": "Halve it, and you have a smaller one.",
+  "g2.r23": "No group of words here says what to look for.",
+  "g2.r24": "Four small words that do not hold together.",
+  "g2.r25": "One cannot even begin to look.",
+  "g2.r26": "“Because of” waits for a reason that does not come.",
+  "g2.r27": "The parts do not fit into one another.",
+  "g2.r28": "There is no thing named that could be with or without.",
+  "g2.r29": "“Lake” is a good word. The others do not join it.",
+  "g2.r30": "“Mountain” appears, and yet nothing is asked for.",
+  "g2.r31": "A pile of nors makes no condition.",
+  "g2.r32": "“Two” of what, between what? It does not say.",
+  "g2.r33": "“Year” stands there alone. No year is described.",
+  "g2": "Read the words. What do they have?",
+  "g2.b": "a sense, and something that fits",
+  "g2.e": "a sense, but nothing that fits",
+  "g2.n": "no sense: the words do not come together"
+ }
+}

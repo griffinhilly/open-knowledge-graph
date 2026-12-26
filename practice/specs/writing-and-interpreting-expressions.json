@@ -1,0 +1,557 @@
+{
+ "topic": "writing-and-interpreting-expressions",
+ "learner": "self",
+ "understand": {
+  "name": "first say what number the letter stands for",
+  "less": "5 less than n is n − 5; 5 is less than n is 5 < n",
+  "group": "“the sum of … times 3” needs parentheses: 3(n + 4)",
+  "back": "an expression can be read back into words or a story",
+  "test": "a number put in shows whether the expression fits the words"
+ },
+ "can": {
+  "words-to-an-expression": {
+   "claim": "produce",
+   "does": "writes short phrases and prices as expressions"
+  },
+  "which-part-is-the-group": {
+   "claim": "produce",
+   "does": "decides where parentheses are needed"
+  },
+  "words-and-letters-both-ways": {
+   "claim": "transfer",
+   "does": "translates in both directions, names the letter, tests with a number, finds slips"
+  },
+  "why-the-trick-works": {
+   "claim": "explain",
+   "does": "turns a number trick into an expression and explains why it works"
+  }
+ },
+ "errors": {
+  "mixes-up-less-than-and-is-less-than": {
+   "looks": "mixes up “less than” and “is less than”",
+   "suggests": "with “is” two numbers are compared",
+   "next": "say it with 12"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-the-letter-for-a-thing": {
+   "looks": "takes the letter for a thing, a word or a place in the alphabet",
+   "suggests": "a letter stands for a number",
+   "next": "say “the number of …”"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "forgets-the-units": {
+   "looks": "mixes centimeters, meters and liters",
+   "suggests": "change one length first, then count in all three directions",
+   "next": "how many centimeters are in one meter?"
+  },
+  "takes-the-area-for-the-way-around": {
+   "looks": "gives the area where the way around is asked",
+   "suggests": "around means adding the four sides",
+   "next": "walk along the edge"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "swaps-the-once-and-the-each": {
+   "looks": "mixes up what comes once and what comes each time",
+   "suggests": "only the part for each one is multiplied",
+   "next": "what happens for 0? what is added for 1 more?"
+  },
+  "takes-times-for-plus": {
+   "looks": "takes multiplying for a slide",
+   "suggests": "2x moves far points farther",
+   "next": "try the rule on (1, 1) and (3, 1)"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "mixes-up-expression-and-equation": {
+   "looks": "mixes up expression, equation and inequality",
+   "suggests": "an expression says nothing that could be true or false",
+   "next": "which sign stands in it: =, <, or none?"
+  },
+  "does-not-see-the-same-thing": {
+   "looks": "does not see that two ways of writing mean the same",
+   "suggests": "the order of factors does not matter; a quarter of n is n/4",
+   "next": "put in numbers"
+  }
+ },
+ "tasks": [
+  {
+   "id": "words-to-an-expression",
+   "can": "words-to-an-expression",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "phrase",
+   "items": 8,
+   "params": {
+    "forms": [
+     "more",
+     "less",
+     "cost"
+    ]
+   }
+  },
+  {
+   "id": "which-part-is-the-group",
+   "can": "which-part-is-the-group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "phrase",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sumTimes",
+     "minusOver",
+     "away"
+    ]
+   }
+  },
+  {
+   "id": "words-and-letters-both-ways",
+   "can": "words-and-letters-both-ways",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "wexp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "8 less than a number n",
+      "a": "n − 8",
+      "no": {
+       "8 − n": "writes-it-in-the-order-of-the-words",
+       "8 < n": "mixes-up-less-than-and-is-less-than"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "8 is less than n.",
+      "a": "8 < n",
+      "no": {
+       "n − 8": "mixes-up-less-than-and-is-less-than",
+       "8 − n": "mixes-up-less-than-and-is-less-than"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "three times the sum of n and 2",
+      "a": "3(n + 2)",
+      "no": {
+       "3n + 2": "multiplies-one-part-only",
+       "n + 6": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "three times n, plus 2",
+      "a": "3n + 2",
+      "no": {
+       "3(n + 2)": "groups-too-much",
+       "5n": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "the quotient of n and 3, reduced by 2",
+      "a": "n/3 − 2",
+      "no": {
+       "(n − 2)/3": "groups-too-much",
+       "2 − n/3": "writes-it-in-the-order-of-the-words"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "n subtracted from 12",
+      "a": "12 − n",
+      "no": {
+       "n − 12": "writes-it-in-the-order-of-the-words",
+       "12n": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3(x − 7)",
+      "a": "3 times the difference of x and 7",
+      "no": {
+       "3 times x, reduced by 7": "multiplies-one-part-only",
+       "3 less than x times 7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x/2 + 1",
+      "a": "half of x, plus 1",
+      "no": {
+       "half of the sum of x and 1": "groups-too-much",
+       "x plus half of 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ana has a dollars. Ben has 8 dollars more than twice as much.",
+      "a": "2a + 8",
+      "no": {
+       "2(a + 8)": "groups-too-much",
+       "a + 16": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "p pencils are shared out evenly into 4 cups. Then 2 more go into one of them.",
+      "a": "p/4 + 2",
+      "no": {
+       "(p + 2)/4": "groups-too-much",
+       "4p + 2": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "n is a whole number.",
+      "a": "n + 1",
+      "no": {
+       "n − 1": "goes-the-wrong-way",
+       "o": "takes-the-letter-for-a-thing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "n = 0, 1, 2, 3 …",
+      "a": "2n",
+      "no": {
+       "n + 2": "does-not-test-the-claim",
+       "3n + 2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Try n = 0, 1, 2.",
+      "a": "2n + 1",
+      "no": {
+       "n + 1": "does-not-test-the-claim",
+       "3n": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "w weeks and 3 days",
+      "a": "7w + 3",
+      "no": {
+       "w + 3": "forgets-the-units",
+       "7(w + 3)": "groups-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "q quarters and n nickels. A quarter is 25 cents, a nickel 5 cents.",
+      "a": "25q + 5n",
+      "no": {
+       "q + n": "forgets-the-units",
+       "30qn": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mia is m years old. The brother is 3 years younger.",
+      "a": "m − 3",
+      "no": {
+       "3 − m": "writes-it-in-the-order-of-the-words",
+       "m + 3": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A rectangle is w cm wide and 5 cm longer than that.",
+      "a": "4w + 10",
+      "no": {
+       "2w + 5": "stops-one-step-early",
+       "w(w + 5)": "takes-the-area-for-the-way-around"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have 15 dollars and buy b notebooks for 2 dollars each: 15 − 2b",
+      "a": "the money that is left",
+      "no": {
+       "the price of the notebooks": "gives-another-number-from-the-story",
+       "the number of notebooks": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Chairs in a hall with n tables: 7n + 3",
+      "a": "3 chairs at no table",
+      "no": {
+       "3 chairs at each table": "swaps-the-once-and-the-each",
+       "3 tables in the hall": "takes-the-letter-for-a-thing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Write each one down.",
+      "a": "6 times the sum of x and 2",
+      "no": {
+       "6 times x, plus 2": "groups-too-much",
+       "the sum of 6 times x and 2": "groups-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "4 more than the product of x and y",
+      "a": "xy + 4",
+      "no": {
+       "x(y + 4)": "groups-too-much",
+       "4xy": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Is “5 less than a number” n − 5 or 5 − n?",
+      "a": "Put in 12: it must give 7.",
+      "no": {
+       "Put in 0: it must give 5.": "writes-it-in-the-order-of-the-words",
+       "Count the words: 5 comes first.": "writes-it-in-the-order-of-the-words"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 3 less than twice n\nLine 2: twice n is 2n\nLine 3: 3 − 2n",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "writes-it-in-the-order-of-the-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: the sum of x and 6, divided by 2\nLine 2: the sum is x + 6\nLine 3: x + 6/2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 10 reduced by 4 times k\nLine 2: 4 times k is 4k\nLine 3: 10 − 4k",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bike costs 5 dollars plus 3 dollars an hour.\nh = the bike\ncost: 5 + 3h",
+      "a": "h is the number of hours.",
+      "no": {
+       "3h must be 3 + h.": "adds-instead-of-multiplying",
+       "5 must be 5h.": "swaps-the-once-and-the-each"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A price is p dollars. It is 20% off.",
+      "a": "0.8p",
+      "no": {
+       "p − 20": "takes-the-percent-as-an-amount",
+       "0.2p": "gives-the-change-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "the square of the sum of a and b",
+      "a": "(a + b)²",
+      "no": {
+       "a² + b²": "squares-each-part-only",
+       "2(a + b)": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "6 more than a number is 20.",
+      "a": "n + 6 = 20",
+      "no": {
+       "n + 6": "mixes-up-expression-and-equation",
+       "6n = 20": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "60 km in t hours, always at the same speed",
+      "a": "60/t",
+      "no": {
+       "t/60": "divides-the-wrong-way-around",
+       "60t": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "n shared out evenly among 4",
+      "a": "4/n",
+      "no": {
+       "n/4": "does-not-see-the-same-thing",
+       "(1/4)n": "does-not-see-the-same-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-the-trick-works",
+   "can": "why-the-trick-works",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "add 4, double it, take 8 away",
+      "e": "2(n + 4) − 8",
+      "r": "2n, twice your number",
+      "z": "7 gives 11, 22, 14"
+     },
+     {
+      "t": "double it, add 10, take half of that",
+      "e": "(2n + 10)/2",
+      "r": "n + 5, your number and 5 more",
+      "z": "7 gives 14, 24, 12"
+     },
+     {
+      "t": "add 3, multiply by 3, take 9 away",
+      "e": "3(n + 3) − 9",
+      "r": "3n, three times your number",
+      "z": "7 gives 10, 30, 21"
+     },
+     {
+      "t": "take 1 away, multiply by 4, add 4",
+      "e": "4(n − 1) + 4",
+      "r": "4n, four times your number",
+      "z": "7 gives 6, 24, 28"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; a partner if you like",
+   "setup": "the trick: think of a number, {t}",
+   "ask": "try it with 7 ({z}), then with 0 and with −2 | what does the end have to do with the start? guess a rule | write the trick as one expression for the number n, step by step ({e}) | why are parentheses needed? | simplify it ({r}) and say why the trick works for every number | invent a trick whose end is always the number you started with, and write its expression",
+   "watch": [
+    {
+     "see": "the parentheses are missing",
+     "means": "then only a part is multiplied",
+     "next": "put in 7 and compare with your trial"
+    },
+    {
+     "see": "“it worked for three numbers, so it always works”",
+     "means": "examples do not cover all numbers; the expression does",
+     "next": "simplify and see"
+    },
+    {
+     "see": "the new trick ends at the same number for everybody",
+     "means": "n was taken away on the way",
+     "next": "that is a trick too: say what happened to n"
+    },
+    {
+     "see": "the steps are undone one by one",
+     "means": "a good way to invent a trick",
+     "next": "add one step that is harder to see through"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing the letter in fresh stories": "the form always uses x; the list and the card have it",
+  "prices off and squares with fresh numbers": "no form"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions",
+  "https://files.eric.ed.gov/fulltext/EJ1059995.pdf (summary only)"
+ ],
+ "lines": {
+  "wexp.i1": "Which expression is it? Tap one. Then tap the check mark.",
+  "wexp.i1.why": "Start with n and take 8 away. For n = 12 it is 4.",
+  "wexp.i2": "Which one says this whole sentence? Tap one. Then tap the check mark.",
+  "wexp.i2.why": "With “is” it compares two numbers. Nothing is taken away.",
+  "wexp.i3": "How do you write that? Tap one. Then tap the check mark.",
+  "wexp.i3.why": "“The sum of n and 2” is one number. All of it is tripled.",
+  "wexp.i4": "Which expression fits these words? Tap one. Then tap the check mark.",
+  "wexp.i4.why": "Only n is tripled. The 2 comes after the comma.",
+  "wexp.i5": "How does it look with signs? Tap one. Then tap the check mark.",
+  "wexp.i5.why": "First divide n by 3. Then take 2 away.",
+  "wexp.i6": "What is that as an expression? Tap one. Then tap the check mark.",
+  "wexp.i6.why": "“From 12” tells you where you start.",
+  "wexp.i7": "Which words fit? Tap one. Then tap the check mark.",
+  "wexp.i7.why": "The difference x − 7 stands in parentheses, so all of it is tripled.",
+  "wexp.i8": "How do you read this one? Tap one. Then tap the check mark.",
+  "wexp.i8.why": "Only x is divided by 2.",
+  "wexp.i9": "How much does Ben have? Tap one. Then tap the check mark.",
+  "wexp.i9.why": "Twice as much is 2a, and 8 more is + 8.",
+  "wexp.i10": "How many pencils are in that cup? Tap one. Then tap the check mark.",
+  "wexp.i10.why": "First the share, then 2 more.",
+  "wexp.i11": "Which whole number comes right after n? Tap one. Then tap the check mark.",
+  "wexp.i11.why": "One more than n: for n = 7 it must be 8. A letter is not a place in the alphabet here.",
+  "wexp.i12": "Which one is even for every whole number n? Tap one. Then tap the check mark.",
+  "wexp.i12.why": "Twice a whole number is even. For n = 1 the others give 3 and 5.",
+  "wexp.i13": "Which one is odd for every whole number n? Tap one. Then tap the check mark.",
+  "wexp.i13.why": "2n is even, and one more is odd. For n = 1, the expression n + 1 gives 2. For n = 2, the expression 3n gives 6.",
+  "wexp.i14": "How many days is that? Tap one. Then tap the check mark.",
+  "wexp.i14.why": "Each week has 7 days.",
+  "wexp.i15": "How many cents is that? Tap one. Then tap the check mark.",
+  "wexp.i15.why": "q + n counts the coins, not the cents.",
+  "wexp.i16": "How old is the younger brother? Tap one. Then tap the check mark.",
+  "wexp.i16.why": "Three years are taken from the age of Mia.",
+  "wexp.i17": "How long is it all the way around? Tap one. Then tap the check mark.",
+  "wexp.i17.why": "Two sides w and two sides w + 5: 2w + 2w + 10.",
+  "wexp.i18": "What does the line tell you? Tap one. Then tap the check mark.",
+  "wexp.i18.why": "2b is what they cost. It is taken from the 15.",
+  "wexp.i19": "What does the 3 mean here? Tap one. Then tap the check mark.",
+  "wexp.i19.why": "7 chairs belong to each table. The 3 are added once.",
+  "wexp.i20": "Which phrase needs parentheses? Tap one. Then tap the check mark.",
+  "wexp.i20.why": "6(x + 2). The others are both 6x + 2.",
+  "wexp.i21": "What is that in letters? Tap one. Then tap the check mark.",
+  "wexp.i21.why": "The product comes first, then 4 is added.",
+  "wexp.i22": "How can you test it? Tap one. Then tap the check mark.",
+  "wexp.i22.why": "5 less than 12 is 7. Only n − 5 gives that.",
+  "wexp.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "wexp.i23.why": "Start with 2n and take 3 away: 2n − 3.",
+  "wexp.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "wexp.i24.why": "The whole sum is divided: (x + 6)/2.",
+  "wexp.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "wexp.i25.why": "You start with 10 and take 4k away. For k = 2 it is 2.",
+  "wexp.i26": "What must be mended? Tap one. Then tap the check mark.",
+  "wexp.i26.why": "A letter stands for a number. Say which number before you write the expression.",
+  "wexp.i27": "What do you pay now? Tap one. Then tap the check mark.",
+  "wexp.i27.why": "80% are left to pay. 0.2p is what you save.",
+  "wexp.i28": "Which expression is it? Tap one. Then tap the check mark.",
+  "wexp.i28.why": "First the sum, then its square. For 1 and 2 it is 9, and a² + b² is 5.",
+  "wexp.i29": "Which line says all of it? Tap one. Then tap the check mark.",
+  "wexp.i29.why": "“Is” becomes an equals sign. n + 6 alone says nothing about 20.",
+  "wexp.i30": "How many kilometers is that in each hour? Tap one. Then tap the check mark.",
+  "wexp.i30.why": "For t = 2 it must be 30.",
+  "wexp.i31": "Which one does not belong? Tap one. Then tap the check mark.",
+  "wexp.i31.why": "For n = 20 the share is 5. 4/n would be 4 ÷ 20 = 0.2."
+ }
+}

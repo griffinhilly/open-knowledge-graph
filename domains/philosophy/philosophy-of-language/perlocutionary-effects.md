@@ -22,55 +22,75 @@ status: validated
 # Perlocutionary Effects and Speech Acts
 
 ## Core Idea
-Beyond locutionary and illocutionary acts, perlocution describes effects achieved by performing a speech act: persuading, frightening, or convincing. Perlocutionary success depends on causal consequences, not conventional meaning. Distinguishing perlocution from illocution clarifies when communication succeeds or fails at different levels and why intent alone doesn't guarantee communicative success.
+Ada calls: “The bull is loose!” Ada has warned the hikers, and that is done. Whether they take fright, laugh or run is another matter, which happens in the hikers. What words bring about in the hearer is called their perlocutionary effect. It can come as intended, fail to come, or come though nobody wanted it.
 
 ## Questions
 
 ```yaml
-- question: "A lawyer makes a technically valid, logically compelling argument in court. The jury is not persuaded and rules against her client. Which statement best describes this situation under Austin's framework?"
+- question: "The guide tells the group for ten minutes why the cave is dangerous. In the end they still think that it is safe. What did he do?"
   type: multiple-choice
   options:
-    - "The illocutionary act (arguing) succeeded; the perlocutionary effect (persuading the jury) was not achieved"
-    - "Both the illocutionary and perlocutionary acts succeeded because the argument was well-formed"
-    - "The illocutionary act failed because the jury did not accept the argument's premises"
-    - "No perlocutionary act occurred because the lawyer did not intend to fail"
-  answer: 0
-  explanation: "Illocutionary success is governed by convention and uptake: arguing was successfully performed because the lawyer used the right form in the right context and the jury understood that an argument was being made. Perlocutionary success is governed by causal consequences in the hearer's psychology: whether the jury was actually persuaded. These are independent — you can fully succeed illocutionarily (a valid argument was made) while entirely failing perlocutionarily (no one was convinced). This asymmetry is Austin's key insight."
-
-- question: "A speaker makes an offhand comment about a colleague's presentation that was not intended as criticism, but the colleague feels publicly humiliated. Under Austin's framework, what best describes the humiliation?"
-  type: multiple-choice
-  options:
-    - "An illocutionary act of insulting, for which the speaker bears full responsibility because they chose the words"
-    - "An unintended perlocutionary effect — causally brought about by the speech act but not aimed at by the speaker"
-    - "A perlocutionary act that failed, because the speaker did not intend humiliation"
-    - "Not a speech act outcome at all, because the speaker had no communicative intention"
+    - "He convinced all of them."
+    - "He warned them, but did not convince them."
+    - "He neither warned them nor convinced them."
+    - "He did nothing at all with his talk."
   answer: 1
-  explanation: "Austin distinguished between perlocutionary effects that are 'aimed at' (intended) and those that are merely 'brought about' (unintended causal consequences). The humiliation here was causally produced by the speech act but was not the speaker's goal. This matters for responsibility: we generally hold speakers more accountable for illocutionary acts (deliberate choices about what speech act to perform) than for unintended perlocutionary effects that depend on the hearer's psychology in ways the speaker could not fully control."
+  explanation: "The warning was given and understood. To convince them, something would have had to change in what they think."
 
-- question: "If a speaker correctly performs the illocutionary act of warning — using the right words in the right context with the right uptake — the listener is guaranteed to feel alarmed."
-  type: true-false
-  answer: false
-  explanation: "Illocutionary success and perlocutionary success are independent. A warning is successfully performed as a warning when the conventional conditions are met and the hearer understands that a warning has been issued. Whether the hearer actually feels alarmed is a causal consequence that depends on their background beliefs, emotional state, and judgment — none of which the speaker controls. The same warning can alarm one hearer and be dismissed by another. Perlocutionary success can never be guaranteed by any conventional formula."
+- question: "Which of these happens only if something happens in the hearer?"
+  type: multiple-choice
+  options:
+    - "to ask"
+    - "to promise"
+    - "to cheer up"
+    - "to whisper"
+  answer: 2
+  explanation: "You can ask and promise without the other feeling anything. Nobody has been cheered up who is as sad as before. “Whisper” tells only how one speaks."
 
-- question: "Perlocutionary effects can be both intended — aimed at by the speaker — and unintended — merely brought about as a causal byproduct of the speech act."
+- question: "Words can have an effect that the speaker neither wanted nor expected."
   type: true-false
   answer: true
-  explanation: "Austin explicitly noted this distinction. A lawyer who argues in order to persuade intends the perlocutionary effect of belief change. A speaker who inadvertently frightens someone with a careless remark brought about a perlocutionary effect they did not intend. This distinction matters for ethics and law: moral and legal responsibility tracks differently for effects that were aimed at versus those that were merely caused. Intended perlocutionary effects are closer to illocutionary planning; unintended ones raise questions about accident, negligence, or recklessness."
+  explanation: "Mia only asks for the time, and the old man thinks of his lost brother. Effects depend on the hearer too."
 
-- question: "Why does the illocution/perlocution distinction matter for assigning moral or legal responsibility to speakers?"
+- question: "“I hereby convince you” works just as well as “I hereby invite you.”"
+  type: true-false
+  answer: false
+  explanation: "Inviting is done with the words. Whether you are convinced is decided in you, and no word of mine can settle it."
+
+- question: "Leo tells a joke to cheer up his friend. She does not laugh, but the man beside them does. Name the effect that was intended and the one that was not."
   type: short-answer
-  answer: "Illocutionary acts are conventional choices — a speaker chooses to promise, insult, or threaten using specific linguistic formulas in specific contexts, so responsibility attaches naturally. Perlocutionary effects run through the hearer's psychology in ways the speaker cannot fully control; whether your reassurance actually reassures depends on the hearer's beliefs and emotional state. Holding speakers responsible for perlocutionary effects they didn't intend and couldn't control would be unfair. Legal and ethical accountability therefore typically targets the illocutionary act performed, not whether the intended (or unintended) effect was achieved."
-  explanation: "This distinction has concrete legal implications. Harassment and defamation cases must identify the illocutionary act performed (the insult, the false assertion) rather than just the harm experienced. Incitement law similarly focuses on what speech act was performed and whether it was reasonably likely to produce the harmful effect, rather than holding speakers responsible for any causal consequence that follows from their words. The illocution/perlocution line is where linguistic action meets legal and moral accountability."
+  answer: "Intended: the friend was to feel better, and this did not come. Not intended: the man laughed."
+  explanation: "So one and the same sentence can miss its aim and still bring something about somewhere else."
 ```
 
 ## Explainer
 
-Austin's analysis of speech acts distinguished three levels of action in any utterance. From your study of speech acts, you know the **locutionary act** — producing meaningful sounds or marks — and the **illocutionary act** — the conventional force of the utterance (asserting, promising, ordering, warning). The **perlocutionary act** is the third level: the *effect* produced in the hearer by performing the illocutionary act. Where illocution is about what you do with words by convention, perlocution is about what you causally bring about in the world through words.
+Ada calls to the hikers: “The bull is loose!” One of them runs, one laughs and one asks “What bull?” What has Ada done?
 
-The examples are intuitive once you see the structure. The illocutionary act of *warning* can have the perlocutionary effect of *alarming* the listener — or it might not, if the listener doesn't believe the warning or doesn't care. The illocutionary act of *arguing* can have the perlocutionary effect of *convincing* — or the listener might remain unpersuaded. The illocutionary act of *insulting* can have the perlocutionary effect of *humiliating* — or the target might shrug it off. The same illocutionary act can yield different perlocutionary outcomes depending on the hearer's background beliefs, emotional states, and choices.
+J. L. Austin saw three things in one utterance, one thing said.
 
-This asymmetry marks the fundamental difference between illocution and perlocution. **Illocutionary success** is governed by conventions and uptake: a promise succeeds if the speaker utters the right words in the right context and the hearer understands that a promise has been made. **Perlocutionary success** is governed by causal consequences and cannot be guaranteed by any conventional formula. You can perform the illocutionary act of promising perfectly and still fail to reassure your audience. You can give a technically valid argument and still fail to persuade. The causal chain from speech to mental effect runs through the hearer's psychology in ways the speaker cannot fully control.
+First, the saying: Ada called out four words, loudly.
 
-This distinction has significant implications. In rhetoric and persuasion theory, the question is what causal mechanisms connect speech acts to belief change, emotional response, or action — a question that depends on psychology and audience characteristics, not just linguistics. In **philosophy of action**, it clarifies why we do not normally hold speakers fully responsible for perlocutionary effects in the way we hold them responsible for illocutionary acts: I can be blamed for promising when I had no intention of keeping my promise (the illocutionary act), but whether my reassurance *caused* you to feel reassured depends on factors I don't control. In **legal and ethical contexts**, the distinction matters for questions about harassment, defamation, and incitement — where the harm is often perlocutionary but legal liability typically requires identifying the illocutionary act performed.
+Second, the act in saying them: Ada warned them.
 
-One further subtlety: perlocutionary effects can be intended or unintended. A speaker who sets out to persuade intends the perlocutionary effect of belief change; a speaker who inadvertently frightens a listener with an offhand comment produced a perlocutionary effect they did not intend. Austin noted that some perlocutionary effects can be "aimed at" and others merely "brought about" — a distinction that begins to draw a line between strategic and merely causal influence through language, which becomes central in downstream work on performativity and the ethics of rhetoric.
+Third, the effect by saying them: one took fright, and another was amused.
+
+The third is called the perlocutionary effect. It happens in the hearers and not in the speaker.
+
+Here is one example from start to end: warned or convinced?
+
+First, “Ada warned them, but they did not care.” That makes sense. So you can warn without an effect.
+
+Second, “Ada convinced them, but they did not believe it.” That makes no sense. So convincing needs an effect.
+
+Third, try a test with the word “hereby”. “I hereby warn you” works. “I hereby convince you” does not.
+
+Fourth, so “warn” names an act, and “convince” names an effect.
+
+An effect can come as it was meant. It can fail to come, as with a joke at which nobody laughs. And it can come though nobody meant it. A man reads the weather report aloud, and his daughter begins to dream of ships.
+
+This means that you do not have the effect of your words fully in hand. The hearer brings along a mood, memories and plans. “There is a dog at the gate” makes one person glad and another afraid.
+
+Does this mean that you answer for nothing? Hardly. Much can be foreseen. If you know that a friend is afraid of dogs, you can say it differently. How far this goes has to be thought over in each case.
+
+It goes the other way too. If somebody has argued for a long time, you still need not be convinced. That is decided in you.

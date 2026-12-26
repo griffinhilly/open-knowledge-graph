@@ -1,0 +1,897 @@
+{
+ "topic": "moral-constructivism-ethics",
+ "learner": "self",
+ "understand": {
+  "q": "can a fair way of thinking make a rule right?",
+  "view": "moral constructivism: there are right answers about right and wrong, and what makes them right is that clear and fair thinking leads to them",
+  "model": "a fair coin makes it right that this team kicks off; a jury only tries to find out what has already happened; constructivists see morality more like the first, but with reasons in place of the coin",
+  "fair": "not every way counts: all are heard, true facts, no threats, nobody bends the rule to their own place",
+  "veil": "John Rawls: think of rules for living together that you would choose if you did not know your own place (veil of ignorance); Kantian versions ask what everybody could will as a rule for all",
+  "custom": "so a whole group can be wrong: what people happen to believe is not the result of fair thinking",
+  "hard": "the hard question: who says which way of thinking is fair? is that made as well, or found?",
+  "twin": "the three other pages on views: moral-subjectivism-ethics (one person's attitude), moral-naturalism and moral-non-naturalism (facts that are found)"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells a way that makes the answer right from a way that finds it, and from a spoiled way"
+  },
+  "veil": {
+   "claim": "explain",
+   "does": "tells a reason for everybody from a reason for one place"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "makes a rule without knowing the own place"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "explains one sentence as realist, constructivist and relativist"
+  }
+ },
+ "errors": {
+  "lets-the-way-make-it": {
+   "looks": "says that the way makes the answer right",
+   "suggests": "people decide something together, and that looks like making",
+   "next": "ask: could all of them have been wrong about it?"
+  },
+  "lets-the-way-find-it": {
+   "looks": "says that the way only finds the answer",
+   "suggests": "there is a result in the end, and it looks like something found",
+   "next": "ask: what was the right answer one minute before they began?"
+  },
+  "calls-the-way-spoiled": {
+   "looks": "says that the way was spoiled",
+   "suggests": "not everybody is happy with the result, or the way can go wrong",
+   "next": "look for something that was unfair or false; a way that only may miss is not spoiled"
+  },
+  "thinks-that-anybody-could-say-it": {
+   "looks": "takes it for a reason that anybody could give",
+   "suggests": "it sounds reasonable, and it is said in general words",
+   "next": "give yourself the worst place and read it again"
+  },
+  "hears-one-place-only": {
+   "looks": "takes it for a reason of one place",
+   "suggests": "a certain person or group is mentioned",
+   "next": "ask: could you not land in this place yourself?"
+  },
+  "hears-only-a-report": {
+   "looks": "takes it for a mere report",
+   "suggests": "it begins with a fact",
+   "next": "ask: does it also say why the rule would be good for people?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "made-or-found",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "m": "the way makes the answer right: before it there was none",
+     "f": "the answer was there already: the way only tries to find it",
+     "x": "the way was spoiled: so nothing is settled yet"
+    },
+    "items": [
+     {
+      "t": "A fair coin decides which team kicks off.",
+      "g": "m",
+      "w": "r1",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Two children want the last free ticket. They draw straws, and both have agreed to it.",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The club votes on the color of its new shirts. Everybody was invited, and blue wins.",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Nine friends agree on Tuesday for their game night, after each has had a say.",
+      "g": "m",
+      "w": "r4",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The rules of the new card game are written by those who want to play it, all together.",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A band picks its name: each member may strike out one, and the last one left is it.",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Who reads first tonight? The youngest rolls the die for all, as they do every evening.",
+      "g": "m",
+      "w": "r7",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Neighbors draw lots for the garden plots, which are all alike.",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The chess players let a hidden pawn decide who gets white.",
+      "g": "m",
+      "w": "r9",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A town lets its citizens choose the name of the new bridge in an open vote.",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Three cooks and one kitchen: they work out a plan that suits all three, and that is the plan.",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "f": "lets-the-way-find-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A jury hears all the witnesses to find out who took the painting.",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Five people guess how many beans are in the jar and take the average.",
+      "g": "f",
+      "w": "r13",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Two doctors compare what they think, to say why the knee hurts.",
+      "g": "f",
+      "w": "r14",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The class votes on what 17 times 6 is.",
+      "g": "f",
+      "w": "r15",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A referee watches the replay to see if the ball was over the line.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The hikers discuss where north is and follow the majority.",
+      "g": "f",
+      "w": "r17",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "Three judges measure the longest jump again with a new tape.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The museum asks experts to say who painted the picture.",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "The friends try to agree on the year in which they first met.",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A committee counts the votes a second time, because the first count was close.",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A weather service asks ten computers and reports what most of them say about tomorrow.",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "x": "calls-the-way-spoiled"
+      }
+     },
+     {
+      "t": "A coin decides about the start. Later it turns out that it has two heads.",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The club votes on the shirts, but nobody told the girls' team about the meeting.",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "They draw lots for the tent by the lake. The one who holds the lots has marked the long one.",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "Everyone may speak about the plan. Whoever speaks against it loses his place in the choir.",
+      "g": "x",
+      "w": "r26",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The plots were given out by a vote, after a false map had been shown to everybody.",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The strongest boy asks round: “Tuesday, or does anybody dare to object?” All say Tuesday.",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The die for the first turn was filed down on one side by its owner.",
+      "g": "x",
+      "w": "r29",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The new rules were agreed on by all, that is, by all who win under them.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "They voted at midnight, when half of the members had gone home believing it was over.",
+      "g": "x",
+      "w": "r31",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The contract was signed by both. One of them could not read the language in which it was written.",
+      "g": "x",
+      "w": "r32",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     },
+     {
+      "t": "The band votes on its name. The drummer counts the slips alone and burns them at once.",
+      "g": "x",
+      "w": "r33",
+      "e": {
+       "m": "lets-the-way-make-it",
+       "f": "lets-the-way-find-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "without-knowing-your-place",
+   "can": "veil",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "veil",
+    "groups": {
+     "a": "a reason that anybody could give, whoever they turn out to be",
+     "o": "a reason only for somebody who knows their own place",
+     "c": "no reason for the rule: it only says how things are or were"
+    },
+    "items": [
+     {
+      "t": "Anybody can fall ill, so there should be a second date for the test.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Each of us may be new somewhere one day. So newcomers should be shown around.",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "If the small ones never get a turn, somebody loses the fun altogether, and that could be any of us.",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Whoever is blamed should get a hearing first. In that place every one of us would want it.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "A rule that all can read is better than one that only a few know, whichever side you are on.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "The path should leave room enough for a wheelchair. Any of us could need it.",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Those who do the hardest job should rest first, whoever it falls to.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Nobody should lose everything through one mistake, since every person makes some.",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "We must keep a way open to change the rule later. Nobody can foresee how it will work for them.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "A quiet room helps those who need quiet and costs the others little, wherever one ends up.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Everybody should have the right to say no without hearing laughter, no matter who says it.",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "o": "hears-one-place-only",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "I am a fast reader, so one week for each library book is plenty.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "We live next to the school. It may as well start at seven.",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "My brother is the goalkeeper. Goalkeepers should get the new gloves first.",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "The tall ones should choose first, says Max, who is a head taller than the rest.",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "I never lose things. So we do not need a box for lost things.",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Let us give the prize for running. Running is what I am best at.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "We do not eat fish at home, so the canteen need not mark it.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "People with a garden should pay nothing, I would say; ours is large.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "The oldest decide. I turned fifteen in March, and nobody else is fifteen.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Tickets should go to those who come first. My bus gets in before all the others.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "Why should we save water? Our well has never run dry.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "c": "hears-only-a-report"
+      }
+     },
+     {
+      "t": "My mother was in this club, and it was done this way in her day too.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "In most schools of the country they do it like that, so we do too.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "Look at page 9. There stands the rule, and we have no other.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "Nobody has complained so far. The rule has stood on the board since March.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "The founder of the club wrote it down in 1920, and it was never changed.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "The next village has just introduced the same rule, word for word.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "On the list, the names of the singers stand above those of the dancers.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "Last year forty people followed the rule and three did not.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "People here have got used to it. They hardly notice the bell any more.",
+      "g": "c",
+      "w": "r31",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "When I came, the seats had already been given out.",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     },
+     {
+      "t": "The rule is short. It hangs in a golden frame at the front door.",
+      "g": "c",
+      "w": "r33",
+      "e": {
+       "a": "thinks-that-anybody-could-say-it",
+       "o": "hears-one-place-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule-behind-the-veil",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "how twelve people share three laptops",
+      "p": "one types slowly, one has no computer at home, one needs large letters, one is always done first"
+     },
+     {
+      "c": "how a choir gives out the solo parts",
+      "p": "one is new, one is shy, one has sung solo four times, one can only come every other week"
+     },
+     {
+      "c": "how a group of hikers sets its pace",
+      "p": "one has short legs, one carries the tent, one wants to photograph birds, one is in training"
+     },
+     {
+      "c": "how six families use one washing machine",
+      "p": "one works at night, one has three babies, one is away in summer, one lives on the top floor"
+     }
+    ]
+   },
+   "materials": "paper and pencil; 4 slips of paper",
+   "setup": "a rule is needed: {c}\nfour of the people: {p}",
+   "ask": "write the four people on slips and turn them face down: one of them will be you, but you do not know which | write a rule in two sentences | now turn up one slip after the other: would you be able to accept the rule as this person? | if one cannot, mend the rule and start again | now draw a slip: this is you; are you tempted to change the rule? what would that show? | John Rawls called this trick a veil of ignorance; write why not knowing one's place makes a rule fairer | last: did you find the fair rule or make it? one reason",
+   "watch": [
+    {
+     "see": "the rule is best for the person you would like to be",
+     "means": "that is just what the trick is meant to stop",
+     "next": "read the rule as the person with the least luck"
+    },
+    {
+     "see": "nobody can get everything",
+     "means": "fair does not mean that all wishes come true",
+     "next": "ask whether each could say: “I see why”"
+    },
+    {
+     "see": "the rule becomes very long",
+     "means": "you try to foresee everything",
+     "next": "keep two sentences and add: “and we look at it again after a month”"
+    },
+    {
+     "see": "you cannot say whether you found it or made it",
+     "means": "this is the question that constructivists answer in their own way",
+     "next": "write what stood fixed before you began, and what did not"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "found-made-or-just-usual",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Whoever breaks something of another person ought to help to mend it."
+     },
+     {
+      "s": "Those who carry the work should have a say in it."
+     },
+     {
+      "s": "A promise ought not to be broken just because something nicer comes up."
+     },
+     {
+      "s": "Nobody should be punished for what somebody else did."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence: “{s}”",
+   "ask": "let three voices say why it is right, two sentences each | voice 1, realist: it was true before anybody thought about it | voice 2, constructivist: it is true because people who think clearly and treat all as equals would settle on it | voice 3, relativist: it is right here, because people here hold it | now a village announces: “With us it is the other way round.” What does each voice answer? | which two voices can say that the village is mistaken, and with which reason? | write the hardest question that you would ask voice 2",
+   "watch": [
+    {
+     "see": "voice 2 says: “We took a vote”",
+     "means": "a real vote can be thoughtless or unfair",
+     "next": "let voice 2 speak of what all could accept after fair and clear thinking"
+    },
+    {
+     "see": "voices 1 and 2 sound alike",
+     "means": "both believe in right answers",
+     "next": "let voice 1 begin with “it was so already” and voice 2 with “it comes out when”"
+    },
+    {
+     "see": "voice 3 says that the village is mistaken",
+     "means": "for this voice the village has its own measure",
+     "next": "let it say: “right there, wrong here”"
+    },
+    {
+     "see": "you find no hard question for voice 2",
+     "means": "try the rules of the fair talk themselves",
+     "next": "ask: who says which way of thinking is fair, and is that found or made?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "slavery, torture": "the old quiz used them as test cases; replaced by a village and by clubs",
+  "whether the view is true": "never scored",
+  "Rawls's two principles": "justice-and-fairness",
+  "the universal law test in full": "deontological-frameworks"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/constructivism-metaethics/",
+  "https://plato.stanford.edu/entries/original-position/",
+  "https://plato.stanford.edu/entries/justice/"
+ ],
+ "lines": {
+  "way": "people settle something in a certain way. How does the way stand to the right answer?",
+  "way.m": "nothing was right or wrong about the result before; coming out of a fair way is what makes it right",
+  "way.f": "the way can miss, for the thing was so or not so before anybody began",
+  "way.x": "something in the way was unfair or broken, so its result does not count as right",
+  "way.r1": "neither team had a claim before the coin fell",
+  "way.r2": "the straw gives the ticket; nobody had it before",
+  "way.r3": "blue was not the right color before the vote",
+  "way.r4": "Tuesday becomes right because they agreed on it",
+  "way.r5": "there were no right rules to look up",
+  "way.r6": "no name was the correct one before",
+  "way.r7": "the roll gives the turn; it does not find it",
+  "way.r8": "plot 4 was not Ada's before she drew it",
+  "way.r9": "white belonged to nobody before",
+  "way.r10": "the vote gives the bridge its name",
+  "way.r11": "what they agree on is the plan; there was none before",
+  "way.r12": "somebody took it, or nobody did, before the trial began",
+  "way.r13": "the jar holds a certain number, whatever they guess",
+  "way.r14": "the cause is there before they talk",
+  "way.r15": "102 does not wait for votes",
+  "way.r16": "it was over or it was not",
+  "way.r17": "north lies where it lies",
+  "way.r18": "the jump had its length before",
+  "way.r19": "someone painted it long ago",
+  "way.r20": "the year is what it was",
+  "way.r21": "the ballots in the box fix the number",
+  "way.r22": "tomorrow will be as it will be, and the ten can all be wrong",
+  "way.r23": "with such a coin one side could not win",
+  "way.r24": "some of those concerned had no say",
+  "way.r25": "the draw was not fair",
+  "way.r26": "people could not speak freely",
+  "way.r27": "they decided on false facts",
+  "way.r28": "this agreement rests on fear",
+  "way.r29": "the die prefers one number",
+  "way.r30": "the others were left out",
+  "way.r31": "half of them were not asked",
+  "way.r32": "she did not know what she agreed to",
+  "way.r33": "nobody can check the count, so it settles nothing yet",
+  "veil": "a group makes a rule. Imagine that nobody knows yet which place they will have under it. What kind of reason is this?",
+  "veil.a": "it holds in every place that one might get",
+  "veil.o": "it speaks for one place, and one could end up in another",
+  "veil.c": "it tells what people do or did, and not why it should be so",
+  "veil.r1": "whoever you are, it could be you",
+  "veil.r2": "nobody can be sure of never being new",
+  "veil.r3": "the place of the small one could be yours",
+  "veil.r4": "in the place of the one who is blamed, all would ask for it",
+  "veil.r5": "on every side one is better off knowing the rule",
+  "veil.r6": "nobody knows whether they will need it",
+  "veil.r7": "the job could fall to anybody",
+  "veil.r8": "mistakes happen in every place",
+  "veil.r9": "this uncertainty is the same for all",
+  "veil.r10": "it weighs all the places",
+  "veil.r11": "it asks for the same for everybody",
+  "veil.r12": "the slow readers have another view",
+  "veil.r13": "those with a long way would not say so",
+  "veil.r14": "it is made for one player's sake",
+  "veil.r15": "if he did not know his height, he could not say it",
+  "veil.r16": "others do lose things",
+  "veil.r17": "the rule is chosen because of one's own gift",
+  "veil.r18": "somebody else may have to know",
+  "veil.r19": "the reason rests on having a garden oneself",
+  "veil.r20": "with another birthday she would not propose it",
+  "veil.r21": "those on later buses would disagree",
+  "veil.r22": "those with a dry well stand in another place",
+  "veil.r23": "age alone is no reason; one can ask whether it was fair",
+  "veil.r24": "this counts schools; it does not say why it is right",
+  "veil.r25": "that it is written does not say why it should be",
+  "veil.r26": "perhaps they did not dare; it is only a report",
+  "veil.r27": "the date tells where it comes from, not whether it is fair",
+  "veil.r28": "that is news, not a reason",
+  "veil.r29": "the order of a list says nothing about what is fair",
+  "veil.r30": "a count of what happened",
+  "veil.r31": "habit tells us what is, not what should be",
+  "veil.r32": "it tells how things were found",
+  "veil.r33": "this describes the sheet on the wall, and not a reason for what is on it"
+ }
+}

@@ -21,59 +21,91 @@ status: validated
 # Conclusion Strategies and Purposes
 
 ## Core Idea
-Conclusions serve multiple possible purposes: restatement of thesis (reinforcement), synthesis of evidence (showing how ideas fit together), implications (what the argument means beyond immediate scope), or call to action when appropriate. The strongest conclusions leave readers thinking rather than simply repeating the introduction. Conclusion strategy depends on argument complexity and the writer's rhetorical purpose.
+An ending finishes the job that your text began. You can join your points, say what follows, ask for an action or return to the opening. Which one fits depends on what you want and who reads. Whichever you choose, the text before it must have given the reason.
 
 ## How It's Best Learned
-Collect conclusions from published essays in your field. Identify which strategy each uses and whether it feels earned or tacked-on. Discuss why certain strategies work better for certain argument types.
+1. Write in one line what your text wants from its reader: to understand, see differently, do or remember.
+2. Write who reads it and what that person can do.
+3. For “understand,” join your points into one thought.
+4. For “see differently,” say what follows.
+5. For “do,” ask for one action, with a place or a day.
+6. For “remember,” go back to your opening and let it mean more.
+7. Write two of these endings, not one.
+8. Cross out facts that the text did not show, and sentences copied from it.
+9. Read the opening and the ending one after the other. Have you arrived somewhere?
+
+If you are stuck, finish the sentence “So now you can …” You can do this alone or with any partner.
 
 ## Common Misconceptions
-A conclusion should introduce new ideas. / All conclusions should be the same length. / A conclusion should restate the thesis word-for-word.
+- “A conclusion brings something new.” A new thought about what you showed, yes, but new evidence belongs in the body.
+- “Every good text ends with a call to action.” Only if the reader can do it and the text gave the reason.
+- You may think “Repeat the thesis word for word.” Your reader has just read it, so say what it means now.
+- “An ending needs a full paragraph.” A manual can end with half a sentence.
+- “The four ways exclude each other.” Many endings do two at once.
 
 ## Questions
 
 ```yaml
-- question: "An analytical essay argues that three separate economic factors each contributed to the 2008 financial crisis. Which conclusion strategy is most appropriate?"
+- question: "An essay shows three causes of a flood. Which ending brings the points together?"
   type: multiple-choice
   options:
-    - "Call to action — urge readers to prevent future crises"
-    - "Word-for-word restatement of the thesis to reinforce the argument"
-    - "Synthesis — show how the three factors cohere into a single unified explanation greater than any individual factor"
-    - "Implication — pivot to a completely new topic the essay hasn't addressed"
-  answer: 2
-  explanation: "When an essay has developed multiple distinct strands of argument, synthesis is the most powerful conclusion strategy. Rather than summarizing each factor separately, synthesis knits them together to answer: 'what does it mean that all three of these things were true simultaneously?' A call to action may be appropriate in advocacy writing but feels premature in an analytical essay. Word-for-word restatement wastes the reader's journey. New topics belong in the body."
-
-- question: "A student ends their essay by copying their thesis sentence word-for-word. What is the most significant problem with this approach?"
-  type: multiple-choice
-  options:
-    - "The thesis may have grammatical errors that get repeated"
-    - "It suggests the writer has nothing new to say after presenting all the evidence — it wastes the reader's journey and misses the chance to land the thesis with full resonance"
-    - "Repeating the thesis confuses readers who may have forgotten the original argument"
-    - "Academic writing forbids using the same sentence twice in one essay"
+    - "Write to the town and ask for a higher wall"
+    - "Snow, rain and a new wall were each harmless; together they drowned the town"
+    - "There were three causes of the flood, as I have shown one by one in the parts above"
+    - "A fourth cause may have been a storm out at sea"
   answer: 1
-  explanation: "The purpose of a conclusion restatement is not mechanical repetition — it's a compressed echo that lands with more weight because the reader has now traveled through all the evidence. Copying the thesis word-for-word signals that nothing has been gained from the argument. The reader has just read the whole essay; they deserve a thesis that feels different after that journey, not identical. As the explainer puts it: the notes may be the same, but the emotional context should have changed."
+  explanation: "It joins all three causes in one thought. One option asks for an action, one only says that there were three and one brings a cause that was never shown."
 
-- question: "A strong conclusion can introduce largely new evidence or arguments that weren't addressed in the essay body."
+- question: "A letter to the principal reports a broken lock. Why is “Locks have a long history” a weak ending?"
+  type: multiple-choice
+  options:
+    - "It is too short for a letter to a principal"
+    - "It is false, since locks are quite new"
+    - "It gives the reader nothing to do or decide"
+    - "It repeats the first sentence of the letter"
+  answer: 2
+  explanation: "The letter was written to get the lock mended. The sentence is true, but it leaves that job undone."
+
+- question: "An ending may bring in a new piece of evidence if it is strong enough."
   type: true-false
   answer: false
-  explanation: "False. New arguments and evidence belong in the body paragraphs where they can be fully developed and supported. Introducing new claims in the conclusion leaves them unsupported and undermines the essay's structure — readers have no opportunity to evaluate the new material. A conclusion draws from what has already been established, not from new information. This is one of the listed common misconceptions about conclusions."
+  explanation: "Strong evidence deserves a place in the body, where you can explain it. In the last lines the reader has no chance to weigh it."
 
-- question: "The appropriate conclusion strategy for an essay depends on the argument's complexity and the writer's rhetorical purpose."
+- question: "Which ending fits depends on what you want from your reader."
   type: true-false
   answer: true
-  explanation: "True. A personal reflective essay calls for a reflective, introspective conclusion — not a call to action. An op-ed arguing for policy change calls for a call to action — not quiet synthesis. An analytical essay with multiple strands calls for synthesis. Matching strategy to purpose is the advanced skill: strong conclusions feel inevitable because they complete the specific rhetorical act the essay began."
+  explanation: "A letter that asks for a crossing guard should end with a request. A story about your grandmother’s kitchen may return to its first line."
 
-- question: "What is the difference between restating a thesis and simply repeating it, and why does the distinction matter for a conclusion's effectiveness?"
+- question: "Your text begins: “The clock in the hall is seven minutes slow.” It tells how the hall became a meeting place. Write an ending that returns to the clock."
   type: short-answer
-  answer: "Restatement echoes the thesis in light of all the evidence that has been presented — the same core claim, but transformed by the reader's journey through the argument. Repetition copies it word-for-word with nothing added. Restatement gives the thesis its full resonance; repetition wastes the reader's time and signals the writer had nothing to add."
-  explanation: "The analogy from the explainer is apt: a musical theme returning at the end of a symphony uses the same notes but carries different emotional weight because of everything that came before it. That transformation is what a conclusion restatement should achieve. Word-for-word repetition has no transformative power — it is mechanical, not rhetorical."
+  answer: "For example: The clock is still seven minutes slow, and nobody who meets under it seems to mind."
+  explanation: "A good answer names the clock again, adds no new evidence and shows what has changed."
 ```
 
 ## Explainer
 
-You already know how to write a basic conclusion — you know it shouldn't trail off, and you know the thesis deserves a final nod. But the difference between a forgettable conclusion and a memorable one lies in understanding what work a conclusion can do beyond simply stopping. A conclusion is not the end of a walk — it's the moment you turn around and say: here is where we've arrived, and here is why it matters.
+An ending is the last thing your reader hears, so it should finish the job of your text. First ask what you want from this reader. Should they understand, see something differently, do something or remember it?
 
-The **restatement strategy** is the most familiar but the most commonly misused. Good restatement isn't repetition — it's a compressed echo that lands with more weight because the reader has now traveled through all your evidence. Think of it the way a musical theme returns at the end of a symphony: the notes are the same, but the emotional context has changed. If you restate word-for-word, you've wasted your reader's time. If you restate in light of everything that came before, you give the thesis its full resonance.
+Here are four ways to end.
+Join your points into one thought.
+Say what follows.
+Ask for an action. In school this is a call to action.
+Return to the opening.
 
-The **synthesis strategy** does something more ambitious: it shows how your individual pieces of evidence cohere into something greater than their sum. You've made three or four arguments — a synthesis conclusion knits them together into a single unified claim. This is especially powerful for complex analytical essays where each body section has addressed a different angle. The question synthesis must answer is: what does it mean that all of these things are true simultaneously?
+Here is one example from start to end. The text is invented: “Our street has 14 trees. In July it is 9 degrees cooler under them than on the square. Four are to go for parking places.”
 
-**Implication** and **call-to-action** conclusions push outward from the text into the world. You've proven your thesis — so what? Implication conclusions ask: given this argument, what should a reader now think, notice, or revisit? Call-to-action conclusions (appropriate in argumentative, journalistic, or advocacy writing) say directly: here is what should change. These strategies are strongest when the argument has genuinely earned them. A premature call to action feels preachy; an earned one feels inevitable. Your prerequisite work on rhetorical situation matters here — different audiences and purposes call for different conclusion strategies. A personal essay about grief calls for reflection, not action. An op-ed on climate policy calls for action, not quiet synthesis. Read the room, then choose the strategy that completes your specific rhetorical act.
+To join, you could write: “Fourteen trees are not decoration; they are the coolest room we have.”
+
+To say what follows: “A town that counts parking places should count shade as well.”
+
+To ask: “The council votes on the 4th. Tell it where you walk in July.”
+
+To return: “Fourteen trees. In August I will count again.”
+
+Now choose by the reader. The town council can decide, so it gets the third ending. A class that studies heat gets the second. A farewell letter to a neighbor gets the fourth.
+
+Then test your choice. What in the text gives this ending its right? Here the fact about 9 degrees carries all four. Without it, the request would be only a wish.
+
+Some things never help. New evidence belongs in the body. A thesis repeated word for word gives your reader nothing. A claim bigger than your text can carry will not be believed.
+
+How long should an ending be? As long as the job needs. You can often do it in two sentences. Read your opening and your ending together, and ask whether you have arrived somewhere.

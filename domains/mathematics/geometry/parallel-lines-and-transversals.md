@@ -24,61 +24,96 @@ status: validated
 # Parallel Lines and Transversals
 
 ## Core Idea
-When a transversal (a line crossing two other lines) intersects two parallel lines, it creates eight angles with predictable relationships. These angles come in four types of pairs: corresponding, alternate interior, alternate exterior, and co-interior (same-side interior). The Parallel Postulate guarantees these relationships hold, and conversely, if certain angle relationships hold, the lines must be parallel. This is the gateway to proving many theorems about triangles and polygons.
+A transversal is a line that crosses two others. It makes eight angles, four at each crossing. Their places have names: corresponding, alternate interior, same-side interior and alternate exterior. If the two lines are parallel, corresponding, alternate interior and alternate exterior angles are equal. Same-side interior angles then make 180° together. If the lines are not parallel, none of this holds.
 
 ## How It's Best Learned
-Draw two parallel lines cut by a transversal and label all eight angles. Identify each type of pair by position. Measure to verify the relationships, then state them as postulates/theorems. Practice the converse: given angle measures, determine whether lines are parallel.
+1. Draw along both long edges of a ruler to get two parallel lines. Cross them with a third line.
+2. Number the angles 1 to 8.
+3. Find the pairs. Look for an F for corresponding, a Z for alternate interior, and a C for same-side interior.
+4. Measure one angle and work out the other seven. Then measure them.
+5. With x, ask first: equal, or together 180°? For 3x and 2x + 40° on the same side, 5x + 40 = 180, so x = 28.
+6. Before each step ask: do I know that the lines are parallel?
+
+If you are stuck, use only corresponding angles, vertical angles and neighbors. They are enough.
 
 ## Common Misconceptions
-- Confusing the different types of angle pairs (corresponding vs. alternate interior, etc.).
-- Applying parallel line angle relationships when the lines are not actually parallel.
-- Forgetting that co-interior (same-side interior) angles are supplementary, not congruent.
+- “Same-side interior angles are equal.” Together they make 180°.
+- “The names mean equal.” The names tell only the place. Equal needs parallel lines.
+- “They look parallel.” It must be given or shown.
+- “Vertical angles are equal, so the lines are parallel.” Vertical angles are equal at every crossing.
 
 ## Questions
 
 ```yaml
-- question: "Two parallel lines are cut by a transversal. The co-interior (same-side interior) angles at the two intersections measure x° and (x + 40)°. What is the value of x?"
+- question: "Two parallel lines are crossed by a third line. Two alternate interior angles are 2x + 10° and 80°. What is x?"
   type: multiple-choice
   options:
-    - "x = 70, because co-interior angles are equal when lines are parallel"
-    - "x = 70, because co-interior angles are supplementary (sum to 180°)"
-    - "x = 90, because co-interior angles are complementary (sum to 90°)"
-    - "x = 40, because one angle is 40° more than the other"
+    - "45"
+    - "35"
+    - "40"
+    - "70"
   answer: 1
-  explanation: "Co-interior (same-side interior) angles are supplementary — they sum to 180°, not equal each other. This is the most commonly confused fact about parallel line angle pairs. Setting x + (x + 40) = 180 gives 2x + 40 = 180, so x = 70. Option A states the correct value but wrong reason — co-interior angles are NOT equal. Corresponding, alternate interior, and alternate exterior pairs are equal; co-interior pairs are supplementary."
+  explanation: "The angles are equal, so 2x = 70. The number 45 comes from a sum of 180, 40 leaves out the 10, and 70 is not halved."
 
-- question: "A transversal crosses two parallel lines. One of the eight angles measures 65°. How many distinct angle measures exist among all eight angles?"
+- question: "Two parallel lines are crossed. One of the eight angles is 65°. What about the other seven?"
   type: multiple-choice
   options:
-    - "Eight different measures, since each intersection is slightly different"
-    - "Four different measures, one per pair type"
-    - "Two distinct measures: 65° and 115°"
-    - "One measure, since parallel lines make all angles equal"
-  answer: 2
-  explanation: "Knowing one angle determines all eight. Vertical angles at the same intersection are equal; supplementary adjacent pairs sum to 180°. So if one angle is 65°, its vertical angle is also 65°, and the two adjacent angles are each 115°. The same pattern repeats at the second intersection via the parallel-line relationships. This gives exactly two distinct measures: 65° and 115° = 180° − 65°."
+    - "three have 65° and four have 115°"
+    - "all seven of them have 65° each"
+    - "three have 65° and four have 25°"
+    - "one has 65°, the rest are unknown"
+  answer: 0
+  explanation: "Each crossing has two angles of 65° and two of 180 − 65 = 115°."
 
-- question: "When a transversal crosses two parallel lines, all eight angles formed are equal to each other."
+- question: "Same-side interior angles on parallel lines are always equal."
   type: true-false
   answer: false
-  explanation: "Only some angle pairs are equal. Corresponding angles, alternate interior angles, and alternate exterior angles are equal. But co-interior (same-side interior) angles are supplementary — they sum to 180°, not equal each other. If all eight were equal, they would each have to be 90°, which is only true when the transversal is perpendicular to the parallel lines."
+  explanation: "Together they make 180°. They are equal only when both are 90°."
 
-- question: "If a transversal crosses two lines and the alternate interior angles are equal, then the two lines must be parallel."
+- question: "If same-side interior angles are 72° and 108°, the two lines are parallel."
   type: true-false
   answer: true
-  explanation: "The converse of the parallel line theorems is just as important as the theorems themselves. The relationship works both directions: parallel lines produce equal alternate interior angles, AND equal alternate interior angles prove the lines are parallel. This bidirectionality is what makes these theorems proving tools, not just calculation tools — you can use angle evidence to establish parallelism."
+  explanation: "The sum is 180°. This is the converse, from the angles to the lines."
 
-- question: "Why does knowing just one of the eight angles formed when a transversal crosses two parallel lines allow you to determine all the others?"
+- question: "Two lines are crossed by a third. Why must you know that they are parallel before you carry an angle from one crossing to the other?"
   type: short-answer
-  answer: "At each intersection, vertical angles are equal and adjacent angles are supplementary (sum to 180°). So knowing one angle at the upper intersection immediately gives all four angles there. The parallel-line relationships (corresponding, alternate interior, alternate exterior) then transfer those values to the lower intersection: corresponding angles are equal, alternate interior angles are equal, and co-interior angles are supplementary. Every case reduces to either 'equal to the known angle' or '180° minus the known angle.' The parallelism constraint locks all eight angles into a rigid pattern derived from just one."
-  explanation: "This is the core power of the theorem: parallelism is a global constraint that propagates locally measured information across the entire configuration. The same principle underlies triangle proofs — drawing a parallel through a vertex transfers angle relationships from the base to the apex, explaining why the interior angles sum to 180°."
+  answer: "At one crossing the angles depend on each other. The other crossing has its own slant. Only on parallel lines is the slant the same, so only then are the angles the same."
+  explanation: "An angle of 70° at one crossing says nothing about the other one unless the lines are parallel."
 ```
 
 ## Explainer
 
-You know from your work on angle pairs that when two lines intersect, the four angles formed come in two pairs of vertical angles (equal) and adjacent pairs of supplementary angles (summing to 180°). Now introduce a third line — the **transversal** — crossing two parallel lines at once. Each intersection creates four angles, giving eight angles total. The condition of parallelism forces a rigid relationship among all eight.
+A street crosses two parallel streets. The second corner looks just like the first. You can prove why.
 
-The four named pair types describe the spatial relationship between one angle at the upper intersection and one at the lower. **Corresponding angles** sit in the same relative position at each intersection — both upper-right, for example — and are equal when the lines are parallel. **Alternate interior angles** sit between the parallel lines on opposite sides of the transversal; they are also equal. **Alternate exterior angles** sit outside the parallel lines on opposite sides of the transversal; they are equal too. **Co-interior angles** (same-side interior, or consecutive interior angles) sit between the parallel lines on the same side of the transversal; unlike the others, they are supplementary, not equal, summing to 180°.
+The crossing line is called a **transversal**. It makes eight angles, four at each crossing. Number the upper ones 1 to 4: above left, above right, below left, below right. Number the lower ones 5 to 8 in the same order. Four names tell how two angles are placed.
 
-The power of these relationships is that knowing just one of the eight angles determines all the others. Label them 1–8 with 1–4 at the upper intersection and 5–8 at the lower, each numbered in the same rotational position. Once you know angle 1, vertical angles give you angle 3, supplementary pairs give you angles 2 and 4, and then corresponding/alternate relationships transplant those values across to angles 5–8. Every case reduces to: equal (if the pair type is corresponding, alternate interior, or alternate exterior) or supplementary (if co-interior).
+- **Corresponding**: the same place at each crossing, as in a letter F.
+- **Alternate interior**: between the two lines, on opposite sides of the transversal, as in a Z.
+- **Same-side interior**: between the lines, on the same side, as in a C.
+- **Alternate exterior**: outside the lines, on opposite sides.
 
-The **converse** is equally important. If you measure that a pair of corresponding angles are equal — without assuming the lines are parallel — you can conclude the lines must be parallel. The same holds for alternate interior angles. This bidirectionality makes parallel line theorems a proving tool, not just a computing tool. You'll use this in triangle proofs: drawing a line through one vertex parallel to the opposite side, then invoking alternate interior angles to show that the three interior angles of a triangle sum to 180°. Parallel lines and transversals are the geometric engine behind the triangle angle sum theorem.
+On parallel lines, corresponding and both alternate pairs are equal. Same-side interior angles make 180° together.
+
+One angle gives all eight. Take as known that corresponding angles on parallel lines are equal.
+
+- The angle above left at the upper crossing is 65°.
+- So the angle above left at the lower crossing is 65° too.
+- At each crossing, the angle across from it is equal: 65°.
+- The neighbors are 180 − 65 = 115°.
+- So four angles have 65° and four have 115°.
+
+Same-side interior angles make 180° because one of them equals the neighbor of the other.
+
+**Worked example.** Two lines are parallel. Same-side interior angles are 3x and 2x + 40°.
+
+- Together they make 180°.
+- So 5x + 40 = 180.
+- Then 5x = 140.
+- So x = 28.
+- The angles are 84° and 96°. Check: 84 + 96 = 180.
+
+Setting the two equal would give x = 40, and 120 + 120 is not 180.
+
+The rules also run the other way. Equal corresponding or alternate interior angles show that the lines are parallel. So does a sum of 180° on the same side. That is the **converse**, a sentence of its own.
+
+What if the lines are not parallel? Say two angles in the same place are 70° and 74°. Then none of the rules hold, and the lines meet somewhere.

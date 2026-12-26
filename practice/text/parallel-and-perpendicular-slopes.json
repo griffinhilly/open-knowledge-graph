@@ -1,0 +1,146 @@
+{
+ "title": "Parallel and perpendicular lines",
+ "intro": "You are learning how slopes tell whether lines run side by side or meet at a right angle.",
+ "errors": {
+  "compares-before-y-is-alone": {
+   "means": "You compared numbers while y did not stand alone.",
+   "next": "Solve both equations for y first."
+  },
+  "goes-by-the-intercept": {
+   "means": "The crossing tells where a line is, not which way it goes.",
+   "next": "Compare the numbers at x."
+  },
+  "misses-the-right-angle-of-the-axes": {
+   "means": "An upright line has no slope to multiply with, but the right angle is still there.",
+   "next": "Draw a level line and an upright line."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "mixes-up-zero-and-no-slope": {
+   "means": "A level line has slope 0, and an upright line has none.",
+   "next": "Ask which is 0, the rise or the run."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "the-slope-of-the-other-line": {
+   "title": "The other slope",
+   "about": "This checks that you can give the slope of a parallel or perpendicular line. Here “1/3x” means one third of x."
+  },
+  "through-a-given-point": {
+   "title": "Through a given point",
+   "about": "This checks that you can write the equation of such a line. Here “1/3x” means one third of x."
+  },
+  "parallel-perpendicular-or-neither": {
+   "title": "Parallel, perpendicular, neither",
+   "about": "This checks that you can compare lines and say why."
+  },
+  "turn-the-sheet": {
+   "title": "Turn the sheet",
+   "materials": "two sheets of squared paper, one thin enough to see through, or a window with daylight; a ruler, a pencil",
+   "setup": "Your line goes from (0, 0) to {p}. Its slope is {m}.",
+   "say": "1. Draw the line on the lower sheet, with axes in the middle.\n2. Copy the line and the point (0, 0) onto the thin sheet.\n3. Hold (0, 0) with your pencil point. Turn the thin sheet a quarter turn to the left until the squares match.\n4. Read the new line.\nCheck: it goes to {q}, and its slope is {n}.\n5. Multiply both slopes.\n6. Slide the sheet back to the start, then up 2 squares without turning. What is the slope now?\n7. In two sentences, say what turning does and what sliding does.",
+   "watch": [
+    {
+     "see": "If the squares do not match:",
+     "means": "The turn was too small or too large.",
+     "next": "Lay the old x-axis on the old y-axis."
+    },
+    {
+     "see": "If the new slope has the same sign:",
+     "means": "A direction got lost.",
+     "next": "Walk both lines from left to right: one goes up and the other down."
+    },
+    {
+     "see": "If the product is not −1:",
+     "means": "You made only one of the two changes.",
+     "next": "Flip the fraction and also change the sign."
+    },
+    {
+     "see": "If both parts are clear:",
+     "means": "You no longer need to learn the rule by heart.",
+     "next": "Find out what a turn does to a level line."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "papp.i1": "How do the lines lie? Tap one. Then tap the check mark.",
+  "papp.i1.why": "Same slope 3, different crossings.",
+  "papp.i2": "How do the lines lie? Tap one. Then tap the check mark.",
+  "papp.i2.why": "2 · (−1/2) = −1. They meet at (0, 5).",
+  "papp.i3": "How do the lines lie? Tap one. Then tap the check mark.",
+  "papp.i3.why": "2 · 1/2 = 1, not −1. Both lines rise.",
+  "papp.i4": "How do the lines lie? Tap one. Then tap the check mark.",
+  "papp.i4.why": "4 · (−4) = −16, not −1.",
+  "papp.i5": "What are the two lines? Tap one. Then tap the check mark.",
+  "papp.i5.why": "y = −2x + 7 and y = −2x + 3.",
+  "papp.i6": "What are the two lines? Tap one. Then tap the check mark.",
+  "papp.i6.why": "Solve the first for y: y = (1/3)x − 2.",
+  "papp.i7": "What are the two lines? Tap one. Then tap the check mark.",
+  "papp.i7.why": "The slopes are −3/2 and 2/3. Their product is −1.",
+  "papp.i8": "What are the two lines? Tap one. Then tap the check mark.",
+  "papp.i8.why": "Both are upright and 6 apart.",
+  "papp.i9": "How do these two lie? Tap one. Then tap the check mark.",
+  "papp.i9.why": "One is upright, one is level. They meet at (5, −1).",
+  "papp.i10": "What is the slope of a line perpendicular to it? Tap one. Then tap the check mark.",
+  "papp.i10.why": "5/3 · (−3/5) = −1.",
+  "papp.i11": "What is the slope of a line perpendicular to it? Tap one. Then tap the check mark.",
+  "papp.i11.why": "−4 is −4/1. Flip it and change the sign.",
+  "papp.i12": "What about a line perpendicular to it? Tap one. Then tap the check mark.",
+  "papp.i12.why": "A line at a right angle to a level line goes straight up.",
+  "papp.i13": "What is the slope of a line parallel to it? Tap one. Then tap the check mark.",
+  "papp.i13.why": "−2y = −5x + 9, so y = (5/2)x − 9/2.",
+  "papp.i14": "Which line is it? Tap one. Then tap the check mark.",
+  "papp.i14.why": "Same slope, new crossing.",
+  "papp.i15": "Which line is it? Tap one. Then tap the check mark.",
+  "papp.i15.why": "−2 · 1/2 = −1.",
+  "papp.i16": "Which line is it? Tap one. Then tap the check mark.",
+  "papp.i16.why": "10 = 3 · 2 + 4.",
+  "papp.i17": "Is there a right angle at (4, 2)? Tap one. Then tap the check mark.",
+  "papp.i17.why": "(4 − 2) / (3 − 4) = −2, and 1/2 · (−2) = −1.",
+  "papp.i18": "What do the slopes show? Tap one. Then tap the check mark.",
+  "papp.i18.why": "The slopes are 1/5, 3, 1/5, 3. And 3 · 1/5 is not −1.",
+  "papp.i19": "What are the steps of the line now? Tap one. Then tap the check mark.",
+  "papp.i19.why": "The 3 to the right become 3 up, the 2 up become 2 to the left. The slope is −3/2.",
+  "papp.i20": "Which case breaks this? Tap one. Then tap the check mark.",
+  "papp.i20.why": "Then every point is shared. Two different lines with one slope never meet.",
+  "papp.i21": "Which pair breaks this? Tap one. Then tap the check mark.",
+  "papp.i21.why": "The y-axis has no slope, so there is no product. The right angle is there all the same.",
+  "papp.i22": "What about p and r? Tap one. Then tap the check mark.",
+  "papp.i22.why": "Flipping and changing the sign twice brings the old slope back.",
+  "papp.i23": "For which m is that possible? Tap one. Then tap the check mark.",
+  "papp.i23.why": "A number times itself is never below 0, so it cannot be −1.",
+  "papp.i24": "What is k? Tap one. Then tap the check mark.",
+  "papp.i24.why": "0.5 · (−2) = −1.",
+  "papp.i25": "What is k? Tap one. Then tap the check mark.",
+  "papp.i25.why": "3y = −6x + 1, so the slope is −2.",
+  "papp.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "papp.i26.why": "1 = −4 + b, so b = 5.",
+  "papp.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "papp.i27.why": "y = −4x + 3, so the slope is −4. The line is y = −4x + 6.",
+  "papp.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "papp.i28.why": "−5 · 1/5 = −1, and (1/5) · 10 − 2 = 0.",
+  "papp.i29": "What does the third street do? Tap one. Then tap the check mark.",
+  "papp.i29.why": "2 · (−1/2) = −1, for both.",
+  "papp.i30": "Which point lies on the second path? Tap one. Then tap the check mark.",
+  "papp.i30.why": "From (5, 3) go 3 left and 5 up: slope −5/3."
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "title": "Is it about me?",
+ "intro": "You are learning about views on which moral sentences depend on an attitude. An attitude is what somebody is for or against.",
+ "errors": {
+  "stops-at-the-speaker": {
+   "means": "Somebody says “I”, but the word “I” alone does not make it the simple view.",
+   "next": "Ask: would the sentence stay true if this one person felt otherwise?"
+  },
+  "counts-the-group": {
+   "means": "Several people or a place may be mentioned, so it can sound like a group view.",
+   "next": "Ask: does the group decide here, or is it only mentioned?"
+  },
+  "calls-in-the-ideal-judge": {
+   "means": "Words such as “fair” or “wise” can sound like an ideal judge.",
+   "next": "Ask: does the speaker demand full knowledge and no favorites?"
+  },
+  "thinks-that-it-follows": {
+   "means": "The claim may well be true, but the view does not give it.",
+   "next": "Put “I am against it” in the place of “it is wrong”, and read again."
+  },
+  "thinks-that-it-is-ruled-out": {
+   "means": "The claim may sound odd, and odd is not the same as ruled out.",
+   "next": "Try to imagine that the view and the claim are both true."
+  },
+  "leaves-it-open": {
+   "means": "The claim names people and feelings, so it may look like a question for a survey.",
+   "next": "Ask whether the claim is about what the words mean."
+  }
+ },
+ "tasks": {
+  "whose-attitude-decides": {
+   "title": "Whose attitude?",
+   "about": "This checks whether you can tell whose attitude a view looks at."
+  },
+  "what-would-follow": {
+   "title": "What would follow?",
+   "about": "This checks whether you can tell what follows from simple subjectivism."
+  },
+  "what-is-left-of-the-quarrel": {
+   "title": "What still clashes?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two sentences that clash:\n{q}",
+   "say": "Rewrite both with “I am against it” or “I am not against it”. Can both new sentences be true?\nCompare:\n{x}\nWrite one thing this catches well and one thing that gets lost.\nA defender says: “Something still clashes: what the two want to happen.” Are you satisfied? Why?\nRewrite once more with “A fair judge who knew everything would be against it.” Is there a clash again?",
+   "watch": [
+    {
+     "see": "If your two rewritten sentences still contradict each other:",
+     "means": "One of them is probably still about the deed.",
+     "next": "Begin both with “I”."
+    },
+    {
+     "see": "If you find nothing that gets lost:",
+     "means": "The two people themselves would probably not nod.",
+     "next": "Ask: what would each say to “fine, then you are both right”?"
+    },
+    {
+     "see": "If you find nothing good in the view:",
+     "means": "It has a strong point: it explains why moral talk is so close to the heart.",
+     "next": "Write what a person who says “it is wrong” nearly always feels."
+    },
+    {
+     "see": "If with the fair judge the clash comes back:",
+     "means": "That is the reason why some thinkers take this step.",
+     "next": "Say in one sentence what the two now disagree about."
+    }
+   ],
+   "values": {
+    "Mia: I am against it. Leo: I am not against it. Both can be true, and the clash is gone": "Mia: I am against it. Leo: I am not against it. Both can be true, and the clash is gone.",
+    "Omar: I am against it. Tess: I am for it. Two reports, no contradiction": "Omar: I am against it. Tess: I am for it. Two reports, no contradiction.",
+    "Ivo: I am against it, always. Ada: I am not always against it. Both can be true": "Ivo: I am against it, always. Ada: I am not always against it. Both can be true.",
+    "last year: I do not mind. Today: I am against it. Then “I was mistaken” has nothing to be about: last year's report was true": "Last year: I do not mind. Today: I am against it. Then “I was mistaken” has nothing to be about: last year's report was true."
+   }
+  },
+  "build-the-fair-judge": {
+   "title": "Build a fair judge",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A question on which feelings differ:\n{c}",
+   "say": "Write your first feeling: for, against or unsure.\nSome thinkers ask what a judge would feel who knows all the facts, takes no side and stays calm.\nList what this judge would have to know. Some examples:\n{k}\nWhich people must the judge imagine being?\nCould a point on your list change your feeling? Mark it.\nWhat does the judge need besides knowledge, to feel anything at all?\nFinish: “This is still a view about attitudes, because …”",
+   "watch": [
+    {
+     "see": "If your judge simply feels what you feel:",
+     "means": "It is hard to leave one's own shoes.",
+     "next": "Write one fact that would speak against you, and let the judge look at it first."
+    },
+    {
+     "see": "If your judge knows everything and feels nothing:",
+     "means": "Then nothing is approved and nothing disapproved.",
+     "next": "Give the judge one thing: the judge cares how it goes for each person."
+    },
+    {
+     "see": "If you get stuck at the last sentence:",
+     "means": "The trick lies in the word “feel”.",
+     "next": "It could end: “... what decides is what a mind would be for or against”."
+    },
+    {
+     "see": "If your first feeling stays the same:",
+     "means": "That can happen, and now it stands on more.",
+     "next": "Write which point supports it best."
+    }
+   ],
+   "values": {
+    "who has waited, who could not come yesterday, how long a game lasts": "Who has waited, who could not come yesterday, how long a game lasts.",
+    "who lives next door, when the baby sleeps, whether there is another room": "Who lives next door, when the baby sleeps, whether there is another room.",
+    "why she is late, who has to catch a train, what was agreed": "Why she is late, who has to catch a train, what was agreed.",
+    "who was asked, who said no, what the photo shows": "Who was asked, who said no, what the photo shows."
+   }
+  }
+ },
+ "lines": {
+  "who": "The speaker thinks that attitudes make a moral sentence true. Whose attitude? Tap one. Then tap the check mark.",
+  "who.s": "It looks only at the speaker: this is simple subjectivism.",
+  "who.m": "It looks at what a group is for or against.",
+  "who.i": "It looks at what a perfectly fair and well-informed judge would feel.",
+  "who.r1": "“With me”: only the speaker's own attitude counts here.",
+  "who.r2": "The check stops at the speaker.",
+  "who.r3": "The sentence is about Lena, who says it.",
+  "who.r4": "Two speakers, two attitudes, two true reports.",
+  "who.r5": "Each word belongs to the one who utters it.",
+  "who.r6": "It changed with the speaker alone.",
+  "who.r7": "Neither the town nor a judge counts, only the speaker.",
+  "who.r8": "Only the speaker's own mind is asked.",
+  "who.r9": "It is the speaker's blessing that counts.",
+  "who.r10": "Omar speaks, and Omar's attitude decides.",
+  "who.r11": "It rules out the group and the ideal judge.",
+  "who.r12": "It hangs on what is usual in each place.",
+  "who.r13": "One speaker is not enough here.",
+  "who.r14": "“Among us” points to a group.",
+  "who.r15": "The village is asked, not one person and not a perfect judge.",
+  "who.r16": "Customs belong to groups.",
+  "who.r17": "The town's attitude outvotes Ravi's.",
+  "who.r18": "Each people is its own measure.",
+  "who.r19": "A newcomer can be wrong about the attitude of the group.",
+  "who.r20": "A community, not a single mind.",
+  "who.r21": "The island decides, not he.",
+  "who.r22": "Each group's attitude counts at home.",
+  "who.r23": "It asks for one who knows all the facts.",
+  "who.r24": "Neither speaker nor group decides.",
+  "who.r25": "No side taken, all facts known.",
+  "who.r26": "Nobody real is like that, so it is an ideal.",
+  "who.r27": "The better-informed attitude counts, not the one he had.",
+  "who.r28": "Attitudes, but cleaned of mistakes.",
+  "who.r29": "Having no favorites is part of the ideal.",
+  "who.r30": "Popular and liked is not enough here.",
+  "who.r31": "The judge knows how it is for each person.",
+  "who.r32": "The measure is an ideal mind, and real people can miss it.",
+  "who.r33": "Full knowledge is the condition.",
+  "fol": "In simple subjectivism, “it is wrong” means “I am against it.” What does this view say to the claim? Tap one. Then tap the check mark.",
+  "fol.y": "Put “I am against it” in the place of “it is wrong,” and the claim comes out.",
+  "fol.n": "Put “I am against it” in the place of “it is wrong,” and the claim breaks down.",
+  "fol.o": "The view says what moral words mean; this is another question.",
+  "fol.r1": "Ana is against it, Ben is not: the two reports fit together.",
+  "fol.r2": "Mia may be against it, and Leo not.",
+  "fol.r3": "The sentence changes its truth with his attitude.",
+  "fol.r4": "The sentence is about her attitude.",
+  "fol.r5": "It means: Kim is against it, and she is.",
+  "fol.r6": "The report about the attitude is false.",
+  "fol.r7": "A report about an attitude can be either.",
+  "fol.r8": "About Grandma's attitude and about Tom's.",
+  "fol.r9": "It only reports that attitude.",
+  "fol.r10": "With no attitudes, every such report is false.",
+  "fol.r11": "It would mean: I am against it, and I am not.",
+  "fol.r12": "If she is against it, the sentence is true.",
+  "fol.r13": "Both reports can be true at once.",
+  "fol.r14": "Other people's attitudes do not count in this view.",
+  "fol.r15": "That is the view that asks the group.",
+  "fol.r16": "On this view only Leo's attitude makes it true.",
+  "fol.r17": "Here they are reports, and reports are true or false.",
+  "fol.r18": "They are true of attitudes.",
+  "fol.r19": "It depends on each speaker.",
+  "fol.r20": "Looking at Rosa is enough on this view.",
+  "fol.r21": "That is the view of the ideal observer.",
+  "fol.r22": "Each only reports what its speaker is for or against, so neither has to be mistaken.",
+  "fol.r23": "How attitudes develop is a question for next year, not for a view about meaning.",
+  "fol.r24": "One would have to ask people.",
+  "fol.r25": "That is a question for research.",
+  "fol.r26": "The view does not say how talks end.",
+  "fol.r27": "The view does not say where an attitude comes from.",
+  "fol.r28": "How strong it is, the view does not say.",
+  "fol.r29": "This must be counted, not concluded.",
+  "fol.r30": "The view speaks about what people mean by words.",
+  "fol.r31": "This is a question about history.",
+  "fol.r32": "How well an attitude is thought out is left out of the simple view.",
+  "fol.r33": "Possible, but no view about meaning tells us."
+ }
+}

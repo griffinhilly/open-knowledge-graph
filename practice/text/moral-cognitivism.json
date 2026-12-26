@@ -1,0 +1,184 @@
+{
+ "title": "Can a moral sentence be true?",
+ "intro": "You are learning one idea about sentences such as “Stealing is wrong.” It says that they can be true or false.",
+ "errors": {
+  "taken-for-mistake": {
+   "means": "Two people speaking with force can sound as if one must be wrong.",
+   "next": "Look for words such as “mistaken,” “reason” or “look it up.”"
+  },
+  "taken-for-liking": {
+   "means": "A calm talk, or one without reasons, can sound like two tastes.",
+   "next": "Ask: does either one say that the other has it wrong?"
+  },
+  "taken-for-plans": {
+   "means": "Both people want something, as people in a quarrel often do.",
+   "next": "Ask: is it about what is so, or about what to do now?"
+  },
+  "taken-for-core": {
+   "means": "The word “true” in a sentence can make it look like the small claim.",
+   "next": "Ask: does it say more than “can be true or false”?"
+  },
+  "taken-for-more": {
+   "means": "A long or bold sentence can sound as if it adds something.",
+   "next": "Cross out the words the small claim does not need. Is anything left over?"
+  },
+  "taken-for-against": {
+   "means": "A doubt or a difficulty can sound like the other side.",
+   "next": "Ask: does it deny that a moral sentence can be true or false?"
+  }
+ },
+ "tasks": {
+  "how-do-they-differ": {
+   "title": "How do they quarrel?",
+   "about": "This checks whether you can hear how two people treat their difference."
+  },
+  "only-that-much": {
+   "title": "Only that much",
+   "about": "This checks whether you can tell the small claim from claims that add to it."
+  },
+  "fact-or-opinion-mended": {
+   "title": "Mend the rule",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A common rule says: “A fact can be proved. Everything else is only an opinion.”\n1. {a}\n2. {b}\n3. {c}",
+   "say": "For each sentence, ask: can it be true or false? Can you check it now?\nMake a table. Where do the two answers differ?\nOthers say sentence 3 only takes a stand. What would they write? What would a cognitivist write?\nCompare:\n{x}\nWrite a better rule in two sentences.",
+   "watch": [
+    {
+     "see": "If you wrote “cannot be proved, so not true or false”:",
+     "means": "That is the slip in the old rule.",
+     "next": "Think of the number of leaves on a tree a hundred years ago."
+    },
+    {
+     "see": "If you wrote “opinion” for sentence 3 and stopped:",
+     "means": "An opinion is a belief that somebody has, and beliefs can be true.",
+     "next": "Ask: can someone have a reason for it?"
+    },
+    {
+     "see": "If you feel sure what kind of sentence 3 is:",
+     "means": "Thinkers differ about it.",
+     "next": "Write the other answer too, so that its holder would nod."
+    },
+    {
+     "see": "If your new rule treats “true,” “checked” and “who thinks so” as three things:",
+     "means": "That is the point of the task.",
+     "next": "Try your rule on “Chocolate is better than vanilla.”"
+    }
+   ],
+   "values": {
+    "1 can be checked; 2 can be true or false though nobody has counted; 3 cognitivists: it can be true or false; others: it takes a stand": "1. It can be checked.\n2. It can be true or false, though nobody has counted.\n3. Cognitivists: it can be true or false. Others: it takes a stand.",
+    "1 can be checked; 2 has an answer that nobody knows; 3 cognitivists: it can be true, and we can have good reasons for it": "1. It can be checked.\n2. It has an answer that nobody knows.\n3. Cognitivists: it can be true, and we can have good reasons for it.",
+    "1 speaks of taste; 2 has an answer, not yet known; 3 cognitivists: a claim that can hold or fail": "1. It speaks of taste.\n2. It has an answer, not yet known.\n3. Cognitivists: a claim that can hold or fail.",
+    "1 can be counted; 2 has an answer that is lost; 3 cognitivists: true or false; praise is in it as well": "1. It can be counted.\n2. It has an answer that is lost.\n3. Cognitivists: it is true or false, and it praises too."
+   }
+  },
+  "reasons-on-the-table": {
+   "title": "Weigh the reasons",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A claim: {k}",
+   "say": "Weigh it as something true or false.\nWrite two reasons for it and two against.\nWhat would you like to find out? How could that change your answer?\nIdeas:\n{x}\nSay how sure you are: nearly certain, rather yes, open or rather no.\nDid it feel like finding out, or like taking a stand?\nA cognitivist says the claim can be true or false. A non-cognitivist says it takes a stand. What would each say you did?",
+   "watch": [
+    {
+     "see": "If you wrote only how you feel about it:",
+     "means": "A feeling can point to a reason.",
+     "next": "Ask: what about the case makes you feel so?"
+    },
+    {
+     "see": "If the thing to find out would not change your answer:",
+     "means": "It is not the most important thing.",
+     "next": "Look for a fact that would change it."
+    },
+    {
+     "see": "If you ended with “open”:",
+     "means": "That can be the honest result.",
+     "next": "Write down what is missing."
+    },
+    {
+     "see": "If your two last sentences say the same thing:",
+     "means": "The difference is small but real.",
+     "next": "One speaks of coming closer to the truth, the other of seeing where you stand."
+    }
+   ],
+   "values": {
+    "for: somebody could have been locked in\nagainst: a promise\nto find out: did she tell her friend first?": "For: somebody could have been locked in.\nAgainst: a promise.\nTo find out: did she tell her friend first?",
+    "for: the others had twenty\nagainst: it had come late\nto find out: did it know the time?": "For: the others had twenty.\nAgainst: it had come late.\nTo find out: did it know the time?",
+    "for: his sister wanted them\nagainst: they were addressed to him\nto find out: did he know of her wish?": "For: his sister wanted them.\nAgainst: they were addressed to him.\nTo find out: did he know of her wish?",
+    "for: a gift belongs to the one who gets it\nagainst: the giver had built it himself\nto find out: had he said anything about it?": "For: a gift belongs to the one who gets it.\nAgainst: the giver had built it himself.\nTo find out: had he said anything about it?"
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "A proof is held up to show that the other has it wrong.",
+  "g1.r2": "Reasons are offered against a mistake.",
+  "g1.r3": "One tells the other, in effect, “You have it wrong.”",
+  "g1.r4": "What can be looked up can be mistaken.",
+  "g1.r5": "A fact is named to correct the other's judgment.",
+  "g1.r6": "“You would see it” means: you are in error.",
+  "g1.r7": "Who painted it has one answer.",
+  "g1.r8": "The second speaker corrected an old view.",
+  "g1.r9": "An argument with “so” is meant to settle it.",
+  "g1.r10": "The step is criticized, as in any argument.",
+  "g1.r11": "The second is ready to be proved wrong.",
+  "g1.r12": "“For me,” says each, and that is the end of it.",
+  "g1.r13": "The last words let both stand.",
+  "g1.r14": "“If you ask me” does not call the other wrong.",
+  "g1.r15": "They tell each other how they are.",
+  "g1.r16": "Neither asks the other to think differently.",
+  "g1.r17": "The difference is put down to the two persons.",
+  "g1.r18": "A joke closes it. Nobody is proved wrong.",
+  "g1.r19": "The other may gladly keep the view.",
+  "g1.r20": "Two likings side by side.",
+  "g1.r21": "Each speaks of what feels good to them.",
+  "g1.r22": "Ears differ, and both leave it at that.",
+  "g1.r23": "It is about what they will do, and they cannot do both.",
+  "g1.r24": "They want different things done with it.",
+  "g1.r25": "One evening, two wishes for it.",
+  "g1.r26": "Two orders. Orders are not mistaken, they clash.",
+  "g1.r27": "It is about what shall happen at the table.",
+  "g1.r28": "Two proposals for the same night.",
+  "g1.r29": "Each wants to use the one drawer.",
+  "g1.r30": "Only one speed will be heard.",
+  "g1.r31": "A window cannot be both.",
+  "g1.r32": "They have to settle who does what.",
+  "g1.r33": "Two intentions for one piano.",
+  "g1": "Listen to how the two talk. How do they treat their difference? Tap one. Then tap the check mark.",
+  "g1.m": "as a question on which one of them is mistaken",
+  "g1.t": "as two tastes, where both may be fine",
+  "g1.p": "as two plans, of which only one can be carried out",
+  "g2.r1": "The rest is left open in so many words.",
+  "g2.r2": "It compares and adds nothing.",
+  "g2.r3": "“So or not so” is the whole claim.",
+  "g2.r4": "Beliefs are what can be true or false.",
+  "g2.r5": "You can say that only to a statement. This does not say which statements are true.",
+  "g2.r6": "The next question is kept apart.",
+  "g2.r7": "Not knowing goes well with the view.",
+  "g2.r8": "Hard to check is not the same as neither true nor false.",
+  "g2.r9": "It says only that such a claim can fail.",
+  "g2.r10": "Finding out an error needs true or false.",
+  "g2.r11": "“More I do not say” settles it.",
+  "g2.r12": "“Whatever anybody thinks” is what a realist adds.",
+  "g2.r13": "“Each of them misses” is what an error theorist, who calls them all untrue, adds.",
+  "g2.r14": "How we find out is a second claim.",
+  "g2.r15": "It adds what makes the sentence true.",
+  "g2.r16": "It adds a ground of the truth.",
+  "g2.r17": "“The same for every people” goes further.",
+  "g2.r18": "It adds a test for the truth.",
+  "g2.r19": "“Older than any human being” says far more than the small claim.",
+  "g2.r20": "It adds which feature makes it true.",
+  "g2.r21": "It adds which ones are true.",
+  "g2.r22": "The second half is a claim about our success.",
+  "g2.r23": "An order is neither true nor false.",
+  "g2.r24": "It never meant to state anything: that is the other view.",
+  "g2.r25": "A gesture is no statement.",
+  "g2.r26": "Steering is neither true nor false.",
+  "g2.r27": "A stand instead of a statement.",
+  "g2.r28": "It is put with the orders.",
+  "g2.r29": "Letting off steam is not stating.",
+  "g2.r30": "A frown has no truth.",
+  "g2.r31": "It denies that a belief is at stake.",
+  "g2.r32": "A sigh states nothing.",
+  "g2.r33": "Siding with something is not finding a truth.",
+  "g2": "What does this speaker say? Tap one. Then tap the check mark.",
+  "g2.c": "only this: moral sentences can be true or false (cognitivism)",
+  "g2.m": "that, and something more besides",
+  "g2.n": "that moral sentences are not true or false (non-cognitivism)"
+ }
+}

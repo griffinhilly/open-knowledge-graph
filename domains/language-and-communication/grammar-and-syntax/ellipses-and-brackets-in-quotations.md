@@ -24,72 +24,87 @@ status: validated
 # Ellipses and Brackets in Quotations
 
 ## Core Idea
-When writers quote a source, they sometimes need to shorten or adjust the words. An ellipsis (three spaced periods, ". . .") shows that words have been left out of a quotation. Square brackets [ ] mark words the writer has added or changed, such as a clarifying name or a capital letter adjusted to fit the sentence. Both marks let a writer fit a quotation into their own sentence while showing the reader exactly where the original was altered. Neither may be used to change the source's meaning.
+Quotation marks promise your reader the exact words. Three dots, called an ellipsis, say that words have been left out here, as in “The bridge … still stands.” Square brackets say that these words are yours or that you changed something, as in “[Ida] found the coin.” Even with every mark in place, the quotation must still say what the source said. Style guides differ on small matters, such as the spaces between the dots.
 
 ## How It's Best Learned
-Give students a short paragraph and a target sentence, and have them trim the quotation with an ellipsis and then check that the meaning survived. Practice replacing an unclear pronoun ("she") with a bracketed name ("[Rosa Parks]"). Show a misleading ellipsis, such as cutting "not" out of a sentence, so students see why the meaning rule exists. Compare the rules in the style guide the class uses, since spacing details vary.
+1. Copy the sentence exactly.
+2. Underline the part that you need.
+3. Leave out the rest and put three dots in its place.
+4. If “she” is unclear, write the name in square brackets.
+5. Cover the original. Is what you now read still true to it?
+6. Look for small words you may have cut: “not,” “never,” “only,” “few,” “almost.”
+7. Read it aloud. Is it a whole sentence?
+8. Look up in your class’s guide how it wants the dots.
+
+If you are stuck, quote only three or four words inside your own sentence. Then you often need no dots or brackets. You can work alone, or ask a partner what your short version tells them.
 
 ## Common Misconceptions
-- An ellipsis is needed at the start and end of every quotation. (Most style guides omit ellipses at the start or end when it is already clear the quotation is a fragment of a longer text.)
-- Brackets and parentheses are interchangeable inside quotations. (Parentheses inside a quotation look like part of the original; square brackets signal the writer's own insertion.)
-- An ellipsis lets a writer drop any words that do not support their point. (Omissions must not change what the source meant; cutting a qualifier like "not" or "rarely" misrepresents the source.)
+- “Dots belong at the beginning and end of every quotation.” Usually not; everyone sees that it is a piece.
+- “Round or square, it’s all the same.” Round ones look as if the source had put them there.
+- “With dots I may leave out anything.” Not if the sense changes: “never walks” without “never.”
+- “All guides have the same rule.” They differ on spaces, on a fourth dot, on a changed first letter.
+- “[sic] shows that I am clever.” It only says: this mistake is in the source.
 
 ## Questions
 
 ```yaml
-- question: "Original: 'The committee, after months of debate and several public hearings, approved the plan.' Which version uses an ellipsis correctly?"
+- question: "Original: “The bridge, built by two sisters, still stands.” Which quotation is right?"
   type: multiple-choice
   options:
-    - "'The committee . . . approved the plan.'"
-    - "'The committee (after months) approved the plan.'"
-    - "'The committee [approved] the plan.'"
-    - "'. . . The committee, after months of debate . . . the plan . . .'"
-  answer: 0
-  explanation: "The ellipsis replaces the long interrupting phrase, and the meaning stays the same: the committee approved the plan. The fourth option scatters ellipses and drops the verb, which makes the quotation hard to read and changes its sense."
-
-- question: "Original: 'She refused to give up her seat.' A writer wants the reader to know who 'she' is. Which is correct?"
-  type: multiple-choice
-  options:
-    - "'(Rosa Parks) refused to give up her seat.'"
-    - "'[Rosa Parks] refused to give up her seat.'"
-    - "'Rosa Parks . . . refused to give up her seat.'"
-    - "'She [refused] to give up her seat.'"
+    - "“The bridge still stands.”"
+    - "“The bridge … still stands.”"
+    - "“The bridge (…) stood still.”"
+    - "“The [bridge] still stands.”"
   answer: 1
-  explanation: "Square brackets show that the writer replaced 'She' with a clarifying name. Parentheses would look like part of the original text, and an ellipsis signals an omission, not a substitution."
+  explanation: "The dots show the gap. “The bridge still stands” hides it, and “The [bridge]” puts brackets around a word of the source."
 
-- question: "Original: 'The drug was not effective in most patients.' Quoting this as 'The drug was . . . effective in most patients' is an acceptable use of an ellipsis."
+- question: "Original: “She found the coin.” The reader should know that she is Ida. What do you write?"
+  type: multiple-choice
+  options:
+    - "“(Ida) found the coin.”"
+    - "“Ida … found the coin.”"
+    - "“[Ida] found the coin.”"
+    - "“She [found] the coin.”"
+  answer: 2
+  explanation: "Square brackets say: this word is mine. Round ones would look like the source’s own."
+
+- question: "Original: “My father never walks to work.” Quotation: “My father … walks to work.” The dots make this quotation honest."
   type: true-false
   answer: false
-  explanation: "Removing 'not' reverses the meaning. An ellipsis may shorten a quotation, but the shortened version must still say what the source said."
+  explanation: "They show that something is missing, but not what. Without “never” the sentence says the opposite."
 
-- question: "What does '[sic]' mean when it appears inside a quotation, and why would a writer use it?"
+- question: "In a quotation you read: “The hall was bilt [sic] in 1890.” What does [sic] tell you?"
   type: short-answer
-  answer: "'Sic' is Latin for 'thus' or 'so.' Placed in brackets after an error in the original, it tells the reader that the mistake was in the source and was copied exactly, not introduced by the writer."
-  explanation: "Writers are expected to quote accurately, including errors. The bracketed 'sic' preserves accuracy while making clear who made the mistake."
+  answer: "That the word “bilt” stands like this in the source. Whoever quotes has copied the mistake and not made it."
+  explanation: "“Sic” is Latin for “so.” One uses it seldom, and not to laugh at somebody."
 ```
 
 ## Explainer
 
-A quotation promises the reader that these are the source's exact words. Sometimes, though, the exact words are too long, or they do not fit smoothly into your sentence. Two punctuation marks let you adjust a quotation honestly: the ellipsis and the square bracket.
+Say you lend somebody a photo, and it comes back with a piece cut off. A note says “cut here.” Is that enough? It depends on who was in the missing piece.
 
-**The ellipsis** is three periods, usually spaced in formal styles (. . .). It tells the reader, "Some words were removed here." Suppose the original reads:
+Quotations work the same way. Quotation marks are a promise: these are the exact words. When you change them, you show where.
 
-> "The river, which had been rising steadily for three days, finally broke through the levee."
+An ellipsis, three dots, says that words are gone. Square brackets hold your own words. Use them for a name, for a changed ending, or for “[sic].” That Latin word for “so” tells readers that a mistake was in the source.
 
-If you only need the main event, you can write:
+Try it with this made-up sentence.
 
-> "The river . . . finally broke through the levee."
+“The old ferry, painted blue last spring, never leaves on time, but everybody loves it.” Your question is whether people like the ferry.
 
-If the omission comes at the end of a sentence, many styles keep the sentence's period as well, producing four dots. Style guides such as MLA, APA, and Chicago differ on small details like spacing, so follow the one your class or publication uses.
+Step 1: Underline what you need: “the old ferry” and “everybody loves it.”
 
-You usually do not need an ellipsis at the very beginning or end of a quotation. If you quote the phrase "broke through the levee" inside your own sentence, the reader already understands it comes from a longer text.
+Step 2: Try a cut: “The old ferry … leaves on time.” This is wrong, because “never” is gone.
 
-**Square brackets** mark changes or additions. Writers use them in three common ways:
+Step 3: Try again: “The old ferry … never leaves on time, but everybody loves it.” This is true to the source.
 
-1. **To clarify a word.** "He [the governor] signed the bill."
-2. **To adjust grammar or capitals.** If a quotation starts mid-sentence in the original but begins your sentence, you can write "[T]he levee failed."
-3. **To flag an error in the source.** The Latin word "sic," meaning "thus," goes in brackets right after a mistake you copied exactly: The report claimed that "the dam was compleated [sic] in 1985."
+Step 4: Make it shorter: People complain, but “everybody loves” the ferry. This needs no dots at all.
 
-Brackets must be square. Parentheses inside a quotation look as though the original author wrote them.
+Step 5: With brackets you can write “everybody loves [the ferry].”
 
-The most important rule covers both marks: **do not change the meaning**. If a scientist wrote "This result is not yet reliable," you cannot quote "This result is . . . reliable." That kind of cut misrepresents the source, and readers who check the original will stop trusting you. Before you finalize a trimmed quotation, read it beside the original and ask whether the author would agree that you have reported their point fairly.
+Step 6: Test it. Would the writer of the sentence nod?
+
+Guides do not agree on everything. They differ about spaces between the dots and about a fourth dot at a sentence end. They also differ about a changed first letter. Use the guide your class uses. As a rule, you need no dots at the beginning or end of a quotation.
+
+Read the shortened sentence aloud. It must still be a whole sentence.
+
+The marks show where you cut or added. Being honest is still your job.

@@ -1,0 +1,217 @@
+{
+ "title": "Goodness as a fact of nature",
+ "intro": "You are learning about moral naturalism. This view says that there are facts about right and wrong, and that we can study them as facts of nature.",
+ "errors": {
+  "takes-it-for-a-discovery": {
+   "means": "The sentence may teach you something, so it sounds like research.",
+   "next": "Ask: could somebody who knows the words doubt it? Is it really one thing?"
+  },
+  "takes-it-for-a-meaning": {
+   "means": "You may have known it so long that it feels like part of the word.",
+   "next": "Ask: did people use the word before they knew this?"
+  },
+  "takes-it-for-a-companion": {
+   "means": "Two expressions can make one thing look like two.",
+   "next": "Ask: could you ever have the one without the other?"
+  },
+  "looks-for-joy": {
+   "means": "Feelings may be the first thing that comes to mind with “good”.",
+   "next": "Read again what this thinker calls good."
+  },
+  "looks-for-peace": {
+   "means": "Getting along sounds useful, so it can seem to fit anybody.",
+   "next": "Read again what this thinker calls good."
+  },
+  "looks-for-growth": {
+   "means": "Learning sounds like school praise, so it can seem to fit anybody.",
+   "next": "Read again what this thinker calls good."
+  }
+ },
+ "tasks": {
+  "one-thing-or-two": {
+   "title": "One thing or two?",
+   "about": "This checks whether you can tell what the word “is” rests on."
+  },
+  "which-finding-counts": {
+   "title": "Which finding counts?",
+   "about": "This checks whether you can pick the finding that a thinker would look for."
+  },
+  "is-goodness-like-health": {
+   "title": "Goodness and health",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Nobody can see health as one sees a color. Still, doctors study it: they know its signs, its causes and its effects.",
+   "say": "Some naturalists say that goodness is like that. Test the idea on:\n{g}\nMake three lists: signs, causes, effects.\nCompare:\n{x}\nMark each point you could count or observe.\nCould all the signs be there and the goodness be missing? Write a case.\nWrite in one sentence what a naturalist would say goodness is here.\nThen write the best doubt about that sentence.",
+   "watch": [
+    {
+     "see": "If your signs and causes get mixed up:",
+     "means": "A cause comes first and brings it about.",
+     "next": "Ask: would it go away if this were taken away?"
+    },
+    {
+     "see": "If one of your points cannot be observed:",
+     "means": "Perhaps it can be observed by what it leads to.",
+     "next": "Write what one would notice in a week."
+    },
+    {
+     "see": "If your doubt is “one cannot see goodness”:",
+     "means": "One cannot see health either.",
+     "next": "Ask instead: could everything on the list be true, and it still not be good?"
+    },
+    {
+     "see": "If your lists look like a study plan:",
+     "means": "That is what naturalists hope for.",
+     "next": "Write the first thing that you would count."
+    }
+   ],
+   "values": {
+    "a good class": "A good class.",
+    "a good friendship": "A good friendship.",
+    "a fair game": "A fair game.",
+    "a good neighborhood": "A good neighborhood.",
+    "signs: people laugh, few are absent; causes: clear rules, time to talk; effects: new pupils settle in quickly": "Signs: people laugh, few are absent. Causes: clear rules, time to talk. Effects: new pupils settle in quickly.",
+    "signs: they look forward to meeting; causes: honesty, time together; effects: each dares to try more": "Signs: they look forward to meeting. Causes: honesty, time together. Effects: each dares to try more.",
+    "signs: the losers want to play again; causes: rules known to all; effects: few quarrels": "Signs: the losers want to play again. Causes: rules known to all. Effects: few quarrels.",
+    "signs: people greet each other; causes: places to meet; effects: help comes quickly": "Signs: people greet each other. Causes: places to meet. Effects: help comes quickly."
+   }
+  },
+  "mend-the-definition": {
+   "title": "Mend the definition",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A naturalist offers a first try:\n{n}",
+   "say": "Explain it with an example that fits well.\nLook for a case that breaks it: the words fit, but hardly anybody would call it good. Or the other way round.\nCompare:\n{x}\nWrite your own mended version, and test it on a new case.\nThe naturalist says: “Chemists also needed many tries before they knew what water is.” Give one reason for this comparison and one against it.",
+   "watch": [
+    {
+     "see": "If you find no case that breaks it:",
+     "means": "Stay with one word of the definition.",
+     "next": "Change who is touched by it, or how much is known."
+    },
+    {
+     "see": "If your mended version contains the word “good” or “right”:",
+     "means": "Then it goes in a circle.",
+     "next": "Replace the word by something that one could observe."
+    },
+    {
+     "see": "If every version breaks somewhere:",
+     "means": "That happened to chemists too, and critics say that here it will never end.",
+     "next": "Write which version comes closest, and why."
+    },
+    {
+     "see": "If you think that one broken version refutes the whole view:",
+     "means": "It refutes this version.",
+     "next": "Write what stays of the idea after the repair."
+    }
+   ],
+   "values": {
+    "case: a joke that everyone enjoys except the one it is about; mended: what makes life better for all whom it touches": "Case: a joke that everyone enjoys except the one it is about. Mended: what makes life better for all whom it touches.",
+    "case: a gang that keeps together well and harms its neighbors; mended: what lets people live together, those outside included": "Case: a gang that keeps together well and harms its neighbors. Mended: what lets people live together, those outside included.",
+    "case: a long, lonely life in a locked tower; mended: what helps people to live long and well": "Case: a long, lonely life in a locked tower. Mended: what helps people to live long and well.",
+    "case: Ben wants the cake that would make him sick; mended: what people would want if they knew the facts": "Case: Ben wants the cake that would make him sick. Mended: what people would want if they knew the facts."
+   }
+  }
+ },
+ "lines": {
+  "same": "What does the word “is”, or the link between the two, rest on? Tap one. Then tap the check mark.",
+  "same.d": "Two descriptions lead to one thing, and nobody could have known it from the words alone.",
+  "same.w": "Whoever knows the words knows it already; no research is needed.",
+  "same.t": "The one is found with the other, but it is not the other.",
+  "same.r1": "Cooks had salt for thousands of years before chemistry showed what it is.",
+  "same.r2": "This had to be tested; the word “lightning” does not tell it.",
+  "same.r3": "People saw rust long before they knew about oxygen.",
+  "same.r4": "Nobody could read this off the word.",
+  "same.r5": "The name even says something wrong: it is no star.",
+  "same.r6": "People wore it as a stone before they found out.",
+  "same.r7": "The famous example of such a discovery.",
+  "same.r8": "Everyone knew water, and nobody knew its make-up before chemistry.",
+  "same.r9": "A microscope showed it.",
+  "same.r10": "Watching the sky showed that one body was behind both names.",
+  "same.r11": "Hearing a tone does not tell you this.",
+  "same.r12": "This is what the word means.",
+  "same.r13": "A dictionary is enough.",
+  "same.r14": "Nothing else is meant by the word.",
+  "same.r15": "Whoever knows the word knows this.",
+  "same.r16": "That is how the word is defined.",
+  "same.r17": "The figure gets its name from this.",
+  "same.r18": "No calendar has to be searched.",
+  "same.r19": "The word says no less.",
+  "same.r20": "This is the meaning of the word.",
+  "same.r21": "History could not show anything else.",
+  "same.r22": "The word tells it.",
+  "same.r23": "Smoke comes from the fire, but it is not the fire.",
+  "same.r24": "The cloud brings the rain; cloud and rain are two.",
+  "same.r25": "Two organs, found in the same animals.",
+  "same.r26": "Hot, sunny days bring both.",
+  "same.r27": "Height and length of foot are measured apart.",
+  "same.r28": "The birds are not the warmth.",
+  "same.r29": "The cheeks may be a sign of it, not the thing itself; one can have either alone.",
+  "same.r30": "Bark and mail are two things.",
+  "same.r31": "The bell could be broken, and it would still be noon.",
+  "same.r32": "Big fires cause both.",
+  "same.r33": "Large, green countries have more of both; no stork is a birth.",
+  "fin.i1": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i1.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i2": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i2.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i3": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i3.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i4": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i4.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i5": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i5.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i6": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i6.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i7": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i7.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i8": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i8.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i9": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i9.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i10": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i10.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i11": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i11.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i12": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i12.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i13": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i13.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i14": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i14.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i15": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i15.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i16": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i16.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i17": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i17.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i18": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i18.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i19": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i19.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i20": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i20.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i21": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i21.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i22": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i22.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i23": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i23.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i24": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i24.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i25": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i25.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i26": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i26.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i27": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i27.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i28": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i28.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i29": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i29.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i30": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i30.why": "This one looks at growing as a human being, and the finding is about skills and character.",
+  "fin.i31": "Which result does this thinker look for first? Tap one. Then tap the check mark.",
+  "fin.i31.why": "This one counts joy and pain, and the finding is about how people feel.",
+  "fin.i32": "Which report would this thinker underline? Tap one. Then tap the check mark.",
+  "fin.i32.why": "This one looks at living together, and the finding is about trust and agreements.",
+  "fin.i33": "Which finding would tell this thinker most directly that it is good? Tap one. Then tap the check mark.",
+  "fin.i33.why": "This one looks at growing as a human being, and the finding is about skills and character."
+ }
+}

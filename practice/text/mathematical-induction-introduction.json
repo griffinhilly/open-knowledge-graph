@@ -1,0 +1,207 @@
+{
+ "title": "Proof by induction",
+ "intro": "You are learning to prove a claim for all whole numbers in two parts: a first case and a step. That settles endlessly many cases at once.",
+ "errors": {
+  "base-and-step-mixed": {
+   "means": "The base case and the step speak of the same formula, so they are easy to swap.",
+   "next": "The base case is about one number. The step goes from k to k + 1."
+  },
+  "adds-the-wrong-piece": {
+   "means": "You may have mixed up k and k + 1, and added a piece for another number.",
+   "next": "Write out the sums for k = 3 and k = 4. See what is new."
+  },
+  "misplaces-the-hole": {
+   "means": "A line that looks strange can still be sound.",
+   "next": "Try the step with small numbers: from 1 to 2, then from 2 to 3."
+  },
+  "trusts-the-examples": {
+   "means": "Numbers that all fit can look like a proof.",
+   "next": "Ask what happens at the next number that nobody has tried."
+  },
+  "taken-for-complete": {
+   "means": "It has the look of a full proof.",
+   "next": "Check three things: the first number, the step for every k, and what the step uses."
+  },
+  "taken-for-no-base": {
+   "means": "A short base case, or one at the end, is easy to miss.",
+   "next": "Put the first number into the claim."
+  },
+  "taken-for-bad-step": {
+   "means": "A short or unusual step can look as if it has a hole.",
+   "next": "Test it with k = 1 and k = 2."
+  },
+  "taken-for-examples": {
+   "means": "The numbers in the lines may have caught your eye.",
+   "next": "Look for a line that speaks of any k."
+  }
+ },
+ "tasks": {
+  "base-step-hole": {
+   "title": "Base, step or hole?",
+   "about": "This checks that you can find the parts of a proof by induction."
+  },
+  "is-it-a-proof": {
+   "title": "Is it a proof?",
+   "about": "This checks that you can judge a whole proof by induction."
+  },
+  "write-the-proof": {
+   "title": "Write the proof",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim, for all whole numbers n from 1 on:\n“{c}”",
+   "say": "1. Try n = 1, 2, 3 and 4. Write “not yet a proof” beside them.\n2. Base case: check n = 1. Compare:\n{b}\n3. Step: write “Suppose the claim holds for k.” Write it with k.\n4. What comes in addition for k + 1? Compare:\n{n}\n5. Add it on. Change the right side until it shows k + 1 in place of k. Compare:\n{x}\n6. End: it holds for 1 and passes to each next number, so for all.\n7. Test the step with k = 3.",
+   "watch": [
+    {
+     "see": "If you do not know where to go in the step:",
+     "means": "You have not written down your goal yet.",
+     "next": "Write the claim with k + 1 in place of k, then work toward it."
+    },
+    {
+     "see": "If you feel that you suppose what you want to show:",
+     "means": "You suppose it for one k only.",
+     "next": "Read the step as “if ..., then ...” and prove just that."
+    },
+    {
+     "see": "If your right side looks different:",
+     "means": "It may still be equal.",
+     "next": "Put k = 3 into both forms."
+    },
+    {
+     "see": "If you left out n = 1 because it is so easy:",
+     "means": "It is easy, but the whole chain hangs on it.",
+     "next": "Write it down, since one line is enough."
+    }
+   ],
+   "values": {
+    "1 + 2 + 4 + ... (n numbers, each twice the one before) = 2 to the power n, minus 1": "1 + 2 + 4 + ... (n numbers, each twice the one before) = (2 to the power n), then minus 1",
+    "(2 to the power k) - 1 + (2 to the power k) = 2 × (2 to the power k) - 1 = 2 to the power (k + 1), then minus 1": "(2 to the power k) - 1 + (2 to the power k)\n= 2 × (2 to the power k) - 1\n= 2 to the power (k + 1), then minus 1"
+   }
+  },
+  "hunt-for-the-hole": {
+   "title": "Hunt for the hole",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A false claim:\n“{c}”\nIts “proof”:\n{p}",
+   "say": "1. The claim is false, so there is a hole. Do not just say “That is not true.”\n2. Is there a base case, and is it right?\n3. Check the step from 1 to 2, from 2 to 3 and from 3 to 4.\n4. A hint: {h}\n5. Write in one sentence where the chain breaks. Compare:\n{x}\n6. What change in the claim would make the proof sound? Try it.",
+   "watch": [
+    {
+     "see": "If you say “The step is wrong” but not for which k:",
+     "means": "The hole often sits at one single number.",
+     "next": "Go through k = 1, then k = 2."
+    },
+    {
+     "see": "If you think that supposing the claim for k is the mistake:",
+     "means": "Every proof by induction is allowed to do that.",
+     "next": "Look at what is done with it."
+    },
+    {
+     "see": "If the proof seems sound to you:",
+     "means": "That is why such proofs are tempting.",
+     "next": "Act it out with things, such as two coins and then three."
+    },
+    {
+     "see": "If you found a horse of another color:",
+     "means": "That shows the claim is false, but not where the proof breaks.",
+     "next": "Look for the step that fails."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.i1": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i1.why": "Put in the first number, n = 1. Left 1, right 1.",
+  "g1.i2": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i2.why": "It begins with n = 0, and 2 to the power 0 is 1.",
+  "g1.i3": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i3.why": "There is no such figure with fewer than three corners. So one starts there.",
+  "g1.i4": "What must the step show? Tap one. Then tap the check mark.",
+  "g1.i4.why": "The step is an “if ..., then ...” from one number to the next. The claim for all n is only the result.",
+  "g1.i5": "What must the step show? Tap one. Then tap the check mark.",
+  "g1.i5.why": "One more person comes in and shakes k hands.",
+  "g1.i6": "What is supposed in the step? Tap one. Then tap the check mark.",
+  "g1.i6.why": "One supposes it for one k and shows it for k + 1. Supposing it for all would be going in a circle.",
+  "g1.i7": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i7.why": "From 1 + 2 + 3 to 1 + 2 + 3 + 4 the 4 is new: k = 3, k + 1 = 4.",
+  "g1.i8": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i8.why": "After 2k - 1 comes the next odd number. For k = 3: after 5 comes 7 = 2 × 3 + 1.",
+  "g1.i9": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i9.why": "The next even number after 2k. For k = 3: after 6 comes 8.",
+  "g1.i10": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i10.why": "For k = 3 the last is 4, that is 2 to the power 2. Next comes 8, 2 to the power 3.",
+  "g1.i11": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i11.why": "For k = 3 the next piece is 4 × 4 = 16.",
+  "g1.i12": "How many handshakes come in addition? Tap one. Then tap the check mark.",
+  "g1.i12.why": "The new one shakes hands with each of the k others, and not with themselves.",
+  "g1.i13": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Put k + 1 in place of n: n becomes k + 1, and n + 1 becomes k + 2. For k = 3: 6 + 4 = 10 = 4 × 5 ÷ 2.",
+  "g1.i14": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Here n becomes k + 1, and n + 1 becomes k + 2. For k = 3: 12 + 8 = 20 = 4 × 5.",
+  "g1.i15": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i15.why": "For k = 3: 7 + 8 = 15 = 16 - 1.",
+  "g1.i16": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i16.why": "From 1 to 2 the groups are “horse A” and “horse B.” They share none, so nothing links their colors.",
+  "g1.i17": "From which number on would the step work? Tap one. Then tap the check mark.",
+  "g1.i17.why": "With 3 horses the groups AB and BC share B. But the step from 1 to 2 fails, and so the chain is never begun.",
+  "g1.i18": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i18.why": "The step is sound. But for n = 1 the claim says 2 = 1. The chain hangs on nothing.",
+  "g1.i19": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i19.why": "The step is sound: an even number is added. But the first value is 2, and that is even.",
+  "g1.i20": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i20.why": "“And so on” is a hope. For n = 40 one gets 1,681 = 41 × 41.",
+  "g1.i21": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i21.why": "99 is smaller than 100, but 100 is not. One failed step breaks the chain.",
+  "g1.i22": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i22.why": "You may suppose it for one k only, and then you have to work out k + 1.",
+  "g1.i23": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i23.why": "A row of dominoes in which each pushes the next stands still until one falls.",
+  "g1.i24": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i24.why": "From 1 one gets to 3, to 5, to 7. The even numbers are left out.",
+  "g1.i25": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The chain starts at 5 and goes up. Nothing is said about 1 to 4.",
+  "g1.i26": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i26.why": "A thousand cases are checked. About 1,001 nothing is known.",
+  "g1.i27": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i27.why": "From 1 you reach all odd numbers, and from 2 all even ones.",
+  "g1.i28": "In the row of dominoes, what stands for the step? Tap one. Then tap the check mark.",
+  "g1.i28.why": "The push at the start stands for the base case. The step links each one to the next.",
+  "g1.i29": "In the row of dominoes, what went wrong? Tap one. Then tap the check mark.",
+  "g1.i29.why": "All after the gap stay standing. The step must hold for every k.",
+  "g1.i30": "In the row of dominoes, what went wrong? Tap one. Then tap the check mark.",
+  "g1.i30.why": "“If one falls, the next falls” is true here. But none has fallen.",
+  "g2.r1": "First number, and a step that holds for every k. (A direct proof would be shorter.)",
+  "g2.r2": "Both parts stand there, and the sum is right.",
+  "g2.r3": "The base case stands last. The order does not matter.",
+  "g2.r4": "The step uses the claim for k and gets the one for k + 1.",
+  "g2.r5": "For k = 3: 3 + 3 = 6 = 4 × 3 ÷ 2. Both parts are there.",
+  "g2.r6": "10 × 99 + 9 = 999. If 9 divides the first, it divides the new one too.",
+  "g2.r7": "The step holds for every k: one cut more, one piece more.",
+  "g2.r8": "The start is 5, and from there each step works.",
+  "g2.r9": "The step is sound, but for n = 1 the claim is false.",
+  "g2.r10": "For n = 1 one gets 2. No number was checked.",
+  "g2.r11": "For n = 1 it says 2 = 7. The step alone holds up nothing.",
+  "g2.r12": "The step is true. But 1 is not larger than 1,000.",
+  "g2.r13": "10 is not divisible by 7, so the chain has no beginning.",
+  "g2.r14": "For n = 1 it says 1 = 2. This was not looked at.",
+  "g2.r15": "For n = 1 the claim says that 3 divides 4.",
+  "g2.r16": "The step only adds 1 on both sides. For n = 1 it says 1 = 3.",
+  "g2.r17": "From 1 to 2 the two groups share no horse.",
+  "g2.r18": "With two cups no third one is left to compare both with.",
+  "g2.r19": "The step fails at k = 999.",
+  "g2.r20": "Both grow, but not equally fast. For n = 6: 36 and 30.",
+  "g2.r21": "7 + 2 = 9 is not prime. So the step does not hold.",
+  "g2.r22": "From even to the next is odd. “The same rule” is no reason.",
+  "g2.r23": "A third line can meet three regions. Then 7 come out and not 6.",
+  "g2.r24": "7 is prime, and 7 + 2 = 9 is not. “Odd” is not enough for “prime.”",
+  "g2.r25": "The claim is true. But four numbers were tried, and no step was shown.",
+  "g2.r26": "Six numbers fit. What about the seventh?",
+  "g2.r27": "Nobody has shown how to get from one number to the next.",
+  "g2.r28": "Five numbers were tried. For six points there are at most 31.",
+  "g2.r29": "It is true, but the reason is missing: 6 × 6 ends in 6 again.",
+  "g2.r30": "Four numbers were tried. No line speaks of any k.",
+  "g2.r31": "However far it goes, it does not reach all.",
+  "g2.r32": "A fine sign, but no line shows why it must go on.",
+  "g2": "n stands for whole numbers from 1 on, unless something else is said. What about this proof? Tap one. Then tap the check mark.",
+  "g2.f": "complete: base case and step hold",
+  "g2.b": "the base case is missing or false",
+  "g2.s": "the step has a hole",
+  "g2.e": "there is no step, only tried numbers"
+ }
+}

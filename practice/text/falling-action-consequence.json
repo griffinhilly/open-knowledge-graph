@@ -1,0 +1,186 @@
+{
+ "title": "Falling action",
+ "intro": "You are learning about falling action: the part of a story after the climax, where you see what follows from it.",
+ "errors": {
+  "peak-as-c": {
+   "means": "You chose “consequence” where it does not fit. It comes after the climax, so it may seem to follow from it.",
+   "next": "Ask: does it follow from what was decided, does it start something new, or is all at rest?"
+  },
+  "peak-as-n": {
+   "means": "You chose “new conflict” where it does not fit. Something still goes wrong here.",
+   "next": "Ask: is it a trouble that the climax has caused, and that is on its way out?"
+  },
+  "peak-as-r": {
+   "means": "You chose “final state” where it does not fit. It may sound calm.",
+   "next": "Look for words such as “each evening,” “now” or “ever since.” Or is something still moving?"
+  },
+  "thread-newplot": {
+   "means": "You may have wanted a new adventure. After a peak, it is natural to long for the next one.",
+   "next": "Look back at the story. Which question of its own is still open?"
+  },
+  "thread-done": {
+   "means": "You picked something that is already settled or was never a question. Nobody is waiting for it.",
+   "next": "Ask who has to live with the decision, and look there."
+  }
+ },
+ "tasks": {
+  "after-the-peak": {
+   "title": "After the peak",
+   "about": "This checks that you can tell a consequence, a new trouble and a final state apart."
+  },
+  "what-do-we-still-need": {
+   "title": "What do we still need?",
+   "about": "This checks that you can find what a reader still needs to see after the climax."
+  },
+  "the-wrong-map": {
+   "title": "The wrong map",
+   "materials": "paper and pencil",
+   "setup": "A story in eight steps:\n{s}\nSomebody has drawn this map:\n{m}",
+   "say": "Write the main question of the story: “Will …?”\nAt which step is it answered? That is the climax.\nWhich steps show what comes of it? Which step shows how things stay?\nWrite your own map. Say in one sentence what is wrong with the other one.\nThen compare: {k}.",
+   "watch": [
+    {
+     "see": "If you took the loudest step for the climax:",
+     "means": "Loud things often only lead up to it.",
+     "next": "Ask after which step the answer can no longer be the other one."
+    },
+    {
+     "see": "If you have another climax than the comparison, with a good question:",
+     "means": "Some stories allow two readings.",
+     "next": "Write down your question, and check that it fits all eight steps."
+    },
+    {
+     "see": "If you left out a step:",
+     "means": "Each step belongs somewhere.",
+     "next": "Ask what would be missing without it."
+    }
+   ],
+   "values": {
+    "1 Vera hides that she cannot swim. 2 She is put in the boat race. 3 The boat tips over. 4 “I cannot swim!” she shouts, for the first time in her life. 5 Her team pulls her out. 6 They are last. 7 The trainer asks since when. 8 On Tuesdays she now stands in the shallow end, among the six-year-olds, and learns.": "1. Vera hides that she cannot swim.\n2. She is put in the boat race.\n3. The boat tips over.\n4. “I cannot swim!” she shouts, for the first time in her life.\n5. Her team pulls her out.\n6. They are last.\n7. The trainer asks since when.\n8. On Tuesdays she now stands in the shallow end, among the six-year-olds, and learns.",
+    "1 The clockmaker has sworn never to repair a clock for the mayor. 2 The mayor offers gold. 3 He offers more. 4 The mayor’s little daughter brings the clock herself, in both arms. 5 He takes it. 6 He works all night. 7 The mayor comes to pay, and he takes nothing. 8 The two still do not greet each other, but the clock is right.": "1. The clockmaker has sworn never to repair a clock for the mayor.\n2. The mayor offers gold.\n3. He offers more.\n4. The mayor’s little daughter brings the clock herself, in both arms.\n5. He takes it.\n6. He works all night.\n7. The mayor comes to pay, and he takes nothing.\n8. The two still do not greet each other, but the clock is right.",
+    "1 Two villages quarrel about a pear tree on the border. 2 They build a fence around it. 3 A storm splits the tree. 4 One half falls to each side. 5 Nobody speaks. 6 An old woman begins to laugh, and then they all do. 7 They saw the wood together. 8 On the spot stands a bench now, half on this side and half on that.": "1. Two villages quarrel about a pear tree on the border.\n2. They build a fence around it.\n3. A storm splits the tree.\n4. One half falls to each side.\n5. Nobody speaks.\n6. An old woman begins to laugh, and then they all do.\n7. They saw the wood together.\n8. On the spot stands a bench now, half on this side and half on that."
+   }
+  },
+  "what-does-the-yes-cost": {
+   "title": "What does it cost?",
+   "materials": "paper and pencil",
+   "setup": "The climax:\n{c}",
+   "say": "Who or what has to live with this? For a start: {w}.\nWrite three short scenes after the climax, two or three sentences each.\nOne shows a price, one shows a gift, and one ties a thread from before.\nBegin nothing new: no fresh enemy and no second secret.\nAdd a last line in which all has come to rest.\nMark the scene that moved you most.",
+   "watch": [
+    {
+     "see": "If a new danger turns up:",
+     "means": "Then you are on the way up again.",
+     "next": "Keep it for another story."
+    },
+    {
+     "see": "If everybody is happy at once:",
+     "means": "Then the decision cost nothing.",
+     "next": "Let one person need more time."
+    },
+    {
+     "see": "If one tiny thing, a boot or a cup, tells it all:",
+     "means": "That is strong.",
+     "next": "Cut the sentence that explains it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "peak": "The climax is over. What does this sentence do? Tap one. Then tap the check mark.",
+  "peak.w1": "The question comes out of the confession.",
+  "peak.w2": "The mud is what the broken dam has left.",
+  "peak.w3": "An ordinary worry shows what the great step means.",
+  "peak.w4": "It shows how the others take what happened.",
+  "peak.w5": "The haunting ebbs away because of the name.",
+  "peak.w6": "The sale leaves a clock and an old hurt behind.",
+  "peak.w7": "The body notices only now what he has done.",
+  "peak.w8": "Fear leaves slowly, finger by finger.",
+  "peak.w9": "The discovery brings the rest to light.",
+  "peak.w10": "The no has hurt somebody, and we see it.",
+  "peak.w11": "They have water, and the order shows what they have learned.",
+  "peak.w12": "A new enemy asks a new question.",
+  "peak.w13": "The bet starts a contest that nobody had thought of.",
+  "peak.w14": "The will makes them opponents again.",
+  "peak.w15": "Whose voice? That is a new riddle.",
+  "peak.w16": "The old fight is won and the next begins.",
+  "peak.w17": "Someone new takes up the attack.",
+  "peak.w18": "A second search opens.",
+  "peak.w19": "The next opponent moves in.",
+  "peak.w20": "Her claim throws open a whole new story.",
+  "peak.w21": "The next burden is not part of the first. If a friend is in danger, that is no secret to keep: tell a grown-up now.",
+  "peak.w22": "It was no island. All starts over.",
+  "peak.w23": "“Now” and “always” say how it stays.",
+  "peak.w24": "The people have found a new order.",
+  "peak.w25": "This is his life from now on.",
+  "peak.w26": "So it remains between them, halved and shared.",
+  "peak.w27": "The haunting is over for good.",
+  "peak.w28": "She has kept the dancing, in her own way.",
+  "peak.w29": "They have settled how to live with it.",
+  "peak.w30": "He has found a place that fits.",
+  "peak.w31": "“Ever since” marks the lasting state.",
+  "peak.w32": "It hangs, it rings, and that is that.",
+  "peak.w33": "A hard end is a final state too.",
+  "peak.c": "It shows a consequence of the climax.",
+  "peak.n": "It opens a new conflict.",
+  "peak.r": "It shows the final state, in which all has come to rest.",
+  "thread.i1": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i1.why": "The brother has paid for the lie. We wait for his face.",
+  "thread.i2": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i2.why": "Her deed has a price, and the village has to pay it.",
+  "thread.i3": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i3.why": "The friendship was at stake as well.",
+  "thread.i4": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i4.why": "She was robbed of her due. Will she get it now?",
+  "thread.i5": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i5.why": "Pardon is a gift, and gifts change people. Or they do not.",
+  "thread.i6": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i6.why": "The shout has opened something. We want to know if it closes again.",
+  "thread.i7": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i7.why": "Both have to live with this seat.",
+  "thread.i8": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i8.why": "They acted together. Do they also pay together?",
+  "thread.i9": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i9.why": "The case is closed. Between the two of them nothing is.",
+  "thread.i10": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i10.why": "A farewell needs its scene, or an empty place where it should have been.",
+  "thread.i11": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i11.why": "Her life hung on the voice. What does she reach for now?",
+  "thread.i12": "Which story shows that this is wrong? Tap one. Then tap the check mark.",
+  "thread.i12.why": "What victory is worth shows only at home.",
+  "thread.i13": "Which scene speaks against it? Tap one. Then tap the check mark.",
+  "thread.i13.why": "The outcome is decided, and still it is the hardest page.",
+  "thread.i14": "Which ending shows that one line can do? Tap one. Then tap the check mark.",
+  "thread.i14.why": "The second cup tells the whole consequence.",
+  "thread.i15": "What does this scene do? Tap one. Then tap the check mark.",
+  "thread.i15.why": "The giant had kept them off. Nobody had known.",
+  "thread.i16": "What are these scenes for? Tap one. Then tap the check mark.",
+  "thread.i16.why": "He has decided in the night. By day he must act on it.",
+  "thread.i17": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i17.why": "A hurt has been done. Now it is about repair.",
+  "thread.i18": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i18.why": "They have won, and the light has gone all the same.",
+  "thread.i19": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i19.why": "The box is what is left to him.",
+  "thread.i20": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i20.why": "Progress for all is a loss for one.",
+  "thread.i21": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i21.why": "The good deed has left a crack.",
+  "thread.i22": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i22.why": "Her choice meets other people’s opinions there.",
+  "thread.i23": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i23.why": "One has to see what “open” means to those who only knew it shut.",
+  "thread.i24": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i24.why": "A plate of soup has reached somebody with power.",
+  "thread.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "thread.i25.why": "Falling action comes after. Fear before the jump builds the tension up.",
+  "thread.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "thread.i26.why": "A resolution brings the story to rest. It opens nothing.",
+  "thread.i27": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i27.why": "He was right by accident. That will not let him sleep.",
+  "thread.i28": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i28.why": "A small gesture shows who stands with him.",
+  "thread.i29": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i29.why": "The great decision becomes real in small, daily things.",
+  "thread.i30": "Which caller belongs in the falling action? Tap one. Then tap the check mark.",
+  "thread.i30.why": "Her courage is catching. That is a consequence."
+ }
+}

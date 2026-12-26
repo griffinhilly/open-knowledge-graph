@@ -19,63 +19,91 @@ status: draft
 # Resolution: How the Story Ends
 
 ## Core Idea
-The resolution is where the main conflict is settled and the story concludes. It shows the final state of affairs after all the action and consequences have played out. A strong resolution provides closure while revealing what the story's events meant or what the protagonist learned.
+The resolution is the part of a story in which the main question is settled and all comes to rest. Settled does not mean happy. The answer can be yes, no or something nobody expected. Some writers leave the main question open on purpose. Small questions may stay open in any story.
 
 ## How It's Best Learned
-Examine how different stories end. Does the main character achieve their goal? Is the conflict clearly resolved or ambiguous? What is the final image or mood? How do you feel when the story ends, and why?
+1. Write the main question of a story: “Will …?”
+2. Read the ending and look for the answer. It may be a deed or a thing, not a sentence.
+3. Write yes, no, something else or open.
+4. Show the words that prove it.
+5. Look back. What earlier in the story prepared this ending?
+6. List a small question that stays open. Does it bother you?
+7. Write another ending with another answer, and compare the two.
+
+You can do this alone or with a partner.
+
+If you are stuck, ask what is different on the last page from the first.
 
 ## Common Misconceptions
-- Thinking resolution must be happy or satisfying in a conventional sense; some powerful stories end ambiguously or sadly.
-- Confusing resolution with epilogue; resolution is the actual ending of the main conflict.
-- Assuming shorter stories don't need resolution; even flash fiction should resolve its central conflict.
+- “The resolution has to be happy.” A theater can be torn down, and the story is settled.
+- “Sad means unresolved.” In fact, no is an answer too.
+- “Everything has to be explained.” The main question counts, and small ones may stay open.
+- Some think that “an open ending means the writer had no idea.” A good one leaves two answers, with a sign for each.
+- “An epilogue is the same thing.” An epilogue looks at a later time, after all has come to rest.
 
 ## Questions
 
 ```yaml
-- question: A story ends with the protagonist failing to achieve their goal, but they have learned something important about themselves and made peace with the failure. Is this a resolution?
+- question: "Will Leo win the race? “He comes in ninth, with another boy’s shoe in his hand, and gives it back.” How is the question settled?"
   type: multiple-choice
   options:
-  - No, because the protagonist failed to achieve their goal
-  - No, because a resolution must have a happy ending
-  - Yes, because the central conflict is resolved—not through success but through acceptance and growth
-  - No, because the story should not end until the goal is achieved
+  - "It is settled: he has not won"
+  - "It is open: we do not know his place"
+  - "It is settled: he has won after all"
+  - "It is open: the ending is too sad"
+  answer: 0
+  explanation: "Ninth is a clear answer. That he fails does not leave the question open."
+
+- question: "“She was no longer afraid. The train doors closed behind her. Where it went, she did not know.” The main question was whether she would dare to leave. What is true?"
+  type: multiple-choice
+  options:
+  - "It is not settled, since the place is unknown"
+  - "It is not settled, for no one is waiting for her"
+  - "It is settled, though a smaller question stays open"
+  - "It is settled only if there is a second book"
   answer: 2
-  explanation: A resolution settles the central conflict and shows the final state of affairs. The conflict does not have to be resolved through the protagonist winning; it can be resolved through acceptance, sacrifice, failure with growth, or other endings. Resolution means the conflict is settled, not necessarily that it ends happily.
+  explanation: "She has left, and that was the question. Where the train goes is a smaller one."
 
-- question: 'A story ends with: ''She stood at the station platform, ticket in hand, finally ready to leave. She didn''t know what waited for her, but she was no longer afraid.'' This leaves many questions unanswered about her destination and future. Is this an effective resolution?'
-  type: multiple-choice
-  options:
-  - No, because too many questions remain unanswered
-  - Yes, because the central conflict (her fear of leaving) is resolved, even though practical details are left ambiguous
-  - No, because resolutions must explain everything clearly
-  - Yes, but only if there will be a sequel
-  answer: 1
-  explanation: A resolution resolves the central conflict and emotional core, not necessarily every practical detail. In this case, the character's internal conflict (fear) is resolved even though her literal future is uncertain. This is effective resolution because what matters emotionally is clear.
+- question: "A story can be fully resolved and still end sadly."
+  type: true-false
+  answer: true
+  explanation: "They do not save the theater, and each takes a seat home. The question has its answer."
 
-- question: 'True or False: A resolution must wrap up every subplot and answer every question raised in the story.'
+- question: "A good resolution has to answer each question that came up in the story."
   type: true-false
   answer: false
-  explanation: While strong resolutions usually address the main conflict clearly, they don't need to answer every minor question or tie up every subplot. Some ambiguity or unanswered questions can be intentional and powerful, keeping readers thinking after the story ends.
+  explanation: "It has to do justice to the main question. Small open ends can go on working in the reader’s mind."
 
-- question: 'True or False: The resolution is the same as the ending.'
-  type: true-false
-  answer: false
-  explanation: The ending is the final event. The resolution is how the main conflict settles. Sometimes they're the same, but often the ending shows what happens after the resolution—the aftermath or new state of things.
-
-- question: 'Compare two story endings: Ending A) The hero defeats the villain in battle. The villain dies. The kingdom is saved. Everyone celebrates. Ending B) The hero defeats the villain, but the hero is mortally wounded. The villain dies. The hero dies too, making peace with their sacrifice. People mourn and rebuild. Which ending provides better resolution and why?'
+- question: "For a whole book a girl trains for a great climb. On the last page a helicopter sets her down on the top. Is that a good resolution? Give a reason."
   type: short-answer
-  answer: Both provide resolution, but differently. Ending A resolves through clear victory and happiness. Ending B resolves through sacrifice and acceptance of loss. Ending B might actually provide deeper resolution because it grapples with cost and consequence. The choice depends on what the story cares about—victory vs. sacrifice, joy vs. meaning. Ending B's resolution is more complex because it shows what the victory cost and what it meant. Resolution isn't about happy vs. sad; it's about settling the central conflict with emotional and thematic clarity.
-  explanation: This tests understanding that resolution is about settling central conflict and what it reveals about the story's meaning, not about whether the ending is conventionally happy. Students should recognize that powerful resolutions can be tragic, ambiguous, or bittersweet.
+  answer: "Many would say no. The question was whether she could climb it, and the helicopter takes that answer away. It could work if the book had been about who helps whom."
+  explanation: "A good answer names the main question and asks whether the ending settles it. Taste alone is not enough."
 ```
 
 ## Explainer
 
-The resolution is where the main story settles and concludes. It shows what happens after the climax and highest tension have passed—how characters deal with the consequences, what the outcome is, and what the story ultimately meant. A strong resolution provides closure while also revealing significance: it shows us not just what happened, but what it meant.
+A book stops with the words “He asks. She looks at the rain for a long time.” One reader loves it. Another throws the book on the sofa. Both ask the same thing: well, will she?
 
-Resolution does not mean happy ending. Some stories resolve through tragedy, ambiguity, sacrifice, or loss. What makes a resolution effective is not whether it's uplifting, but whether it provides emotional and thematic clarity about the central conflict. A tragic ending where a character makes a meaningful sacrifice can be a more powerful resolution than a conventionally happy ending that doesn't address deeper questions the story raised.
+A main question holds a story together. The resolution is the part that settles it and brings the story to rest.
 
-The relationship between climax and resolution is important. The climax is the turning point—the moment of highest tension and decision. The resolution shows what that turning point led to. In some stories, climax and resolution happen close together; in others, there is significant falling action between them. After the protagonist makes a crucial choice (climax), the resolution shows them dealing with the consequences and adjusting to the new reality that choice created.
+There are several ways to answer. The answer can be yes, with a price. It can be no, and you see how things stand. It can also be something else than you expected.
 
-A strong resolution often reveals the story's meaning or theme. What did the protagonist learn? How did they change? What does their situation now teach us about the human experience? Even if the story doesn't directly answer these questions, the resolution should provide enough clarity for readers to understand the significance of what happened.
+Here is one example from start to end. The main question is this: will the two enemies share the well? The last sentence says, “In the evening two buckets hang on one rope.”
 
-Finally, understand that resolution is not epilogue. An epilogue might come after the resolution, giving us a glimpse of life long after the story's main conflict settled. But the resolution itself is where the central conflict ends and we see the aftermath. The resolution is essential; the epilogue is optional decoration.
+Step 1: look for the answer. Nobody says anything.
+
+Step 2: ask what the picture shows. There are two buckets and one rope.
+
+Step 3: ask what that means. Both draw water at the same place.
+
+Step 4: give the answer. So the answer is yes.
+
+Step 5: see what stays open. Are they friends now? That was not the question.
+
+Some endings are open on purpose. A good one has signs for two answers.
+
+A fair ending grows out of the story. Say the thief has had a cold from the first page. At last the curtain sneezes.
+
+Some books add an epilogue, an extra look at a later time. Lewis Carroll lets Alice’s sister picture how Alice will one day tell children “many a strange tale.”
+
+When you do not like an ending, first ask which question you wanted answered.

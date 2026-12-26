@@ -16,61 +16,87 @@ status: validated
 # Rectangle Properties
 
 ## Core Idea
-A rectangle is a parallelogram with four right angles. It inherits all parallelogram properties and adds: diagonals are congruent. Conversely, if a parallelogram has congruent diagonals, it is a rectangle. A rectangle is the intersection of the parallelogram and right-angle conditions.
+A rectangle is a four-sided shape with four right angles, and it is always a parallelogram. Its diagonals are equally long and cut each other in half. A parallelogram with one right angle, or with equal diagonals, is a rectangle. A square is a rectangle with four equal sides.
 
 ## How It's Best Learned
-Start from the parallelogram properties and add the right-angle condition. Prove that diagonals are congruent using congruent triangles (SAS with right angles). Practice identifying rectangles from given properties. Use coordinate geometry to verify: show a quadrilateral is a parallelogram (midpoints of diagonals coincide) and has a right angle (perpendicular sides via slopes).
+1. Draw a rectangle of 6 cm by 8 cm and measure both diagonals. Each is 10 cm.
+2. Check it with a² + b² = c²: 6² + 8² = 100 = 10².
+3. Draw two equal lines that halve each other and join the ends. You get a rectangle, at any crossing angle.
+4. Draw two equal lines that do not halve each other. The ends can make a trapezoid.
+5. So test a real frame in two steps. First check that opposite sides are equal. Then check that the diagonals are equal.
+
+If you are stuck, ask first whether the shape is a parallelogram. Only then use the diagonals or one corner.
 
 ## Common Misconceptions
-- Thinking a square is not a rectangle (it is; a square is a special rectangle with all sides equal).
-- Assuming the diagonals of a rectangle are perpendicular (they are not, unless it is also a square).
-- Forgetting to prove the parallelogram condition first before using the diagonal criterion.
+- “A square is not a rectangle.” It has four right angles, so it is one.
+- “The diagonals of a rectangle make right angles.” Only in a square.
+- “Equal diagonals, so it is a rectangle.” Some trapezoids have them too. The diagonals must also halve each other.
+- “One right angle is enough.” It is enough only for a parallelogram.
 
 ## Questions
 
 ```yaml
-- question: "A parallelogram is known to have both pairs of opposite sides equal and diagonals that bisect each other. You then learn its diagonals are congruent. What can you conclude?"
+- question: "A parallelogram has equal diagonals. What is it for sure?"
   type: multiple-choice
   options:
-    - "It must be a square"
-    - "It must be a rectangle"
-    - "It must be a rhombus"
-    - "Nothing additional — congruent diagonals don't help classify a parallelogram"
+    - "a square"
+    - "a rectangle"
+    - "a rhombus"
+    - "nothing special"
   answer: 1
-  explanation: "Congruent diagonals are the defining additional property that distinguishes a rectangle from a general parallelogram. The theorem works both ways: if a parallelogram has congruent diagonals, it is a rectangle. A square is a special case (also a rectangle with equal sides), but the correct classification given only this information is rectangle — not square."
+  explanation: "Equal diagonals make a parallelogram a rectangle. It could be a square, but nothing says that its sides are equal."
 
-- question: "In rectangle ABCD, you draw both diagonals. Which of the following is true?"
+- question: "What is true of the diagonals in every rectangle?"
   type: multiple-choice
   options:
-    - "The diagonals are perpendicular bisectors of each other"
-    - "The diagonals are congruent and bisect each other but are not necessarily perpendicular"
-    - "The diagonals are congruent and perpendicular but do not bisect each other"
-    - "The diagonals bisect each other at right angles only if the rectangle is a square"
-  answer: 1
-  explanation: "Rectangle diagonals are congruent (the property unique to rectangles among parallelograms) and bisect each other (inherited from the parallelogram). They are NOT necessarily perpendicular — perpendicular diagonals belong to rhombuses. Only when a rectangle is also a square (all sides equal) are the diagonals perpendicular. Confusing congruent diagonals with perpendicular diagonals is one of the most common errors on rectangle problems."
+    - "They meet at right angles."
+    - "They halve the corner angles."
+    - "They are equal and halve each other."
+    - "They are as long as the longer side."
+  answer: 2
+  explanation: "Right angles between the diagonals and halved corners belong to squares. A diagonal is longer than each side."
 
 - question: "Every square is a rectangle."
   type: true-false
   answer: true
-  explanation: "A rectangle is defined as a parallelogram with four right angles. A square satisfies this — it has four right angles and all four sides equal. The square is a special case of rectangle (a rectangle with equal sides), just as a rectangle is a special case of parallelogram. The hierarchy runs: square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral. Saying 'a square is not a rectangle' confuses the special case with a separate category."
+  explanation: "A rectangle needs four right angles, and a square has them. Its equal sides are an extra."
 
-- question: "The diagonals of a rectangle are perpendicular to each other."
+- question: "The diagonals of every rectangle are perpendicular: they meet at right angles."
   type: true-false
   answer: false
-  explanation: "This is a very common misconception. Rectangle diagonals are congruent and bisect each other, but they are NOT generally perpendicular. Perpendicular diagonals are a property of rhombuses (including squares). Only when a rectangle is also a square do the diagonals happen to be perpendicular. A non-square rectangle's diagonals cross at an oblique angle — you can verify this by drawing any non-square rectangle and measuring the crossing angle."
+  explanation: "This happens only in a square. Draw a rectangle of 3 cm by 10 cm and look at the crossing."
 
-- question: "Why is it sufficient to prove that just one angle of a parallelogram is 90° to conclude that all four angles are 90°?"
+- question: "A parallelogram has one angle of 90°. Why are all four angles 90°?"
   type: short-answer
-  answer: "In a parallelogram, opposite angles are equal and consecutive angles are supplementary (sum to 180°). If one angle is 90°, its opposite angle must also be 90°, and each consecutive angle must be 180° − 90° = 90°. So proving one right angle forces all four to be right angles."
-  explanation: "This is why the definition of a rectangle only requires 'a parallelogram with right angles' — you don't need to verify all four corners. The parallelogram constraints propagate the right-angle condition around the entire figure. It also underlies the coordinate-geometry test: prove the shape is a parallelogram, then show one pair of adjacent sides is perpendicular (slopes are negative reciprocals), and you're done."
+  answer: "The opposite angle is equal, so it is 90°. The two neighbors add up to 180° with it, so they are 180 − 90 = 90 degrees."
+  explanation: "One corner is enough, but only when you know that the shape is a parallelogram."
 ```
 
 ## Explainer
 
-Because you have already studied parallelograms, you can think of a rectangle as a parallelogram with one extra constraint: all four angles are right angles. Since opposite angles in a parallelogram are equal and consecutive angles are supplementary, forcing one angle to be 90° forces all four to be 90°. You don't need to verify all four corners — just one. This inheritance structure is important: a rectangle automatically has all parallelogram properties (opposite sides parallel and equal, diagonals bisect each other, opposite angles equal), plus the right-angle condition.
+How can a carpenter test a frame without a protractor? First check the sides, then measure the two diagonals, the lines from corner to opposite corner.
 
-The most important property unique to rectangles — beyond right angles themselves — is that the **diagonals are congruent**. This can be proved cleanly using congruent triangles: in rectangle ABCD, triangles ABD and BCD share side BD, have equal sides AB = CD (opposite sides of the parallelogram), and both contain the right angle at the vertices. By SAS congruence, the triangles are congruent, so AC = BD. The converse is equally important: if a parallelogram has congruent diagonals, it must be a rectangle. This gives you a useful two-way test — you can prove something is a rectangle by proving it is a parallelogram and then showing its diagonals are equal in length.
+A rectangle is a four-sided shape with four right angles. It is a parallelogram, so its opposite sides are equal and its diagonals cut each other in half. It has one more property: the diagonals are equally long.
 
-A common source of confusion is the relationship between rectangles and squares. A **square** is a rectangle with all four sides equal. This means every square is a rectangle, but not every rectangle is a square. The rectangle is the more general class; the square is a special case. Similarly, a square is also a rhombus (all sides equal), so a square sits at the intersection of rectangles and rhombuses. Keeping this hierarchy in mind — square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral — helps you know exactly which properties apply.
+Here is why, line by line. Call the rectangle ABCD.
 
-In coordinate geometry, rectangles are particularly easy to work with. To verify that four points form a rectangle, check two things: the midpoints of the two diagonals coincide (which confirms it is a parallelogram), and two adjacent sides are perpendicular (slopes are negative reciprocals). The diagonal lengths are then automatically equal by the Pythagorean theorem. This coordinate approach is the standard proof strategy when working with vertices given as ordered pairs, and it builds directly on the parallelogram tools you already have.
+AB = DC, because they are opposite sides.
+BC = CB, because it is the same side.
+The angles at B and C are both 90°, and each lies between these sides.
+So the triangles ABC and DCB are congruent by SAS.
+AC and DB are matching sides, so they are equal.
+
+Now turn it around. Suppose a parallelogram has equal diagonals. Then AB = DC, BC = CB and AC = DB. So ABC and DCB are congruent by SSS. The angles at B and C are equal. As neighbors they add up to 180°, so each is 90°. It is a rectangle.
+
+These are two sentences with two proofs. One is the other turned around, called its converse.
+
+Here is an example. A frame has sides of 60, 80, 60 and 80 cm. Opposite sides are equal, so it is a parallelogram. A true rectangle would have this diagonal:
+
+60² + 80² = 3600 + 6400 = 10,000
+10,000 = 100², so the diagonal is 100 cm.
+
+But one diagonal measures 98 cm and the other 102 cm. They differ, so the frame is pushed out of shape.
+
+Be careful: equal diagonals alone are not enough. Draw a trapezoid with equal slanted sides. Its diagonals match, but its corners are not right angles.
+
+And a square? It has four right angles, so it belongs to the rectangles.

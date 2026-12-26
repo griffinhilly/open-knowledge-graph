@@ -1,0 +1,843 @@
+{
+ "topic": "surface-area-of-prisms",
+ "learner": "self",
+ "understand": {
+  "faces": "the surface of a prism: two equal bases and one face for each side of the base",
+  "net": "the side faces of an upright prism, laid flat, make one rectangle: perimeter of the base long, height of the prism high",
+  "sum": "SA = 2B + P × h",
+  "heights": "the height of the prism goes from base to base; the height of a triangle in the base is another length",
+  "real": "count only the faces that are there or that are asked for"
+ },
+ "can": {
+  "box": {
+   "claim": "produce",
+   "does": "finds the surface of a box"
+  },
+  "mix": {
+   "claim": "recognize",
+   "does": "tells surface and volume apart"
+  },
+  "faces": {
+   "claim": "recognize",
+   "does": "tells what each length of a prism is for"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "prisms on any base, missing faces, wrapping, slips"
+  },
+  "net": {
+   "claim": "produce",
+   "does": "draws the net of a triangular prism and builds it"
+  }
+ },
+ "errors": {
+  "uses-the-wrong-unit": {
+   "looks": "writes a unit that does not fit",
+   "suggests": "lengths, areas and volumes have different units",
+   "next": "how many lengths were multiplied?"
+  },
+  "takes-a-part-for-the-whole-surface": {
+   "looks": "counts only some of the faces",
+   "suggests": "each face to be covered counts once",
+   "next": "list the faces one by one"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "gives-the-square-not-the-side": {
+   "looks": "gives the square of a length, or loses the root",
+   "suggests": "a² is the area of a square, a its side",
+   "next": "which length has this square?"
+  },
+  "counts-a-face-that-is-not-there": {
+   "looks": "counts a face that is missing or hidden",
+   "suggests": "count only what is asked for",
+   "next": "can you touch this face?"
+  },
+  "mixes-up-the-two-heights": {
+   "looks": "mixes up the height of the triangle at the end and the length of the prism",
+   "suggests": "one belongs to the base, the other joins the two bases",
+   "next": "which line goes from base to base?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "looks": "scales an area or a volume like a length",
+   "suggests": "an area grows with the square of the lengths, a volume with the cube",
+   "next": "how many lengths are multiplied?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "all-six-faces",
+   "can": "box",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "boxSurface"
+    ]
+   }
+  },
+  {
+   "id": "cover-it-or-fill-it",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "boxSurface",
+     "box",
+     "prism"
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-for",
+   "can": "faces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "len": "a length",
+     "area": "a surface",
+     "vol": "a volume"
+    },
+    "ask": "len",
+    "items": [
+     {
+      "g": "len",
+      "t": "ribbon once around a gift box",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "wood strips for the 12 edges of a cage",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "the perimeter of the base of a prism",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "the way of an ant from corner to corner over two faces",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "how far apart the two bases are",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "tape for one edge of a box",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "the height of the triangle in the front of a tent",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "a rail around the rim of an open tank",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "a string that shows how thick a beam is",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "lights along the edge of a flat roof",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "len",
+      "t": "the slanted edge of a leaning prism",
+      "e": {
+       "area": "mixes-up-volume-and-surface",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "paper for a gift box, without overlap",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "paint for the outside of a shed",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "how much paper the net of a prism takes",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "glass for the walls of a fish tank",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "cloth for a tent",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "cardboard for a milk carton",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "foil around a bar of chocolate",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "tiles for the walls of a pool",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "how large the floor of a room is",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "2B + P × h for an upright prism",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "area",
+      "t": "wallpaper for four walls",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "vol": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "water in a full pool",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "sand for a sandbox",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "how much milk a carton holds",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "concrete for a ramp",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "air in a tent",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "the ice in one ice cube",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "how many small cubes fit in a large one",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "earth dug out of a trench",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "B × h for a prism",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "the wood in a solid beam",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "g": "vol",
+      "t": "the space for boxes inside a truck",
+      "e": {
+       "len": "uses-the-wrong-unit",
+       "area": "mixes-up-volume-and-surface"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "any-base",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pri",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An upright prism: base 24 square cm, perimeter of the base 20 cm, height 5 cm",
+      "a": "148 square cm",
+      "no": {
+       "124 square cm": "leaves-a-face-out",
+       "100 square cm": "takes-a-part-for-the-whole-surface"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An upright prism on a right triangle with sides 3, 4 and 5 cm, height 10 cm",
+      "a": "120 square cm",
+      "no": {
+       "60 square cm": "mixes-up-volume-and-surface",
+       "70 square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An upright prism on a right triangle with sides 3, 4 and 5 cm, height 10 cm",
+      "a": "132 square cm",
+      "no": {
+       "126 square cm": "leaves-a-face-out",
+       "144 square cm": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A prism stands on a figure with 7 sides.",
+      "a": "9",
+      "no": {
+       "7": "leaves-a-face-out",
+       "14": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An upright prism has 8 faces.",
+      "a": "6",
+      "no": {
+       "4": "may-be-guessing",
+       "8": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The side faces of an upright prism are laid flat, side by side.",
+      "a": "as long as the perimeter of the base",
+      "no": {
+       "as long as the longest side of the base": "leaves-a-face-out",
+       "as long as twice the height of the prism": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cube has an edge of 5 cm.",
+      "a": "150 square cm",
+      "no": {
+       "125 square cm": "mixes-up-volume-and-surface",
+       "100 square cm": "takes-a-part-for-the-whole-surface"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cube has a surface of 96 square cm.",
+      "a": "4 cm",
+      "no": {
+       "16 cm": "gives-the-square-not-the-side",
+       "8 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shoebox without its lid: 30 cm long, 20 cm wide, 10 cm high",
+      "a": "1,600 square cm",
+      "no": {
+       "2,200 square cm": "counts-a-face-that-is-not-there",
+       "1,000 square cm": "takes-a-part-for-the-whole-surface"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A room is 5 m long, 4 m wide and 2.5 m high.",
+      "a": "45 square m",
+      "no": {
+       "85 square m": "counts-a-face-that-is-not-there",
+       "50 square m": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A tent is a prism. Its front is a triangle with sides 2, 1.7 and 1.7 m. It is 3 m long and has a floor.",
+      "a": "the height of the triangle",
+      "no": {
+       "the way around the floor": "may-be-guessing",
+       "the length of the tent": "mixes-up-the-two-heights"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An upright prism on a triangle. One length is the height of the triangle, another the height of the prism.",
+      "a": "the one from base to base",
+      "no": {
+       "the one inside the triangle": "mixes-up-the-two-heights",
+       "the longer one of the two": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The height of an upright prism is doubled. The base stays.",
+      "a": "It grows, but less than twice.",
+      "no": {
+       "It becomes exactly twice as large.": "takes-a-part-for-the-whole-surface",
+       "It becomes 4 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "All lengths of a box are doubled.",
+      "a": "It becomes 4 times as large.",
+      "no": {
+       "It doubles.": "uses-one-step-of-the-radius-too-few",
+       "It becomes 8 times as large.": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two equal cubes with an edge of 1 cm are glued together, face to face.",
+      "a": "10 square cm",
+      "no": {
+       "12 square cm": "counts-a-face-that-is-not-there",
+       "11 square cm": "counts-a-face-that-is-not-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "8 small cubes with an edge of 1 cm make a large cube.",
+      "a": "It is half as large.",
+      "no": {
+       "It is equally large.": "mixes-up-volume-and-surface",
+       "It is an eighth of it.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Box A: 2 by 2 by 16. Box B: 4 by 4 by 4. Both hold 64.",
+      "a": "A, 136 to 96",
+      "no": {
+       "B, 96 to 64": "may-be-guessing",
+       "neither, both hold 64": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A stick of chocolate is a prism 20 cm long. Its ends are triangles with three sides of 3 cm.",
+      "a": "180 square cm",
+      "no": {
+       "60 square cm": "counts-one-part-only",
+       "540 square cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A leaning prism",
+      "a": "parallelograms",
+      "no": {
+       "rectangles": "claims-more-than-is-given",
+       "triangles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The formula SA = 2B + P × h",
+      "a": "for all upright ones",
+      "no": {
+       "for all prisms, also leaning ones": "claims-more-than-is-given",
+       "for boxes only": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An L-shaped base has an area of 12 and a perimeter of 16. The upright prism is 3 high.",
+      "a": "72",
+      "no": {
+       "36": "mixes-up-volume-and-surface",
+       "60": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A fish tank of glass has no lid: 60 cm long, 30 cm wide, 40 cm high.",
+      "a": "9,000 square cm",
+      "no": {
+       "10,800 square cm": "counts-a-face-that-is-not-there",
+       "7,200 square cm": "takes-a-part-for-the-whole-surface"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A gift box is 20 by 15 by 10 cm. A sheet of paper has 1,300 square cm.",
+      "a": "It may fit, but only if its shape suits.",
+      "no": {
+       "Yes for sure, 1,300 square cm are enough.": "claims-more-than-is-given",
+       "No, 3,000 square cm are needed.": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The surface of an upright prism is 200. Each base has 40. The perimeter of the base is 24.",
+      "a": "5",
+      "no": {
+       "15": "may-be-guessing",
+       "6.7": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: right triangle 6, 8, 10; prism 5 high\nLine 2: B = 24\nLine 3: P = 6 + 8 = 14\nLine 4: SA = 48 + 14 × 5 = 118",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: right triangle 5, 12, 13; prism 10 high\nLine 2: B = 5 × 12 = 60\nLine 3: P = 30\nLine 4: SA = 120 + 300 = 420",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: box 6 by 4 by 3\nLine 2: faces 24, 18, 12\nLine 3: their sum is 54\nLine 4: SA = 54",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: B = 9, P = 12, h = 4\nLine 2: 2B = 18\nLine 3: P × h = 48\nLine 4: SA = 66 cubic cm",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A regular hexagon has 6 equal sides of 4 cm. An upright prism on it is 10 cm high.",
+      "a": "240 square cm",
+      "no": {
+       "40 square cm": "counts-one-part-only",
+       "288 square cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You cut a wooden box straight across into two boxes.",
+      "a": "It grows by two new faces.",
+      "no": {
+       "It stays the same.": "mixes-up-volume-and-surface",
+       "It is halved.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "net-of-a-tent",
+   "can": "net",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3",
+      "b": "4",
+      "c": "5",
+      "h": "10",
+      "p": "12",
+      "s": "132"
+     },
+     {
+      "a": "6",
+      "b": "8",
+      "c": "10",
+      "h": "6",
+      "p": "24",
+      "s": "192"
+     },
+     {
+      "a": "5",
+      "b": "12",
+      "c": "13",
+      "h": "5",
+      "p": "30",
+      "s": "210"
+     },
+     {
+      "a": "4.5",
+      "b": "6",
+      "c": "7.5",
+      "h": "8",
+      "p": "18",
+      "s": "171"
+     }
+    ]
+   },
+   "materials": "paper (two sheets taped together if the rectangle is longer than one), a ruler, a sheet corner for right angles, a pencil, round-tip scissors, tape",
+   "setup": "the base is a right triangle with sides {a}, {b} and {c} cm; the prism is {h} cm high",
+   "ask": "sketch all five faces and write their sizes | draw a rectangle {p} cm long and {h} cm high; divide its length into {a}, {b} and {c} cm: these are the side faces | draw the triangle on the {b} cm piece, once above and once below, with the right angle at the end next to the {a} cm piece | work out the area of the whole net ({s} square cm) | cut out, fold along the lines, tape | which edges came together? mark them | write SA = 2B + P × h and point to each part of it on your solid",
+   "watch": [
+    {
+     "see": "one triangle sits the wrong way around and does not close:",
+     "means": "both right angles must lie next to the {a} cm piece, one the mirror of the other",
+     "next": "fold it lightly before you cut"
+    },
+    {
+     "see": "only one triangle was drawn:",
+     "means": "a prism has two bases",
+     "next": "count the faces of the finished solid: five"
+    },
+    {
+     "see": "the height of the prism was taken from the triangle:",
+     "means": "the {h} cm go from one triangle to the other",
+     "next": "stand the prism on a triangle"
+    },
+    {
+     "see": "the solid closes and the area fits:",
+     "means": "the net shows the formula",
+     "next": "which part changes when the prism is twice as high?"
+    }
+   ],
+   "safety": "round-tip scissors at a table"
+  }
+ ],
+ "left_out": {
+  "surface of a prism on a triangle or a hexagon with fresh numbers": "missing generator, named in the report",
+  "volume": "volume-of-prisms and volume-of-prisms-and-cylinders"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Prism_(geometry)"
+ ],
+ "lines": {
+  "len": "You want to paint the outside of a solid, or fill it, or run a tape along it. Which kind of number answers this? Tap one. Then tap the check mark.",
+  "len.len": "You measure along a line, so the unit is cm or m.",
+  "len.area": "You cover faces, so the unit is square cm or square m.",
+  "len.vol": "You fill or build a space, so the unit is cubic cm, cubic m or liters.",
+  "pri.i1": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i1.why": "2 × 24 + 20 × 5 = 48 + 100.",
+  "pri.i2": "How large are its side faces together? Tap one. Then tap the check mark.",
+  "pri.i2.why": "The perimeter is 12, and 12 × 10 = 120.",
+  "pri.i3": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "pri.i3.why": "Two triangles of 6 and side faces of 120.",
+  "pri.i4": "How many faces does it have? Tap one. Then tap the check mark.",
+  "pri.i4.why": "7 side faces and 2 bases.",
+  "pri.i5": "How many sides does its base have? Tap one. Then tap the check mark.",
+  "pri.i5.why": "Two faces are the bases. The other 6 stand on the sides.",
+  "pri.i6": "How long is the rectangle they make? Tap one. Then tap the check mark.",
+  "pri.i6.why": "Each side of the base gives one piece of its length.",
+  "pri.i7": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i7.why": "6 × 25.",
+  "pri.i8": "How long is its edge? Tap one. Then tap the check mark.",
+  "pri.i8.why": "96 ÷ 6 = 16, and 4 × 4 = 16.",
+  "pri.i9": "How much cardboard is it, without overlap? Tap one. Then tap the check mark.",
+  "pri.i9.why": "One bottom of 600 and four sides, 100 × 10 = 1,000.",
+  "pri.i10": "How large are its four walls together, doors and windows included? Tap one. Then tap the check mark.",
+  "pri.i10.why": "The way around is 18 m, and 18 × 2.5 = 45.",
+  "pri.i11": "Which length do you still need to find all the cloth? Tap one. Then tap the check mark.",
+  "pri.i11.why": "The two triangles need a height. It can be measured, or worked out with a right triangle.",
+  "pri.i12": "Which one belongs in P × h? Tap one. Then tap the check mark.",
+  "pri.i12.why": "Every side face is as high as the prism.",
+  "pri.i13": "What happens to its surface? Tap one. Then tap the check mark.",
+  "pri.i13.why": "The side faces double, the two bases stay.",
+  "pri.i14": "What happens to its surface? Tap one. Then tap the check mark.",
+  "pri.i14.why": "Every face becomes twice as long and twice as wide.",
+  "pri.i15": "How large is the surface of the new box? Tap one. Then tap the check mark.",
+  "pri.i15.why": "Two faces of the 12 are hidden.",
+  "pri.i16": "How does its surface compare with that of the 8 single cubes together? Tap one. Then tap the check mark.",
+  "pri.i16.why": "6 × 4 = 24 to 8 × 6 = 48.",
+  "pri.i17": "Which needs more paper? Tap one. Then tap the check mark.",
+  "pri.i17.why": "A: 2 × 4 + 8 × 16 = 136. B: 6 × 16 = 96.",
+  "pri.i18": "How much foil covers the three long faces? Tap one. Then tap the check mark.",
+  "pri.i18.why": "The way around is 9 cm, and 9 × 20 = 180.",
+  "pri.i19": "What shape are its side faces, in general? Tap one. Then tap the check mark.",
+  "pri.i19.why": "Only when the edges stand straight up is every side face a rectangle.",
+  "pri.i20": "For which prisms does it hold with h as the distance between the bases? Tap one. Then tap the check mark.",
+  "pri.i20.why": "On a leaning prism the side faces are not rectangles of height h.",
+  "pri.i21": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i21.why": "2 × 12 + 16 × 3.",
+  "pri.i22": "How much glass is it? Tap one. Then tap the check mark.",
+  "pri.i22.why": "Bottom 1,800 and sides 180 × 40 = 7,200.",
+  "pri.i23": "Can one such sheet cover the box? Tap one. Then tap the check mark.",
+  "pri.i23.why": "The box has exactly 1,300 square cm. So nothing may overlap, and one sheet can have the wrong shape.",
+  "pri.i24": "How high is the prism? Tap one. Then tap the check mark.",
+  "pri.i24.why": "200 − 80 = 120, and 120 ÷ 24 = 5.",
+  "pri.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i25.why": "The side of 10 belongs to the perimeter: P = 24, SA = 168.",
+  "pri.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i26.why": "Half of 5 × 12 is 30, so SA = 60 + 300 = 360.",
+  "pri.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i27.why": "Each face is there twice: 108.",
+  "pri.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i28.why": "The number is right, but a surface has square cm.",
+  "pri.i29": "How large are its side faces together? Tap one. Then tap the check mark.",
+  "pri.i29.why": "6 × 4 × 10.",
+  "pri.i30": "What happens to the surface of all the wood? Tap one. Then tap the check mark.",
+  "pri.i30.why": "The cut makes one new face on each part. The volume stays."
+ }
+}

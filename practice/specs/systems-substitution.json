@@ -1,0 +1,635 @@
+{
+ "topic": "systems-substitution",
+ "learner": "self",
+ "understand": {
+  "swap": "y and the expression it equals are the same number, so one may stand for the other",
+  "whole": "put the whole expression in, with parentheses",
+  "other": "use the other equation; the same one gives only 0 = 0",
+  "pick": "a letter with the number 1 or −1 is the easiest to free",
+  "back": "find the second letter, then test the pair in both",
+  "end": "a false line means no solution, a true line endlessly many"
+ },
+ "can": {
+  "paren": {
+   "claim": "produce",
+   "does": "takes away parentheses after a minus or a number, the step where most slips happen"
+  },
+  "solve": {
+   "claim": "produce",
+   "does": "solves a system by substitution"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses what to replace, keeps the parentheses, reads special cases and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "replaces a letter with a paper slip and sees why the parentheses are needed"
+  }
+ },
+ "errors": {
+  "puts-it-into-the-same-equation": {
+   "looks": "puts the expression back where it came from",
+   "suggests": "that says only that it equals itself: 0 = 0",
+   "next": "use the other equation"
+  },
+  "drops-the-parentheses": {
+   "looks": "puts the expression in without parentheses",
+   "suggests": "the minus or the number in front then reaches one term only",
+   "next": "write ( ) in place of the letter first"
+  },
+  "replaces-the-wrong-letter": {
+   "looks": "puts the expression in for the wrong letter",
+   "suggests": "it equals y, not x",
+   "next": "circle the letter that is replaced"
+  },
+  "stops-after-one-letter": {
+   "looks": "stops after the first letter",
+   "suggests": "a solution is a pair",
+   "next": "put the value into the equation that is solved already"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "checks-one-equation-only": {
+   "looks": "tests the pair in one equation and stops",
+   "suggests": "it must fit both",
+   "next": "put the pair into the other equation too"
+  },
+  "takes-no-solution-as-zero": {
+   "looks": "takes “no solution” for the number 0",
+   "suggests": "0 is a number like any other and must be tested",
+   "next": "put 0 in and look"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and endlessly many",
+   "suggests": "a false line such as 0 = 5 means none; a true one such as 0 = 0 means all points of the line",
+   "next": "is the last line true or false?"
+  },
+  "divides-instead": {
+   "looks": "halves both numbers",
+   "suggests": "then x would be halved too",
+   "next": "only take 2y from both sides"
+  },
+  "picks-a-hard-letter": {
+   "looks": "frees a letter with a number other than 1 or −1",
+   "suggests": "it works, but brings fractions",
+   "next": "look for a letter that stands alone in its term"
+  },
+  "takes-the-sum-for-y": {
+   "looks": "gives the sum as y",
+   "suggests": "20 is x and y together",
+   "next": "test the pair in both equations"
+  },
+  "leaves-a-factor-out": {
+   "looks": "forgets the number in front of a letter",
+   "suggests": "it multiplies the value",
+   "next": "write each step on its own line"
+  },
+  "adds-both-sides-up": {
+   "looks": "adds the two expressions",
+   "suggests": "both equal the same y, so they equal each other",
+   "next": "write y = … = y"
+  },
+  "reads-the-last-line-as-a-pair": {
+   "looks": "reads the two sides of a line as x and y",
+   "suggests": "the letters are gone from this line",
+   "next": "is the line true or false?"
+  },
+  "turns-the-comparison-around": {
+   "looks": "makes the wrong one larger",
+   "suggests": "Ava is the older one",
+   "next": "try two ages"
+  },
+  "takes-more-for-times": {
+   "looks": "takes “more than” for “times”",
+   "suggests": "3 years older means plus 3",
+   "next": "try two ages"
+  },
+  "answers-the-other-question": {
+   "looks": "gives the other number",
+   "suggests": "read again what is asked",
+   "next": "write what each letter stands for"
+  },
+  "halves-instead": {
+   "looks": "cuts it into two equal parts",
+   "suggests": "one part is twice the other: three equal parts in all",
+   "next": "draw the board"
+  },
+  "forgets-the-other-part": {
+   "looks": "leaves out one of the two terms",
+   "suggests": "the dimes have a value too",
+   "next": "write both values before you combine"
+  },
+  "takes-the-long-way": {
+   "looks": "takes a longer way than needed",
+   "suggests": "it works, but brings fractions",
+   "next": "look whether two terms cancel"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-care-of-the-parentheses",
+   "can": "paren",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "minusParen",
+     "distribute"
+    ]
+   }
+  },
+  {
+   "id": "put-one-into-the-other",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "substitution"
+    ]
+   }
+  },
+  {
+   "id": "put-it-in-with-care",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sysu",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 2x + 1\n3x + y = 11",
+      "a": "3x + (2x + 1) = 11",
+      "no": {
+       "3(2x + 1) + y = 11": "replaces-the-wrong-letter",
+       "2x + 1 = 2x + 1": "puts-it-into-the-same-equation"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = x − 4\n5x − y = 12",
+      "a": "5x − (x − 4) = 12",
+      "no": {
+       "5x − x − 4 = 12": "drops-the-parentheses",
+       "5(x − 4) − y = 12": "replaces-the-wrong-letter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x = 3y − 2\n2x + y = 10",
+      "a": "2(3y − 2) + y = 10",
+      "no": {
+       "2 · 3y − 2 + y = 10": "drops-the-parentheses",
+       "2x + (3y − 2) = 10": "replaces-the-wrong-letter"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "3x + y = 7\n2x − 5y = 16",
+      "a": "y in the first",
+      "no": {
+       "x in the first": "picks-a-hard-letter",
+       "y in the second": "picks-a-hard-letter"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "4x − y = 9",
+      "a": "y = 4x − 9",
+      "no": {
+       "y = 9 − 4x": "loses-the-minus",
+       "y = 4x + 9": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x + 2y = 6",
+      "a": "x = 6 − 2y",
+      "no": {
+       "x = 6 + 2y": "moves-a-term-without-changing-its-sign",
+       "x = 3 − y": "divides-instead"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "10 − (2x + 3)",
+      "a": "7 − 2x",
+      "no": {
+       "13 − 2x": "drops-the-parentheses",
+       "8x + 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = 3x\nx + y = 20",
+      "a": "5 and 15",
+      "no": {
+       "15 and 5": "swaps-x-and-y",
+       "5 and 20": "takes-the-sum-for-y"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = 5\n2x + 3y = 21",
+      "a": "3",
+      "no": {
+       "5": "may-be-guessing",
+       "18": "leaves-a-factor-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = 2x + 1\ny = 5x − 8",
+      "a": "2x + 1 = 5x − 8",
+      "no": {
+       "2x + 1 + 5x − 8 = 0": "adds-both-sides-up",
+       "y = 7x − 7": "adds-both-sides-up"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Putting in gives 6 = 6.",
+      "a": "It is one line, endlessly many.",
+      "no": {
+       "The solution is (6, 6).": "takes-no-solution-as-zero",
+       "The lines never meet.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Putting in gives 3 = 8.",
+      "a": "The lines never meet.",
+      "no": {
+       "x is 3 and y is 8.": "reads-the-last-line-as-a-pair",
+       "It is one line, endlessly many.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Putting in gives 4x = 0.",
+      "a": "x is 0, now find y.",
+      "no": {
+       "There is no solution.": "takes-no-solution-as-zero",
+       "It is one line, endlessly many.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "y = 2x + 3\n4x − 2y = 1",
+      "a": "none",
+      "no": {
+       "one": "may-be-guessing",
+       "endlessly many": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = 2x + 3\n4x − 2y = −6",
+      "a": "endlessly many",
+      "no": {
+       "none": "mixes-up-none-and-all",
+       "one": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "y = 2x + 3\n4x + 2y = 6",
+      "a": "one",
+      "no": {
+       "none": "takes-no-solution-as-zero",
+       "endlessly many": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tom frees y in the first equation, puts it back into the first and gets 0 = 0.",
+      "a": "nothing about the system",
+      "no": {
+       "endlessly many solutions": "puts-it-into-the-same-equation",
+       "the solution (0, 0)": "takes-no-solution-as-zero"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One equation says y = 2x + 1. In the other one you write 2x + 1 in place of y.",
+      "a": "At the solution both are the same number.",
+      "no": {
+       "2x + 1 equals y for all x and y.": "claims-too-much",
+       "It makes the equation shorter.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x = 4 was found from y = 3x − 5 and x + y = 11.",
+      "a": "y = 3 · 4 − 5 = 7",
+      "no": {
+       "y = 4": "stops-after-one-letter",
+       "nothing more": "stops-after-one-letter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ava is 3 years older than Ben. Together they are 29.",
+      "a": "a = b + 3, a + b = 29",
+      "no": {
+       "b = a + 3, a + b = 29": "turns-the-comparison-around",
+       "a = 3b, a + b = 29": "takes-more-for-times"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A board of 96 inches is cut into two pieces. One is twice as long as the other.",
+      "a": "64 inches",
+      "no": {
+       "32 inches": "answers-the-other-question",
+       "48 inches": "halves-instead"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tickets: a grown-up pays 4 dollars more than a child. 2 grown-ups and 3 children pay 38 dollars.",
+      "a": "6 dollars",
+      "no": {
+       "10 dollars": "answers-the-other-question",
+       "6.80 dollars": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Quarters and dimes, 12 coins in all: q = 12 − d.\nTheir value is 25q + 10d cents.",
+      "a": "300 − 15d",
+      "no": {
+       "300 + 15d": "drops-the-parentheses",
+       "300 − 25d": "forgets-the-other-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "x + y = 9\n2x + 3y = 22",
+      "a": "5 and 4",
+      "no": {
+       "4 and 5": "swaps-x-and-y",
+       "6 and 3": "checks-one-equation-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "5x + 4y = 3\n5x − 4y = 27",
+      "a": "add both equations",
+      "no": {
+       "free x and put it in": "takes-the-long-way",
+       "free y and put it in": "takes-the-long-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = 4 − x and 3x − 2y = 7\nLine 2: 3x − 8 − 2x = 7\nLine 3: x = 15",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: x = 2y + 1 and x + 3y = 16\nLine 2: 2y + 1 + 3y = 16\nLine 3: y = 3, so x = 7",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: y = x + 2 and 4x + y = 17\nLine 2: 5x + 2 = 17, x = 3\nLine 3: the solution is (3, 17)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: 2x + y = 8 and x − y = 1\nLine 2: y = 8 + 2x\nLine 3: x − (8 + 2x) = 1",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = ax + 1\n3x + y = 11\nThe solution has x = 2.",
+      "a": "2",
+      "no": {
+       "4": "stops-one-step-early",
+       "5": "answers-the-other-question"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "y = 3x + 1\ny = 3x + k",
+      "a": "only k = 1",
+      "no": {
+       "every k except 1": "mixes-up-none-and-all",
+       "only k = 0": "takes-no-solution-as-zero"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-slip-over-the-letter",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "y = x − 3",
+      "b": "4x − y = 15",
+      "l": "y",
+      "e": "x − 3",
+      "n": "4x − (x − 3) = 15",
+      "s": "x = 4",
+      "r": "(4, 1)"
+     },
+     {
+      "a": "y = 2x + 1",
+      "b": "5x − 2y = 1",
+      "l": "y",
+      "e": "2x + 1",
+      "n": "5x − 2(2x + 1) = 1",
+      "s": "x = 3",
+      "r": "(3, 7)"
+     },
+     {
+      "a": "x = y + 4",
+      "b": "3x − 5y = 6",
+      "l": "x",
+      "e": "y + 4",
+      "n": "3(y + 4) − 5y = 6",
+      "s": "y = 3",
+      "r": "(7, 3)"
+     },
+     {
+      "a": "y = 5 − x",
+      "b": "3x − 2y = 5",
+      "l": "y",
+      "e": "5 − x",
+      "n": "3x − 2(5 − x) = 5",
+      "s": "x = 3",
+      "r": "(3, 2)"
+     },
+     {
+      "a": "x = 2y − 1",
+      "b": "7y − 2x = 11",
+      "l": "x",
+      "e": "2y − 1",
+      "n": "7y − 2(2y − 1) = 11",
+      "s": "y = 3",
+      "r": "(5, 3)"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, scissors, a pencil",
+   "setup": "the system is {a} and {b}",
+   "ask": "write {b} in large letters, with room around the {l} | cut a slip and write ({e}) on it, with the parentheses | lay the slip exactly over the {l}; read the new line aloud: {n} | solve it; you should get {s} | take the slip away and find the other letter from {a} | test the pair {r} in both equations | now fold the parentheses of the slip back so that only {e} shows, and solve again: what comes out, and does it pass the test? | write one sentence: what do the parentheses do here?",
+   "watch": [
+    {
+     "see": "both ways give the same",
+     "means": "a plus stands in front, or the minus was read right anyway",
+     "next": "look at the sign or number just before the slip"
+    },
+    {
+     "see": "the test fails with the parentheses too",
+     "means": "a slip in taking them away",
+     "next": "multiply each term, one arrow for each"
+    },
+    {
+     "see": "only one letter was found",
+     "means": "the work stopped early",
+     "next": "put it into {a}"
+    },
+    {
+     "see": "the pair passes, the other way fails",
+     "means": "you have seen what the parentheses are for",
+     "next": "make a system where the parentheses change nothing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "systems with curves": "later algebra",
+  "drawing the lines": "systems-graphing"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/5-2-solving-systems-of-equations-by-substitution"
+ ],
+ "lines": {
+  "sysu.i1": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i1.why": "y is replaced by all of 2x + 1.",
+  "sysu.i2": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i2.why": "The minus reaches both terms: 5x − x + 4 = 12.",
+  "sysu.i3": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i3.why": "x is replaced, and the 2 multiplies both terms.",
+  "sysu.i4": "Which letter is easiest to free? Tap one. Then tap the check mark.",
+  "sysu.i4.why": "It stands there as 1y: y = 7 − 3x. The others bring fractions.",
+  "sysu.i5": "What is y? Tap one. Then tap the check mark.",
+  "sysu.i5.why": "−y = 9 − 4x, then change every sign.",
+  "sysu.i6": "What is x? Tap one. Then tap the check mark.",
+  "sysu.i6.why": "Take 2y from both sides.",
+  "sysu.i7": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "sysu.i7.why": "10 − 2x − 3.",
+  "sysu.i8": "What are x and y? Tap one. Then tap the check mark.",
+  "sysu.i8.why": "x + 3x = 20, so x = 5 and y = 15.",
+  "sysu.i9": "What is x? Tap one. Then tap the check mark.",
+  "sysu.i9.why": "2x + 15 = 21, so 2x = 6.",
+  "sysu.i10": "What is the shortest first step? Tap one. Then tap the check mark.",
+  "sysu.i10.why": "Both equal the same y. x = 3, y = 7.",
+  "sysu.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i11.why": "The expression went into the other equation, so both are used. 6 = 6 is always true, so every point of the line fits.",
+  "sysu.i12": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i12.why": "A false line: no pair fits.",
+  "sysu.i13": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i13.why": "x = 0 is an ordinary value.",
+  "sysu.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i14.why": "4x − 4x − 6 = 1 gives −6 = 1.",
+  "sysu.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i15.why": "4x − 4x − 6 = −6 is always true.",
+  "sysu.i16": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i16.why": "4x + 4x + 6 = 6 gives x = 0, and then y = 3.",
+  "sysu.i17": "What does this show? Tap one. Then tap the check mark.",
+  "sysu.i17.why": "The second equation has not been used yet.",
+  "sysu.i18": "What is the reason? Tap one. Then tap the check mark.",
+  "sysu.i18.why": "The first equation says that they are equal, and the solution must fit it.",
+  "sysu.i19": "What comes next? Tap one. Then tap the check mark.",
+  "sysu.i19.why": "Then test: 4 + 7 = 11.",
+  "sysu.i20": "Which pair of equations fits, with a for Ava’s age and b for Ben’s? Tap one. Then tap the check mark.",
+  "sysu.i20.why": "b + 3 + b = 29 gives 13 and 16.",
+  "sysu.i21": "How long is the longer piece? Tap one. Then tap the check mark.",
+  "sysu.i21.why": "x + 2x = 96, so 32 and 64.",
+  "sysu.i22": "What does a child pay? Tap one. Then tap the check mark.",
+  "sysu.i22.why": "2(c + 4) + 3c = 38, so 5c = 30.",
+  "sysu.i23": "What is the value, with d only? Tap one. Then tap the check mark.",
+  "sysu.i23.why": "25(12 − d) + 10d = 300 − 25d + 10d.",
+  "sysu.i24": "What are x and y? Tap one. Then tap the check mark.",
+  "sysu.i24.why": "y = 9 − x: 2x + 27 − 3x = 22, so x = 5.",
+  "sysu.i25": "Which way is shortest? Tap one. Then tap the check mark.",
+  "sysu.i25.why": "4y cancels: 10x = 30. Freeing a letter works too, but brings fractions.",
+  "sysu.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i26.why": "−2 · (−x) = +2x: 5x − 8 = 7, so x = 3.",
+  "sysu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i27.why": "A plus stands in front, so nothing changes. 7 + 9 = 16.",
+  "sysu.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i28.why": "y = 3 + 2 = 5. Test: 12 + 5 = 17.",
+  "sysu.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i29.why": "y = 8 − 2x. The solution is (3, 2).",
+  "sysu.i30": "What is a? Tap one. Then tap the check mark.",
+  "sysu.i30.why": "x = 2 gives y = 11 − 6 = 5. Then 5 = 2a + 1, so a = 2.",
+  "sysu.i31": "For which k are there endlessly many solutions? Tap one. Then tap the check mark.",
+  "sysu.i31.why": "Then both are one line. Any other k gives parallel lines."
+ }
+}

@@ -1,0 +1,903 @@
+{
+ "topic": "income-potential-and-career-planning",
+ "learner": "self",
+ "understand": {
+  "idea": "statistics tell what people in a job earn today; they do not tell what you will earn",
+  "median": "median: half earn more, half earn less; the range shows how far apart people in one job are",
+  "path": "a path has costs, time and pay while learning; compare all of them, not only the last wage",
+  "open_": "careers bend often: Americans born 1957 to 1964 had 12.9 jobs on average between 18 and 58; nobody has to decide at 13",
+  "worth": "pay is one side of a job; what somebody earns does not say what the person or the work is worth",
+  "not_all": "where one grows up, money at home, health, unfair treatment and luck also shape pay; it is not effort alone"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "says what a pay statistic shows and what it does not"
+  },
+  "sum_": {
+   "claim": "transfer",
+   "does": "works out pay by the hour, week and year, and compares paths"
+  },
+  "profile": {
+   "claim": "explain",
+   "does": "reads a job profile with a critical eye"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "draws several ways from one interest"
+  }
+ },
+ "errors": {
+  "num-as-y": {
+   "looks": "chose “backs it” where it does not fit",
+   "suggests": "the claim sounds likely",
+   "next": "forget what you believe; use only the number that stands here"
+  },
+  "num-as-n": {
+   "looks": "chose “speaks against it” where it does not fit",
+   "suggests": "the claim is wrong or unfair, and so one says no",
+   "next": "a claim can be wrong without this number showing it; is it about the same thing?"
+  },
+  "num-as-s": {
+   "looks": "chose “says nothing” where it does not fit",
+   "suggests": "the claim uses other words than the number",
+   "next": "work it out: median means that half are above and half below"
+  },
+  "pay-step": {
+   "looks": "left out a step or took the wrong span of time",
+   "suggests": "the first sum already gives a number that looks fine",
+   "next": "write down what the number stands for: an hour, a week, a month or a year?"
+  },
+  "pay-way": {
+   "looks": "chose the wrong operation or compared the wrong things",
+   "suggests": "the numbers are there and want to be used",
+   "next": "say in words first what you are looking for"
+  }
+ },
+ "jobs": {
+  "counterexample": "claims the numbers contradict, in the first game",
+  "find the error": "claims about what is not in the numbers; card read-a-job-profile",
+  "new use": "card four-doors-from-one-interest"
+ },
+ "left_out": {
+  "kinds of income and taxes": "income-sources-and-tax-classifications",
+  "talking about pay": "salary-negotiation-and-raises",
+  "investing": "no advice to invest is given here"
+ },
+ "sources": [
+  "https://www.bls.gov/ooh/ (US Bureau of Labor Statistics, Occupational Outlook Handbook, opened: pay as of May 2025, outlook 2025 to 2035)",
+  "https://www.bls.gov/careeroutlook/2026/data-on-display/education-pays.htm (opened: 2025, age 25 and over, full-time; medians of eleven months)",
+  "https://www.bls.gov/news.release/nlsoy.nr0.htm (US Bureau of Labor Statistics, people born 1957 to 1964, opened)",
+  "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture (US Department of Labor, opened)",
+  "paths, wages and people with first names are invented; sums made by script"
+ ],
+ "lines": {
+  "num": "A number and a claim. Does the number back the claim? Tap one. Then tap the check mark.",
+  "num.w1": "That is what median means.",
+  "num.w2": "More than $65,000 lie between the two.",
+  "num.w3": "One tenth is below, so nine tenths are not.",
+  "num.w4": "18 percent of 4.7 million is about 846,000.",
+  "num.w5": "Ten is more than three. An expectation is still no promise.",
+  "num.w6": "The two middle values are being compared, and 1,135 is higher.",
+  "num.w7": "2.8 percent are 28 out of 1,000 people.",
+  "num.w8": "Nearly thirteen jobs in forty years.",
+  "num.w9": "An average of 5.6 in seven years shows a lot of change.",
+  "num.w10": "An apprentice earns, though less than later.",
+  "num.w11": "One in ten lies more than $23,000 above it.",
+  "num.w12": "Half earn less and half earn more.",
+  "num.w13": "Some aides are above some electricians.",
+  "num.w14": "An average of 12.9 does not allow that.",
+  "num.w15": "These 28 were.",
+  "num.w16": "Doubling would be plus 100 percent.",
+  "num.w17": "One is more than twice the other.",
+  "num.w18": "An average above one does not fit with that.",
+  "num.w19": "966 is less than 1,268.",
+  "num.w20": "One in ten did not even reach 82,460.",
+  "num.w21": "Fast at the start, and almost not at all later.",
+  "num.w22": "Half earned less than 17.10, so fewer than half can be above 20.",
+  "num.w23": "Pay and pleasure are two things. This number knows only one.",
+  "num.w24": "A wage shows what is paid. It does not measure what work is worth.",
+  "num.w25": "A middle value of many tells nothing certain about one.",
+  "num.w26": "Field, place, family and luck may play a part. The number does not separate them.",
+  "num.w27": "The number is for the whole country.",
+  "num.w28": "More jobs and more pay are two different things.",
+  "num.w29": "The number counts dollars, not effort.",
+  "num.w30": "It tells what comes in. What rent and food cost in each city, it does not say.",
+  "num.w31": "They live in another time. Nobody has counted that yet.",
+  "num.w32": "The degree is named, its price is not.",
+  "num.w33": "How long it takes does not tell who is taking someone on.",
+  "num.y": "The number backs it.",
+  "num.n": "The number speaks against it.",
+  "num.s": "The number says nothing about it.",
+  "pay.i1": "What does she earn this week, before taxes? Tap one. Then tap the check mark.",
+  "pay.i1.why": "17.10 times 20 is 342.",
+  "pay.i2": "How much is that in a year, before taxes? Tap one. Then tap the check mark.",
+  "pay.i2.why": "17.10 × 40 = 684 a week, and 684 × 52 = 35,568. A year has 52 weeks and not 48.",
+  "pay.i3": "About how much is that a month? Tap one. Then tap the check mark.",
+  "pay.i3.why": "63,190 ÷ 12 is about 5,266. Dividing by 52 gives the week.",
+  "pay.i4": "About how much is that a month? Tap one. Then tap the check mark.",
+  "pay.i4.why": "35,800 ÷ 12 is about 2,983. A year has twelve months and not ten.",
+  "pay.i5": "How large is the gap over 52 weeks? Tap one. Then tap the check mark.",
+  "pay.i5.why": "1,578 − 966 = 612 a week. 612 × 52 = 31,824 a year.",
+  "pay.i6": "How large is the gap over 52 weeks? Tap one. Then tap the check mark.",
+  "pay.i6.why": "1,135 − 966 = 169 a week. 169 × 52 = 8,788.",
+  "pay.i7": "How far apart are these two numbers? Tap one. Then tap the check mark.",
+  "pay.i7.why": "108,510 − 42,640 = 65,870. So one job can mean very different pay.",
+  "pay.i8": "After how many years has B brought in as much as A? Tap one. Then tap the check mark.",
+  "pay.i8.why": "After nine years A has 270,000. B has seven years of 40,000 less 10,000 in fees, also 270,000.",
+  "pay.i9": "After how many years has B brought in as much as A? Tap one. Then tap the check mark.",
+  "pay.i9.why": "After five years A has 150,000. B has 30,000 and three times 40,000, also 150,000. Pay while learning changes a lot.",
+  "pay.i10": "What does it pay in the four years together? Tap one. Then tap the check mark.",
+  "pay.i10.why": "30,000 + 36,000 + 42,000 + 48,000 = 156,000.",
+  "pay.i11": "How much more is that a month? Tap one. Then tap the check mark.",
+  "pay.i11.why": "3 percent of 36,000 is 1,080 a year. Divided by twelve, 90 a month.",
+  "pay.i12": "What can one buy for the pay now? Tap one. Then tap the check mark.",
+  "pay.i12.why": "Pay grew more slowly than prices. The number on the pay stub rose all the same.",
+  "pay.i13": "What is it now? Tap one. Then tap the check mark.",
+  "pay.i13.why": "40,000 + 4,000 = 44,000. Ten percent of 44,000 is 4,400, so 39,600 remain.",
+  "pay.i14": "Which one pays more by the hour? Tap one. Then tap the check mark.",
+  "pay.i14.why": "A: 42,000 ÷ 2,080 hours is about 20.19. B: 48,000 ÷ 2,600 hours is about 18.46.",
+  "pay.i15": "What does it bring per hour, with the way counted in? Tap one. Then tap the check mark.",
+  "pay.i15.why": "600 ÷ 50 hours = 12. Without the way it looks like 15.",
+  "pay.i16": "About how many jobs is that? Tap one. Then tap the check mark.",
+  "pay.i16.why": "18 percent of 4,700,000 is 846,000.",
+  "pay.i17": "What is the median? Tap one. Then tap the check mark.",
+  "pay.i17.why": "In order, the one in the middle has 31,000. The average is 42,400, because of the one high wage.",
+  "pay.i18": "What does the ad hide? Tap one. Then tap the check mark.",
+  "pay.i18.why": "The sum is right: 212,000 ÷ 5. One high wage pulls the average up.",
+  "pay.i19": "About how often did a new job begin? Tap one. Then tap the check mark.",
+  "pay.i19.why": "40 years ÷ 12.9 jobs is a little more than 3. This is an average, and the jobs came faster when people were young.",
+  "pay.i20": "How many is that out of 1,000 people each? Tap one. Then tap the check mark.",
+  "pay.i20.why": "4.3 percent of 1,000 is 43, and 2.8 percent is 28.",
+  "pay.i21": "What can she earn at most in such a week? Tap one. Then tap the check mark.",
+  "pay.i21.why": "18 × 12 = 216. Forty hours are allowed only in weeks without school.",
+  "pay.i22": "What follows? Tap one. Then tap the check mark.",
+  "pay.i22.why": "March lies outside the summer rule. The law protects sleep and school. Some states are stricter.",
+  "pay.i23": "How much arrives? Tap one. Then tap the check mark.",
+  "pay.i23.why": "400 − 62 = 338. Ads name the larger number.",
+  "pay.i24": "After how many weeks has the course been paid back? Tap one. Then tap the check mark.",
+  "pay.i24.why": "$1.50 more an hour, times 20, is $30 a week. 900 ÷ 30 = 30.",
+  "pay.i25": "What is the pay now? Tap one. Then tap the check mark.",
+  "pay.i25.why": "40,000 + 2,000 = 42,000. Five percent of that is 2,100, so 44,100.",
+  "pay.i26": "What does she get for these 4 hours? Tap one. Then tap the check mark.",
+  "pay.i26.why": "14 × 1.5 = 21, and 21 × 4 = 84.",
+  "pay.i27": "How many times as large is the first one? Tap one. Then tap the check mark.",
+  "pay.i27.why": "97,550 ÷ 38,140 is about 2.56. It says what is paid, not whose work matters more.",
+  "pay.i28": "What does Sam earn a year? Tap one. Then tap the check mark.",
+  "pay.i28.why": "35,560 ÷ 2 = 17,780. That is before taxes.",
+  "pay.i29": "Which brings more in a year? Tap one. Then tap the check mark.",
+  "pay.i29.why": "A: 20 × 30 × 52 = 31,200. B: 26 × 40 × 26 = 27,040.",
+  "pay.i30": "Which question helps most? Tap one. Then tap the check mark.",
+  "pay.i30.why": "“Up to” names the best case. The median shows the middle."
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-number-say",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "groups": {
+     "y": "the number backs it",
+     "n": "the number speaks against it",
+     "s": "the number says nothing about it"
+    },
+    "items": [
+     {
+      "t": "Electricians, May 2025: median $63,190 a year. Claim: half of them earned more than $63,190.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Electricians, May 2025: the lowest tenth earned under $42,640, the highest tenth over $108,510. Claim: pay within this one job lies far apart.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Registered nurses, May 2025: the lowest tenth earned under $68,940. Claim: nine out of ten earned at least that.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Home health aides: 4.7 million jobs, and 18 percent more are expected by 2035. Claim: hundreds of thousands of new jobs are expected.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "All jobs together are expected to grow 3 percent by 2035, software developers and testers 10 percent. Claim: this group is expected to grow faster than average.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Median pay per week in 2025: high school diploma $966, associate’s degree $1,135. Claim: the middle value of the second group is higher.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Out of work in 2025: 2.8 percent of those with a bachelor’s degree. Claim: some people with a degree were out of work.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Americans born 1957 to 1964 had 12.9 jobs on average between 18 and 58. Claim: changing jobs was ordinary for them.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Americans born 1957 to 1964 held 5.6 jobs on average from 18 to 24. Claim: many tried several jobs when young.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Electricians usually learn in an apprenticeship of four or five years, and they are paid meanwhile. Claim: there are ways to learn a trade that pay while you learn.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Preschool teachers, May 2025: the highest tenth earned over $61,390, the median is $38,140. Claim: some earn far more than the median.",
+      "g": "y",
+      "e": {
+       "n": "num-as-n",
+       "s": "num-as-s"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Electricians, May 2025: median $63,190. Claim: every electrician earns $63,190.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Aides, highest tenth: over $45,040. Electricians, lowest tenth: under $42,640. Claim: every electrician earns more than every aide.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Americans born 1957 to 1964 had 12.9 jobs on average between 18 and 58. Claim: in that generation nearly everyone kept one job for life.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Out of work in 2025: 28 of 1,000 people with a bachelor’s degree. Claim: with a degree one is never out of work.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Retail sales jobs are expected to change little or not at all by 2035. Claim: their number is expected to double.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Registered nurses, May 2025: median $97,550. Preschool teachers: $38,140. Claim: the two medians are about equal.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Americans born 1957 to 1964 held 1.3 jobs on average between the ages of 55 and 58. Claim: at 55 all of them had stopped working.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Median pay per week in 2025: high school diploma $966, all workers $1,268. Claim: the middle value of the first group is above that of all workers.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Software developers, May 2025: the lowest tenth earned under $82,460. Claim: all of them earned over $100,000.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Hourly pay of Americans born 1957 to 1964 grew 6.5 percent a year from 18 to 24 and 0.1 percent from 45 to 54. Claim: their pay rose equally fast at every age.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Retail sales workers, May 2025: median $17.10 an hour. Claim: more than half of them earned over $20 an hour.",
+      "g": "n",
+      "e": {
+       "y": "num-as-y",
+       "s": "num-as-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Registered nurses, May 2025: median $97,550. Claim: nurses like their work.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Preschool teachers, May 2025: median $38,140. Claim: their work is worth less than that of others.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Median pay per week in 2025: high school diploma $966, bachelor’s degree $1,578. Claim: a degree will give Tara $1,578 a week.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Median pay per week in 2025: bachelor’s degree $1,578. Claim: the degree alone is the cause of the higher pay.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Electricians: 9 percent more jobs are expected by 2035. Claim: there will be many openings in your town.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Aides: 18 percent more jobs are expected by 2035. Claim: their pay will rise by 18 percent.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Software developers, May 2025: the highest tenth earned over $214,670. Claim: they worked harder than the rest.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Retail sales workers, May 2025: median $35,560 a year. Claim: that is enough to live on in every city.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Americans born 1957 to 1964 had 12.9 jobs on average. Claim: people born in 2012 will have as many.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Nurses usually need a bachelor’s degree. Claim: studying nursing costs $40,000.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "An apprenticeship as an electrician takes four or five years. Claim: there is a free place for Ben this fall.",
+      "g": "s",
+      "e": {
+       "y": "num-as-y",
+       "n": "num-as-n"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-pay-really",
+   "can": "sum_",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pay",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rosa works in a shop for $17.10 an hour, the median for US retail sales workers in May 2025. This week she works 20 hours.",
+      "a": "$342",
+      "no": {
+       "$684": "pay-step",
+       "$37.10": "pay-way"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "$17.10 an hour, 40 hours a week, 52 weeks.",
+      "a": "$35,568",
+      "no": {
+       "$8,208": "pay-step",
+       "$889.20": "pay-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "US electricians, May 2025: median $63,190 a year.",
+      "a": "$5,266",
+      "no": {
+       "$1,215": "pay-step",
+       "$6,319": "pay-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Home health aides, May 2025: median $35,800 a year.",
+      "a": "$2,983",
+      "no": {
+       "$688": "pay-step",
+       "$3,580": "pay-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Median pay per week in the US in 2025: high school diploma $966, bachelor’s degree $1,578.",
+      "a": "$31,824",
+      "no": {
+       "$7,344": "pay-step",
+       "$612": "pay-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Median pay per week in the US in 2025: high school diploma $966, associate’s degree $1,135.",
+      "a": "$8,788",
+      "no": {
+       "$2,028": "pay-step",
+       "$169": "pay-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "US electricians, May 2025: the lowest tenth under $42,640, the highest tenth over $108,510.",
+      "a": "$65,870",
+      "no": {
+       "$151,150": "pay-way",
+       "$20,550": "pay-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Path A: work now, for $30,000 a year. Path B: learn for two years, pay $5,000 a year and earn nothing, then $40,000 a year.",
+      "a": "after nine years",
+      "no": {
+       "after two years": "pay-step",
+       "after five years": "pay-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Path A: work now, for $30,000 a year. Path B: two years of learning on half pay, $15,000 a year, then $40,000 a year.",
+      "a": "after five years",
+      "no": {
+       "after nine years": "pay-way",
+       "after two years": "pay-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An invented apprenticeship pays 50, 60, 70 and 80 percent of $60,000 in its four years.",
+      "a": "$156,000",
+      "no": {
+       "$240,000": "pay-step",
+       "$48,000": "pay-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Milan earns $36,000 a year. He gets 3 percent more.",
+      "a": "$90",
+      "no": {
+       "$1,080": "pay-step",
+       "$300": "pay-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Pay goes up by 3 percent. In the same year, prices go up by 4 percent.",
+      "a": "a little less than before",
+      "no": {
+       "a little more than before": "pay-step",
+       "exactly the same as before": "pay-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pay: $40,000. First it rises by 10 percent, then it falls by 10 percent.",
+      "a": "$39,600",
+      "no": {
+       "$40,000": "pay-step",
+       "$44,000": "pay-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Offer A: $42,000 a year for 40 hours a week. Offer B: $48,000 a year for 50 hours a week.",
+      "a": "A, about $20.19 an hour",
+      "no": {
+       "B, about $23.08 an hour": "pay-step",
+       "both pay the same by the hour": "pay-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A job pays $600 for 40 hours. The way there and back takes 10 hours a week, unpaid.",
+      "a": "$12",
+      "no": {
+       "$15": "pay-step",
+       "$20": "pay-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "4.7 million Americans work as home health aides. By 2035, 18 percent more jobs are expected.",
+      "a": "846,000",
+      "no": {
+       "180,000": "pay-way",
+       "4.7 million": "pay-step"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Pay of five people in a small firm: $28,000, $30,000, $31,000, $33,000, $90,000.",
+      "a": "$31,000",
+      "no": {
+       "$42,400": "pay-way",
+       "$59,000": "pay-step"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pay of five people in a small firm: $28,000, $30,000, $31,000, $33,000, $90,000. An ad says: “Our people earn $42,400 on average!”",
+      "a": "four of the five earn less than that",
+      "no": {
+       "the average has been worked out wrongly": "pay-way",
+       "all five of them earn exactly the same": "pay-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Americans born 1957 to 1964 had 12.9 jobs on average between the ages of 18 and 58.",
+      "a": "about every 3 years",
+      "no": {
+       "about every 13 years": "pay-way",
+       "about every 40 years": "pay-step"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In 2025, 4.3 percent of workers with a high school diploma were out of work in the US, and 2.8 percent of those with a bachelor’s degree.",
+      "a": "43 and 28",
+      "no": {
+       "430 and 280": "pay-way",
+       "4 and 3": "pay-step"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ana is 15. In a US school week the law allows her 18 hours of work at most. She gets $12 an hour.",
+      "a": "$216",
+      "no": {
+       "$480": "pay-step",
+       "$30": "pay-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Leo is 14 and wants to work until 9 p.m. on a school day in March. US law allows his age 7 a.m. to 7 p.m., and until 9 p.m. only from June 1 to Labor Day.",
+      "a": "he has to stop at 7 p.m.",
+      "no": {
+       "he may work until 9 p.m.": "pay-step",
+       "he may not work at all": "pay-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pay stub: $400 earned, $62 taken off for taxes and other things.",
+      "a": "$338",
+      "no": {
+       "$462": "pay-way",
+       "$400": "pay-step"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A course costs $900. With it Kim earns $16.50 an hour instead of $15. Kim works 20 hours a week.",
+      "a": "after 30 weeks",
+      "no": {
+       "after 600 weeks": "pay-step",
+       "after 45 weeks": "pay-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "$40,000 a year. Two raises, one after the other, of 5 percent each.",
+      "a": "$44,100",
+      "no": {
+       "$44,000": "pay-step",
+       "$40,010": "pay-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "$14 an hour. For overtime this job pays one and a half times as much. Ivy works 4 hours of overtime.",
+      "a": "$84",
+      "no": {
+       "$56": "pay-step",
+       "$62": "pay-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "US medians of May 2025: registered nurses $97,550, preschool teachers $38,140.",
+      "a": "about 2.6 times",
+      "no": {
+       "about 0.4 times": "pay-way",
+       "about 59 times": "pay-step"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A shop job for the whole week brings $35,560 a year, the US median of May 2025. Sam takes half the hours.",
+      "a": "$17,780",
+      "no": {
+       "$35,510": "pay-way",
+       "$1,482": "pay-step"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Job A: $20 an hour, 30 hours a week, all year. Job B: $26 an hour, 40 hours, but only 26 weeks a year.",
+      "a": "A, by $4,160",
+      "no": {
+       "B, by $22,880": "pay-step",
+       "B, by $440": "pay-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“In this job you can earn up to $900 a week!” says an ad.",
+      "a": "what do half of the people earn?",
+      "no": {
+       "how many weeks are in a year?": "pay-way",
+       "who has drawn the picture in the ad?": "pay-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-a-job-profile",
+   "can": "profile",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "electrician",
+      "d": "median $63,190 a year (May 2025); lowest tenth under $42,640, highest tenth over $108,510; 9 percent more jobs expected by 2035; learned in a paid apprenticeship of four or five years",
+      "c": "“As an electrician you earn $108,510.”",
+      "k": "only the highest tenth earned more than that; half earned under 63,190",
+      "h": "what the first year of learning pays, how heavy the work is, what is paid in your state"
+     },
+     {
+      "j": "registered nurse",
+      "d": "median $97,550 a year (May 2025); lowest tenth under $68,940, highest tenth over $137,470; 6 percent more jobs expected by 2035; usually a bachelor’s degree",
+      "c": "“Everybody who studies nursing has a safe job for life.”",
+      "k": "6 percent is an expectation for the whole country and no promise to one person",
+      "h": "what the degree costs, how night shifts feel, how many finish the course"
+     },
+     {
+      "j": "home health aide",
+      "d": "median $35,800 a year (May 2025); lowest tenth under $27,040, highest tenth over $45,040; 18 percent more jobs expected by 2035; 4.7 million jobs",
+      "c": "“Many new jobs, so the pay must be high.”",
+      "k": "the job grows fast and the median is below that of many other jobs; growth is not pay",
+      "h": "how one can learn further, how hours are paid between two homes, what people like about it"
+     },
+     {
+      "j": "preschool teacher",
+      "d": "median $38,140 a year (May 2025); lowest tenth under $28,990, highest tenth over $61,390; 4 percent more jobs expected by 2035; usually an associate’s degree",
+      "c": "“The pay is low, so the work cannot be important.”",
+      "k": "a wage tells what is paid; it does not measure what small children gain from it",
+      "h": "how pay differs between public schools and private centers, how large the groups are"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {j} | the numbers of the US Bureau of Labor Statistics: {d}",
+   "ask": "say in your own words what the median means here | draw a line from the lowest to the highest number and mark the median | somebody claims: {c} what is wrong with it? | compare: {k} | what do the numbers not tell? write three questions for somebody who does this work | compare: {h}",
+   "watch": [
+    {
+     "see": "you read the median as the wage everybody gets",
+     "means": "it is only the middle one of all",
+     "next": "write “half less, half more” beside it"
+    },
+    {
+     "see": "you know somebody in this job who earns quite a different sum",
+     "means": "that fits, for the range is wide; place, years and firm play a part",
+     "next": "mark a point on the line without a name"
+    },
+    {
+     "see": "you find a job poor or silly because of its pay",
+     "means": "there is a person behind each number",
+     "next": "write what would be missing if nobody did this work for a week"
+    },
+    {
+     "see": "you are worried because there is not enough money, food or heat at home",
+     "means": "that happens in many families; it is not your fault, and it is not your job to solve it",
+     "next": "tell a grown-up you trust: a relative, a teacher, a school counselor; many schools give meals | in the US anybody can call 211; it finds food and help with bills near you"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  },
+  {
+   "id": "four-doors-from-one-interest",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "animals",
+      "e": "vet, animal keeper, someone who writes software for vets, dog groomer"
+     },
+     {
+      "i": "music",
+      "e": "sound engineer, music teacher, instrument maker, lawyer for musicians"
+     },
+     {
+      "i": "building things",
+      "e": "carpenter, engineer, stage builder, model maker"
+     },
+     {
+      "i": "helping people",
+      "e": "nurse, interpreter, driver of a bus for people with disabilities, social worker"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an interest, yours or an invented person’s: {i}",
+   "ask": "find four jobs that have to do with it and are as different as can be; for a start: {e} | for each: what does one do on an ordinary Tuesday? | how does one learn it: on the job, in a paid apprenticeship, at a college? how long, what does it cost, is one paid meanwhile? | look up the median pay in the Occupational Outlook Handbook, bls.gov/ooh; write the year beside it | draw the four as doors in a hallway, and at least one way from one door to another | write a small step for this month that costs nothing, such as asking somebody or reading about it",
+   "watch": [
+    {
+     "see": "you feel you should decide now",
+     "means": "you need not; Americans born 1957 to 1964 had 12.9 jobs on average, 5.6 of them before they were 25",
+     "next": "write “for now” on the page"
+    },
+    {
+     "see": "one door seems shut because of money",
+     "means": "that is a real hurdle and no fault of yours",
+     "next": "write down who could know ways: a school counselor, a library, someone in the job"
+    },
+    {
+     "see": "all four need a college degree",
+     "means": "there are other ways to learn as well",
+     "next": "look for one that pays while you learn"
+    },
+    {
+     "see": "somebody offers you a job by message and wants money, pictures or your data",
+     "means": "that is no real job offer",
+     "next": "do not answer; show it to a grown-up today"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ]
+}

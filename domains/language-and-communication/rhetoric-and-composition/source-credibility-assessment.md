@@ -19,59 +19,87 @@ status: validated
 # Source Credibility Assessment
 
 ## Core Idea
-Assessing source credibility goes beyond simple checklists; it requires understanding the author's expertise, potential biases, the source's reputation in its field, and the quality of its reasoning. A source can be credible on one topic but not another; an author can be honest overall but wrong about a specific claim; peer-reviewed journals generally have standards but can publish flawed research. Effective assessment asks not just whether a source is credible, but what kind of credibility it has and for what purposes. You also need to assess whether different sources credibly disagree—a common and intellectually honest situation.
+To trust a source, look for reasons: was the person there, did they measure it, do they work in this field, and do they say how they know? A fine look, a firm tone and fame are no reasons. If two careful sources differ, ask first: same time, same thing counted, the whole or a part? You judge a source for one question, not for all.
 
 ## How It's Best Learned
-For a research question, find three sources with different credibility levels or perspectives. Research the author(s), publication venue, date, and relationship to the topic. Write an analysis explaining each source's credibility, including strengths and limitations. Consider how you'd use each in an argument.
+1. Write down your question.
+2. Ask who is speaking and how this person can know.
+3. Look for one fact that you can check, and check it somewhere else.
+4. Put aside what only makes a good impression.
+5. If a second source says something else, write for both: when, where, what was counted and how they know.
+6. Find the line in which they differ.
+7. Write your judgment: “On this question I trust it …, because …”
+
+If you are stuck, ask yourself or a partner, “Could a wrong source look just the same?”
 
 ## Common Misconceptions
-Peer review ensures rigor but not infallibility; flawed research can be published. Another mistake is dismissing sources because of slight bias; many credible sources have perspectives, which differs from being discredited.
+- “If two sources differ, one of them is lying.” They may speak of different days or count different things.
+- “Somebody who gains by it is always wrong.” No; but look for a second source that gains nothing.
+- “An expert is an expert.” In their own field; ask whether your question belongs to it.
+- “It has numbers, so it is reliable.” Ask who counted, what and when.
+- “The truth is somewhere in the middle.” If one says four arches and the other five, it is not four and a half.
 
 ## Questions
 
 ```yaml
-- question: "A cardiologist and a macroeconomist both publish articles on the effects of proposed healthcare legislation on hospital funding. Whose credibility should be weighted more heavily on the economic projections in the article?"
+- question: "A was at the front door and counted 40 guests. B watched both doors and counted 75. Why do they differ?"
   type: multiple-choice
   options:
-    - "The cardiologist, because their clinical experience gives them direct insight into hospital costs"
-    - "The macroeconomist, because their domain expertise aligns with the economic modeling the projection requires"
-    - "Neither — only peer-reviewed journal articles count as credible sources for policy questions"
-    - "Whichever author has more total publications, regardless of subject area"
-  answer: 1
-  explanation: "Credibility is domain-specific: a cardiologist is an expert on coronary disease, not on macroeconomic modeling of healthcare funding. The macroeconomist's training, methodology, and professional experience align directly with the type of claim being made. This is the key insight — 'credibility' is never a single global attribute of a person, but a claim about their expertise relative to a specific question. The cardiologist may have useful qualitative insights, but their medical expertise does not transfer to econometric projection."
-
-- question: "You find two sources with opposing conclusions about the effects of a minimum wage increase. One is from a conservative economic think tank; one is from a progressive policy institute. Both use real data and cite peer-reviewed research. How should you treat this disagreement?"
-  type: multiple-choice
-  options:
-    - "Dismiss both sources because think tanks and policy institutes are inherently biased"
-    - "Accept the progressive source because minimum wage increases are associated with worker welfare"
-    - "Investigate what the sources actually disagree about — methodology, values, or scope — rather than simply picking the one that aligns with your view"
-    - "Defer to the source from a more prestigious institution, as institutional prestige determines credibility"
+    - "They speak of different evenings"
+    - "One of the two must be lying"
+    - "A saw only a part of the guests"
+    - "They mean different things by “guest”"
   answer: 2
-  explanation: "Credible sources can and do disagree, and the right response is to analyze the nature of the disagreement — not to pick a winner or dismiss both. Think tanks have perspectives, not necessarily bias. A perspective means the analysis operates from a viewpoint; bias means systematic distortion of evidence. Both sources may be credible while disagreeing about underlying values (should we prioritize employment or wages?), methodology (what statistical controls are appropriate?), or scope (does this finding generalize nationally?). Naming the real disagreement is more intellectually honest than declaring one side correct."
+  explanation: "A could not see who came in at the back. Nobody lied, and nothing is said about another evening. Ask what each one could see."
 
-- question: "A peer-reviewed journal article can be trusted as correct because peer review guarantees the research is rigorous and error-free."
+- question: "Which is the best reason to trust somebody on whether an old bridge is made of oak?"
+  type: multiple-choice
+  options:
+    - "He is known all over the country"
+    - "He speaks calmly and clearly"
+    - "He has written a fine book about rivers"
+    - "He cut a sliver from it and tested it"
+  answer: 3
+  explanation: "A test of the wood answers this very question. The book about rivers may be good, but it is about something else. Fame and a calm voice tell nothing about wood."
+
+- question: "If a source gains something by its answer, the answer must be false."
   type: true-false
   answer: false
-  explanation: "Peer review is a higher bar than editorial judgment or no review at all, but it does not guarantee correctness. Reviewers can miss methodological flaws, studies can be underpowered or poorly designed, and publication bias can skew what gets published. High-profile replication failures in psychology, medicine, and economics have demonstrated this. The right interpretation: peer review is a quality signal worth noting, not a guarantee of truth. A peer-reviewed source deserves more initial credibility than a blog post, but still requires scrutiny of methodology, sample size, conflicts of interest, and whether the findings have been replicated."
+  explanation: "A baker who praises rye bread may be right. But it is a reason to look for a second source that gains nothing by it."
 
-- question: "A source written by an author with a clear political perspective can still provide credible, well-evidenced information."
+- question: "The same source can be good for one question and poor for another."
   type: true-false
   answer: true
-  explanation: "Perspective and bias are distinct. Every source has a perspective — a viewpoint from which it sees the world. A perspective only becomes bias when it causes systematic distortion: cherry-picking data, misrepresenting opposing arguments, or suppressing contrary evidence. A conservative policy analyst and a progressive researcher can both produce credible, well-supported arguments within their frameworks. You assess bias by examining the reasoning, evidence selection, and treatment of counterarguments — not merely by identifying that a viewpoint exists."
+  explanation: "The back of a package can tell you what is in it. Whether it is the best of its kind, you had better ask somebody else."
 
-- question: "Explain the difference between 'perspective' and 'bias' in source assessment, and why the distinction matters."
+- question: "A says: “The walk takes one hour.” B says: “It takes two.” What do you ask before you decide who is wrong?"
   type: short-answer
-  answer: "A perspective is a viewpoint or framework from which a source approaches a topic — every source has one, including ostensibly 'neutral' ones. Bias, in the relevant sense, means systematic distortion: selectively presenting evidence, misrepresenting opposing views, or suppressing contrary findings in ways that mislead the reader. The distinction matters because dismissing all sources with identifiable perspectives as 'biased' would eliminate most credible scholarship. You should instead assess whether the source's perspective leads to distortion by examining its evidence, methodology, and treatment of counterarguments — not by simply detecting that it has a viewpoint."
-  explanation: "This distinction is particularly important in research writing. A student who conflates perspective with bias will either dismiss too many legitimate sources or naively accept sources as neutral when they are not. The practical skill is examining the source's reasoning process: Does it engage with contrary evidence? Does it represent opposing views fairly? Does it acknowledge limitations? These questions reveal bias; a political or disciplinary perspective alone does not."
+  answer: "What each of them means: one way or there and back? Also how fast they walked, where they started, and when it was."
+  explanation: "Perhaps nobody is wrong. Only if both mean the same walk at the same speed do you need a third person who has walked it."
 ```
 
 ## Explainer
 
-You've already studied how to find sources and how arguments from authority function — including their weakness: an appeal to authority is only as strong as the authority's actual credibility on the specific question being disputed. Source credibility assessment is what turns a vague appeal to authority into a genuinely persuasive move. The question isn't "is this person credible?" in the abstract — it's "is this person credible about this claim, in this context, at this time?"
+You have found two sources, and they do not say the same. Whom do you believe?
 
-Credibility has several independent dimensions that should be evaluated separately. **Expertise** is domain-specific: a cardiologist is credible on coronary artery disease but not on macroeconomic policy. Check whether the author's training, publications, and professional experience actually align with the claim being made. **Reputation of the publication venue** signals the level of scrutiny the work has undergone: peer-reviewed journals require expert review; op-ed pages require only editorial judgment; personal blogs require nothing. This doesn't make peer review infallible — it makes it a higher bar. **Recency** matters in fast-moving fields (clinical medicine, technology policy) and matters less in stable ones (classical history, pure mathematics). **Conflict of interest** is not an automatic disqualifier but it is a warning flag: a tobacco-funded study on nicotine safety deserves more scrutiny than an independent one, even if the methodology is sound.
+Here is a made-up example. How many people came to the fair in Holt? Source A, the organizer, says 900. Source B, a reporter, says about 400.
 
-**Bias** and **perspective** are different things. Every source has a perspective — a viewpoint from which it sees the world. A conservative think tank and a progressive policy institute both have perspectives, and both can produce credible, well-evidenced work within their frameworks. Bias, in the relevant sense, means systematic distortion: cherry-picking data, misrepresenting opposing views, suppressing contrary evidence. The presence of a perspective is not evidence of bias; you assess bias by examining the reasoning, the evidence selection, and the treatment of counterarguments.
+Your first thought may be that the organizer is exaggerating, for she gains by it. That is possible, but look first.
 
-The most sophisticated skill in source assessment is recognizing **credible disagreement** between sources. When two credible, well-informed experts disagree, the right response is not to pick one and dismiss the other — it's to understand what question they're actually disagreeing about. Often apparent disagreements are really disagreements about values (should we prioritize growth or equity?), methodology (what counts as evidence?), or scope (is this finding generalizable?). Naming the real source of disagreement is more useful than declaring a winner. When you cite sources in your own writing, assessing credibility is not just about protecting yourself from bad sources — it's about representing the actual state of knowledge honestly.
+Fill in four lines for both.
+When? A means both days. B means Saturday at noon.
+What was counted? A counted tickets sold. B counted people seen in the square.
+How do they know? A knows from the cash box. B made a guess from the church tower.
+
+Now they no longer contradict each other. There were 900 tickets in two days, and about 400 people there at one moment.
+
+Your sentence can be:
+“On both days together, 900 tickets were sold; on Saturday at noon a reporter saw about 400 people.”
+
+What gives a reason for trust? The person was there, counted, has the papers or says how they know. Here both have such a reason. What only looks good? A loud “record!”, a colorful poster or a well-known name.
+
+The organizer gains by a high number. That does not make it false. The cash box can be checked.
+
+Sometimes nothing explains the difference, as with two birthdays for one person. Then one is wrong. Look for a third source that did not copy from either.
+
+And always judge for one question. On the number of tickets, the organizer knows best. On whether the fair was fun, ask the guests.

@@ -1,0 +1,594 @@
+{
+ "topic": "polygon-angle-sums",
+ "learner": "self",
+ "understand": {
+  "sum": "a shape with n straight sides has an inside angle sum of (n − 2) · 180°",
+  "why": "lines from one corner cut it into n − 2 triangles",
+  "ext": "going once around, the turns, one exterior angle at each corner, add up to 360°, for every n",
+  "both": "inside and outside angle at a corner make 180°",
+  "regular": "when all angles are equal, divide the sum by n",
+  "concave": "the inside sum also holds for shapes with a dent; there one turn goes the other way and counts as negative"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "finds the angle sum for n sides"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "finds a missing angle in a four-sided shape"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "works with inside and outside sums, backward and in stories, finds slips"
+  },
+  "pencil": {
+   "claim": "explain",
+   "does": "turns a pencil around a shape and explains the 360°"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "counts-the-lines": {
+   "looks": "counts the lines drawn, not the triangles",
+   "suggests": "two lines make three pieces",
+   "next": "count the pieces"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "forgets-the-first-triangle": {
+   "looks": "takes 720° for the sum",
+   "suggests": "a shape with five corners has three triangles",
+   "next": "what is 3 · 180?"
+  },
+  "forgets-the-middle": {
+   "looks": "gives the sum of the corners",
+   "suggests": "the question asks for all angles in the triangles, also those in the middle",
+   "next": "what lies around the middle point?"
+  },
+  "forgets-the-turns": {
+   "looks": "forgets the outside angles",
+   "suggests": "each corner shares its 180° between inside and outside",
+   "next": "what do all turns make together?"
+  },
+  "forgets-to-add-two": {
+   "looks": "gives the number of triangles",
+   "suggests": "a shape has two corners more than triangles",
+   "next": "how many triangles has a square?"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "mixes-up-inside-and-around": {
+   "looks": "mixes up the inside sum and the sum of the turns",
+   "suggests": "the turns always make 360°; the inside sum grows with each corner",
+   "next": "is it about angles inside, or about turning?"
+  },
+  "one-corner-only": {
+   "looks": "gives one corner in place of all",
+   "suggests": "the question asks for all turns together",
+   "next": "how many corners are there?"
+  },
+  "overlooks-the-sum": {
+   "looks": "does not test the sum",
+   "suggests": "the angles must add up to the right number",
+   "next": "what is the sum for seven corners?"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "takes-half-a-turn": {
+   "looks": "takes 180° for once around",
+   "suggests": "once around is 360°",
+   "next": "which way do you look after 180°?"
+  },
+  "thinks-a-dent-changes-it": {
+   "looks": "thinks that a dent changes the sum",
+   "suggests": "a shape with a dent can be cut into just as many triangles",
+   "next": "draw an arrowhead and cut it into two triangles"
+  },
+  "thinks-more-corners-turn-more": {
+   "looks": "thinks that more corners give a larger sum of turns",
+   "suggests": "the turns get smaller as their number grows",
+   "next": "in which direction do you look after one round?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "all-inside-angles",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sumOf"
+    ]
+   }
+  },
+  {
+   "id": "the-missing-corner",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quad"
+    ]
+   }
+  },
+  {
+   "id": "inside-and-around",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "poly",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A shape has five corners and no dent.",
+      "a": "3",
+      "no": {
+       "2": "counts-the-lines",
+       "5": "forgets-to-take-two-away"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A shape has six corners.",
+      "a": "720°",
+      "no": {
+       "1080°": "forgets-to-take-two-away",
+       "900°": "cuts-off-by-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The inside angles add up to 900°.",
+      "a": "7",
+      "no": {
+       "5": "forgets-to-add-two",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You add one more corner to a shape.",
+      "a": "it grows by 180°",
+      "no": {
+       "it stays the same": "mixes-up-inside-and-around",
+       "it grows by 360°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You go once around a shape with 12 corners.",
+      "a": "360°",
+      "no": {
+       "1800°": "mixes-up-inside-and-around",
+       "30°": "one-corner-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A stop sign has eight equal angles.",
+      "a": "135°",
+      "no": {
+       "45°": "gives-the-angle-outside",
+       "180°": "forgets-to-take-two-away"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Every inside angle of a shape is 150°.",
+      "a": "12",
+      "no": {
+       "6": "may-be-guessing",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Every turn along a path is 40°, all steps are equal. You end where you began after one round.",
+      "a": "9",
+      "no": {
+       "14": "may-be-guessing",
+       "18": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Four angles of a five-cornered shape are 100°, 110°, 120° and 90°.",
+      "a": "120°",
+      "no": {
+       "60°": "may-be-guessing",
+       "300°": "forgets-the-first-triangle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A shape with five corners has a dent, like an arrow tail.",
+      "a": "540°",
+      "no": {
+       "less than 540°": "thinks-a-dent-changes-it",
+       "more than 540°": "thinks-a-dent-changes-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A corner of a shape has an inside angle of 230°.",
+      "a": "the shape has a dent there",
+      "no": {
+       "the angle was measured badly": "says-impossible-although-it-works",
+       "the shape has just three corners": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pentagon is cut from its middle point to all five corners.",
+      "a": "900°",
+      "no": {
+       "540°": "forgets-the-middle",
+       "360°": "mixes-up-inside-and-around"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pentagon is cut from its middle point into 5 triangles: 5 · 180 = 900.",
+      "a": "360°",
+      "no": {
+       "180°": "uses-the-wrong-total",
+       "540°": "gives-another-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A hexagon and an octagon",
+      "a": "neither",
+      "no": {
+       "the octagon": "thinks-more-corners-turn-more",
+       "the hexagon": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A shape has inside angles of 90° only.",
+      "a": "4",
+      "no": {
+       "5": "claims-too-much",
+       "any number of them": "claims-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Someone says: “My shape has a sum of 600°.”",
+      "a": "no shape has that",
+      "no": {
+       "it has five corners": "may-be-guessing",
+       "it has six corners": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A regular shape has 5 equal sides and 5 equal angles.",
+      "a": "72°",
+      "no": {
+       "108°": "gives-the-angle-inside",
+       "144°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "At one corner the inside angle is 100°.",
+      "a": "80°",
+      "no": {
+       "100°": "mixes-up-inside-and-around",
+       "260°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A shape has n corners and no dent. At each corner, inside angle and turn make 180°. That is n · 180° in all.",
+      "a": "n · 180° − 360°",
+      "no": {
+       "n · 180° + 360°": "may-be-guessing",
+       "n · 180°": "forgets-the-turns"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1. The shape has 10 corners and no dent.\n2. Lines from one corner cut it into 10 triangles.\n3. The sum is 10 · 180 = 1800.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "forgets-to-take-two-away"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1. A shape has 9 equal angles. Their sum is (9 − 2) · 180 = 1260.\n2. Each angle is 1260 / 7 = 180°.",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "nowhere": "overlooks-the-sum"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1. All angles are 144°.\n2. The turns are 36°.\n3. There are 180 / 36 = 5 corners.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A square, a long rectangle, a kite and an arrowhead",
+      "a": "all have the same",
+      "no": {
+       "the long rectangle": "goes-by-the-look",
+       "the arrowhead": "thinks-a-dent-changes-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The angles of a four-sided shape are x, x, 2x and 2x.",
+      "a": "60°",
+      "no": {
+       "30°": "uses-the-wrong-total",
+       "120°": "gives-another-part"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Three angles of a four-sided shape are 80°, 90° and 100°.",
+      "a": "90°",
+      "no": {
+       "270°": "forgets-to-subtract",
+       "180°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bolt head has six equal angles.",
+      "a": "120°",
+      "no": {
+       "60°": "gives-the-angle-outside",
+       "90°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A robot goes 1 m, turns right by 45°, and does this again and again.",
+      "a": "8",
+      "no": {
+       "4": "takes-half-a-turn",
+       "never": "says-impossible-although-it-works"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A robot goes 1 m, turns right by 100°, and does this 4 times.",
+      "a": "no, it has turned too far",
+      "no": {
+       "yes, four turns are enough": "uses-one-fact-only",
+       "no, it has not turned enough": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Can a shape with 7 corners have seven equal angles of 130°?",
+      "a": "no, the sum would be 910°",
+      "no": {
+       "yes, any angle will do": "overlooks-the-sum",
+       "no, 130° is too large for a corner": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ann cuts ten different pentagons into 3 triangles each.",
+      "a": "the way of cutting always works",
+      "no": {
+       "ten are enough": "takes-examples-for-a-proof",
+       "she measured all angles": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A shape has 20 corners.",
+      "a": "3240°",
+      "no": {
+       "3600°": "forgets-to-take-two-away",
+       "3420°": "cuts-off-by-one"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A regular shape gets more and more corners.",
+      "a": "180°",
+      "no": {
+       "360°": "claims-too-much",
+       "90°": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pencil-around",
+   "can": "pencil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "3",
+      "s": "180°",
+      "k": "1"
+     },
+     {
+      "n": "4",
+      "s": "360°",
+      "k": "2"
+     },
+     {
+      "n": "5",
+      "s": "540°",
+      "k": "3"
+     },
+     {
+      "n": "6",
+      "s": "720°",
+      "k": "4"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a pencil, a ruler, a protractor",
+   "setup": "draw a large shape with {n} corners and no dent, sides of 5 cm or more, no two alike",
+   "ask": "cut it by lines from one corner: how many triangles? ({k}) what is the inside sum? ({s}) | measure the inside angles and add: how close are you? | lay the pencil along one side, push it to the next corner, turn it into the next side; go on until it lies where it began | in which direction does it point now, and how far has it turned in all? | write the turn at each corner beside the inside angle: what do the two make? | explain why the turns make 360° for any number of corners, but the inside sum grows",
+   "watch": [
+    {
+     "see": "the measured sum is a few degrees off",
+     "means": "a protractor is not exact, and small errors add up",
+     "next": "does the cut into triangles depend on measuring?"
+    },
+    {
+     "see": "the pencil is turned by the inside angle",
+     "means": "it must turn from “straight on” into the next side",
+     "next": "make the side a little longer and measure from there"
+    },
+    {
+     "see": "the number of corners is used for the triangles",
+     "means": "the two sides beside the chosen corner need no line",
+     "next": "count the triangles in the drawing"
+    },
+    {
+     "see": "the reason is “it points the same way again”",
+     "means": "that is it: one full turn",
+     "next": "what would happen if you went around twice?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "equal sides and tilings": "regular-polygons"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Internal_and_external_angles"
+ ],
+ "lines": {
+  "poly.i1": "Into how many triangles do lines from one corner cut it? Tap one. Then tap the check mark.",
+  "poly.i1.why": "From one corner you can draw 2 lines, and they make 3 triangles.",
+  "poly.i2": "What do its inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i2.why": "(6 − 2) · 180 = 720.",
+  "poly.i3": "How many corners are there? Tap one. Then tap the check mark.",
+  "poly.i3.why": "900 / 180 = 5 triangles, and 5 + 2 = 7.",
+  "poly.i4": "What happens to the inside sum? Tap one. Then tap the check mark.",
+  "poly.i4.why": "One more corner makes one more triangle.",
+  "poly.i5": "How far do you turn in all? Tap one. Then tap the check mark.",
+  "poly.i5.why": "After one round you look in the same direction again.",
+  "poly.i6": "How large is each inside angle? Tap one. Then tap the check mark.",
+  "poly.i6.why": "(8 − 2) · 180 = 1080, and 1080 / 8 = 135.",
+  "poly.i7": "How many corners does it have? Tap one. Then tap the check mark.",
+  "poly.i7.why": "Each turn is 180 − 150 = 30, and 360 / 30 = 12.",
+  "poly.i8": "How many turns did you make? Tap one. Then tap the check mark.",
+  "poly.i8.why": "360 / 40 = 9.",
+  "poly.i9": "How large is the fifth? Tap one. Then tap the check mark.",
+  "poly.i9.why": "(5 − 2) · 180 = 540, and 540 − 420 = 120.",
+  "poly.i10": "What do the inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i10.why": "It can still be cut into 3 triangles.",
+  "poly.i11": "What does this tell? Tap one. Then tap the check mark.",
+  "poly.i11.why": "Inside angles over 180° point inward.",
+  "poly.i12": "What is the sum of the angles in the 5 triangles? Tap one. Then tap the check mark.",
+  "poly.i12.why": "5 · 180 = 900. The 360° around the middle do not belong to the corners.",
+  "poly.i13": "What do you subtract to get the corner angles? Tap one. Then tap the check mark.",
+  "poly.i13.why": "The angles around the middle point make a full turn. 900 − 360 = 540.",
+  "poly.i14": "Which has the larger sum of turns? Tap one. Then tap the check mark.",
+  "poly.i14.why": "More corners mean smaller turns. The sum stays 360°.",
+  "poly.i15": "How many corners does it have? Tap one. Then tap the check mark.",
+  "poly.i15.why": "Each turn is 90°, and 360 / 90 = 4.",
+  "poly.i16": "What do you say? Tap one. Then tap the check mark.",
+  "poly.i16.why": "600 / 180 is no whole number, but the sum is always a whole number of triangles.",
+  "poly.i17": "How large is each turn? Tap one. Then tap the check mark.",
+  "poly.i17.why": "360 / 5 = 72.",
+  "poly.i18": "How large is the turn there? Tap one. Then tap the check mark.",
+  "poly.i18.why": "180 − 100 = 80.",
+  "poly.i19": "What do the inside angles alone add up to? Tap one. Then tap the check mark.",
+  "poly.i19.why": "The turns take 360° of it. That is the same as (n − 2) · 180°.",
+  "poly.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i20.why": "Lines from one corner make only 8 triangles: 8 · 180 = 1440.",
+  "poly.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i21.why": "There are 9 angles: 1260 / 9 = 140.",
+  "poly.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i22.why": "The turns add up to 360°: 360 / 36 = 10.",
+  "poly.i23": "Which has the largest inside sum? Tap one. Then tap the check mark.",
+  "poly.i23.why": "All have four corners, so 2 · 180 = 360.",
+  "poly.i24": "What is x? Tap one. Then tap the check mark.",
+  "poly.i24.why": "6x = 360, so x = 60.",
+  "poly.i25": "How large is the fourth? Tap one. Then tap the check mark.",
+  "poly.i25.why": "80 + 90 + 100 = 270, and 360 − 270 = 90.",
+  "poly.i26": "How large is each inside angle? Tap one. Then tap the check mark.",
+  "poly.i26.why": "720 / 6 = 120.",
+  "poly.i27": "After how many turns is it back at the start? Tap one. Then tap the check mark.",
+  "poly.i27.why": "360 / 45 = 8.",
+  "poly.i28": "Does it close a shape with four corners? Tap one. Then tap the check mark.",
+  "poly.i28.why": "4 · 100 = 400, but once around is 360°.",
+  "poly.i29": "What do you say? Tap one. Then tap the check mark.",
+  "poly.i29.why": "(7 − 2) · 180 = 900, but 7 · 130 = 910.",
+  "poly.i30": "What makes it sure for every pentagon? Tap one. Then tap the check mark.",
+  "poly.i30.why": "The reason lies in the cut, not in the number of examples.",
+  "poly.i31": "What do its inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i31.why": "18 · 180 = 3240.",
+  "poly.i32": "What does each inside angle come close to? Tap one. Then tap the check mark.",
+  "poly.i32.why": "The turn at each corner, 360° divided by n, gets smaller and smaller."
+ }
+}

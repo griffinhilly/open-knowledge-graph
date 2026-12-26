@@ -1,0 +1,971 @@
+{
+ "topic": "searle-illocutionary-acts",
+ "learner": "self",
+ "understand": {
+  "q": "what are the kinds of things that one does in speaking, and how do they differ?",
+  "two": "each such act has a matter (what is spoken of) and a force (what is done with it: stated, asked, ordered, promised); one can change the one and keep the other",
+  "five": "John Searle's five kinds (1975): statements (assertives), requests and orders (directives), promises (commissives), thanks, regret, joy (expressives), declarations",
+  "fit": "direction of fit: with a statement the words must fit the world; with a request or a promise the world is to come to fit the words; a declaration does both at once; with thanks nothing has to be adjusted",
+  "list": "picture for it: the shopping list and the list of somebody who only notes what is in the cart (after Elizabeth Anscombe)",
+  "word": "illocutionary act: what one does in saying something",
+  "twin": "austin-speech-acts: when an act comes off; explicit-performatives: how one names it; perlocutionary-effects: what comes of it; here: the kinds"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "tells matter and act apart in pairs of sentences"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "says what has to fit what"
+  },
+  "five": {
+   "claim": "produce",
+   "does": "makes five kinds of acts out of one matter"
+  },
+  "lists": {
+   "claim": "transfer",
+   "does": "uses the idea of the two lists on new cases"
+  }
+ },
+ "errors": {
+  "sees-another-act": {
+   "looks": "says that only the act is different",
+   "suggests": "the two sentences do sound different in what they want",
+   "next": "ask: is it about the same person and the same deed?"
+  },
+  "sees-another-matter": {
+   "looks": "says that only the matter is different",
+   "suggests": "other things turn up in the second sentence",
+   "next": "ask: is it both times a question, an order, a promise?"
+  },
+  "sees-both-change": {
+   "looks": "says that both are different",
+   "suggests": "the two sentences look quite unlike",
+   "next": "leave the words aside: who does what? and what does the speaker do with it?"
+  },
+  "lets-the-words-adjust": {
+   "looks": "says that the words have to fit",
+   "suggests": "the sentence speaks of something in the world",
+   "next": "ask: would one say “that is false,” or “do it, then”?"
+  },
+  "lets-the-world-adjust": {
+   "looks": "says that the world has to fit",
+   "suggests": "something could be done about it",
+   "next": "ask: does somebody owe a deed because of the sentence?"
+  },
+  "lets-saying-do-it": {
+   "looks": "says that saying makes it so",
+   "suggests": "it sounds certain",
+   "next": "ask: would it be so if nobody had said it?"
+  },
+  "sees-no-adjusting": {
+   "looks": "says that neither has to adjust",
+   "suggests": "the sentence sounds friendly or finished",
+   "next": "ask: is the matter taken for granted, or claimed, or asked for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-sentences-side-by-side",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pai",
+    "groups": {
+     "f": "only what is done: the same matter, another act",
+     "c": "only the matter: the same act about something else",
+     "d": "both: another matter and another act"
+    },
+    "items": [
+     {
+      "t": "“Leo is feeding the goat.”\n“Is Leo feeding the goat?”",
+      "g": "f",
+      "w": "r1",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Leo, feed the goat!”\n“Leo, you might feed the goat, if you like.”",
+      "g": "f",
+      "w": "r2",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“I will wash the cups.” (a promise)\n“Will I wash the cups?” (to himself, unsure)",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Mia, close the gate!”\n“Mia has closed the gate.”",
+      "g": "f",
+      "w": "r4",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“You are late.” (a statement)\n“Are you late?”",
+      "g": "f",
+      "w": "r5",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“If only it snowed!”\n“It is snowing.”",
+      "g": "f",
+      "w": "r6",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Omar will sing tonight.”\n“Omar, please sing tonight!”",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Sorry that I broke the jar.”\n“I broke the jar.”",
+      "g": "f",
+      "w": "r8",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“You may take the boat.”\n“Take the boat!”",
+      "g": "f",
+      "w": "r9",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“I bet that the red snail wins.”\n“Does the red snail win?”",
+      "g": "f",
+      "w": "r10",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Tess won the cup.”\n“Congratulations on winning the cup, Tess!”",
+      "g": "f",
+      "w": "r11",
+      "e": {
+       "c": "sees-another-matter",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Leo is feeding the goat.”\n“Mia is reading a map.”",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Is the pond deep?”\n“Is the soup ready?”",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Shut the window!”\n“Bring the ladder!”",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“I promise to write.”\n“I promise to water the fern.”",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Thanks for the ride.”\n“Thanks for the plums.”",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“I warn you of the ice.”\n“I warn you of the bull.”",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“If only Grandma were here!”\n“If only it were Friday!”",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Sorry about the noise.”\n“I apologize for the stain.”",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“You may take the boat.”\n“Pick as many plums as you like.”",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“I bet that the red snail wins.”\n“I bet that it rains by noon.”",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“It would be wise to call first.”\n“If I were you, I would take a coat.”",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "f": "sees-another-act",
+       "d": "sees-both-change"
+      }
+     },
+     {
+      "t": "“Leo is feeding the goat.”\n“Is the soup ready?”",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“Shut the window!”\n“I promise to write.”",
+      "g": "d",
+      "w": "r24",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“Thanks for the ride.”\n“Is it Friday?”",
+      "g": "d",
+      "w": "r25",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“The pond is frozen.”\n“Bring the ladder!”",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“If only it snowed!”\n“You may take the boat.”",
+      "g": "d",
+      "w": "r27",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“I warn you of the bull.”\n“Sorry about the stain.”",
+      "g": "d",
+      "w": "r28",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“Did Kim call?”\n“Water the fern!”",
+      "g": "d",
+      "w": "r29",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“I bet that it rains by noon.”\n“Tess has a new drum.”",
+      "g": "d",
+      "w": "r30",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“Congratulations on the cup!”\n“How deep is the pond?”",
+      "g": "d",
+      "w": "r31",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“I will wash the cups, you have my word.”\n“The bull is loose!”",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     },
+     {
+      "t": "“Welcome to our house!”\n“The train leaves at six.”",
+      "g": "d",
+      "w": "r33",
+      "e": {
+       "f": "sees-another-act",
+       "c": "sees-another-matter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-has-to-fit-what",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "w": "the words have to fit the world",
+     "o": "the world is to come to fit the words",
+     "s": "saying it makes it so",
+     "n": "neither: a feeling about something that is already the case"
+    },
+    "items": [
+     {
+      "t": "“There are nine boats in the harbor.”",
+      "g": "w",
+      "w": "r1",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“The bakery on Mill Street shuts at six.”",
+      "g": "w",
+      "w": "r2",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“I believe that the goat got out through the hedge.”",
+      "g": "w",
+      "w": "r3",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Yesterday Ada painted the gate.”",
+      "g": "w",
+      "w": "r4",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“It is going to snow tonight.”",
+      "g": "w",
+      "w": "r5",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“This key is the one for the cellar.”",
+      "g": "w",
+      "w": "r6",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Whales breathe air.”",
+      "g": "w",
+      "w": "r7",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“The guide told us that the cave is dry.”",
+      "g": "w",
+      "w": "r8",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Kim's kite is caught in the oak.”",
+      "g": "w",
+      "w": "r9",
+      "e": {
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Please bring in the chairs before it rains.”",
+      "g": "o",
+      "w": "r10",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“I will bake the bread for Sunday, I promise.”",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "A shopping list in Dad's hand: “milk, plums, soap”",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Everybody off the ice!”",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“We swear to give the boat back on Friday.”",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Would you hold the door for me?”",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "A recipe: “Stir until the sauce is smooth.”",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“You had better take the earlier train.”",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“I will be your partner at the dance, you can count on me.”",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "s": "lets-saying-do-it",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The host of the quiz: “This round is closed.”",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The referee: “That goal does not count.”",
+      "g": "s",
+      "w": "r20",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The founders of the club: “Our club is to be called the Owls.”",
+      "g": "s",
+      "w": "r21",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The boss: “You have the job.”",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The judge, after the hearing: “You are free to go.”",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The jury: “First prize goes to number 12.”",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The chess player to his opponent: “I resign.”",
+      "g": "s",
+      "w": "r25",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The teacher, making teams: “You three are the blue team.”",
+      "g": "s",
+      "w": "r26",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "The umpire: “Out!”",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "n": "sees-no-adjusting"
+      }
+     },
+     {
+      "t": "“Thank you for carrying my bag.”",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“I am so sorry that I forgot your birthday.”",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“Congratulations on your new sister!”",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“How sad that the old oak fell.”",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“What a pity about your kite!”",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“Well done, all of you!”",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“I am glad that you are back.”",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“My sympathy, I know how you loved the cat.”",
+      "g": "n",
+      "w": "r35",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     },
+     {
+      "t": "“Bravo for the drummer!”",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "w": "lets-the-words-adjust",
+       "o": "lets-the-world-adjust",
+       "s": "lets-saying-do-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-matter-five-acts",
+   "can": "five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Kai / to open the cage",
+      "x": "statement: “Kai is opening the cage.”\nrequest: “Kai, please open the cage.”\npromise: “I will open it,” says Kai.\nthanks: “Thank you for opening it.”\ndeclaration: “I hereby put Kai in charge of the cage.”"
+     },
+     {
+      "m": "Rosa / to be captain",
+      "x": "statement: “Rosa is captain.”\nrequest: “Rosa, be our captain!”\npromise: “I will be your captain,” says Rosa.\ngood wishes: “Congratulations, captain!”\ndeclaration: “Rosa is captain from now on,” says the coach."
+     },
+     {
+      "m": "the neighbor / to cut the hedge",
+      "x": "statement: “He is cutting the hedge.”\nrequest: “Would you cut the hedge?”\npromise: “I will cut it on Friday.”\nthanks: “How nice, the hedge is cut!”\ndeclaration: “The job of the hedge is yours,” says the garden club."
+     },
+     {
+      "m": "Ina / to sing the first song",
+      "x": "statement: “Ina sings first.”\nrequest: “Ina, please go first.”\npromise: “I will go first,” says Ina.\nregret: “Too bad that Ina sang first.”\ndeclaration: “Ina goes first,” decides the director."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a person and a deed: {m}",
+   "ask": "write five sentences on it, one of each kind that John Searle listed: statement, request, promise, feeling (thanks, regret, joy), declaration | compare: {x} | which two can use exactly the same words? how would a listener tell them apart? | who may make the declaration, and who may not? | write beside each what a listener may now rely on or has to do | which of the five was the hardest? why?",
+   "watch": [
+    {
+     "see": "the declaration sounds like a statement",
+     "means": "it often does",
+     "next": "ask: did the thing become so only through these words?"
+    },
+    {
+     "see": "you have two requests",
+     "means": "an order and a tip belong to the same kind",
+     "next": "change the speaker: let the person promise it"
+    },
+    {
+     "see": "no feeling fits",
+     "means": "the deed has to be over for thanks or regret",
+     "next": "let a day go by in your story"
+    },
+    {
+     "see": "somebody who has no right makes the declaration",
+     "means": "then nothing has happened",
+     "next": "give the job to the coach, the boss or the group"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-two-lists",
+   "can": "lists",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "at the market: Dad has a shopping list, a neighbor writes down what he puts into his cart",
+      "x": "Dad's list says soap, the cart holds soup: Dad must put it right in the cart; if the neighbor's list is wrong, the neighbor must put it right on the paper"
+     },
+     {
+      "w": "at the theater: the director has a plan of who stands where, a reporter notes who stood where",
+      "x": "plan and stage differ: the actors have to move; note and stage differ: the reporter has to cross something out"
+     },
+     {
+      "w": "in the garden: Ada draws where the beds are to go, Ben draws the garden as it is",
+      "x": "Ada's drawing and the garden differ: she digs; Ben's drawing and the garden differ: he erases"
+     },
+     {
+      "w": "on a trip: Mom has a timetable that she made for the family, Kai keeps a diary",
+      "x": "the family is late: they have to hurry; the diary is wrong: Kai has to correct it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two papers about the same thing: {w}",
+   "ask": "suppose that both papers hold the same words | now one of them does not match what has happened: what must be changed, the paper or the world? answer for each | compare: {x} | write a sentence of your own that is like the first paper and one that is like the second | now a third kind, for which saying makes it so: who has to speak? | which kind is a promise? which is a forecast? write why",
+   "watch": [
+    {
+     "see": "both papers seem to be the same",
+     "means": "the words are; the job is not",
+     "next": "ask: who has made a mistake if they do not match?"
+    },
+    {
+     "see": "you would always change the paper",
+     "means": "then nobody would ever have to keep a promise",
+     "next": "think of a plan that somebody relies on"
+    },
+    {
+     "see": "the third kind works for anybody in your example",
+     "means": "try it: say “School is out for today”",
+     "next": "write who has the right to say it"
+    },
+    {
+     "see": "a forecast seems to be a promise",
+     "means": "both are about tomorrow",
+     "next": "ask: does the speaker have to bring it about?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Searle's conditions for a promise": "austin-speech-acts has the failures",
+  "the notation F(p)": "only as matter and force in words",
+  "whether a judge's verdict also states something": "left out: Searle gives it a double fit"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/",
+  "https://plato.stanford.edu/entries/pragmatics/"
+ ],
+ "lines": {
+  "pai": "each sentence speaks of something and does something with it. What is different in the two?",
+  "pai.f": "the same person and the same deed, but once stated, once asked, once ordered ...",
+  "pai.c": "twice a question, twice an order, twice a promise, but about different things",
+  "pai.d": "neither the matter nor the act stays the same",
+  "pai.r1": "Leo and the goat both times; stated, then asked",
+  "pai.r2": "an order, then a suggestion",
+  "pai.r3": "the same person washes; promised, then asked",
+  "pai.r4": "the same gate and the same Mia; ordered, then reported",
+  "pai.r5": "the same lateness; stated, then asked",
+  "pai.r6": "the same snow; wished for, then stated",
+  "pai.r7": "Omar sings, both times; predicted, then requested",
+  "pai.r8": "the same jar and the same deed; an apology, then a plain statement",
+  "pai.r9": "the boat, both times; permitted, then ordered",
+  "pai.r10": "the red snail's victory; a bet, then a question",
+  "pai.r11": "the same win; stated, then a good wish",
+  "pai.r12": "two statements",
+  "pai.r13": "two questions",
+  "pai.r14": "two orders",
+  "pai.r15": "two promises",
+  "pai.r16": "twice thanks, for different things",
+  "pai.r17": "two warnings",
+  "pai.r18": "two wishes",
+  "pai.r19": "two apologies in different words",
+  "pai.r20": "two permissions",
+  "pai.r21": "two bets",
+  "pai.r22": "two pieces of advice",
+  "pai.r23": "a statement about Leo, a question about soup",
+  "pai.r24": "an order about a window, a promise about a letter",
+  "pai.r25": "thanks, and a question about something else",
+  "pai.r26": "a statement about a pond, an order about a ladder",
+  "pai.r27": "a wish about snow, a permission about a boat",
+  "pai.r28": "a warning, and an apology for something else",
+  "pai.r29": "a question about Kim, an order about a plant",
+  "pai.r30": "a bet about rain, a statement about a drum",
+  "pai.r31": "a good wish, and a question about a pond",
+  "pai.r32": "a promise about cups, a warning about a bull",
+  "pai.r33": "a greeting, and a statement about a train",
+  "fit": "words and world should match. Which of the two has to adjust?",
+  "fit.w": "if they do not match, the sentence was mistaken: statements, reports, guesses",
+  "fit.o": "if they do not match, somebody still has to do something: requests, orders, promises",
+  "fit.s": "words and world match at the moment of saying, if the right person says it: declarations",
+  "fit.n": "thanks, regret and good wishes take the matter for granted",
+  "fit.r1": "if there are ten, the sentence has to be corrected",
+  "fit.r2": "a statement: it has to match the bakery",
+  "fit.r3": "a guess about what happened",
+  "fit.r4": "a report: true or false",
+  "fit.r5": "a forecast; if it does not snow, the forecast was wrong",
+  "fit.r6": "one tries it, and the sentence stands or falls",
+  "fit.r7": "it has to match the whales, and it does",
+  "fit.r8": "a report on what the guide said",
+  "fit.r9": "a look at the oak decides",
+  "fit.r10": "the chairs are out; the listener is to change that",
+  "fit.r11": "the speaker is to make it so",
+  "fit.r12": "the cart is to come to fit the list",
+  "fit.r13": "the ice has to become empty",
+  "fit.r14": "whoever swears has to bring it about",
+  "fit.r15": "the listener is to do it",
+  "fit.r16": "the cook is to make it so",
+  "fit.r17": "advice: the listener's deed would fit the words",
+  "fit.r18": "the speaker owes the deed",
+  "fit.r19": "With these words it is closed.",
+  "fit.r20": "from then on it does not count",
+  "fit.r21": "from this moment it bears the name",
+  "fit.r22": "with this the person has it",
+  "fit.r23": "the words themselves set the person free",
+  "fit.r24": "with the verdict number 12 has won it",
+  "fit.r25": "the game is over with these words",
+  "fit.r26": "now they are the blue team",
+  "fit.r27": "in the game the call makes it so",
+  "fit.r28": "the carrying is over; the speaker is glad of it",
+  "fit.r29": "that it was forgotten is taken for granted",
+  "fit.r30": "the sister is here, and the speaker shares in the joy",
+  "fit.r31": "the oak has fallen; regret goes with it",
+  "fit.r32": "the kite is torn already",
+  "fit.r33": "praise for something that is done",
+  "fit.r34": "the return is taken for granted",
+  "fit.r35": "shares in the grief over what has happened",
+  "fit.r36": "joy over a performance that one has heard"
+ }
+}

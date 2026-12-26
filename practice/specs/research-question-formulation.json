@@ -1,0 +1,964 @@
+{
+ "topic": "research-question-formulation",
+ "learner": "self",
+ "understand": {
+  "what": "a research question asks something you do not know yet and can find out with your time and sources",
+  "big": "too big: you would need a whole book; cut it by place, time, group or one side of the matter",
+  "small": "too small: one look into a book answers it; ask how, why, or compare",
+  "loaded": "loaded: it has its answer built in; ask it so that you could be surprised",
+  "thesis": "the question comes first; the thesis is the answer you give after looking",
+  "sources": "test: can you name two places where an answer could stand?",
+  "change": "questions change while you read, and that is normal; one step at a time",
+  "count": "a small question of your own that you can really answer is worth more than a grand one"
+ },
+ "can": {
+  "fit": {
+   "claim": "explain",
+   "does": "judges whether a question fits a short report"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "changes the question by one step after a first find"
+  },
+  "ten": {
+   "claim": "produce",
+   "does": "makes many questions from one thing and cuts one to size"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests a question against two finds and rewrites it"
+  }
+ },
+ "errors": {
+  "fit-as-b": {
+   "looks": "finds it too big",
+   "suggests": "it asks “how” or “why”",
+   "next": "are place, time or group already cut down?"
+  },
+  "fit-as-l": {
+   "looks": "thinks that one look is enough",
+   "suggests": "it is short and exact",
+   "next": "would the answer be one word or one number?"
+  },
+  "fit-as-a": {
+   "looks": "thinks that the answer is built in",
+   "suggests": "one can guess which way it leans",
+   "next": "is there a judgment in it that nobody has shown yet?"
+  },
+  "fit-as-f": {
+   "looks": "thinks that it fits",
+   "suggests": "it sounds like a real question",
+   "next": "could you answer it in three pages, and not in one line?"
+  },
+  "jumps-away": {
+   "looks": "chooses a question on another matter",
+   "suggests": "it is a good question",
+   "next": "what of your find is still in it?"
+  },
+  "stays-too-wide": {
+   "looks": "chooses a question that is still too big, or grew bigger",
+   "suggests": "it holds everything",
+   "next": "would it fit three pages?"
+  },
+  "turns-into-an-answer": {
+   "looks": "chooses a sentence or question that already judges",
+   "suggests": "it sounds decided",
+   "next": "could you still be surprised?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-question-carries",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "b": "Too big for three pages",
+     "l": "One look answers it",
+     "a": "It holds its answer already",
+     "f": "It fits"
+    },
+    "items": [
+     {
+      "t": "How did ships change the world?",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why do people make music?",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What is the history of glass?",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How do animals talk to each other?",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What makes a story good?",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How has farming changed?",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why do cities look the way they do?",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What do people all over the world eat for breakfast, and why?",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How does weather shape our lives?",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "l": "fit-as-l",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "When was the Alder bridge opened?",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How many keys does a modern piano usually have?",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Who wrote the play that our school put on last year?",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Is a whale a mammal?",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How long is the longest river in our state?",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Did Alder have a train station in 1900?",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What is the capital of Mongolia?",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "In which year did the mill close?",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How many moons does Mars have?",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "b": "fit-as-b",
+       "a": "fit-as-a",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why is reading on paper so much better than on a screen?",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How did the greedy mill owner ruin the village?",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why was the old theater a mistake?",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What proves that our town had the best bakers?",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why does nobody care about the canal anymore?",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How do phones destroy friendships?",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why did the people of Alder foolishly tear down the gate?",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "Why are cats smarter than dogs?",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "How did the new road make life better for everybody?",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "f": "fit-as-f"
+      }
+     },
+     {
+      "t": "What did Alder gain and lose when the mill closed in 1931?",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "How did the games in our school yard change between our grandparents’ time and ours?",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "How do two newspapers of 1931 report the closing of the mill?",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "How does the author of this story show that the narrator is lying?",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "What do the names of the streets in Alder’s old town tell about its trades?",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "How did the ferry change the market days in Alder between 1890 and 1910?",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "Which reasons did people give for and against the new pool, and which were heard?",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "In what ways do three recipes for the same bread from 1900, 1950 and today differ?",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     },
+     {
+      "t": "How do the swifts on our school building spend an hour in June?",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "b": "fit-as-b",
+       "l": "fit-as-l",
+       "a": "fit-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-next-question",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Question: How did Alder change?\nFound: Most sources tell of the mill that closed in 1931.",
+      "a": "What changed in Alder when the mill closed?",
+      "no": {
+       "How do towns change, in Europe and elsewhere, and what drives them?": "stays-too-wide",
+       "Who invented the mill?": "jumps-away"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Question: Why did the mill close?\nFound: One paper blames the owner, another the new road.",
+      "a": "Which reasons do the two papers give, and how do they back them up?",
+      "no": {
+       "How did the owner’s greed ruin the mill and the village around it?": "turns-into-an-answer",
+       "Why do mills and factories close?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Question: How do crows think?\nFound: Many tests are about how crows count.",
+      "a": "How do researchers test whether crows can count?",
+      "no": {
+       "How do birds think and feel, alone and in flocks, at home and abroad?": "stays-too-wide",
+       "Where do crows sleep in winter?": "jumps-away"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Question: When was the bridge built?\nFound: In 1902, after thirty years of quarrel.",
+      "a": "Why did it take thirty years until the bridge was built?",
+      "no": {
+       "When was the next bridge over the river built, how long is it, and how many arches does it have?": "jumps-away",
+       "Why was the quarrel so silly?": "turns-into-an-answer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Question: Is the song old?\nFound: It was first printed in 1840, with other words.",
+      "a": "How did the words of the song change after 1840?",
+      "no": {
+       "How do songs change on their way from mouth to mouth over the centuries?": "stays-too-wide",
+       "Who sings the song best today?": "jumps-away"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Question: What did sailors eat?\nFound: The cook’s book of one ship, from 1851.",
+      "a": "What does this cook’s book tell about meals on board?",
+      "no": {
+       "What did people eat in the 19th century, at sea, on land, in towns and on farms?": "stays-too-wide",
+       "Why was the food on ships so awful?": "turns-into-an-answer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Question: How does the hero change?\nFound: In each part he speaks another way to his sister.",
+      "a": "What do his talks with his sister show about how he changes?",
+      "no": {
+       "How do heroes change in novels?": "stays-too-wide",
+       "How old is the author’s sister?": "jumps-away"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Question: Why do people move?\nFound: Your neighbors came in 1998, when the port was enlarged.",
+      "a": "What drew people to our street when the port was enlarged?",
+      "no": {
+       "Why have people moved at all times, and what have they hoped to find?": "stays-too-wide",
+       "How is a port enlarged?": "jumps-away"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Question: Do pupils like the library?\nFound: Most like it but seldom go.",
+      "a": "What keeps pupils who like the library from going there?",
+      "no": {
+       "Why are pupils too lazy for the library?": "turns-into-an-answer",
+       "How many libraries are there in the country, and which of them is the largest?": "jumps-away"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Question: What is a fair game?\nFound: In your class, people quarrel over how teams are chosen.",
+      "a": "Which ways of choosing teams does our class find fair, and why?",
+      "no": {
+       "What is justice, and has it been the same at all times?": "stays-too-wide",
+       "Which game has the oldest rules?": "jumps-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Question: How did people tell the time in the past?\nFound: Alder’s bell rang seven times a day.",
+      "a": "What did the seven rings tell the people of Alder?",
+      "no": {
+       "How has mankind measured time from the first shadow stick to the clocks of today?": "stays-too-wide",
+       "How much does a bell weigh?": "jumps-away"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Question: Which bread is the best?\nFound: Testers did not agree; crust mattered to some, crumb to others.",
+      "a": "What do testers look for when they judge a bread?",
+      "no": {
+       "Why is bread with a crust the best?": "turns-into-an-answer",
+       "How has bread been made since the beginning?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Question: Why is the statue on the square?\nFound: Nobody knows; it was moved twice.",
+      "a": "Where did the statue stand before, and why was it moved?",
+      "no": {
+       "Why are there statues at all, and what have people wanted to say with them?": "stays-too-wide",
+       "Who cleans the square?": "jumps-away"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Question: How did the war change families?\nFound: Forty letters from one family lie in the museum.",
+      "a": "What do these forty letters tell about one family’s daily life?",
+      "no": {
+       "How do wars change people, their homes, their work and their way of thinking?": "stays-too-wide",
+       "How did the mail work back then?": "jumps-away"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Question: Does music help with learning?\nFound: For dull work yes, for reading rather not.",
+      "a": "With which kinds of homework does music help or hinder?",
+      "no": {
+       "How does music work on human beings?": "stays-too-wide",
+       "Why is it wrong to learn with music?": "turns-into-an-answer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Question: Who built the old wall?\nFound: Nobody knows; the stones come from two quarries.",
+      "a": "What do the two kinds of stone tell about how the wall was built?",
+      "no": {
+       "Who built the walls of Europe, when, against whom, and with whose money?": "stays-too-wide",
+       "How does a quarry work today?": "jumps-away"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Question: How is the poem built?\nFound: Each verse is one line shorter than the one before.",
+      "a": "What does it do to the poem that its verses grow shorter?",
+      "no": {
+       "Why is it the finest poem of its time?": "turns-into-an-answer",
+       "How are poems built, from the first songs to the present day?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Question: How do ads work?\nFound: You collected 20 cereal boxes.",
+      "a": "How do these 20 boxes try to catch the eye?",
+      "no": {
+       "How do ads trick helpless people who cannot defend themselves against them?": "turns-into-an-answer",
+       "How is cereal made?": "jumps-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Question: Why did the club split?\nFound: Two old members tell it in opposite ways.",
+      "a": "Where do the two accounts differ, and what could settle it?",
+      "no": {
+       "Which of the two is lying?": "turns-into-an-answer",
+       "Why do clubs split up?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Question: What did people here do on Sundays?\nFound: Photos from 1920 to 1930 show the river.",
+      "a": "What did people do by the river on Sundays in the 1920s?",
+      "no": {
+       "How do people spend their free time, and how has it changed since the invention of the machine?": "stays-too-wide",
+       "What does a camera from 1920 cost?": "jumps-away"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Question: How deep is the lake?\nFound: 31 meters now; 38 meters in 1950.",
+      "a": "Why is the lake shallower than in 1950?",
+      "no": {
+       "How deep are other lakes?": "jumps-away",
+       "How do lakes come into being and vanish?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Question: Why do we have a school bell?\nFound: Ten schools nearby have given theirs up.",
+      "a": "What changed at a school that gave up its bell?",
+      "no": {
+       "Why are school bells harmful?": "turns-into-an-answer",
+       "How have schools changed over the last two hundred years?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Question: How was the tunnel dug?\nFound: From both sides, and the halves met.",
+      "a": "How did the diggers make sure that both halves met?",
+      "no": {
+       "How are tunnels, bridges and dams built?": "stays-too-wide",
+       "Where does the longest road in the country lead?": "jumps-away"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Question: What do bees do in winter?\nFound: They stay together in a ball and take turns outside.",
+      "a": "How does the ball keep the bees warm?",
+      "no": {
+       "How do all insects get through the winter, from ants to moths and beetles?": "stays-too-wide",
+       "Who sells the best honey?": "jumps-away"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Question: Is the diary real?\nFound: The paper is from 1890, but one word first shows up in 1925.",
+      "a": "How can the late word in the diary be explained?",
+      "no": {
+       "Why did the forger make such a stupid mistake?": "turns-into-an-answer",
+       "How is paper made?": "jumps-away"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Question: Where do our town’s names come from?\nFound: Six street names have to do with fish.",
+      "a": "What do the six fish names say about the old harbor quarter?",
+      "no": {
+       "Where do names come from, of people, places, plants and stars?": "stays-too-wide",
+       "Which fish live in the river today?": "jumps-away"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Question: Why do people climb mountains?\nFound: The hut’s guest book from 1960, with reasons in it.",
+      "a": "Which reasons did guests write into the hut’s book in 1960?",
+      "no": {
+       "Why do people seek danger on mountains, on the water and in the air?": "stays-too-wide",
+       "How is a mountain hut built?": "jumps-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Question: What does the painter want to say?\nFound: He painted the same window eleven times.",
+      "a": "What changes from one window picture to the next?",
+      "no": {
+       "Why is he the best painter of windows?": "turns-into-an-answer",
+       "What does art want to say?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Question: How did the fire start?\nFound: That was never cleared up; the town changed its building rules after it.",
+      "a": "How did the town’s building rules change after the fire?",
+      "no": {
+       "Who was to blame for the fire?": "turns-into-an-answer",
+       "How do fires start in wooden houses, forests, factories and ships?": "stays-too-wide"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Question: Do people here still speak the old dialect?\nFound: Older people do; the young know single words.",
+      "a": "Which words of the dialect do young people still know, and from whom?",
+      "no": {
+       "Why are the young ashamed of the dialect?": "turns-into-an-answer",
+       "How do languages die?": "stays-too-wide"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-questions-one-thing",
+   "can": "ten",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a spoon"
+     },
+     {
+      "o": "the sign on a street near you"
+     },
+     {
+      "o": "an old photo or postcard"
+     },
+     {
+      "o": "a coin"
+     },
+     {
+      "o": "the label in a piece of clothing"
+     },
+     {
+      "o": "a game with a ball"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock; {o} or a picture of it",
+   "setup": "your thing: {o}",
+   "ask": "write ten questions about it in five minutes; do not judge yet | mark them: 1 for “one look answers it,” B for “too big,” J for “holds a judgment” | choose one that you would really like to know | cut or widen it: add a place, a time, a group; or turn “when” into “why then” | write below it two places where an answer could stand, and one word that you would search for | check three marks: it cannot be answered with one word; it could turn out otherwise than you think; you named two places to look | look for ten minutes and write down one thing you found; does the question stay as it is?",
+   "watch": [
+    {
+     "see": "all ten can be looked up",
+     "means": "“what” and “when” come first",
+     "next": "begin three with “how,” “why” or “what changed”"
+    },
+    {
+     "see": "your question is still very large",
+     "means": "it has no place and no time",
+     "next": "where? when? for whom?"
+    },
+    {
+     "see": "you know the answer already",
+     "means": "then it is a check, not a search",
+     "next": "what would surprise you?"
+    },
+    {
+     "see": "you find nothing in ten minutes",
+     "means": "other words may be used for it",
+     "next": "try a wider word, or ask somebody at a library"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "question-under-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why did everybody love the old tram in Alder?",
+      "f": "a letter of 1928: “It rattles so that my hat falls off.” / the count of riders: 4,000 a day, and 900 in its last year",
+      "g": "what did riders praise and dislike about the tram, and why did their number fall?"
+     },
+     {
+      "q": "How do people celebrate?",
+      "f": "a list of the festivals in Alder in 1950 / a talk with the woman who plans the harbor festival today",
+      "g": "how does the harbor festival today differ from that of 1950?"
+     },
+     {
+      "q": "Is the lighthouse still in use?",
+      "f": "a page of the harbor office: “light on every night, no keeper since 1984” / a memory of the last keeper",
+      "g": "what changed at the lighthouse when it no longer had a keeper?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q}\nyour first two finds, invented: {f}",
+   "ask": "what is wrong with the question: too big, one look, or a judgment inside? write it down | write what each find tells that you did not expect | write a new question that both finds help with | compare: {g} yours may be another one | write what you would need next: a number, a person, a picture or a text? | write one possible answer and its opposite; both must be thinkable | check three marks: the new question has a place or a time; no judging word is in it; both finds are of use",
+   "watch": [
+    {
+     "see": "the new question fits only one find",
+     "means": "the other one may be the more interesting",
+     "next": "where do the two rub against each other?"
+    },
+    {
+     "see": "you wrote an answer instead of a question",
+     "means": "that will be your thesis, later",
+     "next": "put “how” or “why” in front of it and leave the end open"
+    },
+    {
+     "see": "your question differs from the one given",
+     "means": "there are many good ones",
+     "next": "test it with the three marks"
+    },
+    {
+     "see": "the opposite is not thinkable",
+     "means": "the answer is built in",
+     "next": "which word gives it away?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "topic, claim and thesis": "thesis-statements",
+  "fair wording of survey questions": "not here",
+  "judging sources": "evaluating-source-credibility-online"
+ },
+ "sources": [
+  "GMU Writing Center, “How to Write a Research Question” (opened): clear, focused, concise, complex, arguable",
+  "all towns, books and findings are ours and invented"
+ ],
+ "lines": {
+  "fit": "You have two weeks, a library and three pages. What about this question?",
+  "fit.b": "a whole shelf could not answer it",
+  "fit.l": "a number, a name or yes and no",
+  "fit.a": "it takes for granted what should be found out",
+  "fit.f": "open, cut to size, with places to look",
+  "fit.b1": "All ships, all times, the whole world.",
+  "fit.b2": "All people of all times.",
+  "fit.b3": "Several thousand years of it.",
+  "fit.b4": "There are far too many kinds of animals.",
+  "fit.b5": "All stories and all readers.",
+  "fit.b6": "Neither place nor time is named.",
+  "fit.b7": "Every city has reasons of its own.",
+  "fit.b8": "The whole world is too much for three pages.",
+  "fit.b9": "“Weather” and “lives” hold nearly everything.",
+  "fit.l1": "One date.",
+  "fit.l2": "One number: 88.",
+  "fit.l3": "One name.",
+  "fit.l4": "Yes, and that is all.",
+  "fit.l5": "One number from an atlas.",
+  "fit.l6": "A yes or a no.",
+  "fit.l7": "One word.",
+  "fit.l8": "One year.",
+  "fit.l9": "Two; the search is over.",
+  "fit.a1": "“So much better” has not been shown yet.",
+  "fit.a2": "“Greedy” and “ruin” are judgments before the search.",
+  "fit.a3": "That it was one is taken for granted.",
+  "fit.a4": "It looks only for proof, never for doubt.",
+  "fit.a5": "Perhaps somebody does.",
+  "fit.a6": "It is not asked whether they do.",
+  "fit.a7": "“Foolishly” is an answer already.",
+  "fit.a8": "One would first have to ask whether they are.",
+  "fit.a9": "“Better” and “everybody” are settled in advance.",
+  "fit.f1": "One place, one event, two sides.",
+  "fit.f2": "You can ask people and compare.",
+  "fit.f3": "Two sources lie side by side.",
+  "fit.f4": "The answer is in the text and needs more than a line.",
+  "fit.f5": "A map and a town history are enough to begin.",
+  "fit.f6": "Place, time and one effect are named.",
+  "fit.f7": "Letters and minutes can be read.",
+  "fit.f8": "Three texts, one clear comparison.",
+  "fit.f9": "You can watch, count and look things up.",
+  "next.i1": "You began with a question and found something. Which question is the best next step?",
+  "next.i1.why": "The find cuts the question down.",
+  "next.i2": "You began with a question and found something. Which question is the best next step?",
+  "next.i2.why": "The quarrel of the sources becomes the question.",
+  "next.i3": "You began with a question and found something. Which question is the best next step?",
+  "next.i3.why": "One part of thinking can be handled.",
+  "next.i4": "You began with a question and found something. Which question is the best next step?",
+  "next.i4.why": "The answer raised a better question.",
+  "next.i5": "You began with a question and found something. Which question is the best next step?",
+  "next.i5.why": "From yes or no it goes to how.",
+  "next.i6": "You began with a question and found something. Which question is the best next step?",
+  "next.i6.why": "A source that you have in hand sets the size.",
+  "next.i7": "You began with a question and found something. Which question is the best next step?",
+  "next.i7.why": "One trace leads through the whole book.",
+  "next.i8": "You began with a question and found something. Which question is the best next step?",
+  "next.i8.why": "One street and one moment can be asked about.",
+  "next.i9": "You began with a question and found something. Which question is the best next step?",
+  "next.i9.why": "The odd thing in the find is worth asking about.",
+  "next.i10": "You began with a question and found something. Which question is the best next step?",
+  "next.i10.why": "“Fair” gets a place where one can look at it.",
+  "next.i11": "You began with a question and found something. Which question is the best next step?",
+  "next.i11.why": "Seven rings can be explained one after the other.",
+  "next.i12": "You began with a question and found something. Which question is the best next step?",
+  "next.i12.why": "The question of taste becomes one about reasons.",
+  "next.i13": "You began with a question and found something. Which question is the best next step?",
+  "next.i13.why": "The moves have left traces that one can look for.",
+  "next.i14": "You began with a question and found something. Which question is the best next step?",
+  "next.i14.why": "The letters set size and place.",
+  "next.i15": "You began with a question and found something. Which question is the best next step?",
+  "next.i15.why": "The “it depends” is now in the question.",
+  "next.i16": "You began with a question and found something. Which question is the best next step?",
+  "next.i16.why": "What cannot be found gives way to what can.",
+  "next.i17": "You began with a question and found something. Which question is the best next step?",
+  "next.i17.why": "From what one sees to what it does.",
+  "next.i18": "You began with a question and found something. Which question is the best next step?",
+  "next.i18.why": "Twenty boxes can really be looked at.",
+  "next.i19": "You began with a question and found something. Which question is the best next step?",
+  "next.i19.why": "It stays fair to both.",
+  "next.i20": "You began with a question and found something. Which question is the best next step?",
+  "next.i20.why": "The photos give place and time.",
+  "next.i21": "You began with a question and found something. Which question is the best next step?",
+  "next.i21.why": "The difference between two numbers asks for a reason.",
+  "next.i22": "You began with a question and found something. Which question is the best next step?",
+  "next.i22.why": "One can ask the schools that have tried it.",
+  "next.i23": "You began with a question and found something. Which question is the best next step?",
+  "next.i23.why": "The surprising part is worth a closer look.",
+  "next.i24": "You began with a question and found something. Which question is the best next step?",
+  "next.i24.why": "One detail opens a how-question.",
+  "next.i25": "You began with a question and found something. Which question is the best next step?",
+  "next.i25.why": "The clash itself becomes the question.",
+  "next.i26": "You began with a question and found something. Which question is the best next step?",
+  "next.i26.why": "Six names are a good size.",
+  "next.i27": "You began with a question and found something. Which question is the best next step?",
+  "next.i27.why": "One book gives many short answers.",
+  "next.i28": "You began with a question and found something. Which question is the best next step?",
+  "next.i28.why": "Eleven pictures can be compared.",
+  "next.i29": "You began with a question and found something. Which question is the best next step?",
+  "next.i29.why": "Where the trail ends, another one begins.",
+  "next.i30": "You began with a question and found something. Which question is the best next step?",
+  "next.i30.why": "Single words can be collected."
+ }
+}

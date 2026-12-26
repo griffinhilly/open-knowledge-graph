@@ -1,0 +1,589 @@
+{
+ "topic": "triangle-angle-sum",
+ "learner": "self",
+ "understand": {
+  "sum": "on flat paper the three angles of every triangle add up to 180°",
+  "third": "so two angles fix the third: subtract both from 180°",
+  "why": "a line through one corner, parallel to the opposite side, puts copies of all three angles side by side on a straight line",
+  "proof": "measuring many triangles shows that the rule is likely; only the argument with the parallel line covers every triangle",
+  "size": "angles fix the shape, not the size",
+  "limits": "at most one angle of a triangle is 90° or more",
+  "flat": "on a ball the sum is more than 180°"
+ },
+ "can": {
+  "third": {
+   "claim": "produce",
+   "does": "finds the third angle"
+  },
+  "two": {
+   "claim": "recognize",
+   "does": "tells equal angles at parallel lines from angles that share a sum"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "uses the sum in new places, follows the proof, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "folds a triangle flat and tells the proof line by line"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "halves-the-sum": {
+   "looks": "takes half of 180° for half of a triangle",
+   "suggests": "each part is a whole triangle again",
+   "next": "count the corners of one part"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "names-what-not-why": {
+   "looks": "says the claim again in place of a reason",
+   "suggests": "a reason names an earlier fact",
+   "next": "ask “how do you know?” once more"
+  },
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "sees-equal-parts": {
+   "looks": "shares the rest equally although nothing says so",
+   "suggests": "only the sum of the two is known, or the parts have different sizes",
+   "next": "does the text say that the angles are equal?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "uses-another-rule": {
+   "looks": "takes a rule that belongs to another case",
+   "suggests": "two rules may look alike",
+   "next": "say what must be given before this rule may be used"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-third-angle",
+   "can": "third",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle"
+    ]
+   }
+  },
+  {
+   "id": "equal-or-share-a-sum",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "alternate",
+     "triangle"
+    ]
+   }
+  },
+  {
+   "id": "what-180-tells",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two angles are 35° and 65°.",
+      "a": "80°",
+      "no": {
+       "100°": "forgets-to-subtract",
+       "260°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "All three angles are equal.",
+      "a": "60°",
+      "no": {
+       "90°": "uses-the-wrong-total",
+       "45°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A right triangle has two equal angles.",
+      "a": "45°",
+      "no": {
+       "60°": "uses-one-fact-only",
+       "90°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The angles are x, 2x and 3x degrees.",
+      "a": "30",
+      "no": {
+       "60": "uses-the-wrong-total",
+       "90": "gives-another-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The angles are x, x + 10 and x + 20 degrees.",
+      "a": "50",
+      "no": {
+       "60": "uses-one-fact-only",
+       "70": "gives-another-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A right triangle has an angle of 28°.",
+      "a": "62°",
+      "no": {
+       "152°": "leaves-one-out",
+       "118°": "forgets-to-subtract"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Someone wants a triangle with two right angles.",
+      "a": "no, nothing would be left for the third angle",
+      "no": {
+       "yes, if one side is very long": "claims-too-much",
+       "no, the sides would be too short": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An angle over 90° is called obtuse.",
+      "a": "at most 1",
+      "no": {
+       "at most 2": "claims-too-much",
+       "up to 3": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone says: “My triangle has angles of 50°, 60° and 80°.”",
+      "a": "There is no such triangle.",
+      "no": {
+       "It has to be a large one.": "overlooks-a-contradiction",
+       "It is a right triangle.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ann measures 59°, 61° and 61° in one triangle.",
+      "a": "one reading is a little off",
+      "no": {
+       "this triangle has a sum of 181°": "overlooks-a-contradiction",
+       "the rule fails for small triangles": "claims-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line through A is parallel to BC. AB crosses both lines.",
+      "a": "as an alternate interior angle",
+      "no": {
+       "as an angle opposite at a crossing": "uses-another-rule",
+       "because AB and AC are equal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At A lie a copy of angle B, angle A and a copy of angle C, side by side.",
+      "a": "they fill one side of a straight line",
+      "no": {
+       "they are the angles of a triangle": "names-what-not-why",
+       "they were measured many times": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ben measures 100 triangles. Each sum is close to 180°.",
+      "a": "no, there are triangles he did not try",
+      "no": {
+       "yes, 100 are enough": "takes-examples-for-a-proof",
+       "no, he needs 180 of them": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Draw a line through A. It makes copies of B and C at A. So the sum is 180°.”",
+      "a": "the line is parallel to BC",
+      "no": {
+       "the triangle has equal sides": "may-be-guessing",
+       "the line is as long as BC": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1. The angles are 40°, 75° and x.\n2. 40 + 75 = 125\n3. x = 180 − 125 = 55",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1. x + 40 + (2x + 20) = 180\n2. 3x + 60 = 180\n3. 3x = 120\n4. x = 60",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A small and a huge triangle both have angles of 50° and 60°.",
+      "a": "both are 70°",
+      "no": {
+       "the huge one has a larger angle": "goes-by-the-look",
+       "nobody can tell without the sides": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You make the angle at A 10° larger. The angle at B stays.",
+      "a": "it shrinks by 10°",
+      "no": {
+       "it stays as it is": "uses-one-fact-only",
+       "it shrinks by 5°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A line from a corner cuts a triangle into two triangles.",
+      "a": "180°",
+      "no": {
+       "90°": "halves-the-sum",
+       "it depends on the cut": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A shape with four corners is cut from corner to opposite corner.",
+      "a": "360°",
+      "no": {
+       "180°": "uses-the-wrong-total",
+       "720°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a globe a triangle runs from the North Pole to the equator, a quarter along it, and back. It has three right angles.",
+      "a": "the rule is for flat surfaces",
+      "no": {
+       "the rule is wrong everywhere": "claims-too-much",
+       "a globe has no angles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The angles are in the ratio 2 : 3 : 4.",
+      "a": "80°",
+      "no": {
+       "40°": "gives-another-part",
+       "90°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One angle of a triangle is 100°.",
+      "a": "both are smaller than 80°",
+      "no": {
+       "both are exactly 40°": "sees-equal-parts",
+       "one of them may be 90°": "overlooks-a-contradiction"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Think of the largest angle in a triangle.",
+      "a": "it is at least 60°",
+      "no": {
+       "it is at least 90°": "claims-too-much",
+       "it is exactly 60°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Think of the smallest angle in a triangle.",
+      "a": "it is at most 60°",
+      "no": {
+       "it is at most 45°": "claims-too-much",
+       "it is less than 30°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A roof seen from the front is a triangle. The top angle is 110°, the other two are equal.",
+      "a": "35°",
+      "no": {
+       "70°": "forgets-to-halve",
+       "55°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A ramp rises at 8° from the floor to an upright wall.",
+      "a": "82°",
+      "no": {
+       "172°": "leaves-one-out",
+       "98°": "forgets-to-subtract"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You tear off the three corners of one paper triangle. Side by side they make a straight line.",
+      "a": "for this triangle the sum is about 180°",
+      "no": {
+       "for all triangles the sum is 180°": "takes-examples-for-a-proof",
+       "the three angles are equal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two angles are 70° together.",
+      "a": "110°",
+      "no": {
+       "35°": "sees-equal-parts",
+       "70°": "forgets-to-subtract"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One angle is as large as the other two together.",
+      "a": "90°",
+      "no": {
+       "60°": "sees-equal-parts",
+       "120°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "20 + 30 + 130 = 180",
+      "a": "yes, in many sizes",
+      "no": {
+       "yes, but only one": "takes-similar-for-congruent",
+       "no, 130° is too much": "says-impossible-although-it-works"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Two angles are 47.5° and 62.5°.",
+      "a": "70°",
+      "no": {
+       "110°": "forgets-to-subtract",
+       "80°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "You know just one angle of a triangle: 70°.",
+      "a": "their sum is 110°",
+      "no": {
+       "each of them is 55°": "sees-equal-parts",
+       "nothing at all": "says-open-although-it-is-settled"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-the-corners",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "18 cm",
+      "l": "6 cm",
+      "h": "8 cm"
+     },
+     {
+      "b": "20 cm",
+      "l": "8 cm",
+      "h": "10 cm"
+     },
+     {
+      "b": "16 cm",
+      "l": "10 cm",
+      "h": "9 cm"
+     },
+     {
+      "b": "20 cm",
+      "l": "7 cm",
+      "h": "5 cm"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a pencil, round-tip scissors, a protractor if you have one",
+   "setup": "draw a line {b} long, the bottom side; mark the point F on it, {l} from the left end; go up {h} at a right angle from F: there is the top corner; join it to both ends and cut the triangle out",
+   "ask": "mark the three angles with 1, 2 and 3 | fold the top corner down so that it lies on F | fold the left and the right corner in so that they reach F too | what do the three angles make together at F? | which part of this is an example, and what would a proof have to do? | now tell the proof: draw any triangle ABC and a line through A parallel to BC; say line by line why the three angles at A are the three angles of the triangle, and why they make 180°",
+   "watch": [
+    {
+     "see": "the corners overlap or leave a gap",
+     "means": "the first fold is not parallel to the bottom side, or F is not straight below the top",
+     "next": "fold again: the top corner must land exactly on F"
+    },
+    {
+     "see": "the reason is “because it is always 180°”",
+     "means": "that is the claim, not the reason",
+     "next": "which two angles at the parallel line are alternate interior angles?"
+    },
+    {
+     "see": "the folding is called a proof",
+     "means": "it shows one triangle, and paper is never exact",
+     "next": "what about a triangle nobody has cut out?"
+    },
+    {
+     "see": "the proof names the parallel line, two pairs of equal angles and the straight line",
+     "means": "that is the whole proof",
+     "next": "try the parallel line through another corner: does it still work?"
+    }
+   ],
+   "safety": "scissors at a table"
+  }
+ ],
+ "left_out": {
+  "exterior angles": "own topic",
+  "sums for more corners": "polygon-angle-sums",
+  "two equal sides": "isosceles-triangle-theorem"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle"
+ ],
+ "lines": {
+  "sum.i1": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i1.why": "35 + 65 = 100, and 180 − 100 = 80.",
+  "sum.i2": "How large is each? Tap one. Then tap the check mark.",
+  "sum.i2.why": "180 / 3 = 60.",
+  "sum.i3": "How large is each of the two? Tap one. Then tap the check mark.",
+  "sum.i3.why": "180 − 90 = 90, and 90 / 2 = 45.",
+  "sum.i4": "What is x? Tap one. Then tap the check mark.",
+  "sum.i4.why": "6x = 180, so x = 30. The largest angle is 90°.",
+  "sum.i5": "What is x? Tap one. Then tap the check mark.",
+  "sum.i5.why": "3x + 30 = 180, so 3x = 150 and x = 50.",
+  "sum.i6": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i6.why": "90 + 28 = 118, and 180 − 118 = 62.",
+  "sum.i7": "Can there be one on flat paper? Tap one. Then tap the check mark.",
+  "sum.i7.why": "90 + 90 = 180 already.",
+  "sum.i8": "How many obtuse angles can a triangle have? Tap one. Then tap the check mark.",
+  "sum.i8.why": "Two of them would already be more than 180° together.",
+  "sum.i9": "What do you know? Tap one. Then tap the check mark.",
+  "sum.i9.why": "50 + 60 + 80 = 190, and that is not 180.",
+  "sum.i10": "What is the best explanation? Tap one. Then tap the check mark.",
+  "sum.i10.why": "59 + 61 + 61 = 181. A protractor reading can easily be 1° off.",
+  "sum.i11": "Why does the angle at B appear again at A? Tap one. Then tap the check mark.",
+  "sum.i11.why": "Alternate interior angles at parallel lines are equal.",
+  "sum.i12": "Why are they 180° together? Tap one. Then tap the check mark.",
+  "sum.i12.why": "That they belong to a triangle is what the proof has to show, so it cannot be the reason.",
+  "sum.i13": "Has he proved the rule? Tap one. Then tap the check mark.",
+  "sum.i13.why": "There are endlessly many triangles. An argument has to cover them all.",
+  "sum.i14": "What must be added? Tap one. Then tap the check mark.",
+  "sum.i14.why": "Only at parallel lines are alternate interior angles equal.",
+  "sum.i15": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sum.i15.why": "40 + 75 = 115, so x = 65.",
+  "sum.i16": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sum.i16.why": "120 / 3 = 40, not 60.",
+  "sum.i17": "What about their third angles? Tap one. Then tap the check mark.",
+  "sum.i17.why": "180 − 50 − 60 = 70 in both. The size does not matter.",
+  "sum.i18": "What happens at C? Tap one. Then tap the check mark.",
+  "sum.i18.why": "The sum stays 180°, so C gives up what A gains.",
+  "sum.i19": "What is the angle sum of each part? Tap one. Then tap the check mark.",
+  "sum.i19.why": "Each part is a triangle. The cut adds two angles, which together are 180°.",
+  "sum.i20": "What is the sum of its four angles? Tap one. Then tap the check mark.",
+  "sum.i20.why": "Two triangles have 180° each.",
+  "sum.i21": "What does this show? Tap one. Then tap the check mark.",
+  "sum.i21.why": "3 × 90 = 270. On a curved surface the sum is more than 180°.",
+  "sum.i22": "How large is the largest? Tap one. Then tap the check mark.",
+  "sum.i22.why": "2 + 3 + 4 = 9 parts, 180 / 9 = 20, and 4 × 20 = 80.",
+  "sum.i23": "What is true of the other two? Tap one. Then tap the check mark.",
+  "sum.i23.why": "They share 180 − 100 = 80 degrees, and each gets some of it.",
+  "sum.i24": "What holds in every triangle? Tap one. Then tap the check mark.",
+  "sum.i24.why": "If all three were less than 60°, the sum would be less than 180°.",
+  "sum.i25": "What holds in every triangle? Tap one. Then tap the check mark.",
+  "sum.i25.why": "If all three were more than 60°, the sum would be more than 180°.",
+  "sum.i26": "How steep is each side? Tap one. Then tap the check mark.",
+  "sum.i26.why": "180 − 110 = 70, and 70 / 2 = 35.",
+  "sum.i27": "What angle do ramp and wall make? Tap one. Then tap the check mark.",
+  "sum.i27.why": "The wall makes a right angle with the floor: 180 − 90 − 8 = 82.",
+  "sum.i28": "What does that show? Tap one. Then tap the check mark.",
+  "sum.i28.why": "One try with paper is one example, and paper is never exact.",
+  "sum.i29": "How large is the third? Tap one. Then tap the check mark.",
+  "sum.i29.why": "180 − 70 = 110.",
+  "sum.i30": "How large is it? Tap one. Then tap the check mark.",
+  "sum.i30.why": "It is half of the whole sum: 180 / 2 = 90.",
+  "sum.i31": "Is there a triangle with these angles? Tap one. Then tap the check mark.",
+  "sum.i31.why": "Angles that add up to 180° fix the shape. The size is open.",
+  "sum.i32": "How large is the third angle? Tap one. Then tap the check mark.",
+  "sum.i32.why": "47.5 + 62.5 = 110, and 180 − 110 = 70.",
+  "sum.i33": "What follows for the other two? Tap one. Then tap the check mark.",
+  "sum.i33.why": "180 − 70 = 110. How they share it stays open."
+ }
+}

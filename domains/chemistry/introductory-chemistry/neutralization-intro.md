@@ -20,16 +20,31 @@ status: validated
 # Neutralization: When Acids Meet Bases
 
 ## Core Idea
-When an acid and a base are mixed together, they react to form water and a salt in a process called neutralization. The H+ ions from the acid combine with the OH- ions from the base to produce water (H+ + OH- → H2O), while the remaining ions form an ionic compound called a salt. The resulting solution is closer to neutral (pH 7) than either the acid or base alone. Antacid tablets neutralizing stomach acid is a familiar everyday example.
+An acid brings H⁺, a hydrogen ion with a positive charge, and a base brings OH⁻, a hydroxide ion. One H⁺ and one OH⁻ join into one molecule of water. This is called neutralization. The ions that are left over make a salt, and table salt is only one kind. The result is neutral only if the two numbers are equal.
 
 ## How It's Best Learned
-Add vinegar (acid) to a baking soda solution (base) with universal indicator present. Watch the color shift toward green (neutral) as the acid and base cancel each other out. Then discuss how antacids work the same way in your stomach.
+1. Cut 20 small cards. Write H⁺ on some and OH⁻ on others.
+
+2. Lay out 10 H⁺ and 7 OH⁻.
+
+3. Pair them one with one, and call each pair water.
+
+4. Count what is left: 3 H⁺. So it is still acidic.
+
+5. Change the numbers until nothing is left over.
+
+6. Now let each acid card bring two H⁺, as sulfuric acid does.
+
+If you are stuck, strike out pairs, or take the smaller number from the larger one.
+
+Do not try this with real acids, bases or cleaners. You can do it alone or with a partner.
 
 ## Common Misconceptions
-- The "salt" produced in a neutralization reaction is not always table salt (NaCl) — "salt" in chemistry refers to any ionic compound formed from an acid-base reaction.
-- Neutralization does not always produce a perfectly neutral (pH 7) solution — the final pH depends on the strengths and amounts of the acid and base.
-- The water produced is not "special" — it is ordinary water, the same as any other H2O.
-- Neutralization reactions still follow conservation of mass — no atoms are created or destroyed.
+- “Acid plus base always gives 7.” It does so only if the numbers match.
+- “Salt means table salt.” Salt is a family name, and gypsum belongs to the family too.
+- People say “They cancel out and vanish”, but they turn into water and a salt.
+- “Put a base on an acid burn.” No: rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help, 1-800-222-1222.
+- “Water neutralizes acid.” It thins the acid, no more.
 
 ## Questions
 
@@ -40,24 +55,36 @@ Add vinegar (acid) to a baking soda solution (base) with universal indicator pre
   answer: 1
   explanation: "Neutralization produces water (from H+ combining with OH-) and a salt (from the remaining positive and negative ions). For example, hydrochloric acid + sodium hydroxide → water + sodium chloride (table salt)."
 
-- question: "The term 'salt' in chemistry always refers to table salt (sodium chloride)."
+- question: "Whenever an acid and a base are mixed, the result is neutral."
   type: true-false
   answer: false
-  explanation: "In chemistry, 'salt' is a general term for any ionic compound that can be formed from a neutralization reaction. Table salt (NaCl) is just one example. Calcium chloride, potassium nitrate, and magnesium sulfate are all salts too. The specific salt produced depends on which acid and base react."
+  explanation: "Only if there are as many H⁺ as OH⁻. If 10 H⁺ meet 7 OH⁻, 3 H⁺ are left and it stays acidic."
 
-- question: "Explain how an antacid tablet relieves an upset stomach."
+- question: "12 H⁺ meet 5 OH⁻. How many water molecules form, and is the solution acidic, neutral or basic afterward?"
   type: short-answer
-  answer: "The antacid contains a base (like calcium carbonate) that neutralizes excess hydrochloric acid in the stomach, raising the pH and reducing acidity."
-  explanation: "Your stomach naturally produces hydrochloric acid to digest food. When too much acid is produced, it causes discomfort. The base in an antacid reacts with the excess H+ ions in the stomach acid through a neutralization reaction, producing water and a salt. This raises the pH of the stomach contents, reducing the burning sensation."
+  answer: "5 water molecules; it is still acidic, because 7 H⁺ are left."
+  explanation: "Each OH⁻ takes one H⁺. 12 − 5 = 7."
 ```
 
 ## Explainer
-You have learned about acids (which produce H+ ions) and bases (which produce OH- ions) as two separate families of chemicals. What happens when you combine them? They react with each other in one of the most important reactions in chemistry: **neutralization**.
+A truck loaded with acid tips over. The crew spreads lime on the spill, not just water. What does the lime do?
 
-In a neutralization reaction, the **H+ ions from the acid** combine with the **OH- ions from the base** to form **water** (H2O). Meanwhile, the other ions from the acid and base pair up to form an ionic compound called a **salt**. The general pattern is: **acid + base → water + salt**. For example, when hydrochloric acid (HCl) reacts with sodium hydroxide (NaOH): HCl + NaOH → H2O + NaCl. The H+ and OH- become water, and the Na+ and Cl- become sodium chloride — table salt.
+An acid brings H⁺, a hydrogen ion with a positive charge. A base brings OH⁻, a hydroxide ion with a negative charge. One H⁺ joins one OH⁻ and makes one molecule of water, H₂O. This is called neutralization. Lime is a base, so it takes up the acid. Water alone would only thin it.
 
-The word "neutralization" comes from the fact that the acid and base **neutralize** each other's properties. The acidic H+ ions and the basic OH- ions are both consumed, forming neutral water. If you add the right amounts of acid and base, the resulting solution can end up at or near pH 7 (neutral). In practice, achieving exact neutrality requires careful measurement, and if you add more of one than the other, the solution will still lean acidic or basic — but it will be much closer to neutral than either starting material.
+Suppose 10 H⁺ meet 7 OH⁻.
 
-An important detail: in chemistry, the word **"salt"** does not just mean table salt. A salt is any ionic compound that results from a neutralization reaction. When sulfuric acid reacts with potassium hydroxide, the salt produced is potassium sulfate. When nitric acid reacts with calcium hydroxide, the salt is calcium nitrate. There are countless possible salts, depending on which acid and base you combine. Table salt (NaCl) is simply the most famous one.
+1. Make pairs, one with one. You get 7 pairs.
+2. The 7 pairs are 7 molecules of water.
+3. Count what is left over: 10 − 7 = 3 H⁺.
+4. The mixture is still acidic.
+5. Three more OH⁻ would make it neutral.
 
-Neutralization happens all around you. **Antacid tablets** are perhaps the most relatable example. Your stomach produces hydrochloric acid to digest food, but sometimes too much acid causes discomfort. Antacids contain a base — such as calcium carbonate (CaCO3) or magnesium hydroxide (Mg(OH)2) — that reacts with the excess stomach acid, neutralizing it and raising the pH to a more comfortable level. Farmers add lime (calcium oxide, a base) to acidic soil to neutralize it for crops. Water treatment plants use neutralization to ensure drinking water has a safe pH. Understanding neutralization gives you a tool for controlling acidity and basicity in practical, everyday situations.
+The other ions stay behind and make a salt. Sodium from sodium hydroxide and chloride from hydrochloric acid give table salt, dissolved in the water. Sulfuric acid gives salts called sulfates. Nitric acid gives nitrates.
+
+Some particles bring two. Each particle of sulfuric acid brings 2 H⁺. So 5 of them need 10 OH⁻.
+
+The same thing happens in your stomach. An antacid with calcium carbonate takes up part of the acid. Besides water and a salt, it gives carbon dioxide gas, so you may burp. An antacid is a medicine with a label.
+
+On fields and lakes, people use ground limestone to take up acid.
+
+Neutralization also sets heat free. So do not mix anything like this at home. If an acid or a base splashes on your skin, rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help, 1-800-222-1222. Take wet clothes off meanwhile. In an eye, rinse at once with lukewarm running water for at least 20 minutes.

@@ -1,0 +1,158 @@
+{
+  "title": "Combining like terms",
+  "intro": "You are learning which terms can be joined into one, and why the others cannot.",
+  "errors": {
+    "takes-times-for-plus": {
+      "means": "You multiplied the numbers, but these terms are added.",
+      "next": "Say the sum in words: so many of one thing and so many more."
+    },
+    "loses-the-letter": {
+      "means": "The letter went missing, but it says what you are counting.",
+      "next": "Ask what there are so many of, and keep that letter."
+    },
+    "forgets-the-hidden-one": {
+      "means": "A letter alone has a hidden 1: a means 1a.",
+      "next": "Write the 1 in front, then add or subtract."
+    },
+    "goes-by-the-number-in-front": {
+      "means": "Equal numbers in front do not make terms alike.",
+      "next": "Cover the numbers and compare the letters and exponents."
+    },
+    "does-not-see-the-same-thing": {
+      "means": "The order of factors does not matter, so ab and ba are the same.",
+      "next": "Put numbers in for the letters and compare the values."
+    },
+    "multiplies-where-adding-fits": {
+      "means": "These parts are added, so they are not multiplied together.",
+      "next": "Check which sign stands between the parts."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "loses-the-number-behind": {
+      "means": "Only the x terms cancel, and the plain number stays.",
+      "next": "Ask what is left after the x terms are gone."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "counts-terms-not-kinds": {
+      "means": "You counted every term, but like terms are one kind.",
+      "next": "Mark each kind with its own color, then count the colors."
+    }
+  },
+  "tasks": {
+    "join-what-fits": {
+      "title": "Join like terms",
+      "about": "This checks that you can combine terms with one letter and plain numbers."
+    },
+    "two-kinds-of-letters": {
+      "title": "Two letters or squares",
+      "about": "This checks that you keep different kinds of terms apart."
+    },
+    "like-or-unlike": {
+      "title": "Like or unlike?",
+      "about": "This checks that you know what may be joined and why."
+    },
+    "sort-the-slips": {
+      "title": "Sort the slips",
+      "materials": "six slips of paper, a pencil",
+      "setup": "Write each term on its own slip, with its sign:\n{l}",
+      "say": "1. Lay slips of one kind together. What makes two alike?\n2. Combine each group and write the sum.\nCheck: {r}.\n3. Put numbers in for the letters, on the slips and in your result.\nCheck: {c}.\n4. Lay the slips in another order. Why does the result stay?\n5. Make a new slip with {z}. Does it fit any group?\n6. Somebody says 3x + 4 is 7x. Write a rule for them, with a number that shows the slip.",
+      "watch": [
+        {
+          "see": "If a minus stayed behind when a slip moved:",
+          "means": "The sign belongs to the term.",
+          "next": "Write the sign on the slip in another color."
+        },
+        {
+          "see": "If you laid {z} on one of the groups:",
+          "means": "Its letters or exponents differ from that group.",
+          "next": "Put in 2 for each letter and compare the values."
+        },
+        {
+          "see": "If you left out a letter that has no number in front:",
+          "means": "A 1 is hidden there: m means 1m, and −x means −1x.",
+          "next": "Write the 1 on the slip."
+        },
+        {
+          "see": "If your test and your result agree:",
+          "means": "One number is no proof, but it finds most slips.",
+          "next": "Test with 10 too."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "liket.i1": "What is it? Tap one. Then tap the check mark.",
+    "liket.i1.why": "3 of them and 5 more are 8 of them.",
+    "liket.i2": "What is the simplest form? Tap one. Then tap the check mark.",
+    "liket.i2.why": "x and y are two numbers that may differ. For x = 1 and y = 10 it is 43.",
+    "liket.i3": "What is left? Tap one. Then tap the check mark.",
+    "liket.i3.why": "k is 1k, and 9 − 1 = 8.",
+    "liket.i4": "Which is it after combining? Tap one. Then tap the check mark.",
+    "liket.i4.why": "5a + 2a = 7a and 3b − b = 2b.",
+    "liket.i5": "Can this be made shorter? Tap one. Then tap the check mark.",
+    "liket.i5.why": "y² and y are different. For y = 2 it is 16 + 6 = 22, and 7y² is 28.",
+    "liket.i6": "Which one is a like term of this one? Tap one. Then tap the check mark.",
+    "liket.i6.why": "Letter and exponent must be the same. The number in front may differ.",
+    "liket.i7": "Are these alike? What is the sum? Tap one. Then tap the check mark.",
+    "liket.i7.why": "ab and ba are the same product.",
+    "liket.i8": "How far can you go? Tap one. Then tap the check mark.",
+    "liket.i8.why": "7 has no x. For x = 1 it is 9, for x = 2 it is 11.",
+    "liket.i9": "What is the difference? Tap one. Then tap the check mark.",
+    "liket.i9.why": "1 − 8 = −7.",
+    "liket.i10": "Which one is it, sign by sign? Tap one. Then tap the check mark.",
+    "liket.i10.why": "5 + 2 = 7 and −3x + x = −2x.",
+    "liket.i11": "There are two kinds here. What comes out? Tap one. Then tap the check mark.",
+    "liket.i11.why": "The two x are alike. The x² is another kind.",
+    "liket.i12": "Why is this right? Tap one. Then tap the check mark.",
+    "liket.i12.why": "It is the distributive property: (3 + 5) × x.",
+    "liket.i13": "Which number shows that these differ? Tap one. Then tap the check mark.",
+    "liket.i13.why": "For 2 they are 7 and 10. For 1 both are 5, and that is only luck.",
+    "liket.i14": "How long is the way around the triangle? Tap one. Then tap the check mark.",
+    "liket.i14.why": "x + x + 2x = 4x, and the 2 stays.",
+    "liket.i15": "The numbers in front are decimals. What is the sum? Tap one. Then tap the check mark.",
+    "liket.i15.why": "0.5 + 1.5 = 2.",
+    "liket.i16": "What do these fractions make? Tap one. Then tap the check mark.",
+    "liket.i16.why": "3x/6 + 2x/6 = 5x/6. For x = 6 it is 3 + 2 = 5.",
+    "liket.i17": "What is left in the end? Tap one. Then tap the check mark.",
+    "liket.i17.why": "The two x terms cancel. The 4 is still there.",
+    "liket.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "liket.i18.why": "10m and −3 are different kinds. The answer is 10m − 3.",
+    "liket.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "liket.i19.why": "The minus belongs to 4k and moves with it: 2k + 3.",
+    "liket.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "liket.i20.why": "5y + y = 6y, so for y = 2 it is 13.",
+    "liket.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "liket.i21.why": "The terms may change places if each keeps its sign.",
+    "liket.i22": "How many kinds of terms are there? Tap one. Then tap the check mark.",
+    "liket.i22.why": "x terms, plain numbers and an x² term: −2x² + 5x + 6.",
+    "liket.i23": "What did it cost in all? Tap one. Then tap the check mark.",
+    "liket.i23.why": "3x + 4x = 7x. The bag has its own price.",
+    "liket.i24": "First open the parentheses. What is it? Tap one. Then tap the check mark.",
+    "liket.i24.why": "2x + 2 + 3x.",
+    "liket.i25": "Two minus signs. What do you get? Tap one. Then tap the check mark.",
+    "liket.i25.why": "−1 − 1 = −2. For x = 3 it is −3 − 3 = −6.",
+    "liket.i26": "What can you say about its value? Tap one. Then tap the check mark.",
+    "liket.i26.why": "The x terms cancel, so x does not matter.",
+    "liket.i27": "x is 3. What is the quick way? Tap one. Then tap the check mark.",
+    "liket.i27.why": "First combine: 10x. Then put the number in: 30.",
+    "liket.i28": "Here the sign is ×. What is it? Tap one. Then tap the check mark.",
+    "liket.i28.why": "2x would be x + x. For x = 5 they are 25 and 10.",
+    "liket.i29": "What must stand in the gap? Tap one. Then tap the check mark.",
+    "liket.i29.why": "1 − 4 = −3.",
+    "liket.i30": "Both terms have an x. Can this be made shorter? Tap one. Then tap the check mark.",
+    "liket.i30.why": "xy and x are different kinds."
+  }
+}

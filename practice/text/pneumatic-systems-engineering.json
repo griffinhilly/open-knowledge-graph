@@ -1,0 +1,217 @@
+{
+ "title": "Pushing with air",
+ "intro": "You are learning how compressed air pushes a piston, and when oil or a motor is the better choice.",
+ "errors": {
+  "air-is-like-oil": {
+   "means": "You may expect air to hold a place exactly.",
+   "next": "Air gives way when the load changes. Think of a sponge."
+  },
+  "air-is-free": {
+   "means": "You may think that compressed air costs nothing.",
+   "next": "The compressor needs much electricity. Ask who pays for it."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "You may have added or subtracted with pressure and space.",
+   "next": "Half the space means double the pressure. The product stays the same."
+  },
+  "turns-it-round": {
+   "means": "You may have divided where you should multiply.",
+   "next": "Force = pressure × area. Check the units."
+  },
+  "air-is-harmless": {
+   "means": "You may be taking compressed air for a breeze.",
+   "next": "It can enter the body and throw bits into eyes. Never point it at anybody."
+  },
+  "tell-as-air": {
+   "means": "A moving or lifting job can sound like one for air.",
+   "next": "Ask if it needs great force or an exact hold."
+  },
+  "tell-as-oil": {
+   "means": "A machine or a strong push can sound like a job for oil.",
+   "next": "Ask if there is a great load to hold exactly."
+  },
+  "tell-as-either": {
+   "means": "Both use pressure, so either can seem to fit.",
+   "next": "Ask what would go wrong with the other one."
+  }
+ },
+ "tasks": {
+  "push-with-air": {
+   "title": "Push with air",
+   "about": "This checks that you can work with pressure, force and space, and stay safe around compressed air."
+  },
+  "squeeze-the-air": {
+   "title": "Squeeze the air",
+   "about": "This checks that you can work with two amounts where one falls as the other grows."
+  },
+  "air-or-oil": {
+   "title": "Air or oil?",
+   "about": "This checks that you can choose between air and oil for a job."
+  },
+  "sponge-against-book": {
+   "title": "Sponge against book",
+   "materials": "A dry kitchen sponge, a book about as high, {n} equal coins, a flat card, ruler, paper and a table.",
+   "setup": "Lay the sponge and the book side by side, and the card on the sponge. The sponge plays the air, the book the oil.",
+   "say": "1. Measure the card’s height without coins.\n2. Add {s} coins at a time and measure.\n3. Draw it: coins across, height upward.\n4. Do the same on the book.\n5. Take the coins off. What does each one do?\n6. Compare:\n{a}.\n7. For which job would you want the sponge?",
+   "watch": [
+    {
+     "see": "If the sponge does not come back all the way:",
+     "means": "A sponge creeps, but real air does not.",
+     "next": "Note that a model is like the thing, not the same."
+    },
+    {
+     "see": "If you say that the sponge is the bad one:",
+     "means": "It treats an egg better.",
+     "next": "Name a job where giving way helps."
+    },
+    {
+     "see": "If you want to try it with a pump, a syringe or a can of air:",
+     "means": "These can hurt eyes and ears.",
+     "next": "Use the sponge, which shows all that you need."
+    }
+   ],
+   "safety": "Use only the sponge, book and coins, with no air under pressure. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "the sponge sinks with each load and comes back; the book does not move": "The sponge sinks with each load and comes back. The book does not move",
+    "the first ten press the sponge more than the last ten: like air, it gets stiffer": "The first ten press the sponge more than the last ten. Like air, it gets stiffer",
+    "pile them on one side: the card tilts; with air, a lift would tilt, too": "Pile them on one side and the card tilts. With air, a lift would tilt too",
+    "now hold the card at one height while you add coins: you have to push from below: a machine with air needs a sensor for that": "Now hold the card at one height while you add coins. You push from below, and an air machine needs a sensor for that",
+    "with a soft, thin sponge it is soon flat: air at low pressure does the same": "A soft, thin sponge is soon flat. Air at low pressure does the same"
+   }
+  },
+  "pick-the-drive": {
+   "title": "Pick the drive",
+   "materials": "Paper and pencil.",
+   "setup": "A factory asks: {j}",
+   "say": "1. Air, oil or an electric motor?\n2. Give two reasons, one with a number that you would ask for.\n3. Say what the choice costs.\n4. Compare:\n{a}.\n5. Write one safety rule for the people who work beside it.",
+   "watch": [
+    {
+     "see": "If you choose by force alone:",
+     "means": "Speed, cleanness and exact places count too.",
+     "next": "Write the need first."
+    },
+    {
+     "see": "If you say that air is free:",
+     "means": "The compressor is on the electricity bill.",
+     "next": "Note that only about 10 to 15 percent may arrive as work."
+    },
+    {
+     "see": "If you forget what happens when the pressure is gone:",
+     "means": "A load can fall.",
+     "next": "Ask what holds it then."
+    }
+   ],
+   "safety": "Use paper only. Nobody plays with compressed air, not at a gas station either. Never point it at a body, never at skin, eyes, ears or mouth.",
+   "values": {
+    "air, or a small motor; ask for the weight and the price of the air": "Air or a small motor. Ask for the weight and the price of the air",
+    "oil in the cylinder, or a motor with a screw; food needs a safe kind of oil": "Oil in the cylinder, or a motor with a screw. Food needs a safe kind of oil",
+    "an electric motor: air would waste most of the energy": "An electric motor, since air would waste most of the energy",
+    "air: it gives way; ask how heavy the largest one is": "Air, since it gives way. Ask how heavy the largest one is",
+    "oil or a screw with a motor; air would sink and bounce": "Oil, or a screw with a motor. Air would sink and bounce",
+    "having it is no reason: each use of air costs much electricity, and leaks do, too": "Having it is no reason. Each use of air costs much electricity, and leaks do too"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the force? Tap one. Then tap the check mark.",
+  "num.i1.why": "Force is pressure × area: 60 × 20 = 1,200 N.",
+  "num.i2": "How large is the force? Tap one. Then tap the check mark.",
+  "num.i2.why": "Force is pressure × area: 50 × 5 = 250 N.",
+  "num.i3": "How large must the piston be? Tap one. Then tap the check mark.",
+  "num.i3.why": "Area is force ÷ pressure: 120 ÷ 40 = 3 cm².",
+  "num.i4": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i4.why": "Half the space means twice the pressure.",
+  "num.i5": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i5.why": "A quarter of the space means four times the pressure.",
+  "num.i6": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i6.why": "Three times the space means a third of the pressure.",
+  "num.i7": "How much space does it take now? Tap one. Then tap the check mark.",
+  "num.i7.why": "Five times the pressure means a fifth of the space.",
+  "num.i8": "How much smaller does the oil get? Tap one. Then tap the check mark.",
+  "num.i8.why": "A liquid can hardly be squeezed.",
+  "num.i9": "What does the piston do? Tap one. Then tap the check mark.",
+  "num.i9.why": "Air gives way until its pressure is high enough.",
+  "num.i10": "What is the trouble with air? Tap one. Then tap the check mark.",
+  "num.i10.why": "More load squeezes the air together, so the lift sinks.",
+  "num.i11": "Why is air good here? Tap one. Then tap the check mark.",
+  "num.i11.why": "The push is quick and light, and used air just goes out.",
+  "num.i12": "What is missing? Tap one. Then tap the check mark.",
+  "num.i12.why": "The compressor needs electricity, and much of it becomes warmth.",
+  "num.i13": "How many became something else, mostly warmth? Tap one. Then tap the check mark.",
+  "num.i13.why": "What did not arrive as work is 100 − 12 = 88.",
+  "num.i14": "An electric motor passes on 85 of 100. What should an engineer ask? Tap one. Then tap the check mark.",
+  "num.i14.why": "An electric motor often does the job with far less energy.",
+  "num.i15": "What does it cost in a year of 365 days? Tap one. Then tap the check mark.",
+  "num.i15.why": "2 dollars × 365 days = 730 dollars.",
+  "num.i16": "What share is lost? Tap one. Then tap the check mark.",
+  "num.i16.why": "250 ÷ 1,000 = 0.25, or 25 percent.",
+  "num.i17": "What is right? Tap one. Then tap the check mark.",
+  "num.i17.why": "Compressed air can hurt, so it never goes near a body. Use a brush.",
+  "num.i18": "What do you do? Tap one. Then tap the check mark.",
+  "num.i18.why": "Say stop, step away and tell a grown-up. Anybody hit and hurt goes to the emergency room at once, or you call 911.",
+  "num.i19": "What now? Tap one. Then tap the check mark.",
+  "num.i19.why": "Air under the skin is an emergency, however small the mark.",
+  "num.i20": "Why? Tap one. Then tap the check mark.",
+  "num.i20.why": "A tiny air wheel is small and light in the hand.",
+  "num.i21": "Think of a leak. Tap one. Then tap the check mark.",
+  "num.i21.why": "The air holds the springs back, so without air they brake.",
+  "num.i22": "Why is a dryer built in? Tap one. Then tap the check mark.",
+  "num.i22.why": "Water and metal do not go well together.",
+  "num.i23": "Why is the give of air an advantage? Tap one. Then tap the check mark.",
+  "num.i23.why": "A springy push gives way, so it does not crush.",
+  "num.i24": "Why not with air? Tap one. Then tap the check mark.",
+  "num.i24.why": "Oil hardly gives way, but air does.",
+  "num.i25": "What do people nearby do? Tap one. Then tap the check mark.",
+  "num.i25.why": "A tank that bursts lets out all its energy at once.",
+  "num.i26": "What changes at the piston? Tap one. Then tap the check mark.",
+  "num.i26.why": "More air flows in each second.",
+  "num.i27": "How many times as strong is the second push? Tap one. Then tap the check mark.",
+  "num.i27.why": "Four times the area gives four times the force.",
+  "num.i28": "Which pressure does it need? Tap one. Then tap the check mark.",
+  "num.i28.why": "Pressure is force ÷ area: 900 ÷ 30 = 30.",
+  "num.i29": "How large would the piston be? Tap one. Then tap the check mark.",
+  "num.i29.why": "500,000 ÷ 60 is about 8,300 cm², as large as a table.",
+  "num.i30": "Who does that? Tap one. Then tap the check mark.",
+  "num.i30.why": "US rules allow this only below 30 psi, with a guard and protective gear.",
+  "drv": "What suits this job better, air or oil under pressure? Tap one. Then tap the check mark.",
+  "drv.a": "quick, light or clean, and a little give does no harm",
+  "drv.o": "great force or an exact hold is needed",
+  "drv.e": "the point holds for both",
+  "drv.r1": "The job is quick and light.",
+  "drv.r2": "Air gives way, so the fruit is not crushed.",
+  "drv.r3": "Air gives way a little if somebody is in the way.",
+  "drv.r4": "Used air leaves no oil on the food.",
+  "drv.r5": "Air makes a good spring.",
+  "drv.r6": "A small air wheel can spin very fast.",
+  "drv.r7": "The job is quick and light.",
+  "drv.r8": "Moving air can carry the tube along.",
+  "drv.r9": "Moving air can make the suction.",
+  "drv.r10": "Stored air gives a short, fast blow.",
+  "drv.r11": "A great load must be held still.",
+  "drv.r12": "Pressing steel needs an enormous force.",
+  "drv.r13": "The car must not sink or bounce.",
+  "drv.r14": "The angle must be exact, against a great force.",
+  "drv.r15": "A great load must move slowly.",
+  "drv.r16": "The job needs force and an exact hold, in little space.",
+  "drv.r17": "Bending a beam needs a very large force.",
+  "drv.r18": "The hatch must stop and stay there.",
+  "drv.r19": "Splitting logs needs a great force, applied slowly.",
+  "drv.r20": "The push must be slow, strong and exact.",
+  "drv.r21": "The same rule holds for air and oil.",
+  "drv.r22": "More area gives more force with either one.",
+  "drv.r23": "Both kinds need valves.",
+  "drv.r24": "Both can push through hoses that bend.",
+  "drv.r25": "Both need energy, so neither is free.",
+  "drv.r26": "A leak lets pressure out of either one.",
+  "drv.r27": "Both can hurt people badly.",
+  "drv.r28": "This is a safety rule for both.",
+  "drv.r29": "Both kinds can have a gauge.",
+  "drv.r30": "Work does not come from nothing with either one."
+ },
+ "words": {
+  "It stays exactly where it was": "It stays just where it was",
+  "Say stop, step away, tell a grown-up": "Say stop, step back, tell a grown-up",
+  "Emergency room at once, or 911": "Emergency room now, or call 911",
+  "The price of the air in the hall": "The price of the hall’s air"
+ }
+}

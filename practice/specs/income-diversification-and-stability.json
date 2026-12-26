@@ -1,0 +1,893 @@
+{
+ "topic": "income-diversification-and-stability",
+ "learner": "self",
+ "understand": {
+  "idea": "two incomes protect only if the same event does not stop both",
+  "ask": "ask of each event: does it stop one, both or neither?",
+  "swing": "income can be steady or swing; a steady smaller one can be easier to plan with than a larger one that swings",
+  "cost": "a second job costs time, sleep and health; for many people one job is all that fits",
+  "fair": "most US workers have a single job; losing it is usually not their fault; unemployment insurance exists for that"
+ },
+ "can": {
+  "both": {
+   "claim": "recognize",
+   "does": "says which event stops one income, both or neither"
+  },
+  "swing": {
+   "claim": "transfer",
+   "does": "works out shares, gaps and swings"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a household’s incomes against bad news"
+  },
+  "week": {
+   "claim": "produce",
+   "does": "weighs a second income against its price in time"
+  }
+ },
+ "errors": {
+  "stop-as-b": {
+   "looks": "chose “both” where it does not fit",
+   "suggests": "the event is big, and so it seems to hit everything",
+   "next": "follow each income by itself: who pays, and can they still pay?"
+  },
+  "stop-as-o": {
+   "looks": "chose “only one” where it does not fit",
+   "suggests": "the two jobs have different names",
+   "next": "ask what both need: the same person, place, road, season or customers"
+  },
+  "stop-as-n": {
+   "looks": "chose “neither” where it does not fit",
+   "suggests": "nobody has lost a job outright",
+   "next": "look for the hours, customers or tools that fall away"
+  },
+  "left-part": {
+   "looks": "looked at one part only",
+   "suggests": "the number you need first is easy to see",
+   "next": "ask what else happens in the same month, and what has to be taken off"
+  },
+  "left-whole": {
+   "looks": "took the wrong base or left the question",
+   "suggests": "the sum fits numbers from the text",
+   "next": "say aloud: how much of what, and for which time?"
+  }
+ },
+ "jobs": {
+  "counterexample": "two different jobs that stop together, and two alike that do not, in the first game",
+  "find the error": "card what-does-the-advice-overlook",
+  "new use": "card one-household-four-events"
+ },
+ "left_out": {
+  "the kinds of income and their taxes": "income-sources-and-tax-classifications, income-classification-earned-vs-passive",
+  "what a gig really pays": "gig-economy-and-side-income-management",
+  "shares and funds": "no advice to invest is given here"
+ },
+ "sources": [
+  "https://www.dol.gov/general/topic/unemployment-insurance (opened)",
+  "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture (US Department of Labor, opened)",
+  "https://www.bls.gov/cps/cpsaat36.htm (US Bureau of Labor Statistics, people with more than one job: 5.4 percent of the employed in 2025; seen only in a search summary)",
+  "all households are invented; sums made by script"
+ ],
+ "lines": {
+  "stop": "Two incomes and one event. What stops? Tap one. Then tap the check mark.",
+  "stop.w1": "Two quite different jobs, and both need her arm.",
+  "stop.w2": "Two employers, and one snow.",
+  "stop.w3": "Her guests were the people from the factory.",
+  "stop.w4": "Both jobs live on the same skill.",
+  "stop.w5": "Two ways to earn, and the same bees.",
+  "stop.w6": "She cannot get to either place.",
+  "stop.w7": "No ferry, no guests for either.",
+  "stop.w8": "Both hang on the concerts.",
+  "stop.w9": "Two jobs, and one that pays.",
+  "stop.w10": "Nothing baked, nothing sold.",
+  "stop.w11": "One scooter carried both incomes.",
+  "stop.w12": "The church has nothing to do with the store.",
+  "stop.w13": "Outdoor painting stops. The hospital does not mind the rain.",
+  "stop.w14": "The same job, and still two employers.",
+  "stop.w15": "The apples are gone. The county still pays for the plow.",
+  "stop.w16": "He can go on translating at his kitchen table.",
+  "stop.w17": "The pension does not come from the mine.",
+  "stop.w18": "The room stands empty, and the costumes go on.",
+  "stop.w19": "The city needs clean water all the same.",
+  "stop.w20": "Numbers need no pool.",
+  "stop.w21": "The radio does not depend on the road.",
+  "stop.w22": "The taxi still runs.",
+  "stop.w23": "Letters may get lost. Bread and clocks go on.",
+  "stop.w24": "Neither lives on the movies.",
+  "stop.w25": "That is hard for the neighbor. Their own incomes stay.",
+  "stop.w26": "A nice evening, and no change in her pay.",
+  "stop.w27": "It may be in the news. Trains run, and dogs need a haircut.",
+  "stop.w28": "If anything, more people buy tickets.",
+  "stop.w29": "Neither bread nor taxes depend on it.",
+  "stop.w30": "Parks and dogs do not follow the school.",
+  "stop.w31": "Pills and garbage are there with or without football.",
+  "stop.w32": "He may drink more coffee. His income is the same.",
+  "stop.w33": "A dent does not keep the car from driving.",
+  "stop.b": "Both incomes stop or shrink.",
+  "stop.o": "Only one of them stops or shrinks.",
+  "stop.n": "Neither stops.",
+  "left.i1": "What share comes from the larger one? Tap one. Then tap the check mark.",
+  "left.i1.why": "2,400 + 600 = 3,000 in all. 2,400 ÷ 3,000 = 0.8.",
+  "left.i2": "How much of the income is left? Tap one. Then tap the check mark.",
+  "left.i2.why": "1,500 of 3,000 remain.",
+  "left.i3": "Who has more left? Tap one. Then tap the check mark.",
+  "left.i3.why": "A has two incomes on paper, and 300 are left. The size counts and not only the number.",
+  "left.i4": "What is the average for a month? Tap one. Then tap the check mark.",
+  "left.i4.why": "The sum is 4,200. Divided by six, that is 700.",
+  "left.i5": "How much is missing in the thinnest month? Tap one. Then tap the check mark.",
+  "left.i5.why": "550 − 200 = 350. That has to come from better months.",
+  "left.i6": "Which has the higher average, and by how much? Tap one. Then tap the check mark.",
+  "left.i6.why": "B: (1,000 + 3,200) ÷ 2 = 2,100. More on average, and harder to plan.",
+  "left.i7": "Who can pay all the bills on time without savings? Tap one. Then tap the check mark.",
+  "left.i7.why": "B has 2,100 on average, but in the thin months 900 are missing.",
+  "left.i8": "What does the second job really bring per hour? Tap one. Then tap the check mark.",
+  "left.i8.why": "120 − 20 = 100, and 100 ÷ 10 = 10. The time for the way is not even counted.",
+  "left.i9": "What does it bring for each hour that is gone? Tap one. Then tap the check mark.",
+  "left.i9.why": "180 ÷ 15 hours = 12.",
+  "left.i10": "How many hours are left then? Tap one. Then tap the check mark.",
+  "left.i10.why": "168 − 56 − 45 − 35 − 15 = 17. That is less than two and a half hours a day for all the rest.",
+  "left.i11": "How much stops if the factory closes? Tap one. Then tap the check mark.",
+  "left.i11.why": "Five incomes sound safe. Two of them hang on one factory, and that is 72 percent.",
+  "left.i12": "How much is it in a year? Tap one. Then tap the check mark.",
+  "left.i12.why": "4 × 4,000 = 16,000 and 8 × 1,000 = 8,000. Together 24,000.",
+  "left.i13": "How much can they take out each month? Tap one. Then tap the check mark.",
+  "left.i13.why": "24,000 ÷ 12 = 2,000. In summer they put something back for the winter.",
+  "left.i14": "How much income is left? Tap one. Then tap the check mark.",
+  "left.i14.why": "800 becomes 400. 1,600 + 400 = 2,000.",
+  "left.i15": "How much income is left? Tap one. Then tap the check mark.",
+  "left.i15.why": "A quarter of 2,400 is 600. 1,800 remain. If both hang on the same thing, the second does not cushion the first.",
+  "left.i16": "For whom is it meant? Tap one. Then tap the check mark.",
+  "left.i16.why": "So says the US Department of Labor. One must have earned enough before, and each state has its own rules.",
+  "left.i17": "What speaks against it? Tap one. Then tap the check mark.",
+  "left.i17.why": "Children, health and the way to work take time as well. One job is the usual case, not a mistake.",
+  "left.i18": "Whose two incomes hang together less? Tap one. Then tap the check mark.",
+  "left.i18.why": "If people lose interest in food, both of Mira’s shrink. Pianos go out of tune anyway.",
+  "left.i19": "What does each one get in an average month of the two? Tap one. Then tap the check mark.",
+  "left.i19.why": "2 × 600 = 1,200. Shared by three it is 400 for May and 0 for June, so 200 on average.",
+  "left.i20": "How many hours of the second job may he take at most? Tap one. Then tap the check mark.",
+  "left.i20.why": "18 − 15 = 3. The limit counts for all jobs together.",
+  "left.i21": "What is likely to be the problem? Tap one. Then tap the check mark.",
+  "left.i21.why": "The sum may be enough and still come too late. When money comes matters too.",
+  "left.i22": "What has changed, besides the fee? Tap one. Then tap the check mark.",
+  "left.i22.why": "If the site locks her out or shuts down, everything stops at once.",
+  "left.i23": "How much arrives? Tap one. Then tap the check mark.",
+  "left.i23.why": "10 percent of 1,800 is 180. 1,800 − 180 = 1,620.",
+  "left.i24": "What happens if the cafe fails? Tap one. Then tap the check mark.",
+  "left.i24.why": "She has put work and money into the same place.",
+  "left.i25": "By what share does the income fall? Tap one. Then tap the check mark.",
+  "left.i25.why": "400 ÷ 1,700 is about 0.235, so 24 percent. 400 ÷ 1,300 would compare it with the pension only.",
+  "left.i26": "What does she earn in the year? Tap one. Then tap the check mark.",
+  "left.i26.why": "52 − 6 = 46 weeks. 46 × 700 = 32,200.",
+  "left.i27": "Which brings more in a year? Tap one. Then tap the check mark.",
+  "left.i27.why": "A: 700 × 52 = 36,400. B: 780 × 46 = 35,880.",
+  "left.i28": "What do these ten have in common? Tap one. Then tap the check mark.",
+  "left.i28.why": "Many names, and one event that pays them all.",
+  "left.i29": "How much more does the family have at the end? Tap one. Then tap the check mark.",
+  "left.i29.why": "900 − 750 = 150. Whether that is worth the hours, only they can say.",
+  "left.i30": "What is the average for these six months? Tap one. Then tap the check mark.",
+  "left.i30.why": "8,000 ÷ 6 is about 1,333. The two empty months count as well."
+ },
+ "tasks": [
+  {
+   "id": "does-one-event-stop-both",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stop",
+    "groups": {
+     "b": "both incomes stop or shrink",
+     "o": "only one of them stops or shrinks",
+     "n": "neither stops"
+    },
+    "items": [
+     {
+      "t": "Mara drives a school bus and gives piano lessons at home. She breaks her arm.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He works at the ski lift, she rents out skis below it. A winter without snow.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The factory closes. Joel worked there, and his wife runs the lunch place across the street.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tim repairs phones in a shop and in the evenings on his own. His eyes no longer see small parts.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A family sells honey and rents out hives to orchards. A disease kills the bees.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Nora cleans offices by day and a theater at night. The city has a transit strike, and she has no car.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two sisters: one is a guide on the island, the other waits tables there. The ferry stops for the season.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Omar designs posters for concerts and sells drinks at them. For a year there are no concerts.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Kay writes for a paper and takes photos for the same paper. The paper shuts down.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "He bakes, she sells what he bakes. The oven breaks, and the new one comes in three weeks.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Lin drives food to people with her scooter, and parcels as well. The scooter is stolen.",
+      "g": "b",
+      "e": {
+       "o": "stop-as-o",
+       "n": "stop-as-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ben works in a hardware store. On Sundays he plays the organ in church. The store lets him go.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She is a nurse, he paints houses. It rains for four weeks.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Ada and Jo are both teachers, in two towns. One town closes its school.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A farmer grows apples and drives the snowplow for the county. A late frost takes the blossoms.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Raj works at a hotel desk and translates letters from home. The hotel closes for repairs.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Grandmother gets a pension, and her grandson works in a mine. The mine shuts.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Eva sews costumes and rents a room to a student. The student moves out.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He is a cook, she tests water for the city. People stop eating out for a time.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Mo teaches swimming and tutors math online. The pool is drained for a year.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A couple runs a kiosk, and he also reads the news on local radio. A new road leads the traffic past the kiosk.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Tess drives a taxi and draws comics for a magazine. The magazine changes its style and drops her.",
+      "g": "o",
+      "e": {
+       "b": "stop-as-b",
+       "n": "stop-as-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Ivan works in a bakery and mends clocks. The town changes the name of his street.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "She delivers mail, he is a librarian. The movie theater closes.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Rob is a plumber, and his wife is a judge. Their neighbor loses his job.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Alma works in a hospital and gives dance classes. Her cousin wins a contest.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He works for the railroad, she grooms dogs. A bank in another country fails.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Pia sells tickets at the zoo and plays in a band at weddings. The zoo gets a new elephant.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One brother is a baker, the other a tax clerk. The price of concert tickets goes up.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Sol is a gardener for the city and walks dogs. The school changes its schedule.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "She works in a pharmacy, he drives a garbage truck. The town is without a football team for a year.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Jun repairs elevators and grades exams. A new coffee shop opens next door.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The mother is a dentist, the son delivers papers. Their car gets a dent.",
+      "g": "n",
+      "e": {
+       "b": "stop-as-b",
+       "o": "stop-as-o"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-is-left",
+   "can": "swing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "left",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A household lives on $2,400 from one job and $600 from another, a month.",
+      "a": "80 percent",
+      "no": {
+       "24 percent": "left-part",
+       "75 percent": "left-whole"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A household lives on $1,500 and $1,500 a month. One of the two incomes stops.",
+      "a": "half",
+      "no": {
+       "all": "left-part",
+       "a quarter": "left-whole"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Household A: $2,700 and $300 a month. Household B: $1,500 and $1,500. In A the larger income stops, in B one of the two.",
+      "a": "B, with $1,500",
+      "no": {
+       "A, with $2,700": "left-part",
+       "both, with $3,000": "left-whole"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Six months of gig income: $900, $200, $1,100, $400, $1,000, $600.",
+      "a": "$700",
+      "no": {
+       "$4,200": "left-part",
+       "$650": "left-whole"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Gig income swings: best month $1,100, thinnest month $200. Rent is $550, due each month.",
+      "a": "$350",
+      "no": {
+       "$550": "left-part",
+       "$900": "left-whole"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Income A: $2,000 every month. Income B: $1,000 and $3,200, in turns.",
+      "a": "B, by $100 a month",
+      "no": {
+       "A, by $1,000 a month": "left-part",
+       "B, by $1,200 a month": "left-whole"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Income A: $2,000 every month. Income B: $1,000 and $3,200, in turns. Bills are $1,900 a month.",
+      "a": "only A",
+      "no": {
+       "only B": "left-whole",
+       "both of them": "left-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Dana earns $500 a week. A second job would bring $120 for 10 hours, and the way there costs $20 a week.",
+      "a": "$10",
+      "no": {
+       "$12": "left-part",
+       "$14": "left-whole"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A second job: 12 hours a week, and 3 more for the way. It pays $180 a week.",
+      "a": "$12",
+      "no": {
+       "$15": "left-part",
+       "$60": "left-whole"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Fifteen hours of a second job each week. A week has 168 hours; 56 are for sleep, 45 for the first job with the way, 35 for household and children.",
+      "a": "17 hours",
+      "no": {
+       "32 hours": "left-part",
+       "97 hours": "left-whole"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A family of five incomes: $900, $900, $300, $200 and $200 a month. The two of $900 come from the same factory.",
+      "a": "$1,800 of $2,500",
+      "no": {
+       "$900 of $2,500": "left-part",
+       "$2,500 of $2,500": "left-whole"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A shop earns $4,000 a month in summer, for 4 months, and $1,000 in the other 8 months.",
+      "a": "$24,000",
+      "no": {
+       "$5,000": "left-part",
+       "$60,000": "left-whole"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A shop earns $24,000 a year, most of it in summer. The owners want to live on the same sum each month.",
+      "a": "$2,000",
+      "no": {
+       "$4,000": "left-part",
+       "$6,000": "left-whole"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two jobs, $1,600 and $800 a month. In the smaller one the hours are cut by half.",
+      "a": "$2,000",
+      "no": {
+       "$1,200": "left-whole",
+       "$1,600": "left-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two jobs, $1,600 and $800 a month. Both firms cut the hours by a quarter in the same month.",
+      "a": "$1,800",
+      "no": {
+       "$2,000": "left-part",
+       "$600": "left-whole"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A driver loses his job because the firm moves away. In the US there is unemployment insurance.",
+      "a": "for those out of work through no fault of their own",
+      "no": {
+       "for all who would like to earn more than now": "left-part",
+       "only for people who have never had a job before": "left-whole"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Whoever has only one job has planned badly,” says a video.",
+      "a": "one job is what most working people have",
+      "no": {
+       "nobody is able to have two jobs at once": "left-whole",
+       "two jobs always pay less than one does": "left-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Mira tests recipes for a food company and writes about food for a paper. Her brother Al tests recipes and tunes pianos.",
+      "a": "Al’s, as a piano needs no recipe",
+      "no": {
+       "Mira’s, as writing is not cooking": "left-part",
+       "neither, as each has just two of them": "left-whole"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three friends have a band. They earn $600 for a wedding and share it equally. There are 2 weddings in May and none in June.",
+      "a": "$200",
+      "no": {
+       "$400": "left-part",
+       "$600": "left-whole"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kofi is 15 and has a job after school, 15 hours a week. He is offered another one, 6 hours a week. US law allows 18 hours in a school week at his age.",
+      "a": "3 hours",
+      "no": {
+       "6 hours": "left-part",
+       "18 hours": "left-whole"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Income 1 comes on the 1st of the month, income 2 on the 15th. The rent is due on the 5th and takes all of income 1.",
+      "a": "food from the 5th to the 15th",
+      "no": {
+       "there is too little work in sum": "left-whole",
+       "the rent cannot be paid in time": "left-part"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A potter earns $900 a month at markets and $900 from an online shop. She moves both to a single website that takes a fee of 10 percent.",
+      "a": "both now hang on one website",
+      "no": {
+       "she now has a third income": "left-part",
+       "her pots will sell much faster": "left-whole"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Fee: 10 percent. The potter sells for $1,800 a month on the website.",
+      "a": "$1,620",
+      "no": {
+       "$1,980": "left-whole",
+       "$1,790": "left-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An aunt lends her savings to a friend’s cafe and works there as well.",
+      "a": "she may lose pay and savings",
+      "no": {
+       "she loses her pay and no more": "left-part",
+       "she loses nothing of her own": "left-whole"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A pension of $1,300 and a small job of $400. The job ends.",
+      "a": "by about 24 percent",
+      "no": {
+       "by about 31 percent": "left-whole",
+       "by about 76 percent": "left-part"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A year has 52 weeks. A gig worker is ill for 3 weeks and takes 3 weeks off, both without pay. In the other weeks she earns $700.",
+      "a": "$32,200",
+      "no": {
+       "$36,400": "left-part",
+       "$4,200": "left-whole"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two offers. A: $700 a week, all year, paid when ill. B: $780 a week, but the 6 weeks of illness and vacation unpaid.",
+      "a": "A, by $520",
+      "no": {
+       "B, by $4,160": "left-part",
+       "B, by $80": "left-whole"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A town lives on one big fair in August. Hotels, taxis, food stands: ten kinds of work.",
+      "a": "one rainy August hits all of them",
+      "no": {
+       "ten kinds of work make it safe": "left-part",
+       "none of them needs any visitors": "left-whole"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A family has one income of $3,000. A second one would bring $900. Child care for these hours costs $750.",
+      "a": "$150",
+      "no": {
+       "$900": "left-part",
+       "$3,900": "left-whole"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Income goes: $2,000, $2,000, $2,000, then $0 for two months, then $2,000.",
+      "a": "$1,333",
+      "no": {
+       "$2,000": "left-part",
+       "$8,000": "left-whole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-household-four-events",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "He drives the ferry, she sells tickets for it. $2,100 and $1,300 a month.",
+      "e": "the ferry is replaced by a bridge; he gets the flu for two weeks; bread costs more; the ticket office gets a machine",
+      "k": "the bridge hits both: 0 of 3,400 are left; the machine hits only her: 2,100 are left",
+      "c": "her second skill is Polish: she could translate; that needs no ferry"
+     },
+     {
+      "h": "She is a hairdresser, he is a night guard in a museum. $1,900 and $2,000 a month.",
+      "e": "the museum closes for repairs; she hurts her wrist; half the town moves away; the bus line at night is dropped",
+      "k": "half the town moving away may hit both; the wrist hits only her: 2,000 are left",
+      "c": "a neighbor who works nights could share the car"
+     },
+     {
+      "h": "A father alone with two children: office job, $2,800, and on Saturdays he fixes computers, $400.",
+      "e": "the firm closes; he gets sick; the children need him on Saturdays; the internet is down for a day",
+      "k": "sickness may hit both, for both need him; if the firm closes, 400 of 3,200 are left",
+      "c": "unemployment insurance may replace part of the wage if he lost the job through no fault of his own"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented household: {h} | four events: {e}",
+   "ask": "make a table: events down the side, incomes across | put a cross where an income stops or shrinks | which event brings two crosses? why? | work out what is left in the worst case, and compare: {k} | what would loosen the knot between the two incomes? an idea: {c} | name a price of your idea: time, sleep, money for a course",
+   "watch": [
+    {
+     "see": "your advice is that both should work more",
+     "means": "that costs sleep and time with each other",
+     "next": "count the hours of the week before you advise"
+    },
+    {
+     "see": "you blame the household",
+     "means": "they did not close the ferry",
+     "next": "write a sentence that explains without blame"
+    },
+    {
+     "see": "you see that both incomes need one thing: a road, a season, a body",
+     "means": "that is the core of it",
+     "next": "give this thing a color in the table"
+    },
+    {
+     "see": "you are worried because there is not enough money, food or heat at home",
+     "means": "that happens in many families; it is not your fault, and it is not your job to solve it",
+     "next": "tell a grown-up you trust: a relative, a teacher, a school counselor; many schools give meals | in the US anybody can call 211; it finds food and help with bills near you"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  },
+  {
+   "id": "what-does-the-advice-overlook",
+   "can": "week",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Get a second job and you are safe!”",
+      "p": "Vera, 34, two small children, 40 hours in a laundry, one hour of bus each way",
+      "k": "her 50 hours with the way; a second job costs sleep and somebody to look after the children; it may bring little",
+      "b": "a course during working hours, a neighbor for the children, a job nearer home"
+     },
+     {
+      "a": "“Seven streams of income make you free. My course shows you how, for $499.”",
+      "p": "Luca, 19, who saw this in a video",
+      "k": "the one who sells it earns by the course; seven that nobody has shown to work are no protection; $499 are gone for sure",
+      "b": "ask who earns from the advice; talk it over with somebody who has nothing to sell"
+     },
+     {
+      "a": "“Work for two food delivery apps, then you do not depend on one.”",
+      "p": "Sam, 22, with one bike",
+      "k": "if the bike is stolen or Sam is ill, both stop; still, one app shutting down hits only half",
+      "b": "it helps against one danger and not against another; name both"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a piece of advice: {a} | for whom: {p}",
+   "ask": "which danger does the advice help against? | which one does it not touch? | what does it cost in hours, sleep and money? | compare: {k} | write better advice in three sentences: begin with a question to the person | compare: {b}",
+   "watch": [
+    {
+     "see": "you say that the advice is simply stupid",
+     "means": "often there is something right in it",
+     "next": "begin with “It helps if ...”"
+    },
+    {
+     "see": "somebody promises quick money, or wants money first",
+     "means": "that is a sign of fraud",
+     "next": "pay nothing, send no data; show it to a grown-up"
+    },
+    {
+     "see": "you find that one steady job can be the best answer",
+     "means": "for many people it is",
+     "next": "write what it gives: sleep, time, a fixed day for pay"
+    },
+    {
+     "see": "you are worried because there is not enough money, food or heat at home",
+     "means": "that happens in many families; it is not your fault, and it is not your job to solve it",
+     "next": "tell a grown-up you trust: a relative, a teacher, a school counselor; many schools give meals | in the US anybody can call 211; it finds food and help with bills near you"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ]
+}

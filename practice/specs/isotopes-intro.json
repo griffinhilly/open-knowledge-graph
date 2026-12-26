@@ -1,0 +1,967 @@
+{
+ "topic": "isotopes-intro",
+ "learner": "self",
+ "understand": {
+  "what": "isotopes are atoms of one element with different numbers of neutrons",
+  "mass": "mass number = protons + neutrons; it is counted and whole",
+  "same": "they behave almost alike in chemical reactions, for the electrons are the same",
+  "average": "the decimal in the table is an average, weighted by how common each isotope is: chlorine 75.76 % of mass 35 and 24.24 % of mass 37 gives about 35.45",
+  "none": "no single chlorine atom weighs 35.45",
+  "stable": "many isotopes are stable; carbon 14 is not: half of it is gone after about 5,700 years"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "works with protons, neutrons, mass number and averages"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells whether two atoms are isotopes, the same kind, or different elements"
+  },
+  "bag": {
+   "claim": "explain",
+   "does": "makes a weighted average with paper atoms and explains the decimal"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about isotopes"
+  }
+ },
+ "errors": {
+  "plain-middle": {
+   "looks": "takes the middle between the two masses",
+   "suggests": "the common isotope counts more often",
+   "next": "add up all atoms, then divide"
+  },
+  "weights-swapped": {
+   "looks": "leans to the rare isotope",
+   "suggests": "the average lies near the common one",
+   "next": "which kind is there more often?"
+  },
+  "adds-instead": {
+   "looks": "adds where it must subtract",
+   "suggests": "mass number already contains the protons",
+   "next": "mass number − protons = neutrons"
+  },
+  "gives-the-other-number": {
+   "looks": "gives another number from the text",
+   "suggests": "ask which number is wanted",
+   "next": "protons, neutrons or both together?"
+  },
+  "slips-by-one": {
+   "looks": "is off by one or two",
+   "suggests": "reckon again",
+   "next": "write the numbers under each other"
+  },
+  "tell-as-i": {
+   "looks": "puts it under “isotopes of one element”, wrongly",
+   "suggests": "either the protons differ, or the neutrons are equal too",
+   "next": "compare protons first, then neutrons"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “the same isotope”, wrongly",
+   "suggests": "something in the nucleus differs",
+   "next": "write protons and neutrons of both"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “two elements”, wrongly",
+   "suggests": "the protons are equal here",
+   "next": "count or work out the protons of both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "neutrons-and-averages",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Copper, rounded: 7 atoms of mass 63 and 3 of mass 65.",
+      "a": "63.6",
+      "no": {
+       "64": "plain-middle",
+       "64.4": "weights-swapped"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Chlorine, rounded: 3 atoms of mass 35 and 1 of mass 37.",
+      "a": "35.5",
+      "no": {
+       "36": "plain-middle",
+       "36.5": "weights-swapped"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Boron, rounded: 2 atoms of mass 10 and 8 of mass 11.",
+      "a": "10.8",
+      "no": {
+       "10.5": "plain-middle",
+       "10.2": "weights-swapped"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gallium, rounded: 6 atoms of mass 69 and 4 of mass 71.",
+      "a": "69.8",
+      "no": {
+       "70": "plain-middle",
+       "70.2": "weights-swapped"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A made-up element: 9 atoms of mass 20 and 1 of mass 22.",
+      "a": "20.2",
+      "no": {
+       "21": "plain-middle",
+       "21.8": "weights-swapped"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A made-up element: 1 atom of mass 50 and 3 of mass 54.",
+      "a": "53",
+      "no": {
+       "52": "plain-middle",
+       "51": "weights-swapped"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lithium from a lab, changed on purpose: 4 atoms of mass 6 and 6 of mass 7.",
+      "a": "6.6",
+      "no": {
+       "6.5": "plain-middle",
+       "6.4": "weights-swapped"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A made-up element: 1 atom of mass 30 and 4 of mass 31.",
+      "a": "30.8",
+      "no": {
+       "30.5": "plain-middle",
+       "30.2": "weights-swapped"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Carbon 13. Carbon has 6 protons.",
+      "a": "7",
+      "no": {
+       "13": "gives-the-other-number",
+       "19": "adds-instead"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Carbon 14. Carbon has 6 protons.",
+      "a": "8",
+      "no": {
+       "6": "gives-the-other-number",
+       "20": "adds-instead"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Uranium 235. Uranium has 92 protons.",
+      "a": "143",
+      "no": {
+       "146": "slips-by-one",
+       "327": "adds-instead"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Uranium 238. Uranium has 92 protons.",
+      "a": "146",
+      "no": {
+       "92": "gives-the-other-number",
+       "143": "slips-by-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hydrogen 1. Hydrogen has 1 proton.",
+      "a": "0",
+      "no": {
+       "1": "gives-the-other-number",
+       "2": "adds-instead"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hydrogen 3. Hydrogen has 1 proton.",
+      "a": "2",
+      "no": {
+       "3": "gives-the-other-number",
+       "4": "adds-instead"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "17 protons, 20 neutrons.",
+      "a": "37",
+      "no": {
+       "20": "gives-the-other-number",
+       "36": "slips-by-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "12 protons, 14 neutrons.",
+      "a": "26",
+      "no": {
+       "14": "gives-the-other-number",
+       "24": "slips-by-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "26 protons, 30 neutrons, 26 electrons.",
+      "a": "56",
+      "no": {
+       "82": "adds-instead",
+       "52": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Mass number 65, 36 neutrons.",
+      "a": "29",
+      "no": {
+       "101": "adds-instead",
+       "28": "slips-by-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Oxygen 16 and oxygen 18.",
+      "a": "2",
+      "no": {
+       "18": "gives-the-other-number",
+       "0": "slips-by-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Magnesium 24, 25 and 26.",
+      "a": "12",
+      "no": {
+       "14": "adds-instead",
+       "26": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Chlorine: about 76 of 100 atoms have mass 35, the others 37.",
+      "a": "nearer to 35",
+      "no": {
+       "nearer to 37": "weights-swapped",
+       "exactly 36": "plain-middle"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Boron: about 20 of 100 atoms have mass 10, the others 11.",
+      "a": "nearer to 11",
+      "no": {
+       "nearer to 10": "weights-swapped",
+       "exactly 10.5": "plain-middle"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Carbon: about 99 of 100 atoms have mass 12, one has 13.",
+      "a": "12.01",
+      "no": {
+       "12.99": "weights-swapped",
+       "12.5": "plain-middle"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The table says 6.94 for lithium. Its isotopes have mass 6 and 7.",
+      "a": "lithium 7",
+      "no": {
+       "lithium 6": "weights-swapped",
+       "both alike": "plain-middle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The table says 79.90 for bromine. Its isotopes have mass 79 and 81.",
+      "a": "about half and half",
+      "no": {
+       "almost all of it is 79": "weights-swapped",
+       "almost all of it is 81": "weights-swapped"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The table says 20.18 for neon. Its main isotopes have mass 20 and 22.",
+      "a": "neon 20",
+      "no": {
+       "neon 22": "weights-swapped",
+       "both alike": "plain-middle"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1,000 atoms of carbon 14. One half-life is about 5,700 years.",
+      "a": "500",
+      "no": {
+       "0": "slips-by-one",
+       "1,000": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "800 atoms of carbon 14. One half-life is about 5,700 years.",
+      "a": "200",
+      "no": {
+       "0": "slips-by-one",
+       "400": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An old beam has a quarter of its carbon 14 left. Half-life: 5,700 years.",
+      "a": "11,400 years",
+      "no": {
+       "5,700 years": "gives-the-other-number",
+       "22,800 years": "adds-instead"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A bag: 5 paper atoms of mass 10, 5 of mass 20.",
+      "a": "15",
+      "no": {
+       "30": "adds-instead",
+       "10": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Ten atoms weigh 355 together. Their masses are 35 and 37.",
+      "a": "35.5",
+      "no": {
+       "36": "plain-middle",
+       "36.5": "weights-swapped"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The average of a sample is 11.0. Boron has the masses 10 and 11.",
+      "a": "only boron 11",
+      "no": {
+       "half of each": "plain-middle",
+       "mostly boron 10": "weights-swapped"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-are-these-two",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "i": "isotopes of one element",
+     "s": "the same isotope",
+     "d": "two elements"
+    },
+    "items": [
+     {
+      "t": "6 protons and 6 neutrons; 6 protons and 8 neutrons.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Uranium 235 and uranium 238.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "17 protons, mass 35; 17 protons, mass 37.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "One hydrogen has a neutron, the other has none.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Both neutral with 8 electrons; masses 16 and 18.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "29 protons and 34 neutrons; 29 protons and 36.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An atom, and the same atom after it took in a neutron.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cobalt 59 from a magnet, cobalt 60 from a clinic.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Ordinary water and heavy water: their hydrogens.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Mass 24 with 12 neutrons; mass 25 with 13 neutrons.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Masses 63 and 65, both in one copper coin.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The rare lithium 6 and the common lithium 7.",
+      "g": "i",
+      "e": {
+       "s": "tell-as-s",
+       "d": "tell-as-d"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Carbon 12 in a pencil, carbon 12 in a leaf.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "11 protons, 12 neutrons, 11 electrons; and the same with 10 electrons.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Mass 16 with 8 protons; 8 protons with 8 neutrons.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Chlorine 35, and its ion with one electron more.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Iron 56 in blood, 26 protons with 30 neutrons in a nail.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Neon 20 at 0 degrees, neon 20 at 1,000 degrees.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Mass 23 with 11 protons; 12 neutrons with 11 protons.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Oxygen 16 alone, oxygen 16 bonded in water.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "1 proton and nothing else; hydrogen 1.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Gold 197 from a ring, gold 197 from a river.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "92 protons with 146 neutrons; uranium 238.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Carbon 14 in an old beam, carbon 14 in fresh wood.",
+      "g": "s",
+      "e": {
+       "i": "tell-as-i",
+       "d": "tell-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "6 protons, mass 14; 7 protons, mass 14.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Mass 40 with 18 protons; mass 40 with 20 protons.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Both have 10 electrons; one has 9 protons, one 11.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "8 neutrons with 6 protons; 8 neutrons with 8 protons.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "An atom, and what is left after it lost a proton.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Potassium 40 and argon 40.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Mass 14 with 8 neutrons; mass 14 with 7 neutrons.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Cobalt 59 and nickel 59.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Mass 31 with 16 neutrons; mass 32 with 16 neutrons.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "1 proton with 2 neutrons; 2 protons with 1 neutron.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Carbon 14, and what it has turned into thousands of years later.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Neutral with 17 electrons; neutral with 18 electrons.",
+      "g": "d",
+      "e": {
+       "i": "tell-as-i",
+       "s": "tell-as-s"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bag-of-atoms",
+   "can": "bag",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "35 and 37",
+      "n": "eight slips and two slips",
+      "r": "35.4; close to real chlorine, 35.45"
+     },
+     {
+      "m": "10 and 11",
+      "n": "two slips and eight slips",
+      "r": "10.8; close to real boron, 10.81"
+     },
+     {
+      "m": "63 and 65",
+      "n": "seven slips and three slips",
+      "r": "63.6; close to real copper, 63.55"
+     },
+     {
+      "m": "69 and 71",
+      "n": "six slips and four slips",
+      "r": "69.8; close to real gallium, 69.72"
+     },
+     {
+      "m": "79 and 81",
+      "n": "five slips and five slips",
+      "r": "80; close to real bromine, 79.90"
+     },
+     {
+      "m": "24, 25 and 26",
+      "n": "eight slips, one slip and one slip",
+      "r": "24.3; close to real magnesium, 24.31"
+     }
+    ]
+   },
+   "materials": "10 slips of paper; a bag or cup; pencil",
+   "setup": "write the masses {m} on the slips: {n}; put them in the bag",
+   "ask": "guess: near which number will the average lie? | add up all ten and divide by 10 | compare: {r} | draw 5 slips blind, work out their average, put them back; do it three times: why do the results jump about? | explain why no slip carries the average",
+   "watch": [
+    {
+     "see": "you add the masses once each and divide by the number of kinds",
+     "means": "that forgets how common each is",
+     "next": "every slip counts"
+    },
+    {
+     "see": "you think you have made a mistake because of the decimal",
+     "means": "an average may lie between whole numbers",
+     "next": "average the ages of two people, 12 and 13"
+    },
+    {
+     "see": "your draws of 5 differ a lot",
+     "means": "small samples jump; real samples hold huge numbers of atoms",
+     "next": "try with 8 slips"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-isotope-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Isotope means radioactive.",
+      "e": "carbon 12 and carbon 13 are isotopes and stable"
+     },
+     {
+      "x": "Every chlorine atom weighs 35.45.",
+      "e": "none does; it is 35 or 37, and 35.45 is the average"
+     },
+     {
+      "x": "Carbon 14 has 14 neutrons.",
+      "e": "14 counts protons and neutrons: 6 and 8"
+     },
+     {
+      "x": "Heavy water is another element.",
+      "e": "its hydrogen has one neutron more, but still 1 proton"
+     },
+     {
+      "x": "Dinosaur bones are dated with carbon 14.",
+      "e": "after some 50,000 years too little is left; dinosaurs died out 66 million years ago, so other methods are used"
+     },
+     {
+      "x": "After two half-lives everything is gone.",
+      "e": "a quarter is left: half of a half"
+     },
+     {
+      "x": "Isotopes react quite differently because they weigh differently.",
+      "e": "the electrons are the same, so the reactions are almost the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody claims: “{x}”",
+   "ask": "which number or word is mixed up? | give an example with protons and neutrons | compare: {e} | write the claim so that it is true | write how somebody could have come to the first version",
+   "watch": [
+    {
+     "see": "you put all the blame on one word",
+     "means": "often a number is misread as well",
+     "next": "say what the number counts"
+    },
+    {
+     "see": "you ask whether isotopes can be separated at all",
+     "means": "yes, by their small difference in mass, with great effort",
+     "next": "that is why it takes huge plants"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the average mass?",
+  "num.i1.why": "7 × 63 + 3 × 65 = 636; divided by 10: 63.6",
+  "num.i2": "what is the average mass?",
+  "num.i2.why": "3 × 35 + 1 × 37 = 142; divided by 4: 35.5",
+  "num.i3": "what is the average mass?",
+  "num.i3.why": "2 × 10 + 8 × 11 = 108; divided by 10: 10.8",
+  "num.i4": "what is the average mass?",
+  "num.i4.why": "6 × 69 + 4 × 71 = 698; divided by 10: 69.8",
+  "num.i5": "what is the average mass?",
+  "num.i5.why": "9 × 20 + 1 × 22 = 202; divided by 10: 20.2",
+  "num.i6": "what is the average mass?",
+  "num.i6.why": "1 × 50 + 3 × 54 = 212; divided by 4: 53",
+  "num.i7": "what is the average mass?",
+  "num.i7.why": "4 × 6 + 6 × 7 = 66; divided by 10: 6.6",
+  "num.i8": "what is the average mass?",
+  "num.i8.why": "1 × 30 + 4 × 31 = 154; divided by 5: 30.8",
+  "num.i9": "how many neutrons does it have?",
+  "num.i9.why": "13 − 6 = 7",
+  "num.i10": "how many neutrons does it have?",
+  "num.i10.why": "14 − 6 = 8",
+  "num.i11": "how many neutrons does it have?",
+  "num.i11.why": "235 − 92 = 143",
+  "num.i12": "how many neutrons does it have?",
+  "num.i12.why": "238 − 92 = 146",
+  "num.i13": "how many neutrons does it have?",
+  "num.i13.why": "1 − 1 = 0; it is the only common one without neutrons",
+  "num.i14": "how many neutrons does it have?",
+  "num.i14.why": "3 − 1 = 2",
+  "num.i15": "what is the mass number?",
+  "num.i15.why": "17 + 20 = 37",
+  "num.i16": "what is the mass number?",
+  "num.i16.why": "12 + 14 = 26",
+  "num.i17": "what is the mass number?",
+  "num.i17.why": "26 + 30 = 56; electrons do not count",
+  "num.i18": "how many protons?",
+  "num.i18.why": "65 − 36 = 29, copper",
+  "num.i19": "how many more neutrons has the heavier one?",
+  "num.i19.why": "the protons are equal, so the 2 are neutrons",
+  "num.i20": "how many protons has the heaviest, if the lightest has 12?",
+  "num.i20.why": "the same element, so the same 12 protons",
+  "num.i21": "near which number is the average?",
+  "num.i21.why": "the lighter kind is three times as common",
+  "num.i22": "near which number is the average?",
+  "num.i22.why": "four of five atoms weigh 11",
+  "num.i23": "what is the average?",
+  "num.i23.why": "one atom in 100 lifts it by one hundredth",
+  "num.i24": "which one is common?",
+  "num.i24.why": "6.94 lies close to 7",
+  "num.i25": "how common are they?",
+  "num.i25.why": "79.90 lies close to the middle, 80",
+  "num.i26": "which one is common?",
+  "num.i26.why": "20.18 lies close to 20",
+  "num.i27": "how many are left after 5,700 years?",
+  "num.i27.why": "half of them",
+  "num.i28": "how many are left after 11,400 years?",
+  "num.i28.why": "two half-lives: 400, then 200",
+  "num.i29": "how old is it, roughly?",
+  "num.i29.why": "half, and half again: two half-lives",
+  "num.i30": "what is the average mass?",
+  "num.i30.why": "equal numbers, so here it is the middle",
+  "num.i31": "what is the average mass?",
+  "num.i31.why": "355 ÷ 10 = 35.5",
+  "num.i32": "what is in the sample?",
+  "num.i32.why": "every atom of mass 10 would pull it below 11",
+  "tell": "what are these two atoms to each other?",
+  "tell.i": "equal protons, but other neutrons",
+  "tell.s": "equal protons and equal neutrons; electrons do not count",
+  "tell.d": "the protons differ",
+  "tell.r1": "carbon 12 and carbon 14",
+  "tell.r2": "the name fixes the protons, the numbers differ",
+  "tell.r3": "the two chlorines",
+  "tell.r4": "hydrogen 2 and hydrogen 1",
+  "tell.r5": "8 protons each: oxygen",
+  "tell.r6": "the two coppers",
+  "tell.r7": "one neutron more, same protons",
+  "tell.r8": "same protons, other mass",
+  "tell.r9": "mass 1 and mass 2",
+  "tell.r10": "12 protons each: magnesium",
+  "tell.r11": "copper has two stable kinds",
+  "tell.r12": "3 protons each",
+  "tell.r13": "where it sits does not matter",
+  "tell.r14": "only an electron is missing",
+  "tell.r15": "16 − 8 = 8 neutrons",
+  "tell.r16": "the nucleus is unchanged",
+  "tell.r17": "26 + 30 = 56",
+  "tell.r18": "heat does not change the nucleus",
+  "tell.r19": "23 − 11 = 12",
+  "tell.r20": "a bond leaves the nucleus alone",
+  "tell.r21": "hydrogen 1 has no neutron",
+  "tell.r22": "same nucleus",
+  "tell.r23": "92 + 146 = 238",
+  "tell.r24": "the same kind, only fewer of them in old wood",
+  "tell.r25": "carbon and nitrogen of equal mass",
+  "tell.r26": "argon and calcium",
+  "tell.r27": "fluoride and sodium ions",
+  "tell.r28": "carbon 14 and oxygen 16",
+  "tell.r29": "one proton fewer is another element",
+  "tell.r30": "19 and 18 protons",
+  "tell.r31": "6 protons and 7 protons",
+  "tell.r32": "the names differ, and so do the protons",
+  "tell.r33": "15 and 16 protons",
+  "tell.r34": "hydrogen 3 and helium 3",
+  "tell.r35": "nitrogen 14, with 7 protons",
+  "tell.r36": "17 and 18 protons"
+ },
+ "jobs": {
+  "number": "neutrons-and-averages",
+  "new place": "what-are-these-two",
+  "find the error": "mend-the-isotope-claim"
+ },
+ "left_out": {
+  "finding the element from protons": "atomic-number-and-identity",
+  "radiation and its dangers": "later pages",
+  "dating in detail": "named once"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+  "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl",
+  "https://en.wikipedia.org/wiki/Carbon-14"
+ ]
+}

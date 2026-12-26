@@ -19,61 +19,81 @@ status: validated
 # Zero Exponent
 
 ## Core Idea
-Any nonzero base raised to the zero power equals 1: x⁰ = 1 (for x not equal to 0). This follows from the quotient rule: x^n / x^n = x^(n−n) = x⁰, and since any nonzero number divided by itself equals 1, x⁰ must equal 1. This result surprises many students but is essential for the consistency of the exponent rules. The expression 0⁰ is typically considered undefined or indeterminate in algebra (though it is often defined as 1 in combinatorics and discrete math). The zero exponent arises naturally when simplifying expressions and is a building block for understanding negative exponents.
+Any number except 0, raised to the power 0, is 1, so 5⁰ = 1 and (−8)⁰ = 1. Look at the pattern: 16, 8, 4, 2 are 2⁴, 2³, 2², 2¹. Each step divides by 2, so 2⁰ is 1. The exponent belongs only to what it touches: 3x⁰ = 3, but (3x)⁰ = 1. In school algebra, 0⁰ has no value.
 
 ## How It's Best Learned
-Show the pattern: 2⁴ = 16, 2³ = 8, 2² = 4, 2¹ = 2, 2⁰ = ? Each step divides by 2, so 2⁰ = 1. Repeat with other bases. Prove it using the quotient rule. Practice with expressions like (3x)⁰ = 1, 3x⁰ = 3(1) = 3, and −5⁰ = −1. These distinctions test whether students truly understand the convention.
+1. Write 2⁴ = 16, 2³ = 8, 2² = 4 and 2¹ = 2 in a column. Each step divides by 2, so write the next line.
+2. Do the same with 5 and with 10.
+3. Work out 7² / 7² as numbers: 49/49 = 1. Then use the rule: 7²⁻² = 7⁰.
+4. Circle what the exponent touches in 4x⁰, (4x)⁰, −6⁰ and (−6)⁰. The values are 4, 1, −1 and 1.
+5. Put it into a sum: 5 · 8⁰ + 2 = 5 · 1 + 2 = 7.
+6. Ask which value the letter must not have. In (x − 3)⁰ it is 3.
+
+If you are stuck, say “one, times no factors”.
 
 ## Common Misconceptions
-- Thinking x⁰ = 0 (the most common error — "anything times zero is zero" reasoning, which does not apply to exponents).
-- Not distinguishing between (3x)⁰ = 1 and 3x⁰ = 3.
-- Thinking 0⁰ = 0 or 0⁰ = 1 without recognizing the ambiguity.
+- “x⁰ is 0.” It is 1: x³, x², x¹, x⁰ are each the one before divided by x.
+- “x⁰ is x.” That is x¹.
+- “3x⁰ is 1.” Only the x has the exponent, so it is 3.
+- “−5⁰ is 1.” The minus stands outside: it is −1, while (−5)⁰ is 1.
+- “0⁰ is 1 like the others.” School algebra gives it no value. Some branches of mathematics set it to 1 because that suits their formulas.
 
 ## Questions
 
 ```yaml
-- question: "What is the value of −5⁰?"
+- question: "What is −5⁰?"
   type: multiple-choice
-  options:
-    - "1"
-    - "−1"
-    - "0"
-    - "5"
-  answer: 1
-  explanation: "By order of operations, exponentiation is applied before negation unless parentheses indicate otherwise. −5⁰ means −(5⁰) = −(1) = −1. If the negative sign were part of the base, it would be written (−5)⁰ = 1. This distinction is critical: the exponent applies only to what is directly beneath it — the 5 — not to the minus sign in front."
+  options: ["1", "0", "−1", "−5"]
+  answer: 2
+  explanation: "The exponent touches only the 5: −(5⁰) = −1. But (−5)⁰ would be 1."
 
-- question: "A student claims that x⁰ = 1 is 'just an arbitrary mathematical convention with no deeper justification.' Which argument best refutes this?"
+- question: "Somebody says x⁰ = 1 was picked for no reason. What is the best answer?"
   type: multiple-choice
-  options:
-    - "Mathematicians never make arbitrary definitions — all mathematical rules are derived from physical observation"
-    - "The quotient rule requires xⁿ / xⁿ = x^(n−n) = x⁰, and any nonzero value divided by itself equals 1, so x⁰ = 1 is the only value that keeps the rule consistent"
-    - "The rule is useful in polynomials and scientific notation, which confirms it must be correct"
-    - "It cannot be justified — x⁰ = 1 is indeed a convention chosen for convenience"
+  options: ["It was measured, like the speed of sound in the air.", "xⁿ / xⁿ is 1, and the quotient rule calls it x⁰.", "Numbers to a small power are always close to 1.", "Any value would do, but 1 is the easiest to remember."]
   answer: 1
-  explanation: "x⁰ = 1 is not arbitrary — it is the unique value required by the quotient rule. x^n / x^n = x^(n−n) = x⁰, and any nonzero number divided by itself equals 1. So x⁰ must equal 1 or the quotient rule breaks. The rule isn't chosen for convenience; it's forced by consistency with the rest of the exponent system."
+  explanation: "Only 1 fits the rules for powers. With any other value xⁿ / xⁿ and xⁿ⁻ⁿ would differ."
 
-- question: "x⁰ = 0 because exponents count how many times you multiply, and multiplying zero times produces nothing — so zero is the natural result."
+- question: "x⁰ is 0, because zero factors give nothing."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about zero exponents. 'Multiplying zero times' corresponds to an empty product, which in mathematics equals 1 (the multiplicative identity) — not 0. More rigorously, x⁰ = 1 follows from the quotient rule: x^n / x^n = x⁰ = 1 for any nonzero x. The 'multiply by zero' intuition confuses exponentiation with multiplication."
+  explanation: "2³ is 1 · 2 · 2 · 2. With no factor 2 the 1 stays. The quotient rule gives 1 as well."
 
-- question: "The expressions (3x)⁰ and 3x⁰ are not equal: (3x)⁰ = 1, while 3x⁰ = 3."
+- question: "For x not 0, (3x)⁰ is 1 and 3x⁰ is 3."
   type: true-false
   answer: true
-  explanation: "This is a direct test of what the exponent applies to. In (3x)⁰, the entire expression 3x is the base, so the result is 1. In 3x⁰, only x is raised to the zero power: x⁰ = 1, and the coefficient 3 is unaffected, giving 3 × 1 = 3. Parentheses determine the base; without them, exponentiation applies only to the immediately preceding term."
+  explanation: "In (3x)⁰ the whole 3x is the base. In 3x⁰ only x is, and 3 · 1 = 3."
 
-- question: "Why is 0⁰ considered undefined or indeterminate in algebra, even though x⁰ = 1 holds for every other nonzero value of x?"
+- question: "The rule x⁰ = 1 leaves out x = 0. Why?"
   type: short-answer
-  answer: "The standard proof that x⁰ = 1 relies on the quotient rule: x^n / x^n = 1 because any nonzero value divided by itself is 1. But this requires the base to be nonzero, since 0/0 is undefined — not 1. With a base of 0, the quotient rule cannot be used to establish the value, so 0⁰ is undefined (or indeterminate, depending on context)."
-  explanation: "In calculus and combinatorics, 0⁰ is sometimes defined as 1 for convenience in formulas, but this is a contextual convention, not a consequence of the exponent rules. In algebra, the safe answer is that 0⁰ is undefined. This matters practically: expressions like (x − 3)⁰ implicitly assume x ≠ 3."
+  answer: "The reason is xⁿ / xⁿ = 1, and for x = 0 that is 0/0. You cannot divide by 0."
+  explanation: "So (x − 3)⁰ = 1 holds for every x except 3. In school algebra 0⁰ has no value, and some branches of mathematics set it to 1."
 ```
 
 ## Explainer
 
-The zero exponent rule feels strange at first — why should raising something to the zeroth power give 1 rather than 0? The answer lies in the exponent rules you already know, and the logic is cleaner than you might expect. You learned the **quotient rule**: xⁿ / xⁿ = x^(n−n) = x⁰. But any nonzero number divided by itself is exactly 1 — that is just the definition of division. So x⁰ = 1 is not an arbitrary convention; it is the *only* value that keeps the quotient rule consistent. The rule forces the result.
+Why should a number to the power 0 be 1, and not 0? There are two reasons.
 
-A helpful way to see this is the descending powers pattern. Start with a base, say 2, and list decreasing exponents: 2⁴ = 16, 2³ = 8, 2² = 4, 2¹ = 2. Each step divides by 2. What comes next? Dividing 2 by 2 gives 1, so 2⁰ = 1. The same pattern works for any nonzero base: 5⁴ = 625, 5³ = 125, 5² = 25, 5¹ = 5, 5⁰ = 1. The pattern never gives zero — it gives 1, and then the next step (negative exponents) continues by giving fractions like 1/5, 1/25, and so on. Understanding this prepares you directly for negative exponents.
+The first is a pattern:
+5⁴ = 625, 5³ = 125, 5² = 25, 5¹ = 5.
+Each step divides by 5. The next step is 5 / 5 = 1. So 5⁰ = 1.
 
-The trickiest application of the zero exponent rule is careful attention to what the exponent applies to. In **(3x)⁰**, the entire expression 3x is the base, so the whole thing equals 1. In **3x⁰**, only x is raised to the zero power: x⁰ = 1, and then you still have the coefficient 3, giving 3 · 1 = 3. Similarly, **−5⁰** means −(5⁰) = −1, not (−5)⁰ = 1. These distinctions come down to order of operations — exponentiation happens before multiplication, so the exponent only applies to what is immediately below it unless parentheses say otherwise. This is exactly the kind of precision that exponent rules require.
+The second comes from a rule. 5² / 5² = 25/25 = 1. The quotient rule says to subtract the exponents: 5²⁻² = 5⁰. Both describe the same number, so 5⁰ is 1.
 
-The one genuine exception is **0⁰**, which does not equal 1 by this argument (since 0/0 is undefined, not 1). In most algebra contexts, 0⁰ is treated as undefined or indeterminate. This matters in practice: when you encounter expressions like (x − 3)⁰, you implicitly assume x ≠ 3. The zero exponent rule holds for every nonzero base and is an essential piece of working with polynomials, scientific notation, and the broader landscape of exponent arithmetic that continues through the rest of algebra.
+You can also see it this way. 5² is 1 · 5 · 5. With no factors 5 at all, the starting 1 is left.
+
+Look closely at what the exponent touches. 3x⁰ is 3 · 1 = 3. But (3x)⁰ is 1. In the same way −5⁰ is −1, while (−5)⁰ is 1.
+
+Here is a full example:
+4 · (−2)⁰ − 3⁰ + 2².
+
+Powers come first: (−2)⁰ = 1, 3⁰ = 1 and 2² = 4.
+Then do the times: 4 · 1 = 4.
+Then work from left to right: 4 − 1 + 4 = 7.
+
+Check by putting the values in once more: 4 · 1 − 1 + 4 = 7. Somebody who takes the power 0 as 0 gets 4 · 0 − 0 + 4 = 4.
+
+The base 0 is left out, because 0/0 has no value.
+
+The game writes f(2), which means: put 2 in for x. For f(x) = 4 · 3ˣ, f(2) = 4 · 9 = 36 and f(0) = 4. The base may be a fraction, as in (1/2)ˣ: (1/2)³ is 1/8.
+
+Go back to the powers of 5, which end with 5⁰ = 1. Divide by 5 once more, and you reach negative exponents.

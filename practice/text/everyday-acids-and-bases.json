@@ -1,0 +1,202 @@
+{
+ "title": "Everyday acids and bases",
+ "intro": "You are learning where you meet acids and bases, and what work they do. You also learn to judge a pH reading against the range that is needed.",
+ "errors": {
+  "turns-the-scale": {
+   "means": "You may be holding the scale the wrong way round.",
+   "next": "Remember that a low number is acidic and a high number is basic."
+  },
+  "misses-the-border": {
+   "means": "The reading may not have been set beside both ends of the range.",
+   "next": "Write the low end, the reading and the high end in a row."
+  },
+  "sees-trouble-in-every-number": {
+   "means": "You may expect every good number to be 7.",
+   "next": "Check whether the reading lies between the two ends."
+  },
+  "tell-as-a": {
+   "means": "A reaction or a sharp effect can look like the work of an acid.",
+   "next": "Name the substance that does it, and ask whether it is sour."
+  },
+  "tell-as-b": {
+   "means": "A soft, slippery or cleaning effect can look like the work of a base.",
+   "next": "Look for soda, soap, lime or an antacid."
+  },
+  "tell-as-n": {
+   "means": "The thing can look too ordinary for chemistry.",
+   "next": "Look for something sour or soapy that takes part, and name it."
+  }
+ },
+ "tasks": {
+  "does-it-fit": {
+   "title": "Does it fit?",
+   "about": "This checks that you can compare a pH reading with the range a job or living thing needs."
+  },
+  "who-does-the-work": {
+   "title": "Who does the work?",
+   "about": "This checks that you can tell whether an acid, a base or neither is at work."
+  },
+  "detective-on-the-packet": {
+   "title": "Packet detective",
+   "materials": "three food packets or photos of them, such as {k}; paper and pencil",
+   "setup": "Only read. Nothing is opened, mixed or tasted.\nLook for this word: {word}.",
+   "say": "1. List the ingredients that sound like an acid or a base.\n2. Mark each one a for acid or b for base.\n3. Guess why the maker put it in. Then compare:\n{job}\n4. Find one more packet with the same helper.\n5. Say which helper you would miss if it were left out, and what you would notice.",
+   "watch": [
+    {
+     "see": "If you write that every word with “acid” is dangerous:",
+     "means": "The word names a family, and what counts is which one and how much.",
+     "next": "Find an acid that you eat every day."
+    },
+    {
+     "see": "If you find both an acid and soda in one packet:",
+     "means": "Dry, they lie side by side; wet, they make gas.",
+     "next": "Say in which kind of food a maker would want that."
+    },
+    {
+     "see": "If you find no word that fits:",
+     "means": "Some helpers go by other names.",
+     "next": "Look for “bicarbonate”, “vinegar”, “cultures” or a word that ends in “ate”."
+    }
+   ],
+   "safety": "Read food packets only. Leave cleaners and medicines where they are, and never mix products to see what happens.",
+   "values": {
+    "it tastes fresh and helps the food to keep": "It tastes fresh and helps the food to keep.",
+    "few germs can grow in it": "Few germs can grow in it.",
+    "it makes gas that lifts the dough": "It makes gas that lifts the dough.",
+    "bacteria make the acid that thickens and keeps the food": "Bacteria make the acid that thickens and keeps the food.",
+    "cola gets its sharpness, and in cheese the salts of this acid keep fat and water together": "Cola gets its sharpness, and in cheese the salts of this acid keep fat and water together.",
+    "ascorbic acid is vitamin C, and it slows browning": "Ascorbic acid is vitamin C, and it slows browning."
+   }
+  },
+  "mend-the-kitchen-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Write which part is true.\n2. Name the fact or number that breaks the rest. Then compare:\n{e}\n3. Write the claim again so that it holds.\n4. Say who might act wrongly because of the first version, and how.",
+   "watch": [
+    {
+     "see": "If you change one word and the claim is still too wide:",
+     "means": "Words such as “all” and “best” promise too much.",
+     "next": "Say for whom, how much or where."
+    },
+    {
+     "see": "If you say that the claim is a lie:",
+     "means": "Most claims of this kind have a true core.",
+     "next": "Write down the true part first."
+    }
+   ],
+   "safety": "Use paper only. Antacids are medicine and come from a grown-up. Test nothing on your skin or tongue.",
+   "values": {
+    "lungs and kidneys hold blood in the artery at 7.38 to 7.42, whatever you ate": "Lungs and kidneys hold blood in the artery at 7.38 to 7.42, whatever you ate.",
+    "you need acid in the stomach, and strong bases burn skin and eyes just as acids do": "You need acid in the stomach, and strong bases burn skin and eyes just as acids do.",
+    "carbon dioxide from the air brings it to about 5.6": "Carbon dioxide from the air brings it to about 5.6.",
+    "it depends on the plant; blueberries want 4.5 to 5.5": "It depends on the plant; blueberries want 4.5 to 5.5.",
+    "at 4.2 to 4.4 it is less acidic than orange juice; it harms lakes, forests and stone over years": "At 4.2 to 4.4 it is less acidic than orange juice; it harms lakes, forests and stone over years.",
+    "lime and wood ash are natural, and both can hurt skin and eyes": "Lime and wood ash are natural, and both can hurt skin and eyes.",
+    "they are medicine: the label sets the amount, and a grown-up gives them": "They are medicine: the label sets the amount, and a grown-up gives them."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i1.why": "6.8 lies above 5.5, and higher means more basic.",
+  "num.i2": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i2.why": "5.1 lies between 4.5 and 5.5.",
+  "num.i3": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i3.why": "3.9 lies below 4.5, and lower means more acidic.",
+  "num.i4": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i4.why": "5.8 lies below 6.5, and lower means more acidic.",
+  "num.i5": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i5.why": "7.2 lies between 6.5 and 7.5.",
+  "num.i6": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i6.why": "8.1 lies above 7.5, and higher means more basic.",
+  "num.i7": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i7.why": "7.40 lies between 7.38 and 7.42.",
+  "num.i8": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i8.why": "7.31 lies below 7.38, and lower means more acidic.",
+  "num.i9": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i9.why": "7.49 lies above 7.42, and higher means more basic.",
+  "num.i10": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i10.why": "7.5 lies between 7.2 and 7.8.",
+  "num.i11": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i11.why": "8.2 lies above 7.8, and higher means more basic.",
+  "num.i12": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i12.why": "6.9 lies below 7.2, and lower means more acidic.",
+  "num.i13": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i13.why": "7.7 lies between 6.5 and 8.0.",
+  "num.i14": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i14.why": "5.6 lies below 6.5, and lower means more acidic.",
+  "num.i15": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i15.why": "9.0 lies above 8.0, and higher means more basic.",
+  "num.i16": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i16.why": "4.4 lies above 3.8, and higher means more basic.",
+  "num.i17": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i17.why": "3.5 lies between 3.2 and 3.8.",
+  "num.i18": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i18.why": "2.7 lies below 3.2, and lower means more acidic.",
+  "num.i19": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i19.why": "5.4 lies between 5.0 and 6.0.",
+  "num.i20": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i20.why": "7.1 lies above 6.0, and higher means more basic.",
+  "num.i21": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i21.why": "4.2 lies below 5.0, and lower means more acidic.",
+  "num.i22": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i22.why": "6.4 lies between 6.0 and 6.8.",
+  "num.i23": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i23.why": "7.6 lies above 6.8, and higher means more basic.",
+  "num.i24": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i24.why": "4.9 lies below 6.0, and lower means more acidic.",
+  "num.i25": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i25.why": "5.7 lies above 4.6, and higher means more basic.",
+  "num.i26": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i26.why": "4.4 lies between 4.2 and 4.6.",
+  "num.i27": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i27.why": "3.8 lies below 4.2, and lower means more acidic.",
+  "num.i28": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i28.why": "7.6 lies below 8.0, and lower means more acidic.",
+  "num.i29": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i29.why": "8.2 lies between 8.0 and 8.4.",
+  "num.i30": "How does the reading compare with the range? Tap one. Then tap the check mark.",
+  "num.i30.why": "8.8 lies above 8.4, and higher means more basic.",
+  "tell": "What does the work here? Tap one. Then tap the check mark.",
+  "tell.a": "An acid is at work here.",
+  "tell.b": "A base is at work here.",
+  "tell.n": "No acid or base is needed for this change.",
+  "tell.r1": "Citric acid slows the browning.",
+  "tell.r2": "Acetic acid stops most germs from growing.",
+  "tell.r3": "Lactic acid makes the milk protein clump.",
+  "tell.r4": "The stomach makes hydrochloric acid.",
+  "tell.r5": "Acid in the rain dissolves the stone.",
+  "tell.r6": "The sharp taste comes mostly from phosphoric acid.",
+  "tell.r7": "The crust is limestone, and the acid dissolves it.",
+  "tell.r8": "The acid makes the milk protein clump.",
+  "tell.r9": "Many ants spray formic acid.",
+  "tell.r10": "Weak carbonic acid dissolves limestone.",
+  "tell.r11": "Bacteria in the dough make acids.",
+  "tell.r12": "The powder is mostly citric acid.",
+  "tell.r13": "Calcium carbonate takes up the extra acid.",
+  "tell.r14": "The lime takes up acid.",
+  "tell.r15": "Bar soap in water is slightly basic.",
+  "tell.r16": "Bakers use a basic bath, and they wear gloves for it.",
+  "tell.r17": "This juice is slightly basic and takes up the acid.",
+  "tell.r18": "Dissolved limestone takes up the acid.",
+  "tell.r19": "Lime water is a base that loosens the skins.",
+  "tell.r20": "Potash is a base and takes up acid in the cocoa.",
+  "tell.r21": "Saliva carries a mild base.",
+  "tell.r22": "Wood ash is basic.",
+  "tell.r23": "Potash from ashes is a base.",
+  "tell.r24": "The lime takes up acid.",
+  "tell.r25": "Salt lowers the freezing point, with no help from an acid or a base.",
+  "tell.r26": "The sugar only dissolves.",
+  "tell.r27": "Oil is lighter than water.",
+  "tell.r28": "The water goes into the air.",
+  "tell.r29": "Heat melts the butter.",
+  "tell.r30": "Water moves into the raisin.",
+  "tell.r31": "The hot taste of pepper is not sourness.",
+  "tell.r32": "Sand is heavier than water.",
+  "tell.r33": "Sugar comes out as crystals.",
+  "tell.r34": "This is magnetism, not chemistry.",
+  "tell.r35": "Water turns back into drops.",
+  "tell.r36": "More air is pressed into the tire."
+ }
+}

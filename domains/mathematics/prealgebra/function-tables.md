@@ -20,61 +20,79 @@ status: validated
 # Input-Output Tables and Function Rules
 
 ## Core Idea
-An input-output table shows pairs of values where each input is transformed by a rule to produce an output. If the rule is "multiply by 3 and add 1," the table for inputs 1, 2, 3 gives outputs 4, 7, 10. Recognizing the rule from a table — and generating new outputs from new inputs — is an early form of functional thinking. Input-output tables are the precursor to function notation, graphing equations, and understanding linear relationships. They train students to see patterns and express them symbolically.
+A table can show what a rule does. Each number that goes in, the input, gives one number that comes out, the output.
+
+For the rule y = 3x + 1, the inputs 1, 2, 3 give 4, 7, 10. To find a rule, look how the output changes when the input grows by 1. A rule is right only if it fits every row.
 
 ## How It's Best Learned
-Give tables with the rule hidden and ask students to discover it. Start with one-operation rules, then two-operation rules. Have students both complete tables given a rule and find the rule given a table. Connect to the coordinate plane by plotting input-output pairs as points — they will see the points form a line for linear rules.
+1. Make a table for y = 3x + 1 with the inputs 0, 1, 2, 3. You get 1, 4, 7, 10.
+2. Mark the step from row to row. It is 3, the number in front of x.
+3. Look at the input 0. It gives 1, the number added at the end.
+4. Now find a rule yourself. The inputs 1, 2, 3 give 5, 8, 11. The step is 3, so start with 3x. But 3 × 1 = 3 and 5 comes out, so add 2.
+5. Test every row: 5, 8, 11.
+6. Look at the gaps. The inputs 2, 4, 6 give 5, 9, 13. That is 4 for two steps, so the rule is y = 2x + 1.
+7. Draw the rows as points.
+
+If you are stuck, make a row for the input 0 first.
 
 ## Common Misconceptions
-- Finding a rule that works for the first pair but not the rest (checking only one pair).
-- Confusing additive patterns with multiplicative ones (seeing +3 when the rule is ×2 + 1).
-- Not expressing the rule algebraically — staying with verbal descriptions when a formula is expected.
+- “It fits the first row, so it is the rule.” Test all the rows.
+- “The outputs go up by 4, so it is 4x.” That holds only if the inputs go up by 1.
+- “The step is 3, so y = x + 3.” A step of 3 means 3x.
+- “The input 0 always gives 0.” For y = 3x + 2 it gives 2.
+- “A function may not give the same output twice.” It may. But one input may not have two outputs.
 
 ## Questions
 
 ```yaml
-- question: "A function table shows inputs 1, 2, 3, 4 and outputs 5, 8, 11, 14. A student checks only the first row and concludes the rule is 'output = input + 4.' What is wrong with this approach?"
+- question: "A table has the inputs 1, 2, 3, 4 and the outputs 5, 8, 11, 14. Somebody looks at the first row and says: y = x + 4. What is wrong?"
   type: multiple-choice
   options:
-    - "The rule should always involve multiplication rather than addition"
-    - "The student should have checked the last row instead of the first"
-    - "The rule works for (1, 5) but fails for (2, 8): 2 + 4 = 6, not 8. A rule must be verified against every row in the table"
-    - "Addition rules cannot produce outputs greater than 10"
+    - "The rule must start with ×."
+    - "The last row counts, not the first."
+    - "It fails for the other rows."
+    - "Its output for the input 1 is not 5."
   answer: 2
-  explanation: "Checking only one pair is the most common error in finding function rules. The input-output pair (1, 5) satisfies many rules — output = input + 4, output = 5, output = 5 × input, output = input² + 4, etc. The discipline of verifying against all rows eliminates coincidental matches. The correct rule here is y = 3x + 2: the constant difference between consecutive outputs is 3 (linear), and checking (1,5): 3(1) + 2 = 5 ✓, (2,8): 3(2) + 2 = 8 ✓. Always check every row."
+  explanation: "For the input 2 that rule gives 6, not 8. The rule y = 3x + 2 fits all rows: 5, 8, 11, 14."
 
-- question: "A table shows inputs 1, 2, 3, 4 with outputs 3, 9, 27, 81. How can you tell this is NOT a linear rule, and what is the correct rule?"
+- question: "The inputs 1, 2, 3, 4 give the outputs 3, 9, 27, 81. What do you see?"
   type: multiple-choice
   options:
-    - "The rule is y = 3x because outputs are always multiples of 3; linear rules have outputs that are multiples of the multiplier"
-    - "The rule is y = 3^x because consecutive outputs have a constant ratio of 3 (not a constant difference), which indicates exponential growth"
-    - "The rule is y = x³ because the outputs 3, 9, 27, 81 are cubes of 3"
-    - "The rule is y = x + 2 because the differences are constant at 6, 18, 54"
-  answer: 1
-  explanation: "Linear rules have a constant *difference* between consecutive outputs (e.g., +3, +3, +3...). Exponential rules have a constant *ratio* (e.g., ×3, ×3, ×3...). Here: 9/3 = 3, 27/9 = 3, 81/27 = 3 — constant ratio of 3, so the rule is y = 3^x. The misconception in option A is confusing 'multiples of 3' with linear growth; y = 3x would give 3, 6, 9, 12 (constant difference of 3), not 3, 9, 27, 81."
+    - "The output is multiplied by 3."
+    - "The output grows by 6 each time."
+    - "The rule is y = 3x for all rows."
+    - "The output is the input times 9."
+  answer: 0
+  explanation: "9 ÷ 3 = 3, 27 ÷ 9 = 3 and 81 ÷ 27 = 3. The steps 6, 18 and 54 are not equal. The rule y = 3x fits only the first row."
 
-- question: "Each row in a function table corresponds to a coordinate pair (input, output) = (x, y), and plotting all such pairs produces the graph of the rule."
+- question: "Each row of a table can be drawn as a point (input, output)."
   type: true-false
   answer: true
-  explanation: "This connection is direct and important: function tables and graphs are two representations of the same relationship. Each table row is one point on the graph. Linear rules (constant difference) plot as straight lines; exponential rules plot as curves; quadratic rules plot as parabolas. Understanding this equivalence means that learning to read tables now directly builds the intuition needed for graphing equations in the next course."
+  explanation: "Input 3 and output 8 give the point (3, 8). For a rule like y = 3x − 1, all the points lie on a straight line."
 
-- question: "If a rule correctly predicts the output for the first input-output pair in a table, it is the correct rule for the entire table."
+- question: "A rule that fits the first row fits the whole table."
   type: true-false
   answer: false
-  explanation: "Many different rules can produce the correct output for a single input. For example, given (2, 8), the rule could be y = 4x, y = x³, y = x + 6, y = 2x + 4, or infinitely many others. The correct rule must work for every row. This is not just a procedural check — it reflects the underlying concept: a function rule is a relationship that holds universally for all inputs, not a coincidence that happens to work once."
+  explanation: "Many rules send 2 to 8, such as 4x, x + 6 and x³. Only the other rows can decide."
 
-- question: "How would you find the rule for a linear function table, and why must you verify the rule against every row rather than stopping after the first match?"
+- question: "Find the rule for the inputs 0, 1, 2, 3 with the outputs 4, 9, 14, 19. How do you check it?"
   type: short-answer
-  answer: "To find a linear rule: (1) Calculate the difference between consecutive outputs. If the differences are constant, the multiplier (slope) equals that constant difference. (2) Use one input-output pair to find the constant: multiply the input by the slope and compare to the output; the difference is the constant term. This gives the rule y = mx + b. You must verify against every row because any single pair is consistent with infinitely many rules. The correct rule is the one that describes the universal pattern — a relationship that holds for all inputs — not just a coincidence that works for one. A rule that fails any row is not the rule."
-  explanation: "The two-step algorithm (constant difference → slope, then one pair → constant) is the systematic method for linear rules. The verification requirement is an instance of a broader mathematical discipline: a proposed rule is only valid when it passes all tests, not just selected ones. This same standard applies throughout algebra — a solution to an equation must satisfy the equation, not just look plausible."
+  answer: "y = 5x + 4. The step is 5, and for 0 the output is 4. Check: 5 × 3 + 4 = 19, and the other rows."
+  explanation: "The step for 1 gives the number in front of x. A rule has to fit every row."
 ```
 
 ## Explainer
 
-You already know how to evaluate variable expressions: substitute a number for the variable, then apply the order of operations. A function table is exactly this process organized systematically. The input column lists values going into the expression; the output column shows the results. If the rule is 3x + 1, then input 2 gives output 7, input 5 gives output 16, and so on. Every row is one substitution. The table makes the pattern visible by laying out many substitutions side by side.
+Think of a machine. A number goes in, the same rule works on it, and a number comes out. The number that goes in is the input. The number that comes out is the output.
 
-The more powerful skill is the reverse: given a completed table, find the rule. Start by examining how the outputs change as the inputs increase by 1. If consecutive outputs differ by a constant amount — say every time the input goes up by 1, the output goes up by 3 — the relationship is **linear**, meaning the rule has the form mx + b. For example, if inputs 1, 2, 3 give outputs 5, 8, 11, consecutive outputs grow by 3, so the multiplier m = 3. Then check one specific pair: 3 × 1 = 3, but the output is 5, so b = 2. The rule is 3x + 2. This two-step algorithm — find the multiplier from the constant difference, find the constant by checking any pair — handles all linear rules.
+A table lists such pairs. For the rule y = 3x + 1, the inputs 1, 2, 3 give 4, 7, 10. A rule like this is a function: each input has exactly one output. Two inputs may share an output. But one input may not have two.
 
-Not every table is linear. If the differences between consecutive outputs are not constant, look deeper. A pattern of differences that is itself constant suggests a **quadratic** rule. Constant ratios between outputs suggest an **exponential** rule. Outputs that are perfect squares suggest squaring the input. Whatever your guess, the discipline is the same: verify the rule against every row in the table, not just the first one. A rule that works for one pair by coincidence but fails the rest is not the rule. This same intellectual standard — a rule must be consistent, not merely plausible — appears throughout all of algebra.
+Here is one example from start to end. The inputs are 1, 2, 3, and the outputs are 5, 8, 11. Each time the input grows by 1, the output grows by 3. So the rule starts with 3x. For the input 1, that makes 3. But 5 comes out, so you must add 2. The rule is y = 3x + 2. Test it: 3 × 2 + 2 = 8, and 3 × 3 + 2 = 11. It fits every row.
 
-The connection to graphing is direct. Each row of a function table is a coordinate pair: (input, output) = (x, y). When you plot these pairs on a coordinate plane, linear rules produce straight lines, quadratic rules produce parabolas, and exponential rules produce curves. Function tables are not a detour on the way to graphing — they are the foundation. A graph is nothing more than infinitely many table rows plotted simultaneously. Building intuition about rules from tables now makes the connection between equations and their graphs transparent when you encounter it in the next course.
+Watch the gaps between inputs. The inputs 2, 4, 6 give 5, 9, 13. The output grows by 4, but for two steps of the input. That is 2 for one step, so the rule is y = 2x + 1.
+
+Not every table grows by equal steps. In 3, 9, 27, each output is 3 times the one before. In 1, 4, 9, 16, the outputs are squares.
+
+You can also go backwards. The rule is y = 4x − 1, and 27 came out. What went in? Undo the last step first: 27 + 1 = 28. Then 28 ÷ 4 = 7.
+
+Each row can be drawn as a point. The input goes across, and the output goes up. When the steps are equal, the points lie on a straight line. In a table, x stands for the input and y for the output. The change of y for 1 step of x is called the slope.

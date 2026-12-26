@@ -29,61 +29,86 @@ status: validated
 # Similar Triangles: AA Similarity
 
 ## Core Idea
-Two triangles are similar if their corresponding angles are congruent and corresponding sides are proportional. The AA (Angle-Angle) Similarity Postulate states that if two angles of one triangle are congruent to two angles of another, the triangles are similar (the third angle is automatically congruent by the angle sum theorem). Similar triangles have the same shape but not necessarily the same size. AA is the most commonly used similarity criterion.
+Two triangles are similar when they have the same shape: equal angles, and all sides multiplied by the same number. Two pairs of equal angles are enough to show this. This is the AA test. The third angles are then equal too, because each triangle adds up to 180°. Similar triangles may have different sizes.
 
 ## How It's Best Learned
-Start with the intuition that same angles mean same shape. Use dynamic geometry software to show that changing size while preserving angles preserves proportionality. Practice identifying AA in diagrams, especially in configurations with parallel lines cutting transversals. Set up and solve proportions from similar triangles.
+1. Draw a side of 5 cm with 50° at one end and 60° at the other. Draw it again with a side of 10 cm.
+2. Measure the other sides. Each is twice as long.
+3. Work out the third angle of both: 180 − 50 − 60 = 70 degrees.
+4. Look for equal angles in drawings: a shared angle, a right angle, parallel lines, or two lines that cross.
+5. Write corners in matching order. ABC and DEF mean A with D, B with E and C with F.
+6. Then divide matching sides: 9 / 6 = 1.5, so a side of 8 becomes 8 · 1.5 = 12.
+
+If you are stuck, write all three angles into both triangles.
 
 ## Common Misconceptions
-- Confusing similarity with congruence (similar triangles have proportional sides, not necessarily equal sides).
-- Thinking you need all three angles to prove similarity (two suffice because of the angle sum theorem).
-- Setting up proportions with non-corresponding sides.
+- “One equal angle is enough.” Triangles with 50°, 60°, 70° and with 50°, 50°, 80° have different shapes.
+- “I must check all three angles.” Two are enough, and the third follows.
+- “Similar means equal sides.” The sides have the same ratio. They are equal only if that number is 1.
+- “From 6 to 9 is 3 more, so 8 becomes 11.” Multiply instead: 9 / 6 = 1.5 and 8 · 1.5 = 12.
 
 ## Questions
 
 ```yaml
-- question: "Triangle ABC has angles 40°, 60°, and 80°. Triangle DEF has angles 40° and 60° (the third is unknown). What can you conclude?"
+- question: "One triangle has angles of 40° and 60°, another has 40° and 80°. What do you know?"
   type: multiple-choice
   options:
-    - "The triangles are congruent because all three angles will be equal"
-    - "The triangles are similar, and their corresponding sides are equal"
-    - "The triangles are similar, and their corresponding sides are proportional"
-    - "You need to know the side lengths before drawing any conclusion"
+    - "They are congruent."
+    - "They have different shapes."
+    - "They are similar."
+    - "More angles must be measured."
   answer: 2
-  explanation: "Two matching angle pairs (40° and 60°) are sufficient for AA similarity — the third angle of DEF must be 80° by the angle sum theorem. Similar triangles have proportional sides, not necessarily equal sides. 'Congruent' would mean identical in size; 'similar' means same shape but possibly different sizes. The side lengths tell you the scale factor but don't determine whether the triangles are similar."
+  explanation: "The third angles are 80° and 60°, so all three angles match. The size may still differ."
 
-- question: "In the diagram, triangle PQR ~ triangle STU with PQ = 6, QR = 8, and ST = 9. What is TU?"
+- question: "PQR and STU are similar, in this order. PQ = 6, QR = 8 and ST = 9. How long is TU?"
   type: multiple-choice
   options:
-    - "11 — add the difference of the first pair (9 − 6 = 3) to QR"
-    - "12 — the scale factor is 9/6 = 3/2, and 8 × (3/2) = 12"
-    - "6 — TU corresponds to PQ, not QR"
-    - "Cannot determine without knowing the angles"
+    - "11"
+    - "12"
+    - "10"
+    - "6"
   answer: 1
-  explanation: "The scale factor from △PQR to △STU is ST/PQ = 9/6 = 3/2. Since QR corresponds to TU (B↔T, R↔U from the similarity statement), TU = QR × (3/2) = 8 × 3/2 = 12. The vertex correspondence in the similarity statement △PQR ~ △STU tells you which sides pair together: P↔S, Q↔T, R↔U. Answer A is the classic error of adding differences rather than multiplying by a scale factor."
+  explanation: "PQ matches ST, so the factor is 9 / 6 = 1.5. QR matches TU, so TU = 8 · 1.5 = 12. Adding 3 gives 11, which would break the shape."
 
-- question: "To prove two triangles are similar using the AA postulate, you must verify that all three pairs of corresponding angles are congruent."
+- question: "You must compare all three pairs of angles before you may say that two triangles are similar."
   type: true-false
   answer: false
-  explanation: "Only two pairs of angles are needed. Once two angles of one triangle match two angles of another, the third angles are automatically equal — because the angles of any triangle must sum to 180°. If angle A = angle D and angle B = angle E, then angle C = 180° − A − B = 180° − D − E = angle F. The AA postulate is powerful precisely because it reduces the verification burden from three pairs to two."
+  explanation: "Two pairs are enough, because the third angle is 180° minus the other two."
 
-- question: "If two triangles are similar, then all corresponding sides are equal in length."
+- question: "If two triangles are similar, their matching sides are equally long."
   type: true-false
   answer: false
-  explanation: "Similar triangles have proportional sides, not equal sides. Equal sides would mean congruent triangles — same shape AND same size. Similarity only requires same shape, which means the ratios of corresponding sides are equal (they share a common scale factor k), but the sides themselves can be any length. A 3-4-5 right triangle and a 6-8-10 right triangle are similar but not congruent."
+  explanation: "Triangles with sides 3, 4, 5 and 6, 8, 10 are similar. Yet each side of the second is twice as long."
 
-- question: "Why does knowing only two pairs of matching angles guarantee that two triangles are similar — why isn't a third angle check required?"
+- question: "Why is one pair of equal angles not enough, but two pairs are?"
   type: short-answer
-  answer: "Because the angles in any triangle must sum to 180°. If two angles of triangle A match two angles of triangle B, the third angle of each triangle is completely determined: it equals 180° minus the sum of the other two. Since the first two pairs already match, the third pair must also match. The angle sum theorem makes the third check redundant."
-  explanation: "This is the key insight behind AA: the angle sum theorem acts as a 'free' third constraint. Because triangles are closed under the 180° rule, you never need to independently verify the third angle — it's logically forced by the first two. This is also why there is no 'A' (single angle) similarity shortcut: one angle is not enough to determine shape, since many different triangles share a single angle."
+  answer: "With one pair, the other two angles can share the rest in many ways. With two pairs, the third angle is fixed: 180° minus both."
+  explanation: "So all three angles match, and the shape is the same."
 ```
 
 ## Explainer
 
-Similarity captures the idea of "same shape, different size." Think of a photograph and an enlargement of it: every angle in the enlarged photo matches the original, but all the lengths are scaled up by the same factor. Two triangles are **similar** (written ΔABC ~ ΔDEF) when corresponding angles are equal and corresponding sides are proportional. The **AA Similarity Postulate** says you only need to verify two pairs of angles — the third follows automatically from the angle sum theorem, which you've already studied: since the angles in any triangle add to 180°, matching two forces the third to match as well.
+Think of a photo and a larger print of it. Every angle in the picture stays the same, and every length is multiplied by one number. Two shapes like that are called similar. They have the same shape, but not always the same size.
 
-Why does matching angles guarantee proportional sides? Intuitively, fixing the angles of a triangle locks in its shape. You could scale it up or down, but you can't distort it — changing a side length without changing an angle would violate the law of sines. More concretely, if you know two angles are equal, you can place one triangle inside the other (parallel to the base) and show by properties of parallel lines that corresponding sides are in ratio. The AA postulate is what makes trigonometry work: the ratios sin, cos, and tan are defined for angles, not specific triangles, precisely because all right triangles with the same acute angle are similar.
+For triangles, the angles alone decide. Even better, you need only two pairs of equal angles. This is the AA test.
 
-The practical skill is setting up the **proportion** correctly. When ΔABC ~ ΔDEF, the correspondence of vertices matters: A corresponds to D, B to E, C to F. So the correct proportion pairs corresponding sides: AB/DE = BC/EF = AC/DF. All three ratios equal the same scale factor k. A common setup in geometry problems involves two triangles sharing a vertex angle and cut by a line parallel to one side — this creates two angles that are the same in both triangles (the shared vertex angle and equal corresponding angles from the parallel cut), so AA applies. From there, you set up a proportion and solve for an unknown length.
+Why does the third pair follow? Call the triangles ABC and DEF. Suppose angle A equals angle D, and angle B equals angle E. Then
+C = 180° − A − B
+F = 180° − D − E
+The same numbers are taken away from 180°, so C = F.
 
-Similar triangles appear throughout geometry as a tool for measuring things indirectly. The classic application is shadow problems: a tree and a nearby stick both cast shadows; if you measure the stick's height and shadow and the tree's shadow, the two triangles formed by sun rays and objects are similar by AA, letting you calculate the tree's height without climbing it. This indirect-measurement power is why AA similarity is the foundation for the trigonometry you'll study next.
+Where do equal angles hide? Look for a corner that two triangles share. Look for right angles, parallel lines, and two lines that cross. A line parallel to one side of a triangle cuts off a small triangle with the same angles.
+
+Here is an example. In triangle ABC, the point D lies on AB and E lies on AC. DE is parallel to BC. You know that AD = 4, AB = 10 and DE = 6. How long is BC?
+
+Both triangles have the angle at A.
+The angles at D and at B are equal, because the lines are parallel.
+So ADE and ABC are similar by AA.
+The factor from the small one to the large one is 10 / 4 = 2.5.
+So BC = 6 · 2.5 = 15.
+
+Be careful not to add. From 4 to 10 is 6 more, but 6 + 6 = 12 is wrong. Similar shapes grow by multiplying.
+
+Also keep similar apart from congruent. Congruent means the same shape and the same size. Equal angles tell you nothing about the size.
+
+Why does this matter? You can find heights that you cannot reach. A mirror on the floor, or shadows in the sun, make two triangles with equal angles. Then one short measurement and one factor give you the long one.

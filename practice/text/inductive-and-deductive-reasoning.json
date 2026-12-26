@@ -1,0 +1,217 @@
+{
+ "title": "Must it be, or is it likely?",
+ "intro": "You are learning to tell what must be so from what is only likely. The examples are invented.",
+ "errors": {
+  "must-as-d": {
+   "means": "You may have called a conclusion certain because every case so far went one way, or it sounds sensible.",
+   "next": "Try to tell a story in which the lines are true and the conclusion is false."
+  },
+  "must-as-i": {
+   "means": "You may have called it only likely because it speaks of one day or thing, or you doubt the first line.",
+   "next": "Take the lines as true. Is there any way out?"
+  },
+  "must-as-n": {
+   "means": "You may have seen no reason because the conclusion surprises, or the cases seem few.",
+   "next": "Do the lines name many like cases, or a rule that covers this one?"
+  },
+  "says-too-much": {
+   "means": "You may have chosen a sentence that sounds sure and clear.",
+   "next": "Look for “all,” “never,” “proves” and “because.” Do the notes cover them?"
+  },
+  "says-too-little": {
+   "means": "You may have chosen careful words because they feel safe.",
+   "next": "What was counted or read? Say that much."
+  },
+  "says-something-else": {
+   "means": "You may have chosen a sentence that sounds like part of the subject.",
+   "next": "Is this in the notes at all?"
+  }
+ },
+ "tasks": {
+  "must-or-likely": {
+   "title": "Must it be, or is it likely?",
+   "about": "This checks that you can tell what must be so from what is only likely."
+  },
+  "as-strong-as-the-notes": {
+   "title": "As strong as the notes",
+   "about": "This checks that you can choose a sentence that says as much as the notes carry."
+  },
+  "find-the-hidden-line": {
+   "title": "Find the hidden line",
+   "materials": "paper and a pencil",
+   "setup": "Somebody writes: {s}",
+   "say": "Write the step on three lines: what is said first, an empty line, what follows.\nFill the empty line with the sentence that makes the step certain. Compare: {h}.\nIs it true? Look for one case that breaks it, for example: {c}.\nMake the hidden line smaller until it is true, with “often,” “in many cases” or “if …”\nWrite the conclusion again, no stronger than your line.\nCheck three marks: with your first line the conclusion had to follow, your case really breaks it and the new conclusion has a word that shows how sure you are.",
+   "watch": [
+    {
+     "see": "If your hidden line only repeats the conclusion:",
+     "means": "It does not yet join the two.",
+     "next": "Use a word from the first line and a word from the last."
+    },
+    {
+     "see": "If you find no case that breaks it:",
+     "means": "It may be a safe rule, or smaller than the one that was needed.",
+     "next": "Ask whether the conclusion still has to follow from it."
+    },
+    {
+     "see": "If your new conclusion is so careful that it says nothing:",
+     "means": "Caution can be overdone.",
+     "next": "Say what usually happens, and leave the rest open."
+    },
+    {
+     "see": "If your line differs from the one given:",
+     "means": "Several lines can do the job.",
+     "next": "Test yours: with it, must the conclusion be true?"
+    }
+   ],
+   "values": {
+    "every novel written in prison is about freedom": "Every novel written in prison is about freedom",
+    "a love story or a joke book written there": "A love story or a joke book written there",
+    "a doctor is right about everything": "A doctor is right about everything",
+    "bridges are not her field": "Bridges are not her field",
+    "every word in a dictionary fits every letter": "Every word in a dictionary fits every letter",
+    "dictionaries also list slang and rude words": "Dictionaries also list slang and rude words",
+    "whatever is old is worth a lot": "Whatever is old is worth a lot",
+    "an old shopping list": "An old shopping list",
+    "whoever does not understand asks": "Whoever does not understand asks",
+    "somebody who is shy, or too lost to ask": "Somebody who is shy, or too lost to ask"
+   }
+  },
+  "a-rule-from-one-page": {
+   "title": "A rule from one page",
+   "materials": "paper, a pencil and something to read",
+   "setup": "Take {w}. You will count: {c}",
+   "say": "Guess first and write your guess down. Then count and write the numbers.\nWrite one general sentence that your numbers carry, with words such as “most,” “about half” or “in this chapter.”\nWrite one that goes too far, and underline the word that does it.\nTest your sentence. Count {o}. Does it still hold? Mend it if not.\nNow use your rule on the next case: “So the next one will probably …” Then look.\nCheck three marks: your number stands in the text, your sentence says where you looked and it does not say “always” or “proves.”",
+   "watch": [
+    {
+     "see": "If the second count breaks your rule:",
+     "means": "That is what a test is for.",
+     "next": "Name the difference. Was it another writer or another kind of text?"
+    },
+    {
+     "see": "If all your cases went one way:",
+     "means": "Then “all of the ones I counted” is right.",
+     "next": "Still leave the next one open."
+    },
+    {
+     "see": "If you chose the cases that fit:",
+     "means": "The count is then worth little.",
+     "next": "Take them in a row, as they come."
+    },
+    {
+     "see": "If you are unsure how to count one:",
+     "means": "Your rule for counting was not clear.",
+     "next": "Write down how you decide, then do the same each time."
+    }
+   ],
+   "values": {
+    "the first word of 20 sentences: does it begin with “the,” “a” or a name?": "The first word of 20 sentences: does it begin with “the,” “a” or a name?",
+    "the first 20 sentences of another chapter": "The first 20 sentences of another chapter",
+    "10 headlines: is there a verb in them?": "10 headlines: is there a verb in them?",
+    "10 headlines from another page or another day": "10 headlines from another page or another day",
+    "10 line ends: does the line end with a comma, a period or nothing?": "10 line ends: does the line end with a comma, a period or nothing?",
+    "10 lines by another writer": "10 lines by another writer",
+    "the first word of 15 steps: is it an order such as “mix” or “press”?": "The first word of 15 steps: is it an order such as “mix” or “press”?",
+    "15 steps from another part": "15 steps from another part"
+   }
+  }
+ },
+ "lines": {
+  "must": "Take every line before “So” as true. What about the line after it? Tap one. Then tap the check mark.",
+  "must.d": "The conclusion cannot be false if the lines are true",
+  "must.i": "The cases speak for it, and one new case could break it",
+  "must.n": "The lines leave the conclusion open",
+  "must.d1": "The first line speaks of every key on the ring, and the brass key is one.",
+  "must.d2": "The rule covers exactly this moment.",
+  "must.d3": "Two were possible and one is ruled out.",
+  "must.d4": "Taller passes along the row.",
+  "must.d5": "With the alarm set, the lamp would blink.",
+  "must.d6": "“All” leaves out none.",
+  "must.d7": "“Only” makes the platform a must for each stop.",
+  "must.d8": "40 minus 25 leaves 15 and no other number.",
+  "must.d9": "A poem with twelve lines breaks the rule of the book.",
+  "must.d10": "The rule names every holiday.",
+  "must.d11": "Eleven is under twelve, and the rule has no gap.",
+  "must.i1": "Thirty cases speak for it, but box 31 may hold plates.",
+  "must.i2": "One Monday was already different.",
+  "must.i3": "That is the best reading; he might have been joking.",
+  "must.i4": "A fair sample of 200 speaks for it, and a sample can still miss.",
+  "must.i5": "A long row of cases, but winters can change.",
+  "must.i6": "The author may break the habit.",
+  "must.i7": "A good guess, though another small animal could do it as well.",
+  "must.i8": "This dough could be wetter or thicker.",
+  "must.i9": "Three that agree are strong support, but all could be wrong.",
+  "must.i10": "The count supports it; only reading can show how.",
+  "must.i11": "Not being seen for so long speaks for it but settles nothing.",
+  "must.n1": "Others may have lockers, too: the rule does not run backward.",
+  "must.n2": "A match can be moved for other reasons.",
+  "must.n3": "“Some” does not say which.",
+  "must.n4": "One case says next to nothing about all sailors.",
+  "must.n5": "One person joins the two things by chance.",
+  "must.n6": "There may be another way in, such as working there.",
+  "must.n7": "Coming later is not the same as being caused by it.",
+  "must.n8": "Nothing says how the two groups overlap that way.",
+  "must.n9": "Length is all the two are known to share.",
+  "must.n10": "Living near water and swimming well are two things.",
+  "must.n11": "A missing proof is no proof of the opposite.",
+  "strong.i1": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i1.why": "50 of 60 is most, and the notes speak of this book only.",
+  "strong.i2": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i2.why": "One hour gives a count for that hour.",
+  "strong.i3": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i3.why": "All 18 were read, so “each” is right for this volume, but not for all she wrote.",
+  "strong.i4": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i4.why": "27 and 26 are nearly the same; height was not noted.",
+  "strong.i5": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i5.why": "Four of five is most; why he was silent is another question.",
+  "strong.i6": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i6.why": "210 of 300 is 70 percent; nobody asked about grades.",
+  "strong.i7": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i7.why": "Nine of ten is “usually,” for this kind of bridge.",
+  "strong.i8": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i8.why": "The gap is a fact; its reason is unknown.",
+  "strong.i9": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i9.why": "38 of 40 work.",
+  "strong.i10": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i10.why": "One cat, one week, six evenings of seven.",
+  "strong.i11": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i11.why": "Three who did not talk to each other are strong support, not certainty.",
+  "strong.i12": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i12.why": "120 is 8 times 15; importance is more than lines.",
+  "strong.i13": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i13.why": "80 and 82 are close, for two weeks in one shop.",
+  "strong.i14": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i14.why": "12 minus 11 leaves one.",
+  "strong.i15": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i15.why": "The rule covers him, so this much is certain.",
+  "strong.i16": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i16.why": "120 minus 90 is 30: here “at least” is certain.",
+  "strong.i17": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i17.why": "14 of 20 is most of these readers.",
+  "strong.i18": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i18.why": "From 800 to 200, 600 are gone; the future is not in the notes.",
+  "strong.i19": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i19.why": "Every line was checked, so the sentence may be firm.",
+  "strong.i20": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i20.why": "Five friends are not a sample of all readers.",
+  "strong.i21": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i21.why": "Older than 1210 follows for certain.",
+  "strong.i22": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i22.why": "A coin that is a little unfair could give 52 as well.",
+  "strong.i23": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i23.why": "Two tides give one gap, not a rule.",
+  "strong.i24": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i24.why": "Many like surveys agree: strong, not certain.",
+  "strong.i25": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i25.why": "Two are alike, so not each time; the mood is a guess.",
+  "strong.i26": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i26.why": "One in ten did not, so “probably.”",
+  "strong.i27": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i27.why": "The count shows words; character would need more.",
+  "strong.i28": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i28.why": "Maps can drop an island for many reasons.",
+  "strong.i29": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i29.why": "“Only” makes the card certain, not whose it was.",
+  "strong.i30": "Which sentence says just what these notes can carry? Tap one. Then tap the check mark.",
+  "strong.i30.why": "Seven of eight at this window."
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "title": "How an argumentative essay is built",
+ "intro": "You are learning the job that each paragraph of an argument does, and how to put those jobs in order.",
+ "errors": {
+  "job-as-b": {
+   "means": "You may see facts and call it background.",
+   "next": "Ask whether it speaks for the claim or only tells how things are."
+  },
+  "job-as-r": {
+   "means": "It may speak well of something, so you called it a reason.",
+   "next": "Try “because” between the claim and this paragraph."
+  },
+  "job-as-o": {
+   "means": "A “but” can make a paragraph look like the other side.",
+   "next": "Ask whose doubt it is, and whether it gets an answer."
+  },
+  "job-as-e": {
+   "means": "A final sound can make a paragraph seem like the ending.",
+   "next": "If it brings a new reason, it is not the ending."
+  },
+  "right-subject-wrong-job": {
+   "means": "The paragraph belongs to the subject, but it does another job.",
+   "next": "Look before and after the gap. What must stand between them?"
+  },
+  "says-it-twice": {
+   "means": "It may fit well because it is there already in other words.",
+   "next": "Compare it with every other line."
+  }
+ },
+ "tasks": {
+  "what-is-this-paragraph-for": {
+   "title": "What is its job?",
+   "about": "This checks that you can name the job of a paragraph in an argument."
+  },
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "about": "This checks that you can find the paragraph that an outline lacks."
+  },
+  "slips-in-order": {
+   "title": "Plan with slips",
+   "materials": "paper, scissors and pencil",
+   "setup": "A claim:\n“{c}”",
+   "say": "Cut eight slips. On each, write in one line what one paragraph would say.\nMake one or two for background, two or three reasons, one doubt with an answer and one ending.\nWrite the job on the back of each slip.\nLay them in a row. Between two neighbors, say the joining word: “because,” “but,” “so” or “also.”\nMove the doubt to the front, then toward the end. For which readers is each place better?\nGive your reason for the order of the reasons.\nCopy the best row as an outline.\nCheck three marks:\nEach slip has one job.\nEach reason passes “because.”\nThe ending has no new reason.",
+   "watch": [
+    {
+     "see": "If two slips have the same reason.",
+     "means": "One of them is enough.",
+     "next": "Put them together, or find what makes them different."
+    },
+    {
+     "see": "If a slip has no job.",
+     "means": "Perhaps it is only interesting.",
+     "next": "Put it aside and see whether you miss it."
+    },
+    {
+     "see": "If only “also” fits between two slips.",
+     "means": "They are a list.",
+     "next": "See whether one could build on the other."
+    },
+    {
+     "see": "If you find no doubt.",
+     "means": "Somebody who would vote no can show you one.",
+     "next": "Ask what would cost time, money or quiet."
+    }
+   ]
+  },
+  "margin-words": {
+   "title": "Words in the margin",
+   "materials": "{t}, and a pencil",
+   "setup": "Take {t}.",
+   "say": "Number the paragraphs.\nBeside each, write its job in one or two words: background, reason 1, doubt, answer or ending.\nPut a question mark where you find no job. Put an exclamation mark where you find two.\nRead only your words from top to bottom. Does a line of thought appear?\nWrite what you would move, split or cut, and why.\nIf it is your own text, do it. If not, write one sentence on what its order does for the reader.\nCheck two marks:\nEvery paragraph has a word or a sign.\nYour change has a reason that has to do with the reader.",
+   "watch": [
+    {
+     "see": "If the claim appears only at the end.",
+     "means": "That can be on purpose.",
+     "next": "Ask what the reader gains by waiting."
+    },
+    {
+     "see": "If there is no other side in it.",
+     "means": "The text leaves a doubt open.",
+     "next": "Name the doubt that you would have expected."
+    },
+    {
+     "see": "If a paragraph has two jobs.",
+     "means": "Long ones often do.",
+     "next": "Find the place where you would cut it."
+    },
+    {
+     "see": "If all your words are “reason.”",
+     "means": "The next thing to see is how the reasons are related.",
+     "next": "Find the one that carries the others."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "Claim of the essay: “Our school should have a garden.” What is the job of this paragraph? Tap one. Then tap the check mark.",
+  "job.b": "it tells how things are and takes no side yet",
+  "job.r": "it says why there should be a garden, and supports it",
+  "job.o": "it takes up a doubt and answers it",
+  "job.e": "it takes together what was said and looks ahead",
+  "job.b1": "It tells what land there is, and no more.",
+  "job.r1": "Learning is a reason, and Holt supports it.",
+  "job.o1": "The doubt about summer is met with a plan.",
+  "job.e1": "It gathers what was said and looks to spring.",
+  "job.b2": "It tells how it once was.",
+  "job.r2": "It names a gain and who asked for it.",
+  "job.o2": "The cost is granted and then answered.",
+  "job.e2": "It takes the case as made and points to the next step.",
+  "job.b3": "It settles a word before the case begins.",
+  "job.r3": "Saving on herbs speaks for the garden, and a number supports it.",
+  "job.o3": "The bikes were a doubt, and it no longer holds.",
+  "job.e3": "“Seen together” draws everything into one thought.",
+  "job.b4": "It describes the room as it is today.",
+  "job.r4": "Meeting across ages is a further reason.",
+  "job.o4": "It takes up a sentence of the doubters and answers it.",
+  "job.e4": "It closes with a request that follows from the case.",
+  "job.b5": "Numbers and place are what the reader has to know.",
+  "job.r5": "The count supports the need for a garden.",
+  "job.o5": "A small worry gets a small answer.",
+  "job.e5": "It returns to the beginning and looks ahead.",
+  "job.b6": "What happened before is told without taking sides.",
+  "job.r6": "It gives an effect and a source for it.",
+  "job.o6": "A true point is granted and made smaller.",
+  "job.e6": "It weighs all of it once more and draws a conclusion.",
+  "job.b7": "The reader learns who has a say.",
+  "job.r7": "Patience is offered as a gain.",
+  "job.o7": "The question brings in another way, and the answer weighs the two.",
+  "job.e7": "It counts up the reasons already given.",
+  "job.b8": "Months and frost are facts one needs beforehand.",
+  "job.r8": "It names one more good effect and gives a count.",
+  "job.o8": "The fear is quoted and answered from experience.",
+  "job.e8": "It draws from the whole text what should happen now.",
+  "gap.i1": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i1.why": "After the background comes a reason. The opening day is only more background.",
+  "gap.i2": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i2.why": "The other side is still missing.",
+  "gap.i3": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Before the reasons, one has to know how things are now.",
+  "gap.i4": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i4.why": "The ending takes it all together. Money would be a new reason.",
+  "gap.i5": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i5.why": "A second reason belongs there; the history has been told.",
+  "gap.i6": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i6.why": "What is still missing is a doubt and an answer.",
+  "gap.i7": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Between reason and ending, the other side has no place yet.",
+  "gap.i8": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i8.why": "How things are today has to come before the reason.",
+  "gap.i9": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i9.why": "At the end stands what follows. The livelier square would be a new reason.",
+  "gap.i10": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i10.why": "A reason with support is missing after the background.",
+  "gap.i11": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i11.why": "The other side with an answer is missing.",
+  "gap.i12": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Readers must first know what story it is.",
+  "gap.i13": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i13.why": "A second reason fits there, one that is new.",
+  "gap.i14": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i14.why": "A doubt and its answer are missing before the ending.",
+  "gap.i15": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i15.why": "It draws the reason and the doubt together. Beauty would be new.",
+  "gap.i16": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i16.why": "The place before the ending is still free for the other side.",
+  "gap.i17": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i17.why": "After the background a reason has to come.",
+  "gap.i18": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i18.why": "The ending gathers it all. “No power” would be a new reason.",
+  "gap.i19": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i19.why": "Who is on the team has to be said first.",
+  "gap.i20": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i20.why": "The other side comes in before the ending.",
+  "gap.i21": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i21.why": "A second reason, and one that has not been given.",
+  "gap.i22": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i22.why": "The view of those who want to keep April is missing.",
+  "gap.i23": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i23.why": "A closing picture that adds up what was said. Memory would be a new reason.",
+  "gap.i24": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The word has to be made clear before the reasons.",
+  "gap.i25": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i25.why": "What speaks against it has not been said yet.",
+  "gap.i26": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i26.why": "It gives a reason for touching.",
+  "gap.i27": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i27.why": "It weighs what was said. The visitors would come in as something new.",
+  "gap.i28": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i28.why": "The doubt of the parents has its place here.",
+  "gap.i29": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i29.why": "What kind of letters is meant must be clear first.",
+  "gap.i30": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i30.why": "A second reason that is not there yet."
+ }
+}

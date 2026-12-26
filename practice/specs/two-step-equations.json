@@ -1,0 +1,570 @@
+{
+ "topic": "two-step-equations",
+ "learner": "self",
+ "understand": {
+  "built": "2x + 3 was built in two steps: times 2, then plus 3",
+  "back": "undo the last step first: minus 3, then divided by 2",
+  "also": "dividing first is allowed if every term is divided",
+  "check": "put the number into the first equation"
+ },
+ "can": {
+  "undo-both-steps": {
+   "claim": "produce",
+   "does": "solves equations such as 5x − 4 = 21"
+  },
+  "fraction-and-minus": {
+   "claim": "produce",
+   "does": "solves equations with a fraction or a negative factor"
+  },
+  "last-one-first": {
+   "claim": "transfer",
+   "does": "chooses the order of the steps, sets up equations from stories, checks, finds slips"
+  },
+  "wrap-and-unwrap": {
+   "claim": "produce",
+   "does": "builds an equation in two steps, undoes it backwards and explains the order"
+  }
+ },
+ "errors": {
+  "changes-one-side-only": {
+   "looks": "changes one side only",
+   "suggests": "then the sides are no longer equal",
+   "next": "do the same on the other side"
+  },
+  "swaps-the-once-and-the-each": {
+   "looks": "mixes up what comes once and what comes each time",
+   "suggests": "only the part for each one is multiplied",
+   "next": "what happens for 0? what is added for 1 more?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "reads-equals-as-the-result": {
+   "looks": "reads the equals sign as “here comes the result”",
+   "suggests": "it says that both sides are equal",
+   "next": "work out each side"
+  },
+  "thinks-zero-is-no-answer": {
+   "looks": "thinks that 0 or a negative number is no solution, or that there is none",
+   "suggests": "zero is a number like others",
+   "next": "put 0 in and look"
+  },
+  "thinks-answers-must-be-whole": {
+   "looks": "thinks that a solution must be a whole number",
+   "suggests": "it may lie between two whole numbers",
+   "next": "try 1 and 2"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "counts-one-part": {
+   "looks": "counts only one part of several",
+   "suggests": "the question means all the parts",
+   "next": "how many parts are there?"
+  },
+  "mixes-up-expression-and-equation": {
+   "looks": "mixes up expression, equation and inequality",
+   "suggests": "an expression says nothing that could be true or false",
+   "next": "which sign stands in it: =, <, or none?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "undo-both-steps",
+   "can": "undo-both-steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two"
+    ]
+   }
+  },
+  {
+   "id": "fraction-and-minus",
+   "can": "fraction-and-minus",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "twoOver",
+     "two"
+    ],
+    "neg": 0.6
+   }
+  },
+  {
+   "id": "last-one-first",
+   "can": "last-one-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "eqtwo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2x + 3 = 11",
+      "a": "take 3 from both sides",
+      "no": {
+       "add 3 to both sides": "does-the-same-instead-of-the-opposite",
+       "divide only 2x and 11 by 2": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4x − 3 = 17",
+      "a": "5",
+      "no": {
+       "20": "stops-one-step-early",
+       "3.5": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x/5 + 2 = 6",
+      "a": "20",
+      "no": {
+       "28": "undoes-in-the-wrong-order",
+       "40": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−3x + 8 = 2",
+      "a": "2",
+      "no": {
+       "−2": "loses-the-minus",
+       "about −3.3": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "7 − x = 10",
+      "a": "−3",
+      "no": {
+       "3": "loses-the-minus",
+       "17": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "15 = 4x − 1",
+      "a": "4",
+      "no": {
+       "16": "stops-one-step-early",
+       "3.5": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(x + 4)/2 = 7",
+      "a": "10",
+      "no": {
+       "6": "undoes-in-the-wrong-order",
+       "18": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2(x − 4) = 10",
+      "a": "9",
+      "no": {
+       "1": "does-the-same-instead-of-the-opposite",
+       "7": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x → times 3 → plus 8 → 23",
+      "a": "minus 8, then divided by 3",
+      "no": {
+       "divided by 3, then minus 8": "undoes-in-the-wrong-order",
+       "plus 8, then times 3": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "4x + 8 = 28",
+      "a": "x + 2 = 7",
+      "no": {
+       "x + 8 = 7": "divides-one-part-only",
+       "x + 2 = 28": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Renting a bike costs 6 dollars, plus 2 dollars an hour. You pay 20 dollars for x hours.",
+      "a": "6 + 2x = 20",
+      "no": {
+       "2 + 6x = 20": "swaps-the-once-and-the-each",
+       "8x = 20": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You had 50 dollars and bought x tickets for 8 dollars each. 18 dollars are left.",
+      "a": "50 − 8x = 18",
+      "no": {
+       "8x − 50 = 18": "turns-the-subtraction-around",
+       "50 + 8x = 18": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pool card costs 12 dollars, and each visit 2 dollars. In all it was 30 dollars.",
+      "a": "9",
+      "no": {
+       "15": "forgets-the-start",
+       "21": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Line 1: 5x + 10 = 40\nLine 2: x + 10 = 8\nLine 3: x = −2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Line 1: 5 − 3x = 17\nLine 2: −3x = 12\nLine 3: x = 4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Line 1: x/2 − 3 = 5\nLine 2: x/2 = 8\nLine 3: x = 16",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: 4x − 7 = 9\nLine 2: 4x = 2\nLine 3: x = 1/2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Put 3 in for x.",
+      "a": "5x − 4 = 11",
+      "no": {
+       "5x + 4 = 11": "does-not-test-the-claim",
+       "4x − 5 = 11": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "2x + 3 = 11",
+      "a": "exactly one",
+      "no": {
+       "two, one for each step": "claims-too-much",
+       "as many as you like": "claims-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "2x + 3 = 3",
+      "a": "0",
+      "no": {
+       "3": "reads-equals-as-the-result",
+       "There is none.": "thinks-zero-is-no-answer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "0.5x + 2 = 5",
+      "a": "6",
+      "no": {
+       "14": "does-the-same-instead-of-the-opposite",
+       "1.5": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "x/(−3) + 1 = 5",
+      "a": "−12",
+      "no": {
+       "12": "loses-the-minus",
+       "−18": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“I double my number and take 5 away. I get 9.”",
+      "a": "7",
+      "no": {
+       "2": "does-the-same-instead-of-the-opposite",
+       "9.5": "undoes-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "4x + 4 = 0",
+      "a": "−1",
+      "no": {
+       "1": "takes-the-wrong-sign",
+       "There is none.": "thinks-zero-is-no-answer"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "2x + 1 = 4",
+      "a": "1.5",
+      "no": {
+       "2.5": "does-the-same-instead-of-the-opposite",
+       "There is none.": "thinks-answers-must-be-whole"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "2x + 3 = 11",
+      "a": "The numbers stay whole.",
+      "no": {
+       "Dividing first is not allowed.": "claims-too-much",
+       "The 3 is larger than the 2.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A rectangle is 5 cm long and x cm wide. It is 18 cm around.",
+      "a": "2x + 10 = 18",
+      "no": {
+       "2x + 5 = 18": "counts-one-part",
+       "x + 5 = 18": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two equal boxes and a bag of 3 kg weigh 17 kg together.",
+      "a": "7 kg",
+      "no": {
+       "10 kg": "adds-instead-of-subtracting",
+       "14 kg": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−3 − 4x = 9",
+      "a": "−3",
+      "no": {
+       "3": "loses-the-minus",
+       "−1.5": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2x + 6 = 10",
+      "a": "x + 3 = 5",
+      "no": {
+       "x + 6 = 5": "divides-one-part-only",
+       "2x = 16": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "F = 1.8 × C + 32, and F is 68.",
+      "a": "20",
+      "no": {
+       "36": "stops-one-step-early",
+       "about 56": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "2x + 3",
+      "a": "work it out for a number x",
+      "no": {
+       "solve it: x is −1.5": "mixes-up-expression-and-equation",
+       "solve it: x is 5": "mixes-up-expression-and-equation"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "wrap-and-unwrap",
+   "can": "wrap-and-unwrap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "b": "times 3, then plus 5",
+      "e": "3x + 5 = 17",
+      "r": "minus 5, then divided by 3",
+      "o": "(17 ÷ 3) − 5"
+     },
+     {
+      "n": "6",
+      "b": "times 2, then minus 7",
+      "e": "2x − 7 = 5",
+      "r": "plus 7, then divided by 2",
+      "o": "(5 ÷ 2) + 7"
+     },
+     {
+      "n": "−2",
+      "b": "times 4, then plus 3",
+      "e": "4x + 3 = −5",
+      "r": "minus 3, then divided by 4",
+      "o": "(−5 ÷ 4) − 3"
+     },
+     {
+      "n": "3",
+      "b": "times 5, then minus 8",
+      "e": "5x − 8 = 7",
+      "r": "plus 8, then divided by 5",
+      "o": "(7 ÷ 5) + 8"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; a partner if you like",
+   "setup": "the hidden number is {n}; what is done to it: {b}",
+   "ask": "draw it as a row of boxes with arrows, from {n} to the result | write it as an equation with x instead of {n} ({e}) | go back along the arrows, one by one ({r}); do you reach {n}? | now go back in the wrong order: work out {o}; does it solve the equation? | explain with shoes and socks, or a picture of your own, why the last step is undone first | build an equation with the solution −1 and give it to a partner, or solve it tomorrow",
+   "watch": [
+    {
+     "see": "the way back has the steps in the same order as the way there",
+     "means": "the last step lies outside",
+     "next": "which one was done last?"
+    },
+    {
+     "see": "the opposite was not taken",
+     "means": "plus is undone by minus, times by divided",
+     "next": "write the pair beside each arrow"
+    },
+    {
+     "see": "“dividing first is always wrong”",
+     "means": "it works if every term is divided",
+     "next": "try it on {e} and compare"
+    },
+    {
+     "see": "the hidden number comes out",
+     "means": "then check with the equation, not only with the arrows",
+     "next": "try a second hidden number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "x on both sides": "equations-variables-both-sides",
+  "parentheses with fresh numbers": "solve has a form for it; it belongs to solving-multi-step-equations",
+  "stories with fresh numbers": "no form; the list has seven",
+  "find the wrong line with fresh numbers": "wrongLine equation always has x on both sides; a two-step form is missing"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-3-solve-equations-with-variables-and-constants-on-both-sides"
+ ],
+ "lines": {
+  "eqtwo.i1": "Which is a good first step? Tap one. Then tap the check mark.",
+  "eqtwo.i1.why": "It undoes the + 3: 2x = 8, then x = 4. Whoever divides first must divide the 3 too.",
+  "eqtwo.i2": "What is x? Tap one. Then tap the check mark.",
+  "eqtwo.i2.why": "4x = 20, then x = 5.",
+  "eqtwo.i3": "Which number solves it? Tap one. Then tap the check mark.",
+  "eqtwo.i3.why": "x/5 = 4, then x = 20.",
+  "eqtwo.i4": "The factor is negative. What is x? Tap one. Then tap the check mark.",
+  "eqtwo.i4.why": "−3x = −6, then x = 2. Check: −6 + 8 = 2.",
+  "eqtwo.i5": "x is taken away. What is it? Tap one. Then tap the check mark.",
+  "eqtwo.i5.why": "−x = 3, so x = −3. Check: 7 − (−3) = 10.",
+  "eqtwo.i6": "x is on the right. What is it? Tap one. Then tap the check mark.",
+  "eqtwo.i6.why": "16 = 4x, then x = 4.",
+  "eqtwo.i7": "Here the sum is divided. What is x? Tap one. Then tap the check mark.",
+  "eqtwo.i7.why": "The last thing done was ÷ 2, so first × 2: x + 4 = 14.",
+  "eqtwo.i8": "What does x have to be? Tap one. Then tap the check mark.",
+  "eqtwo.i8.why": "x − 4 = 5, then x = 9. Check: 2 × 5 = 10.",
+  "eqtwo.i9": "How do you run it backwards? Tap one. Then tap the check mark.",
+  "eqtwo.i9.why": "23 − 8 = 15, and 15 ÷ 3 = 5. What came last goes first.",
+  "eqtwo.i10": "You divide by 4 at once. What is the next line? Tap one. Then tap the check mark.",
+  "eqtwo.i10.why": "Every term on both sides is divided by 4. That is allowed too.",
+  "eqtwo.i11": "Which equation fits the ride? Tap one. Then tap the check mark.",
+  "eqtwo.i11.why": "The 6 is paid once: 2x = 14, so x = 7.",
+  "eqtwo.i12": "Which one tells this story? Tap one. Then tap the check mark.",
+  "eqtwo.i12.why": "The tickets are paid out of the 50: 8x = 32, so x = 4.",
+  "eqtwo.i13": "How many visits were there? Tap one. Then tap the check mark.",
+  "eqtwo.i13.why": "12 + 2x = 30, so 2x = 18 and x = 9.",
+  "eqtwo.i14": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "eqtwo.i14.why": "The 10 must be divided too: x + 2 = 8, so x = 6.",
+  "eqtwo.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "eqtwo.i15.why": "12 ÷ (−3) = −4. Check: 5 + 12 = 17.",
+  "eqtwo.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "eqtwo.i16.why": "Check: 16 ÷ 2 − 3 = 5.",
+  "eqtwo.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "eqtwo.i17.why": "Undo − 7 by adding 7: 4x = 16, so x = 4.",
+  "eqtwo.i18": "Which equation has the solution 3? Tap one. Then tap the check mark.",
+  "eqtwo.i18.why": "15 − 4 = 11. The others give 19 and 7.",
+  "eqtwo.i19": "How many numbers solve it? Tap one. Then tap the check mark.",
+  "eqtwo.i19.why": "Only 4 makes it true. Two steps lead to one answer.",
+  "eqtwo.i20": "What is the solution? Tap one. Then tap the check mark.",
+  "eqtwo.i20.why": "2x = 0, so x = 0. Check: 0 + 3 = 3.",
+  "eqtwo.i21": "The factor is a decimal. What is x? Tap one. Then tap the check mark.",
+  "eqtwo.i21.why": "0.5x = 3, and 3 ÷ 0.5 = 6.",
+  "eqtwo.i22": "x is divided by a negative number. What is it? Tap one. Then tap the check mark.",
+  "eqtwo.i22.why": "x/(−3) = 4, then x = 4 × (−3).",
+  "eqtwo.i23": "Which number did they think of? Tap one. Then tap the check mark.",
+  "eqtwo.i23.why": "2x − 5 = 9: 9 + 5 = 14, and 14 ÷ 2 = 7.",
+  "eqtwo.i24": "What is x when the right side is 0? Tap one. Then tap the check mark.",
+  "eqtwo.i24.why": "4x = −4, so x = −1.",
+  "eqtwo.i25": "The answer is not whole. What is it? Tap one. Then tap the check mark.",
+  "eqtwo.i25.why": "2x = 3, so x = 1.5. Check: 3 + 1 = 4.",
+  "eqtwo.i26": "Why do most people first take the 3 away? Tap one. Then tap the check mark.",
+  "eqtwo.i26.why": "Dividing first gives x + 1.5 = 5.5. That is right as well, only less handy.",
+  "eqtwo.i27": "Which equation gives the width x? Tap one. Then tap the check mark.",
+  "eqtwo.i27.why": "Two widths and two lengths: 2x + 2 × 5. So x = 4.",
+  "eqtwo.i28": "How heavy is one box? Tap one. Then tap the check mark.",
+  "eqtwo.i28.why": "2x + 3 = 17: 2x = 14, so x = 7.",
+  "eqtwo.i29": "Two negative numbers. What is x? Tap one. Then tap the check mark.",
+  "eqtwo.i29.why": "−4x = 12, so x = −3. Check: −3 + 12 = 9.",
+  "eqtwo.i30": "Which one has the same solution? Tap one. Then tap the check mark.",
+  "eqtwo.i30.why": "Every term was divided by 2. Both have x = 2.",
+  "eqtwo.i31": "How many degrees Celsius are that? Tap one. Then tap the check mark.",
+  "eqtwo.i31.why": "68 − 32 = 36, and 36 ÷ 1.8 = 20.",
+  "eqtwo.i32": "What can you do with this? Tap one. Then tap the check mark.",
+  "eqtwo.i32.why": "It has no equals sign, so there is nothing to solve."
+ }
+}

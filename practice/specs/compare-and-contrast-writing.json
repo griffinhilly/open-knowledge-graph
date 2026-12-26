@@ -1,0 +1,885 @@
+{
+ "topic": "compare-and-contrast-writing",
+ "learner": "self",
+ "understand": {
+  "measure": "to compare, hold both things to the same measure: weight with weight, price with price; the measure is also called the basis of comparison",
+  "half": "a half comparison says something about one side only: “Buses are cheap” does not tell what bikes cost",
+  "point": "any two things are alike in some ways and different in others; the reader wants to know what follows: which is better for whom, or what the likeness shows",
+  "most": "pick two or three measures that bear on the question and leave the others out",
+  "order": "by subject (first all about A, then all about B: block) or by measure (weight of both, then price of both: point by point); either works if the same measures come in the same order",
+  "small": "a difference can be real and still not matter for the question"
+ },
+ "can": {
+  "measure": {
+   "claim": "recognize",
+   "does": "sees whether both sides are held to one measure"
+  },
+  "point": {
+   "claim": "transfer",
+   "does": "finds the claim that a comparison carries, or the measure that decides"
+  },
+  "matrix": {
+   "claim": "produce",
+   "does": "builds a table of measures and draws a claim from it"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "compares two things that seem to have nothing in common and says what the likeness shows"
+  }
+ },
+ "errors": {
+  "overlooks-the-other-measure": {
+   "looks": "takes the comparison for sound",
+   "suggests": "both halves are true and sound alike",
+   "next": "Name the measure of each half in one word: is it the same word?"
+  },
+  "sees-two-measures-where-there-is-one": {
+   "looks": "takes one measure for two",
+   "suggests": "the words differ, though they measure the same",
+   "next": "Ask what question each half answers; “cold” and “ninety degrees” both answer: how warm?"
+  },
+  "overlooks-the-second-side": {
+   "looks": "takes it for a half comparison",
+   "suggests": "one side is short or stands far away",
+   "next": "Look for the second thing: is anything said about it?"
+  },
+  "lists-and-stops": {
+   "looks": "chooses a list of likenesses and differences",
+   "suggests": "it is all true",
+   "next": "Ask: so what? For whom, or for what question, does it matter?"
+  },
+  "goes-beyond-the-table": {
+   "looks": "claims more than the facts carry, or lets a side issue decide",
+   "suggests": "it sounds like a strong claim",
+   "next": "Point at the line that shows it and ask whether it bears on the question."
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-measure-or-two",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "measure",
+    "groups": {
+     "s": "Yes: both sides, one measure",
+     "t": "No: each side gets another measure",
+     "h": "No: only one side is looked at"
+    },
+    "items": [
+     {
+      "t": "The bus takes twenty minutes; on a bike you need twelve.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "The bus takes twenty minutes; a bike keeps you fit.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Bus or bike? The bus takes twenty minutes and stops at the school gate.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "Cats are quiet, and dogs cost more.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "A cat costs less to feed than a medium-sized dog.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Comparing cats and dogs, I find that dogs need two walks a day in any weather.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "The old hall seats ninety, the new one three hundred.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Which hall is better? The new one has three hundred seats and a stage with real curtains.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "The old hall has a warm sound; the new one lies near the station.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "By lamplight you see the page; by candlelight you guess at it.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "A candle smells of honey, while the lamp is easy to clean.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Candle against lamp: a candle has to be watched all the time.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "My two brothers are very different, for the older one gets up at five.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "My older brother is up at five; the younger one sees noon on a good day.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "My older brother is up at five; the younger one plays the drums.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Rye bread is still good after a week, and white bread is hard on the third day.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Rye bread is heavy, and white bread was baked by my uncle.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "White bread or rye? Rye keeps for a week and tastes a little sour.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "The novel has six hundred pages, but the film is in color.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "The film is nothing like the book: the film ends at a wedding.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "The novel ends at a grave, the film at a wedding.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Lake water was ninety degrees, but the well was icy.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Lake water was ninety degrees, but the well was deep.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Compared with the well, the lake is warm, wide and full of children.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "Learning chess takes an evening; learning it well takes years, and the same is true of checkers.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Chess beats checkers, since in chess each piece moves in its own way.",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "Chess has six kinds of pieces, and checkers sets are cheap.",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "In the north the houses have steep roofs, in the south nearly flat ones.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "In the north the houses have steep roofs; in the south people eat late.",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "North and south could not differ more: the northern houses have steep, dark roofs.",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "Paper maps never run out of power; a phone does after a day.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "t": "sees-two-measures-where-there-is-one",
+       "h": "overlooks-the-second-side"
+      }
+     },
+     {
+      "t": "Is a paper map better than a phone? A paper map can be spread out on a table for four people.",
+      "g": "h",
+      "w": "h11",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "t": "sees-two-measures-where-there-is-one"
+      }
+     },
+     {
+      "t": "A paper map can be spread out for four people, and phones have become heavier.",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "s": "overlooks-the-other-measure",
+       "h": "overlooks-the-second-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "so-what",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "point",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tent: 3 pounds, 90 dollars. Cabin: free, but 6 miles from the trail.",
+      "a": "For a short hike the tent wins, since the cabin costs you half a day of walking.",
+      "no": {
+       "The tent weighs three pounds and costs money, while the cabin is free and stands six miles away.": "lists-and-stops",
+       "The cabin is worse than the tent in every way.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Both villages lost their school. In one the shop closed soon after; in the other the parents opened a class of their own, and the shop stayed.",
+      "a": "A school that closes need not empty a village if something takes its place.",
+      "no": {
+       "The two villages are alike in one way and different in another way.": "lists-and-stops",
+       "A village without a school will lose its shop as well, sooner or later, and then its people.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two poems about snow. In one the snow hides the road; in the other it shows who has walked there.",
+      "a": "The same snow covers the truth in one poem and gives it away in the other.",
+      "no": {
+       "Both of the poems are about snow, but the first is not the same as the second.": "lists-and-stops",
+       "Poems with snow in them are always about secrets.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Paper towels: quick, a trash bag a day. Hand dryer: slow, loud, no trash. The library asks what to buy for its reading floor.",
+      "a": "the noise, since people read next door",
+      "no": {
+       "the trash, since trash is always the worst thing": "goes-beyond-the-table",
+       "all of them the same, since each one is a difference": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A shop compares its juice with water: “More taste, more color, more vitamins!”",
+      "a": "a measure on which water does better, such as sugar",
+      "no": {
+       "two more measures on which the juice does better": "lists-and-stops",
+       "a sentence saying that juice is best for everybody": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Plan: block. First part: the old bridge, its age, width and noise. Second part: the new bridge, its cost and color.",
+      "a": "The second part leaves the measures of the first.",
+      "no": {
+       "The second part has only two points, not three.": "lists-and-stops",
+       "The new bridge must always come first.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You compare two bikes on eleven measures.",
+      "a": "keep the few that matter in rain, such as brakes and fenders",
+      "no": {
+       "keep all eleven, so that nobody can say something is missing": "lists-and-stops",
+       "keep only the color, because one measure makes a clear claim": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: “The two leaders were alike.” Facts: both were tall, both had a sister, one gave land away, one took it.",
+      "a": "what they did with land, because that made them leaders of different kinds",
+      "no": {
+       "the two likenesses, since two are more than one, and the facts are all correct": "lists-and-stops",
+       "the sisters, because a family explains everything that a leader does": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two diaries tell of the same flood. The miller writes of lost flour, the teacher of a quiet class.",
+      "a": "Each writer measures the flood by their own day’s work.",
+      "no": {
+       "The miller writes about flour, but the teacher writes about a class.": "lists-and-stops",
+       "The miller lost more than the teacher and suffered more.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A thesis: “In this essay I will compare trains and ships.”",
+      "a": "what the comparison shows",
+      "no": {
+       "a third thing, since two are not enough for an essay": "goes-beyond-the-table",
+       "a list of all the ways in which they differ": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Our town is like an old coat.”",
+      "a": "Both have been mended so often that nobody remembers the first cloth.",
+      "no": {
+       "Both are old, both are big, and both of them can be brown.": "lists-and-stops",
+       "A town is therefore worth as much as a coat.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The table: summer camp A has one helper for five children, camp B one for nine. A costs twice as much.",
+      "a": "Camp A offers more helpers per child, and you pay for it.",
+      "no": {
+       "Children are happier at camp A than they are at camp B.": "goes-beyond-the-table",
+       "Camp A has helpers and a price, and camp B does, too.": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Recipe one needs 10 steps, recipe two 4. Both cakes were eaten to the last crumb.",
+      "a": "The six extra steps did not make the cake more popular here.",
+      "no": {
+       "Recipes with few steps are better than others.": "goes-beyond-the-table",
+       "One recipe has ten steps, and the other one has only four.": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your friend has read only the first half of your comparison, all about violins. The second half is on fiddles.",
+      "a": "name both and the measure: “Fiddles are held in the same way, but played for dancers.”",
+      "no": {
+       "close the first half: “That was everything that I know about the violin so far.”": "lists-and-stops",
+       "decide for the reader: “Now comes the much better instrument of the two.”": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two ways to learn words: cards, or reading a comic. After a week both groups knew 20 new words; the card group stopped, the comic group went on.",
+      "a": "The result was the same after a week, but only one way made people go on.",
+      "no": {
+       "Comics teach more words than cards.": "goes-beyond-the-table",
+       "One group had cards with words on them, and the other group had comics to read.": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Apples and pears cannot be compared.”",
+      "a": "They can, if you name a measure, such as how long they keep.",
+      "no": {
+       "They can, because both of them grow on trees and both are round.": "lists-and-stops",
+       "They cannot, because they are two kinds of fruit.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The question: which of two parks should stay open at night? Facts: park A has more roses, park B has better lamps.",
+      "a": "the lamps",
+      "no": {
+       "the roses, because beauty draws more people": "goes-beyond-the-table",
+       "both the same, for each is a difference": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You found: both songs have three verses, both are sad, one ends on a major chord.",
+      "a": "at the last chord: why does one sad song end brightly?",
+      "no": {
+       "at the three verses: how long is each one of them?": "lists-and-stops",
+       "at the sadness: which of the two singers is sadder in real life?": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two teams, same coach. One trains in the morning and wins, the other in the evening and loses.",
+      "a": "The hour may matter, but the players differ, too.",
+      "no": {
+       "Teams that train in the evening are going to lose.": "goes-beyond-the-table",
+       "One team trains early and one team trains late.": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A comparison ends: “So each has good and bad sides.”",
+      "a": "saying for whom each one is the better choice",
+      "no": {
+       "adding one more good side and one more bad side": "lists-and-stops",
+       "saying that the first one is simply best": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The writer says: “The new timetable is better.”",
+      "a": "better than which one, and by what measure",
+      "no": {
+       "a second word for “better,” such as “greater”": "lists-and-stops",
+       "the name of the person who invented the timetable": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Museum text: “Unlike our chairs, theirs have no backs. They sat on them only to eat.”",
+      "a": "The chair without a back shows that sitting was not a rest for them.",
+      "no": {
+       "Their chairs have no backs, but our chairs have backs.": "lists-and-stops",
+       "People back then were stronger than people are today.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You compare a wolf and a sheepdog. Your measure is “work.”",
+      "a": "The wolf hunts for its pack; the dog drives sheep for people.",
+      "no": {
+       "The wolf hunts for its pack; the dog has a soft coat and brown eyes.": "lists-and-stops",
+       "The wolf works harder than any dog ever could.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two bakers, one street. One offers six kinds of bread, the other forty. Both sell about 200 loaves a day.",
+      "a": "Here, offering more kinds does not mean selling more bread.",
+      "no": {
+       "All bakers should sell one single kind of bread and nothing else.": "goes-beyond-the-table",
+       "One baker has few kinds of bread, while the other has very many.": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You have written the weight of phone A in ounces and that of phone B in grams.",
+      "a": "turn one of them into the other’s unit",
+      "no": {
+       "write that A and B have different weights": "lists-and-stops",
+       "leave the weight out, since numbers confuse readers": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Both my grandmothers were born in 1950. One had a car at 18, the other at 50.”",
+      "a": "What kept the second one from having a car earlier?",
+      "no": {
+       "In which year were both of the grandmothers born?": "lists-and-stops",
+       "Which one of the two grandmothers was the better driver?": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The order of your points: price A, price B, weight B, weight A, noise A, noise B.",
+      "a": "The order of A and B changes in the middle.",
+      "no": {
+       "There are three measures and only two things.": "lists-and-stops",
+       "Price should never come first.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone compares today’s trains with trains in 1900 to show that travel is slow now.",
+      "a": "Are both measured on the same trip?",
+      "no": {
+       "Did people in 1900 like trains more than we do?": "goes-beyond-the-table",
+       "How many wheels did the trains have in 1900 and today?": "lists-and-stops"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two letters say no to the same request. One gives three reasons, the other only the word “no.”",
+      "a": "The first treats the reader as someone who may ask why.",
+      "no": {
+       "The first letter is longer than the second letter, which is quite short.": "lists-and-stops",
+       "The first letter means yes in the end.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your claim: “Libraries and gyms have more in common than you think.” Your measures: opening hours, floor space, number of doors.",
+      "a": "a measure that surprises, such as why people come back each week",
+      "no": {
+       "a fourth measure of the same kind, such as the number of windows": "lists-and-stops",
+       "a sentence that says that the two are really the same thing": "goes-beyond-the-table"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "table-first",
+   "can": "matrix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "two ways to get to a friend or a shop",
+      "r": "somebody with a heavy bag",
+      "m": "time, effort, cost, what can go wrong"
+     },
+     {
+      "a": "two games that you know",
+      "r": "a visitor of seven who has one hour",
+      "m": "rules, length, luck, how many can play"
+     },
+     {
+      "a": "two places where you can read or work",
+      "r": "somebody who is easily disturbed",
+      "m": "noise, light, chairs, hours"
+     },
+     {
+      "a": "two ways to keep a list: on paper, on a screen",
+      "r": "somebody who loses things",
+      "m": "where it is, how you change it, what if the power is out"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil",
+   "setup": "compare {a} | your reader: {r}",
+   "ask": "draw a table: two columns for the things, one row for each measure, for example {m} | fill every box with something you could check; an empty box means: find out, or strike the row | strike the rows that do not matter to this reader | write the claim in one sentence: for this reader …, because … | write one paragraph that brings in only the rows that are left | check: does each sentence hold both things to one measure? does the claim follow from the boxes?",
+   "watch": [
+    {
+     "see": "the claim says that both have good and bad sides",
+     "means": "that fits any two things",
+     "next": "put the reader into the sentence: for someone who …"
+    },
+    {
+     "see": "one column is full, the other nearly empty",
+     "means": "you know one side better",
+     "next": "ask about the other side before you judge"
+    },
+    {
+     "see": "all rows speak for the same thing",
+     "means": "perhaps it is better, perhaps you picked the rows",
+     "next": "look for one row on which the other wins"
+    },
+    {
+     "see": "you want to change the claim while writing",
+     "means": "good, the boxes are teaching you",
+     "next": "change the first sentence, too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nothing-in-common",
+   "can": "odd",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a library",
+      "b": "a forest"
+     },
+     {
+      "a": "a goalkeeper",
+      "b": "a translator"
+     },
+     {
+      "a": "a recipe",
+      "b": "a map"
+     },
+     {
+      "a": "a friendship",
+      "b": "a campfire"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "two things: {a} and {b}",
+   "ask": "write five measures that could fit both: what they need, what they are afraid of, who looks after them, what makes them grow | fill in both sides for each | choose the likeness that surprises you most | write a paragraph of five or six sentences: the likeness, one example for each side, the place where the likeness stops, what it made you see | give it a title that names the likeness",
+   "watch": [
+    {
+     "see": "you find only that both are “important”",
+     "means": "that fits everything",
+     "next": "ask what each of them does all day"
+    },
+    {
+     "see": "the likeness is a play on words",
+     "means": "it can be fun",
+     "next": "see whether something real stands behind the word"
+    },
+    {
+     "see": "you forget where they differ",
+     "means": "then it is praise, not a comparison",
+     "next": "add: “But unlike …”"
+    },
+    {
+     "see": "you like one side better",
+     "means": "that is fine here",
+     "next": "let the reader see why without saying “better”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "planning an argument by blocks or points": "organizational-patterns-argument",
+  "a comparison as evidence, analogies": "evidence-types-in-writing",
+  "real novels and authors of the old page": "taken out"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/comparing-and-contrasting/",
+  "all things, numbers and cases invented; plain reasoning"
+ ],
+ "lines": {
+  "measure": "Is this a comparison on one measure?",
+  "measure.s": "both things are held to the same measure",
+  "measure.t": "each half answers another question",
+  "measure.h": "nothing is said about the second thing",
+  "measure.s1": "Measure: time.",
+  "measure.t1": "Time on one side, health on the other.",
+  "measure.h1": "The bike never gets its turn.",
+  "measure.t2": "Noise here, money there.",
+  "measure.s2": "Measure: the cost of food.",
+  "measure.h2": "What cats need is not said.",
+  "measure.s3": "Measure: seats.",
+  "measure.h3": "Not a word on the old hall.",
+  "measure.t3": "Sound and place are two questions.",
+  "measure.s4": "Measure: how well one can read.",
+  "measure.t4": "Smell on one side, work on the other.",
+  "measure.h4": "The lamp is only named.",
+  "measure.h5": "The younger brother is missing.",
+  "measure.s5": "Measure: when they get up.",
+  "measure.t5": "An hour and a hobby.",
+  "measure.s6": "Measure: how long it keeps.",
+  "measure.t6": "Weight here, the baker there.",
+  "measure.h6": "White bread gets no word.",
+  "measure.t7": "Length and color.",
+  "measure.h7": "How the book ends is not told.",
+  "measure.s7": "Measure: the ending.",
+  "measure.s8": "Both halves measure warmth, once as a number and once as a word.",
+  "measure.t8": "Warmth and depth.",
+  "measure.h8": "The well is named, but we learn nothing about it.",
+  "measure.s9": "Measure: time to learn, for both games.",
+  "measure.h9": "How the pieces move in checkers is left out.",
+  "measure.t9": "Pieces here, price there.",
+  "measure.s10": "Measure: the shape of the roof.",
+  "measure.t10": "Roofs and mealtimes.",
+  "measure.h10": "The southern houses are not shown.",
+  "measure.s11": "Measure: how long you can use it.",
+  "measure.h11": "The phone is not looked at.",
+  "measure.t11": "Use in a group, and weight.",
+  "point.i1": "Which one for a two-day hike? Tap one. Then tap the check mark.",
+  "point.i1.why": "It answers the question for this trip. The cabin still wins on price.",
+  "point.i2": "Which sentence says what this comparison shows?",
+  "point.i2.why": "The likeness, the lost school, makes the difference stand out.",
+  "point.i3": "Which sentence says what this comparison shows?",
+  "point.i3.why": "It names what the snow does in each and sets the two against each other.",
+  "point.i4": "Which measure should weigh most here?",
+  "point.i4.why": "The place decides. In a factory hall the noise might not matter.",
+  "point.i5": "What does a fair comparison need as well?",
+  "point.i5.why": "A table with only one winner has often been picked for that.",
+  "point.i6": "What is wrong with this plan?",
+  "point.i6.why": "Age, width and noise of the new bridge are needed, or the reader cannot compare.",
+  "point.i7": "Your reader wants to ride to school in the rain. What do you do?",
+  "point.i7.why": "The question picks the measures.",
+  "point.i8": "What should the writer look at?",
+  "point.i8.why": "Counting likenesses does not help if they do not matter to the question.",
+  "point.i9": "Which sentence says what this comparison shows?",
+  "point.i9.why": "It says what the difference shows about the two writers.",
+  "point.i10": "What does it lack?",
+  "point.i10.why": "It announces the subject and leaves out the point.",
+  "point.i11": "Which sentence turns the likeness into a thought?",
+  "point.i11.why": "It says in which way they are alike and why that is worth saying.",
+  "point.i12": "Which claim stays inside the table?",
+  "point.i12.why": "Happiness is not in the table.",
+  "point.i13": "Which claim is carried?",
+  "point.i13.why": "It ties the difference to the likeness and keeps to these two cakes.",
+  "point.i14": "What must the sentence between the halves do?",
+  "point.i14.why": "The bridge tells the reader what to look for in the second half.",
+  "point.i15": "Which sentence says what this comparison shows?",
+  "point.i15.why": "The likeness (20 words) and the difference (going on) together make the point.",
+  "point.i16": "Which answer is right?",
+  "point.i16.why": "Different kinds can be held to one measure. The saying means that people forgot to name it.",
+  "point.i17": "Which fact bears on the question?",
+  "point.i17.why": "At night light matters. Roses would count in a question about beauty.",
+  "point.i18": "Where is your essay’s point most likely to begin?",
+  "point.i18.why": "A difference among likenesses asks for a reason.",
+  "point.i19": "What may you conclude?",
+  "point.i19.why": "Two cases that differ in more than one way cannot settle the cause.",
+  "point.i20": "What would make this ending useful?",
+  "point.i20.why": "“Good and bad sides” fits any two things. A reader wants to choose.",
+  "point.i21": "What is missing for a comparison?",
+  "point.i21.why": "Without the other side and the measure nobody can check it.",
+  "point.i22": "Which sentence says what this comparison shows?",
+  "point.i22.why": "It uses the second sentence to explain the difference.",
+  "point.i23": "Which pair of sentences keeps to the measure?",
+  "point.i23.why": "Both halves tell what work is done and for whom.",
+  "point.i24": "Which sentence says what this comparison shows?",
+  "point.i24.why": "It turns the two cases into a thought and does not order all bakers about.",
+  "point.i25": "What must you do before you compare?",
+  "point.i25.why": "One measure also means one unit.",
+  "point.i26": "Which question does this comparison raise?",
+  "point.i26.why": "Same age, other date: the gap wants a reason.",
+  "point.i27": "What will trouble the reader?",
+  "point.i27.why": "Keep the same order in each pair, and the reader can follow without effort.",
+  "point.i28": "Which question tests the comparison?",
+  "point.i28.why": "If one trip has twelve stops and the other none, the measure is not the same.",
+  "point.i29": "Which sentence says what this comparison shows?",
+  "point.i29.why": "It says what the difference does to the reader.",
+  "point.i30": "What would help the claim more?",
+  "point.i30.why": "The claim promises something the reader does not expect. Doors do not keep that promise."
+ }
+}

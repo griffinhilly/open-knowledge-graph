@@ -1,0 +1,951 @@
+{
+ "topic": "environmental-hazards-risk",
+ "learner": "self",
+ "understand": {
+  "four": "hazard: what can happen (flood, quake, storm); exposure: who and what is in its way; vulnerability: how easily they are harmed; capacity: what they can do about it",
+  "risk": "risk comes from all four together; if nobody is exposed, a hazard is no disaster",
+  "natural": "the hazard may be natural; the disaster depends on houses, warnings, money and rules; that is why the UN office for disaster risk says there are no natural disasters",
+  "compare": "January 12, 2010, Haiti, magnitude 7.0: more than 100,000 dead, the number is disputed; February 27, 2010, Chile, magnitude 8.8, with far more energy: 525 dead; depth, distance and building rules all played a part",
+  "better": "Bangladesh: at least 300,000 dead in the cyclone of November 1970; in May 2020 about 2 million people were brought to safety before a strong cyclone, and about 25 people died in the country",
+  "chance": "a “100-year flood” has a chance of 1 % each year; it can come twice in a row; in 30 years the chance is about 26 %",
+  "feel": "people judge danger by what they have seen or can picture, not only by numbers",
+  "act": "floods: do not walk, swim or drive through; 6 inches of moving water can knock you down, 1 foot can sweep away a car; go to higher ground"
+ },
+ "can": {
+  "chance": {
+   "claim": "produce",
+   "does": "works with yearly chances and shares"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "tells hazard, exposure, vulnerability and capacity apart"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "finds the best step for a place and gives the reason"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about disasters"
+  }
+ },
+ "errors": {
+  "thinks-it-takes-turns": {
+   "looks": "thinks an event has to wait its years",
+   "suggests": "each year has the same chance",
+   "next": "does the river remember last year?"
+  },
+  "adds-the-chances": {
+   "looks": "adds the yearly chances",
+   "suggests": "add up what is left when nothing happens instead",
+   "next": "100 % after 100 years? no"
+  },
+  "looks-only-at-the-hazard": {
+   "looks": "goes only by how strong the event is",
+   "suggests": "people and houses count as much",
+   "next": "who lives there, and how?"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off by a factor",
+   "suggests": "go step by step",
+   "next": "write per 100 beside it"
+  },
+  "forgets-the-base": {
+   "looks": "compares numbers of dead without the number of people",
+   "suggests": "a share needs a base",
+   "next": "out of how many?"
+  },
+  "tell-as-h": {
+   "looks": "puts it under “hazard”, wrongly",
+   "suggests": "it is about people or houses, not about the event",
+   "next": "is it said of the water, wind or ground?"
+  },
+  "tell-as-e": {
+   "looks": "puts it under “exposure”, wrongly",
+   "suggests": "it does not tell who is in the way",
+   "next": "does it say where people or things are?"
+  },
+  "tell-as-v": {
+   "looks": "puts it under “vulnerability”, wrongly",
+   "suggests": "it does not name a weak point of those who are there",
+   "next": "what makes harm more likely for them?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “capacity”, wrongly",
+   "suggests": "nothing here helps anybody",
+   "next": "does it make things better?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "chances-and-shares",
+   "can": "chance",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A “100-year flood” has a chance of 1 % each year. It came last year.",
+      "a": "1 %",
+      "no": {
+       "0 %": "thinks-it-takes-turns",
+       "99 %": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A “100-year flood” has not come for 100 years.",
+      "a": "1 %",
+      "no": {
+       "100 %": "thinks-it-takes-turns",
+       "50 %": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A “50-year flood.”",
+      "a": "2 %",
+      "no": {
+       "50 %": "slips-in-reckoning",
+       "0.5 %": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A “10-year flood.”",
+      "a": "10 %",
+      "no": {
+       "1 %": "slips-in-reckoning",
+       "100 %": "adds-the-chances"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A flood has a chance of 0.2 % each year.",
+      "a": "a 500-year flood",
+      "no": {
+       "a 200-year flood": "slips-in-reckoning",
+       "a 20-year flood": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A “2-year flood”: 50 % each year.",
+      "a": "25 %",
+      "no": {
+       "0 %": "adds-the-chances",
+       "50 %": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A flood with 1 % each year, a house for 30 years.",
+      "a": "about 26 %",
+      "no": {
+       "exactly 30 %": "adds-the-chances",
+       "about 1 %": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A flood with 1 % each year.",
+      "a": "no, about 63 %",
+      "no": {
+       "yes, 100 %": "adds-the-chances",
+       "no, about 1 %": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A flood with 10 % each year.",
+      "a": "about 73 %",
+      "no": {
+       "about 70 %": "adds-the-chances",
+       "about 90 %": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Town A: 40 of 2,000 houses damaged. Town B: 60 of 12,000.",
+      "a": "A",
+      "no": {
+       "B": "forgets-the-base",
+       "both alike": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Storm 1: 300 dead of 100,000 exposed. Storm 2: 500 dead of 1,000,000.",
+      "a": "storm 1",
+      "no": {
+       "storm 2": "forgets-the-base",
+       "both alike": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Quake A: 7.0, weak houses, city close by. Quake B: 8.8, strong houses, farther off.",
+      "a": "A",
+      "no": {
+       "B": "looks-only-at-the-hazard",
+       "both alike": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Same storm. Coast A: a warning 2 days ahead and shelters. Coast B: neither.",
+      "a": "on coast B",
+      "no": {
+       "on coast A": "looks-only-at-the-hazard",
+       "equal on both": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A volcano erupts on an island where nobody lives.",
+      "a": "almost zero",
+      "no": {
+       "very large": "looks-only-at-the-hazard",
+       "it depends on the lava": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Village: 500 people, 400 can reach the shelter in time.",
+      "a": "20 %",
+      "no": {
+       "80 %": "slips-in-reckoning",
+       "100 %": "forgets-the-base"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A shelter holds 800. The village grew from 700 to 1,300 people.",
+      "a": "500",
+      "no": {
+       "600": "slips-in-reckoning",
+       "0": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A dike costs $2 million. It saves on average $250,000 a year.",
+      "a": "8",
+      "no": {
+       "80": "slips-in-reckoning",
+       "4": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Damage of $10 million, chance 1 % each year.",
+      "a": "$100,000",
+      "no": {
+       "$1 million": "slips-in-reckoning",
+       "$10,000": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Damage of $5 million, chance 1 in 50 each year.",
+      "a": "$100,000",
+      "no": {
+       "$250 million": "slips-in-reckoning",
+       "$10,000": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Raising a house costs $30,000 and lowers the flood chance from 4 % to 1 %.",
+      "a": "3 points",
+      "no": {
+       "4 points": "slips-in-reckoning",
+       "75 points": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Before: 200 houses in the flood zone. The river is the same, now 600 houses.",
+      "a": "it tripled",
+      "no": {
+       "it stayed the same": "looks-only-at-the-hazard",
+       "it doubled": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Moving water 6 inches deep can knock you down. Here it is 8 inches.",
+      "a": "turn round and go higher",
+      "no": {
+       "wade through quickly": "looks-only-at-the-hazard",
+       "hold on to a bike": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One foot of moving water can carry off a car. The dip in the road holds 2 feet.",
+      "a": "turn round",
+      "no": {
+       "drive slowly": "looks-only-at-the-hazard",
+       "drive fast": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "River level: warning at 4 m. Now 3.1 m, rising 0.3 m each hour.",
+      "a": "3",
+      "no": {
+       "0.3": "slips-in-reckoning",
+       "13": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The bus needs 45 minutes to the shelter and goes twice. The water comes in 2 hours.",
+      "a": "no, it takes 135 minutes",
+      "no": {
+       "yes, it takes 45 minutes": "slips-in-reckoning",
+       "yes, it takes 90 minutes": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Survey: 80 % fear a plane crash, 10 % fear the stairs at home. Far more people die on stairs.",
+      "a": "pictures in the mind",
+      "no": {
+       "the number of cases": "looks-only-at-the-hazard",
+       "chance alone": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two floods of the same height: 1960 90 houses, 2020 900 houses damaged.",
+      "a": "more houses near the river",
+      "no": {
+       "the water got stronger": "looks-only-at-the-hazard",
+       "it is pure chance": "thinks-it-takes-turns"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Warning system: 100 alarms, 90 times nothing came.",
+      "a": "people stop listening",
+      "no": {
+       "it uses too much power": "slips-in-reckoning",
+       "storms get stronger": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two streets flood alike. In street A people have insurance and cars.",
+      "a": "in street B",
+      "no": {
+       "in street A": "looks-only-at-the-hazard",
+       "equally long": "looks-only-at-the-hazard"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1970: at least 300,000 dead. 2020: a strong cyclone, about 25 dead. Same country.",
+      "a": "warnings, shelters, moving people",
+      "no": {
+       "storms no longer reach the coast": "looks-only-at-the-hazard",
+       "fewer people live there": "forgets-the-base"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part-of-risk",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "h": "hazard",
+     "e": "exposure",
+     "v": "vulnerability",
+     "c": "capacity"
+    },
+    "items": [
+     {
+      "t": "The river can rise 5 m within a day.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Winds of 200 km/h are possible in September.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The fault can bring a magnitude 7.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "On average it freezes here on 40 nights.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Lightning strikes this ridge more than any other.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "After heavy rain the slope above can slide.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The volcano has erupted five times in 1,000 years.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The sea can push 6 m high onto the land in a storm.",
+      "g": "h",
+      "e": {
+       "e": "tell-as-e",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "4,000 people live below the dam.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The new sports hall stands in the old river bed.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Each summer 20,000 tourists camp on the beach.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The pumps for the drinking water stand right beside the river.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The city has grown out to the foot of the volcano.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Three factories stand beside the fault line.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "At noon the market lies in the path of the avalanche, at night it is empty.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Since the marsh was drained, houses stand where water used to.",
+      "g": "e",
+      "e": {
+       "h": "tell-as-h",
+       "v": "tell-as-v",
+       "c": "tell-as-c"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The walls are unreinforced brick.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Many here are old and live alone on the fifth floor.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The families have no savings to repair anything.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The warning comes only in a language that half of them do not speak.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Nobody has a car, and no bus runs at night.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The roofs are of thin sheet metal, held by a few nails.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The school has one narrow door for 600 children.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The renters were never told that the cellar floods.",
+      "g": "v",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The siren is tested on the first Monday, and all know what to do.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Every village has a raised shelter with room for all.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Volunteers with bicycles bring the warning to each house.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The city keeps money aside for repairs.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Neighbors have a list of who needs help on the stairs.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Builders must follow a strict code, and it is checked.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The school practices drop, cover, hold on twice a year.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The marsh was kept free so that it can soak up the water.",
+      "g": "c",
+      "e": {
+       "h": "tell-as-h",
+       "e": "tell-as-e",
+       "v": "tell-as-v"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-first-step",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a fishing village on a flat coast with cyclones",
+      "m": "a sea wall, or a raised shelter with a warning system",
+      "a": "the shelter saves more lives sooner; the wall protects houses but may be topped"
+     },
+     {
+      "o": "an old town with brick houses near a fault",
+      "m": "new cameras, or stronger walls for the school",
+      "a": "the school: many children under one weak roof"
+     },
+     {
+      "o": "a street that floods every few years",
+      "m": "a higher dike, or buying the six lowest houses",
+      "a": "without houses there the water harms nobody, but the six families must agree and be paid fairly"
+     },
+     {
+      "o": "a city with heat waves",
+      "m": "cooler rooms and visits to old people, or a big fountain",
+      "a": "the visits: most who die in heat are old and alone"
+     },
+     {
+      "o": "a mountain village below a slope that can slide",
+      "m": "a new parking lot, or sensors and a drill",
+      "a": "sensors and a drill; in the long run, no new houses there"
+     },
+     {
+      "o": "a river town where nobody believes the alarm any more",
+      "m": "a louder siren, or fewer false alarms and a talk in each quarter",
+      "a": "trust first: a loud alarm that nobody heeds is worth little"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the place: {o} | there is money for one thing this year: {m}",
+   "ask": "write four short lines: hazard, exposure, vulnerability, capacity | which of the four can people change here, and which not? | choose one step and give your reason | compare one way to see it: {a} | who might be forgotten by your step? add one sentence for them",
+   "watch": [
+    {
+     "see": "you want to stop the storm",
+     "means": "the hazard can seldom be changed",
+     "next": "look at the other three"
+    },
+    {
+     "see": "you choose what you can see, such as a wall",
+     "means": "quiet things such as drills and lists save lives, too",
+     "next": "ask: how many people does it reach?"
+    },
+    {
+     "see": "the subject makes you uneasy",
+     "means": "knowing one safe place and one way there helps",
+     "next": "most of this can be planned on a calm day"
+    }
+   ],
+   "safety": "paper only; real floods: stay out of moving water, on foot and by car, go to higher ground and follow the local warning"
+  },
+  {
+   "id": "mend-the-disaster-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Nature struck again; nobody can do anything.",
+      "e": "the storm is nature; houses, warnings and shelters are made by people"
+     },
+     {
+      "x": "We had the 100-year flood, so we are safe for a century.",
+      "e": "the chance next year is again 1 %"
+     },
+     {
+      "x": "The stronger the quake, the more dead.",
+      "e": "Haiti 2010, 7.0, more than 100,000 dead; Chile 2010, 8.8, 525"
+     },
+     {
+      "x": "They should not have lived there.",
+      "e": "often the safe land is too dear or work is only there; ask who had a choice"
+     },
+     {
+      "x": "More people died in city B, so it was worse prepared.",
+      "e": "first ask how many people were exposed"
+     },
+     {
+      "x": "If it had been dangerous, people would have been afraid.",
+      "e": "fear follows pictures and habit, not only chances"
+     },
+     {
+      "x": "A dike makes the land behind it safe.",
+      "e": "safer, but if more houses are then built there, a break harms more people"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a headline or a neighbor says: “{x}”",
+   "ask": "which of the four parts does it see, which does it leave out? | what would you ask before you believe it? | compare: {e} | write it again so that it is fair to those who were hit | what could somebody do better next time because of your version?",
+   "watch": [
+    {
+     "see": "you put all the blame on one side",
+     "means": "several things came together",
+     "next": "name two of the four parts"
+    },
+    {
+     "see": "you find the claim heartless",
+     "means": "say why, with a fact",
+     "next": "who had how much choice?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the chance this year?",
+  "num.i1.why": "the river does not remember",
+  "num.i2": "what is the chance this year?",
+  "num.i2.why": "the same as in any year",
+  "num.i3": "what is its chance in one year?",
+  "num.i3.why": "1 of 50",
+  "num.i4": "what is its chance in one year?",
+  "num.i4.why": "1 of 10",
+  "num.i5": "what is it called?",
+  "num.i5.why": "1 of 500",
+  "num.i6": "what is the chance that it stays away two years in a row?",
+  "num.i6.why": "0.5 × 0.5",
+  "num.i7": "what is the chance of at least one?",
+  "num.i7.why": "0.99 thirty times is about 0.74",
+  "num.i8": "is it certain within 100 years?",
+  "num.i8.why": "0.99 a hundred times is about 0.37",
+  "num.i9": "what is the chance that three years pass without it?",
+  "num.i9.why": "0.9 × 0.9 × 0.9",
+  "num.i10": "which one was hit harder for its size?",
+  "num.i10.why": "2 % against 0.5 %",
+  "num.i11": "which one was deadlier for those in its way?",
+  "num.i11.why": "3 against 0.5 of 1,000",
+  "num.i12": "which one is likely to kill more?",
+  "num.i12.why": "as in Haiti and Chile in 2010",
+  "num.i13": "where is the risk higher?",
+  "num.i13.why": "the storm is equal, the capacity is not",
+  "num.i14": "how large is the risk to people there?",
+  "num.i14.why": "nobody is exposed",
+  "num.i15": "what share cannot?",
+  "num.i15.why": "100 of 500",
+  "num.i16": "how many have no place now?",
+  "num.i16.why": "1,300 − 800; exposure has grown",
+  "num.i17": "after how many years is it paid for?",
+  "num.i17.why": "2,000,000 ÷ 250,000",
+  "num.i18": "how much is that per year, on average?",
+  "num.i18.why": "1 % of 10 million",
+  "num.i19": "how much is that per year, on average?",
+  "num.i19.why": "5,000,000 ÷ 50",
+  "num.i20": "by how much does the yearly chance fall?",
+  "num.i20.why": "4 − 1; that is three quarters less",
+  "num.i21": "how did the exposure change?",
+  "num.i21.why": "600 ÷ 200",
+  "num.i22": "what do you do?",
+  "num.i22.why": "it does not take much water",
+  "num.i23": "what does the driver do?",
+  "num.i23.why": "you cannot see how deep it is, or whether the road is still there",
+  "num.i24": "how many hours until the warning level?",
+  "num.i24.why": "0.9 ÷ 0.3",
+  "num.i25": "is there time for there, back and there again?",
+  "num.i25.why": "three trips of 45, but only 120 minutes",
+  "num.i26": "what guides the fear?",
+  "num.i26.why": "rare but vivid things frighten more",
+  "num.i27": "what has changed most likely?",
+  "num.i27.why": "the height was the same",
+  "num.i28": "what is the danger in that?",
+  "num.i28.why": "trust is part of being prepared",
+  "num.i29": "where will it take longer to recover?",
+  "num.i29.why": "the water is equal, the means are not",
+  "num.i30": "what explains it best?",
+  "num.i30.why": "far more people live there today",
+  "tell": "which part of the risk does this describe?",
+  "tell.h": "what nature or technology can do: its kind, strength and frequency",
+  "tell.e": "who and what is in the way of it",
+  "tell.v": "why those who are there are easily harmed",
+  "tell.c": "what people have or do that helps them cope",
+  "tell.r1": "strength and speed of the water",
+  "tell.r2": "how strong, and when",
+  "tell.r3": "what the ground can do",
+  "tell.r4": "how often",
+  "tell.r5": "how often, where",
+  "tell.r6": "what the slope can do",
+  "tell.r7": "how often",
+  "tell.r8": "how high",
+  "tell.r9": "who is in the way",
+  "tell.r10": "what is in the way",
+  "tell.r11": "more people at that time",
+  "tell.r12": "It tells that the pumps are in the way of the river.",
+  "tell.r13": "more is in reach",
+  "tell.r14": "what stands there",
+  "tell.r15": "it changes with the hour",
+  "tell.r16": "what stands there now",
+  "tell.r17": "they fall easily",
+  "tell.r18": "it is hard for them to get out",
+  "tell.r19": "a small loss hits hard",
+  "tell.r20": "they learn of it too late",
+  "tell.r21": "they cannot leave",
+  "tell.r22": "the wind lifts them",
+  "tell.r23": "They cannot get out fast.",
+  "tell.r24": "they do not know",
+  "tell.r25": "practice helps",
+  "tell.r26": "a safe place",
+  "tell.r27": "nobody is missed",
+  "tell.r28": "recovery is faster",
+  "tell.r29": "help is planned",
+  "tell.r30": "houses stand",
+  "tell.r31": "bodies remember",
+  "tell.r32": "room for the river"
+ },
+ "jobs": {
+  "number": "chances-and-shares",
+  "new place": "which-part-of-risk",
+  "find the error": "mend-the-disaster-claim"
+ },
+ "left_out": {
+  "quakes and volcanoes in detail": "earthquakes-and-faults, volcanoes-and-magma",
+  "climate change": "named, not argued here",
+  "who is to blame": "only what is documented"
+ },
+ "sources": [
+  "https://www.undrr.org/terminology/disaster-risk",
+  "https://www.undrr.org/our-impact/campaigns/no-natural-disasters",
+  "https://www.usgs.gov/special-topics/water-science-school/science/100-year-flood",
+  "https://www.ready.gov/floods",
+  "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+  "https://en.wikipedia.org/wiki/2010_Chile_earthquake",
+  "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+  "https://reliefweb.int/disaster/tc-2020-000136-mmr"
+ ]
+}

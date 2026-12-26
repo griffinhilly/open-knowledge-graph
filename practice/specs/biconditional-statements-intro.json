@@ -1,0 +1,1052 @@
+{
+ "topic": "biconditional-statements-intro",
+ "learner": "self",
+ "understand": {
+  "two": "“P if and only if Q” makes two claims: if P, then Q; and if Q, then P",
+  "sign": "P ↔ Q, also written “P iff Q”",
+  "true": "it is true when both parts are true and also when both are false; it is false when only one of them is true",
+  "proof": "to prove it, show both directions; to break it, one case in one direction is enough",
+  "def": "in mathematics, a definition with “if” is meant as “if and only if”",
+  "daily": "in daily talk “if” often leaves open whether the other direction holds too; whoever needs to be sure asks",
+  "only": "“P only if Q” is the direction from P to Q; “P if Q” is the direction from Q to P"
+ },
+ "can": {
+  "both": {
+   "claim": "recognize",
+   "does": "checks both directions of a sentence"
+  },
+  "case": {
+   "claim": "explain",
+   "does": "reads a sentence with if and only if in one case"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves a two-way claim, one direction after the other"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds out what an “if” in daily life or in a schoolbook means, and makes it exact"
+  }
+ },
+ "errors": {
+  "one-way-for-both": {
+   "looks": "takes one direction for both",
+   "suggests": "the first direction is true, and one stops there",
+   "next": "look for a case that has the second feature and lacks the first"
+  },
+  "wrong-direction": {
+   "looks": "sees which way it goes, but the wrong way round",
+   "suggests": "“if P, then Q” and “if Q, then P” sound alike",
+   "next": "say one real example of P: does it have Q?"
+  },
+  "misses-a-direction": {
+   "looks": "thinks that a direction fails",
+   "suggests": "a strange case came to mind that does not really break it",
+   "next": "check the case: does it have the one feature and lack the other?"
+  },
+  "taken-for-kept-true": {
+   "looks": "says that both parts are true",
+   "suggests": "the sentence was kept, so one thinks of two things that happen",
+   "next": "look at each part by itself"
+  },
+  "taken-for-kept-false": {
+   "looks": "says that both parts are false",
+   "suggests": "one “not” in the story catches the eye",
+   "next": "look at each part by itself"
+  },
+  "taken-for-broken": {
+   "looks": "says that it is broken",
+   "suggests": "nothing happened, and that looks like a failure",
+   "next": "both false is fine: the two still go together"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-directions-hold",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "b": "P if and only if Q: both directions hold",
+     "r": "only “if P, then Q” holds",
+     "l": "only “if Q, then P” holds",
+     "n": "neither direction holds"
+    },
+    "items": [
+     {
+      "t": "n is a whole number from 1 up.\nP: n ends in 0.\nQ: n is divisible by 10.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 6.\nQ: n is divisible by 3.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 5.\nQ: n ends in 5.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is even.\nQ: n is divisible by 3.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is odd.\nQ: n + 1 is even.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is prime.\nQ: n is odd.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 4.\nQ: n is even.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is larger than 10.\nQ: n is larger than 20.",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n has two digits.\nQ: n is at least 10 and at most 99.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is a square number.\nQ: n ends in 1, 4, 5, 6, 9 or 0.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n × n is even.\nQ: n is even.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is prime.\nQ: n has exactly two divisors.",
+      "g": "b",
+      "w": "r12",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 2 or by 3.\nQ: n is divisible by 6.",
+      "g": "l",
+      "w": "r13",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 2 and by 3.\nQ: n is divisible by 6.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is divisible by 4 and by 6.\nQ: n is divisible by 24.",
+      "g": "l",
+      "w": "r15",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "n is a whole number from 1 up.\nP: n is smaller than 5.\nQ: n × 2 is smaller than 10.",
+      "g": "b",
+      "w": "r16",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The figure is a triangle.\nQ: The figure has straight sides, and just three of them. (Closed figures only.)",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The figure is a square.\nQ: The figure has four right angles and four sides.",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The figure has four sides, and all are equal.\nQ: The figure is a square.",
+      "g": "l",
+      "w": "r19",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The figure is a rectangle.\nQ: The figure has four equal sides.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "P: The triangle has three equal sides.\nQ: The triangle has three equal angles.",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: Today is Friday.\nQ: Tomorrow is Saturday.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: It is midnight on New Year's Eve.\nQ: It is winter in Norway.",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The animal has wings.\nQ: The animal is a healthy swan.",
+      "g": "l",
+      "w": "r24",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The animal can fly.\nQ: The animal is a bird.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "P: Lima is the capital of the country.\nQ: The country is in South America.",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The month has 30 or 31 days.\nQ: The month is May.",
+      "g": "l",
+      "w": "r27",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: Ira is taller than Uma.\nQ: Uma is shorter than Ira.",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The word has five letters or more.\nQ: The word has seven letters.",
+      "g": "l",
+      "w": "r29",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The word begins with a vowel.\nQ: The word has an even number of letters.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "P: The switch and the lamp are fine. The switch is up.\nQ: The switch and the lamp are fine. The switch is not down. (It has two positions.)",
+      "g": "b",
+      "w": "r31",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The box holds just three red balls.\nQ: The box holds a red ball.",
+      "g": "r",
+      "w": "r32",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The bag is heavy.\nQ: The bag is large.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "P: Two whole numbers have an even sum.\nQ: Both numbers are even.",
+      "g": "l",
+      "w": "r34",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: Two whole numbers have an odd sum.\nQ: One of them is even and the other odd.",
+      "g": "b",
+      "w": "r35",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The product of two numbers is 0.\nQ: At least one of the two is 0.",
+      "g": "b",
+      "w": "r36",
+      "e": {
+       "r": "wrong-direction",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: Both numbers are 0.\nQ: The product of the two numbers is 0.",
+      "g": "r",
+      "w": "r37",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: The sum of a and b is 10.\nQ: The product of a and b is 24.",
+      "g": "n",
+      "w": "r38",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "l": "wrong-direction"
+      }
+     },
+     {
+      "t": "P: Kai was born on February 29.\nQ: Kai was born in a leap year.",
+      "g": "r",
+      "w": "r39",
+      "e": {
+       "b": "one-way-for-both",
+       "l": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     },
+     {
+      "t": "P: Somebody lives in Africa.\nQ: Somebody lives in Kenya.",
+      "g": "l",
+      "w": "r40",
+      "e": {
+       "b": "one-way-for-both",
+       "r": "wrong-direction",
+       "n": "misses-a-direction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "together-or-not",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "t": "it holds: both parts are true",
+     "f": "it holds: both parts are false",
+     "x": "it is broken: only one part is true"
+    },
+    "items": [
+     {
+      "t": "The flag is up if and only if swimming is allowed.\nThe case: The flag is up, and people may swim.",
+      "g": "t",
+      "w": "r1",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The flag is up if and only if swimming is allowed.\nThe case: The mast is bare, and nobody may go in.",
+      "g": "f",
+      "w": "r2",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The flag is up if and only if swimming is allowed.\nThe case: The mast is bare, and people may swim.",
+      "g": "x",
+      "w": "r3",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "Lea comes to the game if and only if Omar comes.\nThe case: Omar sits there alone.",
+      "g": "x",
+      "w": "r4",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "Lea comes to the game if and only if Omar comes.\nThe case: The two of them are at the lake.",
+      "g": "f",
+      "w": "r5",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Lea comes to the game if and only if Omar comes.\nThe case: The two sit in the third row.",
+      "g": "t",
+      "w": "r6",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A number is prime if and only if it has exactly two divisors.\nThe case: the number 9",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A number is prime if and only if it has exactly two divisors.\nThe case: the number 7",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A number is prime if and only if it has exactly two divisors.\nThe case: the number 1",
+      "g": "f",
+      "w": "r9",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Somebody says: “A number is prime if and only if it is odd.”\nThe case: the number 2",
+      "g": "x",
+      "w": "r10",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "Somebody says: “A number is prime if and only if it is odd.”\nThe case: the number 15",
+      "g": "x",
+      "w": "r11",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "Somebody says: “A number is prime if and only if it is odd.”\nThe case: the number 8",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Somebody says: “A number is prime if and only if it is odd.”\nThe case: the number 11",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "You get the badge if and only if you can tie all six knots.\nThe case: Nia ties all six and goes home without one.",
+      "g": "x",
+      "w": "r14",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "You get the badge if and only if you can tie all six knots.\nThe case: Max ties four and gets one.",
+      "g": "x",
+      "w": "r15",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "You get the badge if and only if you can tie all six knots.\nThe case: Tess ties five and gets none.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "You get the badge if and only if you can tie all six knots.\nThe case: Jo ties them all, and it is pinned on her coat.",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The oven light is on if and only if the oven is heating.\nThe case: It is night. The kitchen is dark, and the oven is cold.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The oven light is on if and only if the oven is heating.\nThe case: The light is on, and the oven stays cold.",
+      "g": "x",
+      "w": "r19",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "The oven light is on if and only if the oven is heating.\nThe case: The bread is getting brown, and no light can be seen.",
+      "g": "x",
+      "w": "r20",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "A figure is a square if and only if it has four equal sides and four right angles.\nThe case: one field of a chessboard",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A figure is a square if and only if it has four equal sides and four right angles.\nThe case: a door twice as high as wide",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Somebody says: “A figure is a square if and only if it has four right angles.”\nThe case: a door twice as high as wide",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "We take the boat if and only if the lake is calm.\nThe case: There is not a wave, and we are rowing.",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "We take the boat if and only if the lake is calm.\nThe case: There is not a wave, and we go on foot.",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "We take the boat if and only if the lake is calm.\nThe case: The waves are high, and we go on foot.",
+      "g": "f",
+      "w": "r26",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The museum is free if and only if it is the first Sunday of the month.\nThe case: Sunday the 3rd. Nobody pays.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The museum is free if and only if it is the first Sunday of the month.\nThe case: Sunday the 10th. Nobody pays.",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "The museum is free if and only if it is the first Sunday of the month.\nThe case: Sunday the 10th. A ticket costs six dollars.",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The museum is free if and only if it is the first Sunday of the month.\nThe case: Sunday the 7th. A ticket costs six dollars.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "The dog barks if and only if a stranger is at the gate.\nThe case: A stranger rings, and the dog makes itself heard.",
+      "g": "t",
+      "w": "r31",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "The dog barks if and only if a stranger is at the gate.\nThe case: Grandpa comes home, and the dog makes itself heard.",
+      "g": "x",
+      "w": "r32",
+      "e": {
+       "t": "taken-for-kept-true",
+       "f": "taken-for-kept-false"
+      }
+     },
+     {
+      "t": "The dog barks if and only if a stranger is at the gate.\nThe case: All is quiet, and nobody is near the gate.",
+      "g": "f",
+      "w": "r33",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A whole number is even if and only if its square is even.\nThe case: the number 6",
+      "g": "t",
+      "w": "r34",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "A whole number is even if and only if its square is even.\nThe case: the number 5",
+      "g": "f",
+      "w": "r35",
+      "e": {
+       "t": "taken-for-kept-true",
+       "x": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Uma pays if and only if she loses.\nThe case: She has lost, and she puts the coin on the table.",
+      "g": "t",
+      "w": "r36",
+      "e": {
+       "f": "taken-for-kept-false",
+       "x": "taken-for-broken"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prove-both-ways",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "n is odd if and only if n + 1 is even",
+      "a": "Let n be odd: n = 2k + 1. Then n + 1 = 2k + 2 = 2(k + 1), which is even.",
+      "b": "Let n + 1 be even: n + 1 = 2k. Then n = 2k - 1 = 2(k - 1) + 1, which is odd."
+     },
+     {
+      "c": "n × n is even if and only if n is even",
+      "a": "From right to left: let n = 2k. Then n × n = 4 × k × k = 2(2 × k × k), which is even.",
+      "b": "From left to right: show “if n is odd, n × n is odd” instead; that says the same.\nn = 2k + 1 gives n × n = 2(2 × k × k + 2k) + 1, which is odd."
+     },
+     {
+      "c": "n is divisible by 10 if and only if n ends in 0",
+      "a": "Let n = 10k. Ten times a whole number is k with a 0 put behind it.",
+      "b": "Let n end in 0. Cut the 0 off and call the rest k. Then n = 10k."
+     },
+     {
+      "c": "a × b is odd if and only if a and b are both odd",
+      "a": "Let a = 2j + 1 and b = 2k + 1. Then a × b = 2(2jk + j + k) + 1, which is odd.",
+      "b": "Show “if one of them is even, a × b is even” instead; that says the same.\na = 2k gives a × b = 2(k × b), which is even; the same for b."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "prove for whole numbers: {c}",
+   "ask": "write the two directions down as two sentences with “if ..., then ...” | which one looks easier? begin with it | compare one direction: {a} | now the other, with a start of its own | compare: {b} | last line: both directions hold, so “if and only if” | test your claim with two numbers: one for which both parts are true, one for which both are false",
+   "watch": [
+    {
+     "see": "you stop after one direction",
+     "means": "then you have proved only half",
+     "next": "write “from left to right” and “from right to left” as headings first"
+    },
+    {
+     "see": "the second direction does not get going",
+     "means": "often it is easier turned round",
+     "next": "start from “not” the end, and show “not” the beginning"
+    },
+    {
+     "see": "you read the same lines backward",
+     "means": "that works only if each step can be taken back",
+     "next": "ask at each line: does the one above follow from it as well?"
+    },
+    {
+     "see": "your test with two numbers fits",
+     "means": "good, but it proves nothing",
+     "next": "it guards you against slips; the proof is the lines with letters"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "if-or-iff",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A mother: “If you tidy your room, you may go out.” The room is not tidy.",
+      "x": "the words promise something only for the tidy room; most listeners hear “only if” as well",
+      "y": "“You may go out if and only if your room is tidy,” or: “If it is tidy, you may go; if not, we will see.”"
+     },
+     {
+      "s": "A schoolbook: “A number is called even if it is divisible by 2.” Is 7 perhaps called even as well?",
+      "x": "it is a definition, so “if” is meant as “if and only if”",
+      "y": "“A number is even if and only if it is divisible by 2.”"
+     },
+     {
+      "s": "A sign: “If the light is red, wait.” The light is not on.",
+      "x": "the sign says nothing about other times; a careful person looks first",
+      "y": "“Wait if and only if the light is red” would say more: go when it is off."
+     },
+     {
+      "s": "A ticket: “Free entry if you are under 12.” Lena is 13.",
+      "x": "the ticket does not say that she must pay; it can also be free for all pupils",
+      "y": "“Free entry if and only if you are under 12.”"
+     },
+     {
+      "s": "A definition by Tim: “A shape is a square if it has four equal sides.”",
+      "x": "as a definition it means both directions, and a leaning rhombus breaks one of them",
+      "y": "“A shape is a square if and only if it has four equal sides and four right angles.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "words with an “if”: {s}",
+   "ask": "write the two directions as two sentences | which one is said for certain? which one do listeners add? | compare: {x} | write the sentence so that nobody can misunderstand it | compare: {y} | is it a definition, a promise or a rule? in which of the three does “if” usually mean both directions? | listen for an “if” today, or find one on a sign or in a game rule, and do the same",
+   "watch": [
+    {
+     "see": "you think that “if” always means both",
+     "means": "with definitions in mathematics it does",
+     "next": "in daily talk ask: what happens if the first part is not so?"
+    },
+    {
+     "see": "you think that “if” never means both",
+     "means": "logic reads it that way; people often mean more",
+     "next": "ask the speaker what they want to happen in the other case"
+    },
+    {
+     "see": "your sentence is exact but stiff",
+     "means": "“if and only if” is rare in daily talk",
+     "next": "“only then,” “in that case only” or a second sentence sound better"
+    },
+    {
+     "see": "your correction lets in something that does not belong",
+     "means": "test a definition with odd cases",
+     "next": "very long, very thin, tilted, 0, 1"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one-way sentences": "conditional-statements-formal",
+  "the converse and its counterexample": "converse-inverse-contrapositive-intro",
+  "same in every case": "logical-equivalence-intro"
+ },
+ "sources": [
+  "number claims checked by script; plain reasoning"
+ ],
+ "lines": {
+  "g1.r1": "What ends in 0 is so many tens, and the other way round.",
+  "g1.r2": "9 is divisible by 3 and not by 6.",
+  "g1.r3": "10 is divisible by 5 and does not end in 5.",
+  "g1.r4": "4 is only the first, 9 only the second.",
+  "g1.r5": "One step from an odd number is always an even one, and back again.",
+  "g1.r6": "2 is prime and not odd. 9 is odd and not prime.",
+  "g1.r7": "6 is even and not divisible by 4.",
+  "g1.r8": "15 is larger than 10 and not larger than 20.",
+  "g1.r9": "9 is too short and 100 too long. All numbers in between have two digits.",
+  "g1.r10": "11 ends in 1 and is no square.",
+  "g1.r11": "Even times even is even, and odd times odd is odd.",
+  "g1.r12": "That is just what the word prime means. 1 has only one divisor.",
+  "g1.r13": "4 is divisible by 2 and not by 6.",
+  "g1.r14": "2 and 3 share no factor, so together they give 6 = 2 × 3.",
+  "g1.r15": "12 is divisible by 4 and by 6 and not by 24.",
+  "g1.r16": "Doubling keeps the order, and so does halving.",
+  "g1.r17": "Every triangle is like that, and every such figure is a triangle.",
+  "g1.r18": "A long rectangle has the second and not the first.",
+  "g1.r19": "A leaning rhombus has four equal sides and is no square.",
+  "g1.r20": "A long rectangle has only the first, a leaning rhombus only the second.",
+  "g1.r21": "The one never comes without the other. In other figures that is different.",
+  "g1.r22": "The days always come in the same order.",
+  "g1.r23": "A day in January is winter there too.",
+  "g1.r24": "A bee has wings and is no swan.",
+  "g1.r25": "A bat flies and is no bird. A penguin is a bird and cannot fly.",
+  "g1.r26": "Chile is in South America, and its capital is Santiago.",
+  "g1.r27": "June has 30 days and is not May.",
+  "g1.r28": "Both sentences compare the same two heights.",
+  "g1.r29": "“Bread” has five letters and not seven.",
+  "g1.r30": "“Apple” is only the first, “bread” neither, “bear” only the second.",
+  "g1.r31": "With two positions, not down means up.",
+  "g1.r32": "A box with one red ball fits only the second.",
+  "g1.r33": "A small bag of stones and a large bag of feathers break the two directions.",
+  "g1.r34": "3 + 5 = 8, and both are odd.",
+  "g1.r35": "Even plus even and odd plus odd are even.",
+  "g1.r36": "With two numbers other than 0 the product is never 0, and one 0 is enough.",
+  "g1.r37": "0 × 5 = 0, and 5 is not 0.",
+  "g1.r38": "5 and 5 have only the sum, 3 and 8 only the product.",
+  "g1.r39": "In a leap year people are born in July too.",
+  "g1.r40": "Many live in Ghana or in Egypt.",
+  "g1": "Which of the two directions always hold? Tap one. Then tap the check mark.",
+  "g1.b": "P if and only if Q: both directions hold",
+  "g1.r": "only “if P, then Q” holds",
+  "g1.l": "only “if Q, then P” holds",
+  "g1.n": "neither direction holds",
+  "g2.r1": "Both parts are true, so the two go together.",
+  "g2.r2": "No flag and no swimming: both parts are false, and the two still go together.",
+  "g2.r3": "Swimming is allowed without the flag.",
+  "g2.r4": "Omar is there and Lea is not.",
+  "g2.r5": "Neither has come. So they went together here too.",
+  "g2.r6": "Both have come.",
+  "g2.r7": "9 is not prime, and it has three divisors: 1, 3 and 9.",
+  "g2.r8": "7 is prime, and its divisors are 1 and 7.",
+  "g2.r9": "1 is not prime, and it has one divisor only.",
+  "g2.r10": "2 is prime and not odd.",
+  "g2.r11": "15 is odd and not prime.",
+  "g2.r12": "8 is not prime and not odd. This case breaks nothing; others do.",
+  "g2.r13": "11 is prime and odd. One such case does not yet make the sentence true for all.",
+  "g2.r14": "She can do it and has no badge: one half of the promise was not kept.",
+  "g2.r15": "He has the badge and cannot do all six.",
+  "g2.r16": "Not all six, and no badge. That is what was agreed.",
+  "g2.r17": "All six, and the badge.",
+  "g2.r18": "No light, no heat.",
+  "g2.r19": "Only one part is true. Perhaps something is out of order.",
+  "g2.r20": "The oven is heating without the light.",
+  "g2.r21": "It is a square, and it has both features.",
+  "g2.r22": "It is no square, and its sides are not all equal.",
+  "g2.r23": "It has four right angles and is no square.",
+  "g2.r24": "Calm lake, and we take the boat.",
+  "g2.r25": "The lake is calm, and the boat stays on land.",
+  "g2.r26": "Not calm, and no boat.",
+  "g2.r27": "Sunday the 3rd is the first Sunday, and the entry is free.",
+  "g2.r28": "It is free, though this is the second Sunday.",
+  "g2.r29": "Not the first Sunday, and not free.",
+  "g2.r30": "The 7th can only be the first Sunday, and yet people pay.",
+  "g2.r31": "A stranger, and barking.",
+  "g2.r32": "Barking without a stranger.",
+  "g2.r33": "No stranger and no barking.",
+  "g2.r34": "6 is even, and so is 36.",
+  "g2.r35": "5 is odd, and so is 25.",
+  "g2.r36": "She loses, and she pays.",
+  "g2": "The sentence says “if and only if.” What about it in this case? Tap one. Then tap the check mark.",
+  "g2.t": "it holds: both parts are true",
+  "g2.f": "it holds: both parts are false",
+  "g2.x": "it is broken: only one part is true"
+ }
+}

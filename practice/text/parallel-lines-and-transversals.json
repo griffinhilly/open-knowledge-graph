@@ -1,0 +1,180 @@
+{
+ "title": "Parallel lines and transversals",
+ "intro": "You are learning the eight angles that one line makes when it crosses two others.",
+ "errors": {
+  "mixes-up-the-pairs": {
+   "means": "You took the name of another angle pair.",
+   "next": "Put a finger on each angle. Ask: between the lines or outside, same side or opposite sides?"
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "mixes-up-90-and-180": {
+   "means": "You swapped a right angle, 90°, and a straight line, 180°.",
+   "next": "Ask whether the two angles fill a square corner or a straight line."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "forgets-that-the-lines-must-be-parallel": {
+   "means": "You used a rule for parallel lines on lines not known to be parallel.",
+   "next": "Find the words that say the lines are parallel."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "mixes-up-converse-and-inverse": {
+   "means": "You said “not” to both parts. The converse only lets the two parts change places.",
+   "next": "Say which part now stands after “if”."
+  },
+  "takes-any-equal-angles": {
+   "means": "Two equal angles count only if their places match in the right way.",
+   "next": "Say at which crossing each angle is, and where."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "takes-close-for-equal": {
+   "means": "The two angles are close, but they are not equal.",
+   "next": "Lines are parallel only if the angles are exactly equal."
+  }
+ },
+ "tasks": {
+  "the-same-or-the-rest": {
+   "title": "The same or the rest",
+   "about": "This checks whether an angle carries over or completes 180°."
+  },
+  "name-the-pair": {
+   "title": "Name the pair",
+   "about": "This checks that you know the four kinds of angle pairs."
+  },
+  "one-gives-all": {
+   "title": "One angle gives all",
+   "about": "This checks that you can use the rules, their converse and their limits."
+  },
+  "eight-from-one": {
+   "title": "Eight from one",
+   "materials": "two sheets of paper, a ruler, a protractor, a pencil",
+   "setup": "Draw along both long edges of the ruler without moving it: two parallel lines. Draw a line across that makes {a} with the upper one.",
+   "say": "1. Number the angles 1 to 8.\n2. Measure one. Write the other seven, each with a reason.\n3. Now measure them. Which were right?\n4. How many have {a}, how many {b}?\n5. On sheet two, draw a line across. Draw one line at {a} to it and, lower down, one at {c} in the same place.\n6. Which sizes are at the lower crossing? Check: {c} and {d}.\n7. Which rules hold at one crossing, and which fail between the two?",
+   "watch": [
+    {
+     "see": "If your measurements differ by 1° or 2°:",
+     "means": "A protractor shows whole degrees, and a pencil line has a width.",
+     "next": "Hold the center of the protractor exactly on the crossing."
+    },
+    {
+     "see": "If you took same-side interior angles as equal:",
+     "means": "They lie in a letter C and make 180°.",
+     "next": "Mark the two angles in one color."
+    },
+    {
+     "see": "If you filled in all eight from one on sheet two:",
+     "means": "Vertical angles and neighbors still fit, but nothing carries over.",
+     "next": "Measure one angle at each crossing."
+    },
+    {
+     "see": "If you give a reason for all seven:",
+     "means": "You used corresponding angles, vertical angles and neighbors.",
+     "next": "Try it again with only these three."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "nam": "A line crosses two other lines that run from left to right. At the upper crossing the angles are 1 (above left), 2 (above right), 3 (below left), 4 (below right). At the lower crossing they are 5 (above left), 6 (above right), 7 (below left), 8 (below right). What is this pair called? Tap one. Then tap the check mark.",
+  "nam.cor": "Both have the same place at their own crossing.",
+  "nam.alt": "Both lie between the two lines, on opposite sides of the crossing line.",
+  "nam.same": "Both lie between the two lines, on the same side of the crossing line.",
+  "nam.ext": "Both lie outside the two lines, on opposite sides of the crossing line.",
+  "nam.w14": "The partner of 2 is 3, the partner of 7 is 6.",
+  "nam.w22": "Two sides are the lines, the side between the corners crosses them.",
+  "nam.w24": "The partner of 2 is 3, the partner of 8 is 5.",
+  "nam.w28": "The partner of 3 is 2, the partner of 6 is 7.",
+  "nam.w30": "The partner of 4 is 1, the partner of 5 is 8.",
+  "plt.i1": "Which sizes do the other seven have? Tap one. Then tap the check mark.",
+  "plt.i1.why": "At each crossing two angles have 65° and two have 180 − 65.",
+  "plt.i2": "What about the others? Tap one. Then tap the check mark.",
+  "plt.i2.why": "180 − 90 = 90, and the second crossing is a copy.",
+  "plt.i3": "What is x? Tap one. Then tap the check mark.",
+  "plt.i3.why": "The angles are equal, so 2x = 70.",
+  "plt.i4": "What is x? Tap one. Then tap the check mark.",
+  "plt.i4.why": "Together they make 180°, so 5x = 140.",
+  "plt.i5": "How large are they? Tap one. Then tap the check mark.",
+  "plt.i5.why": "Together they make 180°, so x = 28. Then 3 × 28 = 84 and 2 × 28 + 40 = 96.",
+  "plt.i6": "How large is each of them? Tap one. Then tap the check mark.",
+  "plt.i6.why": "The angles are equal, so 3x = 60 and 4 × 20 = 80.",
+  "plt.i7": "What do you know for sure? Tap one. Then tap the check mark.",
+  "plt.i7.why": "At one crossing: 70°, 110°, 70°, 110°. The other crossing is open.",
+  "plt.i8": "Are the two lines parallel? Tap one. Then tap the check mark.",
+  "plt.i8.why": "Parallel lines need 180° here.",
+  "plt.i9": "Are the two lines parallel? Tap one. Then tap the check mark.",
+  "plt.i9.why": "This is the converse: from the angles to the lines.",
+  "plt.i10": "What follows? Tap one. Then tap the check mark.",
+  "plt.i10.why": "This is the converse. On lines that meet, they are never equal.",
+  "plt.i11": "What follows for these two? Tap one. Then tap the check mark.",
+  "plt.i11.why": "Corresponding angles are equal, both 90°.",
+  "plt.i12": "What about a and c? Tap one. Then tap the check mark.",
+  "plt.i12.why": "One line across all three makes equal corresponding angles.",
+  "plt.i13": "What about a and b? Tap one. Then tap the check mark.",
+  "plt.i13.why": "The line c crosses both at 90°, so corresponding angles are equal.",
+  "plt.i14": "How large is the angle next to it? Tap one. Then tap the check mark.",
+  "plt.i14.why": "Same-side interior angles between two parallel sides.",
+  "plt.i15": "How large is the upper left angle? Tap one. Then tap the check mark.",
+  "plt.i15.why": "The left side crosses the two parallel ones.",
+  "plt.i16": "At which angles can a car turn from one into the other? Tap one. Then tap the check mark.",
+  "plt.i16.why": "The two neighbors at a crossing make 180°.",
+  "plt.i17": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "plt.i17.why": "The letter Z shows alternate interior angles.",
+  "plt.i18": "How large is the angle at P between the two ways? Tap one. Then tap the check mark.",
+  "plt.i18.why": "A third parallel line through P cuts the angle into 30° and 50°.",
+  "plt.i19": "What are the three angles at the top corner? Tap one. Then tap the check mark.",
+  "plt.i19.why": "The outer two are alternate interior angles of the base angles. Together the three fill a line, 180°.",
+  "plt.i20": "What happens if you draw the lines long enough? Tap one. Then tap the check mark.",
+  "plt.i20.why": "70° is not 74°. Straight lines that are not parallel meet once.",
+  "plt.i21": "Which sentence is its converse? Tap one. Then tap the check mark.",
+  "plt.i21.why": "The two parts change places. Both sentences are true here.",
+  "plt.i22": "Which pair of equal angles helps? Tap one. Then tap the check mark.",
+  "plt.i22.why": "Vertical angles are equal at every crossing, whatever the other line does.",
+  "plt.i23": "How large are the obtuse angles? Tap one. Then tap the check mark.",
+  "plt.i23.why": "The obtuse angle completes the line: 180 − 1 = 179.",
+  "plt.i24": "How many angles have 48°? Tap one. Then tap the check mark.",
+  "plt.i24.why": "Two at each of the three crossings.",
+  "plt.i25": "Which shape lies in the middle? Tap one. Then tap the check mark.",
+  "plt.i25.why": "Both pairs of opposite sides are parallel.",
+  "plt.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i26.why": "Together they make 180°: x = 70°. Line 3 is true.",
+  "plt.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i27.why": "A look is no reason. It must be given or shown.",
+  "plt.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "plt.i28.why": "They are equal: 5x = 100, x = 20.",
+  "plt.i29": "What is true? Tap one. Then tap the check mark.",
+  "plt.i29.why": "180 − 55 = 125.",
+  "plt.i30": "What is that worth? Tap one. Then tap the check mark.",
+  "plt.i30.why": "One drawing is one example. The proof goes from corresponding angles to the others."
+ }
+}

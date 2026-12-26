@@ -1,0 +1,198 @@
+{
+ "title": "What is a polynomial?",
+ "intro": "You are learning to spot polynomials, read their degree and put their terms in order.",
+ "errors": {
+  "counts-terms-for-the-degree": {
+   "means": "You counted terms, but the degree is the largest exponent.",
+   "next": "Circle the exponents."
+  },
+  "takes-the-first-term": {
+   "means": "You read the first term, but terms may stand in any order.",
+   "next": "Put them in order first."
+  },
+  "shuts-out-odd-numbers": {
+   "means": "Fractions, roots and negative numbers may stand in front of x.",
+   "next": "Look at x and its exponent, not at the numbers."
+  },
+  "reads-before-combining": {
+   "means": "You read the degree before joining like terms.",
+   "next": "Combine first, since large terms may cancel."
+  },
+  "misses-a-hidden-exponent": {
+   "means": "x below the line or under a root is not allowed.",
+   "next": "Write it as a power of x."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "thinks-all-powers-are-needed": {
+   "means": "A power may be missing, with 0 in front of it.",
+   "next": "Write 0x² in the gap."
+  },
+  "mixes-up-base-and-exponent": {
+   "means": "x in the exponent is not like x in the base.",
+   "next": "Work out 2ˣ and x² for x = 3."
+  },
+  "thinks-x-must-appear": {
+   "means": "A plain number counts too, as that number times x⁰.",
+   "next": "Write 8 as 8 · x⁰."
+  },
+  "takes-the-number-for-the-degree": {
+   "means": "You took a number in front for the degree, which is an exponent.",
+   "next": "Circle the exponents."
+  },
+  "takes-the-exponent-for-the-count": {
+   "means": "You took the degree for the number of terms.",
+   "next": "Count the parts between plus and minus signs."
+  },
+  "keeps-the-numbers-in-place": {
+   "means": "You moved the powers but not their numbers.",
+   "next": "Draw a ring around each whole term, then move it."
+  },
+  "forgets-that-terms-can-cancel": {
+   "means": "The x³ terms can add up to 0.",
+   "next": "Add x³ + x and −x³."
+  },
+  "takes-the-letter-away": {
+   "means": "Like terms keep their letters.",
+   "next": "Write each term with its letter."
+  },
+  "loses-a-sign": {
+   "means": "One of two minus signs got lost.",
+   "next": "Put parentheses around −1."
+  },
+  "multiplies-before-the-power": {
+   "means": "The power belongs to x only and comes first.",
+   "next": "Work out 2³ first."
+  },
+  "claims-too-much": {
+   "means": "You said always or never where it is only sometimes so.",
+   "next": "Look for one case that breaks it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "multiplies-instead": {
+   "means": "You multiplied where something is added.",
+   "next": "Say in words what is done with the numbers, then do just that."
+  }
+ },
+ "tasks": {
+  "degree-and-leading-number": {
+   "title": "Degree and leading number",
+   "about": "This checks that you can read the degree and the leading coefficient."
+  },
+  "combine-and-order": {
+   "title": "Combine and put in order",
+   "about": "This checks that you can join like terms and order them."
+  },
+  "is-it-a-polynomial": {
+   "title": "Is it a polynomial?",
+   "about": "This checks that you know what a polynomial may hold."
+  },
+  "area-pieces": {
+   "title": "Area pieces",
+   "materials": "paper, a ruler and scissors, or fold and tear instead. Make 6 large squares with side x. Make 10 strips x long and 1 cm wide. Make 10 squares 1 cm by 1 cm. Choose an x that is not a whole number of cm",
+   "setup": "Your polynomials are {p} and {q}.",
+   "say": "1. Name the pieces by their area: x², x and 1.\n2. Lay {p}, then {q} beside it.\n3. Push them together and sort.\nCheck: the sum is {s}.\n4. Why can you not trade a strip for a large square, or for small squares?\n5. Name the degree and the number of terms.\nCheck: {d}.\n6. Take {p} away from the sum again. What is left?\n7. Write one sentence: what do like terms look like in paper?",
+   "watch": [
+    {
+     "see": "If you traded strips for small squares:",
+     "means": "Your side x happened to fit whole centimeters.",
+     "next": "Keep the pieces apart, since x stands for any length."
+    },
+    {
+     "see": "If your sum has x⁴ in it:",
+     "means": "You added the exponents.",
+     "next": "Remember that two large squares are still two large squares."
+    },
+    {
+     "see": "If you gave the number of pieces as the degree:",
+     "means": "You counted pieces.",
+     "next": "Ask which kind of piece has the largest exponent."
+    },
+    {
+     "see": "If all fits:",
+     "means": "Like terms are pieces of one shape.",
+     "next": "Lay a rectangle from one large square, 3 strips and 2 small squares."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "poly.i1": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i1.why": "Whole exponents 3, 1 and 0. A power may be missing.",
+  "poly.i2": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i2.why": "5/x is 5x⁻¹.",
+  "poly.i3": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i3.why": "x/5 is (1/5) · x. Only a letter below is not allowed.",
+  "poly.i4": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "poly.i4.why": "The root is only over the 3, which is a number.",
+  "poly.i5": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i5.why": "The root of x is not a whole power of x.",
+  "poly.i6": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i6.why": "In a polynomial x is the base.",
+  "poly.i7": "Does it belong to the polynomials? Tap one. Then tap the check mark.",
+  "poly.i7.why": "8 = 8x⁰.",
+  "poly.i8": "What is the degree? Tap one. Then tap the check mark.",
+  "poly.i8.why": "The largest exponent counts, wherever it stands.",
+  "poly.i9": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "poly.i9.why": "It belongs to −x⁴, which is −1 · x⁴.",
+  "poly.i10": "Which one is in standard form? Tap one. Then tap the check mark.",
+  "poly.i10.why": "From the largest exponent down. Each term keeps its sign.",
+  "poly.i11": "What is the degree? Tap one. Then tap the check mark.",
+  "poly.i11.why": "The terms with x² cancel: 3x + 1.",
+  "poly.i12": "How many terms has it, simplified? Tap one. Then tap the check mark.",
+  "poly.i12.why": "x² + 10x + 2.",
+  "poly.i13": "What is it called? Tap one. Then tap the check mark.",
+  "poly.i13.why": "Two terms, largest exponent 5.",
+  "poly.i14": "What is it called? Tap one. Then tap the check mark.",
+  "poly.i14.why": "It is one term, and its exponent is 7. The −2 is the coefficient.",
+  "poly.i15": "What breaks this? Tap one. Then tap the check mark.",
+  "poly.i15.why": "Three terms, but degree 2. The last one has only two terms.",
+  "poly.i16": "What breaks this? Tap one. Then tap the check mark.",
+  "poly.i16.why": "The leading coefficient is 2, at x³.",
+  "poly.i17": "What is the sum? Tap one. Then tap the check mark.",
+  "poly.i17.why": "Like terms are counted. The exponents stay.",
+  "poly.i18": "What is the difference? Tap one. Then tap the check mark.",
+  "poly.i18.why": "Every sign in the second parentheses changes: + 4x.",
+  "poly.i19": "Which degree can the sum not have? Tap one. Then tap the check mark.",
+  "poly.i19.why": "The terms with x³ may cancel, but no larger power can appear.",
+  "poly.i20": "Which degree has the product? Tap one. Then tap the check mark.",
+  "poly.i20.why": "The leading terms give x³ · x³ = x⁶, and nothing cancels it.",
+  "poly.i21": "What comes out? Tap one. Then tap the check mark.",
+  "poly.i21.why": "x² / x = x (for x not 0), but 1 / x is not one.",
+  "poly.i22": "What is p(−1)? Tap one. Then tap the check mark.",
+  "poly.i22.why": "1 + 3 + 2.",
+  "poly.i23": "What is p(2)? Tap one. Then tap the check mark.",
+  "poly.i23.why": "2 · 8 − 2.",
+  "poly.i24": "What is its value? Tap one. Then tap the check mark.",
+  "poly.i24.why": "300 + 20 + 5. A number like 325 is built the same way.",
+  "poly.i25": "Which polynomial is the whole area? Tap one. Then tap the check mark.",
+  "poly.i25.why": "x · x for the square and 4 · x for the strip.",
+  "poly.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i26.why": "The term is −x: 2x² − x + 7.",
+  "poly.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i27.why": "x² and x are not like terms. Stop at line 2.",
+  "poly.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i28.why": "x³ + x³ is 2x³.",
+  "poly.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i29.why": "−(−x) = +x, so it is −x² + 2x + 2.",
+  "poly.i30": "What is k? Tap one. Then tap the check mark.",
+  "poly.i30.why": "The terms with x² must cancel."
+ }
+}

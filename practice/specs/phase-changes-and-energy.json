@@ -1,0 +1,956 @@
+{
+ "topic": "phase-changes-and-energy",
+ "learner": "self",
+ "understand": {
+  "flat": "while a pure material melts or boils, energy goes in and the temperature stays",
+  "where": "this energy loosens the hold of the particles on each other; it does not make them faster",
+  "back": "freezing and condensing give the same energy off again",
+  "size": "water at normal air pressure: melting takes 334 kJ for each kilogram, boiling away about 2,260, nearly seven times as much",
+  "sum": "energy = mass × latent heat for a change of state; mass × specific heat × degrees between the changes"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses that twice the mass takes twice the energy"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out the energy of a change of state"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells where the energy goes"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "finds the flat stretch with melting ice"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about heat and changes of state"
+  }
+ },
+ "errors": {
+  "thinks-mass-does-not-count": {
+   "looks": "leaves out the mass",
+   "suggests": "the number holds for one kilogram",
+   "next": "multiply by the kilograms"
+  },
+  "takes-the-number-for-boiling": {
+   "looks": "uses the number for boiling",
+   "suggests": "the ice melts",
+   "next": "334 for melting, 2,260 for boiling away"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "takes-the-number-for-melting": {
+   "looks": "uses the number for melting",
+   "suggests": "the water turns to steam",
+   "next": "334 for melting, 2,260 for boiling away"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "thinks-less-comes-back": {
+   "looks": "lets part of the energy vanish",
+   "suggests": "as much comes out as went in",
+   "next": "the same degrees, the same energy"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "lets-it-warm-while-melting": {
+   "looks": "lets the temperature rise during the change",
+   "suggests": "the energy goes into melting or boiling",
+   "next": "are two states there at once? then it stays"
+  },
+  "lets-it-get-colder": {
+   "looks": "lets it get colder",
+   "suggests": "energy comes in, it does not go out",
+   "next": "are two states there at once? then it stays"
+  },
+  "leaves-out-the-melting": {
+   "looks": "counts the warming only",
+   "suggests": "the ice has to melt first",
+   "next": "two steps: melt, then warm"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "ph-as-w": {
+   "looks": "puts it under “it goes in, and the temperature rises”",
+   "suggests": "warmth comes in, so it should get warmer",
+   "next": "does it melt, boil or dry up at that moment?"
+  },
+  "ph-as-c": {
+   "looks": "puts it under “it goes in and changes the state”",
+   "suggests": "heating is mentioned",
+   "next": "is there a change from solid to liquid or liquid to gas?"
+  },
+  "ph-as-o": {
+   "looks": "puts it under “it goes out”",
+   "suggests": "the thing changes its state",
+   "next": "is it freezing, condensing or cooling?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "kilograms-and-kilojoules",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "melt-boil-freeze",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "668 kJ",
+      "no": {
+       "334 kJ": "thinks-mass-does-not-count",
+       "4,520 kJ": "takes-the-number-for-boiling"
+      },
+      "show": "2 kg of ice at 0 °C melts (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i2",
+      "a": "167 kJ",
+      "no": {
+       "668 kJ": "divides-instead",
+       "1,130 kJ": "takes-the-number-for-boiling"
+      },
+      "show": "0.5 kg of ice at 0 °C melts (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i3",
+      "a": "3,340 kJ",
+      "no": {
+       "22,600 kJ": "takes-the-number-for-boiling",
+       "33.4 kJ": "divides-instead"
+      },
+      "show": "10 kg of ice at 0 °C melts (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i4",
+      "a": "1,002 kJ",
+      "no": {
+       "6,780 kJ": "takes-the-number-for-boiling",
+       "111.33 kJ": "divides-instead"
+      },
+      "show": "3 kg of ice at 0 °C melts (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i5",
+      "a": "4,520 kJ",
+      "no": {
+       "668 kJ": "takes-the-number-for-melting",
+       "1,130 kJ": "divides-instead"
+      },
+      "show": "2 kg of water at 100 °C boils away (2,260 kJ for each kilogram)."
+     },
+     {
+      "id": "i6",
+      "a": "226 kJ",
+      "no": {
+       "2,260 kJ": "thinks-mass-does-not-count",
+       "22,600 kJ": "divides-instead"
+      },
+      "show": "0.1 kg of water at 100 °C boils away (2,260 kJ for each kilogram)."
+     },
+     {
+      "id": "i7",
+      "a": "1,130 kJ",
+      "no": {
+       "4,520 kJ": "divides-instead",
+       "2,260 kJ": "thinks-mass-does-not-count"
+      },
+      "show": "0.5 kg of water at 100 °C boils away (2,260 kJ for each kilogram)."
+     },
+     {
+      "id": "i8",
+      "a": "6,780 kJ",
+      "no": {
+       "13,560 kJ": "doubles-it",
+       "1,002 kJ": "takes-the-number-for-melting"
+      },
+      "show": "3 kg of water at 100 °C boils away (2,260 kJ for each kilogram)."
+     },
+     {
+      "id": "i9",
+      "a": "6,680 J given off",
+      "no": {
+       "3,340 J given off": "thinks-less-comes-back",
+       "668 J given off": "slips-a-place"
+      },
+      "show": "20 g of water at 0 °C freezes in the ice tray. Melting takes 334 J for each gram."
+     },
+     {
+      "id": "i10",
+      "a": "33,400 J given off",
+      "no": {
+       "16,700 J given off": "thinks-less-comes-back",
+       "334 J given off": "thinks-mass-does-not-count"
+      },
+      "show": "100 g of water at 0 °C freezes in the ice tray. Melting takes 334 J for each gram."
+     },
+     {
+      "id": "i11",
+      "a": "1,670 J given off",
+      "no": {
+       "835 J given off": "thinks-less-comes-back",
+       "334 J given off": "thinks-mass-does-not-count"
+      },
+      "show": "5 g of water at 0 °C freezes in the ice tray. Melting takes 334 J for each gram."
+     },
+     {
+      "id": "i12",
+      "a": "16,700 J given off",
+      "no": {
+       "1,670 J given off": "slips-a-place",
+       "33,400 J given off": "doubles-it"
+      },
+      "show": "50 g of water at 0 °C freezes in the ice tray. Melting takes 334 J for each gram."
+     },
+     {
+      "id": "i13",
+      "a": "2 kg",
+      "no": {
+       "0.2 kg": "slips-a-place",
+       "223.11 kg": "multiplies-instead"
+      },
+      "show": "Ice at 0 °C takes in 668 kJ. Each kilogram needs 334 kJ to melt."
+     },
+     {
+      "id": "i14",
+      "a": "0.1 kg",
+      "no": {
+       "300.6 kg": "subtracts-instead",
+       "11.16 kg": "multiplies-instead"
+      },
+      "show": "Ice at 0 °C takes in 33.4 kJ. Each kilogram needs 334 kJ to melt."
+     },
+     {
+      "id": "i15",
+      "a": "0.5 kg",
+      "no": {
+       "55.78 kg": "multiplies-instead",
+       "0.05 kg": "slips-a-place"
+      },
+      "show": "Ice at 0 °C takes in 167 kJ. Each kilogram needs 334 kJ to melt."
+     },
+     {
+      "id": "i16",
+      "a": "3 kg",
+      "no": {
+       "668 kg": "subtracts-instead",
+       "0.3 kg": "slips-a-place"
+      },
+      "show": "Ice at 0 °C takes in 1,002 kJ. Each kilogram needs 334 kJ to melt."
+     },
+     {
+      "id": "i17",
+      "a": "0 °C",
+      "no": {
+       "10 °C": "lets-it-warm-while-melting",
+       "5 °C": "lets-it-warm-while-melting"
+      },
+      "show": "A glass holds water and ice, well stirred, at 0 °C. After 10 minutes there is still ice in it."
+     },
+     {
+      "id": "i18",
+      "a": "0 °C",
+      "no": {
+       "4 °C": "lets-it-warm-while-melting",
+       "2 °C": "lets-it-warm-while-melting"
+      },
+      "show": "A glass holds water and ice, well stirred, at 0 °C. After 4 minutes there is still ice in it."
+     },
+     {
+      "id": "i19",
+      "a": "100 °C",
+      "no": {
+       "105 °C": "lets-it-warm-while-melting",
+       "110 °C": "lets-it-warm-while-melting"
+      },
+      "show": "A pot of water boils at 100 °C. The cook turns the flame up; 5 minutes later it still boils."
+     },
+     {
+      "id": "i20",
+      "a": "100 °C",
+      "no": {
+       "124 °C": "lets-it-warm-while-melting",
+       "88 °C": "lets-it-get-colder"
+      },
+      "show": "A pot of water boils at 100 °C. The cook turns the flame up; 12 minutes later it still boils."
+     },
+     {
+      "id": "i21",
+      "a": "376 kJ",
+      "no": {
+       "42 kJ": "leaves-out-the-melting",
+       "292 kJ": "subtracts-instead"
+      },
+      "show": "1 kg of ice at 0 °C is to become water at 10 °C (334 kJ for each kilogram; then 4.2 kJ for each kilogram and degree)."
+     },
+     {
+      "id": "i22",
+      "a": "836 kJ",
+      "no": {
+       "168 kJ": "leaves-out-the-melting",
+       "500 kJ": "subtracts-instead"
+      },
+      "show": "2 kg of ice at 0 °C is to become water at 20 °C (334 kJ for each kilogram; then 4.2 kJ for each kilogram and degree)."
+     },
+     {
+      "id": "i23",
+      "a": "460 kJ",
+      "no": {
+       "126 kJ": "leaves-out-the-melting",
+       "208 kJ": "subtracts-instead"
+      },
+      "show": "1 kg of ice at 0 °C is to become water at 30 °C (334 kJ for each kilogram; then 4.2 kJ for each kilogram and degree)."
+     },
+     {
+      "id": "i24",
+      "a": "1,128 kJ",
+      "no": {
+       "2,256 kJ": "doubles-it",
+       "876 kJ": "subtracts-instead"
+      },
+      "show": "3 kg of ice at 0 °C is to become water at 10 °C (334 kJ for each kilogram; then 4.2 kJ for each kilogram and degree)."
+     },
+     {
+      "id": "i25",
+      "a": "167 s",
+      "no": {
+       "668 s": "multiplies-instead",
+       "334 s": "stops-one-step-early"
+      },
+      "show": "A heater gives 2 kJ each second to 1 kg of ice at 0 °C (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i26",
+      "a": "167 s",
+      "no": {
+       "668 s": "stops-one-step-early",
+       "2,672 s": "multiplies-instead"
+      },
+      "show": "A heater gives 4 kJ each second to 2 kg of ice at 0 °C (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i27",
+      "a": "83.5 s",
+      "no": {
+       "334 s": "multiplies-instead",
+       "167 s": "stops-one-step-early"
+      },
+      "show": "A heater gives 2 kJ each second to 0.5 kg of ice at 0 °C (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i28",
+      "a": "668 s",
+      "no": {
+       "6,012 s": "multiplies-instead",
+       "2,004 s": "stops-one-step-early"
+      },
+      "show": "A heater gives 3 kJ each second to 6 kg of ice at 0 °C (334 kJ for each kilogram)."
+     },
+     {
+      "id": "i29",
+      "a": "240 kJ given off",
+      "no": {
+       "15 kJ given off": "divides-instead",
+       "64 kJ given off": "adds-instead"
+      },
+      "show": "4 kg of melted wax turns solid at its melting point (60 kJ for each kilogram, made-up number)."
+     },
+     {
+      "id": "i30",
+      "a": "75 kJ given off",
+      "no": {
+       "25 kJ given off": "thinks-mass-does-not-count",
+       "8.33 kJ given off": "divides-instead"
+      },
+      "show": "3 kg of melted metal turns solid at its melting point (25 kJ for each kilogram, made-up number)."
+     },
+     {
+      "id": "i31",
+      "a": "220 kJ given off",
+      "no": {
+       "110 kJ given off": "thinks-mass-does-not-count",
+       "112 kJ given off": "adds-instead"
+      },
+      "show": "2 kg of melted salt turns solid at its melting point (110 kJ for each kilogram, made-up number)."
+     },
+     {
+      "id": "i32",
+      "a": "400 kJ given off",
+      "no": {
+       "16 kJ given off": "divides-instead",
+       "80 kJ given off": "thinks-mass-does-not-count"
+      },
+      "show": "5 kg of melted candle fat turns solid at its melting point (80 kJ for each kilogram, made-up number)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "warms-changes-or-gives-off",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ph",
+    "groups": {
+     "w": "it goes in, and the temperature rises",
+     "c": "it goes in and changes the state",
+     "o": "it goes out"
+    },
+    "items": [
+     {
+      "t": "An ice cube at −15 °C, just put into a cold drink",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Water at 40 °C on the stove of the cook",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Steam in a closed pipe, heated from 110 to 150 °C",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A bar of chocolate from the refrigerator, now at 15 °C and firm",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The melt of a snowman, at 2 °C in the sun, all liquid",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "An iron rod in the smith’s fire, red but firm",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Frozen soil at −6 °C on the first mild day, still hard",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Candle wax at 30 °C near a lamp, still hard",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Tap water at 12 °C stands in a room at 22 °C.",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Frozen peas on their way from −18 to −5 °C",
+      "g": "w",
+      "e": {
+       "c": "ph-as-c",
+       "o": "ph-as-o"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Ice at 0 °C in a glass of lemonade",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Water in full boil at 100 °C",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Wax round the flame, just turning to liquid",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Snow on a roof at 0 °C in the sun",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Sweat on the skin",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Dry ice that smokes away on a stage",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Wet laundry on a windy line",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Butter that is getting liquid in a warm kitchen",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Iron in a furnace at 1,538 °C, half solid, half liquid",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Rubbing alcohol that vanishes from a nurse’s swab",
+      "g": "c",
+      "e": {
+       "w": "ph-as-w",
+       "o": "ph-as-o"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Water in the ice tray at 0 °C, half frozen",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Vapor that turns to drops on a cold window",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Steam that hits the lid of the cook’s pot and runs back",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Lava that turns to rock",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Dew that forms on grass before dawn",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Fruit sprayed with water by a farmer in a frosty night; look at the water",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Melted chocolate that sets in a mold",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A lake that gets its first ice",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Frost that grows on a car",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Soup at 70 °C that stands in its bowl",
+      "g": "o",
+      "e": {
+       "w": "ph-as-w",
+       "c": "ph-as-c"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ice-that-stays-at-zero",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "cup half full of ice, water poured over it",
+      "q": "how long does it stay near 0 °C?"
+     },
+     {
+      "s": "cup half full of small ice cubes, water poured over them",
+      "q": "would large cubes reach 0 °C as soon?"
+     },
+     {
+      "s": "a quarter cup of ice, with twice as much water",
+      "q": "when is the last ice gone?"
+     },
+     {
+      "s": "cup half full of ice, water poured over it, wrapped in a towel",
+      "q": "why does the towel make the ice last longer?"
+     },
+     {
+      "s": "cup half full of ice, water poured over it, set in a bowl of cool tap water",
+      "q": "why does the ice go faster than in air?"
+     }
+    ]
+   },
+   "materials": "a clear plastic cup; ice cubes; cool water; a thermometer without mercury; a spoon; paper; a towel under the cup",
+   "setup": "the cup: {s} | leave it on the table in the room",
+   "ask": "stir gently, read every 5 minutes, write down degrees and “ice” or “no ice” | go on for 15 minutes after the last ice has gone | draw the line | mark the flat stretch | the question: {q} | heat came in from the room all the time: where did it go in the flat stretch?",
+   "watch": [
+    {
+     "see": "it shows 2 or 3 degrees while there is ice",
+     "means": "the water was not stirred, or the thermometer is a little off",
+     "next": "stir, and hold the tip among the ice"
+    },
+    {
+     "see": "you say no heat came in",
+     "means": "the ice melted: something paid for that",
+     "next": "feel the cup: it takes warmth from your hand"
+    },
+    {
+     "see": "your line is flat, then rises",
+     "means": "that is the whole topic in one picture",
+     "next": "sketch how it would look for ice from −20 °C to steam"
+    }
+   ],
+   "safety": "take ice with a spoon, not with wet fingers: it can stick; ice cubes and thermometers away from small children: ice is a choking risk for a child under 3 or one who mouths things; not a mercury thermometer; wipe up drips; nothing is heated"
+  },
+  {
+   "id": "mend-the-melting-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "When you heat something, it always gets warmer.",
+      "e": "ice at 0 °C with 334 kJ for each kilogram: water, still at 0 °C"
+     },
+     {
+      "x": "Turn the stove up under boiling water, and the noodles cook hotter.",
+      "e": "it stays at about 100 °C and only boils away faster; a small flame saves energy"
+     },
+     {
+      "x": "Steam at 100 °C burns no worse than water at 100 °C.",
+      "e": "each gram of steam gives off about 2,260 J when it condenses, before it even begins to cool"
+     },
+     {
+      "x": "Freezing takes in cold.",
+      "e": "freezing gives off energy: 334 J for each gram; the freezer carries it away"
+     },
+     {
+      "x": "Melting and boiling away take about the same energy.",
+      "e": "334 against 2,260 kJ for each kilogram: 2,260 / 334 is nearly 7"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | draw a small graph: energy to the right, temperature up",
+   "watch": [
+    {
+     "see": "you say the heat disappears",
+     "means": "it is stored in the looser state of the particles",
+     "next": "where does it come out again? when it freezes"
+    },
+    {
+     "see": "your graph has flat stretches",
+     "means": "good",
+     "next": "which one is longer: melting or boiling?"
+    },
+    {
+     "see": "you explain the steam burn",
+     "means": "so keep hands and face out of steam",
+     "next": "and why does a steam pipe heat a room so well?"
+    }
+   ],
+   "safety": "on paper only: nobody tries anything with boiling water or steam"
+  }
+ ],
+ "jobs": {
+  "number": "melt-boil-freeze, kilograms-and-kilojoules",
+  "new place": "ice-that-stays-at-zero",
+  "find the error and counterexample": "mend-the-melting-claim"
+ },
+ "left_out": {
+  "the flat line of boiling water": "boiling-and-condensation",
+  "Q = m × c × ΔT": "heat-transfer-calculations",
+  "kilograms-and-kilojoules": "bare x and y with y always x times the same number; the about text says: x is the mass that melts in kilograms, y the energy in kilojoules, the fixed number is the latent heat of a made-up material; water has 334"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat"
+ ],
+ "lines": {
+  "num.i1": "how much energy does it take in?",
+  "num.i1.why": "2 × 334 = 668",
+  "num.i2": "how much energy does it take in?",
+  "num.i2.why": "0.5 × 334 = 167",
+  "num.i3": "how much energy does it take in?",
+  "num.i3.why": "10 × 334 = 3,340",
+  "num.i4": "how much energy does it take in?",
+  "num.i4.why": "3 × 334 = 1,002",
+  "num.i5": "how much energy does it take in?",
+  "num.i5.why": "2 × 2,260 = 4,520",
+  "num.i6": "how much energy does it take in?",
+  "num.i6.why": "0.1 × 2,260 = 226",
+  "num.i7": "how much energy does it take in?",
+  "num.i7.why": "0.5 × 2,260 = 1,130",
+  "num.i8": "how much energy does it take in?",
+  "num.i8.why": "3 × 2,260 = 6,780",
+  "num.i9": "how much energy is given off?",
+  "num.i9.why": "freezing gives off what melting takes: 20 × 334 = 6,680",
+  "num.i10": "how much energy is given off?",
+  "num.i10.why": "freezing gives off what melting takes: 100 × 334 = 33,400",
+  "num.i11": "how much energy is given off?",
+  "num.i11.why": "freezing gives off what melting takes: 5 × 334 = 1,670",
+  "num.i12": "how much energy is given off?",
+  "num.i12.why": "freezing gives off what melting takes: 50 × 334 = 16,700",
+  "num.i13": "how much of the ice melts?",
+  "num.i13.why": "668 / 334 = 2",
+  "num.i14": "how much of the ice melts?",
+  "num.i14.why": "33.4 / 334 = 0.1",
+  "num.i15": "how much of the ice melts?",
+  "num.i15.why": "167 / 334 = 0.5",
+  "num.i16": "how much of the ice melts?",
+  "num.i16.why": "1,002 / 334 = 3",
+  "num.i17": "how warm is it in there then?",
+  "num.i17.why": "the energy melts ice; as long as ice is left, it stays at 0 °C",
+  "num.i18": "how warm is it in there then?",
+  "num.i18.why": "the energy melts ice; as long as ice is left, it stays at 0 °C",
+  "num.i19": "how warm is it in there then?",
+  "num.i19.why": "the energy turns water to steam faster; the water stays at 100 °C",
+  "num.i20": "how warm is it in there then?",
+  "num.i20.why": "the energy turns water to steam faster; the water stays at 100 °C",
+  "num.i21": "how much energy is needed in all?",
+  "num.i21.why": "melting 1 × 334 = 334; warming 1 × 4.2 × 10 = 42; together 334 + 42 = 376",
+  "num.i22": "how much energy is needed in all?",
+  "num.i22.why": "melting 2 × 334 = 668; warming 2 × 4.2 × 20 = 168; together 668 + 168 = 836",
+  "num.i23": "how much energy is needed in all?",
+  "num.i23.why": "melting 1 × 334 = 334; warming 1 × 4.2 × 30 = 126; together 334 + 126 = 460",
+  "num.i24": "how much energy is needed in all?",
+  "num.i24.why": "melting 3 × 334 = 1,002; warming 3 × 4.2 × 10 = 126; together 1,002 + 126 = 1,128",
+  "num.i25": "how long does it take to melt?",
+  "num.i25.why": "1 × 334 = 334 kJ; 334 / 2 = 167",
+  "num.i26": "how long does it take to melt?",
+  "num.i26.why": "2 × 334 = 668 kJ; 668 / 4 = 167",
+  "num.i27": "how long does it take to melt?",
+  "num.i27.why": "0.5 × 334 = 167 kJ; 167 / 2 = 83.5",
+  "num.i28": "how long does it take to melt?",
+  "num.i28.why": "6 × 334 = 2,004 kJ; 2,004 / 3 = 668",
+  "num.i29": "how much energy is that?",
+  "num.i29.why": "4 × 60 = 240, while the temperature stays",
+  "num.i30": "how much energy is that?",
+  "num.i30.why": "3 × 25 = 75, while the temperature stays",
+  "num.i31": "how much energy is that?",
+  "num.i31.why": "2 × 110 = 220, while the temperature stays",
+  "num.i32": "how much energy is that?",
+  "num.i32.why": "5 × 80 = 400, while the temperature stays",
+  "ph.w": "every item has its own reason",
+  "ph.r1": "it first warms up to 0 °C",
+  "ph.r2": "far from boiling: it gets warmer",
+  "ph.r3": "already gas, it only gets hotter",
+  "ph.r4": "it warms, it does not melt yet",
+  "ph.r5": "the change is over",
+  "ph.r6": "it gets hotter",
+  "ph.r7": "it warms toward 0 °C first",
+  "ph.r8": "it warms up only",
+  "ph.r9": "it gets warmer",
+  "ph.r10": "still frozen, but less cold",
+  "ph.c": "every item has its own reason",
+  "ph.r11": "it melts, and the glass stays at 0 °C or so",
+  "ph.r12": "the bubbles take the energy",
+  "ph.r13": "solid becomes liquid",
+  "ph.r14": "it melts and does not get warmer",
+  "ph.r15": "it dries and takes energy from the body",
+  "ph.r16": "solid becomes gas at once",
+  "ph.r17": "the water turns to vapor",
+  "ph.r18": "fat lets go of its solid form",
+  "ph.r19": "the energy loosens the metal",
+  "ph.r20": "liquid becomes gas and feels cold",
+  "ph.o": "every item has its own reason",
+  "ph.r21": "freezing gives energy off, the freezer carries it away",
+  "ph.r22": "condensing gives energy off",
+  "ph.r23": "a lot of energy goes to the lid",
+  "ph.r24": "the energy goes into air and ground",
+  "ph.r25": "vapor becomes liquid",
+  "ph.r26": "it freezes and keeps the blossoms near 0 °C",
+  "ph.r27": "it hands energy to the cool mold",
+  "ph.r28": "energy goes into the cold air",
+  "ph.r29": "vapor becomes solid",
+  "ph.r30": "it cools",
+  "ph": "the thing named: what does the energy do?"
+ }
+}

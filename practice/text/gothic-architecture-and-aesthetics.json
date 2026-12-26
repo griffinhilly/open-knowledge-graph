@@ -1,0 +1,210 @@
+{
+ "title": "Gothic churches",
+ "intro": "You are learning how builders led the weight of a stone roof to a few points. That left room for colored glass.",
+ "errors": {
+  "takes-the-wall-for-the-carrier": {
+   "means": "You may have let the wall carry the vault.",
+   "next": "Ask what would fall if the glass were taken out."
+  },
+  "turns-push-round": {
+   "means": "You may have sent the push inward or upward.",
+   "next": "Lean on a wall and notice which way your feet want to slide."
+  },
+  "mixes-the-dates": {
+   "means": "The buildings may be in the wrong order.",
+   "next": "Write the years on a line."
+  },
+  "slips-in-reckoning": {
+   "means": "The reckoning may be off.",
+   "next": "Write it in one line and check whether a difference or a share is asked."
+  },
+  "mixes-the-parts": {
+   "means": "One part may have been taken for another.",
+   "next": "Name what ribs, pier and buttress each do."
+  },
+  "tell-as-r": {
+   "means": "Anything old or plain can seem to be Romanesque.",
+   "next": "Ask whether the wall is doing the work."
+  },
+  "tell-as-g": {
+   "means": "Anything grand in a church can seem to be Gothic.",
+   "next": "Ask what stands between the windows."
+  },
+  "tell-as-b": {
+   "means": "A common-sounding fact can seem to fit both ages.",
+   "next": "Ask whether it would surprise you in the other age."
+  }
+ },
+ "tasks": {
+  "follow-the-load": {
+   "title": "Follow the load",
+   "about": "This checks that you can follow the load and work with heights, widths and dates."
+  },
+  "round-or-pointed-age": {
+   "title": "Which age?",
+   "about": "This checks that you can tell Romanesque and Gothic apart by what they do."
+  },
+  "feel-the-push": {
+   "title": "Feel the push",
+   "materials": "what this trial asks for: {h}; also paper and a pencil",
+   "setup": "Do it on the floor or on a low table.\n{o}",
+   "say": "1. Say first what will happen.\n2. Do it, slowly.\n3. Where does it push, and what holds it?\n4. Find the same thing in the church:\n{b}\n5. Draw the church from the side. Mark the way of the load with arrows, down to the ground.",
+   "watch": [
+    {
+     "see": "If the arch slides flat at once:",
+     "means": "Nothing holds its feet, and that is the lesson.",
+     "next": "Move the books closer and try again."
+    },
+    {
+     "see": "If you press too hard:",
+     "means": "Paper is weak.",
+     "next": "Use one finger."
+    },
+    {
+     "see": "If you say that the wall holds it:",
+     "means": "There is no wall here at all.",
+     "next": "Ask what does hold it."
+    }
+   ],
+   "safety": "Use light books on the floor or a low table. Do not climb and do not stack heavy things.",
+   "values": {
+    "bend the paper into an arch between the books and press lightly on top; then take one book away": "Bend the paper into an arch between the books and press lightly on top; then take one book away.",
+    "press the fingertips together, elbows out, and let somebody push down gently on them, or imagine it": "Press the fingertips together, elbows out, and let somebody push down gently on them, or imagine it.",
+    "bend one strip round and one with a sharp fold on top, set each between the books, press lightly": "Bend one strip round and one with a sharp fold on top, set each between the books, press lightly.",
+    "lean the cards against each other on the rug, then on a smooth table": "Lean the cards against each other on the rug, then on a smooth table.",
+    "stand the ring up, press on top and watch it grow wide; then tie the thread across": "Stand the ring up, press on top and watch it grow wide; then tie the thread across.",
+    "stand one book up and push at its top; then lay a second book flat at its foot, then lean the third against it": "Stand one book up and push at its top; then lay a second book flat at its foot, then lean the third against it.",
+    "the books are the piers with their buttresses; without them the arch slides apart": "The books are the piers with their buttresses; without them the arch slides apart.",
+    "your forearms are the ribs, your elbows feel the push to the side": "Your forearms are the ribs, your elbows feel the push to the side.",
+    "the pointed one pushes the books apart less": "The pointed one pushes the books apart less.",
+    "the rug is the outer pier: it keeps the feet from sliding": "The rug is the outer pier: it keeps the feet from sliding.",
+    "the thread is the iron chain that was laid around Amiens in 1498": "The thread is the iron chain that was laid around Amiens in 1498.",
+    "the leaning book is the flying buttress": "The leaning book is the flying buttress."
+   }
+  },
+  "mend-the-cathedral-claim": {
+   "title": "Mend the guide’s line",
+   "materials": "paper and pencil",
+   "setup": "A guide says to the visitors:\n“{x}”",
+   "say": "1. What is right in it?\n2. Which part of the building, or which year, speaks against it?\n3. Compare:\n{e}\n4. Write one better sentence for the guide.\n5. What could you point to while you say it?",
+   "watch": [
+    {
+     "see": "If you have to choose between faith and building skill:",
+     "means": "People of that time wanted both.",
+     "next": "Write “and”."
+    },
+    {
+     "see": "If you name a building without place or year:",
+     "means": "Others cannot look it up.",
+     "next": "Add both."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "they are older; new was how arch, ribs and buttresses work together": "Pointed arches are older. New was how arch, ribs and buttresses work together.",
+    "they hold the push of the vault; without them the high wall would lean outward": "They hold the push of the vault. Without them the high wall would lean outward.",
+    "they lived centuries earlier; the name was a mockery from Italy": "The Goths lived centuries earlier. The name was a mockery from Italy.",
+    "glass carries nothing; the load runs beside it": "Glass carries nothing. The load runs beside it.",
+    "Suger wrote of holy light, and the masons tried, measured and learned from collapses": "Suger wrote of holy light, and the masons also tried, measured and learned from collapses.",
+    "at Beauvais part of the vault fell in 1284, and the tower in 1573": "At Beauvais part of the vault fell in 1284, and the tower in 1573.",
+    "nearly all have been repaired; the spire of Notre-Dame in Paris was built new after the fire of 2019": "Nearly all have been repaired. The spire of Notre-Dame in Paris was built new after the fire of 2019."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Where does the load go next? Tap one. Then tap the check mark.",
+  "num.i1.why": "The ribs end on piers.",
+  "num.i2": "What holds against it from outside? Tap one. Then tap the check mark.",
+  "num.i2.why": "It carries the push over the side aisle.",
+  "num.i3": "Where does it lead it? Tap one. Then tap the check mark.",
+  "num.i3.why": "From the outer pier it goes into the ground.",
+  "num.i4": "What happens to the vault? Tap one. Then tap the check mark.",
+  "num.i4.why": "The window only filled a gap.",
+  "num.i5": "What is the danger? Tap one. Then tap the check mark.",
+  "num.i5.why": "Here the wall itself holds the vault.",
+  "num.i6": "What are they good for? Tap one. Then tap the check mark.",
+  "num.i6.why": "More weight makes the way of the load steeper.",
+  "num.i7": "Which pushes less to the sides? Tap one. Then tap the check mark.",
+  "num.i7.why": "It is steeper, so more of the load goes down.",
+  "num.i8": "How high is it above its springing? Tap one. Then tap the check mark.",
+  "num.i8.why": "A round arch is always half as high as it is wide.",
+  "num.i9": "How much higher is the wide one? Tap one. Then tap the check mark.",
+  "num.i9.why": "One is 5 m high and the other 3 m, while pointed arches can be made equally high.",
+  "num.i10": "Which kind can do that? Tap one. Then tap the check mark.",
+  "num.i10.why": "The height of a pointed arch does not hang on its width.",
+  "num.i11": "How many times as high as wide? Tap one. Then tap the check mark.",
+  "num.i11.why": "42 ÷ 14 = 3.",
+  "num.i12": "How much higher is Beauvais? Tap one. Then tap the check mark.",
+  "num.i12.why": "48 − 42 = 6.",
+  "num.i13": "How many stories fit below it? Tap one. Then tap the check mark.",
+  "num.i13.why": "42 ÷ 3 = 14.",
+  "num.i14": "How long did it take? Tap one. Then tap the check mark.",
+  "num.i14.why": "1288 − 1220 = 68.",
+  "num.i15": "When was it mostly done? Tap one. Then tap the check mark.",
+  "num.i15.why": "1194 + 26 = 1220.",
+  "num.i16": "Which one shows the first Gothic choir? Tap one. Then tap the check mark.",
+  "num.i16.why": "It is the earliest of the three.",
+  "num.i17": "Which one was begun first? Tap one. Then tap the check mark.",
+  "num.i17.why": "1163 is the earliest of the three years.",
+  "num.i18": "What follows? Tap one. Then tap the check mark.",
+  "num.i18.why": "New was how the parts work together.",
+  "num.i19": "When was it finished? Tap one. Then tap the check mark.",
+  "num.i19.why": "1284 − 12 = 1272.",
+  "num.i20": "How long did it stand? Tap one. Then tap the check mark.",
+  "num.i20.why": "1573 − 1569 = 4.",
+  "num.i21": "What did that change? Tap one. Then tap the check mark.",
+  "num.i21.why": "Twice as many piers share the load.",
+  "num.i22": "How long was that? Tap one. Then tap the check mark.",
+  "num.i22.why": "It was 5 years and 8 months.",
+  "num.i23": "Which one is Gothic? Tap one. Then tap the check mark.",
+  "num.i23.why": "The load has left the wall.",
+  "num.i24": "Which force did that? Tap one. Then tap the check mark.",
+  "num.i24.why": "Vaults push out as well as down.",
+  "num.i25": "Against what? Tap one. Then tap the check mark.",
+  "num.i25.why": "The chain held them like a belt.",
+  "num.i26": "What is the gain? Tap one. Then tap the check mark.",
+  "num.i26.why": "The ribs guide the load.",
+  "num.i27": "How many square meters of glass, roughly? Tap one. Then tap the check mark.",
+  "num.i27.why": "12 × 4 = 48.",
+  "num.i28": "What surprises them most? Tap one. Then tap the check mark.",
+  "num.i28.why": "There is glass where a wall used to be.",
+  "num.i29": "What follows? Tap one. Then tap the check mark.",
+  "num.i29.why": "Walls and iron ties do part of the work there.",
+  "num.i30": "What must grow with it? Tap one. Then tap the check mark.",
+  "num.i30.why": "A higher vault means more leverage and more wind.",
+  "tell": "Where does this belong? Tap one. Then tap the check mark.",
+  "tell.r": "Thick walls carry the roof, with round arches and small windows.",
+  "tell.g": "A frame of ribs, piers and buttresses carries, so the wall can open.",
+  "tell.b": "This is found in churches of both ages.",
+  "tell.r1": "The wall is the support.",
+  "tell.r2": "The round arch rules there.",
+  "tell.r3": "So no wide gap may be cut.",
+  "tell.r4": "The wall carries the roof.",
+  "tell.r5": "The support is inside the wall.",
+  "tell.r6": "The openings are small.",
+  "tell.r7": "Half circles cannot do otherwise.",
+  "tell.r8": "Here mass holds the roof, not a frame.",
+  "tell.r9": "This was well before Saint-Denis.",
+  "tell.r10": "The shapes are round and solid.",
+  "tell.r11": "The wall has little to carry.",
+  "tell.r12": "These are flying buttresses.",
+  "tell.r13": "One line runs from top to bottom.",
+  "tell.r14": "This is a frame like a skeleton.",
+  "tell.r15": "Pointed arches allow it.",
+  "tell.r16": "This was the race for height, and part fell in 1284.",
+  "tell.r17": "This was at Saint-Denis, in the choir finished in 1144.",
+  "tell.r18": "Glass stands in place of wall.",
+  "tell.r19": "They press the push downward.",
+  "tell.r20": "The Goths had no part in it.",
+  "tell.r21": "This was common for centuries.",
+  "tell.r22": "This is so in both ages.",
+  "tell.r23": "Old and new churches alike have them.",
+  "tell.r24": "Both ages did this.",
+  "tell.r25": "This is an old habit.",
+  "tell.r26": "This happened in both ages.",
+  "tell.r27": "Many churches of both ages have one.",
+  "tell.r28": "Masons did this in both ages.",
+  "tell.r29": "This was done in both ages.",
+  "tell.r30": "Hardly one church is all of one piece."
+ }
+}

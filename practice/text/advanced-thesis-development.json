@@ -1,0 +1,195 @@
+{
+ "title": "Developing a thesis",
+ "intro": "You are learning to make a thesis better after the draft. It should promise just what your text shows.",
+ "errors": {
+  "move-as-n": {
+   "means": "You may read any more exact-sounding change as cutting the claim down.",
+   "next": "Ask who, where or when. Is one of these new and smaller?"
+  },
+  "move-as-r": {
+   "means": "You may take a longer sentence for one that gives a reason.",
+   "next": "Look for the part that answers “Why?” or “How?”"
+  },
+  "move-as-c": {
+   "means": "You may see two halves and think that one of them grants something.",
+   "next": "Ask whether somebody on the other side would nod at one half."
+  },
+  "move-as-l": {
+   "means": "A small change can still add something.",
+   "next": "Cross out the new words. Is something lost?"
+  },
+  "promises-too-much": {
+   "means": "A thesis that sounds strong may promise more than the draft shows.",
+   "next": "Find the word that no paragraph covers."
+  },
+  "leaves-out-or-turns-away": {
+   "means": "This thesis misses what the draft shows. It may be close to the first idea.",
+   "next": "Check that each paragraph of the draft has a place under it."
+  }
+ },
+ "tasks": {
+  "what-did-the-revision-do": {
+   "title": "What did it do?",
+   "about": "This checks that you can name what changed between two versions of a thesis."
+  },
+  "what-the-draft-shows": {
+   "title": "Fit the thesis",
+   "about": "This checks that you can pick the thesis that fits what a draft shows."
+  },
+  "three-moves-on-one-thesis": {
+   "title": "Three moves, one thesis",
+   "materials": "paper and pencil",
+   "setup": "A first version of a thesis:\n“{t}”",
+   "say": "Cut it to size. Who, where, when, which kind? Write it new.\nAdd a reason or a means, with “because” or “by.”\nGrant something, with “although” or “but.” For this one perhaps:\n{g}\nRead all four versions. Which one could you show in two pages? Choose or mix.\nCross out every word that can go without loss.\nCheck three marks:\nA fair person could still say no.\nIt says who, where or when.\nIt gives no more than one or two reasons.",
+   "watch": [
+    {
+     "see": "If your sentence has become a monster.",
+     "means": "All three moves at once can be too much.",
+     "next": "Leave out the move that helps least."
+    },
+    {
+     "see": "If nobody can disagree after the cut.",
+     "means": "You have cut it down to a fact.",
+     "next": "Add what you make of that fact."
+    },
+    {
+     "see": "If you granted so much that your claim is gone.",
+     "means": "The other side has won you over.",
+     "next": "Write their thesis, and ask whether it is the better one."
+    },
+    {
+     "see": "If your reason only repeats the claim.",
+     "means": "The sentence goes in a circle.",
+     "next": "Ask: “How would one see that?”"
+    }
+   ]
+  },
+  "thesis-from-the-end": {
+   "title": "A thesis from the end",
+   "materials": "{m}, paper and pencil",
+   "setup": "Take {m}.",
+   "say": "Read only the paragraphs in the middle, not the beginning.\nFor each one, write: “This shows that …”\nCover the text. Write one sentence that holds all these lines together.\nCompare it with the thesis at the beginning. Is it the same, smaller, larger or something else?\nChange the thesis or cut a paragraph. Write down which, and why.\nCheck three marks:\nEach “This shows that” line has a place under the new thesis.\nEvery word of the thesis has a paragraph.\nThe ending fits the new version too.",
+   "watch": [
+    {
+     "see": "If your lines go in two directions.",
+     "means": "There may be two texts in one.",
+     "next": "Decide which one you want to write."
+    },
+    {
+     "see": "If your best line stands under nothing.",
+     "means": "It may be the true thesis.",
+     "next": "Try it at the top."
+    },
+    {
+     "see": "If you do not want to give up the old thesis.",
+     "means": "That is easy to understand.",
+     "next": "Ask what you would still have to show for it."
+    },
+    {
+     "see": "If nothing has to be changed.",
+     "means": "It is worth one more look, word by word.",
+     "next": "Look for an “all” or an “always.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "move": "Compare the two versions. What did the change do? Tap one. Then tap the check mark.",
+  "move.n": "the new version speaks of fewer people, places or times",
+  "move.r": "the new version also says why or by what means",
+  "move.c": "the new version admits what speaks against it and still holds",
+  "move.l": "the new words do not say anything new",
+  "move.n1": "Place, year and children are new and smaller.",
+  "move.r1": "The bell answers “Why?”",
+  "move.c1": "Half a day is a point for the other side.",
+  "move.l1": "“In a very real sense, truly” says nothing new.",
+  "move.n2": "One school and one year are left.",
+  "move.r2": "“By listening” says how.",
+  "move.c2": "The cost is admitted.",
+  "move.l2": "Which ways? The new words do not tell.",
+  "move.n3": "Kind of music, people and work have all become smaller.",
+  "move.r3": "The road tells how it came about.",
+  "move.c3": "Something is granted to novels.",
+  "move.l3": "It is only said more firmly.",
+  "move.n4": "Which birds and when: both are new.",
+  "move.r4": "“For” brings the reason.",
+  "move.c4": "Whoever finds it dull is told, “Yes, it is.”",
+  "move.l4": "Take away “One can say, and it must be said,” and nothing is missing.",
+  "move.n5": "One kind of group, and just one thing that they tell.",
+  "move.r5": "No watch, lost wages: that is why.",
+  "move.c5": "The old maps are a point against it.",
+  "move.l5": "Three times the same, and no reason.",
+  "move.n6": "One month, one place and one matter.",
+  "move.r6": "Its weight is the reason.",
+  "move.c6": "A limit is granted before the claim.",
+  "move.l6": "It is the same thought with a detour.",
+  "move.n7": "Which games, whom and what have all been cut down.",
+  "move.r7": "Singing tells by what means.",
+  "move.c7": "The shade is granted to the old path.",
+  "move.l7": "“Extremely” is louder but no reason.",
+  "move.n8": "How many, where and when are now told.",
+  "move.r8": "“Because” is followed by how it does so.",
+  "move.c8": "That some had none is admitted.",
+  "move.l8": "Praise has been added, but no reason.",
+  "fit.i1": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i1.why": "Quiet, beginners, sorting: that is what was tested.",
+  "fit.i2": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i2.why": "The draft has a turning point, and it is 1950.",
+  "fit.i3": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i3.why": "One zoo, bears, room: no more has been shown.",
+  "fit.i4": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i4.why": "All five scenes are about hiding.",
+  "fit.i5": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i5.why": "The draft has two sides, and so has the thesis.",
+  "fit.i6": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i6.why": "Pear trees in Holt are what was counted.",
+  "fit.i7": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i7.why": "The draft shows when it helps, not that it never does.",
+  "fit.i8": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i8.why": "The draft tells two groups apart.",
+  "fit.i9": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i9.why": "Three neighbors, and no cure has been shown.",
+  "fit.i10": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i10.why": "The draft splits the songs into two kinds.",
+  "fit.i11": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i11.why": "Quieter and less healthy: both belong in it.",
+  "fit.i12": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i12.why": "The draft is about one cut and what it does.",
+  "fit.i13": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i13.why": "Afraid and going on: that is what the diaries show.",
+  "fit.i14": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i14.why": "The draft leads to those three afternoons.",
+  "fit.i15": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i15.why": "What he did was to join them.",
+  "fit.i16": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i16.why": "That is what was seen at the feeder; starving was not.",
+  "fit.i17": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i17.why": "One poem, one way into it.",
+  "fit.i18": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i18.why": "Fewer stalls, more visitors: both have to be in it.",
+  "fit.i19": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i19.why": "The draft shows two groups with two judgments.",
+  "fit.i20": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i20.why": "Three maps with the same fault are what there is.",
+  "fit.i21": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i21.why": "From laughing to postcards: it is a change.",
+  "fit.i22": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i22.why": "Two brothers and words, no more than that.",
+  "fit.i23": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i23.why": "The taste test and the day of rest carry it.",
+  "fit.i24": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i24.why": "“Only when somebody is watching” is the discovery.",
+  "fit.i25": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i25.why": "Two kinds of villages, two effects.",
+  "fit.i26": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i26.why": "Both effects are in the draft.",
+  "fit.i27": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i27.why": "Old paper, newer ink: that is all we know.",
+  "fit.i28": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i28.why": "The draft shows how they are read.",
+  "fit.i29": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i29.why": "From below to above: the village moved.",
+  "fit.i30": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i30.why": "Her diary and this one dream are what the draft has."
+ }
+}

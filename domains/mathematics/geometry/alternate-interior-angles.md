@@ -19,61 +19,91 @@ status: validated
 # Alternate Interior Angles
 
 ## Core Idea
-Alternate interior angles are on opposite sides of the transversal and between (interior to) the two lines. When the lines are parallel, alternate interior angles are congruent. This theorem can be proven from the Corresponding Angles Postulate using vertical angles. The converse also holds: if alternate interior angles are congruent, the lines are parallel. This relationship is essential for proving properties of parallelograms.
+A line can cross two others. Alternate interior angles lie between those two lines, on opposite sides of the crossing line. If the two lines are parallel, these angles are equal. The converse is true too: if they are equal, the lines are parallel. Look for the letter Z.
 
 ## How It's Best Learned
-Use the "Z-pattern" visual to identify alternate interior angles. Prove the theorem from corresponding angles and vertical angles so students see the logical chain. Practice both directions: finding angle measures when lines are known parallel, and determining parallelism from given angle measures.
+1. Draw two parallel lines along both edges of a ruler. Then draw a line across them.
+2. Trace the letter Z with a finger. Its two corners are alternate interior angles.
+3. Check both words. “Interior” means between the lines. “Alternate” means on different sides of the crossing line.
+4. Are the lines parallel? Then set the two angles equal. From 5x − 10 = 3x + 14 you get x = 12, and both angles are 50°.
+5. Are both angles on the same side instead? Then together they make 180°.
+6. Tell the proof in three lines: corresponding angles, vertical angles, so equal.
+
+If you are stuck, turn the sheet until you see the Z. It can also look like an N.
 
 ## Common Misconceptions
-- Confusing alternate interior with alternate exterior angles.
-- Forgetting the "interior" requirement and identifying angles that are outside the parallel lines.
-- Applying the theorem to non-parallel lines.
+- “Both are between the lines, so they are equal.” On the same side of the crossing line they make 180°.
+- “They are always equal.” Only on parallel lines.
+- “65° and 115° make 180°, so the lines are parallel.” That is the test for the same side. Alternate interior angles must be equal.
+- “A diagonal proves that a parallelogram has parallel sides.” That is what the word means. The diagonal helps to prove that opposite sides are equal.
 
 ## Questions
 
 ```yaml
-- question: "Two lines are cut by a transversal. You measure alternate interior angles and find both are 65°. What can you conclude?"
+- question: "Two lines are crossed by a third. Two alternate interior angles are both 65°. What can you conclude?"
   type: multiple-choice
   options:
-    - "Nothing — alternate interior angles are always equal regardless of whether the lines are parallel"
-    - "The two lines are parallel, because congruent alternate interior angles imply parallelism"
-    - "The two lines are perpendicular, because 65° + 65° = 130°, which is close to 90° × 2"
-    - "The equal measures are a coincidence unless you already know the lines are parallel"
-  answer: 1
-  explanation: "The converse of the Alternate Interior Angles Theorem states: if alternate interior angles are congruent, the lines are parallel. This is not coincidence — it is a proven theorem. The biconditional holds: lines are parallel if and only if alternate interior angles are congruent. This converse gives you a tool for proving lines parallel from angle evidence alone, which is how parallelogram properties are established."
-
-- question: "In the classic proof that the angle sum of a triangle is 180°, alternate interior angles are used to show that:"
-  type: multiple-choice
-  options:
-    - "The three angles can be arranged into a straight line along a parallel drawn through one vertex"
-    - "Each angle of the triangle equals the corresponding exterior angle at the same vertex"
-    - "The triangle can be divided into two right triangles whose angles sum to 180° each"
-    - "Vertical angles inside the triangle are supplementary to the exterior angles"
+    - "The two lines are parallel."
+    - "The two lines meet at 65°."
+    - "Nothing, such angles are always equal."
+    - "Nothing, unless all eight angles are known."
   answer: 0
-  explanation: "The proof draws a line through one vertex of the triangle parallel to the opposite side. Alternate interior angles formed between this parallel and the two sides of the triangle are congruent to the two base angles. Those three angles — the two base angles (appearing as alternate interior angles) and the apex angle — line up along the straight parallel line, proving they sum to 180°. Alternate interior angles are the key that positions the base angles on the straight line."
+  explanation: "This is the converse: equal alternate interior angles make the lines parallel. On lines that meet, the two angles differ."
 
-- question: "Alternate interior angles are always congruent, regardless of whether the lines cut by the transversal are parallel."
+- question: "A line is drawn through the top corner of a triangle, parallel to the base. How does this show that the angles make 180°?"
+  type: multiple-choice
+  options:
+    - "The top angle is as large as both base angles together, 90° each."
+    - "The line cuts the triangle into two right triangles of 180°."
+    - "The three angles at the top corner are all equal, 60° each."
+    - "Copies of the base angles lie beside the top angle and fill a line."
+  answer: 3
+  explanation: "Each base angle has an alternate interior angle at the top corner. The three angles there make a straight angle, 180°."
+
+- question: "Alternate interior angles are equal, whether the two lines are parallel or not."
   type: true-false
   answer: false
-  explanation: "The congruence of alternate interior angles holds only when the lines are parallel. If the lines are not parallel, alternate interior angles will have different measures. The theorem is conditional: IF the lines are parallel, THEN alternate interior angles are congruent. 'Alternate interior' describes a positional relationship — between the lines, on opposite sides of the transversal — not a guarantee of equality. Applying the theorem to non-parallel lines is one of the most common errors."
+  explanation: "The name tells only the place. The angles are equal only on parallel lines."
 
-- question: "The proof that alternate interior angles are congruent (when lines are parallel) chains together the Corresponding Angles Postulate and the Vertical Angles Theorem."
+- question: "The proof that alternate interior angles are equal uses corresponding angles and vertical angles."
   type: true-false
   answer: true
-  explanation: "The proof goes: (1) by the Corresponding Angles Postulate, a corresponding angle pair is congruent; (2) one of the alternate interior angles is a vertical angle to one member of that corresponding pair, so they are congruent by the Vertical Angles Theorem; (3) chaining these equalities shows the two alternate interior angles are congruent. This is exactly the logical chain described in the topic — the proof earns its conclusion by building on two prior results."
+  explanation: "One angle equals its vertical partner. That partner corresponds to the other angle."
 
-- question: "Explain the logical chain of the proof that alternate interior angles are congruent when lines are parallel, starting from the Corresponding Angles Postulate."
+- question: "Lines l and m are parallel. Prove that alternate interior angles are equal. Start with corresponding angles."
   type: short-answer
-  answer: "Start with corresponding angles (same position on each parallel line, same side of the transversal): by the Corresponding Angles Postulate, they are congruent. One of the alternate interior angles forms a vertical angle with one member of that corresponding pair — vertical angles are congruent by the Vertical Angles Theorem. Chaining: the alternate interior angle equals its vertical partner, which equals the corresponding angle, which equals the other alternate interior angle — so the two alternate interior angles are congruent."
-  explanation: "This proof illustrates building on previously established results. The Corresponding Angles Postulate is taken as given; vertical angles are congruent by a simple theorem about straight lines. Alternate interior angle congruence follows by chaining these two facts. The proof also runs in reverse: if alternate interior angles are congruent, the chain runs backward to prove the lines must be parallel — which is the converse theorem."
+  answer: "Call the angle above l on the left 1, and the one above m on the left 5. Then 1 = 5, corresponding angles on parallel lines. The angle below l on the right is 4, and 1 = 4, vertical angles. So 4 = 5. These two lie between the lines on opposite sides."
+  explanation: "Only the first step needs parallel lines."
 ```
 
 ## Explainer
 
-When a **transversal** crosses two parallel lines, it creates eight angles. You already know from the Corresponding Angles Postulate that angles in matching positions (same side of the transversal, same side of each parallel line) are congruent. Alternate interior angles build on that foundation with a different pair of angles — and the same powerful conclusion.
+You look down from a tower at a boat, 25° below level. At what angle above level does someone in the boat look up at you? The answer is 25°. Alternate interior angles show why.
 
-**Alternate interior angles** sit between the two parallel lines (that is the "interior" part) and on opposite sides of the transversal (that is the "alternate" part). A reliable way to spot them is to look for a **Z-shape**: trace the transversal and the two parallel lines and you will see the alternate interior angles nestled in the bends of the Z. Because they are on opposite sides, they can look quite far apart, but they are congruent.
+A line that crosses two others is called a **transversal**. It makes one crossing on each line. **Alternate interior angles** lie between the two lines, on opposite sides of the transversal, one at each crossing. “Interior” means between. “Alternate” means on the other side. Together they sit in the corners of a letter Z.
 
-The proof is short and elegant. Call one of the corresponding angle pairs: angle 1 (above the upper parallel line, on the left of the transversal) and angle 2 (above the lower parallel line, on the left). By the Corresponding Angles Postulate, ∠1 = ∠2. Now, ∠1 and one of the alternate interior angles are **vertical angles** (they share a vertex and are across from each other), so they are also congruent. Chain those two equalities together: the alternate interior angle equals ∠1, and ∠1 equals ∠2, so the two alternate interior angles are congruent. The proof works in the other direction too — if alternate interior angles are congruent, the lines must be parallel — which gives you a tool for proving lines parallel from angle evidence alone.
+If the two lines are **parallel** (they never meet), these angles are equal. At the tower, both level lines are parallel, and your line of sight crosses them.
 
-This theorem does real work. To prove that opposite sides of a parallelogram are parallel, you draw a diagonal and show that alternate interior angles are congruent, which forces the sides to be parallel. Similar reasoning underlies the proof that the angles of a triangle sum to 180°: extend one side, draw a parallel to the opposite side, and alternate interior angles reveal the three triangle angles laid out in a straight line.
+Here is the proof. Lines l and m are parallel, and t crosses them.
+
+- Call the angle above l on the left 1. Call the angle above m on the left 5.
+- So 1 = 5, because they are corresponding angles: same place at each crossing.
+- Call the angle below l on the right 4.
+- So 1 = 4, because they are vertical angles: across from each other at one crossing.
+- So 4 = 5.
+- Angles 4 and 5 lie between l and m, on opposite sides of t. They are alternate interior angles.
+
+The **converse** turns the sentence around: if alternate interior angles are equal, the lines are parallel. It needs its own reason. From 4 = 5 and 1 = 4 you get 1 = 5. Equal corresponding angles make lines parallel.
+
+**Worked example.** Lines l and m are parallel. Two alternate interior angles are 5x − 10° and 3x + 14°.
+
+- They are equal: 5x − 10 = 3x + 14
+- Then 2x = 24
+- So x = 12
+- Both angles are 50°. Check: 36 + 14 = 50.
+
+**Two uses.** Draw a line through the top corner of a triangle, parallel to the base. Copies of both base angles now lie beside the top angle. Together they fill a straight line, so the three angles make 180°.
+
+In a parallelogram, one diagonal gives two pairs of equal angles and a shared side. So the two triangles are congruent by ASA (same shape and size). That shows that opposite sides are equally long.
+
+Angles between the lines on the **same** side of the transversal are different. On parallel lines they make 180° together.

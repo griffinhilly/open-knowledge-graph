@@ -1,0 +1,916 @@
+{
+ "topic": "cause-and-effect-writing",
+ "learner": "self",
+ "understand": {
+  "three": "three common shapes: several causes with one effect; one cause with several effects; a chain, where each effect is the next cause",
+  "choose": "choose the shape that fits what you know, then the order: by weight, by time, or near causes first and far ones later",
+  "time": "a list of what happened next is a story, not yet a cause-and-effect text",
+  "verb": "the verb shows how sure you are: caused; helped to cause; may have; came after",
+  "other": "name the explanation that your reader will think of, and say why yours fits better or as well",
+  "link": "a chain is only as good as its weakest link; give each link its reason"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "sees how causes and effects are arranged"
+  },
+  "verb": {
+   "claim": "transfer",
+   "does": "chooses words that claim as much as is known"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "draws causes and effects and writes a paragraph from the drawing"
+  },
+  "rival": {
+   "claim": "transfer",
+   "does": "deals fairly with another explanation in the text"
+  }
+ },
+ "errors": {
+  "shape-as-m": {
+   "looks": "sees several causes",
+   "suggests": "the text names many things",
+   "next": "do they each lead to the end, or does one lead to the next?"
+  },
+  "shape-as-o": {
+   "looks": "sees several effects",
+   "suggests": "many things happen in it",
+   "next": "do the results come from the same thing, or from one another?"
+  },
+  "shape-as-k": {
+   "looks": "sees a chain",
+   "suggests": "things follow one another",
+   "next": "take one step out: does the next one still happen?"
+  },
+  "shape-as-z": {
+   "looks": "reads it as a mere order in time",
+   "suggests": "there is no “because” in it",
+   "next": "is there a verb or a phrase that says one thing brought about another?"
+  },
+  "claims-a-cause": {
+   "looks": "claims a cause that the notes do not show, or the only cause",
+   "suggests": "it sounds clear and strong",
+   "next": "ask: which note shows this very step?"
+  },
+  "says-too-little-or-wrong": {
+   "looks": "leaves out what the notes do show, or says what they do not",
+   "suggests": "careful words seem always right",
+   "next": "go through the notes once more: what is certain?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-shape-has-it",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shape",
+    "groups": {
+     "m": "Several causes, one effect",
+     "o": "One cause, several effects",
+     "k": "A chain: each effect causes the next",
+     "z": "Only one thing after another"
+    },
+    "items": [
+     {
+      "t": "The play failed. Half the cast was ill, the hall was cold, and nobody had put up posters.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The new bridge changed the village. Shops opened, the ferry stopped, and strangers came through every day.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The gutter broke. Water ran down the wall, the wall grew damp, and the damp ruined the books behind it.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "At six the shop closed. At seven the moon rose over the harbor. At eight Ida wrote a letter, and at nine she put out the lamp.",
+      "g": "z",
+      "w": "z1",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "Why was the honey so dark that year? The bees had gone to the chestnuts, and the jars had stood by the stove.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The long drought emptied the wells. It also lamed the boats on the river and turned the park brown.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Because the clock was slow, Ben missed the bus. So he walked, and on the way he found the lost dog.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "First we saw the harbor, next the old town, and last the fort on the hill.",
+      "g": "z",
+      "w": "z2",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "Her small shop did well: the rent was low, the street was busy, and she knew each customer by name.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Since the bakery starts at four, the street smells of bread, the lamps burn early, and the cats are awake.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Goats ate the young trees. Without trees the soil slid, and the mud blocked the stream.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "In 1902 the mill got a new roof. In 1905 a school opened across the road, and in 1911 the town had its first library.",
+      "g": "z",
+      "w": "z3",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "Low water, a new captain and thick fog: together they put the boat on the sandbank.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "What did the power cut do? It stopped the elevator, warmed the ice cream and made the whole house talk.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Praise made him bold; being bold, he tried the hard jump; the jump won him a place on the team.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The band played two songs. Then the mayor spoke. Then the band played again.",
+      "g": "z",
+      "w": "z4",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "No single thing emptied the theater. Prices had gone up, the seats were hard, and the bus had stopped running.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "One rainy week gave us mushrooms, a flooded cellar and a new respect for rubber boots.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The letter was late, so nobody met her at the station, so she took a cab, which went to the wrong hill.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Leo painted the door on Monday, and on Tuesday a parcel came. On Wednesday the neighbors left for two weeks.",
+      "g": "z",
+      "w": "z5",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "The bread was flat for two reasons: old yeast and a cold kitchen.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The lost key cost us an evening: we missed the film, paid a locksmith and ate cold soup on the stairs.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Fewer owls meant more mice. More mice meant less grain. Less grain meant dear bread.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "She was born in Alder, went to school in Holt, spent three years on a ship, and later lived in a white house by the sea.",
+      "g": "z",
+      "w": "z6",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "Two things made the path slippery, wet leaves and a thin layer of ice.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The strike of the bell makers was felt everywhere. Clocks fell silent, ships had no fog bells, and schools rang a pan.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "A cat knocked over the ink. The ink ran over the map, and because of the blot they sailed past the island.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The snow fell on Friday, the choir sang on Saturday, and on Sunday we had guests.",
+      "g": "z",
+      "w": "z7",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     },
+     {
+      "t": "Why did so many come? The day was warm, entry was free, and there was to be a dog show.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "o": "shape-as-o",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Moving the desk to the window has done three things: my eyes are less tired, my plants get water, and I daydream.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "m": "shape-as-m",
+       "k": "shape-as-k",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "The song was too high for him, which made him hoarse, and being hoarse he whispered, and so we came closer.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "z": "shape-as-z"
+      }
+     },
+     {
+      "t": "Page one shows a house, page two a horse, page three a hill.",
+      "g": "z",
+      "w": "z8",
+      "e": {
+       "m": "shape-as-m",
+       "o": "shape-as-o",
+       "k": "shape-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "verb-as-strong-as-the-notes",
+   "can": "verb",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "verb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Notes: The mill closed in March. In June the inn closed. Nobody has said why.",
+      "a": "It was three months after the mill that the inn closed.",
+      "no": {
+       "The closing of the mill ruined the inn.": "claims-a-cause",
+       "The inn closed before anybody had even noticed the mill.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Notes: The innkeeper wrote: “Without the mill workers I had to close.”",
+      "a": "The mill workers were lost, and that led the innkeeper to close.",
+      "no": {
+       "Only the mill brought about every closing in town.": "claims-a-cause",
+       "The inn happened to close at some time after the mill.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Notes: 40 seeds got light, 40 did not, all else was the same. With light, 36 grew; without, 9.",
+      "a": "Light helped these seeds to grow.",
+      "no": {
+       "Without light no seed can ever grow at all.": "claims-a-cause",
+       "Some seeds grew, and there was light as well.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Notes: The path was wet. The runner’s shoes were old. He slipped. Nobody saw it.",
+      "a": "The wet path and the old shoes may both have played a part.",
+      "no": {
+       "The old shoes were what made him slip on the path.": "claims-a-cause",
+       "The runner slipped, though nothing speaks for a reason.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Notes: Since the lamp went out, moths no longer come. When we lit it again, they came back. We did this five times.",
+      "a": "The lamp draws the moths.",
+      "no": {
+       "The lamp draws every kind of insect in the whole garden.": "claims-a-cause",
+       "The moths come and go; there is also a lamp.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Notes: In towns with more parks, people walk more. No test was made.",
+      "a": "In towns with more parks, people also walk more.",
+      "no": {
+       "Parks get people to walk more than they did before.": "claims-a-cause",
+       "Whether people walk has nothing at all to do with parks.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Notes: The dam broke at 5:10. The water reached the mill at 5:30 and swept it away.",
+      "a": "The dam broke, and its flood swept the mill away.",
+      "no": {
+       "The old mill would have fallen down in any case.": "claims-a-cause",
+       "The mill vanished at about the time when a dam broke.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Notes: Three critics praised the film. In the same week its star won a prize. Sales doubled.",
+      "a": "The praise, the prize or both may have raised the sales.",
+      "no": {
+       "The praise of the three critics alone doubled the sales.": "claims-a-cause",
+       "Sales doubled for no reason that anybody could think of.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Notes: The cook left. The soup tastes the same to all of us.",
+      "a": "Nothing shows that the soup was changed by the new cook.",
+      "no": {
+       "Since the cook left, the soup has not been what it was.": "claims-a-cause",
+       "The soup got better as soon as the cook had left.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Notes: Two of twelve plants died. All twelve had the same soil and water. The two stood by the heater.",
+      "a": "The heater may have killed the two plants.",
+      "no": {
+       "The heater killed the plants, for heat kills every plant.": "claims-a-cause",
+       "The soil may have been too poor for two of the plants.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Notes: The diary says: “I sold the boat to pay for the doctor.”",
+      "a": "To pay the doctor, she sold the boat.",
+      "no": {
+       "She sold the boat because she no longer liked the sea.": "claims-a-cause",
+       "She sold the boat, and at some time she saw a doctor.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Notes: The bell cracked in the coldest night of the year. Bell founders know that metal shrinks in the cold.",
+      "a": "The cold probably helped to crack the bell.",
+      "no": {
+       "The cold, and nothing else, is what cracked the bell.": "claims-a-cause",
+       "The bell cracked one night, and it was winter.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Notes: Of the pupils who came by lot into small classes, more passed than of those in large ones.",
+      "a": "A small class was a help to pupils who hoped to pass.",
+      "no": {
+       "A small class makes every one of its pupils pass.": "claims-a-cause",
+       "Pupils passed, and some of the classes were small.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Notes: The poet’s dog died in May. The sad poems are from July. She never spoke of a link.",
+      "a": "The sad poems were written after the death of the dog.",
+      "no": {
+       "The poet wrote the sad poems out of grief for the dog.": "claims-a-cause",
+       "The sad poems have nothing to do with the poet’s life.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Notes: The first snow fell. That night, eleven of eleven trucks got stuck on the hill; before, none ever had.",
+      "a": "The snow stopped the trucks on the hill.",
+      "no": {
+       "The snow stopped all traffic in the entire country.": "claims-a-cause",
+       "That night it snowed, with trucks about.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Notes: We changed the glue and the wood. The chair now holds.",
+      "a": "The new glue, the new wood or both made the chair hold.",
+      "no": {
+       "The new glue is what makes the chair hold so well.": "claims-a-cause",
+       "The chair holds now as it always did before.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Notes: Of 200 guests asked why they came, 150 named the music.",
+      "a": "For most of those asked, the music was a reason to come.",
+      "no": {
+       "Music, and music alone, is what drew the people here.": "claims-a-cause",
+       "Some people came to the place, and meanwhile music played.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Notes: The river turned green. The paint factory upstream had spilled dye an hour before; the dye was found in the water.",
+      "a": "The spilled dye turned the river green.",
+      "no": {
+       "The factory has been poisoning the river for years.": "claims-a-cause",
+       "The river was green on a day when a factory was open.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Notes: Pupils who sit in front get better grades. They chose their own seats.",
+      "a": "Those who choose a front seat get better grades.",
+      "no": {
+       "Sitting in front gives pupils better grades.": "claims-a-cause",
+       "Where pupils sit has no link with their grades.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Notes: The tower leans. It was built on sand, and the sand has sunk on one side by two feet.",
+      "a": "The tower leans because the sand sank on one side.",
+      "no": {
+       "The tower leans because the builders wanted a joke.": "claims-a-cause",
+       "The tower leans; it dates from long ago.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Notes: On Monday I drank mint tea, and on Tuesday my hiccups were gone.",
+      "a": "My hiccups were gone the day after the mint tea.",
+      "no": {
+       "The mint tea got rid of my hiccups in one day.": "claims-a-cause",
+       "The mint tea did nothing at all for my hiccups.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Notes: Without the third key no safe of this kind opens. The thief had only two keys. The safe was open.",
+      "a": "Two keys were not enough, so there was a third key or another way in.",
+      "no": {
+       "The thief opened the safe with the two keys that he had.": "claims-a-cause",
+       "The thief had nothing at all to do with the open safe.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Notes: The town cut the bus from 20 trips a day to 5. The number of riders fell by half the next week.",
+      "a": "The cut in trips probably cost the bus its riders.",
+      "no": {
+       "Riders left because they no longer liked buses.": "claims-a-cause",
+       "Riders became fewer at some point in that year.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Notes: Each time the wind blows from the east, we hear the trains. On other days we do not.",
+      "a": "We hear the trains when the east wind carries the sound to us.",
+      "no": {
+       "The trains run only on days when the wind is in the east.": "claims-a-cause",
+       "We hear the trains on some days and not on others.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Notes: The violin was repaired. She played better the same evening. She had also slept well for once.",
+      "a": "The repair or the sleep may have helped her to play better.",
+      "no": {
+       "The repair made her play better than ever before.": "claims-a-cause",
+       "She would have played just as well without either.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Notes: The scale showed 3 pounds more when the cat sat on it, and less when she jumped off, ten times.",
+      "a": "The cat’s weight made the scale show more.",
+      "no": {
+       "The scale is broken and shows whatever it likes.": "claims-a-cause",
+       "The scale showed more with a cat in the room.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Notes: After the talk, 30 pupils signed up. On each of the two days before, about 30 had signed up as well.",
+      "a": "The talk does not seem to have brought more pupils.",
+      "no": {
+       "The talk brought as many as 30 more pupils to the list.": "claims-a-cause",
+       "The talk kept many pupils from signing up.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Notes: The frost came in the night of May 9. The next morning all the open blossoms were black, the closed buds were not.",
+      "a": "The frost came and killed the open blossoms.",
+      "no": {
+       "The frost killed every tree in the orchard.": "claims-a-cause",
+       "The blossoms turned black at some time in May.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Notes: Villages near the road grew. Villages far from it did not. The road was built where many people already lived.",
+      "a": "The villages near the road grew, but size may have drawn the road.",
+      "no": {
+       "The road made the villages beside it grow.": "claims-a-cause",
+       "The villages grew in just those places where people happened to be happiest.": "says-too-little-or-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Notes: The report names three causes and says: “None would have been enough alone.”",
+      "a": "According to the report, three causes worked together.",
+      "no": {
+       "According to the report, the first cause was the main one.": "claims-a-cause",
+       "According to the report, nobody knows the cause.": "says-too-little-or-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-it-before-you-write",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "the bread came out flat; the yeast was old; the kitchen was cold; the family ate pancakes in its place",
+      "s": "two causes for the flat bread, and then a link to the pancakes"
+     },
+     {
+      "n": "the school moved its start to nine; the first bus was half empty; more pupils had breakfast; the baker sold more rolls",
+      "s": "one cause and three effects; the rolls may hang on breakfast"
+     },
+     {
+      "n": "a storm broke the lamp; the corner was dark; a cyclist rode into the fence; the town put up a mirror",
+      "s": "a chain"
+     },
+     {
+      "n": "the choir won; it had a new leader; it had practiced twice a week; its rival was ill",
+      "s": "several causes for one effect"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "notes, invented: {n}",
+   "ask": "draw a box for each note and arrows for “made” or “helped to make” | which shape is it: several arrows into one box, several out of one box, or a chain? compare: {s} | put a question mark on each arrow that the notes do not show | write a paragraph of five or six sentences that follows your arrows; open with the sentence that names the shape: “Two things led to …,” “… had three results,” or “It began with …” | use a careful verb at each question mark | check three marks: every arrow is in the text; every question mark has “may,” “probably” or “seems”; no sentence only says “then”",
+   "watch": [
+    {
+     "see": "your drawing has arrows in all directions",
+     "means": "real cases are often like that",
+     "next": "keep the four boxes that matter most for your point"
+    },
+    {
+     "see": "the paragraph turned into a story",
+     "means": "then the arrows got lost",
+     "next": "look for each “then” and ask what brought it about"
+    },
+    {
+     "see": "you have no question mark",
+     "means": "perhaps all is shown, or you believed it too fast",
+     "next": "ask of each arrow: which note says so?"
+    },
+    {
+     "see": "our shape and yours differ",
+     "means": "some notes allow two",
+     "next": "say which arrow makes the difference"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-the-other-cause",
+   "can": "rival",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the band broke up because the drummer moved away",
+      "g": "the last concert was on the day before his move",
+      "r": "they had quarreled for a year",
+      "a": "the quarrel may have made it easy not to look for a new drummer"
+     },
+     {
+      "c": "the lake is clear again because of the reeds",
+      "g": "it cleared first where the reeds were planted",
+      "r": "the old factory closed in the same year",
+      "a": "the factory lay on the far shore, and there the water cleared last"
+     },
+     {
+      "c": "the bakery sells more rolls because it now opens at six",
+      "g": "most of the new sales come before seven",
+      "r": "the rolls have become cheaper",
+      "a": "the price fell a month after the sales had gone up"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your claim: {c} your ground: {g} what the reader may think: {r}",
+   "ask": "write a paragraph: first your cause and its ground | then let the other explanation speak in one sentence: “One could also think that …” | then answer it honestly: it does not fit, because …; or: it may have helped as well; compare: {a} | choose your verbs again: does “caused” still stand, or is it now “helped to cause”? | check three marks: the other explanation is stated so that its friends would agree; your answer gives a fact; the last sentence is as strong as your facts and no stronger",
+   "watch": [
+    {
+     "see": "your answer is only “That is not so”",
+     "means": "the reader now has two claims and no fact",
+     "next": "which note speaks against it?"
+    },
+    {
+     "see": "you found that both could be true",
+     "means": "that is often the best result",
+     "next": "write “both,” and say which weighs more, if you know"
+    },
+    {
+     "see": "the other explanation wins",
+     "means": "then it is good that you looked",
+     "next": "write the paragraph the other way round"
+    },
+    {
+     "see": "you think of a third one",
+     "means": "good",
+     "next": "name it in one sentence, and say what you would have to find out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to find out whether A made B": "causal-reasoning-in-writing",
+  "comparison, problem and solution": "organizational-patterns-argument",
+  "war and politics as examples": "left out"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/causation-probabilistic/",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "shape": "How are causes and effects arranged here? Tap one. Then tap the check mark.",
+  "shape.m": "different things work together toward one result",
+  "shape.o": "one thing has results that stand side by side",
+  "shape.k": "each step brings on the one after it",
+  "shape.z": "the text tells an order in time and claims no cause",
+  "shape.m1": "Illness, cold and missing posters each did their part.",
+  "shape.o1": "All three come from the bridge.",
+  "shape.k1": "Gutter, water, damp, books: each leads to the next.",
+  "shape.z1": "Three times of day, and none is said to bring on another.",
+  "shape.m2": "Two reasons lead to the dark honey.",
+  "shape.o2": "“It also” leads back to the one drought.",
+  "shape.k2": "Clock, bus, walk, dog: take one away, and the next falls out.",
+  "shape.z2": "It is the order of a walk.",
+  "shape.m3": "Three things side by side explain why it did well.",
+  "shape.o3": "One early start, three results.",
+  "shape.k3": "Each step makes the next one possible.",
+  "shape.z3": "Two dates, and nothing ties them.",
+  "shape.m4": "“Together” joins the three.",
+  "shape.o4": "The question asks for the results of one thing.",
+  "shape.k4": "Each half sentence picks up the one before.",
+  "shape.z4": "“Then” gives only the order.",
+  "shape.m5": "“No single thing” says that there were several causes.",
+  "shape.o5": "All three were gifts of one week.",
+  "shape.k5": "“So … so … which” is a row of links.",
+  "shape.z5": "Paint does not bring parcels, and the text does not say so.",
+  "shape.m6": "Two reasons, one flat bread.",
+  "shape.o6": "Everything goes back to the key.",
+  "shape.k6": "The end of each sentence begins the next.",
+  "shape.z6": "A life in four places, with no reason given.",
+  "shape.m7": "Leaves and ice work on the same path.",
+  "shape.o7": "Silent clocks, ships and schools all feel one strike.",
+  "shape.k7": "Cat, ink, blot, wrong course: one after the other.",
+  "shape.z7": "Three days, three events.",
+  "shape.m8": "The question asks for causes, and there are three.",
+  "shape.o8": "“Has done three things” leads back to the move.",
+  "shape.k8": "High song, hoarse, whisper, closer: one brings on the next.",
+  "shape.z8": "The order of pages is no cause.",
+  "verb.i1": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i1.why": "Only the order is known.",
+  "verb.i2": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i2.why": "The innkeeper gives the reason in the letter.",
+  "verb.i3": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i3.why": "A fair test shows the cause, but nine grew without light.",
+  "verb.i4": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i4.why": "Two reasons are possible, and none is shown.",
+  "verb.i5": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i5.why": "Five times on and off is good ground for a cause.",
+  "verb.i6": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i6.why": "The two go together; what makes what is open.",
+  "verb.i7": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i7.why": "The way from cause to effect was seen.",
+  "verb.i8": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i8.why": "Two things changed at once, so they cannot be told apart.",
+  "verb.i9": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i9.why": "The notes speak of no effect.",
+  "verb.i10": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i10.why": "Soil and water were the same; the place was different, but two are few.",
+  "verb.i11": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i11.why": "She gives the reason herself.",
+  "verb.i12": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i12.why": "There is a known way in which it could happen, but other causes are not ruled out.",
+  "verb.i13": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i13.why": "The lot made the groups alike, yet not all passed.",
+  "verb.i14": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i14.why": "A link is easy to imagine, but it is not in the notes.",
+  "verb.i15": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i15.why": "All of them, on that night only, and a plain way in which it happens.",
+  "verb.i16": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i16.why": "Two things were changed at the same time.",
+  "verb.i17": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i17.why": "They told their reasons, and 50 named others.",
+  "verb.i18": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i18.why": "The dye itself was found in the river.",
+  "verb.i19": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i19.why": "Those who like the subject may choose the front; the seat need not do it.",
+  "verb.i20": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i20.why": "The sinking was measured on just that side.",
+  "verb.i21": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i21.why": "One case after another; the tea may or may not have helped.",
+  "verb.i22": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i22.why": "Two keys are not enough, so something is still missing.",
+  "verb.i23": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i23.why": "The drop came at once, and with fewer trips there is a plain reason.",
+  "verb.i24": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i24.why": "It is so each time, and wind is known to carry sound.",
+  "verb.i25": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i25.why": "Two things changed, and it was one evening.",
+  "verb.i26": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i26.why": "Ten times with and without her.",
+  "verb.i27": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i27.why": "The number was the same without the talk.",
+  "verb.i28": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i28.why": "Only what was open was hit, right after the frost.",
+  "verb.i29": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i29.why": "The road came to where people were, so it could also be the other way round.",
+  "verb.i30": "Which sentence says as much as the notes show, and no more? Tap one. Then tap the check mark.",
+  "verb.i30.why": "“None alone” means that they did it together."
+ }
+}

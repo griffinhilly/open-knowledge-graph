@@ -1,0 +1,191 @@
+{
+ "title": "Deductive arguments in writing",
+ "intro": "You are learning to check two things: whether a conclusion follows and whether the premises are true. Premises are the statements it starts from.",
+ "errors": {
+  "check-as-p": {
+   "means": "A line may sound odd, so you blamed a premise.",
+   "next": "Ask which line is false, and how you know."
+  },
+  "check-as-s": {
+   "means": "A conclusion can look wrong while the step is fine.",
+   "next": "Suppose both lines are true. Can the conclusion still be false?"
+  },
+  "check-as-n": {
+   "means": "A true conclusion can hide a broken step or a false premise.",
+   "next": "Check each line, and then the step."
+  },
+  "props-the-end": {
+   "means": "This says the conclusion again or adds to it, perhaps because the conclusion is what you want.",
+   "next": "Find the line that the reader asked about."
+  },
+  "props-the-other-line": {
+   "means": "This supports a line that the reader accepts already, perhaps because it is easy to show.",
+   "next": "Read the doubt again. Which words does it take up?"
+  }
+ },
+ "tasks": {
+  "step-or-premise": {
+   "title": "Step or premise?",
+   "about": "This checks that you can tell a broken step from a false premise."
+  },
+  "hold-up-the-weak-one": {
+   "title": "Support the weak line",
+   "about": "This checks that you can support the premise that a reader doubts."
+  },
+  "three-lines-then-a-text": {
+   "title": "Three lines, then text",
+   "materials": "paper and pencil",
+   "setup": "Your material:\n{t}",
+   "say": "Write three lines: a general rule, this case and what follows.\nCheck the step. Suppose lines 1 and 2 are true. Must line 3 be true? If not, mend the wording.\nNow play the reader. Put a question mark at the line that you would doubt first.\nWrite two sentences that support that very line: a count, a source or a case.\nWrite it all as a paragraph. You may begin with line 3.\nCheck three marks:\nLines 1 and 2 can be found in your text.\nThe support stands beside the doubted line.\nLine 3 has no new word that is not in line 1 or 2.",
+   "watch": [
+    {
+     "see": "If line 1 begins with “everybody” or “always.”",
+     "means": "One case can break it.",
+     "next": "Make it smaller, and see whether line 3 still follows."
+    },
+    {
+     "see": "If line 3 says more than lines 1 and 2.",
+     "means": "Something is missing.",
+     "next": "Write the missing line, and ask whether it is true."
+    },
+    {
+     "see": "If your support is about line 3.",
+     "means": "That is the most common mix-up.",
+     "next": "Read the line with the question mark again."
+    },
+    {
+     "see": "If your paragraph sounds stiff.",
+     "means": "Three lines are a skeleton.",
+     "next": "Leave out what every reader knows, and keep what is doubted."
+    }
+   ]
+  },
+  "break-the-step": {
+   "title": "Break the step",
+   "materials": "paper and pencil",
+   "setup": "A step:\n“{s}”",
+   "say": "Draw one circle for each group in line 1, and see how they lie.\nFind a case where lines 1 and 2 are true and line 3 is false. One possible case:\n{c}.\nWrite it as a sentence: “Take …: it is …, but it is not …”\nMend the argument in one of two ways. Change line 2 so that the step holds, or make line 3 smaller.\nWrite your own broken argument of the same kind about another subject. Let somebody find the case.\nCheck two marks:\nYour case really makes lines 1 and 2 true.\nYour mended step has no such case any more.",
+   "watch": [
+    {
+     "see": "If your case makes line 1 false.",
+     "means": "You have attacked a premise, not the step.",
+     "next": "Keep line 1 true and look again."
+    },
+    {
+     "see": "If the conclusion is true and you stopped there.",
+     "means": "A broken step can end at a true sentence.",
+     "next": "Look for another case with the same first two lines."
+    },
+    {
+     "see": "If your circles overlap only in part.",
+     "means": "That is what “some” looks like.",
+     "next": "Put the case into each part in turn."
+    },
+    {
+     "see": "If you cannot find a case.",
+     "means": "Perhaps the step holds.",
+     "next": "Say why it must hold, which is worth as much."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "check": "What is wrong with this argument, if anything? Tap one. Then tap the check mark.",
+  "check.p": "if both lines were true, the conclusion would follow; but one of them is not true",
+  "check.s": "even if both lines are true, the conclusion could be false",
+  "check.n": "both lines are true, and the conclusion must be true with them",
+  "check.p1": "Not all birds can fly, and the penguin shows it.",
+  "check.s1": "Two kinds can both be animals without being the same.",
+  "check.n1": "The rule is true for all triangles, so for this one, too.",
+  "check.p2": "Whales are mammals and breathe air.",
+  "check.s2": "Many cold days are dry.",
+  "check.n2": "Rule and case are both true.",
+  "check.p3": "Rivers flow downhill in any direction; the Nile flows north.",
+  "check.s3": "“Some” leaves room for poems without rhyme.",
+  "check.n3": "What no mammal has, a bat does not have either.",
+  "check.p4": "“Family” itself shows that the rule is false; it is a noun.",
+  "check.s4": "Scorpions have eight legs as well and are no spiders.",
+  "check.n4": "The rule goes from square to sides, and so does the step.",
+  "check.p5": "Copper does not; the rule holds only for some metals.",
+  "check.s5": "Other poems can have fourteen lines, too.",
+  "check.n5": "Both lines are true, and the cube falls under the rule.",
+  "check.p6": "He wrote poems as well, so the first line is false.",
+  "check.s6": "A clock can also stop for other reasons.",
+  "check.n6": "The rule is true, and 70 fits it.",
+  "check.p7": "Bats can see; only the saying calls them blind.",
+  "check.s7": "Other birds hunt at night, too.",
+  "check.n7": "Closer than closer is closer still.",
+  "check.p8": "There are cold deserts; the first line is false.",
+  "check.s8": "Guests may have been given one as well.",
+  "check.n8": "Ten is after nine, so no ferry is left.",
+  "check.p9": "The heart is a muscle.",
+  "check.s9": "The gold ones and the fake ones may be different coins.",
+  "check.n9": "Twelve minus two is ten.",
+  "check.p10": "February itself has 28 or 29.",
+  "check.s10": "There may be medals for second place, too.",
+  "check.n10": "The rule holds, and 13 falls under it.",
+  "check.p11": "Spiders are not insects; they have eight legs.",
+  "check.s11": "Nothing is said about those who are not fish.",
+  "check.n11": "The rule is given, and two years are more than one.",
+  "prop.i1": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i1.why": "The doubt is about line 2, Ana’s training.",
+  "prop.i2": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i2.why": "The doubt is about line 1, the rule.",
+  "prop.i3": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i3.why": "The reader doubts what the box is made of.",
+  "prop.i4": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i4.why": "The reader doubts that such boxes break.",
+  "prop.i5": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i5.why": "The doubt is about who wrote it.",
+  "prop.i6": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i6.why": "The doubt is about the rule.",
+  "prop.i7": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i7.why": "The reader doubts that they need shade.",
+  "prop.i8": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i8.why": "The reader doubts that the bed has no shade.",
+  "prop.i9": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i9.why": "The doubt is about where he was.",
+  "prop.i10": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i10.why": "The reader asks about the first line.",
+  "prop.i11": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i11.why": "The reader doubts the number.",
+  "prop.i12": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i12.why": "The doubt is about line 2.",
+  "prop.i13": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i13.why": "The reader doubts the limit.",
+  "prop.i14": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i14.why": "The reader doubts that 95 will be there.",
+  "prop.i15": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i15.why": "The reader asks about line 2.",
+  "prop.i16": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i16.why": "The reader asks about the meaning of “fair.”",
+  "prop.i17": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i17.why": "The reader doubts what is on the door. A test tells it, and a professional does the work.",
+  "prop.i18": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i18.why": "The doubt is about the end of the concert.",
+  "prop.i19": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i19.why": "The doubt is about the last train.",
+  "prop.i20": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i20.why": "The doubt is about which one is heavier.",
+  "prop.i21": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i21.why": "Here the step fails, so the conclusion has to shrink.",
+  "prop.i22": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i22.why": "The doubt is about line 2, that Leo broke it.",
+  "prop.i23": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i23.why": "The doubt is about the rule.",
+  "prop.i24": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i24.why": "The doubt is about what it is made of.",
+  "prop.i25": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i25.why": "The doubt is about line 1.",
+  "prop.i26": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i26.why": "The doubt is about line 2.",
+  "prop.i27": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i27.why": "The doubt is about line 2.",
+  "prop.i28": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i28.why": "The reader asks how line 2 is known.",
+  "prop.i29": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i29.why": "The reader doubts line 1; granting a little mends it.",
+  "prop.i30": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i30.why": "The doubt is about whose ladder it is."
+ }
+}

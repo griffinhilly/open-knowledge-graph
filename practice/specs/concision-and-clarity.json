@@ -1,0 +1,912 @@
+{
+ "topic": "concision-and-clarity",
+ "learner": "self",
+ "understand": {
+  "test": "take a word out; if nothing is lost for this reader, leave it out; if a fact, a limit or a doubt is lost, put it back",
+  "sources": "common ballast: saying a thing twice (free gift), empty openings (It is a fact that), a verb hidden in a noun (make a decision: decide), words that only stretch (in the event that: if)",
+  "keep": "words such as “seemed,” “about,” “only,” “nearly” can carry the truth of the sentence",
+  "clear": "short is not the same as clear: “He told him he was late” is short, and we do not know who was late",
+  "purpose": "talk, letters of comfort and stories may take more words; the test is always what the reader loses",
+  "pair": "set phrases such as “null and void” live on in law; outside law one word is enough",
+  "there": "“There is a fly in my soup” is good English; “There are many people who think” can often be shortened to “Many people think”"
+ },
+ "can": {
+  "weigh": {
+   "claim": "recognize",
+   "does": "decides whether a word can go, must stay or can be swapped for a verb"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "finds the short version that says the same"
+  },
+  "telegram": {
+   "claim": "produce",
+   "does": "shortens a message to a fixed number of words and names what was lost"
+  },
+  "unclear": {
+   "claim": "transfer",
+   "does": "mends short sentences that are not clear"
+  }
+ },
+ "errors": {
+  "cuts-a-word-that-works": {
+   "looks": "wants to cut words that carry something",
+   "suggests": "they are small or soften the sentence",
+   "next": "Read it without them: is it still true, and does it say as much?"
+  },
+  "keeps-ballast": {
+   "looks": "keeps words that say nothing new",
+   "suggests": "the sentence sounds fuller with them",
+   "next": "Say the sentence without them and listen for what is missing."
+  },
+  "sees-a-hidden-verb-where-none-is": {
+   "looks": "takes the words for a verb hidden in a noun",
+   "suggests": "a long phrase stands there",
+   "next": "Look for a noun that could be the verb: decision, decide."
+  },
+  "loses-a-fact": {
+   "looks": "takes a short version that has lost something",
+   "suggests": "it is the shortest",
+   "next": "Check who, what, when, how many and how sure, one by one."
+  },
+  "keeps-the-long-way": {
+   "looks": "takes a version that still says things twice",
+   "suggests": "it sounds complete",
+   "next": "Underline the words that say something new."
+  }
+ },
+ "tasks": [
+  {
+   "id": "cut-keep-or-turn",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "weigh",
+    "groups": {
+     "g": "Cut them: nothing is lost",
+     "k": "Keep them: a fact, a limit or a doubt would be lost",
+     "v": "Turn them into one verb: it hides in the noun"
+    },
+    "items": [
+     {
+      "t": "The winners each get a FREE gift.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The bridge is open to walkers ONLY.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The team MADE A DECISION to stay.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "IT IS A FACT THAT whales breathe air.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "She SEEMED TO recognize me.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "We will CARRY OUT AN INSPECTION OF the roof.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "ABOUT forty people came.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The two rivers join TOGETHER at the old mill.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The storm CAUSED DAMAGE TO two sheds.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "We met at 7 p.m. IN THE EVENING.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "Ms. Ito GAVE AN EXPLANATION OF the rules.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "Water boils at 100 degrees Celsius AT SEA LEVEL.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The box was square IN SHAPE.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The medicine helped SOME patients.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The two clubs CAME TO AN AGREEMENT.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "The path is safe IN DRY WEATHER.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "IN MY OPINION, I think that we should go.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The council HELD A DISCUSSION ABOUT the park.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "They plan IN ADVANCE for the trip.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "She has NEARLY finished the wall.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "Our guests MADE A COMPLAINT ABOUT the noise.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "Each AND EVERY seat was taken.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The new lamp LED TO AN IMPROVEMENT OF the light.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "The key is under the THIRD pot.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "After an hour they returned BACK to the village.",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "He said that he MIGHT come.",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "Please MAKE A CHOICE between tea and juice.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "The reason is BECAUSE OF THE FACT that the lock is broken.",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The shop is closed on the FIRST Monday of the month.",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The dog GAVE A BARK at the mail truck.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "At this point IN TIME we have no news.",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "k": "keeps-ballast",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "Two of the letters were UNSIGNED.",
+      "g": "k",
+      "w": "k11",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The class DID A COUNT OF the birds.",
+      "g": "v",
+      "w": "v11",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "k": "keeps-ballast"
+      }
+     },
+     {
+      "t": "The baker MADE A CAKE for the fair.",
+      "g": "k",
+      "w": "k12",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     },
+     {
+      "t": "The mayor GAVE A KEY TO each child.",
+      "g": "k",
+      "w": "k13",
+      "e": {
+       "g": "cuts-a-word-that-works",
+       "v": "sees-a-hidden-verb-where-none-is"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shortest-that-says-it-all",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "short",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“In the event that it rains, we will move the party indoors.”",
+      "a": "If it rains, we will move the party indoors.",
+      "no": {
+       "We will move the party indoors.": "loses-a-fact",
+       "If it rains, we will move indoors.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“There were about thirty children who were waiting outside in front of the door.”",
+      "a": "About thirty children were waiting outside the door.",
+      "no": {
+       "Thirty children were waiting outside.": "loses-a-fact",
+       "The children were waiting outside the door.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The doctor said that the cut would probably heal within a period of one week.”",
+      "a": "The doctor said that the cut would probably heal within a week.",
+      "no": {
+       "The doctor said that the cut would heal within a week.": "loses-a-fact",
+       "The doctor said that the cut would probably heal.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“We regret to inform you of the fact that the last bus has already left.”",
+      "a": "We are sorry: the last bus has left.",
+      "no": {
+       "We are sorry: the last bus of the day will leave soon.": "loses-a-fact",
+       "We regret to inform you that the last bus has already left.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“My sister, who is older than me, is a person who repairs bikes.”",
+      "a": "My older sister repairs bikes.",
+      "no": {
+       "My sister repairs bikes.": "loses-a-fact",
+       "My sister is older than me, and she is somebody who repairs bikes.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“He made an attempt to open the jar, but he was not successful in doing so.”",
+      "a": "He tried to open the jar but failed.",
+      "no": {
+       "He tried to open the jar.": "loses-a-fact",
+       "He made an attempt to open the jar, but the attempt that he made failed.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sign: “Visitors are kindly requested to refrain from the feeding of the ducks.”",
+      "a": "Please do not feed the ducks.",
+      "no": {
+       "Please mind the ducks.": "loses-a-fact",
+       "Visitors, please refrain from giving any food to the ducks.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The two halves are exactly identical to each other in every way.”",
+      "a": "The two halves are identical.",
+      "no": {
+       "The halves look alike.": "loses-a-fact",
+       "The two halves are exactly identical in every single way.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“She only sings at home.” The writer means: she sings nowhere else.",
+      "a": "She sings only at home.",
+      "no": {
+       "Only she sings at home.": "loses-a-fact",
+       "She sings at home.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“It was the opinion of the majority of the members that the fee was too high.”",
+      "a": "Most members thought that the fee was too high.",
+      "no": {
+       "Members thought that the fee was high.": "loses-a-fact",
+       "Most members thought about the fee.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The reason why I am late is due to the fact that I missed the train.”",
+      "a": "I am late because I missed the train.",
+      "no": {
+       "I am late, and I missed the train.": "loses-a-fact",
+       "I am late and missed the train.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Tom told Ben he had the wrong key.” It is short, but we cannot tell who had it.",
+      "a": "“You have the wrong key,” Tom told Ben.",
+      "no": {
+       "Tom told Ben about the wrong key.": "loses-a-fact",
+       "Tom told Ben he had a wrong key.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Lifeguard on duty from May to September, except when it is windy.”",
+      "a": "nothing that changes when a guard is there",
+      "no": {
+       "“except when it is windy”; it makes the sign too long": "loses-a-fact",
+       "only the word “duty,” so that the rest can stay": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A friend’s note: “I am so, so sorry about your cat. I keep thinking of her on the warm wall.”",
+      "a": "A letter of comfort may say more than its facts.",
+      "no": {
+       "Notes should be no longer than one line.": "loses-a-fact",
+       "The writer should say “very, very” instead, since it is longer.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The museum is currently closed at the present time for repairs.”",
+      "a": "The museum is closed for repairs.",
+      "no": {
+       "The museum is closed.": "loses-a-fact",
+       "The museum needs repairs.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I think that maybe we could possibly try to perhaps begin a little earlier.”",
+      "a": "Could we begin a little earlier?",
+      "no": {
+       "We begin earlier.": "loses-a-fact",
+       "I think that maybe we could possibly begin a little earlier.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“She walked slowly and without hurry through the empty hall, in which there was nobody.”",
+      "a": "She walked slowly through the empty hall.",
+      "no": {
+       "She walked through the hall.": "loses-a-fact",
+       "She walked slowly through the hall.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The parcel was delivered by somebody to the wrong house.”",
+      "a": "The parcel went to the wrong house.",
+      "no": {
+       "Somebody delivered the parcel to the house that it was meant for.": "loses-a-fact",
+       "The parcel was delivered to the wrong house by a person who is not known.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“In spite of the fact that he was tired, he went on.”",
+      "a": "Although he was tired, he went on.",
+      "no": {
+       "He was tired, and because of that he went on.": "loses-a-fact",
+       "In spite of the fact that he was a tired man, he still went on.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Dogs that are not on a leash are not allowed on the beach.”",
+      "a": "Dogs must be on a leash on the beach.",
+      "no": {
+       "Dogs are not allowed on the beach, whether on a leash or not.": "loses-a-fact",
+       "Dogs that do not have a leash on are not allowed to go on the beach.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The committee has the ability to make changes to the rules.”",
+      "a": "The committee can change the rules.",
+      "no": {
+       "The committee changed the rules.": "loses-a-fact",
+       "The committee is able to make changes to the rules that there are.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Report: “Of the 12 lamps, 3 were found to be broken, which means that 9 of them were not broken.”",
+      "a": "Of the 12 lamps, 3 were broken.",
+      "no": {
+       "Some lamps were broken.": "loses-a-fact",
+       "Of the 12 lamps, 3 were broken, and the other 9 of them were not broken.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Basically, what happened was that the rope broke.”",
+      "a": "The rope broke.",
+      "no": {
+       "It broke.": "loses-a-fact",
+       "What basically happened was that the rope got broken.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“He is a man who never forgets a face.”",
+      "a": "No: “he” already tells us it is a man.",
+      "no": {
+       "Yes: now we no longer know what he remembers.": "loses-a-fact",
+       "Yes: we do not know what kind of person he is.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The water rose quickly, quickly, up the stairs, up the walls.”",
+      "a": "It makes the reader feel the water coming.",
+      "no": {
+       "It gives the exact speed of the water.": "loses-a-fact",
+       "It shows that long sentences are always better in stories.": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Bring a coat, a hat, gloves, and a scarf, because it will be cold, since the temperature is going to be low.”",
+      "a": "Bring a coat, a hat, gloves and a scarf; it will be cold.",
+      "no": {
+       "Bring a coat, because it will be cold.": "loses-a-fact",
+       "Bring a coat, a hat and gloves; it may be cold.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The results are not without importance.”",
+      "a": "It may stay, or become “The results are fairly important.”",
+      "no": {
+       "It must become “The results are not important,” which says the same in fewer words.": "loses-a-fact",
+       "It should become “It is not the case that the results are without any importance.”": "keeps-the-long-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Due to the heavy rain that fell, the game that was planned for Sunday was canceled.”",
+      "a": "Sunday’s game was canceled because of heavy rain.",
+      "no": {
+       "The game was canceled because of the weather.": "loses-a-fact",
+       "A game was canceled because of heavy rain.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Ada and Mia met her aunt at the station.”",
+      "a": "Ada and Mia met Mia’s aunt at the station.",
+      "no": {
+       "They met their aunt at the station.": "loses-a-fact",
+       "Ada and Mia met an aunt at the station.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I am writing this letter in order to ask you whether the pool will be open in May.”",
+      "a": "Will the pool be open in May?",
+      "no": {
+       "Will the pool be open?": "loses-a-fact",
+       "I am writing you this letter to ask you about whether the pool will be open during May.": "keeps-the-long-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-cost-money",
+   "can": "telegram",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“Dear Grandma, I just wanted to let you know that because of the snow the train is not running, and so I will be coming on Tuesday instead of Monday, at the same time, and please could you tell Uncle Raj not to wait at the station.”",
+      "n": "12"
+     },
+     {
+      "m": "“Hello everybody, this is to inform you that the key to the music room, which was lost last week, has been found again, and that it is now hanging on the hook next to the office door, where it always used to hang.”",
+      "n": "10"
+     },
+     {
+      "m": "“I would like to order some paint, namely three cans of the blue one, not the light blue but the dark blue, and I would need them at the latest by Friday, since we begin to paint on Saturday.”",
+      "n": "10"
+     },
+     {
+      "m": "“We have arrived safely, although the boat was four hours late, and everybody is well except for Omar, who has a cold, and we are staying at the small hotel by the harbor, not at the big one.”",
+      "n": "14"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "imagine a message where you pay for every word | your message: {m} | you may use {n} words",
+   "ask": "underline what the reader must know: who, what, when, where | write the message; leave out greetings and small words | count | now write a normal short note of one or two sentences with the same facts | lay the three side by side: which facts did the message lose? which of them does the reader need? | check: could the reader do the right thing with your message alone?",
+   "watch": [
+    {
+     "see": "you are over the limit",
+     "means": "look for a pair that says one thing",
+     "next": "“not running” can go if “coming Tuesday” is there"
+    },
+    {
+     "see": "the reader could misread it",
+     "means": "too short",
+     "next": "spend one more word at that place and save one elsewhere"
+    },
+    {
+     "see": "you lost a “not” or “except”",
+     "means": "that turns the message round",
+     "next": "put it back before anything else"
+    },
+    {
+     "see": "the message sounds rude",
+     "means": "that is the price of the form",
+     "next": "the short note can be polite again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "short-but-foggy",
+   "can": "unclear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“She told her it was hers.”",
+      "b": "“Meet there at the usual time.”",
+      "c": "“The one behind it works.”",
+      "k": "who, where, when, which one"
+     },
+     {
+      "a": "“He said he saw him first.”",
+      "b": "“No parking after the gate.”",
+      "c": "“Turn it until it stops.”",
+      "k": "who, in which direction, what"
+     },
+     {
+      "a": "“They sent it back.”",
+      "b": "“Use the small one only if needed.”",
+      "c": "“It starts earlier now.”",
+      "k": "who, which one, needed for what, since when"
+     },
+     {
+      "a": "“Ask him about hers.”",
+      "b": "“Closed Mondays and holidays except the first.”",
+      "c": "“Same as last time, but more.”",
+      "k": "who, the first what, how much"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "three short sentences: {a} {b} {c}",
+   "ask": "for each write two ways to understand it, or two things that a stranger cannot know (here: {k}) | write each again so that only one reading is left; use as few words as you can, but no fewer | count: how many words did clearness cost? | make up one short, foggy sentence of your own and mend it | check: hand the new sentence to somebody, or read it tomorrow, and ask what it means",
+   "watch": [
+    {
+     "see": "you see only one meaning",
+     "means": "you have made up the missing part yourself",
+     "next": "ask: how would I know that from the words?"
+    },
+    {
+     "see": "your mended sentence has three clauses",
+     "means": "you have explained too much",
+     "next": "keep the one fact that closes the wrong reading"
+    },
+    {
+     "see": "you added “really” or “exactly”",
+     "means": "they do not name anything",
+     "next": "put in a name, a number or a place"
+    },
+    {
+     "see": "a friend would understand the short one",
+     "means": "true, because a friend knows the rest",
+     "next": "write it for somebody who does not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cutting a whole text by a third": "revision-strategies",
+  "cutting on a notice or page": "minimalism-and-clarity",
+  "active and passive": "active-voice-rhetorical-effect"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
+  "https://writingcenter.unc.edu/tips-and-tools/qualifiers/",
+  "the message paid for by the word is a made-up setting",
+  "all sentences invented; plain reasoning"
+ ],
+ "lines": {
+  "weigh": "What should an editor do with the words in capitals?",
+  "weigh.g": "the sentence says just the same without them",
+  "weigh.k": "without them the sentence says something else, or less",
+  "weigh.v": "the noun holds a verb that can do the work alone",
+  "weigh.g1": "A gift costs nothing anyway, so “free” adds nothing.",
+  "weigh.k1": "Without “only,” cars would seem to be allowed.",
+  "weigh.v1": "The verb “decide” hides in “made a decision.”",
+  "weigh.g2": "“Whales breathe air” already states it as a fact.",
+  "weigh.k2": "Without “seemed to,” you claim that she did recognize me.",
+  "weigh.v2": "The verb “inspect” hides in “carry out an inspection of.”",
+  "weigh.k3": "Without “about,” the number would seem exact.",
+  "weigh.g3": "The verb “join” already means coming together.",
+  "weigh.v3": "The verb “damage” hides in “caused damage to.”",
+  "weigh.g4": "The “p.m.” already says that the time is after noon.",
+  "weigh.v4": "The verb “explain” hides in “gave an explanation of.”",
+  "weigh.k4": "High in the mountains, water boils at a lower temperature.",
+  "weigh.g5": "A square is a shape, so “in shape” adds nothing.",
+  "weigh.k5": "Without “some,” readers would think all patients were helped.",
+  "weigh.v5": "The verb “agree” hides in “came to an agreement.”",
+  "weigh.k6": "Without these words, the sentence would promise too much.",
+  "weigh.g6": "“I think” already says whose view it is.",
+  "weigh.v6": "The verb “discuss” hides in “held a discussion about.”",
+  "weigh.g7": "Planning always comes before the thing you plan.",
+  "weigh.k7": "Without “nearly,” the wall would be finished.",
+  "weigh.v7": "The verb “complain” hides in “made a complaint about.”",
+  "weigh.g8": "Each already means all of them, one by one.",
+  "weigh.v8": "The verb “improve” hides in “led to an improvement of.”",
+  "weigh.k8": "Without “third,” you would not know which pot to lift.",
+  "weigh.g9": "“Returned” already says that they came back.",
+  "weigh.k9": "Without “might,” it sounds like a promise.",
+  "weigh.v9": "The verb “choose” hides in “make a choice.”",
+  "weigh.g10": "“The reason is that” says it all.",
+  "weigh.k10": "Without “first,” the shop would be closed every Monday.",
+  "weigh.v10": "The verb “bark” hides in “gave a bark.”",
+  "weigh.g11": "“At this point” already means time here.",
+  "weigh.k11": "Without “unsigned,” the sentence has lost its news.",
+  "weigh.v11": "The verb “count” hides in “did a count of.”",
+  "short.i1": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i1.why": "“If” does the work of four words. The rain and the party both have to stay.",
+  "short.i2": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i2.why": "“About” must stay: nobody counted.",
+  "short.i3": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i3.why": "“A period of” says nothing. “Probably” was the doctor’s word.",
+  "short.i4": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i4.why": "The regret and the news both stay.",
+  "short.i5": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i5.why": "“Older” holds a fact and fits before the noun.",
+  "short.i6": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i6.why": "Two verbs, “tried” and “failed,” carry the sentence.",
+  "short.i7": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i7.why": "It is polite, and one knows at once what not to do.",
+  "short.i8": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i8.why": "Identical means the same in every way. “Alike” is weaker.",
+  "short.i9": "Which version is as short and leaves no doubt?",
+  "short.i9.why": "“Only” stands right before the thing it limits.",
+  "short.i10": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i10.why": "“Most” and “too” are needed, and “thought” is the verb inside “opinion.”",
+  "short.i11": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i11.why": "“Because” holds the reason in one word.",
+  "short.i12": "Which version is clear?",
+  "short.i12.why": "A few more or fewer words do not matter here; the reader must know who.",
+  "short.i13": "The painter wants to cut the sign. What can go?",
+  "short.i13.why": "Each part tells a swimmer something they need.",
+  "short.i14": "What would an editor who cuts “so, so” overlook?",
+  "short.i14.why": "The doubled word does its work here: it lets the friend hear a voice.",
+  "short.i15": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i15.why": "“Is” already says now. The reason is new and stays.",
+  "short.i16": "The writer wants to suggest it politely. Which version does that?",
+  "short.i16.why": "One polite word is enough. The order in “We begin earlier” is no longer a suggestion.",
+  "short.i17": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i17.why": "Slowly and without hurry are one thing, empty and nobody another.",
+  "short.i18": "You do not know who brought it. Which version is best?",
+  "short.i18.why": "“By somebody” tells nothing. The wrong house is the news.",
+  "short.i19": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i19.why": "“Although” keeps the contrast; “because of that” turns it into a reason.",
+  "short.i20": "Which is the shortest version that means the same? Tap one. Then tap the check mark.",
+  "short.i20.why": "The sign is about the leash. A sign that shuts out all dogs forbids more.",
+  "short.i21": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i21.why": "“Can” keeps the ability. “Changed” tells of the past.",
+  "short.i22": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i22.why": "Everybody can work out the nine. The numbers 12 and 3 have to stay.",
+  "short.i23": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i23.why": "Three words hold the event.",
+  "short.i24": "An editor writes: “He never forgets a face.” Has anything been lost?",
+  "short.i24.why": "Nothing new stood in “is a man who.”",
+  "short.i25": "This line stands in a story. Why may the repeating stay?",
+  "short.i25.why": "Repeating can be ballast in a report and a tool in a story. Ask what it does.",
+  "short.i26": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i26.why": "The list tells what to pack. “Cold” and “low temperature” are the same reason.",
+  "short.i27": "The writer means exactly: quite important, but said with care. What should happen?",
+  "short.i27.why": "“Not without” tones the claim down. The shorter “not important” would turn it round.",
+  "short.i28": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i28.why": "Day and reason stay. Rain always falls, and a canceled game was planned.",
+  "short.i29": "Short, but whose aunt? Which version mends it?",
+  "short.i29.why": "Clear comes before short. The name costs one word and ends the doubt.",
+  "short.i30": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i30.why": "The reader sees that it is a letter. The question alone does the work, with the month.",
+  "weigh.k12": "A cake is a thing. No verb hides in the word, and the cake is the news.",
+  "weigh.k13": "A key is a thing. No verb hides in the word, and without it nobody knows what the children got."
+ }
+}

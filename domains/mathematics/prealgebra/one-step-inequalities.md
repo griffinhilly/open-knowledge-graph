@@ -24,61 +24,81 @@ status: validated
 # One-Step Inequalities
 
 ## Core Idea
-An inequality uses symbols (<, >, <=, >=) to show that one expression is less than, greater than, or not equal to another. Solving a one-step inequality uses the same inverse operations as solving a one-step equation, with one critical exception: when you multiply or divide both sides by a negative number, you must reverse the inequality sign. The solution to an inequality is not a single number but a set of numbers, represented on a number line with a ray. For example, x + 3 > 7 gives x > 4, meaning every number greater than 4 is a solution.
+An inequality compares two sides. The sign < means less than, > means greater than, and ≤ and ≥ allow “equal to” as well.
+
+You solve it like an equation: for x + 3 > 7, take 3 away and get x > 4. The solution is a whole stretch of the number line, not one number. If you multiply or divide both sides by a negative number, the sign turns: −2x < 10 gives x > −5.
 
 ## How It's Best Learned
-Start by connecting to equations — solve x + 3 = 7 to get x = 4, then ask "what if x + 3 needs to be greater than 7?" Test specific values to verify the solution. Teach number line graphing with open vs. closed circles (strict vs. inclusive). Introduce the sign-flip rule with a concrete example: if 2 < 5, then −2 > −5 (multiplying by −1 reverses the order). Test the sign-flip with substitution.
+1. Solve x + 3 = 7 first: x = 4. This is the border for x + 3 > 7.
+2. Test a number on each side. 5 + 3 = 8 fits, but 3 + 3 = 6 does not. So x > 4.
+3. Draw it with an open circle at 4 and an arrow to the right. For ≥ the circle is filled.
+4. Write 2 < 5 and multiply both sides by −1. Now −2 > −5, so the order has turned.
+5. Solve −2x < 10. Divide by −2 and turn the sign: x > −5.
+6. Test 0: 0 < 10 is true.
+7. Write limits with signs. At least 12 is a ≥ 12, and at most 30 is w ≤ 30.
+
+If you are stuck, find the border. Then test one number on each side.
 
 ## Common Misconceptions
-- Forgetting to flip the inequality when multiplying or dividing by a negative number.
-- Using the wrong type of circle on the number line (open for <= or closed for <).
-- Shading the number line in the wrong direction — check by substituting a value from the shaded region.
+- “−4x ≥ 20 gives x ≥ −5.” Dividing by −4 turns the sign, so x ≤ −5.
+- “3x < −12 gives x > −4, because of the minus.” You divide by 3, which is positive: x < −4.
+- “x > 4 means 5, 6, 7 and so on.” It also means 4.1 and 4.001.
+- “At least 12 means more than 12.” The number 12 is allowed too: a ≥ 12.
+- “Draw an open circle for ≤.” The border belongs to it, so fill the circle.
 
 ## Questions
 
 ```yaml
-- question: "Solve: −4x ≥ 20. What is the correct solution?"
+- question: "What are the solutions of −5x ≥ 30?"
   type: multiple-choice
   options:
-    - "x ≥ −5"
-    - "x ≤ −5"
-    - "x ≥ 5"
-    - "x ≤ 5"
-  answer: 1
-  explanation: "Dividing both sides by −4 requires flipping the inequality sign: ≥ becomes ≤. So −4x ≥ 20 becomes x ≤ −5. Verify: try x = −6 (satisfies x ≤ −5): −4(−6) = 24 ≥ 20 ✓. Try x = −4 (does not satisfy x ≤ −5): −4(−4) = 16 ≥ 20? No ✗. The most common error is forgetting to flip the sign, producing the wrong answer x ≥ −5."
-
-- question: "Which number line graph correctly represents the solution to x + 5 < 9?"
-  type: multiple-choice
-  options:
-    - "Closed circle at 4, shaded to the right"
-    - "Open circle at 4, shaded to the right"
-    - "Open circle at 4, shaded to the left"
-    - "Closed circle at 14, shaded to the left"
+    - "x ≥ −6"
+    - "x ≤ 6"
+    - "x ≤ −6"
+    - "x ≥ 6"
   answer: 2
-  explanation: "Solving: x + 5 < 9 → x < 4. The solution is all numbers less than 4, which means shading to the left of 4. The inequality is strict (< not ≤), so 4 itself is NOT included — use an open circle. A closed circle would incorrectly include 4; shading to the right would represent x > 4, the opposite of the correct solution."
+  explanation: "Dividing by −5 turns the sign. Test −7: 35 ≥ 30 is true. Test 0: 0 ≥ 30 is false."
 
-- question: "When solving an inequality, multiplying both sides by a negative number does not change the direction of the inequality sign."
+- question: "Which picture shows x + 5 < 9?"
+  type: multiple-choice
+  options:
+    - "open circle at 4, to the left"
+    - "filled circle at 4, to the left"
+    - "open circle at 4, to the right"
+    - "open circle at 14, to the left"
+  answer: 0
+  explanation: "It means x < 4. The number 4 does not fit, so the circle is open. Smaller numbers lie to the left."
+
+- question: "Multiplying both sides by a negative number leaves the sign as it is."
   type: true-false
   answer: false
-  explanation: "Multiplying or dividing both sides by a negative number always reverses the inequality direction. The reason: multiplying by −1 reflects all numbers across zero on the number line, reversing their order. For example, 2 < 5, but multiplying both by −1 gives −2 > −5. Since inequalities describe left-right order on the number line, this reflection flips every 'greater than' to 'less than' and vice versa. This rule has no counterpart in equations and is the single most common error when solving inequalities."
+  explanation: "2 < 5, but −2 > −5. The order on the number line turns around."
 
-- question: "The solution to an inequality like x − 3 > 7 is a set of infinitely many numbers, not a single value."
+- question: "x − 3 > 7 has more solutions than you can count."
   type: true-false
   answer: true
-  explanation: "Solving x − 3 > 7 gives x > 10. Every number greater than 10 satisfies this — 10.001, 11, 100, 1,000,000, and infinitely many others. This is a fundamental difference from equations: x − 3 = 7 has exactly one solution (x = 10), while x − 3 > 7 describes an infinite range. The solution is represented as a ray on the number line (starting at an open circle at 10, shading right), not a single point."
+  explanation: "It means x > 10: 10.1, 11, 100 and so on."
 
-- question: "Explain why the inequality sign must reverse when you multiply or divide both sides by a negative number. Use the number line to justify your answer."
+- question: "Why does the sign turn when you multiply both sides by −1? Use the number line."
   type: short-answer
-  answer: "On the number line, multiplying every number by −1 is a reflection across zero: positives become negatives and vice versa. This reflection reverses the ordering of all numbers — what was to the right is now to the left. For example, 3 is to the right of 1 (3 > 1), but after multiplying by −1, −3 is to the left of −1 (−3 < −1). Since inequalities describe this left-right ordering, the reflection flips every 'greater than' into 'less than' and vice versa. Failing to flip produces an inequality satisfied by all the wrong values."
-  explanation: "A concrete check reinforces this: start with 2 < 10, multiply both sides by −2: you get −4 and −20. Is −4 < −20? No — −4 > −20. The sign had to flip. Substitution checks like this are the best safeguard against sign-flip errors when solving inequalities."
+  answer: "Each number jumps to the other side of zero, just as far away. What was farther right is then farther left: 1 < 3, but −1 > −3."
+  explanation: "The signs < and > tell which number lies farther right. So they must turn when the order turns."
 ```
 
 ## Explainer
 
-You already know how to solve one-step equations like x + 3 = 7 by applying an inverse operation to both sides: subtract 3 from both sides to get x = 4. Inequalities work almost exactly the same way — the only difference is that instead of one precise answer, you get an entire set of answers, and you use inequality symbols (< less than, > greater than, ≤ less than or equal, ≥ greater than or equal) to describe which values qualify. For x + 3 > 7, subtract 3 from both sides to get x > 4. Every number greater than 4 is a solution — not just 5, but also 4.1, 100, or 1,000,000.
+A ride may say that you must be at least 12 years old. That is not one age but many: 12, 13, 14 and so on. With the age a, you write a ≥ 12. A statement like this is an inequality.
 
-The number line becomes your new best tool for displaying these solution sets. You learned on the integers-and-number-line that numbers increase to the right and decrease to the left. For x > 4, draw a **open circle** at 4 (to show 4 itself is not included) and shade all numbers to the right. For x ≥ 4, use a **closed (filled) circle** to show 4 is included. The open/closed circle distinction corresponds directly to the strict vs. inclusive inequality symbols: < and > exclude the endpoint, ≤ and ≥ include it. If you're ever unsure about the direction of shading, substitute a test value — pick any number from the shaded side and check that it satisfies the original inequality.
+There are four signs. The sign < means less than, and > means greater than. The signs ≤ and ≥ allow equal as well.
 
-There is one critical rule that has no counterpart in equations: **when you multiply or divide both sides by a negative number, the inequality sign flips direction**. Here's the geometric reason. On the number line, multiplying by −1 reflects every point across zero: 2 maps to −2, 5 maps to −5. This reflection reverses the ordering of all numbers. Since 2 < 5 on the original line, after the reflection −2 > −5. Whenever you apply this reflection (by multiplying or dividing by a negative), all the "greater than" relationships become "less than" and vice versa. A concrete example: to solve −3x < 12, divide both sides by −3. Because you're dividing by a negative, flip the sign: x > −4.
+Here is one example from start to end: x + 3 > 7. Take 3 from both sides, and you get x > 4. Test 5: 5 + 3 = 8, and 8 > 7 is true. Test 4: 7 > 7 is false. So 4 is the border and does not belong. On a number line, draw an open circle at 4 and an arrow to the right.
 
-You can always verify a solution by substituting a specific number. For x > −4, try x = 0: does −3(0) < 12? Yes, 0 < 12 ✓. Try x = −5: does −3(−5) < 12? That's 15 < 12, which is false ✗. So x = −5 correctly falls outside the solution set x > −4. This substitution check is your safeguard against sign-flip errors and direction-of-shading mistakes — two numbers, one inside and one outside the solution, catch both types of error at once.
+A filled circle means that the border belongs. Some books use brackets and parentheses in place of the circles.
+
+There is one new rule. When you multiply or divide both sides by a negative number, the sign turns. Look at 2 < 5. Multiply by −1, and you have −2 and −5. Now −2 > −5. The number line was mirrored at zero.
+
+For example, take −3x < 12. Divide by −3 and turn the sign: x > −4. Test 0: 0 < 12 is true. Test −5: 15 < 12 is false.
+
+The sign does not turn when you add or subtract, or when you multiply or divide by a positive number. This holds even with a negative number on the other side: 3x < −12 gives x < −4.
+
+You may also meet 6 > x. Read from the other side, it says x < 6.

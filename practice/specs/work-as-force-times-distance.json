@@ -1,0 +1,977 @@
+{
+ "topic": "work-as-force-times-distance",
+ "learner": "self",
+ "understand": {
+  "what": "work is energy handed over by a force that acts along a way",
+  "rule": "work = force × distance along the force; 1 joule = 1 newton × 1 meter",
+  "zero": "no motion, or a force square to the motion: no work",
+  "minus": "a force against the motion takes energy out: friction does negative work",
+  "who": "say who does work on what; the same box may get work from you and lose it to friction"
+ },
+ "can": {
+  "mul": {
+   "claim": "produce",
+   "does": "finds work, force or distance in F × d = W"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out work, force or distance, also when it is zero or below"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells positive, zero and negative work"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "acts out moves and decides who does work"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the hidden mistake"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "a slip in the table",
+   "next": "put your answer back into the line and check"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part only",
+   "suggests": "the other part of the number was left out",
+   "next": "take the tens and the ones both"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "leaves-out-one-force": {
+   "looks": "counts one force only",
+   "suggests": "another force is in the story too",
+   "next": "list every force before you add"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "ignores-the-direction-of-force": {
+   "looks": "multiplies force and way that are square to each other",
+   "suggests": "only a way along the force counts",
+   "next": "which way does the force point, and which way the motion?"
+  },
+  "ignores-the-direction": {
+   "looks": "leaves out the direction",
+   "suggests": "opposite directions have opposite signs",
+   "next": "choose one direction as plus"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "wk-as-p": {
+   "looks": "puts it under “it gives energy: work above zero”",
+   "suggests": "effort or a strong force is named",
+   "next": "does the thing move, and along the force?"
+  },
+  "wk-as-z": {
+   "looks": "puts it under “no work: zero”",
+   "suggests": "the force seems gentle or the thing seems to rest",
+   "next": "is there any way along the force?"
+  },
+  "wk-as-n": {
+   "looks": "puts it under “it takes energy: work below zero”",
+   "suggests": "a force that hinders is named",
+   "next": "does the thing really move against the force?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "force-times-way",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     12
+    ],
+    "b": [
+     12,
+     45
+    ],
+    "max": 600,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "joules-of-work",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "120 J",
+      "no": {
+       "40 J": "repeats-a-number",
+       "43 J": "adds-instead"
+      },
+      "show": "You push a crate with 40 N over 3 m, straight ahead."
+     },
+     {
+      "id": "i2",
+      "a": "200 J",
+      "no": {
+       "25 J": "repeats-a-number",
+       "33 J": "adds-instead"
+      },
+      "show": "You push a crate with 25 N over 8 m, straight ahead."
+     },
+     {
+      "id": "i3",
+      "a": "30 J",
+      "no": {
+       "60 J": "repeats-a-number",
+       "120 J": "divides-instead"
+      },
+      "show": "You push a crate with 60 N over 0.5 m, straight ahead."
+     },
+     {
+      "id": "i4",
+      "a": "180 J",
+      "no": {
+       "27 J": "adds-instead",
+       "15 J": "repeats-a-number"
+      },
+      "show": "You push a crate with 15 N over 12 m, straight ahead."
+     },
+     {
+      "id": "i5",
+      "a": "800 J",
+      "no": {
+       "50 J": "divides-instead",
+       "200 J": "stops-one-step-early"
+      },
+      "show": "A crane lifts a load of 20 kg by 4 m, slowly (g = 10 N/kg)."
+     },
+     {
+      "id": "i6",
+      "a": "1,500 J",
+      "no": {
+       "500 J": "stops-one-step-early",
+       "150 J": "forgets-g"
+      },
+      "show": "A crane lifts a load of 50 kg by 3 m, slowly (g = 10 N/kg)."
+     },
+     {
+      "id": "i7",
+      "a": "200 J",
+      "no": {
+       "20 J": "forgets-g",
+       "80 J": "stops-one-step-early"
+      },
+      "show": "A crane lifts a load of 8 kg by 2.5 m, slowly (g = 10 N/kg)."
+     },
+     {
+      "id": "i8",
+      "a": "18,000 J",
+      "no": {
+       "1,800 J": "forgets-g",
+       "3,000 J": "stops-one-step-early"
+      },
+      "show": "A crane lifts a load of 300 kg by 6 m, slowly (g = 10 N/kg)."
+     },
+     {
+      "id": "i9",
+      "a": "30 N",
+      "no": {
+       "1,920 N": "multiplies-instead",
+       "240 N": "repeats-a-number"
+      },
+      "show": "Pulling a sled 8 m along the snow took 240 J. The pull was along the way."
+     },
+     {
+      "id": "i10",
+      "a": "15 N",
+      "no": {
+       "84 N": "subtracts-instead",
+       "540 N": "multiplies-instead"
+      },
+      "show": "Pulling a sled 6 m along the snow took 90 J. The pull was along the way."
+     },
+     {
+      "id": "i11",
+      "a": "25 N",
+      "no": {
+       "500 N": "repeats-a-number",
+       "480 N": "subtracts-instead"
+      },
+      "show": "Pulling a sled 20 m along the snow took 500 J. The pull was along the way."
+     },
+     {
+      "id": "i12",
+      "a": "15 N",
+      "no": {
+       "75 N": "repeats-a-number",
+       "375 N": "multiplies-instead"
+      },
+      "show": "Pulling a sled 5 m along the snow took 75 J. The pull was along the way."
+     },
+     {
+      "id": "i13",
+      "a": "8 m",
+      "no": {
+       "0.12 m": "divides-the-wrong-way",
+       "1,800 m": "multiplies-instead"
+      },
+      "show": "A steady push of 15 N does 120 J of work on a cart."
+     },
+     {
+      "id": "i14",
+      "a": "4 m",
+      "no": {
+       "0.25 m": "divides-the-wrong-way",
+       "10,000 m": "multiplies-instead"
+      },
+      "show": "A steady push of 50 N does 200 J of work on a cart."
+     },
+     {
+      "id": "i15",
+      "a": "1.5 m",
+      "no": {
+       "15 m": "subtracts-instead",
+       "0.67 m": "divides-the-wrong-way"
+      },
+      "show": "A steady push of 30 N does 45 J of work on a cart."
+     },
+     {
+      "id": "i16",
+      "a": "9 m",
+      "no": {
+       "0.11 m": "divides-the-wrong-way",
+       "320 m": "subtracts-instead"
+      },
+      "show": "A steady push of 40 N does 360 J of work on a cart."
+     },
+     {
+      "id": "i17",
+      "a": "80 J",
+      "no": {
+       "320 J": "adds-opposite-forces",
+       "40 J": "halves-it"
+      },
+      "show": "You push a box 4 m with 50 N. Friction holds back with 30 N."
+     },
+     {
+      "id": "i18",
+      "a": "30 J",
+      "no": {
+       "160 J": "leaves-out-one-force",
+       "15 J": "halves-it"
+      },
+      "show": "You push a box 2 m with 80 N. Friction holds back with 65 N."
+     },
+     {
+      "id": "i19",
+      "a": "250 J",
+      "no": {
+       "200 J": "gives-the-other-part",
+       "650 J": "adds-opposite-forces"
+      },
+      "show": "You push a box 10 m with 45 N. Friction holds back with 20 N."
+     },
+     {
+      "id": "i20",
+      "a": "30 J",
+      "no": {
+       "270 J": "adds-opposite-forces",
+       "120 J": "gives-the-other-part"
+      },
+      "show": "You push a box 5 m with 30 N. Friction holds back with 24 N."
+     },
+     {
+      "id": "i21",
+      "a": "0 J",
+      "no": {
+       "200 J": "ignores-the-direction-of-force",
+       "20 J": "ignores-the-direction-of-force"
+      },
+      "show": "A waiter carries a tray of 2 kg over 10 m of level floor at steady speed (g = 10 N/kg)."
+     },
+     {
+      "id": "i22",
+      "a": "0 J",
+      "no": {
+       "30 J": "repeats-a-number",
+       "24 J": "ignores-the-direction-of-force"
+      },
+      "show": "A waiter carries a tray of 3 kg over 8 m of level floor at steady speed (g = 10 N/kg)."
+     },
+     {
+      "id": "i23",
+      "a": "−60 J",
+      "no": {
+       "20 J": "ignores-the-direction",
+       "60 J": "ignores-the-direction"
+      },
+      "show": "Friction of 20 N acts on a box that slides 3 m."
+     },
+     {
+      "id": "i24",
+      "a": "−40 J",
+      "no": {
+       "−8 J": "repeats-a-number",
+       "−80 J": "doubles-it"
+      },
+      "show": "Friction of 8 N acts on a box that slides 5 m."
+     },
+     {
+      "id": "i25",
+      "a": "−150 J",
+      "no": {
+       "−300 J": "doubles-it",
+       "15 J": "ignores-the-direction"
+      },
+      "show": "Friction of 15 N acts on a box that slides 10 m."
+     },
+     {
+      "id": "i26",
+      "a": "−24 J",
+      "no": {
+       "24 J": "ignores-the-direction",
+       "−10 J": "adds-instead"
+      },
+      "show": "Friction of 6 N acts on a box that slides 4 m."
+     },
+     {
+      "id": "i27",
+      "a": "8 m",
+      "no": {
+       "0.5 m": "turns-the-rule-round",
+       "2 m": "thinks-nothing-changes"
+      },
+      "show": "A job needs a push of 200 N over 2 m. With a machine and no friction, a push of 50 N is enough."
+     },
+     {
+      "id": "i28",
+      "a": "6 m",
+      "no": {
+       "1.5 m": "turns-the-rule-round",
+       "5 m": "adds-instead"
+      },
+      "show": "A job needs a push of 120 N over 3 m. With a machine and no friction, a push of 60 N is enough."
+     },
+     {
+      "id": "i29",
+      "a": "5 m",
+      "no": {
+       "6 m": "adds-instead",
+       "0.2 m": "turns-the-rule-round"
+      },
+      "show": "A job needs a push of 300 N over 1 m. With a machine and no friction, a push of 60 N is enough."
+     },
+     {
+      "id": "i30",
+      "a": "12 m",
+      "no": {
+       "1.33 m": "turns-the-rule-round",
+       "7 m": "adds-instead"
+      },
+      "show": "A job needs a push of 90 N over 4 m. With a machine and no friction, a push of 30 N is enough."
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-or-no-work",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wk",
+    "groups": {
+     "p": "it gives energy: work above zero",
+     "z": "no work: zero",
+     "n": "it takes energy: work below zero"
+    },
+    "items": [
+     {
+      "t": "The pull of a rope on a sled that slides forward",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The upward push of your hands on a box that you lift",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Gravity on a falling apple",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The push of a foot on a ball while they touch",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The push of a hand on a door that swings open",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A motor’s pull on an elevator going up",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Wind on the sail of a boat that runs before it",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A spring that shoots a toy forward",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The forward push on a shopping cart that rolls slowly",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Gravity on water that runs downhill",
+      "g": "p",
+      "e": {
+       "z": "wk-as-z",
+       "n": "wk-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Your push on a wall that does not move",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Your hands under a heavy box that you hold still",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Your upward hold on a bag that you carry along a level road, steadily",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The upward push of the floor on a crate that slides along",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Gravity on a ball that rolls over a level floor",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The cord of a lamp that hangs still",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A table under a book that lies there all year",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The inward pull of a string on a puck that circles at steady speed",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A rope tied to a post; nobody can move the post",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The Sun’s pull on a planet on an exactly round path",
+      "g": "z",
+      "e": {
+       "p": "wk-as-p",
+       "n": "wk-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Friction on a box that slides over a carpet",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The brakes on a bicycle that still rolls",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Gravity on a ball that is on its way up",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The drag of the air on a flying ball",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Your hands on a heavy bag that you let down gently",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Water on the hull of a boat that glides with the motor off",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A net on a ball that flies into it",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Snow on a sled that runs out on the flat",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A parachute on a jumper who sinks",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Your hand on a drawer that slides shut too fast",
+      "g": "n",
+      "e": {
+       "p": "wk-as-p",
+       "z": "wk-as-z"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-moves-with-a-book",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "hold it still at the height of your chest while you count to twenty",
+      "e": "0 J on the book: no way; your muscles still use energy, so you get tired"
+     },
+     {
+      "m": "lift it slowly from the table to a shelf or up by 50 cm",
+      "e": "weight × height: a 0.6 kg book, 6 N × 0.5 m = 3 J"
+     },
+     {
+      "m": "carry it at the same height across the room",
+      "e": "0 J by the upward push: it is square to the way"
+     },
+     {
+      "m": "slide it 1 m over the table and stop",
+      "e": "your push gives energy, friction takes the same amount: the book ends as it began, table and book a little warmer"
+     },
+     {
+      "m": "let it down slowly by 50 cm in your hands",
+      "e": "your push is up, the way is down: −3 J for a 6 N book; gravity gives 3 J"
+     }
+    ]
+   },
+   "materials": "a light book, weighed or taken as 0.6 kg; a ruler; paper and pencil",
+   "setup": "clear some space | the move: {m}",
+   "ask": "do the move | draw the book as a dot with an arrow for your force and a second arrow for the way | same way, square or opposite? | work out the joules that your force gives the book; g = 10 N/kg | compare: {e} | why does your body feel something else than the rule says?",
+   "watch": [
+    {
+     "see": "you count your tiredness as work on the book",
+     "means": "the energy went into your muscles and became heat there",
+     "next": "ask: does the book have more energy than before?"
+    },
+    {
+     "see": "you multiply force and way although they are square",
+     "means": "only the way along the force counts",
+     "next": "turn the arrows: do they share a direction?"
+    },
+    {
+     "see": "you name the force, the way and the thing",
+     "means": "that settles every case",
+     "next": "find a move in which two forces do opposite work"
+    }
+   ],
+   "safety": "a light book, held low; nobody climbs"
+  },
+  {
+   "id": "mend-the-work-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "I held the crate for an hour, so I did a lot of work on it.",
+      "e": "0 J: the crate did not move; the body used energy to keep the muscles tight"
+     },
+     {
+      "x": "A ramp saves work.",
+      "e": "without friction it is the same work: 200 N × 2 m = 400 J straight up, 100 N × 4 m = 400 J along the ramp; only the push gets smaller"
+     },
+     {
+      "x": "Friction does no work, since it moves nothing.",
+      "e": "it does negative work: 10 N against 5 m of way takes 50 J, which become heat"
+     },
+     {
+      "x": "A force of 50 N over 2 m does more work than 20 N over 6 m, since it is stronger.",
+      "e": "50 × 2 = 100 J, 20 × 6 = 120 J"
+     },
+     {
+      "x": "I carried a 10 kg pack 100 m along a level road: 100 N × 100 m = 10,000 J on the pack.",
+      "e": "the force points up and the way goes along: 0 J from the upward push; lifting it 1 m at the start took 100 × 1 = 100 J"
+     }
+    ]
+   },
+   "materials": "paper and pencil; g = 10 N/kg",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | who gave energy, and who got it?",
+   "watch": [
+    {
+     "see": "you argue with tiredness",
+     "means": "the body has its own losses",
+     "next": "ask for the energy of the thing before and after"
+    },
+    {
+     "see": "you forget which force is meant",
+     "means": "each force has its own work",
+     "next": "name the force first"
+    },
+    {
+     "see": "your numbers settle it",
+     "means": "you use the rule as a test",
+     "next": "make up a case with a small force and a lot of work"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "joules-of-work, force-times-way",
+  "new place": "five-moves-with-a-book",
+  "find the error and counterexample": "mend-the-work-claim"
+ },
+ "left_out": {
+  "how fast work is done": "power-concept",
+  "ramps and levers": "mechanical-advantage-intro",
+  "force-times-way": "bare products with a gap; the about text says: the first number is the distance in meters, the second the force in newtons, the last the work in joules"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how much work do you do?",
+  "num.i1.why": "work = force × distance: 40 × 3 = 120",
+  "num.i2": "how much work do you do?",
+  "num.i2.why": "work = force × distance: 25 × 8 = 200",
+  "num.i3": "how much work do you do?",
+  "num.i3.why": "work = force × distance: 60 × 0.5 = 30",
+  "num.i4": "how much work do you do?",
+  "num.i4.why": "work = force × distance: 15 × 12 = 180",
+  "num.i5": "how much work does it do on the load?",
+  "num.i5.why": "the force is the weight: 20 × 10 = 200; work: 200 × 4 = 800",
+  "num.i6": "how much work does it do on the load?",
+  "num.i6.why": "the force is the weight: 50 × 10 = 500; work: 500 × 3 = 1,500",
+  "num.i7": "how much work does it do on the load?",
+  "num.i7.why": "the force is the weight: 8 × 10 = 80; work: 80 × 2.5 = 200",
+  "num.i8": "how much work does it do on the load?",
+  "num.i8.why": "the force is the weight: 300 × 10 = 3,000; work: 3,000 × 6 = 18,000",
+  "num.i9": "how large was the pull?",
+  "num.i9.why": "force = work / distance: 240 / 8 = 30",
+  "num.i10": "how large was the pull?",
+  "num.i10.why": "force = work / distance: 90 / 6 = 15",
+  "num.i11": "how large was the pull?",
+  "num.i11.why": "force = work / distance: 500 / 20 = 25",
+  "num.i12": "how large was the pull?",
+  "num.i12.why": "force = work / distance: 75 / 5 = 15",
+  "num.i13": "how far does the cart go?",
+  "num.i13.why": "distance = work / force: 120 / 15 = 8",
+  "num.i14": "how far does the cart go?",
+  "num.i14.why": "distance = work / force: 200 / 50 = 4",
+  "num.i15": "how far does the cart go?",
+  "num.i15.why": "distance = work / force: 45 / 30 = 1.5",
+  "num.i16": "how far does the cart go?",
+  "num.i16.why": "distance = work / force: 360 / 40 = 9",
+  "num.i17": "how much energy of motion does the box gain?",
+  "num.i17.why": "you: 50 × 4 = 200; friction takes 30 × 4 = 120; left: 200 − 120 = 80",
+  "num.i18": "how much energy of motion does the box gain?",
+  "num.i18.why": "you: 80 × 2 = 160; friction takes 65 × 2 = 130; left: 160 − 130 = 30",
+  "num.i19": "how much energy of motion does the box gain?",
+  "num.i19.why": "you: 45 × 10 = 450; friction takes 20 × 10 = 200; left: 450 − 200 = 250",
+  "num.i20": "how much energy of motion does the box gain?",
+  "num.i20.why": "you: 30 × 5 = 150; friction takes 24 × 5 = 120; left: 150 − 120 = 30",
+  "num.i21": "how much work does the upward push of the hand do on the tray?",
+  "num.i21.why": "the hand pushes up, the way goes sideways: the upward push does no work on the tray, 0 J",
+  "num.i22": "how much work does the upward push of the hand do on the tray?",
+  "num.i22.why": "the hand pushes up, the way goes sideways: the upward push does no work on the tray, 0 J",
+  "num.i23": "how much work does friction do on the box?",
+  "num.i23.why": "force and way are opposite, so the work is below zero: −20 × 3 = −60",
+  "num.i24": "how much work does friction do on the box?",
+  "num.i24.why": "force and way are opposite, so the work is below zero: −8 × 5 = −40",
+  "num.i25": "how much work does friction do on the box?",
+  "num.i25.why": "force and way are opposite, so the work is below zero: −15 × 10 = −150",
+  "num.i26": "how much work does friction do on the box?",
+  "num.i26.why": "force and way are opposite, so the work is below zero: −6 × 4 = −24",
+  "num.i27": "over how many meters must you push now?",
+  "num.i27.why": "work stays: 200 × 2 = 400; with 50 N: 400 / 50 = 8",
+  "num.i28": "over how many meters must you push now?",
+  "num.i28.why": "work stays: 120 × 3 = 360; with 60 N: 360 / 60 = 6",
+  "num.i29": "over how many meters must you push now?",
+  "num.i29.why": "work stays: 300 × 1 = 300; with 60 N: 300 / 60 = 5",
+  "num.i30": "over how many meters must you push now?",
+  "num.i30.why": "work stays: 90 × 4 = 360; with 30 N: 360 / 30 = 12",
+  "wk.p": "every item has its own reason",
+  "wk.r1": "force and way point the same way",
+  "wk.r2": "up and up",
+  "wk.r3": "down and down",
+  "wk.r4": "the ball moves the way it is pushed",
+  "wk.r5": "the door moves along the push",
+  "wk.r6": "cable pull and way both up",
+  "wk.r7": "the boat goes with the wind",
+  "wk.r8": "the spring pushes along the way",
+  "wk.r9": "slow, but along the push",
+  "wk.r10": "the water gets lower",
+  "wk.z": "every item has its own reason",
+  "wk.r11": "force, but no way",
+  "wk.r12": "tiring for the muscles, but the box gets no energy",
+  "wk.r13": "the force points up, the way goes sideways",
+  "wk.r14": "square to the way",
+  "wk.r15": "down against sideways",
+  "wk.r16": "no way",
+  "wk.r17": "a push all year, a way of zero",
+  "wk.r18": "the pull is always square to the way",
+  "wk.r19": "however hard the pull, no way",
+  "wk.r20": "square to the way at every point",
+  "wk.n": "every item has its own reason",
+  "wk.r21": "friction points against the way",
+  "wk.r22": "they hold back while it moves on",
+  "wk.r23": "down against up",
+  "wk.r24": "always against the motion",
+  "wk.r25": "you push up while it goes down",
+  "wk.r26": "it holds the boat back",
+  "wk.r27": "the net pushes back while it gives way",
+  "wk.r28": "it slows the sled",
+  "wk.r29": "the pull is up, the way is down",
+  "wk.r30": "you push against its way",
+  "wk": "what work does the force named first do on the thing?"
+ }
+}

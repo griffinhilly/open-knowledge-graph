@@ -1,0 +1,190 @@
+{
+ "title": "Equations with several steps",
+ "intro": "You are learning to solve longer equations one step at a time and to test your answer.",
+ "errors": {
+  "thinks-one-order-is-the-only-one": {
+   "means": "Any step is allowed that treats both sides alike, not only the usual one.",
+   "next": "Ask whether the same was done to all of both sides."
+  },
+  "treats-one-side-only": {
+   "means": "Changing one side only makes the sides unequal.",
+   "next": "Write the step under both sides."
+  },
+  "mixes-up-none-and-all": {
+   "means": "A false line such as 0 = 5 means none, and a true line such as 0 = 0 means all.",
+   "next": "Ask whether the last line is true or false."
+  },
+  "takes-no-solution-as-zero": {
+   "means": "0 is a number like any other, so x = 0 is not “no solution”.",
+   "next": "Put 0 into the first equation."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "loses-the-parentheses": {
+   "means": "The number in front belongs to all of x − 1.",
+   "next": "Work out the parentheses first."
+  },
+  "joins-across-the-equals-sign": {
+   "means": "Only terms on the same side can be combined.",
+   "next": "Take 2x from both sides."
+  },
+  "takes-the-steps-out-of-order": {
+   "means": "The last thing done to x must be undone first.",
+   "next": "Multiply both sides by 2 before anything else."
+  },
+  "tests-a-part-only": {
+   "means": "Every x must be replaced in a test.",
+   "next": "Copy the first equation and replace each x."
+  },
+  "thinks-answers-are-whole": {
+   "means": "Fractions are numbers too.",
+   "next": "Put the fraction into the first equation."
+  },
+  "forgets-that-they-differ": {
+   "means": "You took the three numbers as equal, but the next number is x + 1.",
+   "next": "Write three such numbers down."
+  },
+  "leaves-a-letter-out": {
+   "means": "An unknown price or number counts each time.",
+   "next": "Say each part in words."
+  },
+  "uses-one-rate-only": {
+   "means": "Both amounts change in the same week.",
+   "next": "Make a table for both."
+  },
+  "answers-the-other-question": {
+   "means": "You gave the other value.",
+   "next": "Write what x stands for and read the question again."
+  },
+  "uses-half-of-it": {
+   "means": "Around means all four sides.",
+   "next": "Draw it and walk around."
+  },
+  "loses-a-solution": {
+   "means": "Dividing by x drops the case x = 0.",
+   "next": "Try 0 in the first equation."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "several-steps-to-x": {
+   "title": "Several steps to x",
+   "about": "This checks that you can solve an equation with several steps."
+  },
+  "where-did-it-go-wrong": {
+   "title": "Where did it go wrong?",
+   "about": "This checks that you can find the first wrong line."
+  },
+  "allowed-step-or-not": {
+   "title": "Allowed step or not?",
+   "about": "This checks that you know which steps keep an equation true."
+  },
+  "build-an-equation-backward": {
+   "title": "Build an equation backward",
+   "materials": "paper, a pencil",
+   "setup": "Your secret number is x = {x}.",
+   "say": "1. Start with x = {x}. Do to both sides, one line per step: {s}.\n2. Your last line should be {e}.\n3. Fold the paper so only that line shows.\n4. Solve it: parentheses, like terms, letters, numbers.\n5. Do you get {x} back? Test it in {e}.\nCheck: both sides are {v}.\n6. Build one with a negative number or a fraction as the secret number.\n7. Which solving step undoes which building step?",
+   "watch": [
+    {
+     "see": "If you get another number back:",
+     "means": "One step was done on one side only.",
+     "next": "Put the secret number into each line and find the first false one."
+    },
+    {
+     "see": "If the parentheses give trouble:",
+     "means": "The number in front missed one term.",
+     "next": "Draw an arrow to every term inside."
+    },
+    {
+     "see": "If your test fails but the steps look right:",
+     "means": "The test itself has a slip.",
+     "next": "Put the number in with parentheses around it."
+    },
+    {
+     "see": "If all fits:",
+     "means": "Solving is building backward.",
+     "next": "Build one that ends with x on both sides."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mult.i1": "Which next line does not follow from it? Tap one. Then tap the check mark.",
+  "mult.i1.why": "The 5 counts twice, so 10 must be taken away, not 5. The other two lead to x = 4.",
+  "mult.i2": "Which next line does not follow from it? Tap one. Then tap the check mark.",
+  "mult.i2.why": "The 3 multiplies the 4 too. Taking 5 away first is fine: 3(2x − 4) = 12.",
+  "mult.i3": "Which step is allowed? Tap one. Then tap the check mark.",
+  "mult.i3.why": "Then 3x + 3 = 15 and x = 4.",
+  "mult.i4": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "mult.i4.why": "−2 · (−3) = +6. Then x = −2.",
+  "mult.i5": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "mult.i5.why": "The minus takes away x and 2. Then 6 − x = 1 and x = 5.",
+  "mult.i6": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i6.why": "4x = 0, so x = 0. It fits: 0 + 7 = 7.",
+  "mult.i7": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i7.why": "2x + 6 = 2x + 1 gives 6 = 1, which is false for every x.",
+  "mult.i8": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i8.why": "3x − 6 + 6 = 3x is always true.",
+  "mult.i9": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i9.why": "A true line without x sets no condition on x.",
+  "mult.i10": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i10.why": "A false line cannot be made true by any x.",
+  "mult.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i11.why": "0 divided by 7 is 0.",
+  "mult.i12": "What is x? Tap one. Then tap the check mark.",
+  "mult.i12.why": "The opposite of x is 9, so x is −9.",
+  "mult.i13": "What is x? Tap one. Then tap the check mark.",
+  "mult.i13.why": "18 = 3x. x may stand on the right.",
+  "mult.i14": "What is x? Tap one. Then tap the check mark.",
+  "mult.i14.why": "x/3 = 4, then times 3.",
+  "mult.i15": "What is x? Tap one. Then tap the check mark.",
+  "mult.i15.why": "x + 6 = 18, so x = 12.",
+  "mult.i16": "Which step clears the fractions? Tap one. Then tap the check mark.",
+  "mult.i16.why": "3x + 2x = 60, so x = 12.",
+  "mult.i17": "Which step clears the decimals? Tap one. Then tap the check mark.",
+  "mult.i17.why": "2x + 15 = 21, so x = 3.",
+  "mult.i18": "Which line tests it? Tap one. Then tap the check mark.",
+  "mult.i18.why": "x = 4 goes into both places: x − 1 is 3.",
+  "mult.i19": "What should Kim think? Tap one. Then tap the check mark.",
+  "mult.i19.why": "3x = 7 has this solution. The test decides.",
+  "mult.i20": "Which equation fits, with x as the smallest? Tap one. Then tap the check mark.",
+  "mult.i20.why": "3x + 3 = 48, so 15, 16, 17.",
+  "mult.i21": "Which equation fits, with x as the price of a cap? Tap one. Then tap the check mark.",
+  "mult.i21.why": "Each of the two shirts costs 4 more. x is 10 dollars.",
+  "mult.i22": "After how many weeks do they have the same? Tap one. Then tap the check mark.",
+  "mult.i22.why": "50 − 4x = 20 + 6x gives 30 = 10x.",
+  "mult.i23": "How wide is it? Tap one. Then tap the check mark.",
+  "mult.i23.why": "2x + 2(x + 3) = 26, so 4x = 20. 8 cm is the length.",
+  "mult.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i24.why": "Take 2x away: 2x = 10, so x = 5.",
+  "mult.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i25.why": "Times comes before minus. 9 − 3x − 3 = 0 gives x = 2.",
+  "mult.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i26.why": "4x = 0 gives x = 0, and 1 = 1 fits.",
+  "mult.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i27.why": "7 − 2 · (−4) = 7 + 8 = 15.",
+  "mult.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "mult.i28.why": "x could be 0, and you cannot divide by 0. Both 0 and 8 fit.",
+  "mult.i29": "For which a does every x fit? Tap one. Then tap the check mark.",
+  "mult.i29.why": "Both sides must be the same expression.",
+  "mult.i30": "For which a is there a solution? Tap one. Then tap the check mark.",
+  "mult.i30.why": "2a must be 10. Then every x fits, otherwise none."
+ }
+}

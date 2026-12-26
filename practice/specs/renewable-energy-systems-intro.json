@@ -1,0 +1,900 @@
+{
+ "topic": "renewable-energy-systems-intro",
+ "learner": "self",
+ "understand": {
+  "what": "renewable sources are filled up again as we use them: sun, wind, flowing water, warmth of the earth, plants that grow again",
+  "rated": "rated power is the most a plant can give (kW, MW); energy = power × time (kWh, MWh)",
+  "cf": "capacity factor = energy really made ÷ energy at full power all the time = average power ÷ rated power",
+  "wind": "the power in wind grows with speed × speed × speed: twice the wind, eight times the power",
+  "sun": "panels give more with more sun, a good tilt and no shade; nothing at night",
+  "gap": "sun and wind do not follow demand; engineers store energy, shift the use, bring it from elsewhere, or keep plants that can be switched on",
+  "store": "a store gives back less than it got",
+  "costs": "gains: no fuel, little CO2 in use; costs: money up front, land, mining, harm to birds, bats or rivers, lines, stores; every source has both lists"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "reckons energy, average power and stores"
+  },
+  "factor": {
+   "claim": "produce",
+   "does": "finds the capacity factor"
+  },
+  "gap": {
+   "claim": "recognize",
+   "does": "tells how a gap between supply and demand is closed"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans a supply for a small place"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "writes gains and costs of a source with numbers"
+  }
+ },
+ "errors": {
+  "mixes-power-and-energy": {
+   "looks": "mixes kW and kWh",
+   "suggests": "power is how fast, energy is how much",
+   "next": "for how many hours?"
+  },
+  "thinks-full-power-always": {
+   "looks": "reckons with rated power day and night",
+   "suggests": "wind and sun change",
+   "next": "what is the average?"
+  },
+  "doubles-only": {
+   "looks": "takes twice the wind for twice the power",
+   "suggests": "2 × 2 × 2",
+   "next": "three factors"
+  },
+  "forgets-the-loss": {
+   "looks": "takes out of a store as much as went in",
+   "suggests": "some becomes warmth",
+   "next": "how much comes back?"
+  },
+  "one-list-only": {
+   "looks": "sees only gains or only costs",
+   "suggests": "every source has both",
+   "next": "what would the other side say?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "write units beside each number",
+   "next": "kW × hours = kWh"
+  },
+  "tell-as-store": {
+   "looks": "puts it under storing, wrongly",
+   "suggests": "nothing is kept for later here",
+   "next": "is energy put in now and taken out later?"
+  },
+  "tell-as-shift": {
+   "looks": "puts it under shifting the use, wrongly",
+   "suggests": "here the people use it as before",
+   "next": "does somebody use it at another time?"
+  },
+  "tell-as-bring": {
+   "looks": "puts it under “from elsewhere,” wrongly",
+   "suggests": "no other plant or place helps here",
+   "next": "does the energy come from another plant right then?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "kilowatts-and-hours",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A wind turbine has a rated power of 3 MW. On average it gives 1 MW.",
+      "a": "33 percent",
+      "no": {
+       "300 percent": "slips-in-reckoning",
+       "3 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A solar plant of 50 MW gives 12 MW on average.",
+      "a": "24 percent",
+      "no": {
+       "38 percent": "slips-in-reckoning",
+       "62 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A panel gives 0.4 kW for 5 hours.",
+      "a": "2 kWh",
+      "no": {
+       "0.4 kWh": "mixes-power-and-energy",
+       "5.4 kWh": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A roof makes 24 kWh in a day of 24 hours.",
+      "a": "1 kW",
+      "no": {
+       "24 kW": "mixes-power-and-energy",
+       "576 kW": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A roof makes 24 kWh in a day of 24 hours.",
+      "a": "20 percent",
+      "no": {
+       "100 percent": "thinks-full-power-always",
+       "5 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A 2 MW turbine has a capacity factor of 35 percent.",
+      "a": "70 MWh",
+      "no": {
+       "200 MWh": "thinks-full-power-always",
+       "57 MWh": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The wind blows twice as fast. The turbine is not yet at its limit.",
+      "a": "8 times",
+      "no": {
+       "2 times": "doubles-only",
+       "4 times": "doubles-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The wind blows three times as fast.",
+      "a": "27 times",
+      "no": {
+       "3 times": "doubles-only",
+       "9 times": "doubles-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The wind falls to half its speed.",
+      "a": "an eighth",
+      "no": {
+       "a half": "doubles-only",
+       "a quarter": "doubles-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Site A has 8 m/s of wind, site B 6 m/s.",
+      "a": "about 2.4 times",
+      "no": {
+       "about 1.3 times": "doubles-only",
+       "about 1.8 times": "doubles-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A battery gets 10 kWh and gives back 9 kWh.",
+      "a": "90 percent",
+      "no": {
+       "111 percent": "slips-in-reckoning",
+       "100 percent": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A lake high up stores energy: 80 percent comes back. In the evening 400 MWh are needed.",
+      "a": "500 MWh",
+      "no": {
+       "320 MWh": "slips-in-reckoning",
+       "400 MWh": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A hut uses 0.1 kW all night, for 12 hours. Its battery gives back what is written on it.",
+      "a": "1.2 kWh",
+      "no": {
+       "0.1 kWh": "mixes-power-and-energy",
+       "12 kWh": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A coal plant of 100 MW runs at 60 percent on average. A solar field has 24 percent.",
+      "a": "250 MW",
+      "no": {
+       "100 MW": "thinks-full-power-always",
+       "60 MW": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A coal plant of 100 MW and a solar field of 250 MW make the same energy in a year.",
+      "a": "No, the field gives nothing at night",
+      "no": {
+       "Yes, the energy is the same": "thinks-full-power-always",
+       "Yes, both give power all day": "thinks-full-power-always"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "US figures for 2025: solar plants 24 percent, wind 34, nuclear 91.",
+      "a": "How much of full power is really used",
+      "no": {
+       "How much of the sunlight is turned into power": "mixes-power-and-energy",
+       "How many homes use each source": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A panel turns 20 percent of the light into electricity. Its field has a capacity factor of 24 percent.",
+      "a": "No, one is about light, one about time",
+      "no": {
+       "Yes, both say how good a panel is": "mixes-power-and-energy",
+       "Yes, 24 is the newer number": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "At noon the sun gives more than the town uses. In the evening it is too little.",
+      "a": "Charge batteries at noon",
+      "no": {
+       "Turn the panels to the moon": "thinks-full-power-always",
+       "Switch lamps on at noon": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A town has 10 MW of solar and 10 MW of wind.",
+      "a": "They are seldom low at the same time",
+      "no": {
+       "Together they always give 20 MW": "thinks-full-power-always",
+       "Wind works only when the sun shines": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Sunlight is free, so solar power costs nothing.”",
+      "a": "Panels, land, lines and stores cost money",
+      "no": {
+       "Nothing, for there is no fuel": "one-list-only",
+       "The price of the light itself": "one-list-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Wind power harms birds, so it has only drawbacks.”",
+      "a": "It makes power without burning fuel",
+      "no": {
+       "Nothing, for birds count": "one-list-only",
+       "Birds like the moving air": "one-list-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A dam makes power for 80 years.",
+      "a": "The river and its fish are changed",
+      "no": {
+       "Its water is used up for good": "slips-in-reckoning",
+       "It needs coal to run": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A panel lies in the shade of a tree every afternoon.",
+      "a": "Look for another place without shade",
+      "no": {
+       "Buy one with a higher rated power": "thinks-full-power-always",
+       "Count on full power all the same": "thinks-full-power-always"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A turbine gets blades twice as long.",
+      "a": "4 times",
+      "no": {
+       "2 times": "doubles-only",
+       "8 times": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A village uses 480 kWh a day.",
+      "a": "20 kW",
+      "no": {
+       "480 kW": "mixes-power-and-energy",
+       "11,520 kW": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A village uses 480 kWh a day. That is 20 kW on average.",
+      "a": "No, in the evening they need more",
+      "no": {
+       "Yes, for 20 is the average": "thinks-full-power-always",
+       "Yes, if it is made at noon": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A wind farm stands still in a storm.",
+      "a": "It is stopped to protect itself",
+      "no": {
+       "Storms contain no energy": "doubles-only",
+       "It has used up the wind": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A heater under the ground of a hot spring area runs day and night.",
+      "a": "the warmth of the earth",
+      "no": {
+       "the warmth of last summer": "slips-in-reckoning",
+       "stored wind power": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A battery is empty after 4 hours at 50 MW.",
+      "a": "200 MWh",
+      "no": {
+       "50 MWh": "mixes-power-and-energy",
+       "12.5 MWh": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The sun gives 6 kWh for each kW of panels on a sunny day, and 1 kWh on a dark one. A house needs 12 kWh.",
+      "a": "12 kW",
+      "no": {
+       "2 kW": "thinks-full-power-always",
+       "72 kW": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-of-full-power",
+   "can": "factor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "close-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gapw",
+    "groups": {
+     "s": "energy is stored",
+     "u": "the use is shifted",
+     "b": "it comes from another plant or place"
+    },
+    "items": [
+     {
+      "t": "Water is pumped up to a lake at noon and runs down in the evening.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Batteries fill in the sun and empty after dark.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Salt is heated by mirrors and makes steam at midnight.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Extra wind power makes hydrogen, which is burned weeks later.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A heavy wheel is sped up and gives its energy back a minute later.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Ice is frozen at night and cools the hall the next afternoon.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A parked car's battery feeds the house in the evening.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Air is pressed into a cave and drives a turbine later.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A big water tank is heated at noon for the showers at night.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A weight is winched up and let down slowly when power is short.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "u": "tell-as-shift",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "The washing machine waits until the sun is out.",
+      "g": "u",
+      "w": "r11",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A factory runs its mills when the wind blows hard.",
+      "g": "u",
+      "w": "r12",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "An ironworks melts its scrap at three in the morning, when others sleep.",
+      "g": "u",
+      "w": "r13",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A bakery kneads its dough at noon instead of at midnight.",
+      "g": "u",
+      "w": "r14",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "Families get a lower price if they cook later.",
+      "g": "u",
+      "w": "r15",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A water plant pumps at noon instead of in the evening.",
+      "g": "u",
+      "w": "r16",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A school runs its dishwasher at noon, not at four.",
+      "g": "u",
+      "w": "r17",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A data center moves slow tasks to windy nights.",
+      "g": "u",
+      "w": "r18",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A laundry changes its shift from night to day.",
+      "g": "u",
+      "w": "r19",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A pool pump gets a timer for the sunny hours.",
+      "g": "u",
+      "w": "r20",
+      "e": {
+       "s": "tell-as-store",
+       "b": "tell-as-bring"
+      }
+     },
+     {
+      "t": "A line brings wind power from the coast to the city.",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A gas plant is switched on when clouds come.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "Two countries send each other power, now this way, now that way.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A neighbor state sends power from its nuclear plant.",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "The north has wind while the south has clouds.",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A plant that burns wood chips starts at dusk.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A small island gets a cable to the mainland.",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "Geothermal plants run on while the sun is down.",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A hospital's own generator starts when the lines go down.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     },
+     {
+      "t": "A solar field farther west still has sun in the evening.",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "s": "tell-as-store",
+       "u": "tell-as-shift"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "power-for-a-place",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a ranger's hut, 8 kWh a day, 3 of them at night",
+      "a": "2 kW of panels or 1 kW of wind; about 3.3 kWh into the battery"
+     },
+     {
+      "p": "a farm, 40 kWh a day, 10 at night, windy",
+      "a": "10 kW or 5 kW; about 11 kWh into the battery"
+     },
+     {
+      "p": "a school, 200 kWh a day, 20 at night, no wind",
+      "a": "50 kW of panels; about 22 kWh; little need at night"
+     },
+     {
+      "p": "an island village, 480 kWh a day, 240 at night",
+      "a": "120 kW or 60 kW; with panels alone about 267 kWh; wind also blows at night"
+     },
+     {
+      "p": "a lamp for a path, 0.4 kWh, all of it at night",
+      "a": "about 0.11 kW of panel, since about 0.44 kWh must go into the battery"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator",
+   "setup": "the place: {p} | invented rules: each kW of panels gives 4 kWh on an average day; each kW of wind gives 8 kWh; a battery gives back 90 percent",
+   "ask": "write down who needs power, and when | reckon how many kW of panels alone, and how many of wind alone, would make the energy of a day | choose a mix | how much must be stored for the night, and how much must go in? | compare: {a} | what does the place do after three dark, calm days?",
+   "watch": [
+    {
+     "see": "you plan for the average day only",
+     "means": "the dark week comes, too",
+     "next": "what may be switched off then?"
+    },
+    {
+     "see": "you mix kW and kWh",
+     "means": "one says how fast, one how much",
+     "next": "write hours beside each power"
+    },
+    {
+     "see": "you take one source because you like it",
+     "means": "the place decides: sun, wind, water, money",
+     "next": "list what is there"
+    }
+   ],
+   "safety": "paper only; no panel, battery or motor is wired"
+  },
+  {
+   "id": "two-honest-lists",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "solar fields",
+      "a": "gains: no fuel, no smoke in use, quick to build; costs: nothing at night, land, mining, old panels to recycle"
+     },
+     {
+      "q": "wind farms",
+      "a": "gains: also at night, little land used up between the towers; costs: calm days, noise and view, birds and bats; slowing or stopping them at some hours helps"
+     },
+     {
+      "q": "dams",
+      "a": "gains: power on call, a store; costs: changed rivers, fish, people who must move, dry years"
+     },
+     {
+      "q": "burning wood",
+      "a": "gains: can be stored and switched on, grows again; costs: smoke, land, slow to grow back"
+     },
+     {
+      "q": "warmth of the earth",
+      "a": "gains: day and night; costs: good places are few, drilling is dear"
+     },
+     {
+      "q": "gas plants, for comparison",
+      "a": "gains: on call, cheap to build; costs: CO2 while burning, fuel has to be bought, leaks"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a book or a web page of an energy office, if you can use one",
+   "setup": "write the name of this source on top: {q} | make two columns: gains and costs",
+   "ask": "write at least three points in each column | mark each: number, fact or opinion? | cross out words that only cheer or scold | ask of each cost: can design make it smaller? | compare: {a} | write two sentences that a friend and an opponent of this source would both call fair",
+   "watch": [
+    {
+     "see": "one column stays short",
+     "means": "you may like or dislike the source",
+     "next": "ask what the other side would write"
+    },
+    {
+     "see": "you write “clean” or “ugly”",
+     "means": "that is a verdict",
+     "next": "what can be counted?"
+    },
+    {
+     "see": "you want to know who is right in politics",
+     "means": "this card weighs facts",
+     "next": "what people should choose is another question"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is its capacity factor? Tap one. Then tap the check mark.",
+  "num.i1.why": "1 ÷ 3",
+  "num.i2": "What is its capacity factor? Tap one. Then tap the check mark.",
+  "num.i2.why": "12 ÷ 50",
+  "num.i3": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i3.why": "0.4 × 5",
+  "num.i4": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i4.why": "24 ÷ 24",
+  "num.i5": "Its rated power is 5 kW. What is the capacity factor of that day? Tap one. Then tap the check mark.",
+  "num.i5.why": "1 ÷ 5",
+  "num.i6": "How much energy does it make in 100 hours? Tap one. Then tap the check mark.",
+  "num.i6.why": "2 × 0.35 × 100",
+  "num.i7": "How many times the power is in the wind? Tap one. Then tap the check mark.",
+  "num.i7.why": "2 × 2 × 2",
+  "num.i8": "How many times the power is in the wind? Tap one. Then tap the check mark.",
+  "num.i8.why": "3 × 3 × 3",
+  "num.i9": "What share of the power is left in it? Tap one. Then tap the check mark.",
+  "num.i9.why": "a half of a half of a half",
+  "num.i10": "How many times as much power does the wind have at A? Tap one. Then tap the check mark.",
+  "num.i10.why": "8 ÷ 6 = 1.33, taken three times",
+  "num.i11": "What share comes back? Tap one. Then tap the check mark.",
+  "num.i11.why": "9 ÷ 10",
+  "num.i12": "How much must go in? Tap one. Then tap the check mark.",
+  "num.i12.why": "400 ÷ 0.8",
+  "num.i13": "Which battery is just enough? Tap one. Then tap the check mark.",
+  "num.i13.why": "0.1 × 12",
+  "num.i14": "How large must the field be to make the same energy in a year? Tap one. Then tap the check mark.",
+  "num.i14.why": "60 ÷ 0.24",
+  "num.i15": "Are the two then equal in every way? Tap one. Then tap the check mark.",
+  "num.i15.why": "the same sum over the year, but at other times",
+  "num.i16": "What do these numbers say? Tap one. Then tap the check mark.",
+  "num.i16.why": "average output ÷ rated power",
+  "num.i17": "Are these the same kind of number? Tap one. Then tap the check mark.",
+  "num.i17.why": "efficiency compares energy out with energy in; the other compares with full power",
+  "num.i18": "What helps without a new panel? Tap one. Then tap the check mark.",
+  "num.i18.why": "store it, or use it then",
+  "num.i19": "Why are both better than 20 MW of one? Tap one. Then tap the check mark.",
+  "num.i19.why": "different weather, smaller gaps",
+  "num.i20": "What is missing? Tap one. Then tap the check mark.",
+  "num.i20.why": "no fuel, but much money at the start",
+  "num.i21": "What is missing? Tap one. Then tap the check mark.",
+  "num.i21.why": "both lists belong in a report",
+  "num.i22": "What belongs on the list of costs? Tap one. Then tap the check mark.",
+  "num.i22.why": "the gain is power on call; the river pays",
+  "num.i23": "What does the planner do first? Tap one. Then tap the check mark.",
+  "num.i23.why": "shade takes away much more than one thinks",
+  "num.i24": "How many times the area do they sweep? Tap one. Then tap the check mark.",
+  "num.i24.why": "a circle twice as wide has four times the area",
+  "num.i25": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i25.why": "480 ÷ 24",
+  "num.i26": "Can a supply of exactly 20 kW be enough? Tap one. Then tap the check mark.",
+  "num.i26.why": "the average hides the peak",
+  "num.i27": "Why? Tap one. Then tap the check mark.",
+  "num.i27.why": "beyond a limit the forces are too large",
+  "num.i28": "Which source is this? Tap one. Then tap the check mark.",
+  "num.i28.why": "in some places hot rock is near; it does not depend on the weather",
+  "num.i29": "How much energy did it hold? Tap one. Then tap the check mark.",
+  "num.i29.why": "50 × 4",
+  "num.i30": "How many kW for the dark day? Tap one. Then tap the check mark.",
+  "num.i30.why": "12 ÷ 1; so a store or a line is cheaper than so many panels",
+  "gapw": "Sun and wind give too little or too much at the moment. How is the gap closed here? Tap one. Then tap the check mark.",
+  "gapw.s": "it is put away now and taken out later",
+  "gapw.u": "people or machines use it at another time",
+  "gapw.b": "another source helps at that moment",
+  "gapw.r1": "a lake as a store",
+  "gapw.r2": "stored as chemical energy",
+  "gapw.r3": "heat kept for hours",
+  "gapw.r4": "stored as fuel",
+  "gapw.r5": "stored as motion",
+  "gapw.r6": "cold kept for later",
+  "gapw.r7": "a store on wheels",
+  "gapw.r8": "stored as pressure",
+  "gapw.r9": "heat kept in water",
+  "gapw.r10": "stored as height",
+  "gapw.r11": "another time",
+  "gapw.r12": "another time",
+  "gapw.r13": "The ironworks uses the power at another time.",
+  "gapw.r14": "the same work, another hour",
+  "gapw.r15": "the price shifts the use",
+  "gapw.r16": "the same work, another hour",
+  "gapw.r17": "The dishwasher runs at another hour.",
+  "gapw.r18": "the tasks wait",
+  "gapw.r19": "people work at another time",
+  "gapw.r20": "another time",
+  "gapw.r21": "from elsewhere",
+  "gapw.r22": "another plant helps",
+  "gapw.r23": "over a long line",
+  "gapw.r24": "The power comes from another plant in another place.",
+  "gapw.r25": "different weather, one grid",
+  "gapw.r26": "another source",
+  "gapw.r27": "help over the cable",
+  "gapw.r28": "they do not need the weather",
+  "gapw.r29": "another source on the spot",
+  "gapw.r30": "the sun sets later there"
+ },
+ "jobs": {
+  "number": "kilowatts-and-hours",
+  "new place": "power-for-a-place",
+  "find the error": "two-honest-lists"
+ },
+ "left_out": {
+  "what counts as renewable": "renewable-vs-nonrenewable-resources",
+  "party politics and prices of today": "not on this page"
+ },
+ "sources": [
+  "https://eia.gov/electricity/annual/html/epa_04_08_b.html",
+  "https://en.wikipedia.org/wiki/Wind_power"
+ ]
+}

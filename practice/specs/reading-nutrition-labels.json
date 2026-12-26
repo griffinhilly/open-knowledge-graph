@@ -1,0 +1,1278 @@
+{
+ "topic": "reading-nutrition-labels",
+ "learner": "self",
+ "understand": {
+  "serv": "all numbers are for one serving; the serving size says what people usually eat at once, it is no advice",
+  "dv": "%DV = amount ÷ Daily Value × 100; the Daily Value is a fixed amount for comparing foods; it is no goal for you",
+  "low": "5% or less counts as low, 20% or more as high; low and high are words for amounts, not for good and bad",
+  "cmp": "compare two foods by the same amount, for example 100 g",
+  "ing": "ingredients stand in order of weight, the heaviest first",
+  "all": "nine allergens have to be named in the United States: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, sesame",
+  "may": "“may contain” is voluntary; if it is missing, that proves nothing",
+  "front": "the front is advertising; the back has rules",
+  "not": "a label does not tell whether you should eat something, how it tastes or how it was grown"
+ },
+ "can": {
+  "sum": {
+   "claim": "transfer",
+   "does": "works out percent, amounts and fair comparisons"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "checks a statement against a label"
+  },
+  "all": {
+   "claim": "transfer",
+   "does": "reads a package for somebody with an allergy"
+  },
+  "front": {
+   "claim": "produce",
+   "does": "checks front claims against the back and writes a fair one"
+  }
+ },
+ "errors": {
+  "takes-the-amount-for-percent": {
+   "looks": "takes the amount as if it were the percent",
+   "suggests": "both numbers stand in one line",
+   "next": "divide by the Daily Value first"
+  },
+  "takes-the-rest": {
+   "looks": "answers with what is left of the Daily Value",
+   "suggests": "the subtraction is right, but it was not asked",
+   "next": "which part is in the food?"
+  },
+  "compares-unlike-servings": {
+   "looks": "compares servings of different size",
+   "suggests": "the larger number stands there",
+   "next": "work out both for 100 g"
+  },
+  "slips-by-half": {
+   "looks": "is off by half",
+   "suggests": "the way is right",
+   "next": "do the sum backward: does it give the first number again?"
+  },
+  "trusts-the-small-serving": {
+   "looks": "takes the food with the smaller serving",
+   "suggests": "it often holds more in 100 g",
+   "next": "often is not always: work out both"
+  },
+  "guesses-equal": {
+   "looks": "takes them for equal without a sum",
+   "suggests": "it sounds careful",
+   "next": "divide each by its grams, then compare"
+  },
+  "claim-as-y": {
+   "looks": "thinks that the label shows it",
+   "suggests": "it sounds likely for a soup",
+   "next": "which line tells you? put your finger on it"
+  },
+  "claim-as-n": {
+   "looks": "thinks that the label speaks against it",
+   "suggests": "it sounds wrong",
+   "next": "is there a line that says something else?"
+  },
+  "claim-as-q": {
+   "looks": "thinks that the label does not tell",
+   "suggests": "the exact words are not there",
+   "next": "could you work it out from two lines?"
+  },
+  "all-as-y": {
+   "looks": "takes it for a sure ingredient",
+   "suggests": "the word stands on the package",
+   "next": "is it an ingredient, or only “may contain”?"
+  },
+  "all-as-m": {
+   "looks": "takes it for a warning about traces",
+   "suggests": "another food is named",
+   "next": "is it named as an ingredient, or is nothing said at all?"
+  },
+  "all-as-s": {
+   "looks": "thinks that it is not named",
+   "suggests": "the word itself does not catch the eye",
+   "next": "look into the parentheses and behind “Contains”"
+  },
+  "all-as-r": {
+   "looks": "thinks that more has to be read",
+   "suggests": "one always could look closer",
+   "next": "was the list or the “Contains” line read already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sums-behind-the-percent",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bell Tower cheese, one serving: calcium 390 mg. Daily Value for calcium: 1,300 mg.\nWhat %DV stands beside it?",
+      "a": "30%",
+      "no": {
+       "39%": "takes-the-amount-for-percent",
+       "70%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Quill cereal, one serving: iron 1.8 mg. Daily Value for iron: 18 mg.\nWhat %DV stands beside it?",
+      "a": "10%",
+      "no": {
+       "1.8%": "takes-the-amount-for-percent",
+       "5%": "slips-by-half"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Quarry bread, one serving: sodium 460 mg. Daily Value for sodium: 2,300 mg.\nWhat %DV stands beside it?",
+      "a": "20%",
+      "no": {
+       "46%": "takes-the-amount-for-percent",
+       "80%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Quarry bread, one serving: fiber 4.2 g. Daily Value for fiber: 28 g.\nWhat %DV stands beside it?",
+      "a": "15%",
+      "no": {
+       "4.2%": "takes-the-amount-for-percent",
+       "85%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tin Roof tomatoes, one serving: sodium 575 mg. Daily Value for sodium: 2,300 mg.\nWhat %DV stands beside it?",
+      "a": "25%",
+      "no": {
+       "58%": "takes-the-amount-for-percent",
+       "75%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Tin Roof tomatoes, one serving: potassium 1,410 mg. Daily Value for potassium: 4,700 mg.\nWhat %DV stands beside it?",
+      "a": "30%",
+      "no": {
+       "141%": "takes-the-amount-for-percent",
+       "15%": "slips-by-half"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Cedar crackers, one serving: saturated fat 5 g. Daily Value for saturated fat: 20 g.\nWhat %DV stands beside it?",
+      "a": "25%",
+      "no": {
+       "5%": "takes-the-amount-for-percent",
+       "75%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Quarry bread, one serving: sodium 690 mg. Daily Value for sodium: 2,300 mg.\nWhat %DV stands beside it?",
+      "a": "30%",
+      "no": {
+       "69%": "takes-the-amount-for-percent",
+       "15%": "slips-by-half"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mill Lane muesli, one serving: iron 3.6 mg. Daily Value for iron: 18 mg.\nWhat %DV stands beside it?",
+      "a": "20%",
+      "no": {
+       "3.6%": "takes-the-amount-for-percent",
+       "80%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lamp Street yogurt, one serving: potassium 470 mg. Daily Value for potassium: 4,700 mg.\nWhat %DV stands beside it?",
+      "a": "10%",
+      "no": {
+       "47%": "takes-the-amount-for-percent",
+       "5%": "slips-by-half"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lamp Street yogurt, one serving: calcium 195 mg. Daily Value for calcium: 1,300 mg.\nWhat %DV stands beside it?",
+      "a": "15%",
+      "no": {
+       "20%": "takes-the-amount-for-percent",
+       "85%": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Quarry bread, one serving: fiber 25% DV. Daily Value for fiber: 28 g.\nHow much is in one serving?",
+      "a": "7 g",
+      "no": {
+       "25 g": "takes-the-amount-for-percent",
+       "21 g": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Quill cereal, one serving: added sugars 30% DV. Daily Value for added sugars: 50 g.\nHow much is in one serving?",
+      "a": "15 g",
+      "no": {
+       "30 g": "takes-the-amount-for-percent",
+       "35 g": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Lamp Street yogurt, one serving: potassium 5% DV. Daily Value for potassium: 4,700 mg.\nHow much is in one serving?",
+      "a": "235 mg",
+      "no": {
+       "5 mg": "takes-the-amount-for-percent",
+       "4,465 mg": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tin Roof tomatoes, one serving: sodium 10% DV. Daily Value for sodium: 2,300 mg.\nHow much is in one serving?",
+      "a": "230 mg",
+      "no": {
+       "10 mg": "takes-the-amount-for-percent",
+       "2,070 mg": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Bell Tower cheese, one serving: calcium 10% DV. Daily Value for calcium: 1,300 mg.\nHow much is in one serving?",
+      "a": "130 mg",
+      "no": {
+       "10 mg": "takes-the-amount-for-percent",
+       "65 mg": "slips-by-half"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Cedar crackers, one serving: saturated fat 5% DV. Daily Value for saturated fat: 20 g.\nHow much is in one serving?",
+      "a": "1 g",
+      "no": {
+       "5 g": "takes-the-amount-for-percent",
+       "19 g": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Bell Tower cheese, one serving: sodium 5% DV. Daily Value for sodium: 2,300 mg.\nHow much is in one serving?",
+      "a": "115 mg",
+      "no": {
+       "5 mg": "takes-the-amount-for-percent",
+       "2,185 mg": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bell Tower cheese, one serving: protein 12% DV. Daily Value for protein: 50 g.\nHow much is in one serving?",
+      "a": "6 g",
+      "no": {
+       "12 g": "takes-the-amount-for-percent",
+       "44 g": "takes-the-rest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tin Roof tomatoes, one serving: potassium 20% DV. Daily Value for potassium: 4,700 mg.\nHow much is in one serving?",
+      "a": "940 mg",
+      "no": {
+       "20 mg": "takes-the-amount-for-percent",
+       "470 mg": "slips-by-half"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sodium per serving. Quarry bread: 100 mg in 25 g. Night Ferry noodles: 120 mg in 60 g.\nWhich one has more sodium in 100 g?",
+      "a": "Quarry bread",
+      "no": {
+       "Night Ferry noodles": "compares-unlike-servings",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Sodium per serving. Cedar crackers: 720 mg in 120 g. Tin Roof tomatoes: 180 mg in 30 g.\nWhich one has more sodium in 100 g?",
+      "a": "both the same",
+      "no": {
+       "Cedar crackers": "compares-unlike-servings",
+       "Tin Roof tomatoes": "trusts-the-small-serving"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Potassium per serving. Harbor bean dip: 200 mg in 100 g. Tin Roof tomatoes: 150 mg in 25 g.\nWhich one has more potassium in 100 g?",
+      "a": "Tin Roof tomatoes",
+      "no": {
+       "Harbor bean dip": "compares-unlike-servings",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Potassium per serving. Tin Roof tomatoes: 75 mg in 25 g. Lamp Street yogurt: 240 mg in 60 g.\nWhich one has more potassium in 100 g?",
+      "a": "Lamp Street yogurt",
+      "no": {
+       "Tin Roof tomatoes": "trusts-the-small-serving",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Sodium per serving. Harbor bean dip: 600 mg in 120 g. Tin Roof tomatoes: 280 mg in 40 g.\nWhich one has more sodium in 100 g?",
+      "a": "Tin Roof tomatoes",
+      "no": {
+       "Harbor bean dip": "compares-unlike-servings",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Calcium per serving. Old Tram oat drink: 60 mg in 30 g. Bell Tower cheese: 240 mg in 120 g.\nWhich one has more calcium in 100 g?",
+      "a": "both the same",
+      "no": {
+       "Bell Tower cheese": "compares-unlike-servings",
+       "Old Tram oat drink": "trusts-the-small-serving"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Potassium per serving. Lamp Street yogurt: 200 mg in 40 g. Harbor bean dip: 225 mg in 75 g.\nWhich one has more potassium in 100 g?",
+      "a": "Lamp Street yogurt",
+      "no": {
+       "Harbor bean dip": "compares-unlike-servings",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Calcium per serving. Lamp Street yogurt: 120 mg in 40 g. Old Tram oat drink: 500 mg in 100 g.\nWhich one has more calcium in 100 g?",
+      "a": "Old Tram oat drink",
+      "no": {
+       "Lamp Street yogurt": "trusts-the-small-serving",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sodium per serving. Bell Tower cheese: 120 mg in 40 g. Harbor bean dip: 300 mg in 100 g.\nWhich one has more sodium in 100 g?",
+      "a": "both the same",
+      "no": {
+       "Harbor bean dip": "compares-unlike-servings",
+       "Bell Tower cheese": "trusts-the-small-serving"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Potassium per serving. Harbor bean dip: 450 mg in 150 g. Tin Roof tomatoes: 320 mg in 40 g.\nWhich one has more potassium in 100 g?",
+      "a": "Tin Roof tomatoes",
+      "no": {
+       "Harbor bean dip": "compares-unlike-servings",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Calcium per serving. Lamp Street yogurt: 600 mg in 100 g. Old Tram oat drink: 150 mg in 50 g.\nWhich one has more calcium in 100 g?",
+      "a": "Lamp Street yogurt",
+      "no": {
+       "Old Tram oat drink": "trusts-the-small-serving",
+       "both the same": "guesses-equal"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Sodium per serving. Bell Tower cheese: 90 mg in 30 g. Night Ferry noodles: 360 mg in 120 g.\nWhich one has more sodium in 100 g?",
+      "a": "both the same",
+      "no": {
+       "Night Ferry noodles": "compares-unlike-servings",
+       "Bell Tower cheese": "trusts-the-small-serving"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-this-label-say",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "y": "The label shows it",
+     "n": "The label says otherwise",
+     "q": "The label does not tell"
+    },
+    "items": [
+     {
+      "t": "The whole container holds 14 g of fiber.",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "There are more lentils in it than carrots, by weight.",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Half a cup has 230 mg of sodium.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "3 g of the sugars were not added.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The container holds 480 g of soup.",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "One serving has a high amount of fiber for its %DV.",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Somebody with a wheat allergy is warned.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "One serving is low in fat, by the 5% rule.",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Water is the heaviest ingredient.",
+      "g": "y",
+      "w": "y9",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "There is less thyme in it than salt.",
+      "g": "y",
+      "w": "y10",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Both servings together have 30% of the Daily Value for iron.",
+      "g": "y",
+      "w": "y11",
+      "e": {
+       "n": "claim-as-n",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The container is meant as one serving.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "No sugar was added.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The soup has more salt than onions in it.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "One serving has 40% of the Daily Value for sodium.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "It is free of wheat.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Two cups have 9 g of protein.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "Tomato paste is the main ingredient.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "A serving is half a cup.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "One serving has 25 g of fiber.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The soup has no herbs.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The %DV for fat is higher than the one for iron.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "y": "claim-as-y",
+       "q": "claim-as-q"
+      }
+     },
+     {
+      "t": "The soup tastes better than homemade.",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The lentils were grown nearby.",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The maker’s kitchen is free of peanuts.",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "It is cheaper than other soups.",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "Exactly 60 g of carrots are in the container.",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "You should have a cup of it today.",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The onions were fried first.",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "Most people like it.",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The recipe is older than the company.",
+      "g": "q",
+      "w": "q9",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The soup was cooked for an hour.",
+      "g": "q",
+      "w": "q10",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     },
+     {
+      "t": "The can is made from recycled metal.",
+      "g": "q",
+      "w": "q11",
+      "e": {
+       "y": "claim-as-y",
+       "n": "claim-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "answer-an-allergy-question",
+   "can": "all",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "all",
+    "groups": {
+     "y": "It is in there",
+     "m": "It may have got in",
+     "s": "Not named, but no promise",
+     "r": "You have not seen enough yet"
+    },
+    "items": [
+     {
+      "t": "Milk allergy. The list: sugar, cocoa butter, whey (milk), vanilla.",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Egg allergy. Behind the list: “Contains: eggs, wheat.”",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Peanut allergy. The list ends: … salt, peanut flour.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Sesame allergy. The list: chickpeas, tahini (sesame), lemon, salt.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Wheat allergy. The list: semolina (wheat), water.",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Soy allergy. The list: rice, oil, lecithin (soy).",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Fish allergy. The list: vinegar, sugar, anchovies, spices.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Tree nut allergy. “Contains: almonds.”",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "m": "all-as-m",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Peanut allergy. The list has no peanuts. Below: “May contain peanuts.”",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Milk allergy. “Made on equipment that also handles milk.”",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Tree nut allergy. “Contains: wheat. May contain tree nuts.”",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Egg allergy. “Packed in a place where eggs are also used.”",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Sesame allergy. The whole list was read: no sesame. Beside it: “Traces of sesame possible.”",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Wheat allergy. Oats only. “Processed in a mill that also grinds wheat.”",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Soy allergy. “Contains: milk. Produced in a facility that also uses soy.”",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Shellfish allergy. Fish sticks: “May contain traces of shrimp.”",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "y": "all-as-y",
+       "s": "all-as-s",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Egg allergy. You read the whole package: no egg in the list, none behind “Contains,” no warning.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Milk allergy. List: tomatoes, salt. Nothing else is written there.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Peanut allergy. List: rice, salt. “Contains: nothing of the nine.” No word about the factory.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Fish allergy. The whole list: beans, water, onions, salt.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Sesame allergy. List and “Contains” line read twice: wheat, yeast, water, salt.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Soy allergy. Apple sauce. List: apples. No warning.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Wheat allergy. Corn cakes. List: corn, salt. Back, side and bottom read: no note.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Tree nut allergy. Raisins. List: raisins, sunflower oil. No note about nuts anywhere.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "r": "all-as-r"
+      }
+     },
+     {
+      "t": "Milk allergy. The front says “dairy free taste!” You have not turned it round.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Peanut allergy. The picture shows only oats and honey.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Egg allergy. The first three ingredients are flour, sugar, oil; the rest is under your thumb.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Wheat allergy. Last month’s package had none. This one is new.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Soy allergy. A friend says that it is fine.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Fish allergy. The sticker hides the end of the list.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Sesame allergy. The large pack is all right; you hold the small one.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     },
+     {
+      "t": "Tree nut allergy. The cookies are in a jar without a label.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "y": "all-as-y",
+       "m": "all-as-m",
+       "s": "all-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "front-against-back",
+   "can": "front",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "“Only 90 mg of sodium!”",
+      "b": "serving 15 g, 10 servings; sodium 90 mg; ingredients: corn, oil, salt",
+      "k": "true for 15 g; the package holds 900 mg; 100 g hold 600 mg"
+     },
+     {
+      "f": "“With real blueberries!”",
+      "b": "ingredients: wheat flour, sugar, oil, eggs, blueberries, salt; contains: wheat, eggs",
+      "k": "true; four ingredients weigh more than the blueberries"
+     },
+     {
+      "f": "“No added sugar!”",
+      "b": "total sugars 24 g, includes 0 g added sugars; ingredients: apple juice, grape juice",
+      "k": "true; the sugars come from the juices themselves"
+     },
+     {
+      "f": "“Twice the fiber!”",
+      "b": "fiber 2 g, 7%; the old kind had 1 g",
+      "k": "true against the old kind; 7% is neither low (5% or less) nor high (20% or more)"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "front of an invented package: {f}\nback: {b}",
+   "ask": "is the front true? find the line on the back | what does a hurried reader believe that does not stand there? | work out one number for the whole package or for 100 g, if the back allows it | compare: {k} | write a new front of at most ten words that is true, does not mislead and still makes people curious | write a question that this label cannot answer | check three marks: your front agrees with the back; it says for which amount a number holds; it calls no food good or bad",
+   "watch": [
+    {
+     "see": "you called the front a lie",
+     "means": "it may be true word by word",
+     "next": "what does it leave out?"
+    },
+    {
+     "see": "your front is a full table",
+     "means": "too much for a front",
+     "next": "one fact is enough"
+    },
+    {
+     "see": "your front says “healthy”",
+     "means": "that is a judgment about somebody’s whole way of eating",
+     "next": "name an amount instead"
+    },
+    {
+     "see": "the sum for 100 g does not work",
+     "means": "look at the grams of one serving",
+     "next": "divide by them, then times 100"
+    }
+   ],
+   "safety": "only invented packages; nobody adds up what they or others eat, and nothing is weighed; allergies: read each real package anew and ask a grown-up"
+  }
+ ],
+ "left_out": {
+  "calories, and what somebody ate": "left out on purpose: counting food can start or feed an eating disorder",
+  "low and high, first ingredient": "reading-food-labels",
+  "which food is better for somebody": "no judgment here"
+ },
+ "sources": [
+  "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+  "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+  "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+  "https://www.fda.gov/food/nutritionfood-labeling-and-critical-foods/food-allergies",
+  "all foods, brands and labels are ours and invented; sums by script"
+ ],
+ "lines": {
+  "sum.i1": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i1.why": "390 ÷ 1,300 × 100 = 30.",
+  "sum.i2": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i2.why": "1.8 ÷ 18 × 100 = 10.",
+  "sum.i3": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i3.why": "460 ÷ 2,300 × 100 = 20.",
+  "sum.i4": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i4.why": "4.2 ÷ 28 × 100 = 15.",
+  "sum.i5": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i5.why": "575 ÷ 2,300 × 100 = 25.",
+  "sum.i6": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i6.why": "1,410 ÷ 4,700 × 100 = 30.",
+  "sum.i7": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i7.why": "5 ÷ 20 × 100 = 25.",
+  "sum.i8": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i8.why": "690 ÷ 2,300 × 100 = 30.",
+  "sum.i9": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i9.why": "3.6 ÷ 18 × 100 = 20.",
+  "sum.i10": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i10.why": "470 ÷ 4,700 × 100 = 10.",
+  "sum.i11": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i11.why": "195 ÷ 1,300 × 100 = 15.",
+  "sum.i12": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i12.why": "25 ÷ 100 × 28 = 7.",
+  "sum.i13": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i13.why": "30 ÷ 100 × 50 = 15.",
+  "sum.i14": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i14.why": "5 ÷ 100 × 4,700 = 235.",
+  "sum.i15": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i15.why": "10 ÷ 100 × 2,300 = 230.",
+  "sum.i16": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i16.why": "10 ÷ 100 × 1,300 = 130.",
+  "sum.i17": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i17.why": "5 ÷ 100 × 20 = 1.",
+  "sum.i18": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i18.why": "5 ÷ 100 × 2,300 = 115.",
+  "sum.i19": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i19.why": "12 ÷ 100 × 50 = 6.",
+  "sum.i20": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i20.why": "20 ÷ 100 × 4,700 = 940.",
+  "sum.i21": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i21.why": "In 100 g: Quarry bread 400 mg, Night Ferry noodles 200 mg.",
+  "sum.i22": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i22.why": "In 100 g: Tin Roof tomatoes 600 mg, Cedar crackers 600 mg.",
+  "sum.i23": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i23.why": "In 100 g: Tin Roof tomatoes 600 mg, Harbor bean dip 200 mg.",
+  "sum.i24": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i24.why": "In 100 g: Tin Roof tomatoes 300 mg, Lamp Street yogurt 400 mg.",
+  "sum.i25": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i25.why": "In 100 g: Tin Roof tomatoes 700 mg, Harbor bean dip 500 mg.",
+  "sum.i26": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i26.why": "In 100 g: Old Tram oat drink 200 mg, Bell Tower cheese 200 mg.",
+  "sum.i27": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i27.why": "In 100 g: Lamp Street yogurt 500 mg, Harbor bean dip 300 mg.",
+  "sum.i28": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i28.why": "In 100 g: Lamp Street yogurt 300 mg, Old Tram oat drink 500 mg.",
+  "sum.i29": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i29.why": "In 100 g: Bell Tower cheese 300 mg, Harbor bean dip 300 mg.",
+  "sum.i30": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i30.why": "In 100 g: Tin Roof tomatoes 800 mg, Harbor bean dip 300 mg.",
+  "sum.i31": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i31.why": "In 100 g: Old Tram oat drink 300 mg, Lamp Street yogurt 600 mg.",
+  "sum.i32": "%DV = amount ÷ Daily Value × 100. All foods are invented.",
+  "sum.i32.why": "In 100 g: Bell Tower cheese 300 mg, Night Ferry noodles 300 mg.",
+  "claim": "Alder lentil soup (invented; some lines left out). Serving size 1 cup (240 g), 2 servings per container. Total fat 3 g 4%. Sodium 460 mg 20%. Carbohydrate 22 g 8%. Fiber 7 g 25%. Total sugars 4 g, includes 1 g added sugars 2%. Protein 9 g. Iron 2.7 mg 15%. Ingredients: water, lentils, carrots, tomato paste, onions, wheat flour, salt, thyme. Contains: wheat.",
+  "claim.y": "it stands there or can be worked out from it",
+  "claim.n": "a line speaks against it",
+  "claim.q": "no line speaks of it",
+  "claim.y1": "2 × 7 g.",
+  "claim.y2": "Lentils stand before carrots.",
+  "claim.y3": "Half of 460 mg.",
+  "claim.y4": "4 g in all, and 1 g of them added.",
+  "claim.y5": "2 × 240 g.",
+  "claim.y6": "25% is more than 20%.",
+  "claim.y7": "Wheat stands in the list and behind “Contains.”",
+  "claim.y8": "4% is less than 5%.",
+  "claim.y9": "It stands first.",
+  "claim.y10": "Thyme comes last in the list.",
+  "claim.y11": "2 × 15%.",
+  "claim.n1": "It says 2 servings per container.",
+  "claim.n2": "It includes 1 g of added sugars.",
+  "claim.n3": "Onions stand before salt.",
+  "claim.n4": "It has 20%; 40% are in the whole container.",
+  "claim.n5": "Wheat flour is on the list.",
+  "claim.n6": "That is one cup; two have 18 g.",
+  "claim.n7": "Water, lentils and carrots stand before it.",
+  "claim.n8": "It is one cup.",
+  "claim.n9": "25 is the percent; it is 7 g.",
+  "claim.n10": "Thyme is on the list.",
+  "claim.n11": "4% against 15%.",
+  "claim.q1": "A label has no line for taste.",
+  "claim.q2": "It does not say where they come from.",
+  "claim.q3": "That nothing is said about it is no promise.",
+  "claim.q4": "There is no price on it.",
+  "claim.q5": "The list gives the order, not the grams.",
+  "claim.q6": "A label measures food; it does not know you.",
+  "claim.q7": "The list tells what is in it, not how it was cooked.",
+  "claim.q8": "Nobody was asked, as far as the label shows.",
+  "claim.q9": "Nothing is said about its history.",
+  "claim.q10": "Cooking time is not on the label.",
+  "claim.q11": "These lines speak of the food only.",
+  "all": "A guest has an allergy. What does this package tell? (A grown-up and the guest decide in the end. In the United States nine allergens must be named.)",
+  "all.y": "the allergen is in the food",
+  "all.m": "a warning about traces",
+  "all.s": "you read it all and did not find it",
+  "all.r": "only a part of the package was read",
+  "all.y1": "Whey is made from milk, and the parentheses say so.",
+  "all.y2": "“Contains” names what is in it.",
+  "all.y3": "Peanut flour is peanut.",
+  "all.y4": "Tahini is ground sesame.",
+  "all.y5": "Semolina is made from wheat.",
+  "all.y6": "The parentheses name the source.",
+  "all.y7": "Anchovies are fish.",
+  "all.y8": "Almonds belong to the tree nuts.",
+  "all.m1": "Traces are possible.",
+  "all.m2": "Some may have been left in the machine.",
+  "all.m3": "Only wheat is sure; nuts are possible.",
+  "all.m4": "A note about traces.",
+  "all.m5": "Possible, so for this guest it matters.",
+  "all.m6": "Grains can mix in the mill.",
+  "all.m7": "Milk is in it; soy may have got in.",
+  "all.m8": "Shrimp is a shellfish.",
+  "all.s1": "Warnings about traces are voluntary; the maker can be asked.",
+  "all.s2": "Nothing is named; whoever wants to be sure asks the maker.",
+  "all.s3": "No word about the factory is not a promise.",
+  "all.s4": "No fish is named, and there is no note about traces.",
+  "all.s5": "Sesame would have to be named as an ingredient.",
+  "all.s6": "One ingredient, and no word on traces.",
+  "all.s7": "All was read, and nothing was found.",
+  "all.s8": "Not named; the maker knows more.",
+  "all.r1": "The front is advertising; read the back.",
+  "all.r2": "A picture is no list.",
+  "all.r3": "The rest may hold it.",
+  "all.r4": "Recipes change; read each package.",
+  "all.r5": "The friend is not the label.",
+  "all.r6": "Lift it, or leave the food.",
+  "all.r7": "Another size can come from another factory.",
+  "all.r8": "Without a list you know nothing."
+ }
+}

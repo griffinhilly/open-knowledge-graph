@@ -1,0 +1,912 @@
+{
+ "topic": "process-analysis-writing",
+ "learner": "self",
+ "understand": {
+  "two": "two kinds: directions, so that the reader can do it (directive); an explanation, so that the reader understands how it happens (informative)",
+  "jobs": "sentences in such a text have different jobs: a step says what to do or what happens; a reason says why; a warning stands before the place where it goes wrong; a sign tells how to see that it worked",
+  "order": "things are named and laid out before step one; a warning comes before the step, never after it",
+  "one": "one action per step; words such as “a bit,” “soon,” “the usual way” stop a beginner",
+  "stages": "many small steps are grouped into three or four stages with a name",
+  "cause": "in an explanation each stage should cause or allow the next; “then” alone does not explain",
+  "test": "the best test is somebody who does exactly what the words say; alone, do it yourself on another day and do no more than the words say"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the job of a sentence in a process text"
+  },
+  "repair": {
+   "claim": "transfer",
+   "does": "finds what a reader still needs, and where it belongs"
+  },
+  "explain": {
+   "claim": "produce",
+   "does": "explains a process that nobody performs, with causes"
+  },
+  "directions": {
+   "claim": "produce",
+   "does": "writes directions, tests and mends them"
+  }
+ },
+ "errors": {
+  "takes-it-for-a-step": {
+   "looks": "takes the sentence for a step",
+   "suggests": "there is a verb of doing in it",
+   "next": "Ask: does somebody have to do this now, or does it happen now in the chain?"
+  },
+  "takes-it-for-a-reason": {
+   "looks": "takes the sentence for a reason",
+   "suggests": "it gives background",
+   "next": "Ask “why?” of the step beside it: does this sentence answer?"
+  },
+  "takes-it-for-a-warning": {
+   "looks": "takes the sentence for a warning",
+   "suggests": "it speaks of something that can go wrong or be seen",
+   "next": "Ask: does it want to stop you from doing something?"
+  },
+  "takes-it-for-a-sign": {
+   "looks": "takes the sentence for a sign that it worked",
+   "suggests": "it tells what one sees or gets",
+   "next": "Ask: is it the thing to look for when the step is done?"
+  },
+  "puts-it-in-the-wrong-place": {
+   "looks": "knows what is needed but puts it where it comes too late, or chooses something that does not help here",
+   "suggests": "it is said, after all",
+   "next": "Follow the text with your finger: does the reader get it before they need it?"
+  },
+  "writes-for-somebody-who-knows": {
+   "looks": "leaves out what a beginner lacks",
+   "suggests": "it is clear to you",
+   "next": "Read it as somebody who has never seen the thing."
+  }
+ },
+ "tasks": [
+  {
+   "id": "job-of-the-sentence",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "groups": {
+     "s": "A step: what to do, or what happens next",
+     "r": "A reason: why it is done or why it happens",
+     "c": "A warning: what to avoid",
+     "d": "A sign: how you can tell that it worked"
+    },
+    "items": [
+     {
+      "t": "Fold the paper in half along the long side.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "The fold makes the paper stiff, so the wing does not droop.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Do not press the fold yet, or it will leave a line that you cannot remove.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "The two corners now lie exactly on each other.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "Slide the card under the glass and hold it there.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Air presses on the card from below, and that is why the water stays in.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Never pull the card away over a book.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "The card stays up by itself, even when you let go.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "Tie the second knot on top of the first one.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "With only one knot the string would slip, because it is smooth.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Leave no loose end near the wheel.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "When you tug, nothing moves.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "The warm air rises above the field.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Warm air is lighter than the same amount of cold air.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Be careful not to mix this up with steam.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Birds circle in one place without moving their wings: that is how you know that warm air is rising there.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "Water runs into the crack and freezes there at night.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Ice takes up more room than the water it came from.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Avoid the word “melts” here; the stone does not melt.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "In spring you find sharp pieces of stone at the foot of the wall.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "Write the date at the top of the page.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Without the date you could not tell later which list is the newer one.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Don’t use a pencil, for it fades.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Another person can now find the right list without asking you.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "Count to twenty and turn the bag over.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "The seeds at the bottom would otherwise get no air.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Do not fill the bag to the top, or it will tear.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "The seeds rattle when you shake the bag.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     },
+     {
+      "t": "The clerk stamps the form and sends it on to the second office.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Two offices look at it, so that no single person can decide alone.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "c": "takes-it-for-a-warning",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "Do not sign on the gray line, which is for the office.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "d": "takes-it-for-a-sign"
+      }
+     },
+     {
+      "t": "You know that it worked when a letter comes with a number in red.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "s": "takes-it-for-a-step",
+       "r": "takes-it-for-a-reason",
+       "c": "takes-it-for-a-warning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-reader-need",
+   "can": "repair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "need",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Directions: “Glue the two halves. Before that, put the string between them.”",
+      "a": "Put the string first and the glue second.",
+      "no": {
+       "Write “important!” in front of the second sentence.": "puts-it-in-the-wrong-place",
+       "Nothing, because both steps are there.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Wait a bit, then take off the tape.”",
+      "a": "Say how long, or what to look for.",
+      "no": {
+       "Add “as you know” to “wait a bit.”": "writes-for-somebody-who-knows",
+       "Tell the reader to wait at the end as well.": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Directions of nine steps. In step seven it says: “Now you need a ruler.”",
+      "a": "in a list before step one",
+      "no": {
+       "in step eight, where it is used": "puts-it-in-the-wrong-place",
+       "nowhere, for everybody has a ruler": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Don’t open the box while the light is red.” The sentence stands after the step “Open the box.”",
+      "a": "Move the warning in front of the step.",
+      "no": {
+       "Print the warning in bold where it is now, so that all readers see it.": "puts-it-in-the-wrong-place",
+       "Take the warning out, because people watch lights anyway.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Subject: how a letter gets from your street to another country.",
+      "a": "an explanation, for the reader will not carry the letter",
+      "no": {
+       "directions, since a letter goes through many steps in order": "puts-it-in-the-wrong-place",
+       "a story, because the letter travels": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Subject: how to fold a letter so that it needs no envelope.",
+      "a": "directions, for the reader folds along",
+      "no": {
+       "an explanation, for a fold always has a reason": "puts-it-in-the-wrong-place",
+       "a list of materials, for you need paper": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“First the sun shines on the puddle. Then the puddle is gone.”",
+      "a": "what happens to the water between the two",
+      "no": {
+       "the name of the street in which the puddle was": "puts-it-in-the-wrong-place",
+       "nothing, since everyone has seen it happen": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A guide of 26 tiny steps in one long list. Readers lose their place.",
+      "a": "Group the steps into three or four named stages.",
+      "no": {
+       "Print the numbers from 1 to 26 in bright red.": "puts-it-in-the-wrong-place",
+       "Leave out ten steps that are obvious.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Insert the pin as usual.” The readers have never done it.",
+      "a": "Say where the pin goes and which way it points.",
+      "no": {
+       "Say “insert the pin in the usual way” to be more polite.": "puts-it-in-the-wrong-place",
+       "Say “insert the pin,” for the rest is known.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Turn the wheel to the left.” The reader can stand on either side.",
+      "a": "Name a mark: “toward the red dot.”",
+      "no": {
+       "Add a second sentence: “Do not turn it to the right.”": "puts-it-in-the-wrong-place",
+       "Add: “of course.”": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Stir well. (The reason for stirring is explained on page 9.)”",
+      "a": "half a sentence of reason beside the step",
+      "no": {
+       "the whole of page 9 placed before step one, so that all is known": "puts-it-in-the-wrong-place",
+       "no reason, since a reader has only to obey": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You explain how a rumor spreads. Your last sentence: “And then it is everywhere.”",
+      "a": "how it gets from one person to many",
+      "no": {
+       "where rumors come from in general": "puts-it-in-the-wrong-place",
+       "that everybody knows it in the end": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Take the thing off, and put it on the other thing.”",
+      "a": "Give each part a name and use the same name each time.",
+      "no": {
+       "Say “the thing in question.”": "writes-for-somebody-who-knows",
+       "Give the parts new names in each step, to avoid repeating a word.": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Test: a friend follows your directions and puts the lid on upside down.",
+      "a": "The text must say which side is up.",
+      "no": {
+       "The friend must read more slowly the next time.": "puts-it-in-the-wrong-place",
+       "The lid is badly made.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The friend stops at step four and looks at you. You say, “Just push.”",
+      "a": "write “push until it clicks” into step four",
+      "no": {
+       "write “ask me” into step four": "puts-it-in-the-wrong-place",
+       "leave step four, for the friend knows it now": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You write how you fixed a chain, for somebody whose chain is off right now, in the rain.",
+      "a": "Turn the bike over so that it stands on its seat and handlebars.",
+      "no": {
+       "Bicycles have a long and interesting history.": "puts-it-in-the-wrong-place",
+       "You will know what to do when you see it.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You write about the same chain for a magazine: what happens in a bicycle when you pedal.",
+      "a": "Your foot pushes down, and the wheel behind you turns. How?",
+      "no": {
+       "Turn the bike over and take the chain in your hand.": "puts-it-in-the-wrong-place",
+       "As everybody knows, the chain does it.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Cut along the line, but only after you have folded it twice, which you do when it is dry.”",
+      "a": "Three steps in order: let it dry, fold it twice, cut along the line.",
+      "no": {
+       "One step more at the end: check that it was dry.": "puts-it-in-the-wrong-place",
+       "The same sentence with fewer commas.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Your text explains how a cheese gets its holes. A reader asks, “And why is that so?” after stage two.",
+      "a": "A link between stage two and three is missing.",
+      "no": {
+       "Stage two should be printed at the end.": "puts-it-in-the-wrong-place",
+       "The reader has not understood what cheese is.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Be careful!” stands in front of step five.",
+      "a": "saying what can happen and how to avoid it",
+      "no": {
+       "saying it again after step five": "puts-it-in-the-wrong-place",
+       "nothing, because careful readers understand it": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Directions for a card trick, ten steps, no word on what the audience should see.",
+      "a": "the sign that it worked: “The top card is now the king.”",
+      "no": {
+       "a remark that practice makes perfect": "puts-it-in-the-wrong-place",
+       "a wish: “Have fun with it.”": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The river carries sand to the sea.” You want to add why it drops the sand there.",
+      "a": "In the wide mouth the water slows down and can no longer hold the sand.",
+      "no": {
+       "After that the sand lies on the bottom at the mouth of the river for years.": "puts-it-in-the-wrong-place",
+       "Sand is found at many river mouths.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You wrote for beginners. An expert says, “Steps one to three are obvious.”",
+      "a": "Keep them, for the readers are beginners.",
+      "no": {
+       "Move them to the end, after the difficult steps.": "puts-it-in-the-wrong-place",
+       "Cut them, since an expert must know.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Attach A to B, C to D and A to C, then check everything.”",
+      "a": "Make three steps, each with its own check.",
+      "no": {
+       "Add a line at the top that says how long this step is.": "puts-it-in-the-wrong-place",
+       "Write “attach all the parts.”": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You explain how your school chooses a class speaker. You begin with counting the votes.",
+      "a": "who may stand and who may vote",
+      "no": {
+       "what the speaker does in the following year": "puts-it-in-the-wrong-place",
+       "how many pupils your school has": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In your explanation each sentence begins with “Then.”",
+      "a": "Use words that show the link: “because of this,” “as soon as,” “meanwhile.”",
+      "no": {
+       "Use “then” only at the beginning of every second sentence.": "puts-it-in-the-wrong-place",
+       "Replace each “then” by “and then,” so that the text sounds more fluent.": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Directions for a paper boat, read aloud over the phone. No picture.",
+      "a": "names for the corners and sides",
+      "no": {
+       "a beautiful title for the boat": "puts-it-in-the-wrong-place",
+       "short sentences that say “like this”": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You say in step two “add the water,” in step five “the liquid,” in step six “the mixture.”",
+      "a": "the same word in all three steps",
+      "no": {
+       "a fourth word that is better": "puts-it-in-the-wrong-place",
+       "a note that good readers will understand": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“If the lamp blinks, go back to step 3. If not, go on.” This stands at the very end.",
+      "a": "right after the step that can make the lamp blink",
+      "no": {
+       "in the list of materials before step one": "puts-it-in-the-wrong-place",
+       "at the end, as it is a rare case": "writes-for-somebody-who-knows"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your text says how a bill of the student council becomes a rule. A reader says, “I could not do this.”",
+      "a": "No, for it was meant to explain and not to give directions.",
+      "no": {
+       "Yes, because a process text must let the reader do the thing.": "puts-it-in-the-wrong-place",
+       "Yes, because the reader should have known more.": "writes-for-somebody-who-knows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "exactly-these-words",
+   "can": "directions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how to fold a paper airplane or a paper boat",
+      "s": "it flies, or it floats in a bowl"
+     },
+     {
+      "t": "how to draw a face or a house with eight lines",
+      "s": "somebody else would name what it is"
+     },
+     {
+      "t": "how to find a certain word in a printed dictionary",
+      "s": "the finger lies on the word"
+     },
+     {
+      "t": "how to tie a bow around a box",
+      "s": "it holds when you lift the box by it"
+     }
+    ]
+   },
+   "materials": "paper, pencil; what the task needs",
+   "setup": "directions for: {t}; the sign that it worked: {s}",
+   "ask": "do it once, slowly, and note each movement | write: what you need; the steps, one action each; one reason; one warning before the place where it goes wrong; the sign at the end | test it: a partner does exactly what the words say, and you keep silent; or do it yourself tomorrow and do nothing that is not written | mark each place where the hands stopped | mend these places and test once more",
+   "watch": [
+    {
+     "see": "you told the tester something",
+     "means": "that sentence is missing in the text",
+     "next": "write it in, with the same words"
+    },
+    {
+     "see": "the tester does something silly that the words allow",
+     "means": "the words are not exact enough",
+     "next": "name the part, the side or the direction"
+    },
+    {
+     "see": "you have more than twelve steps",
+     "means": "the reader needs stages",
+     "next": "give each group of steps a name"
+    },
+    {
+     "see": "it worked the first time",
+     "means": "good, or the tester knew it already",
+     "next": "try somebody who has never done it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nobody-does-it",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "how a puddle disappears",
+      "q": "Where does the water go? What makes it faster?"
+     },
+     {
+      "p": "how a rumor changes on its way",
+      "q": "Who leaves something out? Who adds something?"
+     },
+     {
+      "p": "how a path appears across a lawn",
+      "q": "Why does the second person walk where the first one did?"
+     },
+     {
+      "p": "how a joke becomes old",
+      "q": "What happens at the second telling, at the tenth?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "explain: {p}",
+   "ask": "write what there is at the beginning and what there is at the end | fill in three or four stages between them | between each two stages write “because” or “this makes”; if you cannot, a stage is missing | questions that may help: {q} | write the text in eight to ten sentences, for somebody of nine; nobody is told to do anything | check: cross out all “then”: does the reader still see why each stage follows?",
+   "watch": [
+    {
+     "see": "you wrote “you take” or “first put”",
+     "means": "that is directions",
+     "next": "say what the water, the feet or the listeners do"
+    },
+    {
+     "see": "a stage only repeats the one before",
+     "means": "the chain stands still",
+     "next": "ask what is different now"
+    },
+    {
+     "see": "you do not know a cause",
+     "means": "say so and look it up, or mark it “I think”",
+     "next": "do not fill the gap with “somehow”"
+    },
+    {
+     "see": "you want to tell everything about water",
+     "means": "only the chain counts",
+     "next": "cut what no stage needs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "noting each movement for a newcomer; explaining in general": "expository-writing",
+  "link words in general": "transitions-and-cohesion",
+  "recipes with heat, tools, cars, wires": "left out for safety; the car battery and the car oil of the old page are taken away"
+ },
+ "sources": [
+  "https://owl.excelsior.edu/rhetorical-styles/process-essay/process-essay-techniques/",
+  "https://courses.lumenlearning.com/suny-esc-wm-englishcomposition1/chapter/process-analysis/",
+  "rising warm air and circling birds, ice in cracks, sand at river mouths: common school knowledge, from memory"
+ ],
+ "lines": {
+  "job": "What is the job of this sentence in a text about how something is done or happens?",
+  "job.s": "it moves the process on by one action or event",
+  "job.r": "it answers “why?” and moves nothing on",
+  "job.c": "it wants to keep the reader from a mistake",
+  "job.d": "it says what one sees, hears or feels when the step has been done",
+  "job.s1": "One action.",
+  "job.r1": "It answers: why fold it?",
+  "job.c1": "It holds you back.",
+  "job.d1": "That is what you see when the fold is right.",
+  "job.s2": "Two small movements that belong together.",
+  "job.r2": "It explains what holds the card.",
+  "job.c2": "It names a thing to avoid.",
+  "job.d2": "You can see that it worked.",
+  "job.s3": "One action.",
+  "job.r3": "It gives the ground for the second knot.",
+  "job.c3": "Something bad could follow.",
+  "job.d3": "The test after the knot.",
+  "job.s4": "In an explanation an event is a step, too.",
+  "job.r4": "Why does it rise? This says it.",
+  "job.c4": "It warns the reader of a mistake.",
+  "job.d4": "Something to look for.",
+  "job.s5": "The next event in the chain.",
+  "job.r5": "Why does the crack grow? This is the ground.",
+  "job.c5": "It keeps a wrong word out.",
+  "job.d5": "The trace that it has happened.",
+  "job.s6": "One action.",
+  "job.r6": "It answers: why write the date?",
+  "job.c6": "It names what to avoid, with the ground beside it.",
+  "job.d6": "The aim has been reached.",
+  "job.s7": "Two actions in a row.",
+  "job.r7": "The ground for turning.",
+  "job.c7": "It wants to prevent a mistake.",
+  "job.d7": "A sound that tells you they are dry.",
+  "job.s8": "One event in the chain.",
+  "job.r8": "Why two? This says it.",
+  "job.c8": "A place to keep free.",
+  "job.d8": "What you have in hand when it is done.",
+  "need.i1": "What should the writer change?",
+  "need.i1.why": "A reader has the glue on before the string is named.",
+  "need.i2": "What should the writer change?",
+  "need.i2.why": "“A bit” can be a minute or a day. “Until the paint no longer feels sticky” can be checked.",
+  "need.i3": "Where should the ruler be named?",
+  "need.i3.why": "Readers lay everything out before they start.",
+  "need.i4": "What should the writer change?",
+  "need.i4.why": "By the time they read it, the box is open.",
+  "need.i5": "Which kind of text is this?",
+  "need.i5.why": "Steps occur in both kinds. The question is whether the reader does them.",
+  "need.i6": "Which kind of text is this?",
+  "need.i6.why": "The reader wants to do it.",
+  "need.i7": "What is missing for an explanation?",
+  "need.i7.why": "“Then” gives the order but not the cause.",
+  "need.i8": "What should the writer change?",
+  "need.i8.why": "Stages such as “lay out, build, test” give the reader a map.",
+  "need.i9": "What should the writer change?",
+  "need.i9.why": "For a beginner there is no “as usual.”",
+  "need.i10": "What should the writer change?",
+  "need.i10.why": "Left changes when you walk around. The dot does not.",
+  "need.i11": "What would help here?",
+  "need.i11.why": "A short “so that nothing sticks” is enough to keep people from skipping it.",
+  "need.i12": "What should the text show better?",
+  "need.i12.why": "The step from one to many is the process itself.",
+  "need.i13": "What should the writer change?",
+  "need.i13.why": "In directions, the same thing keeps the same name.",
+  "need.i14": "What do you conclude?",
+  "need.i14.why": "The tester did what the words allowed.",
+  "need.i15": "What do you do with your text?",
+  "need.i15.why": "What you had to say aloud was missing on the page.",
+  "need.i16": "Which opening serves this reader?",
+  "need.i16.why": "This reader has wet hands and wants step one.",
+  "need.i17": "Which opening serves this reader?",
+  "need.i17.why": "This reader wants to understand, not to repair.",
+  "need.i18": "What should the writer change?",
+  "need.i18.why": "The order of the sentence is the reverse of the order of the work.",
+  "need.i19": "What does that tell you?",
+  "need.i19.why": "The question shows the place where only “then” stands.",
+  "need.i20": "What makes this a useful warning?",
+  "need.i20.why": "“The lid jumps up; keep your face away” can be followed. “Be careful” cannot.",
+  "need.i21": "What would you add at the end of the steps?",
+  "need.i21.why": "Without the sign the reader cannot tell whether a step went wrong.",
+  "need.i22": "Which sentence gives the reason?",
+  "need.i22.why": "“Slows down” is the cause. The others only say where the sand is.",
+  "need.i23": "What do you do?",
+  "need.i23.why": "The reader, not the expert, decides what is obvious.",
+  "need.i24": "What should the writer change?",
+  "need.i24.why": "If one joint is wrong, the reader finds it at once and not at the end.",
+  "need.i25": "What comes too late then?",
+  "need.i25.why": "The count depends on what came before it.",
+  "need.i26": "What do you change?",
+  "need.i26.why": "“Meanwhile” and “because of this” tell more than the order.",
+  "need.i27": "What becomes more important than on paper?",
+  "need.i27.why": "The listener cannot see your hands.",
+  "need.i28": "The three words mean the same jug. What helps?",
+  "need.i28.why": "A reader looks for three jugs.",
+  "need.i29": "Where does it belong?",
+  "need.i29.why": "A choice belongs to the point where the reader has to choose.",
+  "need.i30": "Is the text a failure?",
+  "need.i30.why": "An explanation has done its work when the reader understands the way of the bill."
+ }
+}

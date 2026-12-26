@@ -1,0 +1,224 @@
+{
+ "title": "Elastic and plastic",
+ "intro": "You are learning when a thing goes back to its shape, when it stays bent and when it snaps.",
+ "errors": {
+  "elastic-means-stretchy": {
+   "means": "You may take elastic to mean that it stretches far.",
+   "next": "It means that it goes back. Ask if the old shape returns."
+  },
+  "bent-means-broken": {
+   "means": "You may be taking a lasting bend for a break.",
+   "next": "Ask if it is still in one piece."
+  },
+  "forgets-the-spring-back": {
+   "means": "You may have left out the part that goes back.",
+   "next": "Compare the shape with the load and without it."
+  },
+  "rule-without-limit": {
+   "means": "You may be using “twice the force, twice the stretch” past the limit.",
+   "next": "Ask if the load is still below the yield point."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Find the stretch for 1 N first, then multiply."
+  },
+  "no-harm-below-the-limit": {
+   "means": "You may think that small loads can never hurt.",
+   "next": "Ask how often the part is loaded."
+  },
+  "tell-as-elastic": {
+   "means": "A thing that moves a lot can seem to go back.",
+   "next": "Ask how it looks after the load is gone."
+  },
+  "tell-as-plastic": {
+   "means": "A change in the thing can look like a lasting shape.",
+   "next": "Ask if there is a new shape in one piece, or pieces."
+  },
+  "tell-as-breaks": {
+   "means": "A sudden or big change can look like breaking.",
+   "next": "Ask how many pieces there are afterward."
+  }
+ },
+ "tasks": {
+  "stretch-and-return": {
+   "title": "Stretch and return",
+   "about": "This checks that you can work out stretch and spring-back, and say what stays."
+  },
+  "back-bent-or-broken": {
+   "title": "Back, bent or broken?",
+   "about": "This checks that you can tell elastic, plastic and brittle apart."
+  },
+  "does-it-come-back": {
+   "title": "Does it come back?",
+   "materials": "Thin card, blunt scissors, ruler, pencil, tape, a heavy book, 12 equal coins and a table.",
+   "setup": "Cut a card strip, {w} cm wide and 20 cm long. Let {o} cm stick out over the table edge. Put the book on the other part, well back. Hold a ruler upright beside the free end.",
+   "say": "1. Read the height of the end with no coins.\n2. Tape 1 coin on the end, read, take it off and read again.\n3. Go on with 2, 4 and 6 coins.\n4. Make a table: coins, height with coins, height after.\n5. Up to which load does it go back? From which load does a bend stay?\n6. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If the end never goes back exactly:",
+     "means": "Card creeps, and paper fibers slide.",
+     "next": "Write “about 1 mm stays” as a result."
+    },
+    {
+     "see": "If you go on with a strip that stayed bent:",
+     "means": "The next number is not fair.",
+     "next": "Take a new strip."
+    },
+    {
+     "see": "If the sag doubles when the coins double:",
+     "means": "That is the simple rule.",
+     "next": "Look for the load where it stops."
+    }
+   ],
+   "safety": "Use only card and coins, at a table edge with nobody’s foot or face below. The book lies flat and well back, so that it cannot fall. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "short and wide: it goes back for the first loads, and little stays": "Short and wide: it goes back for the first loads, and little stays",
+    "longer: it sags far more, and a bend stays sooner": "Longer: it sags far more, and a bend stays sooner",
+    "half as wide: about twice the sag for the same coins": "Half as wide: about twice the sag for the same coins",
+    "slim and long: a bend stays already with few coins": "Slim and long: a bend stays already with few coins",
+    "twice as wide as 3: about half the sag": "Twice as wide as 3 cm: about half the sag"
+   }
+  },
+  "which-behavior-do-you-want": {
+   "title": "Which behavior do you want?",
+   "materials": "Paper and pencil.",
+   "setup": "You design: {x}.",
+   "say": "1. Must it go back, stay bent or break?\n2. Which load happens every day, and which only once?\n3. Draw a line from 0 to “breaks”.\n4. Mark the yield point, the daily load and the worst load on it.\n5. Compare:\n{a}.\n6. What would happen with the opposite behavior?",
+   "watch": [
+    {
+     "see": "If you want everything to be elastic:",
+     "means": "Then nothing could be formed, and nothing could soften a crash.",
+     "next": "Ask where a lasting bend is useful."
+    },
+    {
+     "see": "If you leave out how often the load comes:",
+     "means": "Many small loads can crack metal.",
+     "next": "Write the number of loads beside the daily load."
+    },
+    {
+     "see": "If you mark the yield point at the breaking point:",
+     "means": "Many metals bend far between the two.",
+     "next": "Leave a wide gap between them."
+    }
+   ],
+   "safety": "Use paper only. Do not bend real metal to and fro: it gets hot, and the broken end is sharp.",
+   "values": {
+    "the spring in a ballpoint pen": "the spring in a ballpoint pen",
+    "go back: all loads far below the yield point, and many thousands of them": "Go back: all loads far below the yield point, and many thousands of them",
+    "for a small knock go back; in a crash bend for good and take up energy; never snap": "For a small knock, go back. In a crash, bend for good and take up energy. Never snap",
+    "stay bent: thin and soft, bent by hand": "Stay bent: thin and soft, bent by hand",
+    "break along a line that was scored before": "Break along a line that was scored before",
+    "go back: daily load and worst load both below the yield point": "Go back: daily load and worst load both below the yield point",
+    "go back when it is taken off, yet let the optician bend it to fit": "Go back when you take them off, yet let the optician bend them to fit"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much longer does it get with 8 N? Tap one. Then tap the check mark.",
+  "num.i1.why": "Twice the force gives twice the stretch: 4 cm.",
+  "num.i2": "How much longer does it get with 10 N? Tap one. Then tap the check mark.",
+  "num.i2.why": "Each newton gives 0.5 cm, and 10 × 0.5 = 5 cm.",
+  "num.i3": "How much longer does it get with 100 N? Tap one. Then tap the check mark.",
+  "num.i3.why": "A third of the force gives a third of the stretch: 0.4 mm.",
+  "num.i4": "Which force makes it 8 cm longer? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each cm needs 2 N, and 8 × 2 = 16 N.",
+  "num.i5": "How long is it with 6 N? Tap one. Then tap the check mark.",
+  "num.i5.why": "Each 3 N adds 3 cm, so 12 + 6 = 18 cm.",
+  "num.i6": "How much was elastic? Tap one. Then tap the check mark.",
+  "num.i6.why": "The elastic part is what went back: 9 − 2 = 7 mm.",
+  "num.i7": "How much stayed? Tap one. Then tap the check mark.",
+  "num.i7.why": "All 14 mm went back, so nothing stayed.",
+  "num.i8": "How much went back? Tap one. Then tap the check mark.",
+  "num.i8.why": "What went back is 5 − 1.5 = 3.5 mm.",
+  "num.i9": "By how many degrees must the machine turn it? Tap one. Then tap the check mark.",
+  "num.i9.why": "It must go 5° farther, so that it springs back to 90°.",
+  "num.i10": "How far must the machine bend it? Tap one. Then tap the check mark.",
+  "num.i10.why": "It springs back 3°, so 60 + 3 = 63°.",
+  "num.i11": "Between which loads does the simple rule stop? Tap one. Then tap the check mark.",
+  "num.i11.why": "The rule would give 4 mm at 40 N, not 7 mm.",
+  "num.i12": "What sag would the simple rule give for 8 coins? Tap one. Then tap the check mark.",
+  "num.i12.why": "Each coin gives 1.5 mm, so 8 coins would give 12 mm.",
+  "num.i13": "What happens when the load is taken off? Tap one. Then tap the check mark.",
+  "num.i13.why": "2,000 N is below the yield point, so the rod goes back.",
+  "num.i14": "What happens when the load is taken off? Tap one. Then tap the check mark.",
+  "num.i14.why": "6,000 N is beyond the yield point, so part of the stretch stays.",
+  "num.i15": "What is glass? Tap one. Then tap the check mark.",
+  "num.i15.why": "It returns after a small bend, but cracks with no lasting bend.",
+  "num.i16": "Which one is elastic? Tap one. Then tap the check mark.",
+  "num.i16.why": "Elastic means that it returns, however little it moves.",
+  "num.i17": "What is it now? Tap one. Then tap the check mark.",
+  "num.i17.why": "A lasting change of shape in one piece is called plastic.",
+  "num.i18": "Can it have a crack? Tap one. Then tap the check mark.",
+  "num.i18.why": "Many loads below the yield point can grow a crack: fatigue.",
+  "num.i19": "Why count flights? Tap one. Then tap the check mark.",
+  "num.i19.why": "Each flight loads the metal once more.",
+  "num.i20": "Why is it built to do so? Tap one. Then tap the check mark.",
+  "num.i20.why": "Folding takes up energy, so the stop is longer and gentler.",
+  "num.i21": "What happened? Tap one. Then tap the check mark.",
+  "num.i21.why": "Wood can give way slowly under a long load.",
+  "num.i22": "What must every load stay below? Tap one. Then tap the check mark.",
+  "num.i22.why": "Loads below the yield point let the spring keep its length.",
+  "num.i23": "Which behavior is used? Tap one. Then tap the check mark.",
+  "num.i23.why": "The thinner shape has to stay.",
+  "num.i24": "Which behavior is needed? Tap one. Then tap the check mark.",
+  "num.i24.why": "The board has to come back to the same shape.",
+  "num.i25": "When does this fail? Tap one. Then tap the check mark.",
+  "num.i25.why": "Near and beyond the yield point, it stretches much more.",
+  "num.i26": "What does the flat part mean? Tap one. Then tap the check mark.",
+  "num.i26.why": "The flat part shows the metal flowing, which is plastic.",
+  "num.i27": "Which one is stiffer? Tap one. Then tap the check mark.",
+  "num.i27.why": "Less stretch for the same force means stiffer.",
+  "num.i28": "What do you do for a fair second test? Tap one. Then tap the check mark.",
+  "num.i28.why": "A used strip is no longer as it was, so take a new one.",
+  "num.i29": "What does this tell the engineer? Tap one. Then tap the check mark.",
+  "num.i29.why": "A small sag that goes back is normal.",
+  "num.i30": "How much longer do both get? Tap one. Then tap the check mark.",
+  "num.i30.why": "Each spring carries 3 N, so each gets 3 cm longer.",
+  "ep": "What happens to the thing in this scene? Tap one. Then tap the check mark.",
+  "ep.e": "the old shape returns when the load is gone",
+  "ep.p": "a new shape stays, in one piece",
+  "ep.b": "it cracks with almost no lasting bend",
+  "ep.r1": "It returns, and it can do so many times.",
+  "ep.r2": "The flat shape lasts only a moment, then the round one returns.",
+  "ep.r3": "Even glass goes back after a tiny bend.",
+  "ep.r4": "It rises again, far below the yield point.",
+  "ep.r5": "Living wood returns after a small bend.",
+  "ep.r6": "The spring goes back when the load leaves.",
+  "ep.r7": "A small bend goes back when you let go.",
+  "ep.r8": "The pole bends far and still returns.",
+  "ep.r9": "The lid jumps back each time.",
+  "ep.r10": "The walls of its holes spring back.",
+  "ep.r11": "The metal is bent past its yield point.",
+  "ep.r12": "The thin metal keeps the new shape.",
+  "ep.r13": "The clay hardly springs back at all.",
+  "ep.r14": "The new shape is wanted, and it stays.",
+  "ep.r15": "The sheet stays folded, in one piece.",
+  "ep.r16": "The post stays bent after the car has gone.",
+  "ep.r17": "The mark of the knife stays.",
+  "ep.r18": "The clip stays open, in one piece.",
+  "ep.r19": "It creeps back a little, but most of the change stays.",
+  "ep.r20": "Thin foil keeps its new shape very easily.",
+  "ep.r21": "It breaks with almost no lasting bend first.",
+  "ep.r22": "It snaps into pieces with almost no lasting bend.",
+  "ep.r23": "Dry pasta cracks with hardly any lasting bend.",
+  "ep.r24": "Thin glass shatters with no lasting bend.",
+  "ep.r25": "Ice hit quickly cracks with a clean face.",
+  "ep.r26": "Baked clay is hard now, so it cracks.",
+  "ep.r27": "Stone does not bend for good at room temperature.",
+  "ep.r28": "A dry, hard cracker snaps at once.",
+  "ep.r29": "The lead is brittle, so it snaps.",
+  "ep.r30": "The glass cracks with no lasting bend."
+ },
+ "words": {
+  "It goes back to the length that it had before": "It returns to its old length",
+  "elastic, but brittle when bent farther": "elastic, but brittle if bent far",
+  "the steel, for it returns exactly": "the steel, for it returns",
+  "Yes, cracks can grow slowly under many loads": "Yes, cracks can grow with loads",
+  "Each flight loads it once more": "Each flight loads it",
+  "Bending for good takes up energy": "Bending takes up energy",
+  "A part of the bend became lasting": "Part of the bend now stays",
+  "the second, for it moves less": "the second, as it moves less",
+  "Take a new strip of the same size": "Take a new, equal strip",
+  "It works as it should, for it returns": "It works well, for it returns"
+ }
+}

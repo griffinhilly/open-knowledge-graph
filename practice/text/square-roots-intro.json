@@ -1,0 +1,178 @@
+{
+  "title": "Square roots",
+  "intro": "You are learning which number times itself gives a number, and where roots lie between whole numbers.",
+  "errors": {
+    "divides-by-four": {
+      "means": "The area is side times side, so dividing by 4 does not give the side.",
+      "next": "Ask which number times itself gives the area."
+    },
+    "uses-one-fact-only": {
+      "means": "Your choice fits one fact but not the other.",
+      "next": "Check both."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is true in every case.",
+      "next": "Look for one case that breaks it."
+    },
+    "takes-both-roots-for-the-sign": {
+      "means": "The sign √ stands only for the root that is not negative.",
+      "next": "Look whether you see the root sign or an equation with x²."
+    },
+    "takes-a-root-of-a-negative": {
+      "means": "No real number times itself is negative.",
+      "next": "Square your answer and compare."
+    },
+    "mixes-up-the-two-minus-signs": {
+      "means": "A minus in front of the root differs from a minus under it.",
+      "next": "Check where the minus stands."
+    },
+    "takes-the-root-of-one-part": {
+      "means": "The root belongs to all that stands under it.",
+      "next": "Square your answer and compare."
+    },
+    "adds-the-roots": {
+      "means": "Adding the roots is not the same as the root of the sum.",
+      "next": "Work out what stands under the sign first."
+    },
+    "goes-by-the-look": {
+      "means": "The look of the number does not give its root.",
+      "next": "Multiply your answer by itself."
+    },
+    "takes-nearly-for-exactly": {
+      "means": "A value that is close is not the exact value.",
+      "next": "Multiply it by itself and compare."
+    },
+    "halves-instead-of-squaring": {
+      "means": "A root is not a half, and a square is not a double.",
+      "next": "Ask which number times itself gives it."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "scales-the-root-like-the-number": {
+      "means": "A number 4 times as large has a root only 2 times as large.",
+      "next": "Try 9 and 36."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    }
+  },
+  "tasks": {
+    "roots-that-come-out": {
+      "title": "Roots that come out",
+      "about": "This checks that you can find the root of a perfect square."
+    },
+    "between-two-numbers": {
+      "title": "Between two numbers",
+      "about": "This checks that you can find the whole numbers around a root."
+    },
+    "roots-with-sense": {
+      "title": "Roots with sense",
+      "about": "This checks that you can use roots, estimate and find slips."
+    },
+    "draw-a-square-with-this-area": {
+      "title": "A square with this area",
+      "materials": "squared or millimeter paper, a ruler, a pencil",
+      "setup": "You want a square with an area of {a} square centimeters. Use no calculator at first.",
+      "say": "1. Between which two whole numbers must the side lie? Say why.\nCheck: {b}.\n2. Draw the smaller and the larger square into the same corner.\n3. Try one decimal. Which two sides are just too small and just too large?\nCheck: {c}.\n4. Draw the square as well as your ruler allows.\n5. Check with a calculator: about {e}.\n6. Why is half of {a} not the side? Why will your drawing never be exact?",
+      "watch": [
+        {
+          "see": "If you gave half of {a} as the side:",
+          "means": "The root got mixed up with halving.",
+          "next": "Multiply your side by itself."
+        },
+        {
+          "see": "If you gave a quarter of {a} as the side:",
+          "means": "Area got mixed up with the way around.",
+          "next": "Count the squares inside."
+        },
+        {
+          "see": "If you stopped at the first decimal:",
+          "means": "One more decimal comes closer.",
+          "next": "Try the middle of the two sides."
+        },
+        {
+          "see": "If you wrote that the digits go on, so no ruler can show it:",
+          "means": "The drawing is close, and the number itself is exact.",
+          "next": "Name an area for which the side comes out whole."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "root.i1": "What is it? Tap one. Then tap the check mark.",
+    "root.i1.why": "11 × 11 = 121.",
+    "root.i2": "How long is one side? Tap one. Then tap the check mark.",
+    "root.i2.why": "9 × 9 = 81. 20.25 would be the side if 81 cm were the way around.",
+    "root.i3": "Which number is x? Tap one. Then tap the check mark.",
+    "root.i3.why": "(−7) × (−7) = 49.",
+    "root.i4": "Which number does the sign stand for? Tap one. Then tap the check mark.",
+    "root.i4.why": "The sign √ stands for the root that is not negative. The other one is written −√36.",
+    "root.i5": "What is the root of a negative number? Tap one. Then tap the check mark.",
+    "root.i5.why": "4 × 4 and (−4) × (−4) both give 16, never −16.",
+    "root.i6": "What is the value? Tap one. Then tap the check mark.",
+    "root.i6.why": "First the root, 5. Then the minus in front.",
+    "root.i7": "What is the root of this decimal? Tap one. Then tap the check mark.",
+    "root.i7.why": "0.3 × 0.3 = 0.09.",
+    "root.i8": "Which fraction is it? Tap one. Then tap the check mark.",
+    "root.i8.why": "3/4 × 3/4 = 9/16.",
+    "root.i9": "What comes out? Tap one. Then tap the check mark.",
+    "root.i9.why": "First the sum: √169 = 13.",
+    "root.i10": "Between which numbers does it lie? Tap one. Then tap the check mark.",
+    "root.i10.why": "36 < 40 < 49, and the roots of 36 and 49 are 6 and 7.",
+    "root.i11": "Which whole number is nearest? Tap one. Then tap the check mark.",
+    "root.i11.why": "9.5 × 9.5 = 90.25 is already too much, so √90 is below 9.5.",
+    "root.i12": "Which of the two is larger? Tap one. Then tap the check mark.",
+    "root.i12.why": "5.5 × 5.5 = 30.25, a little more than 30.",
+    "root.i13": "Which number stands under the root? Tap one. Then tap the check mark.",
+    "root.i13.why": "11 × 11 = 121.",
+    "root.i14": "Which number has this root? Tap one. Then tap the check mark.",
+    "root.i14.why": "1/2 × 1/2 = 1/4.",
+    "root.i15": "For which numbers is that so? Tap one. Then tap the check mark.",
+    "root.i15.why": "0 × 0 = 0 and 1 × 1 = 1. For 0.25 the root is 0.5.",
+    "root.i16": "Which number breaks the claim? Tap one. Then tap the check mark.",
+    "root.i16.why": "√0.16 = 0.4, and 0.4 is larger than 0.16.",
+    "root.i17": "What happens to the root? Tap one. Then tap the check mark.",
+    "root.i17.why": "From √16 = 4 to √64 = 8.",
+    "root.i18": "How long is the side of the larger garden? Tap one. Then tap the check mark.",
+    "root.i18.why": "14.1 × 14.1 = 198.81, close to 200. 20 × 20 would be 400.",
+    "root.i19": "What is the product? Tap one. Then tap the check mark.",
+    "root.i19.why": "√2 is the number that gives 2 when multiplied by itself.",
+    "root.i20": "Is this the exact value? Tap one. Then tap the check mark.",
+    "root.i20.why": "The display has room for only a few digits.",
+    "root.i21": "What do these two lines tell you? Tap one. Then tap the check mark.",
+    "root.i21.why": "2 lies between the two squares, so its root lies between the two numbers.",
+    "root.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "root.i22.why": "A root is not a half: 12 × 12 = 144.",
+    "root.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "root.i23.why": "The roots of 64 and 81 are 8 and 9, so √70 is between 8 and 9.",
+    "root.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "root.i24.why": "Add first: √100 = 10. A root may not be split over a plus.",
+    "root.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "root.i25.why": "The side of a square is the root of its area.",
+    "root.i26": "What is the root of a square? Tap one. Then tap the check mark.",
+    "root.i26.why": "5² = 25, and √25 = 5: the root undoes the square.",
+    "root.i27": "What is left after squaring? Tap one. Then tap the check mark.",
+    "root.i27.why": "√7 times itself is 7.",
+    "root.i28": "Which one is a perfect square? Tap one. Then tap the check mark.",
+    "root.i28.why": "15 × 15 = 225. 14 × 14 = 196 and 16 × 16 = 256.",
+    "root.i29": "Which last digit can no perfect square have? Tap one. Then tap the check mark.",
+    "root.i29.why": "The last digits are 0, 1, 4, 5, 6 or 9. Only the last digit of the factor decides.",
+    "root.i30": "What is the largest full square you can lay? Tap one. Then tap the check mark.",
+    "root.i30.why": "8 × 8 = 64 fits, 9 × 9 = 81 is too many.",
+    "root.i31": "What is it? Tap one. Then tap the check mark.",
+    "root.i31.why": "100 × 100 = 10,000.",
+    "root.i32": "√200 is about 14.1. About how much is this? Tap one. Then tap the check mark.",
+    "root.i32.why": "The number is 100 times as large, so its root is 10 times as large."
+  }
+}

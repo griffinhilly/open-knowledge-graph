@@ -1,0 +1,181 @@
+{
+  "title": "One thing, two ways",
+  "intro": "You are learning to keep apart a thing, the way it is given and a mental picture.",
+  "errors": {
+    "taken-for-idea": {
+      "means": "Every word calls up pictures, so a difference can seem private.",
+      "next": "Ask: could two people argue about it, or does each just have their own?"
+    },
+    "taken-for-sense": {
+      "means": "Two people think of it in two ways, so the way of giving can seem different.",
+      "next": "Ask: is there another expression, or only another feeling about the same one?"
+    },
+    "taken-for-reference": {
+      "means": "It is seen or felt so differently that it can seem to be another thing.",
+      "next": "Ask: if both people pointed to it, where would their fingers go?"
+    },
+    "taken-for-both": {
+      "means": "You understand the words, so there seems to be a thing that fits.",
+      "next": "Go and look: has anybody or anything all these features?"
+    },
+    "taken-for-empty": {
+      "means": "You do not know what fits, so it can seem that nothing does.",
+      "next": "Not known is not the same as not there. Ask whether something must fit."
+    },
+    "taken-for-senseless": {
+      "means": "Nothing fits, so the words can seem like empty talk.",
+      "next": "Ask: do you know what you would have to look for?"
+    }
+  },
+  "tasks": {
+    "thing-sense-or-picture": {
+      "title": "Thing, sense or picture?",
+      "about": "This checks whether you can tell the thing, the way it is given and a private picture apart."
+    },
+    "does-anything-fit": {
+      "title": "Does anything fit?",
+      "about": "This checks whether you can tell words with a sense from words without one."
+    },
+    "moon-telescope-eye": {
+      "title": "Moon, telescope, eye",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Your expression is {w}.",
+      "say": "Draw the moon, a telescope with a small image inside, and an eye.\nThe moon stands for the thing. The telescope image is the sense: one side only, but anyone may look. The image in the eye is the idea, one person's own.\nUnder each, write what it is for your expression.\nCompare:\n{x}\nAsk a partner, or invent three people. What is the same for all?\nWrite another expression that leads to the same thing.",
+      "watch": [
+        {
+          "see": "If you put a feeling under the telescope:",
+          "means": "Feelings belong to the eye.",
+          "next": "Ask: could you teach it to somebody who does not feel like that?"
+        },
+        {
+          "see": "If you think different ideas stop people understanding one another:",
+          "means": "They can share the sense and picture different things.",
+          "next": "Let two of your people agree on a sentence about the thing."
+        },
+        {
+          "see": "If the sense seems to be the same as the words:",
+          "means": "Another language can carry the same sense.",
+          "next": "Write the expression in other words."
+        },
+        {
+          "see": "If the comparison seems to limp somewhere:",
+          "means": "Every comparison does.",
+          "next": "Write one thing that the telescope does not show."
+        }
+      ],
+      "values": {
+        "thing: the house, with door and roof\nsense: found by age, the same for all who know the words\nideas: warm light, creaking stairs, or nothing at all": "Thing: the house, with door and roof.\nSense: found by age, the same for all who know the words.\nIdeas: warm light, creaking stairs or nothing at all.",
+        "thing: the blue whale\nsense: found by size\nideas: a dark back, a spray, a picture in a book": "Thing: the blue whale.\nSense: found by size.\nIdeas: a dark back, a spray, a picture in a book.",
+        "thing: the Nile\nsense: found by a city\nideas: heat, boats, a film": "Thing: the Nile.\nSense: found by a city.\nIdeas: heat, boats, a film.",
+        "thing: January 1\nsense: found by the calendar\nideas: snow, noise, a late breakfast": "Thing: January 1.\nSense: found by the calendar.\nIdeas: snow, noise, a late breakfast."
+      }
+    },
+    "two-ways-meet": {
+      "title": "Two ways meet",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Two expressions lead to one thing: {a} and {b}.",
+      "say": "Write a story of ten sentences. One person knows the first way, another the second. Nobody knows both lead to the same.\nA clue: {x}.\nThe turning point is one sentence of the form “... is ...”. What is new in it?\nJoin {a} to itself with “is.” What would that tell them?\nExplain with the words sense and reference why one is news.\nIs it news to somebody who knew all along?",
+      "watch": [
+        {
+          "see": "If your reader knows from the start:",
+          "means": "Good stories may do that, but the people inside must not know.",
+          "next": "Write what each believes just before the turn."
+        },
+        {
+          "see": "If your sentence says only that both are alike:",
+          "means": "It must be one and the same thing.",
+          "next": "Put “is no other than” in its place."
+        },
+        {
+          "see": "If you said the names changed their meaning:",
+          "means": "Nothing in the words has changed.",
+          "next": "Say what somebody knows now that they did not know before."
+        },
+        {
+          "see": "If you used reference to explain the news:",
+          "means": "The reference is the same on both sides.",
+          "next": "Ask what is different on the two sides."
+        }
+      ],
+      "values": {
+        "what one looks for by the bite marks, the other sees every evening": "the one sought for the bite marks is seen by the other every evening"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The same words, two women.",
+    "g1.r2": "Two men, Armstrong and Aldrin.",
+    "g1.r3": "Lima and Santiago.",
+    "g1.r4": "9 and 27.",
+    "g1.r5": "One has a cable or a battery, the other a tail.",
+    "g1.r6": "Two books, two authors.",
+    "g1.r7": "Two winners.",
+    "g1.r8": "Mercury and Neptune.",
+    "g1.r9": "Two towns with one name.",
+    "g1.r10": "4 and 8.5.",
+    "g1.r11": "Sunday and Monday.",
+    "g1.r12": "One spot, described from below and from above.",
+    "g1.r13": "The same amount of water, given from two sides.",
+    "g1.r14": "One point, two ways to find it. It is Frege's own kind of example.",
+    "g1.r15": "December 26, once by the feast, once by counting.",
+    "g1.r16": "One woman, two ways to her.",
+    "g1.r17": "One kind of animal, found by size or by a poster.",
+    "g1.r18": "One strip of asphalt, seen from two ends.",
+    "g1.r19": "One girl, two descriptions.",
+    "g1.r20": "42 both times, by two sums.",
+    "g1.r21": "One writer under two names. By Frege's view each name gives him in its own way.",
+    "g1.r22": "One bird, known by ear and by eye.",
+    "g1.r23": "The word leads both to the same animals in the same way.",
+    "g1.r24": "Each has a picture of their own. Neither has misunderstood.",
+    "g1.r25": "A color in the mind belongs to one person.",
+    "g1.r26": "The number is the same with a nail and without.",
+    "g1.r27": "One school, one expression, two feelings.",
+    "g1.r28": "The words say nothing about a chimney. Each reader adds something.",
+    "g1.r29": "The word covers all bread. The loaf is her private picture.",
+    "g1.r30": "They expect the same drops with other feelings.",
+    "g1.r31": "The sweetness comes from the aunt, not from the meaning.",
+    "g1.r32": "Both kinds of picture show a triangle. The word does not choose.",
+    "g1.r33": "They speak of one moon, with the same word.",
+    "g1": "By Frege's view, what is different here? Tap one. Then tap the check mark.",
+    "g1.r": "the thing itself (reference)",
+    "g1.s": "only the way in which one and the same thing is given (sense)",
+    "g1.i": "only the picture or feeling in the mind (idea)",
+    "g2.r1": "One knows what to look for, and there is one: the Nile.",
+    "g2.r2": "Nobody knows who it was. Yet there was one, if we do not split seconds.",
+    "g2.r3": "It is 102.",
+    "g2.r4": "Nobody has counted them. Still there is a number.",
+    "g2.r5": "One knows what to look for, and Everest fits.",
+    "g2.r6": "It is a date in May 1945.",
+    "g2.r7": "It is m.",
+    "g2.r8": "Marie Curie fits.",
+    "g2.r9": "It lies in the Pacific, deeper than any diver goes on a tank of air.",
+    "g2.r10": "It is 2.",
+    "g2.r11": "One can look it up: 1889.",
+    "g2.r12": "One understands it. But you can always add one.",
+    "g2.r13": "One knows what a king is. There was none.",
+    "g2.r14": "One can look for it corner by corner. Nothing can have three corners and four.",
+    "g2.r15": "It is clear what is asked for. No elephant lives there.",
+    "g2.r16": "One can check it: between them there is only 8.",
+    "g2.r17": "The words make a picture. No city could be there.",
+    "g2.r18": "One goes through the calendar and finds none.",
+    "g2.r19": "One understands every step, and at the end there is nobody.",
+    "g2.r20": "In the old tale he flies. No zoo has him.",
+    "g2.r21": "One understands the task. At the North Pole every way leads south.",
+    "g2.r22": "Halve it, and you have a smaller one.",
+    "g2.r23": "No group of words here says what to look for.",
+    "g2.r24": "Four small words that do not hold together.",
+    "g2.r25": "One cannot even begin to look.",
+    "g2.r26": "“Because of” waits for a reason that does not come.",
+    "g2.r27": "The parts do not fit into one another.",
+    "g2.r28": "There is no thing named that could be with or without.",
+    "g2.r29": "“Lake” is a good word. The others do not join it.",
+    "g2.r30": "“Mountain” appears, and yet nothing is asked for.",
+    "g2.r31": "A pile of nors makes no condition.",
+    "g2.r32": "“Two” of what, between what? It does not say.",
+    "g2.r33": "“Year” stands there alone. No year is described.",
+    "g2": "Read the words. What do they have? Tap one. Then tap the check mark.",
+    "g2.b": "a sense, and something that fits",
+    "g2.e": "a sense, but nothing that fits",
+    "g2.n": "no sense: the words do not come together"
+  }
+}

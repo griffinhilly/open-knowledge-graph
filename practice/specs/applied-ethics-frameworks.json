@@ -1,0 +1,897 @@
+{
+ "topic": "applied-ethics-frameworks",
+ "learner": "self",
+ "understand": {
+  "q": "how does one get from a general rule to a decision in a real case?",
+  "field": "applied ethics: careful thinking about right and wrong in a certain field, such as medicine, business, animals or technology",
+  "link": "a rule alone decides nothing: a link is needed that says what this case is (“skating wears down the steps”)",
+  "steps": "steps: who is concerned? what are the facts? what do results, duties and character say? decide, name the reason, say what would change it",
+  "slips": "typical slips: guessing a fact, leaving somebody out, following the wording against the purpose",
+  "two": "people with the same rule can come to different answers, and both may think carefully; the rule still shuts many answers out",
+  "agree": "if different ways of thinking agree, the answer stands firmer, but it is not proved",
+  "twin": "normative-ethics-overview and ethical-frameworks-comparison present the ways of thinking; here they are put to work"
+ },
+ "can": {
+  "link": {
+   "claim": "explain",
+   "does": "finds the link between rule and decision"
+  },
+  "slip": {
+   "claim": "recognize",
+   "does": "finds the place where an application went wrong"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "takes one case through all the steps"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "shows how one rule can lead to two answers"
+  }
+ },
+ "errors": {
+  "fact-on-the-side": {
+   "looks": "picks a fact that does not matter here",
+   "suggests": "it may be true, and it is about the same things",
+   "next": "ask: if it were false, would the decision change?"
+  },
+  "another-reason": {
+   "looks": "picks another reason",
+   "suggests": "it speaks for the decision, but not by way of this rule",
+   "next": "cover the decision: does the sentence have to do with the rule?"
+  },
+  "says-the-rule-again": {
+   "looks": "says the rule once more",
+   "suggests": "it fits the rule perfectly, because it is the rule",
+   "next": "ask: does it tell me something about this case?"
+  },
+  "suspects-a-guess": {
+   "looks": "says that a fact was guessed",
+   "suggests": "the reasoner did overlook something, and that feels like not knowing",
+   "next": "ask: is a fact unsure, or is a person or a purpose forgotten?"
+  },
+  "misses-a-person": {
+   "looks": "says that somebody was left out",
+   "suggests": "somebody comes off badly, but the reasoner did think of them",
+   "next": "ask: is the person missing from the reasoning, or is something else wrong?"
+  },
+  "suspects-the-wording": {
+   "looks": "says that the wording was followed too strictly",
+   "suggests": "there is a rule in quotation marks, and it leads to a bad end",
+   "next": "ask: would the rule be fine if the facts were right and all were counted?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-link",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule: One must not damage what belongs to others.\nDecision: We do not skate on the library steps.",
+      "a": "Skating wears down the edges of the steps.",
+      "no": {
+       "The steps are open to everybody.": "fact-on-the-side",
+       "Skating is more fun in the park behind the library.": "another-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule: One should warn people of a danger.\nDecision: We put up a sign at the pond.",
+      "a": "The ice on the pond is thin.",
+      "no": {
+       "The pond is very beautiful.": "fact-on-the-side",
+       "People should always be warned before something happens.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: Whoever breaks something should help to repair it.\nDecision: Lena helps to mend the fence.",
+      "a": "It was Lena's ball that broke the board.",
+      "no": {
+       "Lena is good at mending things made of wood.": "another-reason",
+       "Broken things ought to be repaired.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: A promise should be kept.\nDecision: Omar goes to the choir tonight.",
+      "a": "Omar told the choir that he would come.",
+      "no": {
+       "Omar has nothing else to do tonight.": "another-reason",
+       "The choir begins at seven.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: Nobody should be blamed without being heard.\nDecision: The coach waits until Tuesday.",
+      "a": "Ivo can only tell his side on Tuesday.",
+      "no": {
+       "The coach does not like to decide things on a Monday.": "another-reason",
+       "Blame without hearing is unfair.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: Private letters are not to be read by others.\nDecision: The museum keeps the box shut.",
+      "a": "The writer of the letters is alive and has not agreed.",
+      "no": {
+       "The box is heavy, very old and has a lock that is hard to open.": "fact-on-the-side",
+       "One does not read what is private.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: Animals should not suffer without need.\nDecision: The farm buys a larger barn.",
+      "a": "The cows cannot lie down properly in the old one.",
+      "no": {
+       "The larger barn looks better from the road.": "another-reason",
+       "Needless suffering is to be avoided.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: Equal work deserves equal pay.\nDecision: The shop raises Mia's pay.",
+      "a": "Mia does the same work as Leo and got less.",
+      "no": {
+       "Mia has asked the owner for more money twice this year.": "another-reason",
+       "The shop had a good year.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rule: Scarce things should go to those who need them most.\nDecision: The last blanket goes to the baby.",
+      "a": "The baby gets cold faster than the others.",
+      "no": {
+       "The baby was the first to arrive.": "another-reason",
+       "The blanket is made of wool.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rule: A person should agree before a picture of them is printed.\nDecision: The photo stays out of the paper.",
+      "a": "Tess, who is in the photo, has said no.",
+      "no": {
+       "The photo is a little dark.": "another-reason",
+       "Pictures of people need a yes.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: One should leave a place as good as one found it.\nDecision: The hikers pack up their peels.",
+      "a": "Peels lie there for months.",
+      "no": {
+       "The hikers are proud of their pack.": "fact-on-the-side",
+       "There may be a prize for clean paths this year.": "another-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rule: Those who are concerned should have a say.\nDecision: The town asks the people on Mill Road.",
+      "a": "The new bus line will run past their doors.",
+      "no": {
+       "People on Mill Road like to be asked for advice.": "fact-on-the-side",
+       "Everybody concerned must be asked.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rule: One must not take advantage of somebody's ignorance.\nDecision: The dealer names the real price.",
+      "a": "The seller does not know that the stamp is rare.",
+      "no": {
+       "The dealer owns many stamps and knows them well.": "fact-on-the-side",
+       "Taking advantage is wrong.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rule: Help is owed when it is urgent and costs little.\nDecision: Kim calls the station master.",
+      "a": "A stranger has left her medicine on the train.",
+      "no": {
+       "Kim likes to use the telephone.": "another-reason",
+       "Trains here run every hour.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rule: A judge must not take sides.\nDecision: Ruth steps down as a judge of the contest.",
+      "a": "Ruth's son is one of the singers.",
+      "no": {
+       "Ruth has judged for ten years.": "fact-on-the-side",
+       "Taking sides makes judging unfair.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: A gift must not be used against the giver's wish.\nDecision: The club does not buy a drum with the money.",
+      "a": "The giver wrote: “for new notes only.”",
+      "no": {
+       "The club already has a drum that hardly anybody plays.": "another-reason",
+       "Gifts come with thanks.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rule: Nobody should be shut out because of a disability.\nDecision: The theater builds a ramp.",
+      "a": "A wheelchair cannot get up the stairs.",
+      "no": {
+       "The stairs were built of stone in 1930.": "fact-on-the-side",
+       "Everyone should be let in.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rule: Do not treat others in a way you would not accept for yourself.\nDecision: Ben turns off his drums at nine.",
+      "a": "The neighbor goes to bed at nine, and Ben hates noise at bedtime.",
+      "no": {
+       "The drums sound best in the afternoon.": "another-reason",
+       "The neighbor lives on the second floor.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rule: One should not lie to get an advantage.\nDecision: Nora writes “beginner” on the form.",
+      "a": "Beginners pay more, and Nora is a beginner.",
+      "no": {
+       "Nora has filled in many forms of this kind before.": "fact-on-the-side",
+       "Lying for gain is dishonest.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rule: Experiments need the consent of those who take part.\nDecision: The scientist repeats the talk in Spanish.",
+      "a": "Some of those who take part understood nothing in English.",
+      "no": {
+       "The scientist speaks Spanish well.": "fact-on-the-side",
+       "Consent has to be given.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rule: Future people count as well.\nDecision: The village does not cut the whole forest.",
+      "a": "A forest needs eighty years to grow back.",
+      "no": {
+       "The wood would bring a good price at the market today.": "fact-on-the-side",
+       "Those who come later matter too.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rule: One should pay back what one has borrowed.\nDecision: Tom brings Mr. Olsen six eggs.",
+      "a": "Tom got six eggs from him last week.",
+      "no": {
+       "Mr. Olsen likes to have eggs for breakfast.": "another-reason",
+       "Debts are to be paid.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rule: A rule should hold for everyone alike.\nDecision: The captain sits out as well.",
+      "a": "The captain came late, as Max did.",
+      "no": {
+       "The captain is tired and would like to rest.": "another-reason",
+       "Rules without exceptions are fair.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rule: Secrets must be kept unless somebody is in danger.\nDecision: Ada tells the lifeguard about Jo's plan.",
+      "a": "Jo plans to swim out alone in the storm.",
+      "no": {
+       "Ada does not like secrets.": "another-reason",
+       "The lifeguard is Ada's uncle.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Rule: Whoever sells something must name its faults.\nDecision: Pia mentions the bike's brake.",
+      "a": "The brake sometimes slips in the rain.",
+      "no": {
+       "The bike has a red bell.": "fact-on-the-side",
+       "Honest sellers sell more in the long run.": "another-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rule: One should not waste what others lack.\nDecision: The hotel turns the fountain off.",
+      "a": "In the villages nearby the wells are dry.",
+      "no": {
+       "The fountain is loud, and it is out of fashion.": "another-reason",
+       "Waste should be avoided.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Rule: A person may decide about their own body.\nDecision: The hairdresser does not cut the braid.",
+      "a": "Mei has said that the braid stays.",
+      "no": {
+       "Short hair is quicker to wash.": "another-reason",
+       "The hairdresser has sharp scissors.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Rule: Who carries the risk should be told of it.\nDecision: The firm writes to the workers.",
+      "a": "The new glue can harm the lungs.",
+      "no": {
+       "The firm has a new writing paper.": "fact-on-the-side",
+       "Risks must not be kept secret.": "says-the-rule-again"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Rule: Mistakes should be corrected where they were made.\nDecision: The newspaper prints a note on page 1.",
+      "a": "The false report stood on page 1.",
+      "no": {
+       "Most readers look at page 1 before all others.": "another-reason",
+       "The newspaper has twelve pages.": "fact-on-the-side"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rule: Those who cause a cost should bear it.\nDecision: The builder pays for the new road surface.",
+      "a": "The builder's trucks broke the old one.",
+      "no": {
+       "The builder has more money than the town.": "another-reason",
+       "A new road surface costs a lot of money these days.": "fact-on-the-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "g": "a fact was only guessed",
+     "p": "somebody who is concerned was left out",
+     "r": "the wording was followed against the purpose"
+    },
+    "items": [
+     {
+      "t": "“One should help the hungry. The man on the bench looks hungry, so I will buy him three meals.” He is waiting for his wife and has just had lunch.",
+      "g": "g",
+      "w": "r1",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Danger comes first, so we cut the old tree down.” Nobody has asked an expert if it is ill.",
+      "g": "g",
+      "w": "r2",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Cheaters are out. Finn was so fast that he must have cheated.”",
+      "g": "g",
+      "w": "r3",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“We should do what helps most people. Surely most want the pool.” No one has asked them.",
+      "g": "g",
+      "w": "r4",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Do not give people what harms them. Kids get a cold from cold juice, so there will be none.”",
+      "g": "g",
+      "w": "r5",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Pay back your debts. I think that I owe her about ten dollars, so here are ten.” The note in the drawer says twenty-five.",
+      "g": "g",
+      "w": "r6",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“One must not disturb nests, so the ladder stays away.” The nest has been empty since spring, and one look would have shown it.",
+      "g": "g",
+      "w": "r7",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Gifts should give joy. Everybody loves chocolate, so Ravi gets some.” Ravi told us in May that he cannot eat it.",
+      "g": "g",
+      "w": "r8",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The guilty one pays. Bo was the last in the room, so Bo pays.” The window was already broken in the morning.",
+      "g": "g",
+      "w": "r9",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Rare animals must be protected, so the beetle stays and the path goes.” The beetle turns out to be a common one.",
+      "g": "g",
+      "w": "r10",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“We owe the truth to customers: the honey is from here.” The label on the barrel names another country.",
+      "g": "g",
+      "w": "r11",
+      "e": {
+       "p": "misses-a-person",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The party makes twenty people happy, so it can go on until two.” Next door a nurse sleeps before her early shift.",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“Both sides agreed to swap rooms.” The third pupil in room 5 heard of it on moving day.",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The dam brings light to the town, and it harms no one.” The fishers down the river are not mentioned.",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The shorter bus route saves everybody time.” The two farms at the old stop now have an hour to walk.",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“I may give my things away, so I gave the piano away.” His sister practices on it every day.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“We share the harvest among all who picked.” Those who had planted and watered got nothing.",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The new timetable suits teachers and pupils.” The cleaners now start at four in the morning.",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The film is fine: all the actors have agreed.” The family in whose garden they filmed has not been asked.",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The two friends have settled their quarrel, and all is well.” Mina, whose bike they broke in it, is still walking.",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The fence keeps our dogs safe, so it is a good fence.” It cuts off the old lady's only way to the well.",
+      "g": "p",
+      "w": "r21",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "“The team voted for training at six.” The one member who was ill that day has to care for her brother at six.",
+      "g": "p",
+      "w": "r22",
+      "e": {
+       "g": "suspects-a-guess",
+       "r": "suspects-the-wording"
+      }
+     },
+     {
+      "t": "The sign says “No dogs.” So the guard sends the blind man's guide dog away.",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Quiet in the library!” So nobody calls out when the shelf begins to tip over.",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Everyone gets the same.” So the two-year-old gets a man's portion of beans and the same size of boots.",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“A promise is a promise.” So she goes to the picnic as promised and leaves her brother alone with a broken arm.",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“No food in the hall.” So the boy with low blood sugar may not take his glucose.",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Always tell the truth.” So he tells the stranger on the phone that he is home alone.",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Do not walk on the grass.” So they let the little one stand there and cry until the gardener comes.",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Whoever comes late waits outside.” So the doctor who was called to the stage waits outside.",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Finders must hand things in at the desk.” So he hands in the half-eaten apple that he found in the grass.",
+      "g": "r",
+      "w": "r31",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Only members may use the phone.” So the passerby may not call the fire department.",
+      "g": "r",
+      "w": "r32",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     },
+     {
+      "t": "“Leave everything as you find it.” So the campers leave the tap running that somebody forgot to close.",
+      "g": "r",
+      "w": "r33",
+      "e": {
+       "g": "suspects-a-guess",
+       "p": "misses-a-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-case-from-start-to-end",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A sports club wants to put cameras at the gate, because bikes have been stolen.",
+      "w": "members, visitors, neighbors, the thief too",
+      "f": "how many bikes? does a camera stop thieves? who sees the films?"
+     },
+     {
+      "c": "In a dry summer a town has to share out its water.",
+      "w": "families, farmers, the hospital, the pool, animals, the next town",
+      "f": "how much is there? who needs how much? until when?"
+     },
+     {
+      "c": "A library wants to sell its old books to buy new ones.",
+      "w": "readers now, readers later, those who gave the books, those who work there",
+      "f": "is one of them rare? who still borrows them? what would the new ones cost?"
+     },
+     {
+      "c": "A zoo is offered an elephant from a circus that closes.",
+      "w": "the elephant, the visitors, the keepers, the other animals, the circus people",
+      "f": "how much room is there? are there other elephants? what else could happen to it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a case: {c}",
+   "ask": "step 1: who is concerned? compare: {w} | step 2: what must one know? compare: {f} | step 3: ask three questions: what will come of it? what is owed to somebody or forbidden? what would a good person do here? | step 4: write a decision and the missing link: “... because in this case ...” | step 5: who has to give something up? what is owed to them? | step 6: which new fact would change your mind?",
+   "watch": [
+    {
+     "see": "your decision came before step 1",
+     "means": "that happens to everybody",
+     "next": "keep it as a guess and test it at each step"
+    },
+    {
+     "see": "all three questions in step 3 give the same answer",
+     "means": "this makes the answer stronger, and it is still no proof",
+     "next": "look for a person or a fact that all three overlooked"
+    },
+    {
+     "see": "the questions give different answers",
+     "means": "then the case is really hard",
+     "next": "write what speaks most for the side that you do not choose"
+    },
+    {
+     "see": "you need facts that you do not have",
+     "means": "so it is in real life",
+     "next": "write “if ..., then ...; if not, then ...”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-rule-two-answers",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Do what is best for all who are concerned.",
+      "c": "May the old factory be turned into a parking lot?",
+      "x": "today or in thirty years? do birds count? is one great loss worth many small gains?"
+     },
+     {
+      "r": "Treat nobody merely as a tool.",
+      "c": "May a shop film its customers to learn what they like?",
+      "x": "does a sign at the door make it all right? what if they cannot shop elsewhere?"
+     },
+     {
+      "r": "Treat equal cases equally.",
+      "c": "Should each pupil get the same time for the test?",
+      "x": "is equal the same minutes or the same chance? who counts as an equal case?"
+     },
+     {
+      "r": "Do what a good neighbor would do.",
+      "c": "The man next door plays the trumpet badly and loudly. Should one say something?",
+      "x": "is a good neighbor patient or frank? does it matter that he is lonely?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the rule: {r}\nthe case: {c}",
+   "ask": "Ana and Leo both hold this rule, and they come to different answers | write how that can happen: three sentences for Ana, three for Leo; neither may give up the rule | some help: {x} | underline the point at which they part | is it a fact, the meaning of a word, or the weight that each one gives to something? | write a question that could bring them closer | last: does the rule still help, though it does not decide alone? one sentence",
+   "watch": [
+    {
+     "see": "one of the two drops the rule",
+     "means": "then they no longer share it",
+     "next": "begin both texts with the same first sentence, the rule"
+    },
+    {
+     "see": "one of the two looks foolish",
+     "means": "give each a reason that you could respect",
+     "next": "ask: what does this one see that the other overlooks?"
+    },
+    {
+     "see": "you think that a rule which allows two answers is useless",
+     "means": "it does shut out other answers",
+     "next": "write an answer that this rule clearly forbids"
+    },
+    {
+     "see": "you cannot find the point where they part",
+     "means": "it often hides in one word of the rule",
+     "next": "explain each word of the rule with an example"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "euthanasia, abortion, live party politics": "not for this page; the old text used assisted dying and factory farming",
+  "which decision is right": "never scored",
+  "facts, words or values in a quarrel": "moral-disagreement-sources"
+ },
+ "sources": [
+  "https://iep.utm.edu/ap-ethic/"
+ ],
+ "lines": {
+  "link.i1": "Which sentence leads from the rule to the decision?",
+  "link.i1.why": "skating is what does the damage, so the rule reaches the skaters",
+  "link.i2": "What must be added so that the decision follows?",
+  "link.i2.why": "thin ice is the danger that the rule speaks of",
+  "link.i3": "Which missing link did they have in mind?",
+  "link.i3.why": "the rule speaks of whoever broke it, and that was Lena",
+  "link.i4": "Fill the gap between the rule and the decision.",
+  "link.i4.why": "saying that he would come is the promise",
+  "link.i5": "Which sentence leads from the rule to the decision?",
+  "link.i5.why": "waiting is the only way to hear him",
+  "link.i6": "What must be added so that the decision follows?",
+  "link.i6.why": "without a yes from the writer the letters stay private",
+  "link.i7": "Which missing link did they have in mind?",
+  "link.i7.why": "in the old barn they suffer, and a barn can be changed",
+  "link.i8": "Fill the gap between the rule and the decision.",
+  "link.i8.why": "same work, less pay: that is what the rule forbids",
+  "link.i9": "Which sentence leads from the rule to the decision?",
+  "link.i9.why": "who gets cold fastest needs the blanket most",
+  "link.i10": "What must be added so that the decision follows?",
+  "link.i10.why": "she has not agreed, and the rule asks for a yes",
+  "link.i11": "Which missing link did they have in mind?",
+  "link.i11.why": "left behind, the peels would make the place worse",
+  "link.i12": "Fill the gap between the rule and the decision.",
+  "link.i12.why": "the bus line concerns the people on Mill Road",
+  "link.i13": "Which sentence leads from the rule to the decision?",
+  "link.i13.why": "not knowing that the stamp is rare is the ignorance that must not be used",
+  "link.i14": "What must be added so that the decision follows?",
+  "link.i14.why": "medicine is urgent, and a call costs little",
+  "link.i15": "Which missing link did they have in mind?",
+  "link.i15.why": "a mother is likely to take her son's side",
+  "link.i16": "Fill the gap between the rule and the decision.",
+  "link.i16.why": "the note tells the giver's wish",
+  "link.i17": "Which sentence leads from the rule to the decision?",
+  "link.i17.why": "the stairs shut out people in wheelchairs",
+  "link.i18": "What must be added so that the decision follows?",
+  "link.i18.why": "Ben himself would not accept noise at bedtime",
+  "link.i19": "Which missing link did they have in mind?",
+  "link.i19.why": "to write anything else would be a lie that saves money",
+  "link.i20": "Fill the gap between the rule and the decision.",
+  "link.i20.why": "who understood nothing cannot agree",
+  "link.i21": "Which sentence leads from the rule to the decision?",
+  "link.i21.why": "people of the future would find no forest",
+  "link.i22": "What must be added so that the decision follows?",
+  "link.i22.why": "the six eggs were borrowed",
+  "link.i23": "Which missing link did they have in mind?",
+  "link.i23.why": "both came late, so the rule reaches both",
+  "link.i24": "Fill the gap between the rule and the decision.",
+  "link.i24.why": "The storm is the danger for which the rule makes an exception. With such a plan, tell a grown-up or the lifeguard now, and call 911 if the swim has begun.",
+  "link.i25": "Which sentence leads from the rule to the decision?",
+  "link.i25.why": "the slipping brake is a fault",
+  "link.i26": "What must be added so that the decision follows?",
+  "link.i26.why": "water is what others lack here",
+  "link.i27": "Which missing link did they have in mind?",
+  "link.i27.why": "it is Mei's body, and she has decided",
+  "link.i28": "Fill the gap between the rule and the decision.",
+  "link.i28.why": "the workers breathe the glue, so they carry the risk",
+  "link.i29": "Which sentence leads from the rule to the decision?",
+  "link.i29.why": "page 1 is where the mistake was made",
+  "link.i30": "What must be added so that the decision follows?",
+  "link.i30.why": "the trucks caused the cost",
+  "slip": "somebody applies a rule to a case. Where does it go wrong?",
+  "slip.g": "the decision hangs on something that nobody checked",
+  "slip.p": "the decision touches a person who does not turn up in the reasoning",
+  "slip.r": "the rule was made for something else, and here its words lead the wrong way",
+  "slip.r1": "looks were taken for a fact",
+  "slip.r2": "whether there is danger is not known",
+  "slip.r3": "being fast shows no cheating",
+  "slip.r4": "what most want was assumed",
+  "slip.r5": "that colds come from cold juice is an unchecked belief",
+  "slip.r6": "a look at the note was needed",
+  "slip.r7": "nobody looked if there was a bird",
+  "slip.r8": "“everybody” was a guess",
+  "slip.r9": "being last was taken for proof",
+  "slip.r10": "the kind of beetle was not checked",
+  "slip.r11": "nobody had read the label",
+  "slip.r12": "the nurse is not in the reasoning",
+  "slip.r13": "the third one is concerned too",
+  "slip.r14": "the fishers will feel it most",
+  "slip.r15": "“everybody” did not include them",
+  "slip.r16": "the sister was forgotten",
+  "slip.r17": "the planters are concerned as well",
+  "slip.r18": "nobody thought of the cleaners",
+  "slip.r19": "the family is concerned too",
+  "slip.r20": "Mina is left out",
+  "slip.r21": "the old lady does not turn up",
+  "slip.r22": "the ill member had no say",
+  "slip.r23": "the sign is meant for pets; a guide dog replaces eyes",
+  "slip.r24": "The rule is there for readers. When a shelf tips, shout a warning at once and get away from it.",
+  "slip.r25": "the point is fair treatment, not equal sizes",
+  "slip.r26": "Promises are not meant to stop help. A hurt child needs a grown-up now; call 911 if none comes at once.",
+  "slip.r27": "The rule is about crumbs, not medicine. Glucose for low blood sugar cannot wait. Tell a grown-up now. Call 911 if the person gets less alert, faints, has a seizure or cannot be woken.",
+  "slip.r28": "The truth is not owed to a stranger on the phone. Hang up and tell a grown-up now; call 911 if you are in danger.",
+  "slip.r29": "the rule protects the lawn; a few steps to a crying toddler are no harm",
+  "slip.r30": "the rule keeps the show from being disturbed, and here the doctor is needed",
+  "slip.r31": "the rule was made for things that somebody misses",
+  "slip.r32": "A fire comes before phone costs. Everybody gets out at once, and somebody calls 911 from outside.",
+  "slip.r33": "the rule is meant to prevent damage, and here it causes some"
+ }
+}

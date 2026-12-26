@@ -1,0 +1,126 @@
+{
+ "title": "Similar triangles from two angles",
+ "intro": "You are learning when two triangles have the same shape, going by their angles.",
+ "errors": {
+  "forgets-the-third-angle": {
+   "means": "The third angle follows from the other two, and it may match.",
+   "next": "Work out all three angles of both triangles."
+  },
+  "matches-one-pair-only": {
+   "means": "One equal angle, or a general likeness, is not enough.",
+   "next": "Ask how large the other two angles are."
+  },
+  "says-impossible-although-it-works": {
+   "means": "These facts still allow two triangles of the same shape.",
+   "next": "Try to draw two that fit and are similar."
+  }
+ },
+ "tasks": {
+  "how-many-times-as-large": {
+   "title": "How many times as large?",
+   "about": "This checks that you can find the scale factor and a missing side."
+  },
+  "same-shape-or-not": {
+   "title": "Same shape or not?",
+   "about": "This checks that you can decide from the angles whether triangles are similar."
+  },
+  "height-with-a-mirror": {
+   "title": "Height with a mirror",
+   "materials": "a flat mirror or a phone with a dark screen, a tape measure, paper, a pencil",
+   "setup": "Indoors, lay the mirror flat on the floor, {d} from the spot straight below the top edge of {t}. Put a paper dot M on its middle.",
+   "say": "1. Step back in a straight line until you see the top edge at M.\n2. Measure from M to your feet, and from floor to eyes.\n3. Sketch both right triangles from the side.\n4. The light leaves the mirror at the angle it came in. Why are the triangles similar?\n5. Work out: height / {d} = eye height / your distance from M.\n6. Measure the real height. How close were you?\n7. Say why two equal angles were enough.",
+   "watch": [
+    {
+     "see": "If your result is far too large or too small:",
+     "means": "The two distances may be swapped.",
+     "next": "Put each height with the distance on its own side of M."
+    },
+    {
+     "see": "If you named only the right angles:",
+     "means": "That is one pair, and you need two.",
+     "next": "Look at what the two light rays do at the mirror."
+    },
+    {
+     "see": "If your result is a few centimeters off:",
+     "means": "The dot, the floor marks or your eyes were not exact.",
+     "next": "Step back and look once more, then take the mean."
+    },
+    {
+     "see": "If you added the difference between the distances:",
+     "means": "Similar triangles are multiplied, not added to.",
+     "next": "Ask how many times as far the wall point is as your feet."
+    }
+   ],
+   "safety": "The mirror lies on the floor where nobody walks, and you step back slowly on a clear floor. No climbing: ask a grown-up to measure what you cannot reach from the floor. Never point a mirror at the sun."
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "materials": "paper, a ruler, a protractor, a pencil",
+   "setup": "Somebody wrote this:\n{w}",
+   "say": "1. Find the slip and say it in one sentence.\n2. Draw or work out something that shows it is wrong.\n3. Write the right answer. Check:\n{a}\n4. Explain why two equal angles are enough. What do you know about the third ones?",
+   "watch": [
+    {
+     "see": "If your answer is only “wrong”:",
+     "means": "It does not yet show where the slip is.",
+     "next": "Name the word or number that fails."
+    },
+    {
+     "see": "If you measured the third angle:",
+     "means": "It can be worked out without measuring.",
+     "next": "Say what all three angles add up to."
+    },
+    {
+     "see": "When your reason takes two equal sums away from 180°:",
+     "means": "That is exactly why AA works.",
+     "next": "Try the idea on a square and a long rectangle."
+    }
+   ],
+   "values": {
+    "one pair is not enough: 50°, 60°, 70° and 50°, 50°, 80° have different shapes": "One pair is not enough: 50°, 60°, 70° and 50°, 50°, 80° are different shapes.",
+    "the sides are multiplied: 9 / 6 = 1.5 and 8 · 1.5 = 12": "The sides are multiplied: 9 / 6 = 1.5 and 8 · 1.5 = 12.",
+    "the third angles are 80° and 60°, so all three match": "The third angles are 80° and 60°, so all three match.",
+    "the shape is the same, the size is open": "The shape is the same, but the size is open.",
+    "Ann: “A and D are equal, B and E are equal. AB = 6, DE = 9, BC = 8, so EF = 8 + 3 = 11.”": "Ann: “The angles at A and D are equal, and those at B and E. AB = 6, DE = 9, BC = 8, so EF = 8 + 3 = 11.”"
+   }
+  }
+ },
+ "lines": {
+  "aa": "What do the facts tell about the two triangles? Tap one. Then tap the check mark.",
+  "aa.yes": "Two pairs of angles are equal, so the third pair is equal as well.",
+  "aa.no": "At least one angle of the first has no partner in the second.",
+  "aa.open": "Triangles of the same shape and of different shapes both fit the facts.",
+  "aa.w1": "The first has 180 − 40 − 60 = 80 as well.",
+  "aa.w2": "180 − 90 − 35 = 55, so both have 35°, 55° and 90°.",
+  "aa.w3": "All angles are 60° in both.",
+  "aa.w4": "Both have 45°, 45° and 90°.",
+  "aa.w5": "180 − 100 − 30 = 50, and 180 − 50 − 30 = 100.",
+  "aa.w6": "They share the angle at A, and the angles at D and B are equal.",
+  "aa.w7": "The angles at M are equal, and so are the alternate interior angles at A and D.",
+  "aa.w8": "The shared angle and the right angle make two pairs.",
+  "aa.w9": "180 − 25 − 65 = 90 in the first.",
+  "aa.w10": "The other two are (180 − 20) / 2 = 80 in both.",
+  "aa.w11": "180 − 72 − 72 = 36, and 180 − 36 − 72 = 72.",
+  "aa.w12": "The first has 80° left, the second 70°.",
+  "aa.w13": "180 − 50 − 60 = 70, so the second has no right angle.",
+  "aa.w14": "The first has 90° left, the second 45°.",
+  "aa.w15": "The first has only angles of 60°.",
+  "aa.w16": "50° is left in the first, 40° in the second.",
+  "aa.w17": "180 − 20 − 80 = 80, so there is no 120°.",
+  "aa.w18": "The first has 60° left, the second 40°.",
+  "aa.w19": "The first has a right angle, the second has 75° left.",
+  "aa.w20": "A second angle of 95° beside 90° would be more than 180°.",
+  "aa.w21": "150° is left in the first, 130° in the second.",
+  "aa.w22": "55° is left in the first, 50° in the second.",
+  "aa.w23": "The other two share 130° and can do so in many ways.",
+  "aa.w24": "The two acute angles can be 30° and 60° in one, 45° and 45° in the other.",
+  "aa.w25": "The angle between the equal sides may differ.",
+  "aa.w26": "The angles can be 40°, 40°, 100° or 40°, 70°, 70°.",
+  "aa.w27": "The second can have 50° and 60° beside it, or 30° and 80°.",
+  "aa.w28": "A side alone tells nothing about the shape.",
+  "aa.w29": "The second angle of the other one is not known.",
+  "aa.w30": "It may be 100° in one and 140° in the other.",
+  "aa.w31": "A long flat triangle and a compact one can have equal areas.",
+  "aa.w32": "They share the angle at A. Nothing says that DE is parallel to BC.",
+  "aa.w33": "The second can have 20° and 80° beside it, or 50° and 50°."
+ }
+}

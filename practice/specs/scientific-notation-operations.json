@@ -1,0 +1,550 @@
+{
+ "topic": "scientific-notation-operations",
+ "learner": "self",
+ "understand": {
+  "times": "multiply the front numbers, add the exponents",
+  "over": "divide the front numbers, subtract the exponents",
+  "adjust": "then bring the front number back to at least 1 and less than 10 and change the exponent to match",
+  "plus": "for + and − the powers must be equal first; exponents are not added",
+  "why": "10³ × 10⁴ is 3 tens and 4 tens as factors: 7"
+ },
+ "can": {
+  "multiply-and-adjust": {
+   "claim": "produce",
+   "does": "multiplies numbers in scientific notation"
+  },
+  "times-or-divided": {
+   "claim": "produce",
+   "does": "keeps multiplying and dividing apart"
+  },
+  "powers-at-work": {
+   "claim": "transfer",
+   "does": "calculates, estimates, uses it for distances and times, finds slips"
+  },
+  "a-rough-count": {
+   "claim": "transfer",
+   "does": "estimates a large number from two facts with powers of ten"
+  }
+ },
+ "errors": {
+  "front-number-out-of-range": {
+   "looks": "leaves a front number of 10 or more, or below 1",
+   "suggests": "the front number is at least 1 and less than 10",
+   "next": "move one 10 into the power"
+  },
+  "takes-times-for-plus": {
+   "looks": "takes multiplying for a slide",
+   "suggests": "2x moves far points farther",
+   "next": "try the rule on (1, 1) and (3, 1)"
+  },
+  "adds-unlike-powers": {
+   "looks": "adds or subtracts front numbers although the powers differ",
+   "suggests": "the powers must be equal first",
+   "next": "write both numbers out"
+  },
+  "squares-the-power-only": {
+   "looks": "squares the power of ten but not the front number",
+   "suggests": "the whole number is multiplied by itself",
+   "next": "write it out twice with a × between"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "looks-at-the-front-number-only": {
+   "looks": "compares the front numbers only",
+   "suggests": "the exponent decides first",
+   "next": "compare the powers of ten"
+  },
+  "takes-the-difference-for-the-factor": {
+   "looks": "gives the difference of the exponents as the factor",
+   "suggests": "one step in the exponent is a factor of 10",
+   "next": "write out the power of ten"
+  },
+  "mixes-up-times-and-divided": {
+   "looks": "mixes up the rules for × and ÷",
+   "suggests": "× adds exponents, ÷ subtracts them",
+   "next": "write the tens out"
+  }
+ },
+ "tasks": [
+  {
+   "id": "multiply-and-adjust",
+   "can": "multiply-and-adjust",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sci",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times"
+    ]
+   }
+  },
+  {
+   "id": "times-or-divided",
+   "can": "times-or-divided",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sci",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "powers-at-work",
+   "can": "powers-at-work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "scib",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(2 × 10³) × (4 × 10⁵)",
+      "a": "8 × 10⁸",
+      "no": {
+       "8 × 10¹⁵": "multiplies-the-exponents",
+       "6 × 10⁸": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(9 × 10⁸) ÷ (3 × 10²)",
+      "a": "3 × 10⁶",
+      "no": {
+       "3 × 10¹⁰": "adds-the-exponents",
+       "6 × 10⁶": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(5 × 10³) × (4 × 10⁶)",
+      "a": "2 × 10¹⁰",
+      "no": {
+       "2 × 10⁹": "forgets-to-adjust-the-power",
+       "20 × 10⁹": "front-number-out-of-range"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(3 × 10⁷) ÷ (4 × 10²)",
+      "a": "7.5 × 10⁴",
+      "no": {
+       "7.5 × 10⁵": "forgets-to-adjust-the-power",
+       "7.5 × 10⁶": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(6 × 10⁻³) × (3 × 10⁻²)",
+      "a": "1.8 × 10⁻⁴",
+      "no": {
+       "1.8 × 10⁻⁵": "forgets-to-adjust-the-power",
+       "1.8 × 10⁻⁶": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(8 × 10³) ÷ (2 × 10⁻²)",
+      "a": "4 × 10⁵",
+      "no": {
+       "4 × 10¹": "loses-the-minus",
+       "4 × 10⁻⁵": "subtracts-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3 × 10⁵ + 4 × 10⁵",
+      "a": "7 × 10⁵",
+      "no": {
+       "7 × 10¹⁰": "adds-the-exponents",
+       "12 × 10⁵": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "4 × 10⁵ + 3 × 10⁴",
+      "a": "4.3 × 10⁵",
+      "no": {
+       "7 × 10⁹": "adds-the-exponents",
+       "7 × 10⁵": "adds-unlike-powers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "5 × 10⁶ − 5 × 10⁵",
+      "a": "4.5 × 10⁶",
+      "no": {
+       "0": "adds-unlike-powers",
+       "5 × 10¹": "adds-unlike-powers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(2 × 10³)²",
+      "a": "4 × 10⁶",
+      "no": {
+       "2 × 10⁶": "squares-the-power-only",
+       "4 × 10⁵": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Light goes about 3 × 10⁵ km in a second. The Sun is about 1.5 × 10⁸ km away.",
+      "a": "about 5 × 10² seconds",
+      "no": {
+       "about 5 × 10³ seconds": "forgets-to-adjust-the-power",
+       "about 4.5 × 10¹³ seconds": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "About 3 × 10⁵ km each second. A year has about 3 × 10⁷ seconds.",
+      "a": "about 9 × 10¹² km",
+      "no": {
+       "about 9 × 10³⁵ km": "multiplies-the-exponents",
+       "about 6 × 10¹² km": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A machine makes 4 × 10³ screws an hour. It runs for 5 × 10² hours.",
+      "a": "2 × 10⁶",
+      "no": {
+       "2 × 10⁵": "forgets-to-adjust-the-power",
+       "9 × 10⁵": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "5 × 10² sheets make a pile 5 × 10⁻² m high.",
+      "a": "1 × 10⁻⁴ m",
+      "no": {
+       "1 × 10⁰ m": "adds-the-exponents",
+       "1 × 10⁴ m": "subtracts-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(4.1 × 10⁷) × (1.9 × 10²)",
+      "a": "about 8 × 10⁹",
+      "no": {
+       "about 8 × 10¹⁴": "multiplies-the-exponents",
+       "about 6 × 10⁹": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "20 × 10⁷ = 2 × 10⁸",
+      "a": "20 is 2 × 10.",
+      "no": {
+       "7 is an odd number.": "misses-the-reason",
+       "The answer gets shorter.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: (7 × 10³) × (3 × 10²)\nLine 2: = 21 × 10⁵\nLine 3: = 2.1 × 10⁴",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: (6 × 10⁸) ÷ (2 × 10⁴)\nLine 2: = 3 × 10²\nLine 3: = 300",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: (2 × 10⁻³) × (4 × 10⁵)\nLine 2: = 8 × 10²\nLine 3: = 800",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 3 × 10⁴ + 5 × 10²\nLine 2: = 8 × 10⁶\nLine 3: = 8,000,000",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two front numbers, each at least 1 and less than 10, are multiplied.",
+      "a": "by one place",
+      "no": {
+       "by two places": "claims-too-much",
+       "by as many as you like": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(5 × 10ⁿ) × (2 × 10³) = 1 × 10⁹",
+      "a": "5",
+      "no": {
+       "3": "divides-the-exponents",
+       "6": "forgets-to-adjust-the-power"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "3 × 10⁸",
+      "a": "1.5 × 10⁸",
+      "no": {
+       "1.5 × 10⁴": "divides-the-exponents",
+       "3 × 10⁴": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "2.5 × 10⁻³",
+      "a": "2.5 × 10⁻¹",
+      "no": {
+       "2.5 × 10⁻⁵": "goes-the-wrong-way",
+       "2.5 × 10⁻⁶": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Compare the exponents after multiplying.",
+      "a": "(2 × 10⁵) × (2 × 10⁵)",
+      "no": {
+       "(9 × 10⁴) × (9 × 10⁴)": "looks-at-the-front-number-only",
+       "(1 × 10⁹) × (9 × 10⁰)": "looks-at-the-front-number-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "6E5 × 2E3, where E5 means × 10⁵",
+      "a": "1.2E9",
+      "no": {
+       "1.2E8": "forgets-to-adjust-the-power",
+       "1.2E16": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Earth: 5.97 × 10²⁴ kg. Moon: about 7.35 × 10²² kg.",
+      "a": "about 81",
+      "no": {
+       "about 2": "takes-the-difference-for-the-factor",
+       "about 0.81": "forgets-to-adjust-the-power"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "10³ + 10³",
+      "a": "2 × 10³",
+      "no": {
+       "10⁶": "adds-the-exponents",
+       "10⁹": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "10⁴ … 10³ = 10⁷",
+      "a": "when you multiply",
+      "no": {
+       "when you add": "adds-the-exponents",
+       "when you divide": "mixes-up-times-and-divided"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(4 × 10⁵) ÷ (4 × 10⁵)",
+      "a": "1",
+      "no": {
+       "0": "subtracts-instead",
+       "10": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "(1.5 × 10⁻⁶) × (2 × 10⁶)",
+      "a": "3",
+      "no": {
+       "0": "takes-power-zero-as-zero",
+       "30": "takes-power-zero-as-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rough-count",
+   "can": "a-rough-count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "How many letters are in a book of 300 pages?",
+      "f": "a full page has roughly 1,500 letters",
+      "c": "(3 × 10²) × (1.5 × 10³)",
+      "a": "4.5 × 10⁵"
+     },
+     {
+      "q": "How many seconds are in 80 years?",
+      "f": "a year has about 3 × 10⁷ seconds",
+      "c": "(8 × 10¹) × (3 × 10⁷)",
+      "a": "2.4 × 10⁹"
+     },
+     {
+      "q": "How many drops are in 150 liters of water?",
+      "f": "a liter has about 2 × 10⁴ drops",
+      "c": "(1.5 × 10²) × (2 × 10⁴)",
+      "a": "3 × 10⁶"
+     },
+     {
+      "q": "How many grains are in 10 kg of rice?",
+      "f": "a gram has about 50 grains, and 10 kg are 10⁴ g",
+      "c": "(5 × 10¹) × (1 × 10⁴)",
+      "a": "5 × 10⁵"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the question: {q}",
+   "ask": "guess first: how many digits will the answer have? | use this fact: {f}; write both numbers in scientific notation | multiply ({c}) and bring the answer into the right form ({a}) | what if the fact is wrong by half? what does that change, the front number or the exponent? | say your answer as an ordinary number in words | make up a rough count of your own from two facts, and write how sure you are of each",
+   "watch": [
+    {
+     "see": "the exponents were multiplied",
+     "means": "the powers are factors next to each other",
+     "next": "write 10² × 10³ as five tens"
+    },
+    {
+     "see": "the front number is 10 or more",
+     "means": "one step is missing",
+     "next": "move one 10 into the power"
+    },
+    {
+     "see": "the answer is given with many digits",
+     "means": "the facts are rough, so the answer is too",
+     "next": "one or two digits are enough"
+    },
+    {
+     "see": "the guess missed by one digit or none",
+     "means": "a good sense of size",
+     "next": "try it with a larger unit"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sums and differences with fresh numbers": "no form; the list has six",
+  "finding the front number too": "the form gives it and asks only for the exponent; the list has both"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+ ],
+ "lines": {
+  "scib.i1": "What is the product? Tap one. Then tap the check mark.",
+  "scib.i1.why": "2 × 4 = 8, and 3 + 5 = 8.",
+  "scib.i2": "What is the quotient? Tap one. Then tap the check mark.",
+  "scib.i2.why": "9 ÷ 3 = 3, and 8 − 2 = 6.",
+  "scib.i3": "What is the product in scientific notation? Tap one. Then tap the check mark.",
+  "scib.i3.why": "20 × 10⁹ has the right value, but 20 is not less than 10. In the right form it is 2 × 10¹⁰.",
+  "scib.i4": "What comes out in scientific notation? Tap one. Then tap the check mark.",
+  "scib.i4.why": "0.75 × 10⁵ = 7.5 × 10⁴ = 75,000.",
+  "scib.i5": "What is the product of these small numbers? Tap one. Then tap the check mark.",
+  "scib.i5.why": "18 × 10⁻⁵ = 1.8 × 10⁻⁴. From −5 one step up is −4.",
+  "scib.i6": "What do you get when the exponent below is negative? Tap one. Then tap the check mark.",
+  "scib.i6.why": "3 − (−2) = 5. Dividing by a small number gives a large one.",
+  "scib.i7": "What is the sum? Tap one. Then tap the check mark.",
+  "scib.i7.why": "300,000 + 400,000 = 700,000. The power stays.",
+  "scib.i8": "What do these add up to? Tap one. Then tap the check mark.",
+  "scib.i8.why": "400,000 + 30,000 = 430,000. Make the powers equal first: 4 × 10⁵ + 0.3 × 10⁵.",
+  "scib.i9": "What is left? Tap one. Then tap the check mark.",
+  "scib.i9.why": "5,000,000 − 500,000 = 4,500,000.",
+  "scib.i10": "What is the square of this number? Tap one. Then tap the check mark.",
+  "scib.i10.why": "2,000 × 2,000 = 4,000,000.",
+  "scib.i11": "How long does sunlight take to get here? Tap one. Then tap the check mark.",
+  "scib.i11.why": "1.5 ÷ 3 = 0.5 and 8 − 5 = 3: 0.5 × 10³ = 500 seconds, a little over 8 minutes.",
+  "scib.i12": "How far does light get in a year? Tap one. Then tap the check mark.",
+  "scib.i12.why": "3 × 3 = 9, and 5 + 7 = 12.",
+  "scib.i13": "How many screws is that? Tap one. Then tap the check mark.",
+  "scib.i13.why": "20 × 10⁵ = 2 × 10⁶, two million.",
+  "scib.i14": "How thick is one sheet? Tap one. Then tap the check mark.",
+  "scib.i14.why": "−2 − 2 = −4. That is 0.0001 m, a tenth of a millimeter.",
+  "scib.i15": "Which estimate fits? Tap one. Then tap the check mark.",
+  "scib.i15.why": "4 × 2 = 8, and 7 + 2 = 9.",
+  "scib.i16": "Why does the exponent go up by 1? Tap one. Then tap the check mark.",
+  "scib.i16.why": "The 10 out of the front number goes into the power, and the value stays.",
+  "scib.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "scib.i17.why": "21 = 2.1 × 10, so the exponent grows: 2.1 × 10⁶.",
+  "scib.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "scib.i18.why": "Subtract the exponents: 3 × 10⁴ = 30,000.",
+  "scib.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "scib.i19.why": "−3 + 5 = 2, and 0.002 × 400,000 = 800.",
+  "scib.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "scib.i20.why": "30,000 + 500 = 30,500 = 3.05 × 10⁴.",
+  "scib.i21": "By how many places must you adjust at most? Tap one. Then tap the check mark.",
+  "scib.i21.why": "The product is at least 1 and less than 100. So it has one digit too many at most.",
+  "scib.i22": "What is n? Tap one. Then tap the check mark.",
+  "scib.i22.why": "5 × 2 = 10 gives one 10 more: n + 3 + 1 = 9.",
+  "scib.i23": "What is half of it? Tap one. Then tap the check mark.",
+  "scib.i23.why": "Half of 300,000,000 is 150,000,000. Only the front number is halved.",
+  "scib.i24": "What is 100 times as much? Tap one. Then tap the check mark.",
+  "scib.i24.why": "100 = 10², and −3 + 2 = −1: 0.0025 becomes 0.25.",
+  "scib.i25": "Which product is largest? Tap one. Then tap the check mark.",
+  "scib.i25.why": "4 × 10¹⁰ against 8.1 × 10⁹ and 9 × 10⁹.",
+  "scib.i26": "What does the calculator show for this product? Tap one. Then tap the check mark.",
+  "scib.i26.why": "600,000 × 2,000 = 1,200,000,000.",
+  "scib.i27": "How many Moons have the mass of Earth? Tap one. Then tap the check mark.",
+  "scib.i27.why": "5.97 ÷ 7.35 is about 0.812, and 10²⁴ ÷ 10²² = 100.",
+  "scib.i28": "What is this sum? Tap one. Then tap the check mark.",
+  "scib.i28.why": "1,000 + 1,000 = 2,000. 10⁶ would be the product.",
+  "scib.i29": "When do you add the exponents of 10? Tap one. Then tap the check mark.",
+  "scib.i29.why": "Four tens and three more tens as factors make seven.",
+  "scib.i30": "What is it? Tap one. Then tap the check mark.",
+  "scib.i30.why": "Any number except 0 divided by itself is 1: 1 × 10⁰.",
+  "scib.i31": "What is the result as a plain number? Tap one. Then tap the check mark.",
+  "scib.i31.why": "−6 + 6 = 0, and 10⁰ = 1."
+ }
+}

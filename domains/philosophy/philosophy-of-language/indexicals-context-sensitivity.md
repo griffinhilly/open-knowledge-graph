@@ -21,34 +21,60 @@ status: validated
 # Indexicals and Context-Sensitive Expressions
 
 ## Core Idea
-Indexical expressions like 'I,' 'now,' 'here,' 'that,' and tense change their reference depending on context—who is speaking, when, where, etc. The semantic content of 'I am hungry' depends on who is speaking. Context-sensitive expressions pose a challenge to truth-conditional semantics: the truth-condition of an indexical utterance cannot be specified without reference to context. Yet indexicals are central to natural language.
+“I am hungry” is about Lena when Lena says it, and about you when you say it. Words such as “I,” “here,” “now,” “today” and “yesterday” pick out something else each time. Yet each has a fixed rule. “I” is whoever is speaking, and “today” is the day of speaking. So to understand a sentence, you must know who said it, where and when.
 
 ## How It's Best Learned
-Analyze indexicals systematically: what do they refer to? How is reference determined? How do they interact with tense, modality, and other operators? Distinguish character (context-invariant rule) from content (reference fixed by context).
+1. Write “I was here yesterday.”
+2. Let three people say it, in three places, on three days. Each time, write who, where and when.
+3. Write the rule for each of the three words. It is the same every time.
+4. Pass it on. How does Ben tell, the next day, what Lena said? Start with “Lena was there ...”
+5. Look for a word that needs a finger as well, such as “this,” “that” or “he.”
+6. Write a note that is still clear in a year.
+
+If you are stuck, replace each moving word by a name, a place or a date. You can work alone or with a partner.
 
 ## Common Misconceptions
-Indexicals are special or marginal—they are pervasive (all utterances involve a context of utterance). Context is merely psychological—context is partly objective (facts about speakers, times, places) and partly determined by the conversation.
+- “These words have no meaning of their own.” They have a very exact rule. Only what they pick out changes.
+- “‘Today’ in a note is the day on which I read it.” It is the day on which it was written, unless the writer meant it otherwise.
+- “There are only a few such words.” “Was,” “is” and “will” move along as well, and so do “my,” “ago” and “next.”
+- “‘This’ and ‘that’ work like ‘I.’” For “I” it is enough to know who is speaking. For “that,” one must also see what the speaker means.
+- “What a sentence says can always be taken from the words alone.” “I am hungry” alone does not tell you who should get the soup.
 
 ## Explainer
 
-From your work on **meaning and reference**, you know that the meaning of an expression is connected to what it picks out in the world. But some expressions work differently: their reference is not fixed by a stable descriptive content but shifts systematically with who uses them, when, and where. These are **indexical** expressions — "I," "you," "here," "now," "today," "this," and grammatical tense — and understanding them requires distinguishing two layers of meaning that a single expression carries simultaneously.
+A note lies on the kitchen table: “I shall be back tomorrow. Yours, R.” There is no date. Do you cook for two tonight?
 
-David Kaplan introduced the crucial distinction between **character** and **content**. The **character** of an indexical is its context-invariant rule for determining reference: the rule for "I" is always "the agent of the context" — whoever is speaking. This rule is the same no matter who uses "I." The **content** (or **semantic value**) is what the expression contributes to the proposition expressed on a particular occasion: when I say "I am hungry," the content is me specifically, not the general rule about speakers. Character is like a function; content is the output of that function applied to a particular context.
+Every word is clear, and still something is missing. You do not know which day is meant.
 
-This two-level structure solves what would otherwise be a puzzle. "I am here now" is trivially true whenever uttered — but it expresses different propositions in different contexts (different speakers, places, and times). The sentence is not analytically true in virtue of meaning alone; rather, its character guarantees that any utterance of it will be true. Kaplan calls such sentences **logically true** in a special sense: true at every context of utterance, though the proposition expressed varies. Contrast this with "The president is at the White House," which has stable content but is not true at every context.
+Words such as “I,” “here,” “now,” “today” and “tomorrow” are called **indexicals**. The name comes from the index finger, because they point. What they point to depends on who speaks, where and when.
 
-Context-sensitivity goes well beyond the classic indexicals. Many expressions — gradable adjectives like "tall" or "expensive," knowledge attributions, predicates of personal taste — have been argued to be context-sensitive in similar ways, with the context-invariant linguistic meaning underdetermining what proposition is expressed. This makes indexicality not a quirky side phenomenon but a window into the systematic relationship between linguistic meaning, context, and propositional content. The **pragmatics/semantics boundary** — your builds-toward topic — is partly defined by the question of which apparent context-sensitivity is built into linguistic meaning (semantics) and which is a matter of pragmatic enrichment after the fact.
+The philosopher David Kaplan told two layers apart. One is the rule of the word, which never changes. He called it **character**. The other is what the word picks out this time. He called it **content**.
+
+Take the sentence “I was here yesterday.”
+
+1. The rules: “I” is the one who speaks. “Here” is where that person speaks. “Yesterday” is the day before.
+2. Lena says it on Friday at the lake. It says that Lena was at the lake on Thursday.
+3. Omar says it on Monday at school. It says that Omar was at school on Sunday. The words and rules are the same, and the messages are quite different.
+4. Ben passes on Lena's sentence on Saturday at home. If he repeats it word for word, he says something about himself. So he says, “Lena was at the lake on Thursday.”
+
+Words such as “this,” “that” and “he” need more: a finger, a glance or a hint. They are called **demonstratives**.
+
+“Here” and “now” follow a rule, but their reach can vary. “Here” may be this room or this town. That can depend on what the speaker means.
+
+Here is a riddle. “I am here now” seems to be true whenever anybody says it. But a recorded voice says, “I am not here now,” and we understand. Whose “now” is that? Thinkers still argue about it.
+
+And the note? Ask R. to write the date next time.
 
 ## Questions
 
 ```yaml
-- question: "Kaplan distinguishes 'character' from 'content' for indexicals. What is the character of the word 'now'?"
+- question: "On Friday at the lake, Lena says, “I was here yesterday.” On Saturday Ben passes it on at home. How must he say it, and why?"
   type: short-answer
-  answer: "The character of 'now' is the context-invariant rule: 'the time of the context of utterance.' This rule is the same regardless of when 'now' is used. The content, by contrast, is the particular time the utterance occurs — which varies with each use. When I say 'It is raining now' at 3pm on Tuesday, the content contributed by 'now' is 3pm Tuesday; when you say it at 9am on Wednesday, the content is 9am Wednesday. The character is the constant function; the content is the output of that function applied to the specific context."
-  explanation: "This two-level analysis is Kaplan's key contribution. It explains how the same word can be fully understood by all competent speakers (they all know the character) while contributing different semantic content to different propositions on different occasions. Character is a property of the linguistic expression type; content is a property of the expression-in-a-particular-context (the token)."
+  answer: "“Lena was at the lake on Thursday.” Ben's “I,” “here” and “yesterday” would pick out him, his home and Friday."
+  explanation: "The rules of the words stay the same. The speaker, the place and the day have changed, so the words must change."
 
-- question: "'I am here now' is true in every context of utterance because its meaning is trivially self-confirming."
+- question: "Knowing who is speaking tells you whom “I” picks out. It is not enough for “that one.”"
   type: true-false
   answer: true
-  explanation: "Yes — Kaplan calls such sentences 'logically true' in his technical sense: their character guarantees they will be true at every context of utterance, regardless of what world the context is in. The 'I' always refers to the speaker, 'here' to the speaker's location, and 'now' to the time of utterance — so the proposition expressed (a specific individual is at a specific place at a specific time) will always be true when uttered. However, this is not the same as analytic truth in the traditional sense, since the proposition expressed changes from context to context."
+  explanation: "“That one” needs a finger, a glance or another hint as well. Such words are called demonstratives."
 ```

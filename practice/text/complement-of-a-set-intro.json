@@ -1,0 +1,244 @@
+{
+ "title": "The rest of a set",
+ "intro": "You are learning about the complement of a set: everything in the universal set that is not in it.",
+ "errors": {
+  "gives-the-set-itself": {
+   "means": "The letters of A are right there, so it is easy to give A.",
+   "next": "Read the little mark in A' aloud as “not.”"
+  },
+  "goes-outside-u": {
+   "means": "The thing is surely not in A, so it can seem to belong.",
+   "next": "First ask: is it in U at all?"
+  },
+  "leaves-one-out": {
+   "means": "One or two can get skipped.",
+   "next": "Go through U one by one and strike out what is in A."
+  },
+  "border-lost": {
+   "means": "“Older” and “younger” sound like a complete pair.",
+   "next": "Ask: and what about exactly this number?"
+  },
+  "jumps-to-none": {
+   "means": "The far end comes to mind first.",
+   "next": "Ask: what is the least that must happen for the sentence to be false?"
+  },
+  "other-kind": {
+   "means": "It is different, and that can sound like the opposite.",
+   "next": "Check: does every case fall under one of the two, and never both?"
+  }
+ },
+ "tasks": {
+  "what-is-left-of-u": {
+   "title": "What is left of U?",
+   "about": "This checks whether you can find A', the complement: what is in U and not in A."
+  },
+  "the-exact-opposite": {
+   "title": "The exact rest",
+   "about": "This checks whether you can say the complement in words, border case and all."
+  },
+  "guess-my-animal": {
+   "title": "Guess my slip",
+   "materials": "16 slips of paper, pencil",
+   "setup": "U, the set of everything here: {u}.\nWrite each on a slip.\nFirst question: “{q}”",
+   "say": "One person picks a slip and the other asks yes-or-no questions. Alone, lay one face down unseen.\nAfter each answer, take away the half that is out. Taken slips are the complement, the rest, of what is left.\nCheck: left plus taken equals the number before.\nCheck with: {x}.\nHow few questions always work for 16?\nSwap in four new slips. Does a question keep its complement?",
+   "watch": [
+    {
+     "see": "If your question has a border that is not clear:",
+     "means": "“Is it big?” has no clear border.",
+     "next": "Ask with a number or with something you can see."
+    },
+    {
+     "see": "If “yes” and “no” do not cover all the slips:",
+     "means": "Some slip then belongs to neither half.",
+     "next": "Mend the question until each slip has its place."
+    },
+    {
+     "see": "If you need more than four questions:",
+     "means": "Halves work best: 16, 8, 4, 2, 1.",
+     "next": "Count how many are on each side before you ask."
+    },
+    {
+     "see": "If you forgot what U is:",
+     "means": "The question sorts only the slips on the table.",
+     "next": "Point at the pile and say, “From these.”"
+    }
+   ],
+   "values": {
+    "does it live in water?": "Does it live in water?",
+    "is it larger than 8?": "Is it larger than 8?",
+    "larger than 8: 9 to 16; the rest: 1 to 8, with 8 in it": "larger than 8 is 9 to 16, and the rest is 1 to 8, with 8 in it",
+    "is it made by people?": "Is it made by people?",
+    "made by people + not made by people; a planted tree makes one think": "made by people + not made by people. A planted tree takes some thought",
+    "does it have an e in it?": "Does it have an e in it?"
+   }
+  },
+  "neither-nor-on-paper": {
+   "title": "Neither, nor",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "U: the whole numbers from 1 to 12.\nA: {a}\nB: {b}",
+   "say": "Draw a frame for U with two overlapping circles. Place every number.\n∪ means “or,” ∩ means “and.” Shade all that is not in A ∪ B.\nList what is not in A, then not in B. Which are on both lists?\nNow A ∩ B: which are not in the overlap? Which are on at least one list?\nCompare:\n{x}\nFinish: “Not (A or B) is not A ... not B.” “Not (A and B) is not A ... not B.”\nTry both with a kitchen example.",
+   "watch": [
+    {
+     "see": "If numbers are missing from your drawing:",
+     "means": "The ones outside both circles get lost most.",
+     "next": "Count: there must be 12."
+    },
+    {
+     "see": "If you wrote “or” in both sentences:",
+     "means": "The “not” turns the little word over.",
+     "next": "Test with one number that is only in A."
+    },
+    {
+     "see": "If your kitchen example sounds odd:",
+     "means": "That comes from the everyday “or.”",
+     "next": "Take “There is no milk or sugar here.” What is missing?"
+    },
+    {
+     "see": "If it works in your case but you wonder about others:",
+     "means": "A drawing without numbers would show it.",
+     "next": "Shade both sides in two empty drawings and compare."
+    }
+   ],
+   "values": {
+    "outside both: 1, 5, 7, 11\nnot in the overlap: all but 6 and 12": "Outside both: 1, 5, 7, 11.\nNot in the overlap: all but 6 and 12.",
+    "outside both: 8, 10, 12\nnot in the overlap: all but 1, 3, 5": "Outside both: 8, 10, 12.\nNot in the overlap: all but 1, 3, 5.",
+    "outside both: 1, 4\nnot in the overlap: all but 5, 7, 11": "Outside both: 1, 4.\nNot in the overlap: all but 5, 7, 11.",
+    "outside both: 5, 7, 9, 11\nnot in the overlap: all but 2, 4, 6, 12": "Outside both: 5, 7, 9, 11.\nNot in the overlap: all but 2, 4, 6, 12."
+   }
+  }
+ },
+ "lines": {
+  "g1.i1": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i1.why": "Strike 1, 2, 3, 4, 5, 8 from U, and this is left. U does not hold 9, so it stays out.",
+  "g1.i2": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i2.why": "Strike 1, 4, 5, 6, 9, 10 from U, and this is left. U does not hold 12, so it stays out.",
+  "g1.i3": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i3.why": "Strike a, b, c, d, e, g from U, and this is left. U does not hold h, so it stays out.",
+  "g1.i4": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i4.why": "Strike Mon, Thu, Fri, Sat from U, and this is left. U does not hold May, so it stays out.",
+  "g1.i5": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i5.why": "Strike red, green, pink, gray from U, and this is left. U does not hold black, so it stays out.",
+  "g1.i6": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Strike 2, 8, 10, 12 from U, and this is left. U does not hold 7, so it stays out.",
+  "g1.i7": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i7.why": "Strike 0, 1, 2, 4, 6 from U, and this is left. U does not hold 8, so it stays out.",
+  "g1.i8": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i8.why": "Strike ant, bee, cat, dog, fox from U, and this is left. U does not hold gnu, so it stays out.",
+  "g1.i9": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i9.why": "Strike 30, 50, 60, 70 from U, and this is left. U does not hold 15, so it stays out.",
+  "g1.i10": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i10.why": "Strike do, la from U, and this is left. U does not hold ho, so it stays out.",
+  "g1.i11": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Strike -2, -1, 0, 2 from U, and this is left. U does not hold 4, so it stays out.",
+  "g1.i12": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Strike p, q from U, and this is left. U does not hold v, so it stays out.",
+  "g1.i13": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Strike 1, 3, 5, 6, 8 from U, and this is left. U does not hold 9, so it stays out.",
+  "g1.i14": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Strike 3, 4, 5, 7, 8 from U, and this is left. U does not hold 12, so it stays out.",
+  "g1.i15": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Strike d, g from U, and this is left. U does not hold h, so it stays out.",
+  "g1.i16": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i16.why": "Strike Mon, Wed from U, and this is left. U does not hold May, so it stays out.",
+  "g1.i17": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i17.why": "Strike blue, pink from U, and this is left. U does not hold black, so it stays out.",
+  "g1.i18": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i18.why": "Strike 2, 6, 8 from U, and this is left. U does not hold 7, so it stays out.",
+  "g1.i19": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i19.why": "Strike 0, 2, 3, 4 from U, and this is left. U does not hold 8, so it stays out.",
+  "g1.i20": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i20.why": "Strike dog, eel from U, and this is left. U does not hold gnu, so it stays out.",
+  "g1.i21": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Strike 10, 30, 40, 50 from U, and this is left. U does not hold 15, so it stays out.",
+  "g1.i22": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i22.why": "Strike do, so, ti from U, and this is left. U does not hold ho, so it stays out.",
+  "g1.i23": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i23.why": "Strike -2, 0 from U, and this is left. U does not hold 4, so it stays out.",
+  "g1.i24": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Strike p from U, and this is left. U does not hold v, so it stays out.",
+  "g1.i25": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i25.why": "A = {2, 4, 6, 8, 10}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i26": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i26.why": "A = {3, 6, 9, 12}. All the other numbers from 1 to 12 make up the complement. 13 is not in U.",
+  "g1.i27": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i27.why": "A = {2, 3, 5, 7}. All the other numbers from 1 to 9 make up the complement. 10 is not in U.",
+  "g1.i28": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i28.why": "A = {7, 8, 9, 10, 11}. All the other numbers from 1 to 11 make up the complement. 12 is not in U.",
+  "g1.i29": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i29.why": "A = {1, 2, 3, 4, 6, 12}. All the other numbers from 1 to 14 make up the complement. 15 is not in U.",
+  "g1.i30": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i30.why": "A = {1, 2, 3}. All the other numbers from 1 to 8 make up the complement. 9 is not in U.",
+  "g1.i31": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i31.why": "A = {2, 4, 6, 8, 10, 12}. All the other numbers from 1 to 12 make up the complement. 13 is not in U.",
+  "g1.i32": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i32.why": "A = {3, 6, 9}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i33": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i33.why": "A = {2, 3, 5, 7, 11, 13}. All the other numbers from 1 to 14 make up the complement. 15 is not in U.",
+  "g1.i34": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i34.why": "A = {7, 8, 9}. All the other numbers from 1 to 9 make up the complement. 10 is not in U.",
+  "g1.i35": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i35.why": "A = {1, 2, 3, 4, 6}. All the other numbers from 1 to 10 make up the complement. 11 is not in U.",
+  "g1.i36": "A' is the complement of A, the rest of U. Which set is it? Tap one. Then tap the check mark.",
+  "g1.i36.why": "A = {1, 2, 3}. All the other numbers from 1 to 13 make up the complement. 14 is not in U.",
+  "g2.i1": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i1.why": "Whoever is just 10 is not older than 10, so 10 belongs to it.",
+  "g2.i2": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i2.why": "“At least 3” begins at 3. All below it is the rest: 0, 1, 2.",
+  "g2.i3": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i3.why": "One open window is enough to make “all shut” false. Two or ten do so as well.",
+  "g2.i4": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i4.why": "“None” has “at least one” for its rest.",
+  "g2.i5": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i5.why": "Whoever is exactly as tall is not taller.",
+  "g2.i6": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i6.why": "Not the drums: that can be a flute, a harp or nothing at all.",
+  "g2.i7": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i7.why": "A starfish with 5 legs does not have fewer than 5.",
+  "g2.i8": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i8.why": "On foot, by train, by bike: all of these. But only those who did come.",
+  "g2.i9": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i9.why": "A red square one is not “red and round,” and neither is a blue round one.",
+  "g2.i10": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i10.why": "Whatever is red is in, and whatever is round is in. Only the ones with neither are left.",
+  "g2.i11": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i11.why": "One game not won, by a loss or a draw, is enough.",
+  "g2.i12": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i12.why": "The 8:00 train is not later than 8:00.",
+  "g2.i13": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i13.why": "Whoever has only brothers belongs to it, and so does an only child.",
+  "g2.i14": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i14.why": "“At most 2” is 0, 1, 2. The rest begins at 3.",
+  "g2.i15": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i15.why": "“Some torn” is false only if there is not one torn page.",
+  "g2.i16": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Whoever can only swim does not have both.",
+  "g2.i17": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i17.why": "The ends 10 and 20 belong to the feature. So the rest has two pieces that stop just before them.",
+  "g2.i18": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i18.why": "One of the two is enough to be in. Only those with neither are out.",
+  "g2.i19": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i19.why": "A jar that is just half full is not more than half full.",
+  "g2.i20": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i20.why": "One pupil without a pen is enough. Three or all without do it as well.",
+  "g2.i21": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i21.why": "Only the first letter counts, and it may be any letter that is no vowel.",
+  "g2.i22": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i22.why": "A single late morning ends the “never.”",
+  "g2.i23": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i23.why": "Divided by 3, a number leaves 0, 1 or 2. The 0 is A, the other two are the rest.",
+  "g2.i24": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i24.why": "A ticket still lying in the drawer has not been sold by Friday either.",
+  "g2.i25": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i25.why": "Equal numbers are not “more boys.”",
+  "g2.i26": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i26.why": "Only Sunday counts. What a shop does on other days is open.",
+  "g2.i27": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i27.why": "“At least one” is false only when there is none.",
+  "g2.i28": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i28.why": "A parcel of just 1 kilogram is not lighter than that.",
+  "g2.i29": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i29.why": "One of the two in the soup is enough to end the “neither.”",
+  "g2.i30": "The complement is everyone, or everything, without the feature. Which group is it, exactly? Tap one. Then tap the check mark.",
+  "g2.i30.why": "A sled with none, a one-wheeler, a cart with four: all of them are not “exactly two.”"
+ }
+}

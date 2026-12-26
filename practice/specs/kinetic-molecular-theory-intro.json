@@ -1,0 +1,902 @@
+{
+ "topic": "kinetic-molecular-theory-intro",
+ "learner": "self",
+ "understand": {
+  "move": "the particles of all stuff are always moving",
+  "states": "solid: they shake around fixed places; liquid: close together, they slide past each other; gas: far apart, they fly until they hit something",
+  "temp": "temperature goes with the average energy of motion: warmer means faster on average",
+  "spread": "at one temperature some are slow and some fast; only the average is fixed",
+  "heavy": "at the same temperature light particles are faster on average than heavy ones",
+  "size": "warming does not make particles larger, it makes them move more and mostly farther apart",
+  "zero": "−273 °C is the lowest limit; there the motion is as small as it can be"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "explains everyday changes by the motion of particles"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what holds for all states, for gases only, or never"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "plays the spread of energy with a die"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends sentences that give particles the traits of the stuff"
+  }
+ },
+ "errors": {
+  "particles-like-the-stuff": {
+   "looks": "gives a particle the traits of the stuff: wet, hot, swollen",
+   "suggests": "single particles only move and pull",
+   "next": "what can one particle do?"
+  },
+  "motion-stops": {
+   "looks": "lets the motion stop",
+   "suggests": "it never stops on its own",
+   "next": "what is the temperature? is it above −273 °C?"
+  },
+  "forgets-the-average": {
+   "looks": "makes all particles equal",
+   "suggests": "some are slow, some fast",
+   "next": "what does average mean?"
+  },
+  "air-in-the-gaps": {
+   "looks": "fills the gaps between particles",
+   "suggests": "there is nothing between them",
+   "next": "what would the filling be made of?"
+  },
+  "wrong-cause": {
+   "looks": "names something that is not the cause",
+   "suggests": "think of speed, distance and pull",
+   "next": "which of the three changed?"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “for solids, liquids and gases”, wrongly",
+   "suggests": "being easy to see in a gas does not make it a trait of gases only",
+   "next": "is it also true in a stone?"
+  },
+  "tell-as-g": {
+   "looks": "puts it under “only for gases”, wrongly",
+   "suggests": "liquids share some of it: they flow, too; test the sentence on water",
+   "next": "is it also true of water in a glass?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “for none of them”, wrongly",
+   "suggests": "unusual is not the same as never; test it on all three",
+   "next": "can a single particle do that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "explain-by-motion",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A drop of ink spreads in still, cold water.",
+      "a": "bumps from water molecules",
+      "no": {
+       "the weight of the ink drop alone": "wrong-cause",
+       "nothing, someone stirred it": "motion-stops"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same drop in lukewarm water spreads sooner.",
+      "a": "The molecules move faster.",
+      "no": {
+       "The molecules are larger.": "particles-like-the-stuff",
+       "The gaps hold more air.": "air-in-the-gaps"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A smell of oranges crosses a room without wind.",
+      "a": "molecules that fly and bump",
+      "no": {
+       "molecules that smell their way": "particles-like-the-stuff",
+       "light from the oranges": "wrong-cause"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gas molecules fly at hundreds of meters each second.",
+      "a": "They bump and turn all the time.",
+      "no": {
+       "They stop to rest between two flights.": "motion-stops",
+       "They get tired.": "particles-like-the-stuff"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "What is between the molecules of the air?",
+      "a": "nothing",
+      "no": {
+       "more air": "air-in-the-gaps",
+       "dust that fills the gaps": "wrong-cause"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A metal rail gets longer in summer.",
+      "a": "Its atoms keep farther apart.",
+      "no": {
+       "Its atoms have swollen in the heat.": "particles-like-the-stuff",
+       "New atoms have grown in it.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ice at −20 °C lies in a freezer.",
+      "a": "Yes, they shake in place.",
+      "no": {
+       "No, they are frozen and quite still.": "motion-stops",
+       "Yes, they slide about freely.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "How cold would it have to be for the motion to be as small as it can get?",
+      "a": "−273 °C",
+      "no": {
+       "0 °C": "motion-stops",
+       "−100 °C": "wrong-cause"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two cups of water, one at 20 °C, one at 60 °C",
+      "a": "On average those at 60 °C are faster.",
+      "no": {
+       "Each one at 60 °C is faster.": "forgets-the-average",
+       "Those at 60 °C are hot balls.": "particles-like-the-stuff"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A puddle dries at 15 °C, far below boiling.",
+      "a": "The fastest molecules get away.",
+      "no": {
+       "All the molecules boil off at once.": "forgets-the-average",
+       "The sun drinks them up.": "particles-like-the-stuff"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "After the fastest have left a wet cloth,",
+      "a": "Their average falls.",
+      "no": {
+       "Their average rises a little.": "forgets-the-average",
+       "They stop moving.": "motion-stops"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Helium and air at the same temperature",
+      "a": "the light helium atoms",
+      "no": {
+       "the heavier air molecules": "wrong-cause",
+       "both exactly alike": "forgets-the-average"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A liquid cannot be pressed together much, a gas can.",
+      "a": "A gas is mostly empty space.",
+      "no": {
+       "Gas molecules are soft like foam.": "particles-like-the-stuff",
+       "Gas molecules hold air inside.": "air-in-the-gaps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Milk keeps its volume when it is poured into a wide bowl.",
+      "a": "Its molecules hold on to each other.",
+      "no": {
+       "Its molecules spread to fill it.": "wrong-cause",
+       "Its molecules have stopped.": "motion-stops"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A gas fills its whole jar.",
+      "a": "Its molecules fly until they hit a wall.",
+      "no": {
+       "Its molecules swell up until they touch.": "particles-like-the-stuff",
+       "Its molecules push each other away.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a sealed jar the air has been the same for a year.",
+      "a": "No, not at the same temperature.",
+      "no": {
+       "Yes, each bump costs speed.": "motion-stops",
+       "Yes, the oldest ones rest.": "particles-like-the-stuff"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Hot soup in a thick bowl warms the bowl.",
+      "a": "bumps between fast and slow particles",
+      "no": {
+       "hot particles that turn into bowl": "wrong-cause",
+       "cold that leaves the bowl": "particles-like-the-stuff"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two blocks at 20 °C touch each other for an hour.",
+      "a": "nothing",
+      "no": {
+       "heat from the larger to the smaller": "wrong-cause",
+       "heat until both are still": "motion-stops"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A bathtub at 35 °C and a cup of tea at 70 °C",
+      "a": "the bathtub",
+      "no": {
+       "the tea, for it is hotter": "forgets-the-average",
+       "both the same": "wrong-cause"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Butter in the sun turns soft.",
+      "a": "They shake loose and slide.",
+      "no": {
+       "They melt one by one.": "particles-like-the-stuff",
+       "They get wet.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Specks of dust jitter in still water under a microscope.",
+      "a": "Molecules bump them.",
+      "no": {
+       "The specks are alive.": "particles-like-the-stuff",
+       "The glass shakes them all alike.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A drawing shows water molecules in ice, touching and in rows, and in steam ten times as large.",
+      "a": "The size of the molecules.",
+      "no": {
+       "The rows in the ice.": "wrong-cause",
+       "The missing air in the steam.": "air-in-the-gaps"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A drawing of a gas shows all arrows equally long.",
+      "a": "The speeds should differ.",
+      "no": {
+       "A gas has no arrows.": "motion-stops",
+       "The arrows should all be shorter.": "wrong-cause"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Solid, liquid and gas of the same stuff",
+      "a": "the molecules",
+      "no": {
+       "the distance between them": "wrong-cause",
+       "the way they move": "forgets-the-average"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Air at −50 °C high above the ground",
+      "a": "Yes, still very fast.",
+      "no": {
+       "No, they float still.": "motion-stops",
+       "Only the warm ones do.": "forgets-the-average"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Sugar dissolves without stirring, given time.",
+      "a": "Bumps carry it about.",
+      "no": {
+       "It turns into water.": "particles-like-the-stuff",
+       "It fills holes made of air.": "air-in-the-gaps"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two gases at the same temperature are mixed.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "wrong-cause",
+       "It falls, for the bumps slow them.": "motion-stops"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Heat is the same as temperature.”",
+      "a": "a hot spark and a warm bath",
+      "no": {
+       "two equal cups of water at 20 °C": "forgets-the-average",
+       "ice and ice": "wrong-cause"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A closed syringe in a film: the air is pressed to half its room.",
+      "a": "the gaps between the molecules",
+      "no": {
+       "the molecules themselves": "particles-like-the-stuff",
+       "the number of molecules": "wrong-cause"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ice floats and takes more room than the water it came from.",
+      "a": "Water breaks this rule.",
+      "no": {
+       "Water fits this rule.": "wrong-cause",
+       "Ice has lost molecules.": "particles-like-the-stuff"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-gas-or-never",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "a": "for solids, liquids and gases",
+     "g": "only for gases",
+     "n": "for none of them"
+    },
+    "items": [
+     {
+      "t": "Its particles are in motion all the time.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Warm it, and its particles have more energy of motion on average.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Some of its particles are slower than others at any moment.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Its particles stay the same size when it is warmed.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "There is nothing in the gaps between its particles.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "At −273 °C it could not get any colder.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Its particles pull on one another at least a little when they are close.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It has mass, for its particles have mass.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Its particles pass energy on when they bump or shake against each other.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "It holds a huge number of particles in a speck too small to see.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "In two lots of it at the same temperature, the particles have the same average energy of motion.",
+      "g": "a",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "It fills any closed vessel, however large.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It can be pressed into half its room by hand.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Its particles fly straight on until they hit something.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Its gaps take up far more room than its particles.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It has neither a shape nor a volume of its own.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Its particles are many times their own width apart.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A cubic centimeter of it weighs about a thousandth of a gram.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It has no surface of its own at the top of an open jar.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Double its room, and it still fills it evenly.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Its particles hardly feel each other between two bumps.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Any two kinds of it mix fully, all by themselves.",
+      "g": "g",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Its particles swell when it is heated.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Its particles stop as soon as it is still to the eye.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A single particle of it is hot or cold.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Its particles are wet.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "All its particles have exactly the same speed.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The gaps between its particles are filled with air.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Its particles get tired in the evening.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Its particles melt when it melts.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It gets lighter when it is cooled in a closed vessel.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It can be cooled to −400 °C.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Its particles have the color of the stuff, each one painted.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "g": "tell-as-g"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-the-energy",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3 counters in each box",
+      "r": "the average stays 3, but soon some boxes have 0 and some 6 or more"
+     },
+     {
+      "s": "all 18 counters in box 1",
+      "r": "they spread; the average is 3 from the start to the end"
+     },
+     {
+      "s": "1 counter in each box",
+      "r": "the average is 1; several boxes are empty at any time"
+     },
+     {
+      "s": "6 counters in each of the first three boxes",
+      "r": "like a hot block touching a cold one: both sides drift toward 3 on average"
+     },
+     {
+      "s": "2 counters in each box; after 30 rounds put 1 more into each",
+      "r": "the average climbs from 2 to 3: that is warming"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a die, 20 counters such as buttons or paper bits",
+   "setup": "number 6 boxes on paper: this is a model: the boxes are 6 particles, the counters are energy; start with {s}",
+   "ask": "roll twice: one counter goes from the first box to the second; skip if the first is empty | do it 60 times and draw the boxes after 20, 40 and 60 | work out the average each time | compare: {r} | write which part of the game stands for temperature, and what would be “warming”",
+   "watch": [
+    {
+     "see": "you expect that all boxes end up equal",
+     "means": "they never stay equal",
+     "next": "count how many boxes hold exactly the average"
+    },
+    {
+     "see": "one box is empty for a long time",
+     "means": "that is chance",
+     "next": "go on; any box can fill again"
+    },
+    {
+     "see": "you add a counter by mistake",
+     "means": "then you have warmed it",
+     "next": "count all counters and take one out"
+    }
+   ],
+   "safety": "small counters are kept away from small children, who could choke on them; paper bits will do"
+  },
+  {
+   "id": "mend-the-particle-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "When iron is heated, its atoms grow.",
+      "e": "they keep their size, shake more and stay farther apart"
+     },
+     {
+      "x": "In a frozen lake the molecules stand still.",
+      "e": "they shake in place"
+     },
+     {
+      "x": "Hot particles rise, cold particles sink.",
+      "e": "warm air is less dense and rises as a whole; single molecules fly in all directions"
+     },
+     {
+      "x": "A gas is pressed together by squeezing its molecules flat.",
+      "e": "the gaps get smaller"
+     },
+     {
+      "x": "Water molecules are liquid.",
+      "e": "liquid means that many of them slide past each other; one alone is neither"
+     },
+     {
+      "x": "In warm air all molecules are fast.",
+      "e": "on average they are faster; some are slow at any moment"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a schoolbook of 1900 might have said (this one is made up): “{x}”",
+   "ask": "what is right about it? | which word gives the particle a trait that only the whole stuff has, or stops the motion? | compare: {e} | draw it before and after with six circles",
+   "watch": [
+    {
+     "see": "your circles after heating are larger",
+     "means": "that is the very mistake",
+     "next": "same circles, longer arrows, wider gaps"
+    },
+    {
+     "see": "you leave out the slow ones",
+     "means": "give a few circles short arrows",
+     "next": "draw three lengths"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what moves it about? | Tap one. Then tap the check mark.",
+  "num.i1.why": "they never rest",
+  "num.i2": "why? | Tap one. Then tap the check mark.",
+  "num.i2.why": "warmer means faster on average",
+  "num.i3": "what carries it? | Tap one. Then tap the check mark.",
+  "num.i3.why": "air molecules push them in zigzags",
+  "num.i4": "why does a smell still take minutes to cross a room? | Tap one. Then tap the check mark.",
+  "num.i4.why": "a zigzag, not a straight line",
+  "num.i5": "choose the best answer. | Tap one. Then tap the check mark.",
+  "num.i5.why": "empty space",
+  "num.i6": "what changed? | Tap one. Then tap the check mark.",
+  "num.i6.why": "same atoms, more room",
+  "num.i7": "do its molecules move? | Tap one. Then tap the check mark.",
+  "num.i7.why": "solid does not mean still",
+  "num.i8": "choose the best answer. | Tap one. Then tap the check mark.",
+  "num.i8.why": "absolute zero",
+  "num.i9": "what is true of the molecules? | Tap one. Then tap the check mark.",
+  "num.i9.why": "the speeds of both cups overlap",
+  "num.i10": "how can that be? | Tap one. Then tap the check mark.",
+  "num.i10.why": "a few are fast enough at any time",
+  "num.i11": "what happens to the rest? | Tap one. Then tap the check mark.",
+  "num.i11.why": "the slower ones stay behind",
+  "num.i12": "which particles are faster on average? | Tap one. Then tap the check mark.",
+  "num.i12.why": "same average energy, less mass",
+  "num.i13": "why? | Tap one. Then tap the check mark.",
+  "num.i13.why": "in a liquid they already touch",
+  "num.i14": "why? | Tap one. Then tap the check mark.",
+  "num.i14.why": "close together, but free to slide",
+  "num.i15": "why? | Tap one. Then tap the check mark.",
+  "num.i15.why": "hardly any pull holds them back",
+  "num.i16": "have the molecules slowed down? | Tap one. Then tap the check mark.",
+  "num.i16.why": "on average nothing is lost in the bumps",
+  "num.i17": "what passes on the energy? | Tap one. Then tap the check mark.",
+  "num.i17.why": "the faster ones lose, the slower ones gain",
+  "num.i18": "what flows, on the whole? | Tap one. Then tap the check mark.",
+  "num.i18.why": "equal average energy, so no net flow",
+  "num.i19": "which one gives off more energy as it cools to 20 °C? | Tap one. Then tap the check mark.",
+  "num.i19.why": "temperature is an average; the tub has far more molecules",
+  "num.i20": "what happens to its molecules? | Tap one. Then tap the check mark.",
+  "num.i20.why": "a single molecule cannot melt",
+  "num.i21": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i21.why": "seen by Robert Brown in 1827",
+  "num.i22": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i22.why": "they stay the same size",
+  "num.i23": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i23.why": "only the average is fixed",
+  "num.i24": "what is the same in all three? | Tap one. Then tap the check mark.",
+  "num.i24.why": "ice, water and vapor are all H₂O",
+  "num.i25": "do its molecules fly? | Tap one. Then tap the check mark.",
+  "num.i25.why": "−50 °C is far above −273 °C",
+  "num.i26": "why does it get everywhere? | Tap one. Then tap the check mark.",
+  "num.i26.why": "molecules never rest",
+  "num.i27": "what happens to the temperature? | Tap one. Then tap the check mark.",
+  "num.i27.why": "the average was equal before",
+  "num.i28": "which pair breaks this rule? | Tap one. Then tap the check mark.",
+  "num.i28.why": "the spark is hotter, the bath holds more energy",
+  "num.i29": "what became smaller? | Tap one. Then tap the check mark.",
+  "num.i29.why": "same pieces, less space",
+  "num.i30": "what does it show about the rule “solids are always packed closest”? | Tap one. Then tap the check mark.",
+  "num.i30.why": "the order in ice leaves wide gaps",
+  "tell.r1": "in a stone they shake in place",
+  "tell.r2": "that is what temperature means",
+  "tell.r3": "only the average is fixed",
+  "tell.r4": "the gaps change",
+  "tell.r5": "empty space, wide or narrow",
+  "tell.r6": "absolute zero",
+  "tell.r7": "in gases it hardly shows",
+  "tell.r8": "air as well",
+  "tell.r9": "that is how a spoon gets warm",
+  "tell.r10": "they are tiny",
+  "tell.r11": "that is what equal temperature says",
+  "tell.r12": "nothing holds the particles together",
+  "tell.r13": "wide gaps",
+  "tell.r14": "they are free",
+  "tell.r15": "Only in a gas are the particles far apart, so nearly all the room is gap.",
+  "tell.r16": "the vessel gives both",
+  "tell.r17": "at room temperature and ordinary pressure",
+  "tell.r18": "air, for example",
+  "tell.r19": "it mixes with the air above",
+  "tell.r20": "it spreads",
+  "tell.r21": "far apart",
+  "tell.r22": "Only gases always mix fully, since their particles are far apart and fly about.",
+  "tell.r23": "they move more",
+  "tell.r24": "they never rest",
+  "tell.r25": "temperature is an average of many",
+  "tell.r26": "wet is a trait of the stuff, not of one molecule",
+  "tell.r27": "some are slow, some fast",
+  "tell.r28": "air is made of particles itself",
+  "tell.r29": "nothing uses up their motion by itself",
+  "tell.r30": "they only let go of their places",
+  "tell.r31": "the same particles",
+  "tell.r32": "the limit is −273 °C",
+  "tell.r33": "color comes from many together and light",
+  "tell": "for which stuff is this true? | Tap one. Then tap the check mark.",
+  "tell.a": "it holds for the particles of all stuff",
+  "tell.g": "far apart and free to fly",
+  "tell.n": "it gives a particle something it does not have, or breaks a rule"
+ },
+ "jobs": {
+  "number or prediction": "explain-by-motion",
+  "sorting with counterexamples": "all-gas-or-never",
+  "make": "share-the-energy",
+  "find the error": "mend-the-particle-sentence"
+ },
+ "left_out": {
+  "gas laws": "gas-behavior-intro",
+  "heat needed": "energy-in-phase-changes"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory",
+  "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+  "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+ ]
+}

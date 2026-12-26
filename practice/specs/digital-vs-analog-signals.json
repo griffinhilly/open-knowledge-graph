@@ -1,0 +1,892 @@
+{
+ "topic": "digital-vs-analog-signals",
+ "learner": "self",
+ "understand": {
+  "analog": "an analog signal can take any value in its range and changes smoothly; its size is the message",
+  "digital": "a digital signal has only certain steps, mostly two: high and low; the message is a row of numbers",
+  "noise": "noise changes an analog message a little for good; a digital one stays exact as long as each high and low is still told apart",
+  "limits": "digital has limits, too: steps between the values, and moments between the samples",
+  "bits": "with n bits there are 2 × 2 × … (n times) steps: 8 bits, 256 steps; 10 bits, 1,024",
+  "step": "step size = range ÷ number of steps",
+  "convert": "a converter (ADC) measures an analog signal many times a second and writes numbers; another one (DAC) goes back",
+  "choose": "many devices use both: analog at the edge, digital inside"
+ },
+ "can": {
+  "steps": {
+   "claim": "produce",
+   "does": "reckons steps, step size and samples"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells analog, digital and converters apart"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "shows with copies why digital survives noise"
+  },
+  "sample": {
+   "claim": "transfer",
+   "does": "chooses bits and samples for a job, and mends claims"
+  }
+ },
+ "errors": {
+  "digital-is-perfect": {
+   "looks": "takes digital for exact",
+   "suggests": "it has steps and gaps in time",
+   "next": "what lies between two steps?"
+  },
+  "analog-is-old": {
+   "looks": "takes analog for worse or out of date",
+   "suggests": "light, sound and warmth come that way",
+   "next": "what does a microphone give?"
+  },
+  "counts-bits-as-steps": {
+   "looks": "takes bits for steps, or doubles wrongly",
+   "suggests": "each bit doubles the number of steps",
+   "next": "2, 4, 8, 16"
+  },
+  "noise-ruins-all": {
+   "looks": "thinks a little noise spoils a digital message",
+   "suggests": "high is still high",
+   "next": "is it past the middle?"
+  },
+  "noise-does-nothing": {
+   "looks": "thinks noise can never harm a digital message",
+   "suggests": "too much of it turns a 1 into a 0",
+   "next": "how large is it?"
+  },
+  "goes-by-the-look": {
+   "looks": "judges by a screen or a dial, not by the signal",
+   "suggests": "what steps can the value take?",
+   "next": "could it stand anywhere in between?"
+  },
+  "tell-as-analog": {
+   "looks": "puts it under analog, wrongly",
+   "suggests": "it has steps, or it changes one kind into the other",
+   "next": "are there values in between?"
+  },
+  "tell-as-digital": {
+   "looks": "puts it under digital, wrongly",
+   "suggests": "it can stand anywhere in between, or it changes one kind into the other",
+   "next": "could you count all its possible values?"
+  },
+  "tell-as-converter": {
+   "looks": "puts it under converters, wrongly",
+   "suggests": "what goes in and what comes out are of the same kind",
+   "next": "is there an analog side and a number side?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bits-steps-samples",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A converter has 3 bits.",
+      "a": "8",
+      "no": {
+       "6": "counts-bits-as-steps",
+       "9": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A converter has 5 bits.",
+      "a": "32",
+      "no": {
+       "10": "counts-bits-as-steps",
+       "25": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A converter has 8 bits.",
+      "a": "256",
+      "no": {
+       "16": "counts-bits-as-steps",
+       "64": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A converter with 8 bits gets 2 more bits.",
+      "a": "4 times",
+      "no": {
+       "2 times": "counts-bits-as-steps",
+       "1.25 times": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You need at least 100 steps.",
+      "a": "7",
+      "no": {
+       "6": "counts-bits-as-steps",
+       "10": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A sensor gives 0 to 5 V. The converter has 256 steps.",
+      "a": "0.02 V",
+      "no": {
+       "0.05 V": "counts-bits-as-steps",
+       "0.6 V": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A thermometer covers 0 to 64 °C with 6 bits.",
+      "a": "1 °C",
+      "no": {
+       "6 °C": "counts-bits-as-steps",
+       "10.7 °C": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A thermometer covers 0 to 64 °C with 6 bits.",
+      "a": "Maybe nothing at all",
+      "no": {
+       "Exactly 0.3 more than before": "digital-is-perfect",
+       "A random jump up or down": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A music CD takes 44,100 samples a second for each channel.",
+      "a": "441,000",
+      "no": {
+       "4,410": "counts-bits-as-steps",
+       "44,110": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A logger measures every 5 minutes.",
+      "a": "24",
+      "no": {
+       "10": "counts-bits-as-steps",
+       "120": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A logger measures every 5 minutes.",
+      "a": "Perhaps nothing of it",
+      "no": {
+       "Everything, for it is digital": "digital-is-perfect",
+       "Two different doors": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A digital line: below 0.8 V is low, above 2 V is high. A pulse of 5 V arrives with 4.3 V.",
+      "a": "as high, with nothing lost",
+      "no": {
+       "as high, but a bit wrong": "noise-ruins-all",
+       "as low, for it is not 5 V": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A digital line: below 0.8 V is low, above 2 V is high.",
+      "a": "as low: an error",
+      "no": {
+       "as high, for it was sent high": "noise-does-nothing",
+       "as 0.6 high": "digital-is-perfect"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An analog line sends 3.00 V for 30 °C. Noise adds 0.05 V.",
+      "a": "30.5 °C",
+      "no": {
+       "30 °C": "noise-does-nothing",
+       "nothing at all": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A drawing is copied by eye 20 times, each from the last one.",
+      "a": "Small errors add up",
+      "no": {
+       "It stays as it was": "noise-does-nothing",
+       "It gets better each time": "analog-is-old"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A row of 20 letters is copied 20 times, each from the last one.",
+      "a": "It can stay exactly the same",
+      "no": {
+       "It gets a little worse each time": "noise-ruins-all",
+       "It turns into a picture": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A long digital line has stations that read each bit and send it fresh.",
+      "a": "It is left behind at each station",
+      "no": {
+       "It is made larger at each station": "noise-ruins-all",
+       "It is turned into new letters": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A digital station reads each bit and sends it fresh. Can a station do the same with an analog signal?",
+      "a": "No, it cannot tell noise from message",
+      "no": {
+       "Yes, just as well": "noise-does-nothing",
+       "Yes, for analog has no noise": "noise-does-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A clock with hands shows the time.",
+      "a": "The hand can stand anywhere",
+      "no": {
+       "It has a round face": "goes-by-the-look",
+       "It is older than others": "analog-is-old"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A phone shows a picture of a dial with a moving hand.",
+      "a": "No, it comes from numbers",
+      "no": {
+       "Yes, for it looks like a dial": "goes-by-the-look",
+       "Yes, for phones are analog": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A microphone turns sound into a voltage.",
+      "a": "analog",
+      "no": {
+       "digital": "goes-by-the-look",
+       "a row of ones and zeros": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A light switch is up or down.",
+      "a": "digital",
+      "no": {
+       "analog": "goes-by-the-look",
+       "half and half": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A dimmer turns a lamp from dark to bright without steps.",
+      "a": "analog",
+      "no": {
+       "digital": "goes-by-the-look",
+       "two states": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Digital sound is perfect.”",
+      "a": "It is as good as its bits and samples",
+      "no": {
+       "It is always worse than a record": "analog-is-old",
+       "It has no limits at all": "digital-is-perfect"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Analog has endless detail.”",
+      "a": "Noise hides the finest detail",
+      "no": {
+       "It is true for every device": "analog-is-old",
+       "It has only 256 steps": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A photo has 256 steps of gray. The eye sees no steps.",
+      "a": "No, hardly anybody would see it",
+      "no": {
+       "Yes, much better": "digital-is-perfect",
+       "No, it would look like noise": "noise-ruins-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One sample takes 2 bytes. A logger takes one each second.",
+      "a": "7,200",
+      "no": {
+       "3,602": "counts-bits-as-steps",
+       "120": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You record a slow change: how warm a lake is during a year.",
+      "a": "one sample an hour",
+      "no": {
+       "44,100 samples a second": "digital-is-perfect",
+       "one sample a year": "counts-bits-as-steps"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A bell rings with 1,000 waves a second. A recorder takes 500 samples a second.",
+      "a": "Most of the waves fall between samples",
+      "no": {
+       "The bell is too loud for a number": "noise-ruins-all",
+       "There is none, for it is digital": "digital-is-perfect"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Where does a digital thermometer have an analog part?",
+      "a": "at the sensor",
+      "no": {
+       "on the screen": "goes-by-the-look",
+       "nowhere at all": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "smooth-steps-or-between",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sig",
+    "groups": {
+     "a": "analog",
+     "d": "digital",
+     "c": "it changes one kind into the other"
+    },
+    "items": [
+     {
+      "t": "The height of the water in a rain barrel.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The groove of a record that swings like the sound did.",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A needle that shows the speed of an old car.",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The voltage from a microphone.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The column of colored liquid in a window thermometer.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "How far a bathroom tap is turned.",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The shadow of a sundial.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The pull on a spring scale's spring.",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A dimmer knob that turns freely.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The brightness of the evening sky.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "d": "tell-as-digital",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A row of switches, each up or down.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The letters of a text message.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A counter at a gate that goes 1, 2, 3.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "Morse signs: short, long and pause.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The dots of a printed code, black or white.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A die that shows 1 to 6.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The keys that are pressed or not on a keyboard.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A file with the numbers of a song.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "A traffic light: red, yellow or green.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The holes that are punched into the roll of a player piano.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "a": "tell-as-analog",
+       "c": "tell-as-converter"
+      }
+     },
+     {
+      "t": "The chip in a phone that turns the microphone's voltage into numbers.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A person who reads a needle and writes down 37.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "The part of a music player that turns the file into a voltage for the speaker.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A scanner that makes a grid of numbers from a painting.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A kitchen scale that feels a push and shows 250 g.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A camera's chip together with its counter, from light to picture file.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A step counter that turns the shaking of your wrist into a count.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A game stick whose angle arrives as a number from 0 to 255.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A rain gauge that sends a number each time it fills by a millimeter.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     },
+     {
+      "t": "A game wheel that turns numbers from the game into a push that grows smoothly in your hands.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "a": "tell-as-analog",
+       "d": "tell-as-digital"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "copy-of-a-copy",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "70",
+      "c": "1 0 1 1 0 0 1 0",
+      "n": "8",
+      "a": "the line has drifted by some millimeters; the code is most likely the same"
+     },
+     {
+      "l": "43",
+      "c": "0 1 1 0 1 0 0 1",
+      "n": "10",
+      "a": "errors in the line can go up and down, but nobody can take them out again"
+     },
+     {
+      "l": "95",
+      "c": "1 1 0 1 0 1 1 0",
+      "n": "6",
+      "a": "longer lines drift more"
+     },
+     {
+      "l": "58",
+      "c": "B D A C C A",
+      "n": "8",
+      "a": "letters are digital, too: one of a certain set"
+     },
+     {
+      "l": "30",
+      "c": "0 0 1 0 1 1 1 0, written so small and fast that you can hardly read it",
+      "n": "8",
+      "a": "now a sign may flip: digital has a limit, too"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "draw a line of {l} mm on a slip: that is the analog message | write this code on another slip: {c}: that is the digital message",
+   "ask": "copy the line by eye onto a new slip, without a ruler; turn the old one over; copy the copy; go on until you have {n} copies | do the same with the code, in quick, ugly writing | now measure the last line, and compare the last code with the first | compare: {a} | explain why the code survived",
+   "watch": [
+    {
+     "see": "your line hardly changed",
+     "means": "errors can cancel out by luck",
+     "next": "make ten more copies, or compare each one with the first"
+    },
+    {
+     "see": "one sign of the code flipped",
+     "means": "it was too unclear to be read",
+     "next": "add a check: count the ones and write that number down, too"
+    },
+    {
+     "see": "you measure while you copy",
+     "means": "then a ruler does the work, in steps",
+     "next": "by eye only"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "steps-and-moments",
+   "can": "sample",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the warmth of a day, with a short cold shower at noon",
+      "k": "4",
+      "a": "the slow rise is there, the shower may be gone"
+     },
+     {
+      "s": "a swing: up and down 6 times",
+      "k": "6",
+      "a": "it looks like a slower swing, or like none at all: far too few samples"
+     },
+     {
+      "s": "a bath that fills evenly",
+      "k": "6",
+      "a": "even few samples are enough: nothing happens in between"
+     },
+     {
+      "s": "a dog's barks: silence with five short peaks",
+      "k": "3",
+      "a": "most peaks are missed: samples must be closer than a peak is wide"
+     },
+     {
+      "s": "a tank between 7 and 8 squares high, with tiny waves",
+      "k": "2",
+      "a": "all the numbers are 7 or 8: here finer steps help, not more samples"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "draw a smooth line for this: {s} | time runs to the right, 24 squares; the value goes upward, 16 squares",
+   "ask": "take a sample at every {k}th square, and round it to a whole square | write the numbers in a row | hide the smooth line, and draw it again from the numbers alone | what got lost? | compare: {a} | choose better numbers for the job: how many steps, how often, and why not more?",
+   "watch": [
+    {
+     "see": "you want samples everywhere",
+     "means": "each one costs memory and time",
+     "next": "how fast does the thing change?"
+    },
+    {
+     "see": "you blame the rounding for a missed peak",
+     "means": "rounding is one limit, time is the other",
+     "next": "which of the two was it here?"
+    },
+    {
+     "see": "your new line joins the dots in zigzag",
+     "means": "that is honest: nobody knows what lay between",
+     "next": "mark those parts with dots"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i1.why": "2 × 2 × 2",
+  "num.i2": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i2.why": "2, 4, 8, 16, 32",
+  "num.i3": "How many steps does it have? Tap one. Then tap the check mark.",
+  "num.i3.why": "eight times doubled",
+  "num.i4": "How many times as many steps does it have? Tap one. Then tap the check mark.",
+  "num.i4.why": "each bit doubles: 2 × 2",
+  "num.i5": "How many bits is that at least? Tap one. Then tap the check mark.",
+  "num.i5.why": "6 bits give 64, 7 bits give 128",
+  "num.i6": "How large is one step, about? Tap one. Then tap the check mark.",
+  "num.i6.why": "5 ÷ 256",
+  "num.i7": "How large is one step? Tap one. Then tap the check mark.",
+  "num.i7.why": "64 ÷ 64",
+  "num.i8": "The room warms up by 0.3 °C. What does the number show? Tap one. Then tap the check mark.",
+  "num.i8.why": "smaller than one step",
+  "num.i9": "How many are that in 10 seconds, for one channel? Tap one. Then tap the check mark.",
+  "num.i9.why": "44,100 × 10",
+  "num.i10": "How many samples are that in 2 hours? Tap one. Then tap the check mark.",
+  "num.i10.why": "120 ÷ 5",
+  "num.i11": "A door opens for 1 minute and lets cold air in. What will the log show? Tap one. Then tap the check mark.",
+  "num.i11.why": "it may fall between two samples",
+  "num.i12": "How is it read? Tap one. Then tap the check mark.",
+  "num.i12.why": "4.3 is far above 2",
+  "num.i13": "A pulse of 5 V arrives with 0.6 V. How is it read? Tap one. Then tap the check mark.",
+  "num.i13.why": "too much was lost: digital has its limit, too",
+  "num.i14": "What does the other side read? Tap one. Then tap the check mark.",
+  "num.i14.why": "3.05 V stand for 30.5 °C",
+  "num.i15": "What happens to it? Tap one. Then tap the check mark.",
+  "num.i15.why": "the size and place of each line is the message",
+  "num.i16": "What happens to it? Tap one. Then tap the check mark.",
+  "num.i16.why": "an A in ugly writing is still an A",
+  "num.i17": "What does this do to the noise? Tap one. Then tap the check mark.",
+  "num.i17.why": "clean highs and lows start again",
+  "num.i18": "Think of noise. Tap one. Then tap the check mark.",
+  "num.i18.why": "any value could be the right one",
+  "num.i19": "What makes it analog? Tap one. Then tap the check mark.",
+  "num.i19.why": "between two marks there is always another place",
+  "num.i20": "Is the signal behind it analog? Tap one. Then tap the check mark.",
+  "num.i20.why": "what counts is the signal, not the look",
+  "num.i21": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i21.why": "the voltage follows the air smoothly",
+  "num.i22": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i22.why": "two states, nothing between",
+  "num.i23": "What kind of signal is that? Tap one. Then tap the check mark.",
+  "num.i23.why": "it can stand anywhere",
+  "num.i24": "What is right? Tap one. Then tap the check mark.",
+  "num.i24.why": "between two steps and two samples something is left out",
+  "num.i25": "What is right? Tap one. Then tap the check mark.",
+  "num.i25.why": "below the noise nobody can read it",
+  "num.i26": "Would 1,000,000 steps look better on paper? Tap one. Then tap the check mark.",
+  "num.i26.why": "enough steps for the job, not as many as possible",
+  "num.i27": "How many bytes does it need for an hour? Tap one. Then tap the check mark.",
+  "num.i27.why": "3,600 × 2",
+  "num.i28": "Which plan fits? Tap one. Then tap the check mark.",
+  "num.i28.why": "fast enough for the change, no faster",
+  "num.i29": "What is the trouble? Tap one. Then tap the check mark.",
+  "num.i29.why": "it needs more than two samples for each wave",
+  "num.i30": "Follow the signal. Tap one. Then tap the check mark.",
+  "num.i30.why": "warmth changes a voltage or a resistance smoothly; then it is turned into a number",
+  "sig": "What is this? Tap one. Then tap the check mark.",
+  "sig.a": "it can take any value in its range",
+  "sig.d": "it has only certain steps",
+  "sig.c": "one side is smooth, the other side is steps or numbers",
+  "sig.r1": "it can stand anywhere",
+  "sig.r2": "its shape follows the sound",
+  "sig.r3": "it can stop between two marks",
+  "sig.r4": "it follows the sound",
+  "sig.r5": "it can stand anywhere",
+  "sig.r6": "any angle",
+  "sig.r7": "it creeps on without steps",
+  "sig.r8": "it grows smoothly",
+  "sig.r9": "any place in between",
+  "sig.r10": "it fades without steps",
+  "sig.r11": "two states each",
+  "sig.r12": "one of a certain set",
+  "sig.r13": "no 2.5",
+  "sig.r14": "a few certain signs",
+  "sig.r15": "two kinds",
+  "sig.r16": "six states",
+  "sig.r17": "two states each",
+  "sig.r18": "numbers with a fixed set of digits",
+  "sig.r19": "three states",
+  "sig.r20": "hole or no hole",
+  "sig.r21": "from smooth to numbers",
+  "sig.r22": "from smooth to a number",
+  "sig.r23": "from numbers to smooth",
+  "sig.r24": "from smooth to numbers",
+  "sig.r25": "from smooth to a number",
+  "sig.r26": "from smooth to numbers",
+  "sig.r27": "from smooth to a count",
+  "sig.r28": "from smooth to 256 steps",
+  "sig.r29": "from a level to a count",
+  "sig.r30": "from numbers to smooth"
+ },
+ "jobs": {
+  "number": "bits-steps-samples",
+  "find the error": "steps-and-moments",
+  "new place": "steps-and-moments"
+ },
+ "left_out": {
+  "how to write numbers with ones and zeros": "binary-number-system",
+  "knobs, meters and voltage on real parts": "paper shows the idea"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Analog-to-digital_converter",
+  "https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio"
+ ]
+}

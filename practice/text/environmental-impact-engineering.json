@@ -1,0 +1,227 @@
+{
+ "title": "The life of a product",
+ "intro": "You are learning to look at a product’s whole life, from raw material to its end. You compare designs fairly.",
+ "errors": {
+  "looks-at-one-stage": {
+   "means": "You may be judging by one part of the life.",
+   "next": "Ask what happened before, and what comes after."
+  },
+  "compares-pieces-not-jobs": {
+   "means": "You may be comparing one piece with one piece.",
+   "next": "Ask how many of each are needed for the same job."
+  },
+  "thinks-green-is-zero": {
+   "means": "You may take “green” to mean no harm at all.",
+   "next": "Everything needs material and energy. Ask if it needs less, or none."
+  },
+  "recycling-solves-it": {
+   "means": "You may be trusting recycling to undo all the harm.",
+   "next": "It takes energy and loses some material. Ask if you could need less."
+  },
+  "one-kind-of-harm": {
+   "means": "You may be looking at one kind of harm only.",
+   "next": "Climate, water, waste and land can point different ways. Ask: better in what?"
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Write both lives as sums. Then divide the extra for making by the saving each use."
+  },
+  "tell-as-before": {
+   "means": "A step with a new or clean thing can seem to be before use.",
+   "next": "Ask if the buyer has it yet."
+  },
+  "tell-as-during": {
+   "means": "Care, fuel or a part that wears can seem to belong to use.",
+   "next": "Ask if the product is doing its job at this moment."
+  },
+  "tell-as-after": {
+   "means": "Anything melted, burned or torn can seem to be after use.",
+   "next": "Ask if the product has done its last job."
+  }
+ },
+ "tasks": {
+  "whole-life-sums": {
+   "title": "Whole-life sums",
+   "about": "This checks that you can add up a product’s life and find where two designs are equal."
+  },
+  "part-of-its-life": {
+   "title": "Which part of its life?",
+   "about": "This checks that you can tell before use, during use and after use apart."
+  },
+  "draw-a-life": {
+   "title": "Draw a life",
+   "materials": "Paper, a pencil and one everyday thing in front of you: {o}.",
+   "setup": "Draw five boxes in a row: material, making, transport, use, end.\nLook at the thing. What is it made of? How many materials can you see?",
+   "say": "1. In each box, write one thing taken from nature and one given off.\n2. Draw each box high, middle or low, as you think it weighs.\n3. Mark the highest one. Why this one?\n4. Compare:\n{a}.\n5. Change one thing in the design that makes the highest box lower.",
+   "watch": [
+    {
+     "see": "If you leave the box for use empty:",
+     "means": "A pencil needs nothing while used, but a lamp does.",
+     "next": "Ask: power, water or fuel?"
+    },
+    {
+     "see": "If you know no numbers:",
+     "means": "These are guesses, and that is fine if you say so.",
+     "next": "Write “guess” beside them."
+    },
+    {
+     "see": "If your end box says only “trash”:",
+     "means": "The thing still goes somewhere.",
+     "next": "Write where: dump, fire, melting or a new use."
+    }
+   ],
+   "safety": "Only look and draw. Take nothing apart, and open no battery, lamp or device.",
+   "values": {
+    "a pencil": "a pencil",
+    "a T-shirt": "a T-shirt",
+    "likely material and making; use needs nothing; longer pencils and a holder for stubs": "Likely material and making. Use needs nothing. Longer pencils and a holder for stubs would help",
+    "growing and making weigh much; washing and drying can, too; wear it longer, wash it cooler": "Growing and making weigh much, and washing and drying can too. Wear it longer and wash it cooler",
+    "making; use both sides": "Making. Use both sides",
+    "if it burns gasoline: use; lighter, and shared by more people": "If it burns gasoline, use. Make it lighter, and share it with more people",
+    "material and making; parts that can be repaired make it last": "Material and making. Parts that can be repaired make it last",
+    "material and making for a few minutes of use; one that is filled again": "Material and making, for a few minutes of use. A bottle that is filled again is better"
+   }
+  },
+  "which-one-for-whom": {
+   "title": "Which one, and for whom?",
+   "materials": "Paper and pencil.",
+   "setup": "Two designs, with invented numbers:\n{x}.",
+   "say": "1. Write both lives as sums.\n2. Find the number of uses or years at which they are equal.\n3. Say for whom A is better, and for whom B.\n4. Compare:\n{a}.\n5. Name one kind of harm that these numbers leave out.",
+   "watch": [
+    {
+     "see": "If you divide by the wrong number:",
+     "means": "The saving counts, not the whole use.",
+     "next": "Subtract first."
+    },
+    {
+     "see": "If you say “B is better” and stop:",
+     "means": "That depends on who uses it, and how often.",
+     "next": "Finish the sentence: for whom, and for how many uses."
+    },
+    {
+     "see": "If you treat the numbers as true:",
+     "means": "They are invented for practice.",
+     "next": "Say what you would look up for a real choice."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "lunch box: 900 g of CO2 to make, 10 g for each wash; foil: 40 g for each lunch": "Lunch box: 900 g of CO2 to make, 10 g for each wash. Foil: 40 g for each lunch",
+    "paper book: 3 kg each; reader: 60 kg once, almost nothing for each book": "Paper book: 3 kg each. Reader: 60 kg once, almost nothing for each book",
+    "light bike: 200 kg to make; bus: 0.05 kg for each km, in place of the bike": "Light bike: 200 kg to make. Bus: 0.05 kg for each km, in place of the bike",
+    "drill of your own: 20 kg; one shared by ten families: 20 kg in all": "Drill of your own: 20 kg. One shared by ten families: 20 kg in all",
+    "old heater: 900 kg a year; new one: 1,000 kg to make, 400 kg a year": "Old heater: 900 kg a year. New one: 1,000 kg to make, 400 kg a year",
+    "900 ÷ 30 = 30 lunches; then the box wins": "900 ÷ 30 = 30 lunches. After that the box wins",
+    "60 ÷ 3 = 20 books": "60 ÷ 3 = 20 books",
+    "200 ÷ 0.05 = 4,000 km": "200 ÷ 0.05 = 4,000 km",
+    "2 kg for each family; no uses needed, sharing wins from the start": "2 kg for each family. No number of uses is needed: sharing wins from the start",
+    "1,000 ÷ 500 = 2 years": "1,000 ÷ 500 = 2 years"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much is that for its whole life? Tap one. Then tap the check mark.",
+  "num.i1.why": "40 + 10 × 5 + 2 = 92 kg.",
+  "num.i2": "After how many uses are they equal? Tap one. Then tap the check mark.",
+  "num.i2.why": "600 ÷ 20 = 30 uses.",
+  "num.i3": "After how many uses are they equal? Tap one. Then tap the check mark.",
+  "num.i3.why": "Each use saves 15 g, and 600 ÷ 15 = 40.",
+  "num.i4": "How many kilowatt-hours does B save? Tap one. Then tap the check mark.",
+  "num.i4.why": "B saves 50 W for 1,000 hours, which is 50 kWh.",
+  "num.i5": "What share comes from making it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Making is 60 of 68 kg, about 88 percent.",
+  "num.i6": "It is kept for 4 years. How much is that for each year? Tap one. Then tap the check mark.",
+  "num.i6.why": "(60 + 16) ÷ 4 = 19 kg for each year.",
+  "num.i7": "Which part weighs most? Tap one. Then tap the check mark.",
+  "num.i7.why": "Use adds up to 36 t, far more than 7 t for making.",
+  "num.i8": "Which part weighs most? Tap one. Then tap the check mark.",
+  "num.i8.why": "A chair needs no power while you sit on it.",
+  "num.i9": "After how many years are they equal? Tap one. Then tap the check mark.",
+  "num.i9.why": "B costs 4 t more and saves 2 t a year, so 2 years.",
+  "num.i10": "Which one is better if it is driven for one year only? Tap one. Then tap the check mark.",
+  "num.i10.why": "After one year A gives 10 t and B gives 12 t.",
+  "num.i11": "How much plastic is saved? Tap one. Then tap the check mark.",
+  "num.i11.why": "6 g × 1,000,000 = 6,000 kg, which is 6 tonnes.",
+  "num.i12": "How often a cotton bag? Tap one. Then tap the check mark.",
+  "num.i12.why": "Cotton takes a lot to grow and make.",
+  "num.i13": "What was left out of that number? Tap one. Then tap the check mark.",
+  "num.i13.why": "It counts climate only, and litter is another kind of harm.",
+  "num.i14": "What is right? Tap one. Then tap the check mark.",
+  "num.i14.why": "Everything takes material and energy.",
+  "num.i15": "What does a good report do? Tap one. Then tap the check mark.",
+  "num.i15.why": "The best choice can depend on the place.",
+  "num.i16": "How much is left after two rounds? Tap one. Then tap the check mark.",
+  "num.i16.why": "Each round keeps 95 percent: 0.95 × 0.95 is about 0.90.",
+  "num.i17": "Which harm does this cause later? Tap one. Then tap the check mark.",
+  "num.i17.why": "Glue makes repair and sorting hard.",
+  "num.i18": "Think of all the bottles needed. Tap one. Then tap the check mark.",
+  "num.i18.why": "One bottle filled again takes the place of twenty.",
+  "num.i19": "What helps most? Tap one. Then tap the check mark.",
+  "num.i19.why": "Washing gives 50 kg, but making only 2 kg.",
+  "num.i20": "How much is saved in 20 years? Tap one. Then tap the check mark.",
+  "num.i20.why": "Four coats give 4 × 2 = 8 t against 5 t.",
+  "num.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i21.why": "The whole life counts, wherever the harm happens.",
+  "num.i22": "Does it have a life cycle? Tap one. Then tap the check mark.",
+  "num.i22.why": "Use is only one part of a panel’s life.",
+  "num.i23": "What must be made equal first? Tap one. Then tap the check mark.",
+  "num.i23.why": "Both bags must do the same job.",
+  "num.i24": "How much water is that for one cup? Tap one. Then tap the check mark.",
+  "num.i24.why": "12 ÷ 60 = 0.2 liters for each cup.",
+  "num.i25": "It runs with only 6 cups in it. How much is it for one cup? Tap one. Then tap the check mark.",
+  "num.i25.why": "12 ÷ 6 = 2 liters for each cup.",
+  "num.i26": "Think of a glued phone. Tap one. Then tap the check mark.",
+  "num.i26.why": "Material, weight and repair are chosen at the design stage.",
+  "num.i27": "After how many years has it paid that back? Tap one. Then tap the check mark.",
+  "num.i27.why": "700 ÷ 200 = 3.5 years.",
+  "num.i28": "The old one would last 2 more years. Is it worth replacing it now, for energy alone? Tap one. Then tap the check mark.",
+  "num.i28.why": "In 2 years it saves 400 kWh, but making cost 700.",
+  "num.i29": "What is the trouble at the end? Tap one. Then tap the check mark.",
+  "num.i29.why": "A mix that cannot be parted is hard to recycle.",
+  "num.i30": "What is true for this jacket? Tap one. Then tap the check mark.",
+  "num.i30.why": "Transport is 1 of 26 kg.",
+  "lif": "Which part of the product's life is this? Tap one. Then tap the check mark.",
+  "lif.b": "the product is not yet doing its job",
+  "lif.d": "the product does its job, or is cared for",
+  "lif.a": "the product has done its last job",
+  "lif.r1": "This is making the material for a jar.",
+  "lif.r2": "This is taking raw material for a frame.",
+  "lif.r3": "This is carrying new goods to the shop.",
+  "lif.r4": "This is growing the material.",
+  "lif.r5": "The swing is still being made.",
+  "lif.r6": "This is making the material.",
+  "lif.r7": "The shelf is still being made.",
+  "lif.r8": "This is taking raw material.",
+  "lif.r9": "This is the last step before the shop.",
+  "lif.r10": "The cup is still being made.",
+  "lif.r11": "The console is doing its job.",
+  "lif.r12": "Washing is care while the jeans are in use.",
+  "lif.r13": "Driving is the car’s job.",
+  "lif.r14": "A repair lets the tap go on working.",
+  "lif.r15": "The refrigerator is doing its job.",
+  "lif.r16": "The lamp is doing its job.",
+  "lif.r17": "The filter is used up while the machine works.",
+  "lif.r18": "The fuel is used while the mower works.",
+  "lif.r19": "The cup is used once more.",
+  "lif.r20": "The ink is used up while the printer works.",
+  "lif.r21": "The sofa has been given up.",
+  "lif.r22": "The material of a finished car is being sorted.",
+  "lif.r23": "The old bottles become material for something new.",
+  "lif.r24": "The tire has done its job and its material gets a new use.",
+  "lif.r25": "The phone is given up, though its metals are still in it.",
+  "lif.r26": "The peels are left over and turn back to soil.",
+  "lif.r27": "The waste is past its use, and some energy is won back.",
+  "lif.r28": "Buried things still act after their use has ended.",
+  "lif.r29": "Its life as a shirt is over.",
+  "lif.r30": "The ship’s long life has ended."
+ },
+ "words": {
+  "It may do less harm than others": "It may do less harm than some",
+  "It shows both and says what counts there": "It shows both, and what counts there",
+  "Its battery is hard to replace": "Its battery is hard to change",
+  "The harm is now somewhere else": "The harm only moved",
+  "Yes, with mining, making and an end": "Yes, from mining to its end",
+  "The layers are hard to separate": "The layers are hard to part",
+  "Transport is the smallest part": "Transport is the smallest"
+ }
+}

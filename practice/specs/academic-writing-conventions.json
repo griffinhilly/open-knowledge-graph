@@ -1,0 +1,857 @@
+{
+ "topic": "academic-writing-conventions",
+ "learner": "self",
+ "understand": {
+  "match": "say as much as your evidence shows, no more and no less; words for this are “suggests,” “in this group,” “may,” “about,” “in all 40 cases”; the school word is hedging",
+  "over": "too much: from a few to all, from together to because of, from may to must",
+  "under": "too little: many weak words for something you have counted yourself",
+  "together": "two things that come together: one need not cause the other; a third thing can stand behind both",
+  "custom": "customs differ by subject and teacher: “I” is usual in some subjects and rare in others",
+  "plain": "a report is not a contest of long words; it is exact, polite to other views, and says where things come from",
+  "chat": "slang, shouting and winks belong in talk; a report names the thing itself: not “tons of birds” but “about ninety birds”"
+ },
+ "can": {
+  "fit": {
+   "claim": "recognize",
+   "does": "compares a claim with the evidence for it"
+  },
+  "report": {
+   "claim": "transfer",
+   "does": "chooses the sentence that belongs in a report and says why"
+  },
+  "small": {
+   "claim": "produce",
+   "does": "writes a small report on an own count, with a careful claim"
+  },
+  "translate": {
+   "claim": "transfer",
+   "does": "turns talk into report language and tells what changed in the claim"
+  }
+ },
+ "errors": {
+  "thinks-it-fits": {
+   "looks": "takes the claim for a fit",
+   "suggests": "it sounds reasonable",
+   "next": "Lay the finger on each word of the claim: where is it in the evidence?"
+  },
+  "sees-too-much-claimed": {
+   "looks": "thinks the claim goes too far",
+   "suggests": "the sentence sounds sure",
+   "next": "Look again: did the count cover all the cases it speaks of?"
+  },
+  "sees-too-little-claimed": {
+   "looks": "thinks the claim is too weak",
+   "suggests": "there is a careful word in it",
+   "next": "Ask how much was really looked at; perhaps the care is needed."
+  },
+  "takes-big-words-for-good-ones": {
+   "looks": "chooses the longer or grander sentence",
+   "suggests": "school texts sound like that",
+   "next": "Say it in plain words; if nothing is left, nothing was there."
+  },
+  "stays-in-talk": {
+   "looks": "chooses the sentence for a chat",
+   "suggests": "it is lively and one understands it",
+   "next": "Ask what a stranger could check in it."
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-claim-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "e": "It fits: as much as was found",
+     "o": "Too much: it goes beyond the evidence",
+     "u": "Too little: it doubts what was shown"
+    },
+    "items": [
+     {
+      "t": "Evidence: 18 of 20 bean plants by the window grew faster. Claim: In this trial most plants by the window grew faster.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 18 of 20 bean plants by the window grew faster. Claim: All plants need a window.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: all 40 lamps in the hall were tested, and all work. Claim: Some lamps might possibly work.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 6 of 30 pupils walk to school. Claim: One in five of these pupils walks to school.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 6 of 30 pupils walk to school. Claim: Children today no longer like to walk.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the thermometer read 90 degrees Fahrenheit at noon, twice. Claim: It was perhaps not quite cold.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: one letter from 1901 mentions a mill. Claim: There may have been a mill here in 1901.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: one letter from 1901 mentions a mill. Claim: The town lived from its mills in 1901.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the town’s register lists the mill for every year from 1880 to 1920. Claim: A mill could have existed at some time.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: people who slept longer made fewer mistakes in this test. Claim: In this test, longer sleep went together with fewer mistakes.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: people who slept longer made fewer mistakes in this test. Claim: This test proves that sleep makes people clever.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the bridge was measured three times: 88 meters each time. Claim: The bridge seems to have some kind of length.",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 9 of 10 readers found the sign confusing. Claim: The sign confused nearly all of the ten readers.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 9 of 10 readers found the sign confusing. Claim: Nobody can understand this sign.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the film shows the ball crossing the line. Claim: The ball was possibly somewhere near the line.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: two of the five wells were dry in July. Claim: In July two of the five wells had no water.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: two of the five wells were dry in July. Claim: Our wells dry up every summer.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: I counted 63 bikes in the yard, and so did my partner. Claim: There were arguably a few bikes.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: in three diaries the storm comes on a Friday. Claim: The three diaries agree that the storm came on a Friday.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: in three diaries the storm comes on a Friday. Claim: Storms usually came on Fridays in those days.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: every one of the 25 keys was tried, and none fits. Claim: It could be that a key or two does not fit so well.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the poem says “dark” seven times. Claim: The word “dark” returns often in this poem.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the poem says “dark” seven times. Claim: The poet was unhappy all through life.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the poem says “dark” seven times. Claim: The word “dark” may perhaps occur in the poem.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: after the new lamp went up, fewer people tripped. Claim: Since the new lamp went up, fewer people have tripped.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: after the new lamp went up, fewer people tripped; the path was also mended. Claim: The lamp alone stopped the falls.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the box was weighed on two scales: 4 pounds. Claim: The box is, some would say, not without weight.",
+      "g": "u",
+      "w": "u9",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 7 of the 12 neighbors who answered want a bench. Claim: More than half of the 12 neighbors who answered want a bench.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "o": "sees-too-much-claimed",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: 7 of 12 neighbors who answered want a bench. Claim: The whole town is calling for a bench.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "e": "thinks-it-fits",
+       "u": "sees-too-little-claimed"
+      }
+     },
+     {
+      "t": "Evidence: the recipe was cooked ten times, and the cake rose ten times. Claim: Now and then the cake might rise.",
+      "g": "u",
+      "w": "u10",
+      "e": {
+       "e": "thinks-it-fits",
+       "o": "sees-too-much-claimed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "for-the-report",
+   "can": "report",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You counted the birds on the pond at eight in the morning.",
+      "a": "At 8 a.m. on the day of the count there were about ninety birds on the pond.",
+      "no": {
+       "There were tons of birds, like, everywhere on that pond!": "stays-in-talk",
+       "A multitudinous quantity of avian creatures was in evidence.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You asked 20 people whether they read on paper.",
+      "a": "Of the 20 people I asked, 13 read on paper.",
+      "no": {
+       "Pretty much everybody I know reads on paper, trust me.": "stays-in-talk",
+       "It is universally evident that paper prevails among readers.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You tested two kinds of tape. Tape A held in 9 of 10 tries, tape B in 4 of 10.",
+      "a": "In this test, tape A held more often than tape B.",
+      "no": {
+       "Tape B is total garbage, don’t even think about buying it.": "stays-in-talk",
+       "Tape A exhibited a superlative degree of adhesive superiority.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You disagree with an article that calls phones useless in class.",
+      "a": "The article fears distraction; our test with maps shows a use.",
+      "no": {
+       "Whoever wrote that has clearly never seen a phone in their life.": "stays-in-talk",
+       "The article’s lamentable misconceptions need no reply from us.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Your teacher allows “I.” You describe what you did.",
+      "a": "I weighed each stone twice.",
+      "no": {
+       "The weighing of each stone was undertaken in a twofold manner.": "takes-big-words-for-good-ones",
+       "So then I went and weighed all of them, no joke, two times.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A classmate says, “You may never write ‘I’ in a report.”",
+      "a": "It depends on the subject and the teacher, so ask.",
+      "no": {
+       "It is true everywhere, since a report has no author.": "takes-big-words-for-good-ones",
+       "It does not matter, just write how you talk.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Your source says that the bridge is 150 years old. You have checked nothing yourself.",
+      "a": "According to the town guide, the bridge is 150 years old.",
+      "no": {
+       "The bridge possesses an undisputed age of 150 years.": "takes-big-words-for-good-ones",
+       "The bridge is 150 years old, I just know it.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You found that tall plants stood by the window. You did not test why.",
+      "a": "The tallest plants stood by the window; light may be one reason.",
+      "no": {
+       "It has hereby been demonstrated that light is the sole cause of growth.": "takes-big-words-for-good-ones",
+       "The window made them super tall, obviously, what else could it be?": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The end of your report. Two of your tests failed.",
+      "a": "Two of the nine tests failed because the string broke.",
+      "no": {
+       "Certain irregularities occurred, as is customary.": "takes-big-words-for-good-ones",
+       "Nothing, because failed tests are embarrassing.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your draft: “This proves that music helps everybody to study.” You tested six friends.",
+      "a": "“Four of my six friends solved more tasks with music.”",
+      "no": {
+       "“This proves conclusively that music helps everybody to study.”": "takes-big-words-for-good-ones",
+       "“Music helps, my friends say so, and they should know.”": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“It might perhaps be possible that some of the 12 windows are maybe broken.” You saw that 5 are.",
+      "a": "“Five of the 12 windows are broken, all on the north side of the house.”",
+      "no": {
+       "“A portion of the windows would appear to be in a broken condition.”": "takes-big-words-for-good-ones",
+       "“The windows are a mess.”": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You write about a book in which the hero lies three times.",
+      "a": "He lies three times in the book, each time to his brother.",
+      "no": {
+       "His mendacity is of a truly considerable magnitude.": "takes-big-words-for-good-ones",
+       "This guy is such a liar, it is not even funny.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You quote a number from a web page.",
+      "a": "the name of the page and the date you read it",
+      "no": {
+       "the words “I saw this somewhere online”": "stays-in-talk",
+       "the word “scientifically” in front of the number, which makes it sound more certain": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A report on lunch: “The soup was yucky.”",
+      "a": "Eight of the ten test eaters left at least half of their soup in the bowl.",
+      "no": {
+       "The soup met with a negative reception of the highest order.": "takes-big-words-for-good-ones",
+       "The soup was seriously gross, everybody made a face.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want to show that you are not sure about a date.",
+      "a": "The photo was probably taken in the 1950s, since the car is a model of 1951.",
+      "no": {
+       "The photo’s provenance eludes any and all chronological determination.": "takes-big-words-for-good-ones",
+       "No clue when that photo was taken, some time ages ago, I guess.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Title of your report on noise in the hallway.",
+      "a": "Noise in the Hallway: Five Days of Counting",
+      "no": {
+       "OMG, It Is So LOUD Out There!!!": "stays-in-talk",
+       "Considerations Concerning Certain Acoustic Phenomena": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two studies you read say different things.",
+      "a": "name both and say how they differ",
+      "no": {
+       "pick the one that you like better": "stays-in-talk",
+       "write that science is a many-layered and complex enterprise": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The word “theory” stands in your source and in your report.",
+      "a": "Use the same word and explain it once.",
+      "no": {
+       "Use a new, finer word for it each time.": "takes-big-words-for-good-ones",
+       "Write “their whole idea thing.”": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You write “Many people think so.”",
+      "a": "How many, and who says that?",
+      "no": {
+       "Do your friends think so, too?": "stays-in-talk",
+       "Is there no more learned word for “many”?": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You read in one study that 60 rats ran faster after a certain food.",
+      "a": "In one study, 60 rats ran faster after eating this food.",
+      "no": {
+       "The food has been shown to improve performance in living beings.": "takes-big-words-for-good-ones",
+       "Eat this and you will run like crazy, science says so.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A friend made the drawing in your report.",
+      "a": "Write under it who drew it.",
+      "no": {
+       "Say nothing; your friend won’t mind.": "stays-in-talk",
+       "Write “Fig. 1” under it, which is quite enough.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You used a chatbot to look for titles for your report.",
+      "a": "Ask what your class allows, and say what you used.",
+      "no": {
+       "Keep quiet; everybody does it.": "stays-in-talk",
+       "Cite the chatbot as a learned expert on the subject.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The results were shocking!!!” You measured that the shelf is 2 inches too low.",
+      "a": "The shelf is 2 inches too low.",
+      "no": {
+       "The shelf suffers from an alarming deficiency of height.": "takes-big-words-for-good-ones",
+       "The shelf is way too low, seriously shocking!": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You write for readers who think that the club room is too small. You think so, too.",
+      "a": "the size and the number of members",
+      "no": {
+       "nothing, since all of us agree anyway": "stays-in-talk",
+       "the sentence “It goes without saying that the room is small”": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You compare your result with an older one: 40 frogs then, 25 now.",
+      "a": "We counted 25 frogs; the count of 2010 found 40.",
+      "no": {
+       "The frogs are basically all dying out!": "stays-in-talk",
+       "The frog population is in a state of irreversible collapse.": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your report says “very big,” “very old” and “very many.”",
+      "a": "put a number or a comparison in place of each",
+      "no": {
+       "write “extraordinarily” in place of each “very”": "takes-big-words-for-good-ones",
+       "write “very, very” where it is really true": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A sentence of 58 words stands in your report. Every word is needed.",
+      "a": "three sentences, one thought each",
+      "no": {
+       "two more commas and a semicolon, to show the structure": "takes-big-words-for-good-ones",
+       "a “phew” at the end of it": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You explain how you chose the ten houses you looked at.",
+      "a": "I took every third house on the left side of Oak Street, beginning with number 1.",
+      "no": {
+       "The sample was constituted in accordance with accepted criteria.": "takes-big-words-for-good-ones",
+       "I just picked ten houses, you know, whatever.": "stays-in-talk"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The museum let you look at its letters.",
+      "a": "in one line of thanks, with the museum’s name",
+      "no": {
+       "nowhere; they were there anyway": "stays-in-talk",
+       "in a page of praise at the beginning, before the question": "takes-big-words-for-good-ones"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The last sentence of your report on the pond.",
+      "a": "We looked only in May; a count in fall is still missing.",
+      "no": {
+       "Thus the pond remains an inexhaustible source of insight.": "takes-big-words-for-good-ones",
+       "So yeah, that’s it about the pond, bye!": "stays-in-talk"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-and-claim",
+   "can": "small",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "How many times is one small word, such as “and,” used on a page?",
+      "h": "take three pages from two books",
+      "l": "two books are not all books"
+     },
+     {
+      "q": "How long do you need for the same short task in the morning and in the evening?",
+      "h": "three times each, with a clock",
+      "l": "one person, one task"
+     },
+     {
+      "q": "How many people walk past a window in ten minutes?",
+      "h": "the same ten minutes on three days; count, do not describe anybody",
+      "l": "one window, three days"
+     },
+     {
+      "q": "In how many of ten tries does a paper ball land in a basket from six steps away?",
+      "h": "ten tries with each hand",
+      "l": "one thrower"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock if needed",
+   "setup": "your question: {q}",
+   "ask": "do it: {h} | write a report of six to eight sentences: the question; what you did, so that somebody else can do it again; the numbers; what they show; where it stops, for example: {l} | underline each word that claims something: all, most, shows, because | check each: does your count cover it? | read it aloud: could a stranger repeat the work from your text?",
+   "watch": [
+    {
+     "see": "you wrote “proves”",
+     "means": "a few tries show something in these tries",
+     "next": "write “in this test”"
+    },
+    {
+     "see": "you wrote “maybe” beside a number that you counted",
+     "means": "too careful",
+     "next": "give the number plainly"
+    },
+    {
+     "see": "something went wrong during the count",
+     "means": "that happens in every study",
+     "next": "write it down in one sentence"
+    },
+    {
+     "see": "the report sounds stiff",
+     "means": "long words have crept in",
+     "next": "say it as you would to a polite stranger"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-talk-to-report",
+   "can": "translate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Nobody uses the back stairs, they’re so creepy, and that’s because of the light.”",
+      "q": "Did anybody count? Has the light been tested?"
+     },
+     {
+      "t": "“This book is way better than the film, everybody says so.”",
+      "q": "Better in what? Who is everybody?"
+     },
+     {
+      "t": "“Dogs totally know when you’re sad. Mine always comes to me.”",
+      "q": "Always? Could there be another reason for coming?"
+     },
+     {
+      "t": "“The new bus is always late, it’s a disaster.”",
+      "q": "How often, by how much, on which days?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody says: {t}",
+   "ask": "underline what is claimed | questions: {q} | write what one would have to find out | invent fitting results and label them as invented | write the claim for a report in one or two sentences | under it note what has changed: only the tone, or also the size of the claim? | check: is there still a word like “always,” “nobody” or “because” that nothing supports?",
+   "watch": [
+    {
+     "see": "you changed only the words, not the claim",
+     "means": "“The stairs are never used owing to the lighting” claims just as much",
+     "next": "make the claim as small as the evidence"
+    },
+    {
+     "see": "nothing is left of the claim",
+     "means": "perhaps there was only a mood",
+     "next": "then say whose impression it is: “Several pupils find the stairs dark”"
+    },
+    {
+     "see": "you like the spoken version more",
+     "means": "in a talk it does its work",
+     "next": "the report has another reader"
+    },
+    {
+     "see": "your sentence is longer than before",
+     "means": "care costs a few words",
+     "next": "cut whatever does not help to check it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "formal and informal language in letters": "tone-and-register-in-writing",
+  "how to write a source line": "research-and-citation",
+  "famous studies on teenagers and screens": "taken out; the old page used them as an example"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/qualifiers/",
+  "https://apastyle.apa.org/style-grammar-guidelines/grammar/first-person-pronouns (would not open; the rule on “I” from memory, please check)",
+  "all studies, counts and texts invented; plain reasoning"
+ ],
+ "lines": {
+  "fit": "Does the claim fit the evidence?",
+  "fit.e": "the claim says what was found, and where it stops",
+  "fit.o": "the claim speaks of more than was looked at, or of a cause that was not tested",
+  "fit.u": "the evidence is firm, and the claim hides it",
+  "fit.e1": "Most of twenty, in this trial.",
+  "fit.o1": "From twenty beans to all plants.",
+  "fit.u1": "All forty were tested.",
+  "fit.e2": "Six of thirty is one in five.",
+  "fit.o2": "Nobody asked what they like, and thirty are not all children.",
+  "fit.u2": "A reading of 90, taken twice, can be given as it is.",
+  "fit.e3": "One letter allows a “may.”",
+  "fit.o3": "One mention does not feed a town.",
+  "fit.u3": "Forty-one entries are more than “could have.”",
+  "fit.e4": "“Went together” says what was seen and no cause.",
+  "fit.o4": "Together is not because of, and one test is not cleverness.",
+  "fit.u4": "Three equal results can be stated.",
+  "fit.e5": "Nine of ten, and the ten are named.",
+  "fit.o5": "One of them did.",
+  "fit.u5": "The film shows more.",
+  "fit.e6": "The same number, the same month.",
+  "fit.o6": "One July is not every summer.",
+  "fit.u6": "Two counts agree on 63.",
+  "fit.e7": "It says who agrees, and on what.",
+  "fit.o7": "Three diaries tell of one storm.",
+  "fit.u7": "All were tried, none fits.",
+  "fit.e8": "Seven times is often, for one poem.",
+  "fit.o8": "A word in a poem is no life story.",
+  "fit.u8": "Anyone can find it there.",
+  "fit.e9": "It gives the order in time and claims no more.",
+  "fit.o9": "The mended path may have helped.",
+  "fit.u9": "It weighs four pounds.",
+  "fit.e10": "It says who was asked, and seven is more than half of twelve.",
+  "fit.o10": "Twelve neighbors are not the town.",
+  "fit.u10": "Ten of ten is more than now and then.",
+  "rep.i1": "Which sentence belongs in a school report?",
+  "rep.i1.why": "It gives time, place and a number, in plain words.",
+  "rep.i2": "Which sentence belongs in a school report?",
+  "rep.i2.why": "It says how many were asked and how many said yes.",
+  "rep.i3": "Which sentence belongs in a school report?",
+  "rep.i3.why": "It keeps to the test and to the two tapes.",
+  "rep.i4": "Which sentence treats the other view fairly?",
+  "rep.i4.why": "It says what the other side fears and answers with a case.",
+  "rep.i5": "Which version is clearest?",
+  "rep.i5.why": "Who did what stands at the front.",
+  "rep.i6": "What is true?",
+  "rep.i6.why": "Customs differ from subject to subject and from teacher to teacher.",
+  "rep.i7": "Which sentence is honest?",
+  "rep.i7.why": "The reader sees where the number comes from.",
+  "rep.i8": "Which sentence belongs in a school report?",
+  "rep.i8.why": "First what was seen, then a careful guess that is marked as one.",
+  "rep.i9": "What do you write about them?",
+  "rep.i9.why": "A reader who wants to repeat it needs to know this.",
+  "rep.i10": "Which change fits?",
+  "rep.i10.why": "The new sentence is smaller, and all of it is true.",
+  "rep.i11": "Which change fits?",
+  "rep.i11.why": "You saw it, so say it, and say where.",
+  "rep.i12": "Which sentence belongs in a school report?",
+  "rep.i12.why": "Three lies and one listener can be found in the book.",
+  "rep.i13": "What makes the sentence fit for a report?",
+  "rep.i13.why": "The reader must be able to go back to it.",
+  "rep.i14": "You want to say what the test eaters thought. Which sentence works?",
+  "rep.i14.why": "It tells what the eaters did, and that can be counted.",
+  "rep.i15": "Which sentence belongs in a school report?",
+  "rep.i15.why": "“Probably” comes with its ground.",
+  "rep.i16": "Which title tells the reader most?",
+  "rep.i16.why": "Subject and method are both in it.",
+  "rep.i17": "What does a good report do?",
+  "rep.i17.why": "The reader learns that the question is open and why.",
+  "rep.i18": "What do you do when it is a technical word there?",
+  "rep.i18.why": "One thing, one name, one explanation.",
+  "rep.i19": "What will a reader of a report ask?",
+  "rep.i19.why": "“Many” without a source cannot be checked.",
+  "rep.i20": "Which sentence stays with the study?",
+  "rep.i20.why": "Rats, one study, one food. Nothing is said about you.",
+  "rep.i21": "What is the custom?",
+  "rep.i21.why": "Work by others gets its name, pictures too.",
+  "rep.i22": "What do you do?",
+  "rep.i22.why": "The rules differ from class to class. Saying it plainly is always possible.",
+  "rep.i23": "Which sentence belongs in a school report?",
+  "rep.i23.why": "The number speaks for itself.",
+  "rep.i24": "What still belongs in the report?",
+  "rep.i24.why": "Agreement is no evidence. Later readers may not agree.",
+  "rep.i25": "Which sentence claims just enough?",
+  "rep.i25.why": "Two counts are given. Whether frogs are vanishing needs more than two counts.",
+  "rep.i26": "What do you change?",
+  "rep.i26.why": "“As high as two buses” tells more than any “very.”",
+  "rep.i27": "What helps the reader?",
+  "rep.i27.why": "A report may hold hard things. It should not be hard on purpose.",
+  "rep.i28": "Which sentence belongs in a school report?",
+  "rep.i28.why": "With the rule in hand somebody else can choose the same houses.",
+  "rep.i29": "Where does this belong?",
+  "rep.i29.why": "It tells the reader where the letters are, too.",
+  "rep.i30": "Which sentence belongs in a school report?",
+  "rep.i30.why": "It says where the work stops and what could come next."
+ }
+}

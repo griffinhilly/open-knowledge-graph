@@ -18,54 +18,85 @@ status: validated
 # Rights and Duties
 
 ## Core Idea
-Rights and duties are correlative concepts central to deontological thinking: to say people have a right to privacy is to say others have a duty to respect it. Rights can be negative (claims to non-interference) or positive (claims to aid or resources). Theories of rights must explain their source (natural rights, contractual, rational nature) and how rights conflict and rank. Rights language provides a powerful vocabulary for moral advocacy, legal protection, and constraint on action.
+Many **rights** are claims: something that others owe you. Such a right has two ends. Your right that Ben gives back your drill is Ben's duty to give it back. Some rights ask others only to keep off, and others ask somebody to do or give something. To make a right clear, say who holds it, who owes something and what.
+
+## How It's Best Learned
+1. Take a right that you know from daily life, such as “I have a right that nobody reads my diary.”
+2. Write it out. Who holds it? Who owes something? What exactly?
+3. Turn it round: “Others have a duty to me to leave it shut.”
+4. Ask: is keeping off enough, or must somebody do something?
+5. Look for a right with nobody at the other end; mend it by naming someone.
+6. Take two rights that pull apart, and write what each asks for.
+
+If you are stuck, ask who has done wrong if the right is broken; that person had the duty.
+
+## Common Misconceptions
+- “Your right means your duty.” The duty at the other end is somebody else's.
+- “You only have rights if you do your duties.” What others owe you is not a wage; some rights, such as not being hurt, every person has.
+- “A right is anything I want very much.” Then nobody owes it; it is a wish.
+- “Every duty has somebody who can claim it.” Many thinkers say no: a duty to give some help to people in need may leave open to whom.
+- “Keep-off rights cost nothing.” Guards, courts and locks cost something too.
 
 ## Questions
 
 ```yaml
-- question: "A philosopher argues: 'Everyone has a right to healthcare.' According to the correlative theory of rights, what does this claim entail?"
+- question: "“Kofi has a right that nobody opens his letters.” What is at the other end of this right?"
   type: multiple-choice
   options:
-    - "Healthcare is good and important, but rights claims are purely aspirational expressions of values"
-    - "Someone — the state, employers, or taxpayers — has an active duty to provide or fund healthcare"
-    - "Individuals have a duty to maintain their own health so as not to burden the system"
-    - "Healthcare is a privilege that societies may extend but are never obligated to provide"
+    - "Kofi's duty to lock all of his letters away"
+    - "the others' duty to leave his letters shut"
+    - "the others' duty to bring him his letters"
+    - "Kofi's duty to write letters to the others"
   answer: 1
-  explanation: "The correlative theory holds that asserting a right necessarily assigns a corresponding duty to others. A right to healthcare is a positive right — a right to receive something — which means some identifiable party must have an active duty to provide it. This is precisely why positive rights are politically contentious: the duty-bearer (state, employers, taxpayers) must actively provide resources. Option A treats rights as mere aspirations, ignoring the duty-assigning force of rights language."
+  explanation: "The right says what others owe Kofi. It asks them to keep off, not to carry anything. It asks nothing of Kofi himself."
 
-- question: "A libertarian and a welfare liberal disagree about whether people have a right to education. The most fundamental source of their disagreement is likely:"
+- question: "A notice says: “Each guest is to get breakfast by eight.” What is missing?"
   type: multiple-choice
   options:
-    - "Whether education is valuable enough to qualify as a right at all"
-    - "The distinction between negative and positive rights, and whether positive rights can be legitimate"
-    - "Whether rights are better grounded in natural rights theory or contractarian theory"
-    - "Whether rights should track rational nature or divine command"
+    - "what each guest is owed"
+    - "who has to make the breakfast"
+    - "the hour it has to be ready"
+    - "who it is that holds the right"
   answer: 1
-  explanation: "The negative/positive distinction is the structural fault line in this debate. Libertarians recognize robust negative rights (non-interference) but resist positive rights because they require extracting resources from others, potentially violating their negative rights to property and liberty. Welfare liberals insist that meaningful freedom requires positive rights — non-interference is hollow without the resources to act. Options C and D address grounding theories, which are secondary to this structural disagreement about what kinds of rights can exist."
+  explanation: "Guests, breakfast and the hour are all named. Nobody is named who owes it, so no guest knows whom to ask."
 
-- question: "The right to free speech is a positive right because it requires the government to actively protect and facilitate speech."
-  type: true-false
-  answer: false
-  explanation: "Free speech is paradigmatically a negative right — a right against interference. The corresponding duty is a duty of non-interference: the state must not censor, silence, or punish speech. Positive rights, by contrast, require someone to actively provide something — healthcare, education, a minimum income. Governments do sometimes take positive steps to protect speech, but the right itself is negative: what it demands at minimum is that the government stay out of the way."
-
-- question: "Rights and duties are merely two names for the same underlying moral relationship, describing it from different vantage points."
+- question: "The right not to be hit asks other people above all to leave something undone."
   type: true-false
   answer: true
-  explanation: "This is the correlative theory's central claim. My right not to be harmed is your duty not to harm me; your right to privacy is my duty to respect it. The relationship is the same moral fact described from two perspectives. This is not trivial — it means that whenever you assert a right, you are simultaneously assigning a duty, and you must be able to specify who bears that duty and what it demands. Rights without identifiable duty-bearers are at best aspirational, at worst incoherent."
+  explanation: "It is a keep-off right, also called a negative right. Others do what they owe by not hitting."
 
-- question: "What is the practical significance of distinguishing between negative and positive rights in political philosophy? Give an example of a conflict they can generate."
+- question: "Every freedom you have, such as whistling in the park, gives somebody else a duty to help you."
+  type: true-false
+  answer: false
+  explanation: "A freedom only means that you do no wrong by it. A claim is different: it has a duty at its other end."
+
+- question: "The club promised Noor the solo. Say this as a right and then as a duty. What stays the same?"
   type: short-answer
-  answer: "Negative rights require only forbearance (others must refrain from acting), while positive rights require active provision (others must do something, typically provide resources). This generates conflicts: a positive right to housing imposes a duty on taxpayers whose negative right to property is partially overridden to fund it. The distinction determines what a government minimally owes its citizens and where the burden of justification falls for state action or inaction."
-  explanation: "The stakes are high because the distinction shapes nearly every major policy debate. Universal healthcare, minimum income guarantees, and public education all depend on recognizing positive rights, which requires overriding some negative rights through taxation. Libertarian frameworks that prioritize negative rights view this as inherently problematic. Neither view is obviously correct, but clarity about which type of right is at stake sharpens the argument considerably."
+  answer: "Noor has a right that the club lets her sing the solo. The club has a duty to Noor to let her sing it. Both name the same people and the same thing."
+  explanation: "A claim and its duty are one bond, seen from two ends."
 ```
 
 ## Explainer
 
-From your study of deontological frameworks, you know that deontological ethics is structured around duties — obligations that constrain action independently of consequences. Rights enter that picture as the correlative concept: if you have a duty not to harm me, I have a right not to be harmed. This correlation, made precise by the legal theorist Wesley Hohfeld, is not merely definitional. It is the engine of rights-based moral reasoning: to assert a right is simultaneously to assign a duty to others, and specifying what that duty demands tells you what the right actually protects.
+A sign at a boat house says, “Everybody has a right to a dry life jacket.” One morning all the jackets are wet. Whom do you ask?
 
-The most fundamental distinction is between **negative rights** and **positive rights**. A negative right is a right against interference — the right to free speech, for instance, is primarily a right that others (especially the state) not silence you. The corresponding duty is a duty of non-interference. A positive right is a right to receive something — a right to education, healthcare, or a minimum income. The corresponding duty is active: some party must provide the resource or service. This distinction matters enormously for political philosophy. Libertarians typically recognize robust negative rights while rejecting positive ones (since positive rights require extracting resources from others, potentially violating their negative rights). Egalitarians and welfare liberals typically insist that meaningful freedom requires positive rights as well — the "right to be let alone" is hollow for someone lacking food and shelter.
+A **right** of this kind, a claim, has two ends. The American lawyer Wesley Hohfeld worked this out. If Ana has a claim that Ben does something, then Ben has a **duty** to Ana to do it. It is one bond, seen from two sides.
 
-Theories of rights must also explain their **source**. Three main accounts compete. **Natural rights theories** (Locke, the Declaration of Independence tradition) hold that rights are pre-political facts about what individuals are owed, discoverable through reason and grounded in human nature or divine command. **Contractarian accounts** ground rights in what rational agents would agree to behind appropriate conditions of impartiality — rights are the rules fair cooperation requires. **Rational nature accounts** (drawing on Kant, whom you met in deontological frameworks) ground rights in the dignity that belongs to all rational, self-governing beings. On this view, to violate someone's rights is to treat them as a mere means rather than an end in themselves.
+Work through the sign.
 
-The hardest practical problem for rights-based thinking is **rights conflicts**. The right to free speech and the right not to be harassed can pull in opposite directions. The right to life and the right to self-defense can conflict in a single situation. Resolving these conflicts requires a priority ordering (Rawls's lexical priority rules are one approach), a balancing test (proportionality analysis in constitutional law), or a theory of which rights are absolute versus prima facie (defeasible in extraordinary circumstances). Rights language is also politically potent — framing a claim as a right elevates it above ordinary cost-benefit calculation and signals that a threshold has been crossed where consequences no longer dominate. Understanding both the power and the limits of that framing is essential for navigating moral and political argument.
+1. Who holds the right? Everybody who takes a boat.
+2. What is owed? One dry life jacket each.
+3. Who owes it? The sign does not say.
+4. Mend it: “Whoever brings a jacket back hangs it up to dry. Mr. Osei checks them each morning.”
+5. Turn it round to test it: “Mr. Osei has a duty to each guest to check the jackets.”
+
+Now you know whom to ask.
+
+Some rights ask people to keep off. Nobody may open your letters. These are called **negative rights**. Other rights ask somebody to act. The baker must hand over the bread you paid for. These are called **positive rights**. “Negative” does not mean bad here.
+
+Turning a right round has limits. That you may whistle in the park is a **freedom**. It only means you do no wrong by whistling. Nobody owes you anything by it. And some duties, such as helping people in need, may have no single person who can claim them.
+
+Rights can also **collide**, which means they pull against each other. One neighbor wants to play music, and another wants to sleep. Then people have to find out which right gives way, and when.
+
+Where do rights come from? People argue about it. Some say they come from the worth of every person, some from what people need. Others say they come from an agreement, or from God.
 

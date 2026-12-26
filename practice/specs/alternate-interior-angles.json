@@ -1,0 +1,554 @@
+{
+ "topic": "alternate-interior-angles",
+ "learner": "self",
+ "understand": {
+  "place": "alternate interior angles lie between the two lines, on opposite sides of the crossing line, one at each crossing",
+  "eq": "on parallel lines they are equal",
+  "proof": "the proof needs two facts: corresponding angles and vertical angles",
+  "conv": "the converse: equal alternate interior angles make the lines parallel",
+  "use": "they show why the angles of a triangle make 180° and why opposite sides of a parallelogram are equal"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the alternate interior angle"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "keeps equal pairs and pairs with 180° apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "orders the proof, uses it in triangles and parallelograms, finds slips"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "turns a traced Z by half a turn and explains"
+  }
+ },
+ "errors": {
+  "mixes-up-the-pairs": {
+   "looks": "mixes up the names of two angle pairs",
+   "suggests": "ask two things: between the lines or outside? same side or opposite sides?",
+   "next": "put a finger on both angles"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "uses-what-is-to-be-shown": {
+   "looks": "uses the right angle that is still to be shown",
+   "suggests": "a proof may use only what is known",
+   "next": "what do you know about both triangles already?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "forgets-that-the-lines-must-be-parallel": {
+   "looks": "uses an angle rule although the lines are not known to be parallel",
+   "suggests": "the names of the pairs always fit, the equal sizes only for parallel lines",
+   "next": "is “parallel” given?"
+  },
+  "mixes-up-90-and-180": {
+   "looks": "mixes up a right angle and a straight line",
+   "suggests": "complementary: 90° together; supplementary: 180° together",
+   "next": "do they fill a corner or a straight line?"
+  },
+  "takes-same-shape-for-same-size": {
+   "looks": "takes equal shape for equal size",
+   "suggests": "equal angles leave the size open",
+   "next": "is any length known?"
+  },
+  "takes-one-pair-for-both": {
+   "looks": "takes one pair where both are needed, or mixes the two pairs",
+   "suggests": "some rules need both pairs, or one pair with both facts",
+   "next": "can you draw another figure that fits?"
+  },
+  "proves-the-definition": {
+   "looks": "wants to prove what the word already says",
+   "suggests": "a definition needs no proof",
+   "next": "what else is true of the figure?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  },
+  "adds-instead-of-multiplying-by-the-parts": {
+   "looks": "multiplies the length by the degrees",
+   "suggests": "first ask how many such pieces make 360°",
+   "next": "how many times does 7.2 fit into 360?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-corners-of-the-z",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "alternate"
+    ]
+   }
+  },
+  {
+   "id": "z-or-c",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "alternate",
+     "sameSide"
+    ]
+   }
+  },
+  {
+   "id": "proofs-with-a-z",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "aia",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two lines are crossed. An angle lies between them at the upper crossing, left of the crossing line.",
+      "a": "lower crossing, between them, right",
+      "no": {
+       "lower crossing, between them, left": "mixes-up-the-pairs",
+       "lower crossing, outside, right": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A line crosses two others.",
+      "a": "2",
+      "no": {
+       "4": "may-be-guessing",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The lines are parallel. Alternate interior angles: 5x − 10° and 3x + 14°",
+      "a": "12",
+      "no": {
+       "24": "stops-one-step-early",
+       "22": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The lines are parallel. Alternate interior angles: 5x − 10° and 3x + 14°",
+      "a": "50°",
+      "no": {
+       "12°": "stops-at-x",
+       "100°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Alternate interior angles are 65° and 65°. Nothing is said about the lines.",
+      "a": "The lines are parallel.",
+      "no": {
+       "Nothing, it is chance.": "thinks-nothing-can-be-known",
+       "They cross at 65°.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Alternate interior angles are 65° and 115°.",
+      "a": "The lines are not parallel.",
+      "no": {
+       "The lines are parallel, 65 + 115 = 180.": "mixes-up-equal-and-180",
+       "Nothing can be said.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Proof, start: l ∥ m. Angle 1 is above l, left. Angle 5 is above m, left.",
+      "a": "They are corresponding angles.",
+      "no": {
+       "They are vertical angles.": "mixes-up-the-pairs",
+       "They are alternate interior angles.": "uses-what-is-to-be-shown"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Proof, next: angle 1 is above l, left. Angle 4 is below l, right.",
+      "a": "They are vertical angles.",
+      "no": {
+       "They are corresponding angles.": "mixes-up-the-pairs",
+       "They are neighbors on a line.": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Proof, end: 1 = 5 and 1 = 4.",
+      "a": "4 = 5, the alternate interior angles",
+      "no": {
+       "4 + 5 = 180°, the same-side angles": "mixes-up-equal-and-180",
+       "1 = 4 = 5 = 90°, all right angles": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Which of the two facts in this proof needs parallel lines?",
+      "a": "only 1 = 5",
+      "no": {
+       "only 1 = 4": "forgets-that-the-lines-must-be-parallel",
+       "both of them": "forgets-that-the-lines-must-be-parallel"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line through the top corner C of a triangle is parallel to the base AB.",
+      "a": "the angle between the new line and CA",
+      "no": {
+       "the angle between CA and CB": "claims-more-than-is-given",
+       "the angle between the new line and CB": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At C three angles fill a straight line: a copy of A, the angle C, a copy of B.",
+      "a": "A + B + C = 180°",
+      "no": {
+       "A + B = C": "may-be-guessing",
+       "A = B = C = 60°": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A triangle has base angles of 50° and 70°. A line through the top corner is parallel to the base.",
+      "a": "50°, 60°, 70°",
+      "no": {
+       "50°, 50°, 80°": "may-be-guessing",
+       "40°, 120°, 20°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Parallelogram ABCD with the diagonal AC. AB ∥ DC.",
+      "a": "DCA",
+      "no": {
+       "BCA": "mixes-up-the-pairs",
+       "ABC": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Parallelogram ABCD with the diagonal AC: BAC = DCA, BCA = DAC, and AC is shared.",
+      "a": "ASA",
+      "no": {
+       "SSS": "uses-what-is-to-be-shown",
+       "AAA": "takes-same-shape-for-same-size"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a four-sided figure ABCD the angles BAC and DCA are equal. B and D lie on different sides of AC.",
+      "a": "AB ∥ DC",
+      "no": {
+       "AD ∥ BC": "mixes-up-the-pairs",
+       "ABCD is a parallelogram": "takes-one-pair-for-both"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A figure is called a parallelogram because both pairs of opposite sides are parallel.",
+      "a": "no, that is what the word means",
+      "no": {
+       "yes, with alternate interior angles": "proves-the-definition",
+       "yes, by measuring them": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "From a window you look down at a boat, 25° below level.",
+      "a": "25°",
+      "no": {
+       "65°": "mixes-up-90-and-180",
+       "155°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The sun’s rays are taken as parallel. In one town they come straight down a well. In another they make 7.2° with an upright post.",
+      "a": "7.2°",
+      "no": {
+       "82.8°": "mixes-up-90-and-180",
+       "172.8°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An angle of 7.2° at the center of the Earth goes with 800 km on the ground.",
+      "a": "40,000 km",
+      "no": {
+       "5,760 km": "adds-instead-of-multiplying-by-the-parts",
+       "20,000 km": "uses-half-a-turn-as-the-whole"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A letter N has upright, parallel legs. The slanted line makes 35° with the left leg, inside.",
+      "a": "35°",
+      "no": {
+       "145°": "mixes-up-equal-and-180",
+       "55°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A and B lie outside the two lines, on opposite sides of the crossing line, at different crossings.",
+      "a": "alternate exterior",
+      "no": {
+       "alternate interior": "mixes-up-the-pairs",
+       "corresponding": "mixes-up-the-pairs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Lines are parallel. An angle between them is 48°.",
+      "a": "48°, 132°, 132°",
+      "no": {
+       "48°, 48°, 48°": "mixes-up-equal-and-180",
+       "48°, 42°, 42°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You turn a Z with parallel bars by half a turn around the middle of its slanted line.",
+      "a": "It covers itself, and the angles swap.",
+      "no": {
+       "It becomes the mirror image of a Z.": "may-be-guessing",
+       "It covers itself only at 45°.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: l and m are crossed by t\nLine 2: alternate interior angles are equal\nLine 3: one is 80°, so the other is 80°",
+      "a": "l ∥ m",
+      "no": {
+       "t is upright": "may-be-guessing",
+       "80° is acute": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: l ∥ m\nLine 2: x and 70° are alternate interior angles\nLine 3: x + 70 = 180\nLine 4: x = 110",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: alternate interior angles are equal\nLine 2: so l ∥ m\nLine 3: so corresponding angles are equal",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 needs more angles.": "thinks-nothing-can-be-known",
+       "Line 3 is not sure.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: l ∥ m\nLine 2: angles 3 and 6 are between the lines, on opposite sides\nLine 3: they are called corresponding\nLine 4: 3 = 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You drew a Z ten times on ruled paper and measured equal angles.",
+      "a": "ten examples",
+      "no": {
+       "a proof of the theorem": "takes-examples-for-a-proof",
+       "a proof of the converse": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two mirrors are parallel. A ray of light hits the first at 40° to its surface.",
+      "a": "40°",
+      "no": {
+       "50°": "mixes-up-90-and-180",
+       "100°": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-a-turn",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "50°",
+      "b": "130°"
+     },
+     {
+      "a": "65°",
+      "b": "115°"
+     },
+     {
+      "a": "35°",
+      "b": "145°"
+     },
+     {
+      "a": "72°",
+      "b": "108°"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, thin paper you can see through, a ruler, a protractor, a pencil",
+   "setup": "draw a line along each long edge of the ruler, without moving it: two parallel lines; draw a line across that makes {a} with the upper one; mark the middle M of the piece between the lines",
+   "ask": "color the {a} angle between the lines at the upper crossing | trace everything, also M and the color | hold the tracing with the tip of the pencil at M and give it half a turn | where does the colored angle land? what are the two angles called? | what size have the other two angles between the lines? ({b}) | now give the reason without turning: use one corresponding angle and one pair of vertical angles, in three lines | would the half turn work if the lines were not parallel? try it",
+   "watch": [
+    {
+     "see": "after the turn the lines do not cover each other:",
+     "means": "M is not the middle, or the lines are not parallel",
+     "next": "measure from M to both crossings"
+    },
+    {
+     "see": "the angle lands on its same-side partner:",
+     "means": "the tracing was flipped over, not turned",
+     "next": "mark the top of the tracing before you turn"
+    },
+    {
+     "see": "the turn alone is given as the reason:",
+     "means": "it shows the idea in one drawing",
+     "next": "which two facts work for all parallel lines?"
+    },
+    {
+     "see": "the three lines are complete:",
+     "means": "1 = 5, 1 = 4, so 4 = 5",
+     "next": "which of the three needs parallel lines?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "all eight angles": "parallel-lines-and-transversals; could be one page with this one",
+  "proof of the converse": "corresponding-angles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eratosthenes (from memory: 7.2°, about 1/50 of a circle; 800 km is a rounded school value)"
+ ],
+ "lines": {
+  "aia.i1": "Where is its alternate interior angle? Tap one. Then tap the check mark.",
+  "aia.i1.why": "Alternate: the other side. Interior: between the lines.",
+  "aia.i2": "How many pairs of alternate interior angles are there? Tap one. Then tap the check mark.",
+  "aia.i2.why": "Four angles lie between the lines. They make two such pairs.",
+  "aia.i3": "What is x? Tap one. Then tap the check mark.",
+  "aia.i3.why": "The angles are equal, so 2x = 24.",
+  "aia.i4": "How large is each? Tap one. Then tap the check mark.",
+  "aia.i4.why": "Here x is 12, and each angle is 60 − 10 = 50.",
+  "aia.i5": "What follows? Tap one. Then tap the check mark.",
+  "aia.i5.why": "This is the converse: from the angles to the lines.",
+  "aia.i6": "What follows? Tap one. Then tap the check mark.",
+  "aia.i6.why": "On parallel lines these two would be equal. The sum of 180° belongs to the same side.",
+  "aia.i7": "Why is 1 = 5? Tap one. Then tap the check mark.",
+  "aia.i7.why": "Same place at both crossings, and the lines are parallel.",
+  "aia.i8": "Why is 1 = 4? Tap one. Then tap the check mark.",
+  "aia.i8.why": "They lie across from each other at one crossing.",
+  "aia.i9": "What follows? Tap one. Then tap the check mark.",
+  "aia.i9.why": "Both are equal to angle 1. 4 is below l, right; 5 is above m, left.",
+  "aia.i10": "1 = 5 (corresponding) or 1 = 4 (vertical)? Tap one. Then tap the check mark.",
+  "aia.i10.why": "Vertical angles are equal at every crossing.",
+  "aia.i11": "What equals angle A? Tap one. Then tap the check mark.",
+  "aia.i11.why": "CA crosses the two parallel lines. The two angles lie on opposite sides of it, between the lines.",
+  "aia.i12": "What does this prove? Tap one. Then tap the check mark.",
+  "aia.i12.why": "It works for every triangle, since a parallel line can always be drawn.",
+  "aia.i13": "Which three angles lie side by side at the top? Tap one. Then tap the check mark.",
+  "aia.i13.why": "180 − 50 − 70 = 60 is the top angle.",
+  "aia.i14": "Which angle equals BAC? Tap one. Then tap the check mark.",
+  "aia.i14.why": "AC crosses the parallel sides AB and DC.",
+  "aia.i15": "Which test makes ABC and CDA congruent? Tap one. Then tap the check mark.",
+  "aia.i15.why": "The shared side lies between the two angles. So AB = CD and BC = DA.",
+  "aia.i16": "What follows? Tap one. Then tap the check mark.",
+  "aia.i16.why": "AC crosses AB and DC. One pair of parallel sides is not yet a parallelogram.",
+  "aia.i17": "Do you have to prove that its opposite sides are parallel? Tap one. Then tap the check mark.",
+  "aia.i17.why": "What needs a proof is that they are equally long.",
+  "aia.i18": "At what angle above level does someone in the boat see the window? Tap one. Then tap the check mark.",
+  "aia.i18.why": "The two level lines are parallel, and the line of sight crosses them.",
+  "aia.i19": "What angle do the two places make at the center of the Earth? Tap one. Then tap the check mark.",
+  "aia.i19.why": "The line down through the post crosses two parallel rays. So people measured the Earth over 2,200 years ago.",
+  "aia.i20": "How long is the way around the Earth? Tap one. Then tap the check mark.",
+  "aia.i20.why": "360 ÷ 7.2 = 50, and 50 × 800 = 40,000.",
+  "aia.i21": "What angle does it make with the right leg, inside? Tap one. Then tap the check mark.",
+  "aia.i21.why": "N is a Z on its side.",
+  "aia.i22": "What are they called? Tap one. Then tap the check mark.",
+  "aia.i22.why": "Exterior means outside. On parallel lines they are equal too.",
+  "aia.i23": "What are the other three between them? Tap one. Then tap the check mark.",
+  "aia.i23.why": "One alternate angle is equal. The other two complete 180°.",
+  "aia.i24": "What happens? Tap one. Then tap the check mark.",
+  "aia.i24.why": "Each bar lands on the other. So the two angles are equal.",
+  "aia.i25": "What is missing? Tap one. Then tap the check mark.",
+  "aia.i25.why": "Without parallel lines, line 2 has no reason.",
+  "aia.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "aia.i26.why": "They are equal: x = 70.",
+  "aia.i27": "What is true? Tap one. Then tap the check mark.",
+  "aia.i27.why": "Line 2 uses the converse, line 3 the sentence about parallel lines.",
+  "aia.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "aia.i28.why": "They are alternate interior angles. The result is true all the same.",
+  "aia.i29": "What do you have? Tap one. Then tap the check mark.",
+  "aia.i29.why": "The proof uses reasons that fit every pair of parallel lines.",
+  "aia.i30": "At what angle does it hit the second mirror? Tap one. Then tap the check mark.",
+  "aia.i30.why": "It leaves at 40°, and between the mirrors its way makes a Z."
+ }
+}

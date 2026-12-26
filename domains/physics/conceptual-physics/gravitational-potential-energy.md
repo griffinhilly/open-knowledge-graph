@@ -23,16 +23,24 @@ status: validated
 # Gravitational Potential Energy: PE = mgh
 
 ## Core Idea
-Gravitational potential energy (GPE) is the energy stored in an object because of its height above a reference level. The formula is PE = mgh, where m is mass (kg), g is gravitational acceleration (9.8 m/s² on Earth), and h is height (m). The higher or heavier an object is, the more gravitational potential energy it has. This energy can be converted into kinetic energy when the object falls.
+When you lift a thing, you store energy in it, called energy of height or gravitational potential energy. The stored energy is mass × g × height, in joules. Here g is about 10 newtons for each kilogram. The height counts from a level that you choose. When the thing comes down, the stored energy turns into motion, heat and sound.
 
 ## How It's Best Learned
-Lift a ball to different heights and drop it — observe that it hits the ground harder from higher up. Calculate PE at different heights and connect it to how fast the ball is moving when it lands. Compare lifting a light ball vs. a heavy ball to the same height to see how mass affects PE.
+1. Take a pack with its mass printed on it. Turn grams into kilograms.
+2. Measure the height of a chair and of a table in meters.
+3. Work out mass × 10 × height for both.
+4. Say which level you counted from. Choose another level and see that the difference stays.
+5. Before a sum, ask how far up, not how long the way is.
+6. Stuck? Find the weight first, then multiply by the height.
+
+Use light things, put down by hand, not dropped.
 
 ## Common Misconceptions
-- Gravitational potential energy depends on where the object is going. (It depends only on the object's current height relative to the reference level, not its future path.)
-- The reference level (h = 0) must always be the ground. (You can choose any convenient reference level. What matters is the change in height.)
-- An object at ground level has no energy at all. (It has zero gravitational PE relative to the ground, but it may have kinetic energy, thermal energy, or chemical energy.)
-- Gravitational PE exists only when the object is falling. (The energy is stored as long as the object is above the reference level, whether it is moving or not.)
+- “The way up matters.” Only the height does, by stairs, ramp or elevator.
+- “Height is always counted from the ground.” You may choose any level, but keep it.
+- “Only falling things have it.” It is there as long as the thing is up.
+- “At height zero there is no energy at all.” There may be motion, heat or chemical energy.
+- “Twice the height, four times the energy.” Twice the height gives twice the energy.
 
 ## Questions
 
@@ -55,12 +63,27 @@ Lift a ball to different heights and drop it — observe that it hits the ground
 ```
 
 ## Explainer
-Imagine carrying a basketball up to the top of a stadium. It took effort to get the ball up there — you had to do work against gravity. Where did that energy go? It did not just vanish. It got stored as **gravitational potential energy** (GPE), waiting to be released the moment you let the ball drop.
+You lift a bag onto a shelf. Your muscles did **work**: they pushed it through a distance. Where is that energy now?
 
-The formula **PE = mgh** captures exactly how much energy is stored. The **m** is the object's mass, **g** is the gravitational acceleration (about 9.8 m/s² on Earth, often rounded to 10 for easier calculation), and **h** is the height above whatever reference point you choose. A 5 kg ball held 10 meters high has PE = 5 × 9.8 × 10 = 490 J of stored gravitational energy.
+It is stored. Let the bag come down, and it can do something. This store is called **gravitational potential energy**, or energy of height:
 
-The reference level — where h = 0 — is your choice. If you are on the second floor of a building, you might set the floor as your reference. Relative to the ground outside, the same object would have a larger h and therefore more PE. What matters in most problems is the **change** in height, not the absolute value. When a roller coaster drops 30 meters, it converts the PE associated with those 30 meters into kinetic energy, regardless of whether the track is at sea level or on a mountaintop.
+stored energy = m × g × h
 
-This leads to one of the most elegant ideas in physics: the exchange between gravitational potential energy and kinetic energy. At the top of a drop, a roller coaster has maximum PE and minimum KE (it is barely moving). At the bottom, the PE has been converted almost entirely into KE (it is moving at maximum speed). On the way back up the next hill, KE converts back into PE as the coaster slows down. This back-and-forth trade is the core of energy conservation in mechanics.
+Here m is the mass, h is the height and g is the pull of gravity on each kilogram. Since m × g is the weight, this is weight times height. On Earth g is about 9.8 N/kg. Here we use 10.
 
-Gravitational potential energy also explains why dams generate electricity (water high up has enormous PE that converts to KE as it falls, spinning turbines), why ski jumpers crouch at the top of the ramp (maximizing the height they fall through), and why it is so much harder to bike uphill than downhill (you are adding PE on the way up and releasing it on the way down).
+**A worked example.** A bag of 4 kg goes onto a shelf 1.5 m high.
+
+1. Its weight is 4 × 10 = 40 N.
+2. The stored energy is 40 × 1.5 = 60 J.
+3. Now move it to a shelf 2 m high. That is only 0.5 m more.
+4. So it gains 40 × 0.5 = 20 J more.
+
+**The zero level** is yours to choose. Counted from the floor, the bag on the 1.5 m shelf has 60 J. Counted from a table 1 m high, it has only 40 × 0.5 = 20 J. Both are right, if you say which level you mean.
+
+**The way up does not count.** A ramp makes the push smaller and the way longer. The stored energy stays the same.
+
+**Uses.** Water sits in a high lake behind a dam. As it falls, it turns wheels, and they drive generators that make electricity.
+
+The first hill of a roller coaster is usually the highest. Its store must last for the whole ride, since friction takes some.
+
+**No squares here.** Twice the mass gives twice the energy. Twice the height also gives twice the energy.

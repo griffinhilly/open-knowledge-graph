@@ -1,0 +1,994 @@
+{
+ "topic": "orchestral-instruments",
+ "learner": "self",
+ "understand": {
+  "four": "four sections: strings, woodwinds, brass, percussion",
+  "sound": "strings: a bow or fingers on strings; woodwinds: air over an edge or a reed; brass: buzzing lips in a cup; percussion: struck, shaken, scraped",
+  "made": "the material does not decide: flutes are mostly metal, saxophones are brass and have a reed; both are woodwinds",
+  "seat": "strings in front, woodwinds in the middle, brass and percussion behind; the order varies from orchestra to orchestra",
+  "size": "a chamber orchestra has up to about 50 players, a symphony orchestra about 70 to more than 100",
+  "tune": "the oboe usually gives the A for tuning; the concertmaster leads the first violins",
+  "code": "2.2.2.2 – 4.2.3.1: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas",
+  "color": "composers mix sections as a painter mixes colors"
+ },
+ "can": {
+  "section": {
+   "claim": "explain",
+   "does": "finds the section from a clue"
+  },
+  "code": {
+   "claim": "transfer",
+   "does": "reads the shorthand for the size of an orchestra"
+  },
+  "score": {
+   "claim": "produce",
+   "does": "plans which section plays when, for a scene"
+  },
+  "seat": {
+   "claim": "produce",
+   "does": "draws a seating plan with reasons"
+  }
+ },
+ "errors": {
+  "section-as-s": {
+   "looks": "takes it for the strings",
+   "suggests": "it carries tunes or is made of wood",
+   "next": "does a string sound?"
+  },
+  "section-as-w": {
+   "looks": "takes it for a woodwind",
+   "suggests": "it is blown",
+   "next": "is there an edge or a reed, or do the lips buzz?"
+  },
+  "section-as-b": {
+   "looks": "takes it for brass",
+   "suggests": "it is of metal, or loud",
+   "next": "do the player’s lips make the sound?"
+  },
+  "section-as-p": {
+   "looks": "takes it for percussion",
+   "suggests": "it is hit, or stands at the back",
+   "next": "is it struck, shaken or scraped to sound?"
+  },
+  "off-by-one-place": {
+   "looks": "reads the number beside it",
+   "suggests": "the places are easy to miss",
+   "next": "put a finger on each number and say the names"
+  },
+  "wrong-group": {
+   "looks": "looks in the other group",
+   "suggests": "both groups have four places",
+   "next": "woodwinds come first, then brass"
+  },
+  "adds-everything": {
+   "looks": "adds both groups",
+   "suggests": "the question sounds like all",
+   "next": "which four numbers belong to it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-seat-is-it",
+   "can": "section",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "section",
+    "groups": {
+     "s": "Strings",
+     "w": "Woodwinds",
+     "b": "Brass",
+     "p": "Percussion"
+    },
+    "items": [
+     {
+      "t": "I rub rosin on the horsehair before the rehearsal.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I lead the first violins, and I shake hands with the conductor.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "My instrument stands on a spike and rests against my chest.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I pluck with both hands and change the pitch with seven pedals.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I stand or sit on a high stool, and what I play sounds an octave below what is written.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "Mine is a little larger and lower than a violin, and I hold it the same way.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "“Pizzicato” tells me to put the bow aside and use my fingers.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "There are about 14 of us who play the same line.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I put a small comb on the bridge to make the sound softer.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "w": "section-as-w",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I blow across a hole, and the metal tube lies sideways.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I give the A, and everybody tunes to me.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "Two thin blades of cane beat against each other between my lips.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "My wooden tube is folded in two. Straight, it would be over two meters long.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "One blade of cane is tied to my mouthpiece.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "My instrument is of shiny brass, but it has a reed.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "Mine is the smallest of all and sounds an octave above the notes on my page.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "It is called a horn and comes from no horn: it is a large oboe with a pear-shaped end.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I keep two instruments ready, one in B♭ and one in A.",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "s": "section-as-s",
+       "b": "section-as-b",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "My lips buzz, and my right arm moves a slide.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I put one hand into the bell to shape the sound.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "Three valves and my lips are all I need for a fanfare.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I am often the only one of my kind and carry the lowest line of the loud group at the back.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I press a small lever to let out water that gathers in the tube.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I push a cone into the bell, and the sound turns thin and sharp.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "The end of my instrument points behind me.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "There are often four of us, and what we play sounds seven half steps lower than written.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "With no valve pressed I get several notes; my lips decide which.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "p": "section-as-p"
+      }
+     },
+     {
+      "t": "I tune my kettles with a pedal while the others play.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "I count 80 measures of rest, and then I have one stroke.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "Thin wires rattle under my drum.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "I have wooden bars in front of me and two mallets in each hand.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "In one piece I play triangle, tambourine and wood block.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "My steel rod is bent into three corners and hangs from a loop.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "I shake a ring with little jingles.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "I strike a hanging plate, and it hums for a long time.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     },
+     {
+      "t": "Metal bars sound two octaves higher than my page says.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "s": "section-as-s",
+       "w": "section-as-w",
+       "b": "section-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-code",
+   "can": "code",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "code",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2.2.2.2 – 4.2.3.1 – timpani – strings\nHow many bassoons?",
+      "a": "2",
+      "no": {
+       "1": "wrong-group",
+       "4": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2.2.2.2 – 4.2.3.1 – timpani – strings\nHow many tubas?",
+      "a": "1",
+      "no": {
+       "2": "wrong-group",
+       "3": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2.2.2.2 – 4.2.3.1 – timpani – strings\nHow many woodwind players?",
+      "a": "8",
+      "no": {
+       "10": "wrong-group",
+       "18": "adds-everything"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2.1.2.1 – 2.0.1.0 – timpani – strings\nHow many trumpets?",
+      "a": "0",
+      "no": {
+       "1": "wrong-group",
+       "2": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2.1.2.1 – 2.0.1.0 – timpani – strings\nHow many trombones?",
+      "a": "1",
+      "no": {
+       "0": "off-by-one-place",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2.1.2.1 – 2.0.1.0 – timpani – strings\nHow many oboes?",
+      "a": "1",
+      "no": {
+       "0": "wrong-group",
+       "2": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2.1.2.1 – 2.0.1.0 – timpani – strings\nHow many brass players?",
+      "a": "3",
+      "no": {
+       "6": "wrong-group",
+       "9": "adds-everything"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "3.2.4.2 – 4.3.3.1 – timpani – strings\nHow many bassoons?",
+      "a": "2",
+      "no": {
+       "1": "wrong-group",
+       "4": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "3.2.4.2 – 4.3.3.1 – timpani – strings\nHow many horns?",
+      "a": "4",
+      "no": {
+       "2": "off-by-one-place",
+       "3": "wrong-group"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3.2.4.2 – 4.3.3.1 – timpani – strings\nHow many tubas?",
+      "a": "1",
+      "no": {
+       "2": "wrong-group",
+       "3": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1.2.0.2 – 2.0.0.0 – timpani – strings\nHow many horns?",
+      "a": "2",
+      "no": {
+       "0": "off-by-one-place",
+       "1": "wrong-group"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1.2.0.2 – 2.0.0.0 – timpani – strings\nHow many oboes?",
+      "a": "2",
+      "no": {
+       "0": "wrong-group",
+       "1": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1.2.0.2 – 2.0.0.0 – timpani – strings\nHow many brass players?",
+      "a": "2",
+      "no": {
+       "5": "wrong-group",
+       "7": "adds-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2.3.2.1 – 4.2.0.0 – timpani – strings\nHow many trumpets?",
+      "a": "2",
+      "no": {
+       "3": "wrong-group",
+       "4": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "2.3.2.1 – 4.2.0.0 – timpani – strings\nHow many flutes?",
+      "a": "2",
+      "no": {
+       "3": "off-by-one-place",
+       "4": "wrong-group"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "2.3.2.1 – 4.2.0.0 – timpani – strings\nHow many horns?",
+      "a": "4",
+      "no": {
+       "1": "off-by-one-place",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "2.3.2.1 – 4.2.0.0 – timpani – strings\nHow many woodwind players?",
+      "a": "8",
+      "no": {
+       "6": "wrong-group",
+       "14": "adds-everything"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "3.4.3.2 – 6.3.4.2 – timpani – strings\nHow many flutes?",
+      "a": "3",
+      "no": {
+       "4": "off-by-one-place",
+       "6": "wrong-group"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "3.4.3.2 – 6.3.4.2 – timpani – strings\nHow many horns?",
+      "a": "6",
+      "no": {
+       "2": "off-by-one-place",
+       "3": "wrong-group"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "3.4.3.2 – 6.3.4.2 – timpani – strings\nHow many trumpets?",
+      "a": "3",
+      "no": {
+       "4": "wrong-group",
+       "6": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "3.4.3.2 – 6.3.4.2 – timpani – strings\nHow many brass players?",
+      "a": "15",
+      "no": {
+       "12": "wrong-group",
+       "27": "adds-everything"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1.1.2.2 – 2.1.0.0 – timpani – strings\nHow many clarinets?",
+      "a": "2",
+      "no": {
+       "0": "wrong-group",
+       "1": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1.1.2.2 – 2.1.0.0 – timpani – strings\nHow many trombones?",
+      "a": "0",
+      "no": {
+       "1": "off-by-one-place",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1.1.2.2 – 2.1.0.0 – timpani – strings\nHow many woodwind players?",
+      "a": "6",
+      "no": {
+       "3": "wrong-group",
+       "9": "adds-everything"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "2.2.0.1 – 2.4.0.0 – timpani – strings\nHow many oboes?",
+      "a": "2",
+      "no": {
+       "0": "off-by-one-place",
+       "4": "wrong-group"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "2.2.0.1 – 2.4.0.0 – timpani – strings\nHow many brass players?",
+      "a": "6",
+      "no": {
+       "5": "wrong-group",
+       "11": "adds-everything"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "0.2.2.3 – 4.2.3.0 – timpani – strings\nHow many flutes?",
+      "a": "0",
+      "no": {
+       "2": "off-by-one-place",
+       "4": "wrong-group"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "0.2.2.3 – 4.2.3.0 – timpani – strings\nHow many bassoons?",
+      "a": "3",
+      "no": {
+       "0": "wrong-group",
+       "2": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "0.2.2.3 – 4.2.3.0 – timpani – strings\nHow many horns?",
+      "a": "4",
+      "no": {
+       "0": "wrong-group",
+       "3": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "0.2.2.3 – 4.2.3.0 – timpani – strings\nHow many woodwind players?",
+      "a": "7",
+      "no": {
+       "9": "wrong-group",
+       "16": "adds-everything"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "4.3.2.1 – 3.2.5.1 – timpani – strings\nHow many clarinets?",
+      "a": "2",
+      "no": {
+       "3": "off-by-one-place",
+       "5": "wrong-group"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "4.3.2.1 – 3.2.5.1 – timpani – strings\nHow many oboes?",
+      "a": "3",
+      "no": {
+       "2": "wrong-group",
+       "4": "off-by-one-place"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "4.3.2.1 – 3.2.5.1 – timpani – strings\nHow many horns?",
+      "a": "3",
+      "no": {
+       "1": "off-by-one-place",
+       "4": "wrong-group"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "4.3.2.1 – 3.2.5.1 – timpani – strings\nHow many brass players?",
+      "a": "11",
+      "no": {
+       "10": "wrong-group",
+       "21": "adds-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-plays-the-scene",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s2": "1. A gate opens. 2. Nobody is there. 3. Far away someone is running. 4. The runner arrives."
+     },
+     {
+      "s2": "1. Fog on the water. 2. A bell buoy. 3. A ship comes out of the fog. 4. It is gone."
+     },
+     {
+      "s2": "1. A shop full of clocks. 2. One stops. 3. All stop. 4. One begins again."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a silent scene in four parts:\n{s2}",
+   "ask": "draw a table: four columns for the parts, four rows for strings, woodwinds, brass, percussion | decide for each part who plays; name one instrument that stands out | leave at least one box in each column empty: silence is a color as well | write how: plucked, muted, a single stroke, all together, very soft | write the code for your winds: flutes.oboes.clarinets.bassoons – horns.trumpets.trombones.tubas; use only what is in your table | check three marks: each instrument stands in its section; the code agrees with the table; somebody who reads the table can say where the scene changes | extra: look for a recording by an orchestra and note when only one section plays",
+   "watch": [
+    {
+     "see": "all four sections play all the time",
+     "means": "full sounds best when it is rare",
+     "next": "keep “all together” for one moment"
+    },
+    {
+     "see": "a saxophone stands in the brass row",
+     "means": "it is made of brass",
+     "next": "it has a reed: woodwinds"
+    },
+    {
+     "see": "the code has numbers for instruments you do not use",
+     "means": "2.2.2.2 is a common start",
+     "next": "write 0 where nobody plays"
+    },
+    {
+     "see": "you have never heard some of them",
+     "means": "then you choose by the look",
+     "next": "a recording of one minute each helps"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  },
+  {
+   "id": "plan-the-seats",
+   "can": "seat",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "8 first violins, 6 second violins, 4 violas, 4 cellos, 2 double basses; 2.2.2.2 – 2.2.0.0 – timpani",
+      "n": "36 and one for the timpani: 37"
+     },
+     {
+      "o": "14 first violins, 12 second violins, 10 violas, 8 cellos, 6 double basses; 3.3.3.3 – 4.3.3.1 – timpani and three percussion players",
+      "n": "50 strings, 12 woodwinds, 11 brass, 4 percussion: 77"
+     }
+    ]
+   },
+   "materials": "paper, pencil, crayons if you like",
+   "setup": "your orchestra: {o}",
+   "ask": "draw the conductor at the bottom and half circles around that place | one common order, seen from the conductor, from left to right: first violins, second violins, violas, cellos; the basses behind the cellos | woodwinds in the middle behind the strings; brass behind them; percussion at the back | one dot for each player; one color for each section | count: {n} | now change one thing, for example second violins on the right, and write what a listener on the right would hear better | check three marks: the numbers agree; soft instruments sit before loud ones; each section sits together",
+   "watch": [
+    {
+     "see": "your plan looks different from one you saw",
+     "means": "orchestras sit in several ways",
+     "next": "ask who should hear whom"
+    },
+    {
+     "see": "the brass sits in front",
+     "means": "you may want to see it",
+     "next": "what would the violins hear then?"
+    },
+    {
+     "see": "the numbers do not agree",
+     "means": "one group was forgotten",
+     "next": "add up section by section"
+    },
+    {
+     "see": "the harp has no place",
+     "means": "it is not in this list",
+     "next": "it often sits at the side"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "how each family makes its sound": "instrument-families-in-depth",
+  "words for tone color": "timbre-and-tone-color"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Orchestra",
+  "https://en.wikipedia.org/wiki/Transposing_instrument",
+  "https://en.wikipedia.org/wiki/Cor_anglais",
+  "https://en.wikipedia.org/wiki/Instrumentation_(music) (shorthand)",
+  "https://en.wikipedia.org/wiki/Pedal_harp (47 strings; not used in the texts)"
+ ],
+ "lines": {
+  "section": "Which section of the orchestra does this player sit in?",
+  "section.s": "a string sounds, bowed or plucked",
+  "section.w": "air over an edge, or a reed",
+  "section.b": "the lips buzz in a cup",
+  "section.p": "struck, shaken or scraped",
+  "section.s1": "The bow needs rosin to grip the string.",
+  "section.s2": "The concertmaster sits at the front of the violins.",
+  "section.s3": "That is a cello, between the knees.",
+  "section.s4": "A harp has seven pedals, one for each letter.",
+  "section.s5": "The double bass.",
+  "section.s6": "The viola.",
+  "section.s7": "Plucking instead of bowing.",
+  "section.s8": "Only here do so many play one part together.",
+  "section.s9": "A mute on the bridge.",
+  "section.w1": "The flute has an edge, not a cup.",
+  "section.w2": "That is usually the oboe.",
+  "section.w3": "A double reed: oboe or bassoon.",
+  "section.w4": "The bassoon.",
+  "section.w5": "A single reed: clarinet or saxophone.",
+  "section.w6": "The saxophone belongs here because of its reed.",
+  "section.w7": "The piccolo.",
+  "section.w8": "The English horn has a double reed.",
+  "section.w9": "A clarinet player changes between them.",
+  "section.b1": "The trombone.",
+  "section.b2": "The horn.",
+  "section.b3": "The trumpet.",
+  "section.b4": "The tuba.",
+  "section.b5": "The breath turns to water in a long metal tube.",
+  "section.b6": "A mute in the bell.",
+  "section.b7": "The bell of the horn points backward.",
+  "section.b8": "Four horns in F.",
+  "section.b9": "Tighter lips, higher note.",
+  "section.p1": "The timpani.",
+  "section.p2": "Cymbals or gong often wait like that.",
+  "section.p3": "The snare drum.",
+  "section.p4": "Xylophone or marimba.",
+  "section.p5": "One player changes between many things.",
+  "section.p6": "The triangle.",
+  "section.p7": "The tambourine.",
+  "section.p8": "The gong, or tam-tam.",
+  "section.p9": "The glockenspiel, struck with small mallets.",
+  "code.i1": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i1.why": "Bassoons stand in place 4 of the first group.",
+  "code.i2": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i2.why": "Tubas stand in place 4 of the second group.",
+  "code.i3": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i3.why": "2 + 2 + 2 + 2 = 8.",
+  "code.i4": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i4.why": "Trumpets stand in place 2 of the second group.",
+  "code.i5": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i5.why": "Trombones stand in place 3 of the second group.",
+  "code.i6": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i6.why": "Oboes stand in place 2 of the first group.",
+  "code.i7": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i7.why": "2 + 0 + 1 + 0 = 3.",
+  "code.i8": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i8.why": "Bassoons stand in place 4 of the first group.",
+  "code.i9": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i9.why": "Horns stand in place 1 of the second group.",
+  "code.i10": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i10.why": "Tubas stand in place 4 of the second group.",
+  "code.i11": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i11.why": "Horns stand in place 1 of the second group.",
+  "code.i12": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i12.why": "Oboes stand in place 2 of the first group.",
+  "code.i13": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i13.why": "2 + 0 + 0 + 0 = 2.",
+  "code.i14": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i14.why": "Trumpets stand in place 2 of the second group.",
+  "code.i15": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i15.why": "Flutes stand in place 1 of the first group.",
+  "code.i16": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i16.why": "Horns stand in place 1 of the second group.",
+  "code.i17": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i17.why": "2 + 3 + 2 + 1 = 8.",
+  "code.i18": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i18.why": "Flutes stand in place 1 of the first group.",
+  "code.i19": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i19.why": "Horns stand in place 1 of the second group.",
+  "code.i20": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i20.why": "Trumpets stand in place 2 of the second group.",
+  "code.i21": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i21.why": "6 + 3 + 4 + 2 = 15.",
+  "code.i22": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i22.why": "Clarinets stand in place 3 of the first group.",
+  "code.i23": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i23.why": "Trombones stand in place 3 of the second group.",
+  "code.i24": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i24.why": "1 + 1 + 2 + 2 = 6.",
+  "code.i25": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i25.why": "Oboes stand in place 2 of the first group.",
+  "code.i26": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i26.why": "2 + 4 + 0 + 0 = 6.",
+  "code.i27": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i27.why": "Flutes stand in place 1 of the first group.",
+  "code.i28": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i28.why": "Bassoons stand in place 4 of the first group.",
+  "code.i29": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i29.why": "Horns stand in place 1 of the second group.",
+  "code.i30": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i30.why": "0 + 2 + 2 + 3 = 7.",
+  "code.i31": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i31.why": "Clarinets stand in place 3 of the first group.",
+  "code.i32": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i32.why": "Oboes stand in place 2 of the first group.",
+  "code.i33": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i33.why": "Horns stand in place 1 of the second group.",
+  "code.i34": "Order: flutes, oboes, clarinets, bassoons – horns, trumpets, trombones, tubas.",
+  "code.i34.why": "3 + 2 + 5 + 1 = 11."
+ }
+}

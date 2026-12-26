@@ -1,0 +1,884 @@
+{
+ "topic": "argument-from-definition",
+ "learner": "self",
+ "understand": {
+  "what": "some quarrels are not about what happened but about what to call it: is this a sport, a gift, a finished job?",
+  "three": "three moves: say what a thing must have to be called X (criteria); show if this case has it; say why these criteria are the right ones here",
+  "crit": "criterion: a mark that something must have; plural criteria",
+  "and": "if the definition says “and,” one missing mark is enough to fail; if it says “or,” one is enough to pass",
+  "choose": "a word can be defined differently for different aims; not every definition is equally good: test it on clear cases",
+  "silent": "where the facts do not say, the answer is: we do not know yet"
+ },
+ "can": {
+  "apply": {
+   "claim": "explain",
+   "does": "checks a case against each criterion"
+  },
+  "hinge": {
+   "claim": "explain",
+   "does": "finds the mark on which a quarrel about a word depends"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes criteria, applies them and defends them"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "rewrites a quarrel so that it turns on the word"
+  }
+ },
+ "errors": {
+  "meet-as-y": {
+   "looks": "says that it fits",
+   "suggests": "the case feels like the word",
+   "next": "put a finger on each mark in turn: where in the case is it?"
+  },
+  "meet-as-n": {
+   "looks": "says that it does not fit",
+   "suggests": "the case feels odd for the word",
+   "next": "which mark is missing? point to the words that show it"
+  },
+  "meet-as-u": {
+   "looks": "leaves it open",
+   "suggests": "the case seems doubtful",
+   "next": "is there really nothing about it, or do the words decide it?"
+  },
+  "a-question-of-fact": {
+   "looks": "names a fact that both sides already agree on, or that would settle nothing",
+   "suggests": "facts seem to end every quarrel",
+   "next": "would the two agree if they knew it? they know the facts already"
+  },
+  "beside-the-word": {
+   "looks": "names a question about liking or about something else",
+   "suggests": "it belongs to the subject",
+   "next": "which word do they use differently? which mark does one ask for and the other not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-meet-the-definition",
+   "can": "apply",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "meet",
+    "groups": {
+     "y": "It fits: every mark that is needed is there",
+     "n": "It does not fit: a needed mark is missing",
+     "u": "Open: the text does not tell us enough"
+    },
+    "items": [
+     {
+      "t": "Gift: something given for nothing in return.\nAda leaves a jar of jam at the door and wants nothing for it.",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Gift: something given for nothing in return.\nBen gives Cem his ball so that Cem will do his homework.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Gift: something given for nothing in return.\nDana gave Eli a bike.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Regular guest (this café): came at least ten times and has a cup with a name.\nMr. Oda has come daily since May and drinks from the cup marked “Oda.”",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Regular guest (this café): came at least ten times and has a cup with a name.\nMs. Roy has come each week for years and gets a plain cup.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Regular guest (this café): came at least ten times and has a cup with a name.\nFinn comes often.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Island: land with water all around it.\nAt low tide and at high tide, a boat can go all the way round Skerry.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Island: land with water all around it.\nA strip of land joins Holm to the coast.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Island: land with water all around it.\nFrom the beach one sees sea to the left and right of Vik.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Finished (our group): written, read by a second person, and printed.\nPart 2 lies printed on the table; Lin wrote it, and Sam read it.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Finished (our group): written, read by a second person, and printed.\nPart 3 is printed; only Omar, who wrote it, has seen it.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Finished (our group): written, read by a second person, and printed.\nPart 4 has been written and read by Mei.",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Duet (in music): a piece for two players or singers.\nThe song is for one high voice and one low voice.",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Duet (in music): a piece for two players or singers.\nOne pianist plays it with both hands.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Duet (in music): a piece for two players or singers.\nThe piece was written for violins.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Old tree (this park): over 100 years old or over 80 feet high.\nThe oak was planted 60 years ago and is 90 feet high.",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Old tree (this park): over 100 years old or over 80 feet high.\nThe yew was planted 90 years ago and reaches the second floor.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Old tree (this park): over 100 years old or over 80 feet high.\nThe lime is 70 feet high.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Promise: somebody says that they will do something, and says it to the one who counts on it.\n“I will feed your fish,” Noor said to Pia.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Promise: somebody says that they will do something, and says it to the one who counts on it.\nKim wrote in her diary that she would call Lee.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Promise: somebody says that they will do something, and says it to the one who counts on it.\nRaj said that he would mend the gate.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Haiku (this contest): three lines, with 5, 7 and 5 syllables.\nRain on the tin roof / the old cat opens one eye / then sleeps on again",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Haiku (this contest): three lines, with 5, 7 and 5 syllables.\nSnow / covers the bell / of the old school",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Haiku (this contest): three lines, with 5, 7 and 5 syllables.\nTom’s poem has three lines and is about rain.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Local bread (this market): baked less than ten miles away with flour from this valley.\nBaked next door; the wheat grew and was ground in this valley.",
+      "g": "y",
+      "w": "y9",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Local bread (this market): baked less than ten miles away with flour from this valley.\nBaked in the market hall with flour from overseas.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Local bread (this market): baked less than ten miles away with flour from this valley.\nBaked here this morning by our own baker.",
+      "g": "u",
+      "w": "u9",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Apology (Ana’s view): says what one did and does not blame the other.\n“I read your letter. That was wrong of me.”",
+      "g": "y",
+      "w": "y10",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Apology (Ana’s view): says what one did and does not blame the other.\n“I read your letter, but you left it lying about.”",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Apology (Ana’s view): says what one did and does not blame the other.\nHe sent her a card with the word “Sorry” on the front.",
+      "g": "u",
+      "w": "u10",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "Record (this school): the best result ever, measured by a teacher.\nMs. Lund measured 5.10 meters; the best so far was 5.02.",
+      "g": "y",
+      "w": "y11",
+      "e": {
+       "n": "meet-as-n",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Record (this school): the best result ever, measured by a teacher.\nHer friends measured 5.30 meters; the best so far was 5.02.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "y": "meet-as-y",
+       "u": "meet-as-u"
+      }
+     },
+     {
+      "t": "Record (this school): the best result ever, measured by a teacher.\nMs. Lund measured 5.10 meters today.",
+      "g": "u",
+      "w": "u11",
+      "e": {
+       "y": "meet-as-y",
+       "n": "meet-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-quarrel-hang-on",
+   "can": "hinge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hinge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A: “Chess is a sport. One trains, and there are winners.”\nB: “It is not. Nobody moves.”",
+      "a": "Must a sport move the body?",
+      "no": {
+       "Does chess have winners?": "a-question-of-fact",
+       "Must chess be fun to watch?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A: “The vase is broken; it has a crack.”\nB: “It is not broken; it holds water.”",
+      "a": "Does “broken” mean damaged or useless?",
+      "no": {
+       "How long is the crack that they see in the vase?": "a-question-of-fact",
+       "Was the vase a present from somebody they like?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A: “It is a new bike. I got it yesterday.”\nB: “It is not new. It had two owners.”",
+      "a": "New to the owner, or never used?",
+      "no": {
+       "On which day was the bike handed over to A?": "a-question-of-fact",
+       "What does a bike of this kind cost?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A: “He is a poet. He writes poems each day.”\nB: “No, for none has ever been printed.”",
+      "a": "Does one need readers to be a poet?",
+      "no": {
+       "How many poems does he write each day?": "a-question-of-fact",
+       "Can his poems be any good?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A: “We won: we had more points.”\nB: “You did not win. You had an extra player on the field.”",
+      "a": "Is a win against the rules a win?",
+      "no": {
+       "How many points did each of the teams have?": "a-question-of-fact",
+       "Must both teams have nice shirts?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A: “This is a story: a lot happens in it.”\nB: “It is no story. It has no end.”",
+      "a": "Does a story need an end?",
+      "no": {
+       "How many things happen in it?": "a-question-of-fact",
+       "Can it be made better with pictures?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A: “You lied: you said nothing about the vase.”\nB: “I did not lie. I said nothing.”",
+      "a": "Can one lie by keeping silent?",
+      "no": {
+       "Did B say anything about the vase?": "a-question-of-fact",
+       "Can such a vase be replaced?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A: “It is homemade; I baked it at home.”\nB: “The dough came from the shop.”",
+      "a": "Must every step be done at home?",
+      "no": {
+       "Does the dough come from the shop?": "a-question-of-fact",
+       "Does it taste better than bought cake?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A: “The lake is clean: one sees the bottom.”\nB: “It is not clean. There are germs in it.”",
+      "a": "Does clean mean clear, or free of germs?",
+      "no": {
+       "Were germs found in the lake or not?": "a-question-of-fact",
+       "Who should pay for keeping it clean?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A: “I helped: I held the ladder.”\nB: “You did not help. I never asked you to.”",
+      "a": "Must help be asked for?",
+      "no": {
+       "Did A hold the ladder?": "a-question-of-fact",
+       "Can B hold a ladder alone?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A: “This is an old house; it is from 1900.”\nB: “Old? The church is from 1300.”",
+      "a": "Old compared with what?",
+      "no": {
+       "In which year was the house built?": "a-question-of-fact",
+       "Which of the two buildings is prettier?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A: “She is our friend. She has eaten with us for a year.”\nB: “She has never told us anything about herself.”",
+      "a": "Does friendship need openness?",
+      "no": {
+       "How long has she eaten with them?": "a-question-of-fact",
+       "Must they always eat together?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A: “This is music; it has a beat.”\nB: “It has no tune, so it is only noise.”",
+      "a": "Can there be music without a tune?",
+      "no": {
+       "Does the piece have a beat?": "a-question-of-fact",
+       "Who is playing, and for how much money?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A: “The work is done: all the pages are full.”\nB: “It is not done. Nobody has checked it.”",
+      "a": "Does checking belong to “done”?",
+      "no": {
+       "How many pages have been filled?": "a-question-of-fact",
+       "Who has the better handwriting?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A: “We were on time. The door was still open.”\nB: “You were ten minutes late.”",
+      "a": "On time for the door, or on time by the clock?",
+      "no": {
+       "How many minutes were they behind the clock?": "a-question-of-fact",
+       "Was the play worth the trip?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A: “I shared: I gave him the last bite.”\nB: “One bite is not sharing.”",
+      "a": "How much must one give to share?",
+      "no": {
+       "Did he get a bite of the cake or not?": "a-question-of-fact",
+       "Can a cake be too sweet for him?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A: “The garden is wild; nobody plants anything.”\nB: “But you mow it.”",
+      "a": "Can a mowed place be wild?",
+      "no": {
+       "Does anybody plant something there?": "a-question-of-fact",
+       "Would benches look good in it?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A: “She is a beginner. She started last week.”\nB: “She already plays better than all of us.”",
+      "a": "Does skill end being a beginner?",
+      "no": {
+       "When exactly did she start to play?": "a-question-of-fact",
+       "Who taught her to play, and was it expensive?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A: “This is a gift; I did not pay.”\nB: “You had to buy three to get it.”",
+      "a": "Can a gift depend on buying something?",
+      "no": {
+       "How many things did one have to buy first?": "a-question-of-fact",
+       "Is it a useful thing to have?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A: “It is a letter, for I wrote it to you.”\nB: “You never sent it.”",
+      "a": "Does a letter have to be sent?",
+      "no": {
+       "Does A still have the letter?": "a-question-of-fact",
+       "Was it written in blue or in black?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A: “He is brave: he jumped.”\nB: “He is not. He was not afraid at all.”",
+      "a": "Is one brave only if one is afraid?",
+      "no": {
+       "Did he jump, and from where?": "a-question-of-fact",
+       "Should others jump, too?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A: “It is a copy. It looks the same.”\nB: “It is no copy. He never saw the first one.”",
+      "a": "Must a copier know the first one?",
+      "no": {
+       "Do the two of them look alike or not?": "a-question-of-fact",
+       "Can the two be sold for the same price?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A: “This is a city; 9,000 people live here.”\nB: “It has no city rights, so it is a village.”",
+      "a": "Is it size or a right that makes a city?",
+      "no": {
+       "How many people live in the place?": "a-question-of-fact",
+       "Is it nicer in a village or in a city?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A: “I read the book: I listened to it in the car.”\nB: “Then you heard it.”",
+      "a": "Does listening count as reading?",
+      "no": {
+       "Did A get to the end of it?": "a-question-of-fact",
+       "Is the book better than the film?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A: “The deal was fair; both said yes.”\nB: “She did not know that the clock was broken.”",
+      "a": "Does “fair” mean that both know the facts?",
+      "no": {
+       "Did both of them say yes to the deal on that day?": "a-question-of-fact",
+       "What will she do with the clock now?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A: “It is a mistake; the dictionary has another spelling.”\nB: “The author did it on purpose.”",
+      "a": "Can a mistake be made on purpose?",
+      "no": {
+       "How does the dictionary spell the word?": "a-question-of-fact",
+       "Must the author write more books?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A: “It is a new record. Nobody was ever faster.”\nB: “The wind pushed her.”",
+      "a": "Does a run with strong wind count?",
+      "no": {
+       "Was anybody ever faster than she was that day?": "a-question-of-fact",
+       "Must she run again tomorrow?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A: “The room is empty. There is no furniture.”\nB: “It is not empty. Look at all the boxes.”",
+      "a": "Empty of furniture, or empty of everything?",
+      "no": {
+       "Are there any boxes in the room?": "a-question-of-fact",
+       "What color should the walls be?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A: “This is his own work. He wrote each word.”\nB: “The idea is from his sister.”",
+      "a": "Must the idea be one’s own as well?",
+      "no": {
+       "Who had the idea for the work first, he or she?": "a-question-of-fact",
+       "Does his sister write better?": "beside-the-word"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A: “We are a team; we wear the same shirt.”\nB: “We have never played together.”",
+      "a": "Must a team have played together?",
+      "no": {
+       "Do they all wear the very same shirt?": "a-question-of-fact",
+       "Can they find a nicer shirt?": "beside-the-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-moves",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Is fishing a sport?",
+      "w": "a sport",
+      "t": "soccer is a clear yes, and sleeping is a clear no"
+     },
+     {
+      "q": "Is a treehouse a house?",
+      "w": "a house",
+      "t": "a cottage is a clear yes, and a park bench is a clear no"
+     },
+     {
+      "q": "Is a comic a book?",
+      "w": "a book",
+      "t": "a novel is a clear yes, and a ticket is a clear no"
+     },
+     {
+      "q": "Is someone who plays the same three songs very well “a musician”?",
+      "w": "a musician",
+      "t": "the first violin of an orchestra is a clear yes, and somebody who only hums in the shower is a clear no"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q}",
+   "ask": "move 1: write “To count as {w}, something must …” with two or three marks | test the marks on a clear yes and a clear no: {t} mend them if they get one wrong | move 2: go through the marks for the case in question, one by one: there, missing, or not known | move 3: write why these marks are the right ones here; what is the word needed for? | write what somebody would say who wants other marks, and answer in one sentence | check three marks: the clear yes and the clear no come out right; each mark was checked; you gave a reason for your marks and not only for your result",
+   "watch": [
+    {
+     "see": "your marks were made to get the result you want",
+     "means": "readers notice that quickly",
+     "next": "write them for somebody who does not know the case yet"
+    },
+    {
+     "see": "one mark is “good” or “real”",
+     "means": "it cannot be checked",
+     "next": "say what you would look at"
+    },
+    {
+     "see": "the clear no passes",
+     "means": "the marks are too wide",
+     "next": "add what it lacks"
+    },
+    {
+     "see": "both answers seem possible",
+     "means": "then the word is open at this edge",
+     "next": "say what each choice would lead to"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "settle-the-word-first",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Ivo: “I cleaned the room, everything is in the closet.” Jo: “That is not clean, that is hidden.”",
+      "h": "does clean mean that one sees nothing, or that everything is in its place?"
+     },
+     {
+      "a": "Kai: “The prize is for pupils, and I go to evening school.” Lea: “You are forty!”",
+      "h": "is a pupil somebody who goes to school, or somebody young who does?"
+     },
+     {
+      "a": "Mo: “I am a vegetarian, I eat fish only on Fridays.” Nia: “Then you are not.”",
+      "h": "does the word allow exceptions?"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a partner if you like",
+   "setup": "a quarrel, invented: {a}",
+   "ask": "write under each speaker: which facts do they agree on? | write the word that they use differently, and beside each name what it means to them | write the question on which it hangs; compare: {h} | write four more lines of the talk in which they notice it and settle what they need the word for | with a partner: read it in two voices | check two marks: your question cannot be answered by looking at the thing once more; at the end the two know what they agree on, even if they still choose differently",
+   "watch": [
+    {
+     "see": "they now agree about everything",
+     "means": "that can happen when only the word was in the way",
+     "next": "say in one sentence what the quarrel was really about"
+    },
+    {
+     "see": "your question can be looked up",
+     "means": "then it is one of fact",
+     "next": "ask what they would still quarrel about afterward"
+    },
+    {
+     "see": "one of them looks stupid",
+     "means": "then the talk is not fair yet",
+     "next": "give that one a good reason for their use of the word"
+    },
+    {
+     "see": "it ends with “It is just words”",
+     "means": "words decide who gets the prize or who has to pay",
+     "next": "write what hangs on it here"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what makes a definition too wide or too narrow": "definition-and-conceptual-clarity",
+  "fact, definition, value or action as the point of a dispute": "stasis-theory",
+  "terrorism, torture, wages": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/stasis_theory/index.html",
+  "https://iep.utm.edu/val-snd/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "meet": "By this definition, what follows for the case? Tap one. Then tap the check mark.",
+  "meet.y": "each needed mark can be found in the case",
+  "meet.n": "the case shows that one needed mark is not there",
+  "meet.u": "about one needed mark the case says nothing",
+  "meet.y1": "Given, and nothing wanted: both marks are there.",
+  "meet.n1": "Ben wants something back.",
+  "meet.u1": "We are not told if she wanted something for it.",
+  "meet.y2": "Far more than ten times, and the cup is there.",
+  "meet.n2": "The cup with a name is missing.",
+  "meet.u2": "Neither the number nor the cup is told.",
+  "meet.y3": "Water on every side, at any time.",
+  "meet.n3": "On one side there is land.",
+  "meet.u3": "What lies behind it we do not see.",
+  "meet.y4": "All three marks are named.",
+  "meet.n4": "No second person has read it.",
+  "meet.u4": "Nothing is said about printing.",
+  "meet.y5": "Two voices, so two singers.",
+  "meet.n5": "Two hands, but only one player.",
+  "meet.u5": "How many violins is left open.",
+  "meet.y6": "“Or”: the height alone is enough.",
+  "meet.n6": "Neither the age nor the height is reached.",
+  "meet.u6": "It is not high enough, but its age might do.",
+  "meet.y7": "A thing to be done, said to the one it matters to.",
+  "meet.n7": "She told only her diary, not Lee.",
+  "meet.u7": "To whom he said it is not told.",
+  "meet.y8": "Count them: 5, 7 and 5.",
+  "meet.n8": "The lines have 1, 4 and 4 syllables.",
+  "meet.u8": "We would have to count the syllables.",
+  "meet.y9": "Next door is near enough, and the flour is from the valley.",
+  "meet.n9": "The flour comes from far away.",
+  "meet.u9": "Where the flour comes from is not said.",
+  "meet.y10": "The deed is named, and nobody else is blamed.",
+  "meet.n10": "It puts part of the blame on the other.",
+  "meet.u10": "What stands inside, we do not know.",
+  "meet.y11": "Better than all before, and a teacher measured it.",
+  "meet.n11": "Friends, not a teacher, held the tape.",
+  "meet.u11": "We are not told what the best was so far.",
+  "hinge.i1": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i1.why": "A asks for training and winning, B also for movement.",
+  "hinge.i2": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i2.why": "A looks at the crack, B at the use.",
+  "hinge.i3": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i3.why": "New to me is not the same as never used.",
+  "hinge.i4": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i4.why": "A asks for writing, B for being printed.",
+  "hinge.i5": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i5.why": "The points are known; what makes a win is not agreed on.",
+  "hinge.i6": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i6.why": "B asks for one more mark than A.",
+  "hinge.i7": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i7.why": "Both know that B kept silent.",
+  "hinge.i8": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i8.why": "The kitchen is A’s mark, the dough is B’s.",
+  "hinge.i9": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i9.why": "Clear water can hold germs, so the word has to be settled.",
+  "hinge.i10": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i10.why": "B asks for a mark that A does not.",
+  "hinge.i11": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i11.why": "Each one measures by something else.",
+  "hinge.i12": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i12.why": "A counts the time, B asks for trust.",
+  "hinge.i13": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i13.why": "Beat or tune: which mark does the word need?",
+  "hinge.i14": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i14.why": "B’s “done” has one more step in it.",
+  "hinge.i15": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i15.why": "Ten minutes are not in doubt, only what they count for.",
+  "hinge.i16": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i16.why": "The bite is a fact; the size that counts is not agreed on.",
+  "hinge.i17": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i17.why": "A looks at planting, B at any care at all.",
+  "hinge.i18": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i18.why": "Time and skill point in different directions here.",
+  "hinge.i19": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i19.why": "The rule of the shop is known; the word is not settled.",
+  "hinge.i20": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i20.why": "Both know that it was not sent.",
+  "hinge.i21": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i21.why": "Both know that he jumped. B thinks that fear belongs to bravery.",
+  "hinge.i22": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i22.why": "Looking alike is agreed; how it came about is B’s mark.",
+  "hinge.i23": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i23.why": "One counts heads, the other looks for a document.",
+  "hinge.i24": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i24.why": "They agree on what A did in the car.",
+  "hinge.i25": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i25.why": "B asks for knowledge as well as a yes.",
+  "hinge.i26": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i26.why": "The spelling is clear; the word “mistake” is not.",
+  "hinge.i27": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i27.why": "Being the fastest is agreed; the conditions are not.",
+  "hinge.i28": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i28.why": "Each means another kind of empty.",
+  "hinge.i29": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i29.why": "Both know who had the idea.",
+  "hinge.i30": "Both know the same facts. On which question does this quarrel hang? Tap one. Then tap the check mark.",
+  "hinge.i30.why": "The shirt is A’s mark, playing together is B’s."
+ }
+}

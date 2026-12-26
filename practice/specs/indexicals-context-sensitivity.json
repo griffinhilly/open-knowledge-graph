@@ -1,0 +1,940 @@
+{
+ "topic": "indexicals-context-sensitivity",
+ "learner": "self",
+ "understand": {
+  "index": "words such as I, here, now, today, yesterday pick out something else each time, by a fixed rule; they are called indexicals",
+  "two": "two layers (David Kaplan): the rule, which stays the same (I = the one who is speaking), is the character; what is picked out this time (Lena) is the content",
+  "facts": "who speaks, where and when settles I, here, today; for this, that, he the speaker also has to point or give another hint: these are called demonstratives",
+  "retell": "whoever passes a message on has to change these words, or it says something else",
+  "note": "on a note, writer and reader are in different places at different times; then here and now can go wrong",
+  "self": "“I am here now” seems true whenever it is said; “I am not here now” on an answering machine makes sense all the same; what that shows is argued"
+ },
+ "can": {
+  "retell": {
+   "claim": "transfer",
+   "does": "finds the day that a moving word picks out in a message"
+  },
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells apart: settled by speaker, place and time; needs a hint; always the same"
+  },
+  "bottle": {
+   "claim": "produce",
+   "does": "rewrites a message so that a stranger can understand it at any time"
+  },
+  "machine": {
+   "claim": "explain",
+   "does": "explains how a sentence that seems impossible can say something true"
+  }
+ },
+ "errors": {
+  "counts-from-the-reader": {
+   "looks": "counts from the day of the reader or teller",
+   "suggests": "one lives in one's own today",
+   "next": "mark on a line the day on which it was said or written"
+  },
+  "one-day-off": {
+   "looks": "is one day off",
+   "suggests": "one counts the starting day as well",
+   "next": "say the days aloud, beginning with the next one"
+  },
+  "other-direction": {
+   "looks": "counts the wrong way",
+   "suggests": "tomorrow and yesterday are swapped",
+   "next": "draw an arrow: forward for tomorrow, back for yesterday"
+  },
+  "taken-for-rule-word": {
+   "looks": "thinks that speaker, place and time alone settle it",
+   "suggests": "it is a small word that changes what it picks out",
+   "next": "ask: could I still be unsure whom or what is meant, though I know who speaks, where and when?"
+  },
+  "taken-for-hint-word": {
+   "looks": "thinks that a hint such as pointing is needed",
+   "suggests": "the speaker might point as well",
+   "next": "ask: would it be clear without looking?"
+  },
+  "taken-for-fixed-word": {
+   "looks": "thinks that it always picks out the same",
+   "suggests": "in this sentence it is quite clear what is meant",
+   "next": "let somebody else say it, elsewhere, next week"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-day-was-meant",
+   "can": "retell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On Tuesday Lena writes: “The boat leaves tomorrow.” Omar reads it on Saturday.",
+      "a": "Wednesday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Monday": "other-direction",
+       "Thursday": "one-day-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On Friday Kofi says: “Yesterday I found a key.” On Monday Mia tells her brother about it.",
+      "a": "Thursday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Saturday": "other-direction",
+       "Wednesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A note on the door, dated Thursday: “Closed today.” You stand in front of it on Monday.",
+      "a": "Thursday",
+      "no": {
+       "Monday": "counts-from-the-reader",
+       "Wednesday": "one-day-off",
+       "Friday": "one-day-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On Thursday Ada phones: “The day after tomorrow we shall bake.” You think of it again on Saturday.",
+      "a": "Saturday",
+      "no": {
+       "Monday": "counts-from-the-reader",
+       "Tuesday": "other-direction",
+       "Sunday": "one-day-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tim’s diary, Thursday: “The day before yesterday it snowed.” His sister reads it on Sunday.",
+      "a": "Tuesday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Saturday": "other-direction",
+       "Monday": "one-day-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A voice message from Friday: “In three days I am coming to see you.” You hear it on Tuesday.",
+      "a": "Monday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Tuesday": "other-direction",
+       "Sunday": "one-day-off"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On Tuesday Rosa posts a card: “Tonight we saw a comet.” It arrives on Thursday.",
+      "a": "Tuesday",
+      "no": {
+       "Thursday": "counts-from-the-reader",
+       "Monday": "one-day-off",
+       "Wednesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On Monday the coach writes: “The game is a day later than I said this morning. This morning I said tomorrow.” Ben reads it on Friday.",
+      "a": "Wednesday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Saturday": "other-direction",
+       "Thursday": "one-day-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On Sunday Lena writes: “The boat leaves tomorrow.” Omar reads it on Thursday.",
+      "a": "Monday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Saturday": "other-direction",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On Thursday Kofi says: “Yesterday I found a key.” On Sunday Mia tells her brother about it.",
+      "a": "Wednesday",
+      "no": {
+       "Saturday": "counts-from-the-reader",
+       "Friday": "other-direction",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A note on the door, dated Friday: “Closed today.” You stand in front of it on Sunday.",
+      "a": "Friday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Thursday": "one-day-off",
+       "Saturday": "one-day-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On Monday Ada phones: “The day after tomorrow we shall bake.” You think of it again on Thursday.",
+      "a": "Wednesday",
+      "no": {
+       "Saturday": "counts-from-the-reader",
+       "Thursday": "one-day-off",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Tim’s diary, Wednesday: “The day before yesterday it snowed.” His sister reads it on Sunday.",
+      "a": "Monday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Sunday": "one-day-off",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A voice message from Wednesday: “In three days I am coming to see you.” You hear it on Saturday.",
+      "a": "Saturday",
+      "no": {
+       "Tuesday": "counts-from-the-reader",
+       "Sunday": "other-direction",
+       "Friday": "one-day-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On Monday Rosa posts a card: “Tonight we saw a comet.” It arrives on Wednesday.",
+      "a": "Monday",
+      "no": {
+       "Wednesday": "counts-from-the-reader",
+       "Sunday": "one-day-off",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On Saturday the coach writes: “The game is a day later than I said this morning. This morning I said tomorrow.” Ben reads it on Sunday.",
+      "a": "Monday",
+      "no": {
+       "Tuesday": "counts-from-the-reader",
+       "Thursday": "other-direction",
+       "Sunday": "one-day-off"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On Thursday Lena writes: “The boat leaves tomorrow.” Omar reads it on Saturday.",
+      "a": "Friday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Wednesday": "other-direction",
+       "Saturday": "one-day-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On Monday Kofi says: “Yesterday I found a key.” On Wednesday Mia tells her brother about it.",
+      "a": "Sunday",
+      "no": {
+       "Tuesday": "counts-from-the-reader",
+       "Saturday": "one-day-off",
+       "Monday": "one-day-off"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A note on the door, dated Tuesday: “Closed today.” You stand in front of it on Wednesday.",
+      "a": "Tuesday",
+      "no": {
+       "Wednesday": "counts-from-the-reader",
+       "Monday": "one-day-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On Saturday Ada phones: “The day after tomorrow we shall bake.” You think of it again on Wednesday.",
+      "a": "Monday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Thursday": "other-direction",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tim’s diary, Friday: “The day before yesterday it snowed.” His sister reads it on Sunday.",
+      "a": "Wednesday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Sunday": "other-direction",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A voice message from Sunday: “In three days I am coming to see you.” You hear it on Wednesday.",
+      "a": "Wednesday",
+      "no": {
+       "Saturday": "counts-from-the-reader",
+       "Thursday": "other-direction",
+       "Tuesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On Thursday Rosa posts a card: “Tonight we saw a comet.” It arrives on Monday.",
+      "a": "Thursday",
+      "no": {
+       "Monday": "counts-from-the-reader",
+       "Wednesday": "one-day-off",
+       "Friday": "one-day-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On Thursday the coach writes: “The game is a day later than I said this morning. This morning I said tomorrow.” Ben reads it on Monday.",
+      "a": "Saturday",
+      "no": {
+       "Wednesday": "counts-from-the-reader",
+       "Tuesday": "other-direction",
+       "Sunday": "one-day-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On Wednesday Lena writes: “The boat leaves tomorrow.” Omar reads it on Thursday.",
+      "a": "Thursday",
+      "no": {
+       "Friday": "counts-from-the-reader",
+       "Tuesday": "other-direction",
+       "Wednesday": "one-day-off"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On Sunday Kofi says: “Yesterday I found a key.” On Thursday Mia tells her brother about it.",
+      "a": "Saturday",
+      "no": {
+       "Wednesday": "counts-from-the-reader",
+       "Monday": "other-direction",
+       "Friday": "one-day-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A note on the door, dated Sunday: “Closed today.” You stand in front of it on Thursday.",
+      "a": "Sunday",
+      "no": {
+       "Thursday": "counts-from-the-reader",
+       "Saturday": "one-day-off",
+       "Monday": "one-day-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On Wednesday Ada phones: “The day after tomorrow we shall bake.” You think of it again on Friday.",
+      "a": "Friday",
+      "no": {
+       "Sunday": "counts-from-the-reader",
+       "Monday": "other-direction",
+       "Saturday": "one-day-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tim’s diary, Sunday: “The day before yesterday it snowed.” His sister reads it on Wednesday.",
+      "a": "Friday",
+      "no": {
+       "Monday": "counts-from-the-reader",
+       "Tuesday": "other-direction",
+       "Thursday": "one-day-off"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A voice message from Saturday: “In three days I am coming to see you.” You hear it on Wednesday.",
+      "a": "Tuesday",
+      "no": {
+       "Saturday": "counts-from-the-reader",
+       "Wednesday": "other-direction",
+       "Monday": "one-day-off"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "On Friday Rosa posts a card: “Tonight we saw a comet.” It arrives on Monday.",
+      "a": "Friday",
+      "no": {
+       "Monday": "counts-from-the-reader",
+       "Thursday": "one-day-off",
+       "Saturday": "one-day-off"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "On Friday the coach writes: “The game is a day later than I said this morning. This morning I said tomorrow.” Ben reads it on Monday.",
+      "a": "Sunday",
+      "no": {
+       "Wednesday": "counts-from-the-reader",
+       "Monday": "one-day-off",
+       "Saturday": "one-day-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule-hint-or-fixed",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "r": "who speaks, where and when: that is enough",
+     "h": "a hint of the speaker, such as pointing, is needed too",
+     "f": "it stays the same, whoever says it and when"
+    },
+    "items": [
+     {
+      "t": "“I am the tallest of us,” says Kim.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“The shop was shut YESTERDAY.”",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“TOMORROW the holidays begin.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Bring MY boots, please.”",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“The boat sailed three days AGO.”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“It is raining NOW.”",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“We have eaten the last apple TODAY.”",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Call ME when you get home.”",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“The PRESENT month has been dry.”",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“TONIGHT there will be frost.”",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“NEXT year she will be twelve.”",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "h": "taken-for-hint-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“I would like THAT one,” says the boy at the cake counter.",
+      "g": "h",
+      "w": "r12",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“HE is the thief!” cries the woman in the crowd.",
+      "g": "h",
+      "w": "r13",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Put the box THERE.”",
+      "g": "h",
+      "w": "r14",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Is THIS your pencil?”",
+      "g": "h",
+      "w": "r15",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“SHE has the best voice,” whispers Ina during the choir's song.",
+      "g": "h",
+      "w": "r16",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Not YOU, you at the back!”",
+      "g": "h",
+      "w": "r17",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“THESE are ripe and the others are not.”",
+      "g": "h",
+      "w": "r18",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“The fish was THIS big.”",
+      "g": "h",
+      "w": "r19",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Hold the brush like SO.”",
+      "g": "h",
+      "w": "r20",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“I mean THAT star, left of the chimney.”",
+      "g": "h",
+      "w": "r21",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“Would you change seats with HIM?” asks the usher.",
+      "g": "h",
+      "w": "r22",
+      "e": {
+       "r": "taken-for-rule-word",
+       "f": "taken-for-fixed-word"
+      }
+     },
+     {
+      "t": "“KENYA lies on the equator.”",
+      "g": "f",
+      "w": "r23",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“On JULY 20, 1969, people walked on the moon.”",
+      "g": "f",
+      "w": "r24",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“SEVEN is a prime number.”",
+      "g": "f",
+      "w": "r25",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“MARIE CURIE was born in Warsaw.”",
+      "g": "f",
+      "w": "r26",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“The PACIFIC is the largest ocean.”",
+      "g": "f",
+      "w": "r27",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“THE EIFFEL TOWER stands in Paris.”",
+      "g": "f",
+      "w": "r28",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“NINETEEN HUNDRED was not a leap year.”",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“MOUNT FUJI can be seen from far away.”",
+      "g": "f",
+      "w": "r30",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“A TRIANGLE has three corners.”",
+      "g": "f",
+      "w": "r31",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“SATURN has rings.”",
+      "g": "f",
+      "w": "r32",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     },
+     {
+      "t": "“The word for bread in SPANISH is pan.”",
+      "g": "f",
+      "w": "r33",
+      "e": {
+       "r": "taken-for-rule-word",
+       "h": "taken-for-hint-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "message-in-a-bottle",
+   "can": "bottle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“Help! I have been stuck here since yesterday. He took the boat. Come before tomorrow evening!”",
+      "x": "who is I, where is here, which day, who is he?\nfor example: “I, Ada Roy, have been on the island north of Port Lin since May 3 ...”"
+     },
+     {
+      "m": "“We are over there, behind that hill. If you come now, you will still see it!”",
+      "x": "who, behind which hill, seen from where, when, what?"
+     },
+     {
+      "m": "“You left this with me last week. I shall put it where it was the last time.”",
+      "x": "who is you, what is this, which week, where?"
+     },
+     {
+      "m": "“Do not go in there today! That thing is still loose. I will explain it later.”",
+      "x": "in where, which day, what thing, who is I?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a message without name, place or date: {m}",
+   "ask": "underline each word that picks out something else as soon as somebody else says or reads it | write behind each one: rule word (speaker, place, time) or hint word (needs a finger or a glance) | imagine that a stranger finds the message a year later: what does it still tell? what is lost? | some thoughts: {x} | write it again so that the stranger understands everything; make up names, places and dates | how much longer did it become? why do we use the short words all the same?",
+   "watch": [
+    {
+     "see": "your new text still has today or here in it",
+     "means": "a date or an address does not help if it stands beside them",
+     "next": "put the date in the place of the word"
+    },
+    {
+     "see": "you have overlooked was, has or will",
+     "means": "tense moves with the time of speaking as well",
+     "next": "ask: since when, until when?"
+    },
+    {
+     "see": "you used a real address",
+     "means": "an invented one does the same job",
+     "next": "change it"
+    },
+    {
+     "see": "you think that the short words are bad",
+     "means": "between people who stand side by side they are quicker and clearer than names",
+     "next": "say the long version to somebody who stands next to you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "i-am-not-here-now",
+   "can": "machine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a recorded voice on the phone: “I am not here now.”",
+      "x": "now could be the time of the call, not of the recording"
+     },
+     {
+      "s": "a sign on an empty chair: “I am back in ten minutes.”",
+      "x": "ten minutes from when? the writer's now is not on the sign"
+     },
+     {
+      "s": "a letter for a birthday in twenty years: “Today you are thirty. I am looking at you as you sleep.”",
+      "x": "today: the reader's day; am looking: the writer's day; two nows in one letter"
+     },
+     {
+      "s": "a map in the park with a red dot: “You are here.”",
+      "x": "you and here fit whoever stands before it, as long as nobody moves the map"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence that works in a strange way: {s}",
+   "ask": "write the usual rules: I = ?, here = ?, now or today = ? | use the usual rules on the sentence, for the moment in which it was made; what comes out? | now use them for the moment in which it is read or heard; what comes out? | which of the two is meant? how does one notice? | some thoughts: {x} | there is a riddle in it: is the rule another one here, or is it the same rule and the machine only lets one speak later? write one reason for each | make a sign of your own that says something false as soon as it is carried away",
+   "watch": [
+    {
+     "see": "you find the sentence simply wrong",
+     "means": "everybody understands it",
+     "next": "write what a listener takes from it"
+    },
+    {
+     "see": "you are sure that the rule is another one",
+     "means": "thinkers have proposed both",
+     "next": "write what the other side would say"
+    },
+    {
+     "see": "only here gives trouble, or only now",
+     "means": "look at each word by itself",
+     "next": "make a table: word, moment of making, moment of reading"
+    },
+    {
+     "see": "your sign stays true everywhere",
+     "means": "then it has no moving word in it",
+     "next": "put in here, today or this door"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the trouble that I makes for the label picture": "philosophy-of-language-intro",
+  "same word, other thing": "meaning-and-reference-basics",
+  "tall, expensive and other words of degree": "vagueness and later pages"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/indexicals/"
+ ],
+ "lines": {
+  "g1.i1": "On which day does the boat leave?",
+  "g1.i1.why": "Lena wrote it on Tuesday, and the day after that is Wednesday.",
+  "g1.i2": "On which day did Kofi find the key?",
+  "g1.i2.why": "He spoke on Friday. His yesterday was Thursday.",
+  "g1.i3": "For which day was the note meant?",
+  "g1.i3.why": "Today in the note is the day on which it was written: Thursday.",
+  "g1.i4": "On which day will they bake?",
+  "g1.i4.why": "From Thursday one goes two days on: Saturday.",
+  "g1.i5": "On which day did it snow?",
+  "g1.i5.why": "From Thursday one goes two days back: Tuesday.",
+  "g1.i6": "On which day is the visit?",
+  "g1.i6.why": "Three days after Friday is Monday. The day of listening does not count.",
+  "g1.i7": "On which day did Rosa see the comet?",
+  "g1.i7.why": "Tonight is the night of the writing: Tuesday.",
+  "g1.i8": "On which day is the game?",
+  "g1.i8.why": "Tomorrow was the day after Monday. One day later than that is Wednesday.",
+  "g1.i9": "On which day does the boat leave?",
+  "g1.i9.why": "Lena wrote it on Sunday, and the day after that is Monday.",
+  "g1.i10": "On which day did Kofi find the key?",
+  "g1.i10.why": "He spoke on Thursday. His yesterday was Wednesday.",
+  "g1.i11": "For which day was the note meant?",
+  "g1.i11.why": "Today in the note is the day on which it was written: Friday.",
+  "g1.i12": "On which day will they bake?",
+  "g1.i12.why": "From Monday one goes two days on: Wednesday.",
+  "g1.i13": "On which day did it snow?",
+  "g1.i13.why": "From Wednesday one goes two days back: Monday.",
+  "g1.i14": "On which day is the visit?",
+  "g1.i14.why": "Three days after Wednesday is Saturday. The day of listening does not count.",
+  "g1.i15": "On which day did Rosa see the comet?",
+  "g1.i15.why": "Tonight is the night of the writing: Monday.",
+  "g1.i16": "On which day is the game?",
+  "g1.i16.why": "Tomorrow was the day after Saturday. One day later than that is Monday.",
+  "g1.i17": "On which day does the boat leave?",
+  "g1.i17.why": "Lena wrote it on Thursday, and the day after that is Friday.",
+  "g1.i18": "On which day did Kofi find the key?",
+  "g1.i18.why": "He spoke on Monday. His yesterday was Sunday.",
+  "g1.i19": "For which day was the note meant?",
+  "g1.i19.why": "Today in the note is the day on which it was written: Tuesday.",
+  "g1.i20": "On which day will they bake?",
+  "g1.i20.why": "From Saturday one goes two days on: Monday.",
+  "g1.i21": "On which day did it snow?",
+  "g1.i21.why": "From Friday one goes two days back: Wednesday.",
+  "g1.i22": "On which day is the visit?",
+  "g1.i22.why": "Three days after Sunday is Wednesday. The day of listening does not count.",
+  "g1.i23": "On which day did Rosa see the comet?",
+  "g1.i23.why": "Tonight is the night of the writing: Thursday.",
+  "g1.i24": "On which day is the game?",
+  "g1.i24.why": "Tomorrow was the day after Thursday. One day later than that is Saturday.",
+  "g1.i25": "On which day does the boat leave?",
+  "g1.i25.why": "Lena wrote it on Wednesday, and the day after that is Thursday.",
+  "g1.i26": "On which day did Kofi find the key?",
+  "g1.i26.why": "He spoke on Sunday. His yesterday was Saturday.",
+  "g1.i27": "For which day was the note meant?",
+  "g1.i27.why": "Today in the note is the day on which it was written: Sunday.",
+  "g1.i28": "On which day will they bake?",
+  "g1.i28.why": "From Wednesday one goes two days on: Friday.",
+  "g1.i29": "On which day did it snow?",
+  "g1.i29.why": "From Sunday one goes two days back: Friday.",
+  "g1.i30": "On which day is the visit?",
+  "g1.i30.why": "Three days after Saturday is Tuesday. The day of listening does not count.",
+  "g1.i31": "On which day did Rosa see the comet?",
+  "g1.i31.why": "Tonight is the night of the writing: Friday.",
+  "g1.i32": "On which day is the game?",
+  "g1.i32.why": "Tomorrow was the day after Friday. One day later than that is Sunday.",
+  "g2.r1": "I is whoever is speaking. No pointing is needed.",
+  "g2.r2": "It is the day before the one on which this is said.",
+  "g2.r3": "One only has to know when it was said.",
+  "g2.r4": "My goes with the one who speaks.",
+  "g2.r5": "One counts back from the day on which this is said.",
+  "g2.r6": "Now is the moment of speaking.",
+  "g2.r7": "The date on which it was said settles it.",
+  "g2.r8": "Me is the speaker, whoever that is.",
+  "g2.r9": "It is the month in which one speaks.",
+  "g2.r10": "The night that belongs to the day of speaking.",
+  "g2.r11": "It is the year after the one in which one speaks.",
+  "g2.r12": "Forty cakes lie there. One has to see where he points.",
+  "g2.r13": "Without a look or a finger nobody knows who.",
+  "g2.r14": "The room has many corners. A nod shows which.",
+  "g2.r15": "It is the one that is being held up.",
+  "g2.r16": "Twenty girls are singing. A glance tells which.",
+  "g2.r17": "In a full room one has to look at the person meant.",
+  "g2.r18": "A hand goes over the tray.",
+  "g2.r19": "Two hands show how big.",
+  "g2.r20": "It has to be shown.",
+  "g2.r21": "The sky is full. The hint is given in words.",
+  "g2.r22": "The usher looks at one man in the row.",
+  "g2.r23": "The name of the country picks out the same in every mouth.",
+  "g2.r24": "A full date does not move with the speaker.",
+  "g2.r25": "The number is the same everywhere and always.",
+  "g2.r26": "The name stays with her, whoever speaks.",
+  "g2.r27": "It is one and the same ocean, said in Lima or in Tokyo.",
+  "g2.r28": "It is the same tower, whoever says it and wherever.",
+  "g2.r29": "It is counted, not told from the speaker.",
+  "g2.r30": "One mountain, for speakers near and far.",
+  "g2.r31": "It fits the same figures, whoever says it.",
+  "g2.r32": "The name has been given to one planet.",
+  "g2.r33": "It is the same language for everybody.",
+  "g2": "Look at the word in capitals. What settles what it picks out?",
+  "g2.r": "who speaks, where and when: that is enough",
+  "g2.h": "a hint of the speaker, such as pointing, is needed too",
+  "g2.f": "it stays the same, whoever says it and when"
+ }
+}

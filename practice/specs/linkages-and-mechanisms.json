@@ -1,0 +1,877 @@
+{
+ "topic": "linkages-and-mechanisms",
+ "learner": "self",
+ "understand": {
+  "what": "a linkage is a set of stiff bars joined by pivots; it passes on motion and changes its kind, size or direction",
+  "four": "four bars in a loop, one of them held still (the frame), are the simplest linkage with many uses; turn one bar, and all others must follow",
+  "rule": "add the shortest and the longest bar; if the sum is smaller than the sum of the other two, some bar can turn all the way round; if it is larger, none can",
+  "which": "the shortest bar beside the frame: it turns, the opposite one swings (crank and rocker); the shortest bar is the frame itself: both arms turn; the shortest is opposite the frame: both only swing",
+  "para": "opposite bars of equal length make a parallelogram: the opposite bar always stays parallel, as in some desk lamps and tool boxes",
+  "free": "a triangle of bars cannot move; four bars have one way to move; five bars in a loop have two and need two hands to guide them",
+  "slider": "a crank, a rod and a slider change turning into back and forth, or the other way round",
+  "trade": "like a lever: a larger move is paid for with less force"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "predicts from lengths whether a bar can turn all the way"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells which motion goes in and which comes out"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a linkage from card and changes one length"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends or invents a linkage for a job"
+  }
+ },
+ "errors": {
+  "forgets-the-frame": {
+   "looks": "counts only the bars that move",
+   "suggests": "the frame is a bar, too",
+   "next": "which bar is held still?"
+  },
+  "adds-the-wrong-pair": {
+   "looks": "compares the wrong sums",
+   "suggests": "shortest and longest on one side, the other two on the other",
+   "next": "write the four lengths in order"
+  },
+  "all-bars-turn": {
+   "looks": "thinks that every loop of bars can go round",
+   "suggests": "long bars get stuck",
+   "next": "turn it in your mind: where would it lock?"
+  },
+  "takes-stiff-for-moving": {
+   "looks": "takes a triangle for a linkage that moves, or a loop for stiff",
+   "suggests": "three bars are stiff, four can lean",
+   "next": "how many bars are in the loop?"
+  },
+  "gets-something-for-nothing": {
+   "looks": "lets both force and distance grow",
+   "suggests": "more way means less force",
+   "next": "compare how far each end moves"
+  },
+  "mixes-the-motions": {
+   "looks": "mixes turning, swinging and sliding",
+   "suggests": "name the motion of one point: circle, arc or line",
+   "next": "follow one joint with your finger"
+  },
+  "tell-as-turn-swing": {
+   "looks": "puts it under turning into swinging, wrongly",
+   "suggests": "no bar goes all the way round on the way in, or nothing swings on the way out",
+   "next": "does the first part make full circles?"
+  },
+  "tell-as-turn-slide": {
+   "looks": "puts it under turning and sliding, wrongly",
+   "suggests": "nothing runs along a straight line here",
+   "next": "is there a part that goes straight to and fro?"
+  },
+  "tell-as-swing-swing": {
+   "looks": "puts it under swinging into swinging, wrongly",
+   "suggests": "one of the parts makes full circles or a straight line",
+   "next": "does each part only go to and fro in an arc?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "will-it-go-round",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bar",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bars of 3, 8, 7 and 6 cm in a loop. Shortest + longest = 11. The other two = 13.",
+      "a": "Yes, 11 is less than 13",
+      "no": {
+       "No, 11 is less than 13": "adds-the-wrong-pair",
+       "No, four bars are stiff": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bars of 4, 9, 5 and 6 cm in a loop.",
+      "a": "No, 13 is more than 11",
+      "no": {
+       "Yes, 13 is more than 11": "adds-the-wrong-pair",
+       "Yes, every loop can": "all-bars-turn"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bars of 2, 7, 6 and 5 cm in a loop.",
+      "a": "Yes, 9 is less than 11",
+      "no": {
+       "No, 9 is less than 11": "adds-the-wrong-pair",
+       "No, 7 is too long": "all-bars-turn"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bars of 5, 10, 6 and 7 cm in a loop.",
+      "a": "No, 15 is more than 13",
+      "no": {
+       "Yes, 15 is more than 13": "adds-the-wrong-pair",
+       "Yes, 5 is short": "all-bars-turn"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The bars are 3, 9, 8 and 7 cm.",
+      "a": "3 + 9 and 8 + 7",
+      "no": {
+       "3 + 7 and 8 + 9": "adds-the-wrong-pair",
+       "3 + 8 and 9 + 7": "adds-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The bars are 4, 10, 8 and x cm. The 4 is the shortest, the 10 the longest.",
+      "a": "7",
+      "no": {
+       "5": "adds-the-wrong-pair",
+       "5.5": "adds-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A card loop: frame 10 cm, crank 3 cm, rod 9 cm, last bar 6 cm.",
+      "a": "It turns all the way round",
+      "no": {
+       "It locks after half a turn": "adds-the-wrong-pair",
+       "It cannot move at all": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A card loop: frame 10 cm, crank 3 cm, rod 9 cm, last bar 6 cm. The crank is turned round and round.",
+      "a": "It swings to and fro",
+      "no": {
+       "It turns all the way, too": "all-bars-turn",
+       "It stands still": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Four pinned bars of 3, 10, 9 and 6 cm. The 3 cm bar is held still as the frame. The rule is met.",
+      "a": "Both can turn all the way",
+      "no": {
+       "Both only swing": "mixes-the-motions",
+       "Neither can move": "forgets-the-frame"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Four bars in a loop. Shortest + longest is less than the other two together. The shortest bar lies opposite the frame.",
+      "a": "Both only swing",
+      "no": {
+       "Both can turn all the way": "all-bars-turn",
+       "One slides on a line": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Three bars are pinned into a loop. One bar is held still. You push the free corner.",
+      "a": "Nothing moves",
+      "no": {
+       "It leans over": "takes-stiff-for-moving",
+       "One bar turns round": "all-bars-turn"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Four bars pinned into a loop. One bar is held. You push one corner.",
+      "a": "All of it moves together",
+      "no": {
+       "Nothing moves": "takes-stiff-for-moving",
+       "Only that corner moves": "forgets-the-frame"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Five bars pinned into a loop, one held. You guide one bar.",
+      "a": "No, a second one must be guided",
+      "no": {
+       "Yes, all must follow": "takes-stiff-for-moving",
+       "Yes, nothing can move": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Four bars in a loop, and one more bar from corner to corner.",
+      "a": "a stiff frame",
+      "no": {
+       "a linkage that swings": "takes-stiff-for-moving",
+       "a crank that turns": "all-bars-turn"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A windshield wiper: the motor turns, the blade goes to and fro.",
+      "a": "the body of the car",
+      "no": {
+       "the blade": "forgets-the-frame",
+       "the motor's small crank": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A desk lamp has two pairs of equal arms. You pull the head down.",
+      "a": "Opposite bars stay parallel",
+      "no": {
+       "The heavy shade pulls it straight": "mixes-the-motions",
+       "The arms are springs": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A linkage: you move one end by 2 cm, the other end moves 10 cm. No friction.",
+      "a": "It is a fifth at the far end",
+      "no": {
+       "It is five times as large there": "gets-something-for-nothing",
+       "It is the same at both ends": "gets-something-for-nothing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You press the handles of long pliers 8 cm together. The jaws move 1 cm. No friction.",
+      "a": "It is eight times as large at the jaws",
+      "no": {
+       "It is an eighth at the jaws": "gets-something-for-nothing",
+       "It is the same at both ends": "gets-something-for-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A crank of 4 cm drives a slider through a long rod.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "mixes-the-motions",
+       "16 cm": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A slider should go to and fro over 12 cm.",
+      "a": "6 cm",
+      "no": {
+       "24 cm": "mixes-the-motions",
+       "12 cm": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a gasoline engine the pistons go up and down and the shaft goes round.",
+      "a": "sliding into turning",
+      "no": {
+       "turning into swinging": "mixes-the-motions",
+       "swinging into sliding": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a sewing machine the motor turns and the needle goes up and down.",
+      "a": "turning into sliding",
+      "no": {
+       "sliding into turning": "mixes-the-motions",
+       "swinging into swinging": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A card linkage gets stuck halfway round. You may change one bar.",
+      "a": "Make the crank shorter",
+      "no": {
+       "Make the longest bar longer": "adds-the-wrong-pair",
+       "Make all the pins tighter": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The holes in a card bar are 1 cm from each end. The bar is 10 cm long.",
+      "a": "8 cm",
+      "no": {
+       "10 cm": "forgets-the-frame",
+       "9 cm": "adds-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You mark the middle of the rod in a four-bar linkage and turn the crank once.",
+      "a": "a closed curve, seldom a circle",
+      "no": {
+       "always a straight line": "mixes-the-motions",
+       "always a perfect circle, like the crank": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A folding gate of crossed bars: you pull it 20 cm longer.",
+      "a": "It gets lower",
+      "no": {
+       "It gets higher": "mixes-the-motions",
+       "It stays the same": "takes-stiff-for-moving"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Scissors: two blades and one pivot.",
+      "a": "none, it is a pair of levers",
+      "no": {
+       "a loop of four bars": "forgets-the-frame",
+       "a loop of three bars": "forgets-the-frame"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A toy bird flaps its wings when you turn a handle.",
+      "a": "a crank with a rod to the wing",
+      "no": {
+       "a triangle of three bars": "takes-stiff-for-moving",
+       "a handle that is glued to the wing": "mixes-the-motions"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A parallelogram: bars of 5, 9, 5 and 9 cm.",
+      "a": "They are equal",
+      "no": {
+       "5 + 9 is the smaller one": "adds-the-wrong-pair",
+       "5 + 9 is the larger one": "adds-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A long umbrella rib pushes the cloth out when a ring slides up the stick.",
+      "a": "sliding",
+      "no": {
+       "full turns": "mixes-the-motions",
+       "a twist of the cloth": "mixes-the-motions"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "motion-in-motion-out",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mot",
+    "groups": {
+     "a": "turning in, swinging out",
+     "b": "turning and sliding",
+     "c": "swinging in, swinging out"
+    },
+    "items": [
+     {
+      "t": "A motor moves a windshield wiper.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A fan slowly looks left and right while its motor runs.",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "You turn a handle, and a toy bird flaps its wings.",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor rocks a cradle in a shop window.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A crank on a stage lets a paper hand wave.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A turning wheel makes a puppet nod.",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor lets a sign wag like a tail.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A mill wheel lifts a hammer arm and lets it drop, again and again.",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "Pedals drive a small crank that moves a boat's tail fin from side to side.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor tilts a tray of test tubes to and fro.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "b": "tell-as-turn-slide",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A piston pushes a crankshaft round.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor moves the needle of a sewing machine.",
+      "g": "b",
+      "w": "r12",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A steam piston drives the wheels of an old engine.",
+      "g": "b",
+      "w": "r13",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A jigsaw's motor moves its blade up and down.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A crank moves a drawer in and out for a test.",
+      "g": "b",
+      "w": "r15",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor drives the plunger of a water pump.",
+      "g": "b",
+      "w": "r16",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A windmill's wheel moves a pump rod up and down in the well.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A turning disk with a pin pushes a slide to the left and right.",
+      "g": "b",
+      "w": "r18",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A motor shakes a sieve straight forward and back.",
+      "g": "b",
+      "w": "r19",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "A crank turns when a rod is pushed in and out like a trombone.",
+      "g": "b",
+      "w": "r20",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "c": "tell-as-swing-swing"
+      }
+     },
+     {
+      "t": "You press the handles of pliers, and the jaws close.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "You squeeze a brake lever, and a brake arm turns in.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "You pull the head of a desk lamp, and the arms follow.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "The lid of a tool box lifts the trays inside.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "You step on a pedal, and the lid of a trash can opens.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "A pantograph copies your hand's small drawing in a larger size.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "You bend your elbow, and the hand of a grabber arm closes.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "A seesaw goes down on one side and up on the other.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "You lift one arm of a folding rack, and the other arm rises with it.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     },
+     {
+      "t": "A door closer's arm folds as the door swings shut.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "a": "tell-as-turn-swing",
+       "b": "tell-as-turn-slide"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-bars-of-card",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "frame 10, crank 3, rod 9, last bar 7 cm",
+      "a": "3 + 10 = 13 is less than 16: the crank turns, the last bar swings"
+     },
+     {
+      "l": "frame 9, crank 4, rod 10, last bar 8 cm",
+      "a": "4 + 10 = 14 is less than 17: the crank turns, the last bar swings"
+     },
+     {
+      "l": "frame 8, crank 5, rod 10, last bar 6 cm",
+      "a": "5 + 10 = 15 is more than 14: the crank gets stuck before it is round"
+     },
+     {
+      "l": "frame 4, first arm 9, rod 8, last arm 10 cm",
+      "a": "4 + 10 = 14 is less than 17, and the shortest is the frame: both arms can turn"
+     },
+     {
+      "l": "frame 10, crank 5, rod 10, last bar 5 cm",
+      "a": "5 + 10 = 15 and 15: a parallelogram; the last bar follows the crank, and the rod stays level"
+     }
+    ]
+   },
+   "materials": "stiff card, ruler, pencil, scissors with blunt tips, tape, four short pieces of string, a sheet of paper",
+   "setup": "draw four bars, each 2 cm wide and 2 cm longer than needed; mark a dot 1 cm from each end | lengths from dot to dot: {l} | cut them out | a grown-up makes the small holes at the dots; or lay the bars on paper and hold the joints with a fingertip | join the bars in a loop with short strings, knotted on both sides | tape the first bar to the paper: that is the frame",
+   "ask": "before you move it: add shortest and longest, add the other two, and predict | now guide the second bar slowly | say what the fourth bar does: turn, swing or stand still | compare: {a} | change one length by 2 cm and predict again",
+   "watch": [
+    {
+     "see": "it gets stuck though the sums say that it turns",
+     "means": "bars may catch on each other or on the tape, or the strings are too loose",
+     "next": "lay some bars above and some below, and shorten the strings"
+    },
+    {
+     "see": "you measured from end to end",
+     "means": "what counts is from dot to dot",
+     "next": "measure again"
+    },
+    {
+     "see": "your prediction was wrong",
+     "means": "check the sums first, then the build",
+     "next": "write down which of the two it was"
+    }
+   ],
+   "safety": "a grown-up makes the holes, or you use none; short strings only, string never around a neck; put it away after; paper fasteners, if you use them: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "invent-a-linkage",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "turning a handle makes a paper fish wag its tail",
+      "a": "a short crank, a rod, and the tail as last bar with its pivot at the body"
+     },
+     {
+      "j": "pushing a tab makes a card hand wave",
+      "a": "the tab slides; it is pinned to the arm a little below the arm's pivot: the closer, the larger the wave"
+     },
+     {
+      "j": "a tray stays level while it is lifted",
+      "a": "two equal arms on the wall and two pivots in the tray: a parallelogram"
+     },
+     {
+      "j": "a shutter in a doll's house opens left and right at once",
+      "a": "one bar joined to both wings, on opposite sides of their pivots"
+     },
+     {
+      "j": "a motor lets a paper wiper clean a paper window",
+      "a": "crank 3, frame 10, rod 9, wiper arm 7 up to the rod; the blade goes on beyond the joint"
+     }
+    ]
+   },
+   "materials": "paper, pencil and ruler",
+   "setup": "the job: {j}",
+   "ask": "which motion goes in, which comes out? | draw the frame first, then the crank or handle, the rod and the last bar | write a length on each and check the sums | show with dotted lines where the last bar is a quarter of a turn later | compare one idea: {a} | what would jam it?",
+   "watch": [
+    {
+     "see": "your drawing has no part that is held still",
+     "means": "then nothing is certain",
+     "next": "draw the frame thick"
+    },
+    {
+     "see": "the last bar turns all the way when it should swing",
+     "means": "the wrong bar is the shortest",
+     "next": "make the crank the shortest one"
+    },
+    {
+     "see": "you drew a triangle",
+     "means": "it cannot move",
+     "next": "add one bar to the loop"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "bar.i1": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i1.why": "shortest plus longest must be smaller than the other two together",
+  "bar.i2": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i2.why": "4 + 9 = 13 and 5 + 6 = 11",
+  "bar.i3": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i3.why": "2 + 7 = 9 and 6 + 5 = 11",
+  "bar.i4": "Can some bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i4.why": "5 + 10 = 15 and 6 + 7 = 13",
+  "bar.i5": "Which two sums do you compare? Tap one. Then tap the check mark.",
+  "bar.i5.why": "shortest and longest against the other two",
+  "bar.i6": "Which x lets a bar turn all the way round? Tap one. Then tap the check mark.",
+  "bar.i6.why": "8 + x must be more than 14",
+  "bar.i7": "What does the 3 cm crank do? Tap one. Then tap the check mark.",
+  "bar.i7.why": "3 + 10 = 13 is less than 9 + 6 = 15",
+  "bar.i8": "What does the last bar do? Tap one. Then tap the check mark.",
+  "bar.i8.why": "the shortest bar turns, the opposite arm swings",
+  "bar.i9": "What do the two arms do? Tap one. Then tap the check mark.",
+  "bar.i9.why": "the short bar turns against all others; held still, the others go round it",
+  "bar.i10": "What do the two arms do? Tap one. Then tap the check mark.",
+  "bar.i10.why": "only the short bar in the middle can go all the way round",
+  "bar.i11": "What happens? Tap one. Then tap the check mark.",
+  "bar.i11.why": "a triangle can change its shape only if a bar changes its length",
+  "bar.i12": "What happens? Tap one. Then tap the check mark.",
+  "bar.i12.why": "one push decides where all the bars are",
+  "bar.i13": "Is it clear where all the others go? Tap one. Then tap the check mark.",
+  "bar.i13.why": "five bars have two ways to move",
+  "bar.i14": "What have you built? Tap one. Then tap the check mark.",
+  "bar.i14.why": "two triangles cannot move",
+  "bar.i15": "Which part is the frame? Tap one. Then tap the check mark.",
+  "bar.i15.why": "both arms turn on pivots that sit in the body",
+  "bar.i16": "Why does the shade keep its angle? Tap one. Then tap the check mark.",
+  "bar.i16.why": "equal opposite bars make a parallelogram",
+  "bar.i17": "What happens to the force? Tap one. Then tap the check mark.",
+  "bar.i17.why": "five times the way, a fifth of the force",
+  "bar.i18": "What happens to the force? Tap one. Then tap the check mark.",
+  "bar.i18.why": "an eighth of the way, eight times the force",
+  "bar.i19": "How long is the way of the slider from end to end? Tap one. Then tap the check mark.",
+  "bar.i19.why": "once to each side: twice the crank",
+  "bar.i20": "How long must the crank be? Tap one. Then tap the check mark.",
+  "bar.i20.why": "half of the way",
+  "bar.i21": "Which way does the motion change? Tap one. Then tap the check mark.",
+  "bar.i21.why": "the burning gas pushes the piston first",
+  "bar.i22": "Which way does the motion change? Tap one. Then tap the check mark.",
+  "bar.i22.why": "the motor comes first",
+  "bar.i23": "What helps most surely? Tap one. Then tap the check mark.",
+  "bar.i23.why": "a shorter crank makes the sum of shortest and longest smaller",
+  "bar.i24": "Which length counts for the rule? Tap one. Then tap the check mark.",
+  "bar.i24.why": "from hole to hole",
+  "bar.i25": "What path does the mark draw? Tap one. Then tap the check mark.",
+  "bar.i25.why": "it moves with both ends at once",
+  "bar.i26": "What happens to its height? Tap one. Then tap the check mark.",
+  "bar.i26.why": "the crossed bars lean over",
+  "bar.i27": "Which loop of bars is there? Tap one. Then tap the check mark.",
+  "bar.i27.why": "two bars with one pivot do not close a loop",
+  "bar.i28": "What must be inside? Tap one. Then tap the check mark.",
+  "bar.i28.why": "the crank turns, the wing swings",
+  "bar.i29": "What do the two sums say? Tap one. Then tap the check mark.",
+  "bar.i29.why": "14 and 14; it can lie flat and then flip over",
+  "bar.i30": "Which motion goes in? Tap one. Then tap the check mark.",
+  "bar.i30.why": "the ring runs straight along the stick",
+  "mot": "Which motion goes in, and which comes out? Tap one. Then tap the check mark.",
+  "mot.a": "one part makes full circles, the other goes to and fro in an arc",
+  "mot.b": "one part makes full circles, the other runs to and fro on a line",
+  "mot.c": "both parts go to and fro in an arc",
+  "mot.r1": "small crank, long arm",
+  "mot.r2": "a crank moves the head",
+  "mot.r3": "the wing goes up and down round its joint",
+  "mot.r4": "the cradle tips to and fro",
+  "mot.r5": "the hand turns about the wrist",
+  "mot.r6": "the head tips about the neck",
+  "mot.r7": "the sign goes to and fro round one pin",
+  "mot.r8": "the arm turns about its pivot",
+  "mot.r9": "the fin goes in an arc",
+  "mot.r10": "the tray tips about its middle",
+  "mot.r11": "straight motion becomes turning",
+  "mot.r12": "the needle goes straight up and down",
+  "mot.r13": "rod and crank join the two",
+  "mot.r14": "the blade runs in a line",
+  "mot.r15": "the drawer runs on rails",
+  "mot.r16": "the plunger goes straight",
+  "mot.r17": "the rod runs in a line",
+  "mot.r18": "the slide stays in its groove",
+  "mot.r19": "the sieve does not tip",
+  "mot.r20": "straight in, circles out",
+  "mot.r21": "both turn about the pivot",
+  "mot.r22": "a cable joins two levers",
+  "mot.r23": "each arm turns a little about its joint",
+  "mot.r24": "each bar goes only part of the way round",
+  "mot.r25": "pedal and lid both tip",
+  "mot.r26": "all bars turn a little to and fro",
+  "mot.r27": "both go in arcs",
+  "mot.r28": "one bar, two arcs",
+  "mot.r29": "bars of equal length",
+  "mot.r30": "arm and door each make an arc"
+ },
+ "jobs": {
+  "number": "will-it-go-round",
+  "new place": "invent-a-linkage",
+  "find the error": "four-bars-of-card"
+ },
+ "left_out": {
+  "force numbers of levers": "mechanical-advantage-quantitative",
+  "paths of robots with many joints": "later"
+ },
+ "sources": [
+  "https://iel.ucdavis.edu/design/fourbar/fourbarGrashof.html",
+  "https://en.wikipedia.org/wiki/Four-bar_linkage"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "title": "Which source to trust, and why",
+ "intro": "You are learning to look for real reasons to trust a source, and to find out why two sources differ.",
+ "errors": {
+  "differ-as-t": {
+   "means": "A year or a day is named, so you blamed the time.",
+   "next": "Check whether both name the same time. If so, it is something else."
+  },
+  "differ-as-m": {
+   "means": "Numbers far apart can suggest that they mean different things.",
+   "next": "Ask what exactly each of them counted. Is it the same?"
+  },
+  "differ-as-p": {
+   "means": "One of them seems to know less, so you blamed a part.",
+   "next": "Check whether one looked at fewer places, hours or people. Does the text say so?"
+  },
+  "differ-as-w": {
+   "means": "They seem to contradict each other, so you said one must be wrong.",
+   "next": "Look once more for a time, a word or a part that differs."
+  },
+  "trusts-the-look": {
+   "means": "The look, the tone or the fame makes a good impression.",
+   "next": "Ask whether a wrong page could look like that too."
+  },
+  "trusts-the-wrong-strength": {
+   "means": "This is truly a good thing about the source, but it does not help here.",
+   "next": "Read the question again. Does this strength bear on it?"
+  }
+ },
+ "tasks": {
+  "why-do-they-differ": {
+   "title": "Why do they differ?",
+   "about": "This checks that you can find out why two honest sources differ."
+  },
+  "which-reason-counts": {
+   "title": "Reason or just looks?",
+   "about": "This checks that you can tell a reason for trust from a mere look."
+  },
+  "two-voices-one-question": {
+   "title": "Two voices, one question",
+   "materials": "paper and pencil",
+   "setup": "Your question:\n{q}\nA: {a}\nB: {b}",
+   "say": "For each source, write: when, where, what exactly was counted or meant, and how they know.\nMark the lines in which they differ.\nSay what explains it: time, meaning, a part or nothing. Then compare:\n{k}.\nWrite two sentences that do justice to both. If one must be wrong, say what a third source would need to know.\nCheck two marks:\nYou did not call anybody wrong before you had filled in the four lines.\nYour sentence says when, where or what was meant.",
+   "watch": [
+    {
+     "see": "If one line stays empty.",
+     "means": "The source does not say it.",
+     "next": "Write “not said,” which is a point against it."
+    },
+    {
+     "see": "If you knew at once who was right.",
+     "means": "Perhaps you were, but why?",
+     "next": "Fill in the four lines for the other one with the same care."
+    },
+    {
+     "see": "If both seem to be right.",
+     "means": "Each one is right for something.",
+     "next": "Use “while,” “before” or “if one counts” to say for what."
+    },
+    {
+     "see": "If nothing explains the difference.",
+     "means": "Then one is wrong.",
+     "next": "Ask somebody who did not copy from A or B."
+    }
+   ]
+  },
+  "reasons-on-a-scale": {
+   "title": "Reasons on a scale",
+   "materials": "{s}, paper and pencil",
+   "setup": "A source: {s}.\nA question for it: {q}",
+   "say": "Fold the paper. On the left write “reasons for trust,” on the right “only looks good.”\nPut everything that strikes you on one side or the other.\nLook for one fact that you can check, and check it somewhere else.\nWrite three sentences. For this question, do you trust it a lot, somewhat or little? Why? What would you still need?\nNow ask it another question: {z} Does your judgment change?\nCheck three marks:\nEach reason on the left has to do with the question.\nYou checked one fact.\nYour judgment names the question.",
+   "watch": [
+    {
+     "see": "If the left side is empty.",
+     "means": "So far you have only an impression.",
+     "next": "Find out who made it, and how they know."
+    },
+    {
+     "see": "If you cannot check any fact.",
+     "means": "That belongs in your judgment.",
+     "next": "Say what is missing: a name, a date or a source."
+    },
+    {
+     "see": "If your judgment is the same for both questions.",
+     "means": "It may not know both equally well.",
+     "next": "Think of the maker once more."
+    },
+    {
+     "see": "If one thing in it is wrong.",
+     "means": "A single slip is not the end.",
+     "next": "Ask whether the answer hangs on it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "differ": "Each source comes from careful people. Why do they differ? Tap one. Then tap the check mark.",
+  "differ.t": "between the two, time has passed, and things can have changed",
+  "differ.m": "the same word or number stands for two things",
+  "differ.p": "one looked at a part of the whole and spoke of all of it",
+  "differ.w": "same time, same thing, same whole, and two answers",
+  "differ.t1": "Sixty years lie between them.",
+  "differ.m1": "One measures all of it, the other what ships can use.",
+  "differ.p1": "A could not see who came to the other feeder.",
+  "differ.w1": "Nobody is born twice.",
+  "differ.t2": "A summer lies between the two.",
+  "differ.m2": "People and families are two ways to count.",
+  "differ.p2": "A does not know how it goes on.",
+  "differ.w2": "The same seats on the same day have only one number.",
+  "differ.t3": "Four hours can fill a square.",
+  "differ.m3": "They agree on 30 and differ on what “young” means.",
+  "differ.p3": "The night shift is only one of them.",
+  "differ.w3": "The same sheet cannot have an R and no R.",
+  "differ.t4": "The repair lies in between.",
+  "differ.m4": "“Long” is not measured in the same way by both.",
+  "differ.p4": "A looked at only one wall.",
+  "differ.w4": "One match has one final score.",
+  "differ.t5": "In 200 years a forest can be cut down.",
+  "differ.m5": "The index makes the difference.",
+  "differ.p5": "One tree is not the whole orchard.",
+  "differ.w5": "On one side of one coin there is only one of them.",
+  "differ.t6": "Fifteen years are enough for a game to spread.",
+  "differ.m6": "Each one measures by something else.",
+  "differ.p6": "The letters to her were in the other boxes.",
+  "differ.w6": "In one race she has only one place.",
+  "differ.t7": "Between two editions something can be added.",
+  "differ.m7": "“Late” begins at different points.",
+  "differ.p7": "Mondays are only one part of the week.",
+  "differ.w7": "Bars do not come and go on a Sunday.",
+  "differ.t8": "Many hotels follow the seasons.",
+  "differ.m8": "Tickets and guests are not the same number.",
+  "differ.p8": "The examples came in the first half.",
+  "differ.w8": "A diary has only one first word.",
+  "trust.i1": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i1.why": "Measuring answers “how deep.”",
+  "trust.i2": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i2.why": "Being there is what lets him know.",
+  "trust.i3": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i3.why": "Laying it beside known feathers answers just this question.",
+  "trust.i4": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i4.why": "One can look the bill up.",
+  "trust.i5": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i5.why": "What is left under the roost shows what they ate.",
+  "trust.i6": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i6.why": "The one who stopped it knows why.",
+  "trust.i7": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i7.why": "If you know how they counted, you can judge the number.",
+  "trust.i8": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i8.why": "Comparing the hand and words bears on who wrote it.",
+  "trust.i9": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i9.why": "New and from the owner: that is what counts here.",
+  "trust.i10": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i10.why": "A thermometer answers the question.",
+  "trust.i11": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i11.why": "Old sentences show the old use.",
+  "trust.i12": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i12.why": "He had the horse beside him just then.",
+  "trust.i13": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i13.why": "Her full answers let you read it for yourself.",
+  "trust.i14": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i14.why": "A year on twenty pairs of feet is a test of lasting.",
+  "trust.i15": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i15.why": "The broken parts can show where it gave way.",
+  "trust.i16": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i16.why": "A sketch under the paint is a sign one can check.",
+  "trust.i17": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i17.why": "Whoever made the trip can tell about it.",
+  "trust.i18": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i18.why": "With the studies named, one can check.",
+  "trust.i19": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i19.why": "The counter counts visitors.",
+  "trust.i20": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i20.why": "She has tried just that.",
+  "trust.i21": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i21.why": "Shopping lists are about food.",
+  "trust.i22": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i22.why": "It was close in time and reported on the game.",
+  "trust.i23": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i23.why": "Only the comparison shows whether it works.",
+  "trust.i24": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i24.why": "It is her own language.",
+  "trust.i25": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i25.why": "Trying the handle tells it.",
+  "trust.i26": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i26.why": "Rings tell the age.",
+  "trust.i27": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i27.why": "The name itself is in the picture.",
+  "trust.i28": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i28.why": "For this question she had to be there and listen.",
+  "trust.i29": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i29.why": "All of it is there, and nothing was cut.",
+  "trust.i30": "Which of these is the best reason to trust the source on this question? Tap one. Then tap the check mark.",
+  "trust.i30.why": "New moons are still being found, so the date matters."
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "title": "I, here, now",
+  "intro": "You are learning about words such as “I” and “today.” What they pick out changes, by a fixed rule.",
+  "errors": {
+    "counts-from-the-reader": {
+      "means": "You live in your own today, so it is easy to count from there.",
+      "next": "Mark on a line the day on which it was said or written."
+    },
+    "one-day-off": {
+      "means": "It is easy to count the starting day as well.",
+      "next": "Say the days aloud, beginning with the next one."
+    },
+    "other-direction": {
+      "means": "“Tomorrow” and “yesterday” can get swapped.",
+      "next": "Draw an arrow: forward for tomorrow, back for yesterday."
+    },
+    "taken-for-rule-word": {
+      "means": "A small word that changes what it picks out can seem to need only speaker, place and time.",
+      "next": "Ask: could you still be unsure what is meant, though you know all three?"
+    },
+    "taken-for-hint-word": {
+      "means": "The speaker might point as well, so a hint can seem to be needed.",
+      "next": "Ask: would it be clear without looking?"
+    },
+    "taken-for-fixed-word": {
+      "means": "In one sentence it can be quite clear what is meant.",
+      "next": "Let somebody else say it, in another place, next week."
+    }
+  },
+  "tasks": {
+    "which-day-was-meant": {
+      "title": "Which day was meant?",
+      "about": "This checks whether you count from the day something was said or written."
+    },
+    "rule-hint-or-fixed": {
+      "title": "Rule, hint or fixed?",
+      "about": "This checks what settles what a word picks out."
+    },
+    "message-in-a-bottle": {
+      "title": "Message in a bottle",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A message with no name, place or date: {m}",
+      "say": "Underline each word that picks out something else when somebody else says or reads it.\nMark each: rule word (speaker, place, time) or hint word (needs a finger or a glance).\nA stranger finds it a year later. What is lost?\nIdeas: {x}\nRewrite it so the stranger understands, with made-up names, places and dates.\nWhy do we still use the short words?",
+      "watch": [
+        {
+          "see": "If your new text still has “today” or “here” in it:",
+          "means": "A date beside such a word does not fix it.",
+          "next": "Put the date in the place of the word."
+        },
+        {
+          "see": "If you missed “was,” “has” or “will”:",
+          "means": "Verb tense moves with the time of speaking too.",
+          "next": "Ask: since when, and until when?"
+        },
+        {
+          "see": "If you used a real address:",
+          "means": "A made-up one does the same job.",
+          "next": "Change it."
+        },
+        {
+          "see": "If you think the short words are bad:",
+          "means": "Between people side by side they are quicker and clearer.",
+          "next": "Say your long version to somebody standing next to you."
+        }
+      ],
+      "values": {
+        "who is I, where is here, which day, who is he?\nfor example: “I, Ada Roy, have been on the island north of Port Lin since May 3 ...”": "Who is “I,” where is “here,” which day, who is “he”?\nFor example: “I, Ada Roy, have been on the island north of Port Lin since May 3 ...”",
+        "who, behind which hill, seen from where, when, what?": "Who? Behind which hill? Seen from where? When? What?",
+        "who is you, what is this, which week, where?": "Who is “you”? What is “this”? Which week? Where?",
+        "in where, which day, what thing, who is I?": "In where? Which day? What thing? Who is “I”?"
+      }
+    },
+    "i-am-not-here-now": {
+      "title": "I am not here",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A sentence that works in a strange way: {s}",
+      "say": "Write the usual rules: what do “I,” “here,” “now” and “today” pick out?\nUse them for the moment the sentence was made. Then for the moment it is read or heard.\nWhich is meant? How can you tell?\nIdeas: {x}\nA riddle: is the rule different here, or does the machine just let someone speak later? Write a reason for each.\nMake a sign that turns false if it is carried away.",
+      "watch": [
+        {
+          "see": "If you found the sentence simply wrong:",
+          "means": "Everybody understands it.",
+          "next": "Write what a listener takes from it."
+        },
+        {
+          "see": "If you are sure that the rule is different here:",
+          "means": "Thinkers have proposed both answers.",
+          "next": "Write what the other side would say."
+        },
+        {
+          "see": "If only “here” or only “now” gave trouble:",
+          "means": "Look at each word by itself.",
+          "next": "Make a table: the word, when it was made, when it is read."
+        },
+        {
+          "see": "If your sign stays true everywhere:",
+          "means": "Then it has no moving word in it.",
+          "next": "Put in “here,” “today” or “this door.”"
+        }
+      ],
+      "values": {
+        "now could be the time of the call, not of the recording": "“Now” could be the time of the call, not of the recording.",
+        "ten minutes from when? the writer's now is not on the sign": "Ten minutes from when? The writer's “now” is not on the sign.",
+        "today: the reader's day; am looking: the writer's day; two nows in one letter": "“Today” is the reader's day. “Am looking” is the writer's day. Two nows in one letter.",
+        "you and here fit whoever stands before it, as long as nobody moves the map": "“You” and “here” fit whoever stands there, as long as nobody moves the map."
+      }
+    }
+  },
+  "lines": {
+    "g1.i1": "On which day does the boat leave? Tap one. Then tap the check mark.",
+    "g1.i1.why": "Lena wrote it on Tuesday, and the day after that is Wednesday.",
+    "g1.i2": "On which day did Kofi find the key? Tap one. Then tap the check mark.",
+    "g1.i2.why": "He spoke on Friday. His yesterday was Thursday.",
+    "g1.i3": "For which day was the note meant? Tap one. Then tap the check mark.",
+    "g1.i3.why": "Today in the note is the day on which it was written: Thursday.",
+    "g1.i4": "On which day will they bake? Tap one. Then tap the check mark.",
+    "g1.i4.why": "From Thursday one goes two days on: Saturday.",
+    "g1.i5": "On which day did it snow? Tap one. Then tap the check mark.",
+    "g1.i5.why": "From Thursday one goes two days back: Tuesday.",
+    "g1.i6": "On which day is the visit? Tap one. Then tap the check mark.",
+    "g1.i6.why": "Three days after Friday is Monday. The day of listening does not count.",
+    "g1.i7": "On which day did Rosa see the comet? Tap one. Then tap the check mark.",
+    "g1.i7.why": "Tonight is the night of the writing: Tuesday.",
+    "g1.i8": "On which day is the game? Tap one. Then tap the check mark.",
+    "g1.i8.why": "Tomorrow was the day after Monday. One day later than that is Wednesday.",
+    "g1.i9": "On which day does the boat leave? Tap one. Then tap the check mark.",
+    "g1.i9.why": "Lena wrote it on Sunday, and the day after that is Monday.",
+    "g1.i10": "On which day did Kofi find the key? Tap one. Then tap the check mark.",
+    "g1.i10.why": "He spoke on Thursday. His yesterday was Wednesday.",
+    "g1.i11": "For which day was the note meant? Tap one. Then tap the check mark.",
+    "g1.i11.why": "Today in the note is the day on which it was written: Friday.",
+    "g1.i12": "On which day will they bake? Tap one. Then tap the check mark.",
+    "g1.i12.why": "From Monday one goes two days on: Wednesday.",
+    "g1.i13": "On which day did it snow? Tap one. Then tap the check mark.",
+    "g1.i13.why": "From Wednesday one goes two days back: Monday.",
+    "g1.i14": "On which day is the visit? Tap one. Then tap the check mark.",
+    "g1.i14.why": "Three days after Wednesday is Saturday. The day of listening does not count.",
+    "g1.i15": "On which day did Rosa see the comet? Tap one. Then tap the check mark.",
+    "g1.i15.why": "Tonight is the night of the writing: Monday.",
+    "g1.i16": "On which day is the game? Tap one. Then tap the check mark.",
+    "g1.i16.why": "Tomorrow was the day after Saturday. One day later than that is Monday.",
+    "g1.i17": "On which day does the boat leave? Tap one. Then tap the check mark.",
+    "g1.i17.why": "Lena wrote it on Thursday, and the day after that is Friday.",
+    "g1.i18": "On which day did Kofi find the key? Tap one. Then tap the check mark.",
+    "g1.i18.why": "He spoke on Monday. His yesterday was Sunday.",
+    "g1.i19": "For which day was the note meant? Tap one. Then tap the check mark.",
+    "g1.i19.why": "Today in the note is the day on which it was written: Tuesday.",
+    "g1.i20": "On which day will they bake? Tap one. Then tap the check mark.",
+    "g1.i20.why": "From Saturday one goes two days on: Monday.",
+    "g1.i21": "On which day did it snow? Tap one. Then tap the check mark.",
+    "g1.i21.why": "From Friday one goes two days back: Wednesday.",
+    "g1.i22": "On which day is the visit? Tap one. Then tap the check mark.",
+    "g1.i22.why": "Three days after Sunday is Wednesday. The day of listening does not count.",
+    "g1.i23": "On which day did Rosa see the comet? Tap one. Then tap the check mark.",
+    "g1.i23.why": "Tonight is the night of the writing: Thursday.",
+    "g1.i24": "On which day is the game? Tap one. Then tap the check mark.",
+    "g1.i24.why": "Tomorrow was the day after Thursday. One day later than that is Saturday.",
+    "g1.i25": "On which day does the boat leave? Tap one. Then tap the check mark.",
+    "g1.i25.why": "Lena wrote it on Wednesday, and the day after that is Thursday.",
+    "g1.i26": "On which day did Kofi find the key? Tap one. Then tap the check mark.",
+    "g1.i26.why": "He spoke on Sunday. His yesterday was Saturday.",
+    "g1.i27": "For which day was the note meant? Tap one. Then tap the check mark.",
+    "g1.i27.why": "Today in the note is the day on which it was written: Sunday.",
+    "g1.i28": "On which day will they bake? Tap one. Then tap the check mark.",
+    "g1.i28.why": "From Wednesday one goes two days on: Friday.",
+    "g1.i29": "On which day did it snow? Tap one. Then tap the check mark.",
+    "g1.i29.why": "From Sunday one goes two days back: Friday.",
+    "g1.i30": "On which day is the visit? Tap one. Then tap the check mark.",
+    "g1.i30.why": "Three days after Saturday is Tuesday. The day of listening does not count.",
+    "g1.i31": "On which day did Rosa see the comet? Tap one. Then tap the check mark.",
+    "g1.i31.why": "Tonight is the night of the writing: Friday.",
+    "g1.i32": "On which day is the game? Tap one. Then tap the check mark.",
+    "g1.i32.why": "Tomorrow was the day after Friday. One day later than that is Sunday.",
+    "g2.r1": "I is whoever is speaking. No pointing is needed.",
+    "g2.r2": "It is the day before the one on which this is said.",
+    "g2.r3": "One only has to know when it was said.",
+    "g2.r4": "My goes with the one who speaks.",
+    "g2.r5": "One counts back from the day on which this is said.",
+    "g2.r6": "Now is the moment of speaking.",
+    "g2.r7": "The date on which it was said settles it.",
+    "g2.r8": "Me is the speaker, whoever that is.",
+    "g2.r9": "It is the month in which one speaks.",
+    "g2.r10": "The night that belongs to the day of speaking.",
+    "g2.r11": "It is the year after the one in which one speaks.",
+    "g2.r12": "Forty cakes lie there. One has to see where he points.",
+    "g2.r13": "Without a look or a finger nobody knows who.",
+    "g2.r14": "The room has many corners. A nod shows which.",
+    "g2.r15": "It is the one that is being held up.",
+    "g2.r16": "Twenty girls are singing. A glance tells which.",
+    "g2.r17": "In a full room one has to look at the person meant.",
+    "g2.r18": "A hand goes over the tray.",
+    "g2.r19": "Two hands show how big.",
+    "g2.r20": "It has to be shown.",
+    "g2.r21": "The sky is full. The hint is given in words.",
+    "g2.r22": "The usher looks at one man in the row.",
+    "g2.r23": "The name of the country picks out the same in every mouth.",
+    "g2.r24": "A full date does not move with the speaker.",
+    "g2.r25": "The number is the same everywhere and always.",
+    "g2.r26": "The name stays with her, whoever speaks.",
+    "g2.r27": "It is one and the same ocean, said in Lima or in Tokyo.",
+    "g2.r28": "It is the same tower, whoever says it and wherever.",
+    "g2.r29": "It is counted, not told from the speaker.",
+    "g2.r30": "One mountain, for speakers near and far.",
+    "g2.r31": "It fits the same figures, whoever says it.",
+    "g2.r32": "The name has been given to one planet.",
+    "g2.r33": "It is the same language for everybody.",
+    "g2": "Look at the word in capitals. What settles what it picks out? Tap one. Then tap the check mark.",
+    "g2.r": "who speaks, where and when: that is enough",
+    "g2.h": "a hint of the speaker, such as pointing, is needed too",
+    "g2.f": "it stays the same, whoever says it and when"
+  }
+}

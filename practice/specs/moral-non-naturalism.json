@@ -1,0 +1,898 @@
+{
+ "topic": "moral-non-naturalism",
+ "learner": "self",
+ "understand": {
+  "q": "why might goodness be something that no science can find, and still be real?",
+  "view": "moral non-naturalism: there are moral facts, and they are of their own kind; they are not the same as any fact of nature",
+  "open": "G. E. Moore's open question: name any fact of nature (it brings joy, it is useful); one can still sensibly ask “but is it good?”; with “he is a bachelor, but is he unmarried?” one cannot",
+  "know": "how do we know such facts? by thinking them through, as with truths about numbers; one answer: think about what a promise is, and you may see that it counts for something",
+  "reply": "reply of the naturalist: “it is H₂O, but is it water?” was once an open question too",
+  "puzzle": "the puzzle for the view: what sort of thing is such a fact, and why do careful people disagree about it?",
+  "twin": "moral-naturalism sees moral facts as facts of nature; the two views agree that there are moral facts"
+ },
+ "can": {
+  "settle": {
+   "claim": "recognize",
+   "does": "tells what would settle a question: words, observation, or neither"
+  },
+  "position": {
+   "claim": "explain",
+   "does": "tells the two kinds of belief in moral facts apart, and both from the denial"
+  },
+  "thinking": {
+   "claim": "explain",
+   "does": "compares a moral truth with a truth about numbers"
+  },
+  "sides": {
+   "claim": "produce",
+   "does": "argues an open question from both sides"
+  }
+ },
+ "errors": {
+  "lets-the-words-decide": {
+   "looks": "says that the words settle it",
+   "suggests": "the first part sounds so certain that the second seems to follow",
+   "next": "ask: could somebody say yes to the first part and no to the second?"
+  },
+  "sends-you-to-look": {
+   "looks": "says that looking would settle it",
+   "suggests": "the question sounds like a plain question of fact",
+   "next": "imagine that you have looked at everything: is there still something to ask?"
+  },
+  "says-that-it-stays-open": {
+   "looks": "says that it stays open",
+   "suggests": "you do not know the answer now, and that feels like an open question",
+   "next": "ask: is there a test, a ruler or a person to ask who could close it?"
+  },
+  "sets-them-apart": {
+   "looks": "hears a non-naturalist",
+   "suggests": "the sentence says that something is no fact of science, and that alone is not enough",
+   "next": "ask: does the speaker still believe that there is a moral truth?"
+  },
+  "counts-them-as-nature": {
+   "looks": "hears a naturalist",
+   "suggests": "people, groups or nature are mentioned",
+   "next": "ask: does the speaker say that there is a moral truth, and that one can find it by observing?"
+  },
+  "gives-the-facts-up": {
+   "looks": "hears somebody who gives moral facts up",
+   "suggests": "the speaker denies something, but perhaps only that science can find it",
+   "next": "ask: does the speaker deny the fact, or only one way to it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-would-settle-it",
+   "can": "settle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "opn",
+    "groups": {
+     "w": "the words alone",
+     "l": "looking, measuring or asking around",
+     "o": "not the words, and no observation either: one can still sensibly ask"
+    },
+    "items": [
+     {
+      "t": "He is a bachelor. But is he unmarried?",
+      "g": "w",
+      "w": "r1",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "Granted, this figure is a square. Does it have four corners?",
+      "g": "w",
+      "w": "r2",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "She is my grandmother, I know that. Is she the mother of one of my parents, though?",
+      "g": "w",
+      "w": "r3",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The glass is completely empty. Could there still be a little juice in it?",
+      "g": "w",
+      "w": "r4",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "They won the match, all right. I only wonder whether the other side lost it.",
+      "g": "w",
+      "w": "r5",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "It is ten o'clock now. Is it later than nine?",
+      "g": "w",
+      "w": "r6",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The knot is untied. Is it still tied?",
+      "g": "w",
+      "w": "r7",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "Yes, all the plates are broken. And this plate here, one of them, is that broken too?",
+      "g": "w",
+      "w": "r8",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "Everybody agrees that the twins were born at the same birth. Do they have the same mother?",
+      "g": "w",
+      "w": "r9",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "You have told me that the lake is frozen over. Is there ice on it?",
+      "g": "w",
+      "w": "r10",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The race ended in a tie between Kim and Leo. Was Kim faster than Leo?",
+      "g": "w",
+      "w": "r11",
+      "e": {
+       "l": "sends-you-to-look",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "He is a bachelor, I know. Is he at home, though?",
+      "g": "l",
+      "w": "r12",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "This figure is a square. Is it larger than the one on the next page?",
+      "g": "l",
+      "w": "r13",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The soup is hot, no doubt. Is it salty too?",
+      "g": "l",
+      "w": "r14",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "She is my grandmother. But can she swim?",
+      "g": "l",
+      "w": "r15",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The song makes people feel cheerful. Do they still feel so an hour later?",
+      "g": "l",
+      "w": "r16",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "Everybody enjoys the game. Do the losers enjoy it as much as the winners?",
+      "g": "l",
+      "w": "r17",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The rule has cut the noise. Are the pupils learning more now?",
+      "g": "l",
+      "w": "r18",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The bridge holds ten tons. Would it hold twelve?",
+      "g": "l",
+      "w": "r19",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "Most people in town approve of the plan. Do those who live by the river approve of it as well?",
+      "g": "l",
+      "w": "r20",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The medicine is bitter, that much is sure. Does it help against the cough?",
+      "g": "l",
+      "w": "r21",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The custom is old, all say so. Is it older than the church?",
+      "g": "l",
+      "w": "r22",
+      "e": {
+       "w": "lets-the-words-decide",
+       "o": "says-that-it-stays-open"
+      }
+     },
+     {
+      "t": "The joke made nearly everybody laugh. I still ask myself: was it all right to tell it?",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "You have shown that the plan gives the most people the most joy. Is it also a good plan?",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "The law allows it, I have read the page. But ought one to do it?",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "Everybody in the club agreed. So much is certain. Was the decision fair?",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "Our feelings of guilt were formed in a long past, because they helped groups to survive. Should we follow them?",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "She did what most people in her place would have done. Did she do the right thing?",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "It is a fact that he kept the money because he needed it. Does that make it fair?",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "All our people have done so for a thousand years. Is it a good custom?",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "He told the truth, and it hurt her: both of them say so. Would it have been better to keep silent?",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "This helps the group to stick together. You have proved it. Yet is sticking together good, whatever for?",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     },
+     {
+      "t": "Every wish of his has come true. Has he lived well?",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "w": "lets-the-words-decide",
+       "l": "sends-you-to-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-of-nature-or-not",
+   "can": "position",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pos",
+    "groups": {
+     "n": "a non-naturalist: there are moral facts, and they are of their own kind",
+     "t": "a naturalist: there are moral facts, and they are facts of nature",
+     "x": "neither of them: there are no such facts apart from our opinions or feelings"
+    },
+    "items": [
+     {
+      "t": "No measuring device will ever show goodness. It is real all the same.",
+      "g": "n",
+      "w": "r1",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "That one should keep a promise can be understood as one understands that 7 is odd: by thinking, not by looking.",
+      "g": "n",
+      "w": "r2",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Good is good. One cannot take it apart into something simpler.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "List every fact that a scientist could find about the deed. Its wrongness is not on the list, and yet it was wrong.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Fairness is no feeling and no custom. It is a truth, and no experiment leads there.",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Psychology tells us what people want. What is worth wanting is another truth, which it does not study.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "“Good” does not mean “pleasant,” and it does not mean “useful” either. It names something that no other word replaces.",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "I see at once, when I think it through, that thanks are owed for help. This is knowledge, though it is not a report from the senses.",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Everyone could be wrong about right and wrong. And no laboratory could tell us so; only better reflection could.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Numbers have no weight and no color, and still there are truths about them. So it is with duties.",
+      "g": "n",
+      "w": "r10",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "You explain to me how kindness came about in the course of time. That it is right to be kind is another matter, and just as true.",
+      "g": "n",
+      "w": "r11",
+      "e": {
+       "t": "counts-them-as-nature",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Goodness is what makes lives go better, and how lives go can be studied.",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Wrongness is a part of the world, as illness is. One can recognize it by what it does to people.",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "One day we may say “good is this,” as we say “water is H₂O,” after long research.",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Whoever wants to know what is right should look closely at what lets people flourish.",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "A good person is like a good oak: it has what its kind needs. Biology and daily life show what that is.",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "The word “fair” picks out a pattern in how people deal with each other. With enough patience one could count it.",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "There is nothing mysterious about moral truth. It lies in the joys and sufferings that anyone can observe.",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Moral claims are tested as others are: we act on them, see what comes of it and correct ourselves.",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "That cruelty is wrong is a truth about what cruelty does to living beings. We know it from experience.",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "What people need in order to trust each other does not depend on opinions. It can be found out, and it is what “right” is about.",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "Ethics is a science still in its childhood. Its subject is well-being.",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "n": "sets-them-apart",
+       "x": "gives-the-facts-up"
+      }
+     },
+     {
+      "t": "“Good” is a cheer with a dictionary entry.",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "What is right is what I am for. Tomorrow it may be something else.",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "Look into nature or beyond it: you will find no duties anywhere.",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "People have invented right and wrong, and each people has invented its own.",
+      "g": "x",
+      "w": "r26",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "When two people quarrel about fairness, nobody is mistaken. They only feel differently.",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "Moral talk aims at truths, and there are none to hit.",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "Whatever our town honors is right here, for the simple reason that we honor it.",
+      "g": "x",
+      "w": "r29",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "We do not discover values. We put them there, as one hangs pictures on a bare wall.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "Right and wrong are like fashion: in one year this, in another year that, and never mistaken.",
+      "g": "x",
+      "w": "r31",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "To call an act wrong is to shake one's head in words.",
+      "g": "x",
+      "w": "r32",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     },
+     {
+      "t": "“It is unjust” tells you where somebody stands. There is nothing else to know about it.",
+      "g": "x",
+      "w": "r33",
+      "e": {
+       "n": "sets-them-apart",
+       "t": "counts-them-as-nature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "known-without-looking",
+   "can": "thinking",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“If Ana is taller than Ben and Ben is taller than Kim, then Ana is taller than Kim.”",
+      "d": "If somebody has gone out of the way to help you, you owe thanks."
+     },
+     {
+      "m": "“There is no largest whole number: one can always add 1.”",
+      "d": "A promise counts for something, even when nobody would notice that it was broken."
+     },
+     {
+      "m": "“An even number plus an even number is even.”",
+      "d": "Whoever has broken something by carelessness ought to help to repair it."
+     },
+     {
+      "m": "“A whole pie is larger than a slice of it.”",
+      "d": "It is unfair to give two people different rules for no reason at all."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "sentence 1: {m}\nsentence 2: {d}",
+   "ask": "sentence 1: how do you know it? did you have to look at the world for it? | sentence 2: think it through slowly, with one example; do you see that it is so? how sure are you? | many non-naturalists hold: both are known by thinking, and both are true whatever anybody feels | write two points in which the sentences are alike | write two points in which they differ (think of proof, of exceptions, of people who disagree) | write one sentence for and one against the comparison with numbers",
+   "watch": [
+    {
+     "see": "you find sentence 2 much less certain",
+     "means": "critics say so too: here thoughtful people disagree more often",
+     "next": "write what a defender would answer: people also make mistakes in arithmetic"
+    },
+    {
+     "see": "you think of an exception to sentence 2",
+     "means": "a duty may still count, although a stronger one can outweigh it",
+     "next": "write “it always counts for something” in place of “always”"
+    },
+    {
+     "see": "you say: “I was taught that”",
+     "means": "you were taught arithmetic too",
+     "next": "ask whether you now see it for yourself"
+    },
+    {
+     "see": "you cannot say how you know sentence 1",
+     "means": "that is common; it helps to try the opposite",
+     "next": "suppose that it were false: what would go wrong?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-sides-of-an-open-question",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "“Good” is what brings the most joy.",
+      "q": "I know that it brings the most joy, but is it good?"
+     },
+     {
+      "n": "“Right” is what most people approve of.",
+      "q": "I know that most people approve of it, but is it right?"
+     },
+     {
+      "n": "“Good” is what helps a group to last.",
+      "q": "I know that it helps the group to last, but is it good?"
+     },
+     {
+      "n": "“Fair” is what the rules allow.",
+      "q": "I know that the rules allow it, but is it fair?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a proposal: {n}\nMoore's question: “{q}”",
+   "ask": "ask the question aloud; does it sound silly, like “he is a bachelor, but is he unmarried?”, or does it sound real? | find a small case in which one would really ask it | now play two roles, three sentences each | role 1, non-naturalist: the question is real, so the two are not the same thing | role 2, naturalist: “It is H₂O, but is it water?” was also a real question once, and yet they are the same thing | which reply does role 1 still have? | write down which side made you think harder, and why",
+   "watch": [
+    {
+     "see": "role 2 has nothing to say",
+     "means": "the naturalist has a good card with water",
+     "next": "begin with “A question can sound open because ...”"
+    },
+    {
+     "see": "role 1 only repeats that it sounds real",
+     "means": "that is the starting point, not the end",
+     "next": "add: with water, research closed the question; what could close it here?"
+    },
+    {
+     "see": "the question sounds silly to you",
+     "means": "then the proposal may be close to what you mean by the word",
+     "next": "try it on a case in which somebody gets hurt"
+    },
+    {
+     "see": "you cannot decide between the sides",
+     "means": "many who study this cannot either",
+     "next": "name the one point on which it hangs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which view is true": "never scored",
+  "prima facie duties and how to weigh them": "left out; moral-pluralism-values and moral-pluralism-incommensurability",
+  "God as the source": "neither side needs it here; moral-authority-and-justification",
+  "torture for the common good": "an option in the old quiz; gone"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-non-naturalism/"
+ ],
+ "lines": {
+  "opn": "somebody asks this. What would settle the question?",
+  "opn.w": "the first part already says it; whoever knows the words has the answer",
+  "opn.l": "the words leave it open, and an observation would close it",
+  "opn.o": "all the facts may be in, and the question of good or right goes on; this is what Moore calls an open question",
+  "opn.r1": "“bachelor” already means that he has never been married",
+  "opn.r2": "a figure without four corners would not be called a square",
+  "opn.r3": "this is what “grandmother” says",
+  "opn.r4": "completely empty means that nothing is left",
+  "opn.r5": "in a match with two sides, one winning is the other losing",
+  "opn.r6": "the order of the hours tells it",
+  "opn.r7": "“untied” says no",
+  "opn.r8": "“all” leaves out none",
+  "opn.r9": "the word “twins” carries that",
+  "opn.r10": "“frozen over” means covered with ice",
+  "opn.r11": "a tie says that neither was",
+  "opn.r12": "ring the bell",
+  "opn.r13": "a ruler tells you",
+  "opn.r14": "taste it",
+  "opn.r15": "ask her",
+  "opn.r16": "ask them after an hour",
+  "opn.r17": "a survey can find out",
+  "opn.r18": "compare the tests from before and after",
+  "opn.r19": "test or calculate it",
+  "opn.r20": "ask the people by the river",
+  "opn.r21": "a careful trial shows it",
+  "opn.r22": "search the records",
+  "opn.r23": "the laughter is counted, and the question goes on",
+  "opn.r24": "one can grant the sum and still doubt",
+  "opn.r25": "the law is known, and the question is still a real one",
+  "opn.r26": "the votes are counted, and fairness can still be asked about",
+  "opn.r27": "even if we knew all about their origin, we could ask this",
+  "opn.r28": "what most people do is known, and it does not close the matter",
+  "opn.r29": "the reason is known, and one may still ask whether it is enough",
+  "opn.r30": "the age is certain, and its worth is another question",
+  "opn.r31": "every fact is on the table, and the weighing begins only now",
+  "opn.r32": "what it leads to is known, and its worth can still be doubted",
+  "opn.r33": "the wishes are ticked off, and the question still has a point",
+  "pos": "both naturalists and non-naturalists believe in moral facts. Who is speaking here?",
+  "pos.n": "it keeps moral facts and sets them apart from what science studies",
+  "pos.t": "it keeps moral facts and counts them among the things that can be observed",
+  "pos.x": "it gives up moral facts, or makes them out of opinions",
+  "pos.r1": "real, and out of the reach of instruments",
+  "pos.r2": "known by thinking, and still a truth",
+  "pos.r3": "goodness is a thing of its own kind",
+  "pos.r4": "the wrongness is a further truth",
+  "pos.r5": "truth, but not by experiment",
+  "pos.r6": "a second kind of truth beside science",
+  "pos.r7": "it cannot be replaced by a fact of nature",
+  "pos.r8": "knowledge without observation",
+  "pos.r9": "true or false apart from us, and found by reflection",
+  "pos.r10": "the comparison with numbers is typical",
+  "pos.r11": "where it comes from is nature, that it is right is not",
+  "pos.r12": "goodness is something that can be studied",
+  "pos.r13": "known by its effects, as an illness is",
+  "pos.r14": "a discovery in nature is expected",
+  "pos.r15": "look closely: observation decides",
+  "pos.r16": "goodness is read off the kind of living thing",
+  "pos.r17": "fairness is a pattern that can be observed",
+  "pos.r18": "the truth lies in what can be observed",
+  "pos.r19": "tested by experience",
+  "pos.r20": "from experience, about living beings",
+  "pos.r21": "independent of opinion, and it can be found out",
+  "pos.r22": "a science with something to observe",
+  "pos.r23": "a cheer states no fact",
+  "pos.r24": "one person's opinion makes it",
+  "pos.r25": "none of nature, none of another kind",
+  "pos.r26": "made by each people, not found",
+  "pos.r27": "no truth that one could miss",
+  "pos.r28": "the facts are denied",
+  "pos.r29": "the town's opinion makes it right",
+  "pos.r30": "the wall is bare: no facts without us",
+  "pos.r31": "fashion cannot be mistaken",
+  "pos.r32": "a gesture, no fact",
+  "pos.r33": "only the stand of the speaker is left"
+ }
+}

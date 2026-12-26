@@ -35,41 +35,63 @@ status: validated
 # Reading Nutrition Labels
 
 ## Core Idea
-Nutrition Facts labels report nutrient content per serving, not per package — the first step is always checking serving size and servings per container. The % Daily Value (%DV) benchmarks each nutrient against a 2,000-calorie reference diet: 5%DV is considered low, 20%DV is high. The ingredients list, ordered by weight, reveals added sugars and sodium even when the Nutrition Facts panel seems favorable. Comparing labels between similar products is one of the most practical decision-support tools available while shopping.
+A Nutrition Facts label gives numbers for one serving, not for the package. “%DV” compares an amount with a fixed yardstick, the Daily Value. “5% or less” is low, and “20% or more” is high. Low and high say how much, not good or bad. The list of ingredients goes by weight, the heaviest first. If you have an allergy, the list and the “Contains” line matter most.
 
 ## How It's Best Learned
-Compare labels on three versions of the same product (e.g., regular, reduced-fat, and 'natural' yogurt) and identify which is genuinely healthiest across multiple dimensions. Practice spotting added sugar under alternate names (dextrose, corn syrup, maltose). Calculate total sodium in a full meal by summing multiple packaged components.
+Take an invented label or any package at hand. Nothing is eaten, and no meal is added up.
+
+1. Find the serving size and the number of servings.
+2. Choose one line, such as “Sodium 460 mg, 20%.”
+3. Check the percent: 460 ÷ 2,300 × 100 = 20.
+4. Work the amount out for the whole package.
+5. Compare with a second package, both for 100 g.
+6. Read the ingredients. Which is the heaviest?
+7. Look for “Contains” and “May contain.”
+
+If you are stuck, start with the serving size, which is the key to every number. A label cannot tell you what you should eat. If you worry about food, talk to an adult you trust.
 
 ## Common Misconceptions
-- Low fat means low calorie — fat-free products often add sugar to compensate for lost palatability.
-- The first ingredient listed is the most prominent — for sugars added in multiple forms, the combined total may exceed the leading ingredient.
+- “The numbers are for the whole package.” They are for one serving, unless a second column says otherwise.
+- “The serving size tells me how much to eat.” It says what people usually eat at once, and it is no advice.
+- You may think “20% means that a fifth of the food is sodium.” It means a fifth of the Daily Value.
+- “No warning about nuts, so there are none.” “May contain” is voluntary, so ask the maker.
+- “All percents together must make 100.” Each line has a yardstick of its own.
+- “Low fat means low in everything.” It speaks of fat only.
 
 ## Questions
 
 ```yaml
-- question: "A bag of crackers lists 'Serving size: 16g (about 5 crackers), Servings per container: 7, Calories: 70 per serving.' You eat the whole bag. How many calories did you consume?"
+- question: "An invented bag of crackers has 7 servings, with 90 mg of sodium in each. How much sodium is in the bag?"
   type: multiple-choice
-  options: ["70", "280", "490", "560"]
+  options: ["90 mg", "97 mg", "630 mg", "700 mg"]
   answer: 2
-  explanation: "Total calories = calories per serving × servings per container = 70 × 7 = 490. Nutrition Facts report values per serving, not per package. Eating the entire bag means consuming all 7 servings. This is one of the most commonly missed calculations — the serving size and servings-per-container line must be read first before any other numbers mean anything."
+  explanation: "7 × 90 = 630. The label speaks of one serving, and the bag holds seven."
 
-- question: "A yogurt labeled 'fat-free' necessarily has fewer calories than the regular full-fat version of the same yogurt."
+- question: "If a package has no line “May contain peanuts,” you can be sure that no traces are in it."
   type: true-false
   answer: false
-  explanation: "When fat is removed from a product, manufacturers often add sugar, starches, or thickeners to restore flavor and texture. These additions contribute calories, so the fat-free version may have a similar or higher calorie count than the full-fat version. The front-of-package 'fat-free' claim tells you only about fat content — you must compare the full Nutrition Facts panel to assess total calories."
+  explanation: "Such warnings are voluntary in the United States. Peanuts as an ingredient must be named, but for traces you have to ask the maker."
 
-- question: "A cereal's ingredient list reads: 'Whole grain oats, sugar, corn syrup, honey, dextrose, oat flour, salt.' Sugar is listed second. Why might a nutrition expert still consider sugar the dominant ingredient?"
+- question: "Ingredients: oats, sugar, honey, corn syrup, salt. What do you know about the amounts, and what do you not know?"
   type: short-answer
-  answer: "Sugar appears in multiple forms — sugar, corn syrup, honey, and dextrose are all sweeteners. Their combined weight likely exceeds the weight of whole grain oats, but because each is listed as a separate ingredient, no single sugar entry appears at the top of the list."
-  explanation: "Ingredients are ranked individually by weight. Manufacturers can split sugar into several different forms, each in a smaller amount, so that each individual sweetener ranks lower on the list than the leading ingredient. This practice — sometimes called 'ingredient splitting' — means the listed order of individual ingredients can understate the true dominance of sugar. Adding all sweetener weights together reveals the actual proportion."
+  answer: "For example: By weight there are more oats than sugar, and more sugar than honey. You do not know how many grams of each there are."
+  explanation: "The list gives an order, not amounts. The line for added sugars gives grams."
 ```
 
 ## Explainer
 
-The Nutrition Facts label is one of the most information-dense tools available to consumers, but it only works if you read it in the right order. The very first thing to check is always the serving size and servings per container. Every number on the panel — calories, sodium, fat, everything — is reported per serving, not per package. A container of soup labeled "250 calories" may contain 2.5 servings, meaning you consume 625 calories if you eat the whole thing. Until you know the serving size, no other number on the label is interpretable.
+Read a label in this order: serving size, servings in the package, one line and then the ingredients.
 
-The % Daily Value (%DV) column benchmarks each nutrient against a 2,000-calorie reference diet. The practical shortcut: 5%DV or less is considered low for that nutrient; 20%DV or more is considered high. This lets you quickly assess whether a food is a meaningful source of, say, fiber (aim high) or sodium (aim low) without doing arithmetic. One important caveat: the 2,000-calorie reference is an average adult estimate. Children, athletes, and people with different metabolic needs have different baselines, so %DV is a rough guide, not a precision tool.
+Here is one example, the invented Alder lentil soup. A serving is 1 cup, and there are 2 servings. One serving has 460 mg of sodium, which is 20%. It has 7 g of fiber, 25%, and 2.7 mg of iron, 15%.
 
-The ingredients list operates on a different logic and catches what the Nutrition Facts panel can obscure. Ingredients are listed in descending order by weight, so the first ingredient is the most abundant by mass. This sounds straightforward, but two traps are common. First, sugars can appear under many names — corn syrup, dextrose, maltose, evaporated cane juice, fruit juice concentrate, honey — and each is listed separately. A product where no single sweetener ranks first may still be predominantly sweetened; you have to mentally sum all the sugar-derived entries. Second, "low fat" claims on the front of the package do not mean low calorie. Fat-free products frequently compensate for the lost richness and palatability of fat by adding sugar, modified starch, or other fillers, which restore calories even as fat grams drop.
+Where does 20% come from? 460 ÷ 2,300 × 100 = 20. The whole container has twice as much: 920 mg, which is 40%.
 
-Comparing labels between competing products is where this skill pays off most directly. When choosing between two yogurts, two breakfast cereals, or two pasta sauces, placing them side by side and checking serving size, calories, sodium, added sugars, and the ingredients list gives you a multi-dimensional picture that no individual marketing claim can provide. Treat the label as a specification sheet, not a health endorsement — and remember that the front of the package is advertising, while the back panel is regulated information.
+Now compare a second soup. It has 300 mg of sodium in a serving of 120 g. In 100 g that is 250 mg. Alder soup has 460 mg in 240 g, which is about 192 mg in 100 g. So the smaller number on the label belonged to the saltier soup.
+
+Daily Values are fixed amounts for comparing foods. They are no goal for you.
+
+“Includes 1 g added sugars” means that this 1 g is part of the total. Trans fat and total sugars have no %DV, and protein often has none.
+
+Ingredients stand in order of weight. In the United States nine allergens have to be named: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame. Look for them in the list, in parentheses or after “Contains.” “May contain” is voluntary, and other countries have other lists. If you have an allergy and a label is unclear or says “may contain,” do not eat it, and ask a grown-up.
+
+A label cannot tell you how a food tastes, what it costs, where it was grown or whether you should eat it.

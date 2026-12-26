@@ -1,0 +1,557 @@
+{
+ "topic": "surface-area-of-pyramids-and-cones",
+ "learner": "self",
+ "understand": {
+  "pyr": "surface of a pyramid: base and one triangle for each side of the base",
+  "cone": "surface of a cone: a circle πr² and a curved side πrl",
+  "slant": "l is the slant height, measured along the outside from the tip straight down a face; h goes straight up inside",
+  "right": "h and l belong to a right triangle: for a cone l² = h² + r²; for a square base take half a side in place of r",
+  "roll": "the side of a cone, rolled flat, is a sector with radius l; its arc is the way around the base"
+ },
+ "can": {
+  "pyr": {
+   "claim": "produce",
+   "does": "finds the surface of a square pyramid"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "finds the surface of cones and pyramids"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds slant heights, decides which faces count, finds slips"
+  },
+  "cone": {
+   "claim": "explain",
+   "does": "rolls sectors into cones and explains radius and slant height"
+  }
+ },
+ "errors": {
+  "takes-the-height-for-the-slant-height": {
+   "looks": "uses the height straight up where the slant height is needed",
+   "suggests": "the slanted faces are as high as the slant height",
+   "next": "which line lies on the surface?"
+  },
+  "takes-a-part-for-the-whole-surface": {
+   "looks": "counts only some of the faces",
+   "suggests": "each face to be covered counts once",
+   "next": "list the faces one by one"
+  },
+  "takes-the-edge-for-the-slant-height": {
+   "looks": "takes the edge up to the tip for the slant height",
+   "suggests": "the slant height ends in the middle of a side",
+   "next": "where does the line meet the base?"
+  },
+  "takes-the-slant-height-for-the-height": {
+   "looks": "uses the slant height where the height straight up is needed",
+   "suggests": "the volume needs the height at a right angle to the base",
+   "next": "which line stands straight up?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "counts-a-face-that-is-not-there": {
+   "looks": "counts a face that is missing or hidden",
+   "suggests": "count only what is asked for",
+   "next": "can you touch this face?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "looks": "scales an area or a volume like a length",
+   "suggests": "an area grows with the square of the lengths, a volume with the cube",
+   "next": "how many lengths are multiplied?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "forgets-to-check-the-slant-height": {
+   "looks": "works with lengths that cannot belong to one cone",
+   "suggests": "the slant height is longer than the radius and the height",
+   "next": "which of the three is the hypotenuse?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "square-and-four-triangles",
+   "can": "pyr",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "pyramidSurface"
+    ]
+   }
+  },
+  {
+   "id": "all-around-to-the-tip",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "coneSurface",
+     "pyramidSurface"
+    ]
+   }
+  },
+  {
+   "id": "which-height-which-faces",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sur",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cone: radius 3 cm, height 4 cm",
+      "a": "5 cm",
+      "no": {
+       "7 cm": "adds-the-sides",
+       "25 cm": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cone: radius 3 cm, height 4 cm",
+      "a": "15π square cm",
+      "no": {
+       "12π square cm": "takes-the-height-for-the-slant-height",
+       "7.5π square cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cone: radius 5 cm, slant height 9 cm",
+      "a": "70π square cm",
+      "no": {
+       "45π square cm": "takes-a-part-for-the-whole-surface",
+       "140π square cm": "takes-it-for-a-cylinder"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pyramid on a square with side 8 cm. Its slant height is 6 cm.",
+      "a": "96 square cm",
+      "no": {
+       "24 square cm": "counts-one-part-only",
+       "48 square cm": "halves-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pyramid on a square with side 8 cm. Its slant height is 6 cm.",
+      "a": "160 square cm",
+      "no": {
+       "96 square cm": "takes-a-part-for-the-whole-surface",
+       "256 square cm": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A pyramid on a square with side 10 cm. It is 12 cm high.",
+      "a": "13 cm",
+      "no": {
+       "15.6 cm": "takes-the-diameter-for-the-radius",
+       "22 cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A pyramid on a square with side 10 cm. It is 12 cm high.",
+      "a": "360 square cm",
+      "no": {
+       "340 square cm": "takes-the-height-for-the-slant-height",
+       "400 square cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A pyramid with a square base, edges of 6 cm at the bottom and 5 cm up to the tip",
+      "a": "4 cm",
+      "no": {
+       "5 cm": "takes-the-edge-for-the-slant-height",
+       "5.8 cm": "takes-the-longest-side-for-a-short-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The slant height and the height of a cone",
+      "a": "always the slant height",
+      "no": {
+       "always the height": "takes-the-slant-height-for-the-height",
+       "It depends on the cone.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A party hat is a cone without a bottom: radius 7 cm, slant height 20 cm.",
+      "a": "140π square cm",
+      "no": {
+       "189π square cm": "counts-a-face-that-is-not-there",
+       "280π square cm": "takes-it-for-a-cylinder"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pyramid stands on a figure with 5 sides.",
+      "a": "6",
+      "no": {
+       "5": "leaves-a-face-out",
+       "7": "counts-a-face-that-is-not-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The side of a cone is cut along a straight line from the rim to the tip and laid flat.",
+      "a": "a sector of a circle",
+      "no": {
+       "a triangle with straight sides": "goes-by-the-look",
+       "a full circle with a hole": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The side of a cone is laid flat. It is a sector.",
+      "a": "the slant height of the cone",
+      "no": {
+       "the radius of its base": "may-be-guessing",
+       "the height of the cone": "takes-the-height-for-the-slant-height"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The side of a cone is laid flat. It is a sector.",
+      "a": "the way around the base",
+      "no": {
+       "the slant height": "may-be-guessing",
+       "twice the slant height": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Half a disk of paper with radius 10 cm is rolled into a cone, edge to edge.",
+      "a": "5 cm",
+      "no": {
+       "10 cm": "may-be-guessing",
+       "20 cm": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The radius of a cone is 6 cm, its curved side has 60π square cm.",
+      "a": "10 cm",
+      "no": {
+       "5 cm": "halves-without-reason",
+       "8 cm": "takes-the-height-for-the-slant-height"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The slant height of a cone is doubled. The radius stays.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as large.": "uses-one-step-of-the-radius-too-few",
+       "It stays the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The slant height of a cone is doubled. The radius stays.",
+      "a": "It grows, but less than twice.",
+      "no": {
+       "It becomes exactly twice as large.": "takes-a-part-for-the-whole-surface",
+       "It becomes exactly 4 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A box with a square floor of 6 by 6 and walls 4 high has a roof: a pyramid with slant height 5. The floor counts, the ceiling does not.",
+      "a": "192",
+      "no": {
+       "156": "leaves-a-face-out",
+       "228": "counts-a-face-that-is-not-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Four triangles with three equal sides make a pyramid. Each triangle has 9 square cm.",
+      "a": "36 square cm",
+      "no": {
+       "27 square cm": "leaves-a-face-out",
+       "45 square cm": "counts-a-face-that-is-not-there"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pyramid and a cone have no top face.",
+      "a": "nothing, a point has no area",
+      "no": {
+       "the smallest of the faces": "may-be-guessing",
+       "a second base": "takes-it-for-a-cylinder"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A square pyramid: B is the base, P its perimeter, l the slant height",
+      "a": "B + P × l ÷ 2",
+      "no": {
+       "2B + P × l": "takes-it-for-a-cylinder",
+       "B × l ÷ 3": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want to paint a cone-shaped post that stands on the ground.",
+      "a": "the circle at the bottom",
+      "no": {
+       "the curved side": "may-be-guessing",
+       "the tip, all of it": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A roof is a pyramid on a square of 8 m by 8 m. Its slant height is 5 m.",
+      "a": "80 square m",
+      "no": {
+       "144 square m": "counts-a-face-that-is-not-there",
+       "160 square m": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: cone, r = 6, h = 8\nLine 2: side: π × 6 × 8 = 48π\nLine 3: circle: 36π\nLine 4: SA = 84π",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: cone, r = 5, h = 12\nLine 2: l² = 25 + 144 = 169\nLine 3: l = 13\nLine 4: SA = 25π + 65π = 90π",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "finds-the-wrong-slip",
+       "Line 4 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: square with side 6, slant height 7\nLine 2: one triangle: 6 × 7 = 42\nLine 3: four triangles: 168\nLine 4: SA = 36 + 168 = 204",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: square with side 10, height 12\nLine 2: l² = 10² + 12² = 244\nLine 3: l is about 15.6",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A pyramid stands on a rectangle of 6 by 10, its tip above the middle.",
+      "a": "no, only opposite ones do",
+      "no": {
+       "yes, they meet in one tip": "claims-more-than-is-given",
+       "no, all four are different": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A cone has a radius of 1 m and a slant height of 1 m.",
+      "a": "It is flat, its height is 0.",
+      "no": {
+       "Nothing, its surface is 2π square m.": "forgets-to-check-the-slant-height",
+       "It is a ball, not a cone.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "roll-a-cone",
+   "can": "cone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "120°",
+      "l": "9",
+      "r": "3",
+      "h": "8.5",
+      "m": "85"
+     },
+     {
+      "a": "216°",
+      "l": "10",
+      "r": "6",
+      "h": "8",
+      "m": "188"
+     },
+     {
+      "a": "144°",
+      "l": "10",
+      "r": "4",
+      "h": "9.2",
+      "m": "126"
+     },
+     {
+      "a": "240°",
+      "l": "9",
+      "r": "6",
+      "h": "6.7",
+      "m": "170"
+     }
+    ]
+   },
+   "materials": "paper, a compass, a protractor, a ruler, round-tip scissors, tape",
+   "setup": "draw a circle with a radius of {l} cm; cut out a sector with an angle of {a}",
+   "ask": "bet: will the cone be wider or narrower than a cone from half a disk? | roll the sector edge to edge, without overlap, and tape it | measure the radius of its base and its height straight up (about {r} cm and {h} cm) | where on the cone are the {l} cm of the sector? | check with the right triangle inside: {r}² + {h}² should be nearly {l}² | the arc of the sector became the way around the base: calculate both | how much paper is the side? π × {r} × {l}, about {m} square cm; compare with the area of the sector",
+   "watch": [
+    {
+     "see": "the cone is not round at the bottom:",
+     "means": "paper bends more easily after it was pulled over the edge of a table",
+     "next": "roll it by hand first, then tape"
+    },
+    {
+     "see": "the {l} cm were taken for the height:",
+     "means": "they lie along the outside",
+     "next": "hold a ruler straight up beside the cone"
+    },
+    {
+     "see": "the radius is smaller than given:",
+     "means": "the edges overlap",
+     "next": "tape them edge to edge"
+    },
+    {
+     "see": "the measured numbers fit together:",
+     "means": "a sector and a cone share two lengths: slant height and rim",
+     "next": "what happens to the height when the sector gets wider?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "slant height first, then surface, with fresh numbers": "solid gives the slant height; the list has six",
+  "volume": "volume-of-pyramids-and-cones"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cone",
+  "https://en.wikipedia.org/wiki/Pyramid_(geometry)"
+ ],
+ "lines": {
+  "sur.i1": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i1.why": "l² = 9 + 16 = 25.",
+  "sur.i2": "How large is its curved side, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i2.why": "π × 3 × 5. The slant height is 5 cm.",
+  "sur.i3": "How large is its whole surface, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i3.why": "The circle 25π and the side 45π.",
+  "sur.i4": "How large are its four triangles together? Tap one. Then tap the check mark.",
+  "sur.i4.why": "One triangle has 8 × 6 ÷ 2 = 24, four have 96.",
+  "sur.i5": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "sur.i5.why": "The square 64 and the triangles 96.",
+  "sur.i6": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i6.why": "Half a side is 5 cm: 5² + 12² = 169.",
+  "sur.i7": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "sur.i7.why": "The slant height is 13: 100 + 4 × 65.",
+  "sur.i8": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i8.why": "It cuts a face into two right triangles with 3 and 5: 25 − 9 = 16.",
+  "sur.i9": "Which is longer? Tap one. Then tap the check mark.",
+  "sur.i9.why": "It is the hypotenuse of a right triangle, the height is a leg.",
+  "sur.i10": "How much paper is it, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i10.why": "Only the side counts: π × 7 × 20.",
+  "sur.i11": "How many faces does it have? Tap one. Then tap the check mark.",
+  "sur.i11.why": "5 triangles and one base.",
+  "sur.i12": "Which shape is it? Tap one. Then tap the check mark.",
+  "sur.i12.why": "All points of the rim are equally far from the tip, so the edge is an arc.",
+  "sur.i13": "What is the radius of this sector? Tap one. Then tap the check mark.",
+  "sur.i13.why": "The tip becomes the center, and the rim is one slant height away.",
+  "sur.i14": "What is the arc of this sector as long as? Tap one. Then tap the check mark.",
+  "sur.i14.why": "The arc was the rim of the cone: 2πr.",
+  "sur.i15": "What is the radius of its base? Tap one. Then tap the check mark.",
+  "sur.i15.why": "The arc is 10π cm long, and 2πr = 10π gives r = 5.",
+  "sur.i16": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i16.why": "π × 6 × l = 60π, so l = 10. The height would be 8.",
+  "sur.i17": "What happens to its curved side? Tap one. Then tap the check mark.",
+  "sur.i17.why": "πrl has l once.",
+  "sur.i18": "What happens to its whole surface? Tap one. Then tap the check mark.",
+  "sur.i18.why": "The curved side doubles, the circle stays.",
+  "sur.i19": "How large is the outside, floor included? Tap one. Then tap the check mark.",
+  "sur.i19.why": "Floor 36, walls 24 × 4 = 96, roof 4 × 15 = 60.",
+  "sur.i20": "How large is its surface? Tap one. Then tap the check mark.",
+  "sur.i20.why": "The base is one of the four triangles.",
+  "sur.i21": "What do you count at the top? Tap one. Then tap the check mark.",
+  "sur.i21.why": "All faces meet in the tip.",
+  "sur.i22": "Which formula gives the whole surface? Tap one. Then tap the check mark.",
+  "sur.i22.why": "One base, and triangles with half of side × slant height each.",
+  "sur.i23": "What do you leave out? Tap one. Then tap the check mark.",
+  "sur.i23.why": "Nobody sees the bottom, and no brush gets there.",
+  "sur.i24": "How much roof is to be covered? Tap one. Then tap the check mark.",
+  "sur.i24.why": "4 × 8 × 5 ÷ 2.",
+  "sur.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i25.why": "The side needs the slant height: √(36 + 64) = 10. So 60π + 36π = 96π.",
+  "sur.i26": "What is true? Tap one. Then tap the check mark.",
+  "sur.i26.why": "π × 5 × 13 = 65π, and the circle has 25π.",
+  "sur.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i27.why": "A triangle is half of side × height: 21. SA = 36 + 84 = 120.",
+  "sur.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i28.why": "From the middle of the base to a side it is 5, not 10: l = 13.",
+  "sur.i29": "Do all four triangles have the same slant height? Tap one. Then tap the check mark.",
+  "sur.i29.why": "The tip is 3 away from the long sides and 5 from the short ones, seen from above.",
+  "sur.i30": "What is wrong with it? Tap one. Then tap the check mark.",
+  "sur.i30.why": "l² = h² + r² gives h = 0. The slant height must be longer than the radius."
+ }
+}

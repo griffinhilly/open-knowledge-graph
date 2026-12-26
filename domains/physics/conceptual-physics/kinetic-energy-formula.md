@@ -22,16 +22,22 @@ status: validated
 # Kinetic Energy: KE = ½mv²
 
 ## Core Idea
-Kinetic energy is the energy an object has because it is moving. The formula is KE = ½mv², where m is mass in kilograms and v is speed in meters per second. Because velocity is squared, doubling an object's speed quadruples its kinetic energy. This makes speed far more important than mass in determining kinetic energy. Kinetic energy is measured in joules.
+A moving thing has energy of motion, called kinetic energy. You find it as KE = ½ × mass × speed × speed, in joules. The speed counts twice: go twice as fast, and you have four times the energy. What stands still has none, however heavy it is.
 
 ## How It's Best Learned
-Calculate the kinetic energy of familiar objects (a thrown baseball, a moving car, a running person) and compare. Change the speed in the formula and see how dramatically kinetic energy increases. Discuss why car crash damage is so much worse at highway speeds compared to parking-lot speeds.
+1. Let a toy car roll from a low ramp onto a towel. Then start it four times as high.
+2. It comes in about twice as fast and gets about four times as far.
+3. For a sum, write three lines: speed × speed; then times the mass; then take half.
+4. Turn grams into kilograms first.
+5. To compare two things, work out mass × speed × speed. The half is the same for all.
+6. Stuck? Put in 1 kg, then 1, 2 and 3 m/s. Look at the row 0.5, 2 and 4.5 joules.
 
 ## Common Misconceptions
-- Doubling speed doubles kinetic energy. (Because of the v² in the formula, doubling speed actually quadruples kinetic energy.)
-- A heavier object always has more kinetic energy. (A light object moving fast can have more kinetic energy than a heavy object moving slowly.)
-- Kinetic energy is the same as momentum. (Momentum is p = mv, while kinetic energy is KE = ½mv². They have different formulas, different units, and behave differently.)
-- Objects at rest have kinetic energy because they have mass. (KE = ½mv²; if v = 0, then KE = 0. Mass alone does not give kinetic energy.)
+- “Twice the speed, twice the energy.” It is four times, since the speed is squared.
+- “The heavier one has more energy.” Only if it moves fast enough; at rest it has none.
+- “Square everything.” Only the speed is squared, not the mass or the half.
+- “A gain of 2 m/s always brings the same energy.” From 0 to 2 takes less than from 8 to 10.
+- “Energy of motion has a direction.” It has none. The same ball has as much to the left as to the right.
 
 ## Questions
 
@@ -54,12 +60,33 @@ Calculate the kinetic energy of familiar objects (a thrown baseball, a moving ca
 ```
 
 ## Explainer
-You already know from everyday experience that moving objects carry energy — a rolling bowling ball can knock down pins, a moving car can crumple a fender, and a thrown basketball can knock a drink off a table. Physics gives this energy a name: **kinetic energy**, from the Greek word for motion. The formula that quantifies it is **KE = ½mv²**.
+A rolling ball can push a box. A ball at rest cannot. The difference is **kinetic energy**, the energy of motion.
 
-Let us break this formula down. The **m** is mass in kilograms, and **v** is speed in meters per second. The **½** is just a constant that comes from the mathematics of how work and energy are related. The most important feature is the **v²** — velocity is squared. This means that speed has a far greater impact on kinetic energy than mass does.
+The rule is:
 
-Here is a concrete example. A 1,000 kg car moving at 10 m/s has KE = ½ × 1,000 × 10² = 50,000 J. Now double the speed to 20 m/s: KE = ½ × 1,000 × 20² = 200,000 J. The speed doubled, but the kinetic energy quadrupled. Triple the speed to 30 m/s and the kinetic energy goes up by a factor of nine, to 450,000 J. This is why speed limits exist and why highway collisions are so much more devastating than low-speed fender benders.
+KE = ½ × m × v²
 
-Compare this to momentum (p = mv), where doubling speed simply doubles momentum. The squared relationship in kinetic energy makes it a fundamentally different quantity. Two objects can have the same momentum but very different kinetic energies, or vice versa. Each quantity is useful in different situations — momentum for analyzing collisions, kinetic energy for analyzing energy transfers.
+Here m is the mass in kilograms and v is the speed in meters per second. The small 2 means speed × speed. The energy comes out in joules.
 
-Kinetic energy connects directly to the concept of **work**. The work-energy theorem states that the net work done on an object equals its change in kinetic energy. If you do 100 J of net work on a ball starting from rest, the ball ends up with 100 J of kinetic energy. This tight relationship between work and kinetic energy is one of the most useful tools in physics, allowing you to solve motion problems through energy methods instead of force-and-acceleration methods.
+**Where does it come from?** From the **work** that got the thing moving, the net force times the distance. Stopping it takes the same work back out.
+
+**A worked example.** A bike with its rider and load has 80 kg and rolls at 5 m/s.
+
+1. Speed × speed is 5 × 5 = 25.
+2. Half of the mass is ½ × 80 = 40.
+3. 40 × 25 = 1,000 J.
+
+Now it goes 10 m/s. Speed × speed is 10 × 10 = 100. 40 × 100 = 4,000 J. That is twice the speed and four times the energy.
+
+For 1 kg the energies make a row:
+
+- 1 m/s: 0.5 J
+- 2 m/s: 2 J
+- 3 m/s: 4.5 J
+- 4 m/s: 8 J
+
+**On the road** the brakes hold back with about the same force at both speeds. So four times the energy needs about four times the distance. A stop that takes 6 m at one speed takes 24 m at twice that speed. The driver’s reaction time adds more distance.
+
+**Mass** is a plain factor: twice the mass gives twice the energy.
+
+Do not mix this up with **momentum**, which is mass × velocity. Momentum has a direction and no square.

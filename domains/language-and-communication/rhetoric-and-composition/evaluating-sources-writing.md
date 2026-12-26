@@ -23,42 +23,67 @@ status: validated
 # Evaluating Sources for Academic Writing
 
 ## Core Idea
-Source evaluation involves assessing credibility (author expertise, bias, currency of information), relevance (connection to your specific claim), and reliability (evidence of rigorous research or peer review). Writers develop judgment about which sources strengthen their argument and which, despite being well-written, lack sufficient authority for academic composition. Evaluation happens throughout research as you discover contradictions or unexpected weaknesses in initially trusted sources.
+When you write, you decide for each source: use it plainly, use it and tell its limit, or leave it out. Use it plainly if it can know this and covers your claim. Tell its limit if it is old, small or one person’s view. Leave it out if it says nothing about the claim or nobody knows where it comes from. A small source can still carry a small claim.
 
 ## How It's Best Learned
-Evaluate the same topic using a peer-reviewed journal article, a recent news article, and a blog post. Assess each along multiple dimensions: author credentials, publication venue, presence of citations, and date. Compare your conclusions about source reliability.
+1. Write your claim.
+2. For each source, write who made it, when, and how they know.
+3. Compare it with the claim. Does it cover every word?
+4. Decide: plainly, with its limit, or not here.
+5. Put the limit in the sentence itself: how many, when, whose view.
+6. If no source covers the claim, make the claim smaller or go on looking.
+7. Read your sentence and open the source. Would a reader be surprised?
+
+If you are stuck, write “This source can show that …” and finish the sentence. You can check it alone or with a partner.
 
 ## Common Misconceptions
-- A peer-reviewed source is reliable for any claim I attach it to. (Peer review is a strong signal, not a guarantee. Studies can be retracted or contradicted, and a sound study may not address the specific claim you are making.)
-- Older sources should be avoided. (Currency matters for claims about current conditions. An older source can be the right choice for historical context, theory, or the original finding that later work builds on.)
-- A credible source is automatically a relevant one. (Credibility and relevance are separate questions. An expert's careful study can still fail to support the particular claim you need it for.)
-- Once I judge a source trustworthy, evaluation is finished. (Evaluation continues as research goes on. A source can lose standing when more rigorous work contradicts it.)
+- “A source is good or bad.” It is good for one claim and useless for another.
+- “An old source is worthless.” For what happened back then, it may be the best; else say the year.
+- “If I tell the limit, my text looks weak.” Readers trust a writer who says how far a number reaches.
+- “A page with many errors in spelling must be false.” It is a warning sign; check the facts themselves.
+- “If it is printed, I can use it.” A novel is printed as well.
 
 ## Questions
 
 ```yaml
-- question: "A peer-reviewed article from 2003 is highly credible but its data predates the phenomenon you're analyzing (social media influence on elections). What is the most accurate assessment of its usefulness?"
+- question: "Claim: “Pupils like the new library.” Source: a letter to the paper from one pupil. What do you do with it?"
   type: multiple-choice
   options:
-    - "It should be excluded entirely — outdated sources undermine credibility"
-    - "It may be highly relevant for historical context or theoretical framing, but inadequate as current evidence"
-    - "Its credibility overrides the currency problem — peer review is the strongest signal"
-    - "It can be used freely as long as you cite it correctly"
-  answer: 1
-  explanation: "Source evaluation requires distinguishing dimensions: this source may be credible (peer-reviewed) and reliable (sound methods) but low on relevance for current empirical claims. The right move is not exclusion but appropriate use — it may serve perfectly as theoretical background while you use more current sources for the empirical claims."
+    - "Leave it out, since it is only one letter"
+    - "Use it to show that all the pupils like it"
+    - "Use it, and say that one pupil wrote it"
+    - "Use it, and do not mention who wrote it"
+  answer: 2
+  explanation: "One pupil can say what one pupil thinks. That is worth something as long as the reader knows it. For “pupils” in general, you would have to ask many more."
 
-- question: "What does it mean to evaluate a source 'in relation to your specific claim' rather than in the abstract?"
+- question: "You watched one garden on two mornings and counted eleven sparrows. Write one honest sentence with this, and say what you would need for a bigger claim."
   type: short-answer
-  answer: "A source's usefulness depends on what you need it to do in your argument. The same source might be credible and relevant for one claim (e.g., background on a historical event) but irrelevant or misleading for another (e.g., current statistics). Evaluation always asks: does this source have the right kind of authority for this particular claim?"
-  explanation: "This is the key move beyond checklist evaluation. Good academic writers don't simply collect 'good' sources — they match the type and quality of evidence to the nature of each specific claim. A first-person account is invaluable for establishing lived experience; it's weak evidence for epidemiological claims. Matching evidence type to claim type is a sophisticated rhetorical judgment."
+  answer: "“On two mornings I counted eleven sparrows in one garden.” For “sparrows are common in our town,” I would need more gardens and more days."
+  explanation: "Number and place are in the sentence, so nobody is misled. And the count is still worth telling: it is a first sign."
 ```
 
 ## Explainer
 
-Source evaluation is not a checklist you run once — it is a judgment you refine continuously as you write. You already know from finding-and-evaluating-sources that not all sources are equal, and from source-credibility-assessment that credibility depends on expertise, transparency, and accountability. The next layer is learning to evaluate sources *in relation to your specific argument*, not in the abstract. A source that is perfectly credible for one claim may be useless or misleading for another, even on the same broad topic.
+You have looked at a source. Now you are writing. May it go in, and how?
 
-The three dimensions worth separating are **credibility**, **relevance**, and **reliability**. Credibility asks who is speaking and why you should trust them: Does the author have domain expertise? Is the publication venue peer-reviewed, institutionally accountable, or editorially selective? Does the source disclose its methods and funding? Relevance asks whether this source actually serves your argument: A 2005 study may be highly credible but irrelevant if your claim requires current data. A primary source is irreplaceable if you're making a textual claim, but a secondary synthesis may serve better if you need an overview. Reliability asks whether the evidence within the source is sound: Are claims supported? Are counterarguments addressed? Is the sample size or evidence base adequate?
+Here is a made-up example. Your claim is: “The new method helps beginners.” You have three sources.
 
-These three often come apart in practice, and that separation is where judgment enters. A newspaper article may be highly relevant to a claim about public opinion but unreliable as evidence of scientific consensus. A blog post by a recognized expert may be more credible than an anonymous institutional report, even though the blog lacks formal peer review. A peer-reviewed study from a prestigious journal may have been retracted or substantially challenged — currency matters. Part of your job as an academic writer is to account for these tensions explicitly: when you use a source with a known limitation, you acknowledge that limitation and explain why the source still earns its place.
+Source 1 is a test with nine beginners in Holt. It can know this, but nine is few. So use it, and tell its limit.
 
-Experienced writers also know that source evaluation is *recursive*. A source you initially trust may lose credibility when you discover it contradicts three more rigorous studies. A source you dismissed as too old may turn out to be the original finding that all later work builds on. Strong research involves tracking the conversation among sources: Do they cite each other? Where do they agree or diverge? Who is responding to whom? This conversation-mapping reveals the intellectual landscape of your topic and helps you position your argument within it, rather than simply piling up authorities. When you cite a source, you are implicitly vouching for it — your credibility as a writer is partly delegated to the sources you choose.
+Source 2 is a post that says “It works!!!” It gives no name and no test. Nobody can check it, so leave it out.
+
+Source 3 is an article on how the method was invented. It is well made, but it says nothing about whether the method helps. Leave it out here. For a paragraph on the history of the method, it would be just right.
+
+Now write the sentence.
+This is not honest: “Tests prove that it helps beginners.”
+This is honest: “In a test in Holt, nine beginners learned faster with it.”
+
+The limit is in the sentence: how many and where. It needs no “unfortunately.”
+
+Does your claim still stand? Not in full. Write “may help beginners,” or look for a larger test.
+
+Some sources you can use plainly. The club’s list of members tells the number of members. The poem itself tells the number of its lines.
+
+So the question is never only “Is this a good source?” It is also “What can it carry here?”
+
+For a last check, let a reader open your source. Would that reader be surprised? If so, change your sentence.

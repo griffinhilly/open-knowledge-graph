@@ -22,59 +22,86 @@ status: validated
 # Argument From Example
 
 ## Core Idea
-Argument from example uses specific instances to support a general claim, reasoning that if several examples share a characteristic, a broader category likely shares it too. This inductive approach is powerful because it grounds abstract claims in concrete detail that readers understand. Effective use requires choosing representative instances, providing sufficient examples, and explicitly connecting examples back to your claim. However, examples can mislead if selectively chosen or if they're exceptional rather than representative.
+With examples, one or a few cases are to stand for a whole group. Ask two things: are there enough, and are they like the rest? How they were picked decides this: by lot or by a rule is fair, only the best or nearest is not. A case that does not fit belongs in your text, and your claim must fit it too.
 
 ## How It's Best Learned
-Develop an argument for a claim you want to support. Gather 4-5 examples that support it. Then identify 3-4 possible counterexamples that might challenge it. Decide which examples are truly representative and how to address counterexamples.
+1. Write your claim, and say which group it is about.
+2. Make a rule for picking before you look. Take every third one, or draw names from a hat.
+3. Collect your cases, and count what fits and what does not.
+4. Ask who had no chance to be picked.
+5. Write the claim with the size of the count: “most,” “7 of 10” or “some.”
+6. Tell one typical example well.
+7. Give the case that does not fit one sentence.
+
+If you are stuck, ask: “Would somebody who wanted the opposite have picked the same ones?” You can ask yourself, or try the question on a partner.
 
 ## Common Misconceptions
-One striking example is not sufficient evidence; multiple examples increase persuasiveness. Another misconception is that examples from personal experience are automatically credible; the example's representativeness matters more than its vividness.
+- “A really striking example proves it.” Striking ones are often rare; that is why they strike us.
+- “I saw it myself, so it is typical.” You saw it for sure; whether it is typical is another question.
+- “More examples always help.” Forty from the same line at the opera still speak only for that line.
+- “A counterexample ruins my text.” It shows how far your claim goes.
+- “One example is never enough.” For “it can happen,” one is enough.
 
 ## Questions
 
 ```yaml
-- question: "A journalist writes: 'Charter schools improve student outcomes — I visited an exceptional charter school in Boston where students scored 20 points above the state average.' What is the primary logical weakness?"
+- question: "“People in Holt love opera. I asked forty of them, in the line at the opera house.” What is wrong with these examples?"
   type: multiple-choice
   options:
-    - "The argument is deductive rather than inductive, making the conclusion too strong for the evidence"
-    - "The example may not be representative — one high-performing school likely doesn't reflect the full range of charter school outcomes, many of which are average or below"
-    - "Personal visits are never acceptable as evidence in public policy arguments"
-    - "The example is too concrete — abstract statistical data would be more persuasive than a single case"
+    - "Forty people are too few to ask"
+    - "Those in that line are a special group"
+    - "One must never ask people for examples"
+    - "The people in the line may all have been lying"
   answer: 1
-  explanation: "This is the representativeness problem. Visiting one high-performing school is likely selecting an exceptional case, not a typical one — a form of cherry-picking that the Explainer calls the 'rhetorical form of hasty generalization.' One exceptional example cannot support a claim about charter schools generally. A strong argument from example would need multiple representative instances, acknowledge that many charter schools perform at or below average, and explain why the examples reflect the broader population."
+  explanation: "Whoever stands in that line likes opera already. Four hundred of them would be no better. Forty drawn by lot from the whole town would say much more."
 
-- question: "A writer has four personal anecdotes supporting a general claim. Which addition would most strengthen the argument?"
+- question: "Claim: “Every bridge on this river is of stone.” Six are, and the one at the harbor is of iron. What should the writer do?"
   type: multiple-choice
   options:
-    - "Adding emotional detail to each anecdote to make them more vivid and memorable"
-    - "Noting that the writer experienced these events firsthand, establishing personal authority"
-    - "Explicitly acknowledging counterexamples and explaining why they don't undermine the general pattern"
-    - "Adding a dictionary definition to anchor the claim in authoritative language"
+    - "Leave the harbor bridge out of the text"
+    - "Say that the harbor bridge is no real bridge"
+    - "Write “every bridge but the one at the harbor”"
+    - "Write that the bridges are made of iron"
   answer: 2
-  explanation: "Acknowledging counterexamples separates a strong argument from example from cherry-picking. When a writer engages with cases that don't fit the pattern and explains why they don't defeat the general claim, it demonstrates intellectual honesty and shows the reader the full picture was considered. This actually strengthens credibility. Vividness (option A) improves impact but not logical strength. Personal authority (option B) doesn't substitute for representativeness — the topic explicitly identifies this as a common misconception."
+  explanation: "The exception belongs in the claim. Leaving it out hides a fact, calling it no bridge is an excuse, and “made of iron” would be wrong for six of seven."
 
-- question: "A single, highly vivid personal example can be sufficient evidence for a general claim, especially if the experience was firsthand and emotionally compelling."
+- question: "One example can be enough to show that something is possible."
+  type: true-false
+  answer: true
+  explanation: "One loud, weak engine shows that a loud engine can be weak. For “most loud engines are weak,” one would not be enough."
+
+- question: "It is better not to mention a case that does not fit your claim."
   type: true-false
   answer: false
-  explanation: "Vividness and firsthand experience do not increase the logical sufficiency of a single example. One case — no matter how compelling — only establishes that this case exists, not that the pattern generalizes. The topic explicitly identifies this as a misconception: representativeness matters more than vividness. Sufficiency requires multiple examples, and representativeness requires that examples reflect the typical range of cases, not just memorable or convenient ones."
+  explanation: "A reader who knows the case will wonder why it is missing. Name it, and give your claim the size that still fits."
 
-- question: "A strong argument from example should avoid mentioning counterexamples, because acknowledging exceptions weakens the argument's persuasive force."
-  type: true-false
-  answer: false
-  explanation: "Acknowledging counterexamples strengthens an argument from example. Pretending exceptions don't exist makes an argument look cherry-picked and erodes audience trust. A writer who addresses contrary cases — explaining why they don't undermine the general pattern — demonstrates that the argument is honest and robust. The topic is explicit: 'a strong argument from example does not pretend counterexamples do not exist — it explains why they do not undermine the general pattern.'"
-
-- question: "What is the difference between an example being 'sufficient' and being 'representative,' and why do both properties matter independently?"
+- question: "You want to know if most recipes need salt. How do you pick ten recipes so that they can speak for the rest?"
   type: short-answer
-  answer: "Sufficiency is about quantity — enough examples that the pattern looks systematic rather than coincidental. One example raises the possibility of a pattern; three or four examples make it more credible; a larger consistent set begins to feel like genuine evidence. Representativeness is about quality — the examples genuinely reflect the broader population of cases the claim is about, not just exceptional or selectively chosen instances. An argument can fail on either dimension independently: many examples that are all cherry-picked (sufficient but not representative), or a single genuinely typical case (representative but not sufficient). Both are required for a strong inductive argument."
-  explanation: "These two properties correspond to two distinct failure modes: hasty generalization (too few examples) and cherry-picking (biased selection). Understanding them separately gives a clear diagnostic framework: when evaluating any argument from example, ask both 'How many?' and 'Of what kind?'"
+  answer: "I make a rule before I look, for example every twentieth recipe in a thick cookbook. Then I count and write how I picked them."
+  explanation: "With a rule you cannot choose the ones you like. And the group is clear: it is the recipes in this book, not all the recipes in the world."
 ```
 
 ## Explainer
 
-From inductive and deductive reasoning, you know that **inductive** arguments move from specific instances to general conclusions — they accumulate evidence rather than deriving conclusions from premises with logical necessity. From evidence and support, you know that claims require backing that is relevant, sufficient, and representative. From logical fallacies, you are familiar with **hasty generalization** — drawing a broad conclusion from too few or unrepresentative cases. Argument from example is inductive reasoning applied rhetorically: you present specific instances and invite the audience to generalize from them to a broader claim. Done well, it is one of the most persuasive forms of evidence; done poorly, it is a textbook hasty generalization.
+You say “for example” and hope that one case will speak for many. Can it?
 
-The structure is straightforward. State a general claim. Provide specific examples that instantiate it. Connect the examples back to the claim explicitly. "Universities that adopt need-blind admissions policies see a more economically diverse student body. Harvard, MIT, and Amherst all reported significant increases in first-generation college students after adopting need-blind admissions. This pattern suggests that admissions policy is a meaningful lever for improving economic access." The examples do not prove the claim the way a deductive proof proves its conclusion — there could be counterexamples, confounding factors, or sampling bias. But they make the claim more credible and more concrete than an unsupported assertion, grounding an abstract generalization in verifiable reality.
+Here is a made-up claim: “People in Holt read a lot.”
 
-The strength of an argument from example depends on two properties: **representativeness** and **sufficiency**. Representativeness means the examples genuinely reflect the broader population they are meant to illustrate. If your examples are exceptional — the three wealthiest, most prestigious universities in the country — they may not generalize to smaller, resource-constrained institutions facing different tradeoffs. This is the connection to hasty generalization: cherry-picking vivid or convenient examples is the rhetorical form of that fallacy. Sufficiency means providing enough examples that the pattern looks systematic rather than coincidental. One example raises the possibility of a pattern; three or four examples make it look more credible; a larger consistent set begins to feel like genuine evidence. The audience's threshold for "enough" depends on how surprising the claim is — an expected finding requires fewer examples than a counterintuitive one.
+A first try is: “My neighbor in Holt reads three books a week.” That is one person. Perhaps she is the only one.
 
-When evaluating or constructing an argument from example, apply four diagnostic questions. First: are these examples representative, or exceptional cases that happen to support the claim? Second: how many counterexamples exist, and are they acknowledged? A strong argument from example does not pretend counterexamples do not exist — it explains why they do not undermine the general pattern. Third: is the connection between the examples and the claim made explicit? Examples left uninterpreted allow readers to draw their own conclusions, which may not be the ones you intend. Fourth: could a different general claim explain the same examples equally well? If so, the examples underdetermine your specific conclusion, and you need to argue more directly for your interpretation. Argument from example is most powerful when it is honest about its inductive nature — "this pattern holds across the cases I have examined, and here is why I believe it generalizes" — rather than presenting examples as if they constituted logical proof.
+A second try is: “I asked forty people in the library.” Forty may be enough, but they are a special kind. Whoever is in the library reads.
+
+A third try is to draw a hundred addresses by lot and ask there. Now readers and others have the same chance.
+
+Suppose 63 of them read at least one book a month. Then you can write:
+“In Holt, about six of ten people we asked read a book each month.”
+
+The claim has become smaller and firmer.
+
+The neighbor can still come in: “One of them is Ms. Tamm, who reads three books a week.” She makes the number come alive. She does not prove it.
+
+What about the cases that do not fit? The other 37 read less. Say so.
+
+The size of a claim tells you what you need. For “it can happen,” one case is enough. For “most,” you need a fair pick. For “all,” there may be not one exception. If one turns up, make the claim fit it, or name the exception.
+
+Ask the same two things of every text with examples. How were these found? And who had no chance to be picked? The answers tell you how far the examples can carry the claim.

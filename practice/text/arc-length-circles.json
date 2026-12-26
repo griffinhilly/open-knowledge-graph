@@ -1,0 +1,187 @@
+{
+ "title": "Arc length",
+ "intro": "You are learning how far it is along a piece of a circle.",
+ "errors": {
+  "mixes-up-short-and-long-by-the-degrees": {
+   "means": "You went by the radius or the centimeters alone. The part of the circle decides, with about 57° as the border.",
+   "next": "If you know the angle, compare it with 57°. If you know only a length, you need the radius too."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "mixes-up-degrees-and-length": {
+   "means": "Degrees tell which part of the circle. A length tells how far.",
+   "next": "Ask whether the question means “which part” or “how far”."
+  },
+  "thinks-equal-angles-mean-equal-lengths": {
+   "means": "Equal angles give equal parts, but the circles can differ in size.",
+   "next": "Say what part it is, and of which circle."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took a value that is only close to the right one.",
+   "next": "Ask which value follows from the given facts, and which is only near it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "counts-one-part-only": {
+   "means": "You left out part of the way around the slice.",
+   "next": "Go around it: one straight side, the curve, and the other straight side."
+  }
+ },
+ "tasks": {
+  "along-the-curve": {
+   "title": "Along the curve",
+   "about": "This checks that you can work out the length of an arc."
+  },
+  "longer-than-the-radius": {
+   "title": "Longer than the radius",
+   "about": "This checks that you can compare an arc with the radius, or say that a fact is missing."
+  },
+  "how-far-around": {
+   "title": "How far around",
+   "about": "This checks that you can use arc length both ways and find slips."
+  },
+  "one-radius-of-string": {
+   "title": "One radius of string",
+   "materials": "paper, a compass, a ruler, a protractor, thin string or thread, round-tip scissors",
+   "setup": "Around one center, draw two circles with radius {r} cm and {s} cm. Draw one radius out to the outer circle.",
+   "say": "1. Cut a string as long as the small radius.\n2. Lay it along the small circle from the radius. Measure its central angle.\n3. Guess the angle for a string of the large radius on the large circle. Test it.\n4. How many such strings go around a circle?\n5. Draw 60° and 90° in the small circle. Calculate both arcs with π ≈ 3.14. Check: about {a} cm and {b} cm. Test with string.\n6. Explain without a formula why both circles gave the same angle.",
+   "watch": [
+    {
+     "see": "If your string gives an angle from 53° to 61°:",
+     "means": "A string slips on a curve, so a few degrees are normal.",
+     "next": "Lay a thicker thread on the line bit by bit."
+    },
+    {
+     "see": "If you expected 60°:",
+     "means": "A straight stick of one radius reaches 60°. The string follows the curve and gets less far.",
+     "next": "Lay a stick and a string side by side."
+    },
+    {
+     "see": "If you expected a larger angle on the larger circle:",
+     "means": "The string grew just as much as the circle.",
+     "next": "Say what part of the way around each string is."
+    },
+    {
+     "see": "If the angle and its reason are clear:",
+     "means": "You have met the idea behind radians, another unit for angles.",
+     "next": "Work out the degrees of an arc two radii long."
+    }
+   ],
+   "safety": "A compass has a sharp point, so close it when you finish. Put the string away, and never put it around a neck."
+  }
+ },
+ "lines": {
+  "rad": "Compare the length of the arc with the radius of its circle. What is true? Tap one. Then tap the check mark.",
+  "rad.less": "The arc is under 57°, so it is shorter than the radius.",
+  "rad.more": "The arc is over 58°, so it is longer than the radius.",
+  "rad.open": "The arc could be shorter or longer. A second fact is missing.",
+  "rad.w1": "(30/360) × 2 × 3.14 × 4 is about 2.1 cm.",
+  "rad.w2": "It is about 21 cm. The size of the circle does not matter here.",
+  "rad.w3": "An eighth of the way around is about 0.79 radii.",
+  "rad.w4": "(50/360) × 2 × 3.14 is about 0.87, on every circle.",
+  "rad.w6": "Each slice has 45°, so its crust is about 0.79 radii long.",
+  "rad.w7": "2 × 3.14 ÷ 10 is about 0.63 radii.",
+  "rad.w8": "The radius is 10 cm, and 9 cm is shorter.",
+  "rad.w9": "It turns 30°, and that is about half the length of the hand.",
+  "rad.w10": "Here 2π is about 6.3, and that is shorter than 9.",
+  "rad.w11": "(60/360) × 2 × 3.14 × 4 is about 4.2 cm.",
+  "rad.w12": "A quarter of the way around is about 1.57 radii.",
+  "rad.w13": "The chord is as long as the radius, and the arc is longer than its chord.",
+  "rad.w14": "It is about 3.14 radii long.",
+  "rad.w16": "Each slice has 72°, so its crust is about 1.26 radii long.",
+  "rad.w17": "2 × 3.14 ÷ 6 is about 1.05 radii.",
+  "rad.w18": "The radius is 8 cm, and 9 cm is longer.",
+  "rad.w19": "It turns 90°, and that is about 1.57 times the length of the hand.",
+  "rad.w20": "Here 3π is about 9.4, and that is longer than 9.",
+  "rad.w21": "On a small circle it is longer than the radius, on a large one shorter.",
+  "rad.w22": "Every arc from a tiny one up to the whole circle is possible.",
+  "rad.w23": "30° gives a shorter arc, 80° a longer one.",
+  "rad.w24": "5 cm is shorter than the radius, 7 cm longer.",
+  "rad.w25": "The radius is about 4.8 cm, but the arc is not given.",
+  "rad.w26": "40° gives a shorter arc, 70° a longer one.",
+  "rad.w27": "Minor means under 180°, so both are possible.",
+  "rad.w28": "The radius is 15 cm, but nobody tells how wide the slice is.",
+  "rad.w29": "One of them could have 20° or 100°.",
+  "rad.w30": "The radius is at least 5 cm. It could be 6 or 60.",
+  "arcl.i1": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i1.why": "A sixth of the way around 24π is 4π.",
+  "arcl.i2": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i2.why": "An eighth of the way around 20π is 2.5π.",
+  "arcl.i3": "How large is its angle? Tap one. Then tap the check mark.",
+  "arcl.i3.why": "The way around is 24π, and 6π is a quarter of it.",
+  "arcl.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "arcl.i4.why": "40° is a ninth. The way around is 36π, so the diameter is 36 and the radius 18.",
+  "arcl.i5": "How far is it around the whole circle? Tap one. Then tap the check mark.",
+  "arcl.i5.why": "An arc of 72° is a fifth, so the circle is 5 × 5 cm around.",
+  "arcl.i6": "About how much farther does the outer one run? Tap one. Then tap the check mark.",
+  "arcl.i6.why": "Half of 2π × 1 more is π, about 3.1.",
+  "arcl.i7": "How long is the way of the seat, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i7.why": "A sixth of the way around 6π is π.",
+  "arcl.i8": "How far does its tip go in 20 minutes, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i8.why": "20 minutes are a third of 30π.",
+  "arcl.i9": "About how far does the bicycle roll? Tap one. Then tap the check mark.",
+  "arcl.i9.why": "A quarter of 2 × 3.14 × 35, that is about 55.",
+  "arcl.i10": "About how much cord goes over it? Tap one. Then tap the check mark.",
+  "arcl.i10.why": "Half of the way around 10π is 5π.",
+  "arcl.i11": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcl.i11.why": "Three times the part of the same circle.",
+  "arcl.i12": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcl.i12.why": "Twice the way around, but half the part of it.",
+  "arcl.i13": "Which is longer? Tap one. Then tap the check mark.",
+  "arcl.i13.why": "A twelfth of 24π, and a sixth of 12π.",
+  "arcl.i14": "Which arc is longer, and which lengths show it? Tap one. Then tap the check mark.",
+  "arcl.i14.why": "80/360 of 18π is 4π, and 50/360 of 36π is 5π.",
+  "arcl.i15": "How far is it around the Earth by these numbers? Tap one. Then tap the check mark.",
+  "arcl.i15.why": "The full circle is 50 times 800 km.",
+  "arcl.i16": "How long is the way of its outer edge, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i16.why": "A third of the way around 2π is 2/3 π.",
+  "arcl.i17": "How long is the whole crust? Tap one. Then tap the check mark.",
+  "arcl.i17.why": "Eight equal crusts of 12 cm make the whole crust.",
+  "arcl.i18": "How far is it once around the slice, in terms of π? Tap one. Then tap the check mark.",
+  "arcl.i18.why": "The arc is 2π, and two radii of 6 cm belong to the border too.",
+  "arcl.i19": "How far do you run? Tap one. Then tap the check mark.",
+  "arcl.i19.why": "126/360 = 0.35, and 0.35 × 400 = 140.",
+  "arcl.i20": "About how large is the angle? Tap one. Then tap the check mark.",
+  "arcl.i20.why": "10 ÷ 62.8 is about 0.159, and that part of 360° is about 57°. A chord of one radius has 60°.",
+  "arcl.i21": "What does angle/360 tell? Tap one. Then tap the check mark.",
+  "arcl.i21.why": "360° is the whole circle, so the fraction is the part.",
+  "arcl.i22": "Which angle gives half of the way around? Tap one. Then tap the check mark.",
+  "arcl.i22.why": "180/360 = 1/2.",
+  "arcl.i23": "What is wrong with this sentence? Tap one. Then tap the check mark.",
+  "arcl.i23.why": "50° is the measure of the arc. A length is in cm or m.",
+  "arcl.i24": "What is true of chord and arc? Tap one. Then tap the check mark.",
+  "arcl.i24.why": "The chord is 7 cm, the straight way. The arc is about 7.3 cm.",
+  "arcl.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i25.why": "Take that part: 2/9 × 18π = 4π. An arc is never longer than the whole circle.",
+  "arcl.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i26.why": "The way around is 2 × π × 6 = 12π, so the arc is 3π.",
+  "arcl.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i27.why": "20 is the diameter. The way around is 20π, the arc 2π.",
+  "arcl.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcl.i28.why": "A sixth of the whole circle: 360 ÷ 6 = 60°.",
+  "arcl.i29": "What is true? Tap one. Then tap the check mark.",
+  "arcl.i29.why": "7 × 3.14 = 21.98, but π does not end after two decimals.",
+  "arcl.i30": "How many stones do you need at least? Tap one. Then tap the check mark.",
+  "arcl.i30.why": "150/360 of 12π is 5π, about 15.7 m. That is 31.4 stones, so buy 32."
+ }
+}

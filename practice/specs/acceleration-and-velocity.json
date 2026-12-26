@@ -1,0 +1,1031 @@
+{
+ "topic": "acceleration-and-velocity",
+ "learner": "self",
+ "understand": {
+  "what": "acceleration = change of velocity / time; how many m/s the velocity changes in each second",
+  "velocity": "speed together with its direction; so turning at steady speed is an acceleration too",
+  "unit": "m/s² means meters per second, each second",
+  "sign": "choose a plus direction; the sign of the acceleration tells which way the velocity changes; whether the thing gets faster depends on both signs",
+  "top": "at the top of a throw the velocity is zero for a moment, and the acceleration is still 10 m/s² downward"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "finds a velocity from the start and a steady acceleration"
+  },
+  "line2": {
+   "claim": "produce",
+   "does": "reads an acceleration from a table of times and velocities"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out acceleration, velocity or time"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "compares the directions of velocity and acceleration"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "finds from marks on a ramp that something gets faster and faster"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a false sentence about acceleration with one case"
+  }
+ },
+ "errors": {
+  "takes-the-end-for-the-change": {
+   "looks": "uses the last value as if it were the change",
+   "suggests": "a change is the end minus the start",
+   "next": "subtract the start first"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "multiplies-the-start-too": {
+   "looks": "multiplies the start as well",
+   "suggests": "the start is there only once",
+   "next": "first the gain, then add the start"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out what was there at the start",
+   "suggests": "the change is not the whole",
+   "next": "start with the first number, then add the change"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "ignores-the-direction": {
+   "looks": "leaves out the direction",
+   "suggests": "opposite directions have opposite signs",
+   "next": "choose one direction as plus"
+  },
+  "thinks-falling-speed-is-fixed": {
+   "looks": "lets it fall at one fixed speed",
+   "suggests": "10 is what it gains each second",
+   "next": "how fast after one second, and after two?"
+  },
+  "counts-the-way-down-too": {
+   "looks": "gives the time up and down",
+   "suggests": "only the way up was asked",
+   "next": "the top is where the velocity is 0"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "dir-as-s": {
+   "looks": "puts it under “the same way”",
+   "suggests": "a high speed or the word “forward” makes it seem so",
+   "next": "is it getting faster at this moment?"
+  },
+  "dir-as-o": {
+   "looks": "puts it under “the opposite way”",
+   "suggests": "it is about braking or falling, which sounds like against",
+   "next": "is it getting slower at this moment?"
+  },
+  "dir-as-z": {
+   "looks": "puts it under “acceleration is zero”",
+   "suggests": "the speed is steady, or zero for a moment",
+   "next": "does speed or direction change?"
+  },
+  "dir-as-q": {
+   "looks": "puts it under “at an angle: it turns”",
+   "suggests": "a curve or a ring is mentioned",
+   "next": "does the direction of the motion change?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "start-plus-gain",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "linear"
+    ],
+    "neg": 0
+   }
+  },
+  {
+   "id": "slope-is-acceleration",
+   "can": "line2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "meters-per-second-each-second",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "2 m/s²",
+      "no": {
+       "3 m/s²": "takes-the-end-for-the-change",
+       "4 m/s²": "adds-instead"
+      },
+      "show": "A tram goes from 4 m/s to 12 m/s in 4 seconds."
+     },
+     {
+      "id": "i2",
+      "a": "3 m/s²",
+      "no": {
+       "5 m/s²": "takes-the-end-for-the-change",
+       "15 m/s²": "stops-one-step-early"
+      },
+      "show": "A tram goes from 10 m/s to 25 m/s in 5 seconds."
+     },
+     {
+      "id": "i3",
+      "a": "3 m/s²",
+      "no": {
+       "3.67 m/s²": "adds-instead",
+       "18 m/s²": "stops-one-step-early"
+      },
+      "show": "A tram goes from 2 m/s to 20 m/s in 6 seconds."
+     },
+     {
+      "id": "i4",
+      "a": "1.5 m/s²",
+      "no": {
+       "7.5 m/s²": "adds-instead",
+       "4.5 m/s²": "takes-the-end-for-the-change"
+      },
+      "show": "A tram goes from 6 m/s to 9 m/s in 2 seconds."
+     },
+     {
+      "id": "i5",
+      "a": "12 m/s",
+      "no": {
+       "3 m/s": "repeats-a-number",
+       "1.33 m/s": "divides-instead"
+      },
+      "show": "A cart starts from rest and speeds up at 3 m/s² for 4 seconds."
+     },
+     {
+      "id": "i6",
+      "a": "14 m/s",
+      "no": {
+       "3.5 m/s": "divides-instead",
+       "9 m/s": "adds-instead"
+      },
+      "show": "A cart starts from rest and speeds up at 2 m/s² for 7 seconds."
+     },
+     {
+      "id": "i7",
+      "a": "4 m/s",
+      "no": {
+       "16 m/s": "divides-instead",
+       "0.5 m/s": "repeats-a-number"
+      },
+      "show": "A cart starts from rest and speeds up at 0.5 m/s² for 8 seconds."
+     },
+     {
+      "id": "i8",
+      "a": "20 m/s",
+      "no": {
+       "1.25 m/s": "divides-instead",
+       "4 m/s": "repeats-a-number"
+      },
+      "show": "A cart starts from rest and speeds up at 4 m/s² for 5 seconds."
+     },
+     {
+      "id": "i9",
+      "a": "11 m/s",
+      "no": {
+       "21 m/s": "multiplies-the-start-too",
+       "7 m/s": "stops-one-step-early"
+      },
+      "show": "A bicycle goes 5 m/s. Then it speeds up at 2 m/s² for 3 seconds."
+     },
+     {
+      "id": "i10",
+      "a": "7 m/s",
+      "no": {
+       "3 m/s": "forgets-the-start",
+       "11 m/s": "multiplies-the-start-too"
+      },
+      "show": "A bicycle goes 4 m/s. Then it speeds up at 1.5 m/s² for 2 seconds."
+     },
+     {
+      "id": "i11",
+      "a": "8 m/s",
+      "no": {
+       "2 m/s": "forgets-the-start",
+       "26 m/s": "multiplies-the-start-too"
+      },
+      "show": "A bicycle goes 6 m/s. Then it speeds up at 0.5 m/s² for 4 seconds."
+     },
+     {
+      "id": "i12",
+      "a": "12 m/s",
+      "no": {
+       "18 m/s": "multiplies-the-start-too",
+       "9 m/s": "forgets-the-start"
+      },
+      "show": "A bicycle goes 3 m/s. Then it speeds up at 3 m/s² for 3 seconds."
+     },
+     {
+      "id": "i13",
+      "a": "4 s",
+      "no": {
+       "15 s": "subtracts-instead",
+       "100 s": "multiplies-instead"
+      },
+      "show": "A car at 20 m/s brakes. It loses 5 m/s in each second."
+     },
+     {
+      "id": "i14",
+      "a": "3 s",
+      "no": {
+       "8 s": "subtracts-instead",
+       "48 s": "multiplies-instead"
+      },
+      "show": "A car at 12 m/s brakes. It loses 4 m/s in each second."
+     },
+     {
+      "id": "i15",
+      "a": "5 s",
+      "no": {
+       "180 s": "multiplies-instead",
+       "24 s": "subtracts-instead"
+      },
+      "show": "A car at 30 m/s brakes. It loses 6 m/s in each second."
+     },
+     {
+      "id": "i16",
+      "a": "4.5 s",
+      "no": {
+       "7 s": "subtracts-instead",
+       "18 s": "multiplies-instead"
+      },
+      "show": "A car at 9 m/s brakes. It loses 2 m/s in each second."
+     },
+     {
+      "id": "i17",
+      "a": "−2 m/s²",
+      "no": {
+       "−10 m/s²": "stops-one-step-early",
+       "2 m/s²": "ignores-the-direction"
+      },
+      "show": "Plus means forward. A bus slows from 15 m/s to 5 m/s in 5 seconds."
+     },
+     {
+      "id": "i18",
+      "a": "−4 m/s²",
+      "no": {
+       "−8 m/s²": "stops-one-step-early",
+       "4 m/s²": "ignores-the-direction"
+      },
+      "show": "Plus means forward. A bus slows from 12 m/s to 4 m/s in 2 seconds."
+     },
+     {
+      "id": "i19",
+      "a": "−2 m/s²",
+      "no": {
+       "−11.33 m/s²": "adds-instead",
+       "−6 m/s²": "stops-one-step-early"
+      },
+      "show": "Plus means forward. A bus slows from 20 m/s to 14 m/s in 3 seconds."
+     },
+     {
+      "id": "i20",
+      "a": "−2 m/s²",
+      "no": {
+       "−8 m/s²": "stops-one-step-early",
+       "2 m/s²": "ignores-the-direction"
+      },
+      "show": "Plus means forward. A bus slows from 8 m/s to 0 m/s in 4 seconds."
+     },
+     {
+      "id": "i21",
+      "a": "30 m/s",
+      "no": {
+       "90 m/s": "multiplies-instead",
+       "13 m/s": "adds-instead"
+      },
+      "show": "A stone falls from rest, with no air drag, for 3 seconds (g = 10 m/s²)."
+     },
+     {
+      "id": "i22",
+      "a": "50 m/s",
+      "no": {
+       "15 m/s": "adds-instead",
+       "10 m/s": "thinks-falling-speed-is-fixed"
+      },
+      "show": "A stone falls from rest, with no air drag, for 5 seconds (g = 10 m/s²)."
+     },
+     {
+      "id": "i23",
+      "a": "15 m/s",
+      "no": {
+       "11.5 m/s": "adds-instead",
+       "10 m/s": "thinks-falling-speed-is-fixed"
+      },
+      "show": "A stone falls from rest, with no air drag, for 1.5 seconds (g = 10 m/s²)."
+     },
+     {
+      "id": "i24",
+      "a": "40 m/s",
+      "no": {
+       "14 m/s": "adds-instead",
+       "10 m/s": "thinks-falling-speed-is-fixed"
+      },
+      "show": "A stone falls from rest, with no air drag, for 4 seconds (g = 10 m/s²)."
+     },
+     {
+      "id": "i25",
+      "a": "2 s",
+      "no": {
+       "4 s": "counts-the-way-down-too",
+       "200 s": "multiplies-instead"
+      },
+      "show": "A ball leaves the hand straight up at 20 m/s. No air drag, g = 10 m/s²."
+     },
+     {
+      "id": "i26",
+      "a": "3.5 s",
+      "no": {
+       "350 s": "multiplies-instead",
+       "0.35 s": "slips-a-place"
+      },
+      "show": "A ball leaves the hand straight up at 35 m/s. No air drag, g = 10 m/s²."
+     },
+     {
+      "id": "i27",
+      "a": "0.8 s",
+      "no": {
+       "80 s": "multiplies-instead",
+       "1.6 s": "counts-the-way-down-too"
+      },
+      "show": "A ball leaves the hand straight up at 8 m/s. No air drag, g = 10 m/s²."
+     },
+     {
+      "id": "i28",
+      "a": "5 s",
+      "no": {
+       "500 s": "multiplies-instead",
+       "0.5 s": "slips-a-place"
+      },
+      "show": "A ball leaves the hand straight up at 50 m/s. No air drag, g = 10 m/s²."
+     },
+     {
+      "id": "i29",
+      "a": "100 m/s²",
+      "no": {
+       "10 m/s²": "stops-one-step-early",
+       "1 m/s²": "multiplies-instead"
+      },
+      "show": "Plus is right. A ball moves left at 5 m/s, hits a wall and moves right at 5 m/s. The bounce takes 0.1 s."
+     },
+     {
+      "id": "i30",
+      "a": "40 m/s²",
+      "no": {
+       "1.6 m/s²": "multiplies-instead",
+       "20 m/s²": "ignores-the-direction"
+      },
+      "show": "Plus is right. A ball moves left at 4 m/s, hits a wall and moves right at 4 m/s. The bounce takes 0.2 s."
+     },
+     {
+      "id": "i31",
+      "a": "12 m/s²",
+      "no": {
+       "3 m/s²": "multiplies-instead",
+       "6 m/s²": "ignores-the-direction"
+      },
+      "show": "Plus is right. A ball moves left at 3 m/s, hits a wall and moves right at 3 m/s. The bounce takes 0.5 s."
+     },
+     {
+      "id": "i32",
+      "a": "50 m/s²",
+      "no": {
+       "20 m/s²": "stops-one-step-early",
+       "8 m/s²": "multiplies-instead"
+      },
+      "show": "Plus is right. A ball moves left at 10 m/s, hits a wall and moves right at 10 m/s. The bounce takes 0.4 s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "velocity-and-acceleration",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dir",
+    "groups": {
+     "s": "the same way",
+     "o": "the opposite way",
+     "z": "acceleration is zero",
+     "q": "at an angle: it turns"
+    },
+    "items": [
+     {
+      "t": "A sprinter in the first two seconds of a race",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A stone on its way down",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A train leaves a station.",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A sled gets faster down a straight slope.",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Moving left at 3 m/s; one second later left at 5 m/s",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A car reverses and gets faster backward.",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Velocity −4 m/s, acceleration −2 m/s²",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "An elevator starts to go up.",
+      "g": "s",
+      "e": {
+       "o": "dir-as-o",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A car stops at a red light, going straight.",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A ball on its way up",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A bicycle coasts to a stop on a flat path.",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A plane rolls out after landing, straight on.",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Velocity +6 m/s, acceleration −2 m/s²",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Velocity −5 m/s, acceleration +1 m/s²",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An elevator going up slows down for the third floor.",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A tossed coin rises to the hand above.",
+      "g": "o",
+      "e": {
+       "s": "dir-as-s",
+       "z": "dir-as-z",
+       "q": "dir-as-q"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A train at a steady 200 km/h on a straight track",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A parked bus",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A skydiver sinks straight down at a steady 55 m/s.",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A probe coasts far from any star, engine off.",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A box on a straight belt that runs at 0.5 m/s all day",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Velocity 8 m/s at noon, at one second past and at two seconds past, always north",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "An elevator between two floors at a steady speed",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A swimmer holds 1.2 m/s along a straight lane.",
+      "g": "z",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "q": "dir-as-q"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A car takes a bend at a steady 40 km/h.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The Moon goes round Earth.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A horse on a merry-go-round at steady speed",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A skater follows the curve at the end of the rink at one steady speed.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A plane circles over an airport, always 300 km/h.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A fly walks along the rim of a cup at a steady pace.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A satellite on a round path, steady speed",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A cyclist rides a round track without getting faster or slower.",
+      "g": "q",
+      "e": {
+       "s": "dir-as-s",
+       "o": "dir-as-o",
+       "z": "dir-as-z"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ramp-of-lines",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "one thin book under the end",
+      "q": "does twice the time give twice the way?"
+     },
+     {
+      "a": "two thin books under the end",
+      "q": "where is the velocity largest: at the top, in the middle, at the foot?"
+     },
+     {
+      "a": "three thin books under the end",
+      "q": "does the velocity or the acceleration grow on the way down?"
+     },
+     {
+      "a": "two thin books, and a towel over the lower half",
+      "q": "what happens to the sign of the acceleration on the towel?"
+     },
+     {
+      "a": "two thin books, and a slightly heavier ball if you have one",
+      "q": "does the heavier ball need clearly less time?"
+     }
+    ]
+   },
+   "materials": "a board or strip of stiff card at least 1 m long, or two such strips side by side as a groove; a soft or light ball or a marble; books; tape; a phone or a clock that counts seconds",
+   "setup": "{a} | mark the start; let the ball go without a push | catch it with a rolled towel at the foot",
+   "ask": "count a steady beat, or play a beat of one tick each second; mark where the ball is at each tick | measure the gaps between the marks: do they grow? | what does a growing gap tell about the velocity? | your question for this ramp: {q} | write what you expect, then try it five times | draw time along the bottom and distance up the side: straight line or curve?",
+   "watch": [
+    {
+     "see": "the gaps are equal",
+     "means": "the slope is too flat, or the marks were set late",
+     "next": "raise the ramp a little and try again"
+    },
+    {
+     "see": "you say the acceleration grows because the speed grows",
+     "means": "on an even slope the velocity gains about the same each second",
+     "next": "compare the gains from gap to gap"
+    },
+    {
+     "see": "you say: the velocity grows, the gain per second stays",
+     "means": "you hold the two apart",
+     "next": "predict the next gap before you measure it"
+    }
+   ],
+   "safety": "low ramp on the floor or a table; nobody walks where the ball rolls; a marble is a choking risk for a child under 3 or one who mouths things: count it back"
+  },
+  {
+   "id": "mend-the-motion-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Acceleration means getting faster.",
+      "e": "braking and turning change the velocity too: from 10 m/s to 4 m/s in 2 seconds is (4 − 10) / 2 = −3 m/s²"
+     },
+     {
+      "x": "A minus sign means getting slower.",
+      "e": "only if the velocity is plus; from −4 m/s to −10 m/s in 2 seconds is (−10 + 4) / 2 = −3 m/s², and it gets faster"
+     },
+     {
+      "x": "At the top of a throw nothing accelerates, since the ball stands still.",
+      "e": "then it would hang there; the velocity still changes by 10 m/s each second"
+     },
+     {
+      "x": "The faster car has the larger acceleration.",
+      "e": "a car at a steady 30 m/s has 0; one that goes from 0 to 6 m/s in 2 seconds has 3 m/s²"
+     },
+     {
+      "x": "It went from 10 to 30 m/s in 4 seconds, so a = 30 / 4 = 7.5 m/s².",
+      "e": "the change counts: 30 − 10 = 20, and 20 / 4 = 5 m/s²"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | act out your case with a coin on the table: move it, and say the velocity at each second",
+   "watch": [
+    {
+     "see": "you find a case but no numbers",
+     "means": "numbers make it certain",
+     "next": "take whole seconds and easy velocities"
+    },
+    {
+     "see": "you call every minus a braking",
+     "means": "the sign only names a direction",
+     "next": "draw the velocity arrow and the change arrow"
+    },
+    {
+     "see": "you give a case and the mended sentence",
+     "means": "the rule and its limits are clear",
+     "next": "find a case where velocity is zero and acceleration is not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "meters-per-second-each-second, start-plus-gain, slope-is-acceleration",
+  "new place": "ramp-of-lines",
+  "find the error and counterexample": "mend-the-motion-sentence"
+ },
+ "left_out": {
+  "what causes it": "newtons-second-law-conceptual",
+  "turning": "circular-motion-conceptual",
+  "start-plus-gain": "bare expression such as 6x − 11 with x = 9; the about text says: x is the time in seconds, the number in front of x is the acceleration in m/s², the number at the end is the velocity at the start in m/s; a minus there means that it first moved backward",
+  "slope-is-acceleration": "bare tables; the about text says: x is the time in seconds (a time below zero lies before the watch was started), y the velocity in m/s; the slope is the acceleration in m/s²; a negative slope means that the velocity goes down"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/3-1-acceleration",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how large is its acceleration?",
+  "num.i1.why": "change: 12 − 4 = 8; each second: 8 / 4 = 2",
+  "num.i2": "how large is its acceleration?",
+  "num.i2.why": "change: 25 − 10 = 15; each second: 15 / 5 = 3",
+  "num.i3": "how large is its acceleration?",
+  "num.i3.why": "change: 20 − 2 = 18; each second: 18 / 6 = 3",
+  "num.i4": "how large is its acceleration?",
+  "num.i4.why": "change: 9 − 6 = 3; each second: 3 / 2 = 1.5",
+  "num.i5": "how fast is it then?",
+  "num.i5.why": "each second 3 m/s more: 3 × 4 = 12",
+  "num.i6": "how fast is it then?",
+  "num.i6.why": "each second 2 m/s more: 2 × 7 = 14",
+  "num.i7": "how fast is it then?",
+  "num.i7.why": "each second 0.5 m/s more: 0.5 × 8 = 4",
+  "num.i8": "how fast is it then?",
+  "num.i8.why": "each second 4 m/s more: 4 × 5 = 20",
+  "num.i9": "how fast is it then?",
+  "num.i9.why": "gained: 2 × 3 = 6; new velocity: 5 + 6 = 11",
+  "num.i10": "how fast is it then?",
+  "num.i10.why": "gained: 1.5 × 2 = 3; new velocity: 4 + 3 = 7",
+  "num.i11": "how fast is it then?",
+  "num.i11.why": "gained: 0.5 × 4 = 2; new velocity: 6 + 2 = 8",
+  "num.i12": "how fast is it then?",
+  "num.i12.why": "gained: 3 × 3 = 9; new velocity: 3 + 9 = 12",
+  "num.i13": "how long does it take to stop?",
+  "num.i13.why": "20 / 5 = 4",
+  "num.i14": "how long does it take to stop?",
+  "num.i14.why": "12 / 4 = 3",
+  "num.i15": "how long does it take to stop?",
+  "num.i15.why": "30 / 6 = 5",
+  "num.i16": "how long does it take to stop?",
+  "num.i16.why": "9 / 2 = 4.5",
+  "num.i17": "what is its acceleration?",
+  "num.i17.why": "change: 5 − 15 = −10; each second: −10 / 5 = −2",
+  "num.i18": "what is its acceleration?",
+  "num.i18.why": "change: 4 − 12 = −8; each second: −8 / 2 = −4",
+  "num.i19": "what is its acceleration?",
+  "num.i19.why": "change: 14 − 20 = −6; each second: −6 / 3 = −2",
+  "num.i20": "what is its acceleration?",
+  "num.i20.why": "change: 0 − 8 = −8; each second: −8 / 4 = −2",
+  "num.i21": "how fast is it then?",
+  "num.i21.why": "10 m/s more each second: 10 × 3 = 30",
+  "num.i22": "how fast is it then?",
+  "num.i22.why": "10 m/s more each second: 10 × 5 = 50",
+  "num.i23": "how fast is it then?",
+  "num.i23.why": "10 m/s more each second: 10 × 1.5 = 15",
+  "num.i24": "how fast is it then?",
+  "num.i24.why": "10 m/s more each second: 10 × 4 = 40",
+  "num.i25": "how long does it rise?",
+  "num.i25.why": "it loses 10 m/s each second: 20 / 10 = 2",
+  "num.i26": "how long does it rise?",
+  "num.i26.why": "it loses 10 m/s each second: 35 / 10 = 3.5",
+  "num.i27": "how long does it rise?",
+  "num.i27.why": "it loses 10 m/s each second: 8 / 10 = 0.8",
+  "num.i28": "how long does it rise?",
+  "num.i28.why": "it loses 10 m/s each second: 50 / 10 = 5",
+  "num.i29": "how large is the acceleration during the bounce?",
+  "num.i29.why": "from −5 to +5 is a change of 10: 10 / 0.1 = 100",
+  "num.i30": "how large is the acceleration during the bounce?",
+  "num.i30.why": "from −4 to +4 is a change of 8: 8 / 0.2 = 40",
+  "num.i31": "how large is the acceleration during the bounce?",
+  "num.i31.why": "from −3 to +3 is a change of 6: 6 / 0.5 = 12",
+  "num.i32": "how large is the acceleration during the bounce?",
+  "num.i32.why": "from −10 to +10 is a change of 20: 20 / 0.4 = 50",
+  "dir.s": "every item has its own reason",
+  "dir.r1": "the velocity grows, so both point forward",
+  "dir.r2": "it falls down and gets faster downward",
+  "dir.r3": "forward velocity, forward gain",
+  "dir.r4": "both point down the slope",
+  "dir.r5": "the change points left too",
+  "dir.r6": "both point backward, though many would call it minus",
+  "dir.r7": "two minus signs: both point the minus way, and it gets faster",
+  "dir.r8": "velocity up, gain up",
+  "dir.o": "every item has its own reason",
+  "dir.r9": "the velocity shrinks",
+  "dir.r10": "it moves up, and gravity changes the velocity downward",
+  "dir.r11": "it gets slower: the change points backward",
+  "dir.r12": "forward velocity, backward change",
+  "dir.r13": "unlike signs: it gets slower",
+  "dir.r14": "unlike signs again: it moves in the minus direction and gets slower",
+  "dir.r15": "velocity up, change down",
+  "dir.r16": "rising and getting slower",
+  "dir.z": "every item has its own reason",
+  "dir.r17": "fast, but nothing changes",
+  "dir.r18": "velocity 0, and it stays 0",
+  "dir.r19": "large velocity, no change",
+  "dir.r20": "straight and steady",
+  "dir.r21": "steady and straight",
+  "dir.r22": "the same each second",
+  "dir.r23": "no change while it is steady",
+  "dir.r24": "nothing about the velocity changes",
+  "dir.q": "every item has its own reason",
+  "dir.r25": "the speed stays, the direction does not",
+  "dir.r26": "its direction changes all the time",
+  "dir.r27": "the arrow of its velocity turns",
+  "dir.r28": "turning is a change of velocity",
+  "dir.r29": "the number stays, the direction changes",
+  "dir.r30": "small and slow, but it turns",
+  "dir.r31": "direction changes, so the velocity changes",
+  "dir.r32": "only the direction changes, and that counts",
+  "dir": "how does the acceleration point, compared with the velocity?"
+ }
+}

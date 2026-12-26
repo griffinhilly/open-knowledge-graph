@@ -1,0 +1,274 @@
+{
+ "title": "Basic chords",
+ "intro": "You are learning what a chord is: three or more different notes that sound together. You will name triads by their bottom note and tell major from minor.",
+ "errors": {
+  "takes-the-lowest": {
+   "means": "You may have taken the note that sounds lowest here.",
+   "next": "Write the letters in a stack so that each one skips a letter. Which is at the bottom?"
+  },
+  "takes-another-one": {
+   "means": "You may have taken a note from higher in the stack.",
+   "next": "Which note has the two others above it, always one letter skipped?"
+  },
+  "one-half-step-off": {
+   "means": "Your letter may be right, but the note is a half step off.",
+   "next": "Count again. Between E and F, and between B and C, there is only one half step."
+  },
+  "wrong-letter": {
+   "means": "You may have taken a neighbor letter that is not in the stack.",
+   "next": "Skip one letter each time."
+  },
+  "kind-as-c": {
+   "means": "You may have called it a chord because several notes or players are named.",
+   "next": "Are there three different notes, and do they sound at one moment?"
+  },
+  "kind-as-b": {
+   "means": "You may have called it a broken chord because the letters belong to a triad.",
+   "next": "Do the notes come one by one?"
+  },
+  "kind-as-n": {
+   "means": "You may have called it neither because it is not written like a chord in a book.",
+   "next": "Put the letters in a stack. Do they skip one each time?"
+  }
+ },
+ "tasks": {
+  "who-gives-the-name": {
+   "title": "Who gives the name?",
+   "about": "This checks that you can find the root of a triad, whatever order the notes are in."
+  },
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "about": "This checks that you can add the missing note of a major or minor triad."
+  },
+  "together-or-in-turn": {
+   "title": "Together or in turn?",
+   "about": "This checks that you can tell a chord from a broken chord and from other notes."
+  },
+  "chord-wheel": {
+   "title": "Build a chord wheel",
+   "materials": "paper, a pencil and something round to draw around",
+   "setup": "Your chord: {r}\nSteps in half steps: {p}",
+   "say": "Draw a circle with 12 even places, like a clock. From the top, write clockwise:\nC, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B\nStart at the root and count {p} places. Mark the three notes and join them.\nCompare: {k}.\nTrace the triangle on thin paper. Turn it to a new root and read the chord. Flip it over: major turns into minor, or back.\nCheck three marks: the places are even, your chord matches, and the letters skip one each time.",
+   "watch": [
+    {
+     "see": "If one corner is off by one:",
+     "means": "You may have counted the root as 1.",
+     "next": "Count the first step from the root to the next place."
+    },
+    {
+     "see": "If the letters do not skip one:",
+     "means": "A note can have two names, such as D♯ and E♭.",
+     "next": "Choose the name that fits the stack."
+    },
+    {
+     "see": "If the flipped triangle does not fit:",
+     "means": "The places on your wheel are not even.",
+     "next": "Fold the circle in half and in half again."
+    },
+    {
+     "see": "If you would like to hear it:",
+     "means": "You need no instrument for this card.",
+     "next": "Ask two partners to hum it with you, or try a piano if one is at hand."
+    }
+   ],
+   "safety": "Use scissors with blunt tips, or tear carefully. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  },
+  "chord-under-a-tune": {
+   "title": "Chords under a tune",
+   "materials": "paper and a pencil",
+   "setup": "A tune in four measures:\n{t2}\nThree chords:\nC = C E G\nF = F A C\nG = G B D",
+   "say": "Write the tune and leave a line under each measure. Under each, write the chord that holds all its notes.\nCompare, measure by measure: {k}.\nC belongs to two of the chords, and G does too. Which ones? Why did one note not decide it?\nNow write a measure of four notes from one chord. Add one note that does not belong.\nCheck two marks: each chord holds its measure, and you can point to your strange note.",
+   "watch": [
+    {
+     "see": "If two chords seem to fit:",
+     "means": "They share a note.",
+     "next": "Look at the other notes of the measure."
+    },
+    {
+     "see": "If you chose by the first note only:",
+     "means": "That is often right and often not.",
+     "next": "Take all four notes together."
+    },
+    {
+     "see": "If your strange note bothers you:",
+     "means": "Tunes have many such notes, and they pass by.",
+     "next": "Put it between two chord notes."
+    },
+    {
+     "see": "If you would like to hear it:",
+     "means": "Low is loud enough.",
+     "next": "Hum the root under the tune, or ask a partner to help."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "1: C E G E; 2: A C A F; 3: G B D B; 4: C G E C": "Measure 1: C E G E\nMeasure 2: A C A F\nMeasure 3: G B D B\nMeasure 4: C G E C",
+    "1: G B D G; 2: C E G E; 3: F A C A; 4: E G C C": "Measure 1: G B D G\nMeasure 2: C E G E\nMeasure 3: F A C A\nMeasure 4: E G C C",
+    "1: E G E C; 2: F A F C; 3: D B G B; 4: E C G C": "Measure 1: E G E C\nMeasure 2: F A F C\nMeasure 3: D B G B\nMeasure 4: E C G C"
+   }
+  }
+ },
+ "lines": {
+  "root.i1": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i1.why": "In a stack with one letter skipped each time: B D F♯. B is at the bottom.",
+  "root.i2": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i2.why": "In a stack with one letter skipped each time: C♯ E G♯. C♯ is at the bottom.",
+  "root.i3": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i3.why": "In a stack with one letter skipped each time: A♭ C E♭. A♭ is at the bottom.",
+  "root.i4": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i4.why": "In a stack with one letter skipped each time: B♭ D F. B♭ is at the bottom.",
+  "root.i5": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i5.why": "In a stack with one letter skipped each time: F A C. F is at the bottom.",
+  "root.i6": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i6.why": "In a stack with one letter skipped each time: D F A. D is at the bottom.",
+  "root.i7": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i7.why": "In a stack with one letter skipped each time: F A♭ C. F is at the bottom.",
+  "root.i8": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i8.why": "In a stack with one letter skipped each time: G B♭ D. G is at the bottom.",
+  "root.i9": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i9.why": "In a stack with one letter skipped each time: G B D. G is at the bottom.",
+  "root.i10": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i10.why": "In a stack with one letter skipped each time: E G♯ B. E is at the bottom.",
+  "root.i11": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i11.why": "In a stack with one letter skipped each time: E♭ G B♭. E♭ is at the bottom.",
+  "root.i12": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i12.why": "In a stack with one letter skipped each time: E♭ G♭ B♭. E♭ is at the bottom.",
+  "root.i13": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i13.why": "In a stack with one letter skipped each time: D F♯ A. D is at the bottom.",
+  "root.i14": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i14.why": "In a stack with one letter skipped each time: F♯ A C♯. F♯ is at the bottom.",
+  "root.i15": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i15.why": "In a stack with one letter skipped each time: E G B. E is at the bottom.",
+  "root.i16": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i16.why": "In a stack with one letter skipped each time: A C♯ E. A is at the bottom.",
+  "root.i17": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i17.why": "In a stack with one letter skipped each time: C E♭ G. C is at the bottom.",
+  "root.i18": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i18.why": "In a stack with one letter skipped each time: A C E. A is at the bottom.",
+  "root.i19": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i19.why": "In a stack with one letter skipped each time: B♭ D♭ F. B♭ is at the bottom.",
+  "root.i20": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i20.why": "In a stack with one letter skipped each time: B D♯ F♯. B is at the bottom.",
+  "root.i21": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i21.why": "In a stack with one letter skipped each time: F♯ A♯ C♯. F♯ is at the bottom.",
+  "root.i22": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i22.why": "In a stack with one letter skipped each time: C E G. C is at the bottom.",
+  "root.i23": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i23.why": "In a stack with one letter skipped each time: G B D. G is at the bottom.",
+  "root.i24": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i24.why": "In a stack with one letter skipped each time: C E♭ G. C is at the bottom.",
+  "root.i25": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i25.why": "In a stack with one letter skipped each time: G B♭ D. G is at the bottom.",
+  "root.i26": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i26.why": "In a stack with one letter skipped each time: C E G. C is at the bottom.",
+  "root.i27": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i27.why": "In a stack with one letter skipped each time: D F♯ A. D is at the bottom.",
+  "root.i28": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i28.why": "In a stack with one letter skipped each time: C♯ E G♯. C♯ is at the bottom.",
+  "root.i29": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i29.why": "In a stack with one letter skipped each time: F♯ A C♯. F♯ is at the bottom.",
+  "root.i30": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i30.why": "In a stack with one letter skipped each time: E G B. E is at the bottom.",
+  "root.i31": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i31.why": "In a stack with one letter skipped each time: B D♯ F♯. B is at the bottom.",
+  "root.i32": "Put them into a stack with one letter skipped each time. Which note is the root? Tap one. Then tap the check mark.",
+  "root.i32.why": "In a stack with one letter skipped each time: A C E. A is at the bottom.",
+  "gap.i1": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i1.why": "From C go 4 half steps up: E. The chord is C E G.",
+  "gap.i2": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i2.why": "From B♭ go 3 half steps up: D♭. The chord is B♭ D♭ F.",
+  "gap.i3": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i3.why": "From F♯ go 3 half steps up: A. The chord is D F♯ A.",
+  "gap.i4": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i4.why": "From A go 3 half steps up: C. The chord is A C E.",
+  "gap.i5": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i5.why": "From E♭ go 3 half steps up: G♭. The chord is E♭ G♭ B♭.",
+  "gap.i6": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i6.why": "From G go 4 half steps up: B. The chord is E G B.",
+  "gap.i7": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i7.why": "From D go 3 half steps up: F. The chord is D F A.",
+  "gap.i8": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i8.why": "From F♯ go 3 half steps up: A. The chord is F♯ A C♯.",
+  "gap.i9": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i9.why": "From C♯ go 3 half steps up: E. The chord is A C♯ E.",
+  "gap.i10": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i10.why": "From E♭ go 4 half steps up: G. The chord is E♭ G B♭.",
+  "gap.i11": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i11.why": "From E go 4 half steps up: G♯. The chord is E G♯ B.",
+  "gap.i12": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i12.why": "From C go 3 half steps up: E♭. The chord is A♭ C E♭.",
+  "gap.i13": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i13.why": "From B go 4 half steps up: D♯. The chord is B D♯ F♯.",
+  "gap.i14": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i14.why": "From F♯ go 4 half steps up: A♯. The chord is F♯ A♯ C♯.",
+  "gap.i15": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i15.why": "From A♭ go 4 half steps up: C. The chord is F A♭ C.",
+  "gap.i16": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i16.why": "From C go 3 half steps up: E♭. The chord is C E♭ G.",
+  "gap.i17": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i17.why": "From B♭ go 4 half steps up: D. The chord is B♭ D F.",
+  "gap.i18": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i18.why": "From B♭ go 4 half steps up: D. The chord is G B♭ D.",
+  "gap.i19": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i19.why": "From G go 4 half steps up: B. The chord is G B D.",
+  "gap.i20": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i20.why": "From F go 4 half steps up: A. The chord is F A C.",
+  "gap.i21": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i21.why": "From D go 4 half steps up: F♯. The chord is B D F♯.",
+  "gap.i22": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i22.why": "From E go 3 half steps up: G. The chord is E G B.",
+  "gap.i23": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i23.why": "From G go 3 half steps up: B♭. The chord is G B♭ D.",
+  "gap.i24": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i24.why": "From C go 4 half steps up: E. The chord is A C E.",
+  "gap.i25": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i25.why": "From A go 4 half steps up: C♯. The chord is A C♯ E.",
+  "gap.i26": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i26.why": "From D go 4 half steps up: F♯. The chord is D F♯ A.",
+  "gap.i27": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i27.why": "From A go 4 half steps up: C♯. The chord is F♯ A C♯.",
+  "gap.i28": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i28.why": "From F go 3 half steps up: A♭. The chord is F A♭ C.",
+  "gap.i29": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i29.why": "From B go 3 half steps up: D. The chord is B D F♯.",
+  "gap.i30": "Major: 4 half steps, then 3. Minor: 3, then 4. Which note is missing? Tap one. Then tap the check mark.",
+  "gap.i30.why": "From D♭ go 4 half steps up: F. The chord is B♭ D♭ F.",
+  "kind": "What do you hear? Tap one. Then tap the check mark.",
+  "kind.c": "Three or more different notes at once",
+  "kind.b": "The notes of a triad one after another",
+  "kind.n": "Too few different notes, or a tune that does not follow a triad",
+  "kind.c1": "Three different notes at once.",
+  "kind.c2": "All keys go down together.",
+  "kind.c3": "While all three hold, D F♯ A sound together.",
+  "kind.c4": "One button, but three notes.",
+  "kind.c5": "The last sound holds G, B and D.",
+  "kind.c6": "Doubled notes do not matter; three different ones are there.",
+  "kind.c7": "C is there twice; E and G make it three different notes.",
+  "kind.c8": "The stroke is so quick that all ring at once.",
+  "kind.c9": "The stuck note counts as well.",
+  "kind.c10": "It does not matter what the notes come from.",
+  "kind.c11": "Three instruments build one stack.",
+  "kind.b1": "The triad C E G, note by note.",
+  "kind.b2": "One voice can only sing one note at a time.",
+  "kind.b3": "All its notes belong to C E G.",
+  "kind.b4": "The notes of one chord take turns.",
+  "kind.b5": "Three notes of one triad, falling.",
+  "kind.b6": "A flute plays them one by one.",
+  "kind.b7": "Nothing overlaps, so the chord is broken up.",
+  "kind.b8": "It spells out G B D.",
+  "kind.b9": "They ring in turn, not together.",
+  "kind.b10": "Fast, but still in a row.",
+  "kind.b11": "The notes of one minor triad come one by one.",
+  "kind.n1": "Two different notes are an interval.",
+  "kind.n2": "Ten players, one note.",
+  "kind.n3": "It climbs by steps and skips no letter.",
+  "kind.n4": "Three keys, but one letter: no different notes.",
+  "kind.n5": "Two neighbors take turns.",
+  "kind.n6": "These strokes have no letters at all.",
+  "kind.n7": "Two notes; a third would be needed.",
+  "kind.n8": "A run of neighbors.",
+  "kind.n9": "Many people, one note at a time.",
+  "kind.n10": "There are no separate notes in it.",
+  "kind.n11": "Neighbor follows neighbor."
+ }
+}

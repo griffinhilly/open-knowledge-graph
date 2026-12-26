@@ -1,0 +1,572 @@
+{
+ "topic": "box-and-whisker-plots",
+ "learner": "self",
+ "understand": {
+  "five": "smallest value, first quartile Q1, median, third quartile Q3, largest value",
+  "rule": "on this page Q1 and Q3 are the medians of the lower and the upper half; with an odd count the middle value belongs to neither half",
+  "quarter": "each of the four parts holds about a quarter of the values, whether it is long or short",
+  "spread": "a long part means spread out, not many",
+  "iqr": "box length = Q3 − Q1 = interquartile range, the spread of the middle half",
+  "books": "other books and calculators use other rules for quartiles and may give slightly different numbers"
+ },
+ "can": {
+  "read-the-plot": {
+   "claim": "produce",
+   "does": "reads median, range and box length from a drawn plot"
+  },
+  "quartiles-from-a-list": {
+   "claim": "produce",
+   "does": "finds quartiles and the interquartile range of a list"
+  },
+  "four-quarters": {
+   "claim": "transfer",
+   "does": "interprets lengths and shares, compares plots, names the rule for quartiles, finds slips"
+  },
+  "plot-your-own-data": {
+   "claim": "explain",
+   "does": "collects data, draws a box plot by the rule of the page and explains it"
+  }
+ },
+ "errors": {
+  "mixes-up-the-five-numbers": {
+   "looks": "takes another one of the five numbers of the plot",
+   "suggests": "smallest, Q1, median, Q3, largest",
+   "next": "name the five from left to right"
+  },
+  "takes-a-long-part-for-many": {
+   "looks": "takes a long part of the plot for many values",
+   "suggests": "each part holds about a quarter",
+   "next": "how many values lie in each part?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "counts-one-part": {
+   "looks": "counts only one part of several",
+   "suggests": "the question means all the parts",
+   "next": "how many parts are there?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "mixes-up-mean-and-median": {
+   "looks": "takes the median for the mean",
+   "suggests": "the median is the middle place, the mean shares evenly",
+   "next": "which of the two needs all values?"
+  },
+  "measures-past-the-box": {
+   "looks": "measures the whisker to the wrong end",
+   "suggests": "it ends where the box begins",
+   "next": "where does the box begin?"
+  },
+  "puts-the-median-into-both-halves": {
+   "looks": "counts the middle value of an odd list in a half",
+   "suggests": "the rule of this page leaves it out",
+   "next": "cover the middle value"
+  },
+  "lets-one-far-value-decide": {
+   "looks": "lets one far value decide",
+   "suggests": "one far value pulls the mean or the range, but not the middle",
+   "next": "cover it and look at the rest"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "thinks-everything-stretches": {
+   "looks": "thinks that adding a number changes the lengths",
+   "suggests": "all points move together",
+   "next": "subtract two of the new numbers"
+  },
+  "thinks-nothing-stretches": {
+   "looks": "thinks that doubling leaves the lengths as they are",
+   "suggests": "both ends are doubled, so the distance is too",
+   "next": "try 3 and 7, then 6 and 14"
+  },
+  "measures-half-the-plot": {
+   "looks": "takes half of the plot for the whole",
+   "suggests": "the range goes from end to end",
+   "next": "largest minus smallest"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-plot",
+   "can": "read-the-plot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataRead",
+   "items": 8,
+   "params": {
+    "forms": [
+     "boxMedian",
+     "boxRange",
+     "boxIqr"
+    ]
+   }
+  },
+  {
+   "id": "quartiles-from-a-list",
+   "can": "quartiles-from-a-list",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "q1",
+     "q3",
+     "iqr"
+    ]
+   }
+  },
+  {
+   "id": "four-quarters",
+   "can": "four-quarters",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "boxp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1, 3, 5, 6, 8, 9, 11, 14",
+      "a": "4",
+      "no": {
+       "3": "takes-one-of-the-two-middle-numbers",
+       "7": "gives-the-median"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1, 3, 3, 5, 8, 10, 10, 20",
+      "a": "7",
+      "no": {
+       "19": "gives-the-range",
+       "6.5": "gives-the-median"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Smallest 10, Q1 20, median 22, Q3 40, largest 45.",
+      "a": "from 20 to 22",
+      "no": {
+       "from 22 to 40": "takes-a-long-part-for-many",
+       "from 40 to 45": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Smallest 12, Q1 18, median 25, Q3 30, largest 52.",
+      "a": "a quarter",
+      "no": {
+       "a half": "takes-a-long-part-for-many",
+       "a tenth": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The box goes from 18 to 30.",
+      "a": "half of the values",
+      "no": {
+       "a quarter of the values": "counts-one-part",
+       "all of the values": "claims-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The right whisker is four times as long as the left one.",
+      "a": "The top quarter is spread out.",
+      "no": {
+       "Most values lie up there.": "takes-a-long-part-for-many",
+       "The largest value is a mistake.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Class A: median 70, box from 60 to 80. Class B: median 70, box from 68 to 73.",
+      "a": "B has the shorter middle half.",
+      "no": {
+       "There are fewer students in B.": "takes-a-long-part-for-many",
+       "A has the better scores.": "mixes-up-the-five-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a box plot without any words beside it",
+      "a": "no, only how they are shared out",
+      "no": {
+       "yes, by the length of the box": "takes-a-long-part-for-many",
+       "yes, by the length of the whiskers": "takes-a-long-part-for-many"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a plain box plot",
+      "a": "no, the line is the median",
+      "no": {
+       "yes, it is the line in the box": "mixes-up-mean-and-median",
+       "yes, it is halfway along the box": "takes-the-middle-of-the-box"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5, 6, 6, 8, 9, 10, 10, 14",
+      "a": "5, 6, 8.5, 10, 14",
+      "no": {
+       "5, 6, 8, 10, 14": "takes-one-of-the-two-middle-numbers",
+       "5, 6, 9, 10, 14": "takes-one-of-the-two-middle-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The five numbers are 3, 5, 9, 12 and 20.",
+      "a": "7",
+      "no": {
+       "4": "counts-one-part",
+       "17": "gives-the-range"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Smallest 4, Q1 10, median 13, Q3 15, largest 30.",
+      "a": "6",
+      "no": {
+       "4": "mixes-up-the-five-numbers",
+       "9": "measures-past-the-box"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2, 4, 4, 6, 8, 10, 11, 14, 15, 18, 21",
+      "a": "15",
+      "no": {
+       "4": "takes-the-other-half",
+       "10": "gives-the-median"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sorted list of 7 values. The median is the fourth.",
+      "a": "the first three",
+      "no": {
+       "the first four": "puts-the-median-into-both-halves",
+       "the first two": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "For 1, 2, 3, 4, 5 one program gives Q1 = 1.5, another gives Q1 = 2.",
+      "a": "The rules differ.",
+      "no": {
+       "One of them is broken.": "claims-too-much",
+       "The list was not sorted.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The largest value goes from 30 up to 300. All others stay.",
+      "a": "only the right whisker",
+      "no": {
+       "the box and the whisker": "lets-one-far-value-decide",
+       "the median line only": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Q1 = 30, median = 50, Q3 = 52.",
+      "a": "One quarter is spread out.",
+      "no": {
+       "Most of the values lie below 50.": "takes-a-long-part-for-many",
+       "The mean of the values is 50.": "mixes-up-mean-and-median"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 9, 2, 5, 7\nLine 2: the middle ones are 2 and 5\nLine 3: median 3.5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-sort-first"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 2, 3, 3, 6, 8, 9, 9, 12\nLine 2: Q1 = 3 and Q3 = 9\nLine 3: interquartile range = 12 − 2 = 10",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "gives-the-range"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 1, 4, 4, 6, 7, 8, 8, 11\nLine 2: Q1 = 4, median 6.5, Q3 = 8\nLine 3: interquartile range = 4",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Every value grows by 5.",
+      "a": "It moves along by 5.",
+      "no": {
+       "The box gets 5 longer.": "thinks-everything-stretches",
+       "Only the whiskers move.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Every value is doubled.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "thinks-nothing-stretches",
+       "It grows by 2.": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Minutes, five numbers each. Way A: 10, 12, 13, 15, 40. Way B: 14, 15, 16, 17, 18.",
+      "a": "B, its end is at 18",
+      "no": {
+       "A, its median is lower": "uses-one-fact-only",
+       "A, its box starts lower": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Minutes, five numbers each. Way A: 10, 12, 13, 15, 40. Way B: 14, 15, 16, 17, 18.",
+      "a": "A, by its median",
+      "no": {
+       "B, by its largest value": "lets-one-far-value-decide",
+       "B, by its range": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The whole box of A lies to the right of the median of B.",
+      "a": "Most of A is above it.",
+      "no": {
+       "All values of A are above it.": "claims-too-much",
+       "A has more values than B.": "takes-a-long-part-for-many"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The left whisker has the length 0.",
+      "a": "Some values are equal.",
+      "no": {
+       "There are no low values.": "takes-a-long-part-for-many",
+       "The plot must be wrong.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The interquartile range is 0.",
+      "a": "The middle half is equal.",
+      "no": {
+       "All of the values are the same.": "claims-too-much",
+       "The range is 0 as well.": "gives-the-range"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1, 3, 5, 7, 9",
+      "a": "1, 3, 3, 4, 6, 7, 7, 9",
+      "no": {
+       "1, 3, 5, 5, 5, 7, 8, 9": "checks-one-condition-only",
+       "1, 2, 3, 5, 5, 8, 8, 9": "checks-one-condition-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The box goes from 12 to 20. The smallest value is 2, the largest 22.",
+      "a": "20",
+      "no": {
+       "8": "measures-the-box-only",
+       "10": "measures-half-the-plot"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have a list and want to draw its box plot.",
+      "a": "sort the list",
+      "no": {
+       "work out the mean": "mixes-up-mean-and-median",
+       "draw the box": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Some plots end the whisker early and draw a dot beyond it.",
+      "a": "one value far from the rest",
+      "no": {
+       "a quarter of the values": "takes-a-long-part-for-many",
+       "a mistake in the drawing": "claims-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plot-your-own-data",
+   "can": "plot-your-own-data",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "the number of letters in each of 11 words in a row from a book",
+      "n": "11",
+      "h": "5 and 5; the sixth value stands alone"
+     },
+     {
+      "d": "the number of words in each of 12 sentences from a book",
+      "n": "12",
+      "h": "6 and 6; no value stands alone"
+     },
+     {
+      "d": "the sum of two dice, thrown 15 times",
+      "n": "15",
+      "h": "7 and 7; the eighth value stands alone"
+     },
+     {
+      "d": "the number of letters in 8 street or town names on a map",
+      "n": "8",
+      "h": "4 and 4; no value stands alone"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil; dice, a book or a map",
+   "setup": "collect {d}",
+   "ask": "bet: where will the middle half lie? | sort the {n} values and write them in a row | find the median, then the halves ({h}) and the median of each half | draw a number line with even steps, the box from Q1 to Q3, the median line, the whiskers to the ends | count how many values lie in each part and compare the lengths | write two true sentences and one false one about your plot; let a partner find the false one, or find it yourself tomorrow",
+   "watch": [
+    {
+     "see": "the steps on the line are uneven",
+     "means": "lengths then mean nothing",
+     "next": "mark equal steps before you draw"
+    },
+    {
+     "see": "the parts do not hold exactly the same number",
+     "means": "equal values or an odd count do that",
+     "next": "“about a quarter” is the right word"
+    },
+    {
+     "see": "a sentence says that more values are in the longest part",
+     "means": "length was taken for number",
+     "next": "count them"
+    },
+    {
+     "see": "another book gives other quartiles",
+     "means": "its rule for the halves is different",
+     "next": "name the rule you used"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh lists on which every rule agrees": "the form always has 8 values, so the two rules with halves agree; a spreadsheet that goes a part of the way between two values can still differ; no setting asks for equal neighbors at the quartiles",
+  "matching a list with a drawn plot": "no generator (a list of 8 numbers, four drawn plots, tap one)",
+  "odd counts with fresh numbers": "the form has 8 values only; the list has one",
+  "how far a dot must be from the box": "a later rule"
+ },
+ "sources": [
+  "https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data",
+  "https://openstax.org/books/introductory-statistics-2e/pages/2-4-box-plots",
+  "https://en.wikipedia.org/wiki/Quartile"
+ ],
+ "lines": {
+  "boxp.i1": "What is the first quartile? Tap one. Then tap the check mark.",
+  "boxp.i1.why": "The lower half is 1, 3, 5, 6. Its middle is halfway between 3 and 5.",
+  "boxp.i2": "What is the interquartile range? Tap one. Then tap the check mark.",
+  "boxp.i2.why": "Q1 = 3 and Q3 = 10, and 10 − 3 = 7.",
+  "boxp.i3": "Where do the values lie closest together? Tap one. Then tap the check mark.",
+  "boxp.i3.why": "Each part holds about a quarter of the values. The part from 20 to 22 is the shortest.",
+  "boxp.i4": "About what share of the values is above 30? Tap one. Then tap the check mark.",
+  "boxp.i4.why": "30 is the third quartile. One of the four parts lies above it.",
+  "boxp.i5": "About what share lies in the box? Tap one. Then tap the check mark.",
+  "boxp.i5.why": "The box has two parts, and each holds about a quarter.",
+  "boxp.i6": "What does a long right whisker tell you? Tap one. Then tap the check mark.",
+  "boxp.i6.why": "Both whiskers hold about the same number of values.",
+  "boxp.i7": "What do the boxes say about the two classes? Tap one. Then tap the check mark.",
+  "boxp.i7.why": "The box of B is 5 long, and the box of A is 20 long. The medians are equal.",
+  "boxp.i8": "Does the plot show how many values there are? Tap one. Then tap the check mark.",
+  "boxp.i8.why": "8 values and 8,000 values can give the same picture.",
+  "boxp.i9": "Can you read the mean from it? Tap one. Then tap the check mark.",
+  "boxp.i9.why": "The plot is made from places in the sorted list. The mean needs all values.",
+  "boxp.i10": "Which five numbers belong to this list? Tap one. Then tap the check mark.",
+  "boxp.i10.why": "The median is halfway between 8 and 9.",
+  "boxp.i11": "How long is the box? Tap one. Then tap the check mark.",
+  "boxp.i11.why": "The box goes from Q1 to Q3: 12 − 5 = 7.",
+  "boxp.i12": "How long is the left whisker? Tap one. Then tap the check mark.",
+  "boxp.i12.why": "It goes from the smallest value to the box: 10 − 4 = 6.",
+  "boxp.i13": "What is the third quartile? Tap one. Then tap the check mark.",
+  "boxp.i13.why": "The median is 10. Above it stand 11, 14, 15, 18, 21, with 15 in the middle.",
+  "boxp.i14": "Which values are the lower half by the rule of this page? Tap one. Then tap the check mark.",
+  "boxp.i14.why": "With an odd count the middle value belongs to neither half. Some books put it into both.",
+  "boxp.i15": "What explains the two answers? Tap one. Then tap the check mark.",
+  "boxp.i15.why": "With the 3 left out, the lower half is 1, 2. With the 3 kept, it is 1, 2, 3.",
+  "boxp.i16": "What changes in the plot? Tap one. Then tap the check mark.",
+  "boxp.i16.why": "Quartiles depend on places in the list. The largest value stays in the last place.",
+  "boxp.i17": "What does this box show? Tap one. Then tap the check mark.",
+  "boxp.i17.why": "About a quarter lies from 30 to 50, and about a quarter in the short piece from 50 to 52.",
+  "boxp.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "boxp.i18.why": "Sort first: 2, 5, 7, 9. The middle ones are 5 and 7, so the median is 6.",
+  "boxp.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "boxp.i19.why": "The interquartile range is Q3 − Q1: 9 − 3 = 6.",
+  "boxp.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "boxp.i20.why": "Halves 1, 4, 4, 6 and 7, 8, 8, 11. And 8 − 4 = 4.",
+  "boxp.i21": "What happens to the plot? Tap one. Then tap the check mark.",
+  "boxp.i21.why": "All five numbers grow by 5, so all lengths stay.",
+  "boxp.i22": "How does the interquartile range change? Tap one. Then tap the check mark.",
+  "boxp.i22.why": "Both quartiles are doubled, so their distance is doubled.",
+  "boxp.i23": "You must never take more than 20 minutes. Which way? Tap one. Then tap the check mark.",
+  "boxp.i23.why": "For “never” the largest value counts: 40 against 18.",
+  "boxp.i24": "Which way is usually faster? Tap one. Then tap the check mark.",
+  "boxp.i24.why": "At least half of the trips on A took 13 minutes or less. No trip on B did.",
+  "boxp.i25": "What can you say for sure? Tap one. Then tap the check mark.",
+  "boxp.i25.why": "About three quarters of A lie at or above its Q1, and that is right of the median of B. The left whisker may reach lower.",
+  "boxp.i26": "How can that be? Tap one. Then tap the check mark.",
+  "boxp.i26.why": "Smallest value and Q1 are the same number. In 2, 2, 2, 5, 6, 8, 9, 9 this is so.",
+  "boxp.i27": "What does that tell you? Tap one. Then tap the check mark.",
+  "boxp.i27.why": "Q1 = Q3. The whiskers may still be long.",
+  "boxp.i28": "Which list belongs to these five numbers? Tap one. Then tap the check mark.",
+  "boxp.i28.why": "Halves 1, 3, 3, 4 and 6, 7, 7, 9: quartiles 3 and 7, median 5.",
+  "boxp.i29": "What is the range? Tap one. Then tap the check mark.",
+  "boxp.i29.why": "From end to end: 22 − 2 = 20.",
+  "boxp.i30": "What do you do first? Tap one. Then tap the check mark.",
+  "boxp.i30.why": "Median and quartiles are places in the sorted list.",
+  "boxp.i31": "What does a single dot far outside mean? Tap one. Then tap the check mark.",
+  "boxp.i31.why": "Many programs draw far values as dots of their own. The dot is a value like the others."
+ }
+}

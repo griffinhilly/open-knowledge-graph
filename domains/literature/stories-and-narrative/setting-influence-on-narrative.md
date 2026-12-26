@@ -17,61 +17,91 @@ status: draft
 # How Setting Shapes the Story
 
 ## Core Idea
-Setting is not passive backdrop—it actively shapes what characters can do, what challenges they face, and how the plot unfolds. A story set during a storm has different possibilities than one in calm weather; a story in the medieval world has different constraints than one in the future. Setting determines both opportunities and limitations for the narrative.
+The setting of a story opens some ways for its people and closes others. Snow can shut a road, and a carnival can let a princess walk about unknown. Laws, customs, tools and distances do this as well as weather. The setting does not decide everything. Two people in the same storm can act differently.
 
 ## How It's Best Learned
-Select a story and imagine how it would change if the setting were different. If a character was in a city instead of an island, or in modern times instead of the past, how would key events change? What about the setting made certain plot developments possible?
+1. Take a story you know and write its plot in three sentences.
+2. List what the people cannot do because of the place or the time.
+3. List what they can do only there.
+4. Move the story to another country, another century or a spaceship.
+5. Cross out each step that no longer works.
+6. Build a new step that does the same job in the new place.
+7. Look for a detail of the place that never mattered. Ask what it is there for.
+
+You can do this alone or talk it through with a partner.
+
+If you are stuck, ask what would happen if everybody had a phone, or if nobody had one.
 
 ## Common Misconceptions
-- Thinking setting is just aesthetic; setting actively constrains and enables plot.
-- Confusing setting with worldbuilding; setting is the specific place and time of a story, while worldbuilding encompasses broader rules and systems.
-- Assuming settings with fewer details matter less; a sparse setting can be as important and intentional as a richly detailed one.
+- “Setting is decoration.” On a night train the thief cannot get off, and that makes the riddle.
+- Some say that “a setting only gets in the way.” It can also help: a mask hides a princess.
+- “Setting means the landscape.” Laws, customs and tools belong to it too.
+- “Every detail of a place matters for the plot.” The color of the bakery may change nothing.
+- “The setting decides what people do.” It offers choices, and the person chooses.
 
 ## Questions
 
 ```yaml
-- question: A story involves a character needing to escape a dangerous situation. If the story is set on a remote island with no communication to the outside world, how does setting shape what the character can do? How would the story change if it were set in a modern city?
+- question: "The river freezes once in ten years. This winter the brothers can walk to the other bank. What does the setting do?"
   type: multiple-choice
   options:
-  - Setting doesn't affect plot
-  - Setting shapes what's possible. On an island, the character can't call for help easily—they're isolated and must escape using only available resources. In a city, they could call police, find crowds, use transportation. The setting determines what options and challenges exist. Different settings create completely different stories
-  - All settings create the same possibilities
-  - Plot determines setting
+  - "It shuts a way that they would otherwise have"
+  - "It opens a way that they would otherwise lack"
+  - "It gives a feeling but changes nothing"
+  - "It shows what kind of people they are"
   answer: 1
-  explanation: Setting actively enables and constrains action. What happens in a story is directly shaped by when and where it takes place. Authors choose settings that create the specific challenges and possibilities they need for their stories.
+  explanation: "Cold sounds like a hindrance. Here the ice is a bridge."
 
-- question: A historical fiction story is set during World War II. The time period creates constraints (no modern technology, specific political situation) and opportunities (historical events that create drama). How does this setting shape what the story can be?
+- question: "A writer moves a story from 1905 to today. In the plot, a warning comes a day too late. What does the writer have to think about?"
   type: multiple-choice
   options:
-  - Setting is just background
-  - The time period fundamentally shapes the narrative. Characters have access only to WWII-era technology and knowledge. They're living under specific political pressures and experiencing specific historical events. They can't use modern weapons or communication. These constraints and opportunities created by the time period are essential to the plot. Change the time period, and you change the entire story
-  - Any time period would work equally well
-  - Setting doesn't affect historical fiction
-  answer: 1
-  explanation: Historical settings are never interchangeable. The specific time period creates specific conditions that shape what characters face, what they can do, and what the plot becomes. This is why historical fiction depends on accurate period detail.
+  - "Whether the warning is still true"
+  - "Which clothes the messenger wears"
+  - "Why a phone does not solve it at once"
+  - "Nothing, for a warning is a warning"
+  answer: 2
+  explanation: "In 1905 a delay was usual. Today the writer has to find a reason for it."
 
-- question: 'True or False: A story set in a wealthy gated community will naturally have different plot possibilities than one set in a poor neighborhood.'
+- question: "A law or a custom can belong to the setting of a story, not only the landscape."
   type: true-false
   answer: true
-  explanation: Economic setting creates different circumstances, access to resources, social dynamics, and challenges. A character in poverty faces constraints a wealthy character doesn't; a wealthy character faces different social pressures. Setting determines who has access to what and therefore what plots are possible.
+  explanation: "If girls may not enter the hall, that rule shapes the plot as much as a wall would."
 
-- question: 'True or False: A story''s setting can be so minimal or vague that it doesn''t really matter.'
+- question: "If two characters are in the same setting, they have to do the same thing."
   type: true-false
   answer: false
-  explanation: Even minimal or vague settings make choices. A story set in 'a small town' carries different implications than 'a major city.' A story set in 'an unspecified time' creates different possibilities than one set explicitly in the past or future. Even sparse setting makes meaningful choices about constraints and possibilities.
+  explanation: "The setting gives both the same choices. One bars the door against the storm, and the other runs to the horses."
 
-- question: A murder mystery is set in a snowbound hotel where guests are trapped by a blizzard, unable to leave or call for help. How does this setting make the mystery more complex than if the same murder happened in a police precinct?
+- question: "A mystery is set in a hotel cut off by snow. Name one way that the snow closes and one that it opens for the story."
   type: short-answer
-  answer: The snowbound hotel creates isolation, which fundamentally changes the mystery's dynamics. In a police station, authorities are present, evidence can be sent for testing, suspects can be separated and monitored. In a snowbound hotel, the guests must investigate themselves, evidence stays with them, suspects remain mixed together. The setting creates forced proximity and isolation that intensifies psychological pressure. The same murder plot has completely different complications depending on setting. The hotel setting creates a pressure cooker environment where characters can't escape each other or get outside help—this makes internal conflict and relationships central to the mystery. Setting isn't decoration; it's structural.
-  explanation: This tests understanding that setting shapes not just atmosphere but plot mechanics. Different settings create different constraints that fundamentally alter how a story unfolds. Authors choose settings that create the specific conditions their stories need.
+  answer: "Closed: nobody can leave, and no help can come. Opened: the guests have to look for the answer themselves, and they learn things about each other."
+  explanation: "A good answer names something people can no longer do, and something that happens only because of it."
 ```
 
 ## Explainer
 
-Setting is not backdrop—it's architecture. The time and place of a story actively shapes what characters can do, what challenges they face, and how the plot unfolds. A story set in medieval times has different possibilities than one set in the future. A character on an isolated island faces different constraints than one in a city. A story during a pandemic has different urgencies and constraints than one during normal times. These differences aren't superficial; they fundamentally alter what stories can be told and how they're told.
+A princess runs away and wants to buy bread. On any other day everybody would know her. But it is carnival, and all wear masks. Without that night there is no story.
 
-Setting enables and constrains action. What's possible in New York City (crowds, modern technology, police, multiple escape routes) is different from what's possible on a desert island (isolation, limited resources, no outside help). Authors choose settings deliberately to create specific conditions their narratives require. A story about survival needs harsh environmental conditions; a story about urban anonymity needs a city; a story about community needs a tight-knit town. Setting determines whether escape is easy or impossible, whether help is nearby or distant, whether information can be quickly found or is hidden away.
+The setting is the place and the time of a story. It includes weather, distances, tools, laws and customs.
 
-Time period is part of setting and equally crucial. A story set in the past has no modern technology, no internet, no phones. Characters must solve problems using available resources. A story set in the future might have advanced technology that changes what's possible. A story during wartime has constraints and urgencies that peacetime stories don't. Authors choose time periods that create the conditions their stories need.
+A setting can close ways. Read this: “The space station has air for four. Now they are five.”
 
-Setting also shapes social dynamics. A story in a wealthy neighborhood explores different social hierarchies and access to resources than a story in poverty. A story in a minority community explores different pressures and possibilities than a story in a majority community. A story set in an authoritarian society has different constraints than one in a democratic society. These differences are essential—they shape character options, social pressures, and what the story can explore. Understanding how setting shapes narrative helps readers see that authors make deliberate choices about when and where to set their stories. These aren't random decisions; they're fundamental to what the story becomes.
+A setting can also open ways. An elevator gets stuck, and the boss has to listen to the messenger.
+
+Here is one example from start to end. The plot is this: two people who cannot stand each other must talk.
+
+Step 1: ask what keeps them apart. They can simply walk away.
+
+Step 2: find a place that closes this way. Try a lighthouse, where both are on duty until spring.
+
+Step 3: ask what the place offers. There is one logbook in which both must write.
+
+Step 4: let the plot grow. At first only the weather stands in the logbook. Then comes a remark, and then an answer.
+
+Step 5: test your choice. Move the two to a town, and they need never speak again. So the lighthouse carries the plot.
+
+Not every detail works like this. The yellow paint of a bakery may give a picture and no more.
+
+There is also a limit. The place offers choices, and the people choose. That is why two girls can act differently in one storm.
+
+If you write a story, let the place take away the easiest solution.

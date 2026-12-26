@@ -1,0 +1,212 @@
+{
+ "title": "The periodic table",
+ "intro": "You are learning how the periodic table is built. From an element’s place you can tell a lot about how it behaves.",
+ "errors": {
+  "mixes-row-and-column": {
+   "means": "You may have taken a row for a column.",
+   "next": "Say “down is a group, across is a period” and point at each."
+  },
+  "takes-the-neighbor-number": {
+   "means": "You may have gone to the next number and not the next place in the column.",
+   "next": "Add 8 in the upper rows and 18 further down."
+  },
+  "wrong-jump": {
+   "means": "The step you added may not fit this row.",
+   "next": "Count how long the row between the two is."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have gone the opposite way in the table.",
+   "next": "Say the direction aloud: numbers grow to the right and downward."
+  },
+  "looks-at-the-name": {
+   "means": "You may be going by the name or the look.",
+   "next": "Find in which column the element stands."
+  },
+  "tell-as-l": {
+   "means": "Any metal can seem to belong with the lively ones on the left.",
+   "next": "Ask whether it reacts strongly with water and whether it is a metal."
+  },
+  "tell-as-m": {
+   "means": "A well known or useful element can seem to belong in the middle.",
+   "next": "Ask whether you would make a tool, a wire or a ring from it."
+  },
+  "tell-as-r": {
+   "means": "An element that glows, floats or reacts in a surprising way can seem to be a gas or nonmetal.",
+   "next": "Check whether it conducts and shines like a metal."
+  }
+ },
+ "tasks": {
+  "find-your-way": {
+   "title": "Find your way",
+   "about": "This checks that you can find rows, columns and neighbors by number."
+  },
+  "what-will-it-do": {
+   "title": "Where would you look?",
+   "about": "This checks that you can connect the way an element behaves with its place."
+  },
+  "mendeleevs-gap": {
+   "title": "Mendeleev’s gap",
+   "materials": "a sheet of paper, a pencil and, later, a periodic table for checking",
+   "setup": "Draw three boxes in a column and leave the middle one empty. The gap is {g}.\nWrite into the outer boxes:\n{n}",
+   "say": "1. Foretell the weight, state and behavior of the missing element.\n2. Write how sure you are of each.\n3. Reason only from the neighbors.\n4. Then look:\n{r}\n5. Where were you close, and where not?\n6. Why is a forecast that can fail worth more than one that cannot?",
+   "watch": [
+    {
+     "see": "If your weight is off by a few:",
+     "means": "The middle is a rough guess, because the steps are not even.",
+     "next": "Say how far off you were, in percent."
+    },
+    {
+     "see": "If you foretell only what is always true:",
+     "means": "A line such as “it has a weight” cannot fail.",
+     "next": "Name a number."
+    },
+    {
+     "see": "If the melting point does not lie in between:",
+     "means": "Not every property runs smoothly.",
+     "next": "Mark which ones did and which did not."
+    }
+   ],
+   "safety": "Use paper only. The real elements are not for the kitchen.",
+   "values": {
+    "germanium, found in 1886: weight 72.6, gray, brittle, melts at 938 °C": "Germanium, found in 1886: weight 72.6, gray, brittle, melts at 938 °C.",
+    "sodium: weight 23, soft, fizzes strongly in water": "Sodium: weight 23, soft, fizzes strongly in water.",
+    "bromine: weight 79.9, a liquid": "Bromine: weight 79.9, a liquid.",
+    "strontium: weight 87.6, reacts in between": "Strontium: weight 87.6, reacts in between.",
+    "selenium: weight 79, gray or red, conducts better in light": "Selenium: weight 79, gray or red, conducts better in light.",
+    "argon: weight 40, gas, hardly reacts": "Argon: weight 40, gas, hardly reacts."
+   }
+  },
+  "mend-the-table-claim": {
+   "title": "Mend the poster",
+   "materials": "a periodic table, paper and pencil",
+   "setup": "A poster says:\n“{x}”",
+   "say": "1. Point to the place in the table that the claim is about.\n2. What speaks for it, and what against? Then compare:\n{e}\n3. Write it again for a poster, in one line.\n4. Which element would you show beside it?",
+   "watch": [
+    {
+     "see": "If you find an exception and throw the rule away:",
+     "means": "A rule with known exceptions still helps.",
+     "next": "Write “mostly” and name the exception."
+    },
+    {
+     "see": "If you mix up period and group:",
+     "means": "A period runs across, and a group runs down.",
+     "next": "Draw an arrow for each."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "those in a column do; a row runs from a violent metal to a gas that hardly reacts": "Those in a column do; a row runs from a violent metal to a gas that hardly reacts.",
+    "in 1869 nobody knew of protons; he sorted by weight and by behavior": "In 1869 nobody knew of protons; he sorted by weight and by behavior.",
+    "Lothar Meyer worked on a similar one; Mendeleev dared to leave gaps and to foretell": "Lothar Meyer worked on a similar one; Mendeleev dared to leave gaps and to foretell.",
+    "it stands there for its one outer electron, but it is a gas and a nonmetal": "It stands there for its one outer electron, but it is a gas and a nonmetal.",
+    "row 7 is full since the names of 2016; whether 119 can be made is open": "Row 7 is full since the names of 2016; whether 119 can be made is open.",
+    "iron, oxygen and silicon are common; the last ones exist for moments, a few atoms at a time": "Iron, oxygen and silicon are common; the last ones exist for moments, a few atoms at a time.",
+    "Na, Fe and Au come from Latin: natrium, ferrum, aurum": "Na, Fe and Au come from Latin: natrium, ferrum, aurum."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which number stands below lithium? Tap one. Then tap the check mark.",
+  "num.i1.why": "3 + 8 = 11, which is sodium.",
+  "num.i2": "Which number stands below sodium? Tap one. Then tap the check mark.",
+  "num.i2.why": "11 + 8 = 19, which is potassium.",
+  "num.i3": "Which number stands below potassium? Tap one. Then tap the check mark.",
+  "num.i3.why": "19 + 18 = 37, which is rubidium.",
+  "num.i4": "Which number has chlorine? Tap one. Then tap the check mark.",
+  "num.i4.why": "9 + 8 = 17.",
+  "num.i5": "Which number has bromine? Tap one. Then tap the check mark.",
+  "num.i5.why": "17 + 18 = 35.",
+  "num.i6": "Which number has argon? Tap one. Then tap the check mark.",
+  "num.i6.why": "10 + 8 = 18.",
+  "num.i7": "Which number has xenon? Tap one. Then tap the check mark.",
+  "num.i7.why": "36 + 18 = 54.",
+  "num.i8": "With which number does row 3 end? Tap one. Then tap the check mark.",
+  "num.i8.why": "2 + 8 + 8 = 18, which is argon.",
+  "num.i9": "With which number does row 3 begin? Tap one. Then tap the check mark.",
+  "num.i9.why": "Row 3 comes after 2 + 8 = 10, so it begins with 11.",
+  "num.i10": "Which number stands above? Tap one. Then tap the check mark.",
+  "num.i10.why": "14 − 8 = 6, which is carbon.",
+  "num.i11": "Which number stands above it? Tap one. Then tap the check mark.",
+  "num.i11.why": "15 − 8 = 7, which is nitrogen.",
+  "num.i12": "Which number stands above it? Tap one. Then tap the check mark.",
+  "num.i12.why": "20 − 8 = 12, which is magnesium.",
+  "num.i13": "Which number stands directly to its left? Tap one. Then tap the check mark.",
+  "num.i13.why": "One place to the left is one number less.",
+  "num.i14": "Which number stands directly to its right? Tap one. Then tap the check mark.",
+  "num.i14.why": "One place to the right is one number more.",
+  "num.i15": "Which number comes next in the column? Tap one. Then tap the check mark.",
+  "num.i15.why": "20 + 18 = 38, which is strontium.",
+  "num.i16": "Which number comes next in the column? Tap one. Then tap the check mark.",
+  "num.i16.why": "16 + 18 = 34, which is selenium.",
+  "num.i17": "Which number has silver? Tap one. Then tap the check mark.",
+  "num.i17.why": "29 + 18 = 47.",
+  "num.i18": "Which number has gold? Tap one. Then tap the check mark.",
+  "num.i18.why": "47 + 32 = 79.",
+  "num.i19": "What do they have in common? Tap one. Then tap the check mark.",
+  "num.i19.why": "They stand below each other.",
+  "num.i20": "What do they have in common? Tap one. Then tap the check mark.",
+  "num.i20.why": "They stand side by side.",
+  "num.i21": "How many places does row 7 have, if row 6 ended with 86? Tap one. Then tap the check mark.",
+  "num.i21.why": "118 − 86 = 32.",
+  "num.i22": "How many elements are in row 6? Tap one. Then tap the check mark.",
+  "num.i22.why": "86 − 54 = 32.",
+  "num.i23": "Where would it stand? Tap one. Then tap the check mark.",
+  "num.i23.why": "A new row begins on the left.",
+  "num.i24": "Under which element does it stand? Tap one. Then tap the check mark.",
+  "num.i24.why": "118 − 32 = 86.",
+  "num.i25": "Which weight fits the first gap best? Tap one. Then tap the check mark.",
+  "num.i25.why": "The weight must lie between the two, and gallium has about 70.",
+  "num.i26": "What weight would you foretell? Tap one. Then tap the check mark.",
+  "num.i26.why": "(28 + 119) ÷ 2 = 73.5, and germanium has 72.6.",
+  "num.i27": "What weight would you foretell? Tap one. Then tap the check mark.",
+  "num.i27.why": "(40 + 137) ÷ 2 = 88.5, and strontium has 87.6.",
+  "num.i28": "What weight would you foretell? Tap one. Then tap the check mark.",
+  "num.i28.why": "The middle is 81, and bromine has 79.9.",
+  "num.i29": "What weight would you foretell? Tap one. Then tap the check mark.",
+  "num.i29.why": "The middle is 23, and sodium has just that.",
+  "num.i30": "How many years later was that? Tap one. Then tap the check mark.",
+  "num.i30.why": "1875 − 1871 = 4.",
+  "num.i31": "How many years later was that? Tap one. Then tap the check mark.",
+  "num.i31.why": "1886 − 1871 = 15.",
+  "tell": "Where would you look for this element? Tap one. Then tap the check mark.",
+  "tell.l": "Soft or light metals that react strongly stand there.",
+  "tell.m": "The everyday metals and the precious ones stand there.",
+  "tell.r": "Nonmetals and gases stand there.",
+  "tell.r1": "This is sodium or another metal of column 1.",
+  "tell.r2": "This fits sodium or potassium.",
+  "tell.r3": "This fits a metal of column 1.",
+  "tell.r4": "This is lithium, in column 1.",
+  "tell.r5": "This is calcium, in column 2.",
+  "tell.r6": "This is potassium, which stands below sodium.",
+  "tell.r7": "This is potassium, in column 1.",
+  "tell.r8": "This is calcium, in column 2.",
+  "tell.r9": "This is magnesium, in column 2.",
+  "tell.r10": "This is sodium, in column 1.",
+  "tell.r11": "It has always reacted already, as the metals of column 1 do.",
+  "tell.r12": "This is sodium, below lithium.",
+  "tell.r13": "This is copper, in the middle block.",
+  "tell.r14": "This is iron, in the middle block.",
+  "tell.r15": "This is gold, in the middle block.",
+  "tell.r16": "This is silver, in the middle block.",
+  "tell.r17": "This is tungsten, in the middle block.",
+  "tell.r18": "This is chromium, in the middle block.",
+  "tell.r19": "This is cobalt, in the middle block.",
+  "tell.r20": "This is copper, in the middle block.",
+  "tell.r21": "This is platinum, in the middle block.",
+  "tell.r22": "This is titanium, in the middle block.",
+  "tell.r23": "This is mercury, the odd one of the middle block.",
+  "tell.r24": "This is zinc, in the middle block.",
+  "tell.r25": "This is helium, on the right.",
+  "tell.r26": "This is oxygen, on the right.",
+  "tell.r27": "This is sulfur, on the right.",
+  "tell.r28": "This is neon, on the right.",
+  "tell.r29": "This is chlorine, on the right.",
+  "tell.r30": "This is nitrogen, on the right.",
+  "tell.r31": "This is carbon, on the right side.",
+  "tell.r32": "This fits fluorine and its column on the right.",
+  "tell.r33": "This is phosphorus, on the right.",
+  "tell.r34": "This fits the noble gases in the last column.",
+  "tell.r35": "This is iodine, on the right.",
+  "tell.r36": "This is silicon, which stands on the border toward the right."
+ }
+}

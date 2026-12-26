@@ -1,0 +1,177 @@
+{
+  "title": "Surface area",
+  "intro": "You are learning how to add up the outer faces of a solid. That is not the space inside.",
+  "errors": {
+    "takes-every-solid-for-a-box": {
+      "means": "Not every solid has the faces of a box.",
+      "next": "List the shapes in its net."
+    },
+    "mixes-up-edges-and-faces": {
+      "means": "A face is a flat side, and an edge is a line.",
+      "next": "Lay your hand flat on each face."
+    },
+    "counts-one-part": {
+      "means": "You counted only some of the faces.",
+      "next": "Say how many faces there are, then add them all."
+    },
+    "counts-a-face-that-is-missing": {
+      "means": "One of the faces you added is not there.",
+      "next": "Draw the net and see which face is left out."
+    },
+    "forgets-the-hidden-faces": {
+      "means": "Only faces on the outside count, and glued faces are shut in.",
+      "next": "Count the small squares you could still touch."
+    },
+    "thinks-same-volume-same-surface": {
+      "means": "The same space inside can have more or less outside.",
+      "next": "Work out both surfaces."
+    },
+    "counts-the-faces-only": {
+      "means": "Six squares are needed, but they must also fold onto six different sides.",
+      "next": "Fold the net in your mind, one square at a time."
+    },
+    "thinks-folding-changes-the-area": {
+      "means": "Folding moves the paper but does not change its size.",
+      "next": "Picture the paper flat again."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "takes-times-for-plus": {
+      "means": "You multiplied where the areas must be added, or the other way around.",
+      "next": "Add the areas of all the faces."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "forgets-the-new-faces": {
+      "means": "A cut, or a piece taken out, opens new faces.",
+      "next": "Look at the places that were hidden before."
+    },
+    "changes-square-units-like-lengths": {
+      "means": "A square unit changes in length and in width.",
+      "next": "Draw one square with its rows."
+    },
+    "takes-nearly-for-exactly": {
+      "means": "A value that is close is not exact.",
+      "next": "Check whether the paper must overlap."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    }
+  },
+  "tasks": {
+    "six-faces": {
+      "title": "Surface of a box",
+      "about": "This checks that you can find the surface area of a box."
+    },
+    "cover-or-fill": {
+      "title": "Cover or fill?",
+      "about": "This checks that you keep surface area and volume apart."
+    },
+    "faces-that-count": {
+      "title": "Faces that count",
+      "about": "This checks that you count the right faces and use nets."
+    },
+    "net-on-squared-paper": {
+      "title": "A net on squared paper",
+      "materials": "squared paper, a pencil, a ruler, scissors with round tips, tape",
+      "setup": "Today your box is {b} squares.",
+      "say": "1. Draw its net: six rectangles that hang together.\n2. Write the area into each face.\nThe three sizes are {f}.\n3. Add all six.\nCheck: {s} squares.\n4. Cut it out and fold it. Does it close? If not, which edges do not match?\n5. How many cubes fit in?\nCheck: {v}.\n6. Find a box with whole numbers that holds as many cubes and has more surface.\nOne of them: {o}.\n7. Write one sentence. Why does the long flat box need more paper?",
+      "watch": [
+        {
+          "see": "If your sum is half of {s}:",
+          "means": "One face of each pair is missing.",
+          "next": "Color equal faces the same color."
+        },
+        {
+          "see": "If your box does not close:",
+          "means": "Two edges that meet differ in length, or a face hangs in the wrong place.",
+          "next": "Mark the edges that should meet."
+        },
+        {
+          "see": "If you wrote the volume in squares:",
+          "means": "Inside you count cubes, not squares.",
+          "next": "Say what one unit looks like."
+        },
+        {
+          "see": "If a net of another shape folds as well:",
+          "means": "There are several right nets.",
+          "next": "Look for one more."
+        }
+      ],
+      "safety": "Cut with scissors while you sit at a table, and cut away from your body."
+    }
+  },
+  "lines": {
+    "surf.i1": "What is its surface area? Tap one. Then tap the check mark.",
+    "surf.i1.why": "30 + 12 + 10 = 52 for three faces, and 2 × 52 = 104.",
+    "surf.i2": "What is the surface area of the cube? Tap one. Then tap the check mark.",
+    "surf.i2.why": "One face is 5 × 5 = 25, and 6 × 25 = 150.",
+    "surf.i3": "How many faces must you add? Tap one. Then tap the check mark.",
+    "surf.i3.why": "2 triangles and 3 rectangles.",
+    "surf.i4": "What does its net show? Tap one. Then tap the check mark.",
+    "surf.i4.why": "One triangle rises from each side of the square. At the top there is only a point.",
+    "surf.i5": "What must you know about the chest? Tap one. Then tap the check mark.",
+    "surf.i5.why": "Paint covers the outside, so you need the area of the faces.",
+    "surf.i6": "What does this question ask for? Tap one. Then tap the check mark.",
+    "surf.i6.why": "Filling is about the space inside.",
+    "surf.i7": "Which unit fits the answer? Tap one. Then tap the check mark.",
+    "surf.i7.why": "Faces are flat, and flat areas are counted in squares.",
+    "surf.i8": "What is the area of the outside? Tap one. Then tap the check mark.",
+    "surf.i8.why": "One bottom of 60, two walls of 40, two walls of 24: 60 + 80 + 48 = 188.",
+    "surf.i9": "How much larger does the surface get? Tap one. Then tap the check mark.",
+    "surf.i9.why": "Each face grows 3 times in length and 3 times in width: 3 × 3 = 9.",
+    "surf.i10": "What is the surface area now? Tap one. Then tap the check mark.",
+    "surf.i10.why": "Three cubes have 18 faces. Four of them are hidden by the glue.",
+    "surf.i11": "What is the surface area of the large cube? Tap one. Then tap the check mark.",
+    "surf.i11.why": "Each of the 6 large faces has 2 × 2 = 4, and 6 × 4 = 24.",
+    "surf.i12": "Both boxes hold 12 cubes. Which has more surface? Tap one. Then tap the check mark.",
+    "surf.i12.why": "A: 2 × (1 + 12 + 12) = 50. B: 2 × (4 + 6 + 6) = 32.",
+    "surf.i13": "Does this net fold into a cube? Tap one. Then tap the check mark.",
+    "surf.i13.why": "Four squares go round. The other two lie on top of them, and the ends stay open.",
+    "surf.i14": "What is the surface area of the finished box? Tap one. Then tap the check mark.",
+    "surf.i14.why": "Folding moves the faces. It does not change their size.",
+    "surf.i15": "Which face is still missing? Tap one. Then tap the check mark.",
+    "surf.i15.why": "Opposite faces are equal, so each size comes in a pair.",
+    "surf.i16": "What is the whole surface? Tap one. Then tap the check mark.",
+    "surf.i16.why": "6 + 8 + 12 = 26, and each face comes twice: 2 × 26 = 52.",
+    "surf.i17": "What is the surface area of this prism? Tap one. Then tap the check mark.",
+    "surf.i17.why": "The rectangles: 30 + 40 + 50 = 120. The triangles: 2 × 6 = 12.",
+    "surf.i18": "What is the surface area of this pyramid? Tap one. Then tap the check mark.",
+    "surf.i18.why": "36 + 4 × 15 = 96.",
+    "surf.i19": "How long is one edge? Tap one. Then tap the check mark.",
+    "surf.i19.why": "54 ÷ 6 = 9 for one face, and 3 × 3 = 9.",
+    "surf.i20": "How large is the label? Tap one. Then tap the check mark.",
+    "surf.i20.why": "Four faces of 5 × 12 = 60: 4 × 60 = 240. Top and bottom have no label.",
+    "surf.i21": "How many square meters are painted? Tap one. Then tap the check mark.",
+    "surf.i21.why": "2 × (4 × 2.5) + 2 × (3 × 2.5) = 20 + 15 = 35. Floor and ceiling are not painted.",
+    "surf.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "surf.i22.why": "Each face has a twin: 2 × 41 = 82.",
+    "surf.i23": "What went wrong? Tap one. Then tap the check mark.",
+    "surf.i23.why": "The faces are 25, 10 and 10: 2 × 45 = 90 square cm.",
+    "surf.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "surf.i24.why": "Six equal faces of 16 square cm make 96.",
+    "surf.i25": "Which pair of boxes breaks this rule? Tap one. Then tap the check mark.",
+    "surf.i25.why": "Volumes 12 and 18, surfaces 50 and 42: the one that holds less has more surface.",
+    "surf.i26": "What happens to the surface, all pieces together? Tap one. Then tap the check mark.",
+    "surf.i26.why": "All old faces are still there, and the cut opens two new ones.",
+    "surf.i27": "How many square centimeters is that? Tap one. Then tap the check mark.",
+    "surf.i27.why": "A square meter is 100 cm long and 100 cm wide: 100 × 100 = 10,000.",
+    "surf.i28": "What happens to the surface area? Tap one. Then tap the check mark.",
+    "surf.i28.why": "Three small faces go, and three behind them come to light.",
+    "surf.i29": "Will one sheet of exactly that area do? Tap one. Then tap the check mark.",
+    "surf.i29.why": "The area is the least you need. Folds and overlaps need more.",
+    "surf.i30": "Why does the formula have a 2 three times? Tap one. Then tap the check mark.",
+    "surf.i30.why": "Top and bottom, front and back, left and right: three pairs.",
+    "surf.i31": "What is the surface area of this long box? Tap one. Then tap the check mark.",
+    "surf.i31.why": "2 × (9 + 9 + 1) = 38."
+  }
+}

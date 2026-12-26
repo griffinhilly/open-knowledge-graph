@@ -1,0 +1,224 @@
+{
+ "title": "Sensors and feedback",
+ "intro": "You are learning how a machine measures its own result and corrects itself, and where a sensor can fail.",
+ "errors": {
+  "sign-the-wrong-way": {
+   "means": "You may have taken reading − target.",
+   "next": "Write target first. Ask if too cold gives a positive error."
+  },
+  "mixes-close-and-alike": {
+   "means": "You may take “always the same” for “right”.",
+   "next": "Five equal readings can all be wrong. Compare with a better instrument."
+  },
+  "trusts-the-number": {
+   "means": "You may be believing each reading.",
+   "next": "It may be out of range, late or in the wrong place. Ask what it touches."
+  },
+  "feedback-cures-all": {
+   "means": "You may think that a loop makes up for a bad sensor.",
+   "next": "It follows the reading, not the truth. Ask what a wrong reading does."
+  },
+  "sees-a-loop-everywhere": {
+   "means": "You may take a timer for feedback.",
+   "next": "Ask what is measured. With no result measured, the loop is open."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Write target − reading and check the units."
+  },
+  "tell-as-range": {
+   "means": "A large or small number can seem beyond the scale.",
+   "next": "Ask if the value is past what the sensor can take."
+  },
+  "tell-as-step": {
+   "means": "A small change can seem lost between steps.",
+   "next": "Ask if the change is smaller than one step."
+  },
+  "tell-as-offset": {
+   "means": "Any wrong reading can seem always wrong by the same amount.",
+   "next": "Ask if it is off by the same amount each time."
+  },
+  "tell-as-slow": {
+   "means": "A sensor that misses something can seem only slow.",
+   "next": "Ask if it would be right after a while."
+  }
+ },
+ "tasks": {
+  "target-minus-reading": {
+   "title": "Target minus reading",
+   "about": "This checks that you can find the error and judge what a sensor and a loop will do."
+  },
+  "what-limits-this-sensor": {
+   "title": "What limits this sensor?",
+   "about": "This checks that you can name the trouble with a reading."
+  },
+  "alike-or-right": {
+   "title": "Alike or right?",
+   "materials": "Paper, pencil, ruler and this measuring tool: {m}.",
+   "setup": "Pick something about as long as your arm, such as a table edge. Measure it once with the ruler: your best value. Then do not look.",
+   "say": "1. Measure it five times with the tool, from the start each time. Write each number.\n2. Work out the average and the gap between largest and smallest.\n3. How alike are they? How right?\n4. Compare:\n{a}.\n5. Can the tool be corrected, or do you need more readings?",
+   "watch": [
+    {
+     "see": "If all five numbers are the same:",
+     "means": "You may have remembered the first one.",
+     "next": "Let somebody else read, or cover the numbers."
+    },
+    {
+     "see": "If you call it good because the numbers are alike:",
+     "means": "Alike is not right.",
+     "next": "Compare with the careful value."
+    },
+    {
+     "see": "If you change the way of measuring halfway:",
+     "means": "Then you measure two things.",
+     "next": "Measure five times the same way."
+    }
+   ],
+   "safety": "Use only paper, string and ruler. Never put string around a neck, and put it away after.",
+   "values": {
+    "alike within a few cm, but off if your span is not 18: measure your span and correct it": "Alike within a few cm, but off if your span is not 18. Measure your span and correct it",
+    "very alike, but wrong in the same way each time: correct it": "Very alike, but wrong in the same way each time. Correct it",
+    "jumpy; the average is often better than most single guesses": "Jumpy, but the average is often better than most single guesses",
+    "it depends on how hard you pull: a rule for pulling helps": "It depends on how hard you pull, so a rule for pulling helps",
+    "jumpy: the tool is good, its use is not": "Jumpy. The tool is good, but its use is not"
+   }
+  },
+  "sensor-for-the-job": {
+   "title": "A sensor for the job",
+   "materials": "Paper and pencil.",
+   "setup": "The job: {j}.",
+   "say": "1. Write the target and what must be measured.\n2. What range, step and speed are needed?\n3. Where does the sensor sit, and what could fool it?\n4. Open or closed loop: is the result measured?\n5. What shall happen if the sensor fails?\n6. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If you choose the finest and fastest one:",
+     "means": "It costs more and is not needed.",
+     "next": "Ask what the job needs."
+    },
+    {
+     "see": "If you forget what the sensor touches:",
+     "means": "It measures its own place.",
+     "next": "Ask if that is the place that counts."
+    },
+    {
+     "see": "If you leave out a failure:",
+     "means": "Wires break.",
+     "next": "Ask what the safe side is for this job."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "closed loop; range 15 to 35, steps of 0.5; not beside the heater; on failure: heater off and a sign": "Closed loop, range 15 to 35, steps of 0.5, not beside the heater. On failure, heater off and a sign",
+    "a timer is an open loop; a sensor for color would close it, but it costs more and gets dirty": "A timer is an open loop. A color sensor would close it, but it costs more and gets dirty",
+    "quick; a light beam and a push sensor, too; on failure the door stays open": "Quick, with a light beam and a push sensor. On failure the door stays open",
+    "closed loop with a sensor in the soil; slow is fine; a longest time as a stop": "Closed loop with a sensor in the soil. Slow is fine, with a longest time as a stop",
+    "open loop: a clock is enough": "Open loop, since a clock is enough",
+    "closed loop, many readings a second; steps of a few cm; tall grass can fool it; on failure: land slowly": "Closed loop, many readings a second, steps of a few cm. Tall grass can fool it. On failure, land slowly"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i1.why": "Target − reading is 20 − 17 = +3: too cold, so heat more.",
+  "num.i2": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i2.why": "Target − reading is 20 − 24 = −4: too warm.",
+  "num.i3": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i3.why": "Target − reading is 90 − 84 = +6: too slow.",
+  "num.i4": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i4.why": "Target − reading is 50 − 58 = −8: too high.",
+  "num.i5": "How warm is it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Take off the 2 °C that the thermometer adds.",
+  "num.i6": "How heavy is the apple? Tap one. Then tap the check mark.",
+  "num.i6.why": "The empty reading comes off: 195 − 15 = 180 g.",
+  "num.i7": "At which true warmth does the loop come to rest? Tap one. Then tap the check mark.",
+  "num.i7.why": "The loop rests when the sensor says 20, which is really 22 °C.",
+  "num.i8": "What is the average? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 250, and 250 ÷ 5 = 50 mm.",
+  "num.i9": "What is this sensor like? Tap one. Then tap the check mark.",
+  "num.i9.why": "All are about 10 too little, so that can be corrected.",
+  "num.i10": "What is this sensor like? Tap one. Then tap the check mark.",
+  "num.i10.why": "The average is 80, but single readings are off by up to 7.",
+  "num.i11": "What helps most with it? Tap one. Then tap the check mark.",
+  "num.i11.why": "Ups and downs cancel out in part.",
+  "num.i12": "What will it show? Tap one. Then tap the check mark.",
+  "num.i12.why": "180 °C is out of the sensor’s range.",
+  "num.i13": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i13.why": "The color of the bread is not measured.",
+  "num.i14": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i14.why": "The float measures the water level, which is the result.",
+  "num.i15": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i15.why": "Nobody measures how wet the soil is.",
+  "num.i16": "What would turn it into a closed loop? Tap one. Then tap the check mark.",
+  "num.i16.why": "A soil sensor measures the result and stops the water.",
+  "num.i17": "Which part are your eyes? Tap one. Then tap the check mark.",
+  "num.i17.why": "Your eyes measure the water level.",
+  "num.i18": "What does the room do? Tap one. Then tap the check mark.",
+  "num.i18.why": "The sensor feels the lamp and stops the heater too early.",
+  "num.i19": "What will a simple loop do? Tap one. Then tap the check mark.",
+  "num.i19.why": "A simple loop believes the reading and heats on.",
+  "num.i20": "What should the machine do? Tap one. Then tap the check mark.",
+  "num.i20.why": "Two that agree suggest that the third has failed.",
+  "num.i21": "What can happen? Tap one. Then tap the check mark.",
+  "num.i21.why": "The loop does not yet know that it is warm enough.",
+  "num.i22": "What is right? Tap one. Then tap the check mark.",
+  "num.i22.why": "Use as many as the job and its safety need.",
+  "num.i23": "What is the likely reason? Tap one. Then tap the check mark.",
+  "num.i23.why": "Small jumps of a tenth are normal for a sensor.",
+  "num.i24": "What may it show? Tap one. Then tap the check mark.",
+  "num.i24.why": "3 g is less than one step of 5 g.",
+  "num.i25": "How far away is the wall? Tap one. Then tap the check mark.",
+  "num.i25.why": "Sound goes there and back: 3.4 m ÷ 2 = 1.7 m.",
+  "num.i26": "How many turns is that? Tap one. Then tap the check mark.",
+  "num.i26.why": "150 pulses ÷ 20 = 7.5 turns.",
+  "num.i27": "What has happened to the error? Tap one. Then tap the check mark.",
+  "num.i27.why": "The error went from 15 to 3, so the loop is working.",
+  "num.i28": "What is the first question of the engineer? Tap one. Then tap the check mark.",
+  "num.i28.why": "Dark cloth sends back little light, so the sensor may miss it.",
+  "num.i29": "Why? Tap one. Then tap the check mark.",
+  "num.i29.why": "What was not tested may fail in use.",
+  "num.i30": "What is this? Tap one. Then tap the check mark.",
+  "num.i30.why": "The body measures, compares and corrects without any electronics.",
+  "lim": "What is the trouble with this sensor? Tap one. Then tap the check mark.",
+  "lim.r": "the real value lies beyond what it can measure",
+  "lim.s": "the change is smaller than one step",
+  "lim.o": "a fixed error that could be corrected",
+  "lim.t": "it would show the right value, only later",
+  "lim.r1": "The tea is hotter than the scale goes.",
+  "lim.r2": "A brick is too heavy for this scale.",
+  "lim.r3": "The table is longer than the ruler.",
+  "lim.r4": "The sensor is at its upper end.",
+  "lim.r5": "The drum is louder than it can take.",
+  "lim.r6": "99 is the highest number it can show.",
+  "lim.r7": "The pressure is beyond the scale.",
+  "lim.r8": "The sea is below the foot of the gauge.",
+  "lim.r9": "A cup of water is less than one step.",
+  "lim.r10": "Seconds are smaller than one step.",
+  "lim.r11": "Half a degree is less than one step.",
+  "lim.r12": "A coin is thinner than one mark.",
+  "lim.r13": "A glass is less than one liter.",
+  "lim.r14": "The steps are 20 percent wide.",
+  "lim.r15": "The hill is lower than one step.",
+  "lim.r16": "Three lamps give only three steps.",
+  "lim.r17": "It is five minutes fast every time.",
+  "lim.r18": "Every reading is 12 g too high.",
+  "lim.r19": "Every length reads 1 cm too much.",
+  "lim.r20": "Every reading is 2 °C too high.",
+  "lim.r21": "Every reading is 8 degrees too far east.",
+  "lim.r22": "Every reading is 4 km/h too high.",
+  "lim.r23": "Every reading is 3 mm too high.",
+  "lim.r24": "Everybody reads 2 cm too tall.",
+  "lim.r25": "The warmth of the kitchen needs time to leave it.",
+  "lim.r26": "The number comes a day late.",
+  "lim.r27": "Warmth needs time to get into the thick probe.",
+  "lim.r28": "The picture comes two seconds late.",
+  "lim.r29": "The smoke reaches it late. At a smoke alarm, everybody gets out at once and calls 911 from outside.",
+  "lim.r30": "The water needs hours to reach the gauge.",
+  "lim.r31": "The data are right but come late.",
+  "lim.r32": "The needle lags behind the engine."
+ },
+ "words": {
+  "closed loop with a slow sensor": "closed loop, slow sensor",
+  "no loop, for there is no wire": "no loop, as it has no wire",
+  "What does this sensor need to see?": "What does the sensor need to see?",
+  "Nothing, a loop corrects that at once": "Nothing, the loop fixes it now"
+ }
+}

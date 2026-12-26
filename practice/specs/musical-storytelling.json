@@ -1,0 +1,912 @@
+{
+ "topic": "musical-storytelling",
+ "learner": "self",
+ "understand": {
+  "theme": "a short tune can stand for a character, a place or a thing; the word is leitmotif",
+  "change": "if it is changed, something has happened to the character: slower, lower, broken off, in minor, with another instrument",
+  "meet": "two themes at once: two characters meet, or one thinks of the other",
+  "arc": "an order of loudness, speed and silence makes a story: beginning, rise, turn, end",
+  "learn": "what a theme means has to be learned first: show it together with the character",
+  "open": "without words listeners make up different stories; that is no mistake; a title or picture points the way",
+  "habit": "low = dark and high = light is a habit in much film music, not a law",
+  "end": "in Grieg’s “In the Hall of the Mountain King” the music starts softly, low and slowly, grows faster and louder, and ends very loud and very fast"
+ },
+ "can": {
+  "map": {
+   "claim": "explain",
+   "does": "reads a story from a map of themes"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "names how a theme was changed"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes two themes and lets them meet"
+  },
+  "arc": {
+   "claim": "transfer",
+   "does": "plans loudness, speed and silence for a silent scene"
+  }
+ },
+ "errors": {
+  "hears-only-half": {
+   "looks": "uses one part of what is heard",
+   "suggests": "one clue seems enough",
+   "next": "which notes, which instrument, and who is meant?"
+  },
+  "names-somebody-else": {
+   "looks": "names a character whose theme does not sound",
+   "suggests": "the character is on the map",
+   "next": "compare the notes one by one"
+  },
+  "change-as-r": {
+   "looks": "thinks that speed or rhythm changed",
+   "suggests": "it feels different",
+   "next": "are the notes longer, shorter or faster?"
+  },
+  "change-as-h": {
+   "looks": "thinks that the notes changed",
+   "suggests": "it sounds strange",
+   "next": "write the letters: are they the same or moved?"
+  },
+  "change-as-t": {
+   "looks": "thinks that the instrument changed",
+   "suggests": "the color seems different",
+   "next": "who plays it now, and who before?"
+  },
+  "change-as-l": {
+   "looks": "thinks that loudness or company changed",
+   "suggests": "it comes across stronger or weaker",
+   "next": "is the tune itself the same, only nearer, farther or in a crowd?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-it-now",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "map",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The old boat: cello, A E A G. The night watch: horn, D A D. The thief: muted trumpet, E F E D.\nYou hear A E A G, and at the same time D A D.\nWho is on stage?",
+      "a": "the old boat and the night watch",
+      "no": {
+       "the old boat and the thief": "names-somebody-else",
+       "the night watch alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The fox: clarinet, C E G C. The night watch: horn, D A D. The old boat: cello, A E A G.\nYou hear C E G C, played by the instrument of the night watch (horn).\nWhat fits best?",
+      "a": "the fox, in the manner of the night watch",
+      "no": {
+       "the night watch, for one hears the night watch’s instrument": "hears-only-half",
+       "the old boat, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The giant: tuba, F C F. The clockmaker: plucked strings, G D G D. The fox: clarinet, C E G C.\nThe giant says: “There is nobody here but me.” Under it you hear G D G D, fast and loud.\nWhat does the music tell?",
+      "a": "it points to the clockmaker",
+      "no": {
+       "it shows that the giant is alone": "hears-only-half",
+       "it points to the fox": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The thief: muted trumpet, E F E D. The clockmaker: plucked strings, G D G D. The twins: two trumpets, G C E G.\nYou hear E F E D, and at the same time G D G D.\nWho is on stage?",
+      "a": "the thief and the clockmaker",
+      "no": {
+       "the thief and the twins": "names-somebody-else",
+       "the thief alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The girl with the map: flute, E G A E. The storm: timpani and low brass, C C♯ C. The queen: trumpet and drums, C G C G.\nYou hear E G A E, played by the instrument of the storm (timpani and low brass).\nWhat fits best?",
+      "a": "the girl with the map, in the manner of the storm",
+      "no": {
+       "the storm, for one hears the storm’s instrument": "hears-only-half",
+       "the queen, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The thief: muted trumpet, E F E D. The fox: clarinet, C E G C. The cat: bassoon, B C B A.\nThe thief says: “There is nobody here but me.” Under it you hear C E G C, broken off after two notes.\nWhat does the music tell?",
+      "a": "it points to the fox",
+      "no": {
+       "it shows that the thief is alone": "hears-only-half",
+       "it points to the cat": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The fox: clarinet, C E G C. The thief: muted trumpet, E F E D. The twins: two trumpets, G C E G.\nYou hear C E G C, and at the same time E F E D.\nWho is on stage?",
+      "a": "the fox and the thief",
+      "no": {
+       "the fox and the twins": "names-somebody-else",
+       "the fox alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The cat: bassoon, B C B A. The night watch: horn, D A D. The girl with the map: flute, E G A E.\nYou hear B C B A, played by the instrument of the night watch (horn).\nWhat fits best?",
+      "a": "the cat, in the manner of the night watch",
+      "no": {
+       "the night watch, for one hears the night watch’s instrument": "hears-only-half",
+       "the girl with the map, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The girl with the map: flute, E G A E. The thief: muted trumpet, E F E D. The night watch: horn, D A D.\nThe girl with the map says: “There is nobody here but me.” Under it you hear E F E D, broken off after two notes.\nWhat does the music tell?",
+      "a": "it points to the thief",
+      "no": {
+       "it shows that the girl with the map is alone": "hears-only-half",
+       "it points to the night watch": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The queen: trumpet and drums, C G C G. The night watch: horn, D A D. The old boat: cello, A E A G.\nYou hear C G C G, and at the same time D A D.\nWho is on stage?",
+      "a": "the queen and the night watch",
+      "no": {
+       "the queen and the old boat": "names-somebody-else",
+       "the night watch alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The old boat: cello, A E A G. The twins: two trumpets, G C E G. The giant: tuba, F C F.\nYou hear A E A G, played by the instrument of the twins (two trumpets).\nWhat fits best?",
+      "a": "the old boat, in the manner of the twins",
+      "no": {
+       "the twins, for one hears the twins’ instrument": "hears-only-half",
+       "the giant, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The queen: trumpet and drums, C G C G. The thief: muted trumpet, E F E D. The river: harp, D F♯ A D.\nThe queen says: “There is nobody here but me.” Under it you hear E F E D, fast and loud.\nWhat does the music tell?",
+      "a": "it points to the thief",
+      "no": {
+       "it shows that the queen is alone": "hears-only-half",
+       "it points to the river": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The giant: tuba, F C F. The storm: timpani and low brass, C C♯ C. The river: harp, D F♯ A D.\nYou hear F C F, and at the same time C C♯ C.\nWho is on stage?",
+      "a": "the giant and the storm",
+      "no": {
+       "the giant and the river": "names-somebody-else",
+       "the giant alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The giant: tuba, F C F. The river: harp, D F♯ A D. The girl with the map: flute, E G A E.\nYou hear F C F, played by the instrument of the river (harp).\nWhat fits best?",
+      "a": "the giant, in the manner of the river",
+      "no": {
+       "the river, for one hears the river’s instrument": "hears-only-half",
+       "the girl with the map, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The clockmaker: plucked strings, G D G D. The old boat: cello, A E A G. The giant: tuba, F C F.\nThe clockmaker says: “There is nobody here but me.” Under it you hear A E A G, very softly, as if far away.\nWhat does the music tell?",
+      "a": "it points to the old boat",
+      "no": {
+       "it shows that the clockmaker is alone": "hears-only-half",
+       "it points to the giant": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The night watch: horn, D A D. The clockmaker: plucked strings, G D G D. The girl with the map: flute, E G A E.\nYou hear D A D, and at the same time G D G D.\nWho is on stage?",
+      "a": "the night watch and the clockmaker",
+      "no": {
+       "the night watch and the girl with the map": "names-somebody-else",
+       "the night watch alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The girl with the map: flute, E G A E. The cat: bassoon, B C B A. The old boat: cello, A E A G.\nYou hear E G A E, played by the instrument of the cat (bassoon).\nWhat fits best?",
+      "a": "the girl with the map, in the manner of the cat",
+      "no": {
+       "the cat, for one hears the cat’s instrument": "hears-only-half",
+       "the old boat, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The queen: trumpet and drums, C G C G. The night watch: horn, D A D. The clockmaker: plucked strings, G D G D.\nThe queen says: “There is nobody here but me.” Under it you hear D A D, twice as slow.\nWhat does the music tell?",
+      "a": "it points to the night watch",
+      "no": {
+       "it shows that the queen is alone": "hears-only-half",
+       "it points to the clockmaker": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The old boat: cello, A E A G. The girl with the map: flute, E G A E. The river: harp, D F♯ A D.\nYou hear A E A G, and at the same time E G A E.\nWho is on stage?",
+      "a": "the old boat and the girl with the map",
+      "no": {
+       "the old boat and the river": "names-somebody-else",
+       "the girl with the map alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The cat: bassoon, B C B A. The storm: timpani and low brass, C C♯ C. The queen: trumpet and drums, C G C G.\nYou hear B C B A, played by the instrument of the storm (timpani and low brass).\nWhat fits best?",
+      "a": "the cat, in the manner of the storm",
+      "no": {
+       "the storm, for one hears the storm’s instrument": "hears-only-half",
+       "the queen, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The girl with the map: flute, E G A E. The clockmaker: plucked strings, G D G D. The giant: tuba, F C F.\nThe girl with the map says: “There is nobody here but me.” Under it you hear G D G D, broken off after two notes.\nWhat does the music tell?",
+      "a": "it points to the clockmaker",
+      "no": {
+       "it shows that the girl with the map is alone": "hears-only-half",
+       "it points to the giant": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The giant: tuba, F C F. The fox: clarinet, C E G C. The twins: two trumpets, G C E G.\nYou hear F C F, and at the same time C E G C.\nWho is on stage?",
+      "a": "the giant and the fox",
+      "no": {
+       "the giant and the twins": "names-somebody-else",
+       "the giant alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The thief: muted trumpet, E F E D. The girl with the map: flute, E G A E. The queen: trumpet and drums, C G C G.\nYou hear E F E D, played by the instrument of the girl with the map (flute).\nWhat fits best?",
+      "a": "the thief, in the manner of the girl with the map",
+      "no": {
+       "the girl with the map, for one hears the girl with the map’s instrument": "hears-only-half",
+       "the queen, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The clockmaker: plucked strings, G D G D. The girl with the map: flute, E G A E. The queen: trumpet and drums, C G C G.\nThe clockmaker says: “There is nobody here but me.” Under it you hear E G A E, very softly, as if far away.\nWhat does the music tell?",
+      "a": "it points to the girl with the map",
+      "no": {
+       "it shows that the clockmaker is alone": "hears-only-half",
+       "it points to the queen": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The night watch: horn, D A D. The thief: muted trumpet, E F E D. The giant: tuba, F C F.\nYou hear D A D, and at the same time E F E D.\nWho is on stage?",
+      "a": "the night watch and the thief",
+      "no": {
+       "the night watch and the giant": "names-somebody-else",
+       "the thief alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The storm: timpani and low brass, C C♯ C. The twins: two trumpets, G C E G. The girl with the map: flute, E G A E.\nYou hear C C♯ C, played by the instrument of the twins (two trumpets).\nWhat fits best?",
+      "a": "the storm, in the manner of the twins",
+      "no": {
+       "the twins, for one hears the twins’ instrument": "hears-only-half",
+       "the girl with the map, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The giant: tuba, F C F. The fox: clarinet, C E G C. The storm: timpani and low brass, C C♯ C.\nThe giant says: “There is nobody here but me.” Under it you hear C E G C, fast and loud.\nWhat does the music tell?",
+      "a": "it points to the fox",
+      "no": {
+       "it shows that the giant is alone": "hears-only-half",
+       "it points to the storm": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The queen: trumpet and drums, C G C G. The river: harp, D F♯ A D. The girl with the map: flute, E G A E.\nYou hear C G C G, and at the same time D F♯ A D.\nWho is on stage?",
+      "a": "the queen and the river",
+      "no": {
+       "the queen and the girl with the map": "names-somebody-else",
+       "the queen alone": "hears-only-half"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The queen: trumpet and drums, C G C G. The cat: bassoon, B C B A. The fox: clarinet, C E G C.\nYou hear C G C G, played by the instrument of the cat (bassoon).\nWhat fits best?",
+      "a": "the queen, in the manner of the cat",
+      "no": {
+       "the cat, for one hears the cat’s instrument": "hears-only-half",
+       "the fox, who has just come in": "names-somebody-else"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The night watch: horn, D A D. The fox: clarinet, C E G C. The giant: tuba, F C F.\nThe night watch says: “There is nobody here but me.” Under it you hear C E G C, fast and loud.\nWhat does the music tell?",
+      "a": "it points to the fox",
+      "no": {
+       "it shows that the night watch is alone": "hears-only-half",
+       "it points to the giant": "names-somebody-else"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changed-in-the-theme",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "r": "Speed or rhythm",
+     "h": "The notes themselves",
+     "t": "The instrument",
+     "l": "Loudness, or how much sounds around it"
+    },
+    "items": [
+     {
+      "t": "First every note lasted one beat; now each lasts four.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The four notes come so quickly that they run into each other.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "What was even before now limps: long, short, long, short.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "After each note there is now a gap, as if somebody were out of breath.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "It used to walk in twos; now it swings in threes, like a waltz.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "It gets slower from note to note, until it nearly stands still.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The same four notes are now all stuffed into one beat.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The first note is held for half a minute; the rest follow as always.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "h": "change-as-h",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "C E G C has become C E♭ G C.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The last note goes up now instead of down.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The whole tune lies five half steps higher.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "It is turned upside down: where it climbed, it falls.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "Two notes are missing, and the tune has a hole.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "G A B D is now G A♭ B♭ D♭.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "It is played from back to front.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "Little extra notes twine round the old ones like ivy.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "r": "change-as-r",
+       "t": "change-as-t",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "What the horn played is now played by a child’s music box.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The violin puts its bow aside and plucks the theme.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "At first a trumpet, now a flute, note for note.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The trumpeter puts a mute into the bell.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "Now somebody whistles it.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The tune passes from the cello to the bassoon.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "The same notes, but on glasses and bottles.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "This time the singer hums it with a closed mouth.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "l": "change-as-l"
+      }
+     },
+     {
+      "t": "It is so soft that you nearly miss it.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "The whole orchestra plays it at once, where a single violin played before.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "It is the same as before, but now chords of the brass lie under it.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "The other voices stop one by one, until the theme stands there alone.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "It begins as a whisper and swells with each round.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "It is played as at the start, but a thunder of drums nearly drowns it.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "It sounds as if from behind a door: the same, only faint.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     },
+     {
+      "t": "A second tune runs beside it now; the theme itself is untouched.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "r": "change-as-r",
+       "h": "change-as-h",
+       "t": "change-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-themes-meet",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a snail that is late",
+      "b": "a door that likes to slam"
+     },
+     {
+      "a": "a lighthouse",
+      "b": "a small paper boat"
+     },
+     {
+      "a": "somebody who counts everything",
+      "b": "a cat that does as it likes"
+     },
+     {
+      "a": "an old elevator",
+      "b": "a balloon"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a voice, a table to tap on, or an instrument",
+   "setup": "character 1: {a}\ncharacter 2: {b}",
+   "ask": "write four or five notes for each, as letters, or as a line that rises and falls; add long and short | say in one sentence what in the notes belongs to the character: the jump, the speed, the height | plan six short scenes: 1 comes in; 2 comes in; they notice each other; something goes wrong; it turns; the end | write for each scene which theme sounds and how it is changed: slower, broken off, higher, softer, both at once | sing, hum or tap it through once | play it to somebody without telling the story, or listen to your recording the next day: what story does one hear? | check three marks: the two themes can be told apart after two notes; one theme is changed at the turn; silence is used once",
+   "watch": [
+    {
+     "see": "both themes sound alike",
+     "means": "perhaps the same rhythm",
+     "next": "make one of them jump and the other one step"
+    },
+    {
+     "see": "your listener tells another story",
+     "means": "that is how music without words works",
+     "next": "which scene was understood all the same?"
+    },
+    {
+     "see": "the theme was changed so much that nobody knows it",
+     "means": "change one thing at a time",
+     "next": "keep the rhythm, or keep the notes"
+    },
+    {
+     "see": "you do not play an instrument",
+     "means": "you need none",
+     "next": "three pitches of humming and a table will do"
+    }
+   ],
+   "safety": "tap softly on a table or your knees, not on anything that can break; music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  },
+  {
+   "id": "plan-a-curve",
+   "can": "arc",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Someone looks for a key. It is in the lock."
+     },
+     {
+      "s": "Snow falls all night. In the morning there are tracks."
+     },
+     {
+      "s": "A ball rolls down the stairs, floor by floor, and out of the door."
+     },
+     {
+      "s": "Two people wait for the same bus and do not talk. The bus does not come. They laugh."
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock",
+   "setup": "a silent scene of one minute: {s}",
+   "ask": "draw a line of 12 boxes; each stands for five seconds | write the scene under the boxes: what happens when? | draw a curve for loudness and one for speed above it | mark one box with silence and write why just there | choose two sounds or instruments and write when each one enters | now make a second version for the same scene that is funny, or uncanny, with the same events | check three marks: the turn of the scene can be seen in at least one curve; the silence has a reason; the versions differ in two things that you can name",
+   "watch": [
+    {
+     "see": "the curve only goes up",
+     "means": "many scenes are built like that",
+     "next": "what if it dropped just before the turn?"
+    },
+    {
+     "see": "the music does all that the picture does",
+     "means": "each step has its sound",
+     "next": "leave one thing to the picture alone"
+    },
+    {
+     "see": "the funny version is only faster",
+     "means": "speed is one way",
+     "next": "try a wrong instrument or a pause that is too long"
+    },
+    {
+     "see": "the plan has no end",
+     "means": "the last box is empty",
+     "next": "does it stop, fade out or break off?"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "pieces with a program": "program-music",
+  "why music moves us": "music-and-emotion-science",
+  "speed and loudness signs": "dynamics-and-expression-marks"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Leitmotif",
+  "https://en.wikipedia.org/wiki/Peter_and_the_Wolf",
+  "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King",
+  "theme maps, scenes and characters are ours"
+ ],
+ "lines": {
+  "map.i1": "The map says which theme belongs to whom.",
+  "map.i1.why": "The first notes belong to the old boat, the second to the night watch.",
+  "map.i2": "The map says which theme belongs to whom.",
+  "map.i2.why": "The notes tell who it is; the borrowed sound brings the night watch to mind.",
+  "map.i3": "The map says which theme belongs to whom.",
+  "map.i3.why": "G D G D belongs to the clockmaker. The music knows more than the words say.",
+  "map.i4": "The map says which theme belongs to whom.",
+  "map.i4.why": "The first notes belong to the thief, the second to the clockmaker.",
+  "map.i5": "The map says which theme belongs to whom.",
+  "map.i5.why": "The notes tell who it is; the borrowed sound brings the storm to mind.",
+  "map.i6": "The map says which theme belongs to whom.",
+  "map.i6.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "map.i7": "The map says which theme belongs to whom.",
+  "map.i7.why": "The first notes belong to the fox, the second to the thief.",
+  "map.i8": "The map says which theme belongs to whom.",
+  "map.i8.why": "The notes tell who it is; the borrowed sound brings the night watch to mind.",
+  "map.i9": "The map says which theme belongs to whom.",
+  "map.i9.why": "E F E D belongs to the thief. The music knows more than the words say.",
+  "map.i10": "The map says which theme belongs to whom.",
+  "map.i10.why": "The first notes belong to the queen, the second to the night watch.",
+  "map.i11": "The map says which theme belongs to whom.",
+  "map.i11.why": "The notes tell who it is; the borrowed sound brings the twins to mind.",
+  "map.i12": "The map says which theme belongs to whom.",
+  "map.i12.why": "E F E D belongs to the thief. The music knows more than the words say.",
+  "map.i13": "The map says which theme belongs to whom.",
+  "map.i13.why": "The first notes belong to the giant, the second to the storm.",
+  "map.i14": "The map says which theme belongs to whom.",
+  "map.i14.why": "The notes tell who it is; the borrowed sound brings the river to mind.",
+  "map.i15": "The map says which theme belongs to whom.",
+  "map.i15.why": "A E A G belongs to the old boat. The music knows more than the words say.",
+  "map.i16": "The map says which theme belongs to whom.",
+  "map.i16.why": "The first notes belong to the night watch, the second to the clockmaker.",
+  "map.i17": "The map says which theme belongs to whom.",
+  "map.i17.why": "The notes tell who it is; the borrowed sound brings the cat to mind.",
+  "map.i18": "The map says which theme belongs to whom.",
+  "map.i18.why": "D A D belongs to the night watch. The music knows more than the words say.",
+  "map.i19": "The map says which theme belongs to whom.",
+  "map.i19.why": "The first notes belong to the old boat, the second to the girl with the map.",
+  "map.i20": "The map says which theme belongs to whom.",
+  "map.i20.why": "The notes tell who it is; the borrowed sound brings the storm to mind.",
+  "map.i21": "The map says which theme belongs to whom.",
+  "map.i21.why": "G D G D belongs to the clockmaker. The music knows more than the words say.",
+  "map.i22": "The map says which theme belongs to whom.",
+  "map.i22.why": "The first notes belong to the giant, the second to the fox.",
+  "map.i23": "The map says which theme belongs to whom.",
+  "map.i23.why": "The notes tell who it is; the borrowed sound brings the girl with the map to mind.",
+  "map.i24": "The map says which theme belongs to whom.",
+  "map.i24.why": "E G A E belongs to the girl with the map. The music knows more than the words say.",
+  "map.i25": "The map says which theme belongs to whom.",
+  "map.i25.why": "The first notes belong to the night watch, the second to the thief.",
+  "map.i26": "The map says which theme belongs to whom.",
+  "map.i26.why": "The notes tell who it is; the borrowed sound brings the twins to mind.",
+  "map.i27": "The map says which theme belongs to whom.",
+  "map.i27.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "map.i28": "The map says which theme belongs to whom.",
+  "map.i28.why": "The first notes belong to the queen, the second to the river.",
+  "map.i29": "The map says which theme belongs to whom.",
+  "map.i29.why": "The notes tell who it is; the borrowed sound brings the cat to mind.",
+  "map.i30": "The map says which theme belongs to whom.",
+  "map.i30.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "change": "The theme of the ferryman comes back, changed. What was changed most?",
+  "change.r": "the same notes in another time",
+  "change.h": "other notes, another key, or major and minor",
+  "change.t": "the same notes with another sound",
+  "change.l": "the same tune, louder, softer, alone or in company",
+  "change.r1": "The notes are stretched.",
+  "change.r2": "The same notes in a hurry.",
+  "change.r3": "The rhythm has changed.",
+  "change.r4": "Rests have come in between.",
+  "change.r5": "The meter is another one.",
+  "change.r6": "The speed runs out.",
+  "change.r7": "The time for them has shrunk.",
+  "change.r8": "One length has changed.",
+  "change.h1": "E went down a half step: from major to minor.",
+  "change.h2": "One note is another one.",
+  "change.h3": "It was transposed.",
+  "change.h4": "All directions are turned round.",
+  "change.h5": "Notes have been left out.",
+  "change.h6": "Three notes are lower.",
+  "change.h7": "The order of the notes is another one.",
+  "change.h8": "Notes have been added.",
+  "change.t1": "Another sound, the same tune.",
+  "change.t2": "The way of playing gives a new color.",
+  "change.t3": "Note for note, only the player differs.",
+  "change.t4": "The sound becomes thin and sharp.",
+  "change.t5": "From an instrument to a mouth.",
+  "change.t6": "The bassoon takes over.",
+  "change.t7": "Glass sounds different from strings.",
+  "change.t8": "The voice has another color.",
+  "change.l1": "Only the loudness has changed.",
+  "change.l2": "The violin is still in it; now all have joined.",
+  "change.l3": "It has company.",
+  "change.l4": "What was around it is gone.",
+  "change.l5": "It grows louder.",
+  "change.l6": "The drums are in front of it.",
+  "change.l7": "Faint means softer.",
+  "change.l8": "Something has joined it."
+ }
+}

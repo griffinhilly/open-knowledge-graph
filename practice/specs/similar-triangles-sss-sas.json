@@ -1,0 +1,575 @@
+{
+ "topic": "similar-triangles-sss-sas",
+ "learner": "self",
+ "understand": {
+  "sss": "if all three side pairs have the same ratio, the triangles are similar",
+  "sas": "if two side pairs have the same ratio and the angles between them are equal, they are similar",
+  "order": "pair the sides by size: shortest with shortest, longest with longest",
+  "one": "ratio 1 means congruent, a special case of similar",
+  "add": "adding the same amount to each side changes the shape",
+  "not": "an angle that is not between the two sides is not enough"
+ },
+ "can": {
+  "ratio": {
+   "claim": "produce",
+   "does": "simplifies and compares ratios of sides"
+  },
+  "factor": {
+   "claim": "produce",
+   "does": "finds the scale factor from a drawing"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "decides with SSS and SAS, uses them and finds slips"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "draws a model from three scaled sides and tests its angles"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-part": {
+   "looks": "works correctly but gives another part than the one asked for",
+   "suggests": "the question asks for a different part",
+   "next": "read the question again and name the part"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "scales-the-angles": {
+   "looks": "changes the angles together with the sides",
+   "suggests": "the shape stays, so the angles stay",
+   "next": "what do the angles of any triangle add up to?"
+  },
+  "splits-off-the-special-case": {
+   "looks": "keeps similar and congruent apart",
+   "suggests": "congruent triangles have the same shape, so they are similar too",
+   "next": "which number multiplies the sides?"
+  },
+  "takes-equal-for-needed": {
+   "looks": "wants equal sides",
+   "suggests": "similar needs equal ratios; equal sides are only for congruent triangles",
+   "next": "by which number is each side multiplied?"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "uses-another-rule": {
+   "looks": "takes a rule that belongs to another case",
+   "suggests": "two rules may look alike",
+   "next": "say what must be given before this rule may be used"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  },
+  "uses-the-triangle-test-for-four": {
+   "looks": "uses the triangle test for shapes with four sides",
+   "suggests": "only in a triangle do the sides fix the angles",
+   "next": "push a frame of four sticks: do its angles stay?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-ratio",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "simplify",
+     "solve"
+    ]
+   }
+  },
+  {
+   "id": "the-scale-factor",
+   "can": "factor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "factor"
+    ]
+   }
+  },
+  {
+   "id": "same-shape-from-the-sides",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ssim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Sides 6, 9, 12 and sides 4, 6, 8",
+      "a": "yes, every ratio is 3 : 2",
+      "no": {
+       "no, they differ by 2, 3 and 4": "adds-instead-of-scaling",
+       "yes, each side is 2 to 4 longer": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Sides 3, 4, 5 and sides 5, 6, 7",
+      "a": "no, the ratios differ",
+      "no": {
+       "yes, each side is 2 longer": "adds-instead-of-scaling",
+       "no, the angles are missing": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Sides 5, 7, 10 and sides 20, 10, 14",
+      "a": "yes, every side is doubled",
+      "no": {
+       "no, 20 is 4 times 5": "pairs-the-wrong-parts",
+       "yes, each side is 5 longer": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sides 4, 6, 8 and sides 6, 9, 13",
+      "a": "no, one ratio is off",
+      "no": {
+       "yes, two ratios are 3/2": "uses-one-fact-only",
+       "no, the order is wrong": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two triangles with three equal sides each: one with 5, one with 8",
+      "a": "yes, every ratio is 8 : 5",
+      "no": {
+       "no, 8 is not 5": "takes-equal-for-needed",
+       "only if both have 60°": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Sides 2, 3, 4 and sides 6, 9, x are similar, in this order.",
+      "a": "12",
+      "no": {
+       "8": "adds-instead-of-scaling",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "PQ = 4, PR = 6, the angle at P is 50°.\nXY = 6, XZ = 9, the angle at X is 50°.",
+      "a": "yes, by SAS",
+      "no": {
+       "no, the third sides are missing": "says-open-although-it-is-settled",
+       "yes, by SSS": "uses-another-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "PQ = 5, PR = 10, the angle at P is 40°.\nXY = 3, XZ = 6, the angle at Y is 40°.",
+      "a": "no, 40° at Y is not between",
+      "no": {
+       "yes, the ratios are equal": "uses-one-fact-only",
+       "no, the ratios differ": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "PQ = 3, PR = 5, the angle at P is 70°.\nXY = 6, XZ = 9, the angle at X is 70°.",
+      "a": "no, 6/3 is not 9/5",
+      "no": {
+       "yes, by SAS": "uses-one-fact-only",
+       "no, 70° is not between": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All side pairs of two triangles have the ratio 1.",
+      "a": "congruent, and so similar",
+      "no": {
+       "similar, but not congruent": "splits-off-the-special-case",
+       "not similar, only congruent": "splits-off-the-special-case"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A triangle has sides 6, 8 and 10. Another has sides 9, 12 and 15.",
+      "a": "1.5",
+      "no": {
+       "3": "adds-instead-of-scaling",
+       "2/3": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Every side of a triangle is made 3 cm longer.",
+      "a": "only if all sides were equal",
+      "no": {
+       "yes, always": "adds-instead-of-scaling",
+       "no, never": "claims-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Every side of a triangle is cut to half.",
+      "a": "they stay the same",
+      "no": {
+       "they are halved too": "scales-the-angles",
+       "nobody can tell": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "D is the middle of AB, E is the middle of AC.",
+      "a": "SAS with ratio 1/2 and angle A",
+      "no": {
+       "AAA, by looking at them": "goes-by-the-look",
+       "all their sides are equal": "takes-similar-for-congruent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "AD = 4, AB = 10, AE = 6, AC = 15; D on AB, E on AC",
+      "a": "yes, both ratios are 2/5",
+      "no": {
+       "no, 4 is not 6": "pairs-the-wrong-parts",
+       "not settled, DE is unknown": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "AD = 4, AB = 10, AE = 5, AC = 15; D on AB, E on AC",
+      "a": "no, 2/5 is not 1/3",
+      "no": {
+       "yes, it cuts both sides": "uses-one-fact-only",
+       "no, DE is unknown": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "AC and BD cross at M. MA = 3, MC = 6, MB = 4, MD = 8.",
+      "a": "ratio 1/2 twice, equal angles at M",
+      "no": {
+       "ratio 1/2 twice, that is enough": "uses-one-fact-only",
+       "equal angles at M, that is enough": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "MA = 3, MC = 6, MB = 4, MD = 8; AC and BD cross at M; AB = 5",
+      "a": "10",
+      "no": {
+       "8": "adds-instead-of-scaling",
+       "2.5": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two right triangles have legs 6 and 8, and legs 9 and 12.",
+      "a": "yes, by SAS",
+      "no": {
+       "no, the longest sides are unknown": "says-open-although-it-is-settled",
+       "only the right angles match": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two four-sided shapes have sides 2, 2, 2, 2 and 6, 6, 6, 6.",
+      "a": "no, one may be slanted",
+      "no": {
+       "yes, every ratio is 3": "uses-the-triangle-test-for-four",
+       "no, the ratios differ": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1. Sides 8, 12, 14 and 4, 6, 7. Divide the first by the second.\n2. 8/4 = 2, 12/6 = 2\n3. The third ratio is 7/14 = 1/2.\n4. So they are not similar.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1. Sides 3, 6, 7 and 5, 8, 9\n2. Each side is 2 more.\n3. So they are similar.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1. Sides 4, 5, 6 and 12, 8, 10\n2. The ratios of matching sides are 12/4 = 3 and 8/5 = 1.6.\n3. So they are not similar.",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "nowhere": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A model roof has sides of 20, 20 and 30 cm. The real one has two sides of 5 m.",
+      "a": "7.5 m",
+      "no": {
+       "6 m": "adds-instead-of-scaling",
+       "10 m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A triangle has sides 5, 6 and 7. A similar one is 54 around.",
+      "a": "21",
+      "no": {
+       "43": "adds-instead-of-scaling",
+       "18": "gives-another-part"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A test needs three ratios. You know: 9/6 and 12/8 are equal.",
+      "a": "the ratio 3/2 as well",
+      "no": {
+       "any ratio you like": "uses-one-fact-only",
+       "the ratio 1": "takes-similar-for-congruent"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You know two pairs of sides with the ratio 3, and one angle between them in one triangle only.",
+      "a": "no, the other angle is missing",
+      "no": {
+       "yes, the ratios are equal": "uses-one-fact-only",
+       "yes, any angle will do": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A photo of a triangle is stretched only sideways.",
+      "a": "no, not all sides grow alike",
+      "no": {
+       "yes, it is the same photo": "goes-by-the-look",
+       "no, its size changes": "takes-similar-for-congruent"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sides 1.5, 2, 2.5 and sides 3, 4, 5",
+      "a": "2",
+      "no": {
+       "1.5": "adds-instead-of-scaling",
+       "1/2": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Sides 10, 15, 20 and sides 4, 6, 8",
+      "a": "5 : 2",
+      "no": {
+       "6 : 1": "adds-instead-of-scaling",
+       "2 : 5": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Someone checks: 6/9 = 8/12 for two pairs of sides and stops.",
+      "a": "the angle between, or the third pair",
+      "no": {
+       "the angle at any corner": "uses-one-fact-only",
+       "nothing, two pairs will do": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Triangles ABC and DEF are similar by SSS. AB/DE = 2.",
+      "a": "BC is twice as long as EF",
+      "no": {
+       "the angle at A is twice that at D": "scales-the-angles",
+       "BC is 2 longer than EF": "adds-instead-of-scaling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "model-from-three-sides",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "5 cm, 6 cm and 7 cm",
+      "b": "10 cm, 12 cm and 14 cm",
+      "p": "8 cm, 9 cm and 10 cm",
+      "k": "2"
+     },
+     {
+      "a": "4 cm, 6 cm and 8 cm",
+      "b": "6 cm, 9 cm and 12 cm",
+      "p": "9 cm, 11 cm and 13 cm",
+      "k": "1.5"
+     },
+     {
+      "a": "6 cm, 8 cm and 10 cm",
+      "b": "9 cm, 12 cm and 15 cm",
+      "p": "10 cm, 12 cm and 14 cm",
+      "k": "1.5"
+     },
+     {
+      "a": "4 cm, 5 cm and 7 cm",
+      "b": "8 cm, 10 cm and 14 cm",
+      "p": "9 cm, 10 cm and 12 cm",
+      "k": "2"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, a ruler, a compass or a strip of cardboard with holes, a protractor, a pencil, round-tip scissors",
+   "setup": "draw a triangle with sides {a}: draw the longest side, then arcs with the other two lengths around its ends; draw a second one with sides {b}, and a third one with sides {p}",
+   "ask": "before you measure: which of the two larger ones has the same shape as the small one? | divide the matching sides: which triangles have three equal ratios? ({k}) | cut out the small one and lay its corners into the corners of the others: where do they fit? | in the third one every side is longer by the same amount: what did that do to the angles? | explain to a partner, or aloud, why adding changes the shape and multiplying does not | which single angle would you need if you knew only two of the ratios?",
+   "watch": [
+    {
+     "see": "the arcs do not cross",
+     "means": "one opening is wrong",
+     "next": "measure the compass again"
+    },
+    {
+     "see": "the third triangle is called similar",
+     "means": "its angles are only a little different",
+     "next": "divide its shortest and its longest side by those of the small one"
+    },
+    {
+     "see": "the corners fit in one triangle at all three places",
+     "means": "equal ratios gave equal angles",
+     "next": "lay the small one along two sides: are the third sides parallel?"
+    },
+    {
+     "see": "any of the angles is named for the last question",
+     "means": "it must be the one between the two sides",
+     "next": "where do these two sides meet?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad and close it when you finish; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "AA": "similar-triangles-aa",
+  "lengths along parallel lines": "proportions-in-similar-triangles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Similarity_(geometry)"
+ ],
+ "lines": {
+  "ssim.i1": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i1.why": "6/4 = 9/6 = 12/8 = 3/2. Three equal ratios are enough.",
+  "ssim.i2": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i2.why": "5/3, 6/4 and 7/5 are three different numbers.",
+  "ssim.i3": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i3.why": "Pair by size: 5 with 10, 7 with 14, 10 with 20.",
+  "ssim.i4": "Are the triangles similar? Tap one. Then tap the check mark.",
+  "ssim.i4.why": "6/4 = 9/6 = 1.5, but 13/8 = 1.625.",
+  "ssim.i5": "Are they similar? Tap one. Then tap the check mark.",
+  "ssim.i5.why": "Equal sides already give angles of 60°.",
+  "ssim.i6": "How long is x? Tap one. Then tap the check mark.",
+  "ssim.i6.why": "6/2 = 3 and 9/3 = 3, so 4 · 3 = 12.",
+  "ssim.i7": "Are PQR and XYZ similar? Tap one. Then tap the check mark.",
+  "ssim.i7.why": "6/4 = 9/6 = 3/2, and the 50° lie between the sides.",
+  "ssim.i8": "Does SAS show that they are similar? Tap one. Then tap the check mark.",
+  "ssim.i8.why": "XY and XZ meet at X, so the angle at X is needed.",
+  "ssim.i9": "Are PQR and XYZ similar? Tap one. Then tap the check mark.",
+  "ssim.i9.why": "2 and 1.8 differ, so the shape differs.",
+  "ssim.i10": "What are the triangles? Tap one. Then tap the check mark.",
+  "ssim.i10.why": "Ratio 1 means equal sides. Congruent triangles have the same shape too.",
+  "ssim.i11": "By what number is each side of the first multiplied? Tap one. Then tap the check mark.",
+  "ssim.i11.why": "9/6 = 12/8 = 15/10 = 1.5.",
+  "ssim.i12": "Does it keep its shape? Tap one. Then tap the check mark.",
+  "ssim.i12.why": "From 3, 4, 5 you get 6, 7, 8, a new shape. From 5, 5, 5 you get 8, 8, 8, the old one.",
+  "ssim.i13": "What happens to its angles? Tap one. Then tap the check mark.",
+  "ssim.i13.why": "The three ratios are equal, so the triangles are similar.",
+  "ssim.i14": "Why are ADE and ABC similar? Tap one. Then tap the check mark.",
+  "ssim.i14.why": "AD/AB = AE/AC = 1/2, and both share the angle at A.",
+  "ssim.i15": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "ssim.i15.why": "ADE and ABC are similar by SAS. So the angles at D and B are equal.",
+  "ssim.i16": "Is DE parallel to BC? Tap one. Then tap the check mark.",
+  "ssim.i16.why": "With a parallel line both ratios would be equal.",
+  "ssim.i17": "Why are MAB and MCD similar? Tap one. Then tap the check mark.",
+  "ssim.i17.why": "The angles at M lie opposite at a crossing, and between the sides.",
+  "ssim.i18": "How long is CD? Tap one. Then tap the check mark.",
+  "ssim.i18.why": "MAB and MCD are similar with the number 2, so 5 · 2 = 10.",
+  "ssim.i19": "Are they similar? Tap one. Then tap the check mark.",
+  "ssim.i19.why": "9/6 = 12/8, and the right angle lies between the legs.",
+  "ssim.i20": "Are they similar for sure? Tap one. Then tap the check mark.",
+  "ssim.i20.why": "A square and a pushed frame have equal sides but different angles. The test is for triangles.",
+  "ssim.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i21.why": "Line 3 divides the other way around. 14/7 = 2 fits.",
+  "ssim.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i22.why": "Line 2 is true, but the same shape needs equal ratios: 5/3 is not 8/6.",
+  "ssim.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ssim.i23.why": "The shortest side belongs to the shortest: 8/4 = 10/5 = 12/6 = 2.",
+  "ssim.i24": "How long is its third side? Tap one. Then tap the check mark.",
+  "ssim.i24.why": "5 m = 500 cm, and 500/20 = 25. 25 · 30 = 750 cm.",
+  "ssim.i25": "How long is its longest side? Tap one. Then tap the check mark.",
+  "ssim.i25.why": "5 + 6 + 7 = 18, and 54/18 = 3. So 7 · 3 = 21.",
+  "ssim.i26": "What must the third pair have for SSS? Tap one. Then tap the check mark.",
+  "ssim.i26.why": "All three must be the same number.",
+  "ssim.i27": "Is that enough? Tap one. Then tap the check mark.",
+  "ssim.i27.why": "The two sides can open wider in the other triangle.",
+  "ssim.i28": "Is the new triangle similar for sure? Tap one. Then tap the check mark.",
+  "ssim.i28.why": "An upright side would stay, a flat one would grow.",
+  "ssim.i29": "Which number turns the first into the second? Tap one. Then tap the check mark.",
+  "ssim.i29.why": "1.5 · 2 = 3, 2 · 2 = 4, 2.5 · 2 = 5.",
+  "ssim.i30": "Which ratio have they, first to second? Tap one. Then tap the check mark.",
+  "ssim.i30.why": "10/4 = 15/6 = 20/8 = 5/2.",
+  "ssim.i31": "What could complete the proof? Tap one. Then tap the check mark.",
+  "ssim.i31.why": "SAS needs the angle between the sides. SSS needs all three ratios.",
+  "ssim.i32": "Which is true? Tap one. Then tap the check mark.",
+  "ssim.i32.why": "Every side has the same ratio. The angles are equal."
+ }
+}

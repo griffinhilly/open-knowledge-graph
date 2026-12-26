@@ -1,0 +1,152 @@
+{
+  "title": "Percent increase and decrease",
+  "intro": "You are learning how to say how large a rise or a fall is, compared with where it started.",
+  "errors": {
+    "reads-the-factor-as-the-change": {
+      "means": "The factor also holds the whole old number.",
+      "next": "Ask how far the factor is from 1."
+    },
+    "adds-percents-of-different-wholes": {
+      "means": "The second percent belongs to a new number, so the two do not add.",
+      "next": "Work out the amount after each step."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "mixes-up-percent-and-points": {
+      "means": "Percentage points are the difference of two percents.",
+      "next": "Compare that difference with the start to get percent."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is certain.",
+      "next": "Look for one case that breaks it."
+    },
+    "takes-the-wrong-whole": {
+      "means": "You took the percent of a different number.",
+      "next": "Ask which number counts as 100%."
+    }
+  },
+  "tasks": {
+    "new-after-a-change": {
+      "title": "The new number",
+      "about": "This checks that you can find a number after a rise or a fall."
+    },
+    "change-and-way-back": {
+      "title": "Change and way back",
+      "about": "This checks that you can find a percent change and the number before a discount."
+    },
+    "up-down-and-back": {
+      "title": "Up, down and back",
+      "about": "This checks that you can use factors and keep percent and points apart."
+    },
+    "up-and-down-again": {
+      "title": "Up and down again",
+      "materials": "squared paper or a ruler with millimeters, a pencil",
+      "setup": "Draw a strip 100 mm long. This is the start.\nToday it goes up by {p} and then down by {p}.",
+      "say": "1. Guess first: will it end above 100, at 100 or below?\n2. Draw the strip after the rise.\nCheck: {u} mm.\n3. How much is {p} of the new strip?\nCheck: {d} mm.\n4. Take that away and draw the end.\nCheck: {e} mm.\n5. Do it the other way around, first down and then up. Compare the ends.\n6. Explain in two sentences which whole each percent belongs to.\n7. By what percent of itself must the end rise to be 100 again?\nCheck: {b}.\n8. Show with factors that this works for any start.",
+      "watch": [
+        {
+          "see": "If your second strip loses exactly the length it gained:",
+          "means": "You took the second percent from the old strip.",
+          "next": "Ask: {p} of which strip?"
+        },
+        {
+          "see": "If the two orders end at the same length:",
+          "means": "That is right, since the factors only change places.",
+          "next": "Write both products."
+        },
+        {
+          "see": "If you divided the lost length by 100 and not by the end length:",
+          "means": "The end is a smaller whole than the start.",
+          "next": "Divide the lost length by the end length."
+        },
+        {
+          "see": "If you wrote that the second whole is larger:",
+          "means": "That is the heart of it.",
+          "next": "Test it with a start of 60."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "pchg.i1": "By what percent did it grow? Tap one. Then tap the check mark.",
+    "pchg.i1.why": "It grew by 12, and 12 ÷ 40 = 0.3.",
+    "pchg.i2": "By what percent is it shorter? Tap one. Then tap the check mark.",
+    "pchg.i2.why": "5 minutes less, and 5 ÷ 25 = 0.2.",
+    "pchg.i3": "How many members are there now? Tap one. Then tap the check mark.",
+    "pchg.i3.why": "15% of 60 is 9, and 60 + 9 = 69.",
+    "pchg.i4": "What does this factor do to a number? Tap one. Then tap the check mark.",
+    "pchg.i4.why": "1.08 is the whole number and 0.08 more.",
+    "pchg.i5": "Which change does this factor make? Tap one. Then tap the check mark.",
+    "pchg.i5.why": "65% are left, so 100 − 65 = 35 percent are gone.",
+    "pchg.i6": "Which factor does that in one step? Tap one. Then tap the check mark.",
+    "pchg.i6.why": "100 − 12 = 88 percent are left.",
+    "pchg.i7": "Which factor does that? Tap one. Then tap the check mark.",
+    "pchg.i7.why": "The old number stays, and 2.5 times as much comes on top: 1 + 2.5 = 3.5.",
+    "pchg.i8": "Where does the price end? Tap one. Then tap the check mark.",
+    "pchg.i8.why": "1.2 × 0.8 = 0.96. The second 20% is taken from a larger number.",
+    "pchg.i9": "How do the two ends compare? Tap one. Then tap the check mark.",
+    "pchg.i9.why": "1.2 × 0.8 and 0.8 × 1.2 are the same product.",
+    "pchg.i10": "Which rise brings the water back? Tap one. Then tap the check mark.",
+    "pchg.i10.why": "Half is left. It must double, so it rises by as much as is there.",
+    "pchg.i11": "Which rise brings it back to the start? Tap one. Then tap the check mark.",
+    "pchg.i11.why": "From 100 to 80. The way back is 20 ÷ 80 = 0.25.",
+    "pchg.i12": "How much is that in all? Tap one. Then tap the check mark.",
+    "pchg.i12.why": "1.1 × 1.1 = 1.21.",
+    "pchg.i13": "What is the exact way to say it? Tap one. Then tap the check mark.",
+    "pchg.i13.why": "50 − 40 = 10 points. In percent of the start it is 10 ÷ 40 = 0.25, so 25 percent.",
+    "pchg.i14": "How do you say the change in percent? Tap one. Then tap the check mark.",
+    "pchg.i14.why": "4 more on top of 4 is all of the start once again.",
+    "pchg.i15": "By how much has it risen? Tap one. Then tap the check mark.",
+    "pchg.i15.why": "300% are there now, and 100% were there before.",
+    "pchg.i16": "Which bus line grew more in percent? Tap one. Then tap the check mark.",
+    "pchg.i16.why": "5 ÷ 10 = 0.5 and 10 ÷ 100 = 0.1.",
+    "pchg.i17": "What was the number before? Tap one. Then tap the check mark.",
+    "pchg.i17.why": "125% are 60, so 60 ÷ 1.25 = 48.",
+    "pchg.i18": "What did it cost before? Tap one. Then tap the check mark.",
+    "pchg.i18.why": "60% are 90, so 90 ÷ 0.6 = 150.",
+    "pchg.i19": "By what percent did the bottle shrink? Tap one. Then tap the check mark.",
+    "pchg.i19.why": "0.2 ÷ 2 = 0.1.",
+    "pchg.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "pchg.i20.why": "Divide by the start: 20 ÷ 80 = 0.25, so 25% up.",
+    "pchg.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "pchg.i21.why": "36 is the change. The new number is 90 − 36 = 54.",
+    "pchg.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "pchg.i22.why": "4% more is × 1.04, and 150 × 1.04 = 156.",
+    "pchg.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "pchg.i23.why": "The change is compared with the start, 60.",
+    "pchg.i24": "Which case shows that this is false? Tap one. Then tap the check mark.",
+    "pchg.i24.why": "15 ÷ 10 = 1.5, a rise of 150%. From 10 to 20 is exactly 100%.",
+    "pchg.i25": "Is that true? Tap one. Then tap the check mark.",
+    "pchg.i25.why": "A fall of 100% takes all of them. More than all cannot go.",
+    "pchg.i26": "How many people live there in the end? Tap one. Then tap the check mark.",
+    "pchg.i26.why": "8,800 after the rise, and 8,800 − 880 = 7,920.",
+    "pchg.i27": "Which single factor does both steps? Tap one. Then tap the check mark.",
+    "pchg.i27.why": "0.8 × 0.9 = 0.72.",
+    "pchg.i28": "What is the change in the second step? Tap one. Then tap the check mark.",
+    "pchg.i28.why": "From 150 to 225: 75 ÷ 150 = 0.5. Each step starts from the number just before.",
+    "pchg.i29": "Which expression gives the new number? Tap one. Then tap the check mark.",
+    "pchg.i29.why": "All of x and 0.06 of x more make 1.06x.",
+    "pchg.i30": "Which price fell more in percent? Tap one. Then tap the check mark.",
+    "pchg.i30.why": "3 ÷ 30 = 0.1 and 0.3 ÷ 3 = 0.1.",
+    "pchg.i31": "How long is the second film? Tap one. Then tap the check mark.",
+    "pchg.i31.why": "120 × 0.75 = 90.",
+    "pchg.i32": "By what percent is B less than A? Tap one. Then tap the check mark.",
+    "pchg.i32.why": "Take B = 100, so A = 125. Then 25 ÷ 125 = 0.2.",
+    "pchg.i33": "What has happened to the number? Tap one. Then tap the check mark.",
+    "pchg.i33.why": "90% are left, so 10% are gone."
+  }
+}

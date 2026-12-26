@@ -1,0 +1,208 @@
+{
+ "title": "What drives the plates",
+ "intro": "You are learning which forces move the plates of the Earth. You compare speeds and argue from a table.",
+ "errors": {
+  "slips-a-zero": {
+   "means": "The answer may be off by a power of ten.",
+   "next": "Remember that 1 cm a year is 10 km in a million years."
+  },
+  "forgets-the-double": {
+   "means": "You may have counted one side of the ridge only.",
+   "next": "Draw two arrows, because each plate goes its own way."
+  },
+  "halves-instead": {
+   "means": "You may have halved where nothing is to be halved.",
+   "next": "Ask whether the speed of one plate or of the gap is meant."
+  },
+  "goes-by-size": {
+   "means": "You may have taken the larger plate for the faster one.",
+   "next": "Ask which plate has a sinking edge."
+  },
+  "turns-the-balance": {
+   "means": "A force that holds back may have been counted as a drive.",
+   "next": "List what pulls forward and what holds back."
+  },
+  "takes-the-neighbor": {
+   "means": "You may have read the wrong line.",
+   "next": "Put a finger on the line of the plate that is asked."
+  },
+  "tell-as-p": {
+   "means": "A statement about trenches or weight can seem to be about the sinking end.",
+   "next": "Ask whether something cold and heavy is going down."
+  },
+  "tell-as-r": {
+   "means": "Anything about sliding or sea floor can seem to come from the ridge.",
+   "next": "Ask whether something slides down from a height."
+  },
+  "tell-as-m": {
+   "means": "A statement about the mantle can seem to be about its flow.",
+   "next": "Ask whether the rock below the plate acts on it."
+  }
+ },
+ "tasks": {
+  "speeds-and-forces": {
+   "title": "Speeds and forces",
+   "about": "This checks that you can compare speeds and forces with numbers."
+  },
+  "which-force": {
+   "title": "Which force?",
+   "about": "This checks that you can tell which force a fact speaks for."
+  },
+  "who-pulls-hardest": {
+   "title": "Who pulls hardest?",
+   "materials": "paper, a pencil and this table of rough values\nPacific: many trenches, about 7 cm a year, area 105\nNazca: long trench, 7, area 16\nAustralian: long trenches, 6, area 37\nAfrican: few trenches, 3, area 58\nNorth American: hardly any, 2, area 55\nAntarctic: hardly any, 1.5, area 58\n(Speeds are averages in cm a year, areas in million km².)",
+   "setup": "A friend says: “{s}.”\nTest it with the table, not with a feeling.",
+   "say": "1. Which plates should be the fastest if your friend is right?\n2. Check line by line: which fit and which do not?\n3. Compare:\n{v}\n4. What would you have to measure to be surer?\n5. Write a verdict of three sentences: what the table shows, what it does not show and what is still open.",
+   "watch": [
+    {
+     "see": "If you count only the lines that fit:",
+     "means": "The others decide.",
+     "next": "Mark each line with yes or no."
+    },
+    {
+     "see": "If you say it is proved:",
+     "means": "Six plates are a small number, and things that go together need not cause each other.",
+     "next": "Write “speaks for”."
+    },
+    {
+     "see": "If you ask how anybody measures 2 cm a year:",
+     "means": "It is done with satellites, year after year.",
+     "next": "Work out what ten years make."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the Pacific fits, but small Nazca is just as fast and big North American is slow": "The Pacific fits, but small Nazca is about as fast, and the big North American plate is slow.",
+    "Nazca fits, the Pacific does not": "Nazca fits, but the Pacific does not.",
+    "all six fit; that speaks for slab pull, but six plates are few": "All six fit. That speaks for slab pull, but six plates are few.",
+    "then plates with much ridge and no trench would be fast; the African one is slow": "Then plates with much ridge and no trench would be fast, but the African one is slow.",
+    "then neighbors would have much the same speed; they do not": "Then neighbors would have much the same speed, and they do not.",
+    "North American and African fit, but Australian carries one and is fast": "The North American and African plates fit, but the Australian one carries a continent and is fast."
+   }
+  },
+  "mend-the-driver-claim": {
+   "title": "Mend the sentence",
+   "materials": "paper and pencil",
+   "setup": "An old schoolbook says:\n“{x}”",
+   "say": "1. Which picture stands behind it?\n2. Which observation does not fit? Then compare:\n{e}\n3. Write the sentence again for a new edition.\n4. Add one thing that is still open.",
+   "watch": [
+    {
+     "see": "If you replace one cause by another single cause:",
+     "means": "Several forces act at once.",
+     "next": "Write which is the largest and which others act."
+    },
+    {
+     "see": "If you throw convection out altogether:",
+     "means": "The sinking slab is part of it.",
+     "next": "Say that the plate is the top of the flow."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "plates are the cool top of the turning mantle and pull themselves along where they sink; the flow below may help or brake": "Plates are the cool top of the turning mantle. They pull themselves along where they sink, and the flow below may help or brake.",
+    "the plates move away and magma fills the gap; the push there comes from the weight of the high ridge": "The plates move away and magma fills the gap; the push there comes from the weight of the high ridge.",
+    "small Nazca is fast, large Eurasian is slow": "Small Nazca is fast, large Eurasian is slow.",
+    "they move over solid rock that is weak and creeps": "They move over solid rock that is weak and creeps.",
+    "it sinks because it has cooled and is heavier than the mantle": "It sinks because it has cooled and is heavier than the mantle.",
+    "slab pull counts as the strongest, but how much each part does is still studied": "Slab pull counts as the strongest, but how much each part does is still studied.",
+    "without heat no hot rock would rise and cool; gravity then works on the difference in weight": "Without heat no hot rock would rise and cool; gravity then works on the difference in weight."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far in a million years? Tap one. Then tap the check mark.",
+  "num.i1.why": "7 million cm are 70 km.",
+  "num.i2": "How far in 5 million years? Tap one. Then tap the check mark.",
+  "num.i2.why": "20 km each million years, 5 times, is 100 km.",
+  "num.i3": "How fast is it, in cm a year? Tap one. Then tap the check mark.",
+  "num.i3.why": "40 km each million years is 4 cm a year.",
+  "num.i4": "How much wider does the sea get each year? Tap one. Then tap the check mark.",
+  "num.i4.why": "Both sides move, so it is 3 + 3 = 6 cm.",
+  "num.i5": "How fast is each plate? Tap one. Then tap the check mark.",
+  "num.i5.why": "Each side takes half.",
+  "num.i6": "How fast did this side move? Tap one. Then tap the check mark.",
+  "num.i6.why": "60 km in 3 million years is 20 km each million, or 2 cm a year.",
+  "num.i7": "How old is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "5 cm a year is 50 km each million years.",
+  "num.i8": "Which fact fits the speed? Tap one. Then tap the check mark.",
+  "num.i8.why": "The pull from a sinking end is the strongest force.",
+  "num.i9": "Which one will be faster? Tap one. Then tap the check mark.",
+  "num.i9.why": "Size does not decide; the sinking edge matters.",
+  "num.i10": "Which one is pulled harder? Tap one. Then tap the check mark.",
+  "num.i10.why": "Cold rock is heavier.",
+  "num.i11": "What is left over forward? Tap one. Then tap the check mark.",
+  "num.i11.why": "10 + 2 − 7 = 5.",
+  "num.i12": "What does the plate do? Tap one. Then tap the check mark.",
+  "num.i12.why": "Forces in balance change no speed.",
+  "num.i13": "How much drive is left? Tap one. Then tap the check mark.",
+  "num.i13.why": "Only the ridge push remains.",
+  "num.i14": "What share of the drive comes from the slab? Tap one. Then tap the check mark.",
+  "num.i14.why": "9 of 12 is three quarters.",
+  "num.i15": "How fast does it sink, in cm a year? Tap one. Then tap the check mark.",
+  "num.i15.why": "50 km each million years is 5 cm a year.",
+  "num.i16": "How deep is its tip after 10 million years, straight down? Tap one. Then tap the check mark.",
+  "num.i16.why": "60 km each million years, 10 times, is 600 km.",
+  "num.i17": "After how many years is its tip there? Tap one. Then tap the check mark.",
+  "num.i17.why": "700 km at 70 km each million years takes 10 million years.",
+  "num.i18": "Which two have long sinking edges? Tap one. Then tap the check mark.",
+  "num.i18.why": "Those two are the fast ones.",
+  "num.i19": "Which order of speed do you expect? Tap one. Then tap the check mark.",
+  "num.i19.why": "More sinking edge means more pull.",
+  "num.i20": "Which one sinks more easily? Tap one. Then tap the check mark.",
+  "num.i20.why": "Only the heavier floor can sink by itself.",
+  "num.i21": "Which force comes from that? Tap one. Then tap the check mark.",
+  "num.i21.why": "The high plate slides away under its own weight.",
+  "num.i22": "What does the mantle do to the plate? Tap one. Then tap the check mark.",
+  "num.i22.why": "The slower mantle holds the faster plate back.",
+  "num.i23": "What does the mantle do to the plate? Tap one. Then tap the check mark.",
+  "num.i23.why": "The faster mantle drags the slower plate.",
+  "num.i24": "How much wider does the sea get in a million years? Tap one. Then tap the check mark.",
+  "num.i24.why": "Together the sides move 6 cm a year, which is 60 km.",
+  "num.i25": "How does the plate compare? Tap one. Then tap the check mark.",
+  "num.i25.why": "80 km in a million years is 8 cm a year, twice 4 cm.",
+  "num.i26": "How much in a life of 80 years? Tap one. Then tap the check mark.",
+  "num.i26.why": "2.5 × 80 = 200 cm, or 2 m.",
+  "num.i27": "How old is it at this rate? Tap one. Then tap the check mark.",
+  "num.i27.why": "2.5 cm a year is 25 km each million years, so 5,000 km take 200 million.",
+  "num.i28": "How many times as fast is the first? Tap one. Then tap the check mark.",
+  "num.i28.why": "15 ÷ 2.5 = 6.",
+  "num.i29": "By how much did it slow, in cm a year? Tap one. Then tap the check mark.",
+  "num.i29.why": "16 − 5 = 11.",
+  "num.i30": "How far after ten years? Tap one. Then tap the check mark.",
+  "num.i30.why": "3 cm each year for ten years makes 30 cm.",
+  "tell": "Which force does this speak for? Tap one. Then tap the check mark.",
+  "tell.p": "The heavy sinking end drags the plate along.",
+  "tell.r": "The plate slides off the high ridge under its own weight.",
+  "tell.m": "The creeping rock under the plate brakes it or takes it along.",
+  "tell.r1": "The table of speeds shows that plates with such edges are fast.",
+  "tell.r2": "Its own weight makes it go down.",
+  "tell.r3": "The hanging end draws the rest along.",
+  "tell.r4": "The pull from the diving end was gone.",
+  "tell.r5": "The sheet is the diving slab.",
+  "tell.r6": "The sinking edge counts, not the size.",
+  "tell.r7": "Trenches mark the diving edge.",
+  "tell.r8": "Older floor is colder and heavier.",
+  "tell.r9": "It has much sinking edge.",
+  "tell.r10": "Most geologists see the sinking end as the strongest drive.",
+  "tell.r11": "The slide comes from the height.",
+  "tell.r12": "Gravity works along the gentle slope.",
+  "tell.r13": "Without much pull, this force is left.",
+  "tell.r14": "The height gives the drive.",
+  "tell.r15": "It works at the end where the plate is born.",
+  "tell.r16": "The push comes from height and weight, not from magma.",
+  "tell.r17": "The slope keeps the slide going.",
+  "tell.r18": "It is much weaker than the pull, and it works from the ridge.",
+  "tell.r19": "With little pull, it slides mostly from the ridges around it.",
+  "tell.r20": "Such a plate slides from the height.",
+  "tell.r21": "The rock is solid, yet it flows below the plate.",
+  "tell.r22": "The slower mantle drags against the plate above.",
+  "tell.r23": "Deep keels feel more drag from below.",
+  "tell.r24": "The picture is too simple, but it shows the mantle below.",
+  "tell.r25": "This is the turning mantle acting on the lid.",
+  "tell.r26": "The question is about what flows below the plate.",
+  "tell.r27": "The weak layer lowers the drag from below.",
+  "tell.r28": "This force acts from below.",
+  "tell.r29": "A faster flow takes the plate along.",
+  "tell.r30": "It works on the whole underside of a plate."
+ }
+}

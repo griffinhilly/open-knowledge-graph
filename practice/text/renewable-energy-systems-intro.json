@@ -1,0 +1,221 @@
+{
+ "title": "Power from sun and wind",
+ "intro": "You are learning how much energy sun and wind really give, and how the gaps are closed.",
+ "errors": {
+  "mixes-power-and-energy": {
+   "means": "You may be mixing kW and kWh.",
+   "next": "Power is how fast, energy is how much. Ask for how many hours."
+  },
+  "thinks-full-power-always": {
+   "means": "You may be using rated power day and night.",
+   "next": "Wind and sun change. Ask what the average is."
+  },
+  "doubles-only": {
+   "means": "You may take twice the wind for twice the power.",
+   "next": "It is 2 × 2 × 2. Count three factors."
+  },
+  "forgets-the-loss": {
+   "means": "You may take out of a store as much as went in.",
+   "next": "Some becomes warmth. Ask how much comes back."
+  },
+  "one-list-only": {
+   "means": "You may see only gains or only costs.",
+   "next": "Every source has both. Ask what the other side would say."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Write units beside each number: kW × hours = kWh."
+  },
+  "tell-as-store": {
+   "means": "Anything that saves or waits can look like storing.",
+   "next": "Ask if energy is put in now and taken out later."
+  },
+  "tell-as-shift": {
+   "means": "A change of time or place can look like shifting the use.",
+   "next": "Ask if somebody uses it at another time."
+  },
+  "tell-as-bring": {
+   "means": "Extra help can seem to come from elsewhere.",
+   "next": "Ask if another plant gives the energy right then."
+  }
+ },
+ "tasks": {
+  "kilowatts-and-hours": {
+   "title": "Kilowatts and hours",
+   "about": "This checks that you can tell power from energy and work out what a plant really gives."
+  },
+  "share-of-full-power": {
+   "title": "Share of full power",
+   "about": "This checks that you can find a rate in percent."
+  },
+  "close-the-gap": {
+   "title": "Close the gap",
+   "about": "This checks that you can tell storing, shifting the use and bringing power in apart."
+  },
+  "power-for-a-place": {
+   "title": "Power for a place",
+   "materials": "Paper, a pencil and a calculator.",
+   "setup": "The place: {p}. Invented rules: on an average day 1 kW of panels gives 4 kWh and 1 kW of wind 8. A battery returns 90 percent.",
+   "say": "1. Write who needs power, and when.\n2. How many kW of panels alone make a day’s energy? Of wind alone?\n3. Choose a mix.\n4. How much must be stored for the night, and how much must go in?\n5. Compare:\n{a}.\n6. What happens after three dark, calm days?",
+   "watch": [
+    {
+     "see": "If you plan for the average day only:",
+     "means": "The dark week comes too.",
+     "next": "Write what may be switched off then."
+    },
+    {
+     "see": "If you mix kW and kWh:",
+     "means": "One says how fast and one how much.",
+     "next": "Write hours beside each power."
+    },
+    {
+     "see": "If you take one source because you like it:",
+     "means": "The place decides: sun, wind, water and money.",
+     "next": "List what is there."
+    }
+   ],
+   "safety": "Use paper only. No panel, battery or motor is wired.",
+   "values": {
+    "a ranger's hut, 8 kWh a day, 3 of them at night": "a ranger’s hut, 8 kWh a day, 3 of them at night",
+    "2 kW of panels or 1 kW of wind; about 3.3 kWh into the battery": "2 kW of panels or 1 kW of wind. About 3.3 kWh must go into the battery",
+    "10 kW or 5 kW; about 11 kWh into the battery": "10 kW of panels or 5 kW of wind. About 11 kWh must go into the battery",
+    "50 kW of panels; about 22 kWh; little need at night": "50 kW of panels and about 22 kWh into the battery. Little is needed at night",
+    "120 kW or 60 kW; with panels alone about 267 kWh; wind also blows at night": "120 kW of panels or 60 kW of wind. With panels alone, about 267 kWh go into the battery. Wind also blows at night",
+    "about 0.11 kW of panel, since about 0.44 kWh must go into the battery": "About 0.11 kW of panel. All of it goes through the battery, so about 0.44 kWh must go in"
+   }
+  },
+  "two-honest-lists": {
+   "title": "Two honest lists",
+   "materials": "Paper and pencil, and a book or a web page of an energy office, if you can use one.",
+   "setup": "Write the name of this source on top: {q}. Make two columns, gains and costs.",
+   "say": "1. Write at least three points in each column.\n2. Mark each: number, fact or opinion?\n3. Cross out words that only cheer or scold.\n4. Ask of each cost: can design make it smaller?\n5. Compare:\n{a}.\n6. Write two sentences that a friend and an opponent of this source would both call fair.",
+   "watch": [
+    {
+     "see": "If one column stays short:",
+     "means": "You may like or dislike the source.",
+     "next": "Ask what the other side would write."
+    },
+    {
+     "see": "If you write “clean” or “ugly”:",
+     "means": "That is a verdict.",
+     "next": "Ask what can be counted."
+    },
+    {
+     "see": "If you want to know who is right in politics:",
+     "means": "This card weighs facts.",
+     "next": "Keep what people should choose as a separate question."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "gains: no fuel, no smoke in use, quick to build; costs: nothing at night, land, mining, old panels to recycle": "Gains: no fuel, no smoke in use, quick to build. Costs: nothing at night, land, mining, old panels to recycle",
+    "gains: also at night, little land used up between the towers; costs: calm days, noise and view, birds and bats; slowing or stopping them at some hours helps": "Gains: also at night, little land used up between the towers. Costs: calm days, noise, the view, birds and bats. Stopping or slowing at some hours helps",
+    "gains: power on call, a store; costs: changed rivers, fish, people who must move, dry years": "Gains: power on call and a store. Costs: changed rivers, harm to fish, people who must move, dry years",
+    "gains: can be stored and switched on, grows again; costs: smoke, land, slow to grow back": "Gains: can be stored and switched on, grows again. Costs: smoke, land, slow to grow back",
+    "gains: day and night; costs: good places are few, drilling is dear": "Gains: power day and night. Costs: good places are few, drilling is dear",
+    "gains: on call, cheap to build; costs: CO2 while burning, fuel has to be bought, leaks": "Gains: on call, cheap to build. Costs: CO2 while burning, fuel to buy, leaks"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is its capacity factor? Tap one. Then tap the check mark.",
+  "num.i1.why": "Average ÷ rated power is 1 ÷ 3, about 33 percent.",
+  "num.i2": "What is its capacity factor? Tap one. Then tap the check mark.",
+  "num.i2.why": "Average ÷ rated power is 12 ÷ 50 = 0.24.",
+  "num.i3": "How much energy is that? Tap one. Then tap the check mark.",
+  "num.i3.why": "Energy is power × time: 0.4 × 5 = 2 kWh.",
+  "num.i4": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i4.why": "Average power is energy ÷ time: 24 ÷ 24 = 1 kW.",
+  "num.i5": "Its rated power is 5 kW. What is the capacity factor of that day? Tap one. Then tap the check mark.",
+  "num.i5.why": "Average ÷ rated power is 1 ÷ 5 = 20 percent.",
+  "num.i6": "How much energy does it make in 100 hours? Tap one. Then tap the check mark.",
+  "num.i6.why": "2 MW × 0.35 × 100 hours = 70 MWh.",
+  "num.i7": "How many times the power is in the wind? Tap one. Then tap the check mark.",
+  "num.i7.why": "Twice the speed gives 2 × 2 × 2 = 8 times the power.",
+  "num.i8": "How many times the power is in the wind? Tap one. Then tap the check mark.",
+  "num.i8.why": "Three times the speed gives 3 × 3 × 3 = 27 times the power.",
+  "num.i9": "What share of the power is left in it? Tap one. Then tap the check mark.",
+  "num.i9.why": "Half the speed leaves ½ × ½ × ½, which is an eighth.",
+  "num.i10": "How many times as much power does the wind have at A? Tap one. Then tap the check mark.",
+  "num.i10.why": "8 ÷ 6 = 1.33, and 1.33 × 1.33 × 1.33 is about 2.4.",
+  "num.i11": "What share comes back? Tap one. Then tap the check mark.",
+  "num.i11.why": "What comes back ÷ what went in is 9 ÷ 10.",
+  "num.i12": "How much must go in? Tap one. Then tap the check mark.",
+  "num.i12.why": "To get 400 back at 80 percent, put in 400 ÷ 0.8 = 500.",
+  "num.i13": "Which battery is just enough? Tap one. Then tap the check mark.",
+  "num.i13.why": "Energy is power × time: 0.1 × 12 = 1.2 kWh.",
+  "num.i14": "How large must the field be to make the same energy in a year? Tap one. Then tap the check mark.",
+  "num.i14.why": "The field must average 60 MW: 60 ÷ 0.24 = 250.",
+  "num.i15": "Are the two then equal in every way? Tap one. Then tap the check mark.",
+  "num.i15.why": "The yearly sum is the same, but the times differ.",
+  "num.i16": "What do these numbers say? Tap one. Then tap the check mark.",
+  "num.i16.why": "The factor compares average output with full power.",
+  "num.i17": "Are these the same kind of number? Tap one. Then tap the check mark.",
+  "num.i17.why": "Efficiency is about light, and capacity factor about time.",
+  "num.i18": "What helps without a new panel? Tap one. Then tap the check mark.",
+  "num.i18.why": "Store the noon power, or use it then.",
+  "num.i19": "Why are both better than 20 MW of one? Tap one. Then tap the check mark.",
+  "num.i19.why": "The weather differs, so the two are seldom low at once.",
+  "num.i20": "What is missing? Tap one. Then tap the check mark.",
+  "num.i20.why": "There is no fuel, but much money is needed at the start.",
+  "num.i21": "What is missing? Tap one. Then tap the check mark.",
+  "num.i21.why": "It makes power without fuel, and both lists belong in a report.",
+  "num.i22": "What belongs on the list of costs? Tap one. Then tap the check mark.",
+  "num.i22.why": "The gain is power on call, and the river pays a price.",
+  "num.i23": "What does the planner do first? Tap one. Then tap the check mark.",
+  "num.i23.why": "Shade takes away much power, so look for another place.",
+  "num.i24": "How many times the area do they sweep? Tap one. Then tap the check mark.",
+  "num.i24.why": "Twice the blade length gives four times the area.",
+  "num.i25": "What is its average power? Tap one. Then tap the check mark.",
+  "num.i25.why": "Average power is 480 ÷ 24 = 20 kW.",
+  "num.i26": "Can a supply of exactly 20 kW be enough? Tap one. Then tap the check mark.",
+  "num.i26.why": "The average hides the evening peak.",
+  "num.i27": "Why? Tap one. Then tap the check mark.",
+  "num.i27.why": "Very strong wind would put too much force on the turbine.",
+  "num.i28": "Which source is this? Tap one. Then tap the check mark.",
+  "num.i28.why": "Hot rock is near, whatever the weather does.",
+  "num.i29": "How much energy did it hold? Tap one. Then tap the check mark.",
+  "num.i29.why": "Energy is power × time: 50 × 4 = 200 MWh.",
+  "num.i30": "How many kW for the dark day? Tap one. Then tap the check mark.",
+  "num.i30.why": "A dark day needs 12 ÷ 1 = 12 kW of panels.",
+  "gapw": "Sun and wind give too little or too much at the moment. How is the gap closed here? Tap one. Then tap the check mark.",
+  "gapw.s": "it is put away now and taken out later",
+  "gapw.u": "people or machines use it at another time",
+  "gapw.b": "another source helps at that moment",
+  "gapw.r1": "The lake holds the energy for later.",
+  "gapw.r2": "The battery keeps the energy for after dark.",
+  "gapw.r3": "The salt keeps heat for hours.",
+  "gapw.r4": "The hydrogen is a fuel kept for weeks.",
+  "gapw.r5": "The wheel keeps the energy as motion.",
+  "gapw.r6": "The ice keeps cold for later.",
+  "gapw.r7": "The car battery keeps the energy for the evening.",
+  "gapw.r8": "The pressed air keeps the energy in a cave.",
+  "gapw.r9": "The water tank keeps heat for the night.",
+  "gapw.r10": "The raised weight keeps the energy as height.",
+  "gapw.r11": "The washing runs at another time.",
+  "gapw.r12": "The mills run at another time.",
+  "gapw.r13": "The ironworks uses the power at another time.",
+  "gapw.r14": "The same work moves to another hour.",
+  "gapw.r15": "The price moves the cooking to another time.",
+  "gapw.r16": "The pumping moves to another hour.",
+  "gapw.r17": "The dishwasher runs at another hour.",
+  "gapw.r18": "The slow tasks wait for a windy night.",
+  "gapw.r19": "The work moves to another time of day.",
+  "gapw.r20": "The pump runs at another time.",
+  "gapw.r21": "The power comes from another place.",
+  "gapw.r22": "Another plant helps at that moment.",
+  "gapw.r23": "The countries send each other power from elsewhere.",
+  "gapw.r24": "The power comes from another plant in another place.",
+  "gapw.r25": "The wind in the north helps the south.",
+  "gapw.r26": "Another source starts at dusk.",
+  "gapw.r27": "Help comes over the cable from another place.",
+  "gapw.r28": "Geothermal plants give power without sun.",
+  "gapw.r29": "Another source starts on the spot.",
+  "gapw.r30": "A place farther west still has sun."
+ },
+ "words": {
+  "They are seldom low at the same time": "They are seldom low together",
+  "It makes power without burning fuel": "It makes power with no fuel",
+  "How much of full power is really used": "How much of full power it makes"
+ }
+}

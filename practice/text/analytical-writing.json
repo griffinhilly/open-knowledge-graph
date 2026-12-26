@@ -1,0 +1,191 @@
+{
+ "title": "Analytical writing",
+ "intro": "You are learning to say how a text is made and what that shows, and to back it with the words themselves.",
+ "errors": {
+  "takes-it-for-summary": {
+   "means": "The statement speaks of what is in the text, so it may sound like a retelling.",
+   "next": "Is it about what happens, or about how it is told or what it shows?"
+  },
+  "takes-it-for-observation": {
+   "means": "The detail can be found in the text, so it may look like a plain observation.",
+   "next": "Can you lay a finger on all of it? If a “shows” is left over, it is more."
+  },
+  "takes-it-for-interpretation": {
+   "means": "The statement may sound clever or exact.",
+   "next": "Could a careful reader deny it? If not, it is no interpretation yet."
+  },
+  "goes-beyond-the-words": {
+   "means": "You chose a reading that would make a good story but that no words support.",
+   "next": "Lay your finger on the words that say it."
+  },
+  "stays-on-the-surface": {
+   "means": "You stopped at what everyone can see, which is right and safe.",
+   "next": "Ask “So what?” once more."
+  }
+ },
+ "tasks": {
+  "summary-look-meaning": {
+   "title": "Summary, look or meaning",
+   "about": "This checks that you can tell a summary, an observation and an interpretation apart."
+  },
+  "which-reading": {
+   "title": "Which reading?",
+   "about": "This checks that you can choose a reading that the words support."
+  },
+  "see-does-means": {
+   "title": "See, does, means",
+   "materials": "paper and pencil",
+   "setup": "Text: {t}",
+   "say": "Write three things you can lay a finger on. One may be {f}. Choose the one that surprises you most. Write what it does: it makes you think, wait or ask. Then write what it shows, beginning with “Perhaps.” Put it in one paragraph: a short quotation, then at least three sentences of your own. Could a careful reader disagree? Do all the words fit your reading?",
+   "watch": [
+    {
+     "see": "If your paragraph tells what happens:",
+     "means": "That is a summary.",
+     "next": "Ask why it is told like this."
+    },
+    {
+     "see": "If you wrote about the author’s life:",
+     "means": "The text does not say it.",
+     "next": "Go back to the words."
+    },
+    {
+     "see": "If your sentence ends with “which is interesting”:",
+     "means": "The thought has only begun.",
+     "next": "Say what is interesting, and why."
+    },
+    {
+     "see": "If you find three meanings:",
+     "means": "That is a good sign.",
+     "next": "Take the one you have the most words for."
+    }
+   ]
+  },
+  "the-other-reading": {
+   "title": "The other reading",
+   "materials": "paper and pencil",
+   "setup": "Text: {t}\nReading 1: {a}.\nReading 2: {b}.",
+   "say": "Write the words that support each reading. Write a paragraph for the reading you like less, as well as you can. Then write a sentence that, if it stood in the text, would decide between them. Now decide, or say why it stays open, in three sentences. Have you made up anything that is not in the text? Cross it out.",
+   "watch": [
+    {
+     "see": "If you find no words for one reading:",
+     "means": "Then it is a guess.",
+     "next": "Look for another second reading."
+    },
+    {
+     "see": "If you say “Both are right”:",
+     "means": "That can be so.",
+     "next": "Say which words speak for each."
+    },
+    {
+     "see": "If you argue from what you would do yourself:",
+     "means": "The text is about somebody else.",
+     "next": "Quote a word."
+    },
+    {
+     "see": "If you decided at once:",
+     "means": "A quick choice may miss the other side.",
+     "next": "Write the other side first, then decide."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What kind of statement is this about the little text? Tap one. Then tap the check mark.",
+  "kind.s": "It retells an event of the text in other words.",
+  "kind.o": "One can lay a finger on it: a word, a number, an order, a gap.",
+  "kind.i": "It draws a meaning from the text that is not written there.",
+  "kind.o1": "One can lay the word and the push side by side.",
+  "kind.i1": "That is a meaning of the pattern, and one could see it differently.",
+  "kind.s1": "It retells the two actions.",
+  "kind.o2": "Words, counted and quoted.",
+  "kind.i2": "The folding becomes a picture of a wish; others may see only nerves.",
+  "kind.s2": "It gives the content of both sentences.",
+  "kind.o3": "One can see the place in the list.",
+  "kind.i3": "The repeating speaks against his words; that is a conclusion.",
+  "kind.s3": "It tells what he says and asks.",
+  "kind.o4": "“Much longer” stands there.",
+  "kind.i4": "Door and window become two attitudes; that is a reading.",
+  "kind.s4": "It tells the event.",
+  "kind.o5": "A gap can be found by reading; no meaning is drawn yet.",
+  "kind.i5": "It draws a wish from word and movement.",
+  "kind.s5": "The three actions, retold.",
+  "kind.o6": "One can check where the name stands.",
+  "kind.i6": "It is not written; the missing step tells it.",
+  "kind.s6": "It retells his words.",
+  "kind.o7": "It names the order of the sentences.",
+  "kind.i7": "The reason is drawn from the useless key.",
+  "kind.s7": "It retells both sentences.",
+  "kind.o8": "It can be counted.",
+  "kind.i8": "The longer time is the reason; another reader might think of the wood.",
+  "kind.s8": "It tells what she says and does.",
+  "kind.o9": "It can be found word by word.",
+  "kind.i9": "Nothing says so. The plate that is laid and taken away speaks for it.",
+  "kind.s9": "It says what happens.",
+  "kind.o10": "Count the places; look for a question: there is none.",
+  "kind.i10": "That is what the order does, in the eyes of this reader.",
+  "kind.s10": "It lists what goes into the bag.",
+  "kind.o11": "The build can be seen.",
+  "kind.i11": "Why he boasts is not written; one could argue about it.",
+  "kind.s11": "Two events, retold.",
+  "support.i1": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i1.why": "“Always” stands there twice, and it no longer holds.",
+  "support.i2": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i2.why": "The wait is the only thing that is different. Why Lea is silent we do not learn.",
+  "support.i3": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i3.why": "Nine against one: the sentence sets size against warmth. Money is not mentioned.",
+  "support.i4": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i4.why": "Tired of sitting and of doing nothing: the opening makes room for the adventure. Of dislike there is not a word.",
+  "support.i5": "What may one read in the word “external”? Tap one. Then tap the check mark.",
+  "support.i5.why": "“External” means from outside. It makes us ask about the inside.",
+  "support.i6": "What may one read in “to begin with”? Tap one. Then tap the check mark.",
+  "support.i6.why": "A beginning asks for something that follows. And who says “no doubt” so loudly makes us doubt.",
+  "support.i7": "What may one read in “deliberately”? Tap one. Then tap the check mark.",
+  "support.i7.why": "“Deliberately” means on purpose, and “I wished” rules out being driven away.",
+  "support.i8": "Which statement is an interpretation that the words support? Tap one. Then tap the check mark.",
+  "support.i8.why": "Three tries on one door, and none is enough: that hints at another trouble.",
+  "support.i9": "What is missing for an analysis? Tap one. Then tap the check mark.",
+  "support.i9.why": "Everyone sees the water. “So what?” has not been asked.",
+  "support.i10": "Which detail supports the claim best? Tap one. Then tap the check mark.",
+  "support.i10.why": "The eyes carry it. The number makes it stronger but could also mean a party.",
+  "support.i11": "Which claim can you support? Tap one. Then tap the check mark.",
+  "support.i11.why": "The look contradicts the words.",
+  "support.i12": "Now there is one more sentence. What happens to the claim “He is in a hurry”? Tap one. Then tap the check mark.",
+  "support.i12.why": "A reading must fit all the words, also the new ones.",
+  "support.i13": "What would you change? Tap one. Then tap the check mark.",
+  "support.i13.why": "The reader has the text. What they lack is your thought.",
+  "support.i14": "Which question leads to an interpretation? Tap one. Then tap the check mark.",
+  "support.i14.why": "The cut is the thing that does not fit. There digging pays.",
+  "support.i15": "What decides? Tap one. Then tap the check mark.",
+  "support.i15.why": "The one sentence fits both. The rest of the text may tip the scale.",
+  "support.i16": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i16.why": "He stops at the very moment when somebody comes. That he hates music does not fit the humming.",
+  "support.i17": "Which statement is an analysis? Tap one. Then tap the check mark.",
+  "support.i17.why": "It says what a feature does. The next step would be: for whom is this good, and for whom not?",
+  "support.i18": "How can you sharpen it? Tap one. Then tap the check mark.",
+  "support.i18.why": "Now somebody could disagree, and you have something to show.",
+  "support.i19": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i19.why": "The call is on it twice. Of a quarrel we know nothing.",
+  "support.i20": "What may one read in this? Tap one. Then tap the check mark.",
+  "support.i20.why": "The contrast between a hundred clocks and the question carries the thought.",
+  "support.i21": "What do you do with the other three? Tap one. Then tap the check mark.",
+  "support.i21.why": "An analysis chooses. But it does not hide what does not fit.",
+  "support.i22": "What is the right thing to do? Tap one. Then tap the check mark.",
+  "support.i22.why": "Such details often lead to the better claim.",
+  "support.i23": "Which sentence goes the whole way from detail to meaning? Tap one. Then tap the check mark.",
+  "support.i23.why": "Quotation, then what it shows. The brother’s skill is invented.",
+  "support.i24": "Which claim could you argue for? Tap one. Then tap the check mark.",
+  "support.i24.why": "Rain on both days and nobody mentions it: that stands out. “Because” is not in the text.",
+  "support.i25": "Which question leads to an analysis? Tap one. Then tap the check mark.",
+  "support.i25.why": "We finish the line in our heads. That is an effect one can write about.",
+  "support.i26": "What is wrong with this for an analysis? Tap one. Then tap the check mark.",
+  "support.i26.why": "In another text blue may be the sky after a storm.",
+  "support.i27": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i27.why": "“We knew” points to earlier times.",
+  "support.i28": "Which sentence could stand as the claim of an analysis? Tap one. Then tap the check mark.",
+  "support.i28.why": "It says how the text works, and one can prove it from the plate.",
+  "support.i29": "What is missing? Tap one. Then tap the check mark.",
+  "support.i29.why": "“This” needs something the reader can look at.",
+  "support.i30": "What do you write? Tap one. Then tap the check mark.",
+  "support.i30.why": "Several readings are possible, but not all are equally well supported."
+ }
+}

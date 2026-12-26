@@ -1,0 +1,228 @@
+{
+ "title": "Hydraulic systems",
+ "intro": "You are learning how oil that is shut in passes on a push. You work out forces and ways on paper.",
+ "errors": {
+  "multiplies-by-the-width": {
+   "means": "You may have used widths instead of areas.",
+   "next": "Twice as wide is four times the area. Ask which area the oil pushes on."
+  },
+  "turns-the-ratio-round": {
+   "means": "You may have divided where you had to multiply, or the other way round.",
+   "next": "The large piston gets the larger force. Check that yours is larger than the push."
+  },
+  "force-the-same-everywhere": {
+   "means": "You may think that the force is the same on both sides.",
+   "next": "The pressure is the same. Force = pressure × area."
+  },
+  "forgets-the-way": {
+   "means": "You may have forgotten that the way gets shorter.",
+   "next": "The same oil fills a wider tube less high. Ask how far the large one rises."
+  },
+  "thinks-air-does-as-well": {
+   "means": "You may be treating air like a liquid.",
+   "next": "Air can be squeezed together. Ask what happens to the pedal."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the numbers.",
+   "next": "Find the pressure first, in N per cm². Then the force."
+  },
+  "tell-as-equal": {
+   "means": "Things that belong to one machine can seem the same on both sides.",
+   "next": "Ask if the size of the piston matters here."
+  },
+  "tell-as-large": {
+   "means": "A bigger number can seem to belong to the bigger piston.",
+   "next": "Ask if this is force or area, or way and speed."
+  },
+  "tell-as-small": {
+   "means": "A small piston can seem to be weaker in everything.",
+   "next": "Think of the way: the same oil goes farther in a narrow tube."
+  }
+ },
+ "tasks": {
+  "oil-under-pressure": {
+   "title": "Oil under pressure",
+   "about": "This checks that you can work out pressure, force and way, and stay safe."
+  },
+  "two-equal-pressures": {
+   "title": "Two equal pressures",
+   "about": "This checks that you can solve for the missing number in two equal fractions."
+  },
+  "same-or-more": {
+   "title": "Same or more?",
+   "about": "This checks that you can tell what is equal on both sides and what is not."
+  },
+  "squares-of-oil": {
+   "title": "Squares of oil",
+   "materials": "Squared paper, a pencil, blunt scissors, or 24 equal coins.",
+   "setup": "Draw a narrow tube, {n} squares wide, beside a wide one, {w} squares wide. Each square is a bit of oil. Push the narrow piston down {d} squares.",
+   "say": "1. Count the bits that leave the narrow tube.\n2. Fill them into the wide tube, row by row. How many rows does it rise?\n3. You push 10 N on the narrow one. How much does each square of width carry? What does the wide piston give?\n4. Multiply force × way on both sides.\n5. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If you let the wide piston rise as far as the narrow one goes down:",
+     "means": "Then oil would appear from nowhere.",
+     "next": "Count the bits."
+    },
+    {
+     "see": "If you say that the pressure is larger on the wide side:",
+     "means": "Each square carries the same.",
+     "next": "Divide force by squares on both sides."
+    },
+    {
+     "see": "If you think real pistons grow only with the width:",
+     "means": "Real pistons are round, so twice as wide is four times the area.",
+     "next": "Draw two circles on squared paper and count the squares inside."
+    }
+   ],
+   "safety": "Use paper only, with no syringe, pump or hose under pressure. With coins: they are a choking risk for a child under 3 or one who mouths things. Count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "8 bits, 2 rows; 40 N; 10 × 8 = 40 × 2": "8 bits make 2 rows, and you get 40 N. 10 × 8 = 40 × 2",
+    "12 bits, 2 rows; 30 N; 10 × 6 = 30 × 2": "12 bits make 2 rows, and you get 30 N. 10 × 6 = 30 × 2",
+    "12 bits, 2 rows; 60 N; 10 × 12 = 60 × 2": "12 bits make 2 rows, and you get 60 N. 10 × 12 = 60 × 2",
+    "24 bits, 3 rows; 40 N; 10 × 12 = 40 × 3": "24 bits make 3 rows, and you get 40 N. 10 × 12 = 40 × 3",
+    "18 bits, 2 rows; 30 N; 10 × 6 = 30 × 2": "18 bits make 2 rows, and you get 30 N. 10 × 6 = 30 × 2"
+   }
+  },
+  "mend-the-oil-claim": {
+   "title": "Mend the oil claim",
+   "materials": "Paper and pencil.",
+   "setup": "Somebody says: “{x}”",
+   "say": "1. What is right about it?\n2. Make up numbers for two pistons and check.\n3. Mend the sentence.\n4. Compare:\n{e}.\n5. Name one machine where it matters.",
+   "watch": [
+    {
+     "see": "If you say “it is wrong” and stop:",
+     "means": "Often only one word is wrong, such as “force”.",
+     "next": "Try the word “pressure”."
+    },
+    {
+     "see": "If your numbers do not show the fault:",
+     "means": "Equal pistons hide it.",
+     "next": "Take 2 cm² and 20 cm²."
+    },
+    {
+     "see": "If you want to try it with a real jack or brake:",
+     "means": "These can crush a hand.",
+     "next": "Stay with paper."
+    }
+   ],
+   "safety": "Use paper only: no jack, no brake and no digger. Nobody touches a leaking hose. Oil shot into the skin needs the emergency room at once, even if the mark looks small.",
+   "values": {
+    "the pressure is; the force depends on the area": "The pressure is, but the force depends on the area",
+    "nine times: the area counts": "It gives nine times the force, because the area counts",
+    "soft speaks of air in the line; a mechanic lets it out": "Soft points to air in the line, and a mechanic lets it out",
+    "in oil at rest the pressure is the same behind every corner": "In oil at rest the pressure is the same behind every corner",
+    "your hand goes a long way while the load rises a little": "Your hand goes a long way while the load rises a little",
+    "air gives way like a spring; the shovel would bounce and sink": "Air gives way like a spring, so the shovel would bounce and sink"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i1.why": "The pressure is 50 ÷ 10 = 5, and 5 × 200 = 1,000 N.",
+  "num.i2": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i2.why": "The pressure is 30 ÷ 4 = 7.5, and 7.5 × 40 = 300 N.",
+  "num.i3": "What force does the large piston give, without friction? Tap one. Then tap the check mark.",
+  "num.i3.why": "The pressure is 80 ÷ 5 = 16, and 16 × 100 = 1,600 N.",
+  "num.i4": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i4.why": "Pressure is force ÷ area: 60 ÷ 12 = 5 N per cm².",
+  "num.i5": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i5.why": "Pressure is force ÷ area: 100 ÷ 2 = 50 N per cm².",
+  "num.i6": "What force acts on it? Tap one. Then tap the check mark.",
+  "num.i6.why": "Force is pressure × area: 8 × 25 = 200 N.",
+  "num.i7": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i7.why": "Mechanical advantage is large ÷ small area: 60 ÷ 5 = 12.",
+  "num.i8": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i8.why": "Three times as wide means 3 × 3 = 9 times the area.",
+  "num.i9": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i9.why": "Four times as wide means 4 × 4 = 16 times the area.",
+  "num.i10": "What happens to its force? Tap one. Then tap the check mark.",
+  "num.i10.why": "Twice as wide is four times the area, so four times the force.",
+  "num.i11": "How far must the small piston go in all? Tap one. Then tap the check mark.",
+  "num.i11.why": "The same oil has to move, so the way is 20 times as long.",
+  "num.i12": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i12.why": "150 cm³ of oil on 50 cm² rise 3 cm.",
+  "num.i13": "How much oil does it push over? Tap one. Then tap the check mark.",
+  "num.i13.why": "4 × 25 = 100 cm³ of oil.",
+  "num.i14": "How far does it rise? Tap one. Then tap the check mark.",
+  "num.i14.why": "The work matches: 50 × 20 = 1,000 × 1.",
+  "num.i15": "How hard must you push, without friction? Tap one. Then tap the check mark.",
+  "num.i15.why": "The pressure is 2,400 ÷ 80 = 30, and 30 × 4 = 120 N.",
+  "num.i16": "How large may the small piston be at most? Tap one. Then tap the check mark.",
+  "num.i16.why": "The load needs 10 N per cm², and 50 ÷ 10 = 5 cm².",
+  "num.i17": "What does one on the large side show, at the same height? Tap one. Then tap the check mark.",
+  "num.i17.why": "The pressure is the same everywhere at the same height.",
+  "num.i18": "What may be in the line? Tap one. Then tap the check mark.",
+  "num.i18.why": "Air is squeezed together before it pushes.",
+  "num.i19": "What do the four have in common? Tap one. Then tap the check mark.",
+  "num.i19.why": "Sharing does not use up pressure.",
+  "num.i20": "What force does the front one get? Tap one. Then tap the check mark.",
+  "num.i20.why": "Force is pressure × area: 100 × 20 = 2,000 N.",
+  "num.i21": "What happens to the push in it, at rest? Tap one. Then tap the check mark.",
+  "num.i21.why": "In oil at rest, corners do not change the pressure.",
+  "num.i22": "Why is oil used? Tap one. Then tap the check mark.",
+  "num.i22.why": "Oil greases, does not rust the metal and does not freeze so soon.",
+  "num.i23": "What is the price? Tap one. Then tap the check mark.",
+  "num.i23.why": "A lot of force goes a little way each second.",
+  "num.i24": "What changes? Tap one. Then tap the check mark.",
+  "num.i24.why": "The flow sets the speed, and the pressure sets the force.",
+  "num.i25": "What is the largest force it can give? Tap one. Then tap the check mark.",
+  "num.i25.why": "Force is pressure × area: 1,000 × 50 = 50,000 N.",
+  "num.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i26.why": "Force × way stays the same, so more force costs way.",
+  "num.i27": "What is right for a trained person? Tap one. Then tap the check mark.",
+  "num.i27.why": "A thin jet can go through skin, so nobody feels for leaks. Even a tiny mark that hardly hurts means the hospital emergency room at once.",
+  "num.i28": "What does everybody do? Tap one. Then tap the check mark.",
+  "num.i28.why": "If a hose bursts, the arm comes down.",
+  "num.i29": "How efficient is it? Tap one. Then tap the check mark.",
+  "num.i29.why": "Without friction it would give 280 N, and 252 ÷ 280 = 0.9.",
+  "num.i30": "What does the other one give, without friction? Tap one. Then tap the check mark.",
+  "num.i30.why": "Equal areas give equal forces, and only the place changes.",
+  "num.i31": "Which area does it need? Tap one. Then tap the check mark.",
+  "num.i31.why": "The pressure is 90 ÷ 6 = 15, and 1,800 ÷ 15 = 120 cm².",
+  "cmp": "A small and a large piston are joined by a hose with oil. No friction. Where is there more? Tap one. Then tap the check mark.",
+  "cmp.e": "pressure, amount of oil and work do not depend on the size of the piston",
+  "cmp.l": "more area means more force",
+  "cmp.s": "the same oil in a narrower tube goes farther",
+  "cmp.r1": "Pressure is the same all through the oil.",
+  "cmp.r2": "That is what pressure means, and it is the same on both.",
+  "cmp.r3": "No oil is lost or squeezed smaller.",
+  "cmp.r4": "Without friction, the work in equals the work out.",
+  "cmp.r5": "A gauge reads pressure, which is the same.",
+  "cmp.r6": "Equal areas feel an equal push.",
+  "cmp.r7": "Both pistons move during the same time.",
+  "cmp.r8": "Without friction, no energy becomes warmth on the way.",
+  "cmp.r9": "It is one and the same oil on both sides.",
+  "cmp.r10": "Force divided by area is pressure.",
+  "cmp.r11": "The same pressure on more area gives more force.",
+  "cmp.r12": "The larger force can hold up more weight.",
+  "cmp.r13": "More area is what makes it the large one.",
+  "cmp.r14": "A wider tube takes more oil for each centimeter.",
+  "cmp.r15": "The large piston is the wider circle.",
+  "cmp.r16": "A scale shows force, which is larger here.",
+  "cmp.r17": "Pressure × a larger area gives more newtons.",
+  "cmp.r18": "The large piston pushes with more force.",
+  "cmp.r19": "More force can carry more coins.",
+  "cmp.r20": "Its rod has to carry the larger force.",
+  "cmp.r21": "The same oil makes a longer way in a narrow tube.",
+  "cmp.r22": "A longer way in the same time is faster.",
+  "cmp.r23": "It goes farther, so the ruler shows more.",
+  "cmp.r24": "Each stroke moves a little oil, so it takes many.",
+  "cmp.r25": "The same amount of oil fills a longer piece of narrow tube.",
+  "cmp.r26": "A longer way in the same time means more meters per second.",
+  "cmp.r27": "A longer way gives more turns of the wheel.",
+  "cmp.r28": "The same cup of oil stands higher in a narrow tube.",
+  "cmp.r29": "You pay for the force with a longer way.",
+  "cmp.r30": "A longer way draws a longer line."
+ },
+ "words": {
+  "6 N per cm², as on the small side": "6 N per cm², as before",
+  "It arrives just as large as it started": "It arrives just as large",
+  "It greases and does not rust the metal": "It greases and stops rust",
+  "Shut the machine off first, and then look": "Switch it off, then look",
+  "More force always costs a longer way": "More force costs more way",
+  "It grows four times": "It grows to four times as much",
+  "air bubbles": "some bubbles of air",
+  "the same pressure": "exactly the same pressure",
+  "Stay out from under it": "Everybody stays out from under it"
+ }
+}

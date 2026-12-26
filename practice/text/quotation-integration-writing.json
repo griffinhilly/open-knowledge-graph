@@ -1,0 +1,192 @@
+{
+ "title": "Building quotations into your writing",
+ "intro": "You are learning to lead into a quotation, make it fit your sentence and say what it shows.",
+ "errors": {
+  "overlooks-a-broken-joint": {
+   "means": "The words themselves are good, so the sentence may seem finished.",
+   "next": "Read it aloud without the marks. Does it hold together, and do you know who speaks?"
+  },
+  "misses-the-lead-in": {
+   "means": "The name may stand far from the marks, or the quotation may be short.",
+   "next": "Look before and after the marks for a name and a verb."
+  },
+  "hears-a-break-that-is-not-there": {
+   "means": "A quotation in the middle of a sentence can look strange at first.",
+   "next": "Take the marks away and read it as one sentence."
+  },
+  "takes-too-much": {
+   "means": "More words may look like more proof.",
+   "next": "Ask which three words you would point at."
+  },
+  "says-it-again": {
+   "means": "Repeating or praising the quotation can feel like explaining it.",
+   "next": "Point at one word and say what it shows about your point."
+  }
+ },
+ "tasks": {
+  "is-it-built-in": {
+   "title": "Is it built in?",
+   "about": "This checks that you can tell whether a quotation is part of the writer’s own text."
+  },
+  "which-words-which-sentence": {
+   "title": "Which words?",
+   "about": "This checks that you can choose the words to quote and what to say about them."
+  },
+  "three-lead-ins": {
+   "title": "Three lead-ins",
+   "materials": "paper and pencil",
+   "setup": "The words (made up): {q}\nWho said them: {w}.",
+   "say": "Write three sentences that lead into these words or a part of them: one neutral, with “says” or “said,” one that makes the reader admire the speaker, and one that makes the reader doubt them. Does each hold without the quotation marks? Underline the word in each lead-in that did the work. Which is fair in a report, and why? Add a sentence about one word in the quotation.",
+   "watch": [
+    {
+     "see": "If all three begin with “says”:",
+     "means": "That is safe, but it shows no difference.",
+     "next": "Try “jokes,” “insists,” “admits” or a fact about the speaker."
+    },
+    {
+     "see": "If the third one insults the speaker:",
+     "means": "One fact can show doubt.",
+     "next": "Put the fact in and take the insult out."
+    },
+    {
+     "see": "If you changed a word inside the marks:",
+     "means": "It is no longer a quotation.",
+     "next": "Change your own words until the joint fits."
+    },
+    {
+     "see": "If your lead-ins are longer than the quotation:",
+     "means": "That can be right if the reader needs the scene.",
+     "next": "Cut what the point does not need."
+    }
+   ]
+  },
+  "few-words-of-an-old-book": {
+   "title": "A few words of an old book",
+   "materials": "paper and pencil",
+   "setup": "From {b}:\n{t}\nA point you could make: {p}.",
+   "say": "Choose two pieces of one to six words from the passage. Write five or six sentences: your point, a lead-in with the first piece, what one word in it shows, the second piece built into a sentence, and what it adds. Your own voice has the last sentence. Is each piece copied exactly? Does every sentence hold without the marks? Do you say something about a word?",
+   "watch": [
+    {
+     "see": "If more than half of the words are the old writer’s:",
+     "means": "You have quoted too much.",
+     "next": "Keep the odd words and tell the rest."
+    },
+    {
+     "see": "If after the quotation you only repeat what it says:",
+     "means": "That adds nothing.",
+     "next": "Ask how a plain storyteller would have said it."
+    },
+    {
+     "see": "If you do not know a word:",
+     "means": "It is good that you noticed.",
+     "next": "Look it up before you build on it."
+    },
+    {
+     "see": "If you see another point than the one given:",
+     "means": "That is fine if words in the passage carry it.",
+     "next": "Name those words."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "built": "How does the quotation sit in the writer’s own text? Tap one. Then tap the check mark.",
+  "built.f": "The lead-in names the speaker, and the words make one good sentence.",
+  "built.d": "The quotation is a sentence by itself, and nobody tells us who speaks.",
+  "built.b": "Without the marks the sentence does not hold together.",
+  "built.f1": "The keeper calls the lake something: one sentence.",
+  "built.d1": "Who says that it looks warm? We are not told.",
+  "built.b1": "Without the marks: “the lake never trust it.”",
+  "built.f2": "The lead-in stands in the middle, and that is fine.",
+  "built.b2": "“Bread is to wait is” does not hold.",
+  "built.d2": "The middle sentence has no speaker.",
+  "built.f3": "“For Ms. Oduya” leads it in.",
+  "built.b3": "A ship cannot be described as “we heard it.”",
+  "built.f4": "The ship groaned: the quoted words take the verb’s place.",
+  "built.d3": "We can guess at Ida, but no words say so.",
+  "built.f5": "The quoted words tell more about the town.",
+  "built.b4": "“Which there were” breaks the sentence.",
+  "built.d4": "Nobody is named as the one who had goats.",
+  "built.f6": "A whole sentence of the writer, then a colon, then the player’s words.",
+  "built.b5": "“They ran we were” cannot stand.",
+  "built.d5": "Between the two facts a voice comes out of nowhere.",
+  "built.f7": "The sign is the speaker.",
+  "built.b6": "“That you dogs yes” is no sentence.",
+  "built.d6": "Where do these words stand? We need the sign.",
+  "built.f8": "Name, reason, colon, words.",
+  "built.b7": "“Because Mr. Lam I like” breaks.",
+  "built.d7": "It may be his voice, but the text leaves it open.",
+  "built.f9": "The diary is named, and supper was beans.",
+  "built.b8": "The verb is missing: they what?",
+  "built.d8": "A diary may say so, but we do not see one.",
+  "built.f10": "That she counted the clouds twice: it holds.",
+  "built.b9": "“Admits to she counted” does not hold.",
+  "built.d9": "“I” is somebody, but who?",
+  "built.f11": "The aunt stands inside, and the sentence holds.",
+  "built.b10": "“About a good knot is” breaks at the joint.",
+  "built.d10": "We cannot see that it was the aunt who said it.",
+  "built.f12": "Finds the film loud: one sentence.",
+  "built.b11": "“Finds the film that it is” does not work.",
+  "built.d11": "A critic’s words without the critic.",
+  "pick.i1": "Which words are most worth quoting? Tap one. Then tap the check mark.",
+  "pick.i1.why": "Only a bored person names pigeons. The rest can be told in your own words.",
+  "pick.i2": "Which words carry the point? Tap one. Then tap the check mark.",
+  "pick.i2.why": "The reason for building shows how little they hoped for.",
+  "pick.i3": "Which next sentence says what the word shows? Tap one. Then tap the check mark.",
+  "pick.i3.why": "It looks at the one word. The others repeat it or praise it.",
+  "pick.i4": "Which sentence should follow? Tap one. Then tap the check mark.",
+  "pick.i4.why": "It asks why “secrets” stands beside “pepper.”",
+  "pick.i5": "Quote it or say it yourself? Tap one. Then tap the check mark.",
+  "pick.i5.why": "Plain facts seldom need the source’s own words. You still name the source if the class asks for it.",
+  "pick.i6": "Which lead-in verb is honest? Tap one. Then tap the check mark.",
+  "pick.i6.why": "“May” is careful, and the verb has to be as careful as she was.",
+  "pick.i7": "Which lead-in adds no judgment of yours? Tap one. Then tap the check mark.",
+  "pick.i7.why": "“Claimed” hints that it may be false, and “admitted” hints at a fault.",
+  "pick.i8": "Which piece fits the gap? Tap one. Then tap the check mark.",
+  "pick.i8.why": "Read it without the marks: compares the moon to a coin that nobody picks up.",
+  "pick.i9": "Which piece fits the gap? Tap one. Then tap the check mark.",
+  "pick.i9.why": "The rain is already in your sentence, so the quotation starts at the verb.",
+  "pick.i10": "What is wrong with that? Tap one. Then tap the check mark.",
+  "pick.i10.why": "Most of the page would be somebody else’s voice.",
+  "pick.i11": "What does the reader still need? Tap one. Then tap the check mark.",
+  "pick.i11.why": "You brought the words in for a reason. Say the reason.",
+  "pick.i12": "Which line is worth keeping? Tap one. Then tap the check mark.",
+  "pick.i12.why": "Somebody who reads the names in the program does not know the others.",
+  "pick.i13": "What should stand there instead? Tap one. Then tap the check mark.",
+  "pick.i13.why": "“Powerful” is praise. The reader needs to know where the power comes from.",
+  "pick.i14": "Which use looks closest at the words? Tap one. Then tap the check mark.",
+  "pick.i14.why": "One small word shows that the dream had come before.",
+  "pick.i15": "What does the lead-in need? Tap one. Then tap the check mark.",
+  "pick.i15.why": "With two people the word “he” does not tell who speaks.",
+  "pick.i16": "Your point is that the house was strict to the point of being funny. Which rule do you quote? Tap one. Then tap the check mark.",
+  "pick.i16.why": "Many houses ask for no shoes. The soup rule is the one that makes us smile.",
+  "pick.i17": "What does the lead-in give the reader? Tap one. Then tap the check mark.",
+  "pick.i17.why": "Those two facts help us to judge the words: a traveler, long ago.",
+  "pick.i18": "What can you do after it? Tap one. Then tap the check mark.",
+  "pick.i18.why": "You may quote somebody to argue with them. Then say where the line fails.",
+  "pick.i19": "You want just the few words after the “ums.” What is fair? Tap one. Then tap the check mark.",
+  "pick.i19.why": "A short exact piece is honest. Words that you have tidied are no longer exact.",
+  "pick.i20": "Which point goes one step beyond the words and is still carried by them? Tap one. Then tap the check mark.",
+  "pick.i20.why": "We hold our breath when we wait. The point goes one step beyond the words.",
+  "pick.i21": "What do you do? Tap one. Then tap the check mark.",
+  "pick.i21.why": "The reader should get something new from each sentence.",
+  "pick.i22": "Quote or paraphrase? Tap one. Then tap the check mark.",
+  "pick.i22.why": "When you talk about words, the reader must see them.",
+  "pick.i23": "Why is it a weak choice for an essay about your town’s floods? Tap one. Then tap the check mark.",
+  "pick.i23.why": "The word “river” is not enough. A quotation has to help the point.",
+  "pick.i24": "How can the joint be mended? Tap one. Then tap the check mark.",
+  "pick.i24.why": "Your sentence speaks of “she,” so begin the quotation after “is.”",
+  "pick.i25": "When is it worth quoting this one word? Tap one. Then tap the check mark.",
+  "pick.i25.why": "One word can be quoted if there is something to say about it.",
+  "pick.i26": "You need the number for your letter. What do you do? Tap one. Then tap the check mark.",
+  "pick.i26.why": "The number matters, not its wording. The source is named all the same.",
+  "pick.i27": "What is missing? Tap one. Then tap the check mark.",
+  "pick.i27.why": "The reader cannot see alone whether they agree or clash.",
+  "pick.i28": "What should be cut? Tap one. Then tap the check mark.",
+  "pick.i28.why": "Say what makes Dr. Petrov somebody who can know this, if it is needed.",
+  "pick.i29": "Your point: the trip turned into a quarrel. What do you quote? Tap one. Then tap the check mark.",
+  "pick.i29.why": "The last thing on the list is the quarrel.",
+  "pick.i30": "Which advice helps? Tap one. Then tap the check mark.",
+  "pick.i30.why": "A few words can be looked at closely. A page only gets skimmed."
+ }
+}

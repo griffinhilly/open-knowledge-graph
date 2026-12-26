@@ -1,0 +1,245 @@
+{
+ "title": "Pressure passed on",
+ "intro": "You are learning how a closed liquid passes pressure on. You work out forces and ways and test plans.",
+ "errors": {
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "thinks-the-force-is-passed-on": {
+   "means": "You may have passed the force on unchanged.",
+   "next": "Find the pressure first, then × the other area."
+  },
+  "thinks-both-move-alike": {
+   "means": "You may have moved both pistons equally far.",
+   "next": "The same oil rises less high in a wider tube: volume = area × way."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "thinks-pressure-fades": {
+   "means": "You may have let the pressure fade on the way.",
+   "next": "In a closed liquid at rest the added pressure is the same everywhere."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "shares-the-pressure": {
+   "means": "You may have shared the pressure among the wheels.",
+   "next": "Every wheel gets the full added pressure."
+  },
+  "pp-as-e": {
+   "means": "The oil joins both sides, so all can seem equal.",
+   "next": "Is it a pressure, a volume or a work? If not, compare the areas."
+  },
+  "pp-as-l": {
+   "means": "Large can sound like more of everything.",
+   "next": "Force × way is equal, so ask which of the two is larger there."
+  },
+  "pp-as-s": {
+   "means": "All the pushing is done at the small piston.",
+   "next": "Ask what is paid for more force at the other side."
+  }
+ },
+ "tasks": {
+  "area-times-pressure": {
+   "title": "Area times pressure",
+   "about": "Here there is one pressure. x is the area of a piston in cm² and y is the force on it in N. In a fraction form, small force ÷ small area = large force ÷ large area. Type the number only."
+  },
+  "two-pistons": {
+   "title": "Two pistons",
+   "about": "This checks that you can work out force, way, area or pressure in a closed liquid."
+  },
+  "same-or-larger": {
+   "title": "Same or larger?",
+   "about": "This checks that you can tell what is equal on both sides of a lift and what is not."
+  },
+  "press-the-bag": {
+   "title": "Press the bag",
+   "materials": "a strong zip bag filled with cold water and closed without a bubble of air; a second bag round it; a tray or tub; a towel; a light book; a coin",
+   "setup": "Lay the double bag flat in the tray.\nPress gently here: {p}.",
+   "say": "1. Say first where the water will go.\n2. Press slowly, let go and press again.\n3. Look for the answer: {q}\n4. Say it with pressure: your thumb adds the same newtons on every square centimeter of the bag.\n5. A book has a large area, so it gets a force larger than your push. But it rises very little.\n6. What would a big bubble of air change?",
+   "watch": [
+    {
+     "see": "If you think the push goes only straight down:",
+     "means": "A liquid passes it on in every direction.",
+     "next": "Feel the side of the bag while you press the top."
+    },
+    {
+     "see": "If you say the bag makes force from nothing:",
+     "means": "Your thumb goes far and the book rises little.",
+     "next": "Compare the two ways."
+    },
+    {
+     "see": "If you say the pressure is the same and the force is not:",
+     "means": "That is the heart of it.",
+     "next": "Find the two pistons in a car brake."
+    }
+   ],
+   "safety": "Press gently over the tray. Use cold water and wipe up spills at once. Empty and throw away the bags afterward, away from small children. A bag never goes near a face.",
+   "values": {
+    "one corner with one finger": "one corner with one finger",
+    "the middle with your flat palm": "the middle with your flat palm",
+    "one end with a thumb, a coin lying at the other end": "one end with a thumb, with a coin lying at the other end",
+    "one end, while a light book lies on the rest": "one end, while a light book lies on the rest",
+    "two ends at once, with both thumbs": "two ends at once, with both thumbs",
+    "where does it bulge: near your finger, far away, or everywhere?": "Where does it bulge: near your finger, far away, or everywhere?",
+    "does the bag push up beside your hand too?": "Does the bag push up beside your hand too?",
+    "does the coin move, although nobody touches it?": "Does the coin move, although nobody touches it?",
+    "is the book lifted a little? by how much, and how far does your thumb go?": "Is the book lifted a little? By how much, and how far does your thumb go?",
+    "what do you feel in the one thumb when the other presses harder?": "What do you feel in one thumb when the other presses harder?"
+   }
+  },
+  "check-the-lift-plan": {
+   "title": "Check the lift plan",
+   "materials": "paper and pencil",
+   "setup": "The plan:\n{x}",
+   "say": "1. Draw both pistons with their areas.\n2. Write pressure, force and way for each side.\n3. Which number or idea breaks the law?\n4. Compare:\n{e}\n5. Change the plan so that a push of 100 N lifts 2,000 N. Give areas and ways.",
+   "watch": [
+    {
+     "see": "If you pass the force on:",
+     "means": "Force changes with area, and pressure does not.",
+     "next": "Write newtons per square centimeter first."
+    },
+    {
+     "see": "If you forget the way:",
+     "means": "Every gain in force is paid for with way.",
+     "next": "Use volume of oil = area × way on both sides."
+    },
+    {
+     "see": "If your new plan has areas in the ratio 1 to 20:",
+     "means": "That fits, since 2,000 ÷ 100 = 20.",
+     "next": "Ask how far the hand must go for 1 cm of rise. It is 20 cm."
+    }
+   ],
+   "values": {
+    "Small piston 2 cm², large 50 cm², push 40 N: the large one gives 40 N, since the oil passes the push on.": "Small piston 2 cm², large 50 cm², push 40 N. “The large one gives 40 N, since the oil passes the push on.”",
+    "Areas 1 to 10: ten times the force, and the load rises as far as my hand moves.": "“Areas 1 to 10 give ten times the force, and the load rises as far as my hand moves.”",
+    "A brake with four wheels: each wheel gets a quarter of the pressure.": "“In a brake with four wheels, each wheel gets a quarter of the pressure.”",
+    "Fill the pipe with air, it is lighter and works the same.": "“Fill the pipe with air. It is lighter and works the same.”",
+    "A larger piston raises the pressure in the oil.": "“A larger piston raises the pressure in the oil.”",
+    "the pressure is passed on: 40 / 2 = 20 N/cm²; 20 × 50 = 1,000 N": "The pressure is passed on: 40 ÷ 2 = 20 N/cm². Then 20 × 50 = 1,000 N.",
+    "the load rises a tenth of the way: 20 cm of hand, 2 cm of load": "The load rises a tenth of the way: 20 cm of hand give 2 cm of load.",
+    "each gets the full added pressure": "Each wheel gets the full added pressure.",
+    "air is squeezed first: the pedal goes down far before the brakes push; that is why air must be out of brake pipes": "Air is squeezed first, so the pedal goes down far before the brakes push. That is why brake pipes must have no air.",
+    "with the same push it lowers it: 60 N on 3 cm² is 20 N/cm², on 12 cm² 5 N/cm²": "With the same push it lowers it. 60 N on 3 cm² is 20 N/cm², and on 12 cm² it is 5 N/cm²."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How hard does the large piston push? Tap one. Then tap the check mark.",
+  "num.i1.why": "Pressure: 20 ÷ 2 = 10; force: 10 × 10 = 100 N.",
+  "num.i2": "How hard does the large piston push? Tap one. Then tap the check mark.",
+  "num.i2.why": "Pressure: 50 ÷ 5 = 10; force: 10 × 40 = 400 N.",
+  "num.i3": "How hard does the large piston push? Tap one. Then tap the check mark.",
+  "num.i3.why": "Pressure: 30 ÷ 3 = 10; force: 10 × 12 = 120 N.",
+  "num.i4": "How hard does the large piston push? Tap one. Then tap the check mark.",
+  "num.i4.why": "Pressure: 12 ÷ 4 = 3; force: 3 × 20 = 60 N.",
+  "num.i5": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i5.why": "The oil that leaves one side arrives at the other: 10 × 2 = 20 cm³; 20 ÷ 20 = 1 cm.",
+  "num.i6": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i6.why": "The oil that leaves one side arrives at the other: 12 × 5 = 60 cm³; 60 ÷ 15 = 4 cm.",
+  "num.i7": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i7.why": "The oil that leaves one side arrives at the other: 30 × 1 = 30 cm³; 30 ÷ 20 = 1.5 cm.",
+  "num.i8": "How far does the large one rise? Tap one. Then tap the check mark.",
+  "num.i8.why": "The oil that leaves one side arrives at the other: 8 × 3 = 24 cm³; 24 ÷ 12 = 2 cm.",
+  "num.i9": "What does the gauge show? Tap one. Then tap the check mark.",
+  "num.i9.why": "60 ÷ 4 = 15 N/cm², everywhere in the oil.",
+  "num.i10": "What does the gauge show? Tap one. Then tap the check mark.",
+  "num.i10.why": "45 ÷ 3 = 15 N/cm², everywhere in the oil.",
+  "num.i11": "What does the gauge show? Tap one. Then tap the check mark.",
+  "num.i11.why": "200 ÷ 8 = 25 N/cm², everywhere in the oil.",
+  "num.i12": "What does the gauge show? Tap one. Then tap the check mark.",
+  "num.i12.why": "35 ÷ 5 = 7 N/cm², everywhere in the oil.",
+  "num.i13": "How large must its piston be at least? Tap one. Then tap the check mark.",
+  "num.i13.why": "Area = force ÷ pressure: 6,000 ÷ 20 = 300 cm².",
+  "num.i14": "How large must its piston be at least? Tap one. Then tap the check mark.",
+  "num.i14.why": "Area = force ÷ pressure: 12,000 ÷ 50 = 240 cm².",
+  "num.i15": "How large must its piston be at least? Tap one. Then tap the check mark.",
+  "num.i15.why": "Area = force ÷ pressure: 900 ÷ 30 = 30 cm².",
+  "num.i16": "How large must its piston be at least? Tap one. Then tap the check mark.",
+  "num.i16.why": "Area = force ÷ pressure: 8,000 ÷ 40 = 200 cm².",
+  "num.i17": "How hard must you press on the small one? Tap one. Then tap the check mark.",
+  "num.i17.why": "600 ÷ 10 = 60 on the small piston.",
+  "num.i18": "How hard must you press on the small one? Tap one. Then tap the check mark.",
+  "num.i18.why": "450 ÷ 5 = 90 on the small piston.",
+  "num.i19": "How hard must you press on the small one? Tap one. Then tap the check mark.",
+  "num.i19.why": "1,000 ÷ 20 = 50 on the small piston.",
+  "num.i20": "How hard must you press on the small one? Tap one. Then tap the check mark.",
+  "num.i20.why": "240 ÷ 8 = 30 on the small piston.",
+  "num.i21": "How far does the large piston move? Tap one. Then tap the check mark.",
+  "num.i21.why": "Force × way is equal: 20 × 30 = 600; 600 ÷ 200 = 3 cm.",
+  "num.i22": "How far does the large piston move? Tap one. Then tap the check mark.",
+  "num.i22.why": "Force × way is equal: 15 × 24 = 360; 360 ÷ 120 = 3 cm.",
+  "num.i23": "How far does the large piston move? Tap one. Then tap the check mark.",
+  "num.i23.why": "Force × way is equal: 50 × 12 = 600; 600 ÷ 200 = 3 cm.",
+  "num.i24": "How far does the large piston move? Tap one. Then tap the check mark.",
+  "num.i24.why": "Force × way is equal: 40 × 20 = 800; 800 ÷ 200 = 4 cm.",
+  "num.i25": "How hard does one wheel piston push? Tap one. Then tap the check mark.",
+  "num.i25.why": "Pressure: 100 ÷ 5 = 20, the same at every wheel; 20 × 20 = 400 N.",
+  "num.i26": "How hard does one wheel piston push? Tap one. Then tap the check mark.",
+  "num.i26.why": "Pressure: 200 ÷ 4 = 50, the same at every wheel; 50 × 12 = 600 N.",
+  "num.i27": "How hard does one wheel piston push? Tap one. Then tap the check mark.",
+  "num.i27.why": "Pressure: 150 ÷ 3 = 50, the same at every wheel; 50 × 8 = 400 N.",
+  "num.i28": "How hard does one wheel piston push? Tap one. Then tap the check mark.",
+  "num.i28.why": "Pressure: 300 ÷ 6 = 50, the same at every wheel; 50 × 10 = 500 N.",
+  "num.i29": "How far does the other one move? Tap one. Then tap the check mark.",
+  "num.i29.why": "Equal areas, so the same water rises just as far: 3 cm.",
+  "num.i30": "How far does the other one move? Tap one. Then tap the check mark.",
+  "num.i30.why": "Equal areas, so the same water rises just as far: 0.8 cm.",
+  "num.i31": "How far does the other one move? Tap one. Then tap the check mark.",
+  "num.i31.why": "Equal areas, so the same water rises just as far: 6 cm.",
+  "pp.e": "Every item has its own reason.",
+  "pp.r1": "The added pressure is passed on in full.",
+  "pp.r2": "A closed liquid does not multiply energy.",
+  "pp.r3": "What leaves one side arrives at the other.",
+  "pp.r4": "That is what pressure means.",
+  "pp.r5": "Nothing is made from nothing.",
+  "pp.r6": "Both pistons start and stop together.",
+  "pp.r7": "It does not matter where the gauge sits.",
+  "pp.r8": "Both pistons touch one closed body of liquid.",
+  "pp.r9": "Pressure acts on walls too.",
+  "pp.r10": "Area × distance is the volume of oil moved.",
+  "pp.l": "Every item has its own reason.",
+  "pp.r11": "The same pressure acts on more area.",
+  "pp.r12": "The area is what makes the two sides differ.",
+  "pp.r13": "The same pressure on more area holds up more.",
+  "pp.r14": "The large piston has more area.",
+  "pp.r15": "The board would cover more area at the same pressure.",
+  "pp.r16": "The car goes on the side with more force.",
+  "pp.r17": "A wider piston has a longer rim.",
+  "pp.r18": "A wider tube takes more oil for each centimeter.",
+  "pp.r19": "There is more area to fill.",
+  "pp.r20": "Passing on a larger push is the gain of the machine.",
+  "pp.s": "Every item has its own reason.",
+  "pp.r21": "A narrow tube gives up little oil for each centimeter.",
+  "pp.r22": "It goes a longer way in the same time.",
+  "pp.r23": "A hand pump needs many small portions of oil.",
+  "pp.r24": "More force at one side is paid for with way at the other.",
+  "pp.r25": "A narrow tube needs a long way for each cup.",
+  "pp.r26": "A narrow tube is filled farther along.",
+  "pp.r27": "The way is longer by the ratio of the areas.",
+  "pp.r28": "It goes a long way down for a small rise.",
+  "pp.r29": "The same joule at a smaller force needs a longer way.",
+  "pp.r30": "It moves farther than the large one.",
+  "pp": "A lift with a small and a large piston, closed oil, no friction: where is this larger? Tap one. Then tap the check mark."
+ }
+}

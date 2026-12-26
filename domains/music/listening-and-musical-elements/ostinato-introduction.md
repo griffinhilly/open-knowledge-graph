@@ -20,54 +20,78 @@ status: draft
 # Identifying Repeating Patterns
 
 ## Core Idea
-Most music is built on repetition — a bass line that loops, a riff that cycles, a rhythmic pattern that anchors everything above it. Learning to hear what repeats and what changes is one of the most powerful listening skills you can develop. The repeating element creates a foundation that holds steady while melodies, harmonies, and textures shift above it. Recognizing this gives you a way to hear the architecture of a song, not just its surface.
+An ostinato is a short pattern that keeps coming back in the same voice, nearly unchanged. It can be a rhythm, a few notes in the bass or a tune. A guitar riff, a ground bass and a loop are its relatives. Because it stays, you notice what changes around it.
 
 ## How It's Best Learned
-Listen to a song and try to identify the one element that keeps coming back unchanged. Hum along with just the repeating part and ignore everything else. Then shift your attention to what is changing above or around it. Compare a song built on a repeating loop (like a hip-hop beat) with a song where everything changes together (like a through-composed classical piece) and describe how they feel different. Listen to pieces with famous repeating patterns — the bass riff in "Seven Nation Army," the building layers in Ravel's Bolero, the loop in a favorite electronic track — and practice isolating the pattern from the rest.
+1. Tap this on a table with eight even counts: “x - - x - - x -”
+2. Keep it going and say the months aloud.
+3. Now change the loudness of your voice, not the tapping.
+4. Listen to any music you have at hand. Hum the part that comes back.
+5. For each half minute, write down what is new around it.
+6. Write a pattern of your own with eight counts. Plan what changes in rounds 3, 5 and 7.
+7. Leave the pattern out once. What is missing?
+
+Ravel’s “Boléro” is a good piece to listen to, because the snare drum repeats one rhythm to the end. Tap softly, and keep the volume low enough to talk over. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Thinking that repetition makes music boring — repetition creates the stable ground that makes variation exciting by contrast.
-- Believing the repeating part is always the most important thing you hear — it often sits in the background, holding everything together while the foreground changes.
-- Assuming repeating patterns are only in electronic or pop music — classical, jazz, world music, and virtually every genre uses repetition as a structural tool.
+- “Repetition is boring.” It is the ground on which small changes can be heard.
+- “The pattern has to be in the bass.” It can lie in a voice, a bell or a flute.
+- You may think “A chorus is an ostinato.” A chorus comes back after a pause, while an ostinato goes on and on.
+- “It came with computers.” Pachelbel wrote his Canon over a repeated bass more than 300 years ago, and kora players in West Africa call their pattern kumbengo.
+- “It must never change at all.” Small changes are common, as long as you know it again.
 
 ## Questions
 
 ```yaml
-- question: "You are listening to a song where the bass plays the same four-note pattern over and over while the singer's melody changes with each verse. What should you focus on to identify the repeating pattern?"
+- question: "Bass: C G A F | C G A F | C G A F. Flute: C D E G | A G E D | C C D E. Drum: one stroke at the end. Which one plays an ostinato?"
   type: multiple-choice
-  options: ["The singer's melody", "The bass line", "The lyrics", "The volume changes"]
+  options: ["The flute", "The bass", "The drum", "All three"]
   answer: 1
-  explanation: "The bass line is the repeating pattern — it cycles unchanged while everything else varies. Identifying the repeating element means finding the part that stays the same from one section to the next."
+  explanation: "The bass has the same measure three times. The flute plays something new each time."
 
 - question: "A repeating musical pattern always has to be in the bass or lowest part of the music."
   type: true-false
   answer: false
-  explanation: "Repeating patterns can appear anywhere — a drum rhythm, a guitar riff, a keyboard figure, or even a vocal hook. The pattern can be high, low, rhythmic, or melodic. What defines it is that it repeats while other parts change."
+  explanation: "A drum, a guitar, a flute or a voice can repeat it. What counts is that it goes on while other things change."
 
-- question: "In the song 'Seven Nation Army' by The White Stripes, the famous guitar riff repeats throughout the song. What role does that repeating riff play in the overall sound?"
+- question: "A pattern of 4 measures runs through a piece of 48 measures. How often does it sound?"
   type: multiple-choice
-  options: ["It distracts from the drums", "It provides a recognizable anchor that holds the song together while other elements change around it", "It replaces the need for a singer", "It makes the song harder to follow"]
-  answer: 1
-  explanation: "The repeating riff is the foundation of the song — listeners latch onto it immediately and it provides continuity while the dynamics, vocals, and arrangement shift. It is the element that makes the song instantly recognizable."
+  options: ["4 times", "48 times", "12 times", "44 times"]
+  answer: 2
+  explanation: "48 ÷ 4 = 12."
 
-- question: "If a piece of music uses a repeating pattern, nothing else in the music can change."
+- question: "In Ravel’s “Boléro,” the snare drum changes its rhythm whenever a new instrument comes in."
   type: true-false
   answer: false
-  explanation: "The whole point of a repeating pattern is that it holds steady so that other elements can change freely. A looping bass line might stay the same while melodies, harmonies, dynamics, and textures evolve above it. The contrast between what repeats and what changes is what creates musical interest."
+  explanation: "The drum keeps one rhythm to the end. The instruments and the loudness change."
 
-- question: "Think of a song you know that is built on a repeating pattern (a bass loop, a drum beat, a riff). Describe the repeating element and explain what changes around it."
+- question: "Write a pattern of eight counts with x and -. Then name two things that could change while it goes on."
   type: short-answer
-  answer: "Example: In many hip-hop songs, the beat loops the same drum pattern and bass line throughout the whole track. The repeating beat stays constant while the rapper's flow, the lyrics, and sometimes additional melodic layers come and go. The loop creates a groove that holds everything together while the vocal performance provides variety and storytelling."
-  explanation: "A good answer identifies a specific repeating element in a real song and describes how other musical elements change around it, showing understanding that repetition and variation work together."
+  answer: "For example: x - - x - - x - with a voice that gets louder and a bell that joins halfway."
+  explanation: "Any pattern is right that one could tap again and again. What changes must not be the pattern itself."
 
 ```
 
 ## Explainer
 
-Listen closely to almost any song and you will find something that repeats. A bass line cycling through the same notes. A drum pattern looping every four beats. A guitar riff that comes back again and again. That repeating element is the backbone of the music — it creates the groove, the feel, the thing your body locks onto and expects to continue.
+“Ostinato” is Italian for stubborn. It is the name for a short pattern that will not go away.
 
-The simplest way to hear this is to pick a song you know well and ask: **what stays the same?** In "Seven Nation Army" by The White Stripes, it is the iconic guitar riff — seven notes that repeat throughout nearly the entire song. In Ravel's Bolero, a single melody repeats over and over while the orchestration grows from a lone flute to a full orchestra. In electronic music, a drum loop and bass pattern might cycle for minutes while synthesizer textures and effects shift above them. In each case, the repeating pattern is the anchor.
+Here is one example with three layers. A stroke is x, and a rest is -.
 
-What makes this technique so effective is the **relationship between repetition and change**. Because one element holds steady, your ear has a reference point. You know what to expect from the bass or the beat, so your attention is free to follow what is new — the melody that changes, the instruments that enter and exit, the dynamics that build and release. Without the repeating pattern, all those changes would feel rootless. With it, they feel like variations on a theme, like a conversation happening over a steady heartbeat.
+Bass: C G A F | C G A F | C G A F | C G A F
+Voice: E E G E | C C D C | E E G A | C C C C
+Clap: x - x - | x - x - | x - x x | x - x -
 
-Pay attention to **where** the repeating pattern sits in the music. Sometimes it is front and center — the riff everyone hums. More often, it is in the background: a bass loop you feel more than consciously hear, or a drum pattern that only becomes noticeable when it stops. Learning to shift your attention between the repeating foundation and the changing surface is like learning to see both the frame and the painting at the same time. Once you hear music this way, you start to understand how songs are built — layer by layer, with repetition providing the structure and variation providing the life.
+Ask each layer this: could you play measure 4 after you heard measure 1? For the bass, yes, so it is an ostinato. For the voice, no. The clapping nearly does it, so it is a varied one.
+
+What does the pattern do? It gives your ear a fixed point, and you hear the changes against it.
+
+In Ravel’s “Boléro,” the snare drum plays one rhythm 169 times. Above it, two melodies take turns, and more and more instruments join. Near the end the key changes for eight measures. After so much sameness, it works like a jolt.
+
+In Pachelbel’s Canon, eight bass notes come 28 times, with three violins above them.
+
+Kora players, for example in Mali, Senegal and the Gambia, play a repeated pattern called kumbengo and put quick runs between, called birimintingo.
+
+In Cuban music, the clave rhythm guides much of the playing. Its strokes fall on 1, 4, 7, 11 and 13 of 16 counts.
+
+An ostinato can lie at the bottom, on top or in the middle. Listen for the moment when it stops. Everybody notices.

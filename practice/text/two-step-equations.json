@@ -1,0 +1,162 @@
+{
+  "title": "Two-step equations",
+  "intro": "You are learning how to solve an equation by undoing two steps, the last one first.",
+  "errors": {
+    "changes-one-side-only": {
+      "means": "A step on one side only makes the two sides unequal.",
+      "next": "Do the step to both sides and to every term."
+    },
+    "swaps-the-once-and-the-each": {
+      "means": "You mixed up what is paid or added once and what comes each time.",
+      "next": "Ask what happens for 0 and for 1 more."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is certain.",
+      "next": "Try one case that might break it."
+    },
+    "reads-equals-as-the-result": {
+      "means": "The equals sign says that both sides have the same value.",
+      "next": "Work out each side."
+    },
+    "thinks-zero-is-no-answer": {
+      "means": "Zero and negative numbers can be solutions too.",
+      "next": "Put it in and check both sides."
+    },
+    "thinks-answers-must-be-whole": {
+      "means": "A solution can lie between two whole numbers.",
+      "next": "Divide, and keep the fraction or decimal."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "counts-one-part": {
+      "means": "You counted only one of the parts.",
+      "next": "List all the parts, then add them."
+    },
+    "mixes-up-expression-and-equation": {
+      "means": "Without an equals sign there is nothing to solve.",
+      "next": "Look for the sign between two sides."
+    }
+  },
+  "tasks": {
+    "undo-both-steps": {
+      "title": "Undo both steps",
+      "about": "This checks that you can solve a two-step equation."
+    },
+    "fraction-and-minus": {
+      "title": "Fractions and minus",
+      "about": "This checks that you can solve with a fraction or a negative factor."
+    },
+    "last-one-first": {
+      "title": "Last step first",
+      "about": "This checks that you can order the steps and find slips."
+    },
+    "wrap-and-unwrap": {
+      "title": "Wrap and unwrap",
+      "materials": "paper, a pencil; a partner if you like",
+      "setup": "The hidden number is {n}.\nWhat is done to it: {b}.",
+      "say": "1. Draw it as a row of boxes with arrows, from {n} to the result.\n2. Write it as an equation with x instead of {n}.\nCheck: {e}.\n3. Go back along the arrows one by one: {r}. Do you reach {n}?\n4. Now try the wrong order. Work out {o}. Does it solve the equation?\n5. Explain with shoes and socks, or your own picture, why the last step is undone first.\n6. Build an equation with the solution −1. Give it to a partner, or solve it tomorrow.",
+      "watch": [
+        {
+          "see": "If your way back has the steps in the same order as the way there:",
+          "means": "The last step lies outside, so it comes off first.",
+          "next": "Ask which step was done last."
+        },
+        {
+          "see": "If you did not take the opposite step:",
+          "means": "Plus is undone by minus, and times by divide.",
+          "next": "Write the pair beside each arrow."
+        },
+        {
+          "see": "If you say that dividing first is always wrong:",
+          "means": "It works if every term is divided.",
+          "next": "Try it on {e} and compare."
+        },
+        {
+          "see": "If you reach the hidden number:",
+          "means": "Check it with the equation too, not only with the arrows.",
+          "next": "Try a second hidden number."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "eqtwo.i1": "Which is a good first step? Tap one. Then tap the check mark.",
+    "eqtwo.i1.why": "It undoes the + 3: 2x = 8, then x = 4. Whoever divides first must divide the 3 too.",
+    "eqtwo.i2": "What is x? Tap one. Then tap the check mark.",
+    "eqtwo.i2.why": "4x = 20, then x = 5.",
+    "eqtwo.i3": "Which number solves it? Tap one. Then tap the check mark.",
+    "eqtwo.i3.why": "x/5 = 4, then x = 20.",
+    "eqtwo.i4": "The factor is negative. What is x? Tap one. Then tap the check mark.",
+    "eqtwo.i4.why": "−3x = −6, then x = 2. Check: −6 + 8 = 2.",
+    "eqtwo.i5": "x is taken away. What is it? Tap one. Then tap the check mark.",
+    "eqtwo.i5.why": "−x = 3, so x = −3. Check: 7 − (−3) = 10.",
+    "eqtwo.i6": "x is on the right. What is it? Tap one. Then tap the check mark.",
+    "eqtwo.i6.why": "16 = 4x, then x = 4.",
+    "eqtwo.i7": "Here the sum is divided. What is x? Tap one. Then tap the check mark.",
+    "eqtwo.i7.why": "The last thing done was ÷ 2, so first × 2: x + 4 = 14.",
+    "eqtwo.i8": "What does x have to be? Tap one. Then tap the check mark.",
+    "eqtwo.i8.why": "x − 4 = 5, then x = 9. Check: 2 × 5 = 10.",
+    "eqtwo.i9": "How do you run it backwards? Tap one. Then tap the check mark.",
+    "eqtwo.i9.why": "23 − 8 = 15, and 15 ÷ 3 = 5. What came last goes first.",
+    "eqtwo.i10": "You divide by 4 at once. What is the next line? Tap one. Then tap the check mark.",
+    "eqtwo.i10.why": "Every term on both sides is divided by 4. That is allowed too.",
+    "eqtwo.i11": "Which equation fits the ride? Tap one. Then tap the check mark.",
+    "eqtwo.i11.why": "The 6 is paid once: 2x = 14, so x = 7.",
+    "eqtwo.i12": "Which one tells this story? Tap one. Then tap the check mark.",
+    "eqtwo.i12.why": "The tickets are paid out of the 50: 8x = 32, so x = 4.",
+    "eqtwo.i13": "How many visits were there? Tap one. Then tap the check mark.",
+    "eqtwo.i13.why": "12 + 2x = 30, so 2x = 18 and x = 9.",
+    "eqtwo.i14": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "eqtwo.i14.why": "The 10 must be divided too: x + 2 = 8, so x = 6.",
+    "eqtwo.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "eqtwo.i15.why": "12 ÷ (−3) = −4. Check: 5 + 12 = 17.",
+    "eqtwo.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "eqtwo.i16.why": "Check: 16 ÷ 2 − 3 = 5.",
+    "eqtwo.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "eqtwo.i17.why": "Undo − 7 by adding 7: 4x = 16, so x = 4.",
+    "eqtwo.i18": "Which equation has the solution 3? Tap one. Then tap the check mark.",
+    "eqtwo.i18.why": "15 − 4 = 11. The others give 19 and 7.",
+    "eqtwo.i19": "How many numbers solve it? Tap one. Then tap the check mark.",
+    "eqtwo.i19.why": "Only 4 makes it true. Two steps lead to one answer.",
+    "eqtwo.i20": "What is the solution? Tap one. Then tap the check mark.",
+    "eqtwo.i20.why": "2x = 0, so x = 0. Check: 0 + 3 = 3.",
+    "eqtwo.i21": "The factor is a decimal. What is x? Tap one. Then tap the check mark.",
+    "eqtwo.i21.why": "0.5x = 3, and 3 ÷ 0.5 = 6.",
+    "eqtwo.i22": "x is divided by a negative number. What is it? Tap one. Then tap the check mark.",
+    "eqtwo.i22.why": "x/(−3) = 4, then x = 4 × (−3).",
+    "eqtwo.i23": "Which number did they think of? Tap one. Then tap the check mark.",
+    "eqtwo.i23.why": "2x − 5 = 9: 9 + 5 = 14, and 14 ÷ 2 = 7.",
+    "eqtwo.i24": "What is x when the right side is 0? Tap one. Then tap the check mark.",
+    "eqtwo.i24.why": "4x = −4, so x = −1.",
+    "eqtwo.i25": "The answer is not whole. What is it? Tap one. Then tap the check mark.",
+    "eqtwo.i25.why": "2x = 3, so x = 1.5. Check: 3 + 1 = 4.",
+    "eqtwo.i26": "Why do most people first take the 3 away? Tap one. Then tap the check mark.",
+    "eqtwo.i26.why": "Dividing first gives x + 1.5 = 5.5. That is right as well, only less handy.",
+    "eqtwo.i27": "Which equation gives the width x? Tap one. Then tap the check mark.",
+    "eqtwo.i27.why": "Two widths and two lengths: 2x + 2 × 5. So x = 4.",
+    "eqtwo.i28": "How heavy is one box? Tap one. Then tap the check mark.",
+    "eqtwo.i28.why": "2x + 3 = 17: 2x = 14, so x = 7.",
+    "eqtwo.i29": "Two negative numbers. What is x? Tap one. Then tap the check mark.",
+    "eqtwo.i29.why": "−4x = 12, so x = −3. Check: −3 + 12 = 9.",
+    "eqtwo.i30": "Which one has the same solution? Tap one. Then tap the check mark.",
+    "eqtwo.i30.why": "Every term was divided by 2. Both have x = 2.",
+    "eqtwo.i31": "How many degrees Celsius are that? Tap one. Then tap the check mark.",
+    "eqtwo.i31.why": "68 − 32 = 36, and 36 ÷ 1.8 = 20.",
+    "eqtwo.i32": "What can you do with this? Tap one. Then tap the check mark.",
+    "eqtwo.i32.why": "It has no equals sign, so there is nothing to solve."
+  }
+}

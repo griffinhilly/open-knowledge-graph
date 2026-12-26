@@ -1,0 +1,157 @@
+{
+ "title": "Volume of prisms and cylinders",
+ "intro": "You are learning how much space a solid with the same cross-section at every height fills.",
+ "errors": {
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "mixes-up-radius-and-height": {
+   "means": "The radius is squared in the formula. The height is not.",
+   "next": "Write the formula and double one letter at a time."
+  },
+  "gives-the-square-not-the-side": {
+   "means": "You mixed up a square and its side.",
+   "next": "Ask which length, times itself, gives your number."
+  },
+  "gives-the-whole-pipe": {
+   "means": "You did not take the hole away.",
+   "next": "Work out the hole and subtract it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took π as exactly 3.",
+   "next": "π is about 3.14, so it is a little more than 3."
+  },
+  "uses-the-wrong-unit": {
+   "means": "The unit does not fit what you measured.",
+   "next": "Count the lengths you multiplied: two give square units, three cubic units."
+  }
+ },
+ "tasks": {
+  "base-times-height": {
+   "title": "Base times height",
+   "about": "This checks that you can find the volume of a prism or a cylinder."
+  },
+  "inside-or-outside": {
+   "title": "Inside or outside",
+   "about": "This checks that you can tell the volume of a cylinder from its surface."
+  },
+  "what-fits-inside": {
+   "title": "What fits inside",
+   "about": "This checks that you can use V = B × h in new places and find slips."
+  },
+  "one-sheet-two-tubes": {
+   "title": "One sheet, two tubes",
+   "materials": "two sheets of paper, a ruler, a pencil, tape, a tray, dry rice or small dry beans",
+   "setup": "Cut two equal sheets, {a} cm by {b} cm. Roll one the long way and one the short way, edge to edge, and tape them. Stand both on the tray.",
+   "say": "1. Guess: does one tube hold more?\n2. Put the thin tube inside the wide one and fill the thin one. Lift it out slowly. Is the wide one full?\n3. Work out each volume, with radius = way around ÷ (2 × 3.14). Check: about {v} and {w} cubic cm, to the nearest ten.\n4. Divide the larger by the smaller. Compare with {b} ÷ {a} = {q}.\n5. Explain with πr²h why the wide one wins.",
+   "watch": [
+    {
+     "see": "If the rice from the thin tube fills the wide one only in part:",
+     "means": "The wide tube holds more, although the paper is the same.",
+     "next": "Work out both volumes."
+    },
+    {
+     "see": "If your numbers differ a little from the ones given:",
+     "means": "The overlap of the paper and rounding change them.",
+     "next": "Measure the way around your finished tube."
+    },
+    {
+     "see": "If you say that both must hold the same:",
+     "means": "The side areas are equal, not the volumes.",
+     "next": "Say what each formula counts."
+    },
+    {
+     "see": "If the two volumes compare like the two edges of the sheet:",
+     "means": "The formula shows why: volume is (way around)² × height ÷ (4π).",
+     "next": "Try to show it with letters."
+    }
+   ],
+   "safety": "Dry rice and beans are not for small children or pets. Keep them on the tray and sweep up."
+  }
+ },
+ "lines": {
+  "vol.i1": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i1.why": "Base times height is 20 × 7 = 140.",
+  "vol.i2": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i2.why": "The base is 9π, and 9π × 5 = 45π.",
+  "vol.i3": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i3.why": "The radius is 4, the base 16π, and 16π × 10 = 160π.",
+  "vol.i4": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i4.why": "The shape of the base does not matter, so 50 × 12 = 600.",
+  "vol.i5": "What is its volume? Tap one. Then tap the check mark.",
+  "vol.i5.why": "Only the height straight up counts, so 24 × 10 = 240.",
+  "vol.i6": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i6.why": "The same coins are in it, and it is as high as before.",
+  "vol.i7": "What follows? Tap one. Then tap the check mark.",
+  "vol.i7.why": "This is Cavalieri’s principle. The shapes of the slices may differ.",
+  "vol.i8": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i8.why": "There are twice as many layers of the same size.",
+  "vol.i9": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i9.why": "The base πr² grows 2 × 2 times.",
+  "vol.i10": "What happens to its volume? Tap one. Then tap the check mark.",
+  "vol.i10.why": "A quarter of the base times twice the height is one half.",
+  "vol.i11": "Which holds more? Tap one. Then tap the check mark.",
+  "vol.i11.why": "25π × 8 = 200π, and 16π × 12 = 192π.",
+  "vol.i12": "How high is it? Tap one. Then tap the check mark.",
+  "vol.i12.why": "The height is 90π ÷ 9π = 10.",
+  "vol.i13": "How long is its radius? Tap one. Then tap the check mark.",
+  "vol.i13.why": "The square of the radius is 100 ÷ 4 = 25, so r = 5.",
+  "vol.i14": "About how much water is in it? Tap one. Then tap the check mark.",
+  "vol.i14.why": "The volume is π × 4 × 1, about 12.6.",
+  "vol.i15": "About how much does it hold? Tap one. Then tap the check mark.",
+  "vol.i15.why": "π × 100 × 15 is 1,500π, about 4,710 cubic cm.",
+  "vol.i16": "How much material is in it, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i16.why": "90π − 40π = 50π. Subtract the hole from the full cylinder.",
+  "vol.i17": "What is the volume of the cylinder, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i17.why": "The radius is 5, the height 10: 25π × 10.",
+  "vol.i18": "How much water fills it? Tap one. Then tap the check mark.",
+  "vol.i18.why": "The trapezoid is the base, and the width is the height of the prism: 30 × 8.",
+  "vol.i19": "What is the volume of the stone, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i19.why": "The water rises by a cylinder: 16π × 1.5.",
+  "vol.i20": "Which tube holds more? Tap one. Then tap the check mark.",
+  "vol.i20.why": "About 1,430 to 955 cubic cm. The radius counts twice, the height once.",
+  "vol.i21": "What do you change? Tap one. Then tap the check mark.",
+  "vol.i21.why": "With the same base the volume grows like the height.",
+  "vol.i22": "Which part is the area of the base? Tap one. Then tap the check mark.",
+  "vol.i22.why": "The base is a circle, and its area is πr².",
+  "vol.i23": "How can you see that it must be wrong? Tap one. Then tap the check mark.",
+  "vol.i23.why": "Only two lengths are multiplied, r and h. A volume needs three.",
+  "vol.i24": "How do the volumes compare? Tap one. Then tap the check mark.",
+  "vol.i24.why": "Equal slices at every level give 24 × 10 for both.",
+  "vol.i25": "What is the volume of one half, in terms of π? Tap one. Then tap the check mark.",
+  "vol.i25.why": "The full log: 100π × 50 = 5,000π. Half of it is 2,500π.",
+  "vol.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i26.why": "The radius must be squared: π × 9 × 5 = 45π.",
+  "vol.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i27.why": "The number is right, but a volume has cubic cm.",
+  "vol.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vol.i28.why": "The height is 12, so V is 30 × 12 = 360.",
+  "vol.i29": "Which is a little larger? Tap one. Then tap the check mark.",
+  "vol.i29.why": "πr²h and 3r²h differ only in the first factor: 3.14 and 3.",
+  "vol.i30": "Which two units fit? Tap one. Then tap the check mark.",
+  "vol.i30.why": "Covering is a surface, filling is a volume.",
+  "vol.i31": "How do the radii compare? Tap one. Then tap the check mark.",
+  "vol.i31.why": "4 × h needs a quarter of the base, and that is half the radius."
+ }
+}

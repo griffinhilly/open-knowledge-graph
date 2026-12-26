@@ -1,0 +1,954 @@
+{
+ "topic": "circular-motion-conceptual",
+ "learner": "self",
+ "understand": {
+  "turn": "going round at a steady speed is an acceleration, since the direction changes all the time",
+  "inward": "this acceleration points to the center, and so does the net force that causes it; it is called the centripetal force",
+  "job": "centripetal force is not a new kind of force but a job; gravity, friction, a string, a track or a mix does it",
+  "free": "when it stops, the thing goes on straight, along the tangent: the direction it had at that moment",
+  "size": "force = mass × speed² / radius; twice the speed needs four times the force; half the radius needs twice the force",
+  "feel": "in a turning car you go on straight while the car turns; the door or the belt pushes you inward"
+ },
+ "can": {
+  "sq": {
+   "claim": "produce",
+   "does": "works out speed² times a number"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "changes speed, radius and mass and finds the force"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "finds the force that does the job of turning"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "predicts and tests where a ball goes when the wall ends"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the invented outward force"
+  }
+ },
+ "errors": {
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "ignores-the-square": {
+   "looks": "changes it only as much as the speed",
+   "suggests": "the speed is squared",
+   "next": "twice the speed is 2 × 2 times"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "squares-the-radius": {
+   "looks": "squares the radius",
+   "suggests": "only the speed is squared here",
+   "next": "force = mass × speed² / radius"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "forgets-to-square": {
+   "looks": "does not square the speed",
+   "suggests": "the speed counts twice as a factor",
+   "next": "write speed × speed"
+  },
+  "forgets-the-radius": {
+   "looks": "leaves out the radius",
+   "suggests": "a tight bend needs more force than a wide one",
+   "next": "divide by the radius"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "squares-the-mass-too": {
+   "looks": "squares the change of mass",
+   "suggests": "only the speed is squared",
+   "next": "twice the mass, twice the force"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "in-as-g": {
+   "looks": "puts it under “gravity”",
+   "suggests": "the thing is high up or heavy",
+   "next": "is anything else touching it and pushing or pulling inward?"
+  },
+  "in-as-f": {
+   "looks": "puts it under “friction with what is below it”",
+   "suggests": "it stands or rolls on something",
+   "next": "is it held by a wall, rail or string instead?"
+  },
+  "in-as-c": {
+   "looks": "puts it under “push or pull of a solid thing: string, wall, rail”",
+   "suggests": "something solid is near",
+   "next": "does that thing really touch it and point inward?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mass-speed-square",
+   "can": "sq",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "square"
+    ],
+    "neg": 0
+   }
+  },
+  {
+   "id": "how-much-inward-force",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "2,000 N",
+      "no": {
+       "500 N": "thinks-nothing-changes",
+       "1,000 N": "ignores-the-square"
+      },
+      "show": "A car needs 500 N of friction for a bend. Now it takes the same bend 2 times as fast."
+     },
+     {
+      "id": "i2",
+      "a": "2,700 N",
+      "no": {
+       "100 N": "turns-the-rule-round",
+       "900 N": "ignores-the-square"
+      },
+      "show": "A car needs 300 N of friction for a bend. Now it takes the same bend 3 times as fast."
+     },
+     {
+      "id": "i3",
+      "a": "3,200 N",
+      "no": {
+       "800 N": "thinks-nothing-changes",
+       "1,600 N": "ignores-the-square"
+      },
+      "show": "A car needs 800 N of friction for a bend. Now it takes the same bend 2 times as fast."
+     },
+     {
+      "id": "i4",
+      "a": "3,200 N",
+      "no": {
+       "50 N": "turns-the-rule-round",
+       "200 N": "thinks-nothing-changes"
+      },
+      "show": "A car needs 200 N of friction for a bend. Now it takes the same bend 4 times as fast."
+     },
+     {
+      "id": "i5",
+      "a": "60 N",
+      "no": {
+       "120 N": "thinks-nothing-changes",
+       "30 N": "squares-the-radius"
+      },
+      "show": "A bike needs 120 N toward the inside in a bend. The next bend has 2 times the radius, at the same speed."
+     },
+     {
+      "id": "i6",
+      "a": "30 N",
+      "no": {
+       "10 N": "squares-the-radius",
+       "90 N": "thinks-nothing-changes"
+      },
+      "show": "A bike needs 90 N toward the inside in a bend. The next bend has 3 times the radius, at the same speed."
+     },
+     {
+      "id": "i7",
+      "a": "50 N",
+      "no": {
+       "800 N": "turns-the-rule-round",
+       "200 N": "thinks-nothing-changes"
+      },
+      "show": "A bike needs 200 N toward the inside in a bend. The next bend has 4 times the radius, at the same speed."
+     },
+     {
+      "id": "i8",
+      "a": "30 N",
+      "no": {
+       "6 N": "squares-the-radius",
+       "750 N": "turns-the-rule-round"
+      },
+      "show": "A bike needs 150 N toward the inside in a bend. The next bend has 5 times the radius, at the same speed."
+     },
+     {
+      "id": "i9",
+      "a": "9 N",
+      "no": {
+       "36 N": "multiplies-instead",
+       "3 N": "forgets-to-square"
+      },
+      "show": "A cart of 2 kg goes round a ring of radius 2 m at 3 m/s."
+     },
+     {
+      "id": "i10",
+      "a": "5 N",
+      "no": {
+       "80 N": "multiplies-instead",
+       "2.5 N": "forgets-to-square"
+      },
+      "show": "A cart of 5 kg goes round a ring of radius 4 m at 2 m/s."
+     },
+     {
+      "id": "i11",
+      "a": "32 N",
+      "no": {
+       "8 N": "forgets-to-square",
+       "16 N": "forgets-the-radius"
+      },
+      "show": "A cart of 1 kg goes round a ring of radius 0.5 m at 4 m/s."
+     },
+     {
+      "id": "i12",
+      "a": "18 N",
+      "no": {
+       "450 N": "multiplies-instead",
+       "6 N": "forgets-to-square"
+      },
+      "show": "A cart of 10 kg goes round a ring of radius 5 m at 3 m/s."
+     },
+     {
+      "id": "i13",
+      "a": "8 m/s²",
+      "no": {
+       "2 m/s²": "repeats-a-number",
+       "4 m/s²": "forgets-to-square"
+      },
+      "show": "A toy train runs round a ring of radius 0.5 m at a steady 2 m/s."
+     },
+     {
+      "id": "i14",
+      "a": "4.5 m/s²",
+      "no": {
+       "1.5 m/s²": "forgets-to-square",
+       "3 m/s²": "repeats-a-number"
+      },
+      "show": "A toy train runs round a ring of radius 2 m at a steady 3 m/s."
+     },
+     {
+      "id": "i15",
+      "a": "2.5 m/s²",
+      "no": {
+       "1.25 m/s²": "halves-it",
+       "1 m/s²": "forgets-the-radius"
+      },
+      "show": "A toy train runs round a ring of radius 0.4 m at a steady 1 m/s."
+     },
+     {
+      "id": "i16",
+      "a": "3.2 m/s²",
+      "no": {
+       "16 m/s²": "forgets-the-radius",
+       "4 m/s²": "repeats-a-number"
+      },
+      "show": "A toy train runs round a ring of radius 5 m at a steady 4 m/s."
+     },
+     {
+      "id": "i17",
+      "a": "150 N",
+      "no": {
+       "50 N": "thinks-nothing-changes",
+       "53 N": "adds-instead"
+      },
+      "show": "A loaded cart has 3 times the mass of the empty one. The empty one needs 50 N in a bend; both go equally fast."
+     },
+     {
+      "id": "i18",
+      "a": "160 N",
+      "no": {
+       "80 N": "thinks-nothing-changes",
+       "82 N": "adds-instead"
+      },
+      "show": "A loaded cart has 2 times the mass of the empty one. The empty one needs 80 N in a bend; both go equally fast."
+     },
+     {
+      "id": "i19",
+      "a": "480 N",
+      "no": {
+       "120 N": "thinks-nothing-changes",
+       "124 N": "adds-instead"
+      },
+      "show": "A loaded cart has 4 times the mass of the empty one. The empty one needs 120 N in a bend; both go equally fast."
+     },
+     {
+      "id": "i20",
+      "a": "125 N",
+      "no": {
+       "625 N": "squares-the-mass-too",
+       "30 N": "adds-instead"
+      },
+      "show": "A loaded cart has 5 times the mass of the empty one. The empty one needs 25 N in a bend; both go equally fast."
+     },
+     {
+      "id": "i21",
+      "a": "1.5 m/s",
+      "no": {
+       "6 m/s": "multiplies-instead",
+       "0.67 m/s": "divides-the-wrong-way"
+      },
+      "show": "A point on a wheel goes once round, 3 m, in 2 s."
+     },
+     {
+      "id": "i22",
+      "a": "0.5 m/s",
+      "no": {
+       "1.5 m/s": "repeats-a-number",
+       "4.5 m/s": "multiplies-instead"
+      },
+      "show": "A point on a wheel goes once round, 1.5 m, in 3 s."
+     },
+     {
+      "id": "i23",
+      "a": "3 m/s",
+      "no": {
+       "0.33 m/s": "divides-the-wrong-way",
+       "12 m/s": "repeats-a-number"
+      },
+      "show": "A point on a wheel goes once round, 12 m, in 4 s."
+     },
+     {
+      "id": "i24",
+      "a": "1.2 m/s",
+      "no": {
+       "0.83 m/s": "divides-the-wrong-way",
+       "6 m/s": "repeats-a-number"
+      },
+      "show": "A point on a wheel goes once round, 6 m, in 5 s."
+     },
+     {
+      "id": "i25",
+      "a": "2,000 N",
+      "no": {
+       "3,998 N": "subtracts-instead",
+       "8,000 N": "turns-the-rule-round"
+      },
+      "show": "Dry road can hold a car with at most 4,000 N toward the inside. On wet leaves it can hold with half of that."
+     },
+     {
+      "id": "i26",
+      "a": "1,500 N",
+      "no": {
+       "24,000 N": "turns-the-rule-round",
+       "6,000 N": "thinks-nothing-changes"
+      },
+      "show": "Dry road can hold a car with at most 6,000 N toward the inside. On wet leaves it can hold with one quarter of that."
+     },
+     {
+      "id": "i27",
+      "a": "1,000 N",
+      "no": {
+       "25,000 N": "turns-the-rule-round",
+       "5,000 N": "thinks-nothing-changes"
+      },
+      "show": "Dry road can hold a car with at most 5,000 N toward the inside. On wet leaves it can hold with one fifth of that."
+     },
+     {
+      "id": "i28",
+      "a": "3,000 N",
+      "no": {
+       "27,000 N": "turns-the-rule-round",
+       "9,000 N": "thinks-nothing-changes"
+      },
+      "show": "Dry road can hold a car with at most 9,000 N toward the inside. On wet leaves it can hold with one third of that."
+     },
+     {
+      "id": "i29",
+      "a": "200 N",
+      "no": {
+       "800 N": "thinks-nothing-changes",
+       "1,600 N": "turns-the-rule-round"
+      },
+      "show": "A bend needs 800 N toward the inside. The driver slows to half of the speed."
+     },
+     {
+      "id": "i30",
+      "a": "100 N",
+      "no": {
+       "300 N": "ignores-the-square",
+       "2,700 N": "turns-the-rule-round"
+      },
+      "show": "A bend needs 900 N toward the inside. The driver slows to one third of the speed."
+     },
+     {
+      "id": "i31",
+      "a": "100 N",
+      "no": {
+       "6,400 N": "turns-the-rule-round",
+       "400 N": "ignores-the-square"
+      },
+      "show": "A bend needs 1,600 N toward the inside. The driver slows to one quarter of the speed."
+     },
+     {
+      "id": "i32",
+      "a": "100 N",
+      "no": {
+       "2,500 N": "thinks-nothing-changes",
+       "500 N": "ignores-the-square"
+      },
+      "show": "A bend needs 2,500 N toward the inside. The driver slows to one fifth of the speed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-pulls-inward",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "in",
+    "groups": {
+     "g": "gravity",
+     "f": "friction with what is below it",
+     "c": "push or pull of a solid thing: string, wall, rail"
+    },
+    "items": [
+     {
+      "t": "The Moon on its way round Earth",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A weather satellite high above Earth",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Earth on its way round the Sun",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A space station with its engines off",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A small moon that goes round Mars",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Bits of ice in the rings of Saturn",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two stars that go round each other",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A comet as it swings round the Sun",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The planet Jupiter on a twelve-year round",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "An astronaut who floats beside a station, both going round Earth",
+      "g": "g",
+      "e": {
+       "f": "in-as-f",
+       "c": "in-as-c"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A car in a flat bend",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A runner in the bend of a flat track",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A bicycle in a flat turn",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A coin that rides on a slowly turning tray, with no rim",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A dog that chases round a tree on dry grass",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A bus on a level roundabout",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A rover on the Moon that drives through a bend",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A horse in a level riding ring",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A person who walks in a ring on a flat square",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A child’s block that goes round on a turntable, held by nothing",
+      "g": "f",
+      "e": {
+       "g": "in-as-g",
+       "c": "in-as-c"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A marble that runs along the inside of a round dish rim",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Clothes in a spinning washer drum",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A train in a bend",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A puck on ice that circles on a cord round a post",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The seat of a chair ride that swings out",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A rider pressed against the door in a sharp turn",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A model Moon on a wire arm that is turned round a model Earth",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A bobsled high in an icy, banked bend",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A ball in a groove that runs in a ring",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A stone set in the rim of a turning wheel",
+      "g": "c",
+      "e": {
+       "g": "in-as-g",
+       "f": "in-as-f"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gap-in-the-rim",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a gap a hand wide at the right side",
+      "r": "it leaves straight on, the way it was going at the start of the gap"
+     },
+     {
+      "g": "a gap at the far side from you",
+      "r": "again straight on from there: it moves sideways as you see it"
+     },
+     {
+      "g": "a gap at the near side",
+      "r": "straight on, the other way round than at the far side"
+     },
+     {
+      "g": "a gap at the right side, with the ball sent round the other way",
+      "r": "straight on again, the way it was going at the gap"
+     },
+     {
+      "g": "two gaps, one on each side",
+      "r": "it leaves through the first one it reaches, straight on"
+     }
+    ]
+   },
+   "materials": "a paper plate with a raised rim, or a ring of card about 20 cm wide; scissors; tape; a small light ball or marble; a tray with an edge, or a towel round the place",
+   "setup": "cut or leave this in the rim: {g} | tape the ring to paper on the table",
+   "ask": "draw three guesses on the paper: straight away from the center, curving on, straight on, the way it rolls when it reaches the gap | send the ball gently round the inside of the rim | watch it at the gap; five goes; mark where it goes | usual result: {r} | which force turned it before the gap? the push of the rim, toward the center | why does it not curve on? | which wrong guess is the most common, and why do so many people believe it?",
+   "watch": [
+    {
+     "see": "you expected it to fly straight out from the center",
+     "means": "in a turning car it feels like that",
+     "next": "look: at the gap it had no speed outward at all"
+    },
+    {
+     "see": "the ball stops before the gap",
+     "means": "too gentle, or the rim is soft",
+     "next": "tape the ring down and try once more"
+    },
+    {
+     "see": "you say: without the inward push it just goes straight",
+     "means": "that is Newton’s first law",
+     "next": "predict the path if the gap were on a spinning plate"
+    }
+   ],
+   "safety": "roll gently on a table; a marble is a choking risk for a child under 3 or one who mouths things: count it back; blunt scissors, sitting down"
+  },
+  {
+   "id": "mend-the-curve-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "In a bend a force throws me outward against the door.",
+      "e": "no such push: you go on straight, the car turns, and the door pushes you inward"
+     },
+     {
+      "x": "At a steady speed there is no acceleration, also not in a ring.",
+      "e": "the direction changes; at 4 m/s in a ring of 2 m radius it is 4 × 4 / 2 = 8 m/s², toward the center"
+     },
+     {
+      "x": "If the Sun’s pull stopped, Earth would fly straight away from the Sun.",
+      "e": "it would go on along its path at that moment, at right angles to the line to the Sun"
+     },
+     {
+      "x": "The Moon does not fall, so no force acts on it.",
+      "e": "Earth pulls it all the time; it falls round Earth instead of onto it: without the pull it would leave in a straight line"
+     },
+     {
+      "x": "Going twice as fast through a bend needs twice the friction.",
+      "e": "four times: 1,000 kg, radius 50 m: at 10 m/s 1,000 × 100 / 50 = 2,000 N, at 20 m/s 1,000 × 400 / 50 = 8,000 N"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "draw the path seen from above | draw the force or forces that really act, with their senders | what would the path be without them? | compare: {e} | say it anew so that it holds",
+   "watch": [
+    {
+     "see": "you draw an arrow outward",
+     "means": "who sends it? nobody",
+     "next": "draw the view of a bird above the road"
+    },
+    {
+     "see": "you say the word “centrifugal”",
+     "means": "it names a feeling inside a turning thing, not a push from something",
+     "next": "tell it from the bird’s view"
+    },
+    {
+     "see": "each arrow has a sender",
+     "means": "you have thrown out the invented force",
+     "next": "explain a washer drum: why does the water leave?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "how-much-inward-force, mass-speed-square",
+  "new place": "gap-in-the-rim",
+  "find the error and counterexample": "mend-the-curve-claim"
+ },
+ "left_out": {
+  "straight motion without force": "newtons-first-law-conceptual",
+  "orbits": "gravity-and-orbits-intro",
+  "mass-speed-square": "bare expression such as 3x² with x = 5; the about text says: the ring has a radius of 1 m; the number in front is the mass in kilograms, x is the speed in m/s, the value is the force toward the center in newtons"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/6-1-angle-of-rotation-and-angular-velocity",
+  "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how much friction does it need now?",
+  "num.i1.why": "2 × 2 = 4 times the force: 500 × 4 = 2,000",
+  "num.i2": "how much friction does it need now?",
+  "num.i2.why": "3 × 3 = 9 times the force: 300 × 9 = 2,700",
+  "num.i3": "how much friction does it need now?",
+  "num.i3.why": "2 × 2 = 4 times the force: 800 × 4 = 3,200",
+  "num.i4": "how much friction does it need now?",
+  "num.i4.why": "4 × 4 = 16 times the force: 200 × 16 = 3,200",
+  "num.i5": "how much does it need there?",
+  "num.i5.why": "a wider bend turns more gently: 120 / 2 = 60",
+  "num.i6": "how much does it need there?",
+  "num.i6.why": "a wider bend turns more gently: 90 / 3 = 30",
+  "num.i7": "how much does it need there?",
+  "num.i7.why": "a wider bend turns more gently: 200 / 4 = 50",
+  "num.i8": "how much does it need there?",
+  "num.i8.why": "a wider bend turns more gently: 150 / 5 = 30",
+  "num.i9": "how large is the force toward the center?",
+  "num.i9.why": "mass × speed² / radius: 2 × 9 / 2 = 9",
+  "num.i10": "how large is the force toward the center?",
+  "num.i10.why": "mass × speed² / radius: 5 × 4 / 4 = 5",
+  "num.i11": "how large is the force toward the center?",
+  "num.i11.why": "mass × speed² / radius: 1 × 16 / 0.5 = 32",
+  "num.i12": "how large is the force toward the center?",
+  "num.i12.why": "mass × speed² / radius: 10 × 9 / 5 = 18",
+  "num.i13": "how large is its acceleration?",
+  "num.i13.why": "toward the center: speed² / radius: 4 / 0.5 = 8",
+  "num.i14": "how large is its acceleration?",
+  "num.i14.why": "toward the center: speed² / radius: 9 / 2 = 4.5",
+  "num.i15": "how large is its acceleration?",
+  "num.i15.why": "toward the center: speed² / radius: 1 / 0.4 = 2.5",
+  "num.i16": "how large is its acceleration?",
+  "num.i16.why": "toward the center: speed² / radius: 16 / 5 = 3.2",
+  "num.i17": "how much does the loaded one need?",
+  "num.i17.why": "mass is a plain factor: 50 × 3 = 150",
+  "num.i18": "how much does the loaded one need?",
+  "num.i18.why": "mass is a plain factor: 80 × 2 = 160",
+  "num.i19": "how much does the loaded one need?",
+  "num.i19.why": "mass is a plain factor: 120 × 4 = 480",
+  "num.i20": "how much does the loaded one need?",
+  "num.i20.why": "mass is a plain factor: 25 × 5 = 125",
+  "num.i21": "how fast does the point move?",
+  "num.i21.why": "speed = way / time: 3 / 2 = 1.5",
+  "num.i22": "how fast does the point move?",
+  "num.i22.why": "speed = way / time: 1.5 / 3 = 0.5",
+  "num.i23": "how fast does the point move?",
+  "num.i23.why": "speed = way / time: 12 / 4 = 3",
+  "num.i24": "how fast does the point move?",
+  "num.i24.why": "speed = way / time: 6 / 5 = 1.2",
+  "num.i25": "how much can the wet leaves hold?",
+  "num.i25.why": "4,000 / 2 = 2,000; if the bend needs more, the car goes on straighter than the road",
+  "num.i26": "how much can the wet leaves hold?",
+  "num.i26.why": "6,000 / 4 = 1,500; if the bend needs more, the car goes on straighter than the road",
+  "num.i27": "how much can the wet leaves hold?",
+  "num.i27.why": "5,000 / 5 = 1,000; if the bend needs more, the car goes on straighter than the road",
+  "num.i28": "how much can the wet leaves hold?",
+  "num.i28.why": "9,000 / 3 = 3,000; if the bend needs more, the car goes on straighter than the road",
+  "num.i29": "how much does the bend need now?",
+  "num.i29.why": "2 × 2 = 4 times less: 800 / 4 = 200",
+  "num.i30": "how much does the bend need now?",
+  "num.i30.why": "3 × 3 = 9 times less: 900 / 9 = 100",
+  "num.i31": "how much does the bend need now?",
+  "num.i31.why": "4 × 4 = 16 times less: 1,600 / 16 = 100",
+  "num.i32": "how much does the bend need now?",
+  "num.i32.why": "5 × 5 = 25 times less: 2,500 / 25 = 100",
+  "in.g": "every item has its own reason",
+  "in.r1": "nothing touches it; Earth pulls it inward",
+  "in.r2": "no engine is needed for the turning",
+  "in.r3": "the Sun pulls it",
+  "in.r4": "it is turned by Earth’s pull all the time",
+  "in.r5": "Mars pulls it",
+  "in.r6": "each bit is pulled toward the planet",
+  "in.r7": "each one pulls the other",
+  "in.r8": "the Sun bends its path",
+  "in.r9": "the Sun’s pull, across empty space",
+  "in.r10": "the same pull that holds the station on its path",
+  "in.f": "every item has its own reason",
+  "in.r11": "tires and road",
+  "in.r12": "shoes and ground",
+  "in.r13": "the road pushes the tires inward",
+  "in.r14": "coin and tray",
+  "in.r15": "paws and grass",
+  "in.r16": "tires and road again; without it the bus would go straight",
+  "in.r17": "its wheels and the dust; gravity only presses it down",
+  "in.r18": "hooves and sand",
+  "in.r19": "shoes on stone",
+  "in.r20": "only the surface under it can pull it inward",
+  "in.c": "every item has its own reason",
+  "in.r21": "the rim pushes it inward",
+  "in.r22": "the wall of the drum pushes them; the water leaves through holes",
+  "in.r23": "the rail pushes the edge of the wheel inward",
+  "in.r24": "the cord pulls it",
+  "in.r25": "the slanted chain pulls up and inward",
+  "in.r26": "the door pushes the rider inward",
+  "in.r27": "here a wire does it, not gravity",
+  "in.r28": "the slanted ice wall pushes it inward",
+  "in.r29": "the outer edge of the groove",
+  "in.r30": "the rim holds it",
+  "in": "which force mainly turns this thing toward the inside?"
+ }
+}

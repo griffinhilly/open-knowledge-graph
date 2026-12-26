@@ -1,0 +1,538 @@
+{
+ "topic": "radical-expressions-simplifying",
+ "learner": "self",
+ "understand": {
+  "rule": "√(a · b) = √a · √b for a and b not below 0",
+  "simple": "a root is in simplest form when no square number except 1 divides the number under it",
+  "largest": "the largest square factor does it in one step; a smaller one needs more steps",
+  "pairs": "or split into prime factors: each pair sends one factor out",
+  "noplus": "there is no such rule for plus: √(9 + 16) is 5, not 7",
+  "same": "the simplified root is the same number: √72 = 6√2"
+ },
+ "can": {
+  "near": {
+   "claim": "produce",
+   "does": "says between which whole numbers a root lies"
+  },
+  "simp": {
+   "claim": "produce",
+   "does": "writes a root in simplest form"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "judges whether a root is finished, uses the rule where it holds and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "sees on squared paper why a root such as √20 is 2√5"
+  }
+ },
+ "errors": {
+  "stops-with-a-square-inside": {
+   "looks": "stops while a square number still divides the number inside",
+   "suggests": "a smaller square factor was taken out first",
+   "next": "does 4, 9, 16 or 25 divide what is left?"
+  },
+  "splits-a-sum": {
+   "looks": "splits a root over plus or minus",
+   "suggests": "the rule is for times only",
+   "next": "try it with 9 and 16"
+  },
+  "takes-out-a-factor-without-a-pair": {
+   "looks": "takes out a factor that is no square",
+   "suggests": "only a pair of equal factors comes out as one",
+   "next": "write the prime factors and circle pairs"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "between-which-numbers",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "between"
+    ]
+   }
+  },
+  {
+   "id": "take-the-square-out",
+   "can": "simp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "simplify"
+    ]
+   }
+  },
+  {
+   "id": "is-it-finished",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rads",
+    "items": [
+     {
+      "id": "i1",
+      "show": "√12",
+      "a": "2√3",
+      "no": {
+       "√6": "halves-instead-of-taking-the-root",
+       "3√2": "swaps-inside-and-outside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "√45",
+      "a": "3√5",
+      "no": {
+       "9√5": "forgets-to-take-the-root",
+       "5√3": "swaps-inside-and-outside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "√200",
+      "a": "10√2",
+      "no": {
+       "20√10": "takes-out-a-factor-without-a-pair",
+       "100√2": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "√30",
+      "a": "√30",
+      "no": {
+       "5√6": "takes-out-a-factor-without-a-pair",
+       "3√10": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2√18, 3√7, 5√6",
+      "a": "2√18",
+      "no": {
+       "3√7": "takes-out-a-factor-without-a-pair",
+       "5√6": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "√21, √24, √28",
+      "a": "√21",
+      "no": {
+       "√24": "stops-with-a-square-inside",
+       "√28": "stops-with-a-square-inside"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "√20, √22, √26",
+      "a": "√20",
+      "no": {
+       "√22": "takes-out-a-factor-without-a-pair",
+       "√26": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "√(36 · 5)",
+      "a": "6√5",
+      "no": {
+       "36√5": "forgets-to-take-the-root",
+       "6 + √5": "splits-a-sum"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "√(36 + 64)",
+      "a": "10",
+      "no": {
+       "5": "may-be-guessing",
+       "14": "splits-a-sum"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "√(25 − 9)",
+      "a": "4",
+      "no": {
+       "2": "splits-a-sum",
+       "8": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "√(4 · 49)",
+      "a": "14",
+      "no": {
+       "9": "splits-a-sum",
+       "28": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "5√3 = √n",
+      "a": "75",
+      "no": {
+       "15": "forgets-the-square",
+       "45": "swaps-inside-and-outside"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3√10 and √80",
+      "a": "3√10",
+      "no": {
+       "√80": "does-not-test-the-claim",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2√7 and 5",
+      "a": "2√7",
+      "no": {
+       "5": "does-not-test-the-claim",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "4√2 and 6",
+      "a": "6",
+      "no": {
+       "4√2": "does-not-test-the-claim",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "72 = 2 · 2 · 2 · 3 · 3",
+      "a": "one 2 and one 3",
+      "no": {
+       "all the twos and threes": "forgets-to-take-the-root",
+       "only one 3": "stops-with-a-square-inside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "90 = 2 · 3 · 3 · 5",
+      "a": "10",
+      "no": {
+       "3": "swaps-inside-and-outside",
+       "30": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pat simplifies √72 with 4 first. Rosa uses 36.",
+      "a": "the same answer",
+      "no": {
+       "two different answers": "stops-with-a-square-inside",
+       "only Rosa gets a right one": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tim: √a + √b is always √(a + b).",
+      "a": "a = 9, b = 16",
+      "no": {
+       "a = 0, b = 16": "does-not-test-the-claim",
+       "a = 9, b = 0": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ola: For even n, √n can always be simplified.",
+      "a": "14",
+      "no": {
+       "12": "does-not-test-the-claim",
+       "18": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A square has the area 50 square cm.",
+      "a": "5√2 cm",
+      "no": {
+       "25√2 cm": "forgets-to-take-the-root",
+       "25 cm": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "5√2 is about 7.07.",
+      "a": "7² is 49, just under 50.",
+      "no": {
+       "50 / 7 is just under 8.": "may-be-guessing",
+       "5² + 2² is 29, under 50.": "splits-a-sum"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "√(x⁶), x not below 0",
+      "a": "x³",
+      "no": {
+       "x⁴": "subtracts-instead-of-dividing",
+       "x³√x": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "√(9x²), x not below 0",
+      "a": "3x",
+      "no": {
+       "9x": "forgets-to-take-the-root",
+       "3√x": "takes-out-a-factor-without-a-pair"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: √48\nLine 2: √4 · √12\nLine 3: 2√12\nThis is where Ari stops.",
+      "a": "No, 4 divides 12 as well.",
+      "no": {
+       "Yes, the square 4 is out.": "stops-with-a-square-inside",
+       "No, line 2 is already wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: √80\nLine 2: √16 · √5\nLine 3: 16√5",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: √(16 + 9)\nLine 2: √16 + √9\nLine 3: 7",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: √63\nLine 2: √9 · √7\nLine 3: 3√7",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "√98 = k√2",
+      "a": "7",
+      "no": {
+       "2": "swaps-inside-and-outside",
+       "49": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Tiles of 1 square foot cover a square floor of 180 square feet.",
+      "a": "6√5 feet",
+      "no": {
+       "90 feet": "halves-instead-of-taking-the-root",
+       "36√5 feet": "forgets-to-take-the-root"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slanted-lines-on-squares",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "2",
+      "q": "1",
+      "k": "2",
+      "s": "√5",
+      "l": "√20",
+      "r": "2√5"
+     },
+     {
+      "p": "1",
+      "q": "1",
+      "k": "3",
+      "s": "√2",
+      "l": "√18",
+      "r": "3√2"
+     },
+     {
+      "p": "3",
+      "q": "1",
+      "k": "2",
+      "s": "√10",
+      "l": "√40",
+      "r": "2√10"
+     },
+     {
+      "p": "2",
+      "q": "1",
+      "k": "3",
+      "s": "√5",
+      "l": "√45",
+      "r": "3√5"
+     },
+     {
+      "p": "1",
+      "q": "1",
+      "k": "4",
+      "s": "√2",
+      "l": "√32",
+      "r": "4√2"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "the small box is {p} by {q} squares; the large one is {k} times as wide and {k} times as high",
+   "ask": "draw the small box, {p} across and {q} up, and its slanted line from corner to corner | its length in squares is √({p}² + {q}²) = {s}, by the Pythagorean theorem | draw a box {k} times as wide and {k} times as high, starting at the same corner, with its slanted line | its length is {l} | look: how many small slanted lines fit on the large one? | so {l} = {r}; now simplify {l} with a square factor and compare | measure both lines; is the large one {k} times as long as the small one? | write one sentence: what does the number in front of the root tell in the drawing?",
+   "watch": [
+    {
+     "see": "the lines do not lie on each other",
+     "means": "the large box may have another shape",
+     "next": "multiply the width and the height by the same number"
+    },
+    {
+     "see": "the square factor gives another answer",
+     "means": "the square itself may have come out, not its root",
+     "next": "√4 is 2, √9 is 3, √16 is 4"
+    },
+    {
+     "see": "the measured numbers are a little off",
+     "means": "a pencil line has a width",
+     "next": "a difference of a millimeter or two is fine"
+    },
+    {
+     "see": "everything agrees",
+     "means": "the root rule is a drawing now",
+     "next": "try a box that is 5 times as large"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "letters under the root as fresh tasks": "no generator; two items have them, with letters not below 0",
+  "roots in the denominator": "rationalizing-denominators"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/9-2-simplify-square-roots"
+ ],
+ "lines": {
+  "rads.i1": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i1.why": "12 = 4 · 3, and √4 is 2.",
+  "rads.i2": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i2.why": "45 = 9 · 5, and √9 is 3.",
+  "rads.i3": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i3.why": "200 = 100 · 2, and √100 is 10.",
+  "rads.i4": "What is its simplest form? Tap one. Then tap the check mark.",
+  "rads.i4.why": "30 = 2 · 3 · 5 has no pair, so nothing comes out.",
+  "rads.i5": "Which one is not finished yet? Tap one. Then tap the check mark.",
+  "rads.i5.why": "9 divides 18, so it goes on: 2 · 3√2 = 6√2. No square number divides 7 or 6.",
+  "rads.i6": "Which one is in simplest form? Tap one. Then tap the check mark.",
+  "rads.i6.why": "24 and 28 can be divided by 4. 21 is 3 · 7.",
+  "rads.i7": "Which one is not in simplest form? Tap one. Then tap the check mark.",
+  "rads.i7.why": "20 = 4 · 5 gives 2√5. 22 = 2 · 11 and 26 = 2 · 13 have no pair.",
+  "rads.i8": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i8.why": "Times may be split: √36 · √5.",
+  "rads.i9": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i9.why": "First add: √100. 6 + 8 = 14 would be too much.",
+  "rads.i10": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i10.why": "First subtract: √16.",
+  "rads.i11": "Which one is the same number? Tap one. Then tap the check mark.",
+  "rads.i11.why": "2 · 7 = 14, and 14² is 196.",
+  "rads.i12": "What is n? Tap one. Then tap the check mark.",
+  "rads.i12.why": "Going back in, the 5 is squared: 25 · 3.",
+  "rads.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i13.why": "3√10 is √90.",
+  "rads.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i14.why": "2√7 is √28, and 5 is √25.",
+  "rads.i15": "Which is greater? Tap one. Then tap the check mark.",
+  "rads.i15.why": "4√2 is √32, and 6 is √36.",
+  "rads.i16": "What comes out of √72? Tap one. Then tap the check mark.",
+  "rads.i16.why": "Each pair sends one factor out. One 2 has no partner and stays in: 6√2.",
+  "rads.i17": "What stays inside √90? Tap one. Then tap the check mark.",
+  "rads.i17.why": "The pair of threes comes out as 3. 2 · 5 has no pair.",
+  "rads.i18": "What do they get if both go on to the end? Tap one. Then tap the check mark.",
+  "rads.i18.why": "Pat: 2√18, then 2 · 3√2. Rosa: 6√2 at once.",
+  "rads.i19": "Which pair breaks this? Tap one. Then tap the check mark.",
+  "rads.i19.why": "3 + 4 is 7, but √25 is 5. With a 0 both sides agree.",
+  "rads.i20": "Which n breaks this? Tap one. Then tap the check mark.",
+  "rads.i20.why": "14 = 2 · 7 has no pair. 12 has the factor 4, 18 has the factor 9.",
+  "rads.i21": "How long is its side? Tap one. Then tap the check mark.",
+  "rads.i21.why": "The side is √50 = √25 · √2, about 7.1 cm.",
+  "rads.i22": "How can you check it against √50? Tap one. Then tap the check mark.",
+  "rads.i22.why": "A number a little above 7 has a square a little above 49.",
+  "rads.i23": "What is it? Tap one. Then tap the check mark.",
+  "rads.i23.why": "x³ · x³ = x⁶.",
+  "rads.i24": "What is it? Tap one. Then tap the check mark.",
+  "rads.i24.why": "3x · 3x = 9x².",
+  "rads.i25": "Is Ari finished? Tap one. Then tap the check mark.",
+  "rads.i25.why": "2√12 = 2 · 2√3 = 4√3.",
+  "rads.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i26.why": "√16 is 4, so it is 4√5.",
+  "rads.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i27.why": "A root may not be split over plus. √25 is 5.",
+  "rads.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rads.i28.why": "9 · 7 = 63, √9 = 3, and 7 has no square factor.",
+  "rads.i29": "What is k? Tap one. Then tap the check mark.",
+  "rads.i29.why": "98 = 49 · 2.",
+  "rads.i30": "How long is one side? Tap one. Then tap the check mark.",
+  "rads.i30.why": "√180 = √36 · √5, about 13.4 feet."
+ }
+}

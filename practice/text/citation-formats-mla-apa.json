@@ -1,0 +1,197 @@
+{
+ "title": "MLA, APA and Chicago",
+ "intro": "You are learning how three citation styles show where your facts come from. The sources in these examples are invented.",
+ "errors": {
+  "style-as-m": {
+   "means": "You may have taken it for MLA because of a page or a full first name.",
+   "next": "Where does the year stand? Is there a note number?"
+  },
+  "style-as-a": {
+   "means": "You may have taken it for APA because there is a year in it.",
+   "next": "Is there a comma before the year? Are first names shortened?"
+  },
+  "style-as-c": {
+   "means": "You may have taken it for Chicago because it looks unusual.",
+   "next": "Look for a note number, or a year without a comma before it."
+  },
+  "mixes-up-the-numbers": {
+   "means": "You may have taken one number for another.",
+   "next": "Which number is in parentheses? Which has a dash?"
+  },
+  "mixes-up-the-names": {
+   "means": "You may have taken one name for another.",
+   "next": "Ask who wrote it, what it is called and where it is printed."
+  }
+ },
+ "tasks": {
+  "which-style-is-it": {
+   "title": "Which style is it?",
+   "about": "This checks that you can tell MLA, APA and Chicago by their marks."
+  },
+  "what-does-this-part-say": {
+   "title": "What does this part say?",
+   "about": "This checks that you can read the parts of a source entry."
+  },
+  "one-source-three-coats": {
+   "title": "One source, two coats",
+   "materials": "paper and a pencil, and a sheet to cover the answers",
+   "setup": "An invented source:\n{s}\nCover everything after the word “Uncover” below.",
+   "say": "Write each fact on its own scrap: author, title, where, numbers, year, pages. Lay them in MLA order, in the order just listed, and write the entry with its marks.\nLay them again for APA: the year moves up behind the author, the first name shrinks to a letter and the title keeps one capital.\nWrite both in-text citations, one with a page and one with a year.\nUncover.\nMLA: {m}\nAPA: {a}\nItalics (slanted type), or underlined by hand: {i}.\nCheck three marks: no fact got lost, the year stands right in each, and each entry matches.",
+   "watch": [
+    {
+     "see": "If your APA title has capitals everywhere:",
+     "means": "That is the MLA habit.",
+     "next": "Capitalize only the first word, names and the word after a colon."
+    },
+    {
+     "see": "If a period or comma differs:",
+     "means": "These are slips that everybody looks up.",
+     "next": "Compare mark by mark and mend it."
+    },
+    {
+     "see": "If the volume and the issue changed places:",
+     "means": "Both are bare numbers.",
+     "next": "Remember that APA puts the issue in parentheses."
+    },
+    {
+     "see": "If your page numbers have another dash:",
+     "means": "The dash is a matter of print.",
+     "next": "By hand, a short line will do."
+    }
+   ]
+  },
+  "mend-the-list": {
+   "title": "Mend the list",
+   "materials": "paper and a pencil, and one real book or article",
+   "setup": "A list in {t} style with four slips. The sources are invented. The writers are Dana Rowe, Ken Ito and Lee Marsh, and Marsh’s piece is on pages 8 and 9.\n{l}",
+   "say": "Find one slip in each entry and one in the order of the list. Write the list anew.\nCompare: {k}\nNow take a real book or article. Write down its author, title, year, and publisher or journal. Add its entry in the same style. If it is a kind you do not know, look it up in a guide that names its edition.\nIf a website or program made the entry, check each part against the source.\nCheck three marks: the list is in order by last name, every entry follows one style and somebody could find your real source.",
+   "watch": [
+    {
+     "see": "If you found four other slips:",
+     "means": "Lists have many corners, and you may be right.",
+     "next": "Look each one up."
+    },
+    {
+     "see": "If the real source has no author:",
+     "means": "That happens with web pages and signs.",
+     "next": "Begin the entry with the title."
+    },
+    {
+     "see": "If the real source has no year:",
+     "means": "It is not always given.",
+     "next": "Look at the back of the title page, and do not guess."
+    },
+    {
+     "see": "If a program wrote the title in capitals only:",
+     "means": "It copies what the website has.",
+     "next": "Write it as the style wants it."
+    }
+   ],
+   "values": {
+    "Dana Rowe. Lamps of the Coast. Harbor Press, 2015. / Ito, K. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52. / Marsh, Lee. “Why Bells Crack.” Bell and Tower, 12 May 2018.": "\nDana Rowe. Lamps of the Coast. Harbor Press, 2015.\nIto, K. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52.\nMarsh, Lee. “Why Bells Crack.” Bell and Tower, 12 May 2018.",
+    "Rowe comes first in her entry; Ito needs the full first name, Ken; Marsh lacks pp. 8-9; the order is Ito, Marsh, Rowe": "\nRowe comes first in her entry\nIto needs the full first name, Ken\nMarsh lacks pp. 8-9\nthe order is Ito, Marsh, Rowe",
+    "Rowe, Dana (2015). Lamps of the coast. Harbor Press. / Ito, K. Night ferries. Alder Review, 15(3), 40–52. (2019) / Marsh, L. (2018, May 12). Why Bells Crack. Bell and Tower, 8–9.": "\nRowe, Dana (2015). Lamps of the coast. Harbor Press.\nIto, K. Night ferries. Alder Review, 15(3), 40–52. (2019)\nMarsh, L. (2018, May 12). Why Bells Crack. Bell and Tower, 8–9.",
+    "Rowe, D.; the 2019 belongs behind Ito, K.; “Why bells crack” with one capital; the order is Ito, Marsh, Rowe": "\nRowe, D.\nthe 2019 belongs behind Ito, K.\n“Why bells crack” with one capital\nthe order is Ito, Marsh, Rowe"
+   }
+  }
+ },
+ "lines": {
+  "style": "Which style is this written in? (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "style.m": "Name and page; full first names; the year stands late",
+  "style.a": "A comma, then the year; initials; the year stands early",
+  "style.c": "A numbered note, or name and year with no comma between",
+  "style.m1": "Name and page, nothing between.",
+  "style.m2": "Two names joined by “and,” then the page.",
+  "style.m3": "“et al.” and a page, no year.",
+  "style.m4": "The name stands in the sentence, only the page in parentheses.",
+  "style.m5": "No author is known: a short title and the page.",
+  "style.m6": "Full first name, and the year at the very end.",
+  "style.m7": "“vol.,” “no.” and “pp.” are written out.",
+  "style.m8": "Day, month, year stand behind the magazine.",
+  "style.m9": "The date stands behind the site, and the address comes last.",
+  "style.m10": "Only the first name is turned round; “and” joins them.",
+  "style.m11": "For a film, the time takes the place of the page.",
+  "style.a1": "Name, comma, year.",
+  "style.a2": "“&” inside the parentheses and a comma before the year.",
+  "style.a3": "A comma and the year follow “et al.”",
+  "style.a4": "For a quotation the page is added with “p.”",
+  "style.a5": "No author is known: a short title, then the year.",
+  "style.a6": "An initial, the year in parentheses, one capital in the title.",
+  "style.a7": "Volume 15, issue 3 in parentheses, no “vol.”",
+  "style.a8": "The date stands right behind the name, year first.",
+  "style.a9": "Both names are turned round and joined by “&.”",
+  "style.a10": "Two sources with years, parted by a semicolon.",
+  "style.a11": "An initial and the full date in parentheses.",
+  "style.c1": "A numbered note; the first name comes first.",
+  "style.c2": "A short note for a source that was named before.",
+  "style.c3": "A note with the year in parentheses and a colon before the page.",
+  "style.c4": "A small raised number leads to a note.",
+  "style.c5": "No comma before the year, one behind it.",
+  "style.c6": "“and,” then the year, with no comma.",
+  "style.c7": "Name and year stand together; then the page.",
+  "style.c8": "A note with both names in their natural order.",
+  "style.c9": "A short note: last name, title, page.",
+  "style.c10": "The year stands early, without parentheses, behind a full first name.",
+  "style.c11": "Years without a comma, parted by a semicolon.",
+  "read.i1": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i1.why": "The article stands in quotation marks; the journal comes after it.",
+  "read.i2": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i2.why": "In APA the issue stands in parentheses behind the volume.",
+  "read.i3": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i3.why": "The volume comes first, without parentheses.",
+  "read.i4": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i4.why": "From page 40 to page 52, both counted: 52 − 40 + 1 = 13.",
+  "read.i5": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i5.why": "The publisher stands before the year.",
+  "read.i6": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i6.why": "MLA puts the page behind the name.",
+  "read.i7": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i7.why": "APA puts the year behind the name.",
+  "read.i8": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i8.why": "With a quotation, APA adds the page.",
+  "read.i9": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i9.why": "Marsh and Rowe; Quarry Books is the publisher.",
+  "read.i10": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i10.why": "The article comes first, then where it was printed.",
+  "read.i11": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i11.why": "Notes are counted through the text.",
+  "read.i12": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i12.why": "The page comes last, behind the colon.",
+  "read.i13": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i13.why": "The page is “Night Ferries”; it stands on the site of the museum.",
+  "read.i14": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i14.why": "Without an author, a short title leads to the entry.",
+  "read.i15": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i15.why": "“et al.” means “and others”; APA uses it from three authors on.",
+  "read.i16": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i16.why": "The list is sorted by the authors’ last names.",
+  "read.i17": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i17.why": "APA gives only the initial.",
+  "read.i18": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i18.why": "The last pair of numbers gives the first and last page.",
+  "read.i19": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i19.why": "Volume and issue lead to the booklet, the pages to the place in it.",
+  "read.i20": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i20.why": "The semicolon parts two sources.",
+  "read.i21": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i21.why": "The name stands in the sentence; the 12 is the page.",
+  "read.i22": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i22.why": "Name, year, then the page behind the comma.",
+  "read.i23": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i23.why": "From 2 minutes 10 seconds to 2 minutes 35 seconds after the start.",
+  "read.i24": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i24.why": "With two authors, both are named each time.",
+  "read.i25": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i25.why": "Both names, then the page.",
+  "read.i26": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i26.why": "Where there are no page numbers, none is made up.",
+  "read.i27": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i27.why": "The year tells them apart.",
+  "read.i28": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i28.why": "With two books by one author, the name alone is not enough.",
+  "read.i29": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i29.why": "The first place is the author’s, however odd the name is.",
+  "read.i30": "Read the entry. (Italics are not shown. All sources are invented.) Tap one. Then tap the check mark.",
+  "read.i30.why": "An article would name its journal, volume and pages."
+ }
+}

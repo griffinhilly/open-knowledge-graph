@@ -1,0 +1,195 @@
+{
+ "title": "Finding and judging sources",
+ "intro": "You are learning to find good sources, to ask what each one can tell you, and to follow a claim to where it comes from.",
+ "errors": {
+  "thinks-of-the-date": {
+   "means": "There is a date in it, so age may seem to be the trouble.",
+   "next": "Would another date make this source fit? If not, the date is not the problem."
+  },
+  "thinks-of-the-fit": {
+   "means": "Fit is always worth asking about, so you may have stopped there.",
+   "next": "Compare the subject and the question. If they match, look further."
+  },
+  "thinks-of-the-speaker": {
+   "means": "You may not know the name, so you doubted the speaker.",
+   "next": "Does it say who speaks and what they know? Then the doubt lies elsewhere."
+  },
+  "thinks-of-the-aim": {
+   "means": "Many pages want something, so the aim may seem to be the trouble.",
+   "next": "Look for something sold, asked for or left out. If there is nothing, look further."
+  },
+  "stays-on-the-page": {
+   "means": "The page is right in front of you, so you may keep looking at it.",
+   "next": "A page can say anything about itself. Find out what others say."
+  },
+  "takes-the-first-good-thing": {
+   "means": "The first thing may look right and save time.",
+   "next": "What would you do if it were wrong? Take that step now."
+  }
+ },
+ "tasks": {
+  "what-is-in-doubt": {
+   "title": "Where is the doubt?",
+   "about": "This checks that you can say what is weak about a source for a question."
+  },
+  "next-move": {
+   "title": "Your next move",
+   "about": "This checks that you can choose a good next step in a search."
+  },
+  "source-log": {
+   "title": "Keep a source log",
+   "materials": "paper or a file; library or internet",
+   "setup": "Your question: {q}\nLook for three sources: {k}.",
+   "say": "Make a table: who, title, place and date, kind (primary, secondary or overview), what it says, what others say about it. Fill in one row before you start the next. Under each, write “I use it for …” or “I do not use it, because …” Where do the three disagree? Answer your question in four sentences and name your sources. Could someone else find each one from your row?",
+   "watch": [
+    {
+     "see": "If the column for what others say is empty:",
+     "means": "You have only read the page itself.",
+     "next": "Search for the name of the author or the page."
+    },
+    {
+     "see": "If all three say the same thing in the same words:",
+     "means": "They may have copied one another.",
+     "next": "Look for the first one."
+    },
+    {
+     "see": "If a row says only “website”:",
+     "means": "A site has a name, and often an author and a date.",
+     "next": "Look at the end of the page or under “About.”"
+    },
+    {
+     "see": "If you find no answer:",
+     "means": "The question may be open.",
+     "next": "Write “I found no sure answer,” and say what your sources do say."
+    }
+   ]
+  },
+  "up-the-trail": {
+   "title": "Up the trail",
+   "materials": "paper; library or internet",
+   "setup": "Start with {s}.\nOn paper: {o}.",
+   "say": "Write the claim down word for word. Where does your source say it got it? Go there. Go on until you reach the first place you can, or the trail ends. Draw the trail as a chain. On each link, write what changed: a number, a word, a “perhaps.” Then write “The claim goes back to …, and there it says …” Have you seen the last link yourself?",
+   "watch": [
+    {
+     "see": "If the source names nobody:",
+     "means": "The trail ends at the first step.",
+     "next": "Search for the claim in quotation marks, or ask in the library."
+    },
+    {
+     "see": "If the first source says something else:",
+     "means": "That happens often.",
+     "next": "Use the first one, and say what had changed."
+    },
+    {
+     "see": "If you go round in a circle, A naming B and B naming A:",
+     "means": "Nobody may have checked.",
+     "next": "Write “no first source found.”"
+    },
+    {
+     "see": "If you reach a study in hard language:",
+     "means": "The summary and the numbers often help.",
+     "next": "Compare only the claim."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "doubt": "You want to use this source for this question. Where is the main doubt? Tap one. Then tap the check mark.",
+  "doubt.c": "The source was right at its time, and things have changed since.",
+  "doubt.l": "The source may be good, but it does not speak of what you want to know.",
+  "doubt.a": "There is no name, or no sign that the person knows the matter.",
+  "doubt.p": "Whoever speaks gains if you believe it.",
+  "doubt.c1": "The company knows it, but timetables change.",
+  "doubt.l1": "Right company, right day, other subject.",
+  "doubt.a1": "Who wrote it?",
+  "doubt.p1": "The firm gains if you take the taxi.",
+  "doubt.c2": "A good count, long ago.",
+  "doubt.l2": "Streets are not people.",
+  "doubt.a2": "A number from nobody.",
+  "doubt.p2": "It wants to sell houses.",
+  "doubt.c3": "The phones in it are no longer sold.",
+  "doubt.l3": "Batteries are not cameras.",
+  "doubt.a3": "Nobody knows what star_77 has tested.",
+  "doubt.p3": "The maker praises its own.",
+  "doubt.c4": "More have been found since then.",
+  "doubt.l4": "Storms, not moons.",
+  "doubt.a4": "Nobody stands behind it.",
+  "doubt.p4": "The store wants to sell telescopes.",
+  "doubt.c5": "Those pupils left long ago.",
+  "doubt.l5": "Bought is not read.",
+  "doubt.a5": "Who counted, and how?",
+  "doubt.p5": "The publisher earns from it.",
+  "doubt.c6": "What was rare then may be common or gone.",
+  "doubt.l6": "Birds are not plants.",
+  "doubt.a6": "Nobody can be asked.",
+  "doubt.p6": "The maker gains from a good result.",
+  "doubt.c7": "A real ticket, an old price.",
+  "doubt.l7": "Another destination.",
+  "doubt.a7": "Heard from whom?",
+  "doubt.p7": "An ad wants passengers.",
+  "doubt.c8": "It came from the club, but it no longer holds.",
+  "doubt.l8": "Another club.",
+  "doubt.a8": "They cannot know them well yet.",
+  "doubt.p8": "It wants new members.",
+  "move.i1": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i1.why": "A page can be well made and still wrong. What others know of it, one sees from outside.",
+  "move.i2": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i2.why": "The overview gives you the words for a better search.",
+  "move.i3": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i3.why": "Whoever names a book should have seen it. Copying can go wrong.",
+  "move.i4": "Was reading it useless? Tap one. Then tap the check mark.",
+  "move.i4.why": "It was a door, not the goal.",
+  "move.i5": "What does this mean for you? Tap one. Then tap the check mark.",
+  "move.i5.why": "A preprint is a version before the check by other experts.",
+  "move.i6": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i6.why": "Such programs can invent titles. They confirm them, too, if you ask.",
+  "move.i7": "How do you go on? Tap one. Then tap the check mark.",
+  "move.i7.why": "Four copies are one source.",
+  "move.i8": "Which find is a primary source? Tap one. Then tap the check mark.",
+  "move.i8.why": "The diary comes from the time itself. The chapter explains it from later on.",
+  "move.i9": "What helps most? Tap one. Then tap the check mark.",
+  "move.i9.why": "One voice shows one life. The study compares many.",
+  "move.i10": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i10.why": "A question with a place and a “why” leads to better words.",
+  "move.i11": "What is the matter? Tap one. Then tap the check mark.",
+  "move.i11.why": "Search “cats in the garden: benefits and problems,” and you get another picture.",
+  "move.i12": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i12.why": "Its own list leads back in time. Who cites it, leads forward.",
+  "move.i13": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i13.why": "If you find none, that is a result, too.",
+  "move.i14": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i14.why": "The museum probably has better papers. The ground decides, not the middle.",
+  "move.i15": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i15.why": "Old pictures often get new labels. A picture search shows earlier places.",
+  "move.i16": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i16.why": "What it says may be right. But you want it from somebody who gains nothing.",
+  "move.i17": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i17.why": "If you find none, you may say so. If you find one, your text gets better.",
+  "move.i18": "Which source is best? Tap one. Then tap the check mark.",
+  "move.i18.why": "For its own hours, the archive is the closest source.",
+  "move.i19": "Which source is weakest for that? Tap one. Then tap the check mark.",
+  "move.i19.why": "The maker is the best source on the price and the worst one on praise.",
+  "move.i20": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i20.why": "These parts often stand in plain words and tell you how far the result goes.",
+  "move.i21": "What helps next time? Tap one. Then tap the check mark.",
+  "move.i21.why": "A log takes one minute and saves an hour.",
+  "move.i22": "What can they be for you? Tap one. Then tap the check mark.",
+  "move.i22.why": "An interview is a primary source. Memory can err, so compare it.",
+  "move.i23": "Is the source too old? Tap one. Then tap the check mark.",
+  "move.i23.why": "The question decides what “too old” means.",
+  "move.i24": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i24.why": "Trails also run on paper, and librarians know the way.",
+  "move.i25": "What had they done? Tap one. Then tap the check mark.",
+  "move.i25.why": "The study is by researchers at Stanford. They call it lateral reading: reading sideways.",
+  "move.i26": "What have you learned? Tap one. Then tap the check mark.",
+  "move.i26.why": "“Others” must really be others.",
+  "move.i27": "What is the best next step? Tap one. Then tap the check mark.",
+  "move.i27.why": "How hard a text is says nothing on how good it is.",
+  "move.i28": "What is missing? Tap one. Then tap the check mark.",
+  "move.i28.why": "In a week you will no longer know what “good” meant.",
+  "move.i29": "What do you need besides the sentence? Tap one. Then tap the check mark.",
+  "move.i29.why": "Then the reader can go where you have been.",
+  "move.i30": "What is this source for you? Tap one. Then tap the check mark.",
+  "move.i30.why": "The matter itself is the text of the law. A commentary on it would be secondary."
+ }
+}

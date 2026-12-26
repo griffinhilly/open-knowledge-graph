@@ -1,0 +1,560 @@
+{
+ "topic": "sine-cosine-tangent-ratios",
+ "learner": "self",
+ "understand": {
+  "def": "sine = opposite/hypotenuse, cosine = adjacent/hypotenuse, tangent = opposite/adjacent",
+  "side": "one side and one acute angle give the other sides: choose the ratio with the side you know and the side you want",
+  "angle": "two sides give the angle: the calculator goes backward with sin⁻¹, cos⁻¹, tan⁻¹",
+  "inv": "sin⁻¹ means “the angle whose sine is”; it is not 1 divided by the sine",
+  "size": "sine and cosine of an acute angle lie between 0 and 1; the tangent can be more than 1",
+  "swap": "the sine of an angle is the cosine of the other acute angle",
+  "deg": "the calculator must be set to degrees"
+ },
+ "can": {
+  "tan": {
+   "claim": "produce",
+   "does": "finds the tangent from a drawing"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "tells the three ratios apart"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "chooses the ratio, finds sides and angles, finds slips"
+  },
+  "ramp": {
+   "claim": "transfer",
+   "does": "finds the angle of a ramp from two lengths and tests it"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "forgets-the-right-angle": {
+   "looks": "uses the ratios without a right angle",
+   "suggests": "a hypotenuse exists only in a right triangle",
+   "next": "where is the right angle?"
+  },
+  "forgets-the-start-height": {
+   "looks": "forgets the height of the eyes",
+   "suggests": "the triangle begins at your eyes, not on the ground",
+   "next": "where is the angle measured?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "takes-one-minus": {
+   "looks": "subtracts the ratio from 1",
+   "suggests": "in degrees the two acute angles make 90; the ratios do not make 1",
+   "next": "draw 3, 4, 5 and read both ratios"
+  },
+  "takes-similar-for-congruent": {
+   "looks": "takes the same shape for the same size",
+   "suggests": "similar figures have equal angles, but their sides may differ",
+   "next": "is any length known to be equal?"
+  },
+  "takes-the-inverse-for-a-fraction": {
+   "looks": "reads the small −1 as 1 divided by",
+   "suggests": "sin⁻¹ goes backward from the ratio to the angle",
+   "next": "which angle has this sine?"
+  },
+  "takes-the-ratio-for-the-angle": {
+   "looks": "takes the ratio for the angle",
+   "suggests": "the ratio is a number; the angle comes from it with sin⁻¹, cos⁻¹ or tan⁻¹",
+   "next": "is this number a ratio or a number of degrees?"
+  },
+  "thinks-size-matters": {
+   "looks": "lets the size of the triangle change the ratio",
+   "suggests": "the ratio belongs to the angle",
+   "next": "double both sides: what happens to the fraction?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "tangent-first",
+   "can": "tan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "tan"
+    ]
+   }
+  },
+  {
+   "id": "which-of-the-three",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sin",
+     "cos",
+     "tan"
+    ]
+   }
+  },
+  {
+   "id": "which-ratio-fits",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trig",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A = 40°, the hypotenuse is 15. You want the adjacent side.",
+      "a": "15 · cos 40°",
+      "no": {
+       "15 · sin 40°": "mixes-up-opposite-and-adjacent",
+       "15 · tan 40°": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A = 35°, the hypotenuse is 10. sin 35° is about 0.57.",
+      "a": "about 5.7",
+      "no": {
+       "about 17.5": "scales-the-wrong-way",
+       "about 8.2": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A = 40°, the adjacent side is 5. tan 40° is about 0.84.",
+      "a": "about 4.2",
+      "no": {
+       "about 6.0": "scales-the-wrong-way",
+       "about 5.8": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A = 30°, the opposite side is 7. sin 30° = 0.5.",
+      "a": "14",
+      "no": {
+       "3.5": "scales-the-wrong-way",
+       "7.5": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You know the adjacent and the opposite side. You want the angle.",
+      "a": "tan⁻¹",
+      "no": {
+       "sin⁻¹": "mixes-up-two-ratios",
+       "cos⁻¹": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You know the opposite side and the hypotenuse. You want the angle.",
+      "a": "sin⁻¹",
+      "no": {
+       "cos⁻¹": "mixes-up-opposite-and-adjacent",
+       "tan⁻¹": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You know the hypotenuse and the angle A. You want the adjacent side.",
+      "a": "cosine",
+      "no": {
+       "sine": "mixes-up-opposite-and-adjacent",
+       "tangent": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Sides 5, 12, 13. A lies where 12 and 13 meet.",
+      "a": "5/13",
+      "no": {
+       "12/13": "mixes-up-opposite-and-adjacent",
+       "5/12": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sides 5, 12, 13. A lies where 12 and 13 meet.",
+      "a": "5/12",
+      "no": {
+       "12/5": "turns-the-fraction-upside-down",
+       "5/13": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sides 8, 15, 17. B lies where 8 and 17 meet.",
+      "a": "8/17",
+      "no": {
+       "15/17": "mixes-up-opposite-and-adjacent",
+       "8/15": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "sin A = 3/5 in a right triangle.",
+      "a": "4/5",
+      "no": {
+       "3/4": "mixes-up-two-ratios",
+       "5/3": "turns-the-fraction-upside-down"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "tan A = 1 in a right triangle.",
+      "a": "45°",
+      "no": {
+       "90°": "may-be-guessing",
+       "1°": "takes-the-ratio-for-the-angle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A and B are the acute angles of a right triangle. sin A = 0.6.",
+      "a": "0.6",
+      "no": {
+       "0.8": "mixes-up-opposite-and-adjacent",
+       "0.4": "takes-one-minus"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A calculator shows sin A = 1.3 for an acute angle A.",
+      "a": "impossible, it must be under 1",
+      "no": {
+       "fine for a large triangle": "thinks-size-matters",
+       "fine for an angle near 90°": "claims-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "tan A = 1.3 for an acute angle A.",
+      "a": "possible, A is over 45°",
+      "no": {
+       "impossible, it must be under 1": "says-impossible-although-it-works",
+       "possible only in large triangles": "thinks-size-matters"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A gets larger, but stays under 90°.",
+      "a": "sine grows, cosine shrinks",
+      "no": {
+       "both grow": "uses-one-fact-only",
+       "both stay the same": "thinks-size-matters"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Someone reads sin⁻¹(0.5) as 1/0.5 = 2.",
+      "a": "the angle with sine 0.5",
+      "no": {
+       "two times the sine": "takes-the-inverse-for-a-fraction",
+       "the sine of 0.5°": "takes-the-ratio-for-the-angle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You type sin 30 and the calculator shows −0.99.",
+      "a": "it is not set to degrees",
+      "no": {
+       "sine can be negative here": "may-be-guessing",
+       "the triangle is too small": "thinks-size-matters"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A ladder of 5 m makes 70° with the floor. sin 70° is about 0.94.",
+      "a": "about 4.7 m",
+      "no": {
+       "about 5.3 m": "scales-the-wrong-way",
+       "about 1.7 m": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A straight ramp is 10 m long, measured along the board. It rises 1 m.",
+      "a": "sin⁻¹(1/10)",
+      "no": {
+       "tan⁻¹(1/10)": "mixes-up-two-ratios",
+       "sin(1/10)": "takes-the-ratio-for-the-angle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "From 20 m away you look up at 35° to the top of a tree. Your eyes are 1.5 m above the ground. tan 35° is about 0.70.",
+      "a": "about 15.5 m",
+      "no": {
+       "about 14 m": "forgets-the-start-height",
+       "about 30 m": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A kite string of 40 m makes 50° with the ground. cos 50° is about 0.64.",
+      "a": "about 26 m",
+      "no": {
+       "about 63 m": "scales-the-wrong-way",
+       "about 31 m": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1. A = 25°, hypotenuse 20, opposite x\n2. cos 25° = x/20\n3. x = 20 · cos 25°",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1. A = 35°, adjacent 7, hypotenuse x\n2. cos 35° = 7/x\n3. x = 7 · cos 35°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1. Opposite 3, adjacent 4\n2. tan A = 0.75\n3. A = 0.75°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "takes-the-ratio-for-the-angle"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A triangle has the angles 50°, 60° and 70°.",
+      "a": "no, it has no hypotenuse",
+      "no": {
+       "yes, for the 50°": "forgets-the-right-angle",
+       "no, its angles are too small": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two right triangles have sin A = 0.4.",
+      "a": "their angles at A are equal",
+      "no": {
+       "their sides are equal": "takes-similar-for-congruent",
+       "their hypotenuses are 10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "sin A = 0.5, the hypotenuse is 12.",
+      "a": "6",
+      "no": {
+       "24": "scales-the-wrong-way",
+       "12.5": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You know the angle and the opposite side. You want the adjacent side.",
+      "a": "tangent",
+      "no": {
+       "cosine": "mixes-up-two-ratios",
+       "sine": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You divide sin A by cos A.",
+      "a": "tan A",
+      "no": {
+       "1": "may-be-guessing",
+       "the hypotenuse": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A road sign says 12%: the road rises 12 m for each 100 m across.",
+      "a": "the tangent",
+      "no": {
+       "the sine": "mixes-up-two-ratios",
+       "the cosine": "mixes-up-two-ratios"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A right triangle has the hypotenuse 10 and an angle of 60°. cos 60° = 0.5.",
+      "a": "5",
+      "no": {
+       "20": "scales-the-wrong-way",
+       "8.7": "mixes-up-opposite-and-adjacent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "angle-of-a-ruler-ramp",
+   "can": "ramp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "20 cm",
+      "n": "a thick book"
+     },
+     {
+      "m": "25 cm",
+      "n": "two books"
+     },
+     {
+      "m": "30 cm",
+      "n": "a small box"
+     },
+     {
+      "m": "25 cm",
+      "n": "a shoe or a mug"
+     }
+    ]
+   },
+   "materials": "a ruler of 30 cm or more, books or a box, a second ruler, a protractor, paper and a pencil, a calculator if you have one",
+   "setup": "lay the ruler as a ramp: its zero end on the table, the ruler leaning on the edge of {n}; push it until it touches the edge exactly at the {m} mark",
+   "ask": "measure how high this edge is above the table | sketch the triangle from the side; mark the angle A at the table; write opposite, adjacent, hypotenuse | divide height by {m}: which ratio is that? | find the angle: use the key sin⁻¹, or this list: 0.1 is about 6°, 0.2 about 12°, 0.3 about 17°, 0.4 about 24°, 0.5 is 30°, 0.6 about 37° | now measure the angle with the protractor: do they agree within 2°? | make the ramp steeper: which grows, sine or cosine? | why would 1 divided by the ratio not give you the angle?",
+   "watch": [
+    {
+     "see": "the angle is far off",
+     "means": "the ruler has thickness, or the mark is not at the edge",
+     "next": "measure the height straight up from the table to the touching point"
+    },
+    {
+     "see": "height divided by the way along the table was used",
+     "means": "that is the tangent",
+     "next": "which key goes with it?"
+    },
+    {
+     "see": "the calculator shows a small number such as 0.3 for the angle",
+     "means": "it is not set to degrees",
+     "next": "sin 30 must give 0.5"
+    },
+    {
+     "see": "the angle fits and the reason names opposite and hypotenuse",
+     "means": "you have found an angle from two lengths",
+     "next": "what would you need to find a height from an angle?"
+    }
+   ],
+   "safety": "nothing heavy or breakable on the edge of the table"
+  }
+ ],
+ "left_out": {
+  "why the ratio belongs to the angle": "right-triangle-trigonometry-intro",
+  "exact values for 30°, 45°, 60°": "the two special right triangles",
+  "typing a length with a calculator": "no generator"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trigonometric_functions"
+ ],
+ "lines": {
+  "trig.i1": "Which calculation fits? Tap one. Then tap the check mark.",
+  "trig.i1.why": "Cosine is adjacent/hypotenuse, so adjacent = hypotenuse · cosine.",
+  "trig.i2": "How long is the opposite side? Tap one. Then tap the check mark.",
+  "trig.i2.why": "10 · 0.57 = 5.7. With cosine you would get the adjacent side.",
+  "trig.i3": "How long is the opposite side? Tap one. Then tap the check mark.",
+  "trig.i3.why": "Tangent is opposite/adjacent: 5 · 0.84 = 4.2.",
+  "trig.i4": "How long is the hypotenuse? Tap one. Then tap the check mark.",
+  "trig.i4.why": "7/hypotenuse = 0.5, so the hypotenuse is 7/0.5 = 14.",
+  "trig.i5": "Which key do you need? Tap one. Then tap the check mark.",
+  "trig.i5.why": "Only the tangent works without the hypotenuse.",
+  "trig.i6": "Which key do you need? Tap one. Then tap the check mark.",
+  "trig.i6.why": "Sine is opposite/hypotenuse.",
+  "trig.i7": "Which ratio fits? Tap one. Then tap the check mark.",
+  "trig.i7.why": "It needs the adjacent side and the hypotenuse.",
+  "trig.i8": "What is sin A? Tap one. Then tap the check mark.",
+  "trig.i8.why": "5 lies across from A, 13 is the hypotenuse.",
+  "trig.i9": "What is tan A? Tap one. Then tap the check mark.",
+  "trig.i9.why": "Opposite is 5, adjacent is 12.",
+  "trig.i10": "What is cos B? Tap one. Then tap the check mark.",
+  "trig.i10.why": "8 touches B, and 17 is the hypotenuse.",
+  "trig.i11": "What is cos A? Tap one. Then tap the check mark.",
+  "trig.i11.why": "Opposite 3, hypotenuse 5, so adjacent 4: 9 + 16 = 25.",
+  "trig.i12": "How large is A? Tap one. Then tap the check mark.",
+  "trig.i12.why": "Opposite and adjacent are equal, so the acute angles are too.",
+  "trig.i13": "What is cos B? Tap one. Then tap the check mark.",
+  "trig.i13.why": "The side across from A is the one beside B.",
+  "trig.i14": "What do you say? Tap one. Then tap the check mark.",
+  "trig.i14.why": "The opposite side is shorter than the hypotenuse.",
+  "trig.i15": "What do you say? Tap one. Then tap the check mark.",
+  "trig.i15.why": "The opposite side may be longer than the adjacent one.",
+  "trig.i16": "What do sine and cosine do? Tap one. Then tap the check mark.",
+  "trig.i16.why": "sin 30° = 0.5 and sin 60° is about 0.87. The cosine goes the other way.",
+  "trig.i17": "What does it mean? Tap one. Then tap the check mark.",
+  "trig.i17.why": "It is 30°, because sin 30° = 0.5.",
+  "trig.i18": "What is the reason? Tap one. Then tap the check mark.",
+  "trig.i18.why": "In degrees sin 30° = 0.5. The calculator was set to another unit for angles.",
+  "trig.i19": "How high does it reach? Tap one. Then tap the check mark.",
+  "trig.i19.why": "The height lies across from the 70°: 5 · 0.94 = 4.7.",
+  "trig.i20": "How do you find its angle with the floor? Tap one. Then tap the check mark.",
+  "trig.i20.why": "The ramp is the hypotenuse, the height lies across from the angle.",
+  "trig.i21": "How tall is the tree? Tap one. Then tap the check mark.",
+  "trig.i21.why": "20 · 0.70 = 14, and 14 + 1.5 = 15.5.",
+  "trig.i22": "How far along the ground is the point below the kite? Tap one. Then tap the check mark.",
+  "trig.i22.why": "40 · 0.64 = 25.6, about 26.",
+  "trig.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trig.i23.why": "Opposite and hypotenuse: that is sine.",
+  "trig.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trig.i24.why": "x = 7/cos 35°. The hypotenuse must be longer than 7.",
+  "trig.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trig.i25.why": "A = tan⁻¹(0.75), about 37°.",
+  "trig.i26": "May you use opposite/hypotenuse in it? Tap one. Then tap the check mark.",
+  "trig.i26.why": "The names need a right angle. A height can cut it into two right triangles.",
+  "trig.i27": "What do you know? Tap one. Then tap the check mark.",
+  "trig.i27.why": "The sine fixes the acute angle, not the size.",
+  "trig.i28": "How long is the opposite side? Tap one. Then tap the check mark.",
+  "trig.i28.why": "12 · 0.5 = 6.",
+  "trig.i29": "Which ratio fits? Tap one. Then tap the check mark.",
+  "trig.i29.why": "Tangent has both legs in it and no hypotenuse.",
+  "trig.i30": "What do you get? Think of the sides. Tap one. Then tap the check mark.",
+  "trig.i30.why": "(opposite/hypotenuse)/(adjacent/hypotenuse) = opposite/adjacent.",
+  "trig.i31": "Which ratio of its angle is 0.12? Tap one. Then tap the check mark.",
+  "trig.i31.why": "Rise over the flat way is opposite over adjacent.",
+  "trig.i32": "How long is the side beside the 60°? Tap one. Then tap the check mark.",
+  "trig.i32.why": "10 · 0.5 = 5."
+ }
+}

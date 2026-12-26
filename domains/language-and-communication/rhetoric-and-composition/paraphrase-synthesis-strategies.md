@@ -22,62 +22,93 @@ status: validated
 # Paraphrase, Summary, and Synthesis Strategies
 
 ## Core Idea
-Paraphrasing translates a source's meaning into your own words at approximately the same length, summarizing condenses essential points, and synthesis combines ideas from multiple sources to create a new argument. Each technique serves a different rhetorical purpose and requires distinct skills. Paraphrase demands precise understanding, summary requires prioritization, and synthesis demands coherence across sources. Skilled writers choose the right technique for each purpose and always attribute ideas to sources.
+A paraphrase puts one passage in your own words, with all its details. A summary brings a longer text down to its main point. A synthesis holds several sources together by a thought of yours. All three name their sources. Choose by what your reader needs: the details, the main point, or how the sources stand to each other.
 
 ## How It's Best Learned
-Select a complex paragraph and write three versions: a paraphrase at the same length in your words, a summary that's one-third the length, and a synthesis combining it with another source. Check each for accidental plagiarism.
+1. Ask what your reader needs: every detail, only the main point, or several voices together.
+2. Read the passage twice and cover it.
+3. Write it from memory.
+4. Uncover it and compare. Has anything changed? Is any phrase still theirs?
+5. For a summary, cross out examples, numbers and side remarks.
+6. For a synthesis, write the joining thought first, then bring in the sources.
+7. Name the source each time.
+
+If you are stuck, tell it aloud, to yourself or to a partner, and write down what you said.
 
 ## Common Misconceptions
-- Changing a few words in each sentence turns a passage into my own paraphrase. (Swapping synonyms while keeping the original sentence structure is patchwriting, which can still count as plagiarism. A paraphrase rebuilds the idea in your own structure.)
-- A paraphrase in my own words does not need a citation. (The idea still comes from the source. Paraphrases and summaries need attribution just as quotations do.)
-- A summary should touch every point in the source, only more briefly. (Summary means choosing. It keeps the central claims and drops most examples and elaboration.)
-- Discussing several sources in one paragraph counts as synthesis. (Placing sources side by side is juxtaposition. Synthesis states how the sources relate and draws a claim from that relationship.)
+- “If I change some words, it is a paraphrase.” The shape of the sentence has to be yours as well.
+- “In my own words, so I need no source.” The thought is still theirs.
+- “Two summaries, one after the other, are a synthesis.” Not until a thought of yours joins them.
+- “A summary may say what I think of the text.” It says what the text says; put your view somewhere else.
+- “Paraphrasing means making it shorter.” It stays about as long; the summary is the short one.
 
 ## Questions
 
 ```yaml
-- question: "A student writing a research paper includes this passage: 'Smith argues that social media increases anxiety in teenagers. Jones also writes about teenage anxiety and social media.' This is best described as:"
+- question: "What makes a text a synthesis?"
   type: multiple-choice
   options:
-    - "Effective synthesis — it brings two sources into conversation with each other on the same topic"
-    - "Juxtaposition — it places sources next to each other without explaining the relationship between them"
-    - "A paraphrase of both Smith and Jones"
-    - "A summary of the student's own argument supported by evidence"
-  answer: 1
-  explanation: "Juxtaposition stacks sources without generating a claim from their relationship. The passage says 'Smith says X' and 'Jones also discusses X' — but it never explains whether they agree, disagree, qualify each other, or illuminate different facets of the issue. True synthesis would draw a connection: 'While Smith emphasizes increased anxiety, Jones's account of platform design complicates the causal claim by showing that...' The absence of a connective relationship is the diagnostic sign of juxtaposition masquerading as synthesis."
-
-- question: "You need to paraphrase a paragraph from a source. Which approach produces a true paraphrase?"
-  type: multiple-choice
-  options:
-    - "Keep the same sentence structure as the original but substitute synonyms for key words"
-    - "Write roughly one-third the length, keeping only the essential claims"
-    - "Read the paragraph, close the source, and rewrite the full meaning in your own sentence structure and voice"
-    - "Quote the most important sentences directly and add your own commentary between them"
+    - "It says one passage again in other words"
+    - "It cuts a long text down to its main point"
+    - "It joins several sources by a thought"
+    - "It puts two summaries side by side"
   answer: 2
-  explanation: "Option A describes patchwriting — keeping the grammatical skeleton while swapping vocabulary. This is not paraphrase; it doesn't demonstrate understanding and often still constitutes plagiarism. Option B describes summary, not paraphrase (summary compresses; paraphrase maintains length). Option D describes quotation with commentary. True paraphrase requires fully understanding the passage, closing the source, and rebuilding the idea in your own sentence structure and voice at approximately the same length as the original."
+  explanation: "The joining thought makes the difference. Two summaries side by side leave that work to the reader."
 
-- question: "Summary and paraphrase differ in length and purpose: summary compresses essential points to a fraction of the original length, while paraphrase restates the full meaning at approximately the original length."
-  type: true-false
-  answer: true
-  explanation: "This is the core distinction between the two techniques. Summary requires judgment about what is load-bearing in a source and discards elaboration, examples, and qualifications. Paraphrase preserves the full argument, including its development and nuance, but in entirely different language. Both require genuine comprehension — you cannot effectively summarize or paraphrase a passage you don't fully understand — but they serve different rhetorical purposes: summary to establish a source briefly, paraphrase to develop its idea at full length."
+- question: "You want to explain step by step how somebody set up an experiment. What do you need?"
+  type: multiple-choice
+  options:
+    - "a summary of its main point"
+    - "a paraphrase with all the steps"
+    - "a synthesis of several studies"
+    - "a list of the books on it"
+  answer: 1
+  explanation: "The steps are details, and here they matter. A summary would leave them out."
 
-- question: "Synthesis means placing multiple sources side-by-side so readers can compare what each one says and draw their own conclusions."
+- question: "A paraphrase in your own words does not need a source."
   type: true-false
   answer: false
-  explanation: "This describes juxtaposition, not synthesis. Synthesis creates something new: it draws connections between sources — where they agree, contradict, qualify, or speak to different aspects of a question — and generates a claim that emerges from those relationships. The writer does the interpretive work, not the reader. Connective language like 'while,' 'however,' 'building on,' and 'complicates' signals synthesis; their absence usually signals mere listing. A synthesis produces an argument that could not be derived from any single source alone."
+  explanation: "The words are yours, but the finding or the thought is somebody else’s. Say where it comes from."
 
-- question: "Explain what distinguishes synthesis from juxtaposition. Why is 'Scholar A says X. Scholar B says Y.' not synthesis, even though it involves multiple sources?"
+- question: "A summary should leave out examples and side remarks."
+  type: true-false
+  answer: true
+  explanation: "It keeps the main point. If an example is the main point, as in a short joke, it is no side remark, of course."
+
+- question: "Rao says that the well froze in January. Kern says that the school closed for two weeks in January because its rooms were too cold. Turn this row into a synthesis."
   type: short-answer
-  answer: "Juxtaposition places sources side-by-side and lets them sit there; synthesis actively draws connections between them to generate a new claim. 'Scholar A says X. Scholar B says Y.' gives the reader two data points but does no interpretive work — it doesn't explain whether A and B agree, contradict each other, address the same question from different angles, or whether B's account limits or extends A's. Synthesis requires a relationship claim: 'While A argues X, B's account of Y reveals that X only holds under conditions...' The relationship itself becomes the argument."
-  explanation: "The cooking analogy from the explainer is apt: juxtaposition lists ingredients; synthesis cooks. The product of synthesis — a claim about how sources relate — is something genuinely new that didn't exist in any single source. This is what makes synthesis the most compositionally complex technique and the one most valued in academic writing: it demonstrates that the writer has gone beyond collecting evidence to actually thinking with sources."
+  answer: "For example: “The cold stopped daily life: in January Rao’s well froze, and Kern’s school closed for two weeks.”"
+  explanation: "The first half is a thought that needs both sources. If you took one of them away, it would hardly stand. Both are still named."
 ```
 
 ## Explainer
 
-You've already worked with synthesizing multiple sources and integrating them into arguments. This topic sharpens three distinct tools that serve different rhetorical purposes — and knowing which to reach for is a core judgment call for any writer working with sources.
+You have a source and want to use it without quoting. There are three ways.
 
-**Paraphrase** is the most demanding of the three because it requires you to fully understand a passage before you can translate it. A paraphrase runs roughly the same length as the original but uses entirely different sentence structure and vocabulary. If you find yourself keeping the same grammatical frame and just swapping synonyms, you haven't paraphrased — you've patchwritten. True paraphrase means comprehending the argument and rebuilding it in your own voice. The practical test: read the passage, close it, and write from memory. Paraphrase is most useful when the source's language isn't particularly quotable but the idea is important enough to develop at full length.
+Here is a made-up example. Source A is Holt, page 12:
+“The baker rose at two. By four the first loaves were out. In winter she baked more, for then the farmers stayed in town.”
 
-**Summary** compresses. You select only the essential points and discard elaboration, examples, and qualifications. Good summary requires judgment about what's load-bearing — which means understanding the source well enough to distinguish its central claims from their supporting scaffold. The discipline is to represent the source accurately while substantially reducing its length. Summary is most useful when you need to establish what a source argues without spending much space on it, or when preparing to synthesize it with other sources.
+A paraphrase says it all in new words:
+“The baker got up at two and had her first bread ready by four; in winter, when the farmers were in town, she made more of it (Holt 12).”
+Every detail is there. The words and the shape are new.
 
-**Synthesis** is the most compositionally complex because it creates something new. Rather than representing one source, you're putting multiple sources in dialogue — finding where they agree, disagree, qualify each other, or speak to different facets of a question. A synthesis doesn't just stack summaries; it draws connections and generates a claim that emerges from the relationship between sources. Think of it as the difference between listing ingredients and cooking: synthesis produces something that didn't exist before. A common failure is synthesis that's really just juxtaposition: "Scholar A says X. Scholar B says Y." Real synthesis explains the relationship: "While A emphasizes X, B's account of Y reveals the limits of that claim in contexts where..." Connectives like "while," "however," "building on," and "complicates" signal synthesis; their absence usually signals mere list-making.
+A summary keeps one point:
+“Holt shows how hard the baker’s work was (12).”
+It gives no times and no winter.
+
+Now take source B, Reed, page 40:
+“We unloaded the flour by lamplight.”
+
+This is only a row: “Holt says that the baker rose at two. Reed says that the flour was unloaded by lamplight.”
+
+This is a synthesis:
+“Bread kept the whole town awake: the baker rose at two (Holt 12), and the flour came by lamplight (Reed 40).”
+The thought in front is yours, and it needs both.
+
+Which one when? A reader who wants to know how it was done needs a paraphrase. A reader who wants to know what it comes down to needs a summary. A reader who wants to know how the voices stand to each other needs a synthesis.
+
+Test your paraphrase by comparing detail by detail. Look for strings of words that are still theirs.
+
+Test your synthesis by taking one source away. If the sentence still stands, it was no synthesis.
+
+And in all three, name the source.

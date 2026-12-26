@@ -1,0 +1,924 @@
+{
+ "topic": "moral-naturalism",
+ "learner": "self",
+ "understand": {
+  "q": "could goodness be found out, as we found out what water is?",
+  "view": "moral naturalism: there are moral facts, and they are natural facts, the kind that we can study by observing the world",
+  "model": "the model is a discovery such as “water is H₂O”: two descriptions, one thing, not known from the words alone",
+  "which": "naturalists differ on which fact it is: how people fare, how they get along, what a human being needs in order to unfold",
+  "health": "some compare goodness with health: not to be seen at a glance, but known by its signs, causes and effects (Cornell realism)",
+  "wide": "“natural” is wide: it includes minds and societies, not only atoms",
+  "doubt": "the main doubt: when all observations are in, it still seems possible to ask “but is it good?”; moral-non-naturalism takes this up",
+  "twin": "moral-facts-and-objectivity-debate asks whether there are moral facts; this page asks how they could be facts of nature"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells a discovered sameness from a sameness by meaning and from mere company"
+  },
+  "finding": {
+   "claim": "transfer",
+   "does": "finds the observation that matters to a given naturalist"
+  },
+  "health": {
+   "claim": "explain",
+   "does": "treats goodness like health: signs, causes, effects"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a definition with a case and mends it"
+  }
+ },
+ "errors": {
+  "takes-it-for-a-discovery": {
+   "looks": "says that research found one thing",
+   "suggests": "the sentence teaches you something, so it sounds like research",
+   "next": "ask: could somebody who knows the words doubt it? and is it really one thing?"
+  },
+  "takes-it-for-a-meaning": {
+   "looks": "says that the words settle it",
+   "suggests": "you have known it for so long that it feels like part of the word",
+   "next": "ask: did people use the word before they knew this?"
+  },
+  "takes-it-for-a-companion": {
+   "looks": "says that two things go together",
+   "suggests": "two expressions can make one thing look like two",
+   "next": "ask: could you ever have the one without the other?"
+  },
+  "looks-for-joy": {
+   "looks": "picks the finding about feelings",
+   "suggests": "it is the first thing that comes to mind with “good”",
+   "next": "read again what this thinker calls good"
+  },
+  "looks-for-peace": {
+   "looks": "picks the finding about getting along",
+   "suggests": "it sounds useful, and so it seems to fit anybody",
+   "next": "read again what this thinker calls good"
+  },
+  "looks-for-growth": {
+   "looks": "picks the finding about learning and character",
+   "suggests": "it sounds like school praise",
+   "next": "read again what this thinker calls good"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-thing-or-two",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "same",
+    "groups": {
+     "d": "one thing, and research found it out",
+     "w": "one thing, by the meaning of the words",
+     "t": "two things that go together"
+    },
+    "items": [
+     {
+      "t": "Table salt is sodium chloride.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Lightning is a huge electric spark.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Rust is iron joined with oxygen from the air.",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The northern lights are gas high in the air, made to glow by particles from the sun.",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A shooting star is a grain of dust or rock that burns up in the air.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Amber is the hardened resin of ancient trees.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The heat of a gas is the motion of its smallest particles.",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Water is H₂O.",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The chalk of the white cliffs is made of the shells of tiny sea creatures.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The evening star is the planet Venus.",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The musical tone that you hear is a trembling of the air, regular and fast.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "w": "takes-it-for-a-meaning",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A vixen is a female fox.",
+      "g": "w",
+      "w": "r12",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A fortnight is two weeks.",
+      "g": "w",
+      "w": "r13",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Her sibling is her brother or her sister.",
+      "g": "w",
+      "w": "r14",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A widow is a woman whose husband or wife has died.",
+      "g": "w",
+      "w": "r15",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A leap year is a year with 366 days.",
+      "g": "w",
+      "w": "r16",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "An octagon is a flat figure with eight straight sides.",
+      "g": "w",
+      "w": "r17",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "The day before yesterday is the day two days ago.",
+      "g": "w",
+      "w": "r18",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A bachelor is a man who has never been married.",
+      "g": "w",
+      "w": "r19",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "An orphan is a child whose parents have died.",
+      "g": "w",
+      "w": "r20",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A century is a span of a hundred years.",
+      "g": "w",
+      "w": "r21",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "A twin is one of two children born at the same birth.",
+      "g": "w",
+      "w": "r22",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "t": "takes-it-for-a-companion"
+      }
+     },
+     {
+      "t": "Wherever there is smoke, there is something that burns or has burned.",
+      "g": "t",
+      "w": "r23",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "Dark clouds and rain.",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "Animals with a heart also have kidneys, as a rule.",
+      "g": "t",
+      "w": "r25",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "Sunburn and high sales of ice cream.",
+      "g": "t",
+      "w": "r26",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "People who are tall mostly have long feet as well.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "When the swallows return, the days are getting warmer.",
+      "g": "t",
+      "w": "r28",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "Rosy cheeks and good health.",
+      "g": "t",
+      "w": "r29",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "In our street the dog barks each time the mail comes.",
+      "g": "t",
+      "w": "r30",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "At noon the church bell rings in this village.",
+      "g": "t",
+      "w": "r31",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "The more firefighters come, the greater the damage.",
+      "g": "t",
+      "w": "r32",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     },
+     {
+      "t": "In countries with many storks many children are born.",
+      "g": "t",
+      "w": "r33",
+      "e": {
+       "d": "takes-it-for-a-discovery",
+       "w": "takes-it-for-a-meaning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-finding-counts",
+   "can": "finding",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A class starts to sing for ten minutes every morning.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Pupils feel more cheerful and have fewer headaches.",
+      "no": {
+       "Pupils from different groups help each other more often.": "looks-for-peace",
+       "Pupils breathe better, train their voices and learn to listen.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A class starts to sing for ten minutes every morning.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Pupils from different groups help each other more often.",
+      "no": {
+       "Pupils feel more cheerful and have fewer headaches.": "looks-for-joy",
+       "Pupils breathe better, train their voices and learn to listen.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A class starts to sing for ten minutes every morning.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "Pupils breathe better, train their voices and learn to listen.",
+      "no": {
+       "Pupils feel more cheerful and have fewer headaches.": "looks-for-joy",
+       "Pupils from different groups help each other more often.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A town opens a workshop with free tools.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Visitors go home in a better mood, and lonely ones suffer less.",
+      "no": {
+       "Neighbors settle quarrels faster since they know each other.": "looks-for-peace",
+       "People learn to use their hands and finish what they begin.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A town opens a workshop with free tools.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Neighbors settle quarrels faster since they know each other.",
+      "no": {
+       "Visitors go home in a better mood, and lonely ones suffer less.": "looks-for-joy",
+       "People learn to use their hands and finish what they begin.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A town opens a workshop with free tools.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "People learn to use their hands and finish what they begin.",
+      "no": {
+       "Visitors go home in a better mood, and lonely ones suffer less.": "looks-for-joy",
+       "Neighbors settle quarrels faster since they know each other.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A family eats together at a table.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Everybody enjoys the evening more, and there are fewer tears.",
+      "no": {
+       "Tasks are shared, and everyone sticks to what was agreed.": "looks-for-peace",
+       "The little ones learn to speak, to wait and to ask questions.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A family eats together at a table.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Tasks are shared, and everyone sticks to what was agreed.",
+      "no": {
+       "Everybody enjoys the evening more, and there are fewer tears.": "looks-for-joy",
+       "The little ones learn to speak, to wait and to ask questions.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A family eats together at a table.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "The little ones learn to speak, to wait and to ask questions.",
+      "no": {
+       "Everybody enjoys the evening more, and there are fewer tears.": "looks-for-joy",
+       "Tasks are shared, and everyone sticks to what was agreed.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A school lets older pupils teach younger ones.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "The young ones are less afraid, and both have more fun.",
+      "no": {
+       "Bullying goes down, and the rules are kept.": "looks-for-peace",
+       "Both use their minds, and the older ones grow patient.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A school lets older pupils teach younger ones.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Bullying goes down, and the rules are kept.",
+      "no": {
+       "The young ones are less afraid, and both have more fun.": "looks-for-joy",
+       "Both use their minds, and the older ones grow patient.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A school lets older pupils teach younger ones.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "Both use their minds, and the older ones grow patient.",
+      "no": {
+       "The young ones are less afraid, and both have more fun.": "looks-for-joy",
+       "Bullying goes down, and the rules are kept.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A team thanks its driver after each trip.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "The driver is happier, and so are the players.",
+      "no": {
+       "Driver and team trust each other and stay together for years.": "looks-for-peace",
+       "The players practice gratitude, which every human life needs.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A team thanks its driver after each trip.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Driver and team trust each other and stay together for years.",
+      "no": {
+       "The driver is happier, and so are the players.": "looks-for-joy",
+       "The players practice gratitude, which every human life needs.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A team thanks its driver after each trip.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "The players practice gratitude, which every human life needs.",
+      "no": {
+       "The driver is happier, and so are the players.": "looks-for-joy",
+       "Driver and team trust each other and stay together for years.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A street closes to cars on Sundays.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "People feel less stress and more joy.",
+      "no": {
+       "Neighbors look after each other's children.": "looks-for-peace",
+       "Children run, climb and invent games, as children need to.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A street closes to cars on Sundays.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Neighbors look after each other's children.",
+      "no": {
+       "People feel less stress and more joy.": "looks-for-joy",
+       "Children run, climb and invent games, as children need to.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A street closes to cars on Sundays.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "Children run, climb and invent games, as children need to.",
+      "no": {
+       "People feel less stress and more joy.": "looks-for-joy",
+       "Neighbors look after each other's children.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A choir takes in everybody who wants to sing.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Many say that it is the best hour of their week.",
+      "no": {
+       "Old and new residents of the town begin to cooperate.": "looks-for-peace",
+       "People unfold a gift that lies in nearly every human being.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A choir takes in everybody who wants to sing.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Old and new residents of the town begin to cooperate.",
+      "no": {
+       "Many say that it is the best hour of their week.": "looks-for-joy",
+       "People unfold a gift that lies in nearly every human being.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A choir takes in everybody who wants to sing.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "People unfold a gift that lies in nearly every human being.",
+      "no": {
+       "Many say that it is the best hour of their week.": "looks-for-joy",
+       "Old and new residents of the town begin to cooperate.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A farm lets visitors work with the animals.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Visitors sleep better and worry less.",
+      "no": {
+       "City people and farmers stop fighting over the road.": "looks-for-peace",
+       "Visitors learn to care for a living thing.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A farm lets visitors work with the animals.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "City people and farmers stop fighting over the road.",
+      "no": {
+       "Visitors sleep better and worry less.": "looks-for-joy",
+       "Visitors learn to care for a living thing.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A farm lets visitors work with the animals.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "Visitors learn to care for a living thing.",
+      "no": {
+       "Visitors sleep better and worry less.": "looks-for-joy",
+       "City people and farmers stop fighting over the road.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A company lets workers plan their own day.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "The workers are less tired and more content.",
+      "no": {
+       "Workers and boss keep their agreements more often.": "looks-for-peace",
+       "The workers use their judgment and grow with their tasks.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A company lets workers plan their own day.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Workers and boss keep their agreements more often.",
+      "no": {
+       "The workers are less tired and more content.": "looks-for-joy",
+       "The workers use their judgment and grow with their tasks.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A company lets workers plan their own day.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "The workers use their judgment and grow with their tasks.",
+      "no": {
+       "The workers are less tired and more content.": "looks-for-joy",
+       "Workers and boss keep their agreements more often.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A library reads aloud to anyone who comes.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "Listeners feel comforted and less alone.",
+      "no": {
+       "Strangers meet and start to support each other.": "looks-for-peace",
+       "Listeners train their memory and imagination.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A library reads aloud to anyone who comes.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "Strangers meet and start to support each other.",
+      "no": {
+       "Listeners feel comforted and less alone.": "looks-for-joy",
+       "Listeners train their memory and imagination.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A library reads aloud to anyone who comes.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "Listeners train their memory and imagination.",
+      "no": {
+       "Listeners feel comforted and less alone.": "looks-for-joy",
+       "Strangers meet and start to support each other.": "looks-for-peace"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Friends promise to speak plainly with each other.\nFor this thinker, “good” is a natural fact about how people feel: joy and suffering.",
+      "a": "They are hurt less often and laugh more.",
+      "no": {
+       "They can rely on what is said, and plans hold.": "looks-for-peace",
+       "They grow in courage and in knowing themselves.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Friends promise to speak plainly with each other.\nFor this thinker, “good” is a natural fact about how well people get along: trust, peace, working together.",
+      "a": "They can rely on what is said, and plans hold.",
+      "no": {
+       "They are hurt less often and laugh more.": "looks-for-joy",
+       "They grow in courage and in knowing themselves.": "looks-for-growth"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Friends promise to speak plainly with each other.\nFor this thinker, “good” is a natural fact about what a human being needs in order to unfold: learning, skill, character.",
+      "a": "They grow in courage and in knowing themselves.",
+      "no": {
+       "They are hurt less often and laugh more.": "looks-for-joy",
+       "They can rely on what is said, and plans hold.": "looks-for-peace"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-goodness-like-health",
+   "can": "health",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a good class",
+      "x": "signs: people laugh, few are absent; causes: clear rules, time to talk; effects: new pupils settle in quickly"
+     },
+     {
+      "g": "a good friendship",
+      "x": "signs: they look forward to meeting; causes: honesty, time together; effects: each dares to try more"
+     },
+     {
+      "g": "a fair game",
+      "x": "signs: the losers want to play again; causes: rules known to all; effects: few quarrels"
+     },
+     {
+      "g": "a good neighborhood",
+      "x": "signs: people greet each other; causes: places to meet; effects: help comes quickly"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "nobody can see health as one sees a color, and still doctors study it: they know its signs, its causes and its effects",
+   "ask": "some naturalists say that goodness is like that; test the idea on {g} | make three lists: signs, causes, effects | compare: {x} | which of your points could one count or observe? mark them | could all the signs be there and the thing itself be missing? write a case | write in one sentence what a naturalist would say goodness is here | then write the best doubt that you can find about it, in one sentence",
+   "watch": [
+    {
+     "see": "signs and causes get mixed up",
+     "means": "a cause comes first and brings it about",
+     "next": "ask: would it go away if this were taken away?"
+    },
+    {
+     "see": "one of your points cannot be observed",
+     "means": "perhaps it can be observed by what it leads to",
+     "next": "write what one would notice in a week"
+    },
+    {
+     "see": "your doubt is “one cannot see goodness”",
+     "means": "one cannot see health either",
+     "next": "ask instead: could everything on the list be true, and it still not be good?"
+    },
+    {
+     "see": "your lists look like a study plan",
+     "means": "that is what naturalists hope for",
+     "next": "write the first thing that you would count"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-definition",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "“Good” is what most people enjoy.",
+      "x": "case: a joke that everyone enjoys except the one it is about; mended: what makes life better for all whom it touches"
+     },
+     {
+      "n": "“Good” is what helps the group to stay together.",
+      "x": "case: a gang that keeps together well and harms its neighbors; mended: what lets people live together, those outside included"
+     },
+     {
+      "n": "“Good” is what helps people to live long.",
+      "x": "case: a long, lonely life in a locked tower; mended: what helps people to live long and well"
+     },
+     {
+      "n": "“Good” is what people want.",
+      "x": "case: Ben wants the cake that would make him sick; mended: what people would want if they knew the facts"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a naturalist offers a first try:\n{n}",
+   "ask": "explain it with an example that fits well | look for a case that breaks it: the description fits, but hardly anybody would call it good, or the other way round | compare: {x} | write your own mended version | test it with one new case | the naturalist says: “Chemists also needed many tries before they knew what water is.” Is that a fair comparison? one reason for it, one against it",
+   "watch": [
+    {
+     "see": "you find no case that breaks it",
+     "means": "stay with one word of the definition",
+     "next": "change who is touched by it, or how much is known"
+    },
+    {
+     "see": "your mended version contains the word “good” or “right”",
+     "means": "then it goes in a circle",
+     "next": "replace the word by something that one could observe"
+    },
+    {
+     "see": "every version breaks somewhere",
+     "means": "that happened to chemists too, and critics say that here it will never end",
+     "next": "write which version comes closest, and why"
+    },
+    {
+     "see": "you think that one broken version refutes the whole view",
+     "means": "it refutes this version",
+     "next": "write what stays of the idea after the repair"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether naturalism is true": "never scored",
+  "is and ought": "one line in the lesson; the gap itself is the subject of other pages",
+  "Moore's question as a game": "moral-non-naturalism",
+  "brains and genes": "not needed for the view"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/naturalism-moral/",
+  "https://plato.stanford.edu/entries/moral-non-naturalism/"
+ ],
+ "lines": {
+  "same": "what does the word “is” (or the link between the two) rest on?",
+  "same.d": "two descriptions lead to one thing, and nobody could have known it from the words alone",
+  "same.w": "whoever knows the words knows it already; no research is needed",
+  "same.t": "the one is found with the other, but it is not the other",
+  "same.r1": "cooks had salt for thousands of years before chemistry showed what it is",
+  "same.r2": "this had to be tested; the word “lightning” does not tell it",
+  "same.r3": "people saw rust long before they knew about oxygen",
+  "same.r4": "nobody could read this off the word",
+  "same.r5": "the name even says something wrong: it is no star",
+  "same.r6": "people wore it as a stone before they found out",
+  "same.r7": "the famous example of such a discovery",
+  "same.r8": "everyone knew water, and nobody knew its make-up before chemistry",
+  "same.r9": "a microscope showed it",
+  "same.r10": "watching the sky showed that one body was behind both names",
+  "same.r11": "hearing a tone does not tell you this",
+  "same.r12": "this is what the word means",
+  "same.r13": "a dictionary is enough",
+  "same.r14": "nothing else is meant by the word",
+  "same.r15": "whoever knows the word knows this",
+  "same.r16": "that is how the word is defined",
+  "same.r17": "the figure gets its name from this",
+  "same.r18": "no calendar has to be searched",
+  "same.r19": "the word says no less",
+  "same.r20": "this is the meaning of the word",
+  "same.r21": "history could not show anything else",
+  "same.r22": "the word tells it",
+  "same.r23": "smoke comes from the fire, but it is not the fire",
+  "same.r24": "the cloud brings the rain; cloud and rain are two",
+  "same.r25": "two organs, found in the same animals",
+  "same.r26": "hot, sunny days bring both",
+  "same.r27": "height and length of foot are measured apart",
+  "same.r28": "the birds are not the warmth",
+  "same.r29": "the cheeks may be a sign of it, not the thing itself; one can have either alone",
+  "same.r30": "bark and mail are two things",
+  "same.r31": "the bell could be broken, and it would still be noon",
+  "same.r32": "big fires cause both",
+  "same.r33": "large, green countries have more of both; no stork is a birth",
+  "fin.i1": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i1.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i2": "Which result does this thinker look for first?",
+  "fin.i2.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i3": "Which report would this thinker underline?",
+  "fin.i3.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i4": "Which result does this thinker look for first?",
+  "fin.i4.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i5": "Which report would this thinker underline?",
+  "fin.i5.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i6": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i6.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i7": "Which report would this thinker underline?",
+  "fin.i7.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i8": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i8.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i9": "Which result does this thinker look for first?",
+  "fin.i9.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i10": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i10.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i11": "Which result does this thinker look for first?",
+  "fin.i11.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i12": "Which report would this thinker underline?",
+  "fin.i12.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i13": "Which result does this thinker look for first?",
+  "fin.i13.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i14": "Which report would this thinker underline?",
+  "fin.i14.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i15": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i15.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i16": "Which report would this thinker underline?",
+  "fin.i16.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i17": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i17.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i18": "Which result does this thinker look for first?",
+  "fin.i18.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i19": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i19.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i20": "Which result does this thinker look for first?",
+  "fin.i20.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i21": "Which report would this thinker underline?",
+  "fin.i21.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i22": "Which result does this thinker look for first?",
+  "fin.i22.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i23": "Which report would this thinker underline?",
+  "fin.i23.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i24": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i24.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i25": "Which report would this thinker underline?",
+  "fin.i25.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i26": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i26.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i27": "Which result does this thinker look for first?",
+  "fin.i27.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i28": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i28.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i29": "Which result does this thinker look for first?",
+  "fin.i29.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i30": "Which report would this thinker underline?",
+  "fin.i30.why": "this one looks at growing as a human being, and the finding is about skills and character",
+  "fin.i31": "Which result does this thinker look for first?",
+  "fin.i31.why": "this one counts joy and pain, and the finding is about how people feel",
+  "fin.i32": "Which report would this thinker underline?",
+  "fin.i32.why": "this one looks at living together, and the finding is about trust and agreements",
+  "fin.i33": "Which finding would tell this thinker most directly that it is good?",
+  "fin.i33.why": "this one looks at growing as a human being, and the finding is about skills and character"
+ }
+}

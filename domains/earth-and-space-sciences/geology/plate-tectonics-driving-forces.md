@@ -23,61 +23,82 @@ status: validated
 # Plate Tectonics: Driving Forces and Mechanisms
 
 ## Core Idea
-Plates move due to combined forces: ridge-push (gravity-driven flow at mid-ocean ridges), slab-pull (dense oceanic lithosphere sinking into mantle), and mantle-drag from convection. These forces explain plate velocities and motion directions across plate boundaries.
+The plates of the Earth’s outer shell move a few centimeters a year. The strongest pull comes from their own weight: old sea floor is cold and heavy. It sinks into the mantle, the thick layer below. The sinking edge draws the rest of the plate along, and this is called slab pull. A weaker help is ridge push, as the plate slides off a high ridge in the sea. The creeping mantle below can brake or help.
 
 ## How It's Best Learned
-Map global plate velocities and relate to ridge-push and slab-pull forces. Use force balance models to predict plate motion.
+1. Write this table of rough speeds: Pacific about 7 cm a year, Nazca 7, African 3, North American 2.
+
+2. Write beside each: long trench or hardly any?
+
+3. Write the rough area of each, in the same order: about 105, 16, 58 and 55 million km².
+
+4. Ask first: does size decide the speed? Then ask: do trenches decide?
+
+5. Draw one plate from the side, with ridge, slope and sinking edge. Mark three arrows: pull, push and drag.
+
+If you are stuck, think of a tablecloth. It slides off by itself once enough of it hangs over the edge.
+
+You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Plates are primarily dragged by surface convection currents (like conveyor belts).
-- All plates move at similar speeds.
-- Ridge-push and slab-pull have equal importance everywhere.
+- “The mantle is a conveyor belt with plates on it.” The plates are its cool top and pull themselves along.
+- “Magma pushes the plates apart.” It fills the gap, and the push comes from the weight of the high ridge.
+- People think “Big plates are fast”, but small Nazca is fast and the large North American plate is slow.
+- “The mantle is liquid.” It is solid rock that creeps.
+- “It is all settled.” How much each force does is still studied.
 
 ## Questions
 
 ```yaml
-- question: "The Pacific Plate moves at 7–10 cm/year while the African Plate moves at only 2–3 cm/year. What best explains this velocity difference?"
+- question: "Nazca is a small plate, and it moves 7 cm a year. The North American plate is large and moves about 2. What explains it best?"
   type: multiple-choice
-  options:
-    - "The Pacific Plate is closer to major mid-ocean ridges, so ridge-push is stronger"
-    - "Mantle convection currents flow faster beneath the Pacific Ocean"
-    - "The Pacific Plate has large subducting slabs that exert dominant slab-pull forces; the African Plate lacks significant subduction zones"
-    - "The African Plate is larger, so total drag forces decelerate it more"
-  answer: 2
-  explanation: "Slab-pull is the dominant driving force for plate motion. The Pacific Plate is attached to large, cold, dense subducting slabs (e.g., at the Mariana, Japan, and Tonga trenches) that pull the plate forward like a tablecloth sliding off a table. The African Plate has little active subduction, so slab-pull barely acts on it — explaining its much slower velocity despite being surrounded by spreading ridges."
+  options: ["Small plates are always faster, whatever lies on their edges.", "Nazca has a long sinking edge that pulls it.", "Magma pushes harder under small plates.", "The North American plate is too thin."]
+  answer: 1
+  explanation: "The cold, heavy edge of Nazca sinks under South America and draws the plate along. The North American plate has hardly any such edge."
 
-- question: "A geology student claims that 'mantle convection acts like a conveyor belt that drags plates along its surface, making convection the primary driver of plate motion.' What is wrong with this model?"
+- question: "Somebody says that the mantle carries the plates like luggage on a conveyor belt. What is the weak point?"
   type: multiple-choice
-  options:
-    - "Nothing — mantle convection is widely accepted as the primary driver"
-    - "Convection only occurs in the outer core, not the mantle"
-    - "It overstates mantle drag's role; modern understanding treats slab-pull as dominant, with plates as active participants in convection rather than passive riders"
-    - "The model is correct for oceanic plates but not for continental plates"
+  options: ["The mantle does not move at all, since it is solid.", "Plates do not move.", "Plates are the cool top of the flow and pull themselves.", "Only continents are carried, and the sea floor stays where it is."]
   answer: 2
-  explanation: "The classic 'conveyor belt' model is misleading. Modern plate tectonics treats the sinking slab as the downgoing limb of convection — the plate drives convection rather than being carried by it. Slab-pull (gravity acting on the dense, cold oceanic slab) is the dominant force for plates with active subduction, roughly an order of magnitude stronger than ridge-push, while mantle drag can act as either a driving or resisting force depending on relative velocities."
+  explanation: "The mantle does creep. But where old sea floor sinks, its own weight drives the plate."
 
-- question: "Mantle convection currents act as a conveyor belt that passively carries plates along, making convection the primary driver of plate motion."
+- question: "Magma that rises at a mid-ocean ridge pushes the two plates apart."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about plate tectonics. Modern understanding inverts the relationship: the sinking slab *is* the downgoing limb of convection — plates are active participants, not passive passengers. Slab-pull (the gravitational force of cold, dense oceanic lithosphere sinking into the mantle) is the dominant force for plates with active subduction. Mantle drag plays a secondary and variable role."
+  explanation: "The plates move away, and magma fills the gap. Ridge push comes from the weight of the high ridge."
 
-- question: "Ridge-push is driven by gravity acting on the elevated topography of mid-ocean ridges, not by heat injection from below."
+- question: "Old sea floor sinks into the mantle mainly because it has cooled and become heavy."
   type: true-false
   answer: true
-  explanation: "Ridge-push is indeed gravity-driven. Hot, buoyant mantle rises beneath ridges, creating elevated topography (ridges sit several kilometers above abyssal plains). This elevation creates a lateral pressure gradient that pushes the lithosphere outward and downhill — like a ball rolling down a slope. The heat is what creates the elevation, but the force itself is gravitational. Ridge-push is weaker than slab-pull (roughly an order of magnitude smaller) but acts over the full length of ridge systems."
+  explanation: "Hot new sea floor is light. After many millions of years it is colder and heavier than the mantle below."
 
-- question: "Why do plates attached to large subducting slabs move faster than plates without significant subduction? Explain the mechanism."
+- question: "Two plates are equally large. One has a long trench on its edge, the other has none. Which one do you expect to be faster, and why?"
   type: short-answer
-  answer: "As oceanic lithosphere ages and moves away from the mid-ocean ridge where it formed, it cools, thickens, and becomes denser than the underlying asthenosphere. When this cold, dense slab reaches a subduction zone, it sinks into the mantle under its own weight — pulling the entire attached plate behind it. This is slab-pull, and it is the dominant plate-driving force. Plates with large subducting slabs (like the Pacific Plate) are essentially dragged forward by the weight of their own sinking edges. Plates without active subduction (like the African Plate) lack this pulling force and move slowly, driven mainly by the weaker ridge-push force."
-  explanation: "The slab-pull mechanism is why plates behave actively in convection rather than passively. The slab sinks because it is denser than surrounding mantle — a direct consequence of cooling and aging. Understanding this mechanism also explains why old oceanic lithosphere sinks while young oceanic and continental lithosphere generally does not."
+  answer: "The one with the trench. Its cold, heavy edge sinks and pulls the rest along."
+  explanation: "This is slab pull. It counts as the strongest force on the plates."
 ```
 
 ## Explainer
 
-From your understanding of the lithosphere-asthenosphere system and isostasy, you know that Earth's rigid outer shell floats on a weaker, ductile layer beneath it, and that density differences control vertical positioning. Plate tectonics driving forces extend this picture to explain *horizontal* motion — why plates move at all, and why they move at different speeds and in different directions.
+Picture a cloth that hangs over the edge of a bare table. Once enough of it hangs over, it slides by itself. Something like that happens to the floor of the Pacific.
 
-Three primary forces drive plate motion: **slab-pull**, **ridge-push**, and **mantle drag**. Slab-pull is the gravitational force exerted by a dense oceanic plate sinking into the mantle at a subduction zone. As oceanic lithosphere ages and moves away from the ridge where it formed, it cools, thickens, and becomes denser than the underlying asthenosphere. At a subduction zone, this cold, dense slab descends into the mantle, pulling the rest of the plate behind it like a tablecloth sliding off a table. Slab-pull is the dominant force — plates attached to large subducting slabs (like the Pacific plate) move fastest, typically 5–10 cm/year, while plates without significant subduction zones (like the African plate) move slowly.
+The Earth’s outer shell is broken into pieces called plates. New sea floor is made at ridges, long mountain chains under the sea. It is hot and light there. It moves away, cools and gets heavier. After many millions of years it is heavier than the mantle, the thick rock layer below. Then it sinks at a trench, a deep ditch in the sea floor. The sinking end drags the plate. This is slab pull.
 
-**Ridge-push** is a gravity-driven force arising from the elevated topography of mid-ocean ridges. Hot, buoyant mantle material rises beneath ridges, creating a topographic high. The newly formed lithosphere at the ridge crest sits several kilometers above the surrounding abyssal plains. This elevation difference creates a lateral pressure gradient — the elevated ridge material pushes outward on the adjacent plate, like a ball rolling downhill. Ridge-push is weaker than slab-pull (roughly an order of magnitude smaller), but it acts over the entire length of a ridge system and contributes to plate motion even where no subduction is occurring.
+At the other end the ridge stands about 2.5 km higher than the deep sea floor. The plate slides down from it. This is ridge push, a weaker force.
 
-**Mantle drag** is the most debated of the three. The flowing asthenosphere exerts shear stress on the base of the lithosphere. If the mantle flows faster than the plate, it drags the plate along; if the plate moves faster than the mantle beneath it, drag acts as resistance. The direction and magnitude of mantle drag vary spatially, making it difficult to quantify globally. The old "conveyor belt" model — in which mantle convection cells carry plates passively — overstates mantle drag's role. Modern understanding treats plates as active participants in convection: the sinking slab *is* the downgoing limb of convection, not something pushed along by it. The balance of these forces at any given plate boundary determines local plate velocity, convergence rate, and the stress regime within the plate interior, connecting the physics of Earth's deep interior to the surface geology you observe in the field.
+Below, the mantle creeps. It can brake a plate or help it along.
+
+Which force counts most? Test it with rough speeds.
+
+1. Pacific: about 7 cm a year, long trenches.
+2. Nazca: about 7, a long trench, a small plate.
+3. African: about 3, few trenches.
+4. North American: about 2, hardly any trenches.
+5. Size does not fit the speeds, but trenches do.
+6. So the table speaks for slab pull.
+
+How much is 7 cm a year? In a million years it is 70 km.
+
+The old picture of a conveyor belt is half right: the mantle does turn over. But the plates are part of that flow. They are its cool lid.
+
+One thing is still open: how strongly the mantle below takes part. And a table of four plates is too short to prove anything.

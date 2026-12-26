@@ -20,61 +20,94 @@ status: validated
 # Surface Area of Prisms
 
 ## Core Idea
-A prism has two congruent parallel bases (any polygon) connected by rectangular lateral faces. The surface area is the sum of the areas of all faces: SA = 2B + Ph, where B is the base area, P is the base perimeter, and h is the height (distance between bases). This can be visualized by "unfolding" the prism into a net.
+A prism has two equal, parallel bases, and the other faces join them. On an upright prism the side faces are rectangles. Laid flat, they make one large rectangle: the perimeter of the base long, the height of the prism high. So the surface area is SA = 2B + P × h. Here B is the area of one base, P its perimeter and h the distance between the bases.
 
 ## How It's Best Learned
-Start with nets: unfold a prism to show the two bases and the lateral rectangle. Compute the lateral area as perimeter times height. Practice with triangular, rectangular, and hexagonal prisms. Emphasize that the formula works for any polygon base.
+1. Take a small empty carton. Cut it along its edges and lay it flat. This is its net.
+2. Find the two bases, then the strip of side faces.
+3. Measure the strip. It is as long as the way around the base.
+4. Calculate a prism on a right triangle with sides 3, 4 and 5 and height 10. B = 6, P = 12, and SA = 12 + 120 = 132.
+5. Ask what is really there. A box without a lid has one base only.
+6. Write square units.
+
+If you are stuck, list the faces one by one and tick them off.
 
 ## Common Misconceptions
-- Forgetting to include both bases (multiplying B by 2).
-- Confusing the height of the prism with the slant height.
-- Not computing the base area correctly for non-rectangular bases.
+- “One base is enough.” There are two. A box without a lid has one.
+- “h is the height of the triangle.” h goes from base to base. The height of the triangle is only for B.
+- “The perimeter of a 6, 8, 10 triangle is 14.” The longest side counts too: 24.
+- “It holds 64, so it needs 64 square cm of paper.” Covering and filling are two different questions.
+- “SA = 2B + P × h fits every prism.” It fits upright ones. A leaning prism has slanted side faces.
 
 ## Questions
 
 ```yaml
-- question: "A right prism has a regular hexagonal base with area 24 square units and perimeter 18 units. The prism's height is 5 units. What is the total surface area?"
+- question: "An upright prism has a base of 24 square cm with a perimeter of 20 cm. It is 5 cm high. How large is its surface?"
   type: multiple-choice
   options:
-    - "24 + 90 = 114 square units"
-    - "2(24) + 18(5) = 138 square units"
-    - "18 × 5 = 90 square units"
-    - "2(24) + 18 = 66 square units"
-  answer: 1
-  explanation: "SA = 2B + Ph = 2(24) + 18(5) = 48 + 90 = 138. The two bases each contribute B = 24, and the lateral surface area is perimeter times height = 18 × 5 = 90. Option A (114) is the classic error of counting only one base instead of two. Option C (90) calculates only the lateral area, forgetting both bases. The formula works identically for any polygon base — hexagon, triangle, or pentagon."
+    - "124 square cm"
+    - "100 square cm"
+    - "148 square cm"
+    - "120 square cm"
+  answer: 2
+  explanation: "Two bases and the sides make 2 × 24 + 20 × 5. The number 124 counts one base, 100 none, and 120 is only 24 × 5, the volume number."
 
-- question: "Why does unfolding a right prism into a net make the lateral surface area calculation straightforward?"
+- question: "The side faces of an upright prism are laid flat in one strip. What is the strip?"
   type: multiple-choice
   options:
-    - "The net shows that each lateral face is a triangle, making the triangle area formula applicable"
-    - "The lateral faces, when unfolded side by side, form a single rectangle whose width equals the base perimeter and whose height equals the prism height"
-    - "The net eliminates the need to calculate the base area separately"
-    - "Each lateral face must be calculated separately even in the net; the net just shows them arranged neatly"
-  answer: 1
-  explanation: "Each side of the base polygon corresponds to one lateral rectangular panel. When those panels are unfolded and laid flat side by side, they form one large rectangle. Its height is h (the prism height), and its width is the sum of all base side lengths — the perimeter P. So lateral surface area = P × h. This insight is what makes SA = 2B + Ph not just a formula to memorize but a geometrically transparent result."
+    - "a rectangle, P long and h high"
+    - "a rectangle, B long and h high"
+    - "a triangle with the height h"
+    - "a rectangle, 2 × P long and h high"
+  answer: 0
+  explanation: "Each side of the base gives a piece of the length. Together the pieces make the perimeter P."
 
-- question: "The formula SA = 2B + Ph applies to any right prism, regardless of the shape of the base polygon."
+- question: "SA = 2B + P × h holds for every upright prism, whatever shape its base has."
   type: true-false
   answer: true
-  explanation: "This is the power of deriving the formula from a net rather than memorizing it for specific cases. Whether the base is a triangle, rectangle, regular hexagon, or irregular polygon, the structure is always the same: two congruent bases plus a lateral surface that unfolds into a rectangle of width P and height h. The only thing that changes is how you compute B (base area) and P (base perimeter) for the specific polygon involved."
+  explanation: "There are always two bases, and the side faces always make a strip P long and h high."
 
-- question: "In the formula SA = 2B + Ph, the variable h represents the height of the base polygon — for example, the height of the triangular base in a triangular prism."
+- question: "In SA = 2B + P × h, the letter h is the height of the triangle in the base."
   type: true-false
   answer: false
-  explanation: "h is the height of the prism — the perpendicular distance between the two bases, which equals the length of the lateral edges. It has nothing to do with any measurement inside the base polygon. For a triangular prism, the triangle has its own height used in computing B (base area), but that is a separate quantity. Confusing these two heights is a common source of error, especially in triangular prisms where both exist."
+  explanation: "h is the distance between the two bases. The height of the triangle is used to find B."
 
-- question: "Explain why the lateral surface area of a right prism equals P × h. Reference what happens when you unfold the lateral faces."
+- question: "Why is the area of all side faces of an upright prism P × h?"
   type: short-answer
-  answer: "Each side of the base polygon forms one lateral rectangular face. The width of that rectangle equals the length of that base side; its height equals h, the prism's height. When you cut the lateral faces along their vertical edges and unfold them flat, they lie side by side to form one big rectangle. The total width of this rectangle is the sum of all the base side lengths — the perimeter P. Therefore, the area of the unfolded rectangle is P × h, which is the entire lateral surface area."
-  explanation: "This reasoning makes the formula understandable rather than arbitrary. It also generalizes immediately to any right prism: the net always produces two congruent bases and one lateral rectangle, regardless of the base polygon. Students who understand the net derivation can reconstruct the formula rather than needing to memorize it."
+  answer: "Each side of the base carries a rectangle of height h. Side by side they make one rectangle. Its length is all sides of the base together, the perimeter P."
+  explanation: "Side 1 × h + side 2 × h + side 3 × h = (side 1 + side 2 + side 3) × h."
 ```
 
 ## Explainer
 
-You already know how to find areas of polygons — triangles, rectangles, regular hexagons, and so on. A prism takes one of those polygons and stretches it through space to create a 3D solid. The two identical polygon faces at the ends are called the **bases**, and the flat rectangular panels connecting them are the **lateral faces**. Finding the surface area means answering a simple question: if you peeled the entire exterior off the prism and laid it flat, how much area would it cover?
+How much cloth does a tent need? Unfold it, and you can see.
 
-The most intuitive approach is to "unfold" — or **net** — the prism. Cut along the lateral edges and flatten the shape out. You'll see two copies of the base polygon, plus a long rectangle. The rectangle's height equals the prism's height h (the distance between the two bases). Its width is the full perimeter of the base polygon, because each side of the base corresponds to one lateral rectangular panel, and when those panels are unfolded side by side, they form one big rectangle of width P (perimeter). This gives the **lateral surface area** as P × h. Add the two bases, each with area B, and you get the total: SA = 2B + Ph.
+A **prism** has two equal, parallel **bases**. In an **upright** prism the other faces are rectangles. A **net** shows all faces laid flat. The **surface area** is the area of the whole net.
 
-Consider a triangular prism with a right triangle base (legs 3 and 4, hypotenuse 5) and height 10. The base area is ½ × 3 × 4 = 6. The perimeter is 3 + 4 + 5 = 12. So the lateral area is 12 × 10 = 120, and the total surface area is 2(6) + 120 = 132 square units. The formula works identically whether the base is a triangle, pentagon, or irregular hexagon — the only things that change are how you compute B and P. This is the power of the net approach: it turns a 3D problem into a 2D one.
+**Worked example.** The base is a right triangle with sides 3, 4 and 5 cm. The prism is 10 cm high.
 
-One subtlety worth watching: the "height" in the formula is always the perpendicular distance between the two bases — the length of the lateral edges — not any measurement inside or along the base polygon. If the prism is oblique (leaning), the lateral faces become parallelograms rather than rectangles, and the formula changes. In the standard case of a **right prism** (lateral edges perpendicular to the bases), the lateral faces are guaranteed to be rectangles, and SA = 2B + Ph applies cleanly. When computing B, draw on your polygon area skills: use the appropriate formula for whatever base polygon you have.
+- One base has 3 × 4 ÷ 2 = 6 square cm.
+- Both bases have 12 square cm.
+- The side faces are 3 × 10, 4 × 10 and 5 × 10.
+- Side by side they make a strip 3 + 4 + 5 = 12 cm long and 10 cm high.
+- That strip has 120 square cm.
+- Together: 132 square cm.
+
+Here is the rule for any base, with its reason.
+
+- The sides of the base are a, b, c and so on.
+- The side faces are a × h, b × h, c × h and so on.
+- Their sum is (a + b + c + …) × h.
+- The sum a + b + c + … is the perimeter P, the way around the base.
+- So the side faces have P × h.
+- With the two bases, SA = 2B + P × h.
+
+Nothing here depends on the number of sides.
+
+There are two different heights. One lies inside the triangle and helps you find B. The other goes from base to base and belongs in P × h.
+
+On a leaning prism the side faces are slanted parallelograms. This formula does not fit them.
+
+Real things need care. An open box has only one base. Two boxes glued together hide two faces. A box of 2 by 2 by 16 and a box of 4 by 4 by 4 hold the same. But they need 136 and 96 square units.
+
+So count only the faces that are there, or the faces that the question asks you to cover.

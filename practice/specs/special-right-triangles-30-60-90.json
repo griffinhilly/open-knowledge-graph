@@ -1,0 +1,851 @@
+{
+ "topic": "special-right-triangles-30-60-90",
+ "learner": "self",
+ "understand": {
+  "ratio": "in a triangle with 30°, 60°, 90° the sides are short : long : hypotenuse = 1 : √3 : 2",
+  "why": "it is half of a triangle with three equal sides",
+  "place": "the short leg is across from 30°, the long leg across from 60°, the hypotenuse across from 90°",
+  "scale": "one side gives the other two: find the short leg first",
+  "exact": "5√3 is exact, 8.66 is rounded"
+ },
+ "can": {
+  "sides": {
+   "claim": "produce",
+   "does": "finds a side from one other side"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "keeps the two special triangles apart"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the special triangles by their sides"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the triangle in hexagons, slopes and heights, finds slips"
+  },
+  "half": {
+   "claim": "explain",
+   "does": "cuts an equal-sided triangle in half and explains the ratio"
+  }
+ },
+ "errors": {
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "takes-half-of-the-long-leg": {
+   "looks": "treats the long leg as if it were the hypotenuse",
+   "suggests": "only the hypotenuse is twice the short leg; the long leg is √3 times as long",
+   "next": "is this side across from 60° or from 90°?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "takes-a-ratio-for-lengths": {
+   "looks": "takes the numbers of a ratio for the lengths themselves",
+   "suggests": "a ratio tells how many times as long a side is",
+   "next": "what are the sides if the shortest is 5?"
+  },
+  "takes-any-two-sides": {
+   "looks": "does not check which side is the hypotenuse",
+   "suggests": "the hypotenuse is across from the right angle and is the longest side",
+   "next": "which side is the longest?"
+  },
+  "puts-the-root-on-the-wrong-side": {
+   "looks": "gives √3 or √2 to the wrong side",
+   "suggests": "the longer the side, the larger the angle across from it",
+   "next": "order the sides from short to long"
+  },
+  "takes-a-close-value-for-exact": {
+   "looks": "takes a rounded value for the exact one",
+   "suggests": "a root that does not come out even stays a root",
+   "next": "square it: do you get the number back?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how a figure looks or lies on the paper",
+   "suggests": "a turned figure keeps its angles and sides",
+   "next": "turn the paper and look again"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "takes-corner-to-corner": {
+   "looks": "measures from corner to corner, not from side to side",
+   "suggests": "a hexagon has two different widths",
+   "next": "where does the asked line begin and end?"
+  },
+  "doubles-inside-the-root": {
+   "looks": "doubles the number under the root",
+   "suggests": "2 × 5√3 = 10√3; the root stays",
+   "next": "what is √3 + √3?"
+  },
+  "gives-the-square-not-the-side": {
+   "looks": "gives the square of a length, or loses the root",
+   "suggests": "a² is the area of a square, a its side",
+   "next": "which length has this square?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "half-of-an-equal-triangle",
+   "can": "sides",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "half30"
+    ]
+   }
+  },
+  {
+   "id": "which-special-triangle",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "half30",
+     "half45"
+    ]
+   }
+  },
+  {
+   "id": "sides-tell-the-angles",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "thirty": "30°, 60°, 90°",
+     "forty": "45°, 45°, 90°",
+     "other": "neither of the two"
+    },
+    "ask": "spk",
+    "items": [
+     {
+      "g": "thirty",
+      "t": "1, √3, 2",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "thirty",
+      "t": "5, 5√3, 10",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "thirty",
+      "t": "7, 7√3, 14",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "thirty",
+      "t": "√3, 3, 2√3",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "thirty",
+      "t": "2√3, 6, 4√3",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "thirty",
+      "t": "12, 12√3, 24",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "thirty",
+      "t": "3√3, 9, 6√3",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "thirty",
+      "t": "√2, √6, 2√2",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "thirty",
+      "t": "√5, √15, 2√5",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "thirty",
+      "t": "20, 20√3, 40",
+      "e": {
+       "forty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "forty",
+      "t": "1, 1, √2",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "5, 5, 5√2",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "√2, √2, 2",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "3√2, 3√2, 6",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "√3, √3, √6",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "9, 9, 9√2",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "5√2, 5√2, 10",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "2√3, 2√3, 2√6",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "√5, √5, √10",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "forty",
+      "t": "20, 20, 20√2",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "other": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "3, 4, 5",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "5, 12, 13",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "1, 2, √5",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "1, √2, √3",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "8, 15, 17",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "2, 3, √13",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "√3, 2, √7",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "7, 24, 25",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "√2, √3, √5",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "g": "other",
+      "t": "20, 21, 29",
+      "e": {
+       "thirty": "mixes-up-the-two-special-triangles",
+       "forty": "mixes-up-the-two-special-triangles"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-side-is-enough",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "thi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A 30-60-90 triangle has a hypotenuse of 14.",
+      "a": "7",
+      "no": {
+       "28": "multiplies-instead-of-dividing",
+       "14√3": "mixes-up-two-sides"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A 30-60-90 triangle has a hypotenuse of 14.",
+      "a": "7√3",
+      "no": {
+       "7": "stops-one-step-early",
+       "7√2": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A 30-60-90 triangle has a long leg of 6√3.",
+      "a": "12",
+      "no": {
+       "6": "stops-one-step-early",
+       "6√2": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A 30-60-90 triangle has a long leg of 12.",
+      "a": "4√3",
+      "no": {
+       "6": "takes-half-of-the-long-leg",
+       "12√3": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The side across from 60° is the long leg.",
+      "a": "the short leg",
+      "no": {
+       "the hypotenuse": "mixes-up-two-sides",
+       "the long leg": "mixes-up-two-sides"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A triangle has three equal sides of 10.",
+      "a": "5√3",
+      "no": {
+       "5": "stops-one-step-early",
+       "5√2": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A triangle has three equal sides of 10.",
+      "a": "25√3",
+      "no": {
+       "25": "may-be-guessing",
+       "50√3": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A triangle has three equal sides. Its height is 9.",
+      "a": "6√3",
+      "no": {
+       "18": "mixes-up-two-sides",
+       "3√3": "gives-the-other-of-the-two"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A regular hexagon has sides of 8 cm.",
+      "a": "4√3 cm",
+      "no": {
+       "8 cm": "thinks-all-sides-are-equal",
+       "4√2 cm": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A ramp rises at 30°. It is 6 m long.",
+      "a": "3 m",
+      "no": {
+       "3√3 m": "mixes-up-two-sides",
+       "2 m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A ladder of 4 m makes 60° with the ground.",
+      "a": "2 m",
+      "no": {
+       "2√3 m": "mixes-up-two-sides",
+       "2√2 m": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You see the top of a tree at an angle of 30° above level. The tree is 20 m away.",
+      "a": "11.5 m",
+      "no": {
+       "10 m": "takes-half-of-the-long-leg",
+       "34.6 m": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A 30-60-90 triangle has a short leg of 5.",
+      "a": "15 + 5√3",
+      "no": {
+       "20": "may-be-guessing",
+       "10 + 5√3": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The ratio 1 : √3 : 2",
+      "a": "how many times as long they are",
+      "no": {
+       "that they are 1, √3 and 2 units long": "takes-a-ratio-for-lengths",
+       "that their sum is always 3 + √3": "takes-a-ratio-for-lengths"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A right triangle has a leg of 4 and a hypotenuse of 8.",
+      "a": "30° and 60°",
+      "no": {
+       "45° and 45°": "mixes-up-the-two-special-triangles",
+       "They cannot be known.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A right triangle has an angle of 30° and a side of 6.",
+      "a": "three",
+      "no": {
+       "one": "takes-any-two-sides",
+       "two": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "√3 is about 1.732.",
+      "a": "the hypotenuse, 2 is over 1.732",
+      "no": {
+       "the long leg, it has the root": "puts-the-root-on-the-wrong-side",
+       "Both are equal.": "takes-a-close-value-for-exact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The short leg is 5. Someone writes 8.66 for the long leg.",
+      "a": "8.66 is rounded, 5√3 is exact.",
+      "no": {
+       "8.66 is exact, 5√3 is rounded.": "takes-a-close-value-for-exact",
+       "Both are exact values.": "takes-a-close-value-for-exact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Half of a triangle with three equal sides of 2",
+      "a": "2² − 1² = 3",
+      "no": {
+       "2 + 1 = 3": "adds-without-squaring",
+       "2 × 1.5 = 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The height in a triangle with three equal sides",
+      "a": "HL gives two congruent triangles.",
+      "no": {
+       "It looks like the middle.": "goes-by-the-look",
+       "Every height halves a side.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cookie cutter is a regular hexagon with sides of 3 cm.",
+      "a": "3√3 cm",
+      "no": {
+       "6 cm": "takes-corner-to-corner",
+       "3√2 cm": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A roof has a slope of 30°. Its middle is 2 m higher than its edge.",
+      "a": "4 m",
+      "no": {
+       "2√3 m": "mixes-up-two-sides",
+       "1 m": "divides-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A 30-60-90 triangle has a long leg of 5√3 and a hypotenuse of 10.",
+      "a": "10√3",
+      "no": {
+       "5√6": "doubles-inside-the-root",
+       "25√3": "gives-the-square-not-the-side"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A clock hand 10 cm long points to 1 o’clock.",
+      "a": "5 cm",
+      "no": {
+       "5√3 cm": "mixes-up-two-sides",
+       "5√2 cm": "mixes-up-the-two-special-triangles"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: short leg 4\nLine 2: hypotenuse 4√3\nLine 3: long leg 8",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: hypotenuse 18\nLine 2: short leg 9\nLine 3: long leg 9√2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: long leg 15\nLine 2: hypotenuse 2 × 15 = 30\nLine 3: short leg 15√3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: three equal sides of 12\nLine 2: half of the base is 6\nLine 3: height² = 144 − 36 = 108\nLine 4: height = 6√3",
+      "a": "All lines are right.",
+      "no": {
+       "Line 3 must add.": "takes-the-longest-side-for-a-short-one",
+       "Line 4 must be 54.": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A square and a triangle with three equal sides both have sides of 6.",
+      "a": "the square, 6 to about 5.2",
+      "no": {
+       "the triangle, 6√3 to 6": "forgets-to-halve",
+       "neither, all sides are 6": "thinks-all-sides-are-equal"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want an angle of exactly 60° with string only.",
+      "a": "a triangle with three equal sides",
+      "no": {
+       "a triangle with two equal sides": "claims-more-than-is-given",
+       "a triangle with sides 3, 4, 5": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-and-halve",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "10",
+      "h": "5",
+      "l": "8.7",
+      "e": "5√3"
+     },
+     {
+      "s": "12",
+      "h": "6",
+      "l": "10.4",
+      "e": "6√3"
+     },
+     {
+      "s": "8",
+      "h": "4",
+      "l": "6.9",
+      "e": "4√3"
+     },
+     {
+      "s": "14",
+      "h": "7",
+      "l": "12.1",
+      "e": "7√3"
+     }
+    ]
+   },
+   "materials": "paper, a compass or a strip with two holes {s} cm apart, a ruler, a protractor, round-tip scissors",
+   "setup": "draw a line of {s} cm; draw a circle with a radius of {s} cm around each end; join a crossing point to both ends: a triangle with three equal sides",
+   "ask": "cut it out; fold it in half through one corner so that two sides lie on each other; open it: which angles do the two halves have? | how long is the short leg? ({h} cm) say why without measuring | calculate the fold line: {s}² − {h}², then the root ({e}, about {l} cm); measure to check | divide the fold line by the short leg: do you get about 1.73? | write 1, √3, 2 at the right sides, and 30°, 60°, 90° at the right corners | how would the numbers change for a triangle twice as large? what would stay?",
+   "watch": [
+    {
+     "see": "√3 stands at the hypotenuse:",
+     "means": "the root looks large, but √3 is less than 2",
+     "next": "order the sides by length, then the angles by size"
+    },
+    {
+     "see": "the angle at the top is given as 60°:",
+     "means": "the fold has cut it in half",
+     "next": "measure one half"
+    },
+    {
+     "see": "measured and calculated length differ by a millimeter or two:",
+     "means": "folding is not exact",
+     "next": "the exact value is the one with the root"
+    },
+    {
+     "see": "the ratio is explained by the fold:",
+     "means": "half a side is 1, a full side is 2, the rest is the theorem",
+     "next": "find the sides for a hypotenuse of 1"
+    }
+   ],
+   "safety": "round-tip scissors at a table; a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "the long leg given, the short leg asked, with fresh numbers": "half30 gives the short leg or the hypotenuse; the list has five",
+  "sine and cosine of 30° and 60°": "sine-cosine-tangent-ratios"
+ },
+ "sources": [
+  "https://www.scielo.br/j/bolema/a/wd97pKjzkcD66Nm6vSF9pwC/?lang=en",
+  "https://en.wikipedia.org/wiki/Special_right_triangle (from memory)"
+ ],
+ "lines": {
+  "spk": "These are the three sides of a right triangle. Which angles does it have? Tap one. Then tap the check mark.",
+  "spk.thirty": "The hypotenuse is twice the shortest leg.",
+  "spk.forty": "Both legs are equal.",
+  "spk.other": "The legs differ, and the hypotenuse is not twice the shortest leg.",
+  "spk.w1": "2 is twice 1, the shortest leg.",
+  "spk.w2": "10 is twice 5, the shortest leg.",
+  "spk.w3": "14 is twice 7, the shortest leg.",
+  "spk.w4": "2√3 is twice √3, the shortest leg.",
+  "spk.w5": "4√3 is twice 2√3, the shortest leg.",
+  "spk.w6": "24 is twice 12, the shortest leg.",
+  "spk.w7": "6√3 is twice 3√3, the shortest leg.",
+  "spk.w8": "2√2 is twice √2, the shortest leg.",
+  "spk.w9": "2√5 is twice √5, the shortest leg.",
+  "spk.w10": "40 is twice 20, the shortest leg.",
+  "thi.i1": "How long is the short leg? Tap one. Then tap the check mark.",
+  "thi.i1.why": "It is half of the hypotenuse.",
+  "thi.i2": "How long is the long leg, exactly? Tap one. Then tap the check mark.",
+  "thi.i2.why": "Short leg 7, then times √3.",
+  "thi.i3": "How long is the hypotenuse? Tap one. Then tap the check mark.",
+  "thi.i3.why": "The short leg is 6, the hypotenuse twice that.",
+  "thi.i4": "How long is the short leg, exactly? Tap one. Then tap the check mark.",
+  "thi.i4.why": "12 ÷ √3 = 12√3 ÷ 3 = 4√3, about 6.9.",
+  "thi.i5": "Which side is across from 30°? Tap one. Then tap the check mark.",
+  "thi.i5.why": "The smallest angle has the shortest side across from it.",
+  "thi.i6": "How high is it, exactly? Tap one. Then tap the check mark.",
+  "thi.i6.why": "The height cuts it into two 30-60-90 triangles with a hypotenuse of 10.",
+  "thi.i7": "How large is its area, exactly? Tap one. Then tap the check mark.",
+  "thi.i7.why": "10 × 5√3 ÷ 2.",
+  "thi.i8": "How long is each side, exactly? Tap one. Then tap the check mark.",
+  "thi.i8.why": "9 is the long leg: short leg 9 ÷ √3 = 3√3, side 6√3.",
+  "thi.i9": "How far is it from its center to the middle of a side, exactly? Tap one. Then tap the check mark.",
+  "thi.i9.why": "The center and a side make a triangle with three equal sides of 8. This is its height.",
+  "thi.i10": "How high is its upper end? Tap one. Then tap the check mark.",
+  "thi.i10.why": "The height is across from 30°: half of the ramp.",
+  "thi.i11": "How far is its foot from the wall? Tap one. Then tap the check mark.",
+  "thi.i11.why": "At the top the angle is 30°. The side across from it is half of 4 m.",
+  "thi.i12": "About how high is the top above your eye? Tap one. Then tap the check mark.",
+  "thi.i12.why": "20 is the long leg: 20 ÷ √3 is about 11.5.",
+  "thi.i13": "How long is it around, exactly? Tap one. Then tap the check mark.",
+  "thi.i13.why": "5 + 10 + 5√3.",
+  "thi.i14": "What does it tell you about the sides? Tap one. Then tap the check mark.",
+  "thi.i14.why": "All three can be made larger or smaller by the same factor.",
+  "thi.i15": "What are its other two angles? Tap one. Then tap the check mark.",
+  "thi.i15.why": "Two such triangles, back to back, make a triangle with three equal sides of 8.",
+  "thi.i16": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "thi.i16.why": "6 can be the short leg, the long leg or the hypotenuse.",
+  "thi.i17": "Which side is longer, the long leg or the hypotenuse? Tap one. Then tap the check mark.",
+  "thi.i17.why": "The hypotenuse is always the longest side.",
+  "thi.i18": "What is true? Tap one. Then tap the check mark.",
+  "thi.i18.why": "8.66² is 74.9956, not 75.",
+  "thi.i19": "Why is the third side √3? Tap one. Then tap the check mark.",
+  "thi.i19.why": "The height is a leg: subtract the squares, then take the root.",
+  "thi.i20": "Why does it halve the opposite side? Tap one. Then tap the check mark.",
+  "thi.i20.why": "Two sides are equal, the height is shared, and there are two right angles.",
+  "thi.i21": "How wide is it from side to opposite side, exactly? Tap one. Then tap the check mark.",
+  "thi.i21.why": "Twice 1.5√3. From corner to corner it is 6 cm.",
+  "thi.i22": "How long is the sloping side? Tap one. Then tap the check mark.",
+  "thi.i22.why": "The 2 m are across from 30°, so the slope is twice as long.",
+  "thi.i23": "You double the hypotenuse. How long is the long leg then? Tap one. Then tap the check mark.",
+  "thi.i23.why": "All sides double.",
+  "thi.i24": "How far is its tip to the right of the center? Tap one. Then tap the check mark.",
+  "thi.i24.why": "It leans 30° from upright. The side across from 30° is half of the hand.",
+  "thi.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i25.why": "The hypotenuse is twice the short leg, 8. The long leg is 4√3.",
+  "thi.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i26.why": "√2 belongs to the triangle with two angles of 45°. Here it is 9√3.",
+  "thi.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i27.why": "Twice the short leg, not the long one. Short leg 15 ÷ √3 = 5√3, hypotenuse 10√3.",
+  "thi.i28": "What is true? Tap one. Then tap the check mark.",
+  "thi.i28.why": "√108 = √36 × √3 = 6√3.",
+  "thi.i29": "Which is higher? Tap one. Then tap the check mark.",
+  "thi.i29.why": "The triangle is 3√3 high.",
+  "thi.i30": "What do you lay? Tap one. Then tap the check mark.",
+  "thi.i30.why": "Its three equal angles share 180°."
+ }
+}

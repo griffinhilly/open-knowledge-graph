@@ -1,0 +1,946 @@
+{
+ "topic": "mass-vs-weight",
+ "learner": "self",
+ "understand": {
+  "mass": "how much matter a thing has, in kilograms; it is the same everywhere",
+  "weight": "the pull of gravity on that mass, a force, in newtons",
+  "rule": "weight = mass × g; near the ground of Earth g is about 10 newtons for each kilogram (9.8 more exactly)",
+  "place": "other worlds have another g: Moon 1.6, Mars 3.7, Jupiter 23.1 N/kg",
+  "floating": "in a space station gravity still pulls, nearly as hard as on the ground; people float because they and the station fall together round Earth"
+ },
+ "can": {
+  "conv": {
+   "claim": "produce",
+   "does": "finds weight or mass with the g of a world read from a table"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out weight, mass or g, on Earth and elsewhere"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells what belongs to mass and what to weight"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "turns printed grams into newtons for several worlds"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the mix-up and proves it"
+  }
+ },
+ "errors": {
+  "uses-one-row-only": {
+   "looks": "uses one row only",
+   "suggests": "a rule must fit every row",
+   "next": "test your rule on the other rows"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "goes the wrong way through the table",
+   "suggests": "in and out have been swapped",
+   "next": "which column is the question in?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes on down the column",
+   "suggests": "the rule runs from left to right",
+   "next": "divide out by in, in one row"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "changes-the-mass": {
+   "looks": "changes the mass with the place",
+   "suggests": "no matter was added or taken away",
+   "next": "kilograms stay, newtons change"
+  },
+  "mixes-up-mass-and-weight": {
+   "looks": "gives the weight for the mass, or the other way round",
+   "suggests": "the two words are mixed up in daily talk",
+   "next": "kilograms: how much matter; newtons: how hard it is pulled"
+  },
+  "uses-g-of-earth": {
+   "looks": "uses the g of Earth",
+   "suggests": "another world pulls with another strength",
+   "next": "which world is the thing on?"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "mw-as-m": {
+   "looks": "puts it under “mass”",
+   "suggests": "it seems to be about a fixed amount",
+   "next": "would it be another number on the Moon? then it is weight"
+  },
+  "mw-as-w": {
+   "looks": "puts it under “weight”",
+   "suggests": "heavy, light and scales make one think of weight",
+   "next": "would it stay the same on the Moon? then it is mass"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-table-one-world",
+   "can": "conv",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "items": 8,
+   "params": {
+    "rules": [
+     "×"
+    ],
+    "by": [
+     2,
+     12
+    ],
+    "max": 120,
+    "ask": "any"
+   }
+  },
+  {
+   "id": "newtons-and-kilograms",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "30 N",
+      "no": {
+       "3 N": "forgets-g",
+       "13 N": "adds-instead"
+      },
+      "show": "A bag of 3 kg lies on Earth (g = 10 N/kg)."
+     },
+     {
+      "id": "i2",
+      "a": "4 N",
+      "no": {
+       "0.4 N": "forgets-g",
+       "0.04 N": "divides-instead"
+      },
+      "show": "A bag of 0.4 kg lies on Earth (g = 10 N/kg)."
+     },
+     {
+      "id": "i3",
+      "a": "120 N",
+      "no": {
+       "22 N": "adds-instead",
+       "1.2 N": "divides-instead"
+      },
+      "show": "A bag of 12 kg lies on Earth (g = 10 N/kg)."
+     },
+     {
+      "id": "i4",
+      "a": "25 N",
+      "no": {
+       "0.25 N": "divides-instead",
+       "12.5 N": "adds-instead"
+      },
+      "show": "A bag of 2.5 kg lies on Earth (g = 10 N/kg)."
+     },
+     {
+      "id": "i5",
+      "a": "7 kg",
+      "no": {
+       "70 kg": "repeats-a-number",
+       "60 kg": "subtracts-instead"
+      },
+      "show": "On Earth a box weighs 70 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i6",
+      "a": "25 kg",
+      "no": {
+       "250 kg": "repeats-a-number",
+       "240 kg": "subtracts-instead"
+      },
+      "show": "On Earth a box weighs 250 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i7",
+      "a": "0.8 kg",
+      "no": {
+       "80 kg": "multiplies-instead",
+       "0.4 kg": "halves-it"
+      },
+      "show": "On Earth a box weighs 8 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i8",
+      "a": "4.5 kg",
+      "no": {
+       "35 kg": "subtracts-instead",
+       "450 kg": "multiplies-instead"
+      },
+      "show": "On Earth a box weighs 45 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i9",
+      "a": "320 N",
+      "no": {
+       "125 N": "divides-instead",
+       "200 N": "forgets-g"
+      },
+      "show": "A rover has a mass of 200 kg. On the Moon, g = 1.6 N/kg."
+     },
+     {
+      "id": "i10",
+      "a": "370 N",
+      "no": {
+       "100 N": "forgets-g",
+       "27.03 N": "divides-instead"
+      },
+      "show": "A rover has a mass of 100 kg. On Mars, g = 3.7 N/kg."
+     },
+     {
+      "id": "i11",
+      "a": "80 N",
+      "no": {
+       "50 N": "forgets-g",
+       "31.25 N": "divides-instead"
+      },
+      "show": "A rover has a mass of 50 kg. On the Moon, g = 1.6 N/kg."
+     },
+     {
+      "id": "i12",
+      "a": "74 N",
+      "no": {
+       "5.41 N": "divides-instead",
+       "20 N": "forgets-g"
+      },
+      "show": "A rover has a mass of 20 kg. On Mars, g = 3.7 N/kg."
+     },
+     {
+      "id": "i13",
+      "a": "6 kg",
+      "no": {
+       "0.96 kg": "changes-the-mass",
+       "9.6 kg": "mixes-up-mass-and-weight"
+      },
+      "show": "A stone of 6 kg is taken from Earth to the Moon, where g = 1.6 N/kg."
+     },
+     {
+      "id": "i14",
+      "a": "40 kg",
+      "no": {
+       "148 kg": "mixes-up-mass-and-weight",
+       "14.8 kg": "changes-the-mass"
+      },
+      "show": "A stone of 40 kg is taken from Earth to Mars, where g = 3.7 N/kg."
+     },
+     {
+      "id": "i15",
+      "a": "5 kg",
+      "no": {
+       "115.5 kg": "mixes-up-mass-and-weight",
+       "11.55 kg": "changes-the-mass"
+      },
+      "show": "A stone of 5 kg is taken from Earth to Jupiter, where g = 23.1 N/kg."
+     },
+     {
+      "id": "i16",
+      "a": "15 kg",
+      "no": {
+       "13.35 kg": "changes-the-mass",
+       "133.5 kg": "mixes-up-mass-and-weight"
+      },
+      "show": "A stone of 15 kg is taken from Earth to Venus, where g = 8.9 N/kg."
+     },
+     {
+      "id": "i17",
+      "a": "3 N/kg",
+      "no": {
+       "16 N/kg": "subtracts-instead",
+       "192 N/kg": "multiplies-instead"
+      },
+      "show": "On a far planet a stone of 8 kg weighs 24 N."
+     },
+     {
+      "id": "i18",
+      "a": "5 N/kg",
+      "no": {
+       "10 N/kg": "uses-g-of-earth",
+       "180 N/kg": "multiplies-instead"
+      },
+      "show": "On a far planet a stone of 6 kg weighs 30 N."
+     },
+     {
+      "id": "i19",
+      "a": "12 N/kg",
+      "no": {
+       "6 N/kg": "halves-it",
+       "10 N/kg": "uses-g-of-earth"
+      },
+      "show": "On a far planet a stone of 7 kg weighs 84 N."
+     },
+     {
+      "id": "i20",
+      "a": "7 N/kg",
+      "no": {
+       "24 N/kg": "subtracts-instead",
+       "112 N/kg": "multiplies-instead"
+      },
+      "show": "On a far planet a stone of 4 kg weighs 28 N."
+     },
+     {
+      "id": "i21",
+      "a": "48 N",
+      "no": {
+       "300 N": "thinks-nothing-changes",
+       "480 N": "mixes-up-mass-and-weight"
+      },
+      "show": "A crate weighs 300 N on Earth (g = 10 N/kg). It goes to the Moon, where g = 1.6 N/kg."
+     },
+     {
+      "id": "i22",
+      "a": "37 N",
+      "no": {
+       "370 N": "mixes-up-mass-and-weight",
+       "10 N": "stops-one-step-early"
+      },
+      "show": "A crate weighs 100 N on Earth (g = 10 N/kg). It goes to Mars, where g = 3.7 N/kg."
+     },
+     {
+      "id": "i23",
+      "a": "12.8 N",
+      "no": {
+       "8 N": "stops-one-step-early",
+       "80 N": "thinks-nothing-changes"
+      },
+      "show": "A crate weighs 80 N on Earth (g = 10 N/kg). It goes to the Moon, where g = 1.6 N/kg."
+     },
+     {
+      "id": "i24",
+      "a": "74 N",
+      "no": {
+       "20 N": "stops-one-step-early",
+       "37 N": "halves-it"
+      },
+      "show": "A crate weighs 200 N on Earth (g = 10 N/kg). It goes to Mars, where g = 3.7 N/kg."
+     },
+     {
+      "id": "i25",
+      "a": "2 N",
+      "no": {
+       "2,000 N": "slips-a-place",
+       "20 N": "slips-a-place"
+      },
+      "show": "A pack of rice has 500 grams. On Earth g = 10 N/kg. The pack is on a world with g = 4 N/kg."
+     },
+     {
+      "id": "i26",
+      "a": "0.8 N",
+      "no": {
+       "8 N": "slips-a-place",
+       "800 N": "slips-a-place"
+      },
+      "show": "A pack of rice has 500 grams. On Earth g = 10 N/kg. The pack is on a world with g = 1.6 N/kg."
+     },
+     {
+      "id": "i27",
+      "a": "6 N",
+      "no": {
+       "5 N": "uses-g-of-earth",
+       "60 N": "slips-a-place"
+      },
+      "show": "A pack of rice has 500 grams. On Earth g = 10 N/kg. The pack is on a world with g = 12 N/kg."
+     },
+     {
+      "id": "i28",
+      "a": "1.8 N",
+      "no": {
+       "1,800 N": "slips-a-place",
+       "18 N": "slips-a-place"
+      },
+      "show": "A pack of rice has 500 grams. On Earth g = 10 N/kg. The pack is on a world with g = 3.6 N/kg."
+     },
+     {
+      "id": "i29",
+      "a": "3 kg",
+      "no": {
+       "4.8 kg": "mixes-up-mass-and-weight",
+       "0.5 kg": "changes-the-mass"
+      },
+      "show": "A balance is level with a rock on one side and 3 kg of metal on the other. The same balance is set up on the Moon with the same rock."
+     },
+     {
+      "id": "i30",
+      "a": "1.2 kg",
+      "no": {
+       "0.2 kg": "changes-the-mass",
+       "1.92 kg": "mixes-up-mass-and-weight"
+      },
+      "show": "A balance is level with a rock on one side and 1.2 kg of metal on the other. The same balance is set up on the Moon with the same rock."
+     },
+     {
+      "id": "i31",
+      "a": "6 kg",
+      "no": {
+       "9.6 kg": "mixes-up-mass-and-weight",
+       "1 kg": "changes-the-mass"
+      },
+      "show": "A balance is level with a rock on one side and 6 kg of metal on the other. The same balance is set up on the Moon with the same rock."
+     },
+     {
+      "id": "i32",
+      "a": "0.9 kg",
+      "no": {
+       "0.15 kg": "changes-the-mass",
+       "5.4 kg": "changes-the-mass"
+      },
+      "show": "A balance is level with a rock on one side and 0.9 kg of metal on the other. The same balance is set up on the Moon with the same rock."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilograms-or-newtons",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "mw",
+    "groups": {
+     "m": "mass",
+     "w": "weight"
+    },
+    "items": [
+     {
+      "t": "It is measured in kilograms.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It is the same on Earth, on the Moon and far out between the stars.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A balance with two pans compares it.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It tells how hard it is to get a thing moving, even where it floats.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A pack of rice says 500 g; this stays true in a space station.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A gold dealer on the Moon pays for this, so that nobody is cheated.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "You add clay to a figure, and it grows, wherever you are.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It is what you divide by when you turn a net force into an acceleration.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "An astronaut shakes two closed boxes that float, to find the fuller one.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A recipe asks for 200 g of flour.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It has no direction.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two half loaves have together as much of it as the whole loaf, on any planet.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A truck carries less of it after ten bricks are taken off, on Mars as on Earth.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The number in “80 kg” gives this, not a force.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A sealed jar in which ice melts keeps the same amount of it.",
+      "g": "m",
+      "e": {
+       "w": "mw-as-w"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It is measured in newtons.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A spring that is stretched by a hanging bag shows it.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It would be about six times smaller on the Moon.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It is a pull and points to the center of the planet.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A shelf breaks because of it.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It is mass times g.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The same bag has more of it on Jupiter than on Earth.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Far away from every star and planet it would be nearly zero.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It is why a cup falls when you let go.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A floor scale shows a smaller number for the same box on Mars.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The cable of an elevator must hold at least this much when the elevator stands.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "For a kilogram on Earth it is about 10, in its own unit.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It is the arrow that points down in a diagram of forces.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Even in a space station it is about nine tenths of what it is on the ground.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A tent peg on Mars holds the tent down less because this is smaller.",
+      "g": "w",
+      "e": {
+       "m": "mw-as-m"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kitchen-newtons",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a small full can or a light pack of about 400 g",
+      "m": "0.4",
+      "r": "4 N on Earth, 0.64 N on the Moon, 1.48 N on Mars, 9.24 N on Jupiter"
+     },
+     {
+      "p": "a pack of about 500 g, such as rice",
+      "m": "0.5",
+      "r": "5 N on Earth, 0.8 N on the Moon, 1.85 N on Mars, 11.55 N on Jupiter"
+     },
+     {
+      "p": "a carton or bag of about 1 kg",
+      "m": "1",
+      "r": "10 N on Earth, 1.6 N on the Moon, 3.7 N on Mars, 23.1 N on Jupiter"
+     },
+     {
+      "p": "a bar of chocolate or soap of about 100 g",
+      "m": "0.1",
+      "r": "1 N on Earth, 0.16 N on the Moon, 0.37 N on Mars, 2.31 N on Jupiter"
+     },
+     {
+      "p": "a book of about 600 g (weigh it, or take this number)",
+      "m": "0.6",
+      "r": "6 N on Earth, 0.96 N on the Moon, 2.22 N on Mars, 13.86 N on Jupiter"
+     }
+    ]
+   },
+   "materials": "{p}; paper and pencil; g in newtons for each kilogram: Earth 10, Moon 1.6, Mars 3.7, Jupiter 23.1",
+   "setup": "read the grams on the pack and turn them into kilograms: about {m} | hold the pack still on your flat hand, low above the table: your hand pushes up just as hard as the pack weighs on Earth",
+   "ask": "work out its weight on Earth, the Moon, Mars and Jupiter | compare: {r} | find something at home that weighs on Earth about as much as your pack would on the Moon | hold it on the other hand | what would the print on the pack have to say on the Moon: another number of grams, or the same? | would the pack last for fewer meals there?",
+   "watch": [
+    {
+     "see": "you multiply the grams by g",
+     "means": "newtons come from kilograms",
+     "next": "divide the grams by 1,000 first"
+    },
+    {
+     "see": "you want to print fewer grams for the Moon",
+     "means": "the matter in the pack is the same",
+     "next": "count the grains: did any go missing?"
+    },
+    {
+     "see": "you say: same grams, fewer newtons",
+     "means": "the two words are sorted",
+     "next": "explain why a balance shows the same on the Moon"
+    }
+   ],
+   "safety": "light packs only, held low above the table; nothing made of glass"
+  },
+  {
+   "id": "mend-the-weight-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "On the Moon you lose five sixths of your mass.",
+      "e": "the weight drops to about one sixth; 60 kg stay 60 kg: 600 N on Earth, 96 N on the Moon"
+     },
+     {
+      "x": "In a space station there is no gravity, so people float.",
+      "e": "gravity there is still about nine tenths as strong; station and people fall together round Earth, so nobody presses on the floor"
+     },
+     {
+      "x": "This sack weighs 20 kg, so the rope must hold 20 N.",
+      "e": "a mass of 20 kg is pulled with 20 × 10 = 200 N"
+     },
+     {
+      "x": "A heavy crate that floats in space can be pushed as easily as an empty one.",
+      "e": "it has no weight to feel, but all its mass: the same push gives it a smaller acceleration"
+     },
+     {
+      "x": "A kitchen scale made on Earth shows the right grams on Mars.",
+      "e": "it feels newtons and turns them into grams with the g of Earth; on Mars it would show about 3.7 / 9.8 of the true grams, 380 g for 1,000 g"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word is wrong: mass or weight? | compare: {e} | say it so that a physicist would sign it | why do people get along with “it weighs 2 kilograms” in a shop? all shops stand on the same planet",
+   "watch": [
+    {
+     "see": "you say that nobody talks like that",
+     "means": "daily talk is fine in a shop; a sum with forces needs the exact words",
+     "next": "ask which unit the answer needs"
+    },
+    {
+     "see": "you think no weight on the scale means no gravity",
+     "means": "the scale only shows how hard you press on it",
+     "next": "think of a scale that falls together with the thing on it"
+    },
+    {
+     "see": "you can say what would change on another planet",
+     "means": "you use the difference",
+     "next": "invent a planet and give its g"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "newtons-and-kilograms, one-table-one-world",
+  "new place": "kitchen-newtons",
+  "find the error and counterexample": "mend-the-weight-claim"
+ },
+ "left_out": {
+  "for children, with bags and a stretch scale": "mass-and-weight",
+  "inertia": "inertia-and-mass",
+  "one-table-one-world": "a bare in/out table; the about text says: every table is a made-up world; in = mass in kilograms, out = weight in newtons there; the number that turns one into the other is the g of this world"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how much does it weigh?",
+  "num.i1.why": "weight = mass × g: 3 × 10 = 30",
+  "num.i2": "how much does it weigh?",
+  "num.i2.why": "weight = mass × g: 0.4 × 10 = 4",
+  "num.i3": "how much does it weigh?",
+  "num.i3.why": "weight = mass × g: 12 × 10 = 120",
+  "num.i4": "how much does it weigh?",
+  "num.i4.why": "weight = mass × g: 2.5 × 10 = 25",
+  "num.i5": "what is its mass?",
+  "num.i5.why": "mass = weight / g: 70 / 10 = 7",
+  "num.i6": "what is its mass?",
+  "num.i6.why": "mass = weight / g: 250 / 10 = 25",
+  "num.i7": "what is its mass?",
+  "num.i7.why": "mass = weight / g: 8 / 10 = 0.8",
+  "num.i8": "what is its mass?",
+  "num.i8.why": "mass = weight / g: 45 / 10 = 4.5",
+  "num.i9": "how much does it weigh there?",
+  "num.i9.why": "weight = mass × g: 200 × 1.6 = 320",
+  "num.i10": "how much does it weigh there?",
+  "num.i10.why": "weight = mass × g: 100 × 3.7 = 370",
+  "num.i11": "how much does it weigh there?",
+  "num.i11.why": "weight = mass × g: 50 × 1.6 = 80",
+  "num.i12": "how much does it weigh there?",
+  "num.i12.why": "weight = mass × g: 20 × 3.7 = 74",
+  "num.i13": "what is its mass there?",
+  "num.i13.why": "nothing was cut off or added: still 6 kg; only the weight changes",
+  "num.i14": "what is its mass there?",
+  "num.i14.why": "nothing was cut off or added: still 40 kg; only the weight changes",
+  "num.i15": "what is its mass there?",
+  "num.i15.why": "nothing was cut off or added: still 5 kg; only the weight changes",
+  "num.i16": "what is its mass there?",
+  "num.i16.why": "nothing was cut off or added: still 15 kg; only the weight changes",
+  "num.i17": "how large is g there?",
+  "num.i17.why": "g = weight / mass: 24 / 8 = 3",
+  "num.i18": "how large is g there?",
+  "num.i18.why": "g = weight / mass: 30 / 6 = 5",
+  "num.i19": "how large is g there?",
+  "num.i19.why": "g = weight / mass: 84 / 7 = 12",
+  "num.i20": "how large is g there?",
+  "num.i20.why": "g = weight / mass: 28 / 4 = 7",
+  "num.i21": "how much does it weigh there?",
+  "num.i21.why": "mass: 300 / 10 = 30 kg; there: 30 × 1.6 = 48",
+  "num.i22": "how much does it weigh there?",
+  "num.i22.why": "mass: 100 / 10 = 10 kg; there: 10 × 3.7 = 37",
+  "num.i23": "how much does it weigh there?",
+  "num.i23.why": "mass: 80 / 10 = 8 kg; there: 8 × 1.6 = 12.8",
+  "num.i24": "how much does it weigh there?",
+  "num.i24.why": "mass: 200 / 10 = 20 kg; there: 20 × 3.7 = 74",
+  "num.i25": "how much does it weigh there?",
+  "num.i25.why": "500 g is 0.5 kg: 0.5 × 4 = 2",
+  "num.i26": "how much does it weigh there?",
+  "num.i26.why": "500 g is 0.5 kg: 0.5 × 1.6 = 0.8",
+  "num.i27": "how much does it weigh there?",
+  "num.i27.why": "500 g is 0.5 kg: 0.5 × 12 = 6",
+  "num.i28": "how much does it weigh there?",
+  "num.i28.why": "500 g is 0.5 kg: 0.5 × 3.6 = 1.8",
+  "num.i29": "how much metal makes the balance level there?",
+  "num.i29.why": "both sides lose the same share of weight, so it stays level with 3 kg",
+  "num.i30": "how much metal makes the balance level there?",
+  "num.i30.why": "both sides lose the same share of weight, so it stays level with 1.2 kg",
+  "num.i31": "how much metal makes the balance level there?",
+  "num.i31.why": "both sides lose the same share of weight, so it stays level with 6 kg",
+  "num.i32": "how much metal makes the balance level there?",
+  "num.i32.why": "both sides lose the same share of weight, so it stays level with 0.9 kg",
+  "mw.m": "every item has its own reason",
+  "mw.r1": "the kilogram counts matter",
+  "mw.r2": "the amount of matter does not change on the way",
+  "mw.r3": "both pans feel the same g, so only the amounts of matter count",
+  "mw.r4": "that is inertia, and mass sets it",
+  "mw.r5": "the rice is all still there",
+  "mw.r6": "the gold in hand is the same as on Earth",
+  "mw.r7": "more matter",
+  "mw.r8": "a = F/m, with kilograms",
+  "mw.r9": "shaking tests inertia, not the pull of gravity",
+  "mw.r10": "grams count matter",
+  "mw.r11": "an amount points nowhere",
+  "mw.r12": "matter is only divided up",
+  "mw.r13": "matter was taken away",
+  "mw.r14": "kilograms are no unit of force",
+  "mw.r15": "nothing gets in or out",
+  "mw.w": "every item has its own reason",
+  "mw.r16": "it is a force",
+  "mw.r17": "the spring feels the pull",
+  "mw.r18": "g there is 1.6 instead of about 10",
+  "mw.r19": "a force has a direction",
+  "mw.r20": "the books are pulled down on the shelf",
+  "mw.r21": "this product is a force",
+  "mw.r22": "g there is 23.1 N/kg",
+  "mw.r23": "no gravity to speak of, but still the same matter",
+  "mw.r24": "the pull of Earth",
+  "mw.r25": "the box presses less on the scale there",
+  "mw.r26": "the cable works against the pull of gravity",
+  "mw.r27": "10 newtons, or 9.8 more exactly",
+  "mw.r28": "gravity on the thing",
+  "mw.r29": "Earth still pulls strongly there; people float because everything falls together",
+  "mw.r30": "the tent and peg are pulled less",
+  "mw": "does the sentence tell about mass or about weight, in the exact sense?"
+ }
+}

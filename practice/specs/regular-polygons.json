@@ -1,0 +1,528 @@
+{
+ "topic": "regular-polygons",
+ "learner": "self",
+ "understand": {
+  "both": "regular means: all sides equal and all angles equal, both",
+  "turn": "each turn (exterior angle) is 360° / n, each inside angle 180° minus that",
+  "tri": "only in triangles do equal sides force equal angles, and equal angles equal sides",
+  "sym": "n mirror lines, and n turns that lay it on itself",
+  "lines": "n odd: each mirror line passes a corner and the middle of the opposite side; n even: half pass two corners, half pass two middles",
+  "tile": "alone they cover a floor only when the inside angle fits into 360° evenly: 3, 4 and 6 sides"
+ },
+ "can": {
+  "each": {
+   "claim": "produce",
+   "does": "finds one inside angle"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "keeps the sum and the single angle apart"
+  },
+  "decide": {
+   "claim": "recognize",
+   "does": "decides whether facts make a shape regular"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a regular shape by turning, and tests whether it can tile"
+  }
+ },
+ "errors": {
+  "checks-sides-or-angles-only": {
+   "looks": "checks only the sides, or only the angles",
+   "suggests": "regular needs both, except in triangles",
+   "next": "which of the two is not known yet?"
+  },
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "shuts-out-a-regular-one": {
+   "looks": "shuts out a shape that has all it needs",
+   "suggests": "no more than equal sides and equal angles is asked",
+   "next": "are all sides equal? are all angles equal?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-inside-angle",
+   "can": "each",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "each"
+    ]
+   }
+  },
+  {
+   "id": "all-angles-or-one",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "each",
+     "sumOf"
+    ]
+   }
+  },
+  {
+   "id": "regular-or-not",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "yes": "regular for sure",
+     "open": "perhaps regular",
+     "no": "not regular"
+    },
+    "ask": "reg",
+    "items": [
+     {
+      "g": "yes",
+      "t": "a triangle with three equal sides",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "yes",
+      "t": "a triangle with three equal angles",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "yes",
+      "t": "a square",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "yes",
+      "t": "four equal sides and one right angle",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "yes",
+      "t": "a rectangle with four equal sides",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "yes",
+      "t": "six equal sides, every angle 120°",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "yes",
+      "t": "five equal sides and five equal angles",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "yes",
+      "t": "equal angles, and every side is 4 cm",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "yes",
+      "t": "a circle is cut into 8 equal arcs, and the 8 points are joined in order",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "yes",
+      "t": "6 triangles with equal sides are laid around one point; you take the outline",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "yes",
+      "t": "you walk 1 m, turn 72°, and do this five times",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-regular-one"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "open",
+      "t": "four equal sides",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "open",
+      "t": "four right angles",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "open",
+      "t": "five equal sides",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "open",
+      "t": "six angles of 120°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "open",
+      "t": "the inside angles add up to 720°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "open",
+      "t": "the turns add up to 360°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "open",
+      "t": "a triangle with an angle of 60°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "open",
+      "t": "a triangle with two equal sides",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "open",
+      "t": "eight equal sides",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "open",
+      "t": "it has a mirror line",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "open",
+      "t": "four sides, and the diagonals are equal",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "no",
+      "t": "sides 4, 4, 4 and 5",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "no",
+      "t": "a rhombus with angles of 80° and 100°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "no",
+      "t": "a rectangle of 3 cm by 7 cm",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "no",
+      "t": "a triangle with a right angle",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "no",
+      "t": "five sides, one angle of 90°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "no",
+      "t": "six sides, one angle of 100°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "no",
+      "t": "a triangle with sides 5, 5 and 6",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "no",
+      "t": "angles of 90°, 90°, 120°, 120° and 120°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "no",
+      "t": "a kite with sides 3, 3, 5 and 5",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "no",
+      "t": "a trapezoid with just one pair of parallel sides",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "no",
+      "t": "an inside angle is 100°",
+      "e": {
+       "yes": "checks-sides-or-angles-only",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-by-turning",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "5",
+      "s": "5 cm",
+      "t": "72°",
+      "i": "108°",
+      "f": "3 of them leave a gap of 36°"
+     },
+     {
+      "n": "6",
+      "s": "5 cm",
+      "t": "60°",
+      "i": "120°",
+      "f": "3 of them fill it exactly"
+     },
+     {
+      "n": "8",
+      "s": "4 cm",
+      "t": "45°",
+      "i": "135°",
+      "f": "2 of them leave a gap of 90°, just right for a square"
+     },
+     {
+      "n": "9",
+      "s": "4 cm",
+      "t": "40°",
+      "i": "140°",
+      "f": "2 of them leave a gap of 80°"
+     },
+     {
+      "n": "10",
+      "s": "3 cm",
+      "t": "36°",
+      "i": "144°",
+      "f": "2 of them leave a gap of 72°"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a protractor, a sharp pencil, round-tip scissors, a second sheet for a copy",
+   "setup": "you draw a regular shape with {n} sides of {s}, only by going and turning; begin near the middle of the lower edge with a flat side, and turn always to the left",
+   "ask": "work out the turn: 360 / {n} | draw a side of {s}; make it longer with a thin line; from this thin line turn by {t}; draw the next side; go on | does the last side end where you began? | measure one inside angle: is it {i}? | find a mirror line by folding: does it pass corners or middles of sides? | trace a second and a third one: how many fit around one point? ({f}) | explain why the inside angle must fit into 360° evenly if the shape shall cover a floor alone",
+   "watch": [
+    {
+     "see": "the shape does not close",
+     "means": "small errors in each turn add up",
+     "next": "is the turn measured from the thin line, not from the old side?"
+    },
+    {
+     "see": "it closes too early or far too late",
+     "means": "the inside angle was taken for the turn",
+     "next": "the turn is 180° minus the inside angle"
+    },
+    {
+     "see": "a mirror line passes only corners",
+     "means": "with an odd number it always passes a corner and the middle of a side",
+     "next": "fold another way"
+    },
+    {
+     "see": "“they do not fit because they are round”",
+     "means": "name the numbers",
+     "next": "what is 360 divided by the inside angle?"
+    }
+   ],
+   "safety": "scissors at a table"
+  }
+ ],
+ "left_out": {
+  "area": "area-of-regular-polygons",
+  "where (n − 2) · 180° comes from": "polygon-angle-sums"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Regular_polygon"
+ ],
+ "lines": {
+  "reg": "A closed shape has straight sides and no dent. What do these facts tell? Tap one. Then tap the check mark.",
+  "reg.yes": "These facts force equal sides and equal angles.",
+  "reg.open": "A regular shape fits the facts, and so does another one.",
+  "reg.no": "The sides or the angles cannot all be equal.",
+  "reg.w1": "In a triangle equal sides give equal angles: 60° each.",
+  "reg.w2": "In a triangle equal angles give equal sides.",
+  "reg.w3": "Four equal sides and four right angles.",
+  "reg.w4": "It is a rhombus with a right angle, so a square.",
+  "reg.w5": "That is a square.",
+  "reg.w6": "Both conditions hold.",
+  "reg.w7": "That is just what regular means.",
+  "reg.w8": "Equal angles and equal sides are both given.",
+  "reg.w9": "Equal arcs give equal sides, and equal angles by symmetry.",
+  "reg.w10": "All six sides are equal, and each angle is 60 + 60 = 120.",
+  "reg.w11": "The steps and the turns are equal, and 5 · 72 = 360.",
+  "reg.w12": "A slanted rhombus has them as well.",
+  "reg.w13": "A long rectangle has them as well.",
+  "reg.w14": "You can push such a frame, and its angles change.",
+  "reg.w15": "Sides 1, 2, 1, 2, 1, 2 fit such angles too.",
+  "reg.w16": "Every shape with six sides has this sum.",
+  "reg.w17": "This holds for every shape without a dent.",
+  "reg.w18": "30°, 60°, 90° fits as well.",
+  "reg.w19": "The third side may be longer or shorter.",
+  "reg.w20": "The angles may differ, as in a pushed frame.",
+  "reg.w21": "A kite has one too.",
+  "reg.w22": "Rectangles have this, also long ones.",
+  "reg.w23": "Not all sides are equal.",
+  "reg.w24": "The sides are equal, the angles are not.",
+  "reg.w25": "The angles are equal, the sides are not.",
+  "reg.w26": "A regular triangle has only angles of 60°.",
+  "reg.w27": "A regular one has 540 / 5 = 108 at each corner.",
+  "reg.w28": "A regular one has 720 / 6 = 120 at each corner.",
+  "reg.w29": "One side differs.",
+  "reg.w30": "They are not all equal, although the sum 540° is right.",
+  "reg.w31": "Not all sides are equal.",
+  "reg.w32": "A regular shape with four sides is a square, and a square has two pairs.",
+  "reg.w33": "The turn would be 80°, and 360 / 80 is no whole number."
+ }
+}

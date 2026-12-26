@@ -1,0 +1,152 @@
+{
+  "title": "One-step inequalities",
+  "intro": "You are learning how to solve an inequality in one step, and when its sign turns.",
+  "errors": {
+    "turns-the-statement-around": {
+      "means": "When the sides change places, the sign must change its direction too.",
+      "next": "Check that the open side still faces the same number."
+    },
+    "thinks-of-whole-numbers-only": {
+      "means": "There are many numbers between the whole numbers.",
+      "next": "Try 4.5 or 4.01."
+    },
+    "thinks-of-an-equation": {
+      "means": "An inequality has a whole stretch of solutions, not one.",
+      "next": "Test the border and one number on each side."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "rounds-up-over-the-limit": {
+      "means": "Rounding up passes the limit.",
+      "next": "Put your number back in and see whether it still fits."
+    },
+    "mixes-up-expression-and-equation": {
+      "means": "The sign tells you what kind of thing it is.",
+      "next": "Find which sign stands in it."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is certain.",
+      "next": "Look for one number that breaks it."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    }
+  },
+  "tasks": {
+    "solve-and-watch-the-sign": {
+      "title": "Watch the sign",
+      "about": "This checks that you can solve an inequality and turn the sign when needed."
+    },
+    "find-the-number-line": {
+      "title": "Find the number line",
+      "about": "This checks that you can match an inequality with its picture."
+    },
+    "when-does-the-sign-turn": {
+      "title": "When does it turn?",
+      "about": "This checks that you know when the sign turns and can read limits."
+    },
+    "three-numbers-on-trial": {
+      "title": "Three numbers on trial",
+      "materials": "paper, a ruler, a pencil",
+      "setup": "The inequality:\n{i}\nThree numbers are on trial: −4, −3 and 0.",
+      "say": "1. Before you solve, put each of the three into the left side. Which ones fit?\nCheck: {a}.\n2. Solve it with one step. The sign {t}.\nCheck: {s}.\n3. Does your answer agree with the trial?\n4. Draw a number line from −6 to 6. Add the arrow and a circle that is {c}.\n5. Take 2 < 5 and multiply both sides by −1. Mark all four numbers on the line. Why does the order turn?\n6. Write a story with “at least” or “at most” and its inequality.",
+      "watch": [
+        {
+          "see": "If the trial and your answer do not agree:",
+          "means": "The sign was turned or kept by mistake.",
+          "next": "Trust the trial and look at your step again."
+        },
+        {
+          "see": "If you drew the wrong kind of circle at −3:",
+          "means": "The signs ≤ and ≥ let the border in, but < and > do not.",
+          "next": "Put −3 in and see whether it fits."
+        },
+        {
+          "see": "If you marked only whole numbers:",
+          "means": "A number such as −2.5 may be a solution too.",
+          "next": "Test it."
+        },
+        {
+          "see": "If you wrote that the line is mirrored at 0:",
+          "means": "That is why the order turns.",
+          "next": "Show it with −4 and 1."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "ineqo.i1": "What are the solutions? Tap one. Then tap the check mark.",
+    "ineqo.i1.why": "Take 2 from both sides. The sign stays.",
+    "ineqo.i2": "The factor is negative. What are the solutions? Tap one. Then tap the check mark.",
+    "ineqo.i2.why": "Dividing by −3 turns the sign. Test −7: −3 × (−7) = 21, and 21 ≥ 18.",
+    "ineqo.i3": "Only the right side is negative. What now? Tap one. Then tap the check mark.",
+    "ineqo.i3.why": "You divide by 5, a positive number. So the sign stays.",
+    "ineqo.i4": "What does x have to be? Tap one. Then tap the check mark.",
+    "ineqo.i4.why": "Multiplying by −2 turns the sign. Test −8: −8 ÷ (−2) = 4, and 4 > 3.",
+    "ineqo.i5": "Which one says it for x itself? Tap one. Then tap the check mark.",
+    "ineqo.i5.why": "Both sides times −1, and the sign turns. Test 0: 0 ≤ 4 is true.",
+    "ineqo.i6": "How else can you write it? Tap one. Then tap the check mark.",
+    "ineqo.i6.why": "9 is larger than x, so x is smaller than 9. The open side still faces the 9.",
+    "ineqo.i7": "How do you draw it on a number line? Tap one. Then tap the check mark.",
+    "ineqo.i7.why": "2 belongs to it, and so do all larger numbers.",
+    "ineqo.i8": "Which number is a solution? Tap one. Then tap the check mark.",
+    "ineqo.i8.why": "5 is not less than 5. Numbers just below it are.",
+    "ineqo.i9": "How many solutions are there? Tap one. Then tap the check mark.",
+    "ineqo.i9.why": "4.1, 4.01, 5, 1,000 and so on without end.",
+    "ineqo.i10": "Which one fits the sign at the ride? Tap one. Then tap the check mark.",
+    "ineqo.i10.why": "At least 12 means 12 or more. Twelve is allowed.",
+    "ineqo.i11": "How do you write this limit? Tap one. Then tap the check mark.",
+    "ineqo.i11.why": "At most 30 means 30 or less.",
+    "ineqo.i12": "What fits these words? Tap one. Then tap the check mark.",
+    "ineqo.i12.why": "Fewer than 20 does not allow 20 itself.",
+    "ineqo.i13": "Both sides are multiplied by −1. What is true? Tap one. Then tap the check mark.",
+    "ineqo.i13.why": "On the number line −6 lies to the left of −1. The order has turned around.",
+    "ineqo.i14": "Does the sign turn? What is the answer? Tap one. Then tap the check mark.",
+    "ineqo.i14.why": "You only took 8 away. A negative answer is no reason to turn the sign.",
+    "ineqo.i15": "Which step turns the sign? Tap one. Then tap the check mark.",
+    "ineqo.i15.why": "Only multiplying or dividing by a negative number turns the order around.",
+    "ineqo.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "ineqo.i16.why": "It must be x > −3. Test 0: 0 < 12 is true, and 0 lies to the right.",
+    "ineqo.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "ineqo.i17.why": "Undo − 6 by adding 6: x ≥ 4.",
+    "ineqo.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "ineqo.i18.why": "The factor 5 is positive, so the sign stays. −7 belongs to it.",
+    "ineqo.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "ineqo.i19.why": "8 is no solution, because 8 + 1 is not more than 9. The circle must be open.",
+    "ineqo.i20": "Which number shows that this is wrong? Tap one. Then tap the check mark.",
+    "ineqo.i20.why": "0 is less than 2, but −3 × 0 = 0 is not more than 6. The right answer is x < −2.",
+    "ineqo.i21": "Which line fits the elevator? Tap one. Then tap the check mark.",
+    "ineqo.i21.why": "Both together may not be more than 400. So x ≤ 325.",
+    "ineqo.i22": "How many can you buy at most? Tap one. Then tap the check mark.",
+    "ineqo.i22.why": "n ≤ 7.5, and tickets come whole. 8 of them would cost 64.",
+    "ineqo.i23": "Which one has 3 as a solution? Tap one. Then tap the check mark.",
+    "ineqo.i23.why": "3 is equal to 3, and ≥ allows equal.",
+    "ineqo.i24": "What do we call this? Tap one. Then tap the check mark.",
+    "ineqo.i24.why": "An equation has =, an expression has no such sign at all.",
+    "ineqo.i25": "Which numbers are the solutions? Tap one. Then tap the check mark.",
+    "ineqo.i25.why": "x > 0. Zero itself does not fit.",
+    "ineqo.i26": "What do you know about −x? Tap one. Then tap the check mark.",
+    "ineqo.i26.why": "For x = 4, −4 < −3.",
+    "ineqo.i27": "x is divided. What are the solutions? Tap one. Then tap the check mark.",
+    "ineqo.i27.why": "Both sides times 4, a positive number.",
+    "ineqo.i28": "Which is the smallest solution? Tap one. Then tap the check mark.",
+    "ineqo.i28.why": "−3 is not more than −3. The next integer to the right is −2.",
+    "ineqo.i29": "Which has the same integer solutions? Tap one. Then tap the check mark.",
+    "ineqo.i29.why": "2, 1, 0, −1 and so on. For all numbers they differ: 2.5 fits only x < 3.",
+    "ineqo.i30": "Which number is a solution? Tap one. Then tap the check mark.",
+    "ineqo.i30.why": "x is larger than −6, so it lies to the right of it.",
+    "ineqo.i31": "Is 5 a solution? Tap one. Then tap the check mark.",
+    "ineqo.i31.why": "5 is the border. It solves x + 4 = 9, but not this."
+  }
+}

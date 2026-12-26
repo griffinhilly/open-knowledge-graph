@@ -1,0 +1,211 @@
+{
+ "title": "Hazards and risk",
+ "intro": "You are learning why the same flood or quake harms one place more than another. You also reckon with yearly chances.",
+ "errors": {
+  "thinks-it-takes-turns": {
+   "means": "You may think that an event has to wait its years.",
+   "next": "Remember that each year has the same chance."
+  },
+  "adds-the-chances": {
+   "means": "You may have added up the yearly chances.",
+   "next": "Multiply the chances that nothing happens, year by year."
+  },
+  "looks-only-at-the-hazard": {
+   "means": "You may be going only by how strong the event is.",
+   "next": "Ask who lives there, and how."
+  },
+  "slips-in-reckoning": {
+   "means": "The answer may be off by a factor.",
+   "next": "Go step by step and write “per 100” beside each share."
+  },
+  "forgets-the-base": {
+   "means": "You may have compared numbers without asking how many people there were.",
+   "next": "Ask: out of how many?"
+  },
+  "tell-as-h": {
+   "means": "A line that sounds dangerous can seem to be the hazard.",
+   "next": "Ask whether it is said of the water, wind or ground."
+  },
+  "tell-as-e": {
+   "means": "A line that mentions people or houses can seem to be about who is in the way.",
+   "next": "Ask whether it says where they are, or why they are easily harmed."
+  },
+  "tell-as-v": {
+   "means": "A line about people can seem to name a weakness.",
+   "next": "Ask what makes harm more likely for them."
+  },
+  "tell-as-c": {
+   "means": "A line about something built or planned can seem to help.",
+   "next": "Ask whether it makes things better for those there."
+  }
+ },
+ "tasks": {
+  "chances-and-shares": {
+   "title": "Chances and shares",
+   "about": "This checks that you can work with yearly chances and shares."
+  },
+  "which-part-of-risk": {
+   "title": "Which part of risk?",
+   "about": "This checks that you can tell hazard, exposure, vulnerability and capacity apart."
+  },
+  "best-first-step": {
+   "title": "Best first step",
+   "materials": "paper and pencil",
+   "setup": "The place: {o}.\nThere is money for one thing this year: {m}.",
+   "say": "1. Write four short lines: hazard, exposure, vulnerability, capacity.\n2. Which of the four can people change here, and which not?\n3. Choose one step and give your reason.\n4. Compare one way to see it:\n{a}\n5. Who might be forgotten by your step? Add one sentence for them.",
+   "watch": [
+    {
+     "see": "If you want to stop the storm:",
+     "means": "The hazard can seldom be changed.",
+     "next": "Look at the other three."
+    },
+    {
+     "see": "If you choose what you can see, such as a wall:",
+     "means": "Quiet things such as drills and lists save lives too.",
+     "next": "Ask how many people each one reaches."
+    },
+    {
+     "see": "If the subject makes you uneasy:",
+     "means": "Knowing one safe place and one way there helps.",
+     "next": "Plan these two things on a calm day."
+    }
+   ],
+   "safety": "Use paper only. In a real flood, stay out of moving water, on foot and by car. Go to higher ground and follow the local warning.",
+   "values": {
+    "the shelter saves more lives sooner; the wall protects houses but may be topped": "The shelter saves more lives sooner. The wall protects houses, but water may pour over it.",
+    "the school: many children under one weak roof": "Choose the school, because many children sit under one weak roof.",
+    "without houses there the water harms nobody, but the six families must agree and be paid fairly": "With no houses there, the water harms nobody. The six families must agree and be paid fairly.",
+    "the visits: most who die in heat are old and alone": "Choose the visits, because many who die in heat are old and alone.",
+    "sensors and a drill; in the long run, no new houses there": "Choose sensors and a drill, and in the long run no new houses there.",
+    "trust first: a loud alarm that nobody heeds is worth little": "Win back trust first, because a loud alarm that nobody heeds is worth little."
+   }
+  },
+  "mend-the-disaster-claim": {
+   "title": "Mend the headline",
+   "materials": "paper and pencil",
+   "setup": "A headline or a neighbor says:\n“{x}”",
+   "say": "1. Which of the four parts does it see, and which does it leave out?\n2. What would you ask before you believe it? Then compare:\n{e}\n3. Write it again so that it is fair to those who were hit.\n4. What could somebody do better next time because of your version?",
+   "watch": [
+    {
+     "see": "If you put all the blame on one side:",
+     "means": "Several things came together.",
+     "next": "Name two of the four parts."
+    },
+    {
+     "see": "If you find the claim heartless:",
+     "means": "A fact will show why better than a feeling.",
+     "next": "Ask who had how much choice."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the storm is nature; houses, warnings and shelters are made by people": "The storm is nature; houses, warnings and shelters are made by people.",
+    "the chance next year is again 1 %": "The chance next year is again 1 %.",
+    "Haiti 2010, 7.0, more than 100,000 dead; Chile 2010, 8.8, 525": "Haiti 2010, 7.0, more than 100,000 dead; Chile 2010, 8.8, 525.",
+    "often the safe land is too dear or work is only there; ask who had a choice": "Often the safe land is too dear or work is only there; ask who had a choice.",
+    "first ask how many people were exposed": "First ask how many people were exposed.",
+    "fear follows pictures and habit, not only chances": "Fear follows pictures and habit, not only chances.",
+    "safer, but if more houses are then built there, a break harms more people": "Safer, but if more houses are then built there, a break harms more people."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the chance this year? Tap one. Then tap the check mark.",
+  "num.i1.why": "The river does not remember last year.",
+  "num.i2": "What is the chance this year? Tap one. Then tap the check mark.",
+  "num.i2.why": "It is the same as in any year.",
+  "num.i3": "What is its chance in one year? Tap one. Then tap the check mark.",
+  "num.i3.why": "A 50-year flood means 1 chance in 50.",
+  "num.i4": "What is its chance in one year? Tap one. Then tap the check mark.",
+  "num.i4.why": "A 10-year flood means 1 chance in 10.",
+  "num.i5": "What is it called? Tap one. Then tap the check mark.",
+  "num.i5.why": "0.2 % is 1 chance in 500.",
+  "num.i6": "What is the chance that it stays away two years in a row? Tap one. Then tap the check mark.",
+  "num.i6.why": "0.5 × 0.5 = 0.25.",
+  "num.i7": "What is the chance of at least one? Tap one. Then tap the check mark.",
+  "num.i7.why": "0.99 multiplied by itself thirty times is about 0.74, which leaves 26 %.",
+  "num.i8": "Is it certain within 100 years? Tap one. Then tap the check mark.",
+  "num.i8.why": "0.99 multiplied by itself a hundred times is about 0.37.",
+  "num.i9": "What is the chance that three years pass without it? Tap one. Then tap the check mark.",
+  "num.i9.why": "0.9 × 0.9 × 0.9 = 0.729.",
+  "num.i10": "Which one was hit harder for its size? Tap one. Then tap the check mark.",
+  "num.i10.why": "Town A lost 2 % of its houses and town B 0.5 %.",
+  "num.i11": "Which one was deadlier for those in its way? Tap one. Then tap the check mark.",
+  "num.i11.why": "Of every 1,000 exposed, 3 died in storm 1 and 0.5 in storm 2.",
+  "num.i12": "Which one is likely to kill more? Tap one. Then tap the check mark.",
+  "num.i12.why": "In 2010 the weaker quake in Haiti killed far more than the stronger one in Chile.",
+  "num.i13": "Where is the risk higher? Tap one. Then tap the check mark.",
+  "num.i13.why": "The storm is equal, but the capacity is not.",
+  "num.i14": "How large is the risk to people there? Tap one. Then tap the check mark.",
+  "num.i14.why": "Nobody is exposed.",
+  "num.i15": "What share cannot? Tap one. Then tap the check mark.",
+  "num.i15.why": "100 of 500 people cannot reach it.",
+  "num.i16": "How many have no place now? Tap one. Then tap the check mark.",
+  "num.i16.why": "1,300 − 800 = 500, because exposure has grown.",
+  "num.i17": "After how many years is it paid for? Tap one. Then tap the check mark.",
+  "num.i17.why": "2,000,000 ÷ 250,000 = 8.",
+  "num.i18": "How much is that per year, on average? Tap one. Then tap the check mark.",
+  "num.i18.why": "1 % of 10 million is 100,000.",
+  "num.i19": "How much is that per year, on average? Tap one. Then tap the check mark.",
+  "num.i19.why": "5,000,000 ÷ 50 = 100,000.",
+  "num.i20": "By how much does the yearly chance fall? Tap one. Then tap the check mark.",
+  "num.i20.why": "4 − 1 = 3 points, which is three quarters less.",
+  "num.i21": "How did the exposure change? Tap one. Then tap the check mark.",
+  "num.i21.why": "600 ÷ 200 = 3.",
+  "num.i22": "What do you do? Tap one. Then tap the check mark.",
+  "num.i22.why": "It does not take much water to knock a person down.",
+  "num.i23": "What does the driver do? Tap one. Then tap the check mark.",
+  "num.i23.why": "You cannot see how deep it is, or whether the road is still there.",
+  "num.i24": "How many hours until the warning level? Tap one. Then tap the check mark.",
+  "num.i24.why": "0.9 m are left, and 0.9 ÷ 0.3 = 3.",
+  "num.i25": "Is there time for there, back and there again? Tap one. Then tap the check mark.",
+  "num.i25.why": "It takes three trips of 45 minutes, and there are only 120 minutes.",
+  "num.i26": "What guides the fear? Tap one. Then tap the check mark.",
+  "num.i26.why": "Rare but vivid things frighten more.",
+  "num.i27": "What has changed most likely? Tap one. Then tap the check mark.",
+  "num.i27.why": "The height was the same.",
+  "num.i28": "What is the danger in that? Tap one. Then tap the check mark.",
+  "num.i28.why": "Trust is part of being prepared.",
+  "num.i29": "Where will it take longer to recover? Tap one. Then tap the check mark.",
+  "num.i29.why": "The water is equal, but the means are not.",
+  "num.i30": "What explains it best? Tap one. Then tap the check mark.",
+  "num.i30.why": "Far more people live there today, so something else protects them.",
+  "tell": "Which part of the risk does this describe? Tap one. Then tap the check mark.",
+  "tell.h": "What nature or technology can do: its kind, strength and frequency.",
+  "tell.e": "Who and what is in the way of it.",
+  "tell.v": "Why those who are there are easily harmed.",
+  "tell.c": "What people have or do that helps them cope.",
+  "tell.r1": "It tells how strong and fast the water can be.",
+  "tell.r2": "It tells how strong the wind can be, and when.",
+  "tell.r3": "It tells what the ground can do.",
+  "tell.r4": "It tells how often frost comes.",
+  "tell.r5": "It tells where lightning strikes often.",
+  "tell.r6": "It tells what the slope can do.",
+  "tell.r7": "It tells how often the volcano erupts.",
+  "tell.r8": "It tells how high the sea can push.",
+  "tell.r9": "It tells who is in the way.",
+  "tell.r10": "It tells what is in the way.",
+  "tell.r11": "It tells that many people are in the way at that time.",
+  "tell.r12": "It tells that the pumps are in the way of the river.",
+  "tell.r13": "It tells that more of the city is within reach.",
+  "tell.r14": "It tells what stands near the danger.",
+  "tell.r15": "It tells that the number in the way changes with the hour.",
+  "tell.r16": "It tells what stands in the way now.",
+  "tell.r17": "Such walls fall easily.",
+  "tell.r18": "It is hard for them to get out.",
+  "tell.r19": "A small loss hits them hard.",
+  "tell.r20": "Half of them learn of it too late.",
+  "tell.r21": "They cannot leave.",
+  "tell.r22": "The wind lifts such roofs easily.",
+  "tell.r23": "They cannot get out fast.",
+  "tell.r24": "They do not know of the danger.",
+  "tell.r25": "Practice helps people act.",
+  "tell.r26": "It gives everybody a safe place.",
+  "tell.r27": "The warning misses nobody.",
+  "tell.r28": "Money kept aside makes recovery faster.",
+  "tell.r29": "Help is planned before it is needed.",
+  "tell.r30": "Strong houses are more likely to stand.",
+  "tell.r31": "Practice makes the body remember.",
+  "tell.r32": "The marsh gives the river room."
+ }
+}

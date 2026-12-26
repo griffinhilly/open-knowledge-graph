@@ -1,0 +1,188 @@
+{
+  "title": "Three ways to judge a case",
+  "intro": "You are learning to compare three starting points: results, what is owed and good character.",
+  "errors": {
+    "taken-for-results": {
+      "means": "Every fact has some result, so any news can seem to be about results.",
+      "next": "Ask: does the news change how anybody fares afterward?"
+    },
+    "taken-for-duty": {
+      "means": "Serious news can sound like something a duty must answer.",
+      "next": "Ask: is there a promise, a consent, a right or a rule in the news?"
+    },
+    "taken-for-character": {
+      "means": "The news is about a person, so it can seem to be about character.",
+      "next": "Ask: does it tell what this person is like, or why they do it?"
+    },
+    "taken-for-both-same": {
+      "means": "Two people speak about one case, and that can sound like full agreement.",
+      "next": "Ask first: would both do the same? Then compare only the reasons."
+    },
+    "taken-for-other-reason": {
+      "means": "The reasons sound different, and you may stop there.",
+      "next": "Ask: would both do the same? Do both look at results, at duty or at character?"
+    },
+    "taken-for-other-verdict": {
+      "means": "Different reasons can sound like a quarrel about what to do.",
+      "next": "Ask: what happens tomorrow if each gets their way?"
+    }
+  },
+  "tasks": {
+    "one-fact-changes": {
+      "title": "One fact changes",
+      "about": "This checks whether you can tell which view a new fact matters to most."
+    },
+    "same-answer-same-reason": {
+      "title": "Same answer, same reason?",
+      "about": "This checks whether you can compare both the verdicts and the reasons."
+    },
+    "turn-one-screw": {
+      "title": "Change one fact",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The case: {c}",
+      "say": "Make a table with rows for results, duty and character.\nIn the first column, write what each view says, and why.\nThen change one fact at a time. Start from the first case each time:\n{f}\nMark the row that changes most.\nCompare:\n{x}\nCan you invent a change that moves all three?",
+      "watch": [
+        {
+          "see": "If all three rows said the same at first:",
+          "means": "That is common.",
+          "next": "Go on to the changes. That is where the views part."
+        },
+        {
+          "see": "If one row never moved:",
+          "means": "You may have made that view too stiff.",
+          "next": "Ask what fact this view would have to take seriously."
+        },
+        {
+          "see": "If a view sounds silly in your table:",
+          "means": "It has not been told well yet.",
+          "next": "Write the field again so that a holder would nod."
+        },
+        {
+          "see": "If you want to know which row is right:",
+          "means": "The table shows what each view sees, not who wins.",
+          "next": "Write which view you listened to first, and what it misses."
+        }
+      ],
+      "values": {
+        "the owner had thrown it away\nthe way there takes three hours\nyou would do it only for the reward": "1. The owner had thrown it away.\n2. The way there takes three hours.\n3. You would do it only for the reward.",
+        "1 the right is gone; duty moves\n2 costs grow; results move\n3 the motive shows; character moves": "1. The right is gone, so duty moves.\n2. Costs grow, so results move.\n3. The motive shows, so character moves.",
+        "she sings tomorrow before a hundred people\nyou had promised to be honest\nyou often say nice things to be liked": "1. The friend sings tomorrow before a hundred people.\n2. You had promised to be honest.\n3. You often say nice things to be liked.",
+        "1 results move, both ways\n2 duty grows firmer\n3 character has something to say": "1. Results move, both ways.\n2. Duty grows firmer.\n3. Character has something to say.",
+        "the other team has noticed it and lets it pass\nit is only a practice game\nyou have just told the little ones to play fair": "1. The other team has noticed and lets it pass.\n2. It is only a practice game.\n3. You have just told the little ones to play fair.",
+        "1 duty may loosen: they consent\n2 results shrink\n3 character: do you do what you preach?": "1. Duty may loosen, because they agree.\n2. Results shrink.\n3. Character: do you do what you preach?",
+        "without water they will be dead by tonight\nthe neighbor has asked that nobody touch the garden\nyou would do it only to be thanked": "1. Without water the flowers will be dead by tonight.\n2. The neighbor has asked that nobody touch the garden.\n3. You would do it only to be thanked.",
+        "1 results weigh heavily; call the neighbor or an adult first\n2 duty and rights speak\n3 character asks why you do it": "1. Results weigh heavily. Call the neighbor or a grown-up first.\n2. Duty and rights speak.\n3. Character asks why you do it."
+      }
+    },
+    "best-friend-worst-spot": {
+      "title": "Best and worst case",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A view: “{v}.”",
+      "say": "Write a small everyday case where this view shines.\nThen write one where it gets into trouble.\nCompare:\n{x}\nWrite the strongest answer a holder could give to the trouble.\nLet another view speak about your second case. What does it see that the first one missed?\nWhat would we lose if nobody held this view?",
+      "watch": [
+        {
+          "see": "If your trouble seems to finish off the view at once:",
+          "means": "Each view has been thought about for a very long time.",
+          "next": "Look for the answer a clever holder would give."
+        },
+        {
+          "see": "If you blamed the holders for the trouble:",
+          "means": "The holders are not the view.",
+          "next": "Write, “The view has difficulty with ...”."
+        },
+        {
+          "see": "If your case needed a disaster:",
+          "means": "Small cases show it just as well.",
+          "next": "Try a promise, a gift, a line or a team."
+        },
+        {
+          "see": "If you find that you use several views:",
+          "means": "Many people do.",
+          "next": "Write how you decide when they disagree."
+        }
+      ],
+      "values": {
+        "strong: no harm is talked away\nweak spot: who can foresee it all?\nanswer: nobody has to be certain; go by what is likely, and use rules of thumb": "Strong: no harm is talked away.\nWeak spot: who can foresee it all?\nAnswer: nobody has to be certain. Go by what is likely, with rules of thumb.",
+        "strong: nobody is sacrificed for a sum\nweak spot: two duties collide\nanswer: then weigh them for this case; the one that gives way still leaves something owed": "Strong: nobody is sacrificed for a sum.\nWeak spot: two duties collide.\nAnswer: weigh them for this case. The one that gives way still leaves something owed.",
+        "strong: it sees more than one single act\nweak spot: which act exactly?\nanswer: words such as honest, cruel, fair and vain tell us a lot": "Strong: it sees more than one single act.\nWeak spot: which act exactly?\nAnswer: words such as honest, cruel, fair and vain tell us a lot.",
+        "strong: it sees the ties between people\nweak spot: and the strangers?\nanswer: care can be learned and widened": "Strong: it sees the ties between people.\nWeak spot: what about strangers?\nAnswer: care can be learned and widened."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "It tells of harm that would follow.",
+    "g1.r2": "Costs and use are results.",
+    "g1.r3": "It weighs how two people fare, today or tomorrow.",
+    "g1.r4": "It is about what will happen.",
+    "g1.r5": "More people gain by it.",
+    "g1.r6": "A gain, and no harm on the other side.",
+    "g1.r7": "Thirty fed people are a result.",
+    "g1.r8": "It is about the neighbor's health.",
+    "g1.r9": "A delay that could do harm.",
+    "g1.r10": "A forecast from the last result.",
+    "g1.r11": "It tells how much would come of it.",
+    "g1.r12": "A harm that follows.",
+    "g1.r13": "Her right and her missing consent.",
+    "g1.r14": "A promise was given.",
+    "g1.r15": "One's word binds, for this view, apart from the mood.",
+    "g1.r16": "Without her yes one may not, says this view.",
+    "g1.r17": "It is owed to the givers to use it so.",
+    "g1.r18": "It is the owner's right.",
+    "g1.r19": "It is no longer his to give.",
+    "g1.r20": "A request that binds, for this view, though no one is hurt.",
+    "g1.r21": "The pages are hers, and her leave is missing.",
+    "g1.r22": "Tim has a claim to it.",
+    "g1.r23": "One cannot sell what is another's.",
+    "g1.r24": "The patient has the right to decide.",
+    "g1.r25": "It shows what moves him.",
+    "g1.r26": "It shows courage.",
+    "g1.r27": "It shows a flatterer.",
+    "g1.r28": "It shows what moves her. The gift itself stays the same.",
+    "g1.r29": "It tells how he works on himself.",
+    "g1.r30": "It tells what kind of person does the work, not how the trip will go.",
+    "g1.r31": "It is vanity in the dress of modesty.",
+    "g1.r32": "It shows a lack of courage.",
+    "g1.r33": "Goodness that has become a habit.",
+    "g1.r34": "It is about the person she is becoming.",
+    "g1.r35": "What he feels toward others counts here.",
+    "g1.r36": "It shows how he gives to others.",
+    "g1": "One new fact comes in. For which view is this the most important news? Tap one. Then tap the check mark.",
+    "g1.r": "the view that looks at what comes of it",
+    "g1.d": "the view that looks at duties, rights and consent",
+    "g1.c": "the view that looks at character",
+    "g2.r1": "Both say yes, and both name her right.",
+    "g2.r2": "Both wait, and both think of how he fares.",
+    "g2.r3": "Both stay out for lack of consent.",
+    "g2.r4": "Both look at what kind of people they would be.",
+    "g2.r5": "Same answer, both for the baby's good.",
+    "g2.r6": "One promise, named twice.",
+    "g2.r7": "Both count who gets fed.",
+    "g2.r8": "Both call on character.",
+    "g2.r9": "Both rest on Lea's right to vote.",
+    "g2.r10": "Both think of the harm to come.",
+    "g2.r11": "One names a right, the other what happens to her.",
+    "g2.r12": "A promise here, a result there.",
+    "g2.r13": "His pain, or what it says about us.",
+    "g2.r14": "Consent for one, danger for the other.",
+    "g2.r15": "Results for one, character for the other.",
+    "g2.r16": "All get home, or all have a claim.",
+    "g2.r17": "Her right, or the better outcome.",
+    "g2.r18": "His right, or being a true friend.",
+    "g2.r19": "Her no, or the trouble that follows.",
+    "g2.r20": "Who we want to be, or how he feels.",
+    "g2.r21": "Back now, or not yet.",
+    "g2.r22": "Friday against Sunday.",
+    "g2.r23": "Speak now, or be silent now.",
+    "g2.r24": "Own up, or let it be.",
+    "g2.r25": "Six rowers or four.",
+    "g2.r26": "Shut or open.",
+    "g2.r27": "Two different winners.",
+    "g2.r28": "No against yes.",
+    "g2.r29": "Both speak of character, and still one speaks and one is silent.",
+    "g2.r30": "Out, or in.",
+    "g2": "Two people judge a case. What do they share? Tap one. Then tap the check mark.",
+    "g2.s": "the verdict and the kind of reason",
+    "g2.v": "the verdict, but not the kind of reason",
+    "g2.x": "not even the verdict"
+  }
+}

@@ -1,0 +1,255 @@
+{
+ "title": "Choosing a group",
+ "intro": "You are learning to count in how many ways a group can be chosen when the order does not matter. Such a choice is called a combination.",
+ "errors": {
+  "counts-each-group-many-times": {
+   "means": "You may have counted as if the order mattered.",
+   "next": "Write one group in all its orders. How often was it counted?"
+  },
+  "multiplies-the-two-numbers": {
+   "means": "Both numbers stand in the task, so multiplying them is tempting.",
+   "next": "Try it with 2 out of 3, and list them."
+  },
+  "divides-by-the-wrong-count": {
+   "means": "The number of orders may be off: a group of 3 has 6 orders, not 3.",
+   "next": "List the orders of one group."
+  },
+  "mixes-up-n-and-r": {
+   "means": "The two numbers may have changed places or meaning.",
+   "next": "Say it aloud: so many taken out of so many."
+  },
+  "leaves-out-one-too-many": {
+   "means": "Your idea may be right, with a number that is one off.",
+   "next": "Check that the taken and the left add up to all."
+  },
+  "takes-nothing-for-no-way": {
+   "means": "Nothing is taken, so it may seem that there is nothing to count.",
+   "next": "Write down the result: an empty hand is one result."
+  },
+  "lists-without-a-plan": {
+   "means": "Without a fixed plan it is easy to list only some.",
+   "next": "Keep the first one fixed, and go through the others."
+  },
+  "forgets-the-condition": {
+   "means": "The number may be right for the task without the condition.",
+   "next": "List a few groups and cross out those that are not allowed."
+  },
+  "takes-away-too-much": {
+   "means": "Something had to go, but less than you took.",
+   "next": "List the groups that fall out."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "Two choices are made, one and then the other.",
+   "next": "Draw it: each first choice goes with all the second ones."
+  },
+  "forgets-a-case": {
+   "means": "One kind of result is easy to overlook.",
+   "next": "Ask: what about none at all, or both at once?"
+  },
+  "lets-one-come-again": {
+   "means": "The same one may have been chosen twice.",
+   "next": "Look for “AA” in your list. Nobody can be chosen twice here."
+  },
+  "thinks-the-order-is-idle": {
+   "means": "The same names occur, or nearly the same.",
+   "next": "Ask: does anything change for somebody if I swap two?"
+  },
+  "thinks-the-order-counts": {
+   "means": "The names do stand in another order.",
+   "next": "Ask: what is noted here, a group or a ranking?"
+  },
+  "overlooks-a-member": {
+   "means": "The two lists may look different at first sight.",
+   "next": "Cross off one name after the other in both lists."
+  }
+ },
+ "tasks": {
+  "one-choice-or-two": {
+   "title": "Same choice or not?",
+   "about": "This checks whether you can tell when the order matters."
+  },
+  "how-many-groups": {
+   "title": "How many groups?",
+   "about": "This checks whether you can work out how many groups there are."
+  },
+  "groups-with-a-catch": {
+   "title": "Groups with a catch",
+   "about": "This checks whether you can count groups when something is special about the task."
+  },
+  "take-two-leave-three": {
+   "title": "Take two, leave three",
+   "materials": "paper and pencil; if you like, five slips of paper",
+   "setup": "{t}\nTwo of them are chosen.",
+   "say": "Write all pairs with first letters, by a plan, so that none is missing or double.\nCompare:\n{x}\nHow many are there? How do you get it from 5 × 4?\nBeside each pair, write the three left over. The first ones:\n{y}\nHow many groups of three are there? Did you have to count again?\nWhy is C(5, 2) = C(5, 3)?\nWhat goes with C(5, 1), and with C(5, 0)?",
+   "watch": [
+    {
+     "see": "If you have fewer than 10:",
+     "means": "Some were skipped.",
+     "next": "First take all pairs with the first letter, then all others with the second."
+    },
+    {
+     "see": "If you have 20:",
+     "means": "Each pair is there twice, AB and BA.",
+     "next": "Cross out one of each two."
+    },
+    {
+     "see": "If C(5, 0) seems to be 0:",
+     "means": "To take none is one way to choose.",
+     "next": "Write what is left: all five, one group."
+    },
+    {
+     "see": "If you do not see where the 5 × 4 comes from:",
+     "means": "Five for the first, four for the second.",
+     "next": "Count how often each pair turns up in it."
+    }
+   ],
+   "values": {
+    "five friends: Ana, Ben, Kim, Leo, Mia": "Five friends: Ana, Ben, Kim, Leo, Mia.",
+    "five fruits: apple, banana, cherry, date, fig": "Five fruits: apple, banana, cherry, date, fig.",
+    "five colors: red, blue, green, white, yellow": "Five colors: red, blue, green, white, yellow.",
+    "five instruments: drum, flute, guitar, harp, violin": "Five instruments: drum, flute, guitar, harp, violin.",
+    "AB, AK, AL, AM, BK, BL, BM, KL, KM, LM": "AB, AK, AL, AM, BK, BL, BM, KL, KM, LM.",
+    "AB, AC, AD, AF, BC, BD, BF, CD, CF, DF": "AB, AC, AD, AF, BC, BD, BF, CD, CF, DF.",
+    "RB, RG, RW, RY, BG, BW, BY, GW, GY, WY": "RB, RG, RW, RY, BG, BW, BY, GW, GY, WY.",
+    "DF, DG, DH, DV, FG, FH, FV, GH, GV, HV": "DF, DG, DH, DV, FG, FH, FV, GH, GV, HV.",
+    "AB–KLM, AK–BLM, AL–BKM, AM–BKL": "AB–KLM, AK–BLM, AL–BKM, AM–BKL.",
+    "AB–CDF, AC–BDF, AD–BCF, AF–BCD": "AB–CDF, AC–BDF, AD–BCF, AF–BCD.",
+    "RB–GWY, RG–BWY, RW–BGY, RY–BGW": "RB–GWY, RG–BWY, RW–BGY, RY–BGW.",
+    "DF–GHV, DG–FHV, DH–FGV, DV–FGH": "DF–GHV, DG–FHV, DH–FGV, DV–FGH."
+   }
+  },
+  "the-triangle-that-adds-itself": {
+   "title": "The growing triangle",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "You have {n} different stickers. You may take none, one, two or all.",
+   "say": "Count the ways to take none, one, two and so on, up to all.\nWrite the numbers in a row. Compare:\n{x}\nThey add up to {s}. Each sticker comes along or stays. How do you get {s} by multiplying?\nWhy is the row the same from both ends?\nAdd one sticker and write the next row. Each number is the sum of two above. Which two?\nThink of groups with the new sticker and without it.",
+   "watch": [
+    {
+     "see": "If your row does not add up to the number:",
+     "means": "One of the counts is off.",
+     "next": "List the groups for this one with letters."
+    },
+    {
+     "see": "If you left out the 1 at the beginning:",
+     "means": "To take none counts too.",
+     "next": "Write “none” as a group of its own."
+    },
+    {
+     "see": "If you do not see the sum in the next row:",
+     "means": "Write the rows one below the other, shifted by half a step.",
+     "next": "Look at the two that stand above."
+    },
+    {
+     "see": "If the reason with the new sticker is hard:",
+     "means": "Take a small case: from 3 to 4 stickers, groups of 2.",
+     "next": "With the new one: 3; without it: 3; together 6."
+    }
+   ],
+   "values": {
+    "1, 4, 6, 4, 1": "1, 4, 6, 4, 1.",
+    "1, 5, 10, 10, 5, 1": "1, 5, 10, 10, 5, 1.",
+    "1, 6, 15, 20, 15, 6, 1": "1, 6, 15, 20, 15, 6, 1.",
+    "1, 3, 3, 1": "1, 3, 3, 1."
+   }
+  }
+ },
+ "lines": {
+  "sam": "Two results have been noted. What do they show? Tap one. Then tap the check mark.",
+  "sam.s": "Only the order of the writing differs, and it does not matter here.",
+  "sam.o": "The order or the job makes the difference.",
+  "sam.m": "At least one member is different.",
+  "sam.r1": "The pizza is the same.",
+  "sam.r2": "The same three help.",
+  "sam.r3": "One can sort them as one likes.",
+  "sam.r4": "The same three are packed.",
+  "sam.r5": "One game.",
+  "sam.r6": "It is mixed anyway.",
+  "sam.r7": "Whoever is through is through.",
+  "sam.r8": "What counts is which numbers were drawn.",
+  "sam.r9": "The same two are gone from the shelf.",
+  "sam.r10": "One and the same line on the paper.",
+  "sam.r11": "The same colors are on it.",
+  "sam.r12": "Now Kim has the gold.",
+  "sam.r13": "Only one of them opens it.",
+  "sam.r14": "The jobs are swapped.",
+  "sam.r15": "The evening begins in another way.",
+  "sam.r16": "These are two different words.",
+  "sam.r17": "The game takes place somewhere else.",
+  "sam.r18": "Another block is at the bottom.",
+  "sam.r19": "Another trip, with another start.",
+  "sam.r20": "Now Leo has the kite.",
+  "sam.r21": "318 and 831 are different numbers.",
+  "sam.r22": "Tess goes first now.",
+  "sam.r23": "Olives have come in for onion.",
+  "sam.r24": "Bea is not Ben.",
+  "sam.r25": "9 has come in for 7.",
+  "sam.r26": "White has come in for blue.",
+  "sam.r27": "Lane 3 has come in for lane 4.",
+  "sam.r28": "12 has come in for 11.",
+  "sam.r29": "Another digit has come in.",
+  "sam.r30": "Boden was not on the first one.",
+  "sam.r31": "Peach has come in for pear.",
+  "sam.r32": "A lute is not a flute.",
+  "sam.r33": "The diary has come in for the atlas.",
+  "cat.i1": "Which one has the same value and is easier to work out? Tap one. Then tap the check mark.",
+  "cat.i1.why": "Taking 8 of 10 means leaving 2 of 10.",
+  "cat.i2": "What is its value? Tap one. Then tap the check mark.",
+  "cat.i2.why": "C(12, 10) has the same value as C(12, 2) = 12 × 11 / 2.",
+  "cat.i3": "How many ways are there to choose nothing out of 9? Tap one. Then tap the check mark.",
+  "cat.i3.why": "Leaving everything is one way to choose.",
+  "cat.i4": "How many ways are there to take all 7 of 7? Tap one. Then tap the check mark.",
+  "cat.i4.why": "There is one full group, in whatever order you write it.",
+  "cat.i5": "How many ways are there to take one of 8? Tap one. Then tap the check mark.",
+  "cat.i5.why": "Each of the eight can be the one.",
+  "cat.i6": "Which list shows all the pairs? Tap one. Then tap the check mark.",
+  "cat.i6.why": "First all with K, then all others with L, and so on: 4 + 3 + 2 + 1.",
+  "cat.i7": "How many groups are possible? Tap one. Then tap the check mark.",
+  "cat.i7.why": "Ana is in; two more are chosen out of the other 5.",
+  "cat.i8": "How many groups are possible? Tap one. Then tap the check mark.",
+  "cat.i8.why": "Choose 3 out of the 5 who are left.",
+  "cat.i9": "How many starting groups are possible? Tap one. Then tap the check mark.",
+  "cat.i9.why": "One place is left, and 5 others can take it.",
+  "cat.i10": "How many pairs are possible? Tap one. Then tap the check mark.",
+  "cat.i10.why": "10 pairs, and one of them, Tom and Tess, falls out.",
+  "cat.i11": "How many ways are there to choose? Tap one. Then tap the check mark.",
+  "cat.i11.why": "6 pairs of poems, and with each of them one of 3 songs.",
+  "cat.i12": "How many meals are possible? Tap one. Then tap the check mark.",
+  "cat.i12.why": "With each soup there are four cakes.",
+  "cat.i13": "In how many ways is at least one of them red? Tap one. Then tap the check mark.",
+  "cat.i13.why": "10 pairs in all, and 3 of them have only blue ones.",
+  "cat.i14": "In how many ways are both of them blue? Tap one. Then tap the check mark.",
+  "cat.i14.why": "2 out of the 3 blue ones.",
+  "cat.i15": "How many games are there? Tap one. Then tap the check mark.",
+  "cat.i15.why": "A game is a pair of teams; Red against Blue is also Blue against Red.",
+  "cat.i16": "How many handshakes is that? Tap one. Then tap the check mark.",
+  "cat.i16.why": "5 + 4 + 3 + 2 + 1.",
+  "cat.i17": "How many choices are there in all? Tap one. Then tap the check mark.",
+  "cat.i17.why": "Each sticker comes along or stays: 2 × 2 × 2 × 2. Or add 1 + 4 + 6 + 4 + 1.",
+  "cat.i18": "How many triangles are there? Tap one. Then tap the check mark.",
+  "cat.i18.why": "Three points make one triangle, in whatever order one names them.",
+  "cat.i19": "How many diagonals are there? Tap one. Then tap the check mark.",
+  "cat.i19.why": "10 pairs of corners, and 5 of these are the sides.",
+  "cat.i20": "How many ways are there to choose the two chairs? Tap one. Then tap the check mark.",
+  "cat.i20.why": "10 pairs, and 4 of them are neighbors.",
+  "cat.i21": "What does this work out? Tap one. Then tap the check mark.",
+  "cat.i21.why": "8 × 7 × 6 lists each group six times, so it is divided by 6.",
+  "cat.i22": "Why is it divided by 3 × 2 × 1? Tap one. Then tap the check mark.",
+  "cat.i22.why": "ABC, ACB, BAC, BCA, CAB, CBA are one group.",
+  "cat.i23": "What has she overlooked? Tap one. Then tap the check mark.",
+  "cat.i23.why": "72 / 2 = 36 pairs.",
+  "cat.i24": "What can he write down at once? Tap one. Then tap the check mark.",
+  "cat.i24.why": "Each pair that is taken leaves a group of four.",
+  "cat.i25": "Why are they equal? Tap one. Then tap the check mark.",
+  "cat.i25.why": "Each choice of two goes with exactly one choice of three: the rest.",
+  "cat.i26": "What does the 6 stand for? Tap one. Then tap the check mark.",
+  "cat.i26.why": "The middle one: r = 2.",
+  "cat.i27": "How many new pairs does this bring? Tap one. Then tap the check mark.",
+  "cat.i27.why": "The new one can go with each of the five; from 10 it becomes 15.",
+  "cat.i28": "Who has more ways to choose? Tap one. Then tap the check mark.",
+  "cat.i28.why": "3 taken, 7 left, or the other way round: 120 each.",
+  "cat.i29": "How many friends are there? Tap one. Then tap the check mark.",
+  "cat.i29.why": "With 5 friends there are 5 × 4 / 2 = 10 pairs.",
+  "cat.i30": "How many pairs of winners are possible? Tap one. Then tap the check mark.",
+  "cat.i30.why": "100 × 99 / 2."
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "topic": "setting-atmosphere-mood-intro",
+ "learner": "self",
+ "understand": {
+  "what": "atmosphere is the feeling that a place gives off in a text",
+  "how": "a writer makes it by choosing details: what is seen, heard, smelled and touched there, and in which words",
+  "any": "any place can have any atmosphere; a sunny beach can threaten, a dark cellar can comfort",
+  "fit": "details that pull the same way build it; one detail that pulls the other way breaks it, or warns the reader",
+  "words": "atmosphere and mood: many books use them for the same thing; some say atmosphere for the place and mood for the whole passage; we do not score the difference"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "says which feeling a described place gives off"
+  },
+  "pick": {
+   "claim": "transfer",
+   "does": "picks the detail that makes a place feel as wanted"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "describes one place twice, with two atmospheres"
+  },
+  "old": {
+   "claim": "explain",
+   "does": "finds in an old text which details do the work"
+  }
+ },
+ "errors": {
+  "air-as-w": {
+   "looks": "chose “welcoming” where it does not fit",
+   "suggests": "the place is bright, pretty or quiet, and that sounds friendly",
+   "next": "ask what the details do: do they take care of somebody, or do they warn?"
+  },
+  "air-as-t": {
+   "looks": "chose “threatening” where it does not fit",
+   "suggests": "it is dark, old or silent, and that sounds like danger",
+   "next": "look for something that could harm; darkness alone is no danger"
+  },
+  "air-as-l": {
+   "looks": "chose “lonely” where it does not fit",
+   "suggests": "nobody is seen there at the moment",
+   "next": "ask whether somebody is missed, or has only just gone out"
+  },
+  "detail-plain": {
+   "looks": "picked a detail that gives no feeling",
+   "suggests": "it is true and could stand in any description",
+   "next": "ask: would the place feel different without this detail?"
+  },
+  "detail-other": {
+   "looks": "picked a detail that pulls the other way",
+   "suggests": "it is vivid, and vivid is not the same as fitting",
+   "next": "say the wanted feeling aloud, then the detail: do they go together?"
+  }
+ },
+ "jobs": {
+  "counterexample": "bright places that threaten and dark ones that comfort, in both games",
+  "find the error": "card one-line-too-many",
+  "new use": "card one-room-two-airs"
+ },
+ "left_out": {
+  "what the place does for the plot": "setting-influence-on-narrative and setting-place-and-time",
+  "the mood of a whole passage": "mood-in-storytelling",
+  "whose nose, whose eyes": "sensory-details-description"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/932 (Poe, The Fall of the House of Usher, opened)",
+  "https://www.gutenberg.org/ebooks/289 (Grahame, The Wind in the Willows, opened)",
+  "https://www.gutenberg.org/ebooks/113 (Burnett, The Secret Garden, opened)",
+  "https://www.gutenberg.org/ebooks/55 (Baum, The Wonderful Wizard of Oz, opened)",
+  "all other passages are our own samples"
+ ],
+ "lines": {
+  "air": "A place in a story. What feeling does it give off? Tap one. Then tap the check mark.",
+  "air.w1": "It is dark, but the blanket and the apples take care of whoever comes.",
+  "air.w2": "The bad weather stays outside. The shared pot draws you in.",
+  "air.w3": "The room is tight, and the laugh makes it friendly.",
+  "air.w4": "The free hook looks as if it had been waiting for a guest.",
+  "air.w5": "Somebody makes room for her unasked.",
+  "air.w6": "The hut is poor, and the bowl says that strangers are thought of.",
+  "air.w7": "The lamp is placed there for those who are still on their way.",
+  "air.w8": "Hospitals can frighten, but here everything is arranged for somebody.",
+  "air.w9": "The free half is an invitation.",
+  "air.w10": "One sees nothing, and yet smell and music lead to people.",
+  "air.w11": "Even the leak has become part of the fun.",
+  "air.w12": "A neat lawn, and it is made for watching.",
+  "air.w13": "The light is no comfort: whoever goes in cannot get out.",
+  "air.w14": "It looks lovely, but the birds have noticed something.",
+  "air.w15": "Pretty flowers behave as if they were staring.",
+  "air.w16": "Barking would be ordinary. The silence means they are ready.",
+  "air.w17": "A party, and the knives are not where they belong.",
+  "air.w18": "The crack is faster than they are. The ice is about to give.",
+  "air.w19": "White is no dark color, but it hides what goes on there.",
+  "air.w20": "The comfort stops, and something seeps in.",
+  "air.w21": "Warmth is pleasant until you ask what is burning.",
+  "air.w22": "Everybody knows what the drum means, except us.",
+  "air.w23": "Somebody takes care of it, and nobody comes to use it.",
+  "air.w24": "Eleven chairs tell of people who no longer sit there.",
+  "air.w25": "It keeps time for nobody.",
+  "air.w26": "The party is over, and everybody has gone home.",
+  "air.w27": "Music without dancers makes the gap plain.",
+  "air.w28": "The unused bed shows who is missing.",
+  "air.w29": "One child has written the names of others who are not there.",
+  "air.w30": "The light is friendly, but nobody plays and nobody reads.",
+  "air.w31": "One guest in the whole house.",
+  "air.w32": "Only the echo plays along.",
+  "air.w33": "Nobody has ever put much into it.",
+  "air.w": "Welcoming: one would like to stay.",
+  "air.t": "Threatening: one is on guard.",
+  "air.l": "Lonely: somebody or something is missing.",
+  "detail.i1": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i1.why": "A pool is a cheerful place. What cannot be seen makes it uneasy.",
+  "detail.i2": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i2.why": "Somebody cares for something here.",
+  "detail.i3": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i3.why": "One hears the clock only when nobody speaks.",
+  "detail.i4": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i4.why": "The sand does something kind for them.",
+  "detail.i5": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i5.why": "The joke turns the fear around.",
+  "detail.i6": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i6.why": "Columns and low voices belong to a church.",
+  "detail.i7": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i7.why": "The promise was never kept.",
+  "detail.i8": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i8.why": "The shirt shows how little room there is, without a number.",
+  "detail.i9": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i9.why": "The echo makes people small.",
+  "detail.i10": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i10.why": "Locks and keys together make you want to begin.",
+  "detail.i11": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i11.why": "Somebody keeps watch.",
+  "detail.i12": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i12.why": "A merry-go-round without light or children should stand still.",
+  "detail.i13": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i13.why": "The danger stays outside, and the door is stronger.",
+  "detail.i14": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i14.why": "One can be alone among a thousand people.",
+  "detail.i15": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i15.why": "The plants act, almost under your eyes.",
+  "detail.i16": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i16.why": "The hand reaches across thousands of years.",
+  "detail.i17": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i17.why": "Whoever has his coat on has finished listening.",
+  "detail.i18": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i18.why": "The joke shows how quiet it is. The cut rope would warn us.",
+  "detail.i19": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i19.why": "A strange rule makes us ask why.",
+  "detail.i20": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i20.why": "Shoes beside a bed say that he will get up.",
+  "detail.i21": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i21.why": "Washing on a line is something everybody knows.",
+  "detail.i22": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i22.why": "The animals avoid the water, so something is wrong with it.",
+  "detail.i23": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i23.why": "The whisper lets us wait too.",
+  "detail.i24": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i24.why": "Even the chairs forbid something.",
+  "detail.i25": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i25.why": "Miners once kept birds because gas killed the birds first.",
+  "detail.i26": "Which detail makes the place feel like that? Tap one. Then tap the check mark.",
+  "detail.i26.why": "Cushions in rank and file forbid sitting down.",
+  "detail.i27": "Which detail does most to make the place feel lifeless? Tap one. Then tap the check mark.",
+  "detail.i27.why": "“Even the grass” says that not one thing was spared.",
+  "detail.i28": "Which detail makes it mysterious? Tap one. Then tap the check mark.",
+  "detail.i28.why": "What is shut in has been kept from somebody.",
+  "detail.i29": "Which words let the wood act against him? Tap one. Then tap the check mark.",
+  "detail.i29.why": "He could trip over logs. Here the logs do it to him.",
+  "detail.i30": "Which word makes the sky weigh on you? Tap one. Then tap the check mark.",
+  "detail.i30.why": "To oppress means to press down. The clouds do not just hang low."
+ },
+ "tasks": [
+  {
+   "id": "what-air-does-it-have",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "air",
+    "groups": {
+     "w": "welcoming: one would like to stay",
+     "t": "threatening: one is on guard",
+     "l": "lonely: somebody or something is missing"
+    },
+    "items": [
+     {
+      "t": "The cellar was dark and smelled of apples, and someone had left a blanket on the bottom step.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rain drummed on the tin roof. Under it, six people passed one pot of soup around.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The shop was so narrow that the owner had to stand up to let you in, and she did, laughing.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In the hall of the old house every hook had a name on it, and there was one free hook.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The bus was full, and still a bag was lifted off a seat before she had asked.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A crooked hut, smoke from the chimney, a bowl of water at the door for passing dogs.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Snow lay up to the windowsill. Behind the glass a lamp stood where it could be seen from the road.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The night nurse had turned the light low and put the chair close to the bed.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The library had one torn armchair, and the cat only ever used half of it.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Fog hid the harbor. From somewhere inside it came the smell of frying onions and a radio.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The tent leaked in one corner. They had put the drum there, and it kept time.",
+      "g": "w",
+      "e": {
+       "t": "air-as-t",
+       "l": "air-as-l"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The lawn had been cut so short that nothing could cross it unseen.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Every door in the bright corridor had a handle on the outside only.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The sea was flat and warm. Within a minute every bird had fled from it.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Sunflowers stood along the path, taller than a man, and all of them had turned to face the house.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The dogs of the village did not bark. They stood up.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The birthday table was laid for nine. All nine knives lay on one side.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The ice groaned under the skates, and a crack ran ahead of them.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Somebody had painted the windows of the school white, from the inside.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The new carpet was soft and thick. It ended a hand’s width before the wall, where the floor was wet.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A warm wind came up the valley. It carried ash.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The market was loud and full of color until the drum began. Then every shutter came down.",
+      "g": "t",
+      "e": {
+       "w": "air-as-w",
+       "l": "air-as-l"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The swing had been oiled. It hung quite still.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "At the long table one plate was set each evening. The other eleven chairs were dusted on Sundays.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The station clock was right to the second. The last train had run in 1974.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Confetti lay in the wet street, and one paper hat.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In the village square the dance floor was swept. The band played for the pigeons.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The lighthouse had two beds. One was made up as tight as a drum and had been for years.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "On the playground all the names on the wall were in one handwriting.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Sun fell through the big window onto a piano with its lid closed and a pile of unopened letters on it.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The hotel had sixty keys on the board. Fifty-nine hung there.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The echo in the gym answered each bounce of the ball, and nobody else did.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "His mailbox was the only one with no scratches around the slot.",
+      "g": "l",
+      "e": {
+       "w": "air-as-w",
+       "t": "air-as-t"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-detail-does-it",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "detail",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A swimming pool at noon. It is to feel threatening.",
+      "a": "At the deep end the bottom could no longer be seen",
+      "no": {
+       "The pool was twenty-five yards long": "detail-plain",
+       "Someone had laid a second towel in the sun, to warm it for a friend": "detail-other"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A prison cell. It is to feel almost cozy.",
+      "a": "On the sill grew three beans in a tin can",
+      "no": {
+       "The cell had a bed and a window": "detail-plain",
+       "The lock could be heard three floors down whenever it turned": "detail-other"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A kitchen in the morning. It is to feel tense.",
+      "a": "The clock was louder than anybody",
+      "no": {
+       "There were four chairs and a table": "detail-plain",
+       "The bread was still warm, and there was honey for everybody": "detail-other"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A desert. It is to feel friendly.",
+      "a": "The sand kept the warmth of the day for their backs",
+      "no": {
+       "Sand reached to the horizon": "detail-plain",
+       "Nothing cast a shadow, and the last tracks were a week old": "detail-other"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A dentist’s waiting room. It is to feel funny.",
+      "a": "The fish in the tank had very bad teeth",
+      "no": {
+       "On the table lay some magazines": "detail-plain",
+       "Behind the door the drill stopped, waited and began again": "detail-other"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A forest. It is to feel holy, like a church.",
+      "a": "The trunks rose like columns, and they lowered their voices",
+      "no": {
+       "There were beeches and some oaks": "detail-plain",
+       "Something small had been caught and eaten beside the path": "detail-other"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A classroom after school. It is to feel sad.",
+      "a": "On the board stood “See you tomorrow” from last June",
+      "no": {
+       "The room was on the second floor": "detail-plain",
+       "Somebody had drawn a cow on the board that danced with the teacher": "detail-other"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A ship’s cabin. It is to feel cramped.",
+      "a": "To put on a shirt he had to open the door",
+      "no": {
+       "The cabin was painted green": "detail-plain",
+       "From the bunk one could count the stars": "detail-other"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A palace. It is to feel cold and proud.",
+      "a": "The guests’ steps came back to them from the ceiling",
+      "no": {
+       "The palace had been built by a king": "detail-plain",
+       "On the throne lay a child’s mitten, still a little damp from the snow": "detail-other"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An attic. It is to feel full of promise.",
+      "a": "One trunk had three locks, and the keys hung beside it",
+      "no": {
+       "Up there stood boxes, an old wardrobe and a table with three legs": "detail-plain",
+       "The dust lay so thick that it ate each step": "detail-other"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A hospital corridor at night. It is to feel safe.",
+      "a": "At each door a small lamp said that somebody was awake",
+      "no": {
+       "The corridor had twenty doors": "detail-plain",
+       "A bed with no one in it rolled a little": "detail-other"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A fairground. It is to feel eerie.",
+      "a": "The merry-go-round turned with its lights off",
+      "no": {
+       "There were eleven stands, a big wheel and a parking lot behind it": "detail-plain",
+       "It smelled of burnt sugar and wet grass": "detail-other"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mountain hut. It is to feel safe from the storm.",
+      "a": "The wind tried the door, and the door did not mind",
+      "no": {
+       "The hut stood at 6,500 feet": "detail-plain",
+       "The lamp began to swing, although nobody had touched it": "detail-other"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A big city street. It is to feel lonely.",
+      "a": "A thousand people walked around her as water goes around a post",
+      "no": {
+       "Cars and buses went by": "detail-plain",
+       "At the corner somebody called her by her name and ran across to hug her": "detail-other"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A greenhouse. It is to feel alive.",
+      "a": "Something had uncurled a new leaf since breakfast",
+      "no": {
+       "It was made of glass and iron": "detail-plain",
+       "In the pots stood labels with names, but no plants": "detail-other"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cave. It is to feel ancient.",
+      "a": "On the wall was a hand, the color of rust, smaller than hers",
+      "no": {
+       "The cave was forty steps deep": "detail-plain",
+       "By the entrance somebody had left a juice box and a bus ticket": "detail-other"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A courtroom. It is to feel hopeless for the accused.",
+      "a": "The judge had already put on his coat",
+      "no": {
+       "The room had wooden benches": "detail-plain",
+       "A bird had got in and was singing on the lamp above the bench": "detail-other"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A lake at dawn. It is to feel peaceful.",
+      "a": "One could hear a fish think",
+      "no": {
+       "The lake was near the village": "detail-plain",
+       "The boat was still tied up, but the rope had been cut halfway through": "detail-other"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A shoe shop. It is to feel mysterious.",
+      "a": "All the shoes in the window were left ones",
+      "no": {
+       "The shop opened at nine": "detail-plain",
+       "The owner hummed a song and offered her a chair by the window": "detail-other"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The room of a sick grandfather. It is to feel hopeful.",
+      "a": "His shoes stood ready beside the bed",
+      "no": {
+       "The bed stood against the wall": "detail-plain",
+       "The calendar still showed March": "detail-other"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A planet far away. It is to feel homelike.",
+      "a": "At six the second moon came up over the washing line",
+      "no": {
+       "It had two moons and thin air": "detail-plain",
+       "Nothing there had ever been given a name by anybody": "detail-other"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A farm in summer. It is to feel worrying.",
+      "a": "The cows kept away from the well",
+      "no": {
+       "There were thirty cows and a barn": "detail-plain",
+       "The hay smelled sweet right up to the road": "detail-other"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A theater before the show. It is to feel excited.",
+      "a": "Behind the curtain somebody whispered “Now?”",
+      "no": {
+       "The seats were numbered": "detail-plain",
+       "The last row had been roped off for years": "detail-other"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum room. It is to feel stern.",
+      "a": "A cord hung before each chair",
+      "no": {
+       "The room held chairs from four centuries": "detail-plain",
+       "One of the guards was asleep and smiling": "detail-other"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An abandoned mine. It is to feel dangerous.",
+      "a": "The canary cage was still there",
+      "no": {
+       "The mine had been closed for years": "detail-plain",
+       "Wild strawberries grew around the entrance": "detail-other"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A living room. It is to feel like a stage where nobody may be loud.",
+      "a": "The cushions stood in line like soldiers",
+      "no": {
+       "There was a sofa and a shelf": "detail-plain",
+       "Crumbs from breakfast lay under the table": "detail-other"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Baum describes Kansas: “The sun had baked the plowed land into a gray mass, with little cracks running through it. Even the grass was not green.”",
+      "a": "that the grass is not green",
+      "no": {
+       "that the land has been plowed": "detail-plain",
+       "that there is sun in this place": "detail-other"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Burnett describes a garden: “It was the sweetest, most mysterious-looking place anyone could imagine. The high walls which shut it in were covered with the leafless stems of climbing roses.”",
+      "a": "that high walls shut it in",
+      "no": {
+       "that the roses have stems": "detail-plain",
+       "that it is called sweet": "detail-other"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Grahame describes a wood: “Twigs crackled under his feet, logs tripped him, funguses on stumps resembled caricatures.”",
+      "a": "“logs tripped him”",
+      "no": {
+       "“under his feet”": "detail-plain",
+       "“on stumps”": "detail-plain"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Poe begins: “During the whole of a dull, dark, and soundless day in the autumn of the year, when the clouds hung oppressively low in the heavens”",
+      "a": "oppressively",
+      "no": {
+       "heavens": "detail-other",
+       "autumn": "detail-plain"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-room-two-airs",
+   "can": "turn",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a bus stop at night",
+      "a": "safe",
+      "b": "threatening"
+     },
+     {
+      "p": "an empty classroom",
+      "a": "full of promise",
+      "b": "sad"
+     },
+     {
+      "p": "a train station",
+      "a": "exciting",
+      "b": "lonely"
+     },
+     {
+      "p": "a garden with a high wall",
+      "a": "peaceful",
+      "b": "shut in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the place: {p} | first time it feels {a}, second time {b}",
+   "ask": "write down six things one can see, hear, smell or touch there | keep the list for both versions | write version one in four sentences; do not use the word {a} | write version two in four sentences; do not use the word {b} | at least two things from the list stand in both versions, in other words | cover one version: could somebody say what it feels like?",
+   "watch": [
+    {
+     "see": "both versions differ only in the weather",
+     "means": "weather is the easiest tool, and not the only one",
+     "next": "keep the weather the same and change a sound"
+    },
+    {
+     "see": "the wanted word stands in the text",
+     "means": "then the reader is told and does not feel it",
+     "next": "cross it out and put one thing there instead"
+    },
+    {
+     "see": "one thing, such as a lamp, does two different jobs",
+     "means": "that is the heart of it: the place is the same, the choice of words is not",
+     "next": "underline the words that turned it round"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-line-too-many",
+   "can": "old",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The path went into the reeds and did not come out. Something splashed, then listened. The mud held her shoe a little longer than it had to. There were ducks, and they were very cute.",
+      "k": "the line with the cute ducks; without it, or with ducks that suddenly fall silent, the swamp stays uneasy",
+      "o": "Poe: “During the whole of a dull, dark, and soundless day in the autumn of the year”",
+      "h": "dull, dark and soundless take away color, light and sound, one after the other"
+     },
+     {
+      "x": "The stove ticked. On the bench there was room for one more, and somebody had already moved over. The soup had been waiting as well. The building regulations date from 1987.",
+      "k": "the line about the building regulations; it gives no feeling; a coat that is hung up for the guest would fit",
+      "o": "Baum: “Banks of gorgeous flowers were on every hand, and birds with rare and brilliant plumage sang and fluttered in the trees and bushes.”",
+      "h": "flowers on every hand, birds that sing and flutter: color, sound and movement everywhere"
+     },
+     {
+      "x": "Nobody had wound the clock since May. Two cups stood in the sink, one of them clean. The dog lay by the door with his nose to the gap. It was going to be a great summer!",
+      "k": "the shout about the great summer; without it one feels who is missing",
+      "o": "Baum: “When Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side.”",
+      "h": "“nothing but” and “on every side” leave her no way out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "three of these four sentences pull the same way: {x}",
+   "ask": "which feeling do the three give? | which sentence breaks it? cross it out | write another sentence that pulls with the rest | compare: {k} | an old text: {o} | which words do the work there, and how? compare: {h}",
+   "watch": [
+    {
+     "see": "you crossed out a line because it is dark or sad",
+     "means": "the question is not whether it is nice, but whether it fits",
+     "next": "name the feeling of the others first"
+    },
+    {
+     "see": "you found a reason to keep the odd line",
+     "means": "a line that breaks the air on purpose can be a joke or a warning",
+     "next": "write what the next sentence would have to do then"
+    },
+    {
+     "see": "you only wrote “it sounds spooky”",
+     "means": "that names the effect",
+     "next": "add the word that causes it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

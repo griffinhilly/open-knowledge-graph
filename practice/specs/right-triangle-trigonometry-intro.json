@@ -1,0 +1,547 @@
+{
+ "topic": "right-triangle-trigonometry-intro",
+ "learner": "self",
+ "understand": {
+  "names": "seen from an acute angle: opposite is the side across, adjacent the short side that touches it, hypotenuse the side across from the right angle",
+  "swap": "seen from the other acute angle, opposite and adjacent change places; the hypotenuse stays",
+  "same": "all right triangles with the same acute angle are similar, so the ratios of their sides are equal",
+  "ratio": "so a ratio depends only on the angle, not on the size",
+  "three": "sine = opposite/hypotenuse, cosine = adjacent/hypotenuse, tangent = opposite/adjacent",
+  "only": "the names need a right angle"
+ },
+ "can": {
+  "names": {
+   "claim": "recognize",
+   "does": "names the side seen from a given angle"
+  },
+  "ratio": {
+   "claim": "produce",
+   "does": "reads sine and cosine from a drawing"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "finds by measuring that the ratio does not depend on the size, and says why"
+  },
+  "claims": {
+   "claim": "explain",
+   "does": "judges what others say about the ratios"
+  }
+ },
+ "errors": {
+  "loses-the-right-angle": {
+   "looks": "names the hypotenuse without looking for the right angle, or misses it",
+   "suggests": "the hypotenuse lies across from the right angle and is the longest side",
+   "next": "where is the right angle?"
+  },
+  "mixes-up-the-two-legs": {
+   "looks": "mixes up opposite and adjacent",
+   "suggests": "the opposite side does not touch the angle",
+   "next": "put a finger on the named angle: which side does it not touch?"
+  },
+  "takes-the-long-side-for-the-neighbor": {
+   "looks": "calls the hypotenuse adjacent because it touches the angle",
+   "suggests": "two sides touch the angle; the longer one is the hypotenuse",
+   "next": "which of the two ends at the right angle?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "opposite-adjacent-hypotenuse",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "opp": "the opposite side",
+     "adj": "the adjacent side",
+     "hyp": "the hypotenuse"
+    },
+    "ask": "side",
+    "items": [
+     {
+      "g": "opp",
+      "t": "Right angle at C. The side BC, seen from A",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "opp",
+      "t": "Right angle at C. The side AC, seen from B",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "opp",
+      "t": "Right angle at P. The side PR, seen from Q",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "opp",
+      "t": "Right angle at Y. The side XY, seen from Z",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "opp",
+      "t": "A ladder leans on a wall. The wall up to its top, seen from the foot of the ladder",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "opp",
+      "t": "A ramp. Its height, seen from the low end",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "opp",
+      "t": "A ladder leans on a wall. The floor from wall to ladder, seen from the top of the ladder",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "opp",
+      "t": "Sides 3, 4, 5. The side 3, seen from the corner where 4 and 5 meet",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "opp",
+      "t": "Sides 5, 12, 13. The side 12, seen from the corner where 5 and 13 meet",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "opp",
+      "t": "A kite on a tight string. Its height above your hand, seen from your hand",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "opp",
+      "t": "A tree and its shadow. The tree, seen from the tip of the shadow",
+      "e": {
+       "adj": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "adj",
+      "t": "Right angle at C. The side AC, seen from A",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "adj",
+      "t": "Right angle at C. The side BC, seen from B",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "adj",
+      "t": "Right angle at P. The side PQ, seen from Q",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "adj",
+      "t": "Right angle at Y. The side YZ, seen from Z",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "adj",
+      "t": "A ladder leans on a wall. The floor from wall to ladder, seen from the foot of the ladder",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "adj",
+      "t": "A ladder leans on a wall. The wall up to its top, seen from the top of the ladder",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "adj",
+      "t": "A ramp. The floor below it, seen from the low end",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "adj",
+      "t": "Sides 3, 4, 5. The side 4, seen from the corner where 4 and 5 meet",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "adj",
+      "t": "Sides 5, 12, 13. The side 5, seen from the corner where 5 and 13 meet",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "adj",
+      "t": "A tree and its shadow. The shadow, seen from its tip",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "adj",
+      "t": "A kite on a tight string. The flat way to the point below it, seen from your hand",
+      "e": {
+       "opp": "mixes-up-the-two-legs",
+       "hyp": "loses-the-right-angle"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "hyp",
+      "t": "Right angle at C. The side AB, seen from A",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "hyp",
+      "t": "Right angle at C. The side AB, seen from B",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "hyp",
+      "t": "Right angle at P. The side QR, seen from R",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "hyp",
+      "t": "Right angle at Y. The side XZ, seen from X",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "hyp",
+      "t": "A ladder leans on a wall. The ladder, seen from its foot",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "hyp",
+      "t": "A ramp. The slanted board, seen from the low end",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "hyp",
+      "t": "Sides 3, 4, 5. The side 5, seen from any of the two acute angles",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "hyp",
+      "t": "Sides 5, 12, 13. The side 13, seen from the smallest angle",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "hyp",
+      "t": "A kite on a tight string. The string, seen from your hand",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "hyp",
+      "t": "A square with a diagonal. The diagonal, seen from one of its ends",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "hyp",
+      "t": "A tree and its shadow. The line from the tip of the shadow to the top, seen from the tip",
+      "e": {
+       "opp": "loses-the-right-angle",
+       "adj": "takes-the-long-side-for-the-neighbor"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ratios-from-a-drawing",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sin",
+     "cos"
+    ]
+   }
+  },
+  {
+   "id": "three-sizes-one-angle",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "30°",
+      "x": "6 cm, 9 cm and 12 cm",
+      "o": "3.5, 5.2 and 6.9 cm",
+      "r": "0.58",
+      "s": "0.50"
+     },
+     {
+      "d": "35°",
+      "x": "5 cm, 10 cm and 15 cm",
+      "o": "3.5, 7.0 and 10.5 cm",
+      "r": "0.70",
+      "s": "0.57"
+     },
+     {
+      "d": "40°",
+      "x": "5 cm, 8 cm and 12 cm",
+      "o": "4.2, 6.7 and 10.1 cm",
+      "r": "0.84",
+      "s": "0.64"
+     },
+     {
+      "d": "50°",
+      "x": "4 cm, 7 cm and 10 cm",
+      "o": "4.8, 8.3 and 11.9 cm",
+      "r": "1.19",
+      "s": "0.77"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a protractor, a pencil, a calculator",
+   "setup": "draw a long flat line and a ray from its left end A at {d}; mark points on the flat line {x} from A; go straight up from each to the ray: three right triangles, one inside the other",
+   "ask": "guess: in which triangle is opposite divided by adjacent the largest? | measure the three upright sides (about {o}) | divide each by its flat side: about {r} each time | measure the slanted sides too and divide opposite by hypotenuse: about {s} | explain with AA why the three triangles are similar, and why the ratios must be equal | what happens to the ratio if you make the angle larger? test one | in which other triangles could you use this number?",
+   "watch": [
+    {
+     "see": "the ratios differ in the second decimal",
+     "means": "you measured to about half a millimeter",
+     "next": "which triangle gives the best value, and why?"
+    },
+    {
+     "see": "the largest triangle is said to have the largest ratio",
+     "means": "both sides have grown by the same number",
+     "next": "divide 2 · 3 by 2 · 5"
+    },
+    {
+     "see": "the slanted side is called adjacent",
+     "means": "it touches the angle, but it is the hypotenuse",
+     "next": "which side lies across from the right angle?"
+    },
+    {
+     "see": "the reason is AA: the right angle and the shared angle",
+     "means": "so each ratio belongs to the angle",
+     "next": "what would you need to know to make a table for all angles?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-right",
+   "can": "claims",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Ann: “My triangle is twice as large, so its sine is twice as large.”",
+      "a": "no: both sides are doubled, the ratio stays"
+     },
+     {
+      "w": "Ben: “BC is the opposite side. That never changes.”",
+      "a": "no: it is opposite A, but adjacent to B"
+     },
+     {
+      "w": "Kim: “I divide the shortest side by the longest in any triangle and look up the angle.”",
+      "a": "no: the names and the table need a right angle"
+     },
+     {
+      "w": "Tom: “Sine can never be more than 1.”",
+      "a": "yes: the hypotenuse is the longest side, so opposite/hypotenuse is less than 1 for an acute angle"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "somebody says:\n{w}",
+   "ask": "draw a right triangle ABC with the right angle at C and sides 3, 4 and 5 cm, and write opposite, adjacent and hypotenuse on it, seen from A | is the speaker right? test it with your triangle | answer in two sentences ({a}) | write a true sentence that sounds almost the same",
+   "watch": [
+    {
+     "see": "the answer is only yes or no",
+     "means": "give the reason with the names of the sides",
+     "next": "which two sides are divided?"
+    },
+    {
+     "see": "the names are written once for both angles",
+     "means": "they belong to one angle",
+     "next": "write them again, seen from B, in another color"
+    },
+    {
+     "see": "a slanted triangle without a right angle is used",
+     "means": "then no side is the hypotenuse",
+     "next": "where is the right angle?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding sides and angles with a calculator": "sine-cosine-tangent-ratios",
+  "exact values": "the two special right triangles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trigonometric_functions"
+ ],
+ "lines": {
+  "side": "Which side is it, seen from the angle that is named? Tap one. Then tap the check mark.",
+  "side.opp": "It lies across from the angle and does not touch it.",
+  "side.adj": "It joins the angle and the right angle.",
+  "side.hyp": "It lies across from the right angle.",
+  "side.w1": "BC does not touch A.",
+  "side.w2": "AC does not touch B.",
+  "side.w3": "PR does not touch Q.",
+  "side.w4": "XY does not touch Z.",
+  "side.w5": "The wall does not touch the foot of the ladder.",
+  "side.w6": "The height stands at the far end.",
+  "side.w7": "The floor does not touch the top.",
+  "side.w8": "The side 3 does not touch this corner.",
+  "side.w9": "The side 12 does not touch this corner.",
+  "side.w10": "The height is measured under the kite, away from your hand.",
+  "side.w11": "The tree stands at the other end of the shadow.",
+  "side.w12": "AC touches A and ends at the right angle.",
+  "side.w13": "BC touches B and ends at the right angle.",
+  "side.w14": "PQ touches Q and ends at the right angle.",
+  "side.w15": "YZ touches Z and ends at the right angle.",
+  "side.w16": "The floor touches the foot and ends at the right angle.",
+  "side.w17": "The wall touches the top and ends at the right angle.",
+  "side.w18": "The floor begins at the low end and runs to the right angle.",
+  "side.w19": "4 touches this corner and is not the longest.",
+  "side.w20": "5 touches this corner and is not the longest.",
+  "side.w21": "The shadow runs from its tip to the right angle at the tree.",
+  "side.w22": "It starts at your hand and ends at the right angle.",
+  "side.w23": "AB does not touch C, where the right angle is.",
+  "side.w24": "From B it is the same side as from A: the longest one.",
+  "side.w25": "QR does not touch P.",
+  "side.w26": "XZ does not touch Y.",
+  "side.w27": "The right angle is between wall and floor. The ladder lies across from it.",
+  "side.w28": "The board lies across from the right angle.",
+  "side.w29": "It is the longest side.",
+  "side.w30": "It is the longest side.",
+  "side.w31": "The right angle is on the ground below the kite.",
+  "side.w32": "The right angle of each half is at the corner across.",
+  "side.w33": "It lies across from the right angle at the foot of the tree."
+ }
+}

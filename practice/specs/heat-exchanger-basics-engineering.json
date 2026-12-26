@@ -1,0 +1,911 @@
+{
+ "topic": "heat-exchanger-basics-engineering",
+ "learner": "self",
+ "understand": {
+  "what": "a heat exchanger lets heat pass from one stream to another through a wall; the two streams do not mix",
+  "way": "heat goes from the warmer to the colder stream, never by itself the other way",
+  "rate": "more heat passes each second with a larger difference in temperature, more surface, and a wall that is thin and conducts well",
+  "fins": "fins and many thin tubes give more surface, above all on the side of the air",
+  "counter": "in counterflow the streams run opposite ways; the difference in temperature stays useful along the whole wall, so it brings over more heat than parallel flow of the same size",
+  "parallel": "in parallel flow both start at the same end; the difference is large at first and shrinks; the cold stream can never leave warmer than the hot one leaves",
+  "limit": "even in counterflow the cold stream cannot get warmer than the hot stream comes in",
+  "cost": "a bigger one brings over more, but costs money, space, weight and pushing power"
+ },
+ "can": {
+  "flow": {
+   "claim": "produce",
+   "does": "reads and reckons temperatures at the ends"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "tells which streams meet and which way the heat goes"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws temperatures along both kinds of flow"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim or a design"
+  }
+ },
+ "errors": {
+  "thinks-they-mix": {
+   "looks": "lets the streams mix",
+   "suggests": "a wall keeps them apart; only heat passes",
+   "next": "what stays on its own side?"
+  },
+  "cold-flows": {
+   "looks": "lets cold travel to the warm side",
+   "suggests": "heat goes from warm to cold",
+   "next": "draw the arrow from warm to cold"
+  },
+  "breaks-the-limit": {
+   "looks": "makes a stream warmer than its source",
+   "suggests": "no stream can pass the hottest one",
+   "next": "what is the highest temperature that comes in?"
+  },
+  "mixes-the-two-flows": {
+   "looks": "takes parallel flow for counterflow",
+   "suggests": "look at which end each stream enters",
+   "next": "draw two arrows"
+  },
+  "forgets-surface-or-difference": {
+   "looks": "leaves out surface, wall or difference",
+   "suggests": "all three count",
+   "next": "which of the three has changed?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "write the two temperatures and subtract",
+   "next": "hot minus cold, at the same end"
+  },
+  "tell-as-exchanger": {
+   "looks": "puts it under heat exchanger, wrongly",
+   "suggests": "there is no wall between two streams that both flow on",
+   "next": "do two streams stay apart, and does heat pass?"
+  },
+  "tell-as-mixing": {
+   "looks": "puts it under mixing, wrongly",
+   "suggests": "the two never touch each other here",
+   "next": "could you get the two apart again at once?"
+  },
+  "tell-as-blocking": {
+   "looks": "puts it under holding heat back, wrongly",
+   "suggests": "here heat is meant to pass",
+   "next": "is the wall there to stop heat or to let it through?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-streams",
+   "can": "flow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Counterflow. Hot water comes in at 80 °C, cold water at 20 °C.",
+      "a": "just under 80 °C",
+      "no": {
+       "about 50 °C": "mixes-the-two-flows",
+       "about 100 °C": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Parallel flow. Equal streams, 80 °C and 20 °C come in.",
+      "a": "50 °C",
+      "no": {
+       "80 °C": "mixes-the-two-flows",
+       "20 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Parallel flow. Equal streams, 60 °C and 10 °C come in.",
+      "a": "35 °C",
+      "no": {
+       "70 °C": "breaks-the-limit",
+       "25 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At one end the hot stream has 70 °C, the cold one 45 °C.",
+      "a": "25 degrees",
+      "no": {
+       "115 degrees": "slips-in-reckoning",
+       "57.5 degrees": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Counterflow, left end: hot 90 °C, cold 60 °C. Right end: hot 50 °C, cold 20 °C.",
+      "a": "It stays 30 degrees",
+      "no": {
+       "It shrinks from 30 to 0": "mixes-the-two-flows",
+       "It grows from 30 to 60": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Parallel flow, at the start: hot 90 °C, cold 20 °C. At the end: hot 60 °C, cold 50 °C.",
+      "a": "It shrinks from 70 to 10",
+      "no": {
+       "It stays 70 degrees": "mixes-the-two-flows",
+       "It grows from 30 to 70": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hot water goes in at 70 °C and out at 40 °C. Cold water of the same amount goes in at 10 °C. Nothing is lost.",
+      "a": "40 °C",
+      "no": {
+       "70 °C": "breaks-the-limit",
+       "30 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Hot oil gives off 500 joules each second. 40 joules escape into the room.",
+      "a": "460 joules",
+      "no": {
+       "540 joules": "slips-in-reckoning",
+       "500 joules": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The hot stream gives 800 joules each second, and 720 arrive in the cold one.",
+      "a": "90 percent",
+      "no": {
+       "80 percent": "slips-in-reckoning",
+       "111 percent": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A plate passes 200 joules each second. A second plate of the same size is added, with the same difference.",
+      "a": "400 joules each second",
+      "no": {
+       "200 joules each second": "forgets-surface-or-difference",
+       "100 joules each second": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A wall passes 300 joules each second at a difference of 30 degrees.",
+      "a": "100 joules each second",
+      "no": {
+       "900 joules each second": "slips-in-reckoning",
+       "300 joules each second": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bare tube has 0.2 square meters of surface. Fins add 1.8 square meters.",
+      "a": "10 times",
+      "no": {
+       "9 times": "slips-in-reckoning",
+       "2 times": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Car radiator: the cooling liquid comes in at 95 °C and leaves at 85 °C.",
+      "a": "into the air",
+      "no": {
+       "into the engine": "cold-flows",
+       "into the metal, to stay there": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The air behind a car radiator is 40 °C warm; before it, 25 °C.",
+      "a": "Heat went from liquid to air",
+      "no": {
+       "Cold went from air to liquid": "cold-flows",
+       "Some liquid got into the air": "thinks-they-mix"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Milk is heated by hot water through thin steel plates.",
+      "a": "Heat only",
+      "no": {
+       "Heat and a little water": "thinks-they-mix",
+       "Nothing at all": "cold-flows"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A radiator is covered with a thick layer of dirt.",
+      "a": "Less passes each second",
+      "no": {
+       "More passes, the wall is thicker": "forgets-surface-or-difference",
+       "As much as before": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A copper wall is replaced by a plastic wall of the same thickness.",
+      "a": "Less passes each second",
+      "no": {
+       "More passes each second": "forgets-surface-or-difference",
+       "It turns round": "cold-flows"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two exchangers of the same size: one runs in parallel, one in counterflow.",
+      "a": "the one in counterflow",
+      "no": {
+       "the one in parallel": "mixes-the-two-flows",
+       "both the same": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cold stream leaves at 65 °C, the hot stream leaves at 45 °C.",
+      "a": "counterflow",
+      "no": {
+       "parallel flow": "mixes-the-two-flows",
+       "that is impossible": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Somebody claims: “Hot water of 60 °C came in, and my cold stream left at 75 °C.”",
+      "a": "That cannot be",
+      "no": {
+       "That is counterflow": "breaks-the-limit",
+       "That needs more fins": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The hot stream comes in at 50 °C, the cold one at 50 °C.",
+      "a": "none",
+      "no": {
+       "as much as the surface allows": "forgets-surface-or-difference",
+       "half of all the heat": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Old air of 21 °C leaves a school. Fresh air of 1 °C comes in and is warmed to 17 °C on the way.",
+      "a": "16",
+      "no": {
+       "4": "slips-in-reckoning",
+       "17": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Old air of 21 °C leaves a school. Fresh air of 1 °C comes in and is warmed to 17 °C on the way.",
+      "a": "80 percent",
+      "no": {
+       "85 percent": "slips-in-reckoning",
+       "20 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Behind a refrigerator hang thin black tubes. They feel warm.",
+      "a": "from the tubes into the room",
+      "no": {
+       "from the room into the tubes": "cold-flows",
+       "from the room into the food": "cold-flows"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The feet of a duck: warm blood runs down right beside cold blood that runs up.",
+      "a": "Heat goes back to the body",
+      "no": {
+       "Cold goes up to the body": "cold-flows",
+       "The two kinds of blood mix": "thinks-they-mix"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "An exchanger is made twice as long.",
+      "a": "The difference shrinks on the way",
+      "no": {
+       "The wall gets thicker": "forgets-surface-or-difference",
+       "Heat gets tired on such a long way": "cold-flows"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The fan of a radiator stops.",
+      "a": "Warm air stays, less heat passes",
+      "no": {
+       "More heat passes, for it is quiet": "forgets-surface-or-difference",
+       "Liquid leaks into the air": "thinks-they-mix"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A plan has 20 thin tubes instead of 1 thick one. The same amount flows.",
+      "a": "more surface",
+      "no": {
+       "a thicker wall": "forgets-surface-or-difference",
+       "a higher starting temperature": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A 100-dollar exchanger wins back 60 percent, a 400-dollar one 70 percent.",
+      "a": "Is 10 percent more worth 300 dollars?",
+      "no": {
+       "Which one has the bigger surface of the two?": "forgets-surface-or-difference",
+       "Which one reaches 110 percent?": "breaks-the-limit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Hot stream 80 °C in, 50 °C out. Cold stream 20 °C in, 65 °C out. Nothing is lost.",
+      "a": "the hot one",
+      "no": {
+       "the cold one": "slips-in-reckoning",
+       "both the same": "forgets-surface-or-difference"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The hot stream gives 90,000 joules in one minute.",
+      "a": "1,500",
+      "no": {
+       "90,000": "forgets-surface-or-difference",
+       "5,400,000": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "exchange-mix-or-block",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "x": "heat passes, the two stay apart",
+     "m": "the two are mixed",
+     "b": "heat is held back"
+    },
+    "items": [
+     {
+      "t": "Cooling liquid runs through thin tubes, and air blows past them.",
+      "g": "x",
+      "w": "r1",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Warm stale air and cold fresh air pass on two sides of thin plates.",
+      "g": "x",
+      "w": "r2",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Warm liquid in a coil behind the refrigerator heats the room air.",
+      "g": "x",
+      "w": "r3",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "River water cools steam through the walls of ten thousand tubes.",
+      "g": "x",
+      "w": "r4",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Milk and hot water run past each other between steel plates.",
+      "g": "x",
+      "w": "r5",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Water from a warm spring heats clean tap water through a copper pipe.",
+      "g": "x",
+      "w": "r6",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Warm blood going down a bird's leg heats cold blood coming up beside it.",
+      "g": "x",
+      "w": "r7",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Hot oil from a machine runs through a pipe with fins in the wind.",
+      "g": "x",
+      "w": "r8",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Water warmed on the roof gives its warmth to the tank through a coil.",
+      "g": "x",
+      "w": "r9",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Used warm water runs down a pipe and warms the cold pipe wound round it.",
+      "g": "x",
+      "w": "r10",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Hot gas in a chimney pipe warms the water that flows around the pipe.",
+      "g": "x",
+      "w": "r11",
+      "e": {
+       "m": "tell-as-mixing",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "A tap lets hot and cold water run into one stream.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Cold milk is poured into warm cocoa.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Warm air from the hall drifts into the cold kitchen through the open door.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "A river runs into a warmer lake.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "A bath is too hot, so a grown-up adds cold water.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Ice cubes melt in lemonade.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Fresh air streams in at an open window and meets the warm air.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Two kinds of paint, one warm and one cold, are stirred in a bucket.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Steam is blown straight into cold water.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "A fan blows cool outdoor air into a warm barn.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "x": "tell-as-exchanger",
+       "b": "tell-as-blocking"
+      }
+     },
+     {
+      "t": "Wool in the wall keeps a house warm.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A foam box keeps lunch cool until noon.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A thermos bottle has an empty space between two walls.",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "Birds fluff up their feathers in winter.",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A thick curtain hangs before the window at night.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A cork mat lies under a hot pot.",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "Snow lies thick on a sleeping plant.",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A sleeping bag is filled with down.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A pipe is wrapped so that the water arrives warm.",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     },
+     {
+      "t": "A double window has gas between its two panes.",
+      "g": "b",
+      "w": "r31",
+      "e": {
+       "x": "tell-as-exchanger",
+       "m": "tell-as-mixing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lines",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "80",
+      "c": "20",
+      "d": "25",
+      "a": "parallel: 60 at the left, 10 at the right; counterflow: 35 at both ends"
+     },
+     {
+      "h": "90",
+      "c": "10",
+      "d": "35",
+      "a": "parallel: 80 at the left, 10 at the right; counterflow: 45 at both ends"
+     },
+     {
+      "h": "60",
+      "c": "20",
+      "d": "15",
+      "a": "parallel: 40 at the left, 10 at the right; counterflow: 25 at both ends"
+     },
+     {
+      "h": "70",
+      "c": "10",
+      "d": "28",
+      "a": "parallel: 60 at the left, 4 at the right; counterflow: 32 at both ends"
+     },
+     {
+      "h": "100",
+      "c": "20",
+      "d": "38",
+      "a": "parallel: 80 at the left, 4 at the right; counterflow: 42 at both ends"
+     }
+    ]
+   },
+   "materials": "squared paper, ruler, two colored pencils",
+   "setup": "draw a wall as a long line, with 10 steps marked along it | hot stream comes in at {h} °C, cold stream at {c} °C; both carry the same amount | in this drawing both change by {d} degrees from one end to the other",
+   "ask": "parallel flow: start both at the left end; draw the hot line falling and the cold line rising | counterflow: let the cold stream come in at the right end | write the difference between the lines at both ends and in the middle | compare: {a} | write one sentence: why does counterflow bring over more heat in the same size?",
+   "watch": [
+    {
+     "see": "the lines cross in your drawing",
+     "means": "then the cold stream would be warmer than the hot one at the same place",
+     "next": "let them come close, but never cross"
+    },
+    {
+     "see": "in counterflow the cold line falls to the right",
+     "means": "that is correct: it comes in at the right and gets warmer on its way to the left",
+     "next": "draw an arrow on each line"
+    },
+    {
+     "see": "you drew straight lines in parallel flow",
+     "means": "real lines are steep at first and then flat, because the difference shrinks",
+     "next": "bend them, and keep the ends"
+    }
+   ],
+   "safety": "paper only; no hot water is needed"
+  },
+  {
+   "id": "mend-the-exchanger",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "In a radiator the hot water flows out into the air.",
+      "e": "only the heat goes out; the water stays in the tubes and comes back"
+     },
+     {
+      "x": "We want a lot of heat to pass, so we make the wall thick and strong.",
+      "e": "thin and well conducting is better, as long as it holds the pressure"
+     },
+     {
+      "x": "With enough surface the cold stream gets hotter than the hot stream was.",
+      "e": "it can come close to the temperature at which the hot stream comes in, never above it"
+     },
+     {
+      "x": "It does not matter which way the streams run.",
+      "e": "in counterflow the same size brings over more heat"
+     },
+     {
+      "x": "Fins make the pipe stronger; that is what they are for.",
+      "e": "they give more surface, so more heat passes to the air"
+     },
+     {
+      "x": "The bigger the exchanger, the better.",
+      "e": "it costs money, space and pushing power; engineers stop where more is not worth it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what is right about it? | draw the wall and both streams, with arrows | mend the sentence | compare: {e} | name one place at home or in a car where you would find it",
+   "watch": [
+    {
+     "see": "you write that cold comes in",
+     "means": "people say so, but the heat goes out",
+     "next": "draw the arrow from warm to cold"
+    },
+    {
+     "see": "you mend it by saying the opposite",
+     "means": "often half of the sentence is right",
+     "next": "keep the right half"
+    },
+    {
+     "see": "you cannot find an example at home",
+     "means": "the back of a refrigerator and the front of a car have one",
+     "next": "name it; do not touch it"
+    }
+   ],
+   "safety": "paper only; tubes behind a refrigerator or in a car can be hot, and fans can start by themselves: look from a distance, touch nothing"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the warmest the cold water could ever get? Tap one. Then tap the check mark.",
+  "num.i1.why": "it leaves where the hot stream comes in",
+  "num.i2": "What do both come close to at the far end? Tap one. Then tap the check mark.",
+  "num.i2.why": "halfway, since the two streams are equal",
+  "num.i3": "What do both come close to at the far end? Tap one. Then tap the check mark.",
+  "num.i3.why": "halfway: 70 ÷ 2",
+  "num.i4": "How large is the difference that drives the heat there? Tap one. Then tap the check mark.",
+  "num.i4.why": "70 − 45",
+  "num.i5": "How does the difference change along the wall? Tap one. Then tap the check mark.",
+  "num.i5.why": "90 − 60 = 30 and 50 − 20 = 30",
+  "num.i6": "How does the difference change along the wall? Tap one. Then tap the check mark.",
+  "num.i6.why": "90 − 20 = 70, but 60 − 50 = 10",
+  "num.i7": "How warm does the cold water leave? Tap one. Then tap the check mark.",
+  "num.i7.why": "it takes up the 30 degrees that the hot water gives: 10 + 30",
+  "num.i8": "How much reaches the water each second? Tap one. Then tap the check mark.",
+  "num.i8.why": "500 − 40",
+  "num.i9": "What share arrives? Tap one. Then tap the check mark.",
+  "num.i9.why": "720 ÷ 800",
+  "num.i10": "How much passes now? Tap one. Then tap the check mark.",
+  "num.i10.why": "twice the surface, twice the heat",
+  "num.i11": "How much at 10 degrees? Tap one. Then tap the check mark.",
+  "num.i11.why": "a third of the difference",
+  "num.i12": "How many times as large is the surface now? Tap one. Then tap the check mark.",
+  "num.i12.why": "2.0 ÷ 0.2",
+  "num.i13": "Where did the heat go? Tap one. Then tap the check mark.",
+  "num.i13.why": "air blows past the fins and carries it off",
+  "num.i14": "What does this show? Tap one. Then tap the check mark.",
+  "num.i14.why": "the air became warmer, so it took up heat",
+  "num.i15": "What gets into the milk? Tap one. Then tap the check mark.",
+  "num.i15.why": "the plates keep the two apart",
+  "num.i16": "What happens to the heat it gives to the air? Tap one. Then tap the check mark.",
+  "num.i16.why": "dirt is one more layer that slows the heat",
+  "num.i17": "What happens to the heat that passes? Tap one. Then tap the check mark.",
+  "num.i17.why": "plastic conducts far worse than copper",
+  "num.i18": "Which one brings over more heat? Tap one. Then tap the check mark.",
+  "num.i18.why": "the difference stays useful along the whole wall",
+  "num.i19": "Which kind of flow is this? Tap one. Then tap the check mark.",
+  "num.i19.why": "only in counterflow can the cold stream leave warmer than the hot one leaves",
+  "num.i20": "What do you say? Tap one. Then tap the check mark.",
+  "num.i20.why": "no stream can get warmer than the hottest one that comes in",
+  "num.i21": "How much heat passes? Tap one. Then tap the check mark.",
+  "num.i21.why": "without a difference nothing drives it",
+  "num.i22": "How many of the 20 degrees were won back? Tap one. Then tap the check mark.",
+  "num.i22.why": "17 − 1",
+  "num.i23": "What share of the 20 degrees was won back? Tap one. Then tap the check mark.",
+  "num.i23.why": "16 ÷ 20",
+  "num.i24": "Which way does the heat go there? Tap one. Then tap the check mark.",
+  "num.i24.why": "the machine carries heat out of the box",
+  "num.i25": "What does this do? Tap one. Then tap the check mark.",
+  "num.i25.why": "it is counterflow: less heat reaches the ice",
+  "num.i26": "Why does it not bring over twice the heat? Tap one. Then tap the check mark.",
+  "num.i26.why": "the longer they run together, the closer the temperatures",
+  "num.i27": "What happens? Tap one. Then tap the check mark.",
+  "num.i27.why": "the difference to the warmed air is smaller",
+  "num.i28": "What is won? Tap one. Then tap the check mark.",
+  "num.i28.why": "many thin tubes have more wall for the same water",
+  "num.i29": "What does an engineer ask? Tap one. Then tap the check mark.",
+  "num.i29.why": "bigger is not always better",
+  "num.i30": "Which stream carries more water each second? Tap one. Then tap the check mark.",
+  "num.i30.why": "the hot one changes by 30 degrees, the cold one by 45, with the same heat",
+  "num.i31": "How many joules is that each second? Tap one. Then tap the check mark.",
+  "num.i31.why": "90,000 ÷ 60",
+  "kind": "What happens here? Tap one. Then tap the check mark.",
+  "kind.x": "a wall lets heat through and keeps the two streams apart",
+  "kind.m": "warm and cold come together in one stream",
+  "kind.b": "the thing is there to slow heat down",
+  "kind.r1": "tubes keep the liquid in",
+  "kind.r2": "heat stays, the stale air goes",
+  "kind.r3": "the liquid never leaves the coil",
+  "kind.r4": "the steam becomes water and stays clean",
+  "kind.r5": "the plates keep the water out",
+  "kind.r6": "the spring water stays outside",
+  "kind.r7": "two vessels, side by side",
+  "kind.r8": "the fins hand the heat to the air",
+  "kind.r9": "the coil keeps them apart",
+  "kind.r10": "the used water stays inside",
+  "kind.r11": "the smoke stays inside the pipe",
+  "kind.r12": "you could not part them again",
+  "kind.r13": "it becomes one drink",
+  "kind.r14": "the air itself moves over",
+  "kind.r15": "one water",
+  "kind.r16": "the two become one",
+  "kind.r17": "the melted ice ends up in the drink",
+  "kind.r18": "it is one room full of air",
+  "kind.r19": "nobody can separate them",
+  "kind.r20": "the steam becomes part of the water",
+  "kind.r21": "the two airs mix",
+  "kind.r22": "still air in the wool slows heat down",
+  "kind.r23": "heat gets in only slowly",
+  "kind.r24": "almost nothing is there to pass heat on",
+  "kind.r25": "more still air between the feathers",
+  "kind.r26": "it slows the way out",
+  "kind.r27": "the table stays cool",
+  "kind.r28": "the air in the snow slows the loss",
+  "kind.r29": "trapped air holds the warmth back",
+  "kind.r30": "here the heat is meant to stay inside",
+  "kind.r31": "the gas passes little heat on"
+ },
+ "jobs": {
+  "number": "two-streams",
+  "find the error": "mend-the-exchanger",
+  "new place": "exchange-mix-or-block"
+ },
+ "left_out": {
+  "insulation": "thermal-insulation-design",
+  "the formula with a mean difference": "too advanced"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Heat_exchanger"
+ ]
+}

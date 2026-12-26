@@ -1,0 +1,167 @@
+{
+ "title": "Surface area of pyramids and cones",
+ "intro": "You are learning how much material covers a solid with a tip.",
+ "errors": {
+  "takes-the-height-for-the-slant-height": {
+   "means": "You used the height straight up where the slant height is needed.",
+   "next": "Find the line that lies on the outside."
+  },
+  "takes-a-part-for-the-whole-surface": {
+   "means": "You counted only some of the faces.",
+   "next": "List the faces one by one and tick each off."
+  },
+  "takes-the-edge-for-the-slant-height": {
+   "means": "You took an edge up to the tip for the slant height.",
+   "next": "Draw the line from the tip to the middle of a side."
+  },
+  "takes-the-slant-height-for-the-height": {
+   "means": "You used the slant height where the height straight up is needed.",
+   "next": "Find the line that stands at a right angle to the base."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "counts-a-face-that-is-not-there": {
+   "means": "You counted a face that is missing or hidden.",
+   "next": "Ask of each face whether you could touch it."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "means": "You scaled an area or a volume like a length.",
+   "next": "Count how many lengths are multiplied in the formula."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "forgets-to-check-the-slant-height": {
+   "means": "These lengths cannot belong to one cone.",
+   "next": "Check that the slant height is longer than the radius and the height."
+  }
+ },
+ "tasks": {
+  "square-and-four-triangles": {
+   "title": "A square and four triangles",
+   "about": "This checks that you can find the surface of a pyramid with a square base."
+  },
+  "all-around-to-the-tip": {
+   "title": "All around to the tip",
+   "about": "This checks that you can find surfaces of cones and pyramids."
+  },
+  "which-height-which-faces": {
+   "title": "Which height, which faces",
+   "about": "This checks that you use the right height, count the right faces and find slips."
+  },
+  "roll-a-cone": {
+   "title": "Roll a cone",
+   "materials": "paper, a compass, a protractor, a ruler, round-tip scissors, tape",
+   "setup": "Draw a circle with a radius of {l} cm. Cut out a sector with an angle of {a}.",
+   "say": "1. Guess: wider or narrower than a cone from half a disk?\n2. Roll the sector edge to edge and tape it.\n3. Measure the radius of the base and the height. Check: about {r} cm and {h} cm.\n4. Find the {l} cm on the cone.\n5. Is {r}² + {h}² nearly {l}²?\n6. Compare the sector's arc with the way around the base.\n7. Calculate the side, π × {r} × {l}, about {m} square cm. Compare with the sector's area.",
+   "watch": [
+    {
+     "see": "If the cone is not round at the bottom:",
+     "means": "Paper bends more easily after it was pulled over a table edge.",
+     "next": "Roll it by hand first, then tape."
+    },
+    {
+     "see": "If you take the {l} cm for the height:",
+     "means": "They lie along the outside.",
+     "next": "Hold a ruler straight up beside the cone."
+    },
+    {
+     "see": "If the radius is smaller than the one given:",
+     "means": "The edges overlap.",
+     "next": "Tape them edge to edge."
+    },
+    {
+     "see": "If your measured numbers fit together:",
+     "means": "A sector and a cone share two lengths: slant height and rim.",
+     "next": "Say what happens to the height when the sector gets wider."
+    }
+   ],
+   "safety": "A compass has a sharp point, so close it when you finish. Cut with scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "sur.i1": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i1.why": "The squares give l² = 9 + 16 = 25.",
+  "sur.i2": "How large is its curved side, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i2.why": "π × 3 × 5. The slant height is 5 cm.",
+  "sur.i3": "How large is its whole surface, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i3.why": "The circle has 25π and the side 45π.",
+  "sur.i4": "How large are its four triangles together? Tap one. Then tap the check mark.",
+  "sur.i4.why": "One triangle has 8 × 6 ÷ 2 = 24, four have 96.",
+  "sur.i5": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "sur.i5.why": "The square has 64 and the four triangles 96.",
+  "sur.i6": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i6.why": "Half a side is 5 cm, and 5² + 12² = 169.",
+  "sur.i7": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "sur.i7.why": "The slant height is 13, so the surface is 100 + 4 × 65.",
+  "sur.i8": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i8.why": "It cuts a face into two right triangles with 3 and 5: 25 − 9 = 16.",
+  "sur.i9": "Which is longer? Tap one. Then tap the check mark.",
+  "sur.i9.why": "It is the hypotenuse of a right triangle, the height is a leg.",
+  "sur.i10": "How much paper is it, in terms of π? Tap one. Then tap the check mark.",
+  "sur.i10.why": "Only the side counts, which is π × 7 × 20.",
+  "sur.i11": "How many faces does it have? Tap one. Then tap the check mark.",
+  "sur.i11.why": "5 triangles and one base.",
+  "sur.i12": "Which shape is it? Tap one. Then tap the check mark.",
+  "sur.i12.why": "All points of the rim are equally far from the tip, so the edge is an arc.",
+  "sur.i13": "What is the radius of this sector? Tap one. Then tap the check mark.",
+  "sur.i13.why": "The tip becomes the center, and the rim is one slant height away.",
+  "sur.i14": "What is the arc of this sector as long as? Tap one. Then tap the check mark.",
+  "sur.i14.why": "The arc was the rim of the cone: 2πr.",
+  "sur.i15": "What is the radius of its base? Tap one. Then tap the check mark.",
+  "sur.i15.why": "The arc is 10π cm long, so 2πr = 10π and r is 5.",
+  "sur.i16": "How long is its slant height? Tap one. Then tap the check mark.",
+  "sur.i16.why": "Since π × 6 × l = 60π, the slant height is 10.",
+  "sur.i17": "What happens to its curved side? Tap one. Then tap the check mark.",
+  "sur.i17.why": "πrl has l once.",
+  "sur.i18": "What happens to its whole surface? Tap one. Then tap the check mark.",
+  "sur.i18.why": "The curved side doubles, the circle stays.",
+  "sur.i19": "How large is the outside, floor included? Tap one. Then tap the check mark.",
+  "sur.i19.why": "The floor is 36, the walls 96 and the roof 60.",
+  "sur.i20": "How large is its surface? Tap one. Then tap the check mark.",
+  "sur.i20.why": "The base is one of the four triangles.",
+  "sur.i21": "What do you count at the top? Tap one. Then tap the check mark.",
+  "sur.i21.why": "All faces meet in the tip.",
+  "sur.i22": "Which formula gives the whole surface? Tap one. Then tap the check mark.",
+  "sur.i22.why": "One base, and triangles with half of side × slant height each.",
+  "sur.i23": "What do you leave out? Tap one. Then tap the check mark.",
+  "sur.i23.why": "Nobody sees the bottom, and no brush gets there.",
+  "sur.i24": "How much roof is to be covered? Tap one. Then tap the check mark.",
+  "sur.i24.why": "4 × 8 × 5 ÷ 2.",
+  "sur.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i25.why": "The side needs the slant height 10, which gives 60π + 36π = 96π.",
+  "sur.i26": "What is true? Tap one. Then tap the check mark.",
+  "sur.i26.why": "π × 5 × 13 = 65π, and the circle has 25π.",
+  "sur.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i27.why": "A triangle is half of side × height: 21. SA = 36 + 84 = 120.",
+  "sur.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sur.i28.why": "From the middle of the base to a side is 5, not 10, so l is 13.",
+  "sur.i29": "Do all four triangles have the same slant height? Tap one. Then tap the check mark.",
+  "sur.i29.why": "The tip is 3 away from the long sides and 5 from the short ones, seen from above.",
+  "sur.i30": "What is wrong with it? Tap one. Then tap the check mark.",
+  "sur.i30.why": "With l² = h² + r² the height is 0, so the slant height must be longer than the radius."
+ }
+}

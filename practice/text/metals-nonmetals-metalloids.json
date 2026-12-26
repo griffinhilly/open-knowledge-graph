@@ -1,0 +1,228 @@
+{
+ "title": "Metals, nonmetals and metalloids",
+ "intro": "You are learning how chemists sort the elements into three kinds by how they behave. You also learn why one sign alone can mislead you.",
+ "errors": {
+  "fits-the-rule": {
+   "means": "You may have picked an element that obeys the rule.",
+   "next": "Ask whether this element really does something that the rule forbids."
+  },
+  "not-about-it": {
+   "means": "You may have picked something that the rule does not speak about.",
+   "next": "Check first whether it is a metal, a nonmetal or neither."
+  },
+  "one-sign-only": {
+   "means": "You may have decided from one sign.",
+   "next": "Choose a second sign to check, since one can mislead."
+  },
+  "mixes-the-kinds": {
+   "means": "You may have taken one kind of element for another.",
+   "next": "Ask whether it carries current well, and on which side of the staircase it stands."
+  },
+  "tell-as-m": {
+   "means": "You may have chosen “a metal” because of a shine or a gray color.",
+   "next": "Ask whether it bends and whether it carries current well."
+  },
+  "tell-as-n": {
+   "means": "You may have chosen “a nonmetal” because it is liquid or breaks.",
+   "next": "Ask whether it carries any current at all."
+  },
+  "tell-as-s": {
+   "means": "You may have chosen “a metalloid” because of one odd sign, such as being soft or liquid.",
+   "next": "Ask whether its current is small and can be tuned."
+  }
+ },
+ "tasks": {
+  "break-the-rule": {
+   "title": "Break the rule",
+   "about": "This checks that you can find the case that breaks a rule about elements."
+  },
+  "metal-or-not": {
+   "title": "Which kind is it?",
+   "about": "This checks that you can sort an element by its signs."
+  },
+  "build-a-key": {
+   "title": "Build a key",
+   "materials": "paper, a pencil, 10 paper slips and a periodic table in a book or on a screen",
+   "setup": "Write these ten elements on slips, one on each:\n{e}",
+   "say": "1. Write three yes-or-no questions that sort the slips into metals, nonmetals and metalloids.\n2. Use signs, not names or places in the table.\n3. Run every slip through your key.\n4. Test the hard one: {h}.\n5. Compare: {r}. Change one question until it lands right.",
+   "watch": [
+    {
+     "see": "If your first question is about color or weight:",
+     "means": "Both kinds can share those.",
+     "next": "Ask about current, heat or bending."
+    },
+    {
+     "see": "When two kinds land in one pile:",
+     "means": "A sign is missing.",
+     "next": "Ask how much current: a lot, a little or none."
+    },
+    {
+     "see": "If your key works for all ten:",
+     "means": "It may still fail for another element.",
+     "next": "Look up gallium and test it."
+    }
+   ],
+   "safety": "Use paper only. Look the facts up and test nothing with electricity. Never handle mercury or sodium.",
+   "values": {
+    "iron, gold, zinc, tin, neon, oxygen, sulfur, carbon, silicon, mercury": "iron, gold, zinc, tin, neon, oxygen, sulfur, carbon, silicon, mercury",
+    "mercury": "mercury",
+    "a question about “solid” throws it out; ask about current": "a question about “solid” throws it out, so ask about current",
+    "copper, silver, lead, sodium, chlorine, helium, iodine, boron, nickel, nitrogen": "copper, silver, lead, sodium, chlorine, helium, iodine, boron, nickel, nitrogen",
+    "iodine": "iodine",
+    "a question about “shiny” lets it in; ask about current": "a question about “shiny” lets it in with the metals, so ask about current",
+    "calcium, iron, aluminum, argon, bromine, sulfur, germanium, tin, silver, oxygen": "calcium, iron, aluminum, argon, bromine, sulfur, germanium, tin, silver, oxygen",
+    "bromine": "bromine",
+    "“liquid” does not decide; ask about current": "“liquid” does not decide, so ask about current",
+    "gold, zinc, magnesium, hydrogen, neon, sulfur, silicon, copper, lead, iodine": "gold, zinc, magnesium, hydrogen, neon, sulfur, silicon, copper, lead, iodine",
+    "hydrogen": "hydrogen",
+    "its place at the left misleads; it is a gas and carries no current": "its place at the left misleads, since it is a gas and carries no current",
+    "iron, tin, potassium, carbon, chlorine, krypton, arsenic, nickel, silver, nitrogen": "iron, tin, potassium, carbon, chlorine, krypton, arsenic, nickel, silver, nitrogen",
+    "carbon as graphite": "carbon as graphite",
+    "it carries current but crumbles; one question is not enough": "it carries current but crumbles, so one question is not enough"
+   }
+  },
+  "mend-the-metal-claim": {
+   "title": "Mend the claim",
+   "materials": "paper, a pencil and a periodic table to look at",
+   "setup": "A poster says:\n“{x}”",
+   "say": "1. Find one case for which it fails.\n2. Say what is right about the claim.\n3. Compare: {e}.\n4. Write it again with “most”, “some” or a second sign, so that it holds.",
+   "watch": [
+    {
+     "see": "If you throw the whole claim away:",
+     "means": "Most of these claims are nearly right.",
+     "next": "Keep the true part and name the exception."
+    },
+    {
+     "see": "When you find no exception:",
+     "means": "Look at the edges: liquid, soft and light.",
+     "next": "Try mercury, sodium, lithium or hydrogen."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Metalloids are half metal and half nonmetal, mixed together.": "Metalloids are half metal and half nonmetal, mixed together.",
+    "they are pure elements with their own behavior, above all a small, tunable current": "metalloids are pure elements with their own behavior, above all a small, tunable current",
+    "Metals are cold.": "Metals are cold.",
+    "they have the temperature of the room; they carry the heat of your hand away fast": "metals have the temperature of the room, but they carry the heat of your hand away fast",
+    "The staircase is a sharp border.": "The staircase is a sharp border.",
+    "books draw it a little differently; the change is gradual": "books draw it a little differently, since the change is gradual",
+    "Nonmetals are useless and weak.": "Nonmetals are useless and weak.",
+    "oxygen, carbon and nitrogen are in every living thing, and diamond is a nonmetal": "oxygen, carbon and nitrogen are in every living thing, and diamond is a nonmetal",
+    "If it is on the left, it is a metal.": "If it is on the left, it is a metal.",
+    "true for all except hydrogen": "that is true for all except hydrogen",
+    "Metals are heavy.": "Metals are heavy.",
+    "lithium floats on water; aluminum and magnesium are light": "lithium floats on water, and aluminum and magnesium are light"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which element breaks this rule? Tap one. Then tap the check mark.",
+  "num.i1.why": "Mercury is a metal that is liquid, since it melts at −39 °C (−38 °F). Bromine is liquid too, but it is no metal.",
+  "num.i2": "Which element breaks this rule? Tap one. Then tap the check mark.",
+  "num.i2.why": "Sulfur is a yellow solid that melts at 115 °C (239 °F).",
+  "num.i3": "Which element breaks this rule? Tap one. Then tap the check mark.",
+  "num.i3.why": "Sodium is a metal so soft that a knife goes through it.",
+  "num.i4": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i4.why": "Graphite is a form of carbon, a nonmetal, and it carries current.",
+  "num.i5": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Iodine is a nonmetal, yet its crystals have a gray gleam.",
+  "num.i6": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i6.why": "Lithium is a metal about half as dense as water, so it floats as it reacts. Never handle it.",
+  "num.i7": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i7.why": "Copper is a metal, and a magnet does not hold it.",
+  "num.i8": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Gold is a yellow metal, and copper is reddish.",
+  "num.i9": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i9.why": "Gallium is a metal that melts at about 30 °C (86 °F), below body heat.",
+  "num.i10": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i10.why": "Hydrogen stands at the top left and is a nonmetal gas.",
+  "num.i11": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i11.why": "Diamond is carbon, a nonmetal, and is among the hardest substances known.",
+  "num.i12": "Which one breaks it? Tap one. Then tap the check mark.",
+  "num.i12.why": "Bromine is a liquid nonmetal, while water is no element.",
+  "num.i13": "Which element fits both signs? Tap one. Then tap the check mark.",
+  "num.i13.why": "Copper is brown-red and carries current very well, while bromine hardly does.",
+  "num.i14": "Which kind fits best? Tap one. Then tap the check mark.",
+  "num.i14.why": "It shines, but it is brittle and carries only a little current.",
+  "num.i15": "What does that show? Tap one. Then tap the check mark.",
+  "num.i15.why": "Ductile means that it can be pulled into wire.",
+  "num.i16": "Which word describes that? Tap one. Then tap the check mark.",
+  "num.i16.why": "Brittle means that it breaks, while malleable means that it can be flattened.",
+  "num.i17": "Which word describes that? Tap one. Then tap the check mark.",
+  "num.i17.why": "Malleable means that hammering flattens it instead of breaking it.",
+  "num.i18": "Which element is the usual choice? Tap one. Then tap the check mark.",
+  "num.i18.why": "The current in silicon can be tuned, unlike in copper or sulfur.",
+  "num.i19": "Which element is the usual choice? Tap one. Then tap the check mark.",
+  "num.i19.why": "Copper carries current far better than silicon or diamond.",
+  "num.i20": "What follows from that one fact? Tap one. Then tap the check mark.",
+  "num.i20.why": "No metal is a gas at room temperature, but there are 11 gases to choose from.",
+  "num.i21": "What follows from that one fact? Tap one. Then tap the check mark.",
+  "num.i21.why": "Iron, sulfur and silicon are all solids, so this one fact settles nothing.",
+  "num.i22": "What is the best reading? Tap one. Then tap the check mark.",
+  "num.i22.why": "No single test settles the elements on the border.",
+  "num.i23": "What is the best guess? Tap one. Then tap the check mark.",
+  "num.i23.why": "Several signs of a metal point the same way.",
+  "num.i24": "What is the best guess? Tap one. Then tap the check mark.",
+  "num.i24.why": "A gas that takes electrons from sodium is a nonmetal.",
+  "num.i25": "What is the best guess? Tap one. Then tap the check mark.",
+  "num.i25.why": "Silicon, a gray and brittle metalloid, is the usual one in solar cells.",
+  "num.i26": "Why copper below? Tap one. Then tap the check mark.",
+  "num.i26.why": "Metals carry heat quickly, while plastic hardly does.",
+  "num.i27": "Which second test helps most? Tap one. Then tap the check mark.",
+  "num.i27.why": "Current separates metals from shiny crystals better than weight does.",
+  "num.i28": "What does that tell you? Tap one. Then tap the check mark.",
+  "num.i28.why": "All elements left of the staircase are metals, except hydrogen.",
+  "num.i29": "What do they share? Tap one. Then tap the check mark.",
+  "num.i29.why": "One is a nonmetal and the other a metal, so they share only the liquid state.",
+  "num.i30": "What does that show? Tap one. Then tap the check mark.",
+  "num.i30.why": "Going down a column, elements become more like metals.",
+  "num.i31": "What is it really made of? Tap one. Then tap the check mark.",
+  "num.i31.why": "The name is old, and there is no lead in a pencil.",
+  "num.i32": "Why? Tap one. Then tap the check mark.",
+  "num.i32.why": "The first layer that reacts shields the rest.",
+  "tell.r1": "Mercury flows, yet it carries current very well, so it is a metal.",
+  "tell.r2": "Sodium is soft, yet it carries current, so it is a metal. Never handle it.",
+  "tell.r3": "Aluminum foil bends and carries current, so it is a metal.",
+  "tell.r4": "Copper carries current very well, so it is a metal.",
+  "tell.r5": "Gallium melts at about 30 °C (86 °F) and carries current, so it is a metal.",
+  "tell.r6": "Giving electrons away is what metals do.",
+  "tell.r7": "It is malleable, which is a sign of a metal.",
+  "tell.r8": "Lithium is light, but it is a metal.",
+  "tell.r9": "Iron, cobalt and nickel are pulled by magnets, and all three are metals.",
+  "tell.r10": "Gold hammers into leaf and carries current, so it is a metal.",
+  "tell.r11": "Tungsten is a metal with a very high melting point.",
+  "tell.r12": "Aluminum is a metal that a skin of oxide protects.",
+  "tell.r13": "Iodine gleams but hardly carries current, so it is a nonmetal.",
+  "tell.r14": "Bromine is liquid but hardly carries current, so it is a nonmetal.",
+  "tell.r15": "Carbon, in diamond and in pencils, is a nonmetal.",
+  "tell.r16": "Hydrogen stands at the left, but it is a nonmetal gas.",
+  "tell.r17": "Nitrogen is a gas that hardly carries current, so it is a nonmetal.",
+  "tell.r18": "Sulfur hardly carries current, so it is a nonmetal.",
+  "tell.r19": "Chlorine and others in column 17 take electrons, so they are nonmetals.",
+  "tell.r20": "Neon is a gas that forms no bonds, so it is a nonmetal.",
+  "tell.r21": "Oxygen is a gas that takes electrons, so it is a nonmetal.",
+  "tell.r22": "Graphite carries current, but carbon is a nonmetal, so one sign does not decide.",
+  "tell.r23": "Nitrogen shares pairs with hydrogen, so it is a nonmetal.",
+  "tell.r24": "Fluorine takes electrons strongly, so it is a nonmetal.",
+  "tell.r25": "Silicon is the metalloid used in chips and solar cells.",
+  "tell.r26": "Silicon gleams but is brittle, so it is a metalloid.",
+  "tell.r27": "Germanium lies between the kinds, so it is a metalloid.",
+  "tell.r28": "A current that can be tuned marks a semiconductor, here a metalloid.",
+  "tell.r29": "Arsenic borders the staircase and carries some current, so it is a metalloid.",
+  "tell.r30": "Boron is a hard, black element on the border, so it is a metalloid.",
+  "tell.r31": "In metals warmth makes the current less, so this is a metalloid.",
+  "tell.r32": "Tuning by added atoms is what a metalloid allows.",
+  "tell.r33": "Silicon is gray and brittle, so it is a metalloid.",
+  "tell.r34": "An in-between current is the point of a metalloid.",
+  "tell.r35": "Silicon and germanium have these signs, so this is a metalloid.",
+  "tell.r36": "Germanium has number 32 and is a metalloid.",
+  "tell": "Which kind of element is described? Tap one. Then tap the check mark.",
+  "tell.m": "It carries current and heat well and gives electrons away.",
+  "tell.n": "It hardly carries current, or it takes or shares electrons.",
+  "tell.s": "It lies between: shiny but brittle, with a small and tunable current."
+ },
+ "words": {
+  "It flows like water at 20 °C and carries current very well.": "It flows like water at 20 °C (68 °F) and carries current very well.",
+  "Bromine and mercury are the only two liquid elements at 20 °C.": "Bromine and mercury are the only two liquid elements at 20 °C (68 °F)."
+ }
+}

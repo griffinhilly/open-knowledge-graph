@@ -1,0 +1,889 @@
+{
+ "topic": "analytical-writing",
+ "learner": "self",
+ "understand": {
+  "three": "three kinds of statement: a summary says what happens; an observation says how it is made (a word, an order, something left out); an interpretation says what this shows",
+  "claim": "an interpretation needs a reason, and another careful reader might see it differently; that makes it worth writing down",
+  "so": "the question that leads on is “so what?”: the clock is named four times; so what?",
+  "steps": "observe, then say what it does here, then say what it shows",
+  "selects": "choose the few features that help your claim; you need not mention everything",
+  "ratio": "a short quotation, and more words of your own on it",
+  "words": "an interpretation is not a guess: it must fit all the words of the text, also those that do not suit you",
+  "two": "two readings can both be supported; then say which words speak for each"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells summary, observation and interpretation apart"
+  },
+  "supported": {
+   "claim": "explain",
+   "does": "chooses the reading that the words support"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "goes from a detail to its meaning in writing"
+  },
+  "second": {
+   "claim": "transfer",
+   "does": "gives a second reading its best case and decides"
+  }
+ },
+ "errors": {
+  "takes-it-for-summary": {
+   "looks": "takes the statement for a summary",
+   "suggests": "it speaks of what is in the text",
+   "next": "Is it about what happens, or about how it is told or what it shows?"
+  },
+  "takes-it-for-observation": {
+   "looks": "takes the statement for an observation",
+   "suggests": "the detail can be found in the text",
+   "next": "Can one lay a finger on all of it? If a “shows” is left over, it is more."
+  },
+  "takes-it-for-interpretation": {
+   "looks": "takes the statement for an interpretation",
+   "suggests": "it sounds clever or exact",
+   "next": "Could a careful reader deny it? If not, it is no interpretation yet."
+  },
+  "goes-beyond-the-words": {
+   "looks": "chooses a reading that no words support",
+   "suggests": "it would make a good story",
+   "next": "Lay your finger on the words that say it."
+  },
+  "stays-on-the-surface": {
+   "looks": "stops at what everyone sees",
+   "suggests": "it is right and safe",
+   "next": "Ask “so what?” once more."
+  }
+ },
+ "tasks": [
+  {
+   "id": "summary-look-meaning",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "s": "Summary: it says what happens",
+     "o": "Observation: it points at how the text is made",
+     "i": "Interpretation: it says what this shows, and one could argue"
+    },
+    "items": [
+     {
+      "t": "Text: “Lovely,” said Aunt Rosa, and pushed the cake to the far end of the table. Statement: A kind word and a push away from her stand in one sentence.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The clock struck. Nina wrote. The clock struck. Nina wrote. The clock struck. Nina put down her pen. Statement: Time wins against Nina in the end.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: Ben set the table for four. He looked at the plates. Then he took one away. Statement: Ben lays four plates and then removes one.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The dog slept by the door, as on every evening. This evening nobody stepped over him. Statement: The word “evening” comes twice, first with “every” and then with “this.”",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: She folded the letter. She unfolded it. She folded it smaller. Statement: The letter says something that she would like to make smaller.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: The mayor thanked the builders, the bank and the weather. The bridge had been Ida’s idea. Statement: The mayor thanks several people, and we learn whose idea the bridge was.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: My sister packed three books, two sweaters and the key to a house that we had sold. Statement: The key comes last in the list, after the books and the sweaters.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: “I’m not cold,” said Sam. He said it again at the bridge, and at the gate, and at our door. Statement: Sam is cold and too proud to say so.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: The new boy said that he had been everywhere. He asked where the sea was. Statement: A new boy speaks of his travels and asks about the sea.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Grandfather showed us his medals. For much longer, he showed us the box they lay in. Statement: The second sentence gives the box more time than the medals.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Everyone ran to the window. Tim ran to the door. Statement: Tim wants to help, while the others only want to see.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: The clock struck. Nina wrote. The clock struck. Nina wrote. The clock struck. Nina put down her pen. Statement: Nina writes for some time and then stops.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Ben set the table for four. He looked at the plates. Then he took one away. Statement: The text never says who the fourth plate was for.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: “Lovely,” said Aunt Rosa, and pushed the cake to the far end of the table. Statement: Aunt Rosa dislikes the cake but does not want to hurt anyone.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: She folded the letter. She unfolded it. She folded it smaller. Statement: A woman folds a letter, opens it and folds it again.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The mayor thanked the builders, the bank and the weather. The bridge had been Ida’s idea. Statement: Ida’s name is missing from the thanks and stands in the next sentence.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The dog slept by the door, as on every evening. This evening nobody stepped over him. Statement: Somebody who used to come home has not come.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: “I’m not cold,” said Sam. He said it again at the bridge, and at the gate, and at our door. Statement: Sam says on the whole way that he is not cold.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The new boy said that he had been everywhere. He asked where the sea was. Statement: The question stands right behind the claim to have been everywhere.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: My sister packed three books, two sweaters and the key to a house that we had sold. Statement: The sister takes the key in order to keep a piece of home.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: Everyone ran to the window. Tim ran to the door. Statement: The others go to the window and Tim goes to the door.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The clock struck. Nina wrote. The clock struck. Nina wrote. The clock struck. Nina put down her pen. Statement: “The clock struck” comes three times, “Nina wrote” only twice.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Grandfather showed us his medals. For much longer, he showed us the box they lay in. Statement: The box means more to Grandfather than the prizes in it.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: “Lovely,” said Aunt Rosa, and pushed the cake to the far end of the table. Statement: Aunt Rosa praises the cake and moves it away.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: She folded the letter. She unfolded it. She folded it smaller. Statement: All three sentences begin with “She,” and all have a form of “fold.”",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Ben set the table for four. He looked at the plates. Then he took one away. Statement: Ben has not yet got used to somebody being gone.",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: The dog slept by the door, as on every evening. This evening nobody stepped over him. Statement: A dog lies at the door, and nobody steps over him.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: “I’m not cold,” said Sam. He said it again at the bridge, and at the gate, and at our door. Statement: Sam says it four times, and nobody in the text has asked him.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The mayor thanked the builders, the bank and the weather. The bridge had been Ida’s idea. Statement: The text blames the mayor without saying a word of blame.",
+      "g": "i",
+      "w": "i10",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: My sister packed three books, two sweaters and the key to a house that we had sold. Statement: The sister packs books, sweaters and a key.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: Everyone ran to the window. Tim ran to the door. Statement: Both sentences are built alike; only the runner and the place differ.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "s": "takes-it-for-summary",
+       "i": "takes-it-for-interpretation"
+      }
+     },
+     {
+      "t": "Text: The new boy said that he had been everywhere. He asked where the sea was. Statement: The new boy boasts because he feels unsure among the others.",
+      "g": "i",
+      "w": "i11",
+      "e": {
+       "s": "takes-it-for-summary",
+       "o": "takes-it-for-observation"
+      }
+     },
+     {
+      "t": "Text: Grandfather showed us his medals. For much longer, he showed us the box they lay in. Statement: Grandfather shows the children medals and a box.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "o": "takes-it-for-observation",
+       "i": "takes-it-for-interpretation"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-reading",
+   "can": "supported",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "support",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“He counted the stairs, as he always did, and stopped at eleven. There had always been twelve.”",
+      "a": "Something he relied on has changed.",
+      "no": {
+       "He has just moved into a new house by the sea.": "goes-beyond-the-words",
+       "He walks on the stairs and counts them.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The teacher read out the names. After Lea’s she waited a little longer.”",
+      "a": "Lea’s silence matters to the teacher.",
+      "no": {
+       "Lea has moved away because of a quarrel.": "goes-beyond-the-words",
+       "The teacher reads names from a list.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Our house has nine rooms and one warm chair.”",
+      "a": "In this big house there is little comfort.",
+      "no": {
+       "The people in the house have no money for heating at all.": "goes-beyond-the-words",
+       "The house has rooms and a chair.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do …” (Lewis Carroll, 1865)",
+      "a": "She is ready for anything that is not this bank.",
+      "no": {
+       "She does not like her sister and wants to be rid of her.": "goes-beyond-the-words",
+       "She sits on a bank with her sister.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“External heat and cold had little influence on Scrooge.” (Charles Dickens, 1843)",
+      "a": "The cold that counts sits inside him.",
+      "no": {
+       "The weather does not trouble him much, whatever it is.": "stays-on-the-surface",
+       "He owns an extremely warm and expensive coat.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“MARLEY was dead: to begin with. There is no doubt whatever about that.” (Charles Dickens, 1843)",
+      "a": "The story will not leave it at that.",
+      "no": {
+       "Marley is dead when the story starts.": "stays-on-the-surface",
+       "The teller has killed Marley and is hiding it.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I went to the woods because I wished to live deliberately …” (Henry David Thoreau, 1854)",
+      "a": "Life elsewhere seemed to him to go by without being chosen.",
+      "no": {
+       "He had been driven out of his town and had no other place.": "goes-beyond-the-words",
+       "He went to live in the woods.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Text: “They painted the door red. Then they painted it green. In spring they took it out.”",
+      "a": "The door was never what troubled them.",
+      "no": {
+       "The door had two colors before it was gone.": "stays-on-the-surface",
+       "They had to sell the house in spring because of the door.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Somebody writes: “The poem has many words about water.”",
+      "a": "what the water words do in this poem",
+      "no": {
+       "how many words about water there are exactly": "stays-on-the-surface",
+       "what the poet experienced at the sea as a child": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: “The picture shows loneliness.” In the picture there are eleven people at one table, and none looks at another.",
+      "a": "No one looks at anyone.",
+      "no": {
+       "There are eleven people.": "stays-on-the-surface",
+       "The painter surely was a lonely person all through life.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Text: “‘Take your time,’ he said, and looked at the clock.”",
+      "a": "He is in a hurry and hides it badly.",
+      "no": {
+       "He wants to give away the clock.": "goes-beyond-the-words",
+       "He says something and looks at a clock.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Text: “‘Take your time,’ he said, and looked at the clock. ‘The shop is open until nine.’”",
+      "a": "It gets weaker, for he may be checking how much time there is.",
+      "no": {
+       "It stays, as nothing has changed in the first sentence.": "stays-on-the-surface",
+       "It is proven, because shops close at nine.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A quotation takes up nine lines of your page. Your own words on it: one line.",
+      "a": "quote one phrase and write more on it",
+      "no": {
+       "quote three more lines so that it becomes clearer": "stays-on-the-surface",
+       "write more on the life of the author": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Text: “In the photo all are laughing. Mother cut the left edge off.”",
+      "a": "Who or what was at the left edge, and why must it go?",
+      "no": {
+       "How many people are in the photo that was cut?": "stays-on-the-surface",
+       "Which camera did the family own?": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two readers. A: “She is brave.” B: “She is careless.” The text: “She did not look at the sign.”",
+      "a": "other places in the text that show what she knows",
+      "no": {
+       "which of the two words is used more often": "stays-on-the-surface",
+       "what one would do oneself in her place": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Text: “Father hummed while he washed the car. When I came he stopped.”",
+      "a": "Father does not want to be heard.",
+      "no": {
+       "Father hums as long as he is alone by the car.": "stays-on-the-surface",
+       "Father hates music and has always hated it.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want to analyze a bus stop: a bench with bars that divide it into three seats.",
+      "a": "The bars let people sit and keep them from lying down.",
+      "no": {
+       "The bench has two bars, three seats and a coat of gray paint.": "stays-on-the-surface",
+       "The people who made it do not like anybody.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your claim: “The story is about courage.” Your friend says, “Everyone would say that.”",
+      "a": "The story shows that courage can look like silence.",
+      "no": {
+       "The story is really very much about courage.": "stays-on-the-surface",
+       "The story was written by a very courageous person.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Text: a list on the fridge: “Milk. Bread. Call Mom. Bread. Call Mom.”",
+      "a": "The writer keeps putting off the call.",
+      "no": {
+       "The writer has had a quarrel with Mom.": "goes-beyond-the-words",
+       "There are five things on the list.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Text: “The king has a hundred clocks. He asks the gardener what time it is.”",
+      "a": "Owning much does not mean being able to use it.",
+      "no": {
+       "The king has more clocks than the gardener.": "stays-on-the-surface",
+       "The king has broken all of his clocks in anger.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have found six features in a poem. Three of them help your claim.",
+      "a": "Leave them out, but look whether one speaks against it.",
+      "no": {
+       "Put all six of them in, so that nothing at all is missing.": "stays-on-the-surface",
+       "Say that they mean the same as the first three.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You notice that your best detail speaks against your claim.",
+      "a": "change the claim so that the detail fits, too",
+      "no": {
+       "mention the detail but say nothing about it": "stays-on-the-surface",
+       "say that the author has made a mistake": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Text: “The winner stood on the box and looked for her brother in the crowd.”",
+      "a": "She “looked for her brother”: the win is not complete until he sees it.",
+      "no": {
+       "She “looked for her brother”: she turns her eyes to the crowd below her.": "stays-on-the-surface",
+       "She “looked for her brother”: he has always been better than she is.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Text: “It rained on the day we left. It rained on the day we arrived. In between nobody spoke of the weather.”",
+      "a": "They avoid talking about how they feel.",
+      "no": {
+       "The weather was the same on two days.": "stays-on-the-surface",
+       "They had left because of the rain.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A song repeats one line at the end, but leaves out its last word.",
+      "a": "What does the missing word make the listener do?",
+      "no": {
+       "How many times is the line sung before that?": "stays-on-the-surface",
+       "Did the singer forget the word that evening?": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone writes: “The color blue stands for sadness, always and everywhere.”",
+      "a": "What blue does depends on this text.",
+      "no": {
+       "Blue is a color, and sadness is a feeling.": "stays-on-the-surface",
+       "Blue was the favorite color of the author.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Text: “‘We’ll see,’ said Mother. We knew what that meant.”",
+      "a": "Mother has often said it and then not done it.",
+      "no": {
+       "Mother will buy the dog on the next day.": "goes-beyond-the-words",
+       "Mother says that they will see.": "stays-on-the-surface"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Ben set the table for four. He looked at the plates. Then he took one away.”",
+      "a": "The text tells of a loss without naming it.",
+      "no": {
+       "The text tells of a boy and of four plates.": "stays-on-the-surface",
+       "The text tells how Ben’s brother moved out in May.": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You write: “This shows that he is sad.” Your teacher asks: “What shows it?”",
+      "a": "the words from the text to which “this” points",
+      "no": {
+       "a stronger word for “sad,” such as “miserable”": "stays-on-the-surface",
+       "a sentence about what made him sad last year": "goes-beyond-the-words"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your friend’s reading differs from yours. Both of you can point to words.",
+      "a": "name both readings and say which has more support",
+      "no": {
+       "write that everyone may think what they want": "stays-on-the-surface",
+       "write that your friend has not read the text": "goes-beyond-the-words"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "see-does-means",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Old Mr. Finn put on his good jacket to fetch the mail. There was never any mail.”",
+      "f": "the good jacket"
+     },
+     {
+      "t": "“They had built the wall so high that they could no longer see the neighbors’ garden. So they bought a ladder.”",
+      "f": "the ladder"
+     },
+     {
+      "t": "“MARLEY was dead: to begin with. There is no doubt whatever about that.” (Charles Dickens, 1843)",
+      "f": "the words “to begin with”"
+     },
+     {
+      "t": "“No warmth could warm, no wintry weather chill him.” (Charles Dickens on Scrooge, 1843)",
+      "f": "the word “no,” twice"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "text: {t}",
+   "ask": "write three things that you can lay a finger on; one of them may be: {f} | choose the one that surprises you most | write what it does: it makes me think, wait, ask … | write what it shows, and begin with “perhaps” | put this into one paragraph: a short quotation, then at least three sentences of your own | check: could a careful reader disagree? do all the words of the text fit your reading?",
+   "watch": [
+    {
+     "see": "your paragraph tells what happens",
+     "means": "that is a summary",
+     "next": "ask: why is it told like this?"
+    },
+    {
+     "see": "you wrote something about the author’s life",
+     "means": "the text does not say it",
+     "next": "go back to the words"
+    },
+    {
+     "see": "your sentence ends with “which is interesting”",
+     "means": "the thought has only begun",
+     "next": "what exactly is interesting, and why?"
+    },
+    {
+     "see": "you find three meanings",
+     "means": "good",
+     "next": "take the one for which you have the most words"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-other-reading",
+   "can": "second",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“She gave him back the ring in a matchbox.”",
+      "a": "she is angry with him",
+      "b": "she wants to protect the ring"
+     },
+     {
+      "t": "“Every evening the old man told the same story, and every evening it was a little longer.”",
+      "a": "he is losing his memory",
+      "b": "he enjoys telling it more and more"
+     },
+     {
+      "t": "“The class was silent when the teacher came in. On the board stood: 8 x 7 = 54.”",
+      "a": "the class is afraid",
+      "b": "the class is waiting to see whether the teacher notices"
+     },
+     {
+      "t": "“Mira won the race and gave the cup to the girl who came last.”",
+      "a": "Mira is generous",
+      "b": "Mira wants everyone to see how generous she is"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "text: {t}; reading 1: {a}; reading 2: {b}",
+   "ask": "for each reading write down the words that support it | write a paragraph for the reading that you like less, as well as you can | what sentence in the text would decide between them? write such a sentence | now decide, or say why it stays open, and give your reason in three sentences | check: have you invented anything that is not in the text? cross it out",
+   "watch": [
+    {
+     "see": "for one reading you find no words",
+     "means": "then it is a guess",
+     "next": "look for another second reading"
+    },
+    {
+     "see": "you say, “Both are right”",
+     "means": "that can be so",
+     "next": "say which words speak for each"
+    },
+    {
+     "see": "you argue with what you yourself would do",
+     "means": "the text is about somebody else",
+     "next": "quote a word"
+    },
+    {
+     "see": "you have decided at once",
+     "means": "write the other side first, then decide",
+     "next": "it is a good test for your own reading"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ways of reading poems and novels in detail": "literature courses",
+  "claims about living authors or politics": "left out",
+  "explaining a matter to a newcomer": "expository-writing"
+ },
+ "sources": [
+  "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+  "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+  "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+  "quotations checked by script; years of first printing from memory; all other texts our own"
+ ],
+ "lines": {
+  "kind": "What kind of statement is this about the little text?",
+  "kind.s": "it retells an event of the text in other words",
+  "kind.o": "one can lay a finger on it: a word, a number, an order, a gap",
+  "kind.i": "it draws a meaning from the text that is not written there",
+  "kind.o1": "One can lay the word and the push side by side.",
+  "kind.i1": "That is a meaning of the pattern, and one could see it differently.",
+  "kind.s1": "It retells the two actions.",
+  "kind.o2": "Words, counted and quoted.",
+  "kind.i2": "The folding becomes a picture of a wish; others may see only nerves.",
+  "kind.s2": "It gives the content of both sentences.",
+  "kind.o3": "One can see the place in the list.",
+  "kind.i3": "The repeating speaks against his words; that is a conclusion.",
+  "kind.s3": "It tells what he says and asks.",
+  "kind.o4": "“Much longer” stands there.",
+  "kind.i4": "Door and window become two attitudes; that is a reading.",
+  "kind.s4": "It tells the event.",
+  "kind.o5": "A gap can be found by reading; no meaning is drawn yet.",
+  "kind.i5": "It draws a wish from word and movement.",
+  "kind.s5": "The three actions, retold.",
+  "kind.o6": "One can check where the name stands.",
+  "kind.i6": "It is not written; the missing step tells it.",
+  "kind.s6": "It retells his words.",
+  "kind.o7": "It names the order of the sentences.",
+  "kind.i7": "The reason is drawn from the useless key.",
+  "kind.s7": "It retells both sentences.",
+  "kind.o8": "It can be counted.",
+  "kind.i8": "The longer time is the reason; another reader might think of the wood.",
+  "kind.s8": "It tells what she says and does.",
+  "kind.o9": "It can be found word by word.",
+  "kind.i9": "Nothing says so. The plate that is laid and taken away speaks for it.",
+  "kind.s9": "It says what happens.",
+  "kind.o10": "Count the places; look for a question: there is none.",
+  "kind.i10": "That is what the order does, in the eyes of this reader.",
+  "kind.s10": "It lists what goes into the bag.",
+  "kind.o11": "The build can be seen.",
+  "kind.i11": "Why he boasts is not written; one could argue about it.",
+  "kind.s11": "Two events, retold.",
+  "support.i1": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i1.why": "“Always” stands there twice, and it no longer holds.",
+  "support.i2": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i2.why": "The wait is the only thing that is different. Why Lea is silent we do not learn.",
+  "support.i3": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i3.why": "Nine against one: the sentence sets size against warmth. Money is not mentioned.",
+  "support.i4": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i4.why": "Tired of sitting and of doing nothing: the opening makes room for the adventure. Of dislike there is not a word.",
+  "support.i5": "What may one read in the word “external”?",
+  "support.i5.why": "“External” means from outside. It makes us ask about the inside.",
+  "support.i6": "What may one read in “to begin with”?",
+  "support.i6.why": "A beginning asks for something that follows. And who says “no doubt” so loudly makes us doubt.",
+  "support.i7": "What may one read in “deliberately”?",
+  "support.i7.why": "“Deliberately” means on purpose, and “I wished” rules out being driven away.",
+  "support.i8": "Which statement is an interpretation that the words support?",
+  "support.i8.why": "Three tries on one door, and none is enough: that hints at another trouble.",
+  "support.i9": "What is missing for an analysis?",
+  "support.i9.why": "Everyone sees the water. “So what?” has not been asked.",
+  "support.i10": "Which detail supports the claim best?",
+  "support.i10.why": "The eyes carry it. The number makes it stronger but could also mean a party.",
+  "support.i11": "Which claim can you support?",
+  "support.i11.why": "The look contradicts the words.",
+  "support.i12": "Now there is one more sentence. What happens to the claim “He is in a hurry”?",
+  "support.i12.why": "A reading must fit all the words, also the new ones.",
+  "support.i13": "What would you change?",
+  "support.i13.why": "The reader has the text. What they lack is your thought.",
+  "support.i14": "Which question leads to an interpretation?",
+  "support.i14.why": "The cut is the thing that does not fit. There digging pays.",
+  "support.i15": "What decides?",
+  "support.i15.why": "The one sentence fits both. The rest of the text may tip the scale.",
+  "support.i16": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i16.why": "He stops at the very moment when somebody comes. That he hates music does not fit the humming.",
+  "support.i17": "Which statement is an analysis?",
+  "support.i17.why": "It says what a feature does. The next step would be: for whom is this good, and for whom not?",
+  "support.i18": "How can you sharpen it?",
+  "support.i18.why": "Now somebody could disagree, and you have something to show.",
+  "support.i19": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i19.why": "The call is on it twice. Of a quarrel we know nothing.",
+  "support.i20": "What may one read in this?",
+  "support.i20.why": "The contrast between a hundred clocks and the question carries the thought.",
+  "support.i21": "What do you do with the other three?",
+  "support.i21.why": "An analysis chooses. But it does not hide what does not fit.",
+  "support.i22": "What is the right thing to do?",
+  "support.i22.why": "Such details often lead to the better claim.",
+  "support.i23": "Which sentence goes the whole way from detail to meaning?",
+  "support.i23.why": "Quotation, then what it shows. The brother’s skill is invented.",
+  "support.i24": "Which claim could you argue for?",
+  "support.i24.why": "Rain on both days and nobody mentions it: that stands out. “Because” is not in the text.",
+  "support.i25": "Which question leads to an analysis?",
+  "support.i25.why": "We finish the line in our heads. That is an effect one can write about.",
+  "support.i26": "What is wrong with this for an analysis?",
+  "support.i26.why": "In another text blue may be the sky after a storm.",
+  "support.i27": "Which reading goes beyond the plain facts and is still backed by the words? Tap one. Then tap the check mark.",
+  "support.i27.why": "“We knew” points to earlier times.",
+  "support.i28": "Which sentence could stand as the claim of an analysis? Tap one. Then tap the check mark.",
+  "support.i28.why": "It says how the text works, and one can prove it from the plate.",
+  "support.i29": "What is missing?",
+  "support.i29.why": "“This” needs something the reader can look at.",
+  "support.i30": "What do you write?",
+  "support.i30.why": "Several readings are possible, but not all are equally well supported."
+ }
+}

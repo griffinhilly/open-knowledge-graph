@@ -1,0 +1,590 @@
+{
+ "topic": "solving-multi-step-equations",
+ "learner": "self",
+ "understand": {
+  "aim": "x alone on one side; every step keeps the equation true for the same x",
+  "plan": "a plan that always works: parentheses away, like terms together, letters to one side, numbers to the other, divide",
+  "free": "other orders are allowed when both sides are treated alike",
+  "signs": "a minus or a negative number in front changes every sign inside",
+  "end": "x = 0 is a solution; 0 = 5 means no solution; 0 = 0 means every number fits",
+  "test": "put the answer into the first equation"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "solves equations with parentheses and like terms"
+  },
+  "line": {
+   "claim": "recognize",
+   "does": "finds the first wrong line in a solution"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "judges steps, tells no solution from x = 0, and turns stories into equations"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "builds a long equation from a secret number and lets it be solved again"
+  }
+ },
+ "errors": {
+  "thinks-one-order-is-the-only-one": {
+   "looks": "calls a step wrong because it is not the usual one",
+   "suggests": "any step is allowed that treats both sides alike",
+   "next": "was the same done to all of both sides?"
+  },
+  "treats-one-side-only": {
+   "looks": "changes one side only",
+   "suggests": "then the two sides are no longer equal",
+   "next": "write the step under both sides"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and every number",
+   "suggests": "a false line such as 0 = 5 means none, a true line such as 0 = 0 means all",
+   "next": "is the last line true or false?"
+  },
+  "takes-no-solution-as-zero": {
+   "looks": "takes “no solution” for x = 0, or x = 0 for “no solution”",
+   "suggests": "0 is a number like any other",
+   "next": "put 0 into the first equation"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "loses-the-parentheses": {
+   "looks": "puts the number in and loses the parentheses",
+   "suggests": "the number in front belongs to all of x − 1",
+   "next": "work out the parentheses first"
+  },
+  "joins-across-the-equals-sign": {
+   "looks": "adds terms that stand on different sides",
+   "suggests": "only terms on one side can be combined",
+   "next": "take 2x from both sides"
+  },
+  "takes-the-steps-out-of-order": {
+   "looks": "undoes the steps in the wrong order",
+   "suggests": "the last step was dividing by 2, so it is undone first",
+   "next": "multiply both sides by 2"
+  },
+  "tests-a-part-only": {
+   "looks": "puts the number into one place only",
+   "suggests": "every x must be replaced",
+   "next": "copy the first equation and replace each x"
+  },
+  "thinks-answers-are-whole": {
+   "looks": "expects a whole number",
+   "suggests": "fractions are numbers too",
+   "next": "put the fraction into the first equation"
+  },
+  "forgets-that-they-differ": {
+   "looks": "takes the three numbers as equal",
+   "suggests": "the next number is x + 1",
+   "next": "write three such numbers down"
+  },
+  "leaves-a-letter-out": {
+   "looks": "leaves out a letter that belongs there",
+   "suggests": "the unknown price or number counts each time",
+   "next": "say each part in words"
+  },
+  "uses-one-rate-only": {
+   "looks": "uses only one of the two changes",
+   "suggests": "both change in the same week",
+   "next": "make a table for both"
+  },
+  "answers-the-other-question": {
+   "looks": "gives the other side",
+   "suggests": "read again what is asked",
+   "next": "write what x stands for"
+  },
+  "uses-half-of-it": {
+   "looks": "adds one length and one width only",
+   "suggests": "around means all four sides",
+   "next": "draw it and walk around"
+  },
+  "loses-a-solution": {
+   "looks": "is content with one solution",
+   "suggests": "dividing by x drops the case x = 0",
+   "next": "try 0 in the first equation"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "several-steps-to-x",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "paren",
+     "multi"
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-go-wrong",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "wrongLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "equation"
+    ]
+   }
+  },
+  {
+   "id": "allowed-step-or-not",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mult",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2(x + 5) = 18",
+      "a": "2x = 13",
+      "no": {
+       "x + 5 = 9": "thinks-one-order-is-the-only-one",
+       "2x + 10 = 18": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3(2x − 4) + 5 = 17",
+      "a": "6x − 4 + 5 = 17",
+      "no": {
+       "3(2x − 4) = 12": "thinks-one-order-is-the-only-one",
+       "6x − 12 + 5 = 17": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "5x + 3 = 2x + 15",
+      "a": "take 2x from both sides",
+      "no": {
+       "add 5x and 2x to get 7x": "joins-across-the-equals-sign",
+       "take 3 from the left side only": "treats-one-side-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−2(x − 3) = 10",
+      "a": "−2x + 6 = 10",
+      "no": {
+       "−2x − 6 = 10": "minus-reaches-one-part-only",
+       "−2x − 3 = 10": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "8 − (x + 2) = 1",
+      "a": "8 − x − 2 = 1",
+      "no": {
+       "8 − x + 2 = 1": "minus-reaches-one-part-only",
+       "8x − 2 = 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x + 7 = 7",
+      "a": "x = 0",
+      "no": {
+       "there is none": "takes-no-solution-as-zero",
+       "every number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2(x + 3) = 2x + 1",
+      "a": "there is none",
+      "no": {
+       "x = 0": "takes-no-solution-as-zero",
+       "every number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "3(x − 2) + 6 = 3x",
+      "a": "every number",
+      "no": {
+       "x = 0": "takes-no-solution-as-zero",
+       "there is none": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The last line is 0 = 0.",
+      "a": "Every number fits.",
+      "no": {
+       "x is 0.": "takes-no-solution-as-zero",
+       "No number fits.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The last line is 0 = 5.",
+      "a": "No number fits.",
+      "no": {
+       "x is 5.": "may-be-guessing",
+       "x is 0.": "takes-no-solution-as-zero"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The last line is 7x = 0.",
+      "a": "x is 0.",
+      "no": {
+       "No number fits.": "takes-no-solution-as-zero",
+       "x is 1/7.": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−x = 9",
+      "a": "−9",
+      "no": {
+       "9": "loses-the-minus",
+       "−1/9": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "12 = 3x − 6",
+      "a": "6",
+      "no": {
+       "2": "takes-the-wrong-sign",
+       "18": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x/3 + 2 = 6",
+      "a": "12",
+      "no": {
+       "24": "takes-the-wrong-sign",
+       "4/3": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(x + 6)/2 = 9",
+      "a": "12",
+      "no": {
+       "6": "takes-the-steps-out-of-order",
+       "24": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x/2 + x/3 = 10",
+      "a": "multiply every term by 6",
+      "no": {
+       "multiply only the left side by 6": "treats-one-side-only",
+       "multiply every term by 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "0.2x + 1.5 = 2.1",
+      "a": "multiply every term by 10",
+      "no": {
+       "multiply only 0.2x by 10": "multiplies-one-part-only",
+       "add 10 to every term": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Kim finds x = 4 for 5x − 2(x − 1) = 14.",
+      "a": "20 − 2 · 3 = 14",
+      "no": {
+       "5 · 4 = 14": "tests-a-part-only",
+       "20 − 2 · 4 − 1 = 14": "loses-the-parentheses"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Kim gets x = 7/3 from an equation with whole numbers.",
+      "a": "It may be right, so test it.",
+      "no": {
+       "It is wrong, it must be whole.": "thinks-answers-are-whole",
+       "Round it to 2.": "thinks-answers-are-whole"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three whole numbers in a row have the sum 48.",
+      "a": "x + (x + 1) + (x + 2) = 48",
+      "no": {
+       "3x = 48": "forgets-that-they-differ",
+       "x + 1 + 2 = 48": "leaves-a-letter-out"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A shirt costs 4 dollars more than a cap. Two shirts and three caps cost 58 dollars.",
+      "a": "2(x + 4) + 3x = 58",
+      "no": {
+       "2x + 4 + 3x = 58": "multiplies-one-part-only",
+       "2(x + 4) + 3 = 58": "leaves-a-letter-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ana has 50 dollars and spends 4 a week. Bo has 20 and saves 6 a week.",
+      "a": "3",
+      "no": {
+       "5": "uses-one-rate-only",
+       "15": "uses-one-rate-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A rectangle is 3 cm longer than it is wide. The distance around it is 26 cm.",
+      "a": "5 cm",
+      "no": {
+       "11.5 cm": "uses-half-of-it",
+       "8 cm": "answers-the-other-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 4(x − 1) = 2x + 6\nLine 2: 4x − 4 = 2x + 6\nLine 3: 6x = 10",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 9 − 3(x + 1) = 0\nLine 2: 6(x + 1) = 0\nLine 3: x = −1",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 6x + 1 = 2x + 1\nLine 2: 4x = 0\nLine 3: no solution",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 7 − 2x = 15\nLine 2: −2x = 8\nLine 3: x = −4",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: x(x − 3) = 5x\nLine 2: x − 3 = 5\nLine 3: x = 8",
+      "a": "dividing by x lost x = 0",
+      "no": {
+       "nothing, 8 is all": "loses-a-solution",
+       "x − 3 = 5 gives x = 2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "3x + a = 3x + 8",
+      "a": "a = 8",
+      "no": {
+       "a = 0": "takes-no-solution-as-zero",
+       "for no a": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2(x + a) = 2x + 10",
+      "a": "only a = 5",
+      "no": {
+       "every a except 5": "mixes-up-none-and-all",
+       "only a = 10": "multiplies-one-part-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-an-equation-backward",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "4",
+      "s": "add 3; times 2; add x, which is 4",
+      "e": "2(x + 3) + x = 18",
+      "v": "18"
+     },
+     {
+      "x": "−2",
+      "s": "take 1 away; times 3; add 5",
+      "e": "3(x − 1) + 5 = −4",
+      "v": "−4"
+     },
+     {
+      "x": "5",
+      "s": "take 2 away; times 4; add 2x, which is 10",
+      "e": "4(x − 2) + 2x = 22",
+      "v": "22"
+     },
+     {
+      "x": "3",
+      "s": "add 1; times −2; add 5x, which is 15",
+      "e": "−2(x + 1) + 5x = 7",
+      "v": "7"
+     },
+     {
+      "x": "6",
+      "s": "take 4 away; times 5; take x away, which is 6",
+      "e": "5(x − 4) − x = 4",
+      "v": "4"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the secret number is x = {x}",
+   "ask": "start with x = {x} and do the same to both sides, one line for each step: {s} | your last line should be {e} | fold the paper so that only the last line can be seen | solve it from there, in the usual order: parentheses, like terms, letters, numbers | do you come back to {x}? put it into {e} to test it: both sides are {v} | now build one of your own with a negative or a fraction as the secret number | write: which of your solving steps undoes which building step?",
+   "watch": [
+    {
+     "see": "you come back to another number",
+     "means": "one step was done on one side only",
+     "next": "put the secret number into each line and find the first that is false"
+    },
+    {
+     "see": "the parentheses give trouble",
+     "means": "the number in front missed one term",
+     "next": "draw an arrow to every term inside"
+    },
+    {
+     "see": "the test fails, but the steps look right",
+     "means": "a slip in the test itself",
+     "next": "put the number in with parentheses around it"
+    },
+    {
+     "see": "all fits",
+     "means": "solving is building backward",
+     "next": "build one that ends with x on both sides"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "inequalities": "their own page",
+  "fresh equations with no solution or with every number": "no generator form; the game has them",
+  "fresh word problems": "no generator; four items have them"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+ ],
+ "lines": {
+  "mult.i1": "Which next line does not follow from it? Tap one. Then tap the check mark.",
+  "mult.i1.why": "The 5 counts twice, so 10 must be taken away, not 5. The other two lead to x = 4.",
+  "mult.i2": "Which next line does not follow from it? Tap one. Then tap the check mark.",
+  "mult.i2.why": "The 3 multiplies the 4 too. Taking 5 away first is fine: 3(2x − 4) = 12.",
+  "mult.i3": "Which step is allowed? Tap one. Then tap the check mark.",
+  "mult.i3.why": "Then 3x + 3 = 15 and x = 4.",
+  "mult.i4": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "mult.i4.why": "−2 · (−3) = +6. Then x = −2.",
+  "mult.i5": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "mult.i5.why": "The minus takes away x and 2. Then 6 − x = 1 and x = 5.",
+  "mult.i6": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i6.why": "4x = 0, so x = 0. It fits: 0 + 7 = 7.",
+  "mult.i7": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i7.why": "2x + 6 = 2x + 1 gives 6 = 1, which is false for every x.",
+  "mult.i8": "What is the solution? Tap one. Then tap the check mark.",
+  "mult.i8.why": "3x − 6 + 6 = 3x is always true.",
+  "mult.i9": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i9.why": "A true line without x sets no condition on x.",
+  "mult.i10": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i10.why": "A false line cannot be made true by any x.",
+  "mult.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "mult.i11.why": "0 divided by 7 is 0.",
+  "mult.i12": "What is x? Tap one. Then tap the check mark.",
+  "mult.i12.why": "The opposite of x is 9, so x is −9.",
+  "mult.i13": "What is x? Tap one. Then tap the check mark.",
+  "mult.i13.why": "18 = 3x. x may stand on the right.",
+  "mult.i14": "What is x? Tap one. Then tap the check mark.",
+  "mult.i14.why": "x/3 = 4, then times 3.",
+  "mult.i15": "What is x? Tap one. Then tap the check mark.",
+  "mult.i15.why": "x + 6 = 18, so x = 12.",
+  "mult.i16": "Which step clears the fractions? Tap one. Then tap the check mark.",
+  "mult.i16.why": "3x + 2x = 60, so x = 12.",
+  "mult.i17": "Which step clears the decimals? Tap one. Then tap the check mark.",
+  "mult.i17.why": "2x + 15 = 21, so x = 3.",
+  "mult.i18": "Which line tests it? Tap one. Then tap the check mark.",
+  "mult.i18.why": "x = 4 goes into both places: x − 1 is 3.",
+  "mult.i19": "What should Kim think? Tap one. Then tap the check mark.",
+  "mult.i19.why": "3x = 7 has this solution. The test decides.",
+  "mult.i20": "Which equation fits, with x as the smallest? Tap one. Then tap the check mark.",
+  "mult.i20.why": "3x + 3 = 48, so 15, 16, 17.",
+  "mult.i21": "Which equation fits, with x as the price of a cap? Tap one. Then tap the check mark.",
+  "mult.i21.why": "Each of the two shirts costs 4 more. x is 10 dollars.",
+  "mult.i22": "After how many weeks do they have the same? Tap one. Then tap the check mark.",
+  "mult.i22.why": "50 − 4x = 20 + 6x gives 30 = 10x.",
+  "mult.i23": "How wide is it? Tap one. Then tap the check mark.",
+  "mult.i23.why": "2x + 2(x + 3) = 26, so 4x = 20. 8 cm is the length.",
+  "mult.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i24.why": "Take 2x away: 2x = 10, so x = 5.",
+  "mult.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i25.why": "Times comes before minus. 9 − 3x − 3 = 0 gives x = 2.",
+  "mult.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i26.why": "4x = 0 gives x = 0, and 1 = 1 fits.",
+  "mult.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i27.why": "7 − 2 · (−4) = 7 + 8 = 15.",
+  "mult.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "mult.i28.why": "x could be 0, and you cannot divide by 0. Both 0 and 8 fit.",
+  "mult.i29": "For which a does every x fit? Tap one. Then tap the check mark.",
+  "mult.i29.why": "Both sides must be the same expression.",
+  "mult.i30": "For which a is there a solution? Tap one. Then tap the check mark.",
+  "mult.i30.why": "2a must be 10. Then every x fits, otherwise none."
+ }
+}

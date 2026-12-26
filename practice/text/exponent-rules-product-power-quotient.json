@@ -1,0 +1,154 @@
+{
+ "title": "Rules for powers",
+ "intro": "You are learning when to add, multiply or subtract exponents, and when no rule fits.",
+ "errors": {
+  "joins-different-bases": {
+   "means": "You joined exponents of two different bases.",
+   "next": "Write out the factors and see whether they are all the same."
+  },
+  "uses-the-rule-for-plus": {
+   "means": "You used an exponent rule where powers are added.",
+   "next": "Try it with x = 2."
+  },
+  "multiplies-the-bases": {
+   "means": "You multiplied the bases too, but the factors stay the same.",
+   "next": "Write out 2² · 2³ and count the twos."
+  },
+  "loses-a-lonely-factor": {
+   "means": "You missed a letter with no exponent, and x means x¹.",
+   "next": "Write the small 1 beside it."
+  },
+  "divides-the-bases": {
+   "means": "You divided the bases too, but the factors stay the same and some cancel.",
+   "next": "Write out all the factors above and below."
+  },
+  "leaves-a-factor-out": {
+   "means": "You gave the power to one factor only.",
+   "next": "Write the parentheses out as often as the exponent says."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "one-power-out-of-two": {
+   "title": "One power from two",
+   "about": "This checks that you can apply one rule for powers."
+  },
+  "two-rules-in-a-row": {
+   "title": "Two rules in a row",
+   "about": "This checks that you can use the rules together, with numbers in front."
+  },
+  "which-rule-and-why": {
+   "title": "Which rule fits?",
+   "about": "This checks that you know which rule fits, and when none does."
+  },
+  "count-the-factors": {
+   "title": "Count the factors",
+   "materials": "paper and a pencil, a calculator if you like",
+   "setup": "Your task: {t}",
+   "say": "1. Write out every factor x one by one, and count or cross out.\n2. Write the result as one power of x.\nCheck: {r}.\n3. Do it again with the rule and compare.\n4. Test with x = 2. Work out {t} and {r} separately.\nCheck: both are {v}.\n5. Somebody says the result is {w}. Work that out for x = 2.\nCheck: {o}.\n6. Write one sentence for that person. Which rule did they use, and why does it not fit?",
+   "watch": [
+    {
+     "see": "If your count and the rule differ:",
+     "means": "One of them slipped.",
+     "next": "Number the factors 1, 2, 3 while you count."
+    },
+    {
+     "see": "If your test gives two different numbers:",
+     "means": "The result is wrong, or you read a power as a times task.",
+     "next": "Remember that 2³ is 2 · 2 · 2, not 2 · 3."
+    },
+    {
+     "see": "If your sentence only says “wrong rule”:",
+     "means": "The reason is missing.",
+     "next": "Say what happens to the factors."
+    },
+    {
+     "see": "If everything agrees:",
+     "means": "One number does not prove it for every x, but the written factors do.",
+     "next": "Make a harder task with three powers."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "expr.i1": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i1.why": "4 factors and 3 more are 7.",
+  "expr.i2": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i2.why": "Three rows of 4 factors are 12 factors.",
+  "expr.i3": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i3.why": "Two of the 8 factors cancel.",
+  "expr.i4": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i4.why": "A bare x is x¹, one more factor.",
+  "expr.i5": "Which is the same number? Tap one. Then tap the check mark.",
+  "expr.i5.why": "Both are 32: five twos in a row. 4⁵ would be 1,024.",
+  "expr.i6": "Which is the same number? Tap one. Then tap the check mark.",
+  "expr.i6.why": "Two of the six threes cancel. 729/9 = 81.",
+  "expr.i7": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i7.why": "The factors are not all the same letter.",
+  "expr.i8": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i8.why": "With x = 2 it is 4 + 8 = 12, but 2⁵ is 32.",
+  "expr.i9": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i9.why": "It is two of the same thing, like 2 apples.",
+  "expr.i10": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i10.why": "The 3 stands there three times as well: 3 · 3 · 3.",
+  "expr.i11": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i11.why": "Both factors get the power 4.",
+  "expr.i12": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i12.why": "The minus is squared too: (−2) · (−2) = 4.",
+  "expr.i13": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i13.why": "Top and bottom are both squared.",
+  "expr.i14": "What is the product? Tap one. Then tap the check mark.",
+  "expr.i14.why": "The numbers multiply: 20. The exponents of x add up: 5.",
+  "expr.i15": "What is the quotient? Tap one. Then tap the check mark.",
+  "expr.i15.why": "The numbers divide: 3. The exponents are subtracted: 4.",
+  "expr.i16": "What is n? Tap one. Then tap the check mark.",
+  "expr.i16.why": "5 + 10 = 15.",
+  "expr.i17": "What is n? Tap one. Then tap the check mark.",
+  "expr.i17.why": "5 · 3 = 15.",
+  "expr.i18": "What is n? Tap one. Then tap the check mark.",
+  "expr.i18.why": "20 − 5 = 15.",
+  "expr.i19": "Which one gives the same number? Tap one. Then tap the check mark.",
+  "expr.i19.why": "9 · 25 = 225 = 15². The exponents are equal, so the bases may be paired up.",
+  "expr.i20": "Is Tess right? Tap one. Then tap the check mark.",
+  "expr.i20.why": "Two rows of 2 factors are 4 factors. 2 + 2 and 2 · 2 happen to agree.",
+  "expr.i21": "Which pair of exponents breaks this? Tap one. Then tap the check mark.",
+  "expr.i21.why": "2 + 3 = 5, but 2 · 3 = 6. For 2 and 2 both are 4, for 0 and 0 both are 0.",
+  "expr.i22": "What settles it at once? Tap one. Then tap the check mark.",
+  "expr.i22.why": "You count 7 factors. With x = 1 both sides are 1, so that test shows nothing.",
+  "expr.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i23.why": "(x²)³ is x⁶, so the result is x¹⁰.",
+  "expr.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i24.why": "12 − 2 = 10, so it is 16x¹⁰.",
+  "expr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i25.why": "A bare x counts as x¹, and 3 + 1 + 2 = 6.",
+  "expr.i26": "What is its area? Tap one. Then tap the check mark.",
+  "expr.i26.why": "Side times side is x³ · x³.",
+  "expr.i27": "What is its volume? Tap one. Then tap the check mark.",
+  "expr.i27.why": "(2a²)³: the 2 and the a² both get the power 3.",
+  "expr.i28": "How many bytes are there? Tap one. Then tap the check mark.",
+  "expr.i28.why": "Block size times number of blocks: add the exponents.",
+  "expr.i29": "How many seeds are in one bag? Tap one. Then tap the check mark.",
+  "expr.i29.why": "10⁹ / 10⁶ = 10³, a thousand.",
+  "expr.i30": "Which power is it? Tap one. Then tap the check mark.",
+  "expr.i30.why": "(2³)⁴ = 2¹². Both are 4,096."
+ }
+}

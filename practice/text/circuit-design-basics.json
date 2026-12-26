@@ -1,0 +1,216 @@
+{
+ "title": "Designing a circuit",
+ "intro": "You are learning how to plan a circuit on paper: the need, the drawing and the sums. Nothing is built here.",
+ "errors": {
+  "forgets-the-led-voltage": {
+   "means": "You may have given the whole supply to the resistor.",
+   "next": "Subtract the LED’s own voltage first."
+  },
+  "mixes-milliamperes": {
+   "means": "You may have used milliamperes where amperes belong.",
+   "next": "Ask how many amperes that is: divide by 1,000."
+  },
+  "rule-upside-down": {
+   "means": "You may have multiplied or divided the wrong way round.",
+   "next": "Write “resistance = voltage ÷ current” and remember: more ohms, less current."
+  },
+  "skips-the-heat-check": {
+   "means": "You may have looked at the ohms or the volts, but not at the heat.",
+   "next": "Ask how many watts it is."
+  },
+  "reads-it-like-a-photo": {
+   "means": "You may be reading the drawing as a picture of the place.",
+   "next": "Ask which parts are joined."
+  },
+  "builds-first": {
+   "means": "You may want to build or try before the plan is worked out.",
+   "next": "Ask what it must do, and with which numbers."
+  },
+  "tell-as-need": {
+   "means": "A number in a note can make it sound like a need.",
+   "next": "Ask if two different circuits could both meet it."
+  },
+  "tell-as-choice": {
+   "means": "A note that names a part can sound like picking it.",
+   "next": "Ask if a part and its size are being chosen here."
+  },
+  "tell-as-test": {
+   "means": "A note about light, heat or time can sound like a test.",
+   "next": "Ask if something is already built and watched."
+  }
+ },
+ "tasks": {
+  "reckon-the-parts": {
+   "title": "Work out the parts",
+   "about": "This checks that you can work out resistors, currents and heat, and read a schematic."
+  },
+  "need-choice-or-test": {
+   "title": "Need, choice or test?",
+   "about": "This checks that you can tell a need from a chosen part and from a test."
+  },
+  "plan-on-paper": {
+   "title": "Plan it on paper",
+   "materials": "Paper, a pencil and a calculator.",
+   "setup": "Plan this circuit on paper: {j}.\nSupply: 3 V from two AA cells in a holder.\nRed LED: 2 V at 10 mA.",
+   "say": "1. Write three needs, each with a number or a test.\n2. Draw the schematic with symbols: battery, switch, resistor, LED.\n3. Resistor = (supply − LED voltage) ÷ current in amperes.\n4. Work out its heat in watts.\n5. Say what you would measure, and which number you expect.\n6. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If you use 3 V for the resistor:",
+     "means": "The LED keeps 2 V of it.",
+     "next": "Subtract first."
+    },
+    {
+     "see": "If you divide by 10 instead of 0.010:",
+     "means": "That number is in milliamperes.",
+     "next": "Write 10 mA as 0.010 A."
+    },
+    {
+     "see": "If your drawing shows wires as they would lie on the table:",
+     "means": "A schematic shows only what is joined.",
+     "next": "Draw straight lines and symbols."
+    }
+   ],
+   "safety": "Use paper only: no battery, no outlet and no appliance. Never join the two ends of a battery with a wire, foil or a coin.",
+   "values": {
+    "(3 − 2) ÷ 0.010 = 100 Ω; heat 1 × 0.010 = 0.01 W; expect 10 mA": "(3 − 2) ÷ 0.010 = 100 Ω. Heat: 1 × 0.010 = 0.01 W. Expect 10 mA",
+    "two branches, each with 100 Ω; both on: 20 mA from the battery": "Two branches, each with 100 Ω. With both on, the battery gives 20 mA",
+    "both switches in the loop; 100 Ω; 10 mA": "Both switches sit in the loop: 100 Ω and 10 mA",
+    "switches side by side, then one resistor of 100 Ω and the LED": "Switches side by side, then one resistor of 100 Ω and the LED",
+    "1 ÷ 0.005 = 200 Ω; the battery lasts about twice as long": "1 ÷ 0.005 = 200 Ω. The battery lasts about twice as long"
+   }
+  },
+  "find-it-on-paper": {
+   "title": "Find the fault on paper",
+   "materials": "Paper and pencil.",
+   "setup": "A friend shows you this plan:\n{x}.",
+   "say": "1. Find the fault before anything is built.\n2. Say what would happen, with a number.\n3. Mend the plan with as few changes as you can.\n4. Compare:\n{e}.\n5. Which test would have found the fault later, and what would it have cost?",
+   "watch": [
+    {
+     "see": "If you find the fault but give no number:",
+     "means": "“Too much” is not yet a reason.",
+     "next": "Write the volts, ohms or amperes."
+    },
+    {
+     "see": "If you mend it by adding many parts:",
+     "means": "Each part can fail.",
+     "next": "Look for the smallest change."
+    },
+    {
+     "see": "If you want to try it out:",
+     "means": "A plan is there to find faults without heat and smoke.",
+     "next": "Work it out on paper."
+    }
+   ],
+   "safety": "Use paper only: no battery, no outlet and no appliance. Never join the two ends of a battery with a wire, foil or a coin.",
+   "values": {
+    "7 ÷ 35 = 0.2 A: ten times too much; it needs 350 Ω": "7 ÷ 35 = 0.2 A, which is ten times too much. It needs 350 Ω",
+    "10 × 0.1 = 1 W: four times its rating; take one for 2 W, or another plan": "10 × 0.1 = 1 W, four times its rating. Take one for 2 W, or another plan",
+    "in that branch nothing holds the current down; each branch needs its own": "In that branch nothing holds the current down. Each branch needs its own resistor",
+    "side by side means either one is enough; put them one after the other": "Side by side means either one is enough. Put them one after the other",
+    "250 mA are needed; two lamps at most, or a stronger supply": "250 mA are needed. Use two lamps at most, or a stronger supply",
+    "that is a short circuit: wire and battery get hot; the line has to go": "That is a short circuit: wire and battery get hot. The line has to go"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i1.why": "9 − 2 = 7 V are left, and 7 ÷ 0.020 = 350 Ω.",
+  "num.i2": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i2.why": "6 − 2 = 4 V are left, and 4 ÷ 0.020 = 200 Ω.",
+  "num.i3": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i3.why": "5 − 3 = 2 V are left, and 2 ÷ 0.010 = 200 Ω.",
+  "num.i4": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i4.why": "The two LEDs keep 6 V, and 6 ÷ 0.020 = 300 Ω.",
+  "num.i5": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i5.why": "2.5 V are left, and 2.5 ÷ 0.025 = 100 Ω.",
+  "num.i6": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i6.why": "5 ÷ 100 = 0.05 A, which is 50 mA.",
+  "num.i7": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i7.why": "6 ÷ 300 = 0.02 A, which is 20 mA.",
+  "num.i8": "How many volts are across it? Tap one. Then tap the check mark.",
+  "num.i8.why": "10 mA are 0.01 A, and 220 × 0.01 = 2.2 V.",
+  "num.i9": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i9.why": "Watts are volts times amperes: 5 × 0.1 = 0.5 W.",
+  "num.i10": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i10.why": "50 mA are 0.05 A, and 0.05 × 0.05 × 100 = 0.25 W.",
+  "num.i11": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i11.why": "100 mA are 0.1 A, and 0.1 × 0.1 × 100 = 1 W.",
+  "num.i12": "What happens to its heat? Tap one. Then tap the check mark.",
+  "num.i12.why": "The current counts twice in the heat: 2 × 2 = 4.",
+  "num.i13": "Which one leaves a good margin? Tap one. Then tap the check mark.",
+  "num.i13.why": "About twice the heat is usual, so take 0.8 W or more.",
+  "num.i14": "Is it strong enough? Tap one. Then tap the check mark.",
+  "num.i14.why": "7 × 0.020 = 0.14 W, which is below 0.25 W.",
+  "num.i15": "Which one is on the safe side? Tap one. Then tap the check mark.",
+  "num.i15.why": "More ohms let less current through, which is safer for the LED.",
+  "num.i16": "What would the plan show? Tap one. Then tap the check mark.",
+  "num.i16.why": "Without a resistor, nothing in the loop holds the current down.",
+  "num.i17": "What must the supply give? Tap one. Then tap the check mark.",
+  "num.i17.why": "The currents of the branches add up: 30 + 200 = 230 mA.",
+  "num.i18": "How many lamps are allowed at most? Tap one. Then tap the check mark.",
+  "num.i18.why": "Three lamps take 450 mA, but four would take 600 mA.",
+  "num.i19": "How many hours does it last, about? Tap one. Then tap the check mark.",
+  "num.i19.why": "2,000 ÷ 50 = 40, so it lasts about 40 hours.",
+  "num.i20": "Where must the real lamp be? Tap one. Then tap the check mark.",
+  "num.i20.why": "A schematic shows what is joined, not where things lie.",
+  "num.i21": "What does the dot mean? Tap one. Then tap the check mark.",
+  "num.i21.why": "A dot joins the wires, and crossing lines without a dot are not joined.",
+  "num.i22": "How are the switches placed? Tap one. Then tap the check mark.",
+  "num.i22.why": "With one after the other, either switch can break the loop.",
+  "num.i23": "How are the switches placed? Tap one. Then tap the check mark.",
+  "num.i23.why": "With two branches, each button closes a way of its own.",
+  "num.i24": "What is asked first? Tap one. Then tap the check mark.",
+  "num.i24.why": "Needs with numbers come before any part is picked.",
+  "num.i25": "What comes next? Tap one. Then tap the check mark.",
+  "num.i25.why": "A gap between plan and test is a clue to follow.",
+  "num.i26": "What is the effect? Tap one. Then tap the check mark.",
+  "num.i26.why": "Each extra part and each joint can break.",
+  "num.i27": "Why? Tap one. Then tap the check mark.",
+  "num.i27.why": "Limits have to hold in the worst case too.",
+  "num.i28": "What does the engineer do? Tap one. Then tap the check mark.",
+  "num.i28.why": "No part may work beyond its limit.",
+  "num.i29": "How many milliamperes is that? Tap one. Then tap the check mark.",
+  "num.i29.why": "0.015 × 1,000 = 15 mA.",
+  "num.i30": "What does the supply give? Tap one. Then tap the check mark.",
+  "num.i30.why": "Currents on branches add up: 20 + 20 + 20 = 60 mA.",
+  "stg": "A team designs a small warning light. What kind of note is this? Tap one. Then tap the check mark.",
+  "stg.n": "it says what the finished thing has to do, and leaves the way open",
+  "stg.c": "it picks a part or its size",
+  "stg.t": "the circuit is built, and something is measured or watched",
+  "stg.r1": "It says how well the thing must work, not how.",
+  "stg.r2": "It gives a time that anybody can check.",
+  "stg.r3": "It says when the thing has to work.",
+  "stg.r4": "It sets a limit for the size.",
+  "stg.r5": "It says who uses it, and how.",
+  "stg.r6": "It sets a limit for the money.",
+  "stg.r7": "It sets a limit for safety.",
+  "stg.r8": "It says what the thing has to stand.",
+  "stg.r9": "It says what the thing has to do.",
+  "stg.r10": "It says whom the thing is for.",
+  "stg.r11": "It picks a part and its size.",
+  "stg.r12": "It picks the heat rating of a part.",
+  "stg.r13": "It compares two parts and picks one.",
+  "stg.r14": "It picks the supply for the circuit.",
+  "stg.r15": "It picks a kind of switch.",
+  "stg.r16": "It decides how many parts go in.",
+  "stg.r17": "It picks a part with a higher limit.",
+  "stg.r18": "It picks a kind of wire.",
+  "stg.r19": "It picks a box for the parts.",
+  "stg.r20": "It picks a buzzer and checks it against the supply.",
+  "stg.r21": "A value is measured and compared with the plan.",
+  "stg.r22": "The built circuit is watched while it runs.",
+  "stg.r23": "The built circuit is tried many times and counted.",
+  "stg.r24": "The built circuit is tried under poor conditions.",
+  "stg.r25": "The built circuit is tried with people.",
+  "stg.r26": "The built box is tried by shaking it.",
+  "stg.r27": "A value is read from a meter.",
+  "stg.r28": "The team’s engineer tries the built circuit with water.",
+  "stg.r29": "Ten finished boxes are checked.",
+  "stg.r30": "A count is compared with the need."
+ },
+ "words": {
+  "Yes, it turns 0.14 W into heat": "Yes, its heat is 0.14 W",
+  "No, it turns 140 W into heat": "No, its heat is 140 W",
+  "Nobody can tell from these numbers": "Nobody can tell from this"
+ }
+}

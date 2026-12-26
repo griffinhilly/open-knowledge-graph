@@ -27,44 +27,74 @@ status: validated
 # Mechanical Advantage (Quantitative)
 
 ## Core Idea
-Mechanical advantage (MA) is the ratio of output force to input force: MA = output force / input force. A lever with MA = 3 multiplies your input force by three -- you push with 100 N and the lever delivers 300 N. However, conservation of energy means you must push three times the distance to move the load a given distance. The ideal mechanical advantage (IMA) is calculated from geometry (distances or radii), while the actual mechanical advantage (AMA) is measured from real forces and is always less than IMA due to friction. The ratio AMA/IMA gives the machine's efficiency.
+A machine can make your push stronger. The mechanical advantage says how many times: force out divided by force in. More force is paid for with more way, so the work stays the same. From lengths you get the ideal advantage, as if nothing rubbed. From measured forces you get the actual one, and actual divided by ideal is the efficiency. It is never more than 100 percent.
 
 ## How It's Best Learned
-Set up a lever with a fulcrum and measure forces with spring scales. Move the fulcrum and observe how the force ratio changes as the distance ratio changes. Calculate IMA from the lever arm lengths and AMA from the spring scale readings. Compare IMA to AMA and calculate efficiency. Repeat with an inclined plane (ramp) -- measure the force needed to push a cart up the ramp vs. lifting it straight up, and calculate both IMA and AMA.
+1. Tape a round pencil to the table. Lay a stiff 30 cm ruler across it so that it balances, with the 15 cm mark about over the pencil.
+
+2. Stack 6 equal coins on one side, 4 cm from the pencil. That is the load.
+
+3. Work it out: ideal MA = 12 ÷ 4 = 3, so 2 coins at 12 cm on the other side should balance it.
+
+4. Try it, one coin at a time.
+
+5. Write both numbers: the one from the distances (ideal) and the one from the coins (actual).
+
+6. Multiply on both sides: 2 × 12 and 6 × 4. Both give 24.
+
+7. When the far coins go down 6 mm, the load rises only 2 mm: more force, less way.
+
+If you are stuck, ask whether these are lengths (ideal) or forces (actual). You can do this alone or with a partner.
+
+Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.
 
 ## Common Misconceptions
-- Mechanical advantage creates energy. (It does not -- it trades force for distance. A machine with MA = 5 reduces the force you need by 5 but requires you to move 5 times the distance. Total work is conserved.)
-- A higher mechanical advantage is always desirable. (Higher MA means more distance traveled for less force. Sometimes speed matters more than force -- scissors have low MA to close quickly, while bolt cutters have high MA to cut with less force.)
-- Ideal and actual mechanical advantage are the same. (Real machines always have friction, which reduces the output force. AMA is always less than IMA, and the ratio defines the machine's efficiency.)
-- Machines with MA less than 1 are useless. (Machines with MA < 1 multiply speed and distance rather than force. A baseball bat has MA < 1 at the tip -- you sacrifice force for speed, which is exactly what you want when hitting a ball.)
+- “A machine saves work.” It saves force, and you pay with a longer way.
+- “More is always better.” A high advantage means a long, slow way for your hand.
+- The idea that “the number from the lengths is what I get” forgets friction. It takes a part, so the real one is smaller.
+- “Below 1 is useless.” A broom or a fishing rod gives way and speed instead of force.
+- “A very good machine reaches 110 percent.” 100 is the limit.
 
 ## Questions
 
 ```yaml
-- question: "A lever has a 2-meter effort arm and a 0.5-meter load arm. What is its ideal mechanical advantage?"
+- question: "A lever has 2 m on your side and 0.5 m on the side of the load. You push with 100 N, and the load of 360 N just rises. Which is right?"
   type: multiple-choice
-  options: ["0.25", "2.5", "4", "1"]
+  options: ["The ideal MA is 3.6 and the actual MA is 4", "Both are 4, because the lengths decide", "The ideal MA is 4 and the actual MA is 3.6", "Both are 3.6, because the forces decide"]
   answer: 2
-  explanation: "IMA = effort arm / load arm = 2 / 0.5 = 4. The lever multiplies the input force by 4, but you must push 4 times the distance the load moves."
+  explanation: "Lengths give the ideal one: 2 ÷ 0.5 = 4. Forces give the actual one: 360 ÷ 100 = 3.6. The actual one is smaller, because the lever rubs a little. The efficiency is 3.6 ÷ 4 = 90 percent."
 
 - question: "A ramp requires 200 N of force to push a 500 N box to a height of 1 meter. The ramp is 3 meters long. What is the actual mechanical advantage?"
   type: short-answer
-  answer: "AMA = output force / input force = 500 / 200 = 2.5. The IMA = ramp length / height = 3 / 1 = 3. Efficiency = AMA / IMA = 2.5 / 3 = 83.3%. The difference between 3 and 2.5 is due to friction."
-  explanation: "The IMA based on geometry predicts a force of 500/3 = 167 N, but friction increases the actual required force to 200 N. The efficiency of 83.3% means 16.7% of the input energy is lost to friction as heat."
+  answer: "The actual MA is 500 ÷ 200 = 2.5. The ideal MA is 3 ÷ 1 = 3. The efficiency is 2.5 ÷ 3, about 83 percent. Friction makes the difference."
+  explanation: "Without friction the push would be 500 ÷ 3, about 167 N. Friction raises it to 200 N. About 17 percent of the work becomes warmth."
 
-- question: "A machine with a mechanical advantage of 10 requires you to move the input 10 times the distance the output moves."
+- question: "A machine without friction has a mechanical advantage of 10. Your hand moves 10 times as far as the load."
   type: true-false
   answer: true
-  explanation: "Conservation of energy requires that input work equals output work (in an ideal machine). If force is multiplied by 10, distance must be divided by 10. You push with less force but over a much greater distance."
+  explanation: "Without friction, the work put in equals the work that comes out. Work is force × way. If the force is 10 times as large, the way is a tenth."
 ```
 
 ## Explainer
-In the Design & Build course, you learned that simple machines like levers, ramps, pulleys, and gears make work easier by reducing the force needed to accomplish a task. **Mechanical advantage** puts a number on exactly how much easier. If a lever lets you lift a 300 N rock by pushing with only 100 N, its mechanical advantage is 300/100 = 3. You have tripled your force.
+A rock weighs 300 N, where N stands for newton, the unit of force. With a lever you lift it by pushing with only 100 N. The mechanical advantage, or MA, says how many times the force grows: 300 ÷ 100 = 3.
 
-But there is no free lunch. Conservation of energy -- one of the deepest principles in physics -- guarantees that you cannot get more work out of a machine than you put in. If a lever triples your force, it must also require you to push three times the distance. Work = force x distance, so (100 N)(3 m) = (300 N)(1 m) = 300 J either way. The machine does not create energy; it **redistributes** it, trading force for distance.
+There is a price. To raise the rock 10 cm, your hand moves 30 cm. Work is force × way, measured in joules (J): 100 N × 0.3 m = 30 J, and 300 N × 0.1 m = 30 J.
 
-Engineers distinguish between **ideal mechanical advantage (IMA)** and **actual mechanical advantage (AMA)**. IMA is calculated from the geometry of the machine -- the ratio of lever arms, ramp length to height, or number of supporting ropes in a pulley system. It tells you what the mechanical advantage would be if there were no friction. AMA is measured from actual forces using spring scales or load cells. It is always less than IMA because friction converts some input energy to heat, reducing the output force.
+So there are two ways to find the number. From lengths you get the ideal one, as if nothing rubbed. From measured forces you get the actual one.
 
-The ratio **efficiency = AMA / IMA** tells you how much of your input energy actually reaches the output. A well-oiled pulley system might be 90% efficient (AMA is 90% of IMA). A rusty, corroded screw jack might be only 30% efficient. Interestingly, low-efficiency machines are sometimes desirable: a screw with low efficiency is self-locking, meaning the load cannot drive it backward. That is why car jacks use screws rather than levers -- you can raise the car and it stays up.
+Here is a worked example. A ramp is 3 m long and 1 m high. A box weighs 500 N, and the measured push is 200 N.
 
-Some machines have MA less than 1, which might seem useless -- they actually reduce force at the output. But they multiply speed and distance instead. A fishing rod has MA well below 1 at the tip: a small movement of your wrist produces a large, fast sweep of the rod tip. A baseball bat works the same way. The physics is symmetric: if MA > 1, you get more force and less speed; if MA < 1, you get less force and more speed. The right MA depends on whether your task demands force or speed.
+1. Ideal MA = 3 ÷ 1 = 3.
+2. Without friction the push would be 500 ÷ 3, about 167 N.
+3. Actual MA = 500 ÷ 200 = 2.5.
+4. Efficiency = actual ÷ ideal = 2.5 ÷ 3, about 83 percent.
+5. Check with work: in goes 200 × 3 = 600 J, and out comes 500 × 1 = 500 J. 500 ÷ 600 is about 83 percent.
+6. The other 100 J became warmth where the box rubs.
+
+A machine can never give more work than it gets, so efficiency stays below 100 percent.
+
+Sometimes friction helps. A screw jack may reach only about 30 percent, but the load cannot turn the screw back, so it stays up.
+
+An advantage below 1 is no fault. Move a fishing rod a little at the handle, and its tip moves far and fast, with less force.
+
+So ask first: does the job need force or way?

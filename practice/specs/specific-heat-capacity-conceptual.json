@@ -1,0 +1,970 @@
+{
+ "topic": "specific-heat-capacity-conceptual",
+ "learner": "self",
+ "understand": {
+  "what": "specific heat tells how much energy 1 kilogram of a material takes in to get 1 °C warmer",
+  "high": "water has a very high one, about 4,200 J for each kilogram and degree; metals have low ones: iron 452, copper 387",
+  "same": "with equal energy and mass, the material with the low number gets much warmer",
+  "back": "what takes in much also gives off much when it cools",
+  "not": "it is not a temperature and does not tell how fast heat passes through a material"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses that specific heat and rise go opposite ways"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out energy, rise or specific heat"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "weighs mass and specific heat against each other"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "compares how two materials warm in the sun"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about specific heat"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "thinks-mass-does-not-count": {
+   "looks": "leaves out the mass",
+   "suggests": "the number holds for one kilogram",
+   "next": "multiply by the kilograms"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "thinks-all-warm-alike": {
+   "looks": "lets both warm up alike",
+   "suggests": "each material needs its own amount for a degree",
+   "next": "which one needs more for each degree?"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "gives-one-degree-only": {
+   "looks": "gives the energy for one degree",
+   "suggests": "all the degrees count",
+   "next": "multiply by the degrees"
+  },
+  "multiplies-twice": {
+   "looks": "multiplies by the degrees twice",
+   "suggests": "the energy given already holds for all degrees",
+   "next": "once is enough"
+  },
+  "thinks-less-comes-back": {
+   "looks": "lets part of the energy vanish",
+   "suggests": "as much comes out as went in",
+   "next": "the same degrees, the same energy"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "sh-as-a": {
+   "looks": "puts it under “the first”",
+   "suggests": "its mass or its number caught the eye",
+   "next": "kilograms × number for each; the smaller product gets warmer"
+  },
+  "sh-as-b": {
+   "looks": "puts it under “the second”",
+   "suggests": "its mass or its number caught the eye",
+   "next": "kilograms × number for each; the smaller product gets warmer"
+  },
+  "sh-as-e": {
+   "looks": "puts it under “both alike”",
+   "suggests": "the two products seem close",
+   "next": "work out both products; are they really equal?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "high-number-small-rise",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "joules-for-each-degree",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "4,500 J",
+      "no": {
+       "900 J": "repeats-a-number",
+       "180 J": "divides-instead"
+      },
+      "show": "1 kg of aluminum takes 900 J to get 1 °C warmer. Now it is to get 5 °C warmer."
+     },
+     {
+      "id": "i2",
+      "a": "12,600 J",
+      "no": {
+       "4,203 J": "adds-instead",
+       "1,400 J": "divides-instead"
+      },
+      "show": "1 kg of water takes 4,200 J to get 1 °C warmer. Now it is to get 3 °C warmer."
+     },
+     {
+      "id": "i3",
+      "a": "8,400 J",
+      "no": {
+       "850 J": "adds-instead",
+       "84 J": "divides-instead"
+      },
+      "show": "1 kg of glass takes 840 J to get 1 °C warmer. Now it is to get 10 °C warmer."
+     },
+     {
+      "id": "i4",
+      "a": "2,560 J",
+      "no": {
+       "6.4 J": "divides-instead",
+       "148 J": "adds-instead"
+      },
+      "show": "1 kg of lead takes 128 J to get 1 °C warmer. Now it is to get 20 °C warmer."
+     },
+     {
+      "id": "i5",
+      "a": "21,000 J",
+      "no": {
+       "4,200 J": "thinks-mass-does-not-count",
+       "840 J": "divides-instead"
+      },
+      "show": "Water takes 4,200 J for each kilogram and degree. There are 5 kg."
+     },
+     {
+      "id": "i6",
+      "a": "4,520 J",
+      "no": {
+       "462 J": "adds-instead",
+       "45.2 J": "divides-instead"
+      },
+      "show": "Iron takes 452 J for each kilogram and degree. There are 10 kg."
+     },
+     {
+      "id": "i7",
+      "a": "1,548 J",
+      "no": {
+       "387 J": "thinks-mass-does-not-count",
+       "96.75 J": "divides-instead"
+      },
+      "show": "Copper takes 387 J for each kilogram and degree. There are 4 kg."
+     },
+     {
+      "id": "i8",
+      "a": "3,400 J",
+      "no": {
+       "1,702 J": "adds-instead",
+       "850 J": "divides-instead"
+      },
+      "show": "Wood takes 1,700 J for each kilogram and degree. There are 2 kg."
+     },
+     {
+      "id": "i9",
+      "a": "4 °C",
+      "no": {
+       "15 °C": "subtracts-instead",
+       "100 °C": "turns-the-rule-round"
+      },
+      "show": "The same energy goes into 1 kg of A and 1 kg of B. A gets 20 °C warmer. B has 5 times the specific heat."
+     },
+     {
+      "id": "i10",
+      "a": "15 °C",
+      "no": {
+       "28 °C": "subtracts-instead",
+       "60 °C": "turns-the-rule-round"
+      },
+      "show": "The same energy goes into 1 kg of A and 1 kg of B. A gets 30 °C warmer. B has 2 times the specific heat."
+     },
+     {
+      "id": "i11",
+      "a": "6 °C",
+      "no": {
+       "96 °C": "turns-the-rule-round",
+       "24 °C": "thinks-all-warm-alike"
+      },
+      "show": "The same energy goes into 1 kg of A and 1 kg of B. A gets 24 °C warmer. B has 4 times the specific heat."
+     },
+     {
+      "id": "i12",
+      "a": "9 °C",
+      "no": {
+       "24 °C": "subtracts-instead",
+       "27 °C": "thinks-all-warm-alike"
+      },
+      "show": "The same energy goes into 1 kg of A and 1 kg of B. A gets 27 °C warmer. B has 3 times the specific heat."
+     },
+     {
+      "id": "i13",
+      "a": "800 J",
+      "no": {
+       "8,000 J": "repeats-a-number",
+       "80 J": "slips-a-place"
+      },
+      "show": "1 kg of a rock takes in 8,000 J and gets 10 °C warmer."
+     },
+     {
+      "id": "i14",
+      "a": "900 J",
+      "no": {
+       "22,500 J": "multiplies-instead",
+       "90 J": "slips-a-place"
+      },
+      "show": "1 kg of a rock takes in 4,500 J and gets 5 °C warmer."
+     },
+     {
+      "id": "i15",
+      "a": "800 J",
+      "no": {
+       "320,000 J": "multiplies-instead",
+       "16,000 J": "repeats-a-number"
+      },
+      "show": "1 kg of a rock takes in 16,000 J and gets 20 °C warmer."
+     },
+     {
+      "id": "i16",
+      "a": "700 J",
+      "no": {
+       "2,100 J": "repeats-a-number",
+       "70 J": "slips-a-place"
+      },
+      "show": "1 kg of a rock takes in 2,100 J and gets 3 °C warmer."
+     },
+     {
+      "id": "i17",
+      "a": "10 °C",
+      "no": {
+       "1 °C": "slips-a-place",
+       "8,100,000 °C": "multiplies-instead"
+      },
+      "show": "1 kg of aluminum takes in 9,000 J. It needs 900 J for each degree."
+     },
+     {
+      "id": "i18",
+      "a": "15 °C",
+      "no": {
+       "150 °C": "slips-a-place",
+       "10,584,000 °C": "multiplies-instead"
+      },
+      "show": "1 kg of glass takes in 12,600 J. It needs 840 J for each degree."
+     },
+     {
+      "id": "i19",
+      "a": "25 °C",
+      "no": {
+       "409,600 °C": "multiplies-instead",
+       "2.5 °C": "slips-a-place"
+      },
+      "show": "1 kg of lead takes in 3,200 J. It needs 128 J for each degree."
+     },
+     {
+      "id": "i20",
+      "a": "40 °C",
+      "no": {
+       "676,000 °C": "multiplies-instead",
+       "4 °C": "slips-a-place"
+      },
+      "show": "1 kg of gold takes in 5,200 J. It needs 130 J for each degree."
+     },
+     {
+      "id": "i21",
+      "a": "20 °C",
+      "no": {
+       "40 °C": "thinks-mass-does-not-count",
+       "38 °C": "subtracts-instead"
+      },
+      "show": "A pot of water gets 40 °C warmer on a heater in a while. The next pot holds 2 times as much water, same heater, same while."
+     },
+     {
+      "id": "i22",
+      "a": "10 °C",
+      "no": {
+       "30 °C": "thinks-mass-does-not-count",
+       "90 °C": "turns-the-rule-round"
+      },
+      "show": "A pot of water gets 30 °C warmer on a heater in a while. The next pot holds 3 times as much water, same heater, same while."
+     },
+     {
+      "id": "i23",
+      "a": "9 °C",
+      "no": {
+       "144 °C": "turns-the-rule-round",
+       "36 °C": "thinks-mass-does-not-count"
+      },
+      "show": "A pot of water gets 36 °C warmer on a heater in a while. The next pot holds 4 times as much water, same heater, same while."
+     },
+     {
+      "id": "i24",
+      "a": "5 °C",
+      "no": {
+       "125 °C": "turns-the-rule-round",
+       "20 °C": "subtracts-instead"
+      },
+      "show": "A pot of water gets 25 °C warmer on a heater in a while. The next pot holds 5 times as much water, same heater, same while."
+     },
+     {
+      "id": "i25",
+      "a": "3,600 J",
+      "no": {
+       "900 J": "gives-one-degree-only",
+       "14,400 J": "multiplies-twice"
+      },
+      "show": "1 kg of aluminum took in 3,600 J while it got 4 °C warmer. Now it cools by 4 °C."
+     },
+     {
+      "id": "i26",
+      "a": "4,200 J",
+      "no": {
+       "840 J": "gives-one-degree-only",
+       "21,000 J": "multiplies-twice"
+      },
+      "show": "1 kg of stone took in 4,200 J while it got 5 °C warmer. Now it cools by 5 °C."
+     },
+     {
+      "id": "i27",
+      "a": "4,520 J",
+      "no": {
+       "452 J": "gives-one-degree-only",
+       "45,200 J": "multiplies-twice"
+      },
+      "show": "1 kg of iron took in 4,520 J while it got 10 °C warmer. Now it cools by 10 °C."
+     },
+     {
+      "id": "i28",
+      "a": "4,700 J",
+      "no": {
+       "2,350 J": "thinks-less-comes-back",
+       "94,000 J": "multiplies-twice"
+      },
+      "show": "1 kg of silver took in 4,700 J while it got 20 °C warmer. Now it cools by 20 °C."
+     },
+     {
+      "id": "i29",
+      "a": "10 °C",
+      "no": {
+       "20 °C": "doubles-it",
+       "0.4 °C": "turns-the-rule-round"
+      },
+      "show": "A pond gets 2 °C warmer on a sunny day. The dry sand beside it has a fifth of the specific heat. Take equal masses and equal energy."
+     },
+     {
+      "id": "i30",
+      "a": "12 °C",
+      "no": {
+       "3 °C": "thinks-all-warm-alike",
+       "7 °C": "adds-instead"
+      },
+      "show": "A pond gets 3 °C warmer on a sunny day. The dry sand beside it has a quarter of the specific heat. Take equal masses and equal energy."
+     },
+     {
+      "id": "i31",
+      "a": "8 °C",
+      "no": {
+       "4 °C": "thinks-all-warm-alike",
+       "6 °C": "adds-instead"
+      },
+      "show": "A pond gets 4 °C warmer on a sunny day. The dry sand beside it has half of the specific heat. Take equal masses and equal energy."
+     },
+     {
+      "id": "i32",
+      "a": "15 °C",
+      "no": {
+       "8 °C": "adds-instead",
+       "1.67 °C": "turns-the-rule-round"
+      },
+      "show": "A pond gets 5 °C warmer on a sunny day. The dry sand beside it has a third of the specific heat. Take equal masses and equal energy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-energy-who-gets-warmer",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sh",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "e": "both alike"
+    },
+    "items": [
+     {
+      "t": "10 kg of iron, or 10 kg of aluminum",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "10 kg of lead, or 3 kg of glass",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "6 kg of silver, or 6 kg of copper",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "4 kg of glass, or 2 kg of water",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "4 kg of copper, or 4 kg of glass",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "6 kg of ice far below 0 °C, or 5 kg of water",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "1 kg of aluminum, or 1 kg of ice far below 0 °C",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "5 kg of iron, or 10 kg of aluminum",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "10 kg of glass, or 10 kg of ice far below 0 °C",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "1 kg of copper, or 4 kg of iron",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "1 kg of silver, or 1 kg of iron",
+      "g": "a",
+      "e": {
+       "b": "sh-as-b",
+       "e": "sh-as-e"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "5 kg of aluminum, or 5 kg of silver",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "10 kg of iron, or 2 kg of glass",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "3 kg of iron, or 3 kg of lead",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "6 kg of glass, or 5 kg of copper",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "6 kg of glass, or 6 kg of iron",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "4 kg of water, or 3 kg of glass",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "2 kg of ice far below 0 °C, or 2 kg of copper",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "2 kg of copper, or 1 kg of lead",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "5 kg of water, or 5 kg of aluminum",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "5 kg of ice far below 0 °C, or 3 kg of iron",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "5 kg of copper, or 5 kg of silver",
+      "g": "b",
+      "e": {
+       "a": "sh-as-a",
+       "e": "sh-as-e"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "1 kg of copper, or 3 kg of lead",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "5 kg of glass, or 1 kg of water",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "5 kg of glass, or 2 kg of ice far below 0 °C",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "3 kg of water, or 6 kg of ice far below 0 °C",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "2 kg of water, or 10 kg of glass",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "2 kg of aluminum, or 4 kg of iron",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "2 kg of iron, or 1 kg of aluminum",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "2 kg of water, or 4 kg of ice far below 0 °C",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "3 kg of aluminum, or 6 kg of iron",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "4 kg of ice far below 0 °C, or 10 kg of glass",
+      "g": "e",
+      "e": {
+       "a": "sh-as-a",
+       "b": "sh-as-b"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-cups-in-the-sun",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "dry sand and water, equal mass",
+      "q": "which gets warmer, and by how much?"
+     },
+     {
+      "p": "dry sand and wet sand, equal mass",
+      "q": "what does the water in the sand do?"
+     },
+     {
+      "p": "water, and twice as much water",
+      "q": "which warms less? by about how much?"
+     },
+     {
+      "p": "dry soil and water, equal mass",
+      "q": "which garden bed warms up first in spring: a dry or a wet one?"
+     },
+     {
+      "p": "dry sand and water, equal mass, for sun and then shade",
+      "q": "which cools faster? after the sun, put both in the shade and read for 30 minutes more"
+     }
+    ]
+   },
+   "materials": "two equal open plastic cups; a kitchen scale; two thermometers without mercury; a table by a sunny, closed window",
+   "setup": "fill the cups: {p} | about 100 g in each, unless it says twice as much | let both stand in the room until they show the same temperature",
+   "ask": "write down the start | put both in the sun side by side for 30 minutes | read every 10 minutes, thermometer in the middle, stir gently before reading | draw two lines in one graph | {q} | explain with the numbers: sand about 800, water about 4,200 J for each kilogram and degree | why is the difference smaller than five times? color, air and water that turns to vapor play a part too",
+   "watch": [
+    {
+     "see": "the sand is hot on top and cool below",
+     "means": "sand passes heat on badly",
+     "next": "stir before you read"
+    },
+    {
+     "see": "you say sand is better at catching heat",
+     "means": "it needs less energy for each degree",
+     "next": "compare joules, not only degrees"
+    },
+    {
+     "see": "you explain mild winters by the sea",
+     "means": "the sea gives off much energy while it cools a little",
+     "next": "what happens far inland?"
+    }
+   ],
+   "safety": "do not look at the sun; not a mercury thermometer: silver liquid inside means mercury; keep dry sand and soil away from the eyes and do not blow in it; wash your hands afterward; nothing is heated on a stove, in an oven or in a microwave"
+  },
+  {
+   "id": "mend-the-heat-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A high specific heat means that a thing is hot.",
+      "e": "ice water at 0 °C has about 4,200 J for each kilogram and degree; a red-hot nail only a few hundred"
+     },
+     {
+      "x": "Metal feels colder than wood in the same room, so it is colder.",
+      "e": "both have room temperature; metal takes heat from the hand faster: that is conduction"
+     },
+     {
+      "x": "Equal energy warms everything equally.",
+      "e": "8,400 J into 1 kg of water: 2 °C; into 1 kg of glass: 10 °C"
+     },
+     {
+      "x": "Water cools down fast, since it is cold stuff.",
+      "e": "1 kg of water gives off 4,200 J for each degree, iron 452: water cools slowly"
+     },
+     {
+      "x": "The beach is hotter than the sea, since the sun shines more on it.",
+      "e": "the same sunshine; sand needs only about a fifth of the energy for each degree, and in the sea it is spread through deep, moving water"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | which word is mixed up here: heat, temperature, specific heat or conduction?",
+   "watch": [
+    {
+     "see": "you use heat for temperature",
+     "means": "heat is energy that passes over; temperature is what the thermometer shows",
+     "next": "say the claim with both words"
+    },
+    {
+     "see": "you explain the cold metal by specific heat",
+     "means": "what counts first is how fast heat leaves the hand",
+     "next": "touch cloth, wood and a spoon that lay side by side"
+    },
+    {
+     "see": "you give joules and degrees",
+     "means": "that proves it",
+     "next": "find a job for which a low specific heat is good"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "joules-for-each-degree, high-number-small-rise",
+  "new place": "two-cups-in-the-sun",
+  "find the error and counterexample": "mend-the-heat-claim"
+ },
+ "left_out": {
+  "sums with Q = m × c × ΔT": "heat-transfer-calculations",
+  "heat and temperature": "temperature-vs-heat",
+  "high-number-small-rise": "bare x and y with x times y always the same; the about text says: x is the specific heat, y the rise in °C, for equal masses that take in equal energy"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+ ],
+ "lines": {
+  "num.i1": "how much energy is needed?",
+  "num.i1.why": "900 for each degree: 900 × 5 = 4,500",
+  "num.i2": "how much energy is needed?",
+  "num.i2.why": "4,200 for each degree: 4,200 × 3 = 12,600",
+  "num.i3": "how much energy is needed?",
+  "num.i3.why": "840 for each degree: 840 × 10 = 8,400",
+  "num.i4": "how much energy is needed?",
+  "num.i4.why": "128 for each degree: 128 × 20 = 2,560",
+  "num.i5": "how much energy is needed for one degree?",
+  "num.i5.why": "4,200 × 5 = 21,000",
+  "num.i6": "how much energy is needed for one degree?",
+  "num.i6.why": "452 × 10 = 4,520",
+  "num.i7": "how much energy is needed for one degree?",
+  "num.i7.why": "387 × 4 = 1,548",
+  "num.i8": "how much energy is needed for one degree?",
+  "num.i8.why": "1,700 × 2 = 3,400",
+  "num.i9": "how much warmer does B get?",
+  "num.i9.why": "5 times as much needed for each degree: 20 / 5 = 4",
+  "num.i10": "how much warmer does B get?",
+  "num.i10.why": "2 times as much needed for each degree: 30 / 2 = 15",
+  "num.i11": "how much warmer does B get?",
+  "num.i11.why": "4 times as much needed for each degree: 24 / 4 = 6",
+  "num.i12": "how much warmer does B get?",
+  "num.i12.why": "3 times as much needed for each degree: 27 / 3 = 9",
+  "num.i13": "how much energy does 1 kg of it need for one degree?",
+  "num.i13.why": "8,000 / 10 = 800",
+  "num.i14": "how much energy does 1 kg of it need for one degree?",
+  "num.i14.why": "4,500 / 5 = 900",
+  "num.i15": "how much energy does 1 kg of it need for one degree?",
+  "num.i15.why": "16,000 / 20 = 800",
+  "num.i16": "how much energy does 1 kg of it need for one degree?",
+  "num.i16.why": "2,100 / 3 = 700",
+  "num.i17": "how much warmer does it get?",
+  "num.i17.why": "9,000 / 900 = 10",
+  "num.i18": "how much warmer does it get?",
+  "num.i18.why": "12,600 / 840 = 15",
+  "num.i19": "how much warmer does it get?",
+  "num.i19.why": "3,200 / 128 = 25",
+  "num.i20": "how much warmer does it get?",
+  "num.i20.why": "5,200 / 130 = 40",
+  "num.i21": "how much warmer does the larger pot get?",
+  "num.i21.why": "the same energy for 2 times the mass: 40 / 2 = 20",
+  "num.i22": "how much warmer does the larger pot get?",
+  "num.i22.why": "the same energy for 3 times the mass: 30 / 3 = 10",
+  "num.i23": "how much warmer does the larger pot get?",
+  "num.i23.why": "the same energy for 4 times the mass: 36 / 4 = 9",
+  "num.i24": "how much warmer does the larger pot get?",
+  "num.i24.why": "the same energy for 5 times the mass: 25 / 5 = 5",
+  "num.i25": "how much energy does it give off?",
+  "num.i25.why": "the way back gives off the same: 900 × 4 = 3,600",
+  "num.i26": "how much energy does it give off?",
+  "num.i26.why": "the way back gives off the same: 840 × 5 = 4,200",
+  "num.i27": "how much energy does it give off?",
+  "num.i27.why": "the way back gives off the same: 452 × 10 = 4,520",
+  "num.i28": "how much energy does it give off?",
+  "num.i28.why": "the way back gives off the same: 235 × 20 = 4,700",
+  "num.i29": "how much warmer does the sand get?",
+  "num.i29.why": "the sand needs 5 times less for each degree: 2 × 5 = 10",
+  "num.i30": "how much warmer does the sand get?",
+  "num.i30.why": "the sand needs 4 times less for each degree: 3 × 4 = 12",
+  "num.i31": "how much warmer does the sand get?",
+  "num.i31.why": "the sand needs 2 times less for each degree: 4 × 2 = 8",
+  "num.i32": "how much warmer does the sand get?",
+  "num.i32.why": "the sand needs 3 times less for each degree: 5 × 3 = 15",
+  "sh.a": "every item has its own reason",
+  "sh.r1": "10 × 0.45 = 4.5 and 10 × 0.9 = 9 kJ for each degree: the first needs less for a degree",
+  "sh.r2": "10 × 0.13 = 1.3 and 3 × 0.84 = 2.52 kJ for each degree: the first needs less for a degree",
+  "sh.r3": "6 × 0.24 = 1.44 and 6 × 0.39 = 2.34 kJ for each degree: the first needs less for a degree",
+  "sh.r4": "4 × 0.84 = 3.36 and 2 × 4.2 = 8.4 kJ for each degree: the first needs less for a degree",
+  "sh.r5": "4 × 0.39 = 1.56 and 4 × 0.84 = 3.36 kJ for each degree: the first needs less for a degree",
+  "sh.r6": "6 × 2.1 = 12.6 and 5 × 4.2 = 21 kJ for each degree: the first needs less for a degree",
+  "sh.r7": "1 × 0.9 = 0.9 and 1 × 2.1 = 2.1 kJ for each degree: the first needs less for a degree",
+  "sh.r8": "5 × 0.45 = 2.25 and 10 × 0.9 = 9 kJ for each degree: the first needs less for a degree",
+  "sh.r9": "10 × 0.84 = 8.4 and 10 × 2.1 = 21 kJ for each degree: the first needs less for a degree",
+  "sh.r10": "1 × 0.39 = 0.39 and 4 × 0.45 = 1.8 kJ for each degree: the first needs less for a degree",
+  "sh.r11": "1 × 0.24 = 0.24 and 1 × 0.45 = 0.45 kJ for each degree: the first needs less for a degree",
+  "sh.b": "every item has its own reason",
+  "sh.r12": "5 × 0.9 = 4.5 and 5 × 0.24 = 1.2 kJ for each degree: the second needs less for a degree",
+  "sh.r13": "10 × 0.45 = 4.5 and 2 × 0.84 = 1.68 kJ for each degree: the second needs less for a degree",
+  "sh.r14": "3 × 0.45 = 1.35 and 3 × 0.13 = 0.39 kJ for each degree: the second needs less for a degree",
+  "sh.r15": "6 × 0.84 = 5.04 and 5 × 0.39 = 1.95 kJ for each degree: the second needs less for a degree",
+  "sh.r16": "6 × 0.84 = 5.04 and 6 × 0.45 = 2.7 kJ for each degree: the second needs less for a degree",
+  "sh.r17": "4 × 4.2 = 16.8 and 3 × 0.84 = 2.52 kJ for each degree: the second needs less for a degree",
+  "sh.r18": "2 × 2.1 = 4.2 and 2 × 0.39 = 0.78 kJ for each degree: the second needs less for a degree",
+  "sh.r19": "2 × 0.39 = 0.78 and 1 × 0.13 = 0.13 kJ for each degree: the second needs less for a degree",
+  "sh.r20": "5 × 4.2 = 21 and 5 × 0.9 = 4.5 kJ for each degree: the second needs less for a degree",
+  "sh.r21": "5 × 2.1 = 10.5 and 3 × 0.45 = 1.35 kJ for each degree: the second needs less for a degree",
+  "sh.r22": "5 × 0.39 = 1.95 and 5 × 0.24 = 1.2 kJ for each degree: the second needs less for a degree",
+  "sh.e": "every item has its own reason",
+  "sh.r23": "1 × 0.39 = 0.39 and 3 × 0.13 = 0.39 kJ for each degree: equal",
+  "sh.r24": "5 × 0.84 = 4.2 and 1 × 4.2 = 4.2 kJ for each degree: equal",
+  "sh.r25": "5 × 0.84 = 4.2 and 2 × 2.1 = 4.2 kJ for each degree: equal",
+  "sh.r26": "3 × 4.2 = 12.6 and 6 × 2.1 = 12.6 kJ for each degree: equal",
+  "sh.r27": "2 × 4.2 = 8.4 and 10 × 0.84 = 8.4 kJ for each degree: equal",
+  "sh.r28": "2 × 0.9 = 1.8 and 4 × 0.45 = 1.8 kJ for each degree: equal",
+  "sh.r29": "2 × 0.45 = 0.9 and 1 × 0.9 = 0.9 kJ for each degree: equal",
+  "sh.r30": "2 × 4.2 = 8.4 and 4 × 2.1 = 8.4 kJ for each degree: equal",
+  "sh.r31": "3 × 0.9 = 2.7 and 6 × 0.45 = 2.7 kJ for each degree: equal",
+  "sh.r32": "4 × 2.1 = 8.4 and 10 × 0.84 = 8.4 kJ for each degree: equal",
+  "sh": "the same small amount of energy goes into each: which gets warmer? (kJ for each kilogram and degree, rounded: water 4.2, ice 2.1, aluminum 0.9, glass 0.84, iron 0.45, copper 0.39, silver 0.24, lead 0.13)"
+ }
+}

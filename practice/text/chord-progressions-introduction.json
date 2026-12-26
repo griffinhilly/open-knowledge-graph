@@ -1,0 +1,281 @@
+{
+ "title": "Chord progressions",
+ "intro": "You are learning how chords follow one another in a row, and how to number them. With the numbers, you can move a row into another key.",
+ "errors": {
+  "mixes-major-and-minor": {
+   "means": "You may have the right letters but have mixed up major and minor.",
+   "next": "Which chords have an “m” behind them?"
+  },
+  "off-by-one-step": {
+   "means": "You may have counted one step too far.",
+   "next": "Put a finger on the first note of the scale and say “one.”"
+  },
+  "moves-only-the-start": {
+   "means": "You may have moved the first chords and left the rest.",
+   "next": "Write a number under each chord."
+  },
+  "another-progression": {
+   "means": "You chose chords of the new key, but in another row.",
+   "next": "Are the numbers the same as before?"
+  },
+  "end-as-a": {
+   "means": "You may have heard V to I because the line ends at home or has V in it.",
+   "next": "Which chord stands just before the last one?"
+  },
+  "end-as-h": {
+   "means": "You may have taken it for a stop on V because V is near the end.",
+   "next": "What is the very last chord?"
+  },
+  "end-as-d": {
+   "means": "You may have taken it for V to vi because of a minor chord or a V.",
+   "next": "Is the last chord the home chord or the sixth?"
+  },
+  "end-as-p": {
+   "means": "You may have taken it for IV to I because it ends at home or has IV in it.",
+   "next": "Count the chord before the last. Is it on the fourth or fifth step?"
+  }
+ },
+ "tasks": {
+  "numbers-to-chords": {
+   "title": "From numbers to chords",
+   "about": "This checks that you can turn Roman numerals into the chords of a key."
+  },
+  "same-road-other-key": {
+   "title": "Same road, other key",
+   "about": "This checks that you can move a row of chords into another key."
+  },
+  "how-does-it-end": {
+   "title": "How does it end?",
+   "about": "This checks that you can name the way a line of chords ends."
+  },
+  "twelve-boxes": {
+   "title": "Twelve boxes of blues",
+   "materials": "paper and a pencil; an instrument is an extra",
+   "setup": "Key: {k}\n{c}\nPlan:\nI I I I\nIV IV I I\nV IV I I",
+   "say": "Draw three rows of four boxes. Each box is one measure of four beats. Write the numerals in, then the chord names.\nCompare: {a}.\nTap four beats for each box and say the chord name on beat 1. Go through twice without a stop.\nMake up words about something ordinary, such as a late bus. Sing line 1, line 1 again, then a rhyming answer. Each line takes one row, and its last measure stays free.\nWrite the plan in another key.\nCheck three marks: there are 12 boxes; chords change in boxes 5, 7, 9, 10 and 11; line 3 answers line 1.",
+   "watch": [
+    {
+     "see": "If you get lost in row 1:",
+     "means": "Four boxes look alike.",
+     "next": "Count “1 2 3 4, 2 2 3 4, 3 2 3 4, 4 2 3 4.”"
+    },
+    {
+     "see": "If your version of a song differs:",
+     "means": "The blues has many versions.",
+     "next": "Write down where yours differs."
+    },
+    {
+     "see": "If your words turn out sad:",
+     "means": "They do not have to be.",
+     "next": "Try a funny or a proud line, as many blues songs do."
+    },
+    {
+     "see": "If you play an instrument that can do chords:",
+     "means": "You can hear the plan.",
+     "next": "Try it slowly, with one stroke on each beat 1."
+    }
+   ],
+   "safety": "Tap softly on a table or your knees, not on anything that can break. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "C C C C / F F C C / G F C C": "\nC C C C\nF F C C\nG F C C",
+    "G G G G / C C G G / D C G G": "\nG G G G\nC C G G\nD C G G",
+    "A A A A / D D A A / E D A A": "\nA A A A\nD D A A\nE D A A",
+    "F F F F / B♭ B♭ F F / C B♭ F F": "\nF F F F\nB♭ B♭ F F\nC B♭ F F"
+   }
+  },
+  "four-chords-four-orders": {
+   "title": "Four chords, four orders",
+   "materials": "four slips of paper and a pencil; an instrument is an extra",
+   "setup": "Key: {k}\n{c}",
+   "say": "Put each chord on a slip, its name in front and its numeral on the back. Lay an order that ends at home and write it down. Then lay one that stops and waits, one with a surprise, and one that closes gently.\nCompare the ends: {e}.\nTurn the slips over and write your best order in numerals. Write it in another key from those numerals.\nIf you or a partner can play it, write one word for each ending before you talk.\nCheck two marks: the four endings differ in the last two chords, and in the old key your numerals give the chords you began with.",
+   "watch": [
+    {
+     "see": "If two orders sound alike to you:",
+     "means": "Only the middle differs.",
+     "next": "Change the last two chords, which do the most."
+    },
+    {
+     "see": "If your word differs from your partner’s:",
+     "means": "Both of you may have heard rightly.",
+     "next": "Ask what you listened to: the bass, the tune or the end."
+    },
+    {
+     "see": "If a chord got an “m” that should have none:",
+     "means": "Only small numerals get it.",
+     "next": "Remember that I, IV and V are major here."
+    },
+    {
+     "see": "If you have no instrument:",
+     "means": "The slips are enough.",
+     "next": "Sing one note with the name of each chord."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "home: … G C; waiting: … G; surprise: … G Am; gentle: … F C": "\nhome: … G C\nwaiting: … G\nsurprise: … G Am\ngentle: … F C",
+    "home: … D G; waiting: … D; surprise: … D Em; gentle: … C G": "\nhome: … D G\nwaiting: … D\nsurprise: … D Em\ngentle: … C G",
+    "home: … A D; waiting: … A; surprise: … A Bm; gentle: … G D": "\nhome: … A D\nwaiting: … A\nsurprise: … A Bm\ngentle: … G D",
+    "home: … C F; waiting: … C; surprise: … C Dm; gentle: … B♭ F": "\nhome: … C F\nwaiting: … C\nsurprise: … C Dm\ngentle: … B♭ F"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i1.why": "Count the steps of the scale: I is C, V is G, vi is Am, IV is F.",
+  "num.i2": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i2.why": "Count the steps of the scale: I is G, ii is Am, IV is C.",
+  "num.i3": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i3.why": "Count the steps of the scale: I is D, IV is G, V is A.",
+  "num.i4": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i4.why": "Count the steps of the scale: I is F, ii is Gm, IV is B♭.",
+  "num.i5": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i5.why": "Count the steps of the scale: I is A, vi is F♯m, ii is Bm, V is E.",
+  "num.i6": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i6.why": "Count the steps of the scale: I is B♭, ii is Cm, IV is E♭.",
+  "num.i7": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i7.why": "Count the steps of the scale: I is E♭, IV is A♭, V is B♭.",
+  "num.i8": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i8.why": "Count the steps of the scale: I is E, V is B, IV is A.",
+  "num.i9": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i9.why": "Count the steps of the scale: I is C, V is G, IV is F.",
+  "num.i10": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i10.why": "Count the steps of the scale: iii is Bm, vi is Em, ii is Am, V is D.",
+  "num.i11": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i11.why": "Count the steps of the scale: IV is G, V is A, iii is F♯m, vi is Bm.",
+  "num.i12": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i12.why": "Count the steps of the scale: I is F, IV is B♭, V is C.",
+  "num.i13": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i13.why": "Count the steps of the scale: I is A, V is E, vi is F♯m, IV is D.",
+  "num.i14": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i14.why": "Count the steps of the scale: ii is Cm, V is F, I is B♭.",
+  "num.i15": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i15.why": "Count the steps of the scale: I is E♭, V is B♭, IV is A♭.",
+  "num.i16": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i16.why": "Count the steps of the scale: I is E, IV is A, V is B.",
+  "num.i17": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i17.why": "Count the steps of the scale: I is C, ii is Dm, IV is F.",
+  "num.i18": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i18.why": "Count the steps of the scale: I is G, V is D, IV is C.",
+  "num.i19": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i19.why": "Count the steps of the scale: iii is F♯m, vi is Bm, ii is Em, V is A.",
+  "num.i20": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i20.why": "Count the steps of the scale: I is F, vi is Dm, ii is Gm, V is C.",
+  "num.i21": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i21.why": "Count the steps of the scale: I is A, IV is D, V is E.",
+  "num.i22": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i22.why": "Count the steps of the scale: I is B♭, IV is E♭, V is F.",
+  "num.i23": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i23.why": "Count the steps of the scale: iii is Gm, vi is Cm, ii is Fm, V is B♭.",
+  "num.i24": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i24.why": "Count the steps of the scale: vi is C♯m, IV is A, I is E, V is B.",
+  "num.i25": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i25.why": "Count the steps of the scale: I is C, iii is Em, IV is F, V is G.",
+  "num.i26": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i26.why": "Count the steps of the scale: I is G, V is D, vi is Em, IV is C.",
+  "num.i27": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i27.why": "Count the steps of the scale: I is D, iii is F♯m, IV is G, V is A.",
+  "num.i28": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i28.why": "Count the steps of the scale: iii is Am, vi is Dm, ii is Gm, V is C.",
+  "num.i29": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i29.why": "Count the steps of the scale: I is A, ii is Bm, IV is D.",
+  "num.i30": "Capital numerals are major, small ones minor (m). Which chords are they? Tap one. Then tap the check mark.",
+  "num.i30.why": "Count the steps of the scale: iii is Dm, vi is Gm, ii is Cm, V is F.",
+  "move.i1": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i1.why": "In numbers it is I iii IV V. In F major that gives F Am B♭ C.",
+  "move.i2": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i2.why": "In numbers it is I ii IV I. In F major that gives F Gm B♭ F.",
+  "move.i3": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i3.why": "In numbers it is ii V I I. In E major that gives F♯m B E E.",
+  "move.i4": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i4.why": "In numbers it is iii vi ii V. In E♭ major that gives Gm Cm Fm B♭.",
+  "move.i5": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i5.why": "In numbers it is I V IV I. In D major that gives D A G D.",
+  "move.i6": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i6.why": "In numbers it is I IV V I. In E♭ major that gives E♭ A♭ B♭ E♭.",
+  "move.i7": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i7.why": "In numbers it is I vi ii V. In A major that gives A F♯m Bm E.",
+  "move.i8": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i8.why": "In numbers it is iii vi ii V. In E major that gives G♯m C♯m F♯m B.",
+  "move.i9": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i9.why": "In numbers it is I V IV I. In C major that gives C G F C.",
+  "move.i10": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i10.why": "In numbers it is iii vi ii V. In F major that gives Am Dm Gm C.",
+  "move.i11": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i11.why": "In numbers it is I IV I V. In G major that gives G C G D.",
+  "move.i12": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i12.why": "In numbers it is iii vi ii V. In C major that gives Em Am Dm G.",
+  "move.i13": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i13.why": "In numbers it is I V IV I. In F major that gives F C B♭ F.",
+  "move.i14": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i14.why": "In numbers it is I vi IV V. In C major that gives C Am F G.",
+  "move.i15": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i15.why": "In numbers it is ii V I I. In C major that gives Dm G C C.",
+  "move.i16": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i16.why": "In numbers it is I iii IV V. In A major that gives A C♯m D E.",
+  "move.i17": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i17.why": "In numbers it is ii V I I. In A major that gives Bm E A A.",
+  "move.i18": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i18.why": "In numbers it is I iii IV V. In D major that gives D F♯m G A.",
+  "move.i19": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i19.why": "In numbers it is iii vi ii V. In E major that gives G♯m C♯m F♯m B.",
+  "move.i20": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i20.why": "In numbers it is vi IV I V. In A major that gives F♯m D A E.",
+  "move.i21": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i21.why": "In numbers it is iii vi ii V. In A major that gives C♯m F♯m Bm E.",
+  "move.i22": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i22.why": "In numbers it is vi IV I V. In D major that gives Bm G D A.",
+  "move.i23": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i23.why": "In numbers it is vi IV I V. In F major that gives Dm B♭ F C.",
+  "move.i24": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i24.why": "In numbers it is I IV I V. In B♭ major that gives B♭ E♭ B♭ F.",
+  "move.i25": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i25.why": "In numbers it is iii vi ii V. In C major that gives Em Am Dm G.",
+  "move.i26": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i26.why": "In numbers it is I IV I V. In G major that gives G C G D.",
+  "move.i27": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i27.why": "In numbers it is I IV V I. In D major that gives D G A D.",
+  "move.i28": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i28.why": "In numbers it is I IV I V. In E♭ major that gives E♭ A♭ E♭ B♭.",
+  "move.i29": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i29.why": "In numbers it is I vi IV V. In C major that gives C Am F G.",
+  "move.i30": "Which chords are the same progression in the new key? (m = minor) Tap one. Then tap the check mark.",
+  "move.i30.why": "In numbers it is iii vi ii V. In E♭ major that gives Gm Cm Fm B♭.",
+  "end": "How does the line end? (I is the chord with the name of the key, IV the 4th, V the 5th, vi the 6th.) Tap one. Then tap the check mark.",
+  "end.a": "The usual full close",
+  "end.h": "A half close; it waits for an answer",
+  "end.d": "A surprise close",
+  "end.p": "A gentler close",
+  "end.a1": "In C major that is IV V I.",
+  "end.a2": "In F major that is ii V I.",
+  "end.a3": "In E♭ major that is vi V I.",
+  "end.a4": "In G major that is IV V I.",
+  "end.a5": "In A major that is ii V I.",
+  "end.a6": "In E major that is vi V I.",
+  "end.a7": "In D major that is IV V I.",
+  "end.a8": "In B♭ major that is ii V I.",
+  "end.h1": "In G major that is I IV V.",
+  "end.h2": "In A major that is I ii V.",
+  "end.h3": "In E major that is vi IV V.",
+  "end.h4": "In D major that is I IV V.",
+  "end.h5": "In B♭ major that is I ii V.",
+  "end.h6": "In C major that is vi IV V.",
+  "end.h7": "In F major that is I IV V.",
+  "end.h8": "In E♭ major that is I ii V.",
+  "end.d1": "In D major that is IV V vi.",
+  "end.d2": "In B♭ major that is ii V vi.",
+  "end.d3": "In C major that is I V vi.",
+  "end.d4": "In F major that is IV V vi.",
+  "end.d5": "In E♭ major that is ii V vi.",
+  "end.d6": "In G major that is I V vi.",
+  "end.d7": "In A major that is IV V vi.",
+  "end.d8": "In E major that is ii V vi.",
+  "end.p1": "In F major that is I IV I.",
+  "end.p2": "In E♭ major that is vi IV I.",
+  "end.p3": "In G major that is iii IV I.",
+  "end.p4": "In A major that is I IV I.",
+  "end.p5": "In E major that is vi IV I.",
+  "end.p6": "In D major that is iii IV I.",
+  "end.p7": "In B♭ major that is I IV I.",
+  "end.p8": "In C major that is vi IV I."
+ }
+}

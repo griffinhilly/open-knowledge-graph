@@ -1,0 +1,923 @@
+{
+ "topic": "fallacy-identification-and-analysis",
+ "learner": "self",
+ "understand": {
+  "three": "analysis takes three steps: find the place where the step breaks, say what is missing there, say why it still convinces",
+  "why": "a fallacy works because it copies a good pattern: experts are often right, small things do sometimes grow, a liar does deserve a second look",
+  "border": "the same kind of sentence can be a fallacy in one case and a fair reason in another; what decides is whether it bears on the question",
+  "person": "who paid for a test, or whether a witness was there, bears on how far to trust them; shoes, age and bad manners do not",
+  "more": "ask which fact would turn the bad argument into a fair one; that fact is what is missing",
+  "end": "a broken argument leaves the question open"
+ },
+ "can": {
+  "judge": {
+   "claim": "explain",
+   "does": "tells a real slip from a fair reason of the same kind"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "says which fact would turn a slip into a fair argument"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes where it breaks, what is missing and why it convinces"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "writes a fair and a foul use of the same kind of reason"
+  }
+ },
+ "errors": {
+  "really-as-b": {
+   "looks": "calls the reason beside the question",
+   "suggests": "it speaks about a person, a feeling or a habit",
+   "next": "ask: if this were not so, would the claim be any weaker?"
+  },
+  "really-as-j": {
+   "looks": "says that the claim goes too far",
+   "suggests": "the claim is strong or unpleasant",
+   "next": "compare the size of the claim with the size of what was seen or tested"
+  },
+  "really-as-k": {
+   "looks": "lets it stand",
+   "suggests": "the reason is true, or it is said with care",
+   "next": "a true reason is not yet a reason for this claim"
+  },
+  "about-the-same-thing": {
+   "looks": "picks a fact on the subject that does not touch the gap",
+   "suggests": "it uses the same words as the argument",
+   "next": "put it between reason and claim: does the step hold now?"
+  },
+  "louder-not-firmer": {
+   "looks": "picks a fact that only makes the reason bigger, newer or more famous",
+   "suggests": "more of it feels like more proof",
+   "next": "ask what was missing; was it really the size?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "looks-like-one",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "really",
+    "groups": {
+     "b": "It fails: the reason is beside the question",
+     "j": "It fails: on the right subject, but it claims too much",
+     "k": "It holds, although it looks like a fallacy"
+    },
+    "items": [
+     {
+      "t": "“Do not trust her count of the birds. She cannot sing in tune.”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Do not trust her count of the birds. She stood on the other side of the hill.”",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“Do not trust any count of birds. Hers was off by two.”",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“His report on the glue is worthless. He wears a silly hat.”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Read his report on the glue with care. The glue firm paid him for it.”",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“His report on the glue is false. The glue firm paid him for it.”",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“You must give me the part. I would cry all week.”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Give the boy another day for his essay. He was in bed with a fever.”",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“Give the boy no essays this year. He was in bed with a fever on Monday.”",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The tea must be healthy. My grandmother keeps it in such a pretty tin.”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The tea cures colds. Mine was gone after a week of it.”",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The tea may help with sleep. In a trial by lot, those who drank it slept a bit longer.”",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“This is the best song of the year. Its singer and I have the same birthday.”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“This is the best-known song of the year. Nine of ten people we asked, picked by lot, could sing it.”",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“Everybody on earth knows this song. Nine of ten people we asked in town could sing it.”",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The engineer is wrong about the crack. She is new in town.”",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Ask a second engineer about the crack. The first one saw only a photo of it.”",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“The bridge will fall this week. The engineer has found a crack.”",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The plan for the garden is bad. Its author never says good morning.”",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The plan for the garden will not work as drawn. It needs twelve beds, and there is room for seven.”",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“No garden will ever work here. This plan has too many beds.”",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“If one tile slides, the rain gets in and the beam below gets wet. So fix the tile now.”",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“If one tile slides, the whole house will be lost by Sunday.”",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Do not fix the tile. The roofer has a loud voice.”",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Either the lamp has no power or the bulb is dead. The bulb works in another lamp. So this lamp gets no power.”",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“Either you help on Saturday, or you have never cared about this club.”",
+      "g": "j",
+      "w": "j9",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“You ought to help on Saturday. Everybody with good shoes will be there.”",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“My doctor says that this ankle needs two weeks of rest, so I will rest it.”",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“My doctor says that this ankle needs rest, so nobody should ever run.”",
+      "g": "j",
+      "w": "j10",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“My doctor says that the old king never crossed the sea, and she has never lost a patient.”",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“She lied about the last three deliveries. I would count the boxes this time.”",
+      "g": "k",
+      "w": "k11",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“She lied about the last delivery. So there are no boxes at all in the shed.”",
+      "g": "j",
+      "w": "j11",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The number of boxes is wrong. The girl who counted them has a loud laugh.”",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“Since the new clock was hung up, two pupils have been late. New clocks make people late.”",
+      "g": "j",
+      "w": "j12",
+      "e": {
+       "b": "really-as-b",
+       "k": "really-as-k"
+      }
+     },
+     {
+      "t": "“The new clock is five minutes slow. Pupils who go by it come late.”",
+      "g": "k",
+      "w": "k12",
+      "e": {
+       "b": "really-as-b",
+       "j": "really-as-j"
+      }
+     },
+     {
+      "t": "“The new clock must be right. It was a present from a very old friend.”",
+      "g": "b",
+      "w": "b12",
+      "e": {
+       "j": "really-as-j",
+       "k": "really-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-missing-fact",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "missing",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“If we take one late essay, soon nobody will hand in on time.”",
+      "a": "Last year one exception was followed by no fewer than twenty late essays.",
+      "no": {
+       "The essay in question is all about late trains and how to live with them.": "about-the-same-thing",
+       "One late essay is already much too much.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“This cream helps. The champion Ada Voss uses it.”",
+      "a": "Ada Voss has also studied skin and has run the tests of it.",
+      "no": {
+       "Ada Voss trains outdoors in all kinds of weather, even in snow.": "about-the-same-thing",
+       "Ada Voss has won even more medals than people think.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The new bench made the street quieter. It got quiet after it came.”",
+      "a": "Streets with no new bench were as loud as before.",
+      "no": {
+       "The bench is made of wood and has room for four people.": "about-the-same-thing",
+       "It got quiet only one day after the bench came.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Do not believe his story about the ferry. He is a bad cook.”",
+      "a": "He also was not on the ferry that day.",
+      "no": {
+       "The ferry’s small kitchen is on board, below the deck.": "about-the-same-thing",
+       "He has burned dinner five times this month.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Either we buy the red van, or we have no van.”",
+      "a": "The red van is the only one for sale that we can pay for.",
+      "no": {
+       "The red van comes with an unusual number of seats.": "about-the-same-thing",
+       "We need a van very badly, as never before.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“All swans in the park are tame. This one ate from my hand.”",
+      "a": "The keeper has seen each of them eat from a hand.",
+      "no": {
+       "A grown swan can be very heavy: over twenty pounds.": "about-the-same-thing",
+       "This one ate from my hand three times in a row.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“You should vote for her idea. She was so sad last week.”",
+      "a": "Her idea would help more people for less money than the others.",
+      "no": {
+       "Her idea came to her on the day when she was sad.": "about-the-same-thing",
+       "She was even sadder than anybody knows.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The witness is wrong about the red car. He is only nine.”",
+      "a": "From where he stood, a wall hid the road.",
+      "no": {
+       "Nine is his age, and he will be ten in May.": "about-the-same-thing",
+       "He is even the youngest pupil in his class.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Everybody buys this lamp, so it must last long.”",
+      "a": "Buyers need a new one only after ten years.",
+      "no": {
+       "The lamp comes in green, in white and in black.": "about-the-same-thing",
+       "Even more people bought it this month than last month.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The fish died after the fair. The fair killed them.”",
+      "a": "Paint from the rides has been found in the dead fish.",
+      "no": {
+       "The fair comes to the town once a year in June.": "about-the-same-thing",
+       "The fish died in the very night after the fair, all of them.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“She must have taken the key. She ran when she saw us.”",
+      "a": "The key was found in the coat that she had on.",
+      "no": {
+       "The key belongs to the door of the music room upstairs.": "about-the-same-thing",
+       "Nobody had ever seen her run so very fast.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“If you open the window, we will all be ill by Monday.”",
+      "a": "The last four times it stood open, half of us fell ill.",
+      "no": {
+       "The window faces the yard and has two wings.": "about-the-same-thing",
+       "We will all be not just ill, but very ill.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The museum is dull. My friend yawned there.”",
+      "a": "Forty of the fifty guests asked called it dull.",
+      "no": {
+       "My friend was there on a Tuesday, near the ships.": "about-the-same-thing",
+       "My friend yawned for a very long time indeed.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“You want a shorter play, so you want no theater at all.”",
+      "a": "You wrote that you want to close the theater.",
+      "no": {
+       "The play lasts three hours with one break.": "about-the-same-thing",
+       "What you want is for it to be much, much shorter.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“This old map is right. It hangs in a gold frame.”",
+      "a": "Three surveys have since found the same coast.",
+      "no": {
+       "The frame was made by a famous goldsmith in Alder.": "about-the-same-thing",
+       "The gold on the frame is thicker than usual.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“My sister studied all night and failed. Studying does not help.”",
+      "a": "Among 200 pupils, studying made no difference.",
+      "no": {
+       "My sister studied at the kitchen table with tea.": "about-the-same-thing",
+       "My sister studied for two nights, not just one.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The mayor’s dog likes the new path, so people will, too.”",
+      "a": "Most people who tried the path said that they like it.",
+      "no": {
+       "The path is made of light gravel and runs by the lake.": "about-the-same-thing",
+       "Of all the paths in town, the dog likes it best.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“He says the wall is Roman. He grew up here.”",
+      "a": "He dug beside it and found Roman coins under its stones.",
+      "no": {
+       "He was born in the red house and still lives there.": "about-the-same-thing",
+       "His family has been living in this place for two hundred years.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“We lost since the coach changed the shirts. Bring the old shirts back.”",
+      "a": "With shirts drawn by lot, we lost only in the new ones.",
+      "no": {
+       "The new shirts are blue with a white stripe.": "about-the-same-thing",
+       "We have lost each game since then, all five of them.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The song is stolen. It came out later than the other one.”",
+      "a": "No fewer than forty notes in a row are the same in both songs.",
+      "no": {
+       "Both songs were first heard on the radio in spring.": "about-the-same-thing",
+       "It came out not one year later but two.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“You cannot judge the soup. You have never cooked for a king.”",
+      "a": "You have a cold and cannot taste a thing today.",
+      "no": {
+       "The king likes soup with leeks and with pepper.": "about-the-same-thing",
+       "You have in fact never cooked for anyone.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“No one has seen a wolf here, so there is none.”",
+      "a": "Cameras on every path took no picture of one in a year.",
+      "no": {
+       "Wolves live in packs and can walk far in a night.": "about-the-same-thing",
+       "No one at all has seen one, not even the hunters.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“This diary is from 1810. It smells old.”",
+      "a": "Paper and ink of this kind were made only around 1810.",
+      "no": {
+       "The diary has 90 pages and a small brass lock.": "about-the-same-thing",
+       "It smells older than any other book in the room.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“They were seen together, so they planned it together.”",
+      "a": "A letter from her to him lays out the whole plan.",
+      "no": {
+       "They were seen together at the bakery on Main Street.": "about-the-same-thing",
+       "They were seen together not once but three times.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The test must be easy. Our best pupil needed only ten minutes.”",
+      "a": "More than nine pupils in ten finished it without a mistake.",
+      "no": {
+       "The test is two pages long and was printed on Monday.": "about-the-same-thing",
+       "Our best pupil could even have done it in five.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“That well must be deep. The villagers are proud of it.”",
+      "a": "The bottom is deeper than a rope of ninety feet can reach.",
+      "no": {
+       "The well stands in the middle of the old market.": "about-the-same-thing",
+       "The villagers are prouder of it than of their church.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Our plan failed once, so it will always fail.”",
+      "a": "The thing that stopped it cannot be changed.",
+      "no": {
+       "The four steps of the plan fit on one page.": "about-the-same-thing",
+       "It failed so badly that people still talk about it.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“You are a guest here, so your idea for the kitchen is bad.”",
+      "a": "The idea needs a gas line, and the house has none.",
+      "no": {
+       "The kitchen has two windows and a stone floor.": "about-the-same-thing",
+       "You have been a guest in this house for only two short days.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“He is the best-dressed man in court, so he tells the truth.”",
+      "a": "What he says matches the film from the door camera.",
+      "no": {
+       "His coat is dark blue and was made by a tailor.": "about-the-same-thing",
+       "He is the best-dressed man that the court has ever seen.": "louder-not-firmer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Longer books are better. The two I love most are long.”",
+      "a": "In 36 of forty pairs, readers liked the longer book better.",
+      "no": {
+       "The two that I love most are a sea story and a ghost story.": "about-the-same-thing",
+       "I love those two more than all my other books.": "louder-not-firmer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-sentences-of-analysis",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "We should not follow Mr. Lund’s plan for the pond. He has lost two umbrellas this year.",
+      "g": "lost umbrellas say nothing about ponds",
+      "p": "a careless person does sometimes make careless plans"
+     },
+     {
+      "x": "This charm brings luck. I hung it by the door, and a week later my lost key was back.",
+      "g": "many lost keys turn up within a week without a charm",
+      "p": "what we do before a good thing happens is often what helped"
+     },
+     {
+      "x": "If we change one line of the old song, we will have no songs left of our own.",
+      "g": "the steps from one line to all songs are missing",
+      "p": "habits do sometimes get lost bit by bit"
+     },
+     {
+      "x": "Three thousand people have bought the course, so it must be good.",
+      "g": "buying comes before knowing whether it is good",
+      "p": "where many people go back again and again, there is often something good"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an argument, invented: “{x}”",
+   "ask": "copy it and underline the words where the step breaks | write sentence 1, the place: “It goes from … to …” | sentence 2, the gap: “This does not show …, because …”; compare: {g} | sentence 3, the pull: “It still convinces, since often …”; compare: {p} | now add one fact that would make it a fair argument | check three marks: sentence 1 quotes at least two words; sentence 2 would still be true if you liked the conclusion; sentence 3 names something that is really often so",
+   "watch": [
+    {
+     "see": "sentence 3 says only that people are easily fooled",
+     "means": "then you have not yet found the good pattern that it copies",
+     "next": "ask when a step like this is right"
+    },
+    {
+     "see": "you wrote the name of a fallacy and stopped",
+     "means": "the name is a label, not an analysis",
+     "next": "cover the name and say in plain words what is missing"
+    },
+    {
+     "see": "the argument seems fair to you after all",
+     "means": "it may be a border case",
+     "next": "write down what would have to be so for it to hold"
+    },
+    {
+     "see": "your gap differs from ours",
+     "means": "an argument can break in two places",
+     "next": "check that yours lies between the reason and the claim"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-it-fair-make-it-foul",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "something about the person who speaks",
+      "f": "He says the film is dull, but he slept through it.",
+      "u": "He says the film is dull, but look at his haircut."
+     },
+     {
+      "k": "what an expert says",
+      "f": "The baker says the dough needs another hour.",
+      "u": "The baker says the bridge needs another bolt."
+     },
+     {
+      "k": "a chain of steps",
+      "f": "If the hose freezes, it cracks, and in spring it leaks.",
+      "u": "If the hose freezes, we will lose the house."
+     },
+     {
+      "k": "how many people do it",
+      "f": "Most people on our street park here, so the lot will be full.",
+      "u": "Most people park on the grass, so it is good for the grass."
+     }
+    ]
+   },
+   "materials": "paper folded in half, pencil",
+   "setup": "a kind of reason: {k}",
+   "ask": "left half: write a case in which this kind of reason is fair, two sentences | right half: write one in which it is a fallacy, about the same subject if you can | an example pair: fair: “{f}” foul: “{u}” | under the two write the question that decides between them | swap one word or one fact so that the foul one turns fair | check three marks: both use the same kind of reason; somebody who does not know the names could tell which is which; your question fits both halves",
+   "watch": [
+    {
+     "see": "both halves came out fair",
+     "means": "you may have added the missing fact without noticing",
+     "next": "take it out again on the right"
+    },
+    {
+     "see": "your fair one still feels wrong",
+     "means": "maybe the claim is too large",
+     "next": "put “perhaps” or “it is worth checking whether” in front"
+    },
+    {
+     "see": "your deciding question is “Is it true?”",
+     "means": "both can be built on true facts",
+     "next": "ask instead whether the fact bears on the claim"
+    },
+    {
+     "see": "you cannot think of a subject",
+     "means": "any small quarrel will do",
+     "next": "take a leaking roof, a lost ball or a late bus"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "learning the names": "logical-fallacies; logos-and-logical-reasoning",
+  "is a reason relevant at all": "relevance-of-premises",
+  "court cases and elections as examples": "taken off the page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/fallacies/",
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "https://iep.utm.edu/val-snd/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "really": "Fallacy or fair? Does the reason carry the claim? Tap one. Then tap the check mark.",
+  "really.b": "whether the reason is true or false makes no difference to the claim",
+  "really.j": "the reason has to do with the claim but does not reach that far",
+  "really.k": "here the person, the chain, the feeling or the number really bears on the claim",
+  "really.b1": "Singing has nothing to do with counting birds.",
+  "really.k1": "It is about her, and it matters: from there she could not see them.",
+  "really.j1": "One small slip says little about all other counts.",
+  "really.b2": "A hat does not change what the glue does.",
+  "really.k2": "Who paid can shape what is said, and the claim asks only for care.",
+  "really.j2": "Being paid is a reason to check, not proof that it is false.",
+  "really.b3": "How sad it would make me says nothing about who plays it best.",
+  "really.k3": "The fever is a feeling matter and also the very reason why he had no time.",
+  "really.j3": "A day in bed reaches as far as a later date, not a whole year.",
+  "really.b4": "A pretty tin does not tell what the tea does.",
+  "really.j4": "Many colds are gone after a week without tea as well.",
+  "really.k4": "It was compared, and the claim stays small.",
+  "really.b5": "A birthday makes a song neither better nor worse.",
+  "really.k5": "Here the crowd is the right witness, for the claim is about being known.",
+  "really.j5": "A town is not the whole earth.",
+  "really.b6": "How long she has lived here does not touch the crack.",
+  "really.k6": "How she looked at it bears on how sure she can be.",
+  "really.j6": "A crack is a reason to check at once, but it does not tell the day.",
+  "really.b7": "Manners tell nothing about beds and paths.",
+  "really.k7": "It sounds harsh, but it speaks of the plan and can be checked.",
+  "really.j7": "A flaw in one plan does not finish off every other plan.",
+  "really.k8": "It is a chain, and each link is an ordinary thing one can check.",
+  "really.j8": "A tile does matter, but the end is far too large and too soon.",
+  "really.b8": "His voice has nothing to do with the roof.",
+  "really.k9": "Two ways only, but for a simple lamp these really are the ways, and one was ruled out.",
+  "really.j9": "Help is the subject, but somebody can care and have no time.",
+  "really.b9": "Shoes give no reason to help.",
+  "really.k10": "A person is quoted, but on her own field and after a look at the ankle.",
+  "really.j10": "Her advice was for one ankle.",
+  "really.b10": "Her good work with patients does not make her a historian.",
+  "really.k11": "It is about the person, and it bears on whether to check her word.",
+  "really.j11": "A lie is a reason to look, not proof of an empty shed.",
+  "really.b11": "A loud laugh does not tell how many boxes there are.",
+  "really.j12": "Time is the subject, but two cases after an event do not show a cause.",
+  "really.k12": "This names how the clock makes people late, and it can be checked.",
+  "really.b12": "A friend’s kindness does not set a clock.",
+  "missing.i1": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i1.why": "It shows the link from one to many, which was only claimed.",
+  "missing.i2": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i2.why": "Then she would speak about her own field.",
+  "missing.i3": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i3.why": "A comparison tells whether the quiet had another reason.",
+  "missing.i4": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i4.why": "Not having been there bears on what he can know.",
+  "missing.i5": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i5.why": "Then there really are only two ways.",
+  "missing.i6": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i6.why": "Now all the swans were looked at, not only one.",
+  "missing.i7": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i7.why": "The value of the idea is what the vote is about.",
+  "missing.i8": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i8.why": "What he could see decides whether he can know.",
+  "missing.i9": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i9.why": "This ties buying to how long it lasts.",
+  "missing.i10": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i10.why": "A path from the fair to the fish has been found.",
+  "missing.i11": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i11.why": "People run for many reasons; the coat ties her to the key.",
+  "missing.i12": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i12.why": "It gives cases for a link that was only claimed.",
+  "missing.i13": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i13.why": "One yawn may come from a short night; forty answers say more.",
+  "missing.i14": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i14.why": "Only your own words can show that you want this.",
+  "missing.i15": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i15.why": "Surveys check the map; a frame does not.",
+  "missing.i16": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i16.why": "A large group can show what one night cannot.",
+  "missing.i17": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i17.why": "People have to be asked, not dogs.",
+  "missing.i18": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i18.why": "What lay under the wall counts, not how long he has lived there.",
+  "missing.i19": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i19.why": "Choosing by lot rules out other reasons.",
+  "missing.i20": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i20.why": "Coming later is not copying; the same forty notes point to it.",
+  "missing.i21": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i21.why": "To judge a soup one has to be able to taste it.",
+  "missing.i22": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i22.why": "A careful search makes “none” likely; not having seen one does not.",
+  "missing.i23": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i23.why": "Then its paper and ink fit 1810 and hardly any other time.",
+  "missing.i24": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i24.why": "Meeting is not planning; the letter shows a plan.",
+  "missing.i25": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i25.why": "What most pupils manage shows how hard it is.",
+  "missing.i26": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i26.why": "The rope measures what pride cannot.",
+  "missing.i27": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i27.why": "If the reason stays, the plan will fail again.",
+  "missing.i28": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i28.why": "A missing gas line speaks about the idea itself.",
+  "missing.i29": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i29.why": "The film can be laid beside his words.",
+  "missing.i30": "Which fact, if it were true, would mend this argument? Tap one. Then tap the check mark.",
+  "missing.i30.why": "Then many pairs speak for length, and not only your two favorites."
+ }
+}

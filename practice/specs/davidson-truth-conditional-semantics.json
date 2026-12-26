@@ -1,0 +1,939 @@
+{
+ "topic": "davidson-truth-conditional-semantics",
+ "learner": "self",
+ "understand": {
+  "q": "how can knowing when a sentence is true tell us what it means?",
+  "idea": "Donald Davidson (1967): a theory of meaning for a language should say for each sentence when it is true; the famous pattern: “Schnee ist weiss” is true exactly if snow is white",
+  "parts": "from a few words and a few rules follow the conditions of endlessly many sentences; so we understand sentences that we have never heard",
+  "not": "to know the condition is not to know if the sentence is true: you know what would make “There is a coin under the rug” true without lifting the rug",
+  "limits": "orders, greetings, questions and feelings fit in badly; people argue about it to this day",
+  "twin": "truth-tables-introduction has and, or, not as tables; here they build the conditions of whole sentences"
+ },
+ "can": {
+  "small": {
+   "claim": "produce",
+   "does": "works out sentences of a tiny language from its rules"
+  },
+  "world": {
+   "claim": "recognize",
+   "does": "finds the situation that makes a sentence true"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "says how few parts give endlessly many sentences"
+  },
+  "limits": {
+   "claim": "transfer",
+   "does": "tests the idea on sentences that do not fit it"
+  }
+ },
+ "errors": {
+  "misplaces-the-not": {
+   "looks": "puts the “not” in the wrong place",
+   "suggests": "one of the halves has a “not,” and it is easy to move it",
+   "next": "underline the part that the little word stands before"
+  },
+  "mixes-up-the-names": {
+   "looks": "mixes up the names",
+   "suggests": "both names occur, and both answers look alike",
+   "next": "write the real name above each foreign one"
+  },
+  "mixes-up-the-verbs": {
+   "looks": "takes the other verb",
+   "suggests": "both verbs belong to the language",
+   "next": "write the meaning above each verb"
+  },
+  "checks-only-one-half": {
+   "looks": "checks only one half",
+   "suggests": "one half does fit",
+   "next": "with “both,” put a check mark on each half"
+  },
+  "takes-some-for-all": {
+   "looks": "takes one fitting thing for enough",
+   "suggests": "there is one that fits, so the sentence seems right",
+   "next": "look for one that does not fit"
+  },
+  "turns-it-round": {
+   "looks": "turns the sentence round",
+   "suggests": "“every cup is red” and “only cups are red” sound alike",
+   "next": "ask: which things do I have to look at, the cups or the red ones?"
+  },
+  "overlooks-the-little-word": {
+   "looks": "overlooks “not” or “no”",
+   "suggests": "the big words all fit",
+   "next": "read the sentence aloud and stress the little words"
+  },
+  "counts-the-wrong-things": {
+   "looks": "counts the wrong things",
+   "suggests": "the color or the thing is there, but not in the right place",
+   "next": "point to what the sentence speaks about, and count only that"
+  },
+  "mixes-the-pairs": {
+   "looks": "mixes color and thing",
+   "suggests": "both colors and both things are there",
+   "next": "read color and thing together, as one pair"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-tiny-language",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rul",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The language Tavi: “mo” names Mia, “lo” names Leo.\n“... sut” is true exactly if the one named is sleeping; “... dar” exactly if the one named is dancing.\n“ne” turns only the name and verb right after it round: true exactly if they were not. “ke” between two pieces: true exactly if both are.",
+      "a": "Mia is not sleeping, and Leo is dancing.",
+      "no": {
+       "Mia is sleeping, and Leo is not dancing.": "misplaces-the-not",
+       "Leo is not sleeping, and Mia is dancing.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The language Tavi: “mo” names Mia, “lo” names Leo.\n“... sut” is true exactly if the one named is sleeping; “... dar” exactly if the one named is dancing.\n“ne” turns only the name and verb right after it round: true exactly if they were not. “ke” between two pieces: true exactly if both are.",
+      "a": "“mo sut ke ne lo dar”",
+      "no": {
+       "“ne mo sut ke ne lo dar”": "checks-only-one-half",
+       "“mo sut ke lo dar”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The language Tavi: “mo” names Mia, “lo” names Leo.\n“... sut” is true exactly if the one named is sleeping; “... dar” exactly if the one named is dancing.\n“ne” turns only the name and verb right after it round: true exactly if they were not. “ke” between two pieces: true exactly if both are.",
+      "a": "“lo sut ke ne mo sut”",
+      "no": {
+       "“mo sut ke ne lo sut”": "mixes-up-the-names",
+       "“lo dar ke ne mo dar”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The language Tavi: “mo” names Mia, “lo” names Leo.\n“... sut” is true exactly if the one named is sleeping; “... dar” exactly if the one named is dancing.\n“ne” turns only the name and verb right after it round: true exactly if they were not. “ke” between two pieces: true exactly if both are.",
+      "a": "In no case at all.",
+      "no": {
+       "In every case.": "misplaces-the-not",
+       "Leo is dancing.": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The language Orrin: “bel” names the cat, “fip” names the dog.\n“... nam” is true exactly if the one named is eating; “... hos” exactly if the one named is running.\n“ul” turns only the name and verb right after it round: true exactly if they were not. “at” between two pieces: true exactly if both are.",
+      "a": "The cat is eating, and the dog is not running.",
+      "no": {
+       "The cat is not eating, and the dog is running.": "misplaces-the-not",
+       "The dog is eating, and the cat is not running.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The language Orrin: “bel” names the cat, “fip” names the dog.\n“... nam” is true exactly if the one named is eating; “... hos” exactly if the one named is running.\n“ul” turns only the name and verb right after it round: true exactly if they were not. “at” between two pieces: true exactly if both are.",
+      "a": "“ul bel nam at fip hos”",
+      "no": {
+       "“bel nam at fip hos”": "checks-only-one-half",
+       "“ul bel nam at ul fip hos”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The language Orrin: “bel” names the cat, “fip” names the dog.\n“... nam” is true exactly if the one named is eating; “... hos” exactly if the one named is running.\n“ul” turns only the name and verb right after it round: true exactly if they were not. “at” between two pieces: true exactly if both are.",
+      "a": "“fip nam at ul bel nam”",
+      "no": {
+       "“bel nam at ul fip nam”": "mixes-up-the-names",
+       "“fip hos at ul bel hos”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The language Orrin: “bel” names the cat, “fip” names the dog.\n“... nam” is true exactly if the one named is eating; “... hos” exactly if the one named is running.\n“ul” turns only the name and verb right after it round: true exactly if they were not. “at” between two pieces: true exactly if both are.",
+      "a": "The dog is running.",
+      "no": {
+       "The dog is not running.": "misplaces-the-not",
+       "The cat is running.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The language Suma: “kiri” names Kim, “ana” names Ada.\n“... pel” is true exactly if the one named is singing; “... tor” exactly if the one named is reading.\n“ma” turns only the name and verb right after it round: true exactly if they were not. “so” between two pieces: true exactly if both are.",
+      "a": "Kim is not singing, and Ada is reading.",
+      "no": {
+       "Kim is singing, and Ada is not reading.": "misplaces-the-not",
+       "Ada is not singing, and Kim is reading.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The language Suma: “kiri” names Kim, “ana” names Ada.\n“... pel” is true exactly if the one named is singing; “... tor” exactly if the one named is reading.\n“ma” turns only the name and verb right after it round: true exactly if they were not. “so” between two pieces: true exactly if both are.",
+      "a": "“ma kiri pel so ma ana tor”",
+      "no": {
+       "“ma kiri pel so ana tor”": "checks-only-one-half",
+       "“kiri pel so ma ana tor”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The language Suma: “kiri” names Kim, “ana” names Ada.\n“... pel” is true exactly if the one named is singing; “... tor” exactly if the one named is reading.\n“ma” turns only the name and verb right after it round: true exactly if they were not. “so” between two pieces: true exactly if both are.",
+      "a": "“ana pel so ma kiri pel”",
+      "no": {
+       "“kiri pel so ma ana pel”": "mixes-up-the-names",
+       "“ana tor so ma kiri tor”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The language Suma: “kiri” names Kim, “ana” names Ada.\n“... pel” is true exactly if the one named is singing; “... tor” exactly if the one named is reading.\n“ma” turns only the name and verb right after it round: true exactly if they were not. “so” between two pieces: true exactly if both are.",
+      "a": "In no case at all.",
+      "no": {
+       "In every case.": "misplaces-the-not",
+       "Ada is reading.": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The language Lund: “grum” names the bear, “stip” names the fox.\n“... vik” is true exactly if the one named is swimming; “... olt” exactly if the one named is fishing.\n“ikk” turns only the name and verb right after it round: true exactly if they were not. “og” between two pieces: true exactly if both are.",
+      "a": "The bear is swimming, and the fox is not fishing.",
+      "no": {
+       "The bear is not swimming, and the fox is fishing.": "misplaces-the-not",
+       "The fox is swimming, and the bear is not fishing.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The language Lund: “grum” names the bear, “stip” names the fox.\n“... vik” is true exactly if the one named is swimming; “... olt” exactly if the one named is fishing.\n“ikk” turns only the name and verb right after it round: true exactly if they were not. “og” between two pieces: true exactly if both are.",
+      "a": "“grum vik og stip olt”",
+      "no": {
+       "“ikk grum vik og stip olt”": "checks-only-one-half",
+       "“grum vik og ikk stip olt”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The language Lund: “grum” names the bear, “stip” names the fox.\n“... vik” is true exactly if the one named is swimming; “... olt” exactly if the one named is fishing.\n“ikk” turns only the name and verb right after it round: true exactly if they were not. “og” between two pieces: true exactly if both are.",
+      "a": "“stip vik og ikk grum vik”",
+      "no": {
+       "“grum vik og ikk stip vik”": "mixes-up-the-names",
+       "“stip olt og ikk grum olt”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The language Lund: “grum” names the bear, “stip” names the fox.\n“... vik” is true exactly if the one named is swimming; “... olt” exactly if the one named is fishing.\n“ikk” turns only the name and verb right after it round: true exactly if they were not. “og” between two pieces: true exactly if both are.",
+      "a": "The fox is fishing.",
+      "no": {
+       "The fox is not fishing.": "misplaces-the-not",
+       "The bear is fishing.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The language Pelo: “ru” names Rosa, “ti” names Tim.\n“... zan” is true exactly if the one named is cooking; “... mil” exactly if the one named is laughing.\n“po” turns only the name and verb right after it round: true exactly if they were not. “du” between two pieces: true exactly if both are.",
+      "a": "Rosa is not cooking, and Tim is laughing.",
+      "no": {
+       "Rosa is cooking, and Tim is not laughing.": "misplaces-the-not",
+       "Tim is not cooking, and Rosa is laughing.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The language Pelo: “ru” names Rosa, “ti” names Tim.\n“... zan” is true exactly if the one named is cooking; “... mil” exactly if the one named is laughing.\n“po” turns only the name and verb right after it round: true exactly if they were not. “du” between two pieces: true exactly if both are.",
+      "a": "“ru zan du po ti mil”",
+      "no": {
+       "“ru zan du ti mil”": "checks-only-one-half",
+       "“po ru zan du po ti mil”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The language Pelo: “ru” names Rosa, “ti” names Tim.\n“... zan” is true exactly if the one named is cooking; “... mil” exactly if the one named is laughing.\n“po” turns only the name and verb right after it round: true exactly if they were not. “du” between two pieces: true exactly if both are.",
+      "a": "“ti zan du po ru zan”",
+      "no": {
+       "“ru zan du po ti zan”": "mixes-up-the-names",
+       "“ti mil du po ru mil”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The language Pelo: “ru” names Rosa, “ti” names Tim.\n“... zan” is true exactly if the one named is cooking; “... mil” exactly if the one named is laughing.\n“po” turns only the name and verb right after it round: true exactly if they were not. “du” between two pieces: true exactly if both are.",
+      "a": "In no case at all.",
+      "no": {
+       "In every case.": "misplaces-the-not",
+       "Tim is laughing.": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The language Hask: “ovo” names the bird, “ush” names the snake.\n“... dem” is true exactly if the one named is sitting in the tree; “... gar” exactly if the one named is lying in the sun.\n“xa” turns only the name and verb right after it round: true exactly if they were not. “lim” between two pieces: true exactly if both are.",
+      "a": "The bird is sitting in the tree, and the snake is not lying in the sun.",
+      "no": {
+       "The bird is not sitting in the tree, and the snake is lying in the sun.": "misplaces-the-not",
+       "The snake is sitting in the tree, and the bird is not lying in the sun.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The language Hask: “ovo” names the bird, “ush” names the snake.\n“... dem” is true exactly if the one named is sitting in the tree; “... gar” exactly if the one named is lying in the sun.\n“xa” turns only the name and verb right after it round: true exactly if they were not. “lim” between two pieces: true exactly if both are.",
+      "a": "“xa ovo dem lim ush gar”",
+      "no": {
+       "“ovo dem lim ush gar”": "checks-only-one-half",
+       "“xa ovo dem lim xa ush gar”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The language Hask: “ovo” names the bird, “ush” names the snake.\n“... dem” is true exactly if the one named is sitting in the tree; “... gar” exactly if the one named is lying in the sun.\n“xa” turns only the name and verb right after it round: true exactly if they were not. “lim” between two pieces: true exactly if both are.",
+      "a": "“ush dem lim xa ovo dem”",
+      "no": {
+       "“ovo dem lim xa ush dem”": "mixes-up-the-names",
+       "“ush gar lim xa ovo gar”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The language Hask: “ovo” names the bird, “ush” names the snake.\n“... dem” is true exactly if the one named is sitting in the tree; “... gar” exactly if the one named is lying in the sun.\n“xa” turns only the name and verb right after it round: true exactly if they were not. “lim” between two pieces: true exactly if both are.",
+      "a": "The snake is lying in the sun.",
+      "no": {
+       "The snake is not lying in the sun.": "misplaces-the-not",
+       "The bird is lying in the sun.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The language Vessa: “oma” names the queen, “ira” names the gardener.\n“... fal” is true exactly if the one named is digging; “... sel” exactly if the one named is humming.\n“non” turns only the name and verb right after it round: true exactly if they were not. “et” between two pieces: true exactly if both are.",
+      "a": "The queen is not digging, and the gardener is humming.",
+      "no": {
+       "The queen is digging, and the gardener is not humming.": "misplaces-the-not",
+       "The gardener is not digging, and the queen is humming.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The language Vessa: “oma” names the queen, “ira” names the gardener.\n“... fal” is true exactly if the one named is digging; “... sel” exactly if the one named is humming.\n“non” turns only the name and verb right after it round: true exactly if they were not. “et” between two pieces: true exactly if both are.",
+      "a": "“non oma fal et non ira sel”",
+      "no": {
+       "“oma fal et non ira sel”": "checks-only-one-half",
+       "“non oma fal et ira sel”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The language Vessa: “oma” names the queen, “ira” names the gardener.\n“... fal” is true exactly if the one named is digging; “... sel” exactly if the one named is humming.\n“non” turns only the name and verb right after it round: true exactly if they were not. “et” between two pieces: true exactly if both are.",
+      "a": "“ira fal et non oma fal”",
+      "no": {
+       "“oma fal et non ira fal”": "mixes-up-the-names",
+       "“ira sel et non oma sel”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The language Vessa: “oma” names the queen, “ira” names the gardener.\n“... fal” is true exactly if the one named is digging; “... sel” exactly if the one named is humming.\n“non” turns only the name and verb right after it round: true exactly if they were not. “et” between two pieces: true exactly if both are.",
+      "a": "In no case at all.",
+      "no": {
+       "In every case.": "misplaces-the-not",
+       "The gardener is humming.": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The language Quill: “tak” names the big clock, “tik” names the small clock.\n“... run” is true exactly if the one named is running; “... bim” exactly if the one named is striking.\n“off” turns only the name and verb right after it round: true exactly if they were not. “plus” between two pieces: true exactly if both are.",
+      "a": "The big clock is running, and the small clock is not striking.",
+      "no": {
+       "The big clock is not running, and the small clock is striking.": "misplaces-the-not",
+       "The small clock is running, and the big clock is not striking.": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The language Quill: “tak” names the big clock, “tik” names the small clock.\n“... run” is true exactly if the one named is running; “... bim” exactly if the one named is striking.\n“off” turns only the name and verb right after it round: true exactly if they were not. “plus” between two pieces: true exactly if both are.",
+      "a": "“tak run plus tik bim”",
+      "no": {
+       "“tak run plus off tik bim”": "checks-only-one-half",
+       "“off tak run plus tik bim”": "checks-only-one-half"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The language Quill: “tak” names the big clock, “tik” names the small clock.\n“... run” is true exactly if the one named is running; “... bim” exactly if the one named is striking.\n“off” turns only the name and verb right after it round: true exactly if they were not. “plus” between two pieces: true exactly if both are.",
+      "a": "“tik run plus off tak run”",
+      "no": {
+       "“tak run plus off tik run”": "mixes-up-the-names",
+       "“tik bim plus off tak bim”": "mixes-up-the-verbs"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The language Quill: “tak” names the big clock, “tik” names the small clock.\n“... run” is true exactly if the one named is running; “... bim” exactly if the one named is striking.\n“off” turns only the name and verb right after it round: true exactly if they were not. “plus” between two pieces: true exactly if both are.",
+      "a": "The small clock is striking.",
+      "no": {
+       "The small clock is not striking.": "misplaces-the-not",
+       "The big clock is striking.": "mixes-up-the-names"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-kitchen",
+   "can": "world",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Every cup is red.”",
+      "a": "a red cup, a red bowl, a white bowl",
+      "no": {
+       "two red cups, a green cup": "takes-some-for-all",
+       "a white cup, a red cup, a blue cup": "turns-it-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Only cups are red.”",
+      "a": "a green spoon, a red cup, a white cup",
+      "no": {
+       "a red spoon, a red cup, a white bowl": "turns-it-round",
+       "a white bowl, a red plate, a red cup": "takes-some-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“No cup is red.”",
+      "a": "a white plate, a red bowl, a green cup",
+      "no": {
+       "a red cup, a red spoon, a blue cup": "takes-some-for-all",
+       "a red cup, two white bowls": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“There is a cup that is not red.”",
+      "a": "a green cup, a white bowl, a red cup",
+      "no": {
+       "a blue bowl, two green bowls": "counts-the-wrong-things",
+       "a white spoon, a red cup, a green plate": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Not every cup is red.”",
+      "a": "a red cup, a blue bowl, a green cup",
+      "no": {
+       "a blue bowl, a red cup, a red spoon": "overlooks-the-little-word",
+       "three red cups": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“There are exactly two cups, and just one of them is red.”",
+      "a": "a red cup, a green plate, a green cup",
+      "no": {
+       "a red plate, two red cups": "takes-some-for-all",
+       "a red cup, a red spoon, a blue bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“There is a red cup or a blue plate.”",
+      "a": "a blue spoon, a red bowl, a blue plate",
+      "no": {
+       "a red plate, a green spoon, a blue cup": "mixes-the-pairs",
+       "two red plates, a blue spoon": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“If there is a cup, then there is a blue plate.”",
+      "a": "a red spoon, a blue plate, a green cup",
+      "no": {
+       "a green bowl, a green cup, a red plate": "mixes-the-pairs",
+       "a white cup, a blue cup, a white spoon": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Every bowl is green.”",
+      "a": "a green spoon, a red spoon, a green bowl",
+      "no": {
+       "a green bowl, a red bowl, a red plate": "takes-some-for-all",
+       "a blue bowl, a green bowl, a white bowl": "turns-it-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Only bowls are green.”",
+      "a": "a green bowl, a red bowl, a white bowl",
+      "no": {
+       "a green cup, a blue cup, a green bowl": "turns-it-round",
+       "a white bowl, a green bowl, a green plate": "takes-some-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“No bowl is green.”",
+      "a": "a green cup, a red bowl, a white plate",
+      "no": {
+       "a green plate, a red bowl, a green bowl": "takes-some-for-all",
+       "a green bowl, a red plate, a green spoon": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“There is a bowl that is not green.”",
+      "a": "a red cup, a blue bowl, a green bowl",
+      "no": {
+       "a blue spoon, a red cup, a white cup": "counts-the-wrong-things",
+       "two green bowls, a red plate": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Not every bowl is green.”",
+      "a": "a blue bowl, a green cup, a green bowl",
+      "no": {
+       "a green bowl, a green plate, a blue cup": "overlooks-the-little-word",
+       "two blue plates, a green bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“There are exactly two bowls, and just one of them is green.”",
+      "a": "a green bowl, a red bowl, a white spoon",
+      "no": {
+       "two green bowls, a green cup": "takes-some-for-all",
+       "a green plate, a green bowl, a red plate": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“There is a green bowl or a white spoon.”",
+      "a": "a red spoon, a white spoon, a red cup",
+      "no": {
+       "a red cup, a green spoon, a white bowl": "mixes-the-pairs",
+       "a green cup, two blue spoons": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“If there is a bowl, then there is a white spoon.”",
+      "a": "a red spoon, a white spoon, a blue bowl",
+      "no": {
+       "a green plate, a white bowl, a green spoon": "mixes-the-pairs",
+       "a white plate, a blue bowl, a red spoon": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Every plate is white.”",
+      "a": "a white plate, a white cup, a green bowl",
+      "no": {
+       "a green plate, a blue cup, a white plate": "takes-some-for-all",
+       "a blue plate, a green bowl, a white plate": "turns-it-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Only plates are white.”",
+      "a": "a white plate, a green plate, a green bowl",
+      "no": {
+       "two white cups, a white plate": "turns-it-round",
+       "a white plate, a white bowl, a red bowl": "takes-some-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“No plate is white.”",
+      "a": "a green plate, a white bowl, a red plate",
+      "no": {
+       "two white plates, a blue plate": "takes-some-for-all",
+       "a blue spoon, a red cup, a white plate": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“There is a plate that is not white.”",
+      "a": "a green plate, a white plate, a blue plate",
+      "no": {
+       "two white cups, a green cup": "counts-the-wrong-things",
+       "a white plate, a red spoon, a blue cup": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Not every plate is white.”",
+      "a": "two white plates, a red plate",
+      "no": {
+       "a white plate, a green spoon, a white bowl": "overlooks-the-little-word",
+       "a white plate, a red cup, a red bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“There are exactly two plates, and just one of them is white.”",
+      "a": "a blue cup, a green plate, a white plate",
+      "no": {
+       "two white plates, a blue bowl": "takes-some-for-all",
+       "a white bowl, a green bowl, a white plate": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“There is a white plate or a red bowl.”",
+      "a": "a green cup, a red bowl, a green bowl",
+      "no": {
+       "a white bowl, a blue cup, a red plate": "mixes-the-pairs",
+       "a blue bowl, a red spoon, a white bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If there is a plate, then there is a red bowl.”",
+      "a": "a red bowl, a white cup, a blue plate",
+      "no": {
+       "a green bowl, a white bowl, a white plate": "mixes-the-pairs",
+       "a white cup, a red cup, a blue plate": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Every spoon is blue.”",
+      "a": "a blue plate, a blue spoon, a red bowl",
+      "no": {
+       "a green spoon, a blue cup, a blue spoon": "takes-some-for-all",
+       "a blue spoon, a green plate, a red spoon": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Only spoons are blue.”",
+      "a": "a green spoon, a green plate, a blue spoon",
+      "no": {
+       "a blue cup, a white cup, a blue spoon": "turns-it-round",
+       "a blue bowl, a blue spoon, a red spoon": "takes-some-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“No spoon is blue.”",
+      "a": "a green bowl, a green spoon, a blue bowl",
+      "no": {
+       "a blue spoon, a white bowl, a red spoon": "takes-some-for-all",
+       "a blue spoon, a green cup, a white plate": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“There is a spoon that is not blue.”",
+      "a": "two white spoons, a blue spoon",
+      "no": {
+       "a red plate, a white cup, a blue cup": "counts-the-wrong-things",
+       "a blue spoon, a white plate, a green bowl": "overlooks-the-little-word"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Not every spoon is blue.”",
+      "a": "a blue cup, a green spoon, a blue spoon",
+      "no": {
+       "a blue spoon, a red cup, a blue plate": "overlooks-the-little-word",
+       "a blue spoon, a white plate, a green plate": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“There are exactly two spoons, and just one of them is blue.”",
+      "a": "a white spoon, a green cup, a blue spoon",
+      "no": {
+       "a white bowl, two blue spoons": "takes-some-for-all",
+       "a blue spoon, a red bowl, a blue bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“There is a blue spoon or a green cup.”",
+      "a": "a blue bowl, a white cup, a blue spoon",
+      "no": {
+       "a blue plate, a blue cup, a green spoon": "mixes-the-pairs",
+       "two blue cups, a green bowl": "counts-the-wrong-things"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "“If there is a spoon, then there is a green cup.”",
+      "a": "a green cup, a red spoon, a white cup",
+      "no": {
+       "a red spoon, two blue cups": "mixes-the-pairs",
+       "a red cup, a green spoon, a white cup": "counts-the-wrong-things"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "new-sentences-from-old-parts",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "names: Ana, the owl, the moon\nverbs: sleeps, shines, sings\nlittle words: not, and, or",
+      "x": "without little words: 3 times 3, that is 9 sentences"
+     },
+     {
+      "w": "names: Leo, the train\nverbs: waits, whistles, sleeps, leaves\nlittle words: not, and, or",
+      "x": "without little words: 2 times 4, that is 8 sentences"
+     },
+     {
+      "w": "names: the baker, the goat, Grandma, Kai\nverbs: laughs, jumps\nlittle words: not, and, or",
+      "x": "without little words: 4 times 2, that is 8 sentences"
+     },
+     {
+      "w": "names: the king, the frog\nverbs: jumps, sings, snores\nlittle words: not, and, or",
+      "x": "without little words: 2 times 3, that is 6 sentences"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a small box of words: {w}",
+   "ask": "how many sentences can you make from one name and one verb? compare: {x} | write one with “and” that surely nobody has ever said; yet you understand it: how? | write its condition: “This sentence is true exactly if ...” | now make the longest sentence that you can with these words; is there a longest one? write why, or why not | last: a dictionary lists words and not sentences; what else must one know in order to understand them all?",
+   "watch": [
+    {
+     "see": "your condition only repeats the sentence",
+     "means": "in one's own language it always looks like that",
+     "next": "write the sentence in another language and the condition in English"
+    },
+    {
+     "see": "you found a longest sentence",
+     "means": "then hang one more “and” on it",
+     "next": "ask: does this ever have to stop?"
+    },
+    {
+     "see": "your sentence is funny but false",
+     "means": "truth does not matter here",
+     "next": "write how the world would have to be for it to be true"
+    },
+    {
+     "see": "“or” can be read in two ways",
+     "means": "so it is in everyday talk",
+     "next": "say if both may be true, and stay with it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-the-idea-gets-stuck",
+   "can": "limits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Shut the window, please!”",
+      "x": "it is not true or false; one could say when the request is fulfilled: if the window gets shut"
+     },
+     {
+      "s": "“Ouch!”",
+      "x": "it has no condition of truth; it shows something"
+     },
+     {
+      "s": "“Is it raining?”",
+      "x": "the question is not true, but its answers are: “yes” is true exactly if it is raining"
+     },
+     {
+      "s": "“Snails are slow.” and “Snails are slow, alas.”",
+      "x": "both are true in the same case; “alas” adds a feeling and no new condition"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an example: {s}",
+   "ask": "the idea: whoever knows when a sentence is true, knows what it means | write a sentence with which this works well, and give its condition | now try it with the example: what gets in the way? | compare: {x} | can the idea be saved? write the best rescue that you can find | then the best objection to your rescue | does the example show that the idea is false, or that it does not cover everything? one sentence",
+   "watch": [
+    {
+     "see": "you say that it does not work, and stop there",
+     "means": "a hole in an idea is where the work begins",
+     "next": "ask: is there a sentence close by that is true or false?"
+    },
+    {
+     "see": "you say that it works everywhere",
+     "means": "then the example has slipped past you",
+     "next": "ask: could anybody answer “that is not true”?"
+    },
+    {
+     "see": "your rescue sounds forced",
+     "means": "perhaps it is",
+     "next": "write what it costs: which simple thing becomes complicated?"
+    },
+    {
+     "see": "you want to know who is right",
+     "means": "people who study language still argue about it",
+     "next": "write what would have to come out for you to change your mind"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Tarski and formal theories of truth": "too hard; the pattern alone is shown",
+  "the empty case (“every cup is red” where there is no cup)": "kept out of the kitchens on purpose",
+  "radical interpretation": "another page's matter",
+  "whether Davidson is right": "not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/davidson/",
+  "https://plato.stanford.edu/entries/meaning/"
+ ],
+ "lines": {
+  "rul.i1": "When is “ne mo sut ke lo dar” true?",
+  "rul.i1.why": "“ne” belongs to the first half only, and each name stands beside its own verb",
+  "rul.i2": "Mia is sleeping. Leo is not dancing. Which sentence is true now?",
+  "rul.i2.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i3": "Which sentence is true exactly if Leo is sleeping, and Mia is not sleeping?",
+  "rul.i3.why": "name by name and verb by verb the parts give the whole",
+  "rul.i4": "Take “lo dar ke ne lo dar.” When is it true?",
+  "rul.i4.why": "the one half needs just what the other half rules out",
+  "rul.i5": "When is “bel nam at ul fip hos” true?",
+  "rul.i5.why": "“ul” belongs to the second half only, and each name stands beside its own verb",
+  "rul.i6": "The cat is not eating. The dog is running. Which sentence is true now?",
+  "rul.i6.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i7": "Which sentence is true exactly if the dog is eating, and the cat is not eating?",
+  "rul.i7.why": "name by name and verb by verb the parts give the whole",
+  "rul.i8": "Nobody has ever said “ul ul fip hos.” When is it true?",
+  "rul.i8.why": "the second “ul” turns round what the first one did; so the rules cover new sentences too",
+  "rul.i9": "When is “ma kiri pel so ana tor” true?",
+  "rul.i9.why": "“ma” belongs to the first half only, and each name stands beside its own verb",
+  "rul.i10": "Kim is not singing. Ada is not reading. Which sentence is true now?",
+  "rul.i10.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i11": "Which sentence is true exactly if Ada is singing, and Kim is not singing?",
+  "rul.i11.why": "name by name and verb by verb the parts give the whole",
+  "rul.i12": "Take “ana tor so ma ana tor.” When is it true?",
+  "rul.i12.why": "the one half needs just what the other half rules out",
+  "rul.i13": "When is “grum vik og ikk stip olt” true?",
+  "rul.i13.why": "“ikk” belongs to the second half only, and each name stands beside its own verb",
+  "rul.i14": "The bear is swimming. The fox is fishing. Which sentence is true now?",
+  "rul.i14.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i15": "Which sentence is true exactly if the fox is swimming, and the bear is not swimming?",
+  "rul.i15.why": "name by name and verb by verb the parts give the whole",
+  "rul.i16": "Nobody has ever said “ikk ikk stip olt.” When is it true?",
+  "rul.i16.why": "the second “ikk” turns round what the first one did; so the rules cover new sentences too",
+  "rul.i17": "When is “po ru zan du ti mil” true?",
+  "rul.i17.why": "“po” belongs to the first half only, and each name stands beside its own verb",
+  "rul.i18": "Rosa is cooking. Tim is not laughing. Which sentence is true now?",
+  "rul.i18.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i19": "Which sentence is true exactly if Tim is cooking, and Rosa is not cooking?",
+  "rul.i19.why": "name by name and verb by verb the parts give the whole",
+  "rul.i20": "Take “ti mil du po ti mil.” When is it true?",
+  "rul.i20.why": "the one half needs just what the other half rules out",
+  "rul.i21": "When is “ovo dem lim xa ush gar” true?",
+  "rul.i21.why": "“xa” belongs to the second half only, and each name stands beside its own verb",
+  "rul.i22": "The bird is not sitting in the tree. The snake is lying in the sun. Which sentence is true now?",
+  "rul.i22.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i23": "Which sentence is true exactly if the snake is sitting in the tree, and the bird is not sitting in the tree?",
+  "rul.i23.why": "name by name and verb by verb the parts give the whole",
+  "rul.i24": "Nobody has ever said “xa xa ush gar.” When is it true?",
+  "rul.i24.why": "the second “xa” turns round what the first one did; so the rules cover new sentences too",
+  "rul.i25": "When is “non oma fal et ira sel” true?",
+  "rul.i25.why": "“non” belongs to the first half only, and each name stands beside its own verb",
+  "rul.i26": "The queen is not digging. The gardener is not humming. Which sentence is true now?",
+  "rul.i26.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i27": "Which sentence is true exactly if the gardener is digging, and the queen is not digging?",
+  "rul.i27.why": "name by name and verb by verb the parts give the whole",
+  "rul.i28": "Take “ira sel et non ira sel.” When is it true?",
+  "rul.i28.why": "the one half needs just what the other half rules out",
+  "rul.i29": "When is “tak run plus off tik bim” true?",
+  "rul.i29.why": "“off” belongs to the second half only, and each name stands beside its own verb",
+  "rul.i30": "The big clock is running. The small clock is striking. Which sentence is true now?",
+  "rul.i30.why": "both halves have to fit; in each of the others one half does not",
+  "rul.i31": "Which sentence is true exactly if the small clock is running, and the big clock is not running?",
+  "rul.i31.why": "name by name and verb by verb the parts give the whole",
+  "rul.i32": "Nobody has ever said “off off tik bim.” When is it true?",
+  "rul.i32.why": "the second “off” turns round what the first one did; so the rules cover new sentences too",
+  "kit.i1": "In which kitchen is the sentence true?",
+  "kit.i1.why": "look at each cup: all of them are red; the rest does not matter",
+  "kit.i2": "Which kitchen makes the sentence true?",
+  "kit.i2.why": "look at each red thing: it is a cup; a cup of another color does no harm",
+  "kit.i3": "Which kitchen fits the sentence?",
+  "kit.i3.why": "there are cups, and there is something red, but nothing is both",
+  "kit.i4": "Where would the sentence be true?",
+  "kit.i4.why": "one cup of another color is enough",
+  "kit.i5": "In which kitchen is the sentence true?",
+  "kit.i5.why": "some cup breaks the rule, and that is all the sentence says",
+  "kit.i6": "Which kitchen makes the sentence true?",
+  "kit.i6.why": "count the cups first, and then the red ones among them",
+  "kit.i7": "Which kitchen fits the sentence?",
+  "kit.i7.why": "for “or” one of the two is enough, but color and thing must come together",
+  "kit.i8": "Where would the sentence be true?",
+  "kit.i8.why": "the kitchen has a cup, so the blue plate has to be there, and it is",
+  "kit.i9": "Which kitchen makes the sentence true?",
+  "kit.i9.why": "look at each bowl: all of them are green; the rest does not matter",
+  "kit.i10": "Which kitchen fits the sentence?",
+  "kit.i10.why": "look at each green thing: it is a bowl; a bowl of another color does no harm",
+  "kit.i11": "Where would the sentence be true?",
+  "kit.i11.why": "there are bowls, and there is something green, but nothing is both",
+  "kit.i12": "In which kitchen is the sentence true?",
+  "kit.i12.why": "one bowl of another color is enough",
+  "kit.i13": "Which kitchen makes the sentence true?",
+  "kit.i13.why": "some bowl breaks the rule, and that is all the sentence says",
+  "kit.i14": "Which kitchen fits the sentence?",
+  "kit.i14.why": "count the bowls first, and then the green ones among them",
+  "kit.i15": "Where would the sentence be true?",
+  "kit.i15.why": "for “or” one of the two is enough, but color and thing must come together",
+  "kit.i16": "In which kitchen is the sentence true?",
+  "kit.i16.why": "the kitchen has a bowl, so the white spoon has to be there, and it is",
+  "kit.i17": "Which kitchen fits the sentence?",
+  "kit.i17.why": "look at each plate: all of them are white; the rest does not matter",
+  "kit.i18": "Where would the sentence be true?",
+  "kit.i18.why": "look at each white thing: it is a plate; a plate of another color does no harm",
+  "kit.i19": "In which kitchen is the sentence true?",
+  "kit.i19.why": "there are plates, and there is something white, but nothing is both",
+  "kit.i20": "Which kitchen makes the sentence true?",
+  "kit.i20.why": "one plate of another color is enough",
+  "kit.i21": "Which kitchen fits the sentence?",
+  "kit.i21.why": "some plate breaks the rule, and that is all the sentence says",
+  "kit.i22": "Where would the sentence be true?",
+  "kit.i22.why": "count the plates first, and then the white ones among them",
+  "kit.i23": "In which kitchen is the sentence true?",
+  "kit.i23.why": "for “or” one of the two is enough, but color and thing must come together",
+  "kit.i24": "Which kitchen makes the sentence true?",
+  "kit.i24.why": "the kitchen has a plate, so the red bowl has to be there, and it is",
+  "kit.i25": "Where would the sentence be true?",
+  "kit.i25.why": "look at each spoon: all of them are blue; the rest does not matter",
+  "kit.i26": "In which kitchen is the sentence true?",
+  "kit.i26.why": "look at each blue thing: it is a spoon; a spoon of another color does no harm",
+  "kit.i27": "Which kitchen makes the sentence true?",
+  "kit.i27.why": "there are spoons, and there is something blue, but nothing is both",
+  "kit.i28": "Which kitchen fits the sentence?",
+  "kit.i28.why": "one spoon of another color is enough",
+  "kit.i29": "Where would the sentence be true?",
+  "kit.i29.why": "some spoon breaks the rule, and that is all the sentence says",
+  "kit.i30": "In which kitchen is the sentence true?",
+  "kit.i30.why": "count the spoons first, and then the blue ones among them",
+  "kit.i31": "Which kitchen makes the sentence true?",
+  "kit.i31.why": "for “or” one of the two is enough, but color and thing must come together",
+  "kit.i32": "Which kitchen fits the sentence?",
+  "kit.i32.why": "the kitchen has a spoon, so the green cup has to be there, and it is"
+ }
+}

@@ -20,62 +20,89 @@ status: validated
 # Polygon Angle Sums
 
 ## Core Idea
-The sum of the interior angles of an n-sided polygon is (n-2) times 180 degrees. This is derived by dividing the polygon into (n-2) triangles from one vertex. The sum of exterior angles of any convex polygon is always 360 degrees. These formulas enable finding individual angle measures, especially in regular polygons.
+A polygon is a closed shape with straight sides. If it has no dent, lines from one corner cut it into triangles, two fewer than it has sides. Each triangle has 180°, so with n sides the inside angles add up to (n − 2) · 180°. When you walk around the shape, all your turns together make 360°, however many sides there are.
 
 ## How It's Best Learned
-Draw diagonals from one vertex of various polygons and count the triangles formed. Establish the pattern: triangle (180), quadrilateral (360), pentagon (540), etc. Derive the general formula. For exterior angles, walk around the polygon making turns and observe that you complete one full rotation (360 degrees).
+1. Draw a shape with five corners and no dent. Draw all the lines from one corner. You get 3 triangles, so 3 · 180 = 540 degrees.
+2. Do the same with four and six corners. Make a list: 360, 540, 720.
+3. Say why there are two triangles fewer than sides. From a corner, no line goes to its two neighbors.
+4. Walk around the shape with a pencil. At each corner it turns by 180° minus the inside angle.
+5. All turns together make 360°. So eight equal turns are 360 / 8 = 45 degrees each.
+6. Go backward. An inside angle of 150° means a turn of 30°, and 360 / 30 = 12 corners.
+
+If you are stuck, draw the shape and count the triangles.
 
 ## Common Misconceptions
-- Confusing interior and exterior angle sums.
-- Using n instead of (n-2) in the formula.
-- Applying the exterior angle sum of 360 to concave polygons without adjustment.
-- Forgetting that exterior angle and interior angle at each vertex are supplementary.
+- “Six sides, so 6 · 180.” There are only 4 triangles: 4 · 180 = 720.
+- “More corners, more turning.” The turns always make 360°.
+- “Every shape has 360° inside.” Only shapes with four sides do.
+- “A shape with a dent has another sum.” The inside sum is the same. One turn just goes the other way.
+- “150° inside, so 360 / 150.” Use the turn: 180 − 150 = 30.
 
 ## Questions
 
 ```yaml
-- question: "A regular polygon has interior angles that each measure 150°. How many sides does it have?"
+- question: "Every inside angle of a polygon is 150°. How many sides does it have?"
   type: multiple-choice
   options:
-    - "10 sides"
-    - "12 sides"
-    - "8 sides"
-    - "15 sides"
-  answer: 1
-  explanation: "Each interior angle is 150°, so each exterior angle is 180° − 150° = 30° (since interior and exterior angles at each vertex are supplementary). The exterior angle sum of any convex polygon is always 360°, so the number of sides = 360° ÷ 30° = 12. You can verify with the interior formula: (n−2)×180° ÷ n = 150° → (n−2)×180 = 150n → 180n − 360 = 150n → 30n = 360 → n = 12. The exterior angle shortcut is often faster."
+    - "10"
+    - "8"
+    - "12"
+    - "15"
+  answer: 2
+  explanation: "Each turn is 180 − 150 = 30 degrees. The turns make 360°, and 360 / 30 = 12."
 
-- question: "How does the sum of interior angles change when a polygon gains one additional side — for example, going from a pentagon to a hexagon?"
+- question: "A polygon gets one side more. What happens to the sum of its inside angles?"
   type: multiple-choice
   options:
-    - "It stays the same — the interior angle sum formula always produces 360° regardless of n"
-    - "It increases by 180° — each additional side adds exactly one more triangle to the triangulation"
-    - "It doubles — a hexagon has twice the interior angle sum of a triangle"
-    - "It increases by 360° — because the exterior angle sum is always 360°, the interior sum grows by the same amount"
+    - "It stays the same."
+    - "It grows by 180°."
+    - "It is twice as large."
+    - "It grows by 360°."
   answer: 1
-  explanation: "Each additional side adds exactly one more triangle to the triangulation from a fixed vertex: a pentagon splits into 3 triangles (sum = 540°), a hexagon into 4 (sum = 720°). The difference is always 180°. Formally: (6−2)×180° − (5−2)×180° = 4×180° − 3×180° = 180°. Every additional side contributes exactly one triangle's worth of angle to the total. This is why the formula is (n−2)×180° and not n×180°."
+  explanation: "One more side makes one more triangle. From five sides to six, for example, the sum goes from 540° to 720°."
 
-- question: "The sum of the exterior angles of a regular hexagon is greater than the sum of the exterior angles of a regular triangle, because the hexagon has more sides and therefore more exterior angles."
+- question: "Take one exterior angle at each corner. A regular hexagon’s add up to more than an equilateral triangle’s."
   type: true-false
   answer: false
-  explanation: "The sum of exterior angles of any convex polygon is always exactly 360°, regardless of the number of sides. A triangle has three exterior angles of 120° each: 3 × 120° = 360°. A hexagon has six exterior angles of 60° each: 6 × 60° = 360°. More sides means each individual exterior angle is smaller, but there are more of them — the total is invariant at 360°. This constant exterior angle sum is what makes the walking-the-perimeter intuition work."
+  explanation: "For the hexagon 6 · 60 = 360, and for the triangle 3 · 120 = 360. Both sums are a full turn."
 
-- question: "Every interior angle of a regular polygon with n sides measures (n−2) × 180° ÷ n degrees."
+- question: "A polygon has n equal sides and angles. Each inside angle is (n − 2) · 180° / n."
   type: true-false
   answer: true
-  explanation: "In a regular polygon, all interior angles are equal. The total interior angle sum is (n−2)×180°, and dividing equally among n angles gives (n−2)×180° ÷ n per angle. For a regular hexagon: 4×180° ÷ 6 = 720° ÷ 6 = 120°. This is why hexagonal tiles fit together perfectly at vertices — three 120° angles sum to exactly 360°, filling the space around a point without gaps or overlap. For a regular triangle: 1×180° ÷ 3 = 60° per angle, as expected."
+  explanation: "The sum is shared equally by n angles. For six sides, each angle is 720 / 6 = 120 degrees."
 
-- question: "Why does the sum of exterior angles of any convex polygon always equal 360°, regardless of the number of sides?"
+- question: "A polygon has no dent. Why do the turns on a walk around it add up to 360°, however many sides it has?"
   type: short-answer
-  answer: "Imagine walking the perimeter of a convex polygon. At each vertex, you turn by the exterior angle — the supplement of the interior angle. After completing the full circuit and returning to your starting position facing the original direction, you have rotated exactly once — a total of 360°. This total turning is invariant because it equals one complete revolution, regardless of how many sides the polygon has or how the 360° is distributed across individual turns."
-  explanation: "With more sides, each individual turn is smaller, but there are more of them — the total is always 360°. For a triangle, three large turns (120° each) sum to 360°. For a regular decagon, ten small turns (36° each) also sum to 360°. The insight is that the total angular change depends on the topological fact that you traversed a simple closed curve and returned to your starting orientation — not on the specific number of sides. This also connects back to the interior formula: since interior + exterior = 180° at each vertex, total interior + 360° = n×180°, so total interior = (n−2)×180°."
+  answer: "After one round you look in the same direction as at the start. So you have made one full turn."
+  explanation: "With more corners, each turn is smaller. A triangle can turn 3 · 120 degrees, a regular ten-sided shape 10 · 36."
 ```
 
 ## Explainer
 
-You already know that the angles of a triangle sum to 180°. That single fact is the engine behind everything in this topic — the polygon angle-sum formula is just a systematic way of breaking any polygon into triangles and adding up what you already know.
+A triangle has angles that add up to 180°. What about shapes with four, five or fifty straight sides? Such shapes are called polygons, and you can cut every one of them into triangles.
 
-Pick any vertex of a polygon and draw diagonals to every other non-adjacent vertex. A quadrilateral splits into 2 triangles, a pentagon into 3, a hexagon into 4. The pattern is always (n−2) triangles for an n-sided polygon, because from one vertex you can draw n−3 diagonals, creating n−2 triangular pieces. Since each triangle contributes 180°, the total **interior angle sum** is **(n−2) × 180°**. Check: quadrilateral gives 2 × 180 = 360°, which matches what you can verify by cutting a paper quadrilateral's corners and arranging them around a point.
+Take a shape without a dent. Pick one corner. Draw a line to every corner that is not its neighbor. With four sides you get 2 triangles, with five sides 3, with six sides 4. There are always two fewer triangles than sides. The first and the last triangle each use two sides of the shape. Each one between uses one.
 
-The **exterior angle sum** has an even cleaner intuition. Imagine walking along the perimeter of a convex polygon. At each vertex, you turn by the exterior angle — the supplement of the interior angle at that vertex. After completing the full loop, you've turned a total of exactly 360°, because you're back facing the same direction after one full rotation. This gives the remarkable result that the sum of exterior angles is always **360°**, regardless of the number of sides. A triangle's exterior angles (120° + 120° + 120°) sum to 360°; so do a hexagon's (60° each, six of them).
+So a polygon with n sides has an inside angle sum of
+(n − 2) · 180°
 
-These two formulas connect cleanly. The interior and exterior angles at each vertex are **supplementary**: interior + exterior = 180°. So the sum of all interior angles plus the sum of all exterior angles equals n × 180°. Since exterior angles sum to 360°, interior angles sum to n × 180° − 360° = (n−2) × 180° — the same formula, derived a different way. For **regular polygons**, every interior angle is equal, so each measures (n−2) × 180° ÷ n. For a regular hexagon: 4 × 180 ÷ 6 = 120°. This is the reason hexagonal tiles fit together perfectly at vertices — three 120° angles fill a full 360° rotation.
+Now go around the outside. Push a pencil along the sides. At each corner it turns by 180° minus the inside angle. When you are back at the start, it points the same way again. It has made one full turn, 360°.
+
+The two facts fit together. At each corner, the inside angle and the turn make 180°. With n corners they make n · 180° in all. Take away the 360° of turns:
+n · 180° − 360° = (n − 2) · 180°
+
+Now an example. A shape has five corners. Four of its angles are 95°, 120°, 100° and 115°. How large is the fifth?
+
+The sum for five sides is
+(5 − 2) · 180 = 540
+The four known angles make
+95 + 120 + 100 + 115 = 430
+The fifth is
+540 − 430 = 110 degrees
+
+Check it with the turns. Take each inside angle away from 180:
+85 + 60 + 80 + 65 + 70 = 360
+The turns make a full circle, so the answer fits.
+
+What if the shape has a dent, like an arrowhead? The inside sum stays the same, because it can still be cut into just as many triangles. But on your walk, one turn goes the other way. You subtract it instead of adding it.

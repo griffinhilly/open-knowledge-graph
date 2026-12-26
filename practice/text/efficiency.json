@@ -1,0 +1,254 @@
+{
+ "title": "Efficiency",
+ "intro": "You are learning which share of the energy put in comes out in the form you want. You calculate it, measure it and check claims.",
+ "errors": {
+  "gives-the-loss": {
+   "means": "You may have given the share or amount that is lost.",
+   "next": "Put the useful part on top: useful out ÷ total in."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the total by the useful part.",
+   "next": "Divide the useful part by the total."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "forgets-the-hundred": {
+   "means": "You may have multiplied by the percent as if it were a plain number.",
+   "next": "Percent means out of 100."
+  },
+  "divides-instead": {
+   "means": "You may have divided by the percent.",
+   "next": "The useful part is a share of the energy put in, so multiply."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the useful part, or the waste, when the other was asked.",
+   "next": "Say in words which part the question wants."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "takes-the-percent-of-the-part": {
+   "means": "You may have taken the percent of the useful part.",
+   "next": "More must go in than comes out, so divide by the share."
+  },
+  "thinks-nothing-is-lost": {
+   "means": "You may have put in just what comes out.",
+   "next": "That would be 100 percent. More must go in."
+  },
+  "adds-the-percents": {
+   "means": "You may have added the two percents.",
+   "next": "Each share is taken from what is left, so multiply."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted one percent from the other.",
+   "next": "Take the second share of the first share."
+  },
+  "thinks-all-is-lost": {
+   "means": "You may have counted all of the power as waste.",
+   "next": "Take the useful part off first."
+  },
+  "forgets-the-watts": {
+   "means": "You may have given the percent of waste, not the watts.",
+   "next": "Take that share of the watts."
+  },
+  "forgets-g": {
+   "means": "You may have used kilograms without g.",
+   "next": "Useful energy = mass × 10 × height."
+  },
+  "eff-as-u": {
+   "means": "A device can put out a lot of it, so it seems wanted.",
+   "next": "Ask what the device was bought or built for."
+  },
+  "eff-as-w": {
+   "means": "Heat and sound are often waste, so it seems so here.",
+   "next": "Ask whether this is just what the job needs."
+  }
+ },
+ "tasks": {
+  "share-that-counts": {
+   "title": "Percent of the energy",
+   "about": "In these percent questions the whole is the energy put in. The part is the useful energy that comes out. The percent is the efficiency. Type the number only."
+  },
+  "useful-out-total-in": {
+   "title": "Useful out, total in",
+   "about": "This checks that you can work out an efficiency, a useful part, a loss or the energy needed."
+  },
+  "wanted-or-waste": {
+   "title": "Wanted or waste?",
+   "about": "This checks that you can judge an energy form by the job of the device."
+  },
+  "how-much-bounce-is-left": {
+   "title": "How much bounce is left?",
+   "materials": "a light ball, such as one for table tennis or a small soft one; a ruler or tape measure; tape; paper and pencil",
+   "setup": "Tape the measure upright against a wall or a chair leg.\nUnder the ball: {f}.\nThe start is 50 cm, about knee height, with the lower edge of the ball at the mark.",
+   "say": "1. Let the ball go without a push.\n2. Sit on the floor and read the bounce height at eye level. Do five goes and take the middle one.\n3. Share kept = height back ÷ 50, as a percent.\n4. Then answer: {q}\n5. Finish the sentence: start energy = bounce + heat + sound.\n6. Could any floor give more than 100 percent?",
+   "watch": [
+    {
+     "see": "If the reading jumps about:",
+     "means": "Your eye was above or below the mark.",
+     "next": "Sit so that your eye is level with the bounce."
+    },
+    {
+     "see": "If you say that the energy is gone:",
+     "means": "Ball, floor and air are a tiny bit warmer, and you heard a click.",
+     "next": "Add the parts to 100 percent."
+    },
+    {
+     "see": "If you ask what the bounce is for:",
+     "means": "What is useful depends on the job.",
+     "next": "Name a device in which bounce is waste."
+    }
+   ],
+   "safety": "Let the ball go only from knee height. Keep the floor clear so that nobody slips on the ball. A small ball is a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a bare floor": "a bare floor",
+    "a rug or a folded towel": "a rug or a folded towel",
+    "a sheet of card on the floor": "a sheet of card on the floor",
+    "a bare floor, ball let go from half as high": "a bare floor, with the ball let go from 25 cm, so divide by 25",
+    "a cushion": "a cushion",
+    "which share comes back after two bounces? multiply the shares": "Which share comes back after two bounces? Multiply the shares.",
+    "where did the missing energy go?": "Where did the missing energy go?",
+    "is it nearer to the bare floor or to the rug?": "Is it nearer to the bare floor or to the rug?",
+    "does the share change much?": "Does the share change much?",
+    "why is a poor bounce here a good thing, if you want to land softly?": "Why is a poor bounce good if you want to land softly?"
+   }
+  },
+  "check-the-advertisement": {
+   "title": "Check the advertisement",
+   "materials": "paper and pencil",
+   "setup": "You read:\n“{x}”",
+   "say": "1. Which number or word cannot be right?\n2. Draw a bar for the energy put in. Divide it into useful and waste.\n3. Compare:\n{e}\n4. Write an honest advertisement for the same device.",
+   "watch": [
+    {
+     "see": "If you say that it sounds good:",
+     "means": "A bar shows it better than the words.",
+     "next": "Draw 100 squares and color the useful ones."
+    },
+    {
+     "see": "If you call all heat waste:",
+     "means": "It depends on the job.",
+     "next": "Think of a toaster."
+    },
+    {
+     "see": "If you find the claim and can prove it:",
+     "means": "You read advertisements like an engineer.",
+     "next": "Invent a false one that is hard to spot."
+    }
+   ],
+   "values": {
+    "that is 120 percent: energy would come from nothing": "That is 120 percent. Energy would come from nothing.",
+    "it turns into heat; nothing is destroyed: 30 + 70 = 100": "The 70 percent turns into heat. Nothing is destroyed: 30 + 70 = 100.",
+    "0.5 × 0.5 = 0.25: 25 percent": "Multiply the shares: 0.5 × 0.5 = 0.25, so 25 percent.",
+    "watts tell how fast energy goes in, not which share is used; both could have 80 percent": "Watts tell how fast energy goes in, not which share is used. Both could have 80 percent.",
+    "heat is its job; nearly all of the electricity ends up as warmth in the room": "Heat is its job. Nearly all of the electricity ends up as warmth in the room.",
+    "Our motor gives 120 joules for every 100 joules you put in!": "Our motor gives 120 joules for every 100 joules you put in!",
+    "This lamp has an efficiency of 30 percent, so 70 percent of the energy is destroyed.": "This lamp has an efficiency of 30 percent, so 70 percent of the energy is destroyed.",
+    "Two steps of 50 percent each: together 100 percent!": "Two steps of 50 percent each: together 100 percent!",
+    "Draws 2,000 watts: twice as efficient as the one with 1,000 watts!": "Draws 2,000 watts: twice as efficient as the one with 1,000 watts!",
+    "An electric heater wastes most of its energy as heat.": "An electric heater wastes most of its energy as heat."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i1.why": "350 ÷ 500 = 0.7, and 0.7 × 100 = 70%.",
+  "num.i2": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i2.why": "600 ÷ 800 = 0.75, and 0.75 × 100 = 75%.",
+  "num.i3": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i3.why": "100 ÷ 250 = 0.4, and 0.4 × 100 = 40%.",
+  "num.i4": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i4.why": "320 ÷ 400 = 0.8, and 0.8 × 100 = 80%.",
+  "num.i5": "How much energy leaves it as light? Tap one. Then tap the check mark.",
+  "num.i5.why": "40 ÷ 100 × 200 = 80 J.",
+  "num.i6": "How much energy leaves it as light? Tap one. Then tap the check mark.",
+  "num.i6.why": "5 ÷ 100 × 60 = 3 J.",
+  "num.i7": "How much energy leaves it as light? Tap one. Then tap the check mark.",
+  "num.i7.why": "30 ÷ 100 × 500 = 150 J.",
+  "num.i8": "How much energy leaves it as light? Tap one. Then tap the check mark.",
+  "num.i8.why": "45 ÷ 100 × 120 = 54 J.",
+  "num.i9": "How much turns into heat and sound? Tap one. Then tap the check mark.",
+  "num.i9.why": "The total stays the same: 900 − 650 = 250 J, mostly heat.",
+  "num.i10": "How much turns into heat and sound? Tap one. Then tap the check mark.",
+  "num.i10.why": "The total stays the same: 300 − 240 = 60 J, mostly heat.",
+  "num.i11": "How much turns into heat and sound? Tap one. Then tap the check mark.",
+  "num.i11.why": "The total stays the same: 1,000 − 720 = 280 J, mostly heat.",
+  "num.i12": "How much turns into heat and sound? Tap one. Then tap the check mark.",
+  "num.i12.why": "The total stays the same: 450 − 315 = 135 J, mostly heat.",
+  "num.i13": "How much energy must be put in? Tap one. Then tap the check mark.",
+  "num.i13.why": "Divide the useful energy by the share: 300 ÷ 0.6 = 500 J.",
+  "num.i14": "How much energy must be put in? Tap one. Then tap the check mark.",
+  "num.i14.why": "Divide the useful energy by the share: 200 ÷ 0.8 = 250 J.",
+  "num.i15": "How much energy must be put in? Tap one. Then tap the check mark.",
+  "num.i15.why": "Divide the useful energy by the share: 90 ÷ 0.45 = 200 J.",
+  "num.i16": "How much energy must be put in? Tap one. Then tap the check mark.",
+  "num.i16.why": "Divide the useful energy by the share: 700 ÷ 0.7 = 1,000 J.",
+  "num.i17": "How large is the share in the end? Tap one. Then tap the check mark.",
+  "num.i17.why": "Multiply the shares: 0.4 × 0.9 = 0.36, so 36%.",
+  "num.i18": "How large is the share in the end? Tap one. Then tap the check mark.",
+  "num.i18.why": "Multiply the shares: 0.5 × 0.8 = 0.4, so 40%.",
+  "num.i19": "How large is the share in the end? Tap one. Then tap the check mark.",
+  "num.i19.why": "Multiply the shares: 0.3 × 0.7 = 0.21, so 21%.",
+  "num.i20": "How large is the share in the end? Tap one. Then tap the check mark.",
+  "num.i20.why": "Multiply the shares: 0.45 × 0.6 = 0.27, so 27%.",
+  "num.i21": "How many watts turn into waste? Tap one. Then tap the check mark.",
+  "num.i21.why": "Useful: 80 ÷ 100 × 500 = 400 W. The rest: 500 − 400 = 100 W.",
+  "num.i22": "How many watts turn into waste? Tap one. Then tap the check mark.",
+  "num.i22.why": "Useful: 65 ÷ 100 × 200 = 130 W. The rest: 200 − 130 = 70 W.",
+  "num.i23": "How many watts turn into waste? Tap one. Then tap the check mark.",
+  "num.i23.why": "Useful: 90 ÷ 100 × 1,500 = 1,350 W. The rest: 1,500 − 1,350 = 150 W.",
+  "num.i24": "How many watts turn into waste? Tap one. Then tap the check mark.",
+  "num.i24.why": "Useful: 25 ÷ 100 × 60 = 15 W. The rest: 60 − 15 = 45 W.",
+  "num.i25": "Which share of its energy came back? Tap one. Then tap the check mark.",
+  "num.i25.why": "Height goes with energy: 30 ÷ 50 = 0.6, so 60%.",
+  "num.i26": "Which share of its energy came back? Tap one. Then tap the check mark.",
+  "num.i26.why": "Height goes with energy: 26 ÷ 40 = 0.65, so 65%.",
+  "num.i27": "Which share of its energy came back? Tap one. Then tap the check mark.",
+  "num.i27.why": "Height goes with energy: 60 ÷ 80 = 0.75, so 75%.",
+  "num.i28": "Which share of its energy came back? Tap one. Then tap the check mark.",
+  "num.i28.why": "Height goes with energy: 27 ÷ 60 = 0.45, so 45%.",
+  "num.i29": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i29.why": "Useful: 20 × 10 × 3 = 600 J. Then 600 ÷ 800 = 0.75, so 75%.",
+  "num.i30": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i30.why": "Useful: 50 × 10 × 4 = 2,000 J. Then 2,000 ÷ 2,500 = 0.8, so 80%.",
+  "num.i31": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i31.why": "Useful: 10 × 10 × 6 = 600 J. Then 600 ÷ 1,000 = 0.6, so 60%.",
+  "num.i32": "How large is its efficiency? Tap one. Then tap the check mark.",
+  "num.i32.why": "Useful: 30 × 10 × 2 = 600 J. Then 600 ÷ 1,000 = 0.6, so 60%.",
+  "eff.u": "Every item has its own reason.",
+  "eff.r1": "A toaster is there to toast with heat.",
+  "eff.r2": "The lamp is there to give light for reading.",
+  "eff.r3": "A doorbell must be heard.",
+  "eff.r4": "The turning blades move the air.",
+  "eff.r5": "The heat of the iron smooths the cloth.",
+  "eff.r6": "Moving people and goods is what the current is for.",
+  "eff.r7": "Here warmth is the job, and the light matters less.",
+  "eff.r8": "People came to the concert to hear the sound.",
+  "eff.r9": "The crane was there to lift the load.",
+  "eff.r10": "A rear light is there to be seen.",
+  "eff.r11": "The heat of the dryer dries the hair.",
+  "eff.r12": "The turbine was built to deliver electricity.",
+  "eff.r13": "The radiator is there to warm the room.",
+  "eff.r14": "The buzz tells you that someone calls.",
+  "eff.r15": "A heating pad is there to warm.",
+  "eff.w": "Every item has its own reason.",
+  "eff.r16": "You want light from the lamp, and you get mostly heat.",
+  "eff.r17": "The refrigerator’s job is to keep food cold, not to hum.",
+  "eff.r18": "You want sums and pictures from a laptop, not warm air.",
+  "eff.r19": "The car should drive, not heat the street.",
+  "eff.r20": "The train should move, not squeal.",
+  "eff.r21": "The charger should fill the battery, not warm itself.",
+  "eff.r22": "The machine should wring out the clothes, not shake.",
+  "eff.r23": "The drill should turn its bit, not warm its case.",
+  "eff.r24": "The mixer should stir, not make noise.",
+  "eff.r25": "The energy should reach the town, not warm the wires.",
+  "eff.r26": "You want toast, and the red glow only comes with it.",
+  "eff.r27": "That energy came from the fuel and did not help to move the car.",
+  "eff.r28": "The heat should stay with the food in the oven.",
+  "eff.r29": "That energy is missing at the next bounce.",
+  "eff.r30": "The saw should cut, not make noise.",
+  "eff": "For this job, what is this energy? Tap one. Then tap the check mark."
+ }
+}

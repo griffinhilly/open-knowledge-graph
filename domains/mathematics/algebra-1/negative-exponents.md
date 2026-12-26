@@ -25,61 +25,85 @@ status: validated
 # Negative Exponents
 
 ## Core Idea
-A negative exponent means "take the reciprocal": x^(−n) = 1/x^n. This is not an arbitrary rule but a logical extension of the exponent rules. If we want x^a / x^b = x^(a−b) to hold when a < b, then x² / x⁵ = x^(−3), and since x² / x⁵ = 1/x³, we must have x^(−3) = 1/x³. Negative exponents appear throughout algebra and science — in scientific notation for small numbers (3 × 10⁻⁴), in rational expressions, and in inverse functions. A negative exponent does not make the result negative; it makes it a fraction.
+A negative exponent means 1 divided by the power: 2⁻³ = 1 / 2³ = 1/8. In letters, x⁻ⁿ = 1 / xⁿ for any x except 0. The minus does not make the number negative. It tells you to move the power across the fraction bar. Look at 8, 4, 2, 1, which are 2³, 2², 2¹, 2⁰: each step divides by 2, so 2⁻¹ is 1/2.
 
 ## How It's Best Learned
-Show the pattern: x³, x², x¹, x⁰, x⁻¹, x⁻², ... and note that each step divides by x. This makes x⁰ = 1 and negative exponents as fractions feel natural. Practice rewriting negative exponents as positive (move the factor to the other part of the fraction). Simplify complex expressions combining positive and negative exponents.
+1. Write 2³, 2², 2¹, 2⁰ with their values: 8, 4, 2, 1.
+2. Go on dividing by 2: 1/2, 1/4, 1/8. These are 2⁻¹, 2⁻², 2⁻³.
+3. Do the same with 10: 0.1, 0.01, 0.001.
+4. Work out x² / x⁵ in two ways. Crossing out gives 1/x³, and the rule gives x⁻³.
+5. With letters, circle what the exponent touches. 5x⁻² = 5/x², but (5x)⁻² = 1/(25x²).
+6. Below the bar it goes the other way: 1 / x⁻³ = x³.
+7. A fraction turns over: (2/3)⁻² = (3/2)² = 9/4.
+
+If you are stuck, put a number in for the letter, such as 2.
 
 ## Common Misconceptions
-- Thinking x⁻² = −x² (making the base negative instead of taking the reciprocal).
-- Thinking 2⁻³ = −8 instead of 1/8.
-- Not knowing how to handle negative exponents in the denominator: 1/x⁻³ = x³.
+- “2⁻³ is −8.” It is 1/8, a positive number.
+- “x⁻² is −x².” It is 1/x².
+- “5x⁻² is 1/(5x²).” The exponent touches only x, so it is 5/x².
+- “1/x⁻³ is 1/x³.” Dividing by 1/x³ gives x³.
+- “A negative exponent always gives a number below 1.” (1/2)⁻³ is 8.
+- “2⁻⁵ is more than 2⁻³.” 1/32 is less than 1/8.
 
 ## Questions
 
 ```yaml
-- question: "A student evaluates 3⁻² and writes −9. What error did they make, and what is the correct answer?"
+- question: "Somebody works out 3⁻² and writes −9. What is right?"
   type: multiple-choice
-  options:
-    - "They forgot to square first; the correct answer is −6"
-    - "They confused a negative exponent with a negative base; the correct answer is 1/9"
-    - "They applied the wrong base; the correct answer is 1/6"
-    - "They reversed the sign; the correct answer is 9"
-  answer: 1
-  explanation: "3⁻² = 1/3² = 1/9. The student treated the negative exponent as a negative sign on the result, computing −(3²) = −9 instead. This is the core misconception: a negative exponent signals a reciprocal, not a sign change. The base's sign determines the sign of the result; the exponent's sign determines whether the result is the base-power or its reciprocal."
-
-- question: "Which expression is equivalent to (2x⁻³) / (y⁻²)?"
-  type: multiple-choice
-  options:
-    - "−2x³ / y²"
-    - "2 / (x³y²)"
-    - "2y² / x³"
-    - "−2y² / x³"
+  options: ["3⁻² is −6; the exponent is a factor here.", "3⁻² is 9; the two minus signs cancel.", "3⁻² is 1/9; the minus means “1 divided by”.", "3⁻² is 1/6; you divide by 3 times 2."]
   answer: 2
-  explanation: "Apply the 'move and flip' rule to each negative exponent: x⁻³ in the numerator moves to the denominator as x³; y⁻² in the denominator moves to the numerator as y². The 2 is unaffected (no negative exponent). Result: 2y² / x³. The negative exponents never make the result negative — they signal reciprocals. Options A and D introduce negative signs that have no basis in the rules."
+  explanation: "3⁻² = 1/3² = 1/9. The number −9 would be −3². The minus of the exponent never makes the value negative."
 
-- question: "A negative exponent makes the result a negative number."
+- question: "Which one is the same as 2x⁻³ / y⁻²?"
+  type: multiple-choice
+  options: ["2y² / x³", "−2x³ / y²", "2 / (x³y²)", "y² / (2x³)"]
+  answer: 0
+  explanation: "x⁻³ on top moves down as x³, and y⁻² below moves up as y². The 2 has no negative exponent and stays on top."
+
+- question: "A negative exponent makes the value a negative number."
   type: true-false
   answer: false
-  explanation: "This is the central misconception. x⁻² = 1/x², which is positive for any nonzero x. 2⁻³ = 1/8, not −8. A negative exponent signals a reciprocal operation, not a sign change. The sign of the result is determined entirely by the sign of the base (and whether the exponent is even or odd), not by whether the exponent is negative. 'Negative exponent' and 'negative result' are unrelated concepts."
+  explanation: "2⁻³ = 1/8 is positive. (−2)⁻³ = −1/8 is negative because of its base."
 
-- question: "The rule x⁻ⁿ = 1/xⁿ follows necessarily from requiring the quotient rule (x^a / x^b = x^(a−b)) to remain consistent when a is less than b."
+- question: "If the rule xᵃ / xᵇ = xᵃ⁻ᵇ is to hold for x² / x⁵ as well, x⁻³ must be 1/x³."
   type: true-false
   answer: true
-  explanation: "The derivation: x²/x⁵ computed by cancellation gives 1/x³. The same expression computed by the quotient rule gives x^(2−5) = x^(−3). For both results to be equal, x^(−3) must equal 1/x³. This is not an arbitrary definition — it is the only definition that keeps the quotient rule consistent for all integer exponents. The rule is forced by the logic of the existing exponent rules."
+  explanation: "Crossing out gives 1/x³, and the rule gives x²⁻⁵ = x⁻³. Both must be the same number."
 
-- question: "Explain how the sequence x³, x², x¹, x⁰, x⁻¹, x⁻², ... (each step dividing by the base) makes negative exponents feel natural rather than arbitrary."
+- question: "Write 5², 5¹, 5⁰, 5⁻¹, 5⁻² with their values and say what each step does."
   type: short-answer
-  answer: "Each step to the left in the sequence divides by the base. Starting from x² = x·x, dividing by x gives x¹ = x. Dividing again gives x⁰ = 1. Dividing again gives x⁻¹ = 1/x. Dividing again gives x⁻² = 1/x². The pattern extends naturally — negative exponents are simply what you get when you keep dividing past zero. They are not a new concept but the continuation of the same pattern that produced x⁰ = 1."
-  explanation: "The sequence visualization makes negative exponents feel inevitable rather than invented. Students who only see the abstract rule x⁻ⁿ = 1/xⁿ often treat it as memorizable fact; students who see it as the continuation of the dividing-by-x pattern understand why the rule must be what it is. This also connects x⁰ = 1 (which often feels arbitrary) to the same underlying logic."
+  answer: "25, 5, 1, 1/5, 1/25. Each step divides by 5."
+  explanation: "Negative exponents go on with the same pattern below 1. The values get smaller but never reach 0."
 ```
 
 ## Explainer
 
-You already know the exponent rules: x^a · x^b = x^(a+b), and x^a / x^b = x^(a-b). These rules feel natural for positive whole-number exponents. But what happens when the subtraction produces a negative number? The answer is the definition of negative exponents — not an arbitrary new rule, but a forced consequence of keeping the existing rules consistent.
+You know that x⁵ / x³ is x². But what is x³ / x⁵?
 
-Consider x³ / x⁵. You can compute it directly: cancel three factors of x from numerator and denominator, and you're left with 1/x². But you can also apply the quotient rule: x³ / x⁵ = x^(3-5) = x^(-2). Since both calculations must give the same answer, we must define **x^(-2) = 1/x²**. In general, **x^(-n) = 1/x^n** — a negative exponent means "take the reciprocal and flip the sign of the exponent." A negative exponent does not make the result negative; it makes it a fraction.
+Write it out: three x on top and five x below. Cross out three pairs, and 1/x² is left. The rule for dividing says to subtract the exponents: x³⁻⁵ = x⁻². Both can only be right if x⁻² means 1/x².
 
-A helpful pattern to internalize: the powers of any base form a sequence where each step multiplies or divides by that base. For base 2: ..., 2^(-2) = 1/4, 2^(-1) = 1/2, 2^0 = 1, 2^1 = 2, 2^2 = 4, 2^3 = 8, .... Moving right multiplies by 2; moving left divides by 2. Zero and negative exponents fit perfectly into this pattern. You're not doing something exotic — you're just continuing the sequence to the left.
+You can see the same thing in a pattern with 2:
+8, 4, 2, 1, 1/2, 1/4.
+These are 2³, 2², 2¹, 2⁰, 2⁻¹, 2⁻². Each step to the right divides by 2.
 
-When simplifying expressions with negative exponents, the core move is: if you see x^(-n) in the numerator, rewrite it as 1/x^n (move it to the denominator and flip the sign). If you see x^(-n) in the denominator, rewrite it as x^n in the numerator. This "move and flip" rule works because dividing by a fraction inverts it: 1/(1/x³) = x³. Practice this with compound expressions: (2x^(-3))/(y^(-2)) = (2y²)/x³. The same rule applies — each factor with a negative exponent moves to the other part of the fraction, and the exponent becomes positive.
+So a negative exponent means 1 divided by the power. It does not make a negative number. All the numbers in the pattern are positive.
+
+Here is a full example:
+3 · 2⁻³ + 2⁰.
+
+First work out the powers. 2⁻³ = 1/2³ = 1/8, and 2⁰ = 1.
+Then do the times: 3 · 1/8 = 3/8.
+Then do the plus: 3/8 + 1 = 11/8.
+
+Check it with decimals. 1/8 = 0.125, and 3 · 0.125 = 0.375. Adding 1 gives 1.375. The fraction 11/8 is 1.375 too.
+
+With letters, look at what the exponent touches. In 5x⁻² it touches only the x, so you get 5/x². The 5 stays on top.
+
+The rules for powers still hold: x⁴ · x⁻⁶ = x⁻², (x⁻³)² = x⁻⁶ and x² / x⁻⁴ = x⁶.
+
+Below the fraction bar it goes the other way: 1/x⁻³ = x³. Think of it with numbers. Dividing by an eighth is the same as taking it times 8.
+
+A fraction turns over. (2/3)⁻² = (3/2)² = 9/4. That is more than 1.
+
+In all of these, x is never 0, because nothing can be divided by 0.

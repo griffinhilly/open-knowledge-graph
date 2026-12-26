@@ -1,0 +1,922 @@
+{
+ "topic": "putnam-semantic-externalism",
+ "learner": "self",
+ "understand": {
+  "view": "semantic externalism: what a word picks out can depend on things outside the speaker's head",
+  "twin": "Hilary Putnam (1975) told of a far planet, Twin Earth: all is as here, but what fills the lakes there and looks and tastes like water is made of something else, called XYZ; people there call it “water” as well",
+  "step": "two people can think and feel the same about it, and still their words pick out two different stuffs",
+  "year": "he set the story in 1750, when nobody could yet have told the two apart",
+  "kinds": "this holds best for words for stuffs and living kinds (water, gold, tiger); for made things (chair, ticket) and looks (red, round) other things count",
+  "experts": "one can use a word such as gold without being able to test it, because others can: Putnam called this the division of linguistic labor",
+  "reply": "critics answer: something of the meaning is the same for both, the picture and the way of thinking; and perhaps they do not share our feeling about the story; the matter is argued"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "sees what settles whether a word fits a thing"
+  },
+  "twin": {
+   "claim": "explain",
+   "does": "says what a word picks out by Putnam’s view, and what a critic answers"
+  },
+  "experts": {
+   "claim": "transfer",
+   "does": "finds out for which words we lean on others"
+  },
+  "critic": {
+   "claim": "produce",
+   "does": "tells the twin story anew and lets Putnam and a critic argue about it"
+  }
+ },
+ "errors": {
+  "taken-for-inside": {
+   "looks": "thinks that the inner make-up settles it",
+   "suggests": "everything is made of something, so one looks there",
+   "next": "ask: could the same thing be made of something quite different?"
+  },
+  "taken-for-use": {
+   "looks": "thinks that use or a rule settles it",
+   "suggests": "we use nearly everything for something",
+   "next": "ask: would it still be one if nobody used it?"
+  },
+  "taken-for-looks": {
+   "looks": "thinks that the look settles it",
+   "suggests": "one recognizes the thing by its look",
+   "next": "ask: could something look just the same and not be one?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by what the stuff looks like to the speaker",
+   "suggests": "the two look alike, so they can seem to be one and the same",
+   "next": "ask: are they the same kind of thing? What did people point to when this speaker learned the word?"
+  },
+  "goes-by-the-other-place": {
+   "looks": "goes by what the word picks out in the other place",
+   "suggests": "the word sounds the same in both",
+   "next": "ask: where has this speaker learned the word?"
+  },
+  "gives-putnams-answer": {
+   "looks": "gives Putnam's answer where the critic was asked",
+   "suggests": "his story stays in the mind",
+   "next": "ask: who is speaking here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-settles-it",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "i": "what it is made of or descends from, whatever it looks like",
+     "u": "what people made it for or have agreed on",
+     "l": "how it looks, sounds or feels"
+    },
+    "items": [
+     {
+      "t": "Is this shining lump GOLD?",
+      "g": "i",
+      "w": "r1",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the clear drop on the leaf WATER?",
+      "g": "i",
+      "w": "r2",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this striped animal a TIGER, or a dog that was painted?",
+      "g": "i",
+      "w": "r3",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the white powder in the unlabeled jar SALT?",
+      "g": "i",
+      "w": "r4",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the stone in the ring a DIAMOND or glass?",
+      "g": "i",
+      "w": "r5",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this long thing in the pond an EEL or a snake?",
+      "g": "i",
+      "w": "r6",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the spoon SILVER all through?",
+      "g": "i",
+      "w": "r7",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is that a LEMON TREE, though it has never borne a lemon?",
+      "g": "i",
+      "w": "r8",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the wax pear on the table a PEAR?",
+      "g": "i",
+      "w": "r9",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this fossil the bone of a HORSE?",
+      "g": "i",
+      "w": "r10",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the gas in the balloon HELIUM?",
+      "g": "i",
+      "w": "r11",
+      "e": {
+       "u": "taken-for-use",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this piece of paper a TICKET?",
+      "g": "u",
+      "w": "r12",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the flat stone in the garden a TABLE?",
+      "g": "u",
+      "w": "r13",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this mark on the ground the FINISH LINE?",
+      "g": "u",
+      "w": "r14",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the shell a PIECE OF MONEY?",
+      "g": "u",
+      "w": "r15",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this scarf a FLAG?",
+      "g": "u",
+      "w": "r16",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the building an old SCHOOL?",
+      "g": "u",
+      "w": "r17",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this day a HOLIDAY?",
+      "g": "u",
+      "w": "r18",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the wooden thing a CHESS QUEEN?",
+      "g": "u",
+      "w": "r19",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the cork here a TOOL?",
+      "g": "u",
+      "w": "r20",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the woman over there the MAYOR?",
+      "g": "u",
+      "w": "r21",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is this melody the club's SIGNAL to meet?",
+      "g": "u",
+      "w": "r22",
+      "e": {
+       "i": "taken-for-inside",
+       "l": "taken-for-looks"
+      }
+     },
+     {
+      "t": "Is the leaf RED by now?",
+      "g": "l",
+      "w": "r23",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the plate ROUND?",
+      "g": "l",
+      "w": "r24",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the cloth SOFT?",
+      "g": "l",
+      "w": "r25",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the bell's tone HIGHER than the flute's?",
+      "g": "l",
+      "w": "r26",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the shirt STRIPED?",
+      "g": "l",
+      "w": "r27",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the sea ROUGH today?",
+      "g": "l",
+      "w": "r28",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the wall SMOOTH?",
+      "g": "l",
+      "w": "r29",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the sky CLOUDLESS?",
+      "g": "l",
+      "w": "r30",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the wheel SHINY?",
+      "g": "l",
+      "w": "r31",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the cushion FLUFFY?",
+      "g": "l",
+      "w": "r32",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     },
+     {
+      "t": "Is the figure on the cake HEART-SHAPED?",
+      "g": "l",
+      "w": "r33",
+      "e": {
+       "i": "taken-for-inside",
+       "u": "taken-for-use"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lands-one-word",
+   "can": "twin",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On the island Oro people call the sour yellow fruit of their trees “lim.” On the island Una people call a fruit “lim” that looks and tastes the same and grows on quite another kind of tree.",
+      "a": "the fruit of the Oro trees",
+      "no": {
+       "the fruit of the Una trees": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the island Oro people call the sour yellow fruit of their trees “lim.” On the island Una people call a fruit “lim” that looks and tastes the same and grows on quite another kind of tree.",
+      "a": "It is a mistake: in Ben’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like lim.": "goes-by-the-look",
+       "It is right, since people in Oro say “lim” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "On the island Oro people call the sour yellow fruit of their trees “lim.” On the island Una people call a fruit “lim” that looks and tastes the same and grows on quite another kind of tree.",
+      "a": "Ada and Ben mean the same by “lim,” for they think the same about it.",
+      "no": {
+       "Ada and Ben mean two things by “lim,” for what lies there is different.": "gives-putnams-answer",
+       "Ada and Ben mean the same by “lim,” for it is one and the same kind of fruit.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In the valley Hal a gray stone is called “dorn.” In the valley Mir a stone is called “dorn” too. Both look and feel alike. One is made of iron and sulfur, the other of quite different things.",
+      "a": "the stone of Hal",
+      "no": {
+       "the stone of Mir": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In the valley Hal a gray stone is called “dorn.” In the valley Mir a stone is called “dorn” too. Both look and feel alike. One is made of iron and sulfur, the other of quite different things.",
+      "a": "It is a mistake: in Leo’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like dorn.": "goes-by-the-look",
+       "It is right, since people in Hal say “dorn” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the valley Hal a gray stone is called “dorn.” In the valley Mir a stone is called “dorn” too. Both look and feel alike. One is made of iron and sulfur, the other of quite different things.",
+      "a": "Kim and Leo mean the same by “dorn,” for they think the same about it.",
+      "no": {
+       "Kim and Leo mean two things by “dorn,” for what lies there is different.": "gives-putnams-answer",
+       "Kim and Leo mean the same by “dorn,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the ship Star the children know a small shy animal as “pim.” On the ship Sun others grew up with animals that they call “pim.” They look alike down to the whiskers. They are no more related than a bat is to a bird.",
+      "a": "the animals on the Star",
+      "no": {
+       "the animals on the Sun": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On the ship Star the children know a small shy animal as “pim.” On the ship Sun others grew up with animals that they call “pim.” They look alike down to the whiskers. They are no more related than a bat is to a bird.",
+      "a": "It is a mistake: in Tim’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like pim.": "goes-by-the-look",
+       "It is right, since people on the Star say “pim” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On the ship Star the children know a small shy animal as “pim.” On the ship Sun others grew up with animals that they call “pim.” They look alike down to the whiskers. They are no more related than a bat is to a bird.",
+      "a": "Rosa and Tim mean the same by “pim,” for they think the same about it.",
+      "no": {
+       "Rosa and Tim mean two things by “pim,” for what lies there is different.": "gives-putnams-answer",
+       "Rosa and Tim mean the same by “pim,” for it is one and the same kind of animal.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In the town Ley the clear sweet juice of a root is called “sol.” In the town Bry the juice called “sol” drips from a rock. Nobody can taste a difference.",
+      "a": "the juice of the root",
+      "no": {
+       "the juice from the rock": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the town Ley the clear sweet juice of a root is called “sol.” In the town Bry the juice called “sol” drips from a rock. Nobody can taste a difference.",
+      "a": "It is a mistake: in Uma’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like sol.": "goes-by-the-look",
+       "It is right, since people in Ley say “sol” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the town Ley the clear sweet juice of a root is called “sol.” In the town Bry the juice called “sol” drips from a rock. Nobody can taste a difference.",
+      "a": "Omar and Uma mean the same by “sol,” for they think the same about it.",
+      "no": {
+       "Omar and Uma mean two things by “sol,” for what lies there is different.": "gives-putnams-answer",
+       "Omar and Uma mean the same by “sol,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On earth the lakes are full of H2O. On a far planet the lakes are full of XYZ, which looks and tastes just the same. Both peoples say “water.” It is the year 1750, and nobody can test it.",
+      "a": "H2O",
+      "no": {
+       "XYZ": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "On earth the lakes are full of H2O. On a far planet the lakes are full of XYZ, which looks and tastes just the same. Both peoples say “water.” It is the year 1750, and nobody can test it.",
+      "a": "It is a mistake: in twin Mei’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like water.": "goes-by-the-look",
+       "It is right, since people on earth say “water” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On earth the lakes are full of H2O. On a far planet the lakes are full of XYZ, which looks and tastes just the same. Both peoples say “water.” It is the year 1750, and nobody can test it.",
+      "a": "Mei and twin Mei mean the same by “water,” for they think the same about it.",
+      "no": {
+       "Mei and twin Mei mean two things by “water,” for what lies there is different.": "gives-putnams-answer",
+       "Mei and twin Mei mean the same by “water,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the north “fell” is the name of a warm white wool from a mountain goat. In the south “fell” is the name of white threads from a bush. By hand and eye they cannot be told apart.",
+      "a": "the goat wool",
+      "no": {
+       "the bush threads": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the north “fell” is the name of a warm white wool from a mountain goat. In the south “fell” is the name of white threads from a bush. By hand and eye they cannot be told apart.",
+      "a": "It is a mistake: in Nina’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like fell.": "goes-by-the-look",
+       "It is right, since people in the north say “fell” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the north “fell” is the name of a warm white wool from a mountain goat. In the south “fell” is the name of white threads from a bush. By hand and eye they cannot be told apart.",
+      "a": "Hugo and Nina mean the same by “fell,” for they think the same about it.",
+      "no": {
+       "Hugo and Nina mean two things by “fell,” for what lies there is different.": "gives-putnams-answer",
+       "Hugo and Nina mean the same by “fell,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The people of Tam burn a black stone that they call “kel.” The people of Rin burn a black stone that they call “kel.” The stone of Tam was once wood, and that of Rin never lived. No one knows this yet.",
+      "a": "the stone that was once wood",
+      "no": {
+       "the stone that never lived": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The people of Tam burn a black stone that they call “kel.” The people of Rin burn a black stone that they call “kel.” The stone of Tam was once wood, and that of Rin never lived. No one knows this yet.",
+      "a": "It is a mistake: in Lea’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like kel.": "goes-by-the-look",
+       "It is right, since people in Tam say “kel” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The people of Tam burn a black stone that they call “kel.” The people of Rin burn a black stone that they call “kel.” The stone of Tam was once wood, and that of Rin never lived. No one knows this yet.",
+      "a": "Finn and Lea mean the same by “kel,” for they think the same about it.",
+      "no": {
+       "Finn and Lea mean two things by “kel,” for what lies there is different.": "gives-putnams-answer",
+       "Finn and Lea mean the same by “kel,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the bay Ost a silver fish is called “arl.” In the bay West a silver animal is called “arl” that looks like it and is no fish at all, but a kind of snail without a shell.",
+      "a": "the silver fish",
+      "no": {
+       "the silver snail": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In the bay Ost a silver fish is called “arl.” In the bay West a silver animal is called “arl” that looks like it and is no fish at all, but a kind of snail without a shell.",
+      "a": "It is a mistake: in Kofi’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like arl.": "goes-by-the-look",
+       "It is right, since people in the bay Ost say “arl” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the bay Ost a silver fish is called “arl.” In the bay West a silver animal is called “arl” that looks like it and is no fish at all, but a kind of snail without a shell.",
+      "a": "Ira and Kofi mean the same by “arl,” for they think the same about it.",
+      "no": {
+       "Ira and Kofi mean two things by “arl,” for what lies there is different.": "gives-putnams-answer",
+       "Ira and Kofi mean the same by “arl,” for it is one and the same kind of animal.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two peoples trade in a red dye called “rosh.” In the one land it comes from a beetle, in the other from a clay. On cloth nobody sees a difference.",
+      "a": "the dye from the beetle",
+      "no": {
+       "the dye from the clay": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two peoples trade in a red dye called “rosh.” In the one land it comes from a beetle, in the other from a clay. On cloth nobody sees a difference.",
+      "a": "It is a mistake: in Gita’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like rosh.": "goes-by-the-look",
+       "It is right, since people in the land of the beetle say “rosh” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two peoples trade in a red dye called “rosh.” In the one land it comes from a beetle, in the other from a clay. On cloth nobody sees a difference.",
+      "a": "Sol and Gita mean the same by “rosh,” for they think the same about it.",
+      "no": {
+       "Sol and Gita mean two things by “rosh,” for what lies there is different.": "gives-putnams-answer",
+       "Sol and Gita mean the same by “rosh,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On the hill Alm a blue flower is called “vey.” On the hill Bern a blue flower is called “vey.” To the eye they are the same. The one on Alm is a cousin of the rose, the one on Bern of the bean.",
+      "a": "the cousin of the rose",
+      "no": {
+       "the cousin of the bean": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "On the hill Alm a blue flower is called “vey.” On the hill Bern a blue flower is called “vey.” To the eye they are the same. The one on Alm is a cousin of the rose, the one on Bern of the bean.",
+      "a": "It is a mistake: in Ruta’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like vey.": "goes-by-the-look",
+       "It is right, since people in Alm say “vey” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "On the hill Alm a blue flower is called “vey.” On the hill Bern a blue flower is called “vey.” To the eye they are the same. The one on Alm is a cousin of the rose, the one on Bern of the bean.",
+      "a": "Paul and Ruta mean the same by “vey,” for they think the same about it.",
+      "no": {
+       "Paul and Ruta mean two things by “vey,” for what lies there is different.": "gives-putnams-answer",
+       "Paul and Ruta mean the same by “vey,” for it is one and the same kind of flower.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "In the village Nor people make tea from a brown bark, “tam.” In the village Sud they make tea from a brown bark, “tam.” It smells and tastes alike and comes from two trees that are not related.",
+      "a": "the bark from Nor",
+      "no": {
+       "the bark from Sud": "goes-by-the-other-place",
+       "both, since they look the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "In the village Nor people make tea from a brown bark, “tam.” In the village Sud they make tea from a brown bark, “tam.” It smells and tastes alike and comes from two trees that are not related.",
+      "a": "It is a mistake: in Dev’s mouth the word means something else.",
+      "no": {
+       "It is right, since it looks just like tam.": "goes-by-the-look",
+       "It is right, since people in Nor say “tam” too.": "goes-by-the-other-place"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "In the village Nor people make tea from a brown bark, “tam.” In the village Sud they make tea from a brown bark, “tam.” It smells and tastes alike and comes from two trees that are not related.",
+      "a": "Ola and Dev mean the same by “tam,” for they think the same about it.",
+      "no": {
+       "Ola and Dev mean two things by “tam,” for what lies there is different.": "gives-putnams-answer",
+       "Ola and Dev mean the same by “tam,” for it is one and the same stuff.": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-somebody-who-knows",
+   "can": "experts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "elm, beech, gold, salt",
+      "x": "nearly everybody can say “elm” and “beech”; few can tell the trees apart; the two words still stand for two kinds"
+     },
+     {
+      "w": "bronze, virus, granite, eagle",
+      "x": "many know: a metal, something that makes you ill, a hard stone, a big bird; the exact border is known to experts"
+     },
+     {
+      "w": "rye, copper, meteorite, moth",
+      "x": "one often knows a picture; whether this one here is a copper pipe, somebody else has to say"
+     },
+     {
+      "w": "fever, spruce, silk, comet",
+      "x": "for fever a thermometer is enough; for the others one asks somebody who knows, or looks it up"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "four words: {w}",
+   "ask": "for each word: what do you know about it for certain? write two features | could something look like that and not be one? what? | who could settle it, and with what? | compare: {x} | have you been using these words wrongly all the time, although you cannot test them? write why, or why not | Putnam called it a division of labor: some use the word, some can test it; find a word for which you are the one whom others could ask",
+   "watch": [
+    {
+     "see": "you think that you must not use a word that you cannot test",
+     "means": "then we could hardly talk about trees, metals or illnesses",
+     "next": "ask: on whom are you leaning when you use it?"
+    },
+    {
+     "see": "you find a word for which nobody has to be asked",
+     "means": "good: such words are often about looks, use or games",
+     "next": "put it on a list of its own"
+    },
+    {
+     "see": "the experts disagree, or change the border",
+     "means": "that happens too",
+     "next": "write what we did with the word when Pluto was no longer counted as a planet"
+    },
+    {
+     "see": "you want to test a stuff yourself",
+     "means": "looking, reading and asking are enough here",
+     "next": "taste nothing, light nothing and mix nothing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-twin-and-the-critic",
+   "can": "critic",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "two islands with a bird called “tiko”",
+      "x": "the same feathers and song, two kinds that are not related"
+     },
+     {
+      "s": "two valleys with a stone called “bren”",
+      "x": "the same weight in the hand, two different make-ups"
+     },
+     {
+      "s": "two villages with a spice called “sar”",
+      "x": "the same smell and taste, one from a seed, one from a root"
+     },
+     {
+      "s": "two planets with a snow called “fil”",
+      "x": "the same cold flakes, two different stuffs"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "{s}: {x}",
+   "ask": "write the story in eight sentences; two people, one here, one there, who think and feel the same about it | nobody in the story can find the difference; say why (when does it take place?) | Putnam says: with the same word they pick out two different things, so meaning is not only in the head; write that for your story | the critic says: what matters is how they think of it, and that is the same; write that so that it sounds strong | let each of them ask the other one question, and answer it | last: does your own feeling about the story change if the two things are one kind after all, only grown in two places?",
+   "watch": [
+    {
+     "see": "your two people think differently about it",
+     "means": "then the story proves nothing",
+     "next": "make them alike in everything that they know, see and taste"
+    },
+    {
+     "see": "somebody in the story finds the difference",
+     "means": "then it is in the heads as well",
+     "next": "move the story to a time or a place without the test"
+    },
+    {
+     "see": "the critic says only “that is silly”",
+     "means": "give him a reason",
+     "next": "for example: if I ask for “tiko,” I want this song, whatever bird it comes from"
+    },
+    {
+     "see": "you want to know who has won",
+     "means": "the question is argued to this day",
+     "next": "write which of the two answers seemed weaker to you, and why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how names get to their bearers": "reference-determination",
+  "whether our thoughts, too, depend on the world": "a later page",
+  "whether Putnam is right": "open; the game asks what he and his critics say"
+ },
+ "sources": [
+  "https://iep.utm.edu/int-ex-ml/",
+  "https://plato.stanford.edu/entries/content-externalism/"
+ ],
+ "lines": {
+  "g1.r1": "Fool's gold shines as well. A test of the stuff decides.",
+  "g1.r2": "It could be another clear liquid. What it is made of decides.",
+  "g1.r3": "Paint does not change the animal.",
+  "g1.r4": "Many powders are white. Never taste to find out.",
+  "g1.r5": "Glass can be cut in the same way. The make-up decides.",
+  "g1.r6": "They look alike. What it descends from decides.",
+  "g1.r7": "A thin coat of silver looks the same.",
+  "g1.r8": "It belongs to the kind by descent, even without fruit.",
+  "g1.r9": "It has only the look of one.",
+  "g1.r10": "It no longer looks like one. Its origin decides.",
+  "g1.r11": "One sees nothing. What the gas is made of decides.",
+  "g1.r12": "It is one if the railroad gave it out as one.",
+  "g1.r13": "It becomes one when people use it as one.",
+  "g1.r14": "It is one because the runners have agreed on it.",
+  "g1.r15": "Where people paid with shells, it was.",
+  "g1.r16": "It is one when a group takes it for its sign.",
+  "g1.r17": "It was one if children were taught there.",
+  "g1.r18": "The sun rises as always. People have made the day free.",
+  "g1.r19": "A button could be one, if both players agree.",
+  "g1.r20": "It is one if somebody works with it.",
+  "g1.r21": "The vote made her so, not her looks.",
+  "g1.r22": "It is, since the members have settled on it.",
+  "g1.r23": "One looks in good light, and that is enough.",
+  "g1.r24": "Its shape decides, be it of clay or tin.",
+  "g1.r25": "The hand decides.",
+  "g1.r26": "The ear decides, or a tuning device.",
+  "g1.r27": "Painted, woven or printed: stripes are stripes.",
+  "g1.r28": "One sees and hears it.",
+  "g1.r29": "The finger tells, whatever the wall is made of.",
+  "g1.r30": "A look up is enough.",
+  "g1.r31": "It is if light flashes on it, be it steel or plastic.",
+  "g1.r32": "Touching it is enough, for the word is about how it feels.",
+  "g1.r33": "Sugar or marzipan, the outline decides.",
+  "g1": "Does the word fit this thing? What settles it in the end?",
+  "g1.i": "what it is made of or descends from, whatever it looks like",
+  "g1.u": "what people made it for or have agreed on",
+  "g1.l": "how it looks, sounds or feels",
+  "g2.i1": "By Putnam’s view, what does Ada from Oro pick out with “lim”?",
+  "g2.i1.why": "Ada learned the word from what is there: the fruit of the Oro trees. That Ada could not tell the two apart does not change this.",
+  "g2.i2": "Ben from Una comes to Oro, sees what is there and says at once: “That is lim!” What does Putnam’s view say to that?",
+  "g2.i2.why": "Ben’s word picks out the fruit of the Una trees. What lies here is the fruit of the Oro trees. Nobody notices the mistake, and it is one all the same.",
+  "g2.i3": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ada and Ben?",
+  "g2.i3.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the fruits differ.",
+  "g2.i4": "By Putnam’s view, what does Kim from Hal pick out with “dorn”?",
+  "g2.i4.why": "Kim learned the word from what is there: the stone of Hal. That Kim could not tell the two apart does not change this.",
+  "g2.i5": "Leo from Mir comes to Hal, sees what is there and says at once: “That is dorn!” What does Putnam’s view say to that?",
+  "g2.i5.why": "Leo’s word picks out the stone of Mir. What lies here is the stone of Hal. Nobody notices the mistake, and it is one all the same.",
+  "g2.i6": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Kim and Leo?",
+  "g2.i6.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i7": "By Putnam’s view, what does Rosa from the Star pick out with “pim”?",
+  "g2.i7.why": "Rosa learned the word from what is there: the animals on the Star. That Rosa could not tell the two apart does not change this.",
+  "g2.i8": "Tim from the Sun comes to the Star, sees what is there and says at once: “That is pim!” What does Putnam’s view say to that?",
+  "g2.i8.why": "Tim’s word picks out the animals on the Sun. These are the animals on the Star. Nobody notices the mistake, and it is one all the same.",
+  "g2.i9": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Rosa and Tim?",
+  "g2.i9.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the animals differ.",
+  "g2.i10": "By Putnam’s view, what does Omar from Ley pick out with “sol”?",
+  "g2.i10.why": "Omar learned the word from what is there: the juice of the root. That Omar could not tell the two apart does not change this.",
+  "g2.i11": "Uma from Bry comes to Ley, sees what is there and says at once: “That is sol!” What does Putnam’s view say to that?",
+  "g2.i11.why": "Uma’s word picks out the juice from the rock. What lies here is the juice of the root. Nobody notices the mistake, and it is one all the same.",
+  "g2.i12": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Omar and Uma?",
+  "g2.i12.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i13": "By Putnam’s view, what does Mei from the earth pick out with “water”?",
+  "g2.i13.why": "Mei learned the word from what is there: H2O. That Mei could not tell the two apart does not change this.",
+  "g2.i14": "Twin Mei from the far planet comes to the earth, sees what is there and says at once: “That is water!” What does Putnam’s view say to that?",
+  "g2.i14.why": "Twin Mei’s word picks out XYZ. What lies here is H2O. Nobody notices the mistake, and it is one all the same.",
+  "g2.i15": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Mei and twin Mei?",
+  "g2.i15.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i16": "By Putnam’s view, what does Hugo from the north pick out with “fell”?",
+  "g2.i16.why": "Hugo learned the word from what is there: the goat wool. That Hugo could not tell the two apart does not change this.",
+  "g2.i17": "Nina from the south comes to the north, sees what is there and says at once: “That is fell!” What does Putnam’s view say to that?",
+  "g2.i17.why": "Nina’s word picks out the bush threads. What lies here is the goat wool. Nobody notices the mistake, and it is one all the same.",
+  "g2.i18": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Hugo and Nina?",
+  "g2.i18.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i19": "By Putnam’s view, what does Finn from Tam pick out with “kel”?",
+  "g2.i19.why": "Finn learned the word from what is there: the stone that was once wood. That Finn could not tell the two apart does not change this.",
+  "g2.i20": "Lea from Rin comes to Tam, sees what is there and says at once: “That is kel!” What does Putnam’s view say to that?",
+  "g2.i20.why": "Lea’s word picks out the stone that never lived. What lies here is the stone that was once wood. Nobody notices the mistake, and it is one all the same.",
+  "g2.i21": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Finn and Lea?",
+  "g2.i21.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i22": "By Putnam’s view, what does Ira from the bay Ost pick out with “arl”?",
+  "g2.i22.why": "Ira learned the word from what is there: the silver fish. That Ira could not tell the two apart does not change this.",
+  "g2.i23": "Kofi from the bay West comes to the bay Ost, sees what is there and says at once: “That is arl!” What does Putnam’s view say to that?",
+  "g2.i23.why": "Kofi’s word picks out the silver snail. What lies here is the silver fish. Nobody notices the mistake, and it is one all the same.",
+  "g2.i24": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ira and Kofi?",
+  "g2.i24.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the animals differ.",
+  "g2.i25": "By Putnam’s view, what does Sol from the land of the beetle pick out with “rosh”?",
+  "g2.i25.why": "Sol learned the word from what is there: the dye from the beetle. That Sol could not tell the two apart does not change this.",
+  "g2.i26": "Gita from the land of the clay comes to the land of the beetle, sees what is there and says at once: “That is rosh!” What does Putnam’s view say to that?",
+  "g2.i26.why": "Gita’s word picks out the dye from the clay. What lies here is the dye from the beetle. Nobody notices the mistake, and it is one all the same.",
+  "g2.i27": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Sol and Gita?",
+  "g2.i27.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ.",
+  "g2.i28": "By Putnam’s view, what does Paul from Alm pick out with “vey”?",
+  "g2.i28.why": "Paul learned the word from what is there: the cousin of the rose. That Paul could not tell the two apart does not change this.",
+  "g2.i29": "Ruta from Bern comes to Alm, sees what is there and says at once: “That is vey!” What does Putnam’s view say to that?",
+  "g2.i29.why": "Ruta’s word picks out the cousin of the bean. What lies here is the cousin of the rose. Nobody notices the mistake, and it is one all the same.",
+  "g2.i30": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Paul and Ruta?",
+  "g2.i30.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the flowers differ.",
+  "g2.i31": "By Putnam’s view, what does Ola from Nor pick out with “tam”?",
+  "g2.i31.why": "Ola learned the word from what is there: the bark from Nor. That Ola could not tell the two apart does not change this.",
+  "g2.i32": "Dev from Sud comes to Nor, sees what is there and says at once: “That is tam!” What does Putnam’s view say to that?",
+  "g2.i32.why": "Dev’s word picks out the bark from Sud. What lies here is the bark from Nor. Nobody notices the mistake, and it is one all the same.",
+  "g2.i33": "A critic of Putnam says: “What is in the head settles the meaning.” What does the critic say about Ola and Dev?",
+  "g2.i33.why": "For the critic the picture in the head counts, and it is the same in both. The critic knows as well that the stuffs differ."
+ }
+}

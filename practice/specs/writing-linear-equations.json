@@ -1,0 +1,565 @@
+{
+ "topic": "writing-linear-equations",
+ "learner": "self",
+ "understand": {
+  "two": "two facts fix a line: slope and a point, or two points",
+  "choose": "start with the form that fits what is given; both roads lead to the same line",
+  "words": "“each”, “per”, “every” point to the slope; the amount at x = 0 is the y-intercept",
+  "part": "a price for part of the way is a point, not the start",
+  "upright": "an upright line is x = a number",
+  "test": "put a given point into the finished equation"
+ },
+ "can": {
+  "table": {
+   "claim": "produce",
+   "does": "writes the equation that fits a table"
+  },
+  "pts": {
+   "claim": "produce",
+   "does": "writes the equation from two points or a drawn line"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sees which facts are given, turns stories into equations and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "writes four different clues for one line and checks that each leads back to it"
+  }
+ },
+ "errors": {
+  "takes-the-start-for-the-rate": {
+   "looks": "mixes up the start amount and the change",
+   "suggests": "one is there at x = 0, the other comes with each step",
+   "next": "what is y when x is 0?"
+  },
+  "takes-a-later-point-for-the-start": {
+   "looks": "uses an amount from later on as the start",
+   "suggests": "x is not 0 at that moment",
+   "next": "go back step by step to x = 0"
+  },
+  "turns-x-and-y-around": {
+   "looks": "changes what x and y stand for",
+   "suggests": "y is the one that is worked out from x",
+   "next": "write the two words with their units first"
+  },
+  "thinks-one-fact-is-enough": {
+   "looks": "believes one fact fixes the line",
+   "suggests": "many lines fit one point or one slope",
+   "next": "draw two different lines that fit"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "mixes-up-zero-and-no-slope": {
+   "looks": "mixes up slope 0 and no slope",
+   "suggests": "a level line has slope 0; an upright line has none",
+   "next": "ask which is 0, the rise or the run"
+  },
+  "thinks-one-fact-is-not-enough": {
+   "looks": "asks for more than is needed",
+   "suggests": "slope and one point fix the line",
+   "next": "can you draw a second line that fits?"
+  },
+  "copies-the-sign": {
+   "looks": "copies the sign of the point into the formula",
+   "suggests": "the formula takes the number away: y − (−3) is y + 3",
+   "next": "write y − ( ) first, then put the number in"
+  },
+  "thinks-it-starts-at-zero": {
+   "looks": "divides y by x as if the line began at 0",
+   "suggests": "that is right only when y is 0 at x = 0",
+   "next": "use the change between the two points"
+  },
+  "checks-one-pair-only": {
+   "looks": "tests one point and stops",
+   "suggests": "many lines go through one point",
+   "next": "put the second point in too"
+  },
+  "adds-before-multiplying": {
+   "looks": "puts the last step into parentheses",
+   "suggests": "the words say the multiplying comes first",
+   "next": "do it with x = 1 in the order of the words"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-a-table",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "points-or-a-picture",
+   "can": "pts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "points",
+     "graph"
+    ]
+   }
+  },
+  {
+   "id": "what-is-given",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "wlin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A line has slope 5 and crosses the y-axis at −2.",
+      "a": "y = 5x − 2",
+      "no": {
+       "y = −2x + 5": "swaps-slope-and-intercept",
+       "y = 5x + 2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A line has slope 3 and goes through (4, 7).",
+      "a": "y = 3x − 5",
+      "no": {
+       "y = 3x + 7": "takes-the-point-as-the-intercept",
+       "y = 3x + 19": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A line goes through (2, 1) and (6, 9).",
+      "a": "y = 2x − 3",
+      "no": {
+       "y = 2x + 1": "takes-the-point-as-the-intercept",
+       "y = (1/2)x + 6": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A line goes through (3, 5) and (3, −1).",
+      "a": "x = 3",
+      "no": {
+       "y = 3": "mixes-up-zero-and-no-slope",
+       "y = 3x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A line goes through (−4, 6) and (5, 6).",
+      "a": "y = 6",
+      "no": {
+       "x = 6": "mixes-up-zero-and-no-slope",
+       "y = 9x + 6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x: 1, 3, 5\ny: 8, 14, 20",
+      "a": "y = 3x + 5",
+      "no": {
+       "y = 6x + 2": "gives-the-rise-only",
+       "y = 3x + 8": "takes-the-point-as-the-intercept"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x: 2, 4, 6\ny: 9, 5, 1",
+      "a": "y = −2x + 13",
+      "no": {
+       "y = −4x + 17": "gives-the-rise-only",
+       "y = 2x + 5": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You know the slope and the y-intercept.",
+      "a": "y = mx + b",
+      "no": {
+       "the point-slope form only": "does-not-test-the-claim",
+       "none, a second point is missing": "thinks-one-fact-is-not-enough"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You know the slope m and the point (8, −3).",
+      "a": "y + 3 = m(x − 8)",
+      "no": {
+       "y = mx − 3": "takes-the-point-as-the-intercept",
+       "y − 3 = m(x + 8)": "copies-the-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ray knows slope 2 and the point (3, 10).\nRay writes 10 = 2 · 3 + b.",
+      "a": "yes, b is 4",
+      "no": {
+       "no, b must be known first": "may-be-guessing",
+       "yes, b is 10": "takes-the-point-as-the-intercept"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A line goes through (5, 2).”",
+      "a": "Many equations fit.",
+      "no": {
+       "It is y = 5x + 2.": "thinks-one-fact-is-enough",
+       "It is y = (2/5)x.": "thinks-one-fact-is-enough"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“A line goes through (0, 0) and (5, 2).”",
+      "a": "It is y = (2/5)x.",
+      "no": {
+       "It is y = (5/2)x.": "divides-run-by-rise",
+       "Many equations fit.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A plumber takes 50 dollars to come and 75 dollars an hour.",
+      "a": "y = 75x + 50",
+      "no": {
+       "y = 50x + 75": "takes-the-start-for-the-rate",
+       "y = 125x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Renting a boat costs 26 dollars for 2 hours and 44 dollars for 5 hours, on a straight line.",
+      "a": "6 dollars",
+      "no": {
+       "13 dollars": "thinks-it-starts-at-zero",
+       "18 dollars": "gives-the-rise-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Renting a boat costs 26 dollars for 2 hours and 44 dollars for 5 hours, on a straight line.",
+      "a": "14 dollars",
+      "no": {
+       "26 dollars": "takes-a-later-point-for-the-start",
+       "0 dollars": "thinks-it-starts-at-zero"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "After 4 weeks a plant is 18 cm tall. It grows 3 cm a week.",
+      "a": "y = 3x + 6",
+      "no": {
+       "y = 3x + 18": "takes-a-later-point-for-the-start",
+       "y = 18x + 3": "takes-the-start-for-the-rate"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A pool holds 900 gallons and loses 60 gallons an hour.",
+      "a": "y = 900 − 60x",
+      "no": {
+       "y = 60x + 900": "loses-the-minus",
+       "y = 900x − 60": "takes-the-start-for-the-rate"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A pool holds 900 gallons and loses 60 gallons an hour.",
+      "a": "15",
+      "no": {
+       "14": "counts-one-step-too-few",
+       "840": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "0 °C is 32 °F, and 100 °C is 212 °F, on a straight line.",
+      "a": "F = 1.8C + 32",
+      "no": {
+       "F = 32C + 1.8": "swaps-slope-and-intercept",
+       "F = 2.12C": "thinks-it-starts-at-zero"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A printer has 500 sheets and uses 20 sheets a minute. y is sheets left, x is minutes.",
+      "a": "After 10 minutes 300 are left.",
+      "no": {
+       "After 300 minutes 10 are left.": "turns-x-and-y-around",
+       "After 10 minutes 300 are used.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Six muffins cost 15 dollars, and each muffin costs the same.",
+      "a": "y = 2.5x",
+      "no": {
+       "y = 15x": "gives-the-rise-only",
+       "y = 0.4x": "turns-x-and-y-around"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ana’s equation: y − 9 = 2(x − 6)\nBen’s equation: y = 2x − 3",
+      "a": "yes",
+      "no": {
+       "no, Ben’s crosses elsewhere": "does-not-test-the-claim",
+       "no, only Ana’s has (6, 9)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: points (1, 7) and (5, −1)\nLine 2: slope = (−1 − 7) / (5 − 1) = −2\nLine 3: y = −2x + 7",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: points (2, 3) and (8, 6)\nLine 2: slope = (8 − 2) / (6 − 3) = 2\nLine 3: y = 2x − 1",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: slope −3, point (−2, 4)\nLine 2: 4 = −3 · (−2) + b\nLine 3: b = −2, so y = −3x − 2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Zed wrote y = 4x + 1 for the points (1, 5) and (3, 12).",
+      "a": "put both points in",
+      "no": {
+       "put only (1, 5) in": "checks-one-pair-only",
+       "see whether 4 is a whole number": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A club has 40 members in year 2 and 64 in year 6, growing evenly.",
+      "a": "6 new members a year",
+      "no": {
+       "6 members at the start": "takes-the-start-for-the-rate",
+       "6 years until it is full": "turns-x-and-y-around"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A line crosses the x-axis at 4 and the y-axis at 8.",
+      "a": "y = −2x + 8",
+      "no": {
+       "y = 4x + 8": "mixes-up-the-two-intercepts",
+       "y = 2x + 8": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Start with x, take three times as much, then add 7. That is y.”",
+      "a": "y = 3x + 7",
+      "no": {
+       "y = 3(x + 7)": "adds-before-multiplying",
+       "y = 7x + 3": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Books: the first costs 9 dollars, each further one 5 dollars. y is the cost of x books.",
+      "a": "y = 5x + 4",
+      "no": {
+       "y = 5x + 9": "takes-a-later-point-for-the-start",
+       "y = 9x + 5": "takes-the-start-for-the-rate"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-clues-for-one-line",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "y = 3x + 2",
+      "t": "1, 2, 4",
+      "v": "5, 8, 14",
+      "s": "something starts at 2 and grows by 3 each time"
+     },
+     {
+      "e": "y = −2x + 20",
+      "t": "1, 3, 5",
+      "v": "18, 14, 10",
+      "s": "something starts at 20 and loses 2 each time"
+     },
+     {
+      "e": "y = (1/2)x + 4",
+      "t": "2, 4, 8",
+      "v": "5, 6, 8",
+      "s": "something starts at 4 and grows by a half each time"
+     },
+     {
+      "e": "y = 5x + 10",
+      "t": "1, 2, 3",
+      "v": "15, 20, 25",
+      "s": "something starts at 10 and grows by 5 each time"
+     },
+     {
+      "e": "y = −x + 9",
+      "t": "1, 4, 6",
+      "v": "8, 5, 3",
+      "s": "something starts at 9 and loses 1 each time"
+     }
+    ]
+   },
+   "materials": "four slips of paper, squared paper, a pencil",
+   "setup": "the secret line is {e}",
+   "ask": "write four clue slips: a graph on squared paper; a table with x = {t}; two points, but not the crossing with the y-axis; a short story in which {s} | put the slips away for a few minutes, or change slips with a partner | take one slip at a time and work out the equation from this slip alone | each must lead to {e} | which slip was the easiest, and which clue gave the start only in a hidden way? write two sentences | table to compare with: y = {v}",
+   "watch": [
+    {
+     "see": "one slip leads to another line",
+     "means": "the slip or the working has an error",
+     "next": "put two points of the slip into {e}"
+    },
+    {
+     "see": "the story gives a wrong start",
+     "means": "the start belongs to x = 0",
+     "next": "say what y is before anything has happened"
+    },
+    {
+     "see": "the two points include the crossing",
+     "means": "that makes it too easy",
+     "next": "choose points with x = 2 and x = 5"
+    },
+    {
+     "see": "all four agree",
+     "means": "one line can be told in many ways",
+     "next": "write a fifth clue that needs one more thought"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "stories with fresh numbers": "no generator",
+  "lines parallel or perpendicular to a given one": "parallel-and-perpendicular-slopes"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-6-find-the-equation-of-a-line",
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-5-use-the-slope-intercept-form-of-an-equation-of-a-line"
+ ],
+ "lines": {
+  "wlin.i1": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i1.why": "Slope at x, crossing at the end.",
+  "wlin.i2": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i2.why": "7 = 3 · 4 + b, so b = −5.",
+  "wlin.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i3.why": "Slope 8/4 = 2, and 1 = 2 · 2 + b.",
+  "wlin.i4": "Which equation is it? Tap one. Then tap the check mark.",
+  "wlin.i4.why": "Both points have x = 3: an upright line. It has no slope.",
+  "wlin.i5": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i5.why": "y does not change: a level line, slope 0.",
+  "wlin.i6": "Which equation fits? Tap one. Then tap the check mark.",
+  "wlin.i6.why": "y grows by 6 for 2 of x: slope 3. 8 = 3 · 1 + 5.",
+  "wlin.i7": "Which equation fits? Tap one. Then tap the check mark.",
+  "wlin.i7.why": "y falls by 4 for 2 of x: slope −2. 9 = −4 + 13.",
+  "wlin.i8": "Which form can you write down at once? Tap one. Then tap the check mark.",
+  "wlin.i8.why": "Put both numbers in and you are done.",
+  "wlin.i9": "Which first line is right? Tap one. Then tap the check mark.",
+  "wlin.i9.why": "The point is not on the y-axis. y − (−3) is y + 3.",
+  "wlin.i10": "Is this a good way? Tap one. Then tap the check mark.",
+  "wlin.i10.why": "The point must fit y = 2x + b. This is as good as the point-slope form.",
+  "wlin.i11": "What can you say about its equation? Tap one. Then tap the check mark.",
+  "wlin.i11.why": "Every slope is possible. A second fact is needed.",
+  "wlin.i12": "What can you say about its equation? Tap one. Then tap the check mark.",
+  "wlin.i12.why": "Two points fix the line. Slope 2/5, crossing at 0.",
+  "wlin.i13": "Which equation gives the cost y for x hours? Tap one. Then tap the check mark.",
+  "wlin.i13.why": "“An hour” points to the slope. 50 is there at 0 hours.",
+  "wlin.i14": "What is the price for each hour? Tap one. Then tap the check mark.",
+  "wlin.i14.why": "18 dollars more for 3 hours more.",
+  "wlin.i15": "What must be paid before the first hour? Tap one. Then tap the check mark.",
+  "wlin.i15.why": "26 − 2 · 6 = 14, so y = 6x + 14.",
+  "wlin.i16": "Which equation gives the height y after x weeks? Tap one. Then tap the check mark.",
+  "wlin.i16.why": "4 weeks earlier it had 12 cm less.",
+  "wlin.i17": "Which equation gives the gallons y after x hours? Tap one. Then tap the check mark.",
+  "wlin.i17.why": "Losing means a negative slope.",
+  "wlin.i18": "After how many hours is it empty? Tap one. Then tap the check mark.",
+  "wlin.i18.why": "900 − 60 · 15 = 0.",
+  "wlin.i19": "Which equation gives F from C? Tap one. Then tap the check mark.",
+  "wlin.i19.why": "180 degrees more for 100: slope 1.8.",
+  "wlin.i20": "What does the point (10, 300) say? Tap one. Then tap the check mark.",
+  "wlin.i20.why": "500 − 200 = 300, and x comes first.",
+  "wlin.i21": "Which equation gives the cost y for x muffins? Tap one. Then tap the check mark.",
+  "wlin.i21.why": "15/6 = 2.5 dollars each, and nothing at the start.",
+  "wlin.i22": "Do they describe the same line? Tap one. Then tap the check mark.",
+  "wlin.i22.why": "y − 9 = 2x − 12 gives y = 2x − 3. At x = 6 Ben also gets 9.",
+  "wlin.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i23.why": "7 is the y at x = 1. The line is y = −2x + 9.",
+  "wlin.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i24.why": "Rise over run is 3/6 = 1/2. The line is y = (1/2)x + 2.",
+  "wlin.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "wlin.i25.why": "−3 · (−2) = 6, and 4 − 6 = −2.",
+  "wlin.i26": "How can Zed test it? Tap one. Then tap the check mark.",
+  "wlin.i26.why": "(1, 5) fits, but at x = 3 it gives 13, not 12. One point is not enough.",
+  "wlin.i27": "What does the slope 6 mean? Tap one. Then tap the check mark.",
+  "wlin.i27.why": "24 members in 4 years.",
+  "wlin.i28": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i28.why": "From (0, 8) to (4, 0): 8 down for 4 across.",
+  "wlin.i29": "Which equation belongs to it? Tap one. Then tap the check mark.",
+  "wlin.i29.why": "The 7 comes after the multiplying.",
+  "wlin.i30": "Which equation is it, for x from 1 on? Tap one. Then tap the check mark.",
+  "wlin.i30.why": "One book: 9. Going one step back gives 4, not 9."
+ }
+}

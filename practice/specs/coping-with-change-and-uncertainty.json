@@ -1,0 +1,912 @@
+{
+ "topic": "coping-with-change-and-uncertainty",
+ "learner": "self",
+ "understand": {
+  "idea": "in a change some things are yours to decide, on some you can only ask or suggest, and some are not in your hands",
+  "fault": "what is not in your hands is not your fault either: a divorce, a death, a move, a lost job",
+  "feel": "mixed feelings are usual: sad, angry, relieved, numb, all in one day; there is no timetable",
+  "help_": "help is something to use now, not only when it gets very bad; there is more than one door",
+  "know": "with uncertainty it helps to ask what is known, who knows more, and when one will know",
+  "no": "nobody has to find something good in a loss"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "says what is in one’s own hands, what one can ask for, and what is not"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "picks the answer that helps somebody in a change"
+  },
+  "map_": {
+   "claim": "explain",
+   "does": "sorts an uncertain situation by what is known"
+  },
+  "kit": {
+   "claim": "produce",
+   "does": "puts together what stays, what helps and whom to turn to"
+  }
+ },
+ "errors": {
+  "hands-as-m": {
+   "looks": "chose “in their own hands” where it does not fit",
+   "suggests": "one would like to be able to do it",
+   "next": "can they do it today, alone, without anybody saying yes?"
+  },
+  "hands-as-a": {
+   "looks": "chose “ask or suggest” where it does not fit",
+   "suggests": "one can talk about anything",
+   "next": "would talking change the thing itself, or is nobody’s yes needed at all?"
+  },
+  "hands-as-n": {
+   "looks": "chose “not in their hands” where it does not fit",
+   "suggests": "the whole change was decided by others",
+   "next": "look at this one part of it, not at the whole"
+  },
+  "help-brush": {
+   "looks": "picked something that brushes the feeling aside",
+   "suggests": "it is meant to cheer up",
+   "next": "imagine it is said to you on that day: do you feel heard?"
+  },
+  "help-load": {
+   "looks": "picked something that puts a load on the person",
+   "suggests": "it sounds strong or active",
+   "next": "ask: who has to carry this now, and is that theirs to carry?"
+  }
+ },
+ "jobs": {
+  "counterexample": "good advice for one problem that hurts in another, in the second game",
+  "find the error": "card what-is-known-so-far, the thought that says too much",
+  "new use": "card the-first-two-weeks"
+ },
+ "left_out": {
+  "finding helpers and one’s own strength": "resilience",
+  "cause, feeling and trouble": "stress-and-coping"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/teens/articles/someone-died.html (Nemours KidsHealth, opened)",
+  "https://kidshealth.org/RadyChildrens/en/teens/deal-with-divorce.html (Nemours KidsHealth, seen only in a search summary: children do not cause a divorce, need not take sides)",
+  "practice/SAFETY-FACTS.md (help lines)",
+  "all persons are invented"
+ ],
+ "lines": {
+  "hands": "Somebody is living through a change. In whose hands is this? Tap one. Then tap the check mark.",
+  "hands.w1": "A small thing, and Kim alone decides it.",
+  "hands.w2": "It needs no permission and no reader.",
+  "hands.w3": "She can do that. Whether the girl answers is another matter.",
+  "hands.w4": "It is his news to share.",
+  "hands.w5": "A habit like this can stay, whatever else shifts.",
+  "hands.w6": "The club is still there, and so is her chair.",
+  "hands.w7": "Jo can knock at that door without asking anybody first.",
+  "hands.w8": "He can put the phone away for an evening.",
+  "hands.w9": "She can give him this time.",
+  "hands.w10": "She may say that to anyone. Each time.",
+  "hands.w11": "Both are allowed, and he chooses.",
+  "hands.w12": "Kim can say what would be good. The parents or a judge decide.",
+  "hands.w13": "It is worth asking early. The adults have the last word.",
+  "hands.w14": "She can ask the office for it.",
+  "hands.w15": "He can offer it, and the family plans it together.",
+  "hands.w16": "Easy to ask for, and someone has to buy it.",
+  "hands.w17": "A good wish to say aloud. Mom has to find the hour.",
+  "hands.w18": "Sam can suggest it. The others have to join in.",
+  "hands.w19": "She can ask the coach. The coach does it or not.",
+  "hands.w20": "He can propose a date. Two families must agree.",
+  "hands.w21": "She or her parents can ask for it.",
+  "hands.w22": "A clear wish. The one who shares the room has a say too.",
+  "hands.w23": "Children do not cause a divorce, and they cannot prevent it.",
+  "hands.w24": "A missed call does not make anybody die. Many people search for a fault of their own in grief.",
+  "hands.w25": "No child has done that, and no child has to fix it.",
+  "hands.w26": "Other people’s work is decided elsewhere.",
+  "hands.w27": "Nobody asked Ana. How she finds a quiet spot is another question.",
+  "hands.w28": "Babies cry. Jo is not the reason.",
+  "hands.w29": "It is sad, and nobody has done anything wrong.",
+  "hands.w30": "Nobody can order the weather.",
+  "hands.w31": "Whoever drinks is responsible for it. No child causes it and no child can cure it. Tell a grown-up you trust; that is allowed.",
+  "hands.w32": "The vote is over. Finn had no part in it.",
+  "hands.w33": "How long it takes is up to the illness and the doctors.",
+  "hands.m": "In the young person’s own hands.",
+  "hands.a": "They can ask or suggest; others decide.",
+  "hands.n": "Not in their hands, and not their fault.",
+  "help.i1": "What can a friend say? Tap one. Then tap the check mark.",
+  "help.i1.why": "In grief feelings change by the hour. A laugh takes nothing away.",
+  "help.i2": "What is true? Tap one. Then tap the check mark.",
+  "help.i2.why": "Children do not cause a divorce, and they cannot mend it.",
+  "help.i3": "What does she need to hear? Tap one. Then tap the check mark.",
+  "help.i3.why": "This answer admits that the day was bad and still looks for a next step.",
+  "help.i4": "What may Ben say? Tap one. Then tap the check mark.",
+  "help.i4.why": "No child has to spy or carry messages between parents.",
+  "help.i5": "What is a good step? Tap one. Then tap the check mark.",
+  "help.i5.why": "When sleep and joy are gone for weeks, get help now, not later: from parents, a doctor or a school counselor.",
+  "help.i6": "What may she do? Tap one. Then tap the check mark.",
+  "help.i6.why": "It is her story. She decides who hears it and when.",
+  "help.i7": "What helps more? Tap one. Then tap the check mark.",
+  "help.i7.why": "A date for the answer is worth more than a hundred rumors.",
+  "help.i8": "What is right? Tap one. Then tap the check mark.",
+  "help.i8.why": "Anger at such a change is usual. It helps to say it to a grown-up. If Jo fears doing something in anger: put the baby in its bed, walk away and get a grown-up at once.",
+  "help.i9": "What is a first step? Tap one. Then tap the check mark.",
+  "help.i9.why": "A clear sentence shows what is missing. The friend may answer or not.",
+  "help.i10": "What should Sam know? Tap one. Then tap the check mark.",
+  "help.i10.why": "Sam can say, “I heard you. I am worried.” In the US 211 finds help with food and bills.",
+  "help.i11": "What is true? Tap one. Then tap the check mark.",
+  "help.i11.why": "Both feelings can be there at once. She may talk about them.",
+  "help.i12": "What may he do? Tap one. Then tap the check mark.",
+  "help.i12.why": "Nobody has to tell of such things in class. He may, if he himself wants to and to whom he wants.",
+  "help.i13": "What might help? Tap one. Then tap the check mark.",
+  "help.i13.why": "Saying goodbye gives an end its place.",
+  "help.i14": "What is true? Tap one. Then tap the check mark.",
+  "help.i14.why": "There is no set way to grieve and no timetable. Numbness can be part of it.",
+  "help.i15": "What should a friend do now? Tap one. Then tap the check mark.",
+  "help.i15.why": "This can be a sign that she is thinking of suicide. Stay with her and get a grown-up now. In the US call or text 988, and 911 if there is danger now.",
+  "help.i16": "What is true? Tap one. Then tap the check mark.",
+  "help.i16.why": "It is not his fault. Tell a grown-up outside the home right away; if the first does not help, the next. In the US, call Childhelp, 1-800-422-4453, day or night, or text GO to that number. Call 911 if there is danger now.",
+  "help.i17": "Which plan is small enough? Tap one. Then tap the check mark.",
+  "help.i17.why": "Three things she can find out herself. Friends take time.",
+  "help.i18": "What could he change? Tap one. Then tap the check mark.",
+  "help.i18.why": "Old friends can stay, and sleep as well.",
+  "help.i19": "What may she think? Tap one. Then tap the check mark.",
+  "help.i19.why": "Nobody has to find a meaning in a loss.",
+  "help.i20": "What gives the week a hold? Tap one. Then tap the check mark.",
+  "help.i20.why": "A fixed point in the week helps. Jun stays a child, and does not have to replace anyone.",
+  "help.i21": "What can she do till then? Tap one. Then tap the check mark.",
+  "help.i21.why": "She learns what is still open, and works on that.",
+  "help.i22": "What is a comfort without a lie? Tap one. Then tap the check mark.",
+  "help.i22.why": "The illness takes the name. What is still there can be named.",
+  "help.i23": "What is she allowed to feel? Tap one. Then tap the check mark.",
+  "help.i23.why": "Two feelings do not cancel each other.",
+  "help.i24": "What could he prepare? Tap one. Then tap the check mark.",
+  "help.i24.why": "“I was ill, and I am back” is enough. The rest is his.",
+  "help.i25": "What is true? Tap one. Then tap the check mark.",
+  "help.i25.why": "She may say, “I am still finding out.” Adults change jobs many times as well.",
+  "help.i26": "What is a good answer? Tap one. Then tap the check mark.",
+  "help.i26.why": "Short and true. A week later, write again: many forget that.",
+  "help.i27": "What may he ask? Tap one. Then tap the check mark.",
+  "help.i27.why": "Nobody should have to carry such a thing quite alone.",
+  "help.i28": "What is true? Tap one. Then tap the check mark.",
+  "help.i28.why": "Places, animals and habits can be missed too.",
+  "help.i29": "What helps with waiting? Tap one. Then tap the check mark.",
+  "help.i29.why": "If it stays, this; if it is moved, that. Then neither case comes out of the blue.",
+  "help.i30": "What is true? Tap one. Then tap the check mark.",
+  "help.i30.why": "A loss is a loss. People can live on, with help, and it did not have to happen for that."
+ },
+ "tasks": [
+  {
+   "id": "in-whose-hands",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hands",
+    "groups": {
+     "m": "in the young person’s own hands",
+     "a": "they can ask or suggest; others decide",
+     "n": "not in their hands, and not their fault"
+    },
+    "items": [
+     {
+      "t": "Dad is moving out. Which photo Kim puts beside the bed.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Grandpa has died. Whether Theo writes him a letter that nobody will read.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The new school begins on Monday. Whether Ana says hello to the girl at the next desk.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The family is moving. What Lou tells his best friend about it, and when.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The factory where Mom worked is closing. Whether Sam does his stretching in the evening as always.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The best friend has a new circle. Whether Edda goes to the drawing club anyway.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The new baby cries at night. Whether Jo asks the school counselor for a talk.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Nobody knows yet if the school will merge with another. How often Finn looks at the rumors online.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The dog is very ill. Whether Lea sits beside him this afternoon.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A flood has taken the house. Whether Mia says “I do not want to talk about it” when somebody asks.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Parents live apart now. Whether Ben tells a friend about it, or keeps it to himself for now.",
+      "g": "m",
+      "e": {
+       "a": "hands-as-a",
+       "n": "hands-as-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dad is moving out. On which days Kim will be with him.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The family is moving. Whether the old cat comes along.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The new school. Whether Ana may change to the other art class.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Grandpa has died. Whether Theo reads something at the funeral.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Two homes. Whether there is a second toothbrush, so that Ben need not pack one each time.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The new baby. Whether there is one hour a week for Jo and Mom alone.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Mom has lost her job. Whether the family still plays cards on Fridays.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The team breaks up. Whether the coach writes to the club in the next town for Rosa.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The best friend moves away. Whether Lou may visit her during a school vacation.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Lea is sick and misses two months. Whether the teacher sends her the work in small parts.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The room has to be shared now. Whether a curtain can be put up.",
+      "g": "a",
+      "e": {
+       "m": "hands-as-m",
+       "n": "hands-as-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Dad is moving out. That the parents no longer want to live together.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Grandpa has died. That his heart stopped, on a Sunday on which Theo had not called him.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The factory has closed. That there is less money for now.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The best friend has moved away. That her mother found work in another city.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The new school is large and loud. That it was built like that.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The new baby. That it cries at night.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The dog is very ill. That dogs live shorter lives than people.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The flood. That it rained for nine days.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "At home someone drinks too much. That he does it.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Two schools merge. That the town decided it by vote.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Mom is ill. That her treatment takes months.",
+      "g": "n",
+      "e": {
+       "m": "hands-as-m",
+       "a": "hands-as-a"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-helps-right-now",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "help",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Theo’s grandfather died last week. Theo laughed at a cartoon today and is ashamed of it.",
+      "a": "“You can laugh and still miss him a lot, both at once.”",
+      "no": {
+       "“Good, then you are over it now.”": "help-brush",
+       "“You have to be strong for your mother.”": "help-load"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Kim’s parents are separating. Kim thinks: if I had fought less with my brother, they would have stayed.",
+      "a": "The adults decided it, and Kim did not cause it",
+      "no": {
+       "It would be better to think of nice things": "help-brush",
+       "Kim could bring them together again": "help-load"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ana’s first day at the new school was awful. She ate alone.",
+      "a": "“One bad day. What would help tomorrow?”",
+      "no": {
+       "“Others have it far worse than you do.”": "help-brush",
+       "“You must simply make more of an effort.”": "help-load"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ben’s mother asks him to find out what his father spends his money on.",
+      "a": "“Please ask him yourself, Mom.”",
+      "no": {
+       "“It is really nothing, never mind.”": "help-brush",
+       "“I will watch him and report to you.”": "help-load"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "For three weeks Lou has slept badly since the move, and nothing is fun any more.",
+      "a": "tell an adult and ask for a talk",
+      "no": {
+       "wait until it passes by itself": "help-brush",
+       "hide it, so nobody has to worry": "help-load"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Mia’s house was flooded. People keep asking her what it was like.",
+      "a": "say “I would rather not talk about it”",
+      "no": {
+       "laugh about it, so that all feel better": "help-brush",
+       "tell it each time, as they mean well": "help-load"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Finn does not know if his school will be closed. He reads rumors until midnight.",
+      "a": "ask who decides, and when it will be known",
+      "no": {
+       "tell himself that it does not matter": "help-brush",
+       "read even more, so as to miss nothing": "help-load"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Jo is angry with the new baby and is ashamed of that.",
+      "a": "A feeling is no deed. Jo may tell someone.",
+      "no": {
+       "Whoever loves a baby is not angry.": "help-brush",
+       "Jo should now look after it each night.": "help-load"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Edda’s best friend sits with others now.",
+      "a": "say, “I miss our Wednesdays, do you too?”",
+      "no": {
+       "say, “I never liked you anyway”": "help-brush",
+       "give her presents until she returns": "help-load"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sam’s mother has lost her job. At night Sam hears her cry.",
+      "a": "It is not Sam’s job to solve this",
+      "no": {
+       "It is best to act as if one heard nothing": "help-brush",
+       "Sam must get money from somewhere now": "help-load"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lea has moved in with foster parents. She misses her mother, though things were bad at home.",
+      "a": "One can miss someone and be safer elsewhere",
+      "no": {
+       "Whoever has been hurt misses nobody": "help-brush",
+       "Lea has to go back and take care of her": "help-load"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Omar fled from a war with his family. In class he is asked to tell about it.",
+      "a": "say no, without giving a reason",
+      "no": {
+       "say it was not that bad at all": "help-brush",
+       "tell it, since the class wants to learn": "help-load"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rosa’s team has broken up. She has played there for six years.",
+      "a": "a farewell evening with all the others",
+      "no": {
+       "forget the team as fast as she can": "help-brush",
+       "keep the team alive all by herself": "help-load"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Theo has not cried since the funeral. He thinks that something is wrong with him.",
+      "a": "Some cry late, some cry little, some not at all",
+      "no": {
+       "Whoever does not cry was not close to him": "help-brush",
+       "He should try hard until the tears come": "help-load"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Kim says, “I will be fine,” and has given away her favorite things. She says that soon nobody will need to worry about her.",
+      "a": "tell an adult at once, and stay with her",
+      "no": {
+       "be glad that she has become so calm": "help-brush",
+       "promise to keep it a secret": "help-load"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Since the separation Ben’s stepfather hits him when he is late.",
+      "a": "It has to stop, and Ben may tell",
+      "no": {
+       "It is part of getting used to each other": "help-brush",
+       "Ben must come home on time and keep quiet": "help-load"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ana starts at a new school in ten days. She does not know anyone.",
+      "a": "find the way, the lunchroom and one club",
+      "no": {
+       "decide now that it will be terrible": "help-brush",
+       "have five new friends by the first evening": "help-load"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lou has moved. He writes to his old friends each night until two and falls asleep in class.",
+      "a": "keep one evening call, and sleep",
+      "no": {
+       "break off with the old friends": "help-brush",
+       "answer each message at once, day or night": "help-load"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A relative says to Mia after the flood, “Everything happens for a reason.” It hurts her.",
+      "a": "A flood needs no good side",
+      "no": {
+       "She ought to be thankful for the flood": "help-brush",
+       "She must find out what the reason was": "help-load"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Jun’s father will be away for his work for a year.",
+      "a": "a fixed time each week for a call",
+      "no": {
+       "not to mention the father at home": "help-brush",
+       "to be the man of the house from now on": "help-load"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ada does not know yet if she will pass the year. She will hear in four weeks.",
+      "a": "ask the teacher what still counts",
+      "no": {
+       "think that grades are for fools anyway": "help-brush",
+       "study late into the night for four weeks": "help-load"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ivo’s grandmother no longer knows his name.",
+      "a": "“She is still glad when you hold her hand.”",
+      "no": {
+       "“Tomorrow she will know you again.”": "help-brush",
+       "“You must practice your name with her.”": "help-load"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Noor has a new stepbrother in her room. Everybody says how lovely that is.",
+      "a": "glad and annoyed, both at once",
+      "no": {
+       "joy, as the others do": "help-brush",
+       "guilty, because she is not grateful": "help-load"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Paul is afraid of the first day after his long illness. All of them will stare.",
+      "a": "one sentence for the question where he was",
+      "no": {
+       "a face that shows no feelings all day long": "help-brush",
+       "a full report on it for the whole class": "help-load"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Tess has no idea what she wants to be. An uncle asks her each time.",
+      "a": "Not knowing yet is quite usual at thirteen",
+      "no": {
+       "She should laugh and change the subject": "help-brush",
+       "She should choose something by Sunday": "help-load"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A friend writes to Finn, “My dad has died.”",
+      "a": "“I am so sorry. I am here.”",
+      "no": {
+       "“Do not be sad, it will soon pass.”": "help-brush",
+       "“Tell me exactly how it happened.”": "help-load"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Leo’s parents tell him, “We are moving in spring, but do not tell anybody yet.” It weighs on him.",
+      "a": "“Whom may I talk to about it?”",
+      "no": {
+       "“Shall we just not think of it?”": "help-brush",
+       "“Shall I cancel the lease for you?”": "help-load"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The old hiding place is gone; there is a parking lot now. Mara is sad, and others laugh at her.",
+      "a": "One can grieve for a place",
+      "no": {
+       "One is sad for people, not for places": "help-brush",
+       "She must get the lot torn down again": "help-load"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Eli is told that his operation may be moved again. He hates the waiting.",
+      "a": "a plan for each of the two cases, on one page",
+      "no": {
+       "to be sure that it will not be moved": "help-brush",
+       "to call the hospital himself every hour": "help-load"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A video says, “Pain makes you strong. Be thankful for it.” Rana has just lost her brother.",
+      "a": "Nobody needs to be thankful for pain",
+      "no": {
+       "Rana should smile more, and it works": "help-brush",
+       "Rana must show how strong she is now": "help-load"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-known-so-far",
+   "can": "map_",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Finn has heard that his school may be merged with another one. A boy says that all clubs will be closed.",
+      "b": "that all clubs will be closed: one boy says so",
+      "k": "known: it is being talked about; not known: whether and when; who knows more: the principal, the town’s website; date: the meeting where it is decided"
+     },
+     {
+      "s": "Ana’s father has a new job in another town. “Then I will have no friends for the rest of my life,” she thinks.",
+      "b": "“for the rest of my life”: nobody can know that",
+      "k": "known: the new job; not known: when they move, which school; who knows more: her father; to ask: may I see the town first?"
+     },
+     {
+      "s": "Eli is waiting for the result of a medical test. He has read on the internet that it is always bad when the doctor takes long.",
+      "b": "“always bad”: doctors have many reasons for taking long",
+      "k": "known: the test was done; not known: the result; who knows more: the doctor’s office; to ask: when will we hear, and who will call?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person in between: {s}",
+   "ask": "draw three columns: known, not known yet, only feared | put each part of the story in one of them | one thought says more than anybody can know; which? compare: {b} | who knows more, and when will one know? write down one question | compare: {k} | write two short plans: if it turns out this way, if it turns out that way",
+   "watch": [
+    {
+     "see": "the column “only feared” is the longest",
+     "means": "that is usual when one is waiting",
+     "next": "circle the one thing that a question could settle"
+    },
+    {
+     "see": "you say to the person that nothing will happen",
+     "means": "you cannot know that either",
+     "next": "write “we do not know yet, and until then ...”"
+    },
+    {
+     "see": "you would rather do your own situation",
+     "means": "that is allowed, and nobody has to see it",
+     "next": "write only as much as does you good"
+    },
+    {
+     "see": "it is more than an exercise for you: sleep, food or joy have been gone for weeks",
+     "means": "that is a good reason to get help now, not only when it gets worse",
+     "next": "tell a parent, a doctor, a nurse or a school counselor; if the first has no time, the next | to talk to somebody at once in the US: call or text 988, day and night; it is not only for emergencies of life and death"
+    },
+    {
+     "see": "somebody hurts, threatens or touches you, or you are afraid at home",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "nobody has to write or say anything of their own; an invented person does just as well"
+  },
+  {
+   "id": "the-first-two-weeks",
+   "can": "kit",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Lou, 13, has moved to a town 300 miles away",
+      "s": "the drawing evening on Tuesdays, the blue lamp, a call with his old friend",
+      "w": "his mother, the teacher in the new class, the library that is open until six"
+     },
+     {
+      "p": "Kim, 12, now lives in two homes",
+      "s": "the same breakfast, football on Thursdays, the book before sleeping",
+      "w": "an aunt, the coach, the school counselor"
+     },
+     {
+      "p": "Theo, 14, has lost his grandfather",
+      "s": "the walk with the dog, music, the chess game with his neighbor",
+      "w": "his father, a friend, a group for young people in grief"
+     },
+     {
+      "p": "Mia, 13, is staying in a shelter after a flood",
+      "s": "brushing her hair at eight, her playlist, a notebook",
+      "w": "a helper at the shelter, her teacher, her cousin on the phone"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person after a change: {p}",
+   "ask": "what can stay as it was? find three things; some ideas: {s} | what may be missed? write it down without making it pretty | whom could the person turn to? at least three doors; some ideas: {w} | for each door write one first sentence, such as “Do you have ten minutes? I need to talk.” | what is planned for a bad evening? two things that do good and one person | put it on one page that fits into a pocket",
+   "watch": [
+    {
+     "see": "your page says “think positive”",
+     "means": "that brushes the bad days aside",
+     "next": "write what one does on a bad day instead"
+    },
+    {
+     "see": "there is only one door on it",
+     "means": "that one may be closed just then",
+     "next": "add a second and a third"
+    },
+    {
+     "see": "you find it hard to think of a door for yourself",
+     "means": "some people have few at the moment",
+     "next": "a school counselor, a doctor or nurse, a hotline: these doors are for everybody"
+    },
+    {
+     "see": "it is more than an exercise for you: sleep, food or joy have been gone for weeks",
+     "means": "that is a good reason to get help now, not only when it gets worse",
+     "next": "tell a parent, a doctor, a nurse or a school counselor; if the first has no time, the next | to talk to somebody at once in the US: call or text 988, day and night; it is not only for emergencies of life and death"
+    },
+    {
+     "see": "somebody hurts, threatens or touches you, or you are afraid at home",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "nobody has to write or say anything of their own; an invented person does just as well"
+  }
+ ]
+}

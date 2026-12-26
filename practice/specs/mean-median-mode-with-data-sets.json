@@ -1,0 +1,589 @@
+{
+ "topic": "mean-median-mode-with-data-sets",
+ "learner": "self",
+ "understand": {
+  "mean": "mean = sum ÷ how many; the value each would have if all were shared evenly",
+  "median": "the middle after sorting; with an even count halfway between the two middle ones",
+  "mode": "the most frequent value; there can be none, one or several",
+  "far": "one far value moves the mean, seldom the median",
+  "weight": "zeros and repeated values count; means of groups of different size may not simply be averaged"
+ },
+ "can": {
+  "find-the-mean": {
+   "claim": "produce",
+   "does": "finds the mean of a data set"
+  },
+  "middle-or-most-frequent": {
+   "claim": "produce",
+   "does": "finds median and mode of unsorted data"
+  },
+  "which-average-and-why": {
+   "claim": "transfer",
+   "does": "works backwards, predicts the effect of a change, chooses a measure, breaks claims"
+  },
+  "one-giant-word": {
+   "claim": "explain",
+   "does": "collects data and explains how one far value acts on mean and median"
+  }
+ },
+ "errors": {
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "thinks-the-median-follows": {
+   "looks": "thinks that the median moves with every change",
+   "suggests": "only the place in the sorted list counts",
+   "next": "write the new list in order"
+  },
+  "lets-one-far-value-decide": {
+   "looks": "lets one far value decide",
+   "suggests": "one far value pulls the mean or the range, but not the middle",
+   "next": "cover it and look at the rest"
+  },
+  "writes-zero-for-none": {
+   "looks": "writes 0 where there is none",
+   "suggests": "0 would be a value of the list",
+   "next": "is 0 in the list?"
+  },
+  "forgets-that-words-cannot-be-added": {
+   "looks": "wants a mean or a median of words",
+   "suggests": "words have no sum, and often no order",
+   "next": "which value comes most often?"
+  },
+  "averages-the-averages": {
+   "looks": "takes the mean of two means although the groups differ in size",
+   "suggests": "the larger group counts more",
+   "next": "find both sums first"
+  },
+  "adds-instead-of-sharing": {
+   "looks": "gives the sum and does not share it out",
+   "suggests": "the mean shares the sum evenly",
+   "next": "divide by how many values there are"
+  },
+  "changes-the-sum-only": {
+   "looks": "changes the sum but not the number of values",
+   "suggests": "one more value means one more to divide by",
+   "next": "how many values are there now?"
+  },
+  "thinks-the-median-stays": {
+   "looks": "thinks that the median cannot change",
+   "suggests": "a new value can move the middle",
+   "next": "write the new list and find the middle"
+  },
+  "leaves-the-zeros-out": {
+   "looks": "does not count a value or a distance of 0",
+   "suggests": "a zero adds nothing, but it is counted",
+   "next": "how many values are there in all?"
+  },
+  "mixes-up-the-three": {
+   "looks": "mixes up mean, median and mode",
+   "suggests": "mean is sharing evenly, median the middle, mode the most frequent",
+   "next": "say which of the three is asked"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "ignores-how-often": {
+   "looks": "counts a value once although it comes several times",
+   "suggests": "every single value counts",
+   "next": "write the whole list out"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-mean",
+   "can": "find-the-mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mean"
+    ]
+   }
+  },
+  {
+   "id": "middle-or-most-frequent",
+   "can": "middle-or-most-frequent",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "median",
+     "medianEven",
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "which-average-and-why",
+   "can": "which-average-and-why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "avg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5, 8, 8, 10, 14",
+      "a": "9",
+      "no": {
+       "8": "gives-the-median",
+       "45": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "12, 3, 9, 4",
+      "a": "6.5",
+      "no": {
+       "6": "does-not-sort-first",
+       "9": "takes-one-of-the-two-middle-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The mean of 4 numbers is 10. Three of them are 8, 9 and 12.",
+      "a": "11",
+      "no": {
+       "10": "may-be-guessing",
+       "29": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The mean of 6 numbers is 7.",
+      "a": "42",
+      "no": {
+       "13": "adds-instead-of-multiplying",
+       "It cannot be known.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2, 4, 6, 8, 10. The 10 turns into 100.",
+      "a": "only the mean",
+      "no": {
+       "only the median": "thinks-the-median-follows",
+       "mean and median": "thinks-the-median-follows"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "9, 10, 10, 11, 60",
+      "a": "the median, 10",
+      "no": {
+       "the mean, 20": "lets-one-far-value-decide",
+       "the largest, 60": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3, 3, 5, 7, 7",
+      "a": "both 3 and 7",
+      "no": {
+       "only 5": "gives-the-median",
+       "only 7": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "4, 7, 9, 15",
+      "a": "There is none.",
+      "no": {
+       "It is 15.": "takes-the-greatest-number",
+       "It is 0.": "writes-zero-for-none"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Favorite colors: red, blue, blue, green, blue.",
+      "a": "only the mode",
+      "no": {
+       "only the mean": "forgets-that-words-cannot-be-added",
+       "mean and median": "forgets-that-words-cannot-be-added"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Group A: 10 people, mean 4. Group B: 30 people, mean 8.",
+      "a": "7",
+      "no": {
+       "6": "averages-the-averages",
+       "12": "adds-instead-of-sharing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Each of 5 numbers grows by 3.",
+      "a": "It grows by 3.",
+      "no": {
+       "It grows by 15.": "changes-the-sum-only",
+       "It grows by 0.6.": "changes-the-sum-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Each number in a list is doubled.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "thinks-the-median-stays",
+       "It grows by 2.": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The mean is 12. One more number comes in: 12.",
+      "a": "It leaves the mean at 12.",
+      "no": {
+       "It pulls the mean up.": "may-be-guessing",
+       "It pulls the mean down.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "7, 7, 7, 7 and one more number. The mean is now 8.",
+      "a": "12",
+      "no": {
+       "8": "may-be-guessing",
+       "11": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Goals in five games: 0, 2, 3, 0, 5.",
+      "a": "2",
+      "no": {
+       "10": "stops-one-step-early",
+       "about 3.3": "leaves-the-zeros-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Half of the houses in a street cost less than 200,000 dollars, half cost more.",
+      "a": "the median price",
+      "no": {
+       "the mean price": "mixes-up-the-three",
+       "the price most often paid": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: 8, 2, 5, 9, 1\nLine 2: the middle one is 5\nLine 3: median 5",
+      "a": "The list was not sorted.",
+      "no": {
+       "The mean was needed here.": "mixes-up-the-three",
+       "5 is not in the list.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 6, 7, 11, 12\nLine 2: the middle ones are 7 and 11\nLine 3: median 11",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 4, 4, 10\nLine 2: the sum is 4 + 10 = 14\nLine 3: 14 ÷ 2 = 7\nLine 4: mean 7",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The mean is always one of the numbers.”",
+      "a": "1, 2, 6",
+      "no": {
+       "2, 4, 6": "does-not-test-the-claim",
+       "5, 5, 5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The median is always one of the numbers.”",
+      "a": "2, 4, 8, 9",
+      "no": {
+       "2, 4, 8": "does-not-test-the-claim",
+       "1, 4, 4, 7": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Half of the numbers always lie above the mean.”",
+      "a": "1, 1, 1, 9",
+      "no": {
+       "1, 2, 8, 9": "does-not-test-the-claim",
+       "2, 4, 6, 8": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A list has five numbers. The median is 20.",
+      "a": "At least three are 20 or more.",
+      "no": {
+       "The sum of all five is 100.": "mixes-up-the-three",
+       "Exactly two are more than 20.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The mean is 50, the median is 30.",
+      "a": "a few very large numbers",
+      "no": {
+       "a few very small numbers": "goes-the-wrong-way",
+       "all numbers close to 40": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The mean of 5 numbers is 9. One of them, a 1, is taken out.",
+      "a": "11",
+      "no": {
+       "8": "may-be-guessing",
+       "8.8": "divides-by-the-wrong-count"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a class of 20 the mean number of pets is 1.4.",
+      "a": "There are 28 pets in all.",
+      "no": {
+       "Most have 1 or 2 pets.": "claims-too-much",
+       "Everybody has a pet.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Goals: 1 goal in 3 games, 2 goals in 1 game, 4 goals in 1 game.",
+      "a": "1.8",
+      "no": {
+       "3": "divides-by-the-wrong-count",
+       "about 2.3": "ignores-how-often"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 goal in 3 games, 2 goals in 1 game, 4 goals in 1 game.",
+      "a": "1 goal",
+      "no": {
+       "2 goals": "ignores-how-often",
+       "3 goals": "gives-how-often"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "mean 6 and median 5",
+      "a": "3, 4, 6, 11",
+      "no": {
+       "4, 5, 7, 8": "checks-one-condition-only",
+       "2, 4, 6, 8": "checks-one-condition-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "10, 20, 30 and 19, 20, 21",
+      "a": "mean and median",
+      "no": {
+       "the sum, but no average": "may-be-guessing",
+       "the range from end to end": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Seconds for a run: 61, 62, 60, 61, 95. In the last run a shoe came off.",
+      "a": "61, the median",
+      "no": {
+       "67.8, the mean": "lets-one-far-value-decide",
+       "95, the last one": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The mean of 3, 5 and x is 6.",
+      "a": "10",
+      "no": {
+       "4": "mixes-up-the-three",
+       "6": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-giant-word",
+   "can": "one-giant-word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "9",
+      "s": "a book",
+      "a": "45",
+      "m": "5",
+      "h": "the fifth number"
+     },
+     {
+      "n": "8",
+      "s": "a newspaper or a leaflet",
+      "a": "40",
+      "m": "5",
+      "h": "halfway between the fourth and the fifth"
+     },
+     {
+      "n": "10",
+      "s": "a recipe",
+      "a": "30",
+      "m": "3",
+      "h": "halfway between the fifth and the sixth"
+     },
+     {
+      "n": "7",
+      "s": "the words of a song",
+      "a": "35",
+      "m": "5",
+      "h": "the fourth number"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a text",
+   "setup": "take {n} words in a row from {s} and write down how many letters each has",
+   "ask": "sort the numbers; find mean, median ({h}) and mode, if there is one | now a giant moves in: add {a} letters to the longest word | bet before you calculate: which of the three will change? | find them again; the mean must have risen by exactly {m}: why? | write two sentences to somebody who says “the average is the average”: which number would you give for a usual word, before and after?",
+   "watch": [
+    {
+     "see": "the median is taken from the unsorted row",
+     "means": "the middle place counts only after sorting",
+     "next": "write the row again from small to large"
+    },
+    {
+     "see": "the mode is missing",
+     "means": "if all numbers differ, there is none",
+     "next": "write “no mode”, not 0"
+    },
+    {
+     "see": "the mean did not rise by {m}",
+     "means": "one of the two sums has a slip",
+     "next": "{a} more letters are shared by {n} words"
+    },
+    {
+     "see": "the median stayed and the mean moved",
+     "means": "the middle does not care how far the end is",
+     "next": "find a change that moves the median too"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding a missing number with fresh numbers": "no form; the list has it",
+  "mean from a table of counts with fresh numbers": "no form; the list has two"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+ ],
+ "lines": {
+  "avg.i1": "What is the mean? Tap one. Then tap the check mark.",
+  "avg.i1.why": "The sum is 45, and 45 ÷ 5 = 9.",
+  "avg.i2": "What is the median? Tap one. Then tap the check mark.",
+  "avg.i2.why": "Sorted: 3, 4, 9, 12. Halfway between 4 and 9 is 6.5.",
+  "avg.i3": "What is the fourth number? Tap one. Then tap the check mark.",
+  "avg.i3.why": "All four add up to 40, and 40 − 29 = 11.",
+  "avg.i4": "What is the sum of the numbers? Tap one. Then tap the check mark.",
+  "avg.i4.why": "6 × 7 = 42. The mean shares the sum evenly.",
+  "avg.i5": "What changes? Tap one. Then tap the check mark.",
+  "avg.i5.why": "The sum grows, so the mean grows. The middle number is still 6.",
+  "avg.i6": "Which number shows best what is usual here? Tap one. Then tap the check mark.",
+  "avg.i6.why": "Four of five numbers lie near 10. No number lies near 20.",
+  "avg.i7": "What is the mode? Tap one. Then tap the check mark.",
+  "avg.i7.why": "3 and 7 each come twice, more often than 5.",
+  "avg.i8": "What is the mode? Tap one. Then tap the check mark.",
+  "avg.i8.why": "No number comes more often than the others. “0” would mean that zero is most frequent.",
+  "avg.i9": "Which of the three can you find? Tap one. Then tap the check mark.",
+  "avg.i9.why": "Colors can be counted. They cannot be added or put in order by size.",
+  "avg.i10": "What is the mean of all 40? Tap one. Then tap the check mark.",
+  "avg.i10.why": "40 + 240 = 280, and 280 ÷ 40 = 7. The larger group weighs more.",
+  "avg.i11": "What happens to the mean? Tap one. Then tap the check mark.",
+  "avg.i11.why": "The sum grows by 15, and 15 ÷ 5 = 3.",
+  "avg.i12": "What happens to the median? Tap one. Then tap the check mark.",
+  "avg.i12.why": "The order stays, and the middle number is doubled as well.",
+  "avg.i13": "What does the new number do to the mean? Tap one. Then tap the check mark.",
+  "avg.i13.why": "A number equal to the mean changes neither side of the balance.",
+  "avg.i14": "Which number came in? Tap one. Then tap the check mark.",
+  "avg.i14.why": "5 × 8 = 40, and 40 − 28 = 12.",
+  "avg.i15": "What is the mean number of goals? Tap one. Then tap the check mark.",
+  "avg.i15.why": "10 ÷ 5 = 2. A game without a goal is a game too.",
+  "avg.i16": "What is the 200,000? Tap one. Then tap the check mark.",
+  "avg.i16.why": "The number with half below and half above is the median.",
+  "avg.i17": "The answer is right. What is wrong all the same? Tap one. Then tap the check mark.",
+  "avg.i17.why": "It worked by luck. Sorted first, 1, 2, 5, 8, 9 has 5 in the middle too.",
+  "avg.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "avg.i18.why": "Halfway between them: (7 + 11) ÷ 2 = 9.",
+  "avg.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "avg.i19.why": "Both fours count: 4 + 4 + 10 = 18, and 18 ÷ 3 = 6.",
+  "avg.i20": "Which list shows that this is false? Tap one. Then tap the check mark.",
+  "avg.i20.why": "The mean of 1, 2, 6 is 3, and 3 is not in the list.",
+  "avg.i21": "Which list breaks this claim? Tap one. Then tap the check mark.",
+  "avg.i21.why": "(4 + 8) ÷ 2 = 6 is not in the list. In 1, 4, 4, 7 the median is 4.",
+  "avg.i22": "Which list proves this wrong? Tap one. Then tap the check mark.",
+  "avg.i22.why": "Its mean is 3, and only one of four numbers lies above it.",
+  "avg.i23": "What must be true? Tap one. Then tap the check mark.",
+  "avg.i23.why": "The middle one and the two after it are 20 or more. Some may equal 20.",
+  "avg.i24": "What may the data look like? Tap one. Then tap the check mark.",
+  "avg.i24.why": "Far values at the top pull the mean up and leave the median.",
+  "avg.i25": "What is the mean now? Tap one. Then tap the check mark.",
+  "avg.i25.why": "45 − 1 = 44 for four numbers: 44 ÷ 4 = 11.",
+  "avg.i26": "What does that tell you for sure? Tap one. Then tap the check mark.",
+  "avg.i26.why": "20 × 1.4 = 28. How they are spread stays open: one person could have many.",
+  "avg.i27": "What is the mean per game? Tap one. Then tap the check mark.",
+  "avg.i27.why": "1 + 1 + 1 + 2 + 4 = 9 goals in 5 games: 9 ÷ 5 = 1.8.",
+  "avg.i28": "What is the median here? Tap one. Then tap the check mark.",
+  "avg.i28.why": "Written out: 1, 1, 1, 2, 4. The middle one is 1.",
+  "avg.i29": "Which list has both? Tap one. Then tap the check mark.",
+  "avg.i29.why": "24 ÷ 4 = 6 and (4 + 6) ÷ 2 = 5. The other lists have only one of the two.",
+  "avg.i30": "What do the two lists share? Tap one. Then tap the check mark.",
+  "avg.i30.why": "Both have the mean 20 and the median 20. How far they spread is another question.",
+  "avg.i31": "Which number shows the usual time? Tap one. Then tap the check mark.",
+  "avg.i31.why": "Four of five runs took about 61 seconds. The shoe pulls the mean up.",
+  "avg.i32": "What is x? Tap one. Then tap the check mark.",
+  "avg.i32.why": "3 × 6 = 18, and 18 − 3 − 5 = 10."
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "title": "Explaining how",
+ "intro": "You are learning to write directions that a reader can follow and explanations that show how something happens.",
+ "errors": {
+  "takes-it-for-a-step": {
+   "means": "There is a verb of doing in the sentence, so it may look like a step.",
+   "next": "Ask: does somebody have to do this now, or does it happen now in the chain?"
+  },
+  "takes-it-for-a-reason": {
+   "means": "The sentence gives background, so it may look like a reason.",
+   "next": "Ask “Why?” of the step beside it. Does this sentence answer?"
+  },
+  "takes-it-for-a-warning": {
+   "means": "The sentence speaks of something that can go wrong or be seen.",
+   "next": "Ask: does it want to stop you from doing something?"
+  },
+  "takes-it-for-a-sign": {
+   "means": "The sentence tells what you see or get.",
+   "next": "Ask: is it the thing to look for when the step is done?"
+  },
+  "puts-it-in-the-wrong-place": {
+   "means": "You know what is needed, but your choice comes too late or does not help here.",
+   "next": "Follow the text with your finger. Does the reader get it before they need it?"
+  },
+  "writes-for-somebody-who-knows": {
+   "means": "Something is clear to you but missing for a beginner.",
+   "next": "Read it as somebody who has never seen the thing."
+  }
+ },
+ "tasks": {
+  "job-of-the-sentence": {
+   "title": "The job of the sentence",
+   "about": "This checks that you can tell a step, a reason, a warning and a sign apart."
+  },
+  "what-does-the-reader-need": {
+   "title": "What does the reader need?",
+   "about": "This checks that you can spot what a reader of a process text lacks."
+  },
+  "exactly-these-words": {
+   "title": "Exactly these words",
+   "materials": "paper, pencil, and what the task needs",
+   "setup": "Directions for {t}.\nThe sign that it worked: {s}.",
+   "say": "Do it once, slowly, and note each movement. Write what you need, the steps with one action each, one reason, one warning before the tricky place and the sign at the end. A partner does exactly what the words say while you stay silent. Alone, try tomorrow and do nothing that is not written. Mark where the hands stopped, mend those places and test again.",
+   "watch": [
+    {
+     "see": "If you told the tester something:",
+     "means": "That sentence is missing from the text.",
+     "next": "Write it in with the same words."
+    },
+    {
+     "see": "If the tester does something silly that the words allow:",
+     "means": "The words are not exact enough.",
+     "next": "Name the part, the side or the direction."
+    },
+    {
+     "see": "If you have more than twelve steps:",
+     "means": "The reader needs stages.",
+     "next": "Give each group of steps a name."
+    },
+    {
+     "see": "If it worked the first time:",
+     "means": "Your text may be good, or the tester may have known how.",
+     "next": "Try somebody who has never done it."
+    }
+   ]
+  },
+  "nobody-does-it": {
+   "title": "Nobody does it",
+   "materials": "paper and pencil",
+   "setup": "Explain {p}.",
+   "say": "Write what there is at the start and at the end. Fill in three or four stages between. Between each two, write “because” or “this makes.” If you cannot, a stage is missing. These may help: “{q}” Write eight to ten sentences for a reader of about nine, without telling anyone to do anything. Cross out every “then.” Does the reader still see why each stage follows?",
+   "watch": [
+    {
+     "see": "If you wrote “you take” or “first put”:",
+     "means": "Those are directions.",
+     "next": "Say what the things or people in your process do."
+    },
+    {
+     "see": "If a stage only repeats the one before:",
+     "means": "The chain stands still.",
+     "next": "Ask what is different now."
+    },
+    {
+     "see": "If you do not know a cause:",
+     "means": "A word like “somehow” would only hide the gap.",
+     "next": "Look it up, or mark your guess with “I think.”"
+    },
+    {
+     "see": "If you want to tell everything you know:",
+     "means": "Only the chain counts.",
+     "next": "Cut what no stage needs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What is the job of this sentence in a text about how something is done or happens? Tap one. Then tap the check mark.",
+  "job.s": "It moves the process on by one action or event.",
+  "job.r": "It answers “why?” and moves nothing on.",
+  "job.c": "It wants to keep the reader from a mistake.",
+  "job.d": "It says what one sees, hears or feels when the step has been done.",
+  "job.s1": "One action.",
+  "job.r1": "It answers: why fold it?",
+  "job.c1": "It holds you back.",
+  "job.d1": "That is what you see when the fold is right.",
+  "job.s2": "Two small movements that belong together.",
+  "job.r2": "It explains what holds the card.",
+  "job.c2": "It names a thing to avoid.",
+  "job.d2": "You can see that it worked.",
+  "job.s3": "One action.",
+  "job.r3": "It gives the ground for the second knot.",
+  "job.c3": "Something bad could follow.",
+  "job.d3": "The test after the knot.",
+  "job.s4": "In an explanation an event is a step, too.",
+  "job.r4": "Why does it rise? This says it.",
+  "job.c4": "It warns the reader of a mistake.",
+  "job.d4": "Something to look for.",
+  "job.s5": "The next event in the chain.",
+  "job.r5": "Why does the crack grow? This is the ground.",
+  "job.c5": "It keeps a wrong word out.",
+  "job.d5": "The trace that it has happened.",
+  "job.s6": "One action.",
+  "job.r6": "It answers: why write the date?",
+  "job.c6": "It names what to avoid, with the ground beside it.",
+  "job.d6": "The aim has been reached.",
+  "job.s7": "Two actions in a row.",
+  "job.r7": "The ground for turning.",
+  "job.c7": "It wants to prevent a mistake.",
+  "job.d7": "A sound that tells you they are dry.",
+  "job.s8": "One event in the chain.",
+  "job.r8": "Why two? This says it.",
+  "job.c8": "A place to keep free.",
+  "job.d8": "What you have in hand when it is done.",
+  "need.i1": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i1.why": "A reader has the glue on before the string is named.",
+  "need.i2": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i2.why": "“A bit” can be a minute or a day. “Until the paint no longer feels sticky” can be checked.",
+  "need.i3": "Where should the ruler be named? Tap one. Then tap the check mark.",
+  "need.i3.why": "Readers lay everything out before they start.",
+  "need.i4": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i4.why": "By the time they read it, the box is open.",
+  "need.i5": "Which kind of text is this? Tap one. Then tap the check mark.",
+  "need.i5.why": "Steps occur in both kinds. The question is whether the reader does them.",
+  "need.i6": "Which kind of text is this? Tap one. Then tap the check mark.",
+  "need.i6.why": "The reader wants to do it.",
+  "need.i7": "What is missing for an explanation? Tap one. Then tap the check mark.",
+  "need.i7.why": "“Then” gives the order but not the cause.",
+  "need.i8": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i8.why": "Stages such as “lay out, build, test” give the reader a map.",
+  "need.i9": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i9.why": "For a beginner there is no “as usual.”",
+  "need.i10": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i10.why": "Left changes when you walk around. The dot does not.",
+  "need.i11": "What would help here? Tap one. Then tap the check mark.",
+  "need.i11.why": "A short “so that nothing sticks” is enough to keep people from skipping it.",
+  "need.i12": "What should the text show better? Tap one. Then tap the check mark.",
+  "need.i12.why": "The step from one to many is the process itself.",
+  "need.i13": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i13.why": "In directions, the same thing keeps the same name.",
+  "need.i14": "What do you conclude? Tap one. Then tap the check mark.",
+  "need.i14.why": "The tester did what the words allowed.",
+  "need.i15": "What do you do with your text? Tap one. Then tap the check mark.",
+  "need.i15.why": "What you had to say aloud was missing on the page.",
+  "need.i16": "Which opening serves this reader? Tap one. Then tap the check mark.",
+  "need.i16.why": "This reader has wet hands and wants step one.",
+  "need.i17": "Which opening serves this reader? Tap one. Then tap the check mark.",
+  "need.i17.why": "This reader wants to understand, not to repair.",
+  "need.i18": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i18.why": "The order of the sentence is the reverse of the order of the work.",
+  "need.i19": "What does that tell you? Tap one. Then tap the check mark.",
+  "need.i19.why": "The question shows the place where only “then” stands.",
+  "need.i20": "What makes this a useful warning? Tap one. Then tap the check mark.",
+  "need.i20.why": "“The lid jumps up; keep your face away” can be followed. “Be careful” cannot.",
+  "need.i21": "What would you add at the end of the steps? Tap one. Then tap the check mark.",
+  "need.i21.why": "Without the sign the reader cannot tell whether a step went wrong.",
+  "need.i22": "Which sentence gives the reason? Tap one. Then tap the check mark.",
+  "need.i22.why": "“Slows down” is the cause. The others only say where the sand is.",
+  "need.i23": "What do you do? Tap one. Then tap the check mark.",
+  "need.i23.why": "The reader, not the expert, decides what is obvious.",
+  "need.i24": "What should the writer change? Tap one. Then tap the check mark.",
+  "need.i24.why": "If one joint is wrong, the reader finds it at once and not at the end.",
+  "need.i25": "What comes too late then? Tap one. Then tap the check mark.",
+  "need.i25.why": "The count depends on what came before it.",
+  "need.i26": "What do you change? Tap one. Then tap the check mark.",
+  "need.i26.why": "“Meanwhile” and “because of this” tell more than the order.",
+  "need.i27": "What becomes more important than on paper? Tap one. Then tap the check mark.",
+  "need.i27.why": "The listener cannot see your hands.",
+  "need.i28": "The three words mean the same jug. What helps? Tap one. Then tap the check mark.",
+  "need.i28.why": "A reader looks for three jugs.",
+  "need.i29": "Where does it belong? Tap one. Then tap the check mark.",
+  "need.i29.why": "A choice belongs to the point where the reader has to choose.",
+  "need.i30": "Is the text a failure? Tap one. Then tap the check mark.",
+  "need.i30.why": "An explanation has done its work when the reader understands the way of the bill."
+ }
+}

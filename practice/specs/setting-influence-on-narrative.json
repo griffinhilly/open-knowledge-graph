@@ -1,0 +1,845 @@
+{
+ "topic": "setting-influence-on-narrative",
+ "learner": "self",
+ "understand": {
+  "idea": "a setting opens some ways for the people in a story and closes others",
+  "kinds": "distance, weather, tools, laws, customs, who is near: each can open or close a way",
+  "test": "ask what they could do elsewhere that they cannot do here, and the other way round",
+  "not_all": "it does not decide everything: two people in the same place act differently",
+  "none": "some details of a place change nothing in the plot; they give a feeling or a picture"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "says whether a place or time opens a way, closes one, or changes nothing in the plot"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "works out what follows from a rule or fact of the setting"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "moves a plot and finds what has to be rebuilt"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "chooses a setting for a plot that needs it"
+  }
+ },
+ "errors": {
+  "way-as-o": {
+   "looks": "chose “opens a way” where it does not fit",
+   "suggests": "somebody acts here, and that looks like a chance",
+   "next": "ask whether the place helped, or whether they had to do it because something else was shut"
+  },
+  "way-as-c": {
+   "looks": "chose “closes a way” where it does not fit",
+   "suggests": "the place sounds hard or narrow",
+   "next": "name the thing they can no longer do; if you find none, it is not closed"
+  },
+  "way-as-n": {
+   "looks": "chose “changes nothing” where it does not fit",
+   "suggests": "the place is mentioned only in passing",
+   "next": "take it out: does the plot still work the same way?"
+  },
+  "follow-ignores": {
+   "looks": "picked something that this setting does not allow",
+   "suggests": "it would be the usual thing in our own time and place",
+   "next": "read the rule of the place again: is this still possible?"
+  },
+  "follow-loose": {
+   "looks": "picked something that has nothing to do with the setting",
+   "suggests": "it could happen, here or anywhere",
+   "next": "ask: does the place make this more likely than elsewhere?"
+  }
+ },
+ "jobs": {
+  "counterexample": "details that change nothing, in the first game",
+  "find the error": "card who-forgot-the-place, and items of the second game",
+  "new use": "card a-place-for-this-plot"
+ },
+ "left_out": {
+  "plot, mood or person: which job does the place do": "setting-place-and-time",
+  "nature as opponent": "person-vs-nature-conflict",
+  "the feeling of a place": "setting-atmosphere-mood-intro"
+ },
+ "sources": [
+  "all scenes are our own samples; no historical claim beyond common knowledge (letters by ship, no telephones)"
+ ],
+ "lines": {
+  "way": "What does the place or the time do for the people here? Tap one. Then tap the check mark.",
+  "way.w1": "On any other day she would be known at once.",
+  "way.w2": "Only this odd attic leads from one house into the other.",
+  "way.w3": "In a village where nobody ever arrives she would be asked.",
+  "way.w4": "The ice is their bridge.",
+  "way.w5": "What is forbidden elsewhere is asked for here.",
+  "way.w6": "Anywhere else he would have walked on.",
+  "way.w7": "The season lets him in.",
+  "way.w8": "Another town would lock the door at six.",
+  "way.w9": "Without the tunnel there is no trick.",
+  "way.w10": "The dark brings them out of their homes.",
+  "way.w11": "On an open road somebody would fetch it.",
+  "way.w12": "The rule of the ship takes away his voice.",
+  "way.w13": "On Earth nobody counts breaths.",
+  "way.w14": "The slow post has cost him the chance.",
+  "way.w15": "Here a name does not lead to one person.",
+  "way.w16": "A wood would have taken her in.",
+  "way.w17": "The custom keeps her out of the room.",
+  "way.w18": "Elsewhere she would drink at the next house.",
+  "way.w19": "So many ears take away every secret talk.",
+  "way.w20": "The light shuts the plan down.",
+  "way.w21": "He would say no in a blue bakery too.",
+  "way.w22": "On a Friday the same marble would be left.",
+  "way.w23": "The birds are pretty. The price stays.",
+  "way.w24": "A square table gives her the same nine moves.",
+  "way.w25": "The stripes have no part in it.",
+  "way.w26": "Bricks do not make her kinder.",
+  "way.w27": "It would be just as hard to hear without lanterns.",
+  "way.w28": "He decides it, and the lemon does not.",
+  "way.w29": "The place is new, and the quarrel has moved in with them.",
+  "way.w30": "The stones neither help nor hinder her.",
+  "way.o": "It opens a way they would not have elsewhere.",
+  "way.c": "It closes a way they would have elsewhere.",
+  "way.n": "It changes nothing in what they can do.",
+  "follow.i1": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i1.why": "The boat has just left, so somebody must read to him.",
+  "follow.i2": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i2.why": "The rule and her secret cannot both hold.",
+  "follow.i3": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i3.why": "Work in the field needs light.",
+  "follow.i4": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i4.why": "Few homes had a telephone then.",
+  "follow.i5": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i5.why": "The valley itself would pass them on.",
+  "follow.i6": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i6.why": "Being born first is worth nothing here.",
+  "follow.i7": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i7.why": "There is no outside to go to.",
+  "follow.i8": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i8.why": "Without a signal everybody guesses.",
+  "follow.i9": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i9.why": "More melting means more water below.",
+  "follow.i10": "What does the writer have to explain? Tap one. Then tap the check mark.",
+  "follow.i10.why": "In this setting help is near, so something must shut it out.",
+  "follow.i11": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i11.why": "The rule closes one way, and they open another.",
+  "follow.i12": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i12.why": "He needs somebody whose wish fits his own.",
+  "follow.i13": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i13.why": "The rule turns a stranger into a goal.",
+  "follow.i14": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i14.why": "They cannot leave, and the work must be shared.",
+  "follow.i15": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i15.why": "Whoever wants to hide the spot covers it.",
+  "follow.i16": "What is wrong here? Tap one. Then tap the check mark.",
+  "follow.i16.why": "A knight would go by the sun or by church bells.",
+  "follow.i17": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i17.why": "Whoever translates sits in the middle of everything.",
+  "follow.i18": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i18.why": "The maze makes a map, or a guide, worth a lot.",
+  "follow.i19": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i19.why": "Waiting together is what this place offers.",
+  "follow.i20": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i20.why": "The custom gives everybody of fifteen a question.",
+  "follow.i21": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i21.why": "The broken bridge gives the plot its task.",
+  "follow.i22": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i22.why": "A tortoise and a tiger make two different stories.",
+  "follow.i23": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i23.why": "The two missing days drive the plot. In real life nobody sets out with too little water.",
+  "follow.i24": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i24.why": "The habit of the town will give her away.",
+  "follow.i25": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i25.why": "On the bridge neither can do without the other.",
+  "follow.i26": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i26.why": "Letters crossed the snow on foot. The delay costs the writer no effort.",
+  "follow.i27": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i27.why": "Masks and strangers hide her.",
+  "follow.i28": "Which case shows that this is wrong? Tap one. Then tap the check mark.",
+  "follow.i28.why": "The storm gives both the same choices. They choose differently.",
+  "follow.i29": "What has to be rebuilt? Tap one. Then tap the check mark.",
+  "follow.i29.why": "The mistake needs something that can run away.",
+  "follow.i30": "What has to be rebuilt? Tap one. Then tap the check mark.",
+  "follow.i30.why": "The watching must stay. The roof can go."
+ },
+ "tasks": [
+  {
+   "id": "opens-or-closes",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "o": "it opens a way they would not have elsewhere",
+     "c": "it closes a way they would have elsewhere",
+     "n": "it changes nothing in what they can do"
+    },
+    "items": [
+     {
+      "t": "On carnival night everybody wears a mask. The runaway princess buys bread like anyone else.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The two houses share one attic. Ivo moves the trunk aside and is standing among his neighbor’s boxes.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In the harbor town a stranger is nothing new. Nobody asks Sana where she comes from.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The river freezes once in ten years. This winter the brothers can walk to the other bank.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "At the school for spies, passing a note is homework.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The elevator gets stuck between two floors. For the first time the boss has to listen to the messenger.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "During the harvest every hand is needed, and even the new boy with the odd accent gets a basket and a place at the table.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The library is open all night. Mo has found a place where the light stays on.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The old theater has a tunnel under the stage. The magician is in the balcony before the smoke has cleared.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The power fails in the whole street. Neighbors who have never spoken sit on the steps with candles.",
+      "g": "o",
+      "e": {
+       "c": "way-as-c",
+       "n": "way-as-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The pass is snowed in until March. The doctor’s bag is on the other side.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "On this ship a sailor who talks back is put ashore. Jory has seen the captain cheat, and he bites his tongue.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The space station has air for four. Now they are five.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In 1850 the news of the gold takes months. When Anselm arrives, the hills have been dug over.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Everybody in the village has the same last name. The letter for “Miss Bell” has been opened by three women.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "On the plain there is not one tree. The scout cannot hide, only lie down and hope.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Girls may not sit in the great hall. Hedda hears the speech through a crack in the wall.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The desert town has one well, and it belongs to the man she has just called a liar.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The palace has servants behind every door. The two queens never once speak alone.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The museum is lit all night. The thief had planned for darkness.",
+      "g": "c",
+      "e": {
+       "o": "way-as-o",
+       "n": "way-as-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The bakery is painted yellow. Lou asks for work, and the baker says no.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It is a Tuesday. The brothers divide the marbles, and one marble is left over.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Swallows fly over the square as the two women shake hands on the price.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "They play the last game of chess at a round table, and Ruth wins in nine moves.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "On the train she reads the chapter again and at last finds the mistake. The seats are striped.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The teacher lives in a brick house. She forgives him.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Lanterns hang in the trees. “I have never liked you,” says his cousin.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The waiting room smells of lemon. Dan decides to tell the truth.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It is their third evening in the new apartment. They quarrel about the same thing as in the old one.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The path is lined with white stones. Mina walks along it, thinking of a name for the goat.",
+      "g": "n",
+      "e": {
+       "o": "way-as-o",
+       "c": "way-as-c"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-it",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "follow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An island. The boat comes on the first of each month. On the second the only pair of glasses breaks.",
+      "a": "Four weeks without reading",
+      "no": {
+       "A new pair from the shop tomorrow": "follow-ignores",
+       "A long quarrel about who may fish at the pier": "follow-loose"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A town where every sale needs two witnesses. Rosa wants to sell the ring in secret.",
+      "a": "At least two people will know",
+      "no": {
+       "Nobody will ever hear about it": "follow-ignores",
+       "The ring will turn out to be false": "follow-loose"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A planet on which a night lasts two weeks.",
+      "a": "Farmers sow in the bright weeks",
+      "no": {
+       "Everybody gets up at sunrise each morning": "follow-ignores",
+       "The farmers are proud of their old songs": "follow-loose"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A city in 1905. A girl on the third floor has news for her aunt across the river.",
+      "a": "She pays a boy to run over",
+      "no": {
+       "She sends a text and waits for the two ticks": "follow-ignores",
+       "The aunt has always liked her older brother better": "follow-loose"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A valley with an echo that repeats everything three times.",
+      "a": "Secrets are only told indoors, behind a shut window",
+      "no": {
+       "People shout their secrets over the fields": "follow-ignores",
+       "The mill has a new wheel": "follow-loose"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A kingdom in which the crown goes to the best storyteller.",
+      "a": "The princes practice telling",
+      "no": {
+       "The eldest prince can sleep in peace": "follow-ignores",
+       "The castle has seven towers": "follow-loose"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A submarine. One of the crew cannot stop humming.",
+      "a": "By week three all hate the tune",
+      "no": {
+       "He goes to hum in the garden": "follow-ignores",
+       "The cook comes from a big family": "follow-loose"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A school in which the bells are broken and nobody has a watch.",
+      "a": "Some classes run far too long",
+      "no": {
+       "All classes end at the same moment": "follow-ignores",
+       "The new teacher likes blue ink": "follow-loose"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A village at the foot of a glacier. The ice has begun to melt fast.",
+      "a": "They watch the river at night too",
+      "no": {
+       "They sell their boats, as water is far": "follow-ignores",
+       "The mayor marries his neighbor": "follow-loose"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A story has this plot: “She cannot reach anyone all night.” It is set in a big city today.",
+      "a": "why nobody can be asked for help",
+      "no": {
+       "why the city has so many streets": "follow-loose",
+       "why it takes a week to send a letter": "follow-ignores"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A camp where it is forbidden to speak after dark. Two friends share a tent.",
+      "a": "They invent a finger language",
+      "no": {
+       "They chat until midnight, as always": "follow-ignores",
+       "One of them has freckles": "follow-loose"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A market where only things can be exchanged, for there is no money. Jan has ten pumpkins and needs shoes.",
+      "a": "He seeks a shoemaker who likes pumpkins",
+      "no": {
+       "He pays the shoemaker in cash": "follow-ignores",
+       "He remembers the first pair of shoes he was ever given": "follow-loose"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mountain railway that runs only if all seats are taken. One seat is empty.",
+      "a": "A stranger is begged to come along",
+      "no": {
+       "The train leaves on the minute, as it does every day": "follow-ignores",
+       "The driver whistles a waltz": "follow-loose"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A lighthouse for two keepers. They are not on speaking terms.",
+      "a": "The logbook becomes their mailbox",
+      "no": {
+       "Each moves to another house": "follow-ignores",
+       "The lamp was made in France": "follow-loose"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A town in which every lie shows as a blue spot on the hand.",
+      "a": "Gloves become popular",
+      "no": {
+       "Liars are never found out": "follow-ignores",
+       "The river has many fish": "follow-loose"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“In the year 1300 the knight looked at his watch and rode faster.”",
+      "a": "nobody had a watch then",
+      "no": {
+       "knights never had to hurry": "follow-loose",
+       "he should have set an alarm": "follow-ignores"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A house where the grandparents speak only Polish and the grandchildren only English.",
+      "a": "The one who knows both hears all secrets",
+      "no": {
+       "Everybody understands all that is said at dinner": "follow-ignores",
+       "The house has a green door": "follow-loose"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A palace garden built as a maze. The spy has never been there.",
+      "a": "He has to win over a gardener",
+      "no": {
+       "He walks straight to the pavilion": "follow-ignores",
+       "He has a scar on his chin": "follow-loose"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An airport in thick fog. All flights are canceled until morning.",
+      "a": "Strangers share a bench and food",
+      "no": {
+       "Everybody arrives on time": "follow-ignores",
+       "The pilot learned to fly when he was eighteen": "follow-loose"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A country where a person’s name is chosen at sixteen.",
+      "a": "“What will you be called?” all ask at parties",
+      "no": {
+       "Each new baby gets a silver cup with its name on it": "follow-ignores",
+       "Many houses have flat roofs": "follow-loose"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A storm has pulled down the bridge. The wedding is on the left bank, the ring on the right.",
+      "a": "Someone must find another way",
+      "no": {
+       "The best man drives across with it": "follow-ignores",
+       "The bride’s shoes are too small": "follow-loose"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A zoo at night. The keeper has dropped the keys inside a cage.",
+      "a": "All depends on whose cage it is",
+      "no": {
+       "He takes a taxi home as planned": "follow-ignores",
+       "His uncle was a keeper as well": "follow-loose"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A desert crossing. They have water for six days, and the way takes eight.",
+      "a": "They have to look for a well",
+      "no": {
+       "They rest for three days on the way": "follow-ignores",
+       "They quarrel about the best kind of saddle for a camel": "follow-loose"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A small town where the newspaper prints every birthday. Lia has told her class that she is fourteen. She is twelve.",
+      "a": "On Thursday everybody will know",
+      "no": {
+       "Nobody can find out her age": "follow-ignores",
+       "She will get a bicycle": "follow-loose"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A story needs a character who must trust an enemy.",
+      "a": "a bridge that only two can hold",
+      "no": {
+       "a park with many exits": "follow-ignores",
+       "a wide street with old trees": "follow-loose"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A story needs a message that comes too late.",
+      "a": "a mountain village in 1880",
+      "no": {
+       "a group chat with two hundred people": "follow-ignores",
+       "a house with a red roof": "follow-loose"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A story needs a hero whom nobody recognizes.",
+      "a": "a costume ball in a strange city",
+      "no": {
+       "the village in which she grew up": "follow-ignores",
+       "a day in early May": "follow-loose"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Setting decides everything. Two girls in the same storm will do the same thing.”",
+      "a": "One bars the door, the other runs out",
+      "no": {
+       "Both of them get wet when they leave the house": "follow-loose",
+       "Neither of them can stop the storm": "follow-ignores"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A writer moves her story from a farm to the tenth floor. In the plot, the boy lets the hens out by mistake.",
+      "a": "what it is that he lets out",
+      "no": {
+       "the color of the boy’s jacket": "follow-loose",
+       "nothing, hens live on every floor": "follow-ignores"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A writer moves a story from summer to winter. In the plot, the girl sleeps on the roof to watch the street.",
+      "a": "the place from which she watches",
+      "no": {
+       "the name of the street she watches": "follow-loose",
+       "nothing, roofs are just as warm in January": "follow-ignores"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-forgot-the-place",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A castle in the year 1200. The lady writes a letter at midnight. She switches on the lamp, writes three pages and is ready in five minutes. In the morning a boy brings the answer from Rome.",
+      "k": "the lamp has no switch; parchment and quill take longer; Rome is weeks away",
+      "n": "what if the answer can only come in spring?"
+     },
+     {
+      "s": "A space station with six people. Kim has a quarrel with the captain, slams the door and goes for a long walk to calm down. When she comes back, nobody has noticed that she was gone.",
+      "k": "there is no outside for a walk; with six people somebody missing is noticed at once",
+      "n": "where can she be alone up there?"
+     },
+     {
+      "s": "A village of forty people in the mountains. A man has stolen the church bell. He sells it to his neighbor, and for a year nobody finds out who has it.",
+      "k": "a bell is heavy and known to all; forty people hear and see everything",
+      "n": "how could the village itself make the secret come out?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story in which the writer has forgotten the setting: {s}",
+   "ask": "underline each thing that this place or time does not allow | compare: {k} | do not just cut it: what does the setting offer instead? | think it through: {n} | write the story again in five sentences, so that the place now drives it",
+   "watch": [
+    {
+     "see": "you mend every mistake by adding an exception",
+     "means": "then the setting carries nothing",
+     "next": "let the hindrance stand and see what the people do"
+    },
+    {
+     "see": "your version has a step that could only happen there",
+     "means": "that is what a setting can do for a plot",
+     "next": "underline it"
+    },
+    {
+     "see": "you are not sure whether a thing existed then",
+     "means": "good writers look that up",
+     "next": "write it down as a question and check it in an encyclopedia"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-place-for-this-plot",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Two people who cannot stand each other must talk.",
+      "q": "what keeps them from leaving?"
+     },
+     {
+      "p": "Somebody finds out that a good friend has lied.",
+      "q": "how does the place bring the truth to light?"
+     },
+     {
+      "p": "A shy person has to speak in front of everybody.",
+      "q": "why is there nobody else who can do it here?"
+     },
+     {
+      "p": "Something small has been lost, and all depends on it.",
+      "q": "what makes looking for it hard or odd here?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the plot: {p}",
+   "ask": "find three settings in which this has to happen almost by itself; one of them long ago, one invented | for each: which way does the place close, and which one does it open? | ask of each: {q} | choose the one that surprises you most, and write the scene in 120 words | last test: move the scene to your own kitchen; what falls apart?",
+   "watch": [
+    {
+     "see": "all three places are lonely islands or stuck elevators",
+     "means": "shutting people in works, but there are other ways",
+     "next": "use a rule or a custom instead of a wall"
+    },
+    {
+     "see": "the scene works in your kitchen just as well",
+     "means": "then the setting is still only a picture",
+     "next": "let the place take one thing away from your character"
+    },
+    {
+     "see": "the place helps one person and hinders the other",
+     "means": "that gives you a conflict for nothing",
+     "next": "show both in the same sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

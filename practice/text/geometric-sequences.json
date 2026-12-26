@@ -1,0 +1,154 @@
+{
+ "title": "Geometric sequences",
+ "intro": "You are learning how a list grows or shrinks when you multiply by the same number each time.",
+ "errors": {
+  "takes-a-factor-for-a-step": {
+   "means": "You mixed up adding a number and multiplying by it.",
+   "next": "Divide each term by the one before it."
+  },
+  "checks-one-pair-only": {
+   "means": "You tested one pair, and one pair always has some ratio.",
+   "next": "Test every pair of neighbors."
+  },
+  "multiplies-start-and-ratio-first": {
+   "means": "You multiplied the start by the ratio before the power.",
+   "next": "Work out the power first."
+  },
+  "mixes-up-sign-and-size": {
+   "means": "The sign makes the terms switch, and the size makes them grow or shrink.",
+   "next": "Write out the first four terms."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "swaps-the-two-numbers": {
+   "means": "You took the ratio for the first term.",
+   "next": "Put 1 in for n and work it out."
+  },
+  "misses-the-second-answer": {
+   "means": "You gave one ratio where there are two.",
+   "next": "A negative number times itself is positive too. Test both."
+  }
+ },
+ "tasks": {
+  "by-what-is-it-multiplied": {
+   "title": "What is the ratio?",
+   "about": "This checks that you can find the common ratio."
+  },
+  "far-down-the-list": {
+   "title": "Far down the list",
+   "about": "This checks that you can find a term far along."
+  },
+  "add-or-multiply": {
+   "title": "Add or multiply?",
+   "about": "This checks that you can tell adding lists from multiplying lists."
+  },
+  "a-tree-of-branches": {
+   "title": "A tree of branches",
+   "materials": "a sheet of paper, a pencil",
+   "setup": "Each branch of your tree splits into {r}.",
+   "say": "1. At the bottom of the page draw {a}. That is row 1.\n2. From the end of each line draw {r} new lines. That is row 2.\n3. Go on until row {k}.\n4. Write the number of lines in each row.\nCheck: {v}.\n5. Guess the number in row {n}. Then write it with a power.\nCheck: {f} = {x}.\n6. Why is the exponent one less than the row number?\n7. Add equal steps instead, as from row 1 to row 2. What would row {n} have?\nCheck: {l}.",
+   "watch": [
+    {
+     "see": "If one row has too few lines:",
+     "means": "You may have forgotten a branch.",
+     "next": "Give every line of the row before {r} new ones."
+    },
+    {
+     "see": "If your power gives the number of the next row:",
+     "means": "One step too many was counted.",
+     "next": "Count the branchings from row 1 to row 2."
+    },
+    {
+     "see": "If your guess was far too low:",
+     "means": "Almost everybody expects equal steps.",
+     "next": "Look at how much each row adds."
+    },
+    {
+     "see": "If your numbers agree:",
+     "means": "You found a term without drawing it.",
+     "next": "Find the first row with more than 1,000 lines."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "geom.i1": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i1.why": "15/5, 45/15 and 135/45 are all 3.",
+  "geom.i2": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i2.why": "Only the first pair fits times 3. The gaps are all 10.",
+  "geom.i3": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i3.why": "The gaps are 3, 5, 7, and 9/4 is not 4. These are the square numbers.",
+  "geom.i4": "What kind of sequence is it? Tap one. Then tap the check mark.",
+  "geom.i4.why": "You can add 0 each time or multiply by 1 each time.",
+  "geom.i5": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i5.why": "Each term divided by the one before: 40/80.",
+  "geom.i6": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i6.why": "−6/2 = −3 and 18/−6 = −3.",
+  "geom.i7": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i7.why": "12/8 = 18/12 = 27/18 = 1.5.",
+  "geom.i8": "Which expression gives term 5? Tap one. Then tap the check mark.",
+  "geom.i8.why": "From term 1 to term 5 there are 4 steps.",
+  "geom.i9": "Which expression gives term n? Tap one. Then tap the check mark.",
+  "geom.i9.why": "Test n = 1: 3 · 5⁰ = 3.",
+  "geom.i10": "What is the first term? Tap one. Then tap the check mark.",
+  "geom.i10.why": "n = 1 gives 4 · 3⁰ = 4 · 1.",
+  "geom.i11": "Which term is 2,000? Tap one. Then tap the check mark.",
+  "geom.i11.why": "2 · 10³ = 2,000, and n − 1 = 3.",
+  "geom.i12": "What is term 2? Tap one. Then tap the check mark.",
+  "geom.i12.why": "Two equal steps make 9, so each is times 3.",
+  "geom.i13": "What can the ratio be? Tap one. Then tap the check mark.",
+  "geom.i13.why": "4 · r² = 36, so r² = 9. Both 4, 12, 36 and 4, −12, 36 fit.",
+  "geom.i14": "What do the terms do? Tap one. Then tap the check mark.",
+  "geom.i14.why": "40, −20, 10, −5: the size halves each time.",
+  "geom.i15": "What do the terms do? Tap one. Then tap the check mark.",
+  "geom.i15.why": "You take a tenth of what is left, so something is always left.",
+  "geom.i16": "Which ratio breaks this? Tap one. Then tap the check mark.",
+  "geom.i16.why": "1, −2, 4, −8: the sizes grow. Only a size below 1 leads toward 0.",
+  "geom.i17": "Which first term breaks this? Tap one. Then tap the check mark.",
+  "geom.i17.why": "With ratio 2 it goes −3, −6, −12: down.",
+  "geom.i18": "Can a later term be 0? Tap one. Then tap the check mark.",
+  "geom.i18.why": "A product is 0 only when one of its factors is 0.",
+  "geom.i19": "What is paid in week 11? Tap one. Then tap the check mark.",
+  "geom.i19.why": "A: 100 + 10 · 100. B: 2¹⁰. One week later B is ahead.",
+  "geom.i20": "How wide is the third copy? Tap one. Then tap the check mark.",
+  "geom.i20.why": "100 · 0.8³ = 51.2. The sizes are 80, 64, 51.2.",
+  "geom.i21": "How many new people hear it in round 5? Tap one. Then tap the check mark.",
+  "geom.i21.why": "3 · 3⁴ = 3⁵ = 243.",
+  "geom.i22": "How high is bounce 4? Tap one. Then tap the check mark.",
+  "geom.i22.why": "32, 16, 8, 4.",
+  "geom.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i23.why": "The ratio is a quotient: 20/4 = 5. The next term is 500.",
+  "geom.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i24.why": "The power comes first: 3⁵ = 243, and 2 · 243 = 486.",
+  "geom.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "geom.i25.why": "Divide a term by the one before it: 48/96 = 1/2. The next term is 12.",
+  "geom.i26": "What is missing in this geometric sequence? Tap one. Then tap the check mark.",
+  "geom.i26.why": "48/24 = 2, and 6 · 2 = 12, 12 · 2 = 24.",
+  "geom.i27": "What stands at the start of this geometric sequence? Tap one. Then tap the check mark.",
+  "geom.i27.why": "Going back means dividing by 5: 10/5.",
+  "geom.i28": "What do the points show? Tap one. Then tap the check mark.",
+  "geom.i28.why": "The gaps double: 1, 2, 4, 8.",
+  "geom.i29": "What is the common ratio? Tap one. Then tap the check mark.",
+  "geom.i29.why": "3x / x = 3 and 9x / 3x = 3.",
+  "geom.i30": "What is term 9? Tap one. Then tap the check mark.",
+  "geom.i30.why": "One step back is one halving."
+ }
+}

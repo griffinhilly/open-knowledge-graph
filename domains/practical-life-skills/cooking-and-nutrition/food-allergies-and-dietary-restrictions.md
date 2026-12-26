@@ -22,61 +22,94 @@ status: validated
 # Food Allergies and Dietary Restrictions
 
 ## Core Idea
-Food allergies are immune responses to specific proteins in foods — the "big nine" allergens (milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, and sesame) account for the vast majority of serious reactions. Dietary restrictions also include intolerances (like lactose intolerance), medical conditions (like celiac disease), and personal or cultural choices (vegetarian, vegan, halal, kosher). Knowing how to identify allergens in ingredient lists, prevent cross-contamination during preparation, and make safe substitutions is essential when cooking for others.
+People leave out foods for an allergy, another illness, trouble with digestion, faith or belief. In an allergy a trace can set off the immune system, dangerously within minutes. If lips or throat swell or breathing gets hard after eating, tell a grown-up. Use epinephrine at once if it is there, then call 911. Each reason deserves respect, and nobody has to explain it.
 
 ## How It's Best Learned
-Practice reading ingredient labels for hidden allergens (like whey for dairy, or hydrolyzed vegetable protein for soy) and cook a meal that accommodates a specific restriction to build confidence with substitution strategies.
+Paper is enough. Nothing is eaten, tasted or touched.
+
+1. Cut out nine cards. Write the nine major allergens on them: milk, eggs, fish, shellfish such as shrimp, tree nuts, peanuts, wheat, soybeans and sesame.
+2. Turn them over. How many do you still know?
+3. Take a clean, empty package that is safe for you, or a photo of one. Look for the list and the word “Contains.”
+4. Which of the nine are named? Put these cards beside the package.
+5. Write down three people who do not drink milk: one with an allergy, one with trouble digesting it and one who is vegan. What does each need from a host?
+6. Say the steps for a severe reaction aloud from memory: grown-up, epinephrine, 911, lie down or sit up.
+
+If you are stuck, ask what would happen to this person if a drop got in.
+
+For real food, a grown-up reads the label too.
 
 ## Common Misconceptions
-- A food allergy and a food intolerance are the same thing — allergies involve the immune system and can be life-threatening, while intolerances cause digestive discomfort but are not dangerous in the same way.
-- Small amounts of an allergen are safe — for people with true allergies, even trace amounts can trigger anaphylaxis.
-- Gluten-free automatically means healthier — gluten-free products often contain more sugar, fat, and processed ingredients to compensate for texture and flavor changes.
+- “Allergy and intolerance are the same.” An allergy can become dangerous within minutes. Trouble with milk sugar gives you a stomachache.
+- “A little bit does no harm.” With an allergy a trace can be enough.
+- Some think that “if it is no allergy, traces do not matter.” With celiac disease they do.
+- “An allergy pill helps in an emergency.” It never replaces epinephrine.
+- “Gluten-free is healthier.” It is necessary for people with celiac disease, but it does not make a cookie better for others.
+- “Without a warning on the package there are no traces.” In the US that note is voluntary.
 
 ## Questions
 
 ```yaml
-- question: "A friend with a severe peanut allergy is coming for dinner. You prepare a completely peanut-free dish, but use the same pan that earlier held peanut sauce — even though you washed it with dish soap. What is the appropriate concern?"
+- question: "After a cookie Mo’s lips swell, and his voice gets hoarse. His epinephrine is in his bag. What is right?"
   type: multiple-choice
   options:
-    - "No concern — soap removes allergen proteins effectively"
-    - "No concern — cooking temperatures destroy peanut allergens"
-    - "Serious concern — trace residue can remain and trigger anaphylaxis"
-    - "Minor concern — small amounts are usually tolerated by allergy sufferers"
-  answer: 2
-  explanation: "For people with true food allergies, even trace amounts of the allergen protein can trigger anaphylaxis — a systemic, potentially fatal immune response. Standard dish washing may not remove all protein residue from pans. This is cross-contamination, and it requires the same diligence as avoiding the allergen in ingredients: separate pans, utensils, and prep surfaces. Option D reflects the most dangerous misconception — there is no 'safe small amount' for severe allergy sufferers."
-
-- question: "What is the most important difference between a food allergy and a food intolerance?"
-  type: multiple-choice
-  options:
-    - "Allergies cause more severe digestive symptoms than intolerances"
-    - "Allergies involve the immune system and can be life-threatening; intolerances cause digestive discomfort but are not dangerous in the same way"
-    - "Intolerances require avoiding more foods than allergies"
-    - "Allergies develop in childhood; intolerances develop later in life"
+  - "Let him rest and see if it gets better"
+  - "Epinephrine at once, then call 911"
+  - "Give him an allergy pill and water"
+  - "Walk him home to his parents"
   answer: 1
-  explanation: "The critical distinction is immune system involvement. Food allergies trigger an immune response to a specific protein; reactions can escalate to anaphylaxis within minutes. Food intolerances (like lactose intolerance) involve the digestive system's inability to process a component — they cause cramping and bloating but are not life-threatening. This distinction determines the level of caution required: an intolerance might tolerate small amounts; an allergy might not."
+  explanation: "These are signs of a severe reaction, and minutes count. Shout for a grown-up and stay with him. If none is near, call 911 yourself. Mo lies down, or sits up if breathing is hard. He goes to the hospital even if he feels better."
 
-- question: "For a person with a true food allergy, even trace amounts of the allergen — too small to taste — can trigger a life-threatening reaction."
-  type: true-false
-  answer: true
-  explanation: "The immune system can detect and react to very small quantities of allergen protein. There is no reliably safe 'small amount' for people with severe allergies. This is why cross-contamination protocols exist and why 'may contain traces of' warnings on food labels are taken seriously by allergy sufferers."
+- question: "Tess gets a bloated stomach from milk, and half a glass does her no harm. Theo’s throat swells from a drop of milk. What is the difference?"
+  type: multiple-choice
+  options:
+  - "Tess has the stronger allergy"
+  - "Both have the same trouble"
+  - "Theo has an allergy, Tess has none"
+  - "Theo digests milk sugar quite badly"
+  answer: 2
+  explanation: "Theo’s immune system reacts to milk. Tess digests milk sugar badly. For Theo a drop can be dangerous."
 
-- question: "A product labeled 'gluten-free' is automatically healthier for everyone and safe for all people with celiac disease."
+- question: "If somebody feels better after epinephrine, they no longer need to go to the hospital."
   type: true-false
   answer: false
-  explanation: "Two misconceptions here. First, gluten-free products often contain more sugar, fat, and processed ingredients to compensate for the texture and flavor that gluten provides — so they are not inherently healthier for people without celiac disease. Second, even certified gluten-free products require care for celiac patients because manufacturing cross-contamination can still introduce trace amounts, and celiac is a medical condition where even small exposures cause intestinal damage."
+  explanation: "The reaction can come back hours later. So 911 is called and the person goes to the hospital all the same."
 
-- question: "Why does preventing cross-contamination require the same level of diligence as ensuring an allergen is absent from the ingredients themselves?"
+- question: "Celiac disease is not an allergy, and still a trace of gluten counts."
+  type: true-false
+  answer: true
+  explanation: "Gluten damages the small intestine, also when the person feels nothing. It is in wheat, barley and rye."
+
+- question: "At a party a friend says, “No, thank you, I do not eat that.” What do you say, and what do you not ask?"
   type: short-answer
-  answer: "Because food allergies are immune responses to proteins, and even trace quantities of the allergen protein — left on a cutting board, knife, or pan — are enough to trigger a reaction. The immune system does not require a 'dose' the way digestive intolerances often do. Cross-contamination can transfer enough protein to cause anaphylaxis, making it just as dangerous as serving a dish that directly contains the allergen."
-  explanation: "This point is often missed by well-meaning cooks who focus only on ingredient lists. Understanding the mechanism — immune response to trace protein, not just dietary quantity — explains why separate equipment and thorough sanitation are required. It also explains why restaurant kitchens use color-coded cutting boards and designated allergen-free prep areas."
+  answer: "I say, “All right. Is there something here that you like?” I do not ask in front of everyone why, and I do not talk them into it."
+  explanation: "It may be an allergy, an illness, faith or belief. In each case a friendly offer helps, and the friend decides what to tell."
 ```
 
 ## Explainer
 
-From reading nutrition labels, you already know how to scan ingredient lists for what's inside a packaged food. That skill becomes critical when someone at the table has a food allergy. The most important distinction to understand is the difference between an **allergy** and an **intolerance**. An allergy is an immune system response to a specific protein: the body identifies it as a threat and mounts a defense reaction that can escalate to **anaphylaxis** — a systemic, potentially fatal response involving throat swelling, airway constriction, and cardiovascular collapse — within minutes of exposure. A **food intolerance**, like lactose intolerance, causes digestive discomfort (cramping, bloating) but does not involve the immune system and is not life-threatening in the same way. When cooking for someone with a true allergy, the safety standard is categorically higher.
+Three people say no to a glass of milk. Theo would be in danger. Tess would get a stomachache. Lou is vegan. From the outside it is the same word.
 
-The **Big Nine allergens** — milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, and sesame — account for the vast majority of serious reactions and are legally required to appear on U.S. food labels. But they hide under many names, and this is where label-reading fluency pays off. Dairy appears as whey, casein, lactalbumin, and ghee. Soy appears as hydrolyzed vegetable protein, textured soy protein, and miso. Wheat appears as semolina, spelt, farro, kamut, bulgur, and durum. Scanning for "contains: milk" at the bottom of a label is a good first step, but full safety requires reading every ingredient individually, because minor ingredients and flavorings often carry hidden allergens.
+An allergy means that the immune system, the body’s defense, takes a protein in a food for an enemy. The signs can be hives, swelling, vomiting, hard breathing or faintness. It can go fast. In the US about 1 in 13 children has a food allergy.
 
-**Cross-contamination** is equally important to allergen presence in ingredients. A dish that contains no allergen ingredients can still trigger a reaction if it was prepared on a surface, with utensils, or in oil that previously contacted an allergen. In practice this means using separate cutting boards, washing hands thoroughly between handling different foods, and using fresh cooking oil if a previous batch fried something containing the allergen. A person with a peanut allergy can react to trace residue left on a knife that touched peanut butter an hour earlier. Restaurants use color-coded cutting boards and designated prep areas for exactly this reason.
+There are nine major allergens in the US: milk, eggs, fish, shellfish such as shrimp, tree nuts, peanuts, wheat, soybeans and sesame. Packaged food has to name them, in the list or after the word “Contains.” The note “may contain” is voluntary.
 
-Beyond allergies, dietary restrictions follow their own logic. **Celiac disease** is an autoimmune condition triggered by gluten (a protein in wheat, barley, and rye) — even small amounts cause intestinal damage over time, so "gluten-free" for celiac patients is a medical requirement, not a preference. **Vegetarian and vegan** diets exclude animal products to varying degrees (vegetarian avoids meat; vegan avoids all animal-derived ingredients including dairy, eggs, and honey). **Halal** and **kosher** are religious dietary frameworks with rules about permitted foods, slaughter methods, and food pairings. When adapting a recipe for any of these, the reliable approach is to understand the underlying principle — what's excluded and why — so you can evaluate substitutions correctly rather than guessing. A recipe substitution that works for a dairy intolerance might still contain casein and be unsafe for someone with a milk allergy.
+Some reasons are not allergies. In celiac disease, gluten from wheat, barley and rye damages the small intestine, so traces count. Trouble with milk sugar is unpleasant and very common in the world.
+
+Faith and belief are reasons too: halal, kosher, the Jains’ rule not to harm living things, vegetarian and vegan. None of these is better than another, and none is worse.
+
+Here is one example from start to end. Mo has an allergy to cashews and is invited to your home.
+
+Before the visit, the parents talk. Mo brings both injectors. A grown-up reads each label with Mo, cooks, and uses a clean board. Then at the table his lips swell all the same.
+
+Step 1: shout for a grown-up, and stay with Mo.
+Step 2: use epinephrine at once. Mo, a grown-up or somebody trained gives it.
+Step 3: call 911. If no grown-up is near, you call.
+Step 4: Mo lies down, or sits up if breathing is hard. He does not walk.
+Step 5: if he is no better after 5 minutes, use the second dose.
+Step 6: he goes to the hospital, even if he feels fine.
+
+An allergy pill replaces none of this.
+
+Nobody tests an allergy at the table. Whoever hides food in somebody’s meal puts a life in danger.
+
+A trace on a knife or a board is enough. This is called cross-contact. Soap and water removes it, and wiping does not.

@@ -1,0 +1,917 @@
+{
+ "topic": "argument-from-authority",
+ "learner": "self",
+ "understand": {
+  "may": "nobody can check everything; to lean on people who know is sensible",
+  "four": "four questions: Who is it, by name? Does this person know this very field? What exactly was said? Do others who know the field agree?",
+  "field": "knowledge in one field does not reach into the next: a famous swimmer knows swimming, not tooth care",
+  "degree": "an expert makes a claim more likely; an expert does not make it certain; the reasons behind it count",
+  "split": "when experts of the same field disagree, one of them alone settles nothing; say that they disagree and why",
+  "pay": "money from somebody who gains does not prove a claim false; it is a reason to look for a second, independent source",
+  "words": "words change on the way: “may help some people” becomes “helps”",
+  "name": "the Latin name for the mistake is ad verecundiam: an appeal to somebody who is no authority here"
+ },
+ "can": {
+  "fits": {
+   "claim": "recognize",
+   "does": "sorts appeals to authority by where they fail"
+  },
+  "conclude": {
+   "claim": "explain",
+   "does": "says what may be concluded, and what to ask next"
+  },
+  "bring": {
+   "claim": "produce",
+   "does": "introduces an expert in a text of one’s own"
+  },
+  "cross": {
+   "claim": "transfer",
+   "does": "questions an appeal and finds a better source"
+  }
+ },
+ "errors": {
+  "trusts-the-title": {
+   "looks": "thinks the appeal is good",
+   "suggests": "there is a title, a name or a white coat",
+   "next": "Ask: a title in what? And what was really said?"
+  },
+  "sees-the-wrong-field": {
+   "looks": "thinks the field is wrong",
+   "suggests": "the claim seems strange",
+   "next": "Compare the field with the claim: does it belong there?"
+  },
+  "sees-nobody-named": {
+   "looks": "thinks no one is named",
+   "suggests": "the name is unknown to you",
+   "next": "Look again: could you find this person or office?"
+  },
+  "sees-changed-words": {
+   "looks": "thinks the words were changed",
+   "suggests": "one often hears that",
+   "next": "Lay the two sentences side by side: is there a second one at all?"
+  },
+  "takes-it-as-proof": {
+   "looks": "concludes that it is certain",
+   "suggests": "an expert has said it",
+   "next": "Ask how sure the expert was, and what the reasons are."
+  },
+  "throws-it-away": {
+   "looks": "concludes that it is worthless",
+   "suggests": "no expert knows everything",
+   "next": "A good source makes a claim more likely. That is worth something."
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-fail",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "holds",
+    "groups": {
+     "k": "It holds: named, right field, words kept",
+     "f": "Wrong field: the person knows something else",
+     "n": "Nobody to ask: no name, no place",
+     "v": "Words changed: the source said less or something else"
+    },
+    "items": [
+     {
+      "t": "Dr. Lena Ruiz, who has studied owls for 20 years, says that owls turn their heads very far. So they probably do.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Dr. Lena Ruiz, who has studied owls for 20 years, says that this bank is safe. So let us save there.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Scientists have found out that owls are the wisest of all birds.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Dr. Ruiz wrote, “Some owls hunt by day.” So, as Dr. Ruiz says, owls hunt by day.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "The town’s bridge office, which checks the bridge each year, says that it can carry two trucks. We let two trucks cross.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Tom Berg, three-time chess champion, says that this bridge is strong. We let the trucks cross.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Somebody who really knows about bridges said that it will hold.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The bridge office wrote, “It can carry two trucks if they drive slowly.” So the office allows two trucks at any speed.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "The singer Mira Vale brushes with this toothpaste, so it must be the best for teeth.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The dentist Omar Aziz looked at my teeth and advised a softer brush. I will buy one.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Nine of ten dentists recommend it, says the box, and no more than that.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Dr. Aziz said, “A softer brush may help you.” The ad says, “Dr. Aziz: this brush helps everyone.”",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "Studies show that people who hum are happier.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Professor Adu, who teaches Roman history, says that humming makes the heart healthy.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Professor Adu, who teaches Roman history, says that this coin is probably Roman. The label now says “probably Roman.”",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Professor Adu said, “The coin is probably Roman.” The label now says, “Roman, proven by Professor Adu.”",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "My coach, who won medals in rowing, says that this medicine is right for my cold.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The pharmacist read my list of medicines and said that these two should not be taken together. I will ask my doctor before I take them.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Doctors everywhere swear by this tea.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The study printed on the box says that the tea was tested on 12 people and that more tests are needed. The front of the box says, “Tested and confirmed.”",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "The weather office gives an 80 percent chance of rain. I will take an umbrella.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "Paul Reyes, who plays a weather expert in a series, says that it will stay dry.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "They say that it will rain on Sunday.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The weather office says, “A 30 percent chance of rain.” My uncle says, “The office promises a dry day.”",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "Henrik Dahl, who builds cars, says how one should bring up children.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The maker of the lamp writes in the manual that it takes a bulb of up to 40 watts. I buy one of 40 watts.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "It has been proven many times that cats bring luck.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The vet said, “Your cat is a little heavy.” My brother says, “The vet said that our cat is dangerously ill.”",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     },
+     {
+      "t": "Ivy Chen, the best speller in the state, says that our roof needs no repairs.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "k": "trusts-the-title",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The roofer who climbed up says that three tiles are broken, and she took photos. We order three tiles.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "A leading expert, whose name we may not give, calls our roof paint the best in the world.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "v": "sees-changed-words"
+      }
+     },
+     {
+      "t": "The roofer wrote, “The roof will last another year, perhaps two.” The seller says, “The roofer gives it many years.”",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "k": "trusts-the-title",
+       "f": "sees-the-wrong-field",
+       "n": "sees-nobody-named"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows",
+   "can": "conclude",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "follows",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A bird expert says that the nest is a blackbird’s. She saw one photo.",
+      "a": "It is probably a blackbird’s; a second photo would help.",
+      "no": {
+       "It is certainly a blackbird’s, for she is an expert on all birds.": "takes-it-as-proof",
+       "Her word is worth nothing, since she saw only a photo.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two doctors who know the same illness advise different things.",
+      "a": "The question is open; ask each one for the reasons.",
+      "no": {
+       "The one with more years at work must be right in this case.": "takes-it-as-proof",
+       "Doctors do not know anything about this illness.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Nearly all people who study old ships say that this wreck is Dutch. One says that it is not.",
+      "a": "Nearly all say it is Dutch; one disagrees, for this reason: …",
+      "no": {
+       "Nobody knows, for the experts are fighting with each other about it.": "throws-it-away",
+       "It is Dutch, and the one who disagrees is surely no expert at all.": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A nutrition expert praises a cereal. The maker of the cereal pays her.",
+      "a": "Look for a source that is not paid by the maker.",
+      "no": {
+       "Conclude that the cereal is certainly bad for you.": "throws-it-away",
+       "Believe her, since she knows more than you.": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A web page says, “As Einstein said, …” and gives no book or letter.",
+      "a": "Where did he say or write it?",
+      "no": {
+       "How can one doubt such a great mind?": "takes-it-as-proof",
+       "Was Einstein right about anything?": "throws-it-away"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Suppose a real letter turned up in which Einstein tells how to cook eggs.",
+      "a": "He said it; on eggs, a cook is the better source.",
+      "no": {
+       "It must be true, for he was a genius in physics.": "takes-it-as-proof",
+       "It must be false, for he was no cook at all.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Your math teacher makes a mistake on the board and corrects it.",
+      "a": "Those who know a field can be wrong and can check it.",
+      "no": {
+       "A math teacher is no better a source on math than you.": "throws-it-away",
+       "The first version must have been right, too.": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A friend says, “My aunt is a pilot, and she says that flying at night is safe.”",
+      "a": "what exactly she said, and about which flights",
+      "no": {
+       "why it is always aunts who are asked about such things": "throws-it-away",
+       "nothing more, since she is a pilot": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Dr. Kim says so.” You find out that Dr. Kim is a doctor of music.",
+      "a": "The title does not help this claim.",
+      "no": {
+       "The claim is right, as a doctor said it.": "takes-it-as-proof",
+       "The claim is false, as Dr. Kim is a musician.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An old book by a great scientist says something that later tests have shown to be wrong.",
+      "a": "the later tests",
+      "no": {
+       "the name of the great scientist": "takes-it-as-proof",
+       "neither, since all of it can change": "throws-it-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You are asked, “Why do you believe that the earth is round?” You say, “My teacher says so.”",
+      "a": "one of the reasons that your teacher gave",
+      "no": {
+       "the name of a second, more famous teacher": "takes-it-as-proof",
+       "the remark that one can never know": "throws-it-away"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A toy store writes, “Recommended by educators.”",
+      "a": "Which ones, and who asked them?",
+      "no": {
+       "How many of these toys should I buy?": "takes-it-as-proof",
+       "Do educators ever play?": "throws-it-away"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A lawyer explains what a certain law says. A second lawyer explains it the same way.",
+      "a": "You can rely on it more than on one alone.",
+      "no": {
+       "It is now certain and will never change.": "takes-it-as-proof",
+       "Two are no better than one, as both are lawyers.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three web pages say the same thing. All three copied it from the same page.",
+      "a": "one",
+      "no": {
+       "three, and that is plenty": "takes-it-as-proof",
+       "none, for web pages are never sources": "throws-it-away"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A chatbot writes, “According to Professor Hale of the Sea Institute, …” You find neither of them.",
+      "a": "Leave it out unless you find the source yourself.",
+      "no": {
+       "Use it, since a professor and an institute are named.": "takes-it-as-proof",
+       "Conclude that the claim itself must be false.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The study was done with 15 students. The article says, “Humans sleep better with socks.”",
+      "a": "In this study, 15 students slept better with socks.",
+      "no": {
+       "Humans sleep better with socks; it was a study.": "takes-it-as-proof",
+       "Socks have nothing to do with sleep at all.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A mountain guide says, “Don’t go up today.” You see blue sky.",
+      "a": "Stay down, and ask the guide for the reason.",
+      "no": {
+       "Go up, for you can see the sky yourself.": "throws-it-away",
+       "Never go up again, on any other day.": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“My grandfather has always done it like this.” The matter is how to prune his own apple tree.",
+      "a": "quite a lot, for he has seen this tree for decades",
+      "no": {
+       "nothing, for he has no degree in tree care": "throws-it-away",
+       "everything, for all trees everywhere": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A grandfather has pruned his own apple tree for decades. Now he tells how to prune trees in the desert, where he has never been.",
+      "a": "To trees like his own, but not to the desert.",
+      "no": {
+       "To every tree, since a tree is a tree.": "takes-it-as-proof",
+       "Not even to his own apple tree.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An expert says, “I don’t know; this has not been studied.”",
+      "a": "that nobody can give you a sure answer yet",
+      "no": {
+       "that this person is not an expert after all": "throws-it-away",
+       "that the thing does not exist": "takes-it-as-proof"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A poster shows a man in a white coat beside a sofa.",
+      "a": "nothing about the sofa",
+      "no": {
+       "that the sofa is good for your back": "takes-it-as-proof",
+       "that the sofa is bad for your back": "throws-it-away"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want to know whether an old coin is worth much. A book by a coin expert has a picture like it.",
+      "a": "Let somebody who knows coins look at the real one.",
+      "no": {
+       "Sell it for a high price, since the book was written by an expert.": "takes-it-as-proof",
+       "Throw it away, since books are often wrong.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Somebody says, “You are twelve, so you can’t be right about this map.”",
+      "a": "look at the map",
+      "no": {
+       "ask somebody who is thirteen": "takes-it-as-proof",
+       "say that maps are always wrong": "throws-it-away"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A famous writer says, “This is a good sentence.” Another famous writer calls it bad.",
+      "a": "what each of them points to in the sentence",
+      "no": {
+       "which of them has sold more books up to now": "takes-it-as-proof",
+       "nothing, as it is only taste": "throws-it-away"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Most of my friends think so, and they are smart.”",
+      "a": "No, smart is not the same as knowing this field.",
+      "no": {
+       "Yes, for several smart people make an expert.": "takes-it-as-proof",
+       "Yes, but one must never ask friends.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You quote a historian on the age of a church. Your reader has never heard of her.",
+      "a": "who she is and what she has studied",
+      "no": {
+       "the words “a very great historian”": "takes-it-as-proof",
+       "nothing, for the reader must believe it": "throws-it-away"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The expert said, “It may be a sign of rain.” You write, “It is a sign of rain.”",
+      "a": "made the claim stronger than the source",
+      "no": {
+       "kept the meaning of it and saved a word": "takes-it-as-proof",
+       "proved that the expert was unsure": "throws-it-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The first page you open gives the date 1784, a museum’s page gives 1786.",
+      "a": "See what each one bases its date on.",
+      "no": {
+       "Take 1784, because it came first.": "takes-it-as-proof",
+       "Give no date, since both must be wrong.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A teacher says, “Believe nobody. Check everything yourself.”",
+      "a": "No one has the time or tools to check everything.",
+      "no": {
+       "It must be right, because a teacher says so.": "takes-it-as-proof",
+       "Checking is of no use, since nothing is certain.": "throws-it-away"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Somebody says, “An expert has said it, so there is nothing left to discuss.”",
+      "a": "“What are the expert’s reasons?”",
+      "no": {
+       "“Then let’s stop here.”": "takes-it-as-proof",
+       "“Experts always lie.”": "throws-it-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bring-in-an-expert",
+   "can": "bring",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Bread dough should rest before it is baked.",
+      "p": "Nora Lindt, a baker for 25 years",
+      "s": "“Most doughs get better if they rest for an hour. Flat breads often don’t need it.”"
+     },
+     {
+      "c": "Our old photo shows the market in summer.",
+      "p": "Dev Shah, who looks after the town’s photo archive",
+      "s": "“The leaves are out and the shade is short, so I would guess June or July.”"
+     },
+     {
+      "c": "Pupils should have a say in the timetable.",
+      "p": "Ruth Amsel, head of a school that tried it for three years",
+      "s": "“Ours came more punctually in the first year. After that we saw no difference.”"
+     },
+     {
+      "c": "The pond needs more shade.",
+      "p": "Dr. Ilse Brandt, who studies ponds",
+      "s": "“In shallow ponds, shade can keep the water cooler. I have not measured yours.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your claim: {c}; an invented expert: {p}; the words: {s}",
+   "ask": "write who the person is and why they know this matter | bring in the words: quote a part or say it in your own words; keep every “most,” “can,” “I would guess” | say in one sentence what they do for your claim, and what they do not show | add a reason that would hold without the expert | check: put your sentence beside the words: have you said more than they did? | write under it: expert invented",
+   "watch": [
+    {
+     "see": "you wrote “proves”",
+     "means": "the words are more careful",
+     "next": "take over the care"
+    },
+    {
+     "see": "you left out the part that does not suit you",
+     "means": "the reader would want to know it",
+     "next": "mention it in half a sentence"
+    },
+    {
+     "see": "the quotation stands alone",
+     "means": "the reader has to guess what for",
+     "next": "add: This means for our …"
+    },
+    {
+     "see": "without the expert nothing is left",
+     "means": "then there is only a name",
+     "next": "look for a reason or an example"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cross-examine",
+   "can": "cross",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Top scientists agree: Nimbolo pillows change your life!”",
+      "w": "a pillow"
+     },
+     {
+      "a": "“I’m not a doctor, but I play one on TV, and I take Vitarumba every morning.”",
+      "w": "a vitamin pill"
+     },
+     {
+      "a": "“World champion Leo Hart: the Zimbolino is the safest scooter on the market.”",
+      "w": "a scooter"
+     },
+     {
+      "a": "“Professor Dr. Dr. Winter has shown that Readrocket doubles your reading speed.”",
+      "w": "a reading course"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the ad (invented): {a}",
+   "ask": "write the four questions: Who? Which field? What exactly was said? Do others agree? | write under each what the ad tells and what it hides | what could still be true about the thing, although the ad gives no good reason? | write down who would be a good source on {w}, and what you would ask them | look at a real ad on paper or on a package and ask the same four questions | check: did you judge the reason and not the person?",
+   "watch": [
+    {
+     "see": "you wrote “it is a lie”",
+     "means": "a bad reason does not make the claim false",
+     "next": "write “not shown”"
+    },
+    {
+     "see": "you trust it because of the title",
+     "means": "a title belongs to a field",
+     "next": "write the field beside it"
+    },
+    {
+     "see": "you find no good source",
+     "means": "think of people who have tested many of them and sell none",
+     "next": "a test magazine, a teacher, a library"
+    },
+    {
+     "see": "you would now believe nobody",
+     "means": "then you would have to test all pillows yourself",
+     "next": "say whom you would trust, and in what"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "checking a web page step by step": "finding-and-evaluating-sources",
+  "other weak reasons": "logical-fallacies-recognition",
+  "real disputes about vaccines and climate": "taken off the page"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/fallacies/",
+  "sayings wrongly given to Einstein are common: from memory",
+  "all people, ads and studies invented; plain reasoning"
+ ],
+ "lines": {
+  "holds": "All people here are invented. Somebody leans on an authority. What do you find? Tap one. Then tap the check mark.",
+  "holds.k": "one could find the source, it knows this very matter, and the claim says no more than the source",
+  "holds.f": "the person is named and knows a lot, but not about this",
+  "holds.n": "one cannot find out who has said it",
+  "holds.v": "the claim says more than, or something other than, the words of the source",
+  "holds.k1": "Owls are her field, and “probably” leaves room.",
+  "holds.f1": "Owls are not banks.",
+  "holds.n1": "Which scientists, where, when?",
+  "holds.v1": "“Some” has been lost.",
+  "holds.k2": "It knows this bridge.",
+  "holds.f2": "Chess says nothing about bridges.",
+  "holds.n2": "Who?",
+  "holds.v2": "The condition has gone.",
+  "holds.f3": "Singing is not dentistry.",
+  "holds.k3": "His field, my teeth, his words.",
+  "holds.n3": "Which ten, who asked them?",
+  "holds.v3": "“May” and “you” are gone.",
+  "holds.n4": "No study is named.",
+  "holds.f4": "Hearts are not Roman history.",
+  "holds.k4": "The field fits and the “probably” was kept.",
+  "holds.v4": "Probable has become proven.",
+  "holds.f5": "Rowing medals do not teach medicine.",
+  "holds.k5": "Medicines are this person’s field, and the next step fits.",
+  "holds.n5": "No doctor is named.",
+  "holds.v5": "The need for more tests has been dropped.",
+  "holds.k6": "It knows the weather, and nothing is claimed as certain.",
+  "holds.f6": "Playing one is not being one.",
+  "holds.n6": "Who are “they”?",
+  "holds.v6": "Thirty percent is no promise.",
+  "holds.f7": "Cars are no school for that.",
+  "holds.k7": "The maker knows its lamp, and 40 is within the words.",
+  "holds.n7": "By whom?",
+  "holds.v7": "A little heavy has become ill.",
+  "holds.f8": "Spelling does not teach about roofs.",
+  "holds.k8": "Field, look, and proof fit.",
+  "holds.n8": "One cannot ask or check.",
+  "holds.v8": "One or two are not many.",
+  "follows.i1": "What may you conclude, or what do you ask next?",
+  "follows.i1.why": "Her field makes it likely, and one photo keeps it from being certain.",
+  "follows.i2": "What do you conclude?",
+  "follows.i2.why": "Where experts disagree, one name settles nothing.",
+  "follows.i3": "What is a fair way to report this?",
+  "follows.i3.why": "It gives both, with their weight.",
+  "follows.i4": "What do you do?",
+  "follows.i4.why": "Pay does not make it false, but it is a reason to check.",
+  "follows.i5": "What do you ask first?",
+  "follows.i5.why": "A famous name alone does not show that these words are real.",
+  "follows.i6": "What would follow? Tap one. Then tap the check mark.",
+  "follows.i6.why": "The field is another one. What he says may still be right for other reasons.",
+  "follows.i7": "What does this show?",
+  "follows.i7.why": "That is why reasons and checking count more than the title.",
+  "follows.i8": "What would you want to know?",
+  "follows.i8.why": "The field fits. The words have come through a second mouth.",
+  "follows.i9": "The claim is about vitamins. What do you conclude?",
+  "follows.i9.why": "“Doctor” is a degree in many fields. The claim is still open.",
+  "follows.i10": "What counts today?",
+  "follows.i10.why": "A name does not outlast a better test.",
+  "follows.i11": "What would make your answer stronger?",
+  "follows.i11.why": "Ships vanish from the bottom up, for example. Then anybody can think along.",
+  "follows.i12": "What is the best next question?",
+  "follows.i12.why": "With an answer one could find out what they said.",
+  "follows.i13": "What may you conclude?",
+  "follows.i13.why": "Agreement within the field adds weight.",
+  "follows.i14": "How many sources do you have?",
+  "follows.i14.why": "Copies add no weight. Go to the first page.",
+  "follows.i15": "What do you do?",
+  "follows.i15.why": "Such programs can invent names. The claim may be true or not; this gives no support.",
+  "follows.i16": "What may you conclude?",
+  "follows.i16.why": "The claim should be as big as the study.",
+  "follows.i17": "What is wise?",
+  "follows.i17.why": "The guide knows signs that you do not see. The word counts for today.",
+  "follows.i18": "What is this worth?",
+  "follows.i18.why": "Experience with this very tree is knowledge, too. For other trees one asks again.",
+  "follows.i19": "How far does his experience reach? Tap one. Then tap the check mark.",
+  "follows.i19.why": "The person is the same, but the field has changed.",
+  "follows.i20": "What does this tell you?",
+  "follows.i20.why": "Knowing where knowledge stops belongs to knowing a field.",
+  "follows.i21": "What does the coat prove?",
+  "follows.i21.why": "A coat can be bought. Neither good nor bad follows from it.",
+  "follows.i22": "What do you do?",
+  "follows.i22.why": "The expert spoke about the coin in the picture and has never seen yours.",
+  "follows.i23": "What would be a better way to judge?",
+  "follows.i23.why": "Age is no reason for or against a claim that can be checked.",
+  "follows.i24": "What helps you?",
+  "follows.i24.why": "Reasons can be compared, names cannot.",
+  "follows.i25": "Is that an appeal to an expert?",
+  "follows.i25.why": "They may be right. But their being smart is no evidence for this matter.",
+  "follows.i26": "What do you add?",
+  "follows.i26.why": "Then the reader can judge why she is a good source here.",
+  "follows.i27": "What have you done?",
+  "follows.i27.why": "“May” belongs to what was said.",
+  "follows.i28": "What do you do?",
+  "follows.i28.why": "The museum may have the object. But look at its reason, too.",
+  "follows.i29": "What is the trouble with this advice?",
+  "follows.i29.why": "We need trust, and we need to know whom to trust in what.",
+  "follows.i30": "What do you answer?",
+  "follows.i30.why": "With the reasons, the talk can go on."
+ }
+}

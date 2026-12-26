@@ -23,48 +23,82 @@ status: validated
 # Introduction to Direct Proof
 
 ## Core Idea
-A direct proof establishes the truth of a statement by starting from known facts, definitions, or previously proven results and reasoning forward step by step until the desired conclusion is reached. To prove "If P, then Q" directly, you assume P is true, then use logical steps to show Q must also be true. Each step must follow from previous steps by known rules or definitions — no gaps, no hand-waving, no "it is obvious." Direct proof is the most straightforward proof strategy and the one you should try first.
+Odd plus odd is even: try it as often as you like, and it works. But how do you know that it works for all odd numbers? A direct proof starts from what is given. It goes on in steps that each have a reason, and it ends at the claim. With letters, it speaks about all numbers at once.
 
 ## How It's Best Learned
-Start with simple numerical proofs: "Prove that the sum of two even numbers is even." Define even: n is even if n = 2k for some integer k. Let a = 2j and b = 2k. Then a + b = 2j + 2k = 2(j + k), which is 2 times an integer, hence even. Walk through each step explicitly. Then have students write their own proofs for similar claims. Emphasize that every step must be justified — writing "so clearly..." without justification is not acceptable.
+1. Choose a claim: the sum of two odd numbers is even.
+
+2. Try three examples, and write “not a proof” beside them.
+
+3. Lay two odd numbers out in dots, in pairs. What is left over? What happens to the leftovers?
+
+4. Write it with letters: a = 2j + 1 and b = 2k + 1. Here j and k are whole numbers.
+
+5. Add them: a + b = 2j + 2k + 2 = 2(j + k + 1).
+
+6. Ask at each line: why may I write this?
+
+7. Cover it up and write it again from memory.
+
+If you get stuck, write the form you need at the end, such as 2 × (…). Then work toward it.
 
 ## Common Misconceptions
-- Thinking a proof can start from what you want to prove. A direct proof starts from what you know (the hypothesis) and works toward the conclusion, not the other way around.
-- Believing that checking examples constitutes a proof. Showing that 2 + 4 = 6 is even does not prove that all sums of even numbers are even — you need a general argument.
-- Assuming proofs must be complicated. Many important proofs are just two or three lines of careful reasoning.
+- “A thousand examples are a proof.” They leave all other numbers open. A proof covers them all.
+- “I may start from what I want to show.” Then you have assumed it. Start from the “if” part.
+- “For two even numbers I write 2k and 2k.” Then both are equal. Take 2j and 2k.
+- “A proof is long and hard.” Some take one line: 6k = 3 × 2k.
+- “It is obvious.” That is no reason. Say what makes it so.
 
 ## Questions
 
 ```yaml
-- question: "To prove 'If n is an odd integer, then n² is odd' by direct proof, what should you assume?"
+- question: "You want to prove: if n is odd, then n × n is odd. What do you start from?"
   type: multiple-choice
   options:
-    - "Assume n² is odd"
-    - "Assume n is an odd integer"
-    - "Assume n² is even"
-    - "Assume n is an even integer"
+    - "n × n is odd"
+    - "n is odd"
+    - "n × n is even"
+    - "n is even"
   answer: 1
-  explanation: "In a direct proof of 'If P, then Q,' you assume P (the hypothesis) and derive Q (the conclusion). Here P is 'n is an odd integer,' so you assume that and work toward showing n² is odd. Starting from the conclusion (option A) would be working backwards; starting from the negation (options C, D) would be a different proof strategy."
+  explanation: "You start from the “if” part and work toward the “then” part. If you start from “n × n is odd,” you have assumed what you wanted to show."
 
-- question: "A direct proof of a statement about all even numbers can be completed by checking the first 100 even numbers."
+- question: "If a claim has been checked for the first 100 even numbers, it is proved for all even numbers."
   type: true-false
   answer: false
-  explanation: "Checking specific cases is testing, not proving. A direct proof must work for ALL even numbers simultaneously. You achieve this by using the definition (an even number is 2k for some integer k) and reasoning with the variable k, which represents any integer. The proof then covers every even number at once, not just the ones you checked."
+  explanation: "Number 101 and all that follow are still open. With n = 2k you speak about every even number at once."
 
-- question: "Write a direct proof that the product of two odd numbers is odd."
+- question: "Prove: the product of two odd numbers is odd."
   type: short-answer
-  answer: "Let a and b be odd. By definition, a = 2j + 1 and b = 2k + 1 for some integers j and k. Then ab = (2j+1)(2k+1) = 4jk + 2j + 2k + 1 = 2(2jk + j + k) + 1. Since 2jk + j + k is an integer, ab has the form 2m + 1, so ab is odd."
-  explanation: "The proof follows the direct proof template: assume the hypothesis (a and b are odd), unpack the definition (write each as 2·integer + 1), perform algebra, and show the result matches the definition of the conclusion (the product has the form 2·integer + 1, hence odd). Every step is justified and no cases are left uncovered."
+  answer: "Let a = 2j + 1 and b = 2k + 1, with j and k whole numbers. Then a × b = 4jk + 2j + 2k + 1 = 2(2jk + j + k) + 1. This is twice a whole number and one more, so it is odd."
+  explanation: "Check your own proof: two different letters? all four parts when multiplying out? the form 2 × (...) + 1 at the end? A test with numbers: j = 1 and k = 2 give 3 × 5 = 15, and 2 × (4 + 1 + 2) + 1 = 15."
 ```
 
 ## Explainer
 
-A direct proof is the most natural form of mathematical reasoning: you start from what you know and work forward to what you want to show. The strategy is simple in principle — assume the hypothesis, apply definitions and known facts, and arrive at the conclusion. The challenge is in the execution: every step must be justified, and the chain of reasoning must be complete.
+Look at these: 3 + 5 = 8, 7 + 7 = 14 and 21 + 9 = 30. Odd plus odd seems to be even. Is it always? You cannot try them all, since there are endlessly many. So you need a reason that fits every odd number.
 
-Consider a claim like "the sum of two even numbers is even." A direct proof begins by unpacking definitions. What does "even" mean? An integer n is even if n = 2k for some integer k. So let a and b be even: a = 2j and b = 2k for integers j and k. Now compute: a + b = 2j + 2k = 2(j + k). Since j + k is an integer, a + b is 2 times an integer, which means a + b is even. Done.
+First use dots. Lay out an odd number in pairs. One dot is left over, or else the number would be even. Do the same with a second odd number. Again one dot is left over.
 
-Notice what happened: you did not check any specific numbers. You did not verify that 2 + 4 = 6 is even, or that 10 + 14 = 24 is even. Instead, you used variables (j and k) that represent any integers, so the proof covers every possible pair of even numbers simultaneously. This is the leap from inductive reasoning (checking cases) to deductive proof (covering all cases at once), and it is exactly what makes the direct proof strategy so powerful.
+Now push them together. The two leftover dots make a pair, and nothing is left. It does not matter how many pairs there were. That is a proof.
 
-The structure of a direct proof of "If P, then Q" always follows the same skeleton. Step 1: Assume P. Step 2: Unpack definitions and known facts. Step 3: Reason forward using algebra, logic, or previously proven results. Step 4: Arrive at Q. The proof is complete when you have shown that Q is an unavoidable consequence of P, with no gaps in the reasoning.
+Now use letters. What does “odd” mean? An odd number is twice a whole number and one more.
 
-A common mistake is to start from the conclusion and work backward. If you are trying to prove "If n is odd, then n² is odd," you should not begin with "n² is odd" and try to derive that n is odd — that would be proving the converse, which is a different statement. Always start from the hypothesis and reason toward the conclusion. There are proof techniques (like proof by contradiction) that start differently, but in a direct proof, the direction is always forward from hypothesis to conclusion.
+Here is one example from start to end. The claim: if a and b are odd, then a + b is even.
+
+First, what is given: a = 2j + 1 and b = 2k + 1. Here j and k are whole numbers.
+
+Second, add: a + b = 2j + 1 + 2k + 1.
+
+Third, put the parts together: 2j + 2k + 2.
+
+Fourth, put the 2 in front: 2(j + k + 1).
+
+Fifth, j + k + 1 is a whole number. So a + b is twice a whole number: it is even.
+
+This is called a direct proof. You start from what is given and go straight on to the claim, and each step has a reason.
+
+Why j and k, and not k twice? With k twice, a and b would be the same number, and 3 + 5 would not be covered.
+
+Three things look like proofs and are none. One is many examples. Another is reasoning that starts with “a + b is even”, because this was still to be shown. The third has a step that does not hold: (2k + 1)(2k + 1) = 4k × k + 1. The middle part, 4k, is missing there.
+
+Examples are still worth it. They show you what to believe, and they find mistakes. Put j = 1 and k = 2 into each line of your proof. If a value jumps, look there.

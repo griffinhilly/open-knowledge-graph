@@ -1,0 +1,175 @@
+{
+ "title": "Surface area of prisms",
+ "intro": "You are learning how much material covers a prism.",
+ "errors": {
+  "uses-the-wrong-unit": {
+   "means": "A length runs along one line. You chose a kind of number that does not fit the job.",
+   "next": "Ask whether the job measures along a line, covers or fills."
+  },
+  "takes-a-part-for-the-whole-surface": {
+   "means": "You counted only some of the faces.",
+   "next": "List the faces one by one and tick each off."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "gives-the-square-not-the-side": {
+   "means": "You mixed up a square and its side.",
+   "next": "Ask which length, times itself, gives your number."
+  },
+  "counts-a-face-that-is-not-there": {
+   "means": "You counted a face that is missing or hidden.",
+   "next": "Ask of each face whether you could touch it."
+  },
+  "mixes-up-the-two-heights": {
+   "means": "You mixed up the height of the end triangle and the height of the prism.",
+   "next": "Point to the line that goes from base to base."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "means": "You scaled an area or a volume like a length.",
+   "next": "Count how many lengths are multiplied in the formula."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "mixes-up-volume-and-surface": {
+   "means": "You chose covering or filling, but this job asks for something else.",
+   "next": "Ask: along a line, over a face or into a space?"
+  },
+  "counts-one-part-only": {
+   "means": "You found one side face only.",
+   "next": "Count the faces that are asked for. Then add their areas."
+  }
+ },
+ "tasks": {
+  "all-six-faces": {
+   "title": "All six faces",
+   "about": "This checks that you can find the surface of a box."
+  },
+  "cover-it-or-fill-it": {
+   "title": "Cover it or fill it",
+   "about": "This checks that you can tell covering from filling."
+  },
+  "what-is-it-for": {
+   "title": "What is it for?",
+   "about": "This checks whether a job needs a length, a surface or a volume."
+  },
+  "any-base": {
+   "title": "Any base",
+   "about": "This checks that you can use SA = 2B + P × h and find slips."
+  },
+  "net-of-a-tent": {
+   "title": "The net of a tent",
+   "materials": "paper (tape two sheets if the rectangle is longer than one), a ruler, a sheet corner for right angles, a pencil, round-tip scissors, tape",
+   "setup": "The base is a right triangle with sides {a}, {b} and {c} cm. The prism is {h} cm high.",
+   "say": "1. Sketch all five faces with sizes.\n2. Draw a rectangle {p} by {h} cm. Divide its length into {a}, {b} and {c} cm.\n3. Draw the triangle on the {b} cm piece, above and below, right angle next to the {a} cm piece.\n4. Work out the net's area. Check: {s} square cm.\n5. Cut, fold and tape.\n6. Mark the edges that came together.\n7. Point to each part of SA = 2B + P × h on your solid.",
+   "watch": [
+    {
+     "see": "If one triangle sits the wrong way and does not close:",
+     "means": "Both right angles must lie next to the {a} cm piece, one a mirror of the other.",
+     "next": "Fold it lightly before you cut."
+    },
+    {
+     "see": "If you drew only one triangle:",
+     "means": "A prism has two bases.",
+     "next": "Count the faces of your solid: there are five."
+    },
+    {
+     "see": "If you took the height of the prism from the triangle:",
+     "means": "The {h} cm go from one triangle to the other.",
+     "next": "Stand the prism on a triangle."
+    },
+    {
+     "see": "If your solid closes and the area fits:",
+     "means": "The net shows the formula.",
+     "next": "Say which part changes when the prism is twice as high."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "len": "You want to paint the outside of a solid, or fill it, or run a tape along it. Which kind of number answers this? Tap one. Then tap the check mark.",
+  "len.len": "You measure along a line, so the unit is cm or m.",
+  "len.area": "You cover faces, so the unit is square cm or square m.",
+  "len.vol": "You fill or build a space, so the unit is cubic cm, cubic m or liters.",
+  "pri.i1": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i1.why": "Two bases give 48 and the sides 20 × 5 = 100.",
+  "pri.i2": "How large are its side faces together? Tap one. Then tap the check mark.",
+  "pri.i2.why": "The perimeter is 12, so the sides have 12 × 10 = 120.",
+  "pri.i3": "How large is its whole surface? Tap one. Then tap the check mark.",
+  "pri.i3.why": "Two triangles of 6 and side faces of 120.",
+  "pri.i4": "How many faces does it have? Tap one. Then tap the check mark.",
+  "pri.i4.why": "There are 7 side faces and 2 bases.",
+  "pri.i5": "How many sides does its base have? Tap one. Then tap the check mark.",
+  "pri.i5.why": "Two faces are the bases. The other 6 stand on the sides.",
+  "pri.i6": "How long is the rectangle they make? Tap one. Then tap the check mark.",
+  "pri.i6.why": "Each side of the base gives one piece of its length.",
+  "pri.i7": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i7.why": "A cube has 6 faces of 25 square cm each.",
+  "pri.i8": "How long is its edge? Tap one. Then tap the check mark.",
+  "pri.i8.why": "Each face has 96 ÷ 6 = 16, and 4 × 4 = 16.",
+  "pri.i9": "How much cardboard is it, without overlap? Tap one. Then tap the check mark.",
+  "pri.i9.why": "The bottom is 600 and the four sides are 100 × 10 = 1,000.",
+  "pri.i10": "How large are its four walls together, doors and windows included? Tap one. Then tap the check mark.",
+  "pri.i10.why": "The way around is 18 m, and 18 × 2.5 = 45.",
+  "pri.i11": "Which length do you still need to find all the cloth? Tap one. Then tap the check mark.",
+  "pri.i11.why": "The two triangles need a height. It can be measured, or worked out with a right triangle.",
+  "pri.i12": "Which one belongs in P × h? Tap one. Then tap the check mark.",
+  "pri.i12.why": "Every side face is as high as the prism.",
+  "pri.i13": "What happens to its surface? Tap one. Then tap the check mark.",
+  "pri.i13.why": "The side faces double, the two bases stay.",
+  "pri.i14": "What happens to its surface? Tap one. Then tap the check mark.",
+  "pri.i14.why": "Every face becomes twice as long and twice as wide.",
+  "pri.i15": "How large is the surface of the new box? Tap one. Then tap the check mark.",
+  "pri.i15.why": "Two faces of the 12 are hidden.",
+  "pri.i16": "How does its surface compare with that of the 8 single cubes together? Tap one. Then tap the check mark.",
+  "pri.i16.why": "6 × 4 = 24 to 8 × 6 = 48.",
+  "pri.i17": "Which needs more paper? Tap one. Then tap the check mark.",
+  "pri.i17.why": "A has 2 × 4 + 8 × 16 = 136, and B has 6 × 16 = 96.",
+  "pri.i18": "How much foil covers the three long faces? Tap one. Then tap the check mark.",
+  "pri.i18.why": "The way around is 9 cm, so the foil is 9 × 20 = 180.",
+  "pri.i19": "What shape are its side faces, in general? Tap one. Then tap the check mark.",
+  "pri.i19.why": "Only when the edges stand straight up is every side face a rectangle.",
+  "pri.i20": "For which prisms does it hold with h as the distance between the bases? Tap one. Then tap the check mark.",
+  "pri.i20.why": "On a leaning prism the side faces are not rectangles of height h.",
+  "pri.i21": "How large is its surface? Tap one. Then tap the check mark.",
+  "pri.i21.why": "Two bases give 24 and the sides give 48.",
+  "pri.i22": "How much glass is it? Tap one. Then tap the check mark.",
+  "pri.i22.why": "The bottom is 1,800 and the sides are 180 × 40 = 7,200.",
+  "pri.i23": "Can one such sheet cover the box? Tap one. Then tap the check mark.",
+  "pri.i23.why": "The box has exactly 1,300 square cm. So nothing may overlap, and one sheet can have the wrong shape.",
+  "pri.i24": "How high is the prism? Tap one. Then tap the check mark.",
+  "pri.i24.why": "200 − 80 = 120, and 120 ÷ 24 = 5.",
+  "pri.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i25.why": "The side of 10 belongs to the perimeter, so P is 24 and SA is 168.",
+  "pri.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i26.why": "Half of 5 × 12 is 30, so SA is 60 + 300 = 360.",
+  "pri.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i27.why": "Each face is there twice: 108.",
+  "pri.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pri.i28.why": "The number is right, but a surface has square cm.",
+  "pri.i29": "How large are its side faces together? Tap one. Then tap the check mark.",
+  "pri.i29.why": "The six sides give 6 × 4 × 10 = 240.",
+  "pri.i30": "What happens to the surface of all the wood? Tap one. Then tap the check mark.",
+  "pri.i30.why": "The cut makes one new face on each part. The volume stays."
+ }
+}

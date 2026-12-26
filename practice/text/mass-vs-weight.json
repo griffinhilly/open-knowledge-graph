@@ -1,0 +1,271 @@
+{
+ "title": "Mass and weight",
+ "intro": "You are learning that mass is matter and weight is a pull. You calculate both on several worlds and test claims.",
+ "errors": {
+  "uses-one-row-only": {
+   "means": "Your rule may fit one row only.",
+   "next": "Test it on the other rows."
+  },
+  "runs-it-the-wrong-way": {
+   "means": "You may have gone the wrong way through the table.",
+   "next": "Check which column the question is in."
+  },
+  "looks-down-the-column": {
+   "means": "You may have carried on down the column.",
+   "next": "Divide out by in, within one row."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the row and check."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although weight means multiply.",
+   "next": "Weight = mass × g."
+  },
+  "repeats-a-number": {
+   "means": "You may have given the newtons as kilograms.",
+   "next": "Divide the weight by g."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted g from the weight.",
+   "next": "Mass = weight ÷ g, and g = weight ÷ mass."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where you should divide.",
+   "next": "Mass = weight ÷ g, and g = weight ÷ mass."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Divide the weight by the other number once."
+  },
+  "changes-the-mass": {
+   "means": "You may have changed the mass along with the place.",
+   "next": "No matter was added or taken away."
+  },
+  "mixes-up-mass-and-weight": {
+   "means": "You may have taken a weight for a mass, or a mass for a weight.",
+   "next": "Kilograms tell matter, and newtons tell how hard it is pulled."
+  },
+  "uses-g-of-earth": {
+   "means": "You may have used the g of Earth.",
+   "next": "Use the g of the world where the thing is."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the weight as it was.",
+   "next": "Another world pulls with another strength."
+  },
+  "stops-one-step-early": {
+   "means": "You may have stopped at the mass.",
+   "next": "Now multiply it by the g of the new world."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times off, or more.",
+   "next": "Turn grams into kilograms first."
+  },
+  "mw-as-m": {
+   "means": "It can seem to be about a fixed amount.",
+   "next": "Ask whether the number would differ on the Moon."
+  },
+  "mw-as-w": {
+   "means": "Heavy, light and scales can make one think of weight.",
+   "next": "Ask whether it would stay the same on the Moon."
+  }
+ },
+ "tasks": {
+  "one-table-one-world": {
+   "title": "One table, one world",
+   "about": "Each table is a made-up world. “In” is a mass in kilograms, and “out” is the weight in newtons there. The number that turns in into out is that world’s g. Type the number only."
+  },
+  "newtons-and-kilograms": {
+   "title": "Newtons and kilograms",
+   "about": "This checks that you can work out weight, mass or g, on Earth and elsewhere."
+  },
+  "kilograms-or-newtons": {
+   "title": "Mass or weight?",
+   "about": "This checks that you can tell which sentences are about mass and which about weight."
+  },
+  "kitchen-newtons": {
+   "title": "Grams into newtons",
+   "materials": "{p}; paper and pencil; g in newtons for each kilogram: Earth 10, Moon 1.6, Mars 3.7, Jupiter 23.1",
+   "setup": "Read the grams on the pack and turn them into kilograms: about {m} kg.\nHold the pack still on your flat hand, low above the table. Your hand pushes up just as hard as the pack weighs on Earth.",
+   "say": "1. Work out its weight on Earth, the Moon, Mars and Jupiter.\n2. Compare:\n{r}\n3. Find something at home that weighs on Earth about as much as your pack would on the Moon. Hold it on the other hand.\n4. What would the print on the pack say on the Moon: another number of grams, or the same?\n5. Would the pack last for fewer meals there?",
+   "watch": [
+    {
+     "see": "If you multiply the grams by g:",
+     "means": "Newtons come from kilograms.",
+     "next": "Divide the grams by 1,000 first."
+    },
+    {
+     "see": "If you want to print fewer grams for the Moon:",
+     "means": "The matter in the pack is the same.",
+     "next": "Ask whether any of it went missing."
+    },
+    {
+     "see": "If you say same grams but fewer newtons:",
+     "means": "You have sorted the two words.",
+     "next": "Explain why a balance shows the same on the Moon."
+    }
+   ],
+   "safety": "Use light packs only, held low above the table. Use nothing made of glass.",
+   "values": {
+    "a small full can or a light pack of about 400 g": "a small full can or a light pack of about 400 g",
+    "a pack of about 500 g, such as rice": "a pack of about 500 g, such as rice",
+    "a carton or bag of about 1 kg": "a carton or bag of about 1 kg",
+    "a bar of chocolate or soap of about 100 g": "a bar of chocolate or soap of about 100 g",
+    "a book of about 600 g (weigh it, or take this number)": "a book of about 600 g (weigh it, or take this number)",
+    "4 N on Earth, 0.64 N on the Moon, 1.48 N on Mars, 9.24 N on Jupiter": "4 N on Earth, 0.64 N on the Moon, 1.48 N on Mars, 9.24 N on Jupiter.",
+    "5 N on Earth, 0.8 N on the Moon, 1.85 N on Mars, 11.55 N on Jupiter": "5 N on Earth, 0.8 N on the Moon, 1.85 N on Mars, 11.55 N on Jupiter.",
+    "10 N on Earth, 1.6 N on the Moon, 3.7 N on Mars, 23.1 N on Jupiter": "10 N on Earth, 1.6 N on the Moon, 3.7 N on Mars, 23.1 N on Jupiter.",
+    "1 N on Earth, 0.16 N on the Moon, 0.37 N on Mars, 2.31 N on Jupiter": "1 N on Earth, 0.16 N on the Moon, 0.37 N on Mars, 2.31 N on Jupiter.",
+    "6 N on Earth, 0.96 N on the Moon, 2.22 N on Mars, 13.86 N on Jupiter": "6 N on Earth, 0.96 N on the Moon, 2.22 N on Mars, 13.86 N on Jupiter.",
+    "0.4": "0.4",
+    "0.5": "0.5",
+    "1": "1",
+    "0.1": "0.1",
+    "0.6": "0.6"
+   }
+  },
+  "mend-the-weight-claim": {
+   "title": "Mend the weight claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word is wrong: mass or weight?\n2. Compare:\n{e}\n3. Say it so that a physicist would agree.\n4. Why do people get along with “it weighs 2 kilograms” in a shop? All shops stand on the same planet.",
+   "watch": [
+    {
+     "see": "If you say that nobody talks like that:",
+     "means": "Daily talk is fine in a shop, but sums with forces need exact words.",
+     "next": "Ask which unit the answer needs."
+    },
+    {
+     "see": "If you think no weight on the scale means no gravity:",
+     "means": "The scale only shows how hard you press on it.",
+     "next": "Think of a scale that falls together with the thing on it."
+    },
+    {
+     "see": "If you can say what would change on another planet:",
+     "means": "You are using the difference.",
+     "next": "Invent a planet and give its g."
+    }
+   ],
+   "values": {
+    "the weight drops to about one sixth; 60 kg stay 60 kg: 600 N on Earth, 96 N on the Moon": "Only the weight drops, to about one sixth. 60 kg stay 60 kg: 600 N on Earth, 96 N on the Moon.",
+    "gravity there is still about nine tenths as strong; station and people fall together round Earth, so nobody presses on the floor": "Gravity there is still about nine tenths as strong. Station and people fall round Earth together, so nobody presses on the floor.",
+    "a mass of 20 kg is pulled with 20 × 10 = 200 N": "A mass of 20 kg is pulled with 20 × 10 = 200 N.",
+    "it has no weight to feel, but all its mass: the same push gives it a smaller acceleration": "You feel no weight, but it keeps all its mass. The same push gives it a smaller acceleration.",
+    "it feels newtons and turns them into grams with the g of Earth; on Mars it would show about 3.7 / 9.8 of the true grams, 380 g for 1,000 g": "It feels newtons and turns them into grams with Earth’s g. On Mars it would show about 380 g for 1,000 g.",
+    "On the Moon you lose five sixths of your mass.": "On the Moon you lose five sixths of your mass.",
+    "In a space station there is no gravity, so people float.": "In a space station there is no gravity, so people float.",
+    "This sack weighs 20 kg, so the rope must hold 20 N.": "This sack weighs 20 kg, so the rope must hold 20 N.",
+    "A heavy crate that floats in space can be pushed as easily as an empty one.": "A heavy crate that floats in space can be pushed as easily as an empty one.",
+    "A kitchen scale made on Earth shows the right grams on Mars.": "A kitchen scale made on Earth shows the right grams on Mars."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much does it weigh? Tap one. Then tap the check mark.",
+  "num.i1.why": "Weight = mass × g: 3 × 10 = 30 N.",
+  "num.i2": "How much does it weigh? Tap one. Then tap the check mark.",
+  "num.i2.why": "Weight = mass × g: 0.4 × 10 = 4 N.",
+  "num.i3": "How much does it weigh? Tap one. Then tap the check mark.",
+  "num.i3.why": "Weight = mass × g: 12 × 10 = 120 N.",
+  "num.i4": "How much does it weigh? Tap one. Then tap the check mark.",
+  "num.i4.why": "Weight = mass × g: 2.5 × 10 = 25 N.",
+  "num.i5": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i5.why": "Mass = weight ÷ g: 70 ÷ 10 = 7 kg.",
+  "num.i6": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i6.why": "Mass = weight ÷ g: 250 ÷ 10 = 25 kg.",
+  "num.i7": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i7.why": "Mass = weight ÷ g: 8 ÷ 10 = 0.8 kg.",
+  "num.i8": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i8.why": "Mass = weight ÷ g: 45 ÷ 10 = 4.5 kg.",
+  "num.i9": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i9.why": "Weight = mass × g: 200 × 1.6 = 320 N.",
+  "num.i10": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i10.why": "Weight = mass × g: 100 × 3.7 = 370 N.",
+  "num.i11": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i11.why": "Weight = mass × g: 50 × 1.6 = 80 N.",
+  "num.i12": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i12.why": "Weight = mass × g: 20 × 3.7 = 74 N.",
+  "num.i13": "What is its mass there? Tap one. Then tap the check mark.",
+  "num.i13.why": "Nothing was added or taken away, so it is still 6 kg. Only the weight changes.",
+  "num.i14": "What is its mass there? Tap one. Then tap the check mark.",
+  "num.i14.why": "Nothing was added or taken away, so it is still 40 kg. Only the weight changes.",
+  "num.i15": "What is its mass there? Tap one. Then tap the check mark.",
+  "num.i15.why": "Nothing was added or taken away, so it is still 5 kg. Only the weight changes.",
+  "num.i16": "What is its mass there? Tap one. Then tap the check mark.",
+  "num.i16.why": "Nothing was added or taken away, so it is still 15 kg. Only the weight changes.",
+  "num.i17": "How large is g there? Tap one. Then tap the check mark.",
+  "num.i17.why": "g = weight ÷ mass: 24 ÷ 8 = 3 N/kg.",
+  "num.i18": "How large is g there? Tap one. Then tap the check mark.",
+  "num.i18.why": "g = weight ÷ mass: 30 ÷ 6 = 5 N/kg.",
+  "num.i19": "How large is g there? Tap one. Then tap the check mark.",
+  "num.i19.why": "g = weight ÷ mass: 84 ÷ 7 = 12 N/kg.",
+  "num.i20": "How large is g there? Tap one. Then tap the check mark.",
+  "num.i20.why": "g = weight ÷ mass: 28 ÷ 4 = 7 N/kg.",
+  "num.i21": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i21.why": "Mass: 300 ÷ 10 = 30 kg. There it weighs 30 × 1.6 = 48 N.",
+  "num.i22": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i22.why": "Mass: 100 ÷ 10 = 10 kg. There it weighs 10 × 3.7 = 37 N.",
+  "num.i23": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i23.why": "Mass: 80 ÷ 10 = 8 kg. There it weighs 8 × 1.6 = 12.8 N.",
+  "num.i24": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i24.why": "Mass: 200 ÷ 10 = 20 kg. There it weighs 20 × 3.7 = 74 N.",
+  "num.i25": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i25.why": "500 g is 0.5 kg, so 0.5 × 4 = 2 N.",
+  "num.i26": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i26.why": "500 g is 0.5 kg, so 0.5 × 1.6 = 0.8 N.",
+  "num.i27": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i27.why": "500 g is 0.5 kg, so 0.5 × 12 = 6 N.",
+  "num.i28": "How much does it weigh there? Tap one. Then tap the check mark.",
+  "num.i28.why": "500 g is 0.5 kg, so 0.5 × 3.6 = 1.8 N.",
+  "num.i29": "How much metal makes the balance level there? Tap one. Then tap the check mark.",
+  "num.i29.why": "Both sides lose the same share of weight, so it stays level with 3 kg.",
+  "num.i30": "How much metal makes the balance level there? Tap one. Then tap the check mark.",
+  "num.i30.why": "Both sides lose the same share of weight, so it stays level with 1.2 kg.",
+  "num.i31": "How much metal makes the balance level there? Tap one. Then tap the check mark.",
+  "num.i31.why": "Both sides lose the same share of weight, so it stays level with 6 kg.",
+  "num.i32": "How much metal makes the balance level there? Tap one. Then tap the check mark.",
+  "num.i32.why": "Both sides lose the same share of weight, so it stays level with 0.9 kg.",
+  "mw.m": "Every item has its own reason.",
+  "mw.r1": "The kilogram counts matter.",
+  "mw.r2": "The amount of matter does not change on the way.",
+  "mw.r3": "Both pans feel the same g, so only the amounts of matter count.",
+  "mw.r4": "That is inertia, which mass sets.",
+  "mw.r5": "All of the rice is still there.",
+  "mw.r6": "The gold in the hand is the same as on Earth.",
+  "mw.r7": "Adding clay adds matter.",
+  "mw.r8": "In a = F/m the m is in kilograms.",
+  "mw.r9": "Shaking tests inertia, not the pull of gravity.",
+  "mw.r10": "Grams count matter.",
+  "mw.r11": "An amount of matter points nowhere.",
+  "mw.r12": "Cutting a loaf only divides up the matter.",
+  "mw.r13": "Bricks taken off are matter taken away.",
+  "mw.r14": "Kilograms are not a unit of force.",
+  "mw.r15": "Nothing gets into or out of the sealed jar.",
+  "mw.w": "Every item has its own reason.",
+  "mw.r16": "A newton is a unit of force.",
+  "mw.r17": "The spring feels the pull of gravity.",
+  "mw.r18": "The Moon’s g is 1.6 instead of about 10.",
+  "mw.r19": "A force has a direction.",
+  "mw.r20": "The books are pulled down onto the shelf.",
+  "mw.r21": "Mass times g gives a force.",
+  "mw.r22": "Jupiter’s g is 23.1 N/kg.",
+  "mw.r23": "Gravity is tiny out there, though the matter stays.",
+  "mw.r24": "Earth’s pull makes the cup fall.",
+  "mw.r25": "The box presses less on the scale there.",
+  "mw.r26": "The cable works against the pull of gravity.",
+  "mw.r27": "A kilogram weighs 10 N, or 9.8 more exactly.",
+  "mw.r28": "The arrow shows gravity acting on the thing.",
+  "mw.r29": "Earth pulls strongly there, while people and station fall together.",
+  "mw.r30": "Mars pulls the tent and peg less.",
+  "mw": "Does the sentence tell about mass or about weight, in the exact sense? Tap one. Then tap the check mark."
+ }
+}

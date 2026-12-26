@@ -1,0 +1,191 @@
+{
+ "title": "Research question and thesis",
+ "intro": "You are learning to keep your question and your answer together while you read and write.",
+ "errors": {
+  "match-as-a": {
+   "means": "A sentence on the same subject can look like the answer.",
+   "next": "Find the word in the question that asks: why, how, when or who. Is that in the sentence?"
+  },
+  "match-as-o": {
+   "means": "The sentence sounds a bit off, so you said it answers another question.",
+   "next": "Name the question it would answer. Is it any other one?"
+  },
+  "match-as-n": {
+   "means": "A careful sentence can seem to say nothing.",
+   "next": "Even “partly” or “we cannot know, for …” is an answer. Does it claim something?"
+  },
+  "keeps-the-old-question": {
+   "means": "The first question was the plan, but the research no longer answers it.",
+   "next": "Read question and thesis one after the other."
+  },
+  "makes-it-too-wide": {
+   "means": "A large question sounds important, but the answer does not fill it.",
+   "next": "Ask whether a reader would feel let down by this answer."
+  }
+ },
+ "tasks": {
+  "is-it-an-answer": {
+   "title": "Is it an answer?",
+   "about": "This checks that you can tell whether a thesis answers its question."
+  },
+  "which-question-fits-the-end": {
+   "title": "Which question fits?",
+   "about": "This checks that you can find the question that a finished thesis answers."
+  },
+  "question-on-top": {
+   "title": "The question on top",
+   "materials": "{m}, paper and pencil",
+   "setup": "Your question:\n{q}\nFind {m}.",
+   "say": "Write the question at the top. Under it, write your guess, with the word “guess.”\nLook at your three sources, one after the other.\nAfter each, write one line: what does it say on the question? Add F for your guess, A against it or O for other.\nLook on purpose for one that is against it.\nAfter each A, change your answer or say why you keep it. Cross out, do not erase.\nAt the end, read the question and your last answer aloud.\nCheck three marks:\nThere is at least one A or O.\nOne can see how the answer changed.\nThe last answer answers the question at the top.",
+   "watch": [
+    {
+     "see": "If there are only Fs.",
+     "means": "You may have looked only where you expected them.",
+     "next": "Ask somebody who does not think so."
+    },
+    {
+     "see": "If your answer has become smaller.",
+     "means": "That is normal and good.",
+     "next": "Check whether the question is now too large."
+    },
+    {
+     "see": "If an O was the most interesting.",
+     "means": "It may belong to a better question.",
+     "next": "Write that question down."
+    },
+    {
+     "see": "If you would like to erase your guess.",
+     "means": "It shows what you have learned.",
+     "next": "Leave it, and see how far the end is from it."
+    }
+   ]
+  },
+  "mend-the-pair": {
+   "title": "Mend the pair",
+   "materials": "paper and pencil",
+   "setup": "Question:\n“{q}”\nThesis:\n“{t}”",
+   "say": "Say aloud what the question asks for: a reason, a way, a time, a person, or yes or no.\nSay what the thesis gives.\nWay 1: keep the thesis, and write the question that it answers.\nWay 2: keep the question, and write a thesis that would answer it. Invent the finding and label it “invented.”\nFor each pair, write which sources you would need.\nCheck two marks:\nIn both pairs, the thesis gives what the asking word wants.\nNeither thesis is only the question turned round.",
+   "watch": [
+    {
+     "see": "If your new question can be answered with one word.",
+     "means": "It may be too small.",
+     "next": "Add “why” or “how.”"
+    },
+    {
+     "see": "If your new thesis begins with “There are many” and stops there.",
+     "means": "That is not an answer yet.",
+     "next": "Name one, and say why this one."
+    },
+    {
+     "see": "If both ways are possible.",
+     "means": "Usually they are.",
+     "next": "Ask which one your sources would support."
+    },
+    {
+     "see": "If question and thesis use the same words.",
+     "means": "That can help your reader.",
+     "next": "Check that the thesis still says something new."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "match": "Does this sentence answer the question? Tap one. Then tap the check mark.",
+  "match.a": "what the question asks for is in the sentence",
+  "match.o": "the sentence claims something, but not what was asked",
+  "match.n": "it only names the subject, turns the question round or says that one will look at it",
+  "match.a1": "“Because” gives the reason that was asked for.",
+  "match.o1": "That would answer “How large was it?”",
+  "match.n1": "It announces the subject.",
+  "match.a2": "It names the way.",
+  "match.o2": "It tells what the news did, not how it came.",
+  "match.n2": "Which ones? Nothing is said about this news.",
+  "match.a3": "“Yes, but only” is a full answer.",
+  "match.o3": "The question was about finding the path, not about cost.",
+  "match.n3": "The question comes back as it was.",
+  "match.a4": "It names an effect on pupils.",
+  "match.o4": "It answers why, not what changed.",
+  "match.n4": "It is a heading and not even a sentence.",
+  "match.a5": "It says who.",
+  "match.o5": "It says what, not who.",
+  "match.n5": "It leaves open who decided.",
+  "match.a6": "The time is given.",
+  "match.o6": "That is a reason, and the question asks for a time.",
+  "match.n6": "“At some point” is what one knew before.",
+  "match.a7": "It says in what they differ.",
+  "match.o7": "It says what they share.",
+  "match.n7": "It is a plan and no result.",
+  "match.a8": "It says yes for one thing and no for another.",
+  "match.o8": "Her age is not what was asked.",
+  "match.n8": "That is no answer, not even “partly.”",
+  "match.a9": "It names a reason.",
+  "match.o9": "Those facts would answer “What is the café like?”",
+  "match.n9": "It names not a single one.",
+  "match.a10": "It names the food and how one knows.",
+  "match.o10": "It says how long the siege took.",
+  "match.n10": "About the food itself nothing is said.",
+  "match.a11": "“No, for …” is an answer, too.",
+  "match.o11": "It is a finding, but on another question.",
+  "match.n11": "It only says what will be done.",
+  "back.i1": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i1.why": "The thesis gives a reason for the move.",
+  "back.i2": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i2.why": "The thesis names a purpose of this one map.",
+  "back.i3": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i3.why": "It tells how these crows learn.",
+  "back.i4": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i4.why": "It tells of a first use, and not why it is sad.",
+  "back.i5": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i5.why": "The thesis is about the first ten years of one school.",
+  "back.i6": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i6.why": "It is about how the story is told.",
+  "back.i7": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i7.why": "It is about leaving, the tower, and light.",
+  "back.i8": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i8.why": "Pay is a use, not a way of baking.",
+  "back.i9": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i9.why": "The thesis is about times of day.",
+  "back.i10": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i10.why": "A change over time was found.",
+  "back.i11": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i11.why": "Waste was measured, not liking.",
+  "back.i12": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i12.why": "The finding is about the layer below.",
+  "back.i13": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i13.why": "It is about coming back.",
+  "back.i14": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i14.why": "What she could see is known; whether she lies is another matter.",
+  "back.i15": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i15.why": "Differences between villages are the result.",
+  "back.i16": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i16.why": "The thesis answers “Who?”",
+  "back.i17": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i17.why": "Nothing on coughing has been found, only names.",
+  "back.i18": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i18.why": "It names something that then can be seen.",
+  "back.i19": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i19.why": "Only coins have been looked at.",
+  "back.i20": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i20.why": "The ten minutes answer “How fast?”",
+  "back.i21": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i21.why": "It is about what stayed the same.",
+  "back.i22": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i22.why": "It was the mirror that was tested.",
+  "back.i23": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i23.why": "It tells the way it was paid, not the sum.",
+  "back.i24": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i24.why": "A gap was found; whether it is real is still open.",
+  "back.i25": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i25.why": "A time was found and no reason.",
+  "back.i26": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i26.why": "It tells a use of one break.",
+  "back.i27": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i27.why": "“People over sixty” answers “Who?”",
+  "back.i28": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i28.why": "So far only its form is known. It could help to answer the first question later.",
+  "back.i29": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i29.why": "It is about footsteps and surprise.",
+  "back.i30": "This is where the research ended. Which question should stand at the beginning of the text? Tap one. Then tap the check mark.",
+  "back.i30.why": "A place for cooking is what was found."
+ }
+}

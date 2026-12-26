@@ -1,0 +1,957 @@
+{
+ "topic": "neutralization-intro",
+ "learner": "self",
+ "understand": {
+  "core": "hydrogen ions of an acid (H⁺) join hydroxide ions of a base (OH⁻): one of each makes one molecule of water",
+  "salt": "the other ions stay behind: the metal part of the base and the rest of the acid; together they are called a salt; table salt is only one of them",
+  "count": "only when H⁺ and OH⁻ are equal in number is nothing left over; otherwise the solution stays acidic or basic",
+  "two": "some acids bring 2 H⁺ (sulfuric), some bases 2 OH⁻ (calcium hydroxide, magnesium hydroxide), so equal numbers of particles are not always enough",
+  "heat": "neutralizing sets heat free; with strong solutions so much that they can spit, so nobody pours a base on an acid spill on skin; water is right, and a lot of it",
+  "gas": "with carbonates and baking soda there is carbon dioxide as a third product",
+  "medicine": "antacids take up part of the acid in the stomach; they are medicine with a label"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "counts H⁺ and OH⁻ and says what is left over"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "tells what holds for every neutralizing and what depends on numbers and kinds"
+  },
+  "cards": {
+   "claim": "explain",
+   "does": "plays neutralizing with paper ions and explains the result"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about neutralizing"
+  }
+ },
+ "errors": {
+  "forgets-the-double": {
+   "looks": "counts one H⁺ or OH⁻ per particle where there are two",
+   "suggests": "some particles bring two",
+   "next": "what does the text say each one brings?"
+  },
+  "names-the-other-side": {
+   "looks": "names the wrong side as left over",
+   "suggests": "the larger number wins",
+   "next": "which was there more often?"
+  },
+  "thinks-it-is-always-neutral": {
+   "looks": "says neutral though the numbers differ",
+   "suggests": "mixing is not enough; the numbers must match",
+   "next": "pair them off, one with one"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "each pair becomes one water",
+   "next": "strike out one H⁺ with one OH⁻"
+  },
+  "miscounts-by-some": {
+   "looks": "is off by a few",
+   "suggests": "pair them off again",
+   "next": "larger minus smaller"
+  },
+  "tell-as-y": {
+   "looks": "puts it under “always”, wrongly",
+   "suggests": "it depends on the numbers or on the kind of acid, or it cannot happen at all",
+   "next": "look for one case where it fails"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “only in some cases”, wrongly",
+   "suggests": "it holds each time, or never; test it with 10 and 7, and with 7 and 7",
+   "next": "find one case for and one against"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “never”, wrongly",
+   "suggests": "it does happen, at least in some cases",
+   "next": "think of table salt, gypsum or a tablet in the stomach"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pair-them-off",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "10 H⁺ meet 7 OH⁻.",
+      "a": "3 H⁺",
+      "no": {
+       "3 OH⁻": "names-the-other-side",
+       "17 H⁺": "adds-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "6 H⁺ meet 9 OH⁻.",
+      "a": "3 OH⁻",
+      "no": {
+       "3 H⁺": "names-the-other-side",
+       "nothing": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "12 H⁺ meet 12 OH⁻.",
+      "a": "nothing",
+      "no": {
+       "12 H⁺": "miscounts-by-some",
+       "24 OH⁻": "adds-instead"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "25 H⁺ meet 5 OH⁻.",
+      "a": "20 H⁺",
+      "no": {
+       "nothing": "thinks-it-is-always-neutral",
+       "5 H⁺": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "8 H⁺ meet 5 OH⁻.",
+      "a": "5",
+      "no": {
+       "13": "adds-instead",
+       "3": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4 H⁺ meet 11 OH⁻.",
+      "a": "4",
+      "no": {
+       "7": "miscounts-by-some",
+       "15": "adds-instead"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "30 H⁺ meet 30 OH⁻.",
+      "a": "30",
+      "no": {
+       "60": "adds-instead",
+       "15": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "9 H⁺ meet 20 OH⁻.",
+      "a": "9",
+      "no": {
+       "11": "miscounts-by-some",
+       "29": "adds-instead"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "5 sulfuric acid particles, each with 2 H⁺.",
+      "a": "10",
+      "no": {
+       "5": "forgets-the-double",
+       "7": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "4 calcium hydroxide, each with 2 OH⁻.",
+      "a": "8",
+      "no": {
+       "4": "forgets-the-double",
+       "6": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "7 magnesium hydroxide, each with 2 OH⁻.",
+      "a": "14",
+      "no": {
+       "7": "forgets-the-double",
+       "9": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "18 H⁺. The base brings 2 OH⁻ per particle.",
+      "a": "9",
+      "no": {
+       "18": "forgets-the-double",
+       "36": "adds-instead"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "16 OH⁻. The acid brings 2 H⁺ per particle.",
+      "a": "8",
+      "no": {
+       "16": "forgets-the-double",
+       "32": "adds-instead"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "3 particles that bring 2 H⁺ each meet 4 OH⁻.",
+      "a": "2 H⁺",
+      "no": {
+       "1 OH⁻": "forgets-the-double",
+       "nothing": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "6 H⁺ meet 5 particles that bring 2 OH⁻ each.",
+      "a": "4 OH⁻",
+      "no": {
+       "1 H⁺": "forgets-the-double",
+       "4 H⁺": "names-the-other-side"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "8 H⁺ meet 4 particles that bring 2 OH⁻ each.",
+      "a": "nothing",
+      "no": {
+       "4 H⁺": "forgets-the-double",
+       "12 OH⁻": "adds-instead"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cup holds 40 H⁺. A tablet takes up 15.",
+      "a": "2",
+      "no": {
+       "1": "miscounts-by-some",
+       "3": "adds-instead"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A tank holds 90 H⁺. Each scoop brings 20 OH⁻.",
+      "a": "5",
+      "no": {
+       "4": "miscounts-by-some",
+       "70": "adds-instead"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A tank holds 90 H⁺. Five scoops bring 20 OH⁻ each.",
+      "a": "10 OH⁻",
+      "no": {
+       "10 H⁺": "names-the-other-side",
+       "nothing": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "50 H⁺ meet 49 OH⁻.",
+      "a": "still acidic",
+      "no": {
+       "neutral": "thinks-it-is-always-neutral",
+       "now basic": "names-the-other-side"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "35 H⁺ meet 53 OH⁻.",
+      "a": "basic",
+      "no": {
+       "still acidic": "names-the-other-side",
+       "neutral": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "21 H⁺ meet 21 OH⁻.",
+      "a": "neutral",
+      "no": {
+       "acidic": "miscounts-by-some",
+       "basic": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "10 particles with 2 H⁺ each meet 12 OH⁻.",
+      "a": "acidic",
+      "no": {
+       "basic": "forgets-the-double",
+       "neutral": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "10 H⁺ meet 6 particles with 2 OH⁻ each.",
+      "a": "basic",
+      "no": {
+       "acidic": "forgets-the-double",
+       "neutral": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "After mixing, 6 OH⁻ are left. 10 H⁺ had been there.",
+      "a": "16",
+      "no": {
+       "4": "miscounts-by-some",
+       "6": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "After mixing, 5 H⁺ are left. 8 OH⁻ had come in.",
+      "a": "13",
+      "no": {
+       "3": "miscounts-by-some",
+       "8": "thinks-it-is-always-neutral"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "14 waters formed and 2 H⁺ are left.",
+      "a": "16",
+      "no": {
+       "14": "thinks-it-is-always-neutral",
+       "12": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "11 waters formed and nothing is left.",
+      "a": "11",
+      "no": {
+       "22": "adds-instead",
+       "0": "miscounts-by-some"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Twice as many OH⁻ as H⁺: 20 and 10.",
+      "a": "10 OH⁻",
+      "no": {
+       "30 OH⁻": "adds-instead",
+       "10 H⁺": "names-the-other-side"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "100 H⁺ meet 1 OH⁻.",
+      "a": "99 H⁺",
+      "no": {
+       "nothing": "thinks-it-is-always-neutral",
+       "101 H⁺": "adds-instead"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two spills: A has 60 H⁺, B has 20. Each gets 30 OH⁻.",
+      "a": "only A",
+      "no": {
+       "A and B": "miscounts-by-some",
+       "only B": "names-the-other-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "always",
+     "m": "only in some cases",
+     "n": "never"
+    },
+    "items": [
+     {
+      "t": "One H⁺ and one OH⁻ make one molecule of water.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Ions are left over that make up a salt.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "As many atoms are there afterward as before.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Heat is set free when H⁺ joins OH⁻.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The fewer of the two sets how many pairs form.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "If more H⁺ were there, some stay without a partner.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "10 pairs give 10 molecules of water.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The acid gets less acidic as the base goes in.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The salt takes one part from the acid and one from the base.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "OH⁻ is used up as long as H⁺ is there.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Mass before and mass after are equal if nothing escapes.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two H⁺ need two OH⁻.",
+      "g": "y",
+      "e": {
+       "m": "tell-as-m",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The mixture is neutral in the end.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The salt that forms is table salt.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Bubbles of gas rise.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The mixture is still acidic.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The salt sinks to the bottom as a white powder.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Equal numbers of particles are enough on both sides.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The mixture gets so hot that you notice.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The mixture is basic at the end.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "One particle of acid needs two of the base.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The salt can be used on food.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The salt contains sodium.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The number of H⁺ and OH⁻ was the same at the start.",
+      "g": "m",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Hydrogen atoms vanish.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "7 H⁺ and 7 OH⁻ leave 3 H⁺ behind.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "5 OH⁻ take up 9 H⁺.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "H⁺ and OH⁻ join and form table salt.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The salt is made of H⁺ alone.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "More pairs form than there were OH⁻.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The acid turns into a base.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Sodium turns into chlorine on the way.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Pure water alone brings an acidic drink over to the basic side.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Ten H⁺ make ten waters without any OH⁻.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "The mixture ends with a big rest of H⁺ and an equal rest of OH⁻.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Neutralizing destroys matter and so makes it lighter.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "m": "tell-as-m"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-ions-meet",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6 H⁺ from 6 hydrochloric acid",
+      "b": "6 OH⁻ from 6 sodium hydroxide",
+      "r": "6 waters, nothing left; sodium chloride"
+     },
+     {
+      "a": "8 H⁺ from 4 sulfuric acid",
+      "b": "5 OH⁻ from 5 sodium hydroxide",
+      "r": "5 waters, 3 H⁺ left: still acidic; sodium sulfate"
+     },
+     {
+      "a": "4 H⁺ from 4 nitric acid",
+      "b": "8 OH⁻ from 4 calcium hydroxide",
+      "r": "4 waters, 4 OH⁻ left: basic; calcium nitrate"
+     },
+     {
+      "a": "6 H⁺ from 3 sulfuric acid",
+      "b": "6 OH⁻ from 3 magnesium hydroxide",
+      "r": "6 waters, nothing left; magnesium sulfate"
+     },
+     {
+      "a": "7 H⁺ from 7 hydrochloric acid",
+      "b": "4 OH⁻ from 2 calcium hydroxide",
+      "r": "4 waters, 3 H⁺ left: still acidic; calcium chloride"
+     },
+     {
+      "a": "5 H⁺ from 5 nitric acid",
+      "b": "9 OH⁻ from 9 potassium hydroxide",
+      "r": "5 waters, 4 OH⁻ left: basic; potassium nitrate"
+     }
+    ]
+   },
+   "materials": "paper cut into about 20 small cards; pencil; a table",
+   "setup": "write H⁺ on some cards and OH⁻ on others: {a} and {b}; add a card for each other ion and lay it aside",
+   "ask": "guess first: acidic, basic or neutral at the end? | lay one H⁺ on one OH⁻ and call it water; go on until one kind runs out | compare: {r} | look at the cards you laid aside: what is this salt called? | how many cards of which kind would make it exactly neutral?",
+   "watch": [
+    {
+     "see": "you say neutral before you count",
+     "means": "mixing alone does not make it neutral",
+     "next": "lay the pairs side by side first"
+    },
+    {
+     "see": "you lay two H⁺ on one OH⁻",
+     "means": "water has two hydrogens, but one of them is already in OH⁻",
+     "next": "write H on one card and OH on the other: H₂O"
+    },
+    {
+     "see": "you ask where the salt is in the water",
+     "means": "its ions swim about singly; when the water dries up they form crystals",
+     "next": "lay the cards you put aside next to each other"
+    }
+   ],
+   "safety": "paper only; do not try it with real acids, bases or cleaners, because mixing them can give heat, splashes or poisonous gas"
+  },
+  {
+   "id": "mend-the-mixing-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Acid plus base is always neutral.",
+      "e": "only if H⁺ and OH⁻ are equal in number"
+     },
+     {
+      "x": "If acid splashes on your skin, put a base on it.",
+      "e": "heat would be set free and the base burns as well; rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help 1-800-222-1222"
+     },
+     {
+      "x": "Neutralizing makes both substances disappear.",
+      "e": "they turn into water and a salt, and no atom is lost"
+     },
+     {
+      "x": "Salt means table salt.",
+      "e": "gypsum, Epsom salt and saltpeter are salts too"
+     },
+     {
+      "x": "More antacid helps more.",
+      "e": "the label sets the amount; too much does harm, and pain that comes back belongs to a doctor"
+     },
+     {
+      "x": "Water neutralizes an acid.",
+      "e": "it only thins it; the H⁺ are still there until OH⁻ take them up"
+     },
+     {
+      "x": "Vinegar and baking soda make a strong cleaner together.",
+      "e": "they mostly undo each other: water, a salt and gas are left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you read: “{x}”",
+   "ask": "when does it hold, and when not? | give one case with numbers of H⁺ and OH⁻ | compare: {e} | write the claim so that nobody is harmed by it | what should a person do instead of the first version?",
+   "watch": [
+    {
+     "see": "you change only one word",
+     "means": "the reason must be in it as well",
+     "next": "add “because …”"
+    },
+    {
+     "see": "you find the claim harmless",
+     "means": "think of somebody who acts on it",
+     "next": "what happens to that person's skin or stomach?"
+    }
+   ],
+   "safety": "paper only; never mix cleaners or other products; if something burns on skin or in the eyes, rinse at once under running water for at least 20 minutes, shout for a grown-up, then call Poison Help 1-800-222-1222"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is left over?",
+  "num.i1.why": "7 pairs become water; 10 − 7 = 3",
+  "num.i2": "what is left over?",
+  "num.i2.why": "9 − 6 = 3",
+  "num.i3": "what is left over?",
+  "num.i3.why": "every one finds a partner",
+  "num.i4": "what is left over?",
+  "num.i4.why": "25 − 5 = 20",
+  "num.i5": "how many water molecules form?",
+  "num.i5.why": "the smaller number limits the pairs",
+  "num.i6": "how many water molecules form?",
+  "num.i6.why": "only 4 H⁺ are there to pair",
+  "num.i7": "how many water molecules form?",
+  "num.i7.why": "one of each makes one water",
+  "num.i8": "how many water molecules form?",
+  "num.i8.why": "9 pairs, then the H⁺ are used up",
+  "num.i9": "how many OH⁻ make it neutral?",
+  "num.i9.why": "5 × 2 = 10",
+  "num.i10": "how many H⁺ make it neutral?",
+  "num.i10.why": "4 × 2 = 8",
+  "num.i11": "how many H⁺ make it neutral?",
+  "num.i11.why": "7 × 2 = 14",
+  "num.i12": "how many base particles make it neutral?",
+  "num.i12.why": "18 ÷ 2 = 9",
+  "num.i13": "how many acid particles make it neutral?",
+  "num.i13.why": "16 ÷ 2 = 8",
+  "num.i14": "what is left over?",
+  "num.i14.why": "6 − 4 = 2",
+  "num.i15": "what is left over?",
+  "num.i15.why": "10 − 6 = 4",
+  "num.i16": "what is left over?",
+  "num.i16.why": "4 × 2 = 8, and 8 − 8 = 0",
+  "num.i17": "how many tablets of this kind bring it below 20 H⁺?",
+  "num.i17.why": "40 − 30 = 10; after one, 25 are left",
+  "num.i18": "how many scoops until no H⁺ is left?",
+  "num.i18.why": "4 scoops take 80, so a fifth is needed",
+  "num.i19": "what is left over?",
+  "num.i19.why": "100 − 90 = 10",
+  "num.i20": "is the water acidic, basic or neutral?",
+  "num.i20.why": "one H⁺ has no partner",
+  "num.i21": "is the water acidic, basic or neutral?",
+  "num.i21.why": "18 OH⁻ are left",
+  "num.i22": "is the water acidic, basic or neutral?",
+  "num.i22.why": "the numbers match",
+  "num.i23": "is the water acidic, basic or neutral?",
+  "num.i23.why": "20 H⁺ against 12 OH⁻",
+  "num.i24": "is the water acidic, basic or neutral?",
+  "num.i24.why": "12 OH⁻ against 10 H⁺",
+  "num.i25": "how many OH⁻ came in?",
+  "num.i25.why": "10 paired off and 6 are left: 16",
+  "num.i26": "how many H⁺ were there?",
+  "num.i26.why": "8 paired off and 5 are left: 13",
+  "num.i27": "how many H⁺ were there at first?",
+  "num.i27.why": "14 paired off and 2 are left",
+  "num.i28": "how many OH⁻ had come in?",
+  "num.i28.why": "one OH⁻ in each water",
+  "num.i29": "what is left over?",
+  "num.i29.why": "20 − 10 = 10",
+  "num.i30": "what is left over?",
+  "num.i30.why": "only one pair forms",
+  "num.i31": "which one is still acidic?",
+  "num.i31.why": "A keeps 30 H⁺; B has 10 OH⁻ too many",
+  "tell": "an acid meets a base: when is this true?",
+  "tell.y": "this belongs to every neutralizing of H⁺ and OH⁻",
+  "tell.m": "it depends on how much there is, or on which acid and base it is",
+  "tell.n": "this would break a rule of chemistry",
+  "tell.r1": "that is the core of it",
+  "tell.r2": "the rest of the acid and of the base",
+  "tell.r3": "atoms are only joined in a new way",
+  "tell.r4": "much with strong liquids, hardly felt with thin ones",
+  "tell.r5": "when it is used up, the pairing ends",
+  "tell.r6": "the larger number has a rest",
+  "tell.r7": "one to one",
+  "tell.r8": "each OH⁻ takes away one H⁺",
+  "tell.r9": "in table salt, for example: sodium from the base, chloride from the acid",
+  "tell.r10": "the pairs form at once",
+  "tell.r11": "no atom is lost",
+  "tell.r12": "one to one",
+  "tell.r13": "only if the numbers match",
+  "tell.r14": "only with sodium hydroxide and hydrochloric acid",
+  "tell.r15": "with carbonates and baking soda, not with sodium hydroxide",
+  "tell.r16": "if H⁺ were more",
+  "tell.r17": "barium sulfate does, table salt stays dissolved",
+  "tell.r18": "not if one of them brings two",
+  "tell.r19": "with strong liquids; thin ones hardly warm up",
+  "tell.r20": "if OH⁻ were more",
+  "tell.r21": "sulfuric acid with sodium hydroxide does",
+  "tell.r22": "table salt yes, many others no",
+  "tell.r23": "if the base did",
+  "tell.r24": "that would be chance or careful measuring",
+  "tell.r25": "they are in the water now",
+  "tell.r26": "7 pairs, no rest",
+  "tell.r27": "5 can take only 5",
+  "tell.r28": "they form water; the salt comes from the other ions",
+  "tell.r29": "a salt has a part from each side",
+  "tell.r30": "each pair needs one",
+  "tell.r31": "it meets a base; the acid itself is used up",
+  "tell.r32": "elements stay what they are",
+  "tell.r33": "water only thins it, up to near 7",
+  "tell.r34": "each water needs one OH⁻ here",
+  "tell.r35": "they would pair up",
+  "tell.r36": "mass stays, unless gas escapes"
+ },
+ "jobs": {
+  "number": "pair-them-off",
+  "new place": "always-sometimes-never",
+  "find the error": "mend-the-mixing-claim"
+ },
+ "left_out": {
+  "titration": "later chemistry",
+  "pH after mixing": "only acidic, neutral or basic",
+  "mixing real liquids": "not at home; the ions are paper"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+  "https://medlineplus.gov/druginfo/meds/a601032.html",
+  "https://www.epa.gov/acidrain/effects-acid-rain"
+ ]
+}

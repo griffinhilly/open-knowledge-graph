@@ -1,0 +1,591 @@
+{
+ "topic": "variable-expressions",
+ "learner": "self",
+ "understand": {
+  "letter": "a letter stands for a number, never for a thing or a word",
+  "value": "to evaluate means to put a number in for the letter and work it out in the usual order",
+  "beside": "3x means 3 × x; with x = 4 it is 12, not 34",
+  "paren": "a negative number goes in with parentheses",
+  "kinds": "an expression has no equals sign; an equation says that two expressions are equal"
+ },
+ "can": {
+  "put-the-number-in": {
+   "claim": "produce",
+   "does": "evaluates expressions such as 5x − 3"
+  },
+  "squares-and-two-letters": {
+   "claim": "produce",
+   "does": "evaluates expressions with squares, parentheses, fractions and two letters"
+  },
+  "what-the-letter-means": {
+   "claim": "transfer",
+   "does": "reads letters as numbers, reads expressions as stories, tests claims, finds slips"
+  },
+  "a-rule-for-a-pattern": {
+   "claim": "produce",
+   "does": "finds an expression for a growing pattern and explains each part of it"
+  }
+ },
+ "errors": {
+  "mixes-up-expression-and-equation": {
+   "looks": "mixes up expression, equation and inequality",
+   "suggests": "an expression says nothing that could be true or false",
+   "next": "which sign stands in it: =, <, or none?"
+  },
+  "counts-the-letters-only": {
+   "looks": "counts only the terms with a letter",
+   "suggests": "a plain number is a term as well",
+   "next": "mark each part between plus and minus"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "overlooks-the-hidden-one": {
+   "looks": "does not see the hidden 1 or −1",
+   "suggests": "x means 1x, −x means −1x",
+   "next": "write the 1 in front"
+  },
+  "takes-the-plain-number": {
+   "looks": "takes the plain number for the number that multiplies x",
+   "suggests": "the factor stands at the x",
+   "next": "which part has the x?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "takes-the-letter-for-a-thing": {
+   "looks": "takes the letter for a thing, a word or a place in the alphabet",
+   "suggests": "a letter stands for a number",
+   "next": "say “the number of …”"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "adds-one-each-time": {
+   "looks": "lets the values grow by 1 each time",
+   "suggests": "the number in front of the letter gives the step",
+   "next": "put in 1, then 2"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "overlooks-the-zero": {
+   "looks": "gives a sign to a product with a zero in it",
+   "suggests": "anything times zero is zero",
+   "next": "look for a zero first"
+  },
+  "takes-the-area-for-the-way-around": {
+   "looks": "gives the area where the way around is asked",
+   "suggests": "around means adding the four sides",
+   "next": "walk along the edge"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-the-number-in",
+   "can": "put-the-number-in",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "linear"
+    ]
+   }
+  },
+  {
+   "id": "squares-and-two-letters",
+   "can": "squares-and-two-letters",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "square",
+     "paren",
+     "two",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "what-the-letter-means",
+   "can": "what-the-letter-means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vexp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3 + 2x",
+      "a": "13",
+      "no": {
+       "25": "works-left-to-right",
+       "28": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4n − 1",
+      "a": "11",
+      "no": {
+       "8": "works-in-the-wrong-order",
+       "42": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2x²",
+      "a": "50",
+      "no": {
+       "20": "doubles-instead-of-squaring",
+       "100": "squares-the-number-in-front-too"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "10 − x",
+      "a": "14",
+      "no": {
+       "6": "loses-the-minus",
+       "−14": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "ab, with a = 3 and b = 5",
+      "a": "15",
+      "no": {
+       "8": "adds-instead-of-multiplying",
+       "35": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x/4 + 1",
+      "a": "4",
+      "no": {
+       "3": "stops-one-step-early",
+       "2.4": "works-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Three lines with 4, 7 and x",
+      "a": "4x − 7",
+      "no": {
+       "4x = 7": "mixes-up-expression-and-equation",
+       "4 = 7x": "mixes-up-expression-and-equation"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "7 − 2x + y",
+      "a": "3",
+      "no": {
+       "2": "counts-the-letters-only",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "9 − x",
+      "a": "−1",
+      "no": {
+       "0": "overlooks-the-hidden-one",
+       "9": "takes-the-plain-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Try the numbers.",
+      "a": "x = 6",
+      "no": {
+       "x = 5": "does-not-test-the-claim",
+       "x = 1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "−x",
+      "a": "It is positive when x is negative.",
+      "no": {
+       "It is always a negative number.": "claims-too-much",
+       "It can never be zero.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y + y + y + y",
+      "a": "4y",
+      "no": {
+       "y⁴": "multiplies-where-adding-fits",
+       "y + 4": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x × 5",
+      "a": "5x",
+      "no": {
+       "x⁵": "multiplies-where-adding-fits",
+       "x + 5": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A ticket costs 8 dollars. For n people the price is 8n.",
+      "a": "how many people go",
+      "no": {
+       "the word “people”": "takes-the-letter-for-a-thing",
+       "the price of one ticket": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "There are 6 times as many students as teachers. S is the number of students, T the number of teachers.",
+      "a": "S = 6 × T",
+      "no": {
+       "6 × S = T": "writes-it-in-the-order-of-the-words",
+       "S = T + 6": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "2n + 1",
+      "a": "3, 5, 7",
+      "no": {
+       "3, 4, 5": "adds-one-each-time",
+       "22, 23, 24": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x² − x",
+      "a": "12",
+      "no": {
+       "6": "loses-the-minus",
+       "−6": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x = 5\nLine 1: 4 + 2x\nLine 2: = 6 × 5\nLine 3: = 30",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "a = 2 and b = −1\nLine 1: 3a − b\nLine 2: = 3 × 2 − (−1)\nLine 3: = 6 − 1\nLine 4: = 5",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "x = 7\nLine 1: 20 − 2x\nLine 2: = 20 − 27\nLine 3: = −7",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "x = 4\nLine 1: x²/2\nLine 2: = 16/2\nLine 3: = 8",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "c candles cost 3 dollars each, sending them costs 5 dollars: 3c + 5",
+      "a": "the price of it all",
+      "no": {
+       "the number of candles": "gives-another-number-from-the-story",
+       "the price of one candle": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "x + 4 and n + 4",
+      "a": "Equal whenever x and n are equal",
+      "no": {
+       "Never equal, the letters differ": "takes-the-letter-for-a-thing",
+       "n + 4 is less, n comes before x": "takes-the-letter-for-a-thing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "a + b",
+      "a": "Yes, both may be 2.",
+      "no": {
+       "No, the letters differ.": "takes-the-letter-for-a-thing",
+       "Only if both are 0.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "5x − 2, and x grows by 1.",
+      "a": "by 5",
+      "no": {
+       "by 1": "uses-one-fact-only",
+       "by 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "100 − 4x",
+      "a": "It gets smaller.",
+      "no": {
+       "It gets larger.": "goes-the-wrong-way",
+       "It stays the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "7x + 9",
+      "a": "9",
+      "no": {
+       "16": "overlooks-the-zero",
+       "79": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "0.5x",
+      "a": "−4",
+      "no": {
+       "4": "loses-the-minus",
+       "−7.5": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "abc, with a = 2, b = 3, c = 0",
+      "a": "0",
+      "no": {
+       "5": "adds-instead-of-multiplying",
+       "6": "overlooks-the-zero"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Around a rectangle: 2l + 2w, with l = 7 and w = 4",
+      "a": "22",
+      "no": {
+       "11": "stops-one-step-early",
+       "28": "takes-the-area-for-the-way-around"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "x³",
+      "a": "−8",
+      "no": {
+       "8": "loses-the-minus",
+       "−6": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "“Take a number n, add 5, double the result.”",
+      "a": "16",
+      "no": {
+       "8": "stops-one-step-early",
+       "11": "multiplies-one-part-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-for-a-pattern",
+   "can": "a-rule-for-a-pattern",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "squares in a row; neighbors share one stick",
+      "s": "4, 7, 10",
+      "e": "3n + 1",
+      "t": "31",
+      "m": "one stick to begin, then 3 for each square"
+     },
+     {
+      "f": "triangles in a row, turned up and down; neighbors share one stick",
+      "s": "3, 5, 7",
+      "e": "2n + 1",
+      "t": "21",
+      "m": "one stick to begin, then 2 for each triangle"
+     },
+     {
+      "f": "shapes with six equal sides in a row; neighbors share one stick",
+      "s": "6, 11, 16",
+      "e": "5n + 1",
+      "t": "51",
+      "m": "one stick to begin, then 5 for each shape"
+     },
+     {
+      "f": "shapes with five sides in a row; neighbors share one stick",
+      "s": "5, 9, 13",
+      "e": "4n + 1",
+      "t": "41",
+      "m": "one stick to begin, then 4 for each shape"
+     }
+    ]
+   },
+   "materials": "toothpicks, pencils or a drawing on paper",
+   "setup": "build or draw {f}",
+   "ask": "count the sticks for 1, 2 and 3 shapes ({s}) | how many for 10? guess, then find a way without drawing them all | write an expression for n shapes ({e}) | say what each part of it means in the picture ({m}) | evaluate it for n = 10 ({t}) and for n = 3; does it agree with your count? | what does n stand for: a shape, a stick, or a number? | invent a pattern for 2n + 2",
+   "watch": [
+    {
+     "see": "the count for 10 is ten times the first count",
+     "means": "shared sticks were counted twice",
+     "next": "build two shapes and look at the shared stick"
+    },
+    {
+     "see": "“n means shapes”",
+     "means": "a letter stands for a number: how many shapes",
+     "next": "read it as “the number of”"
+    },
+    {
+     "see": "the expression looks different but fits",
+     "means": "for example 4 + 3(n − 1) for squares",
+     "next": "test both for n = 1, 2 and 10"
+    },
+    {
+     "see": "it fits for n = 1 only",
+     "means": "one test is not enough",
+     "next": "try n = 3"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading stories as expressions with fresh numbers": "writing-and-interpreting-expressions",
+  "tables of values": "function-tables"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions",
+  "https://files.eric.ed.gov/fulltext/EJ1059995.pdf (summary only)"
+ ],
+ "lines": {
+  "vexp.i1": "What is it for x = 5? Tap one. Then tap the check mark.",
+  "vexp.i1.why": "2x = 2 × 5 = 10, and 3 + 10 = 13.",
+  "vexp.i2": "What is the value for n = 3? Tap one. Then tap the check mark.",
+  "vexp.i2.why": "4 × 3 = 12, and 12 − 1 = 11.",
+  "vexp.i3": "x is 5. What is this worth? Tap one. Then tap the check mark.",
+  "vexp.i3.why": "Only the 5 is squared: 2 × 25.",
+  "vexp.i4": "What do you get for x = −4? Tap one. Then tap the check mark.",
+  "vexp.i4.why": "10 − (−4) = 10 + 4.",
+  "vexp.i5": "What is the value? Tap one. Then tap the check mark.",
+  "vexp.i5.why": "Two letters side by side are multiplied: 3 × 5.",
+  "vexp.i6": "What is it when x is 12? Tap one. Then tap the check mark.",
+  "vexp.i6.why": "12 ÷ 4 = 3, and 3 + 1 = 4.",
+  "vexp.i7": "Which one is an expression, not an equation? Tap one. Then tap the check mark.",
+  "vexp.i7.why": "An expression has a value but says nothing. An equation claims that two values are equal.",
+  "vexp.i8": "How many terms does it have? Tap one. Then tap the check mark.",
+  "vexp.i8.why": "Terms are the parts between plus and minus: 7, 2x and y.",
+  "vexp.i9": "Which number multiplies x? Tap one. Then tap the check mark.",
+  "vexp.i9.why": "−x means −1 × x.",
+  "vexp.i10": "For which x is 3x larger than x + 10? Tap one. Then tap the check mark.",
+  "vexp.i10.why": "18 is more than 16. For 5 both are 15, for 1 it is 3 and 11.",
+  "vexp.i11": "What is true of −x? Tap one. Then tap the check mark.",
+  "vexp.i11.why": "For x = −3, −x = 3. The sign in front means the opposite.",
+  "vexp.i12": "Which is shorter for the same thing? Tap one. Then tap the check mark.",
+  "vexp.i12.why": "Four times the same number. For y = 3 it is 12, while y⁴ is 81.",
+  "vexp.i13": "Which one has the same value for every x? Tap one. Then tap the check mark.",
+  "vexp.i13.why": "The order of the factors does not matter. We write the number first.",
+  "vexp.i14": "What does n stand for? Tap one. Then tap the check mark.",
+  "vexp.i14.why": "A letter stands for a number.",
+  "vexp.i15": "Which line is right? Tap one. Then tap the check mark.",
+  "vexp.i15.why": "Try it: 2 teachers, 12 students, and 12 = 6 × 2.",
+  "vexp.i16": "Which values come out for n = 1, 2, 3? Tap one. Then tap the check mark.",
+  "vexp.i16.why": "2 × 1 + 1, 2 × 2 + 1, 2 × 3 + 1.",
+  "vexp.i17": "What is it for x = −3? Tap one. Then tap the check mark.",
+  "vexp.i17.why": "(−3)² = 9, and 9 − (−3) = 12.",
+  "vexp.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vexp.i18.why": "2x belongs together: 4 + 10 = 14.",
+  "vexp.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "vexp.i19.why": "Taking away −1 is adding 1: 6 + 1 = 7.",
+  "vexp.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vexp.i20.why": "2x = 2 × 7 = 14, and 20 − 14 = 6.",
+  "vexp.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "vexp.i21.why": "4² = 16, and 16 ÷ 2 = 8.",
+  "vexp.i22": "What does the whole line tell you? Tap one. Then tap the check mark.",
+  "vexp.i22.why": "3c is for the candles. The 5 is added once.",
+  "vexp.i23": "How do these two go together? Tap one. Then tap the check mark.",
+  "vexp.i23.why": "Which letter you choose does not matter. Only the number counts.",
+  "vexp.i24": "May a and b be the same number? Tap one. Then tap the check mark.",
+  "vexp.i24.why": "Different letters may stand for equal numbers.",
+  "vexp.i25": "By how much does it grow? Tap one. Then tap the check mark.",
+  "vexp.i25.why": "One more x is five more. The −2 stays as it is.",
+  "vexp.i26": "x gets larger and larger. What about this? Tap one. Then tap the check mark.",
+  "vexp.i26.why": "More and more is taken from 100.",
+  "vexp.i27": "What is it for x = 0? Tap one. Then tap the check mark.",
+  "vexp.i27.why": "7 × 0 = 0, and 0 + 9 = 9.",
+  "vexp.i28": "x is −8. What is this? Tap one. Then tap the check mark.",
+  "vexp.i28.why": "Half of −8.",
+  "vexp.i29": "What is the product here? Tap one. Then tap the check mark.",
+  "vexp.i29.why": "2 × 3 × 0 = 0.",
+  "vexp.i30": "How far is it around? Tap one. Then tap the check mark.",
+  "vexp.i30.why": "14 + 8 = 22. 7 × 4 = 28 would be the area.",
+  "vexp.i31": "What is x³ for x = −2? Tap one. Then tap the check mark.",
+  "vexp.i31.why": "(−2) × (−2) × (−2) = 4 × (−2).",
+  "vexp.i32": "Think of 3. What comes out? Tap one. Then tap the check mark.",
+  "vexp.i32.why": "(3 + 5) × 2 = 16, written as 2(n + 5)."
+ }
+}

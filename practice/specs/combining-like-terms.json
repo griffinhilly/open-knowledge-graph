@@ -1,0 +1,542 @@
+{
+ "topic": "combining-like-terms",
+ "learner": "self",
+ "understand": {
+  "like": "like terms have the same letters with the same exponents; plain numbers are like terms too",
+  "add": "add or subtract the numbers in front, keep the letters: 3x + 5x = 8x",
+  "one": "x means 1x and −x means −1x",
+  "unlike": "3x + 4y and 3x² + 5x stay as they are",
+  "sign": "the sign in front belongs to the term"
+ },
+ "can": {
+  "join-what-fits": {
+   "claim": "produce",
+   "does": "combines like terms with one letter and plain numbers"
+  },
+  "two-kinds-of-letters": {
+   "claim": "produce",
+   "does": "combines terms with two letters or with squares"
+  },
+  "like-or-unlike": {
+   "claim": "transfer",
+   "does": "decides what may be joined, tests with a number, uses it in shapes and stories, finds slips"
+  },
+  "sort-the-slips": {
+   "claim": "explain",
+   "does": "sorts terms by kind, combines them and proves the result with a number"
+  }
+ },
+ "errors": {
+  "takes-times-for-plus": {
+   "looks": "takes multiplying for a slide",
+   "suggests": "2x moves far points farther",
+   "next": "try the rule on (1, 1) and (3, 1)"
+  },
+  "loses-the-letter": {
+   "looks": "drops the letter",
+   "suggests": "5 of them is not 5",
+   "next": "what is counted?"
+  },
+  "forgets-the-hidden-one": {
+   "looks": "drops the x when its number is 1",
+   "suggests": "a is 1a",
+   "next": "write the 1 in front"
+  },
+  "goes-by-the-number-in-front": {
+   "looks": "calls terms alike because their numbers are equal",
+   "suggests": "letters and exponents decide",
+   "next": "cover the numbers"
+  },
+  "does-not-see-the-same-thing": {
+   "looks": "does not see that two ways of writing mean the same",
+   "suggests": "the order of factors does not matter; a quarter of n is n/4",
+   "next": "put in numbers"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "loses-the-number-behind": {
+   "looks": "lets the plain number vanish too",
+   "suggests": "only the x terms cancel",
+   "next": "what is left over?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "counts-terms-not-kinds": {
+   "looks": "counts every term, not the kinds",
+   "suggests": "like terms are one kind",
+   "next": "give each kind a color"
+  }
+ },
+ "tasks": [
+  {
+   "id": "join-what-fits",
+   "can": "join-what-fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "like"
+    ]
+   }
+  },
+  {
+   "id": "two-kinds-of-letters",
+   "can": "two-kinds-of-letters",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "like2",
+     "likeSq"
+    ]
+   }
+  },
+  {
+   "id": "like-or-unlike",
+   "can": "like-or-unlike",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "liket",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3x + 5x",
+      "a": "8x",
+      "no": {
+       "8x²": "adds-the-exponents",
+       "15x": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3x + 4y",
+      "a": "It stays 3x + 4y.",
+      "no": {
+       "It is 7xy.": "joins-unlike-terms",
+       "It is 7x.": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "9k − k",
+      "a": "8k",
+      "no": {
+       "8": "loses-the-letter",
+       "9": "forgets-the-hidden-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5a + 3b + 2a − b",
+      "a": "7a + 2b",
+      "no": {
+       "7a + 4b": "loses-the-sign-in-front",
+       "9ab": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "4y² + 3y",
+      "a": "No, it stays as it is.",
+      "no": {
+       "Yes, it is 7y².": "joins-unlike-terms",
+       "Yes, it is 7y³.": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x²",
+      "a": "−x²",
+      "no": {
+       "4x": "goes-by-the-number-in-front",
+       "4y²": "goes-by-the-number-in-front"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2ab + 5ba",
+      "a": "7ab",
+      "no": {
+       "7a²b²": "adds-the-exponents",
+       "They cannot be joined.": "does-not-see-the-same-thing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "7 + 2x",
+      "a": "It stays 7 + 2x.",
+      "no": {
+       "It is 9x.": "joins-unlike-terms",
+       "It is 14x.": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x − 8x",
+      "a": "−7x",
+      "no": {
+       "7x": "takes-the-wrong-sign",
+       "−8": "forgets-the-hidden-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5 − 3x + 2 + x",
+      "a": "7 − 2x",
+      "no": {
+       "7 − 4x": "loses-the-sign-in-front",
+       "5x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x + x² + x",
+      "a": "x² + 2x",
+      "no": {
+       "3x²": "joins-unlike-terms",
+       "x⁴": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "3x + 5x = 8x",
+      "a": "3 and 5 of the same are 8 of it.",
+      "no": {
+       "x + x is the same as x².": "misses-the-reason",
+       "3 and 5 are both odd.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2x + 3 and 5x",
+      "a": "x = 2",
+      "no": {
+       "x = 1": "does-not-test-the-claim",
+       "No number does.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Its sides are x, x + 2 and 2x.",
+      "a": "4x + 2",
+      "no": {
+       "4x² + 2": "adds-the-exponents",
+       "6x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "0.5x + 1.5x",
+      "a": "2x",
+      "no": {
+       "0.75x": "takes-times-for-plus",
+       "2x²": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x/2 + x/3",
+      "a": "5x/6",
+      "no": {
+       "2x/5": "adds-tops-and-bottoms",
+       "x/5": "adds-tops-and-bottoms"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4x − 4x + 4",
+      "a": "4",
+      "no": {
+       "0": "loses-the-number-behind",
+       "4x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 8m − 3 + 2m\nLine 2: = 8m + 2m − 3\nLine 3: = 10m − 3\nLine 4: = 7m",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 6k − 2 − 4k + 5\nLine 2: = 6k + 4k − 2 + 5\nLine 3: = 10k + 3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "loses-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 5y + y + 1\nLine 2: = 5y² + 1\nLine 3: for y = 2 that is 21",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 3a + 2b − a\nLine 2: = 3a − a + 2b\nLine 3: = 2a + 2b",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "4x + 7 − 2x² + x − 1",
+      "a": "3",
+      "no": {
+       "2": "joins-unlike-terms",
+       "5": "counts-terms-not-kinds"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A pen costs x dollars. You buy 3 on Monday, 4 on Tuesday, and a bag for 2 dollars.",
+      "a": "7x + 2",
+      "no": {
+       "9x": "joins-unlike-terms",
+       "12x + 2": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "2(x + 1) + 3x",
+      "a": "5x + 2",
+      "no": {
+       "5x + 1": "multiplies-one-part-only",
+       "7x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "−x − x",
+      "a": "−2x",
+      "no": {
+       "0": "takes-the-wrong-sign",
+       "−x²": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "10x + 4 − 10x",
+      "a": "It is 4 for every x.",
+      "no": {
+       "It is 14 for every x.": "joins-unlike-terms",
+       "It grows with x.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "17x − 7x",
+      "a": "10 × 3",
+      "no": {
+       "10 + 3": "adds-instead-of-multiplying",
+       "10 × 3 × 3": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x × x",
+      "a": "x²",
+      "no": {
+       "2x": "doubles-instead-of-squaring",
+       "x + 2": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "… + 4x = x",
+      "a": "−3x",
+      "no": {
+       "3x": "takes-the-wrong-sign",
+       "−4x": "forgets-the-hidden-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "7xy − 2x",
+      "a": "No, it stays 7xy − 2x.",
+      "no": {
+       "Yes, it is 5y.": "joins-unlike-terms",
+       "Yes, it is 7y − 2.": "cancels-terms-instead-of-factors"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sort-the-slips",
+   "can": "sort-the-slips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "3x, −x, 4, 2x², 5x, −7",
+      "r": "2x² + 7x − 3",
+      "c": "x = 2: both give 19",
+      "z": "x³"
+     },
+     {
+      "l": "2a, 5b, −a, 6, −2b, −1",
+      "r": "a + 3b + 5",
+      "c": "a = 2 and b = 1: both give 10",
+      "z": "ab"
+     },
+     {
+      "l": "y², 4y, −6, 3y², −y, 2",
+      "r": "4y² + 3y − 4",
+      "c": "y = 2: both give 18",
+      "z": "y³"
+     },
+     {
+      "l": "7n, −3, m, −2n, 4m, 8",
+      "r": "5n + 5m + 5",
+      "c": "n = 2 and m = 1: both give 20",
+      "z": "mn"
+     }
+    ]
+   },
+   "materials": "six slips of paper, a pencil",
+   "setup": "write each term on a slip, with its sign: {l}",
+   "ask": "lay slips of one kind together; what decides whether two are alike? | combine each group and write the sum ({r}) | prove it: put a number in for the letters, in the six slips and in your result ({c}) | mix the slips and lay them in another order: why does the result stay? | make a new slip with {z}: does it fit any of your groups? | write a rule for somebody who says that 3x + 4 is 7x, with a number that shows the slip",
+   "watch": [
+    {
+     "see": "a minus was left behind when a slip moved",
+     "means": "the sign belongs to the term",
+     "next": "write it on the slip in another color"
+    },
+    {
+     "see": "{z} is laid on a group",
+     "means": "its letters or exponents differ",
+     "next": "put in 2 and compare the values"
+    },
+    {
+     "see": "−x counted as nothing",
+     "means": "it means −1x",
+     "next": "write the 1"
+    },
+    {
+     "see": "test and result agree",
+     "means": "one number does not prove it, but it finds most slips",
+     "next": "test with 10 too"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parentheses first with fresh numbers": "distributive-property",
+  "fractions in front with fresh numbers": "no form; the list has one"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions"
+ ],
+ "lines": {
+  "liket.i1": "What is it? Tap one. Then tap the check mark.",
+  "liket.i1.why": "3 of them and 5 more are 8 of them.",
+  "liket.i2": "What is the simplest form? Tap one. Then tap the check mark.",
+  "liket.i2.why": "x and y are two numbers that may differ. For x = 1 and y = 10 it is 43.",
+  "liket.i3": "What is left? Tap one. Then tap the check mark.",
+  "liket.i3.why": "k is 1k, and 9 − 1 = 8.",
+  "liket.i4": "Which is it after combining? Tap one. Then tap the check mark.",
+  "liket.i4.why": "5a + 2a = 7a and 3b − b = 2b.",
+  "liket.i5": "Can this be made shorter? Tap one. Then tap the check mark.",
+  "liket.i5.why": "y² and y are different. For y = 2 it is 16 + 6 = 22, and 7y² is 28.",
+  "liket.i6": "Which one is a like term of this one? Tap one. Then tap the check mark.",
+  "liket.i6.why": "Letter and exponent must be the same. The number in front may differ.",
+  "liket.i7": "Are these alike? What is the sum? Tap one. Then tap the check mark.",
+  "liket.i7.why": "ab and ba are the same product.",
+  "liket.i8": "How far can you go? Tap one. Then tap the check mark.",
+  "liket.i8.why": "7 has no x. For x = 1 it is 9, for x = 2 it is 11.",
+  "liket.i9": "What is the difference? Tap one. Then tap the check mark.",
+  "liket.i9.why": "1 − 8 = −7.",
+  "liket.i10": "Which one is it, sign by sign? Tap one. Then tap the check mark.",
+  "liket.i10.why": "5 + 2 = 7 and −3x + x = −2x.",
+  "liket.i11": "There are two kinds here. What comes out? Tap one. Then tap the check mark.",
+  "liket.i11.why": "The two x are alike. The x² is another kind.",
+  "liket.i12": "Why is this right? Tap one. Then tap the check mark.",
+  "liket.i12.why": "It is the distributive property: (3 + 5) × x.",
+  "liket.i13": "Which number shows that these differ? Tap one. Then tap the check mark.",
+  "liket.i13.why": "For 2 they are 7 and 10. For 1 both are 5, and that is only luck.",
+  "liket.i14": "How long is the way around the triangle? Tap one. Then tap the check mark.",
+  "liket.i14.why": "x + x + 2x = 4x, and the 2 stays.",
+  "liket.i15": "The numbers in front are decimals. What is the sum? Tap one. Then tap the check mark.",
+  "liket.i15.why": "0.5 + 1.5 = 2.",
+  "liket.i16": "What do these fractions make? Tap one. Then tap the check mark.",
+  "liket.i16.why": "3x/6 + 2x/6 = 5x/6. For x = 6 it is 3 + 2 = 5.",
+  "liket.i17": "What is left in the end? Tap one. Then tap the check mark.",
+  "liket.i17.why": "The two x terms cancel. The 4 is still there.",
+  "liket.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "liket.i18.why": "10m and −3 are different kinds. The answer is 10m − 3.",
+  "liket.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "liket.i19.why": "The minus belongs to 4k and moves with it: 2k + 3.",
+  "liket.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "liket.i20.why": "5y + y = 6y, so for y = 2 it is 13.",
+  "liket.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "liket.i21.why": "The terms may change places if each keeps its sign.",
+  "liket.i22": "How many kinds of terms are there? Tap one. Then tap the check mark.",
+  "liket.i22.why": "x terms, plain numbers and an x² term: −2x² + 5x + 6.",
+  "liket.i23": "What did it cost in all? Tap one. Then tap the check mark.",
+  "liket.i23.why": "3x + 4x = 7x. The bag has its own price.",
+  "liket.i24": "First open the parentheses. What is it? Tap one. Then tap the check mark.",
+  "liket.i24.why": "2x + 2 + 3x.",
+  "liket.i25": "Two minus signs. What do you get? Tap one. Then tap the check mark.",
+  "liket.i25.why": "−1 − 1 = −2. For x = 3 it is −3 − 3 = −6.",
+  "liket.i26": "What can you say about its value? Tap one. Then tap the check mark.",
+  "liket.i26.why": "The x terms cancel, so x does not matter.",
+  "liket.i27": "x is 3. What is the quick way? Tap one. Then tap the check mark.",
+  "liket.i27.why": "First combine: 10x. Then put the number in: 30.",
+  "liket.i28": "Here the sign is ×. What is it? Tap one. Then tap the check mark.",
+  "liket.i28.why": "2x would be x + x. For x = 5 they are 25 and 10.",
+  "liket.i29": "What must stand in the gap? Tap one. Then tap the check mark.",
+  "liket.i29.why": "1 − 4 = −3.",
+  "liket.i30": "Both terms have an x. Can this be made shorter? Tap one. Then tap the check mark.",
+  "liket.i30.why": "xy and x are different kinds."
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "title": "Force, mass and acceleration",
+ "intro": "You are learning how net force and mass set the acceleration. You calculate, sort cases and test claims.",
+ "errors": {
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Acceleration = net force ÷ mass."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Check whether anything here is really shared between two."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "leaves-out-one-force": {
+   "means": "You may have counted one force only.",
+   "next": "List every force before you add."
+  },
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "subtracts-same-way-forces": {
+   "means": "You may have subtracted forces that point the same way.",
+   "next": "Forces in the same direction add up."
+  },
+  "leaves-out-the-mass": {
+   "means": "You may have left out the mass.",
+   "next": "Find the acceleration first: net force ÷ mass."
+  },
+  "acc-as-up": {
+   "means": "A push or a high speed can suggest speeding up.",
+   "next": "Ask whether a force is left over in the direction of the motion."
+  },
+  "acc-as-no": {
+   "means": "The speed may look steady, or the thing rests for a moment.",
+   "next": "Add up all the forces. Is the sum really zero?"
+  },
+  "acc-as-dn": {
+   "means": "A force against the motion can suggest slowing down.",
+   "next": "Compare both sides. Is the force against the motion the larger one?"
+  }
+ },
+ "tasks": {
+  "force-up-mass-up": {
+   "title": "Twice the force, twice the mass",
+   "about": "Case 1: y is always x times the same number. Then x is the net force in N, and the mass stays. Case 2: x times y stays the same. Then x is the mass in kg, and the force stays. In both, y is the acceleration in m/s². Type the number only."
+  },
+  "push-mass-speed-up": {
+   "title": "Push, mass and speeding up",
+   "about": "This checks that you can work out net force, mass or acceleration, with friction too."
+  },
+  "speeding-up-or-not": {
+   "title": "Speeding up or not?",
+   "about": "This checks that you can tell acceleration from speed, and net force from force."
+  },
+  "two-coins-one-push": {
+   "title": "One push, two masses",
+   "materials": "a strip of stiff card about 20 cm long; {a}; {b}; a ruler; paper and pencil; a table with free space behind it",
+   "setup": "Fold the card strip into a V. On the table, press the V nearly flat between {a} on one side and {b} on the other.\nNothing is lifted or thrown.",
+   "say": "1. Write down first which one will leave faster, and why.\n2. Open your fingers from both at once, so that the card springs open.\n3. Do five tries. Measure how far each side goes, and take the middle results.\n4. Usual result: {r}\n5. Explain it with a = F ÷ m. The card pushes both sides equally hard, so what is different?\n6. Friction slows both afterward. The heavier one has more friction and more mass. So on one table both slow down about alike.",
+   "watch": [
+    {
+     "see": "If you say that the heavy side got less push:",
+     "means": "The card pushes both sides equally hard, at the same time.",
+     "next": "Say what differs: the mass, so the acceleration."
+    },
+    {
+     "see": "If the results jump about:",
+     "means": "The card did not touch both in the middle, or one finger let go late.",
+     "next": "Mark the places with pencil and do five more."
+    },
+    {
+     "see": "If you explain it with the same force and unlike masses:",
+     "means": "That is the second law, used right.",
+     "next": "Predict what happens with equal things on both sides."
+    }
+   ],
+   "safety": "Keep the pieces flat on the table and your face away from the card. Small parts are a choking risk for a child under 3 or one who mouths things. Count them and put them away.",
+   "values": {
+    "the single coin comes out farther": "The single coin comes out farther.",
+    "the pair comes out farther": "The pair comes out farther.",
+    "the bare eraser comes out farther, if both slide on the same side": "The bare eraser comes out farther, if both slide on the same side.",
+    "the empty cap comes out faster and usually farther": "The empty cap comes out faster and usually farther.",
+    "the empty box shoots off faster and farther": "The empty box shoots off faster and farther.",
+    "one large coin": "one large coin",
+    "two of these coins taped together": "two of these coins taped together",
+    "two coins taped together": "two coins taped together",
+    "four of the same coins taped together": "four of the same coins taped together",
+    "an eraser": "an eraser",
+    "the same kind of eraser with two coins taped on top": "the same kind of eraser with two coins taped on top",
+    "one bottle cap": "one bottle cap",
+    "the same kind of cap with modeling clay inside": "the same kind of cap with modeling clay inside",
+    "the same box with ten coins inside": "the same box with ten coins inside",
+    "a small empty card box, such as one for tea bags": "a small empty card box, such as one for tea bags"
+   }
+  },
+  "mend-the-force-claim": {
+   "title": "Mend the force claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody writes:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Write a new false claim about force and mass, and mend that one too.",
+   "watch": [
+    {
+     "see": "If you say it is wrong but give no numbers:",
+     "means": "A feeling is not a test yet.",
+     "next": "Take 10 kg and choose a force."
+    },
+    {
+     "see": "If you mix up speed and acceleration:",
+     "means": "Speed is how fast now. Acceleration is how much the velocity changes each second.",
+     "next": "Ask whether the number changes."
+    },
+    {
+     "see": "If your new sentence says “net force”:",
+     "means": "You have the most important word.",
+     "next": "Explain to somebody what “net” means."
+    }
+   ],
+   "values": {
+    "net force 0 means the velocity does not change; it may roll on at a steady 5 m/s": "Net force 0 means that the velocity does not change. It may roll on at a steady 5 m/s.",
+    "net force first: 50 − 20 = 30; then 30 / 10 = 3 m/s²": "Net force comes first: 50 − 20 = 30. Then 30 ÷ 10 = 3 m/s².",
+    "(2 × F) / (2 × m) is the same as F / m: the acceleration stays": "(2 × F) ÷ (2 × m) is the same as F ÷ m. So the acceleration stays.",
+    "force gives acceleration; a small force for a long time can bring more speed: 2 m/s² for 10 seconds gives 20 m/s, 5 m/s² for 2 seconds gives 10 m/s": "Force gives acceleration. A small force for long can bring more speed. 2 m/s² for 10 seconds gives 20 m/s. 5 m/s² for 2 seconds gives 10 m/s.",
+    "any net force will do it: 3,000 N on 6,000 kg gives 0.5 m/s²": "Any net force will do it: 3,000 N on 6,000 kg gives 0.5 m/s².",
+    "A cart has a net force of 0, so it stands still.": "A cart has a net force of 0, so it stands still.",
+    "A box of 10 kg is pushed with 50 N against 20 N of friction, so a = 50 / 10 = 5 m/s².": "A box of 10 kg is pushed with 50 N against 20 N of friction. So a = 50 / 10 = 5 m/s².",
+    "Twice the mass and twice the force: four times the acceleration.": "Twice the mass and twice the force: four times the acceleration.",
+    "A larger force always means a larger speed.": "A larger force always means a larger speed.",
+    "A truck cannot accelerate, since it is too heavy.": "A truck cannot accelerate, since it is too heavy."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i1.why": "Acceleration = net force ÷ mass: 20 ÷ 5 = 4 m/s².",
+  "num.i2": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i2.why": "Acceleration = net force ÷ mass: 18 ÷ 6 = 3 m/s².",
+  "num.i3": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i3.why": "Acceleration = net force ÷ mass: 12 ÷ 4 = 3 m/s².",
+  "num.i4": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i4.why": "Acceleration = net force ÷ mass: 6 ÷ 12 = 0.5 m/s².",
+  "num.i5": "How large is the net force? Tap one. Then tap the check mark.",
+  "num.i5.why": "Net force = mass × acceleration: 4 × 3 = 12 N.",
+  "num.i6": "How large is the net force? Tap one. Then tap the check mark.",
+  "num.i6.why": "Net force = mass × acceleration: 25 × 2 = 50 N.",
+  "num.i7": "How large is the net force? Tap one. Then tap the check mark.",
+  "num.i7.why": "Net force = mass × acceleration: 8 × 1.5 = 12 N.",
+  "num.i8": "How large is the net force? Tap one. Then tap the check mark.",
+  "num.i8.why": "Net force = mass × acceleration: 60 × 0.5 = 30 N.",
+  "num.i9": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i9.why": "Net force: 30 − 10 = 20; acceleration: 20 ÷ 5 = 4 m/s².",
+  "num.i10": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i10.why": "Net force: 50 − 20 = 30; acceleration: 30 ÷ 10 = 3 m/s².",
+  "num.i11": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i11.why": "Net force: 24 − 6 = 18; acceleration: 18 ÷ 3 = 6 m/s².",
+  "num.i12": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i12.why": "Net force: 45 − 5 = 40; acceleration: 40 ÷ 8 = 5 m/s².",
+  "num.i13": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i13.why": "Mass = net force ÷ acceleration: 24 ÷ 3 = 8 kg.",
+  "num.i14": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i14.why": "Mass = net force ÷ acceleration: 40 ÷ 5 = 8 kg.",
+  "num.i15": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i15.why": "Mass = net force ÷ acceleration: 9 ÷ 0.5 = 18 kg.",
+  "num.i16": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i16.why": "Mass = net force ÷ acceleration: 36 ÷ 2 = 18 kg.",
+  "num.i17": "How large is the acceleration now? Tap one. Then tap the check mark.",
+  "num.i17.why": "2 times the mass, half of the acceleration: 6 ÷ 2 = 3 m/s².",
+  "num.i18": "How large is the acceleration now? Tap one. Then tap the check mark.",
+  "num.i18.why": "3 times the mass, one third of the acceleration: 12 ÷ 3 = 4 m/s².",
+  "num.i19": "How large is the acceleration now? Tap one. Then tap the check mark.",
+  "num.i19.why": "4 times the mass, one quarter of the acceleration: 8 ÷ 4 = 2 m/s².",
+  "num.i20": "How large is the acceleration now? Tap one. Then tap the check mark.",
+  "num.i20.why": "5 times the mass, one fifth of the acceleration: 10 ÷ 5 = 2 m/s².",
+  "num.i21": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i21.why": "Net force: 30 + 20 = 50; acceleration: 50 ÷ 10 = 5 m/s².",
+  "num.i22": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i22.why": "Net force: 15 + 25 = 40; acceleration: 40 ÷ 8 = 5 m/s².",
+  "num.i23": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i23.why": "Net force: 40 + 60 = 100; acceleration: 100 ÷ 20 = 5 m/s².",
+  "num.i24": "How large is the acceleration? Tap one. Then tap the check mark.",
+  "num.i24.why": "Net force: 12 + 18 = 30; acceleration: 30 ÷ 6 = 5 m/s².",
+  "num.i25": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i25.why": "Net force: 10 × 3 = 30; friction takes the rest: 50 − 30 = 20 N.",
+  "num.i26": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i26.why": "Net force: 4 × 2 = 8; friction takes the rest: 20 − 8 = 12 N.",
+  "num.i27": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i27.why": "Net force: 6 × 5 = 30; friction takes the rest: 35 − 30 = 5 N.",
+  "num.i28": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i28.why": "Net force: 20 × 1.5 = 30; friction takes the rest: 60 − 30 = 30 N.",
+  "num.i29": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i29.why": "Acceleration: 20 ÷ 5 = 4; gained in 3 seconds: 4 × 3 = 12 m/s.",
+  "num.i30": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i30.why": "Acceleration: 12 ÷ 6 = 2; gained in 4 seconds: 2 × 4 = 8 m/s.",
+  "num.i31": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i31.why": "Acceleration: 30 ÷ 10 = 3; gained in 5 seconds: 3 × 5 = 15 m/s.",
+  "num.i32": "How fast is it then? Tap one. Then tap the check mark.",
+  "num.i32.why": "Acceleration: 8 ÷ 16 = 0.5; gained in 6 seconds: 0.5 × 6 = 3 m/s.",
+  "acc.up": "Every item has its own reason.",
+  "acc.r1": "300 N are left over in the direction of the motion.",
+  "acc.r2": "At first, air hardly holds back, so the net force points down.",
+  "acc.r3": "The leftover force points downhill, along the motion.",
+  "acc.r4": "30 N to the left are left over, and it moves left.",
+  "acc.r5": "It is slow, but a force is left over along the motion.",
+  "acc.r6": "Nothing cancels that one force.",
+  "acc.r7": "The net force points along the motion, so the speed grows.",
+  "acc.r8": "The push points the way the puck already moves.",
+  "acc.r9": "A small net force on a large mass gives a small acceleration.",
+  "acc.r10": "The leftover force is small, but it points along the motion.",
+  "acc.r11": "At that moment the air pushes less than gravity pulls.",
+  "acc.no": "Every item has its own reason.",
+  "acc.r12": "The two forces cancel, so the motion goes on unchanged.",
+  "acc.r13": "It goes steady and straight: the engine just makes up for drag and friction.",
+  "acc.r14": "It stands, and no force is left over.",
+  "acc.r15": "No force acts, so it goes on at the same speed.",
+  "acc.r16": "The speed is steady, so friction is 60 N too.",
+  "acc.r17": "Friction holds with 20 N, so the net force is zero.",
+  "acc.r18": "The cord pulls up as hard as gravity pulls down.",
+  "acc.r19": "The speed is high, but the net force is zero.",
+  "acc.r20": "The cable pulls exactly as hard as gravity.",
+  "acc.r21": "The forces are equal and opposite, so nothing is left over.",
+  "acc.r22": "The forces are equal, so the velocity stays.",
+  "acc.dn": "Every item has its own reason.",
+  "acc.r23": "Grass and air both push backward, and nothing pushes forward.",
+  "acc.r24": "The road pushes back on the wheels, against the motion.",
+  "acc.r25": "Gravity points down while the ball moves up.",
+  "acc.r26": "The water holds it back and nothing drives it.",
+  "acc.r27": "20 N are left over to the left, against the motion.",
+  "acc.r28": "A small friction acts, with nothing against it.",
+  "acc.r29": "The net force points against the motion.",
+  "acc.r30": "It still falls, but the net force points up.",
+  "acc.r31": "Air and tires push back, and nothing pushes forward.",
+  "acc.r32": "A backward force acts on a forward motion.",
+  "acc.r33": "The drag points against its motion.",
+  "acc": "Is the thing accelerating, and which way does it change? Tap one. Then tap the check mark."
+ }
+}

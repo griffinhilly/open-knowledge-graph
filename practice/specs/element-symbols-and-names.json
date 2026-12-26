@@ -1,0 +1,1043 @@
+{
+ "topic": "element-symbols-and-names",
+ "learner": "self",
+ "understand": {
+  "rule": "a symbol has one or two letters: the first is a capital, the second small",
+  "why": "the size of the letters carries meaning: Co is the metal cobalt, CO is carbon and oxygen",
+  "old": "eleven common symbols come from older names: Na, K, Fe, Ag, Au, Cu, Hg, Pb, Sn, Sb, W",
+  "world": "the names differ between languages, the symbols do not",
+  "core": "nobody needs all 118; 30 to 40 cover a school course"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "reads a line of symbols and counts the elements"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "matches symbol and name both ways"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a symbol line for others to read"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends a wrongly written symbol"
+  }
+ },
+ "errors": {
+  "splits-the-symbol": {
+   "looks": "counts the small letter as an element of its own",
+   "suggests": "a small letter belongs to the capital before it",
+   "next": "how many capitals do you see?"
+  },
+  "joins-two": {
+   "looks": "reads two capitals as one element",
+   "suggests": "each capital starts a new element",
+   "next": "where does the next capital begin?"
+  },
+  "counts-atoms": {
+   "looks": "gives the number of atoms",
+   "suggests": "the question asks for kinds of elements",
+   "next": "which symbols are different?"
+  },
+  "english-guess": {
+   "looks": "guesses from the English name",
+   "suggests": "some symbols come from older names",
+   "next": "what was the old name?"
+  },
+  "takes-a-neighbor": {
+   "looks": "takes a symbol that looks alike",
+   "suggests": "many symbols share the first letter",
+   "next": "which other letter is in the name?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a symbol or name that starts alike",
+   "suggests": "sodium and sulfur both start with S; their symbols do not",
+   "next": "which older name stands behind it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-line",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "CO",
+      "a": "2",
+      "no": {
+       "1": "joins-two",
+       "3": "splits-the-symbol"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Co",
+      "a": "1",
+      "no": {
+       "2": "splits-the-symbol",
+       "0": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "NaCl",
+      "a": "2",
+      "no": {
+       "4": "splits-the-symbol",
+       "1": "joins-two"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "C₁₂H₂₂O₁₁ is table sugar.",
+      "a": "3",
+      "no": {
+       "45": "counts-atoms",
+       "1": "joins-two"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "NaHCO₃ is baking soda.",
+      "a": "4",
+      "no": {
+       "6": "counts-atoms",
+       "5": "splits-the-symbol"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "HF and Hf",
+      "a": "two elements against one",
+      "no": {
+       "none, only the handwriting": "joins-two",
+       "one is a gas, one its liquid": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "SN and Sn",
+      "a": "Sn",
+      "no": {
+       "SN": "joins-two",
+       "both": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You see “cu” on a label.",
+      "a": "Cu",
+      "no": {
+       "CU": "joins-two",
+       "Co": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You see “MG” in a notebook, and magnesium is meant.",
+      "a": "Mg",
+      "no": {
+       "mG": "splits-the-symbol",
+       "Mn": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Go” stands in a list of metals, and gold is meant.",
+      "a": "Au",
+      "no": {
+       "Gd": "english-guess",
+       "Ag": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Si, for silver”",
+      "a": "Si is silicon; silver is Ag",
+      "no": {
+       "Si should be SI": "joins-two",
+       "Silver has no symbol": "english-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“P, for potassium”",
+      "a": "P is phosphorus; potassium is K",
+      "no": {
+       "P should be Po": "english-guess",
+       "P should be small": "splits-the-symbol"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“T, for tin”",
+      "a": "Tin is Sn",
+      "no": {
+       "Tin is Ti": "english-guess",
+       "Tin is Tn": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A pipe is marked Pb.",
+      "a": "lead",
+      "no": {
+       "phosphorus and boron": "splits-the-symbol",
+       "platinum": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A thermometer in a museum is marked Hg.",
+      "a": "mercury",
+      "no": {
+       "hydrogen gas": "splits-the-symbol",
+       "magnesium": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A light bulb drawing says W at the thin wire.",
+      "a": "tungsten",
+      "no": {
+       "water": "english-guess",
+       "copper": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A vitamin label says: Fe 8 mg.",
+      "a": "iron",
+      "no": {
+       "fluorine": "splits-the-symbol",
+       "zinc": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A water report says: Na 12 mg, Ca 40 mg.",
+      "a": "sodium and calcium",
+      "no": {
+       "nitrogen and carbon": "splits-the-symbol",
+       "nickel and cobalt": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A fertilizer bag says: N, P, K.",
+      "a": "nitrogen, phosphorus, potassium",
+      "no": {
+       "nickel, platinum, krypton": "takes-a-neighbor",
+       "neon, potassium, calcium": "english-guess"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In Spanish iron is “hierro”, in German “Eisen”.",
+      "a": "Fe in both",
+      "no": {
+       "Hi and Ei": "english-guess",
+       "Ir and Ei": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "H₂O and HO₂ on the board",
+      "a": "which atom there are two of",
+      "no": {
+       "which elements they hold": "joins-two",
+       "only the size of the paper": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The letters of “Bacon” can be written as Ba, C, O, N.",
+      "a": "4",
+      "no": {
+       "5": "splits-the-symbol",
+       "3": "joins-two"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Snow” written as Sn, O, W",
+      "a": "tin, oxygen, tungsten",
+      "no": {
+       "silicon, oxygen, water": "english-guess",
+       "sulfur, neon, tungsten": "splits-the-symbol"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Can the letter J stand alone for an element?",
+      "a": "No symbol uses J",
+      "no": {
+       "Yes, for iodine": "english-guess",
+       "Yes, for gold": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "KCl is used as a plant food.",
+      "a": "potassium",
+      "no": {
+       "krypton": "takes-a-neighbor",
+       "calcium": "splits-the-symbol"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "CaCO₃ is chalk.",
+      "a": "calcium",
+      "no": {
+       "carbon": "splits-the-symbol",
+       "cadmium": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "MnO₂ in a notebook",
+      "a": "manganese",
+      "no": {
+       "magnesium": "takes-a-neighbor",
+       "mercury": "english-guess"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone reads Cs₂ as “carbon and sulfur”.",
+      "a": "the small s",
+      "no": {
+       "the little 2": "counts-atoms",
+       "the old Latin name": "english-guess"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "NO and No",
+      "a": "one element, nobelium",
+      "no": {
+       "nitrogen and oxygen": "joins-two",
+       "no element at all": "english-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Element 113 was found by a team in Japan.",
+      "a": "Nh, for nihonium",
+      "no": {
+       "Jp, for Japan": "english-guess",
+       "NH, for nihonium": "joins-two"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Sb stands on a chart of metalloids.",
+      "a": "antimony",
+      "no": {
+       "sulfur with boron": "splits-the-symbol",
+       "tin": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Five symbols: S, Si, Sn, Sb, Sr.",
+      "a": "Si",
+      "no": {
+       "S": "splits-the-symbol",
+       "Sn": "takes-a-neighbor"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "AgCl darkens in light.",
+      "a": "silver",
+      "no": {
+       "gold": "takes-a-neighbor",
+       "argon": "english-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "name-and-symbol",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "sym",
+    "pairs": [
+     {
+      "q": "sodium",
+      "a": "Na",
+      "near": [
+       "S",
+       "Ag"
+      ],
+      "w": "r1"
+     },
+     {
+      "q": "sulfur",
+      "a": "S",
+      "near": [
+       "Na",
+       "Si"
+      ],
+      "w": "r2"
+     },
+     {
+      "q": "potassium",
+      "a": "K",
+      "near": [
+       "P",
+       "Ca"
+      ],
+      "w": "r3"
+     },
+     {
+      "q": "phosphorus",
+      "a": "P",
+      "near": [
+       "K",
+       "Pb"
+      ],
+      "w": "r4"
+     },
+     {
+      "q": "iron",
+      "a": "Fe",
+      "near": [
+       "I",
+       "F"
+      ],
+      "w": "r5"
+     },
+     {
+      "q": "iodine",
+      "a": "I",
+      "near": [
+       "Fe",
+       "In"
+      ],
+      "w": "r6"
+     },
+     {
+      "q": "silver",
+      "a": "Ag",
+      "near": [
+       "Si",
+       "Au"
+      ],
+      "w": "r7"
+     },
+     {
+      "q": "gold",
+      "a": "Au",
+      "near": [
+       "Ag",
+       "Ar"
+      ],
+      "w": "r8"
+     },
+     {
+      "q": "copper",
+      "a": "Cu",
+      "near": [
+       "Co",
+       "C"
+      ],
+      "w": "r9"
+     },
+     {
+      "q": "cobalt",
+      "a": "Co",
+      "near": [
+       "Cu",
+       "C"
+      ],
+      "w": "r10"
+     },
+     {
+      "q": "carbon",
+      "a": "C",
+      "near": [
+       "Ca",
+       "Co"
+      ],
+      "w": "r11"
+     },
+     {
+      "q": "calcium",
+      "a": "Ca",
+      "near": [
+       "C",
+       "Cl"
+      ],
+      "w": "r12"
+     },
+     {
+      "q": "chlorine",
+      "a": "Cl",
+      "near": [
+       "Cr",
+       "Ca"
+      ],
+      "w": "r13"
+     },
+     {
+      "q": "chromium",
+      "a": "Cr",
+      "near": [
+       "Cl",
+       "Cu"
+      ],
+      "w": "r14"
+     },
+     {
+      "q": "magnesium",
+      "a": "Mg",
+      "near": [
+       "Mn",
+       "Hg"
+      ],
+      "w": "r15"
+     },
+     {
+      "q": "manganese",
+      "a": "Mn",
+      "near": [
+       "Mg",
+       "Hg"
+      ],
+      "w": "r16"
+     },
+     {
+      "q": "mercury",
+      "a": "Hg",
+      "near": [
+       "Mg",
+       "H"
+      ],
+      "w": "r17"
+     },
+     {
+      "q": "lead",
+      "a": "Pb",
+      "near": [
+       "Li",
+       "P"
+      ],
+      "w": "r18"
+     },
+     {
+      "q": "lithium",
+      "a": "Li",
+      "near": [
+       "Pb",
+       "He"
+      ],
+      "w": "r19"
+     },
+     {
+      "q": "tin",
+      "a": "Sn",
+      "near": [
+       "Ti",
+       "Si"
+      ],
+      "w": "r20"
+     },
+     {
+      "q": "titanium",
+      "a": "Ti",
+      "near": [
+       "Sn",
+       "W"
+      ],
+      "w": "r21"
+     },
+     {
+      "q": "tungsten",
+      "a": "W",
+      "near": [
+       "Ti",
+       "Sn"
+      ],
+      "w": "r22"
+     },
+     {
+      "q": "nitrogen",
+      "a": "N",
+      "near": [
+       "Ni",
+       "Ne"
+      ],
+      "w": "r23"
+     },
+     {
+      "q": "nickel",
+      "a": "Ni",
+      "near": [
+       "N",
+       "Ne"
+      ],
+      "w": "r24"
+     },
+     {
+      "q": "neon",
+      "a": "Ne",
+      "near": [
+       "N",
+       "Ni"
+      ],
+      "w": "r25"
+     },
+     {
+      "q": "argon",
+      "a": "Ar",
+      "near": [
+       "Ag",
+       "Al"
+      ],
+      "w": "r26"
+     },
+     {
+      "q": "aluminum",
+      "a": "Al",
+      "near": [
+       "Ar",
+       "Au"
+      ],
+      "w": "r27"
+     },
+     {
+      "q": "silicon",
+      "a": "Si",
+      "near": [
+       "Ag",
+       "S"
+      ],
+      "w": "r28"
+     },
+     {
+      "q": "helium",
+      "a": "He",
+      "near": [
+       "H",
+       "Hg"
+      ],
+      "w": "r29"
+     },
+     {
+      "q": "hydrogen",
+      "a": "H",
+      "near": [
+       "He",
+       "Hg"
+      ],
+      "w": "r30"
+     },
+     {
+      "q": "boron",
+      "a": "B",
+      "near": [
+       "Br",
+       "Ba"
+      ],
+      "w": "r31"
+     },
+     {
+      "q": "bromine",
+      "a": "Br",
+      "near": [
+       "B",
+       "Ba"
+      ],
+      "w": "r32"
+     },
+     {
+      "q": "barium",
+      "a": "Ba",
+      "near": [
+       "B",
+       "Br"
+      ],
+      "w": "r33"
+     },
+     {
+      "q": "zinc",
+      "a": "Zn",
+      "near": [
+       "Sn",
+       "Fe"
+      ],
+      "w": "r34"
+     },
+     {
+      "q": "oxygen",
+      "a": "O",
+      "near": [
+       "Au",
+       "N"
+      ],
+      "w": "r35"
+     },
+     {
+      "q": "fluorine",
+      "a": "F",
+      "near": [
+       "Fe",
+       "P"
+      ],
+      "w": "r36"
+     },
+     {
+      "q": "krypton",
+      "a": "Kr",
+      "near": [
+       "K",
+       "C"
+      ],
+      "w": "r37"
+     },
+     {
+      "q": "antimony",
+      "a": "Sb",
+      "near": [
+       "Sn",
+       "Ag"
+      ],
+      "w": "r38"
+     },
+     {
+      "q": "platinum",
+      "a": "Pt",
+      "near": [
+       "Pb",
+       "P"
+      ],
+      "w": "r39"
+     },
+     {
+      "q": "uranium",
+      "a": "U",
+      "near": [
+       "W",
+       "Au"
+      ],
+      "w": "r40"
+     },
+     {
+      "q": "arsenic",
+      "a": "As",
+      "near": [
+       "Ag",
+       "Ar"
+      ],
+      "w": "r41"
+     },
+     {
+      "q": "radon",
+      "a": "Rn",
+      "near": [
+       "Ra",
+       "Ar"
+      ],
+      "w": "r42"
+     },
+     {
+      "q": "radium",
+      "a": "Ra",
+      "near": [
+       "Rn",
+       "Ar"
+      ],
+      "w": "r43"
+     },
+     {
+      "q": "xenon",
+      "a": "Xe",
+      "near": [
+       "Zn",
+       "Ne"
+      ],
+      "w": "r44"
+     },
+     {
+      "q": "indium",
+      "a": "In",
+      "near": [
+       "I",
+       "Fe"
+      ],
+      "w": "r45"
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "write-a-spec-line",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Bacon, Snow",
+      "r": "Ba C O N, Ba Co N or B Ac O N; Sn O W, S No W or S N O W"
+     },
+     {
+      "w": "Cocoa, Phone",
+      "r": "every cut leaves the last A over, so cocoa cannot be spelled; P H O Ne or P Ho Ne works"
+     },
+     {
+      "w": "Nose, Chin",
+      "r": "No Se or N O Se; C H In or C H I N"
+     },
+     {
+      "w": "Lion, Swan",
+      "r": "Li O N; S W and then A fails, so swan cannot be spelled"
+     },
+     {
+      "w": "Brain, Bones",
+      "r": "B Ra In or B Ra I N; B O Ne S or B O N Es"
+     },
+     {
+      "w": "Pirate, Crab",
+      "r": "P Ir At leaves an E over, but P I Ra Te works; Cr and then A fails, but C Ra B works"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a periodic table to look at",
+   "setup": "spell with symbols: {w}",
+   "ask": "find element symbols that spell each word, capitals and small letters exactly right | write the names of the elements under it | compare: {r} | now find a word of your own with at least three symbols, and one that cannot be spelled | say why it cannot",
+   "watch": [
+    {
+     "see": "you write a symbol with two capitals",
+     "means": "then it names two elements",
+     "next": "make the second letter small"
+    },
+    {
+     "see": "you say at once that it cannot be done",
+     "means": "another cut may work",
+     "next": "try one letter first, then two"
+    },
+    {
+     "see": "you find two ways",
+     "means": "that can happen",
+     "next": "write both; the capitals show which one you mean"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-label",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "CO is a hard gray metal.",
+      "e": "CO is carbon and oxygen, a poisonous gas; the metal cobalt is Co"
+     },
+     {
+      "x": "Table salt is NACL.",
+      "e": "NACL would be N, A, C, L, and there is no A or L; it is NaCl"
+     },
+     {
+      "x": "My ring is Ag, so it is gold.",
+      "e": "Ag is silver; gold is Au"
+     },
+     {
+      "x": "Bananas contain P, potassium.",
+      "e": "P is phosphorus; potassium is K"
+     },
+     {
+      "x": "Tin foil is Al, so Al means tin.",
+      "e": "kitchen foil is aluminum today; tin is Sn"
+     },
+     {
+      "x": "We learned all symbols from the English names.",
+      "e": "not all: Na, K, Fe, Cu, Ag, Sn, Sb, W, Au, Hg and Pb come from other names"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a periodic table to look at",
+   "setup": "somebody wrote: “{x}”",
+   "ask": "what does the line really say, letter by letter? | what was probably meant? | compare: {e} | write it correctly and add one sentence on why the size of the letter matters",
+   "watch": [
+    {
+     "see": "you say that everybody knows what is meant",
+     "means": "with CO and Co the reader cannot know",
+     "next": "name both meanings"
+    },
+    {
+     "see": "you correct it but cannot say why",
+     "means": "the rule is short: one capital for each element",
+     "next": "count the capitals before and after"
+    }
+   ],
+   "safety": "paper only; CO, carbon monoxide, is a poisonous gas: nothing here is made or tried"
+  }
+ ],
+ "lines": {
+  "num.i1": "how many elements are named here? | Tap one. Then tap the check mark.",
+  "num.i1.why": "two capitals: carbon and oxygen",
+  "num.i2": "how many elements are named here? | Tap one. Then tap the check mark.",
+  "num.i2.why": "one capital with a small letter: cobalt",
+  "num.i3": "how many elements are named here? | Tap one. Then tap the check mark.",
+  "num.i3.why": "Na and Cl",
+  "num.i4": "how many different elements is it made of? | Tap one. Then tap the check mark.",
+  "num.i4.why": "carbon, hydrogen and oxygen",
+  "num.i5": "how many different elements is it made of? | Tap one. Then tap the check mark.",
+  "num.i5.why": "sodium, hydrogen, carbon, oxygen",
+  "num.i6": "what is the difference? | Tap one. Then tap the check mark.",
+  "num.i6.why": "HF is hydrogen with fluorine; Hf is hafnium",
+  "num.i7": "which one is tin? | Tap one. Then tap the check mark.",
+  "num.i7.why": "SN would be sulfur and nitrogen",
+  "num.i8": "how should copper be written? | Tap one. Then tap the check mark.",
+  "num.i8.why": "first letter big, second small",
+  "num.i9": "how is it written correctly? | Tap one. Then tap the check mark.",
+  "num.i9.why": "Mn is manganese",
+  "num.i10": "what is right? | Tap one. Then tap the check mark.",
+  "num.i10.why": "from “aurum”; Ag is silver",
+  "num.i11": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i11.why": "silver comes from “argentum”",
+  "num.i12": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i12.why": "K comes from “kalium”",
+  "num.i13": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i13.why": "Ti is titanium",
+  "num.i14": "what is it made of? | Tap one. Then tap the check mark.",
+  "num.i14.why": "“plumbum”; the word plumber comes from it",
+  "num.i15": "what is in it? | Tap one. Then tap the check mark.",
+  "num.i15.why": "“hydrargyrum” means water-silver",
+  "num.i16": "which metal is it? | Tap one. Then tap the check mark.",
+  "num.i16.why": "in many languages it is called wolfram",
+  "num.i17": "which element is meant? | Tap one. Then tap the check mark.",
+  "num.i17.why": "“ferrum”",
+  "num.i18": "which two are they? | Tap one. Then tap the check mark.",
+  "num.i18.why": "Na from “natrium”",
+  "num.i19": "which three are meant? | Tap one. Then tap the check mark.",
+  "num.i19.why": "K is potassium",
+  "num.i20": "which symbol do chemists use there? | Tap one. Then tap the check mark.",
+  "num.i20.why": "symbols are the same all over the world",
+  "num.i21": "what differs? | Tap one. Then tap the check mark.",
+  "num.i21.why": "the small number belongs to the symbol before it",
+  "num.i22": "how many elements does this spell? | Tap one. Then tap the check mark.",
+  "num.i22.why": "barium, carbon, oxygen, nitrogen",
+  "num.i23": "which elements does it spell? | Tap one. Then tap the check mark.",
+  "num.i23.why": "Sn is tin, W tungsten",
+  "num.i24": "what does the table say? | Tap one. Then tap the check mark.",
+  "num.i24.why": "J and Q are the two letters that no symbol uses",
+  "num.i25": "which metal is in it? | Tap one. Then tap the check mark.",
+  "num.i25.why": "K alone is potassium; Cl is chlorine",
+  "num.i26": "which element stands first? | Tap one. Then tap the check mark.",
+  "num.i26.why": "Ca together, for the a is small",
+  "num.i27": "which metal is in it? | Tap one. Then tap the check mark.",
+  "num.i27.why": "Mg is magnesium",
+  "num.i28": "what did they overlook? | Tap one. Then tap the check mark.",
+  "num.i28.why": "Cs is cesium; CS₂ is carbon with sulfur",
+  "num.i29": "what is No? | Tap one. Then tap the check mark.",
+  "num.i29.why": "element 102 is named for Alfred Nobel",
+  "num.i30": "what is its symbol? | Tap one. Then tap the check mark.",
+  "num.i30.why": "“Nihon” is a name of Japan; NH would be nitrogen and hydrogen",
+  "num.i31": "which element is it? | Tap one. Then tap the check mark.",
+  "num.i31.why": "“stibium”",
+  "num.i32": "which one is silicon? | Tap one. Then tap the check mark.",
+  "num.i32.why": "S is sulfur, Sn tin",
+  "num.i33": "which metal is in it? | Tap one. Then tap the check mark.",
+  "num.i33.why": "Ag silver, Au gold, Ar argon",
+  "sym": "which symbol belongs to this element? | Tap one. Then tap the check mark.",
+  "sym.why": "look for the first letter, then for the old names",
+  "sym.flip": "which element has this symbol? | Tap one. Then tap the check mark.",
+  "sym.r1": "Na comes from the old name “natrium”",
+  "sym.r2": "S: the first letter of the name",
+  "sym.r3": "K comes from the old name “kalium”",
+  "sym.r4": "P: the first letter of the name",
+  "sym.r5": "Fe comes from the old name “ferrum”",
+  "sym.r6": "I: the first letter of the name",
+  "sym.r7": "Ag comes from the old name “argentum”",
+  "sym.r8": "Au comes from the old name “aurum”",
+  "sym.r9": "Cu comes from the old name “cuprum”",
+  "sym.r10": "Co: the first letter and the “o” further on in the name",
+  "sym.r11": "C: the first letter of the name",
+  "sym.r12": "Ca: the first letter and the “a” further on in the name",
+  "sym.r13": "Cl: the first letter and the “l” further on in the name",
+  "sym.r14": "Cr: the first letter and the “r” further on in the name",
+  "sym.r15": "Mg: the first letter and the “g” further on in the name",
+  "sym.r16": "Mn: the first letter and the “n” further on in the name",
+  "sym.r17": "Hg comes from the old name “hydrargyrum”",
+  "sym.r18": "Pb comes from the old name “plumbum”",
+  "sym.r19": "Li: the first letter and the “i” further on in the name",
+  "sym.r20": "Sn comes from the old name “stannum”",
+  "sym.r21": "Ti: the first letter and the “i” further on in the name",
+  "sym.r22": "W comes from the old name “wolfram”",
+  "sym.r23": "N: the first letter of the name",
+  "sym.r24": "Ni: the first letter and the “i” further on in the name",
+  "sym.r25": "Ne: the first letter and the “e” further on in the name",
+  "sym.r26": "Ar: the first letter and the “r” further on in the name",
+  "sym.r27": "Al: the first letter and the “l” further on in the name",
+  "sym.r28": "Si: the first letter and the “i” further on in the name",
+  "sym.r29": "He: the first letter and the “e” further on in the name",
+  "sym.r30": "H: the first letter of the name",
+  "sym.r31": "B: the first letter of the name",
+  "sym.r32": "Br: the first letter and the “r” further on in the name",
+  "sym.r33": "Ba: the first letter and the “a” further on in the name",
+  "sym.r34": "Zn: the first letter and the “n” further on in the name",
+  "sym.r35": "O: the first letter of the name",
+  "sym.r36": "F: the first letter of the name",
+  "sym.r37": "Kr: the first letter and the “r” further on in the name",
+  "sym.r38": "Sb comes from the old name “stibium”",
+  "sym.r39": "Pt: the first letter and the “t” further on in the name",
+  "sym.r40": "U: the first letter of the name",
+  "sym.r41": "As: the first letter and the “s” further on in the name",
+  "sym.r42": "Rn: the first letter and the “n” further on in the name",
+  "sym.r43": "Ra: the first letter and the “a” further on in the name",
+  "sym.r44": "Xe: the first letter and the “e” further on in the name",
+  "sym.r45": "In: the first letter and the “n” further on in the name"
+ },
+ "jobs": {
+  "number or prediction": "read-the-line",
+  "sorting with counterexamples": "name-and-symbol",
+  "make": "write-a-spec-line",
+  "find the error": "mend-the-label"
+ },
+ "left_out": {
+  "what the small numbers mean": "molecules-and-chemical-formulas"
+ },
+ "sources": [
+  "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+  "https://periodic-table.rsc.org/element/11/sodium",
+  "https://periodic-table.rsc.org/element/79/gold",
+  "https://periodic-table.rsc.org/element/74/tungsten",
+  "https://periodic-table.rsc.org/element/80/mercury"
+ ]
+}

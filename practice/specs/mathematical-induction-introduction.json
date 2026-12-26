@@ -1,0 +1,940 @@
+{
+ "topic": "mathematical-induction-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "a way to prove a claim for all whole numbers from some start on",
+  "two": "base case: the claim holds for the first number; step: if it holds for a number k, it holds for k + 1 as well",
+  "why": "from 1 one gets to 2, from 2 to 3, and so on; every number is reached",
+  "hyp": "in the step one supposes the claim for one number k, not for all; what is proved is the “if ..., then ...”",
+  "both": "without a base case nothing starts; a step that fails even once breaks the chain there",
+  "name": "the word induction is misleading: this is a strict proof, no guess from examples",
+  "horses": "the false proof that all horses have the same color fails at the step from 1 to 2: the two groups share no horse"
+ },
+ "can": {
+  "parts": {
+   "claim": "explain",
+   "does": "finds base case, step and hole in a proof by induction"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "judges a whole proof by induction"
+  },
+  "prove": {
+   "claim": "produce",
+   "does": "writes a proof by induction, base case and step"
+  },
+  "hole": {
+   "claim": "transfer",
+   "does": "finds the one step that fails in a false proof"
+  }
+ },
+ "errors": {
+  "base-and-step-mixed": {
+   "looks": "takes the base case for the step, or the other way round",
+   "suggests": "both speak of the same formula",
+   "next": "the base case is about one number; the step is about k and k + 1"
+  },
+  "adds-the-wrong-piece": {
+   "looks": "adds a piece that belongs to another number",
+   "suggests": "k and k + 1 were mixed up",
+   "next": "write out the sums for k = 3 and k = 4 and see what is new"
+  },
+  "misplaces-the-hole": {
+   "looks": "sees the mistake in another place",
+   "suggests": "that line looks strange but is sound",
+   "next": "try the step with small numbers: from 1 to 2, from 2 to 3"
+  },
+  "trusts-the-examples": {
+   "looks": "takes tried numbers for a proof",
+   "suggests": "they all fit",
+   "next": "ask: what about the next number that nobody has tried?"
+  },
+  "taken-for-complete": {
+   "looks": "takes the proof for complete",
+   "suggests": "it has the look of one",
+   "next": "check three things: first number, step for every k, and what is used in the step"
+  },
+  "taken-for-no-base": {
+   "looks": "thinks that the base case is missing or false",
+   "suggests": "it is short or stands at the end",
+   "next": "put the first number into the claim"
+  },
+  "taken-for-bad-step": {
+   "looks": "thinks that the step has a hole",
+   "suggests": "the step is short or unusual",
+   "next": "test it with k = 1 and k = 2"
+  },
+  "taken-for-examples": {
+   "looks": "says that only numbers were tried",
+   "suggests": "numbers stand there",
+   "next": "look for a line that speaks of any k"
+  }
+ },
+ "tasks": [
+  {
+   "id": "base-step-hole",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: 1 + 2 + ... + n = n(n + 1) ÷ 2 for all n from 1 on.",
+      "a": "1 = 1 × 2 ÷ 2",
+      "no": {
+       "if it holds for k, it holds for k + 1": "base-and-step-mixed",
+       "1 + 2 + ... + k = k(k + 1) ÷ 2": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: 2 to the power n is larger than n, for all n from 0 on.",
+      "a": "1 is larger than 0",
+      "no": {
+       "2 is larger than 1": "base-and-step-mixed",
+       "from k to k + 1 the left side doubles": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: a figure with n corners and straight sides that does not bend inward has the angle sum (n - 2) × 180°.",
+      "a": "the triangle: 180°",
+      "no": {
+       "the square: 360°": "base-and-step-mixed",
+       "one corner more gives 180° more": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: n × n × n - n is divisible by 3 for all n from 1 on.",
+      "a": "if 3 divides k × k × k - k, it divides (k + 1) × (k + 1) × (k + 1) - (k + 1)",
+      "no": {
+       "3 divides 1 × 1 × 1 - 1, and 0 is divisible by every number other than 0 itself": "base-and-step-mixed",
+       "3 divides n × n × n - n for every whole number n that one could name": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: n people shake hands, each with each. That makes n(n - 1) ÷ 2 handshakes.",
+      "a": "if it is right for k people, it is right for k + 1",
+      "no": {
+       "it is right for 2 people: 1 handshake": "base-and-step-mixed",
+       "it is right for any number of people that may come": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: 1 + 3 + 5 + ... (n odd numbers) = n × n.",
+      "a": "the sum of the first k odd numbers is k × k, for one k",
+      "no": {
+       "the sum of the first n odd numbers is n × n, for all n": "base-and-step-mixed",
+       "the sum of the first k + 1 odd numbers is (k + 1) × (k + 1)": "base-and-step-mixed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 + 2 + 3 + ... + k",
+      "a": "k + 1",
+      "no": {
+       "k": "adds-the-wrong-piece",
+       "2k + 1": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 + 3 + 5 + ... + (2k - 1)",
+      "a": "2k + 1",
+      "no": {
+       "2k - 1": "adds-the-wrong-piece",
+       "k + 1": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "2 + 4 + 6 + ... + 2k",
+      "a": "2k + 2",
+      "no": {
+       "2k + 1": "adds-the-wrong-piece",
+       "k + 1": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 + 2 + 4 + 8 + ... (k numbers, each twice the one before; the last is 2 to the power (k - 1))",
+      "a": "2 to the power k",
+      "no": {
+       "2 to the power (k + 1)": "adds-the-wrong-piece",
+       "2 × k": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 × 1 + 2 × 2 + 3 × 3 + ... + k × k",
+      "a": "(k + 1) × (k + 1)",
+      "no": {
+       "(k × k) + 1, so just one more": "adds-the-wrong-piece",
+       "k × (k + 1)": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "k people have all shaken hands with each other. One more person comes and does the same.",
+      "a": "k",
+      "no": {
+       "k + 1": "adds-the-wrong-piece",
+       "1": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: 1 + 2 + ... + n = n(n + 1) ÷ 2.\nFrom k(k + 1) ÷ 2 + (k + 1) you want to reach ...",
+      "a": "(k + 1)(k + 2) ÷ 2",
+      "no": {
+       "(k + 1)(k + 1) ÷ 2": "adds-the-wrong-piece",
+       "k(k + 2) ÷ 2": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: 2 + 4 + ... + 2n = n(n + 1).\nFrom k(k + 1) + 2(k + 1) you want to reach ...",
+      "a": "(k + 1)(k + 2)",
+      "no": {
+       "(k + 1)(k + 1)": "adds-the-wrong-piece",
+       "(k + 2)(k + 2)": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: 1 + 2 + 4 + ... (n numbers, each twice the one before) = 2 to the power n, minus 1.\nFor k + 1 you want to reach ...",
+      "a": "2 to the power (k + 1), then minus 1",
+      "no": {
+       "2 to the power (k - 1), then plus 1": "adds-the-wrong-piece",
+       "2 to the power (k + 1)": "adds-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“All horses have the same color.” One horse alone: clear. Let it hold for each group of k. Take k + 1 horses. Without the last they have the same color, and without the first too. The groups overlap, so all have the same color.",
+      "a": "with 2 horses the two groups do not overlap",
+      "no": {
+       "one horse can have two colors": "misplaces-the-hole",
+       "nobody can put all horses of the world in a row": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the false proof with the horses, the groups “all but the last” and “all but the first” must share a horse.",
+      "a": "from 2 to 3 horses",
+      "no": {
+       "from 1 to 2 horses": "misplaces-the-hole",
+       "from no number on": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“n + 1 = n for all n.” Suppose k + 1 = k. Add 1 on both sides: k + 2 = k + 1. So it holds for k + 1 as well.",
+      "a": "no first number was checked",
+      "no": {
+       "one must not add 1 on both sides": "misplaces-the-hole",
+       "k + 2 is not the next one": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“n × n + n is odd for all n.” For k + 1 one gets k × k + k + 2(k + 1). An even number is added, so it stays odd.",
+      "a": "the first number does not fit: 1 + 1 = 2",
+      "no": {
+       "2(k + 1) is not always even": "misplaces-the-hole",
+       "for k + 1 something quite different comes out": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“n × n + n + 41 is prime for all n from 0 on.” n = 0: 41, prime. n = 1: 43, prime. n = 2: 47, prime. “And so on.”",
+      "a": "there is no step from k to k + 1",
+      "no": {
+       "43 is not a prime number at all": "misplaces-the-hole",
+       "one has to begin with n = 1": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Every whole number from 1 on is smaller than 100.” 1 is smaller than 100. If k is smaller than 100, k + 1 is smaller too, since it is only one more.",
+      "a": "the step fails for k = 99",
+      "no": {
+       "the first number is not checked": "misplaces-the-hole",
+       "k + 1 is two more than k": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“1 + 2 + ... + n = n(n + 1) ÷ 2.” n = 1 fits. “Suppose it holds for all n. Then it holds for k + 1 too.”",
+      "a": "it supposes what it should show",
+      "no": {
+       "the first number, n = 1, does not fit": "misplaces-the-hole",
+       "k + 1 is no whole number": "misplaces-the-hole"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kim has shown: if a claim holds for k, it holds for k + 1. She knows nothing else.",
+      "a": "not yet that it holds for any number",
+      "no": {
+       "that it holds for all numbers": "trusts-the-examples",
+       "that it holds for number 1, the first": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Tom has shown that a claim holds for 1, and: if it holds for k, it holds for k + 2.",
+      "a": "it holds for all odd numbers",
+      "no": {
+       "it holds for all numbers": "trusts-the-examples",
+       "it holds for 1 and 3, and that is all": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ada has shown that a claim holds for 5, and: if it holds for k, it holds for k + 1.",
+      "a": "it holds for 5 and all larger numbers",
+      "no": {
+       "it holds for all numbers from 1 on": "trusts-the-examples",
+       "it holds for 5 and 6 only": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ben has tried a claim for 1 to 1,000. It fits each time.",
+      "a": "it holds for 1 up to 1,000",
+      "no": {
+       "it holds for all numbers from 1 on": "trusts-the-examples",
+       "if it holds for k, it holds for k + 1": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Mei has shown that a claim holds for 1 and for 2, and: if it holds for k, it holds for k + 2.",
+      "a": "it holds for all numbers from 1 on",
+      "no": {
+       "it holds for the odd numbers only": "trusts-the-examples",
+       "it holds for 1, 2, 3 and 4 only": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Somebody explains induction with a row of dominoes.",
+      "a": "each one knocks down the next",
+      "no": {
+       "the first one is pushed": "base-and-step-mixed",
+       "the row is long and stands well": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The first one falls, and each knocks down the next. But between the 7th and the 8th there is a gap that is too wide.",
+      "a": "the step fails once",
+      "no": {
+       "the base case is missing": "base-and-step-mixed",
+       "nothing, seven are enough": "trusts-the-examples"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "They stand well, and each would knock down the next. All stay standing.",
+      "a": "the base case is missing",
+      "no": {
+       "the step fails somewhere": "base-and-step-mixed",
+       "the row has an end": "misplaces-the-hole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-a-proof",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "f": "complete: base case and step hold",
+     "b": "the base case is missing or false",
+     "s": "the step has a hole",
+     "e": "there is no step, only tried numbers"
+    },
+    "items": [
+     {
+      "t": "n + n is even.\nn = 1: 2 is even.\nIf k + k is even, then (k + 1) + (k + 1) = k + k + 2 is even too.",
+      "g": "f",
+      "w": "r1",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "1 + 3 + 5 + ... (n odd numbers) = n × n.\nn = 1: 1 = 1.\nIf the first k add up to k × k, one more gives k × k + 2k + 1 = (k + 1)(k + 1).",
+      "g": "f",
+      "w": "r2",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "2 + 4 + ... + 2n = n(n + 1).\nIf it holds for k, then k(k + 1) + 2(k + 1) = (k + 1)(k + 2).\nAnd for n = 1: 2 = 1 × 2.",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "2 to the power n is at least n + 1.\nn = 1: 2 is at least 2.\nIf it holds for k, doubling gives at least 2k + 2, and that is at least k + 2.",
+      "g": "f",
+      "w": "r4",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n people in a ring who all shake hands make n(n - 1) ÷ 2 handshakes.\nn = 1: none.\nOne more person adds k. k(k - 1) ÷ 2 + k = (k + 1)k ÷ 2.",
+      "g": "f",
+      "w": "r5",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "10 to the power n, minus 1, is divisible by 9.\nn = 1: 9.\nTen times the number for k, and 9 more, gives the number for k + 1.",
+      "g": "f",
+      "w": "r6",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n straight cuts through a long loaf, one beside the other, make n + 1 pieces.\nn = 1: 2 pieces.\nOne more cut turns one piece into two.",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "From 5 on, 2 to the power n is larger than n × n.\nn = 5: 32 and 25.\nGoing on, the left side doubles, and the right side grows by 2k + 1, which is less than k × k from 5 on.",
+      "g": "f",
+      "w": "r8",
+      "e": {
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n + 1 = n.\nIf k + 1 = k, add 1 on both sides: k + 2 = k + 1.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n × n + n is odd.\nIf k × k + k is odd, then for k + 1 one gets 2(k + 1) more. An even number was added, so it stays odd.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "2 + 4 + ... + 2n = n(n + 1) + 5.\nIf it holds for k, add 2(k + 1): k(k + 1) + 5 + 2(k + 1) = (k + 1)(k + 2) + 5.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "All numbers are larger than 1,000.\nIf k is larger than 1,000, then k + 1 is larger too.",
+      "g": "b",
+      "w": "r12",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "10 to the power n is divisible by 7.\nIf it is so for k, then ten times that is divisible by 7 as well.",
+      "g": "b",
+      "w": "r13",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "1 + 2 + ... + n = n(n + 1) ÷ 2 + 1.\nIf it is right for k, adding k + 1 on both sides makes it right for k + 1.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "3 divides 4 to the power n.\nIf 3 divides the one for k, it divides four times as much.",
+      "g": "b",
+      "w": "r15",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "Every number equals the one two places further on.\nIf k = k + 2, then k + 1 = k + 3.",
+      "g": "b",
+      "w": "r16",
+      "e": {
+       "f": "taken-for-complete",
+       "s": "taken-for-bad-step",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "All horses have the same color.\nOne horse: clear.\nk + 1 horses: all but the last have the same color, all but the first too. The groups share horses, so all have the same color.",
+      "g": "s",
+      "w": "r17",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "All n cups in any cupboard have the same size.\nn = 1: clear.\nTake one out: the rest are equal. Put it back and take another out: the rest are equal. So all are equal.",
+      "g": "s",
+      "w": "r18",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "Every number from 1 on is smaller than 1,000.\n1 is.\nIf k is smaller, k + 1 is smaller too, for it is hardly any more.",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n × n is at most 5n.\nn = 1: 1 and 5.\nGoing on by one, both sides grow. So it stays that way.",
+      "g": "s",
+      "w": "r20",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n × n + n + 41 is prime.\nn = 0: 41.\nFor k + 1 one adds 2(k + 1). A prime with an even number added stays prime.",
+      "g": "s",
+      "w": "r21",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "Every n is even.\nn = 0: even.\nIf k is even, k + 1 is the next one, and it follows the same rule.",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "n lines in a plane always make 2n regions.\nn = 1: 2.\nA new line cuts each region it meets, and that makes 2 more.",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "The odd numbers 3, 5, 7 and so on are all prime.\n3 is.\nThe next one is 2 larger. An odd number with 2 added stays odd, so it stays prime.",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "e": "taken-for-examples"
+      }
+     },
+     {
+      "t": "1 + 2 + ... + n = n(n + 1) ÷ 2.\nn = 1: 1. n = 2: 3. n = 3: 6. n = 10: 55.\nIt is right each time.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "n × n - n is even.\n0, 2, 6, 12, 20, 30: all even.\nSo it is always even.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "Every even number above 2 is the sum of two primes.\n4 = 2 + 2, 6 = 3 + 3, 8 = 3 + 5 and so on, up to a million.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "n points on a circle, each joined to each, cut it into 1, 2, 4, 8, 16 pieces.\nSo it doubles each time.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "The last digit of 6 to the power n is 6.\n6, 36, 216, 1,296.\nThe pattern is clear.",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "2 to the power n is larger than n.\n2 and 1, 4 and 2, 8 and 3, 1,024 and 10.\nThe gap even gets larger.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "n × n × n - n is divisible by 6.\n0, 6, 24, 60, 120.\nA computer went on up to 10,000.",
+      "g": "e",
+      "w": "r31",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     },
+     {
+      "t": "A computer has added up odd numbers from 1 on.\nAfter 5,000 steps the sum was 5,000 × 5,000, and before that it fitted each time.",
+      "g": "e",
+      "w": "r32",
+      "e": {
+       "f": "taken-for-complete",
+       "b": "taken-for-no-base",
+       "s": "taken-for-bad-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-proof",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "1 + 3 + 5 + ... + (2n - 1) = n × n",
+      "b": "n = 1: left 1, right 1 × 1 = 1",
+      "n": "2k + 1",
+      "x": "1 + 3 + ... + (2k - 1) + (2k + 1) = k × k + 2k + 1 = (k + 1) × (k + 1)"
+     },
+     {
+      "c": "1 + 2 + 3 + ... + n = n(n + 1) ÷ 2",
+      "b": "n = 1: left 1, right 1 × 2 ÷ 2 = 1",
+      "n": "k + 1",
+      "x": "1 + 2 + ... + k + (k + 1) = k(k + 1) ÷ 2 + 2(k + 1) ÷ 2 = (k + 1)(k + 2) ÷ 2"
+     },
+     {
+      "c": "1 + 2 + 4 + ... (n numbers, each twice the one before) = 2 to the power n, minus 1",
+      "b": "n = 1: left 1, right 2 - 1 = 1",
+      "n": "2 to the power k",
+      "x": "(2 to the power k) - 1 + (2 to the power k) = 2 × (2 to the power k) - 1 = 2 to the power (k + 1), then minus 1"
+     },
+     {
+      "c": "n friends shake hands, each with each once: n(n - 1) ÷ 2 handshakes",
+      "b": "n = 1: nobody to shake hands with, 0; right 1 × 0 ÷ 2 = 0",
+      "n": "k handshakes, for the new friend greets the k others",
+      "x": "k(k - 1) ÷ 2 + 2k ÷ 2 = k(k - 1 + 2) ÷ 2 = (k + 1)k ÷ 2"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim, for all whole numbers n from 1 on: {c}",
+   "ask": "try n = 1, 2, 3 and 4 and write “not yet a proof” beside them | base case: write down the claim for n = 1 and check it; compare: {b} | step, line 1: “Suppose the claim holds for k.” Write it down with k | what comes in addition for k + 1? compare: {n} | add it on and change the right side until k + 1 stands everywhere where k stood before | compare: {x} | last line: it holds for 1, and from each number it passes to the next; so it holds for all | test the step with k = 3",
+   "watch": [
+    {
+     "see": "you do not know where to go in the step",
+     "means": "write down the goal first: the claim with k + 1 in place of k",
+     "next": "then work from your sum toward it"
+    },
+    {
+     "see": "you feel that you suppose what you want to show",
+     "means": "you suppose it for one k only",
+     "next": "read the step as “if ..., then ...”; that alone is what you prove there"
+    },
+    {
+     "see": "your right side looks different",
+     "means": "it may still be equal",
+     "next": "put in k = 3 on both sides"
+    },
+    {
+     "see": "you left out n = 1, for it is so easy",
+     "means": "easy, but the chain hangs on it",
+     "next": "write it down; one line is enough"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hunt-for-the-hole",
+   "can": "hole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "all horses have the same color",
+      "p": "one horse: clear.\nSuppose it holds for all groups of k. Take k + 1 horses in a row. All but the last are a group of k: the same color. All but the first are a group of k: the same color. The two groups overlap, so all have the same color.",
+      "h": "draw the row for k + 1 = 4, for 3 and for 2",
+      "x": "with 2 horses A and B the groups are “A” and “B”; they do not overlap\nso the step from 1 to 2 fails, and all the rest hangs on it"
+     },
+     {
+      "c": "all numbers are equal to the next",
+      "p": "Suppose k = k + 1. Add 1 on both sides: k + 1 = k + 2. So it holds for k + 1 as well.",
+      "h": "which line should stand at the start?",
+      "x": "no base case: for 1 it says 1 = 2\nthe step is sound"
+     },
+     {
+      "c": "n × n + n is always odd",
+      "p": "Suppose k × k + k is odd. For k + 1 one gets (k + 1)(k + 1) + (k + 1) = k × k + k + 2(k + 1). An even number was added to an odd one, so it is odd.",
+      "h": "work out n = 1, 2 and 3",
+      "x": "no base case: 2, 6 and 12 are even\nthe step is sound, and it even shows: if one is even, all after it are"
+     },
+     {
+      "c": "every number is small",
+      "p": "1 is small. If k is small, k + 1 is small too, for one more makes no difference.",
+      "h": "say what “small” is to mean, with a number",
+      "x": "as soon as small means something exact, such as “less than 100,” the step fails once: from 99 to 100\nas long as it stays vague, nothing can be checked"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a false claim: {c}\nits “proof”: {p}",
+   "ask": "the claim is false; so there must be a hole; do not say only “that is not true” | check the base case: does it stand there? is it right? | check the step with small numbers: from 1 to 2, from 2 to 3, from 3 to 4 | a hint: {h} | write in one sentence where the chain breaks | compare: {x} | what would have to be changed in the claim so that the proof becomes sound? try it",
+   "watch": [
+    {
+     "see": "you say: “The step is wrong,” but not for which k",
+     "means": "the hole often sits at one single number",
+     "next": "go through k = 1, then k = 2"
+    },
+    {
+     "see": "you think that supposing the claim for k is the mistake",
+     "means": "that is allowed in every proof by induction",
+     "next": "look at what is done with it"
+    },
+    {
+     "see": "the proof seems sound to you",
+     "means": "that is why it is famous or tempting",
+     "next": "draw it with things: two coins, three coins"
+    },
+    {
+     "see": "you found a horse of another color",
+     "means": "that shows that the claim is false",
+     "next": "it does not yet show where the proof breaks"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the pattern": "conjectures-and-testing",
+  "guessing from cases in general": "deductive-vs-inductive-reasoning",
+  "strong induction": "later pages",
+  "dominoes that fall, with real ones": "only as a picture"
+ },
+ "sources": [
+  "every sum, base case and step tested by script for k up to 50",
+  "https://en.wikipedia.org/wiki/All_horses_are_the_same_color"
+ ],
+ "lines": {
+  "g1.i1": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i1.why": "Put in the first number, n = 1. Left 1, right 1.",
+  "g1.i2": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i2.why": "It begins with n = 0, and 2 to the power 0 is 1.",
+  "g1.i3": "What is the base case here? Tap one. Then tap the check mark.",
+  "g1.i3.why": "There is no such figure with fewer than three corners. So one starts there.",
+  "g1.i4": "What must the step show? Tap one. Then tap the check mark.",
+  "g1.i4.why": "The step is an “if ..., then ...” from one number to the next. The claim for all n is only the result.",
+  "g1.i5": "What must the step show? Tap one. Then tap the check mark.",
+  "g1.i5.why": "One more person comes in and shakes k hands.",
+  "g1.i6": "What is supposed in the step? Tap one. Then tap the check mark.",
+  "g1.i6.why": "One supposes it for one k and shows it for k + 1. Supposing it for all would be going in a circle.",
+  "g1.i7": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i7.why": "From 1 + 2 + 3 to 1 + 2 + 3 + 4 the 4 is new: k = 3, k + 1 = 4.",
+  "g1.i8": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i8.why": "After 2k - 1 comes the next odd number. For k = 3: after 5 comes 7 = 2 × 3 + 1.",
+  "g1.i9": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i9.why": "The next even number after 2k. For k = 3: after 6 comes 8.",
+  "g1.i10": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i10.why": "For k = 3 the last is 4, that is 2 to the power 2. Next comes 8, 2 to the power 3.",
+  "g1.i11": "What is added in the step from k to k + 1? Tap one. Then tap the check mark.",
+  "g1.i11.why": "For k = 3 the next piece is 4 × 4 = 16.",
+  "g1.i12": "How many handshakes come in addition? Tap one. Then tap the check mark.",
+  "g1.i12.why": "The new one shakes hands with each of the k others, and not with themselves.",
+  "g1.i13": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Put k + 1 in place of n: n becomes k + 1, and n + 1 becomes k + 2. For k = 3: 6 + 4 = 10 = 4 × 5 ÷ 2.",
+  "g1.i14": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Here n becomes k + 1, and n + 1 becomes k + 2. For k = 3: 12 + 8 = 20 = 4 × 5.",
+  "g1.i15": "Which form does the right side need at the end of the step? Tap one. Then tap the check mark.",
+  "g1.i15.why": "For k = 3: 7 + 8 = 15 = 16 - 1.",
+  "g1.i16": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i16.why": "From 1 to 2 the groups are “horse A” and “horse B.” They share none, so nothing links their colors.",
+  "g1.i17": "From which number on would the step work? Tap one. Then tap the check mark.",
+  "g1.i17.why": "With 3 horses the groups AB and BC share B. But the step from 1 to 2 fails, and so the chain is never begun.",
+  "g1.i18": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i18.why": "The step is sound. But for n = 1 the claim says 2 = 1. The chain hangs on nothing.",
+  "g1.i19": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i19.why": "The step is sound: an even number is added. But the first value is 2, and that is even.",
+  "g1.i20": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i20.why": "“And so on” is a hope. For n = 40 one gets 1,681 = 41 × 41.",
+  "g1.i21": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i21.why": "99 is smaller than 100, but 100 is not. One failed step breaks the chain.",
+  "g1.i22": "Where is the hole in this proof? Tap one. Then tap the check mark.",
+  "g1.i22.why": "You may suppose it for one k only, and then you have to work out k + 1.",
+  "g1.i23": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i23.why": "A row of dominoes in which each pushes the next stands still until one falls.",
+  "g1.i24": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i24.why": "From 1 one gets to 3, to 5, to 7. The even numbers are left out.",
+  "g1.i25": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i25.why": "The chain starts at 5 and goes up. Nothing is said about 1 to 4.",
+  "g1.i26": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i26.why": "A thousand cases are checked. About 1,001 nothing is known.",
+  "g1.i27": "What has been proved so far? Tap one. Then tap the check mark.",
+  "g1.i27.why": "From 1 you reach all odd numbers, and from 2 all even ones.",
+  "g1.i28": "In the row of dominoes, what stands for the step? Tap one. Then tap the check mark.",
+  "g1.i28.why": "The push at the start stands for the base case. The step links each one to the next.",
+  "g1.i29": "In the row of dominoes, what went wrong? Tap one. Then tap the check mark.",
+  "g1.i29.why": "All after the gap stay standing. The step must hold for every k.",
+  "g1.i30": "In the row of dominoes, what went wrong? Tap one. Then tap the check mark.",
+  "g1.i30.why": "“If one falls, the next falls” is true here. But none has fallen.",
+  "g2.r1": "First number, and a step that holds for every k. (A direct proof would be shorter.)",
+  "g2.r2": "Both parts stand there, and the sum is right.",
+  "g2.r3": "The base case stands last. The order does not matter.",
+  "g2.r4": "The step uses the claim for k and gets the one for k + 1.",
+  "g2.r5": "For k = 3: 3 + 3 = 6 = 4 × 3 ÷ 2. Both parts are there.",
+  "g2.r6": "10 × 99 + 9 = 999. If 9 divides the first, it divides the new one too.",
+  "g2.r7": "The step holds for every k: one cut more, one piece more.",
+  "g2.r8": "The start is 5, and from there each step works.",
+  "g2.r9": "The step is sound, but for n = 1 the claim is false.",
+  "g2.r10": "For n = 1 one gets 2. No number was checked.",
+  "g2.r11": "For n = 1 it says 2 = 7. The step alone holds up nothing.",
+  "g2.r12": "The step is true. But 1 is not larger than 1,000.",
+  "g2.r13": "10 is not divisible by 7, so the chain has no beginning.",
+  "g2.r14": "For n = 1 it says 1 = 2. This was not looked at.",
+  "g2.r15": "For n = 1 the claim says that 3 divides 4.",
+  "g2.r16": "The step only adds 1 on both sides. For n = 1 it says 1 = 3.",
+  "g2.r17": "From 1 to 2 the two groups share no horse.",
+  "g2.r18": "With two cups no third one is left to compare both with.",
+  "g2.r19": "The step fails at k = 999.",
+  "g2.r20": "Both grow, but not equally fast. For n = 6: 36 and 30.",
+  "g2.r21": "7 + 2 = 9 is not prime. So the step does not hold.",
+  "g2.r22": "From even to the next is odd. “The same rule” is no reason.",
+  "g2.r23": "A third line can meet three regions. Then 7 come out and not 6.",
+  "g2.r24": "7 is prime, and 7 + 2 = 9 is not. “Odd” is not enough for “prime.”",
+  "g2.r25": "The claim is true. But four numbers were tried, and no step was shown.",
+  "g2.r26": "Six numbers fit. What about the seventh?",
+  "g2.r27": "Nobody has shown how to get from one number to the next.",
+  "g2.r28": "Five numbers were tried. For six points there are at most 31.",
+  "g2.r29": "It is true, but the reason is missing: 6 × 6 ends in 6 again.",
+  "g2.r30": "Four numbers were tried. No line speaks of any k.",
+  "g2.r31": "However far it goes, it does not reach all.",
+  "g2.r32": "A fine sign, but no line shows why it must go on.",
+  "g2": "n stands for whole numbers from 1 on, unless something else is said. What about this proof? Tap one. Then tap the check mark.",
+  "g2.f": "complete: base case and step hold",
+  "g2.b": "the base case is missing or false",
+  "g2.s": "the step has a hole",
+  "g2.e": "there is no step, only tried numbers"
+ }
+}

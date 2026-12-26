@@ -1,0 +1,971 @@
+{
+ "topic": "proof-by-exhaustion-intro",
+ "learner": "self",
+ "understand": {
+  "idea": "cut the claim into cases, show it in each case, and make sure that no case is missing",
+  "few": "with few cases one can check every single one: that is a full proof, not a set of examples",
+  "many": "endlessly many numbers can fall into a few kinds: even or odd; leftover 0, 1 or 2 when divided by 3",
+  "all": "the list of cases must leave nothing out; an overlap does no harm, a gap spoils the proof",
+  "letters": "inside a case such as “n is odd” one goes on with letters: n = 2k + 1",
+  "examples": "five checked numbers are no proof if there are more than five"
+ },
+ "can": {
+  "complete": {
+   "claim": "recognize",
+   "does": "checks if a list of cases covers everything"
+  },
+  "cases": {
+   "claim": "explain",
+   "does": "counts cases, finds the missing one, and tells a full check from examples"
+  },
+  "ten": {
+   "claim": "explain",
+   "does": "proves a claim about all numbers by checking ten last digits"
+  },
+  "kinds": {
+   "claim": "explain",
+   "does": "proves a claim about all whole numbers with two or three kinds"
+  }
+ },
+ "errors": {
+  "taken-for-complete": {
+   "looks": "takes the list for complete, each case once",
+   "suggests": "it sounds complete",
+   "next": "look for the borders: 0, 1, negative numbers, equal numbers"
+  },
+  "taken-for-overlap": {
+   "looks": "thinks that something is counted in two cases",
+   "suggests": "two cases sound alike",
+   "next": "name one thing that lies in both; if there is none, they do not overlap"
+  },
+  "taken-for-gap": {
+   "looks": "thinks that a case is missing",
+   "suggests": "the list looks short",
+   "next": "name the missing thing; if you find none, nothing is missing"
+  },
+  "miscounts-the-cases": {
+   "looks": "gives another number of cases",
+   "suggests": "the ends were left out or counted twice",
+   "next": "write the cases down in order"
+  },
+  "misses-the-gap": {
+   "looks": "names something that is already covered",
+   "suggests": "the borders of the cases were not checked",
+   "next": "try each option: does it fit one of the cases?"
+  },
+  "slip-in-the-case": {
+   "looks": "goes wrong inside a case",
+   "suggests": "one part of the sum was lost",
+   "next": "put in a number, such as k = 1, and compare"
+  },
+  "examples-for-cases": {
+   "looks": "takes a few examples for all cases",
+   "suggests": "they all fit",
+   "next": "ask: which numbers has nobody looked at?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-the-list-complete",
+   "can": "complete",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "c": "complete, and each thing is in one case only",
+     "o": "complete, but something is in two cases",
+     "m": "not complete: something is missing"
+    },
+    "items": [
+     {
+      "t": "Every whole number, also below 0: “even” or “odd.”",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number, also below 0: “larger than 0” or “smaller than 0.”",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 up: “prime” or “can be split into smaller factors.”",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number from 0 up: “divisible by 3,” “one more than that” or “two more than that.”",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 0 up: “divisible by 2,” “divisible by 3” or “divisible by neither.”",
+      "g": "o",
+      "w": "r5",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 0 up: “divisible by 2,” “divisible by 3” or “divisible by 5.”",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 to 50: “with one digit” or “with two digits.”",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 to 100: “with one digit” or “with two digits.”",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 to 20: “at most 10” or “at least 10.”",
+      "g": "o",
+      "w": "r9",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 to 20: “less than 10” or “more than 10.”",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 to 20: “less than 10” or “10 or more.”",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 1 up: “a square number” or “not a square number.”",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every last digit: “0, 2, 4, 6, 8” or “1, 3, 5, 7.”",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every last digit: “0 to 5” or “5 to 9.”",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number from 0 up: “divisible by 4” or “leftover 1, 2 or 3 when divided by 4.”",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every odd number from 1 up: “one more than a multiple of 4” or “three more than a multiple of 4.”",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every even number from 0 up: “divisible by 4” or “divisible by 6.”",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every multiple of 5 from 0 up: “ends in 5” or “divisible by 10.”",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Three coins are thrown. “At least two heads” or “at least two tails.”",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Four coins are thrown. “At least three heads” or “at least three tails.”",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every whole number: “not divisible by 2,” “not divisible by 3” or “divisible by 6.”",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every whole number: “smaller than 100” or “larger than 50.”",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every triangle: “no two sides equal” or “just two sides equal.”",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Every triangle by its largest angle: “less than 90°,” “90°” or “more than 90°.”",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Every triangle: “at least two sides equal” or “no right angle” or “a right angle.”",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Two numbers a and b: “a is larger,” “b is larger” or “they are equal.”",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Two numbers a and b: “a is larger” or “b is larger.”",
+      "g": "m",
+      "w": "r27",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Two numbers a and b: “a is at least as large as b” or “b is at least as large as a.”",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Two whole numbers a and b: “both even” or “both odd.”",
+      "g": "m",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Two whole numbers a and b: “both even,” “both odd” or “one of each.”",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Two whole numbers a and b: “at least one is even” or “at least one is odd.”",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "A coin is thrown twice. Heads: “none,” “one” or “two.”",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Three coins are thrown. “All heads” or “all tails.”",
+      "g": "m",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Three coins are thrown. “At least two heads” or “at least one tail.”",
+      "g": "o",
+      "w": "r34",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Three coins are thrown. “More heads than tails” or “more tails than heads.”",
+      "g": "c",
+      "w": "r35",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Four coins are thrown. “More heads than tails” or “more tails than heads.”",
+      "g": "m",
+      "w": "r36",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Any day: “from Monday to Friday” or “from Friday to Sunday.”",
+      "g": "o",
+      "w": "r37",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Any month: “30 days” or “31 days.”",
+      "g": "m",
+      "w": "r38",
+      "e": {
+       "c": "taken-for-complete",
+       "o": "taken-for-overlap"
+      }
+     },
+     {
+      "t": "Any chess game: “White does not lose” or “Black does not lose.”",
+      "g": "o",
+      "w": "r39",
+      "e": {
+       "c": "taken-for-complete",
+       "m": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Any chess game that was finished: “White wins,” “Black wins” or “a draw.”",
+      "g": "c",
+      "w": "r40",
+      "e": {
+       "o": "taken-for-overlap",
+       "m": "taken-for-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cases-and-gaps",
+   "can": "cases",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "a claim about all prime numbers with one digit",
+      "a": "4",
+      "no": {
+       "5": "miscounts-the-cases",
+       "9": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "a claim about every last digit that a number can have",
+      "a": "10",
+      "no": {
+       "9": "miscounts-the-cases",
+       "11": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "a claim about the whole numbers from 15 to 25",
+      "a": "11",
+      "no": {
+       "10": "miscounts-the-cases",
+       "9": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "a claim about every result of throwing a coin three times in a row",
+      "a": "8",
+      "no": {
+       "6": "miscounts-the-cases",
+       "3": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "a claim about every pair of different people out of A, B, C, D, E",
+      "a": "10",
+      "no": {
+       "20": "miscounts-the-cases",
+       "5": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "a claim about every order in which A, B, C, D can stand in a line",
+      "a": "24",
+      "no": {
+       "16": "miscounts-the-cases",
+       "12": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a claim about every sum that two dice can show",
+      "a": "11",
+      "no": {
+       "12": "miscounts-the-cases",
+       "36": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a claim about every two-digit number that is a square",
+      "a": "6",
+      "no": {
+       "9": "miscounts-the-cases",
+       "7": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a claim about every set of letters out of A, B, C, also the empty one",
+      "a": "8",
+      "no": {
+       "7": "miscounts-the-cases",
+       "6": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "a claim about all whole numbers, by their leftover when divided by 5",
+      "a": "5",
+      "no": {
+       "4": "miscounts-the-cases",
+       "endlessly many": "miscounts-the-cases"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A claim about all whole numbers from 0 up. Cases: n is a one-digit number; n is larger than 10.",
+      "a": "10",
+      "no": {
+       "9": "misses-the-gap",
+       "11": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A claim about how two lines can lie in a plane. Cases: they cross at one point; they never meet.",
+      "a": "they are one and the same line",
+      "no": {
+       "they meet at a right angle": "misses-the-gap",
+       "they run side by side for ever": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A claim about two dice. Cases: the first shows more; the second shows more.",
+      "a": "both show the same",
+      "no": {
+       "both show an even number": "misses-the-gap",
+       "the first shows a six": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A claim about a and b. Cases: both are larger than 0; both are smaller than 0; one is larger and one smaller than 0.",
+      "a": "at least one of them is 0",
+      "no": {
+       "a is larger than b": "misses-the-gap",
+       "they are different": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A claim about all four-sided figures. Cases: all angles are right angles; no angle is a right angle.",
+      "a": "one or two are right angles",
+      "no": {
+       "all four sides are equal": "misses-the-gap",
+       "the figure is a perfect square": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A claim about n divided by 6. Cases: leftover 0, 1, 2, 3 and 5.",
+      "a": "leftover 4",
+      "no": {
+       "leftover 6": "misses-the-gap",
+       "leftover 7": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A claim about games between two teams. Cases: the home team wins; the guests win by one goal; there is a draw.",
+      "a": "the guests win by two or more",
+      "no": {
+       "the home team wins by one goal": "misses-the-gap",
+       "neither team scores": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A claim about everybody in a room of three. Cases: nobody wears a hat; everybody wears a hat.",
+      "a": "one or two wear a hat",
+      "no": {
+       "all three wear a hat": "misses-the-gap",
+       "there is no hat at all": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Case: n is even, so n = 2k.\nn × n = ?",
+      "a": "4 × k × k",
+      "no": {
+       "2 × k × k": "slip-in-the-case",
+       "4 × k": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Case: n is odd, so n = 2k + 1.\nn + 1 = ?",
+      "a": "2(k + 1)",
+      "no": {
+       "2k": "slip-in-the-case",
+       "2(k + 2)": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Case: n is one more than a multiple of 3, so n = 3k + 1.\nn + 2 = ?",
+      "a": "3(k + 1)",
+      "no": {
+       "3k + 2": "slip-in-the-case",
+       "3(k + 2)": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Case: n = 3k + 2.\nn × n divided by 3: which leftover?",
+      "a": "1",
+      "no": {
+       "2": "slip-in-the-case",
+       "0": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Case: n is odd.\nClaim: n × (n + 1) is even. Why here?",
+      "a": "n + 1 is even",
+      "no": {
+       "n is even": "slip-in-the-case",
+       "n × n is even": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Case: the last digit of n is 7.\nThe last digit of n × n is ...",
+      "a": "9",
+      "no": {
+       "7": "slip-in-the-case",
+       "4": "slip-in-the-case"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: every even number from 4 to 20 is the sum of two primes.\nTim gives two primes for each of the nine numbers.",
+      "a": "yes, all cases are done",
+      "no": {
+       "no, these are only examples": "examples-for-cases",
+       "no, a proof needs letters": "examples-for-cases"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: every even number above 2 is the sum of two primes.\nTim gives two primes for each number from 4 to 20.",
+      "a": "no, 22 and the rest are open",
+      "no": {
+       "yes, nine cases all fit": "examples-for-cases",
+       "yes, because not one number failed": "examples-for-cases"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: n × n + n is even for all whole numbers.\nMia shows it for n = 2k and for n = 2k + 1.",
+      "a": "yes, two kinds cover all numbers",
+      "no": {
+       "no, two cases are too few": "examples-for-cases",
+       "no, she must try 0 and 1 as well": "examples-for-cases"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: n × n is never 2 more than a multiple of 3.\nLeo shows it for n = 3k and for n = 3k + 1.",
+      "a": "no, numbers such as 5 are open",
+      "no": {
+       "yes, letters stand for all numbers": "examples-for-cases",
+       "yes, two cases always cover all": "examples-for-cases"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: among any three whole numbers, two are both even or both odd.\nKim tries 1, 2, 3 and 4, 6, 9 and 5, 5, 8.",
+      "a": "no, most triples were not looked at",
+      "no": {
+       "yes, she tried different kinds": "examples-for-cases",
+       "yes, three triples fit three numbers": "examples-for-cases"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: no month begins and ends on the same day of the week, except a February with 29 days.\nAna goes through 28, 29, 30 and 31 days.",
+      "a": "yes, no other lengths exist",
+      "no": {
+       "no, she must check all twelve months": "examples-for-cases",
+       "no, years go on for ever": "examples-for-cases"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-digits",
+   "can": "ten",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "no square number ends in 2, 3, 7 or 8",
+      "h": "the last digit of n × n depends only on the last digit of n",
+      "x": "0, 1, 4, 9, 6, 5, 6, 9, 4, 1 for the digits 0 to 9\n2, 3, 7 and 8 do not turn up"
+     },
+     {
+      "c": "n × (n + 1) never ends in 4 or 8",
+      "h": "the last digit of n settles the last digit of n + 1 too",
+      "x": "0, 2, 6, 2, 0, 0, 2, 6, 2, 0 for the digits 0 to 9\nonly 0, 2 and 6 turn up"
+     },
+     {
+      "c": "n × n × n × n (n four times) ends in 0, 1, 5 or 6",
+      "h": "take the last digit of n × n and square it again",
+      "x": "0, 1, 6, 1, 6, 5, 6, 1, 6, 1 for the digits 0 to 9"
+     },
+     {
+      "c": "n five times as a factor ends in the same digit as n",
+      "h": "multiply the last digit of n × n × n × n by the last digit of n",
+      "x": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9 for the digits 0 to 9: each comes back"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim, for all whole numbers from 0 up: {c}",
+   "ask": "try three large numbers; do they fit? | why are ten cases enough for endlessly many numbers? a hint: {h} | make a table with ten rows, for the last digits 0 to 9, and fill it in | compare: {x} | write the proof in three sentences: why only the last digit counts; that there are ten; what the table shows | use it: name a large number that, by your table, cannot be the result",
+   "watch": [
+    {
+     "see": "your table has nine rows",
+     "means": "then a digit is missing, mostly the 0",
+     "next": "write 0 to 9 down the edge first"
+    },
+    {
+     "see": "you carry along the tens",
+     "means": "you may, but they change nothing in the last digit",
+     "next": "keep only the last digit after each step"
+    },
+    {
+     "see": "one row differs",
+     "means": "look at that row alone",
+     "next": "multiply once more, and take only the last digit"
+    },
+    {
+     "see": "you think that ten numbers are only examples",
+     "means": "that is a good question",
+     "next": "say aloud: every number ends in one of these ten digits; so no number is left out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "even-or-odd",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "n × n + n is even",
+      "k": "n = 2k\nn = 2k + 1",
+      "x": "n = 2k: 4 × k × k + 2k = 2(2 × k × k + k)\nn = 2k + 1: 4 × k × k + 4k + 1 + 2k + 1 = 4 × k × k + 6k + 2 = 2(2 × k × k + 3k + 1)"
+     },
+     {
+      "c": "n × n leaves 0 or 1 when divided by 4",
+      "k": "n = 2k\nn = 2k + 1",
+      "x": "n = 2k: 4 × k × k, leftover 0\nn = 2k + 1: 4 × k × k + 4k + 1 = 4(k × k + k) + 1, leftover 1"
+     },
+     {
+      "c": "n × n leaves 0 or 1 when divided by 3",
+      "k": "n = 3k\nn = 3k + 1\nn = 3k + 2",
+      "x": "n = 3k: 3(3 × k × k), leftover 0\nn = 3k + 1: 9 × k × k + 6k + 1 = 3(3 × k × k + 2k) + 1\nn = 3k + 2: 9 × k × k + 12k + 4 = 3(3 × k × k + 4k + 1) + 1"
+     },
+     {
+      "c": "one of the three numbers n, n + 1, n + 2 is divisible by 3",
+      "k": "n = 3k\nn = 3k + 1\nn = 3k + 2",
+      "x": "n = 3k: n itself\nn = 3k + 1: n + 2 = 3k + 3 = 3(k + 1)\nn = 3k + 2: n + 1 = 3k + 3 = 3(k + 1)"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim, for all whole numbers n: {c}",
+   "ask": "the kinds: {k} | first: why does every whole number have one of these forms? | do each kind on its own; go on until you can read off the claim | compare: {x} | test each line with a number, for example k = 2 | now leave one kind out on purpose; name a number for which nothing would be proved",
+   "watch": [
+    {
+     "see": "you multiply out and lose the middle part",
+     "means": "(2k + 1) × (2k + 1) has four parts",
+     "next": "draw a square and cut its sides into 2k and 1"
+    },
+    {
+     "see": "one kind is easy and you stop there",
+     "means": "half of the numbers are still open",
+     "next": "write the kinds down as headings before you begin"
+    },
+    {
+     "see": "your last line looks different",
+     "means": "it can be right all the same",
+     "next": "put in k = 2 on both sides and compare"
+    },
+    {
+     "see": "you ask why not simply try numbers",
+     "means": "trying shows what to expect",
+     "next": "then look at one of your numbers: which kind does it belong to, and what would the same steps be for all of that kind?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "proving a claim about all numbers in one go": "direct-proof-introduction",
+  "listing things in order": "systematic-listing",
+  "the four colors": "one line on the page; named in when-is-something-proven too"
+ },
+ "sources": [
+  "number cases checked by script; plain reasoning",
+  "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/"
+ ],
+ "lines": {
+  "g1.r1": "0 is even too, and nothing is both.",
+  "g1.r2": "0 itself is neither.",
+  "g1.r3": "1 is not prime, and it cannot be split either.",
+  "g1.r4": "The leftover is 0, 1 or 2, and only one of them.",
+  "g1.r5": "6 is divisible by 2 and by 3. For a proof that does no harm.",
+  "g1.r6": "1, 7 and 11 are in none of the three.",
+  "g1.r7": "9 has one digit, and from 10 on there are two.",
+  "g1.r8": "100 has three digits.",
+  "g1.r9": "10 is in both. Nothing is left out.",
+  "g1.r10": "What about 10 itself?",
+  "g1.r11": "10 belongs to the second case, and only there.",
+  "g1.r12": "A thing and its “not” always cover all, each once.",
+  "g1.r13": "A number can end in 9 too.",
+  "g1.r14": "5 is in both lists.",
+  "g1.r15": "Other leftovers are not possible.",
+  "g1.r16": "1, 5, 9 are of the first kind, 3, 7, 11 of the second.",
+  "g1.r17": "2, 10 and 14 are in neither case.",
+  "g1.r18": "They end in 0 or in 5, never in both.",
+  "g1.r19": "Three coins cannot show two of each, and one side always has two or more.",
+  "g1.r20": "Two of each is possible.",
+  "g1.r21": "5 lies in the first two cases. What is in neither of them is divisible by 6.",
+  "g1.r22": "The numbers from 51 to 99 lie in both.",
+  "g1.r23": "A triangle with three equal sides is in neither case.",
+  "g1.r24": "A size is below 90°, just that, or above.",
+  "g1.r25": "Any triangle has a right angle or none. Those with equal sides are named a second time.",
+  "g1.r26": "One of these three always holds, and only one.",
+  "g1.r27": "They can be equal.",
+  "g1.r28": "Equal numbers lie in both cases. That is allowed.",
+  "g1.r29": "One can be even and the other odd.",
+  "g1.r30": "These are all the ways, and each pair fits only one.",
+  "g1.r31": "3 and 4 lie in both cases, but no pair is left out.",
+  "g1.r32": "More than two is not possible, and the counts shut each other out.",
+  "g1.r33": "Two heads and a tail are possible.",
+  "g1.r34": "Two heads and a tail lie in both cases. Three heads and three tails are covered too.",
+  "g1.r35": "Three is odd, so there is no draw.",
+  "g1.r36": "There can be as many of the one as of the other.",
+  "g1.r37": "Friday is named twice. No day is missing.",
+  "g1.r38": "February has 28 or 29.",
+  "g1.r39": "A draw lies in both cases.",
+  "g1.r40": "There is no fourth way, and no two of them go together.",
+  "g1": "Somebody wants to prove something and lists the cases. What about the list? Tap one. Then tap the check mark.",
+  "g1.c": "complete, and each thing is in one case only",
+  "g1.o": "complete, but something is in two cases",
+  "g1.m": "not complete: something is missing",
+  "g2.i1": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i1.why": "2, 3, 5 and 7. The number 1 is not prime.",
+  "g2.i2": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i2.why": "0, 1, 2 and so on up to 9 are ten digits.",
+  "g2.i3": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i3.why": "25 - 15 = 10, and one more, for both ends count.",
+  "g2.i4": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i4.why": "Two ways for each throw: 2 × 2 × 2.",
+  "g2.i5": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i5.why": "AB, AC, AD, AE, BC, BD, BE, CD, CE, DE. The pair BA is the same as AB.",
+  "g2.i6": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i6.why": "Four for the first place, then three, two and one: 4 × 3 × 2 × 1.",
+  "g2.i7": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i7.why": "From 2 up to 12. A sum of 1 is not possible.",
+  "g2.i8": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i8.why": "16, 25, 36, 49, 64 and 81.",
+  "g2.i9": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i9.why": "Each letter is in or out: 2 × 2 × 2, with the empty set.",
+  "g2.i10": "How many kinds are needed? Tap one. Then tap the check mark.",
+  "g2.i10.why": "The leftover is 0, 1, 2, 3 or 4. Each kind holds endlessly many numbers.",
+  "g2.i11": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i11.why": "9 has one digit, and 11 is larger than 10. The number 10 falls through.",
+  "g2.i12": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i12.why": "A right angle is one way of crossing, and parallel lines never meet.",
+  "g2.i13": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i13.why": "2 and 4 are both even, but the second shows more. Only equal dice fall through.",
+  "g2.i14": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i14.why": "0 is neither larger nor smaller than 0.",
+  "g2.i15": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i15.why": "A figure can have one right angle or two, but not just three. Squares lie in the first case.",
+  "g2.i16": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i16.why": "A leftover is smaller than 6. So 0 to 5 are all there are.",
+  "g2.i17": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i17.why": "No goals at all is a draw.",
+  "g2.i18": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i18.why": "“Not nobody” is not yet “everybody.”",
+  "g2.i19": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i19.why": "2k times 2k: both twos and both k count. With k = 3: 6 × 6 = 36 = 4 × 9.",
+  "g2.i20": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i20.why": "2k + 2 is twice k + 1. With k = 3: 7 + 1 = 8 = 2 × 4.",
+  "g2.i21": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i21.why": "3k + 1 + 2 = 3k + 3. With k = 2: 7 + 2 = 9 = 3 × 3.",
+  "g2.i22": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i22.why": "2 × 2 = 4, and 4 is one more than 3. A test: 5 × 5 = 25 = 24 + 1.",
+  "g2.i23": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i23.why": "After an odd number comes an even one, and an even factor makes the product even.",
+  "g2.i24": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i24.why": "7 × 7 = 49, and only the last digits decide about the last digit.",
+  "g2.i25": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i25.why": "4, 6, 8 and so on up to 20 are nine numbers, and that is all the claim speaks of.",
+  "g2.i26": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i26.why": "The claim speaks of endlessly many numbers. Nine of them are examples.",
+  "g2.i27": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i27.why": "Each whole number has one of the two forms, 0 and 1 too.",
+  "g2.i28": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i28.why": "5 = 3 × 1 + 2 has neither form. The case 3k + 2 is missing.",
+  "g2.i29": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i29.why": "The claim is true, but three tries do not show it. A proof needs cases: 0, 1, 2 or 3 of the three are even.",
+  "g2.i30": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i30.why": "The 1st and the 29th fall on the same day of the week. Among these lengths, only 29 days ends on the 29th."
+ }
+}

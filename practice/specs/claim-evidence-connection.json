@@ -1,0 +1,888 @@
+{
+ "topic": "claim-evidence-connection",
+ "learner": "self",
+ "understand": {
+  "bridge": "between evidence and claim lies a step in thought; school calls it the warrant",
+  "must": "ask: what must be so for this evidence to count?",
+  "new": "a new fact can make the step stronger or weaker, although claim and evidence stay the same",
+  "gap": "often one word of the claim goes beyond the evidence: all, because, always, best, now",
+  "small": "then change the word or look for evidence for it",
+  "plain": "a plain step can be left short; the less a reader shares your knowledge, the more you have to say",
+  "more": "more evidence of the same kind does not close a gap in the step"
+ },
+ "can": {
+  "test": {
+   "claim": "transfer",
+   "does": "judges what a new fact does to the link"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the word of a claim that the evidence does not cover"
+  },
+  "bridge": {
+   "claim": "produce",
+   "does": "writes the step and what it rests on"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "checks the links in a real text"
+  }
+ },
+ "errors": {
+  "new-as-s": {
+   "looks": "calls it a help for the claim",
+   "suggests": "it fits the subject, or it sounds favorable",
+   "next": "does it close another explanation?"
+  },
+  "new-as-w": {
+   "looks": "calls it a blow to the claim",
+   "suggests": "it sounds bad for somebody",
+   "next": "could the evidence now be there without the claim being true?"
+  },
+  "new-as-n": {
+   "looks": "calls it beside the point",
+   "suggests": "it seems a small detail",
+   "next": "think again: does it matter for how the evidence came about?"
+  },
+  "covered-by-the-evidence": {
+   "looks": "picks a part that the evidence does cover",
+   "suggests": "the part sounds important",
+   "next": "put a finger on the evidence: does it speak of this?"
+  },
+  "sees-no-gap-there": {
+   "looks": "picks a harmless part",
+   "suggests": "the gap is a small word",
+   "next": "read the claim without each part in turn: which one goes beyond what was seen?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "new-fact",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "new",
+    "groups": {
+     "s": "It makes the link stronger",
+     "w": "It makes the link weaker",
+     "n": "It changes nothing about the link"
+    },
+    "items": [
+     {
+      "t": "Claim: The dog ate the cake. Evidence: The plate is empty.\nNew: There is cream on the dog’s nose.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The dog ate the cake. Evidence: The plate is empty.\nNew: The dog was at the vet’s all day.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The dog ate the cake. Evidence: The plate is empty.\nNew: The plate has a blue rim.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The new lamp helps plants grow. Evidence: Plants under it are taller.\nNew: Both groups got the same water and soil.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The new lamp helps plants grow. Evidence: Plants under it are taller.\nNew: The plants under it were taller at the start.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The new lamp helps plants grow. Evidence: Plants under it are taller.\nNew: The lamp was bought on a Tuesday.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: Pupils like the new menu. Evidence: The trays come back empty.\nNew: The bins are empty, too.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Pupils like the new menu. Evidence: The trays come back empty.\nNew: The portions are half as large as before.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Pupils like the new menu. Evidence: The trays come back empty.\nNew: The trays are washed at two.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The letter is by Anna. Evidence: It is signed “Anna.”\nNew: The handwriting is the same as in her diary.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The letter is by Anna. Evidence: It is signed “Anna.”\nNew: Her sister often signed for her.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The letter is by Anna. Evidence: It is signed “Anna.”\nNew: The letter has two pages.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The shortcut saves time. Evidence: On Monday it took 12 minutes instead of 15.\nNew: On four more days it was 12 or 13.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The shortcut saves time. Evidence: On Monday it took 12 minutes instead of 15.\nNew: On Monday she ran.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The shortcut saves time. Evidence: On Monday it took 12 minutes instead of 15.\nNew: The shortcut passes a bakery.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The narrator is a child. Evidence: He calls the desk “huge.”\nNew: He stands on a box to reach it.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The narrator is a child. Evidence: He calls the desk “huge.”\nNew: The desk is four meters long.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The narrator is a child. Evidence: He calls the desk “huge.”\nNew: The story is nine pages long.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The noise comes from the pump. Evidence: It starts at six, when the pump starts.\nNew: With the pump off for a day, all was quiet.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The noise comes from the pump. Evidence: It starts at six, when the pump starts.\nNew: The heating starts at six as well.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The noise comes from the pump. Evidence: It starts at six, when the pump starts.\nNew: The pump is painted green.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: Most people here want the bench. Evidence: 80 of 100 asked said yes.\nNew: The 100 were drawn by lot from all streets.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Most people here want the bench. Evidence: 80 of 100 asked said yes.\nNew: All 100 were asked at a meeting of the bench club.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Most people here want the bench. Evidence: 80 of 100 asked said yes.\nNew: The answers were written in pencil.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The old map is right about the ford. Evidence: It shows a path into the river.\nNew: Divers found flat stones laid there.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The old map is right about the ford. Evidence: It shows a path into the river.\nNew: The mapmaker never left his office.",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The old map is right about the ford. Evidence: It shows a path into the river.\nNew: The map hangs in the town hall.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: Glue B is stronger. Evidence: Its joint held 9 kilos, the other 6.\nNew: Twenty more joints gave the same picture.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Glue B is stronger. Evidence: Its joint held 9 kilos, the other 6.\nNew: Glue B had dried for a day, the other for an hour.",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: Glue B is stronger. Evidence: Its joint held 9 kilos, the other 6.\nNew: Glue B smells of almonds.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     },
+     {
+      "t": "Claim: The poem was written in winter. Evidence: It speaks of snow.\nNew: The page is dated “January.”",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "w": "new-as-w",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The poem was written in winter. Evidence: It speaks of snow.\nNew: The poet wrote about snow all year round.",
+      "g": "w",
+      "w": "w11",
+      "e": {
+       "s": "new-as-s",
+       "n": "new-as-n"
+      }
+     },
+     {
+      "t": "Claim: The poem was written in winter. Evidence: It speaks of snow.\nNew: The poem does not rhyme.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "s": "new-as-s",
+       "w": "new-as-w"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-word-too-far",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: Everybody in class walks to school.\nEvidence: 24 of 26 raised a hand for “I walk.”",
+      "a": "“everybody”",
+      "no": {
+       "“in class”": "covered-by-the-evidence",
+       "“walks to school”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: Reading aloud always finds some slips.\nEvidence: Reading aloud, I found 7 slips on Monday.",
+      "a": "“always”",
+      "no": {
+       "“finds some slips”": "covered-by-the-evidence",
+       "“reading aloud”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: The bell was cast in Alder in 1702.\nEvidence: The number 1702 stands on the bell.",
+      "a": "“in Alder”",
+      "no": {
+       "“in 1702”": "covered-by-the-evidence",
+       "“the bell”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The sad ending made readers love the book.\nEvidence: The ending is sad; readers love the book.",
+      "a": "“made”",
+      "no": {
+       "“readers love the book”": "covered-by-the-evidence",
+       "“sad”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: The old oven bakes better bread.\nEvidence: Bread from the old oven is done sooner.",
+      "a": "“better”",
+      "no": {
+       "“the old oven”": "covered-by-the-evidence",
+       "“bread”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The hero hates the sea.\nEvidence: He never goes near the sea.",
+      "a": "“hates”",
+      "no": {
+       "“the sea”": "covered-by-the-evidence",
+       "“the hero”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: The ferry is late every summer.\nEvidence: In July and August this year the ferry was late 20 times.",
+      "a": "“every”",
+      "no": {
+       "“late”": "covered-by-the-evidence",
+       "“the ferry”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Cats can open doors, and dogs cannot.\nEvidence: Our cat can open the door, and our dog cannot.",
+      "a": "“cats” and “dogs” as a whole",
+      "no": {
+       "“can open doors”": "sees-no-gap-there",
+       "“cannot”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The town square is empty at night because it is dark.\nEvidence: From ten o’clock on, nobody is there; two lamps are broken.",
+      "a": "“because”",
+      "no": {
+       "“empty at night”": "covered-by-the-evidence",
+       "“dark”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Our team has the best goalkeeper in the league.\nEvidence: Our goalkeeper stopped 9 of 10 shots.",
+      "a": "“best in the league”",
+      "no": {
+       "“goalkeeper”": "sees-no-gap-there",
+       "“our team has”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: People now read less than their grandparents did.\nEvidence: A survey this year: people read 20 minutes a day.",
+      "a": "“less than their grandparents”",
+      "no": {
+       "“people now”": "covered-by-the-evidence",
+       "“read”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The letter was sent on May 3.\nEvidence: The letter is dated May 3.",
+      "a": "“sent”",
+      "no": {
+       "“on May 3”": "covered-by-the-evidence",
+       "“the letter”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: The poet wrote quickly and carelessly.\nEvidence: The poem was finished in one day.",
+      "a": "“carelessly”",
+      "no": {
+       "“quickly”": "covered-by-the-evidence",
+       "“the poet wrote”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: The bridge will hold for another fifty years.\nEvidence: It passed today’s test.",
+      "a": "“for another fifty years”",
+      "no": {
+       "“the bridge”": "sees-no-gap-there",
+       "“hold”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: Visitors come for the famous painting.\nEvidence: 300 visitors a day walk past the painting.",
+      "a": "“come for”",
+      "no": {
+       "“visitors”": "covered-by-the-evidence",
+       "“the painting”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Only children laughed at the joke.\nEvidence: The children in row one laughed.",
+      "a": "“only”",
+      "no": {
+       "“children”": "covered-by-the-evidence",
+       "“laughed”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The mayor promised a new pool by June.\nEvidence: The mayor: “I promise you a new pool.”",
+      "a": "“by June”",
+      "no": {
+       "“promised”": "covered-by-the-evidence",
+       "“a new pool”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: The three witnesses saw the same man.\nEvidence: All three saw a man with a red hat.",
+      "a": "“the same”",
+      "no": {
+       "“the three witnesses”": "covered-by-the-evidence",
+       "“saw”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The soup is popular thanks to the new cook.\nEvidence: Since the new cook came, twice as much soup is sold.",
+      "a": "“thanks to”",
+      "no": {
+       "“popular”": "covered-by-the-evidence",
+       "“the new cook”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The village school was the first in the valley.\nEvidence: The village had a school in 1790.",
+      "a": "“the first”",
+      "no": {
+       "“the village school”": "covered-by-the-evidence",
+       "“in the valley”": "sees-no-gap-there"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: Half of all songs are about love.\nEvidence: 10 of the 20 songs on my list are about love.",
+      "a": "“of all songs”",
+      "no": {
+       "“half”": "covered-by-the-evidence",
+       "“about love”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The author regrets the war.\nEvidence: The narrator regrets the war.",
+      "a": "“the author”",
+      "no": {
+       "“regrets”": "covered-by-the-evidence",
+       "“the war”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Plants need music to grow well.\nEvidence: My plant grew well, and I played music each day.",
+      "a": "“need”",
+      "no": {
+       "“to grow well”": "covered-by-the-evidence",
+       "“music”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The river has never been so high.\nEvidence: It is higher than in any year since 1950.",
+      "a": "“never”",
+      "no": {
+       "“the river”": "sees-no-gap-there",
+       "“high”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The class voted for the trip against its will.\nEvidence: 15 voted for the trip, 11 against.",
+      "a": "“against its will”",
+      "no": {
+       "“voted for the trip”": "covered-by-the-evidence",
+       "“the class”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: This is the oldest and most visited house in town.\nEvidence: Papers in the town hall list no older house.",
+      "a": "“most visited”",
+      "no": {
+       "“oldest”": "covered-by-the-evidence",
+       "“in town”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: She knew that the ice was thin.\nEvidence: The ice was thin, and she stepped on it.",
+      "a": "“knew”",
+      "no": {
+       "“the ice”": "covered-by-the-evidence",
+       "“thin”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: The new rule works in every school.\nEvidence: Three schools tried the rule, and it worked in all three.",
+      "a": "“in every school”",
+      "no": {
+       "“works”": "covered-by-the-evidence",
+       "“the new rule”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: The shop closed for lack of customers.\nEvidence: The shop closed in March; the owner turned 70.",
+      "a": "“for lack of customers”",
+      "no": {
+       "“the shop”": "sees-no-gap-there",
+       "“closed”": "covered-by-the-evidence"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: The two paintings are by one painter.\nEvidence: Both show the same boat.",
+      "a": "“by one painter”",
+      "no": {
+       "“the two”": "sees-no-gap-there",
+       "“paintings”": "sees-no-gap-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-bridge",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The path through the woods is used at night.",
+      "e": "Each morning there are fresh bike tracks on it.",
+      "m": "the tracks were not there the evening before",
+      "q": "who says that they are from the night?"
+     },
+     {
+      "c": "The narrator is not telling us everything.",
+      "e": "She stops in the middle of a sentence four times, each time at the name of her brother.",
+      "m": "whoever stops at the same name again and again avoids it",
+      "q": "perhaps she is only out of breath?"
+     },
+     {
+      "c": "The library should open on Sundays.",
+      "e": "On Saturdays all 40 seats are taken by eleven.",
+      "m": "people who find no seat on Saturday would come on Sunday",
+      "q": "who says that they have time on Sunday?"
+     },
+     {
+      "c": "The mug broke in the mail, not in the shop.",
+      "e": "There are bits of the mug in the box, and the shop’s photo shows it whole.",
+      "m": "the photo was taken just before it was packed",
+      "q": "how old is the photo?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: {c} evidence: {e}",
+   "ask": "write claim and evidence at the two ends of the page | write between them: “This counts only if …”; compare: {m} | a reader asks: {q} write an answer, or say what you would have to find out | now write three sentences for a text: evidence, step, claim; leave out “this shows that” | choose one word of the claim to make smaller, such as “probably” or “some,” if the step is not sure | check three marks: your step names something that is in neither claim nor evidence; the reader’s question is answered or left open on purpose; the claim is no larger than the step",
+   "watch": [
+    {
+     "see": "your step says the evidence again in other words",
+     "means": "it is the commonest slip",
+     "next": "ask: why does that matter for the claim?"
+    },
+    {
+     "see": "your step is obvious to you",
+     "means": "you have known it from the start",
+     "next": "give claim and evidence to somebody who was not there, or read it tomorrow"
+    },
+    {
+     "see": "the reader’s question knocks the claim over",
+     "means": "better now than later",
+     "next": "change the claim, or look for other evidence"
+    },
+    {
+     "see": "three sentences feel too much",
+     "means": "for a reader who knows the matter, one may be enough",
+     "next": "decide who your reader is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "arrows-in-the-margin",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a page from an essay or report of your own",
+      "a": "mend one link in your text"
+     },
+     {
+      "t": "an article in which somebody wants to convince you",
+      "a": "write the missing step for the writer"
+     },
+     {
+      "t": "an advertisement with a number in it",
+      "a": "write what would have to be true for the number to count"
+     }
+    ]
+   },
+   "materials": "{t}, a pencil, a sheet of paper",
+   "setup": "take {t}; copy it if you may not write on it",
+   "ask": "underline one claim, and put a wavy line under each piece of evidence for it | draw an arrow from each piece to the claim | on each arrow write the step in five words or fewer; if the text gives it, copy it | no words for an arrow? put a question mark there | {a} | check two marks: each arrow has words or a question mark; your new sentence says why the evidence counts and brings no new fact",
+   "watch": [
+    {
+     "see": "an arrow leads to another claim",
+     "means": "the evidence is good, but in the wrong place",
+     "next": "move it there"
+    },
+    {
+     "see": "there is no evidence to underline",
+     "means": "then it is only a claim",
+     "next": "what could one count, find or quote?"
+    },
+    {
+     "see": "all arrows say the same thing",
+     "means": "that is more of one kind",
+     "next": "one or two may be enough"
+    },
+    {
+     "see": "you find no claim",
+     "means": "some texts only inform",
+     "next": "choose another text, or ask what it wants you to think"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing the sentence that is the step": "evidence-and-support",
+  "names of slips in reasoning": "logos-and-logical-reasoning",
+  "all six parts after Toulmin": "argument-structure-toulmin"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "example claims and numbers are ours and invented"
+ ],
+ "lines": {
+  "new": "A new fact comes in. What does it do to the link between evidence and claim?",
+  "new.s": "it closes a way out",
+  "new.w": "it opens another explanation, or shows that the evidence is worth less",
+  "new.n": "the link holds as well or as badly as before",
+  "new.s1": "It joins the empty plate to the dog.",
+  "new.w1": "The dog could not have been there.",
+  "new.n1": "The rim says nothing about who ate.",
+  "new.s2": "Water and soil are ruled out as causes.",
+  "new.w2": "The lamp may have done nothing.",
+  "new.n2": "The day it was bought does not touch the plants.",
+  "new.s3": "So the food was eaten and not thrown out.",
+  "new.w3": "Empty trays may now come from hunger, not from liking.",
+  "new.n3": "The washing comes after eating and says nothing about taste.",
+  "new.s4": "A second sign points to her.",
+  "new.w4": "The name no longer settles who wrote it.",
+  "new.n4": "Anybody can fill two pages.",
+  "new.s5": "Now it was not just one lucky day.",
+  "new.w5": "Her running may explain the time.",
+  "new.n5": "A bakery takes no minutes off or on.",
+  "new.s6": "Now “huge” fits a small person.",
+  "new.w6": "Anybody would call that huge.",
+  "new.n6": "Its length says nothing about who speaks.",
+  "new.s7": "Without the pump there was no noise.",
+  "new.w7": "A second thing begins at the same time.",
+  "new.n7": "Paint makes no noise.",
+  "new.s8": "They stand for the whole place.",
+  "new.w8": "Friends of the bench are not “most people here.”",
+  "new.n8": "Pencil or pen does not change the answer.",
+  "new.s9": "Stones laid on purpose fit a ford.",
+  "new.w9": "The path may be drawn from hearsay.",
+  "new.n9": "Where it hangs says nothing about the river.",
+  "new.s10": "It was not one lucky joint.",
+  "new.w10": "The time may explain the difference.",
+  "new.n10": "The smell does not hold wood.",
+  "new.s11": "The date supports what the snow suggests.",
+  "new.w11": "Then snow in a poem tells no season.",
+  "new.n11": "Rhyme belongs to no season.",
+  "gap.i1": "Which part of the claim is not covered by the evidence?",
+  "gap.i1.why": "Two did not raise a hand.",
+  "gap.i2": "Which part of the claim is not covered by the evidence?",
+  "gap.i2.why": "One Monday is not always.",
+  "gap.i3": "Which part of the claim is not covered by the evidence?",
+  "gap.i3.why": "The number says when, not where.",
+  "gap.i4": "Which part of the claim is not covered by the evidence?",
+  "gap.i4.why": "Both are true, but nothing shows that one caused the other.",
+  "gap.i5": "Which part of the claim is not covered by the evidence?",
+  "gap.i5.why": "Sooner is not the same as better.",
+  "gap.i6": "Which part of the claim is not covered by the evidence?",
+  "gap.i6.why": "He may fear it or have no time.",
+  "gap.i7": "Which part of the claim is not covered by the evidence?",
+  "gap.i7.why": "One summer was looked at.",
+  "gap.i8": "Which part of the claim is not covered by the evidence?",
+  "gap.i8.why": "One cat and one dog do not stand for all.",
+  "gap.i9": "Which part of the claim is not covered by the evidence?",
+  "gap.i9.why": "Shops may be shut, too; the reason was not tested.",
+  "gap.i10": "Which part of the claim is not covered by the evidence?",
+  "gap.i10.why": "The other goalkeepers were not looked at.",
+  "gap.i11": "Which part of the claim is not covered by the evidence?",
+  "gap.i11.why": "A comparison needs both sides.",
+  "gap.i12": "Which part of the claim is not covered by the evidence?",
+  "gap.i12.why": "It was written then, but perhaps sent later.",
+  "gap.i13": "Which part of the claim is not covered by the evidence?",
+  "gap.i13.why": "One day shows speed; care would need another look.",
+  "gap.i14": "Which part of the claim is not covered by the evidence?",
+  "gap.i14.why": "The test speaks of today.",
+  "gap.i15": "Which part of the claim is not covered by the evidence?",
+  "gap.i15.why": "They may come for something else and pass it on the way.",
+  "gap.i16": "Which part of the claim is not covered by the evidence?",
+  "gap.i16.why": "Nobody looked at the other rows.",
+  "gap.i17": "Which part of the claim is not covered by the evidence?",
+  "gap.i17.why": "She gave no date.",
+  "gap.i18": "Which part of the claim is not covered by the evidence?",
+  "gap.i18.why": "There can be two red hats.",
+  "gap.i19": "Which part of the claim is not covered by the evidence?",
+  "gap.i19.why": "It also got colder outside, perhaps; the cause is open.",
+  "gap.i20": "Which part of the claim is not covered by the evidence?",
+  "gap.i20.why": "Nothing is said about the other villages.",
+  "gap.i21": "Which part of the claim is not covered by the evidence?",
+  "gap.i21.why": "My list is not all songs.",
+  "gap.i22": "Which part of the claim is not covered by the evidence?",
+  "gap.i22.why": "The one who tells the story is not the one who wrote it.",
+  "gap.i23": "Which part of the claim is not covered by the evidence?",
+  "gap.i23.why": "It might have grown as well without it.",
+  "gap.i24": "Which part of the claim is not covered by the evidence?",
+  "gap.i24.why": "Before 1950 nobody wrote it down, or nobody looked.",
+  "gap.i25": "Which part of the claim is not covered by the evidence?",
+  "gap.i25.why": "A vote shows what the larger part wanted.",
+  "gap.i26": "Which part of the claim is not covered by the evidence?",
+  "gap.i26.why": "The papers speak of age, not of visitors.",
+  "gap.i27": "Which part of the claim is not covered by the evidence?",
+  "gap.i27.why": "Nothing shows what was in her mind.",
+  "gap.i28": "Which part of the claim is not covered by the evidence?",
+  "gap.i28.why": "Three are a beginning.",
+  "gap.i29": "Which part of the claim is not covered by the evidence?",
+  "gap.i29.why": "The evidence points to another reason, if any.",
+  "gap.i30": "Which part of the claim is not covered by the evidence?",
+  "gap.i30.why": "Two painters can paint one boat."
+ }
+}

@@ -26,44 +26,72 @@ status: validated
 # Tension and Compression in Structures
 
 ## Core Idea
-Every structural member experiences internal forces that can be classified as tension (pulling apart) or compression (pushing together). A rope holding a hanging sign is in tension -- the sign's weight pulls the rope fibers apart. A column supporting a roof is in compression -- the roof's weight pushes the column's material together. Understanding which members are in tension and which are in compression is the first step in structural engineering, because different materials handle these forces differently: steel is excellent in both, concrete is strong in compression but weak in tension, and rope handles only tension.
+Each part that carries a load is pulled, pressed or both. Pulling is called tension, and pressing is called compression. To find out, cut the part in your mind. If the ends would spring apart, it was in tension. A bent beam has both at once. Materials differ: rope only pulls, stone is good when pressed, and steel does both.
 
 ## How It's Best Learned
-Use physical models: stretch a rubber band (tension) and squeeze a sponge (compression). Build a simple truss from popsicle sticks and identify which members are being pulled and which are being pushed when a load is applied. Color-code members red for tension and blue for compression. Connect to Newton's Third Law by showing that if a rope pulls on a weight, the weight pulls equally on the rope.
+1. Lay a paper strip flat across two equal books and put a coin on it. It bends, with the top pressed and the bottom pulled.
+
+2. Bend the strip into an arch between the books. Now it is pressed, and it pushes the books apart.
+
+3. Let the strip hang in a sag, its ends under the books. Now it is pulled.
+
+4. For each one ask: if I cut here, would the ends spring apart or push together?
+
+5. Try to replace the strip with string. It works only for the hanging one.
+
+6. Look at a table, a lamp and a shelf. Find one part of each kind, without touching or loading them.
+
+If you are stuck, ask what would fall, and which way, if the part were gone. You can do this alone or with a partner.
+
+Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.
 
 ## Common Misconceptions
-- Tension and compression are types of materials. (They are types of forces or loading conditions, not material properties. The same steel beam can be in tension or compression depending on how it is loaded.)
-- Compression always makes things shorter. (Compression is a force, not a result. A material in compression may deform only microscopically if it is stiff enough. The force exists even if deformation is invisible.)
-- If a structure is standing, no internal forces exist. (A standing structure is in equilibrium, meaning all forces balance. But individual members still carry significant internal tension or compression forces.)
-- All materials handle tension and compression equally well. (This is a critical misconception. Concrete cracks easily under tension. Rope cannot resist compression at all. Material selection depends heavily on the type of loading expected.)
+- “Tension is a kind of material.” It is a force inside. The same steel bar can be pulled today and pressed tomorrow.
+- “It stands still, so there are no forces.” They balance, and they are there.
+- The idea that “strong is strong” fails with concrete, which is far stronger when pressed than when pulled.
+- “A pressed part fails only when it is crushed.” A long, thin one bends out sideways first.
+- “A beam is only pressed, for the load lies on top.” Its lower face is pulled.
 
 ## Questions
 
 ```yaml
-- question: "A cable suspending a bridge deck from a tower is experiencing what type of internal force?"
+- question: "A concrete balcony sticks out from a wall, and people stand at its outer end. Where does the concrete need steel bars most?"
   type: multiple-choice
-  options: ["Compression", "Tension", "Both equally", "Neither -- it is in equilibrium"]
-  answer: 1
-  explanation: "The cable supports the bridge deck by being pulled taut. The deck's weight pulls down on the cable, which transmits the force to the tower. This pulling force is tension."
+  options: ["Near the lower face, since a beam is always pulled below", "In the middle, since the steel is well protected there", "Nowhere, since concrete is strong under every load", "Near the upper face, since the balcony is pulled there"]
+  answer: 3
+  explanation: "The balcony is held at one end only and bends down at the other, so its upper face gets longer. A floor on two walls is the other case: it is pulled below. In the middle there is hardly any pull."
 
 - question: "Concrete is equally strong in tension and compression."
   type: true-false
   answer: false
-  explanation: "Concrete is very strong in compression (it can support enormous weight stacked on top of it) but weak in tension (it cracks easily when pulled apart). This is why reinforced concrete includes steel rebar -- the steel handles the tension forces that concrete cannot."
+  explanation: "Concrete holds a lot when pressed, but it cracks easily when pulled. So steel bars are put where it is pulled."
 
-- question: "Identify one structural member in tension and one in compression in a simple arch bridge."
+- question: "Name one part that is pulled and one that is pressed in a simple arch bridge."
   type: short-answer
-  answer: "The arch itself is primarily in compression -- the weight of the bridge and traffic pushes the arch's material together along its curve. If the arch has a tie beam connecting its two base points, that beam is in tension -- it resists the outward push of the arch ends."
-  explanation: "Arches are efficient because they convert the downward load into compressive forces along the curve, which stone and concrete handle well. The horizontal thrust at the base must be resisted either by massive supports or by a tie beam in tension."
+  answer: "The arch is pressed all along its curve by the bridge and the traffic. If a bar joins the two feet of the arch, it is pulled, because the feet want to slide apart."
+  explanation: "An arch turns the load into pressing, which stone takes well. Its feet push outward. Heavy blocks at the ends or a pulled bar between the feet must hold them."
 ```
 
 ## Explainer
-Pick up a rubber band and stretch it between your fingers. You can feel it trying to pull your fingers together -- that resistance to being stretched is **tension**. Now imagine squeezing a block of wood between your palms. The wood pushes back against your hands -- that resistance to being squashed is **compression**. These two types of internal force are the fundamental building blocks of structural engineering.
+Pull a paper strip at both ends, and it is in tension. Push the ends together, and it is in compression, and it bows out at once. That bowing is called buckling. Long, thin parts do it easily.
 
-Every structure you see -- bridges, buildings, towers, cranes -- is a collection of members, each carrying internal forces. Some members are being pulled (tension), some are being pushed (compression), and some experience both depending on how the load is applied. A suspension bridge cable is purely in tension -- the weight of the road deck pulls it taut. A building column is purely in compression -- the floors above press down on it. A beam spanning an opening experiences both: the bottom surface stretches (tension) while the top surface squeezes together (compression).
+Every part of a bridge or a house carries such forces, also when nothing moves.
 
-Why does this matter? Because **different materials excel at different force types**. Steel is strong in both tension and compression, making it versatile. Concrete can withstand enormous compression -- you can stack cars on a concrete column -- but it cracks easily under tension. That is why engineers embed steel reinforcing bars (rebar) inside concrete: the concrete handles the compression, and the steel handles the tension. Rope and cables are pure tension members; they go slack the instant you try to push on them.
+Use the cut test. Cut the part in your mind. If the ends spring apart, it was tension. If they push together, it was compression.
 
-Identifying which members are in tension and which are in compression is a skill that uses free-body diagrams and Newton's Third Law. If you mentally "cut" a structural member and ask what forces the two halves exert on each other, you can determine the internal force. If the halves pull on each other, the member is in tension. If they push against each other, it is in compression. This analysis guides every decision about material selection, member sizing, and connection design.
+What counts is not only the force but also the area it goes through. Stress is force divided by area.
 
-Understanding tension and compression also explains why certain structural forms exist. Arches have been used for thousands of years because they convert downward loads into compression along the curve -- and ancient builders had stone, which is excellent in compression. Suspension bridges work because cables are incredibly efficient in tension, allowing them to span distances that would be impossible with beams alone. The choice between structural forms is fundamentally a choice about how to manage tension and compression.
+Here is a worked example. A sign weighs 1,200 N and hangs on two steel rods.
+
+1. Each rod carries 1,200 ÷ 2 = 600 N.
+2. It is pulled.
+3. The cut face of a rod is 0.5 cm².
+4. Stress = 600 ÷ 0.5 = 1,200 N per cm².
+5. Simple steel begins to stretch for good at about 25,000 N per cm², so the rods are far from that.
+6. The same rod standing below the sign as a long, thin leg would buckle long before that.
+
+A beam on two supports sags. Its top gets shorter and its bottom longer. So it is pressed above and pulled below.
+
+Concrete is strong when pressed and much weaker when pulled. So steel bars go near the lower face of a floor, and near the upper face of a balcony.
+
+An arch turns the load into pressing, which is good for stone. A hanging cable turns it into pulling, which is good for steel.

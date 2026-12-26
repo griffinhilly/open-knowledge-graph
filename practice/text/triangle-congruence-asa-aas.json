@@ -1,0 +1,126 @@
+{
+ "title": "Congruent triangles: ASA and AAS",
+ "intro": "You are learning when two angles and one side fix a triangle.",
+ "errors": {
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot all hold together.",
+   "next": "Work out the third angle and compare the sides."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Work out the third angle first."
+  },
+  "says-settled-although-it-is-open": {
+   "means": "Another triangle fits these facts too.",
+   "next": "Try to draw a second, different one with them."
+  }
+ },
+ "tasks": {
+  "which-test-fits": {
+   "title": "Which test fits?",
+   "about": "This checks that you can name the test that fits, or see that none does."
+  },
+  "one-several-or-none": {
+   "title": "One, several or none?",
+   "about": "This checks that you can tell how many triangles fit the facts."
+  },
+  "how-far-is-the-island": {
+   "title": "How far is the island?",
+   "materials": "a coin, tape or paper dots, two strings of about 1 m, paper, a protractor, a ruler",
+   "setup": "On a table or the floor mark A and B, {b} apart. Lay the coin C 30 to 50 cm away on one side, the island. The space between is water: do not measure across it.",
+   "say": "1. Stretch a string from A toward the coin. Measure the angle at A. Do the same at B.\n2. Copy both angles on the other side of AB.\n3. Where those strings cross, mark D. How long is AD?\n4. What does that say about A to the coin? Which test makes you sure?\n5. Now measure across. How close were you?\n6. What if you did not know {b}? What if you knew the angles at A and C, and AB?",
+   "watch": [
+    {
+     "see": "If AD and AC differ by a few centimeters:",
+     "means": "An angle was read a degree or two off, which matters more far away.",
+     "next": "Measure both angles again with longer strings."
+    },
+    {
+     "see": "If your copy lies turned, not mirrored:",
+     "means": "That is fine if equal angles sit at the same ends.",
+     "next": "Check which angle belongs to A."
+    },
+    {
+     "see": "If you called the test AAA:",
+     "means": "The side AB was measured too.",
+     "next": "Find where AB lies: between the two angles or not."
+    },
+    {
+     "see": "When you work out the third angle for A, C and AB:",
+     "means": "Then AB lies between two known angles again.",
+     "next": "Say why this is what makes AAS work."
+    }
+   ],
+   "safety": "Keep the strings off the walkway and roll them up afterward."
+  },
+  "the-gap-in-the-proof": {
+   "title": "The gap in the proof",
+   "materials": "paper, a ruler, a protractor, a pencil",
+   "setup": "For triangles ABC and DEF somebody wrote:\n{w}",
+   "say": "1. Sketch both triangles and mark equal parts.\n2. Go around each. Which marked part comes first, which next?\n3. Which line does not follow? Check: {g}.\n4. Mend it, or draw two different triangles that fit the facts.\n5. Now prove AAS: two angles and a side not between them. What do you work out first? Which test do you use then?",
+   "watch": [
+    {
+     "see": "If you named a test without the order of its parts:",
+     "means": "The letters S and A stand in the order around the triangle.",
+     "next": "Ask whether the side is between the two angles."
+    },
+    {
+     "see": "If line 3 of the proof with two lengths of 5 seemed fine:",
+     "means": "The lengths are equal, but their places are not.",
+     "next": "Find the angle across from each 5."
+    },
+    {
+     "see": "When your proof of AAS takes both known angles away from 180°:",
+     "means": "That is the key step.",
+     "next": "Name the angles at the ends of the known side now."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cnt": "Someone wants a triangle ABC with these facts. How many different ones fit? Mirror images count as the same. Tap one. Then tap the check mark.",
+  "cnt.one": "These facts fix the shape and the size.",
+  "cnt.many": "A second, different triangle has the same facts.",
+  "cnt.none": "The facts cannot hold together.",
+  "cnt.w1": "Two angles and the side between them: ASA.",
+  "cnt.w2": "C is 70°. BC lies between B and C, so ASA fits again. This is AAS.",
+  "cnt.w3": "AAS: C is 70°, and AC lies between A and C.",
+  "cnt.w4": "The side lies between the two angles: ASA.",
+  "cnt.w5": "Then all sides are 4.",
+  "cnt.w6": "C is 50°, and AC lies between A and C.",
+  "cnt.w7": "Two sides and the angle between them: SAS.",
+  "cnt.w8": "ASA. The angle at C is 90°.",
+  "cnt.w9": "AC lies between A and C: ASA.",
+  "cnt.w10": "B is 50°, and AB lies between A and B.",
+  "cnt.w11": "The longest side lies across from 70°, so its place is known.",
+  "cnt.w12": "The angles fix the shape, the way around fixes the size.",
+  "cnt.w13": "The shape is fixed, the size is not.",
+  "cnt.w14": "AAA: small and large triangles have these angles.",
+  "cnt.w15": "The 7 can lie across from 50°, from 60° or from 70°.",
+  "cnt.w16": "The angle at B can still be chosen.",
+  "cnt.w17": "From B a side of 6 reaches the ray from A at two places.",
+  "cnt.w18": "The legs can be 6 and 8, or two equal ones.",
+  "cnt.w19": "Every half square has these angles.",
+  "cnt.w20": "They can both be 30°, or both 70°.",
+  "cnt.w21": "The angle at B can still open and close.",
+  "cnt.w22": "The 6 may be the shortest, the middle or the longest side.",
+  "cnt.w23": "C may lie anywhere on a line 4 away from AB.",
+  "cnt.w24": "B is 80° and C is 60°. No length is known.",
+  "cnt.w25": "100 + 80 = 180 already. The rays are parallel.",
+  "cnt.w26": "The rays from A and B never meet.",
+  "cnt.w27": "The sum is 190°, not 180°.",
+  "cnt.w28": "95 + 90 = 185 is more than 180.",
+  "cnt.w29": "3 + 4 = 7 is shorter than 8.",
+  "cnt.w30": "BC lies across from the right angle, so it must be the longest.",
+  "cnt.w31": "BC lies across from the largest angle, so it must be the longest.",
+  "cnt.w32": "3 · 50 = 150, not 180.",
+  "cnt.w33": "From B to the ray it is more than 6, so 5 is too short.",
+  "cnt.w34": "With three angles of 60° all sides are equal.",
+  "cnt.w35": "The sides across from equal angles are equal.",
+  "cnt.w36": "BC lies across from the larger angle, so it cannot be the shorter one."
+ }
+}

@@ -1,0 +1,892 @@
+{
+ "topic": "citation-formats-mla-apa",
+ "learner": "self",
+ "understand": {
+  "job": "every style does the same job: a mark in the text leads to an entry in a list, and the entry leads to the source",
+  "mla": "MLA, 9th edition: in the text name and page, (Rowe 41); full first name; titles with capitals; vol., no., pp. are written",
+  "apa": "APA, 7th edition: in the text name, comma, year, (Rowe, 2015); initials; year right after the name; titles of articles and books with one capital at the start; “&” inside parentheses",
+  "chi": "Chicago, 18th edition: either a small number and a note, or name and year without a comma, (Rowe 2015, 41)",
+  "why": "MLA leads you to the passage, APA shows at once how old a study is; the reasons help you to remember, they are no laws",
+  "choose": "your teacher or the journal chooses the style; then keep to it",
+  "look": "nobody knows it all by heart: look up the form for each kind of source, and check what a generator gives you",
+  "wrong": "a comma in the wrong place is a slip; a missing source is a gap"
+ },
+ "can": {
+  "style": {
+   "claim": "recognize",
+   "does": "tells MLA, APA and Chicago by their marks"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads the parts of an entry"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "writes one source in two styles"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds slips in a list and adds a real entry"
+  }
+ },
+ "errors": {
+  "style-as-m": {
+   "looks": "takes it for MLA",
+   "suggests": "there is a page or a full first name",
+   "next": "where does the year stand? is there a note number?"
+  },
+  "style-as-a": {
+   "looks": "takes it for APA",
+   "suggests": "there is a year in it",
+   "next": "is there a comma before the year? are first names shortened?"
+  },
+  "style-as-c": {
+   "looks": "takes it for Chicago",
+   "suggests": "it looks unusual",
+   "next": "is there a note number, or a year without a comma before it?"
+  },
+  "mixes-up-the-numbers": {
+   "looks": "takes one number for another: volume, issue, page or year",
+   "suggests": "they stand side by side without a word",
+   "next": "which number is in parentheses? which has a dash?"
+  },
+  "mixes-up-the-names": {
+   "looks": "takes one name for another: writer, article, journal or publisher",
+   "suggests": "all have capitals or stand close together",
+   "next": "who wrote it, what is it called, where is it printed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-style-is-it",
+   "can": "style",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "style",
+    "groups": {
+     "m": "MLA",
+     "a": "APA",
+     "c": "Chicago"
+    },
+    "items": [
+     {
+      "t": "(Rowe 41)",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Ito and Rowe 12)",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Marsh et al. 77)",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Rowe calls the lamps “tired stars” (41).",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(“Night Ferries” 3)",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Ito, Ken. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Marsh, Lee. “Why Bells Crack.” Bell and Tower, 12 May 2018, pp. 8-9.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Ito, Ken. “Night Ferries.” Alder Museum, 4 May 2021, www.alder.example/ferries.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Marsh, Lee, and Dana Rowe. Tin Roofs. Quarry Books, 2020.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "In the film, the bell cracks in the first scene (Tin Roofs 00:02:10-00:02:35).",
+      "g": "m",
+      "w": "m11",
+      "e": {
+       "a": "style-as-a",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Rowe, 2015)",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Ito & Rowe, 2019)",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Marsh et al., 2021)",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(Rowe, 2015, p. 41)",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "(“Night Ferries,” 2021)",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Rowe, D. (2015). Lamps of the coast. Harbor Press.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Marsh, L. (2018, May 12). Why bells crack. Bell and Tower, 8–9.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Marsh, L., & Rowe, D. (2020). Tin roofs. Quarry Books.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Two studies found the same (Ito, 2019; Rowe, 2015).",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "Ito, K. (2021, May 4). Night ferries. Alder Museum. https://www.alder.example/ferries",
+      "g": "a",
+      "w": "a11",
+      "e": {
+       "m": "style-as-m",
+       "c": "style-as-c"
+      }
+     },
+     {
+      "t": "1. Dana Rowe, Lamps of the Coast (Harbor Press, 2015), 41.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "4. Rowe, Lamps of the Coast, 52.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "2. Ken Ito, “Night Ferries,” Alder Review 15, no. 3 (2019): 44.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "The lamps burned fish oil.³",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "(Rowe 2015, 41)",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "(Ito and Rowe 2019)",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "(Marsh 2018, 8)",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "7. Lee Marsh and Dana Rowe, Tin Roofs (Quarry Books, 2020), 15–16.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "9. Marsh, “Why Bells Crack,” 9.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "Rowe, Dana. 2015. Lamps of the Coast. Harbor Press.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     },
+     {
+      "t": "Two studies found the same (Ito 2019; Rowe 2015).",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "m": "style-as-m",
+       "a": "style-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-part-say",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "MLA: Ito, Ken. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52.\nWhere was the article printed?",
+      "a": "in Alder Review",
+      "no": {
+       "in Night Ferries": "mixes-up-the-names",
+       "by Ken Ito’s own press": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "APA: Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.\nWhat is the 3?",
+      "a": "the issue",
+      "no": {
+       "the volume": "mixes-up-the-numbers",
+       "the first page": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "APA: Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.\nWhat is the 15?",
+      "a": "the volume",
+      "no": {
+       "the issue": "mixes-up-the-numbers",
+       "the page": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "APA: Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.\nHow many pages does the article run over?",
+      "a": "13",
+      "no": {
+       "15": "mixes-up-the-numbers",
+       "52": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "MLA: Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.\nWho published the book?",
+      "a": "Harbor Press",
+      "no": {
+       "Dana Rowe, in the year 2015": "mixes-up-the-names",
+       "Lamps of the Coast": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a text in MLA: (Rowe 41)\nWhat is the 41?",
+      "a": "a page",
+      "no": {
+       "a year, shortened": "mixes-up-the-numbers",
+       "the number of the source in the list": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a text in APA: (Rowe, 2015)\nWhat is the 2015?",
+      "a": "the year of the book",
+      "no": {
+       "the page": "mixes-up-the-numbers",
+       "the day on which it was read": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a text in APA: (Rowe, 2015, p. 41)\nWhy is there a page?",
+      "a": "words were quoted from it",
+      "no": {
+       "the book has 41 pages": "mixes-up-the-numbers",
+       "it is the 41st source": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "MLA: Marsh, Lee, and Dana Rowe. Tin Roofs. Quarry Books, 2020.\nHow many people wrote it?",
+      "a": "two",
+      "no": {
+       "one": "mixes-up-the-names",
+       "three": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "APA: Marsh, L. (2018, May 12). Why bells crack. Bell and Tower, 8–9.\nWhat is Bell and Tower?",
+      "a": "the magazine",
+      "no": {
+       "the title of the article": "mixes-up-the-names",
+       "the two people who wrote it": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Chicago: 2. Ken Ito, “Night Ferries,” Alder Review 15, no. 3 (2019): 44.\nWhat is the 2?",
+      "a": "the number of the note",
+      "no": {
+       "the volume": "mixes-up-the-numbers",
+       "the second edition of the journal": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Chicago: 2. Ken Ito, “Night Ferries,” Alder Review 15, no. 3 (2019): 44.\nWhich page is meant?",
+      "a": "44",
+      "no": {
+       "3": "mixes-up-the-numbers",
+       "15": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "MLA: Ito, Ken. “Night Ferries.” Alder Museum, 4 May 2021, www.alder.example/ferries.\nWhat is Alder Museum here?",
+      "a": "the website",
+      "no": {
+       "the author, writing under another name": "mixes-up-the-names",
+       "the title of the page": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "MLA, in the text: (“Night Ferries” 3)\nWhy is there a title and no name?",
+      "a": "no author is known",
+      "no": {
+       "the author’s name is Night": "mixes-up-the-names",
+       "the book is so famous that no author has to be named": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "APA, in the text: (Marsh et al., 2021)\nWho wrote it?",
+      "a": "Marsh and at least two others",
+      "no": {
+       "Marsh and a person called Al": "mixes-up-the-names",
+       "Marsh alone, but in the year 2021": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "MLA: Vane, Ida. “Salt Roads.” Alder Review, vol. 9, no. 2, 2013, pp. 11-20.\nUnder which letter does it stand in the list?",
+      "a": "V",
+      "no": {
+       "S": "mixes-up-the-names",
+       "A": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "APA: Vane, I. (2013). Salt roads. Alder Review, 9(2), 11–20.\nWhat is the author’s first name?",
+      "a": "it begins with I; the rest is not told",
+      "no": {
+       "Vane, for that is the name that stands first": "mixes-up-the-names",
+       "Salt": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "APA: Vane, I. (2013). Salt roads. Alder Review, 9(2), 11–20.\nThe article begins on page …",
+      "a": "11",
+      "no": {
+       "9": "mixes-up-the-numbers",
+       "20": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "MLA: Vane, Ida. “Salt Roads.” Alder Review, vol. 9, no. 2, 2013, pp. 11-20.\nYou look for it on the shelf. Which numbers find the right booklet?",
+      "a": "9 and 2",
+      "no": {
+       "11 and 20": "mixes-up-the-numbers",
+       "2013 and 20": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a text: (Ito, 2019; Rowe, 2015)\nHow many sources are meant?",
+      "a": "two",
+      "no": {
+       "one, written in 2019 and printed anew in 2015": "mixes-up-the-names",
+       "four": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a text: Vane says that salt was “white money” (12).\nWhere do you look first?",
+      "a": "at V in the list, then on page 12",
+      "no": {
+       "at entry 12 in the list": "mixes-up-the-numbers",
+       "at “white money” in the list, then at S for “Salt Roads”": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Chicago: (Vane 2013, 12)\nWhat is the 12?",
+      "a": "a page",
+      "no": {
+       "the month": "mixes-up-the-numbers",
+       "the year 2012, which is the year of the second printing": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "MLA, for a film: (Tin Roofs 00:02:10-00:02:35)\nWhat do the numbers say?",
+      "a": "from when to when in the film",
+      "no": {
+       "when it was shown": "mixes-up-the-numbers",
+       "the numbers of the scenes and of the actors who are in it": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "APA: Marsh, L., & Rowe, D. (2020). Tin roofs. Quarry Books.\nHow is it named in your text?",
+      "a": "(Marsh & Rowe, 2020)",
+      "no": {
+       "(Marsh, 2020)": "mixes-up-the-names",
+       "(Quarry Books, 2020)": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "MLA: Marsh, Lee, and Dana Rowe. Tin Roofs. Quarry Books, 2020.\nYou quote page 15. How is it named in your text?",
+      "a": "(Marsh and Rowe 15)",
+      "no": {
+       "(Marsh and Rowe 2020)": "mixes-up-the-numbers",
+       "(Tin Roofs and Quarry Books 15)": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "MLA, a page on the web without page numbers, by Ken Ito.\nWhat stands in parentheses in your text?",
+      "a": "(Ito)",
+      "no": {
+       "(Ito 1), since a web page is always page one": "mixes-up-the-numbers",
+       "(Alder Museum)": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "APA list: Ito, K. (2019). … and Ito, K. (2021). …\nIn the text stands (Ito, 2021). Which one is meant?",
+      "a": "the second",
+      "no": {
+       "the first, because it is by the same person": "mixes-up-the-names",
+       "both": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "MLA list: two books by Dana Rowe. In the text stands (Rowe 41).\nWhat is missing?",
+      "a": "a short title that says which book",
+      "no": {
+       "the word “page” before the number, for there are many": "mixes-up-the-numbers",
+       "the publisher": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "MLA: Bell, Tower. “Ito.” Marsh, vol. 2, no. 1, 2017, pp. 3-4.\nWho wrote this article?",
+      "a": "Tower Bell",
+      "no": {
+       "Ito": "mixes-up-the-names",
+       "Marsh, who also owns the journal": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "APA: Lund, P. (2016). Ten small bridges. Harbor Press.\nIs it an article or a book?",
+      "a": "a book: a publisher, no journal",
+      "no": {
+       "an article, for it has a year in parentheses": "mixes-up-the-numbers",
+       "an article by Harbor Press": "mixes-up-the-names"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-source-three-coats",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Ken Ito wrote an article called Night Ferries. It is in the journal Alder Review, volume 15, issue 3, from 2019, on pages 40 to 52.",
+      "m": "Ito, Ken. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52.",
+      "a": "Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.",
+      "i": "Alder Review (in APA also the 15)"
+     },
+     {
+      "s": "Dana Rowe wrote a book called Lamps of the Coast. Harbor Press published it in 2015.",
+      "m": "Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.",
+      "a": "Rowe, D. (2015). Lamps of the coast. Harbor Press.",
+      "i": "the title of the book"
+     },
+     {
+      "s": "Lee Marsh wrote an article called Why Bells Crack. It is in the magazine Bell and Tower of May 12, 2018, on pages 8 and 9.",
+      "m": "Marsh, Lee. “Why Bells Crack.” Bell and Tower, 12 May 2018, pp. 8-9.",
+      "a": "Marsh, L. (2018, May 12). Why bells crack. Bell and Tower, 8–9.",
+      "i": "Bell and Tower"
+     },
+     {
+      "s": "Ida Vane wrote an article called Salt Roads. It is in the journal Alder Review, volume 9, issue 2, from 2013, on pages 11 to 20.",
+      "m": "Vane, Ida. “Salt Roads.” Alder Review, vol. 9, no. 2, 2013, pp. 11-20.",
+      "a": "Vane, I. (2013). Salt roads. Alder Review, 9(2), 11–20.",
+      "i": "Alder Review (in APA also the 9)"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a sheet to cover the answers",
+   "setup": "a source, invented: {s}\ncover the three steps with the answers (5 to 7)",
+   "ask": "write each fact on its own scrap: author, title, where, numbers, year, pages | lay the scraps in the MLA order: author, title, where, numbers, year, pages; write the entry with its marks | lay them anew for APA: the year moves up behind the author; the first name shrinks to a letter; the title keeps one capital | write both in-text citations for the text, once with a page and once with a year | uncover. MLA: {m} | APA: {a} | what is set in italics (slanted type), or underlined by hand: {i} | check three marks: no fact got lost; the year stands in the right place in each; each entry ends as in the key",
+   "watch": [
+    {
+     "see": "the title has capitals everywhere in APA",
+     "means": "that is the MLA habit",
+     "next": "only the first word, names, and the word after a colon"
+    },
+    {
+     "see": "a period or comma differs",
+     "means": "those are slips that everybody looks up",
+     "next": "compare mark by mark and mend it"
+    },
+    {
+     "see": "the volume and the issue changed places",
+     "means": "both are bare numbers",
+     "next": "the issue stands in parentheses in APA"
+    },
+    {
+     "see": "your page numbers have another dash",
+     "means": "the dash is a matter of print",
+     "next": "by hand, a short line will do"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-list",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "MLA",
+      "l": "Dana Rowe. Lamps of the Coast. Harbor Press, 2015. / Ito, K. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52. / Marsh, Lee. “Why Bells Crack.” Bell and Tower, 12 May 2018.",
+      "k": "Rowe comes first in her entry; Ito needs the full first name, Ken; Marsh lacks pp. 8-9; the order is Ito, Marsh, Rowe"
+     },
+     {
+      "t": "APA",
+      "l": "Rowe, Dana (2015). Lamps of the coast. Harbor Press. / Ito, K. Night ferries. Alder Review, 15(3), 40–52. (2019) / Marsh, L. (2018, May 12). Why Bells Crack. Bell and Tower, 8–9.",
+      "k": "Rowe, D.; the 2019 belongs behind Ito, K.; “Why bells crack” with one capital; the order is Ito, Marsh, Rowe"
+     }
+    ]
+   },
+   "materials": "paper, pencil; one real book or article",
+   "setup": "a list in {t} style with four slips (sources invented; the facts are: Dana Rowe, Ken Ito, Lee Marsh; Marsh on pages 8 and 9): {l}",
+   "ask": "look for one slip in each entry and one in the order of the list | write the list anew | compare: {k} | take a real book or article; write down author, title, year, publisher or journal | add its entry in the same style; if it is of a kind that you do not know, look it up in a guide that names its edition | if a website or program made the entry for you, check each part against the source itself | check three marks: the list is in order by last name; all entries follow one style; somebody could find your real source with it",
+   "watch": [
+    {
+     "see": "you found four other slips",
+     "means": "lists have many corners",
+     "next": "look each one up; you may be right"
+    },
+    {
+     "see": "the real source has no author",
+     "means": "that happens with web pages and signs",
+     "next": "the entry begins with the title"
+    },
+    {
+     "see": "the real source has no year",
+     "means": "it is not always given",
+     "next": "look at the back of the title page; do not guess"
+    },
+    {
+     "see": "the generator wrote the title in capitals only",
+     "means": "it copies what the website has",
+     "next": "write it as the style wants it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why sources are named": "research-and-citation",
+  "what must be cited": "plagiarism-and-citation-ethics",
+  "further kinds of sources": "to be looked up; each style has a guide"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_works_cited_periodicals.html (MLA Handbook, 9th ed.)",
+  "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_in_text_citations_the_basics.html",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/reference_list_articles_in_periodicals.html (APA, 7th ed.)",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_author_authors.html",
+  "https://owl.purdue.edu/owl/research_and_citation/chicago_manual_18th_edition/ (Chicago, 18th ed.)",
+  "https://libguides.up.edu/chicago/short_form (short notes: “4. Bright, Jeremiah, 60.”)",
+  "all authors, titles and journals are invented; Rowe and Ito agree with research-and-citation"
+ ],
+ "lines": {
+  "style": "Which style is this written in? (Italics are not shown. All sources are invented.)",
+  "style.m": "name and page; full first names; the year stands late",
+  "style.a": "a comma, then the year; initials; the year stands early",
+  "style.c": "a numbered note, or name and year with no comma between",
+  "style.m1": "Name and page, nothing between.",
+  "style.m2": "Two names joined by “and,” then the page.",
+  "style.m3": "“et al.” and a page, no year.",
+  "style.m4": "The name stands in the sentence, only the page in parentheses.",
+  "style.m5": "No author is known: a short title and the page.",
+  "style.m6": "Full first name, and the year at the very end.",
+  "style.m7": "“vol.,” “no.” and “pp.” are written out.",
+  "style.m8": "Day, month, year stand behind the magazine.",
+  "style.m9": "The date stands behind the site, and the address comes last.",
+  "style.m10": "Only the first name is turned round; “and” joins them.",
+  "style.m11": "For a film, the time takes the place of the page.",
+  "style.a1": "Name, comma, year.",
+  "style.a2": "“&” inside the parentheses and a comma before the year.",
+  "style.a3": "A comma and the year follow “et al.”",
+  "style.a4": "For a quotation the page is added with “p.”",
+  "style.a5": "No author is known: a short title, then the year.",
+  "style.a6": "An initial, the year in parentheses, one capital in the title.",
+  "style.a7": "Volume 15, issue 3 in parentheses, no “vol.”",
+  "style.a8": "The date stands right behind the name, year first.",
+  "style.a9": "Both names are turned round and joined by “&.”",
+  "style.a10": "Two sources with years, parted by a semicolon.",
+  "style.a11": "An initial and the full date in parentheses.",
+  "style.c1": "A numbered note; the first name comes first.",
+  "style.c2": "A short note for a source that was named before.",
+  "style.c3": "A note with the year in parentheses and a colon before the page.",
+  "style.c4": "A small raised number leads to a note.",
+  "style.c5": "No comma before the year, one behind it.",
+  "style.c6": "“and,” then the year, with no comma.",
+  "style.c7": "Name and year stand together; then the page.",
+  "style.c8": "A note with both names in their natural order.",
+  "style.c9": "A short note: last name, title, page.",
+  "style.c10": "The year stands early, without parentheses, behind a full first name.",
+  "style.c11": "Years without a comma, parted by a semicolon.",
+  "read.i1": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i1.why": "The article stands in quotation marks; the journal comes after it.",
+  "read.i2": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i2.why": "In APA the issue stands in parentheses behind the volume.",
+  "read.i3": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i3.why": "The volume comes first, without parentheses.",
+  "read.i4": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i4.why": "From page 40 to page 52, both counted: 52 − 40 + 1 = 13.",
+  "read.i5": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i5.why": "The publisher stands before the year.",
+  "read.i6": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i6.why": "MLA puts the page behind the name.",
+  "read.i7": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i7.why": "APA puts the year behind the name.",
+  "read.i8": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i8.why": "With a quotation, APA adds the page.",
+  "read.i9": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i9.why": "Marsh and Rowe; Quarry Books is the publisher.",
+  "read.i10": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i10.why": "The article comes first, then where it was printed.",
+  "read.i11": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i11.why": "Notes are counted through the text.",
+  "read.i12": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i12.why": "The page comes last, behind the colon.",
+  "read.i13": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i13.why": "The page is “Night Ferries”; it stands on the site of the museum.",
+  "read.i14": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i14.why": "Without an author, a short title leads to the entry.",
+  "read.i15": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i15.why": "“et al.” means “and others”; APA uses it from three authors on.",
+  "read.i16": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i16.why": "The list is sorted by the authors’ last names.",
+  "read.i17": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i17.why": "APA gives only the initial.",
+  "read.i18": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i18.why": "The last pair of numbers gives the first and last page.",
+  "read.i19": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i19.why": "Volume and issue lead to the booklet, the pages to the place in it.",
+  "read.i20": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i20.why": "The semicolon parts two sources.",
+  "read.i21": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i21.why": "The name stands in the sentence; the 12 is the page.",
+  "read.i22": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i22.why": "Name, year, then the page behind the comma.",
+  "read.i23": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i23.why": "From 2 minutes 10 seconds to 2 minutes 35 seconds after the start.",
+  "read.i24": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i24.why": "With two authors, both are named each time.",
+  "read.i25": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i25.why": "Both names, then the page.",
+  "read.i26": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i26.why": "Where there are no page numbers, none is made up.",
+  "read.i27": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i27.why": "The year tells them apart.",
+  "read.i28": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i28.why": "With two books by one author, the name alone is not enough.",
+  "read.i29": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i29.why": "The first place is the author’s, however odd the name is.",
+  "read.i30": "Read the entry. (Italics are not shown. All sources are invented.)",
+  "read.i30.why": "An article would name its journal, volume and pages."
+ }
+}

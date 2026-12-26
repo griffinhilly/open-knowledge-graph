@@ -1,0 +1,563 @@
+{
+ "topic": "inscribed-angles",
+ "learner": "self",
+ "understand": {
+  "what": "an inscribed angle has its corner on the circle, and its sides are chords",
+  "half": "it is half as large as its arc, so half of the central angle over the same arc",
+  "same": "all inscribed angles over the same arc are equal, wherever the corner lies on the rest of the circle",
+  "semi": "over a half circle it is a right angle; the converse: a right angle on the circle cuts out a diameter",
+  "quad": "in a four-sided figure with all corners on a circle, opposite angles make 180°"
+ },
+ "can": {
+  "half": {
+   "claim": "produce",
+   "does": "goes from arc or central angle to inscribed angle and back"
+  },
+  "semi": {
+   "claim": "produce",
+   "does": "uses the right angle over a diameter"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the theorem in new figures, orders a proof, finds slips"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds the center of a round thing with a paper corner and says why it works"
+  }
+ },
+ "errors": {
+  "mixes-up-inscribed-and-central": {
+   "looks": "mixes up the angle at the center and the angle on the circle",
+   "suggests": "the corner decides: at the center the angle equals the arc, on the circle it is half",
+   "next": "where is the corner?"
+  },
+  "thinks-the-angle-changes-when-it-moves": {
+   "looks": "thinks the angle changes when its corner moves along the arc",
+   "suggests": "the arc across from it stays the same",
+   "next": "which arc does it cut out before and after?"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "takes-the-other-arc": {
+   "looks": "takes the arc on the other side",
+   "suggests": "two points cut a circle into two arcs that add up to 360°",
+   "next": "which arc lies inside the angle?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "mixes-up-degrees-and-length": {
+   "looks": "takes degrees for a length, or the other way around",
+   "suggests": "degrees tell which part of the circle, a length tells how far",
+   "next": "is the question “which part” or “how far”?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  },
+  "turns-the-theorem-round": {
+   "looks": "takes a theorem for its converse, or the other way around",
+   "suggests": "“if P, then Q” and “if Q, then P” are two different sentences",
+   "next": "what is given, and what is to be shown?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "on-the-circle-or-at-the-center",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inscribed",
+     "central"
+    ]
+   }
+  },
+  {
+   "id": "triangle-on-a-diameter",
+   "can": "semi",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "semicircle"
+    ]
+   }
+  },
+  {
+   "id": "half-the-arc",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "insc",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An inscribed angle cuts out an arc of 80°.",
+      "a": "40°",
+      "no": {
+       "80°": "mixes-up-inscribed-and-central",
+       "160°": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An inscribed angle is 35°.",
+      "a": "70°",
+      "no": {
+       "35°": "mixes-up-inscribed-and-central",
+       "17.5°": "halves-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A central angle and an inscribed angle have the same arc. The central angle is 124°.",
+      "a": "62°",
+      "no": {
+       "124°": "mixes-up-inscribed-and-central",
+       "248°": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Points A, B and C lie on a circle. AB is a diameter.",
+      "a": "90°",
+      "no": {
+       "180°": "mixes-up-inscribed-and-central",
+       "45°": "halves-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "AB is a diameter. C lies on the circle. The angle at A is 28°.",
+      "a": "62°",
+      "no": {
+       "28°": "thinks-the-angles-are-equal",
+       "152°": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A and B stay in place. C moves along the long arc between them.",
+      "a": "It stays as large as before.",
+      "no": {
+       "It grows near the middle.": "thinks-the-angle-changes-when-it-moves",
+       "It shrinks near A and B.": "thinks-the-angle-changes-when-it-moves"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Angles ACB and ADB are inscribed. C and D lie on the same side of AB. Angle ACB is 47°.",
+      "a": "47°",
+      "no": {
+       "94°": "doubles-instead-of-halving",
+       "133°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Arc AB, the short one, is 100°. C lies on the long arc, D on the short arc.",
+      "a": "50° and 130°",
+      "no": {
+       "50° and 50°": "takes-the-other-arc",
+       "100° and 260°": "mixes-up-inscribed-and-central"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "ABCD has all its corners on a circle. The angle at A is 75°.",
+      "a": "105°",
+      "no": {
+       "75°": "mixes-up-equal-and-180",
+       "285°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "ABCD has all its corners on a circle. The angle at B is 90°.",
+      "a": "It is a right angle too.",
+      "no": {
+       "It is smaller than 90°.": "may-be-guessing",
+       "Nothing follows for D.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "ABCD has angles of 80°, 95°, 110° and 75°, in this order.",
+      "a": "no, 80 + 110 is not 180",
+      "no": {
+       "yes, all four make 360°": "claims-more-than-is-given",
+       "no, none of them is 90°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An angle has its corner at the center of a circle. Its arc is 50°.",
+      "a": "50°",
+      "no": {
+       "25°": "mixes-up-inscribed-and-central",
+       "100°": "doubles-instead-of-halving"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An angle has its corner inside a circle, but not at the center. Its arc is 60°.",
+      "a": "nothing, the corner is not on the circle",
+      "no": {
+       "It is half as large, 30°, like any other angle.": "claims-more-than-is-given",
+       "It is just as large, 60°, like a central angle.": "mixes-up-inscribed-and-central"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An inscribed angle is 3x degrees. Its arc is 90°.",
+      "a": "15",
+      "no": {
+       "30": "mixes-up-inscribed-and-central",
+       "45": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An inscribed angle is x + 10 degrees. Its arc is 3x degrees.",
+      "a": "20",
+      "no": {
+       "5": "mixes-up-inscribed-and-central",
+       "30": "gives-the-other-of-the-two"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A circle is cut into 5 equal arcs. You join points 1, 3 and 4 by chords.",
+      "a": "36°",
+      "no": {
+       "72°": "mixes-up-inscribed-and-central",
+       "108°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The hours of a clock face are points on a circle. You join 12, 4 and 8.",
+      "a": "60°",
+      "no": {
+       "120°": "mixes-up-inscribed-and-central",
+       "30°": "halves-twice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The hours of a clock face are points on a circle. From 12 you draw lines to 3 and to 5.",
+      "a": "30°",
+      "no": {
+       "60°": "mixes-up-inscribed-and-central",
+       "150°": "takes-the-other-arc"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Everybody on the round rim of a theater sees the stage AB. The angle from seat P is 40°.",
+      "a": "40°, the same",
+      "no": {
+       "80°, twice as large": "mixes-up-inscribed-and-central",
+       "It depends on the seat.": "thinks-the-angle-changes-when-it-moves"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sheet of paper lies with its corner on a circle. Its edges cross the circle at P and Q.",
+      "a": "a diameter",
+      "no": {
+       "a radius": "may-be-guessing",
+       "just any chord": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have found one diameter of a plate with a sheet corner.",
+      "a": "Find a second diameter and see where they cross.",
+      "no": {
+       "Take any point of the diameter you have found.": "may-be-guessing",
+       "Measure around the plate and halve that length.": "mixes-up-degrees-and-length"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three triangles were measured. In each the angle over the diameter was 90°.",
+      "a": "The rule may be true for all.",
+      "no": {
+       "The rule is true for all.": "takes-examples-for-a-proof",
+       "The rule is true by chance.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Given: angle APB is 90°, and P lies on a circle through A and B.",
+      "a": "If the angle is 90°, then its arc is a half circle.",
+      "no": {
+       "If the arc is a half circle, then its angle is 90°.": "turns-the-theorem-round",
+       "If AB is a chord, then the angle at P is 90°.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "O is the center. P and A lie on the circle.",
+      "a": "OP and OA are both radii.",
+      "no": {
+       "PA is a chord of the circle.": "may-be-guessing",
+       "The angle at O is a right angle.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "PB goes through the center O. In triangle OPA the angles at P and A are both x.",
+      "a": "2x",
+      "no": {
+       "x": "mixes-up-inscribed-and-central",
+       "180° − 2x": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: the arc is 140°\nLine 2: the corner lies on the circle\nLine 3: so the angle is 140°",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: ABCD lies on a circle\nLine 2: the angle at A is 64°\nLine 3: opposite angles are equal\nLine 4: so C is 64°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: AB is a diameter, C is on the circle\nLine 2: the angle at C is 90°\nLine 3: the angle at A is 35°\nLine 4: so B is 145°",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The radius of a circle is doubled. An inscribed angle still cuts out a quarter of the circle.",
+      "a": "It stays 45°.",
+      "no": {
+       "It doubles to 90°.": "mixes-up-degrees-and-length",
+       "It is halved to 22.5°.": "halves-twice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An inscribed angle is obtuse.",
+      "a": "It is larger than a half circle.",
+      "no": {
+       "It is smaller than a half circle.": "takes-the-other-arc",
+       "It is between 90° and 180°.": "mixes-up-inscribed-and-central"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two chords AC and BD cross inside a circle. You draw AB and CD.",
+      "a": "the angle at C in triangle ACD",
+      "no": {
+       "the angle at A in triangle ABC": "may-be-guessing",
+       "the angle at D in triangle BCD": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "center-with-a-paper-corner",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a small plate",
+      "c": "60°",
+      "h": "30°",
+      "s": "150°"
+     },
+     {
+      "o": "a bowl",
+      "c": "90°",
+      "h": "45°",
+      "s": "135°"
+     },
+     {
+      "o": "a round lid",
+      "c": "120°",
+      "h": "60°",
+      "s": "120°"
+     },
+     {
+      "o": "a mug",
+      "c": "80°",
+      "h": "40°",
+      "s": "140°"
+     }
+    ]
+   },
+   "materials": "{o}, less than 18 cm across, two sheets of paper, a pencil, a ruler, a protractor",
+   "setup": "trace {o} on one sheet; you do not know where the center is",
+   "ask": "lay a corner of the second sheet exactly on the circle; mark the two points where its edges cross the circle; join them: which line is that? | do the same from another place; where the two lines cross is the center: check it by measuring to four points of the circle | say why it works: how large is the arc of a right angle on the circle? | now draw two radii with {c} between them; from two different points on the long arc draw lines to their ends; measure both angles (each about {h}) | what do you expect from a point on the short arc? test it (about {s}) | prove it for one case: a triangle with one side through the center",
+   "watch": [
+    {
+     "see": "the lines from two places do not cross at the center",
+     "means": "the corner of the sheet was not exactly on the circle",
+     "next": "slide the corner until its tip touches the line of the circle"
+    },
+    {
+     "see": "the two lines lie almost on each other",
+     "means": "the two places of the corner were too close together",
+     "next": "start the second time about a quarter of the way around"
+    },
+    {
+     "see": "the angles differ by a degree or two",
+     "means": "hands and pencils are not exact",
+     "next": "measure again with longer lines; the proof does not depend on measuring"
+    },
+    {
+     "see": "both angles are half of the angle at the center",
+     "means": "the drawing agrees with the theorem",
+     "next": "say which arc each angle cuts out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "four-sided figures on a circle with fresh numbers": "no generator form; the list has four",
+  "angles with the corner inside or outside the circle": "a later topic, angles-formed-by-chords-secants-tangents"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Inscribed_angle"
+ ],
+ "lines": {
+  "insc.i1": "How large is the angle? Tap one. Then tap the check mark.",
+  "insc.i1.why": "Half of its arc: 80 ÷ 2.",
+  "insc.i2": "How large is its arc? Tap one. Then tap the check mark.",
+  "insc.i2.why": "The arc is twice as large as the inscribed angle.",
+  "insc.i3": "How large is the inscribed angle? Tap one. Then tap the check mark.",
+  "insc.i3.why": "The inscribed angle is half of the central angle: 124 ÷ 2.",
+  "insc.i4": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "insc.i4.why": "Its arc is a half circle, 180°. Half of that is 90°.",
+  "insc.i5": "How large is the angle at B? Tap one. Then tap the check mark.",
+  "insc.i5.why": "The angle at C is 90°. So A and B share the other 90°: 90 − 28.",
+  "insc.i6": "What happens to the angle ACB? Tap one. Then tap the check mark.",
+  "insc.i6.why": "It cuts out the same arc AB from every place on the long arc.",
+  "insc.i7": "How large is the angle ADB? Tap one. Then tap the check mark.",
+  "insc.i7.why": "Both angles cut out the same arc AB.",
+  "insc.i8": "How large are the angles ACB and ADB? Tap one. Then tap the check mark.",
+  "insc.i8.why": "From D you see the other arc, 260°. Half of 100 is 50, half of 260 is 130.",
+  "insc.i9": "How large is the angle at C? Tap one. Then tap the check mark.",
+  "insc.i9.why": "The two arcs make 360°, so the two angles make 180°.",
+  "insc.i10": "What follows for the angle at D? Tap one. Then tap the check mark.",
+  "insc.i10.why": "Opposite angles make 180°: 180 − 90 = 90.",
+  "insc.i11": "Can all four corners lie on one circle? Tap one. Then tap the check mark.",
+  "insc.i11.why": "On a circle opposite angles make 180°. Every four-sided figure has 360° in all.",
+  "insc.i12": "How large is the angle? Tap one. Then tap the check mark.",
+  "insc.i12.why": "At the center, the angle and its arc have the same number of degrees.",
+  "insc.i13": "What does the theorem say about it? Tap one. Then tap the check mark.",
+  "insc.i13.why": "The theorem speaks of corners on the circle only.",
+  "insc.i14": "What is x? Tap one. Then tap the check mark.",
+  "insc.i14.why": "The angle is 45°, so 3x = 45.",
+  "insc.i15": "What is x? Tap one. Then tap the check mark.",
+  "insc.i15.why": "Twice the angle is the arc: 2x + 20 = 3x. The angle is 30°, the arc 60°.",
+  "insc.i16": "How large is the angle at point 1? Tap one. Then tap the check mark.",
+  "insc.i16.why": "It cuts out one arc, from 3 to 4: 360 ÷ 5 = 72, and half of 72 is 36.",
+  "insc.i17": "How large is each angle of the triangle? Tap one. Then tap the check mark.",
+  "insc.i17.why": "Each angle cuts out 4 hours, 120°. Half of that is 60°.",
+  "insc.i18": "How large is the angle at 12? Tap one. Then tap the check mark.",
+  "insc.i18.why": "From 3 to 5 the arc is 2 × 30 = 60°. Half of it is 30°.",
+  "insc.i19": "How large is it from another seat on the same rim? Tap one. Then tap the check mark.",
+  "insc.i19.why": "All seats on the rim have inscribed angles over the same arc.",
+  "insc.i20": "What is PQ? Tap one. Then tap the check mark.",
+  "insc.i20.why": "A right angle on the circle cuts out an arc of 180°.",
+  "insc.i21": "How do you find the center? Tap one. Then tap the check mark.",
+  "insc.i21.why": "Every diameter goes through the center, so two of them cross there.",
+  "insc.i22": "What have you shown? Tap one. Then tap the check mark.",
+  "insc.i22.why": "Three triangles are examples. A proof must cover every place of the corner.",
+  "insc.i23": "Which sentence do you need to show that AB is a diameter? Tap one. Then tap the check mark.",
+  "insc.i23.why": "The angle is given and the arc is wanted. That is the converse of the half circle rule.",
+  "insc.i24": "Why are the angles at P and at A in triangle OPA equal? Tap one. Then tap the check mark.",
+  "insc.i24.why": "Two equal sides have equal angles across from them.",
+  "insc.i25": "How large is the central angle AOB? Tap one. Then tap the check mark.",
+  "insc.i25.why": "AOB is an exterior angle of triangle OPA. It equals x + x.",
+  "insc.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i26.why": "A corner on the circle gives half of the arc: 70°.",
+  "insc.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i27.why": "Opposite angles make 180° here, so C is 116°.",
+  "insc.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "insc.i28.why": "The three angles make 180°: 180 − 90 − 35 = 55.",
+  "insc.i29": "What happens to the angle? Tap one. Then tap the check mark.",
+  "insc.i29.why": "A quarter of any circle is 90°, and half of 90° is 45°.",
+  "insc.i30": "What do you know about its arc? Tap one. Then tap the check mark.",
+  "insc.i30.why": "The arc is twice the angle, so it is more than 180°.",
+  "insc.i31": "Which angle equals the angle at B in triangle ABD? Tap one. Then tap the check mark.",
+  "insc.i31.why": "The angles ABD and ACD cut out the same arc AD."
+ }
+}

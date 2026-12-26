@@ -19,61 +19,90 @@ status: validated
 # Exterior Angle Theorem
 
 ## Core Idea
-An exterior angle of a triangle is formed by extending one side. The Exterior Angle Theorem states that the measure of an exterior angle equals the sum of the two nonadjacent (remote) interior angles. This follows directly from the Triangle Angle Sum Theorem: the exterior angle and its adjacent interior angle are supplementary, so the exterior angle equals 180 minus the adjacent interior, which equals the sum of the other two.
+Make one side of a triangle longer. The angle between the longer part and the next side is an exterior angle. It is as large as the two far inside angles together, the two that do not touch it. With the inside angle beside it, it makes 180°.
 
 ## How It's Best Learned
-Draw several triangles with extended sides. Measure to verify the relationship. Prove it algebraically from the angle sum theorem. Give problems where students must find exterior angles, and vice versa. Emphasize that this gives a quick shortcut for many angle problems.
+1. Draw a triangle with angles of 50° and 60° at the bottom. Make one of the other two sides longer, past the top corner.
+2. Mark the inside angles A and B at the bottom and C at the top. Mark the outside angle E at C.
+3. Point to the two far angles, A and B.
+4. Add them, then check with the straight line: 50 + 60 = 110, and 180 − 70 = 110.
+5. Go backward: if E = 120° and A = 50°, then B = 120 − 50 = 70 degrees.
+6. Prove it: E + C = 180° and A + B + C = 180°, so E = A + B.
+
+If you are stuck, cover the angle beside E with a finger. The two angles that are left are the far ones.
 
 ## Common Misconceptions
-- Confusing the exterior angle with one of the remote interior angles.
-- Forgetting which two interior angles are "remote" (nonadjacent) to a given exterior angle.
-- Thinking every triangle has only one exterior angle (each vertex has two, and there are six total, in congruent pairs).
+- “The exterior angle is the third angle of the triangle.” It lies outside the triangle, beside the third angle.
+- “Add any two angles.” Add only the two that do not touch the exterior angle.
+- “Angles of 48° and 57° give 75°.” That is the angle inside. Outside it is 48 + 57 = 105 degrees.
+- “Each corner has one exterior angle.” It has two, equally large, because either side can be made longer.
 
 ## Questions
 
 ```yaml
-- question: "Triangle ABC has ∠A = 48° and ∠B = 57°. A side is extended past vertex C, forming exterior angle E. What is m∠E?"
+- question: "In triangle ABC the angles at A and B are 48° and 57°. How large is the exterior angle at C?"
   type: multiple-choice
   options:
-    - "75° — the remaining interior angle at C (180° − 48° − 57°)"
-    - "105° — the sum of the two remote interior angles, ∠A + ∠B"
-    - "132° — the supplement of ∠A"
-    - "123° — the supplement of ∠B"
-  answer: 1
-  explanation: "By the Exterior Angle Theorem, the exterior angle equals the sum of the two remote (nonadjacent) interior angles. The remote angles here are ∠A and ∠B: 48° + 57° = 105°. Option A (75°) is the third interior angle at C — the angle adjacent to E — not E itself. The theorem gives a one-step shortcut: no need to find the third interior angle first and subtract from 180°."
+    - "75°"
+    - "132°"
+    - "105°"
+    - "123°"
+  answer: 2
+  explanation: "The exterior angle is the two far angles together: 48 + 57 = 105 degrees. The 75° is the angle inside at C."
 
-- question: "A student calculates an exterior angle by first finding the adjacent interior angle (subtracting the two known angles from 180°), then subtracting that from 180°. A second student directly adds the two remote interior angles. Which is true?"
+- question: "Ann works out the third angle and takes it from 180°. Ben adds the two far angles. Who is right?"
   type: multiple-choice
   options:
-    - "Only the first method is valid — the Exterior Angle Theorem applies only to specific triangle configurations"
-    - "Both methods are valid and always give the same answer; the second method is faster"
-    - "Only the second method is valid — subtracting twice from 180° introduces errors"
-    - "The methods may give different answers depending on whether the triangle is acute or obtuse"
+    - "Only Ann, Ben left out a step."
+    - "Both, always with the same result."
+    - "Only Ben, Ann subtracts too often."
+    - "Both, but only in right triangles."
   answer: 1
-  explanation: "Both methods are correct and always agree — this is precisely what the Exterior Angle Theorem proves. Method 1: E = 180° − C (supplementary). Method 2: E = A + B (the theorem). They give the same result because C = 180° − A − B (angle sum theorem), so 180° − C = 180° − (180° − A − B) = A + B. The second method is simply faster — it skips the intermediate step of finding the third angle."
+  explanation: "Since A + B + C = 180°, the numbers 180° − C and A + B are the same. This is true in every triangle."
 
-- question: "An exterior angle of a triangle is always larger than either of the two remote interior angles individually."
+- question: "An exterior angle of a triangle is larger than each of the two far inside angles."
   type: true-false
   answer: true
-  explanation: "Since the exterior angle equals the sum of the two remote interior angles (E = A + B) and both A and B are positive (all interior angles of a triangle are between 0° and 180°), E must be greater than each one individually: E = A + B > A (since B > 0) and E = A + B > B (since A > 0). This inequality is actually used to prove the Triangle Inequality theorem."
+  explanation: "It is both far angles together, and each of them is more than 0°."
 
-- question: "Each vertex of a triangle has exactly one exterior angle."
+- question: "Each corner of a triangle has exactly one exterior angle."
   type: true-false
   answer: false
-  explanation: "Each vertex of a triangle has two exterior angles — one formed by extending each of the two sides that meet at that vertex. However, these two exterior angles are vertical angles (formed by two lines intersecting), so they are always congruent. In practice, 'the' exterior angle at a vertex refers to either one (since they're equal), but geometrically there are two. Each triangle has six exterior angles total, in three congruent pairs."
+  explanation: "Either of the two sides at a corner can be made longer, so there are two. They are equal, because they lie opposite each other at a crossing."
 
-- question: "Prove the Exterior Angle Theorem using only the Triangle Angle Sum Theorem and the fact that angles on a straight line sum to 180°."
+- question: "Prove that the exterior angle E at C equals A + B."
   type: short-answer
-  answer: "Let the triangle have interior angles A, B, and C, and let E be the exterior angle formed at vertex C by extending one side. (1) Since E and C lie on a straight line, they are supplementary: E + C = 180°. (2) By the Triangle Angle Sum Theorem: A + B + C = 180°. (3) Both expressions equal 180°, so: E + C = A + B + C. (4) Subtracting C from both sides: E = A + B. Therefore the exterior angle equals the sum of the two remote interior angles."
-  explanation: "The proof is elegant because it requires only two facts you already know, combined in a single step. The key move is recognizing that both E + C and A + B + C equal 180°, which forces E = A + B. This is also why the theorem is really just a restatement of the angle sum theorem — not an independent fact, but a consequence you can derive in two lines."
+  answer: "E + C = 180°, since they make a straight line. A + B + C = 180°, the angles of the triangle. So E + C = A + B + C. Take C away from both sides: E = A + B."
+  explanation: "The letters stand for any triangle, so no measuring is needed."
 ```
 
 ## Explainer
 
-You know from the **Triangle Angle Sum Theorem** that the three interior angles of any triangle always add to 180°. The Exterior Angle Theorem is a short but powerful consequence of that fact. When you extend one side of a triangle past a vertex, the angle formed outside the triangle — the **exterior angle** — has a surprisingly direct relationship to the triangle's interior angles.
+Imagine that you walk around a field shaped like a triangle. At each corner you turn to follow the next side. How far do you turn? That turn is an exterior angle.
 
-Here's the proof in two steps. Call the interior angles A, B, and C, where C is the angle adjacent to the exterior angle we'll call E. Because E and C are on a straight line, they are **supplementary**: E + C = 180°. But we also know A + B + C = 180°. Setting these equal: E + C = A + B + C. Subtract C from both sides and you get E = A + B. The exterior angle equals the sum of the two **remote interior angles** — the two interior angles that are *not* adjacent to it.
+Here is what it looks like on paper. Make one side of a triangle longer, past a corner. The angle between the longer part and the next side is the exterior angle. At each corner there are two of them, equally large, because either side can be made longer.
 
-This result is more useful than it first appears because it converts a two-step calculation (find the third angle, subtract from 180°) into a one-step shortcut. If you know two angles of a triangle are 40° and 65°, you immediately know the exterior angle at the third vertex is 105° — no subtraction from 180° needed. The theorem also gives you a quick inequality: an exterior angle is always *larger* than either of the remote interior angles individually, since it equals their sum and both are positive. This inequality is actually the key ingredient in proving the Triangle Inequality (that any side of a triangle is shorter than the sum of the other two).
+The rule: an exterior angle equals the two far inside angles together. “Far” means the two angles that do not touch it.
 
-A common source of confusion is identifying the *right* remote interior angles for a given exterior angle. Remember: only one exterior angle is formed at each extended vertex, and the remote angles are the *other* two interior angles — the ones at the far ends of the triangle, not the one sitting right next to the exterior angle. Drawing a fresh diagram and labeling all three interior angles before using the theorem eliminates most errors.
+Why is this true? Call the inside angles A, B and C. Call the exterior angle at C by the letter E.
+
+E + C = 180°, because they make a straight line.
+A + B + C = 180°, because they are the angles of a triangle.
+Both sums are 180°, so E + C = A + B + C.
+Take C away on both sides.
+E = A + B.
+
+Now an example. The angle at A is 40°, and the exterior angle at C is 105°. What are the other angles?
+
+The far angles are A and B. So:
+40 + B = 105
+B = 65°
+The angle inside at C lies on a line with the exterior angle:
+180 − 105 = 75 degrees
+Check the three inside angles: 40 + 65 + 75 = 180.
+
+What follows from the rule? An exterior angle is both far angles together, so it is larger than each of them. It does not have to be larger than the angle beside it. At a corner of 140° the exterior angle is only 40°.
+
+Go once around the triangle, taking one exterior angle at each corner. The three turns make 360°, a full turn.
+
+Keep in mind that the rule is for triangles. In a square it fails. The exterior angle is 90°, but two inside angles already make 180°.

@@ -1,0 +1,272 @@
+{
+ "title": "Electric power",
+ "intro": "You are learning how much energy a device takes each second and what the bill counts. You calculate and test claims.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "You may have used the two numbers with the sign in sight.",
+   "next": "Say the whole line aloud with “what” in the gap."
+  },
+  "one-off": {
+   "means": "Your answer is off by one.",
+   "next": "Put it back into the line and check."
+  },
+  "one-group-off": {
+   "means": "Your answer is one group too many or too few.",
+   "next": "Put it back into the line and check."
+  },
+  "multiplies-one-part-only": {
+   "means": "You may have multiplied only the tens or only the ones.",
+   "next": "Multiply both parts, then add them."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Power is current × voltage, and cost is energy × price."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Current is power ÷ voltage, and time is energy ÷ power."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the two numbers in the wrong order.",
+   "next": "Say which one is shared out: the power or the energy."
+  },
+  "forgets-the-thousand": {
+   "means": "You may have left the watts or watt-hours as they were.",
+   "next": "Divide by 1,000 to get kilowatts."
+  },
+  "takes-power-for-energy": {
+   "means": "You may have given the power as if it were energy.",
+   "next": "Multiply by the hours."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the heat as it was.",
+   "next": "More current gives more heat each second."
+  },
+  "ignores-the-square": {
+   "means": "You may have changed the heat only as much as the current.",
+   "next": "The voltage grows too, so multiply the change by itself."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have made the heat smaller.",
+   "next": "More current means more heat."
+  },
+  "counts-one-device": {
+   "means": "You may have counted one device only.",
+   "next": "Add both currents first."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given what one lamp uses, not what is saved.",
+   "next": "Take the difference of the watts first."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted the watts from the watt-hours.",
+   "next": "Ask how many hours of power fit into the energy."
+  },
+  "bill-as-p": {
+   "means": "A device can seem to do more, so more watts looks right.",
+   "next": "Ask whether it draws more each second or only runs longer."
+  },
+  "bill-as-t": {
+   "means": "A device used more can seem to mean more time.",
+   "next": "Ask whether the watts are the same and only the hours longer."
+  },
+  "bill-as-n": {
+   "means": "It can look like a change that leaves the energy alone.",
+   "next": "Ask whether watts or hours really change."
+  }
+ },
+ "tasks": {
+  "amperes-times-volts": {
+   "title": "Amperes times volts",
+   "about": "These are made-up devices. The first number is the current in amperes. The second is the voltage in volts. The last is the power in watts. Type the missing number only."
+  },
+  "watts-and-the-bill": {
+   "title": "Watts and the bill",
+   "about": "This checks that you can work out power, current, energy and cost."
+  },
+  "why-more-on-the-bill": {
+   "title": "Why does the bill change?",
+   "about": "This checks that you can tell whether watts or hours make the difference."
+  },
+  "read-the-label": {
+   "title": "Read the label",
+   "materials": "paper and pencil, or a calculator",
+   "setup": "A printed label says: {l}.\nThe line has 120 V. In this sum, one kilowatt-hour costs 20 cents.",
+   "say": "1. Current: watts ÷ 120.\n2. Hours: minutes ÷ 60.\n3. Energy: kilowatts × hours.\n4. Cost: kilowatt-hours × 20 cents.\n5. Compare:\n{r}\n6. A normal line at home often carries at most 15 A. Which pair goes furthest over that: hair dryer, LED lamp, space heater, game computer or refrigerator?\n7. Which costs most in a month: the strongest one, or the one that runs longest?",
+   "watch": [
+    {
+     "see": "If you forget to turn watts into kilowatts:",
+     "means": "The answer comes out a thousand times too large.",
+     "next": "Ask whether a lamp would really cost 9 dollars a day."
+    },
+    {
+     "see": "If you look only at the watts:",
+     "means": "Time counts just as much.",
+     "next": "Compare the hair dryer and the refrigerator."
+    },
+    {
+     "see": "If you add the amperes:",
+     "means": "That is what the wires feel.",
+     "next": "Add the hair dryer and the heater: 15 + 12.5 = 27.5 A, far too much."
+    }
+   ],
+   "safety": "Read printed or made-up labels on paper. Do not unplug, turn over, open or touch a device to find its label. A heater goes straight into a wall outlet, never on a power strip.",
+   "values": {
+    "hair dryer, 1,800 W, 10 minutes a day": "hair dryer, 1,800 W, 10 minutes a day",
+    "15 A; 0.3 kWh; 6 cents a day": "15 A, 0.3 kWh and 6 cents a day.",
+    "0.075 A; 0.045 kWh; 0.9 cents a day": "0.075 A, 0.045 kWh and 0.9 cents a day.",
+    "12.5 A; 6 kWh; 120 cents a day": "12.5 A, 6 kWh and 120 cents a day.",
+    "2.5 A; 0.6 kWh; 12 cents a day": "2.5 A, 0.6 kWh and 12 cents a day.",
+    "0.5 A on average; 1.44 kWh; 28.8 cents a day": "0.5 A on average, 1.44 kWh and 28.8 cents a day.",
+    "LED lamp, 9 W, 5 hours a day": "LED lamp, 9 W, 5 hours a day",
+    "space heater, 1,500 W, 4 hours a day": "space heater, 1,500 W, 4 hours a day",
+    "game computer, 300 W, 2 hours a day": "game computer, 300 W, 2 hours a day",
+    "refrigerator, 60 W on average, 24 hours a day": "refrigerator, 60 W on average, 24 hours a day"
+   }
+  },
+  "mend-the-watt-claim": {
+   "title": "Mend the watt claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write the claim anew, so that it always holds.\n5. Which second number was left out?",
+   "watch": [
+    {
+     "see": "If you compare one number only:",
+     "means": "Power takes two numbers, and the bill takes time as well.",
+     "next": "Write down volts, amperes and hours."
+    },
+    {
+     "see": "If you square without saying why:",
+     "means": "The voltage across the resistor grows too.",
+     "next": "Work out both cases with V = I × R."
+    },
+    {
+     "see": "If you ask for lumens in the store:",
+     "means": "That is the number for light.",
+     "next": "Say which number tells the cost and which tells the brightness."
+    }
+   ],
+   "safety": "Read printed or made-up labels on paper. Do not unplug, turn over, open or touch a device to find its label.",
+   "values": {
+    "an LED of 9 W can give as much light as an old bulb of 60 W; the light itself is told in lumens": "An LED of 9 W can give about as much light as an old bulb of 60 W. Light itself is told in lumens.",
+    "120 V × 0.1 A = 12 W; 12 V × 5 A = 60 W": "Compare 120 V × 0.1 A = 12 W with 12 V × 5 A = 60 W.",
+    "1,800 W for 10 minutes: 0.3 kWh; 60 W for 24 hours: 1.44 kWh": "1,800 W for 10 minutes is 0.3 kWh. 60 W for 24 hours is 1.44 kWh.",
+    "four times: 2 A through 3 Ω: 6 V, 12 W; 4 A: 12 V, 48 W": "It is four times. With 3 Ω, 2 A gives 6 V and 12 W. 4 A gives 12 V and 48 W.",
+    "we pay for kilowatt-hours: watts × time": "We pay for kilowatt-hours, which are kilowatts × hours.",
+    "More watts, more light.": "More watts, more light.",
+    "More volts always means more power.": "More volts always means more power.",
+    "The strongest device always costs the most.": "The strongest device always costs the most.",
+    "Twice the current in the same wire: twice the heat.": "Twice the current in the same wire: twice the heat.",
+    "We pay for watts.": "We pay for watts."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i1.why": "Current × voltage: 0.5 × 120 = 60 W.",
+  "num.i2": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i2.why": "Current × voltage: 3 × 12 = 36 W.",
+  "num.i3": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i3.why": "Current × voltage: 2 × 24 = 48 W.",
+  "num.i4": "How large is its power? Tap one. Then tap the check mark.",
+  "num.i4.why": "Current × voltage: 10 × 120 = 1,200 W.",
+  "num.i5": "How much current does the device draw? Tap one. Then tap the check mark.",
+  "num.i5.why": "Current = power ÷ voltage: 60 ÷ 120 = 0.5 A.",
+  "num.i6": "How much current does the device draw? Tap one. Then tap the check mark.",
+  "num.i6.why": "Current = power ÷ voltage: 1,200 ÷ 120 = 10 A.",
+  "num.i7": "How much current does the device draw? Tap one. Then tap the check mark.",
+  "num.i7.why": "Current = power ÷ voltage: 36 ÷ 12 = 3 A.",
+  "num.i8": "How much current does the device draw? Tap one. Then tap the check mark.",
+  "num.i8.why": "Current = power ÷ voltage: 1,800 ÷ 120 = 15 A.",
+  "num.i9": "How much energy does it use? Tap one. Then tap the check mark.",
+  "num.i9.why": "1,500 W = 1.5 kW, and 1.5 × 2 = 3 kWh.",
+  "num.i10": "How much energy does it use? Tap one. Then tap the check mark.",
+  "num.i10.why": "60 W = 0.06 kW, and 0.06 × 5 = 0.3 kWh.",
+  "num.i11": "How much energy does it use? Tap one. Then tap the check mark.",
+  "num.i11.why": "200 W = 0.2 kW, and 0.2 × 10 = 2 kWh.",
+  "num.i12": "How much energy does it use? Tap one. Then tap the check mark.",
+  "num.i12.why": "800 W = 0.8 kW, and 0.8 × 0.5 = 0.4 kWh.",
+  "num.i13": "How many cents does that cost? Tap one. Then tap the check mark.",
+  "num.i13.why": "6 × 15 = 90 cents.",
+  "num.i14": "How many cents does that cost? Tap one. Then tap the check mark.",
+  "num.i14.why": "2.5 × 20 = 50 cents.",
+  "num.i15": "How many cents does that cost? Tap one. Then tap the check mark.",
+  "num.i15.why": "4 × 30 = 120 cents.",
+  "num.i16": "How many cents does that cost? Tap one. Then tap the check mark.",
+  "num.i16.why": "0.5 × 16 = 8 cents.",
+  "num.i17": "How much heat each second is it now? Tap one. Then tap the check mark.",
+  "num.i17.why": "Current and voltage both grow 2 times: 2 × 2 = 4, and 5 × 4 = 20 W.",
+  "num.i18": "How much heat each second is it now? Tap one. Then tap the check mark.",
+  "num.i18.why": "Current and voltage both grow 3 times: 3 × 3 = 9, and 4 × 9 = 36 W.",
+  "num.i19": "How much heat each second is it now? Tap one. Then tap the check mark.",
+  "num.i19.why": "Current and voltage both grow 2 times: 2 × 2 = 4, and 20 × 4 = 80 W.",
+  "num.i20": "How much heat each second is it now? Tap one. Then tap the check mark.",
+  "num.i20.why": "Current and voltage both grow 4 times: 4 × 4 = 16, and 3 × 16 = 48 W.",
+  "num.i21": "How much power does the strip carry? Tap one. Then tap the check mark.",
+  "num.i21.why": "5 + 2 = 7 A, and 7 × 120 = 840 W.",
+  "num.i22": "How much power does the strip carry? Tap one. Then tap the check mark.",
+  "num.i22.why": "3 + 4 = 7 A, and 7 × 120 = 840 W.",
+  "num.i23": "How much power does the strip carry? Tap one. Then tap the check mark.",
+  "num.i23.why": "1 + 6 = 7 A, and 7 × 120 = 840 W.",
+  "num.i24": "How much power does the strip carry? Tap one. Then tap the check mark.",
+  "num.i24.why": "4 + 5 = 9 A, and 9 × 120 = 1,080 W.",
+  "num.i25": "How much energy is saved? Tap one. Then tap the check mark.",
+  "num.i25.why": "60 − 10 = 50 W, and 50 × 100 = 5,000 Wh = 5 kWh.",
+  "num.i26": "How much energy is saved? Tap one. Then tap the check mark.",
+  "num.i26.why": "75 − 15 = 60 W, and 60 × 50 = 3,000 Wh = 3 kWh.",
+  "num.i27": "How much energy is saved? Tap one. Then tap the check mark.",
+  "num.i27.why": "40 − 5 = 35 W, and 35 × 200 = 7,000 Wh = 7 kWh.",
+  "num.i28": "How much energy is saved? Tap one. Then tap the check mark.",
+  "num.i28.why": "100 − 20 = 80 W, and 80 × 30 = 2,400 Wh = 2.4 kWh.",
+  "num.i29": "How long does the lamp shine? Tap one. Then tap the check mark.",
+  "num.i29.why": "Time = energy ÷ power: 12 ÷ 3 = 4 hours.",
+  "num.i30": "How long does the lamp shine? Tap one. Then tap the check mark.",
+  "num.i30.why": "Time = energy ÷ power: 50 ÷ 5 = 10 hours.",
+  "num.i31": "How long does the lamp shine? Tap one. Then tap the check mark.",
+  "num.i31.why": "Time = energy ÷ power: 4.5 ÷ 1.5 = 3 hours.",
+  "num.i32": "How long does the lamp shine? Tap one. Then tap the check mark.",
+  "num.i32.why": "Time = energy ÷ power: 20 ÷ 8 = 2.5 hours.",
+  "bill.p": "Every item has its own reason.",
+  "bill.r1": "High draws more watts than low in the same minutes.",
+  "bill.r2": "The 100 W bulb draws more each second.",
+  "bill.r3": "The larger motor has more watts for the same hour.",
+  "bill.r4": "Two glowing bars give twice the heat each second.",
+  "bill.r5": "Twice the kilowatts means more each second.",
+  "bill.r6": "Both lamps draw power at once, so their watts add.",
+  "bill.r7": "It draws 400 W instead of 150 W for the same hours.",
+  "bill.r8": "Step 3 makes the motor draw more each second.",
+  "bill.r9": "Here the larger screen draws more watts for the same time.",
+  "bill.r10": "Linen needs more heat, so on average the iron draws more.",
+  "bill.t": "Every item has its own reason.",
+  "bill.r11": "The watts stay, but the light burns more hours.",
+  "bill.r12": "The radio draws the same watts for longer.",
+  "bill.r13": "The same pump runs on more days.",
+  "bill.r14": "The washer runs twice as long in the week.",
+  "bill.r15": "The watts stay, and the movie lasts longer.",
+  "bill.r16": "The lamp burns for two activities, so for more hours.",
+  "bill.r17": "It gets dark earlier, so the lamp burns more hours.",
+  "bill.r18": "It charges on more days, so more hours.",
+  "bill.r19": "The same step runs for more hours.",
+  "bill.r20": "The same step runs for two hours more.",
+  "bill.n": "Every item has its own reason.",
+  "bill.r21": "The watts and the hours stay the same.",
+  "bill.r22": "The radio draws the same either way.",
+  "bill.r23": "Two 5 W lamps draw 10 W together, like one of 10 W.",
+  "bill.r24": "The LED draws far fewer watts for the same light.",
+  "bill.r25": "1,000 W for one hour and 500 W for two both make 1 kWh.",
+  "bill.r26": "The shade changes the light, not the watts.",
+  "bill.r27": "A tidy cord changes neither watts nor hours.",
+  "bill.r28": "One TV runs for the same time.",
+  "bill.r29": "Half the water needs less time, so it uses less energy.",
+  "bill.r30": "The energy is the same, though the price can differ by hour.",
+  "bill": "A device is used in another way: why does the bill change, or not? Tap one. Then tap the check mark."
+ }
+}

@@ -23,61 +23,85 @@ status: validated
 # Inductive and Deductive Reasoning
 
 ## Core Idea
-Deductive reasoning moves from general principles to specific conclusions: if the premises are true and the logic valid, the conclusion is necessarily true. Inductive reasoning moves in the opposite direction, from specific observations to general conclusions: the conclusion is probable rather than certain, and its strength depends on the quantity, quality, and representativeness of the evidence. Most academic writing relies on induction — building a thesis from accumulated evidence — but embeds deductive moves when applying established principles to particular cases. Understanding the difference helps writers gauge what kind of claim their evidence can actually support and how strongly to state their conclusions.
+In deductive reasoning, if your reasons are true, the conclusion must be true. In inductive reasoning, your cases make the conclusion likely, but a new case could break it. Most texts use both. So ask of every “so”: must it be, or is it likely? Then choose words of that strength.
 
 ## How It's Best Learned
-Identify inductive and deductive moves within the same essay to see how writers shift between them. Construct a deductive syllogism for an argument you believe, then test whether each premise is actually true — this reveals hidden assumptions. Practice qualifying inductive conclusions appropriately: "the evidence suggests" rather than "this proves."
+1. Find a “so” or “therefore” in a text, or write one.
+2. Take the reasons as true, only for now.
+3. Try to tell a story in which they are true and the conclusion is false.
+4. If no such story is possible, the step is deductive. Write “must” or “is.”
+5. If there is one, but it is unlikely, the step is inductive. Write “probably,” “most” or “in the cases we saw.”
+6. If such a story is easy to tell, the step gives no good reason.
+7. Then ask whether the reasons are true at all.
+8. Does a step look bare? Write out the line that nobody said, and test that.
+
+If you are stuck, put the step on three lines, one under the other. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Deduction is better or more rigorous than induction; each is suited to different argumentative tasks, and most real-world arguments require both.
-- A valid deductive argument is automatically a good argument; validity means the conclusion follows from the premises, but if a premise is false, the argument is unsound despite being valid.
+- “Deduction goes from big to small, induction from small to big.” Often, but that is not the difference. “Each spider so far had eight legs, so the next one will” is inductive and ends with one spider.
+- “Valid means true.” Valid means that it follows, and from a false line a false conclusion can follow.
+- You may think “Likely is worthless.” Nearly all we know about the world is of this kind, and some of it is very strong.
+- “A hundred cases prove it.” They make it likely, and case 101 may differ.
+- “Careful words make a text weak.” They tell your reader how far to trust each sentence.
 
 ## Questions
 
 ```yaml
-- question: "An argument has the form: 'All published authors are good writers. Jane is a published author. Therefore, Jane is a good writer.' The first premise turns out to be false — some published authors write poorly. The argument is:"
+- question: "“All published authors write well. Jane is a published author. So Jane writes well.” The first line is false. What is true of this step?"
   type: multiple-choice
   options:
-    - "Invalid and unsound — a false premise makes the logical structure break down"
-    - "Valid but unsound — the conclusion follows logically from the premises, but the argument cannot be trusted because a premise is false"
-    - "Sound but weak — soundness is about the strength of evidence, not the truth of premises"
-    - "Invalid but sound — the conclusion happens to be true even if the logic is flawed"
-  answer: 1
-  explanation: "Validity and soundness are distinct. A valid argument is one where the conclusion necessarily follows from the premises — if the premises were true, the conclusion could not be false. Soundness requires both validity AND true premises. This argument is valid: if all published authors really were good writers, and Jane really is published, Jane must be a good writer. But because the first premise is false, the argument is unsound — it gives us no real assurance that Jane is a good writer. This distinction matters for writers: you can construct a logically airtight argument that still fails because it rests on a dubious premise. The premises must earn their truth independently."
+    - "The conclusion does not follow from the lines"
+    - "It is only likely, since authors differ"
+    - "It follows, but it rests on a false line"
+    - "It shows that Jane writes badly"
+  answer: 2
+  explanation: "If both lines were true, Jane would have to write well: the step is valid. One line is false, so the step is not sound, and you have learned nothing about Jane."
 
-- question: "A researcher reads 200 Victorian novels from the 1840s–1880s and concludes: 'Victorian fiction tends to avoid direct political critique.' This conclusion is best described as:"
+- question: "You read 200 old novels and find that nearly all end with a wedding. Which sentence may you write?"
   type: multiple-choice
   options:
-    - "Deductively certain — a large sample produces a conclusion that cannot be falsified"
-    - "Inductively probable — the pattern across 200 novels supports the claim, but a counterexample could still overturn it"
-    - "Invalid — literary claims cannot be evaluated using logical categories"
-    - "Sound — the evidence makes the conclusion definitively true within the period studied"
+    - "Old novels always end with a wedding"
+    - "Most of the 200 novels I read end with a wedding"
+    - "A novel must have a wedding to count as old"
+    - "Nothing can be said before all novels are read"
   answer: 1
-  explanation: "This is a classic inductive argument: specific observations (200 novels) build toward a general conclusion (a tendency in Victorian fiction). Inductive conclusions are probabilistic, not certain. No matter how large the sample, the 201st novel might contradict the pattern. This is why inductive conclusions require qualified language: 'tends to,' 'the evidence suggests,' 'this pattern is consistent with.' The word 'proves' is never appropriate for inductive conclusions — induction licenses probability, not certainty. This is not a weakness of induction; it is its nature, and writers who understand it avoid overstating what their evidence actually supports."
+  explanation: "You read 200, so you can speak firmly about those. “Always” and “must” go beyond them, and “nothing” throws a good count away."
 
-- question: "If a deductive argument is valid — meaning the conclusion follows logically from the premises — then the conclusion must be true."
+- question: "If a step is valid, its conclusion must be true."
   type: true-false
   answer: false
-  explanation: "Validity guarantees only that the conclusion follows from the premises — that IF the premises are true, the conclusion cannot be false. It says nothing about whether the premises themselves are true. Consider: 'All cats can fly. Mittens is a cat. Therefore, Mittens can fly.' This argument is perfectly valid (the logical structure is intact), but the conclusion is false because the first premise is false. A valid argument with false premises is called 'unsound.' A sound argument requires both validity and true premises. Writers who treat 'valid' and 'true' as synonyms may construct logically clean arguments built on undefended assumptions."
+  explanation: "Valid means only that the conclusion follows from the lines. “All cats can fly. Mittens is a cat. So Mittens can fly.” The step is valid, but the first line is false, and so is the conclusion."
 
-- question: "Inductive reasoning is the primary mode of most academic writing — scholars accumulate evidence and build toward a thesis — but writers regularly embed deductive moves when applying established principles to specific cases."
+- question: "One text can use both kinds of reasoning."
   type: true-false
   answer: true
-  explanation: "Academic writing is predominantly inductive: you gather close readings, data, historical records, or secondary sources and build a thesis that explains or unifies the patterns you find. But within that inductive framework, deductive moves appear constantly — for example, 'This theoretical principle (already established) implies X about this specific text.' Recognizing which mode you are operating in at any given moment helps you calibrate how confidently you can state conclusions: a deductive step can yield certainty if the premise is solid, while an inductive step yields probability. Most arguments mix both modes, which is why skilled writers shift between 'the evidence suggests' and 'it follows that' depending on which kind of inference is being made."
+  explanation: "You may build a rule from many cases, which is inductive. Then you use the rule on a new case, which is deductive. The end is only as safe as the rule."
 
-- question: "What is the difference between a valid and a sound deductive argument, and why does this distinction matter for academic writers?"
+- question: "Write a step that is valid but not sound. Say which line is false."
   type: short-answer
-  answer: "A valid argument has a correct logical structure: if the premises were true, the conclusion could not be false. A sound argument is both valid and has true premises — it gives genuine assurance that the conclusion is true. The distinction matters because writers can construct logically airtight arguments built on false or undefended premises, producing conclusions that appear to follow rigorously but are actually unreliable. The practical consequence: whenever you make a deductive move in your writing — applying a general principle to a specific case — you must ask not just 'does this follow?' (validity) but 'is the general principle I'm relying on actually true?' (soundness). Writing out the argument as a syllogism often reveals hidden premises that need to be defended independently."
-  explanation: "This is especially important for academic writing, where theoretical frameworks are frequently treated as reliable general premises. If you are applying, say, a Marxist or psychoanalytic framework to a text, you are implicitly treating its core claims as true premises in a deductive chain. If those premises are contested, the conclusions — however logically valid — are unsound. Acknowledging this moves the argumentative work to the right place: defending the theoretical premise, not just the logical steps that follow from it."
+  answer: "For example: All fish can fly. A trout is a fish. So a trout can fly. The first line is false."
+  explanation: "A good answer has a conclusion that would have to be true if the lines were true, and names the false line."
 ```
 
 ## Explainer
 
-You already know from logos and logical reasoning that an argument needs both a claim and support. Deductive and inductive reasoning describe the two directions an argument can travel. **Deductive reasoning** moves from the general to the specific: you start with a principle that is assumed to be true, apply it to a particular case, and draw a necessary conclusion. The classic form is the syllogism: "All humans are mortal. Socrates is human. Therefore, Socrates is mortal." If both premises are true and the logic is valid, the conclusion cannot be false. The conclusion is guaranteed — it is already latent in the premises. This makes deduction powerful when you have reliable general principles to stand on.
+A “so” makes a promise: my reasons carry this. There are two ways to keep it.
 
-**Inductive reasoning** runs in the opposite direction: you start with specific observations and build toward a general conclusion. A researcher who reads fifty novels from the 1840s and concludes that "Victorian fiction tends to privilege individual moral reformation over systemic critique" is reasoning inductively. The conclusion is probable, not certain — the fifty-first novel might break the pattern. The strength of an inductive conclusion depends on the quantity, quality, and representativeness of the evidence. A sample of ten novels all by the same author gives weak grounds for a general claim; fifty novels from diverse authors and subgenres gives much stronger grounds. Notice what this means for how strongly you can state your conclusions: induction licenses "the evidence suggests" and "this pattern is consistent with," not "this proves."
+The first is deductive. “No boat leaves when the red flag is up. The red flag is up. So no boat leaves now.” If both lines are true, there is no way out.
 
-Most academic writing is predominantly inductive. You accumulate evidence — close readings, historical data, secondary sources — and build a thesis that explains or unifies what you have found. But within that larger inductive movement, you regularly embed **deductive moves**: you apply an established theoretical principle to a new case, or derive a specific implication from a general claim you have already defended. Recognizing which mode you are in at any given moment helps you gauge what your evidence can actually support. A deductive step can produce a very confident conclusion — but only if the general principle it relies on is itself well-established. If you are treating an interpretive claim as though it were an axiom, you may be running deductive machinery on shaky inductive foundations.
+The second is inductive. “The bus was late on nine of the last ten Mondays. So it will be late next Monday.” This is a good reason, but the question is still open.
 
-The practical test is to write out your core argument as a **syllogism**: identify the general principle your argument assumes, identify the specific case you are applying it to, and make the conclusion explicit. This exercise often surfaces hidden premises — assumptions you are treating as obviously true without having defended them. A historian who argues "This treaty weakened national sovereignty; weakening national sovereignty leads to instability; therefore this treaty contributed to instability" has a valid deductive structure, but the second premise is a bold inductive generalization that needs its own defense. Pulling the argument apart this way reveals exactly where the real argumentative work needs to happen.
+To test a step, try to tell a story in which the lines are true and the end is false. You may have learned that one kind goes from general to single and the other from single to general. That fits many cases, but the test is what decides.
+
+Here is one example from start to end, about an invented village school.
+
+Step 1 is about cases. In 38 of 40 old photos the children wear wooden shoes. So most children there probably wore them. There is a limit: perhaps photos were taken in winter only.
+
+Step 2 uses the rule. “Most children there wore wooden shoes. Anna went to school there. So Anna probably wore them.” The word “most” makes the end only likely.
+
+Step 3 finds a hidden line. Somebody writes, “Anna wore wooden shoes, so she was poor.” This needs another line: “Whoever wore them was poor.” Was that so? Not if nearly all children wore them.
+
+Step 4 is the sentence for your report: “In most of the photos the children wear wooden shoes, so they do not show who was poor.”
+
+A step is valid if it follows. It is sound if it follows and the lines are true. In the end, match your words to the step: “must,” “probably” or nothing at all.
 

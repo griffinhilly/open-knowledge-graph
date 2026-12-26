@@ -1,0 +1,928 @@
+{
+ "topic": "load-distribution-structures",
+ "learner": "self",
+ "understand": {
+  "path": "a load goes along a path through the parts down to the ground: floor, beam, post, foundation, soil; the weakest link decides",
+  "supports": "a beam on two supports: the nearer support carries more; share of a support = distance from the load to the other support ÷ span",
+  "middle": "a load in the middle is shared half and half; so is a load spread evenly over the whole beam",
+  "sum": "the supports together carry the whole load and the weight of the beam",
+  "pressure": "pressure = force ÷ area; spreading does not make the load smaller, only the pressure",
+  "spread": "a spread load bends a beam less than the same load at the middle; the bend is worst in the middle, not everywhere alike",
+  "side": "wind and earthquakes push sideways; the path to the ground must work for these, too"
+ },
+ "can": {
+  "share": {
+   "claim": "produce",
+   "does": "reckons what each support carries"
+  },
+  "ratio": {
+   "claim": "produce",
+   "does": "shares a number in a given ratio"
+  },
+  "path": {
+   "claim": "recognize",
+   "does": "tells what a change does to the supports"
+  },
+  "track": {
+   "claim": "explain",
+   "does": "draws the load path of a real building"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "moves or spreads loads to spare a weak place"
+  }
+ },
+ "errors": {
+  "halves-everything": {
+   "looks": "gives each support half",
+   "suggests": "that holds only for a load in the middle",
+   "next": "which support is nearer?"
+  },
+  "gives-it-to-the-far-one": {
+   "looks": "gives the larger share to the far support",
+   "suggests": "the nearer one carries more",
+   "next": "what if the load stood right above one?"
+  },
+  "loses-part-of-the-load": {
+   "looks": "the shares do not add up to the load",
+   "suggests": "together the supports carry all",
+   "next": "add them"
+  },
+  "spreading-makes-it-lighter": {
+   "looks": "thinks that a spread load weighs less",
+   "suggests": "only the pressure falls",
+   "next": "what would a scale show?"
+  },
+  "stops-halfway": {
+   "looks": "forgets where the load goes next",
+   "suggests": "every load ends in the ground",
+   "next": "and what holds that part up?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "force ÷ area, or load × distance ÷ span",
+   "next": "write the units"
+  },
+  "tell-as-left": {
+   "looks": "puts it under “the left one carries more,” wrongly",
+   "suggests": "the load is not nearer to the left",
+   "next": "measure to both supports"
+  },
+  "tell-as-right": {
+   "looks": "puts it under “the right one carries more,” wrongly",
+   "suggests": "the load is not nearer to the right",
+   "next": "measure to both supports"
+  },
+  "tell-as-equal": {
+   "looks": "puts it under “both the same,” wrongly",
+   "suggests": "the load does not sit evenly here",
+   "next": "is the middle of the load in the middle of the span?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-carries-what",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A beam of 4 m on two supports. A load of 1,000 N hangs 1 m from the left one.",
+      "a": "750 N",
+      "no": {
+       "250 N": "gives-it-to-the-far-one",
+       "500 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A beam of 4 m on two supports. A load of 1,000 N hangs 1 m from the left one.",
+      "a": "250 N",
+      "no": {
+       "750 N": "gives-it-to-the-far-one",
+       "500 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A beam of 5 m. A load of 600 N stands 2 m from the left support.",
+      "a": "360 N",
+      "no": {
+       "240 N": "gives-it-to-the-far-one",
+       "300 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A beam of 6 m. A load of 900 N stands 1 m from the right support.",
+      "a": "750 N",
+      "no": {
+       "150 N": "gives-it-to-the-far-one",
+       "450 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A beam of 10 m. A load of 400 N stands 4 m from the left support.",
+      "a": "160 N",
+      "no": {
+       "240 N": "gives-it-to-the-far-one",
+       "200 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A beam of 3 m. A load of 300 N stands in the middle.",
+      "a": "150 N",
+      "no": {
+       "300 N": "loses-part-of-the-load",
+       "100 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A load of 800 N stands right above the left support.",
+      "a": "0 N",
+      "no": {
+       "800 N": "gives-it-to-the-far-one",
+       "400 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The left support carries 320 N of a load of 500 N.",
+      "a": "180 N",
+      "no": {
+       "320 N": "halves-everything",
+       "820 N": "loses-part-of-the-load"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A beam weighs 200 N. A load of 600 N stands in the middle.",
+      "a": "400 N",
+      "no": {
+       "300 N": "loses-part-of-the-load",
+       "800 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Snow lies evenly on a roof beam: 500 N on each meter, 6 m long.",
+      "a": "1,500 N",
+      "no": {
+       "3,000 N": "loses-part-of-the-load",
+       "500 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two people carry a pole of 2 m. A bag of 120 N hangs 0.5 m from Ana.",
+      "a": "90 N",
+      "no": {
+       "30 N": "gives-it-to-the-far-one",
+       "60 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two people carry a pole of 2 m. A bag of 120 N hangs 0.5 m from Ana.",
+      "a": "Hang the bag in the middle",
+      "no": {
+       "Take a longer pole": "slips-in-reckoning",
+       "Hold the pole much higher": "stops-halfway"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A plank of 4 m. Two bags of 100 N hang 1 m from the left end and 1 m from the right end.",
+      "a": "100 N",
+      "no": {
+       "200 N": "loses-part-of-the-load",
+       "75 N": "loses-part-of-the-load"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A box of 200 N stands on a foot of 100 cm².",
+      "a": "2 N per cm²",
+      "no": {
+       "0.5 N per cm²": "slips-in-reckoning",
+       "20,000 N per cm²": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A box of 200 N gets a base plate of 400 cm². The plate weighs almost nothing.",
+      "a": "0.5 N per cm²",
+      "no": {
+       "2 N per cm²": "spreading-makes-it-lighter",
+       "8 N per cm²": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A box of 200 N is weighed with a large plate under it. The plate weighs almost nothing.",
+      "a": "200 N",
+      "no": {
+       "50 N": "spreading-makes-it-lighter",
+       "800 N": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A person of 600 N stands on two boots, together 300 cm². With snowshoes it is 2,400 cm².",
+      "a": "0.25 N per cm²",
+      "no": {
+       "2 N per cm²": "spreading-makes-it-lighter",
+       "4 N per cm²": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A person of 600 N stands on two boots, together 300 cm². With snowshoes it is 2,400 cm².",
+      "a": "8 times",
+      "no": {
+       "4 times": "slips-in-reckoning",
+       "2 times": "halves-everything"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A floor lies on beams, the beams on posts.",
+      "a": "the foundation, and then the soil",
+      "no": {
+       "nothing, for posts stand by themselves": "stops-halfway",
+       "the beams, which they hold in turn": "stops-halfway"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a tall building, which post carries the most?",
+      "a": "the lowest one",
+      "no": {
+       "the highest one, for the roof is on it": "stops-halfway",
+       "all alike, for they are equally thick": "halves-everything"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A wall is taken out on the first floor. Posts of the second floor stood on it.",
+      "a": "Where does their load go now?",
+      "no": {
+       "Which color will the new room have?": "stops-halfway",
+       "How light can the floor become?": "spreading-makes-it-lighter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Twenty books stand in the middle of a shelf. They are then spread over its whole length.",
+      "a": "It sags less",
+      "no": {
+       "It carries less weight": "spreading-makes-it-lighter",
+       "It sags more in the middle": "gives-it-to-the-far-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Twenty books stand in the middle of a shelf. They are then spread over its whole length.",
+      "a": "the load on the two ends together",
+      "no": {
+       "the sag in the middle of the board": "halves-everything",
+       "the pressure on each spot below": "spreading-makes-it-lighter"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A load is spread evenly over a beam.",
+      "a": "in the middle",
+      "no": {
+       "the same everywhere": "halves-everything",
+       "right at the supports": "gives-it-to-the-far-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A heavy cupboard stands near one end of a beam. The other end rests on a weak wall.",
+      "a": "Yes, the strong end carries most",
+      "no": {
+       "No, the far end always carries more": "gives-it-to-the-far-one",
+       "It does not matter where it stands": "halves-everything"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Wind blows against the side of a barn.",
+      "a": "through bracing in walls and roof",
+      "no": {
+       "it does not, wind has no weight": "stops-halfway",
+       "it goes up and out through the roof": "stops-halfway"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A table with four legs stands on soft soil and sinks in.",
+      "a": "flat plates under the legs",
+      "no": {
+       "thinner legs, for they are lighter": "spreading-makes-it-lighter",
+       "a longer table on the same four legs": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three supports carry 200 N, 500 N and 300 N.",
+      "a": "1,000 N",
+      "no": {
+       "500 N": "loses-part-of-the-load",
+       "333 N": "halves-everything"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two scales under a beam show 40 N and 60 N.",
+      "a": "nearer to the second scale",
+      "no": {
+       "nearer to the first scale": "gives-it-to-the-far-one",
+       "exactly in the middle": "halves-everything"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A piano of 3,000 N has 3 wheels, each touching 2 cm² of floor.",
+      "a": "500 N per cm²",
+      "no": {
+       "1,500 N per cm²": "loses-part-of-the-load",
+       "1,000 N per cm²": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A piano of 3,000 N has 3 wheels, each touching 2 cm² of floor. Then a wide cup is put under each wheel.",
+      "a": "the pressure on the floor",
+      "no": {
+       "the weight of the piano": "spreading-makes-it-lighter",
+       "the number of wheels that carry": "stops-halfway"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-in-a-ratio",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "share"
+    ]
+   }
+  },
+  {
+   "id": "which-support",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sup",
+    "groups": {
+     "l": "the left one",
+     "r": "the right one",
+     "e": "both the same"
+    },
+    "items": [
+     {
+      "t": "A bucket hangs 1 m from the left end.",
+      "g": "l",
+      "w": "r1",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A cat sleeps 3 m from the right end.",
+      "g": "l",
+      "w": "r2",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A crate stands with its middle 1.5 m from the left.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Two equal bags hang 0.5 m and 1 m from the left.",
+      "g": "l",
+      "w": "r4",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A sack lies 1.9 m from the left end.",
+      "g": "l",
+      "w": "r5",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A heavy bag hangs 1 m from the left, a light one 1 m from the right.",
+      "g": "l",
+      "w": "r6",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Three equal stones lie at 1 m, 2 m and 2.5 m from the left.",
+      "g": "l",
+      "w": "r7",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A painter walks from the middle toward the left.",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Sand covers only the left half of the plank.",
+      "g": "l",
+      "w": "r9",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A load stands right above the left support.",
+      "g": "l",
+      "w": "r10",
+      "e": {
+       "r": "tell-as-right",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A bucket hangs 1 m from the right end.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A dog sits 2.5 m from the left end.",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A crate stands with its middle 3 m from the left.",
+      "g": "r",
+      "w": "r13",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Two equal bags hang 2 m and 3 m from the left.",
+      "g": "r",
+      "w": "r14",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A sack lies 1.9 m from the right end.",
+      "g": "r",
+      "w": "r15",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A light bag hangs 1 m from the left, a heavy one 1 m from the right.",
+      "g": "r",
+      "w": "r16",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Three equal stones lie at 1.5 m, 2 m and 3.5 m from the left.",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A gust pushes a rolling barrel from the middle toward the right.",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "Snow has slid off the left half and lies only on the right.",
+      "g": "r",
+      "w": "r19",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A load stands 0.2 m from the right support.",
+      "g": "r",
+      "w": "r20",
+      "e": {
+       "l": "tell-as-left",
+       "e": "tell-as-equal"
+      }
+     },
+     {
+      "t": "A bucket hangs 2 m from the left end.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Snow lies evenly over the whole plank.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Two equal bags hang 1 m from the left and 1 m from the right.",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Four equal boxes stand at 0.5 m, 1.5 m, 2.5 m and 3.5 m.",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Nothing lies on it but its own even weight.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "A pipe of 2 m lies along it, from 1 m to 3 m.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Two equal cats sit side by side at 1.8 m and 2.2 m.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Books stand from one end to the other without a gap.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "A bag of 60 N hangs 1 m from the left. Bags of 20 N and 40 N hang together 1 m from the right.",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     },
+     {
+      "t": "Three equal stones lie at 1 m, 2 m and 3 m.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "l": "tell-as-left",
+       "r": "tell-as-right"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-load",
+   "can": "track",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "somebody asleep in the upper bed of a bunk bed",
+      "a": "mattress, slats, side rails, posts, floor, beams, walls, foundation, soil"
+     },
+     {
+      "l": "snow on the roof of a barn",
+      "a": "roof cover, rafters, beams, posts, foundation, soil; bracing for the wind"
+     },
+     {
+      "l": "a car on the top level of a parking garage",
+      "a": "tires, slab, beams, posts of each level below, foundation, soil"
+     },
+     {
+      "l": "a person in the middle of a hanging bridge",
+      "a": "deck, thin hangers, big cables; then towers and anchors at the ends, soil and rock"
+     },
+     {
+      "l": "a bell in a stone tower",
+      "a": "bell, axle, wooden frame, walls, foundation, soil"
+     },
+     {
+      "l": "a water tank on tall legs",
+      "a": "water, tank floor, ring beam, legs, foundation, soil; bars across the legs for the wind"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "think of this thing on its way to the ground: {l}",
+   "ask": "write each part that passes the load on, from top to bottom, and end with “soil” | draw an arrow at each step | circle the part where the most loads come together | write what would happen if this part were taken out | compare: {a} | now add wind from the side: which parts pass that on?",
+   "watch": [
+    {
+     "see": "you stop at the floor",
+     "means": "a floor is held up, too",
+     "next": "ask “and what holds that?” until you reach the soil"
+    },
+    {
+     "see": "you leave out the cables' ends",
+     "means": "a pulled cable needs something that holds it",
+     "next": "where is it tied?"
+    },
+    {
+     "see": "you draw one arrow for wind, straight down",
+     "means": "wind pushes sideways",
+     "next": "which part stops the frame from leaning?"
+    }
+   ],
+   "safety": "paper only; nobody loads, climbs or takes anything apart"
+  },
+  {
+   "id": "two-scales-of-paper",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "20",
+      "n": "8",
+      "d": "5",
+      "a": "left 8 × 15 ÷ 20 = 6 coins, right 2"
+     },
+     {
+      "s": "30",
+      "n": "9",
+      "d": "10",
+      "a": "left 9 × 20 ÷ 30 = 6 coins, right 3"
+     },
+     {
+      "s": "20",
+      "n": "10",
+      "d": "8",
+      "a": "left 10 × 12 ÷ 20 = 6 coins, right 4"
+     },
+     {
+      "s": "25",
+      "n": "10",
+      "d": "5",
+      "a": "left 10 × 20 ÷ 25 = 8 coins, right 2"
+     },
+     {
+      "s": "24",
+      "n": "6",
+      "d": "16",
+      "a": "left 6 × 8 ÷ 24 = 2 coins, right 4"
+     },
+     {
+      "s": "30",
+      "n": "10",
+      "d": "15",
+      "a": "middle: 5 and 5"
+     }
+    ]
+   },
+   "materials": "a stiff ruler of 30 cm, pencil, 10 equal coins, paper; a table",
+   "setup": "draw it first: a plank of {s} cm on two supports, and {n} coins {d} cm from the left one",
+   "ask": "reckon in coins what each support carries: load × distance to the other support ÷ span | check that both add up | a friend moves the load by 5 cm toward the right: reckon again | compare the first case: {a} | feel it: put the coins on one end of the ruler, lay both ends on your two forefingers just above the table, and compare the fingers",
+   "watch": [
+    {
+     "see": "your shares do not add up",
+     "means": "then a part of the load is lost",
+     "next": "reckon the second one again, from its own side"
+    },
+    {
+     "see": "you use the distance to the same support",
+     "means": "that gives the shares the wrong way round",
+     "next": "the nearer one must get more"
+    },
+    {
+     "see": "the fingers feel no difference",
+     "means": "a coin weighs only a few grams",
+     "next": "put all 10 coins at one end, and compare"
+    }
+   ],
+   "safety": "only coins on a ruler, a hand's width above the table; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  }
+ ],
+ "lines": {
+  "num.i1": "What does the left support carry? Tap one. Then tap the check mark.",
+  "num.i1.why": "3 m to the right one: 3 ÷ 4 of the load",
+  "num.i2": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i2.why": "the rest: 1,000 − 750",
+  "num.i3": "What does the left support carry? Tap one. Then tap the check mark.",
+  "num.i3.why": "3 ÷ 5 of 600",
+  "num.i4": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i4.why": "5 ÷ 6 of 900",
+  "num.i5": "What does the right support carry? Tap one. Then tap the check mark.",
+  "num.i5.why": "4 ÷ 10 of 400: the right one is farther away",
+  "num.i6": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i6.why": "half and half",
+  "num.i7": "What does the right support carry of it? Tap one. Then tap the check mark.",
+  "num.i7.why": "the whole load goes straight down",
+  "num.i8": "What does the right one carry? Tap one. Then tap the check mark.",
+  "num.i8.why": "500 − 320",
+  "num.i9": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i9.why": "(200 + 600) ÷ 2",
+  "num.i10": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i10.why": "3,000 in all, half to each",
+  "num.i11": "What does Ana carry? Tap one. Then tap the check mark.",
+  "num.i11.why": "1.5 ÷ 2 of 120",
+  "num.i12": "How can they share it half and half? Tap one. Then tap the check mark.",
+  "num.i12.why": "then both are 1 m away",
+  "num.i13": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i13.why": "the two sides mirror each other",
+  "num.i14": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i14.why": "200 ÷ 100",
+  "num.i15": "How large is the pressure? Tap one. Then tap the check mark.",
+  "num.i15.why": "200 ÷ 400",
+  "num.i16": "What does the scale show? Tap one. Then tap the check mark.",
+  "num.i16.why": "the load is the same, only spread",
+  "num.i17": "How large is the pressure with snowshoes? Tap one. Then tap the check mark.",
+  "num.i17.why": "600 ÷ 2,400",
+  "num.i18": "How many times smaller is the pressure with snowshoes? Tap one. Then tap the check mark.",
+  "num.i18.why": "2,400 ÷ 300",
+  "num.i19": "What holds up the posts? Tap one. Then tap the check mark.",
+  "num.i19.why": "the path ends in the ground",
+  "num.i20": "Think of the load path. Tap one. Then tap the check mark.",
+  "num.i20.why": "each floor adds its load on the way down",
+  "num.i21": "What must be answered first? Tap one. Then tap the check mark.",
+  "num.i21.why": "the path may not be cut",
+  "num.i22": "What changes? Tap one. Then tap the check mark.",
+  "num.i22.why": "the same weight, nearer to the supports",
+  "num.i23": "What stays the same? Tap one. Then tap the check mark.",
+  "num.i23.why": "the ends still carry all the books",
+  "num.i24": "Where does it bend most? Tap one. Then tap the check mark.",
+  "num.i24.why": "an even load does not bend it evenly",
+  "num.i25": "Is the place good? Tap one. Then tap the check mark.",
+  "num.i25.why": "the nearer support takes the larger share",
+  "num.i26": "How does this push get to the ground? Tap one. Then tap the check mark.",
+  "num.i26.why": "without a path sideways the barn would lean over",
+  "num.i27": "What helps without changing the load? Tap one. Then tap the check mark.",
+  "num.i27.why": "more area, less pressure",
+  "num.i28": "How large is the load with the beam? Tap one. Then tap the check mark.",
+  "num.i28.why": "all shares together",
+  "num.i29": "Where is the load? Tap one. Then tap the check mark.",
+  "num.i29.why": "the nearer one shows more",
+  "num.i30": "How large is the pressure under each wheel, if they share alike? Tap one. Then tap the check mark.",
+  "num.i30.why": "1,000 N on 2 cm²",
+  "num.i31": "What do the cups change? Tap one. Then tap the check mark.",
+  "num.i31.why": "a wider foot spreads the same load",
+  "sup": "A light plank lies on two supports, 4 m apart. Which one carries more? Tap one. Then tap the check mark.",
+  "sup.l": "the load is nearer to the left support",
+  "sup.r": "the load is nearer to the right support",
+  "sup.e": "the load sits evenly between the two",
+  "sup.r1": "1 m to the left, 3 m to the right",
+  "sup.r2": "then it is only 1 m from the left end",
+  "sup.r3": "1.5 m against 2.5 m",
+  "sup.r4": "both on the left half",
+  "sup.r5": "just left of the middle, which is at 2 m",
+  "sup.r6": "the heavier one decides",
+  "sup.r7": "their middle is at 1.83 m",
+  "sup.r8": "now nearer to the left",
+  "sup.r9": "its middle is 1 m from the left",
+  "sup.r10": "there all of it goes",
+  "sup.r11": "1 m against 3 m",
+  "sup.r12": "past the middle: 1.5 m to the right end",
+  "sup.r13": "only 1 m to the right",
+  "sup.r14": "their middle is at 2.5 m",
+  "sup.r15": "just right of the middle",
+  "sup.r16": "the heavier one decides",
+  "sup.r17": "their middle is at 2.33 m",
+  "sup.r18": "now nearer to the right",
+  "sup.r19": "its middle is 3 m from the left",
+  "sup.r20": "almost all goes there",
+  "sup.r21": "that is the middle",
+  "sup.r22": "its middle is the middle of the span",
+  "sup.r23": "mirror images",
+  "sup.r24": "their middle is at 2 m",
+  "sup.r25": "the plank's middle is the middle",
+  "sup.r26": "the pipe's middle is at 2 m",
+  "sup.r27": "their middle is at 2 m",
+  "sup.r28": "spread evenly",
+  "sup.r29": "60 N on each side, equally far out",
+  "sup.r30": "their middle is at 2 m"
+ },
+ "jobs": {
+  "number": "who-carries-what",
+  "find the error": "two-scales-of-paper",
+  "new place": "follow-the-load"
+ },
+ "left_out": {
+  "how much a beam sags": "beam-strength-analysis",
+  "walking or lying on ice": "no lesson for this; see the report"
+ },
+ "sources": [
+  "https://en.wikibooks.org/wiki/Strength_of_Materials/Loading_of_Beams",
+  "https://www.omnicalculator.com/construction/beam-load",
+  "https://basc.pnnl.gov/resource-guides/continuous-load-path-provided-connections-roof-through-wall-foundation",
+  "https://en.wikipedia.org/wiki/Snowshoe"
+ ]
+}

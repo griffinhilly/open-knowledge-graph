@@ -1,0 +1,235 @@
+{
+ "title": "Gear ratios",
+ "intro": "You are learning how two gears trade speed for turning force. You work out ratios, turns and torque.",
+ "errors": {
+  "turns-ratio-round": {
+   "means": "You may have turned the ratio upside down, or multiplied where you divide.",
+   "next": "Put the driven teeth on top. A ratio above 1 means fewer turns and more torque."
+  },
+  "adds-the-teeth": {
+   "means": "You may have added or subtracted teeth.",
+   "next": "What counts is how many times as many. Divide."
+  },
+  "big-means-fast": {
+   "means": "You may be giving the big gear more turns.",
+   "next": "The same number of teeth pass. Ask which gear needs more for one round."
+  },
+  "gets-more-of-both": {
+   "means": "You may be letting speed and torque grow together, or changing only one of them.",
+   "next": "If one is three times as large, the other must be a third."
+  },
+  "counts-the-idler": {
+   "means": "You may be letting a gear in between change the ratio.",
+   "next": "Leave it out and compare the first and the last."
+  },
+  "adds-the-ratios": {
+   "means": "You may have added the ratios of two pairs.",
+   "next": "The second pair works on what the first gives. Multiply."
+  },
+  "misses-the-way": {
+   "means": "You may have the direction wrong.",
+   "next": "Draw an arrow on each gear. Each meeting of teeth turns it round."
+  },
+  "tell-as-slow": {
+   "means": "Big numbers can make a pair seem slower and stronger.",
+   "next": "Ask which gear is turned from outside, and which has more teeth."
+  },
+  "tell-as-fast": {
+   "means": "A small gear in the list can make a train seem faster.",
+   "next": "Count the teeth of the last gear."
+  },
+  "tell-as-same": {
+   "means": "Gears in the middle or matching numbers can seem to cancel.",
+   "next": "Compare the first and the last gear only."
+  }
+ },
+ "tasks": {
+  "teeth-turns-torque": {
+   "title": "Teeth, turns and torque",
+   "about": "This checks that you can work out ratios, turns, torque and the way of turning."
+  },
+  "twice-the-teeth": {
+   "title": "Twice the teeth",
+   "about": "This checks that you can work with two amounts where one falls as the other grows."
+  },
+  "what-does-this-pair-do": {
+   "title": "What does this pair do?",
+   "about": "This checks that you can tell slower, faster and equal gear trains apart."
+  },
+  "gears-for-the-job": {
+   "title": "Gears for the job",
+   "materials": "Paper and pencil.",
+   "setup": "You have two gears each of 10, 15, 20, 30, 40 and 60 teeth.\nThe job: {j}.",
+   "say": "1. Does it need more speed or more torque?\n2. Choose two gears, and say which one drives.\n3. Work out ratio, speed and torque.\n4. Draw both as circles with their teeth and an arrow for each way of turning.\n5. Compare one answer:\n{a}.\n6. What does your choice give up?",
+   "watch": [
+    {
+     "see": "If you put the big gear on the motor to make it stronger:",
+     "means": "That makes it faster and weaker.",
+     "next": "Let the small gear drive when you want torque."
+    },
+    {
+     "see": "If you forget the direction:",
+     "means": "Meshing gears turn opposite ways.",
+     "next": "Draw the arrows first."
+    },
+    {
+     "see": "If no single pair fits:",
+     "means": "Some jobs need two pairs.",
+     "next": "Multiply two ratios."
+    }
+   ],
+   "safety": "Use paper only. Nobody turns a real motor, chain or bike wheel with fingers near it.",
+   "values": {
+    "a motor turns 600 times a minute, a fan for a doll's house should turn 1,200 times": "a motor turns 600 times a minute, and a doll’s house fan should turn 1,200 times",
+    "a motor turns 600 times a minute, a toy crane should turn its drum 100 times": "a motor turns 600 times a minute, and a toy crane drum should turn 100 times",
+    "a hand crank makes 60 turns a minute, a mixer should make 180": "a hand crank makes 60 turns a minute, and a mixer should make 180",
+    "a motor with a torque of 2 newton meters should give 8": "a motor with a torque of 2 newton meters should give 8",
+    "a sign should turn as fast as the motor, but the other way round": "a sign should turn as fast as the motor, but the other way round",
+    "a motor turns 1,200 times a minute, a display should turn 100 times": "a motor turns 1,200 times a minute, and a display should turn 100 times",
+    "20 drive 10 (or 40 drive 20, or 60 drive 30): ratio 0.5; half the torque": "20 drive 10 (or 40 drive 20, or 60 drive 30). Ratio 0.5, half the torque",
+    "10 drive 60: ratio 6; six times the torque, less friction": "10 drive 60. Ratio 6, six times the torque, less friction",
+    "30 drive 10 (or 60 drive 20): ratio one third; three times the speed, a third of the torque": "30 drive 10 (or 60 drive 20). Ratio one third: three times the speed, a third of the torque",
+    "10 drive 40 (or 15 drive 60): ratio 4; a quarter of the speed": "10 drive 40 (or 15 drive 60). Ratio 4, a quarter of the speed",
+    "20 drive 20, or any other equal pair: ratio 1, and gears that mesh turn opposite ways": "20 drive 20, or any other equal pair. Ratio 1, and meshing gears turn opposite ways",
+    "no single pair does it; two pairs: 10 drive 30, then on the same shaft 15 drive 60: 3 × 4 = 12": "No single pair does it. Use two: 10 drive 30, then on the same shaft 15 drive 60, so 3 × 4 = 12"
+   }
+  },
+  "mend-the-gear-sum": {
+   "title": "Mend the gear sum",
+   "materials": "Paper and pencil.",
+   "setup": "A worked answer:\n{x}\nOne step is wrong.",
+   "say": "1. Find the wrong step and say why it is wrong.\n2. Write the right one.\n3. Compare:\n{e}.\n4. Check with teeth: do as many teeth pass on both sides?\n5. Write a hint for the person, with no number in it.",
+   "watch": [
+    {
+     "see": "If you only write the right number:",
+     "means": "The person learns little from that.",
+     "next": "Say what the wrong step did."
+    },
+    {
+     "see": "If you think the first line must be wrong:",
+     "means": "Here it is often right.",
+     "next": "Check line by line."
+    },
+    {
+     "see": "If your check with teeth does not come out even:",
+     "means": "Teeth × turns must be equal on both sides.",
+     "next": "Write teeth × turns for each gear."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "the ratio is right; the driven gear turns a third as fast": "The ratio is right, but the driven gear turns a third as fast",
+    "the second pair works on what the first one gives: 3 × 5 = 15": "The second pair works on what the first one gives: 3 × 5 = 15",
+    "multiply: 4 × 0.5 = 2, the same as 20 ÷ 10": "Multiply: 4 × 0.5 = 2, the same as 20 ÷ 10",
+    "the torque falls to a quarter, for torque × speed stays the same": "The torque falls to a quarter, because torque × speed stays the same",
+    "the ratio is 2, so the wheel turns 40 times": "The ratio is 2, so the wheel turns 40 times",
+    "each meeting turns it round: clockwise, counter, clockwise, counter": "Each meeting turns it round: clockwise, counterclockwise, clockwise, counterclockwise"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i1.why": "Driven ÷ driving is 48 ÷ 12 = 4.",
+  "num.i2": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i2.why": "Driven ÷ driving is 60 ÷ 20 = 3.",
+  "num.i3": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i3.why": "15 ÷ 30 = 0.5, below 1, so it turns faster.",
+  "num.i4": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i4.why": "Driven ÷ driving is 10 ÷ 40 = 0.25.",
+  "num.i5": "What is the gear ratio? Tap one. Then tap the check mark.",
+  "num.i5.why": "Driven ÷ driving is 40 ÷ 16 = 2.5.",
+  "num.i6": "How often does the driven gear turn? Tap one. Then tap the check mark.",
+  "num.i6.why": "A ratio of 3 means 12 ÷ 3 = 4 turns.",
+  "num.i7": "How often does the driven gear turn each minute? Tap one. Then tap the check mark.",
+  "num.i7.why": "A ratio of 5 means 100 ÷ 5 = 20 turns.",
+  "num.i8": "How often does the driven gear turn? Tap one. Then tap the check mark.",
+  "num.i8.why": "Turns ÷ ratio is 10 ÷ 0.5 = 20.",
+  "num.i9": "How often does the large one turn? Tap one. Then tap the check mark.",
+  "num.i9.why": "15 × 10 = 150 teeth pass, and 150 ÷ 50 = 3.",
+  "num.i10": "How often does the small one turn? Tap one. Then tap the check mark.",
+  "num.i10.why": "2 × 24 = 48 teeth pass, and 48 ÷ 8 = 6.",
+  "num.i11": "What torque does the driven gear have? Tap one. Then tap the check mark.",
+  "num.i11.why": "Torque grows 4 times: 2 × 4 = 8, at a quarter of the speed.",
+  "num.i12": "What torque does the driven gear have? Tap one. Then tap the check mark.",
+  "num.i12.why": "Torque is 6 × 0.5 = 3, and the speed doubles.",
+  "num.i13": "What happens to the speed? Tap one. Then tap the check mark.",
+  "num.i13.why": "Torque × speed stays the same, so speed falls to a third.",
+  "num.i14": "What happens to the torque? Tap one. Then tap the check mark.",
+  "num.i14.why": "Ten times the speed leaves a tenth of the torque.",
+  "num.i15": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i15.why": "Ratios of pairs multiply: 3 × 4 = 12.",
+  "num.i16": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i16.why": "Ratios of pairs multiply: 5 × 2 = 10.",
+  "num.i17": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i17.why": "Ratios of pairs multiply: 2 × 2 × 2 = 8.",
+  "num.i18": "How often does the last gear turn each minute? Tap one. Then tap the check mark.",
+  "num.i18.why": "4 × 5 = 20, and 1,200 ÷ 20 = 60.",
+  "num.i19": "What is the ratio from first to last? Tap one. Then tap the check mark.",
+  "num.i19.why": "The middle gear does not count, and 20 ÷ 10 = 2.",
+  "num.i20": "What is the ratio from first to last? Tap one. Then tap the check mark.",
+  "num.i20.why": "The middle gear does not count, and 36 ÷ 12 = 3.",
+  "num.i21": "Which ratio does it need? Tap one. Then tap the check mark.",
+  "num.i21.why": "900 ÷ 300 = 3 turns in for one turn out.",
+  "num.i22": "How many teeth does the driven gear need? Tap one. Then tap the check mark.",
+  "num.i22.why": "Driven teeth are ratio times driving teeth: 12 × 5 = 60.",
+  "num.i23": "How many teeth does the driving gear need? Tap one. Then tap the check mark.",
+  "num.i23.why": "Driving teeth are driven teeth ÷ ratio: 45 ÷ 3 = 15.",
+  "num.i24": "How often does the wheel turn for one turn of the pedals? Tap one. Then tap the check mark.",
+  "num.i24.why": "44 teeth pass for each pedal turn, and 44 ÷ 11 = 4.",
+  "num.i25": "What is the gear ratio, driven ÷ driving? Tap one. Then tap the check mark.",
+  "num.i25.why": "Driven ÷ driving is 11 ÷ 44 = 0.25.",
+  "num.i26": "How often does the wheel turn for one turn of the pedals? Tap one. Then tap the check mark.",
+  "num.i26.why": "The same number of teeth is in front and behind.",
+  "num.i27": "What does the second one do? Tap one. Then tap the check mark.",
+  "num.i27.why": "Meshing gears turn opposite ways, and 45 ÷ 15 = 3.",
+  "num.i28": "Which way does the third one turn? Tap one. Then tap the check mark.",
+  "num.i28.why": "Turned round twice is the same way as before.",
+  "num.i29": "Which way does the second one turn? Tap one. Then tap the check mark.",
+  "num.i29.why": "The belt keeps the same way of turning.",
+  "num.i30": "What explains the gap best? Tap one. Then tap the check mark.",
+  "num.i30.why": "Real gears rub, so a little less comes out.",
+  "num.i31": "Which ratio leads from the minute hand to the hour hand? Tap one. Then tap the check mark.",
+  "num.i31.why": "Twelve turns become one, so the ratio is 12.",
+  "num.i32": "What is the ratio of the whole train? Tap one. Then tap the check mark.",
+  "num.i32.why": "The pairs give 40 ÷ 10 = 4 and 36 ÷ 12 = 3, so 4 × 3 = 12.",
+  "way": "The first gear is turned from outside. What does the last gear do, compared with the first? Tap one. Then tap the check mark.",
+  "way.s": "the driven gear has more teeth",
+  "way.f": "the driven gear has fewer teeth",
+  "way.e": "the first and the last gear have as many teeth",
+  "way.r1": "36 ÷ 12 = 3, so it turns at a third of the speed.",
+  "way.r2": "45 ÷ 9 = 5, so it turns at a fifth of the speed.",
+  "way.r3": "25 ÷ 20 = 1.25, so it turns a little slower.",
+  "way.r4": "30 ÷ 10 = 3, and the middle gear does not count.",
+  "way.r5": "24 ÷ 16 = 1.5, and the middle gear does not count.",
+  "way.r6": "33 ÷ 22 = 1.5, which is more than 1.",
+  "way.r7": "The ratio 2.4 is more than 1.",
+  "way.r8": "4 × 0.5 = 2, which is more than 1.",
+  "way.r9": "1.5 × 2 = 3, which is more than 1.",
+  "way.r10": "Half as many turns means half the speed.",
+  "way.r11": "12 ÷ 36 is one third, so it turns three times as fast.",
+  "way.r12": "10 ÷ 50 = 0.2, so it turns five times as fast.",
+  "way.r13": "20 ÷ 25 = 0.8, so it turns a little faster.",
+  "way.r14": "15 ÷ 30 = 0.5, and the middle gear does not count.",
+  "way.r15": "16 ÷ 24 is below 1, and the middle gear does not count.",
+  "way.r16": "16 ÷ 48 is below 1, so it turns faster.",
+  "way.r17": "The ratio 0.6 is less than 1.",
+  "way.r18": "0.5 × 0.8 = 0.4, which is less than 1.",
+  "way.r19": "0.25 × 2 = 0.5, which is less than 1.",
+  "way.r20": "Three times as many turns means three times the speed.",
+  "way.r21": "18 ÷ 18 = 1, so the speed stays.",
+  "way.r22": "20 ÷ 20 = 1, and the middle gear does not count.",
+  "way.r23": "14 ÷ 14 = 1, and the middle gear does not count.",
+  "way.r24": "32 ÷ 32 = 1, since only first and last count.",
+  "way.r25": "26 ÷ 26 = 1, so the speed stays.",
+  "way.r26": "A ratio of 1 gives one turn for one turn.",
+  "way.r27": "2 × 0.5 = 1, so the speed stays.",
+  "way.r28": "4 × 0.25 = 1, so the speed stays.",
+  "way.r29": "0.2 × 5 = 1, so the speed stays.",
+  "way.r30": "The way of turning does not change the speed."
+ },
+ "words": {
+  "Counterclockwise, three times as slow": "Counterclockwise, three times slower",
+  "Clockwise, three times as slow": "Clockwise, three times slower",
+  "Counterclockwise, three times as fast": "Counterclockwise, three times faster"
+ }
+}

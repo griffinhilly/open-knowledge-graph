@@ -1,0 +1,902 @@
+{
+ "topic": "pneumatic-systems-engineering",
+ "learner": "self",
+ "understand": {
+  "what": "pneumatic systems push with air under pressure; force = pressure × area, as with oil",
+  "springy": "air can be squeezed together, so it gives way like a spring: gentle and fast, but not exact",
+  "boyle": "at the same temperature: half the space, twice the pressure (absolute pressure × volume stays the same)",
+  "choose": "air: quick, light, clean moves, many times a day; oil: large forces, slow and exact, holding a load",
+  "cost": "compressed air is dear: much of the energy becomes warmth at the compressor; a leak costs money day and night",
+  "parts": "compressor, tank, dryer and filter, valve, cylinder; used air goes out into the room",
+  "danger": "compressed air is no toy: it can hurt eyes and ears and enter the body; never point it at anybody; a full tank or a tight balloon stores energy"
+ },
+ "can": {
+  "force": {
+   "claim": "produce",
+   "does": "reckons force, pressure and volume"
+  },
+  "boyle": {
+   "claim": "produce",
+   "does": "uses “half the space, twice the pressure”"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "tells whether air or oil suits a job, or either"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "compares a springy and a stiff push with a sponge and a book"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "chooses a drive for a machine and mends claims"
+  }
+ },
+ "errors": {
+  "air-is-like-oil": {
+   "looks": "expects air to hold a place exactly",
+   "suggests": "air gives way when the load changes",
+   "next": "what does a sponge do?"
+  },
+  "air-is-free": {
+   "looks": "thinks compressed air costs nothing",
+   "suggests": "the compressor needs much electricity",
+   "next": "who pays for the pressure?"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "adds or subtracts with pressure and volume",
+   "suggests": "half the space means double the pressure",
+   "next": "what stays the same: the product"
+  },
+  "turns-it-round": {
+   "looks": "divides where it should multiply",
+   "suggests": "force = pressure × area",
+   "next": "check the units"
+  },
+  "air-is-harmless": {
+   "looks": "takes compressed air for a breeze",
+   "suggests": "it can enter the body and throw bits into eyes",
+   "next": "what is the pressure doing when it gets out?"
+  },
+  "tell-as-air": {
+   "looks": "puts it under air, wrongly",
+   "suggests": "this needs great force or an exact hold, or both would do",
+   "next": "would a sponge be good enough?"
+  },
+  "tell-as-oil": {
+   "looks": "puts it under oil, wrongly",
+   "suggests": "this is light and quick, or both would do",
+   "next": "is there a great load to hold exactly?"
+  },
+  "tell-as-either": {
+   "looks": "puts it under both, wrongly",
+   "suggests": "here one of the two is clearly better",
+   "next": "what would go wrong with the other one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "push-with-air",
+   "can": "force",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cylinder has a piston of 20 cm². The air presses with 60 N per cm².",
+      "a": "1,200 N",
+      "no": {
+       "3 N": "turns-it-round",
+       "12,000 N": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A piston has 5 cm². The air presses with 50 N per cm².",
+      "a": "250 N",
+      "no": {
+       "10 N": "turns-it-round",
+       "55 N": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A gripper needs 120 N. The air presses with 40 N per cm².",
+      "a": "3 cm²",
+      "no": {
+       "4,800 cm²": "turns-it-round",
+       "0.33 cm²": "turns-it-round"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Air in a closed cylinder: 2 bar, 600 cm³. It is squeezed to 300 cm³, at the same temperature. (Bars count from empty space.)",
+      "a": "4 bar",
+      "no": {
+       "1 bar": "turns-it-round",
+       "302 bar": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Air: 1 bar, 800 cm³. It is squeezed to 200 cm³, at the same temperature.",
+      "a": "4 bar",
+      "no": {
+       "0.25 bar": "turns-it-round",
+       "7 bar": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Air: 6 bar, 100 cm³. It spreads out to 300 cm³, at the same temperature.",
+      "a": "2 bar",
+      "no": {
+       "18 bar": "turns-it-round",
+       "3 bar": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Air: 1 bar, 500 cm³. The pressure rises to 5 bar, at the same temperature.",
+      "a": "100 cm³",
+      "no": {
+       "2,500 cm³": "turns-it-round",
+       "495 cm³": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Oil fills a cylinder. The push on it doubles.",
+      "a": "Hardly at all",
+      "no": {
+       "It takes half the space": "air-is-like-oil",
+       "It takes twice the space": "turns-it-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Air fills a closed cylinder. The push on its piston gets larger.",
+      "a": "It sinks in and then holds",
+      "no": {
+       "It stays exactly where it was": "air-is-like-oil",
+       "It flies out at the top": "turns-it-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A lift must stop at a mark and stay there while boxes are loaded onto it.",
+      "a": "It sinks a little with each box",
+      "no": {
+       "It can never lift a box at all": "turns-it-round",
+       "It leaves drops of oil on them": "air-is-like-oil"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A box of cookies gets a light push off the belt, 60 times a minute.",
+      "a": "It is quick, light and clean",
+      "no": {
+       "It holds a place most exactly": "air-is-like-oil",
+       "It costs nothing at all to use": "air-is-free"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Air is everywhere, so compressed air is free.”",
+      "a": "The electricity for the compressor",
+      "no": {
+       "The price of the air in the hall": "air-is-free",
+       "Nothing, it is right": "air-is-free"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Of 100 units of electricity, 12 arrive as work at an air tool.",
+      "a": "88",
+      "no": {
+       "12": "turns-it-round",
+       "112": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Of 100 units of electricity, 12 arrive as work at an air tool.",
+      "a": "Must this job be done with air?",
+      "no": {
+       "Can the air be made for free?": "air-is-free",
+       "Can air pass on more than 100?": "air-is-free"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A leak hisses all year. It costs 2 dollars a day.",
+      "a": "730 dollars",
+      "no": {
+       "182 dollars": "turns-it-round",
+       "nothing, for air is free": "air-is-free"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A works uses 1,000 units of air a day; 250 of them get lost through leaks.",
+      "a": "25 percent",
+      "no": {
+       "40 percent": "turns-it-round",
+       "75 percent": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A worker wants to blow dust off a shirt with compressed air.",
+      "a": "Never, it can hurt eyes, ears and body",
+      "no": {
+       "Yes, for it is only air": "air-is-harmless",
+       "Yes, if the worker is quick about it": "air-is-harmless"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Somebody at a gas station points the air hose at a friend, for fun.",
+      "a": "Say stop, step away, tell a grown-up",
+      "no": {
+       "Laugh, since air is soft": "air-is-harmless",
+       "Hold a hand in front of it": "air-is-harmless"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Compressed air was blown at somebody's skin. There is only a small mark, and it swells.",
+      "a": "Emergency room at once, or 911",
+      "no": {
+       "Wait until tomorrow and look again": "air-is-harmless",
+       "Press the air out by hand": "air-is-harmless"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A dentist's drill is driven by air.",
+      "a": "A tiny air wheel turns very fast",
+      "no": {
+       "Air makes no sound at all": "air-is-harmless",
+       "Air pushes harder than oil": "air-is-like-oil"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Why does a bus brake with air, with springs that brake when the air is gone?",
+      "a": "A leak stops the bus by itself",
+      "no": {
+       "A leak makes the bus go faster": "air-is-like-oil",
+       "A leak costs nothing on a bus": "air-is-free"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Air comes out of the compressor warm and damp.",
+      "a": "Water would rust valves and pipes",
+      "no": {
+       "Dry air costs less to squeeze": "air-is-free",
+       "Dry air can be squeezed no more": "air-is-like-oil"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A robot hand picks up eggs.",
+      "a": "It holds without crushing",
+      "no": {
+       "It keeps its place to a hair": "air-is-like-oil",
+       "It pushes harder than oil": "air-is-like-oil"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A digger must hold a rock of two tonnes still in the air.",
+      "a": "The arm would bounce and sink",
+      "no": {
+       "Air would blow the rock away": "air-is-harmless",
+       "Air is too expensive to buy": "air-is-free"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A tank is full of air at high pressure. It hisses at a crack.",
+      "a": "Move far away and call for help",
+      "no": {
+       "Put a hand on the crack": "air-is-harmless",
+       "Hit it to close the crack": "air-is-harmless"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A valve is opened a little and then wide.",
+      "a": "It moves faster",
+      "no": {
+       "It gets a larger area": "turns-it-round",
+       "It gets much colder oil": "air-is-like-oil"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two pistons get the same air. One has 10 cm², one 40 cm².",
+      "a": "4",
+      "no": {
+       "30": "adds-instead-of-multiplying",
+       "0.25": "turns-it-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A piston of 30 cm² must push with 900 N.",
+      "a": "30 N per cm²",
+      "no": {
+       "27,000 N per cm²": "turns-it-round",
+       "870 N per cm²": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A plan says: air for a press with 500,000 N. The air has 60 N per cm².",
+      "a": "about 8,300 cm²",
+      "no": {
+       "about 830 cm²": "turns-it-round",
+       "about 120 cm²": "turns-it-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Dust is to be blown off a machine. The air may have only a low pressure, and a shield and goggles are needed.",
+      "a": "trained workers",
+      "no": {
+       "anybody who is near": "air-is-harmless",
+       "nobody, it is forbidden": "air-is-free"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "squeeze-the-air",
+   "can": "boyle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "air-or-oil",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "drv",
+    "groups": {
+     "a": "air",
+     "o": "oil",
+     "e": "either would do"
+    },
+    "items": [
+     {
+      "t": "Push light boxes off a belt, 80 times a minute.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Close a gripper round a soft fruit.",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Open the doors of a bus, with a little give if somebody stands there.",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Pack chocolate where no drop of oil may fall.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Blow up a cushion under a wheel, to swallow bumps.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Spin a tiny drill very fast.",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Stamp a date on 5,000 light cards an hour.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Send a small tube of papers through a pipe.",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Lift paper sheets one by one with a sucking cup.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Shoot nails into wood, one short blow each time, by a trained worker.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "o": "tell-as-oil",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Hold up the bucket of a digger with a tonne of rock.",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Press a car door out of steel sheet.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Raise a car in a workshop and keep it at the same height.",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Steer the heavy wheels of a tractor to an exact angle.",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Tilt the bed of a loaded dump truck slowly.",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Move the flaps on a large airplane's wing.",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Bend a steel beam in a bench.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Lift a ship's heavy hatch and stop halfway.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Split thick logs with a wedge.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "Dig a tunnel with a machine that pushes forward by millimeters.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "a": "tell-as-air",
+       "e": "tell-as-either"
+      }
+     },
+     {
+      "t": "The force is pressure times area.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "A larger piston gives a larger force.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "A valve decides which way the piston goes.",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "Hoses may run round corners.",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "The pump or compressor needs energy.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "A leak makes the machine weaker.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "A worker needs training before a repair.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "The pressure is let off before anybody opens a hose.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "A gauge shows the pressure.",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     },
+     {
+      "t": "More force is paid for with less way.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "a": "tell-as-air",
+       "o": "tell-as-oil"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sponge-against-book",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "20",
+      "s": "5",
+      "a": "the sponge sinks with each load and comes back; the book does not move"
+     },
+     {
+      "n": "30",
+      "s": "10",
+      "a": "the first ten press the sponge more than the last ten: like air, it gets stiffer"
+     },
+     {
+      "n": "16",
+      "s": "4",
+      "a": "pile them on one side: the card tilts; with air, a lift would tilt, too"
+     },
+     {
+      "n": "24",
+      "s": "6",
+      "a": "now hold the card at one height while you add coins: you have to push from below: a machine with air needs a sensor for that"
+     },
+     {
+      "n": "12",
+      "s": "3",
+      "a": "with a soft, thin sponge it is soon flat: air at low pressure does the same"
+     }
+    ]
+   },
+   "materials": "a dry kitchen sponge, a book of about the same height, a ruler, {n} equal coins, a flat card, paper; a table",
+   "setup": "lay the sponge and the book side by side | put the card on the sponge | the sponge plays the air, the book plays the oil",
+   "ask": "measure the height of the card without coins | add {s} coins at a time and measure again | draw a line: coins across, height upward | do the same on the book | take the coins off: what does each one do? | compare: {a} | for which job would you want the sponge?",
+   "watch": [
+    {
+     "see": "the sponge does not come back all the way",
+     "means": "sponge creeps; real air does not",
+     "next": "note it: a model is like the thing, not the same"
+    },
+    {
+     "see": "you say the sponge is the bad one",
+     "means": "it treats an egg better",
+     "next": "name a job where giving way helps"
+    },
+    {
+     "see": "you want to try it with a pump, a syringe or a can of air",
+     "means": "these can hurt eyes and ears",
+     "next": "the sponge shows all that you need"
+    }
+   ],
+   "safety": "sponge, book and coins only; no air under pressure; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "pick-the-drive",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "“We push 90 light cartons a minute off a belt.”",
+      "a": "air, or a small motor; ask for the weight and the price of the air"
+     },
+     {
+      "j": "“We press olive oil with a force of 300,000 N.”",
+      "a": "oil in the cylinder, or a motor with a screw; food needs a safe kind of oil"
+     },
+     {
+      "j": "“A fan has to run day and night.”",
+      "a": "an electric motor: air would waste most of the energy"
+     },
+     {
+      "j": "“A robot hand holds tomatoes.”",
+      "a": "air: it gives way; ask how heavy the largest one is"
+     },
+     {
+      "j": "“A platform must stay at the same height while people walk on it.”",
+      "a": "oil or a screw with a motor; air would sink and bounce"
+     },
+     {
+      "j": "“We have air pipes in the hall, so let us do everything with air.”",
+      "a": "having it is no reason: each use of air costs much electricity, and leaks do, too"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a factory asks: {j}",
+   "ask": "air, oil or an electric motor? | give two reasons, one with a number that you would ask for | say what the choice costs | compare: {a} | write one safety rule for the people who work beside it",
+   "watch": [
+    {
+     "see": "you choose by force alone",
+     "means": "speed, cleanness and exact places count, too",
+     "next": "write the need first"
+    },
+    {
+     "see": "you say that air is free",
+     "means": "the compressor is on the electricity bill",
+     "next": "about 10 to 15 percent may arrive as work"
+    },
+    {
+     "see": "you forget what happens when the pressure is gone",
+     "means": "a load can fall",
+     "next": "what holds it then?"
+    }
+   ],
+   "safety": "paper only; nobody plays with compressed air, not at a gas station either: never point it at a body, never at skin, eyes, ears or mouth"
+  }
+ ],
+ "lines": {
+  "num.i1": "How large is the force? Tap one. Then tap the check mark.",
+  "num.i1.why": "60 × 20",
+  "num.i2": "How large is the force? Tap one. Then tap the check mark.",
+  "num.i2.why": "50 × 5",
+  "num.i3": "How large must the piston be? Tap one. Then tap the check mark.",
+  "num.i3.why": "120 ÷ 40",
+  "num.i4": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i4.why": "half the space, twice the pressure",
+  "num.i5": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i5.why": "a quarter of the space",
+  "num.i6": "What is the pressure now? Tap one. Then tap the check mark.",
+  "num.i6.why": "three times the space, a third of the pressure",
+  "num.i7": "How much space does it take now? Tap one. Then tap the check mark.",
+  "num.i7.why": "five times the pressure, a fifth of the space",
+  "num.i8": "How much smaller does the oil get? Tap one. Then tap the check mark.",
+  "num.i8.why": "a liquid can hardly be squeezed",
+  "num.i9": "What does the piston do? Tap one. Then tap the check mark.",
+  "num.i9.why": "air gives way until its pressure is high enough",
+  "num.i10": "What is the trouble with air? Tap one. Then tap the check mark.",
+  "num.i10.why": "more load squeezes the air together",
+  "num.i11": "Why is air good here? Tap one. Then tap the check mark.",
+  "num.i11.why": "used air just goes out into the room",
+  "num.i12": "What is missing? Tap one. Then tap the check mark.",
+  "num.i12.why": "squeezing air takes work, and much of it becomes warmth",
+  "num.i13": "How many became something else, mostly warmth? Tap one. Then tap the check mark.",
+  "num.i13.why": "100 − 12",
+  "num.i14": "An electric motor passes on 85 of 100. What should an engineer ask? Tap one. Then tap the check mark.",
+  "num.i14.why": "often a motor does it with far less energy",
+  "num.i15": "What does it cost in a year of 365 days? Tap one. Then tap the check mark.",
+  "num.i15.why": "2 × 365",
+  "num.i16": "What share is lost? Tap one. Then tap the check mark.",
+  "num.i16.why": "250 ÷ 1,000",
+  "num.i17": "What is right? Tap one. Then tap the check mark.",
+  "num.i17.why": "use a brush; compressed air never goes near a body",
+  "num.i18": "What do you do? Tap one. Then tap the check mark.",
+  "num.i18.why": "anybody hit and hurt by the air: emergency room at once, or 911",
+  "num.i19": "What now? Tap one. Then tap the check mark.",
+  "num.i19.why": "air under the skin is an emergency, however small the mark",
+  "num.i20": "Why? Tap one. Then tap the check mark.",
+  "num.i20.why": "small and light in the hand, with no oil in the mouth",
+  "num.i21": "Think of a leak. Tap one. Then tap the check mark.",
+  "num.i21.why": "the air holds the springs back; without it they brake",
+  "num.i22": "Why is a dryer built in? Tap one. Then tap the check mark.",
+  "num.i22.why": "water and metal do not go well together",
+  "num.i23": "Why is the give of air an advantage? Tap one. Then tap the check mark.",
+  "num.i23.why": "a springy push adapts itself",
+  "num.i24": "Why not with air? Tap one. Then tap the check mark.",
+  "num.i24.why": "oil hardly gives way, air does",
+  "num.i25": "What do people nearby do? Tap one. Then tap the check mark.",
+  "num.i25.why": "a tank that bursts throws out all its energy at once",
+  "num.i26": "What changes at the piston? Tap one. Then tap the check mark.",
+  "num.i26.why": "more air flows in each second",
+  "num.i27": "How many times as strong is the second push? Tap one. Then tap the check mark.",
+  "num.i27.why": "four times the area",
+  "num.i28": "Which pressure does it need? Tap one. Then tap the check mark.",
+  "num.i28.why": "900 ÷ 30",
+  "num.i29": "How large would the piston be? Tap one. Then tap the check mark.",
+  "num.i29.why": "500,000 ÷ 60: as large as a table; oil has far more pressure",
+  "num.i30": "Who does that? Tap one. Then tap the check mark.",
+  "num.i30.why": "US rules allow less than 30 psi, with a guard and protective equipment",
+  "drv": "What suits this job better, air or oil under pressure? Tap one. Then tap the check mark.",
+  "drv.a": "quick, light or clean, and a little give does no harm",
+  "drv.o": "great force or an exact hold is needed",
+  "drv.e": "the point holds for both",
+  "drv.r1": "quick and light",
+  "drv.r2": "it gives way, so nothing is crushed",
+  "drv.r3": "air gives way a little",
+  "drv.r4": "used air leaves nothing behind",
+  "drv.r5": "air is a good spring",
+  "drv.r6": "a small air wheel does it",
+  "drv.r7": "quick and light",
+  "drv.r8": "moving air carries it",
+  "drv.r9": "air makes the suction",
+  "drv.r10": "a short, fast blow from stored air",
+  "drv.r11": "great force, held still",
+  "drv.r12": "an enormous force",
+  "drv.r13": "it must not sink or bounce",
+  "drv.r14": "exact, against great force",
+  "drv.r15": "a great load, slowly",
+  "drv.r16": "strong and exact, in little space",
+  "drv.r17": "a very large force",
+  "drv.r18": "it must stay there",
+  "drv.r19": "slow, with great force",
+  "drv.r20": "slow, strong and exact",
+  "drv.r21": "the same rule for both",
+  "drv.r22": "more area",
+  "drv.r23": "both need valves",
+  "drv.r24": "pressure goes along",
+  "drv.r25": "nothing is free",
+  "drv.r26": "pressure gets lost",
+  "drv.r27": "both can hurt people badly",
+  "drv.r28": "a rule for both",
+  "drv.r29": "both have one",
+  "drv.r30": "work does not come from nothing"
+ },
+ "jobs": {
+  "number": "push-with-air",
+  "find the error": "pick-the-drive",
+  "new place": "pick-the-drive"
+ },
+ "left_out": {
+  "oil": "hydraulic-systems-engineering",
+  "syringes, pumps, balloons under load": "not needed"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf",
+  "https://www.energy.gov/sites/prod/files/2016/03/f30/Improving%20Compressed%20Air%20Sourcebook%20version%203.pdf",
+  "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.242",
+  "https://en.wikipedia.org/wiki/Boyle%27s_law",
+  "https://msdmanuals.com/professional/special-subjects/occupational-and-environmental-medicine/high-pressure-injection-injuries (summary only)"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "Who is to blame?",
+  "intro": "You are learning what must be true before somebody is to blame.",
+  "errors": {
+    "taken-for-not-me": {
+      "means": "Many excuses push the thing away, so it can sound like a denial.",
+      "next": "Ask: does the speaker admit that their own hand was in it?"
+    },
+    "taken-for-not-knowing": {
+      "means": "A surprised tone can sound like not knowing.",
+      "next": "Ask: which piece of knowledge was missing?"
+    },
+    "taken-for-no-choice": {
+      "means": "People say “I had to” about many things.",
+      "next": "Ask: what stopped or forced the person: a threat, a body or a thing?"
+    },
+    "taken-for-no-excuse": {
+      "means": "Great harm or a rude tone can make any excuse seem to fail.",
+      "next": "Ask: if this is true, was one of the conditions missing?"
+    },
+    "taken-for-blameless": {
+      "means": "The person did not know, and that can sound like enough.",
+      "next": "Ask: did they pass over a sign, a rule or a question?"
+    },
+    "taken-for-own-doing": {
+      "means": "Afterward it looks easy to have known.",
+      "next": "Ask: what could someone see before it happened?"
+    },
+    "taken-for-knew": {
+      "means": "The person did something on purpose, so they can seem to have known it all.",
+      "next": "Ask: did the person know this very thing?"
+    }
+  },
+  "tasks": {
+    "which-condition": {
+      "title": "What was missing?",
+      "about": "This checks whether you can tell which condition an excuse says was missing."
+    },
+    "should-have-known": {
+      "title": "Should have known?",
+      "about": "This checks whether you can tell not knowing, careless not knowing and knowing apart."
+    },
+    "one-step-back": {
+      "title": "One step back",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Somebody says:\n{s}",
+      "say": "Draw a line with four marks: long before, just before, the deed, after.\nAt “the deed,” what is missing: a part in it, knowledge or a free hand?\nGo back. Was there an earlier step where the person still had a choice and could see it coming?\nDid somebody else have a part?\nIdeas: {x}\nWhat can the person be asked to answer for, and what not?\nAt “after,” what can the person do now, to blame or not?",
+      "watch": [
+        {
+          "see": "If you went back further and further:",
+          "means": "Nearly every chain has an earlier link.",
+          "next": "Stop where the person could no longer see where it would lead."
+        },
+        {
+          "see": "If one person ended up with everything:",
+          "means": "Often several people had a part.",
+          "next": "Write a share for each, in words, not in numbers."
+        },
+        {
+          "see": "If you found no step with a choice:",
+          "means": "Then the excuse stands.",
+          "next": "Write what the person may still want to do for the others."
+        },
+        {
+          "see": "If you wrote what kind of person this is:",
+          "means": "Your line is about one deed.",
+          "next": "Cross it out and write what was done."
+        }
+      ],
+      "values": {
+        "“I fell asleep at the desk, so I did not hear the alarm of the freezer.” The food is spoiled.": "“I fell asleep at the desk, so I did not hear the freezer alarm.” The food is spoiled.",
+        "earlier: had he slept the night before? who had set one tired person alone at the desk?": "Earlier: had they slept the night before? Who put one tired person alone at the desk?",
+        "earlier: he had loaded it himself, and had left out the wedge; or somebody else had loaded it": "Earlier: did they load it and leave out the wedge? Or did somebody else load it?",
+        "earlier: did she ask? was it written on the key? would one expect it?": "Earlier: did they ask? Was it written on the key? Would anyone expect it?",
+        "earlier: a moment when he could have walked away; and who had kept teasing him?": "Earlier: was there a moment to walk away? Who had kept teasing them?"
+      }
+    },
+    "not-to-blame-and-yet": {
+      "title": "Not to blame, and yet",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The case: {c}",
+      "say": "Check for a part in it, knowledge, control and no force. Which is missing?\nIn one sentence: is the person to blame?\nWho is in a good place to put things right?\nCompare: {x}\nWrite four sentences for the person: what happened and what they are sorry about. Then what they will do and do not claim.\nRead it aloud. Does it sound like an excuse, a confession or somebody you can rely on?",
+      "watch": [
+        {
+          "see": "If your text says “it is all my fault”:",
+          "means": "That takes on more than is true.",
+          "next": "Write “I am sorry that it happened,” and then what you will do."
+        },
+        {
+          "see": "If your text says only “it was not my fault”:",
+          "means": "That may be true, and the harm is still there.",
+          "next": "Add one thing that the person offers."
+        },
+        {
+          "see": "If you think helping proves guilt:",
+          "means": "Many people help just because they are near.",
+          "next": "Write one sentence that makes this clear."
+        },
+        {
+          "see": "If the other side is angry anyway:",
+          "means": "They see the harm first.",
+          "next": "Begin with their loss and explain later."
+        }
+      ],
+      "values": {
+        "not to blame: the wind. Still: help to sweep, leave a name, offer to share the cost": "Not to blame: it was the wind. Still, help sweep, leave a name and offer to share the cost.",
+        "not to blame: he trusted the note. Still: tell them how it came about, warn the others": "Not to blame: he trusted the note. Still, tell them how it happened and warn the others.",
+        "hardly to blame. Still: ask how he is, look after the coat, keep the dog on a shorter line there": "Hardly to blame. Still, ask how he is, see to the coat and use a shorter leash there.",
+        "he did not do it. Still: as captain he speaks to both sides": "Kofi did not do it. Still, as captain he speaks to both sides."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "The breaking happened without the speaker.",
+    "g1.r2": "Another person did it.",
+    "g1.r3": "The branch did it, not the ball.",
+    "g1.r4": "It points to somebody else's feet.",
+    "g1.r5": "The speaker had no hand in the letter.",
+    "g1.r6": "The salting was done earlier, by someone else.",
+    "g1.r7": "The damage is older than the stay.",
+    "g1.r8": "The shout cannot have caused it.",
+    "g1.r9": "The author is another.",
+    "g1.r10": "Not taking part means having no part in it.",
+    "g1.r11": "A wrong label misleads anybody.",
+    "g1.r12": "The news never reached the speaker.",
+    "g1.r13": "The speaker relied on a person who should know.",
+    "g1.r14": "The speaker asked, and the answer was wrong.",
+    "g1.r15": "What no test shows, nobody can be expected to know.",
+    "g1.r16": "A mistake that anybody could make.",
+    "g1.r17": "The speaker did check, and it could not be seen.",
+    "g1.r18": "A clock that looks fine gives no hint.",
+    "g1.r19": "The map was wrong without a hint.",
+    "g1.r20": "The meaning of the sign was not known.",
+    "g1.r21": "The wind was stronger than the hands.",
+    "g1.r22": "Such a threat leaves no free choice. Whoever is threatened tells a trusted grown-up now, and calls 911 in danger.",
+    "g1.r23": "Whoever faints does not steer.",
+    "g1.r24": "On such ice nobody could have steered.",
+    "g1.r25": "The body was moved by others.",
+    "g1.r26": "A sneeze is not decided on.",
+    "g1.r27": "A locked door takes the choice away.",
+    "g1.r28": "The leg did not obey.",
+    "g1.r29": "Against the wave the oars did nothing.",
+    "g1.r30": "The body did not allow it.",
+    "g1.r31": "Then everybody has a part in it. It takes no condition away.",
+    "g1.r32": "It makes the deed small, and admits it.",
+    "g1.r33": "That is about another deed.",
+    "g1.r34": "A hurry may explain it. The hand was still free.",
+    "g1.r35": "Not being seen changes nothing about who did it.",
+    "g1.r36": "To say sorry is to admit it, and it is good. It is no excuse.",
+    "g1.r37": "It was the speaker who took it.",
+    "g1.r38": "The risk was known and was taken.",
+    "g1.r39": "That is about who may scold, not about who did it.",
+    "g1.r40": "Being used to something is not being forced.",
+    "g1": "Somebody explains why they are not to blame. If it is true, what was missing? Tap one. Then tap the check mark.",
+    "g1.c": "a part in it: it was not I who did it",
+    "g1.k": "knowledge: I could not know",
+    "g1.f": "a free hand: I was forced or had no control",
+    "g1.n": "nothing: this is no excuse",
+    "g2.r1": "A sealed can gives no sign to a cook.",
+    "g2.r2": "He could not see it, and it had held the day before.",
+    "g2.r3": "Nobody else could have heard of it yet.",
+    "g2.r4": "Nothing in the house told him.",
+    "g2.r5": "A landslide without warning cannot be planned for.",
+    "g2.r6": "She did what was written.",
+    "g2.r7": "He had no hint, and the joke was harmless.",
+    "g2.r8": "She made every check that was hers to make.",
+    "g2.r9": "He read the sign that was there.",
+    "g2.r10": "Even the guest did not know.",
+    "g2.r11": "No one on that beach expected a ferry.",
+    "g2.r12": "The tag was there to be read.",
+    "g2.r13": "The check was his job, and he left it out.",
+    "g2.r14": "She stopped the very sentence that would have told her.",
+    "g2.r15": "The noise was a sign, and he covered it.",
+    "g2.r16": "One look, which is part of the job, would have been enough.",
+    "g2.r17": "Opening the mail was up to her.",
+    "g2.r18": "One question was missing.",
+    "g2.r19": "He noticed that he did not know.",
+    "g2.r20": "He had the thought and could have gone to look.",
+    "g2.r21": "The owner chose not to learn more.",
+    "g2.r22": "The knowledge lay in front of him.",
+    "g2.r23": "Tasting told her.",
+    "g2.r24": "He saw the danger and took the chance for others.",
+    "g2.r25": "What one has written oneself one knows. Even a few nuts can be dangerous.",
+    "g2.r26": "Whoever hides something knows it.",
+    "g2.r27": "She had the news and told the opposite.",
+    "g2.r28": "The hope shows that she knew of both.",
+    "g2.r29": "He counts on the hurt.",
+    "g2.r30": "He foresees the anger.",
+    "g2.r31": "A false date is written by one who knows the true one.",
+    "g2.r32": "Reading it aloud leaves no doubt.",
+    "g2.r33": "He was told, and the grin says the rest.",
+    "g2": "Harm was done. What about the knowing? Tap one. Then tap the check mark.",
+    "g2.b": "the person did not know, and nobody could expect more",
+    "g2.o": "the person did not know, but should have checked or asked",
+    "g2.k": "the person knew"
+  }
+}

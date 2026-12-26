@@ -1,0 +1,207 @@
+{
+ "title": "Writing about your own experience",
+ "intro": "You are learning to write a small scene and what you make of it now. You choose what you tell, and you may invent.",
+ "errors": {
+  "kind-as-m": {
+   "means": "You may have taken it for a change in the writer because the word “I” is in it.",
+   "next": "Is there an “I” of then and an “I” of now?"
+  },
+  "kind-as-o": {
+   "means": "You may have taken it for a new view of a person because another person is in the scene.",
+   "next": "Does the thought itself speak of that person?"
+  },
+  "kind-as-w": {
+   "means": "You may have taken it for a general thought because it sounds wise.",
+   "next": "Does it speak of more than these people?"
+  },
+  "kind-as-q": {
+   "means": "You may have taken it for an open question because the writer is not quite sure.",
+   "next": "Is there something left that the writer cannot answer?"
+  },
+  "fits-every-story": {
+   "means": "You may have chosen a saying because it sounds wise and finished.",
+   "next": "Put it under another scene. Does it fit there as well?"
+  },
+  "tells-it-again": {
+   "means": "You may have chosen a sentence because it is true to the scene.",
+   "next": "Does it say what the writer makes of it?"
+  }
+ },
+ "tasks": {
+  "what-kind-of-turn": {
+   "title": "What kind of thought?",
+   "about": "This checks that you can tell kinds of reflection apart."
+  },
+  "which-thought-is-earned": {
+   "title": "Which thought is earned?",
+   "about": "This checks that you can choose the thought that grows out of a scene."
+  },
+  "small-thing-second-look": {
+   "title": "A small thing, a second look",
+   "materials": "paper and a pencil",
+   "setup": "Your subject: {s}. Keep it small and light, or make it up.",
+   "say": "Write the scene in six to eight sentences: what one could see, hear, smell or touch. Use no judgment such as “nice” or “strange.”\nLeave a blank line.\nWrite three thoughts, one sentence each: how I see myself now, how I see somebody else, and a question that stays open.\nCross out each one that would fit under any story.\nKeep one and join it to the scene.\nCheck three marks: the scene has at least three things for the senses, the thought names something from the scene and nobody learns a thing you want to keep to yourself.\nRead it tomorrow. Does the thought still follow?",
+   "watch": [
+    {
+     "see": "If your thought is a saying you have heard before:",
+     "means": "Sayings come first, since they lie ready.",
+     "next": "Ask what surprised you in it."
+    },
+    {
+     "see": "If the scene explains itself so well that the thought is too much:",
+     "means": "Then the scene does the work.",
+     "next": "Let it end there."
+    },
+    {
+     "see": "If nothing comes to your mind:",
+     "means": "The subject may be too large.",
+     "next": "Take one minute of it. Where were your hands?"
+    },
+    {
+     "see": "If it turns into something heavy that you did not choose:",
+     "means": "You may stop at any time.",
+     "next": "Put it away and take another subject. If it stays with you, talk to an adult you trust."
+    }
+   ],
+   "safety": "Choose something small and light, or invent it. Nobody has to write about a loss, a quarrel, family, faith, body or money. Use no real names of others. You need not show the text to anyone."
+  },
+  "move-the-turn": {
+   "title": "Move the turn",
+   "materials": "paper and a pencil",
+   "setup": "An invented scene: {s}\nA thought that belongs to it: “{t}”",
+   "say": "Write version 1: the scene, then the thought.\nVersion 2: the thought first, then the scene. Change words so that it reads well.\nVersion 3: put the thought in the middle, between two moments.\nBeside each, write what the reader is waiting for.\nChoose one, and write in one sentence what its place does.\nNow invent a scene of four sentences and put a thought where it does the same.\nCheck two marks: in version 2 the reader wants to know how you came to that thought, and in your own scene the thought could not be moved without a loss.",
+   "watch": [
+    {
+     "see": "If all three seem equally good:",
+     "means": "That can be.",
+     "next": "Ask which one you would read aloud."
+    },
+    {
+     "see": "If version 2 gives everything away:",
+     "means": "Then the thought is too plain at the start.",
+     "next": "Say only half of it there."
+    },
+    {
+     "see": "If the middle version falls apart:",
+     "means": "The thought stops the action.",
+     "next": "Make it shorter, or put it at a pause."
+    },
+    {
+     "see": "If you changed the thought itself:",
+     "means": "A new place can ask for new words.",
+     "next": "That is fine, if it still grows out of the scene."
+    }
+   ],
+   "safety": "Invent the scene, or take something small and light. Use no real names of others."
+  }
+ },
+ "lines": {
+  "kind": "The writer steps back from the scene. What kind of thought is it? Tap one. Then tap the check mark.",
+  "kind.m": "A then and a now of the writer",
+  "kind.o": "The look goes to somebody else",
+  "kind.w": "It leaves the scene and speaks of people or things in general",
+  "kind.q": "The writer does not know, and says so",
+  "kind.m1": "Then fear, now pleasure.",
+  "kind.m2": "The writer looks at maps in another way than before.",
+  "kind.m3": "From then on the writer chose.",
+  "kind.m4": "The toast is the same; the writer is not.",
+  "kind.m5": "A habit has begun.",
+  "kind.m6": "What mattered to the writer has shifted.",
+  "kind.m7": "Before and after are named.",
+  "kind.m8": "The writer finds a new side in himself or herself.",
+  "kind.o1": "The thought is about her.",
+  "kind.o2": "He appears in another light.",
+  "kind.o3": "The silent neighbor turns out to be attentive.",
+  "kind.o4": "What looked cold was care.",
+  "kind.o5": "His reason is seen now.",
+  "kind.o6": "The coach’s silence gets a meaning.",
+  "kind.o7": "The driver is judged anew.",
+  "kind.o8": "The old man’s question looks different now.",
+  "kind.w1": "It speaks of all mended things.",
+  "kind.w2": "From one cup to every family.",
+  "kind.w3": "The sentence holds for jokes in general.",
+  "kind.w4": "It says something about all who lead.",
+  "kind.w5": "It goes from one place to places.",
+  "kind.w6": "It speaks of players of every kind.",
+  "kind.w7": "From one walk to most shortcuts.",
+  "kind.w8": "The thought no longer needs these two people.",
+  "kind.q1": "The answer is missing, and that is said.",
+  "kind.q2": "It is asked and not answered.",
+  "kind.q3": "The writer has no explanation.",
+  "kind.q4": "It could be cleared up, but it has not been.",
+  "kind.q5": "The question stays between them.",
+  "kind.q6": "The box stays shut.",
+  "kind.q7": "The boat gives no answer.",
+  "kind.q8": "Even the memory is in doubt.",
+  "earn.i1": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i1.why": "It sees the cousin in this scene.",
+  "earn.i2": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i2.why": "Only this cake leads there.",
+  "earn.i3": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i3.why": "The question hangs on this one wave.",
+  "earn.i4": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i4.why": "The thought plays with these three words.",
+  "earn.i5": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i5.why": "It shows what the dark evening left behind.",
+  "earn.i6": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i6.why": "The view goes to the pianist, who saved it.",
+  "earn.i7": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i7.why": "What was learned is more than the whistle.",
+  "earn.i8": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i8.why": "A joke that only this cupboard allows.",
+  "earn.i9": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i9.why": "The writer laughs at himself or herself in this scene.",
+  "earn.i10": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i10.why": "The short line shows what the bean was worth to the writer.",
+  "earn.i11": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i11.why": "It sees through the request.",
+  "earn.i12": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i12.why": "Only this kitchen has that hour.",
+  "earn.i13": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i13.why": "The trick turns round in this very scene.",
+  "earn.i14": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i14.why": "The end of the scene says what kindness brought here.",
+  "earn.i15": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i15.why": "It finds the moment when the mood changed.",
+  "earn.i16": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i16.why": "The envelope shows how little they knew each other.",
+  "earn.i17": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i17.why": "The thought is about this boy and his counting.",
+  "earn.i18": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i18.why": "A small, funny result of this very loss.",
+  "earn.i19": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i19.why": "The wet arms are read as a sign.",
+  "earn.i20": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i20.why": "The sneeze gets a value.",
+  "earn.i21": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i21.why": "The word “wrong” has changed for the writer.",
+  "earn.i22": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i22.why": "It goes on thinking about these two hats.",
+  "earn.i23": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i23.why": "The gap in this list says something.",
+  "earn.i24": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i24.why": "The woman’s reason belongs to this scene.",
+  "earn.i25": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i25.why": "Soup but no names: that is this elevator.",
+  "earn.i26": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i26.why": "The thought keeps his sentence and smiles at it.",
+  "earn.i27": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i27.why": "The writer does not give in; the joke needs this plant.",
+  "earn.i28": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i28.why": "The scene turns, and he is seen anew.",
+  "earn.i29": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i29.why": "The hook shows the time gone by without a saying.",
+  "earn.i30": "Which thought grows out of this very scene? Tap one. Then tap the check mark.",
+  "earn.i30.why": "A house rule that comes from this scene only."
+ },
+ "words": {
+  "It was a jacket with a list in it, and I bought it.": "It was a jacket with a list in the pocket, and I went and bought it.",
+  "I had sung the second verse twice.": "I had sung the second verse twice at the concert, and I did not notice it at all.",
+  "He slept, and I missed my stop, where I should have got off.": "He slept on my shoulder, and so I missed the stop where I should have got off.",
+  "We had lost by nine goals, and we sang all the way home.": "We had lost the game by nine goals to none, and then we all sang the whole way home.",
+  "It is never too late to learn something new in life.": "It is never too late in life to learn something that is new to you.",
+  "I had thrown the key away one day too early.": "I had thrown the old key away just one day before I found the box that it opened.",
+  "I had practiced, and then I sneezed when it was taken.": "I had practiced a smile, and then I sneezed just when the class photo was taken.",
+  "I had been sitting in the wrong room for ten minutes.": "I had been sitting in the wrong classroom for ten whole minutes of the lesson."
+ }
+}

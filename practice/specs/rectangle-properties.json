@@ -1,0 +1,554 @@
+{
+ "topic": "rectangle-properties",
+ "learner": "self",
+ "understand": {
+  "def": "a rectangle is a four-sided shape with four right angles; it is a parallelogram",
+  "diag": "its diagonals are equally long and halve each other",
+  "one": "a parallelogram with one right angle has four",
+  "test": "a parallelogram with equal diagonals is a rectangle",
+  "alone": "equal diagonals alone are not enough: some other shapes have them too",
+  "perp": "the diagonals make right angles only in a square",
+  "square": "a square is a rectangle with equal sides"
+ },
+ "can": {
+  "diagonal": {
+   "claim": "produce",
+   "does": "finds a diagonal or a side"
+  },
+  "decide": {
+   "claim": "recognize",
+   "does": "decides whether facts make a rectangle, rule it out, or leave it open"
+  },
+  "strips": {
+   "claim": "explain",
+   "does": "builds rectangles from equal crossing strips and explains why it works"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "tests a real frame with a string and finds slips in a proof"
+  }
+ },
+ "errors": {
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "says-settled-although-it-is-open": {
+   "looks": "takes the facts for enough although another figure fits them too",
+   "suggests": "a fact was perhaps added by eye",
+   "next": "try to draw a second, different figure with the same facts"
+  },
+  "shuts-out-a-special-one": {
+   "looks": "shuts out a shape because it has more than was asked",
+   "suggests": "a special rectangle, such as a square, is still a rectangle",
+   "next": "are all four angles 90°?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-long-is-the-diagonal",
+   "can": "diagonal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyp",
+     "leg"
+    ]
+   }
+  },
+  {
+   "id": "rectangle-or-not",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "yes": "a rectangle for sure",
+     "open": "perhaps a rectangle",
+     "no": "no rectangle"
+    },
+    "ask": "rect",
+    "items": [
+     {
+      "g": "yes",
+      "t": "all four angles are equal",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "yes",
+      "t": "three of its angles are right angles",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "yes",
+      "t": "a parallelogram with one right angle",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "yes",
+      "t": "a parallelogram with diagonals of 8 and 8",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "yes",
+      "t": "the diagonals are equal and halve each other",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "yes",
+      "t": "a square",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "yes",
+      "t": "a rhombus with one right angle",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "yes",
+      "t": "corners (0, 0), (6, 0), (6, 2), (0, 2)",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "yes",
+      "t": "corners (0, 0), (2, 1), (1, 3), (−1, 2)",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "yes",
+      "t": "both pairs of opposite sides are parallel, one corner is 90°",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "yes",
+      "t": "all four corners lie on a circle, both diagonals pass through its center",
+      "e": {
+       "open": "says-open-although-it-is-settled",
+       "no": "shuts-out-a-special-one"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "open",
+      "t": "one right angle, nothing else known",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "open",
+      "t": "the diagonals are equally long",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "open",
+      "t": "the diagonals halve each other",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "open",
+      "t": "opposite sides are equal: 5, 3, 5 and 3",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "open",
+      "t": "two right angles next to each other",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "open",
+      "t": "opposite angles are equal",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "open",
+      "t": "all four sides are equal",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "open",
+      "t": "the diagonals make right angles",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "open",
+      "t": "two sides are parallel",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "open",
+      "t": "two opposite right angles",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "open",
+      "t": "it is 20 cm around",
+      "e": {
+       "yes": "says-settled-although-it-is-open",
+       "no": "says-impossible-although-it-works"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "no",
+      "t": "one angle is 80°",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "no",
+      "t": "a parallelogram with diagonals of 6 and 9",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "no",
+      "t": "sides 4, 4, 7 and 7, equal sides next to each other",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "no",
+      "t": "a rhombus with an angle of 60°",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "no",
+      "t": "just one pair of sides is parallel",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "no",
+      "t": "sides 3, 4, 5 and 6",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "no",
+      "t": "a parallelogram with neighbor angles of 70° and 110°",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "no",
+      "t": "the diagonals cross, and one is not cut in half",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "no",
+      "t": "corners (0, 0), (5, 0), (6, 3), (1, 3)",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "no",
+      "t": "sides 3 and 4 meet, the diagonal across from this corner is 6",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "no",
+      "t": "exactly two of its angles are right angles",
+      "e": {
+       "yes": "overlooks-a-contradiction",
+       "open": "overlooks-a-contradiction"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-equal-strips",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "12 cm and 12 cm",
+      "u": "12 cm and 8 cm",
+      "w": "60°"
+     },
+     {
+      "s": "14 cm and 14 cm",
+      "u": "14 cm and 9 cm",
+      "w": "40°"
+     },
+     {
+      "s": "10 cm and 10 cm",
+      "u": "10 cm and 6 cm",
+      "w": "70°"
+     },
+     {
+      "s": "16 cm and 16 cm",
+      "u": "16 cm and 10 cm",
+      "w": "50°"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil, a protractor or the corner of a sheet",
+   "setup": "draw two lines of {s} that cross exactly in the middle of both, with an angle of {w} between them",
+   "ask": "guess: what shape do the four ends make? | join them; test each corner with the corner of a sheet of paper | change the angle and draw it again: what stays, what changes? | what must the angle be for a square? | now cross two lines of {u} in their middles: what do you get? | explain the right angles: the four half lines are equal, so there are four triangles with two equal sides; at each corner two base angles meet, and all eight together make 360°",
+   "watch": [
+    {
+     "see": "a corner is clearly not 90°",
+     "means": "one line is not cut in half",
+     "next": "measure both halves of both lines"
+    },
+    {
+     "see": "the last shape is called a rectangle",
+     "means": "its diagonals differ, so it is only a parallelogram",
+     "next": "lay a sheet corner into it"
+    },
+    {
+     "see": "the reason is “it looks right”",
+     "means": "name equal lengths first",
+     "next": "which four lengths are equal, and which triangles have two of them?"
+    },
+    {
+     "see": "the angles are called a and b, and a + b = 90°",
+     "means": "that is the proof",
+     "next": "each corner is a + b; four corners make 360°"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-the-frame-straight",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a table top",
+      "w": "Ann: “The diagonals are equal, so it is a rectangle.”",
+      "g": "equal diagonals alone are not enough; first show that opposite sides are equal"
+     },
+     {
+      "t": "a door frame, seen from the floor on a drawing you make of it",
+      "w": "Ben: “Opposite sides are equal, so it is a rectangle.”",
+      "g": "a pushed frame has equal opposite sides too; the diagonals must be equal"
+     },
+     {
+      "t": "a picture frame or a tray",
+      "w": "Kim: “One corner is 90°, so all four are.”",
+      "g": "that needs a parallelogram first"
+     },
+     {
+      "t": "a sheet of paper",
+      "w": "Tom: “It is a square, so it is no rectangle.”",
+      "g": "a square has four right angles, so it is one"
+     }
+    ]
+   },
+   "materials": "string or a tape measure, paper, a pencil",
+   "setup": "take {t}",
+   "ask": "measure the two long sides and the two short sides: is each pair equal? what shape does that make for sure? | stretch the string from corner to opposite corner, mark the length, and compare with the other diagonal | what do you know now, and why were both steps needed? | someone writes:\n{w}\nwhat is missing or wrong? ({g}) | draw a shape that shows it | write the two steps as a rule for a carpenter",
+   "watch": [
+    {
+     "see": "only the diagonals are measured",
+     "means": "a trapezoid with equal slanted sides has equal diagonals too",
+     "next": "draw one"
+    },
+    {
+     "see": "the diagonals differ by a few millimeters",
+     "means": "real things and strings are not exact",
+     "next": "measure again from corner tip to corner tip"
+    },
+    {
+     "see": "the rule names equal opposite sides and equal diagonals",
+     "means": "that is what builders really do",
+     "next": "why does no protractor appear in it?"
+    }
+   ],
+   "safety": "work from the floor; no climbing"
+  }
+ ],
+ "left_out": {
+  "why opposite sides are equal": "parallelogram-properties",
+  "area": "earlier grades"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rectangle"
+ ],
+ "lines": {
+  "rect": "A closed shape has four sides. What do these facts tell? Tap one. Then tap the check mark.",
+  "rect.yes": "These facts force four right angles.",
+  "rect.open": "A rectangle fits the facts, and so does another shape.",
+  "rect.no": "One of the facts breaks a rule for rectangles.",
+  "rect.w1": "They share 360°, so each is 90°.",
+  "rect.w2": "360 − 3 · 90 = 90, so the fourth is one too.",
+  "rect.w3": "The opposite angle is 90° too, and the neighbors are 180 − 90 = 90.",
+  "rect.w4": "Equal diagonals make a parallelogram a rectangle.",
+  "rect.w5": "They halve each other: a parallelogram. They are equal: a rectangle.",
+  "rect.w6": "It has four right angles. Equal sides are allowed.",
+  "rect.w7": "A rhombus is a parallelogram, so all its angles are 90°. It is a square.",
+  "rect.w8": "The sides run straight across and straight up.",
+  "rect.w9": "The slopes 1/2 and −2 take turns, so every corner is a right angle.",
+  "rect.w10": "Parallel pairs make a parallelogram. One right angle does the rest.",
+  "rect.w11": "Each corner looks at a diameter, so each angle is 90°.",
+  "rect.w12": "The other three angles share 270° in many ways.",
+  "rect.w13": "A trapezoid with equal slanted sides has equal diagonals as well.",
+  "rect.w14": "That makes a parallelogram. It may be slanted.",
+  "rect.w15": "It is a parallelogram. The angles can still change.",
+  "rect.w16": "The top side may still be slanted.",
+  "rect.w17": "This holds for every parallelogram.",
+  "rect.w18": "It is a rhombus, with or without right angles.",
+  "rect.w19": "A square has this. So does a kite.",
+  "rect.w20": "A slanted trapezoid has this too.",
+  "rect.w21": "A kite can have two right angles across from each other.",
+  "rect.w22": "A rectangle and many other shapes fit.",
+  "rect.w23": "A rectangle has only angles of 90°.",
+  "rect.w24": "In a rectangle both diagonals are equal.",
+  "rect.w25": "In a rectangle the equal sides lie across from each other.",
+  "rect.w26": "A rectangle has only angles of 90°.",
+  "rect.w27": "A rectangle has two such pairs.",
+  "rect.w28": "Opposite sides of a rectangle are equal.",
+  "rect.w29": "The angles should all be 90°.",
+  "rect.w30": "In a rectangle each diagonal is halved by the other.",
+  "rect.w31": "The left side leans: it goes 1 across and 3 up.",
+  "rect.w32": "With a right angle it would be 5: 3² + 4² = 25.",
+  "rect.w33": "Four are needed."
+ }
+}

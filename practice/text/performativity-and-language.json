@@ -1,0 +1,203 @@
+{
+ "title": "Making it so by saying it",
+ "intro": "You are learning how speaking can make things so, at once or bit by bit. That helps you notice what repeated words do.",
+ "errors": {
+  "taken-for-one-stroke": {
+   "means": "There is a sentence you can remember, so it may seem to have done it.",
+   "next": "Was it settled for everybody from that moment on?"
+  },
+  "taken-for-repetition": {
+   "means": "Many people talk about it, so it can seem made by repeating.",
+   "next": "Would it be different if nobody had ever said it?"
+  },
+  "taken-for-fact": {
+   "means": "You have always known it that way.",
+   "next": "What if from tomorrow nobody spoke and acted that way?"
+  },
+  "taken-for-austin": {
+   "means": "Words bring something about here, so the one act may come to mind.",
+   "next": "Does it rest on one moment and one right person?"
+  },
+  "taken-for-wider": {
+   "means": "It is about words and habits, so it may seem to be about repeating.",
+   "next": "Is anything said here about repeating?"
+  },
+  "taken-for-neither": {
+   "means": "It may not sound like philosophy.",
+   "next": "Is something being made here by speaking and doing?"
+  }
+ },
+ "tasks": {
+  "once-often-anyway": {
+   "title": "Once, often or anyway",
+   "about": "This checks that you can tell how something came to be so."
+  },
+  "whose-thought": {
+   "title": "Which idea?",
+   "about": "This checks that you can match a sentence to one of two ideas, or to neither."
+  },
+  "how-did-it-become-so": {
+   "title": "Story of a custom",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The custom:\n{c}",
+   "say": "1. Write how it may have begun. Compare:\n{f}\nAsk somebody who was there, if you can.\n2. Write three moments in which it is repeated: what is said or done?\n3. Who joins in? What happens if one does not? Compare:\n{w}\n4. How could it change? Compare:\n{e}\n5. Could you alone change it from today? Why or why not?\n6. Finish this: “It looks as if it had always been so, but ...”",
+   "watch": [
+    {
+     "see": "If you find a single day on which it began:",
+     "means": "There often is a first time.",
+     "next": "Ask what would have come of it if nobody had repeated it."
+    },
+    {
+     "see": "If nobody knows how it began:",
+     "means": "That is typical of customs.",
+     "next": "Write “probably” and go on."
+    },
+    {
+     "see": "If you think “So it is not real”:",
+     "means": "Your place at the table is quite real, and others leave it free.",
+     "next": "Notice that made is not the same as made up."
+    },
+    {
+     "see": "If you think one person could change it at once:",
+     "means": "Picture telling everyone your new name tomorrow.",
+     "next": "Ask who would have to join in."
+    }
+   ],
+   "values": {
+    "your place at the table at home": "Your place at the table at home.",
+    "somebody once sat down there": "Somebody once sat down there.",
+    "all go on sitting that way, and one says “That is my place”": "All go on sitting that way, and one says “That is my place.”",
+    "somebody simply sits down elsewhere, a week long": "Somebody simply sits down elsewhere, a week long.",
+    "a nickname in your class or family": "A nickname in your class or family.",
+    "somebody said it once, perhaps by mistake": "Somebody said it once, perhaps by mistake.",
+    "others say it too, and the person turns round": "Others say it too, and the person turns round.",
+    "the person no longer answers to it, or all use the real name again": "The person no longer answers to it, or all use the real name again.",
+    "the way you say hello to your friends": "The way you say hello to your friends.",
+    "two of you did it like that for fun": "Two of you did it like that for fun.",
+    "it is repeated each day, and new ones copy it": "It is repeated each day, and new ones copy it.",
+    "somebody leaves it out, and nobody minds": "Somebody leaves it out, and nobody minds.",
+    "what one says before eating": "What one says before eating.",
+    "somebody brought it along from their own home": "Somebody brought it along from their own home.",
+    "all wait for it, and something is missing without it": "All wait for it, and something is missing without it.",
+    "guests come who do it in another way, and one likes it": "Guests come who do it in another way, and one likes it.",
+    "a game that is played only in your street": "A game that is played only in your street.",
+    "one made up a rule": "One made up a rule.",
+    "the rule is explained to each new one as “the” rule": "The rule is explained to each new one as “the” rule.",
+    "the one who explains it changes it a little": "The one who explains it changes it a little."
+   }
+  },
+  "describe-or-make": {
+   "title": "Describe or make?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence that is said again and again:\n{s}",
+   "say": "1. What does it seem to describe?\n2. What do people do because they keep hearing it? Compare:\n{w}\n3. Does repeating make it truer? How could you find out?\n4. What could break the circle? Compare:\n{o}\n5. Write a sentence that only reports what was seen. Compare:\n{t}\n6. Why does repeating do nothing to “The hill is high”?\n7. Which such sentence do you hear about yourself? You may keep it private. Does it suit you?",
+   "watch": [
+    {
+     "see": "If you think everything becomes true when said often enough:",
+     "means": "The hill does not grow.",
+     "next": "Ask whether it depends on what people do."
+    },
+    {
+     "see": "If you find no effect:",
+     "means": "Not every sentence has one.",
+     "next": "Think of who hears it and what they do next."
+    },
+    {
+     "see": "If you think of a sentence that hurts you:",
+     "means": "You may leave it and use one from the list.",
+     "next": "Tell someone you trust if it keeps hurting."
+    },
+    {
+     "see": "If you want to forbid all such sentences:",
+     "means": "“We help each other” is one of them too.",
+     "next": "Ask what the sentence makes, and whether you want that."
+    }
+   ],
+   "values": {
+    "nobody asks the person any more what they think, so they say even less": "Nobody asks the person any more what they think, so they say even less.",
+    "“What do you think?”; and wait": "“What do you think?”; and wait.",
+    "new ones hear it, expect help, and give it": "New ones hear it, expect help, and give it.",
+    "somebody is left alone with the work and nobody says a word": "Somebody is left alone with the work and nobody says a word.",
+    "the older ones stop playing it, and so only little ones are seen at it": "The older ones stop playing it, and so only little ones are seen at it.",
+    "two older ones simply play it": "Two older ones simply play it.",
+    "she gets the solo each time, practices more and gets better": "She gets the solo each time, practices more and gets better.",
+    "somebody else has a turn, too": "Somebody else has a turn, too.",
+    "people hear it and stay at home": "People hear it and stay at home.",
+    "one invites people in January": "One invites people in January."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "From that moment on. Nobody has to repeat it.",
+  "g1.r2": "No single call did it. With only one it would have been forgotten.",
+  "g1.r3": "The measuring tape does not ask what he is called.",
+  "g1.r4": "She was asked to do it, and it is done with one sentence.",
+  "g1.r5": "There is no sign and no rule. The habit has made it so.",
+  "g1.r6": "Even if all said “light as a feather.”",
+  "g1.r7": "She has the right to say it, and so it is over.",
+  "g1.r8": "It became one because people greeted each other with it.",
+  "g1.r9": "Greeting or not, that is due to the sun.",
+  "g1.r10": "It takes the one sentence, and Leo can rely on it.",
+  "g1.r11": "Asking and explaining, again and again. Nobody has appointed her.",
+  "g1.r12": "An expert could not change it either.",
+  "g1.r13": "With the stamp it holds.",
+  "g1.r14": "The sign speaks only of the reading room. The stairs came by habit.",
+  "g1.r15": "It did so before there was a library.",
+  "g1.r16": "One moment, one signature.",
+  "g1.r17": "The map maker only wrote down what everybody was saying.",
+  "g1.r18": "The plant does not care about names.",
+  "g1.r19": "Until then nothing was decided.",
+  "g1.r20": "The first time it was just a meal.",
+  "g1.r21": "They do it in every family.",
+  "g1.r22": "One touch and one call, and all run from him.",
+  "g1.r23": "It has grown into it from game to game.",
+  "g1.r24": "One may clap or not.",
+  "g1.r25": "One moment before, driving on it was forbidden.",
+  "g1.r26": "A word lives by being used.",
+  "g1.r27": "That is why there are gaps in it.",
+  "g1.r28": "With the list it is settled.",
+  "g1.r29": "He has been made one little by little, and he plays along.",
+  "g1.r30": "No repeating moves it to May.",
+  "g1.r31": "It is in the book from that moment on.",
+  "g1.r32": "Politeness has grown by people doing it and expecting it.",
+  "g1.r33": "Not even the mayor can forbid it.",
+  "g1": "How did the thing in CAPITALS come to be so? Tap one. Then tap the check mark.",
+  "g1.e": "by one saying, at one stroke",
+  "g1.o": "by many repeated words and deeds, little by little",
+  "g1.x": "it is so, whatever anybody says",
+  "g2.r1": "Saying it is doing it, in one moment.",
+  "g2.r2": "If the repeating stops, it is gone.",
+  "g2.r3": "Here nothing is made. It is only pictured.",
+  "g2.r4": "The wrong person can call it out as loudly as they like.",
+  "g2.r5": "It took many times, and none of them was the one.",
+  "g2.r6": "It is about letters. Nothing comes about by saying it.",
+  "g2.r7": "It is about what can go wrong with one act.",
+  "g2.r8": "Little by little: that is the mark of the wider idea.",
+  "g2.r9": "Neither one saying nor a thousand make rain.",
+  "g2.r10": "One decision, and it holds.",
+  "g2.r11": "It is made by repetition, and the person plays along.",
+  "g2.r12": "A remark about reading.",
+  "g2.r13": "Two short sentences, and the bet stands.",
+  "g2.r14": "One is not free to do it just as one likes.",
+  "g2.r15": "A fact about animals.",
+  "g2.r16": "The sentence does what it names.",
+  "g2.r17": "Nobody has decreed it.",
+  "g2.r18": "One would have to check many languages. Nothing is made here.",
+  "g2.r19": "Before them there was no job.",
+  "g2.r20": "It is made by many, so it is changed by many.",
+  "g2.r21": "That belongs to another page.",
+  "g2.r22": "This is how Austin began.",
+  "g2.r23": "That is just what makes the idea exciting to many.",
+  "g2.r24": "Map and road are compared. The map does not make the road.",
+  "g2.r25": "It is about the conditions for one act.",
+  "g2.r26": "The echo stands for the repeating.",
+  "g2.r27": "It is a sum.",
+  "g2.r28": "At one stroke, by the word of the right person.",
+  "g2.r29": "Going on is what makes it stick.",
+  "g2.r30": "It is about learning, and it would have to be tested.",
+  "g2": "Two ideas. Austin: one saying makes something so at once. The wider idea: repeated speaking and doing makes something so over time. Which one does the sentence belong to? Tap one. Then tap the check mark.",
+  "g2.a": "Austin: one act, right away",
+  "g2.b": "the wider idea: made by repeating",
+  "g2.n": "neither of the two"
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "title": "Force diagrams",
+ "intro": "You are learning to draw one thing with an arrow for each force on it. You read the arrows and find wrong ones.",
+ "errors": {
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "subtracts-same-way-forces": {
+   "means": "You may have subtracted two forces that point the same way.",
+   "next": "Forces in the same direction add up."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "A step is still missing. List every force on the thing."
+  },
+  "leaves-out-one-force": {
+   "means": "You may have counted one force only.",
+   "next": "List every force before you add or subtract."
+  },
+  "thinks-steady-needs-more-push": {
+   "means": "You may think friction is smaller than the push here.",
+   "next": "At steady speed both arrows are equally long."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Each centimeter stands for that many newtons."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Ask how many times the scale fits into the force."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted the scale from the force.",
+   "next": "Divide the force by the newtons for 1 cm."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the net force, not the acceleration.",
+   "next": "Divide the net force by the mass."
+  },
+  "arrow-as-y": {
+   "means": "Something pushes or pulls, so an arrow can seem right.",
+   "next": "Ask on whom it acts. Only forces on this thing count."
+  },
+  "arrow-as-x": {
+   "means": "The thing takes part in it, so it can seem to belong elsewhere.",
+   "next": "Ask who gets this push. If it is this thing, draw it."
+  },
+  "arrow-as-z": {
+   "means": "It can seem to be only about motion or a property.",
+   "next": "Ask whether you can name who pushes or pulls."
+  }
+ },
+ "tasks": {
+  "arrows-with-signs": {
+   "title": "Arrows with signs",
+   "about": "Right is plus and left is minus. The two numbers are two forces in newtons on one thing. Their sum is the net force. Type the number with its sign."
+  },
+  "read-the-arrows": {
+   "title": "Read the arrows",
+   "about": "This checks that you can find a missing force, the net force or an arrow’s length."
+  },
+  "does-it-get-an-arrow": {
+   "title": "Arrow or not?",
+   "about": "This checks that you can decide which forces belong in the diagram of one thing."
+  },
+  "one-thing-all-arrows": {
+   "title": "One thing, all arrows",
+   "materials": "squared paper, pencil and ruler; g = 10 N/kg",
+   "setup": "The thing: {s}.\nChoose a scale, such as 1 cm for 10 N, and write it down. Draw the thing as a dot.",
+   "say": "1. Name everything that touches the thing, then Earth. Each may send an arrow.\n2. Draw the arrows from the dot, each with its sender and newtons.\n3. Check against:\n{e}\n4. Add them up. What is left over, and which way?\n5. Then this:\n{c}\n6. Why is there no arrow for the motion, however fast it moves?",
+   "watch": [
+    {
+     "see": "If you draw an arrow for “motion” or “the throw”:",
+     "means": "It has no sender at that moment.",
+     "next": "Cover the arrow and ask who does it now."
+    },
+    {
+     "see": "If you draw the push of the thing on the table:",
+     "means": "That belongs to the table.",
+     "next": "Ask on whom the force acts."
+    },
+    {
+     "see": "If all arrows have a sender and the right length:",
+     "means": "The diagram can now answer questions.",
+     "next": "Hide the story and let a partner or yourself guess it from the arrows."
+    }
+   ],
+   "values": {
+    "a bag of 3 kg that hangs still from your hand": "a bag of 3 kg that hangs still from your hand",
+    "30 N down (Earth), 30 N up (hand)": "30 N down (Earth) and 30 N up (hand).",
+    "your hand now pulls with 36 N: 36 − 30 = 6 N up; 6 / 3 = 2 m/s² upward": "Your hand now pulls with 36 N. 36 − 30 = 6 N up, and 6 ÷ 3 = 2 m/s² upward.",
+    "a crate of 20 kg pushed to the right with 80 N at a steady speed": "a crate of 20 kg pushed to the right with 80 N at a steady speed",
+    "200 N down (Earth), 200 N up (floor), 80 N right (you), 80 N left (friction)": "200 N down (Earth), 200 N up (floor), 80 N right (you) and 80 N left (friction).",
+    "push with 120 N instead: 120 − 80 = 40 N; 40 / 20 = 2 m/s² to the right": "Push with 120 N instead. 120 − 80 = 40 N, and 40 ÷ 20 = 2 m/s² to the right.",
+    "a ball of 0.5 kg on its way up after a toss, no air drag": "a ball of 0.5 kg on its way up after a toss, with no air drag",
+    "only one arrow: 5 N down (Earth)": "Only one arrow: 5 N down (Earth).",
+    "at the very top: still 5 N down; nothing else acts": "At the very top it is still 5 N down. Nothing else acts.",
+    "a book of 1 kg on a table with a second book of 2 kg on top; draw the lower one": "a book of 1 kg on a table with a second book of 2 kg on top. Draw the lower one.",
+    "10 N down (Earth), 20 N down (upper book), 30 N up (table)": "10 N down (Earth), 20 N down (upper book) and 30 N up (table).",
+    "take the upper book away: the table pushes with 10 N only": "Take the upper book away. Then the table pushes with only 10 N.",
+    "a sled of 10 kg pulled by a level rope with 25 N; the snow holds with 5 N": "a sled of 10 kg pulled by a level rope with 25 N, while the snow holds with 5 N",
+    "100 N down (Earth), 100 N up (snow), 25 N forward (rope), 5 N back (friction)": "100 N down (Earth), 100 N up (snow), 25 N forward (rope) and 5 N back (friction).",
+    "25 − 5 = 20 N; 20 / 10 = 2 m/s² forward": "25 − 5 = 20 N, and 20 ÷ 10 = 2 m/s² forward."
+   }
+  },
+  "find-the-bad-arrow": {
+   "title": "Find the bad arrow",
+   "materials": "paper and pencil",
+   "setup": "Somebody drew this and described it:\n{x}",
+   "say": "1. Draw it as described.\n2. Go from arrow to arrow: who sends it, and on whom does it act?\n3. Which arrow is wrong or missing?\n4. Compare:\n{e}\n5. What would the thing do if the wrong drawing were true?",
+   "watch": [
+    {
+     "see": "If you only say that it looks odd:",
+     "means": "Two questions find the fault.",
+     "next": "Ask of each arrow: who, and on whom?"
+    },
+    {
+     "see": "If you want an arrow because the thing moves:",
+     "means": "A force changes motion, and none is needed to keep it.",
+     "next": "Think of a puck on smooth ice."
+    },
+    {
+     "see": "If you say what the wrong drawing would predict:",
+     "means": "That is the best test of a diagram.",
+     "next": "Draw one wrong diagram yourself and explain its fault."
+    }
+   ],
+   "values": {
+    "Book at rest on a table. Arrows: Earth’s pull down, the push of the table up, the push of the book on the table down.": "A book rests on a table. Arrows: Earth’s pull down, the push of the table up, the push of the book on the table down.",
+    "Ball that rolls to the right over grass. Arrows: weight down, push of the ground up, “force of motion” to the right.": "A ball rolls to the right over grass. Arrows: weight down, push of the ground up, “force of motion” to the right.",
+    "Box on a slope. Arrows: weight straight down, push of the slope straight up.": "A box is on a slope. Arrows: weight straight down, push of the slope straight up.",
+    "Lamp on a cord. Arrows: weight 20 N down, cord 30 N up; the lamp hangs still.": "A lamp hangs still on a cord. Arrows: weight 20 N down, cord 30 N up.",
+    "Falling stone, no air. Arrows: weight 10 N down, “falling” 5 N down.": "A stone falls with no air. Arrows: weight 10 N down, “falling” 5 N down.",
+    "the third arrow acts on the table; without it the two others cancel, and the book rests": "The third arrow acts on the table. Without it the other two cancel, and the book rests.",
+    "nothing pushes it to the right; missing: friction to the left, and so it slows down": "Nothing pushes it to the right. Friction to the left is missing, and so it slows down.",
+    "the push of a surface is square to the surface, so it leans; missing: friction along the slope if the box rests": "The push of a surface is square to it, so it leans. If the box rests, friction along the slope is missing.",
+    "still means equal: 20 N up; with 30 N up it would start to rise": "Still means equal, so the cord pulls with 20 N. With 30 N it would start to rise.",
+    "falling is no force; the weight is the only arrow": "Falling is no force. The weight is the only arrow."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How long, in newtons, is the arrow for the push of the table? Tap one. Then tap the check mark.",
+  "num.i1.why": "Weight: 2 × 10 = 20 N down. It rests, so the table pushes up just as hard.",
+  "num.i2": "How long, in newtons, is the arrow for the push of the table? Tap one. Then tap the check mark.",
+  "num.i2.why": "Weight: 1.5 × 10 = 15 N down. It rests, so the table pushes up just as hard.",
+  "num.i3": "How long, in newtons, is the arrow for the push of the table? Tap one. Then tap the check mark.",
+  "num.i3.why": "Weight: 0.8 × 10 = 8 N down. It rests, so the table pushes up just as hard.",
+  "num.i4": "How long, in newtons, is the arrow for the push of the table? Tap one. Then tap the check mark.",
+  "num.i4.why": "Weight: 3 × 10 = 30 N down. It rests, so the table pushes up just as hard.",
+  "num.i5": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i5.why": "Weight is 4 × 10 = 40 N, plus 15 N. The floor pushes up with 40 + 15 = 55 N.",
+  "num.i6": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i6.why": "Weight is 6 × 10 = 60 N, plus 20 N. The floor pushes up with 60 + 20 = 80 N.",
+  "num.i7": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i7.why": "Weight is 10 × 10 = 100 N, plus 35 N. The floor pushes up with 100 + 35 = 135 N.",
+  "num.i8": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i8.why": "Weight is 3 × 10 = 30 N, plus 25 N. The floor pushes up with 30 + 25 = 55 N.",
+  "num.i9": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i9.why": "Weight is 5 × 10 = 50 N, and you carry 20 N: 50 − 20 = 30 N.",
+  "num.i10": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i10.why": "Weight is 8 × 10 = 80 N, and you carry 30 N: 80 − 30 = 50 N.",
+  "num.i11": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i11.why": "Weight is 12 × 10 = 120 N, and you carry 70 N: 120 − 70 = 50 N.",
+  "num.i12": "How hard does the floor push up? Tap one. Then tap the check mark.",
+  "num.i12.why": "Weight is 4 × 10 = 40 N, and you carry 25 N: 40 − 25 = 15 N.",
+  "num.i13": "What is the net force? Tap one. Then tap the check mark.",
+  "num.i13.why": "The arrows are opposite: 70 − 45 = 25 N, toward the longer arrow.",
+  "num.i14": "What is the net force? Tap one. Then tap the check mark.",
+  "num.i14.why": "The arrows are opposite: 65 − 20 = 45 N, toward the longer arrow.",
+  "num.i15": "What is the net force? Tap one. Then tap the check mark.",
+  "num.i15.why": "The arrows are opposite: 90 − 30 = 60 N, toward the longer arrow.",
+  "num.i16": "What is the net force? Tap one. Then tap the check mark.",
+  "num.i16.why": "The arrows are opposite: 50 − 35 = 15 N, toward the longer arrow.",
+  "num.i17": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i17.why": "The speed is steady, so the arrows cancel: friction is 40 N.",
+  "num.i18": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i18.why": "The speed is steady, so the arrows cancel: friction is 75 N.",
+  "num.i19": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i19.why": "The speed is steady, so the arrows cancel: friction is 120 N.",
+  "num.i20": "How large is the friction? Tap one. Then tap the check mark.",
+  "num.i20.why": "The speed is steady, so the arrows cancel: friction is 30 N.",
+  "num.i21": "How strong is the push? Tap one. Then tap the check mark.",
+  "num.i21.why": "4 × 5 = 20 N.",
+  "num.i22": "How strong is the push? Tap one. Then tap the check mark.",
+  "num.i22.why": "3 × 20 = 60 N.",
+  "num.i23": "How strong is the push? Tap one. Then tap the check mark.",
+  "num.i23.why": "2.5 × 10 = 25 N.",
+  "num.i24": "How strong is the push? Tap one. Then tap the check mark.",
+  "num.i24.why": "6 × 50 = 300 N.",
+  "num.i25": "How long do you draw the arrow? Tap one. Then tap the check mark.",
+  "num.i25.why": "60 ÷ 20 = 3 cm.",
+  "num.i26": "How long do you draw the arrow? Tap one. Then tap the check mark.",
+  "num.i26.why": "45 ÷ 10 = 4.5 cm.",
+  "num.i27": "How long do you draw the arrow? Tap one. Then tap the check mark.",
+  "num.i27.why": "200 ÷ 50 = 4 cm.",
+  "num.i28": "How long do you draw the arrow? Tap one. Then tap the check mark.",
+  "num.i28.why": "30 ÷ 5 = 6 cm.",
+  "num.i29": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i29.why": "Net force: 26 − 20 = 6 N. Acceleration: 6 ÷ 2 = 3 m/s².",
+  "num.i30": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i30.why": "Net force: 60 − 50 = 10 N. Acceleration: 10 ÷ 5 = 2 m/s².",
+  "num.i31": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i31.why": "Net force: 50 − 40 = 10 N. Acceleration: 10 ÷ 4 = 2.5 m/s².",
+  "num.i32": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i32.why": "Net force: 130 − 100 = 30 N. Acceleration: 30 ÷ 10 = 3 m/s².",
+  "arrow.y": "Every item has its own reason.",
+  "arrow.r1": "Earth pulls on the book, so the force acts on it.",
+  "arrow.r2": "The table is the sender, and the book gets the push.",
+  "arrow.r3": "The rope pulls on the sled itself.",
+  "arrow.r4": "Friction acts on the box, against its motion.",
+  "arrow.r5": "The air pushes on the leaf and slows it.",
+  "arrow.r6": "The cord pulls the lamp upward.",
+  "arrow.r7": "The string pulls on the kite, down and back.",
+  "arrow.r8": "The water pushes up on the duck.",
+  "arrow.r9": "The grass pushes on the ball, though nobody means it.",
+  "arrow.r10": "The wall is the sender, and the ladder gets the push.",
+  "arrow.r11": "The door pulls on the magnet.",
+  "arrow.x": "Every item has its own reason.",
+  "arrow.r12": "That push belongs in the diagram of the table.",
+  "arrow.r13": "The hands push the water, and the water’s push goes on the swimmer.",
+  "arrow.r14": "The horse’s pull acts on the cart.",
+  "arrow.r15": "The push of the rocket acts on the gas.",
+  "arrow.r16": "The nail gets the blow.",
+  "arrow.r17": "The sea gets this pull.",
+  "arrow.r18": "The tires push the road, and the road’s push goes on the car.",
+  "arrow.r19": "The ball gets the kick.",
+  "arrow.r20": "The shelf’s weight is Earth’s pull on the shelf, not on the box.",
+  "arrow.r21": "The partner gets this push.",
+  "arrow.z": "Every item has its own reason.",
+  "arrow.r22": "A speed is no push or pull.",
+  "arrow.r23": "The foot is gone, so nobody sends such a force.",
+  "arrow.r24": "Mass is an amount, while Earth’s pull on it is a force.",
+  "arrow.r25": "Motion has no sender.",
+  "arrow.r26": "Inertia is a way of behaving, not a push.",
+  "arrow.r27": "Acceleration is the result of forces, not one of them.",
+  "arrow.r28": "A distance is no force.",
+  "arrow.r29": "A direction alone pushes nothing.",
+  "arrow.r30": "Energy is no push, and the road’s push is what acts.",
+  "arrow.r31": "A time is no force.",
+  "arrow": "The diagram is for the thing named first; does this get an arrow? Tap one. Then tap the check mark."
+ }
+}

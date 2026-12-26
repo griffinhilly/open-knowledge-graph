@@ -1,0 +1,226 @@
+{
+ "title": "Periods and groups",
+ "intro": "You are learning how rows and columns work in the periodic table. You also learn what an element’s place tells about its electrons and behavior.",
+ "errors": {
+  "swaps-row-and-column": {
+   "means": "You may have taken a row for a column, or the reverse.",
+   "next": "A period runs across like a line of text, and a group runs down."
+  },
+  "takes-outer-for-shells": {
+   "means": "You may have mixed up the number of shells and of outer electrons.",
+   "next": "Shells give the row, and outer electrons give the column."
+  },
+  "keeps-the-ten": {
+   "means": "You may have given the group number where 10 must come off.",
+   "next": "From group 13 on, subtract 10."
+  },
+  "takes-the-number": {
+   "means": "You may have used the atomic number or the weight.",
+   "next": "Ask how many shells are used and what the last shell holds."
+  },
+  "counts-wrong-way": {
+   "means": "You may have landed one box off.",
+   "next": "Put a finger on the start and count box by box."
+  },
+  "tell-as-c": {
+   "means": "You may have chosen “same group” because the numbers are close or alike.",
+   "next": "Count the outer electrons of each."
+  },
+  "tell-as-r": {
+   "means": "You may have chosen “same period” because the two behave alike.",
+   "next": "Count the shells of each."
+  },
+  "tell-as-o": {
+   "means": "You may have chosen “neither” because the boxes lie far apart.",
+   "next": "Check the row and then the column with two fingers."
+  }
+ },
+ "tasks": {
+  "shells-to-place": {
+   "title": "Shells to place",
+   "about": "This checks that you can go from shells to a place in the table and back."
+  },
+  "row-column-or-neither": {
+   "title": "Row, column or neither?",
+   "about": "This checks that you can tell whether two elements share a row or a column."
+  },
+  "fill-the-blank-corner": {
+   "title": "Fill the blank corner",
+   "materials": "squared paper, a pencil and a periodic table for the check at the end",
+   "setup": "Close your periodic table. Draw an empty grid of 3 rows and 8 columns for elements 1 to 18, without groups 3 to 12.",
+   "say": "1. Write the numbers 1 to 18 in the right boxes.\n2. Under each, write its shells, for example 2, 8, 1.\n3. Circle {c} and say why they stand together.\n4. Compare: {r}.\n5. Open a table and check all 18.",
+   "watch": [
+    {
+     "see": "If your number 2 stands beside number 1:",
+     "means": "That would be group 2.",
+     "next": "Helium has a full shell, so move it to the far right."
+    },
+    {
+     "see": "When your second row has fewer than 8 boxes:",
+     "means": "Shell 2 holds 8.",
+     "next": "Count from 3 to 10."
+    },
+    {
+     "see": "If you know the place but not the reason:",
+     "means": "The reason is the outer shell.",
+     "next": "Say how many outer electrons it has, and so which column."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "3 and 11": "3 and 11",
+    "both have 1 outer electron: lithium and sodium": "both have 1 outer electron, and they are lithium and sodium",
+    "9 and 17": "9 and 17",
+    "both have 7: fluorine and chlorine": "both have 7 outer electrons, and they are fluorine and chlorine",
+    "2, 10 and 18": "2, 10 and 18",
+    "full outer shells, helium with 2: the noble gases": "these have full outer shells, helium with 2, and they are noble gases",
+    "4 and 12": "4 and 12",
+    "both have 2: beryllium and magnesium; helium has 2 as well, but its shell is full": "both have 2, and they are beryllium and magnesium. Helium has 2 as well, but its shell is full",
+    "6 and 14": "6 and 14",
+    "both have 4: carbon and silicon": "both have 4, and they are carbon and silicon",
+    "1 and 3": "1 and 3",
+    "both have 1, but hydrogen is a nonmetal and lithium a metal": "both have 1, but hydrogen is a nonmetal and lithium a metal"
+   }
+  },
+  "mend-the-row-claim": {
+   "title": "Mend the claim",
+   "materials": "paper, a pencil and a periodic table",
+   "setup": "A classmate writes:\n“{x}”",
+   "say": "1. Find two elements that show it is wrong or too wide.\n2. Compare: {e}.\n3. Write it again so that it holds for every element you can name.",
+   "watch": [
+    {
+     "see": "If you call it all wrong:",
+     "means": "Most claims like this have a true part.",
+     "next": "Name where it holds."
+    },
+    {
+     "see": "When you mix up the two words again:",
+     "means": "A period goes across, and a group goes down.",
+     "next": "Draw two arrows and label them."
+    }
+   ],
+   "safety": "Use paper only. Never handle sodium or chlorine; here they are only named.",
+   "values": {
+    "Elements in a row behave alike.": "Elements in a row behave alike.",
+    "sodium and chlorine stand in one row and could hardly differ more; likeness runs down": "sodium and chlorine stand in one row and could hardly differ more, since likeness runs down",
+    "The group number is the number of outer electrons.": "The group number is the number of outer electrons.",
+    "only for groups 1 and 2; from 13 on, minus 10; not in the middle, and helium is an exception": "that holds for groups 1 and 2. From 13 on, take 10 away. It fails in the middle, and helium is an exception",
+    "Hydrogen is an alkali metal.": "Hydrogen is an alkali metal.",
+    "it has one outer electron but is a nonmetal gas": "hydrogen has one outer electron but is a nonmetal gas",
+    "All elements of a group look alike.": "All elements of a group look alike.",
+    "chlorine is a gas, bromine a liquid, iodine a solid; it is the reactions that are alike": "chlorine is a gas, bromine a liquid and iodine a solid. It is the reactions that are alike",
+    "A period is over when the shell is full.": "A period is over when the shell is full.",
+    "true for periods 1 and 2; from period 3 on, the row ends at 8 outer electrons though the shell could hold more": "that holds for periods 1 and 2. From period 3 on, the row ends at 8 outer electrons, though the shell could hold more"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "In which period does this element stand? Tap one. Then tap the check mark.",
+  "num.i1.why": "4 shells are in use, so it stands in period 4; this is potassium.",
+  "num.i2": "In which period does this element stand? Tap one. Then tap the check mark.",
+  "num.i2.why": "3 shells are in use, so it stands in period 3; this is sulfur.",
+  "num.i3": "In which period does this element stand? Tap one. Then tap the check mark.",
+  "num.i3.why": "2 shells are in use, so it stands in period 2; this is neon.",
+  "num.i4": "In which period does this element stand? Tap one. Then tap the check mark.",
+  "num.i4.why": "4 shells are in use, so it stands in period 4; this is calcium.",
+  "num.i5": "How many outer electrons has it? Tap one. Then tap the check mark.",
+  "num.i5.why": "From group 13 on you subtract 10, and 17 − 10 = 7.",
+  "num.i6": "How many outer electrons has it? Tap one. Then tap the check mark.",
+  "num.i6.why": "In groups 1 and 2, the group number is the number of outer electrons.",
+  "num.i7": "How many outer electrons has it? Tap one. Then tap the check mark.",
+  "num.i7.why": "From group 13 on you subtract 10, and 14 − 10 = 4.",
+  "num.i8": "How many outer electrons has it? Tap one. Then tap the check mark.",
+  "num.i8.why": "In groups 1 and 2, the group number is the number of outer electrons.",
+  "num.i9": "Where does it stand? Tap one. Then tap the check mark.",
+  "num.i9.why": "6 outer electrons on the right side mean group 6 + 10, and 2 shells mean period 2.",
+  "num.i10": "Where does it stand? Tap one. Then tap the check mark.",
+  "num.i10.why": "3 outer electrons on the right side mean group 3 + 10, and 3 shells mean period 3.",
+  "num.i11": "Where does it stand? Tap one. Then tap the check mark.",
+  "num.i11.why": "8 outer electrons on the right side mean group 8 + 10, and 3 shells mean period 3.",
+  "num.i12": "Why does it stand in group 18, not in group 2? Tap one. Then tap the check mark.",
+  "num.i12.why": "The first shell holds only 2, so helium behaves like a noble gas.",
+  "num.i13": "Which element do you reach? Tap one. Then tap the check mark.",
+  "num.i13.why": "Going down stays in the group, and the box is number 19, potassium.",
+  "num.i14": "Which element do you reach? Tap one. Then tap the check mark.",
+  "num.i14.why": "Going right adds one proton, so you reach number 8, oxygen.",
+  "num.i15": "Which element is it? Tap one. Then tap the check mark.",
+  "num.i15.why": "Going up from bromine, you pass chlorine and reach fluorine.",
+  "num.i16": "What do they share? Tap one. Then tap the check mark.",
+  "num.i16.why": "They stand in one row, period 2, and fill the same shell.",
+  "num.i17": "What do they share? Tap one. Then tap the check mark.",
+  "num.i17.why": "They stand in group 17, the halogens.",
+  "num.i18": "Which element most likely does the same? Tap one. Then tap the check mark.",
+  "num.i18.why": "Likeness runs down a column, and strontium stands right below calcium.",
+  "num.i19": "Where would it stand? Tap one. Then tap the check mark.",
+  "num.i19.why": "Number 118 ends period 7, so a new row begins.",
+  "num.i20": "Why is period 4 longer? Tap one. Then tap the check mark.",
+  "num.i20.why": "Groups 3 to 12 begin in period 4.",
+  "num.i21": "In which period do these elements stand? Tap one. Then tap the check mark.",
+  "num.i21.why": "These elements are moved down only to save space.",
+  "num.i22": "What is that today? Tap one. Then tap the check mark.",
+  "num.i22.why": "The old numbers counted outer electrons, and today the groups run from 1 to 18.",
+  "num.i23": "Does that mean 8 outer electrons? Tap one. Then tap the check mark.",
+  "num.i23.why": "Iron usually has 2 electrons in its outermost shell, since the rule fails in the middle.",
+  "num.i24": "Is it an alkali metal? Tap one. Then tap the check mark.",
+  "num.i24.why": "Hydrogen is an exception, and the alkali metals begin with lithium.",
+  "num.i25": "Which one is it? Tap one. Then tap the check mark.",
+  "num.i25.why": "Argon has 3 shells, while neon has 2 and krypton 4.",
+  "num.i26": "Which one is it? Tap one. Then tap the check mark.",
+  "num.i26.why": "Ions with 2+ come from group 2, and period 3 gives magnesium.",
+  "num.i27": "Which element is it? Tap one. Then tap the check mark.",
+  "num.i27.why": "Ions with 1− come from group 17, and 4 shells give period 4.",
+  "num.i28": "Which element above it forms a similar compound with hydrogen? Tap one. Then tap the check mark.",
+  "num.i28.why": "H₂S and H₂Se show that sulfur and selenium share a column.",
+  "num.i29": "How many elements lie strictly between them? Tap one. Then tap the check mark.",
+  "num.i29.why": "The numbers between are 4, 5, 6, 7, 8 and 9.",
+  "num.i30": "Why only two? Tap one. Then tap the check mark.",
+  "num.i30.why": "The first shell holds only 2 electrons, so a new row starts.",
+  "num.i31": "How many outer electrons has X? Tap one. Then tap the check mark.",
+  "num.i31.why": "X is phosphorus, in group 15, and 15 − 10 = 5.",
+  "num.i32": "What does barium have one more of? Tap one. Then tap the check mark.",
+  "num.i32.why": "Both stand in period 6, and barium, in group 2, has one more outer electron.",
+  "tell.r1": "Lithium and potassium both stand in group 1, so they share a group.",
+  "tell.r2": "Oxygen and sulfur both stand in group 16, so they share a group.",
+  "tell.r3": "Fluorine and iodine both stand in group 17, so they share a group.",
+  "tell.r4": "Magnesium and barium both stand in group 2, so they share a group.",
+  "tell.r5": "Neon and krypton both stand in group 18, so they share a group.",
+  "tell.r6": "Carbon and silicon both stand in group 14, so they share a group.",
+  "tell.r7": "Nitrogen and phosphorus both stand in group 15, so they share a group.",
+  "tell.r8": "Copper and silver both stand in group 11, so they share a group.",
+  "tell.r9": "Helium and argon both stand in group 18, so they share a group.",
+  "tell.r10": "Boron and aluminum both stand in group 13, so they share a group.",
+  "tell.r11": "Chlorine and bromine both stand in group 17, so they share a group.",
+  "tell.r12": "Sodium and chlorine both stand in period 3, so they share a period.",
+  "tell.r13": "Lithium and neon both stand in period 2, so they share a period.",
+  "tell.r14": "Potassium and bromine both stand in period 4, so they share a period.",
+  "tell.r15": "Carbon and oxygen both stand in period 2, so they share a period.",
+  "tell.r16": "Magnesium and sulfur both stand in period 3, so they share a period.",
+  "tell.r17": "Calcium and iron both stand in period 4, so they share a period.",
+  "tell.r18": "Hydrogen and helium both stand in period 1, so they share a period.",
+  "tell.r19": "Aluminum and argon both stand in period 3, so they share a period.",
+  "tell.r20": "Copper and zinc both stand in period 4, so they share a period.",
+  "tell.r21": "Nitrogen and fluorine both stand in period 2, so they share a period.",
+  "tell.r22": "Silver and iodine both stand in period 5, so they share a period.",
+  "tell.r23": "Sodium is in period 3, group 1, and calcium in period 4, group 2.",
+  "tell.r24": "Oxygen is in period 2, group 16, and chlorine in period 3, group 17.",
+  "tell.r25": "Helium is in period 1, group 18, and lithium in period 2, group 1.",
+  "tell.r26": "Carbon is in period 2, group 14, and phosphorus in period 3, group 15.",
+  "tell.r27": "Neon is in period 2, group 18, and sodium in period 3, group 1.",
+  "tell.r28": "Fluorine is in period 2, group 17, and argon in period 3, group 18.",
+  "tell.r29": "Magnesium is in period 3, group 2, and potassium in period 4, group 1.",
+  "tell.r30": "Iron is in period 4, group 8, and gold in period 6, group 11.",
+  "tell.r31": "Silicon is in period 3, group 14, and nitrogen in period 2, group 15.",
+  "tell.r32": "Hydrogen is in period 1, group 1, and oxygen in period 2, group 16.",
+  "tell.r33": "Sulfur is in period 3, group 16, and bromine in period 4, group 17.",
+  "tell.r34": "Oxygen and sulfur have equal outer electrons, so they share a group.",
+  "tell.r35": "Both use 3 shells, so they stand in one period.",
+  "tell.r36": "Their shells and outer electrons both differ, as in sodium and calcium.",
+  "tell.r37": "These are sodium and potassium, which both stand in group 1.",
+  "tell.r38": "These are gallium and bromine, which both stand in period 4.",
+  "tell.r39": "Neon ends a row and sodium starts the next, so neither matches.",
+  "tell": "Where do these two stand to each other in the table? Tap one. Then tap the check mark.",
+  "tell.c": "One stands below the other, with equal outer electrons, except for helium.",
+  "tell.r": "They stand in one row and use equally many shells.",
+  "tell.o": "Both the row and the column differ."
+ }
+}

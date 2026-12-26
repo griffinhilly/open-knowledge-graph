@@ -1,0 +1,939 @@
+{
+ "topic": "sensors-and-feedback",
+ "learner": "self",
+ "understand": {
+  "sensor": "a sensor turns something real, such as warmth, light or distance, into a signal",
+  "limits": "a sensor has limits: range, smallest step it shows (resolution), how close it is to the truth (accuracy), how alike its readings are (repeatability), how quick it is",
+  "offset": "a sensor that is always off by the same amount can be corrected; one that jumps about cannot, but an average helps",
+  "loop": "closed loop: measure the result, compare it with the target, correct, measure again; open loop: act without looking at the result",
+  "error": "error = target − reading; too cold gives a positive error: more heat",
+  "open": "open loop is fine where nothing changes much: a toaster with a timer",
+  "wrong": "with a wrong reading the loop works hard toward the wrong target",
+  "place": "where the sensor sits decides what it measures; safety needs a second sensor or a check"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "works out errors, averages and corrected readings"
+  },
+  "limit": {
+   "claim": "recognize",
+   "does": "tells which limit of a sensor causes a trouble"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests how accurate and how repeatable a measurement is"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a sensor and a loop for a job"
+  }
+ },
+ "errors": {
+  "sign-the-wrong-way": {
+   "looks": "takes reading − target",
+   "suggests": "target first",
+   "next": "too cold: is the error positive?"
+  },
+  "mixes-close-and-alike": {
+   "looks": "takes “always the same” for “right”",
+   "suggests": "five equal readings can all be wrong",
+   "next": "what would a better instrument say?"
+  },
+  "trusts-the-number": {
+   "looks": "believes each reading",
+   "suggests": "it may be out of range, late or in the wrong place",
+   "next": "what does it really touch?"
+  },
+  "feedback-cures-all": {
+   "looks": "thinks a loop makes up for a bad sensor",
+   "suggests": "it follows the reading, not the truth",
+   "next": "what if the reading is wrong?"
+  },
+  "sees-a-loop-everywhere": {
+   "looks": "takes a timer for feedback",
+   "suggests": "nobody looks at the result",
+   "next": "what is measured?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "write target − reading",
+   "next": "check with units"
+  },
+  "tell-as-range": {
+   "looks": "puts it under range, wrongly",
+   "suggests": "the value lies within what the sensor can take",
+   "next": "is the value beyond its scale?"
+  },
+  "tell-as-step": {
+   "looks": "puts it under steps too coarse, wrongly",
+   "suggests": "the display is fine enough here",
+   "next": "is the change smaller than one step?"
+  },
+  "tell-as-offset": {
+   "looks": "puts it under always off, wrongly",
+   "suggests": "the readings are not wrong by a fixed amount",
+   "next": "is it wrong by the same amount each time?"
+  },
+  "tell-as-slow": {
+   "looks": "puts it under too slow, wrongly",
+   "suggests": "waiting would not help here",
+   "next": "would it be right after a while?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "target-minus-reading",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Target 20 °C, reading 17 °C.",
+      "a": "+3 °C",
+      "no": {
+       "−3 °C": "sign-the-wrong-way",
+       "37 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Target 20 °C, reading 24 °C.",
+      "a": "−4 °C",
+      "no": {
+       "+4 °C": "sign-the-wrong-way",
+       "44 °C": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Target 90 km/h, reading 84 km/h.",
+      "a": "+6 km/h",
+      "no": {
+       "−6 km/h": "sign-the-wrong-way",
+       "174 km/h": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Target 50 cm of water, reading 58 cm.",
+      "a": "−8 cm",
+      "no": {
+       "+8 cm": "sign-the-wrong-way",
+       "108 cm": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A thermometer always shows 2 °C too much. It reads 25 °C.",
+      "a": "23 °C",
+      "no": {
+       "21 °C": "slips-in-reckoning",
+       "25 °C": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A scale shows 15 g when it is empty. With an apple it shows 195 g.",
+      "a": "180 g",
+      "no": {
+       "165 g": "slips-in-reckoning",
+       "195 g": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A room is at 18 °C. The thermostat's sensor always reads 2 °C too little; the target is 20 °C.",
+      "a": "22 °C",
+      "no": {
+       "20 °C": "feedback-cures-all",
+       "18 °C": "sign-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Five readings of the same length: 51, 49, 50, 52, 48 mm.",
+      "a": "50 mm",
+      "no": {
+       "52 mm": "slips-in-reckoning",
+       "48 mm": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Five readings: 70, 70, 71, 70, 70. The true value is 80.",
+      "a": "alike, but not right",
+      "no": {
+       "right, for all are alike": "mixes-close-and-alike",
+       "neither alike nor right": "mixes-close-and-alike"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Five readings: 74, 87, 79, 83, 77. The true value is 80.",
+      "a": "right on average, but jumpy",
+      "no": {
+       "right each time": "mixes-close-and-alike",
+       "always 10 too little": "mixes-close-and-alike"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Five readings: 74, 87, 79, 83, 77. The true value is 80.",
+      "a": "Average several readings",
+      "no": {
+       "Add 10 to each reading": "mixes-close-and-alike",
+       "Trust the first reading": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A sensor covers −10 to 50 °C. An oven is at 180 °C.",
+      "a": "50, or nonsense",
+      "no": {
+       "180, only later": "trusts-the-number",
+       "170, since 10 are missing": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A toaster stops after two minutes, however brown the bread is.",
+      "a": "open loop",
+      "no": {
+       "closed loop": "sees-a-loop-everywhere",
+       "closed loop with a slow sensor": "sees-a-loop-everywhere"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A toilet tank fills until a float shuts the valve.",
+      "a": "closed loop",
+      "no": {
+       "open loop": "sees-a-loop-everywhere",
+       "open loop with a timer": "sees-a-loop-everywhere"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A sprinkler runs each day at six, also in the rain.",
+      "a": "open loop",
+      "no": {
+       "closed loop": "sees-a-loop-everywhere",
+       "closed loop with two sensors": "sees-a-loop-everywhere"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A sprinkler runs each day at six, also in the rain.",
+      "a": "A sensor in the soil that stops it",
+      "no": {
+       "A louder clock": "sees-a-loop-everywhere",
+       "A second sprinkler": "sees-a-loop-everywhere"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You fill a glass and stop when the water is near the rim.",
+      "a": "the sensor",
+      "no": {
+       "the target": "slips-in-reckoning",
+       "the valve": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A thermostat hangs above a warm lamp.",
+      "a": "It stays too cold",
+      "no": {
+       "It gets too warm": "sign-the-wrong-way",
+       "It is just right": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The wire of a temperature sensor breaks. The heater gets the message “0 degrees.”",
+      "a": "Heat without an end",
+      "no": {
+       "Switch itself off": "feedback-cures-all",
+       "Guess the true value": "feedback-cures-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two sensors show 60 °C and 61 °C, a third one shows 20 °C.",
+      "a": "Mistrust the third and report it",
+      "no": {
+       "Take the average of all three": "trusts-the-number",
+       "Trust the third, for it differs": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A reading comes 30 seconds late. The heater is strong.",
+      "a": "It heats on past the target",
+      "no": {
+       "It never starts to heat at all": "sees-a-loop-everywhere",
+       "Nothing, a loop corrects that at once": "feedback-cures-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“More sensors are always better.”",
+      "a": "Each one costs and can fail",
+      "no": {
+       "That is true for every machine": "feedback-cures-all",
+       "One is always enough": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fever thermometer shows 36.8 and 36.9 °C within a minute.",
+      "a": "small jumps of the sensor",
+      "no": {
+       "the fever has come back": "trusts-the-number",
+       "the thermometer has broken": "trusts-the-number"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A kitchen scale has steps of 5 g. A letter weighs 3 g.",
+      "a": "0 or 5 g",
+      "no": {
+       "exactly 3 g": "trusts-the-number",
+       "15 g": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A distance sensor sends sound and hears the echo after 0.01 seconds. Sound goes 340 m in a second.",
+      "a": "1.7 m",
+      "no": {
+       "3.4 m": "slips-in-reckoning",
+       "0.85 m": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A motor turns once for each 20 pulses of its sensor. It counts 150.",
+      "a": "7.5",
+      "no": {
+       "3,000": "slips-in-reckoning",
+       "5": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The target is 60 °C, the reading 45 °C. A minute later it is 57 °C.",
+      "a": "It shrank from 15 to 3",
+      "no": {
+       "It grew from 45 to 57": "sign-the-wrong-way",
+       "It stayed at 60": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An automatic door sees nobody in dark clothes.",
+      "a": "What does this sensor need to see?",
+      "no": {
+       "Why do people wear dark clothes?": "trusts-the-number",
+       "Is the motor strong enough?": "feedback-cures-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A test with people of all skin colors, sizes and wheelchairs comes before the sale.",
+      "a": "A sensor may miss some of them",
+      "no": {
+       "It makes the test look longer": "trusts-the-number",
+       "The law forbids any other test": "feedback-cures-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your body gets warm, and you sweat; you cool down, and it stops.",
+      "a": "a closed loop",
+      "no": {
+       "an open loop": "sees-a-loop-everywhere",
+       "no loop, for there is no wire": "sees-a-loop-everywhere"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-limits-this-sensor",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lim",
+    "groups": {
+     "r": "the value is out of its range",
+     "s": "its steps are too coarse",
+     "o": "it is always off by the same amount",
+     "t": "it is too slow"
+    },
+    "items": [
+     {
+      "t": "A fever thermometer that ends at 43 °C is held into hot tea.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A letter scale up to 500 g gets a brick.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A ruler of 30 cm is used for a table of 90 cm, and somebody writes “30.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A light sensor shows 100 percent in weak sun and 100 percent in strong sun.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A microphone cuts off the tops of a loud drum.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A speed sensor made for bikes sits on a race car and shows 99.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A pressure gauge has its needle at the stop.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A tide gauge shows 0, though the sea has sunk below its foot.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "s": "tell-as-step",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A bathroom scale in full kilograms is too rough to notice a cup of water.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A clock with minutes only cannot time a sprint.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A thermometer in full degrees shows 21 before and after somebody opened the door a crack.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A ruler with centimeters only is used for the thickness of a coin.",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A counter in full liters shows no change after a glass was filled.",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A phone battery shows 80 percent, then 60, and nothing in between.",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A map app gives heights in steps of 10 m and shows a small hill as flat.",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A sound meter with three lamps shows the same lamp for a whisper and for a quiet talk.",
+      "g": "s",
+      "w": "r16",
+      "e": {
+       "r": "tell-as-range",
+       "o": "tell-as-offset",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A clock is five minutes fast, today as well as yesterday.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A scale shows 12 g with nothing on it, and adds 12 g to every weight.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A ruler has lost its first centimeter, and each length reads 1 cm more than it is.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A thermometer shows 2 °C in melting ice, and 102 °C in boiling water at sea level.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A compass points 8 degrees too far east in every direction.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A speedometer shows 4 km/h while the car is parked, and 54 at a true 50.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A rain gauge has a stone in it, and each reading is 3 mm too high.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A height mark on the door was painted 2 cm too low, so everybody reads 2 cm too tall.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "t": "tell-as-slow"
+      }
+     },
+     {
+      "t": "A thermometer from the warm kitchen is hung outside and still shows 15 after a minute; later it shows 4.",
+      "g": "t",
+      "w": "r25",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A water meter sends its number once a day, and a burst pipe is noticed the next morning.",
+      "g": "t",
+      "w": "r26",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A thick probe in a roast shows the oven's change only after ten minutes.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A camera shows a picture two seconds after the ball has passed.",
+      "g": "t",
+      "w": "r28",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A smoke sensor behind a grille rings long after others have smelled it.",
+      "g": "t",
+      "w": "r29",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A gauge at the lower end of a river shows the flood after the upper village has seen it.",
+      "g": "t",
+      "w": "r30",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A weather balloon sends its data only after it has landed.",
+      "g": "t",
+      "w": "r31",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     },
+     {
+      "t": "A car's temperature needle climbs while the engine has been hot for minutes.",
+      "g": "t",
+      "w": "r32",
+      "e": {
+       "r": "tell-as-range",
+       "s": "tell-as-step",
+       "o": "tell-as-offset"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "alike-or-right",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "your span, from thumb to little finger, taken as 18 cm",
+      "a": "alike within a few cm, but off if your span is not 18: measure your span and correct it"
+     },
+     {
+      "m": "a paper strip that you marked by eye in centimeters",
+      "a": "very alike, but wrong in the same way each time: correct it"
+     },
+     {
+      "m": "your eyes only, from two meters away",
+      "a": "jumpy; the average is often better than most single guesses"
+     },
+     {
+      "m": "a string that stretches a little, marked every 10 cm",
+      "a": "it depends on how hard you pull: a rule for pulling helps"
+     },
+     {
+      "m": "the ruler, but read quickly while you walk past",
+      "a": "jumpy: the tool is good, its use is not"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; this measuring tool: {m}",
+   "setup": "choose something about as long as your arm, such as the edge of a table | measure it once carefully with the ruler: that is the best value you have | do not look at it again while you measure",
+   "ask": "measure the same length five times with the tool, each time from the start; write each number down | work out the average, and the gap between largest and smallest | how alike are they? how right are they? | compare: {a} | can the tool be corrected, or do you need more readings?",
+   "watch": [
+    {
+     "see": "all five numbers are the same",
+     "means": "you may have remembered the first one",
+     "next": "let somebody else read, or cover the numbers"
+    },
+    {
+     "see": "you call it good because the numbers are alike",
+     "means": "alike is not right",
+     "next": "compare with the careful value"
+    },
+    {
+     "see": "you change the way of measuring halfway",
+     "means": "then you measure two things",
+     "next": "five times the same way"
+    }
+   ],
+   "safety": "paper, string and ruler only; string never around a neck; put it away after"
+  },
+  {
+   "id": "sensor-for-the-job",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "keep a fish tank at 25 °C",
+      "a": "closed loop; range 15 to 35, steps of 0.5; not beside the heater; on failure: heater off and a sign"
+     },
+     {
+      "j": "toast bread evenly brown",
+      "a": "a timer is an open loop; a sensor for color would close it, but it costs more and gets dirty"
+     },
+     {
+      "j": "stop an elevator door when somebody is in the way",
+      "a": "quick; a light beam and a push sensor, too; on failure the door stays open"
+     },
+     {
+      "j": "water a garden bed only when it is dry",
+      "a": "closed loop with a sensor in the soil; slow is fine; a longest time as a stop"
+     },
+     {
+      "j": "ring a bell at eight each morning",
+      "a": "open loop: a clock is enough"
+     },
+     {
+      "j": "keep a drone 2 m above the ground",
+      "a": "closed loop, many readings a second; steps of a few cm; tall grass can fool it; on failure: land slowly"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {j}",
+   "ask": "write the target and what must be measured | what range is needed, and how small a step? how quick? | where does the sensor sit, and what could fool it? | open or closed loop: is the result measured? | what shall happen if the sensor fails? | compare: {a}",
+   "watch": [
+    {
+     "see": "you choose the finest and fastest one",
+     "means": "it costs more and is not needed",
+     "next": "what does the job ask for?"
+    },
+    {
+     "see": "you forget what the sensor touches",
+     "means": "it measures its own place",
+     "next": "is that the place that counts?"
+    },
+    {
+     "see": "you leave out a failure",
+     "means": "wires break",
+     "next": "what is the safe side for this job?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i1.why": "20 − 17: too cold, heat more",
+  "num.i2": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i2.why": "20 − 24: too warm",
+  "num.i3": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i3.why": "90 − 84: too slow",
+  "num.i4": "What is the error, target − reading? Tap one. Then tap the check mark.",
+  "num.i4.why": "50 − 58: too high",
+  "num.i5": "How warm is it? Tap one. Then tap the check mark.",
+  "num.i5.why": "take the 2 off again",
+  "num.i6": "How heavy is the apple? Tap one. Then tap the check mark.",
+  "num.i6.why": "195 − 15",
+  "num.i7": "At which true warmth does the loop come to rest? Tap one. Then tap the check mark.",
+  "num.i7.why": "it stops when the sensor says 20",
+  "num.i8": "What is the average? Tap one. Then tap the check mark.",
+  "num.i8.why": "250 ÷ 5",
+  "num.i9": "What is this sensor like? Tap one. Then tap the check mark.",
+  "num.i9.why": "about 10 too little each time: that can be corrected",
+  "num.i10": "What is this sensor like? Tap one. Then tap the check mark.",
+  "num.i10.why": "the average is 80; single ones are off by up to 7",
+  "num.i11": "What helps most with it? Tap one. Then tap the check mark.",
+  "num.i11.why": "ups and downs cancel out in part",
+  "num.i12": "What will it show? Tap one. Then tap the check mark.",
+  "num.i12.why": "the value is out of its range",
+  "num.i13": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i13.why": "the result, the color, is not measured",
+  "num.i14": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i14.why": "the float measures the level, which is the result",
+  "num.i15": "What kind of system is that? Tap one. Then tap the check mark.",
+  "num.i15.why": "nobody measures how wet the soil is",
+  "num.i16": "What would turn it into a closed loop? Tap one. Then tap the check mark.",
+  "num.i16.why": "measure the result, then correct",
+  "num.i17": "Which part are your eyes? Tap one. Then tap the check mark.",
+  "num.i17.why": "they measure the level",
+  "num.i18": "What does the room do? Tap one. Then tap the check mark.",
+  "num.i18.why": "the sensor feels the lamp and stops the heater too early",
+  "num.i19": "What will a simple loop do? Tap one. Then tap the check mark.",
+  "num.i19.why": "it believes the reading; so good ones check for impossible values",
+  "num.i20": "What should the machine do? Tap one. Then tap the check mark.",
+  "num.i20.why": "two that agree show that one has failed",
+  "num.i21": "What can happen? Tap one. Then tap the check mark.",
+  "num.i21.why": "it does not yet know that it is warm enough",
+  "num.i22": "What is right? Tap one. Then tap the check mark.",
+  "num.i22.why": "as many as the job and its safety need",
+  "num.i23": "What is the likely reason? Tap one. Then tap the check mark.",
+  "num.i23.why": "a tenth up or down is normal for a sensor",
+  "num.i24": "What may it show? Tap one. Then tap the check mark.",
+  "num.i24.why": "less than one step",
+  "num.i25": "How far away is the wall? Tap one. Then tap the check mark.",
+  "num.i25.why": "there and back: 3.4 ÷ 2",
+  "num.i26": "How many turns is that? Tap one. Then tap the check mark.",
+  "num.i26.why": "150 ÷ 20",
+  "num.i27": "What has happened to the error? Tap one. Then tap the check mark.",
+  "num.i27.why": "the loop is working",
+  "num.i28": "What is the first question of the engineer? Tap one. Then tap the check mark.",
+  "num.i28.why": "it may need light that comes back; dark cloth returns little",
+  "num.i29": "Why? Tap one. Then tap the check mark.",
+  "num.i29.why": "what was not tested may fail in use",
+  "num.i30": "What is this? Tap one. Then tap the check mark.",
+  "num.i30.why": "measured, compared, corrected: without any electronics",
+  "lim": "What is the trouble with this sensor? Tap one. Then tap the check mark.",
+  "lim.r": "the real value lies beyond what it can measure",
+  "lim.s": "the change is smaller than one step",
+  "lim.o": "a fixed error that could be corrected",
+  "lim.t": "it would show the right value, only later",
+  "lim.r1": "tea is hotter than its scale",
+  "lim.r2": "too heavy for it",
+  "lim.r3": "it ends too early",
+  "lim.r4": "it is at its upper end",
+  "lim.r5": "the drum is louder than it can take",
+  "lim.r6": "its highest number",
+  "lim.r7": "the pressure is beyond the scale",
+  "lim.r8": "the value is below its scale",
+  "lim.r9": "0.2 kg is less than a step",
+  "lim.r10": "seconds are lost",
+  "lim.r11": "the change was half a degree",
+  "lim.r12": "less than one mark",
+  "lim.r13": "0.2 l is less than a step",
+  "lim.r14": "steps of 20",
+  "lim.r15": "the hill is lower than one step",
+  "lim.r16": "only three steps",
+  "lim.r17": "take off five minutes",
+  "lim.r18": "take off 12 g",
+  "lim.r19": "take off 1 cm",
+  "lim.r20": "2 °C too much each time",
+  "lim.r21": "take off 8 degrees",
+  "lim.r22": "4 too much each time",
+  "lim.r23": "take off 3 mm",
+  "lim.r24": "take off 2 cm",
+  "lim.r25": "it needs time",
+  "lim.r26": "a day late",
+  "lim.r27": "warmth has to get in",
+  "lim.r28": "late",
+  "lim.r29": "the smoke arrives late; at any alarm or smoke, everybody goes out and calls 911",
+  "lim.r30": "the water needs hours",
+  "lim.r31": "right, but late",
+  "lim.r32": "it lags behind"
+ },
+ "jobs": {
+  "number": "target-minus-reading",
+  "find the error": "what-limits-this-sensor",
+  "new place": "sensor-for-the-job"
+ },
+ "left_out": {
+  "sense, decide, act": "sensors-basics",
+  "how strongly to correct": "control-systems-intro-engineering"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/PID_controller"
+ ]
+}

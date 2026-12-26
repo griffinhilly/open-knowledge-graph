@@ -1,0 +1,174 @@
+{
+  "title": "Rational and irrational numbers",
+  "intro": "You are learning which numbers can be written as fractions, and which never can.",
+  "errors": {
+    "thinks-a-number-can-be-neither": {
+      "means": "Every real number is one of the two: rational or irrational.",
+      "next": "Ask whether it can be written as a fraction of integers."
+    },
+    "takes-nearly-for-exactly": {
+      "means": "A close value is not the same as the exact value.",
+      "next": "Write more digits of both and compare."
+    },
+    "does-not-divide-it-out": {
+      "means": "A root sign or a fraction bar does not decide it.",
+      "next": "Work the number out first."
+    },
+    "cuts-the-decimal-off": {
+      "means": "The digits shown are only the start of the decimal.",
+      "next": "Read the three dots: the digits go on."
+    },
+    "uses-one-fact-only": {
+      "means": "Your choice fits one condition but not the other.",
+      "next": "Check both conditions."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "thinks-irrational-stays-irrational": {
+      "means": "Two irrational numbers can give a rational result.",
+      "next": "Work out the result, as with √2 × √2 = 2."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than is true in every case.",
+      "next": "Look for one case that breaks it."
+    },
+    "goes-by-the-look": {
+      "means": "How a number is written does not decide its kind.",
+      "next": "Ask what value it has."
+    },
+    "thinks-integers-are-not-rational": {
+      "means": "An integer is rational, since it can be written over 1.",
+      "next": "Write it as a fraction with 1 below."
+    },
+    "thinks-irrational-has-no-place": {
+      "means": "An irrational number has one exact place on the number line.",
+      "next": "Find the two whole numbers it lies between."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    }
+  },
+  "tasks": {
+    "which-one-is-it": {
+      "title": "Which one is it?",
+      "about": "This checks that you can pick the rational or the irrational number."
+    },
+    "fraction-to-decimal": {
+      "title": "Fraction and decimal",
+      "about": "This checks that you can turn fractions into decimals, and decimals or percents into fractions."
+    },
+    "fraction-or-not": {
+      "title": "Fraction or not?",
+      "about": "This checks that you can use the definition and test claims."
+    },
+    "hunt-for-a-root": {
+      "title": "Hunt for a root",
+      "materials": "paper, a pencil; a calculator may be used for multiplying only",
+      "setup": "Two numbers are on trial:\n{r} and {f}\nYou hunt for the decimal of each.",
+      "say": "1. Start with {r}. Find two tenths next to each other whose squares lie below and above {q}.\nCheck: {t}.\n2. Do the same with hundredths.\nCheck: {h}.\n3. Can a decimal that ends ever have exactly {q} as its square? Look at its last digit that is not 0.\n4. Now divide {f} by hand. Write each remainder beside its digit. When does one come back?\nCheck: {d}\n5. Explain why {f} must repeat. Why is a long decimal alone no proof?",
+      "watch": [
+        {
+          "see": "If you say it never ends, so it is irrational:",
+          "means": "The decimal of {f} may not end either.",
+          "next": "Look for a block that comes back."
+        },
+        {
+          "see": "If one of your two squares is on the wrong side of {q}:",
+          "means": "The two numbers do not enclose the root.",
+          "next": "Find one square below and one above."
+        },
+        {
+          "see": "If you see that the last digit of the square is never 0:",
+          "means": "So a decimal that ends cannot have the square {q}.",
+          "next": "Try each last digit from 1 to 9."
+        },
+        {
+          "see": "When the remainder argument is clear:",
+          "means": "Only so many remainders are possible.",
+          "next": "Say how long a block of 1/13 can be at most. It is 12."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "irr.i1": "What kind of number is it? Tap one. Then tap the check mark.",
+    "irr.i1.why": "6 = 6/1. A root sign does not decide.",
+    "irr.i2": "Rational or not? Tap one. Then tap the check mark.",
+    "irr.i2.why": "A pattern is not enough. The same block of digits would have to come again and again.",
+    "irr.i3": "How do these two go together? Tap one. Then tap the check mark.",
+    "irr.i3.why": "22/7 = 3.1428… and π = 3.1415…, so 22/7 is a little more than π.",
+    "irr.i4": "What is 3.14? Tap one. Then tap the check mark.",
+    "irr.i4.why": "3.14 = 314/100. π itself cannot be written like that.",
+    "irr.i5": "What does this decimal show? Tap one. Then tap the check mark.",
+    "irr.i5.why": "142857 comes again and again. 1/7 is a fraction, so it is rational.",
+    "irr.i6": "Which fraction has a decimal that ends? Tap one. Then tap the check mark.",
+    "irr.i6.why": "7/20 = 35/100 = 0.35. The other two go on: 0.2333… and 0.4666…",
+    "irr.i7": "Which fraction is it? Tap one. Then tap the check mark.",
+    "irr.i7.why": "7 ÷ 9 gives 0.777… without end. 7/10 is only 0.7.",
+    "irr.i8": "Which fraction gives this decimal? Tap one. Then tap the check mark.",
+    "irr.i8.why": "25 ÷ 99 gives 0.252525… without end. 25/100 = 0.25 and 252/1,000 = 0.252 both end.",
+    "irr.i9": "What kind of number is the sum? Tap one. Then tap the check mark.",
+    "irr.i9.why": "If it were a fraction, taking 3 away would leave a fraction. But √5 is none.",
+    "irr.i10": "What is the product? Tap one. Then tap the check mark.",
+    "irr.i10.why": "√2 × √8 = √16 = 4.",
+    "irr.i11": "Which example breaks this claim? Tap one. Then tap the check mark.",
+    "irr.i11.why": "√3 + (−√3) = 0, and 0 is rational.",
+    "irr.i12": "What do you get if you add two rational numbers? Tap one. Then tap the check mark.",
+    "irr.i12.why": "Two fractions of integers add up to another fraction of integers.",
+    "irr.i13": "What kind of number is this product? Tap one. Then tap the check mark.",
+    "irr.i13.why": "Zero times any number is 0 = 0/1.",
+    "irr.i14": "Which number shows that this is no good definition? Tap one. Then tap the check mark.",
+    "irr.i14.why": "0.333… never ends, but 1/3 is rational. The decimal must also never repeat a block.",
+    "irr.i15": "Which sentence is exact? Tap one. Then tap the check mark.",
+    "irr.i15.why": "What counts is what is possible, not how it looks. 0.5 and √9 are rational as well.",
+    "irr.i16": "Is it rational because it is a fraction? Tap one. Then tap the check mark.",
+    "irr.i16.why": "If √2/2 were a fraction of integers, twice that would be one too. But that is √2.",
+    "irr.i17": "What is −5? Tap one. Then tap the check mark.",
+    "irr.i17.why": "−5 = −5/1. All integers are rational.",
+    "irr.i18": "What about the root of a decimal? Tap one. Then tap the check mark.",
+    "irr.i18.why": "0.5 × 0.5 = 0.25.",
+    "irr.i19": "Which kind is this root of a fraction? Tap one. Then tap the check mark.",
+    "irr.i19.why": "2/8 = 1/4, and 1/2 × 1/2 = 1/4. Simplify first.",
+    "irr.i20": "Where does it lie on the number line? Tap one. Then tap the check mark.",
+    "irr.i20.why": "3 × 3 = 9 and 4 × 4 = 16. An irrational number has an exact place too.",
+    "irr.i21": "What follows from this? Tap one. Then tap the check mark.",
+    "irr.i21.why": "A fraction in simplest form cannot have two even parts. So the start was wrong.",
+    "irr.i22": "Why must the digits repeat at some time? Tap one. Then tap the check mark.",
+    "irr.i22.why": "Remainders 0 to 6. As soon as one comes back, all goes on as before.",
+    "irr.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "irr.i23.why": "6.666… − 0.666… = 6, so 9x = 6 and x = 2/3.",
+    "irr.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "irr.i24.why": "Every decimal that ends is a number of tenths, hundredths and so on.",
+    "irr.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "irr.i25.why": "50 itself must be a perfect square. 7 × 7 = 49 and 8 × 8 = 64, so it is not.",
+    "irr.i26": "What can you be sure of? Tap one. Then tap the check mark.",
+    "irr.i26.why": "The display cuts off. You need to know where the number came from.",
+    "irr.i27": "Which one is irrational and lies in between? Tap one. Then tap the check mark.",
+    "irr.i27.why": "√0.2 is about 0.447. 0.4 is rational, and √3 is more than 1.",
+    "irr.i28": "Which sentence is true? Tap one. Then tap the check mark.",
+    "irr.i28.why": "Either a number can be written as a fraction of integers or it cannot.",
+    "irr.i29": "How long is the way around, exactly? Tap one. Then tap the check mark.",
+    "irr.i29.why": "The other two are good for building, but they are not exact.",
+    "irr.i30": "How many of these are rational? Tap one. Then tap the check mark.",
+    "irr.i30.why": "Only the roots of 1, 4, 9 and 16 come out whole.",
+    "irr.i31": "What kind of number is 5.0? Tap one. Then tap the check mark.",
+    "irr.i31.why": "5.0 = 5 = 5/1.",
+    "irr.i32": "Which rational factor breaks the claim? Tap one. Then tap the check mark.",
+    "irr.i32.why": "0 × √2 = 0. With any other rational factor the claim holds."
+  }
+}

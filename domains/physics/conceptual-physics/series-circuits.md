@@ -20,16 +20,24 @@ status: validated
 # Series Circuits
 
 ## Core Idea
-In a series circuit, all components are connected in a single loop so that current has only one path to follow. The same current flows through every component. The total resistance equals the sum of all individual resistances (R_total = R₁ + R₂ + R₃ + ...). The voltage from the battery is divided among the components, with larger resistors getting a larger share of the voltage.
+In a series circuit all parts lie one after the other in a single loop. The current is the same everywhere in it. The resistances add up. The voltage of the battery is shared out, and the larger resistance gets the larger share. One gap anywhere stops everything.
 
 ## How It's Best Learned
-Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, never a button, lithium, rechargeable, 9 volt or car battery, and never an outlet. A grown-up is beside you, builds the circuit and puts the battery in last. The bulb is always in the loop; never put a wire, foil or paper clip from one battery end to the other: it gets hot enough to burn. If a wire or the battery gets warm, let go and step back. With two small bulbs in holders in one loop, observe that they are dimmer than one. The grown-up unscrews one bulb, and both go out (the circuit breaks). Take the currents and voltages from a free online circuit simulator or a table: current is the same everywhere, and the voltages across individual components add up to the battery voltage. A meter set to current and put across the battery is a short circuit.
+1. Draw a loop with a battery and two resistors, or build it in a free simulator on a screen.
+2. Add the ohms. Then current = voltage ÷ total.
+3. Each share is current × ohms. Check: do the shares add up to the battery?
+4. Draw the voltage as stairs that end at zero.
+5. Open the loop at any place: everything stops.
+6. Stuck? Think of a bicycle chain, where every link moves equally fast.
+
+Work on paper or a screen. A real loop with small bulbs is built by a grown-up, as in the lesson on simple circuits.
 
 ## Common Misconceptions
-- Current is used up by the first component, leaving less for the second. (Current is the same through every component in a series circuit. It is voltage that gets divided.)
-- Adding more resistors in series makes the circuit brighter. (Adding more resistance in series reduces the total current, making everything dimmer.)
-- If one component breaks in a series circuit, the rest still work. (A break anywhere in a series circuit stops all current flow — all components stop working, like old Christmas lights.)
-- The voltage is split equally among all components. (Voltage is divided proportionally to resistance. A larger resistor gets a larger fraction of the total voltage.)
+- “The first lamp uses up the current.” The same current runs through all. Energy is handed over, but charge is not lost.
+- “More lamps give more light.” More ohms mean less current, so all are dimmer.
+- “The voltage is shared equally.” Only among equal resistances.
+- “The others stay on when one burns out.” The only path is broken.
+- “The order of the parts matters.” It does not: one loop has one current.
 
 ## Questions
 
@@ -52,12 +60,26 @@ Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, neve
 ```
 
 ## Explainer
-A **series circuit** is the simplest way to connect components: everything is wired in a single loop, one after the other. Imagine a racetrack with only one lane — every car must follow the same path, pass through every checkpoint, and no one can skip ahead. Similarly, in a series circuit, charge must flow through every component in order. There are no shortcuts or alternative routes.
+Think of a bicycle chain. Hold one link, and all of them stop. When it runs, every link moves equally fast. The current in one loop is like that.
 
-This single-path structure leads to the defining rule: **current is the same through every component**. If 2 amps flows out of the battery, then 2 amps flows through the first resistor, the second resistor, the light bulb, and back to the battery. Nothing is lost along the way. Charge is conserved — what goes in must come out.
+In a **series circuit** all parts lie one after the other in a single loop. Three rules hold:
 
-Resistance adds up in a simple way in series: **R_total = R₁ + R₂ + R₃ + ...**. Three 10 Ω resistors in series create a total resistance of 30 Ω. This makes intuitive sense — each resistor is another obstacle the current must push through, so the total resistance increases. Adding more components in series always increases resistance and therefore always decreases current (for a given voltage).
+1. The **current** is the same everywhere.
+2. The **total resistance** is the sum: R₁ + R₂ + …
+3. The shares of the **voltage** add up to the voltage of the battery.
 
-**Voltage** in a series circuit behaves differently from current. The total voltage provided by the battery is divided among the components, with each one getting a share proportional to its resistance. This is called a **voltage divider** effect. If you have a 2 Ω and an 8 Ω resistor in series with a 10 V battery, the 2 Ω resistor gets 20% of the voltage (2 V) and the 8 Ω resistor gets 80% (8 V). The shares add up to the full battery voltage.
+Current is the flow, in amperes (A). Resistance is the obstacle, in ohms (Ω). Voltage is the push, in volts (V).
 
-Series circuits have an important practical consequence: if any single component breaks or is removed, the entire circuit stops working. The single path is broken, current cannot flow, and everything shuts off. This is why old-style Christmas lights would all go dark when one bulb burned out — they were wired in series. Modern designs use parallel wiring to avoid this problem, which is the subject of the next topic.
+**A worked example, on paper.** A 12 V battery feeds 2 Ω and 4 Ω in one loop.
+
+1. Total resistance: 2 + 4 = 6 Ω.
+2. Current: 12 ÷ 6 = 2 A.
+3. Share of the first part: 2 × 2 = 4 V.
+4. Share of the second part: 2 × 4 = 8 V.
+5. Check: 4 + 8 = 12 V.
+
+**One more part** of 6 Ω makes the total 12 Ω. Then only 1 A runs. Lamps would be dimmer.
+
+**A break** stops all of it. Old light strings had all their lamps in one loop. One burnt-out lamp, and all were dark.
+
+**Breaks can be useful.** A switch lies in the loop and makes a gap on purpose. A fuse lies in the loop too. It melts when the current gets too large, and that opens the loop. Only a grown-up deals with fuses.

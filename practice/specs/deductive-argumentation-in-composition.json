@@ -1,0 +1,880 @@
+{
+ "topic": "deductive-argumentation-in-composition",
+ "learner": "self",
+ "understand": {
+  "what": "in a deductive argument the conclusion must be true if the premises are true; premises are the statements it starts from",
+  "two": "two separate checks: does the conclusion follow (valid)? are the premises true (sound, if both)?",
+  "reader": "readers rarely quarrel with the step; they quarrel with a premise",
+  "support": "so support the premise that your reader doubts; more words on the conclusion do not help",
+  "trap": "typical broken steps: all A are B, this is B, so it is A; if A then B, B, so A",
+  "text": "in a text the premises often hide: write them out, then decide which can stay short"
+ },
+ "can": {
+  "check": {
+   "claim": "explain",
+   "does": "tells a broken step from a false premise"
+  },
+  "prop": {
+   "claim": "transfer",
+   "does": "supports the premise that a reader doubts"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a deductive argument out and supports its weak line"
+  },
+  "break": {
+   "claim": "explain",
+   "does": "shows with a case that a step fails"
+  }
+ },
+ "errors": {
+  "check-as-p": {
+   "looks": "blames a premise",
+   "suggests": "one line sounds odd",
+   "next": "which line is false, and how do you know?"
+  },
+  "check-as-s": {
+   "looks": "blames the step",
+   "suggests": "the conclusion looks wrong",
+   "next": "suppose both lines are true: can the conclusion still be false?"
+  },
+  "check-as-n": {
+   "looks": "finds nothing wrong",
+   "suggests": "the conclusion is true",
+   "next": "a true conclusion is not enough: check each line, and then the step"
+  },
+  "props-the-end": {
+   "looks": "says the conclusion again or adds to it",
+   "suggests": "the conclusion is what you want",
+   "next": "which line did the reader ask about?"
+  },
+  "props-the-other-line": {
+   "looks": "supports the line that the reader accepts already",
+   "suggests": "it is easy to show",
+   "next": "read the doubt again: which words does it take up?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "step-or-premise",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "check",
+    "groups": {
+     "p": "The step is fine, but a premise is false",
+     "s": "The premises may be true, but the step fails",
+     "n": "Nothing: true premises, and the step holds"
+    },
+    "items": [
+     {
+      "t": "All birds can fly. A penguin is a bird. So a penguin can fly.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "All cats are animals. All dogs are animals. So all dogs are cats.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Every triangle has three sides. This sail is a triangle. So it has three sides.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "Whales are fish. Fish breathe with gills. So whales breathe with gills.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "If it is snowing, it is cold. It is cold. So it is snowing.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "A leap year has 366 days. The year 2024 was a leap year. So it had 366 days.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "All rivers flow south. The Nile is a river. So the Nile flows south.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Some poems rhyme. This text is a poem. So this text rhymes.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "No mammal has feathers. A bat is a mammal. So a bat has no feathers.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "Every word that ends in “-ly” is an adverb. “Family” ends in “-ly.” So “family” is an adverb.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "All spiders have eight legs. A scorpion has eight legs. So a scorpion is a spider.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "All squares have four equal sides. This tile is a square. So its four sides are equal.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "All metals are magnetic. Copper is a metal. So copper sticks to a magnet.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Every sonnet has fourteen lines. This poem has fourteen lines. So it is a sonnet.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Ice floats on water. This cube is ice. So it will float in my glass of water.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "Shakespeare wrote only plays. The sonnets are by Shakespeare. So the sonnets are plays.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "If the battery is empty, the clock stops. The battery is not empty. So the clock is running.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "If a number ends in 0, it can be divided by 5. The number 70 ends in 0. So 70 can be divided by 5.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "Bats are blind. Blind animals cannot see light. So bats cannot see light.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Most owls hunt at night. This bird hunts at night. So it is an owl.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Mercury is closer to the sun than Venus. Venus is closer than Earth. So Mercury is closer than Earth.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "All deserts are hot all year. Antarctica has a desert. So it is hot there all year.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "All members have a badge. Mina has a badge. So Mina is a member.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "The last ferry leaves at nine, and none goes later. We reach the pier at ten. So we do not cross by ferry tonight.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "The heart is a bone. Bones do not beat. So the heart does not beat.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Some of the coins are gold. Some of the coins are fake. So some of the gold coins are fake.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "The box holds 12 eggs when it is full. It is full, and two are cracked. So ten are not cracked.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "All months have at least 30 days. February is a month. So February has at least 30 days.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "If you win, you get a medal. You have a medal. So you won.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "All primes greater than 2 are odd. The number 13 is a prime greater than 2. So 13 is odd.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     },
+     {
+      "t": "Spiders are insects. Insects have six legs. So spiders have six legs.",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "s": "check-as-s",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "No fish can read. My aunt is not a fish. So my aunt can read.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "p": "check-as-p",
+       "n": "check-as-n"
+      }
+     },
+     {
+      "t": "Every library card runs out after a year. Mine is two years old and was not renewed. So it has run out. (The first line is a rule of this library.)",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "p": "check-as-p",
+       "s": "check-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hold-up-the-weak-one",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prop",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 Whoever trains all year may play. 2 Ana trained all year. So Ana may play.\nReader: “Did she really?”",
+      "a": "The list shows her name in every month.",
+      "no": {
+       "It would be only right to let Ana play now.": "props-the-end",
+       "The rule on training has stood since 2010.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 Whoever trains all year may play. 2 Ana trained all year. So Ana may play.\nReader: “Since when is that the rule?”",
+      "a": "It stands on page 3 of the club’s rules.",
+      "no": {
+       "Ana is the best choice that we could make.": "props-the-end",
+       "Ana was there in every single month.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 Glass boxes break when they fall. 2 This box is glass. So pack it well.\nReader: “It looks like plastic to me.”",
+      "a": "A label on it says “glass.”",
+      "no": {
+       "Pack it as well as you can, for it would be a pity.": "props-the-end",
+       "In my last move, four glass boxes fell and broke.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 Glass boxes break when they fall. 2 This box is glass. So pack it well.\nReader: “Glass is stronger than you think.”",
+      "a": "In tests, nine of ten such boxes broke from table height.",
+      "no": {
+       "Well packed is well packed, as the saying goes.": "props-the-end",
+       "One can see through it, and it is cold to the touch.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1 The prize goes to stories by one person. 2 “The Kite” is by two. So it cannot win.\nReader: “Who says it is by two?”",
+      "a": "Both of them have signed the first page.",
+      "no": {
+       "There is no way that such a story could win.": "props-the-end",
+       "Rule 4 for the prize asks for “one writer” for each story.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 The prize goes to stories by one person. 2 “The Kite” is by two. So it cannot win.\nReader: “Is that in the rules?”",
+      "a": "Yes, rule 4 says: “one story, one writer.”",
+      "no": {
+       "It is a pity, but “The Kite” is out of the race.": "props-the-end",
+       "You can see two kinds of handwriting in it.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 Plants of this kind need shade. 2 The south bed has none. So do not plant them there.\nReader: “Mine grow in full sun.”",
+      "a": "Ten gardens tried both, and in the sun they dried up.",
+      "no": {
+       "Please, not in the south bed, whatever you do.": "props-the-end",
+       "The south bed lies in the sun from six until six.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 Plants of this kind need shade. 2 The south bed has none. So do not plant them there.\nReader: “Isn’t there a wall beside it?”",
+      "a": "That wall throws no shade on it.",
+      "no": {
+       "The north bed would be so much nicer for them.": "props-the-end",
+       "Page 12 of my plant book says that they burn in the sun.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1 A witness must have been there. 2 Mr. Roth was away that week. So he is no witness.\nReader: “I thought he was at home.”",
+      "a": "His train tickets are from that very week.",
+      "no": {
+       "We should not ask him about it any further.": "props-the-end",
+       "One cannot be a witness of what one did not see.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 A text for five-year-olds needs short sentences. 2 These have thirty words. So the text is not for them.\nReader: “Why short ones?”",
+      "a": "In a trial, five-year-olds lost the thread after twelve words.",
+      "no": {
+       "It is a text for older readers through and through.": "props-the-end",
+       "I counted the words of the first ten sentences.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 A text for five-year-olds needs short sentences. 2 These have thirty words. So the text is not for them.\nReader: “Thirty? Never!”",
+      "a": "Here are the first five with their words counted.",
+      "no": {
+       "The text belongs on another shelf altogether.": "props-the-end",
+       "Every teacher of small children asks for short ones.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1 If the well is deep, we need a long rope. 2 The well is deep. So bring one.\nReader: “How deep is it?”",
+      "a": "A stone took three seconds to reach the water.",
+      "no": {
+       "A long rope is something one can always use.": "props-the-end",
+       "With a short rope the bucket would hang in the air.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1 The hall may hold 80 people. 2 There are 95 on the list. So we need another one.\nReader: “Surely there is no such limit.”",
+      "a": "The sign by the door says: “No more than 80.”",
+      "no": {
+       "I have already looked for a larger one, and I found two.": "props-the-end",
+       "Here is the list, with the 95 names on it.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 The hall may hold 80 people. 2 There are 95 on the list. So we need another one.\nReader: “Half of those won’t come.”",
+      "a": "I called them, and 92 said that they would be there.",
+      "no": {
+       "A bigger hall would make everybody happy.": "props-the-end",
+       "The fire department set the limit in May.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 A fair game gives all the same chance. 2 Here the first player wins most of the time. So it is not fair.\nReader: “Is that so?”",
+      "a": "In 100 rounds, the one who began won 81.",
+      "no": {
+       "It is not fair, and I will not play it again.": "props-the-end",
+       "What else should “fair” mean in a game?": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 A fair game gives all the same chance. 2 Here the first player wins most of the time. So it is not fair.\nReader: “Who says that fair means that?”",
+      "a": "With unequal chances, one side would be ahead from the start.",
+      "no": {
+       "Games like this one ought to be taken off the shelf.": "props-the-end",
+       "We wrote down who won each of the 100 rounds.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1 Paint with lead is dangerous. 2 The old door has such paint. So leave it to a professional.\nReader: “How do you know what paint it is?”",
+      "a": "A lab tested a chip of it and found lead.",
+      "no": {
+       "A professional is the best person for the door.": "props-the-end",
+       "Doctors have warned about lead for a long time.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1 The last train leaves at ten. 2 The concert ends at eleven. So we cannot take the train home.\nReader: “I think it ends at nine.”",
+      "a": "On the ticket it says: “7 p.m. to 11 p.m.”",
+      "no": {
+       "We had better ask my mother to pick us up.": "props-the-end",
+       "The timetable at the station says 10:02.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 The last train leaves at ten. 2 The concert ends at eleven. So we cannot take the train home.\nReader: “There is one at midnight.”",
+      "a": "That one runs only on Saturdays.",
+      "no": {
+       "The car would be much more comfortable anyway.": "props-the-end",
+       "The singer always does an hour of extra songs.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1 Heavy things belong at the bottom. 2 The atlas is the heaviest. So it goes at the bottom.\nReader: “Isn’t the dictionary heavier?”",
+      "a": "On the scale, the atlas has a pound more.",
+      "no": {
+       "At the bottom it also looks best by far.": "props-the-end",
+       "With the heavy ones on top, the shelf would tip.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1 A good leader listens. 2 Kai listens. So Kai would be a good leader.\nReader: “The step is wrong: a good leader needs more than that.”",
+      "a": "Then I say only: “Kai has one thing it takes.”",
+      "no": {
+       "Kai would be a good leader, believe me, a really good one.": "props-the-end",
+       "Kai asked each of us what we think.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1 Whoever breaks it pays for it. 2 Leo broke it. So Leo pays.\nReader: “It was broken before.”",
+      "a": "The photo from that morning shows it whole.",
+      "no": {
+       "It would be best if Leo paid this week.": "props-the-end",
+       "We all signed that rule in September.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1 Whoever breaks it pays for it. 2 Leo broke it. So Leo pays.\nReader: “We never agreed on that.”",
+      "a": "Here is the sheet that we all signed.",
+      "no": {
+       "Leo has enough money saved to pay for it.": "props-the-end",
+       "Two of us saw at 3 p.m. how it slipped from his hand.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1 Wool shrinks in hot water. 2 This is wool. So wash it cold.\nReader: “It does not look like wool.”",
+      "a": "The label inside says “100% wool.”",
+      "no": {
+       "Cold water is kinder to every kind of cloth.": "props-the-end",
+       "My last wool hat came out as a hat for a doll.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1 Wool shrinks in hot water. 2 This is wool. So wash it cold.\nReader: “Shrinks? I have never seen that.”",
+      "a": "Of my two alike, the hot-washed one is now tiny.",
+      "no": {
+       "Just wash it cold this time, and nothing at all can go wrong.": "props-the-end",
+       "It came from the sheep of my uncle, no doubt.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1 A legend is not proof. 2 For the knight we have only a legend. So he is not proved.\nReader: “Are there no papers?”",
+      "a": "Three archives were searched, and none has his name.",
+      "no": {
+       "He is not proved, however much we like him.": "props-the-end",
+       "Legends are told in order to please; “once upon a time” is no date.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1 No bridge stands without support. 2 This one has none in the middle. So something else holds it.\nReader: “Something must be under it.”",
+      "a": "Divers went down and found only sand there.",
+      "no": {
+       "What holds it must be something quite special.": "props-the-end",
+       "Everything that is heavy needs something to hold it.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 A diary is written day by day. 2 This book was written in one go. So it is no diary.\nReader: “How can you tell?”",
+      "a": "Ink and pen are the same from the first page to the last.",
+      "no": {
+       "It is a novel that only looks like a diary.": "props-the-end",
+       "A diary gets its name from the word for “day.”": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1 A diary is written day by day. 2 This book was written in one go. So it is no diary.\nReader: “Some write theirs on Sundays.”",
+      "a": "True, but not a whole year in one go.",
+      "no": {
+       "So it is a novel after all, and a good one, too.": "props-the-end",
+       "The ink is the same on all of the pages.": "props-the-other-line"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1 What we borrow, we give back. 2 The ladder is borrowed. So we give it back.\nReader: “Isn’t it ours?”",
+      "a": "The neighbor’s name is burned into the wood.",
+      "no": {
+       "We should give it back before the weekend.": "props-the-end",
+       "“What we borrow, we give back” is what my mother always says.": "props-the-other-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-lines-then-a-text",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a start: “Whoever uses the kitchen cleans it. …”"
+     },
+     {
+      "t": "a start: “A book that nobody has borrowed in ten years can go. …”"
+     },
+     {
+      "t": "a start: “A rule should be the same for all. …”"
+     },
+     {
+      "t": "something that you want to show, with a rule of your own"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "{t}",
+   "ask": "write three lines: 1 a general rule, 2 this case, 3 what follows | check the step: suppose 1 and 2 are true; must 3 be true? if not, mend the wording | now play the reader and put a question mark at the line that you would doubt first | write two sentences that support this very line: a count, a source, a case | write it all as a paragraph; you may begin with line 3 | check three marks: lines 1 and 2 can be found in your text; the support stands beside the doubted line; there is no new word in line 3 that is not in 1 or 2",
+   "watch": [
+    {
+     "see": "line 1 begins with “everybody” or “always”",
+     "means": "one case can break it",
+     "next": "make it smaller, and see whether line 3 still follows"
+    },
+    {
+     "see": "line 3 says more than 1 and 2",
+     "means": "then something is missing",
+     "next": "write the missing line; is it true?"
+    },
+    {
+     "see": "your support is about line 3",
+     "means": "that is the most common mix-up",
+     "next": "read the line with the question mark again"
+    },
+    {
+     "see": "the paragraph sounds stiff",
+     "means": "three lines are a skeleton",
+     "next": "leave out what every reader knows, and keep what is doubted"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "break-the-step",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1 All robins are birds. 2 This animal is a bird. 3 So it is a robin.",
+      "c": "a duck"
+     },
+     {
+      "s": "1 If the shop is on fire, it is closed. 2 The shop is closed. 3 So it is on fire.",
+      "c": "any Sunday"
+     },
+     {
+      "s": "1 Some teachers sing. 2 Some singers are famous. 3 So some teachers are famous.",
+      "c": "a school whose singing teacher nobody knows, and a famous singer who never taught"
+     },
+     {
+      "s": "1 No stone can swim. 2 This boat is no stone. 3 So this boat can swim.",
+      "c": "a boat with a hole in it"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a step: “{s}”",
+   "ask": "draw two circles, one for each group in line 1, and see how they lie | find a case for which lines 1 and 2 are true and line 3 is false; one possible case: {c} | write it as a sentence: “Take …: it is …, but it is not …” | mend the argument in one of two ways: change line 2 so that the step holds, or make line 3 smaller | write your own argument of the same broken kind about another subject, and let somebody find the case | check two marks: your case really makes lines 1 and 2 true; your mended step has no such case any more",
+   "watch": [
+    {
+     "see": "your case makes line 1 false",
+     "means": "then you have attacked a premise and not the step",
+     "next": "keep line 1 true and look again"
+    },
+    {
+     "see": "you find the conclusion true and stop",
+     "means": "a broken step can end at a true sentence",
+     "next": "look for another case with the same first two lines"
+    },
+    {
+     "see": "the circles overlap only in part",
+     "means": "that is what “some” looks like",
+     "next": "put the case into each part in turn"
+    },
+    {
+     "see": "you cannot find a case",
+     "means": "perhaps the step holds",
+     "next": "say why it must be so; that is worth as much"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the forms with letters": "valid-vs-invalid-arguments",
+  "finding a missing premise": "inductive-and-deductive-reasoning",
+  "taxes, markets, growth as examples": "taken off the page"
+ },
+ "sources": [
+  "https://iep.utm.edu/val-snd/",
+  "https://plato.stanford.edu/entries/logic-inductive/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "check": "What is wrong with this argument, if anything? Tap one. Then tap the check mark.",
+  "check.p": "if both lines were true, the conclusion would follow; but one of them is not true",
+  "check.s": "even if both lines are true, the conclusion could be false",
+  "check.n": "both lines are true, and the conclusion must be true with them",
+  "check.p1": "Not all birds can fly, and the penguin shows it.",
+  "check.s1": "Two kinds can both be animals without being the same.",
+  "check.n1": "The rule is true for all triangles, so for this one, too.",
+  "check.p2": "Whales are mammals and breathe air.",
+  "check.s2": "Many cold days are dry.",
+  "check.n2": "Rule and case are both true.",
+  "check.p3": "Rivers flow downhill in any direction; the Nile flows north.",
+  "check.s3": "“Some” leaves room for poems without rhyme.",
+  "check.n3": "What no mammal has, a bat does not have either.",
+  "check.p4": "“Family” itself shows that the rule is false; it is a noun.",
+  "check.s4": "Scorpions have eight legs as well and are no spiders.",
+  "check.n4": "The rule goes from square to sides, and so does the step.",
+  "check.p5": "Copper does not; the rule holds only for some metals.",
+  "check.s5": "Other poems can have fourteen lines, too.",
+  "check.n5": "Both lines are true, and the cube falls under the rule.",
+  "check.p6": "He wrote poems as well, so the first line is false.",
+  "check.s6": "A clock can also stop for other reasons.",
+  "check.n6": "The rule is true, and 70 fits it.",
+  "check.p7": "Bats can see; only the saying calls them blind.",
+  "check.s7": "Other birds hunt at night, too.",
+  "check.n7": "Closer than closer is closer still.",
+  "check.p8": "There are cold deserts; the first line is false.",
+  "check.s8": "Guests may have been given one as well.",
+  "check.n8": "Ten is after nine, so no ferry is left.",
+  "check.p9": "The heart is a muscle.",
+  "check.s9": "The gold ones and the fake ones may be different coins.",
+  "check.n9": "Twelve minus two is ten.",
+  "check.p10": "February itself has 28 or 29.",
+  "check.s10": "There may be medals for second place, too.",
+  "check.n10": "The rule holds, and 13 falls under it.",
+  "check.p11": "Spiders are not insects; they have eight legs.",
+  "check.s11": "Nothing is said about those who are not fish.",
+  "check.n11": "The rule is given, and two years are more than one.",
+  "prop.i1": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i1.why": "The doubt is about line 2, Ana’s training.",
+  "prop.i2": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i2.why": "The doubt is about line 1, the rule.",
+  "prop.i3": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i3.why": "The reader doubts what the box is made of.",
+  "prop.i4": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i4.why": "The reader doubts that such boxes break.",
+  "prop.i5": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i5.why": "The doubt is about who wrote it.",
+  "prop.i6": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i6.why": "The doubt is about the rule.",
+  "prop.i7": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i7.why": "The reader doubts that they need shade.",
+  "prop.i8": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i8.why": "The reader doubts that the bed has no shade.",
+  "prop.i9": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i9.why": "The doubt is about where he was.",
+  "prop.i10": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i10.why": "The reader asks about the first line.",
+  "prop.i11": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i11.why": "The reader doubts the number.",
+  "prop.i12": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i12.why": "The doubt is about line 2.",
+  "prop.i13": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i13.why": "The reader doubts the limit.",
+  "prop.i14": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i14.why": "The reader doubts that 95 will be there.",
+  "prop.i15": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i15.why": "The reader asks about line 2.",
+  "prop.i16": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i16.why": "The reader asks about the meaning of “fair.”",
+  "prop.i17": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i17.why": "The reader doubts what is on the door. A test tells it, and a professional does the work.",
+  "prop.i18": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i18.why": "The doubt is about the end of the concert.",
+  "prop.i19": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i19.why": "The doubt is about the last train.",
+  "prop.i20": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i20.why": "The doubt is about which one is heavier.",
+  "prop.i21": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i21.why": "Here the step fails, so the conclusion has to shrink.",
+  "prop.i22": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i22.why": "The doubt is about line 2, that Leo broke it.",
+  "prop.i23": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i23.why": "The doubt is about the rule.",
+  "prop.i24": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i24.why": "The doubt is about what it is made of.",
+  "prop.i25": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i25.why": "The doubt is about line 1.",
+  "prop.i26": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i26.why": "The doubt is about line 2.",
+  "prop.i27": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i27.why": "The doubt is about line 2.",
+  "prop.i28": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i28.why": "The reader asks how line 2 is known.",
+  "prop.i29": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i29.why": "The reader doubts line 1; granting a little mends it.",
+  "prop.i30": "The reader doubts one line. Which sentence would help? Tap one. Then tap the check mark.",
+  "prop.i30.why": "The doubt is about whose ladder it is."
+ }
+}

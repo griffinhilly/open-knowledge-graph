@@ -1,0 +1,237 @@
+{
+ "title": "Efficiency in a chain",
+ "intro": "You are learning how much of the energy that goes in does the job. You follow it step by step.",
+ "errors": {
+  "adds-efficiencies": {
+   "means": "You may have added or averaged the steps.",
+   "next": "Each step works only on what the last one passed on. Multiply."
+  },
+  "takes-the-best-step": {
+   "means": "You may have given the chain the number of one step.",
+   "next": "Ask what is left after the first step, and after the next."
+  },
+  "loses-energy-for-good": {
+   "means": "You may think that lost energy vanishes.",
+   "next": "It is somewhere, mostly as warmth: in = useful + warmth."
+  },
+  "gets-more-than-goes-in": {
+   "means": "You may be letting more useful energy out than goes in.",
+   "next": "Ask where the rest would come from. A heat pump only moves heat."
+  },
+  "improves-the-wrong-step": {
+   "means": "You may be improving a step that is good already.",
+   "next": "Ask which change raises the efficiency of the whole chain most."
+  },
+  "slips-in-reckoning": {
+   "means": "You may have slipped with the percent.",
+   "next": "40 percent is 0.4. Start with 100 units and go step by step."
+  },
+  "tell-as-possible": {
+   "means": "A claim with familiar words can sound possible.",
+   "next": "Add up what comes out and compare it with what goes in."
+  },
+  "tell-as-impossible": {
+   "means": "A big number out for a small number in can look impossible.",
+   "next": "Ask if the machine takes heat from another place."
+  },
+  "tell-as-moved": {
+   "means": "A claim with heat in it can sound like moved heat.",
+   "next": "Ask where extra heat would come from."
+  }
+ },
+ "tasks": {
+  "step-by-step": {
+   "title": "Step by step",
+   "about": "This checks that you can work out a chain of steps and say which step to improve."
+  },
+  "can-that-be": {
+   "title": "Can that be?",
+   "about": "This checks that you can tell possible claims from impossible ones, and spot moved heat."
+  },
+  "percent-that-arrives": {
+   "title": "Percent that arrives",
+   "about": "This checks that you can find a part or a rate in percent."
+  },
+  "arrows-of-true-width": {
+   "title": "Arrows of true width",
+   "materials": "Squared paper, a ruler, a pencil and, if you like, blunt scissors.",
+   "setup": "Chain: {c}.\nThe arrow at the start is 10 cm wide. That is 100 percent.",
+   "say": "1. After each step, draw the useful arrow as wide as the energy left.\n2. Let the rest bend away as warmth.\n3. Write the percent in each arrow.\n4. Check each step: useful + warmth = what came in.\n5. Compare:\n{a}.\n6. Improve one step by 10 points and draw only the last arrow again. Which step did you choose, and why?",
+   "watch": [
+    {
+     "see": "If your arrows add up to more than came in:",
+     "means": "Each step starts with what is left, not with 100.",
+     "next": "Start again at the last useful arrow."
+    },
+    {
+     "see": "If an arrow simply ends:",
+     "means": "Energy does not vanish.",
+     "next": "Bend it away and write “warmth”."
+    },
+    {
+     "see": "If you improve the best step:",
+     "means": "There is little room left there.",
+     "next": "Look for the widest arrow of warmth."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "power plant 40 percent, lines 95 percent, lamp 40 percent": "Power plant 40 percent, lines 95 percent, lamp 40 percent",
+    "4 cm, 3.8 cm, about 1.5 cm: 15 percent light": "4 cm, 3.8 cm, then about 1.5 cm: 15 percent light",
+    "3 cm, 2.7 cm: 27 percent": "3 cm, then 2.7 cm: 27 percent",
+    "9 cm, 8.1 cm, about 7.3 cm: 73 percent": "9 cm, 8.1 cm, then about 7.3 cm: 73 percent",
+    "2 cm, 1.9 cm, about 1.7 cm: 17 percent": "2 cm, 1.9 cm, then about 1.7 cm: 17 percent",
+    "8.8 cm, 3.7 cm, about 3.6 cm: 36 percent": "8.8 cm, 3.7 cm, then about 3.6 cm: 36 percent",
+    "engine 30 percent, gears 90 percent": "Engine 30 percent, gears 90 percent",
+    "charger 90 percent, battery 90 percent, motor 90 percent": "Charger 90 percent, battery 90 percent, motor 90 percent",
+    "solar panel 20 percent, converter 95 percent, battery 90 percent": "Solar panel 20 percent, converter 95 percent, battery 90 percent",
+    "boiler 88 percent, turbine 42 percent, generator 97 percent": "Boiler 88 percent, turbine 42 percent, generator 97 percent"
+   }
+  },
+  "where-would-you-put-the-money": {
+   "title": "Where would the money go?",
+   "materials": "Paper and pencil.",
+   "setup": "{c}.\nYou have money for one change.",
+   "say": "1. Work out the whole chain as it is.\n2. Work out each change:\n{o}.\n3. Which brings most for the money?\n4. Is there a way to need less in the first place?\n5. Compare:\n{a}.\n6. Write your advice in three sentences, with numbers.",
+   "watch": [
+    {
+     "see": "If you always take the weakest step:",
+     "means": "It is a good first guess, not a law.",
+     "next": "Work out all changes, and count price and limits."
+    },
+    {
+     "see": "If you count points instead of the whole:",
+     "means": "Five points are not worth the same everywhere.",
+     "next": "Multiply the whole chain again."
+    },
+    {
+     "see": "If you forget to ask whether the energy is needed:",
+     "means": "Energy not used is saved in full.",
+     "next": "Ask what could be switched off."
+    }
+   ],
+   "safety": "Use paper only. Nothing is switched off, opened or changed in a real house.",
+   "values": {
+    "a workshop: motor 90 percent, belt 60 percent, pump 70 percent": "A workshop: motor 90 percent, belt 60 percent, pump 70 percent",
+    "a farm pump: motor 85 percent, pump 50 percent; half of the water leaks away": "A farm pump: motor 85 percent, pump 50 percent. Half of the water leaks away",
+    "a hall: lamps 30 percent; they burn 12 hours a day, 8 are needed": "A hall: lamps of 30 percent burn 12 hours a day, and 8 are needed",
+    "a house: heater 90 percent; the walls let much heat out": "A house: heater 90 percent, and the walls let much heat out",
+    "a toy train: battery 90 percent, motor 60 percent, gears 80 percent": "A toy train: battery 90 percent, motor 60 percent, gears 80 percent",
+    "motor to 95, belt to 90, or pump to 75, all for the same price": "Motor to 95, belt to 90 or pump to 75, all for the same price",
+    "motor to 90, pump to 60, or mend the leak": "Motor to 90, pump to 60, or mend the leak",
+    "better lamps with 40 percent, or a switch that turns them off when nobody is there": "Better lamps with 40 percent, or a switch that turns them off when nobody is there",
+    "heater to 95, or insulation that cuts the need by 40 percent": "Heater to 95, or insulation that cuts the need by 40 percent",
+    "battery to 95, motor to 70, or gears to 90, all for the same price": "Battery to 95, motor to 70 or gears to 90, all for the same price",
+    "now 37.8 percent; motor 39.9; belt 56.7; pump 40.5: the belt": "Now 37.8 percent. Motor 39.9, belt 56.7, pump 40.5: choose the belt",
+    "useful now 0.85 × 0.5 × 0.5 = 21 percent; motor 22.5; pump 25.5; leak mended 42.5: the leak": "Useful now: 0.85 × 0.5 × 0.5 is about 21 percent. Motor 22.5, pump 25.5, leak mended 42.5: mend the leak",
+    "lamps save a quarter, the switch saves a third, and both together half": "The lamps save a quarter, the switch saves a third, and both together half",
+    "heater saves about 5 percent, insulation 40": "The heater saves about 5 percent, the insulation 40",
+    "now 43.2 percent; battery 45.6; motor 50.4; gears 48.6: the motor": "Now 43.2 percent. Battery 45.6, motor 50.4, gears 48.6: choose the motor"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i1.why": "80 percent of the energy passes, then half of that: 40 percent.",
+  "num.i2": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i2.why": "0.9 × 0.9 = 0.81, which is 81 percent.",
+  "num.i3": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i3.why": "0.8 × 0.5 × 0.9 = 0.36, which is 36 percent.",
+  "num.i4": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i4.why": "0.9 × 0.4 × 0.95 = 0.342, about 34 percent.",
+  "num.i5": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i5.why": "Half of a half of a half is 12.5 percent.",
+  "num.i6": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i6.why": "The second step loses nothing, so 60 percent stays.",
+  "num.i7": "How efficient is it as a lamp? Tap one. Then tap the check mark.",
+  "num.i7.why": "4 ÷ 10 = 0.4, which is 40 percent.",
+  "num.i8": "How efficient is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "170 ÷ 200 = 0.85, which is 85 percent.",
+  "num.i9": "How many joules of work come out? Tap one. Then tap the check mark.",
+  "num.i9.why": "0.8 × 500 = 400 joules come out as work.",
+  "num.i10": "How many joules become warmth? Tap one. Then tap the check mark.",
+  "num.i10.why": "The rest is warmth: 500 − 400 = 100 joules.",
+  "num.i11": "How much must go in? Tap one. Then tap the check mark.",
+  "num.i11.why": "300 ÷ 0.6 = 500 joules must go in.",
+  "num.i12": "How many units reach the wheels? Tap one. Then tap the check mark.",
+  "num.i12.why": "The gears pass on 90 percent of 30, which is 27.",
+  "num.i13": "How much of 100 units comes out of the battery? Tap one. Then tap the check mark.",
+  "num.i13.why": "0.85 × 0.90 = 0.765, so 76.5 units come out.",
+  "num.i14": "How much of the fuel's energy warms the room? Tap one. Then tap the check mark.",
+  "num.i14.why": "0.4 × 0.95 × 1 = 0.38, which is 38 percent.",
+  "num.i15": "What is the whole plant's efficiency? Tap one. Then tap the check mark.",
+  "num.i15.why": "0.88 × 0.42 × 0.97 is about 0.36, or 36 percent.",
+  "num.i16": "Which one helps the whole most? Tap one. Then tap the check mark.",
+  "num.i16.why": "Going from 50 to 55 is the largest gain: 55 ÷ 50 = 1.1.",
+  "num.i17": "What is the new whole? Tap one. Then tap the check mark.",
+  "num.i17.why": "0.8 × 0.55 × 0.9 = 0.396, which is 39.6 percent.",
+  "num.i18": "What is the new whole? Tap one. Then tap the check mark.",
+  "num.i18.why": "0.8 × 0.5 × 0.95 = 0.38, which is 38 percent.",
+  "num.i19": "What do you improve? Tap one. Then tap the check mark.",
+  "num.i19.why": "90 ÷ 60 is 1.5, far more than 45 ÷ 40.",
+  "num.i20": "Where do the other 2 come from? Tap one. Then tap the check mark.",
+  "num.i20.why": "A heat pump moves heat that is there already, from outside.",
+  "num.i21": "How many units of heat for 100 units of fuel? Tap one. Then tap the check mark.",
+  "num.i21.why": "40 units of electricity × 3 = 120 units of heat, partly from outside air.",
+  "num.i22": "Where are the other 10? Tap one. Then tap the check mark.",
+  "num.i22.why": "Energy does not vanish, so the rest is in the warm exhaust.",
+  "num.i23": "Where are those 25 units now? Tap one. Then tap the check mark.",
+  "num.i23.why": "In the end all of it becomes warmth in brakes, air and road.",
+  "num.i24": "What is the whole? Tap one. Then tap the check mark.",
+  "num.i24.why": "0.95 × 0.9 × 0.3 is about 0.257, or 25.7 percent.",
+  "num.i25": "What does the other one have? Tap one. Then tap the check mark.",
+  "num.i25.why": "0.36 ÷ 0.9 = 0.4, which is 40 percent.",
+  "num.i26": "What saves most? Tap one. Then tap the check mark.",
+  "num.i26.why": "Energy that is not needed at all is saved in full.",
+  "num.i27": "Which uses less fuel for the same heat? Tap one. Then tap the check mark.",
+  "num.i27.why": "Per 100 units of heat, A needs 250 of fuel and B about 111.",
+  "num.i28": "How many joules a second become warmth at once? Tap one. Then tap the check mark.",
+  "num.i28.why": "The rest of the energy is warmth: 40 − 12 = 28.",
+  "num.i29": "What is true? Tap one. Then tap the check mark.",
+  "num.i29.why": "More useful energy than went in is impossible.",
+  "num.i30": "What do you get, about? Tap one. Then tap the check mark.",
+  "num.i30.why": "0.92 × 0.7 = 0.644, which is 64.4 percent.",
+  "pos": "Is this claim possible? Tap one. Then tap the check mark.",
+  "pos.p": "useful energy and warmth together equal the energy that goes in",
+  "pos.i": "more energy comes out than goes in, or some vanishes",
+  "pos.h": "the machine takes extra heat from another place",
+  "pos.r1": "90 J of work and 10 J of warmth add up to 100 J.",
+  "pos.r2": "8 J of light and 12 J of warmth add up to 20 J.",
+  "pos.r3": "0.9 × 0.8 = 0.72, so 72 percent is right.",
+  "pos.r4": "All 100 J end as warmth, which is what is wanted here.",
+  "pos.r5": "All 5 J end as warmth, and nothing vanishes.",
+  "pos.r6": "260 of 400 J is 65 percent, and the rest is warmth.",
+  "pos.r7": "200 of 1,000 J is 20 percent, and the rest is warmth.",
+  "pos.r8": "480 of 500 J is 96 percent, and the rest is warmth.",
+  "pos.r9": "85 J come back and 15 J became warmth.",
+  "pos.r10": "0.9 × 0.9 × 0.9 = 0.729, about 73 percent.",
+  "pos.r11": "110 J is more than the 100 J that went in.",
+  "pos.r12": "Each round loses some, so it cannot go on for ever.",
+  "pos.r13": "12 J cannot simply vanish.",
+  "pos.r14": "A chain cannot be better than its weakest step.",
+  "pos.r15": "Gears make no energy, so 330 J cannot come out.",
+  "pos.r16": "A chain with a 50 percent step cannot reach 60 percent.",
+  "pos.r17": "Nothing goes in, so 5 J cannot keep coming out.",
+  "pos.r18": "45 J of light is more than the 30 J that went in.",
+  "pos.r19": "1,200 J is more than the 1,000 J that went in.",
+  "pos.r20": "60 J of work and 60 J of heat make 120 J from 100 J.",
+  "pos.r21": "2 kWh of the heat come from outside.",
+  "pos.r22": "250 J of the warmth came out of the food.",
+  "pos.r23": "It carries heat along and does not make it.",
+  "pos.r24": "It uses the same warmth again instead of making all new.",
+  "pos.r25": "200 J of the heat come from the air in the cellar.",
+  "pos.r26": "It adds heat taken from inside the box.",
+  "pos.r27": "4 kWh of the heat are taken from the air.",
+  "pos.r28": "Most of the heat comes from the ground.",
+  "pos.r29": "Extra heat is taken from below the ice.",
+  "pos.r30": "Cold air still holds some heat that can be moved."
+ },
+ "words": {
+  "all three help the same": "all three help equally",
+  "the 50 percent step, for it is weakest": "the 50 percent step, as it is weakest",
+  "the 60 percent step, for it can gain more": "the 60 step, for it gains more",
+  "from the air or ground outside": "from outside air or ground",
+  "in warm brakes, air and road": "in warm brakes, air, road",
+  "Switch it off for the whole night": "Switch it off all night"
+ }
+}

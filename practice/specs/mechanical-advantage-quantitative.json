@@ -1,0 +1,929 @@
+{
+ "topic": "mechanical-advantage-quantitative",
+ "learner": "self",
+ "understand": {
+  "ma": "mechanical advantage (MA) = force that comes out ÷ force you put in; it has no unit",
+  "ideal": "the ideal MA comes from the shape: way of your hand ÷ way of the load; for a lever: length of your arm ÷ length of the load's arm; for a ramp: length ÷ height",
+  "actual": "the actual MA comes from measured forces; friction makes it smaller than the ideal one",
+  "eff": "efficiency = actual MA ÷ ideal MA = work out ÷ work in; never more than 100 percent",
+  "work": "work = force × way; a machine without friction gives back just as much work as it gets",
+  "less": "an MA below 1 means less force and more way: a broom, a fishing rod",
+  "chain": "machines in a row: their MAs multiply"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "works out ideal and actual MA, forces and ways"
+  },
+  "prop": {
+   "claim": "produce",
+   "does": "uses “three times the force, a third of the way”"
+  },
+  "eff": {
+   "claim": "produce",
+   "does": "works out efficiency as a percent"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells ideal, actual and efficiency apart"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "measures or judges a machine and mends a claim"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "divides the wrong way round",
+   "suggests": "out over in; your way over the load's way",
+   "next": "will the answer be more or less than 1?"
+  },
+  "adds-or-subtracts": {
+   "looks": "adds or subtracts",
+   "suggests": "an advantage says “how many times”",
+   "next": "divide"
+  },
+  "mixes-ideal-and-actual": {
+   "looks": "takes the shape for the measurement, or the other way round",
+   "suggests": "lengths give the ideal, forces the actual one",
+   "next": "are these lengths or forces?"
+  },
+  "wins-work": {
+   "looks": "lets a machine give more work than it gets",
+   "suggests": "more force is paid for with more way",
+   "next": "multiply force × way on both sides"
+  },
+  "forgets-friction": {
+   "looks": "leaves out the loss",
+   "suggests": "real machines rub",
+   "next": "is the measured force larger than the ideal one?"
+  },
+  "tell-as-ideal": {
+   "looks": "puts it under the ideal MA, wrongly",
+   "suggests": "that one uses only lengths, as if nothing rubbed",
+   "next": "are there forces or percents here?"
+  },
+  "tell-as-actual": {
+   "looks": "puts it under the actual MA, wrongly",
+   "suggests": "that one needs both measured forces",
+   "next": "was the load divided by the push?"
+  },
+  "tell-as-efficiency": {
+   "looks": "puts it under efficiency, wrongly",
+   "suggests": "that compares two advantages or two amounts of work",
+   "next": "is something compared with the best possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-times-the-force",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You push with 100 N. The lever lifts 250 N.",
+      "a": "2.5",
+      "no": {
+       "0.4": "turns-it-round",
+       "150": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You pull with 80 N. The load is 180 N.",
+      "a": "2.25",
+      "no": {
+       "0.44": "turns-it-round",
+       "100": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You push a broom with 30 N. The far end sweeps with 10 N.",
+      "a": "0.33",
+      "no": {
+       "3": "turns-it-round",
+       "20": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You turn a screwdriver handle with 20 N. The blade pushes with 100 N.",
+      "a": "5",
+      "no": {
+       "0.2": "turns-it-round",
+       "80": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lever: your arm 2 m, load arm 0.5 m.",
+      "a": "4",
+      "no": {
+       "0.25": "turns-it-round",
+       "1.5": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lever: your arm 90 cm, load arm 40 cm.",
+      "a": "2.25",
+      "no": {
+       "50": "adds-or-subtracts",
+       "0.44": "turns-it-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ramp: 6 m long, 2.5 m high.",
+      "a": "2.4",
+      "no": {
+       "3.5": "adds-or-subtracts",
+       "0.42": "turns-it-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ramp: 5 m long, 1 m high.",
+      "a": "5",
+      "no": {
+       "4": "adds-or-subtracts",
+       "0.2": "turns-it-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Pulleys: you pull 8 m of rope, and the load rises 2 m.",
+      "a": "4",
+      "no": {
+       "6": "adds-or-subtracts",
+       "0.25": "turns-it-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Wheel and axle: the wheel is 32 cm wide, the axle 5 cm. You turn the wheel.",
+      "a": "6.4",
+      "no": {
+       "27": "adds-or-subtracts",
+       "0.16": "turns-it-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ideal MA 4. The load is 600 N. No friction.",
+      "a": "150 N",
+      "no": {
+       "2,400 N": "turns-it-round",
+       "596 N": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ideal MA 5. You push with 40 N. No friction.",
+      "a": "200 N",
+      "no": {
+       "8 N": "turns-it-round",
+       "45 N": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "MA 3 without friction. The load should rise 20 cm.",
+      "a": "60 cm",
+      "no": {
+       "6.7 cm": "turns-it-round",
+       "20 cm": "wins-work"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "MA 6 without friction. Your hand moves 30 cm.",
+      "a": "5 cm",
+      "no": {
+       "180 cm": "wins-work",
+       "24 cm": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You push with 100 N over 3 m.",
+      "a": "300 J",
+      "no": {
+       "33 J": "turns-it-round",
+       "103 J": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A machine without friction gets 300 J of work. The load is 600 N.",
+      "a": "0.5 m",
+      "no": {
+       "2 m": "turns-it-round",
+       "300 m": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A machine triples the force. No friction.",
+      "a": "It is a third of yours",
+      "no": {
+       "It is three times yours": "wins-work",
+       "It is as long as yours": "wins-work"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ramp: 3 m long, 1 m high. The box weighs 500 N, and you push with 200 N.",
+      "a": "2.5",
+      "no": {
+       "3": "mixes-ideal-and-actual",
+       "0.4": "turns-it-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ramp: 3 m long, 1 m high. The box weighs 500 N, and you push with 200 N.",
+      "a": "3",
+      "no": {
+       "2.5": "mixes-ideal-and-actual",
+       "0.33": "turns-it-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ideal MA 3, actual MA 2.4.",
+      "a": "80 percent",
+      "no": {
+       "125 percent": "turns-it-round",
+       "60 percent": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ideal MA 5, actual MA 4.5.",
+      "a": "90 percent",
+      "no": {
+       "111 percent": "turns-it-round",
+       "50 percent": "adds-or-subtracts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pulleys with ideal MA 4 are 75 percent efficient.",
+      "a": "3",
+      "no": {
+       "4": "forgets-friction",
+       "5.3": "turns-it-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A screw jack: ideal MA 100, efficiency 30 percent.",
+      "a": "30",
+      "no": {
+       "70": "adds-or-subtracts",
+       "100": "forgets-friction"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You put in 500 J. The machine gives 400 J to the load.",
+      "a": "in warmth from rubbing",
+      "no": {
+       "they no longer exist": "forgets-friction",
+       "still stored in your hand": "wins-work"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A seller says: “MA 10, and your hand moves no farther than the load.”",
+      "a": "It cannot be",
+      "no": {
+       "It needs good oil": "forgets-friction",
+       "It is a strong lever": "wins-work"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“This lever has an efficiency of 120 percent.”",
+      "a": "Something was measured wrong",
+      "no": {
+       "The lever is very good": "wins-work",
+       "The load was light": "forgets-friction"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A lever with MA 2 pulls on a rope of a pulley with MA 3. No friction.",
+      "a": "6",
+      "no": {
+       "5": "adds-or-subtracts",
+       "1.5": "turns-it-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tweezers: you press with 6 N, the tips press with 2 N.",
+      "a": "more way and finer control",
+      "no": {
+       "three times the force": "turns-it-round",
+       "extra work": "wins-work"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A box weighs 400 N. Ramp A is 2 m long, ramp B 4 m; both are 1 m high. No friction.",
+      "a": "400 J each",
+      "no": {
+       "A 800 J, B 1,600 J": "wins-work",
+       "A 200 J, B 100 J": "turns-it-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A smooth ramp is 4 m long and 1 m high. Then it is covered with a rough mat.",
+      "a": "the actual MA",
+      "no": {
+       "the ideal MA": "mixes-ideal-and-actual",
+       "the height of the ramp": "mixes-ideal-and-actual"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A nutcracker: your hand is 15 cm from the hinge, the nut 3 cm. The nut needs 200 N. No friction.",
+      "a": "40 N",
+      "no": {
+       "1,000 N": "turns-it-round",
+       "188 N": "adds-or-subtracts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-force-less-way",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "what-percent-arrives",
+   "can": "eff",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "shape-force-or-share",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mam",
+    "groups": {
+     "i": "the ideal MA",
+     "a": "the actual MA",
+     "e": "the efficiency"
+    },
+    "items": [
+     {
+      "t": "ramp length 4 m, ramp height 1 m",
+      "g": "i",
+      "w": "r1",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "your arm 80 cm, load arm 20 cm",
+      "g": "i",
+      "w": "r2",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "rope pulled 6 m, load raised 2 m",
+      "g": "i",
+      "w": "r3",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "wheel 40 cm wide, axle 8 cm wide",
+      "g": "i",
+      "w": "r4",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "pedal moves 10 cm, brake shoe moves 1 cm",
+      "g": "i",
+      "w": "r5",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "handle goes round 60 cm, screw moves in 0.2 cm",
+      "g": "i",
+      "w": "r6",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "wedge 12 cm long, 3 cm thick",
+      "g": "i",
+      "w": "r7",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "four rope parts hold the load, one rope part is pulled",
+      "g": "i",
+      "w": "r8",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "hand moves 15 cm, tip of the rod moves 90 cm",
+      "g": "i",
+      "w": "r9",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "distance hand to hinge 18 cm, distance nut to hinge 3 cm",
+      "g": "i",
+      "w": "r10",
+      "e": {
+       "a": "tell-as-actual",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "load 450 N, push 150 N",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "box 500 N, push up the ramp 200 N",
+      "g": "a",
+      "w": "r12",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "stone 900 N, measured pull at the rope 300 N",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "blade presses 80 N, hand presses 20 N",
+      "g": "a",
+      "w": "r14",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "broom end sweeps with 5 N, hand pushes with 15 N",
+      "g": "a",
+      "w": "r15",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "bucket 120 N, scale in the rope shows 70 N",
+      "g": "a",
+      "w": "r16",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "lid needs 60 N, opener is pushed with 12 N",
+      "g": "a",
+      "w": "r17",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "car wheel rises with 3,000 N, jack handle needs 100 N",
+      "g": "a",
+      "w": "r18",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "scale at the load 40 N, scale at the hand 10 N",
+      "g": "a",
+      "w": "r19",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "crate 800 N, two people push with 250 N together",
+      "g": "a",
+      "w": "r20",
+      "e": {
+       "i": "tell-as-ideal",
+       "e": "tell-as-efficiency"
+      }
+     },
+     {
+      "t": "MA by forces 3.2, MA by lengths 4",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "work out 270 J, work in 300 J",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "measured MA 18, MA without friction 60",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "the machine gives 95 J, you put in 100 J",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "pull needed without friction 50 N, pull measured 80 N",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "60 J reach the load, 40 J become warmth",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "MA with the rusty hinge 2, MA by the drawing 5",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "work at the load 200 J, work of the hand 240 J",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "energy that arrives 45 J, energy lost by rubbing 5 J",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     },
+     {
+      "t": "MA of the oiled pulley 3.8, number of rope parts 4",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "i": "tell-as-ideal",
+       "a": "tell-as-actual"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "coin-lever-numbers",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "6",
+      "d": "4",
+      "h": "12",
+      "a": "ideal MA 12 ÷ 4 = 3, so 2 coins balance 6; the load goes up 2 mm"
+     },
+     {
+      "l": "8",
+      "d": "3",
+      "h": "12",
+      "a": "ideal MA 12 ÷ 3 = 4, so 2 coins balance 8; the load goes up 1.5 mm"
+     },
+     {
+      "l": "6",
+      "d": "6",
+      "h": "12",
+      "a": "ideal MA 12 ÷ 6 = 2, so 3 coins balance 6; the load goes up 3 mm"
+     },
+     {
+      "l": "9",
+      "d": "4",
+      "h": "12",
+      "a": "ideal MA 12 ÷ 4 = 3, so 3 coins balance 9; the load goes up 2 mm"
+     },
+     {
+      "l": "4",
+      "d": "7",
+      "h": "14",
+      "a": "ideal MA 14 ÷ 7 = 2, so 2 coins balance 4; the load goes up 3 mm"
+     }
+    ]
+   },
+   "materials": "a stiff ruler of 30 cm, a round pencil, tape, 12 equal coins, paper; a table",
+   "setup": "tape the pencil to the table so that it cannot roll | lay the ruler across it so that it balances: the 15 cm mark is about over the pencil; tape bits of paper to the lighter side if it tips | stack {l} coins on one side, with their middle {d} cm from the pencil: that is the load",
+   "ask": "reckon first: how many coins are needed {h} cm from the pencil on the other side? | try it; add coins one at a time until the load just lifts | write: ideal MA from the distances, MA from the coins | compare: {a} | reckon with the distances: when the far coins go down by 6 mm, how far does the load go up?",
+   "watch": [
+    {
+     "see": "it tips a little too early or too late",
+     "means": "coins are not exactly on their marks, or the ruler was not level before",
+     "next": "measure to the middle of the coins and level it again"
+    },
+    {
+     "see": "you need one coin more than reckoned",
+     "means": "the ruler rubs a little on the pencil, and one coin is a big step",
+     "next": "that gap between reckoned and real is what “actual” means"
+    },
+    {
+     "see": "you count the distance from the end of the ruler",
+     "means": "distances go from the pencil",
+     "next": "put a finger on the pencil and count from there"
+    }
+   ],
+   "safety": "small coins on a ruler only: nothing heavy, and no hitting the ruler so that coins fly; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "is-the-ad-true",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Our lever: push 50 N over 10 cm and lift 500 N by 10 cm!",
+      "e": "5 J in and 50 J out: impossible; the load can rise 1 cm at most"
+     },
+     {
+      "x": "Our pulley: pull 100 N over 4 m and lift 360 N by 1 m!",
+      "e": "400 J in, 360 J out: possible, 90 percent"
+     },
+     {
+      "x": "Our ramp: 5 m long, 1 m high, and you push only 100 N for a box of 600 N!",
+      "e": "500 J in, 600 J out: impossible; without friction it takes 120 N"
+     },
+     {
+      "x": "Our jack: MA 200! (small print: turn the handle 40 m to raise 10 cm)",
+      "e": "ideal MA 400, so 50 percent efficient: possible, but slow"
+     },
+     {
+      "x": "Our grabber has an MA of only 0.25, so it is useless.",
+      "e": "it gives four times the way with a quarter of the force: good for light things far away"
+     },
+     {
+      "x": "Our oil makes any machine 110 percent efficient!",
+      "e": "impossible; oil can only bring it closer to 100"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented ad: “{x}”",
+   "ask": "write the numbers down: forces, ways, work in and work out | is it possible, impossible, or possible but not good? | compare: {e} | write the ad again so that it is honest | which one measurement would you ask to see?",
+   "watch": [
+    {
+     "see": "you look only at the force",
+     "means": "force alone can grow",
+     "next": "multiply force × way on both sides"
+    },
+    {
+     "see": "you call everything impossible",
+     "means": "large forces are fine if the way is short",
+     "next": "reckon the work before you judge"
+    },
+    {
+     "see": "you mix N, cm and m",
+     "means": "then the joules are wrong",
+     "next": "write every way in meters"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i1.why": "250 ÷ 100",
+  "num.i2": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i2.why": "180 ÷ 80",
+  "num.i3": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i3.why": "10 ÷ 30; less force, more way",
+  "num.i4": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i4.why": "100 ÷ 20",
+  "num.i5": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i5.why": "2 ÷ 0.5",
+  "num.i6": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i6.why": "90 ÷ 40",
+  "num.i7": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i7.why": "6 ÷ 2.5",
+  "num.i8": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i8.why": "5 ÷ 1",
+  "num.i9": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i9.why": "8 ÷ 2",
+  "num.i10": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i10.why": "32 ÷ 5",
+  "num.i11": "How hard must you push? Tap one. Then tap the check mark.",
+  "num.i11.why": "600 ÷ 4",
+  "num.i12": "What load can you hold? Tap one. Then tap the check mark.",
+  "num.i12.why": "40 × 5",
+  "num.i13": "How far must your hand move? Tap one. Then tap the check mark.",
+  "num.i13.why": "20 × 3",
+  "num.i14": "How far does the load move? Tap one. Then tap the check mark.",
+  "num.i14.why": "30 ÷ 6",
+  "num.i15": "How much work do you put in? Tap one. Then tap the check mark.",
+  "num.i15.why": "force × way: 100 × 3",
+  "num.i16": "How high does it rise? Tap one. Then tap the check mark.",
+  "num.i16.why": "300 ÷ 600",
+  "num.i17": "What happens to the way of the load? Tap one. Then tap the check mark.",
+  "num.i17.why": "force × way must stay the same",
+  "num.i18": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i18.why": "measured forces: 500 ÷ 200",
+  "num.i19": "What is the ideal mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i19.why": "lengths: 3 ÷ 1",
+  "num.i20": "What is the efficiency? Tap one. Then tap the check mark.",
+  "num.i20.why": "2.4 ÷ 3 = 0.8",
+  "num.i21": "What is the efficiency? Tap one. Then tap the check mark.",
+  "num.i21.why": "4.5 ÷ 5 = 0.9",
+  "num.i22": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i22.why": "4 × 0.75",
+  "num.i23": "What is the actual mechanical advantage? Tap one. Then tap the check mark.",
+  "num.i23.why": "100 × 0.30",
+  "num.i24": "Where are the other 100 J? Tap one. Then tap the check mark.",
+  "num.i24.why": "energy is not lost, only spread out",
+  "num.i25": "What do you say? Tap one. Then tap the check mark.",
+  "num.i25.why": "ten times the force and the same way would give ten times the work",
+  "num.i26": "What does that mean? Tap one. Then tap the check mark.",
+  "num.i26.why": "work cannot come from nowhere",
+  "num.i27": "What is the MA of both together? Tap one. Then tap the check mark.",
+  "num.i27.why": "2 × 3",
+  "num.i28": "What do you gain? Tap one. Then tap the check mark.",
+  "num.i28.why": "MA 0.33: less force, longer way",
+  "num.i29": "How much work does each need? Tap one. Then tap the check mark.",
+  "num.i29.why": "200 × 2 and 100 × 4; the longer one only halves the push",
+  "num.i30": "What changes? Tap one. Then tap the check mark.",
+  "num.i30.why": "the shape is the same, but it rubs more",
+  "num.i31": "How hard must you press? Tap one. Then tap the check mark.",
+  "num.i31.why": "15 ÷ 3 = 5; 200 ÷ 5",
+  "mam": "What can you work out from these two numbers? Tap one. Then tap the check mark.",
+  "mam.i": "two lengths or two ways of the machine give what it would do without friction",
+  "mam.a": "two measured forces give what it really does",
+  "mam.e": "real result compared with the best possible one",
+  "mam.r1": "length ÷ height",
+  "mam.r2": "two lengths of a lever",
+  "mam.r3": "two ways",
+  "mam.r4": "two widths of the same machine",
+  "mam.r5": "two ways",
+  "mam.r6": "two ways for one turn",
+  "mam.r7": "two lengths of a wedge",
+  "mam.r8": "counting rope parts is like comparing the ways",
+  "mam.r9": "two ways; below 1",
+  "mam.r10": "two lengths",
+  "mam.r11": "two forces, measured",
+  "mam.r12": "two forces; it does not matter how long the ramp is",
+  "mam.r13": "two forces",
+  "mam.r14": "two forces",
+  "mam.r15": "two forces; below 1",
+  "mam.r16": "a scale measures a force",
+  "mam.r17": "two forces",
+  "mam.r18": "two forces",
+  "mam.r19": "two scales, two forces",
+  "mam.r20": "two forces",
+  "mam.r21": "how much of the best possible is reached",
+  "mam.r22": "270 ÷ 300 = 90 percent",
+  "mam.r23": "18 ÷ 60 = 30 percent",
+  "mam.r24": "95 percent",
+  "mam.r25": "50 ÷ 80: what part of your pull does the lifting",
+  "mam.r26": "60 of 100 joules",
+  "mam.r27": "2 ÷ 5 = 40 percent",
+  "mam.r28": "200 J out of 240 J compares work out with work in.",
+  "mam.r29": "45 of 50 joules",
+  "mam.r30": "measured against ideal"
+ },
+ "jobs": {
+  "number": "how-many-times-the-force",
+  "find the error": "is-the-ad-true",
+  "new place": "shape-force-or-share"
+ },
+ "left_out": {
+  "whole numbers and first cases": "mechanical-advantage-intro",
+  "which advantage suits which job": "mechanical-advantage-in-real-life"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mechanical_advantage"
+ ]
+}

@@ -21,61 +21,79 @@ status: validated
 # Writing and Interpreting Algebraic Expressions
 
 ## Core Idea
-Translating between verbal descriptions and algebraic expressions is a core algebra skill. "Three more than twice a number" becomes 2n + 3. "The quotient of a number and five, decreased by four" becomes n/5 − 4. This requires knowing which operations correspond to which words (sum = addition, product = multiplication, difference = subtraction, quotient = division) and understanding the order in which they combine. This skill is the bridge from word problems to equations — you cannot solve a word problem algebraically without first writing the correct expression.
+You can turn words into an expression: “3 more than twice a number” is 2n + 3. First say which number the letter stands for.
+
+Watch the order: “5 less than n” is n − 5. “The sum of” makes a group with parentheses, so twice the sum of n and 4 is 2(n + 4). Put in a number to test it.
 
 ## How It's Best Learned
-Build a reference chart of key phrases and their operations. Practice one direction at a time (verbal to algebraic, then algebraic to verbal). Use context-rich problems where students must identify the variable and the operations. Emphasize that "less than" and "subtracted from" reverse the order: "5 less than x" is x − 5, not 5 − x.
+1. Read the phrase and ask which number is unknown. Write “n = the number of …”.
+2. Make a list: sum is +, difference is −, product is × and quotient is ÷.
+3. Try the phrase with a number first. “5 less than 12” is 12 − 5 = 7, so write n − 5.
+4. Look for a group. In “twice the sum of n and 4”, make the sum first: 2(n + 4).
+5. Compare “twice n, plus 4”, which is 2n + 4.
+6. Test both with n = 1. You get 10 and 6.
+7. Go back: read 4(n − 7) + 2 aloud in words.
+
+If you are stuck, do the steps with a number and write each step down.
 
 ## Common Misconceptions
-- "5 less than a number" written as 5 − n instead of n − 5.
-- "Twice a number plus 3" written as 2(n + 3) instead of 2n + 3 — confusing when to use parentheses.
-- Not identifying what the variable represents before writing the expression.
+- “5 less than n is 5 − n.” Start with n: it is n − 5.
+- “5 less than n and 5 is less than n are the same.” The second compares: 5 < n.
+- “Twice the sum of n and 4 is 2n + 4.” The whole sum is doubled: 2(n + 4).
+- “h is the bike.” h is a number, such as how many hours.
+- “d dimes and n nickels are d + n cents.” It is 10d + 5n, since d + n counts coins.
 
 ## Questions
 
 ```yaml
-- question: "A student translates 'five less than a number' as 5 − n. What is the correct expression, and what went wrong?"
+- question: "Somebody writes “nine less than a number” as 9 − n. What is right?"
   type: multiple-choice
   options:
-    - "Correct expression: n − 5; the student wrote the numbers in reading order, but 'less than' reverses the subtraction"
-    - "Correct expression: 5 − n; the student is actually right"
-    - "Correct expression: n + 5; 'less than' should be treated as addition"
-    - "Correct expression: −5n; 'less than' signals a negative coefficient"
-  answer: 0
-  explanation: "'Five less than a number' means: start with the number and remove 5 from it — that's n − 5. The phrase 'less than' describes what the result is relative to n, so n comes first in the subtraction. The student read left-to-right and wrote 5 − n, which would mean something different: a number that is n less than 5. Whenever you see 'less than' or 'subtracted from,' the reading order reverses the operation order."
+    - "9 − n"
+    - "n + 9"
+    - "n − 9"
+    - "9n"
+  answer: 2
+  explanation: "Start with the number and take 9 away. Test it with 12: nine less than 12 is 3."
 
-- question: "Which expression correctly translates 'twice the sum of a number and 4'?"
+- question: "Which expression is “three times the sum of a number and 5”?"
   type: multiple-choice
   options:
-    - "2n + 4"
-    - "2(n + 4)"
-    - "2n + 8"
-    - "n + 8"
+    - "(3n) + 5"
+    - "3(n + 5)"
+    - "(5n) + 3"
+    - "n + 15"
   answer: 1
-  explanation: "'The sum of a number and 4' signals a grouping — n + 4 must be computed first. 'Twice the sum' means that whole group is multiplied by 2, giving 2(n + 4). Compare this to 'twice a number, plus 4' which gives 2n + 4 — here you double first, then add. The phrase 'the sum of…' acts like parentheses in language, indicating that everything inside belongs together before other operations are applied."
+  explanation: "The sum is made first, and all of it is tripled. The expression 3n + 5 is “three times a number, plus 5”."
 
-- question: "The phrase 'the quotient of n and 5, decreased by 4' translates to n/5 − 4, not 4 − n/5."
+- question: "“The quotient of n and 5, reduced by 4” is n/5 − 4."
   type: true-false
   answer: true
-  explanation: "'The quotient of n and 5' means n divided by 5, giving n/5. 'Decreased by 4' means subtract 4 from what came before: n/5 − 4. If the expression were '4 decreased by the quotient of n and 5,' that would be 4 − n/5. The phrase 'decreased by' follows the same reading-order logic as 'less than' — you subtract from what was stated before, not the other way around."
+  explanation: "First divide n by 5, then take 4 away. For n = 50 it is 6."
 
-- question: "In the expression 4(n − 7) + 2, the parentheses are optional because multiplication distributes, so you could write 4n − 7 + 2 instead."
+- question: "In 4(n − 7) + 2 you may leave the parentheses out."
   type: true-false
   answer: false
-  explanation: "The parentheses change the meaning. 4(n − 7) + 2 distributes to 4n − 28 + 2 = 4n − 26. Without parentheses, 4n − 7 + 2 = 4n − 5, which is a different expression. Removing the parentheses would only multiply the n by 4, leaving the −7 unchanged. The parentheses indicate that the entire quantity (n − 7) is multiplied by 4 — this is exactly the distinction between 'twice the sum of a number and 7' (2(n+7)) and 'twice a number, plus 7' (2n+7)."
+  explanation: "4n − 7 + 2 would take away 7 only once. For n = 7 the first gives 2, and the second gives 23."
 
-- question: "Explain why 'five less than a number' translates to n − 5 and not 5 − n. What is it about the phrase 'less than' that reverses the order?"
+- question: "A pool costs 6 dollars to get in and 2 dollars for each hour. Write the price for some hours. What does your letter stand for?"
   type: short-answer
-  answer: "'Five less than a number' means the result is 5 fewer than the number — so you start with n and subtract 5, giving n − 5. The phrase 'less than' describes the result in relation to the number: the number n is the reference point, and we remove 5 from it. In English, 'less than' reads with the amount first ('five less than') but the math puts the reference quantity first (n − 5). This reversal occurs because 'less than' is a comparison phrase — it identifies the base value that comes second in the sentence but first in the subtraction."
-  explanation: "This is one of the most consistently confused translations in algebra. A useful check: substitute a number. 'Five less than 10' should be 5 (ten minus five), not −5 (five minus ten). So n − 5 is correct. The same reversal applies to 'subtracted from': 'n subtracted from 10' is 10 − n, not n − 10."
+  answer: "6 + 2h, where h is the number of hours"
+  explanation: "The 6 is paid once, and the 2 for every hour. A letter stands for a number, not for a thing."
 ```
 
 ## Explainer
 
-You already know that a **variable** is a letter that stands for an unknown or changing number, and you know how to add, subtract, and multiply integers. Writing and interpreting expressions is the skill that connects those pieces to the language of word problems — it is the translation layer between a sentence in English and a string of symbols a mathematician can work with.
+A sentence and an expression can say the same thing. The expression is just shorter.
 
-The first step in any translation is to name what you do not know. "A store sells notebooks for $3 each" — what is unknown? Maybe the number of notebooks. Call it n. The total cost is then 3n. This is **multiplication expressed by adjacency**: 3n means 3 × n. You know from multiplying integers that order does not matter for multiplication (3 × n = n × 3), but order matters enormously for subtraction. This is where many students stumble: "5 less than n" means you start with n and remove 5, giving n − 5. Reading it left to right — "5 less than" — the 5 comes first in the sentence but second in the expression. Whenever you see "less than" or "subtracted from," the subtraction is reversed from the reading order.
+First name the number. Notebooks cost 3 dollars each. Let n be how many you buy. Then the price is 3n dollars. Watch the units. With h hours and 20 minutes you have 60h + 20 minutes, since each hour has 60.
 
-Addition words — sum, more than, increased by, plus — are symmetric: "n more than 5" and "5 more than n" produce the same result only if we meant the same quantity. But "the sum of n and 5" is n + 5 regardless of order because addition commutes. Multiplication words — product, twice, triple, of, times — also commute. Division words — quotient of, divided by, per — do not: "the quotient of n and 5" is n/5, not 5/n. Building a mental map of these pairings is the core of this skill. Practice it both ways: given a sentence, write the expression; given an expression like 4(n − 7) + 2, write a sentence that describes it — "four times the difference of a number and seven, plus two."
+Some words stand for signs. A sum is plus, a difference is minus, a product is times, and a quotient is divide. With plus and times, order does not matter. With minus and divide, it does. “5 less than n” is n − 5. “The quotient of n and 5” is n/5, not 5/n.
 
-Parentheses carry meaning: they indicate that an operation applies to the result of what is inside, not to individual terms. "Twice the sum of a number and 3" is 2(n + 3) because you add first, then double. "Twice a number, plus 3" is 2n + 3 because you double first, then add. The word "the sum of" signals a grouping — everything in "the sum of…" belongs together inside parentheses. Getting this distinction right is what lets you move to equations next: once you write the correct expression, solving for n is just arithmetic run in reverse.
+Here is one example from start to end: “twice the sum of a number and 3, reduced by 5”. Call the number n. The sum is n + 3. Twice the sum is 2(n + 3). Reduced by 5 it is 2(n + 3) − 5. Test it with n = 1. The sum is 4, twice that is 8, and 8 − 5 = 3. The expression gives 2(1 + 3) − 5 = 3 too.
+
+Without “the sum of”, the grouping changes. “Twice a number, plus 3” is 2n + 3.
+
+Be careful with “is”. “5 is less than n” compares two numbers: 5 < n. Nothing is taken away.
+
+You can go back into words, too. 4(n − 7) + 2 says: four times the difference of n and 7, plus 2.

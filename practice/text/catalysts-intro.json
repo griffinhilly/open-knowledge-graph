@@ -1,0 +1,218 @@
+{
+ "title": "Catalysts",
+ "intro": "You are learning what a catalyst does to a reaction, and what it cannot do. You also meet enzymes, the catalysts in living things.",
+ "errors": {
+  "counts-it-as-used": {
+   "means": "You may have let the reaction use up the catalyst.",
+   "next": "Ask how much of it is left at the end."
+  },
+  "faster-means-more": {
+   "means": "You may think a faster reaction gives more product.",
+   "next": "Look at how much reactant there was at the start."
+  },
+  "changes-the-ends": {
+   "means": "You may have moved the start or the end of the energy graph.",
+   "next": "Find the one part of the curve that a catalyst lowers: the hill."
+  },
+  "takes-heat-for-it": {
+   "means": "You may have taken warmth or grinding for a catalyst.",
+   "next": "Ask whether you could put it in a jar."
+  },
+  "any-will-do": {
+   "means": "You may think any catalyst suits any reaction.",
+   "next": "Ask whether the shapes fit, above all for an enzyme."
+  },
+  "tell-as-k": {
+   "means": "You may have chosen “a catalyst” because the reaction needs this thing.",
+   "next": "Ask whether it is a substance that is still there at the end."
+  },
+  "tell-as-u": {
+   "means": "You may have chosen “used up” because only a little of the thing was there.",
+   "next": "Ask whether the amount gets smaller."
+  },
+  "tell-as-b": {
+   "means": "You may have chosen “only a condition” because the thing speeds the reaction from outside.",
+   "next": "Ask whether it is a substance that you could put in a jar."
+  }
+ },
+ "tasks": {
+  "with-and-without": {
+   "title": "With and without",
+   "about": "This checks that you can say what a catalyst changes and what stays the same."
+  },
+  "catalyst-or-what": {
+   "title": "Catalyst or not?",
+   "about": "This checks that you can tell a catalyst from a reactant and from a condition."
+  },
+  "paper-enzyme": {
+   "title": "Build a paper enzyme",
+   "materials": "paper, a pencil and scissors with round tips",
+   "setup": "Cut one card with a notch like this: {n}. This is your model of an enzyme. Cut 10 small pairs of slips that fit side by side into the notch.",
+   "say": "1. Lay a pair into the notch, join the two slips, take them out and take the next pair.\n2. After 10 pairs, count the slips joined and the enzymes left.\n3. Now lay a slip of another shape on the notch: {o}.\n4. Compare: {r}.\n5. Write one sentence each for “faster”, “not used up” and “choosy”.",
+   "watch": [
+    {
+     "see": "If you count 11 things joined:",
+     "means": "The enzyme is no part of the product.",
+     "next": "Count the slips alone."
+    },
+    {
+     "see": "If you ask why you need the card at all:",
+     "means": "You could join the slips in the air, only less neatly.",
+     "next": "Try three pairs that way and compare."
+    },
+    {
+     "see": "When you crumple the card to act out boiling:",
+     "means": "Its shape is gone, as with an enzyme after strong heat.",
+     "next": "Try to lay a pair in now."
+    }
+   ],
+   "safety": "Use paper only, and sit down while you cut. Hydrogen peroxide, the usual show for this topic, is for a teacher. Watch a film of it instead.",
+   "values": {
+    "a square": "a square",
+    "a round piece": "a round piece",
+    "10 joined, 1 enzyme left; the round one does not lie flat": "10 pairs joined and 1 enzyme left. The round piece does not lie flat in the notch",
+    "a triangle": "a triangle",
+    "a square piece": "a square piece",
+    "10 joined, 1 enzyme left; the square does not fit": "10 pairs joined and 1 enzyme left. The square does not fit",
+    "a half circle": "a half circle",
+    "10 joined, 1 enzyme left; the triangle leaves gaps": "10 pairs joined and 1 enzyme left. The triangle leaves gaps",
+    "two steps, like a stair": "two steps, like a stair",
+    "a plain strip": "a plain strip",
+    "10 joined, 1 enzyme left; the strip sits crooked": "10 pairs joined and 1 enzyme left. The strip sits crooked",
+    "a narrow slot": "a narrow slot",
+    "a wide strip": "a wide strip",
+    "10 joined, 1 enzyme left; the wide strip stays outside": "10 pairs joined and 1 enzyme left. The wide strip stays outside"
+   }
+  },
+  "mend-the-catalyst-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "A homework page says:\n“{x}”",
+   "say": "1. Draw an energy curve: the start, the hill and the end.\n2. Say which part of the drawing the claim moves. Is that allowed?\n3. Compare: {e}.\n4. Write the claim again so that it is true.",
+   "watch": [
+    {
+     "see": "If your new curve ends lower:",
+     "means": "Then the products would be different ones.",
+     "next": "Move only the top of the hill."
+    },
+    {
+     "see": "When you write “speeds up” and stop:",
+     "means": "The sentence does not yet say how.",
+     "next": "Add the path with a lower hill."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "it takes part on the way and is set free again": "A catalyst takes part on the way and is set free again",
+    "it gives none; it opens a path with a lower hill": "A catalyst gives no energy. It opens a path with a lower hill",
+    "the same amount, sooner, if all reactants are used up": "You get the same amount, only sooner, if all reactants are used up",
+    "it is not used up by the reaction, but it can get dirty, clump or be poisoned": "The reaction does not use it up, but it can get dirty, clump or be poisoned",
+    "heat is no substance; it makes meetings harder, but it leaves the hill as it is": "Heat is no substance. It makes particles hit harder, but the hill stays as it is",
+    "each fits only certain substances": "Each enzyme fits only certain substances"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "By how much is the hill lower? Tap one. Then tap the check mark.",
+  "num.i1.why": "The hill is lower by 80 − 50 = 30 units.",
+  "num.i2": "How high is the hill, seen from the start? Tap one. Then tap the check mark.",
+  "num.i2.why": "The hill runs from the start to the top, so 90 − 20 = 70.",
+  "num.i3": "Where do the products lie now? Tap one. Then tap the check mark.",
+  "num.i3.why": "A catalyst lowers only the top, so the start and the products stay where they are.",
+  "num.i4": "How much energy is given off? Tap one. Then tap the check mark.",
+  "num.i4.why": "The energy given off is 60 − 25 = 35. The hill does not count in it.",
+  "num.i5": "How much of it can be filtered out at the end? Tap one. Then tap the check mark.",
+  "num.i5.why": "A catalyst is not used up, so all 2 g are still there.",
+  "num.i6": "How much gas forms with it? Tap one. Then tap the check mark.",
+  "num.i6.why": "The amounts of the reactants are the same, so the amount of gas is the same.",
+  "num.i7": "How many times as fast is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "The times are 30 and 3 minutes, and 30 ÷ 3 = 10.",
+  "num.i8": "Which one is the catalyst? Tap one. Then tap the check mark.",
+  "num.i8.why": "K goes into the first step and comes out of the second.",
+  "num.i9": "What is the sum of both steps? Tap one. Then tap the check mark.",
+  "num.i9.why": "AK and K stand on both sides of the sum, so you cross them out.",
+  "num.i10": "How many can it split in a minute? Tap one. Then tap the check mark.",
+  "num.i10.why": "The piece is free again each time, so 100 × 60 = 6,000.",
+  "num.i11": "What do you expect? Tap one. Then tap the check mark.",
+  "num.i11.why": "Each enzyme fits only certain shapes, and starch is another shape than milk sugar.",
+  "num.i12": "What does the lactase do? Tap one. Then tap the check mark.",
+  "num.i12.why": "Lactase is an enzyme that splits milk sugar into glucose and galactose.",
+  "num.i13": "Why? Tap one. Then tap the check mark.",
+  "num.i13.why": "An enzyme works through its shape, and strong heat bends that shape.",
+  "num.i14": "What do enzymes save? Tap one. Then tap the check mark.",
+  "num.i14.why": "The enzyme gives a lower hill, so mild warmth is enough.",
+  "num.i15": "Why do so few grams last for years? Tap one. Then tap the check mark.",
+  "num.i15.why": "Gases touch the metal, change and leave, while the metal stays.",
+  "num.i16": "What is that good for? Tap one. Then tap the check mark.",
+  "num.i16.why": "The reaction runs at the surface, so a thin film lets more gas touch the metal.",
+  "num.i17": "What did the lead do? Tap one. Then tap the check mark.",
+  "num.i17.why": "The lead covered the metal, so the gases no longer reached it.",
+  "num.i18": "Where is the iron at the end? Tap one. Then tap the check mark.",
+  "num.i18.why": "Ammonia, NH₃, holds no iron, and a catalyst is not used up.",
+  "num.i19": "What does that show? Tap one. Then tap the check mark.",
+  "num.i19.why": "A catalyst can lower one path’s hill more than the other’s.",
+  "num.i20": "What is right? Tap one. Then tap the check mark.",
+  "num.i20.why": "No chemical reaction turns one element into another, with a catalyst or without.",
+  "num.i21": "What is true of a catalyst here? Tap one. Then tap the check mark.",
+  "num.i21.why": "A catalyst gives no energy, so it cannot make such a reaction go by itself.",
+  "num.i22": "What else must be equal? Tap one. Then tap the check mark.",
+  "num.i22.why": "With different amounts, two things would differ, and the test could not tell them apart.",
+  "num.i23": "What is the powder? Tap one. Then tap the check mark.",
+  "num.i23.why": "The reaction ran faster and the powder was not used up.",
+  "num.i24": "What is the powder most likely? Tap one. Then tap the check mark.",
+  "num.i24.why": "There are 4 g less at the end, so the powder was used up.",
+  "num.i25": "Is grinding a catalyst? Tap one. Then tap the check mark.",
+  "num.i25.why": "Grinding adds no substance; it only makes more surface.",
+  "num.i26": "What does the work? Tap one. Then tap the check mark.",
+  "num.i26.why": "Saliva holds an enzyme called amylase, which splits starch.",
+  "num.i27": "Why so many? Tap one. Then tap the check mark.",
+  "num.i27.why": "An enzyme fits only certain substances, like a key fits certain locks.",
+  "num.i28": "Which one had the catalyst, if all else was equal? Tap one. Then tap the check mark.",
+  "num.i28.why": "Curve 2 rises more steeply and ends at the same amount.",
+  "num.i29": "What do both have in common? Tap one. Then tap the check mark.",
+  "num.i29.why": "Both curves end at 40 mL, since a catalyst does not change how much forms.",
+  "num.i30": "What does the tunnel stand for? Tap one. Then tap the check mark.",
+  "num.i30.why": "The two valleys stay where they are, and only the way between them gets easier.",
+  "tell.r1": "Platinum speeds the change and stays in the converter.",
+  "tell.r2": "Lactase is an enzyme, so it splits milk sugar and stays whole.",
+  "tell.r3": "Iron speeds the reaction and stays in the tank.",
+  "tell.r4": "Amylase is an enzyme in saliva, so it splits starch and stays whole.",
+  "tell.r5": "Nickel speeds the joining and is filtered out again.",
+  "tell.r6": "All 3 g of the powder are still there afterward.",
+  "tell.r7": "K takes part and is set free again.",
+  "tell.r8": "Enzymes are proteins that do their work again and again.",
+  "tell.r9": "Catalase is an enzyme, so it splits the peroxide and stays whole.",
+  "tell.r10": "The enzyme in rennet cuts one kind of protein over and over.",
+  "tell.r11": "This enzyme, the most common one in leaves, works again and again.",
+  "tell.r12": "Oxygen joins the iron and ends up in the rust.",
+  "tell.r13": "Carbon monoxide turns into CO₂, so there is less of it.",
+  "tell.r14": "The yeast splits the sugar, so there is less of it.",
+  "tell.r15": "Hydrogen ends up in the ammonia, NH₃.",
+  "tell.r16": "Lactose is split into two smaller sugars, so there is less of it.",
+  "tell.r17": "Only 1 g is found, so 2 g were used up.",
+  "tell.r18": "Carbon dioxide ends up in the sugar.",
+  "tell.r19": "The peroxide reacts while the stick glows, so there is less and less of it.",
+  "tell.r20": "The zinc turns into a zinc compound, so there is less of it.",
+  "tell.r21": "Methane burns and ends up as CO₂ and H₂O.",
+  "tell.r22": "Hydrogen joins the oil, so there is less of it.",
+  "tell.r23": "Heat is no substance; it is a condition of the reaction.",
+  "tell.r24": "Warmth is no substance; it is a condition of the reaction.",
+  "tell.r25": "Light is no substance; it brings energy.",
+  "tell.r26": "Pressure is no substance; it crowds the particles.",
+  "tell.r27": "Stirring is no substance; it brings particles together.",
+  "tell.r28": "Electric current is no substance; it brings energy.",
+  "tell.r29": "Grinding is no substance; it makes more surface.",
+  "tell.r30": "Cold is no substance; it makes the particles meet more slowly and gently.",
+  "tell.r31": "Sunshine is no substance; it brings energy.",
+  "tell.r32": "A spark is no substance; it gives a push of energy.",
+  "tell.r33": "Temperature is no substance; it is a condition of the reaction.",
+  "tell": "What part does the thing in capitals play in this reaction? Tap one. Then tap the check mark.",
+  "tell.k": "It makes the reaction faster and is there again at the end.",
+  "tell.u": "It gets less and ends up in the products.",
+  "tell.b": "Warmth, light, stirring, pressure or grinding is no substance that takes part."
+ },
+ "words": {
+  "Enzymes work at 37 °C. A factory heats to 400 °C for a like reaction.": "Enzymes work at 37 °C (99 °F). A factory heats a like reaction to 400 °C (752 °F).",
+  "Two tests: one with a brown powder, one without. Both at 20 °C.": "Two tests: one with a brown powder, one without. Both at 20 °C (68 °F)."
+ }
+}

@@ -1,0 +1,936 @@
+{
+ "topic": "indirect-speech-acts",
+ "learner": "self",
+ "understand": {
+  "q": "how can a question be a request, and how do you notice it?",
+  "ex": "“Can you pass the salt?” sounds like a question about what you can do; at the table it is a request",
+  "name": "John Searle (1979) called it an indirect speech act: one thing is done by way of another",
+  "steps": "how one gets there: the answer to the plain question is clear already; so why does the other ask? they want what would come next",
+  "both": "the plain meaning does not vanish: one can answer “Sure, here you are,” first to the question and then to the request",
+  "fixed": "some forms are so common that nobody works them out any more: Can you ..., Would you ..., Could you ... please",
+  "same": "the same words can be a real question somewhere else: at the eye doctor's, at a swimming lesson",
+  "custom": "how direct one is differs from family to family and from place to place; indirect is not always friendlier"
+ },
+ "can": {
+  "act": {
+   "claim": "explain",
+   "does": "hears from the scene whether a sentence asks, requests, offers or refuses"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "finds the reply that takes only the words and misses what is wanted"
+  },
+  "ladder": {
+   "claim": "produce",
+   "does": "says one wish on five steps, from the order to the hint"
+  },
+  "misheard": {
+   "claim": "transfer",
+   "does": "explains how a wish was missed and mends it without blame"
+  }
+ },
+ "errors": {
+  "hears-only-the-question": {
+   "looks": "takes it for a real question",
+   "suggests": "it has a question mark",
+   "next": "does the speaker know the answer already? what would they do with a yes?"
+  },
+  "hears-a-request": {
+   "looks": "takes it for a request",
+   "suggests": "“can you” often is one",
+   "next": "does the speaker want something done, or to know something?"
+  },
+  "hears-an-offer": {
+   "looks": "takes it for an offer",
+   "suggests": "something nice is spoken of",
+   "next": "who would do something here, and for whom?"
+  },
+  "hears-a-refusal": {
+   "looks": "takes it for a no",
+   "suggests": "no yes was said",
+   "next": "was anything asked for beforehand? does this stand in the way of it?"
+  },
+  "does-what-is-wanted": {
+   "looks": "names the reply that understands the wish",
+   "suggests": "it is the usual, friendly reply",
+   "next": "look for the reply that fits the words alone"
+  },
+  "answers-something-else": {
+   "looks": "names a reply that fits neither the words nor the wish",
+   "suggests": "it is odd as well",
+   "next": "does this reply answer the question as it stands there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-done",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "q": "it asks: somebody wants to know something",
+     "r": "it requests: somebody is to do something",
+     "o": "it offers something",
+     "n": "it says no to something"
+    },
+    "items": [
+     {
+      "t": "At the table, the salt stands beside Leo. Mia, with a plate of soup: “Can you reach the salt?”",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "At the doctor's, after Leo's shoulder was hurt: “Can you reach the top shelf?”",
+      "g": "q",
+      "w": "r2",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Leo is stretching in vain. Mia, a head taller: “Can you reach it, or shall I?”",
+      "g": "o",
+      "w": "r3",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Hand me the box up there, will you?” Leo, on crutches: “Can I reach that, do you think?”",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "Dad has both arms full in front of the door. “Is the door open?”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "On the phone with the neighbor, who is to water the plants: “Is the door open?”",
+      "g": "q",
+      "w": "r6",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "A shy new boy stands in the hall. Ana, from the room: “The door is open!”",
+      "g": "o",
+      "w": "r7",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Let us tell secrets.” Ana points: “The door is open.”",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "Grandpa in his armchair, a blanket at his feet: “It is chilly in here.”",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Two people test a tent. One is inside: “Is it chilly in there?”",
+      "g": "q",
+      "w": "r10",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "A guest rubs her hands. “Is it chilly in here? I have a warm sweater for you.”",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Come swimming!” Kim holds a toe in the lake: “It is chilly in there.”",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "On the bus Omar has his bag on the seat. A woman with a cane: “Is this seat taken?”",
+      "g": "r",
+      "w": "r13",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "In the theater, before the play. The usher counts: “Is this seat taken?”",
+      "g": "q",
+      "w": "r14",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "A crowded café. A man moves his coat aside: “This seat is not taken.”",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“May I sit here?” “My sister is just getting some juice.”",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "The bag is heavy. Rosa to Finn: “Do you have a hand free?”",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "In a game of cards with gloves on: “Do you have a hand free, or do you hold cards in both?”",
+      "g": "q",
+      "w": "r18",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Rosa is dragging a big bag. Finn: “I have a hand free.”",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Take this one too!” Finn, loaded up to his chin: “Do I look as if I had a hand free?”",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "At eleven at night the drums are going. The neighbor at the door: “Do you know what time it is?”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Little Eli is learning to read the clock. Dad: “Do you know what time it is?”",
+      "g": "q",
+      "w": "r22",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Uma keeps asking for the time. Ben, holding out his watch: “Would you like to keep this until tonight?”",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“One more story!” Mom looks at the clock: “Do you know what time it is?”",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "Gus at the computer: “Do you know anything about printers?” The paper is jammed.",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "In a job talk at a print shop: “Do you know anything about printers?”",
+      "g": "q",
+      "w": "r26",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Gus is cursing at the printer. Ida from behind: “I know something about printers.”",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Ida, can you repair this watch?” “I know something about bicycles.”",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     },
+     {
+      "t": "In class two are whispering. The teacher: “Would you like to share that with all of us?”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "q": "hears-only-the-question",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "A survey about meals: “Would you like to eat with others or alone?”",
+      "g": "q",
+      "w": "r30",
+      "e": {
+       "r": "hears-a-request",
+       "o": "hears-an-offer",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "Pia, with a bag of cherries, to the boy beside her: “Would you like some?”",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "n": "hears-a-refusal"
+      }
+     },
+     {
+      "t": "“Would you like some more fish?” “It was a big piece.”",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "q": "hears-only-the-question",
+       "r": "hears-a-request",
+       "o": "hears-an-offer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "only-the-words",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Can you pass me the bread?”",
+      "a": "“Yes, I can do that.” (does nothing)",
+      "no": {
+       "“Sure, here you are.” (holds out the basket)": "does-what-is-wanted",
+       "“No, it is Tuesday.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the phone: “Is your mother at home?”",
+      "a": "“Yes.” (hangs up)",
+      "no": {
+       "“One moment, I will get her.” (calls her)": "does-what-is-wanted",
+       "“She is very tall.” (hums a tune)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A stranger: “Do you know where the station is?”",
+      "a": "“Yes, I do.” (walks on)",
+      "no": {
+       "“Straight ahead, then left.” (points)": "does-what-is-wanted",
+       "“I came by bus myself.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Would you mind closing the window?”",
+      "a": "“No, I would not.” (stays seated)",
+      "no": {
+       "“Of course not.” (closes it)": "does-what-is-wanted",
+       "“It is made of glass.” (taps on it)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Do you have a pencil?” Everybody is about to write.",
+      "a": "“Yes, three.” (writes on)",
+      "no": {
+       "“Here, take this one.” (holds it out)": "does-what-is-wanted",
+       "“I was here first.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a shop: “Do you have rubber boots in size 38?”",
+      "a": "“Yes.” (keeps on dusting)",
+      "no": {
+       "“Yes, I will bring them.” (fetches two pairs)": "does-what-is-wanted",
+       "“It has not rained.” (looks out)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Could you be a little quieter?”",
+      "a": "“Yes, I could.” (sings on)",
+      "no": {
+       "“Oh, sorry.” (whispers)": "does-what-is-wanted",
+       "“It is a French song.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Have you got a minute?”",
+      "a": "“Yes, sixty seconds.” (reads on)",
+      "no": {
+       "“Yes, what is it?” (puts the book down)": "does-what-is-wanted",
+       "“The clock is new.” (winds it up)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I cannot open this jar.” She holds it out to you.",
+      "a": "“I see.” (looks at it)",
+      "no": {
+       "“Give it to me!” (takes it)": "does-what-is-wanted",
+       "“I like plums too.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Are you going to eat that piece?” Your brother is eyeing the cake.",
+      "a": "“Not before four.” (reads on)",
+      "no": {
+       "“No, you can have it.” (pushes it over)": "does-what-is-wanted",
+       "“It is a round plate.” (turns it)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Who left the wet towel on the bed?” Dad is looking at you.",
+      "a": "“I did.” (goes on playing)",
+      "no": {
+       "“Me. I will hang it up.” (gets up)": "does-what-is-wanted",
+       "“Towels are cotton.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Why don't you sit down?” A friendly host.",
+      "a": "“Because I am standing.” (stands)",
+      "no": {
+       "“Thank you, gladly.” (sits)": "does-what-is-wanted",
+       "“I have two chairs at home.” (looks round)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Do you want to give me a hand?” She is carrying a table.",
+      "a": "“Not really, no.” (watches)",
+      "no": {
+       "“Sure, I will take this end.” (lifts it)": "does-what-is-wanted",
+       "“It has four legs.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Can I ask you something?”",
+      "a": "“You just did.” (turns away)",
+      "no": {
+       "“Yes, go ahead.” (looks up)": "does-what-is-wanted",
+       "“I have asked my aunt.” (scratches an ear)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“You could take the trash down.” Grandma smiles at you.",
+      "a": "“True, I could.” (stays put)",
+      "no": {
+       "“All right.” (takes the bag)": "does-what-is-wanted",
+       "“We live on the second floor.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Did you see that there are dishes in the sink?”",
+      "a": "“Yes, five plates.” (leaves)",
+      "no": {
+       "“I will do them right away.” (rolls up sleeves)": "does-what-is-wanted",
+       "“We ate at six.” (yawns)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Would you know somebody who could walk the dog?” The neighbor looks at you.",
+      "a": "“Yes, two people.” (goes in)",
+      "no": {
+       "“I could do it after school.” (pets the dog)": "does-what-is-wanted",
+       "“He has a brown coat.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the lift, by the buttons: “Are you going to the fifth floor?” The man has his hands full.",
+      "a": "“No, to the third.” (presses 3)",
+      "no": {
+       "“I will press five for you.” (presses 5)": "does-what-is-wanted",
+       "“The lift is new.” (looks at the floor)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Is there any more tea?” Aunt Ina holds out her cup.",
+      "a": "“Yes, half a pot.” (sits there)",
+      "no": {
+       "“Yes.” (pours her some)": "does-what-is-wanted",
+       "“Tea grows on bushes.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Do you remember that you still have my book?”",
+      "a": "“Yes, very well.” (nods)",
+      "no": {
+       "“I will bring it tomorrow.” (makes a note)": "does-what-is-wanted",
+       "“I can remember songs.” (hums one)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Can you tell me what this word means?”",
+      "a": "“Yes, I can.” (says no more)",
+      "no": {
+       "“It means the same as fast.” (shows it)": "does-what-is-wanted",
+       "“It has five letters.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I would like a glass of water.” In a restaurant.",
+      "a": "“I can understand that.” (nods)",
+      "no": {
+       "“I will bring you one.” (goes to get it)": "does-what-is-wanted",
+       "“We open at noon.” (wipes a table)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Must you whistle?” Your sister is learning for a test.",
+      "a": "“No, I do it freely.” (whistles)",
+      "no": {
+       "“Sorry, I will stop.” (stops)": "does-what-is-wanted",
+       "“The test is on Friday.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Do you think that you could hold this door?”",
+      "a": "“I do think so.” (looks on)",
+      "no": {
+       "“Yes.” (holds it firmly)": "does-what-is-wanted",
+       "“It is seven feet high.” (measures it)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Your shoelace is open.”",
+      "a": "“That is right.” (walks on)",
+      "no": {
+       "“Oh, thanks!” (ties it)": "does-what-is-wanted",
+       "“They are my brother's.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Would it be possible to see the menu?”",
+      "a": "“It would be possible.” (goes)",
+      "no": {
+       "“Here it is.” (hands it over)": "does-what-is-wanted",
+       "“The cook is from Rome.” (sets a table)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“What are you doing on Saturday? I have two tickets.”",
+      "a": "“I am sleeping late.” (reads on)",
+      "no": {
+       "“Nothing. I would love to go!” (beams)": "does-what-is-wanted",
+       "“Tickets are made of paper.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Do you see the wet paint on that bench?” Your little brother is about to sit down. You called it out to him.",
+      "a": "“Yes, it is pretty.” (sits down)",
+      "no": {
+       "“Oh!” (stays standing)": "does-what-is-wanted",
+       "“I have a blue bike.” (points to the garage)": "answers-something-else"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Shall we start?” The teacher looks at those who are chatting.",
+      "a": "“Yes, we can.” (chats on)",
+      "no": {
+       "(They fall silent and look up.)": "does-what-is-wanted",
+       "“I started in May.”": "answers-something-else"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“How often do I have to say that dinner is ready?”",
+      "a": "“Four times.” (stays in the room)",
+      "no": {
+       "“I am coming!” (comes running)": "does-what-is-wanted",
+       "“Dinner has six letters.” (spells it)": "answers-something-else"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-order-to-hint",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody is to turn down the music",
+      "o": "“Turn down the music!”",
+      "h": "“I can hardly hear myself think.”",
+      "r": "the other says: “Me too,” and sings along"
+     },
+     {
+      "w": "a friend is to give back your calculator",
+      "o": "“Give me my calculator!”",
+      "h": "“I have a math test tomorrow.”",
+      "r": "the friend says: “Good luck!”"
+     },
+     {
+      "w": "your brother is to let you have a turn on the swing",
+      "o": "“Get off!”",
+      "h": "“You have been on for quite a while.”",
+      "r": "your brother says: “Yes, it is great!”"
+     },
+     {
+      "w": "a waiter is to bring the check",
+      "o": "“The check!”",
+      "h": "“Well, our bus leaves in ten minutes.”",
+      "r": "the waiter says: “Have a good trip!”"
+     },
+     {
+      "w": "your aunt is not to put so much cheese on it",
+      "o": "“Stop!”",
+      "h": "“That is quite a lot of cheese.”",
+      "r": "your aunt says: “Yes, enjoy it!”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your wish: {w}",
+   "ask": "write five sentences for it: 1 an order, 2 a request with please, 3 “Can you ...?,” 4 “Would it be possible ...?,” 5 only a hint | compare step 1: {o} | compare step 5: {h} | write for each step: how easily can the other say no? how easily can they miss it? | the hint goes wrong: {r}; what do you say now, without getting angry? | which step fits a small child, a stranger, somebody in danger, your best friend?",
+   "watch": [
+    {
+     "see": "each step only gets longer",
+     "means": "longer is not yet more indirect",
+     "next": "ask: does the wish still stand there word for word?"
+    },
+    {
+     "see": "your hint is a reproach",
+     "means": "“You never ...” hurts more than an order",
+     "next": "speak of the thing: the noise, the time, the test"
+    },
+    {
+     "see": "you want to be indirect in danger too",
+     "means": "there one needs a few loud words",
+     "next": "“Stop!” is right there, and nobody finds it rude"
+    },
+    {
+     "see": "you find indirect always better",
+     "means": "some people like a plain word",
+     "next": "ask yourself what would please you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "misheard",
+   "can": "misheard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A new classmate says at the door: “I live in your direction.” You say: “Oh, nice,” and ride off.",
+      "a": "they told me where they live",
+      "b": "they would like to ride with me",
+      "m": "“Did you want to ride along? I only understood it on the way.”"
+     },
+     {
+      "s": "Your grandmother says on the phone: “I have baked far too much cake.” You say: “You can freeze it.”",
+      "a": "she needs a tip about cake",
+      "b": "she would like a visit",
+      "m": "“May I come over on Saturday and help you with it?”"
+     },
+     {
+      "s": "You ask a guest: “Would you like something to eat?” The guest says: “No, thank you.” Where they come from, one says no first.",
+      "a": "they are not hungry",
+      "b": "they are waiting to be asked once more",
+      "m": "“It is on the table. Just help yourself if you like.”"
+     },
+     {
+      "s": "You say to your friend: “Can you swim?” because you want to know. They say: “All right, let us go!”",
+      "a": "they were asked to come swimming",
+      "b": "you were only asking for your list for the class trip",
+      "m": "“I only needed it for the list. But why not?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene: {s}",
+   "ask": "write down what was taken from the words; compare: {a} | write down what was perhaps meant; compare: {b} | what could have shown it: the place, the voice, a look, a pause? | are you sure? write a second thing that may have been meant | write one sentence that sets it right and blames nobody; compare: {m} | how do people in your home ask for something: straight out or in a roundabout way? what do you know from other families?",
+   "watch": [
+    {
+     "see": "you look for whose fault it was",
+     "means": "neither did anything wrong",
+     "next": "write “I understood ...” instead of “You said ...”"
+    },
+    {
+     "see": "you are certain what was meant",
+     "means": "one can guess wrong with hints too",
+     "next": "ask: “Would you like ...?”"
+    },
+    {
+     "see": "you write: “People over there are not honest”",
+     "means": "another custom is not a lie",
+     "next": "write what everybody there understands by it"
+    },
+    {
+     "see": "you want everybody to speak directly from now on",
+     "means": "that would be easier for some and harsher for others",
+     "next": "agree on it with those who are close to you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "promise, warn, order: named or not": "explicit-performatives",
+  "irony, pictures and real questions": "speaker-meaning",
+  "the expectations behind it": "grice-conversational-implicature",
+  "whether one is direct at home or not": "a card only; no custom is called better"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/"
+ ],
+ "lines": {
+  "g1.r1": "She sees that he can. She would like to have it.",
+  "g1.r2": "The doctor wants to know how far the arm goes.",
+  "g1.r3": "She would get it down for him.",
+  "g1.r4": "He cannot, and says so with a question.",
+  "g1.r5": "He would like somebody to open it.",
+  "g1.r6": "She wants to know whether she needs a key.",
+  "g1.r7": "He may come in.",
+  "g1.r8": "Everybody could hear it. So not now.",
+  "g1.r9": "He would like to have the blanket, or the window shut.",
+  "g1.r10": "The other wants to know how good the tent is.",
+  "g1.r11": "The sweater is what matters.",
+  "g1.r12": "It is a reason to stay out.",
+  "g1.r13": "He is to take the bag away.",
+  "g1.r14": "He needs the number of free seats.",
+  "g1.r15": "One may sit down there.",
+  "g1.r16": "The seat is kept for the sister.",
+  "g1.r17": "He is to help carry.",
+  "g1.r18": "It is about how he is holding the cards.",
+  "g1.r19": "He will help her carry.",
+  "g1.r20": "He cannot take any more.",
+  "g1.r21": "There is to be quiet.",
+  "g1.r22": "Dad wants to find out whether Eli can read it.",
+  "g1.r23": "He lends it to her.",
+  "g1.r24": "It is too late for a story.",
+  "g1.r25": "He is hoping for help.",
+  "g1.r26": "The boss wants to find out what somebody has learned.",
+  "g1.r27": "She would have a look at it.",
+  "g1.r28": "About bicycles, not about watches.",
+  "g1.r29": "They are to stop whispering.",
+  "g1.r30": "They want to know what people prefer.",
+  "g1.r31": "He may take some.",
+  "g1.r32": "Thanks, that is enough.",
+  "g1": "What is the last sentence doing here? Tap one. Then tap the check mark.",
+  "g1.q": "it asks: somebody wants to know something",
+  "g1.r": "it requests: somebody is to do something",
+  "g1.o": "it offers something",
+  "g1.n": "it says no to something",
+  "g2.i1": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i1.why": "The question about being able is answered. The bread stays where it is.",
+  "g2.i2": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i2.why": "The caller wants to speak to her, and not only to know where she is.",
+  "g2.i3": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i3.why": "They want to know the way. That you know it helps them only then.",
+  "g2.i4": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i4.why": "One says no and does it all the same. That is odd, if one takes only the words.",
+  "g2.i5": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i5.why": "How many you have was not the point.",
+  "g2.i6": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i6.why": "One who asks this in a shop wants to try them on.",
+  "g2.i7": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i7.why": "“Could” asks whether it is possible. What is wanted is that it happens.",
+  "g2.i8": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i8.why": "The other wants to talk to you.",
+  "g2.i9": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i9.why": "It is a statement. The hand held out shows the request.",
+  "g2.i10": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i10.why": "He does not want to know your plans. He wants the cake.",
+  "g2.i11": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i11.why": "It asks for a name. But the towel is to go.",
+  "g2.i12": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i12.why": "It was an invitation, not a question about reasons.",
+  "g2.i13": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i13.why": "The words ask what you want. She needs help.",
+  "g2.i14": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i14.why": "It asks for permission. It is a joke that takes only the words.",
+  "g2.i15": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i15.why": "She says what is possible and means a request.",
+  "g2.i16": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Whether you have seen them is not what matters to the asker.",
+  "g2.i17": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i17.why": "They are hoping for your help, or at least for names.",
+  "g2.i18": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i18.why": "He cannot reach the button himself.",
+  "g2.i19": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i19.why": "The cup held out says what is wanted.",
+  "g2.i20": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i20.why": "She does not want to test your memory.",
+  "g2.i21": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i21.why": "“Yes” answers the words. The meaning is still missing.",
+  "g2.i22": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i22.why": "It tells of a wish. In a restaurant this is an order.",
+  "g2.i23": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i23.why": "It sounds like a question about having to. She wants quiet.",
+  "g2.i24": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i24.why": "Your opinion was asked for, if one goes by the words. A hand is needed.",
+  "g2.i25": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i25.why": "It is a statement that is meant as a warning.",
+  "g2.i26": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i26.why": "Whether something is possible, the guest knows. He would like to have the menu.",
+  "g2.i27": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i27.why": "It is an invitation. The reply tells only of the plan.",
+  "g2.i28": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i28.why": "It was a warning. When it matters, a short “Stop!” is clearer.",
+  "g2.i29": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i29.why": "She does not want a vote. She wants quiet.",
+  "g2.i30": "Which reply answers only the words and misses what is wanted? Tap one. Then tap the check mark.",
+  "g2.i30.why": "It asks for a number. One is to come."
+ }
+}

@@ -22,62 +22,91 @@ status: validated
 # Global Revision Strategies
 
 ## Core Idea
-Global revision addresses the large-scale architecture of an essay — the strength of the thesis, the logic of the argument's sequence, the sufficiency of evidence, and the appropriateness of the approach to the audience — rather than sentence-level polish. It requires the writer to step back from the draft and evaluate whether the essay as a whole accomplishes what it set out to do, which may mean rethinking the thesis in light of what the drafting process revealed, cutting or reorganizing entire sections, adding a missing counterargument, or reframing the argument for a different audience. Global revision is where the real intellectual work of writing happens, because it treats the draft as a thinking tool rather than a finished product.
+Revise the big things first. Ask what you claim, whether everything serves it, whether the order is right and what is missing. Sentences and commas come last, since a polished sentence may still be cut. A draft often finds its point near the end, and then the beginning has to follow. You have four moves: cut or join, move, add, or change the claim.
 
 ## How It's Best Learned
-Create a reverse outline of a completed draft — write one sentence summarizing each paragraph's actual point — and compare it to the original outline or thesis. Gaps, repetitions, and logical jumps become immediately visible. Practice writing a one-paragraph summary of your draft and asking whether each section contributes to that summary. Set drafts aside for at least a day before global revision, because temporal distance enables the critical perspective that proximity prevents.
+1. Let the draft lie for a night.
+2. Write one line for each paragraph.
+3. Cover the claim and ask: what do these lines show?
+4. Compare that with your claim. Change the claim or the paragraphs.
+5. For each line, decide: cut, join, move or keep.
+6. Write down one question that a reader would still have.
+7. Only then read your sentences aloud.
+
+Keep the old version in another file, so that cutting feels safe.
+
+If you are stuck, tell somebody, or just the wall, in one sentence what your text says. All of this also works alone.
 
 ## Common Misconceptions
-- Revision means fixing grammar and typos; that is editing and proofreading, which are important but separate from the higher-order rethinking that global revision entails.
-- Good writers get it right in the first draft; virtually all skilled writers rely on global revision, and many report that their best ideas emerge during revision rather than initial drafting.
+- “Revising means correcting mistakes.” That is the last step; first ask what the text says.
+- “What cost me an evening must stay.” The reader does not see the evening.
+- “If the claim changes, I have failed.” The draft has taught you something.
+- “More is safer.” Add only what answers an open question.
+- “One version fits all readers.” Another reader has other questions.
 
 ## Questions
 
 ```yaml
-- question: "A writer finishes reading their draft and realizes the thesis stated in the introduction is different from the actual argument the essay makes by the end. What kind of revision does this require?"
+- question: "Your draft has no clear claim and nine spelling mistakes. Where do you begin?"
   type: multiple-choice
   options:
-    - "Local revision — rewrite the introduction paragraph to match the ending"
-    - "Editing — correct the language of the thesis statement"
-    - "Global revision — evaluate whether the thesis or the rest of the essay should change, and restructure accordingly"
-    - "Proofreading — check for logical inconsistencies throughout"
-  answer: 2
-  explanation: "Thesis drift — where the essay ends up arguing something different from what the introduction claimed — is a structural problem requiring global revision. The writer must decide: is the final thesis actually the better argument? (If so, restructure the essay around it.) Or did the body drift from a sound original thesis? Either way, this is not a sentence-level fix. Local revision and editing can't solve a fundamental thesis problem."
-
-- question: "A writer creates a reverse outline and discovers that paragraphs 3 and 5 are making essentially the same point. What should they do?"
-  type: multiple-choice
-  options:
-    - "Add a transition sentence between them to signal that they're related"
-    - "Merge the best material from both into one strong paragraph, or cut the weaker one"
-    - "Move both paragraphs to the conclusion where repetition is expected"
-    - "Expand both paragraphs with more evidence to justify keeping them separate"
+    - "with the nine mistakes"
+    - "with the missing claim"
+    - "with a new, longer title"
+    - "with the last comma"
   answer: 1
-  explanation: "Redundancy — two paragraphs making the same argument — is a structural problem the reverse outline is designed to reveal. The fix is to eliminate it: merge the best material or cut the weaker paragraph entirely. Adding transitions (option A) papers over the problem without solving it. Moving them to the conclusion just relocates the redundancy. Expanding both makes the problem worse. Global revision means being willing to cut material you worked hard to produce."
+  explanation: "The claim decides which paragraphs stay. A mistake in a paragraph that goes needs no correction."
 
-- question: "It is inefficient to polish sentences before completing global revision, because well-polished paragraphs may be cut during structural revision."
-  type: true-false
-  answer: true
-  explanation: "The sequence matters: global (thesis, structure, argument, evidence) → local (paragraph cohesion, sentence clarity) → editing (grammar, mechanics). If you spend an hour perfecting a paragraph's sentences and transitions, then discover during global revision that the paragraph is redundant and must be cut, that hour was wasted. Always verify the architecture is sound before polishing what lives inside it."
+- question: "Claim: “Camping is hard.” The paragraphs: we laughed; my brother talked; we want to go again. Which move helps most?"
+  type: multiple-choice
+  options:
+    - "cut two of the three paragraphs"
+    - "put the last paragraph first"
+    - "change the claim to fit them"
+    - "add a paragraph about tents"
+  answer: 2
+  explanation: "The three agree with one another: camping was good for this family. The claim is what does not fit."
 
-- question: "Skilled, experienced writers typically get their essay's structure right in the first draft and use revision primarily to fix grammar and word choice."
+- question: "If the claim changes during revision, the first draft was a waste of time."
   type: true-false
   answer: false
-  explanation: "This is a damaging misconception because it makes struggling with structure feel like a personal failure rather than the normal process. Virtually all skilled writers rely heavily on global revision, and many report that their best ideas — their real thesis — emerge during revision rather than initial drafting. The first draft is a thinking tool, not a finished product. What appears in the final paragraph of a draft is often the true thesis that should anchor the revised version."
+  explanation: "Writing the draft was the way to the better claim. Now the parts are chosen again."
 
-- question: "What is a reverse outline, and what specific problems does it reveal that you cannot easily see while reading your own draft normally?"
+- question: "You should correct all commas before you move paragraphs."
+  type: true-false
+  answer: false
+  explanation: "Some paragraphs may be cut or written anew. Small corrections come at the end."
+
+- question: "You write one line for each paragraph, and for paragraph 5 you find none. What do you do?"
   type: short-answer
-  answer: "A reverse outline is made after the draft is complete: go paragraph by paragraph and write one sentence summarizing what each paragraph actually argues — not what you intended, but what it demonstrably does. Laying these sentences out in order shows the essay's real structure. It reveals redundancy (two paragraphs making the same point), sequencing gaps (a paragraph that doesn't logically follow from the one before), and thesis drift (the essay's actual argument differs from the thesis in the introduction)."
-  explanation: "These problems are invisible when reading your own draft normally because your brain fills in the connections and reads what it expects to find. The reverse outline forces you to confront the actual structure rather than the intended one. It's particularly powerful for revealing buried theses: writers often discover that what they wrote in the final body paragraph — the insight they arrived at through drafting — is their real, strongest argument, and the draft should be restructured to lead with it."
+  answer: "I ask what paragraph 5 is for. If it has no job, I cut it or put it in another file; if it has one, I rewrite it so that the job is clear."
+  explanation: "One line per paragraph is a view from far away. What cannot be seen from there is often missing in the text, too."
 ```
 
 ## Explainer
 
-From your prerequisite work on revision strategies, you know that revision means more than correcting errors — it means *re-seeing* a draft. Global revision takes that principle to its logical conclusion: instead of fixing what's there, you evaluate whether what's there is the right thing at all. The word "global" names the scale of the intervention. You are not asking "Is this sentence clear?" You are asking "Is this argument sound? Is this essay organized in the best possible sequence? Have I said what I actually needed to say?"
+Nobody hangs pictures while the walls are still being moved. A draft is the same. Sentences and commas are the pictures, so they wait.
 
-The key technique is the **reverse outline**. Once you have a complete draft, go paragraph by paragraph and write one sentence summarizing what each paragraph *actually argues* — not what you intended it to argue, but what it demonstrably does. When you lay these sentences out in order, you can see your essay's real structure, often for the first time. Common discoveries: two paragraphs are making the same point (redundancy); a paragraph doesn't connect logically to what precedes or follows it (sequencing gap); the essay's actual thesis — what it ends up arguing — differs from the thesis stated in the introduction (thesis drift). None of these problems are visible when you're reading your own draft fluently, because your brain fills in the connections.
+Ask your questions in this order. What do you claim? Does every part serve it? Is the order right? What is missing? Then fix sentences, and last commas.
 
-Global revision often reveals that the strongest version of your argument is buried rather than foregrounded. Many writers discover, through revision, that what they wrote in the final paragraph of the draft was actually their real thesis — the insight they were working *toward* — and that the draft as written is essentially a long journey to find that idea. The appropriate response is to flip the essay: move the discovery to the beginning and rebuild the structure around it. This feels costly (you're cutting material you worked hard to produce), but it produces a fundamentally clearer essay because the reader is now oriented from the start rather than catching up at the end.
+To see the big things, look from far away. Write one line for each paragraph and read only those lines.
 
-Because global revision requires evaluating your draft from the outside — as a reader encountering it fresh — **temporal distance** is one of your most important tools. When you finish a draft and immediately begin revising it, you read what you meant to write rather than what you wrote. Setting the draft aside for even 24 hours creates enough distance to perceive it as a reader would. Some writers print and annotate rather than revising on-screen, because the change in medium disrupts the comfortable familiarity of their own prose and makes structural problems visible.
+Here is an example. Your claim is “Camping is relaxing.” Your lines are: 1, the tent fell down. 2, we laughed until midnight. 3, it rained. 4, there was sand in the soup. 5, my brother, who never talks, talked. 6, we want to go again.
 
-Global revision comes before local revision: before you polish sentences, make sure the sentences are worth polishing. It is inefficient to spend an hour perfecting a paragraph that will ultimately be cut or restructured. The sequence is: global first (thesis, structure, argument, evidence, audience), then local (paragraph cohesion, sentence clarity), then editing (grammar, mechanics, style). Writers who do them in reverse order spend enormous effort on passages that don't survive to the final draft.
+Step 1: Cover the claim. What do the lines show? Things go wrong, and people come closer.
+
+Step 2: Write a new claim: “Camping goes wrong, and that is why we love it.”
+
+Step 3: Join lines 1, 3 and 4 into one paragraph.
+
+Step 4: Order them: what went wrong, the laughter, your brother, going again.
+
+Step 5: Something is missing. Why did your brother talk? Add that.
+
+Step 6: Only now work on the sentences.
+
+You have four moves. Cut or join what appears twice or serves nothing. Move a part that comes too early or too late. Add what answers a reader’s open question. Change the claim when the paragraphs show something else.
+
+A new reader needs a new text, because they ask other questions. Keep the old version, and give yourself a night between drafting and revising.
+
+How do you know it worked? A new reader can say your claim in one sentence.

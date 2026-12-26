@@ -1,0 +1,937 @@
+{
+ "topic": "molecules-and-chemical-formulas",
+ "learner": "self",
+ "understand": {
+  "molecule": "a molecule is two or more atoms held together by shared electrons",
+  "formula": "the symbols say which atoms, the small number behind a symbol says how many of it; no number means one",
+  "big": "a big number in front counts whole molecules",
+  "kinds": "a molecule may be an element (O₂, S₈) or a compound (H₂O)",
+  "not": "salt and metals have no molecules; their formula gives only a ratio; helium comes as single atoms",
+  "limit": "the formula does not say how the atoms are arranged"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "turns models into formulas and counts atoms"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells molecules of elements, molecules of compounds and things without molecules apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a formula from a paper model and a model from a formula"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the miscount in worked answers"
+  }
+ },
+ "errors": {
+  "number-on-the-wrong-one": {
+   "looks": "gives the small number to the wrong symbol",
+   "suggests": "the number belongs to the symbol before it",
+   "next": "which symbol stands just left of the number?"
+  },
+  "forgets-the-one": {
+   "looks": "leaves out the atom with no number",
+   "suggests": "no number means one",
+   "next": "say a silent 1 behind each bare symbol"
+  },
+  "misses-atoms": {
+   "looks": "counts too few or too many",
+   "suggests": "tick each atom in the model once",
+   "next": "count again by element"
+  },
+  "counts-one-symbol-only": {
+   "looks": "counts one group of atoms only",
+   "suggests": "all are asked",
+   "next": "which symbols did you skip?"
+  },
+  "counts-everything": {
+   "looks": "counts all atoms when one element is asked",
+   "suggests": "read which one is asked",
+   "next": "underline its symbol"
+  },
+  "kinds-for-atoms": {
+   "looks": "counts kinds instead of atoms, or takes one for the other",
+   "suggests": "the symbols give the kinds, the numbers the atoms",
+   "next": "how many of each?"
+  },
+  "big-for-small": {
+   "looks": "mixes up the big and the small number",
+   "suggests": "the big one counts whole molecules",
+   "next": "does it stand in front or below?"
+  },
+  "forgets-the-big-number": {
+   "looks": "counts one molecule only",
+   "suggests": "the big number multiplies",
+   "next": "how many molecules are there?"
+  },
+  "adds-instead": {
+   "looks": "adds or multiplies at the wrong place",
+   "suggests": "same molecules several times: multiply; different atoms: add",
+   "next": "draw it once with dots"
+  },
+  "tell-as-e": {
+   "looks": "puts it under “molecules of one element”, wrongly",
+   "suggests": "it takes two joined atoms at least, and only one kind of symbol",
+   "next": "is there only one symbol, with a small number?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “molecules of a compound”, wrongly",
+   "suggests": "many formulas with two symbols belong to salts, which have no molecules",
+   "next": "are all of its elements nonmetals?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “no molecules at all”, wrongly",
+   "suggests": "a formula alone does not show it: check for a metal or a noble gas",
+   "next": "is a metal in it, or is it a single-atom gas?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "model-and-formula",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The model shows H–O–H.",
+      "a": "H₂O",
+      "no": {
+       "HO₂": "number-on-the-wrong-one",
+       "2HO": "big-for-small"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The model shows O=C=O.",
+      "a": "CO₂",
+      "no": {
+       "C₂O": "number-on-the-wrong-one",
+       "CO": "misses-atoms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One N in the middle, three H around it",
+      "a": "NH₃",
+      "no": {
+       "N₃H": "number-on-the-wrong-one",
+       "NH": "misses-atoms"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "H–O–O–H, drawn as four letters in a line",
+      "a": "H₂O₂",
+      "no": {
+       "HO": "misses-atoms",
+       "H₂O": "number-on-the-wrong-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A chain: CH₃ joined to CH₂ joined to CH₃",
+      "a": "C₃H₈",
+      "no": {
+       "C₃H₃": "misses-atoms",
+       "CH₈": "number-on-the-wrong-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "CH₃–CH₂–OH, the alcohol in hand gel",
+      "a": "6",
+      "no": {
+       "5": "misses-atoms",
+       "3": "counts-one-symbol-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Glucose, C₆H₁₂O₆",
+      "a": "24",
+      "no": {
+       "18": "misses-atoms",
+       "3": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Methane, CH₄",
+      "a": "5",
+      "no": {
+       "4": "forgets-the-one",
+       "2": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Caffeine, C₈H₁₀N₄O₂",
+      "a": "24",
+      "no": {
+       "22": "misses-atoms",
+       "4": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Vinegar’s acid, C₂H₄O₂",
+      "a": "2",
+      "no": {
+       "4": "number-on-the-wrong-one",
+       "8": "counts-everything"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ammonia, NH₃",
+      "a": "1",
+      "no": {
+       "3": "number-on-the-wrong-one",
+       "0": "forgets-the-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ozone, O₃",
+      "a": "3",
+      "no": {
+       "1": "kinds-for-atoms",
+       "6": "counts-everything"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hydrogen sulfide, H₂S",
+      "a": "1",
+      "no": {
+       "2": "number-on-the-wrong-one",
+       "3": "counts-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "3 H₂O",
+      "a": "6",
+      "no": {
+       "2": "forgets-the-big-number",
+       "5": "adds-instead"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "4 CO₂",
+      "a": "8",
+      "no": {
+       "2": "forgets-the-big-number",
+       "6": "adds-instead"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "5 O₂",
+      "a": "10",
+      "no": {
+       "2": "forgets-the-big-number",
+       "7": "adds-instead"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "2 C₆H₁₂O₆",
+      "a": "24",
+      "no": {
+       "12": "forgets-the-big-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "2 O and O₂",
+      "a": "two single atoms, or one pair",
+      "no": {
+       "none, both mean two oxygens": "big-for-small",
+       "two kinds of oxygen, or one": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "P₄, S₈ and N₂",
+      "a": "molecules of one element",
+      "no": {
+       "compounds of two elements": "kinds-for-atoms",
+       "single atoms, unjoined": "misses-atoms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Methane is CH₄.",
+      "a": "one carbon atom",
+      "no": {
+       "no carbon atom": "forgets-the-one",
+       "four carbon atoms": "number-on-the-wrong-one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A molecule has 2 C, 6 H and 1 O.",
+      "a": "C₂H₆O",
+      "no": {
+       "C₂H₆O₀": "forgets-the-one",
+       "C₂H₇O": "misses-atoms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Nitrogen dioxide",
+      "a": "NO₂",
+      "no": {
+       "N₂O": "number-on-the-wrong-one",
+       "NO": "misses-atoms"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Carbon tetrachloride",
+      "a": "4",
+      "no": {
+       "1": "number-on-the-wrong-one",
+       "3": "misses-atoms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sulfur trioxide",
+      "a": "4",
+      "no": {
+       "3": "counts-one-symbol-only",
+       "2": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Someone counts C₃H₆O: “3 + 6 = 9 atoms.”",
+      "a": "The oxygen counts as 1.",
+      "no": {
+       "The 3 belongs to the hydrogen.": "number-on-the-wrong-one",
+       "It should be 3 × 6.": "adds-instead"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone draws CO₂ as C–C–O.",
+      "a": "The 2 belongs to the oxygen.",
+      "no": {
+       "The big number is missing.": "big-for-small",
+       "Three atoms are one too many.": "misses-atoms"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "C₂H₄ and C₄H₈ have the same ratio of atoms.",
+      "a": "No, one has twice the atoms.",
+      "no": {
+       "Yes, the ratio decides alone.": "kinds-for-atoms",
+       "Yes, only the order differs.": "adds-instead"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "C₂H₆O can be hand-gel alcohol or a gas used in spray cans.",
+      "a": "how the atoms are joined",
+      "no": {
+       "how many hydrogens there are": "misses-atoms",
+       "which elements are in it": "kinds-for-atoms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A sugar molecule C₁₂H₂₂O₁₁ loses one H₂O.",
+      "a": "20",
+      "no": {
+       "21": "misses-atoms",
+       "22": "forgets-the-big-number"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two glucose, C₆H₁₂O₆ each, join and give off one H₂O.",
+      "a": "22",
+      "no": {
+       "24": "forgets-the-big-number",
+       "12": "counts-one-symbol-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-made-of",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "e": "molecules of one element",
+     "c": "molecules of a compound",
+     "n": "no molecules at all"
+    },
+    "items": [
+     {
+      "t": "the oxygen you breathe in, O₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "nitrogen, N₂, most of the air",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "ozone, O₃, high in the sky",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "yellow sulfur, S₈, rings of eight",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "chlorine gas, Cl₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "white phosphorus, P₄",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "hydrogen gas, H₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "violet iodine vapor, I₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "red-brown bromine, Br₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "fluorine, a pale gas, F₂",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a ball of 60 carbon atoms, C₆₀",
+      "g": "e",
+      "e": {
+       "c": "tell-as-c",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "water, H₂O",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "the gas you breathe out more of, CO₂",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "ammonia, NH₃",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "table sugar, C₁₂H₂₂O₁₁",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "methane, CH₄",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "hydrogen peroxide, H₂O₂",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "the alcohol in hand gel, C₂H₆O",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "caffeine, C₈H₁₀N₄O₂",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "sulfur dioxide, SO₂, from volcanoes",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "glucose, C₆H₁₂O₆",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "carbon monoxide, CO",
+      "g": "c",
+      "e": {
+       "e": "tell-as-e",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "helium in a balloon, He",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "table salt, NaCl",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "the copper in a wire, Cu",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "neon in a bright sign, Ne",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a diamond, C",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "quartz, SiO₂",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "chalk, CaCO₃",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "iron, Fe, before it rusts",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "argon between two window panes, Ar",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "magnesium oxide, MgO, a white powder",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "calcium chloride, CaCl₂, spread on icy roads",
+      "g": "n",
+      "e": {
+       "e": "tell-as-e",
+       "c": "tell-as-c"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-model-both-ways",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "H₂O",
+      "j": "both H touch the O",
+      "n": "6",
+      "r": "3 circles each, 18 in all"
+     },
+     {
+      "f": "CO₂",
+      "j": "both O touch the C",
+      "n": "5",
+      "r": "3 each, 15"
+     },
+     {
+      "f": "NH₃",
+      "j": "three H touch the N",
+      "n": "4",
+      "r": "4 each, 16"
+     },
+     {
+      "f": "CH₄",
+      "j": "four H touch the C",
+      "n": "5",
+      "r": "5 each, 25"
+     },
+     {
+      "f": "C₂H₆",
+      "j": "the two C touch and each has three H",
+      "n": "3",
+      "r": "8 each, 24"
+     },
+     {
+      "f": "H₂O₂",
+      "j": "the two O touch and each has one H",
+      "n": "6",
+      "r": "4 each, 24"
+     }
+    ]
+   },
+   "materials": "paper, scissors with round tips used sitting down, pencil; 25 small paper circles",
+   "setup": "write symbols on the circles for this formula: {f}",
+   "ask": "lay the atoms so that {j} | cover the formula and write it again from the model only | then give the model a big number: how many circles would {n} of it need? | compare: {r}",
+   "watch": [
+    {
+     "see": "your formula from the model has a 1 in it",
+     "means": "the count is right, but a 1 is not written",
+     "next": "leave it out"
+    },
+    {
+     "see": "you write 6H₂O as H₁₂O₆",
+     "means": "that would be one giant molecule",
+     "next": "lay out six small groups and look"
+    },
+    {
+     "see": "you ask whether the shape is right",
+     "means": "the formula does not tell the shape",
+     "next": "note “count only” on the sheet"
+    }
+   ],
+   "safety": "paper only; H₂O₂, hydrogen peroxide, is only named: no bottle is opened"
+  },
+  {
+   "id": "mend-the-count",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "C₂H₆O: 2 + 6 = 8 atoms",
+      "e": "the O counts as 1, so 9"
+     },
+     {
+      "x": "2 CO₂ holds 2 oxygen atoms",
+      "e": "2 molecules with 2 each: 4"
+     },
+     {
+      "x": "N₂O and NO₂ are the same, both have N, O and a 2",
+      "e": "N₂O has two N and one O; NO₂ one N and two O"
+     },
+     {
+      "x": "O₂ is a compound, because it has two atoms",
+      "e": "two atoms make a molecule; a compound needs two kinds"
+     },
+     {
+      "x": "NaCl is a molecule of two atoms",
+      "e": "salt is a grid of ions; the formula gives the ratio 1 to 1"
+     },
+     {
+      "x": "Helium gas is He₂, like oxygen is O₂",
+      "e": "helium stays single: He"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a worked answer says: “{x}”",
+   "ask": "check it atom by atom | which step went wrong? | compare: {e} | write the right answer and one sentence that would have prevented the slip",
+   "watch": [
+    {
+     "see": "you see the mistake but not the rule",
+     "means": "name the rule: who owns the small number, what a bare symbol means",
+     "next": "write it as one short sentence"
+    },
+    {
+     "see": "you find two mistakes",
+     "means": "there is only one in each",
+     "next": "count once more by element"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i1.why": "two H and one O; the small 2 stands behind H",
+  "num.i2": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i2.why": "one C, two O",
+  "num.i3": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i3.why": "1 N, 3 H",
+  "num.i4": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i4.why": "two of each; the formula gives the real count in one molecule",
+  "num.i5": "which formula fits the whole molecule? | Tap one. Then tap the check mark.",
+  "num.i5.why": "3 C; 3 + 2 + 3 = 8 H: propane",
+  "num.i6": "how many H atoms has one molecule? | Tap one. Then tap the check mark.",
+  "num.i6.why": "3 + 2 + 1 = 6",
+  "num.i7": "how many atoms are in one molecule, all together? | Tap one. Then tap the check mark.",
+  "num.i7.why": "6 + 12 + 6 = 24",
+  "num.i8": "how many atoms are in one molecule, all together? | Tap one. Then tap the check mark.",
+  "num.i8.why": "1 + 4 = 5",
+  "num.i9": "how many atoms are in one molecule, all together? | Tap one. Then tap the check mark.",
+  "num.i9.why": "8 + 10 + 4 + 2 = 24",
+  "num.i10": "how many oxygen atoms are in one molecule? | Tap one. Then tap the check mark.",
+  "num.i10.why": "O has a small 2",
+  "num.i11": "how many nitrogen atoms are in one molecule? | Tap one. Then tap the check mark.",
+  "num.i11.why": "the number behind N counts; none means 1",
+  "num.i12": "how many oxygen atoms are in one molecule? | Tap one. Then tap the check mark.",
+  "num.i12.why": "O has a small 3",
+  "num.i13": "how many sulfur atoms are in one molecule? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the number behind S counts; none means 1",
+  "num.i14": "how many hydrogen atoms are there in all? | Tap one. Then tap the check mark.",
+  "num.i14.why": "3 molecules with 2 each: 3 × 2 = 6",
+  "num.i15": "how many oxygen atoms are there in all? | Tap one. Then tap the check mark.",
+  "num.i15.why": "4 molecules with 2 each: 4 × 2 = 8",
+  "num.i16": "how many oxygen atoms are there in all? | Tap one. Then tap the check mark.",
+  "num.i16.why": "5 molecules with 2 each: 5 × 2 = 10",
+  "num.i17": "how many hydrogen atoms are there in all? | Tap one. Then tap the check mark.",
+  "num.i17.why": "2 molecules with 12 each: 2 × 12 = 24",
+  "num.i18": "what is the difference? | Tap one. Then tap the check mark.",
+  "num.i18.why": "the big number counts separate things, the small one what is joined",
+  "num.i19": "what do these three share? | Tap one. Then tap the check mark.",
+  "num.i19.why": "molecules, but no compounds",
+  "num.i20": "what does the missing number behind C mean? | Tap one. Then tap the check mark.",
+  "num.i20.why": "a 1 is never written",
+  "num.i21": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i21.why": "the single O gets no number",
+  "num.i22": "which formula fits the name? | Tap one. Then tap the check mark.",
+  "num.i22.why": "“di” means two, and it stands before oxide",
+  "num.i23": "how many chlorine atoms has one molecule? | Tap one. Then tap the check mark.",
+  "num.i23.why": "“tetra” means four",
+  "num.i24": "how many atoms has one molecule? | Tap one. Then tap the check mark.",
+  "num.i24.why": "SO₃: 1 + 3",
+  "num.i25": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i25.why": "3 + 6 + 1 = 10",
+  "num.i26": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i26.why": "one C and two O",
+  "num.i27": "are they the same molecule? | Tap one. Then tap the check mark.",
+  "num.i27.why": "6 atoms against 12: a molecule is given by its count",
+  "num.i28": "what does the formula leave out? | Tap one. Then tap the check mark.",
+  "num.i28.why": "the count is the same; the arrangement differs",
+  "num.i29": "how many H are left? | Tap one. Then tap the check mark.",
+  "num.i29.why": "22 − 2 = 20",
+  "num.i30": "how many H are in the big molecule? | Tap one. Then tap the check mark.",
+  "num.i30.why": "12 + 12 − 2 = 22",
+  "tell.r1": "two alike, joined",
+  "tell.r2": "two alike",
+  "tell.r3": "three alike",
+  "tell.r4": "eight alike",
+  "tell.r5": "two alike",
+  "tell.r6": "four alike",
+  "tell.r7": "two alike",
+  "tell.r8": "two alike",
+  "tell.r9": "two alike",
+  "tell.r10": "two alike",
+  "tell.r11": "sixty alike, closed to a ball",
+  "tell.r12": "hydrogen with oxygen",
+  "tell.r13": "carbon with oxygen",
+  "tell.r14": "nitrogen with hydrogen",
+  "tell.r15": "a white solid, but made of molecules",
+  "tell.r16": "carbon with hydrogen",
+  "tell.r17": "two kinds",
+  "tell.r18": "three kinds",
+  "tell.r19": "four kinds",
+  "tell.r20": "two kinds, both nonmetals",
+  "tell.r21": "three kinds",
+  "tell.r22": "two kinds; no small numbers, yet two atoms",
+  "tell.r23": "single atoms",
+  "tell.r24": "a grid of ions; the formula is a ratio 1 to 1",
+  "tell.r25": "a grid of metal atoms",
+  "tell.r26": "single atoms",
+  "tell.r27": "every carbon is joined to four others, without an end",
+  "tell.r28": "a net without an end; the formula is a ratio",
+  "tell.r29": "ions in a grid",
+  "tell.r30": "a grid of metal atoms",
+  "tell.r31": "single atoms",
+  "tell.r32": "ions in a grid",
+  "tell.r33": "ions; the 2 gives the ratio",
+  "tell": "what are the smallest pieces of this pure stuff? | Tap one. Then tap the check mark.",
+  "tell.e": "joined atoms, all of the same kind",
+  "tell.c": "joined atoms of at least two kinds",
+  "tell.n": "single atoms, or an endless grid of atoms or ions"
+ },
+ "jobs": {
+  "number or prediction": "model-and-formula",
+  "sorting with counterexamples": "what-is-it-made-of",
+  "make": "paper-model-both-ways",
+  "find the error": "mend-the-count"
+ },
+ "left_out": {
+  "ratios": "chemical-formula-meaning",
+  "element, compound, mixture": "elements-vs-compounds"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas",
+  "https://pubchem.ncbi.nlm.nih.gov/compound/Caffeine",
+  "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity"
+ ]
+}

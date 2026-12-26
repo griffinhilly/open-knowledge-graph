@@ -1,0 +1,979 @@
+{
+ "topic": "energy-conservation-quantitative",
+ "learner": "self",
+ "understand": {
+  "law": "energy is never made or lost; it changes form or place, and the total stays",
+  "rule": "without friction: height energy + motion energy at one point = the same sum at any other point",
+  "heat": "with friction: start = height energy + motion energy + heat (and sound) at the end",
+  "fall": "from rest, without drag: speed² = 2 × g × height; the mass drops out; g = 10 m/s² on this page",
+  "roll": "a rolling ball also spins, and that takes a share, so it is slower at the foot than a thing that slides without friction"
+ },
+ "can": {
+  "part": {
+   "claim": "produce",
+   "does": "keeps the total and finds the part that is missing"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "finds a speed, a height or the heat from the total"
+  },
+  "track": {
+   "claim": "recognize",
+   "does": "follows energy into the right form"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "finds the missing height in a dip and says where it went"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the plan or sum that breaks the law"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "other-sum": {
+   "looks": "is off by a slip in the sum",
+   "suggests": "one place went wrong",
+   "next": "check with a round estimate"
+  },
+  "forgets-the-new-ten": {
+   "looks": "forgets the new ten",
+   "suggests": "a ten or hundred was not carried over",
+   "next": "add place by place once more"
+  },
+  "writes-both-digits": {
+   "looks": "writes both digits in one place",
+   "suggests": "a ten belongs one place to the left",
+   "next": "estimate the size of the answer first"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "counts-the-energy-twice": {
+   "looks": "counts it in both forms at once",
+   "suggests": "what is motion now is not height any more",
+   "next": "the sum stays, it does not double"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out what was there at the start",
+   "suggests": "the change is not the whole",
+   "next": "start with the first number, then add the change"
+  },
+  "adds-the-heat": {
+   "looks": "adds the heat to the motion",
+   "suggests": "heat is what the motion lost",
+   "next": "take the heat away from the total"
+  },
+  "forgets-the-root": {
+   "looks": "stops at speed squared",
+   "suggests": "that number is speed times speed",
+   "next": "which number times itself gives it?"
+  },
+  "mixes-height-and-speed": {
+   "looks": "multiplies height by g and calls it a speed",
+   "suggests": "that is energy for each kilogram",
+   "next": "use speed² = 2 × g × height"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "forgets-to-square": {
+   "looks": "does not square the speed",
+   "suggests": "the speed counts twice as a factor",
+   "next": "write speed × speed"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "lets-the-mass-count": {
+   "looks": "lets the mass change the speed",
+   "suggests": "more mass brings more energy and needs more",
+   "next": "the mass stands on both sides"
+  },
+  "go-as-k": {
+   "looks": "puts it under “into motion”",
+   "suggests": "something moves, so motion seems to gain",
+   "next": "does it get faster in this step?"
+  },
+  "go-as-p": {
+   "looks": "puts it under “into height”",
+   "suggests": "a hill or an elevator is named",
+   "next": "does it get higher in this step?"
+  },
+  "go-as-h": {
+   "looks": "puts it under “into heat”",
+   "suggests": "rubbing or stopping is named",
+   "next": "is there friction, drag or a stop?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-missing-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "+",
+    "a": [
+     110,
+     790
+    ],
+    "b": [
+     110,
+     790
+    ],
+    "max": 999,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "before-equals-after",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "400 J",
+      "no": {
+       "40 J": "slips-a-place",
+       "200 J": "halves-it"
+      },
+      "show": "A cart stands at the top of a track with 400 J of height energy. No friction."
+     },
+     {
+      "id": "i2",
+      "a": "1,200 J",
+      "no": {
+       "600 J": "halves-it",
+       "120 J": "slips-a-place"
+      },
+      "show": "A cart stands at the top of a track with 1,200 J of height energy. No friction."
+     },
+     {
+      "id": "i3",
+      "a": "90 J",
+      "no": {
+       "180 J": "counts-the-energy-twice",
+       "9 J": "slips-a-place"
+      },
+      "show": "A cart stands at the top of a track with 90 J of height energy. No friction."
+     },
+     {
+      "id": "i4",
+      "a": "500 J",
+      "no": {
+       "1,100 J": "counts-the-energy-twice",
+       "800 J": "repeats-a-number"
+      },
+      "show": "A ball has 800 J in all. At one point 300 J of that is motion. No friction."
+     },
+     {
+      "id": "i5",
+      "a": "38 J",
+      "no": {
+       "62 J": "counts-the-energy-twice",
+       "50 J": "repeats-a-number"
+      },
+      "show": "A ball has 50 J in all. At one point 12 J of that is motion. No friction."
+     },
+     {
+      "id": "i6",
+      "a": "70 J",
+      "no": {
+       "450 J": "counts-the-energy-twice",
+       "260 J": "repeats-a-number"
+      },
+      "show": "A ball has 260 J in all. At one point 190 J of that is motion. No friction."
+     },
+     {
+      "id": "i7",
+      "a": "550 J",
+      "no": {
+       "1,450 J": "counts-the-energy-twice",
+       "450 J": "gives-the-other-part"
+      },
+      "show": "A ball has 1,000 J in all. At one point 450 J of that is motion. No friction."
+     },
+     {
+      "id": "i8",
+      "a": "450 J",
+      "no": {
+       "225 J": "halves-it",
+       "350 J": "forgets-the-start"
+      },
+      "show": "A sled starts with 500 J of height energy and 100 J of motion. At the foot 150 J have become heat."
+     },
+     {
+      "id": "i9",
+      "a": "100 J",
+      "no": {
+       "70 J": "forgets-the-start",
+       "140 J": "adds-the-heat"
+      },
+      "show": "A sled starts with 90 J of height energy and 30 J of motion. At the foot 20 J have become heat."
+     },
+     {
+      "id": "i10",
+      "a": "180 J",
+      "no": {
+       "90 J": "halves-it",
+       "120 J": "forgets-the-start"
+      },
+      "show": "A sled starts with 240 J of height energy and 60 J of motion. At the foot 120 J have become heat."
+     },
+     {
+      "id": "i11",
+      "a": "500 J",
+      "no": {
+       "250 J": "halves-it",
+       "450 J": "forgets-the-start"
+      },
+      "show": "A sled starts with 700 J of height energy and 50 J of motion. At the foot 250 J have become heat."
+     },
+     {
+      "id": "i12",
+      "a": "10 m/s",
+      "no": {
+       "5 m/s": "repeats-a-number",
+       "100 m/s": "forgets-the-root"
+      },
+      "show": "A stone falls from rest through 5 m, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i13",
+      "a": "20 m/s",
+      "no": {
+       "400 m/s": "forgets-the-root",
+       "200 m/s": "mixes-height-and-speed"
+      },
+      "show": "A stone falls from rest through 20 m, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i14",
+      "a": "6 m/s",
+      "no": {
+       "1.8 m/s": "repeats-a-number",
+       "3 m/s": "halves-it"
+      },
+      "show": "A stone falls from rest through 1.8 m, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i15",
+      "a": "8 m/s",
+      "no": {
+       "3.2 m/s": "repeats-a-number",
+       "32 m/s": "mixes-height-and-speed"
+      },
+      "show": "A stone falls from rest through 3.2 m, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i16",
+      "a": "5 m",
+      "no": {
+       "100 m": "stops-one-step-early",
+       "0.5 m": "forgets-to-square"
+      },
+      "show": "A ball leaves the hand straight up at 10 m/s, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i17",
+      "a": "20 m",
+      "no": {
+       "1 m": "forgets-to-square",
+       "10 m": "halves-it"
+      },
+      "show": "A ball leaves the hand straight up at 20 m/s, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i18",
+      "a": "1.8 m",
+      "no": {
+       "0.9 m": "halves-it",
+       "0.3 m": "forgets-to-square"
+      },
+      "show": "A ball leaves the hand straight up at 6 m/s, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i19",
+      "a": "0.8 m",
+      "no": {
+       "320 m": "multiplies-instead",
+       "16 m": "stops-one-step-early"
+      },
+      "show": "A ball leaves the hand straight up at 4 m/s, no air drag (g = 10 m/s²)."
+     },
+     {
+      "id": "i20",
+      "a": "30 J",
+      "no": {
+       "70 J": "repeats-a-number",
+       "170 J": "adds-the-heat"
+      },
+      "show": "A box of 5 kg slides from a height of 2 m and has 70 J of motion at the foot (g = 10 N/kg). It started from rest."
+     },
+     {
+      "id": "i21",
+      "a": "30 J",
+      "no": {
+       "80 J": "stops-one-step-early",
+       "50 J": "repeats-a-number"
+      },
+      "show": "A box of 2 kg slides from a height of 4 m and has 50 J of motion at the foot (g = 10 N/kg). It started from rest."
+     },
+     {
+      "id": "i22",
+      "a": "60 J",
+      "no": {
+       "300 J": "stops-one-step-early",
+       "240 J": "repeats-a-number"
+      },
+      "show": "A box of 10 kg slides from a height of 3 m and has 240 J of motion at the foot (g = 10 N/kg). It started from rest."
+     },
+     {
+      "id": "i23",
+      "a": "50 J",
+      "no": {
+       "150 J": "repeats-a-number",
+       "200 J": "stops-one-step-early"
+      },
+      "show": "A box of 4 kg slides from a height of 5 m and has 150 J of motion at the foot (g = 10 N/kg). It started from rest."
+     },
+     {
+      "id": "i24",
+      "a": "40 J",
+      "no": {
+       "60 J": "gives-the-other-part",
+       "4 J": "forgets-g"
+      },
+      "show": "A cart of 2 kg rolls from rest at 5 m down a dip and up to 3 m. Leave friction and spin aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i25",
+      "a": "300 J",
+      "no": {
+       "30 J": "forgets-g",
+       "100 J": "gives-the-other-part"
+      },
+      "show": "A cart of 10 kg rolls from rest at 4 m down a dip and up to 1 m. Leave friction and spin aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i26",
+      "a": "180 J",
+      "no": {
+       "60 J": "gives-the-other-part",
+       "18 J": "forgets-g"
+      },
+      "show": "A cart of 3 kg rolls from rest at 8 m down a dip and up to 2 m. Leave friction and spin aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i27",
+      "a": "100 J",
+      "no": {
+       "10 J": "forgets-g",
+       "200 J": "gives-the-other-part"
+      },
+      "show": "A cart of 5 kg rolls from rest at 6 m down a dip and up to 4 m. Leave friction and spin aside (g = 10 N/kg)."
+     },
+     {
+      "id": "i28",
+      "a": "8 m/s",
+      "no": {
+       "24 m/s": "lets-the-mass-count",
+       "2.67 m/s": "lets-the-mass-count"
+      },
+      "show": "A light ball falls from rest and lands at 8 m/s. One with 3 times the mass falls from the same height. No air drag."
+     },
+     {
+      "id": "i29",
+      "a": "12 m/s",
+      "no": {
+       "6 m/s": "lets-the-mass-count",
+       "24 m/s": "lets-the-mass-count"
+      },
+      "show": "A light ball falls from rest and lands at 12 m/s. One with 2 times the mass falls from the same height. No air drag."
+     },
+     {
+      "id": "i30",
+      "a": "6 m/s",
+      "no": {
+       "30 m/s": "lets-the-mass-count",
+       "150 m/s": "lets-the-mass-count"
+      },
+      "show": "A light ball falls from rest and lands at 6 m/s. One with 5 times the mass falls from the same height. No air drag."
+     },
+     {
+      "id": "i31",
+      "a": "10 m/s",
+      "no": {
+       "160 m/s": "lets-the-mass-count",
+       "2.5 m/s": "lets-the-mass-count"
+      },
+      "show": "A light ball falls from rest and lands at 10 m/s. One with 4 times the mass falls from the same height. No air drag."
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-go",
+   "can": "track",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "go",
+    "groups": {
+     "k": "into motion",
+     "p": "into height",
+     "h": "into heat"
+    },
+    "items": [
+     {
+      "t": "A sled starts down an icy hill.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A roller coaster car dives from the first hill.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A stone falls through its first meter.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Water falls through the pipe of a dam.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A swing moves from its highest to its lowest point.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A stretched band shoots a toy car along a smooth floor.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A cat jumps off a wall; look at it in the air.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A skater on smooth ice is pushed off by a friend.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "An apple comes loose and drops toward the grass, not yet there.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A diver leaves the board and is on the way down.",
+      "g": "k",
+      "e": {
+       "p": "go-as-p",
+       "h": "go-as-h"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A ball rises after a throw.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A roller coaster car climbs the second hill with the speed it has.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A crane lifts a slab at steady speed.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "An elevator takes six people to the tenth floor.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A swing moves from its lowest to its highest point.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A pump fills a tank on the roof with water.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A cyclist coasts up a slope and gets slower.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A skateboard climbs the side of a bowl.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The work you do on a pack that you carry upstairs at an even pace",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A jumper has left the ground and is on the way up.",
+      "g": "p",
+      "e": {
+       "k": "go-as-k",
+       "h": "go-as-h"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A car brakes to a stop on a flat road.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A box slides over a carpet and stops.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A parachutist sinks at steady speed.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "You rub your palms together.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A sled runs out over bare gravel.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A soft lump of clay lands on the floor and stays there.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A bicycle rolls down a slope at steady speed, brakes on.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A ball rolls to rest in long grass.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A swing, left alone, stops after some minutes.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A pan lid spins on a table, slower and slower.",
+      "g": "h",
+      "e": {
+       "k": "go-as-k",
+       "p": "go-as-p"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "up-the-other-side",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a smooth folder or sheet of card",
+      "b": "a marble or small ball"
+     },
+     {
+      "s": "a smooth folder or sheet of card with a strip of cloth laid in the dip",
+      "b": "a marble or small ball"
+     },
+     {
+      "s": "a smooth folder or sheet of card",
+      "b": "a light ball, such as one for table tennis"
+     },
+     {
+      "s": "a smooth folder or sheet of card, first with a high start and then with a start half as high",
+      "b": "a marble or small ball"
+     },
+     {
+      "s": "a smooth folder or sheet of card with the far side propped much flatter",
+      "b": "a marble or small ball"
+     }
+    ]
+   },
+   "materials": "{s}; {b}; books to prop it up; a ruler; tape",
+   "setup": "bend the card into a wide U and prop both ends with books, so that the ball rolls down one side and up the other | mark a start",
+   "ask": "let the ball go without a push; mark how high it gets on the other side | five goes; take the middle result; measure both heights from the lowest point | share kept = height reached / height at the start | say where the rest went: heat from rubbing, a little sound | does it ever get higher than the start? why can that never happen without a push? | on a flatter far side: does it reach another height, or only roll a longer way?",
+   "watch": [
+    {
+     "see": "the ball gets higher than the start",
+     "means": "it was pushed, or the heights were not measured from the same level",
+     "next": "let go with a pencil held in front of it"
+    },
+    {
+     "see": "you say energy was used up",
+     "means": "it is in the track, the ball and the air as a little heat",
+     "next": "say it as a sum: start = height + motion + heat"
+    },
+    {
+     "see": "you say that the steepness hardly matters",
+     "means": "height sets the energy",
+     "next": "predict the height for a very long flat side with no friction"
+    }
+   ],
+   "safety": "track on the floor or in the middle of a table; a marble is a choking risk for a child under 3 or one who mouths things: count it back"
+  },
+  {
+   "id": "check-the-coaster",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A cart starts from rest at 20 m. The next hill is 22 m high. No motor.",
+      "e": "it would need 10 J more for each kilogram for every meter; without a push it never gets above 20 m, and with friction not even there"
+     },
+     {
+      "x": "From rest at 5 m, no friction: speed = 10 × 5 = 50 m/s.",
+      "e": "speed² = 2 × 10 × 5 = 100, so 10 m/s"
+     },
+     {
+      "x": "A cart of 100 kg has 5,000 J at the top and 4,400 J of motion at the foot, height 0. So 600 J were destroyed.",
+      "e": "600 J became heat and sound: 4,400 + 600 = 5,000"
+     },
+     {
+      "x": "A full cart is twice as heavy, so it is twice as fast at the foot.",
+      "e": "it has twice the energy and twice the mass to move: the same speed, without friction and drag"
+     },
+     {
+      "x": "A ball that rolls down a ramp must have all its height energy as forward motion at the foot.",
+      "e": "it also spins; a solid ball keeps about two sevenths of the energy in the spin, and friction takes a little"
+     }
+    ]
+   },
+   "materials": "paper and pencil; g = 10 N/kg",
+   "setup": "the plan or sum: {x}",
+   "ask": "make a table with three columns: height, motion, heat | fill in the start and the end; do the rows have the same total? | compare: {e} | change one number so that the plan works",
+   "watch": [
+    {
+     "see": "your rows do not have the same total",
+     "means": "one form is missing",
+     "next": "ask what got warm"
+    },
+    {
+     "see": "you multiply height by g and call it a speed",
+     "means": "that is the energy of each kilogram",
+     "next": "use speed² = 2 × g × height"
+    },
+    {
+     "see": "your plan keeps the total",
+     "means": "you use the law as a check",
+     "next": "draw a ride of three hills that works"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "before-equals-after, find-the-missing-part",
+  "new place": "up-the-other-side",
+  "find the error and counterexample": "check-the-coaster"
+ },
+ "left_out": {
+  "stories and slips of paper": "energy-conservation-intro",
+  "the two rules": "gravitational-potential-energy, kinetic-energy-formula",
+  "find-the-missing-part": "bare sums with a gap, such as 340 + ? = 900; the about text says: the first number is height energy, the second energy of motion, the last the total, all in joules, no friction"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+  "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+  "https://openstax.org/books/college-physics-2e/pages/10-4-rotational-kinetic-energy-work-and-energy-revisited"
+ ],
+ "lines": {
+  "num.i1": "how much energy of motion does it have at the lowest point, height zero?",
+  "num.i1.why": "all of it has changed form: 400 J",
+  "num.i2": "how much energy of motion does it have at the lowest point, height zero?",
+  "num.i2.why": "all of it has changed form: 1,200 J",
+  "num.i3": "how much energy of motion does it have at the lowest point, height zero?",
+  "num.i3.why": "all of it has changed form: 90 J",
+  "num.i4": "how much height energy does it have at that point?",
+  "num.i4.why": "the rest is height energy: 800 − 300 = 500",
+  "num.i5": "how much height energy does it have at that point?",
+  "num.i5.why": "the rest is height energy: 50 − 12 = 38",
+  "num.i6": "how much height energy does it have at that point?",
+  "num.i6.why": "the rest is height energy: 260 − 190 = 70",
+  "num.i7": "how much height energy does it have at that point?",
+  "num.i7.why": "the rest is height energy: 1,000 − 450 = 550",
+  "num.i8": "how much energy of motion does it have there?",
+  "num.i8.why": "500 + 100 = 600 in all; 600 − 150 = 450 J of motion",
+  "num.i9": "how much energy of motion does it have there?",
+  "num.i9.why": "90 + 30 = 120 in all; 120 − 20 = 100 J of motion",
+  "num.i10": "how much energy of motion does it have there?",
+  "num.i10.why": "240 + 60 = 300 in all; 300 − 120 = 180 J of motion",
+  "num.i11": "how much energy of motion does it have there?",
+  "num.i11.why": "700 + 50 = 750 in all; 750 − 250 = 500 J of motion",
+  "num.i12": "how fast is it then?",
+  "num.i12.why": "speed²: 2 × 10 × 5 = 100; the speed is 10, since 10 × 10 = 100",
+  "num.i13": "how fast is it then?",
+  "num.i13.why": "speed²: 2 × 10 × 20 = 400; the speed is 20, since 20 × 20 = 400",
+  "num.i14": "how fast is it then?",
+  "num.i14.why": "speed²: 2 × 10 × 1.8 = 36; the speed is 6, since 6 × 6 = 36",
+  "num.i15": "how fast is it then?",
+  "num.i15.why": "speed²: 2 × 10 × 3.2 = 64; the speed is 8, since 8 × 8 = 64",
+  "num.i16": "how high does it rise?",
+  "num.i16.why": "height = speed² / (2 × g): 100 / 20 = 5",
+  "num.i17": "how high does it rise?",
+  "num.i17.why": "height = speed² / (2 × g): 400 / 20 = 20",
+  "num.i18": "how high does it rise?",
+  "num.i18.why": "height = speed² / (2 × g): 36 / 20 = 1.8",
+  "num.i19": "how high does it rise?",
+  "num.i19.why": "height = speed² / (2 × g): 16 / 20 = 0.8",
+  "num.i20": "how much has become heat?",
+  "num.i20.why": "start: 5 × 10 × 2 = 100; heat: 100 − 70 = 30",
+  "num.i21": "how much has become heat?",
+  "num.i21.why": "start: 2 × 10 × 4 = 80; heat: 80 − 50 = 30",
+  "num.i22": "how much has become heat?",
+  "num.i22.why": "start: 10 × 10 × 3 = 300; heat: 300 − 240 = 60",
+  "num.i23": "how much has become heat?",
+  "num.i23.why": "start: 4 × 10 × 5 = 200; heat: 200 − 150 = 50",
+  "num.i24": "how much energy of motion does it have there?",
+  "num.i24.why": "height given up: 5 − 3 = 2; 2 × 10 × 2 = 40",
+  "num.i25": "how much energy of motion does it have there?",
+  "num.i25.why": "height given up: 4 − 1 = 3; 10 × 10 × 3 = 300",
+  "num.i26": "how much energy of motion does it have there?",
+  "num.i26.why": "height given up: 8 − 2 = 6; 3 × 10 × 6 = 180",
+  "num.i27": "how much energy of motion does it have there?",
+  "num.i27.why": "height given up: 6 − 4 = 2; 5 × 10 × 2 = 100",
+  "num.i28": "how fast does the heavier one land?",
+  "num.i28.why": "3 times the height energy and 3 times the mass to move: the mass drops out, 8 m/s",
+  "num.i29": "how fast does the heavier one land?",
+  "num.i29.why": "2 times the height energy and 2 times the mass to move: the mass drops out, 12 m/s",
+  "num.i30": "how fast does the heavier one land?",
+  "num.i30.why": "5 times the height energy and 5 times the mass to move: the mass drops out, 6 m/s",
+  "num.i31": "how fast does the heavier one land?",
+  "num.i31.why": "4 times the height energy and 4 times the mass to move: the mass drops out, 10 m/s",
+  "go.k": "every item has its own reason",
+  "go.r1": "height is given up, and ice takes little",
+  "go.r2": "height becomes speed",
+  "go.r3": "hardly any drag yet",
+  "go.r4": "the water arrives fast and can turn wheels",
+  "go.r5": "it is fastest at the bottom",
+  "go.r6": "stored stretch becomes speed",
+  "go.r7": "lower and faster",
+  "go.r8": "the push does work, and the ice takes little",
+  "go.r9": "height is traded for speed",
+  "go.r10": "still in the air, getting faster",
+  "go.p": "every item has its own reason",
+  "go.r11": "it gets slower and higher",
+  "go.r12": "speed is traded for height",
+  "go.r13": "the speed does not grow, the height does",
+  "go.r14": "the motor works against gravity",
+  "go.r15": "motion becomes height",
+  "go.r16": "the water ends high up and at rest",
+  "go.r17": "motion is turned into height, a little into heat",
+  "go.r18": "it slows down as it climbs",
+  "go.r19": "the pack gains height, not speed",
+  "go.r20": "fast at first, then slower and higher",
+  "go.h": "every item has its own reason",
+  "go.r21": "the brakes get hot",
+  "go.r22": "rubbing warms box and carpet",
+  "go.r23": "height is given up, but the speed does not grow: the air is warmed and stirred",
+  "go.r24": "all of your work ends as warmth",
+  "go.r25": "the stones rub it to a stop",
+  "go.r26": "nothing moves afterward: clay and floor are a little warmer",
+  "go.r27": "height is lost and no speed gained",
+  "go.r28": "the grass is moved and warmed a little",
+  "go.r29": "air and hinges took it bit by bit",
+  "go.r30": "rubbing on the table and in the air",
+  "go": "where does most of the energy go in this step?"
+ }
+}

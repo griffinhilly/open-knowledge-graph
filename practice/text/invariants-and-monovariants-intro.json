@@ -1,0 +1,199 @@
+{
+ "title": "What never changes",
+ "intro": "You are learning to spot what no move can change, and what only goes one way. That can prove a puzzle has no solution.",
+ "errors": {
+  "taken-for-possible": {
+   "means": "The goal looks close, so it can seem sure that you can get there.",
+   "next": "Look for something no move changes. Start with odd or even."
+  },
+  "taken-for-impossible": {
+   "means": "A few failed tries can feel like proof that there is no way.",
+   "next": "Work backward from the goal and look for a way."
+  },
+  "taken-for-fixed": {
+   "means": "It stayed the same in the first step you pictured.",
+   "next": "Test every kind of move, not only one."
+  },
+  "taken-for-one-way": {
+   "means": "In the first steps it goes one way, so it can seem to go on like that.",
+   "next": "Look for a move that takes it back."
+  },
+  "taken-for-up-and-down": {
+   "means": "Something else in the story may move up and down.",
+   "next": "Watch only the thing in capitals."
+  }
+ },
+ "tasks": {
+  "can-it-be-reached": {
+   "title": "Can you get there?",
+   "about": "This checks that you can tell whether a goal can be reached."
+  },
+  "stays-or-moves": {
+   "title": "Stays or moves?",
+   "about": "This checks that you can tell what never changes and what goes only one way."
+  },
+  "hunt-the-invariant": {
+   "title": "Hunt what stays",
+   "materials": "coins or paper circles with two sides, paper and pencil",
+   "setup": "The puzzle:\n{p}\nThe goal:\n{g}",
+   "say": "1. Try for five minutes and write down each move.\n2. You will not get there, but “I did not find it” is no proof.\n3. Find something no move changes. A hint:\n{i}\n4. Write what each allowed move does to it.\n5. Write its value at the start and at the goal. Compare:\n{x}\n6. Change the start or goal so it can be solved. Show the moves.",
+   "watch": [
+    {
+     "see": "If you think you have reached the goal:",
+     "means": "One move may have broken the rule.",
+     "next": "Go through your moves once more and check each one."
+    },
+    {
+     "see": "If your first line speaks of one move only:",
+     "means": "A proof needs every kind of move.",
+     "next": "List the kinds: what can the two things you pick be like?"
+    },
+    {
+     "see": "If start and goal now agree but you find no way:",
+     "means": "Equal values do not promise a way.",
+     "next": "Change the goal a little more, or look for a second invariant."
+    },
+    {
+     "see": "If you found another invariant:",
+     "means": "There is often more than one.",
+     "next": "Check it on each kind of move, and use it if it holds."
+    }
+   ],
+   "values": {
+    "six coins in a row, five heads and one tail; a move turns over any two": "Six coins in a row, five heads and one tail.\nA move turns over any two.",
+    "all heads": "All heads.",
+    "is the number of tails odd or even?": "Is the number of tails odd or even?",
+    "a move changes the number of tails by 2, by 0 or by -2\nso it stays odd; at the goal it is 0, and 0 is even": "A move changes the number of tails by 2, by 0 or by -2.\nSo it stays odd.\nAt the goal it is 0, and 0 is even.",
+    "the numbers 1 to 6 on a sheet; a move crosses out two and writes their difference (larger minus smaller)": "The numbers 1 to 6 on a sheet.\nA move crosses out two and writes their difference (larger minus smaller).",
+    "only 0 is left": "Only 0 is left.",
+    "how many odd numbers stand there?": "How many odd numbers stand there?",
+    "two odd ones go and an even one comes; one odd and one even go and an odd one comes; two even ones go and an even one comes\nso the number of odd ones stays odd (3 at the start), and 0 alone would give none": "Two odd ones go and an even one comes.\nOne odd and one even go and an odd one comes.\nTwo even ones go and an even one comes.\nSo the number of odd ones stays odd (3 at the start), and 0 alone would give none.",
+    "a board of 4 by 4 squares, colored like a chessboard, two opposite corners cut off; a move lays a domino on two neighbors": "A board of 4 by 4 squares, colored like a chessboard, two opposite corners cut off.\nA move lays a domino on two neighbors.",
+    "the board is covered": "The board is covered.",
+    "how many squares of each color are free?": "How many squares of each color are free?",
+    "a domino always covers one of each color\n8 of one color and 6 of the other are free; that difference stays 2, and at the goal it would be 0": "A domino always covers one of each color.\n8 of one color and 6 of the other are free.\nThat difference stays 2, and at the goal it would be 0.",
+    "five friends; a move is a handshake between two": "Five friends.\nA move is a handshake between two.",
+    "each has shaken exactly three hands": "Each has shaken exactly three hands.",
+    "add up what each friend has counted: odd or even?": "Add up what each friend has counted: odd or even?",
+    "each handshake adds 2 to this sum, so it stays even\nthe goal would be 5 × 3 = 15": "Each handshake adds 2 to this sum, so it stays even.\nThe goal would be 5 × 3 = 15."
+   }
+  },
+  "it-must-stop": {
+   "title": "It must stop",
+   "materials": "small things to count or paper cards, and a sheet",
+   "setup": "{p}",
+   "say": "1. Play twice, as differently as you can. Count the moves.\n2. What is the same both times?\n3. Watch this number: {m}. What does each move do to it?\n4. Where does it start, and what stops it?\n5. Write a proof: “At each move it ... It cannot go beyond ... So ...” Compare:\n{x}\n6. Guess what a different start gives. Write the guess, then play.",
+   "watch": [
+    {
+     "see": "If your two games had different numbers of moves:",
+     "means": "In these puzzles that cannot happen.",
+     "next": "Look for a move that you missed or that the rule forbids."
+    },
+    {
+     "see": "If you only say “it gets less and less”:",
+     "means": "Halving again and again gets less forever.",
+     "next": "Say what the limit is and that it moves in whole steps."
+    },
+    {
+     "see": "If your guess for a new start does not fit:",
+     "means": "That is a good test.",
+     "next": "Play a tiny start first, where you can see everything."
+    },
+    {
+     "see": "If it seems clear to you without a proof:",
+     "means": "Then the proof will be short.",
+     "next": "Write it anyway, since two sentences are enough."
+    }
+   ],
+   "values": {
+    "a pile of 6 counters; a move splits a pile into two; go on until all piles are single": "A pile of 6 counters.\nA move splits a pile into two.\nGo on until all piles are single.",
+    "each move adds one pile, from 1 up to 6\nso there are always exactly 5 moves, however you split": "Each move adds one pile, from 1 up to 6.\nSo there are always exactly 5 moves, however you split.",
+    "the same with 6 counters; at each split write down (first new pile) × (second new pile), and add these numbers up at the end": "The same with 6 counters.\nAt each split write down (first new pile) × (second new pile), and add these numbers up at the end.",
+    "at the start 15 pairs lie together, at the end none\na split into a and b parts exactly a × b pairs, and no pair is parted twice\nso the sum is always 15": "At the start 15 pairs lie together, at the end none.\nA split into a and b parts exactly a × b pairs, and no pair is parted twice.\nSo the sum is always 15.",
+    "cards with 4, 2, 5, 1, 3 in a row; a move swaps two neighbors, but only if the larger one stands on the left": "Cards with 4, 2, 5, 1, 3 in a row.\nA move swaps two neighbors, but only if the larger one stands on the left.",
+    "here 6 such pairs; each move puts one of them right and touches no other\nso it ends after exactly 6 moves, with 1, 2, 3, 4, 5": "Here 6 such pairs.\nEach move puts one of them right and touches no other.\nSo it ends after exactly 6 moves, with 1, 2, 3, 4, 5.",
+    "a bar of chocolate drawn with 3 by 4 fields; a move breaks one piece along a line": "A bar of chocolate drawn with 3 by 4 fields.\nA move breaks one piece along a line.",
+    "each break adds one piece, from 1 up to 12\nso there are always exactly 11 breaks": "Each break adds one piece, from 1 up to 12.\nSo there are always exactly 11 breaks."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "3 heads, 5 heads, 7 heads: turn over two tails each time.",
+  "g1.r2": "Two coins change the number of heads by 2, 0 or -2. It stays odd, and 6 is even.",
+  "g1.r3": "The number of tails starts at 0 and stays even. One is odd.",
+  "g1.r4": "Leave out another coin each time: after four moves each coin has been turned three times.",
+  "g1.r5": "Four coins change the number of tails by an even number. It stays odd, so it is never 0.",
+  "g1.r6": "Turn one tail and three heads: four tails are left. Then turn just these four.",
+  "g1.r7": "Each jump is divisible by 3, so it only lands on numbers divisible by 3. 20 is not.",
+  "g1.r8": "Two jumps of 8 to the right, three of 5 to the left: 16 - 15 = 1.",
+  "g1.r9": "Even jumps from an odd number lead to odd numbers only.",
+  "g1.r10": "2 + 10 = 12, and two jumps of 6 to the left lead to 0.",
+  "g1.r11": "The chips stay ten in all. The goal needs twelve.",
+  "g1.r12": "There are twelve chips at both ends. Move five from the large pile.",
+  "g1.r13": "The sum of all numbers never changes, and it is 15. So this always happens.",
+  "g1.r14": "The sum of all numbers on the board stays 20.",
+  "g1.r15": "The number of odd numbers on the board stays odd, so the last one is odd.",
+  "g1.r16": "2 - 1 = 1 and 4 - 3 = 1, then 1 - 1 = 0.",
+  "g1.r17": "Nine squares are an odd number, and dominoes cover an even one.",
+  "g1.r18": "Three rows with two dominoes in each.",
+  "g1.r19": "Opposite corners have the same color: 8 of one and 6 of the other are left. A domino takes one of each.",
+  "g1.r20": "One domino lies between the missing corners, and three full rows are left.",
+  "g1.r21": "Go round the middle in rings: 8 squares inside and 16 outside, both closed rings.",
+  "g1.r22": "Corners have the color with 13 squares, their neighbors the one with 12. So 13 and 11 are left.",
+  "g1.r23": "Each move changes the color of the square. After 5 moves it stands on the other color.",
+  "g1.r24": "Go one move out and back again, three times.",
+  "g1.r25": "Counted per person that gives 15. Each handshake counts for two people, so the count must be even.",
+  "g1.r26": "Make two groups of three. Each person shakes hands with all three of the other group.",
+  "g1.r27": "They stand in a ring, and each shakes hands with both neighbors.",
+  "g1.r28": "Changing two lamps keeps an odd number odd. The number of lamps that are on is never 0.",
+  "g1.r29": "Press 1 and 2, then 2 and 3, then 3 and 4.",
+  "g1.r30": "Look at the 2 by 2 block with the minus in it. Each move changes 0 or 2 of its signs. So its minus signs stay an odd number.",
+  "g1.r31": "One move on the top row is enough.",
+  "g1.r32": "Count a blue chip as 3: the worth stays 5 + 3 = 8. The goal is worth 9.",
+  "g1.r33": "Turn the blue chip into three red ones: 5 + 3 = 8.",
+  "g1.r34": "The number of upright cups changes by 2 or not at all. It stays even, and 3 is odd.",
+  "g1.r35": "10 + 7 = 17, then two times minus 3 gives 11.",
+  "g1.r36": "Both steps are divisible by 4, so the leftover when dividing by 4 stays 2. For 75 it is 3.",
+  "g1": "You may make as many moves as you like. Can the goal be reached? Tap one. Then tap the check mark.",
+  "g1.y": "yes, there is a way",
+  "g1.n": "no, it can never be reached",
+  "g2.r1": "What leaves one jug is in another. The total stays.",
+  "g2.r2": "Folding moves the paper, it does not take any away.",
+  "g2.r3": "For each card she gives, she gets one.",
+  "g2.r4": "It changes by 2 or by 0, so odd stays odd and even stays even.",
+  "g2.r5": "A step along the diagonal always leads to the same color.",
+  "g2.r6": "Adding 5 makes one more group of five, and the leftover stays.",
+  "g2.r7": "One pile loses what the other gains.",
+  "g2.r8": "Seats are swapped, but none is added or left out.",
+  "g2.r9": "One step closer and one step away cancel out.",
+  "g2.r10": "A cut makes more pieces, not more string.",
+  "g2.r11": "The same numbers stand there, only in other places.",
+  "g2.r12": "Each break turns one piece into two: one more every time.",
+  "g2.r13": "Each game sends one player home, and nobody comes back.",
+  "g2.r14": "A leftover is always smaller than what you divided by.",
+  "g2.r15": "Each such swap puts just one pair right.",
+  "g2.r16": "With each letter there is one less.",
+  "g2.r17": "Two go and one comes: one less at each move.",
+  "g2.r18": "It loses wax as long as it burns.",
+  "g2.r19": "The rule says so: each is larger than the one before.",
+  "g2.r20": "It is halved at each step.",
+  "g2.r21": "Each move fills one, and none is ever cleared.",
+  "g2.r22": "Each new friend adds two.",
+  "g2.r23": "One comes, one goes: both happen.",
+  "g2.r24": "It grows when blue scores and shrinks when the others do.",
+  "g2.r25": "A tail turned over adds one, a head turned over takes one away.",
+  "g2.r26": "It rides up and down.",
+  "g2.r27": "A swap can bring order or undo it.",
+  "g2.r28": "It grows with each coin put in and shrinks with each one taken out.",
+  "g2.r29": "He can step away from the edge and back to it.",
+  "g2.r30": "One of the two moves makes it larger, the other smaller.",
+  "g2.r31": "Lending makes them fewer, bringing back makes them more.",
+  "g2.r32": "Erasing makes one more, writing one less.",
+  "g2.r33": "It rises and falls again and again.",
+  "g2.r34": "22 is more than 11, and then 12 is less than 22.",
+  "g2": "What becomes of the thing in capitals, step by step? Tap one. Then tap the check mark.",
+  "g2.c": "it never changes (invariant)",
+  "g2.o": "at each step it goes the same way (monovariant)",
+  "g2.b": "it can go up and also down"
+ }
+}

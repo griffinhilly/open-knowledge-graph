@@ -21,16 +21,24 @@ status: validated
 # Ohm's Law: V = IR
 
 ## Core Idea
-Ohm's Law states that the voltage across a component equals the current through it times its resistance: V = IR. This can be rearranged to find current (I = V/R) or resistance (R = V/I). The law tells you that increasing voltage increases current, while increasing resistance decreases current. It is the fundamental equation for analyzing electric circuits.
+In a circuit, the voltage drives, the resistance holds back, and the current is the result. Ohm’s law says: voltage = current × resistance, or V = I × R. Twice the voltage gives twice the current, and twice the resistance gives half. Many materials obey it, but not all.
 
 ## How It's Best Learned
-Use a free online circuit simulator: raise the voltage and the current rises; raise the resistance and the current falls. Write down the pairs. A real circuit is built only by a teacher or other grown-up: one new plain zinc-carbon AA battery, 1.5 volts, in a holder, with one resistor of 100 ohms or more always in the loop. Add no batteries, and use no 9 volt, lithium or rechargeable ones. An ammeter goes in the loop, never straight across the battery: that is a short circuit. Plot voltage vs. current to see the linear relationship.
+1. Open a free circuit simulator on a screen, or make a table on paper.
+2. Take one resistor and set 2, 4, 6 and 8 volts. Write down each current.
+3. Divide voltage by current each time. It is always the same number, the resistance.
+4. Draw the points. They make a straight line through zero.
+5. Change the resistor and do it again. The line gets another steepness.
+6. Stuck? Ask what was changed and what stayed.
+
+Work on paper or a screen only. A real circuit is a job for a grown-up. Never join one end of a battery to the other with a wire.
 
 ## Common Misconceptions
-- Ohm's Law applies to all electrical devices equally. (Ohm's Law is exact for simple resistors. Some devices like diodes and LEDs have non-linear behavior where V/I is not constant.)
-- Current causes voltage. (Voltage causes current to flow, not the other way around. The battery creates a voltage difference, which drives current through the circuit.)
-- Resistance always stays the same. (The resistance of some materials changes with temperature. A light bulb filament has higher resistance when hot than when cold.)
-- You need to memorize three different formulas. (V = IR, I = V/R, and R = V/I are all the same equation rearranged. Learn one, derive the rest.)
+- “A battery gives a fixed current.” It keeps its voltage. The current depends on what is in the loop.
+- “More voltage means more resistance.” The current grows along with it, and volts ÷ amperes stays.
+- “Everything obeys the law.” A glowing lamp wire and an LED do not.
+- “Current causes voltage.” Voltage is the push, and current is the flow.
+- “You need three formulas.” One is enough: V = I × R, turned round.
 
 ## Questions
 
@@ -53,12 +61,22 @@ Use a free online circuit simulator: raise the voltage and the current rises; ra
 ```
 
 ## Explainer
-Georg Simon Ohm discovered a beautifully simple relationship that governs how electricity flows through materials: **V = IR**. This equation says that the voltage (V) across a component equals the current (I) through it multiplied by its resistance (R). It is the single most important equation in basic circuit analysis.
+Picture a loop of string that runs through your friend’s fingers. Pull harder, and it moves faster. A tighter grip slows it down. A circuit is a bit like that.
 
-Let us revisit the water pipe analogy. If voltage is water pressure and resistance is a narrow pipe, then Ohm's Law says: **more pressure (voltage) pushes more water (current) through the pipe, and a narrower pipe (more resistance) reduces the flow (current) for the same pressure.** Mathematically, doubling the voltage doubles the current (if resistance stays the same), and doubling the resistance halves the current (if voltage stays the same).
+- **Voltage** is the push, measured in volts (V).
+- **Current** is the flow, measured in amperes (A).
+- **Resistance** is the obstacle, measured in ohms (Ω).
 
-The equation can be rearranged to solve for any of the three quantities. Need to find current? Use **I = V/R**. A 9V battery connected to a 3 Ω resistor drives I = 9/3 = 3 A of current. Need to find resistance? Use **R = V/I**. If 6V produces 2A of current, the resistance is R = 6/2 = 3 Ω. You only need to remember one form and rearrange as needed.
+**Ohm’s law** ties them together: I = V ÷ R. It is the same rule as V = I × R and R = V ÷ I.
 
-Ohm's Law is not just a formula to memorize — it reveals the cause-and-effect structure of circuits. The **battery** provides voltage (the cause). The **resistance** of the circuit components determines how much current will flow (the effect). Want more current? Either increase the voltage or decrease the resistance. Want to limit current to protect a sensitive component? Add more resistance. This logic drives every circuit design, from the simplest flashlight to the most complex computer chip.
+**A worked example, on paper.** A resistor of 24 Ω has 12 V across it.
 
-It is worth noting that Ohm's Law is perfectly accurate for simple resistors but is an approximation for some real-world devices. A light bulb's resistance changes as its filament heats up. Diodes only allow current in one direction. Complex electronic components have non-linear behavior. But for the vast majority of circuit problems at this level, Ohm's Law is your go-to tool, and building an intuition for it will serve you throughout all of electrical physics.
+1. The current is 12 ÷ 24 = 0.5 A.
+2. With 6 V it is 6 ÷ 24 = 0.25 A. Half the push gives half the current.
+3. With 12 V and 48 Ω it is 12 ÷ 48 = 0.25 A too. Twice the obstacle also gives half.
+
+**On a graph,** put current to the right and voltage up. A resistor gives a straight line through zero. The steeper the line, the more ohms.
+
+**Where the law ends.** A lamp wire gets hot, and hot metal has more resistance. So its line bends. An LED, a small light used in many devices, lets almost nothing through at first. Then it lets through very much. It has no single number of ohms.
+
+**Never join one end of a battery to the other with a wire.** The wire has hardly any ohms, so a huge current runs. Wire and battery can get hot enough to burn you.

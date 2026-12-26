@@ -1,0 +1,903 @@
+{
+ "topic": "argumentative-essay-structure",
+ "learner": "self",
+ "understand": {
+  "jobs": "each paragraph has a job: background (what a reader must know first), a reason with support, the other side with an answer, or the ending",
+  "job": "name the job of each paragraph in a word or two; a paragraph with no job or two jobs needs work",
+  "place": "the other side can come early or late; late is usual if readers are open; early helps if they are against you",
+  "order": "reasons need an order that you can explain: strongest last or first, or each one building on the last",
+  "end": "the ending says what follows from it all; it brings in no new reason",
+  "length": "five paragraphs are one way, not a rule"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the job of a paragraph in an argument"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds the paragraph that an outline lacks"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "plans an essay by the jobs of its paragraphs"
+  },
+  "outline": {
+   "claim": "explain",
+   "does": "finds the plan of a finished text from its paragraphs"
+  }
+ },
+ "errors": {
+  "job-as-b": {
+   "looks": "calls it background",
+   "suggests": "it tells facts",
+   "next": "does it speak for the garden, or only tell how things are?"
+  },
+  "job-as-r": {
+   "looks": "calls it a reason",
+   "suggests": "it speaks well of something",
+   "next": "could you put “because” between the claim and this paragraph?"
+  },
+  "job-as-o": {
+   "looks": "calls it the other side",
+   "suggests": "it has “but” in it",
+   "next": "whose doubt is it, and is it answered?"
+  },
+  "job-as-e": {
+   "looks": "calls it the ending",
+   "suggests": "it sounds final",
+   "next": "is there a new reason in it? then it is not the ending"
+  },
+  "right-subject-wrong-job": {
+   "looks": "takes a paragraph on the subject that does another job",
+   "suggests": "it belongs to the subject",
+   "next": "what comes before and after the gap? what must stand between them?"
+  },
+  "says-it-twice": {
+   "looks": "takes a paragraph that is there already in other words",
+   "suggests": "it fits well, for it is there already",
+   "next": "compare it with every other line"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-paragraph-for",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "b": "Background: what one has to know first",
+     "r": "A reason for the claim",
+     "o": "The other side, with an answer",
+     "e": "The ending: what follows from it all"
+    },
+    "items": [
+     {
+      "t": "Behind the gym there is a strip of land, about as large as two classrooms. Since the shed was taken down, it has been empty.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A garden shows what a book can only describe. In Holt, pupils who had grown beans could draw all the stages from memory.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Some ask who will water it in summer. In Holt, six families share the weeks, and none has had more than two.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A strip of land, a few tools and six families: more is not needed. In spring we could begin.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "School gardens are nothing new. A photo from 1925 shows pupils of our school between rows of cabbage.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Pupils who find it hard to sit still would have a task for their hands. Two teachers have asked for just that.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "It is true that tools cost money. But the parents’ club has offered to lend its own.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "So the question is not whether we can have a garden. The question is who will bring the first spade.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "By “garden” I mean beds with vegetables and herbs, not a lawn with flowers.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "What grows there could go into the school kitchen. Last year it bought herbs for 300 dollars.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "One could object that the land is needed for bikes. The bikes, however, have had a new roof since May.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Seen together, the empty strip looks less like a gap and more like an offer. We should accept it.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "At present, biology is taught in room 12. It has one window, which faces north.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "In a garden, older and younger pupils work side by side. In Holt, some of these pairs still meet in the library.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "“Plants die during vacations,” say some. Beans and herbs are ripe before vacation starts, and the beds can then rest.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A bean needs ten weeks, and a habit takes about as long. Give us one spring, and then judge.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "Our school has 400 pupils and stands in the middle of town. The nearest farm is an hour away.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A garden would show where food comes from. In our class, only five of 26 had ever pulled a carrot out of the soil.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A few parents fear dirty shoes. A mat and a brush at the door have solved that in Holt.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "The essay began with an empty strip of land. It need not be empty when the next class reads this.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "Two years ago the pupils voted on the strip. The result was close, and then the matter was forgotten.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Working outside is good for tired heads. After garden hours, the teachers in Holt noted fewer mistakes in math.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A garden takes time away from lessons, that is so. Yet two of the garden hours in Holt are biology lessons.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "None of this is a big thing. That is just why there is no reason to wait another year.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "Who decides about the land? It belongs to the town, but the school may use it as it likes.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A garden teaches patience, for no bean comes up faster because one looks at it. Our math teacher says that is what we lack most.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Would it not be simpler to visit a farm? A visit shows one day; a bed shows a whole spring.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Learning, kitchen, patience: three small gains on a strip that now serves nobody. That is enough for a yes.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     },
+     {
+      "t": "In our town the ground freezes in November and thaws in March. Beds can be used for about eight months.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "r": "job-as-r",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "A garden brings bees and birds to a yard that is now bare. In Holt they counted eleven kinds in the first year.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "b": "job-as-b",
+       "o": "job-as-o",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "“Nobody will come once it rains.” In Holt they feared the same, and then the rainy days became the days for the seeds.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "e": "job-as-e"
+      }
+     },
+     {
+      "t": "Let the vote of two years ago be held once more, this time with all that we now know.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "b": "job-as-b",
+       "r": "job-as-r",
+       "o": "job-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The library should lend tools.\n1 What the library lends today.\n2 ?\n3 Some fear that tools will come back broken; how Holt deals with that.\n4 Ending: try it for a year.",
+      "a": "Few people need a drill more than once a year.",
+      "no": {
+       "The library opened its doors in 1911.": "right-subject-wrong-job",
+       "Today the library lends books, films and maps.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The library should lend tools.\n1 What it lends today.\n2 Few people need a drill more than once a year.\n3 ?\n4 Ending: try it for a year.",
+      "a": "“They will come back broken.” In Holt, 3 of 200 did.",
+      "no": {
+       "A drill is a tool for making round holes in wood.": "right-subject-wrong-job",
+       "“I need a drill once a year,” most people say.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: The class should put on a play each year.\n1 ?\n2 One learns to speak in front of others.\n3 The time it takes, and how to find it.\n4 Ending.",
+      "a": "So far, there has been a play only every third year.",
+      "no": {
+       "Whoever has been on a stage finds it easier to speak.": "right-subject-wrong-job",
+       "“It eats up our hours.” Two of them could come from music.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The class should put on a play each year.\n1 So far, only every third year.\n2 One learns to speak in front of others.\n3 It takes a lot of time; how to find it.\n4 ?",
+      "a": "Speaking, and hours that we can find: let us begin in fall.",
+      "no": {
+       "A play also brings in money that the class can use for its next trip.": "right-subject-wrong-job",
+       "There has been a play only every third year.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: The old bridge should stay.\n1 History of the bridge.\n2 It is the shortest way to school for 60 pupils.\n3 ?\n4 The cost, and an answer.\n5 Ending.",
+      "a": "It has been checked and will hold for another 30 years.",
+      "no": {
+       "The bridge was built in 1880 by two brothers.": "right-subject-wrong-job",
+       "For 60 pupils there is no shorter way to school.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The old bridge should stay.\n1 History.\n2 Shortest way to school.\n3 It will hold for 30 more years.\n4 ?\n5 Ending.",
+      "a": "“It is too expensive.” A new one would cost four times as much.",
+      "no": {
+       "It has railings of iron and a floor of oak, and it is painted green.": "right-subject-wrong-job",
+       "It has been checked, and it can stand for 30 years.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Homework in art makes sense.\n1 What kind of homework there is today.\n2 Drawing needs practice each day.\n3 ?\n4 Ending.",
+      "a": "“It takes too long.” Ten minutes a day would be enough.",
+      "no": {
+       "In music, pupils have homework as well, for they are to practice.": "right-subject-wrong-job",
+       "One gets better at drawing by doing it daily.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Homework in art makes sense.\n1 ?\n2 Drawing needs practice each day.\n3 “It takes too long”; an answer.\n4 Ending.",
+      "a": "At our school there is homework in five subjects, not in art.",
+      "no": {
+       "Ten minutes with a pencil each day train the hand.": "right-subject-wrong-job",
+       "“We have no time for that.” Ten minutes a day will do.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The market should open on Fridays, too.\n1 Today: Tuesdays only.\n2 Many people work on Tuesdays.\n3 Sellers fear a second day; an answer.\n4 ?",
+      "a": "One more morning would let the others come: try it in May.",
+      "no": {
+       "The market also makes the square a livelier place.": "right-subject-wrong-job",
+       "On Tuesdays a lot of people are at work.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: The market should open on Fridays, too.\n1 Today: Tuesdays only.\n2 ?\n3 Sellers fear a second day; an answer.\n4 Ending.",
+      "a": "Of 80 people we asked, 52 have to work on Tuesdays.",
+      "no": {
+       "The market has 14 stalls and has stood by the old well since 1790.": "right-subject-wrong-job",
+       "Until now one can shop there only on Tuesdays.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: The story should be read aloud.\n1 What the story is about.\n2 Its sentences are built for the ear.\n3 ?\n4 Ending.",
+      "a": "“One can read it faster alone.” Yes, but one misses the pauses.",
+      "no": {
+       "The writer was born on an island in the north and lived there all his life.": "right-subject-wrong-job",
+       "One hears its rhythm better than one sees it.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The story should be read aloud.\n1 ?\n2 Its sentences are built for the ear.\n3 “Alone it goes faster”; an answer.\n4 Ending.",
+      "a": "A ferryman tells three guests why he never sings.",
+      "no": {
+       "Read aloud, its long sentences begin to swing.": "right-subject-wrong-job",
+       "“Alone it goes faster.” But then one skips the pauses.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Pupils should help choose the new books.\n1 How books are chosen now.\n2 They know what others like to read.\n3 ?\n4 “They will take only comics”; an answer.\n5 Ending.",
+      "a": "Whoever has helped choose a book tells others about it.",
+      "no": {
+       "At present one person chooses from a list.": "right-subject-wrong-job",
+       "Pupils know best what their friends would enjoy.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: Pupils should help choose the new books.\n1 How it is now.\n2 They know what others like.\n3 They tell others about them.\n4 ?\n5 Ending.",
+      "a": "“They will take only comics.” In Holt, 9 of 40 were comics.",
+      "no": {
+       "A new book costs about 15 dollars, and it lasts for about ten years.": "right-subject-wrong-job",
+       "Whoever chose a book will talk about it to friends.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The path by the river needs lamps.\n1 Who uses it, and when.\n2 In winter it is dark by five.\n3 “Lamps disturb the bats”; an answer.\n4 ?",
+      "a": "Low lamps from October on would serve walkers and bats alike.",
+      "no": {
+       "Lamps would make the path along the river more beautiful, too.": "right-subject-wrong-job",
+       "In December the sun sets well before five.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: The path by the river needs lamps.\n1 Who uses it, and when.\n2 In winter it is dark by five.\n3 ?\n4 Ending.",
+      "a": "“Lamps disturb the bats.” Low, warm ones do so less.",
+      "no": {
+       "The river is 90 miles long and rises in the hills.": "right-subject-wrong-job",
+       "After five in winter, one cannot see the path.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: A map belongs in every classroom.\n1 In our school, three rooms have one.\n2 ?\n3 “We have maps on our phones”; an answer.\n4 Ending.",
+      "a": "What hangs on the wall is looked at in passing, day by day.",
+      "no": {
+       "The first maps were scratched into clay more than 2,000 years ago.": "right-subject-wrong-job",
+       "Only three of our rooms have a map on the wall.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: A map belongs in every classroom.\n1 In our school, three rooms have one.\n2 On the wall it is looked at daily.\n3 “We have phones”; an answer.\n4 ?",
+      "a": "A nail and a map: so little for a look at the world each day.",
+      "no": {
+       "Maps on paper also need no power and can be drawn on with a pencil.": "right-subject-wrong-job",
+       "Three of the classrooms already have a map.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The team needs a second goalkeeper.\n1 ?\n2 If Kim is ill, nobody can take over.\n3 “Then one of the two just sits there”; an answer.\n4 Ending.",
+      "a": "The team has 14 players and one goalkeeper.",
+      "no": {
+       "When Kim had a cold, we had no one for the goal.": "right-subject-wrong-job",
+       "“One of the two just sits there.” That one can play in the field.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The team needs a second goalkeeper.\n1 The team today.\n2 If Kim is ill, nobody can take over.\n3 ?\n4 Ending.",
+      "a": "“One of them just sits there.” Not if they take turns.",
+      "no": {
+       "A goal is eight yards wide and eight feet high.": "right-subject-wrong-job",
+       "Without Kim there is nobody who can stand in the goal.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: The festival should move to June.\n1 It has always been in April.\n2 In April it rained in 7 of 10 years.\n3 ?\n4 “We have always done it so”; an answer.\n5 Ending.",
+      "a": "In June the pupils have time to help set it up.",
+      "no": {
+       "The festival is the oldest one in the valley.": "right-subject-wrong-job",
+       "Seven of the last ten festivals in April were wet.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The festival should move to June.\n1 Always in April so far.\n2 Rain in 7 of 10 years.\n3 In June pupils can help.\n4 ?\n5 Ending.",
+      "a": "“We have always done it so.” It moved once before, in 1960.",
+      "no": {
+       "In April, the days have about 13 hours of light.": "right-subject-wrong-job",
+       "When school is nearly over, more pupils can lend a hand.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: One should learn a poem by heart each year.\n1 What I mean by “by heart.”\n2 It is always with you.\n3 “One forgets it anyway”; an answer.\n4 ?",
+      "a": "One poem a year, and at 20 you have a small book in your head.",
+      "no": {
+       "Learning by heart is good for the memory, too, as two studies have shown.": "right-subject-wrong-job",
+       "A poem one knows is there on the bus and in bed.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: One should learn a poem by heart each year.\n1 ?\n2 It is always with you.\n3 “One forgets it anyway”; an answer.\n4 Ending.",
+      "a": "By heart means that one can say it without the page.",
+      "no": {
+       "On the bus or in bed: what one knows is always there.": "right-subject-wrong-job",
+       "“One forgets it anyway.” The first line stays.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The museum should let visitors touch some things.\n1 Today all is behind glass.\n2 One understands a tool by holding it.\n3 ?\n4 Ending.",
+      "a": "“Things will wear out.” Copies can be made for touching.",
+      "no": {
+       "The museum has 3,000 things, two floors and a café.": "right-subject-wrong-job",
+       "With a tool in your hand, you see how it works.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: The museum should let visitors touch some things.\n1 Today all is behind glass.\n2 ?\n3 “Things will wear out”; an answer.\n4 Ending.",
+      "a": "Nobody learns how heavy a hammer is by looking at it.",
+      "no": {
+       "The glass is cleaned every Monday by two people.": "right-subject-wrong-job",
+       "At the moment everything stands behind glass.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Our town needs a clock that rings.\n1 The old one has been silent since 2003.\n2 It would bring people out of their houses at noon.\n3 “It wakes babies”; an answer.\n4 ?",
+      "a": "Once a day, at noon: that is little noise for so much town.",
+      "no": {
+       "A clock that rings would also draw visitors, and they would shop here.": "right-subject-wrong-job",
+       "For more than 20 years there has been no ringing.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Our town needs a clock that rings.\n1 The old one has been silent since 2003.\n2 It brings people out at noon.\n3 ?\n4 Ending.",
+      "a": "“It wakes babies.” Once at noon, most are awake anyway.",
+      "no": {
+       "Bells are cast from copper and tin and take weeks to cool.": "right-subject-wrong-job",
+       "At noon one would meet again in the square.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Letters by hand are worth the time.\n1 ?\n2 One thinks before one writes.\n3 “Nobody has time”; an answer.\n4 Ending.",
+      "a": "I mean letters on paper, to one person, at least a page long.",
+      "no": {
+       "Since one cannot delete, one weighs each sentence.": "right-subject-wrong-job",
+       "“Nobody has time.” A page takes twenty minutes, less than a film.": "says-it-twice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: Letters by hand are worth the time.\n1 What I mean by a letter.\n2 One thinks before one writes.\n3 ?\n4 “Nobody has time”; an answer.\n5 Ending.",
+      "a": "Letters are kept; my aunt has a box from 1970.",
+      "no": {
+       "A letter needs paper, an envelope, a pen and a stamp.": "right-subject-wrong-job",
+       "Whoever writes by hand weighs each word beforehand.": "says-it-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slips-in-order",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our class should put on a play each year."
+     },
+     {
+      "c": "The library should lend tools as well as books."
+     },
+     {
+      "c": "Everybody should learn to cook three dishes at school."
+     },
+     {
+      "c": "something that you would like to change where you live"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "claim: “{c}”",
+   "ask": "cut eight slips; write on each what one paragraph would say, in one line: one or two for background, two or three reasons, one doubt with an answer, one ending | write the job on the back of each slip | lay them in a row; between two neighbors say the word that joins them: “because,” “but,” “so,” “also” | move the slip with the doubt to the front, then toward the end; for which readers is each place better? | give your reason for the order of the reasons | copy the best row as an outline | check three marks: each slip has one job; each reason would pass “because”; the ending has no new reason",
+   "watch": [
+    {
+     "see": "two slips have the same reason",
+     "means": "one is enough",
+     "next": "put them together or find what makes them different"
+    },
+    {
+     "see": "a slip has no job",
+     "means": "perhaps it is only interesting",
+     "next": "put it aside and see if you miss it"
+    },
+    {
+     "see": "between two slips only “also” fits",
+     "means": "then they are a list",
+     "next": "could one build on the other?"
+    },
+    {
+     "see": "you find no doubt",
+     "means": "ask somebody who would vote no",
+     "next": "what would cost time, money or quiet?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "margin-words",
+   "can": "outline",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an essay of your own with at least four paragraphs"
+     },
+     {
+      "t": "a letter to the editor or an opinion piece on a matter in your town"
+     },
+     {
+      "t": "the introduction to a nonfiction book that wants to show something"
+     }
+    ]
+   },
+   "materials": "{t}, pencil",
+   "setup": "take {t}",
+   "ask": "number the paragraphs | write beside each its job in one or two words: background, reason 1, doubt, answer, ending | put a question mark where you find no job and an exclamation mark where you find two | read only your words from top to bottom: does a line of thought appear? | write what you would move, split or cut, and why | if it is your own text, do it; if not, write one sentence on what its order does for the reader | check two marks: every paragraph has a word or a sign; your change has a reason that has to do with the reader",
+   "watch": [
+    {
+     "see": "the claim appears only at the end",
+     "means": "that can be on purpose",
+     "next": "what does the reader gain by waiting?"
+    },
+    {
+     "see": "there is no other side in it",
+     "means": "then the text leaves a doubt open",
+     "next": "which one would you have expected?"
+    },
+    {
+     "see": "a paragraph has two jobs",
+     "means": "long ones often do",
+     "next": "where would you cut it?"
+    },
+    {
+     "see": "all the words are “reason”",
+     "means": "then look at how the reasons are related",
+     "next": "which one carries the others?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "faults in an outline": "essay-organization",
+  "which pattern for which reader": "organizational-patterns-argument",
+  "how to write the other side": "counterargument-integration-writing"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "job": "Claim of the essay: “Our school should have a garden.” What is the job of this paragraph? Tap one. Then tap the check mark.",
+  "job.b": "it tells how things are and takes no side yet",
+  "job.r": "it says why there should be a garden, and supports it",
+  "job.o": "it takes up a doubt and answers it",
+  "job.e": "it takes together what was said and looks ahead",
+  "job.b1": "It tells what land there is, and no more.",
+  "job.r1": "Learning is a reason, and Holt supports it.",
+  "job.o1": "The doubt about summer is met with a plan.",
+  "job.e1": "It gathers what was said and looks to spring.",
+  "job.b2": "It tells how it once was.",
+  "job.r2": "It names a gain and who asked for it.",
+  "job.o2": "The cost is granted and then answered.",
+  "job.e2": "It takes the case as made and points to the next step.",
+  "job.b3": "It settles a word before the case begins.",
+  "job.r3": "Saving on herbs speaks for the garden, and a number supports it.",
+  "job.o3": "The bikes were a doubt, and it no longer holds.",
+  "job.e3": "“Seen together” draws everything into one thought.",
+  "job.b4": "It describes the room as it is today.",
+  "job.r4": "Meeting across ages is a further reason.",
+  "job.o4": "It takes up a sentence of the doubters and answers it.",
+  "job.e4": "It closes with a request that follows from the case.",
+  "job.b5": "Numbers and place are what the reader has to know.",
+  "job.r5": "The count supports the need for a garden.",
+  "job.o5": "A small worry gets a small answer.",
+  "job.e5": "It returns to the beginning and looks ahead.",
+  "job.b6": "What happened before is told without taking sides.",
+  "job.r6": "It gives an effect and a source for it.",
+  "job.o6": "A true point is granted and made smaller.",
+  "job.e6": "It weighs all of it once more and draws a conclusion.",
+  "job.b7": "The reader learns who has a say.",
+  "job.r7": "Patience is offered as a gain.",
+  "job.o7": "The question brings in another way, and the answer weighs the two.",
+  "job.e7": "It counts up the reasons already given.",
+  "job.b8": "Months and frost are facts one needs beforehand.",
+  "job.r8": "It names one more good effect and gives a count.",
+  "job.o8": "The fear is quoted and answered from experience.",
+  "job.e8": "It draws from the whole text what should happen now.",
+  "gap.i1": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i1.why": "After the background comes a reason. The opening day is only more background.",
+  "gap.i2": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i2.why": "The other side is still missing.",
+  "gap.i3": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Before the reasons, one has to know how things are now.",
+  "gap.i4": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i4.why": "The ending takes it all together. Money would be a new reason.",
+  "gap.i5": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i5.why": "A second reason belongs there; the history has been told.",
+  "gap.i6": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i6.why": "What is still missing is a doubt and an answer.",
+  "gap.i7": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Between reason and ending, the other side has no place yet.",
+  "gap.i8": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i8.why": "How things are today has to come before the reason.",
+  "gap.i9": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i9.why": "At the end stands what follows. The livelier square would be a new reason.",
+  "gap.i10": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i10.why": "A reason with support is missing after the background.",
+  "gap.i11": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i11.why": "The other side with an answer is missing.",
+  "gap.i12": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Readers must first know what story it is.",
+  "gap.i13": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i13.why": "A second reason fits there, one that is new.",
+  "gap.i14": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i14.why": "A doubt and its answer are missing before the ending.",
+  "gap.i15": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i15.why": "It draws the reason and the doubt together. Beauty would be new.",
+  "gap.i16": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i16.why": "The place before the ending is still free for the other side.",
+  "gap.i17": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i17.why": "After the background a reason has to come.",
+  "gap.i18": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i18.why": "The ending gathers it all. “No power” would be a new reason.",
+  "gap.i19": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i19.why": "Who is on the team has to be said first.",
+  "gap.i20": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i20.why": "The other side comes in before the ending.",
+  "gap.i21": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i21.why": "A second reason, and one that has not been given.",
+  "gap.i22": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i22.why": "The view of those who want to keep April is missing.",
+  "gap.i23": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i23.why": "A closing picture that adds up what was said. Memory would be a new reason.",
+  "gap.i24": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The word has to be made clear before the reasons.",
+  "gap.i25": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i25.why": "What speaks against it has not been said yet.",
+  "gap.i26": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i26.why": "It gives a reason for touching.",
+  "gap.i27": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i27.why": "It weighs what was said. The visitors would come in as something new.",
+  "gap.i28": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i28.why": "The doubt of the parents has its place here.",
+  "gap.i29": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i29.why": "What kind of letters is meant must be clear first.",
+  "gap.i30": "One paragraph is missing at the question mark. Which one fits there? Tap one. Then tap the check mark.",
+  "gap.i30.why": "A second reason that is not there yet."
+ }
+}

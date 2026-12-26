@@ -1,0 +1,906 @@
+{
+ "topic": "advanced-thesis-development",
+ "learner": "self",
+ "understand": {
+  "after": "the best version of a thesis often comes after the first draft, when you see what you have really shown",
+  "moves": "three moves that make it better: cut it to size (who, where, when), add the reason (because, by), grant something (although)",
+  "not": "longer or louder is not better: “very,” “absolutely,” “in many ways” add nothing",
+  "fit": "the thesis promises just what the draft shows: not more, not less, nothing else",
+  "other": "if the draft shows something else, change the thesis, or cut the stray part of the draft",
+  "list": "it need not list all your points"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "names what changed between two versions of a thesis"
+  },
+  "fit": {
+   "claim": "produce",
+   "does": "fits the thesis to the finished draft"
+  },
+  "revise": {
+   "claim": "produce",
+   "does": "revises a thesis by three moves"
+  },
+  "backward": {
+   "claim": "transfer",
+   "does": "finds the thesis in the finished draft"
+  }
+ },
+ "errors": {
+  "move-as-n": {
+   "looks": "thinks it was cut to size",
+   "suggests": "it has become more exact",
+   "next": "who, where or when: is one of these new and smaller?"
+  },
+  "move-as-r": {
+   "looks": "thinks a reason was added",
+   "suggests": "it has become longer",
+   "next": "look for the part that answers “Why?” or “How?”"
+  },
+  "move-as-c": {
+   "looks": "thinks something was granted",
+   "suggests": "there are two halves",
+   "next": "would somebody on the other side nod at one half?"
+  },
+  "move-as-l": {
+   "looks": "thinks that nothing was gained",
+   "suggests": "the change is small",
+   "next": "cross out the new words: is something lost?"
+  },
+  "promises-too-much": {
+   "looks": "promises more than the draft shows",
+   "suggests": "it sounds stronger",
+   "next": "which word in it does the draft not cover?"
+  },
+  "leaves-out-or-turns-away": {
+   "looks": "gives a thesis that misses what the draft shows",
+   "suggests": "it was perhaps the first idea",
+   "next": "does each paragraph of the draft have a place under it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-revision-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "groups": {
+     "n": "It cut the claim down to size",
+     "r": "It added a reason",
+     "c": "It granted something to the other side",
+     "l": "Nothing: it is only longer or louder"
+    },
+    "items": [
+     {
+      "t": "1: Maps shape how people see their home.\n2: In Alder, the school maps of 1900 shaped how children saw their home.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The harbor grew quickly.\n2: The harbor grew quickly because the fog bell made it safe.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Homemade bread is worth the time.\n2: Homemade bread takes half a day, but it is worth the time.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The poem is about loss.\n2: The poem is, in a very real sense, truly about loss.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Uniforms change how a school feels.\n2: Uniforms changed how our school felt in the first year.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The hero wins.\n2: The hero wins by listening to those whom nobody else asks.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The old mill should stay.\n2: Repairing it costs a lot; still, the old mill should stay.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Dogs help people.\n2: Dogs help people in many different ways and in all sorts of situations.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Music helps people to work.\n2: Quiet music helps beginners to sort and count.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The town lost its market.\n2: The town lost its market because the new road led the farmers past it.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Short stories teach more than novels.\n2: Even though novels show whole lives, short stories teach more.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The bridge matters to the town.\n2: The bridge definitely matters to the town, without any doubt.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Birds learn their songs.\n2: Young finches learn their songs in the first three months.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The second chapter is the best one.\n2: The second chapter is the best one, for there the lie begins to work.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Learning by heart is useful.\n2: Learning by heart is dull at first, and yet it is useful.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The film is unfair to the aunt.\n2: One can say, and it must be said, that the film is unfair to the aunt.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Nicknames tell something about a group.\n2: Nicknames on a soccer team tell who has been there longest.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The clock was a gift to the poor.\n2: The clock was a gift to the poor, who had no watch and lost wages for being late.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The guide is useful.\n2: Its maps are out of date, but the guide is useful.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Letters are important.\n2: Letters are, have been and will always be important.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Rain changed history.\n2: The rain of May 1816 changed what the farmers in Holt planted.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Nobody trusted the new coin.\n2: Nobody trusted the new coin, since it weighed less than the old one.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Children should have a say in the menu.\n2: Not every wish can come true, but children should have a say in the menu.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The painting shows fear.\n2: What the painting shows, if one looks at it, is fear.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: Games teach patience.\n2: Card games for two teach small children to wait for their turn.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The village kept its language.\n2: The village kept its language by singing in it every week.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The new path is better.\n2: The old path has more shade, but the new one is better.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Sleep is good for learning.\n2: Sleep is good, indeed extremely good, for learning.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     },
+     {
+      "t": "1: The press was unfair to the painter.\n2: Two of the five papers in town were unfair to the painter in 1902.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "r": "move-as-r",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: The joke works.\n2: The joke works because the last word turns the first one around.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "n": "move-as-n",
+       "c": "move-as-c",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: Radio brought the valley together.\n2: Not every house had one; even so, radio brought the valley together.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "l": "move-as-l"
+      }
+     },
+     {
+      "t": "1: This book deserves readers.\n2: This wonderful and great book really does deserve a lot of readers.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "n": "move-as-n",
+       "r": "move-as-r",
+       "c": "move-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-draft-shows",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "First idea: Music helps people to work.\nDraft shows: with quiet music, beginners sorted cards faster in two tests.",
+      "a": "Quiet music can help beginners to sort.",
+      "no": {
+       "Music helps all people to work faster at whatever they do.": "promises-too-much",
+       "People sort cards in many ways, by color or by number.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "First idea: The town forgot its poet.\nDraft shows: until 1950 she was read in school; after that, no book of hers was printed.",
+      "a": "After 1950 the town let its poet be forgotten.",
+      "no": {
+       "The town has never cared about its poet or her books.": "promises-too-much",
+       "The poet wrote about the town.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "First idea: Zoos are bad for animals.\nDraft shows: in one small zoo, the bears walked in circles until they got more room.",
+      "a": "More room helped the bears in one small zoo.",
+      "no": {
+       "All zoos make their animals ill, the small and the large ones.": "promises-too-much",
+       "Many bears walk a lot in the wild as well, and not in circles.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "First idea: The novel is about war.\nDraft shows: in five scenes, the letters home hide what the soldier feels.",
+      "a": "The novel shows how letters can hide feelings.",
+      "no": {
+       "The novel shows that nobody ever tells the truth.": "promises-too-much",
+       "The novel is set in a war and has five scenes.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "First idea: The bridge was a mistake.\nDraft shows: it cost too much, but it saved the market.",
+      "a": "The bridge was expensive, but it saved the market.",
+      "no": {
+       "The bridge was the best thing that the town ever built.": "promises-too-much",
+       "The bridge was a mistake from start to end.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "First idea: Bees are important.\nDraft shows: near the beehives, the pear trees in Holt bore twice as much.",
+      "a": "In Holt, pear trees near beehives bore twice as much.",
+      "no": {
+       "Without bees there would be no fruit anywhere.": "promises-too-much",
+       "Bees live in large groups with one queen.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "First idea: Homework is useless.\nDraft shows: in our class, only the homework that was talked about in class helped.",
+      "a": "In our class, homework helped when we talked about it.",
+      "no": {
+       "Homework never helps, no matter how it is done in class.": "promises-too-much",
+       "Our class gets homework in five subjects.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "First idea: The king was cruel.\nDraft shows: he was harsh with nobles and mild with farmers.",
+      "a": "The king was harsh with nobles but mild with farmers.",
+      "no": {
+       "The king was cruel to everybody in his land.": "promises-too-much",
+       "The king ruled over nobles and farmers in the same land for years.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "First idea: Everybody should garden.\nDraft shows: three neighbors slept better once they had begun to garden.",
+      "a": "For three of my neighbors, gardening went with better sleep.",
+      "no": {
+       "Gardening cures bad sleep.": "promises-too-much",
+       "My three neighbors have gardens of different sizes, and all sleep at night.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "First idea: Old songs are sad.\nDraft shows: the old work songs are merry, and only the farewells are sad.",
+      "a": "Among the old songs, only the farewells are sad.",
+      "no": {
+       "All old songs are merry, whatever they were sung for.": "promises-too-much",
+       "Old songs were sung at work, at farewells and at home.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "First idea: The city was better in the past.\nDraft shows: it was quieter then, but the water made people ill.",
+      "a": "The old city was quieter, but its water made people ill.",
+      "no": {
+       "In the past, the city was better than it is now in every single way.": "promises-too-much",
+       "The city has changed a lot over the years.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "First idea: The film is worse than the book.\nDraft shows: the film cuts the aunt, and so nobody understands the ending.",
+      "a": "Without the aunt, the film’s ending is hard to understand.",
+      "no": {
+       "Films always leave out what matters and are worse than the books.": "promises-too-much",
+       "The film and the book have the same title and the same young hero.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "First idea: Sailors were brave.\nDraft shows: in their diaries, most of them write about being afraid and going on anyway.",
+      "a": "In their diaries, many sailors are afraid and go on anyway.",
+      "no": {
+       "Sailors were braver than all others and never afraid of anything.": "promises-too-much",
+       "Many sailors kept a diary at sea.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "First idea: Our school needs more art.\nDraft shows: the art room is empty on three afternoons.",
+      "a": "Our art room could be opened on three afternoons.",
+      "no": {
+       "Our school does nothing for art, although it has rooms enough.": "promises-too-much",
+       "Our school has an art room on the second floor, next to the stairs.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "First idea: The inventor was a genius.\nDraft shows: he put together four ideas that others had had.",
+      "a": "The inventor’s gift was to put others’ ideas together.",
+      "no": {
+       "The inventor thought of everything alone.": "promises-too-much",
+       "The inventor lived at a time when many people had good ideas.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "First idea: Winter is hard for birds.\nDraft shows: at the feeder, the small birds came only when the large ones were gone.",
+      "a": "At our feeder, large birds keep the small ones away.",
+      "no": {
+       "In winter, small birds everywhere starve because of large ones.": "promises-too-much",
+       "There are large and small birds in winter, and many feeders.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "First idea: The poem is hard.\nDraft shows: it becomes clear if one reads the last verse first.",
+      "a": "The poem opens up if one begins with the last verse.",
+      "no": {
+       "Every hard poem should be read from the end.": "promises-too-much",
+       "The poem has several verses, and the last one is the shortest.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "First idea: Markets are dying out.\nDraft shows: ours has fewer stalls but more visitors than ten years ago.",
+      "a": "Our market has lost stalls but gained visitors.",
+      "no": {
+       "Our market will be gone in ten years, like all the others.": "promises-too-much",
+       "Markets have stalls, visitors and prices, and ours has them too.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "First idea: The coach was too strict.\nDraft shows: those who left complained about her; those who stayed thank her for it.",
+      "a": "Players judge the strict coach by whether they stayed.",
+      "no": {
+       "The coach drove everybody off the team.": "promises-too-much",
+       "The strict coach had once been a player on the team herself.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "First idea: Maps lie.\nDraft shows: three old maps draw the mapmaker’s own town too large.",
+      "a": "Three old mapmakers drew their own towns too large.",
+      "no": {
+       "No map, old or new, can ever be trusted, for all of them lie.": "promises-too-much",
+       "Old maps were drawn by hand, and some are large and colored.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "First idea: The clock tower is ugly.\nDraft shows: people laughed at it at first and later put it on their postcards.",
+      "a": "The town first laughed at its clock tower and then took to it.",
+      "no": {
+       "Everybody has always loved the clock tower.": "promises-too-much",
+       "The clock tower stands by the market and can be seen from far away.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "First idea: Children learn languages easily.\nDraft shows: after a year, two brothers of 5 and 15 knew about equally many words.",
+      "a": "After a year, the older brother knew as many words as the younger.",
+      "no": {
+       "How old one is makes no difference at all when one learns a language.": "promises-too-much",
+       "The two brothers are ten years apart.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "First idea: Bread used to taste better.\nDraft shows: the old recipe rests for a day, and in a blind test 14 of 20 liked it better.",
+      "a": "Most of our 20 tasters liked the bread that had rested for a day.",
+      "no": {
+       "All the bread that people used to bake was better than the bread of today.": "promises-too-much",
+       "Bread is made of flour, water and salt.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "First idea: The hero is good.\nDraft shows: he helps only when somebody is watching.",
+      "a": "The hero helps in order to be seen.",
+      "no": {
+       "The hero never helps anyone, whoever asks him.": "promises-too-much",
+       "The hero meets many people who need help.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "First idea: Trains were a blessing.\nDraft shows: villages with a station grew, and those without one shrank.",
+      "a": "The railroad helped some villages and hurt others.",
+      "no": {
+       "The railroad made every village rich.": "promises-too-much",
+       "The railroad had a station in some villages, and trains came twice a day.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "First idea: Rules spoil the fun.\nDraft shows: with one rule less, the game was quicker, but there were more quarrels.",
+      "a": "Without that rule, the game got quicker and led to quarrels.",
+      "no": {
+       "Games are always more fun for everybody if there are no rules at all.": "promises-too-much",
+       "Every game has rules and players.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First idea: The letter is a fake.\nDraft shows: the paper is old, but the ink was not made before 1950.",
+      "a": "The letter was written on old paper with newer ink.",
+      "no": {
+       "All the letters in this archive are fakes.": "promises-too-much",
+       "The letter is on paper and in ink.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "First idea: Nobody reads poems.\nDraft shows: in the library, poems are rarely borrowed but often read on the spot.",
+      "a": "In our library, poems are read on the spot, not borrowed.",
+      "no": {
+       "Everybody secretly loves poems, even those who say that they do not.": "promises-too-much",
+       "Our library has a shelf with poems by the window on the left.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "First idea: The flood destroyed the village.\nDraft shows: the flood took the lower houses, and people rebuilt higher up.",
+      "a": "After the flood, the village moved up the hill.",
+      "no": {
+       "The flood wiped the village out forever.": "promises-too-much",
+       "The village has houses at different heights.": "leaves-out-or-turns-away"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "First idea: Dreams mean something.\nDraft shows: in her diary, she dreams of water whenever she is about to travel.",
+      "a": "In her diary, dreams of water come before a journey.",
+      "no": {
+       "Dreams can foretell what will happen to us if we write them down.": "promises-too-much",
+       "She kept a diary and often traveled.": "leaves-out-or-turns-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-moves-on-one-thesis",
+   "can": "revise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Animals are good for people.",
+      "g": "they cost time and money"
+     },
+     {
+      "t": "Old buildings should be kept.",
+      "g": "some are cold and expensive to heat"
+     },
+     {
+      "t": "Fairy tales are important.",
+      "g": "some of them frighten small children"
+     },
+     {
+      "t": "Team games teach something.",
+      "g": "not everybody likes to be on a team"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a first version: “{t}”",
+   "ask": "move 1: cut it to size: who? where? when? which kind? write it anew | move 2: add a reason or a means: because …, by … | move 3: grant something: although …, … but …; for this one perhaps: {g} | read all four versions; which one could you show in two pages? choose or mix | cross out every word that could go without loss | check three marks: a fair person could still say no; it has a who, where or when; it names no more than one reason or two",
+   "watch": [
+    {
+     "see": "the sentence has become a monster",
+     "means": "all three moves at once can be too much",
+     "next": "leave out the move that helps least"
+    },
+    {
+     "see": "after the cut nobody can disagree",
+     "means": "you have cut it down to a fact",
+     "next": "add what you make of it"
+    },
+    {
+     "see": "you granted so much that the claim is gone",
+     "means": "then the other side has won you over",
+     "next": "write their thesis; is it the better one?"
+    },
+    {
+     "see": "the reason is just the claim again",
+     "means": "it goes in a circle",
+     "next": "ask “How would one see that?”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "thesis-from-the-end",
+   "can": "backward",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "an essay draft of yours"
+     },
+     {
+      "m": "a report that you wrote in the past, for any class"
+     },
+     {
+      "m": "a page that you write now, for ten minutes and without a plan, on what makes a place feel like home"
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "take {m}",
+   "ask": "read only the paragraphs in the middle, not the beginning | write for each one: “This shows that …” | cover the text, and write one sentence that holds all these lines together | now compare it with the thesis at the beginning: the same, smaller, larger, or something else? | change the thesis or cut a paragraph; write down which, and why | check three marks: each “This shows that …” has a place under the new thesis; no word in the thesis is without a paragraph; the ending fits the new version as well",
+   "watch": [
+    {
+     "see": "the lines go in two directions",
+     "means": "there may be two texts in one",
+     "next": "which one do you want to write?"
+    },
+    {
+     "see": "the best line stands under nothing",
+     "means": "perhaps it is the true thesis",
+     "next": "try it at the top"
+    },
+    {
+     "see": "you do not want to give up the old thesis",
+     "means": "that is understandable",
+     "next": "what would you still have to show for it?"
+    },
+    {
+     "see": "nothing has to be changed",
+     "means": "check it once more word by word",
+     "next": "is there an “all” or “always” in it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "topic, fact or thesis; what would speak against it": "thesis-statement-development",
+  "the question behind it": "research-question-thesis-connection",
+  "social media and teens": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "move": "Compare the two versions. What did the change do? Tap one. Then tap the check mark.",
+  "move.n": "the new version speaks of fewer people, places or times",
+  "move.r": "the new version also says why or by what means",
+  "move.c": "the new version admits what speaks against it and still holds",
+  "move.l": "the new words do not say anything new",
+  "move.n1": "Place, year and children are new and smaller.",
+  "move.r1": "The bell answers “Why?”",
+  "move.c1": "Half a day is a point for the other side.",
+  "move.l1": "“In a very real sense, truly” says nothing new.",
+  "move.n2": "One school and one year are left.",
+  "move.r2": "“By listening” says how.",
+  "move.c2": "The cost is admitted.",
+  "move.l2": "Which ways? The new words do not tell.",
+  "move.n3": "Kind of music, people and work have all become smaller.",
+  "move.r3": "The road tells how it came about.",
+  "move.c3": "Something is granted to novels.",
+  "move.l3": "It is only said more firmly.",
+  "move.n4": "Which birds and when: both are new.",
+  "move.r4": "“For” brings the reason.",
+  "move.c4": "Whoever finds it dull is told, “Yes, it is.”",
+  "move.l4": "Take away “One can say, and it must be said,” and nothing is missing.",
+  "move.n5": "One kind of group, and just one thing that they tell.",
+  "move.r5": "No watch, lost wages: that is why.",
+  "move.c5": "The old maps are a point against it.",
+  "move.l5": "Three times the same, and no reason.",
+  "move.n6": "One month, one place and one matter.",
+  "move.r6": "Its weight is the reason.",
+  "move.c6": "A limit is granted before the claim.",
+  "move.l6": "It is the same thought with a detour.",
+  "move.n7": "Which games, whom and what have all been cut down.",
+  "move.r7": "Singing tells by what means.",
+  "move.c7": "The shade is granted to the old path.",
+  "move.l7": "“Extremely” is louder but no reason.",
+  "move.n8": "How many, where and when are now told.",
+  "move.r8": "“Because” is followed by how it does so.",
+  "move.c8": "That some had none is admitted.",
+  "move.l8": "Praise has been added, but no reason.",
+  "fit.i1": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i1.why": "Quiet, beginners, sorting: that is what was tested.",
+  "fit.i2": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i2.why": "The draft has a turning point, and it is 1950.",
+  "fit.i3": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i3.why": "One zoo, bears, room: no more has been shown.",
+  "fit.i4": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i4.why": "All five scenes are about hiding.",
+  "fit.i5": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i5.why": "The draft has two sides, and so has the thesis.",
+  "fit.i6": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i6.why": "Pear trees in Holt are what was counted.",
+  "fit.i7": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i7.why": "The draft shows when it helps, not that it never does.",
+  "fit.i8": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i8.why": "The draft tells two groups apart.",
+  "fit.i9": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i9.why": "Three neighbors, and no cure has been shown.",
+  "fit.i10": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i10.why": "The draft splits the songs into two kinds.",
+  "fit.i11": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i11.why": "Quieter and less healthy: both belong in it.",
+  "fit.i12": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i12.why": "The draft is about one cut and what it does.",
+  "fit.i13": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i13.why": "Afraid and going on: that is what the diaries show.",
+  "fit.i14": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i14.why": "The draft leads to those three afternoons.",
+  "fit.i15": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i15.why": "What he did was to join them.",
+  "fit.i16": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i16.why": "That is what was seen at the feeder; starving was not.",
+  "fit.i17": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i17.why": "One poem, one way into it.",
+  "fit.i18": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i18.why": "Fewer stalls, more visitors: both have to be in it.",
+  "fit.i19": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i19.why": "The draft shows two groups with two judgments.",
+  "fit.i20": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i20.why": "Three maps with the same fault are what there is.",
+  "fit.i21": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i21.why": "From laughing to postcards: it is a change.",
+  "fit.i22": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i22.why": "Two brothers and words, no more than that.",
+  "fit.i23": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i23.why": "The taste test and the day of rest carry it.",
+  "fit.i24": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i24.why": "“Only when somebody is watching” is the discovery.",
+  "fit.i25": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i25.why": "Two kinds of villages, two effects.",
+  "fit.i26": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i26.why": "Both effects are in the draft.",
+  "fit.i27": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i27.why": "Old paper, newer ink: that is all we know.",
+  "fit.i28": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i28.why": "The draft shows how they are read.",
+  "fit.i29": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i29.why": "From below to above: the village moved.",
+  "fit.i30": "This is what the draft really shows. Which thesis fits it? Tap one. Then tap the check mark.",
+  "fit.i30.why": "Her diary and this one dream are what the draft has."
+ }
+}

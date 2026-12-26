@@ -61,45 +61,70 @@ status: validated
 # Coordinate Geometry Proofs
 
 ## Core Idea
-Coordinate geometry proofs use algebra (distance formula, midpoint formula, and slope) to prove geometric theorems. Place figures on the coordinate plane strategically, then compute to verify properties. Key techniques: use distance formula to show sides are congruent, slope to show lines are parallel (equal slopes) or perpendicular (negative reciprocal slopes), and midpoint to show bisection. This approach bridges geometry and algebra.
+You can prove facts about figures with numbers: put the corners on a grid and calculate. Slope tells you about direction, distance about length and midpoint about the middle. With numbers you prove a claim for one figure. With letters you prove it for all figures of that kind.
 
 ## How It's Best Learned
-Start with simple proofs: show a quadrilateral is a parallelogram by demonstrating opposite sides have equal slopes. Build to more complex proofs: verify the midsegment theorem, prove the diagonals of a rectangle are congruent, etc. Teach strategic placement (e.g., put one vertex at the origin and a side along the x-axis to simplify computations).
+1. Write down what you want to show: parallel, right angle, equal length or a shared middle.
+2. Choose the tool: slope, slope, distance or midpoint.
+3. Lay the figure in an easy place, with one corner on (0, 0) and one side along the x-axis.
+4. Calculate. Try A(0, 0), B(3, 4), C(8, 4), D(5, 0). All sides are 5, so it is a rhombus.
+5. End with a sentence, such as: “So AB is parallel to CD, because the slopes are equal.”
+6. If the claim is about all figures of a kind, do it again with letters.
+
+If you are stuck, underline the word in the claim that speaks of direction, length or middle.
 
 ## Common Misconceptions
-- Poor placement of figures on the coordinate plane, leading to unnecessarily complicated algebra.
-- Forgetting to use the distance formula when congruence is needed (using coordinates alone does not show congruence).
-- Confusing slope with distance.
-- Not recognizing that perpendicular lines have slopes that are negative reciprocals (not just reciprocals).
+- “Same slope, so same length.” Slope tells only the direction.
+- “3 and 1/3 make a right angle.” The product must be −1, as with 3 and −1/3.
+- “It works for my numbers, so for all.” That is one example. Use letters.
+- “An upright line has slope 0.” A flat line has slope 0. An upright one has no slope.
+- “The drawing shows it.” A slope of 1/6 can look flat.
 
 ## Questions
 
 ```yaml
-- question: "Two line segments in a coordinate proof have slopes 3/4 and −4/3. What does this tell you about the lines?"
+- question: "Two sides of a figure have the slopes 3/4 and −4/3. What does this show?"
   type: multiple-choice
-  options: ["They are parallel", "They are perpendicular", "They are congruent", "They bisect each other"]
+  options: ["They are parallel to each other.", "They meet at a right angle.", "They are as long as each other.", "They cut each other in half."]
   answer: 1
-  explanation: "Two lines are perpendicular when their slopes are negative reciprocals — that is, m₁ × m₂ = −1. Here (3/4) × (−4/3) = −1, confirming perpendicularity. A common error is confusing this with just taking the reciprocal (3/4 and 4/3), which does not give perpendicular lines."
+  explanation: "The product 3/4 · (−4/3) is −1, which means a right angle. Slope says nothing about length or middle."
 
-- question: "To prove that two sides of a triangle are congruent in a coordinate geometry proof, it is sufficient to show that those sides have equal slopes."
+- question: "Two sides with equal slopes are equally long."
   type: true-false
   answer: false
-  explanation: "Slope measures direction (steepness), not length. Two segments can share the same slope and yet be completely different lengths. Congruence requires using the distance formula d = √((x₂−x₁)² + (y₂−y₁)²). Equal slope proves parallelism; equal distance proves congruence."
+  explanation: "From (0, 0) to (2, 1) the slope is 1/2, and to (8, 4) too. But the lengths differ. For length, use the distance."
 
-- question: "Why do coordinate geometry proofs often place one vertex at the origin and one side along the x-axis?"
+- question: "Why may you put one corner of a figure on (0, 0) and one side along the x-axis?"
   type: short-answer
-  answer: "To simplify the algebra — placing a vertex at (0, 0) and aligning a side with the x-axis sets several coordinates to zero, reducing the number of variables in distance and slope computations without changing any geometric properties."
-  explanation: "Geometric properties (congruence, parallelism, bisection) are preserved under translation and rotation, so strategic placement is always valid. For example, a square with one vertex at the origin and one side along the x-axis has vertices (0,0), (a,0), (a,a), (0,a) — far cleaner than four arbitrary coordinates — making every slope, distance, and midpoint calculation simpler."
+  answer: "You only choose where the axes go. Lengths and angles of the figure stay the same, and several numbers become 0."
+  explanation: "Take care that the figure stays general: use letters for the other numbers."
 ```
 
 ## Explainer
 
-Coordinate geometry proofs combine two languages — algebra and geometry — to verify geometric truths with calculation instead of purely logical argument. The core idea is simple: place a geometric figure on the coordinate plane, assign coordinates to its vertices, then compute slopes, distances, and midpoints to confirm the property you want to prove.
+A claim about figures can be proved with a grid and some arithmetic. You give each corner its numbers, then you calculate.
 
-The three formulas you need are the workhorses of this entire method. The **distance formula** (d = √((x₂−x₁)² + (y₂−y₁)²), derived from the Pythagorean theorem) lets you show that two segments are congruent. The **slope formula** ((y₂−y₁)/(x₂−x₁)) lets you show lines are parallel (equal slopes) or perpendicular (slopes that multiply to −1, i.e., negative reciprocals). The **midpoint formula** (((x₁+x₂)/2, (y₁+y₂)/2)) lets you show that a point bisects a segment. Each formula is a different lens: reach for distance when the claim is about length, slope when it is about direction, and midpoint when it is about location.
+You have three tools.
 
-A critical skill is **strategic placement**. Before computing anything, you choose where to put the figure on the plane. Placing one vertex at the origin and one side along the x-axis is standard: it forces several coordinates to zero, which dramatically simplifies every calculation that follows. For instance, a general quadrilateral with four arbitrary coordinates (x₁, y₁), …, (x₄, y₄) becomes much more tractable when one vertex is (0, 0) and one side is horizontal. This is not cheating — geometric properties are preserved under translation and rotation, so you are free to position the figure wherever is most convenient.
+The slope is the change up divided by the change across. It tells direction.
+The distance is √(across² + up²). It tells length.
+The midpoint takes the mean of the x-values and the mean of the y-values. It tells where the middle is.
 
-A common misconception is treating slope as evidence of congruence. Slope tells you about *direction*; distance tells you about *length*. Two segments can point in exactly the same direction (equal slopes) while being wildly different lengths — think of two horizontal segments, one of length 1 and one of length 10. Always ask: am I making a claim about direction (use slope) or about size (use distance)?
+Equal slopes show that lines are parallel, or on one line. Two slopes with a product of −1 show a right angle. Equal distances show equal lengths. If both diagonals have the same midpoint, they halve each other. Diagonals that halve each other make a parallelogram. If they are also equal, it is a rectangle. If they also meet at right angles, it is a rhombus.
 
-Finally, notice what makes coordinate proofs powerful: they are mechanical. Once you set up coordinates, you are essentially running algebra, and algebra does not lie. The tradeoff is that coordinate proofs can feel less illuminating than classical proofs — you get the right answer without necessarily seeing *why* the result is true. Many theorems have both a classical proof (showing the deep geometric reason) and a coordinate proof (verifying it computationally). Knowing both approaches builds a richer understanding than either alone.
+Here is an example. Is the shape with corners A(0, 0), B(2, 4), C(6, 2) and D(4, −2) a square?
+
+Slope of AB: 4/2 = 2
+Slope of BC: −2/4 = −1/2
+Slope of CD: −4/−2 = 2
+Slope of DA: 2/(−4) = −1/2
+
+Each pair of neighbors multiplies to −1, so all four corners are right angles.
+Each side goes 2 steps one way and 4 the other, so each is √(4 + 16) = √20 long.
+So ABCD is a square.
+
+That proves it for this one figure. For all rectangles you need letters. Use the corners (0, 0), (b, 0), (b, c) and (0, c). Each diagonal goes b across and c up, or down. So both are √(b² + c²) long. So the diagonals of every rectangle are equal.
+
+You may lay a figure wherever the numbers are easy. Put one corner on (0, 0) and one side along the x-axis. Moving or turning a figure keeps its lengths and angles. So choose places where numbers are 0, but keep the figure general. The triangle (0, 0), (4, 0), (0, 3) is only one special right triangle.
+
+Always end with a sentence that says what your numbers mean.

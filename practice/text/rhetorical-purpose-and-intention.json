@@ -1,0 +1,191 @@
+{
+ "title": "Knowing what your text is for",
+ "intro": "You are learning to say what a text should do for its readers, and to let that aim decide what goes in.",
+ "errors": {
+  "takes-the-mode-for-the-aim": {
+   "means": "“To inform” can sound like a full answer, but it only names a kind of text.",
+   "next": "Ask: whom, about what, and what will they do then?"
+  },
+  "stops-halfway": {
+   "means": "One part is very clear, so the aim may seem complete.",
+   "next": "Look for all parts: the reader, where they stand now, and the change."
+  },
+  "misses-a-part-that-is-there": {
+   "means": "A part may be said in other words or in another order.",
+   "next": "Look for who reads, where they stand and what should change."
+  },
+  "keeps-what-is-merely-good": {
+   "means": "The sentence is interesting or true, so it seems a pity to lose it.",
+   "next": "Ask what these readers can do or see now that they could not before."
+  },
+  "forgets-where-readers-stand": {
+   "means": "You may be writing for yourself, who knows more or thinks otherwise.",
+   "next": "Before the first line, write down what these readers think."
+  }
+ },
+ "tasks": {
+  "is-this-an-aim": {
+   "title": "Is this an aim?",
+   "about": "This checks that you can tell a usable aim from a general or half one."
+  },
+  "does-it-serve": {
+   "title": "Does it serve the aim?",
+   "about": "This checks that you can choose what helps readers toward an aim."
+  },
+  "keep-cut-change": {
+   "title": "Keep, cut, change",
+   "materials": "paper and pencil",
+   "setup": "Take {d}.\nReader: {r}.",
+   "say": "Write the aim in one sentence: “These readers, who now …, should … afterward.” Mark each sentence of the draft: keep, cut or change. For each cut, say where it could be useful. Write the text again with what is left, and add the one sentence the aim still lacks. Could you find out whether the aim was reached? How?",
+   "watch": [
+    {
+     "see": "If you keep everything:",
+     "means": "Then your aim has not chosen anything yet.",
+     "next": "Ask of each sentence: would the reader miss it?"
+    },
+    {
+     "see": "If your aim begins “to inform about”:",
+     "means": "That is only the general purpose.",
+     "next": "Put a person at the front."
+    },
+    {
+     "see": "If you want your readers to do three things:",
+     "means": "They may do none.",
+     "next": "Choose the first one."
+    },
+    {
+     "see": "If your best sentence does not serve the aim:",
+     "means": "That happens.",
+     "next": "Keep it on a slip for another text."
+    }
+   ]
+  },
+  "the-aim-has-moved": {
+   "title": "The aim has moved",
+   "materials": "paper and pencil",
+   "setup": "A draft begins: {s}\nIt ends: {e}",
+   "say": "Write the aim of the beginning and the aim of the end, each with a reader. Which would you follow, and why? Both are possible. Write a new first sentence that fits your choice. Then write one line each for three paragraphs that lead to the end, or write a new end. Do your first and last sentences belong to one text? In a text of your own, does the last paragraph know more than the first?",
+   "watch": [
+    {
+     "see": "If you think the writer planned badly:",
+     "means": "Writing often finds its point on the way.",
+     "next": "Use what was found."
+    },
+    {
+     "see": "If you only change the first sentence:",
+     "means": "The middle still serves the old aim.",
+     "next": "Ask each paragraph the new question."
+    },
+    {
+     "see": "If you want to keep both aims:",
+     "means": "Then the reader has to choose.",
+     "next": "Make one the aim and the other a single sentence."
+    },
+    {
+     "see": "If your new beginning gives everything away:",
+     "means": "That can be right for a request.",
+     "next": "For a story, you may only hint."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "aim": "Can a writer steer by this statement of purpose? Tap one. Then tap the check mark.",
+  "aim.g": "It names a kind of text or a subject and nothing that should happen.",
+  "aim.h": "One part is there, the other is left open.",
+  "aim.w": "It says who reads, where they stand now, and what should be different afterward.",
+  "aim.g1": "Whom, about what, and what for?",
+  "aim.h1": "Which people, and what?",
+  "aim.w1": "Readers, their habit, the change.",
+  "aim.g2": "A kind of text and a subject.",
+  "aim.h2": "The reader is there. What should they do or know?",
+  "aim.w2": "Who, their fear, what they will know.",
+  "aim.g3": "Nothing says whom or how one would notice.",
+  "aim.h3": "The change is clear, but who has the key?",
+  "aim.w3": "Reader, doubt, a small change.",
+  "aim.g4": "Only a subject.",
+  "aim.h4": "Reader and state are there; the aim is not.",
+  "aim.w4": "The reader, their state and what they do then.",
+  "aim.g5": "Every explanation wants that.",
+  "aim.h5": "Who is everyone, and what is it?",
+  "aim.w5": "One can test whether they can.",
+  "aim.g6": "It tells what you do, not what should happen in the reader.",
+  "aim.h6": "From what to what?",
+  "aim.w6": "Reader, plan, change.",
+  "aim.g7": "Kind and place, no aim.",
+  "aim.h7": "The reader is there. Of what, and what does he think now?",
+  "aim.w7": "One can see whether it happened.",
+  "aim.g8": "Which reader should see what in it?",
+  "aim.h8": "The change is clear. Who are “they,” and what do they think now?",
+  "aim.w8": "State, knowledge, time.",
+  "aim.g9": "It names a tone. No reader and no change can be seen.",
+  "aim.h9": "The aim is missing.",
+  "aim.w9": "Mood now, act then.",
+  "aim.g10": "Good for what?",
+  "aim.h10": "Doing what, and why do they do it now?",
+  "aim.w10": "What they think and what they should do.",
+  "aim.g11": "Two kinds instead of one, and still no aim.",
+  "aim.h11": "A reader, but no change.",
+  "aim.w11": "One can test it at the bus stop.",
+  "serve.i1": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i1.why": "The short walk takes away one thing that might stop them.",
+  "serve.i2": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i2.why": "A picture they know makes the first step small.",
+  "serve.i3": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i3.why": "The friend needs a first step, and there is no “as usual” for a beginner.",
+  "serve.i4": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i4.why": "It answers the doubt that the caretaker has.",
+  "serve.i5": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i5.why": "It begins with what they love.",
+  "serve.i6": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i6.why": "It works for somebody who is here for the first time.",
+  "serve.i7": "What is the task now? Tap one. Then tap the check mark.",
+  "serve.i7.why": "They need no proof any more. They need something to do.",
+  "serve.i8": "What is the task now? Tap one. Then tap the check mark.",
+  "serve.i8.why": "They stand at another point and will ask about their own Sunday.",
+  "serve.i9": "You have a fine paragraph on how glass was invented. What do you do with it? Tap one. Then tap the check mark.",
+  "serve.i9.why": "It is good, and it does not help these readers toward this aim.",
+  "serve.i10": "What has happened? Tap one. Then tap the check mark.",
+  "serve.i10.why": "It is not a mistake. Now decide which of the two you want, and mend the start.",
+  "serve.i11": "What about the page on gears and springs? Tap one. Then tap the check mark.",
+  "serve.i11.why": "Every part has to pass the test of the new intention.",
+  "serve.i12": "Which question makes this usable? Tap one. Then tap the check mark.",
+  "serve.i12.why": "With an answer you can choose what goes in.",
+  "serve.i13": "How can you find out whether it worked? Tap one. Then tap the check mark.",
+  "serve.i13.why": "The aim was about the new players, so look at them.",
+  "serve.i14": "What is wrong? Tap one. Then tap the check mark.",
+  "serve.i14.why": "The aim stayed in the writer’s head.",
+  "serve.i15": "What does the letter lack? Tap one. Then tap the check mark.",
+  "serve.i15.why": "Your aunt may agree about June and still come in July.",
+  "serve.i16": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i16.why": "It gives them the test. An insult closes ears.",
+  "serve.i17": "Which aim can you steer by? Tap one. Then tap the check mark.",
+  "serve.i17.why": "It names what should happen and asks for no more than is possible.",
+  "serve.i18": "Which intention takes both in? Tap one. Then tap the check mark.",
+  "serve.i18.why": "The new ones cannot remember. But a talk between them can begin.",
+  "serve.i19": "What do you do? Tap one. Then tap the check mark.",
+  "serve.i19.why": "An aim that must stay hidden often uses the reader.",
+  "serve.i20": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i20.why": "For somebody who has never voted, “as last year” says nothing.",
+  "serve.i21": "Which first sentence starts where they stand? Tap one. Then tap the check mark.",
+  "serve.i21.why": "It takes up their own thought and sets a fact beside it.",
+  "serve.i22": "What would a more useful aim look at? Tap one. Then tap the check mark.",
+  "serve.i22.why": "If they get something, liking may follow. You cannot order it.",
+  "serve.i23": "What do you do? Tap one. Then tap the check mark.",
+  "serve.i23.why": "Somebody who wants to join turns away at the quarrel.",
+  "serve.i24": "Which design serves it? Tap one. Then tap the check mark.",
+  "serve.i24.why": "The reader looks for their own case and nothing else.",
+  "serve.i25": "What does this suggest? Tap one. Then tap the check mark.",
+  "serve.i25.why": "First pages are often a run-up for the writer.",
+  "serve.i26": "How should the intention change? Tap one. Then tap the check mark.",
+  "serve.i26.why": "They agree about the trees. The hurdle is now the water.",
+  "serve.i27": "Which sentence serves this intention best? Tap one. Then tap the check mark.",
+  "serve.i27.why": "It gives something to do at the scary moment.",
+  "serve.i28": "Which last line serves it? Tap one. Then tap the check mark.",
+  "serve.i28.why": "It says what to do, where and until when. There are no jokes in the box yet.",
+  "serve.i29": "Which question tests whether it goes far enough? Tap one. Then tap the check mark.",
+  "serve.i29.why": "Perhaps knowing is enough. Often a wish stands behind it, such as no tests on Mondays.",
+  "serve.i30": "How do you still find an intention? Tap one. Then tap the check mark.",
+  "serve.i30.why": "“Next year’s class should know what to pack” turns a duty into a text."
+ }
+}

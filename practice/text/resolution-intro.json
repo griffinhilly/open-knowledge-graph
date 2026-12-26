@@ -1,0 +1,181 @@
+{
+ "title": "How a story ends",
+ "intro": "You are learning about the resolution: the part where the story’s main question is settled and all comes to rest.",
+ "errors": {
+  "end-as-y": {
+   "means": "You chose “comes true” where it does not fit. A friendly tone can make an ending sound that way.",
+   "next": "Read the question again. Has this very thing happened?"
+  },
+  "end-as-a": {
+   "means": "You chose “does not come true” where it does not fit. A quiet or sad ending can sound that way.",
+   "next": "A sad tone is no answer. Look for what is said about the question."
+  },
+  "end-as-o": {
+   "means": "You chose “stays open” where it does not fit. Not everything is told, so it may look open.",
+   "next": "A small thing may be open while the main question is not."
+  },
+  "last-beside": {
+   "means": "You picked a line that can end the scene but answers another question. It may sound like a last line.",
+   "next": "Say the main question aloud and then the line. Is that an answer?"
+  },
+  "last-breaks": {
+   "means": "You picked a line that gives an answer but breaks what the story has set up.",
+   "next": "Ask: could this happen in this story, with this person?"
+  }
+ },
+ "tasks": {
+  "how-is-it-settled": {
+   "title": "How is it settled?",
+   "about": "This checks that you can say whether the main question is settled, and how."
+  },
+  "which-line-settles-it": {
+   "title": "Which line settles it?",
+   "about": "This checks that you can find the last line that answers the main question."
+  },
+  "three-ways-to-end-it": {
+   "title": "Three ways to end it",
+   "materials": "paper and pencil",
+   "setup": "The story so far:\n{s}\nThe main question:\n{q}",
+   "say": "Write ending one: what was hoped for comes true, but it costs something.\nIn ending two it does not come true, and you still know how things stand.\nEnding three leaves the question open on purpose. Two answers have to be possible.\nGive each ending three or four sentences. Make the last sentence a picture, not an explanation.\nWhich one fits the story best? Give a reason from the story, not from your taste.",
+   "watch": [
+    {
+     "see": "If your open ending just stops:",
+     "means": "Open does not mean unfinished.",
+     "next": "Put in one sign for each of the two answers."
+    },
+    {
+     "see": "If somebody new turns up and solves all of it:",
+     "means": "Then the people of the story did not matter.",
+     "next": "Let the solution come from something that was there from the start."
+    },
+    {
+     "see": "If your last sentence says what one should learn:",
+     "means": "A reader likes to find that alone.",
+     "next": "Cut it and see if you miss it."
+    }
+   ]
+  },
+  "is-this-ending-fair": {
+   "title": "Is this ending fair?",
+   "materials": "paper and pencil",
+   "setup": "A story and its ending:\n{s}\nA says:\n{a}\nB says:\n{b}",
+   "say": "Write the main question of the story. Does the ending answer it?\nWho has the better reason, A or B? Compare: {k}.\nWhat would have to stand earlier in the story to make this ending fair?\nWrite a better last page in three sentences, or defend this one.\nWhat about the ending is a matter of taste, and what is not?",
+   "watch": [
+    {
+     "see": "If you wrote “I like it” or “I do not like it”:",
+     "means": "That is allowed, and it is no reason yet.",
+     "next": "Add: “because the story had …”"
+    },
+    {
+     "see": "If you defended the odd ending with something from the story:",
+     "means": "That is how good arguments about books work.",
+     "next": "Find the best objection to yourself."
+    },
+    {
+     "see": "If you asked for a happy ending:",
+     "means": "You may wish for one.",
+     "next": "Ask if this story has earned it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "end": "The main question, and the ending. How is the question settled? Tap one. Then tap the check mark.",
+  "end.w1": "He has found him, though nobody says “brother.”",
+  "end.w2": "It is cracked and late, but it is back.",
+  "end.w3": "She has sung. The mistakes do not matter for the question.",
+  "end.w4": "It has arrived, whatever it looks like.",
+  "end.w5": "He listens now. What Tom says is another matter.",
+  "end.w6": "The rope shows that they share it.",
+  "end.w7": "Who writes can read as well.",
+  "end.w8": "She is out. The shoes are the price.",
+  "end.w9": "The hook says: you live here.",
+  "end.w10": "It was close, but the last nail is in.",
+  "end.w11": "The bowl says what she does not.",
+  "end.w12": "He has not won. We know what he did instead.",
+  "end.w13": "The theater is lost. That is settled, and sad.",
+  "end.w14": "She leaves for good. He begins to live with it.",
+  "end.w15": "There is no gold. The question has an answer.",
+  "end.w16": "She did not become what she hoped, and found something else.",
+  "end.w17": "He does not come back. The street is named in his memory.",
+  "end.w18": "The thief has got away, and Bo has stopped.",
+  "end.w19": "Too late is an answer as well.",
+  "end.w20": "They part. The handshake makes it final.",
+  "end.w21": "There is no one. He makes his peace with it.",
+  "end.w22": "He has melted. A small thing remains of him.",
+  "end.w23": "She might go in and tell, or not.",
+  "end.w24": "It sounds merry, and nothing has been decided.",
+  "end.w25": "Is he on it, or has he gone home? The text does not say.",
+  "end.w26": "Two explanations are left standing.",
+  "end.w27": "Perhaps he knows, perhaps it was he. We never learn it.",
+  "end.w28": "It all hangs on the last envelope.",
+  "end.w29": "“Ah” may mean that she has it, or that she sees her mistake.",
+  "end.w30": "The question is asked and not answered.",
+  "end.w31": "Today is quiet. About tomorrow we are told nothing.",
+  "end.w32": "He counts to guard them, or for another reason.",
+  "end.w33": "It has not fallen when the story ends.",
+  "end.y": "Settled: what was hoped for comes true.",
+  "end.a": "Settled: it does not come true, and we know how it stands.",
+  "end.o": "Not settled: the main question stays open.",
+  "last.i1": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i1.why": "The saddle answers in Ruth’s own way. The cry would not be hers.",
+  "last.i2": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i2.why": "He speaks, and he stays himself: to his shoes.",
+  "last.i3": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i3.why": "A wet rope is enough. A wizard has not been set up.",
+  "last.i4": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i4.why": "He makes it, and at the last moment his hands know the way.",
+  "last.i5": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i5.why": "The one field shows it. The swallows come in any story.",
+  "last.i6": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i6.why": "She bears his name: that is an answer.",
+  "last.i7": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i7.why": "The cold has been there since page one. Now it gives him away.",
+  "last.i8": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i8.why": "The drums stop. After so many knots a yawn would not be hers.",
+  "last.i9": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i9.why": "A scratch, and all is said.",
+  "last.i10": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i10.why": "He makes room for someone. “Never again” would not fit such a friendship.",
+  "last.i11": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i11.why": "It has learned that one has to wait.",
+  "last.i12": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i12.why": "The crayfish are back. They were gone so long that he does not know them.",
+  "last.i13": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i13.why": "A sign with his name on it is a confession.",
+  "last.i14": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i14.why": "The same picture, seen from the other side.",
+  "last.i15": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i15.why": "They breathe in together: they can do it. He does not come back in our world.",
+  "last.i16": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i16.why": "It is the first true sentence. A banner would undo all her care.",
+  "last.i17": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i17.why": "Two steps behind means: you go first.",
+  "last.i18": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i18.why": "All the others stood with their faces to the wall.",
+  "last.i19": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i19.why": "Wet socks: she has waded through.",
+  "last.i20": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i20.why": "It is returned without a word. That is how peace begins.",
+  "last.i21": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i21.why": "One answer is all she was looking for.",
+  "last.i22": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i22.why": "He gives it back, and he is still too ashamed to ring the bell.",
+  "last.i23": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i23.why": "He does not fight, and he does not give way.",
+  "last.i24": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i24.why": "She has heard the end, and the cold is gone.",
+  "last.i25": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i25.why": "Four words. The cows are the only witnesses.",
+  "last.i26": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i26.why": "The name does not come. That he is hers, she knows. The illness is real and no joke.",
+  "last.i27": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i27.why": "They stand on the hill, so they have believed her.",
+  "last.i28": "Which last line settles the main question? Tap one. Then tap the check mark.",
+  "last.i28.why": "Half a map each: they will go on side by side.",
+  "last.i29": "Why do many readers feel cheated? Tap one. Then tap the check mark.",
+  "last.i29.why": "If it was only a dream, he has never had to say no.",
+  "last.i30": "What does this ending do? Tap one. Then tap the check mark.",
+  "last.i30.why": "The dream is over. This is a look ahead, as in an epilogue."
+ }
+}

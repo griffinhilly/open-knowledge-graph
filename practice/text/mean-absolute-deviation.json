@@ -1,0 +1,164 @@
+{
+  "title": "Mean absolute deviation",
+  "intro": "You are learning how to measure how far the values of a list are from their mean.",
+  "errors": {
+    "keeps-a-distance-negative": {
+      "means": "A distance is never negative, whichever side of the mean you are on.",
+      "next": "Count the steps from the mean to the value."
+    },
+    "leaves-the-zeros-out": {
+      "means": "A distance of 0 adds nothing, but its value still counts.",
+      "next": "Count all the values before you divide."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "turns-the-spread-around": {
+      "means": "A larger spread means values that lie farther apart.",
+      "next": "Draw both lists as dots on number lines."
+    },
+    "takes-the-mean-for-the-spread": {
+      "means": "The mean shows where the middle is, not how far values scatter.",
+      "next": "Find how far each value is from its mean."
+    },
+    "thinks-only-the-mean-changes": {
+      "means": "When every value is multiplied, every distance is multiplied too.",
+      "next": "Try 1, 2, 3 and then 3, 6, 9."
+    },
+    "takes-the-range-for-the-mad": {
+      "means": "The range looks only at the two end values.",
+      "next": "Write down every distance from the mean."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than the facts can show.",
+      "next": "Look for one case that breaks it."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "ignores-how-often": {
+      "means": "A value that comes several times counts each time.",
+      "next": "Write out the whole list, then average."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    }
+  },
+  "tasks": {
+    "mean-and-range-first": {
+      "title": "Mean and range",
+      "about": "This checks that you can find the mean and the range."
+    },
+    "average-distance": {
+      "title": "Average distance",
+      "about": "This checks that you can find the mean absolute deviation."
+    },
+    "close-or-scattered": {
+      "title": "Close or scattered?",
+      "about": "This checks that you can compare spreads and find slips."
+    },
+    "how-steady-are-you": {
+      "title": "How steady are you?",
+      "materials": "paper, a pencil, a ruler, a clock or a phone with a stopwatch; for the grab: paper clips or dried beans. Keep them away from small children",
+      "setup": "Your task: {t}.\nDo it 5 times. If you can, do not look at any result until all 5 are done.",
+      "say": "1. Write the five results in {u}.\n2. Find the mean. Make a table: value, distance from the mean.\n3. The mean of the distances is your MAD.\nExample: 8, 9, 10, 12, 11 has mean 10, distances 2, 1, 0, 2, 1 and MAD 6 ÷ 5 = 1.2.\n4. Which number tells how near you came to {g}? Which tells how steady you were?\n5. Invent five results with mean {g} and a large MAD. Then five with mean {g} and MAD 0.\n6. Write two sentences about yourself that use both numbers.",
+      "watch": [
+        {
+          "see": "If your distances add up to 0:",
+          "means": "You kept the minus signs.",
+          "next": "Write each distance without a sign."
+        },
+        {
+          "see": "If your mean is close to {g} and your MAD is large:",
+          "means": "High and low results balance each other.",
+          "next": "Say that you were on target on average, but not steady."
+        },
+        {
+          "see": "If your mean is far from {g} and your MAD is small:",
+          "means": "You were steady, but off to the same side.",
+          "next": "Think about which is easier to correct."
+        },
+        {
+          "see": "If you forgot to divide the sum:",
+          "means": "The last step is still missing.",
+          "next": "Divide by 5, also when a distance is 0."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "mads.i1": "What is the mean absolute deviation? Tap one. Then tap the check mark.",
+    "mads.i1.why": "Distances 4, 2, 3, 3. Their sum is 12, and 12 ÷ 4 = 3.",
+    "mads.i2": "How far is this value from the mean? Tap one. Then tap the check mark.",
+    "mads.i2.why": "A distance is never negative: |4 − 10| = 6.",
+    "mads.i3": "What is the MAD? Tap one. Then tap the check mark.",
+    "mads.i3.why": "8 ÷ 4 = 2. The value with distance 0 counts as well.",
+    "mads.i4": "What is the MAD of these four values? Tap one. Then tap the check mark.",
+    "mads.i4.why": "Every value is the mean, so every distance is 0.",
+    "mads.i5": "Which list has the larger MAD? Tap one. Then tap the check mark.",
+    "mads.i5.why": "A has 2 ÷ 3, and B has 20 ÷ 3.",
+    "mads.i6": "What happens to the MAD? Tap one. Then tap the check mark.",
+    "mads.i6.why": "The mean moves along by 100, so all distances stay.",
+    "mads.i7": "How does the MAD change? Tap one. Then tap the check mark.",
+    "mads.i7.why": "Mean and values are tripled, so each distance is tripled.",
+    "mads.i8": "Whose points can you predict better? Tap one. Then tap the check mark.",
+    "mads.i8.why": "A is usually about 1 point from 20, B about 6 points.",
+    "mads.i9": "What does that tell you? Tap one. Then tap the check mark.",
+    "mads.i9.why": "No value may be away from the mean. The list 7, 7, 7 is an example.",
+    "mads.i10": "What do they always add up to? Tap one. Then tap the check mark.",
+    "mads.i10.why": "What lies above the mean balances what lies below it.",
+    "mads.i11": "Which difference is missing? Tap one. Then tap the check mark.",
+    "mads.i11.why": "With signs they add up to 0: −5 + 2 + 3 = 0.",
+    "mads.i12": "Which unit does the MAD have? Tap one. Then tap the check mark.",
+    "mads.i12.why": "It is an average of distances between lengths, so it is a length.",
+    "mads.i13": "Both lists have the range 10. How do their MADs compare? Tap one. Then tap the check mark.",
+    "mads.i13.why": "A: 10 ÷ 5 = 2. B: 20 ÷ 5 = 4. The range sees only the two ends.",
+    "mads.i14": "What makes the MAD of this list so large? Tap one. Then tap the check mark.",
+    "mads.i14.why": "The mean is 20. The 90 is 70 away and pulls the mean from the others too.",
+    "mads.i15": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "mads.i15.why": "Distances are 4, 2 and 6. Their mean is 12 ÷ 3 = 4.",
+    "mads.i16": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "mads.i16.why": "8 is only the sum. Divide by 3: about 2.7.",
+    "mads.i17": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "mads.i17.why": "2.5 is the median. The mean is 4, with the distances 3, 2, 1, 6: 12 ÷ 4 = 3.",
+    "mads.i18": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "mads.i18.why": "20 ÷ 4 = 5, and 5 + 1 + 1 + 3 = 10.",
+    "mads.i19": "Which list has mean 10 and MAD 2? Tap one. Then tap the check mark.",
+    "mads.i19.why": "All three have the mean 10. The MADs are 2, 1 and 4.",
+    "mads.i20": "What does it say about the values? Tap one. Then tap the check mark.",
+    "mads.i20.why": "Some may be nearer, some much farther. Only the average distance is known.",
+    "mads.i21": "You must not be late. Which fact helps? Tap one. Then tap the check mark.",
+    "mads.i21.why": "The means are equal. The MADs tell you that X is more predictable.",
+    "mads.i22": "What happens to the MAD? Tap one. Then tap the check mark.",
+    "mads.i22.why": "The mean stays 10. One more distance of 0 is averaged in.",
+    "mads.i23": "Why do we drop the minus signs? Tap one. Then tap the check mark.",
+    "mads.i23.why": "With signs the sum would be 0 for every list.",
+    "mads.i24": "What is the MAD of just two values? Tap one. Then tap the check mark.",
+    "mads.i24.why": "The mean 7 lies halfway, 3 from each.",
+    "mads.i25": "How large is the MAD of this list? Tap one. Then tap the check mark.",
+    "mads.i25.why": "Mean 6. Distances 3, 3, 3, 9: 18 ÷ 4 = 4.5.",
+    "mads.i26": "What is the MAD of these eight values? Tap one. Then tap the check mark.",
+    "mads.i26.why": "Mean 5. Four distances of 0 and four of 4: 16 ÷ 8 = 2.",
+    "mads.i27": "Which two lists break this claim? Tap one. Then tap the check mark.",
+    "mads.i27.why": "The first list has the larger mean, 100, but its MAD is 0.",
+    "mads.i28": "Can the MAD be larger than the range? Tap one. Then tap the check mark.",
+    "mads.i28.why": "No value is farther from the mean than the whole range, so the average is not either.",
+    "mads.i29": "From where are the distances measured here? Tap one. Then tap the check mark.",
+    "mads.i29.why": "Some books use the same three letters for a measure around the median. Always look which one is meant.",
+    "mads.i30": "Which list has the larger MAD? Tap one. Then tap the check mark.",
+    "mads.i30.why": "A: 6 ÷ 4 = 1.5. B: 4 ÷ 4 = 1. Both have the range 4.",
+    "mads.i31": "What is the MAD? Tap one. Then tap the check mark.",
+    "mads.i31.why": "20 ÷ 5 = 4. The mean 8 is not needed any more."
+  }
+}

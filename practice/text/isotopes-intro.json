@@ -1,0 +1,214 @@
+{
+ "title": "Isotopes",
+ "intro": "You are learning why atoms of one element can differ in mass. You count neutrons and work out average masses.",
+ "errors": {
+  "plain-middle": {
+   "means": "You may have taken the middle between the two masses.",
+   "next": "Add up all the atoms, then divide by how many there are."
+  },
+  "weights-swapped": {
+   "means": "The average you chose leans to the rare isotope.",
+   "next": "Ask which kind there is more often."
+  },
+  "adds-instead": {
+   "means": "You may have added where you need to subtract.",
+   "next": "Take the protons away from the mass number to get the neutrons."
+  },
+  "gives-the-other-number": {
+   "means": "You may have picked another number from the text.",
+   "next": "Ask whether protons, neutrons or both together are wanted."
+  },
+  "slips-by-one": {
+   "means": "The reckoning may be off by one or two.",
+   "next": "Write the numbers under each other and reckon again."
+  },
+  "tell-as-i": {
+   "means": "Two atoms that look alike in one number can seem to be isotopes.",
+   "next": "Compare the protons first, then the neutrons."
+  },
+  "tell-as-s": {
+   "means": "Two atoms can seem identical because most of their numbers match.",
+   "next": "Write down the protons and neutrons of both."
+  },
+  "tell-as-d": {
+   "means": "A different mass, charge or home can make one element look like two.",
+   "next": "Work out the protons of both."
+  }
+ },
+ "tasks": {
+  "neutrons-and-averages": {
+   "title": "Neutrons and averages",
+   "about": "This checks that you can work with protons, neutrons, mass numbers, averages and half-lives."
+  },
+  "what-are-these-two": {
+   "title": "What are these two?",
+   "about": "This checks that you can tell isotopes, identical kinds and different elements apart."
+  },
+  "bag-of-atoms": {
+   "title": "Bag of atoms",
+   "materials": "10 slips of paper, a bag or cup and a pencil",
+   "setup": "Write the masses {m} on the slips: {n}.\nPut them in the bag.",
+   "say": "1. Guess near which number the average will lie.\n2. Add up all ten and divide by 10.\n3. Compare:\n{r}\n4. Draw 5 slips without looking, work out their average and put them back. Do it three times. Why do the results jump about?\n5. Explain why no slip carries the average.",
+   "watch": [
+    {
+     "see": "If you add each mass once and divide by the number of kinds:",
+     "means": "That leaves out how common each kind is.",
+     "next": "Count every slip."
+    },
+    {
+     "see": "If you think the decimal is a mistake:",
+     "means": "An average may lie between whole numbers.",
+     "next": "Work out the average of the ages 12 and 13."
+    },
+    {
+     "see": "If your draws of 5 differ a lot:",
+     "means": "Small samples jump, and real samples hold huge numbers of atoms.",
+     "next": "Try again with 8 slips."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "35.4; close to real chlorine, 35.45": "You get 35.4, which is close to real chlorine at 35.45.",
+    "10.8; close to real boron, 10.81": "You get 10.8, which is close to real boron at 10.81.",
+    "63.6; close to real copper, 63.55": "You get 63.6, which is close to real copper at 63.55.",
+    "69.8; close to real gallium, 69.72": "You get 69.8, which is close to real gallium at 69.72.",
+    "80; close to real bromine, 79.90": "You get 80, which is close to real bromine at 79.90.",
+    "24.3; close to real magnesium, 24.31": "You get 24.3, which is close to real magnesium at 24.31."
+   }
+  },
+  "mend-the-isotope-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody claims:\n“{x}”",
+   "say": "1. Name the number or word that is mixed up.\n2. Give an example with protons and neutrons. Then compare:\n{e}\n3. Write the claim so that it is true.\n4. Write how somebody could have come to the first version.",
+   "watch": [
+    {
+     "see": "If you put all the blame on one word:",
+     "means": "Often a number is misread as well.",
+     "next": "Say what the number counts."
+    },
+    {
+     "see": "If you ask whether isotopes can be separated at all:",
+     "means": "They can, by their small difference in mass, with great effort.",
+     "next": "Think why that would take very large plants."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "carbon 12 and carbon 13 are isotopes and stable": "Carbon 12 and carbon 13 are isotopes and stable.",
+    "none does; it is 35 or 37, and 35.45 is the average": "None does; it is 35 or 37, and 35.45 is the average.",
+    "14 counts protons and neutrons: 6 and 8": "14 counts protons and neutrons: 6 and 8.",
+    "its hydrogen has one neutron more, but still 1 proton": "Its hydrogen has one neutron more, but still 1 proton.",
+    "after some 50,000 years too little is left; dinosaurs died out 66 million years ago, so other methods are used": "After some 50,000 years too little is left; dinosaurs died out 66 million years ago, so other methods are used.",
+    "a quarter is left: half of a half": "A quarter is left: half of a half.",
+    "the electrons are the same, so the reactions are almost the same": "The electrons are the same, so the reactions are almost the same."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i1.why": "7 × 63 + 3 × 65 = 636; divided by 10: 63.6.",
+  "num.i2": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i2.why": "3 × 35 + 1 × 37 = 142; divided by 4: 35.5.",
+  "num.i3": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i3.why": "2 × 10 + 8 × 11 = 108; divided by 10: 10.8.",
+  "num.i4": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i4.why": "6 × 69 + 4 × 71 = 698; divided by 10: 69.8.",
+  "num.i5": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i5.why": "9 × 20 + 1 × 22 = 202; divided by 10: 20.2.",
+  "num.i6": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i6.why": "1 × 50 + 3 × 54 = 212; divided by 4: 53.",
+  "num.i7": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i7.why": "4 × 6 + 6 × 7 = 66; divided by 10: 6.6.",
+  "num.i8": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i8.why": "1 × 30 + 4 × 31 = 154; divided by 5: 30.8.",
+  "num.i9": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i9.why": "13 − 6 = 7.",
+  "num.i10": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i10.why": "14 − 6 = 8.",
+  "num.i11": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i11.why": "235 − 92 = 143.",
+  "num.i12": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i12.why": "238 − 92 = 146.",
+  "num.i13": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i13.why": "1 − 1 = 0, and it is the only common atom without neutrons.",
+  "num.i14": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i14.why": "3 − 1 = 2.",
+  "num.i15": "What is the mass number? Tap one. Then tap the check mark.",
+  "num.i15.why": "17 + 20 = 37.",
+  "num.i16": "What is the mass number? Tap one. Then tap the check mark.",
+  "num.i16.why": "12 + 14 = 26.",
+  "num.i17": "What is the mass number? Tap one. Then tap the check mark.",
+  "num.i17.why": "26 + 30 = 56; electrons do not count.",
+  "num.i18": "How many protons? Tap one. Then tap the check mark.",
+  "num.i18.why": "65 − 36 = 29, which is copper.",
+  "num.i19": "How many more neutrons has the heavier one? Tap one. Then tap the check mark.",
+  "num.i19.why": "The protons are equal, so the extra 2 are neutrons.",
+  "num.i20": "How many protons has the heaviest, if the lightest has 12? Tap one. Then tap the check mark.",
+  "num.i20.why": "It is the same element, so it has the same 12 protons.",
+  "num.i21": "Near which number is the average? Tap one. Then tap the check mark.",
+  "num.i21.why": "The lighter kind is three times as common.",
+  "num.i22": "Near which number is the average? Tap one. Then tap the check mark.",
+  "num.i22.why": "Four of five atoms weigh 11.",
+  "num.i23": "What is the average? Tap one. Then tap the check mark.",
+  "num.i23.why": "One atom in 100 lifts it by one hundredth.",
+  "num.i24": "Which one is common? Tap one. Then tap the check mark.",
+  "num.i24.why": "6.94 lies close to 7.",
+  "num.i25": "How common are they? Tap one. Then tap the check mark.",
+  "num.i25.why": "79.90 lies close to the middle, 80.",
+  "num.i26": "Which one is common? Tap one. Then tap the check mark.",
+  "num.i26.why": "20.18 lies close to 20.",
+  "num.i27": "How many are left after 5,700 years? Tap one. Then tap the check mark.",
+  "num.i27.why": "Half of them are left.",
+  "num.i28": "How many are left after 11,400 years? Tap one. Then tap the check mark.",
+  "num.i28.why": "Two half-lives leave 400 and then 200.",
+  "num.i29": "How old is it, roughly? Tap one. Then tap the check mark.",
+  "num.i29.why": "Half, and half again, takes two half-lives.",
+  "num.i30": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i30.why": "The numbers are equal, so here the average is the middle.",
+  "num.i31": "What is the average mass? Tap one. Then tap the check mark.",
+  "num.i31.why": "355 ÷ 10 = 35.5.",
+  "num.i32": "What is in the sample? Tap one. Then tap the check mark.",
+  "num.i32.why": "Every atom of mass 10 would pull it below 11.",
+  "tell": "What are these two atoms to each other? Tap one. Then tap the check mark.",
+  "tell.i": "The protons are equal, but the neutrons differ.",
+  "tell.s": "Protons and neutrons are both equal, and electrons do not count here.",
+  "tell.d": "The protons differ.",
+  "tell.r1": "Carbon 12 and carbon 14 both have 6 protons.",
+  "tell.r2": "The name fixes the protons, and the mass numbers differ.",
+  "tell.r3": "These two chlorines both have 17 protons.",
+  "tell.r4": "Hydrogen 2 and hydrogen 1 both have 1 proton.",
+  "tell.r5": "Each has 8 protons, so both are oxygen.",
+  "tell.r6": "These two coppers both have 29 protons.",
+  "tell.r7": "It has one neutron more and the same protons.",
+  "tell.r8": "The protons are the same, but the mass differs.",
+  "tell.r9": "The hydrogens have mass numbers 1 and 2.",
+  "tell.r10": "Each has 12 protons, so both are magnesium.",
+  "tell.r11": "Copper has two stable kinds.",
+  "tell.r12": "Each has 3 protons.",
+  "tell.r13": "Where an atom sits does not matter.",
+  "tell.r14": "Only an electron is missing.",
+  "tell.r15": "16 − 8 = 8 neutrons, so they match.",
+  "tell.r16": "The nucleus is unchanged.",
+  "tell.r17": "26 + 30 = 56, so they match.",
+  "tell.r18": "Heat does not change the nucleus.",
+  "tell.r19": "23 − 11 = 12 neutrons, so they match.",
+  "tell.r20": "A bond leaves the nucleus alone.",
+  "tell.r21": "Hydrogen 1 has no neutron, so they match.",
+  "tell.r22": "Both have the same nucleus.",
+  "tell.r23": "92 + 146 = 238, so they match.",
+  "tell.r24": "They are the same kind, and old wood only holds fewer of them.",
+  "tell.r25": "These are carbon and nitrogen with the same mass number.",
+  "tell.r26": "These are argon and calcium.",
+  "tell.r27": "These are a fluorine ion and a sodium ion.",
+  "tell.r28": "These are carbon 14 and oxygen 16.",
+  "tell.r29": "One proton fewer makes another element.",
+  "tell.r30": "They have 19 and 18 protons.",
+  "tell.r31": "They have 6 and 7 protons.",
+  "tell.r32": "The names differ, and so do the protons.",
+  "tell.r33": "They have 15 and 16 protons.",
+  "tell.r34": "These are hydrogen 3 and helium 3.",
+  "tell.r35": "It has turned into nitrogen 14, with 7 protons.",
+  "tell.r36": "They have 17 and 18 protons."
+ }
+}

@@ -1,0 +1,929 @@
+{
+ "topic": "wittgenstein-private-language-argument",
+ "learner": "self",
+ "understand": {
+  "q": "could there be a language that only you can understand, because its words stand for something that nobody else can know?",
+  "sort": "not meant is a secret code or a diary in invented letters: others could be taught it or work it out",
+  "s": "the example: a man writes “S” in his diary each time he has a certain inner sensation; there is no outer sign of it, and he explains it to nobody",
+  "gap": "the only judge of whether “S” is used rightly is he himself; whatever seems right to him counts as right; so there is no difference between being right and seeming right",
+  "end": "Ludwig Wittgenstein concludes: then “S” is not a word with a meaning, not even for him",
+  "not": "he does not deny that people have sensations; our words for them are learned with others and hang together with what we do and show",
+  "beetle": "his picture: everybody has a box with something in it called “beetle,” and each looks only into their own; the word can be used all the same, but then not as the name of the thing in the box",
+  "open": "it is argued to this day how the argument is to be read and whether it works; one objection: could a Robinson Crusoe who has lived alone from birth not make up a language?"
+ },
+ "can": {
+  "check": {
+   "claim": "explain",
+   "does": "sees whether and how a mistake in using a word could come to light"
+  },
+  "view": {
+   "claim": "recognize",
+   "does": "tells what Wittgenstein’s argument says, what it rejects and what it leaves alone"
+  },
+  "beetle": {
+   "claim": "explain",
+   "does": "plays through the picture of the boxes and says what the word stands for"
+  },
+  "private": {
+   "claim": "transfer",
+   "does": "tests languages that are called private: could somebody else learn them?"
+  }
+ },
+ "errors": {
+  "taken-for-others-can": {
+   "looks": "thinks that others could find the mistake",
+   "suggests": "mostly that is so",
+   "next": "what exactly would they look at?"
+  },
+  "taken-for-outside-thing": {
+   "looks": "thinks that something outside the memory could show the mistake",
+   "suggests": "one is used to looking things up",
+   "next": "name the thing: a note, a photo, a measuring tape? does it stand there?"
+  },
+  "taken-for-nothing": {
+   "looks": "thinks that nothing could show the mistake",
+   "suggests": "somebody is alone, or it is about a feeling",
+   "next": "is there a trace, a tool, or somebody who could be asked?"
+  },
+  "taken-for-says": {
+   "looks": "takes it for something that the argument says",
+   "suggests": "it sounds like the view",
+   "next": "follow the steps: is this one of them?"
+  },
+  "taken-for-denies": {
+   "looks": "thinks that the argument rejects this",
+   "suggests": "it sounds like what is under attack",
+   "next": "the attack is only on words that nobody else could ever understand"
+  },
+  "taken-for-open": {
+   "looks": "thinks that the argument says nothing about it",
+   "suggests": "the example looks new",
+   "next": "ask: could another person learn this word?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "could-a-mistake-show",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "o": "others could notice it",
+     "t": "alone, but by something outside one’s memory",
+     "n": "by nothing: what seems right to them is all there is"
+    },
+    "items": [
+     {
+      "t": "Ida calls the color of the mailbox “green.” Her friends are standing beside her.",
+      "g": "o",
+      "w": "r1",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Ben says at breakfast that he is not hungry at all, and eats four slices of bread.",
+      "g": "o",
+      "w": "r2",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Mei tells the class that the capital of Australia is Sydney.",
+      "g": "o",
+      "w": "r3",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Two sisters have invented the word “flim” for the last sunny minute of a day. One says it at noon.",
+      "g": "o",
+      "w": "r4",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Tom keeps a diary in a secret writing. His cousin finds the key to it and sees a wrong sign.",
+      "g": "o",
+      "w": "r5",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Grandma calls the blackbird on the roof a starling. Her neighbor knows about birds.",
+      "g": "o",
+      "w": "r6",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "A singer thinks that she is in tune. The choir hears that she is not.",
+      "g": "o",
+      "w": "r7",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Omar says that he is not a bit nervous. His knee is bouncing, and his sister puts a hand on it.",
+      "g": "o",
+      "w": "r8",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Leo tells his team that he is feeling fresh. He yawns three times in a minute.",
+      "g": "o",
+      "w": "r9",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Rosa calls a rectangle with unequal sides a square. The page goes round at the table.",
+      "g": "o",
+      "w": "r10",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Finn says to his little brother that “bonjour” means good night. Their mother speaks French.",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Uma has her own names for the hills around the village. She teaches them to a friend, and later mixes up two of them.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "t": "taken-for-outside-thing",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "On a walk alone, Ira thinks that she has come eight miles. There is a counter on her shoe.",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "A hermit takes a feather for one of the kind he drew in his notebook last year. The notebook lies in his hut.",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Kai is alone at home and thinks that the jug holds four cups of water. A measuring cup stands beside it.",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Pia works out 17 × 6 in her head and gets 112. There is a calculator in the drawer.",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "In his small boat Sol thinks that he is sailing north. The compass lies in front of him.",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Ada is sure that she locked the shed. Nobody else is there, but she can walk back and rattle the door.",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Nia writes a mark on the wall for each day on her island. She thinks it is day thirty.",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Gus thinks that the piece of wood is just as long as yesterday's. Yesterday's is lying in the corner.",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Amy is certain that it is still raining. She is lying in her tent, and nobody is near.",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Zoe thinks that the soup has boiled for five minutes. The kitchen timer has been running all the while.",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Raf believes that he has painted the second board in the same blue as the first. Both are drying in the yard, and he is alone.",
+      "g": "t",
+      "w": "r23",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "Lu is alone in the museum hall and takes the picture for a Dutch one. A small sign hangs beside it.",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "o": "taken-for-others-can",
+       "n": "taken-for-nothing"
+      }
+     },
+     {
+      "t": "A man has a certain something in him that shows in nothing. He calls it “S” and writes the sign down again, for he takes it for the same one.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Somebody names an inner glimmer “dol,” tells nobody and cannot describe it. Today it seems to be there again.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "“This feeling is the one I meant then,” says Vera to herself. It has no cause, no sign and no description.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Dan decides to call a secret something in himself “mip.” He cannot say what sort of thing it is. Now he thinks: “Mip again.”",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Somebody asks her memory: was the nameless something the same yesterday? Then she asks the same memory whether it can be trusted.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Eli has written “S” in the calendar on Monday and Friday. There is no trace of what he felt, and he told nobody.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "A woman imagines a table in her mind that shows which sign goes with which feeling. She looks it up there in her mind.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Jo gives a fleeting inner something the name “ket.” Whatever he later takes for ket, he counts as ket.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "“I just know that it is the same one,” somebody says of a feeling that has nothing to do with anything else.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Noa has a word for something in her that no one could ever be told about, even if she wanted to. She uses it today.",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Somebody promises himself always to use “S” for the same inner thing. Nothing outside him goes with it.",
+      "g": "n",
+      "w": "r35",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     },
+     {
+      "t": "Tess compares an inner something of today with a remembered one, and has nothing else to go by. Both are nameless and show in nothing.",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "o": "taken-for-others-can",
+       "t": "taken-for-outside-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-argument-says",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "s": "the argument says so",
+     "d": "the argument is against this",
+     "o": "the argument says nothing about it"
+    },
+    "items": [
+     {
+      "t": "Where nothing could ever count as a mistake, there is no right use either.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "It is not enough for a rule that one thinks that one is following it.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A sign that only I could ever understand would not be a word, not even for me.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "Our words for feelings are learned among people, together with how feelings show.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "To look inside and say a sign to oneself does not yet give the sign a meaning.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "One can use the word “beetle” though nobody looks into another's box.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "To ask one's memory whether one's memory is right is no real test.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "For somebody to have named something, a good deal must be there already.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“It seems right to me” and “it is right” must be able to come apart.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "The man with the “S” in his diary has no test for whether he uses it rightly.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A language whose words nobody else could ever learn is not possible.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "d": "taken-for-denies",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "Each of us knows from our own case alone what the word “joy” means.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "The meaning of “tickle” is an inner thing that each person has shown only to themselves.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "If I pay close attention to a feeling, I can fix the meaning of a sign for good.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "About my own private signs I cannot be wrong, and just that makes them safe.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "First come the inner names, and only later do we put them into sounds for others.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A word for a feeling works like a label on a jar that only I can see into.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "One could begin a language quite alone with nothing but nameless feelings.",
+      "g": "d",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "Whether I use my own sign rightly, I can simply see by looking inside.",
+      "g": "d",
+      "w": "r19",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "It is possible that a word has a meaning which no other person could ever grasp.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "That I promise myself to use “S” always in the same way is enough for a rule.",
+      "g": "d",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-says",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "A diary in a secret writing should not be read by other people.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Children in this town learn their first words at about one year of age.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Some feelings are stronger in the evening than in the morning.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Dogs dream.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "It does people good to talk about what they feel.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "With good training one can remember a hundred words in an hour.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "English has more words for colors than for smells.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Twins sometimes make up a language of their own.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Whoever writes a diary sleeps better.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "A secret code with numbers is harder to break than one with letters.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     },
+     {
+      "t": "Everybody has feelings that they have never told anybody about.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "s": "taken-for-says",
+       "d": "taken-for-denies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "beetle-boxes",
+   "can": "beetle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "in one box there is a button, in another a bean, in the third a scrap of paper",
+      "w": "“Is your beetle well?” “Yes, thank you!”",
+      "x": "one can talk, though the things differ"
+     },
+     {
+      "k": "one box is empty",
+      "w": "“Mine is still there.”",
+      "x": "even an empty box changes nothing in the talk"
+     },
+     {
+      "k": "the thing in one box changes every hour",
+      "w": "“I have the same beetle as yesterday.”",
+      "x": "nobody could object, for nobody sees it"
+     },
+     {
+      "k": "all boxes hold a bean, but nobody knows it",
+      "w": "“I am sure that we all have the same.”",
+      "x": "it is true, yet no one has a reason to say it"
+     }
+    ]
+   },
+   "materials": "some small boxes or envelopes, or pencil and paper",
+   "setup": "take a few small boxes or envelopes (or draw them); this time: {k}",
+   "ask": "the rule: everybody calls what is in their own box “beetle”; nobody may ever look into another box | write a short talk between the owners with the word “beetle”; for example: {w} | does the talk work? what do the others learn about the thing in the box? | compare: {x} | now open all the boxes; which sentences would people take back? | write in one sentence: what does the word “beetle” do in this game, if it does not name the thing in the box? | now think about it: how is the word “tired” different? what do others see, hear and do when you are tired?",
+   "watch": [
+    {
+     "see": "you think: “So feelings do not exist”",
+     "means": "that is not what the picture says; there may well be something in each box",
+     "next": "it says: the word does not get its meaning from there alone"
+    },
+    {
+     "see": "you say: “I would describe my beetle”",
+     "means": "in the game this is allowed only with words that all share",
+     "next": "then the word would no longer be private"
+    },
+    {
+     "see": "you find the game silly",
+     "means": "it is meant to be odd",
+     "next": "the question is whether our words for feelings work like that; Wittgenstein says no"
+    },
+    {
+     "see": "for “tired” nothing occurs to you",
+     "means": "yawning, lying down, “go to bed early today”",
+     "next": "with all this one learned the word"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "really-private",
+   "can": "private",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "a diary in letters that you made up yourself",
+      "h": "by comparing how often each sign comes up, or if you give the key",
+      "o": "it is secret, not private in Wittgenstein's sense"
+     },
+     {
+      "l": "a word that you have only for yourself, for the smell before the rain",
+      "h": "you could take somebody out with you and say it then",
+      "o": "it can be learned, because the smell is there for others too"
+     },
+     {
+      "l": "a word for how your stomach feels before a test",
+      "h": "you can say when it comes, and what you do then: walk up and down, go quiet",
+      "o": "it can be learned, because it hangs together with things that show"
+     },
+     {
+      "l": "the sign “S” for an inner something that has no cause, no sign and no description",
+      "h": "no way is to be found",
+      "o": "this is the case that the argument is about"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the language: {l}",
+   "ask": "could somebody else learn it, if you wanted them to? write how | compare: {h} | suppose that you use the word wrongly one day; who or what could show it? | write your verdict: secret, or really private? compare: {o} | now the objection: somebody has lived quite alone from birth and makes notches and signs for berries; could these signs be wrong? what could show it? | write the best sentence for Wittgenstein and the best one against him",
+   "watch": [
+    {
+     "see": "you call everything private that you have not told",
+     "means": "not told is not the same as cannot be told",
+     "next": "ask: could one learn it if you helped?"
+    },
+    {
+     "see": "you say: “My memory would show it”",
+     "means": "then the memory is witness and judge at once",
+     "next": "look for something besides the memory"
+    },
+    {
+     "see": "the one alone on the island seems to break the argument",
+     "means": "many have raised this",
+     "next": "berries and notches lie outside the head; others could learn the signs, too; whether that is enough is argued"
+    },
+    {
+     "see": "you want to know who is right in the end",
+     "means": "philosophers still disagree",
+     "next": "say which step convinces you least, and why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how a word is explained by pointing": "ostensive-definition",
+  "rules in general, plus and quus": "rule-following-and-meaning",
+  "how one knows what others feel": "left out",
+  "whether the argument works": "open; not scored"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/private-language/",
+  "https://iep.utm.edu/wittgens/",
+  "https://en.wikipedia.org/wiki/Private_language_argument"
+ ],
+ "lines": {
+  "g1.r1": "They see the same mailbox and know how the word is used.",
+  "g1.r2": "The others see how he goes at it.",
+  "g1.r3": "Somebody in the class may know that it is Canberra.",
+  "g1.r4": "Her sister knows the word as well and objects.",
+  "g1.r5": "A secret writing can be worked out. So it is not private in the sense meant here.",
+  "g1.r6": "He sees the bird too.",
+  "g1.r7": "It can be heard by all.",
+  "g1.r8": "Nervousness shows, so his sister can speak of it too.",
+  "g1.r9": "Tiredness, too, has its signs.",
+  "g1.r10": "Anyone can hold a ruler to it.",
+  "g1.r11": "She knows how people use it.",
+  "g1.r12": "The friend has learned them too.",
+  "g1.r13": "The counter does not depend on what she believes.",
+  "g1.r14": "He can lay the feather beside the drawing.",
+  "g1.r15": "He can pour the water out cup by cup and count.",
+  "g1.r16": "The calculator shows 102.",
+  "g1.r17": "The needle shows the direction, whatever he thinks.",
+  "g1.r18": "The door settles it.",
+  "g1.r19": "She can count the marks.",
+  "g1.r20": "He can hold one against the other.",
+  "g1.r21": "She only has to put her hand outside.",
+  "g1.r22": "The timer does not go by her feeling.",
+  "g1.r23": "He can set them side by side.",
+  "g1.r24": "The sign says where it comes from.",
+  "g1.r25": "Nothing but his impression says that it is the same. This is the case in the diary.",
+  "g1.r26": "“Seems” is all there is here.",
+  "g1.r27": "She has only the word that she gives herself.",
+  "g1.r28": "Without a sort one does not even know what “the same” would mean.",
+  "g1.r29": "She asks the same witness twice.",
+  "g1.r30": "The calendar shows only that he wrote “S,” not that it was right.",
+  "g1.r31": "The table is itself only remembered. It cannot test the memory.",
+  "g1.r32": "If all counts as right, nothing can be wrong.",
+  "g1.r33": "To be sure is not yet to be right. And nothing could show the difference.",
+  "g1.r34": "If nobody could ever learn it, nobody could correct it.",
+  "g1.r35": "The promise does not help. Whether he keeps it, only his impression says.",
+  "g1.r36": "What she compares it with is itself only an impression.",
+  "g1": "Suppose that the person is wrong. How could it come to light? Tap one. Then tap the check mark.",
+  "g1.o": "others could notice it",
+  "g1.t": "alone, but by something outside one’s memory",
+  "g1.n": "by nothing: what seems right to them is all there is",
+  "g2.r1": "This is the heart of it.",
+  "g2.r2": "Otherwise thinking and following would be one and the same.",
+  "g2.r3": "This is where the argument ends up.",
+  "g2.r4": "So they are not private in the sense meant here.",
+  "g2.r5": "A place for the sign in a language is missing.",
+  "g2.r6": "But then it does not serve as the name of what is in the box.",
+  "g2.r7": "It is like buying a second copy of the same newspaper to check the first.",
+  "g2.r8": "Naming needs a place in a language for the new word.",
+  "g2.r9": "In the case of “S” they cannot.",
+  "g2.r10": "He is the only judge, and he goes by his impression.",
+  "g2.r11": "That is the conclusion in one sentence.",
+  "g2.r12": "The beetle in the box is told against this thought.",
+  "g2.r13": "Then nobody could learn or correct the word.",
+  "g2.r14": "Paying attention does not make a rule.",
+  "g2.r15": "If one cannot be wrong, one cannot be right either.",
+  "g2.r16": "On this picture language begins as something private.",
+  "g2.r17": "This picture of naming is what is under attack.",
+  "g2.r18": "“This one is called S” already takes much for granted.",
+  "g2.r19": "There one finds only a further impression.",
+  "g2.r20": "Just this is said to be impossible.",
+  "g2.r21": "What “in the same way” means here remains open.",
+  "g2.r22": "A question of good manners, not of this argument.",
+  "g2.r23": "One finds that out by watching children.",
+  "g2.r24": "Nothing about words is said here.",
+  "g2.r25": "That may be so. The argument is about words with a meaning.",
+  "g2.r26": "A piece of advice, and perhaps a good one.",
+  "g2.r27": "It is about how much one can remember, not about what words mean.",
+  "g2.r28": "One could count this in a dictionary.",
+  "g2.r29": "They share it. How often this happens is a question for research.",
+  "g2.r30": "One would have to test it with many people.",
+  "g2.r31": "A question for people who break codes.",
+  "g2.r32": "The argument does not dispute this and does not need it.",
+  "g2": "What does this sentence have to do with the argument about private language? Tap one. Then tap the check mark.",
+  "g2.s": "the argument says so",
+  "g2.d": "the argument is against this",
+  "g2.o": "the argument says nothing about it"
+ }
+}

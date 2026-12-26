@@ -19,52 +19,76 @@ status: draft
 # Musical Texture: Polyphonic
 
 ## Core Idea
-Polyphonic texture occurs when two or more independent melodies are played or sung at the same time. Unlike homophonic texture where one melody dominates, in polyphonic music each voice has its own equally important melodic line. Rounds are a simple example; the fugues of J.S. Bach are the most famous complex examples.
+Polyphony means that two or more tunes sound at once, and each could be sung alone. In a round, the voices sing one tune with different starts. They can also have quite different tunes that fit together. A tune with chords is something else. The Aka in Central Africa, choirs in Georgia and composers such as Bach all have their own polyphony.
 
 ## How It's Best Learned
-Start by singing a round and noticing that each group has its own melody happening simultaneously. Listen to a Bach fugue and try to follow one voice throughout while hearing the others. Compare the same piece listened to once focusing on the top voice and once focusing on the bottom voice.
+1. Make a table with three rows for voices and six columns for measures.
+2. A round has the lines “A B C.” Voice 1 begins in measure 1, voice 2 in measure 2 and voice 3 in measure 3.
+3. Fill in the boxes.
+4. Read down column 3: “C B A.” These are three different lines at once.
+5. With two partners, hum it with a round that you all know, one line each at first.
+6. In a recording, follow the lowest voice for a minute. Then start again with the highest.
+7. Alone, hum one line while a phone plays another softly.
+
+Keep the volume low enough to talk over. Nobody has to shout to be heard.
 
 ## Common Misconceptions
-- Thinking polyphonic means loud or many instruments; it specifically means multiple independent melodic lines.
-- Believing polyphonic music sounds chaotic; well-written polyphony has carefully coordinated voices.
-- Assuming polyphonic music is only found in classical tradition; African drumming, jazz improvisation, and many other traditions feature polyphonic textures.
+- “Many people singing is polyphony.” A hundred people on one tune are one line.
+- “It has to be loud or fast.” Two soft voices are enough.
+- You may think “It is chaos.” The lines are made to fit, so follow one at a time.
+- “It belongs to old European music.” The Aka sing in four parts that everybody knows, and in Georgia each region has its own way.
+- “There is none in pop.” Now and then two tunes of a song are laid over each other in the last chorus.
 
 ## Questions
 
 ```yaml
-- question: "What is polyphonic texture?"
+- question: "Which one is polyphony?"
   type: multiple-choice
-  options: ["Many musicians playing different instruments", "Two or more independent melodic lines played simultaneously, each with equal importance", "One melody with a loud accompaniment", "Playing the same melody on different instruments"]
-  answer: 1
-  explanation: "Polyphonic texture has two or more independent, equally important melodic lines played together. Bach's fugues and canons are classic examples."
+  options: ["A hundred people sing one tune", "A singer is accompanied by guitar chords", "Two different tunes are sung at once", "A very loud drum"]
+  answer: 2
+  explanation: "Two tunes sound together, and each could stand alone. Neither the number of people nor loudness decides."
 
 - question: "In polyphonic music, one voice is clearly the main melody while others provide accompaniment."
   type: true-false
   answer: false
-  explanation: "In true polyphonic texture, all voices are equally important and independent. If one voice is clearly main (with others as accompaniment), it's homophonic, not polyphonic."
+  explanation: "In polyphony each voice has a tune of its own. If one voice leads and the others only accompany it, school calls that homophony."
 
-- question: "What technique is often used to create polyphonic texture?"
+- question: "A round has the lines A B C D. Voice 2 begins one measure after voice 1. What does voice 2 sing in measure 3?"
   type: multiple-choice
-  options: ["Layering different instruments", "Using counterpoint (weaving independent melodies together following strict rules so they harmonize)", "Playing the same melody twice", "Making some voices louder than others"]
+  options: ["A", "B", "C", "D"]
   answer: 1
-  explanation: "Counterpoint is the art of combining independent melodies that work together harmonically while remaining distinct and interesting as individual lines."
+  explanation: "Voice 2 begins with A in measure 2, so B comes in measure 3. Voice 1 is at C by then."
 
-- question: "Polyphonic texture is common in pop music and popular songs."
+- question: "If two singers hold different tunes at the same time, that can be polyphony, in a pop song as well."
   type: true-false
-  answer: false
-  explanation: "Polyphonic texture is more common in classical music (Bach fugues, canons) and some other genres. Pop typically uses homophonic texture with one clear melody."
+  answer: true
+  explanation: "What counts is what the voices do, not the kind of music."
 
-- question: "Listen to a piece with polyphonic texture (such as a Bach fugue or an Example of a canon/round). Describe how the independent melodies work together. Can you follow one line while hearing the others?"
+- question: "A round has the lines A B C, and three voices begin one measure apart. What sounds in measure 3?"
   type: short-answer
-  answer: "Example: In a Bach fugue, a main melodic subject is introduced, then a second voice enters with a different but related melody, then a third and fourth voice enter. Each voice is interesting and independent, but they weave together following harmonic rules. It takes practice to follow one line while hearing the others, but recognizing how they fit together is rewarding."
-  explanation: "A good answer shows an attempt to follow multiple independent lines, recognizes that they are different yet coordinated, and shows engagement with the complexity."
+  answer: "Lines C, B and A at once: voice 1 sings C, voice 2 sings B and voice 3 sings A."
+  explanation: "Make a table with a row for each voice and move each row by one box."
 
 ```
 
 ## Explainer
 
-**Polyphonic texture** is the most complex type of texture, featuring two or more independent melodic lines played at the same time, with each line being equally important and interesting. Unlike homophonic texture (where accompaniment supports a main melody), in polyphonic texture, every voice is a melody that deserves attention. The complexity is that all these independent melodies must work together harmonically—they can't clash, and they must support each other.
+Texture means how many layers sound and what they do. In polyphony, two or more tunes go their own ways at the same time.
 
-**Counterpoint** is the compositional technique used to create polyphonic texture. The word "counterpoint" literally means "point against point"—melody against melody. When composing in counterpoint, a composer follows specific rules to ensure that the independent melodies fit together harmonically while remaining distinct and interesting. **Fugues** and **canons** are classic polyphonic forms. In a canon, a melody is introduced, and then other voices enter with the same melody slightly later (like "Row, Row, Row Your Boat"). In a fugue, different voices introduce a subject (main theme) one at a time and weave together in increasingly complex ways.
+Here is one example, a round in three lines.
 
-Polyphonic texture is challenging to listen to because your ear wants to follow one melody and ignore others, but learning to hear polyphonic music trains you to listen more actively and carefully. The reward is discovering the incredible intricacy and sophistication of pieces like Bach's fugues, where multiple melodies interact as equals, creating something more beautiful and complex than any single melody could be alone.
+Line 1: C E G E
+Line 2: E G C G
+Line 3: C C G C
+
+Three voices begin one measure apart. Make a table with a row for each voice. In measure 3, voice 1 sings line 3, voice 2 sings line 2 and voice 3 sings line 1.
+
+Now read across the voices, beat by beat. Beat 1 is “C, E, C.” Beat 2 is “C, G, E.” Beat 3 is “G, C, G.” Beat 4 is “C, G, E.” Every beat holds only notes of C, E and G. That is why it fits.
+
+When voices take up the same tune in turn, it is called imitation. A round and a canon work this way. In a fugue, a theme goes through the voices.
+
+The voices can also have different tunes. These are easy to tell apart when one goes up and the other down, which is called contrary motion. The art of joining lines is called counterpoint.
+
+People make polyphony in many places. The Aka in the southwest of the Central African Republic sing in four parts that everybody knows, handed on by singing. In Georgia, some regions sing over a held bass. In the west of the country, three lines are partly made up on the spot.
+
+To listen, follow one voice, and then start again with another. Nobody hears all of them at once at first. Many pieces go from one texture to another.

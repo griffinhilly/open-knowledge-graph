@@ -1,0 +1,196 @@
+{
+ "title": "Logical fallacies",
+ "intro": "You are learning to spot steps in an argument that look like support but are not.",
+ "errors": {
+  "slip-as-s": {
+   "means": "A sentence about something later can look like a slippery slope.",
+   "next": "Look for the links. Are they shown, or only said?"
+  },
+  "slip-as-f": {
+   "means": "A person named in it can make it look like a wrong authority.",
+   "next": "Ask whether this is the field that the person works in. Is the person given as the reason at all?"
+  },
+  "slip-as-p": {
+   "means": "Two things that follow each other can look like after, so because.",
+   "next": "Check whether the order in time is the only reason given."
+  },
+  "slip-as-n": {
+   "means": "It sounds sensible, or you agree with it, so you let it pass.",
+   "next": "Cover the conclusion. What do the other words really show?"
+  },
+  "beside-the-point": {
+   "means": "A person, a crowd or a famous name can sound certain.",
+   "next": "Ask whether this would make the claim likelier if nobody famous had said it."
+  },
+  "a-jump": {
+   "means": "This speaks of the matter itself but jumps to a disaster, a rule or a cause.",
+   "next": "Look between the reason and the end. What is missing there?"
+  }
+ },
+ "tasks": {
+  "which-slip-is-it": {
+   "title": "Which slip is it?",
+   "about": "This checks that you can name a slip, or see that there is none."
+  },
+  "same-end-better-road": {
+   "title": "A better road",
+   "about": "This checks that you can find an argument that really supports the same conclusion."
+  },
+  "mend-three": {
+   "title": "Mend three slips",
+   "materials": "paper and pencil",
+   "setup": "Three made-up arguments, each with a slip:\n1 “{a}”\n2 “{b}”\n3 “{c}”",
+   "say": "Copy the three, and leave three empty lines under each.\nBeside each, write the name of the slip: slippery slope, wrong authority, or after, so because.\nUnder it, write one sentence that begins “Nothing here shows that …”\nNow keep the conclusion and write a better reason for it. You may invent a count, a test or a real expert.\nCheck three marks:\nYour sentence says what is missing, not that the person is silly.\nThe new reason speaks about the matter itself.\nThe conclusion is still the same.\nIf one conclusion is hard to support, write “maybe” in front of it.",
+   "watch": [
+    {
+     "see": "If you want to write “so it is wrong” under one of them.",
+     "means": "A slip shows only that this argument does not carry it.",
+     "next": "Write “not shown” instead."
+    },
+    {
+     "see": "If your new reason is again what somebody thinks.",
+     "means": "That works only if this person knows the field.",
+     "next": "Invent something that one can count or try out."
+    },
+    {
+     "see": "If two names seem to fit one line.",
+     "means": "Arguments can slip twice.",
+     "next": "Write both, and say for each what is missing."
+    },
+    {
+     "see": "If all three were easy.",
+     "means": "Short lines show their slips quickly.",
+     "next": "Write one of your own that would fool a friend."
+    }
+   ]
+  },
+  "search-your-own-draft": {
+   "title": "Check your own draft",
+   "materials": "{t}, a colored pencil and paper",
+   "setup": "Take {t}.",
+   "say": "Underline each sentence that wants to prove something.\nBeside each, write what it leans on: a chain, a person, an order in time, or something counted or tried.\nFor a chain: is each link shown?\nFor a person: is this their field?\nFor an order in time: is there more than “after”?\nPut a cross where the answer is no.\nChoose one cross and write the sentence anew. Show the link, find a better witness or say less.\nCheck two marks:\nEvery cross has a reason beside it.\nThe new sentence claims no more than you can show.",
+   "watch": [
+    {
+     "see": "If you find no cross.",
+     "means": "You wrote carefully, or you like your own reasons.",
+     "next": "Read it as somebody who thinks the opposite."
+    },
+    {
+     "see": "If you find a cross on nearly every line.",
+     "means": "First drafts often look like that.",
+     "next": "Mend the one that your point needs most."
+    },
+    {
+     "see": "If the mended sentence is smaller.",
+     "means": "A small claim that stands is worth more than a large one that falls.",
+     "next": "Keep it, and see whether the text still works."
+    },
+    {
+     "see": "If you want to cut the person you quoted.",
+     "means": "A witness is no slip if it is their field.",
+     "next": "Keep the person and say in a few words what they know about it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "slip": "Which slip is in this argument, if any? Tap one. Then tap the check mark.",
+  "slip.s": "it goes from a small step to a bad end and shows no link between",
+  "slip.f": "the person quoted has no special knowledge of this matter",
+  "slip.p": "one thing came after the other, and that is all that is given",
+  "slip.n": "the reason given does support what is said",
+  "slip.s1": "Between one dog and a herd of cows there is no link at all.",
+  "slip.s2": "Nothing says how a pencil leads to a house guest.",
+  "slip.s3": "Ten more minutes of break do not lead by themselves to no lessons.",
+  "slip.s4": "One missed day is stretched to a whole life without a reason.",
+  "slip.s5": "Nobody shows why others would follow with ever wilder colors.",
+  "slip.s6": "The jump from one test to a lost skill is only claimed.",
+  "slip.s7": "One tree takes a small spot; how the rest would go is not said.",
+  "slip.s8": "The steps from one fine to empty shelves are missing.",
+  "slip.f1": "Playing the violin teaches nothing about tents.",
+  "slip.f2": "A crane driver may be right, but his work does not make him a witness for poems.",
+  "slip.f3": "Being good at swimming does not make somebody an expert on bees.",
+  "slip.f4": "To judge a coin you would ask somebody who studies coins.",
+  "slip.f5": "Fame from the kitchen does not help in judging a bridge.",
+  "slip.f6": "A prize for novels is no proof of knowledge about owls.",
+  "slip.f7": "Only a test of the water could tell; painting signs does not.",
+  "slip.f8": "A mayor is not asked about the history of words; a dictionary would help more.",
+  "slip.p1": "The win came after the socks went on; nothing else ties them.",
+  "slip.p2": "The leak came later, and that is all we hear.",
+  "slip.p3": "Tomatoes turn red in any case at that time; no bed without songs was watched.",
+  "slip.p4": "Two events in a row are not yet cause and effect.",
+  "slip.p5": "The order is given, but nothing shows that the apple did anything.",
+  "slip.p6": "Rain falls on days after all sorts of things.",
+  "slip.p7": "Something else may have changed in that year; only the order is given.",
+  "slip.p8": "Two days lie between them, and nothing else is reported.",
+  "slip.n1": "Each link is named, and the end is no larger than the links.",
+  "slip.n2": "This is her own field, so her word counts here.",
+  "slip.n3": "It was tried again and again, not just seen once afterward.",
+  "slip.n4": "It is one plain step, and it has happened before.",
+  "slip.n5": "The vet knows this field and has looked.",
+  "slip.n6": "The person quoted knows clocks and has seen this one.",
+  "slip.n7": "Beds with and without are compared, not only before and after.",
+  "slip.n8": "The step to “more will ask” has happened before, and the end is not a disaster.",
+  "slip.n9": "The signs that fell have something in common that could explain it, and the claim is careful.",
+  "road.i1": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i1.why": "Earlier tests speak about this very water.",
+  "road.i2": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i2.why": "Somebody who knows bells has looked at this one.",
+  "road.i3": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i3.why": "A count of walkers shows who would use the stop.",
+  "road.i4": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i4.why": "Pots with and without were compared.",
+  "road.i5": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i5.why": "The trial compared people who did it with people who did not.",
+  "road.i6": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i6.why": "Two numbers settle it.",
+  "road.i7": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i7.why": "The accidents and the dark belong to the very question.",
+  "road.i8": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i8.why": "Paper that did not yet exist cannot have been written on.",
+  "road.i9": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i9.why": "The count shows on which day more can come.",
+  "road.i10": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i10.why": "The cause was taken away, and the effect went with it.",
+  "road.i11": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i11.why": "Two cases of the very harm we want to avoid were seen.",
+  "road.i12": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i12.why": "The words of the poem itself speak for it.",
+  "road.i13": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i13.why": "The rings show that they were the same birds.",
+  "road.i14": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i14.why": "The minutes show how little is left for eating.",
+  "road.i15": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i15.why": "The two weights can be compared.",
+  "road.i16": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i16.why": "These are things that a lid would have stopped.",
+  "road.i17": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i17.why": "Three maps against one speak about the river itself.",
+  "road.i18": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i18.why": "The shots show how he plays.",
+  "road.i19": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i19.why": "People who stand and wait show that there is a need.",
+  "road.i20": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i20.why": "It was tried many times under the very condition.",
+  "road.i21": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i21.why": "A rule that prevents no known harm is hard to defend.",
+  "road.i22": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i22.why": "The notes show what the extra time is worth.",
+  "road.i23": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i23.why": "The nests lie where people would step.",
+  "road.i24": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i24.why": "Made-up words shared by both are a trace of one writer.",
+  "road.i25": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i25.why": "Those who ate them have said what is wrong.",
+  "road.i26": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i26.why": "The loss shows how often it has to be set.",
+  "road.i27": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i27.why": "The count shows that people do forget.",
+  "road.i28": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i28.why": "Guests in the test met the very problem.",
+  "road.i29": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i29.why": "The timetable shows that the two just miss each other.",
+  "road.i30": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i30.why": "The degrees say what the garden does for the rooms."
+ }
+}

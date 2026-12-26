@@ -1,0 +1,902 @@
+{
+ "topic": "context-dependence-utterance",
+ "learner": "self",
+ "understand": {
+  "q": "how can one and the same sentence claim different things in different situations?",
+  "three": "three things that the situation supplies: a yardstick (tall for whom?), a range (everybody in which group?), a missing piece (ready for what?)",
+  "rule": "the word keeps its meaning; what changes is what is claimed with the sentence",
+  "clash": "so a contradiction can be only seeming: both may be right; but not always: one clock, one moment, one sense, and one of the two is wrong",
+  "no": "it does not follow that everything depends on the speaker: 8 times 7 is 56 for everybody",
+  "cure": "a cure for quarrels: ask “compared with what?”, “among whom?”, “for what?”",
+  "twin": "words like I, here and now are for indexicals-context-sensitivity; hints are for grice-conversational-implicature"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "names what the situation must supply"
+  },
+  "clash": {
+   "claim": "explain",
+   "does": "tells seeming contradictions from real ones"
+  },
+  "stretch": {
+   "claim": "produce",
+   "does": "shows how one word asks for different things"
+  },
+  "doctor": {
+   "claim": "transfer",
+   "does": "mends a quarrel by naming what was left open"
+  }
+ },
+ "errors": {
+  "misses-a-yardstick": {
+   "looks": "looks for a yardstick",
+   "suggests": "much is a matter of more and less",
+   "next": "ask: can one say “very” before the word?"
+  },
+  "misses-a-range": {
+   "looks": "looks for a range",
+   "suggests": "one could always ask: which ones?",
+   "next": "ask: does the word count or gather things: all, none, three?"
+  },
+  "misses-a-piece": {
+   "looks": "looks for a missing piece",
+   "suggests": "something is missing in each of these sentences",
+   "next": "ask: is it a second thing, or a measure, or a group?"
+  },
+  "sees-two-yardsticks": {
+   "looks": "sees two yardsticks",
+   "suggests": "the two speakers are of different kinds",
+   "next": "look for the word of more and less; is there one?"
+  },
+  "sees-two-subjects": {
+   "looks": "sees two subjects",
+   "suggests": "it would be nice if both were right",
+   "next": "ask: do they point to the same thing?"
+  },
+  "sees-a-real-clash": {
+   "looks": "sees a real contradiction",
+   "suggests": "the one says yes and the other says no",
+   "next": "ask each: compared with what? among whom? for what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-open",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "opn",
+    "groups": {
+     "m": "a yardstick: compared with what?",
+     "r": "a range: among which things or people?",
+     "p": "a missing piece: for what, from what, which?"
+    },
+    "items": [
+     {
+      "t": "“Kai is TALL.”",
+      "g": "m",
+      "w": "r1",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The coffee is HOT.”",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“That was an EXPENSIVE pencil.”",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The elephant is SMALL.”",
+      "g": "m",
+      "w": "r4",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“Grandma is YOUNG.”",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“It is a LONG way to the lake.”",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The river is DEEP at this spot.”",
+      "g": "m",
+      "w": "r7",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“We had a WARM winter.”",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“My suitcase is HEAVY.”",
+      "g": "m",
+      "w": "r9",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“Mr. Roy is RICH.”",
+      "g": "m",
+      "w": "r10",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The library was LOUD today.”",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "r": "misses-a-range",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“EVERYBODY has a partner now.”",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“There is NOTHING in the fridge.”",
+      "g": "r",
+      "w": "r13",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“ALL the lights are off.”",
+      "g": "r",
+      "w": "r14",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“NOBODY speaks Finnish.”",
+      "g": "r",
+      "w": "r15",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“We have eaten EVERYTHING.”",
+      "g": "r",
+      "w": "r16",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The ONLY doctor is on vacation.”",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“I have looked EVERYWHERE.”",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“MOST were against it.”",
+      "g": "r",
+      "w": "r19",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“She knows EVERY tree.”",
+      "g": "r",
+      "w": "r20",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“There are THREE left.”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“The room is EMPTY.”",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "m": "misses-a-yardstick",
+       "p": "misses-a-piece"
+      }
+     },
+     {
+      "t": "“Lena is READY.”",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“The shop is on the LEFT.”",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Omar has FINISHED.”",
+      "g": "p",
+      "w": "r25",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“This rope is STRONG ENOUGH.”",
+      "g": "p",
+      "w": "r26",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Mia lives NEXT DOOR.”",
+      "g": "p",
+      "w": "r27",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Ben has ARRIVED.”",
+      "g": "p",
+      "w": "r28",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“This key is the WRONG one.”",
+      "g": "p",
+      "w": "r29",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Tess is a FAN.”",
+      "g": "p",
+      "w": "r30",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“The two boxes are DIFFERENT.”",
+      "g": "p",
+      "w": "r31",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Ina is a MEMBER now.”",
+      "g": "p",
+      "w": "r32",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     },
+     {
+      "t": "“Ravi was INVITED too.”",
+      "g": "p",
+      "w": "r33",
+      "e": {
+       "m": "misses-a-yardstick",
+       "r": "misses-a-range"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-voices-one-question",
+   "can": "clash",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cla",
+    "groups": {
+     "y": "no: they use different yardsticks",
+     "g": "no: they speak about different things or groups",
+     "c": "yes: one of them must be mistaken"
+    },
+    "items": [
+     {
+      "t": "Coach of the big team: “Jo is short.” Jo's little sister: “Jo is tall!”",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "Ada from Finland: “It is warm today.” Ravi from Chennai: “It is cold today.” They stand in the same yard.",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "The mover: “This box is light.” Grandpa: “It is heavy!”",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "A geologist: “This mountain is young, only ten million years.” The hiker: “This mountain is old.”",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "A collector: “This stamp is cheap.” Kim, with her pocket money: “This stamp is dear.” They look at the same stamp.",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "A pilot: “It is a short trip to Rome.” A cyclist: “It is a long trip to Rome.” Both start in Bologna.",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "The bat scientist: “This is a large bat.” The visitor: “What a small animal!”",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "A chess master: “That was an easy puzzle.” A beginner: “That was a hard puzzle.”",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "The conductor: “The flute was too loud.” Grandpa, who is hard of hearing: “It was too quiet.”",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "A town planner: “Our town is small.” The farmer's boy: “The town is huge.”",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "The snail keeper: “Look how fast she is today!” His brother: “She is slow.”",
+      "g": "y",
+      "w": "r11",
+      "e": {
+       "g": "sees-two-subjects",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "Mia, in the kitchen, about her family: “Everybody is here.” Leo, on the phone from school: “Not everybody is here, two are missing.”",
+      "g": "g",
+      "w": "r12",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“The bank is closed,” says the clerk. “You can always sit on the bank,” says the angler.",
+      "g": "g",
+      "w": "r13",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“The game was great,” says Ina about the soccer. “The game was dull,” says Tom about the chess.",
+      "g": "g",
+      "w": "r14",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“Lee is a girl,” says Kim about her neighbor. “Lee is a boy,” says Max about the pupil next to him.",
+      "g": "g",
+      "w": "r15",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“The bag is empty,” says Ben, who is looking for food. “It is full of books!” says Rosa.",
+      "g": "g",
+      "w": "r16",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“The door is open,” calls Nia from the front. “It is shut,” calls Omar from the back.",
+      "g": "g",
+      "w": "r17",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“I am ready,” says Lu and means for bed. “You are not ready,” says Dad and means for tomorrow's test.",
+      "g": "g",
+      "w": "r18",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“All have passed,” says the teacher of class A. “Not all have passed,” says the teacher of class B.",
+      "g": "g",
+      "w": "r19",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“Dinner is at six,” it says at the hotel. “Dinner is at eight,” it says at the hostel.",
+      "g": "g",
+      "w": "r20",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“She has won!” cries Ada and looks at lane 2. “She has lost,” says Ivo and looks at lane 5.",
+      "g": "g",
+      "w": "r21",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "“It is raining,” writes Ana from Lima. “It is not raining,” writes Sol from Cairo.",
+      "g": "g",
+      "w": "r22",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "c": "sees-a-real-clash"
+      }
+     },
+     {
+      "t": "Two friends before the same clock: “It has stopped.” “I can see it running!”",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“Our bus left at 8:10.” “Our bus left at 8:20.” Both rode in it.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "Ada: “There are two eggs in this nest.” Leo, beside her: “Three, look again.”",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“Kim was born in May.” “In June, I was at the hospital!” They mean the same Kim.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "Pia points to a bird: “It is a robin.” Ira points to the same bird: “It is a finch.”",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“Bolivia has a coast.” “Bolivia has no coast.” Both speak of the country today.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“At nine last night the key was in the blue coat.” “At nine it was on the hook.” There is only one key.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“Eight times seven is 54.” “It is 56.”",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“When Dad called this morning, he was at the airport.” “On the train, you mean.” He called only once.",
+      "g": "c",
+      "w": "r31",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "Two who have watched the same film scene: “She cut the red wire first.” “She cut the blue one first.”",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     },
+     {
+      "t": "“Tess is twelve,” says her uncle. “Tess turned thirteen last week,” says her aunt.",
+      "g": "c",
+      "w": "r33",
+      "e": {
+       "y": "sees-two-yardsticks",
+       "g": "sees-two-subjects"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stretch-the-word",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "“tall”",
+      "x": "kindergarten: 4 feet\nvolleyball team: more than 6 feet\nskyscrapers: more than 600 feet"
+     },
+     {
+      "w": "“everybody”",
+      "x": "at supper: 4 people\nat the school party: 300\nin a law: all in the country"
+     },
+     {
+      "w": "“near”",
+      "x": "for an ant: a hand's breadth\non foot: a few blocks\nfor astronomers: some light-years"
+     },
+     {
+      "w": "“clean”",
+      "x": "a football shirt: no lumps of mud\na plate: no crumbs\nan operating room: no germs"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a word: {w}",
+   "ask": "find three situations in which the word asks for something quite different | write for each what must be the case for the word to fit | compare: {x} | now write one sentence with the word; let it be true in one situation and false in another; the thing stays the same | has the word changed its meaning, or is something else at work? write what stays the same in all three | how would you explain the word to somebody who is learning English?",
+   "watch": [
+    {
+     "see": "all three situations ask for the same",
+     "means": "they lie too close together",
+     "next": "choose one that is tiny and one that is huge"
+    },
+    {
+     "see": "you say that the word means nothing fixed",
+     "means": "something stays: “tall” is always about height",
+     "next": "write the fixed part in one sentence"
+    },
+    {
+     "see": "you find no sentence that tips over",
+     "means": "let one thing stand in two places",
+     "next": "put a pony among dogs and then among horses"
+    },
+    {
+     "see": "it is hard to give a clear limit",
+     "means": "many words have none",
+     "next": "write one sure yes, one sure no and one that you cannot decide"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-quarrel-doctor",
+   "can": "doctor",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“You said the hike was short!” “It was short!”",
+      "x": "yardstick: for whom, for which day?",
+      "y": "“It is two hours on foot. I find this short.”"
+     },
+     {
+      "q": "“You said that nothing was left!” “Nothing was left!” In the fridge is half a lemon.",
+      "x": "range: nothing for supper, or nothing at all?",
+      "y": "“There is only half a lemon left.”"
+     },
+     {
+      "q": "“You said you were ready!” “I was ready!” The shoes are still off.",
+      "x": "missing piece: ready for what?",
+      "y": "“I have packed. I still need my shoes.”"
+     },
+     {
+      "q": "“You said that everybody was allowed to go!” “Not everybody, of course!”",
+      "x": "range: everybody in the class, or everybody in the family?",
+      "y": "“Everybody in my class who is over ten.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a quarrel: {q}",
+   "ask": "is it about a yardstick, a range or a missing piece? | write what each of the two had in mind | compare: {x} | write one sentence that would have prevented the quarrel | compare: {y} | whose task was it to be clearer: the speaker's or the listener's? write one reason for each | think of a misunderstanding of your own; which kind was it?",
+   "watch": [
+    {
+     "see": "one of the two really is wrong",
+     "means": "then there is a clash after all",
+     "next": "ask if they had the same thing in mind"
+    },
+    {
+     "see": "your clear sentence is very long",
+     "means": "nobody talks like that all day",
+     "next": "keep only the piece that was missing"
+    },
+    {
+     "see": "the example from your own life still hurts",
+     "means": "choose a small one",
+     "next": "take a mix-up about a time or a place"
+    },
+    {
+     "see": "you think that one should always say everything",
+     "means": "try it for a minute",
+     "next": "write “Everybody is here” with nothing left open; how long does it get?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "I, here, now, today": "indexicals-context-sensitivity",
+  "whether the filling is part of what is said": "pragmatics-semantics-boundary",
+  "taste (“Olives are good”)": "left out: whether both can be right there is contested"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/pragmatics/",
+  "https://plato.stanford.edu/entries/indexicals/"
+ ],
+ "lines": {
+  "opn": "one word is in capitals. What must the situation supply before you know what is claimed?",
+  "opn.m": "the word speaks of more or less, and one needs to know what it is measured by",
+  "opn.r": "the word speaks of all, none or some, and one needs to know out of which group",
+  "opn.p": "the word points to a second thing that is not named",
+  "opn.r1": "tall for a six-year-old or for a basketball player?",
+  "opn.r2": "hot enough to drink, or hot enough to burn yourself?",
+  "opn.r3": "a dollar more is a lot for a pencil and nothing for a car",
+  "opn.r4": "small among elephants is still huge beside a dog",
+  "opn.r5": "young among grandmothers",
+  "opn.r6": "long on foot and short by car",
+  "opn.r7": "deep for a duck or for a ship?",
+  "opn.r8": "warm for a winter is cool for a summer",
+  "opn.r9": "heavy for a child is light for a mover",
+  "opn.r10": "rich in this village, or rich among the kings of oil?",
+  "opn.r11": "loud for a library is quiet for a gym",
+  "opn.r12": "everybody in the dance class, not in the world",
+  "opn.r13": "there are shelves and air in it; the range is food",
+  "opn.r14": "all in this house, not in the whole town",
+  "opn.r15": "nobody in our group; in Finland it is otherwise",
+  "opn.r16": "everything that was served",
+  "opn.r17": "the only one on the island",
+  "opn.r18": "everywhere in the apartment, not on the moon",
+  "opn.r19": "most of those who voted",
+  "opn.r20": "every one in the park",
+  "opn.r21": "three of the cookies, of the tickets, of the players?",
+  "opn.r22": "empty of people, or empty of furniture?",
+  "opn.r23": "ready for the test, for the trip, for bed?",
+  "opn.r24": "Left, seen from where?",
+  "opn.r25": "finished what: eating, reading, painting?",
+  "opn.r26": "enough for what: a swing or a truck?",
+  "opn.r27": "Next door to whom?",
+  "opn.r28": "arrived where?",
+  "opn.r29": "wrong for which door?",
+  "opn.r30": "of whom or of what?",
+  "opn.r31": "different in what: color, size, weight?",
+  "opn.r32": "Of which club or team?",
+  "opn.r33": "invited to what?",
+  "cla": "two people seem to contradict each other. Do they?",
+  "cla.y": "both use a word of more and less, and each measures by something else",
+  "cla.g": "the same words are about something else for each of them",
+  "cla.c": "both speak about the same thing in the same sense",
+  "cla.r1": "among players and beside a small girl: both can be right",
+  "cla.r2": "each compares with what they know from home",
+  "cla.r3": "each one means: for me to carry",
+  "cla.r4": "young among mountains, old beside a human life",
+  "cla.r5": "Little for a collector, much for her pocket money.",
+  "cla.r6": "by plane and by bike",
+  "cla.r7": "large for a bat, small for an animal",
+  "cla.r8": "each speaks of how it is for people of their skill",
+  "cla.r9": "loud for the piece, quiet for one who hears little",
+  "cla.r10": "small among towns, huge beside a farm",
+  "cla.r11": "fast for a snail, slow for nearly all else",
+  "cla.r12": "each speaks of a group of their own",
+  "cla.r13": "a house for money and the edge of a river",
+  "cla.r14": "two games",
+  "cla.r15": "two people with one name",
+  "cla.r16": "nothing to eat; Rosa speaks of things of every kind",
+  "cla.r17": "the house has two doors",
+  "cla.r18": "ready for two different things",
+  "cla.r19": "each speaks of one class",
+  "cla.r20": "two houses, two dinners",
+  "cla.r21": "“she” is somebody else for each",
+  "cla.r22": "the rain has two places here",
+  "cla.r23": "one clock, one moment, one sense",
+  "cla.r24": "the bus left once",
+  "cla.r25": "counting again will settle it",
+  "cla.r26": "a person is born once",
+  "cla.r27": "It is one bird, and a bird book can settle it.",
+  "cla.r28": "there is one map to look at: it has none",
+  "cla.r29": "one key cannot be in two places",
+  "cla.r30": "numbers do not depend on who is speaking; 56 is right",
+  "cla.r31": "one call, one place",
+  "cla.r32": "one can play the scene again",
+  "cla.r33": "a birth date settles it"
+ }
+}

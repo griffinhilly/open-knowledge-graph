@@ -24,25 +24,40 @@ status: validated
 # Specifications and Requirements
 
 ## Core Idea
-Engineering specifications and requirements are precise, measurable statements that define what a design must do. A requirement says "the bridge must support 10,000 kg" rather than "the bridge must be strong." Requirements are divided into functional requirements (what the product must do), performance requirements (how well it must do it), and constraints (limits it must not exceed). Good requirements are specific, measurable, achievable, and testable -- if you cannot test whether a requirement is met, it is not a real requirement.
+Before you build something, you write down what it must do and how well. Such a line is called a requirement. A good one can be checked, because it has a number, a unit and a condition. “Strong” cannot be checked, but “holds 100 kg for 10 minutes” can. It says what is needed, not how to build it.
 
 ## How It's Best Learned
-Give students a vague design brief ("design a good container") and have them try to build without clear requirements. Then provide a specific requirements list ("must hold at least 500 mL, must not leak when tilted 45 degrees, must weigh less than 200 g, must cost less than $3 in materials") and redesign. Compare the results. The contrast demonstrates why measurable requirements produce better designs.
+1. Take a backpack or a chair and write a wish, such as “It should last.”
+
+2. Ask: how much, how long, and under what condition?
+
+3. Write a line with a number and a unit, such as “carries 8 kg on 200 days”.
+
+4. Write how you would check it.
+
+5. Add one line on what the thing does and one limit, such as price or size.
+
+6. Cross out anything that already says how to build it.
+
+If you are stuck, ask: could two people test it and disagree? Then a number is missing.
+
+You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Requirements and constraints are the same thing. (Requirements describe what the design must achieve; constraints describe limits it must work within. "Must hold 500 kg" is a requirement. "Must cost less than $100" is a constraint. Both shape the design, but they serve different roles.)
-- More requirements always lead to better designs. (Too many requirements can conflict with each other or make the design impossible. Engineers must prioritize and sometimes negotiate which requirements are essential vs. desirable.)
-- Requirements are set once and never change. (Requirements often evolve as the project progresses and new information emerges. However, changes must be managed carefully because they affect downstream design decisions.)
-- If a design works, the requirements must have been good. (A design might work despite poor requirements -- it might solve the wrong problem effectively, or succeed by luck rather than by meeting clear criteria.)
+- “‘Strong’ is a requirement.” It is a wish, and it leaves open how strong.
+- “The list says how to build it.” It says what is needed, and the way is open.
+- “60 cm means exactly 60.” Nothing is exact, so say how far off is still good.
+- People think “If it meets the list, people will be happy.” But the list itself may have missed what they need.
+- “Units are obvious.” A Mars probe was lost through a mix of two systems of units.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is a well-written engineering requirement?"
+- question: "Which line can be checked by two people with the same result?"
   type: multiple-choice
-  options: ["The bridge should be strong", "The bridge must support a load of 5,000 kg without visible deflection exceeding 2 cm", "The bridge needs to be really safe", "The bridge should look nice"]
+  options: ["The bag is light enough for 5 days of school a week.", "The empty bag weighs at most 800 g.", "The 2 straps of the bag are really comfortable to wear.", "The bag lasts 100 times longer."]
   answer: 1
-  explanation: "A good requirement is specific and measurable. 'Support 5,000 kg without deflection exceeding 2 cm' can be tested objectively. 'Strong,' 'really safe,' and 'look nice' are vague and subjective."
+  explanation: "A scale settles it. The others hold numbers, too, but nobody knows how to test “light enough,” “comfortable” or “longer” than what."
 
 - question: "A design requirement that cannot be tested is still a well-written requirement, as long as it states the design goal clearly."
   type: true-false
@@ -56,12 +71,24 @@ Give students a vague design brief ("design a good container") and have them try
 ```
 
 ## Explainer
-When you build something casually -- a birdhouse, a sandcastle, a paper airplane -- you probably have a general idea of what "good" means and you adjust as you go. That works for informal projects, but professional engineering demands something more precise: **specifications and requirements**. These are written statements that define exactly what the design must accomplish, in terms that can be measured and tested.
+In 1999 a space probe reached Mars after months of flight, and it was lost. One program on the ground had given its numbers in English units. The other expected metric ones. A number alone is not enough.
 
-Consider the difference between "the chair should be comfortable" and "the chair seat must be between 42 and 48 cm above the floor, must support a static load of 150 kg without permanent deformation, and must have a backrest angle between 95 and 110 degrees." The first statement is a wish. The second is a set of requirements -- each one can be measured with a ruler, a scale, or a protractor. You can definitively say whether the chair passes or fails.
+A requirement is a line that says what a thing must do or how well. A good one has a number, a unit and a condition, so that it can be checked.
 
-Requirements come in several categories. **Functional requirements** describe what the product must do: "the water filter must remove particles larger than 1 micron." **Performance requirements** quantify how well it must work: "the filter must process at least 2 liters per minute." **Constraints** set boundaries: "the filter unit must weigh less than 3 kg and cost less than $50 to manufacture." Together, these categories form a complete picture of what "success" looks like.
+Take the wish “a lunch box that does not leak” and turn it into a line.
 
-Writing good requirements is harder than it sounds. The requirements must be **specific** enough to guide design decisions, **measurable** enough to verify, **achievable** given the technology and budget, and **non-contradictory** -- you cannot require something to be both as light as possible and as strong as possible without specifying the balance point. Engineers often discover contradictions in their requirements early in the design cycle, which is exactly when those conflicts are cheapest to resolve.
+1. The wish: “a lunch box that does not leak”.
+2. The questions: With what in it? In which position? For how long?
+3. The line: filled with 300 ml of water, it stands upside down for 10 minutes and loses no drop.
+4. The check: do it ten times.
+5. A box that drips once fails.
 
-Requirements also serve as the **contract** between the engineering team and whoever is paying for the product. When a client says "I want a fast car," the engineer translates that into measurable requirements: "0 to 100 km/h in under 6 seconds, top speed above 250 km/h, fuel consumption below 10 L/100 km." If the final car meets those numbers, the engineer has delivered what was promised -- regardless of whether the client later says "I meant faster than that." Clear requirements protect both sides.
+There are three kinds of lines. One says what the thing does. One says how well it does it. One sets a limit, such as price or size.
+
+No part is made exactly. So a line says how far off is still good, which is called the tolerance. A lid of 62 mm, plus or minus 0.3, may measure from 61.7 to 62.3 mm.
+
+There are four ways to check a line: look, measure or test, reckon, or show it in use.
+
+A line says what, not how. Write “stays shut when it falls”, not “has a metal clip”. Then the builder can still find the best way.
+
+Ask one last question: is this what people need at all? A box can meet every line and still not fit into the bag.

@@ -1,0 +1,188 @@
+{
+ "title": "Topic sentences that follow the thesis",
+ "intro": "You are learning to check that each part of your thesis gets a paragraph that says which part is coming.",
+ "errors": {
+  "part-as-1": {
+   "means": "Part 1 is named first, so it may draw you.",
+   "next": "Say part 1 alone, then the sentence. Does it help to show it?"
+  },
+  "part-as-2": {
+   "means": "A word may sound like part 2.",
+   "next": "Say part 2 alone, then the sentence. Does it help to show it?"
+  },
+  "part-as-n": {
+   "means": "Other words are used, so it seems to serve neither part.",
+   "next": "Ask what it would help to show."
+  },
+  "off-the-path": {
+   "means": "This is interesting and true, but it serves no part.",
+   "next": "Find the part of the thesis that it would help to show. Is there one?"
+  },
+  "part-already-served": {
+   "means": "It fits the thesis, but its part already has a sentence.",
+   "next": "Put a number beside each sentence. Which number is still missing?"
+  }
+ },
+ "tasks": {
+  "which-part-does-it-serve": {
+   "title": "Which part does it serve?",
+   "about": "This checks that you can match a topic sentence to a part of the thesis."
+  },
+  "which-one-is-missing": {
+   "title": "Which one is missing?",
+   "about": "This checks that you can find the topic sentence that the thesis still needs."
+  },
+  "numbers-in-the-margin": {
+   "title": "Numbers in the margin",
+   "materials": "{t}, and a pencil",
+   "setup": "Take {t}.",
+   "say": "Find the thesis or main claim, and copy it.\nNumber its parts 1, 2 and perhaps 3.\nUnder it, copy the topic sentence of each paragraph. Write one if there is none.\nPut the number of the part beside each. Put a 0 if it serves none.\nLook at the numbers. Is one missing? Are there zeros? Does the order fit?\nWrite what you would do: add, cut, move or change the thesis.\nCheck two marks:\nEach part of the thesis appears at least once.\nFor every 0, you have written what is to happen with it.",
+   "watch": [
+    {
+     "see": "If the thesis has only one part.",
+     "means": "Every paragraph must help to show that one.",
+     "next": "Beside each number, write how: by an example, a reason or a doubt."
+    },
+    {
+     "see": "If there are many zeros.",
+     "means": "The thesis may not be the one this text needs.",
+     "next": "Ask what the zeros have in common."
+    },
+    {
+     "see": "If 2 comes before 1.",
+     "means": "The reader expects the order of the thesis.",
+     "next": "Turn it round, in the thesis or in the text."
+    },
+    {
+     "see": "If one paragraph has two numbers.",
+     "means": "It does two jobs.",
+     "next": "Cut it in two."
+    }
+   ]
+  },
+  "from-thesis-to-first-sentences": {
+   "title": "From thesis to sentences",
+   "materials": "paper and pencil",
+   "setup": "A thesis:\n“{t}”",
+   "say": "Number the parts.\nWrite one topic sentence for each. It must take a step, not repeat the whole thesis.\nAt least once, use other words than the thesis does.\nWrite one more that shares the subject but serves no part, and mix it in.\nGive thesis and sentences to a partner, or look at them tomorrow. Which one does not belong?\nBelow each good sentence, write in five words what the paragraph would show.\nCheck three marks:\nEvery part has its sentence.\nThe order is that of the thesis.\nNo sentence could stand in place of the thesis.",
+   "watch": [
+    {
+     "see": "If your sentence is the thesis again.",
+     "means": "The reader stays in the same place.",
+     "next": "Ask what one would see, hear or count for this part."
+    },
+    {
+     "see": "If your sentence is a bare fact.",
+     "means": "It gives the paragraph nothing to show.",
+     "next": "Say what the fact means for the part."
+    },
+    {
+     "see": "If your reader picked the wrong one.",
+     "means": "The link of that sentence is not clear.",
+     "next": "Add the word that joins it to the thesis."
+    },
+    {
+     "see": "If one part gives you nothing.",
+     "means": "Perhaps you cannot show it.",
+     "next": "Take it out of the thesis."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "The thesis has two parts, 1 and 2. Which one does this topic sentence serve? Tap one. Then tap the check mark.",
+  "part.1": "it takes a step toward what part 1 claims",
+  "part.2": "it takes a step toward what part 2 claims",
+  "part.n": "it speaks of the same thing, but it helps to show neither part",
+  "part.11": "Half an hour for one mile is slow.",
+  "part.21": "Where people from both sides talk, they stay in touch.",
+  "part.n1": "The color shows neither slowness nor contact.",
+  "part.12": "Going alone is being freer.",
+  "part.22": "Smooth streets are better roads.",
+  "part.n2": "What the wheels were made of supports neither part.",
+  "part.13": "At the door when called: that is near.",
+  "part.23": "Keeping it to himself is keeping a distance.",
+  "part.n3": "Houses are not yet good neighbors.",
+  "part.14": "He counts while the others run: that is waiting.",
+  "part.24": "Never explaining costs him his sister.",
+  "part.n4": "The place shows neither waiting nor silence.",
+  "part.15": "More pears are a help to the farmer.",
+  "part.25": "The farmer can leave a strip for them.",
+  "part.n5": "The number speaks neither of helping nor of needing.",
+  "part.16": "A door that cannot open shows how small it is.",
+  "part.26": "The only sunny one: that makes it the best.",
+  "part.n6": "A number is neither small nor best.",
+  "part.17": "“Splendid” is a word of praise.",
+  "part.27": "Until two in the morning: there is the complaint.",
+  "part.n7": "The day of the week shows neither one.",
+  "part.18": "A second floor means more guests and more money.",
+  "part.28": "Whistles at five are the end of peace.",
+  "part.n8": "Where the engines came from changes nothing in the village.",
+  "part.19": "Three minutes in place of one is slower.",
+  "part.29": "He sits down with the others.",
+  "part.n9": "That there are recordings shows neither part.",
+  "part.110": "Three of forty: that is destruction.",
+  "part.210": "On the hill is higher up.",
+  "part.n10": "Its spring and its length support neither part.",
+  "miss.i1": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i1.why": "“In touch” still has no sentence.",
+  "miss.i2": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i2.why": "This time “slow” is missing.",
+  "miss.i3": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i3.why": "The roads have not come up yet.",
+  "miss.i4": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i4.why": "“Freer” still needs a sentence.",
+  "miss.i5": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i5.why": "What bees need has not been said.",
+  "miss.i6": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i6.why": "How they help is still open.",
+  "miss.i7": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i7.why": "The complaint has no paragraph yet.",
+  "miss.i8": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i8.why": "That it sounds like praise has to be shown, too.",
+  "miss.i9": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i9.why": "“The best” is not shown yet.",
+  "miss.i10": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i10.why": "“Too small” is still a promise.",
+  "miss.i11": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i11.why": "The lost peace is missing.",
+  "miss.i12": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i12.why": "How the village got rich is missing.",
+  "miss.i13": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i13.why": "“Together” has not been shown.",
+  "miss.i14": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i14.why": "“Slows down” needs its paragraph.",
+  "miss.i15": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i15.why": "His silence is still missing.",
+  "miss.i16": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i16.why": "It is the waiting that is missing.",
+  "miss.i17": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i17.why": "What people learned has not come yet.",
+  "miss.i18": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i18.why": "The destruction still has to be told.",
+  "miss.i19": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i19.why": "“Hard to win” is still open.",
+  "miss.i20": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i20.why": "“Easy to learn” is missing.",
+  "miss.i21": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i21.why": "The roads have not been dealt with.",
+  "miss.i22": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i22.why": "The food is still missing.",
+  "miss.i23": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i23.why": "The night is missing.",
+  "miss.i24": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i24.why": "The comfort by day is missing.",
+  "miss.i25": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i25.why": "That letters last is not shown yet.",
+  "miss.i26": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i26.why": "How long they take is still missing.",
+  "miss.i27": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i27.why": "The help in the city is missing.",
+  "miss.i28": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i28.why": "The field has not had its turn.",
+  "miss.i29": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i29.why": "The end is still missing.",
+  "miss.i30": "Which topic sentence does this plan still need? Tap one. Then tap the check mark.",
+  "miss.i30.why": "The beginning is missing."
+ }
+}

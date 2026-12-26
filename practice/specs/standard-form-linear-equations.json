@@ -1,0 +1,560 @@
+{
+ "topic": "standard-form-linear-equations",
+ "learner": "self",
+ "understand": {
+  "form": "Ax + By = C: both letters on one side; most books want whole numbers and A above 0",
+  "cross": "y = 0 gives the crossing with the x-axis, x = 0 the crossing with the y-axis",
+  "same": "other forms of the same line keep the same points",
+  "story": "two kinds of things and one total lead straight to this form",
+  "whole": "in many stories only whole numbers from 0 up make sense",
+  "every": "when you multiply, every term on both sides is multiplied"
+ },
+ "can": {
+  "slope": {
+   "claim": "produce",
+   "does": "finds the slope of a line in standard form"
+  },
+  "cross": {
+   "claim": "produce",
+   "does": "finds where a line crosses an axis"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "moves between the forms, reads totals in stories and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "finds all ways to make a sum from two kinds of coins and sees them as points of one line"
+  }
+ },
+ "errors": {
+  "reads-a-coefficient-as-an-intercept": {
+   "looks": "takes the number at x or y for a crossing",
+   "suggests": "the total must first be divided by it",
+   "next": "put 0 in for the other letter"
+  },
+  "mixes-up-count-and-price": {
+   "looks": "changes what the letter and the number stand for",
+   "suggests": "the number is the price or value of one, the letter is how many",
+   "next": "write “x is the number of …”"
+  },
+  "moves-a-term-without-changing-its-sign": {
+   "looks": "moves a term and keeps its sign",
+   "suggests": "taking it away on both sides gives it the opposite sign there",
+   "next": "write the step under both sides"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "forgets-that-things-are-whole": {
+   "looks": "accepts parts of things that only come whole",
+   "suggests": "the equation allows it, the story does not",
+   "next": "can you buy or count that?"
+  },
+  "changes-one-side-only": {
+   "looks": "changes the left side but not the total",
+   "suggests": "both sides must be treated alike",
+   "next": "test one point in both equations"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slope-hidden-in-the-form",
+   "can": "slope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "standard"
+    ]
+   }
+  },
+  {
+   "id": "where-it-meets-the-axes",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "yIntercept",
+     "xStandard"
+    ]
+   }
+  },
+  {
+   "id": "two-kinds-one-total",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "stan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "4x + 3y = 24",
+      "a": "at x = 6",
+      "no": {
+       "at x = 4": "reads-a-coefficient-as-an-intercept",
+       "at x = 8": "mixes-up-the-two-intercepts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "5x − 2y = 20",
+      "a": "at y = −10",
+      "no": {
+       "at y = 10": "loses-the-minus",
+       "at y = 4": "mixes-up-the-two-intercepts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A line crosses at (3, 0) and (0, 5).",
+      "a": "5x + 3y = 15",
+      "no": {
+       "3x + 5y = 15": "mixes-up-the-two-intercepts",
+       "3x + 5y = 0": "reads-a-coefficient-as-an-intercept"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2x + 7y = 0",
+      "a": "both times at (0, 0)",
+      "no": {
+       "at (2, 0) and (0, 7)": "reads-a-coefficient-as-an-intercept",
+       "nowhere": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 3x − 8",
+      "a": "3x − y = 8",
+      "no": {
+       "3x + y = 8": "moves-a-term-without-changing-its-sign",
+       "3x − y = −8": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = −2x + 5",
+      "a": "2x + y = 5",
+      "no": {
+       "2x − y = 5": "moves-a-term-without-changing-its-sign",
+       "−2x + y = 5": "moves-a-term-without-changing-its-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = (2/3)x − 4",
+      "a": "multiply every term by 3",
+      "no": {
+       "multiply only (2/3)x by 3": "multiplies-one-part-only",
+       "multiply every term by 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2x + 3y = 7",
+      "a": "4x + 6y = 7",
+      "no": {
+       "4x + 6y = 14": "does-not-test-the-claim",
+       "−2x − 3y = −7": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tickets: 8 dollars for a grown-up, 5 dollars for a child. Together they cost 49 dollars.",
+      "a": "8x + 5y = 49",
+      "no": {
+       "x + y = 49": "mixes-up-count-and-price",
+       "5x + 8y = 49": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "8x + 5y = 49, x and y are numbers of tickets.",
+      "a": "(3, 5)",
+      "no": {
+       "(5, 3)": "swaps-x-and-y",
+       "(0, 9.8)": "forgets-that-things-are-whole"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Nickels are 5 cents, dimes are 10 cents. x nickels and y dimes make 60 cents.",
+      "a": "5x + 10y = 60",
+      "no": {
+       "x + y = 60": "mixes-up-count-and-price",
+       "15xy = 60": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "5x + 10y = 60, x nickels and y dimes.",
+      "a": "12 nickels and no dimes",
+      "no": {
+       "12 dimes and no nickels": "swaps-x-and-y",
+       "12 cents in all": "mixes-up-count-and-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "5x + 10y = 60, x nickels and y dimes.",
+      "a": "2 nickels fewer",
+      "no": {
+       "1 nickel fewer": "mixes-up-count-and-price",
+       "2 nickels more": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You have y = 4x + 9.",
+      "a": "the slope",
+      "no": {
+       "the crossing with the x-axis": "mixes-up-the-two-intercepts",
+       "the total of two kinds": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You have 6x + 5y = 30.",
+      "a": "the crossings: x = 5 and y = 6",
+      "no": {
+       "the slope: it is 6": "reads-the-number-before-x",
+       "the crossings: x = 6 and y = 5": "reads-a-coefficient-as-an-intercept"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "6x + 5y = 30",
+      "a": "−6/5",
+      "no": {
+       "6": "reads-the-number-before-x",
+       "6/5": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ax + By = C with B not 0",
+      "a": "−A/B",
+      "no": {
+       "A/B": "loses-the-minus",
+       "−B/A": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x = 4",
+      "a": "Yes, with B = 0.",
+      "no": {
+       "No, y is missing.": "does-not-test-the-claim",
+       "Yes, with A = 0.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "−3x + 6y = 12",
+      "a": "3x − 6y = −12",
+      "no": {
+       "3x + 6y = 12": "takes-the-wrong-sign",
+       "3x − 6y = 12": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "0.5x + 0.25y = 3",
+      "a": "2x + y = 12",
+      "no": {
+       "2x + y = 3": "changes-one-side-only",
+       "5x + 25y = 30": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Both 2x + 3y = 12 and 4x + 6y = 24 are given.",
+      "a": "They are one line.",
+      "no": {
+       "The second is twice as steep.": "may-be-guessing",
+       "They are parallel.": "mixes-up-parallel-and-same-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "3x + 2y = 7 and the point (−1, 5)",
+      "a": "Yes, −3 + 10 is 7.",
+      "no": {
+       "No, 3 + 10 is 13.": "loses-the-minus",
+       "No, 15 − 2 is 13.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 2x − 5y = 10\nLine 2: −5y = 2x + 10\nLine 3: y = −(2/5)x − 2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x + 4y = 8\nLine 2: 4y = −x + 8\nLine 3: y = −x + 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y = (1/2)x + 3\nLine 2: 2y = x + 6\nLine 3: x − 2y = −6",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A walk of x hours at 3 miles an hour and a ride of y hours at 10 miles an hour make 26 miles.",
+      "a": "3x + 10y = 26",
+      "no": {
+       "x + y = 26": "mixes-up-count-and-price",
+       "13(x + y) = 26": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "3x + 10y = 26, x hours of walking and y hours of riding.",
+      "a": "x = 2, y = 2",
+      "no": {
+       "x = 6, y = 1": "does-not-test-the-claim",
+       "x = 1, y = 2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Boxes hold 6 or 4 cans: 6x + 4y = 35.",
+      "a": "The left side is always even.",
+      "no": {
+       "35 is too small for that.": "may-be-guessing",
+       "x and y must be equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "2x + 5y = 20 and y = 2",
+      "a": "5",
+      "no": {
+       "10": "does-not-test-the-claim",
+       "15": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Kai: To draw 7x + 2y = 14, I must solve for y first.",
+      "a": "marking (2, 0) and (0, 7)",
+      "no": {
+       "marking (7, 0) and (0, 2)": "reads-a-coefficient-as-an-intercept",
+       "nothing, Kai is right": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-the-ways-with-two-coins",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "nickels",
+      "q": "dimes",
+      "q_one": "dime",
+      "t": "40",
+      "e": "5x + 10y = 40",
+      "n": "5",
+      "w": "(8, 0), (6, 1), (4, 2), (2, 3), (0, 4)",
+      "s": "one dime for two nickels"
+     },
+     {
+      "p": "nickels",
+      "q": "quarters",
+      "q_one": "quarter",
+      "t": "75",
+      "e": "5x + 25y = 75",
+      "n": "4",
+      "w": "(15, 0), (10, 1), (5, 2), (0, 3)",
+      "s": "one quarter for five nickels"
+     },
+     {
+      "p": "dimes",
+      "q": "quarters",
+      "q_one": "quarter",
+      "t": "100",
+      "e": "10x + 25y = 100",
+      "n": "3",
+      "w": "(10, 0), (5, 2), (0, 4)",
+      "s": "two quarters for five dimes"
+     },
+     {
+      "p": "pennies",
+      "q": "nickels",
+      "q_one": "nickel",
+      "t": "20",
+      "e": "x + 5y = 20",
+      "n": "5",
+      "w": "(20, 0), (15, 1), (10, 2), (5, 3), (0, 4)",
+      "s": "one nickel for five pennies"
+     },
+     {
+      "p": "dimes",
+      "q": "quarters",
+      "q_one": "quarter",
+      "t": "90",
+      "e": "10x + 25y = 90",
+      "n": "2",
+      "w": "(9, 0), (4, 2)",
+      "s": "two quarters for five dimes"
+     }
+    ]
+   },
+   "materials": "coins or paper circles marked with their value, squared paper, a pencil",
+   "setup": "x {p} and y {q} make exactly {t} cents",
+   "ask": "write the equation: {e} | find all ways with whole coins; begin with no {q} and go on in order | how many ways are there? ({n}: {w}) | mark each way as a point (x, y) on squared paper; what do you see? | find the two crossings from the equation, with y = 0 and with x = 0 | what does one step from point to point mean in coins? ({s}) | is every point of the line a way to pay? write two sentences",
+   "watch": [
+    {
+     "see": "some ways are missing",
+     "means": "the list was not made in order",
+     "next": "go up by one {q_one} at a time"
+    },
+    {
+     "see": "the points do not lie on one line",
+     "means": "one way has a wrong value",
+     "next": "add up its cents again"
+    },
+    {
+     "see": "one crossing is no way with whole coins",
+     "means": "the line crosses there, but a part of a coin does not exist",
+     "next": "say what the equation allows and what the story allows"
+    },
+    {
+     "see": "all ways lie on the line",
+     "means": "the equation holds them together",
+     "next": "how many ways would there be for twice the sum?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "solving two such equations together": "systems-elimination",
+  "typed answers in the form Ax + By = C": "no generator; the typed tasks ask for the slope or a crossing"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-3-graph-with-intercepts",
+  "https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination"
+ ],
+ "lines": {
+  "stan.i1": "Where does the line cross the x-axis? Tap one. Then tap the check mark.",
+  "stan.i1.why": "Put y = 0: 4x = 24.",
+  "stan.i2": "Where does the line cross the y-axis? Tap one. Then tap the check mark.",
+  "stan.i2.why": "Put x = 0: −2y = 20.",
+  "stan.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "stan.i3.why": "5 · 3 = 15 and 3 · 5 = 15. In 3x + 5y = 15 the crossings are 5 and 3.",
+  "stan.i4": "Where does the line cross the axes? Tap one. Then tap the check mark.",
+  "stan.i4.why": "With x = 0 you get y = 0, so you need another point to draw it, such as (7, −2).",
+  "stan.i5": "Which one is the same line? Tap one. Then tap the check mark.",
+  "stan.i5.why": "Take y away and add 8 on both sides: 8 = 3x − y.",
+  "stan.i6": "Which one is the same line? Tap one. Then tap the check mark.",
+  "stan.i6.why": "Add 2x on both sides.",
+  "stan.i7": "What do you do first to get rid of the fraction? Tap one. Then tap the check mark.",
+  "stan.i7.why": "Then 3y = 2x − 12, and 2x − 3y = 12.",
+  "stan.i8": "Which one is another line? Tap one. Then tap the check mark.",
+  "stan.i8.why": "The left side was doubled, but the 7 was not.",
+  "stan.i9": "x is the number of grown-ups, y the number of children. Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i9.why": "Each grown-up brings 8 dollars, each child 5.",
+  "stan.i10": "Which pair is possible? Tap one. Then tap the check mark.",
+  "stan.i10.why": "24 + 25 = 49. (0, 9.8) fits the equation, but nobody buys 0.8 ticket.",
+  "stan.i11": "Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i11.why": "The value of one coin times how many there are.",
+  "stan.i12": "What does the crossing (12, 0) say? Tap one. Then tap the check mark.",
+  "stan.i12.why": "x comes first, and 12 · 5 = 60.",
+  "stan.i13": "You take one dime more. What must happen? Tap one. Then tap the check mark.",
+  "stan.i13.why": "The dime brings 10 cents, and two nickels are 10 cents.",
+  "stan.i14": "Which of these can you read off without any work? Tap one. Then tap the check mark.",
+  "stan.i14.why": "The number at x is the slope when y stands alone.",
+  "stan.i15": "Which of these is quickest to find? Tap one. Then tap the check mark.",
+  "stan.i15.why": "30/6 = 5 on the x-axis, 30/5 = 6 on the y-axis.",
+  "stan.i16": "What is the slope? Tap one. Then tap the check mark.",
+  "stan.i16.why": "5y = −6x + 30, then divide by 5.",
+  "stan.i17": "What is the slope? Tap one. Then tap the check mark.",
+  "stan.i17.why": "By = −Ax + C, then divide by B.",
+  "stan.i18": "Is this in standard form? Tap one. Then tap the check mark.",
+  "stan.i18.why": "1x + 0y = 4, an upright line. This form can write every line.",
+  "stan.i19": "Many books want a positive number at x. What do you get? Tap one. Then tap the check mark.",
+  "stan.i19.why": "Multiply every term by −1, on both sides.",
+  "stan.i20": "Which one is the same line with whole numbers? Tap one. Then tap the check mark.",
+  "stan.i20.why": "Multiply every term by 4.",
+  "stan.i21": "What do you know about their graphs? Tap one. Then tap the check mark.",
+  "stan.i21.why": "Twice every term keeps every point: (6, 0) and (0, 4) lie on both.",
+  "stan.i22": "What does the test say? Tap one. Then tap the check mark.",
+  "stan.i22.why": "x = −1 gives −3, y = 5 gives 10.",
+  "stan.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i23.why": "Taking 2x away gives −2x + 10. The line is y = (2/5)x − 2.",
+  "stan.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i24.why": "−x is divided by 4 as well: y = −(1/4)x + 2.",
+  "stan.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "stan.i25.why": "Every term was doubled. Then 2y and 6 went to the other sides.",
+  "stan.i26": "Which equation fits? Tap one. Then tap the check mark.",
+  "stan.i26.why": "Miles of the walk plus miles of the ride.",
+  "stan.i27": "Which pair fits? Tap one. Then tap the check mark.",
+  "stan.i27.why": "6 + 20 = 26.",
+  "stan.i28": "Why is there no way with whole boxes? Tap one. Then tap the check mark.",
+  "stan.i28.why": "6x and 4y are even, and so is their sum. 35 is odd.",
+  "stan.i29": "What is x? Tap one. Then tap the check mark.",
+  "stan.i29.why": "2x + 10 = 20, so 2x = 10.",
+  "stan.i30": "What is quicker? Tap one. Then tap the check mark.",
+  "stan.i30.why": "14/7 = 2 and 14/2 = 7. Two points give the line, a third is a check."
+ }
+}

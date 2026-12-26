@@ -1,0 +1,900 @@
+{
+ "topic": "quotation-integration-writing",
+ "learner": "self",
+ "understand": {
+  "three": "a quotation needs three things from you: a lead-in that says who speaks, a joint that makes one good sentence with your words, and a word on what it shows",
+  "dropped": "a quotation that stands alone as a sentence of its own, with no lead-in, is called a dropped quotation",
+  "joint": "test the joint: read the sentence without the quotation marks; it must be a good sentence",
+  "choose": "quote the few words that do the work: the exact, odd or telling ones; say the rest yourself",
+  "verb": "the verb in the lead-in is a claim: “says” is neutral, “admits” says that it was hard to say, “proves” says that it is settled",
+  "last": "after the quotation look at one word in it and say what it shows; do not only say it again",
+  "names": "signal phrase is the school term for the lead-in"
+ },
+ "can": {
+  "joint": {
+   "claim": "recognize",
+   "does": "finds quotations that are led in and fit the sentence"
+  },
+  "pick": {
+   "claim": "transfer",
+   "does": "chooses the words to quote and the sentence that follows"
+  },
+  "frames": {
+   "claim": "explain",
+   "does": "leads in one quotation in three ways and says what each makes the reader think"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "builds a short paragraph on an old text with two quotations of a few words"
+  }
+ },
+ "errors": {
+  "overlooks-a-broken-joint": {
+   "looks": "takes the sentence for finished",
+   "suggests": "the words themselves are good",
+   "next": "Read it aloud without the marks: does it hold together, and do you know who speaks?"
+  },
+  "misses-the-lead-in": {
+   "looks": "takes it for a quotation without a lead-in",
+   "suggests": "the name stands far from the marks, or the quotation is short",
+   "next": "Look before and after the marks for a name and a verb."
+  },
+  "hears-a-break-that-is-not-there": {
+   "looks": "takes the joint for broken",
+   "suggests": "a quotation in the middle of a sentence looks strange at first",
+   "next": "Take the marks away and read it as one sentence."
+  },
+  "takes-too-much": {
+   "looks": "takes the longest or finest words",
+   "suggests": "more words look like more proof",
+   "next": "Ask which three words you would point at."
+  },
+  "says-it-again": {
+   "looks": "repeats the quotation or praises it",
+   "suggests": "it feels like an explanation",
+   "next": "Point at one word and say what it shows about your point."
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-it-built-in",
+   "can": "joint",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "built",
+    "groups": {
+     "f": "Built in: we know who speaks, and the sentence holds",
+     "d": "Dropped: it stands alone, with no lead-in",
+     "b": "Broken joint: the speaker is named, but the grammar breaks"
+    },
+    "items": [
+     {
+      "t": "The keeper calls the lake “a cold old liar.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The lake can fool you. “It looks warm in May.” Many visitors jump in.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The keeper says that the lake “never trust it in May.”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "“It looks warm in May,” warns the keeper, “but it is not.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "Ms. Oduya thinks that bread is “to wait is the whole art.”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "Baking takes patience. “Waiting is the whole art.” My first loaf was flat.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "For Ms. Oduya, the baker, “waiting is the whole art.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "In her letter Ida describes the ship as “we heard it groan all night.”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "In her letter Ida writes that the ship “groaned all night.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The crossing was hard. “It groaned all night.” Ida was only ten.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The mayor remembers a town “with more goats than chairs.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The mayor remembers a town which “there were more goats than chairs.”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "The town used to be small. “We had more goats than chairs.” Now it has a cinema.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The second half was better. One player put it this way: “We ran as if the field were downhill.” The score was four to one.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "One player said that they ran “we were flying downhill.”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "The second half was better. “We ran as if the field were downhill.” The score was four to one.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "This park has firm rules. The sign on the gate is short: “Dogs yes, drums no.” I asked three visitors.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The sign on the gate wants that you “dogs yes, drums no.”",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "Music is a problem in this park. “Dogs yes, drums no.” I asked three visitors.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old Mr. Lam gave his reason in five words: “I like the quiet better.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "Because Old Mr. Lam “I like the quiet better,” he stayed at home.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "He did not come to the party. “I like the quiet better.” We saved him some cake.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "According to the diary, supper was “beans, and then the smell of beans.”",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "According to the diary, supper that night they “beans, and then the smell of beans.”",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "Food was scarce on the island. “Beans, and then the smell of beans.” Winter lasted until May.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The pilot admits that she “counted the clouds twice.”",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The pilot admits to “she counted the clouds twice.”",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "Flying alone is odd. “I counted the clouds twice.” The trip took nine hours.",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "“A good knot,” my aunt used to say, “is one you can undo.”",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "My aunt taught me about a good knot “is one you can undo.”",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "I learned to tie knots early. “A good knot is one you can undo.” I still use three of them.",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The critic finds the film “loud, long and strangely sweet.”",
+      "g": "f",
+      "w": "f12",
+      "e": {
+       "d": "misses-the-lead-in",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     },
+     {
+      "t": "The critic finds the film that it is “loud, long and strangely sweet.”",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "d": "misses-the-lead-in"
+      }
+     },
+     {
+      "t": "The film divides people. “Loud, long and strangely sweet.” I liked the horses.",
+      "g": "d",
+      "w": "d11",
+      "e": {
+       "f": "overlooks-a-broken-joint",
+       "b": "hears-a-break-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-words-which-sentence",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pick",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Point: the guard was bored. Source: “I sat, I stood, I sat, and at noon I named the pigeons.”",
+      "a": "“I named the pigeons”",
+      "no": {
+       "the whole sentence, from “I sat” to “pigeons”": "takes-too-much",
+       "“at noon”": "says-it-again"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Point: the inventor did not expect to succeed. Source: “We built the ninth machine on a Tuesday, mostly to use up the screws.”",
+      "a": "“mostly to use up the screws”",
+      "no": {
+       "“We built the ninth machine on a Tuesday, mostly”": "takes-too-much",
+       "“the ninth machine”": "says-it-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The writer quotes: The captain called the storm “rude.”",
+      "a": "“Rude” is a word for a guest, so she treats the storm almost like a person.",
+      "no": {
+       "By “rude” the captain means that the storm was rude and not polite to anyone.": "says-it-again",
+       "This is a wonderful quotation, and there are many more like it in her book.": "takes-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The writer quotes: Grandfather says the shop smelled of “pepper and secrets.”",
+      "a": "Pepper can be smelled, secrets cannot: he felt that something was hidden.",
+      "no": {
+       "So Grandfather thinks that the shop had the smell of pepper and of secrets.": "says-it-again",
+       "Smells are very important, and everybody remembers some of them well.": "takes-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Source: “The museum opens at nine and closes at five.” You need this for your report.",
+      "a": "Say it yourself; the wording does nothing special.",
+      "no": {
+       "Quote it in full, because exact words look serious.": "takes-too-much",
+       "Quote it, then say in the next line when it opens.": "says-it-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You write: “The scientist proves that cats dream.” She wrote: “Cats may dream.”",
+      "a": "suggests",
+      "no": {
+       "proves": "takes-too-much",
+       "shows once and for all": "says-it-again"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The witness said, “I was asleep.” Nobody had accused her of anything.",
+      "a": "The witness said, “I was asleep.”",
+      "no": {
+       "The witness claimed, “I was asleep.”": "says-it-again",
+       "The witness finally admitted, “I was asleep.”": "takes-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Your sentence: The poet compares the moon to ___. Source: “The moon is a coin that nobody picks up.”",
+      "a": "“a coin that nobody picks up”",
+      "no": {
+       "“The moon is a coin that nobody picks up”": "takes-too-much",
+       "“that nobody picks up”": "says-it-again"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Your sentence: The farmer says that the rain ___. Source: “The rain came like an unpaid bill.”",
+      "a": "“came like an unpaid bill”",
+      "no": {
+       "“the rain came like an unpaid bill”": "takes-too-much",
+       "“an unpaid bill”": "says-it-again"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You have one page. Your draft has five quotations of six lines each.",
+      "a": "Hardly any room is left for your own thoughts.",
+      "no": {
+       "Nothing, because the more a source says, the stronger the page.": "takes-too-much",
+       "Five is an odd number; four or six would look better.": "says-it-again"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The paragraph ends: … as the pilot writes, “The sky was never empty.”",
+      "a": "a sentence from you on what this shows",
+      "no": {
+       "the same quotation in simpler words": "says-it-again",
+       "a second quotation from the pilot": "takes-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The writer’s point: the team was not a team. Four players are quoted, a line each.",
+      "a": "“I learned the others’ names from the program.”",
+      "no": {
+       "“We trained on Mondays, Wednesdays and, when the hall was free, on Fridays.”": "takes-too-much",
+       "“It was not always easy, but it was okay.”": "says-it-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend writes: As we can see from the quotation above, it is very powerful.",
+      "a": "which word in it does something, and what it does",
+      "no": {
+       "a longer quotation, which would be more powerful still": "takes-too-much",
+       "the word “powerful” in stronger form, such as “mighty”": "says-it-again"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want to show that the diary writer was hungry. Source: “I dreamed of bread again. In the dream it was warm.”",
+      "a": "“Again” shows that it was not the first such dream.",
+      "no": {
+       "She dreamed of bread, and she dreamed that it was warm.": "says-it-again",
+       "She says she dreamed of bread, and dreams are common.": "takes-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two people are quoted in one paragraph, and both are “he.”",
+      "a": "the name each time the voice changes",
+      "no": {
+       "longer quotations, so that the voices can be told apart": "takes-too-much",
+       "the words “he says” before each quotation": "says-it-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The text you quote is a list of rules: “No shoes. No songs. No soup after eight.”",
+      "a": "“No soup after eight”",
+      "no": {
+       "all of them, so that nothing is lost": "takes-too-much",
+       "“No shoes”": "says-it-again"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You write: In 1911 the traveler noted, “The hotel has one bath and no hope.”",
+      "a": "who speaks and when",
+      "no": {
+       "what the words mean": "says-it-again",
+       "how good the hotel was": "takes-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You disagree with a line you quote: “Nobody reads letters any more.”",
+      "a": "name a case that does not fit it",
+      "no": {
+       "write “This is true” and go on": "says-it-again",
+       "leave it out, for you may only quote people you agree with": "takes-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You heard the words in an interview, and the person said “um” five times.",
+      "a": "quote those few words exactly",
+      "no": {
+       "quote it with every “um,” since fair means everything": "takes-too-much",
+       "tidy the words and keep the marks around them": "says-it-again"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A story from 1850 says that the room was “as still as a held breath.”",
+      "a": "People in the room are waiting for something.",
+      "no": {
+       "The room is still, as the story says.": "says-it-again",
+       "Rooms were quieter in 1850 than they are now.": "takes-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A quotation says exactly what you say in the sentence before it.",
+      "a": "Cut your sentence or the quotation, since one is enough.",
+      "no": {
+       "Keep both; twice is stronger than once.": "takes-too-much",
+       "Add a third sentence with the same meaning.": "says-it-again"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You need the exact wording of a law in an essay about that wording.",
+      "a": "Quote, because the essay is about these very words.",
+      "no": {
+       "Paraphrase, because laws are long.": "takes-too-much",
+       "Neither; describe how the law sounds.": "says-it-again"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Life is like a river,” says a page of sayings, without a name.",
+      "a": "It is about life, and nothing in it bears on the floods.",
+      "no": {
+       "It is too short; a saying needs at least two lines.": "takes-too-much",
+       "It should come at the very end, as sayings do.": "says-it-again"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You write: The singer says that “I am never nervous.”",
+      "a": "The singer says that she is “never nervous.”",
+      "no": {
+       "The singer says that: “I am never nervous.”": "says-it-again",
+       "The singer says that “I am never nervous” is what she says.": "takes-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You write: The team was “happy.”",
+      "a": "when the word is odd here, say after a loss",
+      "no": {
+       "always, because single words are strongest": "takes-too-much",
+       "never, because one word is no quotation": "says-it-again"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The article gives a number: “Thirty-one of forty lamps were broken.”",
+      "a": "put it in your own sentence and name the article",
+      "no": {
+       "quote the whole article, so that nobody can doubt it": "takes-too-much",
+       "write “most lamps,” so that no source is needed": "says-it-again"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two quotations stand side by side with nothing between them.",
+      "a": "your words, which tell how the two belong together",
+      "no": {
+       "a third one, since three make a group": "takes-too-much",
+       "a line that repeats both of them in short": "says-it-again"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The lead-in says: As the famous, brilliant and much loved Dr. Petrov so rightly remarks, …",
+      "a": "the praise; it asks for trust instead of giving a reason",
+      "no": {
+       "the name; readers do not care who speaks": "says-it-again",
+       "the quotation; the praise is stronger": "takes-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The source says: “We lost the map, the lamp and, by evening, our tempers.”",
+      "a": "“by evening, our tempers”",
+      "no": {
+       "“We lost the map, the lamp”": "takes-too-much",
+       "“We lost”": "says-it-again"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A classmate quotes one page of a novel to show that a room is dark.",
+      "a": "Choose the few words that make it dark, and tell the rest.",
+      "no": {
+       "Take two pages, so that the darkness has room.": "takes-too-much",
+       "Write after it that the room was really very dark.": "says-it-again"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-lead-ins",
+   "can": "frames",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“I have never lost a sheep that I did not find again.”",
+      "w": "a shepherd, 70, to a visitor who had laughed at him"
+     },
+     {
+      "q": "“We did not win. We arrived.”",
+      "w": "a rower after her team came in last, a day late"
+     },
+     {
+      "q": "“The machine works whenever nobody is watching.”",
+      "w": "an engineer, 24, on the evening before the show"
+     },
+     {
+      "q": "“I gave the painting away because I could not stop correcting it.”",
+      "w": "a painter, asked about her most famous picture"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the words (invented): {q} | who said them: {w}",
+   "ask": "write three sentences that lead in the same words or a part of them: 1 neutral, with “says” or “said”; 2 so that the reader admires the speaker; 3 so that the reader doubts the speaker | read each one without the quotation marks: does the sentence hold? | underline the word in each lead-in that did it | which lead-in would be fair in a report? say why | add to that one a sentence that points at a word in the quotation",
+   "watch": [
+    {
+     "see": "all three begin with “… says”",
+     "means": "that is safe, but it shows no difference",
+     "next": "try “jokes,” “insists,” “admits,” or a fact about the speaker"
+    },
+    {
+     "see": "the third one insults the speaker",
+     "means": "doubt can be shown by one fact",
+     "next": "put the fact in and take the insult out"
+    },
+    {
+     "see": "you changed a word inside the marks",
+     "means": "it is no longer a quotation",
+     "next": "change your own words until the joint fits"
+    },
+    {
+     "see": "the lead-ins are longer than the quotation",
+     "means": "that can be right if the reader needs the scene",
+     "next": "cut what the point does not need"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "few-words-of-an-old-book",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Marley was dead: to begin with. There is no doubt whatever about that.”",
+      "b": "Charles Dickens, A Christmas Carol, 1843",
+      "p": "the storyteller seems afraid that we will not believe him"
+     },
+     {
+      "t": "“Our life is frittered away by detail. … Simplify, simplify.”",
+      "b": "Henry David Thoreau, Walden, 1854",
+      "p": "he wants to shake the reader awake"
+     },
+     {
+      "t": "“‘Curiouser and curiouser!’ cried Alice (she was so much surprised, that for the moment she quite forgot how to speak good English).”",
+      "b": "Lewis Carroll, Alice’s Adventures in Wonderland, 1865",
+      "p": "surprise changes how a person speaks"
+     },
+     {
+      "t": "“I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow.”",
+      "b": "Robert Louis Stevenson, Treasure Island, 1883",
+      "p": "the old sailor made a deep impression"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "{b}: {t} | a point you could make: {p}",
+   "ask": "choose two pieces of one to six words from the passage | write a paragraph of five or six sentences: the point; a lead-in with a first piece; what one word in it shows; a second piece, built into a sentence; what it adds | your own voice has the last sentence | three checks: is each piece copied exactly? does every sentence hold without the marks? do you say something about a word?",
+   "watch": [
+    {
+     "see": "more than half of the words are the old writer’s",
+     "means": "you have quoted too much",
+     "next": "keep the odd words and tell the rest"
+    },
+    {
+     "see": "after the quotation you write “this shows that he is dead”",
+     "means": "that only repeats it",
+     "next": "ask what a normal storyteller would have said"
+    },
+    {
+     "see": "you do not know a word",
+     "means": "good that you noticed",
+     "next": "look it up before you build on it"
+    },
+    {
+     "see": "you see another point than the one given",
+     "means": "fine, if words in the passage carry it",
+     "next": "name those words"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fairness of cuts and context": "evidence-integration-analysis; ellipses-and-brackets-in-quotations",
+  "commas and capitals at the quotation marks": "quotation-and-dialogue-mechanics, direct-quotation-punctuation-dialogue",
+  "how to name page and author": "research-and-citation"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/quotations/",
+  "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+  "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+  "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+  "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+  "all other quotations invented; plain reasoning"
+ ],
+ "lines": {
+  "built": "How does the quotation sit in the writer’s own text?",
+  "built.f": "the lead-in names the speaker, and the words make one good sentence",
+  "built.d": "the quotation is a sentence by itself, and nobody tells us who speaks",
+  "built.b": "without the marks the sentence does not hold together",
+  "built.f1": "The keeper calls the lake something: one sentence.",
+  "built.d1": "Who says that it looks warm? We are not told.",
+  "built.b1": "Without the marks: “the lake never trust it.”",
+  "built.f2": "The lead-in stands in the middle, and that is fine.",
+  "built.b2": "“Bread is to wait is” does not hold.",
+  "built.d2": "The middle sentence has no speaker.",
+  "built.f3": "“For Ms. Oduya” leads it in.",
+  "built.b3": "A ship cannot be described as “we heard it.”",
+  "built.f4": "The ship groaned: the quoted words take the verb’s place.",
+  "built.d3": "We can guess at Ida, but no words say so.",
+  "built.f5": "The quoted words tell more about the town.",
+  "built.b4": "“Which there were” breaks the sentence.",
+  "built.d4": "Nobody is named as the one who had goats.",
+  "built.f6": "A whole sentence of the writer, then a colon, then the player’s words.",
+  "built.b5": "“They ran we were” cannot stand.",
+  "built.d5": "Between the two facts a voice comes out of nowhere.",
+  "built.f7": "The sign is the speaker.",
+  "built.b6": "“That you dogs yes” is no sentence.",
+  "built.d6": "Where do these words stand? We need the sign.",
+  "built.f8": "Name, reason, colon, words.",
+  "built.b7": "“Because Mr. Lam I like” breaks.",
+  "built.d7": "It may be his voice, but the text leaves it open.",
+  "built.f9": "The diary is named, and supper was beans.",
+  "built.b8": "The verb is missing: they what?",
+  "built.d8": "A diary may say so, but we do not see one.",
+  "built.f10": "That she counted the clouds twice: it holds.",
+  "built.b9": "“Admits to she counted” does not hold.",
+  "built.d9": "“I” is somebody, but who?",
+  "built.f11": "The aunt stands inside, and the sentence holds.",
+  "built.b10": "“About a good knot is” breaks at the joint.",
+  "built.d10": "We cannot see that it was the aunt who said it.",
+  "built.f12": "Finds the film loud: one sentence.",
+  "built.b11": "“Finds the film that it is” does not work.",
+  "built.d11": "A critic’s words without the critic.",
+  "pick.i1": "Which words are most worth quoting?",
+  "pick.i1.why": "Only a bored person names pigeons. The rest can be told in your own words.",
+  "pick.i2": "Which words carry the point?",
+  "pick.i2.why": "The reason for building shows how little they hoped for.",
+  "pick.i3": "Which next sentence says what the word shows?",
+  "pick.i3.why": "It looks at the one word. The others repeat it or praise it.",
+  "pick.i4": "Which sentence should follow?",
+  "pick.i4.why": "It asks why “secrets” stands beside “pepper.”",
+  "pick.i5": "Quote it or say it yourself?",
+  "pick.i5.why": "Plain facts seldom need the source’s own words. You still name the source if the class asks for it.",
+  "pick.i6": "Which lead-in verb is honest?",
+  "pick.i6.why": "“May” is careful, and the verb has to be as careful as she was.",
+  "pick.i7": "Which lead-in adds no judgment of yours?",
+  "pick.i7.why": "“Claimed” hints that it may be false, and “admitted” hints at a fault.",
+  "pick.i8": "Which piece fits the gap?",
+  "pick.i8.why": "Read it without the marks: compares the moon to a coin that nobody picks up.",
+  "pick.i9": "Which piece fits the gap?",
+  "pick.i9.why": "The rain is already in your sentence, so the quotation starts at the verb.",
+  "pick.i10": "What is wrong with that?",
+  "pick.i10.why": "Most of the page would be somebody else’s voice.",
+  "pick.i11": "What does the reader still need?",
+  "pick.i11.why": "You brought the words in for a reason. Say the reason.",
+  "pick.i12": "Which line is worth keeping?",
+  "pick.i12.why": "Somebody who reads the names in the program does not know the others.",
+  "pick.i13": "What should stand there instead?",
+  "pick.i13.why": "“Powerful” is praise. The reader needs to know where the power comes from.",
+  "pick.i14": "Which use looks closest at the words?",
+  "pick.i14.why": "One small word shows that the dream had come before.",
+  "pick.i15": "What does the lead-in need?",
+  "pick.i15.why": "With two people the word “he” does not tell who speaks.",
+  "pick.i16": "Your point is that the house was strict to the point of being funny. Which rule do you quote?",
+  "pick.i16.why": "Many houses ask for no shoes. The soup rule is the one that makes us smile.",
+  "pick.i17": "What does the lead-in give the reader?",
+  "pick.i17.why": "Those two facts help us to judge the words: a traveler, long ago.",
+  "pick.i18": "What can you do after it?",
+  "pick.i18.why": "You may quote somebody to argue with them. Then say where the line fails.",
+  "pick.i19": "You want just the few words after the “ums.” What is fair?",
+  "pick.i19.why": "A short exact piece is honest. Words that you have tidied are no longer exact.",
+  "pick.i20": "Which point goes one step beyond the words and is still carried by them? Tap one. Then tap the check mark.",
+  "pick.i20.why": "We hold our breath when we wait. The point goes one step beyond the words.",
+  "pick.i21": "What do you do?",
+  "pick.i21.why": "The reader should get something new from each sentence.",
+  "pick.i22": "Quote or paraphrase?",
+  "pick.i22.why": "When you talk about words, the reader must see them.",
+  "pick.i23": "Why is it a weak choice for an essay about your town’s floods?",
+  "pick.i23.why": "The word “river” is not enough. A quotation has to help the point.",
+  "pick.i24": "How can the joint be mended?",
+  "pick.i24.why": "Your sentence speaks of “she,” so begin the quotation after “is.”",
+  "pick.i25": "When is it worth quoting this one word?",
+  "pick.i25.why": "One word can be quoted if there is something to say about it.",
+  "pick.i26": "You need the number for your letter. What do you do?",
+  "pick.i26.why": "The number matters, not its wording. The source is named all the same.",
+  "pick.i27": "What is missing?",
+  "pick.i27.why": "The reader cannot see alone whether they agree or clash.",
+  "pick.i28": "What should be cut?",
+  "pick.i28.why": "Say what makes Dr. Petrov somebody who can know this, if it is needed.",
+  "pick.i29": "Your point: the trip turned into a quarrel. What do you quote?",
+  "pick.i29.why": "The last thing on the list is the quarrel.",
+  "pick.i30": "Which advice helps?",
+  "pick.i30.why": "A few words can be looked at closely. A page only gets skimmed."
+ }
+}

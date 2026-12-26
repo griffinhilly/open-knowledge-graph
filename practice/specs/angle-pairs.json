@@ -1,0 +1,872 @@
+{
+ "topic": "angle-pairs",
+ "learner": "self",
+ "understand": {
+  "names": "complementary: together 90°; supplementary: together 180°",
+  "linear": "two angles side by side on a straight line are a linear pair: together 180°",
+  "vertical": "where two lines cross, opposite angles are vertical angles: they are equal",
+  "where": "supplementary angles need not touch; a linear pair must",
+  "known": "use only what is given or follows; do not go by the look"
+ },
+ "can": {
+  "pair": {
+   "claim": "produce",
+   "does": "finds the partner of an angle"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what a pair of angles has in common"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sets up equations with x, orders a proof, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "folds two half angles and explains the 90°"
+  }
+ },
+ "errors": {
+  "mixes-up-90-and-180": {
+   "looks": "mixes up a right angle and a straight line",
+   "suggests": "complementary: 90° together; supplementary: 180° together",
+   "next": "do they fill a corner or a straight line?"
+  },
+  "thinks-nothing-can-be-known": {
+   "looks": "says that it cannot be known although the facts decide it",
+   "suggests": "the given facts leave only one possibility",
+   "next": "which rule ties the given facts together?"
+  },
+  "mixes-up-equal-and-180": {
+   "looks": "takes two angles as equal where they make 180°, or the other way around",
+   "suggests": "each kind of pair has its own rule",
+   "next": "are both angles of the same kind, acute or obtuse?"
+  },
+  "gives-the-other-of-the-two": {
+   "looks": "gives the other one of the two values",
+   "suggests": "both values turn up on the way, only one is asked",
+   "next": "read the last sentence again"
+  },
+  "stops-at-x": {
+   "looks": "gives x although the angle or side is asked",
+   "suggests": "x is only a step",
+   "next": "put x back into the expression"
+  },
+  "divides-by-one-part-too-few": {
+   "looks": "shares by the number of times and forgets the single part",
+   "suggests": "4 times as large means 4 parts and 1 part",
+   "next": "how many equal parts are there together?"
+  },
+  "halves-before-it-is-shared": {
+   "looks": "halves the sum and then adds the whole difference",
+   "suggests": "take the difference away first, then halve",
+   "next": "do your two angles make the right sum?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "subtracts-the-wrong-way": {
+   "looks": "subtracts the smaller number and forgets what is asked",
+   "suggests": "the partner must complete the sum",
+   "next": "add your two angles: what do they make?"
+  },
+  "thinks-pairs-must-touch": {
+   "looks": "thinks that supplementary angles must touch",
+   "suggests": "only their sum counts",
+   "next": "what does the word say about the place?"
+  },
+  "turns-the-theorem-round": {
+   "looks": "takes a theorem for its converse, or the other way around",
+   "suggests": "“if P, then Q” and “if Q, then P” are two different sentences",
+   "next": "what is given, and what is to be shown?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes checked examples or a measurement for a proof",
+   "suggests": "examples show that a rule may be true; a proof covers every case",
+   "next": "which case has not been checked?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "misses-the-slip": {
+   "looks": "says that nothing is wrong",
+   "suggests": "one line does not follow from the facts",
+   "next": "name the rule that each line uses"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "claims-more-than-is-given": {
+   "looks": "concludes more than the facts allow",
+   "suggests": "a second figure may fit the same facts",
+   "next": "try to draw another figure that fits"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-angle-that-goes-with-it",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "complement",
+     "supplement",
+     "vertical"
+    ]
+   }
+  },
+  {
+   "id": "what-do-you-know-about-the-pair",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "eq": "they are equal",
+     "s180": "together 180°",
+     "s90": "together 90°",
+     "no": "nothing for sure"
+    },
+    "ask": "pai",
+    "items": [
+     {
+      "g": "eq",
+      "t": "opposite angles where two lines cross",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "eq",
+      "t": "1 and 3, where two lines make angles 1, 2, 3, 4 in a circle",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "eq",
+      "t": "the two halves made by an angle bisector",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "eq",
+      "t": "A and B, when each makes 180° together with C",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "eq",
+      "t": "A and B, when each makes 90° together with C",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "eq",
+      "t": "two angles of a triangle with three equal sides",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "eq",
+      "t": "the angles across from each other in an open pair of scissors",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "eq",
+      "t": "two vertical angles, one of them 74°",
+      "e": {
+       "s180": "mixes-up-equal-and-180",
+       "s90": "may-be-guessing",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "two angles of a linear pair",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "neighbors where two lines cross",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "1 and 2, where two lines make angles 1, 2, 3, 4 in a circle",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "two supplementary angles that do not touch",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "the angles left and right of a pole that leans on flat ground",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "an angle and the one beside it on a straight line",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "112° and 68°",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s180",
+      "t": "x and 180° − x",
+      "e": {
+       "eq": "mixes-up-equal-and-180",
+       "s90": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "two complementary angles",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "the two smaller angles of a right triangle",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "the two parts of a cut square corner",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "37° and 53°",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "x and 90° − x",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "the angles of a ladder with the ground and with an upright wall",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "s90",
+      "t": "the angles of a slide with level ground and with an upright pole under its top",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "s90",
+      "t": "the parts of a right angle that a ray cuts",
+      "e": {
+       "eq": "may-be-guessing",
+       "s180": "mixes-up-90-and-180",
+       "no": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "g": "no",
+      "t": "two angles that share a side",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "two angles that look alike in a sketch",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "two acute angles",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "neighbors with a common side, but no straight line",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "an acute and an obtuse angle",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "the angles of two different corners of a room plan",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "two angles that share only their corner",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      }
+     },
+     {
+      "g": "no",
+      "t": "two angles of any triangle",
+      "e": {
+       "eq": "claims-more-than-is-given",
+       "s180": "claims-more-than-is-given",
+       "s90": "claims-more-than-is-given"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pairs-with-x",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pax",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two vertical angles are 2x + 10° and 70°.",
+      "a": "30",
+      "no": {
+       "50": "mixes-up-equal-and-180",
+       "60": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A linear pair: 3x and x + 20°",
+      "a": "40",
+      "no": {
+       "10": "mixes-up-equal-and-180",
+       "17.5": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A linear pair: 3x and x + 20°",
+      "a": "120°",
+      "no": {
+       "60°": "gives-the-other-of-the-two",
+       "40°": "stops-at-x"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two complementary angles: 2x and 3x",
+      "a": "36°",
+      "no": {
+       "18°": "stops-at-x",
+       "72°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two supplementary angles. One is 4 times the other.",
+      "a": "36°",
+      "no": {
+       "45°": "divides-by-one-part-too-few",
+       "18°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two complementary angles. One is 20° larger than the other.",
+      "a": "55°",
+      "no": {
+       "35°": "gives-the-other-of-the-two",
+       "65°": "halves-before-it-is-shared"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two lines cross. One angle is 38°.",
+      "a": "142°, 38°, 142°",
+      "no": {
+       "38°, 38°, 38°": "mixes-up-equal-and-180",
+       "52°, 38°, 52°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two lines cross. One angle is 90°.",
+      "a": "all are 90°",
+      "no": {
+       "only the opposite one is 90°": "leaves-one-out",
+       "they cannot be known": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two lines cross. Two of the angles make 100° together.",
+      "a": "50°",
+      "no": {
+       "80°": "mixes-up-equal-and-180",
+       "100°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two lines cross. Three of the four angles make 230° together.",
+      "a": "50°",
+      "no": {
+       "130°": "gives-the-other-of-the-two",
+       "65°": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two supplementary angles are equal.",
+      "a": "90°",
+      "no": {
+       "45°": "mixes-up-90-and-180",
+       "180°": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An angle and its supplement",
+      "a": "no, they would make more than 180°",
+      "no": {
+       "yes, if they do not touch": "may-be-guessing",
+       "yes, 100° and 100°": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An angle of 110°",
+      "a": "no, it is already over 90°",
+      "no": {
+       "yes, 70°": "mixes-up-90-and-180",
+       "yes, 20°": "subtracts-the-wrong-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The complement of an angle is 25°.",
+      "a": "115°",
+      "no": {
+       "65°": "stops-one-step-early",
+       "155°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The supplement of an angle minus its complement",
+      "a": "always 90°",
+      "no": {
+       "always 180°": "mixes-up-90-and-180",
+       "It depends on the angle.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An angle is 3 times its complement.",
+      "a": "67.5°",
+      "no": {
+       "22.5°": "gives-the-other-of-the-two",
+       "60°": "divides-by-one-part-too-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Angles A and B are supplementary.",
+      "a": "no, only their sum counts",
+      "no": {
+       "yes, else they are complementary": "mixes-up-90-and-180",
+       "yes, each such pair lies on a line": "thinks-pairs-must-touch"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Every linear pair is supplementary.",
+      "a": "no, supplementary angles can lie apart",
+      "no": {
+       "yes, both make 180°": "turns-the-theorem-round",
+       "yes, every pair on a line is one": "turns-the-theorem-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "All vertical angles are equal.",
+      "a": "no, the corners of a square are not",
+      "no": {
+       "yes, that is the same sentence": "turns-the-theorem-round",
+       "yes, if they are acute": "turns-the-theorem-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Proof, step 1: angles 1 and 2 lie on a line, so 1 + 2 = 180°. Step 2: angles 2 and 3 lie on the other line.",
+      "a": "2 + 3 = 180°, so 1 = 3",
+      "no": {
+       "2 = 3, so all are equal": "mixes-up-equal-and-180",
+       "1 + 3 = 180°, so 2 = 90°": "mixes-up-equal-and-180"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You measured vertical angles in ten drawings. They were equal each time.",
+      "a": "no, the two sums of 180° prove it",
+      "no": {
+       "yes, ten drawings are enough": "takes-examples-for-a-proof",
+       "yes, if the lines were straight": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A ray cuts a straight angle into two parts. Each part is halved.",
+      "a": "90°",
+      "no": {
+       "45°": "halves-twice",
+       "It depends on the ray.": "thinks-nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A slide makes 35° with level ground.",
+      "a": "55°",
+      "no": {
+       "35°": "thinks-the-angles-are-equal",
+       "145°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A leaning tower makes 86° with the ground on one side.",
+      "a": "94°",
+      "no": {
+       "86°": "thinks-the-angles-are-equal",
+       "4°": "mixes-up-90-and-180"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Three angles lie side by side on a straight line: 50°, x and x.",
+      "a": "65",
+      "no": {
+       "20": "mixes-up-90-and-180",
+       "130": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: vertical angles 4x and 60°\nLine 2: 4x + 60 = 180\nLine 3: x = 30",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "misses-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: linear pair 2x + 30 and x\nLine 2: 3x + 30 = 180\nLine 3: x = 50\nLine 4: the angles are 130° and 50°",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "finds-the-wrong-slip",
+       "Line 4 is wrong.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: complementary angles x and x + 10\nLine 2: 2x + 10 = 90\nLine 3: x = 40\nLine 4: the larger angle is 40°",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line 1: 1 and 2 share a side\nLine 2: so 1 + 2 = 180°\nLine 3: angle 1 is 70°, so angle 2 is 110°",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "claims-more-than-is-given"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Three lines go through one point. Two angles side by side are 40° and 75°.",
+      "a": "65°",
+      "no": {
+       "115°": "leaves-one-out",
+       "245°": "uses-the-wrong-total"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-and-half-on-a-line",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "50°",
+      "b": "130°",
+      "c": "25°",
+      "d": "65°"
+     },
+     {
+      "a": "70°",
+      "b": "110°",
+      "c": "35°",
+      "d": "55°"
+     },
+     {
+      "a": "40°",
+      "b": "140°",
+      "c": "20°",
+      "d": "70°"
+     },
+     {
+      "a": "84°",
+      "b": "96°",
+      "c": "42°",
+      "d": "48°"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a ruler, a protractor, a pencil",
+   "setup": "draw a straight line right across the sheet, a point P in its middle, and a ray from P that makes {a} with one side of the line; cut or tear nothing",
+   "ask": "how large is the other angle at P? ({b}) | bet: how large is the angle between the two lines that halve these angles? | fold the sheet through P so that the ray lies on the line on one side; open; fold again so that the ray lies on the line on the other side; open | measure the angle between the two creases | try another ray: does the angle change? | explain it: call the halves x and x, y and y; what do all four make together? what do x + y make?",
+   "watch": [
+    {
+     "see": "the creases do not pass through P:",
+     "means": "the fold slipped",
+     "next": "press at P with one finger, then fold"
+    },
+    {
+     "see": "the angle is 88° or 91°:",
+     "means": "folding and measuring are not exact",
+     "next": "the reason with x and y is"
+    },
+    {
+     "see": "the 90° are explained by “I measured it twice”:",
+     "means": "two examples, no proof",
+     "next": "use 2x + 2y = 180°"
+    },
+    {
+     "see": "the half angles are named, {c} and {d}, and added:",
+     "means": "right for this ray",
+     "next": "now without numbers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "angles on two parallel lines": "parallel-lines-and-transversals",
+  "first look at pairs of angles": "angle-relationships; could be one page with this one"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vertical_angles (from memory)"
+ ],
+ "lines": {
+  "pai": "Two angles are described. What do you know about them for sure? Tap one. Then tap the check mark.",
+  "pai.eq": "They are vertical angles, or halves of one angle, or both are what is left from the same angle.",
+  "pai.s180": "Side by side they fill a straight line, or it is said so.",
+  "pai.s90": "Side by side they fill a right angle, or the rest of a right triangle.",
+  "pai.no": "The facts allow many different pairs.",
+  "pai.w4": "Both are 180° − C.",
+  "pai.w5": "Both are 90° − C.",
+  "pai.w23": "Slide, ground and pole make a right triangle.",
+  "pai.w32": "Only all three have a fixed sum.",
+  "pax.i1": "What is x? Tap one. Then tap the check mark.",
+  "pax.i1.why": "They are equal: 2x = 60.",
+  "pax.i2": "What is x? Tap one. Then tap the check mark.",
+  "pax.i2.why": "4x + 20 = 180.",
+  "pax.i3": "How large is the larger angle? Tap one. Then tap the check mark.",
+  "pax.i3.why": "x = 40, so 3x = 120 and x + 20 = 60.",
+  "pax.i4": "How large is the smaller one? Tap one. Then tap the check mark.",
+  "pax.i4.why": "5x = 90, x = 18.",
+  "pax.i5": "How large is the smaller one? Tap one. Then tap the check mark.",
+  "pax.i5.why": "Five equal parts make 180°.",
+  "pax.i6": "How large is the larger one? Tap one. Then tap the check mark.",
+  "pax.i6.why": "90 − 20 = 70, half is 35, and 35 + 20 = 55.",
+  "pax.i7": "How large are the other three? Tap one. Then tap the check mark.",
+  "pax.i7.why": "Neighbors make 180°, opposite angles are equal.",
+  "pax.i8": "What about the others? Tap one. Then tap the check mark.",
+  "pax.i8.why": "180 − 90 = 90, and the opposite one is equal.",
+  "pax.i9": "How large is each of these two? Tap one. Then tap the check mark.",
+  "pax.i9.why": "Neighbors would make 180°. So they are vertical and equal.",
+  "pax.i10": "How large is the smallest angle? Tap one. Then tap the check mark.",
+  "pax.i10.why": "The fourth is 360 − 230 = 130, and its neighbor 50.",
+  "pax.i11": "How large is each? Tap one. Then tap the check mark.",
+  "pax.i11.why": "180 ÷ 2.",
+  "pax.i12": "Can both be obtuse? Tap one. Then tap the check mark.",
+  "pax.i12.why": "Two angles over 90° make over 180°.",
+  "pax.i13": "Does it have a complement? Tap one. Then tap the check mark.",
+  "pax.i13.why": "Together they would have to make 90°.",
+  "pax.i14": "How large is its supplement? Tap one. Then tap the check mark.",
+  "pax.i14.why": "The angle is 65°, and 180 − 65 = 115.",
+  "pax.i15": "How large is it? Tap one. Then tap the check mark.",
+  "pax.i15.why": "(180 − x) − (90 − x) = 90.",
+  "pax.i16": "How large is it? Tap one. Then tap the check mark.",
+  "pax.i16.why": "Four equal parts make 90°: 22.5° each.",
+  "pax.i17": "Must they share a side? Tap one. Then tap the check mark.",
+  "pax.i17.why": "A linear pair touches. Supplementary is the wider word.",
+  "pax.i18": "Is the converse true? Tap one. Then tap the check mark.",
+  "pax.i18.why": "100° here and 80° in another drawing make 180°, but no line.",
+  "pax.i19": "Are all equal angles vertical? Tap one. Then tap the check mark.",
+  "pax.i19.why": "Vertical angles need two lines that cross.",
+  "pax.i20": "What is step 3? Tap one. Then tap the check mark.",
+  "pax.i20.why": "Take the same angle 2 away from 180° both times.",
+  "pax.i21": "Is it proved? Tap one. Then tap the check mark.",
+  "pax.i21.why": "Measuring is not exact, and other drawings remain.",
+  "pax.i22": "What angle do the two halving lines make? Tap one. Then tap the check mark.",
+  "pax.i22.why": "Two halves of 180°.",
+  "pax.i23": "What angle does it make with an upright pole at its top? Tap one. Then tap the check mark.",
+  "pax.i23.why": "Slide, pole and ground make a right triangle.",
+  "pax.i24": "What about the other side? Tap one. Then tap the check mark.",
+  "pax.i24.why": "Together they make a straight line.",
+  "pax.i25": "What is x? Tap one. Then tap the check mark.",
+  "pax.i25.why": "180 − 50 = 130, shared by two.",
+  "pax.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i26.why": "Vertical angles are equal: 4x = 60, x = 15.",
+  "pax.i27": "What is true? Tap one. Then tap the check mark.",
+  "pax.i27.why": "130 + 50 = 180.",
+  "pax.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i28.why": "The larger one is x + 10 = 50°.",
+  "pax.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i29.why": "Sharing a side is not enough. The other two sides must make a straight line.",
+  "pax.i30": "How large is the third one on the same side of a line? Tap one. Then tap the check mark.",
+  "pax.i30.why": "The three of them fill a straight line: 180 − 115.",
+  "pai.w6": "All three angles of such a triangle have 60°."
+ }
+}

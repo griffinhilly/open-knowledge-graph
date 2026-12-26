@@ -1,0 +1,548 @@
+{
+ "topic": "slope-intercept-form",
+ "learner": "self",
+ "understand": {
+  "form": "y = mx + b: m is the slope, b the y where the line crosses the y-axis",
+  "story": "b is the amount at the start, m is what is added for each 1 of x",
+  "solve": "read m and b only when y stands alone",
+  "point": "the y-intercept is the point (0, b)",
+  "signs": "the sign in front of a number belongs to it: y = 4 − 3x has slope −3",
+  "upright": "an upright line cannot be written this way"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads the slope from an equation, whatever the order of the terms"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes the equation of a drawn line"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads start and rate in stories, equations and tables, and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "lays a start and a steady step with coins and shows them in table, graph and equation"
+  }
+ },
+ "errors": {
+  "reads-before-y-is-alone": {
+   "looks": "reads the numbers although y does not stand alone",
+   "suggests": "every term must first be divided by the number at y",
+   "next": "solve for y first"
+  },
+  "reads-the-order-not-the-x": {
+   "looks": "goes by the place of the numbers",
+   "suggests": "the slope is the number at x, wherever it stands",
+   "next": "underline the x and the number that touches it"
+  },
+  "takes-the-start-for-the-rate": {
+   "looks": "mixes up the start amount and the change",
+   "suggests": "one is there at x = 0, the other comes with each step",
+   "next": "what is y when x is 0?"
+  },
+  "counts-one-step-only": {
+   "looks": "adds the change once only",
+   "suggests": "it comes with every single step",
+   "next": "multiply it by x"
+  },
+  "mixes-up-zero-and-no-slope": {
+   "looks": "mixes up slope 0 and no slope",
+   "suggests": "a level line has slope 0; an upright line has none",
+   "next": "can you write y = 0x + 4?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out the value at 0",
+   "suggests": "the starting value is there before any step is taken",
+   "next": "put 0 in for x. What is y there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "spot-the-slope",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "equation"
+    ]
+   }
+  },
+  {
+   "id": "line-to-equation",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "lineEq",
+   "items": 8,
+   "params": {
+    "forms": [
+     "graph"
+    ]
+   }
+  },
+  {
+   "id": "start-and-step",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "slin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 4x − 7",
+      "a": "slope 4, y-intercept −7",
+      "no": {
+       "slope −7, y-intercept 4": "swaps-slope-and-intercept",
+       "slope 4, y-intercept 7": "loses-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = 6 − 2x",
+      "a": "−2",
+      "no": {
+       "2": "loses-the-sign-in-front",
+       "6": "reads-the-order-not-the-x"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = x + 9",
+      "a": "1",
+      "no": {
+       "0": "may-be-guessing",
+       "9": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = −8",
+      "a": "0",
+      "no": {
+       "1": "may-be-guessing",
+       "−8": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "3y = 6x + 12",
+      "a": "2",
+      "no": {
+       "6": "reads-before-y-is-alone",
+       "18": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−y = 5x − 1",
+      "a": "−5",
+      "no": {
+       "5": "reads-before-y-is-alone",
+       "−1": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 5(x + 2)",
+      "a": "at (0, 10)",
+      "no": {
+       "at (0, 2)": "multiplies-one-part-only",
+       "at (0, 5)": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = 3x",
+      "a": "at (0, 0)",
+      "no": {
+       "at (0, 3)": "swaps-slope-and-intercept",
+       "nowhere": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = 2x + 6",
+      "a": "(0, 6)",
+      "no": {
+       "(6, 0)": "swaps-x-and-y",
+       "(−3, 0)": "mixes-up-the-two-intercepts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A ride costs 4 dollars to get in and 2 dollars for each mile.",
+      "a": "y = 2x + 4",
+      "no": {
+       "y = 4x + 2": "takes-the-start-for-the-rate",
+       "y = 6x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = 15x + 40 tells the dollars Aya has after x weeks of saving.",
+      "a": "the dollars there at the start",
+      "no": {
+       "the dollars Aya saves every week": "takes-the-start-for-the-rate",
+       "the weeks of saving": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = 90 − 6x tells the pages left after x days of reading.",
+      "a": "the pages read each day",
+      "no": {
+       "the pages left at the start": "takes-the-start-for-the-rate",
+       "the days until the end": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tank holds 50 gallons. It loses 4 gallons an hour.",
+      "a": "y = −4x + 50",
+      "no": {
+       "y = 4x + 50": "loses-the-minus",
+       "y = 50x − 4": "takes-the-start-for-the-rate"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two phone plans: A is y = 10x + 5, B is y = 5x + 10.\nx is months, y is dollars.",
+      "a": "B",
+      "no": {
+       "A": "takes-the-start-for-the-rate",
+       "both cost the same": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two phone plans: A is y = 10x + 5, B is y = 5x + 10.\nx is months, y is dollars.",
+      "a": "after 1 month",
+      "no": {
+       "after 5 months": "may-be-guessing",
+       "at the start": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x: 0, 1, 2, 3\ny: 7, 5, 3, 1",
+      "a": "y = −2x + 7",
+      "no": {
+       "y = 7x − 2": "swaps-slope-and-intercept",
+       "y = 2x + 7": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x: 0, 2, 4\ny: 1, 7, 13",
+      "a": "y = 3x + 1",
+      "no": {
+       "y = 6x + 1": "gives-the-rise-only",
+       "y = x + 3": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "y = 2x + 3 is moved up by 5.",
+      "a": "y = 2x + 8",
+      "no": {
+       "y = 7x + 3": "takes-the-start-for-the-rate",
+       "y = 2x + 5": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "y = 2x + 3 is turned so that it falls just as steeply. It still crosses the y-axis at 3.",
+      "a": "y = −2x + 3",
+      "no": {
+       "y = 2x − 3": "swaps-slope-and-intercept",
+       "y = −2x − 3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ed: In y = mx + b the point b is where the line crosses the y-axis.",
+      "a": "b is a number, the point is (0, b).",
+      "no": {
+       "b is the place where it crosses the x-axis.": "mixes-up-the-two-intercepts",
+       "b tells how steep the line is.": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Uma: Every straight line can be written as y = mx + b.",
+      "a": "the upright line x = 4",
+      "no": {
+       "the level line y = 4": "mixes-up-zero-and-no-slope",
+       "the line y = x": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "2x + 5y = 20",
+      "a": "y = −(2/5)x + 4",
+      "no": {
+       "y = (2/5)x + 4": "loses-the-minus",
+       "y = −2x + 4": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 4x + 2y = 10\nLine 2: 2y = −4x + 10\nLine 3: y = −2x + 10",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x − y = 3\nLine 2: −y = 3 − x\nLine 3: y = 3 + x",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 3y = 9x − 6\nLine 2: y = 3x − 2\nLine 3: slope 3, y-intercept −2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "y = 0.5x + 20 tells the length of a spring in cm with x coins hanging on it.",
+      "a": "23 cm",
+      "no": {
+       "20.5 cm": "counts-one-step-only",
+       "26 cm": "takes-the-start-for-the-rate"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "y = −3x + 12",
+      "a": "4",
+      "no": {
+       "12": "mixes-up-the-two-intercepts",
+       "−4": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A line goes through (0, −1) and rises 3 for every 2 to the right.",
+      "a": "y = (3/2)x − 1",
+      "no": {
+       "y = (2/3)x − 1": "divides-run-by-rise",
+       "y = −x + 3/2": "swaps-slope-and-intercept"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Gus has 12 dollars and spends 1.50 dollars a day.",
+      "a": "12 − 1.5x",
+      "no": {
+       "1.5 − 12x": "takes-the-start-for-the-rate",
+       "10.5x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Line P: y = −6x + 1\nLine Q: y = 2x + 30",
+      "a": "P is steeper, Q crosses higher.",
+      "no": {
+       "Q is steeper and crosses higher.": "does-not-test-the-claim",
+       "Q is steeper, P crosses higher.": "swaps-slope-and-intercept"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-coin-jar",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "5",
+      "m": "2",
+      "d": "4",
+      "e": "y = 2x + 5",
+      "n": "9",
+      "v": "23"
+     },
+     {
+      "b": "3",
+      "m": "4",
+      "d": "4",
+      "e": "y = 4x + 3",
+      "n": "6",
+      "v": "27"
+     },
+     {
+      "b": "8",
+      "m": "1",
+      "d": "5",
+      "e": "y = x + 8",
+      "n": "20",
+      "v": "28"
+     },
+     {
+      "b": "1",
+      "m": "3",
+      "d": "4",
+      "e": "y = 3x + 1",
+      "n": "8",
+      "v": "25"
+     },
+     {
+      "b": "10",
+      "m": "2",
+      "d": "4",
+      "e": "y = 2x + 10",
+      "n": "7",
+      "v": "24"
+     }
+    ]
+   },
+   "materials": "about 30 coins or buttons, squared paper, a pencil",
+   "setup": "a jar has {b} coins at the start; each day {m} more go in",
+   "ask": "lay the coins of the start in a pile: day 0 | add {m} each day up to day {d} and write a table: day x, coins y | write the rule: {e} | foretell day {n} from the rule, then lay it or go on in the table: {v} | draw the points; where do they cross the y-axis, and how far up do they go from day to day? | in the rule, circle the number that belongs to the pile of day 0 and underline the one that comes each day | change one thing: twice as many at the start; which number changes, and how does the graph move?",
+   "watch": [
+    {
+     "see": "the rule gives the right number for day 0 only",
+     "means": "the two numbers may have changed places",
+     "next": "which one comes every day? it stands at x"
+    },
+    {
+     "see": "the rule is one day behind",
+     "means": "day 1 was taken as the start",
+     "next": "the start is day 0, before anything is added"
+    },
+    {
+     "see": "the new graph is steeper",
+     "means": "the daily number was changed as well",
+     "next": "keep the daily number; only the pile of day 0 grows"
+    },
+    {
+     "see": "table, graph and rule agree",
+     "means": "you can read the same two numbers in all three",
+     "next": "make a jar from which 2 are taken each day; what happens to the slope?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "point-slope form and standard form": "pages of their own",
+  "fresh stories with a start and a rate": "no generator; the game and the card have fixed ones"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-5-use-the-slope-intercept-form-of-an-equation-of-a-line"
+ ],
+ "lines": {
+  "slin.i1": "What do 4 and −7 tell? Tap one. Then tap the check mark.",
+  "slin.i1.why": "The number at x is the slope. The minus belongs to the 7.",
+  "slin.i2": "What is the slope? Tap one. Then tap the check mark.",
+  "slin.i2.why": "The −2 touches the x, so it is the slope. It may stand last.",
+  "slin.i3": "Which slope does this line have? Tap one. Then tap the check mark.",
+  "slin.i3.why": "x is the same as 1x.",
+  "slin.i4": "What is the slope? Tap one. Then tap the check mark.",
+  "slin.i4.why": "It is y = 0x − 8, a level line.",
+  "slin.i5": "What is the slope? Tap one. Then tap the check mark.",
+  "slin.i5.why": "Divide every term by 3: y = 2x + 4.",
+  "slin.i6": "What is the slope? Tap one. Then tap the check mark.",
+  "slin.i6.why": "Change every sign: y = −5x + 1.",
+  "slin.i7": "Where does the line cross the y-axis? Tap one. Then tap the check mark.",
+  "slin.i7.why": "Without parentheses it is y = 5x + 10.",
+  "slin.i8": "Where does the line cross the y-axis? Tap one. Then tap the check mark.",
+  "slin.i8.why": "There is no number at the end, so b is 0.",
+  "slin.i9": "Which point is the y-intercept? Tap one. Then tap the check mark.",
+  "slin.i9.why": "On the y-axis x is 0. (−3, 0) lies on the x-axis.",
+  "slin.i10": "Which equation gives the cost y for x miles? Tap one. Then tap the check mark.",
+  "slin.i10.why": "4 dollars are there at 0 miles. Each mile adds 2.",
+  "slin.i11": "What does the 40 tell? Tap one. Then tap the check mark.",
+  "slin.i11.why": "At x = 0 it is y = 40.",
+  "slin.i12": "What does the 6 tell? Tap one. Then tap the check mark.",
+  "slin.i12.why": "Each day takes 6 away from the 90. The book is done after 15 days.",
+  "slin.i13": "Which equation gives the gallons y after x hours? Tap one. Then tap the check mark.",
+  "slin.i13.why": "Losing is a negative slope. The 50 is there at the start.",
+  "slin.i14": "Which plan costs more to start with? Tap one. Then tap the check mark.",
+  "slin.i14.why": "At x = 0, A is 5 and B is 10.",
+  "slin.i15": "When do both cost the same? Tap one. Then tap the check mark.",
+  "slin.i15.why": "At x = 1 both are 15 dollars.",
+  "slin.i16": "Which equation fits? Tap one. Then tap the check mark.",
+  "slin.i16.why": "At x = 0 it is 7, and each step takes 2 away.",
+  "slin.i17": "Which equation fits? Tap one. Then tap the check mark.",
+  "slin.i17.why": "y grows by 6 while x grows by 2, so the slope is 3.",
+  "slin.i18": "What is the new equation? Tap one. Then tap the check mark.",
+  "slin.i18.why": "Every point is 5 higher, also the crossing: 3 + 5. The steepness stays.",
+  "slin.i19": "What is the new equation? Tap one. Then tap the check mark.",
+  "slin.i19.why": "Only the slope changes its sign.",
+  "slin.i20": "What is not quite right? Tap one. Then tap the check mark.",
+  "slin.i20.why": "A point has two numbers. On the y-axis the first one is 0.",
+  "slin.i21": "Which line breaks this? Tap one. Then tap the check mark.",
+  "slin.i21.why": "For x = 4 there is no single y. The level line is y = 0x + 4.",
+  "slin.i22": "What is it in the form y = mx + b? Tap one. Then tap the check mark.",
+  "slin.i22.why": "5y = −2x + 20. Then divide every term by 5.",
+  "slin.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slin.i23.why": "The 10 must be divided by 2 as well: y = −2x + 5.",
+  "slin.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slin.i24.why": "Every sign changes: y = −3 + x.",
+  "slin.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slin.i25.why": "Every term was divided by 3, and both numbers are read with their signs.",
+  "slin.i26": "How long is it with 6 coins? Tap one. Then tap the check mark.",
+  "slin.i26.why": "0.5 · 6 = 3, and 20 + 3 = 23.",
+  "slin.i27": "For which x is y equal to 0? Tap one. Then tap the check mark.",
+  "slin.i27.why": "−3 · 4 + 12 = 0.",
+  "slin.i28": "Which equation is it? Tap one. Then tap the check mark.",
+  "slin.i28.why": "Slope 3/2, crossing at −1.",
+  "slin.i29": "How much is left after x days? Tap one. Then tap the check mark.",
+  "slin.i29.why": "Start 12, slope −1.5. The start may be written first.",
+  "slin.i30": "Which statement is true? Tap one. Then tap the check mark.",
+  "slin.i30.why": "6 down for each 1 across is steeper than 2 up. 30 is higher than 1."
+ }
+}

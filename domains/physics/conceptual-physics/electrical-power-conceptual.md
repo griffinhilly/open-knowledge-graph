@@ -21,23 +21,31 @@ status: validated
 # Electrical Power: P = IV
 
 ## Core Idea
-Electrical power is the rate at which electrical energy is converted into other forms (light, heat, motion). The formula is P = IV, where P is power in watts, I is current in amps, and V is voltage in volts. Using Ohm's Law, this can also be written as P = I²R or P = V²/R. Devices with higher power ratings use energy faster and typically produce more output (brighter light, more heat, stronger motor).
+Electric power tells how much energy a device takes from the line each second. You find it as current × voltage, and 1 ampere × 1 volt is 1 watt. The bill counts energy, which is kilowatts × hours. Watts tell what a device draws, not how well it does its job.
 
 ## How It's Best Learned
-Read the wattage labels on different household appliances and calculate their current draw. Compare the brightness of different light bulbs using their power ratings. Calculate the cost of running appliances by converting watts to kilowatt-hours.
+1. Take printed labels from a catalog, a store page or the table in this lesson.
+2. Find the current: watts divided by volts.
+3. Find the energy: kilowatts times hours. Then the cost: kilowatt-hours times the price.
+4. Compare a strong device used briefly with a weak one that runs all day.
+5. For lamps, compare lumens for the light and watts for the cost.
+6. Stuck? 1,000 watts for 1 hour is 1 kilowatt-hour.
+
+Work on paper only. Do not unplug, turn over, open or touch a device to read its label.
 
 ## Common Misconceptions
-- Higher voltage always means higher power. (Power depends on both voltage and current. A high-voltage, low-current circuit might deliver less power than a low-voltage, high-current one.)
-- Power and energy are the same thing. (Power is the rate of energy use. A 100 W bulb uses 100 joules per second. The total energy used depends on how long it runs.)
-- A device's wattage is fixed regardless of the circuit. (A device's power consumption depends on the actual voltage and current it receives, which can change in different circuit configurations.)
-- Watts only apply to electrical devices. (Watts measure any type of power — mechanical, thermal, or electrical. Electrical power just happens to be easily calculated using P = IV.)
+- “More watts, more light.” An LED of 9 watts can match an old bulb of about 60 watts. Light is told in lumens.
+- “More volts, more power.” The current counts as well.
+- “Watts are what we pay for.” We pay for kilowatt-hours, which are kilowatts × hours.
+- “Twice the current, twice the heat.” In the same wire it is four times the heat.
+- “Watts are only electric.” Every kind of power is counted in watts.
 
 ## Questions
 
 ```yaml
 - question: "A toaster draws 10 A from a 120 V outlet. What is its power consumption?"
   type: multiple-choice
-  options: ["12 W", "130 W", "1,200 W", "1.2 W"]
+  options: ["12 W", "130 W", "1,200 W", "12,000 W"]
   answer: 2
   explanation: "P = IV = 10 A × 120 V = 1,200 W (or 1.2 kW)."
 
@@ -53,12 +61,25 @@ Read the wattage labels on different household appliances and calculate their cu
 ```
 
 ## Explainer
-Every electrical device you use — a phone charger, a hair dryer, a refrigerator — converts electrical energy into something useful: light, heat, motion, or computation. **Electrical power** measures how quickly this energy conversion happens. The formula is **P = IV**, where P is power in watts, I is current in amps, and V is voltage in volts.
+A hair dryer and a phone charger can use the same kind of outlet. Why does the dryer get so much more energy each second? It lets more current through.
 
-Think of it this way: voltage tells you how much energy each unit of charge carries, and current tells you how many units of charge flow per second. Multiply them together and you get the total energy delivered per second — which is power. A device drawing 2 amps at 120 volts uses P = 2 × 120 = 240 watts, meaning it converts 240 joules of electrical energy into other forms every second.
+**Volts** tell how much energy each bit of charge carries. **Amperes** tell how much charge passes each second. Multiply them, and you get the energy each second. That is **electric power**, measured in **watts**:
 
-By combining P = IV with **Ohm's Law** (V = IR), you can derive two alternative forms. Substituting V = IR into P = IV gives **P = I²R** — useful when you know current and resistance. Substituting I = V/R gives **P = V²/R** — useful when you know voltage and resistance. The P = I²R form reveals something important: power depends on current squared. This means doubling the current through a resistor does not just double the heat — it **quadruples** it. This is why overloaded circuits and bad wiring connections are fire hazards.
+power = current × voltage
 
-Your electricity bill is based on **energy**, not power. The unit is the **kilowatt-hour** (kWh), which is power times time: one kilowatt running for one hour uses 1 kWh. A 2,000 W space heater running for 3 hours uses 2 × 3 = 6 kWh. If electricity costs $0.12 per kWh, that heating session costs $0.72. Understanding power ratings helps you make informed decisions about energy use and costs.
+**A worked example.** A device draws 0.5 A at 120 V.
 
-Electrical power also explains why power lines use extremely high voltages (hundreds of thousands of volts) to transmit electricity over long distances. From P = I²R, the energy lost as heat in the wires depends on current squared. By stepping up the voltage and reducing the current (while delivering the same power, since P = IV), the energy lost in transmission drops dramatically. This insight is the reason transformers and the power grid work the way they do.
+1. 0.5 × 120 = 60 W.
+2. So it takes 60 joules of energy each second.
+
+**Backward.** A heater of 1,500 W runs at 120 V. Its current is 1,500 ÷ 120 = 12.5 A.
+
+**The bill** counts energy, not power. The unit is the **kilowatt-hour** (kWh), and 1 kW is 1,000 W. That heater, at 1.5 kW, runs for 4 hours: 1.5 × 4 = 6 kWh. At 20 cents each, that costs 120 cents, or 1 dollar 20. Prices differ from place to place.
+
+**The square.** Take a resistor of 3 Ω. With 2 A it has 6 V across it and turns 12 W into heat. With 4 A it has 12 V and turns 48 W into heat. Twice the current gives four times the heat.
+
+So too many devices on one line are dangerous. The wires can get hot enough to start a fire. A breaker opens the line before that. If it trips, tell a grown-up, and do not just switch it on again.
+
+**Lamps.** Watts tell what a lamp draws. An old bulb turns most of it into heat. An LED gives the same light with far fewer watts.
+
+**Power lines** use very high voltage, so the current and the heat in the wires stay small. Stay far away from them and from anything that hangs on them.

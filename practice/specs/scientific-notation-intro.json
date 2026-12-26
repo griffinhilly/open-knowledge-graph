@@ -1,0 +1,566 @@
+{
+ "topic": "scientific-notation-intro",
+ "learner": "self",
+ "understand": {
+  "form": "front number times a power of 10; the front number is at least 1 and less than 10 (or its negative)",
+  "positive": "10⁴ moves the point 4 places to the right: 4.5 × 10⁴ = 45,000",
+  "negative": "10⁻⁴ is 1 ÷ 10,000 and moves the point 4 places to the left: 0.00045; the number stays above zero",
+  "places": "the exponent counts places, not zeros",
+  "compare": "for positive numbers compare the exponents first, then the front numbers"
+ },
+ "can": {
+  "write-the-exponent": {
+   "claim": "produce",
+   "does": "finds the power of 10 for large and small numbers"
+  },
+  "back-to-a-plain-number": {
+   "claim": "produce",
+   "does": "writes a number in scientific notation as an ordinary number"
+  },
+  "big-small-and-in-form": {
+   "claim": "transfer",
+   "does": "checks the form, compares, reads calculator displays and measurements, finds slips"
+  },
+  "a-ladder-of-tens": {
+   "claim": "explain",
+   "does": "places measured numbers on a ladder of powers of ten and explains the steps"
+  }
+ },
+ "errors": {
+  "front-number-out-of-range": {
+   "looks": "leaves a front number of 10 or more, or below 1",
+   "suggests": "the front number is at least 1 and less than 10",
+   "next": "move one 10 into the power"
+  },
+  "drops-a-zero-inside": {
+   "looks": "loses a zero between other digits",
+   "suggests": "a zero inside holds a place",
+   "next": "write the number out again"
+  },
+  "looks-at-the-front-number-only": {
+   "looks": "compares the front numbers only",
+   "suggests": "the exponent decides first",
+   "next": "compare the powers of ten"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-the-two-minus-signs": {
+   "looks": "mixes up a minus in the exponent with a minus in front, or two different minus signs",
+   "suggests": "a negative exponent makes a small number, not a negative one",
+   "next": "where does the minus stand?"
+  },
+  "takes-the-difference-for-the-factor": {
+   "looks": "gives the difference of the exponents as the factor",
+   "suggests": "one step in the exponent is a factor of 10",
+   "next": "write out the power of ten"
+  },
+  "reads-the-e-as-a-power": {
+   "looks": "reads the E of the calculator in another way",
+   "suggests": "E5 means × 10⁵",
+   "next": "write it with a power of ten"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "forgets-the-units": {
+   "looks": "mixes centimeters, meters and liters",
+   "suggests": "change one length first, then count in all three directions",
+   "next": "how many centimeters are in one meter?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-the-exponent",
+   "can": "write-the-exponent",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sci",
+   "items": 8,
+   "params": {
+    "forms": [
+     "write"
+    ]
+   }
+  },
+  {
+   "id": "back-to-a-plain-number",
+   "can": "back-to-a-plain-number",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sci",
+   "items": 8,
+   "params": {
+    "forms": [
+     "read"
+    ]
+   }
+  },
+  {
+   "id": "big-small-and-in-form",
+   "can": "big-small-and-in-form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "scia",
+    "items": [
+     {
+      "id": "i1",
+      "show": "70,000",
+      "a": "7 × 10⁴",
+      "no": {
+       "70 × 10³": "front-number-out-of-range",
+       "7 × 10⁵": "counts-one-place-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "0.0061",
+      "a": "6.1 × 10⁻³",
+      "no": {
+       "6.1 × 10³": "loses-the-minus",
+       "6.1 × 10⁻²": "counts-the-zeros"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "502,000",
+      "a": "5.02 × 10⁵",
+      "no": {
+       "5.2 × 10⁵": "drops-a-zero-inside",
+       "5.02 × 10³": "counts-the-zeros"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "scientific notation",
+      "a": "1 × 10⁶",
+      "no": {
+       "0.4 × 10⁶": "front-number-out-of-range",
+       "10 × 10⁶": "front-number-out-of-range"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "8 × 10⁵ or 3 × 10⁶",
+      "a": "3 × 10⁶",
+      "no": {
+       "8 × 10⁵": "looks-at-the-front-number-only",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "3 × 10⁻² or 8 × 10⁻³",
+      "a": "3 × 10⁻²",
+      "no": {
+       "8 × 10⁻³": "looks-at-the-front-number-only",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "4 × 10⁻⁵",
+      "a": "between 0 and 1",
+      "no": {
+       "below zero": "makes-the-number-negative",
+       "larger than 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−4 × 10³",
+      "a": "below zero",
+      "no": {
+       "between 0 and 1": "mixes-up-the-two-minus-signs",
+       "larger than 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6.4 × 10³",
+      "a": "6,400",
+      "no": {
+       "64,000": "writes-that-many-zeros",
+       "0.0064": "moves-the-point-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3.5 × 10⁰",
+      "a": "3.5",
+      "no": {
+       "0": "takes-power-zero-as-zero",
+       "35": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "84 × 10⁶",
+      "a": "8.4 × 10⁷",
+      "no": {
+       "8.4 × 10⁶": "forgets-to-adjust-the-power",
+       "8.4 × 10⁵": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "0.9 × 10⁷",
+      "a": "9 × 10⁶",
+      "no": {
+       "9 × 10⁷": "forgets-to-adjust-the-power",
+       "9 × 10⁸": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "45 × 10⁻³",
+      "a": "4.5 × 10⁻²",
+      "no": {
+       "4.5 × 10⁻⁴": "goes-the-wrong-way",
+       "4.5 × 10⁻³": "forgets-to-adjust-the-power"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "5 × 10⁹ and 5 × 10⁶",
+      "a": "1,000 times",
+      "no": {
+       "3 times": "takes-the-difference-for-the-factor",
+       "1.5 times": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "6 × 10⁴ and 2 × 10⁴",
+      "a": "The first is 3 times the second.",
+      "no": {
+       "The first is 4 times the second.": "subtracts-instead",
+       "The first is 10,000 times the second.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The Sun is about 150,000,000 km away.",
+      "a": "1.5 × 10⁸ km",
+      "no": {
+       "1.5 × 10⁷ km": "counts-the-zeros",
+       "15 × 10⁸ km": "front-number-out-of-range"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "about 9,460,000,000,000 km",
+      "a": "9.46 × 10¹² km",
+      "no": {
+       "9.46 × 10¹⁰ km": "counts-the-zeros",
+       "946 × 10¹² km": "front-number-out-of-range"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A hair can be 0.00007 m thick.",
+      "a": "7 × 10⁻⁵ m",
+      "no": {
+       "7 × 10⁻⁴ m": "counts-the-zeros",
+       "7 × 10⁵ m": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Its display shows 4.7E8.",
+      "a": "4.7 × 10⁸",
+      "no": {
+       "4.7⁸": "reads-the-e-as-a-power",
+       "4.7 + 8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "at least 1 and less than 10",
+      "a": "So each number has one form.",
+      "no": {
+       "So the numbers stay small.": "misses-the-reason",
+       "So no exponent is negative.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "5 × 10⁻³, 2 × 10⁻¹, 9 × 10⁻⁴",
+      "a": "9 × 10⁻⁴, 5 × 10⁻³, 2 × 10⁻¹",
+      "no": {
+       "2 × 10⁻¹, 5 × 10⁻³, 9 × 10⁻⁴": "looks-at-the-front-number-only",
+       "9 × 10⁻⁴, 2 × 10⁻¹, 5 × 10⁻³": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 0.00032\nLine 2: the point moves 4 places\nLine 3: = 3.2 × 10⁴",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 48,000\nLine 2: the point moves 3 places\nLine 3: = 4.8 × 10³",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "counts-the-zeros"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 720 × 10³\nLine 2: 720 = 7.2 × 10²\nLine 3: = 7.2 × 10⁵",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A number in scientific notation has the exponent 6.",
+      "a": "It has 7 digits before the point.",
+      "no": {
+       "It has 6 zeros at the end.": "counts-the-zeros",
+       "It is exactly one million.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "4 × 10⁷",
+      "a": "4 × 10⁸",
+      "no": {
+       "40 × 10⁸": "front-number-out-of-range",
+       "4 × 10⁷⁰": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "10⁶",
+      "a": "5 × 10⁵",
+      "no": {
+       "10³": "divides-the-exponents",
+       "5 × 10⁶": "forgets-to-adjust-the-power"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 × 10⁹ seconds. A year has about 3.15 × 10⁷ seconds.",
+      "a": "about 32 years",
+      "no": {
+       "about 32 days": "forgets-the-units",
+       "about 2 years": "takes-the-difference-for-the-factor"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "7.03 × 10²",
+      "a": "703",
+      "no": {
+       "73": "drops-a-zero-inside",
+       "70,300": "writes-that-many-zeros"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "0.000808",
+      "a": "8.08 × 10⁻⁴",
+      "no": {
+       "8.8 × 10⁻⁴": "drops-a-zero-inside",
+       "8.08 × 10⁻³": "counts-the-zeros"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“3.1 × 10⁴ ends in 4 zeros.”",
+      "a": "No, it is 31,000.",
+      "no": {
+       "Yes, the exponent says so.": "writes-that-many-zeros",
+       "No, it ends in 5 zeros.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "about 5,972 followed by 21 zeros",
+      "a": "5.972 × 10²⁴",
+      "no": {
+       "5.972 × 10²¹": "forgets-to-adjust-the-power",
+       "5,972 × 10²⁴": "front-number-out-of-range"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-ladder-of-tens",
+   "can": "a-ladder-of-tens",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "times in seconds: a minute 60, a day 86,400, a year of 365 days 31,536,000",
+      "a": "6 × 10¹, 8.64 × 10⁴, 3.1536 × 10⁷",
+      "q": "the year with the day"
+     },
+     {
+      "w": "lengths in meters: a door 2, a marathon about 42,000, once around Earth about 40,000,000",
+      "a": "2 × 10⁰, 4.2 × 10⁴, 4 × 10⁷",
+      "q": "the way around Earth with the door"
+     },
+     {
+      "w": "thicknesses in meters: a hair 0.00007, a sheet of paper 0.0001, a coin 0.002",
+      "a": "7 × 10⁻⁵, 1 × 10⁻⁴, 2 × 10⁻³",
+      "q": "the coin with the sheet of paper"
+     },
+     {
+      "w": "counts: sheets in a pack 500, letters in a book about 400,000, seconds in 100 years of 365 days 3,153,600,000",
+      "a": "5 × 10², 4 × 10⁵, 3.1536 × 10⁹",
+      "q": "the letters with the sheets"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, a pencil",
+   "setup": "draw a ladder with the rungs 10⁻⁵, 10⁻⁴ and so on up to 10⁹; write the plain number beside each rung",
+   "ask": "today: {w} | write each one in scientific notation ({a}) and put it between the right rungs | how many rungs up from one to the next, and how many times as large is that? | compare {q}: roughly how many times? | write a rule for somebody who counts zeros: why does that fail for 86,400 or for 0.002?",
+   "watch": [
+    {
+     "see": "a small number hangs on the wrong side of 10⁰",
+     "means": "the sign of the exponent got lost",
+     "next": "is it more or less than 1?"
+    },
+    {
+     "see": "three rungs are taken for 3 times",
+     "means": "each rung is another 10 as a factor",
+     "next": "multiply 10 × 10 × 10"
+    },
+    {
+     "see": "the front number is 10 or more",
+     "means": "it belongs one rung higher",
+     "next": "divide it by 10 and add 1 to the exponent"
+    },
+    {
+     "see": "the rule speaks of places the point moves",
+     "means": "that works for all numbers",
+     "next": "test it with 1.05 × 10⁶"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the front number as well with fresh numbers": "the form gives the front number and asks only for the exponent; the list has both",
+  "multiplying and dividing": "scientific-notation-operations"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+ ],
+ "lines": {
+  "scia.i1": "How do you write it in scientific notation? Tap one. Then tap the check mark.",
+  "scia.i1.why": "The point moves 4 places, from 7 to 70,000. 70 × 10³ has the right value, but 70 is not less than 10.",
+  "scia.i2": "How do you write this small number? Tap one. Then tap the check mark.",
+  "scia.i2.why": "From 6.1 the point moves 3 places to the left.",
+  "scia.i3": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "scia.i3.why": "The point moves 5 places. The 0 between 5 and 2 stays.",
+  "scia.i4": "Which one has the right form? Tap one. Then tap the check mark.",
+  "scia.i4.why": "The front number is at least 1 and less than 10. So 1 is allowed and 10 is not.",
+  "scia.i5": "Which number is larger? Tap one. Then tap the check mark.",
+  "scia.i5.why": "3,000,000 is more than 800,000. The larger exponent wins.",
+  "scia.i6": "Which of the two is larger? Tap one. Then tap the check mark.",
+  "scia.i6.why": "0.03 is more than 0.008. The exponent −2 is larger than −3.",
+  "scia.i7": "What kind of number is this? Tap one. Then tap the check mark.",
+  "scia.i7.why": "It is 0.00004. The minus in the exponent means dividing by 10.",
+  "scia.i8": "Where does this number lie? Tap one. Then tap the check mark.",
+  "scia.i8.why": "It is −4,000. This minus stands in front of the whole number.",
+  "scia.i9": "Write it as a plain number. Tap one. Then tap the check mark.",
+  "scia.i9.why": "The point moves 3 places. One place is used up by the 4.",
+  "scia.i10": "What is this worth? Tap one. Then tap the check mark.",
+  "scia.i10.why": "10⁰ is 1: the point does not move.",
+  "scia.i11": "Bring it into scientific notation. Tap one. Then tap the check mark.",
+  "scia.i11.why": "84 = 8.4 × 10, so one more 10 goes into the power.",
+  "scia.i12": "How does it look in the right form? Tap one. Then tap the check mark.",
+  "scia.i12.why": "The front number became 10 times as large, so the power gets one 10 less.",
+  "scia.i13": "What is the right form of this? Tap one. Then tap the check mark.",
+  "scia.i13.why": "Both are 0.045. From −3 one step up is −2.",
+  "scia.i14": "How many times as large is the first? Tap one. Then tap the check mark.",
+  "scia.i14.why": "Three more tens as factors: 10 × 10 × 10 = 1,000.",
+  "scia.i15": "How do these two compare? Tap one. Then tap the check mark.",
+  "scia.i15.why": "The powers are equal, and 6 ÷ 2 = 3.",
+  "scia.i16": "Which one fits? Tap one. Then tap the check mark.",
+  "scia.i16.why": "There are 7 zeros, but the point moves 8 places.",
+  "scia.i17": "How long is a light-year? Tap one. Then tap the check mark.",
+  "scia.i17.why": "Behind the 9 there are 12 more digits.",
+  "scia.i18": "How thick is it? Tap one. Then tap the check mark.",
+  "scia.i18.why": "The 7 stands in the fifth place after the point.",
+  "scia.i19": "What does the calculator mean? Tap one. Then tap the check mark.",
+  "scia.i19.why": "On many calculators E stands for “times 10 to the power”.",
+  "scia.i20": "Why does the front number have limits? Tap one. Then tap the check mark.",
+  "scia.i20.why": "Without the rule 93 × 10⁶, 9.3 × 10⁷ and 0.93 × 10⁸ would all do for the same number.",
+  "scia.i21": "Which row goes from small to large? Tap one. Then tap the check mark.",
+  "scia.i21.why": "0.0009, 0.005, 0.2: exponents −4, −3, −1.",
+  "scia.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "scia.i22.why": "3.2 × 10⁴ is 32,000. For a small number it must be 10⁻⁴.",
+  "scia.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "scia.i23.why": "From 4.8 to 48,000 it moves 4 places: 4.8 × 10⁴.",
+  "scia.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "scia.i24.why": "Both are 720,000.",
+  "scia.i25": "What do you know about it? Tap one. Then tap the check mark.",
+  "scia.i25.why": "For example 2.345678 × 10⁶ = 2,345,678: seven digits and no zero.",
+  "scia.i26": "What is 10 times as much? Tap one. Then tap the check mark.",
+  "scia.i26.why": "One more 10 as a factor: the exponent grows by 1.",
+  "scia.i27": "What is half of it? Tap one. Then tap the check mark.",
+  "scia.i27.why": "Half a million is 500,000.",
+  "scia.i28": "About how long is that? Tap one. Then tap the check mark.",
+  "scia.i28.why": "1,000,000,000 ÷ 31,500,000 is about 32.",
+  "scia.i29": "Which plain number is it? Tap one. Then tap the check mark.",
+  "scia.i29.why": "The point moves 2 places: 703.",
+  "scia.i30": "Which form is right? Tap one. Then tap the check mark.",
+  "scia.i30.why": "The first 8 stands in the fourth place after the point.",
+  "scia.i31": "Is that right? Tap one. Then tap the check mark.",
+  "scia.i31.why": "One of the four places is taken by the 1.",
+  "scia.i32": "What is the mass of Earth in kilograms? Tap one. Then tap the check mark.",
+  "scia.i32.why": "The point moves 3 places inside 5,972 and 21 more: 24."
+ }
+}

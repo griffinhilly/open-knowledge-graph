@@ -25,44 +25,73 @@ status: validated
 # Hydraulic Systems in Engineering
 
 ## Core Idea
-Hydraulic systems use pressurized liquid (usually oil) to transmit force and motion. Based on Pascal's principle -- pressure applied to a confined fluid is transmitted equally in all directions -- hydraulic systems can multiply force by using pistons of different sizes. A small force on a small piston creates pressure that acts on a larger piston, producing a proportionally larger force. The mechanical advantage equals the ratio of piston areas: MA = A_large / A_small. Hydraulic systems are used in car brakes, construction equipment, aircraft controls, and industrial presses because they can generate enormous forces from compact, controllable systems.
+Push on a liquid that is shut in, and the pressure is the same everywhere in it, in every direction, at the same height. Pressure is force divided by area. So a large piston gets a larger force than a small one. Machines that use this are called hydraulic. The price is the way: the small piston has to go farther.
 
 ## How It's Best Learned
-Use a hydraulic syringe setup: connect two syringes of different sizes with a tube filled with water. Push on the small syringe and observe the large syringe move with more force but less distance. Measure forces with spring scales and compare to the area ratio. Calculate the work done on each side to verify energy conservation. Discuss why hydraulic fluid must be incompressible (liquids work; air does not).
+1. On squared paper, draw a narrow tube 1 square wide and a wide one 4 squares wide.
+
+2. Push the narrow piston down by 8 squares. 8 bits of oil go over.
+
+3. Fill them into the wide tube. They make 2 rows, so it rises 2 squares.
+
+4. You push with 10 N on 1 square. The pressure is the same, so 4 squares give 40 N.
+
+5. Check: 10 × 8 = 80 and 40 × 2 = 80.
+
+6. Now think of the real thing, where pistons are round. Draw circles 2 cm and 4 cm wide and count the squares inside. The large one has about four times as many.
+
+If you are stuck, find the pressure first, then the force.
+
+Stay with paper: no jack, no pump and no hose under pressure. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Hydraulic systems create force from nothing. (Like all machines, hydraulics trade force for distance. The small piston moves a large distance while the large piston moves a small distance. Total work is conserved.)
-- Water is the best hydraulic fluid. (Specialized hydraulic oil is used because it lubricates moving parts, resists corrosion, handles temperature extremes, and has carefully controlled viscosity. Water would cause rust and has poor lubricating properties.)
-- Hydraulic systems can be filled with air instead of liquid. (Air is compressible -- push on one end, and the air just compresses instead of transmitting the force. Hydraulic systems require an incompressible fluid. Pneumatic systems use air but work differently.)
-- Hydraulic pressure acts in only one direction. (Pascal's principle states that pressure in a confined fluid acts equally in ALL directions. This is why hydraulic hoses can be routed through any path -- the pressure transmits regardless of the tube's shape or orientation.)
+- “Oil makes force out of nothing.” More force is paid for with less way.
+- “The force is the same everywhere in the oil.” The pressure is the same, but the force depends on the area.
+- “Twice as wide, twice the force.” Twice as wide is four times the area, so four times the force.
+- The idea that “air would do as well” is wrong. Air can be squeezed together, so the piston gives way like a spring.
+- “Corners in the hose use up the push.” They do not, in oil at rest.
 
 ## Questions
 
 ```yaml
-- question: "A hydraulic lift has a small piston with area 10 cm² and a large piston with area 200 cm². If you apply 50 N to the small piston, what force does the large piston produce?"
+- question: "A small piston has 10 cm², a large one 200 cm². You push the small one down 40 cm with 50 N. What does the large one do, without friction?"
   type: multiple-choice
-  options: ["50 N", "250 N", "1000 N", "10000 N"]
+  options: ["It rises 40 cm with 1,000 N", "It rises 40 cm with 50 N", "It rises 2 cm with 1,000 N", "It rises 800 cm with 2.5 N"]
   answer: 2
-  explanation: "Pressure = 50 N / 10 cm² = 5 N/cm². This pressure acts on the large piston: F = 5 N/cm² × 200 cm² = 1000 N. The mechanical advantage is 200/10 = 20, and 50 × 20 = 1000 N."
+  explanation: "The pressure is 50 ÷ 10 = 5 N per cm², so the large piston gives 5 × 200 = 1,000 N. The 400 cm³ of oil fill the large tube only 2 cm high. More force with the same way would be work from nothing."
 
 - question: "In a hydraulic system, the small piston moves farther than the large piston."
   type: true-false
   answer: true
-  explanation: "Conservation of energy requires that the volume of fluid displaced is the same on both sides. Since the small piston has less area, it must travel a greater distance to displace the same volume. This is the distance-force tradeoff: force is multiplied, but distance is divided."
+  explanation: "The oil that leaves the small tube has to fit into the large one. The small piston has less area, so it must go farther to move the same oil. More force is paid for with more way."
 
 - question: "Why do car brakes use hydraulic fluid instead of cables to transmit braking force?"
   type: short-answer
-  answer: "Hydraulic fluid transmits pressure equally to all four brake calipers simultaneously, ensures consistent braking force regardless of how the brake lines are routed, and allows force multiplication through different piston sizes. Cables would require complex routing to reach all wheels and would not distribute force as evenly."
-  explanation: "Hydraulic brakes also self-adjust, have fewer wear points than cable systems, and provide better feel feedback to the driver. Pascal's principle ensures that the master cylinder pressure reaches all wheel cylinders equally, which is critical for balanced braking."
+  answer: "Oil in a tube presses just as hard at every wheel, however the tube bends. A small piston at the pedal and larger ones at the wheels make the force larger. A cable would rub at each bend and pull unevenly."
+  explanation: "This is Pascal’s rule: the pressure is the same everywhere in the oil. So the left and the right wheel brake alike, and the car stays straight."
 ```
 
 ## Explainer
-In the conceptual physics course, you learned Pascal's principle: pressure applied to a confined fluid transmits equally in all directions. In engineering, this principle becomes one of the most powerful tools for **force multiplication**. Hydraulic systems -- machines that use pressurized liquid to do work -- are in car brakes, excavators, aircraft landing gear, elevators, and factory presses. Wherever you need to generate very large forces with precise control, hydraulics are usually the answer.
+A grown-up can lift one side of a car with one hand and a small lever. Between the hand and the car there is oil.
 
-The basic setup is elegantly simple. Two cylinders of different diameters are connected by a tube filled with oil. Each cylinder contains a piston that can slide freely. When you push on the small piston, you create pressure in the oil: **P = F/A** (force divided by area). This pressure transmits through the oil to the large piston. Since the large piston has more area, the same pressure produces a larger force: **F = P x A**. The mechanical advantage is simply the area ratio of the two pistons.
+A liquid that is shut in hardly lets itself be squeezed. Push on it at one place, and it pushes everywhere, in every direction, with the same pressure. Blaise Pascal found this in the 1600s. A piston is a plug that slides in a tube.
 
-Consider a real example. A car jack has a small pump piston with an area of 5 cm² and a large lifting piston with an area of 100 cm². The area ratio is 100/5 = 20, so the jack multiplies your force by 20. Push with 50 N on the pump handle, and 1,000 N lifts the car. But you do not get something for nothing -- to lift the car 1 cm, you must pump the small piston 20 cm (because the volume of oil displaced must be equal on both sides). Work in equals work out, minus friction losses.
+pressure = force ÷ area
 
-One of hydraulics' greatest engineering advantages is **flexibility of layout**. Because pressure transmits equally through the fluid regardless of the tube's shape, hydraulic lines can be routed through any path -- around corners, through tight spaces, up and over obstacles. This is why hydraulic systems work so well in construction equipment: the pump can be near the engine while the cylinders are on the boom, bucket, and arm, connected by flexible hoses.
+Here is a worked example, a jack. The small piston has 5 cm², the large one 100 cm². The push on the small one is 50 N, where N stands for newton, the unit of force.
 
-Hydraulic systems also provide exceptional **controllability**. By regulating the flow rate of oil (using valves), engineers control the speed of piston movement precisely. By regulating the pressure (using relief valves), they control the maximum force. Proportional valves allow smooth, variable-speed operation. This precise control is why aircraft use hydraulic systems for flight controls -- a pilot's gentle input on the control stick is converted into precise, powerful movements of the control surfaces, despite the enormous aerodynamic forces acting on them.
+1. Pressure: 50 ÷ 5 = 10 N on each cm².
+2. Force on the large piston: 10 × 100 = 1,000 N.
+3. Mechanical advantage, how many times the force grows: 100 ÷ 5 = 20.
+4. The price: to raise the load 1 cm, 100 cm³ of oil have to come over. The small piston has 5 cm², so it goes 20 cm, in many short strokes.
+5. Check: 50 N × 20 cm = 1,000 N × 1 cm.
+
+In real machines rubbing takes a little.
+
+With round pistons, twice as wide means four times the area and four times the force.
+
+Hoses may run round corners. So a digger has its pump at the engine and its pistons out on the arm. Valves let more or less oil through and set the speed.
+
+Oil is used instead of water because it greases and does not rust the metal. Air is not used here, because it gives way. A bubble in a brake line makes the pedal soft.
+
+Take care around these machines. The pressure is very high. A jet from a tiny hole can go through skin, even if the hole looks small. It may hardly hurt, but the oil inside does great harm. Whoever is hit goes to the hospital emergency room at once. So trained people shut the machine off before they look for a leak, and nobody stands or lies under a raised load or a car on a jack.

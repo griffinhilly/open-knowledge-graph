@@ -20,25 +20,33 @@ status: validated
 # Sound Properties and the Speed of Sound
 
 ## Core Idea
-Sound is a longitudinal wave created by vibrating objects. It needs a medium (solid, liquid, or gas) to travel — it cannot travel through a vacuum. The speed of sound depends on the medium and its temperature: about 343 m/s in air at room temperature, faster in liquids (~1,480 m/s in water), and fastest in solids (~5,960 m/s in steel). Warmer air also carries sound faster than cooler air.
+Sound starts with something that shakes. The shaking is passed on through a solid, a liquid or a gas, and without material there is no sound. In air at 20 °C it runs about 343 meters each second. In water it runs about 1,480, and in steel about 5,960. Warm air passes it on a little faster than cold air.
 
 ## How It's Best Learned
-Clap two blocks together and listen from various distances to sense that sound takes time to travel. Compare sounds transmitted through a table (solid) vs. through air by pressing an ear to the table while someone taps the far end. Calculate the time delay of thunder after lightning using the speed of sound.
+1. Watch somebody far off who hammers or bounces a ball. You see it first and hear it a moment later.
+2. For sums: way = 340 × seconds.
+3. With an echo take half, since the sound went there and back.
+4. Make a table of three words: pitch, loudness, speed. Put each thing you hear about sound in the right column.
+5. Compare materials in the table: air, water, steel and lead.
+6. Stuck? 3 seconds are about 1 kilometer.
+
+In a storm, go in at the first thunder and stay until 30 minutes after the last. Keep sounds near the ear soft.
 
 ## Common Misconceptions
-- Sound can travel through space. (Space is a near-vacuum with almost no particles. Sound requires a medium — it cannot propagate where there is nothing to compress and expand.)
-- Sound travels at the same speed in all materials. (Sound travels much faster in solids and liquids than in gases because the particles are closer together and transmit vibrations more quickly.)
-- Louder sounds travel faster. (Amplitude affects loudness, not speed. A shout and a whisper travel at the same speed in the same medium.)
-- Temperature does not affect the speed of sound. (Warmer air molecules move faster and transmit vibrations more quickly, increasing the speed of sound by about 0.6 m/s for each degree Celsius.)
+- “Sound gets through space.” There is almost nothing there to pass it on.
+- “Loud sounds run faster.” Loudness is how strongly it shakes, and the speed stays.
+- “High notes run faster.” In the same air all notes run equally fast.
+- “The denser the stuff, the faster.” Stiffness counts as well. Lead is denser than steel and carries sound more slowly.
+- “Sound has the same speed in all air.” It runs about 0.6 m/s faster for each degree Celsius.
 
 ## Questions
 
 ```yaml
-- question: "In which medium does sound travel fastest?"
+- question: "In which of these does sound run fastest?"
   type: multiple-choice
-  options: ["Air", "Water", "Steel", "Vacuum"]
+  options: ["Air at 20 °C", "Sea water", "Steel", "Empty space"]
   answer: 2
-  explanation: "Sound travels fastest in solids like steel (~5,960 m/s) because the tightly packed particles transmit vibrations very efficiently. It cannot travel in a vacuum at all."
+  explanation: "Steel is very stiff and passes a push on quickly, at about 5,960 m/s. Sound runs about 1,540 m/s in the sea and 343 in air. In empty space there is no sound at all."
 
 - question: "Sound can travel through outer space."
   type: true-false
@@ -52,12 +60,25 @@ Clap two blocks together and listen from various distances to sense that sound t
 ```
 
 ## Explainer
-Every sound you hear — a friend's voice, a guitar chord, a clap of thunder — starts with something vibrating. A guitar string vibrates, pushing air molecules back and forth. Those molecules push their neighbors, which push theirs, and a **longitudinal wave** of compressions and rarefactions spreads outward from the source. When this wave reaches your ear, it vibrates your eardrum, and your brain interprets the vibration pattern as sound.
+A loudspeaker pushes the air to and fro. Each bit of air bumps the next one. So the shaking travels, while the air stays about where it is.
 
-The **speed of sound** depends on what the wave is traveling through. In air at room temperature (about 20°C), sound moves at approximately **343 m/s** — fast enough to cross a football field in about one second, but slow enough that you can notice the delay between seeing distant fireworks and hearing the boom. In water, sound speeds up to about **1,480 m/s** because water molecules are packed much more tightly than air molecules and can transmit vibrations faster. In steel, the speed reaches about **5,960 m/s** — nearly 17 times faster than in air.
+This is a **wave**. The air shakes along the same direction as the wave travels, so it is called **longitudinal**.
 
-The pattern is simple: sound generally travels fastest in **solids**, slower in **liquids**, and slowest in **gases**. This is because the particles in solids are closest together and most strongly bonded, making it easy for a vibration to jump from one particle to the next. In gases, particles are far apart and move randomly, so vibrations spread more slowly.
+**Speed.** In air at 20 °C sound runs about 343 m/s. To go along a football field of about 91 meters it needs about a quarter of a second. 91 ÷ 343 is about 0.27 s. Light needs almost no time.
 
-**Temperature** also matters. In warmer air, gas molecules move faster on average and collide more frequently, allowing sound vibrations to be transmitted more quickly. The speed of sound in air increases by about 0.6 m/s for every 1°C rise in temperature. On a hot summer day (35°C), sound travels at about 352 m/s, while on a freezing winter day (0°C), it drops to about 331 m/s.
+**A worked example.** You see a flash, and the thunder follows 3 seconds later.
 
-One crucial fact: sound **cannot travel through a vacuum**. In the famous tagline "In space, no one can hear you scream," the physics is correct. With no particles to compress and expand, there is nothing to carry the wave. This is why astronauts communicate by radio (electromagnetic waves, which do not need a medium) rather than by shouting. The difference between sound waves (needing matter) and light or radio waves (traveling through empty space) is one of the most fundamental distinctions in wave physics.
+1. Way = speed × time.
+2. 340 × 3 = 1,020 m, about 1 kilometer.
+
+If you can hear the thunder, you are near enough to be struck. Go in.
+
+**Other materials.** Water carries sound at about 1,480 m/s, steel at about 5,960 m/s.
+
+A stiff material snaps back quickly and passes the push on fast. Heavy particles make it slower. So steel is fast. Lead, much softer and heavier, is slow.
+
+**Gases** differ too. Helium has light particles: 965 m/s. Carbon dioxide gives 259 m/s. Both numbers are for 0 °C.
+
+**Warmth.** At 0 °C sound runs 331 m/s in air, and about 0.6 m/s more for each degree. At 35 °C that is about 352 m/s.
+
+**Empty space** has nothing to pass the shaking on. So people on a spacewalk talk by radio, which needs no material.

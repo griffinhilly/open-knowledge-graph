@@ -19,46 +19,66 @@ status: validated
 # Periodic Trends: Size and Reactivity Patterns
 
 ## Core Idea
-The periodic table reveals predictable trends in the properties of elements. Atomic size increases as you move down a group (more electron shells are added) and generally decreases as you move left to right across a period (more protons pull electrons closer). Reactivity of metals increases going down a group (outer electrons are easier to lose), while reactivity of nonmetals increases going up a group (outer electrons are held more tightly). These trends arise from the arrangement of protons and electrons in atoms and allow predictions about elements you have never studied.
+Down a column of the periodic table, atoms get larger, because each row adds a shell. Along a row from left to right they mostly get smaller, because more protons pull the same shells in. Metals in groups 1 and 2 react more strongly further down. Halogens react more strongly further up. These are trends: useful rules that have exceptions.
 
 ## How It's Best Learned
-Visualize the trends by coloring a blank periodic table — use darker colors for larger atoms, creating a gradient. Then do the same for reactivity. Seeing the patterns as color gradients makes the direction of each trend immediately obvious and memorable.
+1. Plot the sizes of the atoms from lithium to fluorine, in picometers: 128, 96, 84, 76, 71, 66, 57.
+2. Plot lithium 128, sodium 166 and potassium 203.
+3. Beside each line, write the reason: same shell, or a new one.
+4. Color a small periodic table, darker for larger atoms.
+5. Predict one value, then look it up.
+6. Look for a pair where the two rules disagree, such as lithium and magnesium.
+
+If you get stuck, ask first whether a new shell is added. If it is not, compare the protons that pull on that shell.
 
 ## Common Misconceptions
-- Atoms do not get larger across a period from left to right — they actually get smaller because the increasing number of protons pulls the electrons closer.
-- High reactivity in metals and high reactivity in nonmetals have different causes — metals are reactive because they lose electrons easily, while nonmetals are reactive because they gain electrons easily.
-- The most reactive metal and the most reactive nonmetal are in opposite corners of the table — cesium/francium at the bottom left and fluorine at the top right.
-- Trends are general patterns, not absolute rules — some exceptions exist, especially among transition metals.
+- “More electrons make a bigger atom.” Within a row, atoms shrink.
+- “Lower always means more reactive.” That is true for metals of groups 1 and 2, but halogens go the other way.
+- “Noble gases are the most reactive, because they stand furthest right.” Their outer set is complete.
+- “Trends are laws.” Gallium is hardly larger than aluminum.
+- “The rules always decide.” For lithium and magnesium they disagree.
 
 ## Questions
 
 ```yaml
-- question: "As you move down a group on the periodic table, what happens to atomic size?"
+- question: "Sodium has 11 electrons, chlorine 17. Which atom is larger, and why?"
   type: multiple-choice
-  options: ["It decreases", "It stays the same", "It increases", "It alternates"]
-  answer: 2
-  explanation: "Atomic size increases moving down a group because each row adds a new electron energy level (shell), making the atom physically larger. The outermost electrons are farther from the nucleus."
+  options: ["Chlorine, because it has many more electrons in it.", "Sodium, because fewer protons pull on the same shells.", "Chlorine, because it has more shells than sodium has.", "They are equal, because they stand in one row there."]
+  answer: 1
+  explanation: "Both use 3 shells. The 17 protons of chlorine pull them in more strongly than the 11 of sodium. So the atom with fewer electrons is larger."
 
 - question: "Fluorine is more reactive than iodine because it is higher in Group 17."
   type: true-false
   answer: true
   explanation: "For nonmetals (like the halogens in Group 17), reactivity increases going up the group. Fluorine is at the top and is the most reactive nonmetal because its small size and strong nuclear pull make it extremely effective at gaining electrons. Iodine, being much larger, holds incoming electrons less tightly and is less reactive."
 
-- question: "Explain why sodium is more reactive than magnesium, even though magnesium is right next to it on the periodic table."
+- question: "Going by the trends alone, can you say whether lithium or magnesium is larger?"
   type: short-answer
-  answer: "Sodium (Group 1) has only one valence electron to lose, making it easier to react. Magnesium (Group 2) has two valence electrons to lose, which requires more energy, making it less reactive."
-  explanation: "Metal reactivity depends on how easily an atom gives up its valence electrons. Sodium needs to lose only 1 electron to achieve a stable arrangement, while magnesium needs to lose 2. Losing 2 electrons requires more energy, so magnesium reacts less readily than sodium. In general, Group 1 metals are more reactive than Group 2 metals in the same period."
+  answer: "No. Magnesium stands lower, which means larger, but also further right, which means smaller."
+  explanation: "The two rules disagree, so a measurement must decide. Measured, magnesium is a little larger."
 ```
 
 ## Explainer
-The periodic table is not just an organized list — it is a map of **trends**, predictable patterns that repeat across its rows and columns. Understanding these trends lets you make educated guesses about elements you have never studied, based entirely on their position on the table.
+The size of an atom comes from a tug between two things. One is how far out its outer electrons are. The other is how hard the nucleus pulls. The nucleus is the center of the atom, with its protons, the positive pieces.
 
-The first major trend is **atomic size** — how large an atom is. Moving **down a group** (from top to bottom), atoms get **larger**. Each row adds another electron energy level, like wrapping another layer around a ball. Lithium has two energy levels, sodium has three, potassium has four — each is larger than the last. Moving **across a period** (from left to right), atoms get **smaller**. This might seem counterintuitive — you are adding more protons and more electrons, so should the atom get bigger? No, because each added proton increases the positive charge of the nucleus, which pulls all the electrons closer. Since the electrons being added go into the same energy level (not a new outer one), the atom actually shrinks. The smallest atoms are in the upper right corner of the table; the largest are in the lower left.
+Go down a column. Each row adds a new shell, a layer of electrons farther out. So fluorine is 57 picometers, chlorine 102, bromine 120 and iodine 139. A picometer is a millionth of a millionth of a meter. All sizes on this page come from one table, by Beatriz Cordero and others, from 2008. Other tables differ a little, because there are several ways to measure an atom.
 
-The second major trend is **reactivity**, but it works differently for metals and nonmetals. For **metals**, reactivity **increases going down a group**. The reason is that the outermost electrons in larger atoms are farther from the nucleus and easier to remove. Potassium is more reactive than sodium, which is more reactive than lithium. Cesium, near the bottom of Group 1, is so reactive that it explodes on contact with water. For **nonmetals**, the trend is reversed: reactivity **increases going up a group**. Smaller nonmetal atoms hold their electrons more tightly and attract additional electrons more effectively. Fluorine, at the top of Group 17, is the most reactive nonmetal on the entire table.
+Go across a row. The shells stay the same, but each step adds a proton. The pull gets tighter. That is why chlorine is smaller than sodium.
 
-These opposite reactivity trends make sense when you remember that metals react by **losing** electrons and nonmetals react by **gaining** electrons. The most reactive metal is the one that loses electrons most easily — a large atom with electrons far from the nucleus (bottom left of the table). The most reactive nonmetal is the one that gains electrons most effectively — a small atom with a strong pull on electrons (top right of the table, excluding noble gases). This is why the most violent chemical reactions occur between elements from opposite corners of the periodic table — like sodium (bottom-left region) reacting with chlorine (top-right region).
+Now compare potassium and chlorine.
 
-These trends also explain why **noble gases** (Group 18) are unreactive. They have completely filled outer electron levels — they neither need to gain electrons nor have loosely held electrons to lose. They sit at the far right of the table as a calm, stable boundary, unbothered by the reactive frenzy on either side.
+Step 1: Potassium is in period 4, meaning row 4, and chlorine in period 3. So potassium has one shell more.
 
-Recognizing periodic trends transforms the periodic table from a reference chart into a prediction tool. If you know that barium is below calcium in Group 2, you can predict that barium is larger and more reactive. If you know that bromine is below chlorine in Group 17, you can predict that bromine is less reactive. These predictions are not guesses — they are logical consequences of atomic structure.
+Step 2: Potassium stands at the far left, so its nucleus pulls weakly on the outer electron.
+
+Step 3: Both rules say that potassium is larger.
+
+Step 4: Potassium loses its electron easily, while chlorine takes one.
+
+Size helps to explain reactivity, which is how readily an element reacts. Metals lose electrons, and an electron far out is easier to lose. Halogens, the elements of group 17, take electrons, and a small atom pulls a new one in harder.
+
+The rules also let you predict. Barium stands below calcium in group 2, so expect a larger atom that reacts more strongly. Bromine stands below chlorine in group 17, so expect a larger atom that reacts more weakly.
+
+These rules have limits. Noble gases do not take part in the reactivity rule. In the middle block, sizes change little. Aluminum and gallium are nearly the same size.
+
+Sometimes one rule says larger and the other says smaller. Then say so, and look up a measurement.

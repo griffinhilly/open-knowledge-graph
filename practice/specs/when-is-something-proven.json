@@ -1,0 +1,967 @@
+{
+ "topic": "when-is-something-proven",
+ "learner": "self",
+ "understand": {
+  "math": "in mathematics a claim is proved when it follows, step by step and without a gap, from definitions, from agreed starting points (axioms) and from what was proved before",
+  "lines": "each line of a proof needs a right to stand there: it is given, it is a definition, or it follows from earlier lines",
+  "evidence": "many cases that fit are evidence; they make a claim believable and do not prove it for all",
+  "fields": "other fields have other standards, and good ones: a court asks for proof beyond reasonable doubt in a criminal case; a science tests claims by observation and stays open to new results",
+  "last": "a sound proof does not grow old; but a printed proof can hold a mistake: Alfred Kempe's proof about four colors (1879) stood for eleven years until Percy Heawood found the hole (1890)",
+  "polya": "checking can deceive: George Pólya's conjecture (1919) holds for a very long time and first fails at 906,150,257",
+  "open": "Goldbach's conjecture (1742) has been checked up to 4 × 10^18 and is neither proved nor disproved"
+ },
+ "can": {
+  "line": {
+   "claim": "explain",
+   "does": "finds out for each line what gives the right to write it"
+  },
+  "upset": {
+   "claim": "transfer",
+   "does": "tells proofs, observations and agreements apart"
+  },
+  "referee": {
+   "claim": "explain",
+   "does": "goes through a proof line by line as a strict reader"
+  },
+  "fields": {
+   "claim": "transfer",
+   "does": "compares what counts as shown in court, in a science and in mathematics"
+  }
+ },
+ "errors": {
+  "taken-for-given": {
+   "looks": "takes the line for something given",
+   "suggests": "it stands near the top",
+   "next": "look into the claim: does the if-part say this?"
+  },
+  "taken-for-definition": {
+   "looks": "takes it for the meaning of a word",
+   "suggests": "a school word stands in it",
+   "next": "ask: does the line only say what the word means?"
+  },
+  "taken-for-follows": {
+   "looks": "takes it for something that follows",
+   "suggests": "it is true, or it sounds sure",
+   "next": "say which earlier line it follows from, and how"
+  },
+  "taken-for-gap": {
+   "looks": "thinks that nothing gives the right to write it",
+   "suggests": "the reason is short or not named",
+   "next": "try to say the reason in one sentence; if you can, there is no gap"
+  },
+  "taken-for-observation": {
+   "looks": "thinks that a new observation could upset it",
+   "suggests": "it speaks of the world, or of many cases",
+   "next": "was it shown from definitions, or only seen each time?"
+  },
+  "taken-for-proof": {
+   "looks": "thinks that only a mistake in the argument could upset it",
+   "suggests": "it is well known and very sure",
+   "next": "how do we know it: by looking and measuring, or by an argument?"
+  },
+  "taken-for-agreed": {
+   "looks": "takes it for something that people have agreed on",
+   "suggests": "it sounds like a rule",
+   "next": "could people simply decide that it is otherwise?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-right-has-this-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "g": "it is given: the claim starts from it",
+     "d": "it is a definition: it only says what a word in the claim or above means",
+     "f": "it follows from what is known or stands above, not just from what a word means",
+     "n": "nothing: here is a gap"
+    },
+    "items": [
+     {
+      "t": "Claim: if n is even, 3n is even.\n►n is even.\nn = 2k.\n3n = 3 × 2k.",
+      "g": "g",
+      "w": "r1",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n is even, 3n is even.\nn is even.\n►n = 2k for some whole number k.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n is even, 3n is even.\nn = 2k.\n►3n = 6k.",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n is even, 3n is even.\nn is even.\n►So 3n is even. And that is all.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: if a triangle has two equal sides, it has two equal angles.\n►Two sides, AB and AC, are equal.",
+      "g": "g",
+      "w": "r5",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: every square is a rectangle.\nLet a square be given.\n►So its four angles are right angles and its sides are equal.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: a triangle in the plane cannot have two right angles.\nIts angles add up to 180°. Suppose two of them are 90° each.\n►So the third is 0°.",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: every rectangle is a square.\nIt has four right angles.\n►So its sides are equal.",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: 1 is not prime.\n►A prime has exactly two divisors.\n1 has only one.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: 1 is not prime.\nA prime has exactly two divisors.\n1 has only one divisor.\n►So 1 is not prime.",
+      "g": "f",
+      "w": "r10",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if a is larger than b and b is larger than c, then a is larger than c.\n►b is larger than c.",
+      "g": "g",
+      "w": "r11",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if a is larger than b, then a + 5 is larger than b + 5.\na is larger than b.\n►Adding 5 to both keeps the order.",
+      "g": "f",
+      "w": "r12",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if a is larger than b, then a × c is larger than b × c.\na is larger than b.\n►Multiplying both by c keeps the order.",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: n × n is always larger than n.\n►2 × 2 is larger than 2, 3 × 3 is larger than 3, and so for every n.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: 0 is even.\n►Even means: twice a whole number.\n0 = 2 × 0.",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: 0 is even.\nEven means: twice a whole number.\n►0 = 2 × 0, and 0 is a whole number.",
+      "g": "f",
+      "w": "r16",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if Ada is older than Ben and he is older than Cem, she is older than Cem.\n►Ada is older than Ben.",
+      "g": "g",
+      "w": "r17",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: Ada is older than Cem.\nGiven: Ada is older than Ben, and Cem is younger than Dina.\n►So Cem is younger than Ada.",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: among any 8 people two were born on the same day of the week.\nThere are 7 days, and 8 is more than 7.\n►So one day has at least two of them.",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: among any 8 people two were born on the same day of the week.\nThere are 7 days and 8 people.\n►So two were born on a Monday.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: if n is divisible by 4, n × n is divisible by 16.\n►n is divisible by 4.\nSo n = 4k.",
+      "g": "g",
+      "w": "r21",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n is divisible by 4, n × n is divisible by 16.\nn is divisible by 4.\n►So n is 4 times some whole number k.",
+      "g": "d",
+      "w": "r22",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n is divisible by 4, n × n is divisible by 16.\nn = 4k.\n►n × n = 16 × k × k.",
+      "g": "f",
+      "w": "r23",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if n × n is divisible by 16, n is divisible by 16.\nn × n is divisible by 16.\n►So n is divisible by 16.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: if A is a subset of B and x is in A, x is in B.\n►x is an element of A.",
+      "g": "g",
+      "w": "r25",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if A is a subset of B and x is in A, x is in B.\nA is a subset of B.\n►So every element of A is in B.",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if A is a subset of B and x is in A, x is in B.\nEvery element of A is in B.\nx is in A.\n►So x is in B.",
+      "g": "f",
+      "w": "r27",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: if A is a subset of B, B is a subset of A.\nEvery element of A is in B.\n►So every element of B is in A.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: the sum of two odd numbers is even.\na = 2j + 1, b = 2k + 1.\n►a + b = 2(j + k + 1).",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: the sum of two odd numbers is even.\na = 2k + 1, b = 2k + 1.\n►So this holds for any two odd numbers.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "g": "taken-for-given",
+       "d": "taken-for-definition",
+       "f": "taken-for-follows"
+      }
+     },
+     {
+      "t": "Claim: if today is Friday, the shop is open tomorrow.\nGiven: it opens on Saturdays.\n►Today is Friday.",
+      "g": "g",
+      "w": "r31",
+      "e": {
+       "d": "taken-for-definition",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     },
+     {
+      "t": "Claim: a leap year has 366 days.\n►A leap year is a year with one day more than the usual 365.",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "g": "taken-for-given",
+       "f": "taken-for-follows",
+       "n": "taken-for-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-could-upset-it",
+   "can": "upset",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "o": "a new observation could be enough",
+     "p": "only a mistake in the argument",
+     "a": "people would have to agree on something else"
+    },
+    "items": [
+     {
+      "t": "All swans are white. (People in Europe thought so until they saw black ones in Australia.)",
+      "g": "o",
+      "w": "r1",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The moon goes round the earth in about 27 days.",
+      "g": "o",
+      "w": "r2",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Iron melts at about 1,538 °C.",
+      "g": "o",
+      "w": "r3",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Every even number from 4 up to 4 × 10^18 is the sum of two primes: computers tried them. So all larger ones are too.",
+      "g": "o",
+      "w": "r4",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The bones of this animal are found only in rocks that are over 66 million years old.",
+      "g": "o",
+      "w": "r5",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "This medicine helps most people with hay fever.",
+      "g": "o",
+      "w": "r6",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The door was locked at nine, for three people saw it.",
+      "g": "o",
+      "w": "r7",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Plants grow better with music. My two did.",
+      "g": "o",
+      "w": "r8",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "A pattern has fitted for the first million numbers. So it will go on.",
+      "g": "o",
+      "w": "r9",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Light travels at the same speed for everybody who measures it.",
+      "g": "o",
+      "w": "r10",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Nobody lives on this island: we walked all round it.",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The oldest tree in the wood is 400 years old.",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "p": "taken-for-proof",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The sum of two even numbers is even.",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "There is no largest whole number.",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The angles of a triangle in the plane add up to 180°.",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "√2 is not a fraction.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Four colors are enough for any flat map with neighbors in different colors. (Shown in 1976 with a computer.)",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Among 367 people two have the same birthday.",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "A 4 by 4 board without two opposite corners cannot be covered with dominoes.",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "A number ends in 0 or 5 if it is divisible by 5.",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "There are endlessly many prime numbers.",
+      "g": "p",
+      "w": "r21",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "If all trains from here go north, and this is a train from here, it goes north.",
+      "g": "p",
+      "w": "r22",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "The square of an odd number is odd.",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "Two different straight lines in a plane meet in at most one point.",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "o": "taken-for-observation",
+       "a": "taken-for-agreed"
+      }
+     },
+     {
+      "t": "In chess the bishop moves along the diagonals.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "A minute has 60 seconds.",
+      "g": "a",
+      "w": "r26",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "Red means stop.",
+      "g": "a",
+      "w": "r27",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "A prime number has exactly two divisors.",
+      "g": "a",
+      "w": "r28",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "“If and only if” is shortened to “iff.”",
+      "g": "a",
+      "w": "r29",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "Multiplication is done before addition: 2 + 3 × 4 is 14.",
+      "g": "a",
+      "w": "r30",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "A soccer team has eleven players on the field.",
+      "g": "a",
+      "w": "r31",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "The year begins on January 1.",
+      "g": "a",
+      "w": "r32",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "In this proof we call the first number n.",
+      "g": "a",
+      "w": "r33",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "North is at the top of the map.",
+      "g": "a",
+      "w": "r34",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     },
+     {
+      "t": "In plane geometry one starts from this: through two points there is just one straight line.",
+      "g": "a",
+      "w": "r35",
+      "e": {
+       "o": "taken-for-observation",
+       "p": "taken-for-proof"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "referee",
+   "can": "referee",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the sum of three neighbors such as 4, 5, 6 is divisible by 3",
+      "p": "1. Call the three numbers n, n + 1, n + 2.\n2. Their sum is 3n + 3.\n3. 3n + 3 = 3(n + 1).\n4. So 3 divides the sum.",
+      "x": "1: a name for them; neighbors means one apart\n2: adding\n3: taking out the 3\n4: definition of “divisible by 3”",
+      "m": "no gap"
+     },
+     {
+      "c": "if n × n is divisible by 4, n is divisible by 4",
+      "p": "1. n × n is divisible by 4.\n2. n × n = 4k.\n3. So n = 4j for some j.\n4. So 4 divides n.",
+      "x": "1: given\n2: definition\n3: nothing gives the right to it\n4: definition",
+      "m": "gap in line 3; n = 2 breaks the claim: 2 × 2 = 4\nmended claim: then n is divisible by 2"
+     },
+     {
+      "c": "two odd numbers have an odd product",
+      "p": "1. Let a and b be odd.\n2. a = 2j + 1, b = 2k + 1.\n3. a × b = 4jk + 2j + 2k + 1.\n4. This is 2(2jk + j + k) + 1.\n5. So a × b is odd.",
+      "x": "1: given\n2: definition\n3: multiplying out\n4: taking out the 2\n5: definition",
+      "m": "no gap"
+     },
+     {
+      "c": "the difference of two odd numbers is even",
+      "p": "1. Let a and b be odd.\n2. a = 2k + 1 and b = 2k + 1.\n3. a - b = 0.\n4. 0 is even.",
+      "x": "1: given\n2: only right if a and b are equal\n3: subtracting\n4: 0 = 2 × 0",
+      "m": "gap in line 2: two numbers need two letters\nmended: a = 2j + 1, b = 2k + 1, a - b = 2(j - k)"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}\na proof:\n{p}",
+   "ask": "you are the referee: write beside each line what gives the right to it: given, definition, follows from line ..., or nothing | do not ask whether a line is true, but whether you may write it here | compare: {x} | is there a gap? if so, is the claim still true? look for a number that breaks it | compare: {m} | mend the proof, or the claim | write one sentence to the author: friendly, exact, and with the number of the line",
+   "watch": [
+    {
+     "see": "you write “clear” beside a line",
+     "means": "“clear” is no reason",
+     "next": "say it in full: by which definition, from which line?"
+    },
+    {
+     "see": "you let the gap through because the claim is true",
+     "means": "a true claim can have a bad proof",
+     "next": "cover the claim and read the lines again"
+    },
+    {
+     "see": "you find a gap where there is none",
+     "means": "perhaps two small steps were taken at once",
+     "next": "write the step between them yourself"
+    },
+    {
+     "see": "you doubt everything, even 2 + 2 = 4",
+     "means": "somewhere one has to begin",
+     "next": "agree first on what may be used without proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "court-lab-blackboard",
+   "can": "fields",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Did Leo eat the last pancake?",
+      "c": "witnesses, crumbs, no other explanation that makes sense: beyond reasonable doubt",
+      "l": "a test of the crumbs on his shirt, repeated by somebody else",
+      "b": "nothing to prove here: it is about one event in the world"
+     },
+     {
+      "q": "Does salt water freeze later than fresh water?",
+      "c": "not a question for a court",
+      "l": "measure it: same bowls, same freezer, several times",
+      "b": "no: it cannot be got from definitions"
+     },
+     {
+      "q": "Is the sum of two odd numbers always even?",
+      "c": "not a question for a court; no number of witnesses helps",
+      "l": "trying a thousand pairs shows what to expect",
+      "b": "yes: (2j + 1) + (2k + 1) = 2(j + k + 1)"
+     },
+     {
+      "q": "Does everybody in our street like the new bench?",
+      "c": "ask all of them; one “no” is enough against it",
+      "l": "a survey; it matters who was asked and how",
+      "b": "with few people one can ask every one: then all cases are done"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the question: {q}",
+   "ask": "three people have to decide: a judge, a researcher, a mathematician | write for each: what would they accept? what would not be enough for them? | compare, the judge: {c} | compare, the researcher: {l} | compare, the mathematician: {b} | who of the three is the right one to ask here, and why? | could new facts change the answer later? for which of the three? | say what you know for certain in this way: “It is proved that ...” or “There is good evidence that ...”",
+   "watch": [
+    {
+     "see": "you think that only the mathematician really knows something",
+     "means": "for questions about the world a proof from definitions is not to be had",
+     "next": "good evidence is the best there is there, and often very good"
+    },
+    {
+     "see": "you think that evidence is only opinion",
+     "means": "an opinion needs no test",
+     "next": "ask: what was looked at, how often, and who checked it?"
+    },
+    {
+     "see": "you use the word “proved” for everything",
+     "means": "in daily talk that is common",
+     "next": "today, use it only where a new observation could change nothing"
+    },
+    {
+     "see": "you find no question for the mathematician",
+     "means": "look for “always,” “never” or “at most” with numbers or figures",
+     "next": "for example: can a triangle have two right angles?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "single ways of proving": "pages of their own",
+  "strong and weak evidence": "deductive-vs-inductive-reasoning",
+  "Gödel's theorem": "one true line in the lesson",
+  "whether mathematics is found or invented": "left out"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "https://en.wikipedia.org/wiki/P%C3%B3lya_conjecture",
+  "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/",
+  "https://plato.stanford.edu/entries/goedel-incompleteness/",
+  "proof lines gone through by hand"
+ ],
+ "lines": {
+  "g1.r1": "The if-part of the claim says so. One may start from it.",
+  "g1.r2": "That is just what “even” means.",
+  "g1.r3": "Put 2k in place of n and multiply.",
+  "g1.r4": "It is what was to be shown. The step from n to 3n is missing.",
+  "g1.r5": "The if-part. The triangle has been chosen like that.",
+  "g1.r6": "The word square means this.",
+  "g1.r7": "180° - 90° - 90° = 0°. It is worked out from the line above.",
+  "g1.r8": "Four right angles do not make the sides equal. Think of a door.",
+  "g1.r9": "It says what the word prime means.",
+  "g1.r10": "It follows from the two lines above.",
+  "g1.r11": "It stands in the if-part, as the second half.",
+  "g1.r12": "A known law of arithmetic: adding the same number changes nothing in the order.",
+  "g1.r13": "Not for every c. With c = 0 both are 0, and below 0 the order turns round.",
+  "g1.r14": "Two cases give no right to say “every.” And 1 × 1 = 1.",
+  "g1.r15": "It says what the word means. The next line uses it.",
+  "g1.r16": "Simple arithmetic. It shows that 0 has the form asked for.",
+  "g1.r17": "That is what we start from.",
+  "g1.r18": "Nothing links Ada and Ben with Cem and Dina.",
+  "g1.r19": "With at most one a day there would be room for 7 only.",
+  "g1.r20": "Some day has two. Nobody knows which.",
+  "g1.r21": "The if-part of the claim.",
+  "g1.r22": "“Divisible by 4” means this.",
+  "g1.r23": "4k times 4k: four times four is 16, and k × k stays.",
+  "g1.r24": "4 × 4 = 16 is divisible by 16, and 4 is not.",
+  "g1.r25": "The second half of the if-part.",
+  "g1.r26": "That is what the word subset means.",
+  "g1.r27": "What holds for every element of A holds for x.",
+  "g1.r28": "Turned round. B may hold more than A.",
+  "g1.r29": "Add them up: 2j + 2k + 2, and take out the 2.",
+  "g1.r30": "With one letter for both, a and b are always equal. Nothing was shown for 3 and 5.",
+  "g1.r31": "We suppose the if-part and look at what follows.",
+  "g1.r32": "The line says what the word is to mean.",
+  "g1": "Look at the sentence after the arrow ►. What gives the right to write it there? Tap one. Then tap the check mark.",
+  "g1.g": "it is given: the claim starts from it",
+  "g1.d": "it is a definition: it only says what a word in the claim or above means",
+  "g1.f": "it follows from what is known or stands above, not just from what a word means",
+  "g1.n": "nothing: here is a gap",
+  "g2.r1": "One swan of another color was enough.",
+  "g2.r2": "People have watched and measured it. That is very good evidence, and it is still evidence.",
+  "g2.r3": "It is known from measuring. No argument from words alone could show it.",
+  "g2.r4": "The next number could be one that is not.",
+  "g2.r5": "One bone in younger rock would change it.",
+  "g2.r6": "It rests on studies, and new ones can change the picture.",
+  "g2.r7": "A fourth witness or a film could show something else.",
+  "g2.r8": "Two plants are weak evidence. A third can upset it.",
+  "g2.r9": "George Pólya made such a guess, and it first failed at a number above 900 million.",
+  "g2.r10": "Many careful tests agree. A test that did not would be news.",
+  "g2.r11": "Footprints in the middle would be enough to change our minds.",
+  "g2.r12": "Somebody may find an older one.",
+  "g2.r13": "It was shown with letters for all of them: 2j + 2k = 2(j + k).",
+  "g2.r14": "Whoever names one gets one more: N + 1. That holds for each N.",
+  "g2.r15": "It follows from the rules of plane geometry. Measuring only helped to guess it.",
+  "g2.r16": "No list of fractions was searched. The proof shows that such a fraction would contradict itself.",
+  "g2.r17": "All cases of a long list were settled. Only a fault in the list or in the program could upset it.",
+  "g2.r18": "There are only 366 days for it. Nobody has to be asked.",
+  "g2.r19": "The colors show it for all ways at once.",
+  "g2.r20": "5k is half of 10k: k even gives a 0 at the end, k odd a 5.",
+  "g2.r21": "Euclid gave a proof more than 2,000 years ago, and it is still good.",
+  "g2.r22": "It follows. Whether all trains really go north is another question.",
+  "g2.r23": "2k + 1 times itself always has the form 2 × (...) + 1.",
+  "g2.r24": "Through two points there is only one straight line. The rest follows.",
+  "g2.r25": "It is a rule of the game. Another game may have other rules.",
+  "g2.r26": "That is how the word is used. People once chose it.",
+  "g2.r27": "A sign on which people have agreed. Another color would have done.",
+  "g2.r28": "It is what the word is to mean. So 1 is not prime.",
+  "g2.r29": "A habit of writing, and nothing more.",
+  "g2.r30": "An agreement about how to read such a line. With parentheses one can say something else.",
+  "g2.r31": "Written in the rules. For small children other numbers are used.",
+  "g2.r32": "A calendar says so. There are calendars with another start.",
+  "g2.r33": "A name is chosen. Any other letter would do.",
+  "g2.r34": "A custom of map makers. There are old maps with the south on top.",
+  "g2.r35": "A starting point, an axiom. The proofs begin from it.",
+  "g2": "What would it take to give this sentence up? Tap one. Then tap the check mark.",
+  "g2.o": "a new observation could be enough",
+  "g2.p": "only a mistake in the argument",
+  "g2.a": "people would have to agree on something else"
+ }
+}

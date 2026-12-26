@@ -1,0 +1,578 @@
+{
+ "topic": "coordinate-geometry-proofs",
+ "learner": "self",
+ "understand": {
+  "tools": "slope tells about direction, distance about length, midpoint about the middle",
+  "para": "equal slopes: parallel (or on one line)",
+  "perp": "slopes whose product is −1: a right angle; one line across and one upright too",
+  "place": "you may lay the figure where the numbers are easy, but it must stay general",
+  "letters": "numbers prove the claim for this one figure; letters prove it for all of its kind",
+  "end": "a proof ends with a sentence that says what the numbers show"
+ },
+ "can": {
+  "length": {
+   "claim": "produce",
+   "does": "finds lengths and midpoints"
+  },
+  "direction": {
+   "claim": "produce",
+   "does": "finds parallel and perpendicular slopes"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "chooses the tool, says what follows and what does not, finds slips"
+  },
+  "middle": {
+   "claim": "explain",
+   "does": "proves a surprising fact on grid paper, first with numbers, then with letters"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "forgets-the-shared-point": {
+   "looks": "takes equal slopes for two separate lines",
+   "suggests": "they share a point, so they lie on one line",
+   "next": "which point belongs to both?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "mixes-up-the-tools": {
+   "looks": "takes a tool that answers another question",
+   "suggests": "slope for direction, distance for length, midpoint for the middle",
+   "next": "which word in the claim is about direction, length or middle?"
+  },
+  "names-what-not-why": {
+   "looks": "says the claim again in place of a reason",
+   "suggests": "a reason names an earlier fact",
+   "next": "ask “how do you know?” once more"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "sees-a-right-angle": {
+   "looks": "sees a right angle that the numbers do not show",
+   "suggests": "two slopes must multiply to −1",
+   "next": "multiply the slopes of two neighbor sides"
+  },
+  "sees-equal-sides": {
+   "looks": "sees equal sides that the numbers do not show",
+   "suggests": "each length must be worked out",
+   "next": "find the steps across and up for each side"
+  },
+  "slope-for-length": {
+   "looks": "uses slope to speak about length, or length about direction",
+   "suggests": "slope tells how steep, distance how long",
+   "next": "draw two lines of the same slope and different lengths"
+  },
+  "slope-of-an-upright-line": {
+   "looks": "gives an upright line the slope 0",
+   "suggests": "a flat line has slope 0; an upright one has none, since you cannot divide by 0",
+   "next": "how far across does the line go?"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and leaves the other out",
+   "suggests": "every fact given has a job",
+   "next": "does your answer fit each fact?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "lengths-and-middles",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "segment",
+   "items": 8,
+   "params": {
+    "forms": [
+     "distanceRoot",
+     "midpoint"
+    ]
+   }
+  },
+  {
+   "id": "parallel-or-at-right-angles",
+   "can": "direction",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "parallel",
+     "perpendicular"
+    ]
+   }
+  },
+  {
+   "id": "what-the-numbers-prove",
+   "can": "prove",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "coord",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want to show that AB and CD are parallel.",
+      "a": "their slopes",
+      "no": {
+       "their lengths": "slope-for-length",
+       "their midpoints": "mixes-up-the-tools"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want to show that AB is as long as CD.",
+      "a": "their distances",
+      "no": {
+       "their slopes": "slope-for-length",
+       "their midpoints": "mixes-up-the-tools"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want to show that the diagonals halve each other.",
+      "a": "their midpoints",
+      "no": {
+       "their slopes": "mixes-up-the-tools",
+       "their lengths": "mixes-up-the-tools"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two lines have the slopes 3/4 and −4/3.",
+      "a": "a right angle",
+      "no": {
+       "parallel lines": "mixes-up-parallel-and-perpendicular",
+       "neither of the two": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two lines have the slopes 2 and 1/2.",
+      "a": "neither of the two",
+      "no": {
+       "a right angle": "flips-but-keeps-the-sign",
+       "parallel lines": "mixes-up-parallel-and-perpendicular"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two lines have the slopes 2/3 and 4/6.",
+      "a": "parallel lines, or one line",
+      "no": {
+       "a right angle": "mixes-up-parallel-and-perpendicular",
+       "neither, the numbers differ": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A(0, 0), B(4, 0) and C(4, 3)",
+      "a": "one side lies flat, one is upright",
+      "no": {
+       "both slopes are 0": "slope-of-an-upright-line",
+       "AB is longer than BC": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A(0, 0), B(3, 4), C(8, 4), D(5, 0)",
+      "a": "a rhombus",
+      "no": {
+       "a rectangle": "sees-a-right-angle",
+       "a parallelogram with unequal sides": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A(1, 1), B(5, 2), C(6, 5), D(2, 4)",
+      "a": "a parallelogram",
+      "no": {
+       "a rectangle": "sees-a-right-angle",
+       "a rhombus": "sees-equal-sides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A(0, 0), B(2, 4), C(6, 2), D(4, −2)",
+      "a": "a square",
+      "no": {
+       "a rhombus without right angles": "stops-one-step-early",
+       "a rectangle with unequal sides": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A(−3, 0), B(3, 0), C(0, 5)",
+      "a": "AC and BC are equal",
+      "no": {
+       "all three sides are equal": "sees-equal-sides",
+       "it has a right angle at C": "sees-a-right-angle"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "For one triangle with corners (0, 0), (6, 0), (2, 4) you show that the line between two midpoints is half as long as the third side.",
+      "a": "the claim for this triangle",
+      "no": {
+       "the claim for all triangles": "takes-examples-for-a-proof",
+       "nothing at all": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You prove something for the corners (0, 0), (2b, 0) and (2c, 2d).",
+      "a": "every number is twice another one",
+      "no": {
+       "the side must be an even number": "may-be-guessing",
+       "the triangle gets twice as large": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You lay one corner on (0, 0) and one side along the x-axis.",
+      "a": "moving and turning keep lengths and angles",
+      "no": {
+       "the figure becomes smaller": "may-be-guessing",
+       "all figures lie like that anyway": "claims-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone proves a claim about all triangles with the corners (0, 0), (4, 0) and (0, 3).",
+      "a": "it is one special triangle",
+      "no": {
+       "the numbers are too small": "may-be-guessing",
+       "nothing, it is easy to check": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A(0, 0), B(b, 0), C(b, c), D(0, c)",
+      "a": "b and c can be any lengths",
+      "no": {
+       "only squares fit it": "may-be-guessing",
+       "b must be 4 and c must be 3": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A(0, 0), B(b, 0), C(b, c), D(0, c)",
+      "a": "both are √(b² + c²)",
+      "no": {
+       "both have the same slope": "slope-for-length",
+       "both are b + c": "walks-along-the-grid"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A(0, 0), B(b, 0), C(b + d, c), D(d, c)",
+      "a": "any parallelogram",
+      "no": {
+       "rectangles only": "sees-a-right-angle",
+       "any four-sided shape": "claims-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The diagonals of a shape have the midpoints (3, 2) and (3, 2).",
+      "a": "it is a parallelogram",
+      "no": {
+       "it is a rectangle": "claims-too-much",
+       "its sides are equal": "claims-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The diagonals of a parallelogram have the lengths √50 and √50.",
+      "a": "it is a rectangle",
+      "no": {
+       "it is a square": "claims-too-much",
+       "nothing new": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The diagonals of a parallelogram have the slopes 1 and −1.",
+      "a": "it is a rhombus",
+      "no": {
+       "it is a rectangle": "mixes-up-the-tools",
+       "nothing new": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "AB and CD both have slope 1/2.",
+      "a": "not settled",
+      "no": {
+       "yes, always": "slope-for-length",
+       "no, never": "claims-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "P(0, 0), Q(2, 3), R(6, 9)",
+      "a": "P, Q and R lie on one line",
+      "no": {
+       "PQ and QR never meet": "forgets-the-shared-point",
+       "PQ and QR are equal": "slope-for-length"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1. A(1, 2), B(4, 6)\n2. AB² = 3² + 4² = 25\n3. AB = 25",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1. A(−2, 1), B(4, 5)\n2. The slope is (5 − 1)/(4 − 2) = 2.\n3. So AB is steep.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "nowhere": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1. AB has slope 3, BC has slope 1/3.\n2. 3 and 1/3 are flipped.\n3. So the angle at B is 90°.",
+      "a": "the minus sign",
+      "no": {
+       "a third slope": "may-be-guessing",
+       "nothing": "flips-but-keeps-the-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1. AB = 5 and CD = 5.\n2. So AB and CD are parallel.",
+      "a": "length says nothing on direction",
+      "no": {
+       "the lengths should differ": "may-be-guessing",
+       "nothing": "slope-for-length"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A(0, 0), B(6, 0), C(6, 6), D(0, 5)",
+      "a": "no, DC has slope 1/6",
+      "no": {
+       "yes, they look parallel": "goes-by-the-look",
+       "no, DC has slope 6": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The triangle A(0, 0), B(8, 0), C(2, 6) has M as the midpoint of AC and N as the midpoint of BC.",
+      "a": "4",
+      "no": {
+       "8": "forgets-to-halve",
+       "3": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The triangle (0, 0), (2b, 0), (2c, 2d) has the midpoints (c, d) and (b + c, d).",
+      "a": "it is flat and b long",
+      "no": {
+       "it is flat and 2b long": "forgets-to-halve",
+       "it is upright and d long": "mixes-up-the-tools"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A map shows posts at (0, 0), (30, 40), (70, 10) and (40, −30), in meters.",
+      "a": "yes, sides and corners fit",
+      "no": {
+       "no, it lies slanted": "goes-by-the-look",
+       "yes, all numbers end in 0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "You have shown that two slopes multiply to −1.",
+      "a": "so the angle there is 90°",
+      "no": {
+       "so the product is −1": "names-what-not-why",
+       "so the figure looks right": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "middles-of-any-shape",
+   "can": "middle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "(0, 0), (12, 2), (10, 10), (2, 8)",
+      "m": "(6, 1), (11, 6), (6, 9), (1, 4)",
+      "s": "1 and −3/5"
+     },
+     {
+      "q": "(0, 0), (10, 0), (14, 8), (4, 12)",
+      "m": "(5, 0), (12, 4), (9, 10), (2, 6)",
+      "s": "4/7 and −2"
+     },
+     {
+      "q": "(0, 4), (8, 0), (14, 6), (6, 14)",
+      "m": "(4, 2), (11, 3), (10, 10), (3, 9)",
+      "s": "1/7 and −7"
+     },
+     {
+      "q": "(2, 0), (12, 4), (8, 12), (0, 8)",
+      "m": "(7, 2), (10, 8), (4, 10), (1, 4)",
+      "s": "2 and −1/3"
+     }
+    ]
+   },
+   "materials": "grid paper with at least 15 by 15 boxes, a ruler, a pencil",
+   "setup": "draw axes and the four corners {q}; join them in this order",
+   "ask": "guess: if you join the middles of the four sides, what shape comes out? | work out the four midpoints ({m}) and join them | work out the slope of each new side ({s}, each twice): what does this prove? | is this a proof for every four-sided shape? | now with letters: the corners are (0, 0), (2a, 2b), (2c, 2d), (2e, 2f); find the midpoints and compare the slopes of opposite sides | end with one sentence that says what is proved, and for which shapes",
+   "watch": [
+    {
+     "see": "a midpoint lies beside its side",
+     "means": "one of the two means is off",
+     "next": "add both x-values and halve, then the same for y"
+    },
+    {
+     "see": "the shape is called a rectangle or a rhombus",
+     "means": "slopes and lengths must show that",
+     "next": "do two neighbor slopes multiply to −1?"
+    },
+    {
+     "see": "the one drawing is called a proof",
+     "means": "it proves the claim for these four corners only",
+     "next": "which letters would stand for any corner?"
+    },
+    {
+     "see": "with letters, opposite sides get the same steps across and up",
+     "means": "that is the proof",
+     "next": "from the first to the second midpoint: c across and d up; find the other side with the same steps"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the formulas themselves": "midpoint-formula, segment-and-distance, slope-concept",
+  "drawing on screen": "no generator draws a figure with four given points and asks for its kind"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Varignon%27s_theorem",
+  "https://en.wikipedia.org/wiki/Rectangle"
+ ],
+ "lines": {
+  "coord.i1": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i1.why": "Slope tells the direction. Parallel lines have the same direction.",
+  "coord.i2": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i2.why": "The distance from end to end is the length.",
+  "coord.i3": "What do you compare? Tap one. Then tap the check mark.",
+  "coord.i3.why": "If both have the same midpoint, each passes through the middle of the other.",
+  "coord.i4": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i4.why": "3/4 · (−4/3) = −1.",
+  "coord.i5": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i5.why": "2 · 1/2 = 1, not −1. The sign must change too.",
+  "coord.i6": "What do they make? Tap one. Then tap the check mark.",
+  "coord.i6.why": "4/6 = 2/3, so the direction is the same.",
+  "coord.i7": "Why is there a right angle at B? Tap one. Then tap the check mark.",
+  "coord.i7.why": "AB goes only across, BC only up. An upright line has no slope number.",
+  "coord.i8": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i8.why": "AB = √(9 + 16) = 5 and BC = 5, and opposite sides are parallel. No angle is 90°.",
+  "coord.i9": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i9.why": "AB and DC have slope 1/4, BC and AD have slope 3. The product is not −1, and the sides differ.",
+  "coord.i10": "What shape is ABCD? Tap one. Then tap the check mark.",
+  "coord.i10.why": "The slopes are 2 and −1/2, and all sides are √20.",
+  "coord.i11": "What kind of triangle is it? Tap one. Then tap the check mark.",
+  "coord.i11.why": "AC = BC = √34, but AB = 6. The slopes 5/3 and −5/3 multiply to −25/9.",
+  "coord.i12": "What have you proved? Tap one. Then tap the check mark.",
+  "coord.i12.why": "For all triangles the corners need letters.",
+  "coord.i13": "Why may you use 2b in place of b? Tap one. Then tap the check mark.",
+  "coord.i13.why": "Any length can be written as 2b. It only keeps halves out of the midpoints.",
+  "coord.i14": "Why is this allowed? Tap one. Then tap the check mark.",
+  "coord.i14.why": "You only choose where the axes go. The figure stays the same.",
+  "coord.i15": "What is wrong with it? Tap one. Then tap the check mark.",
+  "coord.i15.why": "It even has a right angle. Other triangles may behave in another way.",
+  "coord.i16": "What stands for any rectangle here? Tap one. Then tap the check mark.",
+  "coord.i16.why": "The corner at (0, 0) and the axes give the right angles.",
+  "coord.i17": "Why are AC and BD equal? Tap one. Then tap the check mark.",
+  "coord.i17.why": "Across it is b in both, up it is c in both.",
+  "coord.i18": "What does this describe? Tap one. Then tap the check mark.",
+  "coord.i18.why": "AB and DC both go b across and nothing up. So they are parallel and equal.",
+  "coord.i19": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i19.why": "A shape whose diagonals halve each other is always a parallelogram.",
+  "coord.i20": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i20.why": "Equal diagonals make a parallelogram a rectangle. The sides may differ.",
+  "coord.i21": "What is proved? Tap one. Then tap the check mark.",
+  "coord.i21.why": "1 · (−1) = −1, so the diagonals make right angles.",
+  "coord.i22": "Are they equally long? Tap one. Then tap the check mark.",
+  "coord.i22.why": "From (0, 0) to (2, 1) and from (0, 0) to (8, 4) the slope is the same.",
+  "coord.i23": "What do the slopes 3/2 and 3/2 show? Tap one. Then tap the check mark.",
+  "coord.i23.why": "Q belongs to both, so the same direction puts them on one line.",
+  "coord.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coord.i24.why": "√25 = 5.",
+  "coord.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "coord.i25.why": "4 − (−2) = 6, so the slope is 4/6 = 2/3.",
+  "coord.i26": "What is missing? Tap one. Then tap the check mark.",
+  "coord.i26.why": "3 · 1/3 = 1. A right angle needs −1.",
+  "coord.i27": "What is wrong? Tap one. Then tap the check mark.",
+  "coord.i27.why": "Compare the slopes for that.",
+  "coord.i28": "Are AB and DC parallel? Tap one. Then tap the check mark.",
+  "coord.i28.why": "From (0, 5) to (6, 6) it goes up by 1. A drawing can hide that.",
+  "coord.i29": "How long is MN? Tap one. Then tap the check mark.",
+  "coord.i29.why": "M(1, 3) and N(5, 3) are 4 apart, half of AB.",
+  "coord.i30": "What follows for the line between them? Tap one. Then tap the check mark.",
+  "coord.i30.why": "Both have the height d. The step across is (b + c) − c = b, half of 2b.",
+  "coord.i31": "Is the field a square? Tap one. Then tap the check mark.",
+  "coord.i31.why": "Every side is √(30² + 40²) = 50, and the slopes 4/3 and −3/4 multiply to −1.",
+  "coord.i32": "What should the last line of the proof say? Tap one. Then tap the check mark.",
+  "coord.i32.why": "A proof ends with what the number means for the figure."
+ }
+}

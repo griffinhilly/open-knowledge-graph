@@ -1,0 +1,206 @@
+{
+ "title": "Claimed or taken for granted",
+ "intro": "You are learning what a sentence claims and what it takes for granted. That helps you answer loaded questions.",
+ "errors": {
+  "taken-for-claimed": {
+   "means": "You learn it from the sentence too, so it can seem to be the claim.",
+   "next": "Say the sentence with “not.” Does the point fall away?"
+  },
+  "taken-for-granted": {
+   "means": "It fits the scene, so it can seem taken for granted.",
+   "next": "Say the sentence with “not.” Does the point stay?"
+  },
+  "taken-for-neither": {
+   "means": "It is not said openly, so the sentence can seem not to touch it.",
+   "next": "Look at the small words, such as “again,” “stop,” “my” and “too.”"
+  },
+  "keeps-the-claim": {
+   "means": "It was the main thing in the sentence, so it can stick in your mind.",
+   "next": "The “not” or the question is about just that."
+  },
+  "adds-a-guess": {
+   "means": "A likely story goes well with the sentence.",
+   "next": "Which word in the sentence brings it along?"
+  }
+ },
+ "tasks": {
+  "claimed-or-granted": {
+   "title": "Claimed or granted?",
+   "about": "This checks that you can tell what a sentence claims from what it takes for granted."
+  },
+  "what-stays": {
+   "title": "What stays?",
+   "about": "This checks that you can find what stays when a sentence is denied or asked."
+  },
+  "loaded-questions": {
+   "title": "Loaded questions",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The question:\n{q}",
+   "say": "1. Try answering yes or no. Why does neither help?\n2. Write what the question takes for granted. Compare:\n{g}\n3. Write a short, friendly answer to just that. Compare:\n{a}\n4. Write the question so that it leaves everything open. Compare:\n{f}\n5. Think of a loaded question from an ad or a quarrel. Do the same.\n6. How can you tell a trap from a slip?",
+   "watch": [
+    {
+     "see": "If your answer begins with “no”:",
+     "means": "“No” often accepts what is taken for granted.",
+     "next": "Begin with the thing itself, such as “I never ...”"
+    },
+    {
+     "see": "If your answer turns into a counterattack:",
+     "means": "It is easy to get angry.",
+     "next": "Give one sentence of fact, then ask a question."
+    },
+    {
+     "see": "If your fair question still takes something for granted:",
+     "means": "Almost every question does.",
+     "next": "Check that you both accept it."
+    },
+    {
+     "see": "If you find a trap in every question:",
+     "means": "Most people mean no harm.",
+     "next": "Ask back only when what is taken for granted is wrong."
+    }
+   ],
+   "values": {
+    "that you are always late": "That you are always late.",
+    "that you have the pen": "That you have the pen.",
+    "that you are buying one": "That you are buying one.",
+    "that you used to copy from her": "That you used to copy from her.",
+    "that you feel better, and because of the juice": "That you feel better, and because of the juice."
+   }
+  },
+  "what-the-stranger-learns": {
+   "title": "Learned by the way",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody on the train says to you:\n{s}",
+   "say": "1. Write what is claimed or asked.\n2. Write what you learn by the way. Compare:\n{l}\n3. Did you accept it without asking? Why?\n4. Now the twin sentence:\n{o}\nWhy does it make you stop, though it is built the same way?\n5. Write a rule for when to just accept and when to ask back.\n6. Start a story that takes three strange things for granted, like “When the third moon rose, my dragon began to snore again.”",
+   "watch": [
+    {
+     "see": "If nothing makes you stop:",
+     "means": "You may be reading past the small word.",
+     "next": "Say aloud only what had to be so beforehand."
+    },
+    {
+     "see": "If your rule says “We accept what is true”:",
+     "means": "You cannot check the stranger on the train.",
+     "next": "Think of “likely,” “harmless” and “not my business.”"
+    },
+    {
+     "see": "If your first sentence explains everything:",
+     "means": "Stories may take things for granted.",
+     "next": "Cross out “There was once a dragon” and begin with “my dragon.”"
+    },
+    {
+     "see": "If you cannot find a third thing:",
+     "means": "One small word can bring a whole past along.",
+     "next": "Use “again,” “the last,” “still,” “too” or “stopped.”"
+    }
+   ],
+   "values": {
+    "that there is a brother": "That there is a brother.",
+    "that it had been late before": "That it had been late before.",
+    "that there are two bikes": "That there are two bikes.",
+    "that the speaker used to play it": "That the speaker used to play it.",
+    "that the library is closed today": "That the library is closed today."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "“My sister has not moved to Rome” still has a sister in it.",
+  "g1.r2": "“She has not moved” would deny just that.",
+  "g1.r3": "Nothing is said about that.",
+  "g1.r4": "“Tom has not stopped” takes that for granted too.",
+  "g1.r5": "That is the news.",
+  "g1.r6": "One may guess so. It is not in the words.",
+  "g1.r7": "“Again” brings it along.",
+  "g1.r8": "That is what is told.",
+  "g1.r9": "Perhaps she likes it there.",
+  "g1.r10": "“Ida does not know that it is closed”: it is closed all the same.",
+  "g1.r11": "That is what is told about her. With “does not know” it falls away.",
+  "g1.r12": "One can think so and be wrong. “Thinks” is not “knows.”",
+  "g1.r13": "“It was not Ben who fed them”: but somebody did.",
+  "g1.r14": "Who it was, that is the claim.",
+  "g1.r15": "The sentence does not speak of turns.",
+  "g1.r16": "“Too” sets her beside somebody.",
+  "g1.r17": "This is what one is told about her.",
+  "g1.r18": "Nothing is compared.",
+  "g1.r19": "“It is not under the stone” takes the key for granted as well.",
+  "g1.r20": "One looks there and finds out whether it is so.",
+  "g1.r21": "There can be a key and an open door.",
+  "g1.r22": "Here this very point is the claim. “There is no key” would deny it.",
+  "g1.r23": "“He did not notice it”: it snowed all the same.",
+  "g1.r24": "With “not” this falls away.",
+  "g1.r25": "He can have said it for fun.",
+  "g1.r26": "“When Grandma sold the boat, she did not cry” still has her selling it.",
+  "g1.r27": "That is what is told about that day.",
+  "g1.r28": "It is not touched.",
+  "g1.r29": "“He is not sorry that he left early”: he did leave.",
+  "g1.r30": "That is what being sorry comes to.",
+  "g1.r31": "A resolution would be a sentence of its own.",
+  "g1.r32": "Here it is told first. Only then does the second half build on it.",
+  "g1.r33": "It comes in with the little s. “Rosa's dog is not old” keeps it.",
+  "g1.r34": "“If” leaves it open.",
+  "g1": "What does the sentence do with this point? Tap one. Then tap the check mark.",
+  "g1.c": "it claims it: “not” would deny it",
+  "g1.g": "it takes it for granted: it stays even with “not”",
+  "g1.n": "neither: the sentence leaves it open",
+  "g2.i1": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i1.why": "“Stopped” needs something that was going on before.",
+  "g2.i2": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i2.why": "“Started” takes a time without it for granted. Whether she has begun is asked.",
+  "g2.i3": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i3.why": "“The light” speaks of it as of something known.",
+  "g2.i4": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i4.why": "“Again” needs an earlier time.",
+  "g2.i5": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i5.why": "What one knows or does not know is, for the speaker, a fact.",
+  "g2.i6": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i6.why": "“Who found the ring” is settled. Only the name is in question.",
+  "g2.i7": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i7.why": "“Ben's sister” brings her along.",
+  "g2.i8": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i8.why": "One can only fail to notice what was so.",
+  "g2.i9": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i9.why": "Whoever wants to leave it open asks: “Is there a hole in the fence?”",
+  "g2.i10": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i10.why": "One can only be sorry, or not, about what has happened.",
+  "g2.i11": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i11.why": "“Too” looks for a second person or a second thing. The listener asks: who else?",
+  "g2.i12": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i12.why": "“Either” ties it to a failure before.",
+  "g2.i13": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i13.why": "One can only come back from where one has gone.",
+  "g2.i14": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i14.why": "One can lose only what one had.",
+  "g2.i15": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i15.why": "You could answer “Nobody. It was the wind.” That rejects what was taken for granted.",
+  "g2.i16": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Only the time is asked for. The rest counts as settled.",
+  "g2.i17": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i17.why": "“Why” asks for the reason and takes the thing itself for granted.",
+  "g2.i18": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i18.why": "The “not” does not touch that there is one.",
+  "g2.i19": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i19.why": "“Manage” takes an effort for granted.",
+  "g2.i20": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i20.why": "“Not any more” looks back to a time when she did.",
+  "g2.i21": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i21.why": "“Still” ties now to before.",
+  "g2.i22": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i22.why": "The sale is settled, whatever Ira feels about it.",
+  "g2.i23": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i23.why": "One can find out only what is so.",
+  "g2.i24": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i24.why": "“The other” needs a first one.",
+  "g2.i25": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i25.why": "Lent, lost or stolen: that is left open.",
+  "g2.i26": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i26.why": "One can go on only with what was begun.",
+  "g2.i27": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i27.why": "“The oldest” picks one out among others.",
+  "g2.i28": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i28.why": "“Before she had found the dog” treats the finding as a fact here.",
+  "g2.i29": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i29.why": "One can take off only what one had on.",
+  "g2.i30": "A sentence with “not,” or a question. What does the speaker take for granted all the same? Tap one. Then tap the check mark.",
+  "g2.i30.why": "“The only one” or not: she herself is among those who saw it."
+ }
+}

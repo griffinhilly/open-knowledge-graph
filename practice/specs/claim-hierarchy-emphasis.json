@@ -1,0 +1,850 @@
+{
+ "topic": "claim-hierarchy-emphasis",
+ "learner": "self",
+ "understand": {
+  "levels": "claims stand on levels: the thesis on top; major claims answer “Why should I believe the thesis?”; minor claims answer “Why should I believe this major claim?”",
+  "side": "a side remark supports nothing; it can go",
+  "room": "the more a claim carries, the more room it gets: a paragraph for a major claim, a sentence for a minor one",
+  "place": "in a sentence, the main clause carries the weight; what stands after “although,” “while” or “which” is pushed into the background",
+  "end": "the end of a sentence or paragraph is a strong place, too",
+  "list": "five equal points in a row leave the reader to do the ranking"
+ },
+ "can": {
+  "level": {
+   "claim": "explain",
+   "does": "finds the level of a claim"
+  },
+  "stress": {
+   "claim": "produce",
+   "does": "builds a sentence so that the main claim carries the weight"
+  },
+  "rank": {
+   "claim": "produce",
+   "does": "ranks claims and gives them room"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "moves the weight within a text"
+  }
+ },
+ "errors": {
+  "level-as-m": {
+   "looks": "puts it right under the thesis",
+   "suggests": "it sounds important",
+   "next": "say the thesis, then “because,” then the sentence; does it work without the claim beside it?"
+  },
+  "level-as-s": {
+   "looks": "puts it under the major claim",
+   "suggests": "it is a detail",
+   "next": "does it answer “How do you know?” after the major claim?"
+  },
+  "level-as-b": {
+   "looks": "calls it a side remark",
+   "suggests": "it seems small or odd",
+   "next": "does one of the two claims get weaker without it?"
+  },
+  "puts-the-weight-on-the-other": {
+   "looks": "puts the other point into the main clause",
+   "suggests": "both points are in the sentence",
+   "next": "cover the part with “although” or “while”: which point is left?"
+  },
+  "puts-both-side-by-side": {
+   "looks": "gives both points the same weight",
+   "suggests": "nothing is wrong with it",
+   "next": "does the build tell the reader which of the two matters more?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "major-minor-or-beside",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "level",
+    "groups": {
+     "m": "Major: it supports the thesis directly",
+     "s": "Minor: it supports the major claim",
+     "b": "A side remark: it supports neither"
+    },
+    "items": [
+     {
+      "t": "Thesis: The library should open on Sundays.\nMajor: Many people work on Saturdays.\n?: On Sundays the buses there are free.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The library should open on Sundays.\nMajor: Many people work on Saturdays.\n?: Of 80 people we asked, 35 work then.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The library should open on Sundays.\nMajor: Many people work on Saturdays.\n?: The library was built of red brick.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: Ravens are clever.\nMajor: They use tools.\n?: They fool one another by only pretending to hide food.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Ravens are clever.\nMajor: They use tools.\n?: One bent a wire into a hook.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Ravens are clever.\nMajor: They use tools.\n?: In some tales, a raven brings bad luck.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: The poem is about time.\nMajor: Clocks appear in every verse.\n?: It moves from morning to night.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The poem is about time.\nMajor: Clocks appear in every verse.\n?: In verse three it is the clock on the church tower.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The poem is about time.\nMajor: Clocks appear in every verse.\n?: The poet had two sisters.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: We should mend the old boat.\nMajor: A new one costs three times as much.\n?: We know how the old one handles in wind.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: We should mend the old boat.\nMajor: A new one costs three times as much.\n?: The shop asks 900 dollars, and the repair costs 300.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: We should mend the old boat.\nMajor: A new one costs three times as much.\n?: The lake is loveliest in September.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: The mayor of the story is a coward.\nMajor: He runs away twice.\n?: He lets his clerk take the blame.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The mayor of the story is a coward.\nMajor: He runs away twice.\n?: The first time, he climbs out of the kitchen window.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The mayor of the story is a coward.\nMajor: He runs away twice.\n?: The story was printed in 1931.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: Our choir should sing outdoors.\nMajor: The hall is too small.\n?: Outdoors, people who just pass by will listen, too.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Our choir should sing outdoors.\nMajor: The hall is too small.\n?: Last time, thirty people stood in the hallway.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Our choir should sing outdoors.\nMajor: The hall is too small.\n?: The hall was a stable long ago.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: This map cannot be from 1700.\nMajor: It shows a railroad.\n?: Its paper was made by machine.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: This map cannot be from 1700.\nMajor: It shows a railroad.\n?: The line with the cross-strokes runs from Alder to Holt.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: This map cannot be from 1700.\nMajor: It shows a railroad.\n?: It hangs in the principal’s office.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: Everybody should learn to sew on a button.\nMajor: It saves clothes.\n?: One learns it in ten minutes.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Everybody should learn to sew on a button.\nMajor: It saves clothes.\n?: Three of the ten coats in our lost-and-found only lack a button.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: Everybody should learn to sew on a button.\nMajor: It saves clothes.\n?: Some buttons are made of shells.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: The town should keep its ferry.\nMajor: The bridge is far away.\n?: The ferry carries bikes and carts that may not use the bridge.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The town should keep its ferry.\nMajor: The bridge is far away.\n?: On foot it takes 50 minutes to get there.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The town should keep its ferry.\nMajor: The bridge is far away.\n?: The ferry is called Marie.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     },
+     {
+      "t": "Thesis: The game is good for families.\nMajor: Young and old have the same chance.\n?: A round lasts only 20 minutes.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "s": "level-as-s",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The game is good for families.\nMajor: Young and old have the same chance.\n?: In ten rounds, my brother of six won four and Grandma three.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "m": "level-as-m",
+       "b": "level-as-b"
+      }
+     },
+     {
+      "t": "Thesis: The game is good for families.\nMajor: Young and old have the same chance.\n?: The box is blue on the inside.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "m": "level-as-m",
+       "s": "level-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-weight",
+   "can": "stress",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stress",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Stress: it has lasted.\nOther point: the paint was cheap and thin.",
+      "a": "Although the paint was cheap and thin, it has lasted.",
+      "no": {
+       "Although it has lasted, the paint was cheap and thin.": "puts-the-weight-on-the-other",
+       "The paint was cheap, and it was thin, and it has lasted.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Stress: the paint was cheap.\nOther point: it has lasted.",
+      "a": "Although it has lasted, the paint was cheap and thin.",
+      "no": {
+       "Although the paint was cheap and thin, it has lasted.": "puts-the-weight-on-the-other",
+       "It has lasted up to this day; the paint was cheap and it was thin.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Stress: the hall is too small.\nOther point: it is beautiful.",
+      "a": "The hall, though beautiful, is too small.",
+      "no": {
+       "The hall, though too small, is beautiful.": "puts-the-weight-on-the-other",
+       "The hall is a beautiful one, and it is also too small.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Stress: the hall is beautiful.\nOther point: it is too small.",
+      "a": "The hall, though too small, is beautiful.",
+      "no": {
+       "The hall, though beautiful, is too small.": "puts-the-weight-on-the-other",
+       "The hall is too small and beautiful.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Stress: he saves the village.\nOther point: he lies once.",
+      "a": "While he lies once, he saves the village.",
+      "no": {
+       "While he saves the village, he lies once.": "puts-the-weight-on-the-other",
+       "He lies once, and later on he saves the whole village.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Stress: he lies.\nOther point: he saves the village.",
+      "a": "Even though he saves the village, he lies.",
+      "no": {
+       "Even though he lies, he saves the village.": "puts-the-weight-on-the-other",
+       "He saves the village; he also lies.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Stress: everybody would go again.\nOther point: the trip was long and expensive.",
+      "a": "Long and expensive as the trip was, everybody would go again.",
+      "no": {
+       "The trip, which everybody would repeat, was long and expensive.": "puts-the-weight-on-the-other",
+       "The trip was long and expensive, and everybody would go again.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Stress: the trip was expensive.\nOther point: everybody liked it.",
+      "a": "The trip, which everybody liked, was expensive.",
+      "no": {
+       "Everybody liked the trip, although it was expensive.": "puts-the-weight-on-the-other",
+       "Everybody liked the trip; it was expensive.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Stress: she won.\nOther point: she was tired and ill.",
+      "a": "Although she was tired and ill, she won.",
+      "no": {
+       "Although she won, she was tired and ill.": "puts-the-weight-on-the-other",
+       "She was tired, and she was ill, and she won the whole race.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Stress: she was ill.\nOther point: she won.",
+      "a": "Although she won, she was tired and ill.",
+      "no": {
+       "Although she was tired and ill, she won.": "puts-the-weight-on-the-other",
+       "She won the race on that day; she was tired and she was ill.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Stress: the path is safe.\nOther point: it is steep.",
+      "a": "Steep though it is, the path is safe.",
+      "no": {
+       "Safe though it is, the path is steep.": "puts-the-weight-on-the-other",
+       "The path is steep in places, and the path is safe.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Stress: the path is steep.\nOther point: it is safe.",
+      "a": "Safe though it is, the path is steep.",
+      "no": {
+       "Steep though it is, the path is safe.": "puts-the-weight-on-the-other",
+       "The path is safe; it is steep.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Stress: nobody came.\nOther point: we had put up forty signs and posters.",
+      "a": "Although we had put up forty signs and posters, nobody came.",
+      "no": {
+       "We had put up forty signs and posters, although nobody came.": "puts-the-weight-on-the-other",
+       "We had put up forty signs, and we had put up posters, and nobody came.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Stress: we put up forty posters.\nOther point: few people came.",
+      "a": "Even if few people came, we put up forty posters.",
+      "no": {
+       "Even if we put up forty posters, few people came.": "puts-the-weight-on-the-other",
+       "Few people came; we put up forty posters.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Stress: the letter is real.\nOther point: its date is wrong.",
+      "a": "While its date is wrong, the letter is real.",
+      "no": {
+       "While the letter is real, its date is wrong.": "puts-the-weight-on-the-other",
+       "Its date is wrong by some years, and the letter is real.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Stress: the date is wrong.\nOther point: the letter is real.",
+      "a": "The date of the letter, which is real, is wrong.",
+      "no": {
+       "The letter, whose date is wrong, is real.": "puts-the-weight-on-the-other",
+       "The letter is real; its date is wrong.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Stress: the soup was good.\nOther point: the waiter was rude and slow.",
+      "a": "Rude and slow as the waiter was, the soup was good.",
+      "no": {
+       "Good as the soup was, the waiter was rude and slow.": "puts-the-weight-on-the-other",
+       "The waiter was rude, and the waiter was slow, and the soup was good.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Stress: the waiter was rude.\nOther point: the soup was good.",
+      "a": "Good as the soup was, the waiter was rude and slow.",
+      "no": {
+       "Rude and slow as the waiter was, the soup was good.": "puts-the-weight-on-the-other",
+       "The soup was good; the waiter was rude, and he was slow as well.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Stress: the machine is quick.\nOther point: it is loud.",
+      "a": "The machine, loud as it is, is quick.",
+      "no": {
+       "The machine, quick as it is, is loud.": "puts-the-weight-on-the-other",
+       "The machine is loud, and it is quick.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Stress: the machine is loud.\nOther point: it is quick.",
+      "a": "The machine, quick as it is, is loud.",
+      "no": {
+       "The machine, loud as it is, is quick.": "puts-the-weight-on-the-other",
+       "The machine is quick; it is loud.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Stress: the plan worked.\nOther point: few believed in it.",
+      "a": "Although few believed in it, the plan worked.",
+      "no": {
+       "Few believed in the plan, although it worked.": "puts-the-weight-on-the-other",
+       "Few believed in the plan at first, and the plan worked.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Stress: few believed in the plan.\nOther point: it worked.",
+      "a": "Few believed in the plan, although it worked.",
+      "no": {
+       "Although few believed in it, the plan worked.": "puts-the-weight-on-the-other",
+       "The plan worked; few believed in it.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Stress: the island is green and quiet.\nOther point: it is far away.",
+      "a": "The island, which is far away, is green and quiet.",
+      "no": {
+       "The island, which is green and quiet, is far away.": "puts-the-weight-on-the-other",
+       "The island is far away, and the island is green and quiet.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Stress: the island is far away.\nOther point: it is quiet.",
+      "a": "The island, which is green and quiet, is far away.",
+      "no": {
+       "The island, which is far away, is green and quiet.": "puts-the-weight-on-the-other",
+       "The island is quiet; it is far away.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Stress: the bridge holds.\nOther point: it shakes.",
+      "a": "Even when it shakes, the bridge holds.",
+      "no": {
+       "Even while it holds, the bridge shakes.": "puts-the-weight-on-the-other",
+       "The bridge shakes in the wind, and the bridge holds.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Stress: the team lost.\nOther point: it played well.",
+      "a": "Though it played well, the team lost.",
+      "no": {
+       "Though it lost, the team played well.": "puts-the-weight-on-the-other",
+       "The team played well all evening; the team lost in the end.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Stress: the team played well.\nOther point: it lost.",
+      "a": "Though it lost, the team played well.",
+      "no": {
+       "Though it played well, the team lost.": "puts-the-weight-on-the-other",
+       "The team lost, and it played well.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Stress: the shop is open.\nOther point: the street is closed and dug up.",
+      "a": "While the street is closed and dug up, the shop is open.",
+      "no": {
+       "While the shop is open, the street is closed and dug up.": "puts-the-weight-on-the-other",
+       "The street is closed and dug up; the shop is open.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Stress: the street is closed.\nOther point: the shop is open.",
+      "a": "Although the shop is open, the street is closed.",
+      "no": {
+       "Although the street is closed, the shop is open.": "puts-the-weight-on-the-other",
+       "The shop is open all day, and the street is closed for now.": "puts-both-side-by-side"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Stress: the poem is short.\nOther point: it says a lot.",
+      "a": "The poem, much as it says, is short.",
+      "no": {
+       "The poem, short as it is, says a lot.": "puts-the-weight-on-the-other",
+       "The poem is short; it says a lot.": "puts-both-side-by-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "claims-on-a-ladder",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "The night walk should stay.",
+      "c": "one hears animals; last year we heard an owl; nobody has ever got lost; it brings the group together; new members say that they made friends there; the lamps are yellow"
+     },
+     {
+      "t": "The old recipe is better.",
+      "c": "it takes less sugar; 100 grams against 180; it stays fresh longer; after five days it was still soft; my aunt wrote it down in blue ink; it needs no machine"
+     },
+     {
+      "t": "The story is really about the sister.",
+      "c": "she makes every choice; she opens the letter; she has the last word; “Now I will go,” she says; the brother is only watching; the book has 90 pages"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "thesis: “{t}” claims: {c}",
+   "ask": "write each claim on a slip | for each one, try: thesis, “because,” claim; those that work go in the second row | the others: which slip in the second row do they support? lay them under it | a slip that supports nothing goes to the edge | write one line of two or three sentences for each pile: the major claim first, the minor ones after it | decide which major claim gets the most room, and write why | check three marks: every slip in the third row answers “How do you know?”; nothing from the edge is in the text; the claim that carries most has the most words",
+   "watch": [
+    {
+     "see": "all slips are in the second row",
+     "means": "then it is a list",
+     "next": "is one of them an example of another?"
+    },
+    {
+     "see": "a slip fits under two others",
+     "means": "choose the one that needs it more",
+     "next": "or say it once and point back to it"
+    },
+    {
+     "see": "a nice slip lies at the edge",
+     "means": "nice is not the question here",
+     "next": "would it carry something under another thesis?"
+    },
+    {
+     "see": "the smallest claim has the longest text",
+     "means": "it often happens with things that are easy to tell",
+     "next": "cut it to one sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-the-weight",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the picture was painted with cheap paint",
+      "b": "it has lasted for 200 years",
+      "w": "praise the painter"
+     },
+     {
+      "a": "the trip was expensive",
+      "b": "everybody would go again",
+      "w": "win people over for next year"
+     },
+     {
+      "a": "the hero lies once",
+      "b": "he saves the village",
+      "w": "show that he is not to be trusted"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "two points: A {a} B {b}",
+   "ask": "write a sentence with A in the main clause and B after “although” or “while” | write one with B in the main clause | write one with both side by side, joined by “and” | read all three aloud: what would you expect to come next after each one? write it down | choose the one that suits this aim: you want to {w} | take a page of your own and find a sentence whose weight lies on the wrong half; turn it | check two marks: the main clause can stand alone as a sentence; the point you want is in it",
+   "watch": [
+    {
+     "see": "both versions sound the same to you",
+     "means": "cover the half with “although”",
+     "next": "what is left when you say only the other half?"
+    },
+    {
+     "see": "after “but” the weight changes",
+     "means": "what comes after “but” usually weighs more",
+     "next": "try both orders"
+    },
+    {
+     "see": "you need three points in the sentence",
+     "means": "then two of them will fight",
+     "next": "make two sentences"
+    },
+    {
+     "see": "the text now sounds pushy",
+     "means": "not every sentence has to stress something",
+     "next": "keep it for the points that carry the text"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "jobs of paragraphs": "argumentative-essay-structure",
+  "topic sentences and thesis": "topic-sentence-thesis-coordination",
+  "mental health and social media": "taken off the page"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://digital.gov/guides/plain-language/writing",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "level": "What does the last sentence do in this argument? Tap one. Then tap the check mark.",
+  "level.m": "it is a reason of its own for the thesis",
+  "level.s": "it shows that the major claim is true",
+  "level.b": "one could take it away, and no claim would be weaker",
+  "level.m1": "Free buses are a second reason for Sunday.",
+  "level.s1": "The number shows that it is many.",
+  "level.b1": "Brick has nothing to do with opening hours.",
+  "level.m2": "Tricks are another sign that they are clever.",
+  "level.s2": "The hook is a tool, so it supports the major claim.",
+  "level.b2": "What tales tell does not make a raven clever or not.",
+  "level.m3": "From morning to night: a second sign of time.",
+  "level.s3": "One of the clocks is shown.",
+  "level.b3": "Her sisters support neither claim.",
+  "level.m4": "Knowing the boat is a reason of its own.",
+  "level.s4": "The two prices show “three times.”",
+  "level.b4": "How lovely the lake is does not depend on the boat.",
+  "level.m5": "Letting another take the blame is a second sign.",
+  "level.s5": "It tells of one of the two times.",
+  "level.b5": "The year says nothing about his courage.",
+  "level.m6": "New listeners are a further reason.",
+  "level.s6": "Those thirty show that it is too small.",
+  "level.b6": "What it once was does not make it small.",
+  "level.m7": "The paper is evidence of its own.",
+  "level.s7": "It says where the railroad can be seen.",
+  "level.b7": "Where it hangs says nothing about its age.",
+  "level.m8": "That it is quickly learned is another reason.",
+  "level.s8": "The coats show what could be saved.",
+  "level.b8": "What they are made of supports neither claim.",
+  "level.m9": "Bikes and carts are a reason of their own.",
+  "level.s9": "Fifty minutes show how far it is.",
+  "level.b9": "A name is no reason and no support.",
+  "level.m10": "A short round is good for families in another way.",
+  "level.s10": "The rounds show the equal chance.",
+  "level.b10": "The color carries nothing.",
+  "stress.i1": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i1.why": "The main clause is “it has lasted.”",
+  "stress.i2": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i2.why": "Now “the paint was cheap” is the main clause.",
+  "stress.i3": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i3.why": "Take away the middle, and “The hall is too small” is left.",
+  "stress.i4": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i4.why": "Without the middle: “The hall is beautiful.”",
+  "stress.i5": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i5.why": "“While” pushes the lie into the background.",
+  "stress.i6": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i6.why": "“He lies” can stand alone.",
+  "stress.i7": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i7.why": "“Everybody would go again” is the main clause.",
+  "stress.i8": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i8.why": "The part with “which” steps back.",
+  "stress.i9": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i9.why": "What is left without “although” is “she won.”",
+  "stress.i10": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i10.why": "The main clause tells of her illness.",
+  "stress.i11": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i11.why": "“The path is safe” stands in the main clause.",
+  "stress.i12": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i12.why": "“The path is steep” remains if one covers the first part.",
+  "stress.i13": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i13.why": "“Nobody came” is the main clause.",
+  "stress.i14": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i14.why": "Here the work is what counts.",
+  "stress.i15": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i15.why": "“The letter is real” carries the sentence.",
+  "stress.i16": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i16.why": "Without the “which” part: “The date of the letter is wrong.”",
+  "stress.i17": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i17.why": "The soup stands in the main clause.",
+  "stress.i18": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i18.why": "Now the waiter stands in the main clause.",
+  "stress.i19": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i19.why": "Without the middle, “The machine is quick” is left.",
+  "stress.i20": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i20.why": "Without the middle, “The machine is loud” is left.",
+  "stress.i21": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i21.why": "“The plan worked” is no longer behind “although.”",
+  "stress.i22": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i22.why": "This time the doubt is in the main clause.",
+  "stress.i23": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i23.why": "What stands after “which” steps back.",
+  "stress.i24": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i24.why": "The main clause: “The island is far away.”",
+  "stress.i25": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i25.why": "“The bridge holds” can stand alone.",
+  "stress.i26": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i26.why": "The result is in the main clause.",
+  "stress.i27": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i27.why": "How it played is in the main clause.",
+  "stress.i28": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i28.why": "A customer needs to know the main clause: the shop is open.",
+  "stress.i29": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i29.why": "A driver needs this one.",
+  "stress.i30": "You want to stress the point named here. Which sentence does it by its build? Tap one. Then tap the check mark.",
+  "stress.i30.why": "Take away the middle: “The poem is short.”"
+ }
+}

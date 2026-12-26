@@ -1,0 +1,856 @@
+{
+ "topic": "iterative-design-process",
+ "learner": "self",
+ "understand": {
+  "loop": "build, test, read the result, change one thing, build again; each round answers one question",
+  "one": "change one thing at a time, or you cannot tell what helped",
+  "measure": "decide before the test what you measure and what counts as good enough",
+  "repeat": "one try can be luck; repeat and look at how far the tries lie apart",
+  "early": "early rounds are quick and rough, for changes are still cheap; the first gains are mostly large, the later ones small",
+  "stop": "stop when the goal is met, or when the next gain costs more than it is worth",
+  "wright": "the Wright brothers' glider of 1901 gave only a third of the lift they had reckoned; that fall they tested one to two hundred small wings in a wind tunnel, then built the glider of 1902 on the results; on December 17, 1903 they flew 852 feet in 59 seconds",
+  "dyson": "James Dyson counts 5,127 prototypes in four years for one vacuum cleaner; many rounds are normal, but no aim in themselves"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads test rows and decides on the next step"
+  },
+  "sound": {
+   "claim": "recognize",
+   "does": "tells whether a test allows its conclusion"
+  },
+  "rounds": {
+   "claim": "produce",
+   "does": "runs three rounds on paper cones or sails with one change each"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about trying again and again"
+  }
+ },
+ "errors": {
+  "two-changes": {
+   "looks": "credits one change though two were made",
+   "suggests": "with two changes you cannot tell which did it",
+   "next": "what else was different?"
+  },
+  "picks-the-best-try": {
+   "looks": "goes by the single best try",
+   "suggests": "one try can be luck",
+   "next": "what is the middle of all tries?"
+  },
+  "reads-the-wrong-end": {
+   "looks": "takes the larger number for better where the smaller one is, or the reverse",
+   "suggests": "ask first what counts as good",
+   "next": "is it time, distance or weight?"
+  },
+  "never-stops": {
+   "looks": "goes on though the goal is met",
+   "suggests": "the goal says when to stop",
+   "next": "what was asked for?"
+  },
+  "stops-too-soon": {
+   "looks": "stops though the goal is not met or nothing was tested",
+   "suggests": "compare with the goal",
+   "next": "how much is missing?"
+  },
+  "goes-on-past-the-top": {
+   "looks": "keeps turning the same screw though it got worse",
+   "suggests": "the best lay between two tries",
+   "next": "where did the row turn?"
+  },
+  "tell-as-y": {
+   "looks": "puts it under “yes”, wrongly",
+   "suggests": "more than one thing changed, or the claim goes too far",
+   "next": "what else was different? how many tries?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “no”, wrongly",
+   "suggests": "the test is fair and the sentence is careful",
+   "next": "which part of the sentence was not measured?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "next-round",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Paper plane, nose clip: 0 clips 4 m, 1 clip 7 m, 2 clips 9 m.",
+      "a": "try 3 clips",
+      "no": {
+       "go back to 0": "reads-the-wrong-end",
+       "fold a new plane": "two-changes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Paper plane, nose clip: 1 clip 7 m, 2 clips 9 m, 3 clips 5 m.",
+      "a": "keep 2 clips and change another thing",
+      "no": {
+       "try 4 clips and then 5, for more was better before": "goes-on-past-the-top",
+       "try 5 clips": "goes-on-past-the-top"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Goal: 8 m. Version 3 flies 8.4, 8.1 and 8.6 m.",
+      "a": "stop: the goal is met",
+      "no": {
+       "go on until the plane flies 20 m": "never-stops",
+       "begin again": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Goal: 8 m. Version 3 flies 5, 11 and 6 m.",
+      "a": "find out why it varies",
+      "no": {
+       "stop: it has already made 11 m, far over the goal": "picks-the-best-try",
+       "throw it away": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sail: longer mast and other cloth at once. It is 3 seconds faster.",
+      "a": "the two together helped",
+      "no": {
+       "the longer mast did it, for masts matter most": "two-changes",
+       "the cloth did it": "two-changes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ramp: 10° 1.2 m, 20° 2.6 m, 30° 3.1 m, 40° 2.7 m.",
+      "a": "near 30°",
+      "no": {
+       "near 40°": "goes-on-past-the-top",
+       "near 50°": "goes-on-past-the-top"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ramp: 25° 3.0 m, 30° 3.1 m, 35° 3.1 m.",
+      "a": "between 30 and 35",
+      "no": {
+       "at 50": "goes-on-past-the-top",
+       "at 10": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Boat floats 40 coins, then 52, then 58, then 60.",
+      "a": "12, 6, 2: smaller each time",
+      "no": {
+       "8 each time, so the steps stay the same": "stops-too-soon",
+       "they grow each time": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Boat: 40, 52, 58, 60 coins. The goal is 100.",
+      "a": "change the idea, not just the size",
+      "no": {
+       "add one coin at a time": "never-stops",
+       "stop here, for 60 coins is already quite a lot": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Boat: 40, 52, 58, 60 coins. The goal is 55.",
+      "a": "stop, or save material",
+      "no": {
+       "go on until it no longer floats": "never-stops",
+       "go back to version 1": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bag A tore at 6, 6 and 7 kg, bag B at 3, 9 and 4.",
+      "a": "A",
+      "no": {
+       "B, for it held 9": "picks-the-best-try",
+       "neither can be told": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Timer runs: 61, 59 and 60 seconds. Goal: 60, plus or minus 2.",
+      "a": "stop: it is good enough",
+      "no": {
+       "go on until it is exactly 60": "never-stops",
+       "start again, 61 is wrong": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Timer runs: 71, 70 and 71 seconds. Goal: 60.",
+      "a": "make it run faster and test again",
+      "no": {
+       "stop, the runs agree so well": "stops-too-soon",
+       "make it run slower": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Cooler: 3 layers, ice lasts 5 h; 4 layers, 5.5 h; 5 layers, 5.6 h. The goal is 5 h.",
+      "a": "take 3 layers",
+      "no": {
+       "take 6 layers to be sure": "never-stops",
+       "take 5 layers since 5.6 is most": "never-stops"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Weight of the lamp: 900 g, 700 g, 650 g. Goal: at most 600 g.",
+      "a": "take 50 g off somewhere",
+      "no": {
+       "stop, 650 is almost there": "stops-too-soon",
+       "make it heavier": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Time for the race car: 4.1 s, 3.8 s, 3.9 s after three changes.",
+      "a": "the second",
+      "no": {
+       "the first": "reads-the-wrong-end",
+       "the last": "never-stops"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Version 5 got worse than version 4.",
+      "a": "go back to 4 and try another change",
+      "no": {
+       "add the next change on top of 5": "two-changes",
+       "give up the project": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Oven timer knobs are to be tested in wood, plastic and metal. Each one also has a different shape.",
+      "a": "shape and material change together",
+      "no": {
+       "three knobs are too many": "stops-too-soon",
+       "metal must be tested before the wood and the plastic": "picks-the-best-try"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wright brothers, 1901: the glider lifts a third of what the tables promise.",
+      "a": "test small wings in a wind tunnel",
+      "no": {
+       "build a larger motor at once": "two-changes",
+       "trust the tables and wait for a stronger wind": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The Wrights compare wings of the same area and different lengths.",
+      "a": "what the length does",
+      "no": {
+       "which color flies best": "two-changes",
+       "what the area of a wing does to its lift": "two-changes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two teams: A has built 1 perfect-looking model, B 6 rough ones, each tested.",
+      "a": "B",
+      "no": {
+       "A, for it looks finished": "picks-the-best-try",
+       "both the same": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Test after the change: 7.0 m. Before: 6.9 m. The tries vary by 1 m.",
+      "a": "throw more often before you decide",
+      "no": {
+       "keep the change, it is better": "picks-the-best-try",
+       "drop the change, it is worse": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Change of a mold costs $10 on paper, $10,000 in steel.",
+      "a": "on paper",
+      "no": {
+       "in steel, for it is real": "reads-the-wrong-end",
+       "after the sale": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Each round costs $200. The last ones brought 30, 8 and 1 points.",
+      "a": "stop, unless 1 point is worth $200",
+      "no": {
+       "go on, more is always better": "never-stops",
+       "go back to round 1": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Users press the wrong button in 6 of 10 tries. After the change: 1 of 10.",
+      "a": "keep it and test with new people",
+      "no": {
+       "tell the last one to take care": "stops-too-soon",
+       "put the old button back, since one person still failed": "reads-the-wrong-end"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The kite pulls to the left. You shorten the right string and lengthen the tail. It flies straight.",
+      "a": "not which of the two did it",
+      "no": {
+       "the tail was the cause": "two-changes",
+       "the string was the cause, for it was changed first": "two-changes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "All five versions were tested by the same person on a calm day.",
+      "a": "how it does with others and in wind",
+      "no": {
+       "whether version 1 was good": "reads-the-wrong-end",
+       "nothing at all, since five versions are enough": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Prototype 12 works. The team wants to reach 100 because a famous man made 5,127.",
+      "a": "stop: the number is no goal",
+      "no": {
+       "go on to 100": "never-stops",
+       "go on to 5,127": "never-stops"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Goal: tower 50 cm that holds an apple. Tower 4 is 62 cm and holds nothing.",
+      "a": "make it hold, even if it gets lower",
+      "no": {
+       "stop, since 62 cm is more than the 50 that were asked": "stops-too-soon",
+       "build it higher still": "never-stops"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Nobody wrote down what was changed between versions 2 and 3.",
+      "a": "why version 3 is better",
+      "no": {
+       "version 3 itself": "stops-too-soon",
+       "nothing, as long as version 3 works well enough": "stops-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-test-allow-it",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "yes",
+     "n": "no"
+    },
+    "items": [
+     {
+      "t": "Ten throws with, ten without the clip; all with it flew farther. The clip helps this plane.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Same boat, same water, thicker hull: it holds 8 coins more each time.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Three runs lie within 1 second. The timer is steady.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It broke at 5 kg in every try. For 8 kg it is too weak.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Version 4 missed the goal by 30 g. So it is not finished.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two changes at once and it got better. One of them, or both, helped.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "In wind the tower fell twice, in still air never. Wind is a problem for it.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The new handle took 4 seconds instead of 9, with twenty people. It is quicker for them.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "At 20 and 40 degrees it slides worse than at 30. The best lies somewhere between them.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The old and the new wheel, on the same ramp, ran equally far. The wheel does not matter much here.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The first try was lucky: 9 m, then 5, 5, 4 and 5. It flies about 5 m.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Without notes we cannot say why version 3 is better.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Tested on carpet only. On tiles we do not know yet.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Each step brought less than the one before. The next will probably bring little.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The model is small. The real one may behave differently.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It flew 11 m once. So it is an 11 m plane.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "New wings, new tail, new nose: better! The nose did it.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "I like version 2 best. So it works best.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It held for a minute. So it will hold for years.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "My brother threw the old one, I threw the new one. Mine is better.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It got worse. So the round was useless.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Version 6 is newer than version 5. So it is better.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Tested in the bathtub. So it is ready for the sea.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "5.1 m and 5.2 m, one throw each. The second is clearly better.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Everybody in my family can open it. So anybody can.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It passed all my tests. So nothing can go wrong with it.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The red one was faster. Red makes it fast; the wheels were new, too.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "We made 40 versions. So it must be good.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Steeper was better at 10, 20 and 30 degrees. So 80 is best.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It failed on Monday. So the idea is bad.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-rounds",
+   "can": "rounds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a sheet of paper",
+      "g": "a paper plane that flies 6 m in all three tries",
+      "c": "the paper clip at the nose"
+     },
+     {
+      "t": "a paper strip with two wings cut at the top",
+      "g": "a paper spinner that takes 3 seconds to fall from your raised hand",
+      "c": "the length of the wings"
+     },
+     {
+      "t": "a paper cone",
+      "g": "a cone that falls onto a plate from head height three times in a row",
+      "c": "the width of the cone"
+     },
+     {
+      "t": "a sheet of paper and a marble",
+      "g": "a paper chute on the table edge that sends the marble 50 cm across the floor",
+      "c": "the height of the start"
+     },
+     {
+      "t": "a paper ring and a paper strip",
+      "g": "a hoop glider that flies 4 m",
+      "c": "the size of the front ring"
+     },
+     {
+      "t": "two sheets of paper",
+      "g": "a paper tube tower 60 cm tall that stands for 1 minute",
+      "c": "the width of the foot"
+     }
+    ]
+   },
+   "materials": "paper, scissors, tape, a paper clip, a ruler or tape measure; {t}",
+   "setup": "your goal: {g} | write it at the top, and below it a table: round, what I changed, try 1, try 2, try 3, middle one",
+   "ask": "build version 1 in five minutes, rough | test three times, always from the same spot, and write down all three | change one thing, for example {c}, and write down what you expect | test again; do a third round | say in two sentences what helped and how you know | would a fourth round be worth it?",
+   "watch": [
+    {
+     "see": "you change three things because you have so many ideas",
+     "means": "then you will not know what helped",
+     "next": "write them down and take one"
+    },
+    {
+     "see": "you write down only the best try",
+     "means": "the others tell how steady it is",
+     "next": "take the middle one of three"
+    },
+    {
+     "see": "version 2 is worse",
+     "means": "that is an answer as well",
+     "next": "go back to version 1 and change something else"
+    }
+   ],
+   "safety": "throw planes away from faces and eyes; stand on the floor, not on chairs or stairs; keep marbles away from small children"
+  },
+  {
+   "id": "mend-the-try-again-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Never give up!",
+      "e": "stop when the goal is met or the way leads nowhere; then try another way"
+     },
+     {
+      "x": "More rounds, better result.",
+      "e": "only if each round answers a question and changes something"
+     },
+     {
+      "x": "Fail as often as you can.",
+      "e": "fail early and cheaply, and write down what you learned"
+     },
+     {
+      "x": "Change everything at once to save time.",
+      "e": "then you learn nothing about the single parts"
+     },
+     {
+      "x": "Perfect it before you show it.",
+      "e": "early tests with rough models find the big mistakes while they are cheap"
+     },
+     {
+      "x": "The Wright brothers were just lucky.",
+      "e": "they tested over a hundred small wings in 1901 and built on the numbers"
+     },
+     {
+      "x": "Good designers get it right the first time.",
+      "e": "they plan for several rounds"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a poster says: “{x}”",
+   "ask": "when would this be good advice, when bad? | find a case that speaks against it | compare: {e} | write the poster again, in ten words or fewer | what would you write below it in small letters?",
+   "watch": [
+    {
+     "see": "you find the poster nice and leave it",
+     "means": "nice words can cost a year",
+     "next": "think of a team with no money left"
+    },
+    {
+     "see": "you turn it into its opposite",
+     "means": "“always give up” helps no one",
+     "next": "say when"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the best next step?",
+  "num.i1.why": "it still gets better",
+  "num.i2": "what is the best next step?",
+  "num.i2.why": "after 2 it gets worse",
+  "num.i3": "what is the best next step?",
+  "num.i3.why": "all three tries are over 8",
+  "num.i4": "what is the best next step?",
+  "num.i4.why": "one good throw is no proof",
+  "num.i5": "what do you know?",
+  "num.i5.why": "test each by itself",
+  "num.i6": "where is the best angle, roughly?",
+  "num.i6.why": "the row turns after 30",
+  "num.i7": "where would you try next, if at all?",
+  "num.i7.why": "the top lies there; the gain will be tiny",
+  "num.i8": "what do the steps look like?",
+  "num.i8.why": "the big gains come early",
+  "num.i9": "what is the best next step?",
+  "num.i9.why": "small steps will not bring 40 more",
+  "num.i10": "what is the best next step?",
+  "num.i10.why": "version 3 already met it",
+  "num.i11": "which one would you build on?",
+  "num.i11.why": "A holds 6 each time",
+  "num.i12": "what is the best next step?",
+  "num.i12.why": "all three lie inside",
+  "num.i13": "what is the best next step?",
+  "num.i13.why": "steady but off: one change will move all runs",
+  "num.i14": "what is the best next step?",
+  "num.i14.why": "it meets the goal with the least material",
+  "num.i15": "what is the best next step?",
+  "num.i15.why": "the goal is not met",
+  "num.i16": "which version was the fastest?",
+  "num.i16.why": "the smallest time is the fastest",
+  "num.i17": "what is the best next step?",
+  "num.i17.why": "keep the best one as a base",
+  "num.i18": "what is wrong with the plan?",
+  "num.i18.why": "keep one shape",
+  "num.i19": "what did they do next?",
+  "num.i19.why": "small tests are quick and cheap",
+  "num.i20": "what do they learn?",
+  "num.i20.why": "only the length differs",
+  "num.i21": "who knows more about the problem?",
+  "num.i21.why": "six answers against one",
+  "num.i22": "what is the best next step?",
+  "num.i22.why": "0.1 m is lost in the spread",
+  "num.i23": "when should most rounds happen?",
+  "num.i23.why": "early changes are cheap",
+  "num.i24": "what is the best next step?",
+  "num.i24.why": "the next will bring even less",
+  "num.i25": "what is the best next step?",
+  "num.i25.why": "fewer errors, but ten tries are few",
+  "num.i26": "what do you know?",
+  "num.i26.why": "undo one of them and look",
+  "num.i27": "what is still open?",
+  "num.i27.why": "test it as it will be used",
+  "num.i28": "what is the best next step?",
+  "num.i28.why": "rounds are a means",
+  "num.i29": "what is the best next step?",
+  "num.i29.why": "both parts of the goal count",
+  "num.i30": "what is lost?",
+  "num.i30.why": "without notes you cannot build on it",
+  "tell": "does the test allow this conclusion?",
+  "tell.y": "one thing was changed, it was measured, and the claim goes no further",
+  "tell.n": "too much changed, too few tries, or it says more than was seen",
+  "tell.r1": "one change, many tries, no overlap",
+  "tell.r2": "one change, repeated",
+  "tell.r3": "that is just what was seen",
+  "tell.r4": "the limit is below the goal",
+  "tell.r5": "compared with the goal",
+  "tell.r6": "says no more than is known",
+  "tell.r7": "same tower, other wind",
+  "tell.r8": "many people, one change",
+  "tell.r9": "the row turns there",
+  "tell.r10": "no difference is a result",
+  "tell.r11": "goes by the bulk of the tries",
+  "tell.r12": "honest about the gap",
+  "tell.r13": "the claim stays within the test",
+  "tell.r14": "follows the row, says “probably”",
+  "tell.r15": "a model has limits",
+  "tell.r16": "one try",
+  "tell.r17": "three changes",
+  "tell.r18": "liking is no measure",
+  "tell.r19": "far beyond the test",
+  "tell.r20": "another thrower",
+  "tell.r21": "now you know what does not work",
+  "tell.r22": "newer is no measure",
+  "tell.r23": "other waves",
+  "tell.r24": "too close for one throw each",
+  "tell.r25": "four people who know it",
+  "tell.r26": "only what was tested",
+  "tell.r27": "the wheels",
+  "tell.r28": "the number of rounds proves nothing",
+  "tell.r29": "the row can turn",
+  "tell.r30": "perhaps only this version"
+ },
+ "jobs": {
+  "number": "next-round",
+  "new place": "does-the-test-allow-it",
+  "find the error": "mend-the-try-again-claim"
+ },
+ "left_out": {
+  "stages of design with names": "formal-engineering-design-cycle",
+  "paper bridges": "formal-engineering-design-cycle",
+  "testing with users": "design-iteration-testing-methods"
+ },
+ "sources": [
+  "https://www.grc.nasa.gov/WWW/K-12/airplane/wrights/test1901.html",
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-results/",
+  "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+  "https://www.dyson.com/james-dyson"
+ ]
+}

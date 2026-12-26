@@ -1,0 +1,957 @@
+{
+ "topic": "pressure-force-over-area",
+ "learner": "self",
+ "understand": {
+  "what": "pressure tells how much force falls on each bit of a surface: force / area",
+  "unit": "pascal: 1 newton on 1 square meter; handy at home: newtons per square centimeter; 1 N/cm² = 10,000 Pa",
+  "prop": "twice the force, twice the pressure; twice the area, half the pressure",
+  "fluid": "liquids and gases press on every surface they touch, in every direction, square to it",
+  "not": "pressure is not force: a small force on a tiny area can give a huge pressure"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses that area and pressure go opposite ways"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out pressure, force or area"
+  },
+  "use": {
+   "claim": "recognize",
+   "does": "tells which part of force / area a design changes"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "predicts dents from force and area and checks them"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a false claim with a sum"
+  }
+ },
+ "errors": {
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "thinks-100-cm2-in-m2": {
+   "looks": "counts 100 square centimeters in a square meter",
+   "suggests": "a meter has 100 cm on both sides",
+   "next": "100 × 100 = 10,000"
+  },
+  "counts-one-leg": {
+   "looks": "takes the area of one leg",
+   "suggests": "four legs share the load",
+   "next": "add all the areas that touch"
+  },
+  "pr-as-s": {
+   "looks": "puts it under “less area, more pressure”",
+   "suggests": "something sharp, thin or hard is named",
+   "next": "does the force fall on fewer square centimeters?"
+  },
+  "pr-as-l": {
+   "looks": "puts it under “more area, less pressure”",
+   "suggests": "something wide or soft is named",
+   "next": "does the force fall on more square centimeters?"
+  },
+  "pr-as-f": {
+   "looks": "puts it under “the area stays, the force changes”",
+   "suggests": "weight or a push is mentioned",
+   "next": "does the touching area change? if yes, choose one of the others"
+  }
+ },
+ "tasks": [
+  {
+   "id": "area-up-pressure-down",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse",
+     "direct"
+    ]
+   }
+  },
+  {
+   "id": "newtons-on-each-bit",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1,200 Pa",
+      "no": {
+       "300 Pa": "multiplies-instead",
+       "120 Pa": "slips-a-place"
+      },
+      "show": "A crate presses on the floor with 600 N. The area that touches is 0.5 m²."
+     },
+     {
+      "id": "i2",
+      "a": "500 Pa",
+      "no": {
+       "50 Pa": "slips-a-place",
+       "200 Pa": "repeats-a-number"
+      },
+      "show": "A crate presses on the floor with 200 N. The area that touches is 0.4 m²."
+     },
+     {
+      "id": "i3",
+      "a": "600 Pa",
+      "no": {
+       "1,350 Pa": "multiplies-instead",
+       "900 Pa": "repeats-a-number"
+      },
+      "show": "A crate presses on the floor with 900 N. The area that touches is 1.5 m²."
+     },
+     {
+      "id": "i4",
+      "a": "2,500 Pa",
+      "no": {
+       "50 Pa": "repeats-a-number",
+       "250 Pa": "slips-a-place"
+      },
+      "show": "A crate presses on the floor with 50 N. The area that touches is 0.02 m²."
+     },
+     {
+      "id": "i5",
+      "a": "6 N/cm²",
+      "no": {
+       "24 N/cm²": "multiplies-instead",
+       "10 N/cm²": "subtracts-instead"
+      },
+      "show": "A finger presses with 12 N on a key of 2 cm²."
+     },
+     {
+      "id": "i6",
+      "a": "6 N/cm²",
+      "no": {
+       "0.17 N/cm²": "divides-the-wrong-way",
+       "2.5 N/cm²": "subtracts-instead"
+      },
+      "show": "A finger presses with 3 N on a key of 0.5 cm²."
+     },
+     {
+      "id": "i7",
+      "a": "2 N/cm²",
+      "no": {
+       "32 N/cm²": "multiplies-instead",
+       "4 N/cm²": "subtracts-instead"
+      },
+      "show": "A finger presses with 8 N on a key of 4 cm²."
+     },
+     {
+      "id": "i8",
+      "a": "6 N/cm²",
+      "no": {
+       "7.5 N/cm²": "subtracts-instead",
+       "13.5 N/cm²": "multiplies-instead"
+      },
+      "show": "A finger presses with 9 N on a key of 1.5 cm²."
+     },
+     {
+      "id": "i9",
+      "a": "150 N",
+      "no": {
+       "30 N": "repeats-a-number",
+       "6 N": "divides-instead"
+      },
+      "show": "Air in a tire presses with 30 N/cm². Look at a patch of 5 cm²."
+     },
+     {
+      "id": "i10",
+      "a": "200 N",
+      "no": {
+       "33 N": "adds-instead",
+       "25 N": "repeats-a-number"
+      },
+      "show": "Air in a tire presses with 25 N/cm². Look at a patch of 8 cm²."
+     },
+     {
+      "id": "i11",
+      "a": "480 N",
+      "no": {
+       "960 N": "doubles-it",
+       "3.33 N": "divides-instead"
+      },
+      "show": "Air in a tire presses with 40 N/cm². Look at a patch of 12 cm²."
+     },
+     {
+      "id": "i12",
+      "a": "60 N",
+      "no": {
+       "6.67 N": "divides-instead",
+       "20 N": "repeats-a-number"
+      },
+      "show": "Air in a tire presses with 20 N/cm². Look at a patch of 3 cm²."
+     },
+     {
+      "id": "i13",
+      "a": "40 cm²",
+      "no": {
+       "0.03 cm²": "divides-the-wrong-way",
+       "1,000 cm²": "multiplies-instead"
+      },
+      "show": "A block weighs 200 N. The table may take no more than 5 N/cm²."
+     },
+     {
+      "id": "i14",
+      "a": "120 cm²",
+      "no": {
+       "30 cm²": "multiplies-instead",
+       "12 cm²": "slips-a-place"
+      },
+      "show": "A block weighs 60 N. The table may take no more than 0.5 N/cm²."
+     },
+     {
+      "id": "i15",
+      "a": "150 cm²",
+      "no": {
+       "15 cm²": "slips-a-place",
+       "600 cm²": "multiplies-instead"
+      },
+      "show": "A block weighs 300 N. The table may take no more than 2 N/cm²."
+     },
+     {
+      "id": "i16",
+      "a": "60 cm²",
+      "no": {
+       "135 cm²": "multiplies-instead",
+       "0.02 cm²": "divides-the-wrong-way"
+      },
+      "show": "A block weighs 90 N. The table may take no more than 1.5 N/cm²."
+     },
+     {
+      "id": "i17",
+      "a": "0.8 N/cm²",
+      "no": {
+       "0.05 N/cm²": "turns-the-rule-round",
+       "4.2 N/cm²": "adds-instead"
+      },
+      "show": "A brick lies on a side and presses with 0.2 N/cm². Turned, it stands on an area 4 times smaller."
+     },
+     {
+      "id": "i18",
+      "a": "1.5 N/cm²",
+      "no": {
+       "3.5 N/cm²": "adds-instead",
+       "0.17 N/cm²": "turns-the-rule-round"
+      },
+      "show": "A brick lies on a side and presses with 0.5 N/cm². Turned, it stands on an area 3 times smaller."
+     },
+     {
+      "id": "i19",
+      "a": "0.6 N/cm²",
+      "no": {
+       "0.15 N/cm²": "turns-the-rule-round",
+       "2.3 N/cm²": "adds-instead"
+      },
+      "show": "A brick lies on a side and presses with 0.3 N/cm². Turned, it stands on an area 2 times smaller."
+     },
+     {
+      "id": "i20",
+      "a": "0.5 N/cm²",
+      "no": {
+       "0.02 N/cm²": "turns-the-rule-round",
+       "5.1 N/cm²": "adds-instead"
+      },
+      "show": "A brick lies on a side and presses with 0.1 N/cm². Turned, it stands on an area 5 times smaller."
+     },
+     {
+      "id": "i21",
+      "a": "2 N/cm²",
+      "no": {
+       "800 N/cm²": "multiplies-instead",
+       "40 N/cm²": "stops-one-step-early"
+      },
+      "show": "A box of 4 kg stands on a base of 20 cm² (g = 10 N/kg)."
+     },
+     {
+      "id": "i22",
+      "a": "0.2 N/cm²",
+      "no": {
+       "0.02 N/cm²": "forgets-g",
+       "18,000 N/cm²": "multiplies-instead"
+      },
+      "show": "A box of 6 kg stands on a base of 300 cm² (g = 10 N/kg)."
+     },
+     {
+      "id": "i23",
+      "a": "2 N/cm²",
+      "no": {
+       "5,000 N/cm²": "multiplies-instead",
+       "0.2 N/cm²": "forgets-g"
+      },
+      "show": "A box of 10 kg stands on a base of 50 cm² (g = 10 N/kg)."
+     },
+     {
+      "id": "i24",
+      "a": "0.5 N/cm²",
+      "no": {
+       "1,800 N/cm²": "multiplies-instead",
+       "30 N/cm²": "stops-one-step-early"
+      },
+      "show": "A box of 3 kg stands on a base of 60 cm² (g = 10 N/kg)."
+     },
+     {
+      "id": "i25",
+      "a": "20,000 Pa",
+      "no": {
+       "200 Pa": "thinks-100-cm2-in-m2",
+       "5,000 Pa": "divides-instead"
+      },
+      "show": "A gauge shows 2 N/cm². 1 m² has 10,000 cm²."
+     },
+     {
+      "id": "i26",
+      "a": "5,000 Pa",
+      "no": {
+       "20,000 Pa": "divides-instead",
+       "50 Pa": "thinks-100-cm2-in-m2"
+      },
+      "show": "A gauge shows 0.5 N/cm². 1 m² has 10,000 cm²."
+     },
+     {
+      "id": "i27",
+      "a": "100,000 Pa",
+      "no": {
+       "1,000 Pa": "thinks-100-cm2-in-m2",
+       "10,000 Pa": "slips-a-place"
+      },
+      "show": "A gauge shows 10 N/cm². 1 m² has 10,000 cm²."
+     },
+     {
+      "id": "i28",
+      "a": "40,000 Pa",
+      "no": {
+       "4,000 Pa": "slips-a-place",
+       "400 Pa": "thinks-100-cm2-in-m2"
+      },
+      "show": "A gauge shows 4 N/cm². 1 m² has 10,000 cm²."
+     },
+     {
+      "id": "i29",
+      "a": "8 N/cm²",
+      "no": {
+       "40 N/cm²": "stops-one-step-early",
+       "3,200 N/cm²": "multiplies-instead"
+      },
+      "show": "A table of 160 N stands on 4 legs, each with 5 cm² on the floor."
+     },
+     {
+      "id": "i30",
+      "a": "20 N/cm²",
+      "no": {
+       "60 N/cm²": "stops-one-step-early",
+       "2,880 N/cm²": "multiplies-instead"
+      },
+      "show": "A table of 240 N stands on 4 legs, each with 3 cm² on the floor."
+     },
+     {
+      "id": "i31",
+      "a": "2 N/cm²",
+      "no": {
+       "3,200 N/cm²": "multiplies-instead",
+       "8 N/cm²": "counts-one-leg"
+      },
+      "show": "A table of 80 N stands on 4 legs, each with 10 cm² on the floor."
+     },
+     {
+      "id": "i32",
+      "a": "12.5 N/cm²",
+      "no": {
+       "50 N/cm²": "counts-one-leg",
+       "3,200 N/cm²": "multiplies-instead"
+      },
+      "show": "A table of 200 N stands on 4 legs, each with 4 cm² on the floor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-trick",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pr",
+    "groups": {
+     "s": "less area, more pressure",
+     "l": "more area, less pressure",
+     "f": "the area stays, the force changes"
+    },
+    "items": [
+     {
+      "t": "A cook’s knife is ground on a stone.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A football boot has studs under the sole.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A sewing needle ends in a point.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An ice skate stands on a narrow blade.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A cheese slicer uses a wire.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A woodpecker’s bill comes to a point.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A paper punch has a rim that is hollow and sharp.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cactus spines are thin.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A drawing pin has a wide head and a fine tip; look at the tip.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A tent peg is pointed at the lower end.",
+      "g": "s",
+      "e": {
+       "l": "pr-as-l",
+       "f": "pr-as-f"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A snowshoe is wide.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A backpack has broad, padded straps.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A tractor has very wide tires.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A house stands on a wide concrete base.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A camel has broad feet.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A rescuer lies flat on a ladder on thin ice.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Railway tracks lie on wooden or concrete ties.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A sofa has round cups under its legs to save the floor.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A shopping bag gets a thick handle.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A tank for the desert runs on long, flat belts.",
+      "g": "l",
+      "e": {
+       "s": "pr-as-s",
+       "f": "pr-as-f"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A second book is laid on top of the first.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "You press harder on the same stamp.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Half the water is poured out of a square tub.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A truck unloads, and its tires stay as they were for this sum.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A clamp is screwed tighter on a board.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A flat iron is replaced by a heavier one of the same shape.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Coins are stacked on a coin.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A crate on Mars instead of Earth, same side down",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A thumb leans more heavily on a doorbell.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Snow is swept off a flat garage roof.",
+      "g": "f",
+      "e": {
+       "s": "pr-as-s",
+       "l": "pr-as-l"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dents-in-a-sponge",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the closed bottle on its wide bottom",
+      "b": "the same bottle upside down on its cap",
+      "r": "the cap sinks in much deeper: same weight, less area"
+     },
+     {
+      "a": "the bottle on its bottom, half full",
+      "b": "the bottle on its bottom, full",
+      "r": "the full one sinks in deeper: more weight, same area"
+     },
+     {
+      "a": "the full bottle on its cap",
+      "b": "the full bottle on its cap with a piece of stiff card under it",
+      "r": "the card nearly removes the dent: more area"
+     },
+     {
+      "a": "a book lying flat on the sponge",
+      "b": "the same book standing on its edge, held upright",
+      "r": "the edge sinks in deeper"
+     },
+     {
+      "a": "one book flat",
+      "b": "two such books flat",
+      "r": "the pair sinks in deeper, about as wide as before"
+     }
+    ]
+   },
+   "materials": "a kitchen sponge or folded towel; a small plastic bottle, no more than half a liter, with cold water and a tight cap; stiff card; two books of one size; a ruler",
+   "setup": "put the sponge on a table | first: {a} | then: {b}",
+   "ask": "bet first: which dent will be deeper? | hold the thing upright with a light finger so that it does not fall | look from the side and compare | usual result: {r} | say it with force / area: which of the two did you change? | find a pair in which force and area both change and the dent stays about the same",
+   "watch": [
+    {
+     "see": "you say the thing got heavier when it was turned",
+     "means": "the weight is the same however it stands",
+     "next": "lay it on your palm both ways, or on a scale"
+    },
+    {
+     "see": "both dents look alike",
+     "means": "the sponge is too stiff or too soft",
+     "next": "use a folded towel, or more water"
+    },
+    {
+     "see": "you name force and area apart",
+     "means": "you can now read any design",
+     "next": "look at the feet of a chair: what would save the floor?"
+    }
+   ],
+   "safety": "cold water, plastic only; wipe up spills; no pins, needles or knives for this"
+  },
+  {
+   "id": "mend-the-pressure-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The heavier thing always presses harder on each bit of the floor.",
+      "e": "a cupboard of 800 N on 400 cm²: 2 N/cm²; a stool of 60 N on 12 cm²: 5 N/cm²"
+     },
+     {
+      "x": "Pressure is just another word for force.",
+      "e": "30 N on 10 cm² is 3 N/cm², 30 N on 1 cm² is 30 N/cm²: one force, two pressures"
+     },
+     {
+      "x": "Water presses only downward.",
+      "e": "a hole in the side of a full carton lets water out sideways; a ball held under water is pushed up"
+     },
+     {
+      "x": "A wider strap makes the bag lighter.",
+      "e": "the bag weighs the same, 60 N on 20 cm² is 3 N/cm², on 60 cm² 1 N/cm²"
+     },
+     {
+      "x": "Half the area and half the force: the pressure is a quarter.",
+      "e": "20 N on 4 cm²: 5 N/cm²; 10 N on 2 cm²: 5 N/cm²; it stays"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | draw it: a small square for each square centimeter, with its newtons in it",
+   "watch": [
+    {
+     "see": "you compare forces only",
+     "means": "the area is missing",
+     "next": "ask for the patch that really touches"
+    },
+    {
+     "see": "your squares show newtons on each one",
+     "means": "that picture is the rule",
+     "next": "draw the same force on twice as many squares"
+    },
+    {
+     "see": "you find where the claim holds",
+     "means": "it may be true for equal areas",
+     "next": "say for which cases it is right"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "newtons-on-each-bit, area-up-pressure-down",
+  "new place": "dents-in-a-sponge",
+  "find the error and counterexample": "mend-the-pressure-claim"
+ },
+ "left_out": {
+  "the air": "atmospheric-pressure",
+  "closed liquids": "pascals-principle",
+  "area-up-pressure-down": "bare x and y; the about text says: when x times y stays the same, x is the area and y the pressure (same force); when y is always x times the same number, x is the force and y the pressure (same area)"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/11-3-pressure",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how large is the pressure?",
+  "num.i1.why": "pressure = force / area: 600 / 0.5 = 1,200",
+  "num.i2": "how large is the pressure?",
+  "num.i2.why": "pressure = force / area: 200 / 0.4 = 500",
+  "num.i3": "how large is the pressure?",
+  "num.i3.why": "pressure = force / area: 900 / 1.5 = 600",
+  "num.i4": "how large is the pressure?",
+  "num.i4.why": "pressure = force / area: 50 / 0.02 = 2,500",
+  "num.i5": "how large is the pressure?",
+  "num.i5.why": "pressure = force / area: 12 / 2 = 6",
+  "num.i6": "how large is the pressure?",
+  "num.i6.why": "pressure = force / area: 3 / 0.5 = 6",
+  "num.i7": "how large is the pressure?",
+  "num.i7.why": "pressure = force / area: 8 / 4 = 2",
+  "num.i8": "how large is the pressure?",
+  "num.i8.why": "pressure = force / area: 9 / 1.5 = 6",
+  "num.i9": "how hard does the air press on this patch?",
+  "num.i9.why": "force = pressure × area: 30 × 5 = 150",
+  "num.i10": "how hard does the air press on this patch?",
+  "num.i10.why": "force = pressure × area: 25 × 8 = 200",
+  "num.i11": "how hard does the air press on this patch?",
+  "num.i11.why": "force = pressure × area: 40 × 12 = 480",
+  "num.i12": "how hard does the air press on this patch?",
+  "num.i12.why": "force = pressure × area: 20 × 3 = 60",
+  "num.i13": "how large must its base be at least?",
+  "num.i13.why": "area = force / pressure: 200 / 5 = 40",
+  "num.i14": "how large must its base be at least?",
+  "num.i14.why": "area = force / pressure: 60 / 0.5 = 120",
+  "num.i15": "how large must its base be at least?",
+  "num.i15.why": "area = force / pressure: 300 / 2 = 150",
+  "num.i16": "how large must its base be at least?",
+  "num.i16.why": "area = force / pressure: 90 / 1.5 = 60",
+  "num.i17": "how large is the pressure now?",
+  "num.i17.why": "the same force on 4 times less area: 0.2 × 4 = 0.8",
+  "num.i18": "how large is the pressure now?",
+  "num.i18.why": "the same force on 3 times less area: 0.5 × 3 = 1.5",
+  "num.i19": "how large is the pressure now?",
+  "num.i19.why": "the same force on 2 times less area: 0.3 × 2 = 0.6",
+  "num.i20": "how large is the pressure now?",
+  "num.i20.why": "the same force on 5 times less area: 0.1 × 5 = 0.5",
+  "num.i21": "how large is the pressure under the box?",
+  "num.i21.why": "force: 4 × 10 = 40; pressure: 40 / 20 = 2",
+  "num.i22": "how large is the pressure under the box?",
+  "num.i22.why": "force: 6 × 10 = 60; pressure: 60 / 300 = 0.2",
+  "num.i23": "how large is the pressure under the box?",
+  "num.i23.why": "force: 10 × 10 = 100; pressure: 100 / 50 = 2",
+  "num.i24": "how large is the pressure under the box?",
+  "num.i24.why": "force: 3 × 10 = 30; pressure: 30 / 60 = 0.5",
+  "num.i25": "how many pascals is that?",
+  "num.i25.why": "2 × 10,000 = 20,000",
+  "num.i26": "how many pascals is that?",
+  "num.i26.why": "0.5 × 10,000 = 5,000",
+  "num.i27": "how many pascals is that?",
+  "num.i27.why": "10 × 10,000 = 100,000",
+  "num.i28": "how many pascals is that?",
+  "num.i28.why": "4 × 10,000 = 40,000",
+  "num.i29": "how large is the pressure under the legs?",
+  "num.i29.why": "area: 4 × 5 = 20; pressure: 160 / 20 = 8",
+  "num.i30": "how large is the pressure under the legs?",
+  "num.i30.why": "area: 4 × 3 = 12; pressure: 240 / 12 = 20",
+  "num.i31": "how large is the pressure under the legs?",
+  "num.i31.why": "area: 4 × 10 = 40; pressure: 80 / 40 = 2",
+  "num.i32": "how large is the pressure under the legs?",
+  "num.i32.why": "area: 4 × 4 = 16; pressure: 200 / 16 = 12.5",
+  "pr.s": "every item has its own reason",
+  "pr.r1": "the edge that touches gets narrower",
+  "pr.r2": "a few small ends dig into the grass",
+  "pr.r3": "a light push is enough for the cloth",
+  "pr.r4": "all the weight on a thin strip",
+  "pr.r5": "a wire touches less than a wide strip",
+  "pr.r6": "the blow falls on a tiny spot",
+  "pr.r7": "only the rim cuts",
+  "pr.r8": "a small push hurts already",
+  "pr.r9": "the same push on far less area than at the head",
+  "pr.r10": "it goes into the ground more easily",
+  "pr.l": "every item has its own reason",
+  "pr.r11": "the same weight on more snow",
+  "pr.r12": "the pull is shared by more of the shoulder",
+  "pr.r13": "the soil is pressed less",
+  "pr.r14": "the weight is shared by more ground",
+  "pr.r15": "it hardly sinks into the sand",
+  "pr.r16": "the weight is spread; only trained people do this",
+  "pr.r17": "the ties share the load over the gravel",
+  "pr.r18": "more floor carries the same sofa",
+  "pr.r19": "the fingers are cut less by a wide band",
+  "pr.r20": "much ground under it",
+  "pr.f": "every item has its own reason",
+  "pr.r21": "twice the weight on the same cover",
+  "pr.r22": "more push, same stamp",
+  "pr.r23": "less weight on the same bottom",
+  "pr.r24": "less weight on the same patches",
+  "pr.r25": "the same jaws push harder",
+  "pr.r26": "more weight on the same sole",
+  "pr.r27": "more weight on the same bottom coin",
+  "pr.r28": "less weight on the same base",
+  "pr.r29": "the button stays as large as it is",
+  "pr.r30": "less weight on the same roof",
+  "pr": "what is the trick in this design or act?"
+ }
+}

@@ -1,0 +1,892 @@
+{
+ "topic": "intrinsic-vs-extrinsic-motivation",
+ "learner": "self",
+ "understand": {
+  "idea": "intrinsic: the doing itself is the reason; extrinsic: something that comes with it or after it is the reason; often both",
+  "test": "ask: would they still do it if nobody knew and nothing came of it?",
+  "value": "a reason can lie outside the doing and still be your own, such as learning vocabulary to talk with your grandmother",
+  "study": "1973: children who liked to draw and were promised an award drew about half as much later as the others, when no award was offered; a surprise award did not do that",
+  "limit": "rewards are neither good nor bad; they can help with dull tasks and beginnings; what lowers interest are above all promised things for what one already likes",
+  "praise": "telling somebody precisely what went well tends to raise interest"
+ },
+ "can": {
+  "src": {
+   "claim": "recognize",
+   "does": "says where the reason lies: in the doing, outside it, or both"
+  },
+  "study": {
+   "claim": "explain",
+   "does": "says what a study shows and what it does not"
+  },
+  "design": {
+   "claim": "transfer",
+   "does": "changes a plan with a reward so that interest does not suffer"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "looks for reasons in a dull task"
+  }
+ },
+ "errors": {
+  "why-as-i": {
+   "looks": "chose “in the doing itself” where it does not fit",
+   "suggests": "it is something many people enjoy",
+   "next": "go by this person’s words, not by the activity"
+  },
+  "why-as-x": {
+   "looks": "chose “outside the doing” where it does not fit",
+   "suggests": "money, grades or other people occur in the text",
+   "next": "are they the reason, or only there as well?"
+  },
+  "why-as-b": {
+   "looks": "chose “in both” where it does not fit",
+   "suggests": "one can imagine a second reason",
+   "next": "count only the reasons that the text names"
+  },
+  "shows-more": {
+   "looks": "concluded more than is there",
+   "suggests": "a study or a case sounds like a rule for all",
+   "next": "look for words such as always, each or never: does the text support them?"
+  },
+  "shows-off": {
+   "looks": "chose something beside the point",
+   "suggests": "it is true or possible, but it does not answer the question",
+   "next": "read the question again: what was compared with what?"
+  }
+ },
+ "jobs": {
+  "counterexample": "one and the same activity for different reasons, in the first game",
+  "find the error": "claims about the studies in the second game",
+  "new use": "card mend-the-reward-plan"
+ },
+ "left_out": {
+  "goals, plans and a first look at rewards": "goal-setting-and-motivation (card reward-or-interest)"
+ },
+ "sources": [
+  "https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning (Stanford, on the study of Lepper, Greene and Nisbett of 1973, opened)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:10589297 (Deci, Koestner and Ryan 1999, 128 studies, abstract opened)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:24491020 (Cerasoli and others 2014, 183 studies, abstract opened)",
+  "some researchers, among them Judy Cameron, read the studies differently: for dull tasks rewards can raise interest",
+  "all persons are invented"
+ ],
+ "lines": {
+  "why": "Why does the person do it? Where does the reason lie? Tap one. Then tap the check mark.",
+  "why.w1": "The prize is gone, and he goes on.",
+  "why.w2": "The mixing holds her, and nothing else is named.",
+  "why.w3": "Nobody gains anything from it, and he enjoys the work.",
+  "why.w4": "The words are the reason.",
+  "why.w5": "No audience, no gain, a longer way.",
+  "why.w6": "The money is there. He says it is not the reason.",
+  "why.w7": "The quiet comes in the running itself.",
+  "why.w8": "The duty was done with leaf one.",
+  "why.w9": "Humming needs no aim, and neither does this.",
+  "why.w10": "Nothing will be left, and they build.",
+  "why.w11": "The question itself drives him.",
+  "why.w12": "The test he avoids is the reason.",
+  "why.w13": "The singing is not what keeps her.",
+  "why.w14": "He waits for the end and the money.",
+  "why.w15": "It is about the victory over him.",
+  "why.w16": "The sticker counts, the story does not.",
+  "why.w17": "The visit is the reason.",
+  "why.w18": "He does it for the joy of another person.",
+  "why.w19": "She wants the effect, not the taking.",
+  "why.w20": "The reason lies in fall.",
+  "why.w21": "He avoids a cost.",
+  "why.w22": "The aim is outside the learning. It is his own aim all the same.",
+  "why.w23": "Smell and money are both named.",
+  "why.w24": "He names both himself.",
+  "why.w25": "The sale and her curiosity.",
+  "why.w26": "Points and riddles both draw her.",
+  "why.w27": "One reason looks to others, one lies in the writing.",
+  "why.w28": "The wedding is one reason, the slow part the other.",
+  "why.w29": "He takes the money and likes the walk.",
+  "why.w30": "She gives two reasons in one sentence.",
+  "why.w31": "Help and the search for words.",
+  "why.w32": "A duty and a game.",
+  "why.w33": "He wants to sell, and he likes to look.",
+  "why.i": "In the doing itself.",
+  "why.x": "In something that comes with it or after it.",
+  "why.b": "In both; the text names two reasons.",
+  "shows.i1": "What does that show? Tap one. Then tap the check mark.",
+  "shows.i1.why": "It shows that it can happen, with something they already liked.",
+  "shows.i2": "Why was there a group with a surprise award? Tap one. Then tap the check mark.",
+  "shows.i2.why": "The surprise did no harm. So it was not the award in itself.",
+  "shows.i3": "Why was there a group without any award? Tap one. Then tap the check mark.",
+  "shows.i3.why": "Without it nobody could say whether the others drew less than usual.",
+  "shows.i4": "What follows for you at 13? Tap one. Then tap the check mark.",
+  "shows.i4.why": "Therefore other researchers have tested older people too.",
+  "shows.i5": "Why is that stronger than one study? Tap one. Then tap the check mark.",
+  "shows.i5.why": "With 128 studies one odd result weighs less.",
+  "shows.i6": "Which sentence fits that best? Tap one. Then tap the check mark.",
+  "shows.i6.why": "It names something in the work. The five dollars are a promise, and “the best” judges the person.",
+  "shows.i7": "How does that go with the Stanford study? Tap one. Then tap the check mark.",
+  "shows.i7.why": "The two findings are about different cases: what one likes already, and what one finds dull.",
+  "shows.i8": "What does “tends to” mean here? Tap one. Then tap the check mark.",
+  "shows.i8.why": "An average says nothing certain about one person.",
+  "shows.i9": "What has the blog overlooked? Tap one. Then tap the check mark.",
+  "shows.i9.why": "That group had an award too, and went on drawing.",
+  "shows.i10": "What can one see from the outside? Tap one. Then tap the check mark.",
+  "shows.i10.why": "The same half hour can have different reasons. One has to ask.",
+  "shows.i11": "What could happen, according to the studies? Tap one. Then tap the check mark.",
+  "shows.i11.why": "It can happen, it need not. She could ask herself now and then if she would still bake without it.",
+  "shows.i12": "Is his interest in danger? Tap one. Then tap the check mark.",
+  "shows.i12.why": "With dull tasks there is little to lose. Rewards can help to begin.",
+  "shows.i13": "What has the reward changed? Tap one. Then tap the check mark.",
+  "shows.i13.why": "The number counts, and so the thin books win.",
+  "shows.i14": "What is the mistake in the plan? Tap one. Then tap the check mark.",
+  "shows.i14.why": "What is not rewarded falls behind: the pass, the defense.",
+  "shows.i15": "What is true of her reason? Tap one. Then tap the check mark.",
+  "shows.i15.why": "A reason need not lie in the doing to be a good and lasting one.",
+  "shows.i16": "What is wrong with that? Tap one. Then tap the check mark.",
+  "shows.i16.why": "He says himself that he would swim without it.",
+  "shows.i17": "What does her case show? Tap one. Then tap the check mark.",
+  "shows.i17.why": "One case shows that it is possible, and not that it is always so.",
+  "shows.i18": "What is missing? Tap one. Then tap the check mark.",
+  "shows.i18.why": "Without a comparison she cannot tell what the stickers have done. And who hates reading has no love of it to lose.",
+  "shows.i19": "What should one look at first? Tap one. Then tap the check mark.",
+  "shows.i19.why": "Those who are tired, ill or worried find most things hard. If nothing has been fun for weeks, that is a reason to talk to a grown-up or a doctor now.",
+  "shows.i20": "What is the best step? Tap one. Then tap the check mark.",
+  "shows.i20.why": "If joy stays away for weeks, it is about more than motivation. Tell a grown-up now, and let a doctor look at it. In the US one can also call or text 988, day or night.",
+  "shows.i21": "What is this? Tap one. Then tap the check mark.",
+  "shows.i21.why": "Whoever offers a child money for pictures wants to do harm. Send nothing, block and tell a grown-up now. It is never the child’s fault. In the US: 1-800-843-5678.",
+  "shows.i22": "What did the payment reward? Tap one. Then tap the check mark.",
+  "shows.i22.why": "It paid for each idea, so many came. Nobody paid for good ones.",
+  "shows.i23": "What does the second one add, which can feed interest? Tap one. Then tap the check mark.",
+  "shows.i23.why": "Being able to choose is one of the things that let people make a task their own.",
+  "shows.i24": "What has the classmate done? Tap one. Then tap the check mark.",
+  "shows.i24.why": "Eli named two.",
+  "shows.i25": "What can one not tell from it? Tap one. Then tap the check mark.",
+  "shows.i25.why": "Joy may lead to better grades, or good grades to joy, or both have another cause.",
+  "shows.i26": "Which group of the Stanford study is that like? Tap one. Then tap the check mark.",
+  "shows.i26.why": "She did not paint for the prize. In the study such an award did no harm.",
+  "shows.i27": "What may have happened? Tap one. Then tap the check mark.",
+  "shows.i27.why": "It fits the studies. To be certain one would have to know what he would do without the money.",
+  "shows.i28": "How could she find out? Tap one. Then tap the check mark.",
+  "shows.i28.why": "She takes one of the reasons away and watches what remains.",
+  "shows.i29": "Which case speaks against it? Tap one. Then tap the check mark.",
+  "shows.i29.why": "Even with things one loves there are days on which one has to push oneself. The baker does not contradict the poster, and the boy does not love rowing.",
+  "shows.i30": "What may lie behind this? Tap one. Then tap the check mark.",
+  "shows.i30.why": "The money gives the same work another meaning. Before that it was a gift."
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-reason",
+   "can": "src",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "i": "in the doing itself",
+     "x": "in something that comes with it or after it",
+     "b": "in both; the text names two reasons"
+    },
+    "items": [
+     {
+      "t": "Mo solves one more puzzle under the blanket, although the contest ended yesterday.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“I forgot to eat,” says Ruth. She has been mixing blues since noon.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Dad takes an old radio apart and puts it together again. Nobody needs it, and he whistles all evening.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Jun reads the dictionary under Z, for the pleasure of odd words.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Nobody knows that Eva sings on the way home. She takes the long way for it.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He gets paid for his work in the garden. “I would pay them,” he says.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Sol runs without a watch. “I like how my head goes quiet,” he says.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The homework was to draw one leaf. Ina is at her fourteenth, and the first has been handed in.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Grandmother does sums with large numbers in her head, “the way others hum.”",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "They have been building the dam for three hours. In the evening the tide will take it, and they know it.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“What happens if ...?” says Kofi, and he takes the third clock apart.",
+      "g": "i",
+      "e": {
+       "x": "why-as-x",
+       "b": "why-as-b"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Lou learns the poem. If he can recite it, he may skip the test.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Mira goes to choir because her mother would be sad if she stopped.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Tom paints the fence for $20. He counts the boards that are left.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Ada plays chess in order to beat her cousin, just once. After that she wants to stop.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Pia reads thirty pages a day, for the sticker in the reading club. She could not say what the book is about.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Ben tidies up at top speed. In ten minutes his aunt will be at the door.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He wears the scratchy sweater, as the photo is for Grandfather.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Nora takes the pills. They taste awful, and they work.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Sam practices the scales he hates. He wants to get into the band in fall.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“If I do not water them, I have to pay for new ones,” says the boy who looks after the plants.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Leo learns fifty words of Polish so that he can talk with his great-aunt. The learning bores him.",
+      "g": "x",
+      "e": {
+       "i": "why-as-i",
+       "b": "why-as-b"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Ida loves the smell of wood, and the birdhouses pay for her bicycle.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“I want the medal,” says Raj, “but I would swim without it too.”",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Kim bakes for the class sale and tries a new dough, because she wants to know if it works.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The math club gets extra points. Noa went for the points and stays late for the riddles as well.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Al writes the blog for his readers, and because he only understands a thing when he writes it down.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She learns the piece for the wedding. The slow part she plays again and again, just for herself.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Omar walks the neighbor’s dog for $5. When the neighbor is away, he goes for free and enjoys it.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“Good for my back, and I like the water,” says Aunt Mo about swimming.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Lin translates the letters because her uncle needs it, and because she loves to find the right word.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The two brothers cook on Sundays. Somebody has to, and they have made it their game to guess the spice.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Eli collects stamps to sell the rare ones, and he looks at them for hours before that.",
+      "g": "b",
+      "e": {
+       "i": "why-as-i",
+       "x": "why-as-x"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-study-show",
+   "can": "study",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shows",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Stanford, 1973: young children who liked drawing were split into three groups. One was promised an award for drawing, one got it as a surprise, one got none. Two weeks later, with no award in sight, the first group drew about half as much as the others.",
+      "a": "A promised award can weaken an interest",
+      "no": {
+       "An award will end an interest for good": "shows-more",
+       "Children do not like to draw for long": "shows-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Stanford, 1973: young children who liked drawing were split into three groups. One was promised an award for drawing, one got it as a surprise, one got none.",
+      "a": "to tell the award from the promise",
+      "no": {
+       "to give more children pleasure on that day": "shows-off",
+       "to prove that surprises are good for children": "shows-more"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Stanford, 1973: young children who liked drawing were split into three groups. One was promised an award for drawing, one got it as a surprise, one got none.",
+      "a": "to have something to compare with",
+      "no": {
+       "because the awards had run out": "shows-off",
+       "to punish the children in that group": "shows-more"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The Stanford study had about fifty children between three and five.",
+      "a": "It may hold for you, or it may not",
+      "no": {
+       "It holds for you in the same way": "shows-more",
+       "It is useless, as they were so small": "shows-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In 1999 three researchers put together 128 studies. Promised things and money lowered, on average, how long people later did something of their own accord.",
+      "a": "Chance plays a smaller part in many studies",
+      "no": {
+       "Many studies cannot contain an error": "shows-more",
+       "The year 1999 is later than the year 1973": "shows-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same 128 studies: telling people what they had done well raised their interest on average.",
+      "a": "“The way you let the light in works well.”",
+      "no": {
+       "“If you go on, you will get five dollars.”": "shows-off",
+       "“You are the best of all of them!”": "shows-more"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Some researchers object: in dull tasks, rewards can raise interest.",
+      "a": "There the children liked the task",
+      "no": {
+       "So one of the two sides must be lying": "shows-more",
+       "It shows that drawing is a dull thing": "shows-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In 2014 a team put together 183 studies. Whoever has the reason in the doing itself tends to do better. Rewards also played a part.",
+      "a": "on average, but maybe not for you",
+      "no": {
+       "for sure, and for you as well": "shows-more",
+       "only for the people who were tested": "shows-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Rewards are bad,” writes a blog, and it names the Stanford study.",
+      "a": "the group with the surprise",
+      "no": {
+       "the color of the markers": "shows-off",
+       "that the study is wrong": "shows-more"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two boys play the piano. One says “I must,” the other “I want to.” Both practice for 30 minutes.",
+      "a": "the time they spend, but not the reason",
+      "no": {
+       "which of them loves music": "shows-more",
+       "which of them plays better": "shows-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lena loves to bake. Her uncle offers her $3 for each cake.",
+      "a": "She may bake less without the money",
+      "no": {
+       "She is going to hate baking": "shows-more",
+       "She will bake worse cakes at once": "shows-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tim finds folding laundry dull. He gets a point for each basket, and for ten points a movie night.",
+      "a": "hardly, as he had none to begin with",
+      "no": {
+       "yes, as a reward kills interest": "shows-more",
+       "yes, as he now knows how to fold": "shows-off"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A library gives a voucher for ten books. Some children now choose the thinnest ones.",
+      "a": "what they pay attention to",
+      "no": {
+       "how well the books are written": "shows-off",
+       "how well they can read": "shows-more"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A coach pays $1 for each goal. Soon nobody passes the ball.",
+      "a": "It rewards one part and forgets the rest of the game",
+      "no": {
+       "It gives too little money for one goal": "shows-off",
+       "It shows that sport and money do not mix": "shows-more"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mia learns Spanish because she wants to talk with her grandmother. The vocabulary itself bores her.",
+      "a": "It lies outside the learning and is her own",
+      "no": {
+       "It is false, for she ought to enjoy learning": "shows-more",
+       "It lies in the learning, as she keeps at it": "shows-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“If you want a reward, you do not really care.” So says a friend to Raj, who loves swimming and wants the medal.",
+      "a": "One can have two reasons at once",
+      "no": {
+       "Raj cannot love swimming at all": "shows-more",
+       "A medal is no reward but a gift": "shows-off"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "At first Noa went to the math club for the extra points. Now she stays longer because of the riddles.",
+      "a": "A reason can change on the way",
+      "no": {
+       "Extra points lead people to love riddles": "shows-more",
+       "She did not care about the points": "shows-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A teacher wants to know whether stickers spoil the love of reading. She gives them to a class that hates reading, and compares it with no other class.",
+      "a": "a class to compare with",
+      "no": {
+       "a much prettier sticker": "shows-off",
+       "nothing, the plan can show it": "shows-more"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“I have no motivation, so I am lazy,” says Al. He sleeps five hours a night.",
+      "a": "the sleep that he is missing",
+      "no": {
+       "the rewards that he is given": "shows-off",
+       "his character, which is weak": "shows-more"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ina has loved drawing for years. For two months nothing has been fun, not even drawing, and she hardly eats.",
+      "a": "to tell an adult or a doctor now",
+      "no": {
+       "to promise her a larger reward": "shows-off",
+       "to leave her alone, as it is a mood": "shows-more"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A message to Kofi, 13: “Send me a photo, and you get $50 for your game.”",
+      "a": "a trap; he should send nothing and tell someone",
+      "no": {
+       "a reward for a dull task, and quite usual": "shows-off",
+       "a test of how much he loves the game": "shows-more"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A company pays for ideas. Many come in, and most of them are copied from last year.",
+      "a": "the number of ideas",
+      "no": {
+       "the most useful idea": "shows-off",
+       "the honest people": "shows-more"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two dance groups. In one the teacher says what to dance. In the other they choose the music themselves.",
+      "a": "that they have a say",
+      "no": {
+       "that they need not practice": "shows-off",
+       "that they will dance better": "shows-more"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Eli says: “I collect stamps for the money, and I like to look at them.” A classmate says: “So it is only for the money.”",
+      "a": "dropped one of the two reasons",
+      "no": {
+       "added a reason that Eli has not named": "shows-more",
+       "understood Eli better than he does": "shows-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A graph shows: those who enjoy math have better grades.",
+      "a": "which of the two things comes first",
+      "no": {
+       "whether the two go together": "shows-off",
+       "whether there are grades at all": "shows-more"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ruth gets a prize for a picture that she painted for herself. She had not known of the contest.",
+      "a": "the one with the surprise",
+      "no": {
+       "the one with the promise": "shows-off",
+       "none, as she is no child": "shows-more"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Dan gets $10 for each A. He used to read about volcanoes for hours, now he reads only what will be tested.",
+      "a": "The money has moved his attention",
+      "no": {
+       "He has read all there is on volcanoes": "shows-off",
+       "He never had any interest in them": "shows-more"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ana wants to stop the violin. She does not know whether it is the music or the pressure of the contests.",
+      "a": "play for a month without contests",
+      "no": {
+       "win a contest, and then decide": "shows-off",
+       "give up the violin today": "shows-more"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Those who love what they do need no discipline,” says a poster.",
+      "a": "A writer loves writing and puts it off",
+      "no": {
+       "A baker likes his work and gets up at three": "shows-off",
+       "A boy hates rowing and gives it up in May": "shows-more"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "For her volunteer work at the shelter, Pia now gets $2 an hour. She feels odd about it.",
+      "a": "It looks like a badly paid job",
+      "no": {
+       "She would like to stop helping dogs": "shows-more",
+       "She cannot use the money anywhere": "shows-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-reward-plan",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "A little sister loves to paint. Her family wants to give her $1 for each picture.",
+      "k": "she already likes it, and a promise could move her attention to the number",
+      "i": "paper, time, a place on the wall, and a precise word about one picture"
+     },
+     {
+      "p": "A class cleans the schoolyard. Whoever collects the most garbage gets a prize. Some bring garbage from home.",
+      "k": "the largest amount is rewarded, not a clean yard; those who are slower give up",
+      "i": "a prize for all when the yard is clean, or a part of the yard for each group"
+     },
+     {
+      "p": "A boy finds learning to type dull. He gets a point for each lesson, and a day trip for twenty.",
+      "k": "there is no interest that could suffer; points can help to begin",
+      "i": "let him see his speed grow, and let the points run out when it goes by itself"
+     },
+     {
+      "p": "A band leader pays each musician who makes no mistake. Since then nobody tries anything new.",
+      "k": "mistakes have become expensive, and so nobody risks anything",
+      "i": "an evening on which wrong notes are wanted; pay for coming, not for being perfect"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a plan with a reward: {p}",
+   "ask": "did the people like doing it before? | what exactly is rewarded, and what will they therefore pay attention to? | compare: {k} | mend the plan: change what is rewarded, or when, or leave the reward out | compare: {i} | how would you notice after a month that your plan is better?",
+   "watch": [
+    {
+     "see": "you say that rewards are always bad",
+     "means": "the studies do not show that",
+     "next": "think of a task that nobody likes"
+    },
+    {
+     "see": "your plan rewards something that is easy to count",
+     "means": "then people will count",
+     "next": "ask what falls behind because of that"
+    },
+    {
+     "see": "you praise the person: “You are so clever”",
+     "means": "it says nothing about the work",
+     "next": "name one thing that worked, and what it does"
+    }
+   ],
+   "safety": "nobody has to write or say anything of their own; an invented person does just as well"
+  },
+  {
+   "id": "three-reasons-for-a-dull-task",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "learning thirty words by heart",
+      "a": "make a story out of them",
+      "o": "who would I like to understand with these words?"
+     },
+     {
+      "t": "washing the dishes for a week",
+      "a": "guess how many forks there are, and time a song",
+      "o": "for whom is it easier when it is done?"
+     },
+     {
+      "t": "practicing a piece that one did not choose",
+      "a": "play it as a march, as a lullaby, as a storm",
+      "o": "what can my fingers do afterward?"
+     },
+     {
+      "t": "filling in a long form for the sports club",
+      "a": "hunt for the oddest question on it",
+      "o": "what will I be able to do once it is done?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a dull task: {t}",
+   "ask": "write down what is dull about it, honestly | a reason inside: how could the doing itself become a little more interesting? an idea: {a} | a reason outside that is your own: {o} | what may you decide yourself: when, where, with whom, in which order? | write a plan of five lines, with a point at which you stop and are done | try it with a small task of your own if you like, and note what worked",
+   "watch": [
+    {
+     "see": "you find no reason at all",
+     "means": "some tasks are simply dull",
+     "next": "then make it short: a fixed time, music, done"
+    },
+    {
+     "see": "your reason is “or else there will be trouble”",
+     "means": "that is a real reason too",
+     "next": "look for a second one that is yours"
+    },
+    {
+     "see": "nothing has been fun for weeks, not even what you used to love",
+     "means": "that is no lack of will",
+     "next": "tell a parent, a doctor or a school counselor; in the US you can also call or text 988, day or night"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "nobody has to write or say anything of their own; an invented person does just as well"
+  }
+ ]
+}

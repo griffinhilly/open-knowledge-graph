@@ -21,25 +21,33 @@ status: validated
 # Momentum: Mass in Motion
 
 ## Core Idea
-Momentum is the product of an object's mass and velocity: p = mv. It describes how hard it is to stop a moving object. A heavy object moving slowly can have the same momentum as a light object moving fast. Momentum is a vector quantity — it has both magnitude and direction — and it is measured in kilogram-meters per second (kg·m/s).
+A moving thing has momentum: its mass × its velocity, measured in kg·m/s. It tells how much push, for how long, it takes to stop the thing. A light, fast thing can have as much as a heavy, slow one. Momentum points the way the thing moves, and what stands still has none.
 
 ## How It's Best Learned
-Think it through on paper first: compare a slow bowling ball with a fast tennis ball, and work out mass times speed for both. Then roll a tennis ball and a soccer ball slowly along the floor into an empty cardboard box and measure how far each one pushes the box. Nobody stops or catches a bowling ball or other heavy ball with hands or feet. Connect to real examples like why a loaded freight train takes so long to stop.
+1. Slide a coin gently along a ruler into a coin at rest. See the second one take the momentum over.
+2. Try it with two coins taped together.
+3. For every sum, write mass in kilograms × velocity in m/s. Choose a direction as plus.
+4. For a stop, divide the momentum by the seconds. That gives the force.
+5. Compare a short stop with a long one.
+6. Stuck? Put in 1 kg and 2 kg at 3 m/s.
+
+Slide the coins and do not throw them. Keep coins away from small children.
 
 ## Common Misconceptions
-- Heavier objects always have more momentum. (A bullet has much less mass than a parked car, but the fast-moving bullet has far more momentum than the stationary car, which has zero momentum.)
-- Momentum and kinetic energy are the same thing. (Momentum is p = mv, while kinetic energy is KE = ½mv². They are related but different quantities and behave differently in collisions.)
-- An object at rest has momentum because it has mass. (Momentum requires both mass AND velocity. If velocity is zero, momentum is zero.)
-- Momentum has no direction. (Momentum is a vector. A ball moving left has momentum in the left direction, which is different from the same ball moving right.)
+- “Heavy things have more momentum.” Not if they stand still: a parked truck has none.
+- “Momentum is the same as energy of motion.” Energy has a half, a square and no direction.
+- “Momentum has no direction.” Two equal carts that meet head on have a total of zero.
+- “A mat takes momentum away.” Floor and mat take the same. The mat takes more time, so the force is smaller.
+- “Momentum is lost in a hit.” It goes over to the other thing.
 
 ## Questions
 
 ```yaml
-- question: "Which has more momentum: a 2,000 kg truck moving at 2 m/s or a 0.01 kg bullet moving at 500 m/s?"
+- question: "Which has more momentum? A cart of 200 kg at 2 m/s, or a ball of 0.5 kg at 40 m/s?"
   type: multiple-choice
-  options: ["The truck (4,000 kg·m/s)", "The bullet (5 kg·m/s)", "They have the same momentum", "Neither has momentum because they are different objects"]
+  options: ["The cart: 400 against 20 kg·m/s", "The ball: 80 against 400 kg·m/s", "The ball: 20 against 0.01 kg·m/s", "Both the same: 400 kg·m/s each"]
   answer: 0
-  explanation: "Truck momentum = 2,000 × 2 = 4,000 kg·m/s. Bullet momentum = 0.01 × 500 = 5 kg·m/s. The truck has far more momentum."
+  explanation: "200 × 2 = 400 and 0.5 × 40 = 20. The ball is twenty times as fast, but the cart has four hundred times its mass."
 
 - question: "A moving object's momentum doubles if its velocity doubles."
   type: true-false
@@ -53,12 +61,22 @@ Think it through on paper first: compare a slow bowling ball with a fast tennis 
 ```
 
 ## Explainer
-In basketball, a fast-moving point guard can be just as hard to stop as a slow-moving center. The point guard compensates for less mass with more speed, while the center compensates for less speed with more mass. Physics captures this idea with **momentum**, defined as **p = mv** (mass times velocity).
+A slow, loaded cart and a quick, light one can be equally hard to stop. **Momentum** puts mass and speed into one number:
 
-**Momentum** tells you how much "oomph" a moving object carries. A bowling ball rolling toward the pins at 7 m/s has a lot of momentum because of its large mass. A tennis ball served at 50 m/s also carries significant momentum because of its high speed. Both are hard to stop, but for different reasons. If you multiply each object's mass by its velocity, you get a number that captures both factors in a single quantity.
+p = m × v
 
-Because momentum depends on velocity, and velocity has direction, momentum is a **vector** — it points in the direction the object is moving. A ball rolling east at 5 m/s has momentum pointing east. The same ball rolling west at the same speed has momentum pointing west. This directional quality becomes crucial when analyzing collisions, where momentum in one direction can partially cancel momentum in the other.
+Here p is the momentum, m the mass in kilograms and v the velocity in meters per second. The unit is kg·m/s. **Velocity** is speed with a direction, so momentum has a direction too.
 
-Momentum is closely related to Newton's Second Law. In fact, Newton originally wrote his second law in terms of momentum: force equals the rate of change of momentum. When you apply a force to an object for some amount of time, you change its momentum. This is why catching a ball stings less if you let your hands move backward with the ball — you are extending the time over which the momentum change happens, which reduces the force on your hands.
+**A worked example.** A cart of 4 kg rolls at 3 m/s. Its momentum is 4 × 3 = 12 kg·m/s. A cart of 2 kg at 6 m/s has 2 × 6 = 12 kg·m/s, the same.
 
-One of the most powerful ideas built on momentum is the **law of conservation of momentum**: in any collision or interaction where no outside forces interfere, the total momentum before the event equals the total momentum afterward. This principle governs everything from billiard ball collisions to rocket launches, and understanding momentum is the key to unlocking it.
+**Stopping it.** A force changes momentum bit by bit: force × time = change of momentum. To stop either cart you need force × time = 12. Over 2 seconds that is 12 ÷ 2 = 6 N. Over 0.1 second it is 12 ÷ 0.1 = 120 N.
+
+That is why a catch hurts less when your hands move back. Helmets, mats and seat belts give way a little. More time means less force.
+
+**A hit.** The 4 kg cart at 3 m/s runs into a 2 kg cart at rest, and they stick. Before the hit there are 12 kg·m/s. So there are 12 after it too. Now 6 kg share it: 12 ÷ 6 = 2 m/s.
+
+**The rule.** If nothing outside pushes, the total momentum stays the same. The two carts push each other equally hard. So their momenta change by equal amounts, in opposite directions.
+
+**Signs.** Count right as plus and left as minus. Two equal carts that meet head on have +12 and −12. Together that makes 0.
+
+A train takes a long way to stop for the same reason. Its huge mass × its speed is a huge momentum, and its brakes have only a limited force.

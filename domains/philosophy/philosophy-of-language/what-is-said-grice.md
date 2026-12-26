@@ -20,63 +20,85 @@ status: validated
 # What Is Said (Grice)
 
 ## Core Idea
-Grice distinguished what is said (literal, truth-conditional content) from what is conveyed through implicature. "It's cold in here" literally states a fact; said to someone near a window, it implicates they should close it. This distinction grounds pragmatics as a distinct discipline and explains how communication succeeds despite gaps between literal meaning and speaker intent.
+“I had two of the plums,” says Tom, but he ate six. Did he say something false? What was said and what was suggested are two things. What was said is the words, with “he,” “here” and “yesterday” filled in, in the sense that was meant. What was suggested is what listeners work out beyond that. The philosopher Paul Grice drew this line: what is only suggested can be taken back without a contradiction.
 
 ## How It's Best Learned
-Use clear examples of implicature: "Do you have a pen?" said to a locked store implicates it's closed. Analyze what is literally said (question about pen-possession) versus what is communicated (store status). Study Grice's tests for what-is-said: consistency with other linguistic elements, relation to linguistic meaning, contrast with implicature. Practice distinguishing saying from implicating in dialogue examples.
+1. Write down a sentence you heard today, word for word.
+2. Write under it who said it, where and when.
+3. Replace “I,” “here” and “today” by a name, a place and a date.
+4. If a word has two senses, name the one that was meant.
+5. Draw a line. Below it, write what listeners understood beyond that.
+6. Test each point below the line. Can one add “But I do not mean that” with no contradiction?
+
+For example, take “It is cold in here.” Said: in this room, now, it is cold. Suggested: please close the window.
+
+Stuck? Picture someone who wants to be proved right word for word. What could they deny?
 
 ## Common Misconceptions
-- Thinking what-is-said is always obvious or simple; determining it requires careful analysis.
-- Assuming implicature always follows from what is said; sometimes additional context is needed.
-- Confusing Grice's what-is-said with semantic content; pragmatic processes can adjust what is said.
+- “What was said is simply the words.” The words alone do not tell who “he” is or which day “tomorrow” is.
+- “What I understood at once was also said.” Much of it was only suggested. See whether it can be taken back.
+- “If each word is true, all is well.” You can mislead with true words, and people may hold that against you.
+- “The line is always sharp.” Not always. Whether “I have had breakfast” says “today” is disputed.
 
 ## Questions
 
 ```yaml
-- question: "A politician says 'I never took money illegally.' A critic accuses her of dishonestly claiming she took no money at all. Using Grice's framework, what is the most precise analysis of this statement?"
+- question: "Tom ate six plums. Asked about it, he says: “I had two.” What is the most exact account?"
   type: multiple-choice
   options:
-    - "The statement is true and implies nothing about legal money-taking — the critic is misreading it"
-    - "What is said is only that no illegal money was taken; the claim that no money was taken at all is an implicature that can be cancelled without contradiction — the statement may be technically true while being intentionally misleading"
-    - "Because implicature is not truth-conditional, the statement cannot be analyzed using Grice's framework"
-    - "The statement violates the maxim of quantity by providing less information than expected"
-  answer: 1
-  explanation: "This is Grice's framework at its most consequential. What is *said* is: the speaker took no money illegally. This is a truth-conditional claim that can be verified or falsified. What is *implicated* — based on the maxim of quantity (be as informative as required) and the cooperative assumption — is that the speaker took no money, period. But this implicature is defeasible: adding 'I took legal consulting fees' cancels the implicature without contradicting the literal statement. The politician's statement is technically non-contradictory while being strategically misleading through implicature. Option D is partially correct about quantity but misses the central what-is-said/implicature distinction."
+    - "He has said something false, since there were six."
+    - "He has said something true, and so nobody is misled."
+    - "What he said is true, but he suggests something false."
+    - "He has said nothing at all about the number of plums."
+  answer: 2
+  explanation: "Whoever ate six also ate two. But since he names the number two, one takes it that there were no more. This was suggested, not said, and he could foresee it."
 
-- question: "Which of the following best describes Grice's 'defeasibility' test for implicature?"
+- question: "How can you test whether something was only suggested?"
   type: multiple-choice
   options:
-    - "An implicature is false if the speaker explicitly denies it in a follow-up statement"
-    - "An implicature can be cancelled by adding further information without the speaker contradicting themselves — showing it was communicated but not literally part of what was said"
-    - "Defeasibility means a literal statement can be proven false in court by showing its context was misleading"
-    - "Defeasibility means the hearer is free to ignore an implicature if it seems implausible"
+    - "Ask whether the speaker spoke quietly or in a hurry."
+    - "See whether it can be taken back without contradiction."
+    - "Count whether the sentence has more than one clause."
+    - "Check whether every listener has noticed it at once."
   answer: 1
-  explanation: "Defeasibility is the key diagnostic test distinguishing implicature from what is said. If you can add a clause that cancels the implied meaning without producing a contradiction, the cancelled content was an implicature, not part of what was said. Example: 'Some students passed — in fact, all of them did' cancels the implicature of 'not all' without contradiction. Compare: 'I never took money illegally — in fact, I did take money illegally' is a contradiction because it contradicts what was said, not an implicature. What is said cannot be cancelled; implicature can."
+  explanation: "“I ate some of the plums. In fact, all of them.” That works, so “not all” was only suggested. “I ate all of them. In fact, only some” does not work."
 
-- question: "In Grice's framework, what is said is the literal, truth-conditional content of an utterance — the part that must be true for the sentence to count as true — and it is distinct from everything else communicated through implicature."
-  type: true-false
-  answer: true
-  explanation: "This is the core of Grice's semantic/pragmatic distinction. What is said is the proposition that makes the utterance true or false — it requires resolving reference and disambiguating meaning, but it stays close to the linguistic content of the words. Everything communicated beyond that — the additional layer generated by applying the cooperative maxims to the context — is implicature. This division is what grounds pragmatics as a discipline: it gives us a principled way to say what language *means* versus what a speaker *communicates* by using it in a context."
-
-- question: "Because implicature goes beyond what is literally said, speakers cannot be held responsible for misleading listeners through implicature — only for the literal content of their words."
+- question: "To know what was said with “He was here yesterday,” the words alone are enough."
   type: true-false
   answer: false
-  explanation: "This is a misapplication of the what-is-said/implicature distinction. Grice's framework shows that implicature is an intentional communicative act — speakers intend hearers to draw the implicature, and hearers recognize this intention. A politician who says 'I never took money illegally' and thereby implicates they took no money at all is deliberately exploiting the gap between what is said and what is communicated. Misleading through implicature while technically stating only truths is a recognized form of dishonesty, studied in legal interpretation, political communication, and ethics of speech."
+  explanation: "You must also know who “he” is, where “here” is and on what day it was said. This belongs to what is said and is not a hint."
 
-- question: "Explain the defeasibility test and why it is useful for distinguishing what is said from what is implicated. Give an example in your explanation."
+- question: "Whoever says only true sentences cannot mislead anybody."
+  type: true-false
+  answer: false
+  explanation: "Tom’s “I had two” is true, and Mom still believes something false."
+
+- question: "On a Monday Ana says about her brother: “He tried to repair the clock yesterday.” What is said, and what is suggested?"
   type: short-answer
-  answer: "The defeasibility test checks whether a communicated meaning can be cancelled without contradiction. If adding more information removes the implied meaning without making the original statement self-contradictory, the cancelled content was an implicature, not part of what was said. Example: 'Some students passed — in fact, all of them did.' The word 'some' implicates 'not all,' but 'in fact, all of them' cancels that implicature without contradiction, proving it was implicated, not said. Contrast: 'It's raining — actually it isn't raining' is a contradiction because what is said cannot be cancelled."
-  explanation: "The defeasibility test is powerful because it gives a concrete, operational procedure for a concept that might otherwise seem abstract. Rather than trying to introspect about 'what I really meant,' you test whether adding a cancellation clause produces a contradiction. If it does, the content was part of what was said. If it doesn't, the content was implicated. This test also reveals why misleading through implicature is structurally different from lying: a lie involves asserting a false what-is-said; misleading through implicature exploits the defeasible gap between saying and communicating."
+  answer: "Said: Ana’s brother made an effort to repair the clock on Sunday. Suggested: he did not manage it."
+  explanation: "One can add: “... and it was done in five minutes.” There is no contradiction. So “he did not manage it” was not part of what was said."
 ```
 
 ## Explainer
 
-From your study of conversational implicature, you know that much of what gets communicated in everyday speech goes beyond what the words literally say — that "Can you pass the salt?" is not primarily a question about physical capability, and that "It's a bit cold in here" said to someone near an open window conveys a request, not a meteorological report. From your study of speaker meaning, you know that communication involves the speaker intending the hearer to recognize an intention. Grice's concept of **what is said** draws a precise boundary around the literal, truth-conditional core of an utterance — the part that must be true for the utterance to be true — and separates it cleanly from everything else that gets communicated.
+Six plums are gone. “I had two,” says Tom. Mom looks for a second culprit.
 
-The distinction matters because it grounds pragmatics as a discipline. Without a clear notion of what is said, there is no way to define what is *merely* implicated. Grice's picture is: the **semantic content** of an utterance — what its words literally mean plus their grammatical composition — determines a proposition. That proposition, once it is appropriately contextualized (reference resolved, ambiguity disambiguated), is what is said. Everything communicated beyond that is pragmatic: it arises from the interaction of what is said with the cooperative norms of conversation (the maxims of quantity, quality, relation, and manner). Implicature is calculable: a hearer can reason from what was said, the assumption of cooperation, and the context to what was implicated.
+Did Tom lie? Each word is true, since someone who ate six also ate two. And still something is not right.
 
-To use Grice's own tools: if you ask "How is your essay going?" and I say "I haven't started yet; at least the weather's been nice," I have said that I haven't started and that the weather has been pleasant. I have **implicated** — but not said — that my essay is going badly, perhaps irreparably. The implicature is defeasible: I could add "and I work brilliantly under last-minute pressure" and cancel the negative implication without contradicting myself. This defeasibility test is one of the key markers that distinguishes implicature from what is said: you can't cancel what is said without contradiction, but you can cancel implicature.
+Paul Grice, a philosopher of language, helps to say exactly what. What a person says and what they suggest by saying it are two things.
 
-The boundary is less stable than it first appears. Consider "She took the keys and left." What is said? Grammatically, there is no ordering or causal connective — just a conjunction. Yet hearers strongly interpret the utterance as meaning she took the keys and *then* left, and perhaps that she left *because* she had the keys. Is that ordering part of what is said, or merely implicated? Grice's original account suggests it is implicated (the maxim of manner and the expectation of temporal order in narrative generate the inference), but later theorists have argued that some pragmatic processes enrich what is said rather than merely adding to it. This debate — between **minimalist** views that keep what is said close to semantics and **contextualist** views that allow pragmatic processes to shape the truth conditions themselves — is one of the central live disputes in philosophy of language and linguistics.
+What is said? First there are the words. Then there are gaps to fill. On Monday Ana says, “He was here yesterday.” Who? Where? When? Filled in, it says that Ben was in the club room on Sunday.
 
-Why does it matter? The what-is-said/implicature distinction has practical consequences in legal interpretation, in understanding political speech, and in the theory of communication itself. A politician who says "I never took money illegally" may implicate that they took no money, while insulating the literal claim from falsity. A contract that is technically satisfied by the literal words may violate the spirit and implication of what was agreed. Grice's framework gives us the conceptual vocabulary to make these distinctions explicit — to ask precisely: what did the utterance say, and what did it communicate beyond that?
+Then comes the sense of each word. At the river, “The bank is wet” means that the edge of the river is wet.
+
+That is all that is said. “Ben is gone again” was not said.
+
+And what is suggested? Listeners expect to be told what matters to them. Mom wanted to know how many. Tom names two. So she takes it that there were no more.
+
+Here is the test: take it back. “I had two. In fact, six.” That is cheeky, but it is no contradiction. So “not more than two” was only suggested.
+
+Why does this matter? It matters for minutes, for witnesses, for advertising and for quarrels. “I never said that!” is often true and seldom the whole story.
+
+A person who misleads with true words says nothing false. But they know what the others will believe.
+
+The line is not sharp everywhere. Take “I have had breakfast.” Does it say “today,” or only suggest it? Philosophers disagree.

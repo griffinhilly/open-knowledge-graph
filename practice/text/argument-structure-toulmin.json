@@ -1,0 +1,195 @@
+{
+ "title": "The parts of an argument",
+ "intro": "You are learning the parts of an argument, and above all the rule that leads from a fact to a claim.",
+ "errors": {
+  "takes-it-for-the-rule": {
+   "means": "The sentence may sound general or explain something.",
+   "next": "Does it say “whenever this, then that”? Does it lead from the facts to the claim?"
+  },
+  "takes-it-for-backing": {
+   "means": "The sentence supports something, so it may look like backing.",
+   "next": "What does it support: the general rule, or something else?"
+  },
+  "takes-it-for-a-qualifier": {
+   "means": "The sentence has to do with how far you can trust the claim, so it may look like a qualifier.",
+   "next": "Does it say how sure one is? Or does it name a case where the claim fails?"
+  },
+  "takes-it-for-a-rebuttal": {
+   "means": "The sentence tells of something else that can be so.",
+   "next": "Is there an “unless” or “except when” in it?"
+  },
+  "repeats-facts": {
+   "means": "More facts can seem to help.",
+   "next": "Ask how one gets from the facts to the claim. Another fact does not say that."
+  },
+  "takes-a-rule-that-does-not-fit": {
+   "means": "The rule may be true and general, yet lead somewhere else.",
+   "next": "Put it between fact and claim and read aloud. Does the claim follow?"
+  }
+ },
+ "tasks": {
+  "which-part": {
+   "title": "Which part?",
+   "about": "This checks that you can name the part a sentence plays in an argument."
+  },
+  "close-the-gap": {
+   "title": "Close the gap",
+   "about": "This checks that you can find the rule, or its weak spot."
+  },
+  "say-the-hidden-rule": {
+   "title": "Say the hidden rule",
+   "materials": "paper and pencil",
+   "setup": "Two arguments:\n{a}\n{b}",
+   "say": "For each, write the fact, the claim and the unsaid rule: “Whenever …, then …” Is the rule always true, often true or hardly ever? Find a case where the fact is true and the claim is wrong. Mend the argument with a more careful claim, a better rule or another fact. Then write down an argument you heard this week and look for its rule.",
+   "watch": [
+    {
+     "see": "If your rule only repeats the claim:",
+     "means": "It speaks of this one case.",
+     "next": "Begin with “Whoever …” or “Whenever …”"
+    },
+    {
+     "see": "If you attack the fact:",
+     "means": "You may, but the step is what matters here.",
+     "next": "Take it that the fact is true."
+    },
+    {
+     "see": "If you find no exception:",
+     "means": "The rule may be a good one.",
+     "next": "Ask what else could lead to the same fact."
+    },
+    {
+     "see": "If the claim is much smaller after mending:",
+     "means": "Then it was too big before.",
+     "next": "Keep it, since a small claim that holds is worth more."
+    }
+   ]
+  },
+  "six-part-map": {
+   "title": "A six-part map",
+   "materials": "paper and pencil",
+   "setup": "Claim: {c}\nA reader who doubts it: {d}.",
+   "say": "Write six lines. Claim. Grounds: two facts, with made-up ones marked. Warrant: “Whenever …” Backing: why trust the rule? Qualifier: how often or how sure? Rebuttal: “unless …” Which line will your reader attack? Make it stronger. Then write a paragraph from the lines, in the order that suits this reader. Read only fact and claim: is the step clear without the rest?",
+   "watch": [
+    {
+     "see": "If backing and grounds are the same:",
+     "means": "Both support, but they support different things.",
+     "next": "Ask: does it speak of this case or of the rule?"
+    },
+    {
+     "see": "If the “unless” destroys your claim:",
+     "means": "Then the claim is too big.",
+     "next": "Build the exception into it."
+    },
+    {
+     "see": "If the paragraph sounds like a form:",
+     "means": "The names of the six parts may be in it.",
+     "next": "Leave out the names and keep the thoughts."
+    },
+    {
+     "see": "If you have no fact at all:",
+     "means": "You have an opinion and a rule.",
+     "next": "Look for one thing that can be counted or seen."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "The facts and the claim are given. Which part is the third sentence? Tap one. Then tap the check mark.",
+  "part.w": "It says in general why such facts allow such a claim.",
+  "part.b": "It gives a ground for trusting the rule, not a fact about this case.",
+  "part.u": "It says how strongly the claim is meant.",
+  "part.r": "It names a case in which the claim would fail although the facts are true.",
+  "part.w1": "It leads from “wet” to “rain.”",
+  "part.b1": "The notes speak for the rule.",
+  "part.u1": "It gives the strength of the claim.",
+  "part.r1": "With the sweeper the street is wet without rain.",
+  "part.w2": "Light on means that not everybody is gone.",
+  "part.b2": "It supports the rule about the light.",
+  "part.u2": "Nine to one is a degree of sureness.",
+  "part.r2": "In a hurry the habit is forgotten.",
+  "part.w3": "From smell to “not use.”",
+  "part.b3": "It explains why the rule can be trusted.",
+  "part.u3": "“Without any doubt” gives the strength, here the full one.",
+  "part.r3": "An exception to the rule.",
+  "part.w4": "A rule about fairness leads to the claim.",
+  "part.b4": "The vote stands behind the rule.",
+  "part.u4": "The claim is limited in time.",
+  "part.r4": "The final would break the rule.",
+  "part.w5": "From “today” to “tomorrow.”",
+  "part.b5": "The test supports the rule of three days.",
+  "part.u5": "“As a rule” means mostly.",
+  "part.r5": "The wet bag is the case that spoils it.",
+  "part.w6": "From rings to years.",
+  "part.b6": "This is how one knows the rule.",
+  "part.u6": "It says how exact the claim is.",
+  "part.r6": "A case in which rings and years part.",
+  "part.w7": "No answer, so not awake.",
+  "part.b7": "The fifty messages support the rule about Ben.",
+  "part.u7": "“Presumably” makes it a careful guess.",
+  "part.r7": "A dead phone would explain the silence, too.",
+  "part.w8": "From sold umbrellas to surprise.",
+  "part.b8": "The answers support the rule on buying.",
+  "part.u8": "“Seems” and “this part of town” limit the claim.",
+  "part.r8": "With two umbrellas the fact says little.",
+  "gap.i1": "Which sentence closes the gap between fact and claim? Tap one. Then tap the check mark.",
+  "gap.i1.why": "It leads from sitting to hunger. The time is only one more fact.",
+  "gap.i2": "Which sentence closes the gap between fact and claim? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Twice becomes “likes” only through this rule.",
+  "gap.i3": "Which case makes the rule fail? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Then the second reading has another ground.",
+  "gap.i4": "Which unsaid rule stands behind this? Tap one. Then tap the check mark.",
+  "gap.i4.why": "If you say it aloud, you can doubt it: what if the longer way is prettier or safer?",
+  "gap.i5": "Which question goes for the warrant? Tap one. Then tap the check mark.",
+  "gap.i5.why": "The number can be right, and the step to Sunday can be wrong all the same.",
+  "gap.i6": "Which qualifier fits this fact? Tap one. Then tap the check mark.",
+  "gap.i6.why": "Five wins give hope, no certainty.",
+  "gap.i7": "Which rule would be needed, and is it true? Tap one. Then tap the check mark.",
+  "gap.i7.why": "The fact is right. The rule that is needed is false.",
+  "gap.i8": "What would be backing for the rule “Soup gets cold in an hour”? Tap one. Then tap the check mark.",
+  "gap.i8.why": "The three evenings speak for the rule, not for this one soup.",
+  "gap.i9": "What does this person want? Tap one. Then tap the check mark.",
+  "gap.i9.why": "The rule itself is in doubt and needs support.",
+  "gap.i10": "What are you asking for? Tap one. Then tap the check mark.",
+  "gap.i10.why": "Facts do not say by themselves what they are good for.",
+  "gap.i11": "Which exception is the strongest? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Free seats fill up with a bad film, too.",
+  "gap.i12": "Which exception is worth knowing? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Then the claim would lead to exactly the wrong step.",
+  "gap.i13": "What would you do with the rule? Tap one. Then tap the check mark.",
+  "gap.i13.why": "The rule holds often and not always, so the claim gets a “perhaps.”",
+  "gap.i14": "Which rule is missing? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Without it a reader wonders what October has to do with it.",
+  "gap.i15": "What makes the difference? Tap one. Then tap the check mark.",
+  "gap.i15.why": "A thinks: what nobody uses can go. B thinks: what nobody knows, nobody uses.",
+  "gap.i16": "Which question goes for the rule? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Many poisons are natural, too. So the rule does not hold.",
+  "gap.i17": "Which exception comes to mind? Tap one. Then tap the check mark.",
+  "gap.i17.why": "Knowing fish has more than one source.",
+  "gap.i18": "What do you add? Tap one. Then tap the check mark.",
+  "gap.i18.why": "More facts do not help if the step from them is in doubt.",
+  "gap.i19": "What does this reader need? Tap one. Then tap the check mark.",
+  "gap.i19.why": "The doubt is about the fact, so show where you know it from.",
+  "gap.i20": "Which weak spot does this argument have? Tap one. Then tap the check mark.",
+  "gap.i20.why": "From “strangers make dogs bark” it does not follow that each bark means a stranger.",
+  "gap.i21": "Which part is “unless it rains”? Tap one. Then tap the check mark.",
+  "gap.i21.why": "It says when the claim would no longer hold.",
+  "gap.i22": "Is that a mistake? Tap one. Then tap the check mark.",
+  "gap.i22.why": "A rule that nobody doubts may stay unsaid. For other readers it can be different.",
+  "gap.i23": "Which rule joins both facts with the claim? Tap one. Then tap the check mark.",
+  "gap.i23.why": "From the times of the visitors one gets to the opening hours.",
+  "gap.i24": "What is this answer for the argument? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The rule and the facts stay. But opening later has a limit.",
+  "gap.i25": "How does the claim read now? Tap one. Then tap the check mark.",
+  "gap.i25.why": "The exception has become a condition in the claim.",
+  "gap.i26": "What do these words have in common? Tap one. Then tap the check mark.",
+  "gap.i26.why": "They are qualifiers.",
+  "gap.i27": "What are the ten years of notes? Tap one. Then tap the check mark.",
+  "gap.i27.why": "The notes show how often the rule was right.",
+  "gap.i28": "Which other claim would the same fact support as well, with another rule? Tap one. Then tap the check mark.",
+  "gap.i28.why": "One fact can lead to several claims. The rule chooses.",
+  "gap.i29": "What now? Tap one. Then tap the check mark.",
+  "gap.i29.why": "That is what the model is for: it shows the weak spot before somebody else does.",
+  "gap.i30": "What does the sentence on the sister do? Tap one. Then tap the check mark.",
+  "gap.i30.why": "The fact stays, and the step to “Leo” becomes less sure."
+ }
+}

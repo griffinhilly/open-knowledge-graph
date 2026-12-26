@@ -1,0 +1,190 @@
+{
+  "title": "Saying is doing",
+  "intro": "You are learning that some sentences do something. “I promise” makes a promise.",
+  "errors": {
+    "taken-for-doing": {
+      "means": "The verb names something that words often help with, so it can seem done.",
+      "next": "Ask: would the act exist right after this sentence, whatever happens next?"
+    },
+    "taken-for-report": {
+      "means": "The sentence is calm and looks like any other.",
+      "next": "Ask: does it tell of something, or does the speaker try to do it right now?"
+    },
+    "taken-for-cannot": {
+      "means": "The act can seem too big for words to do.",
+      "next": "Ask: what else would have to happen after the words?"
+    },
+    "taken-for-comes-off": {
+      "means": "The right words were said, so it can look as if it worked.",
+      "next": "Ask: right person, thing and moment? Was a yes needed? Did the speaker mean it?"
+    },
+    "taken-for-misfire": {
+      "means": "Something was odd or somebody behaved badly, so the act can seem not to count.",
+      "next": "Ask: could someone say afterward, “But you promised”?"
+    },
+    "taken-for-dishonest": {
+      "means": "Something was not quite right, so it is easy to look for a dishonest speaker.",
+      "next": "Ask: was the act done at all? And did the speaker mean it?"
+    }
+  },
+  "tasks": {
+    "hereby": {
+      "title": "The hereby test",
+      "about": "This checks whether you can tell which words do an act, report it or cannot do it."
+    },
+    "comes-off-or-goes-wrong": {
+      "title": "Does it come off?",
+      "about": "This checks whether you can tell a misfire from a dishonest act."
+    },
+    "invent-an-act": {
+      "title": "Invent an act",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Your new act is {o}.",
+      "say": "Write the exact words.\nWrite the conditions. Who may say them, where and when? Is a yes needed?\nCompare:\n{x}\nNow break it three times: change the person, change the place, leave out the yes. Each time, nothing happens.\nNext, meet all conditions but do not mean it. What is there now?\nWrite your act so clearly that a stranger could carry it out.",
+      "watch": [
+        {
+          "see": "If your words only describe the act:",
+          "means": "They should do it.",
+          "next": "Begin with “I” or “We” and a verb, and try “hereby.”"
+        },
+        {
+          "see": "If your act changes the world as if by magic:",
+          "means": "A word cannot melt a snowman.",
+          "next": "Ask what is different for people afterward: a right, a duty, a name or a role."
+        },
+        {
+          "see": "If your act needs no conditions at all:",
+          "means": "Then anybody could do it to anybody.",
+          "next": "Ask whose yes you would want if it were done to you."
+        },
+        {
+          "see": "If your dishonest version also does nothing:",
+          "means": "Then you have made a misfire twice.",
+          "next": "Think of a promise that is not meant. The other person may still rely on it."
+        }
+      ],
+      "values": {
+        "words: “I give you the quiet chair until four.”\nwho: whoever has it now\nneeded: a yes, and the clock in sight": "Words: “I give you the quiet chair until four.”\nWho: whoever has it now.\nNeeded: a yes, and the clock in sight.",
+        "words: “Be our guardian until you melt!”\nwho: those who built it\nneeded: all builders are there": "Words: “Be our guardian until you melt!”\nWho: those who built it.\nNeeded: all builders are there.",
+        "words: “We call it finished.”\nwho: both, one after the other\nneeded: each has said once what was wrong": "Words: “We call it finished.”\nWho: both, one after the other.\nNeeded: each has said once what was wrong.",
+        "words: “I put ... on the list.”\nwho: whoever has the list this week\nneeded: nobody says stop": "Words: “I put ... on the list.”\nWho: whoever has the list this week.\nNeeded: nobody says stop."
+      }
+    },
+    "verbs-on-trial": {
+      "title": "Verbs on trial",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Eight verbs: {v}.",
+      "say": "Put each into “I hereby ... you” and say it aloud. Change the sentence if a verb needs it.\nMake three heaps: works, does not work, not sure.\nCompare:\n{x}\nFor the second heap: what must happen in the other person first?\nFor an odd one: write a scene where words do the act. Why does “hereby” spoil it?\nWrite a two-sentence rule: when can saying it do it?",
+      "watch": [
+        {
+          "see": "If your ear says yes to a verb in the second heap:",
+          "means": "Words can lead to it, but announcing it does not do it.",
+          "next": "Ask: could the other person answer, “No, you do not”?"
+        },
+        {
+          "see": "If you put “hope” or “know” in the first heap:",
+          "means": "They are states, not acts.",
+          "next": "Ask: can you do it at three o'clock sharp?"
+        },
+        {
+          "see": "If two people sort a verb differently:",
+          "means": "The border is not sharp everywhere, and languages differ.",
+          "next": "Write a scene for each view."
+        },
+        {
+          "see": "If your rule speaks of effects in the other person:",
+          "means": "That is the heart of it.",
+          "next": "Test it on “warn”: are you warned even if you laugh?"
+        }
+      ],
+      "values": {
+        "hereby works: promise, warn, invite, order, apologize\nnot: impress, convince\nodd: insult; one can do it with words, but not by saying “I hereby insult you”": "Works: promise, warn, invite, order, apologize.\nNot: impress, convince.\nOdd: insult. Words can do it, but not “I hereby insult you.”",
+        "works: bet, forbid, recommend, thank\nnot: amuse, comfort\nno act of speech: hope, believe": "Works: bet, forbid, recommend, thank.\nNot: amuse, comfort.\nNo act of speech: hope, believe.",
+        "works: name, ask, nominate, refuse, greet\nnot: bore\nno act of speech: remember\nodd: encourage; it needs an effect": "Works: name, ask, nominate, refuse, greet.\nNot: bore.\nNo act of speech: remember.\nOdd: encourage. It needs an effect.",
+        "works: swear, permit, dare, agree\nnot: confuse, soothe\nno act of speech: know\nodd: tease; it stops when you announce it": "Works: swear, permit, dare, agree.\nNot: confuse, soothe.\nNo act of speech: know.\nOdd: tease. It stops when you announce it."
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "Now there is a promise.",
+    "g1.r2": "Saying so is the invitation.",
+    "g1.r3": "Her words close it.",
+    "g1.r4": "The apology is made in the words.",
+    "g1.r5": "From now on it has its name.",
+    "g1.r6": "Whoever says so to the team has resigned.",
+    "g1.r7": "Taking back is done by saying so.",
+    "g1.r8": "The warning is given.",
+    "g1.r9": "That is the thanks.",
+    "g1.r10": "From now on they may.",
+    "g1.r11": "The advice is given, whether it is followed or not.",
+    "g1.r12": "Writing this in a will is what gives it to her.",
+    "g1.r13": "It tells of a promise given earlier.",
+    "g1.r14": "It tells of a habit. No bet is made.",
+    "g1.r15": "It tells what happened at nine.",
+    "g1.r16": "It describes him. The speaker does not apologize.",
+    "g1.r17": "The name was given before. Here it is only mentioned.",
+    "g1.r18": "It was done yesterday, not by this sentence.",
+    "g1.r19": "A remark about the uncle.",
+    "g1.r20": "The signs warn. The speaker tells about them.",
+    "g1.r21": "The thanks were not given. That is what it tells.",
+    "g1.r22": "The speaker passes on a rule and makes none.",
+    "g1.r23": "It has “I promise” in it, and yet it only describes the speaker.",
+    "g1.r24": "It foretells the opening. The bridge is still shut.",
+    "g1.r25": "Whether you are persuaded is settled in you.",
+    "g1.r26": "You laugh or you do not. The sentence cannot do it.",
+    "g1.r27": "One has to run for that.",
+    "g1.r28": "Fear does not come by being announced.",
+    "g1.r29": "Saying it even keeps one awake.",
+    "g1.r30": "Dough needs hands and heat.",
+    "g1.r31": "The jury has to be moved by reasons.",
+    "g1.r32": "One can try. The words do not do it.",
+    "g1.r33": "Learning takes more than a sentence.",
+    "g1.r34": "Announced like that, it is no surprise at all.",
+    "g1.r35": "A knee does not listen.",
+    "g1.r36": "Forgetting cannot be ordered.",
+    "g1": "Somebody says this sentence. What happens by saying it? Tap one. Then tap the check mark.",
+    "g1.d": "the act is done by these very words",
+    "g1.r": "an act is only reported or described",
+    "g1.c": "an act is named that words alone cannot do",
+    "g2.r1": "It is her bike, and she wants it so.",
+    "g2.r2": "The right person said it and was understood. A soft voice does no harm.",
+    "g2.r3": "A stutter takes nothing from a promise.",
+    "g2.r4": "Offer and yes are both there.",
+    "g2.r5": "One need not do it elegantly.",
+    "g2.r6": "It is her kitten, and it needs no more than that.",
+    "g2.r7": "The warning is given, even if nobody heeds it.",
+    "g2.r8": "It needed Ira's yes, and that came.",
+    "g2.r9": "The promise was given honestly. That it could not be kept is another matter.",
+    "g2.r10": "The right person at the right time.",
+    "g2.r11": "It is honest advice.",
+    "g2.r12": "Her watch, her wish, and now it belongs to the cousin.",
+    "g2.r13": "The plums are not his to give.",
+    "g2.r14": "Only the referee can end it.",
+    "g2.r15": "A bet needs a yes.",
+    "g2.r16": "The boat keeps its name. It is not his.",
+    "g2.r17": "One cannot give what one no longer has.",
+    "g2.r18": "Where there is no club, nobody can be made a member.",
+    "g2.r19": "The step that makes a winner has not taken place.",
+    "g2.r20": "A step is missing, so nobody has been admitted yet.",
+    "g2.r21": "He cannot accept what was not offered to him.",
+    "g2.r22": "It was not up for opening.",
+    "g2.r23": "There is nothing from which he could resign.",
+    "g2.r24": "It was not understood as a warning, so it did not get across.",
+    "g2.r25": "It is a promise, and he can be held to it. It was given falsely.",
+    "g2.r26": "The apology was made, and not meant.",
+    "g2.r27": "He has given advice, against the other's good.",
+    "g2.r28": "He has congratulated, without being glad.",
+    "g2.r29": "The bet stands. She is cheating in it.",
+    "g2.r30": "The thanks were spoken, and the feeling was missing.",
+    "g2.r31": "He has invited them. They may take him at his word.",
+    "g2.r32": "It is a warning, and a dishonest one.",
+    "g2.r33": "His word is given. That is why one can blame him.",
+    "g2.r34": "She has been welcomed. He did not mean it.",
+    "g2.r35": "The words are said to him, and she does not stand by them.",
+    "g2.r36": "He has sworn, and falsely.",
+    "g2": "The words are said. What became of the act? Tap one. Then tap the check mark.",
+    "g2.g": "it came off, honestly",
+    "g2.m": "nothing was done: a misfire",
+    "g2.a": "it was done, but not honestly: an abuse"
+  }
+}

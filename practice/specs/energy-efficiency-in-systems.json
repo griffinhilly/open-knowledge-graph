@@ -1,0 +1,902 @@
+{
+ "topic": "energy-efficiency-in-systems",
+ "learner": "self",
+ "understand": {
+  "def": "efficiency = useful energy out ÷ energy in; between 0 and 100 percent",
+  "chain": "in a chain of steps the efficiencies multiply: 0.9 × 0.4 × 0.95; the whole is never better than its weakest step",
+  "lost": "“lost” energy has not vanished; nearly all of it ends as spread-out warmth",
+  "gain": "the same number of points gained helps most at the weakest step; but also ask what is possible, and what it costs",
+  "pump": "a heat pump may bring 3 units of heat for 1 unit of electricity: it moves heat that is there already; that number is called COP, and it is not an efficiency",
+  "border": "compare whole chains with the same border: from the fuel to the job",
+  "save": "the cheapest energy is often the one that is not needed at all"
+ },
+ "can": {
+  "chain": {
+   "claim": "produce",
+   "does": "reckons the efficiency of a whole chain"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "finds a part of the energy as a percent"
+  },
+  "claim": {
+   "claim": "recognize",
+   "does": "tells possible, impossible and “moved heat” apart"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws an energy flow with arrows of true width"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "chooses the step to improve and defends it"
+  }
+ },
+ "errors": {
+  "adds-efficiencies": {
+   "looks": "adds or averages the steps",
+   "suggests": "each step works only on what the last one passed on",
+   "next": "multiply"
+  },
+  "takes-the-best-step": {
+   "looks": "gives the chain the number of its best step, or one step's number",
+   "suggests": "each step takes its part",
+   "next": "what is left after the first?"
+  },
+  "loses-energy-for-good": {
+   "looks": "lets energy vanish",
+   "suggests": "it is somewhere, mostly as warmth",
+   "next": "in = useful + warmth"
+  },
+  "gets-more-than-goes-in": {
+   "looks": "lets more useful energy out than goes in",
+   "suggests": "only a machine that moves heat brings more heat than it uses electricity",
+   "next": "where does the rest come from?"
+  },
+  "improves-the-wrong-step": {
+   "looks": "improves the step that is good already",
+   "suggests": "You may be improving a step that is good already.",
+   "next": "Ask which change raises the efficiency of the whole chain most."
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the percent",
+   "suggests": "40 percent is 0.4",
+   "next": "start with 100 units and go step by step"
+  },
+  "tell-as-possible": {
+   "looks": "puts it under possible, wrongly",
+   "suggests": "the numbers do not fit, or heat is moved here",
+   "next": "add up what comes out"
+  },
+  "tell-as-impossible": {
+   "looks": "puts it under impossible, wrongly",
+   "suggests": "not all the energy has to be in the electricity",
+   "next": "does more energy come out than goes in, from everywhere?"
+  },
+  "tell-as-moved": {
+   "looks": "puts it under moved heat, wrongly",
+   "suggests": "nothing here takes heat from one place to another",
+   "next": "where would the extra heat come from?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "step-by-step",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Step 1: 80 percent. Step 2: 50 percent.",
+      "a": "40 percent",
+      "no": {
+       "65 percent": "adds-efficiencies",
+       "50 percent": "takes-the-best-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Step 1: 90 percent. Step 2: 90 percent.",
+      "a": "81 percent",
+      "no": {
+       "90 percent": "takes-the-best-step",
+       "95 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Steps: 80, 50 and 90 percent.",
+      "a": "36 percent",
+      "no": {
+       "73 percent": "adds-efficiencies",
+       "20 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Steps: 90, 40 and 95 percent.",
+      "a": "about 34 percent",
+      "no": {
+       "about 75 percent": "adds-efficiencies",
+       "about 25 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Steps: 50 and 50 and 50 percent.",
+      "a": "12.5 percent",
+      "no": {
+       "50 percent": "takes-the-best-step",
+       "25 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Steps: 60 and 100 percent.",
+      "a": "60 percent",
+      "no": {
+       "80 percent": "adds-efficiencies",
+       "100 percent": "takes-the-best-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A lamp gets 10 joules and gives 4 joules of light.",
+      "a": "40 percent",
+      "no": {
+       "250 percent": "gets-more-than-goes-in",
+       "60 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A motor gets 200 joules and does 170 joules of work.",
+      "a": "85 percent",
+      "no": {
+       "30 percent": "slips-in-reckoning",
+       "37 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A motor is 80 percent efficient and gets 500 joules.",
+      "a": "400",
+      "no": {
+       "100": "slips-in-reckoning",
+       "80": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A motor is 80 percent efficient and gets 500 joules.",
+      "a": "100",
+      "no": {
+       "0": "loses-energy-for-good",
+       "80": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pump must do 300 joules of work. It is 60 percent efficient.",
+      "a": "500 joules",
+      "no": {
+       "180 joules": "slips-in-reckoning",
+       "360 joules": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "100 units of fuel. The engine passes on 30, the gears lose 10 percent of that.",
+      "a": "27",
+      "no": {
+       "20": "adds-efficiencies",
+       "30": "takes-the-best-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A charger is 85 percent efficient, a battery 90 percent.",
+      "a": "76.5 units",
+      "no": {
+       "75 units": "slips-in-reckoning",
+       "25 units": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A power plant is 40 percent efficient, the lines 95, a heater 100 percent.",
+      "a": "38 percent",
+      "no": {
+       "78 percent": "adds-efficiencies",
+       "60 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Coal plant: boiler 88, turbine 42, generator 97 percent.",
+      "a": "about 36 percent",
+      "no": {
+       "about 76 percent": "adds-efficiencies",
+       "about 27 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Steps: 80, 50 and 90 percent. Each could gain 5 points for the same money.",
+      "a": "the 50 percent step, for it is weakest",
+      "no": {
+       "the 90 percent step, for it is best": "improves-the-wrong-step",
+       "all three help the same": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The 50 percent step becomes 55 percent, the others stay at 80 and 90.",
+      "a": "39.6 percent",
+      "no": {
+       "36 percent": "slips-in-reckoning",
+       "75 percent": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The 90 percent step becomes 95 percent, the others stay at 80 and 50.",
+      "a": "38 percent",
+      "no": {
+       "36 percent": "improves-the-wrong-step",
+       "75 percent": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The weakest step is 40 percent, and nature allows no more than 45. Another one is 60 and could reach 90.",
+      "a": "the 60 percent step, for it can gain more",
+      "no": {
+       "the 40 percent step, as always": "improves-the-wrong-step",
+       "neither, for both are below 100": "gets-more-than-goes-in"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A heat pump uses 1 unit of electricity and gives 3 units of heat.",
+      "a": "from the air or ground outside",
+      "no": {
+       "from nowhere, it makes them itself": "gets-more-than-goes-in",
+       "from the waste heat of its own motor": "gets-more-than-goes-in"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A heat pump with COP 3 gets its electricity from a plant with 40 percent. Lines lose nothing here.",
+      "a": "120",
+      "no": {
+       "43": "adds-efficiencies",
+       "300": "takes-the-best-step"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A gas heater gives 90 units of heat for 100 units of gas.",
+      "a": "in the warm exhaust",
+      "no": {
+       "they are gone for good": "loses-energy-for-good",
+       "they were never in the gas": "loses-energy-for-good"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A car uses 25 of 100 units of fuel to move. In the end it brakes and stands still.",
+      "a": "in warm brakes, air and road",
+      "no": {
+       "still in the car, as speed": "loses-energy-for-good",
+       "back in the fuel tank": "loses-energy-for-good"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“My chain has steps of 95, 90 and 30 percent, so it is good in most places.”",
+      "a": "about 25.7 percent",
+      "no": {
+       "about 71.7 percent": "adds-efficiencies",
+       "about 15.5 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A chain is 36 percent efficient. One of its two steps has 90 percent.",
+      "a": "40 percent",
+      "no": {
+       "54 percent": "adds-efficiencies",
+       "63 percent": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "An old pump runs all night, though nobody needs the water.",
+      "a": "Switch it off for the whole night",
+      "no": {
+       "Buy one that is 5 points better": "improves-the-wrong-step",
+       "Oil it, to win one more point": "improves-the-wrong-step"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two heaters: A is 100 percent at the plug, B burns gas with 90 percent at home. The power plant for A has 40 percent.",
+      "a": "B, for its chain is better",
+      "no": {
+       "A, for 100 is more than 90": "takes-the-best-step",
+       "both use the same amount": "adds-efficiencies"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A light tube gets 40 joules a second and gives 12 as light.",
+      "a": "28",
+      "no": {
+       "40": "slips-in-reckoning",
+       "0": "loses-energy-for-good"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A machine is said to be 105 percent efficient.",
+      "a": "The numbers cannot be right",
+      "no": {
+       "It is a very good new machine": "gets-more-than-goes-in",
+       "It loses only 5 percent": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A seller names the efficiency of the motor only, 92 percent. The gears behind it have 70.",
+      "a": "64.4 percent",
+      "no": {
+       "81 percent": "adds-efficiencies",
+       "22 percent": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-that-be",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pos",
+    "groups": {
+     "p": "possible",
+     "i": "impossible",
+     "h": "possible, because heat is moved"
+    },
+    "items": [
+     {
+      "t": "A motor gets 100 J, does 90 J of work and warms up with 10 J.",
+      "g": "p",
+      "w": "r1",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A lamp gets 20 J, gives 8 J of light and 12 J of warmth.",
+      "g": "p",
+      "w": "r2",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A chain of 90 and 80 percent has 72 percent in all.",
+      "g": "p",
+      "w": "r3",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "An electric heater turns 100 J of electricity into 100 J of warmth.",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A toy car uses 5 J, and all 5 J end as warmth in floor and air.",
+      "g": "p",
+      "w": "r5",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A pump gets 400 J and lifts water with 260 J.",
+      "g": "p",
+      "w": "r6",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A solar panel gets 1,000 J of sunlight and gives 200 J of electricity.",
+      "g": "p",
+      "w": "r7",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A generator turns 500 J of motion into 480 J of electricity.",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A battery gives back 85 J of the 100 J that were stored.",
+      "g": "p",
+      "w": "r9",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A chain of three steps of 90 percent has about 73 percent.",
+      "g": "p",
+      "w": "r10",
+      "e": {
+       "i": "tell-as-impossible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A motor gets 100 J and does 110 J of work.",
+      "g": "i",
+      "w": "r11",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A generator drives the very motor that turns it, for ever, and lights a lamp, too.",
+      "g": "i",
+      "w": "r12",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A lamp gets 20 J, gives 8 J of light, and the rest is simply gone.",
+      "g": "i",
+      "w": "r13",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "Two steps of 80 percent make a chain of 90 percent.",
+      "g": "i",
+      "w": "r14",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A gearbox gets 300 J and passes on 330 J.",
+      "g": "i",
+      "w": "r15",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A chain of 95 and 50 percent has 60 percent in all.",
+      "g": "i",
+      "w": "r16",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A magnet wheel starts by itself and gives 5 J every second without an end.",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A flashlight takes 30 J from its battery and shines with 45 J.",
+      "g": "i",
+      "w": "r18",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A solar panel gets 1,000 J of light and gives 1,200 J, with nothing else going in.",
+      "g": "i",
+      "w": "r19",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "An engine burns 100 J of fuel, does 60 J of work and gives off 60 J of heat.",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "p": "tell-as-possible",
+       "h": "tell-as-moved"
+      }
+     },
+     {
+      "t": "A heat pump uses 1 kWh and brings 3 kWh of heat indoors.",
+      "g": "h",
+      "w": "r21",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A refrigerator uses 100 J and gives 350 J of warmth to the kitchen.",
+      "g": "h",
+      "w": "r22",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "An air conditioner carries 9,000 J out of a room and uses 3,000 J for it.",
+      "g": "h",
+      "w": "r23",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A heat-pump dryer dries with less than half the electricity of a plain one.",
+      "g": "h",
+      "w": "r24",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A heat-pump water heater puts 300 J into the water for 100 J of electricity.",
+      "g": "h",
+      "w": "r25",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A freezer warms the room more than its motor alone could do.",
+      "g": "h",
+      "w": "r26",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A pool heater with COP 5 gives 5 kWh of heat for 1 kWh.",
+      "g": "h",
+      "w": "r27",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A building takes 4 units of heat from the ground for each unit its pump uses.",
+      "g": "h",
+      "w": "r28",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "An ice rink's cooling machine also heats the changing rooms, with far more than it uses.",
+      "g": "h",
+      "w": "r29",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     },
+     {
+      "t": "A heat pump still brings heat inside when it is freezing outdoors.",
+      "g": "h",
+      "w": "r30",
+      "e": {
+       "p": "tell-as-possible",
+       "i": "tell-as-impossible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "percent-that-arrives",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part",
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "arrows-of-true-width",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "power plant 40 percent, lines 95 percent, lamp 40 percent",
+      "a": "4 cm, 3.8 cm, about 1.5 cm: 15 percent light"
+     },
+     {
+      "c": "engine 30 percent, gears 90 percent",
+      "a": "3 cm, 2.7 cm: 27 percent"
+     },
+     {
+      "c": "charger 90 percent, battery 90 percent, motor 90 percent",
+      "a": "9 cm, 8.1 cm, about 7.3 cm: 73 percent"
+     },
+     {
+      "c": "solar panel 20 percent, converter 95 percent, battery 90 percent",
+      "a": "2 cm, 1.9 cm, about 1.7 cm: 17 percent"
+     },
+     {
+      "c": "boiler 88 percent, turbine 42 percent, generator 97 percent",
+      "a": "8.8 cm, 3.7 cm, about 3.6 cm: 36 percent"
+     }
+    ]
+   },
+   "materials": "squared paper, ruler, pencil, scissors with blunt tips if you like",
+   "setup": "chain: {c} | the arrow at the start is 10 cm wide: that is 100 percent",
+   "ask": "after each step draw the useful arrow as wide as the energy that is left; let the rest bend away as warmth | write the percent into each arrow | check at each step: useful + warmth = what came in | compare: {a} | improve one step by 10 points and draw only the last arrow again: which step did you choose, and why?",
+   "watch": [
+    {
+     "see": "your arrows add up to more than came in",
+     "means": "each step starts with what is left, not with 100",
+     "next": "start again at the last useful arrow"
+    },
+    {
+     "see": "an arrow simply ends",
+     "means": "energy does not vanish",
+     "next": "bend it away and write “warmth”"
+    },
+    {
+     "see": "you improve the best step",
+     "means": "there is little room left",
+     "next": "where is the widest arrow of warmth?"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "where-would-you-put-the-money",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a workshop: motor 90 percent, belt 60 percent, pump 70 percent",
+      "o": "motor to 95, belt to 90, or pump to 75, all for the same price",
+      "a": "now 37.8 percent; motor 39.9; belt 56.7; pump 40.5: the belt"
+     },
+     {
+      "c": "a farm pump: motor 85 percent, pump 50 percent; half of the water leaks away",
+      "o": "motor to 90, pump to 60, or mend the leak",
+      "a": "useful now 0.85 × 0.5 × 0.5 = 21 percent; motor 22.5; pump 25.5; leak mended 42.5: the leak"
+     },
+     {
+      "c": "a hall: lamps 30 percent; they burn 12 hours a day, 8 are needed",
+      "o": "better lamps with 40 percent, or a switch that turns them off when nobody is there",
+      "a": "lamps save a quarter, the switch saves a third, and both together half"
+     },
+     {
+      "c": "a house: heater 90 percent; the walls let much heat out",
+      "o": "heater to 95, or insulation that cuts the need by 40 percent",
+      "a": "heater saves about 5 percent, insulation 40"
+     },
+     {
+      "c": "a toy train: battery 90 percent, motor 60 percent, gears 80 percent",
+      "o": "battery to 95, motor to 70, or gears to 90, all for the same price",
+      "a": "now 43.2 percent; battery 45.6; motor 50.4; gears 48.6: the motor"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{c} | you have money for one change",
+   "ask": "reckon the whole chain as it is | reckon each change: {o} | which one brings most for the money? | is there a way to need less in the first place? | compare: {a} | write your advice in three sentences, with numbers",
+   "watch": [
+    {
+     "see": "you always take the weakest step",
+     "means": "it is a good first guess, no law",
+     "next": "reckon all changes; price and limits count, too"
+    },
+    {
+     "see": "you count points instead of the whole",
+     "means": "five points are not worth the same everywhere",
+     "next": "multiply the whole chain again"
+    },
+    {
+     "see": "you forget to ask whether the energy is needed",
+     "means": "not using it saves all of it",
+     "next": "what could be switched off?"
+    }
+   ],
+   "safety": "paper only; nothing is switched off, opened or changed in a real house"
+  }
+ ],
+ "lines": {
+  "num.i1": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i1.why": "0.8 × 0.5",
+  "num.i2": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i2.why": "0.9 × 0.9",
+  "num.i3": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i3.why": "0.8 × 0.5 × 0.9",
+  "num.i4": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i4.why": "0.9 × 0.4 × 0.95 = 0.342",
+  "num.i5": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i5.why": "half of a half of a half",
+  "num.i6": "What is the efficiency of the whole chain? Tap one. Then tap the check mark.",
+  "num.i6.why": "the second step loses nothing",
+  "num.i7": "How efficient is it as a lamp? Tap one. Then tap the check mark.",
+  "num.i7.why": "4 ÷ 10",
+  "num.i8": "How efficient is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "170 ÷ 200",
+  "num.i9": "How many joules of work come out? Tap one. Then tap the check mark.",
+  "num.i9.why": "0.8 × 500",
+  "num.i10": "How many joules become warmth? Tap one. Then tap the check mark.",
+  "num.i10.why": "500 − 400",
+  "num.i11": "How much must go in? Tap one. Then tap the check mark.",
+  "num.i11.why": "300 ÷ 0.6",
+  "num.i12": "How many units reach the wheels? Tap one. Then tap the check mark.",
+  "num.i12.why": "30 × 0.9",
+  "num.i13": "How much of 100 units comes out of the battery? Tap one. Then tap the check mark.",
+  "num.i13.why": "0.85 × 0.90",
+  "num.i14": "How much of the fuel's energy warms the room? Tap one. Then tap the check mark.",
+  "num.i14.why": "0.4 × 0.95 × 1",
+  "num.i15": "What is the whole plant's efficiency? Tap one. Then tap the check mark.",
+  "num.i15.why": "0.88 × 0.42 × 0.97 = 0.359",
+  "num.i16": "Which one helps the whole most? Tap one. Then tap the check mark.",
+  "num.i16.why": "55 ÷ 50 is the largest gain",
+  "num.i17": "What is the new whole? Tap one. Then tap the check mark.",
+  "num.i17.why": "0.8 × 0.55 × 0.9",
+  "num.i18": "What is the new whole? Tap one. Then tap the check mark.",
+  "num.i18.why": "0.8 × 0.5 × 0.95",
+  "num.i19": "What do you improve? Tap one. Then tap the check mark.",
+  "num.i19.why": "90 ÷ 60 = 1.5 against 45 ÷ 40 = 1.125",
+  "num.i20": "Where do the other 2 come from? Tap one. Then tap the check mark.",
+  "num.i20.why": "it moves heat that is there already",
+  "num.i21": "How many units of heat for 100 units of fuel? Tap one. Then tap the check mark.",
+  "num.i21.why": "40 × 3; the rest comes from outside air",
+  "num.i22": "Where are the other 10? Tap one. Then tap the check mark.",
+  "num.i22.why": "energy does not vanish",
+  "num.i23": "Where are those 25 units now? Tap one. Then tap the check mark.",
+  "num.i23.why": "all of it ends as warmth",
+  "num.i24": "What is the whole? Tap one. Then tap the check mark.",
+  "num.i24.why": "0.95 × 0.9 × 0.3 = 0.257",
+  "num.i25": "What does the other one have? Tap one. Then tap the check mark.",
+  "num.i25.why": "0.36 ÷ 0.9",
+  "num.i26": "What saves most? Tap one. Then tap the check mark.",
+  "num.i26.why": "what is not needed saves all of its energy",
+  "num.i27": "Which uses less fuel for the same heat? Tap one. Then tap the check mark.",
+  "num.i27.why": "A needs 250 units of fuel for 100 of heat, B about 111",
+  "num.i28": "How many joules a second become warmth at once? Tap one. Then tap the check mark.",
+  "num.i28.why": "40 − 12",
+  "num.i29": "What is true? Tap one. Then tap the check mark.",
+  "num.i29.why": "more useful energy than went in is impossible",
+  "num.i30": "What do you get, about? Tap one. Then tap the check mark.",
+  "num.i30.why": "0.92 × 0.7",
+  "pos": "Is this claim possible? Tap one. Then tap the check mark.",
+  "pos.p": "useful energy and warmth together equal the energy that goes in",
+  "pos.i": "more energy comes out than goes in, or some vanishes",
+  "pos.h": "the machine takes extra heat from another place",
+  "pos.r1": "90 + 10 = 100",
+  "pos.r2": "8 + 12 = 20",
+  "pos.r3": "0.9 × 0.8",
+  "pos.r4": "here warmth is what is wanted",
+  "pos.r5": "nothing vanished",
+  "pos.r6": "65 percent",
+  "pos.r7": "20 percent",
+  "pos.r8": "96 percent",
+  "pos.r9": "15 J became warmth",
+  "pos.r10": "0.9 × 0.9 × 0.9 = 0.729",
+  "pos.r11": "10 J from nowhere",
+  "pos.r12": "each round loses some",
+  "pos.r13": "12 J have to be somewhere",
+  "pos.r14": "a chain is never better than its weakest step",
+  "pos.r15": "gears make no energy",
+  "pos.r16": "it cannot be better than 50",
+  "pos.r17": "nothing goes in",
+  "pos.r18": "15 J too many",
+  "pos.r19": "200 J too many",
+  "pos.r20": "120 J out of 100",
+  "pos.r21": "2 kWh come from outside",
+  "pos.r22": "250 J came out of the food",
+  "pos.r23": "heat goes along, it is not made",
+  "pos.r24": "it uses the same warmth again",
+  "pos.r25": "the air in the cellar gets cooler",
+  "pos.r26": "it adds the heat from inside the box",
+  "pos.r27": "4 kWh are taken from the air",
+  "pos.r28": "5 units arrive indoors",
+  "pos.r29": "heat from below the ice",
+  "pos.r30": "cold air has heat in it, too, though less can be moved"
+ },
+ "jobs": {
+  "number": "step-by-step",
+  "find the error": "can-that-be",
+  "new place": "where-would-you-put-the-money"
+ },
+ "left_out": {
+  "saving at home with money": "energy-efficiency-improvements",
+  "forms of energy and first chains": "energy-conversion",
+  "why a heat engine has a limit": "later, in physics"
+ },
+ "sources": [
+  "https://www.energy.gov/node/4844725",
+  "https://www.fueleconomy.gov/feg/atv.shtml (summary only, the page refused twice)"
+ ]
+}

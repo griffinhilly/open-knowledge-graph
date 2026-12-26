@@ -23,61 +23,89 @@ status: validated
 # Source Integration Strategies
 
 ## Core Idea
-Source integration involves strategic choices about when to quote (preserving exact wording or voice), when to paraphrase (clarifying or shortening), and when to summarize (capturing main ideas). Effective integration smoothly introduces sources, frames them contextually, explains their relevance, and analyzes their significance rather than letting them stand alone.
+There are three ways to bring a source into your text: quote it, paraphrase it or sum it up. Quote when the exact words matter, paraphrase when the details matter, and sum up when the main point is enough. Say who is speaking and why this person. After that, say what it does for your point. Name the source each time.
 
 ## How It's Best Learned
-Study published academic writing to observe how professional writers integrate sources. Practice rewriting the same passage as a quote, paraphrase, and summary, then choose based on rhetorical purpose. Get feedback on whether your source integration feels natural and clarifies your argument.
+1. Write your own sentence first: what do you want to show?
+2. Ask what the reader needs from the source: the wording, the details or the main point.
+3. Choose: quote, paraphrase or sum up.
+4. At the first mention, say who is speaking and why this person knows.
+5. Keep quotations short: only the words that you cannot replace.
+6. Add in your own words what it does for your point.
+7. Read your text without the sources. Is a line of thought left?
+
+If you are stuck, tell somebody, or yourself, “I need this source because …”
 
 ## Common Misconceptions
-- Quoting is most prestigious and shows more work; the best integration technique depends on rhetorical purpose.
-- Every source should be quoted verbatim for accuracy; paraphrasing can often be more accurate by clarifying meaning.
-- Source integration is purely mechanical; it's a rhetorical choice that shapes how readers understand your argument.
+- “The more quotations, the better the paper.” They should support your thoughts, not take their place.
+- “They say it better than I do, so I quote.” Quote if the wording matters; otherwise your readers want to hear you.
+- “A quotation speaks for itself.” The reader may see something else in it; say what you see.
+- “Only quotations need a source.” Paraphrase and summary need one, too.
+- “‘The famous Ms. X’ is a good introduction.” Say what she did or saw; praise cannot be checked.
 
 ## Questions
 
 ```yaml
-- question: "You're writing an essay arguing that a politician's word choice reveals evasive intent. Which integration mode is most appropriate?"
+- question: "When is it best to quote?"
   type: multiple-choice
   options:
-    - "Paraphrase — you want the idea without the original wording"
-    - "Summary — condensing the statement captures the essential point"
-    - "Direct quotation — the exact wording is itself the evidence"
-    - "Any mode — all three would serve equally well here"
-  answer: 2
-  explanation: "When the exact wording is the evidence — as with a politician's deliberate language — direct quotation is the only mode that preserves what you're arguing about. Paraphrase would replace the very thing you're analyzing. This is the clearest case for quoting: not because quoting is more prestigious, but because wording is the point."
-
-- question: "A research essay consists mostly of block quotations connected by short transitions. What is the primary problem?"
-  type: multiple-choice
-  options:
-    - "The sources haven't been cited in the correct format"
-    - "The writer's own thinking has disappeared behind other people's voices"
-    - "Block quotations are never appropriate in academic writing"
-    - "The quotations should have been paraphrased instead"
+    - "When the passage is long and hard to follow"
+    - "When the exact wording matters for your point"
+    - "When you have nothing to say on it yourself"
+    - "When only the main result is of interest"
   answer: 1
-  explanation: "Over-quoting is the most common integration failure in undergraduate writing. When quotations dominate, the writer's argument and analysis disappear — the essay becomes a patchwork of other people's sentences with thin connective tissue. Sources exist to support the writer's thinking, not replace it. More quotations do not mean more scholarly rigor; they often signal less."
+  explanation: "If your argument hangs on a word such as “may,” the reader has to see it. A hard passage is better explained in your own words."
 
-- question: "Paraphrasing a source can sometimes be more accurate than quoting it directly."
+- question: "Claim: “The harbor froze in 1929.” Which introduction of the source helps most?"
+  type: multiple-choice
+  options:
+    - "Ona Berg, a tall woman with a fine voice, …"
+    - "Ona Berg, who worked on the pier that winter, …"
+    - "The great and unforgettable Ona Berg …"
+    - "Ona Berg, whose books have sold very well, …"
+  answer: 1
+  explanation: "Work on the pier that winter is why Berg can speak about the ice. The others tell something that has nothing to do with it, or only praise."
+
+- question: "If you put a passage into your own words, you still have to name the source."
   type: true-false
   answer: true
-  explanation: "True. A precise restatement can clarify or focus a complex passage in ways the original didn't — cutting tangential language and sharpening the idea you actually need. A good paraphrase, written from genuine understanding, can represent a source's core meaning more accurately than a verbatim excerpt that includes irrelevant material."
+  explanation: "The words are yours, but the facts or thoughts are not. The reader should be able to look them up."
 
-- question: "Direct quotation is the most prestigious integration technique because it shows the student engaged closely with the original text."
+- question: "A quotation makes its point by itself, so you need not add anything."
   type: true-false
   answer: false
-  explanation: "False. This is the most common misconception about source integration. The best technique depends entirely on rhetorical purpose. Quoting when the exact wording doesn't matter weakens an essay by suspending the writer's voice unnecessarily. Paraphrase and summary require the writer to deeply understand and restate an idea, which often demonstrates more genuine engagement than copying sentences."
+  explanation: "You know why you chose it. The reader does not. Say in your own words what it does for your point."
 
-- question: "After including a quotation or paraphrase, why is explanation always required — why can't the source speak for itself?"
+- question: "Why should your own voice carry the text and not the sources?"
   type: short-answer
-  answer: "Because the reader cannot see why a particular passage supports your specific argument unless you tell them. The connection between evidence and claim must be made explicit by the writer."
-  explanation: "The introduce-integrate-explain pattern exists because a quotation is evidence, not argument. Without explanation, the source sits in the essay like evidence sealed in a box — the reader must guess at its relevance. The writer's job is to tell the reader exactly how this source supports this specific claim. A quotation that 'speaks for itself' is a quotation that isn't doing analytical work."
+  answer: "Because the reader wants to know what you are showing. The sources support it, but only you can say how they belong together."
+  explanation: "A test: cover all quotations and paraphrases. If a line of thought is left, the text is yours. If only bits are left, the sources have taken over."
 ```
 
 ## Explainer
 
-You already know how to find and evaluate sources, and you know the basic mechanics of quotation. Source integration is the art of what happens in between — the choices about how to bring a source into your own argument so that the result sounds like your thinking, not a patchwork of other people's sentences. The central principle is that every source exists in your essay to support your argument; your job is to make that support visible and meaningful to the reader.
+You have found a good source. Now it has to get into your text.
 
-The three integration modes — **quoting**, **paraphrasing**, and **summarizing** — are not interchangeable, and choosing among them is a rhetorical decision. Quote when the exact wording is the point: when a writer's phrasing is itself evidence (a politician's careful word choice, a novelist's distinctive style, a philosopher's technical definition). Quote sparingly, because quotations suspend your voice and hand it over to someone else. Over-quoting is the most common integration failure in undergraduate writing — the essay becomes a series of quotes with thin connective tissue, and the writer's own thinking disappears.
+Here is a made-up example. Your point is: “The night train was not a quiet one.” Your source is Nils Wick, a conductor for eleven years, who wrote in his notes:
+“The windows sang, the stove coughed, and at every stop a crate of hens came aboard.”
 
-**Paraphrase** when the idea matters but the exact wording doesn't — you want the content but in language that flows with your own prose style and perhaps with a sharper focus than the original. Effective paraphrase is not near-quotation with a few words swapped; it's a genuine restatement from understanding. A good test: close the source and write the idea from memory. If you can't, you don't yet understand it well enough to paraphrase it. **Summary** goes further, condensing an entire argument or section into a few sentences. You use summary to establish what a source argues before engaging or disputing it, or when a body of research converges on a shared conclusion.
+Way 1 is to quote:
+“The windows sang,” writes Nils Wick, who was a conductor for eleven years.
 
-Whatever mode you choose, the mechanics of integration follow a consistent pattern: **introduce** the source (signal phrase that names the author and, often, their authority), **integrate** the passage, then **explain** — always explain. The quotation or paraphrase does not speak for itself; you must tell the reader exactly how this source supports your specific claim. Without explanation, the source sits in your essay like evidence sealed in a box. With explanation, you've made an argument.
+Way 2 is to paraphrase:
+Nils Wick, a conductor for eleven years, reports that the windows and the stove were noisy and that hens came aboard at every stop.
+
+Way 3 is to sum up:
+A former conductor describes a train full of noise.
+
+Which one? Three short words, “The windows sang,” do more here than any description. The stove and the hens can follow in your own words:
+
+“The windows sang,” writes Nils Wick, who was a conductor for eleven years. The stove was noisy too, and crates of hens came aboard at every stop (Wick 8).
+
+Who is speaking? “A conductor for eleven years” tells why he can know. “The famous Nils Wick” would tell nothing.
+
+Then add your own sentence: “The posters of sleeping travelers do not show that.”
+
+Quote when you want to look at the words, or when all hangs on one word. Otherwise your own words are better.
+
+Here is one test for the whole text. Cover what comes from sources. Is a line of thought left?

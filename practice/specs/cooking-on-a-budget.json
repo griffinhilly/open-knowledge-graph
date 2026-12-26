@@ -1,0 +1,937 @@
+{
+ "topic": "cooking-on-a-budget",
+ "learner": "self",
+ "understand": {
+  "por": "what counts is the price of a portion that gets eaten",
+  "base": "cheap basics: dry beans, lentils, rice, oats, potatoes, cabbage, carrots, onions, eggs, canned tomatoes, frozen vegetables",
+  "bulk": "a large pack is cheap only if all of it is eaten before it spoils",
+  "base2": "one pot can become several dinners, if each one is made in another way",
+  "time": "cooked beans and other leftovers: 3 to 4 days in the refrigerator; what is for later goes into the freezer on the first day; rice: into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day, heat it once, steaming all through",
+  "work": "cheap can cost time, gas or electricity; not everybody has a big freezer or an oven",
+  "normal": "many families plan with little money; that is normal and nobody’s fault",
+  "cook": "a grown-up does the hot part and sharp blades",
+  "kid": "raw kidney beans: a grown-up soaks them for at least 5 hours, throws the water out and boils them in fresh water for at least 30 minutes; no slow cooker for raw ones; canned ones are cooked already"
+ },
+ "can": {
+  "cost": {
+   "claim": "transfer",
+   "does": "works out the price of a portion that gets eaten"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "judges whether a plan saves money in the end"
+  },
+  "price": {
+   "claim": "produce",
+   "does": "prices a recipe and makes it cheaper without making it smaller"
+  },
+  "pot": {
+   "claim": "transfer",
+   "does": "plans three dinners from one base within the safe days"
+  }
+ },
+ "errors": {
+  "stops-at-the-total": {
+   "looks": "stops at the price of the whole, or at a sum on the way",
+   "suggests": "it is a number from the sign",
+   "next": "for how many portions is it?"
+  },
+  "leaves-something-out": {
+   "looks": "leaves out one ingredient",
+   "suggests": "two of them are quickly added",
+   "next": "count: how many prices stand there?"
+  },
+  "forgets-the-waste": {
+   "looks": "divides by all that was bought",
+   "suggests": "that is right as long as nothing spoils",
+   "next": "how much was eaten in the end?"
+  },
+  "too-few-portions": {
+   "looks": "divides by too few portions",
+   "suggests": "the sum of the prices is right",
+   "next": "for how many is the pot?"
+  },
+  "adds-the-waste": {
+   "looks": "divides by more than was bought",
+   "suggests": "the spoiled ones were added, not taken away",
+   "next": "are more eaten, or fewer?"
+  },
+  "trusts-the-large-pack": {
+   "looks": "takes the large pack without a sum",
+   "suggests": "it often is the cheaper one",
+   "next": "divide both by their portions"
+  },
+  "calls-it-equal": {
+   "looks": "takes both for equal",
+   "suggests": "the numbers look alike",
+   "next": "do both sums, to the cent"
+  },
+  "plan-as-y": {
+   "looks": "thinks that it saves",
+   "suggests": "the price is lower, or it sounds thrifty",
+   "next": "is all of it eaten in time, and safely?"
+  },
+  "plan-as-n": {
+   "looks": "thinks that it costs more",
+   "suggests": "the first bill is higher",
+   "next": "what does one portion cost over the whole time?"
+  },
+  "plan-as-q": {
+   "looks": "thinks that a number is missing",
+   "suggests": "something could always go wrong",
+   "next": "which number would decide, and is it really not there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-a-portion-cost",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cost",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A tray of dinner for 6 portions: potatoes $2.00, oil and spices 40 cents, onions 60 cents.\nWhat does one portion cost?",
+      "a": "50 cents",
+      "no": {
+       "$3.00": "stops-at-the-total",
+       "40 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A tray of dinner for 5 portions: oil and spices 40 cents, cabbage $1.80, onions 60 cents.\nWhat does one portion cost?",
+      "a": "56 cents",
+      "no": {
+       "$2.80": "stops-at-the-total",
+       "93 cents": "too-few-portions"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pot of dinner for 5 portions: onions 60 cents, oil and spices 40 cents, tomatoes $1.10.\nWhat does one portion cost?",
+      "a": "42 cents",
+      "no": {
+       "$2.10": "stops-at-the-total",
+       "20 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pot of dinner for 5 portions: tomatoes $1.10, cabbage $1.80, potatoes $2.00.\nWhat does one portion cost?",
+      "a": "98 cents",
+      "no": {
+       "$4.90": "stops-at-the-total",
+       "$1.63": "too-few-portions"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pan of dinner for 4 portions: onions 60 cents, oil and spices 40 cents, noodles $1.20.\nWhat does one portion cost?",
+      "a": "55 cents",
+      "no": {
+       "$2.20": "stops-at-the-total",
+       "25 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A pot of dinner for 4 portions: carrots 90 cents, lentils $1.60, tomatoes $1.10.\nWhat does one portion cost?",
+      "a": "90 cents",
+      "no": {
+       "$3.60": "stops-at-the-total",
+       "$1.80": "too-few-portions"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A pot of dinner for 5 portions: carrots 90 cents, lentils $1.60, noodles $1.20.\nWhat does one portion cost?",
+      "a": "74 cents",
+      "no": {
+       "$3.70": "stops-at-the-total",
+       "50 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A pot of dinner for 4 portions: oil and spices 40 cents, potatoes $2.00, lentils $1.60.\nWhat does one portion cost?",
+      "a": "$1.00",
+      "no": {
+       "$4.00": "stops-at-the-total",
+       "$2.00": "too-few-portions"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pan of dinner for 8 portions: lentils $1.60, oil and spices 40 cents, potatoes $2.00.\nWhat does one portion cost?",
+      "a": "50 cents",
+      "no": {
+       "$4.00": "stops-at-the-total",
+       "25 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A tray of dinner for 8 portions: beans $1.50, oil and spices 40 cents, carrots 90 cents.\nWhat does one portion cost?",
+      "a": "35 cents",
+      "no": {
+       "$2.80": "stops-at-the-total",
+       "47 cents": "too-few-portions"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pot of dinner for 5 portions: carrots 90 cents, noodles $1.20, beans $1.50.\nWhat does one portion cost?",
+      "a": "72 cents",
+      "no": {
+       "$3.60": "stops-at-the-total",
+       "42 cents": "leaves-something-out"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You pay $7.20 for 8 cups of yogurt. 2 of them spoil before anybody eats them.\nWhat did each cup that was eaten cost?",
+      "a": "$1.20",
+      "no": {
+       "90 cents": "forgets-the-waste",
+       "72 cents": "adds-the-waste"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You pay $7.20 for 6 pounds of carrots. 1 of them spoils before anybody eats it.\nWhat did each pound that was eaten cost?",
+      "a": "$1.44",
+      "no": {
+       "$1.20": "forgets-the-waste",
+       "$6.00": "stops-at-the-total"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You pay $7.20 for 20 pounds of apples. 4 of them spoil before anybody eats them.\nWhat did each pound that was eaten cost?",
+      "a": "45 cents",
+      "no": {
+       "36 cents": "forgets-the-waste",
+       "30 cents": "adds-the-waste"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You pay $7.20 for 10 lemons. 2 of them spoil before anybody eats them.\nWhat did each lemon that was eaten cost?",
+      "a": "90 cents",
+      "no": {
+       "72 cents": "forgets-the-waste",
+       "$5.76": "stops-at-the-total"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You pay $4.80 for 10 bags of spinach. 2 of them spoil before anybody eats them.\nWhat did each bag that was eaten cost?",
+      "a": "60 cents",
+      "no": {
+       "48 cents": "forgets-the-waste",
+       "40 cents": "adds-the-waste"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You pay $6.00 for 12 pounds of rice. 2 of them spoil before anybody eats them.\nWhat did each pound that was eaten cost?",
+      "a": "60 cents",
+      "no": {
+       "50 cents": "forgets-the-waste",
+       "$5.00": "stops-at-the-total"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You pay $7.20 for 12 pounds of apples. 4 of them spoil before anybody eats them.\nWhat did each pound that was eaten cost?",
+      "a": "90 cents",
+      "no": {
+       "60 cents": "forgets-the-waste",
+       "45 cents": "adds-the-waste"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You pay $4.80 for 10 cups of yogurt. 4 of them spoil before anybody eats them.\nWhat did each cup that was eaten cost?",
+      "a": "80 cents",
+      "no": {
+       "48 cents": "forgets-the-waste",
+       "$2.88": "stops-at-the-total"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You pay $4.80 for 10 pounds of potatoes. 2 of them spoil before anybody eats them.\nWhat did each pound that was eaten cost?",
+      "a": "60 cents",
+      "no": {
+       "48 cents": "forgets-the-waste",
+       "40 cents": "adds-the-waste"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You pay $2.40 for 10 pounds of carrots. 4 of them spoil before anybody eats them.\nWhat did each pound that was eaten cost?",
+      "a": "40 cents",
+      "no": {
+       "24 cents": "forgets-the-waste",
+       "$1.44": "stops-at-the-total"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A box of cut cauliflower for $3.40 makes 2 portions. A whole head of cauliflower for $8.40 makes 6 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the whole head of cauliflower",
+      "no": {
+       "the box of cut cauliflower": "stops-at-the-total",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A can of beans for $3.30 makes 3 portions. A bag of dry beans for $8.40 makes 6 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the can of beans",
+      "no": {
+       "the bag of dry beans": "trusts-the-large-pack",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A block of cheese for $4.80 makes 8 portions. A pack of grated cheese for $1.50 makes 2 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the block of cheese",
+      "no": {
+       "the pack of grated cheese": "stops-at-the-total",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A large sack of oats for $8.80 makes 8 portions. A small box of oats for $2.20 makes 2 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "neither, both cost the same",
+      "no": {
+       "the small box of oats": "stops-at-the-total",
+       "the large sack of oats": "trusts-the-large-pack"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A big tub of yogurt for $10.40 makes 8 portions. A pack of single cups of yogurt for $5.10 makes 3 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the big tub of yogurt",
+      "no": {
+       "the pack of single cups of yogurt": "stops-at-the-total",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A whole cabbage for $5.40 makes 6 portions. A bag of cut cabbage for $2.25 makes 3 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the bag of cut cabbage",
+      "no": {
+       "the whole cabbage": "trusts-the-large-pack",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A large bag of rice for $3.60 makes 4 portions. A box of rice in small bags for $2.20 makes 2 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the large bag of rice",
+      "no": {
+       "the box of rice in small bags": "stops-at-the-total",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A small bag of frozen peas for $1.00 makes 2 portions. A big bag of frozen peas for $4.80 makes 8 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the small bag of frozen peas",
+      "no": {
+       "the big bag of frozen peas": "trusts-the-large-pack",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A whole head of cauliflower for $4.80 makes 6 portions. A box of cut cauliflower for $3.30 makes 3 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the whole head of cauliflower",
+      "no": {
+       "the box of cut cauliflower": "stops-at-the-total",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A bag of dry beans for $2.50 makes 5 portions. A can of beans for $1.00 makes 2 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "neither, both cost the same",
+      "no": {
+       "the can of beans": "stops-at-the-total",
+       "the bag of dry beans": "trusts-the-large-pack"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A block of cheese for $5.40 makes 6 portions. A pack of grated cheese for $1.50 makes 2 portions.\nAll of it gets eaten. Which one costs less for a portion?",
+      "a": "the pack of grated cheese",
+      "no": {
+       "the block of cheese": "trusts-the-large-pack",
+       "neither, both cost the same": "calls-it-equal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cheap-in-the-end",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "groups": {
+     "y": "It saves",
+     "n": "It costs more in the end",
+     "q": "One cannot tell yet"
+    },
+    "items": [
+     {
+      "t": "Last month half of the lentil soup spoiled. This time that half goes into the freezer the same evening and gets eaten later.",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Cabbage costs 60 cents a pound this week, broccoli $2.40. The slaw works with either, so you take cabbage.",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Dry beans instead of cans: $2 for 6 cups cooked against $1.20 for less than 2 cups.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The bread is two days old and half the price; it becomes toast tomorrow.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Two families share a sack of 20 pounds of potatoes, cheaper by the pound; both eat them up in three weeks.",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The list has six dinners’ worth of things, and three dinners use the same head of celery.",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Frozen peas at the price of fresh ones, and some of the fresh ones go bad each time. You take out only what you need.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The store’s own oats cost $2.10, the famous ones $3.90, same weight, and at home nobody tastes a difference.",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Before shopping, somebody looks into the cupboard and finds two cans of tomatoes.",
+      "g": "y",
+      "w": "y9",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Carrot peel, onion ends and celery leaves, washed, are kept frozen for the broth that you used to buy.",
+      "g": "y",
+      "w": "y10",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The recipe wants a spice for $6; you leave it out and use the cumin that is there.",
+      "g": "y",
+      "w": "y11",
+      "e": {
+       "n": "plan-as-n",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Forty pounds of bananas at half price for two people, to eat this week. Nothing is frozen.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Three packs of yogurt “because they are on sale”; they expire tomorrow, and one pack is what gets eaten.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "A bunch of parsley for one spoonful; the rest wilts, as every time.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "A bus ride for $5 to a store where the list is $2 cheaper.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Single cups of oats for 90 cents each instead of a bag that gives 20 portions for $4, and the bag would be used up.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Cooked rice was left out overnight “so as not to waste gas,” and now it has to go.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The third jar of mustard is bought because nobody looked in the cupboard.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "A machine for $80 that makes one kind of noodle, used once.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "A pot of soup for eight days; from day five on, it goes into the bin.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Coupons for things that nobody at home eats.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "Ready-cut melon at $6 a pound; the whole one is $1 a pound and would be eaten up.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "y": "plan-as-y",
+       "q": "plan-as-q"
+      }
+     },
+     {
+      "t": "The large bottle of oil is $7.",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "Eggs are cheaper at the market.",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "“Family pack: save 20%!”",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "The new recipe makes a lot.",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "A chest freezer would let the family buy more at once.",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "They want to bake their own bread from now on.",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "Soup from the can or homemade soup?",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "A garden bed for tomatoes instead of buying them.",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "The meat costs $9, the beans cost $3.",
+      "g": "q",
+      "w": "q9",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "The neighbor says that the other store is cheaper.",
+      "g": "q",
+      "w": "q10",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     },
+     {
+      "t": "A box of vegetables comes to the door each week for $15.",
+      "g": "q",
+      "w": "q11",
+      "e": {
+       "y": "plan-as-y",
+       "n": "plan-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "price-the-pot",
+   "can": "price",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "noodles with tomato sauce: noodles $1.50, two cans of tomatoes $2.40, onion 30 cents, cheese $3.00, fresh basil $2.40; 6 portions",
+      "t": "$9.60 in all, $1.60 a portion",
+      "i": "half the cheese and dried herbs from the shelf: $5.70, 95 cents a portion",
+      "a": "wheat, milk"
+     },
+     {
+      "r": "bean chili: three cans of beans $3.60, two cans of tomatoes $2.40, two bell peppers $3.00, onions 60 cents, corn $1.20; 8 portions",
+      "t": "$10.80 in all, $1.35 a portion",
+      "i": "dry beans at $1.60 and carrots at 60 cents in place of the peppers: $6.40, 80 cents a portion",
+      "a": "read the cans; corn chips or cheese beside it"
+     },
+     {
+      "r": "fried rice with vegetables: rice 80 cents, frozen peas $1.60, four eggs $1.20, a small bottle of sesame oil $4.00, carrots 40 cents; 5 portions",
+      "t": "$8.00 in all, $1.60 a portion",
+      "i": "the oil from the shelf: $4.00, 80 cents a portion",
+      "a": "eggs, sesame; soy sauce has soy and often wheat"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a store flyer if there is one",
+   "setup": "a recipe with invented prices: {r}",
+   "ask": "add up the prices and divide by the portions; compare: {t} | mark the most expensive ingredient; what is its job in the dish? | find two changes that keep the number of portions and the taste you want; write old and new price | work out the new portion; one possible way: {i} | what does the cheaper way cost in time or work? | ask about allergies before you change anything; in this dish: {a} | check three marks: all prices are in the sum; the portions stayed the same; each change does the job of what it replaced | if it is really cooked: a grown-up does the hot part and sharp blades",
+   "watch": [
+    {
+     "see": "your cheaper way has fewer portions",
+     "means": "then the pot shrank, not the price",
+     "next": "go back to the same number"
+    },
+    {
+     "see": "you crossed out what gives the taste",
+     "means": "cheap and dull is not the goal",
+     "next": "which cheap thing brings salt, sour or smoke?"
+    },
+    {
+     "see": "your prices are different at your store",
+     "means": "of course",
+     "next": "take the flyer and work it out anew"
+    },
+    {
+     "see": "somebody at home does not want to talk about money",
+     "means": "that is their right",
+     "next": "use only the invented prices"
+    }
+   ],
+   "safety": "on paper; if it is cooked, a grown-up is at the stove and does sharp blades; raw kidney beans: soaked for at least 5 hours by a grown-up, water thrown out, boiled in fresh water for at least 30 minutes, never raw into a slow cooker; rice: into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day, heat it once, steaming all through; other leftovers out for at most 2 hours, 1 above 90°F, 3 to 4 days in the refrigerator, heated to 165°F (74°C)"
+  },
+  {
+   "id": "one-pot-three-evenings",
+   "can": "pot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "6 cups of cooked beans (1 pound dry)",
+      "k": "Sunday soup; Tuesday tacos; two cups frozen on Sunday for a bowl on Friday"
+     },
+     {
+      "b": "a large tray of roasted vegetables",
+      "k": "Sunday with noodles; Tuesday in an omelet, eggs cooked firm; the rest frozen on Sunday for a soup"
+     },
+     {
+      "b": "a big pot of tomato sauce",
+      "k": "Monday noodles; Wednesday with beans as a stew; two cups frozen on Monday for a pizza"
+     },
+     {
+      "b": "a pot of cooked lentils",
+      "k": "Sunday curry; Wednesday salad with vinegar and carrots; the rest frozen on Sunday for patties"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the base, cooked by a grown-up: {b}",
+   "ask": "draw seven boxes, one for each day; write the day of cooking into the first one | cooked food keeps 3 to 4 days in the refrigerator; draw a line after the fourth day | write three dinners that taste different: change the spices, what goes with it, or hot and cold | what is eaten behind the line goes into the freezer on the first day; mark it | if rice goes with it, cook it on the day; it keeps for one day only | one possible plan: {k} | write beside each dinner who might not be able to eat it, for example because of milk, eggs, wheat, sesame or nuts, and what else could go in | check three marks: nothing stands in the refrigerator past day four; the three dinners differ in two things each; the base is used up",
+   "watch": [
+    {
+     "see": "three times the same dish",
+     "means": "change the spice first",
+     "next": "lime and cumin, or vinegar and mustard, or curry"
+    },
+    {
+     "see": "something stands there on day six",
+     "means": "it was planned from the refrigerator",
+     "next": "freeze it on day one or eat it sooner"
+    },
+    {
+     "see": "there is no freezer",
+     "means": "many homes have none, or a small one",
+     "next": "cook half the amount and plan two dinners"
+    },
+    {
+     "see": "the plan costs more than single dishes",
+     "means": "many new things for each dinner",
+     "next": "use what the other dinners need as well"
+    }
+   ],
+   "safety": "a grown-up cooks, cuts and heats; hot food into shallow boxes and into the refrigerator (40°F, 4°C or below) within 2 hours, 1 when it is hotter than 90°F; reheat leftovers to 165°F (74°C); frozen food thaws in the refrigerator, never on the counter; raw kidney beans: soaked for at least 5 hours, water thrown out, boiled in fresh water for at least 30 minutes, never raw into a slow cooker; rice: into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day, heat it once, steaming all through"
+  }
+ ],
+ "left_out": {
+  "price per ounce and signs in the store": "grocery-shopping-and-budgeting",
+  "the long Sunday and its jobs": "weekly-meal-prep-planning",
+  "what is healthy": "no judgment here"
+ },
+ "sources": [
+  "https://extension.umaine.edu/ (dry beans: 1 pound gives about 6 cups; 3 to 4 days in the refrigerator, freezer up to 6 months)",
+  "K-State extension on kidney beans: soak at least 5 hours, new water, boil at least 30 minutes, no slow cooker for raw ones",
+  "practice/SAFETY-FACTS.md (rice, leftovers, refrigerator)",
+  "all prices are ours and invented; sums by script"
+ ],
+ "lines": {
+  "cost.i1": "All prices are invented.",
+  "cost.i1.why": "$3.00 in all, divided by 6.",
+  "cost.i2": "All prices are invented.",
+  "cost.i2.why": "$2.80 in all, divided by 5.",
+  "cost.i3": "All prices are invented.",
+  "cost.i3.why": "$2.10 in all, divided by 5.",
+  "cost.i4": "All prices are invented.",
+  "cost.i4.why": "$4.90 in all, divided by 5.",
+  "cost.i5": "All prices are invented.",
+  "cost.i5.why": "$2.20 in all, divided by 4.",
+  "cost.i6": "All prices are invented.",
+  "cost.i6.why": "$3.60 in all, divided by 4.",
+  "cost.i7": "All prices are invented.",
+  "cost.i7.why": "$3.70 in all, divided by 5.",
+  "cost.i8": "All prices are invented.",
+  "cost.i8.why": "$4.00 in all, divided by 4.",
+  "cost.i9": "All prices are invented.",
+  "cost.i9.why": "$4.00 in all, divided by 8.",
+  "cost.i10": "All prices are invented.",
+  "cost.i10.why": "$2.80 in all, divided by 8.",
+  "cost.i11": "All prices are invented.",
+  "cost.i11.why": "$3.60 in all, divided by 5.",
+  "cost.i12": "All prices are invented.",
+  "cost.i12.why": "$7.20 ÷ 6, since only 6 were eaten.",
+  "cost.i13": "All prices are invented.",
+  "cost.i13.why": "$7.20 ÷ 5, since only 5 were eaten.",
+  "cost.i14": "All prices are invented.",
+  "cost.i14.why": "$7.20 ÷ 16, since only 16 were eaten.",
+  "cost.i15": "All prices are invented.",
+  "cost.i15.why": "$7.20 ÷ 8, since only 8 were eaten.",
+  "cost.i16": "All prices are invented.",
+  "cost.i16.why": "$4.80 ÷ 8, since only 8 were eaten.",
+  "cost.i17": "All prices are invented.",
+  "cost.i17.why": "$6.00 ÷ 10, since only 10 were eaten.",
+  "cost.i18": "All prices are invented.",
+  "cost.i18.why": "$7.20 ÷ 8, since only 8 were eaten.",
+  "cost.i19": "All prices are invented.",
+  "cost.i19.why": "$4.80 ÷ 6, since only 6 were eaten.",
+  "cost.i20": "All prices are invented.",
+  "cost.i20.why": "$4.80 ÷ 8, since only 8 were eaten.",
+  "cost.i21": "All prices are invented.",
+  "cost.i21.why": "$2.40 ÷ 6, since only 6 were eaten.",
+  "cost.i22": "All prices are invented.",
+  "cost.i22.why": "$8.40 ÷ 6 = $1.40; $3.40 ÷ 2 = $1.70.",
+  "cost.i23": "All prices are invented.",
+  "cost.i23.why": "$8.40 ÷ 6 = $1.40; $3.30 ÷ 3 = $1.10.",
+  "cost.i24": "All prices are invented.",
+  "cost.i24.why": "$4.80 ÷ 8 = 60 cents; $1.50 ÷ 2 = 75 cents.",
+  "cost.i25": "All prices are invented.",
+  "cost.i25.why": "$8.80 ÷ 8 = $1.10; $2.20 ÷ 2 = $1.10.",
+  "cost.i26": "All prices are invented.",
+  "cost.i26.why": "$10.40 ÷ 8 = $1.30; $5.10 ÷ 3 = $1.70.",
+  "cost.i27": "All prices are invented.",
+  "cost.i27.why": "$5.40 ÷ 6 = 90 cents; $2.25 ÷ 3 = 75 cents.",
+  "cost.i28": "All prices are invented.",
+  "cost.i28.why": "$3.60 ÷ 4 = 90 cents; $2.20 ÷ 2 = $1.10.",
+  "cost.i29": "All prices are invented.",
+  "cost.i29.why": "$4.80 ÷ 8 = 60 cents; $1.00 ÷ 2 = 50 cents.",
+  "cost.i30": "All prices are invented.",
+  "cost.i30.why": "$4.80 ÷ 6 = 80 cents; $3.30 ÷ 3 = $1.10.",
+  "cost.i31": "All prices are invented.",
+  "cost.i31.why": "$2.50 ÷ 5 = 50 cents; $1.00 ÷ 2 = 50 cents.",
+  "cost.i32": "All prices are invented.",
+  "cost.i32.why": "$5.40 ÷ 6 = 90 cents; $1.50 ÷ 2 = 75 cents.",
+  "plan": "Does this plan save money in the end?",
+  "plan.y": "less is paid for what gets eaten",
+  "plan.n": "something spoils, or is paid for without need",
+  "plan.q": "a number is missing",
+  "plan.y1": "Nothing that was paid for is thrown out.",
+  "plan.y2": "Same dish, a quarter of the price.",
+  "plan.y3": "A cup of the dry ones, cooked, costs about half as much.",
+  "plan.y4": "It is needed for toast anyway.",
+  "plan.y5": "The low price stays low, since all is eaten.",
+  "plan.y6": "The celery is used up.",
+  "plan.y7": "Nothing goes bad.",
+  "plan.y8": "Same use, less money.",
+  "plan.y9": "They need not be bought again.",
+  "plan.y10": "One buys less broth.",
+  "plan.y11": "Nothing is bought for one spoonful.",
+  "plan.n1": "Most of them will turn before they are eaten.",
+  "plan.n2": "Two packs are paid for nothing.",
+  "plan.n3": "The spoonful costs the whole bunch.",
+  "plan.n4": "$5 spent to save $2.",
+  "plan.n5": "90 cents against 20 cents.",
+  "plan.n6": "It is not safe anymore; it is paid for and thrown out.",
+  "plan.n7": "It was not needed.",
+  "plan.n8": "That one dinner cost $80 and more.",
+  "plan.n9": "Too much for the refrigerator’s 3 to 4 days, and none was frozen.",
+  "plan.n10": "Money off is still money spent.",
+  "plan.n11": "Even with the rind it costs far more.",
+  "plan.q1": "What does the small one cost, and how large are both?",
+  "plan.q2": "By how much, and what does the way there cost?",
+  "plan.q3": "Against which price, and will it all be eaten?",
+  "plan.q4": "For how many portions, and at what price?",
+  "plan.q5": "Its price, its power and what goes into it are not known.",
+  "plan.q6": "Flour, oven and the price of the bread they buy now would have to be compared.",
+  "plan.q7": "No prices and no portions are given.",
+  "plan.q8": "Soil, plants, water and the harvest are not known.",
+  "plan.q9": "For how many portions each?",
+  "plan.q10": "For which things, and by how much?",
+  "plan.q11": "How much is in it, and how much of it gets eaten?"
+ }
+}

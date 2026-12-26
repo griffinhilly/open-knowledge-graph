@@ -1,0 +1,201 @@
+{
+ "title": "The pentatonic scale",
+ "intro": "You are learning a scale with five different notes. You will build it from half steps and write tunes with it.",
+ "errors": {
+  "half-step-off": {
+   "means": "Your letter may be right, but the note is a half step off.",
+   "next": "Count from the note before it, one by one."
+  },
+  "takes-a-left-out-note": {
+   "means": "You may have taken a note that this scale leaves out, from the scale with seven notes.",
+   "next": "Count the step. Is it 2 or 3?"
+  },
+  "five-as-j": {
+   "means": "You may have taken it for major pentatonic because it has five notes, or starts like it.",
+   "next": "Count every step up to the note in parentheses."
+  },
+  "five-as-i": {
+   "means": "You may have taken it for minor pentatonic because it begins with a larger step or has a flat.",
+   "next": "Is the first step 3, and the next ones 2 and 2?"
+  },
+  "five-as-o": {
+   "means": "You may have taken it for another five-note scale because the letters look unusual.",
+   "next": "Count the steps. Do they give one of the two patterns?"
+  },
+  "five-as-n": {
+   "means": "You may have thought there are not five notes.",
+   "next": "Count the notes before the parentheses."
+  }
+ },
+ "tasks": {
+  "the-missing-fifth": {
+   "title": "The missing note",
+   "about": "This checks that you can add the missing note of a pentatonic scale."
+  },
+  "which-five": {
+   "title": "Which five?",
+   "about": "This checks that you can tell five-note scales apart by their steps."
+  },
+  "fold-away-two": {
+   "title": "Fold away two notes",
+   "materials": "a strip of paper with 13 even boxes and a pencil",
+   "setup": "Your scale: {n}\nSteps in half steps: {p}",
+   "say": "Write the root into the first box. Then fill in all 12 half steps, going on in a circle, with the root again at the end:\nC C♯ D D♯ E F F♯ G G♯ A A♯ B\nFrom the root, count the steps {p} and color the boxes you land on. The fifth step must land on the last box.\nCompare: {k}.\nWhich two notes of the seven-note scale are left out? {o}.\nStart at the second colored box and read around: same five notes, another home. Write its steps.\nExtra: the black keys of a piano alone give a pentatonic scale.\nCheck two marks: five colored boxes plus the last one, and the steps add up to 12.",
+   "watch": [
+    {
+     "see": "If you land beside the last box:",
+     "means": "A step was one too short or too long.",
+     "next": "Remember that the box you stand on does not count."
+    },
+    {
+     "see": "If your note has another name than in the answer:",
+     "means": "D♯ and E♭ are the same key on a piano.",
+     "next": "Count both as right here."
+    },
+    {
+     "see": "If the left-out notes are hard to find:",
+     "means": "You need the scale with seven notes for this.",
+     "next": "Ask which letters are missing."
+    },
+    {
+     "see": "If the new home sounds different:",
+     "means": "That is what a home note does.",
+     "next": "Sing it a little longer and come back to it."
+    }
+   ],
+   "safety": "Use scissors with blunt tips, or tear carefully. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  },
+  "five-notes-eight-beats": {
+   "title": "Five notes, eight beats",
+   "materials": "paper, a pencil, and your voice or any instrument",
+   "setup": "Your notes: {s}\nYour home note: {h}",
+   "say": "Write eight notes in a row, using each of the five at least once. Begin where you like and end on {h}.\nWrite a second line that is the same for four notes and then goes another way.\nSing or play it slowly. Without an instrument, sing it as “high, low, step, jump” and draw the line of the tune.\nSome say any mix of these notes sounds good. Try three wild jumps and judge for yourself.\nNow replace one note by one of these: {x}. What changes?\nCheck three marks: only the five notes are in both lines, both end on {h} and they begin alike and end differently.",
+   "watch": [
+    {
+     "see": "If it sounds like a song you know:",
+     "means": "Many songs use these notes.",
+     "next": "Change the rhythm or one turn."
+    },
+    {
+     "see": "If the ending hangs in the air:",
+     "means": "A note other than {h} came last.",
+     "next": "Go home by a step or a jump."
+    },
+    {
+     "see": "If the wild jumps do not please you:",
+     "means": "Then the saying is not true for you.",
+     "next": "Ask what you would change."
+    },
+    {
+     "see": "If the strange note sounds best of all:",
+     "means": "It stands out.",
+     "next": "Keep it. The tune is no longer pentatonic then, and that is fine."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ },
+ "lines": {
+  "miss.i1": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i1.why": "The scale is C D E G A. From G to A there are 2 half steps.",
+  "miss.i2": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i2.why": "The scale is E G A B D. From G to A there are 2 half steps.",
+  "miss.i3": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i3.why": "The scale is C D E G A. From C to D there are 2 half steps.",
+  "miss.i4": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i4.why": "The scale is D F G A C. From A to C there are 3 half steps.",
+  "miss.i5": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i5.why": "The scale is B C♯ D♯ F♯ G♯. From F♯ to G♯ there are 2 half steps.",
+  "miss.i6": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i6.why": "The scale is B D E F♯ A. From F♯ to A there are 3 half steps.",
+  "miss.i7": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i7.why": "The scale is B C♯ D♯ F♯ G♯. From D♯ to F♯ there are 3 half steps.",
+  "miss.i8": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i8.why": "The scale is C E♭ F G B♭. From G to B♭ there are 3 half steps.",
+  "miss.i9": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i9.why": "The scale is F G A C D. From C to D there are 2 half steps.",
+  "miss.i10": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i10.why": "The scale is D F G A C. From D to F there are 3 half steps.",
+  "miss.i11": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i11.why": "The scale is E F♯ G♯ B C♯. From E to F♯ there are 2 half steps.",
+  "miss.i12": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i12.why": "The scale is B D E F♯ A. From D to E there are 2 half steps.",
+  "miss.i13": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i13.why": "The scale is E♭ F G B♭ C. From F to G there are 2 half steps.",
+  "miss.i14": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i14.why": "The scale is C E♭ F G B♭. From C to E♭ there are 3 half steps.",
+  "miss.i15": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i15.why": "The scale is A B C♯ E F♯. From A to B there are 2 half steps.",
+  "miss.i16": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i16.why": "The scale is F A♭ B♭ C E♭. From C to E♭ there are 3 half steps.",
+  "miss.i17": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i17.why": "The scale is B♭ C D F G. From B♭ to C there are 2 half steps.",
+  "miss.i18": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i18.why": "The scale is D F G A C. From G to A there are 2 half steps.",
+  "miss.i19": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i19.why": "The scale is F G A C D. From A to C there are 3 half steps.",
+  "miss.i20": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i20.why": "The scale is A C D E G. From A to C there are 3 half steps.",
+  "miss.i21": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i21.why": "The scale is A♭ B♭ C E♭ F. From C to E♭ there are 3 half steps.",
+  "miss.i22": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i22.why": "The scale is G B♭ C D F. From D to F there are 3 half steps.",
+  "miss.i23": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i23.why": "The scale is D E F♯ A B. From F♯ to A there are 3 half steps.",
+  "miss.i24": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i24.why": "The scale is B♭ D♭ E♭ F A♭. From F to A♭ there are 3 half steps.",
+  "miss.i25": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i25.why": "The scale is B♭ C D F G. From C to D there are 2 half steps.",
+  "miss.i26": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i26.why": "The scale is G B♭ C D F. From B♭ to C there are 2 half steps.",
+  "miss.i27": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i27.why": "The scale is A♭ B♭ C E♭ F. From B♭ to C there are 2 half steps.",
+  "miss.i28": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i28.why": "The scale is F A♭ B♭ C E♭. From A♭ to B♭ there are 2 half steps.",
+  "miss.i29": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i29.why": "The scale is A♭ B♭ C E♭ F. From A♭ to B♭ there are 2 half steps.",
+  "miss.i30": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing? Tap one. Then tap the check mark.",
+  "miss.i30.why": "The scale is E G A B D. From A to B there are 2 half steps.",
+  "five": "The note in parentheses is the first one again. Major pentatonic: steps 2 2 3 2 3. Minor: 3 2 2 3 2. What is it? Tap one. Then tap the check mark.",
+  "five.j": "The steps are 2 2 3 2 3",
+  "five.i": "The steps are 3 2 2 3 2",
+  "five.o": "Five notes in another pattern",
+  "five.n": "More or fewer than five different notes",
+  "five.j1": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j2": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j3": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j4": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j5": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j6": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j7": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j8": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j9": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.i1": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i2": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i3": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i4": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i5": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i6": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i7": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i8": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i9": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.o1": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o2": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o3": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o4": "Five notes with the steps 2 1 4 1 4: neither of the two.",
+  "five.o5": "Five notes with the steps 2 1 4 1 4: neither of the two.",
+  "five.o6": "Five notes with the steps 2 3 2 2 3: neither of the two.",
+  "five.o7": "Five notes with the steps 2 3 2 2 3: neither of the two.",
+  "five.o8": "Five notes with the steps 4 1 2 4 1: neither of the two.",
+  "five.o9": "Five notes with the steps 4 1 2 4 1: neither of the two.",
+  "five.n1": "Count them: four different notes, for the last one is the first again.",
+  "five.n2": "Count them: four different notes, for the last one is the first again.",
+  "five.n3": "Count them: six different notes, for the last one is the first again.",
+  "five.n4": "Count them: seven different notes, for the last one is the first again.",
+  "five.n5": "Count them: six different notes, for the last one is the first again.",
+  "five.n6": "Count them: six different notes, for the last one is the first again.",
+  "five.n7": "Count them: seven different notes, for the last one is the first again.",
+  "five.n8": "Count them: four different notes, for the last one is the first again.",
+  "five.n9": "Count them: six different notes, for the last one is the first again."
+ }
+}

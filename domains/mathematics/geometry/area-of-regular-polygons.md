@@ -20,61 +20,87 @@ status: validated
 # Area of Regular Polygons
 
 ## Core Idea
-The area of a regular polygon is A = (1/2) * apothem * perimeter, where the apothem is the distance from the center to the midpoint of a side (the perpendicular distance from center to side). This formula works because a regular n-gon can be divided into n congruent isosceles triangles, each with base = side length and height = apothem. For polygons inscribed in a circle, the apothem can be found using trigonometry.
+A regular polygon has equal sides and equal angles. You can cut it from its center into equal triangles, one for each side. The height of each triangle is the apothem, the line from the center to the middle of a side. So the area is apothem times perimeter, divided by 2.
 
 ## How It's Best Learned
-Divide a regular hexagon into 6 equilateral triangles and compute the area directly. Generalize to n-gons by dividing into n triangles. Define the apothem and show how to compute it using right triangle trigonometry (central angle = 360/n, half the central angle gives a right triangle). Practice with various n values.
+1. Draw a regular hexagon with a compass. The radius fits around the circle six times.
+2. Draw the lines from the center to the corners. You get six equal triangles.
+3. Mark the apothem, from the center to the middle of a side, at a right angle.
+4. One triangle has side · apothem / 2. Six of them have 6 · side · apothem / 2.
+5. Try it: side 6, apothem about 5.2. Then 36 · 5.2 / 2 is about 94.
+6. Test the rule with a square of side 6: 24 · 3 / 2 = 36.
+
+If you are stuck, find the area of one triangle. Then count the triangles.
 
 ## Common Misconceptions
-- Confusing apothem with radius (the apothem goes to the midpoint of a side, the radius goes to a vertex).
-- Forgetting the 1/2 in the formula.
-- Not knowing how to find the apothem when only the side length is given (requires trigonometry).
+- “The line to the corner is the apothem.” That is the radius, and it is longer.
+- “Apothem times perimeter.” Take half of it, since each triangle is half of a rectangle.
+- “One triangle is the area.” Count them: there is one for each side.
+- “The rule works for every shape.” It needs one point equally far from all sides.
 
 ## Questions
 
 ```yaml
-- question: "A regular hexagon has side length 6 cm. The circumscribed radius (center to vertex) is also 6 cm. What is the apothem?"
+- question: "A regular hexagon has sides of 6 cm. From the center to a corner it is 6 cm too. How long is the apothem?"
   type: multiple-choice
   options:
-    - "6 cm — the apothem equals the radius in a regular hexagon"
-    - "12 cm — the apothem is the full diameter"
-    - "Approximately 5.2 cm — the perpendicular distance from center to the midpoint of a side"
-    - "3 cm — the apothem is half the side length"
+    - "about 6 cm"
+    - "about 12 cm"
+    - "about 5.2 cm"
+    - "about 3 cm"
   answer: 2
-  explanation: "The apothem is the perpendicular distance from the center to the midpoint of a side — it is NOT the radius (center to vertex). For a regular hexagon with side length 6, the apothem = 6 × (√3/2) ≈ 5.196 cm, which is shorter than the radius of 6 cm. The apothem is always shorter than the radius because the perpendicular to the side is shorter than the line to the corner. Confusing them gives an incorrect area calculation."
+  explanation: "The apothem is a leg of a right triangle with hypotenuse 6 and other leg 3. So its square is 36 − 9 = 27, and √27 is about 5.2."
 
-- question: "A student calculates the area of a regular octagon using A = (1/2) × r × P, where r is the radius (center to vertex) instead of the apothem. How does her answer compare to the correct area?"
+- question: "Someone uses the radius in place of the apothem. What happens to the area?"
   type: multiple-choice
   options:
-    - "Her answer is too small, because the radius is shorter than the apothem"
-    - "Her answer is too large, because the radius is longer than the apothem"
-    - "Her answer is correct — radius and apothem are equal for regular polygons"
-    - "It depends on the number of sides — for some polygons they are equal"
+    - "It comes out too small."
+    - "It comes out too large."
+    - "It comes out right."
+    - "It comes out as the perimeter."
   answer: 1
-  explanation: "The radius (center to vertex) is always longer than the apothem (center to midpoint of side) for any regular polygon. Using the larger radius instead of the apothem inflates the height of each constituent triangle, producing an area that is too large. The apothem is specifically the perpendicular height of those triangles — using any other measurement (like the slant radius) overestimates that height."
+  explanation: "The radius goes to a corner. It is longer than the height of the triangles."
 
-- question: "The formula A = (1/2) × apothem × perimeter is a special rule unique to regular polygons, derived from principles unrelated to triangle area."
+- question: "The rule apothem · perimeter / 2 has nothing to do with triangles."
   type: true-false
   answer: false
-  explanation: "The formula is derived directly from triangle area. Divide a regular n-gon into n congruent triangles by connecting the center to each vertex. Each triangle has base = side length s and height = apothem a. Area of one triangle = (1/2) × s × a. Multiply by n triangles: n × (1/2) × s × a = (1/2) × a × (n × s) = (1/2) × a × P. The polygon formula IS triangle area applied n times and consolidated — it is not a separate formula but a direct consequence of the triangular decomposition."
+  explanation: "It is the area of all the triangles together: n · side · apothem / 2. Here n · side is the perimeter."
 
-- question: "As the number of sides of a regular polygon increases without bound, the formula A = (1/2) × apothem × perimeter converges to the circle area formula πr²."
+- question: "With more and more sides the area comes close to πr², the area of the circle through the corners."
   type: true-false
   answer: true
-  explanation: "As n → ∞, the apothem approaches the radius r (the perpendicular to the midpoint of an increasingly short side converges toward the vertex distance), and the perimeter approaches the circumference 2πr. Substituting into the polygon formula: (1/2) × r × 2πr = πr². The circle is the limiting case of a regular polygon, and the circle area formula emerges naturally from the polygon formula taken to its limit."
+  explanation: "The apothem comes close to r, and the perimeter comes close to 2πr. Then r · 2πr / 2 = πr²."
 
-- question: "Explain why the apothem — not the radius — appears in the area formula for regular polygons, and describe the geometric role the apothem plays in the derivation."
+- question: "Why does the apothem stand in the rule, and not the radius?"
   type: short-answer
-  answer: "When a regular n-gon is divided into n congruent triangles (by connecting the center to each vertex), the apothem is the height of each triangle. Triangle area = (1/2) × base × height, where height is always the perpendicular distance from the apex to the base. The base of each triangle is one side of the polygon; the perpendicular from the center to the midpoint of that base is the apothem. The radius (center to vertex) is the slant side of each triangle, not its height — using the radius would not give the triangle's height and would overestimate the area. The apothem is the right measurement precisely because it is the perpendicular height."
-  explanation: "A useful check: for a regular hexagon with side length s, the triangles are equilateral. The apothem is the altitude of an equilateral triangle = s√3/2. Using A = (1/2) × a × P = (1/2) × (s√3/2) × (6s) = (3s²√3)/2, which matches the known formula for a regular hexagon. The triangular decomposition is both the derivation and the verification."
+  answer: "The shape is cut into triangles with a side as the base. Their height goes from the center to that side at a right angle, and that is the apothem."
+  explanation: "The radius is a slanted side of these triangles, so it is too long."
 ```
 
 ## Explainer
 
-You already know that a regular polygon has all sides equal and all angles equal. The key to finding its area is a beautifully simple dissection: slice the polygon into congruent triangles by drawing a line from the center to each vertex. A regular hexagon splits into 6 triangles, a square into 4, an octagon into 8. Each triangle has its tip at the center and its base as one side of the polygon. Because the polygon is regular, all these triangles are identical, so the total area is just (number of sides) × (area of one triangle).
+How much cloth covers the top of a table with six equal sides? The table top is a regular polygon, a shape with equal sides and equal angles.
 
-Every triangle has base = side length s and height = **apothem** a, the perpendicular distance from the center to the midpoint of a side. Note carefully: the apothem goes to the *midpoint* of a side, not to a vertex — that distance would be the circumscribed radius r. The area of each triangle is (1/2) × s × a. Multiply by n triangles and collect terms: total area = n × (1/2) × s × a = (1/2) × (n × s) × a. But n × s is just the perimeter P, so the formula simplifies to **A = (1/2) × a × P**. The perimeter wraps around the outside; the apothem measures how "deep" the polygon is from outside to center.
+Cut it, on paper, from the center to every corner. You get as many equal triangles as there are sides. Each triangle stands on one side, and its tip is the center. Its height goes from the center to the middle of the side, at a right angle. This height is called the apothem.
 
-When you know the side length but not the apothem, trigonometry fills the gap. The center-to-vertex line and the apothem together form a right triangle inside one of the n slices. The central angle of each slice is 360°/n, so the half-angle at the center is 180°/n. The apothem is the adjacent side of this right triangle, and half the side length (s/2) is the opposite side. That means tan(180°/n) = (s/2)/a, so a = (s/2)/tan(180°/n). For a regular hexagon with side 1, the central half-angle is 30°, tan(30°) = 1/√3, so a = (1/2)/(1/√3) = √3/2 — which you can verify directly since a regular hexagon is made of equilateral triangles.
+Why does the rule hold? Take it line by line.
 
-This formula connects to the limiting case that is a circle: as n grows large, a regular n-gon approaches a circle. The apothem approaches the radius r, and the perimeter approaches the circumference 2πr. Substituting into the polygon formula gives (1/2)(r)(2πr) = πr² — the exact formula for circle area. The polygon formula is not just a useful calculation tool; it is the geometric reason the circle area formula is what it is.
+One triangle has the area side · apothem / 2.
+There are n triangles, so the whole is n · side · apothem / 2.
+n · side is the way around, the perimeter.
+So the area is perimeter · apothem / 2.
+
+Nothing special about n was used, so it works for every regular shape.
+
+Here is an example: a hexagon with sides of 6 cm. Each of its six triangles has three equal sides of 6 cm. The apothem cuts one of them into two right triangles. So it is a leg:
+
+6² − 3² = 27, and √27 is about 5.2.
+The perimeter is 6 · 6 = 36.
+The area is 36 · 5.2 / 2, about 94 square cm.
+Check: one triangle has 6 · 5.2 / 2 = 15.6, and 6 · 15.6 is about 94 too.
+
+Do not mix up two lines. The apothem goes to the middle of a side. The radius goes to a corner, and it is longer.
+
+What happens with more and more sides? The shape looks more like a circle. The apothem comes close to r, and the perimeter to 2πr. So the area comes close to r · 2πr / 2 = πr².
+
+For most other shapes, you get the apothem from a drawing or a table. Later you can use the tangent.

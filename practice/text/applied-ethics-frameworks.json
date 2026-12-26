@@ -1,0 +1,214 @@
+{
+ "title": "From rule to decision",
+ "intro": "You are learning how to get from a general rule to a decision in a real case.",
+ "errors": {
+  "fact-on-the-side": {
+   "means": "The sentence may be true and about the same things, yet not matter here.",
+   "next": "Ask: if it were false, would the decision change?"
+  },
+  "another-reason": {
+   "means": "It may speak for the decision, so it can feel like the link.",
+   "next": "Cover the decision. Does the sentence have to do with the rule?"
+  },
+  "says-the-rule-again": {
+   "means": "It fits the rule perfectly, because it is the rule.",
+   "next": "Ask: does it tell me something about this case?"
+  },
+  "suspects-a-guess": {
+   "means": "The reasoner did overlook something, and that can feel like not knowing.",
+   "next": "Ask: is a fact unsure, or is a person or a purpose forgotten?"
+  },
+  "misses-a-person": {
+   "means": "Somebody may come off badly, although the reasoner did think of them.",
+   "next": "Ask: is the person missing from the reasoning, or is something else wrong?"
+  },
+  "suspects-the-wording": {
+   "means": "There is a rule in quotation marks, and it may seem to lead to a bad end.",
+   "next": "Ask: would the rule be fine if the facts were right and all were counted?"
+  }
+ },
+ "tasks": {
+  "the-missing-link": {
+   "title": "The missing link",
+   "about": "This checks whether you can find what leads from a rule to a decision."
+  },
+  "where-did-it-slip": {
+   "title": "Where did it slip?",
+   "about": "This checks whether you can find where the use of a rule goes wrong."
+  },
+  "one-case-from-start-to-end": {
+   "title": "One case, step by step",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A case:\n{c}",
+   "say": "Who is concerned? Write your list, then compare:\n{w}\nWhat must you know? Compare:\n{f}\nWhat will come of it? What is owed or forbidden? What would a good person do here?\nWrite a decision and the link: “… because in this case …”\nWho has to give something up, and what is owed to them?\nWhich new fact would change your mind?",
+   "watch": [
+    {
+     "see": "If your decision came before your list of people:",
+     "means": "That happens to everybody.",
+     "next": "Keep it as a guess, and test it at each step."
+    },
+    {
+     "see": "If your three questions all give the same answer:",
+     "means": "This makes the answer stronger, and it is still no proof.",
+     "next": "Look for a person or a fact that all three overlooked."
+    },
+    {
+     "see": "If the questions give different answers:",
+     "means": "Then the case is really hard.",
+     "next": "Write what speaks most for the side that you do not choose."
+    },
+    {
+     "see": "If you need facts that you do not have:",
+     "means": "So it is in real life.",
+     "next": "Write “if ..., then ...; if not, then ...”"
+    }
+   ],
+   "values": {
+    "members, visitors, neighbors, the thief too": "Members, visitors, neighbors, the thief too.",
+    "families, farmers, the hospital, the pool, animals, the next town": "Families, farmers, the hospital, the pool, animals, the next town.",
+    "readers now, readers later, those who gave the books, those who work there": "Readers now, readers later, those who gave the books, those who work there.",
+    "the elephant, the visitors, the keepers, the other animals, the circus people": "The elephant, the visitors, the keepers, the other animals, the circus people.",
+    "how many bikes? does a camera stop thieves? who sees the films?": "How many bikes? Does a camera stop thieves? Who sees the films?",
+    "how much is there? who needs how much? until when?": "How much is there? Who needs how much? Until when?",
+    "is one of them rare? who still borrows them? what would the new ones cost?": "Is one of them rare? Who still borrows them? What would the new ones cost?",
+    "how much room is there? are there other elephants? what else could happen to it?": "How much room is there? Are there other elephants? What else could happen to it?"
+   }
+  },
+  "same-rule-two-answers": {
+   "title": "Same rule, two answers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The rule:\n{r}\nThe case:\n{c}",
+   "say": "Ana and Leo both hold this rule, yet they come to different answers.\nWrite three sentences for Ana and three for Leo. Neither may give up the rule.\nSome help:\n{x}\nUnderline the point where they part.\nIs it a fact, the meaning of a word, or the weight given to something?\nWrite a question that could bring them closer.\nDoes the rule still help, although it does not decide alone?",
+   "watch": [
+    {
+     "see": "If one of the two drops the rule:",
+     "means": "Then they no longer share it.",
+     "next": "Begin both texts with the same first sentence, the rule."
+    },
+    {
+     "see": "If one of the two looks foolish:",
+     "means": "Give each a reason that you could respect.",
+     "next": "Ask: what does this one see that the other overlooks?"
+    },
+    {
+     "see": "If you think that a rule which allows two answers is useless:",
+     "means": "It does shut out other answers.",
+     "next": "Write an answer that this rule clearly forbids."
+    },
+    {
+     "see": "If you cannot find the point where they part:",
+     "means": "It often hides in one word of the rule.",
+     "next": "Explain each word of the rule with an example."
+    }
+   ],
+   "values": {
+    "today or in thirty years? do birds count? is one great loss worth many small gains?": "Today or in thirty years? Do birds count? Is one great loss worth many small gains?",
+    "does a sign at the door make it all right? what if they cannot shop elsewhere?": "Does a sign at the door make it all right? What if they cannot shop elsewhere?",
+    "is equal the same minutes or the same chance? who counts as an equal case?": "Is equal the same minutes or the same chance? Who counts as an equal case?",
+    "is a good neighbor patient or frank? does it matter that he is lonely?": "Is a good neighbor patient or frank? Does it matter that he is lonely?"
+   }
+  }
+ },
+ "lines": {
+  "link.i1": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i1.why": "Skating is what does the damage, so the rule reaches the skaters.",
+  "link.i2": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i2.why": "Thin ice is the danger that the rule speaks of.",
+  "link.i3": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i3.why": "The rule speaks of whoever broke it, and that was Lena.",
+  "link.i4": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i4.why": "Saying that he would come is the promise.",
+  "link.i5": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i5.why": "Waiting is the only way to hear him.",
+  "link.i6": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i6.why": "Without a yes from the writer the letters stay private.",
+  "link.i7": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i7.why": "In the old barn they suffer, and a barn can be changed.",
+  "link.i8": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i8.why": "Same work, less pay: that is what the rule forbids.",
+  "link.i9": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i9.why": "Who gets cold fastest needs the blanket most.",
+  "link.i10": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i10.why": "She has not agreed, and the rule asks for a yes.",
+  "link.i11": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i11.why": "Left behind, the peels would make the place worse.",
+  "link.i12": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i12.why": "The bus line concerns the people on Mill Road.",
+  "link.i13": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i13.why": "Not knowing that the stamp is rare is the ignorance that must not be used.",
+  "link.i14": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i14.why": "Medicine is urgent, and a call costs little.",
+  "link.i15": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i15.why": "A mother is likely to take her son's side.",
+  "link.i16": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i16.why": "The note tells the giver's wish.",
+  "link.i17": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i17.why": "The stairs shut out people in wheelchairs.",
+  "link.i18": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i18.why": "Ben himself would not accept noise at bedtime.",
+  "link.i19": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i19.why": "To write anything else would be a lie that saves money.",
+  "link.i20": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i20.why": "Who understood nothing cannot agree.",
+  "link.i21": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i21.why": "People of the future would find no forest.",
+  "link.i22": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i22.why": "The six eggs were borrowed.",
+  "link.i23": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i23.why": "Both came late, so the rule reaches both.",
+  "link.i24": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i24.why": "The storm is the danger for which the rule makes an exception. With such a plan, tell a grown-up or the lifeguard now, and call 911 if the swim has begun.",
+  "link.i25": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i25.why": "The slipping brake is a fault.",
+  "link.i26": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i26.why": "Water is what others lack here.",
+  "link.i27": "Which missing link did they have in mind? Tap one. Then tap the check mark.",
+  "link.i27.why": "It is Mei's body, and she has decided.",
+  "link.i28": "Fill the gap between the rule and the decision. Tap one. Then tap the check mark.",
+  "link.i28.why": "The workers breathe the glue, so they carry the risk.",
+  "link.i29": "Which sentence leads from the rule to the decision? Tap one. Then tap the check mark.",
+  "link.i29.why": "Page 1 is where the mistake was made.",
+  "link.i30": "What must be added so that the decision follows? Tap one. Then tap the check mark.",
+  "link.i30.why": "The trucks caused the cost.",
+  "slip": "Somebody applies a rule to a case. Where does it go wrong? Tap one. Then tap the check mark.",
+  "slip.g": "The decision hangs on something that nobody checked.",
+  "slip.p": "The decision touches a person who does not turn up in the reasoning.",
+  "slip.r": "The rule was made for something else, and here its words lead the wrong way.",
+  "slip.r1": "Looks were taken for a fact.",
+  "slip.r2": "Whether there is danger is not known.",
+  "slip.r3": "Being fast shows no cheating.",
+  "slip.r4": "What most want was assumed.",
+  "slip.r5": "That colds come from cold juice is an unchecked belief.",
+  "slip.r6": "A look at the note was needed.",
+  "slip.r7": "Nobody looked if there was a bird.",
+  "slip.r8": "“Everybody” was a guess.",
+  "slip.r9": "Being last was taken for proof.",
+  "slip.r10": "The kind of beetle was not checked.",
+  "slip.r11": "Nobody had read the label.",
+  "slip.r12": "The nurse is not in the reasoning.",
+  "slip.r13": "The third one is concerned too.",
+  "slip.r14": "The fishers will feel it most.",
+  "slip.r15": "“Everybody” did not include them.",
+  "slip.r16": "The sister was forgotten.",
+  "slip.r17": "The planters are concerned as well.",
+  "slip.r18": "Nobody thought of the cleaners.",
+  "slip.r19": "The family is concerned too.",
+  "slip.r20": "Mina is left out.",
+  "slip.r21": "The old lady does not turn up.",
+  "slip.r22": "The ill member had no say.",
+  "slip.r23": "The sign is meant for pets; a guide dog replaces eyes.",
+  "slip.r24": "The rule is there for readers. When a shelf tips, shout a warning at once and get away from it.",
+  "slip.r25": "The point is fair treatment, not equal sizes.",
+  "slip.r26": "Promises are not meant to stop help. A hurt child needs a grown-up now; call 911 if none comes at once.",
+  "slip.r27": "The rule is about crumbs, not medicine. Glucose for low blood sugar cannot wait. Tell a grown-up now. Call 911 if the person gets less alert, faints, has a seizure or cannot be woken.",
+  "slip.r28": "The truth is not owed to a stranger on the phone. Hang up and tell a grown-up now; call 911 if you are in danger.",
+  "slip.r29": "The rule protects the lawn; a few steps to a crying toddler are no harm.",
+  "slip.r30": "The rule keeps the show from being disturbed, and here the doctor is needed.",
+  "slip.r31": "The rule was made for things that somebody misses.",
+  "slip.r32": "A fire comes before phone costs. Everybody gets out at once, and somebody calls 911 from outside.",
+  "slip.r33": "The rule is meant to prevent damage, and here it causes some."
+ },
+ "words": {
+  "“The new timetable suits teachers and pupils.” The cleaners now start at four in the morning.": "“The new schedule suits teachers and pupils.” The cleaners now start at four in the morning."
+ }
+}

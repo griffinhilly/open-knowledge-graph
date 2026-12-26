@@ -27,61 +27,78 @@ status: validated
 # Simplifying Radical Expressions
 
 ## Core Idea
-Simplifying a radical expression means rewriting it so that no perfect square factors remain under the radical sign. For example, sqrt(72) = sqrt(36 × 2) = 6sqrt(2). The key property is the product rule for radicals: sqrt(ab) = sqrt(a) × sqrt(b). To simplify, find the largest perfect square factor of the radicand, take its square root out of the radical, and leave the rest inside. This skill is necessary for simplifying answers to the quadratic formula, working with the distance formula, and performing operations with radicals.
+A square root is in simplest form when no square number except 1 divides the number under it. The tool is √(a · b) = √a · √b, when a and b are not below 0. Find the largest square number that divides the number inside, and take its root out. For example, √72 = √(36 · 2) = 6√2. The value stays the same, and only the writing is shorter.
 
 ## How It's Best Learned
-Build a list of perfect squares (1, 4, 9, 16, 25, ..., 144, 169, ...) and practice identifying the largest perfect square factor. Use factor trees as an alternative: prime factorize the radicand, then pair up prime factors (each pair comes out as one factor). Practice with both numerical radicals and variable expressions (sqrt(x⁶) = x³). Include rationalizing the denominator as an extension.
+1. Write the squares: 4, 9, 16, 25, 36, 49, 64, 81, 100.
+2. For √50, try them in turn. 25 divides 50, so √50 = √25 · √2 = 5√2.
+3. For √72, try the largest first: 36 · 2, so you get 6√2.
+4. Try prime factors too. 72 = 2 · 2 · 2 · 3 · 3, and each pair sends one factor out: 2 · 3 = 6. One 2 stays in.
+5. Check by going back: 6² · 2 = 72.
+6. Say where it lies: √72 is between 8 and 9.
+7. With a letter that is not below 0: √(x⁶) = x³.
+
+If you are stuck, ask whether 4 divides the number, then 9.
 
 ## Common Misconceptions
-- Not finding the largest perfect square factor (writing sqrt(72) = sqrt(4 × 18) = 2sqrt(18) and stopping, when sqrt(72) = 6sqrt(2)).
-- Thinking sqrt(a + b) = sqrt(a) + sqrt(b) (this is false — the product rule works, the sum rule does not).
-- Leaving perfect square factors under the radical.
+- “√72 = 2√18, finished.” 9 divides 18, so go on to 6√2.
+- “√72 = 36√2.” The root of 36 comes out: 6√2.
+- “√(9 + 16) = 3 + 4.” That rule is for times only, and √25 = 5.
+- “√30 = 5√6.” No square number except 1 divides 30, so it stays √30.
+- “5√3 = √15.” Going back in, the 5 is squared: √75.
 
 ## Questions
 
 ```yaml
-- question: "A student simplifies √72 as follows: √72 = √(4 × 18) = 2√18. Is the expression fully simplified?"
+- question: "Somebody writes √72 = √4 · √18 = 2√18. Is it finished?"
   type: multiple-choice
-  options:
-    - "Yes — 4 is a perfect square factor, so the simplification is complete"
-    - "No — √18 still contains a perfect square factor (9), so the answer should be 6√2"
-    - "No — the student should have left the answer as √72"
-    - "Yes — the product rule only needs to be applied once"
-  answer: 1
-  explanation: "The expression is not fully simplified because √18 = √(9 × 2) = 3√2, so 2√18 = 6√2. A radical is fully simplified only when no perfect square factors remain under the radical sign. This is why finding the largest perfect square factor (36 in this case, not 4) saves steps: √72 = √(36 × 2) = 6√2 in one step instead of two."
+  options: ["Yes, one square factor is outside now.", "No, a root may only be split into halves.", "No, 9 still divides 18; it is 6√2.", "Yes, √18 has no whole number as its root."]
+  answer: 2
+  explanation: "√18 = 3√2, so 2√18 = 6√2. With 36 it takes one step. Finished means that no square number except 1 divides the number inside."
 
-- question: "Which of the following correctly applies the product rule for radicals?"
+- question: "Which line is right?"
   type: multiple-choice
-  options:
-    - "√(9 + 16) = √9 + √16 = 3 + 4 = 7"
-    - "√(9 × 16) = √9 × √16 = 3 × 4 = 12"
-    - "√(9 + 16) = √9 × √16 = 12"
-    - "√(9 × 16) = √9 + √16 = 7"
+  options: ["√(9 + 16) = 3 + 4 = 7", "√(9 · 16) = 3 · 4 = 12", "√(9 + 16) = 3 · 4 = 12", "√(9 · 16) = 3 + 4 = 7"]
   answer: 1
-  explanation: "The product rule states √(ab) = √a · √b — it applies to multiplication, not addition. √(9 × 16) = √9 × √16 = 3 × 4 = 12, which is correct (since √144 = 12). The first option is the most common error: applying a sum rule that does not exist. √(9 + 16) = √25 = 5, not 7."
+  explanation: "The rule is for times: √144 is 12. But √(9 + 16) is √25 = 5."
 
-- question: "√(9 + 16) = √9 + √16 = 7"
+- question: "√(9 + 16) = √9 + √16"
   type: true-false
   answer: false
-  explanation: "The product rule for radicals (√(ab) = √a · √b) does NOT extend to sums. √(9 + 16) = √25 = 5, while √9 + √16 = 3 + 4 = 7. These are different values. The 'sum rule for radicals' is a fiction that trips up students from algebra through calculus — the product rule is the only valid splitting operation."
+  explanation: "The left side is √25 = 5, and the right side is 3 + 4 = 7."
 
-- question: "√(4 × 25) = √4 × √25 = 2 × 5 = 10"
+- question: "√(4 · 25) = √4 · √25"
   type: true-false
   answer: true
-  explanation: "This correctly applies the product rule: √(ab) = √a · √b. Since 4 and 25 are both perfect squares and are being multiplied (not added), the rule applies. You can verify: 4 × 25 = 100, and √100 = 10. ✓"
+  explanation: "Both sides are 10: √100 = 10 and 2 · 5 = 10."
 
-- question: "Explain why finding the largest perfect square factor of a radicand is more efficient than finding any perfect square factor, using √72 as an example."
+- question: "Why is it quicker to use the largest square factor? Show it with √72."
   type: short-answer
-  answer: "Finding the largest perfect square factor simplifies a radical in one step. For √72, the largest perfect square factor is 36, giving √72 = √(36 × 2) = 6√2 immediately. Using a smaller factor like 4 gives √72 = 2√18, but √18 still contains a perfect square (9), requiring a second application of the product rule to reach 6√2. The largest factor eliminates all perfect squares in one step."
-  explanation: "The product rule can always be applied repeatedly — so any perfect square factor will eventually lead to the correct simplified form. But the largest perfect square factor gets there directly. This matters in multi-step problems where an unsimplified radical leads to errors in later calculations. Building fluency with perfect squares (4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144) makes spotting the largest factor fast."
+  answer: "With 36 one step is enough: √36 · √2 = 6√2. With 4 you get 2√18 and must go on, because 9 divides 18."
+  explanation: "Both ways lead to 6√2 if you go on to the end."
 ```
 
 ## Explainer
 
-From your work with square roots, you know that √36 = 6 because 6² = 36. The key insight behind simplifying radicals is that square roots and multiplication interact in a very clean way: **√(ab) = √a · √b**, provided a and b are nonnegative. This product rule is the only tool you need.
+√36 is 6, a whole number. √72 is not a whole number, but part of it is. To simplify a root means to take that part out.
 
-The strategy is to look at the number under the radical — the **radicand** — and find a perfect square hiding inside it. For example, 72 = 36 × 2, and 36 is a perfect square. So √72 = √(36 × 2) = √36 · √2 = 6√2. The trick is finding the *largest* perfect square factor, not just any perfect square factor. If you factor out 4 first, you get √72 = √(4 × 18) = 2√18, but √18 still has a perfect square hiding inside it (9 × 2), so you'd need another step. Working with the largest perfect square factor saves steps. This is why building fluency with perfect squares — 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144 — pays off immediately.
+The rule you use is for times. √36 is 6, and √4 · √9 is 2 · 3, which is also 6. So a root of a times can be split into two roots.
 
-An alternative approach using your exponent rules: **prime factorize** the radicand and look for pairs of identical factors. For √72, prime factorize: 72 = 2 · 2 · 2 · 3 · 3. Each pair of identical factors comes out of the radical as one copy: the two 2s pair up to give one 2, the two 3s pair up to give one 3. The lone remaining 2 stays inside. Result: 2 · 3 · √2 = 6√2. This method connects directly to the exponent rule you know: √(x²) = x, because the square root "undoes" the square. More generally, √(x^(2k)) = x^k.
+Plus is different. √(9 + 16) is √25 = 5. But √9 + √16 is 3 + 4 = 7. Never split a root over plus.
 
-One warning that trips up many students: the product rule works for multiplication, but **not for addition**. √(a + b) ≠ √a + √b. You can check this with numbers: √(9 + 16) = √25 = 5, but √9 + √16 = 3 + 4 = 7. The two are different. This is one of the most common algebra errors, and it persists all the way into calculus — so getting clear on it now matters. The product rule is a genuine law of arithmetic; the "sum rule for radicals" is a fiction.
+Here is a full example: simplify √180.
+
+Which square numbers divide 180? They are 4, 9 and 36.
+The largest is 36, and 180 = 36 · 5.
+So √180 = √36 · √5 = 6√5.
+No square number except 1 divides 5, so you are finished.
+
+Check it by putting it back: (6√5)² = 36 · 5 = 180.
+
+Do a rough check too. 13² = 169 and 14² = 196, so √180 lies between 13 and 14. √5 is about 2.236, and 6 · 2.236 is about 13.4.
+
+There is another way. Write 180 as prime factors: 2 · 2 · 3 · 3 · 5. There are two pairs. They come out as 2 and 3, which gives 6, and the 5 stays inside.
+
+You may also start with a smaller square. With 4 you get 2√45. But 9 still divides 45, so you must go on.
+
+With letters the same idea holds when they are not below 0. For example, √(x²) = x.

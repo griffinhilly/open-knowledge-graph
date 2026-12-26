@@ -1,0 +1,886 @@
+{
+ "topic": "argument-from-example",
+ "learner": "self",
+ "understand": {
+  "what": "examples stand for a whole group; the argument is only as good as the way they were picked",
+  "two": "two questions: are there enough of them? are they like the rest of the group?",
+  "pick": "fair ways to pick: by lot, one from each kind, every tenth, all of them; unfair ways: the best ones, the ones that shout, the ones near me",
+  "counter": "a counterexample is a case that belongs to the group and does not fit; name it and make the claim fit it",
+  "size": "a claim about “some” needs one example; a claim about “most” needs a fair pick; a claim about “all” falls with one case",
+  "vivid": "a vivid example makes the claim clear, not more likely"
+ },
+ "can": {
+  "fair": {
+   "claim": "explain",
+   "does": "judges whether examples can speak for the group"
+  },
+  "counter": {
+   "claim": "transfer",
+   "does": "changes a claim so that it fits a counterexample"
+  },
+  "gather": {
+   "claim": "produce",
+   "does": "picks examples by a rule and writes what they show"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a paragraph with a typical example and an exception"
+  }
+ },
+ "errors": {
+  "stand-as-w": {
+   "looks": "says that there are too few",
+   "suggests": "the number seems small",
+   "next": "is it the number, or the way they were chosen? forty can also be a bad pick"
+  },
+  "stand-as-h": {
+   "looks": "says that they are special",
+   "suggests": "something is odd about them",
+   "next": "say in what way they differ from the rest; does the text tell you?"
+  },
+  "stand-as-j": {
+   "looks": "accepts them",
+   "suggests": "the number is large or the claim sounds right",
+   "next": "ask how they were found: who had no chance to be picked?"
+  },
+  "holds-on": {
+   "looks": "keeps the claim as it was, or makes an excuse",
+   "suggests": "the other examples are so many",
+   "next": "does the new case belong to the group? then the old claim is false"
+  },
+  "drops-it-all": {
+   "looks": "gives up far more than the case demands",
+   "suggests": "one case seems to spoil everything",
+   "next": "what do the other examples still show?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-they-stand-for-the-rest",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stand",
+    "groups": {
+     "w": "No: there are too few of them",
+     "h": "No: they are a special kind, not like the rest",
+     "j": "Yes: enough, and fairly picked"
+    },
+    "items": [
+     {
+      "t": "“Buses here are never on time. Mine was late this morning.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“People in Holt love opera. I asked forty of them, in the line at the opera house.”",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Most houses in Holt have a cellar. We drew fifty addresses by lot and looked: forty-one had one.”",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Left-handed people draw well. My cousin is left-handed, and you should see her horses.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“This is an easy language. The three winners of the language prize learned it in a year.”",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Our apples are sweet this year. I tasted one from each of the thirty trees.”",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Blue ink fades. I have an old postcard, and it has.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“The old songs are all sad. I took twenty from a book called ‘Songs of Farewell.’”",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“In this town, shops open at nine. We walked down all four shopping streets and wrote down each door: 71 of 75 did.”",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Snails like beer. I saw one in a glass.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Nobody minds the noise. We asked the twelve who play the drums.”",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Most pupils walk to school. A teacher counted all 600 as they came in on five days.”",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“That cook cannot cook. The soup was too salty last night.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Houses used to be built better. Look at the ten from 1700 that are still standing.”",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“About half the books here are novels. I took every tenth book from every shelf.”",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Tall people play the double bass. Both players in our orchestra are tall.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Our members are happy with the club. Everyone who came to the summer party said so.”",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Most of the eggs were good. From each of the forty boxes we opened two; in all, 77 of 80 were fine.”",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Poets die young. Think of Keats.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“You can live from painting. I spoke with five painters whose pictures hang in the museum.”",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“The well was clean all year. A sample was taken on the first of each month and tested: twelve out of twelve were clean.”",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“It always rains on our birthday. It did last year and the year before.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Dogs get along with the cat. We tried it with six old dogs that have lived with cats.”",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“In this forest, most trees are beeches. On a map we drew twenty spots by lot and counted all the trees there.”",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“The new rule works. We tried it at one lunch.”",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“The test was easy. The five who were done first said so.”",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Guests stay about an hour. We noted the times of every guest for two weeks.”",
+      "g": "j",
+      "w": "j9",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“Red bikes get stolen. My neighbor’s was red, and it is gone.”",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Nobody reads the paper any more. I asked the children in the sandbox.”",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Most of these letters are about money. I read all 212 and made a mark for each.”",
+      "g": "j",
+      "w": "j10",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     },
+     {
+      "t": "“This kind of tent leaks. I slept in one once, and my feet got wet.”",
+      "g": "w",
+      "w": "w11",
+      "e": {
+       "h": "stand-as-h",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Letters to the editor show what the town thinks. All thirty this week were against the plan.”",
+      "g": "h",
+      "w": "h11",
+      "e": {
+       "w": "stand-as-w",
+       "j": "stand-as-j"
+      }
+     },
+     {
+      "t": "“Two of three pupils want chess at lunch. We drew ten names from each class and asked them all.”",
+      "g": "j",
+      "w": "j11",
+      "e": {
+       "w": "stand-as-w",
+       "h": "stand-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "after-the-counterexample",
+   "can": "counter",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "counter",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: All the clocks in the tower room run.\nSeen: eleven run. New: the twelfth stands still.",
+      "a": "All but one of the clocks there run.",
+      "no": {
+       "The clocks there run, apart from the broken kind.": "holds-on",
+       "The clocks in the tower room do not run.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The poet never rhymes.\nSeen: forty poems without rhyme. New: one from her schooldays rhymes.",
+      "a": "As a grown poet she did not rhyme, as far as we have seen.",
+      "no": {
+       "She never rhymes, and a school poem is not a poem.": "holds-on",
+       "She is a poet who likes to rhyme.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Every bridge on this river is of stone.\nSeen: six are. New: the one at the harbor is of iron.",
+      "a": "Every bridge except the one at the harbor is of stone.",
+      "no": {
+       "Iron is made from stone, so all of them are of stone.": "holds-on",
+       "The bridges on this river are of iron.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: Our cat hates water.\nSeen: she fled from rain, bath and hose. New: she fishes toys out of the pond.",
+      "a": "She hates rain, bath and hose, not the pond.",
+      "no": {
+       "She hates water, and the pond must have been an accident.": "holds-on",
+       "Our cat loves water of every kind there is.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Goats eat anything.\nSeen: hay, leaves, a paper bag. New: ours will not touch wet hay.",
+      "a": "Goats eat a great many things.",
+      "no": {
+       "Wet hay is nothing, so goats do eat anything.": "holds-on",
+       "Goats are picky and eat only what is dry.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: Trains to Alder are always full.\nSeen: Monday to Friday, all full. New: on Sunday, half the seats were free.",
+      "a": "On working days the trains are full; on Sunday they need not be.",
+      "no": {
+       "Trains to Alder are always full; Sunday does not count.": "holds-on",
+       "Trains to Alder are half empty.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: He always tells the truth.\nSeen: nine stories that proved true. New: the tenth was made up.",
+      "a": "Nine of the ten stories we could check were true.",
+      "no": {
+       "He always tells the truth, but that time his tongue slipped.": "holds-on",
+       "He is a liar, and nothing that he says can be believed.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Old recipes use no numbers.\nSeen: five from 1600 to 1650. New: one from 1610 says “12 eggs.”",
+      "a": "Most of the old recipes that we read use no numbers.",
+      "no": {
+       "Old recipes use no numbers, for twelve is just a word for many.": "holds-on",
+       "The old recipes we read always tell the exact amounts.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: Nothing grows under the walnut tree.\nSeen: grass, beans and roses failed. New: ferns do well.",
+      "a": "Few of the plants we tried grow under it; ferns do.",
+      "no": {
+       "Nothing grows there, for ferns are not real plants.": "holds-on",
+       "Everything grows under the walnut tree.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Whoever practices each day passes.\nSeen: twelve did. New: one practiced each day and failed.",
+      "a": "Nearly all who practiced each day passed.",
+      "no": {
+       "Whoever fails cannot have practiced each day.": "holds-on",
+       "Practice each day is of no use for the test.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: All the paintings here are by Lind.\nSeen: twenty are signed. New: one bears another name.",
+      "a": "All the paintings but one bear Lind’s name.",
+      "no": {
+       "All are by Lind, who just used another name once.": "holds-on",
+       "The paintings here are all by somebody other than Lind.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The fox comes only at night.\nSeen: ten times at night. New: this morning at eleven she was there.",
+      "a": "The fox comes mostly at night.",
+      "no": {
+       "She comes only at night; this one was lost.": "holds-on",
+       "The fox comes by day and no longer at night.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Short films are funny.\nSeen: the eight we saw were. New: the ninth made everybody cry.",
+      "a": "Many short films are funny, and some are not.",
+      "no": {
+       "A film that makes you cry is not a short film.": "holds-on",
+       "Short films are sad, as the last one showed.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: In this language, adjectives come before the noun.\nSeen: thirty phrases. New: “the stars above” is found.",
+      "a": "As a rule they come before the noun, but not always.",
+      "no": {
+       "They always come before, and “above” is written wrongly.": "holds-on",
+       "In this language, adjectives come after the noun.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The bell rings each hour.\nSeen: from 8 to 20 o’clock. New: at 23 o’clock it was silent.",
+      "a": "The bell rings each hour by day; at night it may not.",
+      "no": {
+       "The bell rings each hour, and one just did not hear it.": "holds-on",
+       "The bell does not ring any more.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: No one here speaks Welsh.\nSeen: we asked ninety people. New: the ninety-first does.",
+      "a": "Hardly anyone we asked here speaks Welsh.",
+      "no": {
+       "No one we asked speaks Welsh; that one is only visiting.": "holds-on",
+       "Welsh is widely spoken here.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The machine never makes a mistake.\nSeen: 5,000 right counts. New: one wrong count.",
+      "a": "It has made one mistake in about 5,000 counts.",
+      "no": {
+       "It never makes a mistake, so somebody must have pushed it.": "holds-on",
+       "The machine cannot be trusted with counting.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: Swallows leave in September.\nSeen: ten years in a row. New: this year they left in August.",
+      "a": "In ten of eleven years they left in September.",
+      "no": {
+       "They leave in September; it was a warm August.": "holds-on",
+       "Swallows leave in August and no longer in September.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: Everybody in the choir can read music.\nSeen: all but Ida were tested, and could. New: Ida cannot.",
+      "a": "Everybody in the choir except Ida can read music.",
+      "no": {
+       "Everybody can, and Ida does not really belong to it.": "holds-on",
+       "The choir cannot read music.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: Heavy ships are slow.\nSeen: seven heavy ones were slow. New: the heaviest of all was the fastest.",
+      "a": "Many heavy ships are slow; weight is not all.",
+      "no": {
+       "Heavy ships are slow; that one is an exception, so it is slow.": "holds-on",
+       "The heavier a ship, the faster it is.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: This soap removes every stain.\nSeen: coffee, grass, mud. New: ink stayed.",
+      "a": "It removed three of the four stains we tried; ink stayed.",
+      "no": {
+       "It removes every stain; ink is a color and not a stain.": "holds-on",
+       "This soap does not remove stains.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: Letters took a week in those days.\nSeen: twenty letters. New: one took four months, across the sea.",
+      "a": "Within the country, letters took about a week.",
+      "no": {
+       "Letters took a week; the sea does not count as a way.": "holds-on",
+       "In those days letters took four months.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Our team wins at home.\nSeen: six home games won. New: the seventh was lost.",
+      "a": "Our team has won six of seven home games; one was lost.",
+      "no": {
+       "Our team wins at home, but the seventh was bad luck.": "holds-on",
+       "Our team can no longer win at home.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: Ghost stories happen at night.\nSeen: fifteen stories. New: in one the ghost comes at noon.",
+      "a": "Most of the ghost stories we read happen at night.",
+      "no": {
+       "Ghost stories happen at night, and at noon it is no ghost.": "holds-on",
+       "The ghost stories we read happen at noon.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The path is dry in summer.\nSeen: June and July. New: in August it was under water for a week.",
+      "a": "The path is dry for most of the summer.",
+      "no": {
+       "The path is dry in summer, but not when there is water.": "holds-on",
+       "The path is always under water in summer.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: Every village has a well.\nSeen: nine villages. New: in Orm the water comes from a spring.",
+      "a": "Of the ten villages, nine have a well.",
+      "no": {
+       "Every village has a well, but in Orm it is called a spring.": "holds-on",
+       "The villages have springs and no wells.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Twins like the same food.\nSeen: three pairs did. New: Mia and Mo agree on nothing.",
+      "a": "Three of the four pairs we asked like the same food.",
+      "no": {
+       "Twins like the same food; Mia is only pretending.": "holds-on",
+       "The twins we asked never like the same food.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Loud engines are strong.\nSeen: four loud ones were. New: a loud one could not pull the cart.",
+      "a": "An engine can be loud and still be weak.",
+      "no": {
+       "Loud engines are strong, and the cart was at fault.": "holds-on",
+       "Loud engines are weak, and quiet ones are strong.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Ada’s essays are long.\nSeen: five long ones. New: the sixth has one page.",
+      "a": "Ada’s essays are usually long.",
+      "no": {
+       "Ada’s essays are long; one page can be long, too.": "holds-on",
+       "Ada writes short essays of one page.": "drops-it-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: All the doors open to the inside.\nSeen: 30 rooms. New: the fire door opens outward.",
+      "a": "All doors except the fire door open to the inside.",
+      "no": {
+       "All of them do; a fire door is not really a door.": "holds-on",
+       "The doors here open outward.": "drops-it-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pick-them-fairly",
+   "can": "gather",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a book with stories or chapters",
+      "c": "Chapters begin with somebody doing something."
+     },
+     {
+      "m": "a cookbook or ten recipes",
+      "c": "Most recipes need salt."
+     },
+     {
+      "m": "a dictionary",
+      "c": "Most words have more than one meaning."
+     },
+     {
+      "m": "a newspaper or magazine",
+      "c": "Headlines have a verb in them."
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "a claim to test: “{c}”",
+   "ask": "write down first which group the claim speaks about | make a rule for picking that you cannot bend: every third one, or names on slips drawn without looking | take ten, and note for each: fits or does not fit | count | write three sentences: how you picked, what you counted, and a claim that fits the count | look at one case that did not fit and say what is different about it | check three marks: the rule was written before you looked; the number is in the text; the claim has a word of the right size, such as “most” or “7 of 10”",
+   "watch": [
+    {
+     "see": "you wanted to skip one because it was odd",
+     "means": "then the rule has saved you from cheating yourself",
+     "next": "count it, and mention that it is odd"
+    },
+    {
+     "see": "all ten fit",
+     "means": "that is a good sign, and still not “all”",
+     "next": "write “all ten that I picked”"
+    },
+    {
+     "see": "half fit and half do not",
+     "means": "then the claim does not hold as it stands",
+     "next": "is there a difference between the halves?"
+    },
+    {
+     "see": "your ten are all alike",
+     "means": "your group was perhaps too narrow",
+     "next": "say in the text where you picked them"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-good-one-odd",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Games with simple rules last longest.",
+      "k": "chess, which has many rules and is very old"
+     },
+     {
+      "c": "People are kinder in bad weather.",
+      "k": "somebody who grabs the last seat in the rain"
+     },
+     {
+      "c": "The best stories have few characters.",
+      "k": "a thick family saga that you love"
+     },
+     {
+      "c": "What one makes by hand one keeps.",
+      "k": "a clay bowl that went to the attic at once"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a claim: “{c}”",
+   "ask": "write two examples that you would call typical, and one that is vivid but rare | ask of each: is it like most of the others? put the rare one aside | find a counterexample; for this claim perhaps: {k} | write a paragraph: the claim, a typical example told in two sentences, a second one in half a sentence, then the exception and what it means for the claim | read the claim again and change it if the exception demands it | check three marks: the reader learns why your example is typical; the exception is there; the claim and the exception can both be true",
+   "watch": [
+    {
+     "see": "the rare example is much more fun",
+     "means": "it catches the eye, but it does not carry the claim",
+     "next": "use it at the start and say that it is rare"
+    },
+    {
+     "see": "you cannot say why an example is typical",
+     "means": "then you only feel it",
+     "next": "how many others like it do you know?"
+    },
+    {
+     "see": "the exception eats up the whole paragraph",
+     "means": "one or two sentences are enough for it",
+     "next": "say what it changes, and go back"
+    },
+    {
+     "see": "the claim says “all”",
+     "means": "then no exception may exist",
+     "next": "write “most” or name the exception in the claim"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "order of cases and claim; different kinds of cases": "inductive-argumentation-in-composition",
+  "counterexamples in mathematics": "counterexamples-in-reasoning",
+  "kinds of evidence": "evidence-types-in-writing",
+  "school systems and colleges as examples": "taken off the page"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "https://plato.stanford.edu/entries/logic-inductive/",
+  "https://plato.stanford.edu/entries/fallacies/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "stand": "Can these examples speak for the whole group? Tap one. Then tap the check mark.",
+  "stand.w": "one or two cases were looked at, picked in no special way",
+  "stand.h": "the way they were found brings in one sort of case and leaves out others",
+  "stand.j": "the way of picking gives every kind a chance",
+  "stand.w1": "One bus on one morning is not “never.”",
+  "stand.h1": "Those in that line love it already; the others were not there.",
+  "stand.j1": "The lot gave every house the same chance.",
+  "stand.w2": "One cousin cannot speak for all left-handed people.",
+  "stand.h2": "Prize winners learn faster than most.",
+  "stand.j2": "Each tree had its say.",
+  "stand.w3": "One postcard may have lain in the sun.",
+  "stand.h3": "A book of farewells holds only that kind.",
+  "stand.j3": "Nearly every shop was looked at.",
+  "stand.w4": "One snail in one glass may have fallen in.",
+  "stand.h4": "The ones who make the noise mind it least.",
+  "stand.j4": "Everybody was counted, and not just on one day.",
+  "stand.w5": "One soup on one night can go wrong for anybody.",
+  "stand.h5": "The bad ones from 1700 fell down long ago.",
+  "stand.j5": "Every shelf was included, by a fixed rule.",
+  "stand.w6": "Two players are too few for a rule about tall people.",
+  "stand.h6": "Those who are unhappy may have stayed away from the party.",
+  "stand.j6": "Two from every box is a fair look.",
+  "stand.w7": "One famous poet is quickly thought of, and many others grew old.",
+  "stand.h7": "Those in the museum are the ones who made it.",
+  "stand.j7": "Each month had its turn.",
+  "stand.w8": "Two birthdays are few for “always.”",
+  "stand.h8": "Other dogs do not know cats.",
+  "stand.j8": "The spots were not picked by how they look.",
+  "stand.w9": "One lunch may have been a calm one anyway.",
+  "stand.h9": "Those who had trouble were still writing.",
+  "stand.j9": "Every guest counted, not only those who stayed long.",
+  "stand.w10": "One stolen bike says nothing about the color.",
+  "stand.h10": "Small children were never the readers of the paper.",
+  "stand.j10": "All were read, so nothing was left out.",
+  "stand.w11": "One night in one tent is little to go by.",
+  "stand.h11": "Those who write are mostly those who are upset.",
+  "stand.j11": "Each class had the same number of voices, and the names were drawn.",
+  "counter.i1": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i1.why": "Eleven of twelve still run.",
+  "counter.i2": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i2.why": "The odd case is from her schooldays, and that can be said.",
+  "counter.i3": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i3.why": "One known case can be named.",
+  "counter.i4": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i4.why": "The four cases differ in where the water comes from.",
+  "counter.i5": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i5.why": "“Anything” falls with one case, “many things” does not.",
+  "counter.i6": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i6.why": "The odd case is a day of another kind.",
+  "counter.i7": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i7.why": "The number says just what is known.",
+  "counter.i8": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i8.why": "Five of six is “most of those we read.”",
+  "counter.i9": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i9.why": "The ferns are plants, and three others still failed.",
+  "counter.i10": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i10.why": "Twelve of thirteen is a lot, but it is not all.",
+  "counter.i11": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i11.why": "We know what stands on them, and no more.",
+  "counter.i12": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i12.why": "Ten nights against one morning make “mostly.”",
+  "counter.i13": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i13.why": "One sad one does not undo the eight funny ones.",
+  "counter.i14": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i14.why": "Rules of language often have exceptions, and one can say so.",
+  "counter.i15": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i15.why": "Day and night differ, and the claim can say so.",
+  "counter.i16": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i16.why": "One of ninety-one is “hardly anyone.”",
+  "counter.i17": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i17.why": "The number tells the reader how rare it is.",
+  "counter.i18": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i18.why": "One early year does not make a new rule.",
+  "counter.i19": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i19.why": "All were tested, so the one exception can be named.",
+  "counter.i20": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i20.why": "One heavy, fast ship shows that something else matters, too.",
+  "counter.i21": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i21.why": "What was tried can be counted.",
+  "counter.i22": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i22.why": "The odd one went another way.",
+  "counter.i23": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i23.why": "Six of seven is still a strong record.",
+  "counter.i24": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i24.why": "Fifteen of sixteen is “most of those we read.”",
+  "counter.i25": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i25.why": "One wet week leaves many dry ones.",
+  "counter.i26": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i26.why": "The exception has a name and can be given it.",
+  "counter.i27": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i27.why": "With four pairs, the numbers say it best.",
+  "counter.i28": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i28.why": "One case is enough to show that it can happen.",
+  "counter.i29": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i29.why": "Five of six is “usually.”",
+  "counter.i30": "A case does not fit. Which claim is right for all that is known now? Tap one. Then tap the check mark.",
+  "counter.i30.why": "The exception has a reason and can be named."
+ }
+}

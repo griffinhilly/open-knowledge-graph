@@ -16,61 +16,91 @@ status: validated
 # Pythagorean Theorem Converse
 
 ## Core Idea
-The converse of the Pythagorean Theorem states: if a^2 + b^2 = c^2 for the sides of a triangle (where c is the longest side), then the triangle is a right triangle. Moreover, if a^2 + b^2 > c^2, the triangle is acute, and if a^2 + b^2 < c^2, the triangle is obtuse. This allows us to classify triangles by angle type using only side lengths.
+You know three sides of a triangle and want to know whether it has a right angle. Square them. If the two smaller squares add up to the largest, there is a right angle across from the longest side. If they add up to more, the triangle is acute. If less, it is obtuse. This is the converse of the Pythagorean theorem: from the sides to the angle.
 
 ## How It's Best Learned
-Give students sets of three side lengths and have them classify the triangle as right, acute, or obtuse using the Pythagorean inequality. Emphasize that c must be the longest side. Connect to the original theorem: the converse goes from sides to angle classification, while the original goes from a right angle to a side relationship.
+1. Put the three lengths in order. Are the two shorter ones together longer than the longest? If not, there is no triangle.
+2. Square all three.
+3. Compare the sum of the two smaller squares with the largest one.
+4. Equal means right, more means acute, and less means obtuse.
+5. Try 9, 12, 15: 81 + 144 = 225, right. Try 4, 5, 6: 41 and 36, acute. Try 4, 5, 7: 41 and 49, obtuse.
+6. Lay a string triangle of 30, 40 and 50 cm. Test the corner with a sheet of paper.
+
+If you are stuck, put the longest side alone on one side of the comparison.
 
 ## Common Misconceptions
-- Not assigning c to the longest side before checking the equation.
-- Confusing the direction of the inequality (a^2 + b^2 > c^2 is acute, not obtuse).
-- Thinking the converse is trivially true because the theorem is true; converses must be proven separately.
+- “3² + 5² is not 4², so no right angle.” The longest side must stand alone.
+- “221 is nearly 225, so it is right.” Exact numbers must be equal.
+- “a² + b² < c² means acute.” The longest side is too long for 90°, so the angle is wider: obtuse.
+- “4, 4, 9 is obtuse.” It is no triangle at all.
+- “I used the theorem.” Going from the sides to the angle uses the converse.
 
 ## Questions
 
 ```yaml
-- question: "A triangle has sides 6, 8, and 11. What type of triangle is it?"
+- question: "A triangle has sides 9, 12 and 15. What is true?"
   type: multiple-choice
   options:
-    - "Right — 6² + 8² = 100 is close enough to 11² = 121"
-    - "Acute — because the two shorter sides together exceed the longest side"
-    - "Obtuse — because 6² + 8² = 100 < 11² = 121"
-    - "Cannot be classified using side lengths alone"
-  answer: 2
-  explanation: "Assign the longest side to c: c = 11. Compute a² + b² = 36 + 64 = 100, and c² = 121. Since 100 < 121, we have a² + b² < c², which means the triangle is obtuse. The common error is reversing the inequalities — students often think 'the sum falls short, so it must be acute,' but the logic runs the other way: an obtuse angle makes the opposite side grow, so c² grows larger than a² + b²."
-
-- question: "Which set of side lengths forms a right triangle?"
-  type: multiple-choice
-  options:
-    - "5, 12, 14"
-    - "7, 24, 25"
-    - "3, 4, 6"
-    - "8, 15, 18"
+    - "It has a right angle across from 9."
+    - "It has a right angle across from 15."
+    - "It is obtuse, since 9 + 12 is over 15."
+    - "It is acute, since 15 is under 9 + 12."
   answer: 1
-  explanation: "Test each by assigning the largest side to c and checking a² + b² = c². For 7, 24, 25: 7² + 24² = 49 + 576 = 625 = 25². ✓ For 5, 12, 14: 25 + 144 = 169 ≠ 196. For 3, 4, 6: 9 + 16 = 25 ≠ 36. For 8, 15, 18: 64 + 225 = 289 ≠ 324. Only 7-24-25 satisfies the equation — this is a well-known Pythagorean triple."
+  explanation: "Here 81 + 144 = 225 = 15², and the right angle is across from the longest side. That 9 + 12 is more than 15 only says it is a triangle."
 
-- question: "If a triangle's sides satisfy a² + b² > c² (where c is the longest side), the triangle is obtuse."
-  type: true-false
-  answer: false
-  explanation: "This is the most common inequality mix-up. When a² + b² > c², the triangle is ACUTE. The logic: an obtuse angle causes the opposite side to grow longer, making c² exceed a² + b². Conversely, if a² + b² is MORE than c², the angle opposite c is less than 90° — the triangle is acute. Memory aid: 'acute means the sum is too big' (the sides are more than needed for a right angle)."
+- question: "A triangle has sides 4, 5 and 6. What kind of triangle is it?"
+  type: multiple-choice
+  options:
+    - "a right triangle"
+    - "an obtuse triangle"
+    - "It cannot be known."
+    - "an acute triangle"
+  answer: 3
+  explanation: "The smaller squares give 16 + 25 = 41, more than 36."
 
-- question: "The converse of the Pythagorean Theorem requires its own separate proof because a theorem being true does not guarantee its converse is also true."
+- question: "For the test, the longest side must be c."
   type: true-false
   answer: true
-  explanation: "This is a fundamental point in logic: the converse of a true statement is not automatically true. The standard proof of the converse constructs a companion right triangle with the same leg lengths, then uses SSS congruence to conclude that the original triangle must also have a right angle. Without this proof, we couldn't legitimately reverse the theorem's direction."
+  explanation: "The largest angle is across from the longest side. With a shorter side as c, the sum is always more than c², and a right angle would be missed."
 
-- question: "Why must c be assigned to the longest side before applying the Pythagorean converse? What goes wrong if you don't?"
+- question: "The converse of a true sentence is always true."
+  type: true-false
+  answer: false
+  explanation: "“If it rains, the street is wet” has a false converse. Each converse needs its own proof."
+
+- question: "What is the difference between the Pythagorean theorem and its converse?"
   type: short-answer
-  answer: "c must be the longest side because the inequality test is built around the relationship between the largest angle and its opposite side. The Pythagorean theorem says the hypotenuse (longest side, opposite the largest angle) satisfies a² + b² = c². If you assign c to a shorter side, a² + b² will almost always exceed c² — giving a misleading 'acute' result — even for right or obtuse triangles. The test only works correctly when c is the candidate for the role of hypotenuse."
-  explanation: "Example: for sides 3, 4, 5, if you mistakenly set c = 3, you get 4² + 5² = 41 > 9, suggesting 'acute' — but the triangle is actually right. The converse test classifies the angle opposite the longest side; only the longest side has any chance of being the hypotenuse."
+  answer: "The theorem starts with a right angle and says that a² + b² = c². The converse starts with a² + b² = c² and says that there is a right angle."
+  explanation: "One is for finding a side, the other for testing an angle."
 ```
 
 ## Explainer
 
-The Pythagorean Theorem you already know runs in one direction: *if* a triangle has a right angle, *then* the square of the hypotenuse equals the sum of the squares of the other two sides (a² + b² = c²). The **converse** reverses this: *if* the sides of a triangle satisfy a² + b² = c² (with c as the longest side), *then* the triangle must have a right angle. These are different logical claims, and a theorem being true does not automatically make its converse true — converses require their own proofs.
+Is the corner of a garden bed square? You have only a tape measure. Three lengths can tell you.
 
-The standard proof constructs a companion triangle. Given a triangle with sides a, b, c satisfying a² + b² = c², build a *second* triangle with legs a and b and a right angle between them. By the Pythagorean Theorem, that second triangle has hypotenuse √(a² + b²) = √(c²) = c. So both triangles have the same three side lengths. By the SSS (side-side-side) congruence rule you know from geometry, the two triangles are congruent — meaning the original triangle has a right angle too, in exactly the same position as the constructed one.
+The **Pythagorean theorem** says: if a triangle has a right angle, then a² + b² = c², where c is the longest side. The **converse** swaps the two parts: if a² + b² = c², then the triangle has a right angle. A converse is a new sentence and needs its own proof.
 
-The full classification extends this logic to all triangles. Imagine inflating or deflating the angle opposite the longest side c. When the angle is exactly 90°, we have a² + b² = c². If you *increase* that angle past 90° to make an **obtuse** triangle, the opposite side c grows longer, so a² + b² < c². If you *decrease* the angle below 90° for an **acute** triangle, c shrinks, so a² + b² > c². The inequality direction can feel counterintuitive — remember the rule as: **acute means the sum is too big** (the sides are "more than enough" for a right angle), while **obtuse means the sum is too small** (the sides "fall short").
+**Worked example.** The sides are 60, 80 and 100 cm.
 
-This theorem is a practical classification tool: given any three side lengths, assign the longest to c, compute a² + b² and c², compare, and immediately know the triangle type without measuring any angles. For example, sides 5, 12, 13: 5² + 12² = 25 + 144 = 169 = 13². Right triangle. Sides 5, 12, 14: 169 < 196, so obtuse. Sides 5, 12, 12: 169 > 144, so acute. The converse transforms a purely numerical test into a geometric conclusion — a powerful bridge between algebra and shape.
+- First, 60 + 80 is more than 100, so there is a triangle.
+- The smaller squares are 3,600 + 6,400 = 10,000.
+- The largest square is 100² = 10,000.
+- They are equal, so there is a right angle, across from the side of 100 cm.
+
+Here is the proof of the converse.
+
+- Triangle T has sides a, b and c with a² + b² = c².
+- Draw a right angle and give it legs of length a and b.
+- By the theorem, the longest side of this new triangle has the square a² + b².
+- That is c², so this side is c.
+- T and the new triangle have the same three sides.
+- So they are congruent by SSS (same shape and size).
+- The new one has a right angle, so T has one too.
+
+What if the sum is not equal? Keep a and b and open the angle between them. The third side gets longer. So if c² is larger than a² + b², the angle is wider than 90°, and the triangle is **obtuse**. If c² is smaller, the angle is narrower than 90°. When c is the longest side, the triangle is then **acute**.
+
+- For 4, 5, 6: 41 against 36, acute.
+- For 4, 5, 7: 41 against 49, obtuse.
+- For 4, 5, 10: no triangle, since 4 + 5 is less than 10.
+
+Measured lengths are never exact. If your numbers are nearly equal, you have nearly a right angle.

@@ -1,0 +1,992 @@
+{
+ "topic": "newtons-second-law-conceptual",
+ "learner": "self",
+ "understand": {
+  "law": "acceleration = net force / mass; the net force is what is left when all forces on the thing are added with their directions",
+  "meaning": "acceleration tells how much the velocity changes each second; it is not the speed",
+  "prop": "twice the net force gives twice the acceleration; twice the mass, with the same net force, gives half",
+  "unit": "1 newton gives 1 kilogram an acceleration of 1 m/s²",
+  "zero": "net force zero means no acceleration, not no motion"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses twice the force and twice the mass"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out net force, mass or acceleration, with friction too"
+  },
+  "state": {
+   "claim": "recognize",
+   "does": "tells acceleration from speed and net force from force"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "predicts, tries and explains what mass does to the same push"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the wrong step in a worked answer"
+  }
+ },
+ "errors": {
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "leaves-out-one-force": {
+   "looks": "counts one force only",
+   "suggests": "another force is in the story too",
+   "next": "list every force before you add"
+  },
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "subtracts-same-way-forces": {
+   "looks": "subtracts forces that point the same way",
+   "suggests": "forces in the same direction add up",
+   "next": "draw the arrows first"
+  },
+  "leaves-out-the-mass": {
+   "looks": "leaves out the mass",
+   "suggests": "the same force does less to a larger mass",
+   "next": "find the acceleration first"
+  },
+  "acc-as-up": {
+   "looks": "puts it under “gets faster”",
+   "suggests": "a push or a high speed is there, so it seems to get faster",
+   "next": "is any force left over in the direction of the motion?"
+  },
+  "acc-as-no": {
+   "looks": "puts it under “velocity stays the same”",
+   "suggests": "the speed looks steady, or the thing is at rest for a moment",
+   "next": "add up all the forces: is it really zero?"
+  },
+  "acc-as-dn": {
+   "looks": "puts it under “gets slower”",
+   "suggests": "a force against the motion is there, so it seems to slow down",
+   "next": "compare the two sides first; is the force against the motion the larger one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "force-up-mass-up",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "push-mass-speed-up",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "4 m/s²",
+      "no": {
+       "100 m/s²": "multiplies-instead",
+       "0.25 m/s²": "divides-the-wrong-way"
+      },
+      "show": "A net force of 20 N acts on a cart of 5 kg."
+     },
+     {
+      "id": "i2",
+      "a": "3 m/s²",
+      "no": {
+       "108 m/s²": "multiplies-instead",
+       "0.33 m/s²": "divides-the-wrong-way"
+      },
+      "show": "A net force of 18 N acts on a cart of 6 kg."
+     },
+     {
+      "id": "i3",
+      "a": "3 m/s²",
+      "no": {
+       "16 m/s²": "adds-instead",
+       "0.33 m/s²": "divides-the-wrong-way"
+      },
+      "show": "A net force of 12 N acts on a cart of 4 kg."
+     },
+     {
+      "id": "i4",
+      "a": "0.5 m/s²",
+      "no": {
+       "2 m/s²": "divides-the-wrong-way",
+       "72 m/s²": "multiplies-instead"
+      },
+      "show": "A net force of 6 N acts on a cart of 12 kg."
+     },
+     {
+      "id": "i5",
+      "a": "12 N",
+      "no": {
+       "4 N": "repeats-a-number",
+       "7 N": "adds-instead"
+      },
+      "show": "A sled of 4 kg speeds up by 3 m/s in each second."
+     },
+     {
+      "id": "i6",
+      "a": "50 N",
+      "no": {
+       "12.5 N": "divides-instead",
+       "27 N": "adds-instead"
+      },
+      "show": "A sled of 25 kg speeds up by 2 m/s in each second."
+     },
+     {
+      "id": "i7",
+      "a": "12 N",
+      "no": {
+       "5.33 N": "divides-instead",
+       "9.5 N": "adds-instead"
+      },
+      "show": "A sled of 8 kg speeds up by 1.5 m/s in each second."
+     },
+     {
+      "id": "i8",
+      "a": "30 N",
+      "no": {
+       "15 N": "halves-it",
+       "60 N": "repeats-a-number"
+      },
+      "show": "A sled of 60 kg speeds up by 0.5 m/s in each second."
+     },
+     {
+      "id": "i9",
+      "a": "4 m/s²",
+      "no": {
+       "20 m/s²": "stops-one-step-early",
+       "6 m/s²": "leaves-out-one-force"
+      },
+      "show": "You push a box of 5 kg with 30 N. Friction pushes back with 10 N."
+     },
+     {
+      "id": "i10",
+      "a": "3 m/s²",
+      "no": {
+       "30 m/s²": "stops-one-step-early",
+       "5 m/s²": "leaves-out-one-force"
+      },
+      "show": "You push a box of 10 kg with 50 N. Friction pushes back with 20 N."
+     },
+     {
+      "id": "i11",
+      "a": "6 m/s²",
+      "no": {
+       "3 m/s²": "halves-it",
+       "10 m/s²": "adds-opposite-forces"
+      },
+      "show": "You push a box of 3 kg with 24 N. Friction pushes back with 6 N."
+     },
+     {
+      "id": "i12",
+      "a": "5 m/s²",
+      "no": {
+       "5.62 m/s²": "leaves-out-one-force",
+       "6.25 m/s²": "adds-opposite-forces"
+      },
+      "show": "You push a box of 8 kg with 45 N. Friction pushes back with 5 N."
+     },
+     {
+      "id": "i13",
+      "a": "8 kg",
+      "no": {
+       "72 kg": "multiplies-instead",
+       "21 kg": "subtracts-instead"
+      },
+      "show": "A net force of 24 N makes a trolley speed up at 3 m/s²."
+     },
+     {
+      "id": "i14",
+      "a": "8 kg",
+      "no": {
+       "35 kg": "subtracts-instead",
+       "200 kg": "multiplies-instead"
+      },
+      "show": "A net force of 40 N makes a trolley speed up at 5 m/s²."
+     },
+     {
+      "id": "i15",
+      "a": "18 kg",
+      "no": {
+       "9 kg": "repeats-a-number",
+       "4.5 kg": "multiplies-instead"
+      },
+      "show": "A net force of 9 N makes a trolley speed up at 0.5 m/s²."
+     },
+     {
+      "id": "i16",
+      "a": "18 kg",
+      "no": {
+       "72 kg": "multiplies-instead",
+       "34 kg": "subtracts-instead"
+      },
+      "show": "A net force of 36 N makes a trolley speed up at 2 m/s²."
+     },
+     {
+      "id": "i17",
+      "a": "3 m/s²",
+      "no": {
+       "6 m/s²": "thinks-nothing-changes",
+       "12 m/s²": "turns-the-rule-round"
+      },
+      "show": "A cart speeds up at 6 m/s². Now it is loaded to 2 times the mass. The net force stays."
+     },
+     {
+      "id": "i18",
+      "a": "4 m/s²",
+      "no": {
+       "12 m/s²": "thinks-nothing-changes",
+       "9 m/s²": "subtracts-instead"
+      },
+      "show": "A cart speeds up at 12 m/s². Now it is loaded to 3 times the mass. The net force stays."
+     },
+     {
+      "id": "i19",
+      "a": "2 m/s²",
+      "no": {
+       "4 m/s²": "subtracts-instead",
+       "8 m/s²": "thinks-nothing-changes"
+      },
+      "show": "A cart speeds up at 8 m/s². Now it is loaded to 4 times the mass. The net force stays."
+     },
+     {
+      "id": "i20",
+      "a": "2 m/s²",
+      "no": {
+       "50 m/s²": "turns-the-rule-round",
+       "1 m/s²": "halves-it"
+      },
+      "show": "A cart speeds up at 10 m/s². Now it is loaded to 5 times the mass. The net force stays."
+     },
+     {
+      "id": "i21",
+      "a": "5 m/s²",
+      "no": {
+       "1 m/s²": "subtracts-same-way-forces",
+       "3 m/s²": "leaves-out-one-force"
+      },
+      "show": "Two people push a cart of 10 kg the same way, with 30 N and 20 N. There is no friction."
+     },
+     {
+      "id": "i22",
+      "a": "5 m/s²",
+      "no": {
+       "1.25 m/s²": "subtracts-same-way-forces",
+       "40 m/s²": "stops-one-step-early"
+      },
+      "show": "Two people push a cart of 8 kg the same way, with 15 N and 25 N. There is no friction."
+     },
+     {
+      "id": "i23",
+      "a": "5 m/s²",
+      "no": {
+       "3 m/s²": "leaves-out-one-force",
+       "1 m/s²": "subtracts-same-way-forces"
+      },
+      "show": "Two people push a cart of 20 kg the same way, with 40 N and 60 N. There is no friction."
+     },
+     {
+      "id": "i24",
+      "a": "5 m/s²",
+      "no": {
+       "1 m/s²": "subtracts-same-way-forces",
+       "3 m/s²": "leaves-out-one-force"
+      },
+      "show": "Two people push a cart of 6 kg the same way, with 12 N and 18 N. There is no friction."
+     },
+     {
+      "id": "i25",
+      "a": "20 N",
+      "no": {
+       "30 N": "stops-one-step-early",
+       "10 N": "halves-it"
+      },
+      "show": "A box of 10 kg is pushed with 50 N and speeds up at 3 m/s²."
+     },
+     {
+      "id": "i26",
+      "a": "12 N",
+      "no": {
+       "28 N": "adds-opposite-forces",
+       "8 N": "stops-one-step-early"
+      },
+      "show": "A box of 4 kg is pushed with 20 N and speeds up at 2 m/s²."
+     },
+     {
+      "id": "i27",
+      "a": "5 N",
+      "no": {
+       "65 N": "adds-opposite-forces",
+       "35 N": "repeats-a-number"
+      },
+      "show": "A box of 6 kg is pushed with 35 N and speeds up at 5 m/s²."
+     },
+     {
+      "id": "i28",
+      "a": "30 N",
+      "no": {
+       "15 N": "halves-it",
+       "60 N": "repeats-a-number"
+      },
+      "show": "A box of 20 kg is pushed with 60 N and speeds up at 1.5 m/s²."
+     },
+     {
+      "id": "i29",
+      "a": "12 m/s",
+      "no": {
+       "1.33 m/s": "divides-instead",
+       "4 m/s": "stops-one-step-early"
+      },
+      "show": "A net force of 20 N acts on a cart of 5 kg for 3 seconds. It starts from rest."
+     },
+     {
+      "id": "i30",
+      "a": "8 m/s",
+      "no": {
+       "0.5 m/s": "divides-instead",
+       "2 m/s": "stops-one-step-early"
+      },
+      "show": "A net force of 12 N acts on a cart of 6 kg for 4 seconds. It starts from rest."
+     },
+     {
+      "id": "i31",
+      "a": "15 m/s",
+      "no": {
+       "3 m/s": "stops-one-step-early",
+       "150 m/s": "leaves-out-the-mass"
+      },
+      "show": "A net force of 30 N acts on a cart of 10 kg for 5 seconds. It starts from rest."
+     },
+     {
+      "id": "i32",
+      "a": "3 m/s",
+      "no": {
+       "0.08 m/s": "divides-instead",
+       "0.5 m/s": "stops-one-step-early"
+      },
+      "show": "A net force of 8 N acts on a cart of 16 kg for 6 seconds. It starts from rest."
+     }
+    ]
+   }
+  },
+  {
+   "id": "speeding-up-or-not",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "acc",
+    "groups": {
+     "up": "gets faster",
+     "no": "velocity stays the same",
+     "dn": "gets slower"
+    },
+    "items": [
+     {
+      "t": "A bus moves forward. Forward 900 N, backward 600 N.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A falling apple has just left the branch.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A cyclist rolls downhill; along the road gravity pulls more than air and tires hold back.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A sled moves left. The dog pulls left with 80 N, friction holds with 50 N.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A heavy barge barely creeps, but the tug pulls harder than the water holds.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A cart rolls east. The only force on it points east.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A train leaves the station; the engine beats all that holds it back.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A puck slides north, and a stick pushes it north.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A loaded truck pulls out onto the road, slowly, with the engine just stronger than the drag.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The cart moves right. Net force: 2 N to the right.",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A skydiver in the first second of the jump",
+      "g": "up",
+      "e": {
+       "no": "acc-as-no",
+       "dn": "acc-as-dn"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A parachutist sinks steadily. Air pushes up 700 N, gravity pulls down 700 N.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A car goes at a steady 100 km/h on a straight road.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A parked truck of 20,000 kg",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A probe drifts far from any star with its engine off.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A crate slides at a steady speed while you push it with 60 N.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A box stays put although you push with 20 N.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A lamp hangs from a ceiling.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A fast train on a straight track, driving force and drag both 40,000 N",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An elevator climbs 2 m in each second, second after second.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two teams pull a rope, 500 N each way; the rope does not move.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A swimmer covers 1 m each second; strokes and drag are equal.",
+      "g": "no",
+      "e": {
+       "up": "acc-as-up",
+       "dn": "acc-as-dn"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A ball rolls over grass after the kick.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A car brakes at a red light.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A ball on its way up after a toss",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A boat moves forward with the motor off.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A crate moves right. You push right with 30 N, friction is 50 N.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A skater coasts over rough ice.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A sled moves west. Net force: 5 N to the east.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A parachute has just opened; air now pushes up more than gravity pulls down.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A cyclist stops pedaling on a flat road.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A plane has landed and its engines push backward.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A paper plane glides level through still air, and nothing pushes it on.",
+      "g": "dn",
+      "e": {
+       "up": "acc-as-up",
+       "no": "acc-as-no"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-coins-one-push",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "one large coin",
+      "b": "two of these coins taped together",
+      "r": "the single coin comes out farther"
+     },
+     {
+      "a": "two coins taped together",
+      "b": "four of the same coins taped together",
+      "r": "the pair comes out farther"
+     },
+     {
+      "a": "an eraser",
+      "b": "the same kind of eraser with two coins taped on top",
+      "r": "the bare eraser comes out farther, if both slide on the same side"
+     },
+     {
+      "a": "one bottle cap",
+      "b": "the same kind of cap with modeling clay inside",
+      "r": "the empty cap comes out faster and usually farther"
+     },
+     {
+      "a": "a small empty card box, such as one for tea bags",
+      "b": "the same box with ten coins inside",
+      "r": "the empty box shoots off faster and farther"
+     }
+    ]
+   },
+   "materials": "a strip of stiff card about 20 cm long; {a}; {b}; a ruler; paper and pencil; a table with free space behind it",
+   "setup": "fold the card strip into a V | press the V nearly flat between {a} on one side and {b} on the other, all lying on the table | nothing is lifted or thrown",
+   "ask": "write down first which one will leave faster, and why | open your fingers from both at once, so that the card springs open | five tries; measure both ways each time and take the middle results | usual result: {r} | explain with a = F/m: the card pushes both sides equally hard, so what is different? | friction slows both afterward; does that spoil the test? the heavier one has more friction and more mass, so on the same table both slow down alike",
+   "watch": [
+    {
+     "see": "you say the heavy side got less push",
+     "means": "the card pushes both sides equally hard, at the same time",
+     "next": "say what differs: the mass, so the acceleration"
+    },
+    {
+     "see": "the results jump about",
+     "means": "the card did not touch both in the middle, or one finger let go late",
+     "next": "mark the places with pencil and do five more"
+    },
+    {
+     "see": "you explain it with the same force and unlike masses",
+     "means": "that is the second law, used right",
+     "next": "predict what happens with equal things on both sides"
+    }
+   ],
+   "safety": "keep the pieces flat on the table and your face away from the card; small parts are a choking risk for a child under 3 or one who mouths things: count them and put them away"
+  },
+  {
+   "id": "mend-the-force-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A cart has a net force of 0, so it stands still.",
+      "e": "net force 0 means the velocity does not change; it may roll on at a steady 5 m/s"
+     },
+     {
+      "x": "A box of 10 kg is pushed with 50 N against 20 N of friction, so a = 50 / 10 = 5 m/s².",
+      "e": "net force first: 50 − 20 = 30; then 30 / 10 = 3 m/s²"
+     },
+     {
+      "x": "Twice the mass and twice the force: four times the acceleration.",
+      "e": "(2 × F) / (2 × m) is the same as F / m: the acceleration stays"
+     },
+     {
+      "x": "A larger force always means a larger speed.",
+      "e": "force gives acceleration; a small force for a long time can bring more speed: 2 m/s² for 10 seconds gives 20 m/s, 5 m/s² for 2 seconds gives 10 m/s"
+     },
+     {
+      "x": "A truck cannot accelerate, since it is too heavy.",
+      "e": "any net force will do it: 3,000 N on 6,000 kg gives 0.5 m/s²"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody writes: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | write a new false claim about force and mass and mend that one too",
+   "watch": [
+    {
+     "see": "you say it is wrong but give no numbers",
+     "means": "a feeling is not a test yet",
+     "next": "take 10 kg and choose a force"
+    },
+    {
+     "see": "you mix up speed and acceleration",
+     "means": "speed: how fast now; acceleration: how much it changes each second",
+     "next": "ask: does the number change?"
+    },
+    {
+     "see": "your new sentence says “net force”",
+     "means": "you have the most important word",
+     "next": "explain to somebody what net means"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "push-mass-speed-up, force-up-mass-up",
+  "new place": "two-coins-one-push",
+  "find the error and counterexample": "mend-the-force-claim"
+ },
+ "left_out": {
+  "inertia with two carts": "inertia-and-mass",
+  "arrows for forces": "free-body-diagrams-intro",
+  "force-up-mass-up": "bare x and y; the about text says: when y is always x times the same number, x is the net force and y the acceleration (mass kept); when x times y stays the same, x is the mass and y the acceleration (force kept)"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how large is the acceleration?",
+  "num.i1.why": "acceleration = net force / mass: 20 / 5 = 4",
+  "num.i2": "how large is the acceleration?",
+  "num.i2.why": "acceleration = net force / mass: 18 / 6 = 3",
+  "num.i3": "how large is the acceleration?",
+  "num.i3.why": "acceleration = net force / mass: 12 / 4 = 3",
+  "num.i4": "how large is the acceleration?",
+  "num.i4.why": "acceleration = net force / mass: 6 / 12 = 0.5",
+  "num.i5": "how large is the net force?",
+  "num.i5.why": "net force = mass × acceleration: 4 × 3 = 12",
+  "num.i6": "how large is the net force?",
+  "num.i6.why": "net force = mass × acceleration: 25 × 2 = 50",
+  "num.i7": "how large is the net force?",
+  "num.i7.why": "net force = mass × acceleration: 8 × 1.5 = 12",
+  "num.i8": "how large is the net force?",
+  "num.i8.why": "net force = mass × acceleration: 60 × 0.5 = 30",
+  "num.i9": "how large is the acceleration?",
+  "num.i9.why": "net force: 30 − 10 = 20; acceleration: 20 / 5 = 4",
+  "num.i10": "how large is the acceleration?",
+  "num.i10.why": "net force: 50 − 20 = 30; acceleration: 30 / 10 = 3",
+  "num.i11": "how large is the acceleration?",
+  "num.i11.why": "net force: 24 − 6 = 18; acceleration: 18 / 3 = 6",
+  "num.i12": "how large is the acceleration?",
+  "num.i12.why": "net force: 45 − 5 = 40; acceleration: 40 / 8 = 5",
+  "num.i13": "what is its mass?",
+  "num.i13.why": "mass = net force / acceleration: 24 / 3 = 8",
+  "num.i14": "what is its mass?",
+  "num.i14.why": "mass = net force / acceleration: 40 / 5 = 8",
+  "num.i15": "what is its mass?",
+  "num.i15.why": "mass = net force / acceleration: 9 / 0.5 = 18",
+  "num.i16": "what is its mass?",
+  "num.i16.why": "mass = net force / acceleration: 36 / 2 = 18",
+  "num.i17": "how large is the acceleration now?",
+  "num.i17.why": "2 times the mass, half of the acceleration: 6 / 2 = 3",
+  "num.i18": "how large is the acceleration now?",
+  "num.i18.why": "3 times the mass, one third of the acceleration: 12 / 3 = 4",
+  "num.i19": "how large is the acceleration now?",
+  "num.i19.why": "4 times the mass, one quarter of the acceleration: 8 / 4 = 2",
+  "num.i20": "how large is the acceleration now?",
+  "num.i20.why": "5 times the mass, one fifth of the acceleration: 10 / 5 = 2",
+  "num.i21": "how large is the acceleration?",
+  "num.i21.why": "net force: 30 + 20 = 50; acceleration: 50 / 10 = 5",
+  "num.i22": "how large is the acceleration?",
+  "num.i22.why": "net force: 15 + 25 = 40; acceleration: 40 / 8 = 5",
+  "num.i23": "how large is the acceleration?",
+  "num.i23.why": "net force: 40 + 60 = 100; acceleration: 100 / 20 = 5",
+  "num.i24": "how large is the acceleration?",
+  "num.i24.why": "net force: 12 + 18 = 30; acceleration: 30 / 6 = 5",
+  "num.i25": "how large is the friction?",
+  "num.i25.why": "net force: 10 × 3 = 30; friction takes the rest: 50 − 30 = 20",
+  "num.i26": "how large is the friction?",
+  "num.i26.why": "net force: 4 × 2 = 8; friction takes the rest: 20 − 8 = 12",
+  "num.i27": "how large is the friction?",
+  "num.i27.why": "net force: 6 × 5 = 30; friction takes the rest: 35 − 30 = 5",
+  "num.i28": "how large is the friction?",
+  "num.i28.why": "net force: 20 × 1.5 = 30; friction takes the rest: 60 − 30 = 30",
+  "num.i29": "how fast is it then?",
+  "num.i29.why": "acceleration: 20 / 5 = 4; gained in 3 seconds: 4 × 3 = 12",
+  "num.i30": "how fast is it then?",
+  "num.i30.why": "acceleration: 12 / 6 = 2; gained in 4 seconds: 2 × 4 = 8",
+  "num.i31": "how fast is it then?",
+  "num.i31.why": "acceleration: 30 / 10 = 3; gained in 5 seconds: 3 × 5 = 15",
+  "num.i32": "how fast is it then?",
+  "num.i32.why": "acceleration: 8 / 16 = 0.5; gained in 6 seconds: 0.5 × 6 = 3",
+  "acc.up": "every item has its own reason",
+  "acc.r1": "300 N are left over in the direction of the motion.",
+  "acc.r2": "gravity is hardly opposed at first, so the net force points down, the way it moves",
+  "acc.r3": "what is left over points downhill, along the motion",
+  "acc.r4": "30 N to the left are left over, and it moves left",
+  "acc.r5": "slow does not matter: a force is left over along the motion",
+  "acc.r6": "nothing cancels that force",
+  "acc.r7": "net force along the motion: the speed grows",
+  "acc.r8": "the push points the way it already moves",
+  "acc.r9": "a small net force on a large mass: a small acceleration, but there is one",
+  "acc.r10": "small, but along the motion",
+  "acc.r11": "the air pushes less than gravity pulls at that moment",
+  "acc.no": "every item has its own reason",
+  "acc.r12": "the two cancel; the motion goes on as it is",
+  "acc.r13": "steady and straight: the engine just makes up for drag and friction",
+  "acc.r14": "it stands, and nothing is left over",
+  "acc.r15": "no force acts, and it goes on at the same speed",
+  "acc.r16": "steady speed means friction is 60 N too",
+  "acc.r17": "friction holds with 20 N: net force zero",
+  "acc.r18": "the cord pulls up just as hard as gravity pulls down",
+  "acc.r19": "high speed, but zero net force",
+  "acc.r20": "the cable pulls exactly as hard as gravity",
+  "acc.r21": "equal and opposite: nothing is left over",
+  "acc.r22": "equal forces, unchanged velocity",
+  "acc.dn": "every item has its own reason",
+  "acc.r23": "only the grass and the air push along the ground, and both push backward",
+  "acc.r24": "the road pushes back on the wheels, against the motion",
+  "acc.r25": "gravity points down while it moves up",
+  "acc.r26": "the water holds it back and nothing drives it",
+  "acc.r27": "20 N to the left are left over, against the motion",
+  "acc.r28": "a small friction, and nothing against it",
+  "acc.r29": "the net force points against the motion",
+  "acc.r30": "still falling, but the net force points up",
+  "acc.r31": "air and tires push back, and nothing pushes forward",
+  "acc.r32": "backward force on a forward motion",
+  "acc.r33": "the drag points against its motion",
+  "acc": "is the thing accelerating, and which way does it change?"
+ }
+}

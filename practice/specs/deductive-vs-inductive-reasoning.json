@@ -1,0 +1,990 @@
+{
+ "topic": "deductive-vs-inductive-reasoning",
+ "learner": "self",
+ "understand": {
+  "ded": "deductive: if the reasons are true, the conclusion must be true; nothing new can upset it as long as the reasons stand",
+  "ind": "inductive: the reasons make the conclusion likely; something new can make it stronger, weaker or false",
+  "test": "the test is not where it starts (“from general to special”), but how tight it is: could the reasons be true and the conclusion false?",
+  "strong": "an inductive argument is stronger with more cases, more varied cases, a careful conclusion and no hidden choice",
+  "both": "finding and proving: examples lead to a guess, a deduction can settle it",
+  "false": "a deduction from a false reason can end in something false; it is as good as its reasons",
+  "name": "“mathematical induction” is a kind of deduction, in spite of its name"
+ },
+ "can": {
+  "tight": {
+   "claim": "recognize",
+   "does": "judges how tightly the conclusion hangs on the reasons"
+  },
+  "news": {
+   "claim": "transfer",
+   "does": "sees whether news makes an inductive argument stronger or weaker"
+  },
+  "prove": {
+   "claim": "produce",
+   "does": "finds a rule from cases and then gives a reason that covers all cases"
+  },
+  "border": {
+   "claim": "explain",
+   "does": "shows with four arguments that the direction is not what matters"
+  }
+ },
+ "errors": {
+  "taken-for-certain": {
+   "looks": "thinks that it must be so",
+   "suggests": "the conclusion is surely true, or sounds very likely",
+   "next": "try to tell a story in which the reasons are true and the conclusion is false"
+  },
+  "taken-for-likely": {
+   "looks": "thinks that it is only likely",
+   "suggests": "doubtful reasons can make it seem only likely. Any reasons can seem to give some support",
+   "next": "take the reasons as true. Must the conclusion hold? If not, do they speak for it at all?"
+  },
+  "taken-for-no-support": {
+   "looks": "thinks that the reasons do nothing for it",
+   "suggests": "the conclusion is not certain, or a reason sounds false. That can look like no support",
+   "next": "ask: is it more likely with these reasons than without them?"
+  },
+  "taken-for-stronger": {
+   "looks": "thinks that the news makes it stronger",
+   "suggests": "more news sounds like more support",
+   "next": "ask: does the news speak for the same conclusion?"
+  },
+  "taken-for-weaker": {
+   "looks": "thinks that the news makes it weaker",
+   "suggests": "the news is a surprise",
+   "next": "ask: is there now a reason to expect something else?"
+  },
+  "taken-for-no-change": {
+   "looks": "thinks that the news changes nothing",
+   "suggests": "it is about something small",
+   "next": "ask: does it say something about how the cases were chosen, or how alike they are?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "must-likely-or-nothing",
+   "can": "tight",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "d": "it must be true (deductive)",
+     "i": "it becomes likely, but could be false (inductive)",
+     "n": "the reasons give it no support"
+    },
+    "items": [
+     {
+      "t": "Every ticket in this box is blue. I draw one from it. So it will be blue.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Kim is taller than Leo, and Leo is taller than Mia. So Kim is taller than Mia.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The key is in the drawer or in the coat. It is not in the coat. So it is in the drawer.",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "If it is Tuesday, the museum is closed. It is Tuesday. So the museum is closed.",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "All stones can float. A pebble is a stone. So a pebble can float.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "This figure has exactly three sides. So it does not have four.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Twelve children sit in eleven chairs, and each child sits in a chair. So at least two share one.",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "None of the boxes on the shelf is empty. The red box is on the shelf. So there is something in it.",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Ada was born after Ben, and Ben was born after 2010. So Ada was born after 2010.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The sum of two even numbers is even. 14 and 38 are even. So 14 + 38 is even.",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Only members have a key. Ruta has a key. So Ruta is a member.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The bus runs every ten minutes, exactly. One left at 8:00. So one leaves at 8:30.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Rex is a dog and is brown. So Rex is brown.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "i": "taken-for-likely",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The last forty tickets from this box were blue. So the next one will be blue.",
+      "g": "i",
+      "w": "r14",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Every morning this month the baker opened at six. So he will open at six tomorrow.",
+      "g": "i",
+      "w": "r15",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The street is wet, and people carry umbrellas. So it has been raining.",
+      "g": "i",
+      "w": "r16",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Nine of ten seeds from this bag have sprouted so far. So this one will sprout too.",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "I have seen three hundred robins, and all built nests. So all robins do.",
+      "g": "i",
+      "w": "r18",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Her footprints lead to the lake, and her towel is gone. So she has gone swimming.",
+      "g": "i",
+      "w": "r19",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Four doctors who examined him separately say that it is a sprain. So it is a sprain.",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Omar has won all his eleven games against Tim. So he will win on Sunday too.",
+      "g": "i",
+      "w": "r21",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Most houses in this street have a cellar. Number 12 is in this street. So it has a cellar.",
+      "g": "i",
+      "w": "r22",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The clock has been right each time we checked it. So it is right now.",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Crows, jays and magpies hide food, and they are related. So ravens, their relatives, do so too.",
+      "g": "i",
+      "w": "r24",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "Dark clouds have brought rain here on nearly every day like this. So take an umbrella: it is going to rain.",
+      "g": "i",
+      "w": "r25",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "The first twenty pages of the old book are in Latin. So the rest is in Latin as well.",
+      "g": "i",
+      "w": "r26",
+      "e": {
+       "d": "taken-for-certain",
+       "n": "taken-for-no-support"
+      }
+     },
+     {
+      "t": "It rained on Monday. So my aunt likes figs.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "The box is red. So there are more than ten tickets in it.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "Kim likes plums. So her brother speaks Finnish.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "Nobody has asked for the lost hat. So it was made in Lima.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "The museum is closed on Tuesdays. So the paintings in it are old.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "Seven is an odd number. So the seventh guest will be late.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "The coin has come up heads five times. The coin is fair. So now tails is more likely.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "He has a loud voice. So what he says about the bridge is false.",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "The bus was yellow. So it left at noon.",
+      "g": "n",
+      "w": "r35",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "My name begins with M. So I was born in May.",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "The cake was eaten on Friday. So it had been baked in a round pan.",
+      "g": "n",
+      "w": "r37",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "There are clouds on the photo. So it was taken by somebody left-handed.",
+      "g": "n",
+      "w": "r38",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     },
+     {
+      "t": "This word has six letters. So it is older than that one.",
+      "g": "n",
+      "w": "r39",
+      "e": {
+       "d": "taken-for-certain",
+       "i": "taken-for-likely"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-news-do",
+   "can": "news",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "s": "it makes the conclusion more likely",
+     "w": "it makes the conclusion less likely",
+     "n": "it changes hardly anything"
+    },
+    "items": [
+     {
+      "t": "Ten seeds from the bag sprouted. So the rest will sprout too. News: a hundred more have been tried, and all came up.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The three dogs that I met in the park were friendly. So dogs here are friendly. News: a friend met twenty others there, big and small, all friendly.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The footprints fit Leo's shoes. So Leo was here. News: his cap is lying beside them.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The pill helped five people with headaches. So it helps. News: two hundred got it by lot, two hundred got a sugar pill, and far more of the first felt better.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Kim's cake rose four times with this recipe. So it will rise for you. News: it also rose in three other kitchens with other ovens.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The bridge held ten carts. So it will hold ours. News: some of the ten were twice as heavy as ours.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The old map shows a well here. So there is one. News: a letter from the same time mentions the well, too.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Six people from the village say that the ferry stops in winter. So it does. News: the ferryman says so himself.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "I looked at five pages of the book, and there was a picture on each. So it is full of pictures. News: the five pages were picked by lot.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Our cat hid before the last two storms. So she can feel storms coming. News: she did so before the next eight storms as well, and never on quiet days.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The well water made two people ill. So something is wrong with it. News: a laboratory has found germs in it.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "This key opened three doors on the floor. So it opens them all. News: the locksmith says that he put in the same lock everywhere.",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "w": "taken-for-weaker",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Ten seeds from the bag sprouted. So the rest will sprout too. News: the ten lay on top, and the bottom of the bag is damp and smells of mold.",
+      "g": "w",
+      "w": "r13",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The three dogs that I met in the park were friendly. So dogs here are friendly. News: all three belong to the dog trainer.",
+      "g": "w",
+      "w": "r14",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The footprints fit Leo's shoes. So Leo was here. News: half the school wears these shoes.",
+      "g": "w",
+      "w": "r15",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The pill helped five people with headaches. So it helps. News: a hundred others took it and felt nothing, and nobody had mentioned them.",
+      "g": "w",
+      "w": "r16",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Kim's cake rose four times with this recipe. So it will rise for you. News: you live high in the mountains, and there dough behaves in another way.",
+      "g": "w",
+      "w": "r17",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The bridge held ten carts. So it will hold ours. News: since then the flood has torn away a post.",
+      "g": "w",
+      "w": "r18",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The old map shows a well here. So there is one. News: the man who drew it had never been here.",
+      "g": "w",
+      "w": "r19",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Six people from the village say that the ferry stops in winter. So it does. News: all six heard it from one and the same man.",
+      "g": "w",
+      "w": "r20",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "I looked at five pages of the book, and there was a picture on each. So it is full of pictures. News: the book fell open at those pages, for thick picture paper had been bound in just there.",
+      "g": "w",
+      "w": "r21",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Our cat hid before the last two storms. So she can feel storms coming. News: she hides on most other days as well.",
+      "g": "w",
+      "w": "r22",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "The well water made two people ill. So something is wrong with it. News: the two had also eaten the same old fish.",
+      "g": "w",
+      "w": "r23",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "This key opened three doors on the floor. So it opens them all. News: the other doors have a lock of another make.",
+      "g": "w",
+      "w": "r24",
+      "e": {
+       "s": "taken-for-stronger",
+       "n": "taken-for-no-change"
+      }
+     },
+     {
+      "t": "Ten seeds from the bag sprouted. So the rest will sprout too. News: the bag was tied with a green string.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The three dogs that I met in the park were friendly. So dogs here are friendly. News: I was wearing a scarf on the second day.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The footprints fit Leo's shoes. So Leo was here. News: Leo was born on a Sunday.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The pill helped five people with headaches. So it helps. News: the pill box has a new picture on it.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "Kim's cake rose four times with this recipe. So it will rise for you. News: Kim found the recipe on a Tuesday.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The bridge held ten carts. So it will hold ours. News: a poet has written about the bridge.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The old map shows a well here. So there is one. News: the map is kept in a leather tube.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "Six people from the village say that the ferry stops in winter. So it does. News: two of the six have the same first name.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "I looked at five pages of the book, and there was a picture on each. So it is full of pictures. News: my sister has a book by another writer.",
+      "g": "n",
+      "w": "r33",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "Our cat hid before the last two storms. So she can feel storms coming. News: the neighbor's fence was painted.",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "The well water made two people ill. So something is wrong with it. News: the well is older than the church.",
+      "g": "n",
+      "w": "r35",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     },
+     {
+      "t": "This key opened three doors on the floor. So it opens them all. News: the key hangs on a red ribbon.",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "s": "taken-for-stronger",
+       "w": "taken-for-weaker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-it-then-prove-it",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "three whole numbers in a row, added up",
+      "h": "what is the sum of 4, 5, 6? of 10, 11, 12? what can it always be divided by?",
+      "x": "the sum is three times the middle one: take one from the largest and give it to the smallest"
+     },
+     {
+      "r": "an odd number and an odd number, added up",
+      "h": "draw odd numbers as pairs of dots with one dot left over",
+      "x": "the two leftover dots make a pair"
+     },
+     {
+      "r": "a whole number times the next one",
+      "h": "3 x 4, 6 x 7, 9 x 10: odd or even?",
+      "x": "of two neighbors one is even, and even times anything is even"
+     },
+     {
+      "r": "a two-digit number minus the number with its digits swapped, the larger minus the smaller",
+      "h": "52 - 25, 71 - 17: what can it always be divided by?",
+      "x": "(10a + b) - (10b + a) = 9a - 9b: always a multiple of 9"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "look at: {r}",
+   "ask": "try five cases and write them under one another | hint: {h} | write your guess: “It is always ...”; how sure are you now, and why not quite sure? | try two strange cases, very large or very small | now look for a reason that works without any numbers of its own: dots, letters or words | compare: {x} | write “inductive” beside one part of your page and “deductive” beside the other; what did each part give you?",
+   "watch": [
+    {
+     "see": "you stop after the five cases",
+     "means": "five cases are a guess with support",
+     "next": "ask: what would I say to somebody who does not believe in the sixth?"
+    },
+    {
+     "see": "your reason uses the number 5 again",
+     "means": "then it is one more case",
+     "next": "put a letter or the word “any” in its place"
+    },
+    {
+     "see": "you find a reason at once",
+     "means": "then test it on a case, to see whether you have made a slip",
+     "next": "write both parts all the same"
+    },
+    {
+     "see": "the rule in your guess is weaker than possible",
+     "means": "it can still be true",
+     "next": "look whether something larger always divides it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "general-to-special-is-not-the-test",
+   "can": "border",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "All squares have four sides. All figures with four sides have four corners. So all squares have four corners.\nThe first spider had eight legs. So the next spider will have eight legs.",
+      "y": "1 goes from general to general and is deductive; 2 goes from one case to the next and is inductive"
+     },
+     {
+      "x": "Lima is in Peru, and Lina lives in Lima. So Lina lives in Peru.\nAll summers so far have been warm here. So next summer will be warm.",
+      "y": "1 goes from single facts to a single fact and is deductive; 2 goes from “all so far” to one case and is inductive"
+     },
+     {
+      "x": "Kofi has two brothers. So Kofi has at least one brother.\nNearly all buses are late when it snows. It is snowing. So this bus will be late.",
+      "y": "1 has a single case and is deductive; 2 begins with a general rule and is inductive"
+     },
+     {
+      "x": "No cat barks. So nothing that barks is a cat.\nThis glass broke when it fell, and that one did too. So glasses break when they fall.",
+      "y": "1 goes from general to general and is deductive; 2 goes from cases to a rule and is inductive"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "many people say: “deductive means from the general to the particular, inductive means the other way round”\ntwo arguments\n{x}",
+   "ask": "write for each: does it go from the general to the particular, from the particular to the general, or neither? | write for each: must the conclusion be true if the reasons are true? | compare: {y} | does the common saying sort them rightly? | write a better test in one sentence | make up an argument that starts with a general rule and still is only likely",
+   "watch": [
+    {
+     "see": "you trust the saying more than your result",
+     "means": "it fits many textbook cases, that is why it lives on",
+     "next": "write the case that it gets wrong"
+    },
+    {
+     "see": "you call an argument inductive because you doubt its reasons",
+     "means": "whether the reasons are true is another question",
+     "next": "write “suppose it is true that ...” above it"
+    },
+    {
+     "see": "your own argument has all in it",
+     "means": "then it is probably tight",
+     "next": "put most or nearly every there"
+    },
+    {
+     "see": "both words are new to you",
+     "means": "must and likely do the same job",
+     "next": "write them beside the words"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "valid and invalid forms": "valid-vs-invalid-arguments",
+  "guess, test, proof with numbers": "conjectures-and-testing"
+ },
+ "sources": [
+  "https://iep.utm.edu/deductive-inductive-arguments/"
+ ],
+ "lines": {
+  "g1.r1": "If all are blue, no other can come out.",
+  "g1.r2": "There is no way to draw it otherwise.",
+  "g1.r3": "Two places, one struck out.",
+  "g1.r4": "The rule holds, and its if-part is true.",
+  "g1.r5": "The first reason is false. If it were true, the pebble would float.",
+  "g1.r6": "Three rules out four.",
+  "g1.r7": "One child is always left over.",
+  "g1.r8": "The red box is one of those.",
+  "g1.r9": "Later than later is later still.",
+  "g1.r10": "One need not even add them up.",
+  "g1.r11": "A non-member with a key would break the first reason.",
+  "g1.r12": "Three times ten minutes.",
+  "g1.r13": "It was already in the reason.",
+  "g1.r14": "A red one may still be in it.",
+  "g1.r15": "He could fall ill.",
+  "g1.r16": "A burst pipe is possible, but rain is far more likely.",
+  "g1.r17": "It could be the tenth.",
+  "g1.r18": "Number three hundred and one could be different.",
+  "g1.r19": "She could be sitting on the shore.",
+  "g1.r20": "Four can be wrong, though it is not likely.",
+  "g1.r21": "Every series ends at some time.",
+  "g1.r22": "“Most” leaves room for number 12.",
+  "g1.r23": "It may have stopped a minute ago.",
+  "g1.r24": "A good hint from relatives, and no must.",
+  "g1.r25": "“Nearly every” is not every.",
+  "g1.r26": "Page 21 could begin a translation.",
+  "g1.r27": "The one does not touch the other.",
+  "g1.r28": "Color says nothing about number.",
+  "g1.r29": "No path leads from plums to a language.",
+  "g1.r30": "Who asks for it has nothing to do with where it was made.",
+  "g1.r31": "The opening days do not date a picture.",
+  "g1.r32": "The guest does not know that number, and it slows nobody down.",
+  "g1.r33": "A fair coin does not remember.",
+  "g1.r34": "Loud or soft, the claim must be checked.",
+  "g1.r35": "Yellow buses leave at all hours.",
+  "g1.r36": "People do not choose names like that.",
+  "g1.r37": "Eating it does not show the shape of the pan.",
+  "g1.r38": "Clouds are there for everybody.",
+  "g1.r39": "Length and age do not go together.",
+  "g1": "Take the reasons as true. What about the conclusion?",
+  "g1.d": "it must be true (deductive)",
+  "g1.i": "it becomes likely, but could be false (inductive)",
+  "g1.n": "the reasons give it no support",
+  "g2.r1": "More cases of the same kind.",
+  "g2.r2": "More cases, and more varied ones.",
+  "g2.r3": "A second trace points the same way.",
+  "g2.r4": "A fair comparison is worth more than five stories.",
+  "g2.r5": "It does not hang on Kim's kitchen.",
+  "g2.r6": "It has passed a harder test.",
+  "g2.r7": "Two sources that do not depend on each other.",
+  "g2.r8": "He must know.",
+  "g2.r9": "Picked by lot they stand better for the whole.",
+  "g2.r10": "Now it also counts that she did not hide on quiet days.",
+  "g2.r11": "A test of the thing itself.",
+  "g2.r12": "A reason why it should be so.",
+  "g2.r13": "The others are not like the ten.",
+  "g2.r14": "They were a special choice.",
+  "g2.r15": "Now they fit many people.",
+  "g2.r16": "The five were picked out afterward.",
+  "g2.r17": "Your case differs from the four.",
+  "g2.r18": "The bridge is not what it was.",
+  "g2.r19": "The source has become weaker.",
+  "g2.r20": "Six voices have become one.",
+  "g2.r21": "The five pages were not chosen fairly.",
+  "g2.r22": "Then hiding tells little about storms.",
+  "g2.r23": "There is now another likely cause.",
+  "g2.r24": "The others are not like the three.",
+  "g2.r25": "Seeds do not mind the string.",
+  "g2.r26": "A scarf hardly touches the matter.",
+  "g2.r27": "Birthdays leave no prints.",
+  "g2.r28": "The picture is not swallowed.",
+  "g2.r29": "The day of finding does no work in the oven.",
+  "g2.r30": "A poem carries no weight.",
+  "g2.r31": "The tube says nothing about wells.",
+  "g2.r32": "The name adds nothing and takes nothing away.",
+  "g2.r33": "Another book, another matter.",
+  "g2.r34": "Paint and storms do not meet here.",
+  "g2.r35": "Age alone does not make water bad or good.",
+  "g2.r36": "Locks do not look at ribbons.",
+  "g2": "Somebody reasons from cases. Then some news comes in. What does it do to the conclusion?",
+  "g2.s": "it makes the conclusion more likely",
+  "g2.w": "it makes the conclusion less likely",
+  "g2.n": "it changes hardly anything"
+ }
+}

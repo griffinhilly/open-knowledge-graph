@@ -1,0 +1,849 @@
+{
+ "topic": "evaluating-sources-writing",
+ "learner": "self",
+ "understand": {
+  "decide": "when you write, judging a source ends in a decision: use it plainly, use it and tell its limit, or leave it out for this claim",
+  "plain": "plainly: it can know this, and it covers what you claim",
+  "limit": "with its limit: it helps, but it is old, small, or one person’s view; then the sentence says so",
+  "out": "leave it out: it says nothing about the claim, or nobody can tell where it comes from",
+  "carry": "a limited source can still carry a smaller claim",
+  "reader": "the reader should learn in the sentence itself how far the source reaches"
+ },
+ "can": {
+  "decide": {
+   "claim": "explain",
+   "does": "decides how a source may enter a text"
+  },
+  "honest": {
+   "claim": "produce",
+   "does": "writes a claim that fits what the source can carry"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "decides on real sources for one claim"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "rewrites sentences so that the limit of the source is told"
+  }
+ },
+ "errors": {
+  "decide-as-u": {
+   "looks": "uses it plainly",
+   "suggests": "the source seems good",
+   "next": "is there a word in your claim that is larger than the source?"
+  },
+  "decide-as-l": {
+   "looks": "wants to tell a limit",
+   "suggests": "no source is perfect",
+   "next": "what exactly would the limit be? if you cannot name one, use it plainly"
+  },
+  "decide-as-x": {
+   "looks": "leaves it out",
+   "suggests": "something about it bothers you",
+   "next": "is it useless for this claim, or only small? a small one can still help"
+  },
+  "claims-too-much": {
+   "looks": "claims more than the source can carry",
+   "suggests": "the source points that way",
+   "next": "how many, when and where? does the sentence say so?"
+  },
+  "gives-away-too-much": {
+   "looks": "throws away what the source can show",
+   "suggests": "it has a limit",
+   "next": "what does it still show, small as it is?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "use-limit-or-leave",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "decide",
+    "groups": {
+     "u": "Use it plainly",
+     "l": "Use it, and tell its limit",
+     "x": "Leave it out for this claim"
+    },
+    "items": [
+     {
+      "t": "Claim: The library opened in 1911.\nSource: the town’s own record of the opening day, dated 1911.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: Pupils like the new library.\nSource: a letter to the paper from one pupil.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The library opened in 1911.\nSource: a comment without a name: “I heard it was 1920 or so.”",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: This poem has fourteen lines.\nSource: the poem itself, in the printed book.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: Most people here own a bike.\nSource: a count from 1998.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: Most people here own a bike.\nSource: one long article on how bikes are built.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: On May 4 it rained in Alder.\nSource: the log of the weather station in Alder for May 4.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The flood of 1890 hit the whole valley hard.\nSource: the diary of a man who saw it from his farm.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The flood of 1890 hit the whole valley hard.\nSource: a novel in which a flood carries off a village.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: The conductor wants the choir to stand in a circle.\nSource: an interview in which she says so.",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The new method helps beginners.\nSource: a test with nine beginners in one town.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The new method helps beginners.\nSource: a post with a big red “It works!!!” and nothing else.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: The recipe asks for four eggs.\nSource: the recipe.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The restaurant cooks well.\nSource: a review by one guest who tried three of its dishes.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The restaurant cooks well.\nSource: the bill for a dinner there.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: In 2020 the club had 88 members.\nSource: the club’s list of members from 2020.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The mill was a hard place to work.\nSource: the memories of one miller’s boy, written down at 80.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The mill was a hard place to work.\nSource: a photo of the mill as it is today, a café.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: The word “goodbye” comes from “God be with you.”\nSource: the entry on this one word in a large dictionary of word origins.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: Teenagers find the word old-fashioned.\nSource: what your three cousins say.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The word is 400 years old.\nSource: what your three cousins believe.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: The bridge is closed until June.\nSource: this week’s notice from the office that looks after the bridge.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: Tourists love the bridge.\nSource: the hotel beside it, which asked 40 of its own guests.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The bridge is closed until June.\nSource: a notice about a bridge of the same name in another country.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: The author changed the ending.\nSource: both printed versions, side by side.",
+      "g": "u",
+      "w": "u9",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The author was unhappy with the ending.\nSource: a friend who says so in a book, forty years later.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: The author was unhappy with the ending.\nSource: the number of copies that were sold in one year.",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     },
+     {
+      "t": "Claim: Salt water freezes at a lower temperature than fresh water.\nSource: a school book on physics, and your own test with two cups.",
+      "g": "u",
+      "w": "u10",
+      "e": {
+       "l": "decide-as-l",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: All the wells in the valley are clean.\nSource: a test of two of the nine wells.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "u": "decide-as-u",
+       "x": "decide-as-x"
+      }
+     },
+     {
+      "t": "Claim: All the wells in the valley are clean.\nSource: an ad for a brand of bottled water.",
+      "g": "x",
+      "w": "x10",
+      "e": {
+       "u": "decide-as-u",
+       "l": "decide-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "honest-sentence",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "honest",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Source: a test with nine beginners in Holt; eight got faster.",
+      "a": "In a test in Holt, eight of nine beginners got faster.",
+      "no": {
+       "The test in Holt shows that beginners get faster.": "claims-too-much",
+       "A test with nine people shows nothing, so I leave it out.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Source: a count of bikes from 1998: 70 per 100 people.",
+      "a": "In 1998 there were 70 bikes for every 100 people here.",
+      "no": {
+       "Today there are still 70 bikes for every 100 people here.": "claims-too-much",
+       "Nobody can say how many bikes there ever were here.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Source: one guest’s letter: “The food was cold.”",
+      "a": "One guest complained that the food was cold.",
+      "no": {
+       "The guests complained that the food was always cold.": "claims-too-much",
+       "A guest wrote something, but one letter means nothing.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Source: the hotel’s own website: “The quietest beach on the coast.”",
+      "a": "The hotel calls its beach the quietest on the coast.",
+      "no": {
+       "The hotel has by far the quietest beach on the whole coast.": "claims-too-much",
+       "The beach must be loud, since the hotel praises it.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Source: a miller’s boy, aged 80, remembers: “We slept on the sacks.”",
+      "a": "One former miller’s boy remembers sleeping on the sacks.",
+      "no": {
+       "In the old mills, all the boys had to sleep on the sacks.": "claims-too-much",
+       "What an old man remembers cannot be used in a text.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Source: a test of two of the nine wells; both were clean.",
+      "a": "The two wells that were tested were clean.",
+      "no": {
+       "All of the nine wells in the valley are perfectly clean.": "claims-too-much",
+       "Without all nine, one can say nothing about the wells.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Source: a poll of 30 pupils at the bus stop; 20 want a later start.",
+      "a": "Of 30 pupils asked at the bus stop, 20 want a later start.",
+      "no": {
+       "Two of three pupils at our school want a later start.": "claims-too-much",
+       "A poll at a bus stop is worthless and does not count.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Source: a friend of the poet, in a book of 1960: “He hated the title.”",
+      "a": "According to a friend, the poet hated the title.",
+      "no": {
+       "The poet hated the title of his book from the start.": "claims-too-much",
+       "Nobody can know what the poet thought of the title.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Source: a map of 1750 shows a tower on the hill.",
+      "a": "A map of 1750 shows a tower on the hill.",
+      "no": {
+       "There is a tower on the hill, as a good map shows.": "claims-too-much",
+       "Old maps are often wrong, so there was no tower.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Source: a study in one zoo: the parrots there chose the blue cup.",
+      "a": "In one zoo, the parrots chose the blue cup.",
+      "no": {
+       "Parrots like blue better than other colors.": "claims-too-much",
+       "What parrots do in a zoo says nothing about them.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Source: the seller of the lamp says that it saves power.",
+      "a": "The seller says that the lamp saves power.",
+      "no": {
+       "The lamp saves power, as has been shown.": "claims-too-much",
+       "The lamp wastes power, since the seller praises it.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Source: three of your cousins say that they never use the word.",
+      "a": "My three cousins say that they never use the word.",
+      "no": {
+       "Young people no longer use the word at all.": "claims-too-much",
+       "What my cousins say has no value for any text.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Source: a diary of 1890 calls the flood “the worst ever.”",
+      "a": "A man who saw the flood of 1890 called it the worst ever.",
+      "no": {
+       "The flood of 1890 was the worst ever.": "claims-too-much",
+       "A man’s diary is no proof at all that there was a flood in 1890.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Source: a trial over four weeks: the glue held.",
+      "a": "In the trial, the glue held for four weeks.",
+      "no": {
+       "The glue holds forever, as a trial has shown.": "claims-too-much",
+       "Four weeks are too short to say anything on the glue.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Source: the club’s newsletter: “Our summer fair was a full success.”",
+      "a": "The club’s own newsletter called the fair a full success.",
+      "no": {
+       "The summer fair was a full success.": "claims-too-much",
+       "The fair was a failure that the club wants to hide.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Source: a recording of six songs from one village.",
+      "a": "In the six songs recorded in this village, one hears a drum.",
+      "no": {
+       "In this country, people always sing to a drum.": "claims-too-much",
+       "Six songs are not nearly enough to say anything about music.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Source: a count on one Monday: 12 people in the pool.",
+      "a": "On the Monday when we counted, 12 people were in the pool.",
+      "no": {
+       "About 12 people a day use the pool, all through the whole year.": "claims-too-much",
+       "One Monday tells nothing about the pool at all.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Source: a review of the book by its author’s brother.",
+      "a": "The author’s brother praises the book in his review.",
+      "no": {
+       "The book has been praised by the critics for its style.": "claims-too-much",
+       "The brother praises it, so it must be a poor book.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Source: a guidebook from 2005 with the price of the ticket.",
+      "a": "In 2005 a ticket cost four dollars.",
+      "no": {
+       "A ticket costs four dollars.": "claims-too-much",
+       "There is no way to find out what it used to cost.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Source: a teacher: “My pupils read more since we have had the sofa.”",
+      "a": "One teacher sees her pupils read more since they got a sofa.",
+      "no": {
+       "A sofa in the classroom makes pupils read more, as one teacher has shown.": "claims-too-much",
+       "A teacher cannot judge how much her pupils read.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Source: a photo of 1920: five women at the machines.",
+      "a": "A photo of 1920 shows five women at the machines.",
+      "no": {
+       "In 1920 only women worked at the machines.": "claims-too-much",
+       "A photo of the machines tells nothing about who worked there.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Source: a survey answered by 3 of 100 members; all are happy.",
+      "a": "The three members who answered, out of 100, are happy.",
+      "no": {
+       "The members are happy, as a survey has shown.": "claims-too-much",
+       "As 97 did not answer, the members must be unhappy.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Source: a baker with 40 years in the trade: “Rye needs more water.”",
+      "a": "A baker of 40 years says that rye needs more water.",
+      "no": {
+       "It has been proved that rye always needs more water.": "claims-too-much",
+       "A baker can bake but cannot say anything about flour.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Source: an article on bears in Alaska: they sleep for up to seven months.",
+      "a": "In Alaska, bears may sleep for as long as seven months.",
+      "no": {
+       "Bears everywhere sleep for seven months.": "claims-too-much",
+       "An article on Alaska tells nothing about any bear.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Source: a letter without a date: “The bridge is finished at last.”",
+      "a": "A letter without a date reports that the bridge is finished.",
+      "no": {
+       "The new bridge was finished in the very year of the letter, 1880.": "claims-too-much",
+       "A letter without a date cannot be used for anything.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Source: the first half of an interview; the rest is lost.",
+      "a": "In the part we still have, the fire is not mentioned.",
+      "no": {
+       "She never mentioned the fire in her interview.": "claims-too-much",
+       "Because half of it is lost, we know nothing of what she said.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Source: a map app says that the walk takes 20 minutes.",
+      "a": "By the map app’s estimate, the walk takes 20 minutes.",
+      "no": {
+       "Everybody can walk there in 20 minutes.": "claims-too-much",
+       "An app has never walked, so the number is worthless.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Source: a poet’s note on one poem: “I wrote it on a train.”",
+      "a": "The poet says that she wrote this poem on a train.",
+      "no": {
+       "The poet wrote her poems on trains.": "claims-too-much",
+       "What poets say about their poems is never true.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Source: a coach’s list: in 10 of 12 games we scored first.",
+      "a": "In 10 of the 12 games on the list, we scored first.",
+      "no": {
+       "We always score first in our games.": "claims-too-much",
+       "A list by our own coach is of no use to anybody.": "gives-away-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Source: a museum label: “Probably made around 1500.”",
+      "a": "The museum thinks that it was made around 1500.",
+      "no": {
+       "The museum has shown that it was made in 1500.": "claims-too-much",
+       "The museum has no idea how old it is.": "gives-away-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-piles",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a label, a cookbook, a person and a web page or an ad",
+      "c": "This bread stays fresh for a week."
+     },
+     {
+      "m": "an old photo, a family member, a map and a letter or document",
+      "c": "Our street looked different fifty years ago."
+     },
+     {
+      "m": "a rule book, a player, a box and a review",
+      "c": "This game is easy to learn."
+     }
+    ]
+   },
+   "materials": "{m}, paper, pencil",
+   "setup": "your claim: “{c}” find four things that say something about it: {m}",
+   "ask": "write each one on a slip with who made it and when | make three piles: use plainly, use with its limit, leave out for this claim | on each slip in the middle pile write the limit in up to five words: “only one person,” “from 1998” | write one sentence for your text from each of the first two piles; the limit must be in the sentence | change your claim a little, so that a slip from the third pile becomes useful; what claim is it? | check two marks: each slip has a reason that has to do with the claim; no limit has been hidden",
+   "watch": [
+    {
+     "see": "everything is in the middle",
+     "means": "then you are careful, but perhaps too much so",
+     "next": "for which one can you not name a limit?"
+    },
+    {
+     "see": "the pile “plainly” is empty",
+     "means": "then the claim may be too large",
+     "next": "make it smaller until one source covers it"
+    },
+    {
+     "see": "a source has no maker and no date",
+     "means": "then the reader cannot check it",
+     "next": "look for the place where it comes from"
+    },
+    {
+     "see": "you like one that belongs in pile three",
+     "means": "that happens",
+     "next": "keep it for another text"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "put-the-limit-in",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Everybody loves the new playground.",
+      "o": "a talk with five parents on one Sunday",
+      "k": "One Sunday, five parents said that they liked the new playground."
+     },
+     {
+      "s": "People in town are against the new clock.",
+      "o": "four letters to the paper in one week",
+      "k": "In one week, four readers wrote to the paper against the new clock."
+     },
+     {
+      "s": "In the old days everybody sang at work.",
+      "o": "the memories of one net mender, born in 1901",
+      "k": "A net mender born in 1901 remembers that they sang at work."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a sentence, invented: “{s}” its source: {o}",
+   "ask": "write down what the source can really know: who, how many, when, where | underline each word in the sentence that is larger than that | rewrite it so that the limit is inside the sentence; compare: {k} | write it once more so that it does not sound like an excuse: no “unfortunately,” no “only” if you can do without it | write what source you would need for the first version | check two marks: a reader who then opens the source is not surprised; the sentence still says something",
+   "watch": [
+    {
+     "see": "the sentence has become very long",
+     "means": "number, place and year do not need many words",
+     "next": "try “five parents on one Sunday”"
+    },
+    {
+     "see": "nothing is left of the claim",
+     "means": "you have cut too much",
+     "next": "what does the source show for certain?"
+    },
+    {
+     "see": "the limit stands at the very end of your text",
+     "means": "there hardly anybody will connect it",
+     "next": "put it beside the number"
+    },
+    {
+     "see": "you would like to keep the big version",
+     "means": "then you need a bigger source",
+     "next": "where could there be one?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who can know; copies": "evaluating-source-credibility-online",
+  "how old, does it fit, what is it for": "finding-and-evaluating-sources",
+  "why two sources differ": "source-credibility-assessment"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/general_guidelines.html",
+  "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "decide": "How should this source enter your text? Tap one. Then tap the check mark.",
+  "decide.u": "it can know this, and it covers just what you claim",
+  "decide.l": "it helps, but it covers less than the claim, is old, or is one person’s view",
+  "decide.x": "it says nothing about the claim, or nobody can tell where it comes from",
+  "decide.u1": "The record is about this very day.",
+  "decide.l1": "One pupil is a voice, and you can say that it is only one.",
+  "decide.x1": "No name, and only heard.",
+  "decide.u2": "Count the lines; nobody knows better than the poem.",
+  "decide.l2": "A good count, but old; say the year.",
+  "decide.x2": "How bikes are built says nothing about who has one.",
+  "decide.u3": "Place, day and matter all fit.",
+  "decide.l3": "He was there, but he saw one farm and not the whole valley.",
+  "decide.x3": "A novel may invent its flood.",
+  "decide.u4": "On what she wants, she is the best source.",
+  "decide.l4": "Nine is a start; say that there were nine.",
+  "decide.x4": "No name, no test, no reason: nothing one could check.",
+  "decide.u5": "The claim is about the recipe, and here it is.",
+  "decide.l5": "One guest, three dishes: it is a view, and you can give it as one.",
+  "decide.x5": "A bill tells the price and not how good it is.",
+  "decide.u6": "The list is from that year and has all the members.",
+  "decide.l6": "He was there, but it is one memory after many years.",
+  "decide.x6": "The café shows nothing of the work back then.",
+  "decide.u7": "Word origins are just what this dictionary is made for.",
+  "decide.l7": "Three cousins are few; say who was asked.",
+  "decide.x7": "Cousins cannot know this from their own lives.",
+  "decide.u8": "The office itself decides it, and the notice is new.",
+  "decide.l8": "Forty hotel guests are not all tourists, and the hotel gains by the answer. Say who was asked, and by whom.",
+  "decide.x8": "It is another bridge.",
+  "decide.u9": "One can see the change with one’s own eyes.",
+  "decide.l9": "A friend may know it, but it is one voice, and a late one.",
+  "decide.x9": "Sales tell about buyers, not about the author’s feelings.",
+  "decide.u10": "Book and test both cover just this.",
+  "decide.l10": "Two are tested. Say “two of nine,” and do not say “all.”",
+  "decide.x10": "The ad is about bottles, not about these wells.",
+  "honest.i1": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i1.why": "Number and place tell how far it reaches.",
+  "honest.i2": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i2.why": "With the year, the old count is just right.",
+  "honest.i3": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i3.why": "One guest, one complaint.",
+  "honest.i4": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i4.why": "Who says it is part of the fact.",
+  "honest.i5": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i5.why": "He is one voice, and he was there.",
+  "honest.i6": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i6.why": "Two of nine is what is known.",
+  "honest.i7": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i7.why": "The place matters: those at the bus stop come from far away.",
+  "honest.i8": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i8.why": "A friend may well know it; let the reader see who says it.",
+  "honest.i9": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i9.why": "The map speaks for 1750, not for today.",
+  "honest.i10": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i10.why": "One zoo is a start; “parrots” is all of them.",
+  "honest.i11": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i11.why": "It may be true; the reader should know who says it.",
+  "honest.i12": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i12.why": "Three cousins are three cousins, and not all young people.",
+  "honest.i13": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i13.why": "He can know that there was a flood; “worst ever” is his view.",
+  "honest.i14": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i14.why": "Say how long it was tried.",
+  "honest.i15": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i15.why": "A club will be glad to praise its own fair; it may still be right.",
+  "honest.i16": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i16.why": "The six songs and the village set the size of the claim.",
+  "honest.i17": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i17.why": "One day is one day; say which.",
+  "honest.i18": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i18.why": "The reader should know that he is her brother.",
+  "honest.i19": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i19.why": "Prices change; the year makes it true.",
+  "honest.i20": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i20.why": "She has seen it; whether it was the sofa is still open.",
+  "honest.i21": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i21.why": "It shows five women, and not everybody who worked there.",
+  "honest.i22": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i22.why": "Why the others kept silent, nobody knows.",
+  "honest.i23": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i23.why": "Forty years make him worth hearing. A proof is something else.",
+  "honest.i24": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i24.why": "“Up to” and “Alaska” belong to the finding.",
+  "honest.i25": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i25.why": "That there is no date is something to tell the reader.",
+  "honest.i26": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i26.why": "It may stand in the lost half.",
+  "honest.i27": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i27.why": "It is an estimate, and one can say so.",
+  "honest.i28": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i28.why": "One note is on one poem.",
+  "honest.i29": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i29.why": "Ten of twelve is not “always,” and it is a lot.",
+  "honest.i30": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i30.why": "“Probably” and “around” must not get lost."
+ }
+}

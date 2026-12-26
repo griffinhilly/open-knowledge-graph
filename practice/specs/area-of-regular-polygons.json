@@ -1,0 +1,585 @@
+{
+ "topic": "area-of-regular-polygons",
+ "learner": "self",
+ "understand": {
+  "ap": "the apothem goes from the center to the middle of a side, at a right angle to it",
+  "cut": "lines from the center to the corners cut the shape into n equal triangles with base = side and height = apothem",
+  "rule": "area = apothem · perimeter / 2",
+  "rad": "the radius goes to a corner and is longer than the apothem",
+  "hex": "a regular hexagon is made of six triangles with equal sides; its radius is as long as its side",
+  "circle": "with more and more sides the shape comes close to a circle: r · 2πr / 2 = πr²",
+  "only": "the rule needs a point equally far from all sides"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "finds the area from side and apothem"
+  },
+  "tri": {
+   "claim": "produce",
+   "does": "finds the area of a triangle"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "tells apothem and radius apart, works backward, follows the proof, finds slips"
+  },
+  "hexagon": {
+   "claim": "explain",
+   "does": "cuts a hexagon and lays it to a parallelogram"
+  }
+ },
+ "errors": {
+  "claims-too-much": {
+   "looks": "says always, never or must, where it only holds sometimes",
+   "suggests": "one case that breaks it is enough",
+   "next": "try to draw one case that breaks it"
+  },
+  "cuts-from-a-corner": {
+   "looks": "counts the triangles for a cut from one corner",
+   "suggests": "from the center each side gets its own triangle",
+   "next": "from which point is it cut?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that follows from the one above it",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies or looks",
+   "suggests": "a turned, flipped or stretched drawing keeps its facts",
+   "next": "turn the paper, or draw it another way, and look again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is given and what is asked"
+  },
+  "names-what-not-why": {
+   "looks": "says the claim again in place of a reason",
+   "suggests": "a reason names an earlier fact",
+   "next": "ask “how do you know?” once more"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both figures with the corners in matching order"
+  },
+  "says-settled-although-it-is-open": {
+   "looks": "takes the facts for enough although another figure fits them too",
+   "suggests": "a fact was perhaps added by eye",
+   "next": "try to draw a second, different figure with the same facts"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes measured or tried cases for a proof",
+   "suggests": "examples show that it can be true; a proof covers every case",
+   "next": "which case did nobody try?"
+  },
+  "takes-the-apothem": {
+   "looks": "takes the line to the middle of a side",
+   "suggests": "the radius goes to a corner",
+   "next": "does the line end at a corner or at the middle of a side?"
+  },
+  "takes-the-corner-angle": {
+   "looks": "takes the angle at a corner",
+   "suggests": "at the center all angles share 360°",
+   "next": "where is the angle: at the center or at the edge?"
+  },
+  "takes-the-radius": {
+   "looks": "takes the line to a corner",
+   "suggests": "the apothem goes to the middle of a side and is shorter",
+   "next": "does the line end at a corner or at the middle of a side?"
+  },
+  "takes-the-square-around": {
+   "looks": "takes the area of the square around the circle",
+   "suggests": "the circle fills only a part of it",
+   "next": "what is the rule for the area of a circle?"
+  },
+  "takes-the-width-for-the-apothem": {
+   "looks": "takes the whole width for the apothem",
+   "suggests": "the apothem begins at the center",
+   "next": "where does the line start?"
+  },
+  "thinks-both-are-equal": {
+   "looks": "takes apothem and radius for equal",
+   "suggests": "the way to a corner is longer than the way to a side",
+   "next": "measure both in a square"
+  },
+  "thinks-the-way-around-fixes-the-area": {
+   "looks": "thinks that an equal perimeter gives an equal area",
+   "suggests": "a rounder shape holds more",
+   "next": "think of a very flat rectangle with the same perimeter"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-triangle-first",
+   "can": "tri",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle",
+     "regular"
+    ]
+   }
+  },
+  {
+   "id": "area-from-the-apothem",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "regular"
+    ]
+   }
+  },
+  {
+   "id": "apothem-side-perimeter",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "apo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A regular shape with 5 sides of 8. The apothem is about 5.5.",
+      "a": "about 110",
+      "no": {
+       "about 220": "forgets-to-halve",
+       "about 136": "takes-the-radius"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A regular shape with 6 sides of 10. The apothem is about 8.66.",
+      "a": "about 260",
+      "no": {
+       "about 520": "forgets-to-halve",
+       "about 300": "takes-the-radius"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The perimeter is 48, the apothem is 7.",
+      "a": "168",
+      "no": {
+       "55": "adds-instead-of-multiplying",
+       "336": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A square has sides of 6.",
+      "a": "3",
+      "no": {
+       "6": "takes-the-width-for-the-apothem",
+       "4.2": "takes-the-radius"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A square has sides of 6.",
+      "a": "36",
+      "no": {
+       "18": "may-be-guessing",
+       "72": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A regular hexagon has sides of 4 cm.",
+      "a": "4 cm",
+      "no": {
+       "2 cm": "may-be-guessing",
+       "3.5 cm": "takes-the-apothem"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a regular hexagon you draw all lines from the center to the corners.",
+      "a": "60° each",
+      "no": {
+       "120° each": "takes-the-corner-angle",
+       "45° each": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A regular shape has n sides. You cut it from the center to all corners.",
+      "a": "n",
+      "no": {
+       "n − 2": "cuts-from-a-corner",
+       "2n": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A line goes from the center to a corner.",
+      "a": "the radius",
+      "no": {
+       "the apothem": "takes-the-apothem",
+       "the diameter": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A line goes from the center to the middle of a side.",
+      "a": "the apothem",
+      "no": {
+       "the radius": "takes-the-radius",
+       "a diagonal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Apothem and radius of the same regular shape",
+      "a": "the radius",
+      "no": {
+       "the apothem": "takes-the-apothem",
+       "both are equal": "thinks-both-are-equal"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ann uses the radius in place of the apothem.",
+      "a": "it gets too large",
+      "no": {
+       "it gets too small": "may-be-guessing",
+       "it stays right": "thinks-both-are-equal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One of the triangles has the base 6 and the height 5. There are 7 of them.",
+      "a": "105",
+      "no": {
+       "15": "counts-one-part-only",
+       "210": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "n triangles have the area s · a / 2 each.",
+      "a": "n · s is the way around",
+      "no": {
+       "n · a is the way around": "pairs-the-wrong-parts",
+       "all shapes have one": "names-what-not-why"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The area is 60 and the perimeter is 30.",
+      "a": "4",
+      "no": {
+       "2": "forgets-to-halve",
+       "30": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The area is 120 and the apothem is 6.",
+      "a": "40",
+      "no": {
+       "20": "forgets-to-halve",
+       "114": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Side and apothem are both doubled.",
+      "a": "it is 4 times as large",
+      "no": {
+       "it is twice as large": "scales-the-area-like-a-length",
+       "it is 8 times as large": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A rectangle of 4 by 10",
+      "a": "no, the sides are not equally far",
+      "no": {
+       "yes, it is 2": "claims-too-much",
+       "no, a rectangle has no center": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A regular shape gets more and more corners. Its radius stays 1.",
+      "a": "1",
+      "no": {
+       "0": "may-be-guessing",
+       "2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A regular shape gets more and more corners. Its radius stays r.",
+      "a": "πr²",
+      "no": {
+       "2πr": "mixes-up-area-and-circumference",
+       "4r²": "takes-the-square-around"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A regular hexagon is cut into 6 triangles. They are laid in a row, points up and down in turn.",
+      "a": "a parallelogram",
+      "no": {
+       "a circle": "may-be-guessing",
+       "a hexagon again": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A regular shape has 8 sides. You cut out one of the triangles at the center.",
+      "a": "45°",
+      "no": {
+       "135°": "takes-the-corner-angle",
+       "22.5°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1. 5 sides of 6, apothem about 4.1\n2. 5 · 6 = 30\n3. The area is 30 · 4.1 = 123.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1. Hexagon, side 6, radius 6\n2. The perimeter is 36.\n3. The area is 36 · 6 / 2 = 108.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "nowhere": "takes-the-radius"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1. 8 sides of 5, apothem about 6\n2. 5 · 6 / 2 = 15\n3. The area is 15.",
+      "a": "the 8 triangles",
+      "no": {
+       "the half": "finds-the-wrong-slip",
+       "nothing": "counts-one-part-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Kim proves the rule only with a hexagon.",
+      "a": "yes, but it needs n triangles",
+      "no": {
+       "no, only for hexagons": "claims-too-much",
+       "yes, one example is enough": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A tabletop is a regular shape with 8 sides of 50 cm. The apothem is about 60 cm.",
+      "a": "about 12,000 square cm",
+      "no": {
+       "about 24,000 square cm": "forgets-to-halve",
+       "about 13,000 square cm": "takes-the-radius"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A stop sign is 60 cm wide from flat side to opposite flat side.",
+      "a": "30 cm",
+      "no": {
+       "60 cm": "takes-the-width-for-the-apothem",
+       "15 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A regular shape with 5 sides",
+      "a": "no, a corner lies across from a side",
+      "no": {
+       "yes, always": "takes-the-width-for-the-apothem",
+       "no, the apothem is longer": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A circle fits exactly inside a regular shape and touches each side.",
+      "a": "the apothem of the shape",
+      "no": {
+       "the radius of the shape": "takes-the-radius",
+       "half of a side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A triangle with three equal sides of 6. The apothem is about 1.73.",
+      "a": "about 15.6",
+      "no": {
+       "about 31.1": "forgets-to-halve",
+       "about 5.2": "counts-one-part-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Two regular shapes both have a perimeter of 24: one with 4 sides, one with 6.",
+      "a": "the one with 6 sides",
+      "no": {
+       "the one with 4 sides": "goes-by-the-look",
+       "both are the same": "thinks-the-way-around-fixes-the-area"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hexagon-to-parallelogram",
+   "can": "hexagon",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "4 cm",
+      "b": "12 cm",
+      "a": "3.5 cm",
+      "f": "42 square cm"
+     },
+     {
+      "r": "5 cm",
+      "b": "15 cm",
+      "a": "4.3 cm",
+      "f": "65 square cm"
+     },
+     {
+      "r": "6 cm",
+      "b": "18 cm",
+      "a": "5.2 cm",
+      "f": "94 square cm"
+     },
+     {
+      "r": "4.5 cm",
+      "b": "13.5 cm",
+      "a": "3.9 cm",
+      "f": "53 square cm"
+     }
+    ]
+   },
+   "materials": "paper, a compass, a ruler, a pencil, round-tip scissors",
+   "setup": "draw a circle with a radius of {r}; keep the opening and step around the circle: six points; join them: a regular hexagon with sides of {r}",
+   "ask": "why do exactly six steps fit? look at the triangle of center and two neighbor points | measure from the center to the middle of a side: about {a}; and to a corner | work out the area with apothem · perimeter / 2 | cut it out, cut it into its six triangles, and lay them in a row, points up and down in turn | measure this parallelogram: base {b}, height? does base · height give the same area (about {f})? | explain where the half in the rule has gone | how would the row look with 8 triangles from a shape with 8 sides?",
+   "watch": [
+    {
+     "see": "the sixth step does not hit the start",
+     "means": "the opening moved a little",
+     "next": "draw again with the compass set firmly"
+    },
+    {
+     "see": "the area comes out near one sixth of {f}",
+     "means": "that is one triangle",
+     "next": "how many are there?"
+    },
+    {
+     "see": "the distance to a corner is used",
+     "means": "it is the radius; the height of the triangles is the apothem",
+     "next": "which line meets the side at a right angle?"
+    },
+    {
+     "see": "“the base is half of the way around”",
+     "means": "that is where the half has gone",
+     "next": "which triangles have their sides at the bottom, which at the top?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad and close it when you finish; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "finding the apothem from the side with a tangent": "only told on the page as a look ahead"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Regular_polygon"
+ ],
+ "lines": {
+  "apo.i1": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i1.why": "5 · 8 = 40, and 40 · 5.5 / 2 = 110.",
+  "apo.i2": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i2.why": "6 · 10 = 60, and 60 · 8.66 / 2 is about 260.",
+  "apo.i3": "What is the area? Tap one. Then tap the check mark.",
+  "apo.i3.why": "48 · 7 / 2 = 168.",
+  "apo.i4": "How long is its apothem? Tap one. Then tap the check mark.",
+  "apo.i4.why": "From the middle to a side is half of the width.",
+  "apo.i5": "What does apothem · perimeter / 2 give? Tap one. Then tap the check mark.",
+  "apo.i5.why": "3 · 24 / 2 = 36, just as 6 · 6.",
+  "apo.i6": "How far is it from the center to a corner? Tap one. Then tap the check mark.",
+  "apo.i6.why": "The six triangles have three equal sides.",
+  "apo.i7": "How large are the angles at the center? Tap one. Then tap the check mark.",
+  "apo.i7.why": "360 / 6 = 60.",
+  "apo.i8": "How many triangles do you get? Tap one. Then tap the check mark.",
+  "apo.i8.why": "One triangle stands on each side.",
+  "apo.i9": "What is it called? Tap one. Then tap the check mark.",
+  "apo.i9.why": "The circle through all corners has this radius.",
+  "apo.i10": "What is it called? Tap one. Then tap the check mark.",
+  "apo.i10.why": "It meets the side at a right angle.",
+  "apo.i11": "Which is longer? Tap one. Then tap the check mark.",
+  "apo.i11.why": "The radius is the slanted side of a right triangle in which the apothem is a leg.",
+  "apo.i12": "What happens to her area? Tap one. Then tap the check mark.",
+  "apo.i12.why": "The radius is longer than the height of the triangles.",
+  "apo.i13": "What is the area of the whole? Tap one. Then tap the check mark.",
+  "apo.i13.why": "6 · 5 / 2 = 15, and 7 · 15 = 105.",
+  "apo.i14": "Why does the perimeter appear in the sum? Tap one. Then tap the check mark.",
+  "apo.i14.why": "n · s · a / 2 = (n · s) · a / 2.",
+  "apo.i15": "How long is the apothem? Tap one. Then tap the check mark.",
+  "apo.i15.why": "30 · 4 / 2 = 60.",
+  "apo.i16": "How long is the perimeter? Tap one. Then tap the check mark.",
+  "apo.i16.why": "40 · 6 / 2 = 120.",
+  "apo.i17": "What happens to the area? Tap one. Then tap the check mark.",
+  "apo.i17.why": "Perimeter and apothem are both doubled: 2 · 2 = 4.",
+  "apo.i18": "Does it have an apothem? Tap one. Then tap the check mark.",
+  "apo.i18.why": "From the center it is 2 to the long sides and 5 to the short ones.",
+  "apo.i19": "What does the apothem come close to? Tap one. Then tap the check mark.",
+  "apo.i19.why": "The sides get so short that their middle is almost as far out as the corners.",
+  "apo.i20": "What does its area come close to? Tap one. Then tap the check mark.",
+  "apo.i20.why": "r · 2πr / 2 = πr², the area of the circle.",
+  "apo.i21": "What shape do they make? Tap one. Then tap the check mark.",
+  "apo.i21.why": "Its base is 3 sides long, its height is the apothem.",
+  "apo.i22": "How large is its angle at the center? Tap one. Then tap the check mark.",
+  "apo.i22.why": "360 / 8 = 45. The apothem halves it to 22.5°.",
+  "apo.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "apo.i23.why": "The half is missing: 123 / 2 is about 62.",
+  "apo.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "apo.i24.why": "The radius was used. The apothem is about 5.2, so the area is about 94.",
+  "apo.i25": "What is missing? Tap one. Then tap the check mark.",
+  "apo.i25.why": "15 is one triangle. The whole is 8 · 15 = 120.",
+  "apo.i26": "Does it hold for 5 sides too? Tap one. Then tap the check mark.",
+  "apo.i26.why": "With n triangles in place of 6 the same steps cover every regular shape.",
+  "apo.i27": "How large is its area? Tap one. Then tap the check mark.",
+  "apo.i27.why": "8 · 50 = 400, and 400 · 60 / 2 = 12,000.",
+  "apo.i28": "How long is its apothem? Tap one. Then tap the check mark.",
+  "apo.i28.why": "With 8 sides the center lies halfway between two flat sides.",
+  "apo.i29": "Is its width twice the apothem? Tap one. Then tap the check mark.",
+  "apo.i29.why": "Across it is one apothem plus one radius.",
+  "apo.i30": "What is its radius? Tap one. Then tap the check mark.",
+  "apo.i30.why": "It touches each side in the middle.",
+  "apo.i31": "What is its area? Tap one. Then tap the check mark.",
+  "apo.i31.why": "18 · 1.73 / 2 is about 15.6.",
+  "apo.i32": "Which has the larger area? Tap one. Then tap the check mark.",
+  "apo.i32.why": "Square: 36. Hexagon with sides of 4: apothem about 3.46, area about 42."
+ }
+}

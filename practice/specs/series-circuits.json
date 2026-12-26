@@ -1,0 +1,983 @@
+{
+ "topic": "series-circuits",
+ "learner": "self",
+ "understand": {
+  "one": "all parts lie one after the other in a single loop",
+  "flow": "the current is the same at every place; it is not used up",
+  "sum": "resistances add up, so each part that is added makes the current smaller",
+  "share": "the voltage of the battery is shared out; the larger resistance gets the larger share; all shares together give the battery’s voltage",
+  "break": "a gap anywhere stops the current everywhere"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "adds resistances in a row and finds the missing one"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out total resistance, current and shares of the voltage"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "predicts what a change does to all lamps of one loop"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws how the voltage is shared out in one loop"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about one loop"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "other-sum": {
+   "looks": "is off by a slip in the sum",
+   "suggests": "one place went wrong",
+   "next": "check with a round estimate"
+  },
+  "forgets-the-new-ten": {
+   "looks": "forgets the new ten",
+   "suggests": "a ten or hundred was not carried over",
+   "next": "add place by place once more"
+  },
+  "writes-both-digits": {
+   "looks": "writes both digits in one place",
+   "suggests": "a ten belongs one place to the left",
+   "next": "estimate the size of the answer first"
+  },
+  "takes-the-mean": {
+   "looks": "takes the mean of the two",
+   "suggests": "each step loses again",
+   "next": "multiply the shares"
+  },
+  "takes-the-rule-for-branches": {
+   "looks": "uses the rule for branches",
+   "suggests": "in one loop the current has to go through both",
+   "next": "add the ohms"
+  },
+  "counts-one-part-only": {
+   "looks": "counts one part only",
+   "suggests": "the current goes through every part",
+   "next": "add all of them"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "gives-each-the-full-voltage": {
+   "looks": "gives each part the full voltage",
+   "suggests": "in one loop the voltage is shared out",
+   "next": "the shares must add up to the battery"
+  },
+  "shares-the-voltage-equally": {
+   "looks": "shares the voltage equally",
+   "suggests": "only equal resistances get equal shares",
+   "next": "the larger resistance gets more"
+  },
+  "uses-the-current-up": {
+   "looks": "uses current up in the first part",
+   "suggests": "energy is handed over, charge is not lost",
+   "next": "where would the charge go? it all comes back"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "thinks-the-battery-gives-a-fixed-current": {
+   "looks": "keeps the current as it was",
+   "suggests": "a battery keeps its voltage, not its current",
+   "next": "work out voltage / resistance anew"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "ser-as-o": {
+   "looks": "puts it under “they all go dark”",
+   "suggests": "something is taken out or broken",
+   "next": "is there still an unbroken way round?"
+  },
+  "ser-as-d": {
+   "looks": "puts it under “they get dimmer”",
+   "suggests": "something is added or changed in one place",
+   "next": "does the current shrink, or stop, or grow?"
+  },
+  "ser-as-b": {
+   "looks": "puts it under “they get brighter”",
+   "suggests": "more seems to happen",
+   "next": "does the total resistance fall, or the voltage rise?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ohms-in-a-row",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "+",
+    "a": [
+     110,
+     480
+    ],
+    "b": [
+     110,
+     480
+    ],
+    "max": 990,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "one-loop",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "9 Ω",
+      "no": {
+       "4.5 Ω": "takes-the-mean",
+       "2 Ω": "takes-the-rule-for-branches"
+      },
+      "show": "6 Ω and 3 Ω lie one after the other in one loop."
+     },
+     {
+      "id": "i2",
+      "a": "50 Ω",
+      "no": {
+       "25 Ω": "takes-the-mean",
+       "30 Ω": "counts-one-part-only"
+      },
+      "show": "20 Ω and 30 Ω lie one after the other in one loop."
+     },
+     {
+      "id": "i3",
+      "a": "16 Ω",
+      "no": {
+       "8 Ω": "takes-the-mean",
+       "12 Ω": "counts-one-part-only"
+      },
+      "show": "4 Ω and 12 Ω lie one after the other in one loop."
+     },
+     {
+      "id": "i4",
+      "a": "25 Ω",
+      "no": {
+       "12.5 Ω": "takes-the-mean",
+       "6 Ω": "takes-the-rule-for-branches"
+      },
+      "show": "10 Ω and 15 Ω lie one after the other in one loop."
+     },
+     {
+      "id": "i5",
+      "a": "2 A",
+      "no": {
+       "6 A": "counts-one-part-only",
+       "1 A": "halves-it"
+      },
+      "show": "A battery of 12 V drives 2 Ω and 4 Ω, one after the other."
+     },
+     {
+      "id": "i6",
+      "a": "0.2 A",
+      "no": {
+       "180 A": "multiplies-instead",
+       "0.3 A": "counts-one-part-only"
+      },
+      "show": "A battery of 6 V drives 10 Ω and 20 Ω, one after the other."
+     },
+     {
+      "id": "i7",
+      "a": "0.5 A",
+      "no": {
+       "162 A": "multiplies-instead",
+       "0.25 A": "halves-it"
+      },
+      "show": "A battery of 9 V drives 6 Ω and 12 Ω, one after the other."
+     },
+     {
+      "id": "i8",
+      "a": "3 A",
+      "no": {
+       "8 A": "counts-one-part-only",
+       "4.8 A": "counts-one-part-only"
+      },
+      "show": "A battery of 24 V drives 5 Ω and 3 Ω, one after the other."
+     },
+     {
+      "id": "i9",
+      "a": "8 V",
+      "no": {
+       "4 V": "gives-the-other-part",
+       "12 V": "gives-each-the-full-voltage"
+      },
+      "show": "A battery of 12 V feeds 2 Ω and 4 Ω in one loop. Look at the part with 4 Ω."
+     },
+     {
+      "id": "i10",
+      "a": "8 V",
+      "no": {
+       "5 V": "shares-the-voltage-equally",
+       "2 V": "gives-the-other-part"
+      },
+      "show": "A battery of 10 V feeds 2 Ω and 8 Ω in one loop. Look at the part with 8 Ω."
+     },
+     {
+      "id": "i11",
+      "a": "6 V",
+      "no": {
+       "4.5 V": "shares-the-voltage-equally",
+       "3 V": "gives-the-other-part"
+      },
+      "show": "A battery of 9 V feeds 1 Ω and 2 Ω in one loop. Look at the part with 2 Ω."
+     },
+     {
+      "id": "i12",
+      "a": "4 V",
+      "no": {
+       "16 V": "gives-the-other-part",
+       "20 V": "gives-each-the-full-voltage"
+      },
+      "show": "A battery of 20 V feeds 4 Ω and 1 Ω in one loop. Look at the part with 1 Ω."
+     },
+     {
+      "id": "i13",
+      "a": "0.6 A",
+      "no": {
+       "0.15 A": "uses-the-current-up",
+       "0.3 A": "uses-the-current-up"
+      },
+      "show": "0.6 A flow out of the battery, through a lamp and then through a motor."
+     },
+     {
+      "id": "i14",
+      "a": "2 A",
+      "no": {
+       "0.5 A": "uses-the-current-up",
+       "1 A": "uses-the-current-up"
+      },
+      "show": "2 A flow out of the battery, through a lamp and then through a motor."
+     },
+     {
+      "id": "i15",
+      "a": "0.3 A",
+      "no": {
+       "0.07 A": "uses-the-current-up",
+       "0.15 A": "uses-the-current-up"
+      },
+      "show": "0.3 A flow out of the battery, through a lamp and then through a motor."
+     },
+     {
+      "id": "i16",
+      "a": "1.2 A",
+      "no": {
+       "0.3 A": "uses-the-current-up",
+       "0.6 A": "uses-the-current-up"
+      },
+      "show": "1.2 A flow out of the battery, through a lamp and then through a motor."
+     },
+     {
+      "id": "i17",
+      "a": "8 V",
+      "no": {
+       "4 V": "shares-the-voltage-equally",
+       "12 V": "gives-each-the-full-voltage"
+      },
+      "show": "A loop has a battery of 12 V and two parts. The first takes 4 V."
+     },
+     {
+      "id": "i18",
+      "a": "6.5 V",
+      "no": {
+       "2.5 V": "shares-the-voltage-equally",
+       "9 V": "gives-each-the-full-voltage"
+      },
+      "show": "A loop has a battery of 9 V and two parts. The first takes 2.5 V."
+     },
+     {
+      "id": "i19",
+      "a": "4.5 V",
+      "no": {
+       "1.5 V": "shares-the-voltage-equally",
+       "7.5 V": "adds-instead"
+      },
+      "show": "A loop has a battery of 6 V and two parts. The first takes 1.5 V."
+     },
+     {
+      "id": "i20",
+      "a": "14 V",
+      "no": {
+       "10 V": "shares-the-voltage-equally",
+       "24 V": "gives-each-the-full-voltage"
+      },
+      "show": "A loop has a battery of 24 V and two parts. The first takes 10 V."
+     },
+     {
+      "id": "i21",
+      "a": "4 V",
+      "no": {
+       "2 V": "halves-it",
+       "12 V": "gives-each-the-full-voltage"
+      },
+      "show": "3 equal lamps hang in one loop on 12 V."
+     },
+     {
+      "id": "i22",
+      "a": "3 V",
+      "no": {
+       "24 V": "gives-each-the-full-voltage",
+       "16 V": "subtracts-instead"
+      },
+      "show": "8 equal lamps hang in one loop on 24 V."
+     },
+     {
+      "id": "i23",
+      "a": "1.5 V",
+      "no": {
+       "24 V": "multiplies-instead",
+       "2 V": "subtracts-instead"
+      },
+      "show": "4 equal lamps hang in one loop on 6 V."
+     },
+     {
+      "id": "i24",
+      "a": "3 V",
+      "no": {
+       "120 V": "gives-each-the-full-voltage",
+       "80 V": "subtracts-instead"
+      },
+      "show": "40 equal lamps hang in one loop on 120 V."
+     },
+     {
+      "id": "i25",
+      "a": "0.3 A",
+      "no": {
+       "0.6 A": "thinks-the-battery-gives-a-fixed-current",
+       "0.15 A": "halves-it"
+      },
+      "show": "One lamp alone draws 0.6 A. Now 2 such lamps lie one after the other, same battery (their ohms stay the same)."
+     },
+     {
+      "id": "i26",
+      "a": "0.3 A",
+      "no": {
+       "0.6 A": "subtracts-instead",
+       "0.15 A": "halves-it"
+      },
+      "show": "One lamp alone draws 0.9 A. Now 3 such lamps lie one after the other, same battery (their ohms stay the same)."
+     },
+     {
+      "id": "i27",
+      "a": "0.5 A",
+      "no": {
+       "1.5 A": "subtracts-instead",
+       "2 A": "thinks-the-battery-gives-a-fixed-current"
+      },
+      "show": "One lamp alone draws 2 A. Now 4 such lamps lie one after the other, same battery (their ohms stay the same)."
+     },
+     {
+      "id": "i28",
+      "a": "0.25 A",
+      "no": {
+       "0.5 A": "thinks-the-battery-gives-a-fixed-current",
+       "1 A": "takes-the-rule-for-branches"
+      },
+      "show": "One lamp alone draws 0.5 A. Now 2 such lamps lie one after the other, same battery (their ohms stay the same)."
+     },
+     {
+      "id": "i29",
+      "a": "2 Ω",
+      "no": {
+       "4 Ω": "shares-the-voltage-equally",
+       "10 Ω": "adds-instead"
+      },
+      "show": "On 12 V a loop carries 2 A. One part has 4 Ω, the other is unknown."
+     },
+     {
+      "id": "i30",
+      "a": "20 Ω",
+      "no": {
+       "40 Ω": "adds-instead",
+       "10 Ω": "shares-the-voltage-equally"
+      },
+      "show": "On 6 V a loop carries 0.2 A. One part has 10 Ω, the other is unknown."
+     },
+     {
+      "id": "i31",
+      "a": "3 Ω",
+      "no": {
+       "13 Ω": "adds-instead",
+       "8 Ω": "stops-one-step-early"
+      },
+      "show": "On 24 V a loop carries 3 A. One part has 5 Ω, the other is unknown."
+     },
+     {
+      "id": "i32",
+      "a": "8 Ω",
+      "no": {
+       "12 Ω": "shares-the-voltage-equally",
+       "20 Ω": "stops-one-step-early"
+      },
+      "show": "On 10 V a loop carries 0.5 A. One part has 12 Ω, the other is unknown."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-the-lamps-do",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ser",
+    "groups": {
+     "o": "they all go dark",
+     "d": "they get dimmer",
+     "b": "they get brighter"
+    },
+    "items": [
+     {
+      "t": "One lamp burns out: its wire snaps.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The switch behind the last lamp is opened.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A lamp is unscrewed and its holder left empty.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A clip slips off one end of the battery.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A mouse has bitten through the wire between two lamps.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A strip of paper gets between battery and spring.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The connecting wire is swapped for a cotton string.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A solder joint has cracked right through.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The battery is taken out for a new one, holder still empty.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A plastic cap is left on one contact.",
+      "g": "o",
+      "e": {
+       "d": "ser-as-d",
+       "b": "ser-as-b"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "One more equal lamp is put into the loop.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The battery gets old, and its voltage drops a little.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A resistor of a few ohms is added behind the last lamp.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A battery of 6 V takes the place of one of 9 V.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "One lamp is swapped for a lamp with more ohms; look at the others.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A turning knob adds some ohms.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The copper wire is swapped for very long, thin iron wire.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A contact gets rusty but still lets some current through.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A small motor is put in line with the lamps.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Three lamps share what two shared before.",
+      "g": "d",
+      "e": {
+       "o": "ser-as-o",
+       "b": "ser-as-b"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "One of four lamps is taken out and the wires are joined again.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A battery of 9 V takes the place of one of 6 V, and the lamps can stand it.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The knob takes some ohms out of the loop.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A resistor in the loop is swapped for one with half the ohms.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The rust is cleaned off a contact.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Long, thin wires are swapped for short, thick ones.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A tired battery is swapped for a fresh one of the same kind.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The small motor is taken out of the line, and the gap is closed.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Two lamps share what three shared before.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "One lamp is swapped for a lamp with fewer ohms; look at the others.",
+      "g": "b",
+      "e": {
+       "o": "ser-as-o",
+       "d": "ser-as-d"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "voltage-stairs",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "12 V; 2 Ω, 4 Ω",
+      "r": "6 Ω, 2 A; steps of 4 V and 8 V"
+     },
+     {
+      "c": "9 V; 3 Ω, 3 Ω, 3 Ω",
+      "r": "9 Ω, 1 A; three steps of 3 V"
+     },
+     {
+      "c": "10 V; 1 Ω, 4 Ω",
+      "r": "5 Ω, 2 A; steps of 2 V and 8 V"
+     },
+     {
+      "c": "6 V; 10 Ω, 20 Ω, 30 Ω",
+      "r": "60 Ω, 0.1 A; steps of 1 V, 2 V and 3 V"
+     },
+     {
+      "c": "12 V; 4 Ω, 8 Ω, and a gap in the wire",
+      "r": "no current; no step at the resistors, all 12 V lie across the gap"
+     }
+    ]
+   },
+   "materials": "squared paper, ruler, pencil",
+   "setup": "one loop, one after the other: {c}",
+   "ask": "ohms first: add them | current: voltage / total | each step: current × its ohms | draw stairs: start as many squares high as the battery has volts; go down one step for each part, as high as its share | compare: {r} | do you land exactly on zero? | swap the order of the parts: what changes in the drawing, and what does not?",
+   "watch": [
+    {
+     "see": "all steps are equally high",
+     "means": "only equal resistances get equal shares",
+     "next": "compare 1 Ω with 4 Ω"
+    },
+    {
+     "see": "you make the current smaller after each part",
+     "means": "it is the height that goes down, not the flow",
+     "next": "write the same amperes on each step"
+    },
+    {
+     "see": "you land on zero every time",
+     "means": "the shares add up to the battery",
+     "next": "draw one with 24 V and four parts"
+    }
+   ],
+   "safety": "only on paper or in a circuit simulator on a screen; nothing is built with a battery, and never anything with an outlet"
+  },
+  {
+   "id": "mend-the-loop-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The first lamp uses up most of the current, so the second is dimmer.",
+      "e": "equal lamps are equally bright: the same amperes run through both"
+     },
+     {
+      "x": "Each part gets the full voltage of the battery.",
+      "e": "12 V with 2 Ω and 4 Ω: 4 V and 8 V, together 12 V"
+     },
+     {
+      "x": "More lamps in the loop draw more current.",
+      "e": "6 V: one lamp of 10 Ω 0.6 A, two 6 / 20 = 0.3 A"
+     },
+     {
+      "x": "The resistor must stand before the lamp to protect it.",
+      "e": "it works just as well behind it: one loop, one current"
+     },
+     {
+      "x": "If one lamp burns out, the others get its share and shine brighter.",
+      "e": "the only path is broken: all are dark"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | what do you hold fixed: the battery, the ohms or the current?",
+   "watch": [
+    {
+     "see": "you think along the wire from lamp to lamp",
+     "means": "the whole loop acts at once, like a bicycle chain",
+     "next": "stop a chain at one link: which links stop?"
+    },
+    {
+     "see": "you mix up current and voltage",
+     "means": "through and across",
+     "next": "write A on the wire, V over the part"
+    },
+    {
+     "see": "you prove it with 6 V and 10 Ω",
+     "means": "clean",
+     "next": "invent a loop in which one part gets nearly all the volts"
+    }
+   ],
+   "safety": "only on paper or in a circuit simulator on a screen; nothing is built with a battery, and never anything with an outlet"
+  }
+ ],
+ "jobs": {
+  "number": "one-loop, ohms-in-a-row",
+  "new place": "voltage-stairs",
+  "find the error and counterexample": "mend-the-loop-claim"
+ },
+ "left_out": {
+  "branches": "parallel-circuits",
+  "V = I × R": "ohms-law-conceptual",
+  "ohms-in-a-row": "bare sums with a gap, such as 220 + ? = 550; the about text says: the first two numbers are two resistances in one loop, the last the total, all in ohms"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/19-2-series-circuits"
+ ],
+ "lines": {
+  "num.i1": "how large is the total resistance?",
+  "num.i1.why": "one after the other the ohms add up: 6 + 3 = 9",
+  "num.i2": "how large is the total resistance?",
+  "num.i2.why": "one after the other the ohms add up: 20 + 30 = 50",
+  "num.i3": "how large is the total resistance?",
+  "num.i3.why": "one after the other the ohms add up: 4 + 12 = 16",
+  "num.i4": "how large is the total resistance?",
+  "num.i4.why": "one after the other the ohms add up: 10 + 15 = 25",
+  "num.i5": "how large is the current?",
+  "num.i5.why": "2 + 4 = 6 Ω; 12 / 6 = 2",
+  "num.i6": "how large is the current?",
+  "num.i6.why": "10 + 20 = 30 Ω; 6 / 30 = 0.2",
+  "num.i7": "how large is the current?",
+  "num.i7.why": "6 + 12 = 18 Ω; 9 / 18 = 0.5",
+  "num.i8": "how large is the current?",
+  "num.i8.why": "5 + 3 = 8 Ω; 24 / 8 = 3",
+  "num.i9": "how large is its share of the voltage?",
+  "num.i9.why": "current: 12 / 6 = 2 A; 2 × 4 = 8",
+  "num.i10": "how large is its share of the voltage?",
+  "num.i10.why": "current: 10 / 10 = 1 A; 1 × 8 = 8",
+  "num.i11": "how large is its share of the voltage?",
+  "num.i11.why": "current: 9 / 3 = 3 A; 3 × 2 = 6",
+  "num.i12": "how large is its share of the voltage?",
+  "num.i12.why": "current: 20 / 5 = 4 A; 4 × 1 = 4",
+  "num.i13": "how much flows back into the battery?",
+  "num.i13.why": "one path, one current: 0.6 A before the lamp, between the two and after the motor",
+  "num.i14": "how much flows back into the battery?",
+  "num.i14.why": "one path, one current: 2 A before the lamp, between the two and after the motor",
+  "num.i15": "how much flows back into the battery?",
+  "num.i15.why": "one path, one current: 0.3 A before the lamp, between the two and after the motor",
+  "num.i16": "how much flows back into the battery?",
+  "num.i16.why": "one path, one current: 1.2 A before the lamp, between the two and after the motor",
+  "num.i17": "how much does the second part take?",
+  "num.i17.why": "the shares add up to 12: 12 − 4 = 8",
+  "num.i18": "how much does the second part take?",
+  "num.i18.why": "the shares add up to 9: 9 − 2.5 = 6.5",
+  "num.i19": "how much does the second part take?",
+  "num.i19.why": "the shares add up to 6: 6 − 1.5 = 4.5",
+  "num.i20": "how much does the second part take?",
+  "num.i20.why": "the shares add up to 24: 24 − 10 = 14",
+  "num.i21": "how much voltage does each lamp get?",
+  "num.i21.why": "equal parts, equal shares: 12 / 3 = 4",
+  "num.i22": "how much voltage does each lamp get?",
+  "num.i22.why": "equal parts, equal shares: 24 / 8 = 3",
+  "num.i23": "how much voltage does each lamp get?",
+  "num.i23.why": "equal parts, equal shares: 6 / 4 = 1.5",
+  "num.i24": "how much voltage does each lamp get?",
+  "num.i24.why": "equal parts, equal shares: 120 / 40 = 3",
+  "num.i25": "how large is the current now?",
+  "num.i25.why": "2 times the ohms: 0.6 / 2 = 0.3",
+  "num.i26": "how large is the current now?",
+  "num.i26.why": "3 times the ohms: 0.9 / 3 = 0.3",
+  "num.i27": "how large is the current now?",
+  "num.i27.why": "4 times the ohms: 2 / 4 = 0.5",
+  "num.i28": "how large is the current now?",
+  "num.i28.why": "2 times the ohms: 0.5 / 2 = 0.25",
+  "num.i29": "how many ohms does the other part have?",
+  "num.i29.why": "all together: 12 / 2 = 6 Ω; 6 − 4 = 2",
+  "num.i30": "how many ohms does the other part have?",
+  "num.i30.why": "all together: 6 / 0.2 = 30 Ω; 30 − 10 = 20",
+  "num.i31": "how many ohms does the other part have?",
+  "num.i31.why": "all together: 24 / 3 = 8 Ω; 8 − 5 = 3",
+  "num.i32": "how many ohms does the other part have?",
+  "num.i32.why": "all together: 10 / 0.5 = 20 Ω; 20 − 12 = 8",
+  "ser.o": "every item has its own reason",
+  "ser.r1": "a gap in the only path",
+  "ser.r2": "it does not matter where the gap is",
+  "ser.r3": "a gap",
+  "ser.r4": "the loop is open",
+  "ser.r5": "no way round any more",
+  "ser.r6": "paper does not conduct",
+  "ser.r7": "cotton does not conduct",
+  "ser.r8": "a tiny gap is enough",
+  "ser.r9": "no push and no closed way",
+  "ser.r10": "plastic does not conduct",
+  "ser.d": "every item has its own reason",
+  "ser.r11": "more resistance, smaller current",
+  "ser.r12": "less push",
+  "ser.r13": "it counts for all, wherever it is",
+  "ser.r14": "less push, same ohms",
+  "ser.r15": "smaller current for all",
+  "ser.r16": "a larger total",
+  "ser.r17": "the wire itself now counts",
+  "ser.r18": "a few ohms more",
+  "ser.r19": "one more obstacle in the only path",
+  "ser.r20": "more ohms, less current",
+  "ser.b": "every item has its own reason",
+  "ser.r21": "less resistance, larger current",
+  "ser.r22": "more push",
+  "ser.r23": "a smaller total",
+  "ser.r24": "a larger current for all",
+  "ser.r25": "a few ohms less",
+  "ser.r26": "less resistance in the wires",
+  "ser.r27": "more volts again",
+  "ser.r28": "one obstacle less",
+  "ser.r29": "each gets a larger share",
+  "ser.r30": "a larger current for all",
+  "ser": "equal lamps in one loop with a battery: what do the lamps do?"
+ }
+}

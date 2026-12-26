@@ -1,0 +1,170 @@
+{
+  "title": "Scientific notation",
+  "intro": "You are learning a short way to write very large and very small numbers.",
+  "errors": {
+    "front-number-out-of-range": {
+      "means": "The front number must be at least 1 and less than 10.",
+      "next": "Move one 10 into the power."
+    },
+    "drops-a-zero-inside": {
+      "means": "A zero between other digits holds a place.",
+      "next": "Write the number out again, digit by digit."
+    },
+    "looks-at-the-front-number-only": {
+      "means": "The power of ten counts for more than the front number.",
+      "next": "Compare the exponents first."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "mixes-up-the-two-minus-signs": {
+      "means": "A minus in the exponent makes a small number, not a negative one.",
+      "next": "Check where the minus stands."
+    },
+    "takes-the-difference-for-the-factor": {
+      "means": "Each step in the exponent is one more factor of 10.",
+      "next": "Write out the tens and multiply them."
+    },
+    "reads-the-e-as-a-power": {
+      "means": "On a calculator, E5 means × 10⁵.",
+      "next": "Write it as a number times a power of ten."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "claims-too-much": {
+      "means": "Your choice says more than the form can show.",
+      "next": "Look for one number that breaks it."
+    },
+    "forgets-the-units": {
+      "means": "The units are mixed here.",
+      "next": "Change everything to one unit first."
+    }
+  },
+  "tasks": {
+    "write-the-exponent": {
+      "title": "Find the exponent",
+      "about": "This checks that you can write large and small numbers with a power of ten."
+    },
+    "back-to-a-plain-number": {
+      "title": "Back to a plain number",
+      "about": "This checks that you can write out a number given with a power of ten."
+    },
+    "big-small-and-in-form": {
+      "title": "Big, small and in form",
+      "about": "This checks that you can check the form and compare numbers."
+    },
+    "a-ladder-of-tens": {
+      "title": "A ladder of tens",
+      "materials": "a long strip of paper, a pencil",
+      "setup": "Draw a ladder with the rungs 10⁻⁵, 10⁻⁴ and so on up to 10¹⁰. Write the plain number beside each rung.",
+      "say": "1. Today you place these:\n{w}.\n2. Write each one in scientific notation.\nCheck: {a}.\n3. Put each on its rung or between the right rungs.\n4. How many rungs up is it from one to the next? How many times as large is that?\n5. Compare {q}. Roughly how many times?\n6. Somebody counts zeros. Write them a rule, and say why counting fails for 86,400 or for 0.002.",
+      "watch": [
+        {
+          "see": "If a small number hangs on the wrong side of 10⁰:",
+          "means": "The sign of the exponent got lost.",
+          "next": "Ask whether it is more or less than 1."
+        },
+        {
+          "see": "If you take three rungs for 3 times as much:",
+          "means": "Each rung is another 10 as a factor.",
+          "next": "Multiply 10 × 10 × 10."
+        },
+        {
+          "see": "If your front number is 10 or more:",
+          "means": "It belongs one rung higher.",
+          "next": "Divide it by 10 and add 1 to the exponent."
+        },
+        {
+          "see": "If your rule speaks of the places the point moves:",
+          "means": "That works for all numbers.",
+          "next": "Test it with 1.05 × 10⁶."
+        }
+      ],
+      "values": {
+        "thicknesses in meters: a hair 0.00007, a sheet of paper 0.0001, a coin 0.002": "rough thicknesses in meters: a hair about 0.00007, a sheet of paper about 0.0001, a coin about 0.002",
+        "counts: sheets in a pack 500, letters in a book about 400,000, seconds in 100 years of 365 days 3,153,600,000": "counts: sheets in a pack 500, letters in a book (a rough guess) 400,000, seconds in 100 years of 365 days 3,153,600,000"
+      }
+    }
+  },
+  "lines": {
+    "scia.i1": "How do you write it in scientific notation? Tap one. Then tap the check mark.",
+    "scia.i1.why": "The point moves 4 places, from 7 to 70,000. 70 × 10³ has the right value, but 70 is not less than 10.",
+    "scia.i2": "How do you write this small number? Tap one. Then tap the check mark.",
+    "scia.i2.why": "From 6.1 the point moves 3 places to the left.",
+    "scia.i3": "Which one is equal to it? Tap one. Then tap the check mark.",
+    "scia.i3.why": "The point moves 5 places. The 0 between 5 and 2 stays.",
+    "scia.i4": "Which one has the right form? Tap one. Then tap the check mark.",
+    "scia.i4.why": "The front number is at least 1 and less than 10. So 1 is allowed and 10 is not.",
+    "scia.i5": "Which number is larger? Tap one. Then tap the check mark.",
+    "scia.i5.why": "3,000,000 is more than 800,000. The larger exponent wins.",
+    "scia.i6": "Which of the two is larger? Tap one. Then tap the check mark.",
+    "scia.i6.why": "0.03 is more than 0.008. The exponent −2 is larger than −3.",
+    "scia.i7": "What kind of number is this? Tap one. Then tap the check mark.",
+    "scia.i7.why": "It is 0.00004. The minus in the exponent means dividing by 10.",
+    "scia.i8": "Where does this number lie? Tap one. Then tap the check mark.",
+    "scia.i8.why": "It is −4,000. This minus stands in front of the whole number.",
+    "scia.i9": "Write it as a plain number. Tap one. Then tap the check mark.",
+    "scia.i9.why": "The point moves 3 places. One place is used up by the 4.",
+    "scia.i10": "What is this worth? Tap one. Then tap the check mark.",
+    "scia.i10.why": "10⁰ is 1: the point does not move.",
+    "scia.i11": "Bring it into scientific notation. Tap one. Then tap the check mark.",
+    "scia.i11.why": "84 = 8.4 × 10, so one more 10 goes into the power.",
+    "scia.i12": "How does it look in the right form? Tap one. Then tap the check mark.",
+    "scia.i12.why": "The front number became 10 times as large, so the power gets one 10 less.",
+    "scia.i13": "What is the right form of this? Tap one. Then tap the check mark.",
+    "scia.i13.why": "Both are 0.045. From −3 one step up is −2.",
+    "scia.i14": "How many times as large is the first? Tap one. Then tap the check mark.",
+    "scia.i14.why": "Three more tens as factors: 10 × 10 × 10 = 1,000.",
+    "scia.i15": "How do these two compare? Tap one. Then tap the check mark.",
+    "scia.i15.why": "The powers are equal, and 6 ÷ 2 = 3.",
+    "scia.i16": "Which one fits? Tap one. Then tap the check mark.",
+    "scia.i16.why": "There are 7 zeros, but the point moves 8 places.",
+    "scia.i17": "How long is a light-year? Tap one. Then tap the check mark.",
+    "scia.i17.why": "Behind the 9 there are 12 more digits.",
+    "scia.i18": "How thick is it? Tap one. Then tap the check mark.",
+    "scia.i18.why": "The 7 stands in the fifth place after the point.",
+    "scia.i19": "What does the calculator mean? Tap one. Then tap the check mark.",
+    "scia.i19.why": "On many calculators E stands for “times 10 to the power”.",
+    "scia.i20": "Why does the front number have limits? Tap one. Then tap the check mark.",
+    "scia.i20.why": "Without the rule 93 × 10⁶, 9.3 × 10⁷ and 0.93 × 10⁸ would all do for the same number.",
+    "scia.i21": "Which row goes from small to large? Tap one. Then tap the check mark.",
+    "scia.i21.why": "0.0009, 0.005, 0.2: exponents −4, −3, −1.",
+    "scia.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "scia.i22.why": "3.2 × 10⁴ is 32,000. For a small number it must be 10⁻⁴.",
+    "scia.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "scia.i23.why": "From 4.8 to 48,000 it moves 4 places: 4.8 × 10⁴.",
+    "scia.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "scia.i24.why": "Both are 720,000.",
+    "scia.i25": "What do you know about it? Tap one. Then tap the check mark.",
+    "scia.i25.why": "For example 2.345678 × 10⁶ = 2,345,678: seven digits and no zero.",
+    "scia.i26": "What is 10 times as much? Tap one. Then tap the check mark.",
+    "scia.i26.why": "One more 10 as a factor: the exponent grows by 1.",
+    "scia.i27": "What is half of it? Tap one. Then tap the check mark.",
+    "scia.i27.why": "Half a million is 500,000.",
+    "scia.i28": "About how long is that? Tap one. Then tap the check mark.",
+    "scia.i28.why": "1,000,000,000 ÷ 31,500,000 is about 32.",
+    "scia.i29": "Which plain number is it? Tap one. Then tap the check mark.",
+    "scia.i29.why": "The point moves 2 places: 703.",
+    "scia.i30": "Which form is right? Tap one. Then tap the check mark.",
+    "scia.i30.why": "The first 8 stands in the fourth place after the point.",
+    "scia.i31": "Is that right? Tap one. Then tap the check mark.",
+    "scia.i31.why": "One of the four places is taken by the 1.",
+    "scia.i32": "What is the mass of Earth in kilograms? Tap one. Then tap the check mark.",
+    "scia.i32.why": "The point moves 3 places inside 5,972 and 21 more: 24."
+  }
+}

@@ -23,62 +23,86 @@ status: validated
 # Indirect Speech Acts
 
 ## Core Idea
-We often perform one speech act by means of another: "Can you pass the salt?" requests rather than questions. Searle analyzed indirect speech acts as relying on mutual knowledge of shared linguistic conventions and rational inference. Understanding indirectness reveals that language use is deeply conventional and context-sensitive, and that successful communication transcends literal meaning.
+“Can you pass the salt?” Nobody answers “Yes” and goes on eating. The words ask whether you can, but at the table they are a request. The philosopher John Searle called this an indirect speech act, which means doing one thing by way of another. You notice it when you ask why the other person says this here and now.
 
 ## How It's Best Learned
-Start with obvious indirections: "Can you reach the top shelf?" when asking someone to retrieve something. Identify the literal illocutionary act (question about ability) and the actual one (request). Study Searle's analysis: how do listeners infer the indirect act from conventions about politeness, abilities, and relevance? Practice explaining why "Will you shut the door?" is a more polite request than "Shut the door!" through indirection.
+1. Take the sentence “Is the window open?”
+2. Invent a scene in which it is a real question.
+3. Invent one in which it asks someone to close the window. Invent another that asks them to open it.
+4. For each scene, write what the other person does next.
+5. Which signs settle it: a jacket, a bad smell, a phone call?
+6. Listen today for three requests that have no “please” and are not orders. Write them down.
+
+Stuck? Ask whether the speaker knows the answer already. If so, they hardly want to learn it.
 
 ## Common Misconceptions
-- Thinking indirect acts circumvent literal meaning; they build on literal meaning plus inference.
-- Assuming indirection is always polite; it can also be sarcastic, ironic, or deceptive.
-- Overlooking that different cultures have different conventions for indirection and politeness.
+- “The plain meaning does not matter.” It does. The way to the request starts there. You can only do what you are able to do.
+- “Indirect is always polite.” “Would it be too much to ask for you to listen?” can sting more than “Please listen.”
+- “‘Can you’ is always a request.” At the doctor’s or in a swimming class it may not be.
+- “Whoever does not catch a hint is slow.” Hints work through shared habits. In another family or country, others are usual.
 
 ## Questions
 
 ```yaml
-- question: "Someone at dinner says 'Can you pass the salt?' What is the illocutionary act being performed?"
+- question: "At dinner somebody says: “Can you pass the salt?” What is being done with this sentence?"
   type: multiple-choice
   options:
-    - "A sincere question about whether the hearer is physically capable of reaching the salt shaker"
-    - "A request, performed by means of a question about ability"
-    - "A polite command that disguises its imperative force as a question"
-    - "An ambiguous utterance that requires clarification before the hearer can respond appropriately"
+    - "A real question about how strong your arm is."
+    - "A request, made by way of a question."
+    - "An order that nobody is allowed to refuse."
+    - "A mistake, since the words and the wish differ."
   answer: 1
-  explanation: "'Can you pass the salt?' is an indirect speech act: the literal illocutionary act is a question about ability, but the actual illocutionary force in context is a request. It is not a disguised command — the question form is the vehicle, not a mask. It is not ambiguous — both participants immediately understand it as a request via shared conventions and rational inference. Calling it 'indirect' means the illocutionary force differs from the literal content, not that it is unclear."
+  explanation: "The words ask about being able. Everyone at the table already knows that answer, so one understands the wish behind it. It is no mistake, but a very usual way to ask for something."
 
-- question: "According to Searle's analysis, what three things work together to allow listeners to correctly interpret an indirect speech act?"
+- question: "How do you come to understand it as a request?"
   type: multiple-choice
   options:
-    - "Tone of voice, facial expression, and the speaker's emotional state"
-    - "Grammar, vocabulary, and conversational register"
-    - "Mutual knowledge of conventions, rational inference, and background assumptions about cooperative communication"
-    - "Literal meaning, speaker intention, and the hearer's social status relative to the speaker"
-  answer: 2
-  explanation: "Searle identifies three cooperating factors: (1) mutual knowledge of conventions — both parties know that 'Can you X?' conventionally requests X; (2) rational inference — why would the speaker be genuinely curious about your physical capability in this context?; (3) background assumptions of cooperative communication — why ask about ability unless you want me to exercise it? None of these alone is sufficient; they work together to make the indirect interpretation obvious and nearly automatic."
+    - "One looks up the hidden sense in a dictionary."
+    - "One asks oneself why it is being said here."
+    - "One pays attention only to the question mark."
+    - "One waits until the sentence is said again louder."
+  answer: 1
+  explanation: "The answer to the plain question is clear to both people. So the speaker must want something else, most likely the next step. With common forms like “Can you ...” this goes so fast that you do not notice it."
 
-- question: "Indirect speech acts work by bypassing the literal meaning of the words used to perform them."
+- question: "In an indirect request, the plain meaning of the words has no part at all."
   type: true-false
   answer: false
-  explanation: "Indirect speech acts build on literal meaning — they do not bypass it. The literal question 'Can you pass the salt?' (about ability) is the starting point; the indirect interpretation (request) is reached by adding rational inference and knowledge of conventions to that literal meaning. If literal meaning were irrelevant, there would be no reason why questions about ability conventionally serve as requests — the literal form is part of the mechanism, not an obstacle to be bypassed."
+  explanation: "The way to the request starts from it. That is why you can also answer both: “Sure I can. Here you are.”"
 
-- question: "The conventionalized nature of indirect requests means they require little additional interpretive effort for fluent speakers — they function almost as automatically as direct requests."
+- question: "“Can you raise your arm?” can be a real question."
   type: true-false
   answer: true
-  explanation: "Searle distinguished conventionally indirect speech acts (like 'Can you X?' as a request) from genuinely improvisational indirection (irony, implicature), which requires more effortful pragmatic calculation. Conventionalized indirect forms are processed nearly automatically because the connection between literal form and intended illocution is fixed by linguistic convention — predictable enough to operate like a second-order direct act. This is why 'Can you pass the salt?' does not feel like a puzzle requiring decoding."
+  explanation: "At the doctor’s it is one, because the doctor does not know the answer. The same words can do different things in different places."
 
-- question: "Why is asking 'Can you close the window?' a more polite form of the request than 'Close the window!' — and what does this reveal about the role of indirection in language?"
+- question: "Why does “Can you close the window?” often sound friendlier than “Close the window!”? Is indirect always friendlier?"
   type: short-answer
-  answer: "A direct imperative ('Close the window!') is an explicit imposition — it leaves no formal opening for refusal. The indirect form ('Can you close the window?') literally asks about ability and thus formally preserves the hearer's choice: they could in principle say 'No, I can't.' This protects the hearer's face — their autonomy and freedom from imposition — even though both parties understand a request is being made. Indirection is a resource for managing the social costs of imposing on others, not merely a roundabout way of saying things."
-  explanation: "Face management is the key connection: indirect speech acts are not just linguistically interesting — they are tools for navigating social relationships. By making a request 'look like' a question, the speaker signals deference to the hearer's autonomy. This also explains why 'Can you X?' feels polite rather than evasive: the indirection is doing specific social work that both parties recognize. It also explains why direct imperatives can feel rude even when the content is identical — the illocutionary form itself carries social meaning."
+  answer: "The question leaves room for a no, if only for form’s sake: “Sorry, I cannot reach it.” An order leaves none. But indirect is not always friendlier: said sharply or with mockery it can hurt. And in danger a short order is just right."
+  explanation: "How much people say straight out differs among families and places. So one custom is not better than another."
 ```
 
 ## Explainer
 
-From your study of Austin and Searle, you understand that speech acts have layered structure: the **locutionary act** (what you literally say), the **illocutionary act** (what you're doing with those words — asserting, requesting, promising, warning), and the **perlocutionary act** (the effect produced in the listener). Searle extended this by specifying felicity conditions — the constitutive rules that make a given illocutionary act possible. A promise requires sincerity, the speaker's ability to perform the act, and the listener's preference for it being done. Now consider: what happens when the locutionary content and the illocutionary force come apart?
+Your sister says at the table, “Can you reach the salt?” You say “Yes” and go on eating. She groans. You have answered the question and missed the request.
 
-The classic example is "Can you pass the salt?" The locutionary content is a question about the hearer's ability. Its illocutionary force, in context, is a **request**. This is an **indirect speech act**: one illocutionary act is performed by means of performing another. You issue a request by means of asking a question. Searle's analysis of how listeners successfully interpret the indirect meaning relies on three things working together: **mutual knowledge** of conventions (we all know that "can you X?" is a conventional way to request X), **rational inference** (the speaker couldn't be merely curious about your physical capabilities in this context), and **background assumptions** about cooperative communication (why ask about ability unless you want me to exercise it?).
+What happened? The words ask whether you can. She wanted you to do it.
 
-The systematicity of indirect speech acts is evidence that they are not exceptions or aberrations but a core feature of natural language pragmatics. Consider the full inventory: "Would you mind closing the window?" (request via question about preferences), "You shouldn't leave that there" (warning or reprimand via assertion), "I wonder if you could stay a moment" (request via statement about the speaker's mental state). In each case, the indirect route is **conventionalized** — the connection between literal form and intended illocution is predictable enough that it operates almost like a second-order direct act. Searle distinguished between such **conventionally indirect** acts and genuinely improvisational indirection (irony, implicature) that requires more effortful pragmatic calculation.
+John Searle, a philosopher of language, wrote about this in the 1970s. He called it an indirect speech act: here, she requests by way of asking.
 
-One of the most important functions of indirection is managing **face** — the social image that participants in conversation maintain and protect. Requesting directly threatens the hearer's autonomy ("shut the door" is an imposition); phrasing the same request as a question about ability ("can you shut the door?") softens the imposition by formally leaving the hearer a choice. This connection to politeness is not culturally universal, however. Languages and cultures differ substantially in what counts as indirect, what counts as appropriate directness in a given relationship, and which speech act categories get conventionalized indirect forms. Knowing how indirect speech acts work is therefore not just a matter of knowing Searle's analysis — it requires sensitivity to the social and cultural conventions that determine when indirection is a resource and when it becomes evasion.
+How do you find out what somebody means? Take it in three steps:
+
+1. What do the words say? They ask about being able.
+2. Does she know the answer already? She does, since she can see your arm.
+3. So why does she say it, here, with a plate of soup? She wants what comes next.
+
+Most of the time you do not work all that out. “Can you ...?,” “Would you ...?” and “Could I ...?” have become fixed ways of asking. You can even add “please.”
+
+The plain meaning is not gone. “Sure, here you are” answers both the question and the request.
+
+In another place the same words can be a real question. At the doctor’s, “Can you reach the shelf?” asks how far your arm goes.
+
+Other things are done in this way too. “I have a hand free” offers help. “It was a big piece” says no, thank you, to more fish. “That ice looks thin” warns.
+
+Why not say it straight? A question leaves room for a no. A hint leaves even more room, but it is easy to miss.
+
+How much people hint differs from family to family and from place to place. If you are not sure, ask in a friendly way: “Would you like me to ...?”
 

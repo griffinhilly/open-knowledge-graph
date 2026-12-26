@@ -1,0 +1,205 @@
+{
+ "title": "The 30-60-90 triangle",
+ "intro": "You are learning the sides of half a triangle that has three equal sides.",
+ "errors": {
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "takes-half-of-the-long-leg": {
+   "means": "You treated the long leg as the hypotenuse.",
+   "next": "Check whether the side lies across from 60° or from 90°."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "takes-a-ratio-for-lengths": {
+   "means": "You took the numbers of a ratio for the lengths themselves.",
+   "next": "Ask how many times as large every side is."
+  },
+  "takes-any-two-sides": {
+   "means": "You did not check which side is the hypotenuse.",
+   "next": "Find the right angle. The hypotenuse lies across from it."
+  },
+  "puts-the-root-on-the-wrong-side": {
+   "means": "You gave the root to the wrong side.",
+   "next": "Order the sides by length, and the angles across from them by size."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took a rounded value for the exact one.",
+   "next": "Square your number and see whether you get the number back exactly."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "takes-corner-to-corner": {
+   "means": "You measured from corner to corner, not from side to side.",
+   "next": "Point to where the asked line begins and ends."
+  },
+  "doubles-inside-the-root": {
+   "means": "You doubled the number under the root sign.",
+   "next": "Add the root to itself: the number in front changes, the root stays."
+  },
+  "gives-the-square-not-the-side": {
+   "means": "You mixed up a square and its side.",
+   "next": "Ask which length, times itself, gives your number."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "mixes-up-the-two-special-triangles": {
+   "means": "A special triangle needs equal legs, or a hypotenuse twice the shortest leg.",
+   "next": "Test both conditions before you name the angles."
+  },
+  "adds-without-squaring": {
+   "means": "You added the sides without squaring them.",
+   "next": "Square each side first. Then add or subtract."
+  },
+  "leaves-one-out": {
+   "means": "You left out one side, or one case.",
+   "next": "Name all three sides: short leg, long leg, hypotenuse. Check each of them."
+  }
+ },
+ "tasks": {
+  "half-of-an-equal-triangle": {
+   "title": "Half of an equal triangle",
+   "about": "This checks that you can get the other sides from one side."
+  },
+  "which-special-triangle": {
+   "title": "Which special triangle?",
+   "about": "This checks that you can tell which of two special triangles you have."
+  },
+  "sides-tell-the-angles": {
+   "title": "The sides tell the angles",
+   "about": "This checks that you can read the angles from the three sides."
+  },
+  "one-side-is-enough": {
+   "title": "One side is enough",
+   "about": "This checks that you can use the ratio in new places and find slips."
+  },
+  "fold-and-halve": {
+   "title": "Fold and halve",
+   "materials": "paper, a compass or a strip with two holes {s} cm apart, a ruler, a protractor, round-tip scissors",
+   "setup": "Draw a line {s} cm long. From each end draw a short arc with radius {s} cm. Join the crossing point to both ends.",
+   "say": "1. Cut out the triangle. Fold it through one corner so that two sides meet. What angles does one half have?\n2. How long is the short leg? Check: {h} cm. Say why without measuring.\n3. Calculate {s}² − {h}², then the root. Check: {e}, about {l} cm. Measure.\n4. Divide the fold line by the short leg. About 1.73?\n5. Write 1, √3, 2 at the sides and the angles at the corners.\n6. What changes in a triangle twice as large?",
+   "watch": [
+    {
+     "see": "If √3 stands at your hypotenuse:",
+     "means": "The root looks large, but √3 is less than 2.",
+     "next": "Order the sides by length, then the angles by size."
+    },
+    {
+     "see": "If you give the top angle as 60°:",
+     "means": "The fold has cut it in half.",
+     "next": "Measure one half."
+    },
+    {
+     "see": "If measured and calculated length differ by a millimeter or two:",
+     "means": "Folding is not exact. The exact value is the one with the root.",
+     "next": "Keep the root in your answer."
+    },
+    {
+     "see": "If you explain the ratio with the fold:",
+     "means": "Half a side is 1, a full side is 2, and the theorem gives the rest.",
+     "next": "Find the sides for a hypotenuse of 1."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table. A compass has a sharp point, so close it when you finish."
+  }
+ },
+ "lines": {
+  "spk": "These are the three sides of a right triangle. Which angles does it have? Tap one. Then tap the check mark.",
+  "spk.thirty": "The hypotenuse is twice the shortest leg.",
+  "spk.forty": "Both legs are equal.",
+  "spk.other": "The legs differ, and the hypotenuse is not twice the shortest leg.",
+  "spk.w1": "2 is twice 1, the shortest leg.",
+  "spk.w2": "10 is twice 5, the shortest leg.",
+  "spk.w3": "14 is twice 7, the shortest leg.",
+  "spk.w4": "2√3 is twice √3, the shortest leg.",
+  "spk.w5": "4√3 is twice 2√3, the shortest leg.",
+  "spk.w6": "24 is twice 12, the shortest leg.",
+  "spk.w7": "6√3 is twice 3√3, the shortest leg.",
+  "spk.w8": "2√2 is twice √2, the shortest leg.",
+  "spk.w9": "2√5 is twice √5, the shortest leg.",
+  "spk.w10": "40 is twice 20, the shortest leg.",
+  "thi.i1": "How long is the short leg? Tap one. Then tap the check mark.",
+  "thi.i1.why": "The short leg is half of the hypotenuse.",
+  "thi.i2": "How long is the long leg, exactly? Tap one. Then tap the check mark.",
+  "thi.i2.why": "The short leg is 7, and the long leg is √3 times as long.",
+  "thi.i3": "How long is the hypotenuse? Tap one. Then tap the check mark.",
+  "thi.i3.why": "The short leg is 6, the hypotenuse twice that.",
+  "thi.i4": "How long is the short leg, exactly? Tap one. Then tap the check mark.",
+  "thi.i4.why": "The short leg is 12 ÷ √3 = 4√3, about 6.9.",
+  "thi.i5": "Which side is across from 30°? Tap one. Then tap the check mark.",
+  "thi.i5.why": "The smallest angle has the shortest side across from it.",
+  "thi.i6": "How high is it, exactly? Tap one. Then tap the check mark.",
+  "thi.i6.why": "The height cuts it into two 30-60-90 triangles with a hypotenuse of 10.",
+  "thi.i7": "How large is its area, exactly? Tap one. Then tap the check mark.",
+  "thi.i7.why": "The area is 10 × 5√3 ÷ 2 = 25√3.",
+  "thi.i8": "How long is each side, exactly? Tap one. Then tap the check mark.",
+  "thi.i8.why": "The height 9 is the long leg, so the short leg is 3√3 and the side 6√3.",
+  "thi.i9": "How far is it from its center to the middle of a side, exactly? Tap one. Then tap the check mark.",
+  "thi.i9.why": "The center and a side make a triangle with three equal sides of 8. This is its height.",
+  "thi.i10": "How high is its upper end? Tap one. Then tap the check mark.",
+  "thi.i10.why": "The height is across from 30°: half of the ramp.",
+  "thi.i11": "How far is its foot from the wall? Tap one. Then tap the check mark.",
+  "thi.i11.why": "At the top the angle is 30°. The side across from it is half of 4 m.",
+  "thi.i12": "About how high is the top above your eye? Tap one. Then tap the check mark.",
+  "thi.i12.why": "20 is the long leg: 20 ÷ √3 is about 11.5.",
+  "thi.i13": "How long is it around, exactly? Tap one. Then tap the check mark.",
+  "thi.i13.why": "The three sides are 5, 10 and 5√3.",
+  "thi.i14": "What does it tell you about the sides? Tap one. Then tap the check mark.",
+  "thi.i14.why": "All three can be made larger or smaller by the same factor.",
+  "thi.i15": "What are its other two angles? Tap one. Then tap the check mark.",
+  "thi.i15.why": "Two such triangles, back to back, make a triangle with three equal sides of 8.",
+  "thi.i16": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "thi.i16.why": "6 can be the short leg, the long leg or the hypotenuse.",
+  "thi.i17": "Which side is longer, the long leg or the hypotenuse? Tap one. Then tap the check mark.",
+  "thi.i17.why": "The hypotenuse is always the longest side.",
+  "thi.i18": "What is true? Tap one. Then tap the check mark.",
+  "thi.i18.why": "8.66² is 74.9956, not 75.",
+  "thi.i19": "Why is the third side √3? Tap one. Then tap the check mark.",
+  "thi.i19.why": "The height is a leg: subtract the squares, then take the root.",
+  "thi.i20": "Why does it halve the opposite side? Tap one. Then tap the check mark.",
+  "thi.i20.why": "Two sides are equal, the height is shared, and there are two right angles.",
+  "thi.i21": "How wide is it from side to opposite side, exactly? Tap one. Then tap the check mark.",
+  "thi.i21.why": "Twice 1.5√3. From corner to corner it is 6 cm.",
+  "thi.i22": "How long is the sloping side? Tap one. Then tap the check mark.",
+  "thi.i22.why": "The 2 m are across from 30°, so the slope is twice as long.",
+  "thi.i23": "You double the hypotenuse. How long is the long leg then? Tap one. Then tap the check mark.",
+  "thi.i23.why": "All sides double.",
+  "thi.i24": "How far is its tip to the right of the center? Tap one. Then tap the check mark.",
+  "thi.i24.why": "It leans 30° from upright. The side across from 30° is half of the hand.",
+  "thi.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i25.why": "The hypotenuse is twice the short leg, 8. The long leg is 4√3.",
+  "thi.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i26.why": "√2 belongs to the triangle with two angles of 45°. Here it is 9√3.",
+  "thi.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "thi.i27.why": "Twice the short leg, not the long one. Short leg 15 ÷ √3 = 5√3, hypotenuse 10√3.",
+  "thi.i28": "What is true? Tap one. Then tap the check mark.",
+  "thi.i28.why": "The root √108 is √36 × √3 = 6√3.",
+  "thi.i29": "Which is higher? Tap one. Then tap the check mark.",
+  "thi.i29.why": "The triangle is 3√3 high.",
+  "thi.i30": "What do you lay? Tap one. Then tap the check mark.",
+  "thi.i30.why": "Its three equal angles share 180°."
+ }
+}

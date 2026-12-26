@@ -1,0 +1,956 @@
+{
+ "topic": "austin-speech-acts",
+ "learner": "self",
+ "understand": {
+  "does": "some sentences do what they name: whoever says “I promise to come” has promised; J. L. Austin called them performatives (lectures of 1955, printed in 1962)",
+  "test": "the test word is hereby: “I hereby promise ...” works; “I hereby persuade you” does not, for that depends on what happens in you",
+  "form": "“She promised” or “I often promise too much” report a promise and give none",
+  "fit": "such a sentence is not true or false in the first place; it comes off or it goes wrong",
+  "misfire": "misfire: nothing is done, because the person, the setting or a needed yes was missing",
+  "abuse": "abuse: it is done, but not honestly; a promise given without meaning to keep it is still a promise",
+  "later": "later Austin saw that stating is a doing too: in every serious utterance something is said and something is done"
+ },
+ "can": {
+  "hereby": {
+   "claim": "recognize",
+   "does": "tests whether a sentence does what it names"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds out whether an act came off, misfired or was abused"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "invents an act that is done by saying something, with the conditions that it needs"
+  },
+  "trial": {
+   "claim": "transfer",
+   "does": "sorts verbs by the test word and explains the border"
+  }
+ },
+ "errors": {
+  "taken-for-doing": {
+   "looks": "thinks that the act is done by these words",
+   "suggests": "the verb names an act that words can do",
+   "next": "ask: who says it, when, and to whom? would the act exist after this sentence?"
+  },
+  "taken-for-report": {
+   "looks": "thinks that something is only told",
+   "suggests": "the sentence is calm and looks like any other",
+   "next": "ask: does it tell of something, or does the speaker try to do it right now?"
+  },
+  "taken-for-cannot": {
+   "looks": "thinks that words alone cannot do this",
+   "suggests": "the act seems big, and words seem small",
+   "next": "ask: what else would have to happen after the words?"
+  },
+  "taken-for-comes-off": {
+   "looks": "thinks that it worked",
+   "suggests": "the right words were said",
+   "next": "ask: right person, thing and moment? Was a yes needed? Did the speaker mean it?"
+  },
+  "taken-for-misfire": {
+   "looks": "thinks that nothing was done",
+   "suggests": "something was odd or somebody behaved badly, so the act can seem not to count",
+   "next": "ask: could one say afterward “but you promised”?"
+  },
+  "taken-for-dishonest": {
+   "looks": "thinks that the act was done dishonestly",
+   "suggests": "something was not quite right, so it is easy to look for a dishonest speaker",
+   "next": "ask: was the act done at all? And did the speaker mean it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hereby",
+   "can": "hereby",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "d": "the act is done by these very words",
+     "r": "an act is only reported or described",
+     "c": "an act is named that words alone cannot do"
+    },
+    "items": [
+     {
+      "t": "“I hereby promise to feed your fish.”",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I invite you to my birthday party.”",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "The chairwoman: “The meeting is closed.”",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I hereby apologize for the noise last night.”",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“We name this boat Heron,” says its owner at the launch.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I hereby resign as captain.”",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I take back what I said about your hat.”",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“You are warned: the ice is thin.”",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I thank all who have helped tonight.”",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "The owner: “Guests are permitted to pick the plums.”",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I hereby advise you to take the later train.”",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I leave my violin to my niece Lea,” writes the old man in his signed will.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "r": "taken-for-report",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“She promised to feed the fish.”",
+      "g": "r",
+      "w": "r13",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I bet too often, says my sister.”",
+      "g": "r",
+      "w": "r14",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“The meeting was closed at nine.”",
+      "g": "r",
+      "w": "r15",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“He apologizes whenever somebody looks at him.”",
+      "g": "r",
+      "w": "r16",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“This boat is called Heron.”",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“Yesterday I resigned as captain.”",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“My uncle never takes anything back.”",
+      "g": "r",
+      "w": "r19",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“Two signs warn people of the ice.”",
+      "g": "r",
+      "w": "r20",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I wanted to thank her, but she had left.”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“In that garden guests are permitted to pick the plums, I have read.”",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I promise things too quickly.”",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“Tomorrow the mayor will open the bridge.”",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "d": "taken-for-doing",
+       "c": "taken-for-cannot"
+      }
+     },
+     {
+      "t": "“I hereby persuade you that chess is fun.”",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I make you laugh now.”",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“With these words I win the race.”",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I frighten you now.”",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I now fall asleep.”",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I hereby bake three loaves.”",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“Herewith I convince the jury.”",
+      "g": "c",
+      "w": "r31",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I cheer you up, as of now.”",
+      "g": "c",
+      "w": "r32",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“By saying this I learn Finnish.”",
+      "g": "c",
+      "w": "r33",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I hereby surprise my brother with a cake.”",
+      "g": "c",
+      "w": "r34",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“I hereby heal your knee.”",
+      "g": "c",
+      "w": "r35",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     },
+     {
+      "t": "“With this sentence I make you forget my name.”",
+      "g": "c",
+      "w": "r36",
+      "e": {
+       "d": "taken-for-doing",
+       "r": "taken-for-report"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comes-off-or-goes-wrong",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "g": "it came off, honestly",
+     "m": "nothing was done: a misfire",
+     "a": "it was done, but not honestly: an abuse"
+    },
+    "items": [
+     {
+      "t": "Ana lends Ben her bike and says: “You may keep it until Sunday.” She means it.",
+      "g": "g",
+      "w": "r1",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "The referee, by mistake very softly: “The game is over.” Both teams have understood.",
+      "g": "g",
+      "w": "r2",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Kim, stuttering: “I p-promise to come.” She will come.",
+      "g": "g",
+      "w": "r3",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I bet a pencil on Heron.” “Done!” Both would pay.",
+      "g": "g",
+      "w": "r4",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Lea, shy and red in the face: “I am sorry about the cup.” She is.",
+      "g": "g",
+      "w": "r5",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I name you Pebble,” says the girl to her new kitten, and Pebble it is from then on.",
+      "g": "g",
+      "w": "r6",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Omar warns the hikers of the bull. They laugh and go on.",
+      "g": "g",
+      "w": "r7",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "The club elects Ira. “I accept,” says Ira, and is glad to.",
+      "g": "g",
+      "w": "r8",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Rosa promises to help on Friday. On Friday she is ill in bed.",
+      "g": "g",
+      "w": "r9",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“The library is open,” says the librarian at nine and turns the key.",
+      "g": "g",
+      "w": "r10",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I advise you to wait,” says the guide. She has thought about it.",
+      "g": "g",
+      "w": "r11",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Mei gives her cousin a watch: “It is yours now.” She has looked forward to it for weeks.",
+      "g": "g",
+      "w": "r12",
+      "e": {
+       "m": "taken-for-misfire",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Ben, who is a guest himself, tells the others: “You may pick the plums.”",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "A spectator jumps up: “The game is over!”",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I bet you a pencil.” The other has put on headphones and hears nothing.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "A boy pours juice over somebody else's boat: “I name you Thunder.”",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I leave you my violin,” he writes. The violin was sold years ago.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I pronounce you members of the club,” says Kim. There is no such club.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“You are elected!” cries Omar. The votes have not been counted yet.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "The club asks for two signatures before it takes anybody in. Only one is there. “You are admitted,” says Ola.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I accept the prize!” says Leo. The prize was meant for another Leo.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "The mayor cuts the ribbon and opens the bridge. It is the wrong bridge.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I resign as captain,” says Tim. He has never been captain.",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "Mei sends her warning in Finnish. The hikers know no Finnish and take it for a greeting.",
+      "g": "m",
+      "w": "r24",
+      "e": {
+       "g": "taken-for-comes-off",
+       "a": "taken-for-dishonest"
+      }
+     },
+     {
+      "t": "“I promise to feed the fish,” says Ben, and knows already that he will not.",
+      "g": "a",
+      "w": "r25",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I am so sorry,” says Kim with a grin behind her hand.",
+      "g": "a",
+      "w": "r26",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I advise you to sell the stamp,” says Leo. He wants to buy it cheaply himself.",
+      "g": "a",
+      "w": "r27",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“Congratulations!” says Ira. Inside he is boiling with envy.",
+      "g": "a",
+      "w": "r28",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I bet you my watch.” “Done!” She does not intend ever to hand it over.",
+      "g": "a",
+      "w": "r29",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "Ada thanks the cook warmly. Under the table she feeds the dog with it and laughs at him.",
+      "g": "a",
+      "w": "r30",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“You are welcome to stay with us,” says Hugo, and hopes that they have understood that they are not.",
+      "g": "a",
+      "w": "r31",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I warn you, the cellar is full of snakes.” Tim has made it up to keep the cellar for himself.",
+      "g": "a",
+      "w": "r32",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I give you my word that the scooter is all right.” The seller knows about the brakes.",
+      "g": "a",
+      "w": "r33",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "The captain welcomes the new player in front of all. He has already decided to be rid of her.",
+      "g": "a",
+      "w": "r34",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I forgive you,” says Lea, and plans her revenge.",
+      "g": "a",
+      "w": "r35",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     },
+     {
+      "t": "“I swear that I have read the whole book.” Omar has read the cover.",
+      "g": "a",
+      "w": "r36",
+      "e": {
+       "g": "taken-for-comes-off",
+       "m": "taken-for-misfire"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "invent-an-act",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "to hand the “quiet chair” in the reading corner to somebody for one hour",
+      "x": "words: “I give you the quiet chair until four.”\nwho: whoever has it now\nneeded: a yes, and the clock in sight"
+     },
+     {
+      "o": "to declare a snowman the guardian of the yard",
+      "x": "words: “Be our guardian until you melt!”\nwho: those who built it\nneeded: all builders are there"
+     },
+     {
+      "o": "to end a quarrel between two members of a club",
+      "x": "words: “We call it finished.”\nwho: both, one after the other\nneeded: each has said once what was wrong"
+     },
+     {
+      "o": "to put a word on the list of words that a group of friends wants to use for a month",
+      "x": "words: “I put ... on the list.”\nwho: whoever has the list this week\nneeded: nobody says stop"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what the new act is for: {o}",
+   "ask": "write down the exact words | write the conditions: who may say it? where, when? what has to be there? does it need a yes from somebody? | compare: {x} | now break it three times: change the person, change the setting, leave out the yes; say each time what happened: nothing | then break it in another way: all conditions are met, but the speaker does not mean it; what is there now? | write your act on a card, so that a stranger could carry it out",
+   "watch": [
+    {
+     "see": "your words describe the act",
+     "means": "they should do it",
+     "next": "begin with “I”, “We” or “You are” and a verb in the present, and try hereby"
+    },
+    {
+     "see": "your act changes the world as if by magic",
+     "means": "a word cannot melt a snowman",
+     "next": "ask: what is different for people afterward: a right, a duty, a name, a role?"
+    },
+    {
+     "see": "it needs no conditions at all",
+     "means": "then anybody could do it to anybody",
+     "next": "ask: whose yes would you want if it were done to you?"
+    },
+    {
+     "see": "the dishonest version is also “nothing”",
+     "means": "then you have a misfire twice",
+     "next": "think of a promise that is not meant: the other may still rely on it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "verbs-on-trial",
+   "can": "trial",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "promise, warn, insult, invite, impress, order, convince, apologize",
+      "x": "hereby works: promise, warn, invite, order, apologize\nnot: impress, convince\nodd: insult; one can do it with words, but not by saying “I hereby insult you”"
+     },
+     {
+      "v": "bet, hope, forbid, amuse, recommend, comfort, thank, believe",
+      "x": "works: bet, forbid, recommend, thank\nnot: amuse, comfort\nno act of speech: hope, believe"
+     },
+     {
+      "v": "name, bore, ask, nominate, encourage, refuse, remember, greet",
+      "x": "works: name, ask, nominate, refuse, greet\nnot: bore\nno act of speech: remember\nodd: encourage; it needs an effect"
+     },
+     {
+      "v": "swear, tease, permit, confuse, dare, soothe, agree, know",
+      "x": "works: swear, permit, dare, agree\nnot: confuse, soothe\nno act of speech: know\nodd: tease; it stops when you announce it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "eight verbs: {v}",
+   "ask": "put each into the sentence “I hereby ... (you)” and say it aloud | make three heaps: works, does not work, not sure | compare: {x} | for the second heap: what has to happen in the other person before one can use the verb? | for the odd ones: write a small scene in which the act is done with words, and try to say why hereby spoils it | write a rule of two sentences: when can an act be done just by saying that one does it?",
+   "watch": [
+    {
+     "see": "your ear says yes to a verb of the second heap",
+     "means": "words can lead to it, but not by announcing it",
+     "next": "ask: could the other answer “no, you do not”?"
+    },
+    {
+     "see": "you put hope or know on the first heap",
+     "means": "they are states, not acts",
+     "next": "ask: can one do it at three o'clock sharp?"
+    },
+    {
+     "see": "two people sort a verb differently",
+     "means": "the border is not sharp everywhere, and languages differ",
+     "next": "write a scene for each view"
+    },
+    {
+     "see": "your rule speaks of effects in the other person",
+     "means": "that is the core",
+     "next": "test it on warn: is one warned even if one laughs?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "five kinds of speech acts; words, act and effect; hints": "speech-acts-and-communication",
+  "wedding formulas as the main example": "promises, bets, names and openings do the work"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/"
+ ],
+ "lines": {
+  "g1.r1": "Now there is a promise.",
+  "g1.r2": "Saying so is the invitation.",
+  "g1.r3": "Her words close it.",
+  "g1.r4": "The apology is made in the words.",
+  "g1.r5": "From now on it has its name.",
+  "g1.r6": "Whoever says so to the team has resigned.",
+  "g1.r7": "Taking back is done by saying so.",
+  "g1.r8": "The warning is given.",
+  "g1.r9": "That is the thanks.",
+  "g1.r10": "From now on they may.",
+  "g1.r11": "The advice is given, whether it is followed or not.",
+  "g1.r12": "Writing this in a will is what gives it to her.",
+  "g1.r13": "It tells of a promise given earlier.",
+  "g1.r14": "It tells of a habit. No bet is made.",
+  "g1.r15": "It tells what happened at nine.",
+  "g1.r16": "It describes him. The speaker does not apologize.",
+  "g1.r17": "The name was given before. Here it is only mentioned.",
+  "g1.r18": "It was done yesterday, not by this sentence.",
+  "g1.r19": "A remark about the uncle.",
+  "g1.r20": "The signs warn. The speaker tells about them.",
+  "g1.r21": "The thanks were not given. That is what it tells.",
+  "g1.r22": "The speaker passes on a rule and makes none.",
+  "g1.r23": "It has “I promise” in it, and yet it only describes the speaker.",
+  "g1.r24": "It foretells the opening. The bridge is still shut.",
+  "g1.r25": "Whether you are persuaded is settled in you.",
+  "g1.r26": "You laugh or you do not. The sentence cannot do it.",
+  "g1.r27": "One has to run for that.",
+  "g1.r28": "Fear does not come by being announced.",
+  "g1.r29": "Saying it even keeps one awake.",
+  "g1.r30": "Dough needs hands and heat.",
+  "g1.r31": "The jury has to be moved by reasons.",
+  "g1.r32": "One can try. The words do not do it.",
+  "g1.r33": "Learning takes more than a sentence.",
+  "g1.r34": "Announced like that, it is no surprise at all.",
+  "g1.r35": "A knee does not listen.",
+  "g1.r36": "Forgetting cannot be ordered.",
+  "g1": "Somebody says this sentence. What happens by saying it?",
+  "g1.d": "the act is done by these very words",
+  "g1.r": "an act is only reported or described",
+  "g1.c": "an act is named that words alone cannot do",
+  "g2.r1": "It is her bike, and she wants it so.",
+  "g2.r2": "The right person said it and was understood. A soft voice does no harm.",
+  "g2.r3": "A stutter takes nothing from a promise.",
+  "g2.r4": "Offer and yes are both there.",
+  "g2.r5": "One need not do it elegantly.",
+  "g2.r6": "It is her kitten, and it needs no more than that.",
+  "g2.r7": "The warning is given, even if nobody heeds it.",
+  "g2.r8": "It needed Ira's yes, and that came.",
+  "g2.r9": "The promise was given honestly. That it could not be kept is another matter.",
+  "g2.r10": "The right person at the right time.",
+  "g2.r11": "It is honest advice.",
+  "g2.r12": "Her watch, her wish, and now it belongs to the cousin.",
+  "g2.r13": "The plums are not his to give.",
+  "g2.r14": "Only the referee can end it.",
+  "g2.r15": "A bet needs a yes.",
+  "g2.r16": "The boat keeps its name. It is not his.",
+  "g2.r17": "One cannot give what one no longer has.",
+  "g2.r18": "Where there is no club, nobody can be made a member.",
+  "g2.r19": "The step that makes a winner has not taken place.",
+  "g2.r20": "A step is missing, so nobody has been admitted yet.",
+  "g2.r21": "He cannot accept what was not offered to him.",
+  "g2.r22": "It was not up for opening.",
+  "g2.r23": "There is nothing from which he could resign.",
+  "g2.r24": "It was not understood as a warning, so it did not get across.",
+  "g2.r25": "It is a promise, and he can be held to it. It was given falsely.",
+  "g2.r26": "The apology was made, and not meant.",
+  "g2.r27": "He has given advice, against the other's good.",
+  "g2.r28": "He has congratulated, without being glad.",
+  "g2.r29": "The bet stands. She is cheating in it.",
+  "g2.r30": "The thanks were spoken, and the feeling was missing.",
+  "g2.r31": "He has invited them. They may take him at his word.",
+  "g2.r32": "It is a warning, and a dishonest one.",
+  "g2.r33": "His word is given. That is why one can blame him.",
+  "g2.r34": "She has been welcomed. He did not mean it.",
+  "g2.r35": "The words are said to him, and she does not stand by them.",
+  "g2.r36": "He has sworn, and falsely.",
+  "g2": "The words are said. What became of the act?",
+  "g2.g": "it came off, honestly",
+  "g2.m": "nothing was done: a misfire",
+  "g2.a": "it was done, but not honestly: an abuse"
+ }
+}

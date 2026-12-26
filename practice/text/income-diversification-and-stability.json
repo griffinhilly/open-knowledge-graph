@@ -1,0 +1,193 @@
+{
+ "title": "Two incomes, one risk?",
+ "intro": "You are learning to ask whether one event could stop more than one of a household’s incomes.",
+ "errors": {
+  "stop-as-b": {
+   "means": "You chose “both” where it does not fit. A big event can seem to hit everything.",
+   "next": "Follow each income by itself. Who pays, and can they still pay?"
+  },
+  "stop-as-o": {
+   "means": "You chose “only one” where it does not fit. The two jobs may have different names.",
+   "next": "Ask what both need: the same person, place, road, season or customers."
+  },
+  "stop-as-n": {
+   "means": "You chose “neither” where it does not fit. Nobody may have lost a job outright.",
+   "next": "Look for the hours, customers or tools that fall away."
+  },
+  "left-part": {
+   "means": "You looked at one part only. The number you need first is easy to see.",
+   "next": "Ask what else happens in the same month, and what has to be taken off."
+  },
+  "left-whole": {
+   "means": "You took the wrong base or left the question. The sum may fit numbers from the text.",
+   "next": "Say aloud: how much of what, and for which time?"
+  }
+ },
+ "tasks": {
+  "does-one-event-stop-both": {
+   "title": "One, both or neither?",
+   "about": "This checks that you can say which event stops one income, both or neither."
+  },
+  "how-much-is-left": {
+   "title": "How much is left?",
+   "about": "This checks that you can work out shares, gaps and swings."
+  },
+  "one-household-four-events": {
+   "title": "One household, four events",
+   "materials": "paper and pencil",
+   "setup": "An invented household:\n{h}\nFour events:\n{e}",
+   "say": "Make a table: events down the side, incomes across.\nPut a cross where an income stops or shrinks.\nWhich event brings two crosses, and why?\nWork out what is left in the worst case. Compare: {k}.\nWhat would loosen the knot between the two incomes? An idea: {c}.\nName a price of your idea, such as time, sleep or money for a course.",
+   "watch": [
+    {
+     "see": "If your advice is that both should work more:",
+     "means": "That costs sleep and time with each other.",
+     "next": "Count the hours of the week before you advise."
+    },
+    {
+     "see": "If you blame the household:",
+     "means": "The household did not cause the event.",
+     "next": "Write a sentence that explains without blame."
+    },
+    {
+     "see": "If you see that both incomes need one thing, such as a road, a season or a body:",
+     "means": "That is the core of it.",
+     "next": "Give this thing a color in the table."
+    },
+    {
+     "see": "If you are worried because there is not enough money, food or heat at home:",
+     "means": "That happens in many families. It is not your fault, and it is not your job to solve it.",
+     "next": "Tell a grown-up you trust: a relative, a teacher or a school counselor. Many schools give meals.\nIn the US anybody can call 211. It finds food and help with bills near you."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  },
+  "what-does-the-advice-overlook": {
+   "title": "What does it overlook?",
+   "materials": "paper and pencil",
+   "setup": "A piece of advice:\n{a}\nFor whom:\n{p}",
+   "say": "Which danger does the advice help against?\nWhich one does it not touch?\nWhat does it cost in hours, sleep and money?\nThen compare: {k}.\nWrite better advice in three sentences. Begin with a question to the person.\nThen compare: {b}.",
+   "watch": [
+    {
+     "see": "If you say that the advice is simply stupid:",
+     "means": "Often there is something right in it.",
+     "next": "Begin with “It helps if …”"
+    },
+    {
+     "see": "If somebody promises quick money, or wants money first:",
+     "means": "That is a sign of fraud.",
+     "next": "Pay nothing and send no data. Show it to a grown-up."
+    },
+    {
+     "see": "If you find that one steady job can be the best answer:",
+     "means": "For many people it is.",
+     "next": "Write what it gives: sleep, time and a fixed day for pay."
+    },
+    {
+     "see": "If you are worried because there is not enough money, food or heat at home:",
+     "means": "That happens in many families. It is not your fault, and it is not your job to solve it.",
+     "next": "Tell a grown-up you trust: a relative, a teacher or a school counselor. Many schools give meals.\nIn the US anybody can call 211. It finds food and help with bills near you."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  }
+ },
+ "lines": {
+  "stop": "Two incomes and one event. What stops? Tap one. Then tap the check mark.",
+  "stop.w1": "Two quite different jobs, and both need her arm.",
+  "stop.w2": "Two employers, and one snow.",
+  "stop.w3": "Her guests were the people from the factory.",
+  "stop.w4": "Both jobs live on the same skill.",
+  "stop.w5": "Two ways to earn, and the same bees.",
+  "stop.w6": "She cannot get to either place.",
+  "stop.w7": "No ferry, no guests for either.",
+  "stop.w8": "Both hang on the concerts.",
+  "stop.w9": "Two jobs, and one that pays.",
+  "stop.w10": "Nothing baked, nothing sold.",
+  "stop.w11": "One scooter carried both incomes.",
+  "stop.w12": "The church has nothing to do with the store.",
+  "stop.w13": "Outdoor painting stops. The hospital does not mind the rain.",
+  "stop.w14": "The same job, and still two employers.",
+  "stop.w15": "The apples are gone. The county still pays for the plow.",
+  "stop.w16": "He can go on translating at his kitchen table.",
+  "stop.w17": "The pension does not come from the mine.",
+  "stop.w18": "The room stands empty, and the costumes go on.",
+  "stop.w19": "The city needs clean water all the same.",
+  "stop.w20": "Numbers need no pool.",
+  "stop.w21": "The radio does not depend on the road.",
+  "stop.w22": "The taxi still runs.",
+  "stop.w23": "Letters may get lost. Bread and clocks go on.",
+  "stop.w24": "Neither lives on the movies.",
+  "stop.w25": "That is hard for the neighbor. Their own incomes stay.",
+  "stop.w26": "A nice evening, and no change in her pay.",
+  "stop.w27": "It may be in the news. Trains run, and dogs need a haircut.",
+  "stop.w28": "If anything, more people buy tickets.",
+  "stop.w29": "Neither bread nor taxes depend on it.",
+  "stop.w30": "Parks and dogs do not follow the school.",
+  "stop.w31": "Pills and garbage are there with or without football.",
+  "stop.w32": "He may drink more coffee. His income is the same.",
+  "stop.w33": "A dent does not keep the car from driving.",
+  "stop.b": "Both incomes stop or shrink.",
+  "stop.o": "Only one of them stops or shrinks.",
+  "stop.n": "Neither stops.",
+  "left.i1": "What share comes from the larger one? Tap one. Then tap the check mark.",
+  "left.i1.why": "2,400 + 600 = 3,000 in all. 2,400 ÷ 3,000 = 0.8.",
+  "left.i2": "How much of the income is left? Tap one. Then tap the check mark.",
+  "left.i2.why": "1,500 of 3,000 remain.",
+  "left.i3": "Who has more left? Tap one. Then tap the check mark.",
+  "left.i3.why": "A has two incomes on paper, and 300 are left. The size counts and not only the number.",
+  "left.i4": "What is the average for a month? Tap one. Then tap the check mark.",
+  "left.i4.why": "The sum is 4,200. Divided by six, that is 700.",
+  "left.i5": "How much is missing in the thinnest month? Tap one. Then tap the check mark.",
+  "left.i5.why": "550 − 200 = 350. That has to come from better months.",
+  "left.i6": "Which has the higher average, and by how much? Tap one. Then tap the check mark.",
+  "left.i6.why": "B: (1,000 + 3,200) ÷ 2 = 2,100. More on average, and harder to plan.",
+  "left.i7": "Who can pay all the bills on time without savings? Tap one. Then tap the check mark.",
+  "left.i7.why": "B has 2,100 on average, but in the thin months 900 are missing.",
+  "left.i8": "What does the second job really bring per hour? Tap one. Then tap the check mark.",
+  "left.i8.why": "120 − 20 = 100, and 100 ÷ 10 = 10. The time for the way is not even counted.",
+  "left.i9": "What does it bring for each hour that is gone? Tap one. Then tap the check mark.",
+  "left.i9.why": "180 ÷ 15 hours = 12.",
+  "left.i10": "How many hours are left then? Tap one. Then tap the check mark.",
+  "left.i10.why": "168 − 56 − 45 − 35 − 15 = 17. That is less than two and a half hours a day for all the rest.",
+  "left.i11": "How much stops if the factory closes? Tap one. Then tap the check mark.",
+  "left.i11.why": "Five incomes sound safe. Two of them hang on one factory, and that is 72 percent.",
+  "left.i12": "How much is it in a year? Tap one. Then tap the check mark.",
+  "left.i12.why": "4 × 4,000 = 16,000 and 8 × 1,000 = 8,000. Together 24,000.",
+  "left.i13": "How much can they take out each month? Tap one. Then tap the check mark.",
+  "left.i13.why": "24,000 ÷ 12 = 2,000. In summer they put something back for the winter.",
+  "left.i14": "How much income is left? Tap one. Then tap the check mark.",
+  "left.i14.why": "800 becomes 400. 1,600 + 400 = 2,000.",
+  "left.i15": "How much income is left? Tap one. Then tap the check mark.",
+  "left.i15.why": "A quarter of 2,400 is 600. 1,800 remain. If both hang on the same thing, the second does not cushion the first.",
+  "left.i16": "For whom is it meant? Tap one. Then tap the check mark.",
+  "left.i16.why": "So says the US Department of Labor. One must have earned enough before, and each state has its own rules.",
+  "left.i17": "What speaks against it? Tap one. Then tap the check mark.",
+  "left.i17.why": "Children, health and the way to work take time as well. One job is the usual case, not a mistake.",
+  "left.i18": "Whose two incomes hang together less? Tap one. Then tap the check mark.",
+  "left.i18.why": "If people lose interest in food, both of Mira’s shrink. Pianos go out of tune anyway.",
+  "left.i19": "What does each one get in an average month of the two? Tap one. Then tap the check mark.",
+  "left.i19.why": "2 × 600 = 1,200. Shared by three it is 400 for May and 0 for June, so 200 on average.",
+  "left.i20": "How many hours of the second job may he take at most? Tap one. Then tap the check mark.",
+  "left.i20.why": "18 − 15 = 3. The limit counts for all jobs together.",
+  "left.i21": "What is likely to be the problem? Tap one. Then tap the check mark.",
+  "left.i21.why": "The sum may be enough and still come too late. When money comes matters too.",
+  "left.i22": "What has changed, besides the fee? Tap one. Then tap the check mark.",
+  "left.i22.why": "If the site locks her out or shuts down, everything stops at once.",
+  "left.i23": "How much arrives? Tap one. Then tap the check mark.",
+  "left.i23.why": "10 percent of 1,800 is 180. 1,800 − 180 = 1,620.",
+  "left.i24": "What happens if the cafe fails? Tap one. Then tap the check mark.",
+  "left.i24.why": "She has put work and money into the same place.",
+  "left.i25": "By what share does the income fall? Tap one. Then tap the check mark.",
+  "left.i25.why": "400 ÷ 1,700 is about 0.235, so 24 percent. 400 ÷ 1,300 would compare it with the pension only.",
+  "left.i26": "What does she earn in the year? Tap one. Then tap the check mark.",
+  "left.i26.why": "52 − 6 = 46 weeks. 46 × 700 = 32,200.",
+  "left.i27": "Which brings more in a year? Tap one. Then tap the check mark.",
+  "left.i27.why": "A: 700 × 52 = 36,400. B: 780 × 46 = 35,880.",
+  "left.i28": "What do these ten have in common? Tap one. Then tap the check mark.",
+  "left.i28.why": "Many names, and one event that pays them all.",
+  "left.i29": "How much more does the family have at the end? Tap one. Then tap the check mark.",
+  "left.i29.why": "900 − 750 = 150. Whether that is worth the hours, only they can say.",
+  "left.i30": "What is the average for these six months? Tap one. Then tap the check mark.",
+  "left.i30.why": "8,000 ÷ 6 is about 1,333. The two empty months count as well."
+ }
+}

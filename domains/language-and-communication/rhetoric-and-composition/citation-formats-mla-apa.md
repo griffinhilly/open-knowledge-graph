@@ -22,74 +22,94 @@ status: validated
 # Citation Formats: MLA, APA, and Chicago
 
 ## Core Idea
-Citation formats are standardized systems for documenting sources, each designed to serve the needs of particular disciplines. MLA (Modern Language Association) style, common in the humanities, emphasizes authorship and page numbers because literary and philosophical arguments depend on close engagement with specific passages. APA (American Psychological Association) style, standard in the social sciences, foregrounds publication date because the currency of research matters in rapidly evolving fields. Chicago style offers two systems — notes-bibliography (humanities) and author-date (sciences) — providing flexibility across disciplines. Understanding the logic behind each format's conventions transforms citation from rote compliance into disciplinary communication.
+Whoever writes from sources names them, and a style says in which form. MLA, used a lot for literature and languages, puts name and page in the text: “(Rowe 41).” APA, used a lot in psychology and other social sciences, puts name and year: “(Rowe, 2015).” Chicago has two ways: numbered notes, or name and year. Your teacher says which one to use, and then you keep to it.
 
 ## How It's Best Learned
-Create the same works-cited entry in all three formats for a single source to see exactly where they differ and why. Practice in-text citations in context — embed them in actual sentences rather than memorizing rules in isolation. Use a style manual or citation generator as a reference tool rather than trying to memorize every rule, since the formats update regularly.
+1. Write down the parts of your source: author, title, where it is printed, numbers, year and pages.
+2. Look up the form for this kind of source, in a guide that names its edition.
+3. Write the entry in MLA.
+4. Write the same one in APA. The year moves forward, the first name becomes a letter and the title keeps one capital at the start.
+5. Put an in-text citation into a real sentence, such as “(Rowe 41)” or “(Rowe, 2015).”
+6. Check two things. Does the in-text citation lead to the entry? Does the entry lead to the source?
+
+If a program writes the entry for you, compare each part with the source. If you are stuck, write the parts on scraps and move them around. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Citation format does not matter as long as sources are listed somewhere; each format encodes disciplinary values, and using the wrong format signals unfamiliarity with the field's conventions.
-- Citation generators always produce correct citations; they frequently make errors with unusual source types, and writers must verify output against the official style manual.
+- “One must know all the rules by heart.” Everybody looks them up.
+- “A program always gets it right.” It copies what it finds, slips included.
+- You may hear “MLA is right and APA is wrong,” or the other way round. They are two forms for one job.
+- “A wrong comma is cheating.” It is a slip, while a source that you hide is another matter.
+- “The style replaces the thinking.” A perfect entry can still lead to a weak source.
 
 ## Questions
 
 ```yaml
-- question: "A psychology researcher needs her in-text citation to immediately signal both the author and how current the research is, so readers can instantly assess whether the findings might be outdated. Which format serves this need best?"
+- question: "Which in-text citation is written in APA style?"
   type: multiple-choice
   options:
-    - "MLA — (Author page) places the author front and center and signals the specific passage"
-    - "APA — (Author, Year) places the date immediately after the author, allowing readers to judge currency at a glance"
-    - "Chicago notes-bibliography — footnotes provide full context for each citation"
-    - "Any format works equally well since all formats include publication date somewhere in the bibliography"
+    - "(Rowe 41)"
+    - "(Rowe, 2015)"
+    - "(Rowe 2015, 41)"
+    - "Rowe, page 41"
   answer: 1
-  explanation: "APA foregrounds the year because the social sciences are empirical fields that move quickly — a 1975 psychology study may be substantially superseded by 2020 findings. By putting the year immediately after the author in the in-text citation, APA lets readers assess currency without looking up the bibliography. MLA (option A) foregrounds page number because humanists need to find the specific passage being analyzed, not assess how recent an argument is. The bibliography placement (option D) buries the date where it requires extra effort to find."
+  explanation: "APA puts a comma and the year behind the name. (Rowe 41) is MLA. A year with no comma before it points to Chicago."
 
-- question: "A student writes an MLA-formatted paper and cites a 1972 literary essay as (Smith 43). Her classmate argues this is wrong because MLA requires the year in the in-text citation. Who is correct?"
+- question: "APA: “Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.” What is the 3?"
   type: multiple-choice
   options:
-    - "The classmate — all academic formats require the year to appear in in-text citations"
-    - "The student — MLA in-text citations use (Author page), not year, because humanists care about the specific passage, not the date"
-    - "Neither — the correct MLA format is (Smith, 43) with a comma between author and page"
-    - "The classmate — without the year, readers cannot judge whether the literary criticism is current"
-  answer: 1
-  explanation: "MLA in-text citations use (Author page) because literary and philosophical analysis depends on locating the exact passage under discussion — the page number tells readers where to look. The publication year is absent from MLA in-text citations by design: in the humanities, whether a literary argument was made in 1972 or 2022 is usually secondary to what was argued and where. This is the clearest example of how format encodes disciplinary priorities: MLA says 'what passage?'; APA says 'how recent?'"
+    - "The volume"
+    - "The page on which it begins"
+    - "The issue"
+    - "The number of authors"
+  answer: 2
+  explanation: "The volume, 15, comes first. The issue stands in parentheses, and the pages come last."
 
-- question: "Citation format is a minor stylistic preference — using MLA when your audience expects APA is a small error that does not affect how your scholarship is received."
-  type: true-false
-  answer: false
-  explanation: "Each citation format encodes the values and conventions of a specific academic discipline. Using the wrong format signals unfamiliarity with your field's norms — comparable to using the wrong units (miles per hour vs. meters per second) in a physics paper. Reviewers in psychology will notice MLA immediately; it marks you as someone who doesn't know the field's conventions. Beyond signaling, the formats serve genuinely different informational purposes: APA's prominent date serves empirical social science in a way MLA's page number does not."
-
-- question: "In APA format, the publication year appears right after the author's name in in-text citations because empirical research findings can become outdated, and readers need to assess currency immediately."
+- question: "MLA and APA want nearly the same facts about a source, but in another order."
   type: true-false
   answer: true
-  explanation: "This is the core design logic of APA: in rapidly evolving empirical fields, a citation to a 1980 behavioral study carries very different evidential weight than one to a 2023 study. By placing the year prominently in the citation — (Bandura, 1977) — APA lets readers evaluate currency without leaving the reading flow. This contrasts with MLA, where the date is buried in the works-cited entry because humanists are typically citing a text as an object of interpretation, not as a data point whose freshness determines its reliability."
+  explanation: "Author, title, place, numbers and year are in both. APA moves the year to the front and shortens the first name."
 
-- question: "Why does understanding the logic behind a citation format help you deduce rules rather than memorize them? Give an example."
+- question: "In APA the year stands right behind the author’s name, so that readers see at once how old a study is."
+  type: true-false
+  answer: true
+  explanation: "In psychology, a new study can change what people think, so the year matters. In MLA the year stands only in the list."
+
+- question: "Dana Rowe wrote the book “Lamps of the Coast.” Harbor Press published it in 2015. Write the entry in MLA and in APA."
   type: short-answer
-  answer: "Each format is designed to answer the question that matters most to its discipline. Once you know that APA foregrounds date (for currency) and MLA foregrounds author+page (for textual location), you can derive many specific rules. For example: Does APA include page numbers in in-text citations for paraphrases? No — you're citing a finding, not a specific passage. Does MLA italicize book titles? Yes — because MLA treats texts as objects of close attention. Does Chicago notes-bibliography allow interpretive commentary in footnotes? Yes — because historians need to contextualize and qualify sources within the citation itself."
-  explanation: "The broader principle is that conventions in academic writing are not arbitrary — they serve the communication needs of specific communities. When you can see the logic, you stop needing to memorize and start being able to reason. This is also why citation generators are unreliable for unusual source types: they apply pattern-matching without understanding the logic, and edge cases break the pattern."
+  answer: "MLA: Rowe, Dana. Lamps of the Coast. Harbor Press, 2015. APA: Rowe, D. (2015). Lamps of the coast. Harbor Press."
+  explanation: "Look at two things: where the year stands, and what happened to the first name. The book is invented."
 ```
 
 ## Explainer
 
-Citation formats feel like arbitrary bureaucratic rules until you understand the logic behind each one. Every format is designed to answer the question that matters most to its discipline. In the humanities, the most important question is often: *exactly where in this text did you find that?* MLA therefore structures its in-text citation as (Author page) — "(Morrison 47)" — because a literary argument depends on the precise passage being analyzed. The works-cited entry foregrounds the author's name because humanists care who said something: we read Toni Morrison, not just "a novelist."
+A citation style can look like a heap of small rules. It helps to see the job behind them. The parentheses in your text are a short address. The entry in your list is the long one. Together they lead a reader to the source.
 
-In the social sciences, the most important question is different: *how recent is this research?* APA structures its in-text citation as (Author, Year) — "(Kahneman, 2011)" — because in psychology, sociology, or economics, a study from 1980 may be superseded by newer findings. The date signals immediately whether you're citing the current state of knowledge. This is why APA entries list the year right after the author's name, in a prominent position, rather than burying it at the end like MLA.
+Here is one example with an invented article. Ken Ito wrote “Night Ferries.” It is in the journal Alder Review, volume 15, issue 3, from 2019, on pages 40 to 52.
 
-**Chicago style** is the most flexible because history and philosophy serve different masters depending on the subfield. In Chicago notes-bibliography style (common in history), footnotes allow a scholar to engage substantively with a source in the citation itself — adding context, pointing to competing evidence, acknowledging debate — without interrupting the main argument. In Chicago author-date style, the format resembles APA, suited for social sciences. This dual system reflects the discipline-spanning nature of historical and philosophical work.
+In MLA the entry is this:
 
-The practical takeaway is this: when you know the logic of a format, you can often deduce the rule rather than memorize it. Should APA list the journal volume before the issue, or after? Think about what readers need: volume first, issue second, because volume tracks the year more broadly. Can't remember if MLA italicizes book titles? Yes — because MLA wants you to see the work as an object of attention. These formats are not obstacles between you and your argument; they are compressed signals that tell readers how to evaluate and locate your evidence. Using the right format for the right discipline is part of demonstrating that you belong to a scholarly conversation.
+MLA: Ito, Ken. “Night Ferries.” Alder Review, vol. 15, no. 3, 2019, pp. 40-52.
 
-Practically, no one memorizes every rule across all three formats. The skill is knowing which format your audience expects, understanding its core logic, and using a reliable reference (the official manual or Purdue OWL) to verify specific details — especially for non-standard source types like social media posts, archived documents, or multivolume works where the edge cases multiply.
+In your text you write “(Ito 44)” for something on page 44.
 
-## Explainer
+In APA the entry is this:
 
-Citation formats are not arbitrary bureaucratic rules — they encode the values and priorities of specific academic disciplines. Once you understand why each format is designed the way it is, the rules start to make sense rather than needing to be memorized. Your prerequisite work on research and citation gave you the foundational understanding that sources need to be documented consistently; now we're asking why different communities document them differently.
+APA: Ito, K. (2019). Night ferries. Alder Review, 15(3), 40–52.
 
-**MLA (Modern Language Association)** style is built for humanists — scholars who do close reading of literary and philosophical texts. The in-text citation emphasizes author and page number: (Woolf 43). The page number matters enormously because a literature scholar often needs to locate the exact passage being discussed, not just the general work. The author's name is foregrounded because in the humanities, arguing with specific thinkers — and distinguishing their positions — is central to the scholarly conversation. The works-cited page lists author last name first, making alphabetical lookup by author quick and natural.
+In your text you write “(Ito, 2019),” and with a quotation “(Ito, 2019, p. 44).”
 
-**APA (American Psychological Association)** style is built for social scientists — psychologists, sociologists, education researchers — whose fields move quickly. The in-text citation emphasizes author and year: (Bandura, 1977). The year is foregrounded because citing a 1977 study in behavioral psychology carries very different weight than citing a 2022 study — the field may have advanced substantially, or the older study may have been replicated and confirmed. When readers see the year immediately in the citation, they can instantly assess the currency of the evidence. Page numbers appear only for direct quotations, because social scientists are typically citing a finding or argument, not a specific passage.
+What changed? The year jumped to the front, and Ken became K. The quotation marks and one capital are gone. “vol.” and “no.” became “15(3).”
 
-**Chicago style** is the most versatile: it offers two separate systems. The **notes-bibliography** system (used in humanities like history and philosophy) uses numbered footnotes and a bibliography — this allows scholars to add interpretive commentary within the citation itself, which fits fields where the context and provenance of a source matters as much as the source's content. The **author-date** system (used in sciences and social sciences) works similarly to APA. Chicago's dual structure reflects its origin as a general-purpose style manual serving disciplines with different needs. When you encounter an unusual source type — an archival document, a legal case, a film, a social media post — Chicago's comprehensive manual usually has specific guidance where MLA and APA may not.
+The styles have their reasons. Somebody who reads poems often wants to find the passage. Somebody who reads studies wants to know how old they are. That can help you remember the forms, but you still look them up.
 
-The practical takeaway: before choosing a citation format, ask what your disciplinary community values most. Close textual analysis? Use MLA and identify the exact page. Empirical findings whose age matters? Use APA and put the year front and center. Complex scholarly apparatus with room for interpretive asides? Consider Chicago notes-bibliography. Using the wrong format isn't just an error — it signals unfamiliarity with your field's conventions, the way showing up to a surgery in casual clothes signals unfamiliarity with medical norms.
+Chicago can use a small number and a note, such as this one:
+
+Note: 2. Ken Ito, “Night Ferries,” Alder Review 15, no. 3 (2019): 44.
+
+Chicago can also use name and year: “(Ito 2019, 44).” Check the Chicago guide before you use either one.
+
+The name of the journal is set in italics, which is slanted type. By hand, underline it. With three authors or more you may see “Marsh et al.,” which means Marsh and others.
+
+Use the style you are asked for, and keep to one for the whole paper. Editions change. This page follows MLA 9th, APA 7th and Chicago 18th.
+
+Here is a last test. Could somebody who has only your list find the source?

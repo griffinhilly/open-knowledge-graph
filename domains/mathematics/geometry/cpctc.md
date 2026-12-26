@@ -22,61 +22,82 @@ status: validated
 # CPCTC (Corresponding Parts of Congruent Triangles are Congruent)
 
 ## Core Idea
-CPCTC is not a separate theorem but a logical consequence of the definition of congruent triangles: if two triangles are congruent, then every pair of corresponding parts (sides and angles) is congruent. In proofs, CPCTC is used as a follow-up step after establishing triangle congruence. First prove the triangles congruent (via SSS, SAS, ASA, or AAS), then cite CPCTC to conclude that a specific pair of sides or angles is congruent.
+When two triangles are congruent, they have the same shape and size. Then all their matching sides and angles are equal. This rule is called CPCTC: corresponding parts of congruent triangles are congruent. First show with SSS, SAS, ASA or AAS that the triangles are congruent. Only then may you use the matching parts.
 
 ## How It's Best Learned
-Present CPCTC as the "payoff" of congruence proofs. Work through multi-step proofs where the goal is to show two segments or angles congruent, and the strategy is to embed them as corresponding parts of congruent triangles. Emphasize that CPCTC can only be used after congruence is established, never before.
+1. Write down what you want to show, for example that two angles are equal.
+2. Find two triangles that hold these angles. Draw a helping line if you need one.
+3. Write three equal parts and the test they make: SSS, SAS, ASA or AAS.
+4. Name the triangles with their corners in matching order, such as ABC and DEF.
+5. Now read off the part you want: BC matches EF, and the angle at B matches the angle at E.
+6. Give the reason: matching parts of congruent triangles, or CPCTC.
+
+If you are stuck, cover the last line. Ask yourself: do I know already that the triangles are congruent?
 
 ## Common Misconceptions
-- Using CPCTC as the reason for triangle congruence rather than as a consequence of it.
-- Forgetting to identify the correct correspondence between triangles before applying CPCTC.
-- Thinking CPCTC is a postulate; it follows directly from the definition of congruence.
+- “The triangles are congruent by CPCTC.” That goes in a circle. Use SSS, SAS, ASA or AAS.
+- “ABC and PQR are congruent, so the angle at B equals the angle at R.” Second goes with second: B matches Q.
+- “I must check all six parts.” Three are enough for a test, and the others follow.
+- “The angles are equal, so the sides are too.” Three equal angles are not a test.
 
 ## Questions
 
 ```yaml
-- question: "In a proof, a student wants to show that two specific angles in a figure are congruent. They plan to use CPCTC. What must appear in the proof before CPCTC can be cited?"
+- question: "You want to show that two angles are equal by CPCTC. What must stand in the proof before?"
   type: multiple-choice
   options:
-    - "The student must show that the two angles are corresponding parts of triangles in the figure"
-    - "The student must establish that the two triangles containing those angles are congruent using SSS, SAS, ASA, or AAS"
-    - "The student must prove the triangles are similar before proving them congruent"
-    - "The student must show that all six pairs of corresponding parts are congruent, then apply CPCTC"
-  answer: 1
-  explanation: "CPCTC can only fire after triangle congruence is already established. The proof structure is always: (1) identify two triangles that contain the angles or sides you want to prove equal, (2) prove those triangles congruent via a congruence postulate or theorem (SSS, SAS, ASA, AAS), (3) then and only then cite CPCTC to extract the specific corresponding parts. Attempting to use CPCTC before proving congruence is circular reasoning. Option D describes what CPCTC already tells you — you don't prove all six pairs independently."
-
-- question: "A proof establishes that △ABC ≅ △PQR. A student then concludes that ∠B ≅ ∠R by CPCTC. Is this valid?"
-  type: multiple-choice
-  options:
-    - "Yes — B and R are both middle letters in their respective triangle names, so they correspond"
-    - "No — CPCTC can only be used to prove side congruence, not angle congruence"
-    - "No — the congruence statement △ABC ≅ △PQR means B corresponds to Q, not R, so ∠B ≅ ∠Q"
-    - "Yes — any angle in a congruent triangle can be paired with any angle in the other triangle"
+    - "that all six parts are equal"
+    - "that their triangles are similar"
+    - "that their triangles are congruent"
+    - "that the two angles look equal"
   answer: 2
-  explanation: "Vertex correspondence in a congruence statement is positional: the first vertex of one triangle corresponds to the first vertex of the other, second to second, third to third. In △ABC ≅ △PQR, A↔P, B↔Q, C↔R. Therefore ∠B corresponds to ∠Q, not ∠R. This is one of the most common errors in CPCTC application — always read off correspondences in the order they appear in the congruence statement, not by letter similarity or position within the figure."
+  explanation: "CPCTC speaks about congruent triangles. So you show this first, by SSS, SAS, ASA or AAS."
 
-- question: "CPCTC can be used as the justification for proving that two triangles are congruent."
+- question: "ABC and PQR are congruent, in this order. Someone writes: “The angle at B equals the angle at R.” What do you say?"
+  type: multiple-choice
+  options:
+    - "Yes, both are angles."
+    - "No, B matches Q."
+    - "No, B matches P."
+    - "Yes, any two match."
+  answer: 1
+  explanation: "First goes with first, second with second, third with third. B and Q are both second."
+
+- question: "CPCTC can be the reason why two triangles are congruent."
   type: true-false
   answer: false
-  explanation: "This is the defining misconception about CPCTC. It is a consequence of triangle congruence, not a method for establishing it. Using CPCTC to prove congruence would be circular: 'the triangles are congruent because corresponding parts are congruent, and the parts are congruent because the triangles are congruent.' CPCTC only applies after SSS, SAS, ASA, or AAS has already established congruence in the proof."
+  explanation: "CPCTC starts from triangles that are congruent. As the reason for that, it would go in a circle."
 
-- question: "The order in which vertices are listed in a triangle congruence statement determines which parts of the two triangles correspond to each other."
+- question: "The order of the letters tells which parts match."
   type: true-false
   answer: true
-  explanation: "This is fundamental to correctly applying CPCTC. △ABC ≅ △DEF is a specific claim: A↔D, B↔E, C↔F. This means AB↔DE, BC↔EF, AC↔DF, ∠A↔∠D, ∠B↔∠E, ∠C↔∠F. Writing the congruence statement in the wrong order would misidentify which parts correspond, leading to false conclusions. Always verify that the correspondence you write is actually supported by the congruence postulate you applied."
+  explanation: "With ABC and DEF in this order, A goes with D, B with E and C with F. So side BC goes with side EF."
 
-- question: "Explain why CPCTC cannot serve as the reason for establishing that two triangles are congruent."
+- question: "In a kite AB = AD and CB = CD. Why are the angles at B and D equal?"
   type: short-answer
-  answer: "CPCTC is a logical consequence of what 'congruent triangles' means — it unpacks what is already included in the congruence claim. To use it as the reason for congruence would be circular: it would say the triangles are congruent because their corresponding parts are congruent, which is just restating the definition of congruence without proving it. Triangle congruence must first be established via SSS, SAS, ASA, or AAS — only then does CPCTC give you the right to extract any specific corresponding parts."
-  explanation: "CPCTC is often called the 'payoff' of a congruence proof because it comes after the hard work is done. The congruence postulates (SSS, SAS, etc.) are what actually prove the triangles match. CPCTC is just the step that makes explicit which pairs of parts are now known to be equal as a result. Reversing the order — using CPCTC to justify congruence — gets the logical structure exactly backwards."
+  answer: "Draw AC. Then AB = AD, CB = CD and AC = AC, so ABC and ADC are congruent by SSS. B and D are matching corners, so their angles are equal."
+  explanation: "First comes the test for the triangles, then the matching parts."
 ```
 
 ## Explainer
 
-**CPCTC** stands for "Corresponding Parts of Congruent Triangles are Congruent." Before unpacking it, recall what congruent triangles actually mean from your SSS, SAS, ASA, and AAS work. When you say △ABC ≅ △DEF, you are making an exact claim about which vertex matches which: A corresponds to D, B to E, C to F. From that correspondence, every pair of matching parts is equal — side AB equals side DE, angle B equals angle E, and so on for all six pairs. CPCTC is just the name for this logical consequence. It is not a new rule you must memorize; it is what "congruent triangles" *means*.
+Cut two cookies with the same cutter. If one is just like the other, every edge and every corner agrees. Triangles work the same way. When two triangles are congruent, each side and each angle of one has an equal partner in the other.
 
-The reason CPCTC matters is that most geometry proofs do not ask you to prove triangles congruent for its own sake. They ask you to prove that two specific segments are equal, or two specific angles are equal — things like "prove that the diagonals of this parallelogram bisect each other" or "prove that the base angles of this isosceles triangle are equal." The strategy is always the same: find two triangles in the figure that contain the segments or angles you want to conclude are equal, prove those triangles congruent using SSS, SAS, ASA, or AAS, and then invoke CPCTC to extract the specific parts you need.
+This is called CPCTC: corresponding parts of congruent triangles are congruent. It is not a new test. It is what “congruent” means.
 
-This makes CPCTC a two-step move: first establish congruence, then claim the parts. The order is non-negotiable. You cannot invoke CPCTC to *prove* the triangles congruent — that would be circular. CPCTC only fires after congruence is already on the table. Think of the congruence postulates (SSS, SAS, etc.) as the key that unlocks the door, and CPCTC as the ability to walk through it and grab what's on the other side.
+Why is it useful? Often you want to know that two lengths or two angles are equal. Look for two triangles that hold them. Then work in this order. Find three equal parts. Use a test, such as SSS or SAS, to show that the triangles are congruent. Now the other three parts come free.
 
-Getting CPCTC right requires careful attention to correspondence. If you write △ABC ≅ △DEF, then angle A corresponds to angle D — not to angle E or F. Mis-labeling the correspondence is one of the most common errors in geometric proof. To avoid it, always write out the full congruence statement with vertices in matching order before citing any corresponding parts, and double-check that the correspondence you claimed is supported by whichever congruence postulate you applied.
+Here is an example. The segments AC and BD cross at M, and each cuts the other in half. Draw AB and CD. Why is AB = CD?
+
+MA = MC, because M halves AC.
+The angles AMB and CMD are equal, since they lie opposite each other at a crossing.
+MB = MD, because M halves BD.
+The angle lies between the two sides. So triangles MAB and MCD are congruent by SAS.
+AB and CD are matching sides.
+So AB = CD.
+
+The same triangles give more. The angle at A in the first matches the angle at C in the second, so they are equal. They are alternate interior angles for the line AC. So AB and CD are parallel.
+
+There is one trap to avoid. Someone writes: “The angles are equal by CPCTC, so the triangles are congruent.” That uses the end as a start. CPCTC can only speak after the triangles are known to be congruent.
+
+One habit helps a lot. Write the letters in matching order. With MAB and MCD, M goes with M, A with C and B with D. Then you can read off the matching parts without looking at the drawing again.

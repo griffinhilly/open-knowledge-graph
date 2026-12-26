@@ -22,59 +22,86 @@ status: validated
 # Evidence Hierarchy and Support Levels
 
 ## Core Idea
-Not all evidence is equally strong for a given argument; writers must categorize evidence by type (anecdote, statistic, expert testimony, case study) and by relevance to the specific claim. Different claims require different kinds of evidence, and the strongest arguments layer multiple types to build a persuasive case. Understanding evidence hierarchy helps writers prioritize research and allocate space strategically in their composition.
+No kind of evidence is always the strongest. A count shows how often, and a test shows what causes what. Somebody who knows can explain, and a person who was there can tell what it was like. So look at your claim first and ask what it needs. Different kinds together answer different doubts.
 
 ## How It's Best Learned
-Collect several pieces of evidence for a single claim and rank them by persuasiveness. Discuss with peers why certain evidence feels more convincing and for which audiences.
+1. Write your claim and underline its main word, such as “many,” “because,” “feels” or “better.”
+2. For “many” you need a count. For “because” you need a comparison with and without. For “feels” you need somebody who lived it.
+3. Collect three pieces.
+4. Ask of each: Does it speak of the same people and thing as the claim? How many cases? Who gains by it? How old is it?
+5. Lay them in a row for this claim, strongest first.
+6. Write down the doubt that is still open.
+7. Look for a piece of another kind that answers it.
+8. Write after each piece what it shows.
+
+If you are stuck, change the claim and see how the row changes. That shows you why the first piece stood first. You can do this alone or with any partner.
 
 ## Common Misconceptions
-Personal anecdotes are always weak evidence. / Statistical evidence is always strongest. / One piece of strong evidence is sufficient to prove a claim.
+- “A personal story is weak evidence.” For how often something happens, yes, but for what it was like, it may be the best.
+- “Numbers are always strongest.” Not if they count something else, or if those who were asked were friends.
+- You may hear “An expert is right.” In their own field an expert counts a lot, and outside it no more than others.
+- “Ten pieces are better than two.” Ten of one kind answer one doubt.
+- “Old evidence is worthless.” For the past it may be the best there is, but for today, look again.
 
 ## Questions
 
 ```yaml
-- question: "A researcher claims that exposure to nature reduces stress levels in urban populations. Which type of evidence most directly supports this causal claim?"
+- question: "Claim: “The new lamp makes plants grow faster.” Which piece supports it best?"
   type: multiple-choice
   options:
-    - "A personal narrative from someone who felt calmer after a park visit"
-    - "An expert quote from a psychologist who endorses nature therapy"
-    - "A large randomized controlled study measuring cortisol levels before and after nature exposure"
-    - "A case study of one community that built a park and reported feeling happier"
-  answer: 2
-  explanation: "A causal claim about a general population requires evidence that can establish causation across many cases — a randomized controlled trial does this by controlling confounders and measuring biological markers. Personal narratives (option A) establish that something happened once, not that it generalizes. Expert opinion (option B) carries weight but is still one step removed from data. Case studies (option D) cannot distinguish the park's effect from other community changes."
+    - "A gardener who has loved the lamp for many years and owns four"
+    - "Two like groups of plants, one with and one without it"
+    - "A photo of a tall plant that stands under the lamp"
+    - "The maker’s promise on the box of the lamp"
+  answer: 1
+  explanation: "Only the comparison shows what the lamp does. The gardener and the photo cannot rule out sun and water, and the maker wants to sell."
 
-- question: "A policy brief argues for criminal justice reform. It opens with one incarcerated person's story, adds national recidivism statistics, includes a criminologist's testimony, and closes with comparative data from states that reformed their systems. Why does this layered structure strengthen the argument more than a single statistic would?"
+- question: "Your text on a crossing has a count of 14 accidents. A reader asks: “What does that mean for people?” What do you add?"
   type: multiple-choice
   options:
-    - "Legal arguments require at least four evidence types to be credible"
-    - "Multiple evidence types signal that the writer conducted thorough research"
-    - "Each layer addresses a different kind of skepticism: human stakes, scale, mechanism, and feasibility"
-    - "Statistics and anecdotes balance each other, making the expert testimony more decisive"
+    - "The count for the year before"
+    - "The price of a traffic light"
+    - "The story of one of the 14"
+    - "A map of all the crossings in town"
   answer: 2
-  explanation: "Different skeptics reject arguments for different reasons. A reader who doubts the human reality needs the story; a reader who thinks 'that's just one person' needs the statistics; a reader who questions the mechanism needs the expert testimony; a reader who asks 'would it actually work here?' needs the comparative cases. Each layer addresses a different objection. This is evidence hierarchy as deliberate strategy, not just thoroughness."
+  explanation: "The number tells how often, and a person tells what it was like. Another count answers the same doubt a second time."
 
-- question: "Statistical evidence is always the strongest type of evidence for any argument, regardless of the claim being made."
+- question: "Numbers are always the strongest evidence, whatever the claim is."
   type: true-false
   answer: false
-  explanation: "Evidence hierarchy is claim-relative, not universal. Statistics are most powerful for general causal claims that require population-level data. But for a claim about lived experience or emotional reality, statistics would be oddly cold and miss the point — a personal narrative from an affected community member carries more direct warrant weight. The 'strongest' evidence is whatever most directly addresses what the specific claim requires to be believed."
+  explanation: "It depends on the claim. Numbers are strong for “how many” and “how often.” For what something felt like, somebody who was there can say more."
 
-- question: "A piece of evidence is strong for a given argument when it makes the logical bridge between evidence and conclusion — the warrant — as short and sturdy as possible."
+- question: "A survey of parents is good evidence for what pupils want."
   type: true-false
-  answer: true
-  explanation: "This is the core of evidence-claim fit from Toulmin argument structure. Evidence doesn't support claims in a vacuum; it works through a warrant that explains why the evidence matters. When the warrant is short and obvious — when the evidence almost directly states the conclusion — readers accept it quickly. When the warrant requires several inferential steps, each step is a place for doubt to enter. Choosing evidence strategically means choosing what minimizes those steps for the specific claim."
+  answer: false
+  explanation: "It is evidence for what parents want. Ask the people that the claim speaks of."
 
-- question: "Explain why a personal anecdote can be strong evidence for one claim but weak evidence for another. Give an example of each."
+- question: "Give one claim for which a personal story is strong evidence, and one for which it is weak."
   type: short-answer
-  answer: "A personal anecdote is strong when the claim is about individual experience or human reality — e.g., 'distracted driving felt dangerous to me' is best supported by first-person testimony. It is weak when the claim is general or causal — e.g., 'distracted driving causes accidents across all drivers' requires population-level data, because one person's experience cannot establish that the pattern holds broadly. Evidence strength is claim-relative."
-  explanation: "The same evidence type changes strength depending on what logical work it needs to do. An anecdote closes the warrant gap for personal, experiential claims but opens it wide for general causal claims — a reader can always respond 'that's just you.' Writers who understand this allocate their research effort toward evidence types that fit their specific claims, rather than defaulting to whatever evidence feels most impressive or was easiest to find."
+  answer: "For example: Strong for “Starting at a new school can feel lonely.” Weak for “Most pupils feel lonely in their first week.”"
+  explanation: "A good answer has one claim about what something was like and one about how often or why it happens."
 ```
 
 ## Explainer
 
-From your work with evidence types, you already know that evidence can take many forms — statistics, expert testimony, anecdotes, case studies, analogy, and more. The next step is recognizing that these types are not interchangeable: the strongest evidence for one kind of claim may be nearly useless for another. **Evidence hierarchy** is not a fixed universal ranking but a claim-relative judgment. Understanding this transforms evidence selection from guesswork into deliberate strategy.
+You may have seen a list with numbers on top and stories at the bottom. No such list holds. The claim decides what is strong.
 
-Consider the difference between two claims: "Car accidents increase when drivers are distracted" versus "Distracted driving felt dangerous to me the first time I used my phone at a wheel." The first is a general causal claim — it demands statistical data across large populations, because anecdote can only establish that something happened once. The second is a personal experiential claim — statistics would feel oddly cold and miss the point entirely. **Evidence-claim fit** is the core concept: a piece of evidence is strong when it directly addresses the logical structure of what the claim requires to be believed.
+Here is one example with five invented pieces. Claim 1 is “Many people here are afraid of the dark path.” You have these pieces:
 
-This is where your knowledge of argument structure (from Toulmin) becomes essential. A claim needs a warrant — a logical bridge between evidence and conclusion. Choosing evidence strategically means choosing evidence that makes that bridge as short and sturdy as possible. Expert testimony from a credentialed neuroscientist carries more warrant weight for claims about brain function than a quote from a journalist. A large, peer-reviewed randomized trial carries more weight than a manufacturer's self-reported study. But a personal narrative from an affected community member may carry more weight than any data when the claim is about lived experience and emotional reality.
+A survey of 200 people drawn by lot.
+Mia’s diary.
+A police count of thefts.
+A lamp seller’s opinion.
+A neighbor’s story.
 
-The most persuasive arguments do not rely on a single piece of strong evidence but **layer multiple evidence types** to address multiple dimensions of the claim. A legal brief arguing for policy change might open with a compelling individual story (establishing human stakes), support it with statistics (establishing scale), reinforce it with expert testimony (establishing mechanism), and close with comparative case studies from other jurisdictions (establishing feasibility). Each layer addresses a different kind of skepticism. Writers who understand evidence hierarchy allocate their research effort accordingly — spending the most of the time finding evidence for their weakest logical links, not just their most interesting ones.
+For this claim the survey comes first. It asks many people, and it asks about this very thing. The count of thefts is about something else. The seller gains if you believe them. The diary and the neighbor are single cases.
+
+Now change to claim 2: “Being afraid there feels like walking on ice.” The diary and the neighbor now stand first, since they lived it. The survey can only say how many.
+
+Ask four questions of each piece. Does it speak of the same thing as the claim? How many cases are there, and how were they chosen? Who gains by it? How old is it?
+
+A claim with “because” needs something more. You compare with and without, with all else the same.
+
+Different pieces can answer different doubts. A count answers “how often.” Mia answers “what is it like.” A test with a new lamp on the path could answer “would it help.” Five counts would answer only the first question.
+
+After each piece, say what it shows and how far it goes. That sentence is where your reader learns why the piece is there.

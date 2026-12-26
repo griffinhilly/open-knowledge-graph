@@ -1,0 +1,544 @@
+{
+ "topic": "negative-exponents",
+ "learner": "self",
+ "understand": {
+  "def": "a⁻ⁿ is 1 / aⁿ, for a not 0",
+  "why": "the pattern goes on: each step down divides by the base; the quotient rule gives the same",
+  "sign": "the minus in the exponent does not make the value negative",
+  "bottom": "1 / a⁻ⁿ is aⁿ",
+  "touch": "the exponent belongs to what it touches: 5x⁻² is 5 / x²",
+  "size": "for a base above 1 the value is less than 1; for a base between 0 and 1 it is more than 1"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out a power with a negative exponent"
+  },
+  "quot": {
+   "claim": "produce",
+   "does": "divides powers when the larger one may stand below"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "rewrites, compares and uses negative exponents, says why the rule must hold and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "makes negative powers by cutting a strip and explains the pattern through 0"
+  }
+ },
+ "errors": {
+  "moves-too-much": {
+   "looks": "moves the number in front along with the letter",
+   "suggests": "the exponent touches only what stands right beside it",
+   "next": "circle what the small number touches"
+  },
+  "turns-the-pattern-around": {
+   "looks": "goes the wrong way in the pattern",
+   "suggests": "one exponent less means divided by the base",
+   "next": "write 2², 2¹, 2⁰ with their values"
+  },
+  "thinks-always-below-one": {
+   "looks": "expects a value below 1 every time",
+   "suggests": "that holds for bases above 1 only",
+   "next": "try the base 1/2"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "makes-the-number-negative": {
+   "looks": "lets the minus of the exponent make the value negative",
+   "suggests": "it only says: 1 divided by the power; the sign of the value comes from the base",
+   "next": "write 1 over the power, then look at the base for the sign"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-over-the-power",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "negative"
+    ]
+   }
+  },
+  {
+   "id": "subtract-below-zero",
+   "can": "quot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quotient"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "id": "not-a-negative-number",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "nege",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5⁻²",
+      "a": "1/25",
+      "no": {
+       "25": "loses-the-minus",
+       "−25": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "10⁻³",
+      "a": "0.001",
+      "no": {
+       "−1,000": "makes-the-number-negative",
+       "0.0001": "counts-one-step-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(1/2)⁻³",
+      "a": "8",
+      "no": {
+       "16": "counts-one-step-too-many",
+       "1/8": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(−3)⁻²",
+      "a": "1/9",
+      "no": {
+       "9": "loses-the-minus",
+       "−1/9": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(−2)⁻³",
+      "a": "It is −1/8, because of the base.",
+      "no": {
+       "It is 1/8, like every such power.": "loses-the-minus",
+       "It is −1/8, because of the exponent.": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x⁻³",
+      "a": "4/x³",
+      "no": {
+       "1/(4x³)": "moves-too-much",
+       "−4x³": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(4x)⁻²",
+      "a": "1/(16x²)",
+      "no": {
+       "4/x²": "leaves-the-number-alone",
+       "−16x²": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 / x⁻⁵",
+      "a": "x⁵",
+      "no": {
+       "1/x⁵": "loses-the-minus",
+       "−x⁵": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x⁻²y³",
+      "a": "y³/x²",
+      "no": {
+       "1/(x²y³)": "moves-too-much",
+       "x²/y³": "turns-the-pattern-around"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1/49",
+      "a": "7⁻²",
+      "no": {
+       "−7²": "makes-the-number-negative",
+       "49⁻²": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "0.01",
+      "a": "10⁻²",
+      "no": {
+       "10⁻¹": "counts-one-step-too-few",
+       "−10²": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "2⁻³ and 2⁻⁵",
+      "a": "2⁻³",
+      "no": {
+       "2⁻⁵": "loses-the-minus",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3⁻¹ and 0",
+      "a": "3⁻¹",
+      "no": {
+       "0": "makes-the-number-negative",
+       "They are equal.": "takes-power-zero-as-zero"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(1/3)⁻² and 1",
+      "a": "(1/3)⁻²",
+      "no": {
+       "1": "thinks-always-below-one",
+       "They are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "2³ = 8, 2² = 4, 2¹ = 2, 2⁰ = 1",
+      "a": "1/2, half of the one before",
+      "no": {
+       "0, one less than the one before": "turns-the-pattern-around",
+       "−2, the minus comes next": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x³ / x⁵ by crossing out is 1/x².\nBy the rule it is x³⁻⁵.",
+      "a": "x⁻² must be 1/x².",
+      "no": {
+       "The rule fails here.": "does-not-test-the-claim",
+       "x⁻² must be −x².": "makes-the-number-negative"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ada: A power with a negative exponent is always less than 1.",
+      "a": "(1/4)⁻¹",
+      "no": {
+       "4⁻¹": "does-not-test-the-claim",
+       "100⁻¹": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Bo: aⁿ and a⁻ⁿ multiply to 1.",
+      "a": "for every a except 0",
+      "no": {
+       "only for positive a": "makes-the-number-negative",
+       "for no a at all": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x⁴ · x⁻⁶",
+      "a": "x⁻²",
+      "no": {
+       "x⁻²⁴": "multiplies-the-exponents",
+       "x¹⁰": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(x⁻³)²",
+      "a": "x⁻⁶",
+      "no": {
+       "x⁻¹": "adds-the-exponents",
+       "x⁹": "raises-the-exponent"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "x² / x⁻⁴",
+      "a": "x⁶",
+      "no": {
+       "x⁻²": "loses-the-minus",
+       "x⁻⁸": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 2x⁻³ / y⁻²\nLine 2: 2y² / x³\nLine 3: with x = 1, y = 3: 18",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 3⁻² + 3⁰\nLine 2: −9 + 1\nLine 3: −8",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 6a⁻¹ with a = 2\nLine 2: 6 · 1/2\nLine 3: 1/12",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One millimeter is 10⁻³ meter.",
+      "a": "1,000",
+      "no": {
+       "10,000": "counts-one-step-too-many",
+       "1/1,000": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A film is 10⁻⁵ meter thick. A hair is 10⁻⁴ meter thick.",
+      "a": "The hair is 10 times as thick.",
+      "no": {
+       "The film is 10 times as thick.": "loses-the-minus",
+       "The hair is 10 meters thicker.": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A strip of paper is halved 4 times.",
+      "a": "2⁻⁴",
+      "no": {
+       "−2⁴": "makes-the-number-negative",
+       "4⁻⁴": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x⁻¹ with x = 0",
+      "a": "It has no value.",
+      "no": {
+       "It is 0.": "takes-power-zero-as-zero",
+       "It is 1.": "takes-power-zero-as-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "6⁻¹ · 6⁻¹",
+      "a": "1/36",
+      "no": {
+       "36": "loses-the-minus",
+       "1/12": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(2/3)⁻²",
+      "a": "9/4",
+      "no": {
+       "4/9": "loses-the-minus",
+       "−9/4": "makes-the-number-negative"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-the-strip-again",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "8 inches",
+      "b": "2",
+      "f": "1/2",
+      "g": "1/4",
+      "s": "2 inches",
+      "v": "4, 2, 1, 1/2, 1/4"
+     },
+     {
+      "l": "9 inches",
+      "b": "3",
+      "f": "1/3",
+      "g": "1/9",
+      "s": "1 inch",
+      "v": "9, 3, 1, 1/3, 1/9"
+     },
+     {
+      "l": "24 centimeters",
+      "b": "2",
+      "f": "1/2",
+      "g": "1/4",
+      "s": "6 centimeters",
+      "v": "4, 2, 1, 1/2, 1/4"
+     },
+     {
+      "l": "18 centimeters",
+      "b": "3",
+      "f": "1/3",
+      "g": "1/9",
+      "s": "2 centimeters",
+      "v": "9, 3, 1, 1/3, 1/9"
+     },
+     {
+      "l": "16 centimeters",
+      "b": "4",
+      "f": "1/4",
+      "g": "1/16",
+      "s": "1 centimeter",
+      "v": "16, 4, 1, 1/4, 1/16"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, a ruler, a pencil",
+   "setup": "your strip is {l} long; it is 1 whole, so {b}⁰",
+   "ask": "write a list on paper: {b}² , {b}¹ , {b}⁰ , {b}⁻¹ , {b}⁻² | fold and tear the strip into {b} equal parts; one part is {b}⁻¹ of the strip; write it as a fraction: {f} | divide one part into {b} equal parts again; one small part is {b}⁻²: {g} | measure: one small part should be about {s} long | fill in the whole list as numbers: {v} | say what each step to the right in the list does to the number | write two sentences to somebody who thinks {b}⁻² is a negative number",
+   "watch": [
+    {
+     "see": "a minus stands before a fraction",
+     "means": "the small minus was read as a minus of the number",
+     "next": "can a piece of paper have a length below 0?"
+    },
+    {
+     "see": "the small part is longer or shorter than expected",
+     "means": "tearing is not exact",
+     "next": "a difference of a little is fine; compare the fractions, not the paper"
+    },
+    {
+     "see": "the list has 0 after {b}⁰",
+     "means": "one was taken away instead of dividing",
+     "next": "divide 1 by {b}"
+    },
+    {
+     "see": "the list is right",
+     "means": "the pattern goes on without end and never reaches 0",
+     "next": "which fraction is {b}⁻³?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "scientific notation": "pages of its own; two items use powers of ten for sizes",
+  "expressions with letters as fresh typed tasks": "no generator"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-7-integer-exponents-and-scientific-notation"
+ ],
+ "lines": {
+  "nege.i1": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i1.why": "1 divided by 5², and 5² is 25.",
+  "nege.i2": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i2.why": "1 divided by 1,000.",
+  "nege.i3": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i3.why": "1 divided by 1/8 is 8.",
+  "nege.i4": "What is its value? Tap one. Then tap the check mark.",
+  "nege.i4.why": "(−3)² is 9, so it is 1/9.",
+  "nege.i5": "Which statement is true? Tap one. Then tap the check mark.",
+  "nege.i5.why": "(−2)³ is −8, and 1 / −8 = −1/8. The minus comes from the base, not from the exponent.",
+  "nege.i6": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i6.why": "The exponent touches only the x. The 4 stays on top.",
+  "nege.i7": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i7.why": "Here the exponent belongs to the whole 4x, and (4x)² is 16x².",
+  "nege.i8": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i8.why": "x⁻⁵ is 1/x⁵, and 1 divided by that is x⁵.",
+  "nege.i9": "How is it written without a negative exponent? Tap one. Then tap the check mark.",
+  "nege.i9.why": "Only x has a negative exponent, so only x moves.",
+  "nege.i10": "Which power is it? Tap one. Then tap the check mark.",
+  "nege.i10.why": "49 is 7², so 1/49 is 7⁻².",
+  "nege.i11": "Which power is it? Tap one. Then tap the check mark.",
+  "nege.i11.why": "0.01 is 1/100.",
+  "nege.i12": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i12.why": "1/8 is more than 1/32.",
+  "nege.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i13.why": "3⁻¹ is 1/3, a positive number.",
+  "nege.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "nege.i14.why": "1 divided by 1/9 is 9.",
+  "nege.i15": "What comes next, and why? Tap one. Then tap the check mark.",
+  "nege.i15.why": "Each step down divides by 2.",
+  "nege.i16": "What does this show? Tap one. Then tap the check mark.",
+  "nege.i16.why": "Two right ways must give the same, so the new sign gets this meaning.",
+  "nege.i17": "Which one breaks this? Tap one. Then tap the check mark.",
+  "nege.i17.why": "It is 4. For a base between 0 and 1 the value is more than 1.",
+  "nege.i18": "When does this hold? Tap one. Then tap the check mark.",
+  "nege.i18.why": "aⁿ · 1/aⁿ = 1, whatever the sign of a. Only 0 is left out, because 1/0 does not exist.",
+  "nege.i19": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i19.why": "4 + (−6) = −2.",
+  "nege.i20": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i20.why": "−3 · 2 = −6.",
+  "nege.i21": "Which single power is it? Tap one. Then tap the check mark.",
+  "nege.i21.why": "2 − (−4) = 6.",
+  "nege.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i22.why": "x⁻³ moves down, y⁻² moves up, the 2 stays. 2 · 9 / 1 = 18.",
+  "nege.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i23.why": "3⁻² is 1/9, so the sum is 1 1/9.",
+  "nege.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "nege.i24.why": "6 · 1/2 is 3. Only the 2 goes below, not the 6.",
+  "nege.i25": "How many millimeters are in a meter? Tap one. Then tap the check mark.",
+  "nege.i25.why": "1 / 10⁻³ = 10³.",
+  "nege.i26": "How do they compare? Tap one. Then tap the check mark.",
+  "nege.i26.why": "10⁻⁴ / 10⁻⁵ = 10¹.",
+  "nege.i27": "Which part is one piece? Tap one. Then tap the check mark.",
+  "nege.i27.why": "Each halving divides by 2: 1/16.",
+  "nege.i28": "What happens? Tap one. Then tap the check mark.",
+  "nege.i28.why": "It would be 1/0, and you cannot divide by 0.",
+  "nege.i29": "What is it? Tap one. Then tap the check mark.",
+  "nege.i29.why": "1/6 · 1/6 = 1/36, which is 6⁻².",
+  "nege.i30": "What is it? Tap one. Then tap the check mark.",
+  "nege.i30.why": "Turn the fraction over and square it: (3/2)²."
+ }
+}

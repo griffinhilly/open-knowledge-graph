@@ -1,0 +1,932 @@
+{
+ "topic": "proof-by-contradiction-introduction",
+ "learner": "self",
+ "understand": {
+  "way": "assume that the claim is false; go on in sound steps until something impossible stands there; so the assumption was false and the claim is true",
+  "clash": "impossible means: it goes against what was assumed, against something known, or says a thing and its opposite; odd or surprising is not enough",
+  "opp": "the assumption is the exact opposite of the claim: “there is no ...” becomes “there is one”; “all ...” becomes “at least one does not”",
+  "contra": "contrapositive: to show “if P, then Q,” start from “not Q” and arrive at “not P”; nothing clashes on the way",
+  "direct": "direct: start from P and arrive at Q",
+  "when": "good for claims that something does not exist or cannot be: the opposite gives you a thing to work with",
+  "simple": "if a direct way is easy, take it"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a proof by contradiction from a direct one and from the contrapositive"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "finds the right assumption, the clash, and the fault in a proof"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "writes a proof by contradiction, line by line"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "proves one claim in three ways and compares them"
+  }
+ },
+ "errors": {
+  "taken-for-direct": {
+   "looks": "takes it for a direct proof",
+   "suggests": "it begins with “let,” as direct proofs do",
+   "next": "look at the first line: does it start from the if-part?"
+  },
+  "taken-for-contrapositive": {
+   "looks": "takes it for a proof by contrapositive",
+   "suggests": "a “not” stands at the start",
+   "next": "does the last line say “not P,” or does something clash?"
+  },
+  "taken-for-contradiction": {
+   "looks": "takes it for a proof by contradiction",
+   "suggests": "it starts with a “not” or sounds strict",
+   "next": "look for the clash: which two lines cannot both be true?"
+  },
+  "wrong-opposite": {
+   "looks": "assumes something that is not the exact opposite",
+   "suggests": "“all” was turned into “none,” or the claim itself was taken",
+   "next": "ask: what must be the case for the claim to be false?"
+  },
+  "misses-the-clash": {
+   "looks": "names a line that is quite possible",
+   "suggests": "it is surprising, but it does not go against anything",
+   "next": "name the two lines that cannot both be true"
+  },
+  "wrong-fault": {
+   "looks": "sees the mistake in another place",
+   "suggests": "that line is unusual, but sound",
+   "next": "ask at each line: does it follow from the ones above?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-of-proving",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "d": "direct: from the if-part to the then-part",
+     "c": "contrapositive: from “not Q” to “not P”",
+     "k": "contradiction: the opposite leads to something impossible"
+    },
+    "items": [
+     {
+      "t": "If n is even, n × n is even.\nSuppose n = 2k. Then n × n = 2(2 × k × k). That is even.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n × n is even, n is even.\nSuppose n is odd, n = 2k + 1. Then n × n = 2(2 × k × k + 2k) + 1. So n × n is odd.",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n × n is even, n is even.\nSuppose n × n is even and n is odd. n + n × n is then odd. But n × (n + 1) has an even factor, so it is even.",
+      "g": "k",
+      "w": "r3",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "There is no largest whole number.\nLet N be the largest. N + 1 is a whole number and larger.",
+      "g": "k",
+      "w": "r4",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "There is no smallest number above 0.\nLet s be the smallest. Half of s is above 0 too, and smaller than s.",
+      "g": "k",
+      "w": "r5",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "The sum of three neighbors such as 4, 5, 6 is divisible by 3.\nCall the middle one m. The sum is (m - 1) + m + (m + 1) = 3m.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If a × b is odd, both a and b are odd.\nLet one of them be even, say a = 2k. Then a × b = 2(k × b). So a × b is even.",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If the sum of two numbers is over 20, one of them is over 10.\nSuppose both are 10 or less. Then the sum is 20 or less.",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "Among 13 people, two have their birthday in the same month.\nSuppose no two do. Then 13 people need 13 months. A year has 12.",
+      "g": "k",
+      "w": "r9",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "No whole number is even and odd at once.\nLet n = 2j and n = 2k + 1. Then 2(j - k) = 1, so 1 is twice a whole number.",
+      "g": "k",
+      "w": "r10",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "The product of two odd numbers is odd.\nSuppose a = 2j + 1 and b = 2k + 1. Then a × b = 2(2jk + j + k) + 1.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If 3n + 1 is even, n is odd.\nLet n = 2k. Then 3n + 1 = 2(3k) + 1, which is odd.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n is divisible by 6, it is divisible by 3.\nWrite n = 6k. Then n = 3 × 2k.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "2 has no square root that is a fraction.\nLet p/q be one, with p and q not both even. One finds in a few steps: p is even, and q is even.",
+      "g": "k",
+      "w": "r14",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If n is not divisible by 3, it is not divisible by 12.\nSuppose n is divisible by 12, n = 12k. Then n = 3 × 4k.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "Five people cannot each shake exactly three hands of the others.\nSuppose they did. Counted for each person, that makes 15. Each handshake is counted twice, so the count is even.",
+      "g": "k",
+      "w": "r16",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "A square of an odd number leaves 1 when divided by 4.\nSuppose n = 2k + 1. Then n × n = 4(k × k + k) + 1.",
+      "g": "d",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If a + b is smaller than 0, one of them is smaller than 0.\nLet both be 0 or more. Then a + b is 0 or more.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "A triangle cannot have two right angles.\nSuppose it has. They make 180° together, and the third is larger than 0°. So the sum is over 180°.",
+      "g": "k",
+      "w": "r19",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If a is larger than b, then 2a is larger than a + b.\na is larger than b. Add a on both sides.",
+      "g": "d",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "No two whole numbers give 4a + 6b = 9.\nSuppose two do. The left side is 2(2a + 3b). So 9 is even.",
+      "g": "k",
+      "w": "r21",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If n × n is not divisible by 5, n is not either.\nSuppose n = 5k. Then n × n = 5(5 × k × k).",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "The sum of an odd and an even number is odd.\nSuppose a = 2j + 1 and b = 2k. Then a + b = 2(j + k) + 1.",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "A fraction plus the square root of 2 is never a fraction.\nLet a + √2 = c, with a and c fractions. Then √2 = c - a is a fraction.",
+      "g": "k",
+      "w": "r24",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "If the average of two numbers is over 50, one of them is over 50.\nLet both be 50 or less. Then their average is 50 or less.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n ends in 5, it is divisible by 5.\nThen n = 10k + 5 = 5(2k + 1).",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n + 7 is even, n is odd.\nSuppose n = 2k. Then n + 7 = 2(k + 3) + 1, which is odd.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "No odd number is the sum of two odd numbers.\nLet 2k + 1 = (2i + 1) + (2j + 1). The right side is 2(i + j + 1). So 2k + 1 is even.",
+      "g": "k",
+      "w": "r28",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "n × n + n is even.\nIt is n × (n + 1). One of two neighbors is even, and an even factor makes the product even.",
+      "g": "d",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If a × b is larger than 100, one of the two positive numbers is larger than 10.\nLet both be at most 10. Then a × b is at most 100.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "In a round of 5 people, not everybody can sit between two people who are older.\nSuppose everybody does. Look at the oldest. Two older people sit beside this one.",
+      "g": "k",
+      "w": "r31",
+      "e": {
+       "d": "taken-for-direct",
+       "c": "taken-for-contrapositive"
+      }
+     },
+     {
+      "t": "No multiple of 4 is odd.\nWrite it as 4k. This is 2 × 2k, so it is even.",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If n is no multiple of 5, it is no multiple of 10.\nLet n = 10k. Then n = 5 × 2k.",
+      "g": "c",
+      "w": "r33",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "Two numbers divisible by 7 have a sum divisible by 7.\nLet a = 7j and b = 7k. Then a + b = 7(j + k).",
+      "g": "d",
+      "w": "r34",
+      "e": {
+       "c": "taken-for-contrapositive",
+       "k": "taken-for-contradiction"
+      }
+     },
+     {
+      "t": "If a pupil has read fewer than 12 books, there is a month without a book.\nSuppose there is a book in each month. Then there are at least 12. (Months of one year.)",
+      "g": "c",
+      "w": "r35",
+      "e": {
+       "d": "taken-for-direct",
+       "k": "taken-for-contradiction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opposite-clash-fault",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "There is no largest even number.",
+      "a": "There is a largest even number.",
+      "no": {
+       "There is no even number at all.": "wrong-opposite",
+       "Some even numbers are very large.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "All numbers of this kind are odd.",
+      "a": "At least one of them is even.",
+      "no": {
+       "All of them are even.": "wrong-opposite",
+       "Most of them are even, but not all.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "√2 is not a fraction.",
+      "a": "√2 is a fraction p/q.",
+      "no": {
+       "√2 is smaller than a fraction.": "wrong-opposite",
+       "√2 is a whole number.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At least two of the 8 people were born on the same day of the week.",
+      "a": "All 8 were born on different days of the week.",
+      "no": {
+       "Just two of the 8 people were born on the same day.": "wrong-opposite",
+       "All 8 were born on the same day.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "If n × n is odd, then n is odd.",
+      "a": "n × n is odd, and n is even.",
+      "no": {
+       "n × n is even, and n is odd.": "wrong-opposite",
+       "If n is odd, n × n is odd.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "No player wins every game.",
+      "a": "There is a player who wins every game.",
+      "no": {
+       "Every player wins at least one of the games.": "wrong-opposite",
+       "No player wins any game.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The number x is at least 5.",
+      "a": "x is smaller than 5.",
+      "no": {
+       "x is at most 5.": "wrong-opposite",
+       "x is equal to 5.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a and b are both 0.",
+      "a": "At least one of them is not 0.",
+      "no": {
+       "Neither the one nor the other is 0.": "wrong-opposite",
+       "a is 0 and b is not.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "There are endlessly many prime numbers.",
+      "a": "There are only so many primes, and one can list them.",
+      "no": {
+       "There are no prime numbers.": "wrong-opposite",
+       "There are endlessly many numbers that are not prime.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Every whole number above 1 can be divided by some prime.",
+      "a": "One of them can be divided by no prime.",
+      "no": {
+       "None of them can be divided by a prime.": "wrong-opposite",
+       "One of them can be divided by two primes.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A or B is true.",
+      "a": "A is false, and B is false.",
+      "no": {
+       "A is false, or B is false.": "wrong-opposite",
+       "One of the two is true, the other false.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Suppose N is the largest multiple of 7.\nN + 7 is a multiple of 7.\nN + 7 is larger than N.",
+      "a": "N is the largest, and N + 7 is larger",
+      "no": {
+       "N is a multiple of 7, and so is N + 7": "misses-the-clash",
+       "N is very large, and one more step goes on": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Suppose 3 × n = 100 for a whole number n.\nThe digits of 3 × n have a sum that is divisible by 3.\nThe digits of 100 have the sum 1.",
+      "a": "1 would have to be divisible by 3",
+      "no": {
+       "100 is larger than 3": "misses-the-clash",
+       "n is a whole number that nobody has found": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Suppose p/q is the square root of 2, and no number above 1 divides both p and q.\np × p = 2 × q × q, so p is even.\nThen q is even too.",
+      "a": "2 divides both p and q",
+      "no": {
+       "p is larger than q": "misses-the-clash",
+       "p and q are both whole numbers": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Suppose the clock showed three when the lamp broke, and Ida broke it.\nAt three Ida sat on the bus.\nThe lamp stood in the kitchen.",
+      "a": "Ida would be in two places at once",
+      "no": {
+       "the lamp stood in the kitchen, not in the hall": "misses-the-clash",
+       "nobody saw how the lamp broke": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Suppose s is the smallest fraction above 0.\ns ÷ 2 is a fraction.\nIt is above 0 and smaller than s.",
+      "a": "s is the smallest, and s ÷ 2 is smaller",
+      "no": {
+       "s ÷ 2 is a fraction, and s is a fraction too": "misses-the-clash",
+       "s is above 0, and so is s ÷ 2": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Suppose 7 coins lie in 3 cups, and each cup holds at most 2.\nThen all cups together hold at most 6.",
+      "a": "7 coins lie there, and at most 6",
+      "no": {
+       "one of the cups may hold just 1 coin": "misses-the-clash",
+       "there are more coins than cups": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Suppose x + 1 = x for some number x.\nTake x away on both sides.\n1 = 0.",
+      "a": "1 and 0 are different numbers",
+      "no": {
+       "x can be any number": "misses-the-clash",
+       "the same letter stands on both sides": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Suppose everybody in the room is taller than the person on their left, all in one ring.\nLook at the tallest. The person to the right of this one is taller.",
+      "a": "somebody is taller than the tallest",
+      "no": {
+       "a ring has no beginning and no end": "misses-the-clash",
+       "the tallest has somebody on the left": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: there is no largest prime.\n“Suppose N is the largest prime. N + 1 is larger. So N was not the largest.”",
+      "a": "N + 1 need not be prime",
+      "no": {
+       "N + 1 is not larger than N": "wrong-fault",
+       "One must not assume that N exists": "wrong-fault"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: all birds in this picture can fly.\n“Suppose no bird can fly. But this one can. So all can.”",
+      "a": "The opposite of “all” is not “none”",
+      "no": {
+       "One may not suppose anything about birds": "wrong-fault",
+       "A picture of birds shows nothing": "wrong-fault"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: 5n is odd for every n.\n“Suppose 5n is even. That would be strange, since 5 is odd. So 5n is odd.”",
+      "a": "Strange is not impossible",
+      "no": {
+       "5 is not an odd number": "wrong-fault",
+       "One should start from “5n is odd”": "wrong-fault"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: n is even.\n“Suppose n is odd. Then n + 1 is even. But n is odd. So we have a contradiction.”",
+      "a": "n odd and n + 1 even go together well",
+      "no": {
+       "n + 1 is odd when n is odd": "wrong-fault",
+       "One must not add 1 to an odd number in a proof": "wrong-fault"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: there is no smallest whole number (…, -2, -1, 0, 1, 2, …).\n“Suppose s is the smallest. s ÷ 2 is smaller.”",
+      "a": "s ÷ 2 may be no whole number, or no smaller",
+      "no": {
+       "There is a smallest whole number: 0": "wrong-fault",
+       "One must not call it s": "wrong-fault"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: √4 is not a fraction.\n“Suppose √4 = p/q, with p and q not both even. Then p × p = 4 × q × q. So p is even. So q is even too. That cannot be.”",
+      "a": "From p even it does not follow that q is even",
+      "no": {
+       "From p × p even it does not follow that p is even": "wrong-fault",
+       "p × p is not 4 × q × q": "wrong-fault"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: 1 is the largest whole number.\n“Suppose N is the largest and N is not 1. Then N × N is larger than N. That cannot be. So N is 1.”",
+      "a": "It is not known that a largest one exists",
+      "no": {
+       "N × N is not larger than N for N = 7": "wrong-fault",
+       "N × N is no whole number": "wrong-fault"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: if n is divisible by 4, then n is even.",
+      "a": "Suppose n is divisible by 4 and odd.",
+      "no": {
+       "Let n be odd. I show that 4 does not divide it.": "wrong-opposite",
+       "Let n = 4k. I show that n is even.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: if a + b is odd, then a and b are different.",
+      "a": "Suppose a + b is odd and a = b.",
+      "no": {
+       "Let a = b. I show that a + b is even.": "wrong-opposite",
+       "Let a + b = 2k + 1. I show that a is not b.": "wrong-opposite"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Someone assumed: “There is a whole number n with 2n = 7.”\nEvery step after that was sound. At the end stood: “7 is even.”",
+      "a": "There is no such number.",
+      "no": {
+       "There is such a number, but nobody knows it.": "wrong-opposite",
+       "7 is even after all.": "misses-the-clash"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Someone assumed: “The key is in the house.”\nThe steps were sound. At the end stood: “The key is in the car,” and the car is on the road.",
+      "a": "The key is not in the house.",
+      "no": {
+       "The key is in the house and in the car.": "misses-the-clash",
+       "The key is lost for good.": "wrong-opposite"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-the-opposite",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "There is no largest multiple of 10.",
+      "o": "“There is a largest one; call it N.”",
+      "h": "what number comes 10 steps later?",
+      "x": "N + 10 is a multiple of 10 as well: N = 10k gives N + 10 = 10(k + 1).\nIt is larger than N. But N was the largest. That cannot be.\nSo there is no largest multiple of 10."
+     },
+     {
+      "c": "There are no whole numbers a and b with 6a + 9b = 100.",
+      "o": "“There are such a and b.”",
+      "h": "which number divides the left side?",
+      "x": "6a + 9b = 3(2a + 3b), so 100 would be divisible by 3.\nBut 100 = 3 × 33 + 1 is not.\nSo there are no such a and b."
+     },
+     {
+      "c": "If you put 10 letters into 9 boxes, one box holds at least two.",
+      "o": "“No box holds two or more.”",
+      "h": "how many letters is that at most?",
+      "x": "9 boxes with at most one letter each hold at most 9 letters.\nBut 10 letters were put in.\nSo one box holds at least two."
+     },
+     {
+      "c": "√2 is not a fraction.",
+      "o": "“√2 = p/q, and p and q are not both even” (shorten by 2 as long as it goes).",
+      "h": "what is p × p? is it even or odd?",
+      "x": "p × p = 2 × q × q, so p × p is even, and so p is even: p = 2k.\nThen 4 × k × k = 2 × q × q, so q × q = 2 × k × k. So q is even as well.\nBut p and q are not both even. So √2 is not a fraction."
+     },
+     {
+      "c": "There are endlessly many primes.",
+      "o": "“There are only so many; this is the list of all of them.”",
+      "h": "multiply all primes on the list and add 1",
+      "x": "Call that number M. Divided by any prime on the list, M leaves 1.\nBut M is larger than 1, so some prime divides it. That prime is not on the list.\nThe list was to hold them all. So there is no such list."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}",
+   "ask": "write the exact opposite of the claim; compare: {o} | go on from there as if it were true; a hint: {h} | stop when two lines cannot both be true; mark both in red | compare: {x} | write the last line: “That cannot be. So ...” | go through your proof: does each line follow? is the clash really impossible, or only strange?",
+   "watch": [
+    {
+     "see": "your opposite says too much",
+     "means": "“all” does not turn into “none”",
+     "next": "ask: what is the least that makes the claim false?"
+    },
+    {
+     "see": "you go on and on, and nothing clashes",
+     "means": "perhaps you have not used something yet",
+     "next": "read the claim again: which word have you not used?"
+    },
+    {
+     "see": "your clash is “that is strange”",
+     "means": "strange things can be true",
+     "next": "look for a line that says the opposite of another"
+    },
+    {
+     "see": "you did it without assuming the opposite",
+     "means": "then you may have found a direct proof",
+     "next": "even better, if each line holds"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-ways",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "If n is odd, then n × n is odd.",
+      "d": "n = 2k + 1. Then n × n = 2(2 × k × k + 2k) + 1: odd.",
+      "q": "Let n × n be even. Then ... one must show that n is even. That is no easier.",
+      "k": "Suppose n is odd and n × n is even. Then n × n - n is odd. But n × (n - 1) has an even factor."
+     },
+     {
+      "c": "If n × n is even, then n is even.",
+      "d": "n × n = 2k. And now? The way to n is not in sight.",
+      "q": "Let n be odd: n = 2k + 1. Then n × n = 2(2 × k × k + 2k) + 1: odd.",
+      "k": "Suppose n × n is even and n is odd. Then n × n + n is odd. But n × (n + 1) has an even factor."
+     },
+     {
+      "c": "If 5n + 2 is odd, then n is odd.",
+      "d": "5n + 2 = 2k + 1. So 5n = 2k - 1 is odd, and n = 5n - 4n is odd less even: odd.",
+      "q": "Let n = 2k. Then 5n + 2 = 2(5k + 1): even.",
+      "k": "Suppose 5n + 2 is odd and n = 2k. Then 5n + 2 = 2(5k + 1) is even: odd and even at once."
+     },
+     {
+      "c": "If a + b is over 100, then a or b is over 50.",
+      "d": "a + b is over 100. Which one is over 50? One needs cases.",
+      "q": "Let both be at most 50. Then a + b is at most 100.",
+      "k": "Suppose a + b is over 100 and both are at most 50. Then a + b is at most 100: over and not over."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim, for whole numbers: {c}",
+   "ask": "fold a sheet into three columns: direct, contrapositive, contradiction | write the first line of each: what do you start from? | direct: from the if-part; contrapositive: from “not” the then-part; contradiction: from the if-part and “not” the then-part, both together | now try all three | compare, direct: {d} | compare, contrapositive: {q} | compare, contradiction: {k} | which one is the shortest here? which one shows best why the claim is true? | write the last line of each and compare: only one of the three ends with something impossible",
+   "watch": [
+    {
+     "see": "two of your columns look nearly the same",
+     "means": "that happens often: a contrapositive with “suppose” in front of it looks like a contradiction",
+     "next": "does it use the if-part at all? if not, it is a contrapositive"
+    },
+    {
+     "see": "one way does not work for you",
+     "means": "that is a result too",
+     "next": "write down where it stops and why"
+    },
+    {
+     "see": "you always take contradiction",
+     "means": "it works often, but it can hide a simple way",
+     "next": "try the direct way first, for two minutes"
+    },
+    {
+     "see": "you mix up the starts",
+     "means": "the claim is “if P, then Q”",
+     "next": "write P and Q above the columns: direct P, contrapositive not Q, contradiction P and not Q"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "direct proofs as such": "direct-proof-introduction",
+  "the four if-sentences": "converse-inverse-contrapositive-intro",
+  "endlessly many primes": "the card has it as the last version",
+  "whether every proof by contradiction can be avoided": "later pages"
+ },
+ "sources": [
+  "proofs gone through line by line, numbers tested by script",
+  "https://en.wikipedia.org/wiki/Proof_by_contradiction"
+ ],
+ "lines": {
+  "g1.r1": "It starts from “n is even” and arrives at “n × n is even.”",
+  "g1.r2": "It starts from “n is not even” and arrives at “n × n is not even.” Nothing clashes.",
+  "g1.r3": "One and the same number would be odd and even. That cannot be.",
+  "g1.r4": "N would be the largest and also not the largest.",
+  "g1.r5": "It was to be the smallest, and there is a smaller one.",
+  "g1.r6": "It starts from the three numbers and arrives at 3m.",
+  "g1.r7": "From “not both odd” it goes straight to “the product is not odd.”",
+  "g1.r8": "From “none is over 10” it goes to “the sum is not over 20.”",
+  "g1.r9": "13 months are needed, and only 12 exist.",
+  "g1.r10": "1 is not twice a whole number: 2 × 0 = 0 and 2 × 1 = 2.",
+  "g1.r11": "It starts from two odd numbers and arrives at the form of an odd one.",
+  "g1.r12": "From “n is not odd” it goes to “3n + 1 is not even.”",
+  "g1.r13": "It starts from “divisible by 6” and arrives at “divisible by 3.”",
+  "g1.r14": "“Not both even” and “both even” go against each other.",
+  "g1.r15": "From “divisible by 12” to “divisible by 3”: the parts are turned round and denied.",
+  "g1.r16": "15 would have to be even.",
+  "g1.r17": "It starts from the odd number and works out its square.",
+  "g1.r18": "From “neither is below 0” it goes to “the sum is not below 0.”",
+  "g1.r19": "The three angles of a flat triangle make 180°, not more.",
+  "g1.r20": "It starts from what is given and takes one step.",
+  "g1.r21": "9 is odd, so it cannot be twice a whole number.",
+  "g1.r22": "From “n is divisible by 5” it goes to “n × n is divisible by 5.”",
+  "g1.r23": "It starts from the two numbers and arrives at the form of an odd one.",
+  "g1.r24": "It is known that √2 is no fraction.",
+  "g1.r25": "From “none is over 50” it goes to “the average is not over 50.”",
+  "g1.r26": "It starts from the last digit and arrives at 5 times a whole number.",
+  "g1.r27": "From “n is not odd” it goes to “n + 7 is not even.”",
+  "g1.r28": "2k + 1 is odd. It cannot be even as well.",
+  "g1.r29": "It starts from any n and arrives at the claim. Nothing is supposed to be false.",
+  "g1.r30": "From “none is over 10” it goes to “the product is not over 100.”",
+  "g1.r31": "Nobody is older than the oldest.",
+  "g1.r32": "It starts from a multiple of 4 and arrives at “even.” Nothing is supposed to be false.",
+  "g1.r33": "From “a multiple of 10” it goes to “a multiple of 5”: the parts are turned round and denied.",
+  "g1.r34": "It starts from the two numbers and arrives at 7 times a whole number.",
+  "g1.r35": "From “no month without” it goes to “not fewer than 12.”",
+  "g1": "Letters stand for whole numbers unless something else is said. How does this proof work? Tap one. Then tap the check mark.",
+  "g1.d": "direct: from the if-part to the then-part",
+  "g1.c": "contrapositive: from “not Q” to “not P”",
+  "g1.k": "contradiction: the opposite leads to something impossible",
+  "g2.i1": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i1.why": "The opposite of “there is none” is “there is one.”",
+  "g2.i2": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i2.why": "One single even number makes “all are odd” false.",
+  "g2.i3": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i3.why": "“Not a fraction” is false just when it is a fraction. A whole number would be only one kind of it.",
+  "g2.i4": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i4.why": "“At least two share a day” is false when no two share one.",
+  "g2.i5": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i5.why": "An if-sentence is false in one case only: the first part true, the second false.",
+  "g2.i6": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i6.why": "“No player does it” is false as soon as one does.",
+  "g2.i7": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i7.why": "“At least 5” takes 5 in. So the opposite leaves 5 out.",
+  "g2.i8": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i8.why": "“Both” is false as soon as one of them is something else.",
+  "g2.i9": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i9.why": "The opposite of “endlessly many” is “a list with an end.”",
+  "g2.i10": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i10.why": "One exception is enough to make “every” false.",
+  "g2.i11": "You want to prove this by contradiction. What do you assume? Tap one. Then tap the check mark.",
+  "g2.i11.why": "“Or” fails only when both parts fail.",
+  "g2.i12": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i12.why": "Two neighbors can both be multiples. But “the largest” cannot have a larger one.",
+  "g2.i13": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i13.why": "3 × n and 100 are the same number, so their digits have the same sum.",
+  "g2.i14": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i14.why": "It was assumed that nothing above 1 divides both.",
+  "g2.i15": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i15.why": "On the bus and in the kitchen at the same moment: that cannot be.",
+  "g2.i16": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i16.why": "Two fractions above 0 are nothing strange. But below the smallest there can be none.",
+  "g2.i17": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i17.why": "The same coins would be 7 and at most 6.",
+  "g2.i18": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i18.why": "1 = 0 goes against what we know. A letter on both sides is quite usual.",
+  "g2.i19": "Where is the contradiction? Tap one. Then tap the check mark.",
+  "g2.i19.why": "“The tallest” means that nobody there is taller.",
+  "g2.i20": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i20.why": "7 is prime and 8 is not. That N exists is just what one may assume here.",
+  "g2.i21": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i21.why": "The opposite is: at least one cannot. That one is still possible.",
+  "g2.i22": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i22.why": "With n = 2, 5n = 10 is even. No clash was shown, and the claim is false.",
+  "g2.i23": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i23.why": "3 is odd and 4 is even. Nothing clashes there, so nothing is proved.",
+  "g2.i24": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i24.why": "For s = -4, s ÷ 2 = -2 is larger. Take s - 1 instead: always whole and always smaller.",
+  "g2.i25": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i25.why": "For example, p = 2 and q = 1 fit well. With p = 2k one gets only k × k = q × q.",
+  "g2.i26": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "g2.i26.why": "It shows only: if there were a largest, it would be 1. The opposite of the claim also holds “there is none.”",
+  "g2.i27": "Which first line starts a proof by contradiction? Tap one. Then tap the check mark.",
+  "g2.i27.why": "It takes the if-part and the opposite of the then-part together. The others start a contrapositive and a direct proof.",
+  "g2.i28": "Which first line starts a proof by contradiction? Tap one. Then tap the check mark.",
+  "g2.i28.why": "Both the if-part and “not the then-part” are taken as true, to see if they clash.",
+  "g2.i29": "The clash has been found. What does it show? Tap one. Then tap the check mark.",
+  "g2.i29.why": "The steps were sound, so the fault lies in the assumption. Its opposite is true.",
+  "g2.i30": "The clash has been found. What does it show? Tap one. Then tap the check mark.",
+  "g2.i30.why": "What leads to something impossible is false. More than that does not follow."
+ }
+}

@@ -22,16 +22,24 @@ status: validated
 # Efficiency: Useful Energy Out vs. Total Energy In
 
 ## Core Idea
-Efficiency measures how much of the input energy gets converted into useful output energy. It is calculated as efficiency = (useful energy output / total energy input) × 100%. No real machine is 100% efficient because some energy is always lost as heat due to friction, air resistance, or other factors. A machine with higher efficiency wastes less energy.
+No machine passes on all of its energy in the form you want. Efficiency tells which share does. You find it as useful energy out divided by total energy in, often in percent. The rest is not lost, but turns into heat or sound. More than 100 percent is impossible, because energy cannot be made.
 
 ## How It's Best Learned
-Compare an incandescent light bulb (about 5% efficient — most energy becomes heat) with an LED bulb (about 40% efficient). Calculate the efficiency of a ramp vs. lifting something straight up. Never touch a lit bulb: it can burn. Feel the warm air that leaves a laptop, to see where "wasted" energy goes. Never touch a running motor: it catches fingers, sleeves and hair, and its case can burn.
+1. Let a light ball go from 50 centimeters and measure the bounce. Height back divided by 50 is the share kept.
+2. Try it on a rug. Where did the rest of the energy go?
+3. For any device, ask first: what is its job? That is the useful part.
+4. Draw a bar for the energy put in. Mark off the useful part.
+5. Divide useful by total, then multiply by 100.
+6. Stuck? If your answer is over 100 percent, you divided the wrong way round.
+
+Keep the floor clear. Keep small balls away from small children.
 
 ## Common Misconceptions
-- Energy is "lost" or destroyed in inefficient machines. (Energy is never destroyed — it is converted to less useful forms like heat. Total energy is always conserved.)
-- A machine can be more than 100% efficient. (This would mean getting more energy out than you put in, which violates conservation of energy.)
-- Efficiency is always a fixed number for a machine. (Efficiency can vary depending on conditions — speed, load, temperature, and maintenance all affect it.)
-- Only old or broken machines are inefficient. (Even brand-new machines lose energy to heat, sound, and vibration. No physical machine achieves 100% efficiency.)
+- “The rest is destroyed.” It turns into heat, sound or light that you did not want.
+- “A clever machine can reach 120 percent.” It would have to make energy.
+- “Heat is always waste.” Not in a toaster or a heater.
+- “Two steps with 50 percent make 100.” They make 25, because you multiply.
+- “More watts means more efficient.” Watts tell how quickly energy goes in, not which share is used.
 
 ## Questions
 
@@ -42,10 +50,10 @@ Compare an incandescent light bulb (about 5% efficient — most energy becomes h
   answer: 1
   explanation: "Efficiency = (useful output / total input) × 100% = (350/500) × 100% = 70%."
 
-- question: "It is possible to build a machine that is 100% efficient."
+- question: "A motor can be built that gives out more energy than it takes in."
   type: true-false
   answer: false
-  explanation: "In any real machine, some energy is inevitably converted to heat through friction and other processes. No machine can convert 100% of input energy into useful output."
+  explanation: "Energy cannot be made. A very good motor gives out nearly as much useful work as it takes in, and the rest is heat." 
 
 - question: "An incandescent bulb converts only 5% of electrical energy into light. Where does the other 95% go?"
   type: short-answer
@@ -54,12 +62,30 @@ Compare an incandescent light bulb (about 5% efficient — most energy becomes h
 ```
 
 ## Explainer
-Every machine takes in energy and converts it to do something useful — a car engine converts chemical energy in gasoline into motion, a light bulb converts electrical energy into light, a speaker converts electrical energy into sound. But none of these conversions are perfect. Some energy always ends up as **waste heat** or other unusable forms. **Efficiency** is the number that tells you how good a machine is at its job.
+An old light bulb and an LED lamp can give about the same light. Yet the old bulb draws far more energy. Most of it ends as heat.
 
-The formula is straightforward: **efficiency = (useful energy output / total energy input) × 100%**. If you put 1,000 J of electrical energy into a motor and it produces 800 J of useful mechanical work, its efficiency is (800/1,000) × 100% = 80%. The other 200 J became heat from friction in the motor's moving parts.
+**Efficiency** tells which share of the energy put in comes out in the form you want:
 
-Why can no machine reach 100% efficiency? The answer lies in the nature of energy conversion. Every moving part creates friction, which converts kinetic energy into thermal energy. Even in electrical systems with no moving parts, wires have resistance that converts some electrical energy to heat. Air resistance, sound vibrations, and other effects all siphon off small amounts of energy. The laws of thermodynamics guarantee that perfect efficiency is impossible for any real device.
+efficiency = useful energy out ÷ total energy in
 
-Different machines have wildly different efficiencies. A gasoline car engine is typically only about 20-25% efficient — most of the fuel's chemical energy becomes waste heat expelled through the exhaust and radiator. An electric motor can be 85-95% efficient, which is one reason electric vehicles are more energy-efficient. Solar panels currently achieve about 15-25% efficiency, meaning they capture only a fraction of the sunlight hitting them.
+Multiply by 100 to get percent.
 
-Understanding efficiency has enormous practical importance. When engineers design new machines, improving efficiency means less energy wasted, lower fuel costs, and less environmental impact. When you choose between a standard and an energy-efficient appliance, the efficiency rating tells you how much of the electricity you pay for actually does useful work versus heating up the room. Efficiency is where physics meets economics and environmental science.
+What is **useful** depends on the job. A lamp should give light. A toaster should give heat.
+
+**A worked example.** A motor takes in 500 J and lifts a load. The load gains 400 J.
+
+1. 400 ÷ 500 = 0.8.
+2. So the efficiency is 80 percent.
+3. The other 500 − 400 = 100 J became heat and a little sound.
+
+Nothing is destroyed. 400 J and 100 J add up to the 500 J that went in.
+
+**Backward.** A pump with an efficiency of 60 percent must give 300 J. You must put in 300 ÷ 0.6 = 500 J.
+
+**Chains.** A power plant turns 40 percent of its fuel energy into electricity. A motor then turns 90 percent of that into motion. Multiply the shares: 0.4 × 0.9 = 0.36. So 36 percent of the fuel’s energy ends up as motion.
+
+**Rough values.** Electric motors reach up to about 98 percent. A typical gasoline engine reaches about 30 percent. A coal power plant reaches about 40 percent. Good devices keep being improved, so such numbers change.
+
+**Why never all?** Something rubs, wires get warm and things hum. Only where heat itself is wanted can nearly all of the energy be useful. An electric heater is an example.
+
+**Why it matters.** A more efficient device needs less energy for the same job. That means a smaller bill. It can also mean less smoke from fuel.

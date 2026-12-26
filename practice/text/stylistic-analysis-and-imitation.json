@@ -1,0 +1,191 @@
+{
+ "title": "Looking at style and trying it",
+ "intro": "You are learning to name the choices that make a style, to prove them and to try them yourself.",
+ "errors": {
+  "takes-the-opening-for-the-main-clause": {
+   "means": "The first words can look like the most important ones.",
+   "next": "Cover the first part. Can the rest stand alone?"
+  },
+  "waits-for-the-end": {
+   "means": "The end is strong or long, so the main clause may seem to come last.",
+   "next": "Cover the end. Can the first part stand alone already?"
+  },
+  "takes-a-list-or-aside-for-a-split": {
+   "means": "There are commas, so something may seem to split the main clause.",
+   "next": "Find the subject and its verb. Do the commas stand between them?"
+  },
+  "names-a-mood-not-a-choice": {
+   "means": "The passage makes you feel something, so you named the feeling.",
+   "next": "Which word, or how many words, makes you feel it?"
+  },
+  "sees-what-is-not-there": {
+   "means": "You may expect this choice in such texts.",
+   "next": "Put your finger on it. If you cannot, it is not there."
+  }
+ },
+ "tasks": {
+  "where-is-the-main-clause": {
+   "title": "Find the main clause",
+   "about": "This checks that you can see where the main clause stands."
+  },
+  "what-does-the-choice-do": {
+   "title": "What does the choice do?",
+   "about": "This checks that you can name a choice in a passage and say what it does."
+  },
+  "style-portrait": {
+   "title": "A portrait of a style",
+   "materials": "paper, pencil, the printed text",
+   "setup": "Take {t}.\nFirst look for {f}.",
+   "say": "Count what you look for and write the numbers in a row. Choose two more things, such as words that return, pictures, questions or very short sentences. Write a portrait of the style in four or five sentences, with a number or quoted word behind each statement. Rewrite one sentence without its main choice. What is lost? Would your portrait fit this text better than one by somebody else?",
+   "watch": [
+    {
+     "see": "If you wrote “lively” or “boring”:",
+     "means": "That is an impression, and a good start.",
+     "next": "Add the word or number that makes it so."
+    },
+    {
+     "see": "If your portrait would fit any book:",
+     "means": "It names what all texts have.",
+     "next": "Look for what comes back three times here."
+    },
+    {
+     "see": "If the numbers show nothing special:",
+     "means": "That is a result, too.",
+     "next": "Look again at the openings or the last words."
+    },
+    {
+     "see": "If you think one style is better:",
+     "means": "A style fits a purpose or does not.",
+     "next": "Ask what this text wants to do."
+    }
+   ]
+  },
+  "after-an-old-master": {
+   "title": "After an old master",
+   "materials": "paper and pencil",
+   "setup": "Model: {m}\nFrom: {w}.\nYour subject: {s}.",
+   "say": "Say the build in words: how it opens, what returns, where the main clause stands and how it ends. Write two to four sentences on your subject with this build. Check part by part, with no main word from the model. Then follow a second model for one more sentence, join both into a small text and change what does not fit you. Write “after …” with the writers’ names under it.",
+   "watch": [
+    {
+     "see": "If a main word of the model has slipped in:",
+     "means": "That happens.",
+     "next": "Replace it with something from your own scene."
+    },
+    {
+     "see": "If it sounds stiff or old:",
+     "means": "Some choices belong to their time.",
+     "next": "Keep the build and take words of today."
+    },
+    {
+     "see": "If the build does not suit your subject:",
+     "means": "Now you know what it is made for.",
+     "next": "Choose a subject with a contrast, or another model."
+    },
+    {
+     "see": "If you like the mixed text best:",
+     "means": "That is how a style of your own begins.",
+     "next": "Read it again tomorrow."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "main": "Where does the main clause stand, the part that could be a sentence by itself? Tap one. Then tap the check mark.",
+  "main.f": "The sentence could stop early and would still be whole.",
+  "main.l": "You have to wait for the subject and its verb until the end.",
+  "main.m": "The subject comes, then something is pushed in, and only then the verb.",
+  "main.f1": "“The boat came in” is already whole.",
+  "main.l1": "“The boat came in” ends the sentence.",
+  "main.m1": "The state of the boat stands between “boat” and “came.”",
+  "main.l2": "“My aunt sang” comes after all the rest.",
+  "main.f2": "She sings at once; the time follows.",
+  "main.m2": "The time is pushed between “aunt” and “sang.”",
+  "main.m3": "“The key lay” is split by the eleven years.",
+  "main.f3": "“He ran down the hill” could stand alone.",
+  "main.l3": "Subject and verb are the last two words.",
+  "main.f4": "The first six words are whole; the voices come one by one.",
+  "main.l4": "The market opens at the very end.",
+  "main.m4": "The crowd stands between “market” and “opened.”",
+  "main.l5": "Two conditions, and then the main clause.",
+  "main.m5": "“My plan is simple” is split by the condition.",
+  "main.f5": "The dance is promised first.",
+  "main.f6": "“The house stood empty” needs nothing more.",
+  "main.l6": "“We knew” is what the sentence has been going toward.",
+  "main.m6": "Doors and curtains stand between “house” and “waited.”",
+  "main.f7": "The blue is described after the main clause.",
+  "main.l7": "“Her fence shone” comes after both descriptions.",
+  "main.m7": "“The fence was hers” is split.",
+  "main.m8": "The clause with “who” stands in between.",
+  "main.l8": "The event comes last.",
+  "main.f8": "The event comes first; the rest makes it bigger.",
+  "main.l9": "“He came” closes it.",
+  "main.f9": "“He came for the noise” is whole.",
+  "main.m9": "“The noise brought him” is split.",
+  "main.f10": "“Snow fell” opens the sentence.",
+  "main.l10": "Verb and subject are the last three words.",
+  "main.m10": "Two descriptions stand between “snow” and “fell.”",
+  "main.f11": "It could stop after “early.”",
+  "main.m11": "The players stand between subject and verb.",
+  "main.l11": "Three times “before,” and then the main clause.",
+  "choice.i1": "Which statement can you prove from the words of this passage? Tap one. Then tap the check mark.",
+  "choice.i1.why": "The same opening and the pairs best and worst, wisdom and foolishness can be pointed at.",
+  "choice.i2": "Which statement can you prove from the words of this passage? Tap one. Then tap the check mark.",
+  "choice.i2.why": "The word stands there three times; two or three stand against a hundred or a thousand.",
+  "choice.i3": "What do the words before “old sinner” have in common? Tap one. Then tap the check mark.",
+  "choice.i3.why": "Squeeze, wrench, grasp, scrape, clutch: one sees the hand that will not let go.",
+  "choice.i4": "What does the second sentence do? Tap one. Then tap the check mark.",
+  "choice.i4.why": "Heat and cold return as warmth and wintry weather, and “no” opens both halves.",
+  "choice.i5": "Where does the main clause stand? Tap one. Then tap the check mark.",
+  "choice.i5.why": "“Alice was beginning to get very tired” comes first, then “of …, and of ….”",
+  "choice.i6": "What does the verb “plodding” do that “coming” would not? Tap one. Then tap the check mark.",
+  "choice.i6.why": "Swap the word, and the weight of the step is gone.",
+  "choice.i7": "Which choice makes this sound like a law of nature? Tap one. Then tap the check mark.",
+  "choice.i7.why": "Such words belong to science or law, and what follows is gossip. That is the joke.",
+  "choice.i8": "Which small word keeps this from being a flat claim? Tap one. Then tap the check mark.",
+  "choice.i8.why": "“Perhaps” makes it a guess and invites the reader to think along.",
+  "choice.i9": "Which statement can you prove from the words of this passage? Tap one. Then tap the check mark.",
+  "choice.i9.why": "Count: three, four, five and six words. “Spooky” is an effect that you would still have to explain.",
+  "choice.i10": "What does the second sentence do after the first? Tap one. Then tap the check mark.",
+  "choice.i10.why": "The length can be counted; the sudden stop comes from the change.",
+  "choice.i11": "You want to prove that the style is playful. What do you point at? Tap one. Then tap the check mark.",
+  "choice.i11.why": "A picture can be quoted. The writer’s character cannot be seen in one line.",
+  "choice.i12": "What do the numbers show? Tap one. Then tap the check mark.",
+  "choice.i12.why": "Twenty words a sentence against five. Whether it is hard to read depends on more.",
+  "choice.i13": "What would be lost in “She bought bread, milk and a very small cake because it was Friday”? Tap one. Then tap the check mark.",
+  "choice.i13.why": "All facts are still there. The periods made us shop along with her.",
+  "choice.i14": "What would turn this into analysis? Tap one. Then tap the check mark.",
+  "choice.i14.why": "“Plodding shows a heavy step” is a sentence that others can check.",
+  "choice.i15": "Which sentence follows its choices on another subject? Tap one. Then tap the check mark.",
+  "choice.i15.why": "“No” with a noun, a verb; then “no,” a noun, a verb without “could,” and the person at the end.",
+  "choice.i16": "Which sentence takes the build and leaves the words? Tap one. Then tap the check mark.",
+  "choice.i16.why": "A main clause at the start, then “of …, and of …” with new content.",
+  "choice.i17": "Which one keeps the joke? Tap one. Then tap the check mark.",
+  "choice.i17.why": "A solemn opening, then a claim that is only gossip.",
+  "choice.i18": "What is unusual about all three sentences? Tap one. Then tap the check mark.",
+  "choice.i18.why": "They are fragments, chosen on purpose: things come into view one by one.",
+  "choice.i19": "What makes this funny? Tap one. Then tap the check mark.",
+  "choice.i19.why": "“In this regard” and “all things being equal” belong to a court, not to soup.",
+  "choice.i20": "What may you say now? Tap one. Then tap the check mark.",
+  "choice.i20.why": "Three cases show a habit in these three. They prove nothing on the rest or on the person.",
+  "choice.i21": "What does the third sentence tell without saying it? Tap one. Then tap the check mark.",
+  "choice.i21.why": "The first sentence comes back word for word, and the reader draws the conclusion.",
+  "choice.i22": "What is a fair next step? Tap one. Then tap the check mark.",
+  "choice.i22.why": "A count shows that something is there. Then comes the question what for.",
+  "choice.i23": "Which word carries the pattern? Tap one. Then tap the check mark.",
+  "choice.i23.why": "Three times the same word closes the sentence.",
+  "choice.i24": "What has been missed? Tap one. Then tap the check mark.",
+  "choice.i24.why": "You may learn how the surprise is set up and then set up your own.",
+  "choice.i25": "Which one follows the model? Tap one. Then tap the check mark.",
+  "choice.i25.why": "Three times “and” first, and three words to end it.",
+  "choice.i26": "What do the three openings show? Tap one. Then tap the check mark.",
+  "choice.i26.why": "“Perhaps” three times: one guess after another, each worse than the last.",
+  "choice.i27": "What could a reader check? Tap one. Then tap the check mark.",
+  "choice.i27.why": "Add a count or a quoted word to each: “simple: of 50 words, 41 have one syllable.”",
+  "choice.i28": "What does the long part in the middle do? Tap one. Then tap the check mark.",
+  "choice.i28.why": "Between “mayor” and “spoke” stand nineteen words.",
+  "choice.i29": "What makes the third sentence stand out? Tap one. Then tap the check mark.",
+  "choice.i29.why": "The pattern leads us to expect a third “did not,” and it does not come.",
+  "choice.i30": "Which example speaks against this? Tap one. Then tap the check mark.",
+  "choice.i30.why": "The repeating is style, and it carries a piece of the story. It cannot be scraped off."
+ }
+}

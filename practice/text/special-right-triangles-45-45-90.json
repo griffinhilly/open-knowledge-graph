@@ -1,0 +1,163 @@
+{
+ "title": "The 45-45-90 triangle",
+ "intro": "You are learning the sides of half a square.",
+ "errors": {
+  "halves-instead-of-dividing-by-the-root": {
+   "means": "You halved the hypotenuse. A leg is the hypotenuse divided by √2.",
+   "next": "Check that your two legs together are longer than the hypotenuse."
+  },
+  "mixes-up-area-and-length": {
+   "means": "You gave an area for a length, or a length for an area.",
+   "next": "Ask whether a line or a surface is wanted."
+  },
+  "takes-the-diagonal-for-the-side": {
+   "means": "You squared the diagonal. That square is twice as large.",
+   "next": "Find the length of one side first."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "takes-a-close-value-for-exact": {
+   "means": "You took a rounded value for the exact one.",
+   "next": "Square your number and see whether you get the number back exactly."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "takes-any-two-sides": {
+   "means": "You did not check which side is the hypotenuse.",
+   "next": "Find the right angle. The hypotenuse lies across from it."
+  },
+  "takes-the-middle-instead": {
+   "means": "You took the number halfway between two others.",
+   "next": "Use the root of 2, about 1.41. Halfway would be 1.5."
+  }
+ },
+ "tasks": {
+  "half-a-square": {
+   "title": "Half a square",
+   "about": "This checks that you can go between a leg and the hypotenuse."
+  },
+  "legs-equal-or-not": {
+   "title": "Legs equal or not",
+   "about": "This checks that you know when the legs are equal."
+  },
+  "diagonals-and-squares": {
+   "title": "Diagonals and squares",
+   "about": "This checks that you can use the ratio with squares and find slips."
+  },
+  "half-the-area": {
+   "title": "Half the area",
+   "materials": "a sheet of paper, a ruler, a sheet corner for right angles, a pencil, round-tip scissors",
+   "setup": "Cut out a square with a side of {s} cm.",
+   "say": "1. Guess: for half the area, is the side half as long, or longer?\n2. Fold all four corners to the middle point and crease.\n3. Show without numbers that the new square has half the area.\n4. Measure its side. Check: about {d} cm.\n5. Calculate: the area is {a}, half is {b}, the side is √{b} = {e}.\n6. Open it and write 1, 1, √2 at one triangle.\n7. Fold the corners in once more. Which part of the area and of the side is left?",
+   "watch": [
+    {
+     "see": "If you expected half the side:",
+     "means": "Half the side gives a quarter of the area.",
+     "next": "Fold the square in half both ways and count."
+    },
+    {
+     "see": "If the corners do not meet exactly:",
+     "means": "The middle was not found first.",
+     "next": "Fold both diagonals, then the corners."
+    },
+    {
+     "see": "If you give {d} cm as exact:",
+     "means": "That is a measured, rounded value.",
+     "next": "Name the number whose square is {b}."
+    },
+    {
+     "see": "If the second fold gives a quarter of the area and half the side:",
+     "means": "Two steps of √2 make 2.",
+     "next": "Say aloud what √2 × √2 is."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "ffi.i1": "How long is the hypotenuse, exactly? Tap one. Then tap the check mark.",
+  "ffi.i1.why": "The squares give 49 + 49 = 98, and √98 is 7√2.",
+  "ffi.i2": "How long is each leg, exactly? Tap one. Then tap the check mark.",
+  "ffi.i2.why": "The leg is 10 ÷ √2 = 5√2, about 7.1.",
+  "ffi.i3": "How long is each leg? Tap one. Then tap the check mark.",
+  "ffi.i3.why": "The leg is 6√2 ÷ √2 = 6.",
+  "ffi.i4": "How long is its diagonal, exactly? Tap one. Then tap the check mark.",
+  "ffi.i4.why": "Side, side and diagonal make a 45-45-90 triangle.",
+  "ffi.i5": "How large is its area? Tap one. Then tap the check mark.",
+  "ffi.i5.why": "The side is 8 ÷ √2, and its square is 64 ÷ 2.",
+  "ffi.i6": "How long is its diagonal? Tap one. Then tap the check mark.",
+  "ffi.i6.why": "The square on the diagonal has 100 square cm.",
+  "ffi.i7": "How long is its side, exactly? Tap one. Then tap the check mark.",
+  "ffi.i7.why": "Its area is 2, and its sides are the diagonals.",
+  "ffi.i8": "What happens to its diagonal? Tap one. Then tap the check mark.",
+  "ffi.i8.why": "Every length of the square is doubled.",
+  "ffi.i9": "About how far is it from first to third base? Tap one. Then tap the check mark.",
+  "ffi.i9.why": "90√2 is about 127.3.",
+  "ffi.i10": "What do you know about its legs? Tap one. Then tap the check mark.",
+  "ffi.i10.why": "The third angle is 45° too, and equal angles have equal sides across from them.",
+  "ffi.i11": "How large are its other angles? Tap one. Then tap the check mark.",
+  "ffi.i11.why": "They are equal and make 90° together.",
+  "ffi.i12": "Is it a 45-45-90 triangle? Tap one. Then tap the check mark.",
+  "ffi.i12.why": "Two equal sides alone leave the angle open.",
+  "ffi.i13": "Is it a 45-45-90 triangle? Tap one. Then tap the check mark.",
+  "ffi.i13.why": "The diagonal of a square with side 5 is about 7.07, not 7.",
+  "ffi.i14": "By about how much is the diagonal of a square longer than its side? Tap one. Then tap the check mark.",
+  "ffi.i14.why": "1.414 times as long is about 41% more.",
+  "ffi.i15": "About how many meters do you save? Tap one. Then tap the check mark.",
+  "ffi.i15.why": "Two sides are 40 m and the path is about 28.3 m.",
+  "ffi.i16": "What part of the area is the new square? Tap one. Then tap the check mark.",
+  "ffi.i16.why": "The folded corners cover the inside exactly once.",
+  "ffi.i17": "How long is a side of the new square, exactly? Tap one. Then tap the check mark.",
+  "ffi.i17.why": "Each folded corner has legs of 5, and the new side is its hypotenuse.",
+  "ffi.i18": "Which side must it have? Tap one. Then tap the check mark.",
+  "ffi.i18.why": "16 × 2 = 32, and √32 = 4√2. Side 8 gives 4 times the area.",
+  "ffi.i19": "About how much higher are you? Tap one. Then tap the check mark.",
+  "ffi.i19.why": "The height is 100 ÷ √2, about 70.7 m.",
+  "ffi.i20": "At what angle do the sun’s rays meet the ground? Tap one. Then tap the check mark.",
+  "ffi.i20.why": "Post and shadow are equal legs of a right triangle.",
+  "ffi.i21": "About how high is it? Tap one. Then tap the check mark.",
+  "ffi.i21.why": "Its height is the diagonal, 20√2.",
+  "ffi.i22": "Which is larger? Tap one. Then tap the check mark.",
+  "ffi.i22.why": "Multiply top and bottom of 1/√2 by √2.",
+  "ffi.i23": "Can you write it as a decimal that ends? Tap one. Then tap the check mark.",
+  "ffi.i23.why": "1.414² is 1.999396, not 2.",
+  "ffi.i24": "How long is the diagonal of its floor, exactly? Tap one. Then tap the check mark.",
+  "ffi.i24.why": "The floor is a square with side 5. 5√3 goes through the inside of the cube.",
+  "ffi.i25": "What are the sides of one half, if the short side was 1? Tap one. Then tap the check mark.",
+  "ffi.i25.why": "1 is √2 times √2/2. So each half has the shape of the full sheet.",
+  "ffi.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ffi.i26.why": "The hypotenuse is the root of 18, which is 3√2, about 4.2.",
+  "ffi.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ffi.i27.why": "Divide by √2: 12 ÷ √2 = 6√2. Two legs of 6 would lie flat on 12.",
+  "ffi.i28": "What is true? Tap one. Then tap the check mark.",
+  "ffi.i28.why": "The root √200 is √100 × √2.",
+  "ffi.i29": "How long is another side? Tap one. Then tap the check mark.",
+  "ffi.i29.why": "If 4 is a leg, the others are 4 and 4√2. If 4 is the hypotenuse, each leg is 2√2.",
+  "ffi.i30": "How do their areas compare? Tap one. Then tap the check mark.",
+  "ffi.i30.why": "With radius 1 the inner one has a diagonal of 2 and an area of 2, the outer one an area of 4."
+ }
+}

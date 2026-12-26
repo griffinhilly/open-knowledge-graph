@@ -1,0 +1,203 @@
+{
+ "title": "Calm and play",
+ "intro": "You are learning what painters sought about 1500, and how others then played with those rules.",
+ "errors": {
+  "mixes-the-people": {
+   "means": "One artist may have been taken for another.",
+   "next": "Tie each name to one work and one habit."
+  },
+  "mixes-the-dates": {
+   "means": "The works may be in the wrong order.",
+   "next": "Write the years on a line and ask what came before 1520."
+  },
+  "slips-in-reckoning": {
+   "means": "The reckoning may be off.",
+   "next": "Subtract the earlier year from the later year once more."
+  },
+  "takes-choice-for-mistake": {
+   "means": "You may have taken a wanted effect for a lack of skill.",
+   "next": "Look at the parts that are done with care."
+  },
+  "says-more-than-we-know": {
+   "means": "A guess may have been turned into a fact.",
+   "next": "Ask who wrote it down at the time."
+  },
+  "tell-as-h": {
+   "means": "A beautiful or graceful detail can seem calm.",
+   "next": "Ask whether your eye comes to rest."
+  },
+  "tell-as-m": {
+   "means": "An unusual detail can seem like play with the rules.",
+   "next": "Ask whether something surprises you that must be wanted."
+  },
+  "tell-as-b": {
+   "means": "A plain detail can seem to fit both.",
+   "next": "Ask whether it would be odd in the other style."
+  }
+ },
+ "tasks": {
+  "who-where-when": {
+   "title": "Who, where, when",
+   "about": "This checks that you can find artist, place and order in time from a description."
+  },
+  "balance-or-play": {
+   "title": "Balance or play?",
+   "about": "This checks that you can tell which aim a detail serves."
+  },
+  "four-questions": {
+   "title": "Four questions for two pictures",
+   "materials": "two pictures in a book or on the page of a museum, paper folded into four and a pencil",
+   "setup": "First picture: {a}.\nSecond picture: {b}.",
+   "say": "1. Answer these for each picture: Where does your eye go first? Can you tell where each figure stands? Are the bodies as in life? Are the colors calm or loud?\n2. Compare the answers in pairs.\n3. A hint:\n{k}\n4. Write what each painter may have wanted, and mark what is only your guess.\n5. Which would you rather have before you for an hour, and why?",
+   "watch": [
+    {
+     "see": "If you write only “nicer” or “uglier”:",
+     "means": "Say what you see that makes it so.",
+     "next": "Begin with the neck, the floor or the light."
+    },
+    {
+     "see": "If you think the second painter could not draw:",
+     "means": "Some parts show great care.",
+     "next": "Look at one hand or one fold."
+    },
+    {
+     "see": "If you state why the painter did it, as if you had been told:",
+     "means": "Hardly any painter left a reason.",
+     "next": "Write “perhaps”."
+    }
+   ],
+   "safety": "If you search on the web, use the page of the museum. Some old pictures show bare bodies or suffering, and you may choose another pair.",
+   "values": {
+    "a hall with one center against a ring of figures without a floor": "A hall with one center against a ring of figures without a floor.",
+    "a body as in life against a stretched one; look at the hands of both": "A body as in life against a stretched one; look at the hands of both.",
+    "one stands firmly, one touches the ground with a single foot": "One stands firmly, one touches the ground with a single foot.",
+    "the table faces you, or runs slantwise into the dark": "The table faces you, or runs slantwise into the dark.",
+    "a round, open group against two cool, still figures in splendid dress": "A round, open group against two cool, still figures in splendid dress."
+   }
+  },
+  "mend-the-style-claim": {
+   "title": "Mend the caption",
+   "materials": "paper and pencil",
+   "setup": "You read under a picture:\n“{x}”",
+   "say": "1. Is it a fact, a judgment or a guess?\n2. What would you have to see or read to check it?\n3. Compare:\n{e}\n4. Write a better line for the wall of a museum: name, place, year and one thing to look at.\n5. Does your line leave visitors free to like it or not?",
+   "watch": [
+    {
+     "see": "If you write “this is wrong” under a judgment:",
+     "means": "One can disagree with it, but not disprove it.",
+     "next": "Say what it leaves out."
+    },
+    {
+     "see": "If your line for the wall is five sentences long:",
+     "means": "Visitors stand in front of it for about a minute.",
+     "next": "Keep the one thing to look at."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "a judgment; many now see a new aim, not less skill": "That is a judgment. Many now see a new aim, not less skill.",
+    "he drew correctly elsewhere; the length was wanted": "He drew correctly elsewhere, so the length was wanted.",
+    "he stood and bent his head back; he drew himself like that beside a poem": "He stood and bent his head back. He drew himself like that beside a poem.",
+    "Pontormo had begun his Deposition in 1525; unrest may have played a part": "Pontormo had begun his Deposition in 1525. Unrest may still have played a part.",
+    "later scholars set such borders; styles overlap": "Later scholars set such borders, and styles overlap.",
+    "the shading is very fine and exact; only the lines are missing": "The shading is very fine and exact. Only the lines are missing.",
+    "it became world famous after the theft of 1911, too; fame has more than one cause": "The theft of 1911 also helped to make it world famous. Fame has more than one cause."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Who made it? Tap one. Then tap the check mark.",
+  "num.i1.why": "It is the Mona Lisa, begun in 1503.",
+  "num.i2": "Who made it? Tap one. Then tap the check mark.",
+  "num.i2.why": "It is the School of Athens, 1509 to 1511.",
+  "num.i3": "Who made it? Tap one. Then tap the check mark.",
+  "num.i3.why": "It is the ceiling of the Sistine Chapel, 1508 to 1512.",
+  "num.i4": "Who made it? Tap one. Then tap the check mark.",
+  "num.i4.why": "It dates from about 1535 to 1540 and was left unfinished.",
+  "num.i5": "Who made it? Tap one. Then tap the check mark.",
+  "num.i5.why": "It is the Deposition, about 1525 to 1528.",
+  "num.i6": "Who made it? Tap one. Then tap the check mark.",
+  "num.i6.why": "It is David, 1501 to 1504.",
+  "num.i7": "Who made it? Tap one. Then tap the check mark.",
+  "num.i7.why": "It is the Last Supper, about 1495 to 1498.",
+  "num.i8": "Which painter was it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Raphael died at 37, while Leonardo lived to 67 and Michelangelo to 88.",
+  "num.i9": "Which of the two styles did he live to see? Tap one. Then tap the check mark.",
+  "num.i9.why": "Michelangelo worked before 1520 and long after.",
+  "num.i10": "How many years lie between the end of one and the start of the other? Tap one. Then tap the check mark.",
+  "num.i10.why": "1525 − 1511 = 14.",
+  "num.i11": "How long did it take, roughly? Tap one. Then tap the check mark.",
+  "num.i11.why": "It ran from 1508 to 1512.",
+  "num.i12": "What do we know? Tap one. Then tap the check mark.",
+  "num.i12.why": "He kept it with him.",
+  "num.i13": "In which city was the last one painted? Tap one. Then tap the check mark.",
+  "num.i13.why": "The School of Athens was painted in the Vatican, for Pope Julius II.",
+  "num.i14": "How did it come to France? Tap one. Then tap the check mark.",
+  "num.i14.why": "King Francis I of France acquired it.",
+  "num.i15": "What is it called? Tap one. Then tap the check mark.",
+  "num.i15.why": "The word comes from the Italian for smoke.",
+  "num.i16": "What is it called? Tap one. Then tap the check mark.",
+  "num.i16.why": "So the wall must be done piece by piece.",
+  "num.i17": "Why do the dates differ? Tap one. Then tap the check mark.",
+  "num.i17.why": "The people of the time did not use the name.",
+  "num.i18": "What came first? Tap one. Then tap the check mark.",
+  "num.i18.why": "Raphael’s death came 7 years earlier.",
+  "num.i19": "Can the sack have been the reason for its style? Tap one. Then tap the check mark.",
+  "num.i19.why": "The work was under way two years before.",
+  "num.i20": "How do we know? Tap one. Then tap the check mark.",
+  "num.i20.why": "An angel’s face and the columns are only begun.",
+  "num.i21": "By how much was it stretched? Tap one. Then tap the check mark.",
+  "num.i21.why": "2 of 8 is a quarter.",
+  "num.i22": "What follows? Tap one. Then tap the check mark.",
+  "num.i22.why": "He could do otherwise.",
+  "num.i23": "How many of them were done after Raphael's death in 1520? Tap one. Then tap the check mark.",
+  "num.i23.why": "The pictures of 1528 and 1540 came after 1520.",
+  "num.i24": "Where does it lie? Tap one. Then tap the check mark.",
+  "num.i24.why": "So the eye goes to Plato and Aristotle.",
+  "num.i25": "Whose features may he have? Tap one. Then tap the check mark.",
+  "num.i25.why": "He was painting the ceiling close by.",
+  "num.i26": "How much older was Leonardo? Tap one. Then tap the check mark.",
+  "num.i26.why": "1483 − 1452 = 31.",
+  "num.i27": "How many Mona Lisas would stand on each other beside David? Tap one. Then tap the check mark.",
+  "num.i27.why": "500 ÷ 77 is between 6 and 7.",
+  "num.i28": "What does the second word tell us? Tap one. Then tap the check mark.",
+  "num.i28.why": "A judgment tells about the judge, too.",
+  "num.i29": "What has changed? Tap one. Then tap the check mark.",
+  "num.i29.why": "The works are the same, but the questions are new.",
+  "num.i30": "How many layers can that be? Tap one. Then tap the check mark.",
+  "num.i30.why": "30 ÷ 2 = 15 and 30 ÷ 1 = 30.",
+  "tell": "Which aim does this detail serve? Tap one. Then tap the check mark.",
+  "tell.h": "Order, natural bodies and a clear center belong to the High Renaissance.",
+  "tell.m": "Stretched, crowded or strange on purpose belongs to Mannerism.",
+  "tell.b": "Both share this subject, material or way of working.",
+  "tell.r1": "It is a firm, restful shape.",
+  "tell.r2": "The bodies are as in life.",
+  "tell.r3": "There is one clear center.",
+  "tell.r4": "Both sides weigh alike.",
+  "tell.r5": "One light fills one room.",
+  "tell.r6": "The space is clear.",
+  "tell.r7": "The body is at ease.",
+  "tell.r8": "The picture is soft and calm.",
+  "tell.r9": "The order shows who matters most.",
+  "tell.r10": "The whole is even.",
+  "tell.r11": "It is stretched on purpose.",
+  "tell.r12": "The usual order is turned round.",
+  "tell.r13": "These colors startle.",
+  "tell.r14": "This grace goes beyond nature.",
+  "tell.r15": "It leaves the space open and unclear.",
+  "tell.r16": "The weight is set unevenly.",
+  "tell.r17": "The sizes do not fit.",
+  "tell.r18": "The eye finds no place to rest.",
+  "tell.r19": "This elegance goes beyond nature.",
+  "tell.r20": "Parmigianino painted himself so, about 1524.",
+  "tell.r21": "Both took scenes from the Bible.",
+  "tell.r22": "Churches ordered works in both.",
+  "tell.r23": "Both used oil on wood.",
+  "tell.r24": "Painters of both studied the ancient statues.",
+  "tell.r25": "Rich families paid for both.",
+  "tell.r26": "Drawing first was done in both.",
+  "tell.r27": "Painters of both worked in Rome.",
+  "tell.r28": "Workshops of both trained the young.",
+  "tell.r29": "Both show folds, though how they fall may differ.",
+  "tell.r30": "Where it hangs says nothing about the aim."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "title": "Judging sources while you write",
+ "intro": "You are learning to decide how a source may enter your text: plainly, with its limit, or not at all.",
+ "errors": {
+  "decide-as-u": {
+   "means": "A source can seem good and still not reach as far as your claim.",
+   "next": "Find any word in your claim that is larger than the source."
+  },
+  "decide-as-l": {
+   "means": "No source is perfect, so you wanted to tell a limit.",
+   "next": "Name the limit exactly. If you cannot, use the source plainly."
+  },
+  "decide-as-x": {
+   "means": "Something about it bothers you, so you left it out.",
+   "next": "Ask whether it is useless for this claim or only small. A small one can still help."
+  },
+  "claims-too-much": {
+   "means": "The source points that way, but it cannot carry so large a claim.",
+   "next": "Ask how many, when and where. Does the sentence say so?"
+  },
+  "gives-away-too-much": {
+   "means": "The source has a limit, so you may have thrown away what it can show.",
+   "next": "Ask what it still shows, small as it is."
+  }
+ },
+ "tasks": {
+  "use-limit-or-leave": {
+   "title": "Use, limit or leave?",
+   "about": "This checks that you can decide how a source may enter a text."
+  },
+  "honest-sentence": {
+   "title": "The honest sentence",
+   "about": "This checks that you can write a claim that fits what the source can carry."
+  },
+  "three-piles": {
+   "title": "Three piles",
+   "materials": "{m}, paper and pencil",
+   "setup": "Your claim:\n“{c}”\nFind four things that say something about it: {m}.",
+   "say": "Write each one on a slip with who made it and when.\nMake three piles: use plainly, use with its limit, leave out for this claim.\nOn each slip in the middle pile, write the limit in up to five words. For example: “only one person” or “from 1998.”\nFrom each of the first two piles, write one sentence for your text. Put the limit in the sentence.\nChange your claim a little so that a slip from the third pile becomes useful. What claim is it now?\nCheck two marks:\nEach slip has a reason that has to do with the claim.\nNo limit is hidden.",
+   "watch": [
+    {
+     "see": "If all your slips are in the middle pile.",
+     "means": "You are careful, but perhaps too much so.",
+     "next": "Find one for which you cannot name a limit."
+    },
+    {
+     "see": "If the pile “plainly” is empty.",
+     "means": "The claim may be too large.",
+     "next": "Make it smaller until one source covers it."
+    },
+    {
+     "see": "If a source has no maker and no date.",
+     "means": "Your reader cannot check it.",
+     "next": "Look for the place where it comes from."
+    },
+    {
+     "see": "If you like a slip that belongs in pile three.",
+     "means": "That happens.",
+     "next": "Keep it for another text."
+    }
+   ]
+  },
+  "put-the-limit-in": {
+   "title": "Put the limit in",
+   "materials": "paper and pencil",
+   "setup": "A made-up sentence:\n“{s}”\nIts source: {o}.",
+   "say": "Write down what the source can really know: who, how many, when and where.\nUnderline each word in the sentence that is larger than that.\nRewrite the sentence so that the limit is inside it. Then compare:\n“{k}”\nWrite it once more so that it does not sound like an excuse. Do without “unfortunately,” and without “only” if you can.\nWrite what source you would need for the first version.\nCheck two marks:\nA reader who opens the source is not surprised.\nThe sentence still says something.",
+   "watch": [
+    {
+     "see": "If your sentence has become very long.",
+     "means": "Number, place and year do not need many words.",
+     "next": "Try a short form, such as “nine beginners in Holt.”"
+    },
+    {
+     "see": "If nothing is left of the claim.",
+     "means": "You have cut too much.",
+     "next": "Ask what the source shows for certain."
+    },
+    {
+     "see": "If the limit stands at the very end of your text.",
+     "means": "Hardly anybody will connect it there.",
+     "next": "Put it beside the number."
+    },
+    {
+     "see": "If you would like to keep the big version.",
+     "means": "Then you need a bigger source.",
+     "next": "Think of where one could be."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "decide": "How should this source enter your text? Tap one. Then tap the check mark.",
+  "decide.u": "it can know this, and it covers just what you claim",
+  "decide.l": "it helps, but it covers less than the claim, is old, or is one person’s view",
+  "decide.x": "it says nothing about the claim, or nobody can tell where it comes from",
+  "decide.u1": "The record is about this very day.",
+  "decide.l1": "One pupil is a voice, and you can say that it is only one.",
+  "decide.x1": "No name, and only heard.",
+  "decide.u2": "Count the lines; nobody knows better than the poem.",
+  "decide.l2": "A good count, but old; say the year.",
+  "decide.x2": "How bikes are built says nothing about who has one.",
+  "decide.u3": "Place, day and matter all fit.",
+  "decide.l3": "He was there, but he saw one farm and not the whole valley.",
+  "decide.x3": "A novel may invent its flood.",
+  "decide.u4": "On what she wants, she is the best source.",
+  "decide.l4": "Nine is a start; say that there were nine.",
+  "decide.x4": "No name, no test, no reason: nothing one could check.",
+  "decide.u5": "The claim is about the recipe, and here it is.",
+  "decide.l5": "One guest, three dishes: it is a view, and you can give it as one.",
+  "decide.x5": "A bill tells the price and not how good it is.",
+  "decide.u6": "The list is from that year and has all the members.",
+  "decide.l6": "He was there, but it is one memory after many years.",
+  "decide.x6": "The café shows nothing of the work back then.",
+  "decide.u7": "Word origins are just what this dictionary is made for.",
+  "decide.l7": "Three cousins are few; say who was asked.",
+  "decide.x7": "Cousins cannot know this from their own lives.",
+  "decide.u8": "The office itself decides it, and the notice is new.",
+  "decide.l8": "Forty hotel guests are not all tourists, and the hotel gains by the answer. Say who was asked, and by whom.",
+  "decide.x8": "It is another bridge.",
+  "decide.u9": "One can see the change with one’s own eyes.",
+  "decide.l9": "A friend may know it, but it is one voice, and a late one.",
+  "decide.x9": "Sales tell about buyers, not about the author’s feelings.",
+  "decide.u10": "Book and test both cover just this.",
+  "decide.l10": "Two are tested. Say “two of nine,” and do not say “all.”",
+  "decide.x10": "The ad is about bottles, not about these wells.",
+  "honest.i1": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i1.why": "Number and place tell how far it reaches.",
+  "honest.i2": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i2.why": "With the year, the old count is just right.",
+  "honest.i3": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i3.why": "One guest, one complaint.",
+  "honest.i4": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i4.why": "Who says it is part of the fact.",
+  "honest.i5": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i5.why": "He is one voice, and he was there.",
+  "honest.i6": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i6.why": "Two of nine is what is known.",
+  "honest.i7": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i7.why": "The place matters: those at the bus stop come from far away.",
+  "honest.i8": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i8.why": "A friend may well know it; let the reader see who says it.",
+  "honest.i9": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i9.why": "The map speaks for 1750, not for today.",
+  "honest.i10": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i10.why": "One zoo is a start; “parrots” is all of them.",
+  "honest.i11": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i11.why": "It may be true; the reader should know who says it.",
+  "honest.i12": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i12.why": "Three cousins are three cousins, and not all young people.",
+  "honest.i13": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i13.why": "He can know that there was a flood; “worst ever” is his view.",
+  "honest.i14": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i14.why": "Say how long it was tried.",
+  "honest.i15": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i15.why": "A club will be glad to praise its own fair; it may still be right.",
+  "honest.i16": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i16.why": "The six songs and the village set the size of the claim.",
+  "honest.i17": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i17.why": "One day is one day; say which.",
+  "honest.i18": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i18.why": "The reader should know that he is her brother.",
+  "honest.i19": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i19.why": "Prices change; the year makes it true.",
+  "honest.i20": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i20.why": "She has seen it; whether it was the sofa is still open.",
+  "honest.i21": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i21.why": "It shows five women, and not everybody who worked there.",
+  "honest.i22": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i22.why": "Why the others kept silent, nobody knows.",
+  "honest.i23": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i23.why": "Forty years make him worth hearing. A proof is something else.",
+  "honest.i24": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i24.why": "“Up to” and “Alaska” belong to the finding.",
+  "honest.i25": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i25.why": "That there is no date is something to tell the reader.",
+  "honest.i26": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i26.why": "It may stand in the lost half.",
+  "honest.i27": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i27.why": "It is an estimate, and one can say so.",
+  "honest.i28": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i28.why": "One note is on one poem.",
+  "honest.i29": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i29.why": "Ten of twelve is not “always,” and it is a lot.",
+  "honest.i30": "Which sentence uses this source honestly? Tap one. Then tap the check mark.",
+  "honest.i30.why": "“Probably” and “around” must not get lost."
+ }
+}

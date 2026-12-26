@@ -1,0 +1,172 @@
+{
+ "title": "Goodness of its own kind",
+ "intro": "You are learning about moral non-naturalism. This view says that there are facts about right and wrong, and that they are not facts of nature.",
+ "errors": {
+  "lets-the-words-decide": {
+   "means": "The first part sounds so certain that the second may seem to follow.",
+   "next": "Ask: could somebody say yes to the first part and no to the second?"
+  },
+  "sends-you-to-look": {
+   "means": "The question may sound like a plain question of fact.",
+   "next": "Imagine that you have looked at everything. Is there still something to ask?"
+  },
+  "says-that-it-stays-open": {
+   "means": "You may not know the answer now, and that can feel like an open question.",
+   "next": "Ask: is there a test, a ruler or a person to ask who could close it?"
+  },
+  "sets-them-apart": {
+   "means": "The sentence may say that something is no fact of science, and that alone is not enough.",
+   "next": "Ask: does the speaker still believe that there is a moral truth?"
+  },
+  "counts-them-as-nature": {
+   "means": "People, groups or nature are mentioned, so it may sound like a naturalist.",
+   "next": "Ask: does the speaker hold that there is a moral truth, found by observing?"
+  },
+  "gives-the-facts-up": {
+   "means": "The speaker denies something, but perhaps only that science can find it.",
+   "next": "Ask: does the speaker deny the fact, or only one way to it?"
+  }
+ },
+ "tasks": {
+  "what-would-settle-it": {
+   "title": "What would settle it?",
+   "about": "This checks whether you can tell which questions stay open."
+  },
+  "fact-of-nature-or-not": {
+   "title": "Who is speaking?",
+   "about": "This checks whether you can tell three views of moral facts apart."
+  },
+  "known-without-looking": {
+   "title": "Known without looking",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Sentence 1: {m}\nSentence 2: {d}",
+   "say": "How do you know sentence 1? Did you have to look at the world?\nThink sentence 2 through slowly, with one example. How sure are you?\nMany non-naturalists hold that both kinds are known by thinking, whatever anybody feels.\nWrite two likenesses and two differences. Think of proof, exceptions and disagreement.\nWrite one sentence for and one against the comparison with numbers.",
+   "watch": [
+    {
+     "see": "If you find sentence 2 much less certain:",
+     "means": "Critics say so too: here thoughtful people disagree more often.",
+     "next": "Write what a defender would answer: people also make mistakes in arithmetic."
+    },
+    {
+     "see": "If you think of an exception to sentence 2:",
+     "means": "A duty may still count, although a stronger one can outweigh it.",
+     "next": "Write that it always counts for something, even when it does not win."
+    },
+    {
+     "see": "If you say “I was taught that”:",
+     "means": "You were taught arithmetic too.",
+     "next": "Ask whether you now see it for yourself."
+    },
+    {
+     "see": "If you cannot say how you know sentence 1:",
+     "means": "That is common; it helps to try the opposite.",
+     "next": "Suppose that it were false: what would go wrong?"
+    }
+   ]
+  },
+  "two-sides-of-an-open-question": {
+   "title": "An open question",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A proposal:\n{n}\nA question in Moore’s style:\n“{q}”",
+   "say": "Ask it aloud. Does it sound silly, or real?\nFind a small case in which you would really ask it.\nPlay two roles, three sentences each.\nThe non-naturalist: the question is real, so the two are not the same thing.\nThe naturalist, who counts goodness as a fact of nature: “It is H₂O, but is it water?” was once real too.\nWhat can the non-naturalist still reply?\nWhich side made you think harder, and why?",
+   "watch": [
+    {
+     "see": "If your naturalist has nothing to say:",
+     "means": "The naturalist has a good card to play with water.",
+     "next": "Begin with “A question can sound open because ...”"
+    },
+    {
+     "see": "If your non-naturalist only repeats that it sounds real:",
+     "means": "That is the starting point, not the end.",
+     "next": "Add: with water, research closed the question; what could close it here?"
+    },
+    {
+     "see": "If the question sounds silly to you:",
+     "means": "Then the proposal may be close to what you mean by the word.",
+     "next": "Try it on a case in which somebody gets hurt."
+    },
+    {
+     "see": "If you cannot decide between the sides:",
+     "means": "Many who study this cannot either.",
+     "next": "Name the one point on which it hangs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "opn": "Somebody asks this. What would settle the question? Tap one. Then tap the check mark.",
+  "opn.w": "The first part already says it; whoever knows the words has the answer.",
+  "opn.l": "The words leave it open, and an observation would close it.",
+  "opn.o": "All the facts may be in, and the question of good or right goes on. Moore calls this an open question.",
+  "opn.r1": "“Bachelor” already means that he has never been married.",
+  "opn.r2": "A figure without four corners would not be called a square.",
+  "opn.r3": "This is what “grandmother” says.",
+  "opn.r4": "Completely empty means that nothing is left.",
+  "opn.r5": "In a match with two sides, one winning is the other losing.",
+  "opn.r6": "The order of the hours tells it.",
+  "opn.r7": "“Untied” says no.",
+  "opn.r8": "“All” leaves out none.",
+  "opn.r9": "The word “twins” carries that.",
+  "opn.r10": "“Frozen over” means covered with ice.",
+  "opn.r11": "A tie says that neither was.",
+  "opn.r12": "Ring the bell.",
+  "opn.r13": "A ruler tells you.",
+  "opn.r14": "Taste it.",
+  "opn.r15": "Ask her.",
+  "opn.r16": "Ask them after an hour.",
+  "opn.r17": "A survey can find out.",
+  "opn.r18": "Compare the tests from before and after.",
+  "opn.r19": "Test or calculate it.",
+  "opn.r20": "Ask the people by the river.",
+  "opn.r21": "A careful trial shows it.",
+  "opn.r22": "Search the records.",
+  "opn.r23": "The laughter is counted, and the question goes on.",
+  "opn.r24": "One can grant the sum and still doubt.",
+  "opn.r25": "The law is known, and the question is still a real one.",
+  "opn.r26": "The votes are counted, and fairness can still be asked about.",
+  "opn.r27": "Even if we knew all about their origin, we could ask this.",
+  "opn.r28": "What most people do is known, and it does not close the matter.",
+  "opn.r29": "The reason is known, and one may still ask whether it is enough.",
+  "opn.r30": "The age is certain, and its worth is another question.",
+  "opn.r31": "Every fact is on the table, and the weighing begins only now.",
+  "opn.r32": "What it leads to is known, and its worth can still be doubted.",
+  "opn.r33": "The wishes are ticked off, and the question still has a point.",
+  "pos": "Both naturalists and non-naturalists believe in moral facts. Who is speaking here? Tap one. Then tap the check mark.",
+  "pos.n": "It keeps moral facts and sets them apart from what science studies.",
+  "pos.t": "It keeps moral facts and counts them among the things that can be observed.",
+  "pos.x": "It gives up moral facts, or makes them out of opinions.",
+  "pos.r1": "Real, and out of the reach of instruments.",
+  "pos.r2": "Known by thinking, and still a truth.",
+  "pos.r3": "Goodness is a thing of its own kind.",
+  "pos.r4": "The wrongness is a further truth.",
+  "pos.r5": "Truth, but not by experiment.",
+  "pos.r6": "A second kind of truth beside science.",
+  "pos.r7": "It cannot be replaced by a fact of nature.",
+  "pos.r8": "Knowledge without observation.",
+  "pos.r9": "True or false apart from us, and found by reflection.",
+  "pos.r10": "The comparison with numbers is typical.",
+  "pos.r11": "Where it comes from is nature, that it is right is not.",
+  "pos.r12": "Goodness is something that can be studied.",
+  "pos.r13": "Known by its effects, as an illness is.",
+  "pos.r14": "A discovery in nature is expected.",
+  "pos.r15": "Look closely: observation decides.",
+  "pos.r16": "Goodness is read off the kind of living thing.",
+  "pos.r17": "Fairness is a pattern that can be observed.",
+  "pos.r18": "The truth lies in what can be observed.",
+  "pos.r19": "Tested by experience.",
+  "pos.r20": "From experience, about living beings.",
+  "pos.r21": "Independent of opinion, and it can be found out.",
+  "pos.r22": "A science with something to observe.",
+  "pos.r23": "A cheer states no fact.",
+  "pos.r24": "One person's opinion makes it.",
+  "pos.r25": "None of nature, none of another kind.",
+  "pos.r26": "Made by each people, not found.",
+  "pos.r27": "No truth that one could miss.",
+  "pos.r28": "The facts are denied.",
+  "pos.r29": "The town's opinion makes it right.",
+  "pos.r30": "The wall is bare: no facts without us.",
+  "pos.r31": "Fashion cannot be mistaken.",
+  "pos.r32": "A gesture, no fact.",
+  "pos.r33": "Only the stand of the speaker is left."
+ }
+}

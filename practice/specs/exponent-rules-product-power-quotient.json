@@ -1,0 +1,553 @@
+{
+ "topic": "exponent-rules-product-power-quotient",
+ "learner": "self",
+ "understand": {
+  "product": "same base, times: add the exponents, because the factors are put in one row",
+  "power": "a power of a power: multiply the exponents, because the row is repeated",
+  "quotient": "same base, divided by: subtract the exponents, because factors cancel (base not 0)",
+  "base": "the product and quotient rules need the same base",
+  "each": "a power of a product belongs to each factor, also to the number in front",
+  "plus": "there is no such rule for plus: x² + x³ stays as it is"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "joins powers of one base into a single power"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "uses two rules in one task and gives the power to the number in front"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "picks the rule that fits, sees where none fits and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "finds the exponent by writing out all factors, tests it with a number and gives the rule in words"
+  }
+ },
+ "errors": {
+  "joins-different-bases": {
+   "looks": "adds exponents of two different letters or numbers",
+   "suggests": "the exponents may only be joined when the base is the same",
+   "next": "write out the factors: are they all the same?"
+  },
+  "uses-the-rule-for-plus": {
+   "looks": "uses an exponent rule where powers are added",
+   "suggests": "the rules count factors, and plus makes no factors",
+   "next": "try it with x = 2"
+  },
+  "multiplies-the-bases": {
+   "looks": "multiplies the base as well",
+   "suggests": "the factors stay the same; there are only more of them",
+   "next": "write out 2² · 2³ and count the twos"
+  },
+  "loses-a-lonely-factor": {
+   "looks": "overlooks a letter without an exponent",
+   "suggests": "a bare x is x¹",
+   "next": "write the small 1 beside it"
+  },
+  "divides-the-bases": {
+   "looks": "divides the base as well",
+   "suggests": "the factors stay the same; some of them cancel",
+   "next": "write out all factors above and below"
+  },
+  "leaves-a-factor-out": {
+   "looks": "gives the power to one factor only",
+   "suggests": "everything in the parentheses is repeated",
+   "next": "write the parentheses out as often as the exponent says"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-power-out-of-two",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "product",
+     "quotient",
+     "power"
+    ]
+   }
+  },
+  {
+   "id": "two-rules-in-a-row",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "coef",
+     "mixed"
+    ]
+   }
+  },
+  {
+   "id": "which-rule-and-why",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "expr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x⁴ · x³",
+      "a": "x⁷",
+      "no": {
+       "x¹²": "multiplies-the-exponents",
+       "2x⁷": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(x⁴)³",
+      "a": "x¹²",
+      "no": {
+       "x⁷": "adds-the-exponents",
+       "x⁶⁴": "raises-the-exponent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x⁸ / x²",
+      "a": "x⁶",
+      "no": {
+       "x⁴": "divides-the-exponents",
+       "x¹⁰": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x · x⁵",
+      "a": "x⁶",
+      "no": {
+       "x⁵": "loses-a-lonely-factor",
+       "2x⁵": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2² · 2³",
+      "a": "2⁵",
+      "no": {
+       "4⁵": "multiplies-the-bases",
+       "2⁶": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "3⁶ / 3²",
+      "a": "3⁴",
+      "no": {
+       "1⁴": "divides-the-bases",
+       "3³": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x³ · y²",
+      "a": "It cannot be joined.",
+      "no": {
+       "(xy)⁵": "joins-different-bases",
+       "xy⁶": "joins-different-bases"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x² + x³",
+      "a": "It cannot be joined.",
+      "no": {
+       "x⁵": "uses-the-rule-for-plus",
+       "2x⁵": "uses-the-rule-for-plus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y⁴ + y⁴",
+      "a": "2y⁴",
+      "no": {
+       "y⁸": "uses-the-rule-for-plus",
+       "It cannot be joined.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(3x²)³",
+      "a": "27x⁶",
+      "no": {
+       "3x⁶": "leaves-the-number-alone",
+       "9x⁶": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(xy²)⁴",
+      "a": "x⁴y⁸",
+      "no": {
+       "xy⁸": "leaves-a-factor-out",
+       "x⁴y⁶": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(−2x³)²",
+      "a": "4x⁶",
+      "no": {
+       "−4x⁶": "keeps-a-square-negative",
+       "−2x⁶": "leaves-the-number-alone"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(x/5)²",
+      "a": "x²/25",
+      "no": {
+       "x²/5": "leaves-a-factor-out",
+       "x²/10": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "4x³ · 5x²",
+      "a": "20x⁵",
+      "no": {
+       "9x⁵": "adds-instead-of-multiplying",
+       "20x⁶": "multiplies-the-exponents"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "12x⁶ / (4x²)",
+      "a": "3x⁴",
+      "no": {
+       "8x⁴": "subtracts-instead-of-dividing",
+       "3x³": "divides-the-exponents"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x⁵ · xⁿ = x¹⁵",
+      "a": "10",
+      "no": {
+       "3": "multiplies-the-exponents",
+       "20": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(x⁵)ⁿ = x¹⁵",
+      "a": "3",
+      "no": {
+       "10": "adds-the-exponents",
+       "75": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "xⁿ / x⁵ = x¹⁵",
+      "a": "20",
+      "no": {
+       "75": "multiplies-the-exponents",
+       "10": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "a² · b² with a = 3 and b = 5",
+      "a": "15²",
+      "no": {
+       "8²": "adds-instead-of-multiplying",
+       "15⁴": "joins-different-bases"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tess: x² · x² and (x²)² are the same.",
+      "a": "yes, both are x⁴",
+      "no": {
+       "no, x⁴ and x⁸": "raises-the-exponent",
+       "no, 2x² and x⁴": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sol: Adding and multiplying the exponents always gives the same.",
+      "a": "2 and 3",
+      "no": {
+       "2 and 2": "does-not-test-the-claim",
+       "0 and 0": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pia forgot whether x³ · x⁴ is x⁷ or x¹².",
+      "a": "writing out all the factors",
+      "no": {
+       "trying it with x = 1": "does-not-test-the-claim",
+       "looking which number is larger": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: (x²)³ · x⁴\nLine 2: x⁵ · x⁴\nLine 3: x⁹",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: (2x³)⁴ / x²\nLine 2: 16x¹² / x²\nLine 3: 16x⁶",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x³ · x · x²\nLine 2: x³⁺¹⁺²\nLine 3: x⁶",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A square has the side x³.",
+      "a": "x⁶",
+      "no": {
+       "x⁹": "raises-the-exponent",
+       "4x³": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cube has the edge 2a².",
+      "a": "8a⁶",
+      "no": {
+       "2a⁶": "leaves-the-number-alone",
+       "6a²": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A chip stores 2¹⁰ bytes in a block and has 2²⁰ blocks.",
+      "a": "2³⁰",
+      "no": {
+       "2²⁰⁰": "multiplies-the-exponents",
+       "4³⁰": "multiplies-the-bases"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "10⁹ seeds are packed equally into 10⁶ bags.",
+      "a": "10³",
+      "no": {
+       "10¹⁵": "adds-the-exponents",
+       "1³": "divides-the-bases"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "8 = 2³, so 8⁴ is a power of 2.",
+      "a": "2¹²",
+      "no": {
+       "2⁷": "adds-the-exponents",
+       "2⁸¹": "raises-the-exponent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-factors",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "x² · x³",
+      "r": "x⁵",
+      "v": "32",
+      "w": "x⁶",
+      "o": "64"
+     },
+     {
+      "t": "(x²)³",
+      "r": "x⁶",
+      "v": "64",
+      "w": "x⁵",
+      "o": "32"
+     },
+     {
+      "t": "x⁶ / x²",
+      "r": "x⁴",
+      "v": "16",
+      "w": "x³",
+      "o": "8"
+     },
+     {
+      "t": "(x³)²",
+      "r": "x⁶",
+      "v": "64",
+      "w": "x⁹",
+      "o": "512"
+     },
+     {
+      "t": "x⁴ · x",
+      "r": "x⁵",
+      "v": "32",
+      "w": "x⁴",
+      "o": "16"
+     }
+    ]
+   },
+   "materials": "paper and a pencil, a calculator if you like",
+   "setup": "the task: {t}",
+   "ask": "write out every factor x, one by one, and count or cross out | write the result as one power of x: it should be {r} | now do it with the rule and compare | test it with x = 2: work out {t} and {r} separately; both should be {v} | somebody says the result is {w}; work that out for x = 2 as well: {o} | write one sentence for that person: which rule did they use, and why does it not fit here?",
+   "watch": [
+    {
+     "see": "the count and the rule differ",
+     "means": "one of them slipped",
+     "next": "number the factors 1, 2, 3 while you count"
+    },
+    {
+     "see": "the test gives two different numbers",
+     "means": "the result is wrong, or a power was worked out as a times task",
+     "next": "2³ is 2 · 2 · 2, not 2 · 3"
+    },
+    {
+     "see": "the sentence only says “wrong rule”",
+     "means": "the reason is missing",
+     "next": "say what happens to the factors: more in the row, a repeated row, or some cancel"
+    },
+    {
+     "see": "everything agrees",
+     "means": "one number does not prove it for every x, but the written factors do",
+     "next": "make a harder one with three powers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "exponent 0 and negative exponents": "pages of their own; in this lesson the larger power stands on top",
+  "products of several letters as fresh typed tasks": "no generator"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents",
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-5-divide-monomials",
+  "https://research.usq.edu.au/download/ca32e41fb0567bcf4b944a0203bb18ec861512ce1ea309a4d80c1ab98d492347/475179/MERGA47-Proceedings_27June2025-353-360.pdf (summary only)"
+ ],
+ "lines": {
+  "expr.i1": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i1.why": "4 factors and 3 more are 7.",
+  "expr.i2": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i2.why": "Three rows of 4 factors are 12 factors.",
+  "expr.i3": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i3.why": "Two of the 8 factors cancel.",
+  "expr.i4": "Which single power is it? Tap one. Then tap the check mark.",
+  "expr.i4.why": "A bare x is x¹, one more factor.",
+  "expr.i5": "Which is the same number? Tap one. Then tap the check mark.",
+  "expr.i5.why": "Both are 32: five twos in a row. 4⁵ would be 1,024.",
+  "expr.i6": "Which is the same number? Tap one. Then tap the check mark.",
+  "expr.i6.why": "Two of the six threes cancel. 729/9 = 81.",
+  "expr.i7": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i7.why": "The factors are not all the same letter.",
+  "expr.i8": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i8.why": "With x = 2 it is 4 + 8 = 12, but 2⁵ is 32.",
+  "expr.i9": "How can it be written shorter? Tap one. Then tap the check mark.",
+  "expr.i9.why": "It is two of the same thing, like 2 apples.",
+  "expr.i10": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i10.why": "The 3 stands there three times as well: 3 · 3 · 3.",
+  "expr.i11": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i11.why": "Both factors get the power 4.",
+  "expr.i12": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i12.why": "The minus is squared too: (−2) · (−2) = 4.",
+  "expr.i13": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "expr.i13.why": "Top and bottom are both squared.",
+  "expr.i14": "What is the product? Tap one. Then tap the check mark.",
+  "expr.i14.why": "The numbers multiply: 20. The exponents of x add up: 5.",
+  "expr.i15": "What is the quotient? Tap one. Then tap the check mark.",
+  "expr.i15.why": "The numbers divide: 3. The exponents are subtracted: 4.",
+  "expr.i16": "What is n? Tap one. Then tap the check mark.",
+  "expr.i16.why": "5 + 10 = 15.",
+  "expr.i17": "What is n? Tap one. Then tap the check mark.",
+  "expr.i17.why": "5 · 3 = 15.",
+  "expr.i18": "What is n? Tap one. Then tap the check mark.",
+  "expr.i18.why": "20 − 5 = 15.",
+  "expr.i19": "Which one gives the same number? Tap one. Then tap the check mark.",
+  "expr.i19.why": "9 · 25 = 225 = 15². The exponents are equal, so the bases may be paired up.",
+  "expr.i20": "Is Tess right? Tap one. Then tap the check mark.",
+  "expr.i20.why": "Two rows of 2 factors are 4 factors. 2 + 2 and 2 · 2 happen to agree.",
+  "expr.i21": "Which pair of exponents breaks this? Tap one. Then tap the check mark.",
+  "expr.i21.why": "2 + 3 = 5, but 2 · 3 = 6. For 2 and 2 both are 4, for 0 and 0 both are 0.",
+  "expr.i22": "What settles it at once? Tap one. Then tap the check mark.",
+  "expr.i22.why": "You count 7 factors. With x = 1 both sides are 1, so that test shows nothing.",
+  "expr.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i23.why": "(x²)³ is x⁶, so the result is x¹⁰.",
+  "expr.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i24.why": "12 − 2 = 10, so it is 16x¹⁰.",
+  "expr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "expr.i25.why": "A bare x counts as x¹, and 3 + 1 + 2 = 6.",
+  "expr.i26": "What is its area? Tap one. Then tap the check mark.",
+  "expr.i26.why": "Side times side is x³ · x³.",
+  "expr.i27": "What is its volume? Tap one. Then tap the check mark.",
+  "expr.i27.why": "(2a²)³: the 2 and the a² both get the power 3.",
+  "expr.i28": "How many bytes are there? Tap one. Then tap the check mark.",
+  "expr.i28.why": "Block size times number of blocks: add the exponents.",
+  "expr.i29": "How many seeds are in one bag? Tap one. Then tap the check mark.",
+  "expr.i29.why": "10⁹ / 10⁶ = 10³, a thousand.",
+  "expr.i30": "Which power is it? Tap one. Then tap the check mark.",
+  "expr.i30.why": "(2³)⁴ = 2¹². Both are 4,096."
+ }
+}

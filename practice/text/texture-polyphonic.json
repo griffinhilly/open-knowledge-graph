@@ -1,0 +1,234 @@
+{
+ "title": "Polyphony: several tunes at once",
+ "intro": "You are learning to hear and follow two or more tunes that sound at once, and to tell polyphony from other kinds of texture.",
+ "errors": {
+  "sings-with-the-first": {
+   "means": "You may have let the voice sing along with the first one.",
+   "next": "When did this voice begin?"
+  },
+  "one-start-off": {
+   "means": "You may be off by one start, or have the voices in the wrong order.",
+   "next": "Make a table with voices in rows and measures in columns."
+  },
+  "tex-as-i": {
+   "means": "You may have taken it for one tune in turn because one tune follows the other.",
+   "next": "Is it the same tune in all the voices?"
+  },
+  "tex-as-d": {
+   "means": "You may have taken it for different tunes because several things sound at once.",
+   "next": "Could each part be sung alone as a tune?"
+  },
+  "tex-as-u": {
+   "means": "You may have taken it for a tune over a pattern or held note because one layer seems to matter more.",
+   "next": "Does the lower layer go on repeating, or lie still?"
+  },
+  "tex-as-n": {
+   "means": "You may have found no polyphony because it sounds like one piece.",
+   "next": "Are there really no two layers that go their own ways?"
+  },
+  "move-as-p": {
+   "means": "You may have taken it for parallel motion because both go the same way.",
+   "next": "Count the distance before and after."
+  },
+  "move-as-s": {
+   "means": "You may have taken it for similar motion because both seem to go one way.",
+   "next": "Does the distance change, and do both really move?"
+  },
+  "move-as-c": {
+   "means": "You may have taken it for contrary motion because the two do different things.",
+   "next": "Does one go up while the other goes down?"
+  },
+  "move-as-o": {
+   "means": "You may have taken it for oblique motion because one of them hardly moves.",
+   "next": "Does one voice stay on the very same note?"
+  }
+ },
+ "tasks": {
+  "where-is-voice-three": {
+   "title": "Where is the voice?",
+   "about": "This checks that you can work out what each voice of a round sings."
+  },
+  "what-are-they-doing": {
+   "title": "What are the voices doing?",
+   "about": "This checks that you can tell kinds of polyphony from other textures."
+  },
+  "how-do-two-lines-move": {
+   "title": "How do two lines move?",
+   "about": "This checks that you can name the motion between two voices."
+  },
+  "round-on-paper": {
+   "title": "A round on paper",
+   "materials": "paper and a pencil, and two partners or none",
+   "setup": "A round in three lines, four beats each:\nLine 1: {a}\nLine 2: {b}\nLine 3: {c}",
+   "say": "Make a table: three voice rows, measures 1 to 5.\nVoice 1 begins in measure 1, voice 2 in measure 2 and voice 3 in measure 3. Write the lines into the boxes.\nIn measure 3 all three sing. Write each beat’s three notes, voice 1 to 3.\nCompare: {k}\nAll notes belong to one chord, so every beat fits.\nNow change one note in line 2 to a neighbor. Which beats rub?\nSing it with two partners, or hum one line and tap each new start.\nCheck three marks: each voice sings the lines in the same order, the starts are one measure apart and you know which beat you changed.",
+   "watch": [
+    {
+     "see": "If all voices stand in the same column:",
+     "means": "That is singing together.",
+     "next": "Move each row by one box."
+    },
+    {
+     "see": "If your new note sounds rough:",
+     "means": "It lies beside a chord note.",
+     "next": "Some people like that, so make it short and listen."
+    },
+    {
+     "see": "If everybody ends up on one line when you sing:",
+     "means": "That happens to all beginners.",
+     "next": "Hum very softly and keep counting."
+    },
+    {
+     "see": "If you are alone:",
+     "means": "The table does the work.",
+     "next": "A phone can play one line back softly."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "beat 1: C E C; beat 2: C G E; beat 3: G C G; beat 4: C G E": "\nBeat 1: C E C\nBeat 2: C G E\nBeat 3: G C G\nBeat 4: C G E",
+    "beat 1: G B G; beat 2: G D B; beat 3: D G D; beat 4: G D B": "\nBeat 1: G B G\nBeat 2: G D B\nBeat 3: D G D\nBeat 4: G D B",
+    "beat 1: F A F; beat 2: F C A; beat 3: C F C; beat 4: F C A": "\nBeat 1: F A F\nBeat 2: F C A\nBeat 3: C F C\nBeat 4: F C A"
+   }
+  }
+ },
+ "lines": {
+  "round.i1": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i1.why": "Voice 3 begins in measure 3, so measure 6 is its measure 4: D.",
+  "round.i2": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i2.why": "Voice 1 begins in measure 1; 3 × 1 = 3 later is measure 4.",
+  "round.i3": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i3.why": "Each voice is 2 lines behind the one before: A G E.",
+  "round.i4": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i4.why": "Voice 4 begins in measure 7, so measure 7 is its measure 1: A.",
+  "round.i5": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i5.why": "Voice 1 begins in measure 1; 2 × 2 = 4 later is measure 5.",
+  "round.i6": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i6.why": "Each voice is 1 line behind the one before: C B.",
+  "round.i7": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i7.why": "Voice 4 begins in measure 4, so measure 7 is its measure 4: D.",
+  "round.i8": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i8.why": "Voice 1 begins in measure 1; 3 × 2 = 6 later is measure 7.",
+  "round.i9": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i9.why": "Each voice is 1 line behind the one before: B A D C.",
+  "round.i10": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i10.why": "Voice 4 begins in measure 4, so measure 9 is its measure 6: A.",
+  "round.i11": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i11.why": "Voice 1 begins in measure 1; 3 × 1 = 3 later is measure 4.",
+  "round.i12": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i12.why": "Each voice is 1 line behind the one before: B A F E.",
+  "round.i13": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i13.why": "Voice 3 begins in measure 5, so measure 8 is its measure 4: D.",
+  "round.i14": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i14.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i15": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i15.why": "Each voice is 1 line behind the one before: C B A.",
+  "round.i16": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i16.why": "Voice 3 begins in measure 5, so measure 8 is its measure 4: D.",
+  "round.i17": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i17.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i18": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i18.why": "Each voice is 2 lines behind the one before: B F.",
+  "round.i19": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i19.why": "Voice 4 begins in measure 4, so measure 9 is its measure 6: B.",
+  "round.i20": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i20.why": "Voice 1 begins in measure 1; 1 × 2 = 2 later is measure 3.",
+  "round.i21": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i21.why": "Each voice is 2 lines behind the one before: F D.",
+  "round.i22": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i22.why": "Voice 3 begins in measure 3, so measure 9 is its measure 7: B.",
+  "round.i23": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i23.why": "Voice 1 begins in measure 1; 1 × 1 = 1 later is measure 2.",
+  "round.i24": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i24.why": "Each voice is 1 line behind the one before: A F E D.",
+  "round.i25": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i25.why": "Voice 3 begins in measure 3, so measure 3 is its measure 1: A.",
+  "round.i26": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i26.why": "Voice 1 begins in measure 1; 2 × 1 = 2 later is measure 3.",
+  "round.i27": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i27.why": "Each voice is 1 line behind the one before: C B.",
+  "round.i28": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i28.why": "Voice 3 begins in measure 3, so measure 6 is its measure 4: D.",
+  "round.i29": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i29.why": "Voice 1 begins in measure 1; 1 × 1 = 1 later is measure 2.",
+  "round.i30": "Work it out measure by measure. Tap one. Then tap the check mark.",
+  "round.i30.why": "Each voice is 1 line behind the one before: D C B.",
+  "tex": "What are the voices doing? Tap one. Then tap the check mark.",
+  "tex.i": "The same tune with different starts",
+  "tex.d": "Each voice has a tune of its own",
+  "tex.u": "One tune, and beneath it something that stays",
+  "tex.n": "One tune, alone or with chords",
+  "tex.i1": "A round.",
+  "tex.i2": "A canon for two.",
+  "tex.i3": "One hand follows the other.",
+  "tex.i4": "That is how the violins in Pachelbel’s Canon go.",
+  "tex.i5": "A canon can begin on another note.",
+  "tex.i6": "So a fugue begins.",
+  "tex.i7": "One tune with four starts.",
+  "tex.i8": "A round with only one person.",
+  "tex.d1": "Two tunes with two rhythms.",
+  "tex.d2": "Each of them was a song before.",
+  "tex.d3": "Both can stand alone.",
+  "tex.d4": "Three free lines, as in the west of Georgia.",
+  "tex.d5": "Three inventions side by side.",
+  "tex.d6": "Two directions, two tunes.",
+  "tex.d7": "The four parts sound together, as with the Aka.",
+  "tex.d8": "Verse and chorus lie on top of each other.",
+  "tex.u1": "The drone lies still.",
+  "tex.u2": "Tune over ostinato.",
+  "tex.u3": "A held note, as with the iso in Albania.",
+  "tex.u4": "A rhythm that repeats, and a tune.",
+  "tex.u5": "The loop stays, the clarinet moves.",
+  "tex.u6": "The open string is a drone.",
+  "tex.u7": "The two bells repeat.",
+  "tex.u8": "A long pedal note under the tune.",
+  "tex.n1": "Many people, one line.",
+  "tex.n2": "A tune with chords.",
+  "tex.n3": "There is only one line.",
+  "tex.n4": "All move together in blocks.",
+  "tex.n5": "It counts as one tune.",
+  "tex.n6": "Tune and chords in turn.",
+  "tex.n7": "They take turns; nothing sounds at once.",
+  "tex.n8": "Two instruments on one line.",
+  "move": "How do the two voices move? (The higher the number, the higher the octave. C5 lies just above B4.) Tap one. Then tap the check mark.",
+  "move.p": "Same direction, same distance in half steps",
+  "move.s": "Same direction, another distance",
+  "move.c": "One up, one down",
+  "move.o": "One stays, one moves",
+  "move.p1": "Both go up by 5 half steps, and the distance stays 3.",
+  "move.p2": "Both go up by 5 half steps, and the distance stays 8.",
+  "move.p3": "Both go up by 5 half steps, and the distance stays 9.",
+  "move.p4": "Both go up by 4 half steps, and the distance stays 7.",
+  "move.p5": "Both go up by 7 half steps, and the distance stays 7.",
+  "move.p6": "Both go down by 7 half steps, and the distance stays 7.",
+  "move.p7": "Both go up by 5 half steps, and the distance stays 7.",
+  "move.p8": "Both go up by 2 half steps, and the distance stays 9.",
+  "move.p9": "Both go up by 7 half steps, and the distance stays 7.",
+  "move.s1": "Both go down, but the distance changes from 6 to 5 half steps.",
+  "move.s2": "Both go up, but the distance changes from 7 to 5 half steps.",
+  "move.s3": "Both go up, but the distance changes from 12 to 13 half steps.",
+  "move.s4": "Both go down, but the distance changes from 7 to 8 half steps.",
+  "move.s5": "Both go up, but the distance changes from 12 to 9 half steps.",
+  "move.s6": "Both go up, but the distance changes from 4 to 5 half steps.",
+  "move.s7": "Both go up, but the distance changes from 7 to 5 half steps.",
+  "move.s8": "Both go up, but the distance changes from 9 to 5 half steps.",
+  "move.s9": "Both go down, but the distance changes from 7 to 3 half steps.",
+  "move.c1": "One goes down, the other one goes up.",
+  "move.c2": "One goes down, the other one goes up.",
+  "move.c3": "One goes down, the other one goes up.",
+  "move.c4": "One goes up, the other one goes down.",
+  "move.c5": "One goes up, the other one goes down.",
+  "move.c6": "One goes down, the other one goes up.",
+  "move.c7": "One goes up, the other one goes down.",
+  "move.c8": "One goes up, the other one goes down.",
+  "move.c9": "One goes up, the other one goes down.",
+  "move.o1": "One stays, and the other one goes up.",
+  "move.o2": "One stays, and the other one goes down.",
+  "move.o3": "One stays, and the other one goes up.",
+  "move.o4": "One stays, and the other one goes down.",
+  "move.o5": "One stays, and the other one goes up.",
+  "move.o6": "One stays, and the other one goes up.",
+  "move.o7": "One stays, and the other one goes up.",
+  "move.o8": "One stays, and the other one goes down.",
+  "move.o9": "One stays, and the other one goes down."
+ }
+}

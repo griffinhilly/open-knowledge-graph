@@ -1,0 +1,563 @@
+{
+ "topic": "integer-order-of-operations",
+ "learner": "self",
+ "understand": {
+  "order": "parentheses, powers, × and ÷ from left to right, + and − from left to right; the same with negative numbers",
+  "square": "−3² means the opposite of 3²: −9; (−3)² means (−3) × (−3): 9",
+  "minus": "a minus in front of parentheses turns the whole result",
+  "lines": "one step on each line"
+ },
+ "can": {
+  "which-part-first": {
+   "claim": "produce",
+   "does": "works out expressions with negative numbers in the right order"
+  },
+  "is-the-minus-inside": {
+   "claim": "produce",
+   "does": "tells −3² from (−3)²"
+  },
+  "signs-in-the-right-order": {
+   "claim": "transfer",
+   "does": "names the next step, places parentheses, finds slips, tests claims"
+  },
+  "four-targets": {
+   "claim": "explain",
+   "does": "builds expressions for given results and explains why −3² and (−3)² differ"
+  }
+ },
+ "errors": {
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "skips-the-parentheses": {
+   "looks": "works from left to right although there are parentheses",
+   "suggests": "the parentheses say what comes first",
+   "next": "which part stands in parentheses?"
+  },
+  "overlooks-the-zero": {
+   "looks": "gives a sign to a product with a zero in it",
+   "suggests": "anything times zero is zero",
+   "next": "look for a zero first"
+  },
+  "puts-them-where-nothing-changes": {
+   "looks": "puts parentheses where they change nothing",
+   "suggests": "they must change the order",
+   "next": "work it out with and without them"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-first",
+   "can": "which-part-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "order"
+    ]
+   }
+  },
+  {
+   "id": "is-the-minus-inside",
+   "can": "is-the-minus-inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "negBase"
+    ]
+   }
+  },
+  {
+   "id": "signs-in-the-right-order",
+   "can": "signs-in-the-right-order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "iord",
+    "items": [
+     {
+      "id": "i1",
+      "show": "−4²",
+      "a": "−16",
+      "no": {
+       "16": "squares-the-minus-too",
+       "−8": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(−4)²",
+      "a": "16",
+      "no": {
+       "−16": "keeps-a-square-negative",
+       "−8": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "10 − 3²",
+      "a": "1",
+      "no": {
+       "19": "squares-the-minus-too",
+       "49": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−3 + 5 × (−2)",
+      "a": "−13",
+      "no": {
+       "7": "loses-the-minus",
+       "−4": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "9 − (−2 + 6)",
+      "a": "5",
+      "no": {
+       "1": "loses-the-minus",
+       "17": "minus-reaches-one-part-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−20 ÷ 5 × 2",
+      "a": "−8",
+      "no": {
+       "8": "loses-the-minus",
+       "−2": "multiplies-before-dividing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "5 − 8 + 2",
+      "a": "−1",
+      "no": {
+       "15": "loses-the-minus",
+       "−5": "adds-before-subtracting"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−2 × (−3)²",
+      "a": "−18",
+      "no": {
+       "18": "takes-the-wrong-sign",
+       "36": "multiplies-before-the-power"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "7 + (−2) × 4",
+      "a": "(−2) × 4",
+      "no": {
+       "7 + (−2)": "works-left-to-right",
+       "4 + 7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "7 − 3 × (2 − 6)",
+      "a": "2 − 6",
+      "no": {
+       "7 − 3": "works-left-to-right",
+       "3 × 2": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "−3 × 2 + 8 ÷ (−4)",
+      "a": "the addition",
+      "no": {
+       "the division": "works-left-to-right",
+       "the multiplication": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(6 − 10) ÷ (−2)",
+      "a": "2",
+      "no": {
+       "11": "skips-the-parentheses",
+       "−2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "6 − 10 ÷ (−2)",
+      "a": "11",
+      "no": {
+       "1": "loses-the-minus",
+       "2": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "−1⁴ + (−1)⁴",
+      "a": "0",
+      "no": {
+       "2": "squares-the-minus-too",
+       "−2": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−5 − 5 × 0",
+      "a": "−5",
+      "no": {
+       "0": "works-left-to-right",
+       "−10": "overlooks-the-zero"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "5 − 2 × (1 − 4)²",
+      "a": "−13",
+      "no": {
+       "23": "takes-the-wrong-sign",
+       "27": "works-left-to-right"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "−2 + 6 × 3 = 12",
+      "a": "(−2 + 6) × 3",
+      "no": {
+       "−2 + (6 × 3)": "puts-them-where-nothing-changes",
+       "−(2 + 6) × 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "−5² is −25.",
+      "a": "(−5)²",
+      "no": {
+       "−(5²)": "squares-the-minus-too",
+       "(−5) × 2": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "It is −2 degrees. Then it falls 3 degrees an hour for 4 hours.",
+      "a": "−2 − 3 × 4",
+      "no": {
+       "(−2 − 3) × 4": "groups-too-much",
+       "−2 − 3 + 4": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You have 10 points and lose 3 points four times.",
+      "a": "10 + 4 × (−3)",
+      "no": {
+       "(10 + 4) × (−3)": "groups-too-much",
+       "10 − 4 − 3": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 6 − 9 × 2\nLine 2: = −3 × 2\nLine 3: = −6",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: −6² ÷ 4\nLine 2: = 36 ÷ 4\nLine 3: = 9",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "squares-the-minus-too"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 4 − (2 − 7)\nLine 2: = 4 − (−5)\nLine 3: = −1",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: −18 ÷ 6 × 3\nLine 2: = −3 × 3\nLine 3: = −9",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "multiplies-before-dividing",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 2 − (3 − 5)²\nLine 2: = 2 − (−2)²\nLine 3: = 2 + 4\nLine 4: = 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“−a² and (−a)² are never equal.”",
+      "a": "a = 0",
+      "no": {
+       "a = 1": "does-not-test-the-claim",
+       "a = −2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "a = −3",
+      "a": "−9",
+      "no": {
+       "6": "doubles-instead-of-squaring",
+       "9": "squares-the-minus-too"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−7²",
+      "a": "The minus is not squared.",
+      "no": {
+       "A square is never above zero.": "claims-too-much",
+       "The 7 is an odd number.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "20 ÷ (−5) − 6 ÷ 2",
+      "a": "−7",
+      "no": {
+       "−5": "works-left-to-right",
+       "−1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "8 − 5 + 2",
+      "a": "8 + (−5) + 2",
+      "no": {
+       "8 − (5 + 2)": "adds-before-subtracting",
+       "8 + 5 − 2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Some calculators give −9 for −3², and some give 9.",
+      "a": "Type (−3)².",
+      "no": {
+       "Type 0 − 3².": "squares-the-minus-too",
+       "Type (−3) × 2.": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "−2 × 3 − (−2) × 3",
+      "a": "0",
+      "no": {
+       "12": "takes-the-wrong-sign",
+       "−12": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "4 × (−1)³ + 4",
+      "a": "0",
+      "no": {
+       "8": "takes-the-wrong-sign",
+       "−60": "multiplies-before-the-power"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-targets",
+   "can": "four-targets",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "−2, 3 and 4",
+      "g": "10, 4, −2 and −14",
+      "a": "−2 + 3 × 4, (−2 + 3) × 4, −2 × 3 + 4, −2 × (3 + 4)",
+      "c": "−2² and (−2)²",
+      "d": "−4 and 4"
+     },
+     {
+      "n": "−3, 2 and 5",
+      "g": "7, −5, −1 and −21",
+      "a": "−3 + 2 × 5, (−3 + 2) × 5, −3 × 2 + 5, −3 × (2 + 5)",
+      "c": "−3² and (−3)²",
+      "d": "−9 and 9"
+     },
+     {
+      "n": "−4, 3 and 2",
+      "g": "2, −2, −10 and −20",
+      "a": "−4 + 3 × 2, (−4 + 3) × 2, −4 × 3 + 2, −4 × (3 + 2)",
+      "c": "−4² and (−4)²",
+      "d": "−16 and 16"
+     },
+     {
+      "n": "−5, 4 and 2",
+      "g": "3, −2, −18 and −30",
+      "a": "−5 + 4 × 2, (−5 + 4) × 2, −5 × 4 + 2, −5 × (4 + 2)",
+      "c": "−5² and (−5)²",
+      "d": "−25 and 25"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "your numbers, always in this order: {n}; you may put +, × and parentheses between them",
+   "ask": "make each of these: {g} | write every expression on its own line and work it out below, one step per line | compare with one way to do it: {a} | then write {c}; read both aloud so that a listener hears the difference; work them out ({d}) | write a rule in your own words: when does the minus belong to the square?",
+   "watch": [
+    {
+     "see": "the same result for {c}",
+     "means": "the minus was squared both times",
+     "next": "write out the factors of each"
+    },
+    {
+     "see": "a target seems impossible",
+     "means": "the parentheses are missing or in another place",
+     "next": "work out all four places for them"
+    },
+    {
+     "see": "several steps on one line",
+     "means": "signs get lost there",
+     "next": "write one step, then copy the rest"
+    },
+    {
+     "see": "another expression with the same result",
+     "means": "that counts too",
+     "next": "check it step by step"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "−2 × 3 written without a sign, such as 6 ÷ 2(3)": "people read it in two ways; the lesson says so and no game asks it",
+  "nested parentheses with fresh numbers": "no form with negative numbers"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/3-4-multiply-and-divide-integers",
+  "https://par.nsf.gov/servlets/purl/10591633 (summary only)"
+ ],
+ "lines": {
+  "iord.i1": "What is it? Tap one. Then tap the check mark.",
+  "iord.i1.why": "Only the 4 is squared. The minus waits: −(4 × 4).",
+  "iord.i2": "What is the value of this one? Tap one. Then tap the check mark.",
+  "iord.i2.why": "The minus is inside: (−4) × (−4).",
+  "iord.i3": "What comes out? Tap one. Then tap the check mark.",
+  "iord.i3.why": "First the square: 10 − 9.",
+  "iord.i4": "What is the result? Tap one. Then tap the check mark.",
+  "iord.i4.why": "First 5 × (−2) = −10. Then −3 + (−10) = −13.",
+  "iord.i5": "What is 9 minus all of that? Tap one. Then tap the check mark.",
+  "iord.i5.why": "−2 + 6 = 4, and 9 − 4 = 5.",
+  "iord.i6": "What do you get here? Tap one. Then tap the check mark.",
+  "iord.i6.why": "× and ÷ go from left to right: −4 × 2.",
+  "iord.i7": "What is it, step by step? Tap one. Then tap the check mark.",
+  "iord.i7.why": "+ and − go from left to right: −3 + 2.",
+  "iord.i8": "What is the value? Tap one. Then tap the check mark.",
+  "iord.i8.why": "First (−3)² = 9. Then −2 × 9 = −18.",
+  "iord.i9": "Which part comes first? Tap one. Then tap the check mark.",
+  "iord.i9.why": "× comes before +, wherever it stands.",
+  "iord.i10": "Where do you begin? Tap one. Then tap the check mark.",
+  "iord.i10.why": "The part in parentheses comes first.",
+  "iord.i11": "Which step comes last? Tap one. Then tap the check mark.",
+  "iord.i11.why": "First −6 and −2. Their sum comes at the end: −8.",
+  "iord.i12": "What is it with these parentheses? Tap one. Then tap the check mark.",
+  "iord.i12.why": "−4 ÷ (−2) = 2.",
+  "iord.i13": "What is it without parentheses around the start? Tap one. Then tap the check mark.",
+  "iord.i13.why": "10 ÷ (−2) = −5, and 6 − (−5) = 11.",
+  "iord.i14": "What is the sum? Tap one. Then tap the check mark.",
+  "iord.i14.why": "The first is −1, the second is 1.",
+  "iord.i15": "What is left of it? Tap one. Then tap the check mark.",
+  "iord.i15.why": "5 × 0 = 0, and −5 − 0 = −5.",
+  "iord.i16": "What is the value of the whole line? Tap one. Then tap the check mark.",
+  "iord.i16.why": "(−3)² = 9, then 2 × 9 = 18, then 5 − 18 = −13.",
+  "iord.i17": "Where must parentheses go to make this true? Tap one. Then tap the check mark.",
+  "iord.i17.why": "4 × 3 = 12. Without them it is −2 + 18 = 16.",
+  "iord.i18": "How do you write it so that it is 25? Tap one. Then tap the check mark.",
+  "iord.i18.why": "The minus must be inside the parentheses that are squared: (−5) × (−5) = 25.",
+  "iord.i19": "Which line fits? Tap one. Then tap the check mark.",
+  "iord.i19.why": "The fall is 3 × 4 = 12, so −2 − 12 = −14.",
+  "iord.i20": "Which line shows this game? Tap one. Then tap the check mark.",
+  "iord.i20.why": "4 × (−3) = −12, and 10 + (−12) = −2.",
+  "iord.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "iord.i21.why": "× comes first: 6 − 18 = −12.",
+  "iord.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "iord.i22.why": "−6² is −36, and −36 ÷ 4 = −9.",
+  "iord.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "iord.i23.why": "Taking away −5 is adding 5: 4 + 5 = 9.",
+  "iord.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "iord.i24.why": "÷ stands further left, so it comes first.",
+  "iord.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+  "iord.i25.why": "(−2)² = 4 is taken away: 2 − 4 = −2.",
+  "iord.i26": "Which number breaks the claim? Tap one. Then tap the check mark.",
+  "iord.i26.why": "For 0 both are 0. For 1 they are −1 and 1, for −2 they are −4 and 4.",
+  "iord.i27": "What is −a² for this number? Tap one. Then tap the check mark.",
+  "iord.i27.why": "a² = 9, and the minus in front turns it: −9.",
+  "iord.i28": "Why is this number negative? Tap one. Then tap the check mark.",
+  "iord.i28.why": "It means −(7 × 7).",
+  "iord.i29": "What is it in the end? Tap one. Then tap the check mark.",
+  "iord.i29.why": "First both divisions: −4 and 3. Then −4 − 3 = −7.",
+  "iord.i30": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "iord.i30.why": "Taking away 5 is adding −5: both are 5.",
+  "iord.i31": "How do you make sure you get 9? Tap one. Then tap the check mark.",
+  "iord.i31.why": "With parentheses there is only one way to read it.",
+  "iord.i32": "What is the difference? Tap one. Then tap the check mark.",
+  "iord.i32.why": "−6 − (−6) = 0: a number minus itself.",
+  "iord.i33": "What does this line give? Tap one. Then tap the check mark.",
+  "iord.i33.why": "(−1)³ = −1, then −4 + 4 = 0."
+ }
+}

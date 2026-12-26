@@ -27,60 +27,89 @@ status: validated
 # Emergency Fund Planning
 
 ## Core Idea
-An emergency fund is a liquid cash reserve set aside exclusively for unexpected essential expenses — job loss, medical emergency, major car or home repair. The standard guideline is three to six months of essential living expenses, held in a high-yield savings account rather than invested in volatile assets. Without an emergency fund, any financial disruption forces recourse to high-interest debt, turning a short-term crisis into a long-term financial setback.
+An emergency fund is money kept apart for costs that nobody expected and that cannot wait. A heater that dies in January is such a cost. A sale is not, and neither is a bill that comes each June. Three to six months of necessary costs is a common rule of thumb. Even a small sum helps, and it is no fault to have nothing left to save.
 
 ## How It's Best Learned
-Calculate your actual monthly essential expenses from your budget (not total spending) to determine the target range. Then build toward it incrementally — even $1,000 as a starter fund prevents most common emergencies from requiring credit card debt.
+1. Invent a household, or use one from this page. Nobody needs to know about yours.
+2. Write its necessary costs for a month: a home, food, the way to work, medicine and a phone.
+3. Add them up. Leave out what could pause.
+4. Write down a fund and divide: fund ÷ costs = months.
+5. Invent three costs and sort them: emergency, planned or wish.
+6. Pay from the fund, and work out how long filling it again takes.
+7. Try the same with a fund half as large. What changes?
+
+You can do this alone or with a partner.
+
+If you are stuck, ask two questions of each cost. Could they have known? Can it wait?
 
 ## Common Misconceptions
-- An emergency fund is 'money doing nothing'; its purpose is insurance, not returns — the opportunity cost is the price of financial stability.
-- Credit cards or lines of credit serve as an emergency fund; they are debt instruments that add interest costs to the emergency itself.
+- “Every large bill is an emergency.” The car insurance comes each June.
+- “An emergency has to be expensive.” A bus ticket to the hospital can cost $80.
+- Some think that “the fund must never get smaller.” It is there to be used, and filled again.
+- “A small fund is useless.” Even $200 can pay for a lock.
+- “Whoever has none has been careless.” For some, rent and food take the whole wage. In a US survey of 2025, 12 percent could not have paid a surprise bill of $400 by any means at that moment.
 
 ## Questions
 
 ```yaml
-- question: "Alex has no emergency fund but carries a credit card with a $5,000 limit. The car breaks down and costs $1,200 to repair. Alex charges it to the card and pays it off over six months. How does this compare to having had an emergency fund?"
+- question: "Which cost belongs to the emergency fund?"
   type: multiple-choice
   options:
-    - "No difference — the repair gets paid either way"
-    - "The credit card is better because Alex kept the $1,200 invested and earning returns"
-    - "The emergency fund is better because Alex avoids interest charges that turn a $1,200 repair into a more expensive long-term debt"
-    - "The credit card is better because preserving cash liquidity is always the optimal strategy"
+  - "The insurance that comes each June"
+  - "A television that is on sale today"
+  - "A broken front door after a storm"
+  - "Notebooks for the new school year"
   answer: 2
-  explanation: "This is the core failure mode an emergency fund prevents. A credit card converts a short-term disruption (a $1,200 repair) into a longer-term financial obligation with interest costs added on top. An emergency fund absorbs the same shock at zero additional cost. 'The repair gets paid either way' is technically true but misses the point — the emergency fund does it without creating new debt, while the credit card charges a premium for the same outcome."
+  explanation: "Nobody could know the day, and a door has to shut. The insurance and the notebooks can be planned. The sale can be left out."
 
-- question: "Where should an emergency fund be kept?"
+- question: "A household needs $1,800 a month for the necessary things. The fund holds $2,700. How long does it last without any income?"
   type: multiple-choice
   options:
-    - "In an index fund, because higher returns offset the loss of liquidity"
-    - "In a high-yield savings account, balancing accessibility with modest interest earnings"
-    - "In a checking account, to ensure immediate same-day access"
-    - "In a Roth IRA, because contributions can be withdrawn penalty-free"
+  - "Half a month"
+  - "One and a half months"
+  - "Three full months"
+  - "Four and a half months"
   answer: 1
-  explanation: "A high-yield savings account provides the right combination: better interest than a checking account, fully liquid (transfers in 1–2 days), and kept separate from everyday spending. An index fund can lose 30–40% of its value during economic downturns — precisely when you're most likely to need the money. A checking account earns nothing and blurs the boundary between emergency reserves and daily funds. A Roth IRA complicates withdrawals and erodes retirement savings."
+  explanation: "2,700 divided by 1,800 is 1.5."
 
-- question: "A freelancer with irregular income should generally target a larger emergency fund than a salaried employee in a stable industry."
+- question: "Somebody whose income swings from month to month may need a larger fund than somebody with a steady wage."
   type: true-false
   answer: true
-  explanation: "True. The standard 3–6 month guideline encodes risk. Three months is appropriate for stable, predictable income. Six months or more is appropriate when income is variable, job searches take longer, or dependents rely on the income. A freelancer's income can stop abruptly between contracts, and the timeline to find new work is harder to predict — both factors push the target higher."
+  explanation: "Thin months will come, and one does not know how many in a row. So the fund may have to last longer."
 
-- question: "An emergency fund is essentially money doing nothing — the opportunity cost of not investing it outweighs the protection it provides."
+- question: "If you cannot save three months of costs, an emergency fund makes no sense."
   type: true-false
   answer: false
-  explanation: "False. The opportunity cost of keeping an emergency fund in a high-yield savings account is the premium paid for financial stability — and it is real but small compared to the downside it prevents. Without an emergency fund, any disruption forces recourse to high-interest debt. Credit card rates (often 20%+) far exceed the returns foregone by not investing the emergency fund. The 'doing nothing' framing ignores what the fund is actually doing: eliminating the risk of a short-term crisis compounding into long-term debt."
+  explanation: "Even a small sum can pay for a lock or a bus ticket. The US consumer bureau CFPB writes that even a small amount can provide some financial security."
 
-- question: "Why is keeping the emergency fund in the stock market problematic, even though it earns higher long-term returns than a savings account?"
+- question: "The heater breaks in January. Tom’s aunt has $700 in her fund, and the repair costs $400. She does not want to touch the fund. What do you tell her, and what happens after that?"
   type: short-answer
-  answer: "Because market downturns are correlated with the same economic conditions that cause emergencies — particularly job loss. If the market drops 35% during a recession and you lose your job in the same recession, you would be forced to sell investments at their lowest value to cover expenses. The emergency fund's purpose is stability and certainty of access, not returns. A fund that can lose a third of its value precisely when you need it fails at its primary job, regardless of its long-term average return."
-  explanation: "This correlation between economic downturns and personal financial emergencies is the key reason timing matters. The stock market's long-term return advantage disappears if you are forced to sell during a drawdown. The emergency fund's value is that it decouples your ability to cover essential expenses from market conditions — and that insurance has a real but bounded cost."
+  answer: "This is just what the fund is for: it was unexpected, and it cannot wait. $300 are left. After that she can fill it up again bit by bit."
+  explanation: "At $20 a week it would take 20 weeks to put 400 back. A fund that is used has done its work."
 ```
 
 ## Explainer
 
-From your work on personal budgets, you know the difference between income, fixed expenses, and variable expenses. An emergency fund is a direct application of that knowledge: you're setting aside a cash reserve equal to several months of your **essential** expenses — the fixed and semi-fixed ones you cannot easily eliminate, like rent, utilities, groceries, and minimum debt payments. Not your full spending budget, not your total income — just the floor below which you cannot go without serious consequences. Calculating this number precisely is the first step, and it requires your budget as an input.
+It is a Monday in January, and the heater is dead. The repair costs $400. Think of three invented households in one street.
 
-The standard guideline — three to six months of essential expenses — encodes two different risk profiles. Three months is appropriate if your income is stable and predictable (a salaried job in a steady industry) and you have marketable skills that would let you find new work relatively quickly. Six months or more is appropriate if your income is variable or irregular (freelance, sales commissions, seasonal work), if your field has long job-search timelines, or if you have dependents whose expenses continue regardless of your employment status. The uncertainty in your particular situation sets the target.
+The first pays from money put aside for such days. The second uses a card and pays interest, a fee for borrowing. The third has nothing left to give and has to ask for help.
 
-The choice of vehicle matters: an emergency fund should live in a **high-yield savings account** (HYSA), not in a checking account, not in the stock market, and not in a retirement account. A checking account offers no interest and tempts everyday spending. The stock market offers better returns but can lose 30-40% of its value exactly when you need the money most — during economic downturns, which also tend to coincide with job losses. A retirement account charges penalties for early withdrawal. A HYSA earns meaningful interest while keeping the money immediately accessible (typically one to two business days for transfer), which is exactly the combination the emergency fund's purpose requires: growth-neutral, liquid, and segregated.
+None of them is stupid. In a US survey of 2025, 63 of 100 would have paid such a bill with cash or something like it. 12 of 100 could not have paid it at all at that moment.
 
-The behavioral insight behind building an emergency fund incrementally is that a **starter fund of $1,000** changes the risk calculus for most common emergencies. A car repair, an unexpected medical copay, a broken appliance — these are the real emergencies most people face, and a $1,000 buffer absorbs them without any debt. Full three-to-six month funds are built on top of this initial buffer over months or years. Once funded, the emergency fund should be treated as untouchable except for genuine emergencies — not vacations, not sales events, not planned large purchases. Those belong in separate savings goals, which your budget can accommodate once the emergency floor is established.
+An emergency fund is money kept apart for such costs. Two tests help. Could one have known it? Can it wait? Twice no means emergency. If one could have known it, plan it. If it can wait, it is a wish.
+
+Here is one example from start to end.
+
+Rent is $900, food $450, the bus $100 and the phone $50. That makes $1,500 of necessary costs. Restaurants at $120 and streaming at $30 can pause.
+
+The fund holds $2,250. Divide: 2,250 ÷ 1,500 = 1.5 months.
+
+Now the heater costs $400. That leaves $1,850, a little more than 1.2 months. At $25 a week, the $400 are back after 16 weeks.
+
+How much should a fund hold? Three to six months of necessary costs is a common rule of thumb. The first goal can be the price of a lock.
+
+Keep the fund in an account you can get at quickly, apart from everyday money. In the US, deposits at an insured bank are protected up to at least $250,000.
+
+If there is no fund, ask for more time to pay. In the US, call 211, which finds help with bills and food nearby.
+
+Worry about money at home is not your job alone. Tell a grown-up you trust.

@@ -1,0 +1,938 @@
+{
+ "topic": "everyday-acids-and-bases",
+ "learner": "self",
+ "understand": {
+  "acid": "acids of every day: lemon (citric acid), vinegar (acetic acid), yogurt (lactic acid), the juice of the stomach (hydrochloric acid), clean rain with a little carbonic acid",
+  "base": "bases of every day: baking soda, bar soap, antacid tablets, lime for fields; ammonia and drain opener are bases that grown-ups handle",
+  "job": "people use them because they do something: acids keep pickles, curdle milk, loosen limescale; bases calm too much acid and break down fat",
+  "range": "living things and jobs need a range, not “as neutral as possible”; the number is judged against the range that belongs to it",
+  "rain": "clean rain has about 5.6 because of carbon dioxide; acid rain, from sulfur dioxide and nitrogen oxides, usually 4.2 to 4.4",
+  "blood": "food does not turn blood acidic; lungs and kidneys hold the blood in the artery at 7.38 to 7.42"
+ },
+ "can": {
+  "range": {
+   "claim": "recognize",
+   "does": "judges a pH reading against the range that a job or living thing needs"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "tells whether an acid, a base or neither does the work"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "finds acids and bases on food packets and says what they are for"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about acids and bases of every day"
+  }
+ },
+ "errors": {
+  "turns-the-scale": {
+   "looks": "says acidic for a high number or basic for a low one",
+   "suggests": "the scale is held the wrong way round",
+   "next": "which is lower, lemon or soap?"
+  },
+  "misses-the-border": {
+   "looks": "says it fits though it lies outside",
+   "suggests": "the number was not set beside both ends of the range",
+   "next": "write low end, reading, high end in a row"
+  },
+  "sees-trouble-in-every-number": {
+   "looks": "finds a fault though the reading lies in the range",
+   "suggests": "a range is a whole stretch, and not always around 7",
+   "next": "does it lie between the two ends?"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “an acid”, wrongly",
+   "suggests": "sour does not come into it, or it is a base; not everything that reacts is an acid",
+   "next": "which substance does it, and is it sour?"
+  },
+  "tell-as-b": {
+   "looks": "puts it under “a base”, wrongly",
+   "suggests": "bases calm acids or loosen fat; here none does",
+   "next": "is there soda, soap, lime or an antacid?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “neither of the two”, wrongly",
+   "suggests": "look again: a sour or a soapy thing takes part",
+   "next": "name the substance that makes the change"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-fit",
+   "can": "range",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A garden book says 4.5 to 5.5 for blueberries. The bed has 6.8.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A garden book says 4.5 to 5.5 for blueberries. The bed has 5.1.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A garden book says 4.5 to 5.5 for blueberries. The bed has 3.9.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Cabbage bed. The book says 6.5 to 7.5. The strip shows 5.8.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Cabbage bed. The book says 6.5 to 7.5. The strip shows 7.2.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Cabbage bed. The book says 6.5 to 7.5. The strip shows 8.1.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A lab gives 7.38 to 7.42 for blood from an artery. This sample has 7.40.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A lab gives 7.38 to 7.42 for blood from an artery. This sample has 7.31.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A lab gives 7.38 to 7.42 for blood from an artery. This sample has 7.49.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A pool is meant to stay between 7.2 and 7.8. Monday: 7.5.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pool is meant to stay between 7.2 and 7.8. Tuesday: 8.2.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pool is meant to stay between 7.2 and 7.8. Friday: 6.9.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "These fish live well from 6.5 to 8.0. Pond water after a dry week: 7.7.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "These fish live well from 6.5 to 8.0. Pond water after snow melt: 5.6.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "These fish live well from 6.5 to 8.0. Pond water beside a new concrete wall: 9.0.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pickle maker’s rule: 3.2 to 3.8 for this brine. The meter says 4.4.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Pickle maker’s rule: 3.2 to 3.8 for this brine. The meter says 3.5.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pickle maker’s rule: 3.2 to 3.8 for this brine. The meter says 2.7.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Skin cream, planned for 5.0 to 6.0. Batch 1 came out at 5.4.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Skin cream, planned for 5.0 to 6.0. Batch 2 came out at 7.1.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Skin cream, planned for 5.0 to 6.0. Batch 3 came out at 4.2.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tomatoes, says the seed packet: 6.0 to 6.8. Soil by the fence: 6.4.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Tomatoes, says the seed packet: 6.0 to 6.8. Soil by the wall: 7.6.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Tomatoes, says the seed packet: 6.0 to 6.8. Soil under the pine tree: 4.9.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Yogurt is ready between 4.2 and 4.6. After three hours the milk is at 5.7.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Yogurt is ready between 4.2 and 4.6. After seven hours it is at 4.4.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Yogurt is ready between 4.2 and 4.6. Forgotten overnight, it is at 3.8.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tank for sea animals should hold 8.0 to 8.4. Today it shows 7.6.",
+      "a": "too acidic",
+      "no": {
+       "too basic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A tank for sea animals should hold 8.0 to 8.4. Today it shows 8.2.",
+      "a": "inside the range",
+      "no": {
+       "too acidic": "sees-trouble-in-every-number",
+       "too basic": "sees-trouble-in-every-number"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tank for sea animals should hold 8.0 to 8.4. Today it shows 8.8.",
+      "a": "too basic",
+      "no": {
+       "too acidic": "turns-the-scale",
+       "inside the range": "misses-the-border"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-does-the-work",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "a": "an acid",
+     "b": "a base",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "Lemon juice on cut apple keeps it pale.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Cucumbers in vinegar last for months.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Milk turns thick when bacteria make it into yogurt.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "In your stomach, juice helps to break up a bean.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Rain slowly eats into a marble statue.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A cola gets its sharp taste.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "In a grown-up’s hands, vinegar takes the white crust off a kettle.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cream thickens when lemon juice is stirred in.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "An ant sprays an attacker and it stings.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Water drips through soil, takes up carbon dioxide and hollows out a cave.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Sourdough bread keeps longer than plain bread.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Orange candy is dusted with a powder that makes the mouth water.",
+      "g": "a",
+      "e": {
+       "b": "tell-as-b",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A chewed chalk tablet calms a burning stomach.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A farmer spreads ground limestone on sour soil.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Wet bar soap feels slippery on your fingers.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Pretzels get their brown skin from a bath the baker gives them.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Juice from the pancreas takes the sourness out of what leaves the stomach.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Lakes on limestone suffer less from acid rain.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Corn is soaked in lime water before it becomes tortillas.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Cocoa turns darker and milder when the maker adds potash.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Saliva slowly brings your mouth back from 5 toward 7 after juice.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Ash from a wood fire, spread thinly, sweetens a sour garden bed.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Long ago people cooked fat with something from ashes to get soap.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A worker shakes lime over a pond that has turned sour.",
+      "g": "b",
+      "e": {
+       "a": "tell-as-a",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Salt makes ice on the path melt sooner.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Sugar disappears in warm tea.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Oil floats on the soup.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A wet shirt dries on the line.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Butter goes soft beside the stove.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A raisin swells up in a glass of water.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Pepper gives the soup its bite.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Sand settles at the bottom of a jar.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Honey turns grainy in winter.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A magnet lifts paper clips.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Steam clouds the bathroom mirror.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A bicycle tire gets hard as you pump.",
+      "g": "n",
+      "e": {
+       "a": "tell-as-a",
+       "b": "tell-as-b"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "detective-on-the-packet",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "jam, a soft drink, sour candy",
+      "word": "citric acid",
+      "job": "it tastes fresh and helps the food to keep"
+     },
+     {
+      "k": "pickles, mustard, ketchup",
+      "word": "vinegar or acetic acid",
+      "job": "few germs can grow in it"
+     },
+     {
+      "k": "cookies, baking powder, crackers",
+      "word": "sodium bicarbonate or baking soda",
+      "job": "it makes gas that lifts the dough"
+     },
+     {
+      "k": "yogurt, sauerkraut, sourdough bread",
+      "word": "cultures or lactic acid",
+      "job": "bacteria make the acid that thickens and keeps the food"
+     },
+     {
+      "k": "cola, processed cheese, pudding powder",
+      "word": "phosphoric acid or phosphates",
+      "job": "cola gets its sharpness, and in cheese the salts of this acid keep fat and water together"
+     },
+     {
+      "k": "canned tomatoes, apple sauce, fruit juice",
+      "word": "ascorbic acid or citric acid",
+      "job": "ascorbic acid is vitamin C, and it slows browning"
+     }
+    ]
+   },
+   "materials": "three food packets or their photos: {k}; paper and pencil",
+   "setup": "only read; nothing is opened, mixed or tasted | look for the word: {word}",
+   "ask": "write the list of ingredients that sound like an acid or a base | mark each a or b | guess why the maker put it in, then compare: {job} | find one more packet with the same helper | which would you miss if it were left out, and what would you notice?",
+   "watch": [
+    {
+     "see": "you write that every word with “acid” is dangerous",
+     "means": "the word names a family; what counts is which one and how much",
+     "next": "find an acid you eat every day"
+    },
+    {
+     "see": "you find both an acid and soda in one packet",
+     "means": "dry they lie side by side; wet they make gas",
+     "next": "in which kind of food would a maker want that?"
+    },
+    {
+     "see": "you find no word that fits",
+     "means": "some helpers have other names",
+     "next": "look for bicarbonate, vinegar, cultures or a word that ends in “ate”"
+    }
+   ],
+   "safety": "read food packets only; leave cleaners and medicines where they are, and never mix products to see what happens"
+  },
+  {
+   "id": "mend-the-kitchen-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Lemons make your blood acidic.",
+      "e": "lungs and kidneys hold blood in the artery at 7.38 to 7.42, whatever you ate"
+     },
+     {
+      "x": "Acids are bad and bases are good.",
+      "e": "you need acid in the stomach, and strong bases burn skin and eyes just as acids do"
+     },
+     {
+      "x": "Clean rain is neutral.",
+      "e": "carbon dioxide from the air brings it to about 5.6"
+     },
+     {
+      "x": "The best soil has pH 7.",
+      "e": "it depends on the plant; blueberries want 4.5 to 5.5"
+     },
+     {
+      "x": "Acid rain burns your skin.",
+      "e": "at 4.2 to 4.4 it is less acidic than orange juice; it harms lakes, forests and stone over years"
+     },
+     {
+      "x": "What is natural cannot burn you.",
+      "e": "lime and wood ash are natural, and both can hurt skin and eyes"
+     },
+     {
+      "x": "Antacids are candy for the stomach.",
+      "e": "they are medicine: the label sets the amount, and a grown-up gives them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which part is true? | which fact or number breaks the rest? | compare: {e} | write the claim again so that it holds | who might act wrongly because of the first version, and how?",
+   "watch": [
+    {
+     "see": "you change one word and the claim is still too wide",
+     "means": "words such as “all” and “best” promise too much",
+     "next": "say for whom, how much or where"
+    },
+    {
+     "see": "you say that the claim is a lie",
+     "means": "most such claims have a true core",
+     "next": "write down the true part first"
+    }
+   ],
+   "safety": "paper only; antacids are medicine and come from a grown-up, and nothing is tested on skin or tongue"
+  }
+ ],
+ "lines": {
+  "num.i1": "how does the reading compare with the range?",
+  "num.i1.why": "6.8 lies above 5.5, and higher means more basic",
+  "num.i2": "how does the reading compare with the range?",
+  "num.i2.why": "5.1 lies between 4.5 and 5.5",
+  "num.i3": "how does the reading compare with the range?",
+  "num.i3.why": "3.9 lies below 4.5, and lower means more acidic",
+  "num.i4": "how does the reading compare with the range?",
+  "num.i4.why": "5.8 lies below 6.5, and lower means more acidic",
+  "num.i5": "how does the reading compare with the range?",
+  "num.i5.why": "7.2 lies between 6.5 and 7.5",
+  "num.i6": "how does the reading compare with the range?",
+  "num.i6.why": "8.1 lies above 7.5, and higher means more basic",
+  "num.i7": "how does the reading compare with the range?",
+  "num.i7.why": "7.4 lies between 7.38 and 7.42",
+  "num.i8": "how does the reading compare with the range?",
+  "num.i8.why": "7.31 lies below 7.38, and lower means more acidic",
+  "num.i9": "how does the reading compare with the range?",
+  "num.i9.why": "7.49 lies above 7.42, and higher means more basic",
+  "num.i10": "how does the reading compare with the range?",
+  "num.i10.why": "7.5 lies between 7.2 and 7.8",
+  "num.i11": "how does the reading compare with the range?",
+  "num.i11.why": "8.2 lies above 7.8, and higher means more basic",
+  "num.i12": "how does the reading compare with the range?",
+  "num.i12.why": "6.9 lies below 7.2, and lower means more acidic",
+  "num.i13": "how does the reading compare with the range?",
+  "num.i13.why": "7.7 lies between 6.5 and 8.0",
+  "num.i14": "how does the reading compare with the range?",
+  "num.i14.why": "5.6 lies below 6.5, and lower means more acidic",
+  "num.i15": "how does the reading compare with the range?",
+  "num.i15.why": "9.0 lies above 8.0, and higher means more basic",
+  "num.i16": "how does the reading compare with the range?",
+  "num.i16.why": "4.4 lies above 3.8, and higher means more basic",
+  "num.i17": "how does the reading compare with the range?",
+  "num.i17.why": "3.5 lies between 3.2 and 3.8",
+  "num.i18": "how does the reading compare with the range?",
+  "num.i18.why": "2.7 lies below 3.2, and lower means more acidic",
+  "num.i19": "how does the reading compare with the range?",
+  "num.i19.why": "5.4 lies between 5.0 and 6.0",
+  "num.i20": "how does the reading compare with the range?",
+  "num.i20.why": "7.1 lies above 6.0, and higher means more basic",
+  "num.i21": "how does the reading compare with the range?",
+  "num.i21.why": "4.2 lies below 5.0, and lower means more acidic",
+  "num.i22": "how does the reading compare with the range?",
+  "num.i22.why": "6.4 lies between 6.0 and 6.8",
+  "num.i23": "how does the reading compare with the range?",
+  "num.i23.why": "7.6 lies above 6.8, and higher means more basic",
+  "num.i24": "how does the reading compare with the range?",
+  "num.i24.why": "4.9 lies below 6.0, and lower means more acidic",
+  "num.i25": "how does the reading compare with the range?",
+  "num.i25.why": "5.7 lies above 4.6, and higher means more basic",
+  "num.i26": "how does the reading compare with the range?",
+  "num.i26.why": "4.4 lies between 4.2 and 4.6",
+  "num.i27": "how does the reading compare with the range?",
+  "num.i27.why": "3.8 lies below 4.2, and lower means more acidic",
+  "num.i28": "how does the reading compare with the range?",
+  "num.i28.why": "7.6 lies below 8.0, and lower means more acidic",
+  "num.i29": "how does the reading compare with the range?",
+  "num.i29.why": "8.2 lies between 8.0 and 8.4",
+  "num.i30": "how does the reading compare with the range?",
+  "num.i30.why": "8.8 lies above 8.4, and higher means more basic",
+  "tell": "what does the work here?",
+  "tell.a": "an acid is at work",
+  "tell.b": "a base is at work",
+  "tell.n": "no acid or base is needed for this",
+  "tell.r1": "citric acid slows the browning",
+  "tell.r2": "acetic acid stops most germs from growing",
+  "tell.r3": "lactic acid makes the milk protein clump",
+  "tell.r4": "the stomach makes hydrochloric acid",
+  "tell.r5": "acid in the rain dissolves the stone",
+  "tell.r6": "mostly from phosphoric acid",
+  "tell.r7": "The crust is limestone, and the acid dissolves it.",
+  "tell.r8": "The acid makes the milk protein clump.",
+  "tell.r9": "many ants spray formic acid",
+  "tell.r10": "weak carbonic acid dissolves limestone",
+  "tell.r11": "bacteria in the dough make acids",
+  "tell.r12": "the powder is mostly citric acid",
+  "tell.r13": "calcium carbonate takes up the extra acid",
+  "tell.r14": "the lime takes up acid",
+  "tell.r15": "bar soap in water is slightly basic",
+  "tell.r16": "bakers use a basic bath, with gloves on",
+  "tell.r17": "This juice is slightly basic and takes up the acid.",
+  "tell.r18": "dissolved limestone takes up the acid",
+  "tell.r19": "lime water is a base that loosens the skins",
+  "tell.r20": "Potash is a base and takes up acid in the cocoa.",
+  "tell.r21": "it carries a mild base",
+  "tell.r22": "wood ash is basic",
+  "tell.r23": "potash from ashes is a base",
+  "tell.r24": "the lime takes up acid",
+  "tell.r25": "salt lowers the freezing point; no acid or base",
+  "tell.r26": "it only dissolves",
+  "tell.r27": "it is lighter than water",
+  "tell.r28": "water goes into the air",
+  "tell.r29": "heat melts it",
+  "tell.r30": "water moves into it",
+  "tell.r31": "the hot taste is not sourness",
+  "tell.r32": "it is heavier than water",
+  "tell.r33": "sugar comes out as crystals",
+  "tell.r34": "magnetism, not chemistry",
+  "tell.r35": "water turns back into drops",
+  "tell.r36": "more air is pressed in"
+ },
+ "jobs": {
+  "new place": "does-it-fit",
+  "which cause": "who-does-the-work",
+  "find the error": "mend-the-kitchen-claim"
+ },
+ "left_out": {
+  "steps of ten": "ph-scale",
+  "strong and weak acids": "acids-properties-and-examples",
+  "cleaning with acids or bases": "not a job for this page; grown-ups follow the label"
+ },
+ "sources": [
+  "https://www.epa.gov/acidrain/what-acid-rain",
+  "https://www.epa.gov/acidrain/effects-acid-rain",
+  "https://medlineplus.gov/ency/article/003855.htm",
+  "https://medlineplus.gov/druginfo/meds/a601032.html",
+  "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+  "https://en.wikipedia.org/wiki/Soil_pH"
+ ]
+}

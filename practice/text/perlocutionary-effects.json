@@ -1,0 +1,184 @@
+{
+ "title": "What words bring about",
+ "intro": "You are learning what words bring about in the people who hear them, and how much of that the speaker controls.",
+ "errors": {
+  "takes-it-for-the-act": {
+   "means": "The speaker is the subject of the sentence, so it may sound like the speaker’s act.",
+   "next": "Ask: can it be so if the hearer is left quite cold?"
+  },
+  "takes-it-for-the-effect": {
+   "means": "Something will most likely happen in the hearer too.",
+   "next": "Add “but nobody cared”. Does it still make sense?"
+  },
+  "takes-it-for-the-manner": {
+   "means": "You can picture the voice.",
+   "next": "Ask: could it be done in writing too?"
+  },
+  "sees-a-hit": {
+   "means": "Something did happen, so it may look like success.",
+   "next": "Ask: is it what the speaker was after?"
+  },
+  "sees-a-miss": {
+   "means": "It did not end well, or the end seems odd.",
+   "next": "Ask: what did the speaker want? Did it happen?"
+  },
+  "sees-a-side-effect": {
+   "means": "The effect may surprise you.",
+   "next": "Look for the words that tell what the speaker wanted."
+  }
+ },
+ "tasks": {
+  "done-by-the-speaker-or-in-the-hearer": {
+   "title": "Speaker or hearer?",
+   "about": "This checks whether you can tell an act from an effect."
+  },
+  "aimed-and-hit": {
+   "title": "Aimed and hit?",
+   "about": "This checks whether you can tell if an effect came as intended."
+  },
+  "same-words-five-hearers": {
+   "title": "Five hearers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence:\n{s}",
+   "say": "Think of five people who hear it. Write what the words bring about in each: a feeling, a thought or a deed.\nCompare:\n{x}\nThe speaker only told them something. Which effects could the speaker have wanted?\nWhich could the speaker have foreseen?\nDoes the speaker answer for those? Give one reason for and one against.\nChange one word, so that one effect goes away.",
+   "watch": [
+    {
+     "see": "If all five react alike:",
+     "means": "They are too much alike.",
+     "next": "Let one of them have had a bad experience, and one be waiting for just this."
+    },
+    {
+     "see": "If you hold the speaker to blame for everything:",
+     "means": "What nobody could know, nobody could avoid.",
+     "next": "Ask: what did the speaker know about this hearer?"
+    },
+    {
+     "see": "If you say that words cannot do anything:",
+     "means": "Then look at the five again.",
+     "next": "Ask what each would have done without the sentence."
+    },
+    {
+     "see": "If your example is about something that hurt you:",
+     "means": "You need not write about it.",
+     "next": "Take another sentence; if it weighs on you, tell somebody whom you trust."
+    }
+   ],
+   "values": {
+    "a boy who loves dogs: joy\nthe mail carrier: caution\nthe owner: relief, there he is!\nsomebody who has been bitten: fear\nthe painter: she gets her brush": "A boy who loves dogs: joy.\nThe mail carrier: caution.\nThe owner: relief, there he is!\nSomebody who has been bitten: fear.\nThe painter: she gets her brush.",
+    "a traveler: alarm\na host: joy, the guest will stay\na taxi driver: hope for a fare\na child in bed: nothing\nthe bus driver: time to go home": "A traveler: alarm.\nA host: joy, the guest will stay.\nA taxi driver: hope for a fare.\nA child in bed: nothing.\nThe bus driver: time to go home.",
+    "a boy with a sled: joy\na farmer: worry about the blossoms\nthe snowplow driver: sets the alarm clock\na traveler: changes the plan\na dog: nothing": "A boy with a sled: joy.\nA farmer: worry about the blossoms.\nThe snowplow driver: sets the alarm clock.\nA traveler: changes the plan.\nA dog: nothing.",
+    "a shy singer: a beating heart\nher friend: nudges her\nsomeone who sings badly: looks at the floor\na pianist: hopes to play along\nthe caretaker: thinks of the noise": "A shy singer: a beating heart.\nHer friend: nudges her.\nSomeone who sings badly: looks at the floor.\nA pianist: hopes to play along.\nThe caretaker: thinks of the noise."
+   }
+  },
+  "try-or-succeed": {
+   "title": "Try or succeed",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two verbs:\n{v}",
+   "say": "Which can the speaker do alone, and which needs something in the hearer?\nTry “She … but nothing happened in the other.” Which sounds wrong?\nCompare:\n{x}\nPut “I hereby” before each. Which works?\nFind two more pairs.\nA friend says “I tried to convince you, so you have to be convinced.” What do you answer?\nWrite two honest ways to make the effect more likely.",
+   "watch": [
+    {
+     "see": "If both verbs seem to work alone:",
+     "means": "The second one sounds like praise for the first.",
+     "next": "Ask the hearer: did it work?"
+    },
+    {
+     "see": "If “hereby” goes with neither:",
+     "means": "Not every act of speech has such a form.",
+     "next": "Use the other test."
+    },
+    {
+     "see": "If you find no more pairs:",
+     "means": "Start from the effect: calm, proud, curious.",
+     "next": "Ask which speaking goes before it."
+    },
+    {
+     "see": "If you write down a trick:",
+     "means": "A trick works only as long as the other does not see it.",
+     "next": "Ask: could I tell the other what I am doing?"
+    }
+   ],
+   "values": {
+    "“to argue” and “to convince”": "“To argue” and “to convince”.",
+    "“to threaten” and “to frighten”": "“To threaten” and “to frighten”.",
+    "“to explain” and “to make clear”": "“To explain” and “to make clear”.",
+    "“to comfort somebody with words” and “to say kind words”": "“To comfort somebody with words” and “to say kind words”."
+   }
+  }
+ },
+ "lines": {
+  "vrb": "Look at the verb in capitals. When does it apply? Tap one. Then tap the check mark.",
+  "vrb.d": "Warning, asking, promising: the speaker has done it, whatever the hearer does next.",
+  "vrb.e": "Convincing, frightening, cheering up: without the effect it was not done.",
+  "vrb.h": "Whispering, stammering, shouting: neither act nor effect.",
+  "vrb.r1": "They were warned even if they walked on.",
+  "vrb.r2": "Promised is promised, also if she does not believe it.",
+  "vrb.r3": "The order was given, whether they obeyed or not.",
+  "vrb.r4": "Invited, even if they do not come.",
+  "vrb.r5": "He has done it, also if she is still angry.",
+  "vrb.r6": "Asked, whether he knew it or not.",
+  "vrb.r7": "Advice is given, and he may ignore it.",
+  "vrb.r8": "Done with the words, even if the winner did not care.",
+  "vrb.r9": "Told, also if nobody believed him.",
+  "vrb.r10": "It was forbidden, whether they liked it or not.",
+  "vrb.r11": "Thanked, whatever the driver felt.",
+  "vrb.r12": "If they had not believed it, she would only have tried.",
+  "vrb.r13": "She has to have become calmer.",
+  "vrb.r14": "Without fear there is no frightening.",
+  "vrb.r15": "They had to feel better.",
+  "vrb.r16": "She had to catch fire.",
+  "vrb.r17": "The man had to be annoyed.",
+  "vrb.r18": "He had to do it in the end.",
+  "vrb.r19": "The winner had to be bored.",
+  "vrb.r20": "If they had known it, it would not be a surprise.",
+  "vrb.r21": "The impression arises in them.",
+  "vrb.r22": "The driver had to find it funny.",
+  "vrb.r23": "It says how loud she spoke.",
+  "vrb.r24": "It says how the words came out.",
+  "vrb.r25": "Loud, and nothing more is told.",
+  "vrb.r26": "It says that it was hard to hear.",
+  "vrb.r27": "The voice, not the effect.",
+  "vrb.r28": "It is about a sound.",
+  "vrb.r29": "It is about speed and pitch.",
+  "vrb.r30": "It says how fast she spoke.",
+  "vrb.r31": "Letter by letter: a way of saying it.",
+  "vrb.r32": "It says how it sounded.",
+  "vrb.r33": "The greeting aside, “croaked” is about the voice.",
+  "aim": "What became of the effect? Tap one. Then tap the check mark.",
+  "aim.h": "The speaker wanted it, and it happened.",
+  "aim.m": "The speaker wanted it, and it failed to happen.",
+  "aim.u": "Something happened that the speaker had not been after.",
+  "aim.r1": "Falling asleep was the aim.",
+  "aim.r2": "To take her mind off it was the aim.",
+  "aim.r3": "She got the courage that she was meant to get.",
+  "aim.r4": "They are to come, and they come.",
+  "aim.r5": "Curiosity was wanted, and there it is.",
+  "aim.r6": "Understanding was the goal.",
+  "aim.r7": "Laughing and stopping, as planned.",
+  "aim.r8": "She sings, as he had hoped.",
+  "aim.r9": "They are won for it.",
+  "aim.r10": "His anger is gone, as she had hoped.",
+  "aim.r11": "She wanted to spur him on, and it worked.",
+  "aim.r12": "Calm was wanted, and it did not come.",
+  "aim.r13": "He had hoped for laughter.",
+  "aim.r14": "Conviction was the aim.",
+  "aim.r15": "He was to be scared and is not.",
+  "aim.r16": "They were to go faster.",
+  "aim.r17": "No second plate.",
+  "aim.r18": "She was to come along.",
+  "aim.r19": "They were to feel like traveling.",
+  "aim.r20": "Courage did not come.",
+  "aim.r21": "He was to understand it and has not.",
+  "aim.r22": "The buying did not happen.",
+  "aim.r23": "She had wanted the time and nothing else.",
+  "aim.r24": "The guest had meant to answer, not to frighten.",
+  "aim.r25": "She was reading for her grandmother only.",
+  "aim.r26": "Nobody had planned that.",
+  "aim.r27": "He did not want to make her sad.",
+  "aim.r28": "He was not trying to be funny.",
+  "aim.r29": "The agent only answered a question. Nobody was to be scared.",
+  "aim.r30": "He did not know that anyone was listening.",
+  "aim.r31": "The patient was not meant to be scared.",
+  "aim.r32": "He only wanted to understand.",
+  "aim.r33": "He was reading about the weather."
+ }
+}

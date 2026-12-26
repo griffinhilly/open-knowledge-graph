@@ -1,0 +1,880 @@
+{
+ "topic": "mood-in-storytelling",
+ "learner": "self",
+ "understand": {
+  "idea": "mood is the feeling that a passage builds up in the reader",
+  "made": "by the words, the pictures, the length of the sentences, what is told and what is left out",
+  "event": "the event does not decide it: a funeral can be told warmly, a party uneasily",
+  "three": "keep three things apart: what a character feels, how the narrator speaks (tone), what the reader is made to feel (mood)",
+  "shift": "mood can turn; often one short sentence does it",
+  "readers": "readers differ, but the text gives reasons for one reading more than for another"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the mood of a passage"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "finds the words at which the mood turns"
+  },
+  "other": {
+   "claim": "produce",
+   "does": "tells one event in another mood"
+  },
+  "trap": {
+   "claim": "explain",
+   "does": "keeps mood apart from the event and from the feeling of a character"
+  }
+ },
+ "errors": {
+  "mood-event": {
+   "looks": "went by the event",
+   "suggests": "a funeral sounds sad and a party cheerful, whatever the words do",
+   "next": "read it again and look at how it is told"
+  },
+  "mood-figure": {
+   "looks": "took the feeling of a character for the mood",
+   "suggests": "he laughs, so it seems a cheerful passage",
+   "next": "ask: do we feel what he feels, or do we know more than he does?"
+  },
+  "turn-early": {
+   "looks": "stopped too early",
+   "suggests": "the words are strong, but the feeling is still the same as before",
+   "next": "name the feeling before these words and after them: is there a difference?"
+  },
+  "turn-late": {
+   "looks": "stopped too late",
+   "suggests": "the new feeling is clearest here, but it had already begun",
+   "next": "go back one sentence at a time until the old feeling is whole"
+  }
+ },
+ "jobs": {
+  "counterexample": "sad events in a light mood, happy events in an uneasy one, in the first game",
+  "find the error": "card which-word-spoils-it",
+  "new use": "card same-event-new-mood"
+ },
+ "left_out": {
+  "the narrator’s attitude": "tone-in-storytelling",
+  "the feeling of a place": "setting-atmosphere-mood-intro",
+  "waiting and suspense": "suspense-and-tension-basics"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/46 (Dickens, A Christmas Carol, opened)",
+  "https://www.gutenberg.org/ebooks/910 (London, White Fang, opened)",
+  "https://www.gutenberg.org/ebooks/35 (Wells, The Time Machine, opened)",
+  "https://www.gutenberg.org/ebooks/271 (Sewell, Black Beauty, opened)",
+  "all other passages are our own samples"
+ ],
+ "lines": {
+  "mood.i1": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i1.why": "A funeral, and yet the wrong music is just right.",
+  "mood.i2": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i2.why": "Tim is cheerful. We count the hats and look at the clock.",
+  "mood.i3": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i3.why": "The hand tells something that the smile hides.",
+  "mood.i4": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i4.why": "Short sentences can also be slow. The blanket makes it safe.",
+  "mood.i5": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i5.why": "One-word sentences leave no time to breathe.",
+  "mood.i6": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i6.why": "A defeat, but it is a sugar bowl, and the general is an ant.",
+  "mood.i7": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i7.why": "The drowned are far away. The popcorn is near.",
+  "mood.i8": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i8.why": "The owl claims courage. We see that it is small.",
+  "mood.i9": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i9.why": "He has won, and the one who matters is not there.",
+  "mood.i10": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i10.why": "A form and a cough make the terror small.",
+  "mood.i11": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i11.why": "Baking sounds like a feast. The stopping hands do not.",
+  "mood.i12": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i12.why": "Nothing is in a hurry here, not even a drop.",
+  "mood.i13": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i13.why": "The wish is kind. The key turns three times all the same.",
+  "mood.i14": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i14.why": "The result is bad and the evening is splendid.",
+  "mood.i15": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i15.why": "A yes sounds like joy. The drawer and “the other one” press it down.",
+  "mood.i16": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i16.why": "Step by step there is less.",
+  "mood.i17": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i17.why": "A crime, told like a dance.",
+  "mood.i18": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i18.why": "Wistful means sad and fond at the same time.",
+  "mood.i19": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i19.why": "Everybody laughs, and we see the one it is about. Being laughed at like that has to stop: tell a grown-up, and tell the next one if the first does not help.",
+  "mood.i20": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i20.why": "Even the duty lies down in the grass.",
+  "mood.i21": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i21.why": "The whisper shows how great it is for all of them.",
+  "mood.i22": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i22.why": "Said once, it calms. Said five times, it alarms.",
+  "mood.i23": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i23.why": "A feast day, but the words bite: cold, bleak, wheezing.",
+  "mood.i24": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i24.why": "One “and” follows the other, as if he could not get enough.",
+  "mood.i25": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i25.why": "A forest that frowns does not want us there.",
+  "mood.i26": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i26.why": "He lists all the sounds only to take them away.",
+  "mood.i27": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i27.why": "Pleasant, clear, shady: each word lets you rest.",
+  "mood.i28": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i28.why": "He hides the worry, and so we feel it.",
+  "mood.i29": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i29.why": "A machine without feelings, and we feel for it.",
+  "mood.i30": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i30.why": "So much is lost, and all eleven are there.",
+  "turn.i1": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i1.why": "Until then all is calm. Then something is wrong.",
+  "turn.i2": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i2.why": "The first kind thing of the day comes without a word.",
+  "turn.i3": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i3.why": "One word is enough to end the fun.",
+  "turn.i4": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i4.why": "Fear ends as soon as we see what it is.",
+  "turn.i5": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i5.why": "One still figure changes the picture.",
+  "turn.i6": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i6.why": "With the goose the defeat becomes funny.",
+  "turn.i7": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i7.why": "The doorway is no longer empty. The question makes it certain.",
+  "turn.i8": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i8.why": "The date ends the summer, and the full house with it.",
+  "turn.i9": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i9.why": "“Only” sets one thing against all the others.",
+  "turn.i10": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i10.why": "The voice stays dull. The words change all.",
+  "turn.i11": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i11.why": "Until then they had not noticed anything, and neither had we.",
+  "turn.i12": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i12.why": "Anger turns into respect, and the bench gets a meaning.",
+  "turn.i13": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i13.why": "The laugh comes in the middle of the danger.",
+  "turn.i14": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i14.why": "The number does not fit any more.",
+  "turn.i15": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i15.why": "A bitten spoon wakes us up. The fresh marks then frighten us.",
+  "turn.i16": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i16.why": "The first thing they share breaks the ice.",
+  "turn.i17": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i17.why": "With the stop the pretty snow becomes a trap.",
+  "turn.i18": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i18.why": "Up to here he shines. With the silence the dream is over.",
+  "turn.i19": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i19.why": "The leaves turn waiting strangers into company.",
+  "turn.i20": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i20.why": "With “kept” the joy of others begins to weigh.",
+  "turn.i21": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i21.why": "The first small noise breaks the spell.",
+  "turn.i22": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i22.why": "He asks for the name of a piece he has explained ten times. The boy has not understood it yet; we have.",
+  "turn.i23": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i23.why": "The hurry ends where the two are dancing.",
+  "turn.i24": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i24.why": "The little drawing is the first welcome.",
+  "turn.i25": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i25.why": "With the empty barrels the guests stop being guests.",
+  "turn.i26": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i26.why": "Help comes first, and the duck makes us smile.",
+  "turn.i27": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i27.why": "Away from the audience the praise is over. Nobody should have to go on playing with such pain: he may stop, and a grown-up has to help him now.",
+  "turn.i28": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i28.why": "Something bright and odd tears the gray open.",
+  "turn.i29": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i29.why": "The farewell is heavy until the old lock makes her laugh.",
+  "turn.i30": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i30.why": "He is no longer alone at the table. The sentence only says it aloud."
+ },
+ "tasks": [
+  {
+   "id": "what-mood-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mood",
+    "items": [
+     {
+      "id": "i1",
+      "show": "At the funeral of Uncle Leo the band got the wrong sheets and played the polka. Nobody stopped them. By the second verse his widow was tapping her foot.",
+      "a": "warm, with a smile",
+      "no": {
+       "gloomy and very heavy": "mood-event",
+       "angry and bitter": "mood-event"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Best birthday ever!” cried Tim. He had laid out ten paper hats. It was half past five. The cake had been ready since three.",
+      "a": "sad",
+      "no": {
+       "merry and wild": "mood-figure",
+       "proud and solemn": "mood-event"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bride smiled into every camera. Under the table her hand opened and closed, opened and closed.",
+      "a": "uneasy",
+      "no": {
+       "radiant": "mood-event",
+       "sleepy": "mood-event"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Snow. Then more snow. Then the sound of nothing, all the way to the hills. She pulled the blanket up and listened to it.",
+      "a": "calm and hushed",
+      "no": {
+       "tense and angry": "mood-event",
+       "loud and jolly": "mood-event"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "He ran. Left. Left again. A gate, shut. The other way, then. Steps. Whose?",
+      "a": "breathless",
+      "no": {
+       "slow and dreamy": "mood-event",
+       "solemn": "mood-event"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The army of the ants had lost the sugar bowl. Their general declared it a victory and ordered a parade.",
+      "a": "comic, mock-serious",
+      "no": {
+       "tragic": "mood-event",
+       "frightening": "mood-event"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Grandpa told the story of the shipwreck again, with all the drowned, and we ate popcorn and corrected him.",
+      "a": "cozy",
+      "no": {
+       "horrifying": "mood-event",
+       "mournful": "mood-event"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I am not afraid,” sang the little owl, louder and louder, and it moved a little closer to the trunk.",
+      "a": "tender and warm",
+      "no": {
+       "fearless": "mood-figure",
+       "cruel": "mood-event"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The winner stood on the top step. The flag went up, the wind took the anthem away, and he looked for one face in the crowd and did not find it.",
+      "a": "lonely",
+      "no": {
+       "triumphant": "mood-event",
+       "playful": "mood-event"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The dragon had burned down four villages. On the form, under “reason for visit,” it wrote: Cough.",
+      "a": "absurd and funny",
+      "no": {
+       "grim and dark": "mood-event",
+       "solemn and holy": "mood-event"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "All day the old women had been baking. Nobody said for whom. When a car slowed down in the street, all hands stopped.",
+      "a": "full of worry",
+      "no": {
+       "festive": "mood-event",
+       "bored": "mood-figure"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The rain had stopped. Each leaf let go of its last drop when it was ready, and no sooner.",
+      "a": "peaceful",
+      "no": {
+       "restless": "mood-event",
+       "menacing": "mood-event"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He was the kindest guard in the prison. He knocked, he wished them sweet dreams, and he turned the key three times.",
+      "a": "chilly",
+      "no": {
+       "friendly and light": "mood-figure",
+       "wild and merry": "mood-event"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Our team lost nine to nothing. On the way home we sang the song for winners, all the verses, and the bus driver honked in time.",
+      "a": "in high spirits",
+      "no": {
+       "downcast and ashamed": "mood-event",
+       "spooky": "mood-event"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The letter said yes. She read it on the stairs, once, and put it in the drawer with the other one.",
+      "a": "subdued",
+      "no": {
+       "jubilant": "mood-event",
+       "hilarious": "mood-event"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the first week the visitors brought flowers. In the second they brought advice. In the third the chair stayed empty.",
+      "a": "bleak",
+      "no": {
+       "cozy": "mood-event",
+       "suspenseful": "mood-event"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The thief bowed to the portrait, begged its pardon, and took the frame as well.",
+      "a": "light and witty",
+      "no": {
+       "brutal": "mood-event",
+       "tearful": "mood-figure"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Grandmother’s kitchen was gone. But when the wind came from the south, the new people said, the hall still smelled of cinnamon.",
+      "a": "wistful",
+      "no": {
+       "furious": "mood-event",
+       "panicky": "mood-event"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The whole class laughed. The teacher laughed. Ben laughed too, a second after the others, and looked at his shoes.",
+      "a": "painful",
+      "no": {
+       "hilarious": "mood-figure",
+       "dreamy": "mood-event"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The clouds went by like slow cows. Somebody ought to have fetched the hay. Nobody did.",
+      "a": "lazy",
+      "no": {
+       "alarming": "mood-event",
+       "solemn": "mood-event"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The baby was born at four in the morning. The whole house was awake, and nobody dared to speak above a whisper.",
+      "a": "full of awe",
+      "no": {
+       "miserable": "mood-event",
+       "ridiculous": "mood-event"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“All is well,” said the captain for the fifth time that hour.",
+      "a": "ominous",
+      "no": {
+       "reassuring": "mood-figure",
+       "tender": "mood-event"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Dickens: “It was cold, bleak, biting weather: foggy withal: and he could hear the people in the court outside, go wheezing up and down, beating their hands upon their breasts.” It is Christmas Eve.",
+      "a": "harsh and biting",
+      "no": {
+       "festive": "mood-event",
+       "playful": "mood-event"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dickens, near the end: Scrooge “patted children on the head, and questioned beggars, and looked down into the kitchens of houses, and up to the windows, and found that everything could yield him pleasure.”",
+      "a": "joyful",
+      "no": {
+       "spooky": "mood-event",
+       "bitter": "mood-event"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Jack London: “Dark spruce forest frowned on either side the frozen waterway.”",
+      "a": "hostile",
+      "no": {
+       "cheerful": "mood-event",
+       "homely": "mood-event"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "H. G. Wells: “All the sounds of man, the bleating of sheep, the cries of birds, the hum of insects, the stir that makes the background of our lives — all that was over.”",
+      "a": "desolate",
+      "no": {
+       "bustling": "mood-event",
+       "teasing": "mood-event"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Anna Sewell: “The first place that I can well remember was a large pleasant meadow with a pond of clear water in it. Some shady trees leaned over it.”",
+      "a": "calm and serene",
+      "no": {
+       "threatening": "mood-event",
+       "sarcastic": "mood-event"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "He counted the money twice, then a third time, very quietly, so that the children would not hear that it did not take long.",
+      "a": "anxious",
+      "no": {
+       "comical": "mood-event",
+       "proud": "mood-figure"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The robot had been told to switch itself off at midnight. At eleven it watered the plants. At ten to twelve it watered them again.",
+      "a": "touching",
+      "no": {
+       "mechanical and cold": "mood-figure",
+       "hilarious": "mood-event"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The storm took the roof, the fence and the hen house. At breakfast the hens sat in the kitchen, all eleven, in a row, like guests.",
+      "a": "relieved",
+      "no": {
+       "desperate": "mood-event",
+       "sinister": "mood-event"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-it-turn",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The lake was as smooth as a plate. Ducks drew lines on it. The third duck went under and did not come up. Its line stood on the water for a while.",
+      "a": "did not come up",
+      "no": {
+       "as smooth as a plate": "turn-early",
+       "for a while": "turn-late"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Everything had gone wrong: the bus, the shoe, the rain. She sat down on the curb. Somebody held an umbrella over her and said nothing. They walked on together.",
+      "a": "held an umbrella over her",
+      "no": {
+       "She sat down on the curb": "turn-early",
+       "walked on together": "turn-late"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "They sang so loudly that the glasses rang. Dad did the voice of the bear. Then the phone rang, and Mom said only, “When?” Nobody finished the verse.",
+      "a": "said only, “When?”",
+      "no": {
+       "Dad did the voice of the bear": "turn-early",
+       "finished the verse": "turn-late"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The corridor was endless. The lamp flickered. Behind the last door something scratched. It was a hedgehog in a hat box. It sneezed.",
+      "a": "a hedgehog in a hat box",
+      "no": {
+       "something scratched": "turn-early",
+       "It sneezed": "turn-late"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The parade was a success. Drums, flags, children on shoulders. One boy did not wave. He was counting the soldiers, and he counted again.",
+      "a": "did not wave",
+      "no": {
+       "children on shoulders": "turn-early",
+       "he counted again": "turn-late"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The knight lay in the mud. His horse was gone, his sword was broken. A goose looked at him. It sat down on his chest as if he had been made for that.",
+      "a": "A goose looked at him",
+      "no": {
+       "His horse was gone, his sword was broken": "turn-early",
+       "made for that": "turn-late"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Nobody had come to the exhibition. The cheese grew warm. The painter took his coat. In the doorway stood a little girl, who asked, “Is the blue one for sale?”",
+      "a": "In the doorway",
+      "no": {
+       "took his coat": "turn-early",
+       "for sale": "turn-late"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "All summer the house had been full. Towels hung on every branch. On the first of September she found one sock under the bed. She washed it and hung it up alone.",
+      "a": "On the first of September",
+      "no": {
+       "Towels hung on every branch": "turn-early",
+       "hung it up alone": "turn-late"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The soup was good, the fire was good, and the stranger told good stories. Only the cat would not come down from the shelf. The stranger noticed it too.",
+      "a": "Only the cat",
+      "no": {
+       "told good stories": "turn-early",
+       "noticed it too": "turn-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The judge read for an hour. Names, dates, paragraphs. Marta looked at the floor. “Free to go,” he read, in the same voice, and turned the page.",
+      "a": "“Free to go”",
+      "no": {
+       "looked at the floor": "turn-early",
+       "turned the page": "turn-late"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "It was the best day of the vacation. They built a dam and drowned an army of sticks. When they looked up, the beach was empty. All the towels were gone.",
+      "a": "When they looked up",
+      "no": {
+       "built a dam and drowned an army of sticks": "turn-early",
+       "All the towels were gone": "turn-late"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The old man shouted at the pigeons, at the children, at the bus. He shouted at the empty bench. Then he took off his hat to it. “Good morning, Ruth,” he said.",
+      "a": "took off his hat to it",
+      "no": {
+       "at the empty bench": "turn-early",
+       "“Good morning, Ruth”": "turn-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Black sky, black water. The boat had no more oars. One of them began to laugh, because they had saved the cake. They ate it with their hands.",
+      "a": "began to laugh",
+      "no": {
+       "had no more oars": "turn-early",
+       "with their hands": "turn-late"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The twins whispered all night, giggling, making plans. In the morning only one bed had been slept in. The window was open.",
+      "a": "only one bed",
+      "no": {
+       "making plans": "turn-early",
+       "The window was open": "turn-late"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The museum was so dull that even the guard yawned. Room after room of spoons. In the last case lay one with a bite taken out of it. The bite marks were fresh.",
+      "a": "a bite taken out of it",
+      "no": {
+       "the guard yawned": "turn-early",
+       "The bite marks were fresh": "turn-late"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The two of them had not spoken for years. They sat at both ends of the sofa. The movie was bad. At the same moment both said, “Oh, please!” They looked at each other.",
+      "a": "At the same moment",
+      "no": {
+       "They sat at both ends of the sofa": "turn-early",
+       "looked at each other": "turn-late"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "How lovely the snow looked from the train! Fields, a church, a fox. The train slowed down between two fields and stopped. The light went out, then the heating.",
+      "a": "slowed down",
+      "no": {
+       "a church, a fox": "turn-early",
+       "then the heating": "turn-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "He practiced his speech in the mirror. He was brilliant. He was witty. He stood before the hall and opened his mouth. A long, long silence came out. Someone coughed.",
+      "a": "A long, long silence",
+      "no": {
+       "He was witty": "turn-early",
+       "Someone coughed": "turn-late"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The hospital smelled of floor polish and fear. Number 48. Number 49. A toddler gave each waiting person a leaf from the plant. People began to talk.",
+      "a": "gave each waiting person a leaf",
+      "no": {
+       "smelled of floor polish and fear": "turn-early",
+       "People began to talk": "turn-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "They had won the lottery! They danced on the sofa. They called everyone. Everyone called back. Everyone kept calling back. By Friday they had pulled out the plug.",
+      "a": "kept calling back",
+      "no": {
+       "danced on the sofa": "turn-early",
+       "pulled out the plug": "turn-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The forest was silent, and it was a bad silence. Not a leaf moved. Then a woodpecker began, badly out of time, and another answered. Morning was allowed to come.",
+      "a": "a woodpecker began",
+      "no": {
+       "Not a leaf moved": "turn-early",
+       "allowed to come": "turn-late"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Grandfather explained chess for the tenth time, slowly, piece by piece. He held up the king. “What is this one called?” he asked. The boy waited for the joke.",
+      "a": "“What is this one called?”",
+      "no": {
+       "piece by piece": "turn-early",
+       "waited for the joke": "turn-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Everyone was running, shouting, dragging bags. The ferry blew its horn. In the middle of the pier an old couple were dancing. People began to walk around them on tiptoe.",
+      "a": "an old couple were dancing",
+      "no": {
+       "The ferry blew its horn": "turn-early",
+       "walk around them on tiptoe": "turn-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The new school was huge and gray. Nobody looked up. She found her locker. Someone had drawn a tiny door on it, with a tiny doorbell. She pressed it.",
+      "a": "a tiny door on it",
+      "no": {
+       "Nobody looked up": "turn-early",
+       "She pressed it": "turn-late"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The feast lasted three days. On the fourth the guests began to look into the empty barrels. On the fifth they looked at the host.",
+      "a": "On the fourth",
+      "no": {
+       "lasted three days": "turn-early",
+       "looked at the host": "turn-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The exam was hard, the room was hot, the pen gave up. In the row in front a hand slid a new pen backward across the desk. It had a rubber duck on it.",
+      "a": "slid a new pen backward",
+      "no": {
+       "the pen gave up": "turn-early",
+       "a rubber duck on it": "turn-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "What a clever child, they all said. He plays so well! What a memory! He bowed. Offstage he took off the shoes. They were full of blood.",
+      "a": "Offstage",
+      "no": {
+       "What a memory!": "turn-early",
+       "full of blood": "turn-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "It was a day like porridge. The clock had porridge in it. At ten past three a yellow glove flew past the fourth-floor window. A second one followed.",
+      "a": "a yellow glove flew past",
+      "no": {
+       "porridge in it": "turn-early",
+       "A second one followed": "turn-late"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "She closed the diary, the drawer, the shutters. She closed the door of the house she was born in. The key would not turn. She laughed out loud. It never had.",
+      "a": "She laughed out loud",
+      "no": {
+       "the house she was born in": "turn-early",
+       "It never had": "turn-late"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "He was the last one at the table, chewing, chewing. The others were already outside. Aunt Mo sat down across from him with a second plate. “I am slow, too,” she said.",
+      "a": "sat down across from him",
+      "no": {
+       "were already outside": "turn-early",
+       "“I am slow, too”": "turn-late"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-event-new-mood",
+   "can": "other",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "A boy comes home late. The light in the kitchen is on.",
+      "a": "cozy",
+      "b": "uneasy",
+      "c": "comic"
+     },
+     {
+      "e": "A box with no name on it is delivered.",
+      "a": "excited",
+      "b": "threatening",
+      "c": "sad"
+     },
+     {
+      "e": "Two people carry a piano down the stairs.",
+      "a": "comic",
+      "b": "solemn",
+      "c": "tense"
+     },
+     {
+      "e": "At the end of the party somebody sweeps the floor.",
+      "a": "peaceful",
+      "b": "lonely",
+      "c": "high-spirited"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the event: {e} | the moods: {a}, {b}, {c}",
+   "ask": "write the event in four sentences, in the first mood | write it again in the second, then in the third; the event stays the same, nothing new happens | use a different tool each time: other words, longer or shorter sentences, a sound, something left out | do not name the mood in the text | mark in each version the two words that do most",
+   "watch": [
+    {
+     "see": "something new happens in the second version, such as an accident",
+     "means": "then the event makes the mood, and you do not learn to do it",
+     "next": "go back to the same event and change only the telling"
+    },
+    {
+     "see": "all three have the same sentence length",
+     "means": "rhythm is the tool you have not used yet",
+     "next": "cut one version into short pieces and let another run on"
+    },
+    {
+     "see": "somebody names a mood you did not plan",
+     "means": "readers bring something of their own",
+     "next": "ask which word led them there, and decide whether to keep it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-word-spoils-it",
+   "can": "trap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "uneasy",
+      "x": "The garden gate stood open. It had been shut at eight. On the path lay a glove, still warm, and a super funny garden gnome grinned at the moon.",
+      "k": "“super funny” tells us to laugh; “a garden gnome grinned at the moon” alone would keep the mood",
+      "c": "“There is a party in the text, so the mood is cheerful.”",
+      "a": "the event does not decide; count the hats, the clock, the empty chairs"
+     },
+     {
+      "m": "peaceful",
+      "x": "The oars rested. The boat turned a little, thought about it and turned back. Water slapped violently against the wood. Somewhere a cow said what cows say.",
+      "k": "“slapped violently” is a blow; “tapped against the wood” would keep the calm",
+      "c": "“The hero is happy, so the mood is happy.”",
+      "a": "perhaps we know something that he does not; then we are worried while he sings"
+     },
+     {
+      "m": "solemn",
+      "x": "One by one they laid a stone on the grave. Nobody spoke. The oldest took the longest. It was, like, really sad. The bell began when the last stone lay still.",
+      "k": "“It was, like, really sad” names the feeling and falls out of the tone; without it the scene is stronger",
+      "c": "“Mood is a matter of taste, so any answer is right.”",
+      "a": "readers differ, but each has to show the words; for some answers there are none"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the mood is to be {m}: {x}",
+   "ask": "find the words that spoil the mood | compare: {k} | write the passage with your mended line | now a claim about mood: {c} | what is wrong with it? answer in two sentences | compare: {a}",
+   "watch": [
+    {
+     "see": "you wanted to cut the cow or the gnome",
+     "means": "odd things can fit a mood",
+     "next": "ask whether the thing breaks the mood, or only the word beside it"
+    },
+    {
+     "see": "you gave a rule, such as “short sentences are tense”",
+     "means": "often, but short sentences can be calm as well",
+     "next": "find a passage that breaks your rule"
+    },
+    {
+     "see": "you showed the words for each answer",
+     "means": "that is how one argues about mood",
+     "next": "try to defend a second mood for the same passage"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

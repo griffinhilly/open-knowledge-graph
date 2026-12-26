@@ -1,0 +1,210 @@
+{
+ "title": "Tangent lines to circles",
+ "intro": "You are learning about lines that touch a circle at exactly one point.",
+ "errors": {
+  "compares-with-the-wrong-length": {
+   "means": "You compared the distance with a wrong length. It is the radius that counts.",
+   "next": "Write down the radius first."
+  },
+  "subtracts-the-radius-only": {
+   "means": "You took the way to the edge for the tangent segment.",
+   "next": "Draw the right angle and use the Pythagorean theorem."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "turns-the-theorem-round": {
+   "means": "You swapped a sentence with its converse, the one with its two parts exchanged.",
+   "next": "Say what is given and what is to be shown."
+  },
+  "thinks-a-tangent-goes-through-the-center": {
+   "means": "A tangent touches the circle once and stays outside.",
+   "next": "Ask how far the line is from the center."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "doubles-instead": {
+   "means": "You doubled the angle at P.",
+   "next": "The angle at P and the angle between the two radii add up to 180°."
+  },
+  "leaves-one-out": {
+   "means": "Something was left out of the count.",
+   "next": "List each line or angle before you answer. A right angle counts too."
+  },
+  "adds-without-squaring": {
+   "means": "You compared the sides themselves, not their squares.",
+   "next": "Square all three sides first. It is the squares that must add up."
+  }
+ },
+ "tasks": {
+  "at-the-touching-point": {
+   "title": "At the touching point",
+   "about": "This checks that you can use the right angle at the touching point."
+  },
+  "cut-touch-or-miss": {
+   "title": "Cut, touch or miss",
+   "about": "This checks how many points a line and a circle share."
+  },
+  "from-a-point-outside": {
+   "title": "From a point outside",
+   "about": "This checks that you can use tangent segments, the converse and find slips."
+  },
+  "two-tangents-with-a-compass": {
+   "title": "Two tangents with a compass",
+   "materials": "paper, a compass, a ruler, a sheet corner or a set square, a pencil",
+   "setup": "Draw a circle with center O and radius {r} cm near one side of the sheet. Mark P {d} cm from O.",
+   "say": "1. By eye, draw a line from P that just touches the circle.\n2. Mark the middle of OP, {m} cm from O. Draw a circle around it through O and P. It crosses at A and B.\n3. Draw PA and PB. Test the angles at A and B with a sheet corner.\n4. Measure PA and PB. Calculate √({d}² − {r}²). Check: {t} cm.\n5. Why is the angle at A 90°? Think of OP as a diameter.\n6. Why is PA a tangent, and why is PA = PB?",
+   "watch": [
+    {
+     "see": "If the second circle does not go through O:",
+     "means": "Its center is not the middle of OP.",
+     "next": "Measure both halves."
+    },
+    {
+     "see": "If you only measured the angle at A:",
+     "means": "An angle on a circle over a diameter is always 90°.",
+     "next": "Name the circle and the diameter."
+    },
+    {
+     "see": "If you mixed up theorem and converse:",
+     "means": "Here the right angle comes first, and then the tangent follows.",
+     "next": "Say what you knew before you drew PA."
+    },
+    {
+     "see": "If PA and PB are equal and you named all reasons:",
+     "means": "You used three theorems in one drawing.",
+     "next": "Say what happens when P comes closer to the circle."
+    }
+   ],
+   "safety": "A compass has a sharp point, so close it when you finish."
+  }
+ },
+ "lines": {
+  "cut": "How many points do the line and the circle have in common? Tap one. Then tap the check mark.",
+  "cut.two": "The line is closer to the center than one radius, so it cuts the circle.",
+  "cut.one": "The line is exactly one radius away from the center, so it touches the circle.",
+  "cut.none": "The line is farther from the center than one radius, so it misses the circle.",
+  "cut.w2": "The radius is 6 cm, and 5 is less than 6.",
+  "cut.w3": "The distance from the center is 0.",
+  "cut.w4": "Both ends of the chord lie on the circle.",
+  "cut.w6": "The radius is 4.5 cm.",
+  "cut.w7": "The line is 3 above the center.",
+  "cut.w8": "The line is 2 to the right of the center.",
+  "cut.w9": "It must come out of the circle on both sides.",
+  "cut.w10": "Only 90° gives a tangent. A slanted line runs into the circle.",
+  "cut.w12": "The radius is 6 cm.",
+  "cut.w13": "This is the converse: the nearest point of the line is one radius away.",
+  "cut.w14": "The side is half the width of the square away from the center.",
+  "cut.w16": "The radius is 4.5 cm.",
+  "cut.w17": "The line is 5 above the center.",
+  "cut.w18": "The line is 3 to the right of the center.",
+  "cut.w19": "The wheel touches the ground at its lowest point.",
+  "cut.w20": "The line is 4 below the center.",
+  "cut.w22": "The radius is 6 cm, not 12.",
+  "cut.w23": "Then all its other points are outside too.",
+  "cut.w25": "The radius is 4.5 cm.",
+  "cut.w26": "The line is 6 below the center.",
+  "cut.w27": "The line is 4 to the right of the center.",
+  "cut.w29": "The radius is 3.5 cm.",
+  "cut.w30": "The line is 4 below the center.",
+  "tan.i1": "How long is a tangent segment from P to the circle? Tap one. Then tap the check mark.",
+  "tan.i1.why": "The radius meets the tangent at 90°, so 169 − 25 = 144.",
+  "tan.i2": "How far is P from the nearest point of the circle? Tap one. Then tap the check mark.",
+  "tan.i2.why": "The nearest point lies toward the center, so it is 13 − 5 = 8 cm away.",
+  "tan.i3": "How far is P from the center? Tap one. Then tap the check mark.",
+  "tan.i3.why": "The squares give 225 + 64 = 289 = 17².",
+  "tan.i4": "How long is the radius? Tap one. Then tap the check mark.",
+  "tan.i4.why": "The squares give 100 − 36 = 64.",
+  "tan.i5": "What is x? Tap one. Then tap the check mark.",
+  "tan.i5.why": "The two segments are equally long, so 3x + 1 = 16.",
+  "tan.i6": "How long is each? Tap one. Then tap the check mark.",
+  "tan.i6.why": "2x + 3 = 4x − 7 gives x = 5, and 2 × 5 + 3 = 13.",
+  "tan.i7": "How large is the central angle AOB? Tap one. Then tap the check mark.",
+  "tan.i7.why": "In PAOB two angles are 90°. The other two make 180°.",
+  "tan.i8": "What is special about triangle PAB? Tap one. Then tap the check mark.",
+  "tan.i8.why": "PA = PB, so the other two angles are equal: 60° each.",
+  "tan.i9": "Which is longer, OA or OB? Tap one. Then tap the check mark.",
+  "tan.i9.why": "B lies outside the circle, so OB is longer than a radius.",
+  "tan.i10": "Which point of the line is nearest to the center? Tap one. Then tap the check mark.",
+  "tan.i10.why": "All other points lie outside, so they are farther away.",
+  "tan.i11": "Which sentence says that OA stands at 90° to it? Tap one. Then tap the check mark.",
+  "tan.i11.why": "You know that it is a tangent, and you want the angle.",
+  "tan.i12": "Which sentence says that the line is a tangent? Tap one. Then tap the check mark.",
+  "tan.i12.why": "You know the angle, and you want to know that it is a tangent.",
+  "tan.i13": "Is the line AB a tangent? Tap one. Then tap the check mark.",
+  "tan.i13.why": "The sides show a right angle at A. Then the converse for tangents is used.",
+  "tan.i14": "Is the line AB a tangent? Tap one. Then tap the check mark.",
+  "tan.i14.why": "Without a right angle at A the line runs into the circle.",
+  "tan.i15": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i15.why": "Every line through an inside point cuts the circle twice.",
+  "tan.i16": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i16.why": "Only one line there makes 90° with the radius.",
+  "tan.i17": "How many tangents go through this point? Tap one. Then tap the check mark.",
+  "tan.i17.why": "One on each side of the way to the center.",
+  "tan.i18": "How far is it around the triangle? Tap one. Then tap the check mark.",
+  "tan.i18.why": "Each length is there twice, so it is 2 × (4 + 5 + 6).",
+  "tan.i19": "How long is DA? Tap one. Then tap the check mark.",
+  "tan.i19.why": "Equal tangent segments give AB + CD = BC + DA, so 17 = 9 + 8.",
+  "tan.i20": "What are the tangents to each other? Tap one. Then tap the check mark.",
+  "tan.i20.why": "Both make 90° with the same diameter.",
+  "tan.i21": "Your view just touches the Earth. How far away is that point, roughly? Tap one. Then tap the check mark.",
+  "tan.i21.why": "√(6,400.05² − 6,400²) is about 25.3 km. The view is a tangent.",
+  "tan.i22": "What is the straight part of the belt for each wheel? Tap one. Then tap the check mark.",
+  "tan.i22.why": "It leaves each wheel at one point and does not cut in.",
+  "tan.i23": "Can it be a tangent? Tap one. Then tap the check mark.",
+  "tan.i23.why": "Its distance from the center is 0, not one radius.",
+  "tan.i24": "How long is the chord? Tap one. Then tap the check mark.",
+  "tan.i24.why": "Half of it is √(169 − 25) = 12.",
+  "tan.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i25.why": "OP is the hypotenuse, so subtract: PA = 8.",
+  "tan.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i26.why": "The way over A has a corner of 90°. PO = √(144 + 25) = 13.",
+  "tan.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tan.i27.why": "The angle at O is 180 − 90 − 35 = 55°.",
+  "tan.i28": "What is true? Tap one. Then tap the check mark.",
+  "tan.i28.why": "OA and OB are radii, OP is shared, and the tangents give the right angles.",
+  "tan.i29": "What does this give for a tangent at A? Tap one. Then tap the check mark.",
+  "tan.i29.why": "A is the only point of the line on the circle. All others are farther from O.",
+  "tan.i30": "What is true? Tap one. Then tap the check mark.",
+  "tan.i30.why": "Three drawings are examples, and a protractor is not exact."
+ }
+}

@@ -22,30 +22,38 @@ status: validated
 # Molecules and Reading Chemical Formulas
 
 ## Core Idea
-A molecule is a group of two or more atoms bonded together. A chemical formula uses element symbols and subscript numbers to show exactly which atoms are in a molecule and how many of each. In H2O, the H stands for hydrogen, the O stands for oxygen, the subscript 2 means there are two hydrogen atoms, and the absence of a subscript after O means there is one oxygen atom. Learning to read chemical formulas is like learning to read words — it lets you understand what substances are made of.
+A molecule is two or more atoms held together. Its formula says which atoms it has and how many, so H₂O is two hydrogens and one oxygen. A small number belongs to the symbol just before it, and no number means one. A molecule can be one element, such as O₂, or a compound, such as H₂O. Salt, NaCl, has no molecules, so its formula only gives a ratio.
 
 ## How It's Best Learned
-Practice reading formulas with physical or digital models. Start with simple, familiar molecules — H2O (water), CO2 (carbon dioxide), NaCl (table salt), O2 (oxygen gas) — and count the atoms of each element. Then try slightly more complex ones like C6H12O6 (glucose).
+1. Cut out paper circles and write H, O, C or N on each.
+2. Lay models of H₂O, CO₂, NH₃ and CH₄ on the table.
+3. Write each formula from its model. Then start from a formula and lay the model.
+4. Count all the atoms in a formula. For C₂H₆O you get 2 + 6 + 1 = 9.
+5. Put a big number in front. The formula 3 H₂O stands for three molecules, which hold 9 atoms.
+
+If you get stuck, say a silent 1 behind every symbol that has no number. Then add the numbers one element at a time and tick each circle as you count it.
 
 ## Common Misconceptions
-- A subscript applies only to the element immediately before it — in H2O, the 2 belongs to hydrogen, not to oxygen.
-- Not all molecules are compounds — O2 is a molecule but not a compound because it contains only one element.
-- Chemical formulas show the ratio of atoms, not the physical arrangement — H2O tells you the count but not the shape of the molecule.
-- The subscript "1" is never written — if no subscript appears after a symbol, it means there is exactly one atom of that element.
+- “In CO₂ the 2 belongs to carbon.” It belongs to the symbol before it, which is oxygen.
+- “Every molecule is a compound.” O₂ is made of one element.
+- “Every formula stands for a molecule.” NaCl and SiO₂ are grids, and the formula is a ratio.
+- “No number means none.” It means one.
+- “2 O is the same as O₂.” One is two single atoms, the other a joined pair.
+- “The formula shows the shape.” It only counts.
 
 ## Questions
 
 ```yaml
-- question: "How many total atoms are in one molecule of glucose, C6H12O6?"
+- question: "How many atoms are in one molecule of C₃H₈O?"
   type: multiple-choice
-  options: ["6", "12", "18", "24"]
+  options: ["3", "8", "11", "12"]
   answer: 3
-  explanation: "Count each element's subscript: 6 carbon atoms + 12 hydrogen atoms + 6 oxygen atoms = 24 total atoms per glucose molecule."
+  explanation: "3 + 8 + 1 = 12. The oxygen has no number, and that means one, not none. The answer 11 leaves it out."
 
-- question: "In the formula CO2, the subscript 2 means there are two carbon atoms."
+- question: "2 O₂ and O₄ mean the same."
   type: true-false
   answer: false
-  explanation: "The subscript 2 in CO2 applies to the oxygen, not the carbon. The formula means one carbon atom bonded to two oxygen atoms. Carbon has no subscript, which means there is exactly one carbon atom."
+  explanation: "2 O₂ means two separate molecules with two atoms each. O₄ would be one molecule of four joined atoms."
 
 - question: "Write the number of each type of atom in a molecule of ammonia, NH3."
   type: short-answer
@@ -54,12 +62,28 @@ Practice reading formulas with physical or digital models. Start with simple, fa
 ```
 
 ## Explainer
-You know that elements are made of single types of atoms and that compounds combine different types of atoms with chemical bonds. The next step is learning how chemists write down what is in a molecule using a **chemical formula** — a compact notation built from element symbols and numbers.
+A chemical formula is like a parts list. The symbols say which atoms there are. A small number behind a symbol says how many of that atom. A symbol that stands alone means one. A molecule is a group of atoms held together, and its formula lists them.
 
-A **molecule** is a group of two or more atoms held together by chemical bonds. Some molecules are simple: an oxygen molecule (O2) is just two oxygen atoms bonded together. Others are more complex: a glucose molecule (C6H12O6) contains 6 carbon atoms, 12 hydrogen atoms, and 6 oxygen atoms, for a total of 24 atoms bonded into one structure. Whether simple or complex, every molecule can be described by its chemical formula.
+How many atoms are in “3 C₂H₆O”?
 
-Reading a chemical formula is straightforward once you know the rules. Each **element symbol** tells you which element is present. The small number written slightly below and to the right of a symbol is called a **subscript**, and it tells you how many atoms of that element are in one molecule. If there is no subscript, the count is one. In **H2O**: H has a subscript of 2 (two hydrogen atoms), and O has no subscript (one oxygen atom). In **CO2**: C has no subscript (one carbon), and O has a subscript of 2 (two oxygens). The subscript always belongs to the element immediately before it — never to the element after it.
+Step 1: Carbon has a small 2, so there are 2.
 
-It is worth noting that not every molecule is a compound. **O2** (oxygen gas) is a molecule because it has two bonded atoms, but it is not a compound because both atoms are the same element. **H2O** (water) is both a molecule and a compound because it contains atoms of two different elements bonded together. This distinction can be confusing at first, but the rule is simple: a compound must involve more than one element.
+Step 2: Hydrogen has a small 6, so there are 6.
 
-Chemical formulas are the foundation of the language of chemistry. Once you can read a formula, you can determine what elements make up a substance, how many atoms of each are present, and even begin to calculate ratios and proportions. Think of formulas as recipes — they tell you the exact ingredients and quantities in every molecule. As you advance, you will use formulas to write chemical equations, calculate masses, and predict the outcomes of reactions.
+Step 3: Oxygen has no number, so there is 1.
+
+Step 4: Add them: “2 + 6 + 1 = 9” atoms in one molecule.
+
+Step 5: The big 3 in front means three molecules. That makes 27 atoms.
+
+Names can count too: “di” means two, “tri” three and “tetra” four. So carbon dioxide has two oxygens.
+
+The big number counts whole molecules. The small number counts atoms inside one molecule.
+
+A small number belongs to the symbol just before it. In “CO₂” the 2 belongs to the oxygen, so there is one carbon atom and two oxygen atoms. A drawing that reads “C–C–O” would be wrong.
+
+A molecule can be made of one element. Oxygen gas, “O₂”, is a molecule but no compound. A compound needs two or more kinds of atoms. Water, “H₂O”, is both a molecule and a compound.
+
+Some things have no molecules at all. Helium comes as single atoms. The copper in a wire is a grid of atoms. Table salt is a grid of ions, which are atoms with a charge. For salt, the formula “NaCl” only says that there is one sodium for each chlorine.
+
+A formula also leaves something out. It does not say how the atoms are joined. “C₂H₆O” can be the alcohol in hand gel. It can also be a gas used in spray cans. Both have the same count of atoms, but the atoms are linked in a different order. So they are two different substances.

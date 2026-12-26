@@ -1,0 +1,1224 @@
+{
+ "topic": "transposition-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "transposing: every note moves by the same number of half steps in the same direction",
+  "keep": "the distances between the notes stay; so the tune stays the same tune",
+  "half": "half steps go C, C♯, D, D♯, E, F, F♯, G, G♯, A, A♯, B, and then C again; there is none between E and F or between B and C",
+  "sharp": "moving letters alone is not enough; sharps and flats keep the distances right",
+  "why": "to fit a voice or an instrument; to lift the last verse",
+  "inst": "some instruments are written higher than they sound; that is a custom which keeps the fingering the same across sizes",
+  "voice": "a voice has a lowest and a highest comfortable note; the song has to fit in between"
+ },
+ "can": {
+  "inst": {
+   "claim": "transfer",
+   "does": "works out what a transposing instrument sounds"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds the note that was moved by another distance"
+  },
+  "voice": {
+   "claim": "transfer",
+   "does": "chooses a move that fits a voice"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two notes is a half step higher"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "transposes a tune with a sliding strip"
+  }
+ },
+ "errors": {
+  "moves-the-wrong-way": {
+   "looks": "moves the notes in the other direction",
+   "suggests": "up and down are mixed up",
+   "next": "is it higher on paper or in the air?"
+  },
+  "moves-letters-only": {
+   "looks": "moves the letters and forgets sharps and flats",
+   "suggests": "the letters are right",
+   "next": "count the half steps from one note, one by one"
+  },
+  "blames-the-sharp": {
+   "looks": "picks a note because it has a sharp or a flat",
+   "suggests": "sharps look like mistakes",
+   "next": "count from the old note to the new one"
+  },
+  "picks-by-guess": {
+   "looks": "picks a note that was moved rightly",
+   "suggests": "none of them stands out",
+   "next": "compare the distance with that of the first note"
+  },
+  "not-far-enough": {
+   "looks": "moves it too little",
+   "suggests": "the direction is right",
+   "next": "add it to both ends: is one still outside?"
+  },
+  "too-far": {
+   "looks": "moves it too far",
+   "suggests": "the first problem is gone",
+   "next": "now look at the other end"
+  },
+  "moves-away": {
+   "looks": "moves it in the wrong direction",
+   "suggests": "it is the right distance",
+   "next": "which end sticks out, the top or the bottom?"
+  },
+  "mixed-up": {
+   "looks": "takes the lower note for the higher one",
+   "suggests": "the two are only a half step apart",
+   "next": "hum both and feel which way you slide"
+  },
+  "picks-higher-always": {
+   "looks": "taps the higher sound each time",
+   "suggests": "high notes stand out",
+   "next": "read the question again: higher or lower?"
+  },
+  "picks-lower-always": {
+   "looks": "taps the lower sound each time",
+   "suggests": "the low one may seem the safer one",
+   "next": "read the question again: higher or lower?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-and-hear",
+   "can": "inst",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inst",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A trumpet in B♭ sounds 2 half steps lower than written.\nIts player reads C B♭ E. What do you hear?",
+      "a": "B♭ A♭ D",
+      "no": {
+       "D C F♯": "moves-the-wrong-way",
+       "B A D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A clarinet in A sounds 3 half steps lower than written.\nIts player reads B E♭ G. What do you hear?",
+      "a": "G♯ C E",
+      "no": {
+       "D G♭ B♭": "moves-the-wrong-way",
+       "G C E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want to hear A♭ F G from a horn in F. It sounds 7 half steps lower than written.\nWhich notes do you write?",
+      "a": "E♭ C D",
+      "no": {
+       "D♭ B♭ C": "moves-the-wrong-way",
+       "E C D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An alto saxophone in E♭ sounds 9 half steps lower than written.\nIts player reads F C E. What do you hear?",
+      "a": "A♭ E♭ G",
+      "no": {
+       "D A C♯": "moves-the-wrong-way",
+       "A E G": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An alto flute in G sounds 5 half steps lower than written.\nIts player reads D E♭ F. What do you hear?",
+      "a": "A B♭ C",
+      "no": {
+       "G A♭ B♭": "moves-the-wrong-way",
+       "A B C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You want to hear E♭ C B from a trumpet in B♭. It sounds 2 half steps lower than written.\nWhich notes do you write?",
+      "a": "F D C♯",
+      "no": {
+       "D♭ B♭ A": "moves-the-wrong-way",
+       "F D C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A clarinet in A sounds 3 half steps lower than written.\nIts player reads B C♯ C. What do you hear?",
+      "a": "G♯ A♯ A",
+      "no": {
+       "D E E♭": "moves-the-wrong-way",
+       "G A A": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A horn in F sounds 7 half steps lower than written.\nIts player reads A♭ C B. What do you hear?",
+      "a": "D♭ F E",
+      "no": {
+       "E♭ G F♯": "moves-the-wrong-way",
+       "D F E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want to hear B♭ G E from an alto saxophone in E♭. It sounds 9 half steps lower than written.\nWhich notes do you write?",
+      "a": "G E C♯",
+      "no": {
+       "D♭ B♭ G": "moves-the-wrong-way",
+       "G E C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An alto flute in G sounds 5 half steps lower than written.\nIts player reads A F♯ D. What do you hear?",
+      "a": "E C♯ A",
+      "no": {
+       "D B G": "moves-the-wrong-way",
+       "E C A": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A trumpet in B♭ sounds 2 half steps lower than written.\nIts player reads F F♯ E. What do you hear?",
+      "a": "E♭ E D",
+      "no": {
+       "G G♯ F♯": "moves-the-wrong-way",
+       "E E D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want to hear F C♯ B from a clarinet in A. It sounds 3 half steps lower than written.\nWhich notes do you write?",
+      "a": "A♭ E D",
+      "no": {
+       "D A♯ G♯": "moves-the-wrong-way",
+       "A E D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A horn in F sounds 7 half steps lower than written.\nIts player reads G A F. What do you hear?",
+      "a": "C D B♭",
+      "no": {
+       "D E C": "moves-the-wrong-way",
+       "C D B": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An alto saxophone in E♭ sounds 9 half steps lower than written.\nIts player reads B G C♯. What do you hear?",
+      "a": "D B♭ E",
+      "no": {
+       "G♯ E A♯": "moves-the-wrong-way",
+       "D B E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want to hear E♭ G B from an alto flute in G. It sounds 5 half steps lower than written.\nWhich notes do you write?",
+      "a": "A♭ C E",
+      "no": {
+       "B♭ D F♯": "moves-the-wrong-way",
+       "A C E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A trumpet in B♭ sounds 2 half steps lower than written.\nIts player reads E♭ F G. What do you hear?",
+      "a": "D♭ E♭ F",
+      "no": {
+       "F G A": "moves-the-wrong-way",
+       "D E F": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A clarinet in A sounds 3 half steps lower than written.\nIts player reads G F A. What do you hear?",
+      "a": "E D F♯",
+      "no": {
+       "B♭ A♭ C": "moves-the-wrong-way",
+       "E D F": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want to hear G A♭ F from a horn in F. It sounds 7 half steps lower than written.\nWhich notes do you write?",
+      "a": "D E♭ C",
+      "no": {
+       "C D♭ B♭": "moves-the-wrong-way",
+       "D E C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An alto saxophone in E♭ sounds 9 half steps lower than written.\nIts player reads F D G. What do you hear?",
+      "a": "A♭ F B♭",
+      "no": {
+       "D B E": "moves-the-wrong-way",
+       "A F B": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An alto flute in G sounds 5 half steps lower than written.\nIts player reads C♯ A F. What do you hear?",
+      "a": "G♯ E C",
+      "no": {
+       "F♯ D B♭": "moves-the-wrong-way",
+       "G E C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want to hear A♭ C A from a trumpet in B♭. It sounds 2 half steps lower than written.\nWhich notes do you write?",
+      "a": "B♭ D B",
+      "no": {
+       "G♭ B♭ G": "moves-the-wrong-way",
+       "B D B": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A clarinet in A sounds 3 half steps lower than written.\nIts player reads F♯ A D. What do you hear?",
+      "a": "D♯ F♯ B",
+      "no": {
+       "A C F": "moves-the-wrong-way",
+       "D F B": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A horn in F sounds 7 half steps lower than written.\nIts player reads D A♭ B. What do you hear?",
+      "a": "G D♭ E",
+      "no": {
+       "A E♭ F♯": "moves-the-wrong-way",
+       "G D E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want to hear A F B♭ from an alto saxophone in E♭. It sounds 9 half steps lower than written.\nWhich notes do you write?",
+      "a": "F♯ D G",
+      "no": {
+       "C A♭ D♭": "moves-the-wrong-way",
+       "F D G": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An alto flute in G sounds 5 half steps lower than written.\nIts player reads C A F♯. What do you hear?",
+      "a": "G E C♯",
+      "no": {
+       "F D B": "moves-the-wrong-way",
+       "G E C": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A trumpet in B♭ sounds 2 half steps lower than written.\nIts player reads C F♯ E. What do you hear?",
+      "a": "B♭ E D",
+      "no": {
+       "D G♯ F♯": "moves-the-wrong-way",
+       "B E D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to hear G B C♯ from a clarinet in A. It sounds 3 half steps lower than written.\nWhich notes do you write?",
+      "a": "B♭ D E",
+      "no": {
+       "E G♯ A♯": "moves-the-wrong-way",
+       "B D E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A horn in F sounds 7 half steps lower than written.\nIts player reads A F B♭. What do you hear?",
+      "a": "D B♭ E♭",
+      "no": {
+       "E C F": "moves-the-wrong-way",
+       "D B E": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An alto saxophone in E♭ sounds 9 half steps lower than written.\nIts player reads C C♯ B. What do you hear?",
+      "a": "E♭ E D",
+      "no": {
+       "A A♯ G♯": "moves-the-wrong-way",
+       "E E D": "moves-letters-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want to hear D B A♭ from an alto flute in G. It sounds 5 half steps lower than written.\nWhich notes do you write?",
+      "a": "G E D♭",
+      "no": {
+       "A F♯ E♭": "moves-the-wrong-way",
+       "G E D": "moves-letters-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-note-slipped",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The tune: D E F♯ A G\nMoved 2 half steps up: E F♯ G B A",
+      "a": "G",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "B": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The tune: G B D E C\nMoved 10 half steps up: F A♯ C D B♭",
+      "a": "A♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "C": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The tune: C G E F D\nMoved 2 half steps up: D A F♯ G♭ E",
+      "a": "G♭",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The tune: C D G E A\nMoved 2 half steps up: D E A F♯ B♭",
+      "a": "B♭",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The tune: F E G A C\nMoved 9 half steps up: D C♯ E F♯ A♯",
+      "a": "A♯",
+      "no": {
+       "C♯": "blames-the-sharp",
+       "E": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The tune: F A♭ G C B♭\nMoved 2 half steps up: G B♭ A D C♯",
+      "a": "C♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The tune: D G A F E\nMoved 8 half steps up: B♭ E♭ F D C",
+      "a": "D",
+      "no": {
+       "E♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The tune: G B A F♯ D\nMoved 8 half steps up: E♭ G F♯ D B♭",
+      "a": "F♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "D": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The tune: G A B D C\nMoved 8 half steps up: E♭ F G♯ B♭ A♭",
+      "a": "G♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The tune: G B D E C\nMoved 10 half steps up: F A C♯ D B♭",
+      "a": "C♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The tune: G D B C A\nMoved 7 half steps up: D A F♯ G E♭",
+      "a": "E♭",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "G": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The tune: F G C A D\nMoved 11 half steps up: E F♯ B G♯ C",
+      "a": "C",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "B": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The tune: F E G A C\nMoved 2 half steps up: G F♯ A B♭ D",
+      "a": "B♭",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "D": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The tune: F A♭ G C B♭\nMoved 10 half steps up: E♭ G♭ F B♭ A",
+      "a": "A",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The tune: D G A F E\nMoved 1 half step up: E♭ A♭ B♭ G F",
+      "a": "G",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The tune: C E D B G\nMoved 2 half steps up: D F E C♯ A",
+      "a": "F",
+      "no": {
+       "C♯": "blames-the-sharp",
+       "E": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The tune: G A B D C\nMoved 9 half steps up: E F G♯ B A",
+      "a": "F",
+      "no": {
+       "G♯": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The tune: C E G A F\nMoved 3 half steps up: E♭ G♯ B♭ C A♭",
+      "a": "G♯",
+      "no": {
+       "A♭": "blames-the-sharp",
+       "C": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The tune: D A F♯ G E\nMoved 7 half steps up: A E♭ C♯ D B",
+      "a": "E♭",
+      "no": {
+       "C♯": "blames-the-sharp",
+       "B": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The tune: D E A F♯ B\nMoved 1 half step up: E♭ F B♭ G♭ C",
+      "a": "G♭",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "C": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The tune: F E G A C\nMoved 10 half steps up: E♭ D F♯ G B♭",
+      "a": "F♯",
+      "no": {
+       "B♭": "blames-the-sharp",
+       "G": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The tune: D F E A G\nMoved 1 half step up: E♭ G♭ F B A♭",
+      "a": "B",
+      "no": {
+       "G♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The tune: G C D B♭ A\nMoved 8 half steps up: E♭ A♭ B G♭ F",
+      "a": "B",
+      "no": {
+       "G♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The tune: C E D B G\nMoved 2 half steps up: D F♯ E C A",
+      "a": "C",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "A": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The tune: C D E G F\nMoved 10 half steps up: B♭ C D♭ F E♭",
+      "a": "D♭",
+      "no": {
+       "E♭": "blames-the-sharp",
+       "F": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The tune: F A C D B♭\nMoved 11 half steps up: E G♯ B C A",
+      "a": "C",
+      "no": {
+       "G♯": "blames-the-sharp",
+       "B": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The tune: C G E F D\nMoved 2 half steps up: D A♭ F♯ G E",
+      "a": "A♭",
+      "no": {
+       "F♯": "blames-the-sharp",
+       "E": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The tune: G A D B E\nMoved 9 half steps up: E F♯ B G C♯",
+      "a": "G",
+      "no": {
+       "C♯": "blames-the-sharp",
+       "B": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The tune: G F♯ A B D\nMoved 2 half steps up: A G♯ B♭ C♯ E",
+      "a": "B♭",
+      "no": {
+       "G♯": "blames-the-sharp",
+       "E": "picks-by-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The tune: G B♭ A D C\nMoved 3 half steps up: B♭ D♭ C F E",
+      "a": "E",
+      "no": {
+       "D♭": "blames-the-sharp",
+       "C": "picks-by-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-singable",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The song runs from 1 to 10.\nThe voice can sing from −5 to 7.",
+      "a": "5 down",
+      "no": {
+       "2 down": "not-far-enough",
+       "9 down": "too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The song runs from −3 to 9.\nThe voice can sing from 4 to 17.",
+      "a": "7 up",
+      "no": {
+       "7 down": "moves-away",
+       "1 up": "not-far-enough"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The song runs from 6 to 20.\nThe voice can sing from 0 to 16.",
+      "a": "5 down",
+      "no": {
+       "8 down": "too-far",
+       "5 up": "moves-away"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The song runs from −7 to 3.\nThe voice can sing from −3 to 9.",
+      "a": "5 up",
+      "no": {
+       "2 up": "not-far-enough",
+       "9 up": "too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The song runs from 3 to 12.\nThe voice can sing from −5 to 6.",
+      "a": "7 down",
+      "no": {
+       "7 up": "moves-away",
+       "2 down": "not-far-enough"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The song runs from −9 to 3.\nThe voice can sing from −5 to 8.",
+      "a": "4 up",
+      "no": {
+       "7 up": "too-far",
+       "4 down": "moves-away"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The song runs from 11 to 20.\nThe voice can sing from 4 to 16.",
+      "a": "6 down",
+      "no": {
+       "2 down": "not-far-enough",
+       "9 down": "too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The song runs from −3 to 11.\nThe voice can sing from 2 to 18.",
+      "a": "6 up",
+      "no": {
+       "6 down": "moves-away",
+       "2 up": "not-far-enough"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The song runs from 10 to 22.\nThe voice can sing from 4 to 18.",
+      "a": "5 down",
+      "no": {
+       "8 down": "too-far",
+       "5 up": "moves-away"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The song runs from −7 to 7.\nThe voice can sing from −5 to 11.",
+      "a": "3 up",
+      "no": {
+       "1 up": "not-far-enough",
+       "7 up": "too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The song runs from −1 to 13.\nThe voice can sing from −7 to 9.",
+      "a": "5 down",
+      "no": {
+       "5 up": "moves-away",
+       "2 down": "not-far-enough"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The song runs from −7 to 2.\nThe voice can sing from −3 to 7.",
+      "a": "4 up",
+      "no": {
+       "8 up": "too-far",
+       "4 down": "moves-away"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The song runs from 7 to 17.\nThe voice can sing from 0 to 12.",
+      "a": "6 down",
+      "no": {
+       "2 down": "not-far-enough",
+       "10 down": "too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The song runs from −10 to −1.\nThe voice can sing from −7 to 4.",
+      "a": "4 up",
+      "no": {
+       "4 down": "moves-away",
+       "1 up": "not-far-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The song runs from 8 to 17.\nThe voice can sing from 4 to 14.",
+      "a": "4 down",
+      "no": {
+       "8 down": "too-far",
+       "4 up": "moves-away"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The song runs from −1 to 8.\nThe voice can sing from 2 to 13.",
+      "a": "4 up",
+      "no": {
+       "1 up": "not-far-enough",
+       "8 up": "too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The song runs from 8 to 18.\nThe voice can sing from 2 to 13.",
+      "a": "6 down",
+      "no": {
+       "6 up": "moves-away",
+       "1 down": "not-far-enough"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The song runs from −2 to 8.\nThe voice can sing from 4 to 15.",
+      "a": "6 up",
+      "no": {
+       "10 up": "too-far",
+       "6 down": "moves-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The song runs from 2 to 14.\nThe voice can sing from −3 to 11.",
+      "a": "4 down",
+      "no": {
+       "1 down": "not-far-enough",
+       "8 down": "too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The song runs from −6 to 8.\nThe voice can sing from −3 to 14.",
+      "a": "4 up",
+      "no": {
+       "4 down": "moves-away",
+       "2 up": "not-far-enough"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The song runs from 2 to 11.\nThe voice can sing from −5 to 5.",
+      "a": "7 down",
+      "no": {
+       "10 down": "too-far",
+       "7 up": "moves-away"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The song runs from −7 to 5.\nThe voice can sing from −3 to 12.",
+      "a": "5 up",
+      "no": {
+       "2 up": "not-far-enough",
+       "9 up": "too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The song runs from 3 to 13.\nThe voice can sing from −3 to 10.",
+      "a": "5 down",
+      "no": {
+       "5 up": "moves-away",
+       "2 down": "not-far-enough"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The song runs from 0 to 9.\nThe voice can sing from 4 to 16.",
+      "a": "5 up",
+      "no": {
+       "8 up": "too-far",
+       "5 down": "moves-away"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The song runs from 10 to 26.\nThe voice can sing from 2 to 20.",
+      "a": "7 down",
+      "no": {
+       "1 down": "not-far-enough",
+       "11 down": "too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The song runs from −9 to 5.\nThe voice can sing from −3 to 13.",
+      "a": "7 up",
+      "no": {
+       "7 down": "moves-away",
+       "2 up": "not-far-enough"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The song runs from 1 to 17.\nThe voice can sing from −3 to 14.",
+      "a": "4 down",
+      "no": {
+       "8 down": "too-far",
+       "4 up": "moves-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The song runs from −7 to 7.\nThe voice can sing from −3 to 13.",
+      "a": "5 up",
+      "no": {
+       "2 up": "not-far-enough",
+       "8 up": "too-far"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The song runs from 8 to 18.\nThe voice can sing from 4 to 16.",
+      "a": "3 down",
+      "no": {
+       "3 up": "moves-away",
+       "1 down": "not-far-enough"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The song runs from −1 to 15.\nThe voice can sing from 2 to 19.",
+      "a": "3 up",
+      "no": {
+       "6 up": "too-far",
+       "3 down": "moves-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-half-step-apart",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "pitch",
+    "semitones": 1
+   }
+  },
+  {
+   "id": "sliding-strip",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "C E G E D C",
+      "n": "2",
+      "k": "D F♯ A F♯ E D"
+     },
+     {
+      "t": "C E G E D C",
+      "n": "5",
+      "k": "F A C A G F"
+     },
+     {
+      "t": "G A B G D G",
+      "n": "5",
+      "k": "C D E C G C"
+     },
+     {
+      "t": "G A B G D G",
+      "n": "7",
+      "k": "D E F♯ D A D"
+     },
+     {
+      "t": "F G A C A F",
+      "n": "7",
+      "k": "C D E G E C"
+     },
+     {
+      "t": "F G A C A F",
+      "n": "2",
+      "k": "G A B D B G"
+     }
+    ]
+   },
+   "materials": "two strips of paper, pencil, ruler",
+   "setup": "on both strips write in even boxes, twice in a row: C C♯ D D♯ E F F♯ G G♯ A A♯ B\nthe tune: {t}\nmove it {n} half steps up",
+   "ask": "lay the strips one above the other so that C stands over C | slide the upper strip until its C stands over the note {n} boxes higher | find each note of the tune on the upper strip and write down the note below it | compare: {k} (A♯ is the same key on a piano as B♭, D♯ the same as E♭) | sing or hum both, on “la,” from any note that is comfortable; the first jumps feel alike | now slide back from the new tune: do you get the old one? | then choose a move yourself, so that the highest note of the tune becomes D | check two marks: each note moved by the same number of boxes; the way back gives the old tune",
+   "watch": [
+    {
+     "see": "one note is off by one",
+     "means": "a box was skipped, often between E and F",
+     "next": "there is no box between E and F or B and C"
+    },
+    {
+     "see": "your sharp is a flat in the key",
+     "means": "two names for one sound",
+     "next": "both are right here"
+    },
+    {
+     "see": "the notes went off the strip",
+     "means": "the row begins again",
+     "next": "go on at C"
+    },
+    {
+     "see": "you cannot tell whether it sounds the same",
+     "means": "that is hard without an instrument",
+     "next": "the counting is the proof; the ear comes with time"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear; scissors with blunt tips, or careful tearing"
+  }
+ ],
+ "left_out": {
+  "names of keys and key signatures": "scales-and-key-signatures",
+  "names of intervals": "intervals-and-ear-training",
+  "reading the staff": "reading-simple-staff-notation"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Transposing_instrument",
+  "https://en.wikipedia.org/wiki/Transposition_(music)",
+  "all notes, shifts and answers are worked out by script (mus.js in the research folder)",
+  "tunes in the games are ours"
+ ],
+ "lines": {
+  "inst.i1": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i1.why": "Count 2 half steps down from each note: C to B♭, B♭ to A♭, E to D.",
+  "inst.i2": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i2.why": "Count 3 half steps down from each note: B to G♯, E♭ to C, G to E.",
+  "inst.i3": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i3.why": "Count 7 half steps up from each note: A♭ to E♭, F to C, G to D.",
+  "inst.i4": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i4.why": "Count 9 half steps down from each note: F to A♭, C to E♭, E to G.",
+  "inst.i5": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i5.why": "Count 5 half steps down from each note: D to A, E♭ to B♭, F to C.",
+  "inst.i6": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i6.why": "Count 2 half steps up from each note: E♭ to F, C to D, B to C♯.",
+  "inst.i7": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i7.why": "Count 3 half steps down from each note: B to G♯, C♯ to A♯, C to A.",
+  "inst.i8": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i8.why": "Count 7 half steps down from each note: A♭ to D♭, C to F, B to E.",
+  "inst.i9": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i9.why": "Count 9 half steps up from each note: B♭ to G, G to E, E to C♯.",
+  "inst.i10": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i10.why": "Count 5 half steps down from each note: A to E, F♯ to C♯, D to A.",
+  "inst.i11": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i11.why": "Count 2 half steps down from each note: F to E♭, F♯ to E, E to D.",
+  "inst.i12": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i12.why": "Count 3 half steps up from each note: F to A♭, C♯ to E, B to D.",
+  "inst.i13": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i13.why": "Count 7 half steps down from each note: G to C, A to D, F to B♭.",
+  "inst.i14": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i14.why": "Count 9 half steps down from each note: B to D, G to B♭, C♯ to E.",
+  "inst.i15": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i15.why": "Count 5 half steps up from each note: E♭ to A♭, G to C, B to E.",
+  "inst.i16": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i16.why": "Count 2 half steps down from each note: E♭ to D♭, F to E♭, G to F.",
+  "inst.i17": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i17.why": "Count 3 half steps down from each note: G to E, F to D, A to F♯.",
+  "inst.i18": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i18.why": "Count 7 half steps up from each note: G to D, A♭ to E♭, F to C.",
+  "inst.i19": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i19.why": "Count 9 half steps down from each note: F to A♭, D to F, G to B♭.",
+  "inst.i20": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i20.why": "Count 5 half steps down from each note: C♯ to G♯, A to E, F to C.",
+  "inst.i21": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i21.why": "Count 2 half steps up from each note: A♭ to B♭, C to D, A to B.",
+  "inst.i22": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i22.why": "Count 3 half steps down from each note: F♯ to D♯, A to F♯, D to B.",
+  "inst.i23": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i23.why": "Count 7 half steps down from each note: D to G, A♭ to D♭, B to E.",
+  "inst.i24": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i24.why": "Count 9 half steps up from each note: A to F♯, F to D, B♭ to G.",
+  "inst.i25": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i25.why": "Count 5 half steps down from each note: C to G, A to E, F♯ to C♯.",
+  "inst.i26": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i26.why": "Count 2 half steps down from each note: C to B♭, F♯ to E, E to D.",
+  "inst.i27": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i27.why": "Count 3 half steps up from each note: G to B♭, B to D, C♯ to E.",
+  "inst.i28": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i28.why": "Count 7 half steps down from each note: A to D, F to B♭, B♭ to E♭.",
+  "inst.i29": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i29.why": "Count 9 half steps down from each note: C to E♭, C♯ to E, B to D.",
+  "inst.i30": "Half steps: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C.",
+  "inst.i30.why": "Count 5 half steps up from each note: D to G, B to E, A♭ to D♭.",
+  "slip.i1": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i1.why": "F♯ moved 2 half steps up is G♯, not G. The other four are right.",
+  "slip.i2": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i2.why": "B moved 10 half steps up is A, not A♯. The other four are right.",
+  "slip.i3": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i3.why": "F moved 2 half steps up is G, not G♭. The other four are right.",
+  "slip.i4": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i4.why": "A moved 2 half steps up is B, not B♭. The other four are right.",
+  "slip.i5": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i5.why": "C moved 9 half steps up is A, not A♯. The other four are right.",
+  "slip.i6": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i6.why": "B♭ moved 2 half steps up is C, not C♯. The other four are right.",
+  "slip.i7": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i7.why": "F moved 8 half steps up is D♭, not D. The other four are right.",
+  "slip.i8": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i8.why": "A moved 8 half steps up is F, not F♯. The other four are right.",
+  "slip.i9": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i9.why": "B moved 8 half steps up is G, not G♯. The other four are right.",
+  "slip.i10": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i10.why": "D moved 10 half steps up is C, not C♯. The other four are right.",
+  "slip.i11": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i11.why": "A moved 7 half steps up is E, not E♭. The other four are right.",
+  "slip.i12": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i12.why": "D moved 11 half steps up is C♯, not C. The other four are right.",
+  "slip.i13": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i13.why": "A moved 2 half steps up is B, not B♭. The other four are right.",
+  "slip.i14": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i14.why": "B♭ moved 10 half steps up is A♭, not A. The other four are right.",
+  "slip.i15": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i15.why": "F moved 1 half step up is G♭, not G. The other four are right.",
+  "slip.i16": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i16.why": "E moved 2 half steps up is F♯, not F. The other four are right.",
+  "slip.i17": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i17.why": "A moved 9 half steps up is F♯, not F. The other four are right.",
+  "slip.i18": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i18.why": "E moved 3 half steps up is G, not G♯. The other four are right.",
+  "slip.i19": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i19.why": "A moved 7 half steps up is E, not E♭. The other four are right.",
+  "slip.i20": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i20.why": "F♯ moved 1 half step up is G, not G♭. The other four are right.",
+  "slip.i21": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i21.why": "G moved 10 half steps up is F, not F♯. The other four are right.",
+  "slip.i22": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i22.why": "A moved 1 half step up is B♭, not B. The other four are right.",
+  "slip.i23": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i23.why": "D moved 8 half steps up is B♭, not B. The other four are right.",
+  "slip.i24": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i24.why": "B moved 2 half steps up is C♯, not C. The other four are right.",
+  "slip.i25": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i25.why": "E moved 10 half steps up is D, not D♭. The other four are right.",
+  "slip.i26": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i26.why": "D moved 11 half steps up is C♯, not C. The other four are right.",
+  "slip.i27": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i27.why": "G moved 2 half steps up is A, not A♭. The other four are right.",
+  "slip.i28": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i28.why": "B moved 9 half steps up is G♯, not G. The other four are right.",
+  "slip.i29": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i29.why": "A moved 2 half steps up is B, not B♭. The other four are right.",
+  "slip.i30": "One note was moved wrongly. Which one, in the new line?",
+  "slip.i30.why": "C moved 3 half steps up is E♭, not E. The other four are right.",
+  "voice.i1": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i1.why": "Moved 5 down, the song runs from −4 to 5, and that lies between −5 and 7.",
+  "voice.i2": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i2.why": "Moved 7 up, the song runs from 4 to 16, and that lies between 4 and 17.",
+  "voice.i3": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i3.why": "Moved 5 down, the song runs from 1 to 15, and that lies between 0 and 16.",
+  "voice.i4": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i4.why": "Moved 5 up, the song runs from −2 to 8, and that lies between −3 and 9.",
+  "voice.i5": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i5.why": "Moved 7 down, the song runs from −4 to 5, and that lies between −5 and 6.",
+  "voice.i6": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i6.why": "Moved 4 up, the song runs from −5 to 7, and that lies between −5 and 8.",
+  "voice.i7": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i7.why": "Moved 6 down, the song runs from 5 to 14, and that lies between 4 and 16.",
+  "voice.i8": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i8.why": "Moved 6 up, the song runs from 3 to 17, and that lies between 2 and 18.",
+  "voice.i9": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i9.why": "Moved 5 down, the song runs from 5 to 17, and that lies between 4 and 18.",
+  "voice.i10": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i10.why": "Moved 3 up, the song runs from −4 to 10, and that lies between −5 and 11.",
+  "voice.i11": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i11.why": "Moved 5 down, the song runs from −6 to 8, and that lies between −7 and 9.",
+  "voice.i12": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i12.why": "Moved 4 up, the song runs from −3 to 6, and that lies between −3 and 7.",
+  "voice.i13": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i13.why": "Moved 6 down, the song runs from 1 to 11, and that lies between 0 and 12.",
+  "voice.i14": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i14.why": "Moved 4 up, the song runs from −6 to 3, and that lies between −7 and 4.",
+  "voice.i15": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i15.why": "Moved 4 down, the song runs from 4 to 13, and that lies between 4 and 14.",
+  "voice.i16": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i16.why": "Moved 4 up, the song runs from 3 to 12, and that lies between 2 and 13.",
+  "voice.i17": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i17.why": "Moved 6 down, the song runs from 2 to 12, and that lies between 2 and 13.",
+  "voice.i18": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i18.why": "Moved 6 up, the song runs from 4 to 14, and that lies between 4 and 15.",
+  "voice.i19": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i19.why": "Moved 4 down, the song runs from −2 to 10, and that lies between −3 and 11.",
+  "voice.i20": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i20.why": "Moved 4 up, the song runs from −2 to 12, and that lies between −3 and 14.",
+  "voice.i21": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i21.why": "Moved 7 down, the song runs from −5 to 4, and that lies between −5 and 5.",
+  "voice.i22": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i22.why": "Moved 5 up, the song runs from −2 to 10, and that lies between −3 and 12.",
+  "voice.i23": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i23.why": "Moved 5 down, the song runs from −2 to 8, and that lies between −3 and 10.",
+  "voice.i24": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i24.why": "Moved 5 up, the song runs from 5 to 14, and that lies between 4 and 16.",
+  "voice.i25": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i25.why": "Moved 7 down, the song runs from 3 to 19, and that lies between 2 and 20.",
+  "voice.i26": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i26.why": "Moved 7 up, the song runs from −2 to 12, and that lies between −3 and 13.",
+  "voice.i27": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i27.why": "Moved 4 down, the song runs from −3 to 13, and that lies between −3 and 14.",
+  "voice.i28": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i28.why": "Moved 5 up, the song runs from −2 to 12, and that lies between −3 and 13.",
+  "voice.i29": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i29.why": "Moved 3 down, the song runs from 5 to 15, and that lies between 4 and 16.",
+  "voice.i30": "Numbers count half steps from middle C (0). By how much do you move the song so that it fits?",
+  "voice.i30.why": "Moved 3 up, the song runs from 2 to 18, and that lies between 2 and 19."
+ }
+}

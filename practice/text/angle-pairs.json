@@ -1,0 +1,188 @@
+{
+ "title": "Angle pairs",
+ "intro": "You are learning which angles belong together, so that one tells you the other.",
+ "errors": {
+  "mixes-up-90-and-180": {
+   "means": "You swapped a right angle, 90°, and a straight line, 180°.",
+   "next": "Ask whether the two angles fill a square corner or a straight line."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "gives-the-other-of-the-two": {
+   "means": "You gave the other one of the two values.",
+   "next": "Read the last sentence of the question again."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "divides-by-one-part-too-few": {
+   "means": "You shared by the number of times and left out the single part.",
+   "next": "Draw the equal parts. Count the parts of both angles."
+  },
+  "halves-before-it-is-shared": {
+   "means": "You halved the whole sum first and then added the full difference.",
+   "next": "Take the difference away first, then halve. Check the sum of your two angles."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "subtracts-the-wrong-way": {
+   "means": "You subtracted a smaller number, not from the sum that the two angles must make.",
+   "next": "Add your two angles and see what they make."
+  },
+  "thinks-pairs-must-touch": {
+   "means": "Supplementary angles need only the right sum. They need not touch.",
+   "next": "Read the word again: it speaks of the sum, not of the place."
+  },
+  "turns-the-theorem-round": {
+   "means": "You swapped a sentence with its converse, the one with its two parts exchanged.",
+   "next": "Say what is given and what is to be shown."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "halves-twice": {
+   "means": "You halved one time too many.",
+   "next": "Add one half from each side of the ray."
+  }
+ },
+ "tasks": {
+  "the-angle-that-goes-with-it": {
+   "title": "The partner angle",
+   "about": "This checks that you can find the partner of an angle."
+  },
+  "what-do-you-know-about-the-pair": {
+   "title": "What the pair tells",
+   "about": "This checks what you know for sure about two angles."
+  },
+  "pairs-with-x": {
+   "title": "Pairs with x",
+   "about": "This checks that you can set up equations, order a proof and find slips."
+  },
+  "half-and-half-on-a-line": {
+   "title": "Half and half",
+   "materials": "a sheet of paper, a ruler, a protractor, a pencil",
+   "setup": "Draw a line right across the sheet and mark P in its middle. Draw a ray from P that makes {a} with one side of the line. Cut or tear nothing.",
+   "say": "1. Work out the other angle at P. Check: {b}.\n2. Guess the angle between the two lines that halve these angles.\n3. Fold through P so the ray lies on the line on one side. Open.\n4. Fold again for the other side. Open.\n5. Measure the angle between the creases.\n6. Try another ray. Does the angle change?\n7. Call the halves x, x, y and y. What do all four make? What does x + y make?",
+   "watch": [
+    {
+     "see": "If the creases do not pass through P:",
+     "means": "The fold slipped.",
+     "next": "Press at P with one finger, then fold."
+    },
+    {
+     "see": "If you measure 88° or 91°:",
+     "means": "Folding and measuring are not exact.",
+     "next": "Use the reason with x and y."
+    },
+    {
+     "see": "If you explain the 90° by measuring twice:",
+     "means": "Two examples are no proof.",
+     "next": "Start from 2x + 2y = 180°."
+    },
+    {
+     "see": "If you name the half angles, {c} and {d}, and add them:",
+     "means": "That is right for this ray.",
+     "next": "Say it again without numbers."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pai": "Two angles are described. What do you know about them for sure? Tap one. Then tap the check mark.",
+  "pai.eq": "They are vertical angles, or halves of one angle, or both are what is left from the same angle.",
+  "pai.s180": "Side by side they fill a straight line, or it is said so.",
+  "pai.s90": "Side by side they fill a right angle, or the rest of a right triangle.",
+  "pai.no": "The facts allow many different pairs.",
+  "pai.w4": "Both are 180° − C.",
+  "pai.w5": "Both are 90° − C.",
+  "pai.w23": "Slide, ground and pole make a right triangle.",
+  "pai.w32": "Only all three have a fixed sum.",
+  "pax.i1": "What is x? Tap one. Then tap the check mark.",
+  "pax.i1.why": "They are equal: 2x = 60.",
+  "pax.i2": "What is x? Tap one. Then tap the check mark.",
+  "pax.i2.why": "A linear pair makes 180°, so 4x + 20 = 180.",
+  "pax.i3": "How large is the larger angle? Tap one. Then tap the check mark.",
+  "pax.i3.why": "Here x is 40, so 3x is 120 and x + 20 is 60.",
+  "pax.i4": "How large is the smaller one? Tap one. Then tap the check mark.",
+  "pax.i4.why": "Together they make 90°, so 5x = 90 and x = 18.",
+  "pax.i5": "How large is the smaller one? Tap one. Then tap the check mark.",
+  "pax.i5.why": "Five equal parts make 180°.",
+  "pax.i6": "How large is the larger one? Tap one. Then tap the check mark.",
+  "pax.i6.why": "90 − 20 = 70, half is 35, and 35 + 20 = 55.",
+  "pax.i7": "How large are the other three? Tap one. Then tap the check mark.",
+  "pax.i7.why": "Neighbors make 180°, opposite angles are equal.",
+  "pax.i8": "What about the others? Tap one. Then tap the check mark.",
+  "pax.i8.why": "180 − 90 = 90, and the opposite one is equal.",
+  "pax.i9": "How large is each of these two? Tap one. Then tap the check mark.",
+  "pax.i9.why": "Neighbors would make 180°. So they are vertical and equal.",
+  "pax.i10": "How large is the smallest angle? Tap one. Then tap the check mark.",
+  "pax.i10.why": "The fourth is 360 − 230 = 130, and its neighbor 50.",
+  "pax.i11": "How large is each? Tap one. Then tap the check mark.",
+  "pax.i11.why": "Two equal angles share 180°, so each has 90°.",
+  "pax.i12": "Can both be obtuse? Tap one. Then tap the check mark.",
+  "pax.i12.why": "Two angles over 90° make over 180°.",
+  "pax.i13": "Does it have a complement? Tap one. Then tap the check mark.",
+  "pax.i13.why": "Together they would have to make 90°.",
+  "pax.i14": "How large is its supplement? Tap one. Then tap the check mark.",
+  "pax.i14.why": "The angle is 65°, and 180 − 65 = 115.",
+  "pax.i15": "How large is it? Tap one. Then tap the check mark.",
+  "pax.i15.why": "(180 − x) − (90 − x) = 90.",
+  "pax.i16": "How large is it? Tap one. Then tap the check mark.",
+  "pax.i16.why": "Four equal parts make 90°: 22.5° each.",
+  "pax.i17": "Must they share a side? Tap one. Then tap the check mark.",
+  "pax.i17.why": "A linear pair touches. Supplementary is the wider word.",
+  "pax.i18": "Is the converse true? Tap one. Then tap the check mark.",
+  "pax.i18.why": "100° here and 80° in another drawing make 180°, but no line.",
+  "pax.i19": "Are all equal angles vertical? Tap one. Then tap the check mark.",
+  "pax.i19.why": "Vertical angles need two lines that cross.",
+  "pax.i20": "What is step 3? Tap one. Then tap the check mark.",
+  "pax.i20.why": "Take the same angle 2 away from 180° both times.",
+  "pax.i21": "Is it proved? Tap one. Then tap the check mark.",
+  "pax.i21.why": "Measuring is not exact, and other drawings remain.",
+  "pax.i22": "What angle do the two halving lines make? Tap one. Then tap the check mark.",
+  "pax.i22.why": "Half of each part makes half of 180°.",
+  "pax.i23": "What angle does it make with an upright pole at its top? Tap one. Then tap the check mark.",
+  "pax.i23.why": "Slide, pole and ground make a right triangle.",
+  "pax.i24": "What about the other side? Tap one. Then tap the check mark.",
+  "pax.i24.why": "Together they make a straight line.",
+  "pax.i25": "What is x? Tap one. Then tap the check mark.",
+  "pax.i25.why": "180 − 50 = 130, shared by two.",
+  "pax.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i26.why": "Vertical angles are equal: 4x = 60, x = 15.",
+  "pax.i27": "What is true? Tap one. Then tap the check mark.",
+  "pax.i27.why": "130 + 50 = 180.",
+  "pax.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i28.why": "The larger one is x + 10 = 50°.",
+  "pax.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pax.i29.why": "Sharing a side is not enough. The other two sides must make a straight line.",
+  "pax.i30": "How large is the third one on the same side of a line? Tap one. Then tap the check mark.",
+  "pax.i30.why": "The three of them fill a straight line: 180 − 115.",
+  "pai.w6": "All three angles of such a triangle have 60°."
+ }
+}

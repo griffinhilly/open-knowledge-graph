@@ -1,0 +1,992 @@
+{
+ "topic": "projectile-motion-conceptual",
+ "learner": "self",
+ "understand": {
+  "what": "the path of a thing that has been thrown and is now moved by gravity only (drag of the air left out)",
+  "two": "sideways motion and up-and-down motion go on at the same time and do not disturb each other",
+  "side": "no force sideways, so the sideways velocity stays the same",
+  "down": "gravity changes the up-and-down velocity by 10 m/s downward in each second, on the way up, at the top and on the way down",
+  "time": "how long it flies depends only on the up-and-down motion"
+ },
+ "can": {
+  "side": {
+   "claim": "produce",
+   "does": "uses the same time with twice or three times the speed"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "keeps sideways and up-and-down apart in sums"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells which part of the motion changes"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "builds the path point by point from two columns"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "tests whether a sideways push changes the time of the fall"
+  }
+ },
+ "errors": {
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "gives-the-fall": {
+   "looks": "gives how far it falls",
+   "suggests": "the way sideways was asked",
+   "next": "sideways: speed × time"
+  },
+  "mixes-up-the-two-motions": {
+   "looks": "gives the downward speed",
+   "suggests": "the sideways speed was asked",
+   "next": "two columns: sideways, down"
+  },
+  "thinks-the-throw-fades": {
+   "looks": "lets the sideways speed fade",
+   "suggests": "that takes a force from the air, and it was left out",
+   "next": "what pushes sideways? nothing"
+  },
+  "adds-gravity-sideways": {
+   "looks": "lets gravity work sideways",
+   "suggests": "gravity pulls straight down",
+   "next": "treat the two directions apart"
+  },
+  "mixes-up-the-sideways": {
+   "looks": "gives the sideways speed",
+   "suggests": "the downward speed was asked",
+   "next": "two columns: sideways, down"
+  },
+  "thinks-falling-speed-is-fixed": {
+   "looks": "lets it fall at one fixed speed",
+   "suggests": "10 is what it gains each second",
+   "next": "how fast after one second, and after two?"
+  },
+  "adds-the-two-motions": {
+   "looks": "adds the two speeds",
+   "suggests": "they point in different directions",
+   "next": "keep the two columns apart"
+  },
+  "thinks-sideways-holds-up": {
+   "looks": "lets the thrown ball land later",
+   "suggests": "a longer path seems to need more time, but B is also faster",
+   "next": "compare the heights only"
+  },
+  "thinks-sideways-speeds-the-fall": {
+   "looks": "lets the thrown ball land sooner",
+   "suggests": "sideways speed does not pull it down",
+   "next": "compare the heights only"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "counts-the-way-down-too": {
+   "looks": "gives the time up and down",
+   "suggests": "only the way up was asked",
+   "next": "the top is where the upward speed is 0"
+  },
+  "counts-the-way-up-only": {
+   "looks": "stops at the top",
+   "suggests": "the ball still has to come down",
+   "next": "the way down takes as long again"
+  },
+  "gives-the-speed-at-the-end": {
+   "looks": "gives the speed at the end",
+   "suggests": "the height was asked",
+   "next": "read the unit"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "forgets-to-square-time": {
+   "looks": "multiplies by the time only once",
+   "suggests": "the fall gets faster, so time counts twice",
+   "next": "5 × seconds × seconds"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two has slipped in",
+   "next": "go through the rule once more, one step at a time"
+  },
+  "squares-the-change": {
+   "looks": "squares the change",
+   "suggests": "sideways it is plain speed × time",
+   "next": "the time in the air has not changed"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "two-as-s": {
+   "looks": "puts it under “the sideways part”",
+   "suggests": "the path runs sideways, so this seems to belong there",
+   "next": "would it also be true of a ball dropped straight down? then it is the other part"
+  },
+  "two-as-v": {
+   "looks": "puts it under “the up-and-down part”",
+   "suggests": "falling catches the eye",
+   "next": "does gravity change this? if not, it is the sideways part"
+  },
+  "two-as-n": {
+   "looks": "puts it under “neither: it is not true”",
+   "suggests": "it sounds familiar",
+   "next": "which force could do that after the throw?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sideways-column",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "two-columns",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1.2 m",
+      "no": {
+       "7.5 m": "divides-instead",
+       "3.4 m": "adds-instead"
+      },
+      "show": "A ball rolls off a ledge at 3 m/s, level. It is in the air for 0.4 s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i2",
+      "a": "3 m",
+      "no": {
+       "5 m": "repeats-a-number",
+       "8.33 m": "divides-instead"
+      },
+      "show": "A ball rolls off a ledge at 5 m/s, level. It is in the air for 0.6 s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i3",
+      "a": "1 m",
+      "no": {
+       "4 m": "divides-instead",
+       "1.25 m": "gives-the-fall"
+      },
+      "show": "A ball rolls off a ledge at 2 m/s, level. It is in the air for 0.5 s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i4",
+      "a": "12 m",
+      "no": {
+       "8 m": "repeats-a-number",
+       "5.33 m": "divides-instead"
+      },
+      "show": "A ball rolls off a ledge at 8 m/s, level. It is in the air for 1.5 s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i5",
+      "a": "4 m/s",
+      "no": {
+       "3 m/s": "mixes-up-the-two-motions",
+       "2 m/s": "thinks-the-throw-fades"
+      },
+      "show": "A ball leaves a high ledge level at 4 m/s (no drag, g = 10 m/s²). Now look at it 0.3 s later, still in the air."
+     },
+     {
+      "id": "i6",
+      "a": "6 m/s",
+      "no": {
+       "5 m/s": "mixes-up-the-two-motions",
+       "3 m/s": "thinks-the-throw-fades"
+      },
+      "show": "A ball leaves a high ledge level at 6 m/s (no drag, g = 10 m/s²). Now look at it 0.5 s later, still in the air."
+     },
+     {
+      "id": "i7",
+      "a": "3 m/s",
+      "no": {
+       "5 m/s": "adds-gravity-sideways",
+       "2 m/s": "mixes-up-the-two-motions"
+      },
+      "show": "A ball leaves a high ledge level at 3 m/s (no drag, g = 10 m/s²). Now look at it 0.2 s later, still in the air."
+     },
+     {
+      "id": "i8",
+      "a": "12 m/s",
+      "no": {
+       "6 m/s": "thinks-the-throw-fades",
+       "4 m/s": "mixes-up-the-two-motions"
+      },
+      "show": "A ball leaves a high ledge level at 12 m/s (no drag, g = 10 m/s²). Now look at it 0.4 s later, still in the air."
+     },
+     {
+      "id": "i9",
+      "a": "20 m/s",
+      "no": {
+       "6 m/s": "mixes-up-the-sideways",
+       "10 m/s": "thinks-falling-speed-is-fixed"
+      },
+      "show": "A stone leaves the top of a cliff level at 6 m/s (no drag, g = 10 m/s²). Look at it 2 s later."
+     },
+     {
+      "id": "i10",
+      "a": "30 m/s",
+      "no": {
+       "15 m/s": "mixes-up-the-sideways",
+       "10 m/s": "thinks-falling-speed-is-fixed"
+      },
+      "show": "A stone leaves the top of a cliff level at 15 m/s (no drag, g = 10 m/s²). Look at it 3 s later."
+     },
+     {
+      "id": "i11",
+      "a": "15 m/s",
+      "no": {
+       "23 m/s": "adds-the-two-motions",
+       "8 m/s": "mixes-up-the-sideways"
+      },
+      "show": "A stone leaves the top of a cliff level at 8 m/s (no drag, g = 10 m/s²). Look at it 1.5 s later."
+     },
+     {
+      "id": "i12",
+      "a": "10 m/s",
+      "no": {
+       "30 m/s": "adds-the-two-motions",
+       "20 m/s": "mixes-up-the-sideways"
+      },
+      "show": "A stone leaves the top of a cliff level at 20 m/s (no drag, g = 10 m/s²). Look at it 1 s later."
+     },
+     {
+      "id": "i13",
+      "a": "0.6 s",
+      "no": {
+       "0.9 s": "thinks-sideways-holds-up",
+       "0.3 s": "thinks-sideways-speeds-the-fall"
+      },
+      "show": "Ball A is dropped and hits the floor after 0.6 s. Ball B leaves the same height level at 4 m/s, at the same moment (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i14",
+      "a": "1.2 s",
+      "no": {
+       "0.6 s": "thinks-sideways-speeds-the-fall",
+       "2.4 s": "thinks-sideways-holds-up"
+      },
+      "show": "Ball A is dropped and hits the floor after 1.2 s. Ball B leaves the same height level at 5 m/s, at the same moment (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i15",
+      "a": "2 s",
+      "no": {
+       "4 s": "thinks-sideways-holds-up",
+       "3 s": "thinks-sideways-holds-up"
+      },
+      "show": "Ball A is dropped and hits the floor after 2 s. Ball B leaves the same height level at 9 m/s, at the same moment (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i16",
+      "a": "0.8 s",
+      "no": {
+       "1.6 s": "thinks-sideways-holds-up",
+       "0.4 s": "thinks-sideways-speeds-the-fall"
+      },
+      "show": "Ball A is dropped and hits the floor after 0.8 s. Ball B leaves the same height level at 7 m/s, at the same moment (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i17",
+      "a": "3 s",
+      "no": {
+       "30 s": "repeats-a-number",
+       "300 s": "multiplies-instead"
+      },
+      "show": "A ball starts with 30 m/s upward and some speed sideways (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i18",
+      "a": "1.5 s",
+      "no": {
+       "150 s": "multiplies-instead",
+       "3 s": "counts-the-way-down-too"
+      },
+      "show": "A ball starts with 15 m/s upward and some speed sideways (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i19",
+      "a": "0.8 s",
+      "no": {
+       "8 s": "repeats-a-number",
+       "1.6 s": "counts-the-way-down-too"
+      },
+      "show": "A ball starts with 8 m/s upward and some speed sideways (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i20",
+      "a": "2.2 s",
+      "no": {
+       "22 s": "repeats-a-number",
+       "4.4 s": "counts-the-way-down-too"
+      },
+      "show": "A ball starts with 22 m/s upward and some speed sideways (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i21",
+      "a": "12 m",
+      "no": {
+       "6 m": "counts-the-way-up-only",
+       "8 m": "adds-instead"
+      },
+      "show": "A ball starts with 10 m/s upward and 6 m/s sideways, and lands at the height where it began (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i22",
+      "a": "20 m",
+      "no": {
+       "10 m": "counts-the-way-up-only",
+       "9 m": "adds-instead"
+      },
+      "show": "A ball starts with 20 m/s upward and 5 m/s sideways, and lands at the height where it began (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i23",
+      "a": "12 m",
+      "no": {
+       "6 m": "counts-the-way-up-only",
+       "7 m": "adds-instead"
+      },
+      "show": "A ball starts with 15 m/s upward and 4 m/s sideways, and lands at the height where it began (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i24",
+      "a": "12 m",
+      "no": {
+       "13 m": "adds-instead",
+       "6 m": "counts-the-way-up-only"
+      },
+      "show": "A ball starts with 5 m/s upward and 12 m/s sideways, and lands at the height where it began (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i25",
+      "a": "5 m",
+      "no": {
+       "10 m": "gives-the-speed-at-the-end",
+       "2.5 m": "halves-it"
+      },
+      "show": "A ball leaves a wall level and lands 1 s later. Fall from rest: 5 × seconds × seconds, in meters."
+     },
+     {
+      "id": "i26",
+      "a": "20 m",
+      "no": {
+       "10 m": "forgets-to-square-time",
+       "40 m": "doubles-it"
+      },
+      "show": "A ball leaves a wall level and lands 2 s later. Fall from rest: 5 × seconds × seconds, in meters."
+     },
+     {
+      "id": "i27",
+      "a": "1.8 m",
+      "no": {
+       "6 m": "gives-the-speed-at-the-end",
+       "3 m": "forgets-to-square-time"
+      },
+      "show": "A ball leaves a wall level and lands 0.6 s later. Fall from rest: 5 × seconds × seconds, in meters."
+     },
+     {
+      "id": "i28",
+      "a": "45 m",
+      "no": {
+       "15 m": "forgets-to-square-time",
+       "30 m": "gives-the-speed-at-the-end"
+      },
+      "show": "A ball leaves a wall level and lands 3 s later. Fall from rest: 5 × seconds × seconds, in meters."
+     },
+     {
+      "id": "i29",
+      "a": "1.2 m",
+      "no": {
+       "3.6 m": "squares-the-change",
+       "0.4 m": "thinks-nothing-changes"
+      },
+      "show": "Rolled off a table at 1 m/s, a ball lands 0.4 m away. Now it leaves at 3 m/s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i30",
+      "a": "2 m",
+      "no": {
+       "4 m": "squares-the-change",
+       "3 m": "adds-instead"
+      },
+      "show": "Rolled off a ledge at 2 m/s, a ball lands 1 m away. Now it leaves at 4 m/s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i31",
+      "a": "1.2 m",
+      "no": {
+       "0.6 m": "thinks-nothing-changes",
+       "2.6 m": "adds-instead"
+      },
+      "show": "Rolled off a table at 1.5 m/s, a ball lands 0.6 m away. Now it leaves at 3 m/s (no drag, g = 10 m/s²)."
+     },
+     {
+      "id": "i32",
+      "a": "2.4 m",
+      "no": {
+       "3.8 m": "adds-instead",
+       "0.8 m": "thinks-nothing-changes"
+      },
+      "show": "Rolled off a table at 2 m/s, a ball lands 0.8 m away. Now it leaves at 6 m/s (no drag, g = 10 m/s²)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sideways-or-down",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "groups": {
+     "s": "the sideways part",
+     "v": "the up-and-down part",
+     "n": "neither: it is not true"
+    },
+    "items": [
+     {
+      "t": "Its speed is the same at every moment of the flight.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Speed × time gives this way.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Make it three times as fast, and the ball lands three times as far away.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Gravity never changes this part.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Seen from high above, the ball moves evenly along a straight line.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "In equal times the ball covers equal stretches here.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It is the only part of the motion left at the top of the path.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A ball that is dropped straight down has none of this.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It decides how far away the ball lands once the time is known.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A cart that rolls along below at the same speed stays under the ball.",
+      "g": "s",
+      "e": {
+       "v": "two-as-v",
+       "n": "two-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It gains 10 m/s in each second.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "It is zero for a moment at the top.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It decides how long the ball is in the air.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It is the same for a ball dropped at the same moment as one rolled off the table.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "From equal moment to moment, the gaps get larger on the second half.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "On the way to the top it shrinks from second to second.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "On a higher table this part ends with a greater speed.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It turns round at the highest point.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The only force after the throw acts along this direction.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Seen from straight behind the thrower, only this part shows.",
+      "g": "v",
+      "e": {
+       "s": "two-as-s",
+       "n": "two-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The push of the hand stays in the ball for a while.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Gravity starts only when the throw has run out.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The ball flies straight first and then drops like a stone.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "At the top nothing pulls on the ball.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A heavier ball bends down sooner.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A ball rolled off faster stays up longer.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A force along the path keeps the ball going.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "On the way up the ball is weightless.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A dropped ball lands before one that rolled off the same table at the same moment.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The ball slows down sideways because it gets tired of the throw.",
+      "g": "n",
+      "e": {
+       "s": "two-as-s",
+       "v": "two-as-v"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-path",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "2 m/s",
+      "q": "where does a ball at 4 m/s stand at the same times?"
+     },
+     {
+      "v": "3 m/s",
+      "q": "at which time has it fallen as far as it went sideways? (at 0.6 s: 1.8 m and 1.8 m)"
+     },
+     {
+      "v": "4 m/s",
+      "q": "how far sideways has it gone when it has fallen 1.25 m? (at 0.5 s: 2 m)"
+     },
+     {
+      "v": "1 m/s",
+      "q": "is the path flatter or steeper than for 3 m/s? why?"
+     },
+     {
+      "v": "0 m/s",
+      "q": "what is the path of this ball called in daily words? (a straight fall)"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "a ball leaves a shelf level at {v}, no drag | fall from rest: 0.05 m after 0.1 s, 0.2 m after 0.2 s, 0.45 m after 0.3 s, 0.8 m after 0.4 s, 1.25 m after 0.5 s, 1.8 m after 0.6 s",
+   "ask": "make a table: time, way sideways (speed × time), way down | draw it: one square for 0.1 m if there is room, else for 0.2 m; sideways to the right, down is down | join the points with a smooth curve | the question: {q} | draw the path of a dropped ball beside it: mark both at 0.3 s; what do you see? the same height",
+   "watch": [
+    {
+     "see": "the points lie on a straight line",
+     "means": "the way down was taken as even",
+     "next": "look at the table: the steps down grow"
+    },
+    {
+     "see": "you draw a flat piece at the start",
+     "means": "gravity acts from the first moment",
+     "next": "check the point at 0.1 s: already 5 cm lower"
+    },
+    {
+     "see": "at equal times both balls are equally high",
+     "means": "that is the whole secret",
+     "next": "explain it to someone who bets on the dropped ball"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-coins-off-the-edge",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "one short, soft tap",
+      "q": "do you hear one click or two?"
+     },
+     {
+      "s": "a slightly stronger tap",
+      "q": "which coin lands farther away? do they still click together?"
+     },
+     {
+      "s": "coin A twice as heavy (two coins taped together)",
+      "q": "does the heavier one click first?"
+     },
+     {
+      "s": "the two coins change places",
+      "q": "does it matter which one gets the push?"
+     },
+     {
+      "s": "a soft tap, with a folded cloth on the floor and your eyes on it from where you stand",
+      "q": "can you see both arrive?"
+     }
+    ]
+   },
+   "materials": "a table; three equal coins; tape; a ruler; a folded cloth; a clear floor",
+   "setup": "lay the ruler flat on the table at a slant, so that one end sticks out over the edge | lay coin B on that end | lay coin A on the table right at the edge, close beside the ruler, in the narrow corner between ruler and edge | the tap: {s}",
+   "ask": "before you start, write down: together, or one after the other? | hold the ruler lightly in the middle with one finger and tap its other end, short and quick, from the side on which A lies: A is pushed off, the ruler slips out from under B, and B drops nearly straight down | listen, ten goes | your question: {q} | say it with two columns: what is alike for both coins, and what is not?",
+   "watch": [
+    {
+     "see": "you hear two clicks",
+     "means": "often one coin was lifted or turned at the start",
+     "next": "keep the ruler flat and count only clean goes"
+    },
+    {
+     "see": "you say the pushed one has a longer way, so it needs longer",
+     "means": "it is also faster along its way",
+     "next": "compare only the heights"
+    },
+    {
+     "see": "you say: same height, same time",
+     "means": "you keep the two motions apart",
+     "next": "predict it for a table twice as high"
+    }
+   ],
+   "safety": "only from a table edge, no higher; tap just hard enough for A to drop near the table, never flick it across the room; stand while you do it; nobody sits or lies on the floor there; coins are a choking risk for a child under 3 or one who mouths things: count them back"
+  }
+ ],
+ "jobs": {
+  "number": "two-columns, sideways-column",
+  "new place": "draw-the-path",
+  "counterexample": "the group “not true” in sideways-or-down and two-coins-off-the-edge"
+ },
+ "left_out": {
+  "change of velocity": "acceleration-and-velocity",
+  "drawing forces": "free-body-diagrams-intro",
+  "sideways-column": "bare x and y; the about text says: x is the time in seconds, y the way sideways in meters; the fixed number is the sideways speed in m/s"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/5-3-projectile-motion",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how far from the ledge does it land?",
+  "num.i1.why": "sideways nothing changes: 3 × 0.4 = 1.2",
+  "num.i2": "how far from the ledge does it land?",
+  "num.i2.why": "sideways nothing changes: 5 × 0.6 = 3",
+  "num.i3": "how far from the ledge does it land?",
+  "num.i3.why": "sideways nothing changes: 2 × 0.5 = 1",
+  "num.i4": "how far from the ledge does it land?",
+  "num.i4.why": "sideways nothing changes: 8 × 1.5 = 12",
+  "num.i5": "how fast does it move sideways then?",
+  "num.i5.why": "no force sideways: still 4 m/s",
+  "num.i6": "how fast does it move sideways then?",
+  "num.i6.why": "no force sideways: still 6 m/s",
+  "num.i7": "how fast does it move sideways then?",
+  "num.i7.why": "no force sideways: still 3 m/s",
+  "num.i8": "how fast does it move sideways then?",
+  "num.i8.why": "no force sideways: still 12 m/s",
+  "num.i9": "how fast does it move downward then?",
+  "num.i9.why": "down it starts from 0 and gains 10 m/s each second: 10 × 2 = 20",
+  "num.i10": "how fast does it move downward then?",
+  "num.i10.why": "down it starts from 0 and gains 10 m/s each second: 10 × 3 = 30",
+  "num.i11": "how fast does it move downward then?",
+  "num.i11.why": "down it starts from 0 and gains 10 m/s each second: 10 × 1.5 = 15",
+  "num.i12": "how fast does it move downward then?",
+  "num.i12.why": "down it starts from 0 and gains 10 m/s each second: 10 × 1 = 10",
+  "num.i13": "after how many seconds does B hit the floor?",
+  "num.i13.why": "both start downward from 0: B lands after 0.6 s too, only farther away",
+  "num.i14": "after how many seconds does B hit the floor?",
+  "num.i14.why": "both start downward from 0: B lands after 1.2 s too, only farther away",
+  "num.i15": "after how many seconds does B hit the floor?",
+  "num.i15.why": "both start downward from 0: B lands after 2 s too, only farther away",
+  "num.i16": "after how many seconds does B hit the floor?",
+  "num.i16.why": "both start downward from 0: B lands after 0.8 s too, only farther away",
+  "num.i17": "after how many seconds is it at the top?",
+  "num.i17.why": "it loses 10 m/s upward each second: 30 / 10 = 3",
+  "num.i18": "after how many seconds is it at the top?",
+  "num.i18.why": "it loses 10 m/s upward each second: 15 / 10 = 1.5",
+  "num.i19": "after how many seconds is it at the top?",
+  "num.i19.why": "it loses 10 m/s upward each second: 8 / 10 = 0.8",
+  "num.i20": "after how many seconds is it at the top?",
+  "num.i20.why": "it loses 10 m/s upward each second: 22 / 10 = 2.2",
+  "num.i21": "how far away does it land?",
+  "num.i21.why": "up 10 / 10 = 1 s and just as long down: 2 s; 2 × 6 = 12",
+  "num.i22": "how far away does it land?",
+  "num.i22.why": "up 20 / 10 = 2 s and just as long down: 4 s; 4 × 5 = 20",
+  "num.i23": "how far away does it land?",
+  "num.i23.why": "up 15 / 10 = 1.5 s and just as long down: 3 s; 3 × 4 = 12",
+  "num.i24": "how far away does it land?",
+  "num.i24.why": "up 5 / 10 = 0.5 s and just as long down: 1 s; 1 × 12 = 12",
+  "num.i25": "how high is the wall?",
+  "num.i25.why": "5 × 1 × 1 = 5",
+  "num.i26": "how high is the wall?",
+  "num.i26.why": "5 × 2 × 2 = 20",
+  "num.i27": "how high is the wall?",
+  "num.i27.why": "5 × 0.6 × 0.6 = 1.8",
+  "num.i28": "how high is the wall?",
+  "num.i28.why": "5 × 3 × 3 = 45",
+  "num.i29": "how far away does it land now?",
+  "num.i29.why": "the same time in the air, 3 times the sideways speed: 0.4 × 3 = 1.2",
+  "num.i30": "how far away does it land now?",
+  "num.i30.why": "the same time in the air, 2 times the sideways speed: 1 × 2 = 2",
+  "num.i31": "how far away does it land now?",
+  "num.i31.why": "the same time in the air, 2 times the sideways speed: 0.6 × 2 = 1.2",
+  "num.i32": "how far away does it land now?",
+  "num.i32.why": "the same time in the air, 3 times the sideways speed: 0.8 × 3 = 2.4",
+  "two.s": "every item has its own reason",
+  "two.r1": "no force acts in this direction",
+  "two.r2": "it is even motion",
+  "two.r3": "the time in the air stays",
+  "two.r4": "gravity pulls straight down",
+  "two.r5": "from above only this part shows",
+  "two.r6": "even speed",
+  "two.r7": "the other part is 0 there for a moment",
+  "two.r8": "it lands right below",
+  "two.r9": "speed × time",
+  "two.r10": "cart and ball share this part",
+  "two.v": "every item has its own reason",
+  "two.r11": "that is what gravity does",
+  "two.r12": "then the ball starts to come down",
+  "two.r13": "the flight ends when the ground is reached",
+  "two.r14": "so both land together",
+  "two.r15": "it gets faster and faster",
+  "two.r16": "gravity works against it",
+  "two.r17": "more height, more time to gain speed",
+  "two.r18": "first one way, then the other",
+  "two.r19": "gravity",
+  "two.r20": "the ball seems to go straight up and come straight down",
+  "two.n": "every item has its own reason",
+  "two.r21": "a push ends when the hand lets go",
+  "two.r22": "gravity acts from the first moment",
+  "two.r23": "the path bends from the start",
+  "two.r24": "gravity pulls there just as before",
+  "two.r25": "without drag, mass does not matter",
+  "two.r26": "from a level start the time depends on the height alone",
+  "two.r27": "nothing pushes it after the throw",
+  "two.r28": "its weight is the only force on it",
+  "two.r29": "they land together",
+  "two.r30": "that would take a force from the air, and here there is none",
+  "two": "a ball flies after a throw, no drag; which part is this about?"
+ }
+}

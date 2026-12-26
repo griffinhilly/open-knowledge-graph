@@ -20,59 +20,89 @@ status: validated
 # Fallacy Identification and Analysis
 
 ## Core Idea
-Beyond naming fallacies, sophisticated analysis examines why an argument is fallacious—what goes wrong logically, and sometimes why the fallacy is emotionally persuasive despite being logically invalid. Some fallacies arise from hasty reasoning; others from deliberate manipulation. Understanding fallacies deeply means recognizing that borderline cases exist: an appeal to authority can be wise or fallacious depending on the expert's relevance; emotional appeal can be sophistic or legitimately moving. Analyzing fallacies in published argument develops your ability to recognize manipulation and strengthen your own reasoning.
+Finding a fallacy is only the first step. Then say what is missing and why the step still convinces. Fallacies work because they copy good reasons: experts are often right, and small troubles sometimes grow. So the same kind of sentence can be fair in one case and a fallacy in another. Ask whether the reason bears on the question and reaches as far as the claim.
 
 ## How It's Best Learned
-Collect examples of fallacious reasoning from published argument. For each, identify the fallacy type, explain what goes wrong logically, and consider why it might still persuade some audiences. Compare fallacies across examples to see patterns.
+1. Copy one argument of two or three sentences.
+2. Underline the place where the step breaks.
+3. Write: “This does not show …, because …”
+4. Write: “It still convinces, since often …”
+5. Ask which fact would mend it.
+6. Build a fair twin: the same kind of reason in a case where it counts.
+7. Compare the twins, and write the question that tells them apart.
+
+If you are stuck, suppose the reason were false. Would the claim be any weaker? If not, the reason is beside the question. You can work alone or with a partner.
 
 ## Common Misconceptions
-Not all emotional appeals are fallacies; some are legitimate. Another mistake is thinking fallacies are always obviously wrong; often they're subtly deceptive, making analysis important.
+- “Saying ‘That is ad hominem’ is enough.” It is a label; the reader still does not know what is missing.
+- “Whatever speaks about the person is a fallacy.” Whether a witness was there, or who paid for a test, bears on how far to trust them.
+- “Fallacies are easy to see.” The good ones look like good reasons; that is why they work.
+- “People who use them want to cheat.” Most slip without noticing.
+- “Now that the argument is broken, the opposite is true.” The question is open again, no more.
 
 ## Questions
 
 ```yaml
-- question: "A defense attorney says: 'My client had an extremely difficult childhood marked by poverty and abuse — surely the court can show compassion.' Analyzed as a use of emotional appeal, this argument is:"
+- question: "“Check her praise of the paint once more. Her brother sells it.” Is this a fallacy?"
   type: multiple-choice
   options:
-    - "Always fallacious — emotional appeals have no place in logical argument"
-    - "Fallacious if used as a substitute for evidence of innocence, but not necessarily fallacious if the circumstances are legally relevant mitigating factors"
-    - "Always valid — emotional appeals are legitimate whenever the cited facts are true"
-    - "A straw man fallacy because it misrepresents the prosecution's position"
+    - "Yes, for it speaks about the person"
+    - "No, for who gains bears on how far to trust it"
+    - "Yes, for praise from a sister is always false"
+    - "No, for all that is said about people is fair"
   answer: 1
-  explanation: "An appeal to emotion is fallacious when it circumvents rather than supplements rational evaluation. If the difficult childhood is offered to generate sympathy instead of weighing evidence of guilt, it is fallacious — pity is doing the logical work. If it is offered as a legitimate mitigating factor in sentencing — where developmental context is legally relevant — it is not fallacious. The key question is always: does this emotional appeal replace logical reasoning, or does it accompany it? Context determines the answer."
+  explanation: "The claim asks only for one more check, and a brother who gains is a good reason for that. “The paint is bad, for her brother sells it” would go too far."
 
-- question: "Which represents the most sophisticated level of fallacy analysis?"
+- question: "What does a full analysis of a fallacy do beyond giving it a name?"
   type: multiple-choice
   options:
-    - "Labeling the argument 'ad hominem' and noting that personal attacks are logically invalid"
-    - "Identifying the fallacy, explaining the specific logical failure, and explaining why the argument still persuades despite being invalid"
-    - "Listing every named fallacy that appears anywhere in the argument"
-    - "Demonstrating that the argument's conclusion is factually false"
-  answer: 1
-  explanation: "Naming a fallacy is only the first step. Sophisticated analysis adds two further moves: (1) explain the logical failure — why does this argument fail to establish its conclusion? What premise is missing, irrelevant, or unwarranted? (2) explain the persuasive force — why does this argument still convince people despite being invalid? Fallacies persuade because they mimic valid reasoning patterns. Understanding what valid pattern is being distorted is what makes fallacy analysis genuinely useful for improving your own reasoning."
+    - "It lists every other fallacy that it can find in the text"
+    - "It proves that the conclusion of the argument is false"
+    - "It says what is missing and why the step still convinces"
+    - "It shows that the writer wanted to deceive the readers"
+  answer: 2
+  explanation: "A name is a label. The gap shows why the argument fails, and the pull shows why people believe it. Neither proves the conclusion false."
 
-- question: "Every appeal to emotion in an argument is a logical fallacy."
+- question: "Every appeal to a feeling is a fallacy."
   type: true-false
   answer: false
-  explanation: "Emotional appeals are fallacious only when they substitute for rather than supplement rational support. An appeal to pity that bypasses evidence ('my client had a hard life, so acquit him') is fallacious. But an appeal to compassion backed by documented facts that generates a warranted emotional response ('these images document what is happening — we should act') is not fallacious; the emotion is a legitimate response to the evidence. The analytic question is always whether the emotional response is doing the logical work or the evidence is."
+  explanation: "“Give the boy another day, for he had a fever” appeals to kindness and gives a real reason. It is a fallacy only when a feeling stands where a reason should be."
 
-- question: "Understanding why a fallacy is persuasive — what valid reasoning pattern it distorts — helps you reason more carefully in your own arguments."
+- question: "A fallacy often works because it looks like a good way of thinking."
   type: true-false
   answer: true
-  explanation: "Fallacies work because they resemble valid reasoning. A slippery slope fallacy persuades because real causal chains do sometimes produce runaway effects; an appeal to authority persuades because expert testimony genuinely is often reliable. By identifying what legitimate pattern a fallacy mimics, you learn to distinguish the genuine article from the distortion. This is more useful than memorizing fallacy names: it develops the ability to evaluate argument structure in unfamiliar cases."
+  explanation: "Experts are often right, so any expert sounds right. Small troubles sometimes grow, so any disaster sounds possible. Knowing the good pattern helps you to see where the copy fails."
 
-- question: "Why is naming a fallacy — saying 'that's a slippery slope' or 'that's an ad hominem' — insufficient as analysis? What additional steps are required?"
+- question: "“The tea cures colds. Mine was gone after a week of it.” Say what is missing and why it still convinces."
   type: short-answer
-  answer: "Naming identifies the category of error but does not explain it. Thorough analysis requires three steps: (1) locate the fallacy — identify exactly where in the argument the error occurs; (2) explain the logical failure — show why the argument does not establish its conclusion, what premise is missing, irrelevant, or unwarranted; (3) explain the persuasive force — identify what valid reasoning pattern the fallacy mimics and why audiences find it convincing. Without steps 2 and 3, 'that's an ad hominem' is a label without understanding."
-  explanation: "The deeper reason this matters is that fallacies often exist in borderline cases where judgment is required. An appeal to authority is not always fallacious — it depends on whether the authority is genuinely relevant and whether the claim is within their expertise. Recognizing this requires understanding the structure of legitimate appeals to authority, which is exactly what step 3 develops. Labels alone lead to mechanical application; understanding the structure enables nuanced judgment in novel situations."
+  answer: "Missing: many colds are gone after a week without tea, so we do not know that the tea did it. It convinces because what we do before we get well often seems to have helped."
+  explanation: "Both halves are needed. The first shows the gap; the second shows the good pattern that the argument copies."
 ```
 
 ## Explainer
 
-From your study of logical fallacies and logos, you know that **validity** — the property of an argument whose conclusion follows from its premises — is independent of truth. A fallacious argument has a flaw in its structure or reasoning that breaks this connection. But naming a fallacy ("that's an ad hominem") is only the beginning of analysis. The deeper work asks: exactly what goes wrong here? Why might this argument still persuade someone? And is this really a fallacy, or a borderline case?
+Finding the name of a fallacy is like reading the sign on a door. Now you go in.
 
-Consider **ad hominem** as an example. On the surface, attacking a speaker's character rather than their argument seems obviously fallacious — the truth of a claim doesn't depend on who makes it. But context matters: if a scientist's research is funded by a company with financial interest in a particular result, noting that funding relationship is not a fallacy; it's relevant to evaluating credibility. The fallacy occurs when the personal attack is treated as sufficient to dismiss the argument, rather than as one factor that warrants extra scrutiny. Spotting the difference requires understanding what role the speaker's character legitimately plays in epistemic evaluation.
+Ask three questions. Where does the argument break? What is missing? Why does it still convince?
 
-**Appeals to emotion** present similar complexity. Pure rationalists might label any emotional appeal a fallacy, but this misunderstands how reasoning and emotion interact. An appeal to pity is fallacious when used to substitute for evidence ("my client had a difficult childhood, so you can't find him guilty"); it is not fallacious when the emotional response is warranted by the facts and relevant to the conclusion ("the images from this region should move us to act — here is what they show"). The analytic question is always: does this appeal supplement the argument's logic, or does it circumvent it?
+Here is a made-up example:
+“Do not believe his story about the ferry. He is a bad cook.”
 
-Sophisticated fallacy analysis therefore moves in three directions. First, **name and locate** the fallacy — identify the specific reasoning error and where it appears. Second, **explain the logical failure** — why does this argument fail to establish its conclusion? What premise is missing, unwarranted, or irrelevant? Third, **explain the persuasive force** — fallacies often work precisely because they mimic legitimate reasoning. A slippery slope fallacy persuades because real slippery slopes exist; an appeal to authority persuades because expert testimony really is often reliable. Understanding why a fallacy persuades reveals the valid pattern of reasoning it distorts, deepening your ability to reason carefully yourself.
+Where does it break? In the step from “bad cook” to “do not believe.”
+
+What is missing? Cooking tells nothing about ferries. Whether he cooks well or badly, the story is as good as before.
+
+Why does it convince? We do trust people less when we know something bad about them. Sometimes that is right.
+
+Now look at a fair twin:
+“Do not rely on his story about the ferry. He was not on board that day.”
+
+This also speaks about him. But it bears on what he can know.
+
+The question that tells the twins apart is this: does the reason change how likely the story is?
+
+There is a second trap: the right subject, but too large a claim. “The glue firm paid him, so his report is false.” Being paid is a reason to check. It is not proof.
+
+When an argument breaks, the question is open again. You have not shown the opposite.
+
+Finally, look for the pattern in your own text. The slips that fool you there are the ones you like.

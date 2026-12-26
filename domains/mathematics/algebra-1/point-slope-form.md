@@ -19,61 +19,80 @@ status: validated
 # Point-Slope Form
 
 ## Core Idea
-Point-slope form is y − y₁ = m(x − x₁), where m is the slope and (x₁, y₁) is any known point on the line. This form is most useful when you know the slope and a point (or two points, from which you compute the slope). It comes directly from the slope definition: m = (y − y₁)/(x − x₁), rearranged. Point-slope form is often the fastest way to write a linear equation, and it converts easily to slope-intercept form by distributing and solving for y. It also appears in calculus as the basis for linear approximation.
+One point and the slope are enough to write a line: y − y₁ = m(x − x₁). Here m is the slope and (x₁, y₁) is a point you know. A line with slope 3 through (2, 5) is y − 5 = 3(x − 2). It is the slope formula, multiplied by x − x₁. Any point of the line will do.
 
 ## How It's Best Learned
-Derive it from the slope formula so students see it is not an arbitrary form but a rearrangement. Practice writing equations given a slope and a point, then given two points (find slope first, then use either point). Convert to slope-intercept form and verify both forms produce the same graph. Emphasize that either point can serve as (x₁, y₁) — the result is the same line.
+1. Write the slope formula m = (y − y₁) / (x − x₁). Multiply both sides by x − x₁.
+2. Take slope 3 and point (2, 5): y − 5 = 3(x − 2).
+3. Use a point with negative numbers. For slope 2 and (−3, 4), write y − ( ) = 2(x − ( )) first. Then fill in: y − 4 = 2(x + 3).
+4. Bring it to y = mx + b: y − 4 = 2x + 6, so y = 2x + 10.
+5. Check with the point: 2 · (−3) + 10 = 4.
+6. With two points, work out the slope first. Then use the easier point.
+7. Read one backwards: y + 1 = 5(x − 6) goes through (6, −1).
+
+If you are stuck, ask which x makes the parentheses 0.
 
 ## Common Misconceptions
-- Getting the signs wrong: writing y − 3 = m(x − (−2)) as y − 3 = m(x − 2) instead of y − 3 = m(x + 2).
-- Thinking you must always use the "first" point listed — either point works.
-- Not converting to slope-intercept form when asked (stopping at point-slope form).
+- “Slope 2 through (−3, 4) is y − 4 = 2(x − 3).” x − (−3) is x + 3.
+- “y − 3 = 4(x + 2) goes through (2, 3).” It goes through (−2, 3).
+- “You must use the first of two points.” Either one gives the same line.
+- “y − 7 = 3(x − 2) is y = 3x + 5.” The 3 also multiplies the 2: y = 3x + 1.
+- “The 7 in (2, 7) is where it crosses the y-axis.” That is only so when x is 0.
 
 ## Questions
 
 ```yaml
-- question: "A line passes through the point (−3, 4) with slope 2. Which equation correctly represents this line in point-slope form?"
+- question: "A line goes through (−3, 4) with slope 2. Which equation is it?"
   type: multiple-choice
-  options:
-    - "y − 4 = 2(x − 3)"
-    - "y − 4 = 2(x + 3)"
-    - "y + 4 = 2(x + 3)"
-    - "y − 4 = 2x − 3"
+  options: ["y − 4 = 2(x − 3)", "y − 4 = 2(x + 3)", "y + 4 = 2(x + 3)", "y − 4 = 2x + 3"]
   answer: 1
-  explanation: "The form is y − y₁ = m(x − x₁). With y₁ = 4, m = 2, and x₁ = −3, substituting literally gives y − 4 = 2(x − (−3)), which simplifies to y − 4 = 2(x + 3). Option A makes the classic sign error: it writes x − 3 instead of x + 3, dropping the double negative. The formula demands 'x minus x₁' — subtracting a negative x₁ produces addition."
+  explanation: "y₁ = 4 and x₁ = −3, and x − (−3) = x + 3. The 2 belongs to the whole parentheses."
 
-- question: "A line has slope 3 and passes through the point (2, 7). After converting to slope-intercept form, what is the y-intercept?"
+- question: "A line has slope 3 and goes through (2, 7). Where does it cross the y-axis?"
   type: multiple-choice
-  options:
-    - "1"
-    - "13"
-    - "−1"
-    - "7"
-  answer: 0
-  explanation: "Starting from point-slope form: y − 7 = 3(x − 2). Distribute: y − 7 = 3x − 6. Add 7: y = 3x + 1. The y-intercept is 1. Option D (7) is a common error — students forget to distribute the slope and incorrectly treat the y₁ value as the y-intercept. Option B (13) comes from treating the point as (−2, 7) and adding rather than subtracting."
+  options: ["at 7", "at 13", "at 1", "at −1"]
+  answer: 2
+  explanation: "y − 7 = 3(x − 2) gives y = 3x + 1. The 7 is the y at x = 2, and 13 comes from a wrong sign."
 
-- question: "When writing a line's equation in point-slope form using two given points, it doesn't matter which point you use as (x₁, y₁) — both produce the same line."
+- question: "With two points given, either one may be used as (x₁, y₁)."
   type: true-false
   answer: true
-  explanation: "Both points lie on the same line, so plugging either one into y − y₁ = m(x − x₁) produces a different-looking equation that describes the same geometric object. Distributing and simplifying both equations to slope-intercept form yields identical results. Students sometimes believe they must use the 'first' point listed, but the choice is free."
+  explanation: "The two equations look different, but both simplify to the same y = mx + b."
 
-- question: "The equation y − 3 = 4(x + 2) means the line passes through the point (2, 3)."
+- question: "The line y − 3 = 4(x + 2) goes through (2, 3)."
   type: true-false
   answer: false
-  explanation: "The form is y − y₁ = m(x − x₁), so x₁ is the value being subtracted from x. Since the equation shows (x + 2), that equals (x − (−2)), meaning x₁ = −2, not 2. The line passes through (−2, 3). This is the sign trap: when the x-coordinate is negative, subtracting it produces addition, which students misread as a positive coordinate."
+  explanation: "x + 2 is x − (−2), so it goes through (−2, 3). At x = 2 the y is 3 + 4 · 4 = 19."
 
-- question: "Where does point-slope form come from, and what two pieces of information do you need to write a linear equation using it?"
+- question: "Where does the point-slope form come from, and what must you know to use it?"
   type: short-answer
-  answer: "Point-slope form comes directly from the slope definition: m = (y − y₁)/(x − x₁). Multiplying both sides by (x − x₁) gives y − y₁ = m(x − x₁). You need the slope m and any one specific point (x₁, y₁) on the line. If two points are given instead, compute the slope first, then use either point."
-  explanation: "Recognizing point-slope form as a rearrangement of the slope definition — not an arbitrary formula — makes it easier to reconstruct and apply correctly. It also reveals why the signs matter: each variable in the formula is subtracted from its corresponding point coordinate, which is why negative coordinates produce addition in the equation."
+  answer: "From the slope formula m = (y − y₁) / (x − x₁), multiplied by x − x₁ on both sides. You need the slope and one point, or two points, which give the slope."
+  explanation: "The numbers of the point are taken away from x and y. So a negative number shows up as plus."
 ```
 
 ## Explainer
 
-You already know that **slope** measures the steepness of a line — the ratio of vertical change to horizontal change, rise over run. Point-slope form isn't a new idea layered on top of that; it's just the slope definition written in a slightly rearranged way. Starting from slope = (y − y₁)/(x − x₁), multiply both sides by (x − x₁) and you get **y − y₁ = m(x − x₁)**. That's the whole derivation. The form is worth naming because it's often the fastest route from information to equation.
+You can pin down a line with two things: one point on it and its slope. Picture holding a ruler at the point and tilting it until the slope is right. Then there is only one line it can be.
 
-The key insight is what information the form demands. To write an equation for a line, you need two pieces of data: the slope and one specific location. Point-slope form accepts exactly that. If you're given slope m = 3 and the point (2, 5), write immediately: y − 5 = 3(x − 2). No intermediate steps required. If you're given two points instead, compute the slope first (m = (y₂ − y₁)/(x₂ − x₁)), then use either point in the form — you'll get the same line either way.
+The slope formula is m = (y − y₁) / (x − x₁). Here (x₁, y₁) is the point you know, and (x, y) is any other point of the line. Multiply both sides by x − x₁ and you get the point-slope form:
+y − y₁ = m(x − x₁).
 
-Watch the signs carefully. The form is y − y₁, so if your point has a negative coordinate, subtraction of a negative becomes addition. For the point (−3, 4) with slope 2: y − 4 = 2(x − (−3)), which simplifies to y − 4 = 2(x + 3). A common error is to write x − 3 here, dropping the double negative. Reading the formula literally — "y minus y₁" and "x minus x₁" — and substituting the actual values of y₁ and x₁ prevents this mistake.
+A plain case: slope 3 and point (2, 5) give y − 5 = 3(x − 2).
 
-To convert to slope-intercept form, simply distribute m and solve for y. From y − 4 = 2(x + 3): distribute to get y − 4 = 2x + 6, then add 4 to both sides: y = 2x + 10. You'll also encounter point-slope form again in calculus, where the tangent line to a curve at a point (a, f(a)) has slope f′(a). The tangent line equation is y − f(a) = f′(a)(x − a) — exactly point-slope form, making this the algebraic template for local linear approximation.
+Here is a full example. Find the line through (−3, 4) and (1, 12).
+
+First find the slope: (12 − 4) / (1 − (−3)) = 8/4 = 2.
+Use the point (−3, 4): y − 4 = 2(x − (−3)).
+So y − 4 = 2(x + 3).
+Without parentheses: y − 4 = 2x + 6.
+Add 4: y = 2x + 10.
+
+Check it with the other point: 2 · 1 + 10 = 12. It fits.
+
+The other point works too. It gives y − 12 = 2(x − 1), which is also y = 2x + 10.
+
+The formula takes the number of the point away. So a −3 in the point shows up as + 3 in the parentheses.
+
+You can also read an equation backwards. Find the x that makes the parentheses 0. That is the x of the point.
+
+An upright (vertical) line has an undefined slope: it has no slope, so this form does not work for it. You write it as x = a number.

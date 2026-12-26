@@ -1,0 +1,148 @@
+{
+ "title": "Slope",
+ "intro": "You are learning to measure how steep a line is and which way it goes.",
+ "errors": {
+  "mixes-the-order-of-the-points": {
+   "means": "You subtracted in one order above and in the other order below.",
+   "next": "Write the second point first in both subtractions."
+  },
+  "mixes-up-zero-and-no-slope": {
+   "means": "A rise of 0 gives slope 0, but you cannot divide by a run of 0.",
+   "next": "Ask which is 0, the rise or the run."
+  },
+  "thinks-greater-means-steeper": {
+   "means": "The sign tells the direction, and the size tells the steepness.",
+   "next": "Compare the sizes without the signs."
+  },
+  "thinks-far-points-change-the-slope": {
+   "means": "Rise and run grow together, so far points give the same slope.",
+   "next": "Work it out with a second pair of points."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "forgets-the-start": {
+   "means": "You left out the number at the start.",
+   "next": "Look at x = 0. What is y there?"
+  }
+ },
+ "tasks": {
+  "read-it-from-the-grid": {
+   "title": "Read it from the grid",
+   "about": "This checks that you can read the slope from a drawn line."
+  },
+  "from-points-and-tables": {
+   "title": "From points and tables",
+   "about": "This checks that you can work out the slope from numbers."
+  },
+  "rise-run-and-reasons": {
+   "title": "Rise, run and reasons",
+   "about": "This checks that you know what a slope tells and where slips happen."
+  },
+  "stairs-under-a-line": {
+   "title": "Stairs under a line",
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "You will draw a line through {a} and {b}.",
+   "say": "1. Mark both points and draw the line far past both.\n2. Draw one stair under or over the line: first across, then up or down.\n3. Write rise over run and shorten it.\nCheck: you find {m}.\n4. Draw a stair twice as long and one that starts elsewhere. Do all slopes agree?\n5. Turn the paper upside down. Does the line still go the same way, up or down?\n6. Write two sentences: why does every stair give the same slope?",
+   "watch": [
+    {
+     "see": "If the slopes of two stairs differ:",
+     "means": "A corner may not sit on the line.",
+     "next": "Start each stair at a crossing of the squares that the line hits."
+    },
+    {
+     "see": "If your number came out turned over:",
+     "means": "You may have put run on top.",
+     "next": "Say it aloud: up or down first, then across."
+    },
+    {
+     "see": "If the minus is missing:",
+     "means": "The line goes down from left to right.",
+     "next": "Walk the line with a finger from left to right."
+    },
+    {
+     "see": "If all stairs agree:",
+     "means": "Long and short stairs are the same shape, only larger or smaller.",
+     "next": "Draw a line with the slope turned over and compare."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "slop.i1": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i1.why": "Rise over run is 6/2.",
+  "slop.i2": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i2.why": "Going down is a negative rise: −4/8.",
+  "slop.i3": "What do you know about its slope? Tap one. Then tap the check mark.",
+  "slop.i3.why": "The run is 5 − 5 = 0, and nothing can be divided by 0. The line is upright.",
+  "slop.i4": "What do you know about its slope? Tap one. Then tap the check mark.",
+  "slop.i4.why": "The rise is 0, and 0/7 is 0. The line is level.",
+  "slop.i5": "Which line is steeper? Tap one. Then tap the check mark.",
+  "slop.i5.why": "For 1 to the right, P goes 5 down and Q goes only 2 up.",
+  "slop.i6": "Which line is steeper? Tap one. Then tap the check mark.",
+  "slop.i6.why": "4/3 is more than 1, and 3/4 is less than 1.",
+  "slop.i7": "What do the two lines share? Tap one. Then tap the check mark.",
+  "slop.i7.why": "One goes up and the other goes down, equally fast.",
+  "slop.i8": "Who found the slope? Tap one. Then tap the check mark.",
+  "slop.i8.why": "Both give 3/2. Turning both subtractions around changes two signs, and they cancel.",
+  "slop.i9": "What is wrong with it? Tap one. Then tap the check mark.",
+  "slop.i9.why": "It starts from (5, 9) above but from (1, 3) below. That gives −3/2 in place of 3/2.",
+  "slop.i10": "Which could be its slope? Tap one. Then tap the check mark.",
+  "slop.i10.why": "Falling lines have negative slopes, however gentle they are.",
+  "slop.i11": "How much does y change when x grows by 1? Tap one. Then tap the check mark.",
+  "slop.i11.why": "−12 / 4 = −3 for each step of 1.",
+  "slop.i12": "Which point lies on it too? Tap one. Then tap the check mark.",
+  "slop.i12.why": "1 to the right and 2 up.",
+  "slop.i13": "Which point lies on it too? Tap one. Then tap the check mark.",
+  "slop.i13.why": "3 to the right and 2 down.",
+  "slop.i14": "What does the slope tell? Tap one. Then tap the check mark.",
+  "slop.i14.why": "It is 55 miles for each hour.",
+  "slop.i15": "What happens to the tank? Tap one. Then tap the check mark.",
+  "slop.i15.why": "y is gallons and x is minutes, so the slope is gallons for each minute.",
+  "slop.i16": "What is the pay for one hour? Tap one. Then tap the check mark.",
+  "slop.i16.why": "(75 − 30) / (5 − 2) = 45/3 = 15.",
+  "slop.i17": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i17.why": "y grows by 2 while x grows by 5: 2/5 = 0.4.",
+  "slop.i18": "What do you know about these points? Tap one. Then tap the check mark.",
+  "slop.i18.why": "From the first to the second the slope is 2, from the second to the third it is 4.",
+  "slop.i19": "What about their slopes? Tap one. Then tap the check mark.",
+  "slop.i19.why": "Rise and run grow by the same factor, so the ratio stays.",
+  "slop.i20": "Which pair of slopes breaks this? Tap one. Then tap the check mark.",
+  "slop.i20.why": "The line with −4 is steeper, but −4 is less than 1.",
+  "slop.i21": "Which line breaks this? Tap one. Then tap the check mark.",
+  "slop.i21.why": "Its run is always 0. The level line does have a slope: 0.",
+  "slop.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i22.why": "x of the first point is −2, so the run is 4 − (−2) = 6. The slope is −2.",
+  "slop.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i23.why": "2 − 8 is −6, so the slope is −6/3 = −2.",
+  "slop.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i24.why": "10/2 is 5. The fraction was turned over at the end.",
+  "slop.i25": "What is its slope? Tap one. Then tap the check mark.",
+  "slop.i25.why": "Rise 1 over run 12.",
+  "slop.i26": "Which ramp is steeper? Tap one. Then tap the check mark.",
+  "slop.i26.why": "2/20 is 1/10, and 3/36 is only 1/12.",
+  "slop.i27": "What is y when x is 100? Tap one. Then tap the check mark.",
+  "slop.i27.why": "The line is level, so y never changes.",
+  "slop.i28": "How far up does it go for 10 to the right? Tap one. Then tap the check mark.",
+  "slop.i28.why": "10 is 5 runs of 2, and each brings a rise of 5.",
+  "slop.i29": "What is k? Tap one. Then tap the check mark.",
+  "slop.i29.why": "For a run of 2 the rise is 8, and 1 + 8 = 9.",
+  "slop.i30": "Where is the point with x = 2 on each? Tap one. Then tap the check mark.",
+  "slop.i30.why": "The rise is 2 times the slope: 6 and −6.",
+  "slop.i31": "Who has a slope that exists? Tap one. Then tap the check mark.",
+  "slop.i31.why": "0/5 is 0, a level line. Dividing by 0 is not possible."
+ }
+}

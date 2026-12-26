@@ -1,0 +1,137 @@
+{
+ "title": "Rectangles",
+ "intro": "You are learning what is true of every rectangle, and how to be sure that a shape is one.",
+ "errors": {
+  "overlooks-a-contradiction": {
+   "means": "These facts cannot hold together in a rectangle.",
+   "next": "Test each fact against four right angles."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given are enough.",
+   "next": "Find what follows from them step by step."
+  },
+  "says-settled-although-it-is-open": {
+   "means": "Another shape fits these facts too.",
+   "next": "Try to draw a second, different figure with them."
+  },
+  "shuts-out-a-special-one": {
+   "means": "A special rectangle, such as a square, is still a rectangle.",
+   "next": "Check whether all four angles are 90°."
+  }
+ },
+ "tasks": {
+  "how-long-is-the-diagonal": {
+   "title": "How long is the diagonal?",
+   "about": "This checks that you can find a diagonal or a side of a rectangle."
+  },
+  "rectangle-or-not": {
+   "title": "Rectangle or not?",
+   "about": "This checks that you can decide what the facts force, allow or rule out."
+  },
+  "two-equal-strips": {
+   "title": "Two equal lines",
+   "materials": "paper, a ruler, a pencil, a protractor or the corner of a sheet",
+   "setup": "Draw two lines of {s} that cross exactly in the middle of both, with {w} between them.",
+   "say": "1. Guess what shape the four ends make.\n2. Join them. Test each corner with a sheet corner.\n3. Change the angle and draw again. What stays?\n4. Which angle gives a square?\n5. Now cross lines of {u} in their middles. What do you get?\n6. Why right angles? There are four triangles with two equal sides. Their eight base angles make 360°.",
+   "watch": [
+    {
+     "see": "If a corner is clearly not 90°:",
+     "means": "One line is not cut in half.",
+     "next": "Measure both halves of both lines."
+    },
+    {
+     "see": "If you called the last shape a rectangle:",
+     "means": "Its diagonals differ, so it is only a parallelogram.",
+     "next": "Lay a sheet corner into it."
+    },
+    {
+     "see": "If your reason was that it looks right:",
+     "means": "A reason starts from equal lengths.",
+     "next": "Name the four equal lengths and the triangles that have two of them."
+    },
+    {
+     "see": "When you call the two base angles a and b and find a + b = 90°:",
+     "means": "That completes the proof.",
+     "next": "Check it: each corner is a + b, and four corners make 360°."
+    }
+   ]
+  },
+  "is-the-frame-straight": {
+   "title": "Is the frame straight?",
+   "materials": "string or a tape measure, paper, a pencil",
+   "setup": "Take {t}. Work from the floor.",
+   "say": "1. Measure the two long and the two short sides. Is each pair equal? What shape is it for sure?\n2. Stretch the string corner to opposite corner. Compare with the other diagonal.\n3. What do you know now? Why were both steps needed?\n4. Someone writes:\n{w}\nWhat is missing or wrong? Check: {g}\n5. Draw a shape that shows it.\n6. Write both steps as a rule for a carpenter.",
+   "watch": [
+    {
+     "see": "If you measured only the diagonals:",
+     "means": "A trapezoid with equal slanted sides has equal diagonals too.",
+     "next": "Draw such a trapezoid."
+    },
+    {
+     "see": "If the diagonals differ by a few millimeters:",
+     "means": "Real things and strings are not exact.",
+     "next": "Measure again from corner tip to corner tip."
+    },
+    {
+     "see": "When your rule names equal opposite sides and equal diagonals:",
+     "means": "That is what builders do.",
+     "next": "Say why the rule needs no protractor."
+    }
+   ],
+   "safety": "Work from the floor. No climbing.",
+   "values": {
+    "a table top": "a table top",
+    "a door frame, seen from the floor on a drawing you make of it": "a drawing that you make of a door frame",
+    "a picture frame or a tray": "a picture frame or a tray",
+    "a sheet of paper": "a sheet of paper",
+    "equal diagonals alone are not enough; first show that opposite sides are equal": "equal diagonals alone are not enough; first show that opposite sides are equal.",
+    "a pushed frame has equal opposite sides too; the diagonals must be equal": "a pushed frame has equal opposite sides too; the diagonals must be equal.",
+    "that needs a parallelogram first": "that needs a parallelogram first.",
+    "a square has four right angles, so it is one": "a square has four right angles, so it is one."
+   }
+  }
+ },
+ "lines": {
+  "rect": "A closed shape has four sides. What do these facts tell? Tap one. Then tap the check mark.",
+  "rect.yes": "These facts force four right angles.",
+  "rect.open": "A rectangle fits the facts, and so does another shape.",
+  "rect.no": "One of the facts breaks a rule for rectangles.",
+  "rect.w1": "They share 360°, so each is 90°.",
+  "rect.w2": "360 − 3 · 90 = 90, so the fourth is one too.",
+  "rect.w3": "The opposite angle is 90° too, and the neighbors are 180 − 90 = 90.",
+  "rect.w4": "Equal diagonals make a parallelogram a rectangle.",
+  "rect.w5": "They halve each other: a parallelogram. They are equal: a rectangle.",
+  "rect.w6": "It has four right angles. Equal sides are allowed.",
+  "rect.w7": "A rhombus is a parallelogram, so all its angles are 90°. It is a square.",
+  "rect.w8": "The sides run straight across and straight up.",
+  "rect.w9": "The slopes 1/2 and −2 take turns, so every corner is a right angle.",
+  "rect.w10": "Parallel pairs make a parallelogram. One right angle does the rest.",
+  "rect.w11": "Each corner looks at a diameter, so each angle is 90°.",
+  "rect.w12": "The other three angles share 270° in many ways.",
+  "rect.w13": "A trapezoid with equal slanted sides has equal diagonals as well.",
+  "rect.w14": "That makes a parallelogram. It may be slanted.",
+  "rect.w15": "It is a parallelogram. The angles can still change.",
+  "rect.w16": "The top side may still be slanted.",
+  "rect.w17": "This holds for every parallelogram.",
+  "rect.w18": "It is a rhombus, with or without right angles.",
+  "rect.w19": "A square has this. So does a kite.",
+  "rect.w20": "A slanted trapezoid has this too.",
+  "rect.w21": "A kite can have two right angles across from each other.",
+  "rect.w22": "A rectangle and many other shapes fit.",
+  "rect.w23": "A rectangle has only angles of 90°.",
+  "rect.w24": "In a rectangle both diagonals are equal.",
+  "rect.w25": "In a rectangle the equal sides lie across from each other.",
+  "rect.w26": "A rectangle has only angles of 90°.",
+  "rect.w27": "A rectangle has two such pairs.",
+  "rect.w28": "Opposite sides of a rectangle are equal.",
+  "rect.w29": "The angles should all be 90°.",
+  "rect.w30": "In a rectangle each diagonal is halved by the other.",
+  "rect.w31": "The left side leans: it goes 1 across and 3 up.",
+  "rect.w32": "With a right angle it would be 5: 3² + 4² = 25.",
+  "rect.w33": "Four are needed."
+ }
+}

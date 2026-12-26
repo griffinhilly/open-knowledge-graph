@@ -20,60 +20,94 @@ status: validated
 # Argument From Authority
 
 ## Core Idea
-Appeals to authority support claims by referencing the expertise, experience, or reputation of credible sources. This is especially useful when discussing complex topics where readers lack expertise, but fails if the authority lacks genuine credibility, is outside their expertise, or if you misrepresent their position. Effective authority arguments choose sources with clear expertise in the relevant domain, acknowledge limitations in their authority, and explain why their expertise matters to your specific claim. The most powerful authority arguments show not just what an expert says but why their expertise matters.
+Nobody can test everything, so we lean on people who know. That is good reasoning if the person can be named and knows this very field. The words must be quoted rightly, and others in the field should mostly agree. A famous swimmer is no expert on toothpaste. Even a good expert makes a claim likely, not certain.
 
 ## How It's Best Learned
-For a claim you want to support, identify an authority in that domain. Research their background, publications, and standing in their field. Then write a brief argument using that authority as evidence. Include a sentence explaining why this person is credible on this specific topic.
+1. Find a sentence in which somebody leans on a person or an office.
+2. Ask who it is and write the name. With no name, the support has no weight.
+3. Ask which field the person knows. Does the claim belong to it?
+4. Ask what exactly was said, and compare word for word.
+5. Ask whether others who know the field agree.
+6. If somebody is paid to say it, look for a second source.
+7. Write “This makes it likely, because …” or “This does not show it, because …”
+
+Try it on a package or an ad at home.
+
+If you are stuck, ask who would be the right person for this question. You can do this alone or with a partner.
 
 ## Common Misconceptions
-An expert in one field is not necessarily credible in another; relevance of expertise matters. Another misconception is that disagreement among experts discredits an authority; expert disagreement is intellectually honest and common.
+- “Experts can be wrong, so their word is worth nothing.” It makes a claim more likely.
+- “Pointing to an expert is always a mistake.” It is one only when the person does not know this field, or when it is meant to end the talk.
+- “A doctor said it.” A doctor of what?
+- “She is paid, so it is false.” It may be true; look for a second source.
+- “Two experts disagree, so all opinions are equal.” Look how many hold each view, and why.
 
 ## Questions
 
 ```yaml
-- question: "A Nobel Prize-winning physicist appears on a podcast and argues that a particular homeopathic remedy cures the common cold. Is this a valid appeal to authority?"
+- question: "Which appeal to an authority is sound?"
   type: multiple-choice
   options:
-    - "Yes — Nobel laureates have demonstrated exceptional intelligence, making them credible on any complex topic"
-    - "No — physics expertise does not transfer to medicine; this authority is cited outside their domain of expertise"
-    - "Yes — as long as we accurately quote what they said, the argument is valid"
-    - "No — scientists should never discuss topics outside their primary research specialization"
+    - "A swimmer says this toothpaste is best."
+    - "A roofer who climbed up says two tiles broke."
+    - "Scientists say that humming makes us happy."
+    - "An actor who plays a vet explains cat food."
   answer: 1
-  explanation: "Expertise is domain-specific. A Nobel Prize in physics establishes credibility in physics, not medicine. The three conditions for a valid authority argument require the authority to have genuine expertise in the *specific* domain of the claim. A physicist making medical claims is outside their domain regardless of their general brilliance — this is the classic ad verecundiam fallacy. Option D overstates: scientists can discuss adjacent areas, but citations must stay within their area of genuine expertise."
+  explanation: "She knows roofs, and she has looked. The others have the wrong field, or no name."
 
-- question: "Climate scientists publicly disagree about the precise rate of future sea-level rise. Does this expert disagreement weaken an appeal to climate authority on that question?"
+- question: "A bird expert sees one photo and says that the nest is probably a blackbird’s. What may you conclude?"
   type: multiple-choice
   options:
-    - "Yes — any expert disagreement signals that the field lacks reliable knowledge, undermining all authority appeals"
-    - "No — disagreement among credentialed experts within a field reflects genuine intellectual uncertainty, which is intellectually honest, not disqualifying"
-    - "Yes — you should only cite authorities when experts universally agree"
-    - "No — expert disagreement is completely irrelevant to evaluating whether an authority appeal is valid"
-  answer: 1
-  explanation: "Expert disagreement within a field is a sign of intellectual honesty and indicates the question is genuinely unsettled — it does not discredit the field or each individual authority. The right response is to note the disagreement and treat a single authority citation as less decisive, not to abandon authority appeals altogether. The key distinction is between credentialed experts disagreeing with each other (legitimate uncertainty) versus credentialed experts disagreeing with non-experts (the experts' position remains authoritative)."
+    - "It is certain, as she is an expert."
+    - "It is worthless, as it is only one photo."
+    - "It is likely, and a closer look would help."
+    - "It is false, for she said only “probably.”"
+  answer: 2
+  explanation: "Her field gives her word weight. Her own “probably” tells you how much."
 
-- question: "A valid authority argument requires that the cited expert have genuine expertise specifically in the domain of the claim, not merely in an adjacent or related field."
-  type: true-false
-  answer: true
-  explanation: "Domain-specificity is one of the three essential conditions. An expert nutritionist is credible on dietary health but not on agricultural economics or food policy law, even though all three touch on food. The closer the cited claim sits to the authority's actual area of training and publication, the stronger the appeal."
-
-- question: "When two recognized experts in the same field publicly disagree, the correct response is to discard both of their testimony and seek non-expert sources instead."
+- question: "If the person who praises a product is paid for it, the claim must be false."
   type: true-false
   answer: false
-  explanation: "Expert disagreement calls for nuance, not abandonment of expertise. The right response is to acknowledge that the question is genuinely contested among specialists, note the state of disagreement, and avoid treating either authority as definitively settling the matter. Non-expert sources are generally *less* reliable than disagreeing experts, not more. Discarding credentialed testimony in favor of non-expert opinion inverts the reasoning behind authority appeals."
+  explanation: "It may be true. The money is a reason to look for a second source that is not paid."
 
-- question: "What three conditions must be met for an argument from authority to be legitimate, and what happens when each condition fails?"
+- question: "When experts in a field disagree, quoting one of them settles the question."
+  type: true-false
+  answer: false
+  explanation: "One name is then not enough. Say who disagrees, and look at the reasons."
+
+- question: "The expert said, “It may help some people.” The ad says, “Experts: it helps!” What has changed?"
   type: short-answer
-  answer: "The authority must have genuine expertise in the relevant domain; the claim must fall within that domain; and the authority must be accurately represented. When expertise is absent or mismatched, the argument commits the ad verecundiam fallacy. When the claim falls outside the authority's domain, even genuine expertise doesn't transfer. When the authority is misquoted or taken out of context, the argument fails even if the source is perfectly credentialed."
-  explanation: "These three conditions together define the difference between a legitimate epistemic shortcut (rational deference to genuine expertise) and a rhetorical manipulation (invoking a prestigious name to lend unearned credibility). Checking all three conditions is the practical skill: Who are they? Is this their area? Is this what they actually said?"
+  answer: "“May” and “some people” have disappeared, and one expert has become several. The claim is now much bigger than what was said."
+  explanation: "Lay the two sentences side by side and look for the small words first."
 ```
 
 ## Explainer
 
-From your study of ethos and credibility, you know that audiences trust speakers or writers who demonstrate relevant knowledge, good judgment, and trustworthiness. **Argument from authority** extends that principle to evidence: you support a claim not only with your own reasoning but by invoking the expertise of credible sources. This is one of the most common and legitimate forms of evidence — especially when the claim involves specialized knowledge your audience can't evaluate directly. The challenge is using it rigorously, because the same structure that makes authority arguments powerful also makes them easy to abuse.
+You want to know whether an old bridge will carry a truck. Whom do you ask? Not the best driver, but somebody who tests bridges.
 
-The core mechanism is a transfer of credibility. You make a claim that requires expertise to evaluate; you cite someone with that expertise who agrees; the audience, unable to fully evaluate the claim independently, has grounds to provisionally accept it. This is rational behavior, not intellectual laziness — most of us extend rational trust to doctors, engineers, and economists on claims within their fields, because the alternative (evaluating every claim from first principles) is impossible. The argument from authority makes this trust explicit and available for scrutiny.
+We lean on other people all the time, because nobody can check everything. That is no mistake. The trick is to lean on the right person.
 
-For the argument to hold, three conditions must be met. First, the authority must have **genuine expertise** in the relevant domain — not just fame, credentials in an adjacent field, or general intelligence. A Nobel Prize-winning physicist citing a climate scientist's findings is a valid authority appeal; the same physicist *making their own* climate claims without domain training is not, regardless of their general brilliance. Second, the **claim must fall within the authority's domain**: invoking a nutritionist on questions of food policy is legitimate; invoking them on questions of agricultural economics is not. Third, you must **accurately represent what the authority said** — misquoting, quoting out of context, or cherry-picking one statement from a larger nuanced position undermines the argument even when the source is genuinely authoritative.
+Ask four questions. Who is it, by name? Does this person know this very field? What exactly was said? Do others who know the field agree?
 
-The **illegitimate version** of this argument — the fallacy of *ad verecundiam* (appeal to inappropriate authority) — occurs when one or more of these conditions fail. Celebrity endorsements, cross-domain expertise claims, and anonymous "studies show" appeals all fail the conditions. Understanding this helps you both construct valid authority arguments and **challenge weak ones**. When an opponent cites an authority, ask: Is this person an expert in the specific claim being made? Are their findings in this area representative of the field's consensus, or an outlier? Is the citation accurate and in context? Expert disagreement is worth noting — it tells you the question is genuinely unsettled and a single authority citation shouldn't be treated as decisive. But disagreement among credentialed experts within a field is different from disagreement between credentialed experts and non-experts: the latter doesn't weaken the authority argument, it confirms it.
+Here is a made-up ad: “Dentists agree: Blinkolin is the best toothpaste!”
+
+Step 1: Who? No names are given.
+
+Step 2: Which field? Dentistry would fit.
+
+Step 3: What was said? The small print reads, “Asked: 5 dentists. 4 said that Blinkolin is a good toothpaste.”
+
+Step 4: Compare. “A good one” has become “the best,” and four dentists have become just “dentists.”
+
+Step 5: Conclude. Four dentists think it is good. The ad has not shown that it is the best, though that could still be true.
+
+Knowledge comes in degrees. An expert makes a claim more likely, not certain. A reason can travel further than a name, because you can check it yourself. When experts disagree, say how many are on each side and why.
+
+Leaning on someone who is no authority on the matter has a Latin name, “ad verecundiam.”
+
+Words also change on the way. “May help some people” can turn into “helps.” So look for the small words, such as “may,” “some” and “probably.” If someone who gains money says a thing, that does not make it false. It is a reason to look for a second source.
+
+A study of 15 people is not a fact about everyone. Keep your claim as big as what was found.
+
+Trust is a good tool, as long as you ask: trust in what?
 

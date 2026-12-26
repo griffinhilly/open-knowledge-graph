@@ -1,0 +1,961 @@
+{
+ "topic": "combinations",
+ "learner": "self",
+ "understand": {
+  "q": "in how many ways can one choose a group if the order does not matter?",
+  "word": "such a choice is called a combination; C(n, r) = number of groups of r out of n",
+  "rule": "count as if the order mattered, then divide by the number of orders of one group: C(8, 3) = 8 × 7 × 6 / (3 × 2 × 1) = 56",
+  "test": "test: swap two; is it a new result? pizza no, podium yes",
+  "sym": "taking r = leaving n − r, so C(n, r) = C(n, n − r)",
+  "edge": "C(n, 0) = 1 and C(n, n) = 1",
+  "catch": "with a condition: first place the ones who must be in, or count all and take away those that are not allowed",
+  "twin": "permutations has the list card “some of many” and the game order or repeat; here: groups, their mirror image, and conditions"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out the number of groups"
+  },
+  "catch": {
+   "claim": "transfer",
+   "does": "counts groups with a condition and uses the mirror image"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells if two notes show one result or two"
+  },
+  "pairs": {
+   "claim": "explain",
+   "does": "shows why taking 2 of 5 equals leaving 3"
+  },
+  "triangle": {
+   "claim": "transfer",
+   "does": "finds how the rows of the triangle hang together"
+  }
+ },
+ "errors": {
+  "counts-each-group-many-times": {
+   "looks": "counts each group several times",
+   "suggests": "you counted as if the order mattered",
+   "next": "write one group in all its orders: how often was it counted?"
+  },
+  "multiplies-the-two-numbers": {
+   "looks": "multiplies the two numbers",
+   "suggests": "both stand in the task",
+   "next": "try it with 2 out of 3: list them"
+  },
+  "divides-by-the-wrong-count": {
+   "looks": "divides by the wrong number",
+   "suggests": "a group of 3 has 6 orders, not 3",
+   "next": "list the orders of one group"
+  },
+  "mixes-up-n-and-r": {
+   "looks": "mixes up what the two numbers mean",
+   "suggests": "the first is how many there are, the second how many are taken",
+   "next": "say it aloud: r out of n"
+  },
+  "leaves-out-one-too-many": {
+   "looks": "takes a neighbor of the right number",
+   "suggests": "the idea is right, the number is one off",
+   "next": "taken + left = all"
+  },
+  "takes-nothing-for-no-way": {
+   "looks": "takes nothing for no way",
+   "suggests": "nothing is taken, so it seems that there is nothing to count",
+   "next": "write the result: an empty hand is one result"
+  },
+  "lists-without-a-plan": {
+   "looks": "lists only some of them",
+   "suggests": "there was no fixed plan",
+   "next": "keep the first one fixed and go through the others"
+  },
+  "forgets-the-condition": {
+   "looks": "leaves out the condition",
+   "suggests": "the number is right for the task without it",
+   "next": "list a few groups and cross out those that are not allowed"
+  },
+  "takes-away-too-much": {
+   "looks": "takes away too much",
+   "suggests": "something had to go, but less",
+   "next": "list those that fall out"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "adds instead of multiplying",
+   "suggests": "two choices are made, one and then the other",
+   "next": "draw it: with each first choice go all second ones"
+  },
+  "forgets-a-case": {
+   "looks": "forgets a case",
+   "suggests": "one kind of result is easy to overlook",
+   "next": "ask: none at all? both at once?"
+  },
+  "lets-one-come-again": {
+   "looks": "lets the same one be chosen twice",
+   "suggests": "nobody can be chosen twice here",
+   "next": "look for “AA” in your list"
+  },
+  "thinks-the-order-is-idle": {
+   "looks": "says that it is the same result",
+   "suggests": "the same names occur, or nearly the same",
+   "next": "ask: does anything change for somebody if I swap two?"
+  },
+  "thinks-the-order-counts": {
+   "looks": "says that the order makes the difference",
+   "suggests": "they do stand in another order",
+   "next": "ask: what is noted here, a group or a ranking?"
+  },
+  "overlooks-a-member": {
+   "looks": "says that different ones are named",
+   "suggests": "the lists look different",
+   "next": "cross off one name after the other in both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-choice-or-two",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sam",
+    "groups": {
+     "s": "the same result, written in two orders",
+     "o": "two different results, though the same ones are named",
+     "m": "two different results, because not the same ones are named"
+    },
+    "items": [
+     {
+      "t": "Pizza toppings: “corn, onion, ham”\n“ham, corn, onion”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Who helps to carry chairs? “Ana, Ben, Kim”\n“Kim, Ana, Ben”",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Cards in your hand at the end: “2, 7, king”\n“king, 2, 7”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Shirts in the suitcase: “red, blue, green”\n“green, blue, red”",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Two teams play each other once: “Reds and Blues”\n“Blues and Reds”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Fruit for the smoothie, all in the blender at once: “plum, pear, kiwi”\n“kiwi, plum, pear”",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "The three who go on to the final, all in the same way: “lanes 2, 4, 5”\n“lanes 5, 2, 4”",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Lotto numbers on a ticket: “3, 11, 28”\n“28, 3, 11”",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Books borrowed on Monday: “the atlas, the novel”\n“the novel, the atlas”",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "A line through two points: “from P to Q”\n“from Q to P”",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "The colors on a mug that is painted all over with dots: “white, black, gold”\n“gold, white, black”",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "o": "thinks-the-order-counts",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Gold, silver, bronze: “Ana, Ben, Kim”\n“Kim, Ana, Ben”",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "The code of a bike lock: “2, 7, 4”\n“4, 2, 7”",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Captain and deputy: “Mia, Tom”\n“Tom, Mia”",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Playing order at a concert: “drum, flute, harp”\n“harp, drum, flute”",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "The word on the tiles: “T, E, A”\n“E, A, T”",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Home team and visitors: “Reds, Blues”\n“Blues, Reds”",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "A tower of three blocks, from the bottom up: “white, black, gold”\n“gold, white, black”",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Route through three towns: “Lund, Mora, Falun”\n“Falun, Lund, Mora”",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Who gets which prize, a kite and a ball: “Ina, Leo”\n“Leo, Ina”",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "The three wheels of a number machine from left to right: “3, 1, 8”\n“8, 3, 1”",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Who bats first, second, third: “Omar, Nia, Tess”\n“Tess, Omar, Nia”",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "m": "overlooks-a-member"
+      }
+     },
+     {
+      "t": "Pizza toppings: “corn, onion, ham”\n“ham, corn, olives”",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Who helps to carry chairs? “Ana, Ben, Kim”\n“Kim, Ana, Bea”",
+      "g": "m",
+      "w": "r24",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Cards in your hand at the end: “2, 7, king”\n“king, 2, 9”",
+      "g": "m",
+      "w": "r25",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Shirts in the suitcase: “red, blue, green”\n“green, white, red”",
+      "g": "m",
+      "w": "r26",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "The three who go on to the final: “lanes 2, 4, 5”\n“lanes 5, 2, 3”",
+      "g": "m",
+      "w": "r27",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Lotto numbers on a ticket: “3, 11, 28”\n“28, 3, 12”",
+      "g": "m",
+      "w": "r28",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "The code of a bike lock: “2, 7, 4”\n“4, 2, 9”",
+      "g": "m",
+      "w": "r29",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Route through three towns: “Lund, Mora, Falun”\n“Falun, Lund, Boden”",
+      "g": "m",
+      "w": "r30",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Fruit for the smoothie: “plum, pear, kiwi”\n“kiwi, plum, peach”",
+      "g": "m",
+      "w": "r31",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Playing order at a concert: “drum, flute, harp”\n“harp, drum, lute”",
+      "g": "m",
+      "w": "r32",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     },
+     {
+      "t": "Books borrowed on Monday: “the atlas, the novel”\n“the novel, the diary”",
+      "g": "m",
+      "w": "r33",
+      "e": {
+       "s": "thinks-the-order-is-idle",
+       "o": "thinks-the-order-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-groups",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "counting",
+   "items": 8,
+   "params": {
+    "forms": [
+     "comb"
+    ]
+   }
+  },
+  {
+   "id": "groups-with-a-catch",
+   "can": "catch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "C(10, 8) is hard to list.",
+      "a": "C(10, 2)",
+      "no": {
+       "C(8, 2)": "mixes-up-n-and-r",
+       "C(10, 3)": "leaves-out-one-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "C(12, 10)",
+      "a": "66",
+      "no": {
+       "120": "mixes-up-n-and-r",
+       "132": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "C(9, 0)",
+      "a": "1",
+      "no": {
+       "0": "takes-nothing-for-no-way",
+       "9": "mixes-up-n-and-r"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "C(7, 7)",
+      "a": "1",
+      "no": {
+       "7": "mixes-up-n-and-r",
+       "5,040": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "C(8, 1)",
+      "a": "8",
+      "no": {
+       "1": "takes-nothing-for-no-way",
+       "28": "mixes-up-n-and-r"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Kim, Leo, Mia, Nia, Omar: two may ride along.",
+      "a": "KL, KM, KN, KO, LM, LN, LO, MN, MO, NO",
+      "no": {
+       "KL, LM, MN, NO, OK": "lists-without-a-plan",
+       "KL, LK, KM, MK, KN, NK, KO, OK, LM, ML": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Six friends, three may ride along. Ana has to be one of them.",
+      "a": "10",
+      "no": {
+       "20": "forgets-the-condition",
+       "15": "mixes-up-n-and-r"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Six friends, three may ride along. Ben cannot come.",
+      "a": "10",
+      "no": {
+       "20": "forgets-the-condition",
+       "60": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Seven players, three start. Ina and Ivo both have to start.",
+      "a": "5",
+      "no": {
+       "35": "forgets-the-condition",
+       "10": "mixes-up-n-and-r"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Five friends, two may go. Tom and Tess will not go together.",
+      "a": "9",
+      "no": {
+       "10": "forgets-the-condition",
+       "8": "takes-away-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "4 poems and 3 songs. You want 2 poems and 1 song for the evening.",
+      "a": "18",
+      "no": {
+       "9": "adds-instead-of-multiplying",
+       "35": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "3 soups and 4 cakes. You take one of each.",
+      "a": "12",
+      "no": {
+       "7": "adds-instead-of-multiplying",
+       "21": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Five marbles: 2 red and 3 blue, all with different numbers. You take 2.",
+      "a": "7",
+      "no": {
+       "6": "forgets-a-case",
+       "10": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Five marbles: 2 red and 3 blue, all with different numbers. You take 2.",
+      "a": "3",
+      "no": {
+       "6": "counts-each-group-many-times",
+       "9": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Eight teams play in a group. Each plays each other team once.",
+      "a": "28",
+      "no": {
+       "56": "counts-each-group-many-times",
+       "64": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A hall with 6 guests: everybody shakes everybody's hand once.",
+      "a": "15",
+      "no": {
+       "30": "counts-each-group-many-times",
+       "36": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4 stickers, all different. You may take as many as you like, or none.",
+      "a": "16",
+      "no": {
+       "10": "forgets-a-case",
+       "24": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Six points on a circle. Three of them make the corners of a triangle.",
+      "a": "20",
+      "no": {
+       "120": "counts-each-group-many-times",
+       "18": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pentagon has 5 corners. A line inside that joins two corners which are not neighbors is called a diagonal.",
+      "a": "5",
+      "no": {
+       "10": "forgets-the-condition",
+       "20": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Five chairs in a row. Two are to stay empty, but not two side by side.",
+      "a": "6",
+      "no": {
+       "10": "forgets-the-condition",
+       "12": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "8 × 7 × 6 / (3 × 2 × 1)",
+      "a": "how many groups of 3 there are among 8",
+      "no": {
+       "how many orders 8 things have": "mixes-up-n-and-r",
+       "how 8 things go into 3 boxes": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "8 × 7 × 6 / (3 × 2 × 1)",
+      "a": "Each group of 3 stands in the list 6 times.",
+      "no": {
+       "There are 6 groups.": "mixes-up-n-and-r",
+       "The last three of the 8 do not count.": "takes-away-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ada counts groups of 2 out of 9: 9 × 8 = 72.",
+      "a": "that each pair is counted twice",
+      "no": {
+       "that one may be taken twice": "lets-one-come-again",
+       "that 9 and 8 have to be added": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ivo: C(6, 2) = 6 × 5 / 2 = 15. Then he works out C(6, 4).",
+      "a": "15",
+      "no": {
+       "30": "counts-each-group-many-times",
+       "24": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "C(5, 2) = 10 and C(5, 3) = 10.",
+      "a": "Whoever takes 2 leaves 3.",
+      "no": {
+       "2 and 3 are neighbors.": "leaves-out-one-too-many",
+       "2 + 3 gives 5, and 5 × 2 is 10.": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The numbers C(4, 0) to C(4, 4) are 1, 4, 6, 4, 1.",
+      "a": "the ways to take 2 of 4",
+      "no": {
+       "the ways to take 6 of 4": "mixes-up-n-and-r",
+       "the orders of 3 things": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One more person joins a group of 5. Two are chosen.",
+      "a": "5",
+      "no": {
+       "1": "forgets-a-case",
+       "10": "counts-each-group-many-times"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A bag has 10 apples, all different. Somebody takes 3, somebody else 7.",
+      "a": "Both have equally many.",
+      "no": {
+       "The one who takes 7.": "mixes-up-n-and-r",
+       "The one who takes 3.": "leaves-out-one-too-many"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "There are 10 pairs among a number of friends.",
+      "a": "5",
+      "no": {
+       "20": "multiplies-the-two-numbers",
+       "4": "leaves-out-one-too-many"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two out of 100 people win the same prize.",
+      "a": "4,950",
+      "no": {
+       "9,900": "counts-each-group-many-times",
+       "200": "multiplies-the-two-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-two-leave-three",
+   "can": "pairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "five friends: Ana, Ben, Kim, Leo, Mia",
+      "x": "AB, AK, AL, AM, BK, BL, BM, KL, KM, LM",
+      "y": "AB–KLM, AK–BLM, AL–BKM, AM–BKL"
+     },
+     {
+      "t": "five fruits: apple, banana, cherry, date, fig",
+      "x": "AB, AC, AD, AF, BC, BD, BF, CD, CF, DF",
+      "y": "AB–CDF, AC–BDF, AD–BCF, AF–BCD"
+     },
+     {
+      "t": "five colors: red, blue, green, white, yellow",
+      "x": "RB, RG, RW, RY, BG, BW, BY, GW, GY, WY",
+      "y": "RB–GWY, RG–BWY, RW–BGY, RY–BGW"
+     },
+     {
+      "t": "five instruments: drum, flute, guitar, harp, violin",
+      "x": "DF, DG, DH, DV, FG, FH, FV, GH, GV, HV",
+      "y": "DF–GHV, DG–FHV, DH–FGV, DV–FGH"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, five slips of paper",
+   "setup": "{t}; two of them are chosen",
+   "ask": "write all pairs, with first letters; have a plan, so that none is missing and none comes twice | compare: {x} | how many are there? how do you get it from 5 × 4? | now write beside each pair the three that are left: that is a group of three | the first ones: {y} | how many groups of three are there, then? did you have to count again? | write in one sentence why C(5, 2) = C(5, 3) | what goes with C(5, 1)? and with C(5, 0)?",
+   "watch": [
+    {
+     "see": "you have fewer than 10",
+     "means": "some were skipped",
+     "next": "first all with the first letter, then all others with the second"
+    },
+    {
+     "see": "you have 20",
+     "means": "each pair is there twice, AB and BA",
+     "next": "cross out one of each two"
+    },
+    {
+     "see": "C(5, 0) seems to be 0",
+     "means": "to take none is one way to choose",
+     "next": "write what is left: all five, one group"
+    },
+    {
+     "see": "you do not see where the 5 × 4 comes from",
+     "means": "five for the first, four for the second",
+     "next": "count how often each pair turns up in it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-triangle-that-adds-itself",
+   "can": "triangle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "x": "1, 4, 6, 4, 1",
+      "s": "16"
+     },
+     {
+      "n": "5",
+      "x": "1, 5, 10, 10, 5, 1",
+      "s": "32"
+     },
+     {
+      "n": "6",
+      "x": "1, 6, 15, 20, 15, 6, 1",
+      "s": "64"
+     },
+     {
+      "n": "3",
+      "x": "1, 3, 3, 1",
+      "s": "8"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{n} different stickers; you may take none, one, two ... or all",
+   "ask": "how many ways are there to take none? one? two? go on until all; write the numbers in a row | compare: {x} | add them up ({s}); then think: each sticker comes along or stays; how do you get the same number by multiplying? | the row is the same from the left and from the right: why? | one more sticker comes in: write the next row; each number is the sum of two in the row above; which two? | why is this so? think of the groups with the new sticker and of those without it",
+   "watch": [
+    {
+     "see": "your row does not add up to the number",
+     "means": "one of the counts is off",
+     "next": "list the groups for this one with letters"
+    },
+    {
+     "see": "you left out the 1 at the beginning",
+     "means": "to take none counts too",
+     "next": "write “none” as a group of its own"
+    },
+    {
+     "see": "you do not see the sum in the next row",
+     "means": "write the rows one below the other, shifted by half a step",
+     "next": "look at the two that stand above"
+    },
+    {
+     "see": "the reason with the new sticker is hard",
+     "means": "take a small case: from 3 to 4 stickers, groups of 2",
+     "next": "with the new one: 3; without it: 3; together 6"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the binomial theorem": "another page",
+  "picking with repeats": "permutations and later pages",
+  "probability": "another page"
+ },
+ "sources": [
+  "counts checked by script against full lists"
+ ],
+ "lines": {
+  "sam": "two results have been noted. What do they show?",
+  "sam.s": "only the order of the writing differs, and it does not matter here",
+  "sam.o": "the order or the job makes the difference",
+  "sam.m": "at least one member is different",
+  "sam.r1": "the pizza is the same",
+  "sam.r2": "the same three help",
+  "sam.r3": "one can sort them as one likes",
+  "sam.r4": "the same three are packed",
+  "sam.r5": "one game",
+  "sam.r6": "it is mixed anyway",
+  "sam.r7": "through is through",
+  "sam.r8": "what counts is which numbers were drawn",
+  "sam.r9": "the same two are gone from the shelf",
+  "sam.r10": "one and the same line on the paper",
+  "sam.r11": "the same colors are on it",
+  "sam.r12": "now Kim has the gold",
+  "sam.r13": "only one of them opens it",
+  "sam.r14": "the jobs are swapped",
+  "sam.r15": "the evening begins in another way",
+  "sam.r16": "two words",
+  "sam.r17": "the game takes place somewhere else",
+  "sam.r18": "another block is at the bottom",
+  "sam.r19": "another trip, with another start",
+  "sam.r20": "now Leo has the kite",
+  "sam.r21": "318 and 831",
+  "sam.r22": "Tess goes first now",
+  "sam.r23": "olives have come in for onion",
+  "sam.r24": "Bea is not Ben",
+  "sam.r25": "9 for 7",
+  "sam.r26": "white for blue",
+  "sam.r27": "lane 3 for lane 4",
+  "sam.r28": "12 for 11",
+  "sam.r29": "another digit has come in",
+  "sam.r30": "Boden was not on the first one",
+  "sam.r31": "peach for pear",
+  "sam.r32": "a lute is not a flute",
+  "sam.r33": "the diary for the atlas",
+  "cat.i1": "Which one has the same value and is easier to work out?",
+  "cat.i1.why": "taking 8 of 10 means leaving 2 of 10",
+  "cat.i2": "What is its value?",
+  "cat.i2.why": "the same as C(12, 2) = 12 × 11 / 2",
+  "cat.i3": "How many ways are there to choose nothing out of 9?",
+  "cat.i3.why": "leaving everything is one way to choose",
+  "cat.i4": "How many ways are there to take all 7 of 7?",
+  "cat.i4.why": "there is one full group, in whatever order you write it",
+  "cat.i5": "How many ways are there to take one of 8?",
+  "cat.i5.why": "each of the eight can be the one",
+  "cat.i6": "Which list shows all the pairs?",
+  "cat.i6.why": "first all with K, then all others with L, and so on: 4 + 3 + 2 + 1",
+  "cat.i7": "How many groups are possible?",
+  "cat.i7.why": "Ana is in; two more are chosen out of the other 5",
+  "cat.i8": "How many groups are possible?",
+  "cat.i8.why": "choose 3 out of the 5 who are left",
+  "cat.i9": "How many starting groups are possible?",
+  "cat.i9.why": "one place is left, and 5 others can take it",
+  "cat.i10": "How many pairs are possible?",
+  "cat.i10.why": "10 pairs, and one of them, Tom and Tess, falls out",
+  "cat.i11": "How many ways are there to choose?",
+  "cat.i11.why": "6 pairs of poems, and with each of them one of 3 songs",
+  "cat.i12": "How many meals are possible?",
+  "cat.i12.why": "with each soup there are four cakes",
+  "cat.i13": "In how many ways is at least one of them red?",
+  "cat.i13.why": "10 pairs in all, and 3 of them have only blue ones",
+  "cat.i14": "In how many ways are both of them blue?",
+  "cat.i14.why": "2 out of the 3 blue ones",
+  "cat.i15": "How many games are there?",
+  "cat.i15.why": "a game is a pair of teams; Red against Blue is also Blue against Red",
+  "cat.i16": "How many handshakes is that?",
+  "cat.i16.why": "5 + 4 + 3 + 2 + 1",
+  "cat.i17": "How many choices are there in all?",
+  "cat.i17.why": "each sticker comes along or stays: 2 × 2 × 2 × 2; or 1 + 4 + 6 + 4 + 1",
+  "cat.i18": "How many triangles are there?",
+  "cat.i18.why": "three points make one triangle, in whatever order one names them",
+  "cat.i19": "How many diagonals are there?",
+  "cat.i19.why": "10 pairs of corners, and 5 of these are the sides",
+  "cat.i20": "How many ways are there to choose the two chairs?",
+  "cat.i20.why": "10 pairs, and 4 of them are neighbors",
+  "cat.i21": "What does this work out?",
+  "cat.i21.why": "8 × 7 × 6 lists each group six times, so it is divided by 6",
+  "cat.i22": "Why is it divided by 3 × 2 × 1?",
+  "cat.i22.why": "ABC, ACB, BAC, BCA, CAB, CBA are one group",
+  "cat.i23": "What has she overlooked?",
+  "cat.i23.why": "72 / 2 = 36 pairs",
+  "cat.i24": "What can he write down at once?",
+  "cat.i24.why": "each pair that is taken leaves a group of four",
+  "cat.i25": "Why are they equal?",
+  "cat.i25.why": "each choice of two goes with exactly one choice of three: the rest",
+  "cat.i26": "What does the 6 stand for?",
+  "cat.i26.why": "the middle one: r = 2",
+  "cat.i27": "How many new pairs does this bring?",
+  "cat.i27.why": "the new one can go with each of the five; from 10 it becomes 15",
+  "cat.i28": "Who has more ways to choose?",
+  "cat.i28.why": "3 taken, 7 left, or the other way round: 120 each",
+  "cat.i29": "How many friends are there?",
+  "cat.i29.why": "5 × 4 / 2 = 10",
+  "cat.i30": "How many pairs of winners are possible?",
+  "cat.i30.why": "100 × 99 / 2"
+ }
+}

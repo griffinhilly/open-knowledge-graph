@@ -1,0 +1,917 @@
+{
+ "topic": "synthesis-in-writing",
+ "learner": "self",
+ "understand": {
+  "what": "summary tells what each source says; synthesis says how they stand to each other and what follows",
+  "rel": "they can agree, contradict, set a limit to one another, or speak of different things",
+  "why": "when two disagree, ask: same place? same time? same question? counted how?",
+  "voice": "your sentence leads, the sources support it",
+  "honest": "do not press sources together that have nothing to do with each other; do not hide the one that does not fit",
+  "words": "similarly, by contrast, only if, taken together: these words are true only if the relation is there",
+  "cite": "each source is still named"
+ },
+ "can": {
+  "relate": {
+   "claim": "recognize",
+   "does": "names the relation between two sources"
+  },
+  "join": {
+   "claim": "transfer",
+   "does": "chooses the sentence that says what two sources mean together"
+  },
+  "talk": {
+   "claim": "produce",
+   "does": "lets sources answer one another and writes a paragraph led by a thought of its own"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "joins two real accounts without hiding their differences"
+  }
+ },
+ "errors": {
+  "rel-as-s": {
+   "looks": "calls it support",
+   "suggests": "both deal with one subject",
+   "next": "does B come to the same result as A?"
+  },
+  "rel-as-c": {
+   "looks": "calls it a contradiction",
+   "suggests": "B says something else",
+   "next": "could both be true at once?"
+  },
+  "rel-as-l": {
+   "looks": "calls it a limit",
+   "suggests": "B sounds like a “but”",
+   "next": "does B say where or when A holds?"
+  },
+  "rel-as-d": {
+   "looks": "says that they answer different questions",
+   "suggests": "the words differ",
+   "next": "write each question down: is it the same?"
+  },
+  "only-lines-them-up": {
+   "looks": "chooses a sentence that lists the sources one after the other",
+   "suggests": "both are in it",
+   "next": "what do we know now that neither says alone?"
+  },
+  "presses-too-much-out": {
+   "looks": "chooses a sentence that goes beyond both",
+   "suggests": "it sounds like a result",
+   "next": "which source says this?"
+  },
+  "drops-one": {
+   "looks": "chooses a sentence that leaves one source out",
+   "suggests": "it is clear and short",
+   "next": "would it still stand if source B did not exist?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-do-they-stand",
+   "can": "relate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rel",
+    "groups": {
+     "s": "B supports A",
+     "c": "B contradicts A",
+     "l": "B sets a limit to A",
+     "d": "They answer different questions"
+    },
+    "items": [
+     {
+      "t": "A (survey): most guests of the inn come by train.\nB (ticket office): in weeks with guests, twice as many tickets to the inn’s station are sold.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (diary, 1840): “No rain since April.”\nB (tax list, 1840): half the grain of the year before.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (test in a lab): the glue gives way when wet.\nB (boat builder): “In water, that glue never held for me.”",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (critic): the hero grows up in the third act.\nB (another critic): from act three on he stops blaming others.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (teacher): pupils read more in the new library.\nB (list of loans): 40 percent more books go out.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (geologist): the valley was once a lake.\nB (digger’s notes): shells of water snails, ten meters down.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (coach): short, frequent practice works best.\nB (study of 80 players): four times 15 minutes did more than one hour.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (grandmother): the bridge was built after the war.\nB (stone on the bridge): 1947.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "c": "rel-as-c",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (guide): the tower was never struck by lightning.\nB (parish book): “Lightning struck the tower on the 9th of May.”",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (witness): the driver was alone.\nB (second witness): somebody sat beside the driver.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (catalog): the painting shows the harbor of Alder.\nB (museum letter): it shows no real place at all.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (firm): no jobs were cut last year.\nB (list of staff): 60 names fewer than the year before, none of them retired or left on their own.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (biographer): he never learned to read.\nB (archive): eleven letters in his own hand.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (magazine): the crossing takes 40 minutes at any time of day.\nB (log of the ferry): no crossing under 55 minutes this year.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (editor): the poem was printed exactly as she wrote it.\nB (her letter): “They have changed my last line.”",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (town paper): the pool opened in June.\nB (photo dated July of that year): workers pour the floor of the pool.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "s": "rel-as-s",
+       "l": "rel-as-l",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: swifts come back to the same nest each year.\nB: when a roof is rebuilt, they look for another place.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A (study of adults): music helps with dull work.\nB (study of adults): with hard reading, music slows them down.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: the old road is the quickest way to the coast.\nB: from May to September it is full of tourists’ cars, and the new one is faster.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: the author’s sentences are very short.\nB: in the letters to her brother they run over half a page.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: bread with sourdough keeps for a week.\nB: that is so in a dry kitchen; in damp air it molds in three days.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: pupils liked the new timetable.\nB: those with a long way home did not.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: paint of this kind lasts 20 years.\nB: on walls by the sea it peels after eight.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: visitors love the maze.\nB: those with a stroller cannot get through and turn back.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "d": "rel-as-d"
+      }
+     },
+     {
+      "t": "A: how the old ferry was built.\nB: what a ticket for the ferry costs today.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: why the poet moved to Rome.\nB: how many copies her last book sold.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: crows can count to four.\nB: crows nest in high trees.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: the bell is made of bronze.\nB: the bell is rung at noon.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: pupils want a later start.\nB: the school was built in 1962.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: the film was shot in 30 days.\nB: critics praised the music of the film.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: the village lies 400 meters above the sea.\nB: its fair is on the first Sunday in May.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     },
+     {
+      "t": "A: glue B dries in an hour.\nB: glue B was invented by a baker.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "s": "rel-as-s",
+       "c": "rel-as-c",
+       "l": "rel-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sentence-that-joins",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A: Bikes were stolen mostly at night. B: The bike stand has no lamp.",
+      "a": "A lamp might help, since most thefts happen in the dark.",
+      "no": {
+       "A says when bikes were stolen, and B says there is no lamp.": "only-lines-them-up",
+       "With a lamp, no bike will ever be stolen there again.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A: The diary praises the king. B: The king read all diaries at court.",
+      "a": "The praise may have been meant for the reader.",
+      "no": {
+       "The diary praises the king, and the king was a reader.": "only-lines-them-up",
+       "The writer admired the king from the bottom of his heart.": "drops-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A: Pupils in the test remembered more after a night’s sleep. B: After a short nap they remembered a little more.",
+      "a": "Sleep helped in both cases, a night more than a nap.",
+      "no": {
+       "One test was about a night, and the other test was about a nap.": "only-lines-them-up",
+       "Whoever sleeps the whole day remembers everything.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A: The old map shows an island. B: Divers found sand there, and no rock.",
+      "a": "If there was an island, it was probably a bank of sand.",
+      "no": {
+       "There was an island there, for the old map shows it.": "drops-one",
+       "The map shows an island, and the divers found sand.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A: The bakery’s bread is the most expensive in town. B: The line there is the longest in town.",
+      "a": "People there do not choose by price alone.",
+      "no": {
+       "The bakery is expensive, and there is a line.": "only-lines-them-up",
+       "High prices make people stand in line.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A: The film follows the book closely. B: In the book the dog dies; in the film it lives.",
+      "a": "It follows the book closely, but not at its saddest point.",
+      "no": {
+       "It follows the book closely, as critics have said.": "drops-one",
+       "The film is close to the book, and a dog is in it.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A: 1870: 300 weavers in the village. B: 1900: 12 weavers; the factory in town had opened in 1880.",
+      "a": "The factory may be one reason why the weavers gave up.",
+      "no": {
+       "In 1870 there were 300, and in 1900 there were 12.": "only-lines-them-up",
+       "The factory threw 288 weavers out of work in 1880.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A: Crows drop nuts on the road. B: They wait at the curb until the cars have gone.",
+      "a": "They seem to use the cars and to know the danger.",
+      "no": {
+       "Crows like roads, for that is where nuts are found.": "presses-too-much-out",
+       "They drop nuts there; they also wait at the curb.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A: Witness 1: the car was dark blue. B: Witness 2: it was black. It was dusk.",
+      "a": "The car was dark; at dusk blue can look black.",
+      "no": {
+       "The car was dark blue, as one of the two saw.": "drops-one",
+       "One says dark blue, while the other says black.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A: The poet burned her drafts. B: A neighbor kept three of them.",
+      "a": "What we know of her way of working hangs on three drafts.",
+      "no": {
+       "The poet burned drafts, and a neighbor had some too.": "only-lines-them-up",
+       "The poet was unhappy with everything that she wrote.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A: Library A: loans fell when the opening hours were cut. B: Library B: loans rose with longer hours.",
+      "a": "In both libraries, loans went the way of the hours.",
+      "no": {
+       "Longer hours will save every library in the country.": "presses-too-much-out",
+       "In library A loans fell; in library B they rose.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A: Study of 50 cooks: most salt by feel. B: Study of 50 cooks: those who salt by feel use a different amount each time.",
+      "a": "Most cooks, it seems, salt differently each time.",
+      "no": {
+       "Most cooks salt by feel and are proud of it.": "drops-one",
+       "Study A is on feel, and study B is on amounts.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A: The letter is dated 1912. B: It mentions a bridge that was built in 1920.",
+      "a": "The date or the mention cannot be original.",
+      "no": {
+       "The letter was written in 1912, as it says.": "drops-one",
+       "The letter is a fake made by a bridge builder.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A: Teacher: the class is quiet. B: Pupil: nobody dares to ask.",
+      "a": "The quiet may be a sign of fear, not of calm.",
+      "no": {
+       "The class is quiet, and it has pupils in it.": "only-lines-them-up",
+       "The class is quiet, so all is well there.": "drops-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A: Tomatoes under glass were ripe in June. B: In the open they were ripe in August; they tasted better.",
+      "a": "Glass gains two months here and seems to cost some taste.",
+      "no": {
+       "Tomatoes ripen in June or in August, depending on the year.": "presses-too-much-out",
+       "Under glass they are ripe in June and outdoors in August.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A: Tourists love the old steps. B: 14 people fell on them last year.",
+      "a": "What draws the visitors also puts them at risk.",
+      "no": {
+       "The old steps are loved by all the visitors.": "drops-one",
+       "The steps should be torn down this very year.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A: The composer wrote the song in one night. B: Its tune is in his notebook from three years before.",
+      "a": "He may have finished in a night what he had long carried about.",
+      "no": {
+       "He wrote the song in one night, as he told his friends later on.": "drops-one",
+       "He lied to everybody about how he wrote each one of his songs.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A: Survey: people want more buses. B: Count: the buses run half empty.",
+      "a": "People may want buses at other times or places.",
+      "no": {
+       "People do not know what they really want at all.": "presses-too-much-out",
+       "The survey says more, and the count says half empty.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A: In the first draft the hero wins. B: In the printed book he loses.",
+      "a": "The author came to see the story in a darker way.",
+      "no": {
+       "In the draft he wins, but in the book he loses.": "only-lines-them-up",
+       "A hero who loses always sells better in print.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A: Plants by the window grew fastest. B: The window side was also the warmest.",
+      "a": "Light or warmth may be the reason; one cannot tell.",
+      "no": {
+       "The light made them grow, since they were by the window.": "drops-one",
+       "Plants need neither light nor warmth, as this shows.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A: The chief’s speech lasted two hours. B: A listener wrote: “It was over too soon.”",
+      "a": "To this listener, two hours were not long.",
+      "no": {
+       "It lasted two hours, and somebody listened.": "only-lines-them-up",
+       "The whole crowd wanted to hear more of it.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A: Site 1: the recipe is from Naples. B: Site 2: the recipe is from Naples; it copied site 1.",
+      "a": "This is one source, not two.",
+      "no": {
+       "Two sources agree on Naples.": "presses-too-much-out",
+       "The recipe is from Naples.": "drops-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A: The dam brought light to the valley. B: Four villages had to move for it.",
+      "a": "The valley’s light was paid for by four villages.",
+      "no": {
+       "The dam was a blessing for the whole valley.": "drops-one",
+       "The dam brought light, and four villages moved.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A: Test 1: the paper boat held 9 coins. B: Test 2, wider boat: 14 coins.",
+      "a": "In these two tests the wider boat carried more.",
+      "no": {
+       "The wider a boat, the more it can carry, always.": "presses-too-much-out",
+       "The first held 9 coins, and the second held 14.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A: Older pupils want phones in class. B: Teachers do not. Both name learning as their reason.",
+      "a": "They want the same thing and see different ways to it.",
+      "no": {
+       "The teachers are against it, and they know best.": "drops-one",
+       "Pupils say yes, teachers say no, and that is all.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A: The village song is sung at weddings. B: Its words are about a drowned sailor.",
+      "a": "At weddings, few may still be listening to the words.",
+      "no": {
+       "It is a wedding song, and there is a sailor in it, too.": "only-lines-them-up",
+       "In that village, people do not like weddings at all.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A: The first edition sold 200 copies. B: Fifty years later it was read in every school.",
+      "a": "The book found its readers late.",
+      "no": {
+       "It sold 200 copies at the beginning.": "drops-one",
+       "A good book sells badly at first.": "presses-too-much-out"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A: One study finds an effect. B: Five larger studies find none.",
+      "a": "An effect is doubtful, for the larger studies do not see it.",
+      "no": {
+       "There is an effect, as a study has shown in black and white.": "drops-one",
+       "There is one study with an effect, and there are five without.": "only-lines-them-up"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A: The hero laughs in every chapter. B: He is always alone when he laughs.",
+      "a": "His laughter hides something from the others, or keeps it for himself.",
+      "no": {
+       "The hero laughs in every chapter, and he is alone in every chapter.": "only-lines-them-up",
+       "The hero is the most cheerful person in the whole of the book.": "drops-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A: Cheap shoes last a year. B: Expensive ones last four and cost three times as much.",
+      "a": "In the long run the expensive pair costs less per year.",
+      "no": {
+       "Cheap shoes last one year, and expensive ones last four.": "only-lines-them-up",
+       "Nobody should ever buy cheap shoes.": "presses-too-much-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-in-one-room",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Should the school yard get a hedge or a fence?",
+      "s": "Ames (gardener): a hedge takes five years to grow, then it lasts for fifty. / Bird (builder): a fence stands in a day and needs paint every four years. / Cole (pupil, survey of 90): 60 want “something green”; 70 want it “now.”",
+      "k": "Ames and Bird agree that time decides; Cole shows that the pupils want both; so perhaps a fence with a hedge behind it"
+     },
+     {
+      "q": "Did people like the old theater?",
+      "s": "Dahl (tickets): 200 sold each night until 1931. / Eno (letters): “cold, and the seats bite.” / Falk (newspaper): when it closed, people sang in front of it for an hour.",
+      "k": "Eno complains, Dahl and Falk show that they came all the same; liking a place and finding it comfortable are two things"
+     },
+     {
+      "q": "Does reading aloud help you to remember?",
+      "s": "Gray (test, 40 pupils): 8 of 10 words kept after reading aloud, 6 after silent reading. / Hale (teacher): “They enjoy it, but it takes twice as long.” / Ives (test, long texts): no difference.",
+      "k": "it helps with word lists, not with long texts, and costs time; Ives sets a limit to Gray"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "question: {q}\nthree sources, all invented: {s}",
+   "ask": "write for each source in three or four words what it says | draw a triangle with a source at each corner; write on each side: agrees, contradicts, sets a limit, or no link | write one sentence that no source says, but that follows from two or three; compare: {k} | make it the first sentence of a paragraph; bring in the sources to support it, each by name | do not begin two sentences with a source’s name | check three marks: the first sentence is yours; all three names are there; one word such as “only if,” “by contrast” or “both” shows a relation that is really there",
+   "watch": [
+    {
+     "see": "three sentences, one for each source",
+     "means": "that is a summary in a row",
+     "next": "which two would argue if they sat at one table?"
+    },
+    {
+     "see": "your thought is one that a source already says",
+     "means": "then it leads and you follow",
+     "next": "add what a second source changes in it"
+    },
+    {
+     "see": "one source does not fit",
+     "means": "that is worth saying",
+     "next": "give it a sentence with “but”"
+    },
+    {
+     "see": "you solved it by a compromise",
+     "means": "that can be good; it is not a must",
+     "next": "does each source really allow it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-accounts-of-one-thing",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "two recipes for the same dish",
+      "l": "what do both do? where do they part? what may the reason be?"
+     },
+     {
+      "w": "the articles on one subject in two encyclopedias or websites",
+      "l": "which facts are in both? which only in one? does any number differ?"
+     },
+     {
+      "w": "the weather forecast for the same day from two places",
+      "l": "what do both expect? how sure is each?"
+     },
+     {
+      "w": "the backs of two books on one subject, or two reviews of one film",
+      "l": "what do both praise? what does only one mention?"
+     }
+    ]
+   },
+   "materials": "paper, pencil, {w}",
+   "setup": "take {w}",
+   "ask": "make three columns: only in A, in both, only in B; fill them: {l} | write one sentence with “both” | write one with “while” or “only” that names the most interesting difference and a possible reason | write one that says what you would tell somebody who has no time to read either | name the two sources | check two marks: the third sentence needs both sources; no difference that matters was left out",
+   "watch": [
+    {
+     "see": "the middle column is empty",
+     "means": "perhaps they treat different things",
+     "next": "is it really one subject?"
+    },
+    {
+     "see": "a number differs",
+     "means": "somebody counted in another way or at another time",
+     "next": "look for a date"
+    },
+    {
+     "see": "they agree word for word",
+     "means": "one may have copied the other",
+     "next": "then it is one source"
+    },
+    {
+     "see": "you wrote which one is better",
+     "means": "that is a judgment",
+     "next": "say better for whom or for what"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to put one quotation into a sentence": "evidence-integration-analysis",
+  "judging whether a source can be trusted": "evaluating-source-credibility-online",
+  "forms of brackets and entries": "citation-formats-mla-apa"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html",
+  "all sources, names and numbers are ours and invented"
+ ],
+ "lines": {
+  "rel": "How do the two sources stand to each other?",
+  "rel.s": "both come to the same result, each in its own way",
+  "rel.c": "both cannot be right about the same thing",
+  "rel.l": "A holds, but not everywhere, not always or not for all",
+  "rel.d": "neither helps nor hurts the other",
+  "rel.s1": "Tickets and survey point to the same thing.",
+  "rel.s2": "A poor harvest fits a dry year.",
+  "rel.s3": "Test and experience agree.",
+  "rel.s4": "B names a sign of what A says.",
+  "rel.s5": "The count fits what the teacher says.",
+  "rel.s6": "Snail shells fit a lake.",
+  "rel.s7": "The study finds what the coach says.",
+  "rel.s8": "The date fits her memory.",
+  "rel.c1": "“Never” and “on the 9th of May” cannot both be right.",
+  "rel.c2": "Alone or not: one of them is mistaken.",
+  "rel.c3": "Both speak of the same picture and exclude each other.",
+  "rel.c4": "The list says the opposite.",
+  "rel.c5": "Who writes letters can read.",
+  "rel.c6": "40 and no less than 55 exclude each other.",
+  "rel.c7": "Either it was changed or it was not.",
+  "rel.c8": "It cannot be open before its floor is there.",
+  "rel.l1": "A holds as long as the roof is left alone.",
+  "rel.l2": "It depends on the kind of work.",
+  "rel.l3": "A holds outside the summer.",
+  "rel.l4": "A holds for the books, not for these letters.",
+  "rel.l5": "The air decides.",
+  "rel.l6": "One group is left out of the general finding.",
+  "rel.l7": "Salt air sets the limit.",
+  "rel.l8": "A needs the words “most” or “who can enter.”",
+  "rel.d1": "Building and price are two matters.",
+  "rel.d2": "One asks for a reason, the other for a number of books.",
+  "rel.d3": "Counting and nesting do not touch each other.",
+  "rel.d4": "Material and time say nothing about one another.",
+  "rel.d5": "The year answers no question about sleep or wishes.",
+  "rel.d6": "Speed and praise can stand side by side.",
+  "rel.d7": "Height and date answer different questions.",
+  "rel.d8": "Who invented it does not change the time.",
+  "join.i1": "Which sentence brings both sources together honestly?",
+  "join.i1.why": "It joins time and darkness and stays careful.",
+  "join.i2": "Which sentence brings both sources together honestly?",
+  "join.i2.why": "B changes how we read A.",
+  "join.i3": "Which sentence brings both sources together honestly?",
+  "join.i3.why": "It names what they share and how they differ.",
+  "join.i4": "Which sentence brings both sources together honestly?",
+  "join.i4.why": "Both can be right if the island was of sand.",
+  "join.i5": "Which sentence brings both sources together honestly?",
+  "join.i5.why": "It says what the two facts mean side by side.",
+  "join.i6": "Which sentence brings both sources together honestly?",
+  "join.i6.why": "A holds with one exception that matters.",
+  "join.i7": "Which sentence brings both sources together honestly?",
+  "join.i7.why": "The dates fit; that it was the cause is likely, not shown.",
+  "join.i8": "Which sentence brings both sources together honestly?",
+  "join.i8.why": "Both actions make one plan.",
+  "join.i9": "Which sentence brings both sources together honestly?",
+  "join.i9.why": "The difference has a simple reason.",
+  "join.i10": "Which sentence brings both sources together honestly?",
+  "join.i10.why": "It says what the two facts mean for us.",
+  "join.i11": "Which sentence brings both sources together honestly?",
+  "join.i11.why": "Two opposite cases show the same pattern.",
+  "join.i12": "Which sentence brings both sources together honestly?",
+  "join.i12.why": "A and B make one chain.",
+  "join.i13": "Which sentence brings both sources together honestly?",
+  "join.i13.why": "They do not fit, and the sentence says so.",
+  "join.i14": "Which sentence brings both sources together honestly?",
+  "join.i14.why": "B gives the quiet of A another meaning.",
+  "join.i15": "Which sentence brings both sources together honestly?",
+  "join.i15.why": "Gain and price are named together.",
+  "join.i16": "Which sentence brings both sources together honestly?",
+  "join.i16.why": "One thing has two sides, and both are named.",
+  "join.i17": "Which sentence brings both sources together honestly?",
+  "join.i17.why": "Both can be true if the night was the end of the work.",
+  "join.i18": "Which sentence brings both sources together honestly?",
+  "join.i18.why": "It looks for a reason why both can be true.",
+  "join.i19": "Which sentence brings both sources together honestly?",
+  "join.i19.why": "It says what the change from A to B means.",
+  "join.i20": "Which sentence brings both sources together honestly?",
+  "join.i20.why": "B opens a second explanation for A.",
+  "join.i21": "Which sentence brings both sources together honestly?",
+  "join.i21.why": "It uses the one listener for one listener.",
+  "join.i22": "Which sentence brings both sources together honestly?",
+  "join.i22.why": "A copy adds no support.",
+  "join.i23": "Which sentence brings both sources together honestly?",
+  "join.i23.why": "Gain and cost are put into one thought.",
+  "join.i24": "Which sentence brings both sources together honestly?",
+  "join.i24.why": "It compares and stays with the two tests.",
+  "join.i25": "Which sentence brings both sources together honestly?",
+  "join.i25.why": "It finds what lies under the quarrel.",
+  "join.i26": "Which sentence brings both sources together honestly?",
+  "join.i26.why": "It explains how the two can live together, and says “may.”",
+  "join.i27": "Which sentence brings both sources together honestly?",
+  "join.i27.why": "It joins the poor start and the late success.",
+  "join.i28": "Which sentence brings both sources together honestly?",
+  "join.i28.why": "It weighs the sources and does not only count them.",
+  "join.i29": "Which sentence brings both sources together honestly?",
+  "join.i29.why": "B turns the meaning of A.",
+  "join.i30": "Which sentence brings both sources together honestly?",
+  "join.i30.why": "Three times the price for four times the years: that is worked out from both."
+ }
+}

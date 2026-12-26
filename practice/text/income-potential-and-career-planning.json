@@ -1,0 +1,193 @@
+{
+ "title": "Pay and career paths",
+ "intro": "You are learning to read pay numbers and to compare paths into a job. Pay is one side of a job, not a grade for a person.",
+ "errors": {
+  "num-as-y": {
+   "means": "You chose “backs it” where it does not fit. The claim may sound likely.",
+   "next": "Forget what you believe. Use only the number that stands here."
+  },
+  "num-as-n": {
+   "means": "You chose “speaks against it” where it does not fit. The claim may be wrong or unfair.",
+   "next": "A claim can be wrong without this number showing it. Is it about the same thing?"
+  },
+  "num-as-s": {
+   "means": "You chose “says nothing” where it does not fit. The claim may use other words than the number.",
+   "next": "Work it out. Median means that half are above and half are below."
+  },
+  "pay-step": {
+   "means": "You left out a step or took the wrong span of time. The first sum can look fine already.",
+   "next": "Write down what the number stands for: an hour, a week, a month or a year."
+  },
+  "pay-way": {
+   "means": "You chose the wrong operation or compared the wrong things.",
+   "next": "Say in words first what you are looking for."
+  }
+ },
+ "tasks": {
+  "what-does-the-number-say": {
+   "title": "What does the number say?",
+   "about": "This checks that you can say what a pay number shows and what it does not."
+  },
+  "what-is-the-pay-really": {
+   "title": "What is the pay, really?",
+   "about": "This checks that you can work out pay by the hour, week and year, and compare paths."
+  },
+  "read-a-job-profile": {
+   "title": "Read a job profile",
+   "materials": "paper and pencil",
+   "setup": "The job: {j}\nThe numbers of the US Bureau of Labor Statistics:\n{d}",
+   "say": "Say in your own words what the median means here.\nDraw a line from the lowest to the highest number and mark the median.\nSomebody claims:\n{c}\nWhat is wrong with that? Compare: {k}.\nWhat do the numbers not tell? Write three questions for somebody who does this work.\nThen compare: {h}.",
+   "watch": [
+    {
+     "see": "If you read the median as the wage everybody gets:",
+     "means": "It is only the middle one of all.",
+     "next": "Write “half less, half more” beside it."
+    },
+    {
+     "see": "If you know somebody in this job who earns quite a different sum:",
+     "means": "That fits, for the range is wide. Place, years and company play a part.",
+     "next": "Mark a point on the line without a name."
+    },
+    {
+     "see": "If you find a job poor or silly because of its pay:",
+     "means": "There is a person behind each number.",
+     "next": "Write what would be missing if nobody did this work for a week."
+    },
+    {
+     "see": "If you are worried because there is not enough money, food or heat at home:",
+     "means": "That happens in many families. It is not your fault, and it is not your job to solve it.",
+     "next": "Tell a grown-up you trust: a relative, a teacher or a school counselor. Many schools give meals.\nIn the US anybody can call 211. It finds food and help with bills near you."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  },
+  "four-doors-from-one-interest": {
+   "title": "Four doors, one interest",
+   "materials": "paper and pencil",
+   "setup": "An interest, yours or an invented person’s:\n{i}",
+   "say": "Find four very different jobs that have to do with it. For a start: {e}.\nFor each, what does one do on an ordinary Tuesday?\nHow does one learn it: on the job, in a paid apprenticeship or at a college? How long, at what cost, with or without pay?\nLook up the median pay at bls.gov/ooh, and write the year beside it.\nDraw the four as doors in a hallway, with a way from one door to another.\nWrite a small step for this month that costs nothing.",
+   "watch": [
+    {
+     "see": "If you feel you should decide now:",
+     "means": "You need not. Americans born 1957 to 1964 had 12.9 jobs on average, 5.6 of them before they were 25.",
+     "next": "Write “for now” on the page."
+    },
+    {
+     "see": "If one door seems shut because of money:",
+     "means": "That is a real hurdle and no fault of yours.",
+     "next": "Write down who could know ways: a school counselor, a library, someone in the job."
+    },
+    {
+     "see": "If all four need a college degree:",
+     "means": "There are other ways to learn as well.",
+     "next": "Look for one that pays while you learn."
+    },
+    {
+     "see": "If somebody offers you a job by message and wants money, pictures or your data:",
+     "means": "That is no real job offer.",
+     "next": "Do not answer. Show it to a grown-up now."
+    }
+   ],
+   "safety": "Use invented people and amounts only.\nWrite down no real account number, password or identity number.\nNobody has to say anything about money at home."
+  }
+ },
+ "lines": {
+  "num": "A number and a claim. Does the number back the claim? Tap one. Then tap the check mark.",
+  "num.w1": "That is what median means.",
+  "num.w2": "More than $65,000 lie between the two.",
+  "num.w3": "One tenth is below, so nine tenths are not.",
+  "num.w4": "18 percent of 4.7 million is about 846,000.",
+  "num.w5": "Ten is more than three. An expectation is still no promise.",
+  "num.w6": "The two middle values are being compared, and 1,135 is higher.",
+  "num.w7": "2.8 percent are 28 out of 1,000 people.",
+  "num.w8": "Nearly thirteen jobs in forty years.",
+  "num.w9": "An average of 5.6 in seven years shows a lot of change.",
+  "num.w10": "An apprentice earns, though less than later.",
+  "num.w11": "One in ten lies more than $23,000 above it.",
+  "num.w12": "Half earn less and half earn more.",
+  "num.w13": "Some aides are above some electricians.",
+  "num.w14": "An average of 12.9 does not allow that.",
+  "num.w15": "These 28 were.",
+  "num.w16": "Doubling would be plus 100 percent.",
+  "num.w17": "One is more than twice the other.",
+  "num.w18": "An average above one does not fit with that.",
+  "num.w19": "966 is less than 1,268.",
+  "num.w20": "One in ten did not even reach 82,460.",
+  "num.w21": "Fast at the start, and almost not at all later.",
+  "num.w22": "Half earned less than 17.10, so fewer than half can be above 20.",
+  "num.w23": "Pay and pleasure are two things. This number knows only one.",
+  "num.w24": "A wage shows what is paid. It does not measure what work is worth.",
+  "num.w25": "A middle value of many tells nothing certain about one.",
+  "num.w26": "Field, place, family and luck may play a part. The number does not separate them.",
+  "num.w27": "The number is for the whole country.",
+  "num.w28": "More jobs and more pay are two different things.",
+  "num.w29": "The number counts dollars, not effort.",
+  "num.w30": "It tells what comes in. What rent and food cost in each city, it does not say.",
+  "num.w31": "They live in another time. Nobody has counted that yet.",
+  "num.w32": "The degree is named, its price is not.",
+  "num.w33": "How long it takes does not tell who is taking someone on.",
+  "num.y": "The number backs it.",
+  "num.n": "The number speaks against it.",
+  "num.s": "The number says nothing about it.",
+  "pay.i1": "What does she earn this week, before taxes? Tap one. Then tap the check mark.",
+  "pay.i1.why": "17.10 times 20 is 342.",
+  "pay.i2": "How much is that in a year, before taxes? Tap one. Then tap the check mark.",
+  "pay.i2.why": "17.10 × 40 = 684 a week, and 684 × 52 = 35,568. A year has 52 weeks and not 48.",
+  "pay.i3": "About how much is that a month? Tap one. Then tap the check mark.",
+  "pay.i3.why": "63,190 ÷ 12 is about 5,266. Dividing by 52 gives the week.",
+  "pay.i4": "About how much is that a month? Tap one. Then tap the check mark.",
+  "pay.i4.why": "35,800 ÷ 12 is about 2,983. A year has twelve months and not ten.",
+  "pay.i5": "How large is the gap over 52 weeks? Tap one. Then tap the check mark.",
+  "pay.i5.why": "1,578 − 966 = 612 a week. 612 × 52 = 31,824 a year.",
+  "pay.i6": "How large is the gap over 52 weeks? Tap one. Then tap the check mark.",
+  "pay.i6.why": "1,135 − 966 = 169 a week. 169 × 52 = 8,788.",
+  "pay.i7": "How far apart are these two numbers? Tap one. Then tap the check mark.",
+  "pay.i7.why": "108,510 − 42,640 = 65,870. So one job can mean very different pay.",
+  "pay.i8": "After how many years has B brought in as much as A? Tap one. Then tap the check mark.",
+  "pay.i8.why": "After nine years A has 270,000. B has seven years of 40,000 less 10,000 in fees, also 270,000.",
+  "pay.i9": "After how many years has B brought in as much as A? Tap one. Then tap the check mark.",
+  "pay.i9.why": "After five years A has 150,000. B has 30,000 and three times 40,000, also 150,000. Pay while learning changes a lot.",
+  "pay.i10": "What does it pay in the four years together? Tap one. Then tap the check mark.",
+  "pay.i10.why": "30,000 + 36,000 + 42,000 + 48,000 = 156,000.",
+  "pay.i11": "How much more is that a month? Tap one. Then tap the check mark.",
+  "pay.i11.why": "3 percent of 36,000 is 1,080 a year. Divided by twelve, 90 a month.",
+  "pay.i12": "What can one buy for the pay now? Tap one. Then tap the check mark.",
+  "pay.i12.why": "Pay grew more slowly than prices. The number on the pay stub rose all the same.",
+  "pay.i13": "What is it now? Tap one. Then tap the check mark.",
+  "pay.i13.why": "40,000 + 4,000 = 44,000. Ten percent of 44,000 is 4,400, so 39,600 remain.",
+  "pay.i14": "Which one pays more by the hour? Tap one. Then tap the check mark.",
+  "pay.i14.why": "A: 42,000 ÷ 2,080 hours is about 20.19. B: 48,000 ÷ 2,600 hours is about 18.46.",
+  "pay.i15": "What does it bring per hour, with the way counted in? Tap one. Then tap the check mark.",
+  "pay.i15.why": "600 ÷ 50 hours = 12. Without the way it looks like 15.",
+  "pay.i16": "About how many jobs is that? Tap one. Then tap the check mark.",
+  "pay.i16.why": "18 percent of 4,700,000 is 846,000.",
+  "pay.i17": "What is the median? Tap one. Then tap the check mark.",
+  "pay.i17.why": "In order, the one in the middle has 31,000. The average is 42,400, because of the one high wage.",
+  "pay.i18": "What does the ad hide? Tap one. Then tap the check mark.",
+  "pay.i18.why": "The sum is right: 212,000 ÷ 5. One high wage pulls the average up.",
+  "pay.i19": "About how often did a new job begin? Tap one. Then tap the check mark.",
+  "pay.i19.why": "40 years ÷ 12.9 jobs is a little more than 3. This is an average, and the jobs came faster when people were young.",
+  "pay.i20": "How many is that out of 1,000 people each? Tap one. Then tap the check mark.",
+  "pay.i20.why": "4.3 percent of 1,000 is 43, and 2.8 percent is 28.",
+  "pay.i21": "What can she earn at most in such a week? Tap one. Then tap the check mark.",
+  "pay.i21.why": "18 × 12 = 216. Forty hours are allowed only in weeks without school.",
+  "pay.i22": "What follows? Tap one. Then tap the check mark.",
+  "pay.i22.why": "March lies outside the summer rule. The law protects sleep and school. Some states are stricter.",
+  "pay.i23": "How much arrives? Tap one. Then tap the check mark.",
+  "pay.i23.why": "400 − 62 = 338. Ads name the larger number.",
+  "pay.i24": "After how many weeks has the course been paid back? Tap one. Then tap the check mark.",
+  "pay.i24.why": "$1.50 more an hour, times 20, is $30 a week. 900 ÷ 30 = 30.",
+  "pay.i25": "What is the pay now? Tap one. Then tap the check mark.",
+  "pay.i25.why": "40,000 + 2,000 = 42,000. Five percent of that is 2,100, so 44,100.",
+  "pay.i26": "What does she get for these 4 hours? Tap one. Then tap the check mark.",
+  "pay.i26.why": "14 × 1.5 = 21, and 21 × 4 = 84.",
+  "pay.i27": "How many times as large is the first one? Tap one. Then tap the check mark.",
+  "pay.i27.why": "97,550 ÷ 38,140 is about 2.56. It says what is paid, not whose work matters more.",
+  "pay.i28": "What does Sam earn a year? Tap one. Then tap the check mark.",
+  "pay.i28.why": "35,560 ÷ 2 = 17,780. That is before taxes.",
+  "pay.i29": "Which brings more in a year? Tap one. Then tap the check mark.",
+  "pay.i29.why": "A: 20 × 30 × 52 = 31,200. B: 26 × 40 × 26 = 27,040.",
+  "pay.i30": "Which question helps most? Tap one. Then tap the check mark.",
+  "pay.i30.why": "“Up to” names the best case. The median shows the middle."
+ }
+}

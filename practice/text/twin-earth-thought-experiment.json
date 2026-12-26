@@ -1,0 +1,188 @@
+{
+ "title": "Twin Earth",
+ "intro": "You are learning how the story of Twin Earth works, and what it needs in order to work.",
+ "errors": {
+  "reads-it-into-the-story": {
+   "means": "You may have thought a step further than the text.",
+   "next": "Put your finger on the sentence that says it."
+  },
+  "sees-it-ruled-out": {
+   "means": "It may sound odd beside the story.",
+   "next": "Ask: which sentence of the story would be false then?"
+  },
+  "thinks-it-is-left-open": {
+   "means": "It is not there word for word.",
+   "next": "Ask: could it be otherwise if every sentence of the story is true?"
+  },
+  "lets-the-story-pass": {
+   "means": "It may sound like Putnam’s own story.",
+   "next": "Check all three points, one by one."
+  },
+  "sees-a-telling-difference": {
+   "means": "There is a difference, so it may seem that people can tell.",
+   "next": "Ask: do the people in the story notice it?"
+  },
+  "sees-no-real-difference": {
+   "means": "For the people it is all the same.",
+   "next": "Ask: is it also the same inside, by make-up or descent?"
+  }
+ },
+ "tasks": {
+  "what-the-story-says": {
+   "title": "What the story says",
+   "about": "This checks whether you can tell what a story says from what it leaves open."
+  },
+  "does-the-new-story-work": {
+   "title": "Does it still work?",
+   "about": "This checks whether you can tell what a thought experiment needs."
+  },
+  "one-change-at-a-time": {
+   "title": "One change at a time",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Change the story of Twin Earth in one point:\n{v}",
+   "say": "First tell the old story in four sentences: two planets, H2O and XYZ, 1750, two twins with the same thoughts.\nWhat becomes different through the change?\nDo the twins still speak of two different things? Write yes or no, and a reason.\nCompare:\n{x}\nWhich part of the old story turns out to be needed?\nInvent a change of your own that makes no difference at all.",
+   "watch": [
+    {
+     "see": "If you change two things at once:",
+     "means": "Then you do not know which one did it.",
+     "next": "Take one of them back."
+    },
+    {
+     "see": "If you object that there is no XYZ:",
+     "means": "Right, it is invented.",
+     "next": "Ask: what would follow if there were? So one tests an idea."
+    },
+    {
+     "see": "If your answer differs from the one given:",
+     "means": "With some changes people really are divided.",
+     "next": "Write the reason for your answer and the best one against it."
+    },
+    {
+     "see": "If you are unsure whether chemistry matters to the word:",
+     "means": "That is just what the story asks.",
+     "next": "Think of gold and of fool's gold."
+    }
+   ],
+   "values": {
+    "it is not 1750 but today, and both twins have learned chemistry": "It is not 1750 but today, and both twins have learned chemistry.",
+    "the twin flies to earth and drinks from Oscar's lake": "The twin flies to earth and drinks from Oscar's lake.",
+    "the word is not “water” but “chair,” and the chairs there are made of XYZ wood": "The word is not “water” but “chair,” and the chairs there are made of XYZ wood.",
+    "on earth itself half of the lakes had always held XYZ": "On earth itself half of the lakes had always held XYZ.",
+    "then they think different things about it: “H2O” here, “XYZ” there; the point that they think alike is gone": "Then they think different things about it: “H2O” here, “XYZ” there; the point that they think alike is gone.",
+    "he calls it “water”; by Putnam he is mistaken at first; and after twenty years here? about that people argue": "He calls it “water”; by Putnam he is mistaken at first; and after twenty years here? About that people argue.",
+    "a chair is what one can sit on and is made for it; what it is made of seems not to matter": "A chair is what one can sit on and is made for it. What it is made of seems not to matter.",
+    "then perhaps “water” would be a word for two stuffs, as “jade” is for two minerals": "Then perhaps “water” would be a word for two stuffs, as “jade” is for two minerals."
+   }
+  },
+  "test-the-test": {
+   "title": "Test the test",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An objection to the story of Twin Earth:\n{o}",
+   "say": "An objection is a reason against something.\nSay in one sentence what the story is meant to show.\nWrite the objection in your own words.\nDoes it hit the story, the conclusion or the whole method?\nCompare:\n{x}\nMend the story to escape the objection, or say why you cannot.\nWhat does a thought experiment do well, and what can it not do?",
+   "watch": [
+    {
+     "see": "If the objection seems silly:",
+     "means": "It comes from people who took the story seriously.",
+     "next": "Write what would have to be true for it to be strong."
+    },
+    {
+     "see": "If the objection seems to win outright:",
+     "means": "Perhaps only one detail falls.",
+     "next": "Ask: does the point survive with another example?"
+    },
+    {
+     "see": "If you do not know what the story is meant to show:",
+     "means": "Putnam wanted to show that what a word picks out does not depend only on what is in the head.",
+     "next": "Write at the top: what a word picks out does not depend only on what is in the head."
+    },
+    {
+     "see": "If you like the story too much to criticize it:",
+     "means": "Then you are the right person to do it.",
+     "next": "Look for the step at which you nodded without thinking."
+    }
+   ],
+   "values": {
+    "right; one can take another stuff, say a metal that is not in the body": "Right. One can take another stuff, say a metal that is not in the body.",
+    "a map of a town that was never built can still show that its plan has a mistake": "A map of a town that was never built can still show that its plan has a mistake.",
+    "a serious answer; against it: people then also wanted to say “looks like it but is not”": "A serious answer; against it: people then also wanted to say “looks like it but is not”.",
+    "true, people in tests do not all answer alike; so one needs reasons and not only a feeling": "True, people in tests do not all answer alike. So one needs reasons and not only a feeling."
+   }
+  }
+ },
+ "lines": {
+  "sty": "The story: Far away is a planet that looks just like ours. What fills its lakes looks and tastes like water but is made of XYZ, not of H2O. It is 1750, and on neither planet does anybody know what water is made of. Oscar lives here, his twin there. They have the same thoughts and feelings, and both say “water.” Tap one. Then tap the check mark.",
+  "sty.y": "It stands in the text, or cannot be otherwise if the text is true.",
+  "sty.n": "The story rules it out.",
+  "sty.o": "The text does not decide it; it is what people argue about, or it is simply not told.",
+  "sty.r1": "H2O here, XYZ there.",
+  "sty.r2": "XYZ looks like water.",
+  "sty.r3": "In 1750 no one knows it.",
+  "sty.r4": "It tastes the same.",
+  "sty.r5": "Both say “water”.",
+  "sty.r6": "The stuffs differ in 1750, when nobody knows it.",
+  "sty.r7": "On neither planet does anybody know what water is made of.",
+  "sty.r8": "H2O and XYZ are two make-ups, and today one can test it.",
+  "sty.r9": "That is what his lake holds, and nobody knows it in 1750.",
+  "sty.r10": "They have the same feelings.",
+  "sty.r11": "Ours and the far one.",
+  "sty.r12": "In 1750 nobody knows it.",
+  "sty.r13": "They look just like ours.",
+  "sty.r14": "The two have the same thoughts.",
+  "sty.r15": "They say “water”.",
+  "sty.r16": "The story says that it is not made of H2O.",
+  "sty.r17": "The two have the same feelings.",
+  "sty.r18": "It is 1750.",
+  "sty.r19": "In 1750 nobody knows it, on either planet.",
+  "sty.r20": "Its lakes are full of XYZ, and people drink it.",
+  "sty.r21": "One here, the other there.",
+  "sty.r22": "The taste is the same.",
+  "sty.r23": "That is Putnam's conclusion; the story itself does not say it.",
+  "sty.r24": "The story was invented to shake this; whether it does is argued about.",
+  "sty.r25": "Some readers say yes, Putnam says no.",
+  "sty.r26": "The story stops in 1750 and says nothing about it.",
+  "sty.r27": "The story says that they feel the same; what the thoughts are about is argued.",
+  "sty.r28": "We are not told what he would do.",
+  "sty.r29": "The story has only one word in it.",
+  "sty.r30": "That is a question about the method, and people disagree.",
+  "sty.r31": "Nothing is told about it.",
+  "sty.r32": "Putnam says so; others say that it was not yet settled.",
+  "sty.r33": "A story proves nothing by itself; one has to argue.",
+  "wrk": "Putnam's story needs three things: two stuffs that really differ, speakers who cannot tell, and one word for both. Somebody tells a new story. Does it still work? Tap one. Then tap the check mark.",
+  "wrk.g": "Two different things, nobody can tell, the same word.",
+  "wrk.d": "Then they do not have the same thoughts about it.",
+  "wrk.s": "Then the word picks out the same on both sides.",
+  "wrk.r1": "Two make-ups, one look, one word.",
+  "wrk.r2": "Different by descent, and nobody knows it.",
+  "wrk.r3": "Two stuffs under one name.",
+  "wrk.r4": "Like real jade, of which there are two kinds.",
+  "wrk.r5": "Nobody can compare, and the stuffs differ.",
+  "wrk.r6": "Different inside, the same for the people.",
+  "wrk.r7": "Two kinds, one word.",
+  "wrk.r8": "The cause differs, and nobody can know.",
+  "wrk.r9": "Two stuffs with the same flame.",
+  "wrk.r10": "Two origins, unknown to all.",
+  "wrk.r11": "The inside differs and is hidden.",
+  "wrk.r12": "They would describe it in different ways.",
+  "wrk.r13": "The people think different things about it.",
+  "wrk.r14": "One lick, and the difference is there.",
+  "wrk.r15": "Those monks know something that the others do not.",
+  "wrk.r16": "The thoughts are no longer the same.",
+  "wrk.r17": "The noses notice it.",
+  "wrk.r18": "There they think of pain.",
+  "wrk.r19": "The flame gives it away.",
+  "wrk.r20": "The hand feels it at once.",
+  "wrk.r21": "Light and sound are easy to tell apart.",
+  "wrk.r22": "They would tell quite different things about it.",
+  "wrk.r23": "Tin is tin.",
+  "wrk.r24": "One kind of bird.",
+  "wrk.r25": "The bag does not change what is in it.",
+  "wrk.r26": "The same ink.",
+  "wrk.r27": "One rock, one make-up.",
+  "wrk.r28": "No difference at all.",
+  "wrk.r29": "One kind.",
+  "wrk.r30": "The month makes no new stuff.",
+  "wrk.r31": "The song is not in the thread.",
+  "wrk.r32": "Other stories do not make another stuff.",
+  "wrk.r33": "One illness."
+ }
+}

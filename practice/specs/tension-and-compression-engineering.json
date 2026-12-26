@@ -1,0 +1,880 @@
+{
+ "topic": "tension-and-compression-engineering",
+ "learner": "self",
+ "understand": {
+  "two": "tension pulls a part longer, compression presses it shorter; both are forces inside the part, also when you see nothing move",
+  "cut": "test in your mind: cut the part; if the ends would spring apart, it was pulled; if they would push into each other, it was pressed",
+  "beam": "a loaded beam has both: pressed on top, pulled below, when it lies on two supports; an arm fixed at one end is pulled on top",
+  "materials": "rope only pulls; stone and plain concrete are strong when pressed and weak when pulled; steel is good at both; steel bars go where concrete would be pulled",
+  "buckle": "a long, thin part under pressure can bend out sideways (buckle) long before it is crushed; short or thick parts can carry more",
+  "shapes": "arches are pressed; hanging cables are pulled; that is why arches can be stone and hanging bridges need steel",
+  "stress": "stress = force ÷ area of the cut; twice the area, half the stress"
+ },
+ "can": {
+  "stress": {
+   "claim": "produce",
+   "does": "reckons stress and reads forces in simple structures"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells pulled, pressed and both apart"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "finds pull and push in models of string and paper"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "picks material and shape for a pulled or a pressed part"
+  }
+ },
+ "errors": {
+  "swaps-pull-and-push": {
+   "looks": "takes tension for compression, or the other way round",
+   "suggests": "cut it in your mind",
+   "next": "would the ends spring apart or push together?"
+  },
+  "forgets-the-area": {
+   "looks": "goes by force alone",
+   "suggests": "the same force on less area is a larger stress",
+   "next": "how large is the cut face?"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides area by force, or multiplies",
+   "suggests": "stress says how much force sits on each unit of area",
+   "next": "force on top"
+  },
+  "trusts-any-material": {
+   "looks": "thinks each material takes both",
+   "suggests": "stone and concrete crack when pulled",
+   "next": "what happens to a wet clay bar that you pull?"
+  },
+  "forgets-buckling": {
+   "looks": "thinks only of crushing",
+   "suggests": "long thin parts bend out",
+   "next": "is it slim?"
+  },
+  "no-motion-no-force": {
+   "looks": "thinks that a still thing has no forces inside",
+   "suggests": "all forces balance, and they are there",
+   "next": "what if one part were taken out?"
+  },
+  "tell-as-pulled": {
+   "looks": "puts it under pulled, wrongly",
+   "suggests": "here nothing tries to make it longer, or only a part of it",
+   "next": "would the ends spring apart if you cut it?"
+  },
+  "tell-as-pressed": {
+   "looks": "puts it under pressed, wrongly",
+   "suggests": "here nothing tries to make it shorter, or only a part of it",
+   "next": "would the ends push together if you cut it?"
+  },
+  "tell-as-both": {
+   "looks": "puts it under both, wrongly",
+   "suggests": "this part does not bend; the force runs along it",
+   "next": "does it bend, or does it only take a pull or a push along its length?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pull-push-and-area",
+   "can": "stress",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cable has a cut face of 2 cm². It is pulled with 600 N.",
+      "a": "300 N per cm²",
+      "no": {
+       "1,200 N per cm²": "divides-the-wrong-way",
+       "600 N per cm²": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A post has a cut face of 100 cm². It carries 5,000 N.",
+      "a": "50 N per cm²",
+      "no": {
+       "5,000 N per cm²": "forgets-the-area",
+       "500,000 N per cm²": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A stool has 4 legs, each with 5 cm². A box of 400 N stands in the middle.",
+      "a": "20 N per cm²",
+      "no": {
+       "80 N per cm²": "forgets-the-area",
+       "400 N per cm²": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A rod is replaced by one with twice the cut face. The pull stays.",
+      "a": "It falls to half, on twice the area",
+      "no": {
+       "It doubles, for there is more steel": "divides-the-wrong-way",
+       "It stays, for the pull is the same": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A thread breaks at 40 N. Its twin is twisted with it into one cord.",
+      "a": "80 N",
+      "no": {
+       "40 N": "forgets-the-area",
+       "20 N": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A material breaks when pulled with 500 N per cm². The part has to hold 3,000 N.",
+      "a": "6 cm²",
+      "no": {
+       "0.17 cm²": "divides-the-wrong-way",
+       "1.5 cm²": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sign hangs from two equal ropes, straight down. It weighs 90 N.",
+      "a": "45 N",
+      "no": {
+       "90 N": "forgets-the-area",
+       "180 N": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two people pull a rope from both ends, each with 200 N. It does not move.",
+      "a": "200 N",
+      "no": {
+       "400 N": "divides-the-wrong-way",
+       "0 N": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A lamp hangs still on a wire.",
+      "a": "Yes, the wire is pulled by the lamp",
+      "no": {
+       "No, for the lamp does not move": "no-motion-no-force",
+       "Yes, the wire is being pressed": "swaps-pull-and-push"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three equal bricks lie on each other. Each weighs 30 N.",
+      "a": "60 N",
+      "no": {
+       "30 N": "forgets-the-area",
+       "90 N": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A tower stands quietly.",
+      "a": "They carry the most pressure of all the stones",
+      "no": {
+       "They carry nothing, for all is at rest": "no-motion-no-force",
+       "They are pulled the most of all": "swaps-pull-and-push"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In this sum, take it that concrete holds ten times as much push as pull. A block holds 3,000 N per cm² pressed.",
+      "a": "300 N per cm²",
+      "no": {
+       "30,000 N per cm²": "divides-the-wrong-way",
+       "3,000 N per cm²": "trusts-any-material"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A concrete slab lies on two walls. A crowd stands on it.",
+      "a": "near the lower face",
+      "no": {
+       "near the upper face": "swaps-pull-and-push",
+       "anywhere, for concrete is strong": "trusts-any-material"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A balcony sticks out from a wall. People stand at its end.",
+      "a": "near the upper face",
+      "no": {
+       "near the lower face": "swaps-pull-and-push",
+       "nowhere, for concrete is strong": "trusts-any-material"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Somebody wants to build a hanging bridge with cables of stone blocks.",
+      "a": "The blocks would be pulled apart",
+      "no": {
+       "Stone is too heavy to look good": "trusts-any-material",
+       "The blocks would be crushed": "swaps-pull-and-push"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Romans built bridges of stones without glue.",
+      "a": "The arch presses the stones together",
+      "no": {
+       "The arch pulls all the stones apart evenly": "swaps-pull-and-push",
+       "Nothing acts on stones that are at rest": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You push down on a long, thin plastic ruler that stands on end.",
+      "a": "It bows out to the side in the middle",
+      "no": {
+       "It gets crushed into powder": "forgets-buckling",
+       "It gets longer and snaps in two": "swaps-pull-and-push"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two straws carry the same push: one 5 cm long, one 20 cm long.",
+      "a": "the long one, for it bends out more easily",
+      "no": {
+       "the short one, for it has less stuff": "forgets-buckling",
+       "both at once, for they are equally thick": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two posts are made of the same steel with the same cut face: a solid rod and a wide pipe.",
+      "a": "the pipe, for its steel sits farther out",
+      "no": {
+       "the rod, for it is not empty inside": "forgets-buckling",
+       "both alike, for the area is the same": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A tent pole stands up, and ropes run from its top to the ground.",
+      "a": "They press it down into the ground",
+      "no": {
+       "They pull it longer": "swaps-pull-and-push",
+       "They do nothing to it at all": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A roof has two sloping beams and a bar that joins their feet.",
+      "a": "pull",
+      "no": {
+       "push": "swaps-pull-and-push",
+       "none": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A rope is to push a swing away from you.",
+      "a": "A rope goes slack when pushed",
+      "no": {
+       "The rope is too short to reach it": "trusts-any-material",
+       "The swing is too heavy for a rope": "forgets-the-area"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A shelf hangs on chains. Somebody wants to turn it over and stand it on the same chains.",
+      "a": "The chains fold up under the weight",
+      "no": {
+       "The chains hold it just as well": "trusts-any-material",
+       "The chains get longer and tear": "swaps-pull-and-push"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The spokes of a bike wheel are thin wires, tightened at the rim.",
+      "a": "pull",
+      "no": {
+       "push": "swaps-pull-and-push",
+       "bending": "trusts-any-material"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A cable gets a notch that takes away half of its cut face. The pull is 400 N, the full face 4 cm².",
+      "a": "200 N per cm²",
+      "no": {
+       "100 N per cm²": "forgets-the-area",
+       "50 N per cm²": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A crane lifts 8,000 N with a hook on 4 parts of cable.",
+      "a": "2,000 N",
+      "no": {
+       "8,000 N": "forgets-the-area",
+       "32,000 N": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You lean a plank from the floor to a box and stand a book on its middle.",
+      "a": "pressed on top, pulled below",
+      "no": {
+       "pulled on top, pressed below": "swaps-pull-and-push",
+       "nothing, as long as it holds": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Steel is good at pull and at push.",
+      "a": "It costs more and can rust",
+      "no": {
+       "It gets weak when it is pressed": "trusts-any-material",
+       "It has no force inside it": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A snowy roof lies on ten posts; five more are added. The snow weighs 60,000 N.",
+      "a": "4,000 N",
+      "no": {
+       "6,000 N": "forgets-the-area",
+       "900,000 N": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Compression always makes a thing visibly shorter.”",
+      "a": "It gets shorter, but too little to see",
+      "no": {
+       "A pressed thing never gets shorter": "no-motion-no-force",
+       "A pressed thing gets a little longer": "swaps-pull-and-push"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pulled-pressed-or-both",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tc",
+    "groups": {
+     "t": "it is pulled",
+     "c": "it is pressed",
+     "b": "it bends: both at once"
+    },
+    "items": [
+     {
+      "t": "the cable of an elevator",
+      "g": "t",
+      "w": "r1",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the ropes of a swing",
+      "g": "t",
+      "w": "r2",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the string of a kite in the wind",
+      "g": "t",
+      "w": "r3",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the big hanging cables of a suspension bridge",
+      "g": "t",
+      "w": "r4",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a tow rope between two boats",
+      "g": "t",
+      "w": "r5",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the chain of a hanging lamp",
+      "g": "t",
+      "w": "r6",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "guy ropes that hold a tall mast",
+      "g": "t",
+      "w": "r7",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the bar between the two feet of a roof",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the skin of a full balloon",
+      "g": "t",
+      "w": "r9",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a clothesline with wet towels",
+      "g": "t",
+      "w": "r10",
+      "e": {
+       "c": "tell-as-pressed",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a leg of a heavy table",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a pillar under a stone porch",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the stones of an old arch",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a brick at the foot of a wall",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the foundation under a house",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the bones of your shin when you stand",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a tent pole inside a tight tent",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a car jack under a car",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the rubber foot of a walking stick",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "the bottom book in a tall pile",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "t": "tell-as-pulled",
+       "b": "tell-as-both"
+      }
+     },
+     {
+      "t": "a bookshelf board between its two ends",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a plank across a ditch with somebody on it",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a diving board with a swimmer at its end",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a branch with a child's swing far out",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a fishing rod with a fish on the line",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "the floor beam below a piano",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a flagpole in strong wind",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "a ruler that you press down in the middle",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "the wing of a plane in flight",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     },
+     {
+      "t": "the handle of a full shovel",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "t": "tell-as-pulled",
+       "c": "tell-as-pressed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-it-in-your-mind",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a flat paper strip as a bridge between two books",
+      "a": "the strip bends: both; string cannot replace it"
+     },
+     {
+      "m": "a paper strip bent into an arch, with its feet against two books",
+      "a": "the arch is pressed all along, and it pushes the books apart"
+     },
+     {
+      "m": "a paper strip hung in a sag between two books, its ends under the books",
+      "a": "the strip is pulled; string could do it"
+     },
+     {
+      "m": "a tube of paper, taped shut, standing on end with a card on top",
+      "a": "the tube is pressed; string cannot do it"
+     },
+     {
+      "m": "two cards leaning against each other like a roof, their feet joined with string below",
+      "a": "the cards are pressed (and bend a little), the string is pulled"
+     }
+    ]
+   },
+   "materials": "string, a sheet of paper, tape, 5 small coins, two equal books, a table",
+   "setup": "build this small model on the table: {m}",
+   "ask": "put one coin on it, then more, until you see something bend, tighten or fold | point to each part and say: pulled, pressed or both? | test each answer: if I cut it here, would the ends spring apart or push together? | which part could you replace with string? | compare: {a}",
+   "watch": [
+    {
+     "see": "you say “nothing,” because nothing moves",
+     "means": "the forces balance, but they are there",
+     "next": "take one part away in your mind: what falls?"
+    },
+    {
+     "see": "the arch slides flat",
+     "means": "its feet push outward",
+     "next": "something must hold the feet: a book or a string"
+    },
+    {
+     "see": "you call the flat strip “pulled” only",
+     "means": "that is its lower face",
+     "next": "look at the upper face, too"
+    }
+   ],
+   "safety": "paper, string and coins on the table; string never around a neck; put it away after; coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away; a swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill; trouble breathing, cannot cough or talk: 911"
+  },
+  {
+   "id": "pick-the-part",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "hold a lamp below a high ceiling",
+      "a": "pulled: a thin steel rod or a rope; longer changes little"
+     },
+     {
+      "j": "hold up the corner of a porch",
+      "a": "pressed: pipe, stone or concrete; twice as long, it can buckle: make it wider"
+     },
+     {
+      "j": "carry a path across a small brook",
+      "a": "bent: concrete with the steel bars near the lower face; stone alone could crack below; twice as long needs far more height"
+     },
+     {
+      "j": "stop two walls from leaning away from each other",
+      "a": "pulled: a steel rod from wall to wall"
+     },
+     {
+      "j": "stop two walls from leaning toward each other",
+      "a": "pressed: a pipe or a stout beam between them; rope is useless"
+     },
+     {
+      "j": "hold a sign on an arm that sticks out from a wall",
+      "a": "the arm is bent, pulled on top; a rope from its end up to the wall is pulled and helps"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a part for this job: {j} | you may choose rope, steel rod, steel pipe, stone, or concrete with steel bars",
+   "ask": "is it pulled, pressed or bent? | choose the material, and draw the shape of its cut face | what would go wrong with stone? with rope? | compare: {a} | now make the part twice as long: what changes?",
+   "watch": [
+    {
+     "see": "you choose the strongest material for all jobs",
+     "means": "it is heavy and dear, and it is not needed",
+     "next": "which force does the job really have?"
+    },
+    {
+     "see": "you forget that a slim part can bow out",
+     "means": "long pressed parts buckle",
+     "next": "make it wider, hollow or shorter"
+    },
+    {
+     "see": "you put the steel bars in the middle of the concrete",
+     "means": "there the pull is smallest",
+     "next": "put them near the pulled face"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "How large is the stress? Tap one. Then tap the check mark.",
+  "num.i1.why": "600 ÷ 2",
+  "num.i2": "How large is the stress? Tap one. Then tap the check mark.",
+  "num.i2.why": "5,000 ÷ 100",
+  "num.i3": "How large is the stress in each leg? Tap one. Then tap the check mark.",
+  "num.i3.why": "400 ÷ 20 cm²",
+  "num.i4": "What happens to the stress? Tap one. Then tap the check mark.",
+  "num.i4.why": "the same force on twice the area",
+  "num.i5": "What can the cord hold, about? Tap one. Then tap the check mark.",
+  "num.i5.why": "two threads share the pull",
+  "num.i6": "Which cut face does it need at least? Tap one. Then tap the check mark.",
+  "num.i6.why": "3,000 ÷ 500",
+  "num.i7": "What pull is in each rope? Tap one. Then tap the check mark.",
+  "num.i7.why": "two ropes share the weight",
+  "num.i8": "What is the pull inside the rope? Tap one. Then tap the check mark.",
+  "num.i8.why": "cut it: each half is held with 200 N",
+  "num.i9": "Is there a force inside the wire? Tap one. Then tap the check mark.",
+  "num.i9.why": "without that pull the lamp would fall",
+  "num.i10": "What presses on the lowest one from above? Tap one. Then tap the check mark.",
+  "num.i10.why": "the two above it",
+  "num.i11": "What is true of its lowest stones? Tap one. Then tap the check mark.",
+  "num.i11.why": "everything above rests on them",
+  "num.i12": "How much when pulled, about? Tap one. Then tap the check mark.",
+  "num.i12.why": "a tenth",
+  "num.i13": "Where should the steel bars go? Tap one. Then tap the check mark.",
+  "num.i13.why": "below, the slab is pulled",
+  "num.i14": "Where should the steel bars go? Tap one. Then tap the check mark.",
+  "num.i14.why": "an arm fixed at one end is pulled on top",
+  "num.i15": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i15.why": "a hanging cable is pulled",
+  "num.i16": "Why do they still stand? Tap one. Then tap the check mark.",
+  "num.i16.why": "stone is strong when pressed",
+  "num.i17": "How does it give way first? Tap one. Then tap the check mark.",
+  "num.i17.why": "slim parts buckle",
+  "num.i18": "Which one buckles first? Tap one. Then tap the check mark.",
+  "num.i18.why": "longer means easier to bend out",
+  "num.i19": "Which one is harder to buckle? Tap one. Then tap the check mark.",
+  "num.i19.why": "steel far from the middle line resists bending best",
+  "num.i20": "What do the ropes do to the pole? Tap one. Then tap the check mark.",
+  "num.i20.why": "the ropes are pulled and hold the pole down",
+  "num.i21": "What force is in that bar? Tap one. Then tap the check mark.",
+  "num.i21.why": "the feet want to slide apart, and the bar holds them",
+  "num.i22": "Why does it not work? Tap one. Then tap the check mark.",
+  "num.i22.why": "rope can only pull",
+  "num.i23": "What happens? Tap one. Then tap the check mark.",
+  "num.i23.why": "a chain takes no push",
+  "num.i24": "Which force are they made for? Tap one. Then tap the check mark.",
+  "num.i24.why": "a thin wire would buckle under a push",
+  "num.i25": "How large is the stress at the notch, at least? Tap one. Then tap the check mark.",
+  "num.i25.why": "400 ÷ 2",
+  "num.i26": "What pull is in each part? Tap one. Then tap the check mark.",
+  "num.i26.why": "four parts share it",
+  "num.i27": "What happens inside the plank? Tap one. Then tap the check mark.",
+  "num.i27.why": "it bends down in the middle",
+  "num.i28": "Why is not everything made of it? Tap one. Then tap the check mark.",
+  "num.i28.why": "stone, wood and concrete do well where they fit",
+  "num.i29": "What does each post carry now, if they share alike? Tap one. Then tap the check mark.",
+  "num.i29.why": "60,000 ÷ 15",
+  "num.i30": "What is right? Tap one. Then tap the check mark.",
+  "num.i30.why": "a stone pillar gets shorter by less than a hair",
+  "tc": "What does the load do to this part? Tap one. Then tap the check mark.",
+  "tc.t": "the load tries to make it longer",
+  "tc.c": "the load tries to make it shorter",
+  "tc.b": "one face is pressed and the opposite one is pulled",
+  "tc.r1": "the cabin hangs from it",
+  "tc.r2": "the seat pulls down, the bar holds up",
+  "tc.r3": "the kite pulls away from the hand",
+  "tc.r4": "the road hangs from them",
+  "tc.r5": "one pulls, the other holds back",
+  "tc.r6": "the lamp pulls on it",
+  "tc.r7": "they keep the mast from tipping",
+  "tc.r8": "it keeps the feet from sliding apart",
+  "tc.r9": "the air inside stretches it",
+  "tc.r10": "the towels pull it down and longer",
+  "tc.r11": "the top rests on it",
+  "tc.r12": "the roof rests on it",
+  "tc.r13": "each is squeezed between its neighbors",
+  "tc.r14": "the whole wall rests on it",
+  "tc.r15": "between house and ground",
+  "tc.r16": "your weight rests on them",
+  "tc.r17": "the cloth pulls its top down",
+  "tc.r18": "the car rests on it",
+  "tc.r19": "between stick and floor",
+  "tc.r20": "all the others lie on it",
+  "tc.r21": "pressed on top, pulled below",
+  "tc.r22": "it sags in the middle",
+  "tc.r23": "pulled on top, pressed below",
+  "tc.r24": "pulled on its upper side",
+  "tc.r25": "one side gets longer, the other shorter",
+  "tc.r26": "it sags a tiny bit",
+  "tc.r27": "the side toward the wind is pulled",
+  "tc.r28": "top shorter, bottom longer",
+  "tc.r29": "lift bends it up: pressed on top, pulled below",
+  "tc.r30": "it bows between the hands"
+ },
+ "jobs": {
+  "number": "pull-push-and-area",
+  "new place": "pick-the-part",
+  "find the error": "cut-it-in-your-mind"
+ },
+ "left_out": {
+  "the first sorting of squeezed and stretched": "what-makes-a-strong-structure",
+  "which bars of a truss": "truss-design-principles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Concrete",
+  "https://en.wikipedia.org/wiki/Buckling"
+ ]
+}

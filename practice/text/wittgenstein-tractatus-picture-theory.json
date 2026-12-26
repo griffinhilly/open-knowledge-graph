@@ -1,0 +1,225 @@
+{
+ "title": "Sentences as pictures",
+ "intro": "You are learning how a sentence can say something, even something false. The young Ludwig Wittgenstein said that a sentence is like a picture.",
+ "errors": {
+  "swaps-the-parts": {
+   "means": "The right things occur, so the answer may look right.",
+   "next": "Go back to the list. What stands for what?"
+  },
+  "reads-the-thing-itself": {
+   "means": "The thing on the table really has this feature.",
+   "next": "Ask: was it agreed that this stands for something?"
+  },
+  "confuses-picture-and-fact": {
+   "means": "It is easy to think that only what is true says something.",
+   "next": "Ask two things: what does it claim, and is it so?"
+  },
+  "checks-only-the-parts": {
+   "means": "The things are there, and that can seem enough.",
+   "next": "Ask how they stand to each other."
+  },
+  "finds-a-picture": {
+   "means": "A scene may have come to your mind.",
+   "next": "Ask: can you think of a world where it is true and one where it is false?"
+  },
+  "finds-it-always-true": {
+   "means": "You may agree with it, and it sounds certain.",
+   "next": "Ask: could anything that happens make it false?"
+  },
+  "finds-it-never-true": {
+   "means": "It may be unlikely or strange.",
+   "next": "Ask: does it contradict itself, or is it only not so?"
+  },
+  "finds-a-value": {
+   "means": "It sounds important or pleasant.",
+   "next": "Ask: does it say how things stand, or what they are worth?"
+  }
+ },
+ "tasks": {
+  "read-the-model": {
+   "title": "Read the model",
+   "about": "This checks whether you can read what a model says."
+  },
+  "picture-or-no-picture": {
+   "title": "Picture or not?",
+   "about": "This checks whether you can tell which sentences picture something, on the young Wittgenstein’s view."
+  },
+  "court-on-the-table": {
+   "title": "A court on your table",
+   "materials": "small things from your desk, such as cups, pens or coins; paper and pencil",
+   "setup": "What happened:\n{f}",
+   "say": "Show it on the table. First list what each thing stands for.\nCompare:\n{x}\nWhich features of your things say nothing, such as color?\nSketch your model, then move one thing. Which false claim does it make now?\nWrite the sentence that says the same as the model.\nWhat do the sentence and the model share? Write two sentences.",
+   "watch": [
+    {
+     "see": "If you have too few things:",
+     "means": "Torn paper will do.",
+     "next": "Write a name on each piece."
+    },
+    {
+     "see": "If you cannot show that something moved:",
+     "means": "One picture shows one moment.",
+     "next": "Make two pictures, or lay an arrow and agree on what it means."
+    },
+    {
+     "see": "If after the move the model seems wrong and so worthless:",
+     "means": "It is false, and one understands exactly what it claims.",
+     "next": "Write: “The model says that ...”"
+    },
+    {
+     "see": "If the sentence seems to have nothing in common with the model:",
+     "means": "It does not look like it.",
+     "next": "Ask what each word does and what the order does."
+    }
+   ],
+   "values": {
+    "the bike lay on the left of the path, the dog ran from right to left, Tim stood behind the tree": "The bike lay on the left of the path. The dog ran from right to left. Tim stood behind the tree.",
+    "the ball flew over the fence, hit the pot on the wall, and Mrs. Roy was in the yard": "The ball flew over the fence. It hit the pot on the wall. Mrs. Roy was in the yard.",
+    "the bus stopped behind the truck, Ana got out at the front door, the scooter came from behind": "The bus stopped behind the truck. Ana got out at the front door. The scooter came from behind.",
+    "the kite hung in the oak, the ladder stood on its left, Omar was on the third rung": "The kite hung in the oak. The ladder stood on its left. Omar was on the third rung.",
+    "bike, dog, Tim, path, tree: five things; left, behind and the direction of the run count": "Bike, dog, Tim, path, tree: five things. Left, behind and the direction of the run count.",
+    "ball, fence, pot, wall, yard, Mrs. Roy: six things; over, on and in count": "Ball, fence, pot, wall, yard, Mrs. Roy: six things. Over, on and in count.",
+    "bus, truck, Ana, scooter: four things; behind, front and the direction count": "Bus, truck, Ana, scooter: four things. Behind, front and the direction count.",
+    "kite, oak, ladder, Omar: four things; in, left and third count": "Kite, oak, ladder, Omar: four things. In, left and third count."
+   }
+  },
+  "the-other-wittgenstein": {
+   "title": "Words in use",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Words in use:\n{s}",
+   "say": "The young Wittgenstein held that a sentence with sense pictures how things could be.\nTry it here. What would the picture be? What gets in the way?\nWhat are the words used for? Compare:\n{x}\nLater he compared words with tools. What kind of tool is this?\nWrite a sentence for which the picture idea is just right.\nWould you keep the first idea for a part of language? Why?",
+   "watch": [
+    {
+     "see": "If you do find a picture:",
+     "means": "Perhaps of the people who are speaking.",
+     "next": "Ask: is that what the words say, or what one sees while they are said?"
+    },
+    {
+     "see": "If you think the first idea was just silly:",
+     "means": "It explains how one can say something false.",
+     "next": "Read the model of the court accident again."
+    },
+    {
+     "see": "If you find no fitting sentence:",
+     "means": "Think of maps and reports.",
+     "next": "Take one about where something is."
+    },
+    {
+     "see": "If it seems odd that a thinker argues against himself:",
+     "means": "It happens to careful people.",
+     "next": "Write about something that you see otherwise today than two years ago."
+    }
+   ],
+   "values": {
+    "“Two slabs!” calls the builder, and the helper brings them": "“Two slabs!” calls the builder, and the helper brings them.",
+    "“Eeny, meeny, miny, moe”": "“Eeny, meeny, miny, moe”.",
+    "one greets with it": "One greets with it.",
+    "it gets something done": "It gets something done.",
+    "it opens a tale; nobody asks for the king's address": "It opens a tale. Nobody asks for the king's address.",
+    "it counts out who begins": "It counts out who begins."
+   }
+  }
+ },
+ "lines": {
+  "mod.i1": "What does the model say? Tap one. Then tap the check mark.",
+  "mod.i1.why": "The order of the things on the table shows the order in the town.",
+  "mod.i2": "What does this say about the river? Tap one. Then tap the check mark.",
+  "mod.i2.why": "Only the places on the table were agreed to stand for something.",
+  "mod.i3": "When is the model wrong? Tap one. Then tap the check mark.",
+  "mod.i3.why": "The model claims a position; if this was another, the claim is false.",
+  "mod.i4": "What kind of model is it? Tap one. Then tap the check mark.",
+  "mod.i4.why": "A model may show what was not the case; this is how it can be false.",
+  "mod.i5": "What do the dots tell you? Tap one. Then tap the check mark.",
+  "mod.i5.why": "Height on the page stands for height of tone, and nothing was said about loudness.",
+  "mod.i6": "What does the map say? Tap one. Then tap the check mark.",
+  "mod.i6.why": "The distance on paper stands for a distance in the land.",
+  "mod.i7": "What has been said? Tap one. Then tap the check mark.",
+  "mod.i7.why": "The same letters in another order say something else.",
+  "mod.i8": "What about “A over B”? Tap one. Then tap the check mark.",
+  "mod.i8.why": "It is quite clear what would have to be the case; it only is not so.",
+  "mod.i9": "What must the real table be like for the plan to be right? Tap one. Then tap the check mark.",
+  "mod.i9.why": "Being there is not enough; it depends on how they sit.",
+  "mod.i10": "What do you know? Tap one. Then tap the check mark.",
+  "mod.i10.why": "One understands a picture before one knows if it is true.",
+  "mod.i11": "How can one understand the line? Tap one. Then tap the check mark.",
+  "mod.i11.why": "What is possible can be pictured before it happens.",
+  "mod.i12": "What is shown with this model? Tap one. Then tap the check mark.",
+  "mod.i12.why": "What counts is how the things stand to each other.",
+  "mod.i13": "Who won, by the buttons? Tap one. Then tap the check mark.",
+  "mod.i13.why": "The place in the row stands for the place in the race.",
+  "mod.i14": "What has changed? Tap one. Then tap the check mark.",
+  "mod.i14.why": "A new order of the parts is a new claim, and the race stays as it was.",
+  "mod.i15": "Is the drawing a picture of something? Tap one. Then tap the check mark.",
+  "mod.i15.why": "One can picture what is possible and not the case.",
+  "mod.i16": "What in the sentence corresponds to the cat figure? Tap one. Then tap the check mark.",
+  "mod.i16.why": "Names stand for things, as the figures do.",
+  "mod.i17": "Why do they say different things, though the words are the same? Tap one. Then tap the check mark.",
+  "mod.i17.why": "As in a model, the arrangement makes the difference.",
+  "mod.i18": "What is missing for it to be a picture? Tap one. Then tap the check mark.",
+  "mod.i18.why": "All the parts are there, but they are only a heap.",
+  "mod.i19": "What is right? Tap one. Then tap the check mark.",
+  "mod.i19.why": "The cloud over Lund stands for cloudy weather there, and this is not so.",
+  "mod.i20": "What does the model show? Tap one. Then tap the check mark.",
+  "mod.i20.why": "Across on the table stands for across in the land.",
+  "mod.i21": "What follows? Tap one. Then tap the check mark.",
+  "mod.i21.why": "In the land they cross, on the table they do not.",
+  "mod.i22": "When does the string tell the truth? Tap one. Then tap the check mark.",
+  "mod.i22.why": "The number of knots stands for the number of days.",
+  "mod.i23": "What does the green tell? Tap one. Then tap the check mark.",
+  "mod.i23.why": "Only the knots were given a job.",
+  "mod.i24": "What does the plan claim? Tap one. Then tap the check mark.",
+  "mod.i24.why": "Even a missing gap says something, since gaps have a job here.",
+  "mod.i25": "What is he telling? Tap one. Then tap the check mark.",
+  "mod.i25.why": "The hand that moves past stands for the train.",
+  "mod.i26": "What does one have to compare? Tap one. Then tap the check mark.",
+  "mod.i26.why": "A picture alone does not show whether it fits.",
+  "mod.i27": "What do the stones say? Tap one. Then tap the check mark.",
+  "mod.i27.why": "Big and small were given their jobs before.",
+  "mod.i28": "What do the stones say now? Tap one. Then tap the check mark.",
+  "mod.i28.why": "The model shows two boats now; what the real boats do is another matter.",
+  "mod.i29": "What do you lack? Tap one. Then tap the check mark.",
+  "mod.i29.why": "Without this one cannot even ask if it is true.",
+  "mod.i30": "What does it say? Tap one. Then tap the check mark.",
+  "mod.i30.why": "Down on the paper stands for a step to the next generation.",
+  "lim": "The young Wittgenstein asks of each sentence: does it picture how things could be? Which answer would he give? Tap one. Then tap the check mark.",
+  "lim.p": "One can think of a world in which it is true and one in which it is false.",
+  "lim.a": "True whatever happens; so it tells nothing about the world.",
+  "lim.n": "It takes back what it says.",
+  "lim.v": "For him this does not state how things stand; he did not think it unimportant.",
+  "lim.r1": "One can go there and look.",
+  "lim.r2": "One could count.",
+  "lim.r3": "True or false, and clear either way.",
+  "lim.r4": "Most likely false, but one can picture it.",
+  "lim.r5": "Two clocks decide it.",
+  "lim.r6": "Hard to find out, and yet it was so or it was not.",
+  "lim.r7": "One can measure them.",
+  "lim.r8": "Tomorrow will show it.",
+  "lim.r9": "A look at the tower decides it.",
+  "lim.r10": "It tells you nothing about the weather.",
+  "lim.r11": "No world can break it.",
+  "lim.r12": "All cases are covered.",
+  "lim.r13": "It is so in every case.",
+  "lim.r14": "Nothing is left over.",
+  "lim.r15": "The first part holds the second.",
+  "lim.r16": "That is so whatever the door does.",
+  "lim.r17": "It says the same twice.",
+  "lim.r18": "Asleep means not awake.",
+  "lim.r19": "No weather fits it.",
+  "lim.r20": "A square has corners.",
+  "lim.r21": "Whichever is so, the other half breaks.",
+  "lim.r22": "The one takes back the other.",
+  "lim.r23": "Three is odd.",
+  "lim.r24": "No bakery fits.",
+  "lim.r25": "Tom is somebody.",
+  "lim.r26": "“All” leaves out no lamp.",
+  "lim.r27": "Here is somewhere.",
+  "lim.r28": "It says what matters, not how things stand.",
+  "lim.r29": "Snow can be pictured; its beauty, for him, is no further fact.",
+  "lim.r30": "About worth, not about how things stand.",
+  "lim.r31": "“Ought” states no arrangement of things.",
+  "lim.r32": "No model on a table could show it.",
+  "lim.r33": "The sharing can be pictured, the nobility cannot, says he.",
+  "lim.r34": "The notes are facts; that it is wonderful is no further fact for him.",
+  "lim.r35": "It puts one above the other by worth.",
+  "lim.r36": "He felt this strongly himself and held that it cannot be stated."
+ }
+}

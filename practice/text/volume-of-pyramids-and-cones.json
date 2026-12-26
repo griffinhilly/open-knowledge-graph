@@ -1,0 +1,163 @@
+{
+ "title": "Volume of pyramids and cones",
+ "intro": "You are learning how much space a solid with a tip fills.",
+ "errors": {
+  "takes-the-slant-height-for-the-height": {
+   "means": "You used the slant height where the height straight up is needed.",
+   "next": "Find the line that stands at a right angle to the base."
+  },
+  "gives-the-square-not-the-side": {
+   "means": "You mixed up a square and its side.",
+   "next": "Ask which length, times itself, gives your number."
+  },
+  "mixes-up-radius-and-height": {
+   "means": "The radius is squared in the formula. The height is not.",
+   "next": "Write the formula and double one letter at a time."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "uses-one-step-of-the-radius-too-few": {
+   "means": "You scaled an area or a volume like a length.",
+   "next": "Count how many lengths are multiplied in the formula."
+  },
+  "goes-by-the-look": {
+   "means": "You went by the way the figure looks or lies.",
+   "next": "Turn the paper and look again. Then use the given facts."
+  },
+  "takes-the-base-for-the-volume": {
+   "means": "You stopped at the area of the base.",
+   "next": "Ask how high the solid is and go on."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "misses-the-slip": {
+   "means": "One line does not follow, so “nothing is wrong” does not fit.",
+   "next": "Name the rule that each line uses."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  }
+ },
+ "tasks": {
+  "one-third": {
+   "title": "One third",
+   "about": "This checks that you can find the volume of a pyramid or a cone."
+  },
+  "with-a-tip-or-without": {
+   "title": "With a tip or without",
+   "about": "This checks that you use one third only for solids with a tip."
+  },
+  "up-to-the-tip": {
+   "title": "Up to the tip",
+   "about": "This checks that you find the height, compare sizes and find slips."
+  },
+  "three-make-a-cube": {
+   "title": "Three make a cube",
+   "materials": "three sheets of paper, a ruler, a set square or a sheet corner, a pencil, round-tip scissors, tape",
+   "setup": "On each sheet draw square ABCD with side {s} cm. Lengthen DA past A by {s} cm and join its end to B. Do the same with BA and D. Lengthen AB past B and AD past D by {d} cm; join both ends to C.",
+   "say": "1. Cut each net along its outer edge, fold on the square's sides and tape. The tip is above A.\n2. Fit three together into a cube with edge {s} cm, all tips in one corner.\n3. How large is the cube? Check: {v} cubic cm. And each pyramid? About {t}.\n4. Compare with 1/3 × base × height.\n5. For which pyramids is this a proof?",
+   "watch": [
+    {
+     "see": "If the three do not close to a cube:",
+     "means": "The three square bases go on three faces that do not touch the common tip.",
+     "next": "Hold two together at their tips first."
+    },
+    {
+     "see": "If a side does not meet its neighbor when folded:",
+     "means": "One longer edge is not {d} cm, or an angle is not 90°.",
+     "next": "Check the four edges that go out from the square."
+    },
+    {
+     "see": "If you take the third as proved for all pyramids:",
+     "means": "The three equal parts prove it for this one kind.",
+     "next": "Name the other step: equal cross-sections at every level."
+    },
+    {
+     "see": "If your cube closes:",
+     "means": "Three equal parts fill it, so each is exactly one third.",
+     "next": "Ask about a pyramid with its tip above the middle of the same base."
+    }
+   ],
+   "safety": "Cut with round-tip scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "tip.i1": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i1.why": "A third of 30 × 8 is 80.",
+  "tip.i2": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i2.why": "The base is 9π, and 9π × 7 ÷ 3 = 21π.",
+  "tip.i3": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i3.why": "The radius is 6, so the volume is 36π × 5 ÷ 3.",
+  "tip.i4": "How high is the pyramid, straight up? Tap one. Then tap the check mark.",
+  "tip.i4.why": "Half a side is 3 cm, so h² = 25 − 9 = 16.",
+  "tip.i5": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i5.why": "The height is 4 cm, so the volume is 36 × 4 ÷ 3.",
+  "tip.i6": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i6.why": "The height is 12 cm, so the volume is 25π × 12 ÷ 3.",
+  "tip.i7": "How much does the cone hold? Tap one. Then tap the check mark.",
+  "tip.i7.why": "A third of 270 is 90.",
+  "tip.i8": "How full is the cylinder now? Tap one. Then tap the check mark.",
+  "tip.i8.why": "The cone holds a third of the cylinder.",
+  "tip.i9": "How much wood is cut away, in terms of π? Tap one. Then tap the check mark.",
+  "tip.i9.why": "Cylinder 144π, cone 48π, so 96π is cut away.",
+  "tip.i10": "What is its volume? Tap one. Then tap the check mark.",
+  "tip.i10.why": "The base has 24, and 24 × 10 ÷ 3 = 80.",
+  "tip.i11": "How high is it? Tap one. Then tap the check mark.",
+  "tip.i11.why": "The full prism would have 3 × 50 = 150, and 150 ÷ 25 = 6.",
+  "tip.i12": "How long is its radius? Tap one. Then tap the check mark.",
+  "tip.i12.why": "The square of the radius is 3 × 12 ÷ 4 = 9.",
+  "tip.i13": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i13.why": "The height is one factor of the product.",
+  "tip.i14": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i14.why": "The square of the radius grows 3 × 3 times.",
+  "tip.i15": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i15.why": "2 × 2 for the base and 2 for the height.",
+  "tip.i16": "What part of the full cone is that? Tap one. Then tap the check mark.",
+  "tip.i16.why": "The water is a cone with half the radius and half the height: 1/2 × 1/2 × 1/2.",
+  "tip.i17": "Which holds more? Tap one. Then tap the check mark.",
+  "tip.i17.why": "The radius is squared: 36 × 3 ÷ 3 and 9 × 6 ÷ 3.",
+  "tip.i18": "What is the volume of the pyramid? Tap one. Then tap the check mark.",
+  "tip.i18.why": "A third of 9 × 9 × 9 = 729 is 243.",
+  "tip.i19": "What happens to its volume? Tap one. Then tap the check mark.",
+  "tip.i19.why": "At every level the cross-section keeps its size.",
+  "tip.i20": "How large is this cut, compared with the base? Tap one. Then tap the check mark.",
+  "tip.i20.why": "Its radius is half as long, so its area is 1/2 × 1/2 of the base.",
+  "tip.i21": "What part of the cube is this pyramid? Tap one. Then tap the check mark.",
+  "tip.i21.why": "It has the base and the height of the cube.",
+  "tip.i22": "How high is each of them, if the edge is 6 cm? Tap one. Then tap the check mark.",
+  "tip.i22.why": "The center is half an edge away from each face.",
+  "tip.i23": "What is the volume of each? Tap one. Then tap the check mark.",
+  "tip.i23.why": "216 ÷ 6 = 36. The formula agrees: 36 × 3 ÷ 3.",
+  "tip.i24": "How much air is in it? Tap one. Then tap the check mark.",
+  "tip.i24.why": "9 × 2 ÷ 3.",
+  "tip.i25": "About how much sand is it? Tap one. Then tap the check mark.",
+  "tip.i25.why": "The volume is 9π × 2 ÷ 3 = 6π, about 18.8.",
+  "tip.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tip.i26.why": "96π is the cylinder. The cone has a third of it, 32π.",
+  "tip.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tip.i27.why": "13 lies along the face. Straight up it is √(13² − 5²) = 12, so V = 400.",
+  "tip.i28": "What is true? Tap one. Then tap the check mark.",
+  "tip.i28.why": "The volume is 36π ÷ 3 = 12π.",
+  "tip.i29": "What does that prove? Tap one. Then tap the check mark.",
+  "tip.i29.why": "Equal parts that fill a whole share it equally. Other pyramids need one more step.",
+  "tip.i30": "What does this show? Tap one. Then tap the check mark.",
+  "tip.i30.why": "One trial with one cone, seen by eye, supports the rule. It does not cover every cone."
+ }
+}

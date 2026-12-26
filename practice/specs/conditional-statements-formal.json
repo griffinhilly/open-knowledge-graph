@@ -1,0 +1,966 @@
+{
+ "topic": "conditional-statements-formal",
+ "learner": "self",
+ "understand": {
+  "parts": "“If P, then Q”: P is the hypothesis, the if-part; Q is the conclusion, the then-part; written P → Q",
+  "break": "in logic it is false in one case only: P is true and Q is false",
+  "idle": "if P is false, logic counts the whole sentence as true: nothing has broken it (vacuously true)",
+  "says": "it does not say that P is true, nor that P brings Q about, nor that Q needs P",
+  "daily": "in daily talk listeners often add more: “only if,” or a cause; how well the rule of logic fits the everyday “if” is argued among philosophers",
+  "check": "to check a rule, look where P is true and where Q is false; other cases cannot break it (Peter Wason's card task, 1966: fewer than one in ten found this)",
+  "all": "“all A are B” says: if something is an A, it is a B"
+ },
+ "can": {
+  "cases": {
+   "claim": "recognize",
+   "does": "judges a case by the if-part first"
+  },
+  "daily": {
+   "claim": "explain",
+   "does": "keeps the “if” of logic apart from what the ear adds in daily talk"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "finds out which cards must be turned to check a rule"
+  },
+  "idle": {
+   "claim": "explain",
+   "does": "explains why a sentence with a false if-part counts as true in logic"
+  }
+ },
+ "errors": {
+  "taken-for-kept": {
+   "looks": "thinks that both parts have come true",
+   "suggests": "one part came true, or nothing went wrong. That can look like keeping the rule",
+   "next": "ask: are the if-part and the then-part both true here?"
+  },
+  "taken-for-broken": {
+   "looks": "thinks that the rule is broken",
+   "suggests": "the then-part did not happen, or happened without the if-part",
+   "next": "ask: is there a case with a true if-part and a false then-part?"
+  },
+  "taken-for-idle": {
+   "looks": "thinks that the rule was not touched",
+   "suggests": "something did not happen, so nothing seems to have been tested",
+   "next": "look at the if-part alone: true or false?"
+  },
+  "taken-for-said": {
+   "looks": "thinks that the if-sentence itself says it",
+   "suggests": "it fits the sentence, or people often mean it as well. So it can seem to be said",
+   "next": "ask: could the sentence be true and this be false?"
+  },
+  "taken-for-added": {
+   "looks": "thinks that only the listener adds it",
+   "suggests": "the wording is different from that of the sentence",
+   "next": "say it as “never the first without the second” and compare"
+  },
+  "taken-for-foreign": {
+   "looks": "thinks that it has nothing to do with the sentence",
+   "suggests": "it is not in the words",
+   "next": "ask: would many listeners take it from the sentence?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "kept-broken-or-idle",
+   "can": "cases",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "k": "the if-part came true, and the rule was kept",
+     "b": "the rule was broken",
+     "u": "the if-part did not come true, so the rule was not broken"
+    },
+    "items": [
+     {
+      "t": "If the red lamp is on, the door is locked.\nWhat happens: The lamp is on. The door is locked.",
+      "g": "k",
+      "w": "r1",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the red lamp is on, the door is locked.\nWhat happens: The lamp is on. The door opens at a push.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the red lamp is on, the door is locked.\nWhat happens: The lamp is off. The door is locked all the same.",
+      "g": "u",
+      "w": "r3",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If a guest eats no meat, the guest gets the green plate.\nWhat happens: Ira eats no meat. He gets the green plate.",
+      "g": "k",
+      "w": "r4",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a guest eats no meat, the guest gets the green plate.\nWhat happens: Leo eats no meat. He gets the white plate.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a guest eats no meat, the guest gets the green plate.\nWhat happens: Uma eats meat. She gets the green plate too.",
+      "g": "u",
+      "w": "r6",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Ada promises: “If it snows on Saturday, I will bake.”\nWhat happens: It snows. Ada bakes.",
+      "g": "k",
+      "w": "r7",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "Ada promises: “If it snows on Saturday, I will bake.”\nWhat happens: It snows. The oven stays cold.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "Ada promises: “If it snows on Saturday, I will bake.”\nWhat happens: The sun shines. Ada does not bake.",
+      "g": "u",
+      "w": "r9",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If a box has a star on it, there is glass in it.\nWhat happens: Box 1 has a star. There are cups of glass in it.",
+      "g": "k",
+      "w": "r10",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a box has a star on it, there is glass in it.\nWhat happens: Box 2 has a star. There are socks in it.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a box has a star on it, there is glass in it.\nWhat happens: Box 3 has no star. There is a glass bowl in it.",
+      "g": "u",
+      "w": "r12",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If a card has a vowel on one side, it has an even number on the other.\nWhat happens: The card has an E and, on the back, a 4.",
+      "g": "k",
+      "w": "r13",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a card has a vowel on one side, it has an even number on the other.\nWhat happens: The card has an A and, on the back, a 7.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a card has a vowel on one side, it has an even number on the other.\nWhat happens: The card has a K and, on the back, a 7.",
+      "g": "u",
+      "w": "r15",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If a book is late, it costs a dollar.\nWhat happens: Kim's book is late. She pays a dollar.",
+      "g": "k",
+      "w": "r16",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a book is late, it costs a dollar.\nWhat happens: Omar's book is late. He pays nothing.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a book is late, it costs a dollar.\nWhat happens: Mei's book is on time. She pays nothing.",
+      "g": "u",
+      "w": "r18",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "Tim promises: “If I lose, I will wash the dishes.”\nWhat happens: Tim loses. He washes the dishes.",
+      "g": "k",
+      "w": "r19",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "Tim promises: “If I lose, I will wash the dishes.”\nWhat happens: Tim loses. He goes to bed.",
+      "g": "b",
+      "w": "r20",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "Tim promises: “If I lose, I will wash the dishes.”\nWhat happens: Tim wins. He washes the dishes all the same.",
+      "g": "u",
+      "w": "r21",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If the dog barks, somebody is at the gate.\nWhat happens: The dog barks. The mail carrier is at the gate.",
+      "g": "k",
+      "w": "r22",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the dog barks, somebody is at the gate.\nWhat happens: The dog barks. There is nobody near the gate.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the dog barks, somebody is at the gate.\nWhat happens: The dog sleeps. A neighbor is at the gate.",
+      "g": "u",
+      "w": "r24",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If you press the button, the bell rings.\nWhat happens: Rosa presses. It rings.",
+      "g": "k",
+      "w": "r25",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If you press the button, the bell rings.\nWhat happens: Rosa presses twice. Nothing is heard.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If you press the button, the bell rings.\nWhat happens: Nobody presses. All is quiet.",
+      "g": "u",
+      "w": "r27",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If a ticket is blue, one may go in at noon.\nWhat happens: Finn has a blue ticket. They let him in at noon.",
+      "g": "k",
+      "w": "r28",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a ticket is blue, one may go in at noon.\nWhat happens: Lea has a blue ticket. At noon they send her away.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If a ticket is blue, one may go in at noon.\nWhat happens: Sol has a yellow ticket. They let him in at noon.",
+      "g": "u",
+      "w": "r30",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If the team wins on Sunday, there will be a party.\nWhat happens: It wins. There is a party.",
+      "g": "k",
+      "w": "r31",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the team wins on Sunday, there will be a party.\nWhat happens: It wins. Everybody goes straight home.",
+      "g": "b",
+      "w": "r32",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the team wins on Sunday, there will be a party.\nWhat happens: It loses. There is a party to cheer everybody up.",
+      "g": "u",
+      "w": "r33",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If the flag is up, swimming is allowed.\nWhat happens: The flag is up. Swimming is allowed.",
+      "g": "k",
+      "w": "r34",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the flag is up, swimming is allowed.\nWhat happens: The flag is up. The guard forbids swimming.",
+      "g": "b",
+      "w": "r35",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If the flag is up, swimming is allowed.\nWhat happens: The flag is down. Swimming is forbidden.",
+      "g": "u",
+      "w": "r36",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     },
+     {
+      "t": "If somebody enters by the back door, a light goes on.\nWhat happens: Paul comes in at the back. The light goes on.",
+      "g": "k",
+      "w": "r37",
+      "e": {
+       "b": "taken-for-broken",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If somebody enters by the back door, a light goes on.\nWhat happens: Gita comes in at the back. It stays dark.",
+      "g": "b",
+      "w": "r38",
+      "e": {
+       "k": "taken-for-kept",
+       "u": "taken-for-idle"
+      }
+     },
+     {
+      "t": "If somebody enters by the back door, a light goes on.\nWhat happens: Hugo comes in at the front. It stays dark.",
+      "g": "u",
+      "w": "r39",
+      "e": {
+       "k": "taken-for-kept",
+       "b": "taken-for-broken"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "said-or-added",
+   "can": "daily",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "l": "yes: the claim must hold if the sentence is true",
+     "e": "no: but in daily talk many listeners add it",
+     "x": "no: and hardly anybody would take it that way"
+    },
+    "items": [
+     {
+      "t": "“If you mow the lawn, you get five dollars.” Claim: Nobody mows the lawn and goes without the five dollars.",
+      "g": "l",
+      "w": "r1",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If it rains, the game is off.” Claim: There will be no game in the rain.",
+      "g": "l",
+      "w": "r2",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Kim is at home, the bike is in the yard.” Claim: Kim at home and no bike in the yard: that cannot be.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If a plant is a fern, it has no flowers.” Claim: All ferns are without flowers.",
+      "g": "l",
+      "w": "r4",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If the soup boils, the lid rattles.” Claim: Whenever the soup boils, the lid rattles.",
+      "g": "l",
+      "w": "r5",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If a train is an express, it does not stop here.” Claim: No express stops here.",
+      "g": "l",
+      "w": "r6",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Ira sings, Leo leaves.” Claim: Leo does not stay while Ira is singing.",
+      "g": "l",
+      "w": "r7",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If the seal is broken, the jar is replaced.” Claim: Every jar with a broken seal is replaced.",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you call before six, we deliver today.” Claim: Everybody who calls at five gets the goods today.",
+      "g": "l",
+      "w": "r9",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If a figure is a square, it has four corners.” Claim: One will never find a square without four corners.",
+      "g": "l",
+      "w": "r10",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Ben has the key, he can get in.” Claim: It is not so that Ben has the key and cannot get in.",
+      "g": "l",
+      "w": "r11",
+      "e": {
+       "e": "taken-for-added",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you mow the lawn, you get five dollars.” Claim: Whoever does not mow gets nothing.",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If it rains, the game is off.” Claim: If it stays dry, there will be a game.",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Kim is at home, the bike is in the yard.” Claim: The bike is in the yard, so Kim is at home.",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you eat your soup, there will be ice cream.” Claim: No soup, no ice cream.",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If the soup boils, the lid rattles.” Claim: The boiling makes the lid rattle.",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If a train is an express, it does not stop here.” Claim: All other trains do stop here.",
+      "g": "e",
+      "w": "r17",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you touch my drum, I will tell Dad.” Claim: If you leave it alone, I will not tell him.",
+      "g": "e",
+      "w": "r18",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If the seal is broken, the jar is replaced.” Claim: Jars with a whole seal are not replaced.",
+      "g": "e",
+      "w": "r19",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you call before six, we deliver today.” Claim: Whoever calls at seven has to wait until tomorrow.",
+      "g": "e",
+      "w": "r20",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Ira sings, Leo leaves.” Claim: Leo leaves because of the singing.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If Ben has the key, he can get in.” Claim: Without the key he cannot get in.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "l": "taken-for-said",
+       "x": "taken-for-foreign"
+      }
+     },
+     {
+      "t": "“If you mow the lawn, you get five dollars.” Claim: You will mow the lawn.",
+      "g": "x",
+      "w": "r23",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If it rains, the game is off.” Claim: It is raining.",
+      "g": "x",
+      "w": "r24",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If Kim is at home, the bike is in the yard.” Claim: The bike belongs to Leo.",
+      "g": "x",
+      "w": "r25",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If a plant is a fern, it has no flowers.” Claim: Ferns are the oldest plants of all.",
+      "g": "x",
+      "w": "r26",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If the soup boils, the lid rattles.” Claim: The soup never boils.",
+      "g": "x",
+      "w": "r27",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If a train is an express, it does not stop here.” Claim: The next train is an express.",
+      "g": "x",
+      "w": "r28",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If Ira sings, Leo leaves.” Claim: Ira sings well.",
+      "g": "x",
+      "w": "r29",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If the seal is broken, the jar is replaced.” Claim: Half of the seals are broken.",
+      "g": "x",
+      "w": "r30",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If you call before six, we deliver today.” Claim: The goods weigh less than a pound.",
+      "g": "x",
+      "w": "r31",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If a figure is a square, it has four corners.” Claim: Every figure is a square.",
+      "g": "x",
+      "w": "r32",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     },
+     {
+      "t": "“If Ben has the key, he can get in.” Claim: Ben has lost the key.",
+      "g": "x",
+      "w": "r33",
+      "e": {
+       "l": "taken-for-said",
+       "e": "taken-for-added"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-cards-to-turn",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "If there is a vowel on one side, there is an even number on the other.",
+      "k": "a letter on one side, a number on the other",
+      "c": "E, K, 4, 7",
+      "x": "E and 7\nK: the rule is not about it\n4: whatever is on its back, it cannot break the rule"
+     },
+     {
+      "r": "If a card is red on one side, there is a star on the other.",
+      "k": "a color on one side, a shape on the other",
+      "c": "red, blue, star, circle",
+      "x": "red and circle\nblue and star cannot break the rule"
+     },
+     {
+      "r": "If one side has a city in Africa, the other has a drawing of a boat.",
+      "k": "a city on one side, a drawing on the other",
+      "c": "Cairo, Lima, boat, tree",
+      "x": "Cairo and tree\nLima and boat cannot break the rule"
+     },
+     {
+      "r": "If one side shows an animal with six legs, the other shows a wing.",
+      "k": "an animal on one side, another drawing on the other",
+      "c": "ant, dog, wing, wheel",
+      "x": "ant and wheel\ndog and wing cannot break the rule"
+     }
+    ]
+   },
+   "materials": "paper, scissors or careful tearing, pencil",
+   "setup": "every card has {k}\nthe rule: {r}",
+   "ask": "cut four cards of paper; write on the fronts: {c} | what is on the backs you do not know; you are to find out whether the rule holds for these four, and to turn as few as possible | before you turn: write for each card what could be on its back, and whether that could break the rule | decide: which ones must be turned? | compare: {x} | many people take the two that are named in the rule; write why the second of them does not help | let a partner try it with new backs, or write the backs yourself, wait a day and test yourself | then the same as a rule of daily life: “If somebody takes a kayak, they wear a life jacket”; whom do you have to look at?",
+   "watch": [
+    {
+     "see": "you turn the card that is named in the then-part",
+     "means": "many people do, also grown-ups",
+     "next": "ask: what would have to be on its back for the rule to break?"
+    },
+    {
+     "see": "you leave out the card without the feature",
+     "means": "it is the one that is most often forgotten",
+     "next": "if its back fits the if-part, the rule is broken"
+    },
+    {
+     "see": "you want to turn all four",
+     "means": "that is safe, but two too many",
+     "next": "cross out each card whose back cannot do any harm"
+    },
+    {
+     "see": "it was easy with the kayaks",
+     "means": "many find that",
+     "next": "write down who goes with which card: with kayak, without kayak, with jacket, without jacket"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "promise-and-pigs",
+   "can": "idle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“If I win a million, I will buy everybody here a bike.” Ada wins nothing and buys nothing.",
+      "x": "nobody can say: “You broke your word”"
+     },
+     {
+      "p": "“If somebody rings after ten, I will not open.” Nobody rings after ten.",
+      "x": "the rule has not been broken; it was not tested either"
+     },
+     {
+      "p": "“All elephants in my room are pink.” There is no elephant in the room.",
+      "x": "there is no elephant there that is not pink"
+     },
+     {
+      "p": "“If a number is divisible by 4, it is even.” You look at 7.",
+      "x": "the sentence is meant to hold for every number; 7 is not to break it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence and what happened: {p}",
+   "ask": "write the four possible cases: if-part true or false, then-part true or false | in which of them could somebody complain? | compare: {x} | logic knows only true or false for a sentence; what speaks for “true” in the cases in which nobody can complain? | now the other side: many find it odd to call such a sentence true; write their best reason; think of “If the moon is a cheese, I am a frog” | write two sentences: what the “if” of logic is good for, and what it leaves out of the “if” of daily talk",
+   "watch": [
+    {
+     "see": "you want a third answer such as “not decided”",
+     "means": "that is a sensible thought, and there are logics with it",
+     "next": "write what the rule about all numbers would then look like at 7"
+    },
+    {
+     "see": "you say that it is simply a rule to learn by heart",
+     "means": "there is a reason",
+     "next": "try false in the case of 7, and see what becomes of “every number divisible by 4 is even”"
+    },
+    {
+     "see": "you think that logicians are silly",
+     "means": "they know the difference, and argue about it themselves",
+     "next": "write one use in which only “not broken” matters"
+    },
+    {
+     "see": "you find that nobody talks like that",
+     "means": "often true",
+     "next": "listen for “if” today and write one sentence that comes close to logic"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "turning the sentence round": "converse-inverse-contrapositive-intro",
+  "the table with four rows": "truth-tables-introduction",
+  "if-then moral sentences": "moral-non-cognitivism"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/conditionals/",
+  "https://en.wikipedia.org/wiki/Wason_selection_task"
+ ],
+ "lines": {
+  "g1.r1": "The if-part is true and so is the then-part: lamp on, locked.",
+  "g1.r2": "A true if-part with a false then-part: lamp on, not locked.",
+  "g1.r3": "The if-part is false. Lamp off: the rule says nothing about that.",
+  "g1.r4": "The if-part is true and so is the then-part: no meat, green.",
+  "g1.r5": "A true if-part with a false then-part: no meat, and not green.",
+  "g1.r6": "The if-part is false. Uma eats meat: who else gets green plates is left open.",
+  "g1.r7": "The if-part is true and so is the then-part: snow and baking.",
+  "g1.r8": "A true if-part with a false then-part: snow and no baking: the promise is broken.",
+  "g1.r9": "The if-part is false. No snow: the promise was not called upon.",
+  "g1.r10": "The if-part is true and so is the then-part: star and glass.",
+  "g1.r11": "A true if-part with a false then-part: star and no glass.",
+  "g1.r12": "The if-part is false. No star: glass may be in it or not.",
+  "g1.r13": "The if-part is true and so is the then-part: vowel and even.",
+  "g1.r14": "A true if-part with a false then-part: a vowel and an odd number.",
+  "g1.r15": "The if-part is false. K is no vowel: any number may be on its back.",
+  "g1.r16": "The if-part is true and so is the then-part: late and paid.",
+  "g1.r17": "A true if-part with a false then-part: late and not paid.",
+  "g1.r18": "The if-part is false. On time: the rule is not about this book.",
+  "g1.r19": "The if-part is true and so is the then-part: lost and washed.",
+  "g1.r20": "A true if-part with a false then-part: lost and not washed: promise broken.",
+  "g1.r21": "The if-part is false. Not lost: nobody forbade him to wash them all the same.",
+  "g1.r22": "The if-part is true and so is the then-part: barking and somebody there.",
+  "g1.r23": "A true if-part with a false then-part: barking and nobody there.",
+  "g1.r24": "The if-part is false. No barking: people may come to the gate unheard.",
+  "g1.r25": "The if-part is true and so is the then-part: pressed and rung.",
+  "g1.r26": "A true if-part with a false then-part: pressed and not rung.",
+  "g1.r27": "The if-part is false. Not pressed: nothing was promised about that.",
+  "g1.r28": "The if-part is true and so is the then-part: blue and let in.",
+  "g1.r29": "A true if-part with a false then-part: blue and not let in.",
+  "g1.r30": "The if-part is false. Not blue: what holds for yellow the rule does not say.",
+  "g1.r31": "The if-part is true and so is the then-part: won and party.",
+  "g1.r32": "A true if-part with a false then-part: won and no party.",
+  "g1.r33": "The if-part is false. Not won: a party is not forbidden by this.",
+  "g1.r34": "The if-part is true and so is the then-part: flag up and allowed.",
+  "g1.r35": "A true if-part with a false then-part: flag up and not allowed.",
+  "g1.r36": "The if-part is false. Flag down: the rule does not reach that far.",
+  "g1.r37": "The if-part is true and so is the then-part: back door and light.",
+  "g1.r38": "A true if-part with a false then-part: back door and no light.",
+  "g1.r39": "The if-part is false. Front door: the rule is only about the back.",
+  "g1": "A rule and a case. What about the rule?",
+  "g1.k": "the if-part came true, and the rule was kept",
+  "g1.b": "the rule was broken",
+  "g1.u": "the if-part did not come true, so the rule was not broken",
+  "g2.r1": "It rules out just this: mowed and not paid.",
+  "g2.r2": "The same thing in other words.",
+  "g2.r3": "A true if-part with a false then-part is ruled out.",
+  "g2.r4": "“All” and “if” do the same here.",
+  "g2.r5": "“Whenever” says it for each time.",
+  "g2.r6": "Express and stopping: ruled out together.",
+  "g2.r7": "To leave is not to stay.",
+  "g2.r8": "The same rule, told of every jar.",
+  "g2.r9": "Five is before six, so the if-part is true.",
+  "g2.r10": "Square and not four-cornered: ruled out.",
+  "g2.r11": "This is what the if-sentence says, with a double not.",
+  "g2.r12": "One expects it. But the sentence is silent about those who do not mow.",
+  "g2.r13": "It may be off for other reasons, a sick referee for example.",
+  "g2.r14": "She could have gone by bus.",
+  "g2.r15": "It is surely meant like that. Taken word for word, it is not said.",
+  "g2.r16": "Likely, and yet the sentence only says that the two go together.",
+  "g2.r17": "About other trains nothing was said.",
+  "g2.r18": "A threat is mostly meant this way. The words leave it open.",
+  "g2.r19": "They might be, for another fault.",
+  "g2.r20": "One must expect that. It was not said.",
+  "g2.r21": "It sounds so. Perhaps both do it at eight, by chance or by habit.",
+  "g2.r22": "Somebody might open the door for him.",
+  "g2.r23": "“If” leaves open whether it happens.",
+  "g2.r24": "Nothing is said about the weather now.",
+  "g2.r25": "Whose bike it is does not come up.",
+  "g2.r26": "Their age is not the subject.",
+  "g2.r27": "“If” does not deny that it happens.",
+  "g2.r28": "Which train comes next is left open.",
+  "g2.r29": "How she sings one does not learn.",
+  "g2.r30": "About numbers the sentence is silent.",
+  "g2.r31": "Weight is not mentioned.",
+  "g2.r32": "It speaks about what holds for a square, not of how many there are.",
+  "g2.r33": "“If” leaves open whether he has it.",
+  "g2": "First the sentence, then a claim. Does the sentence itself say this?",
+  "g2.l": "yes: the claim must hold if the sentence is true",
+  "g2.e": "no: but in daily talk many listeners add it",
+  "g2.x": "no: and hardly anybody would take it that way"
+ }
+}

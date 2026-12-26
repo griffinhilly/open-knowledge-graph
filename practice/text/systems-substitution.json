@@ -1,0 +1,208 @@
+{
+ "title": "Solving systems by substitution",
+ "intro": "You are learning to put what one letter equals into the other equation.",
+ "errors": {
+  "puts-it-into-the-same-equation": {
+   "means": "Putting the expression back where it came from says only that it equals itself.",
+   "next": "Use the other equation."
+  },
+  "drops-the-parentheses": {
+   "means": "Without parentheses the sign or number in front reaches one term only.",
+   "next": "Write ( ) in place of the letter first."
+  },
+  "replaces-the-wrong-letter": {
+   "means": "You put the expression in for the wrong letter.",
+   "next": "Circle the letter that is replaced."
+  },
+  "stops-after-one-letter": {
+   "means": "A solution is a pair.",
+   "next": "Put your value into the equation that is already solved."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "checks-one-equation-only": {
+   "means": "The pair must fit both equations.",
+   "next": "Put it into the other equation too."
+  },
+  "takes-no-solution-as-zero": {
+   "means": "0 is a number like any other, not the same as no solution.",
+   "next": "Put 0 in and look."
+  },
+  "mixes-up-none-and-all": {
+   "means": "A false line such as 0 = 5 means none, and a true line such as 0 = 0 means the whole line.",
+   "next": "Ask whether the last line is true or false."
+  },
+  "divides-instead": {
+   "means": "Halving both numbers would halve x too.",
+   "next": "Only take 2y from both sides."
+  },
+  "picks-a-hard-letter": {
+   "means": "It works, but this letter brings fractions.",
+   "next": "Look for a letter that stands with 1 or −1."
+  },
+  "takes-the-sum-for-y": {
+   "means": "The sum is x and y together, not y alone.",
+   "next": "Test your pair in both equations."
+  },
+  "leaves-a-factor-out": {
+   "means": "The number in front of a letter multiplies its value.",
+   "next": "Write each step on its own line."
+  },
+  "adds-both-sides-up": {
+   "means": "Both expressions equal the same y, so they equal each other.",
+   "next": "Write y = … = y."
+  },
+  "reads-the-last-line-as-a-pair": {
+   "means": "The letters are gone from this line, so it is no pair.",
+   "next": "Ask whether the line is true or false."
+  },
+  "turns-the-comparison-around": {
+   "means": "You made the wrong one larger.",
+   "next": "Try two ages and see."
+  },
+  "takes-more-for-times": {
+   "means": "3 years older means plus 3, not times 3.",
+   "next": "Try two ages and see."
+  },
+  "answers-the-other-question": {
+   "means": "You gave the other number.",
+   "next": "Write what each letter stands for and read again."
+  },
+  "halves-instead": {
+   "means": "One part is twice the other, so there are three equal parts.",
+   "next": "Draw the board."
+  },
+  "forgets-the-other-part": {
+   "means": "The dimes have a value too.",
+   "next": "Write both values before you combine."
+  },
+  "takes-the-long-way": {
+   "means": "It works, but brings fractions.",
+   "next": "Look whether two terms cancel."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "claims-too-much": {
+   "means": "You said always or never where it is only sometimes so.",
+   "next": "Look for one case that breaks it."
+  }
+ },
+ "tasks": {
+  "take-care-of-the-parentheses": {
+   "title": "Take care of parentheses",
+   "about": "This checks that you can remove parentheses without losing a sign."
+  },
+  "put-one-into-the-other": {
+   "title": "Put one into the other",
+   "about": "This checks that you can solve a system by substitution."
+  },
+  "put-it-in-with-care": {
+   "title": "Put it in with care",
+   "about": "This checks that you know what to put where, and what the last line means."
+  },
+  "a-slip-over-the-letter": {
+   "title": "A slip over the letter",
+   "materials": "two sheets of paper and a pencil; scissors, or fold and tear a strip",
+   "setup": "Your system is {a} and {b}.",
+   "say": "1. Write {b} large, with room around the {l}.\n2. Write ({e}) on a slip, with the parentheses.\n3. Lay it exactly over the {l}. Read the new line.\nCheck: {n}.\n4. Solve it.\nCheck: {s}.\n5. Find the other letter from {a}.\n6. Test {r} in both equations.\n7. Fold the parentheses back so only {e} shows. Solve again and test. What do the parentheses do? Write one sentence.",
+   "watch": [
+    {
+     "see": "If both ways give the same:",
+     "means": "A plus stands in front, or you read the minus right anyway.",
+     "next": "Look at the sign or number just before the slip."
+    },
+    {
+     "see": "If the test fails with the parentheses too:",
+     "means": "Taking them away had a slip.",
+     "next": "Multiply each term, with one arrow for each."
+    },
+    {
+     "see": "If you found only one letter:",
+     "means": "Your work stopped early.",
+     "next": "Put it into {a}."
+    },
+    {
+     "see": "If the pair passes and the other way fails:",
+     "means": "You have seen what the parentheses are for.",
+     "next": "Make a system where they change nothing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sysu.i1": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i1.why": "y is replaced by all of 2x + 1.",
+  "sysu.i2": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i2.why": "The minus reaches both terms: 5x − x + 4 = 12.",
+  "sysu.i3": "What do you get when you put the first into the second? Tap one. Then tap the check mark.",
+  "sysu.i3.why": "x is replaced, and the 2 multiplies both terms.",
+  "sysu.i4": "Which letter is easiest to free? Tap one. Then tap the check mark.",
+  "sysu.i4.why": "It stands there as 1y: y = 7 − 3x. The others bring fractions.",
+  "sysu.i5": "What is y? Tap one. Then tap the check mark.",
+  "sysu.i5.why": "−y = 9 − 4x, then change every sign.",
+  "sysu.i6": "What is x? Tap one. Then tap the check mark.",
+  "sysu.i6.why": "Take 2y from both sides.",
+  "sysu.i7": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "sysu.i7.why": "10 − 2x − 3.",
+  "sysu.i8": "What are x and y? Tap one. Then tap the check mark.",
+  "sysu.i8.why": "x + 3x = 20, so x = 5 and y = 15.",
+  "sysu.i9": "What is x? Tap one. Then tap the check mark.",
+  "sysu.i9.why": "2x + 15 = 21, so 2x = 6.",
+  "sysu.i10": "What is the shortest first step? Tap one. Then tap the check mark.",
+  "sysu.i10.why": "Both equal the same y. x = 3, y = 7.",
+  "sysu.i11": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i11.why": "The expression went into the other equation, so both are used. 6 = 6 is always true, so every point of the line fits.",
+  "sysu.i12": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i12.why": "A false line: no pair fits.",
+  "sysu.i13": "What does it tell? Tap one. Then tap the check mark.",
+  "sysu.i13.why": "x = 0 is an ordinary value.",
+  "sysu.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i14.why": "4x − 4x − 6 = 1 gives −6 = 1.",
+  "sysu.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i15.why": "4x − 4x − 6 = −6 is always true.",
+  "sysu.i16": "How many solutions are there? Tap one. Then tap the check mark.",
+  "sysu.i16.why": "4x + 4x + 6 = 6 gives x = 0, and then y = 3.",
+  "sysu.i17": "What does this show? Tap one. Then tap the check mark.",
+  "sysu.i17.why": "The second equation has not been used yet.",
+  "sysu.i18": "What is the reason? Tap one. Then tap the check mark.",
+  "sysu.i18.why": "The first equation says that they are equal, and the solution must fit it.",
+  "sysu.i19": "What comes next? Tap one. Then tap the check mark.",
+  "sysu.i19.why": "Then test: 4 + 7 = 11.",
+  "sysu.i20": "Which pair of equations fits, with a for Ava’s age and b for Ben’s? Tap one. Then tap the check mark.",
+  "sysu.i20.why": "b + 3 + b = 29 gives 13 and 16.",
+  "sysu.i21": "How long is the longer piece? Tap one. Then tap the check mark.",
+  "sysu.i21.why": "x + 2x = 96, so 32 and 64.",
+  "sysu.i22": "What does a child pay? Tap one. Then tap the check mark.",
+  "sysu.i22.why": "2(c + 4) + 3c = 38, so 5c = 30.",
+  "sysu.i23": "What is the value, with d only? Tap one. Then tap the check mark.",
+  "sysu.i23.why": "25(12 − d) + 10d = 300 − 25d + 10d.",
+  "sysu.i24": "What are x and y? Tap one. Then tap the check mark.",
+  "sysu.i24.why": "y = 9 − x: 2x + 27 − 3x = 22, so x = 5.",
+  "sysu.i25": "Which way is shortest? Tap one. Then tap the check mark.",
+  "sysu.i25.why": "4y cancels: 10x = 30. Freeing a letter works too, but brings fractions.",
+  "sysu.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i26.why": "−2 · (−x) = +2x: 5x − 8 = 7, so x = 3.",
+  "sysu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i27.why": "A plus stands in front, so nothing changes. 7 + 9 = 16.",
+  "sysu.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i28.why": "y = 3 + 2 = 5. Test: 12 + 5 = 17.",
+  "sysu.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysu.i29.why": "y = 8 − 2x. The solution is (3, 2).",
+  "sysu.i30": "What is a? Tap one. Then tap the check mark.",
+  "sysu.i30.why": "x = 2 gives y = 11 − 6 = 5. Then 5 = 2a + 1, so a = 2.",
+  "sysu.i31": "For which k are there endlessly many solutions? Tap one. Then tap the check mark.",
+  "sysu.i31.why": "Then both are one line. Any other k gives parallel lines."
+ }
+}

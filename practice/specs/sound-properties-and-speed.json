@@ -1,0 +1,958 @@
+{
+ "topic": "sound-properties-and-speed",
+ "learner": "self",
+ "understand": {
+  "what": "sound is a shaking that is passed on from particle to particle; without material there is no sound",
+  "speed": "it depends on the material: how stiff it is and how heavy its particles are packed; about 343 m/s in air at 20 °C, 1,480 in water, 5,960 in steel",
+  "warm": "in warm air it is a little faster: about 0.6 m/s for each degree",
+  "not": "pitch and loudness do not change the speed",
+  "pitch": "how often it shakes each second; loudness: how strongly"
+ },
+ "can": {
+  "prop": {
+   "claim": "produce",
+   "does": "uses that twice the time means twice the way"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out way, time, frequency or speed of a sound"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "keeps pitch, loudness and the speed or way of a sound apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "turns seconds between flash and thunder into a map and a decision"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about sound"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "forgets-the-way-back": {
+   "looks": "gives the way there and back",
+   "suggests": "the sound went to the cliff and returned",
+   "next": "take half"
+  },
+  "takes-the-speed-in-air": {
+   "looks": "uses the speed in air",
+   "suggests": "the tone runs through water",
+   "next": "which material? take its speed"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "gives-the-change-only": {
+   "looks": "gives the change, not the end",
+   "suggests": "the start still has to be counted in",
+   "next": "start plus change"
+  },
+  "adds-the-degrees": {
+   "looks": "adds the degrees as they are",
+   "suggests": "each degree counts only 0.6",
+   "next": "0.6 × degrees first"
+  },
+  "forgets-the-seconds": {
+   "looks": "takes all the waves as if they passed in one second",
+   "suggests": "frequency is waves in one second",
+   "next": "divide by the seconds first"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "lets-loud-run-faster": {
+   "looks": "lets the loud sound run faster",
+   "suggests": "loud means larger swings, not more speed",
+   "next": "the material sets the speed"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "snd-as-p": {
+   "looks": "puts it under “its pitch”",
+   "suggests": "music or a voice is mentioned",
+   "next": "does the source shake more or less often each second?"
+  },
+  "snd-as-l": {
+   "looks": "puts it under “its loudness”",
+   "suggests": "the sound seems to change with distance or effort",
+   "next": "is it the same note, only stronger or weaker?"
+  },
+  "snd-as-t": {
+   "looks": "puts it under “how soon it arrives”",
+   "suggests": "distance or material is named",
+   "next": "is it the way or the speed that has changed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "seconds-and-meters",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "listen-and-reckon",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1,020 m",
+      "no": {
+       "343 m": "adds-instead",
+       "102 m": "slips-a-place"
+      },
+      "show": "You see the flash of a far storm and hear the thunder 3 s later (sound: 340 m/s)."
+     },
+     {
+      "id": "i2",
+      "a": "1,700 m",
+      "no": {
+       "68 m": "divides-instead",
+       "345 m": "adds-instead"
+      },
+      "show": "You see the flash of a far storm and hear the thunder 5 s later (sound: 340 m/s)."
+     },
+     {
+      "id": "i3",
+      "a": "3,400 m",
+      "no": {
+       "340 m": "slips-a-place",
+       "350 m": "adds-instead"
+      },
+      "show": "You see the flash of a far storm and hear the thunder 10 s later (sound: 340 m/s)."
+     },
+     {
+      "id": "i4",
+      "a": "2,040 m",
+      "no": {
+       "204 m": "slips-a-place",
+       "346 m": "adds-instead"
+      },
+      "show": "You see the flash of a far storm and hear the thunder 6 s later (sound: 340 m/s)."
+     },
+     {
+      "id": "i5",
+      "a": "2 s",
+      "no": {
+       "0.5 s": "divides-the-wrong-way",
+       "340 s": "subtracts-instead"
+      },
+      "show": "A ship’s horn sounds 680 m away (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i6",
+      "a": "5 s",
+      "no": {
+       "1,360 s": "subtracts-instead",
+       "50 s": "slips-a-place"
+      },
+      "show": "A ship’s horn sounds 1,700 m away (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i7",
+      "a": "0.5 s",
+      "no": {
+       "170 s": "subtracts-instead",
+       "5 s": "slips-a-place"
+      },
+      "show": "A ship’s horn sounds 170 m away (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i8",
+      "a": "10 s",
+      "no": {
+       "3,060 s": "subtracts-instead",
+       "0.1 s": "divides-the-wrong-way"
+      },
+      "show": "A ship’s horn sounds 3,400 m away (sound in air: 340 m/s)."
+     },
+     {
+      "id": "i9",
+      "a": "340 m",
+      "no": {
+       "170 m": "divides-instead",
+       "680 m": "forgets-the-way-back"
+      },
+      "show": "An echo comes back from a cliff after 2 s (sound: 340 m/s)."
+     },
+     {
+      "id": "i10",
+      "a": "680 m",
+      "no": {
+       "1,360 m": "forgets-the-way-back",
+       "85 m": "divides-instead"
+      },
+      "show": "An echo comes back from a cliff after 4 s (sound: 340 m/s)."
+     },
+     {
+      "id": "i11",
+      "a": "510 m",
+      "no": {
+       "113.33 m": "divides-instead",
+       "1,020 m": "forgets-the-way-back"
+      },
+      "show": "An echo comes back from a cliff after 3 s (sound: 340 m/s)."
+     },
+     {
+      "id": "i12",
+      "a": "850 m",
+      "no": {
+       "1,700 m": "forgets-the-way-back",
+       "68 m": "divides-instead"
+      },
+      "show": "An echo comes back from a cliff after 5 s (sound: 340 m/s)."
+     },
+     {
+      "id": "i13",
+      "a": "1,500 m",
+      "no": {
+       "340 m": "takes-the-speed-in-air",
+       "750 m": "divides-instead"
+      },
+      "show": "A ship sends a tone down. The echo from the sea floor comes after 2 s (sound in sea water, rounded: 1,500 m/s)."
+     },
+     {
+      "id": "i14",
+      "a": "4,500 m",
+      "no": {
+       "9,000 m": "forgets-the-way-back",
+       "250 m": "divides-instead"
+      },
+      "show": "A ship sends a tone down. The echo from the sea floor comes after 6 s (sound in sea water, rounded: 1,500 m/s)."
+     },
+     {
+      "id": "i15",
+      "a": "3,000 m",
+      "no": {
+       "680 m": "takes-the-speed-in-air",
+       "375 m": "divides-instead"
+      },
+      "show": "A ship sends a tone down. The echo from the sea floor comes after 4 s (sound in sea water, rounded: 1,500 m/s)."
+     },
+     {
+      "id": "i16",
+      "a": "2,250 m",
+      "no": {
+       "510 m": "takes-the-speed-in-air",
+       "500 m": "divides-instead"
+      },
+      "show": "A ship sends a tone down. The echo from the sea floor comes after 3 s (sound in sea water, rounded: 1,500 m/s)."
+     },
+     {
+      "id": "i17",
+      "a": "337 m/s",
+      "no": {
+       "325 m/s": "turns-the-rule-round",
+       "6 m/s": "gives-the-change-only"
+      },
+      "show": "At 0 °C sound runs at 331 m/s in air. Each degree adds 0.6 m/s. Today it is 10 °C."
+     },
+     {
+      "id": "i18",
+      "a": "349 m/s",
+      "no": {
+       "18 m/s": "gives-the-change-only",
+       "361 m/s": "adds-the-degrees"
+      },
+      "show": "At 0 °C sound runs at 331 m/s in air. Each degree adds 0.6 m/s. Today it is 30 °C."
+     },
+     {
+      "id": "i19",
+      "a": "346 m/s",
+      "no": {
+       "316 m/s": "turns-the-rule-round",
+       "15 m/s": "gives-the-change-only"
+      },
+      "show": "At 0 °C sound runs at 331 m/s in air. Each degree adds 0.6 m/s. Today it is 25 °C."
+     },
+     {
+      "id": "i20",
+      "a": "352 m/s",
+      "no": {
+       "310 m/s": "turns-the-rule-round",
+       "21 m/s": "gives-the-change-only"
+      },
+      "show": "At 0 °C sound runs at 331 m/s in air. Each degree adds 0.6 m/s. Today it is 35 °C."
+     },
+     {
+      "id": "i21",
+      "a": "440 Hz",
+      "no": {
+       "880 Hz": "forgets-the-seconds",
+       "1,760 Hz": "multiplies-instead"
+      },
+      "show": "A string swings 880 times in 2 s."
+     },
+     {
+      "id": "i22",
+      "a": "440 Hz",
+      "no": {
+       "3,960 Hz": "multiplies-instead",
+       "1,320 Hz": "forgets-the-seconds"
+      },
+      "show": "A string swings 1,320 times in 3 s."
+     },
+     {
+      "id": "i23",
+      "a": "500 Hz",
+      "no": {
+       "2,000 Hz": "forgets-the-seconds",
+       "8,000 Hz": "multiplies-instead"
+      },
+      "show": "A string swings 2,000 times in 4 s."
+     },
+     {
+      "id": "i24",
+      "a": "300 Hz",
+      "no": {
+       "1,500 Hz": "forgets-the-seconds",
+       "7,500 Hz": "multiplies-instead"
+      },
+      "show": "A string swings 1,500 times in 5 s."
+     },
+     {
+      "id": "i25",
+      "a": "340 m/s",
+      "no": {
+       "680 m/s": "lets-loud-run-faster",
+       "342 m/s": "adds-instead"
+      },
+      "show": "A whisper crosses a hall at 340 m/s. Then someone calls 2 times as loudly."
+     },
+     {
+      "id": "i26",
+      "a": "343 m/s",
+      "no": {
+       "346 m/s": "adds-instead",
+       "1,029 m/s": "lets-loud-run-faster"
+      },
+      "show": "A whisper crosses a hall at 343 m/s. Then someone calls 3 times as loudly."
+     },
+     {
+      "id": "i27",
+      "a": "346 m/s",
+      "no": {
+       "350 m/s": "adds-instead",
+       "1,384 m/s": "lets-loud-run-faster"
+      },
+      "show": "A whisper crosses a hall at 346 m/s. Then someone calls 4 times as loudly."
+     },
+     {
+      "id": "i28",
+      "a": "337 m/s",
+      "no": {
+       "342 m/s": "adds-instead",
+       "1,685 m/s": "lets-loud-run-faster"
+      },
+      "show": "A whisper crosses a hall at 337 m/s. Then someone calls 5 times as loudly."
+     },
+     {
+      "id": "i29",
+      "a": "1.9 s",
+      "no": {
+       "0.1 s": "gives-the-other-part",
+       "2.1 s": "adds-instead"
+      },
+      "show": "A tap on a long steel pipe runs through steel at about 6,000 m/s. For an easy sum, take 300 m/s for air. The far end is 600 m away."
+     },
+     {
+      "id": "i30",
+      "a": "3.8 s",
+      "no": {
+       "0.2 s": "gives-the-other-part",
+       "4.2 s": "adds-instead"
+      },
+      "show": "A tap on a long steel pipe runs through steel at about 6,000 m/s. For an easy sum, take 300 m/s for air. The far end is 1,200 m away."
+     },
+     {
+      "id": "i31",
+      "a": "9.5 s",
+      "no": {
+       "10.5 s": "adds-instead",
+       "10 s": "gives-the-other-part"
+      },
+      "show": "A tap on a long steel pipe runs through steel at about 6,000 m/s. For an easy sum, take 300 m/s for air. The far end is 3,000 m away."
+     },
+     {
+      "id": "i32",
+      "a": "5.7 s",
+      "no": {
+       "0.3 s": "gives-the-other-part",
+       "6.3 s": "adds-instead"
+      },
+      "show": "A tap on a long steel pipe runs through steel at about 6,000 m/s. For an easy sum, take 300 m/s for air. The far end is 1,800 m away."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pitch-loudness-or-arrival",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "snd",
+    "groups": {
+     "p": "its pitch",
+     "l": "its loudness",
+     "t": "how soon it arrives"
+    },
+    "items": [
+     {
+      "t": "A guitar string is wound tighter.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A finger presses the violin string halfway along.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A boy’s vocal cords get longer and thicker over the years.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "You blow into a small bottle instead of a big one.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A mosquito flies past after a bumblebee.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A record is played too fast.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The slide of a trombone is pushed out.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Water runs into a tall glass jug; listen to the fill.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A piano player moves a hand to the left.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A short ruler end hums over the table edge instead of a long one.",
+      "g": "p",
+      "e": {
+       "l": "snd-as-l",
+       "t": "snd-as-t"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "You pluck the same string with more pull.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The drummer strikes the same drum softly.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A pillow is put over an alarm clock.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The window is shut while music plays outside.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "You put a phone with music into an empty bowl.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The volume knob of a radio is turned to the left.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A singer uses a microphone and loudspeakers for the same song.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Soft earplugs are put in.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "You cup your hands behind your ears.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A violin is played with a felt clip on its bridge.",
+      "g": "l",
+      "e": {
+       "p": "snd-as-p",
+       "t": "snd-as-t"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A second bell of the same kind hangs in water instead of air, equally far.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "You stand twice as far from the choir, with a microphone that evens out the strength.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A knock is timed through a steel pipe instead of through the air.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A summer day instead of a winter day, same path",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The echo wall stands farther away.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A click runs through a long pipe filled with helium instead of air.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Two loudspeakers play the same click; one stands 100 m farther back.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A whale calls through ten kilometers of sea instead of five.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A click runs through a long pipe filled with carbon dioxide instead of air.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A row of people far back at a parade hears the same drumbeat later.",
+      "g": "t",
+      "e": {
+       "p": "snd-as-p",
+       "l": "snd-as-l"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-the-storm",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "12 s, 9 s, 6 s",
+      "r": "4,080 m, 3,060 m, 2,040 m: coming nearer"
+     },
+     {
+      "a": "5 s, 10 s, 15 s",
+      "r": "1,700 m, 3,400 m, 5,100 m: moving away"
+     },
+     {
+      "a": "20 s, 20 s, 20 s",
+      "r": "6,800 m each time: perhaps passing by at the side"
+     },
+     {
+      "a": "30 s, 15 s, 3 s",
+      "r": "10,200 m, 5,100 m, 1,020 m: coming fast"
+     },
+     {
+      "a": "8 s, 4 s, then no more thunder",
+      "r": "2,720 m, 1,360 m, then quiet: stay in all the same"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil; a made-up storm",
+   "setup": "somebody inside a house wrote down the seconds between flash and thunder: {a} | sound: 340 m/s; the light arrives at once",
+   "ask": "work out the three distances | draw the house and a scale, 1 cm for 1,000 m, and a ring for each distance | compare: {r} | why a ring and not a point? the seconds do not tell the direction | is it safe to go out at any of these? no: if you hear thunder at all, you are near enough to be struck",
+   "watch": [
+    {
+     "see": "you divide 340 by the seconds",
+     "means": "way = speed × time",
+     "next": "check with 1 second: 340 m"
+    },
+    {
+     "see": "you want to go out when it is far",
+     "means": "lightning can strike far from the rain",
+     "next": "in at the first thunder, out 30 minutes after the last"
+    },
+    {
+     "see": "you ask about the three seconds for each kilometer",
+     "means": "340 × 3 = 1,020: a handy rule",
+     "next": "use it for the other rows"
+    }
+   ],
+   "safety": "a real storm: go in at once, into a building or a closed car with a metal roof; stay until 30 minutes after the last thunder, away from windows, doors, taps, bath and plugged-in things; never go out to measure"
+  },
+  {
+   "id": "mend-the-sound-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Loud sounds arrive sooner than soft ones.",
+      "e": "at a parade the soft flute and the loud drum stay together, however far off you stand"
+     },
+     {
+      "x": "The heavier and denser the stuff, the faster the sound.",
+      "e": "lead is denser than steel, but sound runs at about 1,960 m/s in lead and about 5,960 in steel; stiffness counts too"
+     },
+     {
+      "x": "In space you would hear a huge blast from very far.",
+      "e": "hardly any particles between here and there: nothing passes the shaking on"
+     },
+     {
+      "x": "Sound is carried by air that streams from the mouth to the ear.",
+      "e": "the air shakes to and fro and passes the shaking on; else a call would be a wind of 340 m/s"
+     },
+     {
+      "x": "Sound has one speed: 340 m/s.",
+      "e": "air at 0 °C 331, at 20 °C 343; helium 965; water 1,480; steel 5,960 m/s"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | what in daily life makes the false claim look true?",
+   "watch": [
+    {
+     "see": "you say solids are faster because they are denser",
+     "means": "density alone makes sound slower; stiffness makes it faster",
+     "next": "compare lead and steel"
+    },
+    {
+     "see": "you mix up loud and high",
+     "means": "loud: how strongly; high: how often",
+     "next": "say both for a drum and a whistle"
+    },
+    {
+     "see": "you give a counterexample from daily life",
+     "means": "that is worth more than a number",
+     "next": "find one for the last claim"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "listen-and-reckon, seconds-and-meters",
+  "new place": "map-the-storm",
+  "find the error and counterexample": "mend-the-sound-claim"
+ },
+ "left_out": {
+  "how sound reaches the ear": "how-sound-travels",
+  "frequency × wavelength": "wave-speed-equation",
+  "seconds-and-meters": "bare x and y; the about text says: x is the time in seconds, y the way of the sound in hundreds of meters; the fixed number tells how many hundred meters it runs each second in this material: about 3 in air, 15 in water, 60 in steel; the drawn numbers are made up"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+  "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
+  "https://www.weather.gov/safety/lightning-tips"
+ ],
+ "lines": {
+  "num.i1": "how far away was the lightning?",
+  "num.i1.why": "the light comes at once: 340 × 3 = 1,020",
+  "num.i2": "how far away was the lightning?",
+  "num.i2.why": "the light comes at once: 340 × 5 = 1,700",
+  "num.i3": "how far away was the lightning?",
+  "num.i3.why": "the light comes at once: 340 × 10 = 3,400",
+  "num.i4": "how far away was the lightning?",
+  "num.i4.why": "the light comes at once: 340 × 6 = 2,040",
+  "num.i5": "after how many seconds do you hear it?",
+  "num.i5.why": "680 / 340 = 2",
+  "num.i6": "after how many seconds do you hear it?",
+  "num.i6.why": "1,700 / 340 = 5",
+  "num.i7": "after how many seconds do you hear it?",
+  "num.i7.why": "170 / 340 = 0.5",
+  "num.i8": "after how many seconds do you hear it?",
+  "num.i8.why": "3,400 / 340 = 10",
+  "num.i9": "how far away is the cliff?",
+  "num.i9.why": "there and back: 340 × 2 = 680; one way: 680 / 2 = 340",
+  "num.i10": "how far away is the cliff?",
+  "num.i10.why": "there and back: 340 × 4 = 1,360; one way: 1,360 / 2 = 680",
+  "num.i11": "how far away is the cliff?",
+  "num.i11.why": "there and back: 340 × 3 = 1,020; one way: 1,020 / 2 = 510",
+  "num.i12": "how far away is the cliff?",
+  "num.i12.why": "there and back: 340 × 5 = 1,700; one way: 1,700 / 2 = 850",
+  "num.i13": "how deep is the sea there?",
+  "num.i13.why": "1,500 × 2 = 3,000 there and back; half is 1,500",
+  "num.i14": "how deep is the sea there?",
+  "num.i14.why": "1,500 × 6 = 9,000 there and back; half is 4,500",
+  "num.i15": "how deep is the sea there?",
+  "num.i15.why": "1,500 × 4 = 6,000 there and back; half is 3,000",
+  "num.i16": "how deep is the sea there?",
+  "num.i16.why": "1,500 × 3 = 4,500 there and back; half is 2,250",
+  "num.i17": "how fast does it run today?",
+  "num.i17.why": "0.6 × 10 = 6; 331 + 6 = 337",
+  "num.i18": "how fast does it run today?",
+  "num.i18.why": "0.6 × 30 = 18; 331 + 18 = 349",
+  "num.i19": "how fast does it run today?",
+  "num.i19.why": "0.6 × 25 = 15; 331 + 15 = 346",
+  "num.i20": "how fast does it run today?",
+  "num.i20.why": "0.6 × 35 = 21; 331 + 21 = 352",
+  "num.i21": "how large is its frequency?",
+  "num.i21.why": "hertz means swings each second: 880 / 2 = 440",
+  "num.i22": "how large is its frequency?",
+  "num.i22.why": "hertz means swings each second: 1,320 / 3 = 440",
+  "num.i23": "how large is its frequency?",
+  "num.i23.why": "hertz means swings each second: 2,000 / 4 = 500",
+  "num.i24": "how large is its frequency?",
+  "num.i24.why": "hertz means swings each second: 1,500 / 5 = 300",
+  "num.i25": "how fast does the call run?",
+  "num.i25.why": "loudness does not change the speed: still 340 m/s",
+  "num.i26": "how fast does the call run?",
+  "num.i26.why": "loudness does not change the speed: still 343 m/s",
+  "num.i27": "how fast does the call run?",
+  "num.i27.why": "loudness does not change the speed: still 346 m/s",
+  "num.i28": "how fast does the call run?",
+  "num.i28.why": "loudness does not change the speed: still 337 m/s",
+  "num.i29": "how much sooner does the tap arrive through the steel?",
+  "num.i29.why": "air: 600 / 300 = 2 s; steel: 600 / 6,000 = 0.1 s; difference: 2 − 0.1 = 1.9",
+  "num.i30": "how much sooner does the tap arrive through the steel?",
+  "num.i30.why": "air: 1,200 / 300 = 4 s; steel: 1,200 / 6,000 = 0.2 s; difference: 4 − 0.2 = 3.8",
+  "num.i31": "how much sooner does the tap arrive through the steel?",
+  "num.i31.why": "air: 3,000 / 300 = 10 s; steel: 3,000 / 6,000 = 0.5 s; difference: 10 − 0.5 = 9.5",
+  "num.i32": "how much sooner does the tap arrive through the steel?",
+  "num.i32.why": "air: 1,800 / 300 = 6 s; steel: 1,800 / 6,000 = 0.3 s; difference: 6 − 0.3 = 5.7",
+  "snd.p": "every item has its own reason",
+  "snd.r1": "it swings more often",
+  "snd.r2": "the shorter string swings faster",
+  "snd.r3": "they swing more slowly",
+  "snd.r4": "less air inside, faster swings",
+  "snd.r5": "its wings beat more often",
+  "snd.r6": "every swing comes sooner",
+  "snd.r7": "a longer tube, slower swings",
+  "snd.r8": "the air above gets shorter",
+  "snd.r9": "longer strings, slower swings",
+  "snd.r10": "it swings faster",
+  "snd.l": "every item has its own reason",
+  "snd.r11": "wider swings, same number each second",
+  "snd.r12": "smaller swings",
+  "snd.r13": "less of the swing gets out",
+  "snd.r14": "less gets through",
+  "snd.r15": "the bowl throws more of the sound toward you",
+  "snd.r16": "weaker swings of the loudspeaker",
+  "snd.r17": "stronger swings",
+  "snd.r18": "the eardrum gets less",
+  "snd.r19": "more of the sound is caught",
+  "snd.r20": "the body swings less",
+  "snd.t": "every item has its own reason",
+  "snd.r21": "in water sound runs about four times as fast",
+  "snd.r22": "a longer way",
+  "snd.r23": "steel carries it much faster",
+  "snd.r24": "warm air passes it on a little faster",
+  "snd.r25": "a longer way there and back",
+  "snd.r26": "light particles, faster passing on",
+  "snd.r27": "the farther one lags",
+  "snd.r28": "twice the way",
+  "snd.r29": "its heavier particles pass it on more slowly",
+  "snd.r30": "a longer way",
+  "snd": "what is different about the sound afterward? leave out that sound gets weaker on a longer way"
+ }
+}

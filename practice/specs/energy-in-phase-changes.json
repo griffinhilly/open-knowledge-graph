@@ -1,0 +1,907 @@
+{
+ "topic": "energy-in-phase-changes",
+ "learner": "self",
+ "understand": {
+  "in": "melting, boiling, drying off take energy in: particles are pulled away from one another",
+  "out": "freezing and condensing give the same amount off again",
+  "flat": "while a pure substance melts or boils at steady pressure, its temperature stands still although energy goes in",
+  "numbers": "for 1 g of water: ice to water at 0 °C takes 334 J; each degree warmer 4.18 J; water to steam at 100 °C about 2,260 J",
+  "bonds": "the H₂O molecules stay whole; only the pull between them is overcome",
+  "limits": "mixtures such as chocolate or salt water have no flat line; high in the mountains water boils below 100 °C"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works with heating tables and the three numbers for water"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells taking in, giving off and no change of state apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "plots a heating curve from given numbers"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends claims about steam, ice and freezing"
+  }
+ },
+ "errors": {
+  "expects-it-to-rise": {
+   "looks": "lets the temperature climb while it melts or boils",
+   "suggests": "the energy goes into pulling the particles apart",
+   "next": "is there still ice, or still liquid?"
+  },
+  "turns-the-arrow": {
+   "looks": "mixes up taking in and giving off",
+   "suggests": "freezing and condensing give off",
+   "next": "are the particles coming closer or parting?"
+  },
+  "breaks-the-molecule": {
+   "looks": "lets H₂O fall apart",
+   "suggests": "the molecules stay whole",
+   "next": "what is steam made of?"
+  },
+  "wrong-step": {
+   "looks": "uses the wrong one of the three numbers",
+   "suggests": "melting 334, warming 4.18 for each degree, boiling about 2,260",
+   "next": "does the state change, or the temperature?"
+  },
+  "one-point-for-all": {
+   "looks": "takes 0 and 100 °C for every substance and place",
+   "suggests": "the points depend on the stuff and on the pressure",
+   "next": "which substance is it, and where?"
+  },
+  "tell-as-i": {
+   "looks": "puts it under “it takes energy in, as its state changes”, wrongly",
+   "suggests": "feeling cold nearby does not mean that it gives off; the energy went into it",
+   "next": "are its particles parting?"
+  },
+  "tell-as-o": {
+   "looks": "puts it under “it gives energy off, as its state changes”, wrongly",
+   "suggests": "cold places are where this happens, but the stuff itself gives energy",
+   "next": "are its particles coming together?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “its state does not change”, wrongly",
+   "suggests": "look for solid, liquid, gas at the start and at the end",
+   "next": "is it the same state before and after?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "along-the-heating-curve",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ice in a table: −10, −5, 0, 0, 0, 4 °C",
+      "a": "The ice is melting.",
+      "no": {
+       "The heater was off.": "expects-it-to-rise",
+       "The water freezes.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Water in a lab: 80, 90, 100, 100, 100 °C. The heater runs on.",
+      "a": "into pulling molecules apart",
+      "no": {
+       "into making the water hotter still": "expects-it-to-rise",
+       "into splitting H₂O": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A mix of ice and water stands in a room at 20 °C and is stirred.",
+      "a": "0 °C",
+      "no": {
+       "20 °C": "expects-it-to-rise",
+       "10 °C": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Melting 1 g of ice takes 334 J.",
+      "a": "3,340 J",
+      "no": {
+       "344 J": "wrong-step",
+       "33.4 J": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Warming 1 g of water by 1 °C takes 4.18 J.",
+      "a": "418 J",
+      "no": {
+       "104 J": "wrong-step",
+       "2,260 J": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 g of water: 0 to 100 °C takes 418 J, boiling off about 2,260 J.",
+      "a": "5 times",
+      "no": {
+       "2 times": "wrong-step",
+       "the same": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "334 J melts 1 g of ice. The same energy warms 1 g of water",
+      "a": "80",
+      "no": {
+       "334": "wrong-step",
+       "8": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "5 g of water freeze at 0 °C.",
+      "a": "1,670 J go out",
+      "no": {
+       "1,670 J go in": "turns-the-arrow",
+       "none, for it stays at 0 °C": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1 g of steam turns to water at 100 °C.",
+      "a": "about 2,260 J",
+      "no": {
+       "0 J, for it stays at 100 °C": "expects-it-to-rise",
+       "418 J": "wrong-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Steam and water, both at 100 °C, touch something cold.",
+      "a": "It condenses first.",
+      "no": {
+       "It is hotter than 100 °C.": "expects-it-to-rise",
+       "Its molecules break up.": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Water boils in Denver at about 95 °C.",
+      "a": "The air presses less.",
+      "no": {
+       "The stoves are weaker.": "expects-it-to-rise",
+       "The water is another stuff.": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Bubbles in boiling water",
+      "a": "water as a gas",
+      "no": {
+       "hydrogen and oxygen": "breaks-the-molecule",
+       "air from the pot only": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pot boils gently, another one wildly, both at the sea.",
+      "a": "both the same",
+      "no": {
+       "the wild one": "expects-it-to-rise",
+       "the gentle one": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Chocolate gets softer from about 30 °C on and has no flat line.",
+      "a": "It is a mixture.",
+      "no": {
+       "It is colder than ice.": "one-point-for-all",
+       "It never melts.": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Iron melts at 1,538 °C.",
+      "a": "1,538 °C",
+      "no": {
+       "0 °C": "one-point-for-all",
+       "far below 1,538 °C": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Gallium melts at about 30 °C.",
+      "a": "from the gallium to the plate",
+      "no": {
+       "from the plate to the gallium": "turns-the-arrow",
+       "no energy moves": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A fruit farmer sprays water on blossoms on a frosty night.",
+      "a": "Water gives off energy as it freezes.",
+      "no": {
+       "Ice is warmer than water.": "expects-it-to-rise",
+       "Ice takes the energy in.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You step out of a lake into the wind.",
+      "a": "Drying water takes energy from the skin.",
+      "no": {
+       "Drying water gives energy off to the skin.": "turns-the-arrow",
+       "Drying water splits up.": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dew forms on a cold bottle.",
+      "a": "from the vapor to the bottle",
+      "no": {
+       "from the bottle to the vapor": "turns-the-arrow",
+       "none, it only gets wet": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Curve with two flat parts at −39 °C and 357 °C",
+      "a": "mercury",
+      "no": {
+       "water": "one-point-for-all",
+       "chocolate": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A flat part is twice as long with the same heater and the same stuff.",
+      "a": "There was twice as much of it.",
+      "no": {
+       "It was twice as hot.": "expects-it-to-rise",
+       "It was melted backward.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On a curve the boiling line of water is far longer than its melting line.",
+      "a": "Boiling takes more energy.",
+      "no": {
+       "Boiling is colder.": "turns-the-arrow",
+       "Boiling breaks molecules.": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ice at 0 °C lies in water at 0 °C, in a perfect thermos.",
+      "a": "none",
+      "no": {
+       "all of it, in the end": "expects-it-to-rise",
+       "half of it": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Frost disappears from a line of washing without getting wet.",
+      "a": "Ice went straight to vapor.",
+      "no": {
+       "Ice split into two gases.": "breaks-the-molecule",
+       "Ice sank into the cloth.": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Dry ice is solid CO₂ at −78 °C.",
+      "a": "carbon dioxide gas",
+      "no": {
+       "carbon and oxygen": "breaks-the-molecule",
+       "cold water": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A room holds wet laundry.",
+      "a": "Drying cools it a little.",
+      "no": {
+       "Drying warms it.": "turns-the-arrow",
+       "It changes nothing.": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The curve of a stuff rises, stays flat, rises.",
+      "a": "1",
+      "no": {
+       "2": "wrong-step",
+       "3": "expects-it-to-rise"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "While ice melts at 0 °C, what grows?",
+      "a": "the energy stored in the arrangement",
+      "no": {
+       "the average speed of the molecules": "expects-it-to-rise",
+       "the number of molecules": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A pond freezes over.",
+      "a": "It is warmed a little.",
+      "no": {
+       "It is cooled by the freezing.": "turns-the-arrow",
+       "It becomes ice as well.": "one-point-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2 g of ice at 0 °C should become water at 10 °C.",
+      "a": "2 × 334 + 2 × 10 × 4.18",
+      "no": {
+       "2 × 10 × 334": "wrong-step",
+       "2 × 10 × 4.18": "expects-it-to-rise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-out-or-no-change",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "i": "it takes energy in, as its state changes",
+     "o": "it gives energy off, as its state changes",
+     "n": "its state does not change"
+    },
+    "items": [
+     {
+      "t": "A puddle dries: the WATER",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A snowman shrinks at 3 °C: the SNOW",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sweat dries on a runner: the SWEAT",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Washing dries in frost: the ICE in it",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Iron is melted for pouring: the IRON",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A perfume bottle stands open: the PERFUME",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Water boils in a power plant and leaves as vapor: the WATER",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Butter runs on warm toast: the BUTTER",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Gallium turns liquid on a warm hand in a film: the GALLIUM",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Snow on a black roof turns to water in the sun: the SNOW",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A cooling liquid turns to gas inside a refrigerator: the LIQUID",
+      "g": "i",
+      "e": {
+       "o": "tell-as-o",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Mirrors fog up after a shower: the WATER from the air",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Lava turns to stone: the LAVA",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A pond gets a lid of ice: the WATER",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Dew settles on grass: the WATER VAPOR",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Frost flowers grow on a pane: the WATER VAPOR",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Wax hardens after pouring in a factory: the WAX",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Clouds form high up: the WATER in them",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Glasses fog up as you come in from the cold: the WATER VAPOR",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Juice sets in the freezer: the JUICE",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A bronze bell is cast and turns firm: the BRONZE",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Steam turns to water in a radiator: the STEAM",
+      "g": "o",
+      "e": {
+       "i": "tell-as-i",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Tea cools from 60 to 40 °C: the TEA in the covered cup",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "An iron bar warms from 20 to 200 °C: the IRON",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Ice from a freezer warms from −18 to −5 °C: the ICE",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Sugar goes into cold water: the WATER",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Paper is torn: the PAPER",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Air is pumped into a tire: the AIR",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Milk is stirred into cocoa: the MILK",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A wooden beam is sawn: the WOOD",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Water runs over a weir: the WATER",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A steel spring is pressed: the STEEL",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Warm air rises over a field: the AIR",
+      "g": "n",
+      "e": {
+       "i": "tell-as-i",
+       "o": "tell-as-o"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plot-the-curve",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "−6, −3, 0, 0, 0, 0, 4, 8",
+      "r": "flat at 0 °C: ice melts; before it ice warms, after it water warms"
+     },
+     {
+      "d": "85, 90, 95, 100, 100, 100, 100",
+      "r": "flat at 100 °C: water boils off"
+     },
+     {
+      "d": "12, 8, 4, 0, 0, 0, −3",
+      "r": "read as cooling: water freezes at the flat part and gives energy off"
+     },
+     {
+      "d": "24, 27, 30, 30, 30, 33, 36",
+      "r": "flat at 30 °C: gallium melts; for water nothing would be flat here"
+     },
+     {
+      "d": "20, 26, 29, 31, 33, 36, 40",
+      "r": "no flat part: a mixture such as chocolate, or no change of state at all"
+     },
+     {
+      "d": "80, 88, 95, 95, 95, 95",
+      "r": "flat at 95 °C: water that boils high in the mountains"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler; if you like, also a plastic cup with a few ice cubes and a cloth under it",
+   "setup": "a lab gives you these readings, one each minute: {d}",
+   "ask": "plot them: time to the right, °C upward | mark every flat part and write what happens there | mark where only the temperature climbs | compare: {r} | write what would change with twice the amount",
+   "watch": [
+    {
+     "see": "you join the points and smooth the flat part away",
+     "means": "it is the main thing here",
+     "next": "draw it with the ruler"
+    },
+    {
+     "see": "you write “heater off” at the flat part",
+     "means": "the energy goes on flowing",
+     "next": "write where it goes"
+    },
+    {
+     "see": "you want to see it: ice cubes in a cup of cold water",
+     "means": "you see only that the ice gets less, not the temperature",
+     "next": "stir now and then, and compare with the flat part of your graph"
+    }
+   ],
+   "safety": "paper; the cup with ice is optional: cold tap water and ice only, take ice with a dry cloth or a spoon, not with a wet hand; if it sticks to skin, do not pull: lukewarm water over it; ice cubes can choke small children; wipe up drops | nothing is boiled: steam burns badly"
+  },
+  {
+   "id": "mend-the-steam-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Freezing needs energy, that is why a freezer needs a plug.",
+      "e": "the water gives energy off; the plug drives the machine that carries it away"
+     },
+     {
+      "x": "Boiling water gets hotter and hotter if the heat is turned up.",
+      "e": "it boils faster and stays at its boiling point"
+     },
+     {
+      "x": "Steam at 100 °C burns no worse than water at 100 °C.",
+      "e": "it burns worse: it first condenses and gives off about 2,260 J for each gram"
+     },
+     {
+      "x": "When water boils, it splits into hydrogen and oxygen.",
+      "e": "the molecules part from one another and stay whole"
+     },
+     {
+      "x": "Water always boils at 100 °C.",
+      "e": "at sea level; high up, where the air presses less, it boils below that"
+     },
+     {
+      "x": "Ice at 0 °C and water at 0 °C cool a drink equally well.",
+      "e": "ice first takes in 334 J for each gram to melt, so it cools much more"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "are the particles parting or coming together? | which way does the energy go? | compare: {e} | say it again so that it holds",
+   "watch": [
+    {
+     "see": "you mix up the stuff and its surroundings",
+     "means": "ask from whom to whom",
+     "next": "draw the arrow between the two"
+    },
+    {
+     "see": "you want to check it at a pot",
+     "means": "boiling water and steam stay out of this",
+     "next": "take the numbers from the table"
+    }
+   ],
+   "safety": "paper only; no pot, no kettle, no steam"
+  }
+ ],
+ "lines": {
+  "num.i1": "what happens at the three zeros? | Tap one. Then tap the check mark.",
+  "num.i1.why": "energy goes in, the thermometer stands still",
+  "num.i2": "where does the energy go? | Tap one. Then tap the check mark.",
+  "num.i2.why": "from liquid to gas",
+  "num.i3": "what does a thermometer show while there is ice? | Tap one. Then tap the check mark.",
+  "num.i3.why": "the ice takes the energy that comes in",
+  "num.i4": "how much do 10 g take? | Tap one. Then tap the check mark.",
+  "num.i4.why": "10 × 334",
+  "num.i5": "how much from 0 to 100 °C? | Tap one. Then tap the check mark.",
+  "num.i5.why": "100 × 4.18",
+  "num.i6": "about how many times as much is the second? | Tap one. Then tap the check mark.",
+  "num.i6.why": "2,260 ÷ 418 is about 5.4",
+  "num.i7": "by about how many degrees? | Tap one. Then tap the check mark.",
+  "num.i7.why": "334 ÷ 4.18",
+  "num.i8": "how much energy moves, and which way? | Tap one. Then tap the check mark.",
+  "num.i8.why": "5 × 334, given off",
+  "num.i9": "how much does it give off? | Tap one. Then tap the check mark.",
+  "num.i9.why": "what went in comes out",
+  "num.i10": "why does steam pass on far more energy? | Tap one. Then tap the check mark.",
+  "num.i10.why": "that is why steam burns so badly: keep away",
+  "num.i11": "why lower than at the sea? | Tap one. Then tap the check mark.",
+  "num.i11.why": "less pressure, so bubbles form sooner",
+  "num.i12": "what is in them? | Tap one. Then tap the check mark.",
+  "num.i12.why": "H₂O stays H₂O",
+  "num.i13": "which water is hotter? | Tap one. Then tap the check mark.",
+  "num.i13.why": "more heat makes more steam, not hotter water",
+  "num.i14": "why? | Tap one. Then tap the check mark.",
+  "num.i14.why": "only pure substances melt at one point",
+  "num.i15": "at what temperature does pure liquid iron freeze? | Tap one. Then tap the check mark.",
+  "num.i15.why": "melting and freezing share one point",
+  "num.i16": "which way does energy go when it turns solid on a cool plate? | Tap one. Then tap the check mark.",
+  "num.i16.why": "freezing gives off",
+  "num.i17": "how can ice protect them? | Tap one. Then tap the check mark.",
+  "num.i17.why": "as long as water keeps freezing, they stay near 0 °C",
+  "num.i18": "why do you feel cold? | Tap one. Then tap the check mark.",
+  "num.i18.why": "evaporating takes in",
+  "num.i19": "which way does energy go? | Tap one. Then tap the check mark.",
+  "num.i19.why": "condensing gives off and warms the bottle",
+  "num.i20": "which substance could it be? | Tap one. Then tap the check mark.",
+  "num.i20.why": "melting and boiling point of mercury",
+  "num.i21": "what was different? | Tap one. Then tap the check mark.",
+  "num.i21.why": "twice the grams need twice the energy",
+  "num.i22": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i22.why": "about 2,260 J against 334 J for each gram",
+  "num.i23": "how much of the ice melts? | Tap one. Then tap the check mark.",
+  "num.i23.why": "both are equally warm, so no energy flows from one to the other",
+  "num.i24": "what happened? | Tap one. Then tap the check mark.",
+  "num.i24.why": "from solid to gas; it takes in energy",
+  "num.i25": "what does it become in the air? | Tap one. Then tap the check mark.",
+  "num.i25.why": "told only; dry ice is never handled by a child",
+  "num.i26": "how does that change the warmth of the room? | Tap one. Then tap the check mark.",
+  "num.i26.why": "the energy comes from the air",
+  "num.i27": "how many changes of state does it show? | Tap one. Then tap the check mark.",
+  "num.i27.why": "each flat part is one",
+  "num.i28": "choose the best answer. | Tap one. Then tap the check mark.",
+  "num.i28.why": "temperature goes with average motion, and it stands still",
+  "num.i29": "what happens to the air just above it? | Tap one. Then tap the check mark.",
+  "num.i29.why": "freezing gives energy to the air",
+  "num.i30": "which sum is right? | Tap one. Then tap the check mark.",
+  "num.i30.why": "first melt, then warm: 668 + 83.6 J",
+  "tell.r1": "liquid to gas",
+  "tell.r2": "solid to liquid",
+  "tell.r3": "it takes energy from the skin",
+  "tell.r4": "solid to gas",
+  "tell.r5": "solid to liquid",
+  "tell.r6": "liquid to gas",
+  "tell.r7": "liquid to steam",
+  "tell.r8": "solid to liquid",
+  "tell.r9": "about 30 °C is enough",
+  "tell.r10": "solid to liquid",
+  "tell.r11": "that is how it cools",
+  "tell.r12": "gas to liquid",
+  "tell.r13": "liquid to solid",
+  "tell.r14": "liquid to solid",
+  "tell.r15": "gas to liquid",
+  "tell.r16": "gas to solid",
+  "tell.r17": "liquid to solid",
+  "tell.r18": "gas to drops",
+  "tell.r19": "gas to drops on the cold glass",
+  "tell.r20": "liquid to solid",
+  "tell.r21": "liquid to solid",
+  "tell.r22": "it warms the room that way",
+  "tell.r23": "liquid all the time",
+  "tell.r24": "solid all the time",
+  "tell.r25": "still solid",
+  "tell.r26": "still liquid",
+  "tell.r27": "still solid",
+  "tell.r28": "still a gas",
+  "tell.r29": "still liquid",
+  "tell.r30": "still solid",
+  "tell.r31": "still liquid",
+  "tell.r32": "still solid",
+  "tell.r33": "still a gas",
+  "tell": "which way does the energy go for the stuff in capitals? | Tap one. Then tap the check mark.",
+  "tell.i": "particles are pulled away from one another",
+  "tell.o": "particles come closer and hold on",
+  "tell.n": "it only gets warmer or colder, or is cut, mixed or moved"
+ },
+ "jobs": {
+  "number or prediction": "along-the-heating-curve",
+  "sorting with counterexamples": "in-out-or-no-change",
+  "make": "plot-the-curve",
+  "find the error": "mend-the-steam-claim"
+ },
+ "left_out": {
+  "reactions": "endothermic-exothermic-intro",
+  "pressure curves": "later course"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+  "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+  "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+  "https://en.wikipedia.org/wiki/Boiling_point",
+  "https://courses.lumenlearning.com/umes-cheminter/chapter/vapor-pressure-curves/ (opened: about 95 °C in Denver)"
+ ]
+}

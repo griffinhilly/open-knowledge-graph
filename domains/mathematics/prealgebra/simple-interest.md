@@ -20,60 +20,81 @@ status: validated
 # Simple Interest
 
 ## Core Idea
-Simple interest is calculated using the formula I = Prt, where P is the principal (initial amount), r is the annual interest rate (as a decimal), and t is time in years. The total amount owed or earned is A = P + I. For example, $500 at 4% annual interest for 3 years yields I = 500 × 0.04 × 3 = $60, so the total is $560. Unlike compound interest, simple interest is computed only on the original principal, making the growth linear rather than exponential. Simple interest appears in short-term loans, some savings accounts, and as the foundation for understanding more complex financial concepts.
+Interest is a price for using money for some time. Simple interest is taken only from the start amount, called the principal.
+
+Interest is principal × yearly rate × years, or I = P × r × t. For 500 dollars at 4% for 3 years, it is 500 × 0.04 × 3 = 60. So each year adds 20, up to 560.
 
 ## How It's Best Learned
-Start with concrete scenarios: saving birthday money in a bank, or borrowing money for a purchase. Have students identify P, r, and t from word problems before plugging into the formula. Practice converting interest rates from percents to decimals. Compare simple interest across different rates and time periods to build intuition about how each variable affects the total.
+1. In the question, mark the start amount P, the yearly rate r and the time t.
+2. Write the rate as a decimal: 4% is 0.04.
+3. Write the time in years: 6 months are 0.5, and 9 months are 0.75.
+4. Find one year first: 500 × 0.04 = 20.
+5. Multiply by the years: 20 × 3 = 60.
+6. Read the question again. Is the interest asked, or the total? That is 60 or 560.
+7. Cover one number and find it from the others.
+
+If you are stuck, work out one single year.
 
 ## Common Misconceptions
-- Forgetting to convert the interest rate from a percent to a decimal before multiplying (using 4 instead of 0.04).
-- Confusing simple interest with compound interest — simple interest does not "earn interest on interest."
+- “4% means r = 4.” The rate r is 0.04. With 4 the answer is 100 times too large.
+- “6 months means t = 6.” The letter t counts years, so it is 0.5.
+- “The second year brings more than the first.” With simple interest each year brings the same. Growing amounts belong to compound interest, which is interest on interest.
+- “Interest and total are the same.” The total is the start plus the interest.
+- “5% for 3 years is 5% in all.” It is 5% for each year.
 
 ## Questions
 
 ```yaml
-- question: "You deposit $1,000 at 5% simple annual interest for 3 years. How much interest have you earned?"
+- question: "1,000 dollars earn 5% simple interest a year for 3 years. How much interest is that?"
   type: multiple-choice
   options:
-    - "$157.63 — interest compounds each year on the growing balance"
-    - "$150 — interest is calculated only on the original $1,000 each year"
-    - "$50 — you earn 5% total over the 3 years, not per year"
-    - "$15 — 5 and 3 multiply to 15, applied directly as dollars"
-  answer: 1
-  explanation: "Using I = Prt: I = 1000 × 0.05 × 3 = $150. Simple interest is calculated on the original principal every year — $50 per year for 3 years = $150 total. Option A shows compound interest, where interest earns additional interest each year. Option C misapplies the rate as a total rather than an annual rate. Option D confuses the rate value with a dollar amount and forgets the decimal conversion."
+    - "157.63 dollars"
+    - "50 dollars"
+    - "150 dollars"
+    - "1,150 dollars"
+  answer: 2
+  explanation: "5% of 1,000 is 50 each year, and 3 × 50 = 150. The amount 157.63 would be compound interest, 50 is one year only, and 1,150 is the total."
 
-- question: "A student calculates simple interest on a $200 loan at 3% for 2 years by computing 200 × 3 × 2 = 1,200. What error did the student make?"
+- question: "Somebody works out 200 dollars at 3% for 2 years as 200 × 3 × 2 = 1,200. What went wrong?"
   type: multiple-choice
   options:
-    - "Used the wrong formula — should have added the values instead of multiplied"
-    - "Did not convert the interest rate from percent to decimal (should use 0.03, not 3)"
-    - "Used the wrong time period — 2 years should be converted to 24 months first"
-    - "Forgot to add the principal to the interest at the end to get the total amount"
+    - "The three numbers must be added."
+    - "3% must be written as 0.03."
+    - "2 years must be written as 24."
+    - "The 200 dollars must be added."
   answer: 1
-  explanation: "The student used r = 3 instead of r = 0.03, making the answer 100 times too large. The formula requires the rate as a decimal: 3% = 0.03. Correct calculation: I = 200 × 0.03 × 2 = $12. The percent-to-decimal conversion is the most common computational error in simple interest problems — using the raw percent number instead of its decimal equivalent inflates the result by a factor of 100."
+  explanation: "200 × 0.03 × 2 = 12. With 3 the answer is 100 times too large. The time stays in years."
 
-- question: "If you borrow money at simple interest, doubling the loan period doubles the total interest owed."
+- question: "With simple interest, twice the time brings twice the interest."
   type: true-false
   answer: true
-  explanation: "Simple interest grows linearly with time because interest is always calculated on the same original principal. If I = Prt, and you double t, you get I = Pr(2t) = 2(Prt) — exactly double the interest. This linear relationship is the defining characteristic of simple interest. It contrasts directly with compound interest, where doubling the time more than doubles the interest because of exponential growth."
+  explanation: "Every year brings the same amount, so twice the years give twice the amount."
 
-- question: "With simple interest, more interest is earned in year 3 than in year 1, because the account has grown larger over time."
+- question: "With simple interest, year 3 brings more than year 1."
   type: true-false
   answer: false
-  explanation: "This describes compound interest, not simple interest. In simple interest, the same dollar amount of interest is earned every year because interest is always calculated on the original principal — never on previously accumulated interest. In year 1, year 2, and year 3, you earn exactly P × r. The account grows linearly — the graph of total value over time is a straight line, not a curve upward."
+  explanation: "Each year takes the rate from the same start amount. Growing yearly amounts belong to compound interest."
 
-- question: "What does 'simple' mean in 'simple interest,' and how does this make its growth pattern different from compound interest?"
+- question: "600 dollars earn 5% simple interest a year. What is the total after 4 years? How do you see that the growth is even?"
   type: short-answer
-  answer: "'Simple' means interest is calculated only on the original principal each period — it never earns interest on itself. This makes growth linear: the same fixed dollar amount accumulates each year. Compound interest, by contrast, applies the rate to the growing balance (principal plus previously earned interest), so each year's interest is larger than the last, producing exponential growth."
-  explanation: "The practical effect is small over short periods but dramatic over long ones. A $1,000 deposit at 5% simple interest earns $50 every year forever. At 5% compound interest, year 1 earns $50, year 10 earns about $77, and year 30 earns about $208. The word 'simple' is the signal that no compounding occurs — the interest calculation resets to the same base every period."
+  answer: "720 dollars. A year brings 30, four years bring 120, and 600 + 120 = 720. The total goes up by 30 each year."
+  explanation: "The rate is always taken from the 600 dollars, so all steps are equal. On a graph the dots lie on a straight line."
 ```
 
 ## Explainer
 
-You already know how to find a percent of a number: to find 4% of $500, you convert the percent to a decimal (4% → 0.04) and multiply: 500 × 0.04 = $20. **Simple interest** takes that idea and adds time. When you borrow or lend money, interest is the cost of using that money over a period of time. Simple interest asks: how much does the interest grow each year?
+Sometimes a person or a bank uses money that belongs to somebody else for a time, and pays for it. That price is interest. A bank pays it on savings, and a borrower pays it on a loan.
 
-The formula I = Prt connects three quantities. **P** (principal) is the amount you start with — the original loan or deposit. **r** is the annual interest rate written as a decimal. **t** is the number of years. Multiply them together and you get the total interest earned or owed. If you deposit $500 at 4% annual interest for 3 years: I = 500 × 0.04 × 3 = $60. The total amount in the account is A = P + I = $500 + $60 = $560.
+Three things decide how much. The principal P is the amount of money. The rate r is the percent for one year. The time t counts years.
 
-The word "simple" in simple interest means something precise: interest is calculated only on the original principal, every year. In year 1 you earn $20, in year 2 another $20, in year 3 another $20. The interest never builds on itself — it stays flat. This makes growth **linear**: a graph of total value over time is a straight line. Double the time, double the interest. Triple the time, triple the interest. That predictable linearity is what distinguishes simple interest from compound interest, where interest earned in one period starts earning interest of its own in the next.
+Here is one example from start to end. You have a made-up account with 500 dollars, at 4% a year, for 3 years. First write the rate as a decimal: 4% = 0.04. One year brings 500 × 0.04 = 20 dollars. Three years bring 3 × 20 = 60 dollars. The total is 500 + 60 = 560 dollars.
 
-A quick way to catch errors is to check units. P is in dollars, r is in "per year," and t is in years — so r × t produces a dimensionless number (years cancel years), and P × r × t gives dollars of interest. If you forget the percent-to-decimal conversion and write r = 4 instead of r = 0.04, you get an answer exactly 100 times too large. That unit check is also a reminder that if the time isn't given in years, you must convert: 6 months is t = 0.5, not t = 6.
+In one line this is I = P × r × t.
+
+Why is it called simple? The interest is always taken from the first 500 dollars, never from the interest already added. So the totals are 500, 520, 540 and 560. The steps are equal, and on a graph the points lie on a straight line.
+
+The other kind is compound interest. It is taken from everything that is there. At 4% the totals are 520, then 540.80, then about 562.43. The yearly amount grows. Most savings accounts work like this.
+
+For months, use a part of a year. Six months of this example bring 500 × 0.04 × 0.5 = 10 dollars. You can also go back. Say 1,000 dollars brought 90 dollars in 3 years. That is 30 a year, and 30 ÷ 1,000 = 0.03, so 3%.
+
+Check your answer. With a rate under 10% and a few years, the interest is well under the start amount.

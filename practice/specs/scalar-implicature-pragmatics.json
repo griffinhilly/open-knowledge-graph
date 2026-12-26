@@ -1,0 +1,943 @@
+{
+ "topic": "scalar-implicature-pragmatics",
+ "learner": "self",
+ "understand": {
+  "q": "why does one hear “not all” when somebody says “some”?",
+  "scale": "some words stand on a ladder by strength: some, most, all; or, and; warm, hot; may, must; good, excellent; now and then, often, always",
+  "strong": "the stronger sentence contains the weaker one: if all came, some came; not the other way round",
+  "why": "whoever could say the stronger thing, and whom it concerns, would say it; so listeners take it that it is not so, or that the speaker does not know",
+  "back": "“not all” is only suggested; one can take it back: “Some came. In fact, all of them did.”",
+  "off": "under “if,” in questions and under “not” it mostly does not come up: “If some of them come, we need chairs”",
+  "logic": "in logic “some” means at least one, perhaps all, and “A or B” allows both"
+ },
+ "can": {
+  "ladder": {
+   "claim": "recognize",
+   "does": "finds the sentence that says more and contains the first"
+  },
+  "suggest": {
+   "claim": "explain",
+   "does": "tells when the weaker word suggests that the stronger one does not hold"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "builds a ladder of words and tests it with a scene"
+  },
+  "ads": {
+   "claim": "transfer",
+   "does": "finds the lower rung in ads and asks what is missing above it"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "takes the weaker sentence for the stronger one",
+   "suggests": "the two belong together",
+   "next": "if the first is so, must the second be so? now the other way"
+  },
+  "sees-an-order": {
+   "looks": "sees a ladder where there is none",
+   "suggests": "the two belong to one subject",
+   "next": "find a case for each in which the other is false"
+  },
+  "hears-not-all": {
+   "looks": "takes it that the stronger thing is not so",
+   "suggests": "it is the usual way of listening",
+   "next": "does the speaker know it all? does it stand in a plain statement?"
+  },
+  "thinks-no-knowledge": {
+   "looks": "thinks that the speaker does not know more",
+   "suggests": "caution is good",
+   "next": "where does the speaker have it from? had they looked at it all?"
+  },
+  "thinks-taken-back": {
+   "looks": "thinks that it was taken back",
+   "suggests": "something else follows",
+   "next": "is there a sentence that names the stronger thing openly?"
+  },
+  "thinks-switched-off": {
+   "looks": "thinks that the kind of sentence switches it off",
+   "suggests": "a small word misled",
+   "next": "is there an “if,” a “not” or a question around the word?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "up-the-ladder",
+   "can": "ladder",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Some of the lamps are on.",
+      "a": "All of the lamps are on.",
+      "no": {
+       "At least one lamp is on.": "turns-it-round",
+       "Some of the lamps are red.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Most of the chairs are free.",
+      "a": "All of the chairs are free.",
+      "no": {
+       "Some of the chairs are free.": "turns-it-round",
+       "Many of the chairs are new.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ida plays the flute or the drums.",
+      "a": "Ida plays the flute and the drums.",
+      "no": {
+       "Ida plays an instrument.": "turns-it-round",
+       "Ida likes the flute and the drums.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The soup is warm.",
+      "a": "The soup is hot.",
+      "no": {
+       "The soup is not ice-cold.": "turns-it-round",
+       "The soup is salty.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You may take the bus.",
+      "a": "You must take the bus.",
+      "no": {
+       "It is not forbidden to take it.": "turns-it-round",
+       "You like to take the bus.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Leo has eaten two eggs.",
+      "a": "Leo has eaten three eggs.",
+      "no": {
+       "Leo has eaten one egg.": "turns-it-round",
+       "Leo has bought four eggs.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mia is often at the lake.",
+      "a": "Mia is always at the lake.",
+      "no": {
+       "Mia is now and then at the lake.": "turns-it-round",
+       "Mia is alone at the lake.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The film was good.",
+      "a": "The film was excellent.",
+      "no": {
+       "The film was not bad.": "turns-it-round",
+       "The film was long.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ben tried to open the safe.",
+      "a": "Ben tried and opened the safe.",
+      "no": {
+       "Ben thought of the safe.": "turns-it-round",
+       "Ben closed the safe.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "It is possible that it will snow.",
+      "a": "It is certain that it will snow.",
+      "no": {
+       "It is not ruled out that it will snow.": "turns-it-round",
+       "It would be good if it snowed.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Kim ran part of the way.",
+      "a": "Kim ran the whole way.",
+      "no": {
+       "Kim ran at least a few steps.": "turns-it-round",
+       "Kim walked part of the way.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A few pages are missing.",
+      "a": "Half of the pages are missing; there were forty.",
+      "no": {
+       "At least one page is missing.": "turns-it-round",
+       "A few pages are torn.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Omar thinks that the shop is open.",
+      "a": "Omar knows that the shop is open.",
+      "no": {
+       "Omar does not rule out that it is open.": "turns-it-round",
+       "Omar hopes that the shop is open.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The brook is at least one yard wide.",
+      "a": "The brook is at least two yards wide.",
+      "no": {
+       "The brook is wider than a hand.": "turns-it-round",
+       "The brook is one yard deep.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rosa has been to Rome before.",
+      "a": "Rosa has been to Rome five times.",
+      "no": {
+       "Rosa has traveled before.": "turns-it-round",
+       "Rosa would like to go to Rome.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Not all of the seats are taken.",
+      "a": "None of the seats is taken.",
+      "no": {
+       "It is not certain that all are taken.": "turns-it-round",
+       "Not all of the seats are soft.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "It does not rain every day.",
+      "a": "It never rains.",
+      "no": {
+       "It may be that it is dry some day.": "turns-it-round",
+       "It does not snow every day.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Finn need not come.",
+      "a": "Finn must not come.",
+      "no": {
+       "It is not certain that Finn must come.": "turns-it-round",
+       "Finn does not want to come.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "It is cool in the cellar.",
+      "a": "It is ice-cold in the cellar.",
+      "no": {
+       "It is not hot in the cellar.": "turns-it-round",
+       "It is dark in the cellar.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Uma has read part of the book.",
+      "a": "Uma has read the whole book.",
+      "no": {
+       "Uma has opened the book.": "turns-it-round",
+       "Uma has bought the book.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gus can swim a hundred yards.",
+      "a": "Gus can swim a mile.",
+      "no": {
+       "Gus can swim ten yards.": "turns-it-round",
+       "Gus can run a mile.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Somebody called.",
+      "a": "Your aunt called.",
+      "no": {
+       "It is possible that somebody called.": "turns-it-round",
+       "Somebody knocked.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pia is as tall as Sol, at least.",
+      "a": "Pia is taller than Sol.",
+      "no": {
+       "Pia is not much shorter than Sol.": "turns-it-round",
+       "Pia is as old as Sol.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Many birds were on the wire.",
+      "a": "Hundreds of birds were on the wire.",
+      "no": {
+       "There was a bird on the wire.": "turns-it-round",
+       "Many birds were singing.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The knot is firm enough for a bag.",
+      "a": "The knot is firm enough for a heavy crate.",
+      "no": {
+       "The knot is firm enough for a sock.": "turns-it-round",
+       "The knot is firm and pretty.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ira has seen a wolf or a dog.",
+      "a": "Ira has seen a wolf.",
+      "no": {
+       "Ira has seen an animal.": "turns-it-round",
+       "Ira has seen a wolf's track.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "At least three people know it.",
+      "a": "At least ten people know it.",
+      "no": {
+       "At least two people know it.": "turns-it-round",
+       "At most three people know it.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "At most ten people know it.",
+      "a": "At most five people know it.",
+      "no": {
+       "At most twenty people know it.": "turns-it-round",
+       "At least five people know it.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The paint will probably be dry by noon.",
+      "a": "The paint will certainly be dry by noon.",
+      "no": {
+       "The paint may be dry by noon.": "turns-it-round",
+       "The paint will be lighter by noon, if it dries.": "sees-an-order"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Lu is one of the best in the club.",
+      "a": "Lu is the best in the club.",
+      "no": {
+       "Lu belongs to the club.": "turns-it-round",
+       "Lu is one of the oldest in the club.": "sees-an-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-not-all-arise",
+   "can": "suggest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "y": "that it is not so: “not all,” “not both” ...",
+     "u": "only that the speaker does not know",
+     "s": "nothing: the word stands under “if,” “not” or in a question",
+     "t": "nothing: the speaker names the stronger thing openly"
+    },
+    "items": [
+     {
+      "t": "The teacher has corrected the whole pile: “Some of you have passed.”",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "A student has seen two of thirty tests on the desk: “Some of us have passed.”",
+      "g": "u",
+      "w": "r2",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The teacher, before the test: “If some of you pass, there will be cake.”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The teacher with the pile: “Some of you have passed. What am I saying: all of you!”",
+      "g": "t",
+      "w": "r4",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "Dad comes from the kitchen, where he has looked into the jar: “Most of the cookies are left.”",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Dad shakes the closed jar: “There are some cookies in it.”",
+      "g": "u",
+      "w": "r6",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Dad calls: “Did you eat some of the cookies?”",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Dad: “You ate some of the cookies, and by some I mean all.”",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "The cook has tasted it: “The soup is warm.” The guest wanted it hot.",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The cook holds her hand against the outside of the pot: “It is warm, at any rate.”",
+      "g": "u",
+      "w": "r10",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The guest: “I will not eat the soup if it is warm; I want it cold.”",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The cook: “The soup is warm. It is even hot, so be careful.”",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "Mom has packed the bag: “I have put in an apple or a banana for you; guess which!”",
+      "g": "y",
+      "w": "r13",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The neighbor smells something at the door: “They are baking bread or cake.”",
+      "g": "u",
+      "w": "r14",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Aunt Ina: “If you like apples or bananas, take some.”",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Mom: “You may have an apple or a banana, or both, if you like.”",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "The guard who made the rules: “You may leave your bags here.”",
+      "g": "y",
+      "w": "r17",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "A visitor who has just arrived too: “I think one may leave the bags here.”",
+      "g": "u",
+      "w": "r18",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "A visitor: “May one leave the bags here?”",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The guard: “You may leave your bags here. In fact, you must.”",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "Kim about her own week: “I practiced now and then.”",
+      "g": "y",
+      "w": "r21",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The boy next door about Kim: “She practices now and then, I hear it through the wall.”",
+      "g": "u",
+      "w": "r22",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The music teacher: “It is not true that you practiced now and then.”",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Kim: “I practiced now and then this week; to be exact, every day.”",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "The captain has counted the life vests: “We have ten of them.” Twelve are needed.",
+      "g": "y",
+      "w": "r25",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "A sailor looks through the crack into the locker: “I can see ten vests.”",
+      "g": "u",
+      "w": "r26",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The captain: “If you find ten shells, you get an ice cream.”",
+      "g": "s",
+      "w": "r27",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "The captain: “We have ten vests. No, more: there are two in the cabin.”",
+      "g": "t",
+      "w": "r28",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     },
+     {
+      "t": "Rosa has seen the whole film: “The beginning is good.”",
+      "g": "y",
+      "w": "r29",
+      "e": {
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Rosa has only seen the first ten minutes: “The beginning is good.”",
+      "g": "u",
+      "w": "r30",
+      "e": {
+       "y": "hears-not-all",
+       "s": "thinks-switched-off",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "“Tell me if the beginning is good,” says Omar.",
+      "g": "s",
+      "w": "r31",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "t": "thinks-taken-back"
+      }
+     },
+     {
+      "t": "Rosa: “The beginning is good, and the rest is just as good.”",
+      "g": "t",
+      "w": "r32",
+      "e": {
+       "y": "hears-not-all",
+       "u": "thinks-no-knowledge",
+       "s": "thinks-switched-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-a-ladder",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "some, most, all",
+      "s": "after a class trip: “Some of us got wet.”",
+      "g": "not all got wet",
+      "o": "“If some of us get wet, we will go home.”"
+     },
+     {
+      "w": "cool, cold, ice-cold",
+      "s": "at the lake: “The water is cool.”",
+      "g": "it is not ice-cold",
+      "o": "“If the water is cool, I will stay out.”"
+     },
+     {
+      "w": "like, love",
+      "s": "about a present: “I like it.”",
+      "g": "I do not love it",
+      "o": "“Do you like it?”"
+     },
+     {
+      "w": "sometimes, often, always",
+      "s": "about the bus: “It is sometimes late.”",
+      "g": "it is not always late",
+      "o": "“If it is sometimes late, take the earlier one.”"
+     },
+     {
+      "w": "or, and",
+      "s": "about dessert: “There is ice cream or cake.”",
+      "g": "not both for one person",
+      "o": "“Whoever wants ice cream or cake, raise your hand!”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the words, from weak to strong: {w}",
+   "ask": "test the ladder: if the stronger one is so, is the weaker one so as well? is it not the other way round? | take the scene: {s} | what will a listener add in thought? compare: {g} | take it back: write “In fact, ...” after it; does it sound possible? | now this sentence: {o}; does one still add it? why not? | build a ladder of your own with three words; ideas: small, may, bright, probably, hungry | write a scene in which somebody chooses the lower rung out of politeness",
+   "watch": [
+    {
+     "see": "your words are opposites, such as warm and cold",
+     "means": "they are two ladders",
+     "next": "stay on one side: warm, hot, boiling"
+    },
+    {
+     "see": "the taking back sounds wrong",
+     "means": "then it was said, not suggested",
+     "next": "try it with “not all”: “Not all got wet. In fact, all did” does not work"
+    },
+    {
+     "see": "you find nothing for the “if” sentence",
+     "means": "say both ways: “some, but not all” and “some, perhaps all”",
+     "next": "which of them would the speaker mean?"
+    },
+    {
+     "see": "somebody chooses the lower rung, and you feel fooled",
+     "means": "perhaps it was to spare you",
+     "next": "ask in a friendly way: “Good, or very good?”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "reading-the-package",
+   "can": "ads",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Up to 50% off!”",
+      "l": "at most 50",
+      "q": "“How many things cost half as much?”",
+      "f": "one pair of socks is half price; all else is 5% off"
+     },
+     {
+      "a": "“Contains real fruit”",
+      "l": "some fruit",
+      "q": "“How much of it is fruit?”",
+      "f": "2% fruit juice"
+     },
+     {
+      "a": "“Can help you to sleep better”",
+      "l": "it can; it is not said that it does",
+      "q": "“Whom did it help, and how was that tested?”",
+      "f": "in a test, 12 of 100 slept better, and 10 of 100 with a drink without the plant"
+     },
+     {
+      "a": "“Many of our customers come back”",
+      "l": "many",
+      "q": "“Many out of how many?”",
+      "f": "300 of 6,000"
+     },
+     {
+      "a": "“One of the largest zoos in the state”",
+      "l": "one of the largest",
+      "q": "“Which place, by what measure?”",
+      "f": "the seventh of nine"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an ad (made up): {a}",
+   "ask": "underline the word on the lower rung; compare: {l} | what would stand there if the stronger thing were so? | what do you take from it that they say the weaker thing? | write the question that you would ask; compare: {q} | the facts of this made-up case: {f}; was the ad true? did it mislead? | write the ad so that it is honest and still makes one curious | find a real package or poster at home and do steps 1 to 4 with it",
+   "watch": [
+    {
+     "see": "no word strikes you",
+     "means": "they are small",
+     "next": "look for: up to, can, many, one of, contains, from"
+    },
+    {
+     "see": "you call the ad a lie",
+     "means": "word for word it is true in most cases",
+     "next": "say exactly: what was said, and what does one believe?"
+    },
+    {
+     "see": "you distrust every package",
+     "means": "a weaker word can be simple caution",
+     "next": "honest makers often say how much and of what"
+    },
+    {
+     "see": "your honest ad is boring",
+     "means": "a real advantage is better than a large word",
+     "next": "what is truly good about it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where what is suggested comes from in general": "grice-conversational-implicature",
+  "an exact report of what was said": "what-is-said-grice",
+  "or and not in logic": "logic pages",
+  "whether it is a rule of language or worked out each time": "open; one line in the lesson"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/implicature/",
+  "https://plato.stanford.edu/entries/pragmatics/",
+  "https://plato.stanford.edu/entries/defaults-semantics-pragmatics/"
+ ],
+ "lines": {
+  "g1.i1": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i1.why": "If all are on, some are. The other way round it does not hold.",
+  "g1.i2": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i2.why": "All free: then most are, too.",
+  "g1.i3": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i3.why": "One who plays both plays one or the other. Liking them is something else.",
+  "g1.i4": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i4.why": "Hot soup is at least warm. Warm soup need not be hot.",
+  "g1.i5": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i5.why": "What one must do, one is also allowed to do.",
+  "g1.i6": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i6.why": "Whoever has eaten three has also eaten two.",
+  "g1.i7": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i7.why": "Always contains often.",
+  "g1.i8": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i8.why": "What is excellent is also good.",
+  "g1.i9": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i9.why": "The longer sentence contains the shorter one.",
+  "g1.i10": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i10.why": "What is certain is possible too.",
+  "g1.i11": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i11.why": "Whoever ran the whole way also ran each part of it.",
+  "g1.i12": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i12.why": "Twenty pages are at least a few.",
+  "g1.i13": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i13.why": "Whoever knows it also thinks so. One can hope without thinking so.",
+  "g1.i14": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i14.why": "Two yards at least: then one yard at least as well.",
+  "g1.i15": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i15.why": "Whoever has been there five times has been there.",
+  "g1.i16": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i16.why": "With “not” the ladder turns over: here “none” is the strongest.",
+  "g1.i17": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i17.why": "If it never rains, then surely not every day.",
+  "g1.i18": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i18.why": "If he is not allowed to come, he does not have to. Need not leaves him free.",
+  "g1.i19": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i19.why": "On the ladder of cold, ice-cold stands above cool.",
+  "g1.i20": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i20.why": "The whole contains each part.",
+  "g1.i21": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i21.why": "Whoever manages a mile manages a hundred yards on the way.",
+  "g1.i22": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i22.why": "If your aunt called, somebody did.",
+  "g1.i23": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i23.why": "Taller than: then surely at least as tall.",
+  "g1.i24": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i24.why": "Hundreds on one wire are many.",
+  "g1.i25": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i25.why": "What holds a heavy crate holds a bag as well.",
+  "g1.i26": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i26.why": "If it was a wolf, then it was a wolf or a dog. So “or” says less.",
+  "g1.i27": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i27.why": "Ten contain three. At most looks in the other direction.",
+  "g1.i28": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i28.why": "With “at most” the smaller number says more.",
+  "g1.i29": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i29.why": "May, probably, for certain: three rungs.",
+  "g1.i30": "Which sentence says more, so that the first is true whenever it is true? Tap one. Then tap the check mark.",
+  "g1.i30.why": "The best is one of the best.",
+  "g2.r1": "She knows all the results. If all had passed, she would say so.",
+  "g2.r2": "About the other twenty-eight he can say nothing.",
+  "g2.r3": "Nobody thinks that there will be no cake if all pass.",
+  "g2.r4": "She takes it back at once, and it is no contradiction.",
+  "g2.r5": "A few are gone. Otherwise he would say “all.”",
+  "g2.r6": "He hears that it is not empty. How many there are he cannot tell.",
+  "g2.r7": "Whoever has eaten all of them must answer yes as well.",
+  "g2.r8": "He names “all” himself.",
+  "g2.r9": "If it were hot, she would say so, since that is what matters to the guest.",
+  "g2.r10": "How hot it is inside, she does not know yet.",
+  "g2.r11": "Hot soup he would not eat either.",
+  "g2.r12": "“Even” goes one rung up.",
+  "g2.r13": "She knows what is in there. Were it both, she would say so.",
+  "g2.r14": "He goes by the smell. It could be both.",
+  "g2.r15": "Whoever likes both may take some as well.",
+  "g2.r16": "She adds “both” herself.",
+  "g2.r17": "So one does not have to. Otherwise he would say “must.”",
+  "g2.r18": "Perhaps one even has to. He has not read the sign.",
+  "g2.r19": "One who asks suggests nothing about having to.",
+  "g2.r20": "He goes from may to must, and nobody stumbles.",
+  "g2.r21": "She was there each day. If it had been daily, she would be proud to say so.",
+  "g2.r22": "He is not always at home. Perhaps she practices daily.",
+  "g2.r23": "She means: not at all. She does not mean: daily.",
+  "g2.r24": "The exact word comes right after it.",
+  "g2.r25": "If there were twelve, he would say twelve.",
+  "g2.r26": "There may be more behind them.",
+  "g2.r27": "With twelve shells one gets it too.",
+  "g2.r28": "He corrects the number upward.",
+  "g2.r29": "Then the rest is perhaps not so good. She could have praised the film.",
+  "g2.r30": "About the rest she knows nothing yet.",
+  "g2.r31": "He does not suggest that the end is bad.",
+  "g2.r32": "The rest she praises openly.",
+  "g2": "What will a listener take from it about the stronger thing (all, both, hot, must ...)? Tap one. Then tap the check mark.",
+  "g2.y": "that it is not so: “not all,” “not both” ...",
+  "g2.u": "only that the speaker does not know",
+  "g2.s": "nothing: the word stands under “if,” “not” or in a question",
+  "g2.t": "nothing: the speaker names the stronger thing openly"
+ }
+}

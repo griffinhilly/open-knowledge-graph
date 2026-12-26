@@ -20,16 +20,24 @@ status: validated
 # Parallel Circuits
 
 ## Core Idea
-In a parallel circuit, components are connected across the same two points, giving current multiple paths to follow. Each branch receives the full battery voltage. The total current from the battery splits among the branches, with more current flowing through lower-resistance paths. The total resistance is less than the smallest individual resistance: 1/R_total = 1/R₁ + 1/R₂ + .... If one branch breaks, the others continue working.
+In a parallel circuit the parts lie side by side, each with its own way between the same two points. Each branch gets the full voltage and draws its own current. The battery delivers the sum of them all. More branches mean less total resistance. A break in one branch leaves the others alone.
 
 ## How It's Best Learned
-Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, never a button, lithium, rechargeable, 9 volt or car battery, and never an outlet. A grown-up is beside you, builds the circuit and puts the battery in last. Each branch has its own bulb: a branch without a bulb is a short circuit and gets hot enough to burn. With two small bulbs in holders side by side, observe that each shines about as bright as one alone. The grown-up unscrews one, and the other stays lit. Take the branch currents from a free online circuit simulator or a table and add them up: an ammeter put across the battery is a short circuit.
+1. Draw a battery and two branches on paper, or build them in a free simulator on a screen.
+2. For each branch alone: amperes = volts ÷ its ohms.
+3. Add the amperes. That is what the battery delivers.
+4. Total ohms = volts ÷ all the amperes. It is smaller than the smallest branch.
+5. Play it with counters. They divide at the fork and all come home.
+6. Stuck? Ask of each branch which two points it joins.
+
+Work on paper or a screen. A real circuit is built by a grown-up, as in the lesson on simple circuits.
 
 ## Common Misconceptions
-- Total resistance in parallel is the sum of individual resistances. (This is the series rule. In parallel, 1/R_total = 1/R₁ + 1/R₂ + ..., making the total resistance less than any individual branch.)
-- Adding more branches in parallel increases total resistance. (The opposite: more branches provide more paths for current, reducing the total resistance.)
-- Each branch gets a fraction of the battery voltage. (In parallel, every branch gets the full voltage of the battery.)
-- Current is the same in every branch. (Current splits based on resistance — lower resistance branches carry more current.)
+- “More resistors mean more resistance.” Side by side they are more ways, so there is less resistance.
+- “The voltage is shared.” Each branch gets all of it, and the current divides.
+- “Current takes only the easiest way.” It takes all the ways, more of it through the easier one.
+- “Each branch gets an equal part.” Only with equal ohms.
+- “If one lamp fails, all fail.” Only in one loop.
 
 ## Questions
 
@@ -52,12 +60,25 @@ Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, neve
 ```
 
 ## Explainer
-While a series circuit has one path for current, a **parallel circuit** offers multiple paths. Picture a river that splits into several channels around an island — water flows through all channels simultaneously, and the total flow is the sum of each channel's flow. Similarly, in a parallel circuit, current from the battery splits among the branches and recombines on the other side.
+A store opens a second checkout. More people get through each minute, though the first line works as before. Branches in a circuit act like that.
 
-The defining feature of parallel circuits is that **every branch receives the full voltage** of the battery. This is because each branch connects directly between the same two points (the positive and negative terminals of the battery). It does not matter how many branches there are — each one sees the complete voltage. This is why appliances in your house all operate at the same voltage (120V in the US) despite being on different circuits — they are all connected in parallel across the power supply.
+In a **parallel circuit** the parts lie side by side. Each one has its own way, called a **branch**, between the same two points.
 
-**Current** divides among the branches based on their resistance. A branch with low resistance draws more current, while a branch with high resistance draws less. The total current from the battery equals the sum of all branch currents. If one branch draws 2 A and another draws 3 A, the battery supplies 5 A total.
+**Rule 1:** each branch gets the full voltage.
 
-The formula for **total resistance** in parallel is 1/R_total = 1/R₁ + 1/R₂ + .... This produces a total resistance that is always **less** than the smallest individual resistance. Adding more branches always decreases total resistance because you are providing more paths for current — like opening more checkout lanes at a store to reduce the overall wait. Two 100 Ω resistors in parallel give 50 Ω. Add a third, and it drops to about 33 Ω.
+**Rule 2:** the currents of the branches add up.
 
-The biggest practical advantage of parallel circuits is **independence**: if one branch fails, the others continue to work normally. This is why your house is wired in parallel — when a light bulb burns out in the kitchen, your living room TV does not go dark. Each branch is an independent path. This reliability, combined with the fact that every device gets the full voltage it needs, makes parallel the standard wiring configuration for nearly all real-world electrical systems.
+**A worked example, on paper.** A 12 V battery feeds two branches, of 4 Ω and 12 Ω.
+
+1. First branch: 12 ÷ 4 = 3 A.
+2. Second branch: 12 ÷ 12 = 1 A.
+3. The battery delivers 3 + 1 = 4 A.
+4. Total resistance: 12 ÷ 4 = 3 Ω, which is less than 4 Ω.
+
+A formula gives the same result: 1 ÷ total = 1/4 + 1/12. That is 4/12, or 1/3. So the total is 3 Ω.
+
+**Equal branches** are easy: divide the ohms of one by their number. Two branches of 100 Ω give 50 Ω together.
+
+**At home** the wiring is parallel. In the United States each lamp and outlet gets the full 120 volts. One can be off while another is on.
+
+**The danger.** Every device you add draws more current through the same wires and the same power strip. Too much makes them hot. So a heater goes straight into a wall outlet. Never plug one strip into another. If a breaker trips, a grown-up looks after it. A breaker is a switch that cuts off the power when too much current runs.

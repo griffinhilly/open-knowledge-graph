@@ -1,0 +1,191 @@
+{
+ "title": "Bringing sources into your text",
+ "intro": "You are learning to choose between quoting, paraphrasing and summing up, and to say who is speaking.",
+ "errors": {
+  "way-as-q": {
+   "means": "The source says it well, so you wanted to quote.",
+   "next": "Ask whether something would be lost if you said it in your own words."
+  },
+  "way-as-p": {
+   "means": "You wanted to use your own words, so you chose a paraphrase.",
+   "next": "Check whether it is one passage with details or the main point of a lot of text."
+  },
+  "way-as-s": {
+   "means": "It should be short, so you chose a summary.",
+   "next": "Ask whether the reader needs the single steps or numbers here."
+  },
+  "true-but-beside-the-claim": {
+   "means": "This sounds respectful, but it has nothing to do with the claim.",
+   "next": "Ask what the reader needs to know in order to trust this person on this matter."
+  },
+  "only-praise": {
+   "means": "Big words can sound like knowledge.",
+   "next": "Ask what exactly this person has done or seen. Could one check it?"
+  }
+ },
+ "tasks": {
+  "quote-paraphrase-or-sum-up": {
+   "title": "Quote, paraphrase or sum up?",
+   "about": "This checks that you can choose how to bring in a source."
+  },
+  "who-is-speaking": {
+   "title": "Who is speaking?",
+   "about": "This checks that you can introduce a speaker by what matters for the claim."
+  },
+  "bring-it-in-three-ways": {
+   "title": "Three ways in",
+   "materials": "paper and pencil",
+   "setup": "Your point:\n{p}\nA made-up source:\n{s}",
+   "say": "Write one sentence of your own that leads to the source and says who is speaking.\nA: quote at most six words that matter.\nB: tell the passage in your own words, with its details.\nC: give only the main point in half a sentence.\nRead your point with A, then with B, then with C. Choose one and write why.\nAdd a sentence that says what it does for your point.\nCheck three marks:\nThe reader knows who is speaking and why that person.\nThe quoted words are exact.\nThe last word on the matter is yours.",
+   "watch": [
+    {
+     "see": "If you quoted the whole passage.",
+     "means": "The source is doing the talking.",
+     "next": "Find the six words that you cannot replace."
+    },
+    {
+     "see": "If A, B and C seem equally good.",
+     "means": "Your point is not clear yet.",
+     "next": "Decide what the reader should take from it: wording, facts or gist."
+    },
+    {
+     "see": "If you stop after the quotation.",
+     "means": "A quotation does not explain itself.",
+     "next": "Begin the next sentence with the thing itself, or with “That shows …”"
+    },
+    {
+     "see": "If you do not know who is speaking.",
+     "means": "The reader will not know either.",
+     "next": "Look it up, or say openly that it is not known."
+    }
+   ]
+  },
+  "whose-voice-is-louder": {
+   "title": "Whose voice is louder?",
+   "materials": "{t}, and two colors",
+   "setup": "Take {t}.",
+   "say": "Underline what is yours in one color. Underline what comes from sources in the other.\nLook at each paragraph. With whose sentence does it begin, and with whose does it end?\nPut a cross where a source is named for the first time without a word on who it is.\nPut a circle where the writer’s own words could do the job of a quotation.\nMend one cross and one circle.\nWrite in one line: who carries this text?\nCheck two marks:\nAt each cross, the reader now knows why this person.\nAt each circle, nothing important was lost.",
+   "watch": [
+    {
+     "see": "If one color covers nearly everything.",
+     "means": "Either the sources talk alone, or nothing supports the writer.",
+     "next": "Add what is missing in two places."
+    },
+    {
+     "see": "If you cannot tell which color to use.",
+     "means": "The source has not been marked clearly.",
+     "next": "Mend that first."
+    },
+    {
+     "see": "If the paragraph ends with a quotation.",
+     "means": "It can, but the reader is left alone with it.",
+     "next": "Try one more sentence of your own."
+    },
+    {
+     "see": "If there are no sources in it.",
+     "means": "This text rests on the writer alone.",
+     "next": "Look for a place where a reader would ask “How do you know?”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "What suits this purpose best? Tap one. Then tap the check mark.",
+  "way.q": "the reader has to see the wording itself",
+  "way.p": "the reader needs all the details of a passage, but not its wording",
+  "way.s": "a long text is to be brought down to one or two sentences",
+  "way.q1": "One can only see the three words in the line itself.",
+  "way.p1": "Four steps are needed, but not her way of saying them.",
+  "way.s1": "Three hundred pages come down to one point.",
+  "way.q2": "All hangs on that little word.",
+  "way.p2": "The numbers matter; the wording does not.",
+  "way.s2": "The result is enough; how they went about it is not needed.",
+  "way.q3": "The changed word can be seen only in the original wording.",
+  "way.p3": "Each part is needed, in simpler words.",
+  "way.s3": "A whole plot in two sentences leaves out the details.",
+  "way.q4": "One must look at how he put it.",
+  "way.p4": "The order is a detail; the tangle can go.",
+  "way.s4": "That it took place, and about what, is enough.",
+  "way.q5": "The limping has to be heard.",
+  "way.p5": "One paragraph with all its steps, in your words.",
+  "way.s5": "A position is the main point of the book.",
+  "way.q6": "The quarrel is about these very words.",
+  "way.p6": "Three reasons are details; put them in your own way.",
+  "way.s6": "A year of newspapers has to become very short.",
+  "way.q7": "If you soften it with your own words, the proof is gone.",
+  "way.p7": "All amounts and steps are needed, in words of today.",
+  "way.s7": "One line for each book leaves room only for the main point.",
+  "way.q8": "“Usually” must be there in the original.",
+  "way.p8": "The stations count, not the style.",
+  "way.s8": "The result of twelve meetings is one point.",
+  "way.q9": "Without the slogan itself, there is no rhyme to look at.",
+  "way.p9": "It is half a page with details that matter.",
+  "way.s9": "Sixty pages become “a poor childhood.”",
+  "way.q10": "The difference lies in the words.",
+  "way.p10": "To draw it, you need each thing, but not the writer’s sentences.",
+  "way.s10": "Two hours in a sentence is a summary.",
+  "way.q11": "The careful wording is your evidence.",
+  "way.p11": "The order is taken over exactly, in your own words.",
+  "way.s11": "Only the finding is needed there.",
+  "who.i1": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i1.why": "Crossing it daily is why she can know.",
+  "who.i2": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i2.why": "The handwritten copies show the change.",
+  "who.i3": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i3.why": "Thirty years with goats count for goats.",
+  "who.i4": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i4.why": "Tax lists tell about money.",
+  "who.i5": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i5.why": "Testing glass is what the claim is about. A rank says nothing on glass.",
+  "who.i6": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i6.why": "He counted, and the claim is about a number.",
+  "who.i7": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i7.why": "She was there when it began.",
+  "who.i8": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i8.why": "Sixty recordings of this dialect are the point; other languages are not.",
+  "who.i9": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i9.why": "A lease shows where the kitchen stood.",
+  "who.i10": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i10.why": "He works with old paper; borrowing alone teaches little about it.",
+  "who.i11": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i11.why": "How far they ran in those minutes can show it.",
+  "who.i12": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i12.why": "A letter with a date can show age.",
+  "who.i13": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i13.why": "His work was with crows, one by one.",
+  "who.i14": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i14.why": "What kind of paint it is can be seen under the microscope.",
+  "who.i15": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i15.why": "He is there year after year because of his job.",
+  "who.i16": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i16.why": "One finds gaps by comparing plans.",
+  "who.i17": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i17.why": "Marks of tools show how it was dug.",
+  "who.i18": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i18.why": "She heard it where it was sung.",
+  "who.i19": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i19.why": "Winding it each Sunday, he sees how far it is off.",
+  "who.i20": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i20.why": "Comparing handwriting is her work.",
+  "who.i21": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i21.why": "Old pollen tells which plants grew there. One summer now does not.",
+  "who.i22": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i22.why": "She has looked into these very names.",
+  "who.i23": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i23.why": "Five days of measuring speak about heat.",
+  "who.i24": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i24.why": "What an ad does and does not promise is her daily work.",
+  "who.i25": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i25.why": "He tried just that, with other voices to compare.",
+  "who.i26": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i26.why": "Minutes from that time can tell how the name came about.",
+  "who.i27": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i27.why": "Measuring chairs lets him say for whom one was made.",
+  "who.i28": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i28.why": "Her notes have the times.",
+  "who.i29": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i29.why": "Whoever has made it knows what went in.",
+  "who.i30": "A source is mentioned for the first time. Which introduction helps this claim? Tap one. Then tap the check mark.",
+  "who.i30.why": "The account books show what happened to the mill."
+ }
+}

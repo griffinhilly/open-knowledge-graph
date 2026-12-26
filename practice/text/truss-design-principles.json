@@ -1,0 +1,219 @@
+{
+ "title": "Triangles that hold",
+ "intro": "You are learning why trusses are built of triangles, and which bars are pulled or pressed.",
+ "errors": {
+  "any-shape-is-stiff": {
+   "means": "You may take any frame to be stiff.",
+   "next": "With pins at the corners, only triangles hold. Push one corner in your mind."
+  },
+  "miscounts": {
+   "means": "You may have counted joints or bars wrongly.",
+   "next": "A shared bar counts once. Number the joints."
+  },
+  "swaps-pull-and-push": {
+   "means": "You may have mixed up pulled and pressed bars.",
+   "next": "Take the bar out in your mind. Do its ends move apart or together?"
+  },
+  "loads-between-joints": {
+   "means": "You may be hanging loads on the middle of a bar.",
+   "next": "Then the bar bends. Find the nearest joint."
+  },
+  "more-bars-always-help": {
+   "means": "You may be adding bars without need.",
+   "next": "Extra bars weigh and cost. Ask if it leans without this one."
+  },
+  "flat-is-as-good": {
+   "means": "You may think a lower truss is as good.",
+   "next": "A low truss has larger forces. Compare height with length."
+  },
+  "tell-as-leans": {
+   "means": "A large frame can look as if it leans.",
+   "next": "Look for a shape with four or more sides and no diagonal."
+  },
+  "tell-as-just-stiff": {
+   "means": "A frame with diagonals can look just right.",
+   "next": "Count 2 × joints − 3. Ask if there are fewer bars or more."
+  },
+  "tell-as-extra": {
+   "means": "A frame with many bars can seem to have spares.",
+   "next": "Ask if it would lean without one of them."
+  }
+ },
+ "tasks": {
+  "bars-joints-forces": {
+   "title": "Bars, joints and forces",
+   "about": "This checks that you can count bars and joints and judge the forces in a truss."
+  },
+  "lean-stiff-or-extra": {
+   "title": "Lean, stiff or extra?",
+   "about": "This checks that you can tell whether a frame leans, is just stiff or has spare bars."
+  },
+  "frames-of-straws": {
+   "title": "Frames of straws",
+   "materials": "12 paper straws cut to 10 cm, a few longer ones, thin string, blunt scissors, tape and paper.",
+   "setup": "Run string through three straws and tie it: a triangle. Make a second frame in the same way: {n}. Lay both flat.",
+   "say": "1. Push one corner of each gently. Which leans?\n2. How many bars does the second frame need? Use 2 × joints − 3.\n3. Cut and tie in diagonals until it is stiff.\n4. Take one away. Does it lean?\n5. Compare:\n{a}.",
+   "watch": [
+    {
+     "see": "If even the triangle wobbles:",
+     "means": "The string at the corners is loose.",
+     "next": "Tie it tighter, since a real joint has a snug pin."
+    },
+    {
+     "see": "If it is stiff on the table but folds upward:",
+     "means": "A flat truss is stiff only in its plane.",
+     "next": "Remember that a real bridge has two trusses, joined by cross bars."
+    },
+    {
+     "see": "If you add a diagonal where there is one already:",
+     "means": "The other square still leans.",
+     "next": "Look for a shape with four sides."
+    }
+   ],
+   "safety": "Use small frames on the table, pushed with one finger, and load nothing. Never put string around a neck, and put it away after.",
+   "values": {
+    "a square: 5 bars needed, so one diagonal, about 14 cm long": "A square needs 5 bars, so one diagonal, about 14 cm long",
+    "5 joints: 7 bars, so two diagonals from one corner, about 16 cm each": "5 joints need 7 bars, so two diagonals from one corner, about 16 cm each",
+    "6 joints: 9 bars, so three diagonals from one corner: two of about 17 cm, one of 20 cm (tape two straws together)": "6 joints need 9 bars, so three diagonals from one corner: two of about 17 cm and one of 20 cm. Tape two straws together for it",
+    "two squares side by side that share one straw, 7 straws in all": "two squares side by side that share one straw, 7 straws in all",
+    "6 joints: 9 bars, so one diagonal in each square": "6 joints need 9 bars, so one diagonal in each square",
+    "three triangles in a row, each sharing a straw with the next, 7 straws in all": "three triangles in a row, each sharing a straw with the next, 7 straws in all",
+    "5 joints, 7 bars: stiff from the start": "With 5 joints and 7 bars, it is stiff from the start"
+   }
+  },
+  "better-truss": {
+   "title": "A better truss",
+   "materials": "Squared paper, a ruler and two colored pencils.",
+   "setup": "Draw this truss, {t}. Mark the supports and the load.",
+   "say": "1. Count joints and bars. Does it lean?\n2. Color pulled bars one way, pressed bars the other. Test: without the bar, would its joints move apart or together?\n3. Change one thing to make it better.\n4. Compare:\n{a}.\n5. What does your change cost?",
+   "watch": [
+    {
+     "see": "If you cannot tell pulled from pressed:",
+     "means": "Think the bar away.",
+     "next": "If its joints drift apart it was pulled, if together it was pressed."
+    },
+    {
+     "see": "If you add many bars:",
+     "means": "Weight and joints cost.",
+     "next": "Ask which one you would miss."
+    },
+    {
+     "see": "If you hang the load between two joints:",
+     "means": "The bar bends.",
+     "next": "Move the load or add a joint."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "a flat rectangle, 2 squares long, no diagonals, load in the middle of the lower side": "a flat rectangle, 2 squares long, with no diagonals and a load in the middle of the lower side",
+    "it leans; one diagonal in each square, from the top corners at the ends down to the middle: those are pulled": "It leans. Put one diagonal in each square, from the top end corners down to the middle. Those are pulled",
+    "it is very low, so the forces are large; make it higher": "It is very low, so the forces are large. Make it higher",
+    "the lamp bends the bar; hang a bar from the top joint down to it: it is pulled": "The lamp bends the bar. Hang a bar from the top joint down to it, and it is pulled",
+    "stiff with one bar more than needed; one diagonal can go, unless wind comes from both sides and the diagonals are cables": "It is stiff with one bar more than needed. One diagonal can go, unless wind comes from both sides and the diagonals are cables",
+    "bottom bars pulled, the two top bars pressed: they may need to be thicker": "The bottom bars are pulled and the two top bars pressed, so these may need to be thicker"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many bars does it need to be just stiff? Tap one. Then tap the check mark.",
+  "num.i1.why": "A flat frame needs 2 × 4 − 3 = 5 bars.",
+  "num.i2": "How many bars does it need to be just stiff? Tap one. Then tap the check mark.",
+  "num.i2.why": "2 × 6 − 3 = 9 bars.",
+  "num.i3": "How many bars does it need to be just stiff? Tap one. Then tap the check mark.",
+  "num.i3.why": "2 × 7 − 3 = 11 bars.",
+  "num.i4": "How many bars does it need to be just stiff? Tap one. Then tap the check mark.",
+  "num.i4.why": "2 × 10 − 3 = 17 bars.",
+  "num.i5": "How many joints does it have? Tap one. Then tap the check mark.",
+  "num.i5.why": "Turn the rule round: (13 + 3) ÷ 2 = 8 joints.",
+  "num.i6": "How many bars are there? Tap one. Then tap the check mark.",
+  "num.i6.why": "The first takes 3 bars, and each further one adds 2.",
+  "num.i7": "How many joints are there? Tap one. Then tap the check mark.",
+  "num.i7.why": "The first takes 3 joints, and each further one adds 1.",
+  "num.i8": "How many bars must be added at least? Tap one. Then tap the check mark.",
+  "num.i8.why": "One diagonal makes two triangles.",
+  "num.i9": "How many bars must be added at least? Tap one. Then tap the check mark.",
+  "num.i9.why": "Six joints need 9 bars, and the ring has 6.",
+  "num.i10": "How many diagonals does it need at least? Tap one. Then tap the check mark.",
+  "num.i10.why": "Each of the 4 squares needs one diagonal.",
+  "num.i11": "What is the bottom bar? Tap one. Then tap the check mark.",
+  "num.i11.why": "The feet want to slide apart, so the bar holds them.",
+  "num.i12": "What are the two slanted bars? Tap one. Then tap the check mark.",
+  "num.i12.why": "The two slanted bars hold the load up from below.",
+  "num.i13": "What does each support carry? Tap one. Then tap the check mark.",
+  "num.i13.why": "A load on top is shared half and half.",
+  "num.i14": "What force is in each slanted bar? Tap one. Then tap the check mark.",
+  "num.i14.why": "300 N up for 3 m of rise is 100 N per meter: 5 × 100.",
+  "num.i15": "What force is in the bottom bar? Tap one. Then tap the check mark.",
+  "num.i15.why": "Across it is 100 N for each meter: 4 × 100.",
+  "num.i16": "What happens to the pull in the bottom bar? Tap one. Then tap the check mark.",
+  "num.i16.why": "With half the height, the pull is twice as large.",
+  "num.i17": "What are the bars along the bottom? Tap one. Then tap the check mark.",
+  "num.i17.why": "Like the lower face of a beam, the bottom gets longer.",
+  "num.i18": "What are the bars along the top? Tap one. Then tap the check mark.",
+  "num.i18.why": "Like the upper face of a beam, the top gets shorter.",
+  "num.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i19.why": "Loads belong on the joints, since a load there bends the bar.",
+  "num.i20": "Which force can it take? Tap one. Then tap the check mark.",
+  "num.i20.why": "A cable takes a pull but goes slack when pushed.",
+  "num.i21": "Which diagonals can be thinner? Tap one. Then tap the check mark.",
+  "num.i21.why": "Long pressed bars can bow out, but pulled ones cannot.",
+  "num.i22": "May it be taken out? Tap one. Then tap the check mark.",
+  "num.i22.why": "Wind or a load elsewhere may need that bar.",
+  "num.i23": "What does it do? Tap one. Then tap the check mark.",
+  "num.i23.why": "Five joints need 7 bars, and this frame has 6.",
+  "num.i24": "Is it stiff? Tap one. Then tap the check mark.",
+  "num.i24.why": "The count is right, but the bars sit in the wrong place.",
+  "num.i25": "What do the top and bottom bars feel? Tap one. Then tap the check mark.",
+  "num.i25.why": "Height works like a lever arm, so twice the height halves the force.",
+  "num.i26": "Think of the middle of a beam. Tap one. Then tap the check mark.",
+  "num.i26.why": "The middle of a beam does little work, so little steel sits there.",
+  "num.i27": "What is one more gain? Tap one. Then tap the check mark.",
+  "num.i27.why": "A solid wall would catch far more wind.",
+  "num.i28": "What does this tell? Tap one. Then tap the check mark.",
+  "num.i28.why": "All forces pass through the joints.",
+  "num.i29": "What does the small bar do? Tap one. Then tap the check mark.",
+  "num.i29.why": "It halves the free length, so buckling is far harder.",
+  "num.i30": "What do you know at once? Tap one. Then tap the check mark.",
+  "num.i30.why": "2 × 9 − 3 = 15, and it has only 14.",
+  "fr": "Flat frames of straight bars, pinned at the ends. Bars that cross are not joined. What is true? Tap one. Then tap the check mark.",
+  "fr.l": "some part of it is not held by a triangle",
+  "fr.j": "stiff, and no bar could be left out",
+  "fr.x": "stiff, and at least one bar could be left out",
+  "fr.r1": "4 joints need 5 bars, and it has 4.",
+  "fr.r2": "5 joints need 7 bars, and it has 5.",
+  "fr.r3": "6 joints need 9 bars, and it has 7.",
+  "fr.r4": "The square without a diagonal can lean.",
+  "fr.r5": "The two triangles can turn about that corner.",
+  "fr.r6": "The square can lean.",
+  "fr.r7": "A square is left inside.",
+  "fr.r8": "The middle square can lean.",
+  "fr.r9": "The length does not matter, since four bars can lean.",
+  "fr.r10": "8 joints need 13 bars, and it has 10.",
+  "fr.r11": "3 joints need 3 bars.",
+  "fr.r12": "4 joints need 5 bars, and it has 5.",
+  "fr.r13": "4 joints need 5 bars, and it has 5.",
+  "fr.r14": "5 joints need 7 bars, and it has 7.",
+  "fr.r15": "It is three triangles, with none to spare.",
+  "fr.r16": "It is four triangles with 9 bars, none to spare.",
+  "fr.r17": "6 joints need 9 bars, and it has 9.",
+  "fr.r18": "They share a side, so 4 joints and 5 bars.",
+  "fr.r19": "8 joints need 13 bars, and it has 13.",
+  "fr.r20": "8 joints need 13 bars, and it has 13.",
+  "fr.r21": "One diagonal would do.",
+  "fr.r22": "4 joints need only 5 bars, and it has 6.",
+  "fr.r23": "5 joints need 7 bars, and it has 8.",
+  "fr.r24": "5 joints need 7 bars, and it has 10.",
+  "fr.r25": "6 joints need 9 bars, and it has 11.",
+  "fr.r26": "6 joints need 9 bars, and it has 15.",
+  "fr.r27": "6 joints need 9 bars, and it has 10.",
+  "fr.r28": "That is a square with both diagonals.",
+  "fr.r29": "8 joints need 13 bars, and it has 14.",
+  "fr.r30": "5 joints need 7 bars, and it has 8."
+ },
+ "words": {
+  "pulled, so they get longer": "pulled, so they lengthen",
+  "pressed, so they get shorter": "pressed, so they shorten",
+  "Little steel sits where little is needed": "Little steel goes where little helps",
+  "It keeps the long one from bowing out": "It stops the long one bowing out"
+ }
+}

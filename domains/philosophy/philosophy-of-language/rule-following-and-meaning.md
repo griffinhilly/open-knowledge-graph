@@ -20,61 +20,82 @@ status: validated
 # Rule-Following and Meaning Constitution
 
 ## Core Idea
-Wittgenstein and Kripke raised the problem: what makes a rule-following interpretation correct? If following a rule requires interpretation, which itself requires rules, how do we break the regress? The answer lies in shared practices and forms of life rather than in private, mental rules—a conclusion with radical implications for semantics and normativity of meaning.
+Take 2, 4, 6, 8. You may well go on with 10. But another rule fits the start as well and goes on with 12. So what settles which of the two rules you followed? Ludwig Wittgenstein asked this, and Saul Kripke made it sharper with a strange rule called quus. One answer is that what counts as right shows in a practice people share.
 
 ## How It's Best Learned
-Begin with simple cases: what makes 125 the correct continuation of the sequence 2, 4, 6, 8... vs. some other number? Explore the regress: any interpretation of the rule seems to require further interpretation. Study Kripke's skeptical argument that there is no fact about what is correct, then examine responses: community responses, normative capacities, or appeal to facts about rules. Reflect on how this connects to linguistic normativity.
+1. Write down 2, 4, 6, 8 and three rules that fit these numbers but go on differently.
+2. Check each rule with places 1, 2, 3 and 4.
+3. Work with quus: if both numbers are below 57, add them. Otherwise the answer is 5.
+4. Work out 20 quus 30 and 68 quus 57. You should get 50 and 5.
+5. Suppose you never added numbers above 56. What shows that you always meant plus?
+6. Write your best answer, and then an objection to it.
+
+Stuck? Look for a rule with “from there on” in it: “Always 2 more, and from 8 on always 4 more.”
 
 ## Common Misconceptions
-- Thinking the problem is that rules are ambiguous; the issue is deeper—interpretation requires rules.
-- Assuming the communitarian response eliminates normativity; community practices are still normative.
-- Confusing rule-following with explicit rule-statement; most rule-following is implicit.
+- “The strange rules are wrong.” They are other rules. For the start they are just as good.
+- “It is only about unclear words.” However exactly you explain a rule, the explanation must be understood too.
+- “Kripke says that 68 + 57 could be 5.” No. He asks what shows that somebody meant plus.
+- “Whoever thinks they follow a rule follows it.” One can be wrong. The row 4, 7, 10, 12 is not “always plus three.”
+- “If only the group counts, there is no right and wrong.” On this view there is. It shows in what those who know the practice accept and correct.
 
 ## Questions
 
 ```yaml
-- question: "A person has correctly solved every addition problem they've ever encountered. Asked for 68 + 57, they answer 5. According to Kripke's skeptical argument, what does their long history of correct answers demonstrate?"
+- question: "Somebody has always added rightly, but only numbers below 57. Asked for 68 + 57, they say 5. What does Kripke want to show with this?"
   type: multiple-choice
   options:
-    - "That they have always genuinely understood addition, and answering 5 is simply an isolated computational error"
-    - "That all their past correct performances are consistent with infinitely many deviant rules — including 'quus' — that agree with ordinary addition for all previously computed cases but give different outputs for new ones"
-    - "That they were using a different operation the whole time and never actually understood standard addition"
-    - "That community standards for mathematical correctness are inherently unstable and subject to revision"
+    - "They have been bad at adding from the very start."
+    - "Their earlier sums fit another rule just as well."
+    - "68 + 57 has no answer that is really right."
+    - "Everybody should work with small numbers only."
   answer: 1
-  explanation: "Kripke's point is not that the person made an error, but that no fact about their past behavior uniquely determines which rule they were following. The 'quus' function agrees with addition for all cases computed before some threshold but outputs 5 for inputs above that threshold. Since 68+57 was never computed before, the past performance history is equally consistent with following addition or following quus. This is not skepticism about the correct answer (125) — it is a challenge about what fact makes 125 the answer they *meant*."
+  explanation: "Up to there, plus and quus give the same. So the earlier sums alone do not show which rule was meant. That 68 + 57 = 125 is not in question."
 
-- question: "Why does appealing to a mental rule or an introspective report of one's intentions fail to resolve the rule-following regress?"
+- question: "“I had the rule in my head!” Why does this not yet settle the matter, for Kripke?"
   type: multiple-choice
   options:
-    - "Because Wittgenstein argued that mental states are philosophical fictions with no genuine existence"
-    - "Because introspective access to the mind is unreliable and prone to motivated self-deception"
-    - "Because any introspective report of a rule is itself a piece of behavior subject to the same skeptical challenge — interpreting that report requires further rules, regenerating the infinite regress"
-    - "Because only community consensus, not individual mental states, can ground facts about mathematical operations"
+    - "Because people seldom tell the truth about what they think."
+    - "Because nobody has ever had a thought about adding."
+    - "Because the words in one’s head can be meant in two ways too."
+    - "Because after a while nobody remembers what they had in mind."
   answer: 2
-  explanation: "The regress problem is structural. If you try to fix meaning by citing a mental rule ('I had addition in mind'), the skeptic applies the same challenge to that mental state: what makes your mental representation mean addition rather than quaddition? Any attempt to interpret a rule requires a further rule for doing the interpreting, which itself requires a further rule, and so on. Wittgenstein's diagnosis is that meaning cannot *consist* in any interpretation. What stops the regress is not a bedrock interpretation but unreflective participation in a shared practice."
+  explanation: "He does not call anybody a liar and does not speak of bad memory. The words “always add” would have to be understood in the usual way. So the same question comes back."
 
-- question: "Kripke's skeptical argument is fundamentally about the ambiguity of rules — that words and symbols are often unclear and can be interpreted in multiple plausible ways."
+- question: "Kripke’s question is only about words that have two meanings."
   type: true-false
   answer: false
-  explanation: "The problem is deeper than ambiguity. Ambiguity implies a rule could mean one of a few plausible things. The rule-following problem applies even to perfectly clear, unambiguous rules: no matter how precisely '+' is defined, any finite record of past applications is logically consistent with infinitely many deviant rules that agree on all past cases but diverge on new ones. The challenge is not to remove unclarity but to explain what *fact* — about behavior, mental states, or physical constitution — makes any particular rule the one that was meant."
+  explanation: "It comes up also for a rule that seems quite clear. Whatever you have done so far fits endlessly many rules."
 
-- question: "According to Wittgenstein, what stops the rule-following regress is not a final self-interpreting bedrock interpretation, but brute participation in shared practices and forms of life."
+- question: "For Wittgenstein, explaining a rule comes to an end at some point, and then one simply goes on as one has learned to."
   type: true-false
   answer: true
-  explanation: "Wittgenstein's key move is to show that demanding a foundational interpretation generates an infinite regress and must therefore be abandoned. There is no interpretation that interprets itself. What actually grounds rule-following is something non-interpretive: trained capacities, natural responses, and shared participation in practices that are already in place. When someone 'just sees' that 125 is the right answer, this reflects mastery of an embodied practice, not the application of a private mental rule."
+  explanation: "Each explanation could itself be misunderstood. In fact this seldom troubles us, since we have been trained to go on in the same way."
 
-- question: "What does Kripke's 'quus/quaddition' thought experiment show about the relationship between past behavior and the meaning of a rule? Why is this result philosophically troubling?"
+- question: "What is quus, and what does it show?"
   type: short-answer
-  answer: "The quus thought experiment shows that no finite record of past behavior uniquely determines which rule was being followed. 'Quus' is defined to agree with addition for all previously computed cases but to give a different answer for new inputs. Since any history of computation is finite, it is always consistent with some deviant rule. This means past behavior alone cannot constitute the fact that someone meant addition rather than quaddition — there is no behavioral fact that fixes meaning."
-  explanation: "The deeper implication is that the traditional picture of meaning — where a symbol is tied to a rule by some inner mental act — cannot be sustained. The skeptical argument rules out mental facts, behavioral facts, and dispositional facts as candidates for what constitutes meaning. Wittgenstein's response is not to find a better candidate fact but to reconceive where normativity lives: not in any single person's mind or history, but in shared practices and forms of life that we are trained into and participate in without further justification."
+  answer: "Quus gives the same as plus when both numbers are below 57. Otherwise it gives 5. If somebody has only added smaller numbers so far, their sums fit both rules. So past sums alone do not show which rule they meant."
+  explanation: "The strange thing is this: we are quite sure that we mean plus, and still find it hard to say what makes it so. Some look for the answer in a shared practice, others in the person."
 ```
 
 ## Explainer
 
-From language games and the private language argument, you know that Wittgenstein rejects the picture of meaning as a private inner item—a mental image or rule that "hooks onto" reality independently of public practice. Meaning is constituted in use, within shared forms of life. The rule-following problem sharpens this into a precise philosophical challenge: what is it, exactly, that makes any particular response the *correct* one when following a rule? This question doesn't just concern unusual cases—it threatens to destabilize the very notion of correctness in any domain, including mathematics and logic.
+Take the row 2, 4, 6, 8. Your friend goes on with 10, 12, 14. Somebody else writes 12, 16, 20 and says, “My rule is always 2 more, and from 8 on always 4 more.”
 
-Start with the simplest case. Someone has been doing addition problems and has always produced the right answers. Now you ask them: what is 68 + 57? The expected answer is 125. But Kripke's **skeptical hypothesis** (drawing on Wittgenstein) raises this challenge: nothing in their past behavior or their past mental states fixes that they were following the rule "add" rather than some deviant rule—call it "quus"—that agrees with addition for all previously computed cases but gives a different answer for new ones. "Quus" might say: for numbers below 57, compute the sum normally; for numbers 57 or above, the answer is always 5. Since 68 + 57 was never computed before, both "add" and "quus" are consistent with all past behavior. What fact about the person determines that they meant *addition* and not *quaddition*? This is not a practical worry—the challenge is that *no* fact seems to determine it.
+You cannot say that this rule does not fit the start. Four numbers fit endlessly many rules. So do four hundred.
 
-The regress makes the problem even sharper. One might say: the person has a rule in mind—they can introspect and report what rule they were following. But any such introspective report is itself a piece of behavior requiring interpretation. The rule for interpreting that report is itself subject to the same skeptical challenge. If you try to fix meaning by appeal to an explicit interpretation, the interpretation itself needs a rule, and so on. Wittgenstein's diagnosis is that **meaning cannot consist in any interpretation**, because interpretation always presupposes a background of practices that are already in place. What stops the regress is not a final, bedrock interpretation, but brute participation in a shared practice.
+In 1982 Saul Kripke wrote a book about the philosopher Ludwig Wittgenstein. In it he made up an example, a rule called quus. If both numbers are below 57, add as usual. Otherwise the answer is 5.
 
-The **community response**—associated with Kripke's reading of Wittgenstein—is that what makes "125" the correct answer is not any private mental fact but the fact that the person's response agrees with how the community responds. Correct use just is what the community calls correct. This response is controversial: many argue it eliminates normativity rather than explaining it, because community agreement is itself just another pattern of behavior, equally subject to deviant interpretation. A more robustly Wittgensteinian reply emphasizes **forms of life**: rule-following bottoms out in our natural responses, trained capacities, and embodied practices. There is nothing *more* that constitutes following the rule of addition than being trained into a shared practice and responding naturally as other practitioners do. This isn't a reduction of normativity to mere description—it's the claim that normativity only makes sense from inside a practice, not from a God's-eye view outside all practices.
+So 20 quus 30 is 50, just like plus. But 68 quus 57 is 5, while 68 + 57 is 125.
+
+Now suppose that so far you have added only numbers below 57. Somebody says, “Perhaps you always meant quus.” You laugh. But what do you answer?
+
+“My sums!” They fit both rules. “I was thinking: always add!” But by “add” you could have meant quus.
+
+So what makes it so? That is the question. Nobody doubts that 68 + 57 = 125.
+
+One answer is close to Wittgenstein. Explaining ends somewhere. We were trained, we go on in the same way, and we correct each other. Right and wrong have their place in this shared practice.
+
+Another answer says that something in the person must settle it. It may be an ability or a meaning, even if it is hard to describe. The debate goes on.
+
+To think that you follow a rule is not the same as following it. Someone who writes 4, 7, 10, 12 and says “always plus three” is wrong, and others can show it.

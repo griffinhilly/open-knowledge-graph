@@ -1,0 +1,889 @@
+{
+ "topic": "classification-and-division-writing",
+ "learner": "self",
+ "understand": {
+  "two": "division takes one thing apart (a play: acts, scenes); classification sorts many things into groups (plays: comedies, tragedies and so on)",
+  "one": "one principle: all groups answer the same question, such as how many people play, or what it is made of",
+  "over": "if a thing fits two groups, look at the questions behind the groups: often there are two",
+  "gap": "if a thing fits no group, a group is missing, or you need “others,” or you say plainly what you leave out",
+  "why": "a sorting serves somebody: the same twenty books are sorted by size for the shelf and by age for the readers",
+  "claim": "the text needs a point: “There are three kinds of waiting, and only one of them is lost time”",
+  "people": "groups of people need care: sort what people do in one situation, not what they are; nobody is only one thing",
+  "word": "“criterion” and “basis” are other school words for principle"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "finds mixed principles and gaps in a set of groups"
+  },
+  "principle": {
+   "claim": "transfer",
+   "does": "names the question behind a sorting, places a hard case, picks the sorting for a purpose"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "sorts the same things by two principles for two readers"
+  },
+  "essay": {
+   "claim": "produce",
+   "does": "writes a short classification with a point"
+  }
+ },
+ "errors": {
+  "overlooks-the-second-question": {
+   "looks": "takes the groups for sound",
+   "suggests": "each group is fine by itself",
+   "next": "Give each group its question: how, where, who, when. Is it always the same one?"
+  },
+  "sees-a-mix-where-there-is-one-question": {
+   "looks": "takes it for a mix of principles",
+   "suggests": "the groups look very different",
+   "next": "Find one question that all of them answer."
+  },
+  "sees-a-gap-where-all-have-a-place": {
+   "looks": "takes it for incomplete",
+   "suggests": "you thought of a rare case",
+   "next": "Try your case on each group: does it really fit none?"
+  },
+  "uses-another-question": {
+   "looks": "sorts by another question than the one asked",
+   "suggests": "it is a true fact about the thing",
+   "next": "Say the question of the sorting aloud, then answer only that one."
+  },
+  "names-but-does-not-sort": {
+   "looks": "gives a list, a fact or an opinion instead of the point",
+   "suggests": "it belongs to the subject",
+   "next": "Ask what the reader gains from these groups."
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-these-groups-hold",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "groups",
+    "groups": {
+     "o": "Sound: one question, and each thing has one place",
+     "m": "Mixed: the groups answer different questions",
+     "g": "A gap: one question, but some things have no place"
+    },
+    "items": [
+     {
+      "t": "Letters: with a stamp, without a stamp.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Letters: long ones, sad ones, ones from abroad.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Letters by weight: under one ounce, over two ounces.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Games: board games, games for two, noisy games.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Games: those with a winner, those without one.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Games: for two, for three, for four.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Days by weather: sunny days, rainy days.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Days: school days, days without school.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Days: rainy days, Mondays, days when Grandpa visits.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Animals by legs: none, two, four, more than four, any other number.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Animals: with two legs, with four legs.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Animals: pets, birds, animals that sleep in winter.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Shoes: winter shoes, leather shoes, my sister’s shoes.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Shoes: for winter, for summer.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Shoes: those that close with laces, those that close in another way, those that do not close at all.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Tickets by age: under 6 years, 7 to 17 years, 18 and over.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Tickets by age: under 6 years, 6 to 17 years, 18 and over.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Tickets: child, adult, online, weekend.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Trees in the yard: those that lose all their leaves in fall, those that do not.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Trees: tall trees, fruit trees, trees by the river.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Trees by height: under 10 feet, over 30 feet.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Songs: old songs, songs for dancing, songs with one singer.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Songs by length: two minutes, three minutes, four minutes.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Songs: with words, without words.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Rooms: for sleeping, for cooking.",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Rooms: warm rooms, rooms upstairs, rooms with a piano.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Rooms: with a window, without a window.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Players by minutes on the field: none, up to half the game, more than half.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Players by minutes on the field: the whole game, none.",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     },
+     {
+      "t": "Players: goalkeepers, new players, players from other towns.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Messages: those that ask for an answer, those that do not.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "m": "sees-a-mix-where-there-is-one-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Messages: urgent ones, ones from friends, ones with a picture.",
+      "g": "m",
+      "w": "m11",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "g": "sees-a-gap-where-all-have-a-place"
+      }
+     },
+     {
+      "t": "Messages: sent in the morning, sent at night.",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "o": "overlooks-the-second-question",
+       "m": "sees-a-mix-where-there-is-one-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-principle",
+   "can": "principle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "principle",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Vegetables: roots, stems, leaves, fruits (as a plant scientist uses the word).",
+      "a": "which part of the plant we eat",
+      "no": {
+       "how the plant part tastes when it has been cooked": "uses-another-question",
+       "that vegetables are good to eat": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Travelers: with a suitcase, with a backpack, with nothing.",
+      "a": "what they have with them for the trip",
+      "no": {
+       "where they are going and how long they will stay": "uses-another-question",
+       "that travelers need things": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sorting of books: read once, read often, never read to the end.",
+      "a": "The sorting needs a group for books not yet begun.",
+      "no": {
+       "The book goes to “read once,” because it is a new one.": "uses-another-question",
+       "The book should be read as soon as possible.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Groups by cooking: boiled, baked, fried, raw. Where does a cold potato salad go, if the potatoes were boiled?",
+      "a": "boiled, because that is how the potatoes were cooked",
+      "no": {
+       "raw, because it is eaten cold": "uses-another-question",
+       "none, because a salad is a dish of its own": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“A sentence has a subject and a predicate.”",
+      "a": "division: one sentence is taken into its parts",
+      "no": {
+       "classification: two kinds of sentences are named": "uses-another-question",
+       "neither of them: it is a rule of good style": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Bridges are beam bridges, arch bridges, suspension bridges and some others.”",
+      "a": "classification: many bridges are put into kinds",
+      "no": {
+       "division: one bridge is taken into its parts": "uses-another-question",
+       "neither: it says how bridges are built one after another": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You sort the club’s tools for people who have never used one.",
+      "a": "what each tool is for: cutting, joining, measuring",
+      "no": {
+       "where each tool was bought, and in which year": "uses-another-question",
+       "that there are a great many tools in the club": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You sort the club’s tools for the person who pays for lost ones.",
+      "a": "what each one costs to replace",
+      "no": {
+       "what each one is for: cutting, joining, measuring": "uses-another-question",
+       "that the tools should be looked after well": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“There are three kinds of teachers at our school.”",
+      "a": "a point: what do the three kinds show us?",
+      "no": {
+       "a fourth and a fifth kind, so that nobody is left out": "uses-another-question",
+       "the names of the teachers, one after another": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kinds of waiting: at the bus stop, for exam results, for a guest you love.",
+      "a": "The longest wait is not always the one with the most minutes.",
+      "no": {
+       "Everybody has to wait at some time in their life for something.": "names-but-does-not-sort",
+       "A bus stop is a place, exam results are on paper.": "uses-another-question"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Division of a school play: scenery, lights, costumes, the actor who plays the king.",
+      "a": "the actor who plays the king, for he is one person",
+      "no": {
+       "the lights, because they are not solid things": "uses-another-question",
+       "none, because all of it is needed for a play": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Groups of friends in an essay: “true friends, school friends, online friends.”",
+      "a": "A school friend can be a true friend, too.",
+      "no": {
+       "Three groups are too few for so many friends.": "uses-another-question",
+       "Friends are more important than school is.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Groups of friends: “friends I meet at school, friends I meet elsewhere, friends I have only met online.”",
+      "a": "where we meet each of these friends",
+      "no": {
+       "how much we trust each other after some years": "uses-another-question",
+       "that friends can be found everywhere": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A shop sorts its films: “funny, sad, short.”",
+      "a": "funny, sad, exciting, calm",
+      "no": {
+       "funny, sad, short, long, old": "uses-another-question",
+       "funny, sad, short, and more films than before": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A division of a day: morning, noon, afternoon, homework, night.",
+      "a": "homework, since it is no time of day",
+      "no": {
+       "noon, since it is so short": "uses-another-question",
+       "night, since most people sleep through it": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The groups are: “under 10 dollars, 10 to 20 dollars, over 20 dollars.” An object costs exactly 20.",
+      "a": "10 to 20 dollars, for the 20 is named there",
+      "no": {
+       "over 20 dollars, because 20 is a lot": "uses-another-question",
+       "between two groups, so that it has to be left out": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You divide a bicycle for somebody who wants to repair one.",
+      "a": "frame, wheels, brakes, drive, lights",
+      "no": {
+       "metal parts, rubber parts, parts that shine": "uses-another-question",
+       "fast bicycles, slow bicycles, bicycles for children": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A text says: “Some people sort waste, some do not, and some have a garden.”",
+      "a": "The garden belongs to another question.",
+      "no": {
+       "There must be more than three groups of people.": "uses-another-question",
+       "The text should say that sorting waste is right.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Your classification of clouds has nine kinds. The reader only wants to know whether to take an umbrella.",
+      "a": "two groups: likely to bring rain, not likely",
+      "no": {
+       "nine kinds, since all nine of them are real": "uses-another-question",
+       "a page about the beauty of clouds and the sky": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You sort noises in your house into “loud” and “quiet.” Two readers sort the kettle differently.",
+      "a": "say where the line is, such as: louder than talking",
+      "no": {
+       "add a group for noises that come out of the kitchen": "uses-another-question",
+       "tell the readers to listen better the next time": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A list: “sparrows, eagles, ducks, owls.” You want two groups of two.",
+      "a": "catches animals with its claws, or does not",
+      "no": {
+       "can fly or cannot fly at all": "uses-another-question",
+       "is a bird that many people like": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The three kinds of questions pupils ask: the ones they need, the ones they want, the ones that make the class laugh.”",
+      "a": "Yes, a question can be needed and funny, so the writer must choose a main reason.",
+      "no": {
+       "No, because the writer has made exactly three groups for them, and three is enough.": "uses-another-question",
+       "It does not matter, since the text wants to be amusing and not correct.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A museum sorts its things by the year they were made. A visitor wants to see everything from the sea.",
+      "a": "The sorting is sound, but it does not serve this visitor.",
+      "no": {
+       "The sorting is wrong, and the museum has to redo it.": "uses-another-question",
+       "The visitor should be interested in years instead.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In your essay on apologies you name “quick, honest, written.”",
+      "a": "Think of one apology that is quick, honest and written.",
+      "no": {
+       "Think of a fourth kind, for example the loud apology.": "uses-another-question",
+       "Think of whether people should apologize more often.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Rivers have three parts: the source, the middle course and the mouth.”",
+      "a": "saying what changes from part to part",
+      "no": {
+       "sorting the rivers of the country by length": "uses-another-question",
+       "saying that rivers have always been important": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You sort the club’s 40 photos into “good” and “bad.”",
+      "a": "Good for what?",
+      "no": {
+       "Who is in them, and on which day were they taken?": "uses-another-question",
+       "Are there forty of them or more than that?": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You have four groups. One holds 37 things, the others one each.",
+      "a": "The principle hardly separates these things; try another.",
+      "no": {
+       "The three small groups are mistakes and must be thrown out.": "uses-another-question",
+       "The big group is the best one and should come first.": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Order for an essay on three kinds of mistakes: the careless one, the brave one, the one we repeat. Your point: the brave one is worth making.",
+      "a": "the brave one last, with the most room",
+      "no": {
+       "by the alphabet: brave, careless, repeated": "uses-another-question",
+       "the order does not matter, since all are named": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Types of maps: road maps, weather maps, maps made of paper.”",
+      "a": "maps that show heights",
+      "no": {
+       "maps that fold and that you can put into a pocket": "uses-another-question",
+       "maps that are really useful to people": "names-but-does-not-sort"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You classify answers to “How are you?” as “true” and “polite.”",
+      "a": "The two groups overlap: one answer can be both.",
+      "no": {
+       "“Fine” is a third kind, next to true and polite.": "uses-another-question",
+       "People should always tell the truth.": "names-but-does-not-sort"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sort-it-twice",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "twelve things from a drawer or a shelf",
+      "a": "somebody who has to pack them safely",
+      "b": "somebody who wants to give five of them away"
+     },
+     {
+      "t": "twelve words that you use for saying hello or goodbye",
+      "a": "somebody who learns English",
+      "b": "an actor who plays a king and a clown"
+     },
+     {
+      "t": "twelve foods that you know",
+      "a": "a cook with only one pan and no oven",
+      "b": "somebody who packs lunch for a long walk"
+     },
+     {
+      "t": "twelve things people do on a Sunday",
+      "a": "somebody planning a quiet house",
+      "b": "somebody who is bored"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors for slips of paper",
+   "setup": "collect {t} and write each on a slip",
+   "ask": "sort the slips for reader 1: {a} | write the question that your groups answer | sort them again for reader 2: {b}, by another question | for each sorting: test it with every slip: does it have exactly one place? | which slip was hard to place? what did you change: the border, a group or the question? | write one sentence for each sorting that says what the reader can now do",
+   "watch": [
+    {
+     "see": "both sortings have the same groups",
+     "means": "the reader has not changed anything yet",
+     "next": "ask what reader 2 has to decide"
+    },
+    {
+     "see": "one group is called “other” and is the biggest",
+     "means": "the question does not fit these things",
+     "next": "look into “other”: what do they have in common?"
+    },
+    {
+     "see": "a slip fits two groups",
+     "means": "there are two questions, or the border is soft",
+     "next": "write the question over the groups and look again"
+    },
+    {
+     "see": "you found a group for each slip but no question",
+     "means": "that is a list of heaps",
+     "next": "say what makes the heaps differ"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-kinds-of",
+   "can": "essay",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "ways of waiting",
+      "c": "they differ in what we do with our hands"
+     },
+     {
+      "s": "ways of saying no",
+      "c": "they differ in how much they explain"
+     },
+     {
+      "s": "silences",
+      "c": "they differ in who could break them"
+     },
+     {
+      "s": "mistakes in a kitchen or a game",
+      "c": "they differ in what one learns"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your subject: {s}; one possible principle: {c}",
+   "ask": "collect ten cases, real or invented, a few words each | choose a principle and make two to four groups | test: does each case have one place? | write the point: There are … kinds of …, and … | write a paragraph for each group: a name, what marks it, one case told in two sentences, how it differs from the group before | put the group on which your point rests last | sort what people do, not what people are",
+   "watch": [
+    {
+     "see": "your groups are people: the shy, the lazy",
+     "means": "that puts labels on persons",
+     "next": "sort the moments or actions instead"
+    },
+    {
+     "see": "the point only gives the number",
+     "means": "the reader asks: so what?",
+     "next": "finish: “…, and only one of them …”"
+    },
+    {
+     "see": "a case fits two groups",
+     "means": "it may be your most interesting one",
+     "next": "say in the text which side it falls on and why"
+    },
+    {
+     "see": "all your groups are bad except yours",
+     "means": "it reads like a complaint",
+     "next": "find something that each group is good for"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how biologists or libraries sort": "left out",
+  "sorting people by who they are": "left out on purpose",
+  "definitions with their borders": "definition-and-conceptual-clarity"
+ },
+ "sources": [
+  "https://owl.excelsior.edu/rhetorical-styles/classification-and-division-essay/classification-and-division-essay-techniques/",
+  "https://owl.excelsior.edu/rhetorical-styles/classification-and-division-essay/",
+  "vegetables as root, stem, leaf and fruit; bridge types: from memory",
+  "all other sortings invented; plain reasoning"
+ ],
+ "lines": {
+  "groups": "Somebody sorts things into these groups. What do you find?",
+  "groups.o": "all groups answer one question, and nothing falls between them",
+  "groups.m": "the groups come from more than one question, so a thing can fit two of them",
+  "groups.g": "the groups answer one question and forget a case",
+  "groups.o1": "Every letter is one or the other.",
+  "groups.m1": "Length, mood and place are three questions: a long, sad letter from abroad fits all.",
+  "groups.g1": "Where does a letter of one and a half ounces go?",
+  "groups.m2": "Material, number of players, sound: chess fits the first two.",
+  "groups.o2": "Winner or no winner: no third way.",
+  "groups.g2": "Games for one or for ten have no place.",
+  "groups.g3": "A gray, dry day falls between.",
+  "groups.o3": "Each day is one or the other.",
+  "groups.m3": "A rainy Monday with Grandpa is all three.",
+  "groups.o4": "The last group catches all the rest.",
+  "groups.g4": "The spider and the snail find no place.",
+  "groups.m4": "A pet bird fits two groups.",
+  "groups.m5": "Season, material, owner.",
+  "groups.g5": "Shoes for fall or for all year are forgotten.",
+  "groups.o5": "How does it close? Each shoe has one answer.",
+  "groups.g6": "Children who are six have no ticket.",
+  "groups.o6": "Every age has one place.",
+  "groups.m6": "Age, way of buying, day.",
+  "groups.o7": "Yes or no to one question.",
+  "groups.m7": "A tall pear tree by the river fits everywhere.",
+  "groups.g7": "A tree of twenty feet is left out.",
+  "groups.m8": "Age, use and number of voices.",
+  "groups.g8": "A song of nine minutes has no group.",
+  "groups.o8": "One question, two answers.",
+  "groups.g9": "Where do people wash or sit?",
+  "groups.m9": "Warmth, place, furniture.",
+  "groups.o9": "Every room is in one of the two.",
+  "groups.o10": "Each number of minutes has one place.",
+  "groups.g10": "Who played ten minutes is not counted.",
+  "groups.m10": "Position, time in the team, home.",
+  "groups.o11": "One question decides.",
+  "groups.m11": "A friend’s urgent picture fits all three.",
+  "groups.g11": "The afternoon has been forgotten.",
+  "principle.i1": "Which principle sorts these groups?",
+  "principle.i1.why": "A carrot is a root, asparagus a stem, lettuce a leaf and a tomato a fruit.",
+  "principle.i2": "Which principle sorts these groups?",
+  "principle.i2.why": "The same person can change groups on the next trip.",
+  "principle.i3": "A new book comes in, and nobody has opened it yet. What follows?",
+  "principle.i3.why": "The question is how often a book was read, and “not yet” is an answer, too.",
+  "principle.i4": "Which group is right by this principle?",
+  "principle.i4.why": "The question is how it was cooked, not how warm it is.",
+  "principle.i5": "Is this division or classification?",
+  "principle.i5.why": "One whole, two parts.",
+  "principle.i6": "Is this division or classification?",
+  "principle.i6.why": "Many things, some kinds.",
+  "principle.i7": "Which principle helps these readers most?",
+  "principle.i7.why": "A beginner asks: which one do I take for this job?",
+  "principle.i8": "Which principle helps this reader most?",
+  "principle.i8.why": "Other reader, other question.",
+  "principle.i9": "What does this sentence need to become the main claim of a text?",
+  "principle.i9.why": "It announces groups and says nothing about them.",
+  "principle.i10": "Which claim uses these kinds?",
+  "principle.i10.why": "It makes the three kinds show something together.",
+  "principle.i11": "Which part breaks the principle?",
+  "principle.i11.why": "The others are areas of work. The king would belong to an area such as “acting.”",
+  "principle.i12": "What is the trouble?",
+  "principle.i12.why": "“True” tells how close, and the others tell where you meet.",
+  "principle.i13": "What is the one principle? Tap one. Then tap the check mark.",
+  "principle.i13.why": "All three groups answer “where?”",
+  "principle.i14": "Which change gives one principle?",
+  "principle.i14.why": "Now all four groups name a mood.",
+  "principle.i15": "Which word does not belong?",
+  "principle.i15.why": "The others are times. Homework is something you do in one of them.",
+  "principle.i16": "Which group?",
+  "principle.i16.why": "“10 to 20” includes the 20, “over 20” does not.",
+  "principle.i17": "Which division fits?",
+  "principle.i17.why": "Repairs follow the working parts. “Fast, slow, for children” would sort many bicycles into kinds.",
+  "principle.i18": "What is wrong?",
+  "principle.i18.why": "A person with a garden may sort waste or not.",
+  "principle.i19": "What serves this reader?",
+  "principle.i19.why": "The purpose sets the number of groups.",
+  "principle.i20": "What helps?",
+  "principle.i20.why": "A group needs a border that others can use, too.",
+  "principle.i21": "Which principle gives you that? Tap one. Then tap the check mark.",
+  "principle.i21.why": "The eagle and the owl catch animals with their claws; sparrows and ducks do not. All four can fly.",
+  "principle.i22": "Can one question belong to two groups?",
+  "principle.i22.why": "The groups can overlap. “By its main reason” would settle it.",
+  "principle.i23": "What follows?",
+  "principle.i23.why": "A principle is not right or wrong in itself; it fits a purpose.",
+  "principle.i24": "How do you test for overlap?",
+  "principle.i24.why": "If one case fits all groups, there is more than one principle.",
+  "principle.i25": "What would turn this division into the start of a good text?",
+  "principle.i25.why": "The parts matter when they show something, say how the water slows down.",
+  "principle.i26": "What will the reader ask?",
+  "principle.i26.why": "“Good” needs a measure: sharp, funny, useful for the poster.",
+  "principle.i27": "What does that suggest?",
+  "principle.i27.why": "A sorting should show differences. Here nearly everything looks the same.",
+  "principle.i28": "Which order helps the point?",
+  "principle.i28.why": "The end carries weight, and the point rests on the brave mistake.",
+  "principle.i29": "What should replace the last group?",
+  "principle.i29.why": "The first two tell what the map shows. So must the third.",
+  "principle.i30": "Your friend says, “Fine,” and it is true. What does this case show?",
+  "principle.i30.why": "The answer is polite and true. “True or not” would be one principle, “polite or not” another."
+ }
+}

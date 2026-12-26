@@ -1,0 +1,1199 @@
+{
+ "topic": "ostinato-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "an ostinato is a short pattern that keeps coming back, in the same voice and nearly unchanged",
+  "names": "riff (guitar or band), ground bass (a repeated bass), loop (repeated by a machine), vamp: relatives of one idea",
+  "against": "what stays lets you hear what changes: tune, loudness, instruments, words",
+  "kinds": "it can be a rhythm, a tune or a row of chords; it can lie high, low or in the middle",
+  "not": "a chorus that comes back after a verse is not an ostinato: the pattern has to go on and on",
+  "where": "the snare drum in Ravel’s Boléro plays its rhythm 169 times; the bass in Pachelbel’s Canon has eight notes and comes 28 times; kora players in West Africa call their repeated pattern kumbengo; the clave rhythm guides much music from Cuba",
+  "stop": "when it changes or stops, everybody notices"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the layer that repeats"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells an exact ostinato, a changed one and none apart"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "works out where a repeated pattern stands"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "keeps a pattern steady while something else changes"
+  }
+ },
+ "errors": {
+  "repeats-only-partly": {
+   "looks": "chooses a layer that comes back now and then, or changes at the end",
+   "suggests": "it repeats at first sight",
+   "next": "compare all four measures"
+  },
+  "follows-the-change": {
+   "looks": "chooses a layer that keeps changing",
+   "suggests": "it has the most to offer",
+   "next": "which one could you play from memory after one measure?"
+  },
+  "rep-as-e": {
+   "looks": "takes it for an exact ostinato",
+   "suggests": "something comes back",
+   "next": "is anything different, a note, the height, the ending?"
+  },
+  "rep-as-v": {
+   "looks": "takes it for a varied one",
+   "suggests": "something changes in the music",
+   "next": "does the pattern itself change, or only what is around it?"
+  },
+  "rep-as-n": {
+   "looks": "finds no ostinato",
+   "suggests": "it is not all the same",
+   "next": "is there one layer that goes on and on?"
+  },
+  "counts-something-else": {
+   "looks": "answers with a number from the question that means something else",
+   "suggests": "it is the largest number there",
+   "next": "measures or rounds: what was asked?"
+  },
+  "one-too-many": {
+   "looks": "is one too high",
+   "suggests": "the start was counted twice",
+   "next": "test it with a short piece of two rounds"
+  },
+  "one-too-few": {
+   "looks": "is one too low",
+   "suggests": "the last round was taken for the next one",
+   "next": "which measure is over, and which one follows?"
+  },
+  "adds-the-lengths": {
+   "looks": "adds the two lengths",
+   "suggests": "both patterns are in it",
+   "next": "write both in a row of boxes and look where they start together"
+  },
+  "a-later-meeting": {
+   "looks": "finds a later meeting, not the first",
+   "suggests": "they do meet there as well",
+   "next": "is there an earlier one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-holds-still",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Clapping: | xxx-x-x- | x----x-x | xxx-x-x- | ---x-xxx |\nBass: | x--x-xxx | ---x-x-x | x--x-xxx | --x-xx-x |\nBell: | -x---xx- | -x---xx- | -x---xx- | -x---xx- |",
+      "a": "Bell",
+      "no": {
+       "Bass": "repeats-only-partly",
+       "Clapping": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Piano: | E E D E | A G E C | G E G D | C E E D |\nBell: | E D A D | E D A D | E D A D | G E G D |\nBass: | D C G C | D C G C | D C G C | D C G C |",
+      "a": "Bass",
+      "no": {
+       "Bell": "repeats-only-partly",
+       "Piano": "follows-the-change"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Voice: | ---xxx-x | ---x-xxx | ---xxx-x | xx--x-x- |\nBass: | xx-x---- | xx-x---- | xx-x---- | xx-x---- |\nDrum: | --xx-x-x | -x-x-xx- | --xx-x-x | -xx--x-x |",
+      "a": "Bass",
+      "no": {
+       "Voice": "repeats-only-partly",
+       "Drum": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bass: | C E D D | G C A D | E C G A | G G D A |\nBell: | C G D G | E C G A | C G D G | A A A D |\nPiano: | E A E E | E A E E | E A E E | E A E E |",
+      "a": "Piano",
+      "no": {
+       "Bell": "repeats-only-partly",
+       "Bass": "follows-the-change"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Clapping: | xx--xx-x | xx--xx-x | xx--xx-x | x---x-x- |\nPiano: | --x--xx- | --x--xx- | --x--xx- | --x--xx- |\nDrum: | xx--x-x- | --x-xxx- | x---x-x- | --x-xx-x |",
+      "a": "Piano",
+      "no": {
+       "Clapping": "repeats-only-partly",
+       "Drum": "follows-the-change"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Trumpet: | D A A D | D A G C | D A A D | E C A E |\nPiano: | E A D E | E A G D | D A G C | C D E E |\nVoice: | C D G C | C D G C | C D G C | C D G C |",
+      "a": "Voice",
+      "no": {
+       "Trumpet": "repeats-only-partly",
+       "Piano": "follows-the-change"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Flute: | -x-x-x-- | xxx-x-x- | -x-x-x-- | -x--x-x- |\nClapping: | x---xx-- | xxxx-x-- | xxx-x-x- | xx--x--x |\nBass: | ----xxxx | ----xxxx | ----xxxx | ----xxxx |",
+      "a": "Bass",
+      "no": {
+       "Flute": "repeats-only-partly",
+       "Clapping": "follows-the-change"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Flute: | D G A A | E E A A | D G A A | A E E E |\nBell: | G G E E | G G E E | G G E E | G G E E |\nViolin: | E D D A | E D D A | E D D A | E A G C |",
+      "a": "Bell",
+      "no": {
+       "Violin": "repeats-only-partly",
+       "Flute": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Drum: | -x-xxxx- | -xx-xx-- | -x-xxxx- | --xx-x-x |\nClapping: | x-xx-x-x | x-xx-x-x | x-xx-x-x | x-xx-x-x |\nVoice: | -xxx-x-x | x--xxx-x | -xx-xx-- | x-x----x |",
+      "a": "Clapping",
+      "no": {
+       "Drum": "repeats-only-partly",
+       "Voice": "follows-the-change"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Guitar: | A C D D | G A A C | G A E A | E G D C |\nFlute: | A A G G | G A E A | A A G G | C C A G |\nPiano: | E D D G | E D D G | E D D G | E D D G |",
+      "a": "Piano",
+      "no": {
+       "Flute": "repeats-only-partly",
+       "Guitar": "follows-the-change"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Guitar: | ---x--xx | x---xx-x | xx-x-x-- | xxx--x-- |\nBass: | --xxx--- | --xxx--- | --xxx--- | xx-x-x-- |\nDrum: | -x-xx-x- | -x-xx-x- | -x-xx-x- | -x-xx-x- |",
+      "a": "Drum",
+      "no": {
+       "Bass": "repeats-only-partly",
+       "Guitar": "follows-the-change"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Trumpet: | G D C C | E E D E | G D C C | C A G E |\nVoice: | A D D G | A D D G | A D D G | A D D G |\nPiano: | D A E C | A D G D | D A E C | G E D G |",
+      "a": "Voice",
+      "no": {
+       "Trumpet": "repeats-only-partly",
+       "Piano": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Bell: | xx----x- | x--xx-x- | --xxx--- | -x----xx |\nGuitar: | -x-xxxx- | --xxx--- | -x-xxxx- | x--xxx-x |\nClapping: | x-x--xx- | x-x--xx- | x-x--xx- | x-x--xx- |",
+      "a": "Clapping",
+      "no": {
+       "Guitar": "repeats-only-partly",
+       "Bell": "follows-the-change"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Flute: | E C D G | E C D G | E C D G | E C D G |\nGuitar: | C G E D | C G E D | C G E D | A D C D |\nViolin: | A A G A | D A G A | A D C D | D D G E |",
+      "a": "Flute",
+      "no": {
+       "Guitar": "repeats-only-partly",
+       "Violin": "follows-the-change"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Guitar: | --xxx--- | --xxx--- | --xxx--- | --xxx--- |\nPiano: | xx---xxx | x--x-x-- | -x-x--xx | x-x----x |\nFlute: | xxx-x--x | -x-x--xx | xxx-x--x | x-x--x-x |",
+      "a": "Guitar",
+      "no": {
+       "Flute": "repeats-only-partly",
+       "Piano": "follows-the-change"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Trumpet: | G A G E | G A G E | G A G E | G A G E |\nGuitar: | C D G A | E D G G | C D G A | G D A A |\nViolin: | E D A A | E D C E | E D A A | E A C E |",
+      "a": "Trumpet",
+      "no": {
+       "Violin": "repeats-only-partly",
+       "Guitar": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Piano: | x-x---x- | x-x---x- | x-x---x- | x-x---x- |\nGuitar: | xxx-x-x- | xxx-x-x- | xxx-x-x- | xx---xx- |\nBell: | --xxx--x | xx-xx-x- | xx---xx- | x-xx-x-x |",
+      "a": "Piano",
+      "no": {
+       "Guitar": "repeats-only-partly",
+       "Bell": "follows-the-change"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Piano: | E G G G | D C A D | E G G G | D G G D |\nVoice: | C D E D | C D E D | C D E D | C D E D |\nFlute: | G G G C | C A G D | G G G C | A G G E |",
+      "a": "Voice",
+      "no": {
+       "Piano": "repeats-only-partly",
+       "Flute": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Flute: | -xx-x--- | x-xx---x | -xx-x--- | -x-x-x-- |\nGuitar: | xx---xxx | xx---xxx | xx---xxx | xx---xxx |\nPiano: | -xx---x- | -xx----x | -xx---x- | -x--xxx- |",
+      "a": "Guitar",
+      "no": {
+       "Flute": "repeats-only-partly",
+       "Piano": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Bass: | D A A D | D A A D | D A A D | D E D G |\nGuitar: | A G D A | D D A C | A G D A | D C G C |\nViolin: | D G D G | D G D G | D G D G | D G D G |",
+      "a": "Violin",
+      "no": {
+       "Bass": "repeats-only-partly",
+       "Guitar": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bell: | --x-x-x- | --x-x-x- | --x-x-x- | --x-x-x- |\nClapping: | -----xxx | x-x---xx | -----xxx | ----xx-x |\nGuitar: | x-xx-x-x | --xxxxx- | x-x---xx | -x--xxxx |",
+      "a": "Bell",
+      "no": {
+       "Clapping": "repeats-only-partly",
+       "Guitar": "follows-the-change"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Voice: | E A A A | E E A D | E A A A | D C D G |\nBell: | D A G A | D A G A | D A G A | D A G A |\nGuitar: | E A E D | A D G E | E A E D | D D E D |",
+      "a": "Bell",
+      "no": {
+       "Guitar": "repeats-only-partly",
+       "Voice": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Voice: | x--xx--x | -xx--x-- | x--xx--x | -xxxx--- |\nFlute: | -x-xx--- | -x-xx--- | -x-xx--- | xx--xx-x |\nClapping: | x-x---x- | x-x---x- | x-x---x- | x-x---x- |",
+      "a": "Clapping",
+      "no": {
+       "Flute": "repeats-only-partly",
+       "Voice": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Guitar: | C D C C | C D C C | C D C C | C D C C |\nVoice: | E G D G | G E A E | E G D G | C C A E |\nBass: | D G E A | C A E D | D G E A | E E C C |",
+      "a": "Guitar",
+      "no": {
+       "Voice": "repeats-only-partly",
+       "Bass": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Bell: | -xxxxx-- | -xx-x-x- | -xxxxx-- | xx-xx--- |\nClapping: | xx----x- | x-xx--xx | xx----x- | xxxx---x |\nDrum: | xx-x--x- | xx-x--x- | xx-x--x- | xx-x--x- |",
+      "a": "Drum",
+      "no": {
+       "Clapping": "repeats-only-partly",
+       "Bell": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bass: | A G G C | A C E G | A D E G | G D G A |\nPiano: | E C G A | E C G A | E C G A | E C G A |\nVoice: | D G A G | D G A G | D G A G | A D E G |",
+      "a": "Piano",
+      "no": {
+       "Voice": "repeats-only-partly",
+       "Bass": "follows-the-change"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Voice: | xx----x- | xx----x- | xx----x- | xx----x- |\nDrum: | -x-x-xx- | ---x-xxx | -x-x-xx- | ---xxxx- |\nBell: | -xxx--x- | -xx---x- | -xxx--x- | x-xx---- |",
+      "a": "Voice",
+      "no": {
+       "Bell": "repeats-only-partly",
+       "Drum": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Flute: | A A D D | A A D D | A A D D | A A D D |\nPiano: | A G D E | A E A G | A G D E | A G E E |\nBell: | G D C C | E A A D | A E A G | D D D C |",
+      "a": "Flute",
+      "no": {
+       "Piano": "repeats-only-partly",
+       "Bell": "follows-the-change"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Flute: | xx-xx--x | xx-xx--x | xx-xx--x | xx-xx--x |\nBass: | x-x----x | -xx-x-xx | x-x----x | xx---x-- |\nDrum: | xxxx-x-- | xxxx-x-- | xxxx-x-- | xxx--x-- |",
+      "a": "Flute",
+      "no": {
+       "Drum": "repeats-only-partly",
+       "Bass": "repeats-only-partly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Flute: | C E A A | C E A A | C E A A | C E A A |\nGuitar: | C D E G | G A C A | E E A D | A D C D |\nViolin: | A E G C | E E A D | A E G C | E A G G |",
+      "a": "Flute",
+      "no": {
+       "Violin": "repeats-only-partly",
+       "Guitar": "follows-the-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-repeat",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rep",
+    "groups": {
+     "e": "Yes, exactly the same each time",
+     "v": "Yes, but it is varied",
+     "n": "No ostinato"
+    },
+    "items": [
+     {
+      "t": "The bass plays C G A F, C G A F, C G A F, while the singer tells a long story.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "Two hands clap long, short, short, long, short, short, through the whole song.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "A loop of rain and one piano note runs under a film scene for three minutes.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The snare drum plays one rhythm from the first measure to the last but gets louder.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "Above a bass of eight notes that never changes, three violins play new lines.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "A bell player strikes the same five strokes over and over, while the drummers answer one another.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The low strings repeat the same two notes, evenly, while a horn calls above them.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The left hand rocks D A F A in each measure, and the tune wanders above it.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The riff begins the song, goes on under the verse and under the chorus, note for note.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "Half of the choir sings “dum da dum” all the time; the other half sings the words.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The xylophone repeats E G A G from the start; one instrument after the other joins in with a tune of its own.",
+      "g": "e",
+      "w": "e11",
+      "e": {
+       "v": "rep-as-v",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The bass plays C G A F; the second time C G A E, then again C G A F with a run before it.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The riff goes round, each time one step higher.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The drummer keeps the rhythm but adds an extra stroke at the end of every fourth round.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The pattern of the harp loses one note each time, until only one is left.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "A kora player repeats a pattern and puts in small turns here and there.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The four notes come round and round, at first C E G E, then C E♭ G E♭.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The bass pattern is played plain, then with doubled notes, then plain again, without a pause.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "Six notes go round; in each round another one is stressed and held longer.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The pattern begins on the first beat, the next time on the second, then on the third.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The singer hums a pattern again and again and changes its last note as the chord changes.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The piano pattern goes on through the piece; in the middle part it is turned upside down.",
+      "g": "v",
+      "w": "v11",
+      "e": {
+       "e": "rep-as-e",
+       "n": "rep-as-n"
+      }
+     },
+     {
+      "t": "The tune climbs, falls, turns and never comes back to its beginning.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "Verse, chorus, verse, chorus; within each, every measure is different.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "The violin holds one long note while the flute plays.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "A motif sounds at the beginning and once more at the very end.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "The drummer plays a long solo in which no measure is like another.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "One voice sings a line; the next one answers with another line, and so on, always new.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "A speaker reads a poem over a tune that is composed anew for each line.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "Four chords come once, then four new ones, then four more new ones.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "The wind chime on the balcony rings as the wind blows.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "The choir sings a hymn with four different lines, and then it is over.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     },
+     {
+      "t": "The flute plays a tune, and the clarinet repeats it once; then both go on to something new.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "e": "rep-as-e",
+       "v": "rep-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-rounds",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pattern is 2 measures long. It runs from the first measure to the last, and the piece has 24 measures.\nHow often do you hear it?",
+      "a": "12",
+      "no": {
+       "13": "one-too-many",
+       "24": "counts-something-else"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A bass pattern of 2 measures begins in measure 13 and sounds 6 times without a gap.\nIn which measure does it end?",
+      "a": "24",
+      "no": {
+       "12": "counts-something-else",
+       "25": "one-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pattern is 8 measures long. It runs from the first measure to the last, and the piece has 80 measures.\nHow often do you hear it?",
+      "a": "10",
+      "no": {
+       "11": "one-too-many",
+       "80": "counts-something-else"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bass pattern of 2 measures begins in measure 5 and sounds 12 times without a gap.\nIn which measure does it end?",
+      "a": "28",
+      "no": {
+       "24": "counts-something-else",
+       "29": "one-too-many"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One pattern is 3 beats long, another one 5 beats. They begin together and go round and round.\nAfter how many beats do they begin together again?",
+      "a": "15",
+      "no": {
+       "8": "adds-the-lengths",
+       "30": "a-later-meeting"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bass pattern of 4 measures begins in measure 13 and sounds 10 times without a gap.\nIn which measure does it end?",
+      "a": "52",
+      "no": {
+       "40": "counts-something-else",
+       "53": "one-too-many"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A pattern is 4 measures long. It runs from the first measure to the last, and the piece has 20 measures.\nHow often do you hear it?",
+      "a": "5",
+      "no": {
+       "6": "one-too-many",
+       "20": "counts-something-else"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A bass pattern of 2 measures begins in measure 5 and sounds 7 times without a gap.\nIn which measure does it end?",
+      "a": "18",
+      "no": {
+       "14": "counts-something-else",
+       "19": "one-too-many"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pattern is 2 measures long. It runs from the first measure to the last, and the piece has 10 measures.\nHow often do you hear it?",
+      "a": "5",
+      "no": {
+       "6": "one-too-many",
+       "10": "counts-something-else"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One pattern is 2 beats long, another one 5 beats. They begin together and go round and round.\nAfter how many beats do they begin together again?",
+      "a": "10",
+      "no": {
+       "7": "adds-the-lengths",
+       "20": "a-later-meeting"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pattern is 4 measures long. It runs from the first measure to the last, and the piece has 40 measures.\nHow often do you hear it?",
+      "a": "10",
+      "no": {
+       "11": "one-too-many",
+       "40": "counts-something-else"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bass pattern of 4 measures begins in measure 5 and sounds 10 times without a gap.\nIn which measure does it end?",
+      "a": "44",
+      "no": {
+       "40": "counts-something-else",
+       "45": "one-too-many"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pattern is 4 measures long. It runs from the first measure to the last, and the piece has 32 measures.\nHow often do you hear it?",
+      "a": "8",
+      "no": {
+       "9": "one-too-many",
+       "32": "counts-something-else"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A bass pattern of 4 measures begins in measure 9 and sounds 10 times without a gap.\nIn which measure does it end?",
+      "a": "48",
+      "no": {
+       "40": "counts-something-else",
+       "49": "one-too-many"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One pattern is 3 beats long, another one 4 beats. They begin together and go round and round.\nAfter how many beats do they begin together again?",
+      "a": "12",
+      "no": {
+       "7": "adds-the-lengths",
+       "24": "a-later-meeting"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A bass pattern of 4 measures begins in measure 5 and sounds 6 times without a gap.\nIn which measure does it end?",
+      "a": "28",
+      "no": {
+       "24": "counts-something-else",
+       "29": "one-too-many"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A pattern is 8 measures long. It runs from the first measure to the last, and the piece has 40 measures.\nHow often do you hear it?",
+      "a": "5",
+      "no": {
+       "6": "one-too-many",
+       "40": "counts-something-else"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bass pattern of 2 measures begins in measure 5 and sounds 10 times without a gap.\nIn which measure does it end?",
+      "a": "24",
+      "no": {
+       "20": "counts-something-else",
+       "25": "one-too-many"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pattern is 2 measures long. It runs from the first measure to the last, and the piece has 16 measures.\nHow often do you hear it?",
+      "a": "8",
+      "no": {
+       "9": "one-too-many",
+       "16": "counts-something-else"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One pattern is 4 beats long, another one 6 beats. They begin together and go round and round.\nAfter how many beats do they begin together again?",
+      "a": "12",
+      "no": {
+       "10": "adds-the-lengths",
+       "24": "a-later-meeting"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pattern is 8 measures long. It runs from the first measure to the last, and the piece has 32 measures.\nHow often do you hear it?",
+      "a": "4",
+      "no": {
+       "5": "one-too-many",
+       "32": "counts-something-else"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bass pattern of 4 measures begins in measure 5 and sounds 7 times without a gap.\nIn which measure does it end?",
+      "a": "32",
+      "no": {
+       "28": "counts-something-else",
+       "33": "one-too-many"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A pattern is 4 measures long. It runs from the first measure to the last, and the piece has 24 measures.\nHow often do you hear it?",
+      "a": "6",
+      "no": {
+       "7": "one-too-many",
+       "24": "counts-something-else"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bass pattern of 4 measures begins in measure 5 and sounds 9 times without a gap.\nIn which measure does it end?",
+      "a": "40",
+      "no": {
+       "36": "counts-something-else",
+       "41": "one-too-many"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One pattern is 2 beats long, another one 3 beats. They begin together and go round and round.\nAfter how many beats do they begin together again?",
+      "a": "6",
+      "no": {
+       "5": "adds-the-lengths",
+       "12": "a-later-meeting"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bass pattern of 4 measures begins in measure 13 and sounds 7 times without a gap.\nIn which measure does it end?",
+      "a": "40",
+      "no": {
+       "28": "counts-something-else",
+       "41": "one-too-many"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pattern is 2 measures long. It runs from the first measure to the last, and the piece has 12 measures.\nHow often do you hear it?",
+      "a": "6",
+      "no": {
+       "7": "one-too-many",
+       "12": "counts-something-else"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A bass pattern of 2 measures begins in measure 13 and sounds 12 times without a gap.\nIn which measure does it end?",
+      "a": "36",
+      "no": {
+       "24": "counts-something-else",
+       "37": "one-too-many"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A pattern is 2 measures long. It runs from the first measure to the last, and the piece has 20 measures.\nHow often do you hear it?",
+      "a": "10",
+      "no": {
+       "11": "one-too-many",
+       "20": "counts-something-else"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A bass pattern of 4 measures begins in measure 13 and sounds 12 times without a gap.\nIn which measure does it end?",
+      "a": "60",
+      "no": {
+       "48": "counts-something-else",
+       "61": "one-too-many"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hold-and-change",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "x - - - x - - -",
+      "b": "x - x x - - x -"
+     },
+     {
+      "a": "x - x - x - x -",
+      "b": "x - - x - - x -"
+     },
+     {
+      "a": "x - - x - - x -",
+      "b": "- - x - - - x -"
+     }
+    ]
+   },
+   "materials": "a table, paper, pencil; a partner or a recording of yourself for the last steps, if you like",
+   "setup": "x = tap, - = rest; eight even counts\npattern: {b}\nsteady help: {a}",
+   "ask": "count slowly from 1 to 8 and tap the pattern on the x; four rounds without a stop | now say the months or a poem over it, and keep tapping | then tap the pattern with one hand and the steady help with the other, very slowly | make a plan for eight rounds: the pattern stays; something else changes in rounds 3, 5 and 7, such as a voice, loudness or a second sound | write it down as a table with eight columns | perform it, with a partner or a recording if you want | leave the pattern out in round 8: what does one hear then? | check three marks: the pattern was the same in rounds 1 to 7; three changes can be heard; somebody could play from your table",
+   "watch": [
+    {
+     "see": "the pattern speeds up",
+     "means": "that happens when you speak along",
+     "next": "count aloud, or take a slower start"
+    },
+    {
+     "see": "one hand copies the other",
+     "means": "both hands want to do the same",
+     "next": "half as fast; first the counts on which both tap"
+    },
+    {
+     "see": "the changes swallow the pattern",
+     "means": "they are louder than it",
+     "next": "make them softer"
+    },
+    {
+     "see": "you got bored",
+     "means": "then it is time for a change",
+     "next": "that is just what the pattern is for"
+    }
+   ],
+   "safety": "tap softly on a table or your knees, not on anything that can break; music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "form in sections": "verse-chorus-bridge-form",
+  "off-beats": "syncopation",
+  "one tune under another": "texture-polyphonic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ostinato",
+  "https://en.wikipedia.org/wiki/Boléro",
+  "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon",
+  "https://en.wikipedia.org/wiki/Kora_(instrument)",
+  "https://en.wikipedia.org/wiki/Clave_(rhythm)",
+  "all grids and tunes in the games are ours; answers worked out by script"
+ ],
+ "lines": {
+  "layer.i1": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i1.why": "Bell has the same measure four times. Bass comes back to its first measure but plays others too.",
+  "layer.i2": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i2.why": "Bass has the same measure four times. Bell changes in measure 4.",
+  "layer.i3": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i3.why": "Bass has the same measure four times. Voice comes back to its first measure but plays others too.",
+  "layer.i4": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i4.why": "Piano has the same measure four times. Bell comes back to its first measure but plays others too.",
+  "layer.i5": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i5.why": "Piano has the same measure four times. Clapping changes in measure 4.",
+  "layer.i6": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i6.why": "Voice has the same measure four times. Trumpet comes back to its first measure but plays others too.",
+  "layer.i7": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i7.why": "Bass has the same measure four times. Flute comes back to its first measure but plays others too.",
+  "layer.i8": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i8.why": "Bell has the same measure four times. Violin changes in measure 4.",
+  "layer.i9": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i9.why": "Clapping has the same measure four times. Drum comes back to its first measure but plays others too.",
+  "layer.i10": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i10.why": "Piano has the same measure four times. Flute comes back to its first measure but plays others too.",
+  "layer.i11": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i11.why": "Drum has the same measure four times. Bass changes in measure 4.",
+  "layer.i12": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i12.why": "Voice has the same measure four times. Trumpet comes back to its first measure but plays others too.",
+  "layer.i13": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i13.why": "Clapping has the same measure four times. Guitar comes back to its first measure but plays others too.",
+  "layer.i14": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i14.why": "Flute has the same measure four times. Guitar changes in measure 4.",
+  "layer.i15": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i15.why": "Guitar has the same measure four times. Flute comes back to its first measure but plays others too.",
+  "layer.i16": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i16.why": "Trumpet has the same measure four times. Violin comes back to its first measure but plays others too.",
+  "layer.i17": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i17.why": "Piano has the same measure four times. Guitar changes in measure 4.",
+  "layer.i18": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i18.why": "Voice has the same measure four times. Piano comes back to its first measure but plays others too.",
+  "layer.i19": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i19.why": "Guitar has the same measure four times. Flute comes back to its first measure but plays others too.",
+  "layer.i20": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i20.why": "Violin has the same measure four times. Bass changes in measure 4.",
+  "layer.i21": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i21.why": "Bell has the same measure four times. Clapping comes back to its first measure but plays others too.",
+  "layer.i22": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i22.why": "Bell has the same measure four times. Guitar comes back to its first measure but plays others too.",
+  "layer.i23": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i23.why": "Clapping has the same measure four times. Flute changes in measure 4.",
+  "layer.i24": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i24.why": "Guitar has the same measure four times. Voice comes back to its first measure but plays others too.",
+  "layer.i25": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i25.why": "Drum has the same measure four times. Clapping comes back to its first measure but plays others too.",
+  "layer.i26": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i26.why": "Piano has the same measure four times. Voice changes in measure 4.",
+  "layer.i27": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i27.why": "Voice has the same measure four times. Bell comes back to its first measure but plays others too.",
+  "layer.i28": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i28.why": "Flute has the same measure four times. Piano comes back to its first measure but plays others too.",
+  "layer.i29": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i29.why": "Flute has the same measure four times. Drum changes in measure 4.",
+  "layer.i30": "Each layer has four measures (x = a sound, - = a rest). Which layer plays an ostinato?",
+  "layer.i30.why": "Flute has the same measure four times. Violin comes back to its first measure but plays others too.",
+  "rep": "Is there an ostinato?",
+  "rep.e": "the pattern does not change",
+  "rep.v": "the pattern can be known again, with small changes",
+  "rep.n": "nothing goes on repeating",
+  "rep.e1": "The bass does not change; the singer may.",
+  "rep.e2": "A rhythm can be an ostinato, too.",
+  "rep.e3": "The machine repeats it exactly.",
+  "rep.e4": "The pattern stays; only its loudness grows.",
+  "rep.e5": "The new lines lie above it.",
+  "rep.e6": "The five strokes hold all together.",
+  "rep.e7": "Two notes are enough for a pattern.",
+  "rep.e8": "One hand repeats, one hand sings.",
+  "rep.e9": "Note for note the same.",
+  "rep.e10": "A voice can hold the pattern as well.",
+  "rep.e11": "What joins in does not change the four notes.",
+  "rep.v1": "You know it again, but it is never quite the same.",
+  "rep.v2": "The shape stays, and the height changes.",
+  "rep.v3": "The pattern goes on with small additions.",
+  "rep.v4": "One can follow how it shrinks.",
+  "rep.v5": "The ground stays, the player ornaments it.",
+  "rep.v6": "One note has moved by a half step.",
+  "rep.v7": "The same pattern in two versions.",
+  "rep.v8": "The notes stay, their lengths change.",
+  "rep.v9": "It moves within the measure.",
+  "rep.v10": "Only the last note follows the chord.",
+  "rep.v11": "Turned round, but still the same pattern.",
+  "rep.n1": "Nothing returns.",
+  "rep.n2": "A chorus that returns is form, not a pattern that goes on.",
+  "rep.n3": "A held note is a drone; there is no pattern in it.",
+  "rep.n4": "Twice in a piece is a reminder.",
+  "rep.n5": "Nobody holds still here.",
+  "rep.n6": "Question and answer, but nothing repeats.",
+  "rep.n7": "There is nothing one could join in with.",
+  "rep.n8": "New chords all the time.",
+  "rep.n9": "It rings by chance.",
+  "rep.n10": "Each line comes once.",
+  "rep.n11": "An echo is not yet a pattern that goes on.",
+  "count.i1": "Work it out.",
+  "count.i1.why": "24 ÷ 2 = 12.",
+  "count.i2": "Work it out.",
+  "count.i2.why": "12 measures come before it, then 6 × 2 = 12: 12 + 12 = 24.",
+  "count.i3": "Work it out.",
+  "count.i3.why": "80 ÷ 8 = 10.",
+  "count.i4": "Work it out.",
+  "count.i4.why": "4 measures come before it, then 12 × 2 = 24: 4 + 24 = 28.",
+  "count.i5": "Work it out.",
+  "count.i5.why": "15 is the first number that both 3 and 5 divide.",
+  "count.i6": "Work it out.",
+  "count.i6.why": "12 measures come before it, then 10 × 4 = 40: 12 + 40 = 52.",
+  "count.i7": "Work it out.",
+  "count.i7.why": "20 ÷ 4 = 5.",
+  "count.i8": "Work it out.",
+  "count.i8.why": "4 measures come before it, then 7 × 2 = 14: 4 + 14 = 18.",
+  "count.i9": "Work it out.",
+  "count.i9.why": "10 ÷ 2 = 5.",
+  "count.i10": "Work it out.",
+  "count.i10.why": "10 is the first number that both 2 and 5 divide.",
+  "count.i11": "Work it out.",
+  "count.i11.why": "40 ÷ 4 = 10.",
+  "count.i12": "Work it out.",
+  "count.i12.why": "4 measures come before it, then 10 × 4 = 40: 4 + 40 = 44.",
+  "count.i13": "Work it out.",
+  "count.i13.why": "32 ÷ 4 = 8.",
+  "count.i14": "Work it out.",
+  "count.i14.why": "8 measures come before it, then 10 × 4 = 40: 8 + 40 = 48.",
+  "count.i15": "Work it out.",
+  "count.i15.why": "12 is the first number that both 3 and 4 divide.",
+  "count.i16": "Work it out.",
+  "count.i16.why": "4 measures come before it, then 6 × 4 = 24: 4 + 24 = 28.",
+  "count.i17": "Work it out.",
+  "count.i17.why": "40 ÷ 8 = 5.",
+  "count.i18": "Work it out.",
+  "count.i18.why": "4 measures come before it, then 10 × 2 = 20: 4 + 20 = 24.",
+  "count.i19": "Work it out.",
+  "count.i19.why": "16 ÷ 2 = 8.",
+  "count.i20": "Work it out.",
+  "count.i20.why": "12 is the first number that both 4 and 6 divide.",
+  "count.i21": "Work it out.",
+  "count.i21.why": "32 ÷ 8 = 4.",
+  "count.i22": "Work it out.",
+  "count.i22.why": "4 measures come before it, then 7 × 4 = 28: 4 + 28 = 32.",
+  "count.i23": "Work it out.",
+  "count.i23.why": "24 ÷ 4 = 6.",
+  "count.i24": "Work it out.",
+  "count.i24.why": "4 measures come before it, then 9 × 4 = 36: 4 + 36 = 40.",
+  "count.i25": "Work it out.",
+  "count.i25.why": "6 is the first number that both 2 and 3 divide.",
+  "count.i26": "Work it out.",
+  "count.i26.why": "12 measures come before it, then 7 × 4 = 28: 12 + 28 = 40.",
+  "count.i27": "Work it out.",
+  "count.i27.why": "12 ÷ 2 = 6.",
+  "count.i28": "Work it out.",
+  "count.i28.why": "12 measures come before it, then 12 × 2 = 24: 12 + 24 = 36.",
+  "count.i29": "Work it out.",
+  "count.i29.why": "20 ÷ 2 = 10.",
+  "count.i30": "Work it out.",
+  "count.i30.why": "12 measures come before it, then 12 × 4 = 48: 12 + 48 = 60."
+ }
+}

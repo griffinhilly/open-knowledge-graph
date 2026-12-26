@@ -1,0 +1,892 @@
+{
+ "topic": "high-renaissance-and-mannerism",
+ "learner": "self",
+ "understand": {
+  "time": "High Renaissance: a name for about 1490 or 1500 to 1520, in Florence, Milan and Rome; Mannerism: about 1520 to 1600, from Florence and Rome to the courts of Europe; the borders are set by scholars and argued about",
+  "aim": "the first seeks balance: figures in a clear order, bodies in natural proportions, a calm whole; the second plays with it: long limbs, crowded or empty places, strong colors, no clear center",
+  "leonardo": "Leonardo da Vinci (1452 to 1519): Last Supper, Milan, about 1495 to 1498; Mona Lisa, from 1503, Louvre, Paris; sfumato: soft shading without lines, laid in very thin layers",
+  "michelangelo": "Michelangelo (1475 to 1564): David, 1501 to 1504, Florence; ceiling of the Sistine Chapel, 1508 to 1512, Rome; lived on into the later style and helped to shape it",
+  "raphael": "Raphael (1483 to 1520): School of Athens, 1509 to 1511, Vatican: Plato points up, Aristotle holds his hand out flat, and all lines meet between them",
+  "later": "Pontormo: Deposition, about 1525 to 1528, Santa Felicita, Florence; Parmigianino: Madonna with the Long Neck, about 1535 to 1540, Uffizi, Florence, left unfinished",
+  "word": "“Mannerism” comes from “maniera,” style; for long it was used as a reproach; since the 20th century many see a choice in it, not a lack of skill",
+  "why": "reasons are argued about: the wish to outdo perfect models, taste at courts, unrest such as the Sack of Rome in 1527; no single one is proved"
+ },
+ "can": {
+  "who": {
+   "claim": "produce",
+   "does": "finds artist, place and order in time from a description"
+  },
+  "aim": {
+   "claim": "recognize",
+   "does": "tells which aim a detail serves"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares two pictures by the same four questions"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about the two styles"
+  }
+ },
+ "errors": {
+  "mixes-the-people": {
+   "looks": "takes one artist for another",
+   "suggests": "tie each name to one work and one habit",
+   "next": "who drew without lines? who painted the ceiling?"
+  },
+  "mixes-the-dates": {
+   "looks": "puts the works in the wrong order",
+   "suggests": "write the years on a line",
+   "next": "before or after 1520?"
+  },
+  "slips-in-reckoning": {
+   "looks": "is off in the reckoning",
+   "suggests": "subtract again",
+   "next": "later year minus earlier year"
+  },
+  "takes-choice-for-mistake": {
+   "looks": "takes a wanted effect for lack of skill",
+   "suggests": "look at the parts that are done with care",
+   "next": "could they do it otherwise? what else did they make?"
+  },
+  "says-more-than-we-know": {
+   "looks": "turns a guess into a fact",
+   "suggests": "scholars argue about reasons",
+   "next": "who wrote it down at the time?"
+  },
+  "tell-as-h": {
+   "looks": "puts it under “balance and calm”, wrongly",
+   "suggests": "here the order is disturbed on purpose",
+   "next": "does the eye come to rest?"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “play with the rules”, wrongly",
+   "suggests": "here all is in its place and at rest",
+   "next": "does something surprise you that must be wanted?"
+  },
+  "tell-as-b": {
+   "looks": "puts it under “found in both”, wrongly",
+   "suggests": "this does tell the two aims apart",
+   "next": "would it be odd in the other one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-where-when",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A woman with folded hands before a hazy landscape. The corners of her mouth fade into shadow. Louvre, Paris.",
+      "a": "Leonardo",
+      "no": {
+       "Raphael": "mixes-the-people",
+       "Pontormo": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Philosophers in a great hall. Two walk toward us in the middle: one points up, one holds his hand out flat.",
+      "a": "Raphael",
+      "no": {
+       "Leonardo": "mixes-the-people",
+       "Michelangelo": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A ceiling with more than 300 figures, painted from a scaffold in four years.",
+      "a": "Michelangelo",
+      "no": {
+       "Raphael": "mixes-the-people",
+       "Parmigianino": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Mary with a very long neck, a child stretched across her lap, a row of columns that carry nothing. Uffizi.",
+      "a": "Parmigianino",
+      "no": {
+       "Michelangelo": "mixes-the-people",
+       "Leonardo": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Figures in pink and pale blue seem to float around a dead body. No ground, no cross. Santa Felicita, Florence.",
+      "a": "Pontormo",
+      "no": {
+       "Raphael": "mixes-the-people",
+       "Michelangelo": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A young man of marble, over 5 m tall, looks sideways, a sling on his shoulder. Florence.",
+      "a": "Michelangelo",
+      "no": {
+       "Leonardo": "mixes-the-people",
+       "Raphael": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Thirteen men at one side of a long table; they start up in groups of three. Milan.",
+      "a": "Leonardo",
+      "no": {
+       "Michelangelo": "mixes-the-people",
+       "Parmigianino": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "He was born in 1483 and died in 1520, only 37 years old.",
+      "a": "Raphael",
+      "no": {
+       "Leonardo": "mixes-the-dates",
+       "Michelangelo": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "He was born in 1475 and died in 1564.",
+      "a": "both of them",
+      "no": {
+       "only the balanced one": "mixes-the-dates",
+       "only the playful one": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "School of Athens 1509 to 1511, Deposition 1525 to 1528.",
+      "a": "14",
+      "no": {
+       "19": "slips-in-reckoning",
+       "3": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sistine ceiling: contract in May 1508, shown on October 31, 1512.",
+      "a": "four and a half years",
+      "no": {
+       "half a year": "slips-in-reckoning",
+       "fourteen years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mona Lisa, begun in 1503, perhaps still worked on in 1517.",
+      "a": "it may have taken years",
+      "no": {
+       "it was done in a week": "says-more-than-we-know",
+       "it is from 1517 for certain": "says-more-than-we-know"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "David 1504, Mona Lisa from 1503, School of Athens 1511.",
+      "a": "Rome",
+      "no": {
+       "Milan": "mixes-the-people",
+       "Paris": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mona Lisa hangs in Paris today.",
+      "a": "Leonardo took it along, and the king got it",
+      "no": {
+       "Napoleon stole it from the Louvre": "mixes-the-dates",
+       "it was painted there": "says-more-than-we-know"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Shading so soft that no line can be seen, layer on thin layer.",
+      "a": "sfumato",
+      "no": {
+       "fresco": "mixes-the-people",
+       "maniera": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Paint is laid on wet plaster and dries with it.",
+      "a": "fresco",
+      "no": {
+       "sfumato": "mixes-the-people",
+       "bronze": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The High Renaissance ends about 1520, others say 1527.",
+      "a": "scholars set the border",
+      "no": {
+       "somebody read the calendar wrong": "slips-in-reckoning",
+       "painters stopped in 1520": "says-more-than-we-know"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Raphael died in 1520, Rome was sacked in 1527.",
+      "a": "Raphael's death",
+      "no": {
+       "the sack of Rome": "mixes-the-dates",
+       "both at once": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rome was sacked in 1527. Pontormo had begun his Deposition in Florence in 1525.",
+      "a": "not for how it was begun",
+      "no": {
+       "yes, it is proved": "says-more-than-we-know",
+       "yes, for Pontormo fled Rome": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Parmigianino died in 1540. The long-necked Madonna was not finished.",
+      "a": "parts of it are only begun",
+      "no": {
+       "he wrote that he hated it": "says-more-than-we-know",
+       "the neck shows it": "takes-choice-for-mistake"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A body is 8 heads long in life. In this picture it is 10.",
+      "a": "a quarter",
+      "no": {
+       "a tenth": "slips-in-reckoning",
+       "twice as long": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The painter of an overlong figure also drew hands from life, quite correctly.",
+      "a": "the length was wanted",
+      "no": {
+       "he had forgotten how to draw": "takes-choice-for-mistake",
+       "a pupil did the hands": "says-more-than-we-know"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Four pictures: 1498, 1511, 1528, 1540.",
+      "a": "two",
+      "no": {
+       "three": "slips-in-reckoning",
+       "one": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the School of Athens all lines of the hall meet at one point.",
+      "a": "between the two men in the middle",
+      "no": {
+       "far up in the ceiling": "mixes-the-people",
+       "at the left edge": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In the School of Athens a brooding man leans on a block of stone.",
+      "a": "Michelangelo's",
+      "no": {
+       "Parmigianino's": "mixes-the-dates",
+       "the king of France's": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Leonardo was born in 1452, Raphael in 1483.",
+      "a": "31 years",
+      "no": {
+       "69 years": "slips-in-reckoning",
+       "21 years": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The Mona Lisa is 77 cm high, David more than 500 cm.",
+      "a": "between 6 and 7",
+      "no": {
+       "about 50": "slips-in-reckoning",
+       "between 2 and 3": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A writer of 1550 praises Raphael. Another, in 1700, calls later art “mannered.”",
+      "a": "what taste ruled in 1700",
+      "no": {
+       "that the later art was bad": "takes-choice-for-mistake",
+       "who painted what": "mixes-the-people"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A book of 1900 calls Mannerism “decay,” a book of 1960 “a style of its own.”",
+      "a": "the way people look at it",
+      "no": {
+       "the pictures themselves": "says-more-than-we-know",
+       "the dates of the works": "mixes-the-dates"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Leonardo’s layers of paint are 1 to 2 thousandths of a millimeter thin. In one place they come to about 30 in all.",
+      "a": "15 to 30",
+      "no": {
+       "2 or 3": "slips-in-reckoning",
+       "300 to 600": "slips-in-reckoning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "balance-or-play",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "h": "balance and calm",
+     "m": "play with the rules",
+     "b": "found in both"
+    },
+    "items": [
+     {
+      "t": "Three figures form a triangle, and the child sits in its middle.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Every body has the length it has in life.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "All lines of the hall lead to the two men in the center.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "On the left as many people as on the right, and none crowds the other.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The light falls softly from one side over the whole room.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You know at once where each person stands.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Her weight rests on one leg, and the shoulders answer it.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Shadows melt into each other; nothing cries out.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The main person is also the first that you see.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The colors answer each other: red here, red there, blue between them.",
+      "g": "h",
+      "e": {
+       "m": "tell-as-m",
+       "b": "tell-as-b"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The neck is as long as the face twice over.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The main scene is small and far back; a stranger fills the front.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Pink, lime green and orange stand side by side.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The body twists like a flame, for no reason you can see.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The figures have no ground under their feet.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "One corner is packed, the other nearly empty.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A tiny man stands beside a giant column that carries nothing.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "You look for the center and do not find it.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The fingers are as long and thin as candles.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "He painted himself as a curved mirror shows him, with a huge hand.",
+      "g": "m",
+      "e": {
+       "h": "tell-as-h",
+       "b": "tell-as-b"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The scene comes from the Bible.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It was ordered by a church.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It was painted in oil on a wooden panel.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The painter had studied ancient statues.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A rich family paid for it.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "He drew many sheets before he began.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The artist worked in Rome for some time.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Young people learned in the workshop and helped with the background.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The cloth falls in many folds.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It hangs in a museum today.",
+      "g": "b",
+      "e": {
+       "h": "tell-as-h",
+       "m": "tell-as-m"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-questions",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Raphael, School of Athens, 1509 to 1511, Vatican",
+      "b": "Pontormo, Deposition, about 1525 to 1528, Florence",
+      "k": "a hall with one center against a ring of figures without a floor"
+     },
+     {
+      "a": "Leonardo, Mona Lisa, from 1503, Louvre",
+      "b": "Parmigianino, Madonna with the Long Neck, about 1535 to 1540, Uffizi",
+      "k": "a body as in life against a stretched one; look at the hands of both"
+     },
+     {
+      "a": "Michelangelo, David, 1501 to 1504, Florence",
+      "b": "Giambologna, Mercury, about 1580, Florence",
+      "k": "one stands firmly, one touches the ground with a single foot"
+     },
+     {
+      "a": "Leonardo, Last Supper, about 1495 to 1498, Milan",
+      "b": "Tintoretto, Last Supper, 1592 to 1594, Venice",
+      "k": "the table faces you, or runs slantwise into the dark"
+     },
+     {
+      "a": "Raphael, Alba Madonna, about 1510, Washington",
+      "b": "Bronzino, Eleonora of Toledo with her son Giovanni, about 1545, Uffizi",
+      "k": "a round, open group against two cool, still figures in splendid dress"
+     }
+    ]
+   },
+   "materials": "two pictures in a book or on the page of a museum; paper folded into four; pencil",
+   "setup": "first picture: {a} | second picture: {b}",
+   "ask": "answer the same four questions for each: where does your eye go first? can you tell where each figure stands? are the bodies as in life? are the colors calm or loud? | compare the answers in pairs | a hint: {k} | write what each painter may have wanted, and mark what is only your guess | which would you rather have before you for an hour, and why?",
+   "watch": [
+    {
+     "see": "you write only “nicer” or “uglier”",
+     "means": "say what you see that makes it so",
+     "next": "begin with: the neck, the floor, the light"
+    },
+    {
+     "see": "you think the second painter could not draw",
+     "means": "look at one hand or one fold: how carefully is it done?",
+     "next": "which parts did he leave alone, and which did he stretch?"
+    },
+    {
+     "see": "you state why he did it as if he had told you",
+     "means": "hardly any painter left a reason",
+     "next": "write “perhaps”"
+    }
+   ],
+   "safety": "use the page of the museum if you search on the web; some old pictures show bare bodies or suffering, and you may choose another pair"
+  },
+  {
+   "id": "mend-the-style-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "After Raphael art went downhill.",
+      "e": "a judgment; many now see a new aim, not less skill"
+     },
+     {
+      "x": "He made the neck so long because he could not measure.",
+      "e": "he drew correctly elsewhere; the length was wanted"
+     },
+     {
+      "x": "Michelangelo painted the whole ceiling lying on his back.",
+      "e": "he stood and bent his head back; he drew himself like that beside a poem"
+     },
+     {
+      "x": "The Sack of Rome in 1527 created Mannerism.",
+      "e": "Pontormo had begun his Deposition in 1525; unrest may have played a part"
+     },
+     {
+      "x": "In 1520 the High Renaissance ended and Mannerism began.",
+      "e": "later scholars set such borders; styles overlap"
+     },
+     {
+      "x": "Sfumato means that the picture is out of focus.",
+      "e": "the shading is very fine and exact; only the lines are missing"
+     },
+     {
+      "x": "The Mona Lisa is famous only because it is the best.",
+      "e": "it became world famous after the theft of 1911, too; fame has more than one cause"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you read under a picture: “{x}”",
+   "ask": "is it a fact, a judgment or a guess? | what would you have to see or read to check it? | compare: {e} | write a better line for the wall of a museum: name, place, year, one thing to look at | does your line leave visitors free to like it or not?",
+   "watch": [
+    {
+     "see": "you write “this is wrong” under a judgment",
+     "means": "one can disagree with it, not disprove it",
+     "next": "say what it leaves out"
+    },
+    {
+     "see": "your line for the wall is five sentences long",
+     "means": "visitors stand in front of it for a minute",
+     "next": "keep the one thing to look at"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "who made it?",
+  "num.i1.why": "the Mona Lisa, from 1503",
+  "num.i2": "who made it?",
+  "num.i2.why": "the School of Athens, 1509 to 1511",
+  "num.i3": "who made it?",
+  "num.i3.why": "the Sistine Chapel, 1508 to 1512",
+  "num.i4": "who made it?",
+  "num.i4.why": "about 1535 to 1540, left unfinished",
+  "num.i5": "who made it?",
+  "num.i5.why": "the Deposition, about 1525 to 1528",
+  "num.i6": "who made it?",
+  "num.i6.why": "David, 1501 to 1504",
+  "num.i7": "who made it?",
+  "num.i7.why": "the Last Supper, about 1495 to 1498",
+  "num.i8": "which painter was it?",
+  "num.i8.why": "Leonardo lived to 67, Michelangelo to 88",
+  "num.i9": "which of the two styles did he live to see?",
+  "num.i9.why": "he worked before 1520 and long after",
+  "num.i10": "how many years lie between the end of one and the start of the other?",
+  "num.i10.why": "1525 − 1511",
+  "num.i11": "how long did it take, roughly?",
+  "num.i11.why": "1508 to 1512",
+  "num.i12": "what do we know?",
+  "num.i12.why": "he kept it with him",
+  "num.i13": "in which city was the last one painted?",
+  "num.i13.why": "in the Vatican, for Pope Julius II",
+  "num.i14": "how did it come to France?",
+  "num.i14.why": "King Francis I acquired it",
+  "num.i15": "what is it called?",
+  "num.i15.why": "from the Italian word for smoke",
+  "num.i16": "what is it called?",
+  "num.i16.why": "so the wall must be done piece by piece",
+  "num.i17": "why do the dates differ?",
+  "num.i17.why": "the people of the time did not use the name",
+  "num.i18": "what came first?",
+  "num.i18.why": "7 years earlier",
+  "num.i19": "can the sack have been the reason for its style?",
+  "num.i19.why": "the work was under way two years before",
+  "num.i20": "how do we know?",
+  "num.i20.why": "an angel's face and the columns",
+  "num.i21": "by how much was it stretched?",
+  "num.i21.why": "2 of 8",
+  "num.i22": "what follows?",
+  "num.i22.why": "he could do otherwise",
+  "num.i23": "how many of them were done after Raphael's death in 1520?",
+  "num.i23.why": "1528 and 1540",
+  "num.i24": "where does it lie?",
+  "num.i24.why": "so the eye goes to Plato and Aristotle",
+  "num.i25": "whose features may he have?",
+  "num.i25.why": "he was painting the ceiling close by",
+  "num.i26": "how much older was Leonardo?",
+  "num.i26.why": "1483 − 1452",
+  "num.i27": "how many Mona Lisas would stand on each other beside David?",
+  "num.i27.why": "500 ÷ 77",
+  "num.i28": "what does the second word tell us?",
+  "num.i28.why": "a judgment tells about the judge, too",
+  "num.i29": "what has changed?",
+  "num.i29.why": "the same works, other questions",
+  "num.i30": "how many layers can that be?",
+  "num.i30.why": "30 ÷ 2 and 30 ÷ 1",
+  "tell": "which aim does this detail serve?",
+  "tell.h": "order, natural proportions, a clear center: High Renaissance",
+  "tell.m": "stretched, crowded, strange on purpose: Mannerism",
+  "tell.b": "subject, material or trade that both share",
+  "tell.r1": "a firm, restful form",
+  "tell.r2": "natural proportions",
+  "tell.r3": "one clear center",
+  "tell.r4": "both sides weigh alike",
+  "tell.r5": "one light, one room",
+  "tell.r6": "clear space",
+  "tell.r7": "a body at ease",
+  "tell.r8": "soft and calm",
+  "tell.r9": "order of importance",
+  "tell.r10": "an even whole",
+  "tell.r11": "stretched on purpose",
+  "tell.r12": "order turned round",
+  "tell.r13": "colors that startle",
+  "tell.r14": "grace beyond nature",
+  "tell.r15": "space is left open",
+  "tell.r16": "weight unevenly set",
+  "tell.r17": "sizes do not fit",
+  "tell.r18": "no place to rest",
+  "tell.r19": "elegance beyond nature",
+  "tell.r20": "Parmigianino, about 1524",
+  "tell.r21": "in both",
+  "tell.r22": "in both",
+  "tell.r23": "in both",
+  "tell.r24": "in both",
+  "tell.r25": "in both",
+  "tell.r26": "in both",
+  "tell.r27": "in both",
+  "tell.r28": "in both",
+  "tell.r29": "in both; how it falls may differ",
+  "tell.r30": "it says nothing about the aim"
+ },
+ "jobs": {
+  "number": "who-where-when",
+  "new place": "balance-or-play",
+  "find the error": "mend-the-style-claim"
+ },
+ "left_out": {
+  "which rule was bent": "mannerism",
+  "how perspective works": "linear-perspective-renaissance",
+  "patrons": "patronage"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)",
+  "https://en.wikipedia.org/wiki/Alba_Madonna",
+  "https://en.wikipedia.org/wiki/Flying_Mercury_(Giambologna)",
+  "https://en.wikipedia.org/wiki/High_Renaissance",
+  "https://en.wikipedia.org/wiki/The_School_of_Athens",
+  "https://en.wikipedia.org/wiki/Mona_Lisa",
+  "https://en.wikipedia.org/wiki/Sfumato",
+  "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+  "https://en.wikipedia.org/wiki/The_Deposition_from_the_Cross_(Pontormo)",
+  "https://en.wikipedia.org/wiki/Madonna_with_the_Long_Neck",
+  "https://www.uffizi.it/en/artworks/eleonora-di-toledo",
+  "https://uffizi.it/en/artworks/parmigianino-madonna-long-neck",
+  "https://www.esrf.fr/news/general-old/general-2010/new-light-on-leonardo-da-vinci2019s-faces"
+ ]
+}

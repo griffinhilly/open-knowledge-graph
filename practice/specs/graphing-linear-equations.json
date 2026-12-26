@@ -1,0 +1,559 @@
+{
+ "topic": "graphing-linear-equations",
+ "learner": "self",
+ "understand": {
+  "all": "the graph shows every pair that makes the equation true; a point is on the line exactly when its numbers fit",
+  "three": "two points fix the line, a third is a check",
+  "ways": "three ways: start and slope, both crossings, a table",
+  "special": "y = 5 is level, x = 3 is upright",
+  "scale": "the picture depends on the scale of the axes, the slope does not"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "finds the graph that goes with an equation"
+  },
+  "cross": {
+   "claim": "produce",
+   "does": "finds the crossing points that are needed for the drawing"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tests points, chooses a way to draw, reads special lines and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "draws one line in three ways and uses each as a check of the others"
+  }
+ },
+ "errors": {
+  "plots-the-slope-as-a-point": {
+   "looks": "marks the slope as a point",
+   "suggests": "the slope is a move from one point to the next",
+   "next": "start on the line, then go across and up or down"
+  },
+  "mixes-up-level-and-upright": {
+   "looks": "mixes up x = number and y = number",
+   "suggests": "the equation names the coordinate that never changes",
+   "next": "write down three points that fit"
+  },
+  "trusts-two-points": {
+   "looks": "sees no need for a third point",
+   "suggests": "two points always lie on some line, also when one is wrong",
+   "next": "work out a third point"
+  },
+  "thinks-the-line-ends-at-the-points": {
+   "looks": "counts only the marked points",
+   "suggests": "every pair that fits lies on the line, also between and beyond",
+   "next": "put x = 1.5 in"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "reads-the-graph-as-a-picture": {
+   "looks": "reads the line as a road seen from the side",
+   "suggests": "the graph shows numbers, not the landscape",
+   "next": "read the words on both axes"
+  },
+  "forgets-that-things-are-whole": {
+   "looks": "allows parts of things that only come whole",
+   "suggests": "the equation allows it, the story does not",
+   "next": "can you buy half of it?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out the value at 0",
+   "suggests": "the starting value is there before any step is taken",
+   "next": "put 0 in for x. What is y there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pick-the-right-graph",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "graphPick",
+   "items": 8,
+   "params": {
+    "forms": [
+     "line"
+    ]
+   }
+  },
+  {
+   "id": "two-points-to-draw-with",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "yIntercept",
+     "xIntercept"
+    ]
+   }
+  },
+  {
+   "id": "on-the-line-or-off",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "grli",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 2x − 1",
+      "a": "(3, 5)",
+      "no": {
+       "(5, 3)": "swaps-x-and-y",
+       "(2, −1)": "plots-the-slope-as-a-point"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = −x + 4",
+      "a": "(4, 4)",
+      "no": {
+       "(4, 0)": "loses-the-minus",
+       "(−1, 5)": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = (3/4)x + 2",
+      "a": "4 right and 3 up",
+      "no": {
+       "3 right and 4 up": "divides-run-by-rise",
+       "at (3, 4)": "plots-the-slope-as-a-point"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = −2x + 3",
+      "a": "1 right and 2 down",
+      "no": {
+       "1 right and 2 up": "loses-the-minus",
+       "2 left and 1 down": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 5",
+      "a": "level, 5 above the x-axis",
+      "no": {
+       "upright, 5 to the right": "mixes-up-level-and-upright",
+       "the single point (0, 5)": "thinks-the-line-ends-at-the-points"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x = −2",
+      "a": "upright, 2 left of the y-axis",
+      "no": {
+       "level, 2 below the x-axis": "mixes-up-level-and-upright",
+       "the single point (−2, 0)": "thinks-the-line-ends-at-the-points"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 0",
+      "a": "the x-axis",
+      "no": {
+       "the y-axis": "mixes-up-level-and-upright",
+       "no line at all": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(3, −1), (3, 0), (3, 7)",
+      "a": "x = 3",
+      "no": {
+       "y = 3": "mixes-up-level-and-upright",
+       "y = 3x": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "3x + 5y = 30",
+      "a": "(10, 0) and (0, 6)",
+      "no": {
+       "(3, 0) and (0, 5)": "plots-the-slope-as-a-point",
+       "(6, 0) and (0, 10)": "mixes-up-the-two-intercepts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = 7x",
+      "a": "one more point, such as (1, 7)",
+      "no": {
+       "nothing, one point is enough": "trusts-two-points",
+       "the point (7, 1)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = (2/5)x + 1",
+      "a": "−5, 0, 5",
+      "no": {
+       "1, 2, 3": "does-not-test-the-claim",
+       "2, 4, 6": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lou found (0, 1), (2, 5) and (4, 8) for one straight line.",
+      "a": "One point is wrong.",
+      "no": {
+       "All three are right.": "does-not-test-the-claim",
+       "The line has a bend.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lou marks only two points for each line.",
+      "a": "A wrong point is not noticed.",
+      "no": {
+       "The line gets too short.": "thinks-the-line-ends-at-the-points",
+       "Two points do not fix a line.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "y = 2x + 1",
+      "a": "Yes, (0.5, 2).",
+      "no": {
+       "No, only whole numbers count.": "thinks-the-line-ends-at-the-points",
+       "Yes, (0.5, 1).": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = 3x + 2 is to pass through (k, 14).",
+      "a": "4",
+      "no": {
+       "12": "stops-one-step-early",
+       "44": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One graph has 1 square for each unit on the y-axis, another 1 square for every 10 units.",
+      "a": "only how steep it looks",
+      "no": {
+       "its slope": "does-not-test-the-claim",
+       "the points on it": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A line goes down from left to right and crosses the y-axis above 0.",
+      "a": "y = −3x + 2",
+      "no": {
+       "y = 3x + 2": "loses-the-minus",
+       "y = −3x − 2": "puts-the-intercept-on-the-wrong-side"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A line goes up and crosses the x-axis at 3.",
+      "a": "y = 2x − 6",
+      "no": {
+       "y = 2x + 3": "mixes-up-the-two-intercepts",
+       "y = −2x + 6": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "y = 4x and y = 4x + 3",
+      "a": "The second lies 3 higher.",
+      "no": {
+       "The second is steeper.": "swaps-slope-and-intercept",
+       "The second lies 3 to the right.": "mixes-up-the-two-intercepts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y = x and y = 5x",
+      "a": "The second is steeper.",
+      "no": {
+       "The second lies 5 higher.": "swaps-slope-and-intercept",
+       "They never meet.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "y = x² with x = 0, 1, 2 gives 0, 1, 4.",
+      "a": "No, the steps 1 and 3 differ.",
+      "no": {
+       "Yes, three points were found.": "trusts-two-points",
+       "Yes, y grows with x.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "x: −1, 0, 1, 2\ny: 7, 4, 2, −2",
+      "a": "2",
+      "no": {
+       "4": "may-be-guessing",
+       "−2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: y = 3 − 2x\nLine 2: mark (0, 3)\nLine 3: from there 1 right, 2 up",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 2x − 3y = 6\nLine 2: crossings (3, 0) and (0, 2)\nLine 3: draw the line through them",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y = (1/2)x − 1\nLine 2: mark (0, −1)\nLine 3: from there 2 right, 1 up, to (2, 0)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Hours across, miles up. Two walkers start at 0. Ines’s line is steeper than Paul’s.",
+      "a": "Ines is faster.",
+      "no": {
+       "Ines started earlier.": "gives-the-y-intercept",
+       "Ines walks uphill.": "reads-the-graph-as-a-picture"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Minutes across, distance from home up. The line is level for 10 minutes.",
+      "a": "The distance from home stays the same.",
+      "no": {
+       "The person walks on flat ground.": "reads-the-graph-as-a-picture",
+       "The person walks steadily away.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A ticket costs 4 dollars: y = 4x.",
+      "a": "6 single points",
+      "no": {
+       "a line through all x": "forgets-that-things-are-whole",
+       "1 point at (5, 20)": "thinks-the-line-ends-at-the-points"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = −(3/2)x + 6",
+      "a": "at 4",
+      "no": {
+       "at 6": "mixes-up-the-two-intercepts",
+       "at −4": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2y = 6x + 8",
+      "a": "mark (0, 4)",
+      "no": {
+       "mark (0, 8)": "divides-one-part-only",
+       "mark (6, 8)": "plots-the-slope-as-a-point"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-three-ways",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "y = 2x − 4",
+      "b": "(0, −4)",
+      "g": "1 right, 2 up",
+      "c": "(2, 0) and (0, −4)",
+      "t": "−1, 1, 3",
+      "v": "−6, −2, 2"
+     },
+     {
+      "e": "y = −(1/2)x + 3",
+      "b": "(0, 3)",
+      "g": "2 right, 1 down",
+      "c": "(6, 0) and (0, 3)",
+      "t": "−2, 2, 4",
+      "v": "4, 2, 1"
+     },
+     {
+      "e": "y = −3x + 6",
+      "b": "(0, 6)",
+      "g": "1 right, 3 down",
+      "c": "(2, 0) and (0, 6)",
+      "t": "1, 3, 4",
+      "v": "3, −3, −6"
+     },
+     {
+      "e": "y = (2/3)x + 2",
+      "b": "(0, 2)",
+      "g": "3 right, 2 up",
+      "c": "(−3, 0) and (0, 2)",
+      "t": "−6, 3, 6",
+      "v": "−2, 4, 6"
+     },
+     {
+      "e": "y = x − 5",
+      "b": "(0, −5)",
+      "g": "1 right, 1 up",
+      "c": "(5, 0) and (0, −5)",
+      "t": "1, 2, 7",
+      "v": "−4, −3, 2"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, three pencils or three kinds of marks",
+   "setup": "the line is {e}",
+   "ask": "way one, start and slope: mark {b} and go {g}; make small crosses | way two, crossings: put y = 0 in, then x = 0; mark {c} with small circles | way three, a table for x = {t}; you should get {v}; make small squares | lay a ruler along all marks: do they lie on one line? | choose one point on the line that you did not mark and test it in the equation | choose one point off the line and test it too | which way was the quickest here, and when would another be better? two sentences",
+   "watch": [
+    {
+     "see": "one mark is off the line",
+     "means": "a slip in that one way",
+     "next": "do this point again; the other marks show where it should be"
+    },
+    {
+     "see": "the slope steps go the wrong way",
+     "means": "a minus was lost",
+     "next": "walk the line from left to right"
+    },
+    {
+     "see": "the line stops at the last mark",
+     "means": "the marks are only some of its points",
+     "next": "draw it past them and put small arrows at the ends"
+    },
+    {
+     "see": "all marks fit",
+     "means": "three ways agree, which is a strong check",
+     "next": "try a line through (0, 0): which way fails there?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "drawing by hand on the screen": "no generator; the card does it",
+  "two lines at once": "systems-graphing"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-2-graph-linear-equations-in-two-variables",
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-3-graph-with-intercepts"
+ ],
+ "lines": {
+  "grli.i1": "Which point lies on the line? Tap one. Then tap the check mark.",
+  "grli.i1.why": "2 · 3 − 1 = 5.",
+  "grli.i2": "Which point does not lie on the line? Tap one. Then tap the check mark.",
+  "grli.i2.why": "x = 4 gives 0. x = −1 gives 1 + 4 = 5.",
+  "grli.i3": "You marked (0, 2). Where is the next point? Tap one. Then tap the check mark.",
+  "grli.i3.why": "Rise 3 over run 4 leads to (4, 5).",
+  "grli.i4": "You marked (0, 3). Where is the next point? Tap one. Then tap the check mark.",
+  "grli.i4.why": "−2 is −2/1. It leads to (1, 1).",
+  "grli.i5": "What does the graph look like? Tap one. Then tap the check mark.",
+  "grli.i5.why": "y is always 5, and x may be anything.",
+  "grli.i6": "What does the graph look like? Tap one. Then tap the check mark.",
+  "grli.i6.why": "x is always −2, and y may be anything.",
+  "grli.i7": "Which line is it? Tap one. Then tap the check mark.",
+  "grli.i7.why": "Every point of the x-axis has y = 0.",
+  "grli.i8": "Which equation holds for all of them? Tap one. Then tap the check mark.",
+  "grli.i8.why": "Only the first number stays the same.",
+  "grli.i9": "Which two points are quickest for the drawing? Tap one. Then tap the check mark.",
+  "grli.i9.why": "30/3 = 10 on the x-axis, 30/5 = 6 on the y-axis.",
+  "grli.i10": "Both crossings are (0, 0). What helps? Tap one. Then tap the check mark.",
+  "grli.i10.why": "One point does not fix a line.",
+  "grli.i11": "Which x are handy for a table? Tap one. Then tap the check mark.",
+  "grli.i11.why": "With multiples of 5 every y is a whole number: −1, 1, 3.",
+  "grli.i12": "What does the check show? Tap one. Then tap the check mark.",
+  "grli.i12.why": "From the first to the second it goes 4 up, from the second to the third only 3.",
+  "grli.i13": "What is the risk? Tap one. Then tap the check mark.",
+  "grli.i13.why": "Two points always give some line. A third shows whether it is the right one.",
+  "grli.i14": "Is there a point on the line with x = 0.5? Tap one. Then tap the check mark.",
+  "grli.i14.why": "2 · 0.5 + 1 = 2.",
+  "grli.i15": "What is k? Tap one. Then tap the check mark.",
+  "grli.i15.why": "3k + 2 = 14, so 3k = 12.",
+  "grli.i16": "What changes for y = 5x? Tap one. Then tap the check mark.",
+  "grli.i16.why": "The numbers of the points stay the same. Always read the scale.",
+  "grli.i17": "Which equation could it be? Tap one. Then tap the check mark.",
+  "grli.i17.why": "Down: negative slope. Above 0: positive number at the end.",
+  "grli.i18": "Which equation could it be? Tap one. Then tap the check mark.",
+  "grli.i18.why": "At x = 3 it is 0, and the slope is positive.",
+  "grli.i19": "How do their graphs differ? Tap one. Then tap the check mark.",
+  "grli.i19.why": "For every x its y is 3 more. The slope is the same.",
+  "grli.i20": "How do their graphs differ? Tap one. Then tap the check mark.",
+  "grli.i20.why": "Both go through (0, 0).",
+  "grli.i21": "Is the graph a straight line? Tap one. Then tap the check mark.",
+  "grli.i21.why": "On a line equal steps of x bring equal steps of y.",
+  "grli.i22": "One y is wrong. Which one? Tap one. Then tap the check mark.",
+  "grli.i22.why": "The line goes 3 down each time: 7, 4, 1, −2.",
+  "grli.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i23.why": "The slope is −2: go 2 down, to (1, 1).",
+  "grli.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i24.why": "x = 0 gives −3y = 6, so y = −2.",
+  "grli.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i25.why": "(1/2) · 2 − 1 = 0, so (2, 0) fits.",
+  "grli.i26": "What does it tell? Tap one. Then tap the check mark.",
+  "grli.i26.why": "Steeper means more miles in each hour.",
+  "grli.i27": "What does the graph tell about those minutes? Tap one. Then tap the check mark.",
+  "grli.i27.why": "A level line means that y, the distance, does not change. It says nothing about hills.",
+  "grli.i28": "What should the drawing for 0 to 5 tickets be? Tap one. Then tap the check mark.",
+  "grli.i28.why": "You buy 0, 1, 2, 3, 4 or 5 tickets, never half a ticket.",
+  "grli.i29": "Where does the line cross the x-axis? Tap one. Then tap the check mark.",
+  "grli.i29.why": "−(3/2) · 4 + 6 = 0.",
+  "grli.i30": "How do you start the drawing? Tap one. Then tap the check mark.",
+  "grli.i30.why": "Divide by 2 first: y = 3x + 4."
+ }
+}

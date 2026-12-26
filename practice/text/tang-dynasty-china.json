@@ -1,0 +1,180 @@
+{
+ "title": "Tang China",
+ "intro": "You are learning about China under the Tang, from 618 to 907, and how well each thing about it is known.",
+ "errors": {
+  "tang-as-k": {
+   "means": "You chose “well attested” where it does not fit. It may be told often, or with an exact number.",
+   "next": "Ask who could have counted or seen it, and when it was written down."
+  },
+  "tang-as-d": {
+   "means": "You chose “disputed” where it does not fit. It is long ago, so nothing may seem certain.",
+   "next": "Some things are dated, printed or dug up. Is there such a proof here?"
+  },
+  "tang-as-f": {
+   "means": "You chose “false” where it does not fit. It may surprise you, or be told as disputed.",
+   "next": "False needs a source that says otherwise. Name it."
+  },
+  "src-over": {
+   "means": "You drew more from it than it gives. One case or one number can seem to stand for all.",
+   "next": "Ask: of whom does it speak, and of whom not?"
+  },
+  "src-miss": {
+   "means": "You may have read it or worked it out wrongly. The words and numbers are all there.",
+   "next": "Go back and check which year, which group and whether it is more or less."
+  }
+ },
+ "tasks": {
+  "how-well-is-it-known": {
+   "title": "How well is it known?",
+   "about": "This checks that you can say whether a statement is well attested, disputed or false."
+  },
+  "what-does-it-tell-us": {
+   "title": "What does it tell us?",
+   "about": "This checks that you can draw from a source or number only what it gives."
+  },
+  "two-voices-on-one-matter": {
+   "title": "Two voices",
+   "materials": "paper and pencil",
+   "setup": "The matter: {m}\nVoice A:\n{a}\nVoice B:\n{b}",
+   "say": "What does each voice know, and from where?\nWhat does it not know, or not say?\nWhere do they agree, and where not?\nThen compare: {k}.\nWrite three sentences on the matter: one with “it is certain that,” one with “it is disputed,” one with “we do not know.”\nWhose voice is missing altogether?",
+   "watch": [
+    {
+     "see": "If you decide which voice is lying:",
+     "means": "Often both speak of different things.",
+     "next": "Ask what question each of them answers."
+    },
+    {
+     "see": "If you write a number of dead as certain:",
+     "means": "The counts do not allow that.",
+     "next": "Write “very many” and add why nobody knows."
+    },
+    {
+     "see": "If you notice a missing voice, such as that of enslaved people:",
+     "means": "That is a gap in the sources and not in their lives.",
+     "next": "Write a question for one of them, and do not invent the answer."
+    }
+   ],
+   "safety": "War and slavery occur here. Nobody has to picture cruelty or act it out. Whoever has lived through war may leave this card and choose another."
+  },
+  "one-day-inside-the-walls": {
+   "title": "A day inside the walls",
+   "materials": "paper and pencil",
+   "setup": "A day in Chang’an, around the year 740:\n{p}\nAn hour that has to be in it:\n{h}",
+   "say": "List six things from the lesson that are attested: walls, wards, markets, drums, temples, tea …\nWrite the day in ten sentences, and use at least four of them.\nUnderline in blue what is attested, and in green what you made up.\nLet the person want something that has nothing to do with being foreign or being a woman.\nSwap with a partner or read it again tomorrow. Is there something from the wrong time in it?",
+   "watch": [
+    {
+     "see": "If a potato, a clock with hands or a paper cup turns up:",
+     "means": "These belong to other times or places.",
+     "next": "Replace it with something from your list."
+    },
+    {
+     "see": "If your person is only “exotic”:",
+     "means": "Then you see the costume and not the person.",
+     "next": "Give the person a worry and a joke."
+    },
+    {
+     "see": "If more is green than blue:",
+     "means": "That is what historical stories are like.",
+     "next": "Write a note below that says so."
+    }
+   ],
+   "safety": "When you read it aloud, use no accent, no costume and no made-up “foreign” way of speaking."
+  }
+ },
+ "lines": {
+  "tang": "A statement about Tang China. How well is it known? Tap one. Then tap the check mark.",
+  "tang.w1": "The year is printed in the roll itself. It is in the British Library.",
+  "tang.w2": "From 690 to 705 she ruled under it, the only woman in Chinese history to do so.",
+  "tang.w3": "The wreck has been found. Its bowls show where much of the cargo was made.",
+  "tang.w4": "Drums opened the markets at noon, and gongs closed them before dusk.",
+  "tang.w5": "People from many lands brought their faith along.",
+  "tang.w6": "The rules shut them out, however learned they were.",
+  "tang.w7": "He commanded troops at the frontier. In December 755 he marched on the capital.",
+  "tang.w8": "Great numbers of monks and nuns had to leave them.",
+  "tang.w9": "He did not pass, and he is still read as one of the great poets.",
+  "tang.w10": "A contract from Turfan names a young person who was sold for silk and coins. Nobody asked them.",
+  "tang.w11": "They were ended in 1905, almost a thousand years after the Tang.",
+  "tang.w12": "That is the gap between two counts of taxpayers. After the war many were simply no longer counted.",
+  "tang.w13": "Estimates go from 800,000 to a million. Nobody has an exact number.",
+  "tang.w14": "How much of that ancestry there was, and what followed from it, is disputed.",
+  "tang.w15": "Those who wrote her history disliked a woman on the throne. Some of the worst stories turn up centuries later.",
+  "tang.w16": "It is one modern estimate among several. The old counts do not allow a certain number.",
+  "tang.w17": "Much speaks for it, but the sources on his family are thin.",
+  "tang.w18": "It is often said and may be so. For that time there are only estimates.",
+  "tang.w19": "The number is an estimate, and who counts as foreign is hard to say.",
+  "tang.w20": "Among them were soldiers, monks, farmers, glassmakers, officials and enslaved people.",
+  "tang.w21": "Almost 400 years lie between them, and at the end of these the short Sui dynasty.",
+  "tang.w22": "Sons of merchants and artisans were shut out, and so were all women.",
+  "tang.w23": "The wreck near Belitung lay full of Chinese bowls. Sea trade was large.",
+  "tang.w24": "The governors in the provinces kept troops and taxes for themselves.",
+  "tang.w25": "They closed before dusk, and then the gates of the wards were shut.",
+  "tang.w26": "Of a thousand or two thousand a year, one or two in a hundred passed.",
+  "tang.w27": "Clay figures and pictures show them riding, and playing polo too.",
+  "tang.w28": "It is told that thousands of Christian and Zoroastrian clergy were forced out as well.",
+  "tang.w29": "She did so first. Then she took the throne herself.",
+  "tang.w30": "Those were mostly rich women in cities. In the country women worked at the loom and in the house.",
+  "tang.k": "Well attested: sources and finds support it.",
+  "tang.d": "Disputed or only estimated.",
+  "tang.f": "False: sources speak against it.",
+  "src.i1": "How long did the Tang rule without these years? Tap one. Then tap the check mark.",
+  "src.i1.why": "907 − 618 = 289, and 289 − 15 = 274.",
+  "src.i2": "What can one say for certain? Tap one. Then tap the check mark.",
+  "src.i2.why": "Many had fled, and many offices no longer counted. War and hunger killed very many people, and nobody knows how many.",
+  "src.i3": "How many is that? Tap one. Then tap the check mark.",
+  "src.i3.why": "Two of every hundred. Most candidates went home again.",
+  "src.i4": "About how many a year? Tap one. Then tap the check mark.",
+  "src.i4.why": "6,600 ÷ 289 is about 22.8. So most officials came into office in other ways.",
+  "src.i5": "What does it show? Tap one. Then tap the check mark.",
+  "src.i5.why": "A grave like that belonged to a rich family. It tells little about a farmer’s wife.",
+  "src.i6": "What does it show? Tap one. Then tap the check mark.",
+  "src.i6.why": "We hear buyer and seller. What the young person thought is not written.",
+  "src.i7": "What does one learn from it? Tap one. Then tap the check mark.",
+  "src.i7.why": "He wanted to do good for his parents by giving away a holy text.",
+  "src.i8": "What can the line show us? Tap one. Then tap the check mark.",
+  "src.i8.why": "He was held in the city himself. A poem gives us feelings, and no count.",
+  "src.i9": "What follows? Tap one. Then tap the check mark.",
+  "src.i9.why": "A hostile source can still contain facts. Compare it with others.",
+  "src.i10": "What does it show? Tap one. Then tap the check mark.",
+  "src.i10.why": "One ship and two worlds. It does not say how much went by land.",
+  "src.i11": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i11.why": "So a workshop works that produces for far-off buyers.",
+  "src.i12": "What does that show? Tap one. Then tap the check mark.",
+  "src.i12.why": "A curfew keeps order and control. By day the gates were open.",
+  "src.i13": "What may be the reason? Tap one. Then tap the check mark.",
+  "src.i13.why": "After the war distrust of people from Central Asia grew. He himself had fought for the Tang.",
+  "src.i14": "How does that fit with “the open Tang”? Tap one. Then tap the check mark.",
+  "src.i14.why": "Both belong to the picture: the temples in Chang’an and the dead of Yangzhou.",
+  "src.i15": "What does one learn from the order? Tap one. Then tap the check mark.",
+  "src.i15.why": "One seldom forbids what nobody does.",
+  "src.i16": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i16.why": "A law shows what the court wanted. Pictures can show what people did.",
+  "src.i17": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "src.i17.why": "A hard exam can be fair. This one was closed to many from the start.",
+  "src.i18": "What does that show? Tap one. Then tap the check mark.",
+  "src.i18.why": "Rich families could still pay for years of study.",
+  "src.i19": "What does her life show? Tap one. Then tap the check mark.",
+  "src.i19.why": "One life shows what was possible, and not what was usual.",
+  "src.i20": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i20.why": "Nobody writes a book on a drink that no one cares for.",
+  "src.i21": "What does it show? Tap one. Then tap the check mark.",
+  "src.i21.why": "Faith and science were not two camps.",
+  "src.i22": "What else, besides faith, was it about? Tap one. Then tap the check mark.",
+  "src.i22.why": "The treasury was empty after the wars. Dislike of a foreign faith was a reason as well.",
+  "src.i23": "What does that suggest? Tap one. Then tap the check mark.",
+  "src.i23.why": "They traded, and settled in many places along the way.",
+  "src.i24": "What is wrong? Tap one. Then tap the check mark.",
+  "src.i24.why": "That they learned the same books is right. The city belongs to a later time.",
+  "src.i25": "What is missing? Tap one. Then tap the check mark.",
+  "src.i25.why": "Such figures are found in graves. They show how some artists saw strangers. Soldiers, monks and mothers with children are missing.",
+  "src.i26": "Who is right? Tap one. Then tap the check mark.",
+  "src.i26.why": "The capital shone, and the war of 755 to 763 destroyed the lives of very many.",
+  "src.i27": "Why do some scholars object? Tap one. Then tap the check mark.",
+  "src.i27.why": "Where each thing lay tells a story. Whoever digs for sale often does not write it down.",
+  "src.i28": "What was the danger in this? Tap one. Then tap the check mark.",
+  "src.i28.why": "The court had wanted a strong frontier, and had made one man too strong.",
+  "src.i29": "What does that show about “The rebellion ended the Tang”? Tap one. Then tap the check mark.",
+  "src.i29.why": "907 − 763 = 144. It was weakened, and it lasted.",
+  "src.i30": "How do you read it? Tap one. Then tap the check mark.",
+  "src.i30.why": "Ask for whom a text was written, and what the writer hoped for."
+ }
+}

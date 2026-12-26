@@ -25,59 +25,92 @@ status: validated
 # Advanced Thesis Development
 
 ## Core Idea
-An advanced thesis goes beyond a simple claim to present a nuanced position that acknowledges complexity and establishes clear stakes for the reader. Strong theses make a specific argument, indicate the direction of evidence, and often refine or narrow scope over multiple drafts. The thesis serves as the backbone of composition, but the best theses emerge through revision rather than appearing fully formed.
+Your first thesis is a working version. After the draft, you know what you have really shown, so make the thesis fit it. Three moves help: cut it to size, add the reason, and grant something to the other side. Longer or louder is not better.
 
 ## How It's Best Learned
-Write an initial thesis, then revise it three times to become more specific and argumentative. Compare weak and strong thesis statements and discuss what distinguishes them.
+1. Write a first version of your thesis. Do not wait for a perfect one.
+2. Write your draft.
+3. For each paragraph, write one line: “This shows that …”
+4. Compare these lines with your thesis. Is it too large, too small, or beside the point?
+5. Cut it to size: who, where, when.
+6. Add the reason with “because” or “by.”
+7. Grant what is true on the other side with “although” or “but.”
+8. Cross out words that say nothing.
+
+If you are stuck, tell somebody what your text shows. Then write down your first sentence. You can also say it aloud to yourself.
 
 ## Common Misconceptions
-A thesis should be a question, not a statement. / A thesis should introduce all main points upfront. / A thesis should appeal to everyone rather than stake a position.
+- “The thesis must be perfect before I begin.” You often find it by writing.
+- “It must list all my points.” It may, but one thought that holds them together is often better.
+- “The longer, the more advanced.” Only new content counts.
+- “If I grant something, I look unsure.” You show that you know the other side and still hold your claim.
+- “My draft shows something else, so the draft is bad.” Perhaps the draft is right and the thesis is old.
 
 ## Questions
 
 ```yaml
-- question: "A student's initial thesis reads: 'Social media is harmful to teenagers.' After drafting her essay, she realizes she has argued specifically that image-comparison features harm adolescent girls' self-esteem more than mere exposure time does. The best course of action is:"
+- question: "First thesis: “Plants grow better with coffee grounds.” The draft shows only that a thin layer helped the beans in two pots. What is the best step?"
   type: multiple-choice
   options:
-    - "Keep the original thesis since it covers the essay's general topic"
-    - "Revise the thesis to match what the essay actually argues — something like 'Image-comparison features, not mere exposure time, drive disproportionate mental health harm in adolescent girls'"
-    - "Add more body paragraphs to broaden the essay to match the original thesis"
-    - "Add a parenthetical disclaimer clarifying 'especially for girls on certain platforms'"
+    - "Keep the thesis, since it is about plants"
+    - "Cut the thesis to what the pots show"
+    - "Write “certainly grow” to sound surer"
+    - "Leave out the two pots in the draft"
   answer: 1
-  explanation: "Advanced theses emerge through revision. Once drafting reveals what you actually argue, the thesis must be sharpened to match — not broadened to cover what you didn't argue. The revised thesis has specificity (a subgroup, a mechanism), complexity (design vs. exposure), and clear stakes. Keeping the vague original wastes everything the essay actually demonstrates."
+  explanation: "The thesis should promise just what the draft shows: a thin layer, beans, two pots. “Certainly” would only make the gap larger."
 
-- question: "Which of the following is the strongest advanced thesis?"
+- question: "Version 1: “The old mill should stay.” Which version adds a reason?"
   type: multiple-choice
   options:
-    - "'Climate change is a serious global problem that requires urgent action.'"
-    - "'Climate change affects many aspects of modern life.'"
-    - "'Although renewable energy adoption has accelerated, the persistence of fossil fuel subsidies suggests that market forces alone cannot achieve the emissions reductions required by 2050.'"
-    - "'Should we act on climate change? The answer is clearly yes.'"
+    - "“The old mill should really and truly stay.”"
+    - "“The old mill on Mill Street should stay.”"
+    - "“The old mill should stay, for it can still grind.”"
+    - "“It costs a lot, but the old mill should stay.”"
   answer: 2
-  explanation: "Option C has all three marks of an advanced thesis: specificity (fossil fuel subsidies as the mechanism), complexity (acknowledges the genuine progress of renewable adoption before complicating it), and clear stakes (the claim that markets alone are insufficient is contestable and consequential). Options A and B are too vague to be argued; option D is framed as a question and then collapses into an obvious answer."
+  explanation: "“For it can still grind” answers “Why?” One of the others is only louder, one names the place, and one grants the cost."
 
-- question: "A strong advanced thesis should enumerate all of the essay's main supporting points upfront so the reader knows what to expect."
+- question: "A thesis must list all the points of the essay."
   type: true-false
   answer: false
-  explanation: "This is a common misconception that produces mechanical, list-like thesis statements. An advanced thesis makes one nuanced central claim with specificity and complexity — it does not preview every sub-argument. The essay's job is to develop the argument; the thesis's job is to state what argument is being made."
+  explanation: "It can, and in a short essay that sometimes helps. But one thought that holds the points together is often stronger than a list."
 
-- question: "Acknowledging a counterargument or concession within the thesis itself — using a structure like 'Although X, the more important factor is Y because...' — generally strengthens rather than weakens the argument."
+- question: "It can be right to change the thesis after the draft is finished."
   type: true-false
   answer: true
-  explanation: "A concession within the thesis signals intellectual honesty and names the complication the essay will need to address. It prevents body paragraphs from ignoring the strongest version of the opposing view and increases the writer's credibility. A thesis that preemptively accounts for the counterargument is already a stronger argument than one that pretends the counterargument doesn't exist."
+  explanation: "While writing, you find out what you can really show. If that is something other than planned, the thesis at the top has to follow, and the beginning with it."
 
-- question: "Why is the instruction 'write your thesis first, then support it' potentially misleading advice for developing an advanced thesis?"
+- question: "Take “Fairy tales are important” through the three moves: cut to size, reason, grant."
   type: short-answer
-  answer: "Most first-draft theses are too broad, too weak, or too settled because the writer hasn't yet discovered what they actually argue. The real argument emerges through drafting the body — working through evidence and reasoning reveals what the essay actually demonstrates. Once that is clear, the writer returns to the thesis and sharpens it to match. The best advanced theses are often written or rewritten last, functioning as precise summaries of a completed argument rather than initial commitments. Treating the thesis as fixed from the start prevents this necessary revision."
-  explanation: "This is the topic's deepest insight. Experienced writers treat the initial thesis as a working hypothesis, not a contract. The discipline of revision — discovering what you argued and then stating it precisely — is what separates an advanced thesis from a serviceable one."
+  answer: "For example: “Some fairy tales frighten small children; but told aloud by somebody they trust, they help them to talk about fear.”"
+  explanation: "Who: small children. Reason or means: told aloud, they help to talk about fear. Granted: some of them frighten. Yours may look quite different, as long as a fair person could still say no."
 ```
 
 ## Explainer
 
-From your foundational thesis work and your study of argumentative essay structure, you know that a thesis makes a claim and the body paragraphs develop and support that claim. At the introductory level, a thesis can be fairly simple: "Social media negatively affects adolescent mental health." It takes a position, it is arguable, it tells the reader what the essay will argue. That is sufficient for a short argumentative essay. Advanced thesis development asks: what makes a thesis not just acceptable but genuinely worth reading?
+You have a thesis and a draft. Do they still fit together? A thesis written before the draft is a guess about what you will show. Now you can check the guess.
 
-The answer usually involves **specificity, complexity, and stakes**. Consider the difference between "Social media negatively affects adolescent mental health" and "The mental health costs of social media use among adolescents are disproportionately concentrated in girls who use comparison-heavy platforms, suggesting that design choices — not mere exposure time — are the primary driver of harm." The second thesis has done several things the first has not: it identified a specific subgroup, a specific mechanism, and a contestable analytical claim (design over exposure). A reader who disagrees with the first thesis knows they will be reading about whether social media is harmful. A reader who disagrees with the second knows exactly what interpretive position to challenge — and that precision is what makes the essay worth engaging with.
+Here is a made-up example. The first version is:
+“Music helps people to work.”
 
-**Complexity** in a thesis is not vagueness or hedging. The strongest advanced theses acknowledge a tension or concession within the claim itself. A structure like "Although the evidence for X is strong, the more important factor is Y because..." signals that the writer has encountered and considered the best counterargument before stating their position. This is not weakness — it is intellectual honesty that increases credibility. The concession also serves a structural function: it names the complication the essay will need to address, preventing body paragraphs from ignoring the strongest version of the opposition. A thesis that preemptively accounts for the counterargument is already a stronger argument than one that pretends the counterargument doesn't exist.
+Now look at the draft. Paragraph 1 shows that beginners sorted cards faster with quiet music. Paragraph 2 shows that loud music did not help. Paragraph 3 tells that people with much practice noticed no difference.
 
-Perhaps the most important insight about advanced thesis development is that **theses emerge through revision, not through initial drafting**. Most first-draft theses are too broad (attempting to say everything about a topic), too weak (merely observational rather than argumentative), or too settled (defending a position so obvious it requires no defense). Strong theses are often only visible in retrospect — once you have drafted the body and discovered what you actually argue, you return to the thesis and sharpen it to match what the essay delivers. Treat your initial thesis as a working hypothesis, not a commitment. The thesis you end with, after revision, is typically far more specific and intellectually honest than the one you started with.
+For each paragraph, write one line: “This shows that …” None of these lines speaks of “people” or “work” in general. So the thesis promises too much.
+
+Move 1 is to cut it to size:
+“Quiet music helps beginners to sort.”
+
+Move 2 is to add a reason or a means. Does the draft have one? In paragraph 1, one of the beginners says: “I got bored less quickly.” So you can add:
+“… perhaps because it keeps them from getting bored.”
+That is only one voice, so the word “perhaps” belongs there.
+
+Move 3 is to grant something:
+“Quiet music does nothing for those with practice, but it helps beginners to sort, perhaps because it keeps them from getting bored.”
+
+Is that too long? Then leave the reason for the text:
+“Quiet music does nothing for those with practice, but it helps beginners to sort.”
+
+Not every change is a move. Look at this one:
+“Music truly helps people to work in many ways.”
+Cross out “truly” and “in many ways,” and nothing is missing.
+
+Now the last test. It goes both ways. Every paragraph has its place under the thesis. Every word of the thesis has a paragraph. If a paragraph has no place, ask who is right: the thesis or the paragraph.

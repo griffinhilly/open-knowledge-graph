@@ -1,0 +1,1111 @@
+{
+ "topic": "union-and-intersection-intro",
+ "learner": "self",
+ "understand": {
+  "u": "the union A ∪ B holds everything that is in A or in B or in both",
+  "i": "the intersection A ∩ B holds only what is in both",
+  "or": "the “or” of the union lets in “both”; in daily talk “or” sometimes shuts it out",
+  "once": "a thing that is in both is written once",
+  "size": "number of A ∪ B = number of A + number of B - number of A ∩ B, for those in both were counted twice",
+  "empty": "two sets without a common element are disjoint: A ∩ B = ∅",
+  "inside": "if A lies inside B, then A ∪ B = B and A ∩ B = A"
+ },
+ "can": {
+  "lists": {
+   "claim": "recognize",
+   "does": "forms union and intersection of two lists"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "counts with an overlap"
+  },
+  "loops": {
+   "claim": "produce",
+   "does": "builds union and intersection with paper and reads them as and, or"
+  },
+  "or": {
+   "claim": "explain",
+   "does": "finds out which “or” is meant in daily sentences and where a count went wrong"
+  }
+ },
+ "errors": {
+  "takes-the-other-operation": {
+   "looks": "mixes up union and intersection",
+   "suggests": "the two signs are the same one, turned over",
+   "next": "say it aloud: ∪ “in one or the other,” ∩ “in both”"
+  },
+  "leaves-out-the-shared": {
+   "looks": "leaves out what is in both",
+   "suggests": "“or” is heard as “one of them, but not both”",
+   "next": "ask: is this thing in A? then it is in A or B"
+  },
+  "takes-one-set-only": {
+   "looks": "gives only one of the two sets, or what is in one of them alone",
+   "suggests": "the other one was lost on the way",
+   "next": "go through both lists with a finger"
+  },
+  "writes-the-shared-twice": {
+   "looks": "writes a shared element down twice",
+   "suggests": "it stands in both lists",
+   "next": "a set only says in or out; once is enough"
+  },
+  "keeps-the-shared-in": {
+   "looks": "leaves those in both among them",
+   "suggests": "they do belong to the first group",
+   "next": "ask: “but not in the second”: who has to go?"
+  },
+  "answers-at-least-one": {
+   "looks": "gives the number for at least one",
+   "suggests": "that is the sum one has practiced most",
+   "next": "read the question again: at least one, or exactly this one?"
+  },
+  "counts-the-shared-twice": {
+   "looks": "adds the two numbers and stops",
+   "suggests": "plus is the first thing that comes to mind",
+   "next": "draw two circles and write the number for both in the middle first"
+  },
+  "takes-away-twice": {
+   "looks": "takes the shared ones away once too often",
+   "suggests": "one remembers that something must be taken away",
+   "next": "ask: how often has each of those in both been counted now?"
+  },
+  "gives-the-shared": {
+   "looks": "gives the number of those in both",
+   "suggests": "it stands there ready",
+   "next": "read the question again: both, or at least one?"
+  },
+  "gives-those-inside": {
+   "looks": "gives the number of those in at least one group",
+   "suggests": "it is what one works out on the way",
+   "next": "one step is left: take it from all"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-set-comes-out",
+   "can": "lists",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A = {7, 3, 8, 4}\nB = {2, 6, 8}\nA ∪ B = ?",
+      "a": "{2, 3, 4, 6, 7, 8}",
+      "no": {
+       "{8}": "takes-the-other-operation",
+       "{2, 3, 4, 6, 7}": "leaves-out-the-shared",
+       "{2, 3, 4, 6, 7, 8, 8}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A = {a, f, j}\nB = {c, f, h}\nA ∩ B = ?",
+      "a": "{f}",
+      "no": {
+       "{a, c, f, h, j}": "takes-the-other-operation",
+       "{a, c, h, j}": "leaves-out-the-shared",
+       "{a, j}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A = {ant, fox, gnu, hen}\nB = {ant, cat, eel, fox}\nA ∪ B = ?",
+      "a": "{ant, cat, eel, fox, gnu, hen}",
+      "no": {
+       "{ant, fox}": "takes-the-other-operation",
+       "{cat, eel, gnu, hen}": "leaves-out-the-shared",
+       "{ant, ant, cat, eel, fox, fox, gnu, hen}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A = {1, -3, 2, 4}\nB = {-3, -2, 2}\nA ∩ B = ?",
+      "a": "{-3, 2}",
+      "no": {
+       "{-3, -2, 1, 2, 4}": "takes-the-other-operation",
+       "{-2, 1, 4}": "leaves-out-the-shared",
+       "{1, 4}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A = {5, 10, 20}\nB = {5, 10, 15, 25}\nA ∪ B = ?",
+      "a": "{5, 10, 15, 20, 25}",
+      "no": {
+       "{5, 10}": "takes-the-other-operation",
+       "{15, 20, 25}": "leaves-out-the-shared",
+       "{5, 5, 10, 10, 15, 20, 25}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A = {red, blue, black, white}\nB = {green, black, white}\nA ∩ B = ?",
+      "a": "{black, white}",
+      "no": {
+       "{red, blue, green, black, white}": "takes-the-other-operation",
+       "{red, blue, green}": "leaves-out-the-shared",
+       "{red, blue}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A = {7, 11, 3, 13}\nB = {3, 7, 17}\nA ∪ B = ?",
+      "a": "{3, 7, 11, 13, 17}",
+      "no": {
+       "{3, 7}": "takes-the-other-operation",
+       "{11, 13, 17}": "leaves-out-the-shared",
+       "{3, 3, 7, 7, 11, 13, 17}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A = {do, re, so, la}\nB = {re, mi, fa, la}\nA ∩ B = ?",
+      "a": "{re, la}",
+      "no": {
+       "{do, re, mi, fa, so, la}": "takes-the-other-operation",
+       "{do, mi, fa, so}": "leaves-out-the-shared",
+       "{do, so}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A = {E, W, SW}\nB = {N, W, NE}\nA ∪ B = ?",
+      "a": "{N, E, W, NE, SW}",
+      "no": {
+       "{W}": "takes-the-other-operation",
+       "{N, E, NE, SW}": "leaves-out-the-shared",
+       "{N, E, W, W, NE, SW}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A = {2/3, 1, 1/4}\nB = {1/2, 1/3, 1/4, 3/4}\nA ∩ B = ?",
+      "a": "{1/4}",
+      "no": {
+       "{1/2, 1/3, 1/4, 2/3, 3/4, 1}": "takes-the-other-operation",
+       "{1/2, 1/3, 2/3, 3/4, 1}": "leaves-out-the-shared",
+       "{2/3, 1}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A = {1, 5, 7, 11}\nB = {2, 4, 5, 9}\nA ∩ B = ?",
+      "a": "{5}",
+      "no": {
+       "{1, 2, 4, 5, 7, 9, 11}": "takes-the-other-operation",
+       "{1, 2, 4, 7, 9, 11}": "leaves-out-the-shared",
+       "{1, 7, 11}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A = {e, f, g}\nB = {e, f, j}\nA ∪ B = ?",
+      "a": "{e, f, g, j}",
+      "no": {
+       "{e, f}": "takes-the-other-operation",
+       "{g, j}": "leaves-out-the-shared",
+       "{e, e, f, f, g, j}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A = {hen, ant, cat}\nB = {ant, dog, gnu, hen}\nA ∩ B = ?",
+      "a": "{ant, hen}",
+      "no": {
+       "{ant, cat, dog, gnu, hen}": "takes-the-other-operation",
+       "{cat, dog, gnu}": "leaves-out-the-shared",
+       "{cat}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A = {-2, 0, 1}\nB = {-4, -1, 0, 1}\nA ∪ B = ?",
+      "a": "{-4, -2, -1, 0, 1}",
+      "no": {
+       "{0, 1}": "takes-the-other-operation",
+       "{-4, -2, -1}": "leaves-out-the-shared",
+       "{-2, 0, 1}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A = {5, 20, 35}\nB = {5, 10, 25, 30}\nA ∩ B = ?",
+      "a": "{5}",
+      "no": {
+       "{5, 10, 20, 25, 30, 35}": "takes-the-other-operation",
+       "{10, 20, 25, 30, 35}": "leaves-out-the-shared",
+       "{20, 35}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A = {black, red, pink}\nB = {red, blue, green, pink}\nA ∪ B = ?",
+      "a": "{red, blue, green, pink, black}",
+      "no": {
+       "{red, pink}": "takes-the-other-operation",
+       "{blue, green, black}": "leaves-out-the-shared",
+       "{red, red, blue, green, pink, pink, black}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A = {2, 5, 13}\nB = {3, 13, 17, 19}\nA ∩ B = ?",
+      "a": "{13}",
+      "no": {
+       "{2, 3, 5, 13, 17, 19}": "takes-the-other-operation",
+       "{2, 3, 5, 17, 19}": "leaves-out-the-shared",
+       "{2, 5}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A = {re, fa, ti}\nB = {do, re, fa, so}\nA ∪ B = ?",
+      "a": "{do, re, fa, so, ti}",
+      "no": {
+       "{re, fa}": "takes-the-other-operation",
+       "{do, so, ti}": "leaves-out-the-shared",
+       "{re, fa, ti}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A = {NE, N, S, W}\nB = {E, S, NE, SW}\nA ∩ B = ?",
+      "a": "{S, NE}",
+      "no": {
+       "{N, E, S, W, NE, SW}": "takes-the-other-operation",
+       "{N, E, W, SW}": "leaves-out-the-shared",
+       "{N, W}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A = {1/3, 1/4, 2/3, 3/4}\nB = {1/2, 3/4, 1}\nA ∪ B = ?",
+      "a": "{1/2, 1/3, 1/4, 2/3, 3/4, 1}",
+      "no": {
+       "{3/4}": "takes-the-other-operation",
+       "{1/2, 1/3, 1/4, 2/3, 1}": "leaves-out-the-shared",
+       "{1/2, 1/3, 1/4, 2/3, 3/4, 3/4, 1}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A = {5, 7, 11}\nB = {3, 7, 12}\nA ∪ B = ?",
+      "a": "{3, 5, 7, 11, 12}",
+      "no": {
+       "{7}": "takes-the-other-operation",
+       "{3, 5, 11, 12}": "leaves-out-the-shared",
+       "{3, 5, 7, 7, 11, 12}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A = {g, c, k}\nB = {c, e, k}\nA ∩ B = ?",
+      "a": "{c, k}",
+      "no": {
+       "{c, e, g, k}": "takes-the-other-operation",
+       "{e, g}": "leaves-out-the-shared",
+       "{g}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A = {cat, dog, eel}\nB = {ant, dog, eel, gnu}\nA ∪ B = ?",
+      "a": "{ant, cat, dog, eel, gnu}",
+      "no": {
+       "{dog, eel}": "takes-the-other-operation",
+       "{ant, cat, gnu}": "leaves-out-the-shared",
+       "{ant, cat, dog, dog, eel, eel, gnu}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A = {-4, -2, -1, 1}\nB = {-4, -1, 2, 3}\nA ∩ B = ?",
+      "a": "{-4, -1}",
+      "no": {
+       "{-4, -2, -1, 1, 2, 3}": "takes-the-other-operation",
+       "{-2, 1, 2, 3}": "leaves-out-the-shared",
+       "{-2, 1}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A = {20, 15, 35, 40}\nB = {10, 20, 35}\nA ∪ B = ?",
+      "a": "{10, 15, 20, 35, 40}",
+      "no": {
+       "{20, 35}": "takes-the-other-operation",
+       "{10, 15, 40}": "leaves-out-the-shared",
+       "{10, 15, 20, 20, 35, 35, 40}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A = {red, blue, green, white}\nB = {red, pink, gray, black}\nA ∩ B = ?",
+      "a": "{red}",
+      "no": {
+       "{red, blue, green, pink, gray, black, white}": "takes-the-other-operation",
+       "{blue, green, pink, gray, black, white}": "leaves-out-the-shared",
+       "{blue, green, white}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A = {3, 5, 11}\nB = {3, 5, 17}\nA ∪ B = ?",
+      "a": "{3, 5, 11, 17}",
+      "no": {
+       "{3, 5}": "takes-the-other-operation",
+       "{11, 17}": "leaves-out-the-shared",
+       "{3, 3, 5, 5, 11, 17}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A = {la, fa, ti, re}\nB = {do, so, la, ti}\nA ∩ B = ?",
+      "a": "{la, ti}",
+      "no": {
+       "{do, re, fa, so, la, ti}": "takes-the-other-operation",
+       "{do, re, fa, so}": "leaves-out-the-shared",
+       "{re, fa}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A = {N, E, NE}\nB = {E, S, W, NE}\nA ∪ B = ?",
+      "a": "{N, E, S, W, NE}",
+      "no": {
+       "{E, NE}": "takes-the-other-operation",
+       "{N, S, W}": "leaves-out-the-shared",
+       "{N, E, E, S, W, NE, NE}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A = {1/2, 1/4, 2/3, 1}\nB = {1/3, 1/4, 1}\nA ∩ B = ?",
+      "a": "{1/4, 1}",
+      "no": {
+       "{1/2, 1/3, 1/4, 2/3, 1}": "takes-the-other-operation",
+       "{1/2, 1/3, 2/3}": "leaves-out-the-shared",
+       "{1/2, 2/3}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A = {9, 2, 4, 3}\nB = {2, 3, 10}\nA ∩ B = ?",
+      "a": "{2, 3}",
+      "no": {
+       "{2, 3, 4, 9, 10}": "takes-the-other-operation",
+       "{4, 9, 10}": "leaves-out-the-shared",
+       "{4, 9}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A = {c, d, e, j}\nB = {c, g, j}\nA ∪ B = ?",
+      "a": "{c, d, e, g, j}",
+      "no": {
+       "{c, j}": "takes-the-other-operation",
+       "{d, e, g}": "leaves-out-the-shared",
+       "{c, c, d, e, g, j, j}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A = {bee, cat, dog, hen}\nB = {bee, eel, fox, gnu}\nA ∩ B = ?",
+      "a": "{bee}",
+      "no": {
+       "{bee, cat, dog, eel, fox, gnu, hen}": "takes-the-other-operation",
+       "{cat, dog, eel, fox, gnu, hen}": "leaves-out-the-shared",
+       "{cat, dog, hen}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A = {1, 2, 3}\nB = {-3, 0, 2, 4}\nA ∪ B = ?",
+      "a": "{-3, 0, 1, 2, 3, 4}",
+      "no": {
+       "{2}": "takes-the-other-operation",
+       "{-3, 0, 1, 3, 4}": "leaves-out-the-shared",
+       "{1, 2, 3}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A = {15, 25, 30, 35}\nB = {5, 20, 25, 30}\nA ∩ B = ?",
+      "a": "{25, 30}",
+      "no": {
+       "{5, 15, 20, 25, 30, 35}": "takes-the-other-operation",
+       "{5, 15, 20, 35}": "leaves-out-the-shared",
+       "{15, 35}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A = {red, blue, gray, black}\nB = {red, blue, green}\nA ∪ B = ?",
+      "a": "{red, blue, green, gray, black}",
+      "no": {
+       "{red, blue}": "takes-the-other-operation",
+       "{green, gray, black}": "leaves-out-the-shared",
+       "{red, red, blue, blue, green, gray, black}": "writes-the-shared-twice"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "A = {11, 17, 3, 19}\nB = {2, 5, 11, 17}\nA ∩ B = ?",
+      "a": "{11, 17}",
+      "no": {
+       "{2, 3, 5, 11, 17, 19}": "takes-the-other-operation",
+       "{2, 3, 5, 19}": "leaves-out-the-shared",
+       "{3, 19}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "A = {fa, so, la}\nB = {mi, so, ti}\nA ∪ B = ?",
+      "a": "{mi, fa, so, la, ti}",
+      "no": {
+       "{so}": "takes-the-other-operation",
+       "{mi, fa, la, ti}": "leaves-out-the-shared",
+       "{fa, so, la}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "A = {E, S, NE, SW}\nB = {E, W, SW}\nA ∩ B = ?",
+      "a": "{E, SW}",
+      "no": {
+       "{E, S, W, NE, SW}": "takes-the-other-operation",
+       "{S, W, NE}": "leaves-out-the-shared",
+       "{S, NE}": "takes-one-set-only"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "A = {1/2, 1, 3/4, 1/4}\nB = {1/2, 1/3, 2/3, 3/4}\nA ∪ B = ?",
+      "a": "{1/2, 1/3, 1/4, 2/3, 3/4, 1}",
+      "no": {
+       "{1/2, 3/4}": "takes-the-other-operation",
+       "{1/3, 1/4, 2/3, 1}": "leaves-out-the-shared",
+       "{1/2, 1/2, 1/3, 1/4, 2/3, 3/4, 3/4, 1}": "writes-the-shared-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-in-the-circles",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a camp, 15 children swim and 17 climb. 6 of them do both.",
+      "a": "26",
+      "no": {
+       "32": "counts-the-shared-twice",
+       "20": "takes-away-twice",
+       "6": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Of the books on a shelf, 14 have pictures and 26 have a blue cover. 8 have both.",
+      "a": "32",
+      "no": {
+       "40": "counts-the-shared-twice",
+       "24": "takes-away-twice",
+       "8": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "17 people in the choir play the piano, 28 play the drums, 6 play both.",
+      "a": "39",
+      "no": {
+       "45": "counts-the-shared-twice",
+       "33": "takes-away-twice",
+       "6": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A shop has 13 hats with a feather and 13 hats with a ribbon. 4 hats have a feather and a ribbon.",
+      "a": "22",
+      "no": {
+       "26": "counts-the-shared-twice",
+       "18": "takes-away-twice",
+       "4": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "16 guests take the soup, 16 take the salad, and 13 of these take both.",
+      "a": "19",
+      "no": {
+       "32": "counts-the-shared-twice",
+       "6": "takes-away-twice",
+       "13": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a village 15 houses have a garden and 26 have a well. 11 have a garden and a well.",
+      "a": "30",
+      "no": {
+       "41": "counts-the-shared-twice",
+       "19": "takes-away-twice",
+       "11": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "16 words on the page have an a in them, 25 have a t, and 5 have both letters.",
+      "a": "36",
+      "no": {
+       "41": "counts-the-shared-twice",
+       "31": "takes-away-twice",
+       "5": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "12 stamps are from Peru, 13 stamps show a bird. 6 stamps are from Peru and show a bird.",
+      "a": "19",
+      "no": {
+       "25": "counts-the-shared-twice",
+       "13": "takes-away-twice",
+       "6": "gives-the-shared"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a camp, 9 children swim and 21 climb. 4 of them do both.",
+      "a": "5",
+      "no": {
+       "9": "keeps-the-shared-in",
+       "4": "gives-the-shared",
+       "26": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Of the books on a shelf, 19 have pictures and 12 have a blue cover. 7 have both.",
+      "a": "12",
+      "no": {
+       "19": "keeps-the-shared-in",
+       "7": "gives-the-shared",
+       "24": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "17 people in the choir play the piano, 21 play the drums, 3 play both.",
+      "a": "14",
+      "no": {
+       "17": "keeps-the-shared-in",
+       "3": "gives-the-shared",
+       "35": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A shop has 14 hats with a feather and 29 hats with a ribbon. 8 hats have a feather and a ribbon.",
+      "a": "6",
+      "no": {
+       "14": "keeps-the-shared-in",
+       "8": "gives-the-shared",
+       "35": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "18 guests take the soup, 23 take the salad, and 12 of these take both.",
+      "a": "6",
+      "no": {
+       "18": "keeps-the-shared-in",
+       "12": "gives-the-shared",
+       "29": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a village 25 houses have a garden and 24 have a well. 12 have a garden and a well.",
+      "a": "13",
+      "no": {
+       "25": "keeps-the-shared-in",
+       "12": "gives-the-shared",
+       "37": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "24 words on the page have an a in them, 23 have a t, and 16 have both letters.",
+      "a": "8",
+      "no": {
+       "24": "keeps-the-shared-in",
+       "16": "gives-the-shared",
+       "31": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "9 stamps are from Peru, 16 stamps show a bird. 4 stamps are from Peru and show a bird.",
+      "a": "5",
+      "no": {
+       "9": "keeps-the-shared-in",
+       "4": "gives-the-shared",
+       "21": "answers-at-least-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a camp, 15 children swim and 17 climb. 12 of them do both.",
+      "a": "8",
+      "no": {
+       "20": "answers-at-least-one",
+       "12": "gives-the-shared",
+       "32": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Of the books on a shelf, 14 have pictures and 16 have a blue cover. 5 have both.",
+      "a": "20",
+      "no": {
+       "25": "answers-at-least-one",
+       "5": "gives-the-shared",
+       "30": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "15 people in the choir play the piano, 13 play the drums, 9 play both.",
+      "a": "10",
+      "no": {
+       "19": "answers-at-least-one",
+       "9": "gives-the-shared",
+       "28": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A shop has 24 hats with a feather and 11 hats with a ribbon. 4 hats have a feather and a ribbon.",
+      "a": "27",
+      "no": {
+       "31": "answers-at-least-one",
+       "4": "gives-the-shared",
+       "35": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "21 guests take the soup, 27 take the salad, and 13 of these take both.",
+      "a": "22",
+      "no": {
+       "35": "answers-at-least-one",
+       "13": "gives-the-shared",
+       "48": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a village 20 houses have a garden and 24 have a well. 8 have a garden and a well.",
+      "a": "28",
+      "no": {
+       "36": "answers-at-least-one",
+       "8": "gives-the-shared",
+       "44": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "9 words on the page have an a in them, 21 have a t, and 4 have both letters.",
+      "a": "22",
+      "no": {
+       "26": "answers-at-least-one",
+       "4": "gives-the-shared",
+       "30": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "15 stamps are from Peru, 18 stamps show a bird. 7 stamps are from Peru and show a bird.",
+      "a": "19",
+      "no": {
+       "26": "answers-at-least-one",
+       "7": "gives-the-shared",
+       "33": "counts-the-shared-twice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a camp, 30 children swim and 13 climb. 4 of them do both.",
+      "a": "13",
+      "no": {
+       "9": "counts-the-shared-twice",
+       "39": "gives-those-inside",
+       "17": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Of the books on a shelf, 18 have pictures and 19 have a blue cover. 10 have both.",
+      "a": "7",
+      "no": {
+       "3": "counts-the-shared-twice",
+       "27": "gives-those-inside",
+       "17": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "10 people in the choir play the piano, 22 play the drums, 4 play both.",
+      "a": "14",
+      "no": {
+       "10": "counts-the-shared-twice",
+       "28": "gives-those-inside",
+       "18": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A shop has 18 hats with a feather and 26 hats with a ribbon. 15 hats have a feather and a ribbon.",
+      "a": "4",
+      "no": {
+       "11": "counts-the-shared-twice",
+       "29": "gives-those-inside",
+       "19": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "12 guests take the soup, 21 take the salad, and 4 of these take both.",
+      "a": "12",
+      "no": {
+       "8": "counts-the-shared-twice",
+       "29": "gives-those-inside",
+       "16": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In a village 27 houses have a garden and 13 have a well. 8 have a garden and a well.",
+      "a": "9",
+      "no": {
+       "1": "counts-the-shared-twice",
+       "32": "gives-those-inside",
+       "17": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "12 words on the page have an a in them, 16 have a t, and 6 have both letters.",
+      "a": "15",
+      "no": {
+       "9": "counts-the-shared-twice",
+       "22": "gives-those-inside",
+       "21": "takes-away-twice"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "27 stamps are from Peru, 16 stamps show a bird. 12 stamps are from Peru and show a bird.",
+      "a": "14",
+      "no": {
+       "2": "counts-the-shared-twice",
+       "31": "gives-those-inside",
+       "26": "takes-away-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-loops-on-the-table",
+   "can": "loops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "words with an e in them",
+      "b": "words with five letters",
+      "e": "in both: bread, stone, table\ne only: tree\nfive letters only: plant\noutside: dog"
+     },
+     {
+      "a": "numbers divisible by 2",
+      "b": "numbers divisible by 3",
+      "e": "in both: 6, 12, 18\nonly by 2: 4, 8\nonly by 3: 9, 15\noutside: 5, 7"
+     },
+     {
+      "a": "things in this room that are made of wood",
+      "b": "things in this room that have legs",
+      "e": "in both: a wooden chair\nwood only: a pencil\nlegs only: a metal stool\noutside: a cup"
+     },
+     {
+      "a": "months with 30 days",
+      "b": "months with an r in their name",
+      "e": "in both: April, September, November\n30 days only: June\nr only: January, October\noutside: July, August"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, small slips, pencil",
+   "setup": "two circles that overlap, drawn large on a sheet\ncircle A: {a}\ncircle B: {b}",
+   "ask": "write at least ten examples on slips of paper and lay each in its region; there are four: only A, only B, both, outside | some examples: {e} | put a finger on A ∩ B; read it with the word “and” | move your finger round A ∪ B; read it with the word “or” | count your slips: number of A, of B, of A ∩ B; work out the number of A ∪ B, then count to check | find a pair of circles whose middle must stay empty",
+   "watch": [
+    {
+     "see": "the middle region is left out when you go round the union",
+     "means": "“or” sounds like “only one of them”",
+     "next": "put a slip in the middle and ask: is it in A? then it is in A or B"
+    },
+    {
+     "see": "the sum of A and B is larger than the number of slips",
+     "means": "those in the middle were counted twice",
+     "next": "take their number away once"
+    },
+    {
+     "see": "a slip fits nowhere",
+     "means": "then it belongs outside, and outside is a region too",
+     "next": "write a line round everything"
+    },
+    {
+     "see": "the two circles are one inside the other",
+     "means": "that happens: every A is a B",
+     "next": "write what A ∪ B and A ∩ B are then"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "or-in-real-life",
+   "can": "or",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“Members or pupils get in free.” Lea is both.",
+      "n": "A poster: “18 of us sing, 14 dance: 32 artists!” 7 do both.",
+      "x": "Lea gets in free: this “or” lets both in\n18 + 14 - 7 = 25"
+     },
+     {
+      "o": "“Soup or salad is included in the price.”",
+      "n": "A report: “Of 40 houses 25 have a well and 20 a barn, so 45 houses have something.”",
+      "x": "here “or” mostly means only one\n45 houses out of 40 cannot be; at least 5 have both"
+     },
+     {
+      "o": "“Bring a coat or an umbrella.”",
+      "n": "A list: “12 guests take tea, 9 take cake; so 21 guests ate or drank.” 5 took both.",
+      "x": "both are allowed\n12 + 9 - 5 = 16"
+     },
+     {
+      "o": "“Heads or tails?”",
+      "n": "A survey: “Half read books, half listen to stories; so everybody does one of the two.”",
+      "x": "both cannot happen\nonly if nobody does both"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence with or: {o}\na count: {n}",
+   "ask": "the sentence: does the “or” allow both? how can one tell: from the words, or from the thing itself? | which “or” does the union use? | write the sentence so that nobody can misunderstand it: “at least one,” “exactly one” | now the count: draw two circles and write in what you know, the middle first | compare: {x} | write one sentence to the person who made the mistake: what was counted twice? | make up a count of your own that sounds right and is wrong",
+   "watch": [
+    {
+     "see": "you say that “or” always means only one",
+     "means": "think of “Do you have a brother or a sister?”",
+     "next": "what does somebody answer who has both?"
+    },
+    {
+     "see": "in the count you do not know the number for both",
+     "means": "then only a range can be given",
+     "next": "work out the smallest and the largest that is possible"
+    },
+    {
+     "see": "you subtract the shared number twice",
+     "means": "then those people are gone altogether",
+     "next": "they are to be counted once, not never"
+    },
+    {
+     "see": "your wrong count convinces a partner",
+     "means": "that shows how easily it happens",
+     "next": "let the partner draw the circles"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "writing sets, order and repeats": "set-notation-basics",
+  "one set inside the other": "subsets-and-supersets-intro",
+  "what is outside": "complement-of-a-set-intro"
+ },
+ "sources": [
+  "plain reasoning; every item by script"
+ ],
+ "lines": {
+  "g1.i1": "Which set is it?",
+  "g1.i1.why": "The union takes all that is in A or in B. 8, found in both, is written once.",
+  "g1.i2": "Which set is it?",
+  "g1.i2.why": "Only f can be found in both lists.",
+  "g1.i3": "Which set is it?",
+  "g1.i3.why": "The union takes all that is in A or in B. ant and fox, found in both, are written once.",
+  "g1.i4": "Which set is it?",
+  "g1.i4.why": "Only -3 and 2 can be found in both lists.",
+  "g1.i5": "Which set is it?",
+  "g1.i5.why": "The union takes all that is in A or in B. 5 and 10, found in both, are written once.",
+  "g1.i6": "Which set is it?",
+  "g1.i6.why": "Only black and white can be found in both lists.",
+  "g1.i7": "Which set is it?",
+  "g1.i7.why": "The union takes all that is in A or in B. 3 and 7, found in both, are written once.",
+  "g1.i8": "Which set is it?",
+  "g1.i8.why": "Only re and la can be found in both lists.",
+  "g1.i9": "Which set is it?",
+  "g1.i9.why": "The union takes all that is in A or in B. W, found in both, is written once.",
+  "g1.i10": "Which set is it?",
+  "g1.i10.why": "Only 1/4 can be found in both lists.",
+  "g1.i11": "Which set is it?",
+  "g1.i11.why": "Only 5 can be found in both lists.",
+  "g1.i12": "Which set is it?",
+  "g1.i12.why": "The union takes all that is in A or in B. e and f, found in both, are written once.",
+  "g1.i13": "Which set is it?",
+  "g1.i13.why": "Only ant and hen can be found in both lists.",
+  "g1.i14": "Which set is it?",
+  "g1.i14.why": "The union takes all that is in A or in B. 0 and 1, found in both, are written once.",
+  "g1.i15": "Which set is it?",
+  "g1.i15.why": "Only 5 can be found in both lists.",
+  "g1.i16": "Which set is it?",
+  "g1.i16.why": "The union takes all that is in A or in B. red and pink, found in both, are written once.",
+  "g1.i17": "Which set is it?",
+  "g1.i17.why": "Only 13 can be found in both lists.",
+  "g1.i18": "Which set is it?",
+  "g1.i18.why": "The union takes all that is in A or in B. re and fa, found in both, are written once.",
+  "g1.i19": "Which set is it?",
+  "g1.i19.why": "Only S and NE can be found in both lists.",
+  "g1.i20": "Which set is it?",
+  "g1.i20.why": "The union takes all that is in A or in B. 3/4, found in both, is written once.",
+  "g1.i21": "Which set is it?",
+  "g1.i21.why": "The union takes all that is in A or in B. 7, found in both, is written once.",
+  "g1.i22": "Which set is it?",
+  "g1.i22.why": "Only c and k can be found in both lists.",
+  "g1.i23": "Which set is it?",
+  "g1.i23.why": "The union takes all that is in A or in B. dog and eel, found in both, are written once.",
+  "g1.i24": "Which set is it?",
+  "g1.i24.why": "Only -4 and -1 can be found in both lists.",
+  "g1.i25": "Which set is it?",
+  "g1.i25.why": "The union takes all that is in A or in B. 20 and 35, found in both, are written once.",
+  "g1.i26": "Which set is it?",
+  "g1.i26.why": "Only red can be found in both lists.",
+  "g1.i27": "Which set is it?",
+  "g1.i27.why": "The union takes all that is in A or in B. 3 and 5, found in both, are written once.",
+  "g1.i28": "Which set is it?",
+  "g1.i28.why": "Only la and ti can be found in both lists.",
+  "g1.i29": "Which set is it?",
+  "g1.i29.why": "The union takes all that is in A or in B. E and NE, found in both, are written once.",
+  "g1.i30": "Which set is it?",
+  "g1.i30.why": "Only 1/4 and 1 can be found in both lists.",
+  "g1.i31": "Which set is it?",
+  "g1.i31.why": "Only 2 and 3 can be found in both lists.",
+  "g1.i32": "Which set is it?",
+  "g1.i32.why": "The union takes all that is in A or in B. c and j, found in both, are written once.",
+  "g1.i33": "Which set is it?",
+  "g1.i33.why": "Only bee can be found in both lists.",
+  "g1.i34": "Which set is it?",
+  "g1.i34.why": "The union takes all that is in A or in B. 2, found in both, is written once.",
+  "g1.i35": "Which set is it?",
+  "g1.i35.why": "Only 25 and 30 can be found in both lists.",
+  "g1.i36": "Which set is it?",
+  "g1.i36.why": "The union takes all that is in A or in B. red and blue, found in both, are written once.",
+  "g1.i37": "Which set is it?",
+  "g1.i37.why": "Only 11 and 17 can be found in both lists.",
+  "g1.i38": "Which set is it?",
+  "g1.i38.why": "The union takes all that is in A or in B. so, found in both, is written once.",
+  "g1.i39": "Which set is it?",
+  "g1.i39.why": "Only E and SW can be found in both lists.",
+  "g1.i40": "Which set is it?",
+  "g1.i40.why": "The union takes all that is in A or in B. 1/2 and 3/4, found in both, are written once.",
+  "g2.i1": "How many are in at least one of the two groups?",
+  "g2.i1.why": "15 + 17 = 32 counts the 6 twice. 32 - 6 = 26.",
+  "g2.i2": "How many are in at least one of the two groups?",
+  "g2.i2.why": "14 + 26 = 40 counts the 8 twice. 40 - 8 = 32.",
+  "g2.i3": "How many are in at least one of the two groups?",
+  "g2.i3.why": "17 + 28 = 45 counts the 6 twice. 45 - 6 = 39.",
+  "g2.i4": "How many are in at least one of the two groups?",
+  "g2.i4.why": "13 + 13 = 26 counts the 4 twice. 26 - 4 = 22.",
+  "g2.i5": "How many are in at least one of the two groups?",
+  "g2.i5.why": "16 + 16 = 32 counts the 13 twice. 32 - 13 = 19.",
+  "g2.i6": "How many are in at least one of the two groups?",
+  "g2.i6.why": "15 + 26 = 41 counts the 11 twice. 41 - 11 = 30.",
+  "g2.i7": "How many are in at least one of the two groups?",
+  "g2.i7.why": "16 + 25 = 41 counts the 5 twice. 41 - 5 = 36.",
+  "g2.i8": "How many are in at least one of the two groups?",
+  "g2.i8.why": "12 + 13 = 25 counts the 6 twice. 25 - 6 = 19.",
+  "g2.i9": "How many are in the first group, but not in the second?",
+  "g2.i9.why": "Of the 9 in the first group, 4 are in the second as well. 9 - 4 = 5.",
+  "g2.i10": "How many are in the first group, but not in the second?",
+  "g2.i10.why": "Of the 19 in the first group, 7 are in the second as well. 19 - 7 = 12.",
+  "g2.i11": "How many are in the first group, but not in the second?",
+  "g2.i11.why": "Of the 17 in the first group, 3 are in the second as well. 17 - 3 = 14.",
+  "g2.i12": "How many are in the first group, but not in the second?",
+  "g2.i12.why": "Of the 14 in the first group, 8 are in the second as well. 14 - 8 = 6.",
+  "g2.i13": "How many are in the first group, but not in the second?",
+  "g2.i13.why": "Of the 18 in the first group, 12 are in the second as well. 18 - 12 = 6.",
+  "g2.i14": "How many are in the first group, but not in the second?",
+  "g2.i14.why": "Of the 25 in the first group, 12 are in the second as well. 25 - 12 = 13.",
+  "g2.i15": "How many are in the first group, but not in the second?",
+  "g2.i15.why": "Of the 24 in the first group, 16 are in the second as well. 24 - 16 = 8.",
+  "g2.i16": "How many are in the first group, but not in the second?",
+  "g2.i16.why": "Of the 9 in the first group, 4 are in the second as well. 9 - 4 = 5.",
+  "g2.i17": "How many are in exactly one of the two groups?",
+  "g2.i17.why": "Only the first: 15 - 12 = 3. Only the second: 17 - 12 = 5. Together 8.",
+  "g2.i18": "How many are in exactly one of the two groups?",
+  "g2.i18.why": "Only the first: 14 - 5 = 9. Only the second: 16 - 5 = 11. Together 20.",
+  "g2.i19": "How many are in exactly one of the two groups?",
+  "g2.i19.why": "Only the first: 15 - 9 = 6. Only the second: 13 - 9 = 4. Together 10.",
+  "g2.i20": "How many are in exactly one of the two groups?",
+  "g2.i20.why": "Only the first: 24 - 4 = 20. Only the second: 11 - 4 = 7. Together 27.",
+  "g2.i21": "How many are in exactly one of the two groups?",
+  "g2.i21.why": "Only the first: 21 - 13 = 8. Only the second: 27 - 13 = 14. Together 22.",
+  "g2.i22": "How many are in exactly one of the two groups?",
+  "g2.i22.why": "Only the first: 20 - 8 = 12. Only the second: 24 - 8 = 16. Together 28.",
+  "g2.i23": "How many are in exactly one of the two groups?",
+  "g2.i23.why": "Only the first: 9 - 4 = 5. Only the second: 21 - 4 = 17. Together 22.",
+  "g2.i24": "How many are in exactly one of the two groups?",
+  "g2.i24.why": "Only the first: 15 - 7 = 8. Only the second: 18 - 7 = 11. Together 19.",
+  "g2.i25": "There are 52 in all. How many are in neither group?",
+  "g2.i25.why": "In at least one: 30 + 13 - 4 = 39. Neither: 52 - 39 = 13.",
+  "g2.i26": "There are 34 in all. How many are in neither group?",
+  "g2.i26.why": "In at least one: 18 + 19 - 10 = 27. Neither: 34 - 27 = 7.",
+  "g2.i27": "There are 42 in all. How many are in neither group?",
+  "g2.i27.why": "In at least one: 10 + 22 - 4 = 28. Neither: 42 - 28 = 14.",
+  "g2.i28": "There are 33 in all. How many are in neither group?",
+  "g2.i28.why": "In at least one: 18 + 26 - 15 = 29. Neither: 33 - 29 = 4.",
+  "g2.i29": "There are 41 in all. How many are in neither group?",
+  "g2.i29.why": "In at least one: 12 + 21 - 4 = 29. Neither: 41 - 29 = 12.",
+  "g2.i30": "There are 41 in all. How many are in neither group?",
+  "g2.i30.why": "In at least one: 27 + 13 - 8 = 32. Neither: 41 - 32 = 9.",
+  "g2.i31": "There are 37 in all. How many are in neither group?",
+  "g2.i31.why": "In at least one: 12 + 16 - 6 = 22. Neither: 37 - 22 = 15.",
+  "g2.i32": "There are 45 in all. How many are in neither group?",
+  "g2.i32.why": "In at least one: 27 + 16 - 12 = 31. Neither: 45 - 31 = 14."
+ }
+}

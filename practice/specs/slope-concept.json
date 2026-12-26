@@ -1,0 +1,541 @@
+{
+ "topic": "slope-concept",
+ "learner": "self",
+ "understand": {
+  "ratio": "slope is rise over run: the change in y divided by the change in x between two points of a line",
+  "any": "any two points of one line give the same slope; both subtractions start from the same point",
+  "sign": "positive: the line goes up from left to right; negative: it goes down",
+  "flat": "a level line has slope 0; an upright line has no slope, because the run is 0",
+  "steep": "steepness goes by the size without the sign: slope −5 is steeper than slope 2",
+  "rate": "slope tells how much y changes when x grows by 1"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads the slope of a drawn line"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out the slope from two points or a table"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "compares slopes, reads them as rates, says what always holds and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "draws stairs under a line and shows that every stair gives the same slope"
+  }
+ },
+ "errors": {
+  "mixes-the-order-of-the-points": {
+   "looks": "subtracts in one order above and in the other order below",
+   "suggests": "only one of the two signs is turned",
+   "next": "write the second point first in both subtractions"
+  },
+  "mixes-up-zero-and-no-slope": {
+   "looks": "mixes up slope 0 and no slope",
+   "suggests": "a rise of 0 gives 0; you cannot divide by a run of 0",
+   "next": "ask which is 0, the rise or the run"
+  },
+  "thinks-greater-means-steeper": {
+   "looks": "goes by the greater number when signs differ",
+   "suggests": "the sign tells the direction, the size tells the steepness",
+   "next": "compare the sizes without the signs"
+  },
+  "thinks-far-points-change-the-slope": {
+   "looks": "expects another slope from points farther apart",
+   "suggests": "rise and run grow together",
+   "next": "work it out with a second pair of points"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out the value at 0",
+   "suggests": "the starting value is there before any step is taken",
+   "next": "look at x = 0. What is y there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-it-from-the-grid",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "graph"
+    ]
+   }
+  },
+  {
+   "id": "from-points-and-tables",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "slope",
+   "items": 8,
+   "params": {
+    "forms": [
+     "points",
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "rise-run-and-reasons",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "slop",
+    "items": [
+     {
+      "id": "i1",
+      "show": "From one point of a line to another: 6 up and 2 to the right.",
+      "a": "3",
+      "no": {
+       "8": "may-be-guessing",
+       "1/3": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "From one point of a line to another: 4 down and 8 to the right.",
+      "a": "−1/2",
+      "no": {
+       "−2": "divides-run-by-rise",
+       "1/2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(5, 2) and (5, 9) lie on a line.",
+      "a": "It has none.",
+      "no": {
+       "It is 0.": "mixes-up-zero-and-no-slope",
+       "It is 7.": "gives-the-rise-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(2, 6) and (9, 6) lie on a line.",
+      "a": "It is 0.",
+      "no": {
+       "It has none.": "mixes-up-zero-and-no-slope",
+       "It is 7.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Line P has slope −5. Line Q has slope 2.",
+      "a": "P",
+      "no": {
+       "Q": "thinks-greater-means-steeper",
+       "neither": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Line P has slope 3/4. Line Q has slope 4/3.",
+      "a": "Q",
+      "no": {
+       "P": "divides-run-by-rise",
+       "neither": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Line P has slope 1/2. Line Q has slope −1/2.",
+      "a": "the steepness",
+      "no": {
+       "the direction": "loses-the-minus",
+       "every point": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Zoe: (9 − 3) / (5 − 1)\nOmar: (3 − 9) / (1 − 5)\nBoth use (1, 3) and (5, 9).",
+      "a": "both of them",
+      "no": {
+       "only Zoe": "mixes-the-order-of-the-points",
+       "only Omar": "mixes-the-order-of-the-points"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The points are (1, 3) and (5, 9).\nIvan writes (9 − 3) / (1 − 5).",
+      "a": "It mixes the order of the points.",
+      "no": {
+       "It puts rise over run.": "divides-run-by-rise",
+       "It starts at the second point.": "mixes-the-order-of-the-points"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A line falls from left to right.",
+      "a": "−0.1",
+      "no": {
+       "0": "mixes-up-zero-and-no-slope",
+       "0.1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line goes through (0, 0) and (4, −12).",
+      "a": "It falls by 3.",
+      "no": {
+       "It falls by 12.": "gives-the-rise-only",
+       "It grows by 3.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A line has slope 2 and goes through (3, 5).",
+      "a": "(4, 7)",
+      "no": {
+       "(5, 6)": "divides-run-by-rise",
+       "(4, 6)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A line has slope −2/3 and goes through (0, 4).",
+      "a": "(3, 2)",
+      "no": {
+       "(2, 1)": "divides-run-by-rise",
+       "(3, 6)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A graph shows hours across and miles up. The line has slope 55.",
+      "a": "the speed",
+      "no": {
+       "the whole trip": "gives-the-rise-only",
+       "the starting time": "gives-the-y-intercept"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Minutes across, gallons in a tank up. The slope is −3.",
+      "a": "It loses 3 gallons each minute.",
+      "no": {
+       "It loses 1 gallon every 3 minutes.": "divides-run-by-rise",
+       "It holds 3 gallons less than at first.": "gives-the-rise-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Hours across, dollars up.\nA graph goes through (2, 30) and (5, 75).",
+      "a": "15 dollars",
+      "no": {
+       "45 dollars": "gives-the-rise-only",
+       "25 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x: 0, 5, 10\ny: 4, 6, 8",
+      "a": "0.4",
+      "no": {
+       "2": "gives-the-rise-only",
+       "2.5": "divides-run-by-rise"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x: 1, 2, 3\ny: 2, 4, 8",
+      "a": "They do not lie on one line.",
+      "no": {
+       "They have slope 2.": "does-not-test-the-claim",
+       "They have slope 3.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On one line, Ana takes two points 1 apart. Ben takes two points 100 apart.",
+      "a": "They are the same.",
+      "no": {
+       "Ben’s is greater.": "thinks-far-points-change-the-slope",
+       "Ana’s is greater.": "thinks-far-points-change-the-slope"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kim: A steeper line always has the greater slope.",
+      "a": "−4 and 1",
+      "no": {
+       "4 and 1": "thinks-greater-means-steeper",
+       "1/2 and 1/3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Leo: Every straight line has a slope.",
+      "a": "the upright line",
+      "no": {
+       "the level line": "mixes-up-zero-and-no-slope",
+       "the line through (0, 0)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: points (−2, 7) and (4, −5)\nLine 2: (−5 − 7) / (4 − 2)\nLine 3: −12/2\nLine 4: slope −6",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: points (1, 8) and (4, 2)\nLine 2: (2 − 8) / (4 − 1)\nLine 3: 6/3\nLine 4: slope 2",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: points (3, 1) and (5, 11)\nLine 2: (11 − 1) / (5 − 3)\nLine 3: 10/2\nLine 4: slope 1/5",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A ramp rises 1 foot over 12 feet of floor.",
+      "a": "1/12",
+      "no": {
+       "12": "divides-run-by-rise",
+       "1/13": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ramp A rises 2 feet over 20 feet of floor.\nRamp B rises 3 feet over 36 feet of floor.",
+      "a": "A",
+      "no": {
+       "B": "gives-the-rise-only",
+       "neither": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A line has slope 0 and goes through (3, −7).",
+      "a": "−7",
+      "no": {
+       "0": "mixes-up-zero-and-no-slope",
+       "93": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The slope of a line is 5/2.",
+      "a": "25",
+      "no": {
+       "4": "divides-run-by-rise",
+       "12.5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A line goes through (0, 1) and (2, k). Its slope is 4.",
+      "a": "9",
+      "no": {
+       "5": "counts-one-step-too-few",
+       "8": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two lines go through (0, 0). One has slope 3, the other has slope −3.",
+      "a": "6 up and 6 down",
+      "no": {
+       "3 up and 3 down": "counts-one-step-too-few",
+       "6 up on both": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Nia: I found slope 0/5.\nRaj: I found slope 5/0.",
+      "a": "Nia",
+      "no": {
+       "Raj": "mixes-up-zero-and-no-slope",
+       "both": "mixes-up-zero-and-no-slope"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stairs-under-a-line",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(0, 1)",
+      "b": "(4, 3)",
+      "m": "1/2"
+     },
+     {
+      "a": "(0, 8)",
+      "b": "(4, 2)",
+      "m": "−3/2"
+     },
+     {
+      "a": "(1, 0)",
+      "b": "(4, 6)",
+      "m": "2"
+     },
+     {
+      "a": "(0, 6)",
+      "b": "(6, 4)",
+      "m": "−1/3"
+     },
+     {
+      "a": "(2, 1)",
+      "b": "(6, 4)",
+      "m": "3/4"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "you will draw a line through {a} and {b}",
+   "ask": "mark both points and draw the line with a ruler, far past both points | draw one stair under or over the line: first across, then up or down | write rise over run and shorten it: you should find {m} | draw a stair that is twice as long and one that starts somewhere else | write their slopes: do all agree? | turn the paper upside down; does the line still go the same way, up or down? | write two sentences: why does every stair on one line give the same slope?",
+   "watch": [
+    {
+     "see": "the slopes of two stairs differ",
+     "means": "a corner may not sit on the line",
+     "next": "start each stair at a crossing of the squares that the line hits"
+    },
+    {
+     "see": "the number came out turned over",
+     "means": "run may have been put on top",
+     "next": "say it aloud: up or down first, then across"
+    },
+    {
+     "see": "the minus is missing",
+     "means": "the line goes down from left to right",
+     "next": "walk the line with a finger from left to right"
+    },
+    {
+     "see": "all stairs agree",
+     "means": "long and short stairs are the same shape, only larger or smaller",
+     "next": "now draw a line with the slope turned over and compare the steepness"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the equation y = mx + b": "slope-intercept-form",
+  "parallel and perpendicular lines": "parallel-and-perpendicular-slopes"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line",
+  "https://pure.psu.edu/en/publications/procedural-and-conceptual-difficulties-with-slope-an-analysis-of-/ (summary only)"
+ ],
+ "lines": {
+  "slop.i1": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i1.why": "Rise over run is 6/2.",
+  "slop.i2": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i2.why": "Going down is a negative rise: −4/8.",
+  "slop.i3": "What do you know about its slope? Tap one. Then tap the check mark.",
+  "slop.i3.why": "The run is 5 − 5 = 0, and nothing can be divided by 0. The line is upright.",
+  "slop.i4": "What do you know about its slope? Tap one. Then tap the check mark.",
+  "slop.i4.why": "The rise is 0, and 0/7 is 0. The line is level.",
+  "slop.i5": "Which line is steeper? Tap one. Then tap the check mark.",
+  "slop.i5.why": "For 1 to the right, P goes 5 down and Q goes only 2 up.",
+  "slop.i6": "Which line is steeper? Tap one. Then tap the check mark.",
+  "slop.i6.why": "4/3 is more than 1, and 3/4 is less than 1.",
+  "slop.i7": "What do the two lines share? Tap one. Then tap the check mark.",
+  "slop.i7.why": "One goes up and the other goes down, equally fast.",
+  "slop.i8": "Who found the slope? Tap one. Then tap the check mark.",
+  "slop.i8.why": "Both give 3/2. Turning both subtractions around changes two signs, and they cancel.",
+  "slop.i9": "What is wrong with it? Tap one. Then tap the check mark.",
+  "slop.i9.why": "It starts from (5, 9) above but from (1, 3) below. That gives −3/2 in place of 3/2.",
+  "slop.i10": "Which could be its slope? Tap one. Then tap the check mark.",
+  "slop.i10.why": "Falling lines have negative slopes, however gentle they are.",
+  "slop.i11": "How much does y change when x grows by 1? Tap one. Then tap the check mark.",
+  "slop.i11.why": "−12 / 4 = −3 for each step of 1.",
+  "slop.i12": "Which point lies on it too? Tap one. Then tap the check mark.",
+  "slop.i12.why": "1 to the right and 2 up.",
+  "slop.i13": "Which point lies on it too? Tap one. Then tap the check mark.",
+  "slop.i13.why": "3 to the right and 2 down.",
+  "slop.i14": "What does the slope tell? Tap one. Then tap the check mark.",
+  "slop.i14.why": "It is 55 miles for each hour.",
+  "slop.i15": "What happens to the tank? Tap one. Then tap the check mark.",
+  "slop.i15.why": "y is gallons and x is minutes, so the slope is gallons for each minute.",
+  "slop.i16": "What is the pay for one hour? Tap one. Then tap the check mark.",
+  "slop.i16.why": "(75 − 30) / (5 − 2) = 45/3 = 15.",
+  "slop.i17": "What is the slope? Tap one. Then tap the check mark.",
+  "slop.i17.why": "y grows by 2 while x grows by 5: 2/5 = 0.4.",
+  "slop.i18": "What do you know about these points? Tap one. Then tap the check mark.",
+  "slop.i18.why": "From the first to the second the slope is 2, from the second to the third it is 4.",
+  "slop.i19": "What about their slopes? Tap one. Then tap the check mark.",
+  "slop.i19.why": "Rise and run grow by the same factor, so the ratio stays.",
+  "slop.i20": "Which pair of slopes breaks this? Tap one. Then tap the check mark.",
+  "slop.i20.why": "The line with −4 is steeper, but −4 is less than 1.",
+  "slop.i21": "Which line breaks this? Tap one. Then tap the check mark.",
+  "slop.i21.why": "Its run is always 0. The level line does have a slope: 0.",
+  "slop.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i22.why": "x of the first point is −2, so the run is 4 − (−2) = 6. The slope is −2.",
+  "slop.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i23.why": "2 − 8 is −6, so the slope is −6/3 = −2.",
+  "slop.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "slop.i24.why": "10/2 is 5. The fraction was turned over at the end.",
+  "slop.i25": "What is its slope? Tap one. Then tap the check mark.",
+  "slop.i25.why": "Rise 1 over run 12.",
+  "slop.i26": "Which ramp is steeper? Tap one. Then tap the check mark.",
+  "slop.i26.why": "2/20 is 1/10, and 3/36 is only 1/12.",
+  "slop.i27": "What is y when x is 100? Tap one. Then tap the check mark.",
+  "slop.i27.why": "The line is level, so y never changes.",
+  "slop.i28": "How far up does it go for 10 to the right? Tap one. Then tap the check mark.",
+  "slop.i28.why": "10 is 5 runs of 2, and each brings a rise of 5.",
+  "slop.i29": "What is k? Tap one. Then tap the check mark.",
+  "slop.i29.why": "For a run of 2 the rise is 8, and 1 + 8 = 9.",
+  "slop.i30": "Where is the point with x = 2 on each? Tap one. Then tap the check mark.",
+  "slop.i30.why": "The rise is 2 times the slope: 6 and −6.",
+  "slop.i31": "Who has a slope that exists? Tap one. Then tap the check mark.",
+  "slop.i31.why": "0/5 is 0, a level line. Dividing by 0 is not possible."
+ }
+}

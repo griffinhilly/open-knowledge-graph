@@ -1,0 +1,207 @@
+{
+ "title": "Earthquakes and faults",
+ "intro": "You are learning what happens when rock slips, how big a quake is and how to find where it started.",
+ "errors": {
+  "one-step-too-few": {
+   "means": "You may have counted one magnitude step too few, or given the count of steps.",
+   "next": "Count the steps from one number to the other and multiply at each."
+  },
+  "swing-for-energy": {
+   "means": "Ten for the swing and 32 for the energy may be swapped.",
+   "next": "Ask which of the two the question wants."
+  },
+  "adds-the-steps": {
+   "means": "You may have added where each step multiplies.",
+   "next": "Write two steps as 32 × 32."
+  },
+  "gives-the-seconds": {
+   "means": "You may have given the seconds as kilometers.",
+   "next": "Multiply the seconds by about 8."
+  },
+  "turns-the-rule": {
+   "means": "You may have divided where you need to multiply, or the reverse.",
+   "next": "Ask whether a far quake gives many or few seconds."
+  },
+  "reads-direction": {
+   "means": "You may be reading a direction out of the gap.",
+   "next": "Draw the circle: one station knows only how far."
+  },
+  "tell-as-m": {
+   "means": "A sentence with a number can seem to give the magnitude.",
+   "next": "Ask whether it would read the same in every town."
+  },
+  "tell-as-i": {
+   "means": "A sentence about shaking or damage can seem to be about one place.",
+   "next": "Ask whether another town has another answer."
+  },
+  "tell-as-c": {
+   "means": "A sentence about what may come can seem to give a chance.",
+   "next": "Look for a percent or a span of years."
+  },
+  "tell-as-x": {
+   "means": "A sentence about the future can sound like a promise.",
+   "next": "Ask whether it claims to know the day, the place and the size."
+  }
+ },
+ "tasks": {
+  "waves-and-steps": {
+   "title": "Waves and steps",
+   "about": "This checks that you can work with wave gaps, distance and magnitude steps."
+  },
+  "how-big-how-hard-how-likely": {
+   "title": "How big, hard or likely?",
+   "about": "This checks that you can tell magnitude, intensity, chance and empty promises apart."
+  },
+  "three-circles": {
+   "title": "Three circles",
+   "materials": "squared paper; a compass, or a strip of paper with a pin hole; a ruler; a pencil; scale: 1 cm for 20 km",
+   "setup": "Mark three stations: A in the lower left, B 10 cm to its right and C 8 cm above A.\nThe gaps between P and S are:\nA {a}\nB {b}\nC {c}",
+   "say": "1. Turn seconds into kilometers: × 8. This is a rough rule.\n2. Turn kilometers into centimeters: ÷ 20.\n3. Draw a circle around each station.\n4. Mark where all three meet or nearly meet. That is the epicenter.\n5. Why do two circles not do?\n6. Why can a small triangle be left in the middle?",
+   "watch": [
+    {
+     "see": "If you draw a line instead of a circle:",
+     "means": "The gap tells how far, not in which direction.",
+     "next": "Remember that every point of the circle is equally far."
+    },
+    {
+     "see": "If the three circles do not meet in one point:",
+     "means": "The seconds are rounded, and the 8 km are a rough rule.",
+     "next": "Take the middle of the small triangle."
+    },
+    {
+     "see": "If one circle lies far off:",
+     "means": "There may be a slip in the reckoning.",
+     "next": "Check seconds × 8 ÷ 20."
+    }
+   ],
+   "safety": "The compass has a sharp point. Keep it on the paper."
+  },
+  "mend-the-quake-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Is it about what a quake is, or about what to do?\n2. What is wrong or missing? Then compare:\n{e}\n3. Write it again so that a younger pupil could use it.\n4. Say the three parts of the drill once more: drop, cover, hold on.",
+   "watch": [
+    {
+     "see": "If you know the right move but not the reason:",
+     "means": "The reason helps you to remember it.",
+     "next": "Remember that many injuries come from things that fall."
+    },
+    {
+     "see": "If you begin to worry:",
+     "means": "Strong quakes are rare, and the drill takes a few seconds.",
+     "next": "Find a sturdy table in each room and leave it at that."
+    }
+   ],
+   "safety": "Practice the drill slowly. Do not climb under anything that can tip over.",
+   "values": {
+    "most get hurt by falling things on the way; stay inside, drop, cover your head and neck, hold on": "Most get hurt by falling things on the way; stay inside, drop, cover your head and neck, hold on.",
+    "in today's houses it is no stronger than the rest; go under a sturdy table": "In today's houses it is no stronger than the rest; go under a sturdy table.",
+    "the sides of a fault slide past each other; they do not open wide": "The sides of a fault slide past each other; they do not open wide.",
+    "four steps: 10,000 times the swing and about a million times the energy": "Four steps: 10,000 times the swing and about a million times the energy.",
+    "the quake has already begun; the message only overtakes the slower waves": "The quake has already begun; the message only overtakes the slower waves.",
+    "the focus lies in the ground; the epicenter is the point above it on the surface": "The focus lies in the ground; the epicenter is the point above it on the surface.",
+    "move into the open, away from buildings, trees, streetlights and power lines": "Move into the open, away from buildings, trees, streetlights and power lines."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far away was the quake, roughly? A rough rule is 8 km for each second between P and S. Tap one. Then tap the check mark.",
+  "num.i1.why": "10 seconds × 8 gives about 80 km.",
+  "num.i2": "How far away was the quake, roughly? A rough rule is 8 km for each second between P and S. Tap one. Then tap the check mark.",
+  "num.i2.why": "20 seconds × 8 gives about 160 km.",
+  "num.i3": "How far away was the quake, roughly? A rough rule is 8 km for each second between P and S. Tap one. Then tap the check mark.",
+  "num.i3.why": "30 seconds pass over the full minute, and 30 × 8 gives about 240 km.",
+  "num.i4": "How far away was the quake, roughly? A rough rule is 8 km for each second between P and S. Tap one. Then tap the check mark.",
+  "num.i4.why": "5 seconds × 8 gives about 40 km.",
+  "num.i5": "How many seconds pass between P and S? Tap one. Then tap the check mark.",
+  "num.i5.why": "200 ÷ 8 = 25.",
+  "num.i6": "How many seconds pass between P and S? Tap one. Then tap the check mark.",
+  "num.i6.why": "64 ÷ 8 = 8.",
+  "num.i7": "Which one is closer to the quake? Tap one. Then tap the check mark.",
+  "num.i7.why": "A smaller gap means closer.",
+  "num.i8": "In which direction was the quake? Tap one. Then tap the check mark.",
+  "num.i8.why": "It gives a circle of 200 km.",
+  "num.i9": "What is still needed? Tap one. Then tap the check mark.",
+  "num.i9.why": "The third circle runs through only one of the points.",
+  "num.i10": "How many times as big is the swing on the record? Tap one. Then tap the check mark.",
+  "num.i10.why": "One step is ten times the swing.",
+  "num.i11": "How many times as big is the swing on the record? Tap one. Then tap the check mark.",
+  "num.i11.why": "Two steps are 10 × 10 = 100.",
+  "num.i12": "How many times as big is the swing on the record? Tap one. Then tap the check mark.",
+  "num.i12.why": "Three steps are 10 × 10 × 10 = 1,000.",
+  "num.i13": "How many times as much energy? Tap one. Then tap the check mark.",
+  "num.i13.why": "One step is about 32 times the energy.",
+  "num.i14": "How many times as much energy? Tap one. Then tap the check mark.",
+  "num.i14.why": "Two steps are 32 × 32, about 1,000.",
+  "num.i15": "How many times as much energy? Tap one. Then tap the check mark.",
+  "num.i15.why": "Three steps are 32 × 32 × 32, about 32,000.",
+  "num.i16": "Which magnitude has it? Tap one. Then tap the check mark.",
+  "num.i16.why": "32 times the energy is one step more.",
+  "num.i17": "Which magnitude has it? Tap one. Then tap the check mark.",
+  "num.i17.why": "100 has two zeros, so it is two steps.",
+  "num.i18": "Which magnitude has it, roughly? Tap one. Then tap the check mark.",
+  "num.i18.why": "1,000 is about 32 × 32, so go two steps down.",
+  "num.i19": "About how many of the small ones give the energy of the one? Tap one. Then tap the check mark.",
+  "num.i19.why": "One step is about 32 times the energy, so small ones do not use up a big one.",
+  "num.i20": "About how many of the small ones give the energy of the one? Tap one. Then tap the check mark.",
+  "num.i20.why": "Two steps are 32 × 32, about 1,000.",
+  "num.i21": "After how many seconds do they arrive? Tap one. Then tap the check mark.",
+  "num.i21.why": "80 ÷ 4 = 20.",
+  "num.i22": "How many seconds are left? Tap one. Then tap the check mark.",
+  "num.i22.why": "25 − 8 = 17, enough to drop and take cover.",
+  "num.i23": "What does the town get? Tap one. Then tap the check mark.",
+  "num.i23.why": "Close to the quake, a warning comes too late.",
+  "num.i24": "How much slip is stored? Tap one. Then tap the check mark.",
+  "num.i24.why": "5 cm × 100 = 500 cm, or 5 m.",
+  "num.i25": "How many years were stored in it? Tap one. Then tap the check mark.",
+  "num.i25.why": "600 cm ÷ 3 cm = 200 years.",
+  "num.i26": "How far are you from the epicenter? Tap one. Then tap the check mark.",
+  "num.i26.why": "The epicenter is where you stand.",
+  "num.i27": "What is the chance that it does not come? Tap one. Then tap the check mark.",
+  "num.i27.why": "100 − 72 = 28.",
+  "num.i28": "In how many of 100 cases does none follow? Tap one. Then tap the check mark.",
+  "num.i28.why": "100 − 5 = 95.",
+  "num.i29": "Which magnitude does town B report? Tap one. Then tap the check mark.",
+  "num.i29.why": "One quake, one magnitude; the shaking differs.",
+  "num.i30": "What has changed? Tap one. Then tap the check mark.",
+  "num.i30.why": "More stations give a better number.",
+  "tell": "What is this sentence about? Tap one. Then tap the check mark.",
+  "tell.m": "One number for the whole quake: how much was set free.",
+  "tell.i": "How hard it shook at one place.",
+  "tell.c": "A chance for a region and a span of time, without a day.",
+  "tell.x": "It names a day or an exact outcome, and nobody can do that.",
+  "tell.r1": "It is one number for the whole quake.",
+  "tell.r2": "Energy belongs to the whole quake.",
+  "tell.r3": "One number belongs to the whole quake.",
+  "tell.r4": "It is a better estimate for the same quake.",
+  "tell.r5": "Length and slip make the whole quake large.",
+  "tell.r6": "The place of the reader does not change the number.",
+  "tell.r7": "It tells how the magnitude scale is made.",
+  "tell.r8": "It gives the size of one whole quake, Chile in 1960.",
+  "tell.r9": "It compares two spots, and soft ground shakes harder.",
+  "tell.r10": "Another spot in the same house gets another value.",
+  "tell.r11": "It tells what was felt at a place farther away.",
+  "tell.r12": "It describes effects at a place.",
+  "tell.r13": "It collects reports from each place.",
+  "tell.r14": "It shows how the shaking fades with distance.",
+  "tell.r15": "Roman numerals stand for the shaking at places.",
+  "tell.r16": "It tells how the ground changes the shaking.",
+  "tell.r17": "It gives a region, a span and a percent.",
+  "tell.r18": "It gives an average and no date.",
+  "tell.r19": "For building, a chance is enough.",
+  "tell.r20": "It gives a share of cases and no promise.",
+  "tell.r21": "It compares chances over years and names no date.",
+  "tell.r22": "It gives a region, a size and a span.",
+  "tell.r23": "It compares how likely a quake is.",
+  "tell.r24": "It means a chance of 0.2 % in each year.",
+  "tell.r25": "Nobody can know the day.",
+  "tell.r26": "No such link has been shown.",
+  "tell.r27": "The planets do not decide it.",
+  "tell.r28": "A long quiet gives no date.",
+  "tell.r29": "It would take about 1,000 fives to match one seven.",
+  "tell.r30": "Weather has no part in it.",
+  "tell.r31": "Nobody can tell the day, place and size.",
+  "tell.r32": "Apps can only warn seconds after a quake has begun."
+ }
+}

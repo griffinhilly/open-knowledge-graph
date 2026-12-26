@@ -21,15 +21,24 @@ status: validated
 # Conditional Statements (If-Then Formal)
 
 ## Core Idea
-A conditional statement has the form "If P, then Q" (written P → Q), where P is called the hypothesis (or antecedent) and Q is called the conclusion (or consequent). This is the most important connective in logic and mathematics. The statement P → Q claims that whenever P is true, Q must also be true. It makes no claim about what happens when P is false — if the hypothesis does not hold, the conditional is automatically true regardless of Q. This "vacuous truth" is counterintuitive at first but essential for logical consistency.
+“If the lamp is on, the door is locked.” The if-part is called the **hypothesis**, and the then-part the **conclusion**. In logic you write P → Q, which means “if P, then Q.” It is false in one case only: the lamp is on and the door is not locked. If the lamp is off, nothing can break it, so logic counts it as true. In daily talk we often mean more by “if,” but logic does not.
 
 ## How It's Best Learned
-Start from the informal if-then reasoning students already know from patterns-and-logic. Formalize it: label the hypothesis and conclusion with variables. Emphasize the one case where a conditional is false: P is true but Q is false. Work through "If a number is divisible by 10, then it is divisible by 5" and identify the hypothesis and conclusion. Introduce the arrow notation P → Q. Then confront vacuous truth directly: "If pigs can fly, then 2 + 2 = 5" — is this true or false? Discuss until the logic clicks.
+1. Write a rule with “if” and “then.” Underline the if-part and circle the then-part.
+2. Write four cases: yes and yes, yes and no, no and yes, no and no.
+3. In each case ask: can somebody say, “That breaks the rule”?
+4. Say the rule in other words: “never the first without the second.”
+5. Write what a listener would add in daily talk, such as “only if.” Cross it out for logic.
+6. Test a rule on numbers: “If a number ends in 0, it is divisible by 5.”
+
+If you are stuck, think of a promise. When has it been broken?
 
 ## Common Misconceptions
-- Thinking P → Q means P causes Q. Logic does not require causation — "If 2 is even, then Paris is in France" is logically true because both parts are true, even though there is no causal connection.
-- Believing P → Q is false when P is false. When the hypothesis fails, the conditional is vacuously true. "If I am a billionaire, then I will buy you a car" is true on days when you are not a billionaire — you have not broken your promise.
-- Confusing "If P, then Q" with "If Q, then P." These are different statements (the second is the converse).
+- “If you mow, you get five dollars, so whoever does not mow gets nothing.” That is what one expects. The sentence does not say it.
+- “The if-part is false, so the sentence is false.” Then nothing has broken it. Logic counts it as true.
+- “‘If’ means ‘because.’” “If it is Tuesday, the museum is closed.” Tuesday does not lock the door.
+- “‘If P, then Q’ is the same as ‘if Q, then P.’” “If it is a dog, it is an animal” is true. Turned round it is false.
+- “Whoever says ‘if’ says that it happens.” “If” leaves that open.
 
 ## Questions
 
@@ -40,31 +49,40 @@ Start from the informal if-then reasoning students already know from patterns-an
     - "It is equilateral"
     - "A triangle has three equal sides"
     - "All triangles are equilateral"
-    - "If a triangle has three equal sides"
+    - "A triangle has three equal angles"
   answer: 1
-  explanation: "In 'If P, then Q,' the hypothesis (antecedent) is P — the part after 'if' and before 'then.' Here, P = 'a triangle has three equal sides.' The conclusion (consequent) is Q = 'it is equilateral.' The hypothesis is the condition that triggers the conclusion."
+  explanation: "The hypothesis is the if-part, P. Here it is “a triangle has three equal sides.” The then-part, Q, is the conclusion: “it is equilateral.” Equal angles are not mentioned in the sentence."
 
-- question: "The conditional statement 'If 5 > 10, then the moon is made of cheese' is logically false."
+- question: "In logic, “If 5 is larger than 10, then the moon is made of cheese” is counted as false."
   type: true-false
   answer: false
-  explanation: "This statement is logically true. A conditional P → Q is false only when P is true and Q is false. Here, P ('5 > 10') is false, so the conditional is vacuously true regardless of Q. This feels strange because neither part is factually true, but logical truth of a conditional depends on the relationship between P and Q's truth values, not on their real-world content."
+  explanation: "The if-part is false, so nothing can break the sentence, and logic counts it as true. In daily talk one would hardly say such a sentence, and that is another matter."
 
 - question: "Explain in your own words why a conditional statement is considered true when its hypothesis is false, using a real-world analogy."
   type: short-answer
-  answer: "Think of a promise: 'If it snows, I will cancel school.' On a sunny day, the promise has not been broken — the condition was never triggered. The promise is only broken when it snows AND school is not cancelled. Similarly, P → Q is only false when P is true and Q is false; when P is false, the 'promise' is intact."
-  explanation: "The promise analogy captures why vacuous truth makes sense: a conditional is a guarantee about what happens when the hypothesis holds. If the hypothesis never holds, the guarantee cannot be violated. You can only break the rule 'If P then Q' by finding a case where P is true and Q is false."
+  answer: "Think of a promise: 'If it snows, I will bake.' On a sunny day, the promise has not been broken, for it was not called upon. It is broken only when it snows and I do not bake. Similarly, P → Q is only false when P is true and Q is false; when P is false, nothing has been broken."
+  explanation: "The sentence only says what happens when the if-part is true. If the if-part is false, nothing can break it. Only a case with P true and Q false does that."
 ```
 
 ## Explainer
 
-You have already practiced if-then thinking informally: "If it is a weekend, then there is no school" is a rule you can evaluate and apply. Now you are going to formalize this into the precise language of logic, where "If P, then Q" becomes a mathematical object with exact rules for when it is true and when it is false.
+Ada says, “If it snows on Saturday, I will bake.” On Sunday you look back. When may you complain?
 
-A conditional statement P → Q has two parts. The hypothesis P is the condition — the "if" part. The conclusion Q is what follows — the "then" part. The conditional claims that whenever P is true, Q is also true. In "If a number ends in 0, then it is divisible by 5," the hypothesis is "the number ends in 0" and the conclusion is "it is divisible by 5." Every number ending in 0 is indeed divisible by 5, so the conditional is true.
+The sentence has two parts. The **if-part**, “it snows on Saturday,” is called the **hypothesis**. The **then-part**, “I will bake,” is called the **conclusion**. With letters it is P → Q, read “if P, then Q.”
 
-The truth rule for conditionals has one surprising case. P → Q is false in exactly one situation: when P is true and Q is false. If the hypothesis holds but the conclusion fails, the conditional is broken. In all other cases — P true and Q true, P false and Q true, P false and Q false — the conditional is true. The first two make intuitive sense, but "P false, so P → Q is true" feels wrong at first. This is called vacuous truth.
+Here are all four cases.
 
-The best way to understand vacuous truth is the promise analogy. Suppose your teacher says, "If you score 100% on the test, I will give you extra credit." On a day when you score 85%, has the teacher broken the promise? No — the condition was never met, so the promise was never activated. It is not a lie; it is simply irrelevant. Logic works the same way: when the hypothesis is false, the conditional has nothing to prove and is therefore true by default.
+1. It snows and Ada bakes. The promise is kept.
+2. It snows and Ada does not bake. The promise is broken.
+3. No snow, and Ada bakes all the same. Nobody complains.
+4. No snow and no baking. Nobody complains.
 
-This convention is not arbitrary — it is the only consistent choice. If we said P → Q is false when P is false, then the statement "If n is divisible by 4, then n is divisible by 2" would be false for n = 3 (since 3 is not divisible by 4), even though the statement is clearly expressing a true mathematical relationship. Vacuous truth keeps conditionals aligned with our mathematical intuition: a general rule is true unless we find a counterexample (a case where the hypothesis holds but the conclusion fails).
+Logic makes a rule of this. P → Q is false in case 2 and true in the other three. For cases 3 and 4 there is the term **vacuously true**: true because there was nothing that could break it.
 
-The arrow notation P → Q will appear constantly from now on. Every mathematical theorem, every logical rule, and every proof strategy involves conditionals. When you later learn about converses, contrapositives, and biconditionals, you will be manipulating the parts of conditional statements in precise ways — and all of it builds on the foundation you are establishing here.
+Why not say “neither true nor false”? Take “If a number is divisible by 4, it is even.” This is meant to hold for every number. For 7 the if-part is false. If the sentence were false there, the whole rule would fall because of 7. That would be absurd.
+
+So “if” in logic is a lean word. It says only: never the first without the second. It does not say that the first happens. It does not say that the first is the cause, or that the second needs the first.
+
+In daily talk “if” often carries more. At “If you mow the lawn, you get five dollars,” everybody hears “and only then.” That comes from what we expect of one another. Philosophers still argue how well the lean word fits the everyday one.
+
+How do you check a rule? Look at the cases where the first part is true, and those where the second is false. Nothing else can break it. In a well-known test by Peter Wason in 1966, fewer than one in ten people found this.

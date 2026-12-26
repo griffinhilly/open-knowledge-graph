@@ -1,0 +1,913 @@
+{
+ "topic": "counterargument-and-rebuttal",
+ "learner": "self",
+ "understand": {
+  "what": "a counterargument is a reason against your claim; a rebuttal is your answer to it",
+  "best": "state it in its strongest honest form, so that somebody who holds it would nod; school calls that steel-manning",
+  "ways": "four honest answers: it is not so (refute); it is so, but something else weighs more (outweigh); it is so in part, and I make my claim smaller (narrow); it is right, and I change my mind",
+  "miss": "an answer that speaks about something else is no answer",
+  "which": "the objection to answer first is the one that would sink the claim if it were true",
+  "why": "a reader who knows the objection looks for your answer to it"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "tells apart the ways to answer an objection"
+  },
+  "strong": {
+   "claim": "explain",
+   "does": "finds the objection that must be answered first"
+  },
+  "do": {
+   "claim": "produce",
+   "does": "states a strong objection and answers it honestly"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "finds the hardest objection to a claim of their own"
+  }
+ },
+ "errors": {
+  "reply-as-r": {
+   "looks": "calls it a refutation",
+   "suggests": "the answer sounds firm",
+   "next": "ask: does it say “not so,” or does it say “yes, but”?"
+  },
+  "reply-as-o": {
+   "looks": "calls it outweighing",
+   "suggests": "the answer grants something",
+   "next": "ask: does the claim stay the same size? then look for the heavier reason"
+  },
+  "reply-as-c": {
+   "looks": "calls it narrowing",
+   "suggests": "the answer gives way a little",
+   "next": "ask: which words of the claim have changed?"
+  },
+  "reply-as-m": {
+   "looks": "says that it misses",
+   "suggests": "you do not like the answer",
+   "next": "put your finger on the objection: does the answer say anything about it?"
+  },
+  "small-hole": {
+   "looks": "picks an objection that is true but touches only a side matter",
+   "suggests": "it is easy to imagine or easy to answer",
+   "next": "suppose it is true: does the claim still stand?"
+  },
+  "not-about-the-reason": {
+   "looks": "picks an objection about people, taste or the way it was said",
+   "suggests": "it sounds sharp",
+   "next": "which reason does the claim stand on? does the objection touch it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-answer-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reply",
+    "groups": {
+     "r": "Refutes: it shows that the objection is not so",
+     "o": "Outweighs: true, but something else counts more",
+     "c": "Narrows: true, so the claim gets smaller",
+     "m": "Misses: it does not touch the objection"
+    },
+    "items": [
+     {
+      "t": "Claim: Open the library on Sunday.\nObjection: Nobody would come.\nAnswer: On four trial Sundays, 200 people came.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Open the library on Sunday.\nObjection: It costs 300 dollars a day.\nAnswer: It does. For 200 readers, that is money well spent.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Open the library on Sunday.\nObjection: In summer it stands empty.\nAnswer: True. So I ask only for October to April.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Open the library on Sunday.\nObjection: The staff needs a day off.\nAnswer: Books are the best friends of all.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: Plant oaks on Mill Road.\nObjection: Oaks do not grow in wet ground.\nAnswer: Three oaks there have stood in it for ninety years.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Plant oaks on Mill Road.\nObjection: Leaves must be swept in fall.\nAnswer: Yes, for two weeks. The shade is there all summer.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Plant oaks on Mill Road.\nObjection: By the school, roots would lift the path.\nAnswer: Right. So plant them only from the mill to the bridge.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Plant oaks on Mill Road.\nObjection: They hide the stop sign.\nAnswer: Who does not love a tree?",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: Take the night train.\nObjection: It has no beds left.\nAnswer: I looked an hour ago, and eleven were free.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Take the night train.\nObjection: One sleeps badly on it.\nAnswer: That may be. But we gain a whole day in the city.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Take the night train.\nObjection: It does not run on Sunday.\nAnswer: Then we take it there, and a day train back.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Take the night train.\nObjection: Grandpa cannot climb to a top bed.\nAnswer: Trains have run on this line since 1890.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: Ada should lead the group.\nObjection: She has never led one.\nAnswer: She led the chess club for two years.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Ada should lead the group.\nObjection: She is new here.\nAnswer: She is, but she is the only one with the time to do it.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Ada should lead the group.\nObjection: She will be away in May.\nAnswer: Good point. She leads until April, and Sam in May.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Ada should lead the group.\nObjection: She does not want to.\nAnswer: You always have something to say against her.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: Paint the hall white.\nObjection: White paint is sold out.\nAnswer: The shop has forty cans; here is the photo.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Paint the hall white.\nObjection: White shows every mark.\nAnswer: So it does. Still, the hall is so dark that light matters most.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Paint the hall white.\nObjection: Behind the bikes it would be black in a week.\nAnswer: Then paint that wall gray and the other three white.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Paint the hall white.\nObjection: Some would rather have yellow.\nAnswer: The brushes are in the cellar.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: The poem is about the sea.\nObjection: The word “sea” is not in it.\nAnswer: It is, in line nine.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: The poem is about the sea.\nObjection: Two lines speak of a garden.\nAnswer: They do, but the other twenty speak of waves and boats.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: The poem is about the sea.\nObjection: The second half is about her father.\nAnswer: I see. Then I say it only of the first half.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: The poem is about the sea.\nObjection: Perhaps the sea stands for time.\nAnswer: She wrote forty other poems.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: Hold the fair in June.\nObjection: It always rains then.\nAnswer: In eight of the last ten years, the fair days in June were dry.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Hold the fair in June.\nObjection: Some families are away.\nAnswer: A few are. In August it would be more than half.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Hold the fair in June.\nObjection: The field is needed for games until the 15th.\nAnswer: Very well: in the last week of June.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Hold the fair in June.\nObjection: The band is booked for that month.\nAnswer: June has a lovely name.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     },
+     {
+      "t": "Claim: The new pump saves water.\nObjection: The bill has gone up.\nAnswer: The bill is for more days. Per day, use fell by a third.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "o": "reply-as-o",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Buy the new pump.\nObjection: It is loud.\nAnswer: Yes, and we will hear it. It also saves a third of the water.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "r": "reply-as-r",
+       "c": "reply-as-c",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Buy new pumps for all houses.\nObjection: In the old mill, the pipes are too thin.\nAnswer: Very well: for all but the mill.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "m": "reply-as-m"
+      }
+     },
+     {
+      "t": "Claim: Buy the new pump.\nObjection: Nobody here can repair it.\nAnswer: The old pump was green.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "r": "reply-as-r",
+       "o": "reply-as-o",
+       "c": "reply-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-could-sink-it",
+   "can": "strong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sink",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: Buy the tent from the show, because it kept water out for three days.",
+      "a": "On those three days it did not rain.",
+      "no": {
+       "The tent is sold in only two colors, green and gray.": "small-hole",
+       "The seller talked too fast for everybody.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: Walk to school along the river, because it is the shorter way.",
+      "a": "Measured on the map, it is 400 yards longer.",
+      "no": {
+       "Now and then a dog barks behind one of the fences.": "small-hole",
+       "You only say that because you like rivers.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Let Sam feed the rabbits, because he is here every day.",
+      "a": "Since May he has only come on Fridays.",
+      "no": {
+       "He sometimes spills a bit of the hay.": "small-hole",
+       "Some of us like Ana better than Sam.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: Print the poster in red, because red is seen from far away.",
+      "a": "In a test, people saw the yellow one from farther off.",
+      "no": {
+       "Red ink dries a few minutes later than blue or black ink does.": "small-hole",
+       "Whoever chose red has no taste at all.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Move the lesson to the garden, because it is quieter there.",
+      "a": "The road crew drills behind the garden all month.",
+      "no": {
+       "A few chairs would have to be carried out and back in.": "small-hole",
+       "The idea came from the loudest boy in class.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The diary is by the captain, because the writing is his.",
+      "a": "The captain’s other letters are in a different hand.",
+      "no": {
+       "A page in the middle of the diary is torn at the edge.": "small-hole",
+       "Captains are not known for beautiful prose.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Sell soup at the fair, because it is cheap to make.",
+      "a": "A bowl costs more than we can ask for it.",
+      "no": {
+       "Two of the pots for the soup have lost their lids.": "small-hole",
+       "Soup is something for old people.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Close the old well, because its water is bad.",
+      "a": "The bad test came from another well.",
+      "no": {
+       "The well has a pretty stone rim.": "small-hole",
+       "You never cared about wells before, and now you talk of nothing else.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: Start the film at six, because the last bus leaves at nine.",
+      "a": "The film is four hours long.",
+      "no": {
+       "At six some guests will still be at dinner.": "small-hole",
+       "Only nervous people think about buses.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Give the prize to story B, because it is the only one with a real ending.",
+      "a": "Story C has an ending on a page that was not copied.",
+      "no": {
+       "Story B has two spelling slips on page one.": "small-hole",
+       "The writer of story B already looks too proud.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: Use the shortcut, because it saves ten minutes.",
+      "a": "Its gate has been locked since spring.",
+      "no": {
+       "There is a puddle at the start of it.": "small-hole",
+       "Shortcuts are for people who are too lazy to walk.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: Keep the old roof, because it does not leak.",
+      "a": "After Monday’s storm there was water under it.",
+      "no": {
+       "Its tiles do not all have the same color.": "small-hole",
+       "Your uncle sells roofs, by the way.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Choose the lake for the trip, because everybody can swim.",
+      "a": "Five of us have never learned to swim.",
+      "no": {
+       "The path to the lake has a few stones.": "small-hole",
+       "You just want to show off your dive.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: The mill burned at night, because no one saw smoke.",
+      "a": "Two letters tell of a black cloud at noon.",
+      "no": {
+       "The mill had been painted white not long before that day.": "small-hole",
+       "People back then were not very watchful.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: Take plan B, because it needs no money.",
+      "a": "Plan B needs a boat, and we would have to rent it.",
+      "no": {
+       "Plan B has a name that is hard to say.": "small-hole",
+       "Plan B was written by the youngest of us.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Ravens can plan, because this one saved food for the next day.",
+      "a": "It left food lying every evening.",
+      "no": {
+       "The raven was fed from a wooden bowl.": "small-hole",
+       "People who keep ravens think too well of them.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: Put the bench by the pond, because it is always in the shade.",
+      "a": "The tree that gave the shade was cut down.",
+      "no": {
+       "The bench has a scratch on one leg.": "small-hole",
+       "Benches are for people with nothing to do.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: Ask Ms. Ortiz, because she has read the book.",
+      "a": "She read another book of that title.",
+      "no": {
+       "She has a cold and speaks softly today.": "small-hole",
+       "She did not smile at us this morning.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: Drop the test, because all of us passed the last one.",
+      "a": "The last one was on another subject.",
+      "no": {
+       "The last one was printed on both sides.": "small-hole",
+       "You are only afraid of getting a bad grade.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: Trust this clock, because it matched the radio at noon.",
+      "a": "This clock stopped a year ago.",
+      "no": {
+       "The clock ticks a bit too loudly for the room.": "small-hole",
+       "You trust anything that ticks.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: Grow beans here, because the soil test was good.",
+      "a": "The sample came from the neighbor’s garden.",
+      "no": {
+       "The bed is a little crooked on the side by the wall.": "small-hole",
+       "Nobody in your family has a green thumb.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The song is from 1920, because it stands in a book from that year.",
+      "a": "The song was glued in much later.",
+      "no": {
+       "The book has lost its back cover and two pages.": "small-hole",
+       "You have never sung it in tune.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Meet at Noor’s, because she lives in the middle.",
+      "a": "Noor moved to the edge of town in May.",
+      "no": {
+       "Noor’s doorbell has to be pressed twice.": "small-hole",
+       "You only want to see her new puppy.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: Take the large box, because all the books must fit in one.",
+      "a": "The large box breaks under so many books.",
+      "no": {
+       "The large box still has an old label on it.": "small-hole",
+       "You always want the biggest of everything.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: Cut the scene, because nobody laughs at it.",
+      "a": "It is meant to make people cry.",
+      "no": {
+       "It takes four minutes, with a short pause.": "small-hole",
+       "The one who wrote it is hard to please.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: Keep the shop open until ten, because many come after eight.",
+      "a": "Those people only ask the way.",
+      "no": {
+       "The lamp over the door hums a little at night.": "small-hole",
+       "Night owls are odd people anyway.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Build with stone, because it lasts longer here than wood.",
+      "a": "By this sea, stone crumbled before wood did.",
+      "no": {
+       "Stone has to be brought here by a larger truck.": "small-hole",
+       "Stone houses look so terribly proud.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: Learn the words with cards, because cards worked for Li.",
+      "a": "Li never opened the cards.",
+      "no": {
+       "Li’s cards have bent corners by now.": "small-hole",
+       "Li thinks that cards make you look clever.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Skip the guide, because the signs are easy to follow.",
+      "a": "Last week three groups got lost.",
+      "no": {
+       "One of the signs hangs a little low.": "small-hole",
+       "Guides love to hear themselves talk.": "not-about-the-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: Vote today, because all members are here.",
+      "a": "Nine members are at the other door.",
+      "no": {
+       "Two members would like a glass of water first.": "small-hole",
+       "You are always in such a hurry.": "not-about-the-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "steel-man-then-answer",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our town should build an ice rink in the open air.",
+      "b": "Skating is cold and silly.",
+      "s": "The ice needs frost, and last winter we had only nine days of it."
+     },
+     {
+      "c": "The town should close Market Street to cars on Saturday.",
+      "b": "Some people just love their cars.",
+      "s": "Two shops there sell heavy things, and their customers have to carry them home."
+     },
+     {
+      "c": "We should read one book together as a whole school.",
+      "b": "Reading is no fun.",
+      "s": "One book cannot suit both eleven-year-olds and eighteen-year-olds."
+     },
+     {
+      "c": "The choir should sing without the piano.",
+      "b": "Choirs without a piano sound awful.",
+      "s": "Half of our singers cannot read music and find their first note by the piano."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: “{c}” an objection, badly put: “{b}”",
+   "ask": "write the objection anew so that it is as strong as it honestly can be: a fact, a number or a case, and no mocking word; compare: {s} | read it aloud: would somebody who thinks so nod? | choose one honest answer: it is not so; it is so, but something weighs more; it is so, and my claim gets smaller; it is right | write your answer in two or three sentences | write the claim once more at the end, as it stands now | check three marks: the objection gives a reason; your answer uses a word from the objection; the claim at the end fits the answer",
+   "watch": [
+    {
+     "see": "your strong version still sounds a bit silly",
+     "means": "you may have kept a mocking word",
+     "next": "cut every word that judges the person"
+    },
+    {
+     "see": "your answer begins “But anyway”",
+     "means": "then it often leaves the objection standing",
+     "next": "begin with “It is true that” or “It is not so, for”"
+    },
+    {
+     "see": "you now think that the objection is right",
+     "means": "that is a result, not a defeat",
+     "next": "write down what changed your mind"
+    },
+    {
+     "see": "you only ever outweigh",
+     "means": "it is the most comfortable of the four",
+     "next": "try to write the version with a smaller claim, too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "argue-with-yourself",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "something that should change at your school"
+     },
+     {
+      "t": "a book or film that others should know"
+     },
+     {
+      "t": "a rule in a game or sport"
+     },
+     {
+      "t": "the best way to learn something by heart"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a partner if you like",
+   "setup": "a claim of your own on {t}",
+   "ask": "write your claim and your best reason | on the other side of the page be somebody who disagrees and write three objections | ask of each: if it is true, does my reason still stand? | put a star beside the one that would hurt most | answer that one first, in three sentences | with a partner: let them attack the star, and note what they say that you did not think of | check two marks: the star touches your reason and not a side matter; your answer would not annoy somebody who holds the objection",
+   "watch": [
+    {
+     "see": "all three objections are weak",
+     "means": "it is hard to argue against oneself",
+     "next": "ask who would lose something if you got your way"
+    },
+    {
+     "see": "you cannot answer the star",
+     "means": "then your claim is too large, or wrong",
+     "next": "make it smaller and try again"
+    },
+    {
+     "see": "your answer attacks the person",
+     "means": "that happens when an objection stings",
+     "next": "write what is true in the objection first"
+    },
+    {
+     "see": "you have more objections than reasons",
+     "means": "some claims are like that",
+     "next": "compare how heavy they are, not how many"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where the objection stands in the text and how to word the turn": "counterargument-integration-writing",
+  "twisting the other view": "logos-and-logical-reasoning",
+  "building the whole case for the other side": "ethical-rhetoric-and-persuasion"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "reply": "What does the answer do with the objection? Tap one. Then tap the check mark.",
+  "reply.r": "the answer gives a fact that takes the objection away",
+  "reply.o": "the objection is granted, and a stronger reason is set against it",
+  "reply.c": "the objection is granted, and the claim is cut down to what still stands",
+  "reply.m": "the objection stands as before",
+  "reply.r1": "The trial shows that people do come.",
+  "reply.o1": "The cost is granted, and the readers are set against it.",
+  "reply.c1": "“On Sunday” has become “on Sunday from October to April.”",
+  "reply.m1": "The staff and its day off are not mentioned.",
+  "reply.r2": "The three trees show that they do grow there.",
+  "reply.o2": "Two weeks of work are weighed against a summer of shade.",
+  "reply.c2": "The claim now covers just one part of the road.",
+  "reply.m2": "Loving trees does not make the sign visible.",
+  "reply.r3": "A look at the list takes the objection away.",
+  "reply.o3": "Bad sleep is granted, and a day weighs more.",
+  "reply.c3": "The night train is now kept for one way only.",
+  "reply.m3": "The age of the line does not help him into bed.",
+  "reply.r4": "A fact shows that she has.",
+  "reply.o4": "Being new is granted, and having time counts more.",
+  "reply.c4": "The claim is cut to the months when she is here.",
+  "reply.m4": "It speaks about the other person, not about what Ada wants.",
+  "reply.r5": "The photo shows that the objection is not true.",
+  "reply.o5": "Marks are granted, and light is said to matter more.",
+  "reply.c5": "Only three walls are now to be white.",
+  "reply.m5": "Where the brushes are says nothing about yellow or white.",
+  "reply.r6": "Line nine takes the objection away.",
+  "reply.o6": "Two lines are granted, and twenty weigh more.",
+  "reply.c6": "The claim is kept for one half of the poem.",
+  "reply.m6": "The number of her poems does not touch the thought about time.",
+  "reply.r7": "The count shows that “always” is not so.",
+  "reply.o7": "Some absent families are granted, but August would be worse.",
+  "reply.c7": "“In June” has shrunk to one week.",
+  "reply.m7": "The band is still booked.",
+  "reply.r8": "Looked at by the day, the objection falls away.",
+  "reply.o8": "The noise is granted, and the water is set against it.",
+  "reply.c8": "One house is taken out of the claim.",
+  "reply.m8": "The color of the old pump does not repair the new one.",
+  "sink.i1": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i1.why": "The claim stands on keeping out water; without rain nothing was shown.",
+  "sink.i2": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i2.why": "If it is longer, the only reason is gone.",
+  "sink.i3": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i3.why": "The claim rests on “every day.”",
+  "sink.i4": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i4.why": "If yellow is seen from farther away, the reason speaks for yellow.",
+  "sink.i5": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i5.why": "With drilling, the garden is not the quieter place.",
+  "sink.i6": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i6.why": "The only reason is the handwriting.",
+  "sink.i7": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i7.why": "If it costs more than it brings, it is not cheap to make.",
+  "sink.i8": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i8.why": "If the test was of another well, nothing is known against this one.",
+  "sink.i9": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i9.why": "Even with a start at six, the bus would be gone.",
+  "sink.i10": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i10.why": "If C has an ending as well, B is not the only one.",
+  "sink.i11": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i11.why": "A locked gate saves nobody ten minutes.",
+  "sink.i12": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i12.why": "Water under the roof takes the reason away.",
+  "sink.i13": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i13.why": "“Everybody can swim” is the whole reason, and it would be false.",
+  "sink.i14": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i14.why": "The letters say that smoke was seen, and by day.",
+  "sink.i15": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i15.why": "Rent is money, so the reason falls.",
+  "sink.i16": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i16.why": "If it always leaves food, that was no plan.",
+  "sink.i17": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i17.why": "Without the tree the reason is gone.",
+  "sink.i18": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i18.why": "Then she does not know the book in question.",
+  "sink.i19": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i19.why": "A test on something else does not show what we know here.",
+  "sink.i20": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i20.why": "A stopped clock is right twice a day, so one match means nothing.",
+  "sink.i21": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i21.why": "The good test speaks about other soil.",
+  "sink.i22": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i22.why": "If it was added later, the date of the book tells nothing.",
+  "sink.i23": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i23.why": "Then she does not live in the middle any more.",
+  "sink.i24": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i24.why": "A box that breaks cannot hold them all.",
+  "sink.i25": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i25.why": "Not laughing is no fault in a sad scene.",
+  "sink.i26": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i26.why": "The claim needs buyers, not people who ask the way.",
+  "sink.i27": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i27.why": "If wood lasted longer here, the reason is turned around.",
+  "sink.i28": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i28.why": "Then it was not the cards that worked.",
+  "sink.i29": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i29.why": "Lost groups show that the signs are not easy to follow.",
+  "sink.i30": "Which objection would hurt this argument most if it were true? Tap one. Then tap the check mark.",
+  "sink.i30.why": "If nine are missing, “all are here” is false."
+ }
+}

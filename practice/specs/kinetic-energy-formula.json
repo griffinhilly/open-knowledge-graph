@@ -1,0 +1,941 @@
+{
+ "topic": "kinetic-energy-formula",
+ "learner": "self",
+ "understand": {
+  "what": "the energy a thing has because it moves",
+  "rule": "KE = ½ × mass × speed²; joules, with kilograms and meters per second",
+  "square": "twice the speed gives four times the energy, three times the speed nine times; twice the mass only twice",
+  "stop": "the work of the brakes must take all of it; with the same braking force, twice the speed needs four times the way",
+  "not": "it has no direction, and it is not momentum (mass × velocity)"
+ },
+ "can": {
+  "sq": {
+   "claim": "produce",
+   "does": "squares the speed first, then multiplies"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out energy of motion, speed or the way to stop"
+  },
+  "cmp": {
+   "claim": "recognize",
+   "does": "weighs mass against the square of the speed"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "finds from stopping distances that height, not speed, goes with the energy"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the bad step in a worked sum"
+  }
+ },
+ "errors": {
+  "forgets-the-half": {
+   "looks": "leaves out the half",
+   "suggests": "kinetic energy is half of mass times speed squared",
+   "next": "write the ½ first"
+  },
+  "forgets-to-square": {
+   "looks": "does not square the speed",
+   "suggests": "the speed counts twice as a factor",
+   "next": "write speed × speed"
+  },
+  "squares-everything": {
+   "looks": "squares the mass and the half as well",
+   "suggests": "the small 2 belongs to the speed only",
+   "next": "work out speed × speed first"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "ignores-the-square": {
+   "looks": "changes it only as much as the speed",
+   "suggests": "the speed is squared",
+   "next": "twice the speed is 2 × 2 times"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "squares-the-mass-too": {
+   "looks": "squares the change of mass",
+   "suggests": "only the speed is squared",
+   "next": "twice the mass gives twice the energy"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "forgets-the-root": {
+   "looks": "stops at speed squared",
+   "suggests": "that number is speed times speed",
+   "next": "which number times itself gives it?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out what was there at the start",
+   "suggests": "the change is not the whole",
+   "next": "start with the first number, then add the change"
+  },
+  "squares-the-difference": {
+   "looks": "squares the gain in speed",
+   "suggests": "each speed must be squared by itself",
+   "next": "work out the energy before and after, then subtract"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "ke-as-a": {
+   "looks": "puts it under “A”",
+   "suggests": "the larger mass or the larger speed of A catches the eye",
+   "next": "work out mass × speed × speed for both"
+  },
+  "ke-as-b": {
+   "looks": "puts it under “B”",
+   "suggests": "the larger mass or the larger speed of B catches the eye",
+   "next": "work out mass × speed × speed for both"
+  },
+  "ke-as-e": {
+   "looks": "puts it under “both the same”",
+   "suggests": "mass × speed is the same, or it looks balanced",
+   "next": "square the speed before you compare"
+  }
+ },
+ "tasks": [
+  {
+   "id": "half-the-mass-times-square",
+   "can": "sq",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "square"
+    ],
+    "neg": 0
+   }
+  },
+  {
+   "id": "joules-of-motion",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "9 J",
+      "no": {
+       "18 J": "forgets-the-half",
+       "3 J": "forgets-to-square"
+      },
+      "show": "A cart of 2 kg rolls at 3 m/s."
+     },
+     {
+      "id": "i2",
+      "a": "50 J",
+      "no": {
+       "20 J": "forgets-to-square",
+       "10 J": "forgets-to-square"
+      },
+      "show": "A cart of 4 kg rolls at 5 m/s."
+     },
+     {
+      "id": "i3",
+      "a": "20 J",
+      "no": {
+       "100 J": "squares-everything",
+       "10 J": "forgets-to-square"
+      },
+      "show": "A cart of 10 kg rolls at 2 m/s."
+     },
+     {
+      "id": "i4",
+      "a": "4 J",
+      "no": {
+       "2 J": "forgets-to-square",
+       "1 J": "forgets-to-square"
+      },
+      "show": "A cart of 0.5 kg rolls at 4 m/s."
+     },
+     {
+      "id": "i5",
+      "a": "40 J",
+      "no": {
+       "10 J": "thinks-nothing-changes",
+       "20 J": "ignores-the-square"
+      },
+      "show": "A ball has 10 J of energy of motion. Then it moves 2 times as fast."
+     },
+     {
+      "id": "i6",
+      "a": "54 J",
+      "no": {
+       "6 J": "thinks-nothing-changes",
+       "15 J": "adds-instead"
+      },
+      "show": "A ball has 6 J of energy of motion. Then it moves 3 times as fast."
+     },
+     {
+      "id": "i7",
+      "a": "80 J",
+      "no": {
+       "20 J": "ignores-the-square",
+       "5 J": "thinks-nothing-changes"
+      },
+      "show": "A ball has 5 J of energy of motion. Then it moves 4 times as fast."
+     },
+     {
+      "id": "i8",
+      "a": "120 J",
+      "no": {
+       "60 J": "ignores-the-square",
+       "34 J": "adds-instead"
+      },
+      "show": "A ball has 30 J of energy of motion. Then it moves 2 times as fast."
+     },
+     {
+      "id": "i9",
+      "a": "60 J",
+      "no": {
+       "180 J": "squares-the-mass-too",
+       "23 J": "adds-instead"
+      },
+      "show": "An empty cart has 20 J of energy of motion. It is loaded to 3 times the mass and rolls just as fast."
+     },
+     {
+      "id": "i10",
+      "a": "16 J",
+      "no": {
+       "8 J": "thinks-nothing-changes",
+       "32 J": "squares-the-mass-too"
+      },
+      "show": "An empty cart has 8 J of energy of motion. It is loaded to 2 times the mass and rolls just as fast."
+     },
+     {
+      "id": "i11",
+      "a": "60 J",
+      "no": {
+       "240 J": "squares-the-mass-too",
+       "15 J": "thinks-nothing-changes"
+      },
+      "show": "An empty cart has 15 J of energy of motion. It is loaded to 4 times the mass and rolls just as fast."
+     },
+     {
+      "id": "i12",
+      "a": "250 J",
+      "no": {
+       "50 J": "thinks-nothing-changes",
+       "55 J": "adds-instead"
+      },
+      "show": "An empty cart has 50 J of energy of motion. It is loaded to 5 times the mass and rolls just as fast."
+     },
+     {
+      "id": "i13",
+      "a": "5 m/s",
+      "no": {
+       "800 m/s": "multiplies-instead",
+       "25 m/s": "forgets-the-root"
+      },
+      "show": "A sled of 8 kg has 100 J of energy of motion."
+     },
+     {
+      "id": "i14",
+      "a": "6 m/s",
+      "no": {
+       "36 m/s": "forgets-the-root",
+       "18 m/s": "forgets-the-half"
+      },
+      "show": "A sled of 2 kg has 36 J of energy of motion."
+     },
+     {
+      "id": "i15",
+      "a": "3 m/s",
+      "no": {
+       "1,800 m/s": "multiplies-instead",
+       "9 m/s": "forgets-the-root"
+      },
+      "show": "A sled of 20 kg has 90 J of energy of motion."
+     },
+     {
+      "id": "i16",
+      "a": "8 m/s",
+      "no": {
+       "512 m/s": "multiplies-instead",
+       "32 m/s": "forgets-the-half"
+      },
+      "show": "A sled of 4 kg has 128 J of energy of motion."
+     },
+     {
+      "id": "i17",
+      "a": "20 m",
+      "no": {
+       "7 m": "adds-instead",
+       "10 m": "ignores-the-square"
+      },
+      "show": "At one speed a car needs 5 m of hard braking to stop. Now it goes 2 times as fast, on the same road."
+     },
+     {
+      "id": "i18",
+      "a": "90 m",
+      "no": {
+       "10 m": "thinks-nothing-changes",
+       "30 m": "ignores-the-square"
+      },
+      "show": "At one speed a car needs 10 m of hard braking to stop. Now it goes 3 times as fast, on the same road."
+     },
+     {
+      "id": "i19",
+      "a": "48 m",
+      "no": {
+       "12 m": "thinks-nothing-changes",
+       "14 m": "adds-instead"
+      },
+      "show": "At one speed a car needs 12 m of hard braking to stop. Now it goes 2 times as fast, on the same road."
+     },
+     {
+      "id": "i20",
+      "a": "36 m",
+      "no": {
+       "4 m": "thinks-nothing-changes",
+       "7 m": "adds-instead"
+      },
+      "show": "At one speed a car needs 4 m of hard braking to stop. Now it goes 3 times as fast, on the same road."
+     },
+     {
+      "id": "i21",
+      "a": "100 J",
+      "no": {
+       "400 J": "multiplies-instead",
+       "25 J": "divides-instead"
+      },
+      "show": "A net push does 100 J of work on a crate of 4 kg that stood still. There is no friction."
+     },
+     {
+      "id": "i22",
+      "a": "60 J",
+      "no": {
+       "300 J": "multiplies-instead",
+       "12 J": "divides-instead"
+      },
+      "show": "A net push does 60 J of work on a crate of 5 kg that stood still. There is no friction."
+     },
+     {
+      "id": "i23",
+      "a": "250 J",
+      "no": {
+       "2,500 J": "multiplies-instead",
+       "25 J": "divides-instead"
+      },
+      "show": "A net push does 250 J of work on a crate of 10 kg that stood still. There is no friction."
+     },
+     {
+      "id": "i24",
+      "a": "210 J",
+      "no": {
+       "420 J": "forgets-the-half",
+       "250 J": "forgets-the-start"
+      },
+      "show": "A bike with its load, 20 kg, goes from 2 m/s to 5 m/s."
+     },
+     {
+      "id": "i25",
+      "a": "135 J",
+      "no": {
+       "180 J": "forgets-the-start",
+       "270 J": "forgets-the-half"
+      },
+      "show": "A bike with its load, 10 kg, goes from 3 m/s to 6 m/s."
+     },
+     {
+      "id": "i26",
+      "a": "200 J",
+      "no": {
+       "100 J": "squares-the-difference",
+       "225 J": "forgets-the-start"
+      },
+      "show": "A bike with its load, 50 kg, goes from 1 m/s to 3 m/s."
+     },
+     {
+      "id": "i27",
+      "a": "480 J",
+      "no": {
+       "960 J": "forgets-the-half",
+       "640 J": "forgets-the-start"
+      },
+      "show": "A bike with its load, 80 kg, goes from 2 m/s to 4 m/s."
+     },
+     {
+      "id": "i28",
+      "a": "10 J",
+      "no": {
+       "1 J": "forgets-to-square",
+       "20 J": "forgets-the-half"
+      },
+      "show": "A ball of 200 g flies at 10 m/s."
+     },
+     {
+      "id": "i29",
+      "a": "10 J",
+      "no": {
+       "10,000 J": "slips-a-place",
+       "20 J": "forgets-the-half"
+      },
+      "show": "A ball of 50 g flies at 20 m/s."
+     },
+     {
+      "id": "i30",
+      "a": "5 J",
+      "no": {
+       "5,000 J": "slips-a-place",
+       "10 J": "forgets-the-half"
+      },
+      "show": "A ball of 400 g flies at 5 m/s."
+     },
+     {
+      "id": "i31",
+      "a": "3.2 J",
+      "no": {
+       "3,200 J": "slips-a-place",
+       "6.4 J": "forgets-the-half"
+      },
+      "show": "A ball of 100 g flies at 8 m/s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-has-more",
+   "can": "cmp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ke",
+    "groups": {
+     "a": "A",
+     "b": "B",
+     "e": "both the same"
+    },
+    "items": [
+     {
+      "t": "A: 1 kg at 6 m/s. B: 3 kg at 2 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A: 2 kg at 5 m/s. B: 5 kg at 3 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A: a truck that creeps at 1 m/s, 8,000 kg. B: a parked train.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A: 10 kg at 2 m/s. B: 4 kg at 3 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A: a car at 20 m/s. B: two such cars, each at 10 m/s, taken together.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A: 0.5 kg at 8 m/s. B: 2 kg at 3 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A: a full bus at 10 m/s. B: the same bus, empty, at 10 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A: 6 kg at 4 m/s. B: 20 kg at 2 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A: a bicycle at 6 m/s. B: the same bicycle at 5 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A: 3 kg at 10 m/s. B: 30 kg at 3 m/s.",
+      "g": "a",
+      "e": {
+       "b": "ke-as-b",
+       "e": "ke-as-e"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A: 6 kg at 1 m/s. B: 1 kg at 3 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A: 10 kg at 3 m/s. B: 4 kg at 5 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A: a car at 15 m/s. B: the same car at 30 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A: a boat of 200 kg at rest. B: a leaf that drifts.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A: 2 kg at 3 m/s. B: 3 kg at 3 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A: 8 kg at 2 m/s. B: 2 kg at 5 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A: three carts at 2 m/s together. B: one such cart at 4 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A: 5 kg at 4 m/s. B: 25 kg at 2 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A: a runner at 3 m/s. B: the same runner, same speed, with a heavy pack.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A: 1 kg at 7 m/s. B: 50 kg at 1 m/s.",
+      "g": "b",
+      "e": {
+       "a": "ke-as-a",
+       "e": "ke-as-e"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A: 4 kg at 1 m/s. B: 1 kg at 2 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A: 9 kg at 2 m/s. B: 4 kg at 3 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A: a ball rolls east at 3 m/s. B: the same ball rolls west at 3 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A: 100 kg at rest. B: 1 kg at rest.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A: 8 kg at 5 m/s. B: 50 kg at 2 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A: one car at 20 m/s. B: four such cars at 10 m/s, taken together.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A: 16 kg at 1 m/s. B: 1 kg at 4 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A: 3 kg at 6 m/s. B: 27 kg at 2 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A: a red cart at 2 m/s. B: a blue cart of the same mass at 2 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A: 25 kg at 2 m/s. B: 4 kg at 5 m/s.",
+      "g": "e",
+      "e": {
+       "a": "ke-as-a",
+       "b": "ke-as-b"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "twice-as-high-four-times-as-high",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "4 cm and 8 cm",
+      "r": "about twice as far; the speed grew only about 1.4 times"
+     },
+     {
+      "h": "5 cm and 10 cm",
+      "r": "about twice as far; the speed grew only about 1.4 times"
+     },
+     {
+      "h": "4 cm and 12 cm",
+      "r": "about three times as far; the speed grew only about 1.7 times"
+     },
+     {
+      "h": "3 cm and 12 cm",
+      "r": "about four times as far; the speed just doubled"
+     },
+     {
+      "h": "5 cm and 15 cm",
+      "r": "about three times as far; the speed grew only about 1.7 times"
+     }
+    ]
+   },
+   "materials": "a toy car or a light ball; a board or stiff folder as a ramp; a towel; books; a ruler",
+   "setup": "lay the towel flat, right at the foot of the ramp | start the car with its front at these heights above the floor: {h}",
+   "ask": "five goes from each height, no push; measure how far it gets on the towel; take the middle result | write down first how many times as far you expect | usual result: {r} | the towel holds back with nearly the same force all the time, so the way shows the energy | what do the two results say about the sentence “twice as fast, twice the energy”?",
+   "watch": [
+    {
+     "see": "the car swerves or stops at the edge of the towel",
+     "means": "the way is not a fair measure then",
+     "next": "press the edge flat, or lay the ramp end on the towel"
+    },
+    {
+     "see": "your numbers do not fit exactly",
+     "means": "the wheels rub and the towel has folds; a rough factor is all you can expect",
+     "next": "take the middle of five"
+    },
+    {
+     "see": "you say: four times the energy goes with twice the speed",
+     "means": "that is the square in the rule",
+     "next": "say what it means for a car that brakes from twice the speed"
+    }
+   ],
+   "safety": "low ramp on the floor, clear lane; a small ball or loose toy parts are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "mend-the-energy-sum",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "6 kg at 10 m/s: ½ × 6 × 10 = 30 J",
+      "e": "the speed was not squared: ½ × 6 × 100 = 300 J"
+     },
+     {
+      "x": "4 kg at 5 m/s: ½ × 4 × 5 = 10, and 10² = 100 J",
+      "e": "only the speed is squared: ½ × 4 × 25 = 50 J"
+     },
+     {
+      "x": "A car goes twice as fast, so it needs twice the way to stop.",
+      "e": "four times the energy, the same braking force: four times the way; 6 m becomes 24 m"
+     },
+     {
+      "x": "A sled of 10 kg gains 2 m/s, from 3 m/s to 5 m/s: ½ × 10 × 2² = 20 J",
+      "e": "before: ½ × 10 × 9 = 45 J; after: ½ × 10 × 25 = 125 J; gain 125 − 45 = 80 J"
+     },
+     {
+      "x": "The heavier truck has more energy of motion than the car.",
+      "e": "not if it stands still or creeps: 5,000 kg at 1 m/s: 2,500 J; 1,000 kg at 10 m/s: 50,000 J"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody wrote: {x}",
+   "ask": "which step or word is wrong? | do it again, one step on each line | compare: {e} | how could the writer have noticed it without a second person? | make up a sum with the same kind of slip for a partner",
+   "watch": [
+    {
+     "see": "you find the slip but not the right value",
+     "means": "the order matters",
+     "next": "speed × speed first, then × mass, then half"
+    },
+    {
+     "see": "you square the difference of two speeds",
+     "means": "energies are subtracted, not speeds",
+     "next": "work out before and after"
+    },
+    {
+     "see": "you check with an estimate",
+     "means": "that is how such slips are caught",
+     "next": "say about how large the answer must be before you begin"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "joules-of-motion, half-the-mass-times-square",
+  "new place": "twice-as-high-four-times-as-high",
+  "find the error and counterexample": "mend-the-energy-sum"
+ },
+ "left_out": {
+  "first ideas": "kinetic-energy-intro",
+  "momentum": "momentum-intro",
+  "half-the-mass-times-square": "bare expression such as 3x² with x = 5; the about text says: the number in front is half of the mass in kilograms, x is the speed in m/s, the value is the energy of motion in joules"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+  "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem"
+ ],
+ "lines": {
+  "num.i1": "how much energy of motion does it have?",
+  "num.i1.why": "½ × 2 × 3 × 3 = 9",
+  "num.i2": "how much energy of motion does it have?",
+  "num.i2.why": "½ × 4 × 5 × 5 = 50",
+  "num.i3": "how much energy of motion does it have?",
+  "num.i3.why": "½ × 10 × 2 × 2 = 20",
+  "num.i4": "how much energy of motion does it have?",
+  "num.i4.why": "½ × 0.5 × 4 × 4 = 4",
+  "num.i5": "how much energy of motion does it have now?",
+  "num.i5.why": "2 × 2 = 4 times as much: 10 × 4 = 40",
+  "num.i6": "how much energy of motion does it have now?",
+  "num.i6.why": "3 × 3 = 9 times as much: 6 × 9 = 54",
+  "num.i7": "how much energy of motion does it have now?",
+  "num.i7.why": "4 × 4 = 16 times as much: 5 × 16 = 80",
+  "num.i8": "how much energy of motion does it have now?",
+  "num.i8.why": "2 × 2 = 4 times as much: 30 × 4 = 120",
+  "num.i9": "how much energy of motion does it have now?",
+  "num.i9.why": "the mass is not squared: 20 × 3 = 60",
+  "num.i10": "how much energy of motion does it have now?",
+  "num.i10.why": "the mass is not squared: 8 × 2 = 16",
+  "num.i11": "how much energy of motion does it have now?",
+  "num.i11.why": "the mass is not squared: 15 × 4 = 60",
+  "num.i12": "how much energy of motion does it have now?",
+  "num.i12.why": "the mass is not squared: 50 × 5 = 250",
+  "num.i13": "how fast is it?",
+  "num.i13.why": "speed²: 2 × 100 / 8 = 25; which number times itself gives that? 5",
+  "num.i14": "how fast is it?",
+  "num.i14.why": "speed²: 2 × 36 / 2 = 36; which number times itself gives that? 6",
+  "num.i15": "how fast is it?",
+  "num.i15.why": "speed²: 2 × 90 / 20 = 9; which number times itself gives that? 3",
+  "num.i16": "how fast is it?",
+  "num.i16.why": "speed²: 2 × 128 / 4 = 64; which number times itself gives that? 8",
+  "num.i17": "how long is the way to stop now?",
+  "num.i17.why": "4 times the energy, the same braking force: 5 × 4 = 20",
+  "num.i18": "how long is the way to stop now?",
+  "num.i18.why": "9 times the energy, the same braking force: 10 × 9 = 90",
+  "num.i19": "how long is the way to stop now?",
+  "num.i19.why": "4 times the energy, the same braking force: 12 × 4 = 48",
+  "num.i20": "how long is the way to stop now?",
+  "num.i20.why": "9 times the energy, the same braking force: 4 × 9 = 36",
+  "num.i21": "how much energy of motion does it have then?",
+  "num.i21.why": "all of the net work becomes energy of motion: 100 J",
+  "num.i22": "how much energy of motion does it have then?",
+  "num.i22.why": "all of the net work becomes energy of motion: 60 J",
+  "num.i23": "how much energy of motion does it have then?",
+  "num.i23.why": "all of the net work becomes energy of motion: 250 J",
+  "num.i24": "how much energy of motion does it gain?",
+  "num.i24.why": "after: ½ × 20 × 25 = 250; before: ½ × 20 × 4 = 40; gain: 250 − 40 = 210",
+  "num.i25": "how much energy of motion does it gain?",
+  "num.i25.why": "after: ½ × 10 × 36 = 180; before: ½ × 10 × 9 = 45; gain: 180 − 45 = 135",
+  "num.i26": "how much energy of motion does it gain?",
+  "num.i26.why": "after: ½ × 50 × 9 = 225; before: ½ × 50 × 1 = 25; gain: 225 − 25 = 200",
+  "num.i27": "how much energy of motion does it gain?",
+  "num.i27.why": "after: ½ × 80 × 16 = 640; before: ½ × 80 × 4 = 160; gain: 640 − 160 = 480",
+  "num.i28": "how much energy of motion does it have?",
+  "num.i28.why": "200 g = 0.2 kg; ½ × 0.2 × 10 × 10 = 10",
+  "num.i29": "how much energy of motion does it have?",
+  "num.i29.why": "50 g = 0.05 kg; ½ × 0.05 × 20 × 20 = 10",
+  "num.i30": "how much energy of motion does it have?",
+  "num.i30.why": "400 g = 0.4 kg; ½ × 0.4 × 5 × 5 = 5",
+  "num.i31": "how much energy of motion does it have?",
+  "num.i31.why": "100 g = 0.1 kg; ½ × 0.1 × 8 × 8 = 3.2",
+  "ke.a": "every item has its own reason",
+  "ke.r1": "½ × 1 × 36 = 18 J against ½ × 3 × 4 = 6 J; mass × speed is alike, the energy is not",
+  "ke.r2": "½ × 2 × 25 = 25 J against ½ × 5 × 9 = 22.5 J",
+  "ke.r3": "½ × 8,000 × 1 = 4,000 J against 0: what stands still has none",
+  "ke.r4": "½ × 10 × 4 = 20 J against ½ × 4 × 9 = 18 J",
+  "ke.r5": "4 parts against 2 × 1 = 2 parts",
+  "ke.r6": "½ × 0.5 × 64 = 16 J against ½ × 2 × 9 = 9 J",
+  "ke.r7": "same speed, more mass",
+  "ke.r8": "½ × 6 × 16 = 48 J against ½ × 20 × 4 = 40 J",
+  "ke.r9": "36 against 25: a little faster is a good deal more",
+  "ke.r10": "½ × 3 × 100 = 150 J against ½ × 30 × 9 = 135 J",
+  "ke.b": "every item has its own reason",
+  "ke.r11": "½ × 6 × 1 = 3 J against ½ × 1 × 9 = 4.5 J",
+  "ke.r12": "½ × 10 × 9 = 45 J against ½ × 4 × 25 = 50 J",
+  "ke.r13": "twice the speed, four times the energy",
+  "ke.r14": "at rest means 0 J, however heavy",
+  "ke.r15": "same speed, more mass",
+  "ke.r16": "½ × 8 × 4 = 16 J against ½ × 2 × 25 = 25 J",
+  "ke.r17": "3 × 4 = 12 parts against 16 parts",
+  "ke.r18": "½ × 5 × 16 = 40 J against ½ × 25 × 4 = 50 J",
+  "ke.r19": "more mass at the same speed",
+  "ke.r20": "½ × 1 × 49 = 24.5 J against ½ × 50 × 1 = 25 J",
+  "ke.e": "every item has its own reason",
+  "ke.r21": "½ × 4 × 1 = 2 J and ½ × 1 × 4 = 2 J",
+  "ke.r22": "9 × 4 = 36 and 4 × 9 = 36",
+  "ke.r23": "energy has no direction",
+  "ke.r24": "both have 0 J",
+  "ke.r25": "8 × 25 = 200 and 50 × 4 = 200",
+  "ke.r26": "4 parts and 4 × 1 = 4 parts",
+  "ke.r27": "16 × 1 = 16 and 1 × 16 = 16",
+  "ke.r28": "3 × 36 = 108 and 27 × 4 = 108",
+  "ke.r29": "color is not in the rule",
+  "ke.r30": "25 × 4 = 100 and 4 × 25 = 100",
+  "ke": "which has more energy of motion, A or B?"
+ }
+}

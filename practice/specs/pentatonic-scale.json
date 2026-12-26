@@ -1,0 +1,965 @@
+{
+ "topic": "pentatonic-scale",
+ "learner": "self",
+ "understand": {
+  "five": "pentatonic: five different notes within an octave; “penta” is Greek for five",
+  "maj": "major pentatonic: steps of 2 2 3 2 3 half steps: C D E G A",
+  "min": "minor pentatonic: 3 2 2 3 2: A C D E G",
+  "same": "C major and A minor pentatonic have the same five notes and another home note",
+  "others": "there are more five-note scales; some have half steps in them, such as the Japanese in scale; the Javanese and Balinese slendro has five nearly even steps that a piano does not have",
+  "where": "found in China (the notes are called gong, shang, jue, zhi, yu), Japan, Java and Bali, Ethiopia, West Africa, the Andes, Scotland, Ireland, in blues and in pop; each music has its own way with them",
+  "blend": "in C D E G A no two notes are a half step apart, so there are few harsh sounds; what sounds good is still a matter of taste",
+  "black": "the black keys: F♯ G♯ A♯ C♯ D♯, the major pattern from F♯"
+ },
+ "can": {
+  "build": {
+   "claim": "transfer",
+   "does": "adds the missing note of a pentatonic scale"
+  },
+  "pattern": {
+   "claim": "recognize",
+   "does": "tells five-note scales apart by their steps"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a five-note scale from a strip of twelve"
+  },
+  "tune": {
+   "claim": "produce",
+   "does": "writes a tune of five notes and tests a claim"
+  }
+ },
+ "errors": {
+  "half-step-off": {
+   "looks": "is off by a half step",
+   "suggests": "the letter is right",
+   "next": "count from the note before it, one by one"
+  },
+  "takes-a-left-out-note": {
+   "looks": "takes a note that this scale leaves out",
+   "suggests": "it belongs to the seven-note scale",
+   "next": "count the step: 2 or 3?"
+  },
+  "five-as-j": {
+   "looks": "takes it for major pentatonic",
+   "suggests": "five notes, or the start looks like it",
+   "next": "count every step up to the note in parentheses"
+  },
+  "five-as-i": {
+   "looks": "takes it for minor pentatonic",
+   "suggests": "it begins with a larger step or has a flat",
+   "next": "is the first step 3, and the next ones 2 and 2?"
+  },
+  "five-as-o": {
+   "looks": "takes it for another five-note scale",
+   "suggests": "the letters look unusual",
+   "next": "count the steps: do they give one of the two patterns?"
+  },
+  "five-as-n": {
+   "looks": "thinks that there are not five",
+   "suggests": "the note in parentheses was counted, or one was missed",
+   "next": "count the notes before the parentheses"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-fifth",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "miss",
+    "items": [
+     {
+      "id": "i1",
+      "show": "C major pentatonic: C D E G ? (C)",
+      "a": "A",
+      "no": {
+       "A♯": "half-step-off",
+       "B": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "E minor pentatonic: E G ? B D (E)",
+      "a": "A",
+      "no": {
+       "A♭": "half-step-off",
+       "C": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "C major pentatonic: C ? E G A (C)",
+      "a": "D",
+      "no": {
+       "D♯": "half-step-off",
+       "F": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "D minor pentatonic: D F G A ? (D)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "B♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "B major pentatonic: B C♯ D♯ F♯ ? (B)",
+      "a": "G♯",
+      "no": {
+       "G": "half-step-off",
+       "A♯": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "B minor pentatonic: B D E F♯ ? (B)",
+      "a": "A",
+      "no": {
+       "A♯": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "B major pentatonic: B C♯ D♯ ? G♯ (B)",
+      "a": "F♯",
+      "no": {
+       "F": "half-step-off",
+       "A♯": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "C minor pentatonic: C E♭ F G ? (C)",
+      "a": "B♭",
+      "no": {
+       "B": "half-step-off",
+       "A♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "F major pentatonic: F G A C ? (F)",
+      "a": "D",
+      "no": {
+       "D♭": "half-step-off",
+       "E": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "D minor pentatonic: D ? G A C (D)",
+      "a": "F",
+      "no": {
+       "F♯": "half-step-off",
+       "E": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "E major pentatonic: E ? G♯ B C♯ (E)",
+      "a": "F♯",
+      "no": {
+       "F": "half-step-off",
+       "A": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "B minor pentatonic: B D ? F♯ A (B)",
+      "a": "E",
+      "no": {
+       "E♭": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "E♭ major pentatonic: E♭ F ? B♭ C (E♭)",
+      "a": "G",
+      "no": {
+       "G♯": "half-step-off",
+       "D": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "C minor pentatonic: C ? F G B♭ (C)",
+      "a": "E♭",
+      "no": {
+       "E": "half-step-off",
+       "A♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A major pentatonic: A ? C♯ E F♯ (A)",
+      "a": "B",
+      "no": {
+       "B♭": "half-step-off",
+       "G♯": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "F minor pentatonic: F A♭ B♭ C ? (F)",
+      "a": "E♭",
+      "no": {
+       "E": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "B♭ major pentatonic: B♭ ? D F G (B♭)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "E♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "D minor pentatonic: D F G ? C (D)",
+      "a": "A",
+      "no": {
+       "A♯": "half-step-off",
+       "E": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "F major pentatonic: F G A ? D (F)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "E": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A minor pentatonic: A ? D E G (A)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "B": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A♭ major pentatonic: A♭ B♭ C ? F (A♭)",
+      "a": "E♭",
+      "no": {
+       "E": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "G minor pentatonic: G B♭ C D ? (G)",
+      "a": "F",
+      "no": {
+       "F♯": "half-step-off",
+       "E♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "D major pentatonic: D E F♯ ? B (D)",
+      "a": "A",
+      "no": {
+       "A♭": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "B♭ minor pentatonic: B♭ D♭ E♭ F ? (B♭)",
+      "a": "A♭",
+      "no": {
+       "A": "half-step-off",
+       "G♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "B♭ major pentatonic: B♭ C ? F G (B♭)",
+      "a": "D",
+      "no": {
+       "D♯": "half-step-off",
+       "A": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "G minor pentatonic: G B♭ ? D F (G)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "A": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A♭ major pentatonic: A♭ B♭ ? E♭ F (A♭)",
+      "a": "C",
+      "no": {
+       "C♯": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "F minor pentatonic: F A♭ ? C E♭ (F)",
+      "a": "B♭",
+      "no": {
+       "B": "half-step-off",
+       "G": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A♭ major pentatonic: A♭ ? C E♭ F (A♭)",
+      "a": "B♭",
+      "no": {
+       "B": "half-step-off",
+       "D♭": "takes-a-left-out-note"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "E minor pentatonic: E G A ? D (E)",
+      "a": "B",
+      "no": {
+       "B♭": "half-step-off",
+       "C": "takes-a-left-out-note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-five",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "five",
+    "groups": {
+     "j": "Major pentatonic",
+     "i": "Minor pentatonic",
+     "o": "Another five-note scale",
+     "n": "Not a five-note scale"
+    },
+    "items": [
+     {
+      "t": "C D E G A (C)",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "D E F♯ A B (D)",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "F G A C D (F)",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "G A B D E (G)",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "A B C♯ E F♯ (A)",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "B♭ C D F G (B♭)",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "E♭ F G B♭ C (E♭)",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "E F♯ G♯ B C♯ (E)",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "A♭ B♭ C E♭ F (A♭)",
+      "g": "j",
+      "w": "j9",
+      "e": {
+       "i": "five-as-i",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "A C D E G (A)",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "C E♭ F G B♭ (C)",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "D F G A C (D)",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "E G A B D (E)",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "F A♭ B♭ C E♭ (F)",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "G B♭ C D F (G)",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "B D E F♯ A (B)",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "F♯ A B C♯ E (F♯)",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "C♯ E F♯ G♯ B (C♯)",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "j": "five-as-j",
+       "o": "five-as-o",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "D E♭ G A B♭ (D)",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "A B♭ D E F (A)",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "E F A B C (E)",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "C D E♭ G A♭ (C)",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "A B C E F (A)",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "G A C D E (G)",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "D E G A B (D)",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "C E F G B (C)",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "F A B♭ C E (F)",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "n": "five-as-n"
+      }
+     },
+     {
+      "t": "C D E G (C)",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "A C D E (A)",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "G A B C D E (G)",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "D E F♯ G A B C♯ (D)",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "E G A B C D (E)",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "F G A B♭ C D (F)",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "A B C D E F G (A)",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "B♭ D F G (B♭)",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     },
+     {
+      "t": "C E♭ F G A♭ B♭ (C)",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "j": "five-as-j",
+       "i": "five-as-i",
+       "o": "five-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-away-two",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "C major pentatonic",
+      "p": "2 2 3 2 3",
+      "k": "C D E G A",
+      "o": "F and B"
+     },
+     {
+      "n": "G major pentatonic",
+      "p": "2 2 3 2 3",
+      "k": "G A B D E",
+      "o": "C and F♯"
+     },
+     {
+      "n": "A minor pentatonic",
+      "p": "3 2 2 3 2",
+      "k": "A C D E G",
+      "o": "B and F"
+     },
+     {
+      "n": "D minor pentatonic",
+      "p": "3 2 2 3 2",
+      "k": "D F G A C",
+      "o": "E and B♭"
+     }
+    ]
+   },
+   "materials": "a strip of paper with 13 even boxes, pencil",
+   "setup": "your scale: {n}\nsteps: {p} half steps",
+   "ask": "write the root into the first box, then all 12 half steps: C C♯ D D♯ E F F♯ G G♯ A A♯ B, going on in a circle, and the root again at the end | from the root count the steps {p} and color the boxes you land on | the fifth step has to land on the last box; if not, count again | compare: {k} | which two notes of the seven-note scale are left out? {o} | start at the second colored box and read on in a circle: the same five notes, another home; write its steps | extra: on a piano or a keyboard on a phone, the black keys alone give a pentatonic scale | check two marks: five colored boxes and the last one; the steps add up to 12",
+   "watch": [
+    {
+     "see": "you land beside the last box",
+     "means": "a step was one too short or too long",
+     "next": "the box you stand on does not count"
+    },
+    {
+     "see": "your note has another name than the key",
+     "means": "D♯ and E♭ are the same key on a piano",
+     "next": "both are right here"
+    },
+    {
+     "see": "the left-out notes are hard to find",
+     "means": "you need the scale with seven notes for it",
+     "next": "which letters are missing?"
+    },
+    {
+     "see": "the new home sounds different",
+     "means": "that is what a home note does",
+     "next": "sing it a little longer and come back to it"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear; scissors with blunt tips, or careful tearing"
+  },
+  {
+   "id": "five-notes-eight-beats",
+   "can": "tune",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "C D E G A",
+      "h": "C",
+      "x": "F and B"
+     },
+     {
+      "s": "A C D E G",
+      "h": "A",
+      "x": "B and F"
+     },
+     {
+      "s": "F G A C D",
+      "h": "F",
+      "x": "B♭ and E"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a voice, or any instrument",
+   "setup": "your notes: {s}\nyour home note: {h}",
+   "ask": "write eight notes in a row; use each of the five at least once | begin where you like and end on {h} | write a second line that is the same for four notes and then goes another way | sing or play it slowly; without an instrument, sing it as “high, low, step, jump” and draw the line of the tune | people say that any mix of these notes sounds good; try three wild jumps and judge for yourself | now replace one note by one of these: {x}; what changes? | check three marks: only the five notes are in lines 1 and 2; both end on {h}; the lines begin alike and end differently",
+   "watch": [
+    {
+     "see": "it sounds like a song that you know",
+     "means": "many songs use these notes",
+     "next": "change the rhythm or one turn"
+    },
+    {
+     "see": "the ending hangs in the air",
+     "means": "another note than {h} came last",
+     "next": "go home by a step or a jump"
+    },
+    {
+     "see": "the wild jumps do not please you",
+     "means": "then the saying is not true for you",
+     "next": "what would you change?"
+    },
+    {
+     "see": "the strange note sounds best of all",
+     "means": "it stands out",
+     "next": "keep it; then it is no longer pentatonic, and that is fine"
+    }
+   ],
+   "safety": "music at a volume you can talk over; headphones low, or none; sing, do not shout; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "the seven-note scales": "scales-and-key-signatures",
+  "music of one country in depth": "musical-cultures-around-the-world"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pentatonic_scale",
+  "https://en.wikipedia.org/wiki/Slendro",
+  "all scales worked out by script"
+ ],
+ "lines": {
+  "miss.i1": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i1.why": "The scale is C D E G A. From G to A there are 2 half steps.",
+  "miss.i2": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i2.why": "The scale is E G A B D. From G to A there are 2 half steps.",
+  "miss.i3": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i3.why": "The scale is C D E G A. From C to D there are 2 half steps.",
+  "miss.i4": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i4.why": "The scale is D F G A C. From A to C there are 3 half steps.",
+  "miss.i5": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i5.why": "The scale is B C♯ D♯ F♯ G♯. From F♯ to G♯ there are 2 half steps.",
+  "miss.i6": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i6.why": "The scale is B D E F♯ A. From F♯ to A there are 3 half steps.",
+  "miss.i7": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i7.why": "The scale is B C♯ D♯ F♯ G♯. From D♯ to F♯ there are 3 half steps.",
+  "miss.i8": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i8.why": "The scale is C E♭ F G B♭. From G to B♭ there are 3 half steps.",
+  "miss.i9": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i9.why": "The scale is F G A C D. From C to D there are 2 half steps.",
+  "miss.i10": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i10.why": "The scale is D F G A C. From D to F there are 3 half steps.",
+  "miss.i11": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i11.why": "The scale is E F♯ G♯ B C♯. From E to F♯ there are 2 half steps.",
+  "miss.i12": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i12.why": "The scale is B D E F♯ A. From D to E there are 2 half steps.",
+  "miss.i13": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i13.why": "The scale is E♭ F G B♭ C. From F to G there are 2 half steps.",
+  "miss.i14": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i14.why": "The scale is C E♭ F G B♭. From C to E♭ there are 3 half steps.",
+  "miss.i15": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i15.why": "The scale is A B C♯ E F♯. From A to B there are 2 half steps.",
+  "miss.i16": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i16.why": "The scale is F A♭ B♭ C E♭. From C to E♭ there are 3 half steps.",
+  "miss.i17": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i17.why": "The scale is B♭ C D F G. From B♭ to C there are 2 half steps.",
+  "miss.i18": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i18.why": "The scale is D F G A C. From G to A there are 2 half steps.",
+  "miss.i19": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i19.why": "The scale is F G A C D. From A to C there are 3 half steps.",
+  "miss.i20": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i20.why": "The scale is A C D E G. From A to C there are 3 half steps.",
+  "miss.i21": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i21.why": "The scale is A♭ B♭ C E♭ F. From C to E♭ there are 3 half steps.",
+  "miss.i22": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i22.why": "The scale is G B♭ C D F. From D to F there are 3 half steps.",
+  "miss.i23": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i23.why": "The scale is D E F♯ A B. From F♯ to A there are 3 half steps.",
+  "miss.i24": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i24.why": "The scale is B♭ D♭ E♭ F A♭. From F to A♭ there are 3 half steps.",
+  "miss.i25": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i25.why": "The scale is B♭ C D F G. From C to D there are 2 half steps.",
+  "miss.i26": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i26.why": "The scale is G B♭ C D F. From B♭ to C there are 2 half steps.",
+  "miss.i27": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i27.why": "The scale is A♭ B♭ C E♭ F. From B♭ to C there are 2 half steps.",
+  "miss.i28": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i28.why": "The scale is F A♭ B♭ C E♭. From A♭ to B♭ there are 2 half steps.",
+  "miss.i29": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i29.why": "The scale is A♭ B♭ C E♭ F. From A♭ to B♭ there are 2 half steps.",
+  "miss.i30": "Half steps: major pentatonic 2 2 3 2 3, minor pentatonic 3 2 2 3 2. Which note is missing?",
+  "miss.i30.why": "The scale is E G A B D. From A to B there are 2 half steps.",
+  "five": "The note in parentheses is the first one again. Major pentatonic: steps 2 2 3 2 3. Minor: 3 2 2 3 2. What is it?",
+  "five.j": "the steps are 2 2 3 2 3",
+  "five.i": "the steps are 3 2 2 3 2",
+  "five.o": "five notes in another pattern",
+  "five.n": "more or fewer than five different notes",
+  "five.j1": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j2": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j3": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j4": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j5": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j6": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j7": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j8": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.j9": "The steps are 2 2 3 2 3: major pentatonic.",
+  "five.i1": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i2": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i3": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i4": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i5": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i6": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i7": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i8": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.i9": "The steps are 3 2 2 3 2: minor pentatonic.",
+  "five.o1": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o2": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o3": "Five notes with the steps 1 4 2 1 4: neither of the two.",
+  "five.o4": "Five notes with the steps 2 1 4 1 4: neither of the two.",
+  "five.o5": "Five notes with the steps 2 1 4 1 4: neither of the two.",
+  "five.o6": "Five notes with the steps 2 3 2 2 3: neither of the two.",
+  "five.o7": "Five notes with the steps 2 3 2 2 3: neither of the two.",
+  "five.o8": "Five notes with the steps 4 1 2 4 1: neither of the two.",
+  "five.o9": "Five notes with the steps 4 1 2 4 1: neither of the two.",
+  "five.n1": "Count them: four different notes, for the last one is the first again.",
+  "five.n2": "Count them: four different notes, for the last one is the first again.",
+  "five.n3": "Count them: six different notes, for the last one is the first again.",
+  "five.n4": "Count them: seven different notes, for the last one is the first again.",
+  "five.n5": "Count them: six different notes, for the last one is the first again.",
+  "five.n6": "Count them: six different notes, for the last one is the first again.",
+  "five.n7": "Count them: seven different notes, for the last one is the first again.",
+  "five.n8": "Count them: four different notes, for the last one is the first again.",
+  "five.n9": "Count them: six different notes, for the last one is the first again."
+ }
+}

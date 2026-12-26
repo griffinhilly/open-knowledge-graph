@@ -1,0 +1,160 @@
+{
+ "title": "The exponent zero",
+ "intro": "You are learning why a number to the power 0 is 1, and what the 0 touches.",
+ "errors": {
+  "takes-the-whole-as-one": {
+   "means": "Only the part the exponent touches becomes 1.",
+   "next": "Circle what stands right beside the small 0."
+  },
+  "mixes-up-power-and-times": {
+   "means": "An exponent counts factors; it is not a factor, so it is not times 0.",
+   "next": "Write 2³, 2² and 2¹ with their values and go on."
+  },
+  "gives-zero-a-value": {
+   "means": "The reason divides by the base, and nothing can be divided by 0.",
+   "next": "Ask whether the base can be 0."
+  },
+  "calls-it-a-mere-habit": {
+   "means": "The 1 has a reason: any other value breaks the rules for powers.",
+   "next": "Work out 5² / 5² in two ways."
+  },
+  "lets-the-minus-in": {
+   "means": "Inside the parentheses the minus belongs to the base.",
+   "next": "Take the base as −7, a number other than 0."
+  },
+  "loses-the-parentheses": {
+   "means": "The exponent belongs to everything inside the parentheses.",
+   "next": "Cover them with a finger: that is the base."
+  },
+  "divides-instead": {
+   "means": "Here n is an exponent, not a factor.",
+   "next": "Write 5², 5¹ and the next one."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "zero-in-a-longer-sum": {
+   "title": "Zero in a longer sum",
+   "about": "This checks that you can use the exponent 0 among other terms."
+  },
+  "powers-before-times": {
+   "title": "Powers before times",
+   "about": "This checks that you work out powers first."
+  },
+  "what-does-the-zero-touch": {
+   "title": "What does the 0 touch?",
+   "about": "This checks that you know what the exponent 0 belongs to."
+  },
+  "two-ways-to-the-same-one": {
+   "title": "Two ways to one",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says “{b}⁰ is 0”. You will answer with the base {b}.",
+   "say": "1. Write {l} with their values.\nCheck: {v}.\n2. Note what is done from each to the next. Go one step on to {b}⁰.\n3. Work out {q} as numbers, then with the rule for exponents.\n4. Put both ways into three sentences for that person.\n5. Where do {m} and {w} differ? Work out both.\nCheck: {r}.\n6. Why does the second way not work for the base 0?",
+   "watch": [
+    {
+     "see": "If your list ends in 0:",
+     "means": "You took one step away instead of dividing.",
+     "next": "Divide the last value by {b}."
+    },
+    {
+     "see": "If you have 1 in one line and {b}⁰ in the other and stop:",
+     "means": "The point is still missing.",
+     "next": "Both are the same number, so write {b}⁰ = 1."
+    },
+    {
+     "see": "If both test values are the same:",
+     "means": "The exponent was used for too much or too little.",
+     "next": "Circle what stands right beside the small 0."
+    },
+    {
+     "see": "If your last answer says “because it is a rule”:",
+     "means": "The reason is missing.",
+     "next": "Write 0² / 0² as numbers and look at the bottom."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "zero.i1": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i1.why": "Any number except 0, to the power 0, is 1.",
+  "zero.i2": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i2.why": "The base is −7, a number other than 0.",
+  "zero.i3": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i3.why": "The exponent touches the 7 only, so it is the opposite of 7⁰.",
+  "zero.i4": "What is its value? Tap one. Then tap the check mark.",
+  "zero.i4.why": "A fraction other than 0 follows the same rule.",
+  "zero.i5": "What is it worth? Tap one. Then tap the check mark.",
+  "zero.i5.why": "Only x has the exponent 0: 6 · 1.",
+  "zero.i6": "What is it worth? Tap one. Then tap the check mark.",
+  "zero.i6.why": "The whole 6x is the base here.",
+  "zero.i7": "What is it? Tap one. Then tap the check mark.",
+  "zero.i7.why": "Two powers, each is 1.",
+  "zero.i8": "What is it? Tap one. Then tap the check mark.",
+  "zero.i8.why": "One base, x + y, to the power 0.",
+  "zero.i9": "What is it without the 0? Tap one. Then tap the check mark.",
+  "zero.i9.why": "a⁰ is 1, and times 1 changes nothing.",
+  "zero.i10": "What does it come to? Tap one. Then tap the check mark.",
+  "zero.i10.why": "Power first: 5 − 1.",
+  "zero.i11": "What does it come to? Tap one. Then tap the check mark.",
+  "zero.i11.why": "1 + 2 + 4.",
+  "zero.i12": "Is Mo right? Tap one. Then tap the check mark.",
+  "zero.i12.why": "The base does not matter as long as it is not 0.",
+  "zero.i13": "Which is greater? Tap one. Then tap the check mark.",
+  "zero.i13.why": "It is 1, and 1 is more than 0.5.",
+  "zero.i14": "Which is greater? Tap one. Then tap the check mark.",
+  "zero.i14.why": "One is −1, the other 1.",
+  "zero.i15": "What comes next as a power of 3, and what is its value? Tap one. Then tap the check mark.",
+  "zero.i15.why": "Each step divides by 3, and 3 / 3 = 1.",
+  "zero.i16": "What does the quotient rule add to this? Tap one. Then tap the check mark.",
+  "zero.i16.why": "By the rule it is 5²⁻² = 5⁰, and 25/25 is 1.",
+  "zero.i17": "What is the best answer to Vic? Tap one. Then tap the check mark.",
+  "zero.i17.why": "2³ is 1 · 2 · 2 · 2. Take the twos away and the 1 stays.",
+  "zero.i18": "What would then go wrong? Tap one. Then tap the check mark.",
+  "zero.i18.why": "The product rule says 5³⁺⁰ = 5³. Only 5⁰ = 1 allows that.",
+  "zero.i19": "Which power is it? Tap one. Then tap the check mark.",
+  "zero.i19.why": "3 + 0 = 3, or: times 1.",
+  "zero.i20": "What is it? Tap one. Then tap the check mark.",
+  "zero.i20.why": "4 · 0 = 0, and x⁰ is 1.",
+  "zero.i21": "What is it? Tap one. Then tap the check mark.",
+  "zero.i21.why": "A number divided by itself is 1. The rule gives x⁰.",
+  "zero.i22": "For which x does this not hold? Tap one. Then tap the check mark.",
+  "zero.i22.why": "At x = 3 the base is 0. At x = 0 it is −3, and that is fine.",
+  "zero.i23": "What does school algebra say about it? Tap one. Then tap the check mark.",
+  "zero.i23.why": "The reason for 1 divides by the base, and you cannot divide by 0.",
+  "zero.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i24.why": "5⁰ is 1, and 3 + 2 = 5.",
+  "zero.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i25.why": "The power comes before times: 4 · 1 = 4.",
+  "zero.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zero.i26.why": "Line 2 is right, and 1 + 2 is 3.",
+  "zero.i27": "What is the first term, n = 1? Tap one. Then tap the check mark.",
+  "zero.i27.why": "The exponent is 0, so it is 7 · 1.",
+  "zero.i28": "What does 2⁰ tell? Tap one. Then tap the check mark.",
+  "zero.i28.why": "At h = 0 there is the 1 cell you began with.",
+  "zero.i29": "What is n? Tap one. Then tap the check mark.",
+  "zero.i29.why": "Ones are 10⁰: 2 · 1. Tens are 10¹.",
+  "zero.i30": "Which number n makes this true? Tap one. Then tap the check mark.",
+  "zero.i30.why": "1⁰ = 1. For n = 5 it says 1 = 5.",
+  "zero.i31": "What is n? Tap one. Then tap the check mark.",
+  "zero.i31.why": "Only the exponent 0 gives 1 here."
+ }
+}

@@ -1,0 +1,968 @@
+{
+ "topic": "speaker-meaning",
+ "learner": "self",
+ "understand": {
+  "q": "when does somebody mean something, and how does that differ from what the words mean?",
+  "two": "sentence meaning: what the words say by the rules of the language; speaker meaning: what this person wants to get across with them now",
+  "ways": "the two can fall together, or be opposite (irony), or the words are a picture (metaphor), or more is wanted (“It is cold in here” to somebody beside the window)",
+  "grice": "H. P. Grice (1957): to mean something, one wants to bring about something in the other, wants the other to notice this, and wants the noticing to help",
+  "sign": "so clouds, sneezes and tracks show something, but nobody means anything by them; and whoever lays a false trail wants us to believe something and hides it: that is not telling either",
+  "clue": "listeners find out from the scene, the person and what everybody can see",
+  "twin": "grice-conversational-implicature shows how listeners work out what was suggested; this page asks what it is to mean something at all"
+ },
+ "can": {
+  "mean": {
+   "claim": "recognize",
+   "does": "tells signs, messages and hidden tricks apart"
+  },
+  "relation": {
+   "claim": "explain",
+   "does": "says how the meaning stands to the words"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "invents three scenes for one sentence"
+  },
+  "message": {
+   "claim": "transfer",
+   "does": "sends a message without words and checks Grice's points"
+  }
+ },
+ "errors": {
+  "reads-it-as-a-mere-sign": {
+   "looks": "takes it for a mere sign",
+   "suggests": "no words are spoken, so it looks as if nobody were speaking",
+   "next": "ask: did somebody do this so that others would notice?"
+  },
+  "hears-a-message": {
+   "looks": "hears a message",
+   "suggests": "you learn something from it, and that feels like being told",
+   "next": "ask: does anybody want you to see that they want to tell you something?"
+  },
+  "suspects-a-trick": {
+   "looks": "suspects a trick",
+   "suggests": "a person is behind it, or something comes out that was not meant to",
+   "next": "ask: is there somebody with a plan that must stay hidden?"
+  },
+  "takes-the-words-as-they-are": {
+   "looks": "takes the words as they are",
+   "suggests": "the words make sense by themselves",
+   "next": "look at the scene: would somebody say just this here, and no more?"
+  },
+  "hears-irony": {
+   "looks": "hears the opposite",
+   "suggests": "there is something funny or annoyed about it",
+   "next": "ask: does the speaker really think the reverse?"
+  },
+  "hears-a-picture": {
+   "looks": "hears a picture",
+   "suggests": "the sentence is lively",
+   "next": "ask: is one thing spoken of as if it were another?"
+  },
+  "hears-a-request": {
+   "looks": "hears a request",
+   "suggests": "the speaker would perhaps like something",
+   "next": "ask: is the listener the one who could do it, here and now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sign-message-or-trick",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sgn",
+    "groups": {
+     "n": "no, it is only a sign that one can read",
+     "m": "yes, somebody wants to tell something and wants it to be noticed",
+     "h": "no, somebody wants you to believe something but hides that they are behind it"
+    },
+    "items": [
+     {
+      "t": "Dark clouds are coming up behind the hill.",
+      "g": "n",
+      "w": "r1",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Leo sneezes three times in a row.",
+      "g": "n",
+      "w": "r2",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The snow has small tracks with four toes.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The bread smells burned, up to the second floor.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Mia blushes, and she is cross with herself about it.",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The rings of the stump show that the tree was ninety years old.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The floor creaks, so someone must be awake.",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Grandpa snores in the next room.",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The leaves of the plant hang down.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Omar yawns behind his hand and hopes that nobody has seen it.",
+      "g": "n",
+      "w": "r10",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The candle has burned down to a stump.",
+      "g": "n",
+      "w": "r11",
+      "e": {
+       "m": "hears-a-message",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "An oncoming driver flashes her headlights. Yours are off, and it is night.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The referee holds up a yellow card.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Three knocks on the wall: this is what the two sisters have agreed on for “good night.”",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Ada lays a finger on her lips and looks at the little ones.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The scouts leave an arrow of stones at the fork in the path.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Kim coughs loudly and rolls her eyes toward the teacher behind you.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "A flag flies at half height over the town hall.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The bus driver rings twice, and everybody knows that it means “full.”",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Ivo draws a big question mark in the air when you look over to him.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The neighbor hangs a red towel out of the window, as agreed: “Coffee is ready.”",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "The guide waves both arms, and the group at the back stops.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "h": "suspects-a-trick"
+      }
+     },
+     {
+      "t": "Ben puts muddy boots at the neighbor's door, so that Dad will think it was the neighbor.",
+      "g": "h",
+      "w": "r23",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Tess leaves the thick book open on the table before Uncle comes, to make him think that she has been reading.",
+      "g": "h",
+      "w": "r24",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "The fox trainer drags a fish across the path, so that the dogs will follow a false trail.",
+      "g": "h",
+      "w": "r25",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Finn rubs flour on his face before he sits down next to Mom. He wants her to think that he is ill.",
+      "g": "h",
+      "w": "r26",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "The thief drops a glove with somebody else's initials beside the safe.",
+      "g": "h",
+      "w": "r27",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "The owner sets two empty plates in the window, so that people will believe that the place is full.",
+      "g": "h",
+      "w": "r28",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Nora turns the clock forward and says nothing. She hopes that the guests will go home.",
+      "g": "h",
+      "w": "r29",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Sam throws a stone into the bushes, so that the guard will look there.",
+      "g": "h",
+      "w": "r30",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "The general has a hundred extra fires lit at night, so that the enemy will count too many soldiers.",
+      "g": "h",
+      "w": "r31",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Rosa rings her own phone in secret, in order to get away from a boring talk.",
+      "g": "h",
+      "w": "r32",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     },
+     {
+      "t": "Max sprinkles water on the plants shortly before his aunt arrives, though he has forgotten them all week. He tells nobody.",
+      "g": "h",
+      "w": "r33",
+      "e": {
+       "n": "reads-it-as-a-mere-sign",
+       "m": "hears-a-message"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-and-what-is-meant",
+   "can": "relation",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rel",
+    "groups": {
+     "l": "just what the words say",
+     "o": "about the opposite",
+     "p": "the words paint a picture of something else",
+     "r": "more than the words say: something is to be done"
+    },
+    "items": [
+     {
+      "t": "At the vet: “The dog has not eaten since Monday.”",
+      "g": "l",
+      "w": "r1",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Leo, reading the thermometer aloud: “It is cold in here, twelve degrees.” The group writes it down.",
+      "g": "l",
+      "w": "r2",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "A guide in the cave: “It gets narrow from here on.” Everybody has known the plan since morning.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Mia has seen a real lion at the zoo: “The lion was asleep the whole time.”",
+      "g": "l",
+      "w": "r4",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "The cook tastes the soup and smiles: “That is very good.”",
+      "g": "l",
+      "w": "r5",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "An eye test: “Can you read the bottom line?”",
+      "g": "l",
+      "w": "r6",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“My suitcase weighs twenty-two kilos,” says Ira at the counter.",
+      "g": "l",
+      "w": "r7",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Ravi, looking into the storm: “A tree has fallen across the road.”",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“Your mother is a brilliant player,” says the coach, and he gives her the cup.",
+      "g": "l",
+      "w": "r9",
+      "e": {
+       "o": "hears-irony",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "The soup has boiled over for the second time. “Well done,” says Dad.",
+      "g": "o",
+      "w": "r10",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Rain runs into the tent. Kim: “We could not have picked a better day.”",
+      "g": "o",
+      "w": "r11",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "After four hours of delay: “This railway is really quick.”",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Tom has parked across two spaces and a flower bed. “What a master of parking,” says Ada.",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "The neighbor drills at six on Sunday morning. “How thoughtful of him.”",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Nobody laughed at the joke. “That brought the house down,” Ben says to himself.",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "Ina's brother has eaten the whole cake. “You left me far too much!”",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“Yes, sure, and you were at the library until ten,” says the sister, who saw him at the lake.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "The third umbrella breaks. “They really make them to last.”",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "p": "hears-a-picture",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“My little sister is a whirlwind.”",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“The news hit him like a hammer.”",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“His room is a jungle.”",
+      "g": "p",
+      "w": "r21",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“She carries the whole team on her shoulders.”",
+      "g": "p",
+      "w": "r22",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“The old bridge groans and complains under each truck.”",
+      "g": "p",
+      "w": "r23",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“Time is a river.”",
+      "g": "p",
+      "w": "r24",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“I am drowning in homework.”",
+      "g": "p",
+      "w": "r25",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“Her voice is velvet.”",
+      "g": "p",
+      "w": "r26",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "“The town sleeps until spring.”",
+      "g": "p",
+      "w": "r27",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "r": "hears-a-request"
+      }
+     },
+     {
+      "t": "The window beside Omar is open. Grandma, in her shawl: “It is cold in here, dear.”",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "At the table: “Is there any bread left at your end?”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "Two girls stand before the shelf. “I cannot reach the top one,” says the small one to the tall one.",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "The bus is full. A man on crutches: “Is somebody sitting there?” Your bag lies on the seat.",
+      "g": "r",
+      "w": "r31",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "In the movie theater: “I do not hear a word of the film,” says the man behind the two who are whispering.",
+      "g": "r",
+      "w": "r32",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "“The dog has been looking at his leash for an hour,” says Mom to Finn.",
+      "g": "r",
+      "w": "r33",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "“Do you know what time it is?” says Dad at the door, at eleven at night, with the lamp in his hand.",
+      "g": "r",
+      "w": "r34",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "“Your music comes right through the wall,” says the neighbor on the stairs.",
+      "g": "r",
+      "w": "r35",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     },
+     {
+      "t": "“Somebody has left the milk out again,” says Aunt Ruth and looks at Jo.",
+      "g": "r",
+      "w": "r36",
+      "e": {
+       "l": "takes-the-words-as-they-are",
+       "o": "hears-irony",
+       "p": "hears-a-picture"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-three-meanings",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“You are early today.”",
+      "x": "just so: noted in the list\nopposite: he is an hour late\nmore: I am not ready, please wait outside"
+     },
+     {
+      "s": "“That is a big piece of cake.”",
+      "x": "just so: compared with the others\nopposite: a crumb lies on the plate\nmore: leave some for the others"
+     },
+     {
+      "s": "“The door is still there.”",
+      "x": "just so: after the storm\nopposite: it has just been torn off\nmore: please go, or: please close it"
+     },
+     {
+      "s": "“You have a good memory.”",
+      "x": "just so: she knew all the names\nopposite: he has forgotten his own bag\nmore: tell us how the song goes"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one sentence: {s}",
+   "ask": "invent three little scenes in which one and the same sentence is said | scene 1: the speaker means just what the words say | scene 2: about the opposite | scene 3: more than the words say, something is to be done | write for each: who, where, and what everybody can see | compare: {x} | the words did not change; what did? | last: how does the listener find out what is meant? write two clues for each scene",
+   "watch": [
+    {
+     "see": "scene 2 only works with a certain tone",
+     "means": "tone helps, but in a letter there is none",
+     "next": "change the scene so that a reader knows without hearing it"
+    },
+    {
+     "see": "scene 3 sounds like an order",
+     "means": "then the words already say it",
+     "next": "let the speaker say less and let the scene say the rest"
+    },
+    {
+     "see": "the listener in your scene could misunderstand",
+     "means": "that happens in life as well",
+     "next": "add one thing that both can see"
+    },
+    {
+     "see": "you find a fourth meaning",
+     "means": "sentences can do a great deal",
+     "next": "write it down with its scene"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "message-without-words",
+   "can": "message",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“Come here, but quietly.”"
+     },
+     {
+      "m": "“I do not know either.”"
+     },
+     {
+      "m": "“Not now, later.”"
+     },
+     {
+      "m": "“Look behind you!”"
+     }
+    ]
+   },
+   "materials": "a mirror or a partner; paper and pencil",
+   "setup": "a message: {m}",
+   "ask": "send it without words and without writing: with hands, face, things, sounds | alone: do it before the mirror and write down what a stranger would understand; with a partner: do not say what it is, and let the partner guess | Grice asked what it takes to mean something by a sign; check three points: 1 do you want the other to believe or do something? 2 do you want the other to notice that you want it? 3 does the noticing help? | now change it so that point 2 is missing: you want the same, but hide that you want it | is this still telling? write the difference in two sentences",
+   "watch": [
+    {
+     "see": "the partner guesses something else",
+     "means": "the sign can be read in two ways",
+     "next": "add what both of you can see, or do it in two steps"
+    },
+    {
+     "see": "you cannot think of a hidden way",
+     "means": "think of a trick or a false trail",
+     "next": "write what the other would believe, and what must stay unknown"
+    },
+    {
+     "see": "the gesture is one that everybody knows",
+     "means": "then an agreement helps you, as with words",
+     "next": "try once without any known gesture"
+    },
+    {
+     "see": "you say: “A sneeze also tells something”",
+     "means": "it shows something",
+     "next": "ask: did the one who sneezed want me to notice that they wanted it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sarcasm that hurts a person": "the old page's example of a student's wrong answer; replaced by soup, rain and parking",
+  "the later repairs of Grice's account": "too hard",
+  "where semantics ends": "pragmatics-semantics-boundary"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/grice/",
+  "https://plato.stanford.edu/entries/implicature/",
+  "https://plato.stanford.edu/entries/speech-acts/"
+ ],
+ "lines": {
+  "sgn": "does anybody mean something by it?",
+  "sgn.n": "it shows something, and nobody is telling anybody anything",
+  "sgn.m": "somebody wants you to understand, and wants you to see that they want it",
+  "sgn.h": "a person is behind it, and the plan works only if you do not notice",
+  "sgn.r1": "they show that rain is near, and clouds tell nobody anything",
+  "sgn.r2": "it may show that he has a cold; he does not say so by sneezing",
+  "sgn.r3": "an animal went by and did not want to tell you",
+  "sgn.r4": "the smell shows it without wanting anything",
+  "sgn.r5": "the red face gives something away against her will",
+  "sgn.r6": "one can read them, and the tree tells nothing",
+  "sgn.r7": "the creaking is no message",
+  "sgn.r8": "you learn that he is asleep, and he does not mean to say it",
+  "sgn.r9": "it lacks water; it does not ask for any in the sense meant here",
+  "sgn.r10": "the yawn shows that he is tired, and he would rather it did not",
+  "sgn.r11": "one can tell that hours have gone by",
+  "sgn.r12": "she wants you to notice, and to see that she wants it; a famous example",
+  "sgn.r13": "he shows it to everyone in order to say something",
+  "sgn.r14": "knocks can carry a message when somebody means them so",
+  "sgn.r15": "she wants them to see that she wants quiet",
+  "sgn.r16": "it is laid for those who come after them",
+  "sgn.r17": "this cough is meant to warn you, openly to you",
+  "sgn.r18": "by this custom the town shows that it is in mourning",
+  "sgn.r19": "the bell is rung to tell them",
+  "sgn.r20": "he wants you to see that he asks something",
+  "sgn.r21": "agreed on, seen and understood",
+  "sgn.r22": "she wants them to see that they should stop",
+  "sgn.r23": "it works only if Dad does not see who stands behind it",
+  "sgn.r24": "she wants him to think so without noticing her plan",
+  "sgn.r25": "the dogs must not find out",
+  "sgn.r26": "if she knew about the flour, it would not work",
+  "sgn.r27": "the police are to find it and not to know that it was put there",
+  "sgn.r28": "they are not supposed to know about it",
+  "sgn.r29": "the guests are to believe the clock and not to notice Nora",
+  "sgn.r30": "the guard must think that it was an animal or a person there",
+  "sgn.r31": "the enemy must not see the plan",
+  "sgn.r32": "the others are to think that somebody is calling",
+  "sgn.r33": "she is to believe something, and not to learn why",
+  "rel": "what does the speaker mean, compared with the words?",
+  "rel.l": "words and meaning fall together here",
+  "rel.o": "the words praise and the speaker means the reverse, or the other way round: irony",
+  "rel.p": "one thing is spoken of as if it were another: metaphor",
+  "rel.r": "the words state or ask something, and the speaker makes a request in this way",
+  "rel.r1": "the vet needs just this fact",
+  "rel.r2": "they are measuring; nothing else is wanted",
+  "rel.r3": "the guide says how the cave is",
+  "rel.r4": "a real lion is meant",
+  "rel.r5": "words, face and meaning agree",
+  "rel.r6": "here the ability itself is the question",
+  "rel.r7": "the number is wanted, and the number is given",
+  "rel.r8": "he reports what he sees",
+  "rel.r9": "he means it, as the cup shows",
+  "rel.r10": "nobody praises that: he means that it was badly done",
+  "rel.r11": "she means that the day was badly picked",
+  "rel.r12": "everybody at the station knows better",
+  "rel.r13": "the flower bed shows what she thinks",
+  "rel.r14": "thoughtful is just what he is not",
+  "rel.r15": "it was a flop",
+  "rel.r16": "she got nothing",
+  "rel.r17": "she does not believe a word of it",
+  "rel.r18": "they fall apart",
+  "rel.r19": "she is lively and leaves a mess; no wind is meant",
+  "rel.r20": "it shocked him; there was no tool",
+  "rel.r21": "everything lies about and grows over; no trees are meant",
+  "rel.r22": "she does most of the work",
+  "rel.r23": "it creaks; bridges do not complain",
+  "rel.r24": "it flows on and does not come back",
+  "rel.r25": "there is too much of it; no water is meant",
+  "rel.r26": "it is soft and warm",
+  "rel.r27": "little goes on there in winter",
+  "rel.r28": "she would like him to shut it",
+  "rel.r29": "the speaker would like some bread",
+  "rel.r30": "the tall one is to get it down",
+  "rel.r31": "he would like to sit down",
+  "rel.r32": "they are to stop whispering",
+  "rel.r33": "Finn is to take the dog out",
+  "rel.r34": "the talk is about going to bed, not about the clock",
+  "rel.r35": "he asks for less noise",
+  "rel.r36": "Jo is to put it back"
+ }
+}

@@ -1,0 +1,966 @@
+{
+ "topic": "free-body-diagrams-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a sketch of one thing, a dot or a box, with an arrow for every force that acts on it, and only those",
+  "arrow": "it points the way the force acts; its length shows how strong the force is; its name says who does it",
+  "who": "every force has a sender; no sender, no arrow; so no arrow for “motion”",
+  "use": "add the arrows line by line; what is left over is the net force; then a = F/m",
+  "normal": "the push of a surface, square to that surface; it is not always equal to the weight"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "adds arrows as numbers with a sign"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "finds a missing force, the net force or the length of an arrow"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "decides which forces belong in the diagram of one thing"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a full diagram and predicts from it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the wrong arrow in someone else’s diagram"
+  }
+ },
+ "errors": {
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "subtracts-same-way-forces": {
+   "looks": "subtracts forces that point the same way",
+   "suggests": "forces in the same direction add up",
+   "next": "draw the arrows first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "leaves-out-one-force": {
+   "looks": "counts one force only",
+   "suggests": "another force is in the story too",
+   "next": "list every force before you add"
+  },
+  "thinks-steady-needs-more-push": {
+   "looks": "makes friction smaller than the push",
+   "suggests": "then it would speed up",
+   "next": "steady speed: both arrows equally long"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "arrow-as-y": {
+   "looks": "puts it under “yes, draw it”",
+   "suggests": "something pushes or pulls, so an arrow seems right",
+   "next": "on whom does it act? only forces on the thing itself count"
+  },
+  "arrow-as-x": {
+   "looks": "puts it under “no: it acts on something else”",
+   "suggests": "the thing takes part in it, so it seems to belong here",
+   "next": "who gets this push? if it is the thing itself, draw it"
+  },
+  "arrow-as-z": {
+   "looks": "puts it under “no: it is no force”",
+   "suggests": "it seems to be about motion or a property",
+   "next": "can you name who pushes or pulls? then it is a force"
+  }
+ },
+ "tasks": [
+  {
+   "id": "arrows-with-signs",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "+"
+    ],
+    "max": 20
+   }
+  },
+  {
+   "id": "read-the-arrows",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "20 N",
+      "no": {
+       "40 N": "adds-opposite-forces",
+       "2 N": "forgets-g"
+      },
+      "show": "A book of 2 kg lies on a level table. Nothing else touches it (g = 10 N/kg)."
+     },
+     {
+      "id": "i2",
+      "a": "15 N",
+      "no": {
+       "1.5 N": "forgets-g",
+       "30 N": "adds-opposite-forces"
+      },
+      "show": "A book of 1.5 kg lies on a level table. Nothing else touches it (g = 10 N/kg)."
+     },
+     {
+      "id": "i3",
+      "a": "8 N",
+      "no": {
+       "16 N": "adds-opposite-forces",
+       "0.8 N": "forgets-g"
+      },
+      "show": "A book of 0.8 kg lies on a level table. Nothing else touches it (g = 10 N/kg)."
+     },
+     {
+      "id": "i4",
+      "a": "30 N",
+      "no": {
+       "60 N": "adds-opposite-forces",
+       "3 N": "forgets-g"
+      },
+      "show": "A book of 3 kg lies on a level table. Nothing else touches it (g = 10 N/kg)."
+     },
+     {
+      "id": "i5",
+      "a": "55 N",
+      "no": {
+       "25 N": "subtracts-same-way-forces",
+       "15 N": "repeats-a-number"
+      },
+      "show": "A box of 4 kg lies on the floor. You press down on it with 15 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i6",
+      "a": "80 N",
+      "no": {
+       "20 N": "repeats-a-number",
+       "60 N": "leaves-out-one-force"
+      },
+      "show": "A box of 6 kg lies on the floor. You press down on it with 20 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i7",
+      "a": "135 N",
+      "no": {
+       "65 N": "subtracts-same-way-forces",
+       "35 N": "repeats-a-number"
+      },
+      "show": "A box of 10 kg lies on the floor. You press down on it with 35 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i8",
+      "a": "55 N",
+      "no": {
+       "5 N": "subtracts-same-way-forces",
+       "30 N": "leaves-out-one-force"
+      },
+      "show": "A box of 3 kg lies on the floor. You press down on it with 25 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i9",
+      "a": "30 N",
+      "no": {
+       "20 N": "repeats-a-number",
+       "50 N": "leaves-out-one-force"
+      },
+      "show": "A bag of 5 kg stands on the floor. You pull it up with 20 N, and it stays down (g = 10 N/kg)."
+     },
+     {
+      "id": "i10",
+      "a": "50 N",
+      "no": {
+       "80 N": "leaves-out-one-force",
+       "30 N": "repeats-a-number"
+      },
+      "show": "A bag of 8 kg stands on the floor. You pull it up with 30 N, and it stays down (g = 10 N/kg)."
+     },
+     {
+      "id": "i11",
+      "a": "50 N",
+      "no": {
+       "190 N": "adds-opposite-forces",
+       "120 N": "leaves-out-one-force"
+      },
+      "show": "A bag of 12 kg stands on the floor. You pull it up with 70 N, and it stays down (g = 10 N/kg)."
+     },
+     {
+      "id": "i12",
+      "a": "15 N",
+      "no": {
+       "40 N": "leaves-out-one-force",
+       "65 N": "adds-opposite-forces"
+      },
+      "show": "A bag of 4 kg stands on the floor. You pull it up with 25 N, and it stays down (g = 10 N/kg)."
+     },
+     {
+      "id": "i13",
+      "a": "25 N to the right",
+      "no": {
+       "70 N to the right": "leaves-out-one-force",
+       "115 N to the right": "adds-opposite-forces"
+      },
+      "show": "Arrows on a crate: 70 N to the right, 45 N to the left. Up and down cancel."
+     },
+     {
+      "id": "i14",
+      "a": "45 N to the left",
+      "no": {
+       "85 N to the left": "adds-opposite-forces",
+       "20 N to the left": "leaves-out-one-force"
+      },
+      "show": "Arrows on a crate: 20 N to the right, 65 N to the left. Up and down cancel."
+     },
+     {
+      "id": "i15",
+      "a": "60 N to the right",
+      "no": {
+       "90 N to the right": "leaves-out-one-force",
+       "120 N to the right": "adds-opposite-forces"
+      },
+      "show": "Arrows on a crate: 90 N to the right, 30 N to the left. Up and down cancel."
+     },
+     {
+      "id": "i16",
+      "a": "15 N to the left",
+      "no": {
+       "85 N to the left": "adds-opposite-forces",
+       "50 N to the left": "leaves-out-one-force"
+      },
+      "show": "Arrows on a crate: 35 N to the right, 50 N to the left. Up and down cancel."
+     },
+     {
+      "id": "i17",
+      "a": "40 N",
+      "no": {
+       "30 N": "thinks-steady-needs-more-push",
+       "20 N": "thinks-steady-needs-more-push"
+      },
+      "show": "A crate slides over the floor at a steady speed. Someone pushes it with 40 N."
+     },
+     {
+      "id": "i18",
+      "a": "75 N",
+      "no": {
+       "37.5 N": "thinks-steady-needs-more-push",
+       "65 N": "thinks-steady-needs-more-push"
+      },
+      "show": "A crate slides over the floor at a steady speed. Someone pushes it with 75 N."
+     },
+     {
+      "id": "i19",
+      "a": "120 N",
+      "no": {
+       "60 N": "thinks-steady-needs-more-push",
+       "110 N": "thinks-steady-needs-more-push"
+      },
+      "show": "A crate slides over the floor at a steady speed. Someone pushes it with 120 N."
+     },
+     {
+      "id": "i20",
+      "a": "30 N",
+      "no": {
+       "15 N": "thinks-steady-needs-more-push",
+       "20 N": "thinks-steady-needs-more-push"
+      },
+      "show": "A crate slides over the floor at a steady speed. Someone pushes it with 30 N."
+     },
+     {
+      "id": "i21",
+      "a": "20 N",
+      "no": {
+       "200 N": "slips-a-place",
+       "9 N": "adds-instead"
+      },
+      "show": "In a drawing 1 cm stands for 5 N. The arrow for the push is 4 cm long."
+     },
+     {
+      "id": "i22",
+      "a": "60 N",
+      "no": {
+       "3 N": "repeats-a-number",
+       "23 N": "adds-instead"
+      },
+      "show": "In a drawing 1 cm stands for 20 N. The arrow for the push is 3 cm long."
+     },
+     {
+      "id": "i23",
+      "a": "25 N",
+      "no": {
+       "12.5 N": "adds-instead",
+       "4 N": "divides-instead"
+      },
+      "show": "In a drawing 1 cm stands for 10 N. The arrow for the push is 2.5 cm long."
+     },
+     {
+      "id": "i24",
+      "a": "300 N",
+      "no": {
+       "56 N": "adds-instead",
+       "8.33 N": "divides-instead"
+      },
+      "show": "In a drawing 1 cm stands for 50 N. The arrow for the push is 6 cm long."
+     },
+     {
+      "id": "i25",
+      "a": "3 cm",
+      "no": {
+       "1,200 cm": "multiplies-instead",
+       "40 cm": "subtracts-instead"
+      },
+      "show": "You want to draw a force of 60 N. In your drawing 1 cm stands for 20 N."
+     },
+     {
+      "id": "i26",
+      "a": "4.5 cm",
+      "no": {
+       "45 cm": "slips-a-place",
+       "35 cm": "subtracts-instead"
+      },
+      "show": "You want to draw a force of 45 N. In your drawing 1 cm stands for 10 N."
+     },
+     {
+      "id": "i27",
+      "a": "4 cm",
+      "no": {
+       "150 cm": "subtracts-instead",
+       "0.4 cm": "slips-a-place"
+      },
+      "show": "You want to draw a force of 200 N. In your drawing 1 cm stands for 50 N."
+     },
+     {
+      "id": "i28",
+      "a": "6 cm",
+      "no": {
+       "150 cm": "multiplies-instead",
+       "0.6 cm": "slips-a-place"
+      },
+      "show": "You want to draw a force of 30 N. In your drawing 1 cm stands for 5 N."
+     },
+     {
+      "id": "i29",
+      "a": "3 m/s² upward",
+      "no": {
+       "13 m/s² upward": "leaves-out-one-force",
+       "6 m/s² upward": "stops-one-step-early"
+      },
+      "show": "A bucket of 2 kg hangs on a rope. The rope pulls up with 26 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i30",
+      "a": "2 m/s² upward",
+      "no": {
+       "22 m/s² upward": "adds-opposite-forces",
+       "12 m/s² upward": "leaves-out-one-force"
+      },
+      "show": "A bucket of 5 kg hangs on a rope. The rope pulls up with 60 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i31",
+      "a": "2.5 m/s² upward",
+      "no": {
+       "10 m/s² upward": "stops-one-step-early",
+       "12.5 m/s² upward": "leaves-out-one-force"
+      },
+      "show": "A bucket of 4 kg hangs on a rope. The rope pulls up with 50 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i32",
+      "a": "3 m/s² upward",
+      "no": {
+       "23 m/s² upward": "adds-opposite-forces",
+       "13 m/s² upward": "leaves-out-one-force"
+      },
+      "show": "A bucket of 10 kg hangs on a rope. The rope pulls up with 130 N (g = 10 N/kg)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-get-an-arrow",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "arrow",
+    "groups": {
+     "y": "yes, draw it",
+     "x": "no: it acts on something else",
+     "z": "no: it is no force"
+    },
+    "items": [
+     {
+      "t": "Book on a table: Earth’s pull on the book",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Book on a table: the push of the table on the book",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sled on snow: the pull of the rope on the sled",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Sliding box: the rubbing of the floor against the box",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Falling leaf: the push of the air on the leaf",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Hanging lamp: the pull of the cord",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Kite: the pull of the string on the kite",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Floating duck: the upward push of the water",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Rolling ball: the grass that holds it back",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Ladder: the push of the wall against the ladder",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Magnet on a fridge: the pull of the door on the magnet",
+      "g": "y",
+      "e": {
+       "x": "arrow-as-x",
+       "z": "arrow-as-z"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Book on a table: the push of the book on the table",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Swimmer: the push of the hands on the water",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Horse: the pull of the horse on the cart",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Rocket: the push of the rocket on the gas",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Hammer: the blow on the nail",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Moon: the pull of the Moon on the sea",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Car: the push of the tires on the road",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Foot: the kick given to the ball",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Box on a shelf: the weight of the shelf",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Skater: the push given to the partner",
+      "g": "x",
+      "e": {
+       "y": "arrow-as-y",
+       "z": "arrow-as-z"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Rolling ball: its speed of 3 m/s",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Rolling ball: “the force of the kick”, two seconds after the kick",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Truck: its mass of 8,000 kg",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Thrown ball: “the force of motion”",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Braking bus: the inertia of a passenger",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Crate: its acceleration of 2 m/s²",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Falling stone: the height it still has to fall",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Turning car: the direction it is going",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Cyclist: the energy from breakfast",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Swing: the time for one swing",
+      "g": "z",
+      "e": {
+       "y": "arrow-as-y",
+       "x": "arrow-as-x"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-all-arrows",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a bag of 3 kg that hangs still from your hand",
+      "e": "30 N down (Earth), 30 N up (hand)",
+      "c": "your hand now pulls with 36 N: 36 − 30 = 6 N up; 6 / 3 = 2 m/s² upward"
+     },
+     {
+      "s": "a crate of 20 kg pushed to the right with 80 N at a steady speed",
+      "e": "200 N down (Earth), 200 N up (floor), 80 N right (you), 80 N left (friction)",
+      "c": "push with 120 N instead: 120 − 80 = 40 N; 40 / 20 = 2 m/s² to the right"
+     },
+     {
+      "s": "a ball of 0.5 kg on its way up after a toss, no air drag",
+      "e": "only one arrow: 5 N down (Earth)",
+      "c": "at the very top: still 5 N down; nothing else acts"
+     },
+     {
+      "s": "a book of 1 kg on a table with a second book of 2 kg on top; draw the lower one",
+      "e": "10 N down (Earth), 20 N down (upper book), 30 N up (table)",
+      "c": "take the upper book away: the table pushes with 10 N only"
+     },
+     {
+      "s": "a sled of 10 kg pulled by a level rope with 25 N; the snow holds with 5 N",
+      "e": "100 N down (Earth), 100 N up (snow), 25 N forward (rope), 5 N back (friction)",
+      "c": "25 − 5 = 20 N; 20 / 10 = 2 m/s² forward"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler; g = 10 N/kg",
+   "setup": "the thing: {s} | choose a scale, such as 1 cm for 10 N, and write it down | draw the thing as a dot",
+   "ask": "name everything that touches the thing, then Earth: each may send one arrow, or more | draw the arrows from the dot, each with its sender and its newtons | check against: {e} | add them up: what is left over, and which way? | then this: {c} | what is always missing from the drawing, however fast the thing moves? an arrow for the motion",
+   "watch": [
+    {
+     "see": "you draw an arrow for “motion” or for “the throw”",
+     "means": "it has no sender at that moment",
+     "next": "cover the arrow and ask: who does it, now?"
+    },
+    {
+     "see": "you draw the push of the thing on the table",
+     "means": "that belongs to the table",
+     "next": "ask: on whom?"
+    },
+    {
+     "see": "all arrows have a sender and the right length",
+     "means": "the diagram can now answer questions",
+     "next": "hide the story and let someone guess it from the arrows"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-bad-arrow",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Book at rest on a table. Arrows: Earth’s pull down, the push of the table up, the push of the book on the table down.",
+      "e": "the third arrow acts on the table; without it the two others cancel, and the book rests"
+     },
+     {
+      "x": "Ball that rolls to the right over grass. Arrows: weight down, push of the ground up, “force of motion” to the right.",
+      "e": "nothing pushes it to the right; missing: friction to the left, and so it slows down"
+     },
+     {
+      "x": "Box on a slope. Arrows: weight straight down, push of the slope straight up.",
+      "e": "the push of a surface is square to the surface, so it leans; missing: friction along the slope if the box rests"
+     },
+     {
+      "x": "Lamp on a cord. Arrows: weight 20 N down, cord 30 N up; the lamp hangs still.",
+      "e": "still means equal: 20 N up; with 30 N up it would start to rise"
+     },
+     {
+      "x": "Falling stone, no air. Arrows: weight 10 N down, “falling” 5 N down.",
+      "e": "falling is no force; the weight is the only arrow"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody drew this and described it: {x}",
+   "ask": "draw it as described | go from arrow to arrow: who sends it? on whom does it act? | which arrow is wrong or missing? | compare: {e} | what would the thing do if the wrong drawing were true?",
+   "watch": [
+    {
+     "see": "you only say that it looks odd",
+     "means": "the two questions find the fault",
+     "next": "ask of each arrow: who? on whom?"
+    },
+    {
+     "see": "you want an arrow because the thing moves",
+     "means": "a force changes motion; none is needed to keep it",
+     "next": "think of a puck on smooth ice"
+    },
+    {
+     "see": "you say what the wrong drawing would predict",
+     "means": "that is the best test of a diagram",
+     "next": "draw one wrong diagram yourself for a partner"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "read-the-arrows, arrows-with-signs",
+  "new place": "one-thing-all-arrows",
+  "find the error and counterexample": "find-the-bad-arrow"
+ },
+ "left_out": {
+  "sum of forces for children": "balanced-and-unbalanced-forces",
+  "which body a force acts on": "newtons-third-law-conceptual",
+  "arrows-with-signs": "bare numbers; the about text says: right is plus, left is minus; the two numbers are two forces in newtons on one thing; the sum is the net force"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+  "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how long, in newtons, is the arrow for the push of the table?",
+  "num.i1.why": "weight down: 2 × 10 = 20; it rests, so the table pushes up just as hard",
+  "num.i2": "how long, in newtons, is the arrow for the push of the table?",
+  "num.i2.why": "weight down: 1.5 × 10 = 15; it rests, so the table pushes up just as hard",
+  "num.i3": "how long, in newtons, is the arrow for the push of the table?",
+  "num.i3.why": "weight down: 0.8 × 10 = 8; it rests, so the table pushes up just as hard",
+  "num.i4": "how long, in newtons, is the arrow for the push of the table?",
+  "num.i4.why": "weight down: 3 × 10 = 30; it rests, so the table pushes up just as hard",
+  "num.i5": "how hard does the floor push up?",
+  "num.i5.why": "two arrows down: 4 × 10 = 40, and 15; the floor must push up with 40 + 15 = 55",
+  "num.i6": "how hard does the floor push up?",
+  "num.i6.why": "two arrows down: 6 × 10 = 60, and 20; the floor must push up with 60 + 20 = 80",
+  "num.i7": "how hard does the floor push up?",
+  "num.i7.why": "two arrows down: 10 × 10 = 100, and 35; the floor must push up with 100 + 35 = 135",
+  "num.i8": "how hard does the floor push up?",
+  "num.i8.why": "two arrows down: 3 × 10 = 30, and 25; the floor must push up with 30 + 25 = 55",
+  "num.i9": "how hard does the floor push up?",
+  "num.i9.why": "weight: 5 × 10 = 50; you carry 20 of it: 50 − 20 = 30",
+  "num.i10": "how hard does the floor push up?",
+  "num.i10.why": "weight: 8 × 10 = 80; you carry 30 of it: 80 − 30 = 50",
+  "num.i11": "how hard does the floor push up?",
+  "num.i11.why": "weight: 12 × 10 = 120; you carry 70 of it: 120 − 70 = 50",
+  "num.i12": "how hard does the floor push up?",
+  "num.i12.why": "weight: 4 × 10 = 40; you carry 25 of it: 40 − 25 = 15",
+  "num.i13": "what is the net force?",
+  "num.i13.why": "opposite arrows: 70 − 45 = 25, toward the longer arrow",
+  "num.i14": "what is the net force?",
+  "num.i14.why": "opposite arrows: 65 − 20 = 45, toward the longer arrow",
+  "num.i15": "what is the net force?",
+  "num.i15.why": "opposite arrows: 90 − 30 = 60, toward the longer arrow",
+  "num.i16": "what is the net force?",
+  "num.i16.why": "opposite arrows: 50 − 35 = 15, toward the longer arrow",
+  "num.i17": "how large is the friction?",
+  "num.i17.why": "steady speed: the arrows cancel, so friction is 40 N",
+  "num.i18": "how large is the friction?",
+  "num.i18.why": "steady speed: the arrows cancel, so friction is 75 N",
+  "num.i19": "how large is the friction?",
+  "num.i19.why": "steady speed: the arrows cancel, so friction is 120 N",
+  "num.i20": "how large is the friction?",
+  "num.i20.why": "steady speed: the arrows cancel, so friction is 30 N",
+  "num.i21": "how strong is the push?",
+  "num.i21.why": "4 × 5 = 20",
+  "num.i22": "how strong is the push?",
+  "num.i22.why": "3 × 20 = 60",
+  "num.i23": "how strong is the push?",
+  "num.i23.why": "2.5 × 10 = 25",
+  "num.i24": "how strong is the push?",
+  "num.i24.why": "6 × 50 = 300",
+  "num.i25": "how long do you draw the arrow?",
+  "num.i25.why": "60 / 20 = 3",
+  "num.i26": "how long do you draw the arrow?",
+  "num.i26.why": "45 / 10 = 4.5",
+  "num.i27": "how long do you draw the arrow?",
+  "num.i27.why": "200 / 50 = 4",
+  "num.i28": "how long do you draw the arrow?",
+  "num.i28.why": "30 / 5 = 6",
+  "num.i29": "how large is its acceleration?",
+  "num.i29.why": "net force: 26 − 20 = 6; acceleration: 6 / 2 = 3",
+  "num.i30": "how large is its acceleration?",
+  "num.i30.why": "net force: 60 − 50 = 10; acceleration: 10 / 5 = 2",
+  "num.i31": "how large is its acceleration?",
+  "num.i31.why": "net force: 50 − 40 = 10; acceleration: 10 / 4 = 2.5",
+  "num.i32": "how large is its acceleration?",
+  "num.i32.why": "net force: 130 − 100 = 30; acceleration: 30 / 10 = 3",
+  "arrow.y": "every item has its own reason",
+  "arrow.r1": "it acts on the book",
+  "arrow.r2": "the table is the sender, the book gets it",
+  "arrow.r3": "the rope pulls the sled itself",
+  "arrow.r4": "friction on the box, against its motion",
+  "arrow.r5": "the air holds the leaf back",
+  "arrow.r6": "the cord pulls the lamp up",
+  "arrow.r7": "the string pulls the kite down and back",
+  "arrow.r8": "the water carries the duck",
+  "arrow.r9": "a force on the ball, though nobody means it",
+  "arrow.r10": "the wall is the sender, the ladder gets it",
+  "arrow.r11": "the steel pulls the magnet",
+  "arrow.x": "every item has its own reason",
+  "arrow.r12": "that one belongs in the diagram of the table",
+  "arrow.r13": "it moves the water; the push of the water on the swimmer is the one to draw",
+  "arrow.r14": "it acts on the cart",
+  "arrow.r15": "it acts on the gas",
+  "arrow.r16": "the nail gets it",
+  "arrow.r17": "the sea gets this pull",
+  "arrow.r18": "it acts on the road; the road’s push on the car is the one to draw",
+  "arrow.r19": "the ball gets it; the foot feels the ball’s push back",
+  "arrow.r20": "that is Earth’s pull on the shelf, not on the box",
+  "arrow.r21": "the partner gets it",
+  "arrow.z": "every item has its own reason",
+  "arrow.r22": "a speed is no push or pull",
+  "arrow.r23": "the foot is gone, so nobody sends such a force",
+  "arrow.r24": "mass is an amount; Earth’s pull on it would be a force",
+  "arrow.r25": "motion has no sender",
+  "arrow.r26": "inertia is a way of behaving, not a push",
+  "arrow.r27": "that is the result of the forces, not one of them",
+  "arrow.r28": "a distance is no force",
+  "arrow.r29": "a direction alone pushes nothing",
+  "arrow.r30": "energy is no push; the push comes from the road on the wheel",
+  "arrow.r31": "a time is no force",
+  "arrow": "the diagram is for the thing named first; does this get an arrow?"
+ }
+}

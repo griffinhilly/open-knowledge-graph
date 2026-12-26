@@ -22,59 +22,88 @@ status: validated
 # Ethical Rhetoric and Persuasion
 
 ## Core Idea
-Ethical persuasion seeks agreement through honest means: presenting evidence fairly, acknowledging limitations and counterarguments, making inferences that evidence supports, and respecting audience autonomy. Unethical persuasion manipulates through deception, cherry-picking evidence, emotional exploitation, or coercion. Interestingly, ethical persuasion is often more effective long-term because it builds trust; manipulation tends to be exposed and undermines credibility. Ethical writing requires examining your own intentions: Are you genuinely open to being wrong? Are you presenting alternative views fairly? Would you want your audience to have the information you're withholding?
+You may want to win people over, and that is not a trick. It is fair if they get what they need to decide for themselves. It is a trick if you hide the main thing, blow up a feeling or push. A good test is this: would you mind if they knew what you know?
 
 ## How It's Best Learned
-Take an argument you disagree with and write a fair representation of its strongest form, acknowledging legitimate points. Then take an argument you support and write its strongest criticisms. This develops the intellectual honesty underlying ethical persuasion.
+1. Write what you want people to do or think.
+2. List what speaks for it and what speaks against it.
+3. Mark what would change their mind if they knew it. That must be in your text.
+4. Write the other view so that those who hold it would sign it.
+5. Look at your strong words. Do the facts carry them?
+6. Cross out haste, shame and “everybody,” unless they are true and matter.
+7. Leave a way to say no.
+8. Read your text as somebody who found out everything later. Would you be angry?
+
+If you are stuck, say it to a friend face to face. What would you not dare to leave out? On your own, say it aloud to an empty chair.
 
 ## Common Misconceptions
-Ethics doesn't mean never using emotion or rhetorical appeals; ethical persuasion can include emotion—it just shouldn't manipulate. Another misconception is that ethics requires stating every limitation; selectivity in emphasis is ethical as long as it's not deceptive.
+- “Whoever wants to convince me is trying to trick me.” Reasons and true facts are an offer.
+- “Feelings are unfair.” They are fair if they fit what happened.
+- You may think “I have to list every weak point.” You have to give only what would change the decision.
+- “If each sentence is true, the whole is honest.” “He came in first” can be true when he ran alone.
+- “The other side has no reasons.” Then you have not yet asked its best speaker.
 
 ## Questions
 
 ```yaml
-- question: "A speaker cites accurate pollution statistics, acknowledges that her proposed policy would raise energy costs, and explains why she believes the tradeoff is worth it. Which best describes this approach?"
+- question: "You sell a bike with a scratch. Which text is fair and still wants to sell?"
   type: multiple-choice
   options:
-    - "Unethical, because she is using data to manipulate emotions"
-    - "Ethical, because she presents evidence honestly and respects the audience's ability to weigh the tradeoff"
-    - "Ethical only if she removes the acknowledgment of costs, since admitting weaknesses undermines persuasion"
-    - "Unethical, because ethical rhetoric never takes a clear position"
+    - "Bike as good as new, a rare chance that you will not get again!"
+    - "It rides well; there is a scratch on the left, see photo"
+    - "Buy it now, others are already asking"
+    - "I do not think that you should buy this bike"
   answer: 1
-  explanation: "This is the textbook case of ethical persuasion — presenting evidence fairly, acknowledging a genuine counterargument, and letting the audience judge. Option C reflects a common misconception that admitting weaknesses is tactically bad; in fact, engaging the strongest counterargument builds credibility. Option D confuses neutrality with ethics — ethical rhetoric can argue for positions, it just must do so honestly."
+  explanation: "It names what is good and what a buyer would want to know. “As good as new” hides the scratch, and “others are already asking” pushes."
 
-- question: "An editorial uses emotionally vivid accounts of families affected by a disease outbreak, alongside mortality statistics and expert opinion, to support a public health policy. Is this ethical persuasion?"
+- question: "A ball broke one window. A letter says: “Nobody is safe in our street anymore!” What is wrong with it?"
   type: multiple-choice
   options:
-    - "No, because emotional appeals are inherently manipulative"
-    - "No, because emotional content should be reserved for entertainment, not argument"
-    - "Yes, because the emotional content is proportionate and accurate, informing rather than distorting judgment"
-    - "Yes, only if the emotional stories are presented after the statistics"
-  answer: 2
-  explanation: "Ethical persuasion does not ban pathos — it bans disproportionate or misleading emotional appeals. Vivid accounts that accurately represent real harms and are accompanied by evidence are ethical. The emotional response they evoke (concern for those harmed) is proportionate to the facts. Option A is the core misconception: emotional appeals are one of Aristotle's three valid rhetorical tools; the ethics depend on whether they distort or inform judgment."
+    - "Letters must not speak of feelings"
+    - "The feeling is larger than what happened"
+    - "It does not say what the window cost"
+    - "A broken window is no reason for a letter"
+  answer: 1
+  explanation: "You may be annoyed or worried about a window. The facts do not carry “nobody is safe.”"
 
-- question: "Ethical persuasion requires presenting every limitation and counterargument you are aware of."
-  type: true-false
-  answer: false
-  explanation: "This overstates the requirement. Ethical persuasion requires not deceiving through selective emphasis — but that is different from exhaustively cataloging every possible objection. Selectivity in emphasis is ethical as long as what is omitted would not materially change the audience's ability to judge the core claim. The requirement is non-deception and respect for audience autonomy, not completeness."
-
-- question: "A persuader who uses emotional language to evoke a response proportionate to the actual facts is engaging in ethical rhetoric."
+- question: "A text can be misleading although each sentence in it is true."
   type: true-false
   answer: true
-  explanation: "Emotional appeals are not inherently unethical. The ethical test is whether the emotion evoked is proportionate and accurate — does it match the facts? Outrage over a genuine injustice, grief over a real harm, urgency about a documented risk are all ethical uses of pathos. Manipulation occurs when emotional language triggers responses that distort judgment beyond what the evidence supports."
+  explanation: "“He came in first in the race” can be true. If he was the only runner, the text hides the main thing."
 
-- question: "What does it mean to 'steelman' an opposing argument, and why is the ability to do so a test of ethical persuasion?"
+- question: "It can be fair to use strong feelings in a text if the facts carry them."
+  type: true-false
+  answer: true
+  explanation: "The test is the size: does the feeling fit what happened? It becomes a trick when the words are far bigger than the facts."
+
+- question: "View: “Phones should stay away from the table.” You are against it. Write the view so that somebody who holds it would sign it."
   type: short-answer
-  answer: "To steelman an argument is to present its strongest, most defensible form — the version its proponents would recognize and endorse — rather than a weakened or distorted version. It is a test of ethical persuasion because ethical rhetoric requires genuinely engaging with the evidence and opposing views, not arguing against a caricature. A persuader who cannot steelman the opposition reveals either that they haven't understood it or that they are avoiding the strongest challenge to their position."
-  explanation: "The steelman (contrasted with the strawman, which weakens the opposing view) reveals whether your persuasion is honest. If you've only engaged with weak counterarguments, you haven't done the intellectual work required for ethical persuasion. The steelman test is also strategically sound: audiences who know the issue will notice if you've ignored the best objections, which undermines credibility. Presenting and then refuting the strongest counterargument demonstrates genuine confidence in your evidence."
+  answer: "For example: A meal is one of the few times when we can listen to each other, and a phone pulls us away."
+  explanation: "School calls the strongest fair version a steelman, and the twisted one a straw man."
 ```
 
 ## Explainer
 
-You already know that **ethos**, **pathos**, and **logos** are the three tools a rhetor deploys to move an audience. Ethical persuasion is not the rejection of those tools — it is a disciplined commitment to using them honestly. Ethos works ethically when you accurately represent your expertise and concede the limits of it; it becomes manipulation when you invoke authority you don't have or suppress conflicts of interest. Pathos works ethically when the emotional response you evoke is proportionate and accurate — grief over a real harm, outrage over a genuine injustice; it becomes manipulation when you trigger fear or disgust that distorts the audience's judgment rather than informing it.
+Persuading is part of life. You want a new bench in the park, a vote for your plan or a buyer for your bike. That is fine. The question is how you do it.
 
-The core ethical test is **audience autonomy**: does your argument equip the audience to make an informed judgment, or does it engineer a response that bypasses rational evaluation? Unethical persuasion — cherry-picking statistics, burying the counterevidence, using emotionally loaded language for claims that don't support it — treats the audience as a target to be hit rather than an agent to be convinced. The long-run cost is credibility: audiences who discover they were manipulated do not forget it. This is why ethical persuasion is strategically superior as well as morally required.
+Fair persuasion has true facts. It does not hide the main thing. Its feelings fit the facts, and it leaves a way to say no. Three tricks break these rules: you hide, you blow up a feeling or you push.
 
-A useful diagnostic is the **steelman test**: can you state the opposing view in a form its proponents would recognize and endorse? If you cannot — or if you've never tried — you may be arguing against a caricature. Presenting the strongest version of a counterargument before refuting it is not weakness; it is the mark of a writer confident enough in their evidence to let the full complexity show. It also pre-empts the objection that you don't understand the issue.
+Here is one example, invented: “Save the festival or our town will die!”
 
-Finally, examine your own intentions. Writers often self-deceive: you may believe you are presenting balanced evidence while actually selecting every example in your favor. A reliable corrective is to ask what information an opponent would want a reader to have — and then consider whether withholding it changes the picture. Ethical rhetoric is partly about output (what you write) and partly about process (how honestly you engaged with the evidence before you wrote it). A draft produced by genuinely wrestling with competing considerations reads differently from one produced by motivated reasoning, and experienced readers notice.
+These are the facts. The festival lacks 300 dollars. Without them there is no festival this year. The town has other festivals. In the band, 25 people play.
+
+Step 1 is to find what is hidden. The line does not say how much money is missing, or that there are other festivals.
+
+Step 2 is to find what is blown up. “Our town will die” is far bigger than the facts.
+
+Step 3 is to find the push. “Save or die” leaves no room to decide.
+
+Step 4 is to write it again: “Our festival lacks 300 dollars. The town will live without it, but 25 people would like to play for you in June. A dollar helps, and so does coming.”
+
+It still wants something, and it may even be warm. The feeling now has the size of the facts.
+
+Somebody may say, “The money is needed for the roof of the school.” Say this so that they would sign it, and then answer it.
+
+You may choose what to stress. You may not leave out what would decide the matter.
+
+Fair words do not always win. They do let people believe you the next time.

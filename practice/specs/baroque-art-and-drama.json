@@ -1,0 +1,855 @@
+{
+ "topic": "baroque-art-and-drama",
+ "learner": "self",
+ "understand": {
+  "idea": "Baroque art, about 1600 to 1750, wants to move the viewer: with strong light and dark, with movement caught at its height, and by drawing the viewer’s own space in",
+  "who": "those who paid had aims: the Catholic Church after the Council of Trent, kings such as Louis XIV, merchants in the Netherlands",
+  "word": "the word probably comes from a Portuguese one for a pearl that is not round; at first it was meant as mockery",
+  "hidden": "behind the works stand people who are seldom named: helpers, enslaved people such as Juan de Pareja, Indigenous painters in Cusco",
+  "open_": "how a work was meant and how it worked are two questions"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "says by which means a work moves the viewer"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "links a work with those who paid, made it and saw it"
+  },
+  "stage": {
+   "claim": "produce",
+   "does": "turns a calm scene into a Baroque one"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "looks at a work and tests a claim about it"
+  }
+ },
+ "errors": {
+  "means-as-l": {
+   "looks": "chose “light” where it does not fit",
+   "suggests": "one sees the scene in a certain light",
+   "next": "is the light the point here, or could it be any light?"
+  },
+  "means-as-m": {
+   "looks": "chose “movement” where it does not fit",
+   "suggests": "somebody does something in it",
+   "next": "is it the moment at which all is about to tip over, or are they sitting still?"
+  },
+  "means-as-r": {
+   "looks": "chose “space” where it does not fit",
+   "suggests": "the work is large or stands in a room",
+   "next": "does it cross the border to the one who is looking, or stay behind it?"
+  },
+  "whom-taste": {
+   "looks": "explained it by taste or genius alone",
+   "suggests": "one likes to tell of artists like that",
+   "next": "ask who paid, who was to see it, and what it was to do"
+  },
+  "whom-over": {
+   "looks": "claimed more than is known",
+   "suggests": "it sounds exciting",
+   "next": "look for the proof; is it a fact, a guess or a legend?"
+  }
+ },
+ "jobs": {
+  "counterexample": "a dark picture that is not Baroque in its light; quiet pictures of the same age",
+  "find the error": "claims in the second game",
+  "new use": "card make-it-baroque"
+ },
+ "left_out": {
+  "light and shadow as a technique": "chiaroscuro",
+  "the Netherlands": "dutch-golden-age-painting",
+  "who decides in general": "art-history-patronage",
+  "martyrdoms, nude figures": "not shown to readers of 11 to 15 as cases"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baroque (opened)",
+  "https://en.wikipedia.org/wiki/The_Calling_of_St_Matthew_(Caravaggio) (opened)",
+  "https://en.wikipedia.org/wiki/St._Peter%27s_Baldachin (opened)",
+  "https://en.wikipedia.org/wiki/St._Peter%27s_Square (opened)",
+  "https://en.wikipedia.org/wiki/Juan_de_Pareja (opened)",
+  "https://en.wikipedia.org/wiki/Hall_of_Mirrors (opened)",
+  "https://en.wikipedia.org/wiki/Cusco_School (opened)",
+  "https://en.wikipedia.org/wiki/Caravaggio (opened)",
+  "invented works are named as such",
+  "the name on the sheet in Pareja’s hand: general knowledge, not from the opened page"
+ ],
+ "lines": {
+  "means": "A scene from an artist’s plan. By which means does it want to move the viewer? Tap one. Then tap the check mark.",
+  "means.w1": "The beam leads the eye to the hand.",
+  "means.w2": "One flame decides what we see.",
+  "means.w3": "The light betrays him.",
+  "means.w4": "Nothing moves, and the light makes a drama of it.",
+  "means.w5": "The stripe is the event.",
+  "means.w6": "Bright and dark meet without a step in between.",
+  "means.w7": "The glow is the only lamp.",
+  "means.w8": "What counts lies in the light.",
+  "means.w9": "The source of the light is concealed.",
+  "means.w10": "The ember paints the face.",
+  "means.w11": "A moment later there would be only pieces.",
+  "means.w12": "Nobody could hold this pose.",
+  "means.w13": "The turn has begun and is not over.",
+  "means.w14": "All the force is gathered before the throw.",
+  "means.w15": "In the next second it will go down the other side.",
+  "means.w16": "The ring is about to tear.",
+  "means.w17": "One can hear him, almost.",
+  "means.w18": "Three actions at their height.",
+  "means.w19": "The wind of the landing can be seen.",
+  "means.w20": "The painter picks the instant of tipping.",
+  "means.w21": "One no longer knows where the building ends.",
+  "means.w22": "The visitor stands inside the work.",
+  "means.w23": "He steps across the border.",
+  "means.w24": "The visitors see themselves in the splendor.",
+  "means.w25": "The place is meant for us.",
+  "means.w26": "They and we make up one audience.",
+  "means.w27": "The things reach into our room.",
+  "means.w28": "It comes to fetch the visitor.",
+  "means.w29": "It guides the way people walk.",
+  "means.w30": "His sign is for us.",
+  "means.l": "Light: one strong light, and deep dark around it.",
+  "means.m": "Movement: an action caught at its height.",
+  "means.r": "Space: the work reaches into the viewer’s own room.",
+  "whom.i1": "What could that do for churchgoers? Tap one. Then tap the check mark.",
+  "whom.i1.why": "The scene moves from long ago into the viewer’s own time.",
+  "whom.i2": "What followed for artists? Tap one. Then tap the check mark.",
+  "whom.i2.why": "The council gave aims. How it was done was left to artists and those who paid.",
+  "whom.i3": "What do scholars say? Tap one. Then tap the check mark.",
+  "whom.i3.why": "Some see Matthew in the boy who counts the coins. It is still argued about.",
+  "whom.i4": "What was the quarrel about? Tap one. Then tap the check mark.",
+  "whom.i4.why": "To the painter Matthew was a man of the people. Others wanted more dignity.",
+  "whom.i5": "What kind of pearl? Tap one. Then tap the check mark.",
+  "whom.i5.why": "That is the usual account; some scholars name other roots. The word was long used to make fun of the style.",
+  "whom.i6": "Who made it? Tap one. Then tap the check mark.",
+  "whom.i6.why": "One name stands on it, and a large workshop did the work.",
+  "whom.i7": "How certain is that? Tap one. Then tap the check mark.",
+  "whom.i7.why": "It was told at the time to mock the pope. How much of the bronze came from there is not clear.",
+  "whom.i8": "What was it for? Tap one. Then tap the check mark.",
+  "whom.i8.why": "Mirrors were costly. Whoever walked through saw the king’s glory and himself in it.",
+  "whom.i9": "What does one see at a museum, and what must one be told? Tap one. Then tap the check mark.",
+  "whom.i9.why": "The picture gives him dignity. The law gave him none.",
+  "whom.i10": "What did Pareja do as a free man? Tap one. Then tap the check mark.",
+  "whom.i10.why": "In 1661 he painted The Calling of Saint Matthew and put himself in it. It hangs in Madrid.",
+  "whom.i11": "What may he be saying with it? Tap one. Then tap the check mark.",
+  "whom.i11.why": "His name stands on the sheet, so it marks him as the painter. For a man who had been owned, that is a strong sign.",
+  "whom.i12": "What came of it? Tap one. Then tap the check mark.",
+  "whom.i12.why": "They mixed European models with their own birds, plants and gold. The Spanish had conquered the land by force.",
+  "whom.i13": "What does that show? Tap one. Then tap the check mark.",
+  "whom.i13.why": "Many painters in Europe worked from prints as well.",
+  "whom.i14": "Who bought paintings there? Tap one. Then tap the check mark.",
+  "whom.i14.why": "That is one reason for the small, quiet pictures of rooms, fruit and faces.",
+  "whom.i15": "Which work of the same age speaks against it? Tap one. Then tap the check mark.",
+  "whom.i15.why": "The age had both. It depended on who paid and for which room.",
+  "whom.i16": "What should one ask first? Tap one. Then tap the check mark.",
+  "whom.i16.why": "One asks for the aim before one guesses.",
+  "whom.i17": "Whose arms? Tap one. Then tap the check mark.",
+  "whom.i17.why": "He spoke of “the maternal arms of Mother Church.” The building itself is to welcome people.",
+  "whom.i18": "What is the picture meant to do? Tap one. Then tap the check mark.",
+  "whom.i18.why": "It stood in for the king when he was not in the room.",
+  "whom.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "whom.i19.why": "Leonardo and others worked with soft shadow. Caravaggio let the dark swallow the room.",
+  "whom.i20": "What is wrong with “because”? Tap one. Then tap the check mark.",
+  "whom.i20.why": "Many are wild and paint nothing. His skill came from years of work.",
+  "whom.i21": "What is it meant to do? Tap one. Then tap the check mark.",
+  "whom.i21.why": "One looks up, and the roof seems to be gone.",
+  "whom.i22": "What is wrong with that? Tap one. Then tap the check mark.",
+  "whom.i22.why": "One can ask both: what was it for, and how well is it made?",
+  "whom.i23": "What will probably differ? Tap one. Then tap the check mark.",
+  "whom.i23.why": "Money and wishes decide much before the first stroke.",
+  "whom.i24": "What does that tell you? Tap one. Then tap the check mark.",
+  "whom.i24.why": "Workshops were usual. Apprentices painted clothes, skies or whole pictures.",
+  "whom.i25": "What follows for a painting in church? Tap one. Then tap the check mark.",
+  "whom.i25.why": "We see thousands of pictures. For them it was something rare.",
+  "whom.i26": "What was a picture then? Tap one. Then tap the check mark.",
+  "whom.i26.why": "With each altar painting one also said: we hold on to pictures.",
+  "whom.i27": "What do you say? Tap one. Then tap the check mark.",
+  "whom.i27.why": "A claim about an aim needs a source. What one can see is what the dark does.",
+  "whom.i28": "What belongs on the label too? Tap one. Then tap the check mark.",
+  "whom.i28.why": "A work can be splendid and have a cruel story in it.",
+  "whom.i29": "How did he mean it? Tap one. Then tap the check mark.",
+  "whom.i29.why": "It was a word of blame. Only later did it become the name of a period.",
+  "whom.i30": "What does that show? Tap one. Then tap the check mark.",
+  "whom.i30.why": "The artist can plan an effect. Each viewer brings something along."
+ },
+ "tasks": [
+  {
+   "id": "by-which-means",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "l": "light: one strong light, and deep dark around it",
+     "m": "movement: an action caught at its height",
+     "r": "space: the work reaches into the viewer’s own room"
+    },
+    "items": [
+     {
+      "t": "A tavern, nearly black. Through one gap falls a beam onto the hand that points.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "An old woman reads. The candle shows her face and the page, and the rest is night.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Three card players in a cellar. Only the cheat’s fingers are bright.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A bowl of pears before a black wall, lit from the left as if on a stage.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The door opens by a crack. A stripe lies across the floor and over one sleeping face.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The monk’s robe melts into the dark. His forehead is as bright as paper.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A smith at work. All faces around him are lit by the iron alone.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The letter is the brightest thing in the painting. She herself stands in the shadow.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hidden behind the pillar is a window. The figure seems to shine by itself.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A boy blows on an ember. His cheeks are gold, and the wall behind him is lost.",
+      "g": "l",
+      "e": {
+       "m": "means-as-m",
+       "r": "means-as-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The jug has left the table and has not reached the floor.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The rider’s horse rears, and his cloak stands sideways in the air.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He turns his head as if someone had just called him, his lips open.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The slingshot is stretched, the lips are pressed together, the whole body is turning.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A ship tilts at the top of a wave. Every rope is pulled tight.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Seven dancers in a ring, and one is losing hold of the hand next to him.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The runner’s foot has just left the ground, and both sandals are untied.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A dog snaps at a sausage. The cook grabs at it, a chair falls.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The angel lands so fast that the pages of the book are blowing over.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A scale tips. One bowl shoots up, and the coins are already in the air.",
+      "g": "m",
+      "e": {
+       "l": "means-as-l",
+       "r": "means-as-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "On the ceiling the painted house goes on, and clouds seem to come down into the church.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Two rows of columns curve around the square like arms around those who arrive.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A painted boy climbs out over the frame, one foot on the real wall.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Mirrors opposite the windows: whoever walks through the hall is a part of the show.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The table in the picture is open on our side, and one stool is free.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The marble family sits in boxes to the left and right, as if they were watching with us.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "His elbow and the basket stick out so far that one wants to catch the fruit.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The staircase swings toward the street and spreads out until one is standing on it.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A huge canopy of bronze marks the spot, and all steps in the church lead toward it.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The painted guard looks at whoever comes in and holds a finger to his lips.",
+      "g": "r",
+      "e": {
+       "l": "means-as-l",
+       "m": "means-as-m"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-wanted-what",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whom",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rome, 1599: a chapel in a church. Caravaggio paints how Matthew, a tax collector, is called. He gives the men at the table clothes of his own time.",
+      "a": "“This could happen to me, today.”",
+      "no": {
+       "“The painter knew no other clothes.”": "whom-taste",
+       "“Christ lived in Rome in 1599.”": "whom-over"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "From 1545 to 1563 leaders of the Catholic Church met in Trent. They wanted pictures that teach clearly and touch the heart.",
+      "a": "orders for works that move people",
+      "no": {
+       "an exact plan for each painting": "whom-over",
+       "nothing, since artists paint as they like": "whom-taste"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The Calling of Saint Matthew: a bearded man at the table points. At himself, or at the boy beside him?",
+      "a": "most take the bearded man for Matthew",
+      "no": {
+       "it has been proved that it is the boy": "whom-over",
+       "it makes no difference to anybody": "whom-taste"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An early writer tells that a first painting of Matthew by Caravaggio was refused. The saint looked like a simple man with bare, dirty legs.",
+      "a": "how a saint may look",
+      "no": {
+       "if the painter could paint feet": "whom-taste",
+       "the price of the canvas alone": "whom-over"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The word “baroque” probably comes from a Portuguese word for a pearl.",
+      "a": "one that is not quite round",
+      "no": {
+       "the largest and most costly": "whom-over",
+       "one that is as round as a ball": "whom-taste"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the church of St. Peter stands a canopy of bronze, almost 95 feet high. A pope had ordered it.",
+      "a": "Bernini, with Borromini and many others",
+      "no": {
+       "Bernini, all alone, with his own hands": "whom-taste",
+       "nobody knows a single name today": "whom-over"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The bronze for the canopy was stolen from the Pantheon.”",
+      "a": "it is an old story, and disputed",
+      "no": {
+       "it is proved beyond any doubt": "whom-over",
+       "it does not matter where metal comes from": "whom-taste"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Versailles, 1678 to 1684: a hall about 240 feet long, with 17 windows and 17 arches full of mirrors. The ceiling shows the deeds of Louis XIV.",
+      "a": "to show guests the king’s power",
+      "no": {
+       "to give the king light for reading": "whom-taste",
+       "to prove that he won every war": "whom-over"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Juan de Pareja worked in the workshop of the painter Velázquez. He was enslaved by him. In 1650 Velázquez painted his portrait.",
+      "a": "a proud man, whom the painter owned",
+      "no": {
+       "a servant who had freely chosen the job": "whom-over",
+       "a model whose name is not known": "whom-taste"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In November 1650 Velázquez signed a paper: Juan de Pareja was to be free, but only after some more years.",
+      "a": "he painted pictures of his own",
+      "no": {
+       "he gave up painting": "whom-over",
+       "he became famous only as a model": "whom-taste"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pareja paints himself at the edge of his Calling of Saint Matthew, with a sheet of paper in his hand.",
+      "a": "“I am the painter of this.”",
+      "no": {
+       "“I could not find any other model.”": "whom-taste",
+       "“I alone invented this story.”": "whom-over"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In Cusco, in the Andes, Spaniards had set up a guild of painters. In 1688 Indigenous and mestizo painters left it.",
+      "a": "workshops with a style of their own",
+      "no": {
+       "the end of painting in Cusco": "whom-over",
+       "exact copies of Spanish pictures": "whom-taste"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Diego Quispe Tito, a painter from the Andes, used prints from Europe as models. His pictures are full of bright birds.",
+      "a": "he took a model and made it his own",
+      "no": {
+       "he could not think of anything himself": "whom-taste",
+       "Europe learned painting from him": "whom-over"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In the Netherlands Protestant churches ordered hardly any pictures.",
+      "a": "citizens, for their own rooms",
+      "no": {
+       "nobody, so painters gave up": "whom-over",
+       "those who loved art more than money": "whom-taste"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Baroque is loud and full of gold.”",
+      "a": "a small Dutch painting of a quiet room",
+      "no": {
+       "the hall of mirrors in Versailles": "whom-taste",
+       "a church ceiling full of angels": "whom-over"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A painter lights the face of a queen and leaves her hands in the dark. She had ordered the picture.",
+      "a": "what she wanted people to see",
+      "no": {
+       "whether the painter could draw hands": "whom-taste",
+       "which secret crime she is hiding": "whom-over"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The square before St. Peter’s: columns in curved rows, four deep. Bernini compared them with arms.",
+      "a": "the arms of the Church, like a mother’s",
+      "no": {
+       "his own arms, as a signature": "whom-taste",
+       "the arms of a giant buried there": "whom-over"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Louis XIV had himself painted in a robe of fur and silk, with a high wig.",
+      "a": "make his high office visible",
+      "no": {
+       "show how he looked at breakfast": "whom-taste",
+       "prove that he ruled the whole world": "whom-over"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A guide says: “Caravaggio invented the use of light and shadow.”",
+      "a": "others used it earlier than he did",
+      "no": {
+       "light and shadow do not occur in his work": "whom-over",
+       "nobody can invent something in art": "whom-taste"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Caravaggio was often in trouble with the law. A movie shows him as “a genius because he was wild.”",
+      "a": "one does not explain the other",
+      "no": {
+       "geniuses are never in trouble": "whom-over",
+       "wild people cannot paint": "whom-taste"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A church in Rome, about 1675. On the ceiling painted figures and plaster ones flow into each other.",
+      "a": "open heaven above the viewer",
+      "no": {
+       "hide cracks in the old ceiling": "whom-taste",
+       "prove that heaven is made of plaster": "whom-over"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Baroque art was propaganda, so it is not real art.”",
+      "a": "a work can serve an aim and be great",
+      "no": {
+       "works of that age had no aim": "whom-over",
+       "whatever is beautiful has no aim": "whom-taste"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two chapels of the same year. One is for a rich family, the other for sailors who had collected coins.",
+      "a": "the size and the materials",
+      "no": {
+       "the year in which they were built": "whom-over",
+       "only how gifted the painters were": "whom-taste"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum label says: “Workshop of the master.”",
+      "a": "helpers painted some or all of it",
+      "no": {
+       "the master is not known to anyone": "whom-over",
+       "the picture is a bad one": "whom-taste"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A viewer in 1600 could hardly ever see a colored picture at home.",
+      "a": "it struck people more than it strikes us",
+      "no": {
+       "people then were easier to fool": "whom-over",
+       "they did not look at it closely": "whom-taste"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Protestants had removed pictures from many churches. The Catholic Church ordered more.",
+      "a": "a stand in a great dispute",
+      "no": {
+       "a mere decoration for a bare wall": "whom-taste",
+       "a proof of who was right": "whom-over"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“With his dark backgrounds Caravaggio only wanted to save paint.”",
+      "a": "nothing shows that",
+      "no": {
+       "that is certain, for paint was expensive": "whom-over",
+       "painters never think of money": "whom-taste"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A silver altar in Spain, 1700. The silver came from mines in the Andes, where Indigenous people were forced to work.",
+      "a": "where the silver came from, and at what price",
+      "no": {
+       "only the name of the silversmith": "whom-taste",
+       "that every visitor bears the blame": "whom-over"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A critic wrote in the 1700s that a building was “baroque.”",
+      "a": "odd and overdone",
+      "no": {
+       "modern and very fine": "whom-over",
+       "made by a Portuguese": "whom-taste"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two people before the same altar. One is moved to tears, the other finds it too much.",
+      "a": "meant is one thing, and felt another",
+      "no": {
+       "one of them has no feeling for art": "whom-taste",
+       "the work has failed in its aim": "whom-over"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-baroque",
+   "can": "stage",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody finds a key",
+      "c": "all stand in a row, in even light"
+     },
+     {
+      "s": "a cook tastes the soup",
+      "c": "she stands in the middle, very calm"
+     },
+     {
+      "s": "two friends make up",
+      "c": "they sit on a bench and look straight ahead"
+     },
+     {
+      "s": "a teacher announces a day off",
+      "c": "the class sits in straight rows"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a calm scene: {s}; {c}",
+   "ask": "sketch it calmly first, with stick figures | light: from where does one strong light come, and what does it hit? shade all the rest | movement: choose the moment just before or just after; turn bodies, let something fall | space: let one thing reach over the frame, or leave a place free for the viewer | write below it: for whom is the picture, and what is that person to feel? | hold both sketches side by side: what has been gained, what lost?",
+   "watch": [
+    {
+     "see": "everything in your sketch is dark",
+     "means": "then the light has nothing to pick out",
+     "next": "leave one spot quite white"
+    },
+    {
+     "see": "all the figures shout",
+     "means": "if all are loud, nobody is",
+     "next": "let one stay still"
+    },
+    {
+     "see": "the calm sketch pleases you more",
+     "means": "that is a judgment one can defend",
+     "next": "write a reason"
+    }
+   ],
+   "safety": "pencil on paper; no candle, lamp or fire is needed to try out light"
+  },
+  {
+   "id": "test-what-the-guide-says",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "The Calling of Saint Matthew by Caravaggio, 1599 to 1600, in a church in Rome",
+      "c": "“The man with the beard is Matthew, that is certain, and the light shows that God loves poor people best.”",
+      "k": "most take the bearded man for Matthew, others the boy with the coins; the men are not poor, they count tax money; the light follows the pointing hand"
+     },
+     {
+      "w": "the Hall of Mirrors in Versailles, 1678 to 1684",
+      "c": "“The king simply liked mirrors.”",
+      "k": "mirrors were a costly new product, and the ceiling praises the king; the hall was to impress guests; whether he liked mirrors as well we do not know from this"
+     },
+     {
+      "w": "Juan de Pareja, painted by Velázquez in 1650",
+      "c": "“A portrait of the painter’s assistant and friend.”",
+      "k": "Pareja was enslaved by Velázquez; “assistant” hides it, and “friend” is a guess; he was freed by a paper of November 1650, with some years still to serve, and became a painter"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a work that museums or their websites show: {w} | a guide says: {c}",
+   "ask": "if you can, look at a picture of it on the website of a museum or in a book; if not, work with the words | what does one see? write four things without judging | what in the guide’s sentence can be seen, what has to be known, and what is guessed? | compare: {k} | write a better sentence for the guide, with “probably” or “it is disputed” where it belongs | who is not named in it? painters’ helpers, those who paid, those who had to work",
+   "watch": [
+    {
+     "see": "you wrote “beautiful” or “dramatic” first",
+     "means": "that is a judgment",
+     "next": "write what in the picture leads you to it"
+    },
+    {
+     "see": "you took the guide’s word because guides know",
+     "means": "often they do, and still they simplify",
+     "next": "ask: how do we know that?"
+    },
+    {
+     "see": "you are angry about what the word “assistant” hides",
+     "means": "that is a good reason to write better labels",
+     "next": "write one that says it in plain words"
+    }
+   ],
+   "safety": "some art of this time shows violence or naked bodies; you need none of it for this card; close a picture that you do not want to see"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "title": "Factor of safety",
+ "intro": "You are learning how much reserve a thing has before it fails. You find that number and judge if it is large enough.",
+ "errors": {
+  "turns-it-round": {
+   "means": "You may have divided the load by the strength.",
+   "next": "Put the strength on top. A safe thing has a factor above 1."
+  },
+  "subtracts": {
+   "means": "You may have taken the difference of the two numbers.",
+   "next": "A factor says how many times. Divide."
+  },
+  "uses-up-the-reserve": {
+   "means": "You may be allowing the full strength as the load.",
+   "next": "Ask what is left for surprises."
+  },
+  "more-is-always-better": {
+   "means": "You may think the largest factor is always the best one.",
+   "next": "Ask what the extra weight and cost do."
+  },
+  "a-high-number-cannot-fail": {
+   "means": "You may be trusting the number alone.",
+   "next": "Ask when the part was last inspected, and what has changed."
+  },
+  "forgets-the-weakest": {
+   "means": "You may have taken the strongest part, or an average.",
+   "next": "Ask which part has the smallest factor."
+  },
+  "tell-as-up": {
+   "means": "Any news about a part can sound like a new danger.",
+   "next": "Ask if we know more now, or less."
+  },
+  "tell-as-down": {
+   "means": "A change can sound harmless when it makes a part no weaker.",
+   "next": "Ask what would happen if the part failed."
+  },
+  "tell-as-no-matter": {
+   "means": "A fact with no number in it can seem unimportant.",
+   "next": "Ask if it could change the load, the harm or what you know."
+  }
+ },
+ "tasks": {
+  "strength-over-load": {
+   "title": "Strength over load",
+   "about": "This checks that you can find a factor of safety, an allowed load and a needed strength."
+  },
+  "larger-or-smaller": {
+   "title": "Larger or smaller?",
+   "about": "This checks that you can tell what calls for a larger or a smaller factor."
+  },
+  "paper-bridge-reserve": {
+   "title": "Paper bridge reserve",
+   "materials": "Thin card or paper, scissors with blunt tips, a ruler, two equal low stacks of books, up to 30 equal coins and a table.",
+   "setup": "Build three equal bridges: {b}.\nLay one across a 12 cm gap between the stacks, on the table.\nThe job: it has to carry {n} coins.",
+   "say": "1. Put coins on the middle, one at a time, until it touches the table or slips through. Count them.\n2. Test the other two the same way.\n3. The smallest of the three counts is the strength.\n4. Factor = strength ÷ {n}. Is it at least 3?\n5. If not, change one thing and test again.\n6. Compare:\n{a}",
+   "watch": [
+    {
+     "see": "If your three results differ a lot:",
+     "means": "Building by hand is uneven.",
+     "next": "Take the smallest, and say how far apart they were."
+    },
+    {
+     "see": "If you count the best bridge:",
+     "means": "The next one may be a weak one.",
+     "next": "Ask which number you would trust with a real load."
+    },
+    {
+     "see": "If you divide the job by the strength:",
+     "means": "A good bridge then comes out below 1.",
+     "next": "Put the strength on top."
+    }
+   ],
+   "safety": "Use only paper and coins, a few centimeters above the table. No sticks and no heavy things. Nobody leans or stands on anything. Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.",
+   "values": {
+    "the three numbers differ: that is why the smallest one counts": "The three numbers differ, and that is why the smallest one counts.",
+    "it holds until a fold gives way, often all at once": "It holds until a fold gives way, often all at once.",
+    "it sags early; the factor may be below 3, so change the shape, not only the width": "It sags early. The factor may be below 3, so change the shape, not only the width.",
+    "strong for its weight; the coins need a strip of card to lie on": "It is strong for its weight. The coins need a strip of card to lie on.",
+    "if the books slide, the plan was wrong, not the card": "If the books slide, the plan was wrong, not the card.",
+    "strips of card, 4 cm by 20 cm, with 1 cm folded up along both long sides": "Strips of card, 4 cm by 20 cm, with 1 cm folded up along both long sides",
+    "sheets of paper, 20 cm long, folded in zigzag with folds 1 cm high": "Sheets of paper, 20 cm long, folded in zigzag with folds 1 cm high",
+    "flat strips of card, 6 cm by 20 cm": "Flat strips of card, 6 cm by 20 cm",
+    "paper tubes, rolled from half a sheet and taped, 3 cm wide, two side by side": "Paper tubes, rolled from half a sheet and taped, 3 cm wide, two side by side",
+    "strips of card, 4 cm by 20 cm, bent into a flat arch between the books, which hold its feet": "Strips of card, 4 cm by 20 cm, bent into a flat arch between the books, which hold its feet"
+   }
+  },
+  "is-the-reserve-enough": {
+   "title": "Is the reserve enough?",
+   "materials": "Paper and pencil.",
+   "setup": "Read this plan:\n{p}.",
+   "say": "1. Work out the factor of safety, or say what is missing.\n2. Name two things that nobody knows exactly here.\n3. Is the factor large enough? Give your reason.\n4. Compare:\n{a}.\n5. Write one rule for the people who use it.",
+   "watch": [
+    {
+     "see": "If you look at the number only:",
+     "means": "A factor of 3 can be plenty or too little.",
+     "next": "Ask who gets hurt if it fails."
+    },
+    {
+     "see": "If your answer uses up the reserve:",
+     "means": "The reserve is there for surprises.",
+     "next": "Keep to the planned load."
+    },
+    {
+     "see": "If you want to try out a real swing, shelf or hook:",
+     "means": "It could fall on somebody.",
+     "next": "Leave that test to trained people."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "a swing for a park: chains fail at 9,000 N together, planned load 1,000 N": "A swing for a park: chains fail at 9,000 N together, planned load 1,000 N",
+    "a rope for a drying line: breaks at 600 N, wet clothes 200 N": "A rope for a drying line: breaks at 600 N, wet clothes 200 N",
+    "a lamp of 50 N above a stage, on a hook for 100 N": "A lamp of 50 N above a stage, on a hook for 100 N",
+    "a kite rod that must be light: fails at 45 N, largest pull 30 N, tested ten times": "A kite rod that must be light: fails at 45 N, largest pull 30 N, tested ten times",
+    "a stage of last year, factor 4, now with a band and three times the load": "A stage of last year, factor 4, now with a band and three times the load",
+    "strength and load are missing; “very strong” is no number": "Strength and load are missing. “Very strong” is no number"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i1.why": "6,000 ÷ 1,500 = 4: it holds four times the load.",
+  "num.i2": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i2.why": "900 ÷ 300 = 3: it holds three times the load.",
+  "num.i3": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i3.why": "500 ÷ 400 = 1.25, which leaves little reserve.",
+  "num.i4": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i4.why": "2,000 ÷ 2,500 = 0.8: below 1, so it would break.",
+  "num.i5": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i5.why": "24,000 ÷ 3 = 8,000 N, and the rest is reserve.",
+  "num.i6": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i6.why": "10,000 ÷ 5 = 2,000 N, and the rest is reserve.",
+  "num.i7": "What load is allowed? Tap one. Then tap the check mark.",
+  "num.i7.why": "7,500 ÷ 2.5 = 3,000 N, and the rest is reserve.",
+  "num.i8": "How strong must its chains be, together? Tap one. Then tap the check mark.",
+  "num.i8.why": "1,200 × 6 = 7,200 N is the strength needed.",
+  "num.i9": "At which load may it fail at the earliest? Tap one. Then tap the check mark.",
+  "num.i9.why": "400 × 2 = 800 kg is the strength needed.",
+  "num.i10": "Which load must it stand? Tap one. Then tap the check mark.",
+  "num.i10.why": "80,000 × 1.5 = 120,000 N is the strength needed.",
+  "num.i11": "How much load must it hold beside its own weight? Tap one. Then tap the check mark.",
+  "num.i11.why": "3,000 × 4 = 12,000 N, beside the scaffold’s own weight.",
+  "num.i12": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i12.why": "8 ÷ 2 = 4 is left, and the sign must still be kept.",
+  "num.i13": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i13.why": "Two thirds of the strength stay, so the factor is 2.",
+  "num.i14": "What factor is left? Tap one. Then tap the check mark.",
+  "num.i14.why": "2.4 ÷ 1.5 = 1.6 is left.",
+  "num.i15": "What is the factor of the crane? Tap one. Then tap the check mark.",
+  "num.i15.why": "The weakest part fails first, and its factor is 3.",
+  "num.i16": "The part with 6 is made twice as strong. What is the crane’s factor now? Tap one. Then tap the check mark.",
+  "num.i16.why": "The weakest part still has a factor of 3.",
+  "num.i17": "What factor do they have together? Tap one. Then tap the check mark.",
+  "num.i17.why": "Twice the strength for the same load gives 2 × 2 = 4.",
+  "num.i18": "Which number is the careful one for the plan? Tap one. Then tap the check mark.",
+  "num.i18.why": "The next piece may be as weak as the weakest one.",
+  "num.i19": "What does that mean? Tap one. Then tap the check mark.",
+  "num.i19.why": "The smallest surprise can break it.",
+  "num.i20": "What happens? Tap one. Then tap the check mark.",
+  "num.i20.why": "In the air, each extra kilogram has to be lifted.",
+  "num.i21": "How can that be safe? Tap one. Then tap the check mark.",
+  "num.i21.why": "Where less is unknown, less reserve is needed.",
+  "num.i22": "How many may get in? Tap one. Then tap the check mark.",
+  "num.i22.why": "The reserve is for surprises, not for more people.",
+  "num.i23": "Which one gets the larger factor? Tap one. Then tap the check mark.",
+  "num.i23.why": "Steel bends first and warns, but glass does not.",
+  "num.i24": "What does the engineer do? Tap one. Then tap the check mark.",
+  "num.i24.why": "Few tests leave much unknown.",
+  "num.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "num.i25.why": "A reserve gets smaller with time, so someone must look.",
+  "num.i26": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i26.why": "60 ÷ 12 = 5: it holds five times the load.",
+  "num.i27": "What may hang on it? Tap one. Then tap the check mark.",
+  "num.i27.why": "45 ÷ 9 = 5 N may hang on it.",
+  "num.i28": "What is it in truth? Tap one. Then tap the check mark.",
+  "num.i28.why": "The true load is 500 N larger, and 1,500 ÷ 1,000 = 1.5.",
+  "num.i29": "What is its factor of safety? Tap one. Then tap the check mark.",
+  "num.i29.why": "Its own weight is a load too: 24,000 ÷ 8,000 = 3.",
+  "num.i30": "Is it still 2? Tap one. Then tap the check mark.",
+  "num.i30.why": "Rust and heavier trucks can change it over 30 years.",
+  "fos": "Which way does this push the factor that an engineer chooses? Tap one. Then tap the check mark.",
+  "fos.u": "the harm is greater, or less is known",
+  "fos.d": "more is known, or weight counts and it is watched closely",
+  "fos.n": "neither load, strength nor harm changes",
+  "fos.r1": "People could be hurt, so the harm is large.",
+  "fos.r2": "The load is unknown, so more reserve is needed.",
+  "fos.r3": "The strength differs from piece to piece.",
+  "fos.r4": "It gives no warning before it fails.",
+  "fos.r5": "Rust can grow where nobody sees it.",
+  "fos.r6": "Two tests show little about the other pieces.",
+  "fos.r7": "No second part takes over if this one fails.",
+  "fos.r8": "The load may be larger than the plan says.",
+  "fos.r9": "Wear and rust have a long time to work.",
+  "fos.r10": "A jerk can load it far more than a slow pull.",
+  "fos.r11": "Each piece has already shown that it holds the full load.",
+  "fos.r12": "The load is known at every moment.",
+  "fos.r13": "Faults can be found before they grow.",
+  "fos.r14": "Weight counts here, and the loads are known.",
+  "fos.r15": "A second part limits the harm of one failure.",
+  "fos.r16": "The load cannot get larger than the limit.",
+  "fos.r17": "Nobody is near, so no person can be hurt.",
+  "fos.r18": "The strength of each batch is known.",
+  "fos.r19": "Many years of measuring leave little unknown.",
+  "fos.r20": "It warns people long before it breaks.",
+  "fos.r21": "Paint color changes neither load nor strength.",
+  "fos.r22": "The plan and its numbers are the same.",
+  "fos.r23": "A new name changes neither load nor strength.",
+  "fos.r24": "A list number is only a label.",
+  "fos.r25": "The day of a meeting changes neither load nor strength.",
+  "fos.r26": "The color of a price tag says nothing about strength.",
+  "fos.r27": "The part itself stays just as it was.",
+  "fos.r28": "The size is the same in both units.",
+  "fos.r29": "Extra pages add no strength to the part.",
+  "fos.r30": "A photo changes neither load nor strength."
+ },
+ "words": {
+  "It holds, with nothing in reserve": "It holds, with no reserve",
+  "It gets too heavy to fly well": "It is too heavy to fly well",
+  "Loads are known, and it is inspected often": "Loads are known, checks are frequent",
+  "Rust and wear eat up the reserve": "Rust and wear eat the reserve",
+  "Take a larger factor, and test more": "Use a larger factor, test more",
+  "It is as safe as a part can be": "It is as safe as any part can be",
+  "Nothing, 4 is a very high number": "Nothing, for 4 is a very high number",
+  "Yes, a factor never changes": "Yes, a factor never changes at all",
+  "both the same, for they are as strong": "both the same, for they are equally strong"
+ }
+}

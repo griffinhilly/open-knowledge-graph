@@ -1,0 +1,178 @@
+{
+ "title": "How setting shapes a story",
+ "intro": "You are learning how the place and time of a story open some ways for its people and close others.",
+ "errors": {
+  "way-as-o": {
+   "means": "You chose “opens a way” where it does not fit. Somebody acts here, and that can look like a chance.",
+   "next": "Ask whether the place helped, or whether they had to do it because something else was shut."
+  },
+  "way-as-c": {
+   "means": "You chose “closes a way” where it does not fit. The place may sound hard or narrow.",
+   "next": "Name the thing they can no longer do. If you find none, no way is closed."
+  },
+  "way-as-n": {
+   "means": "You chose “changes nothing” where it does not fit. The place may be mentioned only in passing.",
+   "next": "Take it out. Does the plot still work the same way?"
+  },
+  "follow-ignores": {
+   "means": "You picked something that this setting does not allow. It may be the usual thing in your own time and place.",
+   "next": "Read the rule of the place again. Is this still possible?"
+  },
+  "follow-loose": {
+   "means": "You picked something that could happen here or anywhere. It does not come from the setting.",
+   "next": "Ask: does the place make this more likely than elsewhere?"
+  }
+ },
+ "tasks": {
+  "opens-or-closes": {
+   "title": "Opens or closes?",
+   "about": "This checks that you can say whether a place or time opens a way, closes one or changes nothing."
+  },
+  "what-follows-from-it": {
+   "title": "What follows?",
+   "about": "This checks that you can work out what follows from a rule or fact of the setting."
+  },
+  "who-forgot-the-place": {
+   "title": "Who forgot the place?",
+   "materials": "paper and pencil",
+   "setup": "In this story, the writer has forgotten the setting:\n“{s}”",
+   "say": "Underline each thing that this place or time does not allow.\nThen compare: {k}.\nDo not just cut it. What does the setting offer instead?\nThink it through: {n}\nWrite the story again in five sentences, so that the place now drives it.",
+   "watch": [
+    {
+     "see": "If you mend every mistake by adding an exception:",
+     "means": "Then the setting carries nothing.",
+     "next": "Let the problem stand and see what the people do."
+    },
+    {
+     "see": "If your version has a step that could only happen there:",
+     "means": "That is what a setting can do for a plot.",
+     "next": "Underline it."
+    },
+    {
+     "see": "If you are not sure whether a thing existed then:",
+     "means": "Good writers look that up.",
+     "next": "Write it down as a question and check it in an encyclopedia."
+    }
+   ]
+  },
+  "a-place-for-this-plot": {
+   "title": "A place for this plot",
+   "materials": "paper and pencil",
+   "setup": "The plot:\n“{p}”",
+   "say": "Find three settings in which this has to happen almost by itself. Make one from long ago and one invented.\nFor each, say which way the place closes and which one it opens.\nAsk of each: {q}\nChoose the one that surprises you most, and write the scene in 120 words.\nLast test: move the scene to your own kitchen. What falls apart?",
+   "watch": [
+    {
+     "see": "If all three places are lonely islands or stuck elevators:",
+     "means": "Shutting people in works, but there are other ways.",
+     "next": "Use a rule or a custom instead of a wall."
+    },
+    {
+     "see": "If the scene works in your kitchen just as well:",
+     "means": "Then the setting is still only a picture.",
+     "next": "Let the place take one thing away from your character."
+    },
+    {
+     "see": "If the place helps one person and hinders the other:",
+     "means": "That gives you a conflict for free.",
+     "next": "Show both in the same sentence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "What does the place or the time do for the people here? Tap one. Then tap the check mark.",
+  "way.w1": "On any other day she would be known at once.",
+  "way.w2": "Only this odd attic leads from one house into the other.",
+  "way.w3": "In a village where nobody ever arrives she would be asked.",
+  "way.w4": "The ice is their bridge.",
+  "way.w5": "What is forbidden elsewhere is asked for here.",
+  "way.w6": "Anywhere else he would have walked on.",
+  "way.w7": "The season lets him in.",
+  "way.w8": "Another town would lock the door at six.",
+  "way.w9": "Without the tunnel there is no trick.",
+  "way.w10": "The dark brings them out of their homes.",
+  "way.w11": "On an open road somebody would fetch it.",
+  "way.w12": "The rule of the ship takes away his voice.",
+  "way.w13": "On Earth nobody counts breaths.",
+  "way.w14": "The slow post has cost him the chance.",
+  "way.w15": "Here a name does not lead to one person.",
+  "way.w16": "A wood would have taken her in.",
+  "way.w17": "The custom keeps her out of the room.",
+  "way.w18": "Elsewhere she would drink at the next house.",
+  "way.w19": "So many ears take away every secret talk.",
+  "way.w20": "The light shuts the plan down.",
+  "way.w21": "He would say no in a blue bakery too.",
+  "way.w22": "On a Friday the same marble would be left.",
+  "way.w23": "The birds are pretty. The price stays.",
+  "way.w24": "A square table gives her the same nine moves.",
+  "way.w25": "The stripes have no part in it.",
+  "way.w26": "Bricks do not make her kinder.",
+  "way.w27": "It would be just as hard to hear without lanterns.",
+  "way.w28": "He decides it, and the lemon does not.",
+  "way.w29": "The place is new, and the quarrel has moved in with them.",
+  "way.w30": "The stones neither help nor hinder her.",
+  "way.o": "It opens a way they would not have elsewhere.",
+  "way.c": "It closes a way they would have elsewhere.",
+  "way.n": "It changes nothing in what they can do.",
+  "follow.i1": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i1.why": "The boat has just left, so somebody must read to him.",
+  "follow.i2": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i2.why": "The rule and her secret cannot both hold.",
+  "follow.i3": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i3.why": "Work in the field needs light.",
+  "follow.i4": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i4.why": "Few homes had a telephone then.",
+  "follow.i5": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i5.why": "The valley itself would pass them on.",
+  "follow.i6": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i6.why": "Being born first is worth nothing here.",
+  "follow.i7": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i7.why": "There is no outside to go to.",
+  "follow.i8": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i8.why": "Without a signal everybody guesses.",
+  "follow.i9": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i9.why": "More melting means more water below.",
+  "follow.i10": "What does the writer have to explain? Tap one. Then tap the check mark.",
+  "follow.i10.why": "In this setting help is near, so something must shut it out.",
+  "follow.i11": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i11.why": "The rule closes one way, and they open another.",
+  "follow.i12": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i12.why": "He needs somebody whose wish fits his own.",
+  "follow.i13": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i13.why": "The rule turns a stranger into a goal.",
+  "follow.i14": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i14.why": "They cannot leave, and the work must be shared.",
+  "follow.i15": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i15.why": "Whoever wants to hide the spot covers it.",
+  "follow.i16": "What is wrong here? Tap one. Then tap the check mark.",
+  "follow.i16.why": "A knight would go by the sun or by church bells.",
+  "follow.i17": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i17.why": "Whoever translates sits in the middle of everything.",
+  "follow.i18": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i18.why": "The maze makes a map, or a guide, worth a lot.",
+  "follow.i19": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i19.why": "Waiting together is what this place offers.",
+  "follow.i20": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i20.why": "The custom gives everybody of fifteen a question.",
+  "follow.i21": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i21.why": "The broken bridge gives the plot its task.",
+  "follow.i22": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i22.why": "A tortoise and a tiger make two different stories.",
+  "follow.i23": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i23.why": "The two missing days drive the plot. In real life nobody sets out with too little water.",
+  "follow.i24": "What follows from this setting? Tap one. Then tap the check mark.",
+  "follow.i24.why": "The habit of the town will give her away.",
+  "follow.i25": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i25.why": "On the bridge neither can do without the other.",
+  "follow.i26": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i26.why": "Letters crossed the snow on foot. The delay costs the writer no effort.",
+  "follow.i27": "Which setting helps most? Tap one. Then tap the check mark.",
+  "follow.i27.why": "Masks and strangers hide her.",
+  "follow.i28": "Which case shows that this is wrong? Tap one. Then tap the check mark.",
+  "follow.i28.why": "The storm gives both the same choices. They choose differently.",
+  "follow.i29": "What has to be rebuilt? Tap one. Then tap the check mark.",
+  "follow.i29.why": "The mistake needs something that can run away.",
+  "follow.i30": "What has to be rebuilt? Tap one. Then tap the check mark.",
+  "follow.i30.why": "The watching must stay. The roof can go."
+ }
+}

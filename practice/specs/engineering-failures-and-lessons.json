@@ -1,0 +1,903 @@
+{
+ "topic": "engineering-failures-and-lessons",
+ "learner": "self",
+ "understand": {
+  "chain": "a disaster is almost never one mistake; several small gaps line up: a weak part, a missed check, a warning that did not arrive",
+  "tacoma": "Tacoma Narrows Bridge, November 7, 1940: a slim, very flexible deck twisted itself apart in a wind of about 42 miles per hour; all people got off; since then models of long bridges are tested in wind tunnels",
+  "hyatt": "Hyatt Regency hotel, Kansas City, July 17, 1981: 114 people died; one long rod had been replaced by two shorter ones, which doubled the load on a connection that was already too weak",
+  "challenger": "Challenger, January 28, 1986: seven astronauts died; a seal in a rocket joint did not close in the cold; engineers had warned, and those who decided did not know of the first advice against the launch",
+  "silver": "Silver Bridge, West Virginia and Ohio, December 15, 1967: 46 people died; a crack in one steel bar, hidden inside a joint, had grown for 40 years",
+  "i35w": "I-35W bridge, Minneapolis, August 1, 2007: 13 people died and 145 were injured; steel plates at the joints had been designed too thin, and weight had been added",
+  "ariane": "Ariane 5, first flight, June 4, 1996: software taken over from an older rocket got a number too large for its place; the rocket broke up about 39 seconds after the start signal",
+  "respect": "each number stands for people; we tell causes as the official report has them, and we look for what changed after it"
+ },
+ "can": {
+  "case": {
+   "claim": "recognize",
+   "does": "matches a gap with the case and the lesson"
+  },
+  "layer": {
+   "claim": "recognize",
+   "does": "tells which layer of protection had a gap"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "draws the chain of a failure and says where it could have been cut"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "carries a lesson over to a new place"
+  }
+ },
+ "errors": {
+  "one-mistake-only": {
+   "looks": "names one single cause",
+   "suggests": "the reports name several gaps in a row",
+   "next": "what else had to go wrong?"
+  },
+  "blames-a-person": {
+   "looks": "looks for a guilty person",
+   "suggests": "the reports ask what allowed the mistake",
+   "next": "which check would have caught it?"
+  },
+  "mixes-up-the-cases": {
+   "looks": "takes a fact from another case",
+   "suggests": "the names are easy to confuse",
+   "next": "picture the place first: bridge, hotel or rocket?"
+  },
+  "thinks-it-is-solved": {
+   "looks": "believes that this cannot happen any more",
+   "suggests": "new designs bring new surprises",
+   "next": "what is new here that nobody has tested?"
+  },
+  "no-sign-no-danger": {
+   "looks": "takes “it has held so far” for proof",
+   "suggests": "cracks can grow where nobody sees them",
+   "next": "who has looked inside?"
+  },
+  "misses-the-lesson": {
+   "looks": "takes something true that changes nothing",
+   "suggests": "it is not what the case teaches",
+   "next": "what would you do differently next time?"
+  },
+  "tell-as-design": {
+   "looks": "puts it under design, wrongly",
+   "suggests": "the plan on paper was not the gap here",
+   "next": "was the drawing or the reckoning wrong?"
+  },
+  "tell-as-message": {
+   "looks": "puts it under the message, wrongly",
+   "suggests": "nobody had a warning to pass on here",
+   "next": "did somebody know, and did somebody else not hear?"
+  },
+  "tell-as-check": {
+   "looks": "puts it under looking after, wrongly",
+   "suggests": "the gap was there before anybody could inspect",
+   "next": "was it already in use, and did nobody look?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-it-teach",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "les",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tacoma Narrows Bridge, 1940. The deck was slim and flexible. The wind blew at about 42 miles per hour.",
+      "a": "How moving air shakes a long bridge",
+      "no": {
+       "How much a parked car adds to the load": "misses-the-lesson",
+       "How salt water eats steel": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tacoma Narrows Bridge, 1940. The deck was slim and flexible. The wind blew at about 42 miles per hour.",
+      "a": "They all got off the bridge",
+      "no": {
+       "Forty-six of them died": "mixes-up-the-cases",
+       "Nobody had been on it that day": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The Tacoma bridge had swayed since it was built. People even drove there for fun.",
+      "a": "A movement nobody could explain yet",
+      "no": {
+       "The number of people who came to see it": "misses-the-lesson",
+       "The age of the bridge": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Hyatt Regency, 1981. The plan had one long rod through two walkways. Two shorter rods were built instead.",
+      "a": "It doubled the load on one connection",
+      "no": {
+       "It made both rods too thin for the walkways": "misses-the-lesson",
+       "It made the walkways longer": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hyatt Regency, 1981. The plan had one long rod through two walkways. Two shorter rods were built instead.",
+      "a": "Work it out again before building",
+      "no": {
+       "Never change a plan at all": "one-mistake-only",
+       "Ask the workers to be more careful": "blames-a-person"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The report on the Hyatt walkways says: the first plan, too, was weaker than the rules asked.",
+      "a": "There were two gaps, not one",
+      "no": {
+       "The change did not matter": "one-mistake-only",
+       "The rules asked for more than was needed": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Challenger, 1986. A rubber ring sealed a joint of the rocket. The morning was very cold.",
+      "a": "The ring came back into shape too slowly",
+      "no": {
+       "The ring grew too large for the joint": "misses-the-lesson",
+       "The ring froze to the ground": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Challenger: engineers advised against the launch. Those who decided did not know of this first advice.",
+      "a": "A warning must reach whoever decides",
+      "no": {
+       "Engineers should decide alone in the future": "blames-a-person",
+       "Rockets should have no seals": "one-mistake-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Silver Bridge, 1967. The crack sat inside a joint, where nobody could see it.",
+      "a": "Build so that key parts can be inspected",
+      "no": {
+       "Paint bridges more often": "misses-the-lesson",
+       "Trust a bridge that has stood for 40 years": "no-sign-no-danger"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Silver Bridge: one bar broke, and the whole bridge fell.",
+      "a": "A second way for the load to go",
+      "no": {
+       "One very strong bar": "one-mistake-only",
+       "A lighter color, to show cracks": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "I-35W, Minneapolis, 2007. The plates at the joints were too thin from the start, in 1967.",
+      "a": "The full load came only later",
+      "no": {
+       "The plates grew thinner in the sun": "misses-the-lesson",
+       "Nobody drove over it": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "I-35W, Minneapolis, 2007. The plates at the joints were too thin from the start, in 1967.",
+      "a": "It is no proof that it is strong enough",
+      "no": {
+       "It proves that the plan was right from the start": "no-sign-no-danger",
+       "It proves that the steel was good": "no-sign-no-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Before 2007, inspections of I-35W seldom looked hard at the plates of the joints.",
+      "a": "Joints are now looked at as hard as beams",
+      "no": {
+       "Beams are no longer looked at": "misses-the-lesson",
+       "Bridges are inspected only once": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ariane 5, 1996. Software from Ariane 4 was used again. The new rocket flew faster sideways.",
+      "a": "A number no longer fit into its place",
+      "no": {
+       "A crack grew in the tank": "mixes-up-the-cases",
+       "A seal was too cold": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ariane 5, 1996. Software from Ariane 4 was used again. The new rocket flew faster sideways.",
+      "a": "Test old parts under the new conditions",
+      "no": {
+       "Always write everything new": "one-mistake-only",
+       "Never let a computer steer a large rocket": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The part of the software that failed in Ariane 5 was not even needed after the start.",
+      "a": "Take out or switch off what is not needed",
+      "no": {
+       "Add more parts, so that one of them always works": "misses-the-lesson",
+       "Hide the part in the report": "blames-a-person"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A school builds a stage like the one from last year, but twice as wide.",
+      "a": "Trusting old numbers in a new case",
+      "no": {
+       "Hiding a warning": "mixes-up-the-cases",
+       "Leaving a crack unseen": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A builder swaps four thick bolts for eight thin ones “because that is the same.”",
+      "a": "Hyatt Regency",
+      "no": {
+       "Tacoma Narrows": "mixes-up-the-cases",
+       "Ariane 5": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A footbridge begins to sway when a crowd walks in step.",
+      "a": "Tacoma Narrows",
+      "no": {
+       "Silver Bridge": "mixes-up-the-cases",
+       "Hyatt Regency": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A worker finds a problem and tells a colleague. The boss hears of it after the accident.",
+      "a": "Challenger",
+      "no": {
+       "Silver Bridge": "mixes-up-the-cases",
+       "Tacoma Narrows": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A hook in a gym cannot be seen without taking the ceiling down.",
+      "a": "Silver Bridge",
+      "no": {
+       "Challenger": "mixes-up-the-cases",
+       "Ariane 5": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A report ends: “The cause was one careless worker.”",
+      "a": "Why no check caught the slip",
+      "no": {
+       "The age of the worker": "blames-a-person",
+       "The name and the address of the worker": "blames-a-person"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Modern bridges cannot fall any more.”",
+      "a": "It is rarer, but not impossible",
+      "no": {
+       "That is right, thanks to computers": "thinks-it-is-solved",
+       "They fall more often than ever": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three layers protect a ride: a strong bar, a daily check, a sensor that stops it.",
+      "a": "When all three have a gap at once",
+      "no": {
+       "As soon as any one of them has a gap": "one-mistake-only",
+       "As soon as the ride is old": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "After an air accident the findings are sent to all airlines.",
+      "a": "Others may have the same gap",
+      "no": {
+       "To show which airline is worst": "blames-a-person",
+       "Because the law forbids secrets": "misses-the-lesson"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A test engineer says, “I do not know why it shook.”",
+      "a": "Stop and find out",
+      "no": {
+       "Go on, since it did not break": "no-sign-no-danger",
+       "Write that it did not shake": "blames-a-person"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A report counts the dead and the injured in its first lines.",
+      "a": "It says for whom the work is done",
+      "no": {
+       "It makes the report more exciting": "misses-the-lesson",
+       "It shows who has to pay": "blames-a-person"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A maker finds a weak bolt in one car.",
+      "a": "Look at all cars with that bolt",
+      "no": {
+       "Replace the bolt in this one car": "one-mistake-only",
+       "Wait for a second case": "no-sign-no-danger"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A model bridge of a new shape has passed the test for weight.",
+      "a": "A test in moving air",
+      "no": {
+       "A test with twice the paint": "misses-the-lesson",
+       "A test after 40 years": "mixes-up-the-cases"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two teams each believe that the other one has checked the plan.",
+      "a": "One name written beside each check",
+      "no": {
+       "A third team that trusts both": "thinks-it-is-solved",
+       "A talk with both teams about being careful": "blames-a-person"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "An old lift has never had an accident.",
+      "a": "No, wear can stay hidden",
+      "no": {
+       "Yes, the record speaks for it": "no-sign-no-danger",
+       "Yes, if it looks clean": "no-sign-no-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-gap",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "d": "the design",
+     "m": "the message",
+     "k": "the looking after"
+    },
+    "items": [
+     {
+      "t": "Plates at the joints were drawn about half as thick as needed.",
+      "g": "d",
+      "w": "r1",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "Nobody had thought about what wind does to such a slim deck.",
+      "g": "d",
+      "w": "r2",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A new rod layout doubled a load, and nobody worked it out again.",
+      "g": "d",
+      "w": "r3",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The software had no place for a number as large as that.",
+      "g": "d",
+      "w": "r4",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "All the weight hung on one single bar on each side.",
+      "g": "d",
+      "w": "r5",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The door of the model opened inward, so a crowd could push it shut.",
+      "g": "d",
+      "w": "r6",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The tank was drawn for cold water, and hot water was pumped in from day one.",
+      "g": "d",
+      "w": "r7",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The stairs in the plan were too narrow for the crowd that the hall was built for.",
+      "g": "d",
+      "w": "r8",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A sharp corner in the drawing gathered the force at one point.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The plan of the roof allowed for rain, but not for snow.",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "m": "tell-as-message",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A warning lay in an inbox until the following week.",
+      "g": "m",
+      "w": "r11",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "Engineers said no; the people who decided were never told.",
+      "g": "m",
+      "w": "r12",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The night team had heard a noise, and the day team did not learn of it.",
+      "g": "m",
+      "w": "r13",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A footnote on page 90 said that the part fails in the cold.",
+      "g": "m",
+      "w": "r14",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A driver saw the crack and thought that others had surely reported it.",
+      "g": "m",
+      "w": "r15",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The supplier changed the glue and did not write to the maker.",
+      "g": "m",
+      "w": "r16",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The phone line for reports had been switched off for a month.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "A drawing with the correction was sent to the old address.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "People were laughed at when they spoke up, so they stopped.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "The map marked the pipe, but the diggers got a copy without it.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "d": "tell-as-design",
+       "k": "tell-as-check"
+      }
+     },
+     {
+      "t": "No one had oiled the bearing in six years.",
+      "g": "k",
+      "w": "r21",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "The brake was worn down to the metal.",
+      "g": "k",
+      "w": "r22",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "The inspection was put off three times.",
+      "g": "k",
+      "w": "r23",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "Rust under the paint had eaten half of the bolt.",
+      "g": "k",
+      "w": "r24",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "A lamp that shows a fault had burned out long ago.",
+      "g": "k",
+      "w": "r25",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "The rope was used for two years beyond its last date.",
+      "g": "k",
+      "w": "r26",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "Leaves blocked the drain until the roof could not hold the water.",
+      "g": "k",
+      "w": "r27",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "The spare pump did not start, for nobody had ever tried it.",
+      "g": "k",
+      "w": "r28",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "The list of checks was signed, but nobody had walked along the track.",
+      "g": "k",
+      "w": "r29",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     },
+     {
+      "t": "Screws came loose from shaking, and no one tightened them.",
+      "g": "k",
+      "w": "r30",
+      "e": {
+       "d": "tell-as-design",
+       "m": "tell-as-message"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-the-chain",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Tacoma Narrows, 1940: a slim deck to save steel; swaying from the first weeks; no knowledge of how wind drives it; a day with 42 miles per hour; the bridge falls, all people are off it",
+      "l": "the swaying was the sign; today a model stands in a wind tunnel before anything is built"
+     },
+     {
+      "c": "Hyatt Regency, 1981: a connection that was too weak in the first plan; a change from one rod to two; the load on it doubles; nobody works it out again; the walkways fall, and 114 people die",
+      "l": "One page of sums after the change would have shown it. Today the engineer who answers for the plan has to check each change"
+     },
+     {
+      "c": "Challenger, 1986: a seal known to be damaged on earlier flights; a very cold night; engineers advise against the launch; those who decide do not hear of it; seven astronauts die",
+      "l": "the message is the earliest link that could be cut that night; the seal itself could have been changed years before"
+     },
+     {
+      "c": "Silver Bridge, 1967: a bridge hanging from pairs of steel bars; a tiny crack inside a joint; no way to see it; about 40 years of growth; the bridge falls, and 46 people die",
+      "l": "More bars side by side, so that the others hold if one breaks, and joints that can be inspected"
+     },
+     {
+      "c": "I-35W, 2007: plates drawn about half as thick as needed; the review does not notice; weight is added over 40 years; material for repairs stands on the deck; the bridge falls, 13 people die and 145 are hurt",
+      "l": "A second person works out the plates in the 1960s. Later, somebody works them out again before weight is added"
+     },
+     {
+      "c": "Ariane 5, 1996: software from an older rocket; no test with the new flight path; a part runs that is no longer needed; a number is too large; the rocket breaks up, nobody was on board",
+      "l": "one test with the numbers of the new flight would have shown it on the ground"
+     }
+    ]
+   },
+   "materials": "paper, scissors with blunt tips, tape, pencil",
+   "setup": "read the case: {c} | cut five strips of paper; on each write one link of the chain, in order, from the first gap to the harm | tape them into a paper chain",
+   "ask": "say aloud what each link is: design, message or looking after? | find each link that somebody could have cut | choose the earliest one and write on its back who does what | compare with this: {l} | tell the story in five sentences: first the people, then the causes, last what changed",
+   "watch": [
+    {
+     "see": "you find only one link",
+     "means": "reports name several",
+     "next": "ask of each link: and why did nobody notice?"
+    },
+    {
+     "see": "you write down a name to blame",
+     "means": "a chain shows gaps, not villains",
+     "next": "write what was missing: a check, a number, a call"
+    },
+    {
+     "see": "a case makes you sad or keeps coming back to you",
+     "means": "that is a good reason to stop",
+     "next": "leave it, and talk with somebody you trust"
+    }
+   ],
+   "safety": "paper only; these are real accidents: tell them with respect, no jokes and no guesses about how people died"
+  },
+  {
+   "id": "lesson-in-a-new-place",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a school wants to use last year's stage again, now for a dance group that jumps in step",
+      "a": "Tacoma: moving loads in step are a new case; a builder checks it before anybody goes on it"
+     },
+     {
+      "p": "a shop hangs a second sign below the first, on the same two hooks",
+      "a": "Hyatt: the upper hooks now carry both signs. Work out their load again"
+     },
+     {
+      "p": "an app for bikes is copied for electric scooters without a test",
+      "a": "Ariane 5: old software, new speed; test it with the numbers of the scooter"
+     },
+     {
+      "p": "a helper sees a loose rail on a ride and wants to mention it on Monday",
+      "a": "Challenger: the one who can stop the ride has to know now, before anybody gets on"
+     },
+     {
+      "p": "a climbing hall says, “The hooks are behind the wall, but they have held for ten years”",
+      "a": "Silver Bridge: a key part that nobody can see; the hall closes that wall until an expert has looked"
+     },
+     {
+      "p": "a town adds a thick new layer of road to an old bridge",
+      "a": "I-35W: weight is added, so an engineer has to work out the joints again first"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "here is a plan from today: {p} | nobody has been hurt; you are asked for advice",
+   "ask": "which of the cases does it remind you of, and why? | write one question that you would ask before it goes on | write one check, and who does it | compare with this: {a} | what would you say to somebody who answers, “It has always held”?",
+   "watch": [
+    {
+     "see": "you advise against everything new",
+     "means": "old things fail, too",
+     "next": "say which test would make you agree"
+    },
+    {
+     "see": "your check has no name beside it",
+     "means": "then nobody does it",
+     "next": "write who, and by when"
+    },
+    {
+     "see": "you go and look at a real danger yourself",
+     "means": "that is a job for the people in charge",
+     "next": "stay away from it and tell a grown-up at once"
+    }
+   ],
+   "safety": "paper only; if you find a real danger, stay away from it and tell a grown-up in charge at once; if somebody could be hurt now, call 911"
+  }
+ ],
+ "lines": {
+  "les.i1": "What did engineers learn to test? Tap one. Then tap the check mark.",
+  "les.i1.why": "the deck twisted, and each twist drew more push from the steady wind",
+  "les.i2": "What happened to the people on it? Tap one. Then tap the check mark.",
+  "les.i2.why": "the bridge moved for hours, so there was time to close it",
+  "les.i3": "What was the missed sign? Tap one. Then tap the check mark.",
+  "les.i3.why": "it was four months old; the movement itself was the warning",
+  "les.i4": "What did the change do? Tap one. Then tap the check mark.",
+  "les.i4.why": "the upper beam now had to carry the lower walkway as well",
+  "les.i5": "What is the lesson for a small change? Tap one. Then tap the check mark.",
+  "les.i5.why": "a change can be right, but somebody has to check it",
+  "les.i6": "What does that show? Tap one. Then tap the check mark.",
+  "les.i6.why": "a weak plan and then a change that doubled the load",
+  "les.i7": "Why did the cold matter? Tap one. Then tap the check mark.",
+  "les.i7.why": "a slow ring leaves a gap for hot gas",
+  "les.i8": "What is the lesson? Tap one. Then tap the check mark.",
+  "les.i8.why": "known, but not passed on, does not protect anybody",
+  "les.i9": "What is the lesson? Tap one. Then tap the check mark.",
+  "les.i9.why": "nobody could have found it without taking the joint apart",
+  "les.i10": "What should a design have? Tap one. Then tap the check mark.",
+  "les.i10.why": "if one part fails, others must be able to take over",
+  "les.i11": "How could it stand for 40 years? Tap one. Then tap the check mark.",
+  "les.i11.why": "weight was added over the years, and on that day also material for repairs",
+  "les.i12": "What does this say about “it has held for years”? Tap one. Then tap the check mark.",
+  "les.i12.why": "it had simply not met its largest load yet",
+  "les.i13": "What changed? Tap one. Then tap the check mark.",
+  "les.i13.why": "a part counts by what hangs on it, not by its size",
+  "les.i14": "What went wrong? Tap one. Then tap the check mark.",
+  "les.i14.why": "the old software was right for the old rocket only",
+  "les.i15": "What is the lesson? Tap one. Then tap the check mark.",
+  "les.i15.why": "“it worked before” holds only for the old conditions",
+  "les.i16": "What is the lesson? Tap one. Then tap the check mark.",
+  "les.i16.why": "each part that runs can also fail",
+  "les.i17": "Which old mistake is close? Tap one. Then tap the check mark.",
+  "les.i17.why": "A stage twice as wide is a new case and must be worked out anew.",
+  "les.i18": "Which case comes to mind? Tap one. Then tap the check mark.",
+  "les.i18.why": "A connection was changed and nobody worked it out again.",
+  "les.i19": "Which case comes to mind? Tap one. Then tap the check mark.",
+  "les.i19.why": "small pushes in step build up a large movement",
+  "les.i20": "Which case comes to mind? Tap one. Then tap the check mark.",
+  "les.i20.why": "somebody knew, and it did not reach the one who decided",
+  "les.i21": "Which case comes to mind? Tap one. Then tap the check mark.",
+  "les.i21.why": "a key part that nobody can inspect",
+  "les.i22": "What is missing? Tap one. Then tap the check mark.",
+  "les.i22.why": "people slip; layers of protection should catch it",
+  "les.i23": "What is the best answer? Tap one. Then tap the check mark.",
+  "les.i23.why": "new shapes and new loads bring new questions",
+  "les.i24": "When is there an accident? Tap one. Then tap the check mark.",
+  "les.i24.why": "that is why several layers are worth their price",
+  "les.i25": "Why? Tap one. Then tap the check mark.",
+  "les.i25.why": "a lesson helps only those who hear of it",
+  "les.i26": "What should the team do? Tap one. Then tap the check mark.",
+  "les.i26.why": "“unexplained” is a warning by itself",
+  "les.i27": "Why does it do so? Tap one. Then tap the check mark.",
+  "les.i27.why": "safety is about people, not about steel",
+  "les.i28": "What would a good lesson-learner do? Tap one. Then tap the check mark.",
+  "les.i28.why": "the gap is in the design, not in one car",
+  "les.i29": "What does Tacoma add to the list? Tap one. Then tap the check mark.",
+  "les.i29.why": "weight and wind act in different ways",
+  "les.i30": "What closes this gap? Tap one. Then tap the check mark.",
+  "les.i30.why": "a name makes clear who has really looked",
+  "les.i31": "Is that enough to say that it is safe? Tap one. Then tap the check mark.",
+  "les.i31.why": "an inspection looks where the eye cannot",
+  "gap": "Which layer of protection had the gap? Tap one. Then tap the check mark.",
+  "gap.d": "the plan or the sums were wrong or left something out",
+  "gap.m": "somebody knew, but it did not reach those who could act",
+  "gap.k": "it was in use, and nobody looked, tested or repaired",
+  "gap.r1": "The working out at the desk was wrong.",
+  "gap.r2": "the plan left out a load",
+  "gap.r3": "the changed plan was never checked",
+  "gap.r4": "the plan did not fit the new rocket",
+  "gap.r5": "the plan had no second way for the load",
+  "gap.r6": "the drawing chose the wrong direction",
+  "gap.r7": "the plan did not match the use",
+  "gap.r8": "The number of people was known, but the plan did not fit it.",
+  "gap.r9": "the shape on paper made the weak place",
+  "gap.r10": "a load was forgotten",
+  "gap.r11": "it arrived too late",
+  "gap.r12": "the advice stopped halfway",
+  "gap.r13": "the change of shift lost it",
+  "gap.r14": "written down, but where nobody reads it",
+  "gap.r15": "everybody waited for somebody else",
+  "gap.r16": "the maker could not test it",
+  "gap.r17": "those who knew could reach nobody",
+  "gap.r18": "the builders used the old plan",
+  "gap.r19": "fear kept the warning back",
+  "gap.r20": "the knowledge did not travel along",
+  "gap.r21": "care was missing",
+  "gap.r22": "a look would have shown it",
+  "gap.r23": "it was planned, and not done",
+  "gap.r24": "nobody tapped or measured it",
+  "gap.r25": "the guard itself was not looked after",
+  "gap.r26": "it should have been replaced",
+  "gap.r27": "cleaning would have prevented it",
+  "gap.r28": "a spare needs tests, too",
+  "gap.r29": "a signature is not a look",
+  "gap.r30": "a round with a wrench was missing"
+ },
+ "jobs": {
+  "find the error": "which-gap",
+  "new place": "lesson-in-a-new-place"
+ },
+ "left_out": {
+  "the duties of engineers": "engineering-ethics-basics has Challenger, Hyatt and Quebec from that side",
+  "how to investigate": "failure-analysis-engineering",
+  "disputes about guilt and payments": "only what the reports say"
+ },
+ "sources": [
+  "https://wsdot.wa.gov/TNBhistory/collapse.htm",
+  "https://wsdot.wa.gov/TNBhistory/bridges-failure.htm",
+  "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf",
+  "https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981",
+  "https://www.nasa.gov/history/rogersrep/v1ch4.htm",
+  "https://www.nasa.gov/challenger-sts-51l-accident/",
+  "https://transportation.wv.gov/silver-bridge",
+  "https://www.ntsb.gov/investigations/pages/hwy07mh024.aspx",
+  "https://www-users.cse.umn.edu/%7Earnold/disasters/ariane5rep.html"
+ ]
+}

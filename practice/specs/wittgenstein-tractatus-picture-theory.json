@@ -1,0 +1,968 @@
+{
+ "topic": "wittgenstein-tractatus-picture-theory",
+ "learner": "self",
+ "understand": {
+  "q": "how can a sentence say something, and even something false?",
+  "pic": "the young Ludwig Wittgenstein (Tractatus, 1921): a sentence is a picture of how things could be; its words stand for things, their arrangement shows how the things stand to each other",
+  "court": "a court can show an accident with little models; each stands for something",
+  "false": "so one understands a sentence without knowing if it is true, and a false one says something too",
+  "edge": "“It will rain or not” fits every world and pictures none; “both at once” fits none; what is good or beautiful cannot, for him, be stated as a fact; he thought this very important all the same",
+  "later": "later he criticized the book himself: words are used for many things besides picturing"
+ },
+ "can": {
+  "model": {
+   "claim": "recognize",
+   "does": "reads what a model claims"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "tells which sentences are pictures for him and which are not"
+  },
+  "court": {
+   "claim": "produce",
+   "does": "builds a model and says what it claims"
+  },
+  "later": {
+   "claim": "transfer",
+   "does": "tests the idea on words in use"
+  }
+ },
+ "errors": {
+  "swaps-the-parts": {
+   "looks": "swaps the parts",
+   "suggests": "the right things occur",
+   "next": "go back to the list: what stands for what?"
+  },
+  "reads-the-thing-itself": {
+   "looks": "reads off a feature that has no job",
+   "suggests": "the thing on the table really has this feature",
+   "next": "ask: was it agreed that this stands for something?"
+  },
+  "confuses-picture-and-fact": {
+   "looks": "confuses the picture with what is the case",
+   "suggests": "it is easy to think that only what is true says something",
+   "next": "ask separately: what does it claim? is it so?"
+  },
+  "checks-only-the-parts": {
+   "looks": "checks only if the parts exist",
+   "suggests": "the things are there, and this seems enough",
+   "next": "ask how they stand to each other"
+  },
+  "finds-a-picture": {
+   "looks": "finds a picture",
+   "suggests": "a scene came to your mind",
+   "next": "ask: can I think of a world in which it is true and of one in which it is false?"
+  },
+  "finds-it-always-true": {
+   "looks": "finds it always true",
+   "suggests": "you agree with it, and it sounds certain",
+   "next": "ask: could anything that happens make it false?"
+  },
+  "finds-it-never-true": {
+   "looks": "finds that it can never be true",
+   "suggests": "it is unlikely or strange",
+   "next": "ask: does it contradict itself, or is it only not so?"
+  },
+  "finds-a-value": {
+   "looks": "finds a value in it",
+   "suggests": "it sounds important or pleasant",
+   "next": "ask: does it say how things stand, or what they are worth?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-model",
+   "can": "model",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mod",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On the table: cup = school, spoon = river. The cup stands left of the spoon.",
+      "a": "The school stands left of the river.",
+      "no": {
+       "The river stands left of the school.": "swaps-the-parts",
+       "The school is made of china.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the table: cup = school, spoon = river. The spoon is very shiny.",
+      "a": "nothing, for shine stands for nothing here",
+      "no": {
+       "that the river is shining in the sun": "reads-the-thing-itself",
+       "that the river is small": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two toy cars and a doll. In court they show what happened: the doll stands in front of the red car.",
+      "a": "if the person was not standing in front of the red car",
+      "no": {
+       "if the red car was larger than the toy": "reads-the-thing-itself",
+       "if the accident happened long ago": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A model for the court shows the bus behind the car. In truth the bus was in front of it.",
+      "a": "a false one that still says something",
+      "no": {
+       "no model at all": "confuses-picture-and-fact",
+       "a true one, since bus and car did exist": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Notes on paper: higher on the page = higher tone. The dots climb from left to right.",
+      "a": "The melody rises.",
+      "no": {
+       "The melody gets louder.": "reads-the-thing-itself",
+       "The paper hangs crooked.": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A map: 1 inch = 1 mile. Oak Hill and Mill are three inches apart.",
+      "a": "They are three miles apart.",
+      "no": {
+       "They are three inches apart.": "confuses-picture-and-fact",
+       "They are one mile apart.": "swaps-the-parts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A = Ada, B = Ben. “A over B” is to mean: Ada is older than Ben. Somebody writes B over A.",
+      "a": "Ben is older than Ada.",
+      "no": {
+       "Ada is older than Ben.": "swaps-the-parts",
+       "Ben stands on Ada's shoulders.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A = Ada, B = Ben. “A over B” is to mean: Ada is older than Ben. Ada and Ben are twins, born in the same minute.",
+      "a": "It says something false.",
+      "no": {
+       "It says nothing.": "confuses-picture-and-fact",
+       "It is true, for both exist.": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A seating plan has five little cards on it. One of them reads “Kim.” It lies beside the one that reads “Leo.”",
+      "a": "Kim must sit beside Leo.",
+      "no": {
+       "Kim must be made of paper.": "reads-the-thing-itself",
+       "Kim and Leo must both be in town.": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A seating plan shows Kim beside Leo. You have not been in the hall yet.",
+      "a": "how they would sit if the plan is right",
+      "no": {
+       "how they really sit": "confuses-picture-and-fact",
+       "nothing whatever": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Chess, written down: “Knight to f3.” The board has not been touched.",
+      "a": "It shows a move that is possible on the board.",
+      "no": {
+       "One cannot, for the knight has not moved.": "confuses-picture-and-fact",
+       "It says that the knight likes f3.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Salt shaker = Mom, pepper mill = Dad. The two stand at opposite ends of the table.",
+      "a": "that Mom and Dad were far apart",
+      "no": {
+       "that Mom is white and Dad is black": "reads-the-thing-itself",
+       "that there is a Mom and a Dad": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Three buttons in a row: red = Ivo, blue = Nia, white = Tom. The row shows who came in first, second, third. White lies in front.",
+      "a": "Tom",
+      "no": {
+       "Ivo, since red comes first on the list": "swaps-the-parts",
+       "nobody, for buttons cannot run": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three buttons in a row show who came in first. Somebody shuffles them.",
+      "a": "what the row says about the race",
+      "no": {
+       "how the race really ended": "confuses-picture-and-fact",
+       "nothing, for the same buttons are lying there": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A drawing shows a tower with a ladder on it. The town has no tower.",
+      "a": "yes, of something that could be so",
+      "no": {
+       "no, a picture needs a real thing": "confuses-picture-and-fact",
+       "yes, and so there must be a tower": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The cat is on the rug.” Compare it with a model.",
+      "a": "the words “the cat”",
+      "no": {
+       "the word “on”": "swaps-the-parts",
+       "the whole sentence": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The cat is on the rug.” “The rug is on the cat.”",
+      "a": "The words are put together in a different way.",
+      "no": {
+       "One of them is longer.": "reads-the-thing-itself",
+       "One of them speaks about other things.": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A heap of words: “rug cat the on the is.”",
+      "a": "an order that shows how things stand",
+      "no": {
+       "a word for the cat": "checks-only-the-parts",
+       "a cat that is really there, on a real rug": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A weather map has a small cloud over Lund. The sun is shining in Lund.",
+      "a": "The map says something, and it is false.",
+      "no": {
+       "The map says nothing about Lund.": "confuses-picture-and-fact",
+       "The map is true, for Lund exists.": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fork = path, knife = brook. The fork lies across the knife.",
+      "a": "The path crosses the brook.",
+      "no": {
+       "The brook runs beside the path.": "swaps-the-parts",
+       "The path has four ends.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Fork = path, knife = brook. The two do not touch. A hiker says: “But I got wet feet on the path, in the brook!”",
+      "a": "The model does not fit the land.",
+      "no": {
+       "The model has no meaning.": "confuses-picture-and-fact",
+       "The model fits, for there is a path and a brook.": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A string with knots: each knot = one day of rain. There are four knots in it.",
+      "a": "if it rained on four days",
+      "no": {
+       "if the string got wet": "reads-the-thing-itself",
+       "if there is such a thing as rain": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A string with knots: each knot = one day of rain. The string is green.",
+      "a": "nothing, unless it was agreed on",
+      "no": {
+       "that the grass has grown well this week": "reads-the-thing-itself",
+       "that it rained on many days": "swaps-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A floor plan: line = wall, gap = door. The plan shows no gap in the kitchen.",
+      "a": "The kitchen has no door.",
+      "no": {
+       "The kitchen has a very thin door.": "reads-the-thing-itself",
+       "There is no kitchen.": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two hands: left hand = train, right hand = car. Ben moves the left one past the right one.",
+      "a": "The train overtook the car.",
+      "no": {
+       "The car overtook the train.": "swaps-the-parts",
+       "The train had five fingers.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A photo of a red kite. Somebody asks: “Is the photo true?”",
+      "a": "the photo and what was in front of the camera",
+      "no": {
+       "the photo and the paper it is on": "reads-the-thing-itself",
+       "the photo and a better photo": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Stones on the sand: big stone = island, small stones = boats. Three small ones lie around the big one.",
+      "a": "Three boats lie around the island.",
+      "no": {
+       "Three islands lie around a boat.": "swaps-the-parts",
+       "The boats are heavy.": "reads-the-thing-itself"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Stones on the sand: big stone = island, small stones = boats. A wave washes one small stone away.",
+      "a": "that there are two boats",
+      "no": {
+       "that a boat has sunk in the storm": "confuses-picture-and-fact",
+       "the same as before, for the island is there": "checks-only-the-parts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your friend draws two circles and says: “Guess what it means!” She has agreed on nothing with you.",
+      "a": "what each part stands for",
+      "no": {
+       "the right colors for the two circles": "reads-the-thing-itself",
+       "proof that it is true": "confuses-picture-and-fact"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A family tree: a line downward = is a child of. A line goes from Ruth down to Max.",
+      "a": "Max is a child of Ruth.",
+      "no": {
+       "Ruth is a child of Max.": "swaps-the-parts",
+       "Ruth is taller than Max.": "reads-the-thing-itself"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "picture-or-no-picture",
+   "can": "limits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lim",
+    "groups": {
+     "p": "yes, it pictures something that may or may not be so",
+     "a": "no, it fits every world there could be",
+     "n": "no, it fits no world at all",
+     "v": "no, it says what is good, beautiful or worth living for"
+    },
+    "items": [
+     {
+      "t": "The bridge at Lund is green.",
+      "g": "p",
+      "w": "r1",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "There are more frogs than ducks on the pond.",
+      "g": "p",
+      "w": "r2",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Kim has hidden the drum under the bed.",
+      "g": "p",
+      "w": "r3",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "On the moon there is a red teapot.",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "The bakery opens before the school does.",
+      "g": "p",
+      "w": "r5",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "A thousand years ago a lynx lived in this cave.",
+      "g": "p",
+      "w": "r6",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Ada's boat is longer than Ivo's.",
+      "g": "p",
+      "w": "r7",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Tomorrow the mail will come at noon.",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "All the lamps in the tower are off.",
+      "g": "p",
+      "w": "r9",
+      "e": {
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Tomorrow it will snow, or it will not snow.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "If the drum is red, then the drum is red.",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Either Kim is in the garden, or she is somewhere else, or she is nowhere.",
+      "g": "a",
+      "w": "r12",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Whoever has two boats has at least one boat.",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "The lamp is on or off, if it is a lamp that knows only on and off.",
+      "g": "a",
+      "w": "r14",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "If Leo came and Mia came, then Mia came.",
+      "g": "a",
+      "w": "r15",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "It is not so that the door is shut and not shut.",
+      "g": "a",
+      "w": "r16",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "A frog that hops, hops.",
+      "g": "a",
+      "w": "r17",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "If all ducks are asleep, then no duck is awake.",
+      "g": "a",
+      "w": "r18",
+      "e": {
+       "p": "finds-a-picture",
+       "n": "finds-it-never-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "It is raining here, and it is not raining here, both at once.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "This square drum has no corners.",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Ada is older than Ben, and Ben is older than Ada.",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "The box is empty and full of nails.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "I have three boats, and the number of my boats is even.",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "The bakery is open, and it is closed the whole time.",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "Nobody was in the cave, and Tom was in it.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "All the lamps are off, and one of them is on.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "The boat is here, but it is nowhere.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "v": "finds-a-value"
+      }
+     },
+     {
+      "t": "It is good to be true to a friend.",
+      "g": "v",
+      "w": "r28",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "Nothing is as beautiful as the first snow.",
+      "g": "v",
+      "w": "r29",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "A life with music is worth more than one with gold.",
+      "g": "v",
+      "w": "r30",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "One ought to be thankful for each morning.",
+      "g": "v",
+      "w": "r31",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "Honesty is worth more than fame.",
+      "g": "v",
+      "w": "r32",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "It is noble to share the last piece of bread.",
+      "g": "v",
+      "w": "r33",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "The melody at the end is wonderful.",
+      "g": "v",
+      "w": "r34",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "Courage is finer than cleverness.",
+      "g": "v",
+      "w": "r35",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     },
+     {
+      "t": "The world is a marvel.",
+      "g": "v",
+      "w": "r36",
+      "e": {
+       "p": "finds-a-picture",
+       "a": "finds-it-always-true",
+       "n": "finds-it-never-true"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "court-on-the-table",
+   "can": "court",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "the bike lay on the left of the path, the dog ran from right to left, Tim stood behind the tree",
+      "x": "bike, dog, Tim, path, tree: five things; left, behind and the direction of the run count"
+     },
+     {
+      "f": "the ball flew over the fence, hit the pot on the wall, and Mrs. Roy was in the yard",
+      "x": "ball, fence, pot, wall, yard, Mrs. Roy: six things; over, on and in count"
+     },
+     {
+      "f": "the bus stopped behind the truck, Ana got out at the front door, the scooter came from behind",
+      "x": "bus, truck, Ana, scooter: four things; behind, front and the direction count"
+     },
+     {
+      "f": "the kite hung in the oak, the ladder stood on its left, Omar was on the third rung",
+      "x": "kite, oak, ladder, Omar: four things; in, left and third count"
+     }
+    ]
+   },
+   "materials": "small things from your desk: cups, pens, erasers, coins; paper and pencil",
+   "setup": "what happened: {f}",
+   "ask": "show it on the table | write a list first: this thing stands for ... | compare: {x} | which features of your things say nothing (color, material, price)? | take a photo or make a sketch, then move one thing: which false claim does your model make now? | write the sentence that says the same as the model | what do the sentence and the model have in common? two sentences",
+   "watch": [
+    {
+     "see": "you have too few things",
+     "means": "torn paper will do",
+     "next": "write a name on each piece"
+    },
+    {
+     "see": "you cannot show that something moved",
+     "means": "one picture shows one moment",
+     "next": "make two pictures, or lay an arrow and agree on what it means"
+    },
+    {
+     "see": "after the move the model seems wrong and so worthless",
+     "means": "it is false, and one understands exactly what it claims",
+     "next": "write: “The model says that ...”"
+    },
+    {
+     "see": "the sentence seems to have nothing in common with the model",
+     "means": "it does not look like it",
+     "next": "ask what each word does and what the order does"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-other-wittgenstein",
+   "can": "later",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Hello!”",
+      "x": "one greets with it"
+     },
+     {
+      "s": "“Two slabs!” calls the builder, and the helper brings them",
+      "x": "it gets something done"
+     },
+     {
+      "s": "“Once upon a time there was a king.”",
+      "x": "it opens a tale; nobody asks for the king's address"
+     },
+     {
+      "s": "“Eeny, meeny, miny, moe”",
+      "x": "it counts out who begins"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "words in use: {s}",
+   "ask": "the young Wittgenstein: a sentence with sense is a picture of how things could be | try it here: what would the picture be? what gets in the way? | what are the words used for? compare: {x} | the older Wittgenstein criticized his first book and compared words with tools; write what kind of tool this one is | write a sentence for which the picture idea is just right | what would you say to the young man: throw the idea away, or keep it for a part of language? one reason",
+   "watch": [
+    {
+     "see": "you do find a picture",
+     "means": "perhaps of the people who are speaking",
+     "next": "ask: is that what the words say, or what one sees while they are said?"
+    },
+    {
+     "see": "you think the first idea was just silly",
+     "means": "it explains how one can say something false",
+     "next": "read the model of the court accident again"
+    },
+    {
+     "see": "you find no fitting sentence",
+     "means": "think of maps and reports",
+     "next": "take one about where something is"
+    },
+    {
+     "see": "it seems odd that a thinker argues against himself",
+     "means": "it happens to careful people",
+     "next": "write about something that you see otherwise today than two years ago"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the famous last sentence of the book": "not quoted in the text; told in one's own words at most",
+  "religion": "left out",
+  "logical atoms, objects": "too hard",
+  "the Paris court": "left out: not confirmed"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/wittgenstein/",
+  "https://plato.stanford.edu/entries/wittgenstein-atomism/",
+  "https://philsci-archive.pitt.edu/14333/ (summary only)"
+ ],
+ "lines": {
+  "mod.i1": "What does the model say?",
+  "mod.i1.why": "the order of the things on the table shows the order in the town",
+  "mod.i2": "What does this say about the river?",
+  "mod.i2.why": "only the places on the table were agreed to stand for something",
+  "mod.i3": "When is the model wrong?",
+  "mod.i3.why": "the model claims a position; if this was another, the claim is false",
+  "mod.i4": "What kind of model is it?",
+  "mod.i4.why": "a model may show what was not the case; this is how it can be false",
+  "mod.i5": "What do the dots tell you?",
+  "mod.i5.why": "height on the page stands for height of tone, and nothing was said about loudness",
+  "mod.i6": "What does the map say?",
+  "mod.i6.why": "the distance on paper stands for a distance in the land",
+  "mod.i7": "What has been said?",
+  "mod.i7.why": "the same letters in another order say something else",
+  "mod.i8": "What about “A over B”?",
+  "mod.i8.why": "it is quite clear what would have to be the case; it only is not so",
+  "mod.i9": "What must the real table be like for the plan to be right?",
+  "mod.i9.why": "being there is not enough; it depends on how they sit",
+  "mod.i10": "What do you know?",
+  "mod.i10.why": "one understands a picture before one knows if it is true",
+  "mod.i11": "How can one understand the line?",
+  "mod.i11.why": "what is possible can be pictured before it happens",
+  "mod.i12": "What does Rosa show with it?",
+  "mod.i12.why": "what counts is how the things stand to each other",
+  "mod.i13": "Who won, by the buttons?",
+  "mod.i13.why": "the place in the row stands for the place in the race",
+  "mod.i14": "What has changed?",
+  "mod.i14.why": "a new order of the parts is a new claim, and the race stays as it was",
+  "mod.i15": "Is the drawing a picture of something?",
+  "mod.i15.why": "one can picture what is possible and not the case",
+  "mod.i16": "What in the sentence corresponds to the cat figure?",
+  "mod.i16.why": "names stand for things, as the figures do",
+  "mod.i17": "Why do they say different things, though the words are the same?",
+  "mod.i17.why": "as in a model, the arrangement makes the difference",
+  "mod.i18": "What is missing for it to be a picture?",
+  "mod.i18.why": "all the parts are there, but they are only a heap",
+  "mod.i19": "What is right?",
+  "mod.i19.why": "cloud over Lund = it is cloudy in Lund, and this is not so",
+  "mod.i20": "What does the model show?",
+  "mod.i20.why": "across on the table = across in the land",
+  "mod.i21": "What follows?",
+  "mod.i21.why": "in the land they cross, on the table they do not",
+  "mod.i22": "When does the string tell the truth?",
+  "mod.i22.why": "the number of knots stands for the number of days",
+  "mod.i23": "What does the green tell?",
+  "mod.i23.why": "only the knots were given a job",
+  "mod.i24": "What does the plan claim?",
+  "mod.i24.why": "even a missing gap says something, since gaps have a job here",
+  "mod.i25": "What is he telling?",
+  "mod.i25.why": "the hand that moves past stands for the train",
+  "mod.i26": "What does one have to compare?",
+  "mod.i26.why": "a picture alone does not show whether it fits",
+  "mod.i27": "What do the stones say?",
+  "mod.i27.why": "big and small were given their jobs before",
+  "mod.i28": "What do the stones say now?",
+  "mod.i28.why": "the model shows two boats now; what the real boats do is another matter",
+  "mod.i29": "What do you lack?",
+  "mod.i29.why": "without this one cannot even ask if it is true",
+  "mod.i30": "What does it say?",
+  "mod.i30.why": "down on the paper stands for a step to the next generation",
+  "lim": "the young Wittgenstein asks of each sentence: does it picture how things could be? Which answer would he give?",
+  "lim.p": "one can think of a world in which it is true and one in which it is false",
+  "lim.a": "true whatever happens; so it tells nothing about the world",
+  "lim.n": "it takes back what it says",
+  "lim.v": "for him this does not state how things stand; he did not think it unimportant",
+  "lim.r1": "one can go there and look",
+  "lim.r2": "one could count",
+  "lim.r3": "true or false, and clear either way",
+  "lim.r4": "most likely false, but one can picture it",
+  "lim.r5": "two clocks decide it",
+  "lim.r6": "hard to find out, and yet it was so or it was not",
+  "lim.r7": "one can measure them",
+  "lim.r8": "tomorrow will show it",
+  "lim.r9": "a look at the tower decides it",
+  "lim.r10": "it tells you nothing about the weather",
+  "lim.r11": "no world can break it",
+  "lim.r12": "all cases are covered",
+  "lim.r13": "it is so in every case",
+  "lim.r14": "nothing is left over",
+  "lim.r15": "the first part holds the second",
+  "lim.r16": "that is so whatever the door does",
+  "lim.r17": "it says the same twice",
+  "lim.r18": "asleep means not awake",
+  "lim.r19": "no weather fits it",
+  "lim.r20": "a square has corners",
+  "lim.r21": "whichever is so, the other half breaks",
+  "lim.r22": "the one takes back the other",
+  "lim.r23": "three is odd",
+  "lim.r24": "no bakery fits",
+  "lim.r25": "Tom is somebody",
+  "lim.r26": "“all” leaves out no lamp",
+  "lim.r27": "here is somewhere",
+  "lim.r28": "it says what matters, not how things stand",
+  "lim.r29": "snow can be pictured; its beauty, for him, is no further fact",
+  "lim.r30": "about worth, not about how things stand",
+  "lim.r31": "“ought” states no arrangement of things",
+  "lim.r32": "no model on a table could show it",
+  "lim.r33": "the sharing can be pictured, the nobility cannot, says he",
+  "lim.r34": "the notes are facts; that it is wonderful is no further fact for him",
+  "lim.r35": "it puts one above the other by worth",
+  "lim.r36": "he felt this strongly himself and held that it cannot be stated"
+ }
+}

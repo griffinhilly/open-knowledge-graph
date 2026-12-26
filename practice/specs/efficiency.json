@@ -1,0 +1,921 @@
+{
+ "topic": "efficiency",
+ "learner": "self",
+ "understand": {
+  "what": "the share of the energy put in that comes out in the form you want: useful out / total in, often in percent",
+  "rest": "the rest is not lost: it turns into heat, sound or another form that is not wanted here",
+  "limit": "never more than 100 percent, since energy cannot be made",
+  "goal": "what counts as useful depends on the job: the warmth of an old bulb is waste for a lamp and use for a heater",
+  "chain": "in a chain of machines the shares are multiplied"
+ },
+ "can": {
+  "per": {
+   "claim": "produce",
+   "does": "finds the percent, the useful part or the total"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out efficiency, useful energy, loss or need"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "names the waste in a device by looking at its job"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "measures an efficiency with a light ball"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the claim that cannot be true"
+  }
+ },
+ "errors": {
+  "gives-the-loss": {
+   "looks": "gives the loss",
+   "suggests": "the useful part was asked",
+   "next": "useful out / total in"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "forgets-the-hundred": {
+   "looks": "multiplies without dividing by 100",
+   "suggests": "percent means out of 100",
+   "next": "write the percent as a decimal first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "takes-the-percent-of-the-part": {
+   "looks": "takes the percent of the useful part",
+   "suggests": "more must go in than comes out",
+   "next": "divide by the share"
+  },
+  "thinks-nothing-is-lost": {
+   "looks": "puts in just what comes out",
+   "suggests": "that would be 100 percent",
+   "next": "more must go in than comes out"
+  },
+  "adds-the-percents": {
+   "looks": "adds the percents",
+   "suggests": "each share is taken from what is left",
+   "next": "multiply the shares"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "thinks-all-is-lost": {
+   "looks": "counts all of it as heat",
+   "suggests": "the useful part comes off first",
+   "next": "how much is used?"
+  },
+  "forgets-the-watts": {
+   "looks": "gives the percent, not the watts",
+   "suggests": "a share of something was asked",
+   "next": "percent of how many watts?"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "eff-as-u": {
+   "looks": "puts it under “useful”",
+   "suggests": "the device puts out a lot of it",
+   "next": "what was the device bought or built for?"
+  },
+  "eff-as-w": {
+   "looks": "puts it under “waste”",
+   "suggests": "heat and sound are often waste",
+   "next": "what is the job here? could this be just what is wanted?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "share-that-counts",
+   "can": "per",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate",
+     "part",
+     "whole"
+    ]
+   }
+  },
+  {
+   "id": "useful-out-total-in",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "70%",
+      "no": {
+       "30%": "gives-the-loss",
+       "142.86%": "divides-the-wrong-way"
+      },
+      "show": "A motor takes in 500 J and gives 350 J of useful work."
+     },
+     {
+      "id": "i2",
+      "a": "75%",
+      "no": {
+       "200%": "gives-the-loss",
+       "600%": "repeats-a-number"
+      },
+      "show": "A motor takes in 800 J and gives 600 J of useful work."
+     },
+     {
+      "id": "i3",
+      "a": "40%",
+      "no": {
+       "250%": "divides-the-wrong-way",
+       "150%": "gives-the-loss"
+      },
+      "show": "A motor takes in 250 J and gives 100 J of useful work."
+     },
+     {
+      "id": "i4",
+      "a": "80%",
+      "no": {
+       "125%": "divides-the-wrong-way",
+       "20%": "gives-the-loss"
+      },
+      "show": "A motor takes in 400 J and gives 320 J of useful work."
+     },
+     {
+      "id": "i5",
+      "a": "80 J",
+      "no": {
+       "8,000 J": "forgets-the-hundred",
+       "5 J": "divides-instead"
+      },
+      "show": "A lamp takes in 200 J. Its efficiency is 40%."
+     },
+     {
+      "id": "i6",
+      "a": "3 J",
+      "no": {
+       "12 J": "divides-instead",
+       "300 J": "forgets-the-hundred"
+      },
+      "show": "A lamp takes in 60 J. Its efficiency is 5%."
+     },
+     {
+      "id": "i7",
+      "a": "150 J",
+      "no": {
+       "16.67 J": "divides-instead",
+       "350 J": "gives-the-loss"
+      },
+      "show": "A lamp takes in 500 J. Its efficiency is 30%."
+     },
+     {
+      "id": "i8",
+      "a": "54 J",
+      "no": {
+       "2.67 J": "divides-instead",
+       "66 J": "gives-the-loss"
+      },
+      "show": "A lamp takes in 120 J. Its efficiency is 45%."
+     },
+     {
+      "id": "i9",
+      "a": "250 J",
+      "no": {
+       "900 J": "repeats-a-number",
+       "650 J": "gives-the-other-part"
+      },
+      "show": "A drill takes in 900 J. 650 J go into turning the bit."
+     },
+     {
+      "id": "i10",
+      "a": "60 J",
+      "no": {
+       "540 J": "adds-instead",
+       "300 J": "repeats-a-number"
+      },
+      "show": "A drill takes in 300 J. 240 J go into turning the bit."
+     },
+     {
+      "id": "i11",
+      "a": "280 J",
+      "no": {
+       "720 J": "gives-the-other-part",
+       "1,000 J": "repeats-a-number"
+      },
+      "show": "A drill takes in 1,000 J. 720 J go into turning the bit."
+     },
+     {
+      "id": "i12",
+      "a": "135 J",
+      "no": {
+       "765 J": "adds-instead",
+       "450 J": "repeats-a-number"
+      },
+      "show": "A drill takes in 450 J. 315 J go into turning the bit."
+     },
+     {
+      "id": "i13",
+      "a": "500 J",
+      "no": {
+       "360 J": "adds-instead",
+       "180 J": "takes-the-percent-of-the-part"
+      },
+      "show": "A pump must give 300 J of useful work. Its efficiency is 60%."
+     },
+     {
+      "id": "i14",
+      "a": "250 J",
+      "no": {
+       "200 J": "thinks-nothing-is-lost",
+       "160 J": "takes-the-percent-of-the-part"
+      },
+      "show": "A pump must give 200 J of useful work. Its efficiency is 80%."
+     },
+     {
+      "id": "i15",
+      "a": "200 J",
+      "no": {
+       "40.5 J": "takes-the-percent-of-the-part",
+       "90 J": "thinks-nothing-is-lost"
+      },
+      "show": "A pump must give 90 J of useful work. Its efficiency is 45%."
+     },
+     {
+      "id": "i16",
+      "a": "1,000 J",
+      "no": {
+       "490 J": "takes-the-percent-of-the-part",
+       "770 J": "adds-instead"
+      },
+      "show": "A pump must give 700 J of useful work. Its efficiency is 70%."
+     },
+     {
+      "id": "i17",
+      "a": "36%",
+      "no": {
+       "65%": "adds-the-percents",
+       "90%": "repeats-a-number"
+      },
+      "show": "A power plant turns 40% of the energy of its fuel into electricity. A motor turns 90% of that into motion."
+     },
+     {
+      "id": "i18",
+      "a": "40%",
+      "no": {
+       "65%": "adds-the-percents",
+       "30%": "subtracts-instead"
+      },
+      "show": "A power plant turns 50% of the energy of its fuel into electricity. A motor turns 80% of that into motion."
+     },
+     {
+      "id": "i19",
+      "a": "21%",
+      "no": {
+       "70%": "repeats-a-number",
+       "100%": "adds-the-percents"
+      },
+      "show": "A power plant turns 30% of the energy of its fuel into electricity. A motor turns 70% of that into motion."
+     },
+     {
+      "id": "i20",
+      "a": "27%",
+      "no": {
+       "15%": "subtracts-instead",
+       "52.5%": "adds-the-percents"
+      },
+      "show": "A power plant turns 45% of the energy of its fuel into electricity. A motor turns 60% of that into motion."
+     },
+     {
+      "id": "i21",
+      "a": "100 W",
+      "no": {
+       "400 W": "gives-the-other-part",
+       "500 W": "thinks-all-is-lost"
+      },
+      "show": "A machine draws 500 W. Its efficiency is 80%."
+     },
+     {
+      "id": "i22",
+      "a": "70 W",
+      "no": {
+       "130 W": "gives-the-other-part",
+       "35 W": "forgets-the-watts"
+      },
+      "show": "A machine draws 200 W. Its efficiency is 65%."
+     },
+     {
+      "id": "i23",
+      "a": "150 W",
+      "no": {
+       "1,500 W": "thinks-all-is-lost",
+       "1,350 W": "gives-the-other-part"
+      },
+      "show": "A machine draws 1,500 W. Its efficiency is 90%."
+     },
+     {
+      "id": "i24",
+      "a": "45 W",
+      "no": {
+       "15 W": "gives-the-other-part",
+       "75 W": "forgets-the-watts"
+      },
+      "show": "A machine draws 60 W. Its efficiency is 25%."
+     },
+     {
+      "id": "i25",
+      "a": "60%",
+      "no": {
+       "40%": "gives-the-loss",
+       "20%": "gives-the-loss"
+      },
+      "show": "A ball is let go 50 cm above a mat and bounces back to 30 cm."
+     },
+     {
+      "id": "i26",
+      "a": "65%",
+      "no": {
+       "14%": "gives-the-loss",
+       "35%": "gives-the-loss"
+      },
+      "show": "A ball is let go 40 cm above a mat and bounces back to 26 cm."
+     },
+     {
+      "id": "i27",
+      "a": "75%",
+      "no": {
+       "20%": "gives-the-loss",
+       "133.33%": "divides-the-wrong-way"
+      },
+      "show": "A ball is let go 80 cm above a mat and bounces back to 60 cm."
+     },
+     {
+      "id": "i28",
+      "a": "45%",
+      "no": {
+       "33%": "gives-the-loss",
+       "55%": "gives-the-loss"
+      },
+      "show": "A ball is let go 60 cm above a mat and bounces back to 27 cm."
+     },
+     {
+      "id": "i29",
+      "a": "75%",
+      "no": {
+       "25%": "gives-the-loss",
+       "7.5%": "forgets-g"
+      },
+      "show": "A hoist lifts 20 kg by 3 m (g = 10 N/kg). It draws 800 J."
+     },
+     {
+      "id": "i30",
+      "a": "80%",
+      "no": {
+       "8%": "forgets-g",
+       "20%": "gives-the-loss"
+      },
+      "show": "A hoist lifts 50 kg by 4 m (g = 10 N/kg). It draws 2,500 J."
+     },
+     {
+      "id": "i31",
+      "a": "60%",
+      "no": {
+       "6%": "forgets-g",
+       "40%": "gives-the-loss"
+      },
+      "show": "A hoist lifts 10 kg by 6 m (g = 10 N/kg). It draws 1,000 J."
+     },
+     {
+      "id": "i32",
+      "a": "60%",
+      "no": {
+       "6%": "forgets-g",
+       "40%": "gives-the-loss"
+      },
+      "show": "A hoist lifts 30 kg by 2 m (g = 10 N/kg). It draws 1,000 J."
+     }
+    ]
+   }
+  },
+  {
+   "id": "wanted-or-waste",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "eff",
+    "groups": {
+     "u": "useful",
+     "w": "waste"
+    },
+    "items": [
+     {
+      "t": "The heat of a toaster, for toasting bread",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The light of a desk lamp, for reading",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The sound of a doorbell",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The turning of a fan’s blades",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The heat of an iron, for shirts",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The motion of an electric train",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The warmth of a lamp over newly hatched chicks",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The sound of a loudspeaker at a concert",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The height that a load has gained on a crane",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The glow of a bicycle’s rear light",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The heat of a hair dryer",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The electricity that leaves a wind turbine",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The warmth from a radiator in a cold room",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The shaking of a phone set to buzz",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The warmth of a heating pad",
+      "g": "u",
+      "e": {
+       "w": "eff-as-w"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The warmth of an old bulb, for reading",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The hum of a refrigerator",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The warm air from a laptop",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The hot exhaust of a car",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The squeal of a train’s wheels",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The warmth in a phone charger",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The shaking of a washing machine that spins",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The warm case of a drill",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The noise of a hand mixer",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The heat in the wires of a long power line",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The light from the red-hot wires of a toaster",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The warm tires of a car after a trip",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The heat that leaves through the walls of an oven",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The warmth of the air round a bouncing ball, for the bounce",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The sound of a power saw",
+      "g": "w",
+      "e": {
+       "u": "eff-as-u"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-bounce-is-left",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a bare floor",
+      "q": "which share comes back after two bounces? multiply the shares"
+     },
+     {
+      "f": "a rug or a folded towel",
+      "q": "where did the missing energy go?"
+     },
+     {
+      "f": "a sheet of card on the floor",
+      "q": "is it nearer to the bare floor or to the rug?"
+     },
+     {
+      "f": "a bare floor, ball let go from half as high",
+      "q": "does the share change much?"
+     },
+     {
+      "f": "a cushion",
+      "q": "why is a poor bounce here a good thing, if you want to land softly?"
+     }
+    ]
+   },
+   "materials": "a light ball, such as one for table tennis or a small soft one; a ruler or tape measure; tape; paper and pencil",
+   "setup": "tape the measure upright against a wall or a chair leg | under the ball: {f} | start height: 50 cm, about knee high, the lower edge of the ball at the mark",
+   "ask": "let the ball go, do not push | read the height of the bounce at eye level, sitting on the floor; five goes, middle value | share kept = height back / 50, as a percent | {q} | say the whole sum: start energy = bounce + heat + sound | could any floor give more than 100 percent?",
+   "watch": [
+    {
+     "see": "the reading jumps about",
+     "means": "the eye was above or below the mark",
+     "next": "sit so that your eye is level with the bounce"
+    },
+    {
+     "see": "you say the energy is gone",
+     "means": "ball, floor and air are a tiny bit warmer, and you heard a click",
+     "next": "add the parts to 100 percent"
+    },
+    {
+     "see": "you ask what the bounce is for",
+     "means": "useful depends on the job",
+     "next": "name a device in which bounce is waste"
+    }
+   ],
+   "safety": "let go only from knee height; clear floor, so that nobody slips on the ball; a small ball is a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "check-the-advertisement",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Our motor gives 120 joules for every 100 joules you put in!",
+      "e": "that is 120 percent: energy would come from nothing"
+     },
+     {
+      "x": "This lamp has an efficiency of 30 percent, so 70 percent of the energy is destroyed.",
+      "e": "it turns into heat; nothing is destroyed: 30 + 70 = 100"
+     },
+     {
+      "x": "Two steps of 50 percent each: together 100 percent!",
+      "e": "0.5 × 0.5 = 0.25: 25 percent"
+     },
+     {
+      "x": "Draws 2,000 watts: twice as efficient as the one with 1,000 watts!",
+      "e": "watts tell how fast energy goes in, not which share is used; both could have 80 percent"
+     },
+     {
+      "x": "An electric heater wastes most of its energy as heat.",
+      "e": "heat is its job; nearly all of the electricity ends up as warmth in the room"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you read: “{x}”",
+   "ask": "which number or word cannot be right? | draw a bar for the energy put in; divide it into useful and waste | compare: {e} | write an honest advertisement for the same device",
+   "watch": [
+    {
+     "see": "you say it sounds good",
+     "means": "a bar shows it better than the words",
+     "next": "draw 100 squares and color the useful ones"
+    },
+    {
+     "see": "you call all heat waste",
+     "means": "it depends on the job",
+     "next": "think of a toaster"
+    },
+    {
+     "see": "you find the claim and can prove it",
+     "means": "you read advertisements like an engineer",
+     "next": "invent a false one that is hard to spot"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "useful-out-total-in, share-that-counts",
+  "new place": "how-much-bounce-is-left",
+  "find the error and counterexample": "check-the-advertisement"
+ },
+ "left_out": {
+  "forms of energy": "energy-conversion",
+  "percent sums": "percent-of-a-number",
+  "share-that-counts": "bare percent questions; the about text says: the whole is the energy put in, the part the useful energy that comes out, the percent the efficiency"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+  "https://openstax.org/books/physics/pages/9-3-simple-machines"
+ ],
+ "lines": {
+  "num.i1": "how large is its efficiency?",
+  "num.i1.why": "350 / 500 = 0.7; 0.7 × 100 = 70",
+  "num.i2": "how large is its efficiency?",
+  "num.i2.why": "600 / 800 = 0.75; 0.75 × 100 = 75",
+  "num.i3": "how large is its efficiency?",
+  "num.i3.why": "100 / 250 = 0.4; 0.4 × 100 = 40",
+  "num.i4": "how large is its efficiency?",
+  "num.i4.why": "320 / 400 = 0.8; 0.8 × 100 = 80",
+  "num.i5": "how much energy leaves it as light?",
+  "num.i5.why": "40/100 × 200 = 80",
+  "num.i6": "how much energy leaves it as light?",
+  "num.i6.why": "5/100 × 60 = 3",
+  "num.i7": "how much energy leaves it as light?",
+  "num.i7.why": "30/100 × 500 = 150",
+  "num.i8": "how much energy leaves it as light?",
+  "num.i8.why": "45/100 × 120 = 54",
+  "num.i9": "how much turns into heat and sound?",
+  "num.i9.why": "the total stays: 900 − 650 = 250, mostly heat",
+  "num.i10": "how much turns into heat and sound?",
+  "num.i10.why": "the total stays: 300 − 240 = 60, mostly heat",
+  "num.i11": "how much turns into heat and sound?",
+  "num.i11.why": "the total stays: 1,000 − 720 = 280, mostly heat",
+  "num.i12": "how much turns into heat and sound?",
+  "num.i12.why": "the total stays: 450 − 315 = 135, mostly heat",
+  "num.i13": "how much energy must be put in?",
+  "num.i13.why": "300 / 0.6 = 500",
+  "num.i14": "how much energy must be put in?",
+  "num.i14.why": "200 / 0.8 = 250",
+  "num.i15": "how much energy must be put in?",
+  "num.i15.why": "90 / 0.45 = 200",
+  "num.i16": "how much energy must be put in?",
+  "num.i16.why": "700 / 0.7 = 1,000",
+  "num.i17": "how large is the share in the end?",
+  "num.i17.why": "multiply the shares: 0.4 × 0.9 = 0.36, so 36 percent",
+  "num.i18": "how large is the share in the end?",
+  "num.i18.why": "multiply the shares: 0.5 × 0.8 = 0.4, so 40 percent",
+  "num.i19": "how large is the share in the end?",
+  "num.i19.why": "multiply the shares: 0.3 × 0.7 = 0.21, so 21 percent",
+  "num.i20": "how large is the share in the end?",
+  "num.i20.why": "multiply the shares: 0.45 × 0.6 = 0.27, so 27 percent",
+  "num.i21": "how many watts turn into waste?",
+  "num.i21.why": "useful: 80/100 × 500 = 400; rest: 500 − 400 = 100",
+  "num.i22": "how many watts turn into waste?",
+  "num.i22.why": "useful: 65/100 × 200 = 130; rest: 200 − 130 = 70",
+  "num.i23": "how many watts turn into waste?",
+  "num.i23.why": "useful: 90/100 × 1,500 = 1,350; rest: 1,500 − 1,350 = 150",
+  "num.i24": "how many watts turn into waste?",
+  "num.i24.why": "useful: 25/100 × 60 = 15; rest: 60 − 15 = 45",
+  "num.i25": "which share of its energy came back?",
+  "num.i25.why": "height goes with the energy: 30 / 50 = 0.6, so 60 percent",
+  "num.i26": "which share of its energy came back?",
+  "num.i26.why": "height goes with the energy: 26 / 40 = 0.65, so 65 percent",
+  "num.i27": "which share of its energy came back?",
+  "num.i27.why": "height goes with the energy: 60 / 80 = 0.75, so 75 percent",
+  "num.i28": "which share of its energy came back?",
+  "num.i28.why": "height goes with the energy: 27 / 60 = 0.45, so 45 percent",
+  "num.i29": "how large is its efficiency?",
+  "num.i29.why": "useful: 20 × 10 × 3 = 600; 600 / 800 = 0.75, so 75 percent",
+  "num.i30": "how large is its efficiency?",
+  "num.i30.why": "useful: 50 × 10 × 4 = 2,000; 2,000 / 2,500 = 0.8, so 80 percent",
+  "num.i31": "how large is its efficiency?",
+  "num.i31.why": "useful: 10 × 10 × 6 = 600; 600 / 1,000 = 0.6, so 60 percent",
+  "num.i32": "how large is its efficiency?",
+  "num.i32.why": "useful: 30 × 10 × 2 = 600; 600 / 1,000 = 0.6, so 60 percent",
+  "eff.u": "every item has its own reason",
+  "eff.r1": "that is its job",
+  "eff.r2": "the lamp is there for this",
+  "eff.r3": "it must be heard",
+  "eff.r4": "they move the air",
+  "eff.r5": "it smooths the cloth",
+  "eff.r6": "that is what the current is for",
+  "eff.r7": "here warmth is the job, and the light matters less",
+  "eff.r8": "people came to hear it",
+  "eff.r9": "it was to go up",
+  "eff.r10": "it is there to be seen",
+  "eff.r11": "it dries the hair",
+  "eff.r12": "the turbine was built for it",
+  "eff.r13": "the room is to get warm",
+  "eff.r14": "it tells you that someone calls",
+  "eff.r15": "it is there to warm",
+  "eff.w": "every item has its own reason",
+  "eff.r16": "you want light, and get mostly heat",
+  "eff.r17": "its job is to keep food cold",
+  "eff.r18": "you want sums and pictures",
+  "eff.r19": "it should drive, not heat the street",
+  "eff.r20": "it should move, not sing",
+  "eff.r21": "it should fill the battery",
+  "eff.r22": "it should wring out the clothes",
+  "eff.r23": "the bit should turn",
+  "eff.r24": "it should stir",
+  "eff.r25": "the energy should reach the town",
+  "eff.r26": "you want toast; the glow only comes with it",
+  "eff.r27": "that energy came from the fuel and did not help to move the car",
+  "eff.r28": "it should stay with the food",
+  "eff.r29": "it is missing at the next jump",
+  "eff.r30": "it should cut",
+  "eff": "for this job, what is this energy?"
+ }
+}

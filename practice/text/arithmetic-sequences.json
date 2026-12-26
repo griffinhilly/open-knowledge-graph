@@ -1,0 +1,184 @@
+{
+ "title": "Arithmetic sequences",
+ "intro": "You are learning how a list grows or falls by equal steps, and how to reach any term.",
+ "errors": {
+  "wants-it-to-grow": {
+   "means": "You expected the list to grow, but the number added may be negative or 0.",
+   "next": "Subtract each term from the next one."
+  },
+  "checks-one-pair-only": {
+   "means": "You tested one pair, and one pair always has some gap.",
+   "next": "Test every pair of neighbors."
+  },
+  "counts-terms-not-steps": {
+   "means": "You divided by the number of terms, but the steps are what count.",
+   "next": "Draw an arrow from each term to the next and count the arrows."
+  },
+  "accepts-a-part-of-a-place": {
+   "means": "Your number needs a place between two whole places, and there is none.",
+   "next": "Put the place back into the formula."
+  },
+  "gives-the-first-term": {
+   "means": "You gave a term of the list, but the question asks about the change.",
+   "next": "Subtract a term from the next one."
+  },
+  "divides-instead": {
+   "means": "You divided two neighbors, which finds a ratio and not a difference.",
+   "next": "Subtract the term before from the next term."
+  },
+  "counts-two-steps": {
+   "means": "You took the gap over two steps.",
+   "next": "Compare neighbors only."
+  },
+  "starts-at-zero": {
+   "means": "You put in n = 0, but the first term has n = 1.",
+   "next": "Put 1 in for n."
+  },
+  "gives-the-step": {
+   "means": "You gave the common difference, not the term.",
+   "next": "Put the place number in for n and work it out."
+  },
+  "gives-the-whole-gap": {
+   "means": "You gave the change over all the steps together.",
+   "next": "Count the steps between the two terms and divide by that."
+  },
+  "counts-one-step-only": {
+   "means": "You went one step, but there are more steps in between.",
+   "next": "Count the steps from one term to the other."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "multiplies-instead": {
+   "means": "You multiplied where something is added.",
+   "next": "Say in words what is done with the numbers, then do just that."
+  },
+  "swaps-the-two-numbers": {
+   "means": "The two numbers changed places.",
+   "next": "Ask which number is added at every step. That one stands in front of n."
+  }
+ },
+ "tasks": {
+  "far-along-the-line": {
+   "title": "Far along the list",
+   "about": "This checks that you can find a term far along without writing them all."
+  },
+  "a-formula-for-every-term": {
+   "title": "A formula for term n",
+   "about": "This checks that you can write a rule for any term."
+  },
+  "count-the-steps": {
+   "title": "Count the steps",
+   "about": "This checks that you count steps right, in lists and in stories."
+  },
+  "patterns-from-coins": {
+   "title": "Patterns from coins",
+   "materials": "about 40 coins, buttons or beans, paper and a pencil",
+   "setup": "Pattern 1 has {a} coins.\nEach next pattern has {d} more.",
+   "say": "1. Lay patterns 1, 2 and 3 side by side. Put the new {d} on one side each time.\n2. Write how many each has.\nCheck: {v}.\n3. Without laying it, say how many pattern {n} has. Write how you counted.\n4. Write a formula with n and check it on patterns 1, 2 and 3.\nCheck: {f}.\n5. Lay or draw pattern 5 and count.\nCheck: {c}.\n6. Which pattern needs {t} coins?\n7. Explain with your coins why the {d} coins are added n − 1 times, not n times.",
+   "watch": [
+    {
+     "see": "If your formula is {d} too high for every pattern:",
+     "means": "One step too many was counted.",
+     "next": "Count how many times {d} was added to get pattern 1."
+    },
+    {
+     "see": "If your last answer is not a whole number:",
+     "means": "A subtraction went wrong.",
+     "next": "Take the {a} coins of the start away first, then divide by {d}."
+    },
+    {
+     "see": "If the coins are pushed together in a heap:",
+     "means": "The pattern cannot be seen.",
+     "next": "Lay the start in one row and each step in its own row."
+    },
+    {
+     "see": "If all your checks fit:",
+     "means": "Three checks and the picture together make a good reason.",
+     "next": "Invent a pattern that loses coins and find its difference."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "arit.i1": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i1.why": "11 − 4, 18 − 11 and 25 − 18 are all 7.",
+  "arit.i2": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i2.why": "The next minus the one before: 24 − 30.",
+  "arit.i3": "What is added each time? Tap one. Then tap the check mark.",
+  "arit.i3.why": "2.5 − 2 = 0.5.",
+  "arit.i4": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i4.why": "The same number, 0, is added each time.",
+  "arit.i5": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i5.why": "The gap must stay the same.",
+  "arit.i6": "Is it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i6.why": "It may go on with −5, −10.",
+  "arit.i7": "Which expression gives term 20? Tap one. Then tap the check mark.",
+  "arit.i7.why": "From term 1 to term 20 there are 19 steps.",
+  "arit.i8": "Which expression gives term 11? Tap one. Then tap the check mark.",
+  "arit.i8.why": "10 steps of −4.",
+  "arit.i9": "What is the first term? Tap one. Then tap the check mark.",
+  "arit.i9.why": "Put n = 1: 5 + 2.",
+  "arit.i10": "What is the common difference? Tap one. Then tap the check mark.",
+  "arit.i10.why": "7, 12, 17: each n brings one more 5.",
+  "arit.i11": "What is added from term to term? Tap one. Then tap the check mark.",
+  "arit.i11.why": "37, 34, 31.",
+  "arit.i12": "Which formula fits? Tap one. Then tap the check mark.",
+  "arit.i12.why": "n = 1 gives 6, n = 2 gives 10.",
+  "arit.i13": "How large is one step? Tap one. Then tap the check mark.",
+  "arit.i13.why": "31 − 19 = 12 over 3 steps.",
+  "arit.i14": "What is term 1? Tap one. Then tap the check mark.",
+  "arit.i14.why": "3 steps back: 19 − 12.",
+  "arit.i15": "Which term is 65? Tap one. Then tap the check mark.",
+  "arit.i15.why": "(65 − 5) / 3 = 20 steps, so it is term 21.",
+  "arit.i16": "Is 50 in the list? Tap one. Then tap the check mark.",
+  "arit.i16.why": "46 is term 8 and 52 is term 9.",
+  "arit.i17": "Which is the first term below 0? Tap one. Then tap the check mark.",
+  "arit.i17.why": "After 14 steps it is 2, after 15 steps −5. That is term 16.",
+  "arit.i18": "How many seats has row 15? Tap one. Then tap the check mark.",
+  "arit.i18.why": "12 + 14 · 2.",
+  "arit.i19": "What have you paid after 10 hours? Tap one. Then tap the check mark.",
+  "arit.i19.why": "After 1 hour it is 8. Then 9 more steps of 3: 8 + 27.",
+  "arit.i20": "Where is post 9? Tap one. Then tap the check mark.",
+  "arit.i20.why": "Between 9 posts there are 8 gaps.",
+  "arit.i21": "When does the 5th bus come? Tap one. Then tap the check mark.",
+  "arit.i21.why": "4 steps of 12 minutes are 48 minutes.",
+  "arit.i22": "How many pages are that? Tap one. Then tap the check mark.",
+  "arit.i22.why": "30 − 14 = 16 steps, and one more page than steps.",
+  "arit.i23": "What is wrong with every term? Tap one. Then tap the check mark.",
+  "arit.i23.why": "Test n = 1: it gives a₁ + d, which is the second term.",
+  "arit.i24": "What do they show? Tap one. Then tap the check mark.",
+  "arit.i24.why": "Each step to the right goes 3 up.",
+  "arit.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i25.why": "There are 29 steps: 7 + 145 = 152.",
+  "arit.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i26.why": "Next minus before: 14 − 18 = −4. Term 10 is −18.",
+  "arit.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arit.i27.why": "3 + 6n − 6 = 6n − 3. For n = 1 it is 3.",
+  "arit.i28": "When is this true? Tap one. Then tap the check mark.",
+  "arit.i28.why": "It is d above one and d below the other, whatever d is.",
+  "arit.i29": "What is term 6? Tap one. Then tap the check mark.",
+  "arit.i29.why": "Five steps of 4.",
+  "arit.i30": "Which two numbers make it arithmetic? Tap one. Then tap the check mark.",
+  "arit.i30.why": "21 over 3 steps is 7 each.",
+  "arit.i31": "In which week is A equal to B? Tap one. Then tap the check mark.",
+  "arit.i31.why": "12 more are needed: 4 steps after week 1."
+ }
+}

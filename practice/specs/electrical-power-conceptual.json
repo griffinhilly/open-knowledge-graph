@@ -1,0 +1,978 @@
+{
+ "topic": "electrical-power-conceptual",
+ "learner": "self",
+ "understand": {
+  "rule": "electric power = current × voltage; 1 watt = 1 ampere × 1 volt = 1 joule each second",
+  "bill": "energy = power × time; in kilowatt-hours: kilowatts × hours",
+  "square": "in the same resistor twice the current gives four times the heat, since the voltage doubles too",
+  "not": "watts tell what a device draws, not how well it does its job; an LED of 9 watts can give as much light as an old bulb of 60",
+  "load": "all devices on one line add up; too much current makes wires hot"
+ },
+ "can": {
+  "mul": {
+   "claim": "produce",
+   "does": "finds power, current or voltage in I × V = P"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out power, current, energy and cost"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether power or time makes a difference on the bill"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "works out current, energy and cost from a printed label"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about watts"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "works with the two numbers and the sign in sight",
+   "suggests": "the gap stands at another place",
+   "next": "say the whole line aloud, with “what” in the gap"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a small slip in counting",
+   "next": "put your answer back into the line and check"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "a slip in the table",
+   "next": "put your answer back into the line and check"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part only",
+   "suggests": "the other part of the number was left out",
+   "next": "take the tens and the ones both"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way round",
+   "suggests": "the two numbers have changed places",
+   "next": "ask what is shared, and among how many"
+  },
+  "forgets-the-thousand": {
+   "looks": "leaves the watts as they are",
+   "suggests": "a kilowatt is a thousand watts",
+   "next": "divide by 1,000 first"
+  },
+  "takes-power-for-energy": {
+   "looks": "gives the power as if it were energy",
+   "suggests": "watts tell joules for each second",
+   "next": "multiply by the seconds"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "ignores-the-square": {
+   "looks": "changes it only as much as the speed",
+   "suggests": "the speed is squared",
+   "next": "twice the speed is 2 × 2 times"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "counts-one-device": {
+   "looks": "counts one device only",
+   "suggests": "the strip must carry both currents",
+   "next": "add the amperes first"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "bill-as-p": {
+   "looks": "puts it under “more watts”",
+   "suggests": "the device seems to do more",
+   "next": "is it drawing more each second, or only running longer?"
+  },
+  "bill-as-t": {
+   "looks": "puts it under “more time”",
+   "suggests": "the device is used more",
+   "next": "are the watts the same, and only the hours longer?"
+  },
+  "bill-as-n": {
+   "looks": "puts it under “no more energy than before”",
+   "suggests": "it looks or sounds like a change",
+   "next": "do watts or hours really go up?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "amperes-times-volts",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "items": 8,
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     12,
+     48
+    ],
+    "max": 440,
+    "empty": "any"
+   }
+  },
+  {
+   "id": "watts-and-the-bill",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "60 W",
+      "no": {
+       "240 W": "divides-instead",
+       "6 W": "slips-a-place"
+      },
+      "show": "A device draws 0.5 A at 120 V."
+     },
+     {
+      "id": "i2",
+      "a": "36 W",
+      "no": {
+       "4 W": "divides-instead",
+       "15 W": "adds-instead"
+      },
+      "show": "A device draws 3 A at 12 V."
+     },
+     {
+      "id": "i3",
+      "a": "48 W",
+      "no": {
+       "26 W": "adds-instead",
+       "12 W": "divides-instead"
+      },
+      "show": "A device draws 2 A at 24 V."
+     },
+     {
+      "id": "i4",
+      "a": "1,200 W",
+      "no": {
+       "130 W": "adds-instead",
+       "12 W": "divides-instead"
+      },
+      "show": "A device draws 10 A at 120 V."
+     },
+     {
+      "id": "i5",
+      "a": "0.5 A",
+      "no": {
+       "7,200 A": "multiplies-instead",
+       "2 A": "divides-the-wrong-way"
+      },
+      "show": "A label says 60 W, 120 V."
+     },
+     {
+      "id": "i6",
+      "a": "10 A",
+      "no": {
+       "0.1 A": "divides-the-wrong-way",
+       "100 A": "slips-a-place"
+      },
+      "show": "A label says 1,200 W, 120 V."
+     },
+     {
+      "id": "i7",
+      "a": "3 A",
+      "no": {
+       "30 A": "slips-a-place",
+       "432 A": "multiplies-instead"
+      },
+      "show": "A label says 36 W, 12 V."
+     },
+     {
+      "id": "i8",
+      "a": "15 A",
+      "no": {
+       "150 A": "slips-a-place",
+       "216,000 A": "multiplies-instead"
+      },
+      "show": "A label says 1,800 W, 120 V."
+     },
+     {
+      "id": "i9",
+      "a": "3 kWh",
+      "no": {
+       "3,000 kWh": "forgets-the-thousand",
+       "30 kWh": "slips-a-place"
+      },
+      "show": "A device of 1,500 W runs for 2 hours."
+     },
+     {
+      "id": "i10",
+      "a": "0.3 kWh",
+      "no": {
+       "0.06 kWh": "takes-power-for-energy",
+       "3 kWh": "slips-a-place"
+      },
+      "show": "A device of 60 W runs for 5 hours."
+     },
+     {
+      "id": "i11",
+      "a": "2 kWh",
+      "no": {
+       "0.2 kWh": "takes-power-for-energy",
+       "2,000 kWh": "forgets-the-thousand"
+      },
+      "show": "A device of 200 W runs for 10 hours."
+     },
+     {
+      "id": "i12",
+      "a": "0.4 kWh",
+      "no": {
+       "4 kWh": "slips-a-place",
+       "400 kWh": "forgets-the-thousand"
+      },
+      "show": "A device of 800 W runs for 0.5 hours."
+     },
+     {
+      "id": "i13",
+      "a": "90 cents",
+      "no": {
+       "2.5 cents": "divides-instead",
+       "21 cents": "adds-instead"
+      },
+      "show": "A heater used 6 kWh. One kilowatt-hour costs 15 cents here."
+     },
+     {
+      "id": "i14",
+      "a": "50 cents",
+      "no": {
+       "22.5 cents": "adds-instead",
+       "8 cents": "divides-instead"
+      },
+      "show": "A heater used 2.5 kWh. One kilowatt-hour costs 20 cents here."
+     },
+     {
+      "id": "i15",
+      "a": "120 cents",
+      "no": {
+       "34 cents": "adds-instead",
+       "12 cents": "slips-a-place"
+      },
+      "show": "A heater used 4 kWh. One kilowatt-hour costs 30 cents here."
+     },
+     {
+      "id": "i16",
+      "a": "8 cents",
+      "no": {
+       "32 cents": "divides-instead",
+       "16.5 cents": "adds-instead"
+      },
+      "show": "A heater used 0.5 kWh. One kilowatt-hour costs 16 cents here."
+     },
+     {
+      "id": "i17",
+      "a": "20 W",
+      "no": {
+       "5 W": "thinks-nothing-changes",
+       "10 W": "ignores-the-square"
+      },
+      "show": "A resistor turns 5 W into heat. The current through it is made 2 times as large."
+     },
+     {
+      "id": "i18",
+      "a": "36 W",
+      "no": {
+       "1.33 W": "turns-the-rule-round",
+       "12 W": "ignores-the-square"
+      },
+      "show": "A resistor turns 4 W into heat. The current through it is made 3 times as large."
+     },
+     {
+      "id": "i19",
+      "a": "80 W",
+      "no": {
+       "20 W": "thinks-nothing-changes",
+       "40 W": "ignores-the-square"
+      },
+      "show": "A resistor turns 20 W into heat. The current through it is made 2 times as large."
+     },
+     {
+      "id": "i20",
+      "a": "48 W",
+      "no": {
+       "12 W": "ignores-the-square",
+       "0.75 W": "turns-the-rule-round"
+      },
+      "show": "A resistor turns 3 W into heat. The current through it is made 4 times as large."
+     },
+     {
+      "id": "i21",
+      "a": "840 W",
+      "no": {
+       "1,200 W": "multiplies-instead",
+       "600 W": "counts-one-device"
+      },
+      "show": "A strip feeds a device with 5 A and one with 2 A, at 120 V."
+     },
+     {
+      "id": "i22",
+      "a": "840 W",
+      "no": {
+       "1,440 W": "multiplies-instead",
+       "480 W": "counts-one-device"
+      },
+      "show": "A strip feeds a device with 3 A and one with 4 A, at 120 V."
+     },
+     {
+      "id": "i23",
+      "a": "840 W",
+      "no": {
+       "720 W": "counts-one-device",
+       "120 W": "counts-one-device"
+      },
+      "show": "A strip feeds a device with 1 A and one with 6 A, at 120 V."
+     },
+     {
+      "id": "i24",
+      "a": "1,080 W",
+      "no": {
+       "2,400 W": "multiplies-instead",
+       "480 W": "counts-one-device"
+      },
+      "show": "A strip feeds a device with 4 A and one with 5 A, at 120 V."
+     },
+     {
+      "id": "i25",
+      "a": "5 kWh",
+      "no": {
+       "6 kWh": "gives-the-other-part",
+       "50 kWh": "slips-a-place"
+      },
+      "show": "A lamp of 60 W is swapped for an LED of 10 W with the same light. It shines 100 hours."
+     },
+     {
+      "id": "i26",
+      "a": "3 kWh",
+      "no": {
+       "3.75 kWh": "gives-the-other-part",
+       "30 kWh": "slips-a-place"
+      },
+      "show": "A lamp of 75 W is swapped for an LED of 15 W with the same light. It shines 50 hours."
+     },
+     {
+      "id": "i27",
+      "a": "7 kWh",
+      "no": {
+       "70 kWh": "slips-a-place",
+       "1 kWh": "gives-the-other-part"
+      },
+      "show": "A lamp of 40 W is swapped for an LED of 5 W with the same light. It shines 200 hours."
+     },
+     {
+      "id": "i28",
+      "a": "2.4 kWh",
+      "no": {
+       "24 kWh": "slips-a-place",
+       "3 kWh": "gives-the-other-part"
+      },
+      "show": "A lamp of 100 W is swapped for an LED of 20 W with the same light. It shines 30 hours."
+     },
+     {
+      "id": "i29",
+      "a": "4 hours",
+      "no": {
+       "9 hours": "subtracts-instead",
+       "0.25 hours": "divides-the-wrong-way"
+      },
+      "show": "A battery holds 12 Wh. A lamp draws 3 W from it."
+     },
+     {
+      "id": "i30",
+      "a": "10 hours",
+      "no": {
+       "250 hours": "multiplies-instead",
+       "45 hours": "subtracts-instead"
+      },
+      "show": "A battery holds 50 Wh. A lamp draws 5 W from it."
+     },
+     {
+      "id": "i31",
+      "a": "3 hours",
+      "no": {
+       "0.33 hours": "divides-the-wrong-way",
+       "6.75 hours": "multiplies-instead"
+      },
+      "show": "A battery holds 4.5 Wh. A lamp draws 1.5 W from it."
+     },
+     {
+      "id": "i32",
+      "a": "2.5 hours",
+      "no": {
+       "160 hours": "multiplies-instead",
+       "12 hours": "subtracts-instead"
+      },
+      "show": "A battery holds 20 Wh. A lamp draws 8 W from it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-more-on-the-bill",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bill",
+    "groups": {
+     "p": "more watts",
+     "t": "more time",
+     "n": "no more energy than before"
+    },
+    "items": [
+     {
+      "t": "The hair dryer is set from low to high for the same five minutes.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "An old bulb of 40 W is swapped for one of 100 W, same hours.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A larger motor does the pumping in the same hour a day.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A heater runs with both bars glowing instead of one.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The oven is replaced by one with twice the kilowatts, same cooking time.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A second lamp shines beside the first every evening from 6 to 8.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The new game computer draws 400 W, the old one 150 W, same hours.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The fan runs on step 3 instead of step 1 all night.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A new TV with a much larger screen is on as long as the old one was.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The iron is set to linen instead of silk for the same half hour.",
+      "g": "p",
+      "e": {
+       "t": "bill-as-t",
+       "n": "bill-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The porch light burns until dawn instead of midnight.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A child forgets to turn off the radio at noon.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The aquarium pump works through the holidays too.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The washer is run on Tuesday and on Friday, not on Friday only.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The movie is an hour longer, same TV.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The desk lamp is on for homework and then for reading.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "In winter the same lamp is lit two hours earlier.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The charger of a scooter is needed every day now, not once a week.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The fan is left running while nobody is home.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A slow cooker is set to eight hours instead of six, same step.",
+      "g": "t",
+      "e": {
+       "p": "bill-as-p",
+       "n": "bill-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A lamp is moved from the shelf to the desk.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The radio plays news instead of music, equally loud.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Two lamps of 5 W take the place of one of 10 W, same hours.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "An LED of 9 W gives the light of the old 60 W bulb.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A device of 1,000 W runs one hour instead of one of 500 W for two.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The lamp gets a blue shade.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The cord of the fan is tied up neatly.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The same movie is watched by four people instead of one.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The kettle is filled with half the water, just what is needed.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The laundry is done at night instead of by day.",
+      "g": "n",
+      "e": {
+       "p": "bill-as-p",
+       "t": "bill-as-t"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-label",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "hair dryer, 1,800 W, 10 minutes a day",
+      "r": "15 A; 0.3 kWh; 6 cents a day"
+     },
+     {
+      "l": "LED lamp, 9 W, 5 hours a day",
+      "r": "0.075 A; 0.045 kWh; 0.9 cents a day"
+     },
+     {
+      "l": "space heater, 1,500 W, 4 hours a day",
+      "r": "12.5 A; 6 kWh; 120 cents a day"
+     },
+     {
+      "l": "game computer, 300 W, 2 hours a day",
+      "r": "2.5 A; 0.6 kWh; 12 cents a day"
+     },
+     {
+      "l": "refrigerator, 60 W on average, 24 hours a day",
+      "r": "0.5 A on average; 1.44 kWh; 28.8 cents a day"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a calculator",
+   "setup": "a printed label: {l} | 120 V; one kilowatt-hour costs 20 cents in this sum",
+   "ask": "current: watts / 120 | hours: minutes / 60 | energy: kilowatts × hours | cost: kilowatt-hours × 20 | compare: {r} | a normal line at home often carries at most 15 A: which pair of the five devices goes furthest over that? | which costs most in a month: the strongest one, or the one that runs longest?",
+   "watch": [
+    {
+     "see": "you forget to turn watts into kilowatts",
+     "means": "the answer is a thousand times too large",
+     "next": "would a lamp cost 9 dollars a day?"
+    },
+    {
+     "see": "you look only at the watts",
+     "means": "time counts just as much",
+     "next": "compare hair dryer and refrigerator"
+    },
+    {
+     "see": "you add the amperes",
+     "means": "that is what the wires feel",
+     "next": "hair dryer and heater: 15 + 12.5 = 27.5 A, far too much"
+    }
+   ],
+   "safety": "read printed or made-up labels on paper; do not unplug, turn over, open or touch a device to find its label; a heater goes straight into a wall outlet, never on a power strip"
+  },
+  {
+   "id": "mend-the-watt-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "More watts, more light.",
+      "e": "an LED of 9 W can give as much light as an old bulb of 60 W; the light itself is told in lumens"
+     },
+     {
+      "x": "More volts always means more power.",
+      "e": "120 V × 0.1 A = 12 W; 12 V × 5 A = 60 W"
+     },
+     {
+      "x": "The strongest device always costs the most.",
+      "e": "1,800 W for 10 minutes: 0.3 kWh; 60 W for 24 hours: 1.44 kWh"
+     },
+     {
+      "x": "Twice the current in the same wire: twice the heat.",
+      "e": "four times: 2 A through 3 Ω: 6 V, 12 W; 4 A: 12 V, 48 W"
+     },
+     {
+      "x": "We pay for watts.",
+      "e": "we pay for kilowatt-hours: watts × time"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | which second number was left out?",
+   "watch": [
+    {
+     "see": "you compare one number only",
+     "means": "power takes two, the bill takes three",
+     "next": "volts, amperes, hours"
+    },
+    {
+     "see": "you square without saying why",
+     "means": "the voltage across it grows as well",
+     "next": "work out both cases with V = I × R"
+    },
+    {
+     "see": "you ask for lumens in the store",
+     "means": "well done",
+     "next": "which label tells you what the lamp costs, and which how bright it is?"
+    }
+   ],
+   "safety": "read printed or made-up labels on paper; do not unplug, turn over, open or touch a device to find its label"
+  }
+ ],
+ "jobs": {
+  "number": "watts-and-the-bill, amperes-times-volts",
+  "new place": "read-the-label",
+  "find the error and counterexample": "mend-the-watt-claim"
+ },
+ "left_out": {
+  "power in general": "power-concept",
+  "useful share": "efficiency",
+  "amperes-times-volts": "bare products with a gap; the about text says: the first number is the current in amperes, the second the voltage in volts, the last the power in watts; made-up devices on low voltage"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/19-4-electric-power"
+ ],
+ "lines": {
+  "num.i1": "how large is its power?",
+  "num.i1.why": "current × voltage: 0.5 × 120 = 60",
+  "num.i2": "how large is its power?",
+  "num.i2.why": "current × voltage: 3 × 12 = 36",
+  "num.i3": "how large is its power?",
+  "num.i3.why": "current × voltage: 2 × 24 = 48",
+  "num.i4": "how large is its power?",
+  "num.i4.why": "current × voltage: 10 × 120 = 1,200",
+  "num.i5": "how much current does the device draw?",
+  "num.i5.why": "current = power / voltage: 60 / 120 = 0.5",
+  "num.i6": "how much current does the device draw?",
+  "num.i6.why": "current = power / voltage: 1,200 / 120 = 10",
+  "num.i7": "how much current does the device draw?",
+  "num.i7.why": "current = power / voltage: 36 / 12 = 3",
+  "num.i8": "how much current does the device draw?",
+  "num.i8.why": "current = power / voltage: 1,800 / 120 = 15",
+  "num.i9": "how much energy does it use?",
+  "num.i9.why": "1,500 W = 1.5 kW; 1.5 × 2 = 3",
+  "num.i10": "how much energy does it use?",
+  "num.i10.why": "60 W = 0.06 kW; 0.06 × 5 = 0.3",
+  "num.i11": "how much energy does it use?",
+  "num.i11.why": "200 W = 0.2 kW; 0.2 × 10 = 2",
+  "num.i12": "how much energy does it use?",
+  "num.i12.why": "800 W = 0.8 kW; 0.8 × 0.5 = 0.4",
+  "num.i13": "how many cents does that cost?",
+  "num.i13.why": "6 × 15 = 90",
+  "num.i14": "how many cents does that cost?",
+  "num.i14.why": "2.5 × 20 = 50",
+  "num.i15": "how many cents does that cost?",
+  "num.i15.why": "4 × 30 = 120",
+  "num.i16": "how many cents does that cost?",
+  "num.i16.why": "0.5 × 16 = 8",
+  "num.i17": "how much heat each second is it now?",
+  "num.i17.why": "current and voltage both grow 2 times: 2 × 2 = 4; 5 × 4 = 20",
+  "num.i18": "how much heat each second is it now?",
+  "num.i18.why": "current and voltage both grow 3 times: 3 × 3 = 9; 4 × 9 = 36",
+  "num.i19": "how much heat each second is it now?",
+  "num.i19.why": "current and voltage both grow 2 times: 2 × 2 = 4; 20 × 4 = 80",
+  "num.i20": "how much heat each second is it now?",
+  "num.i20.why": "current and voltage both grow 4 times: 4 × 4 = 16; 3 × 16 = 48",
+  "num.i21": "how much power does the strip carry?",
+  "num.i21.why": "5 + 2 = 7 A; 7 × 120 = 840",
+  "num.i22": "how much power does the strip carry?",
+  "num.i22.why": "3 + 4 = 7 A; 7 × 120 = 840",
+  "num.i23": "how much power does the strip carry?",
+  "num.i23.why": "1 + 6 = 7 A; 7 × 120 = 840",
+  "num.i24": "how much power does the strip carry?",
+  "num.i24.why": "4 + 5 = 9 A; 9 × 120 = 1,080",
+  "num.i25": "how much energy is saved?",
+  "num.i25.why": "60 − 10 = 50 W; 50 × 100 = 5,000 Wh = 5 kWh",
+  "num.i26": "how much energy is saved?",
+  "num.i26.why": "75 − 15 = 60 W; 60 × 50 = 3,000 Wh = 3 kWh",
+  "num.i27": "how much energy is saved?",
+  "num.i27.why": "40 − 5 = 35 W; 35 × 200 = 7,000 Wh = 7 kWh",
+  "num.i28": "how much energy is saved?",
+  "num.i28.why": "100 − 20 = 80 W; 80 × 30 = 2,400 Wh = 2.4 kWh",
+  "num.i29": "how long does the lamp shine?",
+  "num.i29.why": "time = energy / power: 12 / 3 = 4",
+  "num.i30": "how long does the lamp shine?",
+  "num.i30.why": "time = energy / power: 50 / 5 = 10",
+  "num.i31": "how long does the lamp shine?",
+  "num.i31.why": "time = energy / power: 4.5 / 1.5 = 3",
+  "num.i32": "how long does the lamp shine?",
+  "num.i32.why": "time = energy / power: 20 / 8 = 2.5",
+  "bill.p": "every item has its own reason",
+  "bill.r1": "it draws more each second",
+  "bill.r2": "more each second",
+  "bill.r3": "the label shows more",
+  "bill.r4": "twice the heat each second",
+  "bill.r5": "more each second",
+  "bill.r6": "both add up",
+  "bill.r7": "more each second",
+  "bill.r8": "the motor draws more",
+  "bill.r9": "a larger picture draws more here",
+  "bill.r10": "it heats for a larger part of the half hour, so on average it draws more",
+  "bill.t": "every item has its own reason",
+  "bill.r11": "the same watts",
+  "bill.r12": "it goes on drawing the same",
+  "bill.r13": "more days, same pump",
+  "bill.r14": "twice the hours",
+  "bill.r15": "watts unchanged",
+  "bill.r16": "two evenings’ worth in one",
+  "bill.r17": "earlier dark, more hours",
+  "bill.r18": "more charging hours",
+  "bill.r19": "same step, more hours",
+  "bill.r20": "two hours more",
+  "bill.n": "every item has its own reason",
+  "bill.r21": "same watts, same hours",
+  "bill.r22": "it draws the same",
+  "bill.r23": "5 + 5 = 10",
+  "bill.r24": "far fewer watts",
+  "bill.r25": "1 kWh both times",
+  "bill.r26": "the shade changes the light, not the draw",
+  "bill.r27": "watts and hours stay",
+  "bill.r28": "one TV, one time",
+  "bill.r29": "it is done sooner",
+  "bill.r30": "the same energy; the price may differ in some places",
+  "bill": "a device is used in another way: why does the bill change, or not?"
+ }
+}

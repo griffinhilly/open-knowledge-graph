@@ -25,44 +25,81 @@ status: validated
 # Introduction to Control Systems
 
 ## Core Idea
-A control system automatically regulates a process to maintain a desired output. It consists of four elements: a set point (the desired value), a sensor (measuring the actual value), a controller (computing what action to take based on the error), and an actuator (executing the action). The simplest controller is on-off control (like a thermostat), but more sophisticated proportional control adjusts the actuator output in proportion to the error -- a large error produces a large correction, while a small error produces a small correction. Control systems are the foundation of automation, enabling everything from cruise control in cars to temperature regulation in buildings to precise manufacturing.
+A control loop keeps something where you want it: warmth, speed or a level. The set point says what you want, and a sensor says what is. A controller compares the two and decides, and an actuator acts. The difference, set point minus actual value, is called the error. Then the loop starts again, many times.
 
 ## How It's Best Learned
-Build a proportional controller for a simple system: a fan speed controller that adjusts based on temperature. Start with on-off control (fan fully on or fully off) and observe the oscillation. Then implement proportional control (fan speed proportional to the temperature error) and observe the smoother response. Compare the two approaches on a graph of temperature vs. time. Discuss why a cruise control system that only applied full throttle or no throttle would result in jerky, uncomfortable driving.
+1. On paper, draw a tank with the set point 20 cm. It starts at 10 cm, and each minute 4 cm run out.
+
+2. Rule A, on-off: below 20, 8 cm go in. Otherwise nothing goes in.
+
+3. Go minute by minute. You get 10, 14, 18, 22, 18, 22.
+
+4. Rule B, proportional: as many cm go in as the error is large. You get 10, 16, 16, 16.
+
+5. Draw both as dots over time.
+
+6. Rule C: twice the error goes in. You get 10, 26, 22, 18, 18.
+
+7. Compare: which rule swings, which stays too low, and which overshoots?
+
+If you are stuck, do this each minute: read the level, subtract it from 20, let water in, take off 4. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Control systems require computers. (Mechanical control systems predate computers by centuries. The centrifugal governor on steam engines, the float valve in a toilet, and the bimetallic strip in a thermostat are all control systems using purely mechanical or thermal feedback.)
-- Proportional control always eliminates error. (Proportional control reduces error but often leaves a small steady-state error -- the system settles close to but not exactly at the set point. Eliminating this residual error requires integral control, which is part of the PID controller studied in later courses.)
-- Faster corrections always produce better control. (Overly aggressive corrections can cause the system to overshoot and oscillate. Good control balances responsiveness (reacting quickly to errors) with stability (not overcorrecting). This balance is called tuning.)
-- Control systems are only for industrial applications. (Your body's temperature regulation, the autofocus in a camera, the anti-lock braking system in a car, and the auto-brightness on your phone screen are all control systems.)
+- “Control needs a computer.” A float in a tank does it, and steam engines had swinging balls.
+- “Proportional control ends exactly at the target.” It mostly ends a little off, because without an error it would do nothing.
+- The idea that “more gain is better” goes wrong. The loop gets quicker, but then it overshoots and swings.
+- “A strong heater reaches the target best.” Full power up to the last moment shoots past it.
+- “If something fails, the loop will notice.” It believes its sensor, so the safe side has to be planned.
 
 ## Questions
 
 ```yaml
-- question: "A cruise control system in a car maintains speed by adjusting the throttle. What are the four elements of this control system?"
+- question: "A tank has the set point 20 cm. A float shows 16. A chip works out “4 too low”, and a valve opens. Which part is which?"
   type: multiple-choice
-  options: ["Engine, wheels, road, driver", "Set point (desired speed), sensor (speedometer), controller (cruise control computer), actuator (throttle)", "Gas pedal, brake pedal, steering wheel, speedometer", "Battery, alternator, fuel pump, transmission"]
+  options: ["Float: controller; chip: sensor; valve: actuator", "Float: sensor; chip: controller; valve: actuator", "Float: sensor; chip: actuator; valve: controller", "Float: actuator; chip: controller; valve: sensor"]
   answer: 1
-  explanation: "The driver sets the desired speed (set point). The speedometer measures actual speed (sensor). The cruise control computer calculates the needed throttle adjustment (controller). The throttle mechanism adjusts fuel delivery to the engine (actuator). The loop runs continuously: measure speed, compare to set point, adjust throttle."
+  explanation: "The float finds out how things are, so it is the sensor. The chip compares 16 with 20 and decides, so it is the controller. The valve lets water in, so it is the actuator. Ask of each part: does it measure, decide or act?"
 
 - question: "On-off control produces the same result as proportional control -- it just uses simpler hardware."
   type: true-false
   answer: false
-  explanation: "On-off control produces oscillation around the set point because the actuator is always at maximum or zero. Proportional control produces a smoother response by adjusting the actuator output proportionally to the error. The control quality is fundamentally different, not just the hardware."
+  explanation: "On-off control knows only full power and none, so the value swings up and down around the set point. Proportional control does more for a large error and less for a small one. So it comes to the set point more smoothly."
 
 - question: "What would happen to a room temperature control system if the temperature sensor broke and always reported 18°C regardless of actual temperature?"
   type: short-answer
-  answer: "If the set point is above 18°C, the controller would think the room is always too cold and run the heater continuously, overheating the room dangerously. If the set point is below 18°C, the heater would never turn on and the room would get cold. The system has lost its feedback connection to reality and can no longer regulate properly."
-  explanation: "This illustrates why sensor reliability is critical in control systems. A faulty sensor breaks the feedback loop -- the system no longer knows its actual state and makes corrections based on false information. Safety systems often include redundant sensors or plausibility checks to detect sensor failures."
+  answer: "If the set point is above 18 °C, the controller always sees a room that is too cold. The heater never stops, and the room gets far too hot. If the set point is below 18 °C, the heater never starts and the room gets cold."
+  explanation: "A loop trusts its sensor. With a wrong reading it corrects in the wrong way. So important machines have two sensors, or they check whether a reading can be true."
 ```
 
 ## Explainer
-You have already learned about sensors that measure the physical world and feedback loops that compare measurements to desired values. **Control systems** formalize these ideas into a complete engineering discipline: the science of making systems regulate themselves automatically.
+You ride a bike along a line. Your eyes see where you are. A bit too far left, so you steer a bit to the right. That is a control loop.
 
-The basic control loop has four parts. The **set point** is what you want -- 72 degrees in a room, 60 mph on a highway, 1,000 RPM on a motor. The **sensor** measures the actual value. The **controller** calculates the difference (error = set point - actual) and decides what to do. The **actuator** carries out the controller's decision -- opening a valve, adjusting a motor speed, or activating a heater. The loop runs continuously: measure, compare, adjust, measure, compare, adjust.
+A loop has four parts. The set point is what you want: the line. The sensor finds out what is: your eyes. The controller compares and decides: your brain. The actuator acts: your arms.
 
-The simplest controller is **on-off control** (also called bang-bang control). If the temperature is below the set point, the heater is fully on. If above, it is fully off. This works but produces constant cycling: the heater overshoots the target because it is at full power right up until the temperature crosses the set point, then the room cools below the target before the heater kicks on again. A thermostat clicking on and off repeatedly is on-off control in action.
+The difference is called the error:
 
-**Proportional control** is a significant improvement. Instead of full-on or full-off, the controller adjusts the actuator output in proportion to the error. If the room is 10 degrees below the set point, the heater runs at high power. If it is only 1 degree below, the heater runs at low power. As the temperature approaches the target, the heater gradually reduces its output, resulting in a smooth approach rather than a jarring overshoot. The proportional constant (called the **gain**) determines how aggressively the controller responds.
+error = set point − actual value
 
-However, proportional control has a subtle limitation: it often leaves a small residual error. If the heater needs to run at 30% power to maintain the set point temperature, the proportional controller can only produce 30% output if there is some non-zero error. This means the steady-state temperature settles slightly below the set point. Advanced courses cover how **integral** and **derivative** terms (forming the famous **PID controller**) address this and other issues. For now, the key insight is that control systems transform passive systems into active, self-regulating ones -- one of the most powerful ideas in all of engineering.
+Too cold means a positive error, so more heat is needed.
+
+The simplest rule is on-off: below the target full power, above it nothing. It is cheap, but the value swings. A small gap between “on” and “off” is called the dead band. It keeps the machine from switching all the time.
+
+A finer rule is proportional control. The larger the error, the stronger the action:
+
+output = gain × error
+
+The gain says how strongly the loop reacts.
+
+Here is a worked example. A tank has the set point 20 cm. It starts at 10 cm, and each minute 4 cm run out.
+
+1. With gain 1, the error is 20 − 10 = 10. So 10 cm go in and 4 run out. Now the level is 16.
+2. The error is 4. So 4 cm go in and 4 run out. It is 16 again.
+3. It stays at 16. That is smooth, but 4 too low. An error of 4 is needed to make up the loss.
+4. With gain 2 the levels are 10, 26, 22, 18, 18. It overshoots once, then stays only 2 too low.
+5. With gain 3 they are 10, 36, 32, 28, 24, 20, 16, 24, 20, 16. It swings and does not settle.
+
+So a designer looks for a gain that is quick enough and does not swing. This is called tuning. To remove the lasting gap, many controllers also add up the error over time.
+
+A loop also fights disturbances, such as a hill or an open window.
+
+It must have a safe side too. If the sensor breaks, the heater should go off.

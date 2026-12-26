@@ -1,0 +1,195 @@
+{
+ "title": "Paraphrase, summary and synthesis",
+ "intro": "You are learning three ways to use a source without quoting it, and when each one helps your reader.",
+ "errors": {
+  "name-as-p": {
+   "means": "The words are the writer’s own, so you called it a paraphrase.",
+   "next": "Check whether all the details are there or only the main point."
+  },
+  "name-as-s": {
+   "means": "It is short, so you called it a summary.",
+   "next": "Count the sources. Are the details really gone?"
+  },
+  "name-as-y": {
+   "means": "Two sources appear, so you called it a synthesis.",
+   "next": "Look for a sentence that says how they belong together."
+  },
+  "name-as-r": {
+   "means": "Two names stand there, so you called it a row.",
+   "next": "Look for a thought that needs both sources."
+  },
+  "keeps-a-detail": {
+   "means": "This detail is true and in the text, but it is not the main point.",
+   "next": "Ask whether it can tell the rest of the text."
+  },
+  "brings-something-new": {
+   "means": "This sounds like a good conclusion, but the text does not say it.",
+   "next": "Find the place where the text says so. If there is none, it is yours."
+  }
+ },
+ "tasks": {
+  "which-of-the-four": {
+   "title": "Which of the four?",
+   "about": "This checks that you can tell a paraphrase, a summary, a synthesis and a mere row apart."
+  },
+  "what-belongs-in-the-summary": {
+   "title": "Sum it up",
+   "about": "This checks that you can pick the sentence that sums a passage up."
+  },
+  "three-ways-with-one-text": {
+   "title": "Three ways, one text",
+   "materials": "paper and pencil",
+   "setup": "Two made-up sources.\nSource A:\n“{a}”\nSource B:\n“{b}”",
+   "say": "Read A twice and cover it. Write it in your own words with all its details. This is a paraphrase.\nUncover it. Has anything changed? Is a string of words still theirs?\nWrite A again in at most eight words. This is a summary.\nNow read B. Write one sentence that needs both A and B. This is a synthesis. Then compare:\n{k}\nPut (A) and (B) where they belong.\nCheck three marks:\nThe paraphrase has every detail.\nThe summary has none.\nThe synthesis falls apart if you take one source away.",
+   "watch": [
+    {
+     "see": "If your paraphrase is half as long as A.",
+     "means": "It is on the way to being a summary.",
+     "next": "Find the detail that got lost."
+    },
+    {
+     "see": "If you only swapped single words.",
+     "means": "The sentence is still theirs.",
+     "next": "Begin with another part of the thought."
+    },
+    {
+     "see": "If your synthesis says only what A says and what B says.",
+     "means": "That is a row.",
+     "next": "Write the thought first and the sources after it."
+    },
+    {
+     "see": "If you wrote no (A) and (B).",
+     "means": "The words are yours, but the facts are not.",
+     "next": "Put them in now."
+    }
+   ]
+  },
+  "which-one-does-the-text-need": {
+   "title": "Which does it need?",
+   "materials": "{m}, paper and pencil",
+   "setup": "Three tasks:\n1 A friend wants to know whether {x}.\n2 A friend wants to {y}.\n3 A friend asks what people think about {z}.\nUse {m}.",
+   "say": "For each task, decide: paraphrase, summary or synthesis. Write why in half a sentence.\nTask 1 needs the main point, task 2 the details and task 3 several voices. Do you agree?\nDo all three. For task 3, ask or read at least two people.\nUnder each one, write where it comes from.\nCheck two marks:\nFor task 2, your friend could do it without the original.\nFor task 3, a thought of yours holds the voices together.",
+   "watch": [
+    {
+     "see": "If your summary has numbers in it.",
+     "means": "They may be a detail.",
+     "next": "Ask whether your friend needs them to decide."
+    },
+    {
+     "see": "If your friend could not do task 2.",
+     "means": "A step is missing.",
+     "next": "Go back to the original and find it."
+    },
+    {
+     "see": "If everybody thinks the same in task 3.",
+     "means": "That is also a finding.",
+     "next": "Say it, and say how many you asked."
+    },
+    {
+     "see": "If you would rather hand over the original.",
+     "means": "Sometimes that is the best way.",
+     "next": "Think about when it is, and when it is not."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name": "What has the writer done with the source or sources? Tap one. Then tap the check mark.",
+  "name.p": "the details of the passage are still there, only the words are new",
+  "name.s": "the details are gone, and one source is left with its main point",
+  "name.y": "a thought of the writer’s ties two sources together",
+  "name.r": "two sources are told one after the other, and nothing joins them",
+  "name.p1": "All three details have been kept.",
+  "name.s1": "Four subjects have shrunk to one point.",
+  "name.y1": "“Never slept” holds the ferry and the boatmen together.",
+  "name.r1": "Two facts, and no word on what they have to do with each other.",
+  "name.p2": "Feathers, edges, silence and the reason are all still there.",
+  "name.s2": "The chapter’s many parts are drawn into one main point.",
+  "name.y2": "The first half is the thought, and both animals support it.",
+  "name.r2": "The reader has to find the link alone.",
+  "name.p3": "The numbers and the open question are both kept.",
+  "name.s3": "Chairs, bill and keys are gone; what they add up to is left.",
+  "name.y3": "“Both describe” joins the two views.",
+  "name.r3": "Two views are named, but not weighed or joined.",
+  "name.p4": "Short song, new verses, long evening: nothing is missing.",
+  "name.s4": "Rain, war and goat are gone; the main point has stayed.",
+  "name.y4": "“While” and the last half set the two against each other and explain.",
+  "name.r4": "One does not learn why the sailors stand here.",
+  "name.p5": "Year, weeks and carts have been carried over.",
+  "name.s5": "Year by year is gone, and “mostly hard” is left.",
+  "name.y5": "“A road in winter” needs the carts and the toll.",
+  "name.r5": "What the bill has to do with the ice remains unsaid.",
+  "name.p6": "No signature, snail, corner: everything is there.",
+  "name.s6": "A whole life is brought down to one point.",
+  "name.y6": "“Both painters hid” is a thought about two sources.",
+  "name.r6": "Snail and name stand there without a link.",
+  "name.p7": "Both cases and the hour are there.",
+  "name.s7": "Thirty rules have become one piece of advice.",
+  "name.y7": "The last half explains how the two can both be right.",
+  "name.r7": "Two books are described one after the other.",
+  "name.p8": "Storm, closing and May are kept.",
+  "name.s8": "Only what it comes down to is told.",
+  "name.y8": "The first half draws something from path and bridge together.",
+  "name.r8": "Quick and slow are told but not compared.",
+  "sum.i1": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i1.why": "Gate, roof, windows and bell all point to it. What the owner feels is not said.",
+  "sum.i2": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i2.why": "Hens, school, shop and reading fill a day. Her wishes are not mentioned.",
+  "sum.i3": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i3.why": "Each map has its fault. Why, we do not learn.",
+  "sum.i4": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i4.why": "Nobody, six, a larger room: that is growth. What comes next is not said.",
+  "sum.i5": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i5.why": "How most of them live is the point; sand is a detail, and danger is new.",
+  "sum.i6": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i6.why": "From sailors to children, the word moved and got a new meaning.",
+  "sum.i7": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i7.why": "Three places stand for “everywhere.”",
+  "sum.i8": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i8.why": "“But” turns the text: poor meal, good evening.",
+  "sum.i9": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i9.why": "The two first sentences lead up to the mix.",
+  "sum.i10": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i10.why": "North, south and islands differ; none is called the best.",
+  "sum.i11": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i11.why": "Years, money and flood all tell of trouble.",
+  "sum.i12": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i12.why": "Drawing, writing, printing: each does a part.",
+  "sum.i13": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i13.why": "Dropping, waiting and eating are steps of this one trick.",
+  "sum.i14": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i14.why": "Three, one, none: that is the line.",
+  "sum.i15": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i15.why": "Three things are praised, and one is not.",
+  "sum.i16": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i16.why": "End, middle, beginning is an unusual order. Why she did it is not said.",
+  "sum.i17": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i17.why": "Prison, store, school and weddings are four purposes.",
+  "sum.i18": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i18.why": "“Each … something else” is the point of the list.",
+  "sum.i19": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i19.why": "Week, month, year: the letters get rarer. The reason is open.",
+  "sum.i20": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i20.why": "Both ends do harm; what one ought to do is not in the text.",
+  "sum.i21": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i21.why": "Tim, Ann and I: that is all of us. The hurry is only a guess.",
+  "sum.i22": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i22.why": "Monday to Friday is less than a week. Whether it was fair is not said.",
+  "sum.i23": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i23.why": "The divers’ find answers the talk.",
+  "sum.i24": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i24.why": "Kitchen, hall and bathtub stand for the whole house.",
+  "sum.i25": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i25.why": "Rhyme, title and period are what one often expects.",
+  "sum.i26": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i26.why": "Three mishaps and much laughter make up the text.",
+  "sum.i27": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i27.why": "Four seasons, four goods: the change is the point.",
+  "sum.i28": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i28.why": "Even the earplugs tell of the noise. Nothing is said of the score.",
+  "sum.i29": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i29.why": "Mouse, rat, cat: from small to large.",
+  "sum.i30": "Which sentence sums this up? Tap one. Then tap the check mark.",
+  "sum.i30.why": "Swimming, driving and the trumpet are three new things late in life."
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "title": "Specifications and requirements",
+ "intro": "You are learning how to write down what a thing must do and how well. You also judge whether a measured value passes.",
+ "errors": {
+  "misreads-the-border": {
+   "means": "A value outside the range may have looked inside, or the reverse.",
+   "next": "Write down both borders: the middle minus and the middle plus."
+  },
+  "turns-the-side": {
+   "means": "“Too small” and “too large” may be swapped.",
+   "next": "See on which side of the range the value lies."
+  },
+  "forgets-the-unit": {
+   "means": "You may have compared numbers in different units.",
+   "next": "Bring both to one unit, such as mm for both."
+  },
+  "forgets-the-condition": {
+   "means": "A condition in the text may have been left out.",
+   "next": "Read the part after “at” or “for” and check it was met."
+  },
+  "takes-one-side-only": {
+   "means": "You may have used only half of the tolerance.",
+   "next": "Remember that plus or minus goes both ways."
+  },
+  "tell-as-f": {
+   "means": "A line with a verb in it can sound like a task.",
+   "next": "Ask which action it names, and whether it only gives a measure or a wish."
+  },
+  "tell-as-p": {
+   "means": "A line that praises the work can sound like a measure of it.",
+   "next": "Look for a number for the work itself."
+  },
+  "tell-as-c": {
+   "means": "A line with a number or a must can sound like a limit set by others.",
+   "next": "Ask who says so: the job itself, or a shop, a law or the space."
+  },
+  "tell-as-v": {
+   "means": "A short line without a number can seem impossible to check.",
+   "next": "Ask how you would test it."
+  }
+ },
+ "tasks": {
+  "inside-the-limits": {
+   "title": "Inside the limits?",
+   "about": "This checks that you can judge a value against a limit and work out allowed ranges."
+  },
+  "what-kind-of-line": {
+   "title": "What kind of line?",
+   "about": "This checks that you can tell tasks, measures, limits and uncheckable wishes apart."
+  },
+  "from-wish-to-line": {
+   "title": "From wish to line",
+   "materials": "paper and pencil",
+   "setup": "A customer says:\n“{w}”",
+   "say": "1. Write three questions that you would ask back.\n2. Turn the wish into four lines: one on what it does, two on how well and one limit. Give number, unit and condition.\n3. Beside each, write how you would check it: look, measure or test, reckon, or show it in use.\n4. Compare one line:\n{l}\n5. Cross out every line that already says how to build it.",
+   "watch": [
+    {
+     "see": "If your line says “with a strong zipper”:",
+     "means": "That is already an answer.",
+     "next": "Write what must stay in, and for how long."
+    },
+    {
+     "see": "If you leave out the condition:",
+     "means": "A lamp that lasts 10 hours may do so only on its weakest step.",
+     "next": "Add “at” or “when”."
+    },
+    {
+     "see": "If you ask for more than is needed:",
+     "means": "Each extra costs money.",
+     "next": "Ask the customer what happens if it is only half as much."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "carries 8 kg on 200 school days without a seam opening; test: 8 kg, 2,000 lifts": "It carries 8 kg on 200 school days without a seam opening. Test: 8 kg and 2,000 lifts.",
+    "seat 45 to 48 cm high, with arm rests that hold 100 kg; measure, then load": "The seat is 45 to 48 cm high, and the arm rests hold 100 kg. Measure, then load.",
+    "at most 35 decibels at a distance of 2 m on the highest step; measure": "It makes at most 35 decibels at a distance of 2 m on the highest step. Measure it.",
+    "filled with 300 ml of water it stands upside down for 10 minutes and loses no drop; test": "Filled with 300 ml of water, it stands upside down for 10 minutes and loses no drop. Test it.",
+    "the surface stays below 40 °C after 8 hours, and no part is smaller than 4 cm; measure": "The surface stays below 40 °C after 8 hours, and no part is smaller than 4 cm. Measure both.",
+    "the timetable can be read at midnight from 1 m by 9 of 10 people; show it in use": "At midnight, 9 of 10 people can read the timetable from 1 m. Show it in use."
+   }
+  },
+  "mend-the-requirement": {
+   "title": "Mend the line",
+   "materials": "paper and pencil",
+   "setup": "This line stands in a list:\n“{x}”",
+   "say": "1. Could two people check it and get different answers? Why?\n2. What is wrong: a word, the number, the unit, the condition, or does it say how to build it? Then compare:\n{e}\n3. Write a better line.\n4. Write what could go wrong if the first one stayed.",
+   "watch": [
+    {
+     "see": "If you add numbers but no way to check:",
+     "means": "A line is only as good as its test.",
+     "next": "Write how to check it, with what and how often."
+    },
+    {
+     "see": "If your number comes out of the air:",
+     "means": "A wrong number does harm too.",
+     "next": "Ask who uses it, where and how often."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "100 what, and about? better: at least 100 kg for 5 minutes": "100 what, and about? better: at least 100 kg for 5 minutes.",
+    "give a number: at most 900 g when full": "Give a number: at most 900 g when full.",
+    "that says how, not what: which speed and force are needed?": "That says how, not what: which speed and force are needed?",
+    "three lines in one: split it, with a number for each": "Three lines in one: split it, with a number for each.",
+    "nothing is exact: 60 cm, plus or minus 1 mm": "Nothing is exact: 60 cm, plus or minus 1 mm.",
+    "nobody can test “never”: holds a ball of 400 g at 50 km/h": "Nobody can test “never”: holds a ball of 400 g at 50 km/h.",
+    "two units, one of them missing: use liters for both": "Two units, one of them missing: use liters for both."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i1.why": "The allowed range is 9.8 to 10.2.",
+  "num.i2": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i2.why": "The allowed range is 9.8 to 10.2.",
+  "num.i3": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i3.why": "The allowed range is 79.5 to 80.5.",
+  "num.i4": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i4.why": "The allowed range is 79.5 to 80.5.",
+  "num.i5": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i5.why": "The allowed range is 61.7 to 62.3.",
+  "num.i6": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i6.why": "The allowed range is 61.7 to 62.3.",
+  "num.i7": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i7.why": "The allowed range is 495 to 505.",
+  "num.i8": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i8.why": "The allowed range is 1.4 to 1.6.",
+  "num.i9": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i9.why": "The allowed range is 89.6 to 90.4.",
+  "num.i10": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i10.why": "1,900 g is 1.9 kg.",
+  "num.i11": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i11.why": "2.4 cm is 24 mm.",
+  "num.i12": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i12.why": "450 minutes are 7.5 hours.",
+  "num.i13": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i13.why": "The floor was another one.",
+  "num.i14": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i14.why": "It was not tested at 5 °C.",
+  "num.i15": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i15.why": "More than was asked, for the full time.",
+  "num.i16": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i16.why": "The time was too short.",
+  "num.i17": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i17.why": "One of the ten was too slow.",
+  "num.i18": "What is the largest that passes? Tap one. Then tap the check mark.",
+  "num.i18.why": "40 + 0.5 = 40.5.",
+  "num.i19": "How far apart are the smallest and the largest? Tap one. Then tap the check mark.",
+  "num.i19.why": "40.5 − 39.5 = 1.",
+  "num.i20": "Does the thickest pin fit into the narrowest hole? Tap one. Then tap the check mark.",
+  "num.i20.why": "The pin can be 11.8 + 0.1, and the hole 12 − 0.1.",
+  "num.i21": "Does the thickest pin fit into the narrowest hole? Tap one. Then tap the check mark.",
+  "num.i21.why": "The pin can be 12.0 and the hole 11.8.",
+  "num.i22": "What is the greatest width? Tap one. Then tap the check mark.",
+  "num.i22.why": "Five boards of 20.1 cm make 100.5 cm.",
+  "num.i23": "With how much is it tested? Tap one. Then tap the check mark.",
+  "num.i23.why": "5 metric tons are 5,000 kg, and twice that is 10,000 kg.",
+  "num.i24": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i24.why": "5 m each second is 5 × 3.6 = 18 km/h.",
+  "num.i25": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i25.why": "5,800 ÷ 200 = 29 dollars each.",
+  "num.i26": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i26.why": "Nobody weighed the bag.",
+  "num.i27": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i27.why": "1.1 m is 110 cm.",
+  "num.i28": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i28.why": "1 % of 200 is 2.",
+  "num.i29": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i29.why": "1 % of 500 is 5.",
+  "num.i30": "How large was it really? Tap one. Then tap the check mark.",
+  "num.i30.why": "100 × 4.4 = 440, and such a slip cost a Mars probe.",
+  "tell": "What kind of line is this? Tap one. Then tap the check mark.",
+  "tell.f": "It names a task: something happens.",
+  "tell.p": "It gives a measure of the work: how fast, how much or how long.",
+  "tell.c": "It sets a size, price, rule or material that the maker must keep to.",
+  "tell.v": "Two people could judge it differently.",
+  "tell.r1": "It names an action.",
+  "tell.r2": "The alarm sounds or it does not.",
+  "tell.r3": "It names an action.",
+  "tell.r4": "It names an action.",
+  "tell.r5": "The lid stays on or it does not.",
+  "tell.r6": "It names an action.",
+  "tell.r7": "It names an action.",
+  "tell.r8": "It says what the brake is for.",
+  "tell.r9": "It says how much.",
+  "tell.r10": "It says how far.",
+  "tell.r11": "It says how long.",
+  "tell.r12": "It says how fast.",
+  "tell.r13": "It says how exact.",
+  "tell.r14": "It says how strong.",
+  "tell.r15": "It says how often.",
+  "tell.r16": "It says how quickly.",
+  "tell.r17": "The space is given.",
+  "tell.r18": "The price is given.",
+  "tell.r19": "It is a rule from outside.",
+  "tell.r20": "The material is given.",
+  "tell.r21": "The time is given.",
+  "tell.r22": "The airline sets this limit.",
+  "tell.r23": "The power supply is given.",
+  "tell.r24": "The stock sets the choice.",
+  "tell.r25": "It does not say for whom, or how to test it.",
+  "tell.r26": "It does not say how many people can do it, or in which time.",
+  "tell.r27": "It is a matter of taste.",
+  "tell.r28": "It does not say how many grams.",
+  "tell.r29": "It does not say which load.",
+  "tell.r30": "It does not say how seldom.",
+  "tell.r31": "It does not say how loud, or at what distance.",
+  "tell.r32": "It does not say which rain, which wind or how cold."
+ }
+}

@@ -16,61 +16,86 @@ status: validated
 # Regular Polygons
 
 ## Core Idea
-A regular polygon has all sides congruent and all angles congruent. Each interior angle of a regular n-gon measures (n-2)(180)/n degrees. Each exterior angle measures 360/n degrees. Regular polygons have n lines of symmetry and rotational symmetry of order n. They tile the plane only for n = 3, 4, and 6 (equilateral triangles, squares, regular hexagons).
+A polygon is a closed shape with straight sides. It is regular when all sides are equal and all angles are equal: both. Walking around it, each turn is 360° divided by the number of sides. Each inside angle is 180° minus this turn. Only regular shapes with three, four or six sides can cover a floor alone.
 
 ## How It's Best Learned
-Compute interior angles for regular polygons with n = 3 through 10. Observe that as n increases, the interior angle approaches 180. Explore symmetry by folding and rotating. Connect to the inscribed polygon inside a circle. Discuss tilings and why only three regular polygons tile the plane.
+1. For 5 sides, each turn is 360 / 5 = 72. Each inside angle is 180 − 72 = 108.
+2. Make a list for 3 to 10 sides. What happens to the inside angle?
+3. Check with the sum: (5 − 2) · 180 = 540 and 540 / 5 = 108.
+4. Draw one by going and turning. Does it close?
+5. Look for shapes with equal sides but unequal angles. Then look for the opposite kind.
+6. Fold to find mirror lines. A regular shape with 5 sides has 5, one with 6 sides has 6.
+
+If you are stuck, find the turn first. It is just 360 divided by n.
 
 ## Common Misconceptions
-- Assuming any equilateral polygon is regular (equilateral does not imply equiangular for polygons with more than 3 sides, e.g., a rhombus is equilateral but not regular).
-- Confusing the interior angle formula with the angle sum formula.
-- Thinking all regular polygons can tile the plane.
+- “All sides are equal, so it is regular.” A slanted rhombus has equal sides but is not.
+- “All angles are equal, so it is regular.” A long rectangle is not.
+- “(n − 2) · 180° is one angle.” It is the sum of all of them, so divide by n.
+- “Every regular shape can tile a floor.” With five sides, 108° does not fit into 360° evenly.
+- “Mirror lines always pass two corners.” With an odd number of sides, each passes a corner and a side’s middle.
 
 ## Questions
 
 ```yaml
-- question: "A rhombus has all four sides equal but its angles are not all equal. Is a rhombus a regular polygon?"
+- question: "A rhombus has four equal sides and angles of 70° and 110°. Is it regular?"
   type: multiple-choice
   options:
-    - "Yes — a polygon only needs equal sides to be regular"
-    - "No — a regular polygon requires both all sides equal AND all angles equal"
-    - "Yes, but only if all angles are multiples of 90°"
-    - "No — regular polygons must have more than four sides"
+    - "Yes, its sides are equal."
+    - "No, its angles differ."
+    - "Yes, it has four sides."
+    - "No, it has too few sides."
   answer: 1
-  explanation: "A regular polygon must satisfy two conditions simultaneously: all sides congruent (equilateral) AND all angles congruent (equiangular). A rhombus is equilateral but not equiangular — its acute and obtuse angles differ — so it is not regular. This distinction matters for n > 3: only triangles are automatically equiangular when equilateral. For all other polygons, the two conditions are independent."
+  explanation: "Regular needs both equal sides and equal angles. This rhombus has only equal sides."
 
-- question: "Why can't regular pentagons tile the plane, while regular hexagons can?"
+- question: "Why can regular hexagons cover a floor alone, but regular pentagons cannot?"
   type: multiple-choice
   options:
-    - "Pentagons have too many sides to fit together without gaps"
-    - "The interior angle of a regular pentagon (108°) does not divide evenly into 360°, so pentagons cannot meet exactly at a vertex"
-    - "Pentagons are not symmetric enough to form a tiling pattern"
-    - "Regular pentagons have exterior angles too large to allow edge-to-edge contact"
-  answer: 1
-  explanation: "For tiles to meet at a vertex without gaps or overlaps, their angles must sum to exactly 360°. A regular hexagon's interior angle is 120°, and 360 ÷ 120 = 3 — so exactly three hexagons meet at each vertex. A regular pentagon's interior angle is 108°, and 360 ÷ 108 is not a whole number (≈ 3.33), so pentagons cannot meet exactly at a vertex. Only equilateral triangles (60°, six per vertex), squares (90°, four per vertex), and regular hexagons (120°, three per vertex) satisfy this divisibility condition."
+    - "They have more mirror lines."
+    - "They have an even number of sides."
+    - "Their angle fits into 360° evenly."
+    - "Their sides are longer."
+  answer: 2
+  explanation: "For hexagons 360 / 120 = 3, but 360 / 108 is about 3.33. An even number is not the reason: octagons have angles of 135° and leave a gap."
 
-- question: "The exterior angle of a regular polygon equals 360° divided by the number of sides."
+- question: "In a regular polygon each exterior angle is 360° divided by the number of sides."
   type: true-false
   answer: true
-  explanation: "This follows from a simple walking argument: if you traverse all edges of any convex polygon, you turn a full 360° total. For a regular polygon, every turn is equal, so each exterior angle is 360°/n. For example, a regular octagon (n = 8) has exterior angles of 45°, and 8 × 45° = 360°. This formula is actually simpler than the interior angle formula and makes geometric sense as n grows: as n increases, 360°/n approaches 0°, meaning the polygon approaches a circle with almost no turning at each vertex."
+  explanation: "All turns together make one full turn, and here they are all equal."
 
-- question: "Any polygon with all sides equal (equilateral) is also a regular polygon."
+- question: "Every polygon with equal sides is regular."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about regular polygons. A rhombus is equilateral — all four sides are equal — but its angles are not equal (it has two pairs of angles: acute and obtuse). So a rhombus is equilateral but NOT regular. For polygons with more than three sides, equilateral does not imply equiangular. Only for triangles is this automatically true: an equilateral triangle must also be equiangular (all 60°). For all other polygons, you must verify both conditions independently."
+  explanation: "A slanted rhombus has equal sides but unequal angles. The sentence is true only for triangles."
 
-- question: "Exactly three regular polygons can tile the plane by themselves. What determines whether a regular polygon can tile the plane, and why does this rule out most polygons?"
+- question: "Which regular polygons can cover a floor alone, and how do you know that there are no others?"
   type: short-answer
-  answer: "A regular polygon can tile the plane if and only if its interior angle divides evenly into 360°. At each vertex of a tiling, the angles of the meeting polygons must sum to exactly 360° with no gaps or overlaps. For equilateral triangles (60°): 360 ÷ 60 = 6 ✓. For squares (90°): 360 ÷ 90 = 4 ✓. For regular hexagons (120°): 360 ÷ 120 = 3 ✓. For regular pentagons (108°): 360 ÷ 108 ≈ 3.33 ✗. For regular heptagons and beyond, interior angles exceed 120°, so fewer than 3 could meet at a vertex, still not dividing 360° evenly. This divisibility test eliminates all other regular polygons."
-  explanation: "The key insight is that tiling is a constraint on angles at vertices, not on edge lengths. Any regular polygon can have its edges matched (they're all equal), but unless its interior angle divides 360° evenly, vertices cannot close up without leaving a gap or forcing an overlap. This makes tiling a number-theoretic question disguised as a geometry problem."
+  answer: "Those with 3, 4 and 6 sides, since 60°, 90° and 120° fit into 360° six, four and three times. The 108° of five sides does not fit. With more than 6 sides the angle is over 120°, so three are too many. Two would need 180° each."
+  explanation: "Around a point at least three corners must meet."
 ```
 
 ## Explainer
 
-From your work on **polygon angle sums**, you know that an n-gon's interior angles sum to (n−2) × 180°. A **regular polygon** has one extra condition on top of that: all sides equal *and* all angles equal. Because all n interior angles are equal and they sum to (n−2) × 180°, each interior angle measures (n−2) × 180° / n. For a triangle (n = 3): (1 × 180°)/3 = 60°. For a square (n = 4): (2 × 180°)/4 = 90°. For a regular hexagon (n = 6): (4 × 180°)/6 = 120°. As n grows, the formula approaches 180°, which makes geometric sense — a polygon with very many sides looks like a circle, and its angles approach the "straight" 180°.
+A stop sign, a honeycomb cell, a coin with corners: many of them have equal sides and equal angles. A closed shape with straight sides is called a polygon. When all its sides and all its angles are equal, it is regular.
 
-The **exterior angle** is the supplement of the interior angle: 180° − (n−2)×180°/n = 360°/n. This is simpler to remember and deeply intuitive: if you walk all the way around any convex polygon, you turn a total of 360°. For a regular polygon, every turn is equal, so each exterior angle is 360°/n. A regular pentagon has exterior angles of 72°; a regular octagon has 45°. This formula also shows why there's no regular polygon with fewer than 3 sides — you'd need to divide 360° into fewer than 3 parts and still have an interior angle that's positive.
+You need both. A slanted rhombus has only equal sides. A long rectangle has only equal angles. Triangles are the exception: there, equal sides give equal angles, and equal angles give equal sides.
 
-Regular polygons have a rich **symmetry** structure. An n-gon has n lines of reflection symmetry (through each vertex and the midpoint of the opposite side for even n; through each vertex and opposite edge midpoint for odd n) and rotational symmetry of order n (it looks the same after rotations of 360°/n). This double symmetry — reflective and rotational — is what distinguishes regular polygons from merely equilateral or merely equiangular ones.
+How large is each angle? Walk once around the shape. Your turns add up to 360°. With n equal turns, each is 360° / n. The inside angle is 180° minus the turn. This gives the same as (n − 2) · 180° / n.
 
-The question of which regular polygons **tile the plane** (cover it without gaps or overlaps using identical copies) comes down to whether the interior angle divides evenly into 360°. For tiles meeting at a vertex, the angles must sum to exactly 360°. The interior angles of equilateral triangles (60°), squares (90°), and regular hexagons (120°) all divide 360° evenly (6, 4, and 3 meeting at each vertex). For pentagons the interior angle is 108°, and 360/108 is not a whole number, so regular pentagons cannot tile the plane alone. This reasoning about angle divisibility is why exactly three regular polygons admit a regular tiling.
+Here is an example. A regular shape has 8 sides.
+
+Each turn is 360 / 8 = 45.
+Each inside angle is 180 − 45 = 135.
+Check with the sum: (8 − 2) · 180 = 1080, and 1080 / 8 = 135.
+
+You can go backward too. An inside angle of 140° means turns of 40°, and 360 / 40 = 9 sides. An inside angle of 100° means turns of 80°, and 360 / 80 = 4.5. No such shape exists.
+
+A regular shape has as many mirror lines as it has sides. With an odd number of sides, each mirror line passes a corner and the middle of the opposite side. With an even number, half of them pass two corners and half pass two middles of sides.
+
+Now cover a floor with one kind of shape. Around each point the angles must make exactly 360°.
+
+6 · 60 = 360
+4 · 90 = 360
+3 · 120 = 360
+
+Three pentagons give 3 · 108 = 324, which leaves a gap. Above 6 sides, three angles are more than 360°. So only triangles, squares and hexagons work.

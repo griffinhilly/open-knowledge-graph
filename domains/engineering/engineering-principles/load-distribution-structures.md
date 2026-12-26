@@ -24,44 +24,73 @@ status: validated
 # Load Distribution in Structures
 
 ## Core Idea
-Load distribution describes how forces travel through a structure from the point of application to the supports. When you stand on a floor, your weight does not just push straight down -- it spreads through the floor joists, into the beams, down the columns, and into the foundation. Understanding how loads distribute reveals which parts of a structure carry the most force and where failures are most likely to occur. Engineers design structures so that loads are distributed as evenly as possible, because concentrated forces create stress hot spots that can lead to failure.
+A load does not stay where it is put. It goes along a path through the parts down to the ground. Of two supports, the nearer one carries the larger share, and a load in the middle is shared half and half. Together the supports always carry all of it. Spreading a load over more area does not make it lighter, but it lowers the pressure on each spot.
 
 ## How It's Best Learned
-Place a heavy book on a piece of paper spanning two supports (like two stacks of books). The paper bends in the middle where the load is concentrated. Now distribute the same weight across many small objects spread over the paper -- it bends less. Build a simple beam on two supports and use a spring scale to measure the reaction forces as you move a weight along the beam. Show that the closer the weight is to one support, the more force that support carries.
+1. Draw a plank of 20 cm on two supports.
+
+2. Draw 8 coins 5 cm from the left one.
+
+3. Work it out: left = 8 × 15 ÷ 20 = 6 coins, and right = 8 × 5 ÷ 20 = 2.
+
+4. Check: 6 + 2 = 8.
+
+5. Move the coins to the middle and to the far end, and work it out again.
+
+6. Feel it. Lay a ruler with its ends on your two forefingers, just above the table. Put a few coins near one finger.
+
+7. Now follow a load at home with your eyes, from a book on a shelf down to the soil.
+
+If you are stuck, put the load right above one support in your mind. Who carries it now? You can do this alone or with a partner.
+
+Coins are a choking risk for a child under 3 or one who mouths things: count them before and after, then put them away. A swallowed coin, or maybe swallowed: call a doctor at once, also when nobody feels ill. Trouble breathing, cannot cough or talk: 911.
 
 ## Common Misconceptions
-- A load applied at one point stays at that point. (Forces travel through the structure along load paths, distributing to all connected members and ultimately reaching the supports.)
-- If a beam supports a weight in the middle, each support carries exactly half. (This is true only for a centered load. An off-center load distributes unequally -- the closer support carries more.)
-- Wider structures are always stronger. (Width helps distribute loads, but strength depends on material, cross-section shape, and connections, not just width.)
-- Load distribution is only about downward forces. (Structures must also distribute wind loads (horizontal), earthquake forces (dynamic), and thermal expansion forces.)
+- “Each support carries half.” Only when the load sits in the middle or is spread evenly.
+- “If I spread it, it weighs less.” A scale shows the same, and only the pressure gets smaller.
+- The idea that “the load ends at the floor” stops too soon. The floor is held up by beams, posts, foundation and soil.
+- “An even load bends a beam evenly.” It bends most in the middle.
+- “Only weight counts.” Wind and earthquakes push sideways and need a path too.
 
 ## Questions
 
 ```yaml
-- question: "A 100 kg load sits on a beam, 1 meter from the left support and 3 meters from the right support. Which support carries more of the load?"
+- question: "A 100 kg load sits on a beam, 1 meter from the left support and 3 meters from the right one. How do the two share it?"
   type: multiple-choice
-  options: ["The left support carries more", "The right support carries more", "Both carry exactly 50 kg", "Neither carries any load"]
+  options: ["Left 75 kg, right 25 kg", "Left 50 kg, right 50 kg", "Left 25 kg, right 75 kg", "Left 100 kg, right nothing"]
   answer: 0
-  explanation: "The closer support carries a larger share. Using the lever principle, the left support carries 3/4 of the load (75 kg) and the right support carries 1/4 (25 kg). The load distributes inversely proportional to distance."
+  explanation: "The nearer support carries more: 100 × 3 ÷ 4 = 75 kg. The other one carries 100 × 1 ÷ 4 = 25 kg. Half and half holds only for a load in the middle. “Nothing” would hold only if the load stood right above the left support."
 
 - question: "A uniformly distributed load on a beam creates the same stress everywhere in the beam."
   type: true-false
   answer: false
-  explanation: "Even with a uniform load, stress varies along the beam. The maximum bending stress occurs at the center of a simply supported beam, while shear stress is highest near the supports. The distribution of external load does not mean uniform internal stress."
+  explanation: "The beam bends most in the middle, so the stress from bending is largest there. Near the supports it is small. An even load outside does not make an even stress inside."
 
 - question: "Why do snowshoes prevent a person from sinking into deep snow?"
   type: short-answer
-  answer: "Snowshoes spread the person's weight over a much larger area, reducing the pressure (force per unit area) on the snow. The total force is the same, but it is distributed over a bigger surface, so each square centimeter of snow bears less weight."
-  explanation: "This is load distribution in action. A boot concentrates body weight on a small area (high pressure), breaking through the snow surface. A snowshoe distributes the same weight over a large area (low pressure), keeping the person on top."
+  answer: "Snowshoes spread the weight of a person over a much larger area. The weight is the same, but the pressure on each spot of snow is smaller. So the person sinks in less."
+  explanation: "Pressure is force ÷ area. A boot puts the weight on a small area and breaks through. With ten times the area, the pressure is a tenth."
 ```
 
 ## Explainer
-Imagine standing on a frozen lake. If the ice is thin, you might want to lie flat rather than stand -- not because lying down makes you lighter (your weight is the same), but because lying down **distributes your weight over a much larger area**, reducing the force on any single point of ice. This is the essence of load distribution: the same total force can be harmless when spread out or destructive when concentrated.
+A librarian pushes a full cart over a floor. Where does its weight go? Into the boards, the beams, the posts, the foundation and the soil. This is called the load path. If one link is missing or weak, that is where it fails.
 
-In structural engineering, every force applied to a structure must travel through **load paths** -- continuous chains of structural members that carry the force from its point of application to the ground. When you park a car in a multi-story garage, the car's weight pushes down on the floor slab, which transfers the force to the beams, which transfer it to the columns, which carry it down to the foundations, which spread it into the ground. If any link in this chain is too weak, that is where the structure fails.
+How do two supports share a load? The nearer one gets more.
 
-How a load distributes depends on the structure's geometry and how the load is applied. For a beam on two supports with a single concentrated load, the distribution follows a simple rule: each support carries a share of the load inversely proportional to its distance from the load. A 1,000 N load placed at the center of a 4-meter beam means each support carries 500 N. Move the load to 1 meter from the left support, and the left carries 750 N while the right carries 250 N. This is the **lever principle** applied to structures.
+Here is a worked example. A beam of 4 m holds a load of 1,000 N, 1 m from the left support. N stands for newton, the unit of force. The span is the distance between the supports.
 
-**Distributed loads** -- like the weight of snow on a roof, furniture on a floor, or traffic on a bridge -- behave differently from single concentrated loads. A uniformly distributed load creates a total force equal to the load per unit length times the span, and it distributes evenly to both supports. But the internal forces within the beam are not uniform: the bending moment is greatest at the center, and the shear force is greatest near the supports.
+1. Distance to the right support: 4 − 1 = 3 m.
+2. Left support: 1,000 × 3 ÷ 4 = 750 N.
+3. Right support: 1,000 × 1 ÷ 4 = 250 N.
+4. Check: 750 + 250 = 1,000.
+5. The beam itself weighs 200 N, spread evenly. That is 100 N more for each. So the left carries 850 N and the right 350 N.
 
-Engineers use load distribution analysis to make critical decisions. If a particular column carries 40% of a building's weight, that column needs to be proportionally stronger. If a bridge joint is a convergence point for load paths, it must be designed for the combined forces. Understanding how loads flow through a structure -- and where they concentrate -- is the foundation of safe structural design.
+A load in the middle would give both the same.
+
+Now the pressure, which is force ÷ area. A box of 600 N on four small feet, together 20 cm², presses with 30 N on each cm². On a board of 1,200 cm² it is 0.5 N on each cm². The box is as heavy as before, but it no longer dents the floor. Snowshoes and wide tractor tires work like that.
+
+An evenly spread load is shared half and half. It bends the beam less than the same load at the middle. Still, the bend is largest in the middle.
+
+Loads also come from the side, such as wind or the shaking of an earthquake. Walls and slanted braces take them down to the ground.
+
+So a designer asks of each load: where does it go next?

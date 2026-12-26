@@ -22,25 +22,32 @@ status: validated
 # Introduction to Free-Body Diagrams
 
 ## Core Idea
-A free-body diagram (FBD) is a simple sketch that shows a single object and all the forces acting on it, drawn as arrows. Each arrow points in the direction of the force, and its length represents the force's strength. Free-body diagrams help you organize force information so you can apply Newton's laws to predict whether an object will accelerate and in which direction.
+To see what a thing will do, draw it alone, as a dot. Give it an arrow for each force on it. Each arrow points the way its force acts, and a longer arrow means a stronger force. Only forces on this one thing count, not those it exerts on others. Add the arrows: what is left over is the net force. This drawing is called a free-body diagram.
 
 ## How It's Best Learned
-Start by drawing FBDs for simple situations: a book on a table, a ball in free fall, a box being pushed across the floor. Label every force (gravity, normal, friction, applied). Practice identifying which forces are balanced and which are not, then connect your diagram to Newton's Second Law.
+1. Choose one thing and draw it as a dot.
+2. Write a list: what touches it? Each may push or pull. Then add Earth’s pull.
+3. Draw one arrow for each force, with its sender and its newtons.
+4. Ask of each arrow: who does it, and on whom?
+5. Add up left and right, then up and down.
+6. Check with what the thing really does. At rest or at steady speed, all the arrows cancel.
+7. Stuck? Leave the motion out. Look only for things that push or pull now.
 
 ## Common Misconceptions
-- You should include forces that the object exerts on other things. (A free-body diagram only shows forces acting ON the object, not forces the object exerts on others.)
-- There must always be a force in the direction of motion. (An object can move in a direction even if no force points that way — think of a ball continuing to roll after the push stops.)
-- The normal force is always equal to the weight. (This is only true on flat, horizontal surfaces with no extra vertical forces. On a ramp, the normal force is less than the weight.)
-- Heavier objects always have more forces drawn on them. (The number of forces depends on the situation, not the object's weight. A falling ball has just one force — gravity.)
+- “It moves to the right, so an arrow must point right.” A force is needed to change a motion, not to keep it.
+- “The push of the book on the table belongs in the drawing of the book.” It acts on the table.
+- “The push of the floor always equals the weight.” Press on a box, and it is larger. Pull the box up a little, and it is smaller.
+- “Heavy things have more arrows.” They have longer ones. The number depends on what pushes and pulls.
+- “A thing at rest has no arrows.” It may have several that cancel.
 
 ## Questions
 
 ```yaml
-- question: "A box sits on a flat table with no one touching it. How many forces should appear on its free-body diagram?"
+- question: "A box rests on a level table and nobody touches it. Which arrows belong in its diagram?"
   type: multiple-choice
-  options: ["One — gravity only", "Two — gravity pulling down and the normal force pushing up", "Three — gravity, normal force, and friction", "Zero — it is not moving"]
+  options: ["Its weight, and nothing else", "Its weight and the push of the table", "Its weight, the table’s push and friction", "No arrows, since the box does not move"]
   answer: 1
-  explanation: "Gravity pulls the box downward and the table's normal force pushes it upward. Since the box is not being pushed sideways and is not moving, there is no friction force. Two forces, balanced."
+  explanation: "Earth pulls it down and the table pushes it up. Nothing tries to slide it, so there is no friction. At rest the forces cancel, but they are there."
 
 - question: "In a free-body diagram, the arrow for a stronger force should be drawn longer than the arrow for a weaker force."
   type: true-false
@@ -54,12 +61,35 @@ Start by drawing FBDs for simple situations: a book on a table, a ball in free f
 ```
 
 ## Explainer
-Physics problems often involve multiple forces pulling and pushing an object in different directions. Trying to keep track of all of them in your head is like trying to track every player on a basketball court without watching the screen — you need a visual tool. That tool is the **free-body diagram**, or FBD.
+Many forces can act at once, and words get tangled. A drawing sorts them. It is called a **free-body diagram**.
 
-To draw one, you start by representing the object as a simple dot or box. Then you draw an arrow for every force acting ON that object. Each arrow starts at the object, points in the direction the force pushes or pulls, and has a length proportional to the force's strength. You label each arrow with the type of force: **gravity** (Fg, pointing down), **normal force** (FN, perpendicular to the surface), **friction** (Ff, opposing the direction of sliding), **applied force** (Fa, in whatever direction you are pushing), **tension** (FT, along a rope or string), and so on.
+The rules are short:
 
-The key rule is that you only draw forces acting on the chosen object. If you are analyzing a box on a table, you draw the table's normal force pushing up on the box, but you do not draw the box's weight pushing down on the table — that force acts on the table, not on the box. Mixing up which forces belong to which object is the most common mistake in force analysis.
+- Draw one thing, as one dot.
+- Every arrow starts at the dot.
+- An arrow’s direction shows which way the force acts. Its length shows how strong it is.
+- Every force has a sender, something that does the pushing or pulling.
 
-Once your diagram is complete, you look at whether the forces are **balanced** (equal in all directions, meaning no acceleration) or **unbalanced** (a net force exists, meaning the object accelerates in the direction of the net force). You can add up all the forces pointing in each direction: if the upward forces equal the downward forces and the leftward forces equal the rightward forces, the object is in equilibrium. If not, the difference tells you the net force, and Newton's Second Law tells you the resulting acceleration.
+The usual arrows are these:
 
-Free-body diagrams are the single most useful problem-solving tool in mechanics. Professional engineers use them to design bridges, roller coasters, and spacecraft. Getting comfortable drawing and reading them now will make every force problem you encounter easier to solve.
+- **Weight**: Earth pulls down.
+- **Normal force**: the push of a surface, square to that surface.
+- **Friction**: acts along the surface, against sliding.
+- **Tension**: the pull of a rope.
+- **Drag**: the push of the air against motion.
+
+**A worked example.** A crate of 10 kg is pushed to the right with 60 N. Friction is 20 N. Take g = 10 N/kg.
+
+1. Weight: 10 × 10 = 100 N, down.
+2. The floor pushes up with 100 N. Up and down cancel.
+3. To the right 60 N, to the left 20 N.
+4. 60 − 20 = 40 N to the right. This is the **net force**, what is left over.
+5. Acceleration: a = 40 ÷ 10 = 4 m/s².
+
+**The test.** Ask of each arrow: who sends it, and on whom does it act? These two questions throw out nearly every wrong arrow.
+
+**No arrow for motion.** A ball flying after a throw has only its weight and the drag of the air.
+
+**The floor’s push changes.** Press down on the crate with 30 N more, and the floor pushes up with 130 N.
+
+Engineers draw the same kind of diagram for bridges and cranes.

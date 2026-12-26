@@ -22,30 +22,39 @@ status: validated
 # Particles in Motion: Introduction to Kinetic Theory
 
 ## Core Idea
-Kinetic molecular theory explains the behavior of matter by describing particles (atoms or molecules) as being in constant motion. In solids, particles vibrate in fixed positions. In liquids, particles slide past each other. In gases, particles fly freely at high speeds, bouncing off each other and container walls. Temperature is a measure of the average kinetic energy (energy of motion) of particles — higher temperature means faster particles. This theory connects the invisible world of particles to the observable properties of matter like pressure, volume, and phase changes.
+All stuff is made of particles that are always moving. In a solid they shake in place, in a liquid they slide past each other. In a gas they fly until they hit something. Temperature goes with their average energy of motion, so warmer means faster on average. The particles themselves do not get larger, hot or wet. The school name for this is kinetic molecular theory.
 
 ## How It's Best Learned
-Use animations or simulations that show particles moving in each state of matter. Adjust the temperature slider and watch particles speed up or slow down. The visual connection between particle speed and temperature makes the abstract theory intuitive. Comparing the particle behavior in a solid, liquid, and gas side by side is particularly effective.
+1. Draw three boxes with six circles each: one for a solid, one for a liquid and one for a gas.
+2. Give each circle an arrow, some short and some long.
+3. Draw the same stuff warmer. Use the same circles, longer arrows and a little more room.
+4. Play the sharing game with six boxes, a die and counters. Small counters are a choking risk for a child under 3 or one who mouths things.
+5. Use your drawing to explain why a puddle dries without boiling.
+6. If you can, watch a simulation on a screen and check your drawing against it.
+
+If you get stuck, ask what a single particle can do. It can move, bump and pull, and that is all.
 
 ## Common Misconceptions
-- Particles in a solid are not motionless — they vibrate constantly in place. Only at absolute zero (-273°C) would particles theoretically stop moving.
-- Temperature is not the same as heat — temperature measures the average kinetic energy of particles, while heat is the total energy transferred between objects.
-- Gas particles do not slow down and stop on their own — they keep moving until they collide with something. In a sealed container, they bounce around indefinitely.
-- The spaces between gas particles are enormous compared to the particles themselves — gas is mostly empty space.
+- “Particles grow when they get warm.” They keep their size.
+- “In ice nothing moves.” The molecules shake in place.
+- “Between the molecules there is air.” There is nothing there.
+- “All particles are equally fast.” Only the average is fixed.
+- “Temperature is heat.” A spark is hotter than a bath, but the bath holds more energy.
+- “Particles run down in time.” They do not in a jar that keeps its temperature.
 
 ## Questions
 
 ```yaml
-- question: "According to kinetic molecular theory, what happens to particle motion when temperature increases?"
+- question: "An iron rail gets a little longer in the sun. What happens to its atoms?"
   type: multiple-choice
-  options: ["Particles stop moving", "Particles move faster on average", "Particles get larger", "Particles move slower"]
+  options: ["Each atom swells up in the heat.", "They shake more and keep farther apart.", "New atoms form in the small gaps.", "They become soft and stretch out long."]
   answer: 1
-  explanation: "Higher temperature means particles have more kinetic energy, so they move faster on average. This is the direct link between temperature and particle motion in kinetic theory. The particles do not change size — they just move more quickly."
+  explanation: "Atoms keep their size and their number. More motion pushes their places a little farther apart. “Swell” and “soft” are traits of stuff, not of single atoms."
 
-- question: "Particles in a solid are completely still."
+- question: "At 20 °C (68 °F) all molecules in a glass of water have the same speed."
   type: true-false
   answer: false
-  explanation: "Particles in a solid are not still — they vibrate continuously in their fixed positions. Even though they do not move from place to place (that happens in liquids and gases), they oscillate back and forth with an amount of energy that corresponds to the temperature. Only at absolute zero would motion theoretically stop completely."
+  explanation: "At any moment some are slow and some are very fast. The temperature tells only the average energy of motion."
 
 - question: "Why does a gas fill its entire container while a liquid does not?"
   type: short-answer
@@ -54,16 +63,30 @@ Use animations or simulations that show particles moving in each state of matter
 ```
 
 ## Explainer
-You know that matter exists as solids, liquids, and gases, and that adding or removing energy can cause phase changes. But what is actually happening at the particle level to cause these observable differences? **Kinetic molecular theory** provides the answer — and it is beautifully simple.
+Look into still water through a microscope. Tiny specks of dust jitter in it. Something you cannot see is bumping them: the water molecules.
 
-The core idea is that all particles of matter are in **constant motion**. They never stop (at least not above absolute zero, -273°C). What differs between states of matter is *how* the particles move and *how strongly* they interact with each other.
+All stuff is made of particles, tiny pieces that never stop moving. In a solid they shake around fixed places. In a liquid they stay close and slide past each other. In a gas they are far apart and fly until they hit something.
 
-In a **solid**, particles are packed closely together and held in fixed positions by strong attractions. They cannot move from place to place, but they **vibrate** — they jiggle back and forth around their fixed spots. Think of it like people standing in a tightly packed crowd, swaying in place but unable to walk around. This tight, organized arrangement is why solids have a definite shape and a definite volume.
+Temperature goes with the average energy of this motion. An average is what each one would have if all shared equally. At 20 °C (68 °F) some water molecules are slow and some are very fast.
 
-In a **liquid**, particles are still close together, but they have enough energy to overcome some of the attractions holding them in place. They can **slide past each other**, flowing and rearranging while remaining in close contact. Think of people in a crowded dance floor — they are close together but moving, shifting positions constantly. This is why liquids have a definite volume (particles stay close) but take the shape of their container (particles can rearrange).
+So why does a puddle dry at 15 °C (59 °F), far below boiling?
 
-In a **gas**, particles have so much energy that they have essentially overcome the attractions between them. They **fly freely** at high speeds, moving in straight lines until they bounce off each other or the walls of their container. The spaces between gas particles are enormous compared to the particles themselves — a gas is mostly empty space. This is why gases expand to fill any container and are easily compressed — there is plenty of room to push the particles closer together.
+Step 1: The molecules at the surface move at many speeds.
 
-**Temperature** has a beautifully direct meaning in kinetic theory: it is a measure of the **average kinetic energy** of the particles. When you heat a substance, you are making its particles move faster. When you cool it, the particles slow down. This explains why heating a solid eventually melts it (particles gain enough energy to break free of their fixed positions) and why heating a liquid eventually boils it (particles gain enough energy to fly off entirely). It also explains why increased temperature speeds up chemical reactions — faster-moving particles collide more forcefully and more frequently.
+Step 2: A few are fast enough to break away from the others.
 
-Kinetic molecular theory is one of the most powerful ideas in science because it connects the microscopic world of atoms and molecules to the macroscopic world you can see, touch, and measure. Pressure, temperature, volume, phase changes, dissolving, reaction rates — all of these observable phenomena can be explained by thinking about particles in motion.
+Step 3: They fly off as vapor, which is water as a gas.
+
+Step 4: The slower ones stay behind. Their average falls, and the puddle gets a little cooler.
+
+Step 5: The ground and the air warm it again, and the drying goes on.
+
+The gaps explain something else. You can press a gas into less room, because it is mostly empty space. A liquid hardly gives way, since its molecules already touch.
+
+What does warming change? It changes the motion and the gaps between particles. It does not change their size. A hot iron rail is longer because its atoms keep farther apart, not because they swell.
+
+At the same temperature, light particles move faster on average than heavy ones. So helium atoms outpace the molecules of air.
+
+There is a lowest limit, −273 °C (−459 °F), called absolute zero. There the motion is as small as it can be, and nothing can get colder.
+
+One caution: while ice melts, energy goes in, yet the average speed stays the same. The energy loosens the hold between molecules instead.

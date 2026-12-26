@@ -1,0 +1,194 @@
+{
+ "title": "Acid-base indicators",
+ "intro": "You are learning what an indicator’s color tells you about pH, and what it does not tell you. You use two colors together to narrow down a range.",
+ "errors": {
+  "uses-one-clue-only": {
+   "means": "You may be using only one of the two colors.",
+   "next": "Write both ranges under each other and find where they overlap."
+  },
+  "turns-the-color": {
+   "means": "The two colors of the indicator may be swapped in your mind.",
+   "next": "Read again which color stands beside “below”."
+  },
+  "reads-the-wrong-place": {
+   "means": "The color or range you picked may not fit the number.",
+   "next": "Set the number beside the two borders: below, between or above."
+  },
+  "claims-too-exactly": {
+   "means": "You may be reading one exact number out of a color.",
+   "next": "Name another pH that would look the same."
+  },
+  "tell-as-y": {
+   "means": "A conclusion that sounds likely can seem to follow from the color.",
+   "next": "Ask which other liquid would look the same."
+  },
+  "tell-as-n": {
+   "means": "A careful conclusion can look suspicious because a color seems too little to go on.",
+   "next": "Read what the color says and compare it word for word."
+  }
+ },
+ "tasks": {
+  "read-the-colors": {
+   "title": "Read the colors",
+   "about": "This checks that you can get a pH range from colors and pick a fitting indicator."
+  },
+  "sound-or-not": {
+   "title": "Sound or not?",
+   "about": "This checks that you can tell whether a conclusion goes further than the color shows."
+  },
+  "cold-cabbage-notebook": {
+   "title": "Cabbage notebook",
+   "materials": "a leaf of red cabbage torn small by hand, in half a cup of cold water, pressed with a spoon for 3 minutes, then poured off; 3 white paper or plastic cups; a spoon; {a}; {b}",
+   "setup": "Put 2 spoons of purple water in each cup.\nCup 1 stays as it is.\nCup 2 gets {a}.\nCup 3 gets {b}.",
+   "say": "1. Draw a table: cup, what goes in, my guess, what I see.\n2. Guess first, then do one cup after the other.\n3. Compare with the usual result:\n{r}\n4. Put the cups in order from acidic to basic. How can you tell?\n5. Write one sentence that your colors prove and one that they do not prove.",
+   "watch": [
+    {
+     "see": "If you fill in the guess after you have seen the color:",
+     "means": "Then it is no longer a guess.",
+     "next": "Cover the cup until your guess is written."
+    },
+    {
+     "see": "If the change is too weak to name:",
+     "means": "Another cup beside it helps the eye.",
+     "next": "Compare with cup 1 on white paper, then use less purple water or more food."
+    },
+    {
+     "see": "If you write “pH 3”:",
+     "means": "A color gives a range, not one number.",
+     "next": "Write “acidic, about 2 to 4”."
+    }
+   ],
+   "safety": "Use food only, and nothing that you are allergic to: no cleaner, medicine, soap powder or battery goes into the cups, and never mix such things. Do not drink the test cups. Never pour one cup into another. Juice stings. If it gets into an eye, rinse at once with lukewarm running water for at least 20 minutes. Tell a grown-up and call Poison Help, 1-800-222-1222. Cabbage stains.",
+   "values": {
+    "pink; blue to greenish": "Cup 2 turns pink, and cup 3 turns blue to greenish.",
+    "pinkish; blue to greenish": "Cup 2 turns pinkish, and cup 3 turns blue to greenish.",
+    "pinkish; purple as before or a little bluer": "Cup 2 turns pinkish, and cup 3 stays purple or turns a little bluer.",
+    "pink; pale purple": "Cup 2 turns pink, and cup 3 turns pale purple.",
+    "pinkish; a little toward pink, for carbon dioxide makes a weak acid": "Cup 2 turns pinkish. Cup 3 leans a little toward pink, because carbon dioxide makes a weak acid."
+   }
+  },
+  "mend-the-indicator-claim": {
+   "title": "Mend the note",
+   "materials": "paper and pencil",
+   "setup": "A lab notebook says:\n“{x}”",
+   "say": "1. Write what the writer really saw.\n2. Write what they added in their head. Then compare:\n{e}\n3. Rewrite the note so that it says only what the color shows.\n4. Name a second test that would tell more.",
+   "watch": [
+    {
+     "see": "If you accept a note because it names a scientific dye:",
+     "means": "The name proves nothing.",
+     "next": "Look up the range of the dye first."
+    },
+    {
+     "see": "If you mix up what is seen and what is concluded:",
+     "means": "These are two different kinds of sentence.",
+     "next": "Draw a line down the page, with “seen” on the left and “concluded” on the right."
+    }
+   ],
+   "safety": "Use paper only. Dyes from a lab are not for the kitchen.",
+   "values": {
+    "red covers everything below 4.5": "Red covers everything below 4.5.",
+    "it is colorless below 8.3; lemon juice would look the same": "It is colorless below 8.3; lemon juice would look the same.",
+    "the strip only shows what was there; a drop of dye hardly changes anything": "The strip only shows what was there; a drop of dye hardly changes anything.",
+    "to tell pH 8.0 from 8.2 you need a meter": "To tell pH 8.0 from 8.2 you need a meter.",
+    "it changes back when the pH goes back": "It changes back when the pH goes back.",
+    "look at the color in the liquid, not at the name; below 6.0 it is yellow": "Look at the color in the liquid, not at the name; below 6.0 it is yellow.",
+    "no change is a result too: the pH lies where that color belongs": "No change is a result too: the pH lies where that color belongs."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i1.why": "Yellow methyl orange means above 4.4, and yellow bromothymol blue means below 6.0.",
+  "num.i2": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i2.why": "The pH is above 4.4 and below 4.5, which is a narrow gap.",
+  "num.i3": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i3.why": "Blue says above 7.6, and colorless says below 8.3.",
+  "num.i4": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i4.why": "Litmus is blue from 8.3 up, and phenolphthalein is colorless up to 8.3.",
+  "num.i5": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i5.why": "Both colors hold below 3.1.",
+  "num.i6": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i6.why": "Both colors hold above 10.",
+  "num.i7": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i7.why": "Both colors hold below 4.5.",
+  "num.i8": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i8.why": "The pH is above 4.4 and below 8.3.",
+  "num.i9": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i9.why": "2.5 lies below 3.1.",
+  "num.i10": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i10.why": "5.6 lies above 4.4.",
+  "num.i11": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i11.why": "3.7 lies between 3.1 and 4.4.",
+  "num.i12": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i12.why": "3 lies below 4.5.",
+  "num.i13": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i13.why": "12 lies above 8.3.",
+  "num.i14": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i14.why": "6.5 lies between 4.5 and 8.3.",
+  "num.i15": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i15.why": "5 lies below 6.0.",
+  "num.i16": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i16.why": "8.1 lies above 7.6.",
+  "num.i17": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i17.why": "7 lies between 6.0 and 7.6.",
+  "num.i18": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i18.why": "8.1 lies below 8.3.",
+  "num.i19": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i19.why": "12 lies above 10.",
+  "num.i20": "Which color do you see? Tap one. Then tap the check mark.",
+  "num.i20.why": "2 lies below 8.3.",
+  "num.i21": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i21.why": "Red only says that the pH is below 4.5.",
+  "num.i22": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i22.why": "Purple lies between the two colors.",
+  "num.i23": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i23.why": "Blue starts at 7.6.",
+  "num.i24": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i24.why": "Colorless covers everything below 8.3.",
+  "num.i25": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i25.why": "Full pink says that the pH is above 10.",
+  "num.i26": "What do you know about the pH? Tap one. Then tap the check mark.",
+  "num.i26.why": "Yellow covers everything above 4.4.",
+  "num.i27": "Which one shows it? Tap one. Then tap the check mark.",
+  "num.i27.why": "The change must lie between 5 and 7.",
+  "num.i28": "Which one shows it? Tap one. Then tap the check mark.",
+  "num.i28.why": "The change must lie between 3 and 5.",
+  "num.i29": "Which one shows it? Tap one. Then tap the check mark.",
+  "num.i29.why": "The change must lie between 8 and 11.",
+  "num.i30": "What follows? Tap one. Then tap the check mark.",
+  "num.i30.why": "Above 8.3, litmus shows only blue.",
+  "tell": "Cabbage water is pink in acids, purple near 7, and blue to green in bases. Does the conclusion hold? Tap one. Then tap the check mark.",
+  "tell.y": "The color says just that much.",
+  "tell.n": "A color gives a rough range, and it says nothing about taste, danger or an exact pH.",
+  "tell.r1": "Pink belongs to acids.",
+  "tell.r2": "Blue belongs to bases.",
+  "tell.r3": "Purple lies around 7.",
+  "tell.r4": "Acidic lies below basic.",
+  "tell.r5": "A dark liquid makes the test useless.",
+  "tell.r6": "Pink covers a range.",
+  "tell.r7": "The eye needs a neighbor.",
+  "tell.r8": "A near neutral liquid and a very thin one both fit.",
+  "tell.r9": "The way leads from acidic to neutral.",
+  "tell.r10": "Only the pH shifts this dye.",
+  "tell.r11": "A spoiled dye tells nothing.",
+  "tell.r12": "The dye shows it, not the look.",
+  "tell.r13": "It has left the blue range.",
+  "tell.r14": "Food can be basic too.",
+  "tell.r15": "Nobody led the other.",
+  "tell.r16": "Pink says acidic, not a number.",
+  "tell.r17": "Neutral does not mean clean.",
+  "tell.r18": "Many things are basic.",
+  "tell.r19": "Color says nothing about taste.",
+  "tell.r20": "The eye cannot measure that.",
+  "tell.r21": "The liquid was acidic before, and the dye only shows it.",
+  "tell.r22": "Oil does not mix with water and has no pH.",
+  "tell.r23": "Egg white and soda do that too.",
+  "tell.r24": "Other acids do it too.",
+  "tell.r25": "It lies near neutral, at about 6.5.",
+  "tell.r26": "It is rougher, but it works on the same principle.",
+  "tell.r27": "Red covers everything below 4.5.",
+  "tell.r28": "More dye gives a stronger color, not another pH.",
+  "tell.r29": "The color depends on the pH.",
+  "tell.r30": "The strip changed, not the liquid."
+ }
+}

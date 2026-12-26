@@ -1,0 +1,909 @@
+{
+ "topic": "reactants-and-products",
+ "learner": "self",
+ "understand": {
+  "words": "what you start with are the reactants, what is new at the end are the products",
+  "arrow": "the arrow means “turns into”, not “equals”",
+  "atoms": "the same atoms are there before and after, joined in new ways",
+  "hidden": "gases are easy to overlook on both sides: oxygen goes in, carbon dioxide comes out",
+  "leftover": "what is there but does not change is neither: a pan, the water around, a catalyst, a rest that is left over"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "completes word equations and names what was overlooked"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts things in a scene into reactant, product and bystander"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "turns a scene into an equation with paper atoms"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the fault in a written equation"
+  }
+ },
+ "errors": {
+  "swaps-the-sides": {
+   "looks": "takes a product for a reactant or the reverse",
+   "suggests": "the arrow points at what is new",
+   "next": "was it there at the start?"
+  },
+  "forgets-the-gas": {
+   "looks": "overlooks a gas",
+   "suggests": "gases take part without being seen",
+   "next": "what goes in from the air, what goes off into it?"
+  },
+  "counts-the-bystander": {
+   "looks": "takes something that does not change into the equation",
+   "suggests": "it must be used up or formed",
+   "next": "is it still there, unchanged?"
+  },
+  "makes-new-atoms": {
+   "looks": "lets elements appear or vanish",
+   "suggests": "the same elements stand on both sides",
+   "next": "which elements did you start with?"
+  },
+  "change-of-state": {
+   "looks": "takes melting or dissolving for a reaction",
+   "suggests": "no new substance forms",
+   "next": "is it still the same stuff?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “a reactant”, wrongly",
+   "suggests": "it stands in the scene, but check whether it is used up or new",
+   "next": "was it there before, and does it get less?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “a product”, wrongly",
+   "suggests": "being seen at the end is not enough; it must be newly formed",
+   "next": "was it there at the start?"
+  },
+  "tell-as-b": {
+   "looks": "puts it under “neither”, wrongly",
+   "suggests": "air and water often look like bystanders and take part all the same",
+   "next": "is it the same stuff, in the same amount, afterward?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "complete-the-line",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "iron + oxygen → ?",
+      "a": "iron oxide",
+      "no": {
+       "iron sulfide": "makes-new-atoms",
+       "iron and water": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "methane + ? → carbon dioxide + water",
+      "a": "oxygen",
+      "no": {
+       "nitrogen": "makes-new-atoms",
+       "a flame": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "carbon dioxide + water → glucose + ?",
+      "a": "oxygen",
+      "no": {
+       "nitrogen": "makes-new-atoms",
+       "sunlight": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "calcium carbonate → calcium oxide + ?",
+      "a": "carbon dioxide",
+      "no": {
+       "carbon monoxide only": "makes-new-atoms",
+       "nothing at all": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A white powder is heated in a lab and gets lighter.",
+      "a": "a gas that went off",
+      "no": {
+       "the heat that went in": "counts-the-bystander",
+       "atoms that vanished": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Iron wool gets heavier as it rusts.",
+      "a": "oxygen from the air",
+      "no": {
+       "the weight of the color": "makes-new-atoms",
+       "the dish under it": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Silver turns black from sulfur in the air.",
+      "a": "silver sulfide, a product",
+      "no": {
+       "dirty silver, a reactant": "swaps-the-sides",
+       "soot from nowhere": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "hydrogen + chlorine → hydrogen chloride",
+      "a": "turns into",
+      "no": {
+       "is the same as": "change-of-state",
+       "is heavier than": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ice → water",
+      "a": "No, both are H₂O.",
+      "no": {
+       "Yes, something new formed.": "change-of-state",
+       "Yes, there is an arrow.": "swaps-the-sides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sugar dissolves in tea.",
+      "a": "There are none; it is still sugar.",
+      "no": {
+       "sweet water atoms, a new kind of atom": "makes-new-atoms",
+       "tea is the product": "change-of-state"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bread turns brown in the toaster.",
+      "a": "the brown stuff on the crust",
+      "no": {
+       "the hot wires": "counts-the-bystander",
+       "the white bread": "swaps-the-sides"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Digesting: starch + water → glucose",
+      "a": "a reactant",
+      "no": {
+       "a product": "swaps-the-sides",
+       "only the place where it happens": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A plant makes glucose in a leaf.",
+      "a": "carbon dioxide from the air",
+      "no": {
+       "the soil only": "forgets-the-gas",
+       "the sunlight": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your cells: glucose + oxygen → ?",
+      "a": "carbon dioxide and water",
+      "no": {
+       "carbon dioxide only": "forgets-the-gas",
+       "pure energy, no stuff": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "2 H₂ + O₂ → 2 H₂O",
+      "a": "H₂ and O₂",
+      "no": {
+       "H₂O alone": "swaps-the-sides",
+       "H₂ alone": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "2 H₂O → 2 H₂ + O₂",
+      "a": "H₂ and O₂",
+      "no": {
+       "H₂O alone": "swaps-the-sides",
+       "O₂ alone": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A + B → C. At the end some A is left.",
+      "a": "an unused reactant",
+      "no": {
+       "a product": "swaps-the-sides",
+       "a new kind of C": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A gray metal turns green outdoors over years: copper + oxygen + water + ?",
+      "a": "carbon dioxide",
+      "no": {
+       "argon": "counts-the-bystander",
+       "dust, nothing more": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Baking powder in dough: the gas makes it rise.",
+      "a": "a product",
+      "no": {
+       "a reactant from the oven": "swaps-the-sides",
+       "air blown in, no reaction": "change-of-state"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A candle in a film gets shorter.",
+      "a": "It turned into gases.",
+      "no": {
+       "It turned into light only.": "makes-new-atoms",
+       "It only melted away.": "change-of-state"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Which sentence fits “iron + sulfur → iron sulfide”?",
+      "a": "Iron and sulfur turn into iron sulfide.",
+      "no": {
+       "Iron sulfide turns into iron.": "swaps-the-sides",
+       "Iron and sulfur lie side by side.": "change-of-state"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "magnesium + ? → magnesium oxide",
+      "a": "oxygen",
+      "no": {
+       "water vapor only": "makes-new-atoms",
+       "a match": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Na + Cl₂ on the left",
+      "a": "NaCl",
+      "no": {
+       "NaOH": "makes-new-atoms",
+       "Na + Cl₂": "change-of-state"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Left: C, H, O. Right: CO₂, H₂O and NH₃",
+      "a": "Nitrogen came from nowhere.",
+      "no": {
+       "Oxygen stands twice.": "counts-the-bystander",
+       "Carbon is on both sides.": "swaps-the-sides"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Eggs harden in hot water.",
+      "a": "the runny protein in the egg",
+      "no": {
+       "the hot water around it": "counts-the-bystander",
+       "the firm egg white": "swaps-the-sides"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A dish of vinegar in a film fizzes with baking soda.",
+      "a": "water, carbon dioxide, a dissolved salt",
+      "no": {
+       "vinegar, baking soda and a dissolved salt": "swaps-the-sides",
+       "water and the dish": "counts-the-bystander"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Leaves turn into dark soil over months.",
+      "a": "oxygen",
+      "no": {
+       "argon": "counts-the-bystander",
+       "nothing, they only crush": "change-of-state"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Heat” is written over the arrow.",
+      "a": "Heat is needed; it is no substance.",
+      "no": {
+       "Heat is a product that forms in the end.": "swaps-the-sides",
+       "Heat atoms are added.": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The products weigh nothing, they flew off.”",
+      "a": "Gases have weight too.",
+      "no": {
+       "Gases are not products.": "forgets-the-gas",
+       "Flying atoms stop existing.": "makes-new-atoms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Reactants: 4 Fe and 3 O₂.",
+      "a": "6",
+      "no": {
+       "3": "forgets-the-gas",
+       "7": "makes-new-atoms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goes-in-comes-out",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "r": "a reactant",
+     "p": "a product",
+     "b": "neither"
+    },
+    "items": [
+     {
+      "t": "A nail rusts in damp air: OXYGEN",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A nail rusts: the gray IRON",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A leaf makes sugar: CARBON DIOXIDE",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A leaf makes sugar: the WATER drawn up by the roots",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Gas burns in a heater of a house: the METHANE",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Your muscles work: GLUCOSE from your last meal",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An apple slice turns brown: OXYGEN",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Milk turns sour: the SUGAR in the milk",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Dough rises: the BAKING POWDER",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A silver spoon goes black: the SULFUR in the air",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A log burns in a fireplace: OXYGEN from the room",
+      "g": "r",
+      "e": {
+       "p": "tell-as-p",
+       "b": "tell-as-b"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A nail rusts: the RED-BROWN CRUST",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A leaf makes sugar: the OXYGEN it lets out",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Gas burns in a heater: WATER VAPOR",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Your cells use sugar: the CARBON DIOXIDE you breathe out",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "An apple slice lies about: the BROWN on it",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Milk turns sour: the ACID in it",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Dough rises: the GAS in the bubbles",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A silver spoon tarnishes: the BLACK LAYER",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A log burns: the ASH",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Limestone is burned in a kiln: the QUICKLIME",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Current splits water in a lab: HYDROGEN",
+      "g": "p",
+      "e": {
+       "r": "tell-as-r",
+       "b": "tell-as-b"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A nail rusts: the ARGON in the air",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A leaf makes sugar: the GLASS of the greenhouse",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Gas burns in a heater: the NITROGEN in the air",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Bread is toasted: the hot WIRES",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Dough bakes: the metal PAN around it",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Milk turns sour: the CARTON",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Exhaust gas passes a car’s converter: the PLATINUM",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A silver spoon tarnishes: the wooden DRAWER",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Current splits water in a lab: the BEAKER",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A nail rusts on a plate: the PLATE",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A log burns in a fireplace: the BRICKS",
+      "g": "b",
+      "e": {
+       "r": "tell-as-r",
+       "p": "tell-as-p"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "scene-to-equation",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "hydrogen and chlorine turn into hydrogen chloride",
+      "f": "H₂, Cl₂, HCl",
+      "r": "H₂ + Cl₂ → 2 HCl"
+     },
+     {
+      "s": "hydrogen and oxygen turn into water",
+      "f": "H₂, O₂, H₂O",
+      "r": "2 H₂ + O₂ → 2 H₂O"
+     },
+     {
+      "s": "methane burns with plenty of oxygen",
+      "f": "CH₄, O₂, CO₂, H₂O",
+      "r": "CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+     },
+     {
+      "s": "nitrogen and hydrogen turn into ammonia in a factory",
+      "f": "N₂, H₂, NH₃",
+      "r": "N₂ + 3 H₂ → 2 NH₃"
+     },
+     {
+      "s": "limestone turns into quicklime and a gas in a kiln",
+      "f": "CaCO₃, CaO, CO₂",
+      "r": "CaCO₃ → CaO + CO₂"
+     },
+     {
+      "s": "iron and oxygen turn into iron oxide",
+      "f": "Fe, O₂, Fe₂O₃",
+      "r": "4 Fe + 3 O₂ → 2 Fe₂O₃"
+     }
+    ]
+   },
+   "materials": "paper, pencil, small paper circles for atoms",
+   "setup": "scene: {s}; the formulas: {f}",
+   "ask": "write the word equation with an arrow | lay the atoms of the left side | take the pieces apart and build the right side from exactly these atoms | how many of each molecule do you need so that nothing is left? | compare: {r}",
+   "watch": [
+    {
+     "see": "you add atoms on the right only",
+     "means": "then they come from nowhere",
+     "next": "fetch a whole molecule for the left side"
+    },
+    {
+     "see": "you change H₂O to H₂O₂ to use up an atom",
+     "means": "that is another substance",
+     "next": "change how many molecules, not the molecule"
+    },
+    {
+     "see": "one side has more pieces than the other",
+     "means": "that is allowed; atoms count, not pieces",
+     "next": "count atoms by kind"
+    }
+   ],
+   "safety": "paper only; none of these is done at home"
+  },
+  {
+   "id": "mend-the-equation",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "iron oxide → iron + oxygen, for a nail that rusts",
+      "e": "the sides are swapped: iron + oxygen → iron oxide"
+     },
+     {
+      "x": "wood → ash",
+      "e": "gases are forgotten: wood + oxygen → ash + carbon dioxide + water vapor"
+     },
+     {
+      "x": "ice → water, a reaction with one reactant and one product",
+      "e": "no reaction: both are H₂O"
+     },
+     {
+      "x": "carbon dioxide + water + sunlight → glucose + oxygen, so light is a reactant",
+      "e": "light brings energy, no atoms; it stands above the arrow"
+     },
+     {
+      "x": "hydrogen + oxygen → water + nitrogen",
+      "e": "nitrogen comes from nowhere"
+     },
+     {
+      "x": "salt + water → salt water, a new compound",
+      "e": "dissolving mixes them; salt comes back when the water dries"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody wrote: {x}",
+   "ask": "which rule does it break: the sides, a forgotten gas, new atoms, or no reaction at all? | compare: {e} | write it correctly in words",
+   "watch": [
+    {
+     "see": "you find more than one thing to mend",
+     "means": "name the one that breaks a rule first",
+     "next": "the rest may be style"
+    },
+    {
+     "see": "you say that “equals” would be better than the arrow",
+     "means": "the atoms are equal, the substances are not",
+     "next": "write both ideas in one sentence"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "what forms? | Tap one. Then tap the check mark.",
+  "num.i1.why": "only iron and oxygen can be in it",
+  "num.i2": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i2.why": "CO₂ and H₂O need oxygen; methane has none",
+  "num.i3": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i3.why": "light brings energy but no atoms",
+  "num.i4": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i4.why": "CaCO₃ minus CaO leaves CO₂",
+  "num.i5": "what was probably overlooked? | Tap one. Then tap the check mark.",
+  "num.i5.why": "gas is a product too",
+  "num.i6": "what was probably overlooked? | Tap one. Then tap the check mark.",
+  "num.i6.why": "oxygen atoms join the iron",
+  "num.i7": "what is the black layer? | Tap one. Then tap the check mark.",
+  "num.i7.why": "silver with sulfur",
+  "num.i8": "what does the arrow say? | Tap one. Then tap the check mark.",
+  "num.i8.why": "the substances on both sides are different",
+  "num.i9": "is this a chemical reaction? | Tap one. Then tap the check mark.",
+  "num.i9.why": "only the state changed",
+  "num.i10": "what are the products? | Tap one. Then tap the check mark.",
+  "num.i10.why": "dissolving forms no new substance here",
+  "num.i11": "which one is a product? | Tap one. Then tap the check mark.",
+  "num.i11.why": "new substances form from flour and sugar in the bread",
+  "num.i12": "what is water here? | Tap one. Then tap the check mark.",
+  "num.i12.why": "it is used up as starch is cut",
+  "num.i13": "where do its carbon atoms come from? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the gas is a reactant",
+  "num.i14": "what comes out? | Tap one. Then tap the check mark.",
+  "num.i14.why": "hydrogen atoms end up in water",
+  "num.i15": "which ones are the reactants? | Tap one. Then tap the check mark.",
+  "num.i15.why": "left of the arrow",
+  "num.i16": "which ones are the products? | Tap one. Then tap the check mark.",
+  "num.i16.why": "These are the same substances as before, the other way round.",
+  "num.i17": "what is the leftover A? | Tap one. Then tap the check mark.",
+  "num.i17.why": "there was more A than B could use",
+  "num.i18": "what else from the air may join? | Tap one. Then tap the check mark.",
+  "num.i18.why": "green copper carbonate holds carbon",
+  "num.i19": "what is the gas? | Tap one. Then tap the check mark.",
+  "num.i19.why": "carbon dioxide forms from the powder",
+  "num.i20": "what became of the wax? | Tap one. Then tap the check mark.",
+  "num.i20.why": "carbon dioxide and water, with oxygen from the air",
+  "num.i21": "choose the best reading. | Tap one. Then tap the check mark.",
+  "num.i21.why": "the arrow points at the new substance",
+  "num.i22": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i22.why": "the name of the product tells it",
+  "num.i23": "which formula can stand on the right? | Tap one. Then tap the check mark.",
+  "num.i23.why": "no new elements",
+  "num.i24": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i24.why": "N must also stand on the left",
+  "num.i25": "which one is a reactant? | Tap one. Then tap the check mark.",
+  "num.i25.why": "the protein changes, the water stays water",
+  "num.i26": "which list holds only products? | Tap one. Then tap the check mark.",
+  "num.i26.why": "the gas is the fizz",
+  "num.i27": "what do tiny living things take from the air for it? | Tap one. Then tap the check mark.",
+  "num.i27.why": "much as in your cells",
+  "num.i28": "what does that mean? | Tap one. Then tap the check mark.",
+  "num.i28.why": "conditions stand above the arrow",
+  "num.i29": "what is right? | Tap one. Then tap the check mark.",
+  "num.i29.why": "they are only somewhere else",
+  "num.i30": "how many O atoms must the products hold? | Tap one. Then tap the check mark.",
+  "num.i30.why": "3 × 2; for example 2 Fe₂O₃",
+  "tell.r1": "it joins the iron",
+  "tell.r2": "it turns into rust",
+  "tell.r3": "its carbon goes into the sugar",
+  "tell.r4": "its hydrogen goes into the sugar",
+  "tell.r5": "it is used up",
+  "tell.r6": "it is used up with oxygen",
+  "tell.r7": "the brown needs it",
+  "tell.r8": "bacteria turn it into acid",
+  "tell.r9": "it reacts and gives off gas",
+  "tell.r10": "it joins the silver",
+  "tell.r11": "it is used up",
+  "tell.r12": "iron oxide with water in it",
+  "tell.r13": "it is formed on the way",
+  "tell.r14": "hydrogen from the gas, oxygen from the air",
+  "tell.r15": "carbon from the sugar",
+  "tell.r16": "newly formed",
+  "tell.r17": "formed from the sugar",
+  "tell.r18": "carbon dioxide from the powder or the yeast",
+  "tell.r19": "silver sulfide",
+  "tell.r20": "it was not there as ash before; most of the rest left as gas",
+  "tell.r21": "CaO from CaCO₃",
+  "tell.r22": "it was bound in the water",
+  "tell.r23": "it takes no part",
+  "tell.r24": "it only lets light in",
+  "tell.r25": "nearly all of it passes through unchanged",
+  "tell.r26": "they give heat and stay",
+  "tell.r27": "The pan stays metal.",
+  "tell.r28": "it holds the milk",
+  "tell.r29": "it speeds things up and stays",
+  "tell.r30": "wood stays wood",
+  "tell.r31": "it holds the water",
+  "tell.r32": "it stays a plate",
+  "tell.r33": "they get hot and stay bricks",
+  "tell": "in this scene, what part does the thing in capitals play? | Tap one. Then tap the check mark.",
+  "tell.r": "it is there at the start and gets used up",
+  "tell.p": "it is new at the end",
+  "tell.b": "it is there but stays what it is"
+ },
+ "jobs": {
+  "number or prediction": "complete-the-line",
+  "sorting with counterexamples": "goes-in-comes-out",
+  "make": "scene-to-equation",
+  "find the error": "mend-the-equation"
+ },
+ "left_out": {
+  "balancing as a skill": "next course; done here only with paper atoms",
+  "types of reactions": "synthesis-and-decomposition"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+  "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+ ]
+}

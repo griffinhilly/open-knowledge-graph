@@ -1,0 +1,174 @@
+{
+ "title": "Alternate interior angles",
+ "intro": "You are learning about two angles between two lines, on opposite sides of the line that crosses both.",
+ "errors": {
+  "mixes-up-the-pairs": {
+   "means": "You took the name of another angle pair.",
+   "next": "Put a finger on each angle. Ask: between the lines or outside, same side or opposite sides?"
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked. Then look at the given facts."
+  },
+  "mixes-up-equal-and-180": {
+   "means": "You used the rule of another pair: equal and 180° together were swapped.",
+   "next": "Check whether one angle is acute and the other obtuse. Then they cannot be equal."
+  },
+  "stops-at-x": {
+   "means": "You gave the value of x, but an angle or a length was asked.",
+   "next": "Put your value back into the expression."
+  },
+  "thinks-nothing-can-be-known": {
+   "means": "The facts given do decide this one.",
+   "next": "Find the rule that ties the given facts together."
+  },
+  "uses-what-is-to-be-shown": {
+   "means": "You used the very fact that the proof has to show.",
+   "next": "List only what is known before the proof starts."
+  },
+  "claims-more-than-is-given": {
+   "means": "You concluded more than the facts allow.",
+   "next": "Try to draw a second figure with the same facts and another answer."
+  },
+  "forgets-that-the-lines-must-be-parallel": {
+   "means": "You used a rule for parallel lines on lines not known to be parallel.",
+   "next": "Find the words that say the lines are parallel."
+  },
+  "mixes-up-90-and-180": {
+   "means": "You swapped a right angle, 90°, and a straight line, 180°.",
+   "next": "Ask whether the two angles fill a square corner or a straight line."
+  },
+  "takes-same-shape-for-same-size": {
+   "means": "Equal angles fix the shape, not the size.",
+   "next": "Look for one length that is known."
+  },
+  "takes-one-pair-for-both": {
+   "means": "You used one pair where both are needed, or mixed the two pairs.",
+   "next": "Draw a second figure that fits your one fact."
+  },
+  "proves-the-definition": {
+   "means": "This is what the word already says, so it needs no proof.",
+   "next": "Name a fact that does not follow from the word alone."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Examples and measurements show that a rule may be true. They do not prove it.",
+   "next": "Name a case that nobody has checked. Then find a reason that covers it."
+  },
+  "adds-instead-of-multiplying-by-the-parts": {
+   "means": "You multiplied the length by the degrees of one piece.",
+   "next": "First count how many pieces of this angle make 360°."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose does follow from what stands above it.",
+   "next": "Test each line on its own against the line above."
+  },
+  "finds-the-slip-too-late": {
+   "means": "You chose a later line, which only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  }
+ },
+ "tasks": {
+  "the-corners-of-the-z": {
+   "title": "The corners of the Z",
+   "about": "This checks that you can find an alternate interior angle on parallel lines."
+  },
+  "z-or-c": {
+   "title": "Z or C",
+   "about": "This checks that you can tell equal angles from angles that make 180° together."
+  },
+  "proofs-with-a-z": {
+   "title": "Reasons with a Z",
+   "about": "This checks that you can give reasons, use the converse and find slips."
+  },
+  "half-a-turn": {
+   "title": "Half a turn",
+   "materials": "a sheet of paper, thin paper you can see through, a ruler, a protractor, a pencil",
+   "setup": "Draw a line along each long edge of the ruler, without moving it. These lines are parallel. Draw a line across that makes {a} with the upper one. Mark the middle M of the piece between the lines.",
+   "say": "1. Color the {a} angle between the lines at the upper crossing.\n2. Trace everything, also M and the color.\n3. Press a pencil tip on M. Give the tracing half a turn.\n4. Where does the color land? Name the two angles.\n5. Work out the other two angles between the lines. Check: {b}.\n6. Give the reason without turning, in three lines. Use corresponding and vertical angles.\n7. Try the turn with lines that are not parallel.",
+   "watch": [
+    {
+     "see": "If the lines do not cover each other after the turn:",
+     "means": "The point M is not in the middle, or the lines are not parallel.",
+     "next": "Measure from M to both crossings."
+    },
+    {
+     "see": "If the colored angle lands on its partner on the same side:",
+     "means": "The tracing was flipped over, not turned.",
+     "next": "Mark the top of the tracing before you turn."
+    },
+    {
+     "see": "If you give the turn alone as the reason:",
+     "means": "The turn shows the idea in one drawing only.",
+     "next": "Name the two facts that work for all parallel lines."
+    },
+    {
+     "see": "If your three lines are complete:",
+     "means": "Two angles that equal the same third angle are equal to each other.",
+     "next": "Say which of the three lines needs parallel lines."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "aia.i1": "Where is its alternate interior angle? Tap one. Then tap the check mark.",
+  "aia.i1.why": "Alternate: the other side. Interior: between the lines.",
+  "aia.i2": "How many pairs of alternate interior angles are there? Tap one. Then tap the check mark.",
+  "aia.i2.why": "Four angles lie between the lines, and they make two such pairs.",
+  "aia.i3": "What is x? Tap one. Then tap the check mark.",
+  "aia.i3.why": "The angles are equal, so 2x = 24.",
+  "aia.i4": "How large is each? Tap one. Then tap the check mark.",
+  "aia.i4.why": "Here x is 12, and each angle is 60 − 10 = 50.",
+  "aia.i5": "What follows? Tap one. Then tap the check mark.",
+  "aia.i5.why": "This is the converse: from the angles to the lines.",
+  "aia.i6": "What follows? Tap one. Then tap the check mark.",
+  "aia.i6.why": "On parallel lines these two would be equal. The sum of 180° belongs to the same side.",
+  "aia.i7": "Why is 1 = 5? Tap one. Then tap the check mark.",
+  "aia.i7.why": "Same place at both crossings, and the lines are parallel.",
+  "aia.i8": "Why is 1 = 4? Tap one. Then tap the check mark.",
+  "aia.i8.why": "They lie across from each other at one crossing.",
+  "aia.i9": "What follows? Tap one. Then tap the check mark.",
+  "aia.i9.why": "Both are equal to angle 1. 4 is below l, right; 5 is above m, left.",
+  "aia.i10": "1 = 5 (corresponding) or 1 = 4 (vertical)? Tap one. Then tap the check mark.",
+  "aia.i10.why": "Vertical angles are equal at every crossing.",
+  "aia.i11": "What equals angle A? Tap one. Then tap the check mark.",
+  "aia.i11.why": "CA crosses the two parallel lines. The two angles lie on opposite sides of it, between the lines.",
+  "aia.i12": "What does this prove? Tap one. Then tap the check mark.",
+  "aia.i12.why": "It works for every triangle, since a parallel line can always be drawn.",
+  "aia.i13": "Which three angles lie side by side at the top? Tap one. Then tap the check mark.",
+  "aia.i13.why": "The top angle is 180 − 50 − 70 = 60.",
+  "aia.i14": "Which angle equals BAC? Tap one. Then tap the check mark.",
+  "aia.i14.why": "AC crosses the parallel sides AB and DC.",
+  "aia.i15": "Which test makes ABC and CDA congruent? Tap one. Then tap the check mark.",
+  "aia.i15.why": "The shared side lies between the two angles. So AB = CD and BC = DA.",
+  "aia.i16": "What follows? Tap one. Then tap the check mark.",
+  "aia.i16.why": "AC crosses AB and DC. One pair of parallel sides is not yet a parallelogram.",
+  "aia.i17": "Do you have to prove that its opposite sides are parallel? Tap one. Then tap the check mark.",
+  "aia.i17.why": "What needs a proof is that they are equally long.",
+  "aia.i18": "At what angle above level does someone in the boat see the window? Tap one. Then tap the check mark.",
+  "aia.i18.why": "The two level lines are parallel, and the line of sight crosses them.",
+  "aia.i19": "What angle do the two places make at the center of the Earth? Tap one. Then tap the check mark.",
+  "aia.i19.why": "The line down through the post crosses two parallel rays.",
+  "aia.i20": "How long is the way around the Earth? Tap one. Then tap the check mark.",
+  "aia.i20.why": "The full turn holds 360 ÷ 7.2 = 50 such pieces, and 50 × 800 = 40,000.",
+  "aia.i21": "What angle does it make with the right leg, inside? Tap one. Then tap the check mark.",
+  "aia.i21.why": "N is a Z on its side.",
+  "aia.i22": "What are they called? Tap one. Then tap the check mark.",
+  "aia.i22.why": "Exterior means outside. On parallel lines they are equal too.",
+  "aia.i23": "What are the other three between them? Tap one. Then tap the check mark.",
+  "aia.i23.why": "One alternate angle is equal. The other two complete 180°.",
+  "aia.i24": "What happens? Tap one. Then tap the check mark.",
+  "aia.i24.why": "Each bar lands on the other. So the two angles are equal.",
+  "aia.i25": "What is missing? Tap one. Then tap the check mark.",
+  "aia.i25.why": "Without parallel lines, line 2 has no reason.",
+  "aia.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "aia.i26.why": "They are equal: x = 70.",
+  "aia.i27": "What is true? Tap one. Then tap the check mark.",
+  "aia.i27.why": "Line 2 uses the converse, line 3 the sentence about parallel lines.",
+  "aia.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "aia.i28.why": "They are alternate interior angles. The result is true all the same.",
+  "aia.i29": "What do you have? Tap one. Then tap the check mark.",
+  "aia.i29.why": "The proof uses reasons that fit every pair of parallel lines.",
+  "aia.i30": "At what angle does it hit the second mirror? Tap one. Then tap the check mark.",
+  "aia.i30.why": "It leaves at 40°, and between the mirrors its way makes a Z."
+ }
+}

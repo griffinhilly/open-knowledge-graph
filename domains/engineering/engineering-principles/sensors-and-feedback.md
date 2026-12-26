@@ -25,44 +25,76 @@ status: validated
 # Sensors and Feedback in Engineering Systems
 
 ## Core Idea
-Sensors convert physical quantities (temperature, pressure, light, motion, force) into electrical signals that engineering systems can measure and respond to. Feedback is the process of using sensor measurements to adjust a system's behavior -- comparing the actual output to the desired output and making corrections. A thermostat is a classic feedback system: a temperature sensor measures the room temperature, compares it to the set point, and turns the heater on or off to reduce the difference. Without sensors and feedback, engineering systems operate "blindly," unable to adapt to changing conditions or correct errors.
+A sensor turns something real, such as warmth, into a signal. With feedback, a system measures its own result, compares it with the target and corrects itself, again and again. That is a closed loop. A timer that never looks at the result is an open loop. A loop is only as good as its sensor, so engineers ask how right, how alike and how quick it is.
 
 ## How It's Best Learned
-Build a simple feedback system: a light sensor (photoresistor) connected to an LED brightness controller. As ambient light increases, the LED should get brighter to compensate (or dimmer to save energy, depending on the design goal). Students experience the feedback loop directly: sensor reads environment, controller compares to target, actuator adjusts output. Then disrupt the system (cover the sensor, change the target) and observe how it responds.
+1. Measure the edge of a table once, carefully, with a ruler.
+
+2. Now measure it five times with your span, thumb to little finger, taken as 18 cm.
+
+3. Write all five numbers, and do not peek.
+
+4. Work out the average and the gap between largest and smallest.
+
+5. Are they alike? Are they right? Those are two questions.
+
+6. Measure your real span and correct the numbers.
+
+7. Play a loop with a target of 20. A reading of 17 gives an error of 20 − 17 = 3, so correct upward. A reading of 22 gives an error of −2, so correct downward.
+
+If you are stuck, remember: always target minus reading. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Sensors measure things perfectly. (All sensors have limitations: accuracy (how close to the true value), precision (how repeatable), range (minimum and maximum values), response time (how quickly they react), and resolution (the smallest change they can detect). Engineers must understand these limitations when designing systems.)
-- Feedback always makes systems better. (Poorly designed feedback can make systems worse -- it can cause oscillation (hunting back and forth), overshoot (overshooting the target before settling), or instability (the system spirals out of control). Feedback design requires careful tuning.)
-- More sensors are always better. (Additional sensors add cost, complexity, and potential failure points. Engineers use the minimum number of sensors needed to achieve adequate feedback for the system's requirements.)
-- Feedback happens only in electronic systems. (Mechanical governors on steam engines, float valves in toilets, and the human body's temperature regulation are all feedback systems. Feedback is a universal engineering and biological principle.)
+- “The sensor says so, so it is so.” It has a range, steps, a delay and a place.
+- “Five equal readings must be right.” Alike is not right, since all can be off by the same amount.
+- The idea that “feedback always helps” fails with a wrong or late reading. The loop then works toward the wrong target.
+- “More sensors are better.” Each one costs and can fail, though safety may need two.
+- “Feedback needs electronics.” A float in a toilet tank does it, and so does your body when it sweats.
 
 ## Questions
 
 ```yaml
-- question: "A robot arm uses a position sensor to verify it reached the correct location after each move. What type of system is this?"
+- question: "A thermostat’s sensor always shows 2 °C too little. The target is 20 °C. Where will the room end up?"
   type: multiple-choice
-  options: ["Open-loop system", "Closed-loop (feedback) system", "Analog system", "Binary system"]
-  answer: 1
-  explanation: "The system measures its actual output (arm position) and compares it to the desired output (target position). If there is a difference, the controller adjusts. This measure-compare-adjust cycle is the definition of a closed-loop feedback system."
+  options: ["At 22 °C, since the loop follows the reading", "At 20 °C, since feedback corrects every error", "At 18 °C, since the sensor shows 2 °C too little", "Nowhere, since the heater never switches off"]
+  answer: 0
+  explanation: "The heater stops when the reading is 20, and then it is really 22 °C. Feedback brings the reading to the target, not the truth. It would end at 18 °C if the sensor showed 2 °C too much."
 
 - question: "An open-loop system (no feedback) always performs worse than a closed-loop system."
   type: true-false
   answer: false
-  explanation: "Open-loop systems can be adequate when the process is highly predictable and disturbances are minimal. A toaster uses an open-loop timer -- it heats for a set duration regardless of the toast's actual color. For simple, predictable tasks, open-loop is cheaper and simpler. Feedback adds value when conditions vary or precision is critical."
+  explanation: "A timer is enough where little changes, as in a toaster. It is simple and cheap. Feedback pays where things change or where the result must be exact."
 
 - question: "A greenhouse heating system uses a temperature sensor but the heater runs at full power whenever the temperature is below the set point. What problem might this cause?"
   type: short-answer
-  answer: "The system will overshoot the target temperature because the heater does not reduce its output as the temperature approaches the set point. The temperature will rise past the target, then the heater turns off, the temperature drops below the target, the heater turns on again, and the cycle repeats. This oscillation (called 'bang-bang' or on-off control) wastes energy and never achieves a stable temperature."
-  explanation: "On-off control is the simplest form of feedback but causes cycling around the set point. More sophisticated control (like proportional control, which reduces heater power as the temperature approaches the target) can achieve smoother, more stable temperature regulation."
+  answer: "The room gets too warm. The heater gives full power until the target is reached, and its warmth still spreads after that. Then the room cools until the heater starts again. So the warmth swings up and down around the target."
+  explanation: "It is better to heat less as the error gets smaller. Then the room comes to the target gently."
 ```
 
 ## Explainer
-Imagine driving a car with your eyes closed. You set the steering wheel straight ahead and press the gas pedal, hoping you stay in your lane. Of course, this is absurd -- without visual feedback, you would crash almost immediately. Your eyes are **sensors** (measuring the car's position relative to the lane), and your hands on the steering wheel are the **actuator** (correcting deviations). The entire system works because of **feedback**: continuously measuring the actual state, comparing it to the desired state, and adjusting.
+Fill a glass at the tap. You watch the water, compare it with the rim and close the tap in time. Your eyes, head and hand make a loop.
 
-**Sensors** are the eyes and ears of engineering systems. A temperature sensor (thermistor, thermocouple, or RTD) converts heat into an electrical signal. A pressure sensor converts mechanical pressure into voltage. A light sensor (photodiode or photoresistor) converts brightness into a measurable signal. An accelerometer detects motion and vibration. Each sensor translates a physical phenomenon into an electrical signal that a controller can process.
+A closed loop has four steps: measure, compare, correct and measure again. An open loop acts without looking, like a toaster with a timer. It is simple and cheap, and good enough if nothing much changes.
 
-Every sensor has limitations that engineers must understand. **Accuracy** is how close the reading is to the true value -- a cheap thermometer might be accurate to plus or minus 2 degrees. **Precision** is how repeatable readings are -- the same temperature measured ten times should give ten similar readings. **Range** defines the minimum and maximum the sensor can detect. **Response time** is how quickly the sensor reacts to changes. Choosing the right sensor means matching these characteristics to the application's requirements.
+Here is a worked example of a room with a target of 20 °C.
 
-**Feedback** connects sensors to action. In a **closed-loop** system, the sensor measurement is continuously compared to a **set point** (the desired value), and the difference (called the **error**) drives a corrective action. If the room is too cold (error is negative), turn on the heater. If it is too warm (error is positive), turn off the heater. The heater's action changes the temperature, which the sensor detects, which changes the error, which changes the heater's action -- this circular flow of information is the **feedback loop**.
+1. The reading is 17. The error is target − reading = 20 − 17 = +3, so heat more.
+2. Later the reading is 21. The error is −1, so heat less.
+3. Now the sensor has a fault. It always shows 2 degrees too little.
+4. The loop stops at a reading of 20, and then the room is really at 22.
+5. The loop has done its work well, but with a wrong sensor.
+6. The cure is to compare with a good thermometer and correct by 2.
 
-The alternative is an **open-loop** system, where the output is not measured or compared to anything. A microwave oven runs for a set time at a set power with no feedback about the food's actual temperature. This works adequately because the process is predictable and the consequences of imprecision are low (slightly overcooked leftovers). But for applications where precision matters -- industrial manufacturing, climate control, autonomous vehicles, medical devices -- feedback is essential. The ability to measure, compare, and correct is what transforms a blind process into an intelligent one.
+So engineers know the limits of a sensor:
+
+- Range: a fever thermometer does not work in an oven.
+- Steps: a scale with steps of 5 g does not notice 3 g.
+- Accuracy: how close the reading is to the truth.
+- Repeatability: how alike the readings are.
+- Speed: a thick probe lags behind.
+
+An error that is always the same can be corrected. One that jumps about gets smaller if you average.
+
+The place counts. A thermostat above a lamp feels the lamp.
+
+And what if the sensor breaks? A good machine notices impossible numbers and goes to the safe side: heater off, door open.

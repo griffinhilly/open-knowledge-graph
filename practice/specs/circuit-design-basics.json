@@ -1,0 +1,881 @@
+{
+ "topic": "circuit-design-basics",
+ "learner": "self",
+ "understand": {
+  "order": "first what it must do, then a schematic, then reckon, choose parts, build, test, compare with the plan",
+  "ohm": "current = voltage ÷ resistance; resistance = voltage ÷ current",
+  "led": "an LED needs a resistor in its loop; the resistor takes the voltage that is left: (supply − LED voltage) ÷ current",
+  "power": "power that a resistor turns into heat = voltage across it × current, or current × current × resistance; its rating must be higher, about twice is usual",
+  "limits": "each part has limits for voltage, current and heat; the plan must stay below them in the worst case",
+  "units": "1,000 milliamperes = 1 ampere; 20 mA = 0.020 A",
+  "symbols": "a schematic shows what is joined with what, in symbols, not where the parts lie",
+  "safe": "this page works on paper; a real build needs a grown-up and only a plain new AA or AAA battery in a holder"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "reckons resistor, current and power for a plan"
+  },
+  "step": {
+   "claim": "recognize",
+   "does": "tells requirement, choice and test apart"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "writes a full plan for a small circuit on paper"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the fault in a plan before it is built"
+  }
+ },
+ "errors": {
+  "forgets-the-led-voltage": {
+   "looks": "gives the whole supply to the resistor",
+   "suggests": "the LED keeps its own part of the voltage",
+   "next": "subtract it first"
+  },
+  "mixes-milliamperes": {
+   "looks": "forgets to turn mA into A",
+   "suggests": "20 mA are 0.020 A",
+   "next": "how many amperes is that?"
+  },
+  "rule-upside-down": {
+   "looks": "multiplies or divides the wrong way",
+   "suggests": "more ohms, less current",
+   "next": "write resistance = voltage ÷ current"
+  },
+  "skips-the-heat-check": {
+   "looks": "looks only at ohms",
+   "suggests": "a resistor can have the right ohms and still burn",
+   "next": "how many watts?"
+  },
+  "reads-it-like-a-photo": {
+   "looks": "takes the schematic for a picture of the place",
+   "suggests": "it shows only connections",
+   "next": "which parts are joined?"
+  },
+  "builds-first": {
+   "looks": "builds before the plan is reckoned",
+   "suggests": "You may want to build or try before the plan is worked out.",
+   "next": "Ask what it must do, and with which numbers."
+  },
+  "tell-as-need": {
+   "looks": "puts it under what it must do, wrongly",
+   "suggests": "it names a part or a measurement, not a need",
+   "next": "could two different circuits both meet it?"
+  },
+  "tell-as-choice": {
+   "looks": "puts it under choosing a part, wrongly",
+   "suggests": "no part is picked here",
+   "next": "does it name a part and its size?"
+  },
+  "tell-as-test": {
+   "looks": "puts it under testing, wrongly",
+   "suggests": "nothing is measured on a finished circuit here",
+   "next": "is something already built?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "reckon-the-parts",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Supply 9 V, LED 2 V, current 20 mA.",
+      "a": "350 Ω",
+      "no": {
+       "450 Ω": "forgets-the-led-voltage",
+       "0.35 Ω": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Supply 6 V, LED 2 V, current 20 mA.",
+      "a": "200 Ω",
+      "no": {
+       "300 Ω": "forgets-the-led-voltage",
+       "0.2 Ω": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Supply 5 V, LED 3 V, current 10 mA.",
+      "a": "200 Ω",
+      "no": {
+       "500 Ω": "forgets-the-led-voltage",
+       "0.2 Ω": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Supply 12 V, two LEDs of 3 V each in one loop, current 20 mA.",
+      "a": "300 Ω",
+      "no": {
+       "600 Ω": "forgets-the-led-voltage",
+       "450 Ω": "forgets-the-led-voltage"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Supply 4.5 V, LED 2 V, current 25 mA.",
+      "a": "100 Ω",
+      "no": {
+       "180 Ω": "forgets-the-led-voltage",
+       "0.1 Ω": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A resistor of 100 Ω has 5 V across it.",
+      "a": "50 mA",
+      "no": {
+       "500 mA": "mixes-milliamperes",
+       "20 mA": "rule-upside-down"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A resistor of 300 Ω has 6 V across it.",
+      "a": "20 mA",
+      "no": {
+       "50 mA": "rule-upside-down",
+       "2 mA": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A resistor of 220 Ω carries 10 mA.",
+      "a": "2.2 V",
+      "no": {
+       "22 V": "mixes-milliamperes",
+       "2,200 V": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A resistor has 5 V across it and carries 0.1 A.",
+      "a": "0.5 W",
+      "no": {
+       "50 W": "rule-upside-down",
+       "5 W": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A resistor of 100 Ω carries 50 mA.",
+      "a": "0.25 W",
+      "no": {
+       "5 W": "rule-upside-down",
+       "2.5 W": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A resistor of 100 Ω carries 100 mA.",
+      "a": "1 W",
+      "no": {
+       "10 W": "rule-upside-down",
+       "0.5 W": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The current through a resistor doubles.",
+      "a": "It grows four times",
+      "no": {
+       "It doubles with the current": "skips-the-heat-check",
+       "It stays, for the ohms are the same": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A resistor turns 0.4 W into heat. The shop has 0.25 W, 0.5 W and 1 W.",
+      "a": "1 W",
+      "no": {
+       "0.25 W": "skips-the-heat-check",
+       "0.5 W": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A resistor for 0.25 W carries 20 mA at 7 V.",
+      "a": "Yes, it turns 0.14 W into heat",
+      "no": {
+       "No, it turns 140 W into heat": "mixes-milliamperes",
+       "Nobody can tell from these numbers": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The plan needs 340 Ω. The shop has 330 Ω and 390 Ω. The LED must stay below its limit.",
+      "a": "390 Ω",
+      "no": {
+       "330 Ω": "rule-upside-down",
+       "either one, it makes no difference": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An LED should get 20 mA. It is put into a 9 V plan with no resistor.",
+      "a": "far too much current",
+      "no": {
+       "exactly the 20 mA that it needs": "builds-first",
+       "no current, for the resistor is gone": "rule-upside-down"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A buzzer takes 30 mA, a lamp 200 mA. Both hang on their own branch.",
+      "a": "230 mA",
+      "no": {
+       "200 mA": "skips-the-heat-check",
+       "115 mA": "rule-upside-down"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A battery can give 500 mA. Each lamp takes 150 mA, each on its own branch.",
+      "a": "3",
+      "no": {
+       "4": "rule-upside-down",
+       "75": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A battery holds 2,000 mAh. The circuit takes 50 mA.",
+      "a": "40",
+      "no": {
+       "100": "mixes-milliamperes",
+       "1,950": "rule-upside-down"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a schematic the lamp is drawn on the left of the battery.",
+      "a": "anywhere, if it is joined the same way",
+      "no": {
+       "on the left side of the battery": "reads-it-like-a-photo",
+       "exactly as far away as in the drawing": "reads-it-like-a-photo"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two lines cross in a schematic, with a dot on the crossing.",
+      "a": "The wires are joined",
+      "no": {
+       "One wire passes over the other one": "reads-it-like-a-photo",
+       "There is a tiny lamp at this place": "reads-it-like-a-photo"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A lamp shall light only when both switches are closed.",
+      "a": "one after the other in the loop",
+      "no": {
+       "side by side on two branches": "reads-it-like-a-photo",
+       "both across the ends of the battery": "builds-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bell shall ring when any one of two buttons is pressed.",
+      "a": "side by side on two branches",
+      "no": {
+       "one after the other in the loop": "reads-it-like-a-photo",
+       "one at each end of the battery": "builds-first"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Make a night light.”",
+      "a": "How bright, how long, from which supply",
+      "no": {
+       "Which color of wire looks best": "builds-first",
+       "Which parts happen to lie in the drawer": "builds-first"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The test shows 12 mA. The plan said 20 mA.",
+      "a": "Look for the reason in plan or build",
+      "no": {
+       "Write 20 mA into the report anyway": "builds-first",
+       "Take out the resistor to get more": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A circuit works with 5 parts. Somebody adds 3 that do nothing.",
+      "a": "More places where it can fail",
+      "no": {
+       "It gets safer with every part": "builds-first",
+       "None, for they do nothing": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A plan is checked for a new battery of 1.6 V, not only for 1.5 V.",
+      "a": "A fresh one can be a little stronger",
+      "no": {
+       "Batteries grow stronger with age": "builds-first",
+       "The drawing looks better this way": "reads-it-like-a-photo"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A capacitor is made for 10 V. The plan puts 12 V across it.",
+      "a": "Choose one for a higher voltage",
+      "no": {
+       "Try it for a short time only": "builds-first",
+       "Add a second lamp to the loop": "skips-the-heat-check"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "0.015 A",
+      "a": "15 mA",
+      "no": {
+       "1.5 mA": "mixes-milliamperes",
+       "150 mA": "mixes-milliamperes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Three equal LEDs with their own resistors hang on three branches. Each takes 20 mA.",
+      "a": "60 mA",
+      "no": {
+       "20 mA": "skips-the-heat-check",
+       "6.7 mA": "rule-upside-down"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "need-choice-or-test",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stg",
+    "groups": {
+     "n": "what it must do",
+     "c": "choosing a part",
+     "t": "testing it"
+    },
+    "items": [
+     {
+      "t": "People must be able to see it from 20 meters away at night.",
+      "g": "n",
+      "w": "r1",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It shall run for eight hours without a new battery.",
+      "g": "n",
+      "w": "r2",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It must go on as soon as the door is opened.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It has to fit into a box of 5 by 5 centimeters.",
+      "g": "n",
+      "w": "r4",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It must work with one hand.",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It may cost four dollars at most.",
+      "g": "n",
+      "w": "r6",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It shall not get warmer than 40 °C on the outside.",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "Rain must not stop it.",
+      "g": "n",
+      "w": "r8",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "It has to blink about once a second.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "A person who cannot see red must also notice it.",
+      "g": "n",
+      "w": "r10",
+      "e": {
+       "c": "tell-as-choice",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "We take a resistor of 390 Ω, the next larger one in the shop.",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "A resistor for 0.5 W is used, twice the heat that we worked out.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "The red LED needs 2 V, the blue one 3 V: we use the red one.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "Two AA cells in a row give the 3 V.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "The switch is a kind that springs back.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "We leave out the second lamp, since one is bright enough.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "A capacitor for 16 V instead of 10 V goes in.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "Thicker wire is used for the long way to the door.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "A plastic box is better here than a metal one.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "The cheaper buzzer takes 30 mA, which the battery can give.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "n": "tell-as-need",
+       "t": "tell-as-test"
+      }
+     },
+     {
+      "t": "The meter shows 18 mA; it must be about 20.",
+      "g": "t",
+      "w": "r21",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "After one hour the resistor feels no warmer than the room.",
+      "g": "t",
+      "w": "r22",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "The door was opened 200 times, and it lit 200 times.",
+      "g": "t",
+      "w": "r23",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "With a used battery it still lights, but weakly.",
+      "g": "t",
+      "w": "r24",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "Nobody at the far end of the hall could see it.",
+      "g": "t",
+      "w": "r25",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "It went out when the box was shaken.",
+      "g": "t",
+      "w": "r26",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "The voltage across the LED is 2.1 V.",
+      "g": "t",
+      "w": "r27",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "We sprayed it with water, and it still worked.",
+      "g": "t",
+      "w": "r28",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "Two of ten boxes stayed dark.",
+      "g": "t",
+      "w": "r29",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     },
+     {
+      "t": "It blinked 58 times in one minute.",
+      "g": "t",
+      "w": "r30",
+      "e": {
+       "n": "tell-as-need",
+       "c": "tell-as-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-on-paper",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "one red LED with one switch",
+      "a": "(3 − 2) ÷ 0.010 = 100 Ω; heat 1 × 0.010 = 0.01 W; expect 10 mA"
+     },
+     {
+      "j": "two red LEDs, each with its own switch",
+      "a": "two branches, each with 100 Ω; both on: 20 mA from the battery"
+     },
+     {
+      "j": "one red LED that lights only when two switches are both closed",
+      "a": "both switches in the loop; 100 Ω; 10 mA"
+     },
+     {
+      "j": "one red LED that lights when either of two switches is closed",
+      "a": "switches side by side, then one resistor of 100 Ω and the LED"
+     },
+     {
+      "j": "one red LED at half the current, to save the battery",
+      "a": "1 ÷ 0.005 = 200 Ω; the battery lasts about twice as long"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator",
+   "setup": "plan this circuit on paper: {j} | supply: 3 V from two AA cells in a holder; red LED: 2 V at 10 mA",
+   "ask": "write three needs, each with a number or a test | draw the schematic with symbols: battery, switch, resistor, LED | reckon the resistor: supply minus LED, divided by the current in amperes | reckon its heat in watts | say what you would measure, and which number you expect | compare: {a}",
+   "watch": [
+    {
+     "see": "you use 3 V for the resistor",
+     "means": "the LED keeps 2 V of it",
+     "next": "subtract first"
+    },
+    {
+     "see": "you divide by 10 instead of 0.010",
+     "means": "that is milliamperes",
+     "next": "10 mA = 0.010 A"
+    },
+    {
+     "see": "your drawing shows wires as they would lie on the table",
+     "means": "a schematic shows what is joined",
+     "next": "straight lines and symbols are enough"
+    }
+   ],
+   "safety": "paper only: no battery, no outlet and no appliance is used; never join the two ends of a battery with a wire, foil or a coin"
+  },
+  {
+   "id": "find-it-on-paper",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "9 V, red LED (2 V, 20 mA), resistor 35 Ω",
+      "e": "7 ÷ 35 = 0.2 A: ten times too much; it needs 350 Ω"
+     },
+     {
+      "x": "resistor of 100 Ω for 0.25 W, with 10 V across it",
+      "e": "10 × 0.1 = 1 W: four times its rating; take one for 2 W, or another plan"
+     },
+     {
+      "x": "two LEDs on two branches, but one resistor missing",
+      "e": "in that branch nothing holds the current down; each branch needs its own"
+     },
+     {
+      "x": "a lamp that shall light with both switches, drawn with the switches side by side",
+      "e": "side by side means either one is enough; put them one after the other"
+     },
+     {
+      "x": "a battery that can give 100 mA, and five lamps of 50 mA, each on its own branch",
+      "e": "250 mA are needed; two lamps at most, or a stronger supply"
+     },
+     {
+      "x": "a line drawn from one end of the battery straight to the other, “to test it first”",
+      "e": "that is a short circuit: wire and battery get hot; the line has to go"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a friend shows you this plan: {x}",
+   "ask": "find the fault before anything is built | say what would happen, with a number | mend the plan with as few changes as possible | compare: {e} | which test would have found the fault later, and what would it have cost?",
+   "watch": [
+    {
+     "see": "you find the fault but give no number",
+     "means": "“too much” is not yet a reason",
+     "next": "write volts, ohms, amperes"
+    },
+    {
+     "see": "you mend it by adding many parts",
+     "means": "each part can fail",
+     "next": "what is the smallest change?"
+    },
+    {
+     "see": "you want to try it out",
+     "means": "a plan is there to find faults without heat and smoke",
+     "next": "reckon it on paper"
+    }
+   ],
+   "safety": "paper only: no battery, no outlet and no appliance is used; never join the two ends of a battery with a wire, foil or a coin"
+  }
+ ],
+ "lines": {
+  "num.i1": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i1.why": "7 V ÷ 0.020 A",
+  "num.i2": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i2.why": "4 V ÷ 0.020 A",
+  "num.i3": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i3.why": "2 V ÷ 0.010 A",
+  "num.i4": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i4.why": "12 − 6 = 6 V; 6 ÷ 0.020",
+  "num.i5": "How large is the resistor? Tap one. Then tap the check mark.",
+  "num.i5.why": "2.5 V ÷ 0.025 A",
+  "num.i6": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i6.why": "5 ÷ 100 = 0.05 A",
+  "num.i7": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i7.why": "6 ÷ 300 = 0.02 A",
+  "num.i8": "How many volts are across it? Tap one. Then tap the check mark.",
+  "num.i8.why": "220 × 0.010",
+  "num.i9": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i9.why": "5 × 0.1",
+  "num.i10": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i10.why": "0.05 × 0.05 × 100",
+  "num.i11": "How many watts become heat? Tap one. Then tap the check mark.",
+  "num.i11.why": "0.1 × 0.1 × 100",
+  "num.i12": "What happens to its heat? Tap one. Then tap the check mark.",
+  "num.i12.why": "current counts twice: 2 × 2",
+  "num.i13": "Which one leaves a good margin? Tap one. Then tap the check mark.",
+  "num.i13.why": "about twice the heat is usual: 0.8 W or more",
+  "num.i14": "Is it strong enough? Tap one. Then tap the check mark.",
+  "num.i14.why": "7 × 0.020 = 0.14",
+  "num.i15": "Which one is on the safe side? Tap one. Then tap the check mark.",
+  "num.i15.why": "more ohms, less current",
+  "num.i16": "What would the plan show? Tap one. Then tap the check mark.",
+  "num.i16.why": "nothing in the loop holds the current down",
+  "num.i17": "What must the supply give? Tap one. Then tap the check mark.",
+  "num.i17.why": "the branches add up",
+  "num.i18": "How many lamps are allowed at most? Tap one. Then tap the check mark.",
+  "num.i18.why": "3 × 150 = 450; four would be 600",
+  "num.i19": "How many hours does it last, about? Tap one. Then tap the check mark.",
+  "num.i19.why": "2,000 ÷ 50",
+  "num.i20": "Where must the real lamp be? Tap one. Then tap the check mark.",
+  "num.i20.why": "a schematic shows connections, not places",
+  "num.i21": "What does the dot mean? Tap one. Then tap the check mark.",
+  "num.i21.why": "lines that cross without a dot are not joined",
+  "num.i22": "How are the switches placed? Tap one. Then tap the check mark.",
+  "num.i22.why": "either one can break the loop",
+  "num.i23": "How are the switches placed? Tap one. Then tap the check mark.",
+  "num.i23.why": "each button closes a way of its own",
+  "num.i24": "What is asked first? Tap one. Then tap the check mark.",
+  "num.i24.why": "needs with numbers come before parts",
+  "num.i25": "What comes next? Tap one. Then tap the check mark.",
+  "num.i25.why": "a gap between plan and test is a clue",
+  "num.i26": "What is the effect? Tap one. Then tap the check mark.",
+  "num.i26.why": "each part and each joint can break",
+  "num.i27": "Why? Tap one. Then tap the check mark.",
+  "num.i27.why": "limits have to hold in the worst case",
+  "num.i28": "What does the engineer do? Tap one. Then tap the check mark.",
+  "num.i28.why": "no part may work beyond its limit",
+  "num.i29": "How many milliamperes is that? Tap one. Then tap the check mark.",
+  "num.i29.why": "0.015 × 1,000",
+  "num.i30": "What does the supply give? Tap one. Then tap the check mark.",
+  "num.i30.why": "the currents of branches add up",
+  "stg": "A team designs a small warning light. What kind of note is this? Tap one. Then tap the check mark.",
+  "stg.n": "it says what the finished thing has to do, and leaves the way open",
+  "stg.c": "it picks a part or its size",
+  "stg.t": "the circuit is built, and something is measured or watched",
+  "stg.r1": "says how well, not how",
+  "stg.r2": "a time that anybody can check",
+  "stg.r3": "says when it works",
+  "stg.r4": "a limit",
+  "stg.r5": "who uses it, and how",
+  "stg.r6": "a limit for money",
+  "stg.r7": "a limit for safety",
+  "stg.r8": "says what it has to stand",
+  "stg.r9": "what it does",
+  "stg.r10": "whom it is for",
+  "stg.r11": "a part and its size",
+  "stg.r12": "a rating is picked",
+  "stg.r13": "two parts compared",
+  "stg.r14": "the supply is picked",
+  "stg.r15": "a kind of part is picked",
+  "stg.r16": "fewer parts",
+  "stg.r17": "a higher limit is picked",
+  "stg.r18": "a wire is picked",
+  "stg.r19": "a box is picked",
+  "stg.r20": "a part is checked against the supply",
+  "stg.r21": "measured and compared",
+  "stg.r22": "watched while it runs",
+  "stg.r23": "counted",
+  "stg.r24": "tried under poor conditions",
+  "stg.r25": "tried with people",
+  "stg.r26": "tried by shaking",
+  "stg.r27": "read from a meter",
+  "stg.r28": "tried with water, by the team's engineer",
+  "stg.r29": "ten finished ones were checked",
+  "stg.r30": "counted against the need"
+ },
+ "jobs": {
+  "number": "reckon-the-parts",
+  "find the error": "find-it-on-paper",
+  "new place": "plan-on-paper"
+ },
+ "left_out": {
+  "the rule for volts, amperes and ohms": "current-voltage-resistance",
+  "which way round an LED goes": "led-circuits",
+  "real builds with 9 V": "against the battery rule"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/LED_circuit"
+ ]
+}

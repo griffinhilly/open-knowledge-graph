@@ -1,0 +1,844 @@
+{
+ "topic": "acid-base-indicators",
+ "learner": "self",
+ "understand": {
+  "what": "an indicator is a dye with one color at low pH and another at high pH; its own molecule takes up or gives off H⁺",
+  "range": "each one changes in its own stretch of pH: methyl orange 3.1 to 4.4, litmus 4.5 to 8.3, bromothymol blue 6.0 to 7.6, phenolphthalein 8.3 to 10",
+  "says": "a color gives a range, not a number; two indicators together narrow it down",
+  "choose": "the right indicator changes between the two values you want to tell apart",
+  "plants": "red cabbage, red grapes and blueberries hold such dyes (anthocyanins); litmus comes from lichens; turmeric goes from yellow to reddish brown in bases",
+  "small": "only a little is used, since the dye is itself a weak acid or base"
+ },
+ "can": {
+  "narrow": {
+   "claim": "produce",
+   "does": "reads a range of pH from one or two colors and picks the fitting indicator"
+  },
+  "sound": {
+   "claim": "recognize",
+   "does": "tells whether a conclusion from a color is sound"
+  },
+  "cabbage": {
+   "claim": "explain",
+   "does": "tests foods with cabbage water and keeps clean notes"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about indicators"
+  }
+ },
+ "errors": {
+  "uses-one-clue-only": {
+   "looks": "uses only one of the two colors",
+   "suggests": "both must hold at once",
+   "next": "write both ranges under each other"
+  },
+  "turns-the-color": {
+   "looks": "mixes up the two colors",
+   "suggests": "read the key again",
+   "next": "which color stands beside “below”?"
+  },
+  "reads-the-wrong-place": {
+   "looks": "takes a stretch or color that does not fit the number",
+   "suggests": "set the number beside the two borders",
+   "next": "is it below, between or above?"
+  },
+  "claims-too-exactly": {
+   "looks": "reads one exact number out of a color",
+   "suggests": "a color covers a whole range",
+   "next": "which other pH would look the same?"
+  },
+  "tell-as-y": {
+   "looks": "puts it under “it holds”, wrongly",
+   "suggests": "the color does not say so much, or says something else",
+   "next": "which other liquid would look the same?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “it goes too far or is wrong”, wrongly",
+   "suggests": "the conclusion is no more than the color shows",
+   "next": "what does the color say, word for word?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-colors",
+   "can": "narrow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. Bromothymol blue: yellow below 6.0, blue above 7.6. Drink A: yellow and yellow.",
+      "a": "4.4 to 6.0",
+      "no": {
+       "below 6.0": "uses-one-clue-only",
+       "above 7.6": "turns-the-color"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. Litmus: red below 4.5, blue above 8.3. Drink B: yellow and red.",
+      "a": "4.4 to 4.5",
+      "no": {
+       "above 4.4": "uses-one-clue-only",
+       "below 3.1": "turns-the-color"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. Phenolphthalein: colorless below 8.3, pink above 10. Water C: blue and colorless.",
+      "a": "7.6 to 8.3",
+      "no": {
+       "below 8.3": "uses-one-clue-only",
+       "above 10": "turns-the-color"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Litmus: red below 4.5, blue above 8.3. Phenolphthalein: colorless below 8.3, pink above 10. Water D: blue and colorless.",
+      "a": "just about 8.3",
+      "no": {
+       "above 8.3": "uses-one-clue-only",
+       "below 4.5": "turns-the-color"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. Bromothymol blue: yellow below 6.0, blue above 7.6. Juice E: red and yellow.",
+      "a": "below 3.1",
+      "no": {
+       "below 6.0": "uses-one-clue-only",
+       "above 4.4": "turns-the-color"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. Phenolphthalein: colorless below 8.3, pink above 10. Liquid F: blue and pink.",
+      "a": "above 10",
+      "no": {
+       "above 7.6": "uses-one-clue-only",
+       "below 8.3": "turns-the-color"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Litmus: red below 4.5, blue above 8.3. Bromothymol blue: yellow below 6.0, blue above 7.6. Juice G: red and yellow.",
+      "a": "below 4.5",
+      "no": {
+       "below 6.0": "uses-one-clue-only",
+       "above 8.3": "turns-the-color"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. Phenolphthalein: colorless below 8.3, pink above 10. Water H: yellow and colorless.",
+      "a": "4.4 to 8.3",
+      "no": {
+       "above 4.4": "uses-one-clue-only",
+       "above 10": "turns-the-color"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. It goes into a drink of pH 2.5.",
+      "a": "red",
+      "no": {
+       "yellow": "turns-the-color",
+       "orange": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. It goes into rain of pH 5.6.",
+      "a": "yellow",
+      "no": {
+       "red": "turns-the-color",
+       "orange": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. It goes into a juice of pH 3.7.",
+      "a": "orange",
+      "no": {
+       "red": "reads-the-wrong-place",
+       "yellow": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Litmus: red below 4.5, blue above 8.3. It goes into vinegar of pH 3.",
+      "a": "red",
+      "no": {
+       "blue": "turns-the-color",
+       "purple": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Litmus: red below 4.5, blue above 8.3. It goes into limewater of pH 12.",
+      "a": "blue",
+      "no": {
+       "red": "turns-the-color",
+       "purple": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Litmus: red below 4.5, blue above 8.3. It goes into milk of pH 6.5.",
+      "a": "purple",
+      "no": {
+       "red": "reads-the-wrong-place",
+       "blue": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. It goes into coffee of pH 5.",
+      "a": "yellow",
+      "no": {
+       "blue": "turns-the-color",
+       "green": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. It goes into sea water of pH 8.1.",
+      "a": "blue",
+      "no": {
+       "yellow": "turns-the-color",
+       "green": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. It goes into pure water of pH 7.",
+      "a": "green",
+      "no": {
+       "yellow": "reads-the-wrong-place",
+       "blue": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Phenolphthalein: colorless below 8.3, pink above 10. It goes into sea water of pH 8.1.",
+      "a": "colorless",
+      "no": {
+       "pink": "turns-the-color",
+       "blue": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Phenolphthalein: colorless below 8.3, pink above 10. It goes into limewater of pH 12.",
+      "a": "pink",
+      "no": {
+       "colorless": "turns-the-color",
+       "yellow": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Phenolphthalein: colorless below 8.3, pink above 10. It goes into lemon juice of pH 2.",
+      "a": "colorless",
+      "no": {
+       "pink": "turns-the-color",
+       "red": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Litmus: red below 4.5, blue above 8.3. It shows: red.",
+      "a": "below 4.5",
+      "no": {
+       "above 8.3": "turns-the-color",
+       "exactly 1": "claims-too-exactly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Litmus: red below 4.5, blue above 8.3. It shows: purple.",
+      "a": "4.5 to 8.3",
+      "no": {
+       "exactly 7": "claims-too-exactly",
+       "below 4.5": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bromothymol blue: yellow below 6.0, blue above 7.6. It shows: blue.",
+      "a": "above 7.6",
+      "no": {
+       "below 6.0": "turns-the-color",
+       "exactly 7.6": "claims-too-exactly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Phenolphthalein: colorless below 8.3, pink above 10. It shows: colorless.",
+      "a": "below 8.3",
+      "no": {
+       "above 10": "turns-the-color",
+       "exactly 7": "claims-too-exactly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Phenolphthalein: colorless below 8.3, pink above 10. It shows: pink.",
+      "a": "above 10",
+      "no": {
+       "below 8.3": "turns-the-color",
+       "exactly 14": "claims-too-exactly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Methyl orange: red below 3.1, yellow above 4.4. It shows: yellow.",
+      "a": "above 4.4",
+      "no": {
+       "below 3.1": "turns-the-color",
+       "exactly 7": "claims-too-exactly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You must tell pH 5 from pH 7.",
+      "a": "bromothymol blue: 6.0 to 7.6",
+      "no": {
+       "methyl orange: 3.1 to 4.4": "reads-the-wrong-place",
+       "phenolphthalein: 8.3 to 10": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You must tell pH 3 from pH 5.",
+      "a": "methyl orange: 3.1 to 4.4",
+      "no": {
+       "bromothymol blue: 6.0 to 7.6": "reads-the-wrong-place",
+       "phenolphthalein: 8.3 to 10": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You must tell pH 8 from pH 11.",
+      "a": "phenolphthalein: 8.3 to 10",
+      "no": {
+       "bromothymol blue: 6.0 to 7.6": "reads-the-wrong-place",
+       "methyl orange: 3.1 to 4.4": "reads-the-wrong-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two waters, pH 9 and pH 12. Litmus is blue in both.",
+      "a": "both are basic; litmus cannot tell them apart",
+      "no": {
+       "they have the same pH": "claims-too-exactly",
+       "one of them must be acidic": "turns-the-color"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sound-or-not",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "it holds",
+     "n": "it goes too far or is wrong"
+    },
+    "items": [
+     {
+      "t": "Juice turns it pink. So the juice is acidic.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Baking soda in water turns it blue. So it is on the basic side.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Tap water leaves it purple. So it is somewhere near neutral.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A is pink, B is green. So A has the lower pH.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The juice is dark red by itself. So its color may hide the change.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two cups look equally pink. They may still differ in pH.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Without a cup for comparing, a faint change is hard to judge.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Nothing changed. So the liquid may be near neutral, or too thin to show it.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Pink became purple when baking soda went in. So acid was used up.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The same dye in three liquids shows three colors. So they differ in pH.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Old cabbage water is brown. So it is better to make new.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Yogurt turns it pink. So yogurt holds acid, though it is white.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Blue litmus went red. So the pH lies below about 8.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Egg white turns it greenish. So it is basic, though it is food.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Both testers wrote down the color before they talked. That makes the note stronger.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Juice turns it pink. So its pH is 3.2.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It stays purple. So the water is safe to drink.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It turns blue. So there is soap in it.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It turns pink. So it tastes good.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A is pinker than B. So A has exactly twice as much acid.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The dye turned the juice acidic.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Oil shows no color. So oil is neutral.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It turns green. So it must be poison.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Pink again! So both cups hold lemon juice.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Milk hardly changes it. So milk has no pH.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Cabbage is a vegetable. So it cannot work as well as a lab dye.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Litmus is red in A and B. So A and B are equally acidic.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The more dye I add, the more basic the liquid gets.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It was blue in my cup, so it is blue in every liquid.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The strip is yellow. So the liquid was yellow.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cold-cabbage-notebook",
+   "can": "cabbage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a spoon of lemon juice",
+      "b": "a pinch of baking soda in water",
+      "r": "pink; blue to greenish"
+     },
+     {
+      "a": "a spoon of plain yogurt",
+      "b": "a pinch of baking soda in water",
+      "r": "pinkish; blue to greenish"
+     },
+     {
+      "a": "a spoon of pale apple juice",
+      "b": "a spoon of tap water",
+      "r": "pinkish; purple as before or a little bluer"
+     },
+     {
+      "a": "a spoon of sauerkraut juice",
+      "b": "a spoon of milk",
+      "r": "pink; pale purple"
+     },
+     {
+      "a": "a spoon of pickle juice",
+      "b": "a pinch of baking soda in water",
+      "r": "pink; blue to greenish"
+     },
+     {
+      "a": "a spoon of white grape juice",
+      "b": "a spoon of sparkling water",
+      "r": "pinkish; a little toward pink, for carbon dioxide makes a weak acid"
+     }
+    ]
+   },
+   "materials": "a leaf of red cabbage torn small by hand, in half a cup of cold water, pressed with a spoon for 3 minutes, then poured off; 3 white paper or plastic cups; a spoon; {a}; {b}",
+   "setup": "2 spoons of purple water in each cup | cup 1 stays as it is, cup 2 gets {a}, cup 3 gets {b}, food only",
+   "ask": "write a table before you start: cup, what goes in, my guess, what I see | guess first, then do it, one cup after another | usual result: {r} | put the three cups in order from acidic to basic: how can you tell? | write one sentence that your colors prove and one that they do not prove",
+   "watch": [
+    {
+     "see": "you fill in the guess after you have seen the color",
+     "means": "then it is no longer a guess",
+     "next": "cover the cup until it is written"
+    },
+    {
+     "see": "the change is too weak to name",
+     "means": "compare with cup 1 on white paper",
+     "next": "use less purple water or more of the food"
+    },
+    {
+     "see": "you write “pH 3”",
+     "means": "the color gives a range",
+     "next": "write “acidic, about 2 to 4”"
+    }
+   ],
+   "safety": "food only, and nothing that you are allergic to: no cleaner, medicine, soap powder or battery goes into the cups, and never mix such things; do not drink the test cups; never pour one cup into another; juice stings: if it gets into an eye, rinse at once with lukewarm running water for at least 20 minutes, tell a grown-up and call Poison Help 1-800-222-1222; cabbage stains"
+  },
+  {
+   "id": "mend-the-indicator-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Litmus red, so pH 1.",
+      "e": "red covers everything below 4.5"
+     },
+     {
+      "x": "Phenolphthalein stayed colorless, so the water is neutral.",
+      "e": "it is colorless below 8.3; lemon juice would look the same"
+     },
+     {
+      "x": "The strip made the solution acidic.",
+      "e": "the strip only shows what was there; a drop of dye hardly changes anything"
+     },
+     {
+      "x": "Universal paper is best for everything.",
+      "e": "to tell pH 8.0 from 8.2 you need a meter"
+     },
+     {
+      "x": "The dye is used up when it has changed color.",
+      "e": "it changes back when the pH goes back"
+     },
+     {
+      "x": "Bromothymol blue is blue, so this is a base.",
+      "e": "look at the color in the liquid, not at the name; below 6.0 it is yellow"
+     },
+     {
+      "x": "No change, so the test failed.",
+      "e": "no change is a result too: the pH lies where that color belongs"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a lab notebook says: “{x}”",
+   "ask": "what did the writer really see? | what did they add in their head? | compare: {e} | write the note so that it says only what the color shows | which second test would tell more?",
+   "watch": [
+    {
+     "see": "you accept a note because it names a scientific dye",
+     "means": "the name proves nothing",
+     "next": "look up its range first"
+    },
+    {
+     "see": "you mix up what is seen and what is concluded",
+     "means": "draw a line down the page",
+     "next": "left: seen; right: concluded"
+    }
+   ],
+   "safety": "paper only; dyes from a lab are not for the kitchen"
+  }
+ ],
+ "lines": {
+  "num.i1": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i1.why": "yellow says above 4.4, and yellow says below 6.0",
+  "num.i2": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i2.why": "above 4.4 and below 4.5: a narrow gap",
+  "num.i3": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i3.why": "blue says above 7.6, colorless says below 8.3",
+  "num.i4": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i4.why": "blue from 8.3 up, colorless up to 8.3",
+  "num.i5": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i5.why": "both hold below 3.1",
+  "num.i6": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i6.why": "both hold above 10",
+  "num.i7": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i7.why": "both hold below 4.5",
+  "num.i8": "Which is the narrowest range that fits both colors? Tap one. Then tap the check mark.",
+  "num.i8.why": "above 4.4 and below 8.3",
+  "num.i9": "which color do you see?",
+  "num.i9.why": "2.5 lies below 3.1",
+  "num.i10": "which color do you see?",
+  "num.i10.why": "5.6 lies above 4.4",
+  "num.i11": "which color do you see?",
+  "num.i11.why": "3.7 lies between 3.1 and 4.4",
+  "num.i12": "which color do you see?",
+  "num.i12.why": "3 lies below 4.5",
+  "num.i13": "which color do you see?",
+  "num.i13.why": "12 lies above 8.3",
+  "num.i14": "which color do you see?",
+  "num.i14.why": "6.5 lies between 4.5 and 8.3",
+  "num.i15": "which color do you see?",
+  "num.i15.why": "5 lies below 6.0",
+  "num.i16": "which color do you see?",
+  "num.i16.why": "8.1 lies above 7.6",
+  "num.i17": "which color do you see?",
+  "num.i17.why": "7 lies between 6.0 and 7.6",
+  "num.i18": "which color do you see?",
+  "num.i18.why": "8.1 lies below 8.3",
+  "num.i19": "which color do you see?",
+  "num.i19.why": "12 lies above 10",
+  "num.i20": "which color do you see?",
+  "num.i20.why": "2 lies below 8.3",
+  "num.i21": "what do you know about the pH?",
+  "num.i21.why": "red only says: below 4.5",
+  "num.i22": "what do you know about the pH?",
+  "num.i22.why": "purple lies between the two colors",
+  "num.i23": "what do you know about the pH?",
+  "num.i23.why": "blue starts at 7.6",
+  "num.i24": "what do you know about the pH?",
+  "num.i24.why": "colorless covers everything below 8.3",
+  "num.i25": "what do you know about the pH?",
+  "num.i25.why": "full pink says: above 10",
+  "num.i26": "what do you know about the pH?",
+  "num.i26.why": "yellow covers everything above 4.4",
+  "num.i27": "which one shows it?",
+  "num.i27.why": "the change must lie between 5 and 7",
+  "num.i28": "which one shows it?",
+  "num.i28.why": "the change must lie between 3 and 5",
+  "num.i29": "which one shows it?",
+  "num.i29.why": "the change must lie between 8 and 11",
+  "num.i30": "what follows?",
+  "num.i30.why": "above 8.3 litmus shows only blue",
+  "tell": "cabbage water is pink in acids, purple near 7, blue to green in bases. Does the conclusion hold?",
+  "tell.y": "the color says just that much",
+  "tell.n": "a color gives a rough range, nothing about taste, danger or exact pH",
+  "tell.r1": "pink belongs to acids",
+  "tell.r2": "blue belongs to bases",
+  "tell.r3": "purple lies around 7",
+  "tell.r4": "acidic lies below basic",
+  "tell.r5": "a dark liquid makes the test useless",
+  "tell.r6": "pink covers a range",
+  "tell.r7": "the eye needs a neighbor",
+  "tell.r8": "both fit",
+  "tell.r9": "the way leads from acidic to neutral",
+  "tell.r10": "only the pH shifts this dye",
+  "tell.r11": "a spoiled dye tells nothing",
+  "tell.r12": "the dye shows it, not the look",
+  "tell.r13": "it has left the blue range",
+  "tell.r14": "food can be basic too",
+  "tell.r15": "nobody led the other",
+  "tell.r16": "pink says acidic, not a number",
+  "tell.r17": "neutral does not mean clean",
+  "tell.r18": "many things are basic",
+  "tell.r19": "color says nothing about taste",
+  "tell.r20": "the eye cannot measure that",
+  "tell.r21": "it was acidic before; the dye only shows it",
+  "tell.r22": "oil does not mix with water and has no pH",
+  "tell.r23": "egg white and soda do that too",
+  "tell.r24": "other acids do it too",
+  "tell.r25": "it lies near neutral, at about 6.5",
+  "tell.r26": "it is rougher, but it works on the same principle",
+  "tell.r27": "red covers everything below 4.5",
+  "tell.r28": "more dye gives a stronger color, not another pH",
+  "tell.r29": "the color depends on the pH",
+  "tell.r30": "the strip changed, not the liquid"
+ },
+ "jobs": {
+  "number": "read-the-colors",
+  "new place": "sound-or-not",
+  "find the error": "mend-the-indicator-claim"
+ },
+ "left_out": {
+  "titration": "later chemistry",
+  "pH meters": "ph-scale",
+  "indicators from a lab": "read about, not handled"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+  "https://www.usgs.gov/water-science-school/science/ph-and-water",
+  "https://en.wikipedia.org/wiki/PH_indicator",
+  "https://en.wikipedia.org/wiki/Litmus"
+ ]
+}

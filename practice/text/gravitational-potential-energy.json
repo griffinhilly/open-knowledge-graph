@@ -1,0 +1,246 @@
+{
+ "title": "Energy of height",
+ "intro": "You are learning that lifting a thing stores energy. You calculate it, measure it and test claims.",
+ "errors": {
+  "leaves-out-the-height": {
+   "means": "You may have left out the height.",
+   "next": "Weight is a force. Multiply it by the meters."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "forgets-g": {
+   "means": "You may have left the mass in kilograms, which are not newtons.",
+   "next": "Multiply the kilograms by g first."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Divide the energy by the weight or by g × height."
+  },
+  "stops-one-step-early": {
+   "means": "You may have stopped after the first step.",
+   "next": "Read what is asked: a height or a mass."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Take the whole difference in height."
+  },
+  "forgets-the-start-height": {
+   "means": "You may have counted from the floor, though it did not start there.",
+   "next": "Subtract the starting height first."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the energy as it was.",
+   "next": "Higher means more stored energy."
+  },
+  "takes-the-length-of-the-way": {
+   "means": "You may have used the length of the ramp.",
+   "next": "Gravity counts only how far up."
+  },
+  "forgets-the-zero-level": {
+   "means": "You may have counted from the floor.",
+   "next": "Measure from the level the question names."
+  },
+  "uses-g-of-earth": {
+   "means": "You may have used the g of Earth.",
+   "next": "Use the g of the world where the thing is."
+  },
+  "pe-as-u": {
+   "means": "Talk of work, speed or effort can seem to add stored energy.",
+   "next": "Ask whether it is higher or heavier now."
+  },
+  "pe-as-s": {
+   "means": "Nothing may seem to move up or down.",
+   "next": "Compare the height before and after."
+  },
+  "pe-as-d": {
+   "means": "A loss or a slowing can seem to mean less energy.",
+   "next": "Ask whether it is really lower or lighter."
+  }
+ },
+ "tasks": {
+  "more-height-more-energy": {
+   "title": "Height and energy",
+   "about": "x is the height in meters. y is the stored energy in joules, always for the same thing. y is always the same number times x. Type the number only."
+  },
+  "joules-on-the-shelf": {
+   "title": "Joules on the shelf",
+   "about": "This checks that you can work out stored energy, a height or a mass."
+  },
+  "stored-by-height": {
+   "title": "Grows, stays or shrinks?",
+   "about": "This checks that you can tell what changes the stored energy of height."
+  },
+  "shelf-energy": {
+   "title": "Energy on the shelf",
+   "materials": "{a}; a ruler or tape measure; paper and pencil; g = 10 N/kg",
+   "setup": "Measure the height of a chair seat and of a table top, in meters.\nWrite down the mass in kilograms.",
+   "say": "1. Lift the thing gently to the chair, then to the table. Put it down by hand.\n2. Work out mass × g × height for both places.\n3. Now choose the chair seat as the zero level. What are the numbers then?\n4. What stays the same whichever level you choose? The difference between chair and table.\n5. Answer: {q}",
+   "watch": [
+    {
+     "see": "If your numbers are a thousand times too large:",
+     "means": "You may have used grams as kilograms.",
+     "next": "Remember that 500 g is 0.5 kg."
+    },
+    {
+     "see": "If you think the zero level must be the floor:",
+     "means": "Any level will do, if you keep it.",
+     "next": "Work it out with floor and chair, and compare the differences."
+    },
+    {
+     "see": "If you see that only the difference counts:",
+     "means": "You can use the rule for stairs, elevators and hills.",
+     "next": "Choose the top as zero and ask what a minus means."
+    }
+   ],
+   "safety": "Use light, unbreakable things only. Put them down by hand and do not drop them. Nobody climbs on the chair.",
+   "values": {
+    "a pack of about 500 g": "a pack of about 500 g",
+    "a carton or bag of about 1 kg": "a carton or bag of about 1 kg",
+    "a book, weighed or taken as 0.6 kg": "a book, weighed or taken as 0.6 kg",
+    "a bar of soap or a snack of about 100 g": "a bar of soap or a snack of about 100 g",
+    "a roll of tape or a cup made of plastic, taken as 0.2 kg": "a roll of tape or a plastic cup, taken as 0.2 kg",
+    "how high must it go to store 5 J? (5 / 5 = 1 meter)": "How high must it go to store 5 J? (5 ÷ 5 = 1 meter)",
+    "how much is stored on the seat of a chair, and how much on the table?": "How much is stored on a chair seat, and how much on the table?",
+    "where would you have to put it to store twice as much as on the chair?": "How high must it be to store twice as much as on the chair?",
+    "how many of them on the table store as much as one 1 kg bag there?": "How many of them on the table store as much as one 1 kg bag there?",
+    "which stores more: this on the table, or a 1 kg bag 10 cm above the floor?": "Which stores more: this on the table, or a 1 kg bag 10 cm above the floor?"
+   }
+  },
+  "mend-the-height-claim": {
+   "title": "Mend the height claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write the claim anew, so that it always holds.\n5. Which true idea is hidden in the false claim?",
+   "watch": [
+    {
+     "see": "If you only say no:",
+     "means": "One case with numbers settles it.",
+     "next": "Take 1 kg and 1 meter."
+    },
+    {
+     "see": "If you mix up force and energy on the ramp:",
+     "means": "A gentle ramp needs a smaller push over a longer way.",
+     "next": "Work out both with the rule for work."
+    },
+    {
+     "see": "If you name the zero level without being asked:",
+     "means": "That makes every answer clear.",
+     "next": "Choose another level and work it out again."
+    }
+   ],
+   "values": {
+    "20 kg to 3 m: 20 × 10 × 3 = 600 J both ways; the ramp changes the push and the way, not the height": "20 kg lifted 3 m is 20 × 10 × 3 = 600 J on both ramps. A ramp changes the push and the way, not the height.",
+    "a pack that lies on a shelf at 2 m has it too; while it falls, the store is being emptied": "A pack lying on a shelf 2 m high has it too. While it falls, the store is being emptied.",
+    "0 above the carpet, but 3 m above the garden: 1 × 10 × 3 = 30 J; it depends on the level you chose": "It is 0 above the carpet but 3 m above the garden: 1 × 10 × 3 = 30 J. It depends on the level.",
+    "it may move, be warm, or be food; only the energy of height is 0": "It may move, be warm or be food. Only the energy of height is 0.",
+    "1 kg: 10 J at 1 m, 20 J at 2 m; twice, not four times; the square belongs to speed": "1 kg has 10 J at 1 m and 20 J at 2 m. That is twice, not four times. The square belongs to speed.",
+    "A steep ramp stores more energy in a crate than a gentle one to the same loft.": "A steep ramp stores more energy in a crate than a gentle one to the same loft.",
+    "A thing stores energy of height only while it falls.": "A thing stores energy of height only while it falls.",
+    "A thing at height 0 has no energy at all.": "A thing at height 0 has no energy at all.",
+    "Twice the height gives four times the stored energy.": "Twice the height gives four times the stored energy.",
+    "A book on the carpet upstairs has no stored energy: its height is 0.": "A book on the carpet upstairs has no stored energy: its height is 0."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much energy is stored, counted from the floor? Tap one. Then tap the check mark.",
+  "num.i1.why": "Mass × g × height: 3 × 10 × 2 = 60 J.",
+  "num.i2": "How much energy is stored, counted from the floor? Tap one. Then tap the check mark.",
+  "num.i2.why": "Mass × g × height: 0.5 × 10 × 1.8 = 9 J.",
+  "num.i3": "How much energy is stored, counted from the floor? Tap one. Then tap the check mark.",
+  "num.i3.why": "Mass × g × height: 12 × 10 × 1.5 = 180 J.",
+  "num.i4": "How much energy is stored, counted from the floor? Tap one. Then tap the check mark.",
+  "num.i4.why": "Mass × g × height: 2 × 10 × 0.6 = 12 J.",
+  "num.i5": "How high is the hook? Tap one. Then tap the check mark.",
+  "num.i5.why": "The weight is 4 × 10 = 40 N, so the height is 60 ÷ 40 = 1.5 m.",
+  "num.i6": "How high is the hook? Tap one. Then tap the check mark.",
+  "num.i6.why": "The weight is 5 × 10 = 50 N, so the height is 90 ÷ 50 = 1.8 m.",
+  "num.i7": "How high is the hook? Tap one. Then tap the check mark.",
+  "num.i7.why": "The weight is 3 × 10 = 30 N, so the height is 45 ÷ 30 = 1.5 m.",
+  "num.i8": "How high is the hook? Tap one. Then tap the check mark.",
+  "num.i8.why": "The weight is 8 × 10 = 80 N, so the height is 120 ÷ 80 = 1.5 m.",
+  "num.i9": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i9.why": "Only the difference counts: 2 − 0.5 = 1.5 m, and 4 × 10 × 1.5 = 60 J.",
+  "num.i10": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i10.why": "Only the difference counts: 1.8 − 0.3 = 1.5 m, and 6 × 10 × 1.5 = 90 J.",
+  "num.i11": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i11.why": "Only the difference counts: 2.2 − 1 = 1.2 m, and 5 × 10 × 1.2 = 60 J.",
+  "num.i12": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i12.why": "Only the difference counts: 1.2 − 0.2 = 1 m, and 10 × 10 × 1 = 100 J.",
+  "num.i13": "How much is stored now? Tap one. Then tap the check mark.",
+  "num.i13.why": "Height counts once: 40 × 3 = 120 J.",
+  "num.i14": "How much is stored now? Tap one. Then tap the check mark.",
+  "num.i14.why": "Height counts once: 25 × 2 = 50 J.",
+  "num.i15": "How much is stored now? Tap one. Then tap the check mark.",
+  "num.i15.why": "Height counts once: 12 × 5 = 60 J.",
+  "num.i16": "How much is stored now? Tap one. Then tap the check mark.",
+  "num.i16.why": "Height counts once: 60 × 4 = 240 J.",
+  "num.i17": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i17.why": "Only the height counts, not the ramp: 5 × 10 × 3 = 150 J.",
+  "num.i18": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i18.why": "Only the height counts, not the ramp: 8 × 10 × 2.5 = 200 J.",
+  "num.i19": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i19.why": "Only the height counts, not the ramp: 20 × 10 × 4 = 800 J.",
+  "num.i20": "How much energy does it gain? Tap one. Then tap the check mark.",
+  "num.i20.why": "Only the height counts, not the ramp: 3 × 10 × 2 = 60 J.",
+  "num.i21": "How much energy is stored, counted from the table top? Tap one. Then tap the check mark.",
+  "num.i21.why": "Height above the chosen level is 0, so 0 J. From the floor: 2 × 10 × 0.8 = 16 J.",
+  "num.i22": "How much energy is stored, counted from the table top? Tap one. Then tap the check mark.",
+  "num.i22.why": "Height above the chosen level is 0, so 0 J. From the floor: 1.5 × 10 × 0.7 = 10.5 J.",
+  "num.i23": "How much energy is stored, counted from the table top? Tap one. Then tap the check mark.",
+  "num.i23.why": "Height above the chosen level is 0, so 0 J. From the floor: 4 × 10 × 0.9 = 36 J.",
+  "num.i24": "How much energy is stored? Tap one. Then tap the check mark.",
+  "num.i24.why": "Mass × g × height: 10 × 1.6 × 5 = 80 J.",
+  "num.i25": "How much energy is stored? Tap one. Then tap the check mark.",
+  "num.i25.why": "Mass × g × height: 20 × 3.7 × 2 = 148 J.",
+  "num.i26": "How much energy is stored? Tap one. Then tap the check mark.",
+  "num.i26.why": "Mass × g × height: 5 × 1.6 × 4 = 32 J.",
+  "num.i27": "How much energy is stored? Tap one. Then tap the check mark.",
+  "num.i27.why": "Mass × g × height: 10 × 3.7 × 3 = 111 J.",
+  "num.i28": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i28.why": "The weight is 200 ÷ 5 = 40 N, so the mass is 40 ÷ 10 = 4 kg.",
+  "num.i29": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i29.why": "The weight is 90 ÷ 3 = 30 N, so the mass is 30 ÷ 10 = 3 kg.",
+  "num.i30": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i30.why": "The weight is 600 ÷ 4 = 150 N, so the mass is 150 ÷ 10 = 15 kg.",
+  "num.i31": "What is its mass? Tap one. Then tap the check mark.",
+  "num.i31.why": "The weight is 140 ÷ 2 = 70 N, so the mass is 70 ÷ 10 = 7 kg.",
+  "pe.u": "Every item has its own reason.",
+  "pe.r1": "It gets higher and keeps the same mass.",
+  "pe.r2": "It gets higher, however slowly it goes.",
+  "pe.r3": "The water ends up higher.",
+  "pe.r4": "The path is gentle, but it leads upward.",
+  "pe.r5": "The bird ends up higher.",
+  "pe.r6": "The kite gets higher above the ground.",
+  "pe.r7": "More mass now sits at that height.",
+  "pe.r8": "The height stays, but the mass grows.",
+  "pe.r9": "The elevator ends three floors higher.",
+  "pe.r10": "The speed is steady, but the height grows.",
+  "pe.s": "Every item has its own reason.",
+  "pe.r11": "Friction takes work, but the box gets no higher.",
+  "pe.r12": "The tray stays at the same height.",
+  "pe.r13": "Neither the height nor the mass changes.",
+  "pe.r14": "It gains energy of motion, not of height.",
+  "pe.r15": "The height and the mass stay the same.",
+  "pe.r16": "The plane keeps its height and only gets faster.",
+  "pe.r17": "Only the start and end heights count, and they match.",
+  "pe.r18": "The book gets warmer, but no higher.",
+  "pe.r19": "The car moves, but never up or down.",
+  "pe.r20": "Moving sideways stores no energy of height.",
+  "pe.r21": "Color does not appear in the rule.",
+  "pe.d": "Every item has its own reason.",
+  "pe.r22": "Each drop gets lower.",
+  "pe.r23": "Height turns into motion and heat.",
+  "pe.r24": "The speed is steady, but the height gets less.",
+  "pe.r25": "The water gives up height, and the wheels turn.",
+  "pe.r26": "The basket ends lower, however gently it goes.",
+  "pe.r27": "The leaf ends up lower.",
+  "pe.r28": "The swing gets lower and faster.",
+  "pe.r29": "The pack ends lower than before.",
+  "pe.r30": "The cyclist loses height.",
+  "pe.r31": "The height stays, but the mass gets less.",
+  "pe": "What happens to the stored energy of height of the thing? Tap one. Then tap the check mark."
+ }
+}

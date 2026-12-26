@@ -1,0 +1,255 @@
+{
+ "title": "Motion in a circle",
+ "intro": "You are learning why going round takes a force toward the center. You calculate it, find who does the pulling and test claims.",
+ "errors": {
+  "thinks-nothing-changes": {
+   "means": "You may have left the force as it was.",
+   "next": "Find what changed: the speed, the radius or the mass."
+  },
+  "ignores-the-square": {
+   "means": "You may have changed the force only as much as the speed.",
+   "next": "Force goes with speed × speed."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the force the wrong way.",
+   "next": "Ask whether this change makes the bend harder or easier."
+  },
+  "squares-the-radius": {
+   "means": "You may have squared the radius.",
+   "next": "Only the speed is squared: mass × speed² ÷ radius."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where the rule divides.",
+   "next": "Force divides by the radius, and speed is distance ÷ time."
+  },
+  "forgets-to-square": {
+   "means": "You may not have squared the speed.",
+   "next": "Write speed × speed."
+  },
+  "forgets-the-radius": {
+   "means": "You may have left out the radius.",
+   "next": "Divide by the radius: a tight bend needs more force."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "halves-it": {
+   "means": "You may have given only half.",
+   "next": "Square the speed first, then divide by the radius."
+  },
+  "adds-instead": {
+   "means": "You may have added the number of times to the force.",
+   "next": "“Times the mass” means multiply."
+  },
+  "squares-the-mass-too": {
+   "means": "You may have squared the change of mass.",
+   "next": "Twice the mass needs twice the force."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the time by the distance.",
+   "next": "Speed is the distance divided by the time."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted the number in the fraction.",
+   "next": "A quarter of a force means divided by four."
+  },
+  "in-as-g": {
+   "means": "Something high up or heavy can seem to be a matter of gravity.",
+   "next": "Ask whether anything else touches it and pushes inward."
+  },
+  "in-as-f": {
+   "means": "Something that stands or rolls can seem to be held by friction.",
+   "next": "Ask whether a wall, rail or string holds it instead."
+  },
+  "in-as-c": {
+   "means": "A solid thing nearby can seem to do the pulling.",
+   "next": "Ask whether it really touches and points inward."
+  }
+ },
+ "tasks": {
+  "mass-speed-square": {
+   "title": "Speed squared",
+   "about": "A ring has a radius of 1 m. The number in front of x² is the mass in kilograms. x is the speed in m/s. The value is the force toward the center in newtons. Type the number only."
+  },
+  "how-much-inward-force": {
+   "title": "Force toward the center",
+   "about": "This checks that you can work out how the force changes with speed, radius and mass."
+  },
+  "who-pulls-inward": {
+   "title": "Who turns it?",
+   "about": "This checks that you can name the force that mainly does the turning."
+  },
+  "gap-in-the-rim": {
+   "title": "The gap in the rim",
+   "materials": "a paper plate with a raised rim, or a ring of card about 20 cm wide; blunt scissors; tape; a small light ball or marble; a tray with an edge, or a towel round the place",
+   "setup": "Cut or leave this in the rim: {g}.\nTape the ring to paper on the table.",
+   "say": "1. Draw three guesses: straight away from the center, curving on, or straight on. Straight on means the way it rolls when it reaches the gap.\n2. Roll the ball gently round the inside of the rim.\n3. Watch it at the gap five times and mark where it goes.\n4. Usual result: {r}\n5. Which force turned it before the gap? The push of the rim, toward the center.\n6. Why does it not curve on? Why do many people guess wrong?",
+   "watch": [
+    {
+     "see": "If you expected it to fly straight out from the center:",
+     "means": "In a turning car it can feel like that.",
+     "next": "Look again: at the gap it has no speed outward."
+    },
+    {
+     "see": "If the ball stops before the gap:",
+     "means": "The push was too gentle, or the rim is soft.",
+     "next": "Tape the ring down and try once more."
+    },
+    {
+     "see": "If you say that without the inward push it goes straight:",
+     "means": "That is Newton’s first law.",
+     "next": "Predict the path if the gap were on a spinning plate."
+    }
+   ],
+   "safety": "Roll the ball gently on a table. A marble is a choking risk for a child under 3 or one who mouths things, so count it back. Use blunt scissors and sit down.",
+   "values": {
+    "a gap a hand wide at the right side": "a gap a hand wide at the right side",
+    "it leaves straight on, the way it was going at the start of the gap": "It leaves straight on, the way it was going at the start of the gap.",
+    "again straight on from there: it moves sideways as you see it": "Again it goes straight on from there, sideways as you see it.",
+    "straight on, the other way round than at the far side": "It goes straight on, opposite to the way at the far side.",
+    "it leaves through the first one it reaches, straight on": "It leaves through the first gap it reaches, straight on.",
+    "a gap at the far side from you": "a gap at the far side from you",
+    "a gap at the near side": "a gap at the near side",
+    "two gaps, one on each side": "two gaps, one on each side",
+    "a gap at the right side, with the ball sent round the other way": "a gap at the right side, with the ball sent round the other way",
+    "straight on again, the way it was going at the gap": "It goes straight on again, the way it was going at the gap."
+   }
+  },
+  "mend-the-curve-claim": {
+   "title": "Mend the curve claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Draw the path seen from above.\n2. Draw each force that really acts, and name what sends it.\n3. What would the path be without that force?\n4. Compare:\n{e}\n5. Say the claim anew, so that it holds.",
+   "watch": [
+    {
+     "see": "If you draw an arrow outward:",
+     "means": "Nothing sends that arrow.",
+     "next": "Draw the view of a bird above the road."
+    },
+    {
+     "see": "If you use the word “centrifugal”:",
+     "means": "It names a feeling inside a turning thing, not a push from something.",
+     "next": "Tell it again from the bird’s view."
+    },
+    {
+     "see": "If each of your arrows has a sender:",
+     "means": "You have thrown out the invented force.",
+     "next": "Explain why water leaves the clothes in a washer drum."
+    }
+   ],
+   "values": {
+    "no such push: you go on straight, the car turns, and the door pushes you inward": "There is no such push. You go on straight, the car turns, and the door pushes you inward.",
+    "the direction changes; at 4 m/s in a ring of 2 m radius it is 4 × 4 / 2 = 8 m/s², toward the center": "The direction changes. At 4 m/s in a ring of radius 2 m, it is 4 × 4 ÷ 2 = 8 m/s², toward the center.",
+    "it would go on along its path at that moment, at right angles to the line to the Sun": "Earth would go straight on along its path at that moment. That is at right angles to the line to the Sun.",
+    "Earth pulls it all the time; it falls round Earth instead of onto it: without the pull it would leave in a straight line": "Earth pulls it all the time, and it falls round Earth instead of onto it. Without the pull it would leave in a straight line.",
+    "four times: 1,000 kg, radius 50 m: at 10 m/s 1,000 × 100 / 50 = 2,000 N, at 20 m/s 1,000 × 400 / 50 = 8,000 N": "It needs four times. For 1,000 kg in a bend of radius 50 m:\nAt 10 m/s: 1,000 × 100 ÷ 50 = 2,000 N.\nAt 20 m/s: 1,000 × 400 ÷ 50 = 8,000 N.",
+    "In a bend a force throws me outward against the door.": "In a bend a force throws me outward against the door.",
+    "At a steady speed there is no acceleration, also not in a ring.": "At a steady speed there is no acceleration, also not in a ring.",
+    "If the Sun’s pull stopped, Earth would fly straight away from the Sun.": "If the Sun’s pull stopped, Earth would fly straight away from the Sun.",
+    "The Moon does not fall, so no force acts on it.": "The Moon does not fall, so no force acts on it.",
+    "Going twice as fast through a bend needs twice the friction.": "Going twice as fast through a bend needs twice the friction."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much friction does it need now? Tap one. Then tap the check mark.",
+  "num.i1.why": "2 × 2 = 4 times the force: 500 × 4 = 2,000 N.",
+  "num.i2": "How much friction does it need now? Tap one. Then tap the check mark.",
+  "num.i2.why": "3 × 3 = 9 times the force: 300 × 9 = 2,700 N.",
+  "num.i3": "How much friction does it need now? Tap one. Then tap the check mark.",
+  "num.i3.why": "2 × 2 = 4 times the force: 800 × 4 = 3,200 N.",
+  "num.i4": "How much friction does it need now? Tap one. Then tap the check mark.",
+  "num.i4.why": "4 × 4 = 16 times the force: 200 × 16 = 3,200 N.",
+  "num.i5": "How much does it need there? Tap one. Then tap the check mark.",
+  "num.i5.why": "A wider bend turns more gently: 120 ÷ 2 = 60 N.",
+  "num.i6": "How much does it need there? Tap one. Then tap the check mark.",
+  "num.i6.why": "A wider bend turns more gently: 90 ÷ 3 = 30 N.",
+  "num.i7": "How much does it need there? Tap one. Then tap the check mark.",
+  "num.i7.why": "A wider bend turns more gently: 200 ÷ 4 = 50 N.",
+  "num.i8": "How much does it need there? Tap one. Then tap the check mark.",
+  "num.i8.why": "A wider bend turns more gently: 150 ÷ 5 = 30 N.",
+  "num.i9": "How large is the force toward the center? Tap one. Then tap the check mark.",
+  "num.i9.why": "Mass × speed² ÷ radius: 2 × 9 ÷ 2 = 9 N.",
+  "num.i10": "How large is the force toward the center? Tap one. Then tap the check mark.",
+  "num.i10.why": "Mass × speed² ÷ radius: 5 × 4 ÷ 4 = 5 N.",
+  "num.i11": "How large is the force toward the center? Tap one. Then tap the check mark.",
+  "num.i11.why": "Mass × speed² ÷ radius: 1 × 16 ÷ 0.5 = 32 N.",
+  "num.i12": "How large is the force toward the center? Tap one. Then tap the check mark.",
+  "num.i12.why": "Mass × speed² ÷ radius: 10 × 9 ÷ 5 = 18 N.",
+  "num.i13": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i13.why": "Speed² ÷ radius: 4 ÷ 0.5 = 8 m/s², toward the center.",
+  "num.i14": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i14.why": "Speed² ÷ radius: 9 ÷ 2 = 4.5 m/s², toward the center.",
+  "num.i15": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i15.why": "Speed² ÷ radius: 1 ÷ 0.4 = 2.5 m/s², toward the center.",
+  "num.i16": "How large is its acceleration? Tap one. Then tap the check mark.",
+  "num.i16.why": "Speed² ÷ radius: 16 ÷ 5 = 3.2 m/s², toward the center.",
+  "num.i17": "How much does the loaded one need? Tap one. Then tap the check mark.",
+  "num.i17.why": "Force grows in step with mass: 50 × 3 = 150 N.",
+  "num.i18": "How much does the loaded one need? Tap one. Then tap the check mark.",
+  "num.i18.why": "Force grows in step with mass: 80 × 2 = 160 N.",
+  "num.i19": "How much does the loaded one need? Tap one. Then tap the check mark.",
+  "num.i19.why": "Force grows in step with mass: 120 × 4 = 480 N.",
+  "num.i20": "How much does the loaded one need? Tap one. Then tap the check mark.",
+  "num.i20.why": "Force grows in step with mass: 25 × 5 = 125 N.",
+  "num.i21": "How fast does the point move? Tap one. Then tap the check mark.",
+  "num.i21.why": "Speed is distance ÷ time: 3 ÷ 2 = 1.5 m/s.",
+  "num.i22": "How fast does the point move? Tap one. Then tap the check mark.",
+  "num.i22.why": "Speed is distance ÷ time: 1.5 ÷ 3 = 0.5 m/s.",
+  "num.i23": "How fast does the point move? Tap one. Then tap the check mark.",
+  "num.i23.why": "Speed is distance ÷ time: 12 ÷ 4 = 3 m/s.",
+  "num.i24": "How fast does the point move? Tap one. Then tap the check mark.",
+  "num.i24.why": "Speed is distance ÷ time: 6 ÷ 5 = 1.2 m/s.",
+  "num.i25": "How much can the wet leaves hold? Tap one. Then tap the check mark.",
+  "num.i25.why": "4,000 ÷ 2 = 2,000 N. If the bend needs more, the car goes straighter than the road.",
+  "num.i26": "How much can the wet leaves hold? Tap one. Then tap the check mark.",
+  "num.i26.why": "6,000 ÷ 4 = 1,500 N. If the bend needs more, the car goes straighter than the road.",
+  "num.i27": "How much can the wet leaves hold? Tap one. Then tap the check mark.",
+  "num.i27.why": "5,000 ÷ 5 = 1,000 N. If the bend needs more, the car goes straighter than the road.",
+  "num.i28": "How much can the wet leaves hold? Tap one. Then tap the check mark.",
+  "num.i28.why": "9,000 ÷ 3 = 3,000 N. If the bend needs more, the car goes straighter than the road.",
+  "num.i29": "How much does the bend need now? Tap one. Then tap the check mark.",
+  "num.i29.why": "2 × 2 = 4 times less force: 800 ÷ 4 = 200 N.",
+  "num.i30": "How much does the bend need now? Tap one. Then tap the check mark.",
+  "num.i30.why": "3 × 3 = 9 times less force: 900 ÷ 9 = 100 N.",
+  "num.i31": "How much does the bend need now? Tap one. Then tap the check mark.",
+  "num.i31.why": "4 × 4 = 16 times less force: 1,600 ÷ 16 = 100 N.",
+  "num.i32": "How much does the bend need now? Tap one. Then tap the check mark.",
+  "num.i32.why": "5 × 5 = 25 times less force: 2,500 ÷ 25 = 100 N.",
+  "in.g": "Every item has its own reason.",
+  "in.r1": "Nothing touches it, and Earth pulls it inward.",
+  "in.r2": "Earth’s gravity turns it, and no engine is needed.",
+  "in.r3": "The Sun pulls it toward the inside.",
+  "in.r4": "Earth’s pull turns it all the time.",
+  "in.r5": "Mars pulls it toward the inside.",
+  "in.r6": "Saturn’s gravity pulls each bit of ice inward.",
+  "in.r7": "Gravity makes each star pull on the other.",
+  "in.r8": "The Sun’s gravity bends its path.",
+  "in.r9": "The Sun pulls it across empty space.",
+  "in.r10": "Earth pulls astronaut and station alike onto a curved path.",
+  "in.f": "Every item has its own reason.",
+  "in.r11": "Friction of road on tires pushes the car inward.",
+  "in.r12": "Friction of ground on shoes pushes the runner inward.",
+  "in.r13": "Friction of road on tires pushes the bicycle inward.",
+  "in.r14": "Friction of tray on coin pushes the coin inward.",
+  "in.r15": "Friction of grass on paws pushes the dog inward.",
+  "in.r16": "Friction of road on tires keeps the bus from going straight.",
+  "in.r17": "Its wheels grip the ground, while gravity only presses it down.",
+  "in.r18": "Friction of sand on hooves pushes the horse inward.",
+  "in.r19": "Friction of stone on shoes pushes the walker inward.",
+  "in.r20": "Only friction from the surface under it pulls inward.",
+  "in.c": "Every item has its own reason.",
+  "in.r21": "The rim of the dish pushes the marble inward.",
+  "in.r22": "The drum wall pushes the clothes inward, and water leaves through holes.",
+  "in.r23": "The rail pushes the edge of the wheel inward.",
+  "in.r24": "The cord pulls the puck toward the post.",
+  "in.r25": "The slanted chain pulls the seat up and inward.",
+  "in.r26": "The door pushes the rider inward.",
+  "in.r27": "Here a wire arm does the pulling, not gravity.",
+  "in.r28": "The slanted wall of ice pushes the sled inward.",
+  "in.r29": "The outer edge of the groove pushes the ball inward.",
+  "in.r30": "The rim of the wheel holds the stone on its ring.",
+  "in": "Which force mainly turns this thing toward the inside? Tap one. Then tap the check mark."
+ }
+}

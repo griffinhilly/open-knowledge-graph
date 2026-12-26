@@ -22,59 +22,93 @@ status: validated
 # Moral Non-Naturalism: Special Moral Properties
 
 ## Core Idea
-Moral non-naturalism is the view that moral properties (goodness, rightness, wrongness) are not reducible to or identical with natural properties. Rightness might be a simple, unanalyzable property that we grasp through moral intuition. This preserves the distinctiveness of ethics but raises questions about how we access moral facts and what grounds them.
+You know that 7 is odd, though you have never seen or weighed oddness. Moral non-naturalists think that we know right and wrong in a similar way: by thinking, not by measuring. For them goodness is real, and it is of its own kind. Their best known argument comes from G. E. Moore: whatever fact you name, one can still ask “But is it good?” The hard question for them is what kind of thing such a fact is.
 
 ## How It's Best Learned
-Reflect on the intuition that 'good' seems to mean something different from and less analyzable than natural properties like 'causes happiness.' Consider whether, if morality is just about consequences, we lose something important about its authority.
+1. Write three questions of the form “It is …, but is it …?” Let the words settle one, let looking settle one, and leave one open.
+
+2. Use these as models: “He is a bachelor, but is he unmarried?” “The soup is hot, but is it salty?” “All laughed, but was it all right?”
+
+3. Look at the third. Suppose that you knew every fact. Could you still ask it?
+
+4. Write what Moore concludes from that.
+
+5. Write what a naturalist, who counts moral facts as facts of nature, answers. People could once ask whether water is H₂O.
+
+6. Compare a moral sentence with a sentence about numbers. How do you know each?
+
+If you get stuck, imagine a friend who knows all the facts and still asks “But is it right?” Is the friend confused? Work alone, or talk it through with a partner.
 
 ## Common Misconceptions
-- Assuming non-naturalism must be mysterious or irrational (non-naturalists argue intuition is a legitimate source of knowledge). - Thinking non-naturalism makes morality subjective or optional (many non-naturalists defend objective moral facts as robustly as any realist). - Confusing non-naturalism with dualism about minds (moral non-naturalism is compatible with physicalism about minds).
+- “Not a fact of nature means not a fact.” Truths about numbers are not found with a microscope either.
+- “Non-naturalists think that morality is a matter of taste.” They hold the opposite: everybody could be wrong about it.
+- “They do not need reasons, for they just know.” They ask for slow and careful thinking, and they know that one can go wrong.
+- “Moore showed that nothing is good.” He believed firmly in goodness. He denied only that it can be explained by something else.
+- “An open question is a question without an answer.” It is one that the facts named so far do not close.
 
 ## Questions
 
 ```yaml
-- question: "A utilitarian argues that 'good' simply means 'maximizes happiness.' A moral non-naturalist responds with Moore's open question argument. What is the key move in this response?"
+- question: "Somebody says: “Good simply means: it brings the most joy.” What does G. E. Moore answer?"
   type: multiple-choice
   options:
-    - "The utilitarian theory produces counterintuitive verdicts in cases like torture for aggregate benefit"
-    - "The statement 'what maximizes happiness is good' remains a substantive, non-trivial question — showing 'good' and 'maximizes happiness' are not identical in meaning"
-    - "Happiness is a subjective feeling and too imprecise to serve as the foundation of morality"
-    - "The utilitarian definition places too much demanding on ordinary people to calculate consequences"
-  answer: 1
-  explanation: "Moore's open question argument works by substitution: if 'good' were identical in meaning to 'maximizes happiness,' then 'Is what maximizes happiness actually good?' would be as empty as asking 'Is a bachelor unmarried?' But the question feels genuinely open and substantive — not trivially answered by definition. That genuine openness reveals the concepts are distinct. Crucially, this argument works for any proposed natural property, not just happiness — it's a general challenge to naturalist definitions."
+    - "One can grant that it brings joy and still ask whether it is good."
+    - "Nobody can count or measure joy, so the sentence is simply empty."
+    - "Joy is always a bad thing, and so the sentence has to be false."
+    - "People like quite different things, so nothing is really good."
+  answer: 0
+  explanation: "If the two words meant the same, the question would be as empty as “he is a bachelor, but is he unmarried?” Moore did not say that joy is bad, and he did believe in goodness."
 
-- question: "What is the defining difference between moral naturalism and moral non-naturalism?"
+- question: "On what do naturalists and non-naturalists disagree?"
   type: multiple-choice
   options:
-    - "Naturalists believe morality is subjective; non-naturalists believe it is objective"
-    - "Naturalists hold that moral properties are reducible to natural properties; non-naturalists hold that moral properties are sui generis and irreducible"
-    - "Naturalists use empirical evidence; non-naturalists reject all evidence and rely only on authority"
-    - "Non-naturalists derive morality from God; naturalists derive it from evolutionary biology"
-  answer: 1
-  explanation: "The defining question is whether moral properties can be reduced to or identified with natural properties (describable in scientific or empirical terms). Naturalists say yes — 'good' might mean something like 'conducive to flourishing' or 'maximizes welfare.' Non-naturalists say no — moral properties are their own kind of thing (sui generis), not analyzable in natural terms. Both positions are compatible with moral realism and with believing in objective moral facts. The naturalism/non-naturalism distinction is orthogonal to the objectivity/subjectivity distinction."
+    - "Whether anything is right or wrong at all"
+    - "Whether people should keep their promises"
+    - "Whether moral facts belong to nature"
+    - "Whether everybody has the same opinions"
+  answer: 2
+  explanation: "Both believe in moral facts. For naturalists these belong to the world that we can observe. For non-naturalists they are of their own kind. Both may keep their promises, and both know that opinions differ."
 
-- question: "The open question argument attempts to show that for any natural property N, the question 'But is N actually good?' remains substantive and non-trivially answerable."
-  type: true-false
-  answer: true
-  explanation: "This is precisely what the argument does. Moore's move is to substitute any candidate natural property into the question 'Is N good?' and observe that the question never becomes analytically empty (the way 'Is a bachelor unmarried?' is empty). If goodness were identical to happiness-maximization, then 'Is happiness-maximization good?' should feel like a tautology. Since it doesn't — since it feels like a real moral question — goodness cannot be identical to happiness-maximization, or any other natural property."
-
-- question: "Moral non-naturalism implies that moral claims are subjective because moral properties cannot be observed or measured empirically."
+- question: "“She is a widow, but was she ever married?” is an open question in Moore's sense."
   type: true-false
   answer: false
-  explanation: "Non-naturalism is typically combined with moral realism — the view that moral facts are objective and mind-independent. Non-naturalists argue that moral properties are accessed through rational intuition, analogously to how we access mathematical truths. Mathematical facts are not empirically observed, but nearly no one concludes that mathematics is merely subjective. The inference from 'not empirically observable' to 'therefore subjective' is a mistake that the common misconception section of this topic explicitly flags."
+  explanation: "The word “widow” already says that she was. An open question can still be asked when the words are clear and the facts named are granted."
 
-- question: "How does Moore's open question argument challenge any proposed naturalist definition of goodness? Walk through the argument structure and explain why it generalizes beyond any single example."
+- question: "Whoever says that goodness cannot be measured must also say that goodness is a matter of taste."
+  type: true-false
+  answer: false
+  explanation: "Oddness cannot be measured with a ruler either, and still it is no matter of taste that 7 is odd. Non-naturalists make just this comparison."
+
+- question: "Moore says that “it brings joy, but is it good?” is a real question, so joy and goodness are two things. What can a naturalist reply?"
   type: short-answer
-  answer: "Moore's argument proceeds in three steps. First, assume a naturalist proposes: 'Good means N' (for some natural property N). Second, observe that the question 'But is N actually good?' remains substantive and non-trivial — it does not feel like asking 'Is a bachelor unmarried?' Third, conclude that if 'good' and 'N' were identical in meaning, this question would be trivially answered by definition — its genuine openness shows they are not identical. The argument generalizes because the openness test can be applied to any candidate N whatsoever: pleasure, evolutionary fitness, social approval, rational agency. Every substitution leaves the question feeling genuinely open, blocking every naturalist definition of the same form."
-  explanation: "The force of the argument is its universality. It does not require finding a specific counterexample to any particular naturalist proposal — it claims to show in principle that no natural property can exhaust the meaning of 'good.' Critics dispute whether the 'open question' feeling is reliable evidence of conceptual distinctness (perhaps we just haven't fully understood the natural property yet), but this is the debate non-naturalism enters and why Moore's argument remains foundational in metaethics."
+  answer: "Before chemistry one could really ask “it is H₂O, but is it water?”, and yet they are one thing. A question may sound open because we do not know enough yet."
+  explanation: "Moore's side can answer that with water, research closed the question. What research could close the other one? Here the debate goes on."
 ```
 
 ## Explainer
 
-You already know from moral cognitivism that moral statements are genuine truth-apt claims — "Cruelty is wrong" is not just an expression of disgust but a statement that can be true or false. Moral non-naturalism now takes that insight and asks: what kind of property is wrongness? Its answer is that moral properties like **goodness**, **rightness**, and **wrongness** are sui generis — a kind unto themselves, not reducible to any natural property describable in scientific or empirical terms.
+How do you know that an even number plus an even number is even? Not by looking at the world. You can think it through, and then you see it.
 
-The canonical argument for non-naturalism is G.E. Moore's **open question argument**. Moore observed that for any natural property N — say, "produces maximum happiness" — you can coherently ask "But is what produces maximum happiness actually good?" If goodness just meant "produces maximum happiness," this question would be as empty as asking "Is a bachelor unmarried?" The fact that the question remains genuinely open for every natural candidate suggests that goodness cannot be identical to any natural property. It must be something else entirely — a non-natural property that we recognize not through empirical observation but through **moral intuition**.
+Moral non-naturalists say that some moral truths are like that. A moral truth is a truth about right and wrong. The view in one line: there are moral facts, and they are of their own kind. No fact that science studies is the same as goodness.
 
-This is what distinguishes non-naturalism from naturalism: non-naturalists hold that moral knowledge is not continuous with scientific knowledge. Just as we might grasp mathematical truths through rational insight rather than sensory experience, we grasp moral truths through a special faculty of moral perception. Philosophers like W.D. Ross argued that we intuit certain prima facie duties — to keep promises, avoid harm, be fair — directly and with considerable confidence, even if these duties can conflict and require judgment to adjudicate.
+Here is one example from start to end. It is called Moore's open question.
 
-The view raises genuine challenges. How exactly does this intuitive faculty work, and why do moral intuitions vary across cultures and individuals? Non-naturalists typically respond that variation in intuitions does not show that moral facts are merely subjective, any more than disagreement in mathematics shows there are no mathematical facts — people can be wrong, distorted by bias, or reasoning from incomplete information. A second challenge is **metaphysical queerness**: what kind of thing is a non-natural moral property, and how do we causally interact with it? Non-naturalists bite this bullet, arguing that moral reality genuinely includes features that resist scientific reduction. Understanding this debate equips you for the broader question of moral realism — whether objective moral facts exist at all, and if so, what they are made of.
+First, somebody proposes: “good” means “it brings joy”.
+
+Second, compare: “He is a bachelor, but is he unmarried?” That question is empty, because the word already says it.
+
+Third, now ask: “The prank brought joy to thirty people. But was it good?”
+
+Fourth, that is a real question.
+
+Fifth, so, says the philosopher G. E. Moore, “good” does not mean “it brings joy”.
+
+Sixth, try it with “useful” or “usual”. The question stays open each time. Moore concludes that goodness is something else, and that it cannot be taken apart.
+
+How can one know it? One answer is this: think about what a promise is, and you may see that it counts for something. The same goes for thanks for help, and for repairing what you have broken. Such duties can clash, and then you must judge.
+
+Naturalists, who count moral facts as facts of nature, object. “It is H₂O, but is it water?” was also a real question once. Perhaps we only do not know enough yet.
+
+Others ask what sort of thing a fact is if no instrument shows it. And why do thoughtful people disagree?
+
+Non-naturalists answer that people also disagree in hard mathematics, and that numbers cannot be touched either. Whether the comparison holds is argued about to this day.

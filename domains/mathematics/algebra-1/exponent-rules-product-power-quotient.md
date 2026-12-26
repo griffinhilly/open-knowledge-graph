@@ -21,44 +21,73 @@ status: validated
 # Exponent Rules — Product, Power, and Quotient
 
 ## Core Idea
-The exponent rules govern how to simplify expressions involving powers. The product rule: x^a * x^b = x^(a+b) — when multiplying like bases, add exponents. The power rule: (x^a)^b = x^(ab) — when raising a power to a power, multiply exponents. The quotient rule: x^a / x^b = x^(a−b) — when dividing like bases, subtract exponents. These rules are not arbitrary — they follow directly from the definition of exponents as repeated multiplication. Mastering them is essential for simplifying expressions, working with polynomials, and understanding exponential functions.
+An exponent counts equal factors, so rules for powers are rules for counting factors. Same base, times: add, as in x³ · x² = x⁵. A power of a power: multiply, as in (x³)² = x⁶. Same base, divided by: subtract, as in x⁵ / x² = x³ when x is not 0. Different bases with different exponents cannot be joined, so x³ · y² stays as it is.
 
 ## How It's Best Learned
-Derive each rule from expanded form: x³ * x² = (x*x*x)(x*x) = x⁵, confirming that exponents add. Practice each rule separately, then mix them. Include expressions that require multiple rules in one problem. Emphasize that the base must be the same for the product and quotient rules. Extend to powers of products: (xy)^a = x^a * y^a, and powers of quotients: (x/y)^a = x^a / y^a.
+1. Write x³ · x² out: (x · x · x) · (x · x). Count 5 factors.
+2. Write (x³)² out: x³ · x³. Count 6 factors.
+3. Write x⁵ / x² out and cross out two pairs. Three factors are left.
+4. Say each rule in your own words, using the word “factors”.
+5. Mix the rules: (x²)³ / x⁴ = x⁶ / x⁴ = x².
+6. Watch the numbers in front. (2x³)² = 4x⁶, but 2x³ · 5x² = 10x⁵. In the same way 12x⁶ / (4x²) = 3x⁴ and (x/5)² = x²/25.
+7. Test a result with x = 2. Never test with x = 0 or x = 1, because wrong answers can look right there.
+
+If you are stuck, take small exponents and write all the factors out.
 
 ## Common Misconceptions
-- Multiplying exponents instead of adding them in the product rule (x³ * x² = x⁶ instead of x⁵).
-- Adding exponents instead of multiplying in the power rule ((x³)² = x⁵ instead of x⁶).
-- Applying the product rule to different bases (x³ * y² = xy⁵ — this cannot be simplified).
+- “x³ · x² = x⁶.” Three factors and two more are five: x⁵.
+- “(x³)² = x⁵.” Two rows of three are six: x⁶.
+- “x⁸ / x² = x⁴.” Two factors cancel, which leaves x⁶.
+- “x³ · y² = (xy)⁵.” The bases differ, so it stays x³y².
+- “2² · 2³ = 4⁵.” The base stays: 2⁵.
+- “x² + x³ = x⁵.” There is no such rule for plus.
+- “(3x²)³ = 3x⁶.” The 3 gets the power too: 27x⁶.
 
 ## Questions
 
 ```yaml
-- question: "Which expression is equivalent to x⁴ · x³?"
+- question: "Which one is the same as x⁴ · x³?"
   type: multiple-choice
-  options: ["x⁷", "x¹²", "x⁴³", "2x⁷"]
-  answer: 0
-  explanation: "By the product rule, when multiplying like bases you add the exponents: x⁴ · x³ = x^(4+3) = x⁷. A common error is multiplying exponents (giving x¹²), which is what you do for the power rule (x⁴)³ — not for multiplication of separate factors."
+  options: ["x¹²", "x⁴³", "x⁷", "2x⁷"]
+  answer: 2
+  explanation: "Four factors and three more are seven. The power x¹² is (x⁴)³. Nothing is doubled, so no 2 appears in front."
 
-- question: "According to the power rule, (x³)⁴ = x⁷."
+- question: "(x³)⁴ is the same as x⁷."
   type: true-false
   answer: false
-  explanation: "The power rule says (x^a)^b = x^(a·b), so (x³)⁴ = x^(3·4) = x¹². The answer x⁷ comes from incorrectly adding the exponents (3 + 4), which is what you do for the product rule, not the power rule. Mixing up these two operations is the most common error."
+  explanation: "Four rows of three factors are 12 factors: x¹². The power x⁷ is x³ · x⁴."
 
-- question: "A student claims that x³ · y² = xy⁵. What mistake did they make?"
+- question: "Somebody writes x³ · y² = xy⁵. What went wrong?"
   type: short-answer
-  answer: "They applied the product rule to different bases. The product rule (add exponents) only works when multiplying powers with the same base. Since x and y are different bases, x³ · y² cannot be simplified further."
-  explanation: "The product rule requires identical bases: x^a · x^b = x^(a+b). Multiplying x³ · y² leaves bases x and y separate — you cannot combine their exponents. The expression is already in its simplest form."
+  answer: "The exponents of two different letters were added, and that needs the same base. x³ · y² stays as it is."
+  explanation: "Test it with x = 2 and y = 1. Then x³ · y² is 8, but xy⁵ is 2."
 ```
 
 ## Explainer
 
-The exponent rules are not arbitrary shortcuts — they all follow directly from what an exponent means: repeated multiplication. Understanding where each rule comes from lets you reconstruct it even if you forget it.
+An exponent tells you how many equal factors stand in a row. So x³ means x · x · x. You do not have to learn three rules by heart. You can find each one again by writing out the factors.
 
-**Product rule** (x^a · x^b = x^(a+b)): Write it out. x³ · x² = (x·x·x)(x·x) = x·x·x·x·x = x⁵. You have 3 factors plus 2 factors — a total of 5 factors. That is why you *add* exponents when multiplying same-base powers. The crucial constraint is that the bases must be identical; x³ · y² has different bases, so there is nothing to combine.
+Start with times.
+x³ · x² = (x · x · x) · (x · x).
+Count them: there are 5 factors. So you add the exponents. This works when the base, the thing being repeated, is the same.
 
-**Power rule** ((x^a)^b = x^(a·b)): This asks you to raise a power to another power. (x³)² = x³ · x³ = x^(3+3) = x⁶. You are adding 3 twice, which is the same as 3 × 2 = 6. More generally, you add the base exponent *b* times, which means multiplying. So (x^a)^b = x^(a·b). Notice the operation changes: product rule → add exponents; power rule → multiply exponents. Swapping these two is the most common mistake.
+Now take a power of a power.
+(x³)² = x³ · x³.
+These are two rows of 3, which makes 6 factors. So you multiply the exponents.
 
-**Quotient rule** (x^a / x^b = x^(a−b)): Dividing cancels common factors. x⁵/x² = (x·x·x·x·x)/(x·x) — two x's in the denominator cancel two from the numerator, leaving x³ = x^(5−2). When you divide same-base powers, you subtract the exponents.
+Then comes divided by. In x⁵ / x², two pairs of x cancel, and 3 factors are left. So you subtract the exponents. Here x must not be 0, because you cannot divide by 0.
 
-A practical strategy: if you ever forget which operation applies (add vs. multiply), expand a small example with numbers and count the factors. x² · x³ — write it out, count 5 x's — confirm you should add. (x²)³ — write x² three times and count 6 x's — confirm you should multiply. The definitions never lie.
+A number in front gets the power too.
+(2x³)² = 2x³ · 2x³ = 4x⁶.
+
+Here is a full example with all of this:
+(2x²)³ · x⁴ / x³.
+
+First do the power. The number gives 2 · 2 · 2 = 8. The letter gives three rows of 2, so x⁶. You now have 8x⁶.
+Then do the times: x⁶ · x⁴ = x¹⁰.
+Then do the divided by: x¹⁰ / x³ = x⁷.
+The result is 8x⁷.
+
+Check it with x = 2. First, (2 · 4)³ = 512. Next, 512 · 16 = 8,192. Then 8,192 / 8 = 1,024. Your result gives 8 · 2⁷ = 8 · 128 = 1,024. Both agree.
+
+Sometimes no rule fits. In x³ · y² the bases differ, so you leave it as it is. Only when the exponents are equal can you pair up the bases: 3² · 5² = (3 · 5)² = 15². In x³ + x² the powers are added, not multiplied. The same holds for minus. There you have no single row of factors to count, so leave the exponents alone.

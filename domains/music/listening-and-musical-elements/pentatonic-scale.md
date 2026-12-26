@@ -21,52 +21,72 @@ status: draft
 # The Pentatonic Scale
 
 ## Core Idea
-The pentatonic scale uses only five notes instead of the seven in a major or minor scale. It sounds naturally pleasant and is found in music from almost every culture on Earth, from Chinese traditional music to Celtic folk to blues. Because any combination of pentatonic notes sounds good together, it is an ideal starting point for improvisation and composition.
+A pentatonic scale has five different notes, and “penta” is Greek for five. A well-known one is “C D E G A.” You find such scales in many places, such as China, Japan, Java and Bali, Ethiopia, the Andes, Scotland, blues and pop. They are not all the same. In “C D E G A” no two notes lie a half step apart, so few of them rub against each other.
 
 ## How It's Best Learned
-Play the five notes of the C major pentatonic scale (C, D, E, G, A) on a keyboard or xylophone. Improvise melodies using only these notes and notice how everything seems to fit. Listen to pentatonic music from different cultures and identify the shared scale sound.
+1. Write the 12 half steps in a row of boxes, from C to the next C.
+2. Step 2, 2, 3, 2, 3 boxes and color where you land: “C D E G A C.”
+3. For the minor kind, step 3, 2, 2, 3, 2 from A: “A C D E G A.”
+4. Compare the two. They have the same five notes and another home.
+5. Write eight notes from “C D E G A” and end on C.
+6. Sing them on “la,” or play only the black keys of a piano, which form a pentatonic scale, too.
+7. Put an F or a B into your tune and listen to what changes.
+
+This works on paper, and an instrument is an extra. You can do it alone or with any partner. Keep the volume low enough to talk over.
 
 ## Common Misconceptions
-- Thinking the pentatonic scale is primitive or simple; it is a sophisticated system used by musicians at every level.
-- Believing pentatonic melodies all sound the same; the five notes can produce an enormous variety of melodies.
-- Assuming the pentatonic scale only exists in non-Western music; it appears frequently in Western pop, rock, and folk.
+- “There is only one pentatonic scale.” There are many. Some have half steps, and the slendro of Java and Bali has five nearly even steps that no piano has.
+- “It is only for beginners.” Players of the koto, the electric guitar and the symphony orchestra use such scales.
+- You may think “It is not used in Europe or America.” Many Scottish and Irish tunes, blues and pop songs use it.
+- “Every mix of the five sounds good.” There are few harsh sounds, but whether it pleases you is for you to say.
+- “Five notes give few tunes.” Eight notes in a row chosen from five give 390,625 rows.
 
 ## Questions
 
 ```yaml
-- question: "How many notes does a pentatonic scale contain?"
+- question: "C D E G A are steps of 2, 2, 3 and 2 half steps. How many are missing to the next C?"
   type: multiple-choice
-  options: ["3 notes", "5 notes", "7 notes", "12 notes"]
-  answer: 1
-  explanation: "'Penta' means five, so a pentatonic scale has five notes. This is different from the major/minor scales, which have seven notes."
+  options: ["1", "2", "3", "5"]
+  answer: 2
+  explanation: "2 + 2 + 3 + 2 is 9, and an octave has 12 half steps. So 3 are left."
 
-- question: "The pentatonic scale is only used in non-Western music traditions."
+- question: "C major pentatonic and A minor pentatonic have the same five notes."
   type: true-false
-  answer: false
-  explanation: "Pentatonic scales appear in music from many cultures, including Western classical composers who deliberately use them for special color or effect."
+  answer: true
+  explanation: "C D E G A and A C D E G hold the same letters. What differs is the home note."
 
-- question: "What is a key advantage of pentatonic scales from a melodic perspective?"
+- question: "Which note does NOT belong to C major pentatonic?"
   type: multiple-choice
-  options: ["They are harder to play than major scales", "Any combination of notes from the scale sounds good together; there are fewer clashing combinations", "They are only used for slow music", "They require more music theory knowledge"]
+  options: ["D", "F", "G", "A"]
   answer: 1
-  explanation: "Because pentatonic scales omit certain notes, the intervals between available notes are all relatively consonant, making it hard to create dissonance."
+  explanation: "The scale is C D E G A. F and B are left out."
 
 - question: "Every culture that uses pentatonic scales uses the same pentatonic scale."
   type: true-false
   answer: false
-  explanation: "Different musical traditions use different types of pentatonic scales with different interval patterns."
+  explanation: "There are many. The Japanese in scale has half steps, and the slendro of Java and Bali has five nearly even steps."
 
-- question: "Play or sing a pentatonic scale (C-D-E-G-A, for example) and compose a short 8-note melody using only those five notes. Describe what you notice about how the notes fit together."
+- question: "Build the major pentatonic scale on G. Write how you counted."
   type: short-answer
-  answer: "Example: Playing C-D-E-G-A-G-E-D as a melody, the notes fit together smoothly without any jarring or clashing sounds. Even random combinations of these five notes tend to sound reasonably good. The lack of certain intervals (like semitones between these specific notes) means fewer harsh combinations."
-  explanation: "A good answer recognizes that the pentatonic scale has a forgiving quality—combinations tend to sound good—and notices the specific intervals that make this true."
+  answer: "G A B D E, and then G again. From G, 2 half steps to A, 2 to B, 3 to D, 2 to E and 3 to G."
+  explanation: "The steps 2 2 3 2 3 add up to 12, so you must land on G again."
 
 ```
 
 ## Explainer
 
-A **pentatonic scale** is a scale containing exactly five notes (penta = five). Unlike the major and minor scales, which have seven notes, pentatonic scales omit two notes, creating a different interval pattern. One common pentatonic scale uses the notes C-D-E-G-A (the black keys on a piano starting from F-sharp). Different cultures use different pentatonic scales with different interval patterns.
+A pentatonic scale has five notes within an octave. “Penta” is the Greek word for five.
 
-One remarkable feature of pentatonic scales is their **forgiving quality**. Because certain intervals are omitted, almost any combination of the five available notes sounds reasonably good together. There are no severely clashing or dissonant combinations. This makes pentatonic scales excellent for beginners learning to compose or improvise—you can play notes fairly freely and still create something that sounds musical. Many simple folk melodies around the world are pentatonic, partly because this forgiving quality makes them naturally singable and pleasant.
+Here is one example. You build the scale from C. Go 2 half steps to D, 2 more to E and 3 to G. Then go 2 to A and 3 back to C. Add them up: 2 + 2 + 3 + 2 + 3 = 12, one full octave. The scale is “C D E G A,” all white keys on a piano.
 
-Pentatonic scales appear in musical traditions worldwide: East Asian music, African music, Native American music, and others. Even Western classical composers sometimes use pentatonic scales deliberately when they want a particular color or feel—often suggesting something exotic, ancient, or simple and pure. Learning to play pentatonic scales and compose simple melodies using them is an excellent way to develop ear training and basic composition skills without the pressure of having to navigate more complex harmonic relationships.
+The black keys give the same pattern. “F♯ G♯ A♯ C♯ D♯” has the steps 2 2 3 2 3, with other notes.
+
+Now start on A. Go 3 half steps to C, 2 to D, 2 to E, 3 to G and 2 back to A. This is A minor pentatonic. It has the same notes as C major pentatonic, with another home. Sing until the tune comes to rest on C, and then on A.
+
+Why are there few harsh sounds? No two of these notes are a half step apart. F and B, which would bring half steps, are left out.
+
+Not all five-note scales are like that. The Japanese in scale has half steps. The slendro of Java and Bali is tuned in five nearly even steps, a little differently in each gamelan, the group of instruments that plays it.
+
+In China the five notes have names: gong, shang, jue, zhi and yu. Chopin wrote an étude, a study piece, whose right hand plays almost only black keys. The hymn “Amazing Grace” is pentatonic.
+
+Each music has its own rhythms, instruments and rules. The number five does not make them alike. What pleases you is a matter of taste.

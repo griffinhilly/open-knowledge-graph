@@ -1,0 +1,206 @@
+{
+ "title": "Linear functions",
+ "intro": "You are learning about rules where equal steps in always give equal steps out.",
+ "errors": {
+  "thinks-growing-means-linear": {
+   "means": "A growing list is not always linear.",
+   "next": "Subtract neighbors and divide by the step of x."
+  },
+  "ignores-the-steps-of-x": {
+   "means": "You compared outputs without looking at the inputs.",
+   "next": "Divide the change of y by the change of x."
+  },
+  "ignores-the-story": {
+   "means": "You took numbers that the story does not allow.",
+   "next": "Ask what the input counts or measures."
+  },
+  "mixes-input-and-output": {
+   "means": "You took the output for the input.",
+   "next": "Say “f of 3 is 7”: 3 goes in and 7 comes out."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "mixes-up-zero-and-no-slope": {
+   "means": "A level line has slope 0, and an upright line has none.",
+   "next": "Ask which is 0, the rise or the run."
+  },
+  "mixes-up-plus-and-times": {
+   "means": "Doubling is not a steady step, which adds the same number each time.",
+   "next": "Subtract neighbors."
+  },
+  "thinks-it-must-start-at-zero": {
+   "means": "A line does not have to begin at 0.",
+   "next": "Look only at the steps."
+  },
+  "thinks-functions-are-straight": {
+   "means": "A straight line is no function when it is upright.",
+   "next": "Hold an upright pencil to the graph."
+  },
+  "thinks-outputs-may-not-repeat": {
+   "means": "One input has one output here.",
+   "next": "Work out f(2) and count the results."
+  },
+  "takes-any-number-for-the-slope": {
+   "means": "A number is the slope only if it is multiplied by x.",
+   "next": "Work out f(1), f(2) and f(3)."
+  },
+  "thinks-the-rate-is-everything": {
+   "means": "The rate tells the change, not the amount.",
+   "next": "Ask what there is at 0."
+  },
+  "ignores-the-steady-rate": {
+   "means": "A steady rate is the same in every minute.",
+   "next": "Read the first sentence again."
+  },
+  "takes-the-start-for-the-rate": {
+   "means": "You mixed up the start amount and the change.",
+   "next": "Work out the output for 0."
+  },
+  "limits-without-reason": {
+   "means": "Only a story or a zero below a line limits the inputs.",
+   "next": "Try 0.5 or −2 and see whether anything goes wrong."
+  },
+  "forgets-the-level-case": {
+   "means": "A level line never leaves its height.",
+   "next": "Work out three outputs."
+  },
+  "adds-the-start-again": {
+   "means": "The start is already in the old output.",
+   "next": "Work out two outputs and subtract."
+  },
+  "thinks-it-starts-at-zero": {
+   "means": "The output doubles with the input only when b is 0.",
+   "next": "Work out both outputs."
+  },
+  "mixes-domain-and-range": {
+   "means": "The domain goes in, and the range comes out.",
+   "next": "Write “in” and “out” over the numbers."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "forgets-the-start": {
+   "means": "You left out the number at the start.",
+   "next": "Put 0 in first. What comes out?"
+  }
+ },
+ "tasks": {
+  "work-out-f": {
+   "title": "Work out f",
+   "about": "This checks that you can find the output for an input."
+  },
+  "from-table-to-rule": {
+   "title": "From table to rule",
+   "about": "This checks that you can find the rule of a linear table."
+  },
+  "steady-or-not": {
+   "title": "Steady or not?",
+   "about": "This checks that you can read and judge linear functions."
+  },
+  "a-story-with-limits": {
+   "title": "A story with limits",
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "Your story: {s}.",
+   "say": "1. Say what goes in and what comes out, with units.\n2. Make a table for the inputs {i}.\nCheck: {o}.\n3. Write the rule.\nCheck: {f}.\n4. Find f({k}) and say what it means.\nCheck: {v}.\n5. Which inputs make sense here?\nCheck: {d}.\n6. Draw it. Join the points or not, and say why.\n7. Write the same rule without a story. Which inputs may go in now?",
+   "watch": [
+    {
+     "see": "If your rule gives the wrong output for 0:",
+     "means": "The start and the rate may have changed places.",
+     "next": "Ask what there is before anything happens."
+    },
+    {
+     "see": "If your domain is “all numbers”:",
+     "means": "You forgot the story.",
+     "next": "Try −3 and 1.5 and ask whether they mean anything here."
+    },
+    {
+     "see": "If you joined points although only whole things count:",
+     "means": "The line shows inputs that do not exist.",
+     "next": "Leave single points, or say that the line only guides the eye."
+    },
+    {
+     "see": "If all your steps fit:",
+     "means": "The rule and the story are two different things for you now.",
+     "next": "Change the story so that part numbers make sense."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lifu.i1": "What does f(3) = 11 say? Tap one. Then tap the check mark.",
+  "lifu.i1.why": "Input across, output up.",
+  "lifu.i2": "For which x is f(x) = 19? Tap one. Then tap the check mark.",
+  "lifu.i2.why": "4x − 1 = 19, so 4x = 20.",
+  "lifu.i3": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i3.why": "Growing alone would not be enough. The steps are equal.",
+  "lifu.i4": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i4.why": "Doubling is another kind of growth.",
+  "lifu.i5": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i5.why": "x goes on by 1, 2, 3 and y by 2, 4, 6.",
+  "lifu.i6": "Is it linear? Tap one. Then tap the check mark.",
+  "lifu.i6.why": "Equal steps of y for unequal steps of x: the rate changes.",
+  "lifu.i7": "Is it a linear function? Tap one. Then tap the check mark.",
+  "lifu.i7.why": "f(x) = 0x + 6. Its graph is a level line.",
+  "lifu.i8": "Is y a linear function of x here? Tap one. Then tap the check mark.",
+  "lifu.i8.why": "An upright line is no function at all.",
+  "lifu.i9": "Why is it not linear? Tap one. Then tap the check mark.",
+  "lifu.i9.why": "f(0), f(1), f(2), f(3) are 1, 2, 5, 10.",
+  "lifu.i10": "Does it have a steady rate? Tap one. Then tap the check mark.",
+  "lifu.i10.why": "2x + 6 − x = x + 6.",
+  "lifu.i11": "Does it have a steady rate? Tap one. Then tap the check mark.",
+  "lifu.i11.why": "f(1) = 5, f(2) = 2.5, f(5) = 1: the steps are not equal.",
+  "lifu.i12": "What do you know? Tap one. Then tap the check mark.",
+  "lifu.i12.why": "f(x) = 3x + 1 and g(x) = 3x + 50 have one rate and different starts.",
+  "lifu.i13": "What else do you need? Tap one. Then tap the check mark.",
+  "lifu.i13.why": "It has 40 gallons more than at the start.",
+  "lifu.i14": "What is its rate? Tap one. Then tap the check mark.",
+  "lifu.i14.why": "(21 − 9) / (5 − 2).",
+  "lifu.i15": "What is f(0)? Tap one. Then tap the check mark.",
+  "lifu.i15.why": "Two steps of 4 back from 9.",
+  "lifu.i16": "What does f(0) = 30 say? Tap one. Then tap the check mark.",
+  "lifu.i16.why": "The input 0 is the start.",
+  "lifu.i17": "Which inputs make sense? Tap one. Then tap the check mark.",
+  "lifu.i17.why": "After 15 minutes nothing is left, and time before the start does not count.",
+  "lifu.i18": "How many tickets can you buy at most? Tap one. Then tap the check mark.",
+  "lifu.i18.why": "3 · 5 + 10 = 25, so 5 tickets cost exactly 25 dollars.",
+  "lifu.i19": "Which cost can come out? Tap one. Then tap the check mark.",
+  "lifu.i19.why": "3 · 4 + 10. 20 dollars would need 10/3 tickets.",
+  "lifu.i20": "What is the domain? Tap one. Then tap the check mark.",
+  "lifu.i20.why": "You can put in any number.",
+  "lifu.i21": "What is the range? Tap one. Then tap the check mark.",
+  "lifu.i21.why": "The line falls without end to the right and rises without end to the left. f(−10) is 31.",
+  "lifu.i22": "What is the range? Tap one. Then tap the check mark.",
+  "lifu.i22.why": "Every input gives 5.",
+  "lifu.i23": "You make x greater by 4. What happens to the output? Tap one. Then tap the check mark.",
+  "lifu.i23.why": "Each 1 of x brings 2. The 3 was there before.",
+  "lifu.i24": "You double x from 5 to 10. What happens to the output? Tap one. Then tap the check mark.",
+  "lifu.i24.why": "Only a line through (0, 0) doubles with x.",
+  "lifu.i25": "For which x are both equal? Tap one. Then tap the check mark.",
+  "lifu.i25.why": "14 and 14.",
+  "lifu.i26": "What does d(2.5) mean here? Tap one. Then tap the check mark.",
+  "lifu.i26.why": "Time may be a part of an hour: 150 miles.",
+  "lifu.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i27.why": "−2 · (−3) = +6, so it is 13.",
+  "lifu.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i28.why": "6 is the output at 1. At 0 it is 3: f(x) = 3x + 3.",
+  "lifu.i29": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i29.why": "It falls by 3 for 2 of x: rate −1.5.",
+  "lifu.i30": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "lifu.i30.why": "5 = 0.5x gives 10, and 0.5 · 10 + 4 = 9."
+ }
+}

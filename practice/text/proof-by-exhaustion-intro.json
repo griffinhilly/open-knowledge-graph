@@ -1,0 +1,206 @@
+{
+ "title": "Proof by cases",
+ "intro": "You are learning to prove a claim case by case, with no case left out. That can settle endlessly many numbers in a few lines.",
+ "errors": {
+  "taken-for-complete": {
+   "means": "It sounds complete, but the borders may not have been checked.",
+   "next": "Look for 0, 1, negative numbers and equal numbers."
+  },
+  "taken-for-overlap": {
+   "means": "Two cases that sound alike can seem to share something.",
+   "next": "Name one thing that lies in both. If you find none, they do not overlap."
+  },
+  "taken-for-gap": {
+   "means": "A short list can look as if a case is missing.",
+   "next": "Name the missing thing. If you find none, nothing is missing."
+  },
+  "miscounts-the-cases": {
+   "means": "You may have left out an end, or counted a case twice.",
+   "next": "Write the cases down in order."
+  },
+  "misses-the-gap": {
+   "means": "The borders of the cases may not have been checked.",
+   "next": "Try each choice. Does it fit one of the cases already?"
+  },
+  "slip-in-the-case": {
+   "means": "One part of a sum can get lost along the way.",
+   "next": "Put in a number, such as k = 1, and compare."
+  },
+  "examples-for-cases": {
+   "means": "Examples that all fit can look like all the cases.",
+   "next": "Ask which numbers nobody has looked at."
+  }
+ },
+ "tasks": {
+  "is-the-list-complete": {
+   "title": "Is the list complete?",
+   "about": "This checks that you can find gaps and overlaps in a list of cases."
+  },
+  "cases-and-gaps": {
+   "title": "Cases and gaps",
+   "about": "This checks that you can count cases and tell a full check from examples."
+  },
+  "ten-digits": {
+   "title": "Ten last digits",
+   "materials": "paper and pencil",
+   "setup": "The claim, for all whole numbers from 0 up, is that\n{c}.",
+   "say": "1. Try three large numbers. Do they fit?\n2. Why are ten cases enough for endlessly many numbers? A hint: {h}.\n3. Make a table with ten rows, for last digits 0 to 9. Fill it in. Compare:\n{x}\n4. Write the proof in three sentences: why only last digits count, that there are ten, what the table shows.\n5. Name a large number that cannot be the result.",
+   "watch": [
+    {
+     "see": "If your table has nine rows:",
+     "means": "A digit is missing, and it is often the 0.",
+     "next": "Write 0 to 9 down the edge first."
+    },
+    {
+     "see": "If you carry the tens along:",
+     "means": "You may, but they change nothing in the last digit.",
+     "next": "Keep only the last digit after each step."
+    },
+    {
+     "see": "If one row differs:",
+     "means": "The slip is in that row.",
+     "next": "Multiply once more and take only the last digit."
+    },
+    {
+     "see": "If you think ten numbers are only examples:",
+     "means": "That is a good question.",
+     "next": "Say aloud why every number ends in one of these ten digits."
+    }
+   ]
+  },
+  "even-or-odd": {
+   "title": "Kind by kind",
+   "materials": "paper and pencil",
+   "setup": "The claim, for all whole numbers n, is that\n{c}.",
+   "say": "1. The kinds are:\n{k}\n2. Why does every whole number have one of these forms?\n3. Treat each kind on its own until you can read off the claim. Compare:\n{x}\n4. Test each line with a number, such as k = 2.\n5. Now leave one kind out on purpose. Name a number for which nothing is proved.",
+   "watch": [
+    {
+     "see": "If you multiply out and lose the middle part:",
+     "means": "(2k + 1) × (2k + 1) has four parts.",
+     "next": "Draw a square and cut its sides into 2k and 1."
+    },
+    {
+     "see": "If one kind is easy and you stop there:",
+     "means": "The other numbers are still open.",
+     "next": "Write the kinds as headings before you begin."
+    },
+    {
+     "see": "If your last line looks different:",
+     "means": "It can be right all the same.",
+     "next": "Put k = 2 into both forms and compare."
+    },
+    {
+     "see": "If you ask why not just try numbers:",
+     "means": "Trying shows what to expect, but it does not prove it.",
+     "next": "Ask which kind your number belongs to, and do the steps for that whole kind."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "g1.r1": "0 is even too, and nothing is both.",
+  "g1.r2": "0 itself is neither.",
+  "g1.r3": "1 is not prime, and it cannot be split either.",
+  "g1.r4": "The leftover is 0, 1 or 2, and only one of them.",
+  "g1.r5": "6 is divisible by 2 and by 3. For a proof that does no harm.",
+  "g1.r6": "1, 7 and 11 are in none of the three.",
+  "g1.r7": "9 has one digit, and from 10 on there are two.",
+  "g1.r8": "100 has three digits.",
+  "g1.r9": "10 is in both. Nothing is left out.",
+  "g1.r10": "What about 10 itself?",
+  "g1.r11": "10 belongs to the second case, and only there.",
+  "g1.r12": "A thing and its “not” always cover all, each once.",
+  "g1.r13": "A number can end in 9 too.",
+  "g1.r14": "5 is in both lists.",
+  "g1.r15": "Other leftovers are not possible.",
+  "g1.r16": "1, 5, 9 are of the first kind, 3, 7, 11 of the second.",
+  "g1.r17": "2, 10 and 14 are in neither case.",
+  "g1.r18": "They end in 0 or in 5, never in both.",
+  "g1.r19": "Three coins cannot show two of each, and one side always has two or more.",
+  "g1.r20": "Two of each is possible.",
+  "g1.r21": "5 lies in the first two cases. What is in neither of them is divisible by 6.",
+  "g1.r22": "The numbers from 51 to 99 lie in both.",
+  "g1.r23": "A triangle with three equal sides is in neither case.",
+  "g1.r24": "A size is below 90°, just that, or above.",
+  "g1.r25": "Any triangle has a right angle or none. Those with equal sides are named a second time.",
+  "g1.r26": "One of these three always holds, and only one.",
+  "g1.r27": "They can be equal.",
+  "g1.r28": "Equal numbers lie in both cases. That is allowed.",
+  "g1.r29": "One can be even and the other odd.",
+  "g1.r30": "These are all the ways, and each pair fits only one.",
+  "g1.r31": "3 and 4 lie in both cases, but no pair is left out.",
+  "g1.r32": "More than two is not possible, and the counts shut each other out.",
+  "g1.r33": "Two heads and a tail are possible.",
+  "g1.r34": "Two heads and a tail lie in both cases. Three heads and three tails are covered too.",
+  "g1.r35": "Three is odd, so there is no draw.",
+  "g1.r36": "There can be as many of the one as of the other.",
+  "g1.r37": "Friday is named twice. No day is missing.",
+  "g1.r38": "February has 28 or 29.",
+  "g1.r39": "A draw lies in both cases.",
+  "g1.r40": "There is no fourth way, and no two of them go together.",
+  "g1": "Somebody wants to prove something and lists the cases. What about the list? Tap one. Then tap the check mark.",
+  "g1.c": "complete, and each thing is in one case only",
+  "g1.o": "complete, but something is in two cases",
+  "g1.m": "not complete: something is missing",
+  "g2.i1": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i1.why": "2, 3, 5 and 7. The number 1 is not prime.",
+  "g2.i2": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i2.why": "0, 1, 2 and so on up to 9 are ten digits.",
+  "g2.i3": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i3.why": "25 - 15 = 10, and one more, for both ends count.",
+  "g2.i4": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i4.why": "Two ways for each throw: 2 × 2 × 2.",
+  "g2.i5": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i5.why": "AB, AC, AD, AE, BC, BD, BE, CD, CE, DE. The pair BA is the same as AB.",
+  "g2.i6": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i6.why": "Four for the first place, then three, two and one: 4 × 3 × 2 × 1.",
+  "g2.i7": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i7.why": "From 2 up to 12. A sum of 1 is not possible.",
+  "g2.i8": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i8.why": "16, 25, 36, 49, 64 and 81.",
+  "g2.i9": "How many cases have to be checked, one by one? Tap one. Then tap the check mark.",
+  "g2.i9.why": "Each letter is in or out: 2 × 2 × 2, with the empty set.",
+  "g2.i10": "How many kinds are needed? Tap one. Then tap the check mark.",
+  "g2.i10.why": "The leftover is 0, 1, 2, 3 or 4. Each kind holds endlessly many numbers.",
+  "g2.i11": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i11.why": "9 has one digit, and 11 is larger than 10. The number 10 falls through.",
+  "g2.i12": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i12.why": "A right angle is one way of crossing, and parallel lines never meet.",
+  "g2.i13": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i13.why": "2 and 4 are both even, but the second shows more. Only equal dice fall through.",
+  "g2.i14": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i14.why": "0 is neither larger nor smaller than 0.",
+  "g2.i15": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i15.why": "A figure can have one right angle or two, but not just three. Squares lie in the first case.",
+  "g2.i16": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i16.why": "A leftover is smaller than 6. So 0 to 5 are all there are.",
+  "g2.i17": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i17.why": "No goals at all is a draw.",
+  "g2.i18": "What is missing? Tap one. Then tap the check mark.",
+  "g2.i18.why": "“Not nobody” is not yet “everybody.”",
+  "g2.i19": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i19.why": "2k times 2k: both twos and both k count. With k = 3: 6 × 6 = 36 = 4 × 9.",
+  "g2.i20": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i20.why": "2k + 2 is twice k + 1. With k = 3: 7 + 1 = 8 = 2 × 4.",
+  "g2.i21": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i21.why": "3k + 1 + 2 = 3k + 3. With k = 2: 7 + 2 = 9 = 3 × 3.",
+  "g2.i22": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i22.why": "2 × 2 = 4, and 4 is one more than 3. A test: 5 × 5 = 25 = 24 + 1.",
+  "g2.i23": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i23.why": "After an odd number comes an even one, and an even factor makes the product even.",
+  "g2.i24": "What has to stand there? Tap one. Then tap the check mark.",
+  "g2.i24.why": "7 × 7 = 49, and only the last digits decide about the last digit.",
+  "g2.i25": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i25.why": "4, 6, 8 and so on up to 20 are nine numbers, and that is all the claim speaks of.",
+  "g2.i26": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i26.why": "The claim speaks of endlessly many numbers. Nine of them are examples.",
+  "g2.i27": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i27.why": "Each whole number has one of the two forms, 0 and 1 too.",
+  "g2.i28": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i28.why": "5 = 3 × 1 + 2 has neither form. The case 3k + 2 is missing.",
+  "g2.i29": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i29.why": "The claim is true, but three tries do not show it. A proof needs cases: 0, 1, 2 or 3 of the three are even.",
+  "g2.i30": "Is this a proof? Tap one. Then tap the check mark.",
+  "g2.i30.why": "The 1st and the 29th fall on the same day of the week. Among these lengths, only 29 days ends on the 29th."
+ }
+}

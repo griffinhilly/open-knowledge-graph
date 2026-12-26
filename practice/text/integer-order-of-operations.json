@@ -1,0 +1,152 @@
+{
+  "title": "Order of operations with negative numbers",
+  "intro": "You are learning which step comes first when there are minus signs, and how to keep each sign.",
+  "errors": {
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "skips-the-parentheses": {
+      "means": "You worked from left to right, but parentheses come first.",
+      "next": "Find the part in parentheses and work it out first."
+    },
+    "overlooks-the-zero": {
+      "means": "Anything times zero is zero, whatever its sign.",
+      "next": "Look for a zero before you decide on a sign."
+    },
+    "puts-them-where-nothing-changes": {
+      "means": "Parentheses there leave the order as it was.",
+      "next": "Work out your line with and without them."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "claims-too-much": {
+      "means": "Your choice says never or always, but one case breaks it.",
+      "next": "Try small numbers, zero too."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    }
+  },
+  "tasks": {
+    "which-part-first": {
+      "title": "Which part first?",
+      "about": "This checks that you can work out a line with negative numbers in the right order."
+    },
+    "is-the-minus-inside": {
+      "title": "Is the minus inside?",
+      "about": "This checks that you tell −3² from (−3)²."
+    },
+    "signs-in-the-right-order": {
+      "title": "Signs and steps",
+      "about": "This checks that you can name the next step and find slips."
+    },
+    "four-targets": {
+      "title": "Four targets",
+      "materials": "paper, a pencil",
+      "setup": "Your numbers, always in this order:\n{n}\nYou may put +, × and parentheses between them.",
+      "say": "1. Make each of these:\n{g}.\n2. Write each line by itself. Work it out below, one step per line.\n3. Compare with one way to do it:\n{a}\n4. Now write {c}. Read both aloud so that a listener hears the difference.\n5. Work them out.\nCheck: {d}.\n6. Write a rule: when does the minus belong to the square?",
+      "watch": [
+        {
+          "see": "If you get the same result for {c}:",
+          "means": "The minus was squared both times.",
+          "next": "Write out the factors of each one."
+        },
+        {
+          "see": "If a target seems impossible:",
+          "means": "The parentheses may be missing or in another place.",
+          "next": "Try them in each place and work it out."
+        },
+        {
+          "see": "If you put several steps on one line:",
+          "means": "Signs easily get lost there.",
+          "next": "Do one step, then copy the rest."
+        },
+        {
+          "see": "If you found another line with the same result:",
+          "means": "That counts too.",
+          "next": "Check it step by step."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "iord.i1": "What is it? Tap one. Then tap the check mark.",
+    "iord.i1.why": "Only the 4 is squared. The minus waits: −(4 × 4).",
+    "iord.i2": "What is the value of this one? Tap one. Then tap the check mark.",
+    "iord.i2.why": "The minus is inside: (−4) × (−4).",
+    "iord.i3": "What comes out? Tap one. Then tap the check mark.",
+    "iord.i3.why": "First the square: 10 − 9.",
+    "iord.i4": "What is the result? Tap one. Then tap the check mark.",
+    "iord.i4.why": "First 5 × (−2) = −10. Then −3 + (−10) = −13.",
+    "iord.i5": "What is 9 minus all of that? Tap one. Then tap the check mark.",
+    "iord.i5.why": "−2 + 6 = 4, and 9 − 4 = 5.",
+    "iord.i6": "What do you get here? Tap one. Then tap the check mark.",
+    "iord.i6.why": "× and ÷ go from left to right: −4 × 2.",
+    "iord.i7": "What is it, step by step? Tap one. Then tap the check mark.",
+    "iord.i7.why": "+ and − go from left to right: −3 + 2.",
+    "iord.i8": "What is the value? Tap one. Then tap the check mark.",
+    "iord.i8.why": "First (−3)² = 9. Then −2 × 9 = −18.",
+    "iord.i9": "Which part comes first? Tap one. Then tap the check mark.",
+    "iord.i9.why": "× comes before +, wherever it stands.",
+    "iord.i10": "Where do you begin? Tap one. Then tap the check mark.",
+    "iord.i10.why": "The part in parentheses comes first.",
+    "iord.i11": "Which step comes last? Tap one. Then tap the check mark.",
+    "iord.i11.why": "First −6 and −2. Their sum comes at the end: −8.",
+    "iord.i12": "What is it with these parentheses? Tap one. Then tap the check mark.",
+    "iord.i12.why": "−4 ÷ (−2) = 2.",
+    "iord.i13": "What is it without parentheses around the start? Tap one. Then tap the check mark.",
+    "iord.i13.why": "10 ÷ (−2) = −5, and 6 − (−5) = 11.",
+    "iord.i14": "What is the sum? Tap one. Then tap the check mark.",
+    "iord.i14.why": "The first is −1, the second is 1.",
+    "iord.i15": "What is left of it? Tap one. Then tap the check mark.",
+    "iord.i15.why": "5 × 0 = 0, and −5 − 0 = −5.",
+    "iord.i16": "What is the value of the whole line? Tap one. Then tap the check mark.",
+    "iord.i16.why": "(−3)² = 9, then 2 × 9 = 18, then 5 − 18 = −13.",
+    "iord.i17": "Where must parentheses go to make this true? Tap one. Then tap the check mark.",
+    "iord.i17.why": "4 × 3 = 12. Without them it is −2 + 18 = 16.",
+    "iord.i18": "How do you write it so that it is 25? Tap one. Then tap the check mark.",
+    "iord.i18.why": "The minus must be inside the parentheses that are squared: (−5) × (−5) = 25.",
+    "iord.i19": "Which line fits? Tap one. Then tap the check mark.",
+    "iord.i19.why": "The fall is 3 × 4 = 12, so −2 − 12 = −14.",
+    "iord.i20": "Which line shows this game? Tap one. Then tap the check mark.",
+    "iord.i20.why": "4 × (−3) = −12, and 10 + (−12) = −2.",
+    "iord.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "iord.i21.why": "× comes first: 6 − 18 = −12.",
+    "iord.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "iord.i22.why": "−6² is −36, and −36 ÷ 4 = −9.",
+    "iord.i23": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "iord.i23.why": "Taking away −5 is adding 5: 4 + 5 = 9.",
+    "iord.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "iord.i24.why": "÷ stands further left, so it comes first.",
+    "iord.i25": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "iord.i25.why": "(−2)² = 4 is taken away: 2 − 4 = −2.",
+    "iord.i26": "Which number breaks the claim? Tap one. Then tap the check mark.",
+    "iord.i26.why": "For 0 both are 0. For 1 they are −1 and 1, for −2 they are −4 and 4.",
+    "iord.i27": "What is −a² for this number? Tap one. Then tap the check mark.",
+    "iord.i27.why": "a² = 9, and the minus in front turns it: −9.",
+    "iord.i28": "Why is this number negative? Tap one. Then tap the check mark.",
+    "iord.i28.why": "It means −(7 × 7).",
+    "iord.i29": "What is it in the end? Tap one. Then tap the check mark.",
+    "iord.i29.why": "First both divisions: −4 and 3. Then −4 − 3 = −7.",
+    "iord.i30": "Which one is equal to it? Tap one. Then tap the check mark.",
+    "iord.i30.why": "Taking away 5 is adding −5: both are 5.",
+    "iord.i31": "How do you make sure you get 9? Tap one. Then tap the check mark.",
+    "iord.i31.why": "With parentheses there is only one way to read it.",
+    "iord.i32": "What is the difference? Tap one. Then tap the check mark.",
+    "iord.i32.why": "−6 − (−6) = 0: a number minus itself.",
+    "iord.i33": "What does this line give? Tap one. Then tap the check mark.",
+    "iord.i33.why": "(−1)³ = −1, then −4 + 4 = 0."
+  }
+}

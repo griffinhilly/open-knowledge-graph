@@ -1,0 +1,998 @@
+{
+ "topic": "conjectures-and-testing",
+ "learner": "self",
+ "understand": {
+  "conj": "a conjecture is a guess with reasons: a statement about all cases that seems true and is not yet proved",
+  "test": "testing can break it (one counterexample) or give it more support; it does not prove it when there are endlessly many cases",
+  "finite": "if there are only a few cases, checking all of them is a proof",
+  "good": "a good test is one that the conjecture could fail: new kinds of cases, extremes, large numbers",
+  "late": "a pattern can hold for a long time and then break: n x n + n + 41 is prime for n = 0 to 39 and not for n = 40",
+  "open": "Goldbach's conjecture (1742) has been checked for even numbers up to 4 x 10^18 and is still open",
+  "mend": "a broken conjecture can be mended; the new one has to be tested again"
+ },
+ "can": {
+  "status": {
+   "claim": "recognize",
+   "does": "says how a conjecture stands after what has been done"
+  },
+  "survive": {
+   "claim": "produce",
+   "does": "tests rules on all cases and keeps the one that survives"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "tests a conjecture where it is most likely to break"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "goes from cases to a conjecture, a test and a new version"
+  }
+ },
+ "errors": {
+  "taken-for-proved": {
+   "looks": "thinks that it has been proved",
+   "suggests": "there is a great deal of support for it",
+   "next": "ask: does the reason cover every case, also those that nobody has looked at?"
+  },
+  "taken-for-disproved": {
+   "looks": "thinks that it has been disproved",
+   "suggests": "a doubt, a failed search or an odd case sounds like a no",
+   "next": "ask: is there one clear case for which it is false?"
+  },
+  "taken-for-open": {
+   "looks": "thinks that it is still open",
+   "suggests": "one has learned that examples prove nothing",
+   "next": "ask: was every case checked, or was there a reason for all? or was one case found that breaks it?"
+  },
+  "fits-only-the-start": {
+   "looks": "takes a rule that fits the first cases and fails at a later one",
+   "suggests": "the first two or three are checked, and then one trusts it",
+   "next": "go through all the cases given, the last one first"
+  },
+  "wants-too-much": {
+   "looks": "says more than the cases allow",
+   "suggests": "the simplest rule is the nicest",
+   "next": "look for a case in the list that does not fit"
+  },
+  "does-not-fit-at-all": {
+   "looks": "takes a rule that fails at the start",
+   "suggests": "it uses the same words or numbers",
+   "next": "put in the first case and work it out"
+  }
+ },
+ "tasks": [
+  {
+   "id": "proved-broken-or-open",
+   "can": "status",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "p": "proved: it holds for every case",
+     "b": "disproved: it is false as it stands",
+     "o": "open: it may be true or false"
+    },
+    "items": [
+     {
+      "t": "“Every month has at least 28 days.” Tim has looked up all twelve.",
+      "g": "p",
+      "w": "r1",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“The sum of two even numbers is even.” Rosa shows it with rows of pairs, for any two such numbers.",
+      "g": "p",
+      "w": "r2",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“No two-digit square number ends in 2.” Mei has written down all six: 16, 25, 36, 49, 64, 81.",
+      "g": "p",
+      "w": "r3",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“In every group of thirteen people two have their birthday in the same month.” Omar: there are only twelve months for thirteen people.",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“This lock opens with a code of two digits below 50.” Kim tried all from 00 on, and it opened at 37.",
+      "g": "p",
+      "w": "r5",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Three numbers in a row add up to three times the middle one.” Lea: one less and one more cancel out.",
+      "g": "p",
+      "w": "r6",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Every one of the 30 lamps in the hall works.” Hugo has switched each of them on.",
+      "g": "p",
+      "w": "r7",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“A number that ends in 0 can be divided by 5.” Gita: it is ten times something, and ten is two times five.",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“There is an even prime number.” Ben names the 2.",
+      "g": "p",
+      "w": "r9",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“No word on this list has more than nine letters.” The letters of all 24 words have been counted.",
+      "g": "p",
+      "w": "r10",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“If you double an odd number, you get an even one.” Ada: a double is always made of two equal halves.",
+      "g": "p",
+      "w": "r11",
+      "e": {
+       "b": "taken-for-disproved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Every number of the form n x n + n + 11 is prime.” It works for n = 0 to 9. For n = 10 it gives 121 = 11 x 11.",
+      "g": "b",
+      "w": "r12",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“All odd numbers above 1 are prime.” 3, 5 and 7 are. Then comes 9 = 3 x 3.",
+      "g": "b",
+      "w": "r13",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“This path is always dry.” On the ninth walk Ira stood in water up to the ankle.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“No bird lives without flying.” Then somebody described the kiwi.",
+      "g": "b",
+      "w": "r15",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“The bus is never early.” On Thursday it left two minutes before its time.",
+      "g": "b",
+      "w": "r16",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Every number has more divisors than the one before it.” 6 has four divisors, 7 has two.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“All the coins in the jar are from Peru.” Number 58 has a Finnish lion on it.",
+      "g": "b",
+      "w": "r18",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“A longer word always has more vowels.” “Strength” has eight letters and one vowel, “idea” has four and three.",
+      "g": "b",
+      "w": "r19",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Whoever sleeps late is late for work.” Sol sleeps until nine every day and is always on time.",
+      "g": "b",
+      "w": "r20",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“The square of a number is never smaller than the number.” One half squared is one quarter.",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“In this street each house has a cellar.” Number 14 stands on bare rock and has none.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "p": "taken-for-proved",
+       "o": "taken-for-open"
+      }
+     },
+     {
+      "t": "“Every even number above 2 is the sum of two primes.” Computers have checked it up to a number with 19 digits. No proof is known.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“All crows in this valley are black.” Two hundred have been seen, and all were black.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“This ferry is never late.” Leo has taken it four times, and each time it was on time.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“There is a snail species in this forest that nobody has described.” One week of searching has brought nothing.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“Every number from 1 to 1,000 has this property.” Uma has tested the first 990.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“The well never runs dry.” It has held water in each of the last 80 summers.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“Nobody can solve this puzzle in fewer than nine moves.” Twenty people tried and failed.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“All the seeds in the bag are alive.” Fifty of two hundred have been sown, and all came up.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“Finn wrote this letter.” The handwriting is like his, and he says nothing.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“The pattern goes on forever.” Mia has drawn it by hand for forty rows.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     },
+     {
+      "t": "“There are only two ways to fill this frame.” Paul has found two and is still looking.",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "p": "taken-for-proved",
+       "b": "taken-for-disproved"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-rule-survives",
+   "can": "survive",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "items": [
+     {
+      "id": "i1",
+      "show": "20, 14, 62, 102, 90",
+      "a": "the number is even",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the first digit is larger than the last": "wants-too-much",
+       "the number is prime": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "99, 81, 83, 31, 7",
+      "a": "the number is odd",
+      "no": {
+       "the number is larger than 10": "fits-only-the-start",
+       "the number has two digits": "fits-only-the-start",
+       "the number can be divided by 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "27, 111, 81, 9, 45",
+      "a": "the number can be divided by 3",
+      "no": {
+       "the number is larger than 10": "fits-only-the-start",
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number can be divided by 4": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "44, 80, 84, 104, 8",
+      "a": "the number can be divided by 4",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is larger than 10": "fits-only-the-start",
+       "the number is a square": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "55, 5, 25, 10, 85",
+      "a": "the number can be divided by 5",
+      "no": {
+       "the number is odd": "fits-only-the-start",
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number can be divided by 4": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "72, 90, 24, 6, 120",
+      "a": "the number can be divided by 6",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is larger than 10": "fits-only-the-start",
+       "the number is smaller than 50": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "7, 127, 47, 59, 19",
+      "a": "the number is prime",
+      "no": {
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number is one more than a multiple of 3": "wants-too-much",
+       "the number has two digits": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "49, 16, 25, 4, 9",
+      "a": "the number is a square",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is one more than a multiple of 3": "fits-only-the-start",
+       "the digits add up to 9": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "17, 37, 7, 44, 25",
+      "a": "the number is smaller than 50",
+      "no": {
+       "the number is odd": "fits-only-the-start",
+       "the number is prime": "fits-only-the-start",
+       "the number is one less than a multiple of 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "17, 94, 15, 106, 91",
+      "a": "the number is larger than 10",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the last digit is 1, 3, 5 or 7": "wants-too-much",
+       "the number can be divided by 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "18, 63, 54, 36, 117",
+      "a": "the digits add up to 9",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number can be divided by 6": "wants-too-much",
+       "the number is one less than a multiple of 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "83, 103, 11, 81, 127",
+      "a": "the last digit is 1, 3, 5 or 7",
+      "no": {
+       "the number is prime": "fits-only-the-start",
+       "the number has two digits": "wants-too-much",
+       "the digits add up to 9": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "30, 40, 13, 35, 74",
+      "a": "the number has two digits",
+      "no": {
+       "the number is smaller than 50": "fits-only-the-start",
+       "the first digit is larger than the last": "wants-too-much",
+       "the number is a square": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "31, 91, 67, 79, 25",
+      "a": "the number is one more than a multiple of 3",
+      "no": {
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number is prime": "wants-too-much",
+       "the number is even": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "79, 84, 29, 109, 34",
+      "a": "the number is one less than a multiple of 5",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is prime": "wants-too-much",
+       "the number can be divided by 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "100, 70, 90, 92, 96",
+      "a": "the first digit is larger than the last",
+      "no": {
+       "the number can be divided by 5": "fits-only-the-start",
+       "the number can be divided by 4": "wants-too-much",
+       "the number can be divided by 6": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "64, 16, 68, 86, 46",
+      "a": "the number is even",
+      "no": {
+       "the number can be divided by 4": "fits-only-the-start",
+       "the number is one more than a multiple of 3": "wants-too-much",
+       "the number is odd": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "77, 121, 93, 37, 49",
+      "a": "the number is odd",
+      "no": {
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number has two digits": "wants-too-much",
+       "the number is one less than a multiple of 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "21, 36, 51, 3, 117",
+      "a": "the number can be divided by 3",
+      "no": {
+       "the number is larger than 10": "fits-only-the-start",
+       "the number has two digits": "fits-only-the-start",
+       "the number is one more than a multiple of 3": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "120, 84, 60, 64, 124",
+      "a": "the number can be divided by 4",
+      "no": {
+       "the number can be divided by 3": "fits-only-the-start",
+       "the first digit is larger than the last": "fits-only-the-start",
+       "the number is prime": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "10, 65, 70, 120, 100",
+      "a": "the number can be divided by 5",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is even": "wants-too-much",
+       "the number is prime": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "24, 96, 54, 72, 114",
+      "a": "the number can be divided by 6",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number can be divided by 4": "wants-too-much",
+       "the last digit is 1, 3, 5 or 7": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "47, 29, 43, 83, 113",
+      "a": "the number is prime",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is smaller than 50": "fits-only-the-start",
+       "the number is one more than a multiple of 3": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "9, 49, 64, 16, 36",
+      "a": "the number is a square",
+      "no": {
+       "the number is one less than a multiple of 5": "fits-only-the-start",
+       "the number is smaller than 50": "wants-too-much",
+       "the number can be divided by 6": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "46, 23, 31, 5, 49",
+      "a": "the number is smaller than 50",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is larger than 10": "fits-only-the-start",
+       "the number can be divided by 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "51, 57, 115, 11, 88",
+      "a": "the number is larger than 10",
+      "no": {
+       "the number is odd": "fits-only-the-start",
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number can be divided by 6": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "108, 54, 126, 45, 18",
+      "a": "the digits add up to 9",
+      "no": {
+       "the number can be divided by 6": "fits-only-the-start",
+       "the number is even": "fits-only-the-start",
+       "the number is odd": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "61, 117, 31, 53, 5",
+      "a": "the last digit is 1, 3, 5 or 7",
+      "no": {
+       "the number is larger than 10": "fits-only-the-start",
+       "the first digit is larger than the last": "wants-too-much",
+       "the number is even": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "96, 52, 83, 14, 95",
+      "a": "the number has two digits",
+      "no": {
+       "the first digit is larger than the last": "fits-only-the-start",
+       "the number is even": "wants-too-much",
+       "the number is one less than a multiple of 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "64, 85, 70, 4, 10",
+      "a": "the number is one more than a multiple of 3",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the number is larger than 10": "fits-only-the-start",
+       "the digits add up to 9": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "39, 29, 34, 94, 99",
+      "a": "the number is one less than a multiple of 5",
+      "no": {
+       "the number is smaller than 50": "fits-only-the-start",
+       "the number is odd": "wants-too-much",
+       "the first digit is larger than the last": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "32, 20, 76, 51, 70",
+      "a": "the first digit is larger than the last",
+      "no": {
+       "the number can be divided by 4": "fits-only-the-start",
+       "the number is even": "fits-only-the-start",
+       "the number is prime": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "20, 40, 90, 73, 85",
+      "a": "the first digit is larger than the last",
+      "no": {
+       "the number is even": "fits-only-the-start",
+       "the number can be divided by 5": "fits-only-the-start",
+       "the number is one less than a multiple of 5": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "80, 95, 10, 125, 60",
+      "a": "the number can be divided by 5",
+      "no": {
+       "the number has two digits": "fits-only-the-start",
+       "the first digit is larger than the last": "fits-only-the-start",
+       "the number is smaller than 50": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "103, 5, 73, 41, 29",
+      "a": "the number is prime",
+      "no": {
+       "the last digit is 1, 3, 5 or 7": "fits-only-the-start",
+       "the number is larger than 10": "wants-too-much",
+       "the number has two digits": "does-not-fit-at-all"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "30, 84, 96, 12, 18",
+      "a": "the number can be divided by 6",
+      "no": {
+       "the first digit is larger than the last": "fits-only-the-start",
+       "the number is smaller than 50": "wants-too-much",
+       "the number is odd": "does-not-fit-at-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "try-to-break-it",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "n x n + n + 11 is prime for every n from 0 up",
+      "h": "n = 0 gives 11, n = 1 gives 13, n = 2 gives 17",
+      "x": "it holds for n = 0 to 9 and breaks at n = 10: 121 = 11 x 11"
+     },
+     {
+      "c": "the square of an odd number, minus 1, can be divided by 8",
+      "h": "3 x 3 - 1 = 8; 5 x 5 - 1 = 24",
+      "x": "true: (n - 1) x (n + 1) are two even neighbors, and one of them can be divided by 4"
+     },
+     {
+      "c": "if you lay sticks for squares in a row, 10 squares take 40 sticks",
+      "h": "one square takes 4, two squares side by side take 7",
+      "x": "broken at once: 3 for each square and 1 more, so 31"
+     },
+     {
+      "c": "n x n x n - n can be divided by 6",
+      "h": "2 x 2 x 2 - 2 = 6; 3 x 3 x 3 - 3 = 24",
+      "x": "true: it is the product of three neighbors; one of them is even, and one can be divided by 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the conjecture: {c}",
+   "ask": "the first cases: {h} | write down five more, in order; does it still hold? | write how sure you are, from 0 to 10 | now make a plan for breaking it: which numbers are of another kind? which would you be afraid of if it were your conjecture? | test those as well | compare: {x} | if it is broken, mend it; if it has survived, look for a reason that holds for all | write how sure you are now, and why",
+   "watch": [
+    {
+     "see": "you test only small and easy numbers",
+     "means": "those are the ones that made people think of it",
+     "next": "take one that has something in common with the numbers in the claim"
+    },
+    {
+     "see": "you miscalculate",
+     "means": "a false alarm, that happens",
+     "next": "check each counterexample twice before you announce it"
+    },
+    {
+     "see": "it survives, and you call it proved",
+     "means": "it has more support now",
+     "next": "write what would still have to be shown"
+    },
+    {
+     "see": "you find the reason",
+     "means": "then it is no longer a conjecture",
+     "next": "write it so that somebody else understands it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-your-own",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "draw 2, 3, 4, 5 points on a circle and join each to every other; count the pieces of the circle",
+      "a": "2, 4, 8, 16: doubling?",
+      "x": "with 6 points there are 31 at most and not 32; make sure that no three lines meet in one point"
+     },
+     {
+      "p": "add up odd numbers from 1 on: 1, 1 + 3, 1 + 3 + 5, ...",
+      "a": "1, 4, 9, 16: always a square?",
+      "x": "yes: each odd number is laid as an L round the square before it"
+     },
+     {
+      "p": "take a strip of paper, fold it in half again and again; count the creases",
+      "a": "1, 3, 7: always one less than a doubling?",
+      "x": "yes: each fold doubles the layers; 15 comes next"
+     },
+     {
+      "p": "write a number, turn its digits round, add both: 23 + 32",
+      "a": "55, 77, 121: always divisible by 11?",
+      "x": "for two digits yes: 11 x (a + b); for three digits no: 100 + 001 = 101"
+     }
+    ]
+   },
+   "materials": "paper, pencil, something round to draw a circle with",
+   "setup": "an investigation: {p}",
+   "ask": "do at least four cases yourself and write them in a table | a first conjecture could be: {a} | write yours in one sentence that begins with “for every ...” | what does it say about the next case? write that down before you look | look: was it right? | compare: {x} | write a new version, or a reason why it always holds | write at the end what is proved, what is disproved and what is still open",
+   "watch": [
+    {
+     "see": "you look first and then write what you expected",
+     "means": "then it was no test",
+     "next": "cover the result, write, uncover"
+    },
+    {
+     "see": "the circle gives 30 pieces with 6 points",
+     "means": "three lines meet in one point",
+     "next": "move one point a little"
+    },
+    {
+     "see": "your sentence cannot be tested",
+     "means": "words such as “often” or “nice” allow everything",
+     "next": "write a number or an “always” into it"
+    },
+    {
+     "see": "the pattern breaks",
+     "means": "that is the most interesting moment",
+     "next": "write down the last case that fits and the first that does not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which case breaks which claim": "counterexamples-in-reasoning",
+  "certain and likely": "deductive-vs-inductive-reasoning"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "https://mathworld.wolfram.com/Prime-GeneratingPolynomial.html"
+ ],
+ "lines": {
+  "g1.r1": "Twelve cases, and all of them checked: nothing is left over.",
+  "g1.r2": "The reason does not depend on which numbers she takes.",
+  "g1.r3": "There are no others with two digits.",
+  "g1.r4": "A reason that holds for each group.",
+  "g1.r5": "There is such a code: she has it.",
+  "g1.r6": "She has not used any particular numbers.",
+  "g1.r7": "All thirty, one after the other.",
+  "g1.r8": "It covers each number that ends in 0.",
+  "g1.r9": "For “there is,” one case is enough.",
+  "g1.r10": "The list has 24 words and no more.",
+  "g1.r11": "The reason works for whatever one doubles.",
+  "g1.r12": "Ten cases fit, the eleventh does not.",
+  "g1.r13": "One case is enough.",
+  "g1.r14": "“Always” does not survive one wet day.",
+  "g1.r15": "The kiwi is a bird and does not fly.",
+  "g1.r16": "One Thursday breaks a “never.”",
+  "g1.r17": "At 7 it goes down.",
+  "g1.r18": "Fifty-seven fitting coins do not save it.",
+  "g1.r19": "Here the shorter word has more.",
+  "g1.r20": "Sol is a counterexample.",
+  "g1.r21": "One quarter is less than one half.",
+  "g1.r22": "Number 14 is a house in this street.",
+  "g1.r23": "Goldbach's conjecture: endlessly many numbers have not been looked at.",
+  "g1.r24": "The next one could be different.",
+  "g1.r25": "Four trips say little, and no case speaks against it so far.",
+  "g1.r26": "Not found is not the same as not there.",
+  "g1.r27": "Ten are missing, and one of them could break it.",
+  "g1.r28": "A very dry summer may still come.",
+  "g1.r29": "Perhaps the twenty-first finds a way.",
+  "g1.r30": "One hundred and fifty are still in the bag.",
+  "g1.r31": "It points to him and does not settle it.",
+  "g1.r32": "Row forty-one has not been drawn, and she has no reason yet.",
+  "g1.r33": "He has not shown that there is no third.",
+  "g1": "A conjecture, and what has been done so far. How does it stand?",
+  "g1.p": "proved: it holds for every case",
+  "g1.b": "disproved: it is false as it stands",
+  "g1.o": "open: it may be true or false",
+  "g2.i1": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i1.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 102.",
+  "g2.i2": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i2.why": "That holds for all five. The rule “the number is larger than 10” goes well for the first four and breaks at 7.",
+  "g2.i3": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i3.why": "That holds for all five. The rule “the number is larger than 10” goes well for the first three and breaks at 9.",
+  "g2.i4": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i4.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 104.",
+  "g2.i5": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i5.why": "That holds for all five. The rule “the number is odd” goes well for the first three and breaks at 10.",
+  "g2.i6": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i6.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 6.",
+  "g2.i7": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i7.why": "All five are prime. The rule “the last digit is 1, 3, 5 or 7” goes well for the first three and breaks at 59.",
+  "g2.i8": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i8.why": "Each is a number times itself: 7 x 7, 4 x 4, 5 x 5, 2 x 2, 3 x 3. The rule “the number has two digits” goes well for the first three and breaks at 4.",
+  "g2.i9": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i9.why": "That holds for all five. The rule “the number is odd” goes well for the first three and breaks at 44.",
+  "g2.i10": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i10.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 106.",
+  "g2.i11": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i11.why": "That holds for all five. The rule “the number has two digits” goes well for the first four and breaks at 117.",
+  "g2.i12": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i12.why": "That holds for all five. The rule “the number is prime” goes well for the first three and breaks at 81.",
+  "g2.i13": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i13.why": "That holds for all five. The rule “the number is smaller than 50” goes well for the first four and breaks at 74.",
+  "g2.i14": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i14.why": "That holds for all five. The rule “the last digit is 1, 3, 5 or 7” goes well for the first three and breaks at 79.",
+  "g2.i15": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i15.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 109.",
+  "g2.i16": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i16.why": "That holds for all five. The rule “the number can be divided by 5” goes well for the first three and breaks at 92.",
+  "g2.i17": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i17.why": "That holds for all five. The rule “the number can be divided by 4” goes well for the first three and breaks at 86.",
+  "g2.i18": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i18.why": "That holds for all five. The rule “the last digit is 1, 3, 5 or 7” goes well for the first four and breaks at 49.",
+  "g2.i19": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i19.why": "That holds for all five. The rule “the number is larger than 10” goes well for the first three and breaks at 3.",
+  "g2.i20": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i20.why": "That holds for all five. The rule “the number can be divided by 3” goes well for the first three and breaks at 64.",
+  "g2.i21": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i21.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 120.",
+  "g2.i22": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i22.why": "That holds for all five. The rule “the number has two digits” goes well for the first four and breaks at 114.",
+  "g2.i23": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i23.why": "All five are prime. The rule “the number has two digits” goes well for the first four and breaks at 113.",
+  "g2.i24": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i24.why": "Each is a number times itself: 3 x 3, 7 x 7, 8 x 8, 4 x 4, 6 x 6. The rule “the number is one less than a multiple of 5” goes well for the first three and breaks at 16.",
+  "g2.i25": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i25.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 5.",
+  "g2.i26": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i26.why": "That holds for all five. The rule “the number is odd” goes well for the first four and breaks at 88.",
+  "g2.i27": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i27.why": "That holds for all five. The rule “the number can be divided by 6” goes well for the first three and breaks at 45.",
+  "g2.i28": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i28.why": "That holds for all five. The rule “the number is larger than 10” goes well for the first four and breaks at 5.",
+  "g2.i29": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i29.why": "That holds for all five. The rule “the first digit is larger than the last” goes well for the first three and breaks at 14.",
+  "g2.i30": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i30.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 4.",
+  "g2.i31": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i31.why": "That holds for all five. The rule “the number is smaller than 50” goes well for the first three and breaks at 94.",
+  "g2.i32": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i32.why": "That holds for all five. The rule “the number can be divided by 4” goes well for the first three and breaks at 51.",
+  "g2.i33": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i33.why": "That holds for all five. The rule “the number is even” goes well for the first three and breaks at 73.",
+  "g2.i34": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i34.why": "That holds for all five. The rule “the number has two digits” goes well for the first three and breaks at 125.",
+  "g2.i35": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i35.why": "All five are prime. The rule “the last digit is 1, 3, 5 or 7” goes well for the first four and breaks at 29.",
+  "g2.i36": "Five numbers from a hidden rule. Which guess fits all five?",
+  "g2.i36.why": "That holds for all five. The rule “the first digit is larger than the last” goes well for the first three and breaks at 12."
+ }
+}

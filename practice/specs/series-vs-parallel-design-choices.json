@@ -1,0 +1,885 @@
+{
+ "topic": "series-vs-parallel-design-choices",
+ "learner": "self",
+ "understand": {
+  "series": "series: one loop; the same current runs through all parts; the voltages of the parts add up to that of the supply; one break stops all",
+  "parallel": "parallel: each part on its own branch; each gets the full voltage; the currents of the branches add up; a break in one leaves the others on",
+  "resist": "in series resistances add; in parallel each further branch lets more current through, so the whole resistance gets smaller",
+  "cells": "cells in a row add their volts; equal cells side by side keep the volts and last longer",
+  "open": "a part can fail open (a gap: no current) or short (current goes past it freely)",
+  "short": "a short across one branch is a short across the supply: very large current; a fuse or breaker must cut it off",
+  "mixed": "many designs mix both: groups in series, groups side by side",
+  "why": "homes use branches, so that each device has its full voltage and its own switch"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "reckons volts, amperes and ohms in both layouts"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells what holds for one loop, for branches, or for both"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a layout for a need and defends it"
+  },
+  "fail": {
+   "claim": "explain",
+   "does": "predicts what happens when one part fails"
+  }
+ },
+ "errors": {
+  "swaps-the-two": {
+   "looks": "takes one loop for branches, or the other way round",
+   "suggests": "follow the current with a finger: is there a fork?",
+   "next": "one way or several?"
+  },
+  "splits-the-current-in-a-loop": {
+   "looks": "lets the current get smaller from part to part",
+   "suggests": "in one loop it is the same everywhere",
+   "next": "where would the rest go?"
+  },
+  "splits-the-voltage-on-branches": {
+   "looks": "shares the voltage between branches",
+   "suggests": "each branch lies between the same two ends",
+   "next": "trace each branch back to the supply"
+  },
+  "adds-parallel-resistance": {
+   "looks": "adds the ohms of branches",
+   "suggests": "one more way lets more through",
+   "next": "will more or less current flow?"
+  },
+  "all-breaks-are-alike": {
+   "looks": "takes a gap for a short, or the other way round",
+   "suggests": "a gap stops the current, a short lets far too much pass",
+   "next": "is there still a way?"
+  },
+  "slips-in-reckoning": {
+   "looks": "makes a slip with the numbers",
+   "suggests": "current = volts ÷ ohms",
+   "next": "write the three numbers down"
+  },
+  "tell-as-one-loop": {
+   "looks": "puts it under one loop, wrongly",
+   "suggests": "here the parts do not share a single way",
+   "next": "what happens to the others when one goes out?"
+  },
+  "tell-as-branches": {
+   "looks": "puts it under branches, wrongly",
+   "suggests": "here there is only one way for the current",
+   "next": "is there a fork?"
+  },
+  "tell-as-every-circuit": {
+   "looks": "puts it under every circuit, wrongly",
+   "suggests": "it holds for one layout only",
+   "next": "think of the other layout: is it still true?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "loop-and-branch-numbers",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three equal lamps in one loop with 9 V.",
+      "a": "3 V",
+      "no": {
+       "9 V": "swaps-the-two",
+       "27 V": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three equal lamps on three branches with 9 V.",
+      "a": "9 V",
+      "no": {
+       "3 V": "splits-the-voltage-on-branches",
+       "27 V": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two resistors, 100 Ω and 200 Ω, in one loop.",
+      "a": "300 Ω",
+      "no": {
+       "150 Ω": "swaps-the-two",
+       "67 Ω": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two resistors of 100 Ω on two branches.",
+      "a": "50 Ω",
+      "no": {
+       "200 Ω": "adds-parallel-resistance",
+       "100 Ω": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three resistors of 60 Ω on three branches.",
+      "a": "20 Ω",
+      "no": {
+       "180 Ω": "adds-parallel-resistance",
+       "60 Ω": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two resistors, 30 Ω and 60 Ω, on two branches.",
+      "a": "20 Ω",
+      "no": {
+       "90 Ω": "adds-parallel-resistance",
+       "45 Ω": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "12 V, one loop with 100 Ω and 200 Ω.",
+      "a": "40 mA",
+      "no": {
+       "180 mA": "swaps-the-two",
+       "120 mA": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "12 V, one loop with 100 Ω and 200 Ω.",
+      "a": "8 V",
+      "no": {
+       "4 V": "slips-in-reckoning",
+       "12 V": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6 V, two branches with 30 Ω each.",
+      "a": "0.4 A",
+      "no": {
+       "0.1 A": "adds-parallel-resistance",
+       "0.2 A": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One loop: 0.3 A run through the first lamp.",
+      "a": "0.3 A",
+      "no": {
+       "0.1 A": "splits-the-current-in-a-loop",
+       "0.9 A": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Three branches carry 0.2 A, 0.3 A and 0.5 A.",
+      "a": "1.0 A",
+      "no": {
+       "0.5 A": "swaps-the-two",
+       "0.33 A": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Four cells of 1.5 V in a row, plus to minus.",
+      "a": "6 V",
+      "no": {
+       "1.5 V": "swaps-the-two",
+       "5.5 V": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Four equal cells of 1.5 V side by side, plus to plus.",
+      "a": "1.5 V",
+      "no": {
+       "6 V": "swaps-the-two",
+       "0.375 V": "splits-the-voltage-on-branches"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "50 small lamps in one loop with 100 V.",
+      "a": "2 V",
+      "no": {
+       "100 V": "swaps-the-two",
+       "50 V": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One of three lamps in one loop burns out: its thin wire breaks.",
+      "a": "All three of them go dark at once",
+      "no": {
+       "Only this one goes dark": "swaps-the-two",
+       "The other two get much brighter": "all-breaks-are-alike"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One of three lamps on branches burns out: its thin wire breaks.",
+      "a": "The other two stay as bright",
+      "no": {
+       "All three of them go dark": "swaps-the-two",
+       "The other two get dimmer": "splits-the-voltage-on-branches"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On branches: one lamp burns out.",
+      "a": "It gets smaller, for a branch is gone",
+      "no": {
+       "It stays, for the volts are the same": "all-breaks-are-alike",
+       "It gets larger, for one is missing": "adds-parallel-resistance"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In one loop: a lamp fails short, so current passes it freely.",
+      "a": "They get brighter, all of them",
+      "no": {
+       "They all go dark at once": "all-breaks-are-alike",
+       "They stay exactly the same": "splits-the-current-in-a-loop"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On branches: one part fails short.",
+      "a": "The current becomes far too large",
+      "no": {
+       "The current stops in all branches": "all-breaks-are-alike",
+       "The volts double for the others": "splits-the-voltage-on-branches"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A second equal lamp is added on its own branch.",
+      "a": "It stays just as bright as before",
+      "no": {
+       "It gets only half as bright": "splits-the-voltage-on-branches",
+       "It gets twice as bright": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A second equal lamp is added into the same loop.",
+      "a": "It gets dimmer than it was before",
+      "no": {
+       "It stays just as bright": "swaps-the-two",
+       "It gets twice as bright": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ten devices run on branches from one line. An eleventh is switched on.",
+      "a": "the sum of the currents",
+      "no": {
+       "the sum of the voltages": "splits-the-voltage-on-branches",
+       "the color of all the wires": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "LEDs of 3 V each, supply 12 V. Some volts must be left for a resistor.",
+      "a": "3",
+      "no": {
+       "4": "slips-in-reckoning",
+       "12": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three LEDs of 3 V and a resistor in one loop, 12 V, 20 mA.",
+      "a": "150 Ω",
+      "no": {
+       "600 Ω": "slips-in-reckoning",
+       "450 Ω": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Five strings of LEDs hang side by side. Each takes 20 mA.",
+      "a": "100 mA",
+      "no": {
+       "20 mA": "swaps-the-two",
+       "4 mA": "splits-the-current-in-a-loop"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Five strings hang side by side, each with 3 LEDs in a row.",
+      "a": "3",
+      "no": {
+       "1": "all-breaks-are-alike",
+       "15": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A switch shall turn off all lamps on all branches.",
+      "a": "before the first fork, near the supply",
+      "no": {
+       "into any one of the branches": "swaps-the-two",
+       "behind the last lamp of a branch": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A fuse shall protect the whole circuit.",
+      "a": "before the first fork, near the supply",
+      "no": {
+       "side by side with the supply": "swaps-the-two",
+       "into the branch with most lamps": "slips-in-reckoning"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Three lamps of a hall get three branches and three switches.",
+      "a": "More wire is needed for the three ways",
+      "no": {
+       "Each lamp gets less voltage": "splits-the-voltage-on-branches",
+       "All lamps go out together": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A meter for current has to show what runs through a lamp.",
+      "a": "in the same loop as the lamp",
+      "no": {
+       "side by side with the lamp": "swaps-the-two",
+       "anywhere near the lamp": "all-breaks-are-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "loop-branch-or-every",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lay",
+    "groups": {
+     "s": "only in one loop (series)",
+     "p": "only on branches (parallel)",
+     "b": "in every circuit"
+    },
+    "items": [
+     {
+      "t": "The same current goes through all the parts.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "One gap anywhere turns everything off.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "The voltages of the parts add up to that of the supply.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Each further lamp makes the others dimmer.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "The whole resistance is the sum of all.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "You can follow it with a finger without ever choosing.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Two switches here mean: both must be closed.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "A part with more ohms gets more of the volts.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Unscrewing one lamp puts out the rest.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Cells placed this way add up their volts.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "p": "tell-as-branches",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Each part gets the full voltage of the supply.",
+      "g": "p",
+      "w": "r11",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Lamps can be switched one by one.",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "The supply gives the sum of all the currents.",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "One part can break open while the others go on.",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "A part with fewer ohms takes more current than its neighbor.",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "The whole resistance is smaller than the smallest one.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Two switches here mean: one is enough.",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Adding a lamp leaves the others as bright as before.",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Equal cells placed this way keep their volts and last longer.",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Outlets in a home are wired like this.",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "s": "tell-as-one-loop",
+       "b": "tell-as-every-circuit"
+      }
+     },
+     {
+      "t": "Current flows only if the way is closed.",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "The current that leaves the supply comes back to it.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A lamp turns electrical energy into light and warmth.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A part must not get more current than it can stand.",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "More volts across the same part push more current through it.",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A wire straight from one end of the supply to the other is a danger.",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A plan on paper comes before the build.",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A closed switch adds almost no resistance.",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "Each part has two ends that must be joined.",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     },
+     {
+      "t": "A dead battery leaves all lamps dark.",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "s": "tell-as-one-loop",
+       "p": "tell-as-branches"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "choose-the-layout",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "four lamps in a hall; one may burn out, but it must not get dark",
+      "a": "branches: each with the full voltage"
+     },
+     {
+      "j": "an alarm that must sound if any one of six window wires is cut",
+      "a": "all six wires in one loop: a gap anywhere is noticed"
+     },
+     {
+      "j": "12 LEDs of 3 V on a supply of 12 V",
+      "a": "mix: four strings side by side, each with 3 LEDs and a resistor"
+     },
+     {
+      "j": "a toy that needs 4.5 V from cells of 1.5 V",
+      "a": "three cells in a row"
+     },
+     {
+      "j": "a machine that may start only if both hands press a button",
+      "a": "both buttons in one loop with the motor's control"
+     },
+     {
+      "j": "a doorbell for the front door and the back door",
+      "a": "two buttons side by side: either one is enough"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {j}",
+   "ask": "write what must go on working when one part fails | draw one loop and draw branches for it, with symbols | reckon the volts for each part in both drawings | choose one, or mix the two, and give your reason | compare: {a} | what does your choice cost: wire, brightness, or a part that fails unseen?",
+   "watch": [
+    {
+     "see": "you choose branches every time",
+     "means": "sometimes you want a gap to stop all",
+     "next": "what should happen when something fails?"
+    },
+    {
+     "see": "you forget that branches add up their current",
+     "means": "the supply may be too weak",
+     "next": "add the branches"
+    },
+    {
+     "see": "you leave out the resistor of the LEDs",
+     "means": "nothing holds the current down",
+     "next": "one for each string"
+    }
+   ],
+   "safety": "paper only: no battery, no outlet and no appliance is used; never join the two ends of a battery with a wire, foil or a coin"
+  },
+  {
+   "id": "be-the-fault",
+   "can": "fail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "three lamps in one loop",
+      "f": "lamp 2 breaks open",
+      "a": "all dark"
+     },
+     {
+      "l": "three lamps on three branches",
+      "f": "lamp 2 breaks open",
+      "a": "lamps 1 and 3 stay as they are"
+     },
+     {
+      "l": "three lamps in one loop",
+      "f": "lamp 2 is bypassed by a short",
+      "a": "lamp 2 dark, 1 and 3 brighter, more current"
+     },
+     {
+      "l": "three lamps on three branches",
+      "f": "lamp 2 is bypassed by a short",
+      "a": "the supply is shorted: far too much current, the fuse cuts all off"
+     },
+     {
+      "l": "two strings side by side, each with two lamps in a row",
+      "f": "one lamp breaks open",
+      "a": "its string is dark, the other one stays as it is"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with blunt tips, a long string, tape",
+   "setup": "draw this layout on paper and lay string over the lines as wire: {l} | the fault: {f}",
+   "ask": "predict which lamps go out, stay the same or get brighter | show it: for a gap, cut the string there; for a short, lay a string past the lamp | follow each way that is left with a finger | compare: {a} | which protection would help: a fuse, a second branch, or nothing?",
+   "watch": [
+    {
+     "see": "you treat a short like a gap",
+     "means": "a gap stops, a short lets pass",
+     "next": "lay the string past the lamp and follow it"
+    },
+    {
+     "see": "you say that the others get brighter on branches when one goes out",
+     "means": "they keep their voltage",
+     "next": "only the current from the supply gets smaller"
+    },
+    {
+     "see": "you find no way at all for the current",
+     "means": "then everything is dark",
+     "next": "is one branch still whole?"
+    }
+   ],
+   "safety": "paper only: no battery, no outlet and no appliance is used; never join the two ends of a battery with a wire, foil or a coin; string never around a neck; put it away after; nobody touches, opens or rewires lights that plug in"
+  }
+ ],
+ "lines": {
+  "num.i1": "How many volts does each lamp get? Tap one. Then tap the check mark.",
+  "num.i1.why": "the volts are shared: 9 ÷ 3",
+  "num.i2": "How many volts does each lamp get? Tap one. Then tap the check mark.",
+  "num.i2.why": "each branch lies between the same two ends",
+  "num.i3": "What is the whole resistance? Tap one. Then tap the check mark.",
+  "num.i3.why": "in a loop they add up",
+  "num.i4": "What is the whole resistance? Tap one. Then tap the check mark.",
+  "num.i4.why": "two equal ways: half the resistance",
+  "num.i5": "What is the whole resistance? Tap one. Then tap the check mark.",
+  "num.i5.why": "three equal ways: a third",
+  "num.i6": "What is the whole resistance? Tap one. Then tap the check mark.",
+  "num.i6.why": "less than the smaller one: 30 × 60 ÷ 90",
+  "num.i7": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i7.why": "12 ÷ 300 = 0.04 A",
+  "num.i8": "How many volts are across the 200 Ω? Tap one. Then tap the check mark.",
+  "num.i8.why": "0.04 × 200",
+  "num.i9": "How much current does the supply give? Tap one. Then tap the check mark.",
+  "num.i9.why": "0.2 A in each branch",
+  "num.i10": "How much runs through the third? Tap one. Then tap the check mark.",
+  "num.i10.why": "the same current everywhere",
+  "num.i11": "What does the supply give? Tap one. Then tap the check mark.",
+  "num.i11.why": "the branches add up",
+  "num.i12": "How many volts do they give? Tap one. Then tap the check mark.",
+  "num.i12.why": "cells in a row add up",
+  "num.i13": "How many volts do they give? Tap one. Then tap the check mark.",
+  "num.i13.why": "side by side: the same volts, but they last longer",
+  "num.i14": "How many volts does each one get? Tap one. Then tap the check mark.",
+  "num.i14.why": "100 ÷ 50",
+  "num.i15": "What happens? Tap one. Then tap the check mark.",
+  "num.i15.why": "a gap anywhere stops the whole loop",
+  "num.i16": "What happens? Tap one. Then tap the check mark.",
+  "num.i16.why": "their branches are still closed",
+  "num.i17": "What happens to the current from the supply? Tap one. Then tap the check mark.",
+  "num.i17.why": "the supply gives the sum of the branches that are left",
+  "num.i18": "What do the other lamps do? Tap one. Then tap the check mark.",
+  "num.i18.why": "fewer lamps share the volts, so the current grows",
+  "num.i19": "Why must a fuse act? Tap one. Then tap the check mark.",
+  "num.i19.why": "the short joins the two ends of the supply",
+  "num.i20": "What happens to the first one? Tap one. Then tap the check mark.",
+  "num.i20.why": "it still has its full voltage",
+  "num.i21": "What happens to the first one? Tap one. Then tap the check mark.",
+  "num.i21.why": "the volts are shared now",
+  "num.i22": "What must the designer check? Tap one. Then tap the check mark.",
+  "num.i22.why": "the line and its breaker carry them all",
+  "num.i23": "How many LEDs fit into one loop at most? Tap one. Then tap the check mark.",
+  "num.i23.why": "3 × 3 = 9 V, and 3 V are left for the resistor",
+  "num.i24": "Which resistor? Tap one. Then tap the check mark.",
+  "num.i24.why": "(12 − 9) ÷ 0.020",
+  "num.i25": "What does the supply give? Tap one. Then tap the check mark.",
+  "num.i25.why": "strings side by side add up",
+  "num.i26": "One LED breaks open. How many LEDs go dark? Tap one. Then tap the check mark.",
+  "num.i26.why": "only its own string is one loop",
+  "num.i27": "Where does it go? Tap one. Then tap the check mark.",
+  "num.i27.why": "there all the current passes",
+  "num.i28": "Where does it go? Tap one. Then tap the check mark.",
+  "num.i28.why": "all current has to go through it",
+  "num.i29": "What is the price for it? Tap one. Then tap the check mark.",
+  "num.i29.why": "branches need more wire, but each works alone",
+  "num.i30": "How is it placed? Tap one. Then tap the check mark.",
+  "num.i30.why": "all of that current must pass through it",
+  "lay": "In which layout is this true? Tap one. Then tap the check mark.",
+  "lay.s": "there is a single way for the current",
+  "lay.p": "each part has its own way between the same two ends",
+  "lay.b": "it follows from how current and energy work",
+  "lay.r1": "there is no fork",
+  "lay.r2": "the only way is cut",
+  "lay.r3": "they share it",
+  "lay.r4": "less voltage for each",
+  "lay.r5": "one after the other",
+  "lay.r6": "no fork",
+  "lay.r7": "each can cut the only way",
+  "lay.r8": "the same current, more ohms",
+  "lay.r9": "a gap",
+  "lay.r10": "plus to minus, in a row",
+  "lay.r11": "both its ends lie at the supply",
+  "lay.r12": "each has its own switch",
+  "lay.r13": "the branches add up",
+  "lay.r14": "their ways are still closed",
+  "lay.r15": "the same volts, fewer ohms",
+  "lay.r16": "one more way each time",
+  "lay.r17": "each closes a way of its own",
+  "lay.r18": "their voltage stays",
+  "lay.r19": "plus to plus",
+  "lay.r20": "each device has its full voltage",
+  "lay.r21": "a gap stops it",
+  "lay.r22": "charge is not used up",
+  "lay.r23": "energy, not charge, is handed over",
+  "lay.r24": "limits hold everywhere",
+  "lay.r25": "current = volts ÷ ohms",
+  "lay.r26": "a short circuit gets hot",
+  "lay.r27": "faults are found without heat",
+  "lay.r28": "it is just metal on metal",
+  "lay.r29": "in at one, out at the other",
+  "lay.r30": "nothing pushes"
+ },
+ "jobs": {
+  "number": "loop-and-branch-numbers",
+  "find the error": "be-the-fault",
+  "new place": "choose-the-layout"
+ },
+ "left_out": {
+  "real circuits": "simple-circuits has the one battery experiment, with a grown-up",
+  "breakers at home": "circuit-breakers-and-fuses"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+ ]
+}

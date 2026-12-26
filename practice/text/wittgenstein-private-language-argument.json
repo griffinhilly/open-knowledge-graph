@@ -1,0 +1,198 @@
+{
+ "title": "A language only for one?",
+ "intro": "You are learning why a word needs a way to go wrong. That helps you think about words for feelings.",
+ "errors": {
+  "taken-for-others-can": {
+   "means": "Mostly others can find a mistake.",
+   "next": "What exactly would they look at?"
+  },
+  "taken-for-outside-thing": {
+   "means": "You may be used to looking things up.",
+   "next": "Name the thing, such as a note or a measuring tape. Is it there?"
+  },
+  "taken-for-nothing": {
+   "means": "Somebody is alone, or it is about a feeling, so no check may seem possible.",
+   "next": "Is there a trace, a tool or somebody who could be asked?"
+  },
+  "taken-for-says": {
+   "means": "The sentence sounds like the view.",
+   "next": "Follow the steps. Is this one of them?"
+  },
+  "taken-for-denies": {
+   "means": "It sounds like what is under attack.",
+   "next": "The attack is only on words that nobody else could ever understand."
+  },
+  "taken-for-open": {
+   "means": "The example looks new.",
+   "next": "Could another person learn this word?"
+  }
+ },
+ "tasks": {
+  "could-a-mistake-show": {
+   "title": "Could a mistake show?",
+   "about": "This checks that you can see whether a wrong use could come to light."
+  },
+  "what-the-argument-says": {
+   "title": "What the argument says",
+   "about": "This checks that you can tell what the argument says, rejects and leaves alone."
+  },
+  "beetle-boxes": {
+   "title": "Beetles in boxes",
+   "materials": "some small boxes or envelopes, or pencil and paper",
+   "setup": "Take small boxes or envelopes, or draw them. This time:\n{k}",
+   "say": "1. Everybody calls what is in their own box a beetle. Nobody may look into another box.\n2. Write a short talk between the owners about their beetles. It might begin:\n{w}\n3. Does the talk work? What do the others learn?\n4. Compare:\n{x}\n5. Open all the boxes. What would people take back?\n6. In one sentence: what does the word do here, if it does not name what is in the box?\n7. How is the word tired different? What can others see when you are tired?",
+   "watch": [
+    {
+     "see": "If you think “So feelings do not exist”:",
+     "means": "The picture does not say that. There may well be something in each box.",
+     "next": "Notice that the word does not get its meaning from there alone."
+    },
+    {
+     "see": "If you say “I would describe my beetle”:",
+     "means": "The game allows only words that all share.",
+     "next": "See that the word would then not be private."
+    },
+    {
+     "see": "If you find the game silly:",
+     "means": "It is meant to be odd.",
+     "next": "Ask whether feeling words work like that. Wittgenstein says no."
+    },
+    {
+     "see": "If nothing comes to mind for tired:",
+     "means": "Think of yawning, lying down and going to bed early.",
+     "next": "See how one learned the word with all of these."
+    }
+   ],
+   "values": {
+    "in one box there is a button, in another a bean, in the third a scrap of paper": "In one box there is a button, in another a bean, in the third a scrap of paper.",
+    "one can talk, though the things differ": "One can talk, though the things differ.",
+    "one box is empty": "One box is empty.",
+    "even an empty box changes nothing in the talk": "Even an empty box changes nothing in the talk.",
+    "the thing in one box changes every hour": "The thing in one box changes every hour.",
+    "nobody could object, for nobody sees it": "Nobody could object, for nobody sees it.",
+    "all boxes hold a bean, but nobody knows it": "All boxes hold a bean, but nobody knows it.",
+    "it is true, yet no one has a reason to say it": "It is true, yet no one has a reason to say it."
+   }
+  },
+  "really-private": {
+   "title": "Secret or really private?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The language:\n{l}",
+   "say": "1. Could somebody else learn it, if you wanted them to? Write how. Compare:\n{h}\n2. One day you use the word wrongly. Who or what could show it?\n3. Is it secret or really private? Compare:\n{o}\n4. An objection: somebody alone from birth makes signs for berries. Could the signs be wrong? What shows it?\n5. Write your best sentence for Wittgenstein and your best one against him.",
+   "watch": [
+    {
+     "see": "If you call everything private that you have not told:",
+     "means": "Not told is not the same as cannot be told.",
+     "next": "Ask whether one could learn it with your help."
+    },
+    {
+     "see": "If you say “My memory would show it”:",
+     "means": "Then the memory is witness and judge at once.",
+     "next": "Look for something besides the memory."
+    },
+    {
+     "see": "If the person alone seems to break the argument:",
+     "means": "Many have raised this. Others could learn the signs too.",
+     "next": "Think about it, since whether that is enough is argued."
+    },
+    {
+     "see": "If you want to know who is right in the end:",
+     "means": "Philosophers still disagree.",
+     "next": "Say which step convinces you least, and why."
+    }
+   ],
+   "values": {
+    "a diary in letters that you made up yourself": "A diary in letters that you made up yourself.",
+    "by comparing how often each sign comes up, or if you give the key": "By comparing how often each sign comes up, or if you give the key.",
+    "it is secret, not private in Wittgenstein's sense": "It is secret, not private in Wittgenstein's sense.",
+    "a word that you have only for yourself, for the smell before the rain": "A word that you have only for yourself, for the smell before the rain.",
+    "you could take somebody out with you and say it then": "You could take somebody out with you and say it then.",
+    "it can be learned, because the smell is there for others too": "It can be learned, because the smell is there for others too.",
+    "a word for how your stomach feels before a test": "A word for how your stomach feels before a test.",
+    "it can be learned, because it hangs together with things that show": "It can be learned, because it hangs together with things that show.",
+    "the sign “S” for an inner something that has no cause, no sign and no description": "The sign “S” for an inner something that has no cause, no sign and no description.",
+    "no way is to be found": "No way is to be found.",
+    "this is the case that the argument is about": "This is the case that the argument is about.",
+    "you can say when it comes, and what you do then: walk up and down, go quiet": "You can say when it comes, and what you do then: walk up and down, go quiet."
+   }
+  }
+ },
+ "lines": {
+  "g1.r1": "They see the same mailbox and know how the word is used.",
+  "g1.r2": "The others see how he goes at it.",
+  "g1.r3": "Somebody in the class may know that it is Canberra.",
+  "g1.r4": "Her sister knows the word as well and objects.",
+  "g1.r5": "A secret writing can be worked out. So it is not private in the sense meant here.",
+  "g1.r6": "He sees the bird too.",
+  "g1.r7": "It can be heard by all.",
+  "g1.r8": "Nervousness shows, so his sister can speak of it too.",
+  "g1.r9": "Tiredness, too, has its signs.",
+  "g1.r10": "Anyone can hold a ruler to it.",
+  "g1.r11": "She knows how people use it.",
+  "g1.r12": "The friend has learned them too.",
+  "g1.r13": "The counter does not depend on what she believes.",
+  "g1.r14": "He can lay the feather beside the drawing.",
+  "g1.r15": "He can pour the water out cup by cup and count.",
+  "g1.r16": "The calculator shows 102.",
+  "g1.r17": "The needle shows the direction, whatever he thinks.",
+  "g1.r18": "The door settles it.",
+  "g1.r19": "She can count the marks.",
+  "g1.r20": "He can hold one against the other.",
+  "g1.r21": "She only has to put her hand outside.",
+  "g1.r22": "The timer does not go by her feeling.",
+  "g1.r23": "He can set them side by side.",
+  "g1.r24": "The sign says where it comes from.",
+  "g1.r25": "Nothing but his impression says that it is the same. This is the case in the diary.",
+  "g1.r26": "“Seems” is all there is here.",
+  "g1.r27": "She has only the word that she gives herself.",
+  "g1.r28": "Without a sort one does not even know what “the same” would mean.",
+  "g1.r29": "She asks the same witness twice.",
+  "g1.r30": "The calendar shows only that he wrote “S,” not that it was right.",
+  "g1.r31": "The table is itself only remembered. It cannot test the memory.",
+  "g1.r32": "If all counts as right, nothing can be wrong.",
+  "g1.r33": "To be sure is not yet to be right. And nothing could show the difference.",
+  "g1.r34": "If nobody could ever learn it, nobody could correct it.",
+  "g1.r35": "The promise does not help. Whether he keeps it, only his impression says.",
+  "g1.r36": "What she compares it with is itself only an impression.",
+  "g1": "Suppose that the person is wrong. How could it come to light? Tap one. Then tap the check mark.",
+  "g1.o": "others could notice it",
+  "g1.t": "alone, but by something outside one’s memory",
+  "g1.n": "by nothing: what seems right to them is all there is",
+  "g2.r1": "This is the heart of it.",
+  "g2.r2": "Otherwise thinking and following would be one and the same.",
+  "g2.r3": "This is where the argument ends up.",
+  "g2.r4": "So they are not private in the sense meant here.",
+  "g2.r5": "A place for the sign in a language is missing.",
+  "g2.r6": "But then it does not serve as the name of what is in the box.",
+  "g2.r7": "It is like buying a second copy of the same newspaper to check the first.",
+  "g2.r8": "Naming needs a place in a language for the new word.",
+  "g2.r9": "In the case of “S” they cannot.",
+  "g2.r10": "He is the only judge, and he goes by his impression.",
+  "g2.r11": "That is the conclusion in one sentence.",
+  "g2.r12": "The beetle in the box is told against this thought.",
+  "g2.r13": "Then nobody could learn or correct the word.",
+  "g2.r14": "Paying attention does not make a rule.",
+  "g2.r15": "If one cannot be wrong, one cannot be right either.",
+  "g2.r16": "On this picture language begins as something private.",
+  "g2.r17": "This picture of naming is what is under attack.",
+  "g2.r18": "“This one is called S” already takes much for granted.",
+  "g2.r19": "There one finds only a further impression.",
+  "g2.r20": "Just this is said to be impossible.",
+  "g2.r21": "What “in the same way” means here remains open.",
+  "g2.r22": "A question of good manners, not of this argument.",
+  "g2.r23": "One finds that out by watching children.",
+  "g2.r24": "Nothing about words is said here.",
+  "g2.r25": "That may be so. The argument is about words with a meaning.",
+  "g2.r26": "A piece of advice, and perhaps a good one.",
+  "g2.r27": "It is about how much one can remember, not about what words mean.",
+  "g2.r28": "One could count this in a dictionary.",
+  "g2.r29": "They share it. How often this happens is a question for research.",
+  "g2.r30": "One would have to test it with many people.",
+  "g2.r31": "A question for people who break codes.",
+  "g2.r32": "The argument does not dispute this and does not need it.",
+  "g2": "What does this sentence have to do with the argument about private language? Tap one. Then tap the check mark.",
+  "g2.s": "the argument says so",
+  "g2.d": "the argument is against this",
+  "g2.o": "the argument says nothing about it"
+ }
+}

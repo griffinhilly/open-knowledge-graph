@@ -1,0 +1,158 @@
+{
+ "title": "Graphing linear equations",
+ "intro": "You are learning to draw the line that shows every pair that makes an equation true.",
+ "errors": {
+  "plots-the-slope-as-a-point": {
+   "means": "You marked the slope as a point, but it is a move from one point to the next.",
+   "next": "Start on the line, then go across and up or down."
+  },
+  "mixes-up-level-and-upright": {
+   "means": "You swapped a level line and an upright line.",
+   "next": "Write down three points that fit the equation."
+  },
+  "trusts-two-points": {
+   "means": "Two points always lie on some line, even if one is wrong.",
+   "next": "Work out a third point."
+  },
+  "thinks-the-line-ends-at-the-points": {
+   "means": "You counted only the marked points, but every pair that fits lies on the line.",
+   "next": "Put x = 1.5 in and mark that point too."
+  },
+  "doubts-nothing": {
+   "means": "There is a mistake here, even though the last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "reads-the-graph-as-a-picture": {
+   "means": "You read the line as a road seen from the side.",
+   "next": "Read the words on both axes."
+  },
+  "forgets-that-things-are-whole": {
+   "means": "You allowed parts of things that only come whole.",
+   "next": "Ask whether you can buy half of one."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim or answer may sound right, but trying it shows something else.",
+   "next": "Put numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "forgets-the-start": {
+   "means": "You left out the number at the start.",
+   "next": "Put 0 in for x. What is y there?"
+  }
+ },
+ "tasks": {
+  "pick-the-right-graph": {
+   "title": "Pick the right graph",
+   "about": "This checks that you can match an equation with its line. Here “1/3x” means one third of x."
+  },
+  "two-points-to-draw-with": {
+   "title": "Find the crossings",
+   "about": "This checks that you can find where a line meets an axis."
+  },
+  "on-the-line-or-off": {
+   "title": "On the line or off?",
+   "about": "This checks that you can draw, read and test lines."
+  },
+  "one-line-three-ways": {
+   "title": "One line, three ways",
+   "materials": "squared paper, a ruler, three pencils or three kinds of marks",
+   "setup": "Your line is {e}.",
+   "say": "1. Mark {b}. From there go {g}. Make small crosses.\n2. Put y = 0 in, then x = 0. Mark {c} with small circles.\n3. Make a table for x = {t}.\nCheck: {v}. Make small squares.\n4. Lay a ruler along all marks. Do they lie on one line?\n5. Test one point on the line that you did not mark. Then test one point off it.\n6. Write two sentences. Which way was quickest here? When is another better?",
+   "watch": [
+    {
+     "see": "If one mark is off the line:",
+     "means": "One way has a slip.",
+     "next": "Do that point again, using the other marks as a guide."
+    },
+    {
+     "see": "If your slope steps go the wrong way:",
+     "means": "A minus was lost.",
+     "next": "Walk the line from left to right with a finger."
+    },
+    {
+     "see": "If your line stops at the last mark:",
+     "means": "The marks are only some of its points.",
+     "next": "Draw past them and put small arrows at the ends."
+    },
+    {
+     "see": "If all marks fit:",
+     "means": "Three ways agree, which is a strong check.",
+     "next": "Try a line through (0, 0) and find which way fails there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grli.i1": "Which point lies on the line? Tap one. Then tap the check mark.",
+  "grli.i1.why": "2 · 3 − 1 = 5.",
+  "grli.i2": "Which point does not lie on the line? Tap one. Then tap the check mark.",
+  "grli.i2.why": "x = 4 gives 0. x = −1 gives 1 + 4 = 5.",
+  "grli.i3": "You marked (0, 2). Where is the next point? Tap one. Then tap the check mark.",
+  "grli.i3.why": "Rise 3 over run 4 leads to (4, 5).",
+  "grli.i4": "You marked (0, 3). Where is the next point? Tap one. Then tap the check mark.",
+  "grli.i4.why": "−2 is −2/1. It leads to (1, 1).",
+  "grli.i5": "What does the graph look like? Tap one. Then tap the check mark.",
+  "grli.i5.why": "y is always 5, and x may be anything.",
+  "grli.i6": "What does the graph look like? Tap one. Then tap the check mark.",
+  "grli.i6.why": "x is always −2, and y may be anything.",
+  "grli.i7": "Which line is it? Tap one. Then tap the check mark.",
+  "grli.i7.why": "Every point of the x-axis has y = 0.",
+  "grli.i8": "Which equation holds for all of them? Tap one. Then tap the check mark.",
+  "grli.i8.why": "Only the first number stays the same.",
+  "grli.i9": "Which two points are quickest for the drawing? Tap one. Then tap the check mark.",
+  "grli.i9.why": "30/3 = 10 on the x-axis, 30/5 = 6 on the y-axis.",
+  "grli.i10": "Both crossings are (0, 0). What helps? Tap one. Then tap the check mark.",
+  "grli.i10.why": "One point does not fix a line.",
+  "grli.i11": "Which x are handy for a table? Tap one. Then tap the check mark.",
+  "grli.i11.why": "With multiples of 5 every y is a whole number: −1, 1, 3.",
+  "grli.i12": "What does the check show? Tap one. Then tap the check mark.",
+  "grli.i12.why": "From the first to the second it goes 4 up, from the second to the third only 3.",
+  "grli.i13": "What is the risk? Tap one. Then tap the check mark.",
+  "grli.i13.why": "Two points always give some line. A third shows whether it is the right one.",
+  "grli.i14": "Is there a point on the line with x = 0.5? Tap one. Then tap the check mark.",
+  "grli.i14.why": "2 · 0.5 + 1 = 2.",
+  "grli.i15": "What is k? Tap one. Then tap the check mark.",
+  "grli.i15.why": "3k + 2 = 14, so 3k = 12.",
+  "grli.i16": "What changes for y = 5x? Tap one. Then tap the check mark.",
+  "grli.i16.why": "The numbers of the points stay the same. Always read the scale.",
+  "grli.i17": "Which equation could it be? Tap one. Then tap the check mark.",
+  "grli.i17.why": "Down: negative slope. Above 0: positive number at the end.",
+  "grli.i18": "Which equation could it be? Tap one. Then tap the check mark.",
+  "grli.i18.why": "At x = 3 it is 0, and the slope is positive.",
+  "grli.i19": "How do their graphs differ? Tap one. Then tap the check mark.",
+  "grli.i19.why": "For every x its y is 3 more. The slope is the same.",
+  "grli.i20": "How do their graphs differ? Tap one. Then tap the check mark.",
+  "grli.i20.why": "Both go through (0, 0).",
+  "grli.i21": "Is the graph a straight line? Tap one. Then tap the check mark.",
+  "grli.i21.why": "On a line equal steps of x bring equal steps of y.",
+  "grli.i22": "One y is wrong. Which one? Tap one. Then tap the check mark.",
+  "grli.i22.why": "The line goes 3 down each time: 7, 4, 1, −2.",
+  "grli.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i23.why": "The slope is −2: go 2 down, to (1, 1).",
+  "grli.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i24.why": "x = 0 gives −3y = 6, so y = −2.",
+  "grli.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "grli.i25.why": "(1/2) · 2 − 1 = 0, so (2, 0) fits.",
+  "grli.i26": "What does it tell? Tap one. Then tap the check mark.",
+  "grli.i26.why": "Steeper means more miles in each hour.",
+  "grli.i27": "What does the graph tell about those minutes? Tap one. Then tap the check mark.",
+  "grli.i27.why": "A level line means that y, the distance, does not change. It says nothing about hills.",
+  "grli.i28": "What should the drawing for 0 to 5 tickets be? Tap one. Then tap the check mark.",
+  "grli.i28.why": "You buy 0, 1, 2, 3, 4 or 5 tickets, never half a ticket.",
+  "grli.i29": "Where does the line cross the x-axis? Tap one. Then tap the check mark.",
+  "grli.i29.why": "−(3/2) · 4 + 6 = 0.",
+  "grli.i30": "How do you start the drawing? Tap one. Then tap the check mark.",
+  "grli.i30.why": "Divide by 2 first: y = 3x + 4."
+ }
+}

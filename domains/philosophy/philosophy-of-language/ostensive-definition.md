@@ -20,56 +20,82 @@ status: validated
 # Ostensive Definition and the Problem of Pointing
 
 ## Core Idea
-Ostensive definition—pointing at an object and saying its name—seems the most primitive way to teach and learn language. Yet Wittgenstein showed that pointing alone cannot fix meaning: the same gesture could mean different things depending on context (the shape? the color? the material?). Ostensive definition works only within a language-game where participants already share understanding of what is being defined. Pointing is not a foundation for language but depends on language.
+Someone points at a red cup and says “tock.” What does the word mean? It could mean cup, red, one, clay or the name of this cup. Explaining a word by pointing is called ostensive definition. The philosopher Ludwig Wittgenstein argued that it works only if you already know what sort of word is coming.
+
+## How It's Best Learned
+1. Take a thing from the table. Make up a word for one feature of it, such as its color.
+2. Point at it and say the word. Write down five things a stranger could take it to mean.
+3. Choose a second thing so that three of the five fall away.
+4. Choose a third so that only one meaning is left.
+5. Now do it with a single sentence: “This color is called ...”
+6. Ask yourself what the stranger had to know already to understand that sentence.
+
+Stuck? Go through the list: thing, part, color, shape, stuff, number, place, name.
+
+## Common Misconceptions
+- “If I point exactly enough, it is clear.” The finger can hit the cup perfectly. It still does not say whether cup, red or one is meant.
+- “Then pointing is useless.” It helps every day, because the other person mostly knows what sort of word is coming.
+- “With enough examples everything is settled.” Each example rules something out. But someone has to know what to look for: color, shape or number.
+- “It is only about small children.” It is about you too. To learn the word “ocher,” you must know that it is a word for a color.
 
 ## Questions
 
 ```yaml
-- question: "A parent points to a red apple and says 'apple' to teach their toddler the word. The toddler then says 'apple' while pointing at an orange. What does Wittgenstein's analysis suggest this reveals?"
+- question: "A father points at a red apple and says “apple.” Later the child points at an orange and says “apple.” What does this show best?"
   type: multiple-choice
   options:
-    - "The toddler has failed to learn the word and the ostensive definition should be repeated more often"
-    - "The pointing gesture underdetermines what is being named — the toddler may have learned 'fruit,' 'round,' 'red,' or simply 'pointing at food,' rather than the category 'apple'"
-    - "The toddler has successfully learned the word but is applying it incorrectly due to perceptual error"
-    - "Ostensive definition works only when the object pointed at has a single salient property"
+    - "The finger was not held close enough to the apple."
+    - "“Round,” “fruit” and “food” fitted the first time too."
+    - "The child cannot yet tell red and orange apart."
+    - "An apple has only one feature that one can really see."
   answer: 1
-  explanation: "This is Wittgenstein's core problem with ostensive definition. Any pointed-at object has indefinitely many properties — color, shape, material, category, size, spatial location. The physical gesture of pointing selects none of them. To correctly interpret 'apple' as naming the object-type rather than its color or shape, the learner must already know that words in this context name object categories. But that prior understanding is itself linguistic competence — so ostensive definition presupposes the very knowledge it is supposed to produce."
+  explanation: "The finger did not say which feature counted. The child has made sense of it, only not the sense that was meant. One more example, and the word “orange,” will help."
 
-- question: "Wittgenstein argues that ostensive definition cannot be the foundation of language learning. What is his core reason?"
+- question: "Why, in Wittgenstein’s view, can pointing not be the first beginning of all language?"
   type: multiple-choice
   options:
-    - "Pointing is physically imprecise and often ambiguous in direction, especially at a distance"
-    - "To interpret a pointing gesture, the learner must already understand what kind of thing is being named — object, color, shape — which requires prior linguistic competence that the definition was supposed to create"
-    - "Adults rely on ostension too rarely for it to be a significant mechanism of vocabulary acquisition"
-    - "Ostensive definitions work for concrete nouns but break down for verbs, adjectives, and abstract concepts"
-  answer: 1
-  explanation: "The pointing gesture itself is interpretively underdetermined. What resolves the ambiguity — is 'red' naming the color or the object? — is the learner's prior grasp of the relevant category. They must already know that words can name objects-as-opposed-to-colors, or colors-as-opposed-to-shapes. That prior understanding is a piece of linguistic competence. So the ostensive definition presupposes the competence it was supposed to produce — making it circular as a foundational account of meaning."
+    - "Fingers are never quite exact, above all from far away."
+    - "It works for things that one can touch, but not for verbs."
+    - "One must already know what sort of word is being explained."
+    - "Grown-ups point much too seldom for that."
+  answer: 2
+  explanation: "The finger does not say whether a thing, a color or a number is meant. Someone who understands it already knows that there are words for colors and words for things. The other points may be partly true, but they are not his reason."
 
-- question: "A private ostensive definition — pointing inwardly at your own sensation and saying 'S' to fix the meaning of that sensation — can ground a language intelligible only to yourself."
+- question: "You look into yourself, say “S” and think: “From now on this feeling is called S.” In Wittgenstein’s view the word now has a meaning."
   type: true-false
   answer: false
-  explanation: "This is Wittgenstein's private language argument. For a word to mean anything, there must be a standard of correctness — a way to distinguish correct from incorrect applications. In a private language, the only standard is the individual's memory of the original sensation. But memory cannot provide a genuine standard: 'whatever is going to seem right to me is right' eliminates the distinction between seeming right and being right. Correctness requires a community and shared practices, not a private act of inner pointing."
+  explanation: "Here even the sort of word is missing, and nobody could tell a right use from a wrong one, not even you. The page on private language says more about this."
 
-- question: "Ostensive definition is substantially useless as a teaching tool and has no role in language learning."
+- question: "Wittgenstein thinks that explaining a word by pointing is of no use."
   type: true-false
   answer: false
-  explanation: "Wittgenstein's point is not that ostensive definition never works but that it cannot be the ultimate foundation for language. Ostensive definition works within a language-game where participants already share understanding of what kind of definition is being given. A parent pointing at a cup and saying 'blue' successfully teaches the color concept to a child who already understands that words can name colors — who is already participating in the relevant language-game. The pointing gesture works because it is embedded in a prior framework of shared practices, not because it creates meaning from scratch."
+  explanation: "It is useful as soon as the place for the word is there. Someone who knows color words understands “This is ocher” at once."
 
-- question: "Explain why Wittgenstein says that ostensive definition 'presupposes' language rather than creating it."
+- question: "A guide points at a wall and says: “That is ocher.” What must you already know to understand this?"
   type: short-answer
-  answer: "Any ostensive definition — pointing at something and saying a word — leaves open what exactly is being named: the object, its color, its shape, the category it belongs to, its spatial location, or countless other properties. To resolve this ambiguity, the learner must already understand the kind of definition being given. That prior understanding — 'words in this context name object categories' — is itself a piece of linguistic competence. So ostensive definition cannot create language from nothing: it works only when participants already share the background understanding (language games, forms of life) that tells them how to interpret the pointing gesture. Language is presupposed, not produced."
-  explanation: "The empiricist picture — building language from scratch by labeling bare sensory experience — fails because the labeling act is already interpretation, and interpretation requires a prior framework. Wittgenstein's alternative is that language is 'caught' through participation in shared social practices: joint attention, turn-taking, structured activities that establish what words are about before any explicit definition is given."
+  answer: "That a color word is coming, and not a word for the wall, the stone or the house. So you must know that there are words for colors, and how one uses them."
+  explanation: "The sentence “This color is called ocher” would tell you the sort of word. But only someone who knows the word “color” can understand that. So pointing builds on language that is already there."
 ```
 
 ## Explainer
 
-From your study of Wittgenstein's language games, you already know that meaning is not a fixed property words have in isolation — it emerges from the practices, rules, and shared forms of life within which language is embedded. Ostensive definition is the most ancient and intuitive theory of how meaning gets established: you point at an object and say a word, and the learner comes to associate the word with the thing. It seems like the bedrock of language acquisition. Wittgenstein's devastating insight is that this apparent foundation is itself already dependent on language.
+You are a guest in a far country. Your host points at a red clay cup and says “tock.”
 
-Here is the problem. When you point at a red apple and say "apple," what exactly does your gesture indicate? You might mean: the object in front of you, the color of it, the shape of it, the species of plant it came from, the surface texture, the category of fruit, or any number of other features. The physical act of pointing — the gesture itself — does not determine which feature is being named. The same is true of any ostensive act. If I point at your dog and say "dog," I might be pointing at the animal, at the color of its fur, at the concept of domesticity, at the breed, or at a spatial location. The pointed-at object has indefinitely many properties, and the finger-pointing gesture selects none of them on its own.
+What does it mean? It could be cup, red, clay, one, drink or the name of this cup. Everything fits. The finger cannot say which. It points at the whole cup. Pointing at “its color” looks just like pointing at “its shape.”
 
-What resolves the ambiguity? The answer is that the learner must already have a grasp of the relevant **category** — they must know in advance that words can name *objects* as opposed to colors, or colors as opposed to shapes. They must understand the *kind* of definition being given. But this prior understanding is itself a piece of linguistic competence. As Wittgenstein puts it: "An ostensive definition can be variously interpreted in every case." You cannot establish even the first word without a prior framework that tells you what the pointing gesture is doing. The definition presupposes the very competence it is supposed to produce.
+Now your host points at a red paper star and says “tock” again. So cup, clay and drink fall away, because a star is no cup and paper is no clay. The name of the cup falls away too. “One” and “red” are left.
 
-This has profound implications for theories of **language acquisition** and for philosophical accounts of **reference**. The empiricist picture — that we build language from scratch by labeling bare sensory experience — is undermined. Children do not learn language by passively receiving labels; they are already participating in structured social practices (joint attention, turn-taking, shared activities) that establish what words are about before any explicit definition is given. **Shared forms of life** — Wittgenstein's phrase — do the foundational work that pure ostension cannot do. Language is caught, not taught through pointing alone.
+Then your host points at two red wooden boxes and says “tock.” Now “one” falls away, because there are two. “Red” is left.
 
-The practical upshot is that there is no such thing as a **private ostensive definition** — an act of naming one's own inner experience that grounds meaning purely in the individual's mental act of pointing inward. Wittgenstein uses this argument against the possibility of a **private language**: a language whose terms refer to one's own private sensations and could in principle only be understood by oneself. Such a language is impossible because there would be no way to establish that any repeated use of a word correctly tracks the same type of experience — correctness requires a standard, and a standard requires a community. Ostensive definition, it turns out, is a social achievement from the very first gesture.
+Well done. But you could do that only because you knew what one may ask about: color, shape, stuff and number.
+
+A single sentence would have worked at once: “This color is called tock.” But you would have had to know the word “color” already.
+
+Ludwig Wittgenstein looked at this closely. His book “Philosophical Investigations” was printed in 1953, after his death.
+
+Many had thought that language begins with pointing and naming. He answered that pointing explains a word only when it is already clear what place the word is to have.
+
+Where does that place come from? He looks at what people do together. They fetch things, ask for things, play and count. In this doing, words have their places.
+
+He does not say that pointing is useless. It is one of the best ways to teach a word, once the place for it is there.
 

@@ -1,0 +1,933 @@
+{
+ "topic": "double-negatives-standard-usage",
+ "learner": "self",
+ "understand": {
+  "rule": "standard English, the kind asked for in school texts, applications and most papers, marks a negation once in a clause: “I don’t need any help” or “I need no help”",
+  "concord": "many dialects of English and many languages mark it at several places: “I don’t need no help.” That is a rule of its own, called negative concord; everybody understands: no help",
+  "setting": "neither is more logical; the setting decides; somebody who speaks one kind at home and writes another in an application knows two sets of rules",
+  "pairs": "pairs: nothing and anything, nobody and anybody, nowhere and anywhere, never and ever, no and any",
+  "hardly": "hardly, barely and scarcely count as negations in standard English: “I can hardly see”",
+  "cancel": "“not unhappy,” “not impossible” are standard: here the second part turns the first one round, but gently: “not unhappy” is less than “happy”",
+  "clauses": "two negations in two clauses are in order: “I don’t know why nobody came”",
+  "history": "Shakespeare wrote “I cannot go no further”; the form is old",
+  "logic": "two minuses make a plus in arithmetic; language is not arithmetic"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "tells one negation, one marked twice, and two that turn each other round"
+  },
+  "standard": {
+   "claim": "transfer",
+   "does": "finds the standard version with the same meaning"
+  },
+  "two-settings": {
+   "claim": "transfer",
+   "does": "writes one message for two settings"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares negation in several languages and in old English"
+  }
+ },
+ "errors": {
+  "thinks-it-is-marked-once": {
+   "looks": "takes it for one negation, marked once",
+   "suggests": "the meaning is one simple no",
+   "next": "Count the negative words in the clause, also hardly and the n’t."
+  },
+  "thinks-it-is-marked-twice": {
+   "looks": "takes it for one negation marked twice",
+   "suggests": "there are two negative things in it",
+   "next": "Does the second one only make the no stronger? Or does it turn it round, or stand in another clause?"
+  },
+  "thinks-they-turn-round": {
+   "looks": "takes them for two that turn each other round",
+   "suggests": "two minuses make a plus in arithmetic",
+   "next": "Ask what a listener understands: no, or a careful yes?"
+  },
+  "changes-the-meaning": {
+   "looks": "takes a version that says something else",
+   "suggests": "it is standard English",
+   "next": "Say in simple words what was meant; then compare."
+  },
+  "does-not-fit-the-setting": {
+   "looks": "takes a form or an answer that does not fit the setting or the facts",
+   "suggests": "one often hears it",
+   "next": "For whom is this text? And is it true of all kinds of English?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-negations",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "negations",
+    "groups": {
+     "o": "One no, marked once",
+     "c": "One no, marked at two or more places (a rule in many dialects)",
+     "t": "Two that turn each other round"
+    },
+    "items": [
+     {
+      "t": "I don’t have any money.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "I don’t have no money.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "I’m not without money.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "She is not unfriendly.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "She is not friendly to anybody.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "She ain’t friendly to nobody.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "We never go nowhere on Sundays.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "We never go anywhere on Sundays.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "It isn’t impossible to get there on Sundays.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "Nobody told me anything.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "Nobody told me nothing.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "Nobody was unmoved by the song.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "He can’t hardly walk in those boots.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "He can hardly walk in those boots.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "His walk in those boots was not ungraceful.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "There is nothing in the box.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "There ain’t nothing in the box.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "The box is not useless, though it is empty.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "I did not see nobody at the gate.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "I saw nobody at the gate.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "It is not unusual to see somebody at the gate.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "The soup is not untasty.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "The soup has no taste at all.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "The soup don’t have no taste.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "They have not asked for any help.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "They have not never asked for no help.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "They don’t dislike help.",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "You won’t find that book nowhere.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "You won’t find that book anywhere.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "That book is not unknown to me.",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "I have barely slept this week.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "I ain’t barely slept this week.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "I’m not unaware that you have slept badly.",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     },
+     {
+      "t": "She is unfriendly to everybody.",
+      "g": "o",
+      "w": "o12",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "The useless old lamp is still in the box.",
+      "g": "o",
+      "w": "o13",
+      "e": {
+       "c": "thinks-it-is-marked-twice",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "She went out without no coat.",
+      "g": "c",
+      "w": "c12",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "t": "thinks-they-turn-round"
+      }
+     },
+     {
+      "t": "Nobody left without a coat.",
+      "g": "t",
+      "w": "t12",
+      "e": {
+       "o": "thinks-it-is-marked-once",
+       "c": "thinks-it-is-marked-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-meaning-standard",
+   "can": "standard",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "standard",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“We didn’t get no answer.” (There was no answer.)",
+      "a": "We didn’t get any answer.",
+      "no": {
+       "We got some of the answers.": "changes-the-meaning",
+       "We ain’t got any answer.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I don’t know nothing about it.” (I know not a thing.)",
+      "a": "I don’t know anything at all about it.",
+      "no": {
+       "I know something about it.": "changes-the-meaning",
+       "I don’t know nothing of it.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“He can’t hardly hear what we say.”",
+      "a": "He can hardly hear what we say.",
+      "no": {
+       "He can hear all that we say.": "changes-the-meaning",
+       "He can’t barely hear us.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Nobody never told us.”",
+      "a": "Nobody ever told us.",
+      "no": {
+       "Somebody once told us.": "changes-the-meaning",
+       "Nobody didn’t tell us.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“She doesn’t go nowhere without her hat.”",
+      "a": "She doesn’t go anywhere without her hat.",
+      "no": {
+       "She goes everywhere without her hat.": "changes-the-meaning",
+       "She don’t go anywhere without her hat.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“You are not unwelcome,” writes an aunt.",
+      "a": "You may come, but she says it coolly.",
+      "no": {
+       "You must not come under any condition.": "changes-the-meaning",
+       "It is a mistake; she must write “welcome.”": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I don’t disagree.”",
+      "a": "I am more or less of your opinion.",
+      "no": {
+       "I am strongly against it.": "changes-the-meaning",
+       "I have no opinion, for the two cancel to zero.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I can’t get no peace here,” sings a singer (an invented line).",
+      "a": "The singer finds no peace.",
+      "no": {
+       "The singer finds a lot of peace, for two negations make a yes.": "changes-the-meaning",
+       "The line means nothing, because it is wrong.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A friend from a region where people say it like this tells you, “I ain’t got no time.”",
+      "a": "“All right, then tomorrow.”",
+      "no": {
+       "“Oh good, then you do have time!”": "changes-the-meaning",
+       "“That is wrong, say it again.”": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same friend writes an application and asks you to check it.",
+      "a": "“I have never missed a day.”",
+      "no": {
+       "“I have missed a day now and then.”": "changes-the-meaning",
+       "“I haven’t never missed a day.”": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I don’t know why nobody came.” A friend says that this is a double negative.",
+      "a": "It is in order: two clauses, each with its own no.",
+      "no": {
+       "It must be “why anybody came.”": "does-not-fit-the-setting",
+       "It means that everybody came.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Not nobody but you can help me.”",
+      "a": "Nobody but you can help me.",
+      "no": {
+       "Anybody but you can help me.": "changes-the-meaning",
+       "Not nobody but only you can help me.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“I haven’t seen him, I don’t think.”",
+      "a": "everyday English: a no with a careful remark behind it",
+      "no": {
+       "a yes, since there are two negations in it": "changes-the-meaning",
+       "a sentence that nobody understands in any region": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Two negatives make a positive, so ‘I don’t want none’ means ‘I want some.’”",
+      "a": "Listeners understand “none”; a language is not arithmetic.",
+      "no": {
+       "That’s right, and speakers do want some when they say it.": "changes-the-meaning",
+       "That’s right for all the languages of the world.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In Spanish one says “No veo nada,” word for word “Not I see nothing.”",
+      "a": "I see nothing at all.",
+      "no": {
+       "I see something.": "changes-the-meaning",
+       "It is bad Spanish.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a study, linguists looked at 206 languages: in 170 of them a word such as “nobody” stands together with a “not.”",
+      "a": "Marking a no twice is common in the world.",
+      "no": {
+       "Most languages have no word for “not.”": "changes-the-meaning",
+       "Standard English is the only one with a rule.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Shakespeare has a character say, “I pray you bear with me, I cannot go no further.”",
+      "a": "She cannot walk on; her strength is gone.",
+      "no": {
+       "She can walk a little further.": "changes-the-meaning",
+       "She has made a slip that a printer overlooked.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“I didn’t do nothing wrong,” somebody says, very upset.",
+      "a": "The person said that they had done nothing wrong.",
+      "no": {
+       "The person admitted having done something wrong.": "changes-the-meaning",
+       "The person said that they hadn’t done nothing wrong.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Hardly nobody was there.” (Only two people were.)",
+      "a": "Hardly anybody was there.",
+      "no": {
+       "Nearly everybody was there.": "changes-the-meaning",
+       "Hardly nobody wasn’t there.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“It’s not that I don’t like it.”",
+      "a": "It is standard: two clauses, and the second is denied.",
+      "no": {
+       "It is a double negative and must be mended.": "does-not-fit-the-setting",
+       "It says that the person does not like it.": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“I don’t have any, neither.” For a formal letter:",
+      "a": "I don’t have any, either.",
+      "no": {
+       "I have one of the two.": "changes-the-meaning",
+       "I don’t have none, neither.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“We hadn’t scarcely sat down when the bell rang.”",
+      "a": "We had scarcely sat down when the bell rang.",
+      "no": {
+       "We had been sitting for a long time when the bell rang.": "changes-the-meaning",
+       "We hadn’t barely sat down when the bell rang.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You are writing a play. A farmer in it speaks as people in his region do.",
+      "a": "Leave it, for it belongs to his way of speaking.",
+      "no": {
+       "Change it, for a printed text needs standard English.": "does-not-fit-the-setting",
+       "Change it to “I said something.”": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You write “not uninteresting” three times on one page of a report.",
+      "a": "a plain “interesting,” or a reason",
+      "no": {
+       "a “not not interesting,” to be safe": "does-not-fit-the-setting",
+       "a plain “boring”": "changes-the-meaning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“There isn’t nobody who doesn’t like cake.”",
+      "a": "Everybody likes cake.",
+      "no": {
+       "Nobody likes cake.": "changes-the-meaning",
+       "Somebody does not like cake.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Don’t you want no soup?” For a letter to guests:",
+      "a": "Don’t you want any soup?",
+      "no": {
+       "Don’t you want all the soup?": "changes-the-meaning",
+       "Don’t you want none of the soup?": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A test asks for standard English: “He didn’t bring ___ to eat.”",
+      "a": "anything",
+      "no": {
+       "everything": "changes-the-meaning",
+       "nothing": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A test asks for standard English: “He brought ___ to eat, so we were hungry.”",
+      "a": "nothing",
+      "no": {
+       "something": "changes-the-meaning",
+       "not nothing": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A classmate says, “People who say ‘I don’t want none’ can’t think logically.”",
+      "a": "They follow a rule that many languages have, too.",
+      "no": {
+       "They mean that they want some, and say it badly.": "changes-the-meaning",
+       "They have simply never learned any rules at all.": "does-not-fit-the-setting"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I don’t want nothing but peace and quiet.” For a formal text:",
+      "a": "I want nothing but peace and quiet.",
+      "no": {
+       "I want everything but peace and quiet.": "changes-the-meaning",
+       "I don’t want nothing except for peace and quiet.": "does-not-fit-the-setting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-settings",
+   "can": "two-settings",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "you have lost nothing, broken nothing and seen nobody",
+      "f": "the owner of a hall you had borrowed",
+      "v": "a friend, in a voice message"
+     },
+     {
+      "a": "there are no tickets, no seats and no second show",
+      "f": "a notice at the box office",
+      "v": "a character in a play who is angry"
+     },
+     {
+      "a": "nobody told you about the new day, and you never got a letter",
+      "f": "the head of a club",
+      "v": "your cousin, on the phone"
+     },
+     {
+      "a": "you have no time, no ride and no umbrella",
+      "f": "a teacher who invited you",
+      "v": "a line in a song"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "say: {a}",
+   "ask": "write it for {f}: standard English, three to five sentences, one negation in each clause | write it for {v}, as this voice really speaks; use what you hear at home or around you, and don’t make fun of anybody | underline every negative word in both, also hardly, barely, n’t and un- | count: how many marks for one “no”? | write in two sentences what each version does well in its setting | check: does the formal version say exactly the same as the other one?",
+   "watch": [
+    {
+     "see": "the formal version has “not any” five times",
+     "means": "right, but dull",
+     "next": "change to no, nothing, nobody"
+    },
+    {
+     "see": "the second version sounds like a caricature",
+     "means": "nobody around you speaks like that",
+     "next": "write down a sentence that you have really heard"
+    },
+    {
+     "see": "you wrote “not unhappy”",
+     "means": "that is a careful yes",
+     "next": "is this what you want to say?"
+    },
+    {
+     "see": "both versions are the same",
+     "means": "that is fine if you speak like that at home",
+     "next": "then change the greeting and the length"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "other-rules",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Spanish: “No veo nada.” Word for word: not I-see nothing.",
+      "t": "I see nothing."
+     },
+     {
+      "s": "Italian: “Non ho visto nessuno.” Word for word: not I-have seen nobody.",
+      "t": "I have seen nobody."
+     },
+     {
+      "s": "Shakespeare: “I pray you bear with me, I cannot go no further.” (As You Like It)",
+      "t": "I can’t go any further."
+     },
+     {
+      "s": "German: “Ich sehe nichts.” Word for word: I see nothing.",
+      "t": "I see nothing."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "look at: {s} Meaning: {t}",
+   "ask": "underline each negative word in the line and in its meaning; how many marks has each? | write the line in standard English in two ways: with not and any, and with no, nothing or nobody | write it in English with two marks, as in many dialects | which of your three is built most like the line? | ask somebody who speaks another language how it says “I see nothing,” or use a language that you know or learn; note the marks | write three sentences for somebody who says, “Two negatives are illogical”",
+   "watch": [
+    {
+     "see": "you want to say which language is better",
+     "means": "they have different rules",
+     "next": "say what each one does"
+    },
+    {
+     "see": "you know no other language",
+     "means": "take the Shakespeare line, or a grammar from the library",
+     "next": "negation stands in one of the first chapters"
+    },
+    {
+     "see": "you count one mark and are not sure",
+     "means": "look for a word for “not” and a word for “nothing”",
+     "next": "do both stand there?"
+    },
+    {
+     "see": "your answer is long",
+     "means": "choose one example",
+     "next": "one good example is enough: “In Spanish …”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how a dialect builds its negation in detail": "negative-sentence-formation",
+  "“ain’t” by itself": "left out",
+  "who said what about whom": "no group is described as speaking badly"
+ },
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/double-negatives-and-usage",
+  "https://ygdp.yale.edu/phenomena/negative-concord",
+  "https://wals.info/chapter/115",
+  "https://www.gutenberg.org/cache/epub/1523/pg1523.txt",
+  "https://www.gutenberg.org/ebooks/72554 (Lowth 1762, first edition: no rule on two negatives found)",
+  "Spanish “No veo nada”: en.wikipedia.org/wiki/Double_negative; Italian “Non ho visto nessuno” (I saw nobody): mangolanguages.com, Double negatives in Italian; German “ich sehe nichts”: en.wiktionary.org/wiki/nichts; 170 of 206 languages: wals.info/chapter/115; all opened 2026-12-25",
+  "that the form was already getting rare in written English before the grammar books: from a search summary only"
+ ],
+ "lines": {
+  "negations": "How is the negation built?",
+  "negations.o": "one negative word, and its partners are any, ever, anybody",
+  "negations.c": "Two or more negative words in one clause, and together they mean a single no.",
+  "negations.t": "the second negation takes back the first one: the sense is a careful yes",
+  "negations.o1": "“Don’t,” then “any.”",
+  "negations.c1": "“Don’t” and “no,” one meaning: no money.",
+  "negations.t1": "Not without: a little is there.",
+  "negations.t2": "Not and un-: friendly enough.",
+  "negations.o2": "One “not,” and “anybody.”",
+  "negations.c2": "“Ain’t” and “nobody” together: to no one.",
+  "negations.c3": "“Never” and “nowhere”: they stay at home.",
+  "negations.o3": "“Never” and its partner “anywhere.”",
+  "negations.t3": "It is possible, though not easy.",
+  "negations.o4": "“Nobody” is the only negation.",
+  "negations.c4": "“Nobody” and “nothing”: I was told not a thing.",
+  "negations.t4": "All of them were moved.",
+  "negations.c5": "“Can’t” and “hardly” mark the same thing.",
+  "negations.o5": "“Hardly” alone does it.",
+  "negations.t5": "Rather graceful, said with a smile.",
+  "negations.o6": "“Nothing” alone.",
+  "negations.c6": "“Ain’t” and “nothing”: the box is empty.",
+  "negations.t6": "“Not” and “-less” turn round: the box has some use.",
+  "negations.c7": "“Not” and “nobody”: no one was there.",
+  "negations.o7": "“Nobody” alone.",
+  "negations.t7": "One sees it now and then.",
+  "negations.t8": "It tastes all right, said with care.",
+  "negations.o8": "One “no”; “at all” makes it stronger.",
+  "negations.c8": "“Don’t” and “no,” one meaning: without taste.",
+  "negations.o9": "“Not,” then “any.”",
+  "negations.c9": "Three marks and still one meaning: never.",
+  "negations.t9": "Not and dis-: they take it.",
+  "negations.c10": "“Won’t” and “nowhere”: it can’t be found.",
+  "negations.o10": "“Won’t” with the partner “anywhere.”",
+  "negations.t10": "I have heard of it.",
+  "negations.o11": "“Barely” alone makes it small.",
+  "negations.c11": "“Ain’t” and “barely” mark one thing: very little sleep.",
+  "negations.t11": "I do know it.",
+  "standard.i1": "Which version fits a formal text and keeps the meaning?",
+  "standard.i1.why": "“Any” is the partner of “didn’t.” “We got no answer” would do as well.",
+  "standard.i2": "Which version fits a formal text and keeps the meaning?",
+  "standard.i2.why": "“Anything” is the partner of “don’t.” “I know nothing about it” would do as well.",
+  "standard.i3": "Which version fits a formal text and keeps the meaning?",
+  "standard.i3.why": "“Hardly” already holds the negation.",
+  "standard.i4": "Which version fits a formal text and keeps the meaning?",
+  "standard.i4.why": "After “nobody” comes “ever.”",
+  "standard.i5": "Which version fits a formal text and keeps the meaning?",
+  "standard.i5.why": "“Anywhere” is the partner of “doesn’t.” She always wears her hat when she goes out.",
+  "standard.i6": "What does she say?",
+  "standard.i6.why": "“Not unwelcome” is standard and less warm than “welcome.”",
+  "standard.i7": "What is said?",
+  "standard.i7.why": "“Not” and “dis-” turn each other round, and a rest of distance remains.",
+  "standard.i8": "What does the line mean?",
+  "standard.i8.why": "Everybody understands it at once. Song lines may use any kind of English.",
+  "standard.i9": "What is a good answer?",
+  "standard.i9.why": "You have understood. It is a talk among friends, not an application.",
+  "standard.i10": "What do you suggest for “I ain’t never missed a day”?",
+  "standard.i10.why": "For this setting standard English is expected, and the good news must stay.",
+  "standard.i11": "What do you say?",
+  "standard.i11.why": "“Don’t” belongs to “know,” and “nobody” belongs to “came.”",
+  "standard.i12": "How does the standard version go? Tap one. Then tap the check mark.",
+  "standard.i12.why": "“Nobody but you” is one negation with one exception.",
+  "standard.i13": "What is it?",
+  "standard.i13.why": "“I don’t think” makes the statement more careful. In a report one would write “I don’t think that I have seen him.”",
+  "standard.i14": "What is the best answer?",
+  "standard.i14.why": "What a sentence means is shown by the people who use it.",
+  "standard.i15": "What does it mean? Tap one. Then tap the check mark.",
+  "standard.i15.why": "In Spanish, two marks are usual here.",
+  "standard.i16": "What does this show?",
+  "standard.i16.why": "Most languages in this study mark the “no” in the second place too.",
+  "standard.i17": "What does she mean?",
+  "standard.i17.why": "It is from “As You Like It.” Such double marking stands in old books, too.",
+  "standard.i18": "You write it down for a report, as reported speech. Which is fair and in standard English? Tap one. Then tap the check mark.",
+  "standard.i18.why": "The meaning is clear. Turning it into a confession would be unfair.",
+  "standard.i19": "Which version fits a formal text and keeps the meaning?",
+  "standard.i19.why": "After “hardly” comes “anybody.”",
+  "standard.i20": "What is true?",
+  "standard.i20.why": "There is a “but” on the way: “… but it is too expensive.”",
+  "standard.i21": "Which version fits a formal text and keeps the meaning?",
+  "standard.i21.why": "After “not,” standard English has “either.”",
+  "standard.i22": "Which version fits a formal text and keeps the meaning?",
+  "standard.i22.why": "“Scarcely” is negative by itself.",
+  "standard.i23": "What do you do with “I never said nothing”?",
+  "standard.i23.why": "The setting is a voice, not an application.",
+  "standard.i24": "What does a reader wish for?",
+  "standard.i24.why": "It is standard, but it soon sounds like hiding.",
+  "standard.i25": "What did the speaker want to say? Tap one. Then tap the check mark.",
+  "standard.i25.why": "In standard form: “There isn’t anybody who doesn’t like cake.” That is the same as “Everybody likes cake.”",
+  "standard.i26": "Which version fits a formal text and keeps the meaning?",
+  "standard.i26.why": "“Any” is the partner. In a letter, “Would you like some soup?” is friendlier.",
+  "standard.i27": "Which version fits a formal text and keeps the meaning?",
+  "standard.i27.why": "“Nothing” would be right in many dialects. “Everything” changes the sense.",
+  "standard.i28": "Which version fits a formal text and keeps the meaning?",
+  "standard.i28.why": "There is no other negation in the clause, so “nothing” does it.",
+  "standard.i29": "Which answer fits the facts?",
+  "standard.i29.why": "One can compare rules of speech without looking down on anybody.",
+  "standard.i30": "Which version fits a formal text and keeps the meaning?",
+  "standard.i30.why": "“Nothing but” means “only.”",
+  "negations.o12": "Only “un-” is negative here, and nothing turns it back.",
+  "negations.o13": "“-less” alone. It has no partner that turns it round.",
+  "negations.c12": "“Without” and “no” mark the same thing: she had no coat on.",
+  "negations.t12": "“Nobody” and “without” turn round: everybody had a coat."
+ }
+}

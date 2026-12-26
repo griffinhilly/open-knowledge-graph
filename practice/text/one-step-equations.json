@@ -1,0 +1,168 @@
+{
+  "title": "One-step equations",
+  "intro": "You are learning how to find the number that makes an equation true, in one step.",
+  "errors": {
+    "changes-one-side-only": {
+      "means": "A step on one side only makes the two sides unequal.",
+      "next": "Do the same thing on the other side too."
+    },
+    "claims-too-much": {
+      "means": "Your choice says always or never, but it is not that certain.",
+      "next": "Try one case that might break it."
+    },
+    "adds-instead-of-dividing": {
+      "means": "A number times x is undone by dividing, not by adding.",
+      "next": "Say what was done to x, then undo it."
+    },
+    "thinks-zero-is-no-answer": {
+      "means": "Zero and negative numbers can be solutions like any other number.",
+      "next": "Put 0 or the negative number in and check both sides."
+    },
+    "does-not-test-the-claim": {
+      "means": "The claim may sound right, but trying it gives another result.",
+      "next": "Put in the numbers and work out each side."
+    },
+    "goes-by-the-look": {
+      "means": "The letters and numbers alone do not show what can be solved.",
+      "next": "Look for the sign between the two sides."
+    },
+    "mixes-up-expression-and-equation": {
+      "means": "Only an equation says that two sides are equal.",
+      "next": "Check which sign stands in it, if there is one."
+    },
+    "may-be-guessing": {
+      "means": "Nothing in the question points to that answer, so it may be a guess.",
+      "next": "Say in your own words what is asked."
+    },
+    "finds-the-slip-too-late": {
+      "means": "The mistake is made higher up, and your line only carries it on.",
+      "next": "Check the lines from the top, one by one."
+    },
+    "finds-the-wrong-slip": {
+      "means": "The line you chose follows correctly from what stands above it.",
+      "next": "Ask of each line whether it follows from the line above."
+    },
+    "misses-the-reason": {
+      "means": "What you chose does not settle the question.",
+      "next": "Ask whether the answer would change if this part were different."
+    },
+    "reads-equals-as-the-result": {
+      "means": "The equals sign says that both sides have the same value.",
+      "next": "Work out each side and compare."
+    },
+    "thinks-the-solution-moves-too": {
+      "means": "The same step on both sides keeps the solution.",
+      "next": "Solve both equations and compare."
+    },
+    "divides-instead-of-subtracting": {
+      "means": "A number added to x is undone by taking it away.",
+      "next": "Say what was done to x, then undo it."
+    }
+  },
+  "tasks": {
+    "undo-plus-and-minus": {
+      "title": "Undo plus and minus",
+      "about": "This checks that you can solve equations with an added or taken number."
+    },
+    "undo-times-and-divided": {
+      "title": "Undo times and divided",
+      "about": "This checks that you can solve equations with a factor or a divisor."
+    },
+    "same-on-both-sides": {
+      "title": "Same on both sides",
+      "about": "This checks that you can choose a step, set up an equation and find slips."
+    },
+    "cups-and-counters": {
+      "title": "Cups and counters",
+      "materials": "{c}, up to 25 counters (coins, buttons or dried beans), a string or a line on paper; or draw it all",
+      "setup": "The equation is {e}.\nLay the string down the middle as the equals sign. Left: {l}. Right: {r}.\nA cup stands for x, and equal cups hide equal numbers.",
+      "say": "1. How many counters must hide under each cup? Find it with a step on both sides.\nHint: {s}.\n2. Write the step under the equation. Then write the solution.\nCheck: x = {v}.\n3. Put {v} counters under each cup. Compare both sides.\n4. Why can the cups not show {f}? Solve it on paper and check.\n5. Make up a story for {e}. Make up one for an equation with the solution −2.",
+      "watch": [
+        {
+          "see": "If you changed only one side:",
+          "means": "Then the sides are no longer equal.",
+          "next": "Put the counters back and do the step on both sides."
+        },
+        {
+          "see": "If you took counters away where they should be shared:",
+          "means": "Times is undone by divide.",
+          "next": "Count how many equal groups you need."
+        },
+        {
+          "see": "If you never put the solution back in:",
+          "means": "The check finds most slips.",
+          "next": "Read the equation aloud with the number in it."
+        },
+        {
+          "see": "If you say that a cup cannot hide less than nothing:",
+          "means": "You are right, since the model ends there and the rule goes on.",
+          "next": "Use a number line instead."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "eqone.i1": "Which step helps? Tap one. Then tap the check mark.",
+    "eqone.i1.why": "It undoes the + 8, and both sides stay equal: x = 5.",
+    "eqone.i2": "What is x? Tap one. Then tap the check mark.",
+    "eqone.i2.why": "6 times x is 42, so divide: 42 ÷ 6.",
+    "eqone.i3": "Which number is x? Tap one. Then tap the check mark.",
+    "eqone.i3.why": "A third of x is 6, so x is 3 × 6.",
+    "eqone.i4": "What does x have to be? Tap one. Then tap the check mark.",
+    "eqone.i4.why": "−2 + 7 = 5. Check: 5 − 7 = −2.",
+    "eqone.i5": "x is wanted, not −x. What is it? Tap one. Then tap the check mark.",
+    "eqone.i5.why": "The opposite of x is 6, so x is the opposite of 6.",
+    "eqone.i6": "Which value solves it? Tap one. Then tap the check mark.",
+    "eqone.i6.why": "12 ÷ (−4) = −3. Check: −4 × (−3) = 12.",
+    "eqone.i7": "What is the solution? Tap one. Then tap the check mark.",
+    "eqone.i7.why": "0 + 9 = 9. Zero is a number like any other.",
+    "eqone.i8": "Half of x is 9. What is x? Tap one. Then tap the check mark.",
+    "eqone.i8.why": "9 ÷ 0.5 = 18.",
+    "eqone.i9": "What is x here? Tap one. Then tap the check mark.",
+    "eqone.i9.why": "2 thirds are 8, so 1 third is 4 and 3 thirds are 12.",
+    "eqone.i10": "x stands on the right. What is it? Tap one. Then tap the check mark.",
+    "eqone.i10.why": "9 − 14 = −5. The sides of an equation may change places.",
+    "eqone.i11": "Which number makes it true? Just try them. Tap one. Then tap the check mark.",
+    "eqone.i11.why": "12 = 4 + 8. For 2 it is 6 and 10, for 8 it is 24 and 16.",
+    "eqone.i12": "When have you solved an equation? Tap one. Then tap the check mark.",
+    "eqone.i12.why": "x + 4 = 9 is true for 5 and for no other number.",
+    "eqone.i13": "Which of these can you solve for x? Tap one. Then tap the check mark.",
+    "eqone.i13.why": "Only x + 4 = 9 has an equals sign, so only it can be true or false. The others are expressions.",
+    "eqone.i14": "What is the solution of this one? Tap one. Then tap the check mark.",
+    "eqone.i14.why": "0 ÷ 6 = 0, and 6 × 0 = 0 is true.",
+    "eqone.i15": "Which x fits? Tap one. Then tap the check mark.",
+    "eqone.i15.why": "Zero times any number is 0, never 5.",
+    "eqone.i16": "Which equation fits the story? Tap one. Then tap the check mark.",
+    "eqone.i16.why": "14 is taken from x. So x = 37.",
+    "eqone.i17": "Which line fits these bags? Tap one. Then tap the check mark.",
+    "eqone.i17.why": "8 times one bag is the whole: x = 2.5 kg.",
+    "eqone.i18": "How do you write it? Tap one. Then tap the check mark.",
+    "eqone.i18.why": "x is shared into three parts, and one part is 15. So x = 45.",
+    "eqone.i19": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "eqone.i19.why": "Undo + 9 by taking 9 away: x = 4 − 9 = −5.",
+    "eqone.i20": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "eqone.i20.why": "12 ÷ (−3) = −4. Check: −3 × (−4) = 12.",
+    "eqone.i21": "Is there a mistake? Where is the first one? Tap one. Then tap the check mark.",
+    "eqone.i21.why": "Check: 50 ÷ 5 = 10.",
+    "eqone.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+    "eqone.i22.why": "7x is 7 times x, so divide: x = 3.",
+    "eqone.i23": "How do you see that it is wrong? Tap one. Then tap the check mark.",
+    "eqone.i23.why": "Put the number back in. 2x is 2 times x, not a 2 with a digit behind it.",
+    "eqone.i24": "Which number belongs in the gap? Tap one. Then tap the check mark.",
+    "eqone.i24.why": "Both sides must be equal: 16 = 12 + 4.",
+    "eqone.i25": "What happens to the solution? Tap one. Then tap the check mark.",
+    "eqone.i25.why": "10 was added on both sides. x = 3 solves both.",
+    "eqone.i26": "Why is this step useless? Tap one. Then tap the check mark.",
+    "eqone.i26.why": "It says 0 = 0, and that is true whatever x is. The question is lost.",
+    "eqone.i27": "The number added is a fraction. What is x? Tap one. Then tap the check mark.",
+    "eqone.i27.why": "1 − 1/4 = 3/4.",
+    "eqone.i28": "The x comes second. What is it? Tap one. Then tap the check mark.",
+    "eqone.i28.why": "−2 + 7 = 5. Check: −7 + 5 = −2.",
+    "eqone.i29": "Look at the two minus signs. What is x? Tap one. Then tap the check mark.",
+    "eqone.i29.why": "Taking away −4 is adding 4: x + 4 = 10.",
+    "eqone.i30": "Which one has the same solution? Tap one. Then tap the check mark.",
+    "eqone.i30.why": "Both are true for x = 4.",
+    "eqone.i31": "Which equation gives the time? Tap one. Then tap the check mark.",
+    "eqone.i31.why": "80 km for each hour: x = 3."
+  }
+}

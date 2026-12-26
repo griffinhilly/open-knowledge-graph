@@ -1,0 +1,197 @@
+{
+ "title": "Cooking for every guest",
+ "intro": "You are learning to plan food for a guest who does not eat something, starting with the guest’s own rule.",
+ "errors": {
+  "dish-as-y": {
+   "means": "You chose “yes” where it does not fit. The main thing may be all right.",
+   "next": "Go through each ingredient, and think of sauce, broth and gelatin."
+  },
+  "dish-as-n": {
+   "means": "You chose “no” where it does not fit. The rule may sound strict.",
+   "next": "Name the ingredient that breaks it. If you find none, it is not a no."
+  },
+  "dish-as-a": {
+   "means": "You chose “ask first” where it does not fit. Asking is never wrong, but here you can tell.",
+   "next": "Is anything really open here? If all is said, you can decide."
+  },
+  "cross-see": {
+   "means": "You may have trusted your eyes. A thing can look clean and not be clean.",
+   "next": "Could a bit too small to see have come along?"
+  },
+  "cross-wrong": {
+   "means": "You looked in the wrong place. That may be a rule of the kitchen too, but for another problem.",
+   "next": "Follow the allergen or the gluten. What did it touch, and what touched that?"
+  }
+ },
+ "tasks": {
+  "does-the-dish-fit-the-guest": {
+   "title": "Does the dish fit?",
+   "about": "This checks that you can check a dish against the rule of a guest."
+  },
+  "where-did-it-cross-over": {
+   "title": "Where did it cross over?",
+   "about": "This checks that you can find where a bit of food crossed over, and how to prevent it."
+  },
+  "one-table-five-guests": {
+   "title": "One table, five guests",
+   "materials": "paper and pencil",
+   "setup": "Five invented guests:\n{g}",
+   "say": "Write for each guest what breaks the rule.\nFind one dish that all five can eat. Write each ingredient, oil and spice too.\nAn idea to compare: {w}.\nFor whom is a trace enough? Mark that guest in red.\nWhat has to be asked or read before anybody cooks?\nThen compare: {k}.",
+   "watch": [
+    {
+     "see": "If there is a special plate for one guest, and it is a sad one:",
+     "means": "Nobody likes to sit in front of dry rice while the others feast.",
+     "next": "Change the dish for all of them."
+    },
+    {
+     "see": "If you wrote “just a little of it”:",
+     "means": "With an allergy or celiac disease a little is too much.",
+     "next": "Cross it out and choose another ingredient."
+    },
+    {
+     "see": "If you do not know a rule exactly:",
+     "means": "People of the same faith can keep it differently.",
+     "next": "Write down a question for the guest: “What do you go by?”"
+    },
+    {
+     "see": "If somebody has eaten something, and lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy:",
+     "means": "It may be a severe allergic reaction. It can get worse within minutes.",
+     "next": "Tell a grown-up at once.\nUse epinephrine at once if it is there, given by the person, a grown-up or someone trained. An old one is better than none.\nThen call 911 at once. If no grown-up is near, call 911 yourself.\nLie down, or sit up if breathing is hard. Do not stand or walk, even when better.\nIf it is no better after 5 minutes, use a second dose, if there is one.\nGo to the hospital even when better. Allergy pills never replace epinephrine."
+    }
+   ],
+   "safety": "Paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little.\nFor a guest with an allergy or celiac disease, plan it with the guest and a grown-up. A grown-up reads each label too, every time.\nIn a reaction (swelling, tight throat, hoarse voice, hard breathing, faint), tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself.\nNobody has to say why they do not eat something."
+  },
+  "the-way-of-a-crumb": {
+   "title": "The way of a crumb",
+   "materials": "paper and pencil",
+   "setup": "On paper:\n{k}",
+   "say": "Draw the kitchen from above, with these things: {o}.\nFollow the crumb or the drop in red. What does it touch, and what touches that?\nMark each place where it reaches the guest’s plate.\nChange the order and the tools until no red line reaches the plate.\nWrite the plan in six steps. Step one is for clean hands: soap and water.\nShow it to a grown-up. For a real guest, the grown-up cooks and reads each label.",
+   "watch": [
+    {
+     "see": "If you rely on wiping or on sanitizer:",
+     "means": "They do not take an allergen away.",
+     "next": "Use soap and water, rinse, and take a clean towel."
+    },
+    {
+     "see": "If the guest’s food is made last:",
+     "means": "By then the crumbs are everywhere.",
+     "next": "Make it first and cover it."
+    },
+    {
+     "see": "If no red line is left:",
+     "means": "That is a good plan, and it is still a drawing.",
+     "next": "Go through it with the guest, who knows the case best."
+    },
+    {
+     "see": "If somebody has eaten something, and lips, face or throat swell, the voice gets hoarse, breathing is hard, or they are faint or dizzy:",
+     "means": "It may be a severe allergic reaction. It can get worse within minutes.",
+     "next": "Tell a grown-up at once.\nUse epinephrine at once if it is there, given by the person, a grown-up or someone trained. An old one is better than none.\nThen call 911 at once. If no grown-up is near, call 911 yourself.\nLie down, or sit up if breathing is hard. Do not stand or walk, even when better.\nIf it is no better after 5 minutes, use a second dose, if there is one.\nGo to the hospital even when better. Allergy pills never replace epinephrine."
+    }
+   ],
+   "safety": "Paper only: nobody cooks, eats, tastes, touches or sniffs anything to find out if it is harmful, not even a little.\nFor a guest with an allergy or celiac disease, plan it with the guest and a grown-up. A grown-up reads each label too, every time.\nIn a reaction (swelling, tight throat, hoarse voice, hard breathing, faint), tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself.\nNobody has to say why they do not eat something.",
+   "values": {
+    "peanut butter bread is made for a small brother, and jam bread for a guest with a peanut allergy": "A peanut butter sandwich is made for a small brother, and a jam sandwich for a guest with a peanut allergy.",
+    "wheat noodles for all, and gluten-free ones for a guest with celiac disease": "Wheat noodles are made for all, and gluten-free ones for a guest with celiac disease.",
+    "pancakes with egg, and some without for a guest with an egg allergy": "Pancakes with egg are made, and some without for a guest with an egg allergy."
+   }
+  }
+ },
+ "lines": {
+  "dish": "A guest and a dish. Does it fit? Tap one. Then tap the check mark.",
+  "dish.w1": "Nothing in it comes from an animal.",
+  "dish.w2": "Eggs and milk are fine for this guest, and the cheese is all right too.",
+  "dish.w3": "Fresh whole fruit is neither meat nor dairy.",
+  "dish.w4": "No meat, no alcohol, all from plants.",
+  "dish.w5": "There is no pork in any of it.",
+  "dish.w6": "Fish is all right for this guest.",
+  "dish.w7": "Peas and tomatoes grow above the ground, and nothing comes from an animal.",
+  "dish.w8": "Corn, oil and salt come from plants or the sea.",
+  "dish.w9": "Lactose is in milk. There is none here.",
+  "dish.w10": "After sunset one eats again, and nothing in it is forbidden.",
+  "dish.w11": "Honey comes from bees, and vegans do not eat it.",
+  "dish.w12": "The broth is made from chicken.",
+  "dish.w13": "Meat and dairy are not eaten together, whatever the seals say.",
+  "dish.w14": "Barley contains gluten, as wheat and rye do.",
+  "dish.w15": "Wine is not permitted, also when it is cooked.",
+  "dish.w16": "Both grow in the ground. Pulling them up kills the plant.",
+  "dish.w17": "Butter is made from milk.",
+  "dish.w18": "Gelatin is made from animals.",
+  "dish.w19": "Spelt is a kind of wheat.",
+  "dish.w20": "Only fish with fins and scales is allowed. Shrimp have neither.",
+  "dish.w21": "One egg is too much. A small amount can cause a severe reaction.",
+  "dish.w22": "The food fits, and the hour does not. He eats after sunset.",
+  "dish.w23": "It depends on how the animal was slaughtered. Look for a halal seal and ask the guest.",
+  "dish.w24": "Oats must be labeled gluten-free, and even then not all with this illness eat them.",
+  "dish.w25": "A note such as “may contain” is voluntary. Its absence proves nothing.",
+  "dish.w26": "Some cheese is made with rennet from calves. Some guests mind, others do not.",
+  "dish.w27": "What is sold unpacked often has no list. A grown-up asks the baker. If nobody can say for certain, the guest does not eat it.",
+  "dish.w28": "Many can take a certain amount. How much, only the guest knows.",
+  "dish.w29": "It may have cream or egg in it. The name does not say.",
+  "dish.w30": "Some eat fish and some do not. Ask in a friendly way.",
+  "dish.w31": "Many soy sauces are brewed with wheat. If nobody can find out what was in this one, the guest does not get the stew.",
+  "dish.w32": "The seal shows that someone has watched how it was made. Ask what the guest goes by.",
+  "dish.y": "Yes, by all that is said here.",
+  "dish.n": "No, something in it breaks the rule.",
+  "dish.a": "One must ask or read first.",
+  "cross.i1": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i1.why": "Wiping leaves traces. Soap and water removes them. For this guest one starts afresh with clean things and a new jar of jam.",
+  "cross.i2": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i2.why": "Boiling does not remove gluten. Fresh water, a clean pot.",
+  "cross.i3": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i3.why": "Heat does not take the allergen away.",
+  "cross.i4": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i4.why": "For somebody with celiac disease it does matter. A toaster of their own helps.",
+  "cross.i5": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i5.why": "Sanitizer kills germs. Soap and water washes an allergen off.",
+  "cross.i6": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i6.why": "For a vegan it is about respect. With a milk allergy it would be dangerous.",
+  "cross.i7": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i7.why": "It has to be made new, in a clean bowl.",
+  "cross.i8": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i8.why": "The spoon carries egg into the beans.",
+  "cross.i9": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i9.why": "It is not about germs. Ask the family what is to be done now.",
+  "cross.i10": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i10.why": "Sesame is one of the nine major allergens. A mix-up is quickly made. Safest of all is a table without sesame on that day.",
+  "cross.i11": "What would be better? Tap one. Then tap the check mark.",
+  "cross.i11.why": "First the ones without, then the others.",
+  "cross.i12": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i12.why": "Flour hangs in the air. Work with it at another time or in another room.",
+  "cross.i13": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i13.why": "Neither little nor baked is all right here. The guest does not eat it.",
+  "cross.i14": "What is true? Tap one. Then tap the check mark.",
+  "cross.i14.why": "FARE says that soap and water removes the allergen. Worn boards with deep cuts are better replaced, or kept apart.",
+  "cross.i15": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i15.why": "Nobody tests an allergy. Tell the friend at once not to eat it.",
+  "cross.i16": "What did the cook not think of? Tap one. Then tap the check mark.",
+  "cross.i16.why": "The fish hides in a ready-made sauce. Read each bottle.",
+  "cross.i17": "What did the cook not think of? Tap one. Then tap the check mark.",
+  "cross.i17.why": "Gelatin is made from animals. There are others without it.",
+  "cross.i18": "What does one have to know? Tap one. Then tap the check mark.",
+  "cross.i18.why": "It is often wheat flour. Cornstarch would do as well.",
+  "cross.i19": "What has to be done? Tap one. Then tap the check mark.",
+  "cross.i19.why": "A maker can change a recipe and leave the packet as it was. A grown-up reads it too.",
+  "cross.i20": "What should a guest with a nut allergy do? Tap one. Then tap the check mark.",
+  "cross.i20.why": "“I think” is no answer here. Nobody tastes to find out.",
+  "cross.i21": "What is the simplest plan? Tap one. Then tap the check mark.",
+  "cross.i21.why": "Rice, beans, tomatoes and oil: with clean pots and labels that have been read, all five can eat together.",
+  "cross.i22": "What does she check first? Tap one. Then tap the check mark.",
+  "cross.i22.why": "Pesto often has pine nuts, cashews or walnuts in it, and cheese too.",
+  "cross.i23": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i23.why": "A scoop for each, and the gluten-free jar on the shelf above.",
+  "cross.i24": "What does a guest with a nut allergy ask? Tap one. Then tap the check mark.",
+  "cross.i24.why": "One scoop often goes through all the flavors.",
+  "cross.i25": "How can they be kept apart? Tap one. Then tap the check mark.",
+  "cross.i25.why": "Then neither fat nor tongs get from one to the other. A grown-up does the grilling.",
+  "cross.i26": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i26.why": "What is used for frying is in the food. Butter comes from milk, so the soup is not vegan.",
+  "cross.i27": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i27.why": "Tell the guest before the meal. Then he can choose something else.",
+  "cross.i28": "What is true here? Tap one. Then tap the check mark.",
+  "cross.i28.why": "A clean thing needs a clean towel.",
+  "cross.i29": "What is true? Tap one. Then tap the check mark.",
+  "cross.i29.why": "An allergen is a protein in food. It is nothing living that one could kill.",
+  "cross.i30": "What do you do? Tap one. Then tap the check mark.",
+  "cross.i30.why": "Each minute counts. She stops eating. With signs of a reaction: epinephrine at once if it is there, then 911."
+ }
+}

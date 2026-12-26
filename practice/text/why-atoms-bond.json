@@ -1,0 +1,218 @@
+{
+ "title": "Why atoms bond",
+ "intro": "You are learning why many atoms join with others. You count outer electrons to see whether atoms give, share or stay alone.",
+ "errors": {
+  "counts-what-is-there": {
+   "means": "You may have given the number of outer electrons the atom already has.",
+   "next": "Ask how far it is to a full shell."
+  },
+  "fills-the-wrong-way": {
+   "means": "You may have chosen the longer way to a full shell.",
+   "next": "Compare how many would be given with how many would be taken."
+  },
+  "forgets-the-share": {
+   "means": "You may have counted a shared electron for one atom only.",
+   "next": "Circle each atom with all the pairs that touch it."
+  },
+  "turns-the-charge": {
+   "means": "The sign of the charge may be the wrong way round.",
+   "next": "Remember that an atom that loses a negative electron becomes positive."
+  },
+  "miscounts": {
+   "means": "The count may be off by one or two.",
+   "next": "Draw dots around the letter and count again."
+  },
+  "doubles-the-atoms": {
+   "means": "The number of partner atoms may not fit.",
+   "next": "Check how many electrons go over in all, so that given equals taken."
+  },
+  "tell-as-g": {
+   "means": "Two different atoms can look as if one must give and one take.",
+   "next": "Count the outer electrons of both atoms."
+  },
+  "tell-as-s": {
+   "means": "Sharing can seem the natural way for any two atoms that meet.",
+   "next": "Check whether one is a metal with 1 or 2 outer electrons, or has a full shell."
+  },
+  "tell-as-n": {
+   "means": "A quiet or unfamiliar pair can seem unable to bond.",
+   "next": "Look for a noble gas among them."
+  }
+ },
+ "tasks": {
+  "count-to-full": {
+   "title": "Count to full",
+   "about": "This checks that you can count electrons given, taken or shared."
+  },
+  "give-share-or-nothing": {
+   "title": "Give, share or nothing",
+   "about": "This checks that you can tell from the outer electrons what two atoms will do."
+  },
+  "paper-electrons": {
+   "title": "Paper electrons",
+   "materials": "two or three sheets of paper as atoms; 16 small paper dots or dried beans as outer electrons; a pencil",
+   "setup": "Write the letters of {p} on the sheets.\nLay the outer electrons around them: {k}.",
+   "say": "1. Count what each atom lacks or has to spare.\n2. Move or share the dots until every atom counts a full shell. A shared pair lies on the border and counts for both.\n3. Compare:\n{r}\n4. Write the charge on each sheet, if there is one.\n5. Take the atoms apart again and say where energy is needed.",
+   "watch": [
+    {
+     "see": "If you count a shared pair for one atom only:",
+     "means": "It belongs to both.",
+     "next": "Draw a circle around each atom, through the border."
+    },
+    {
+     "see": "If you take 7 electrons for sodium:",
+     "means": "That also makes 8, but the way is far longer.",
+     "next": "Count the steps: give 1 or take 7."
+    },
+    {
+     "see": "If you end with one atom that is still short:",
+     "means": "A partner may be missing.",
+     "next": "Add another atom and count again."
+    }
+   ],
+   "safety": "Use paper and beans only. Keep beans and dots away from small children, who can choke on them. Real sodium and chlorine are dangerous and stay in the lab.",
+   "values": {
+    "sodium gives 1: Na 1+, Cl 1−": "Sodium gives 1 electron, so you get Na 1+ and Cl 1−.",
+    "two shared pairs, no charges: water": "There are two shared pairs and no charges. This is water.",
+    "magnesium gives 2: Mg 2+, O 2−": "Magnesium gives 2 electrons, so you get Mg 2+ and O 2−.",
+    "one shared pair, each counts 8": "There is one shared pair, and each atom counts 8.",
+    "two shared pairs on each side: carbon dioxide": "There are two shared pairs on each side. This is carbon dioxide.",
+    "calcium gives 1 to each: Ca 2+, F 1− twice": "Calcium gives 1 electron to each, so you get Ca 2+ and F 1− twice."
+   }
+  },
+  "mend-the-bond-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and pencil",
+   "setup": "A class page says:\n“{x}”",
+   "say": "1. Write what you agree with.\n2. Draw the atoms with their outer electrons and test the claim. Then compare:\n{e}\n3. Write it again so that a careful chemist would sign it.\n4. Write one more pair of atoms for which your version holds.",
+   "watch": [
+    {
+     "see": "If you say that “want” is always forbidden:",
+     "means": "It is a handy short form as long as you know what it stands for.",
+     "next": "Say it once with energy instead."
+    },
+    {
+     "see": "If you cannot find the mistake:",
+     "means": "One example can show it.",
+     "next": "Test the claim with hydrogen or neon."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "atoms want nothing; the joined state has less energy": "Atoms want nothing; the joined state has less energy.",
+    "breaking always costs energy; it is set free when bonds form": "Breaking always costs energy; it is set free when bonds form.",
+    "they rarely do, but xenon compounds have been known since 1962": "They rarely do, but xenon compounds have been known since 1962.",
+    "hydrogen and helium are full with 2, and there are more exceptions": "Hydrogen and helium are full with 2, and there are more exceptions.",
+    "in the crystal every ion is held by all neighbors of the opposite charge": "In the crystal every ion is held by all neighbors of the opposite charge.",
+    "the whole pair counts for both": "The whole pair counts for both.",
+    "it lost a negative electron, so it is positive": "It lost a negative electron, so it is positive."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many more fill its outer shell? Tap one. Then tap the check mark.",
+  "num.i1.why": "6 + 2 = 8 fills the outer shell.",
+  "num.i2": "How many more fill its outer shell? Tap one. Then tap the check mark.",
+  "num.i2.why": "5 + 3 = 8 fills the outer shell.",
+  "num.i3": "How many more fill it? Tap one. Then tap the check mark.",
+  "num.i3.why": "The first shell is full with 2.",
+  "num.i4": "How many more fill its outer shell? Tap one. Then tap the check mark.",
+  "num.i4.why": "7 + 1 = 8 fills the outer shell.",
+  "num.i5": "What is its charge now? Tap one. Then tap the check mark.",
+  "num.i5.why": "One negative electron is gone, so one plus is left over.",
+  "num.i6": "What is its charge now? Tap one. Then tap the check mark.",
+  "num.i6.why": "Two negative electrons are gone, so two plus are left over.",
+  "num.i7": "What is its charge now? Tap one. Then tap the check mark.",
+  "num.i7.why": "It now has one negative particle more than protons.",
+  "num.i8": "What is its charge now? Tap one. Then tap the check mark.",
+  "num.i8.why": "It now has two negative particles more than protons.",
+  "num.i9": "What is its charge now? Tap one. Then tap the check mark.",
+  "num.i9.why": "Three negative electrons are gone, so three plus are left over.",
+  "num.i10": "How many chlorines go with one calcium? Tap one. Then tap the check mark.",
+  "num.i10.why": "Two electrons are given, so two atoms must take 1 each.",
+  "num.i11": "How many lithiums go with one oxygen? Tap one. Then tap the check mark.",
+  "num.i11.why": "Two lithiums give 1 electron each.",
+  "num.i12": "How many fluorines go with one aluminum? Tap one. Then tap the check mark.",
+  "num.i12.why": "Three electrons are given, so three atoms must take 1 each.",
+  "num.i13": "How many oxygens go with one magnesium? Tap one. Then tap the check mark.",
+  "num.i13.why": "The numbers given and taken are already equal.",
+  "num.i14": "How many electrons does each now count? Tap one. Then tap the check mark.",
+  "num.i14.why": "The pair counts for both.",
+  "num.i15": "How many outer electrons does each now count? Tap one. Then tap the check mark.",
+  "num.i15.why": "It counts its own 7 and 1 of the partner.",
+  "num.i16": "How many outer electrons does the oxygen count? Tap one. Then tap the check mark.",
+  "num.i16.why": "It counts its own 6 and 2 from the hydrogens.",
+  "num.i17": "How many outer electrons does the nitrogen count? Tap one. Then tap the check mark.",
+  "num.i17.why": "5 + 3 = 8 for the nitrogen.",
+  "num.i18": "How many hydrogens can it share a pair with? Tap one. Then tap the check mark.",
+  "num.i18.why": "It needs 4 more, and each hydrogen brings 1.",
+  "num.i19": "How many pairs do they share? Tap one. Then tap the check mark.",
+  "num.i19.why": "Each needs 2 more, so they share two pairs.",
+  "num.i20": "How many pairs do they share? Tap one. Then tap the check mark.",
+  "num.i20.why": "Each needs 3 more, so they share three pairs.",
+  "num.i21": "How many more does it need? Tap one. Then tap the check mark.",
+  "num.i21.why": "Its shell is full.",
+  "num.i22": "How many more does it need? Tap one. Then tap the check mark.",
+  "num.i22.why": "The first shell is full with 2.",
+  "num.i23": "What is the short way to a full shell? Tap one. Then tap the check mark.",
+  "num.i23.why": "The full shell below it then lies outside.",
+  "num.i24": "What is the short way to a full shell? Tap one. Then tap the check mark.",
+  "num.i24.why": "Two electrons are missing from a full shell.",
+  "num.i25": "What is the short way to a full shell? Tap one. Then tap the check mark.",
+  "num.i25.why": "The full shell below then lies outside.",
+  "num.i26": "What is the short way to a full shell? Tap one. Then tap the check mark.",
+  "num.i26.why": "One electron is missing from a full shell.",
+  "num.i27": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i27.why": "There are 11 plus against 10 minus.",
+  "num.i28": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i28.why": "There are 18 minus against 17 plus.",
+  "num.i29": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i29.why": "There are 20 plus against 18 minus.",
+  "num.i30": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i30.why": "There are 10 minus against 8 plus.",
+  "num.i31": "How much is set free when they form again? Tap one. Then tap the check mark.",
+  "num.i31.why": "What it costs to break comes back on forming.",
+  "num.i32": "How many units are set free? Tap one. Then tap the check mark.",
+  "num.i32.why": "240 units are set free for each bond that forms.",
+  "tell": "What happens between these atoms, going by their outer electrons? Tap one. Then tap the check mark.",
+  "tell.g": "Few outer electrons meet a nearly full shell, so electrons go over and ions form.",
+  "tell.s": "Both are short of electrons, so they share pairs.",
+  "tell.n": "One of them has a full shell already.",
+  "tell.r1": "Sodium gives 1 electron, and the result is table salt.",
+  "tell.r2": "Magnesium gives 2 electrons.",
+  "tell.r3": "Lithium gives 1 electron.",
+  "tell.r4": "Calcium gives 1 electron to each chlorine.",
+  "tell.r5": "Potassium gives 1 electron.",
+  "tell.r6": "Aluminum gives 3 electrons.",
+  "tell.r7": "Each sodium gives 1 electron.",
+  "tell.r8": "The metal gives 1 electron.",
+  "tell.r9": "Barium gives 2 electrons.",
+  "tell.r10": "Charges appear when electrons go over.",
+  "tell.r11": "This is what happens with sodium and chlorine.",
+  "tell.r12": "Ions come from giving and taking.",
+  "tell.r13": "Each lacks 1, so they share one pair.",
+  "tell.r14": "They share two pairs and make water.",
+  "tell.r15": "Each lacks 1, so they share a pair.",
+  "tell.r16": "They share four pairs and make methane.",
+  "tell.r17": "They share three pairs.",
+  "tell.r18": "They share two pairs on each side and make carbon dioxide.",
+  "tell.r19": "They share three pairs and make ammonia.",
+  "tell.r20": "Each lacks 1, so they share a pair.",
+  "tell.r21": "The pair between them holds them together.",
+  "tell.r22": "They share three pairs.",
+  "tell.r23": "They share one pair, though fluorine pulls harder.",
+  "tell.r24": "They share two pairs, as in water.",
+  "tell.r25": "Both shells are full.",
+  "tell.r26": "Helium neither gives nor shares.",
+  "tell.r27": "Argon does not react, which is why it is used there.",
+  "tell.r28": "A first shell with 2 is full, so nothing is given or shared.",
+  "tell.r29": "Neon has no room and nothing to spare.",
+  "tell.r30": "Argon stays unchanged in the air.",
+  "tell.r31": "Both shells already hold their 2.",
+  "tell.r32": "Krypton fills the gap without reacting.",
+  "tell.r33": "Argon offers nothing to give or share.",
+  "tell.r34": "With full shells, each atom stays single.",
+  "tell.r35": "Neon glows but forms no bond.",
+  "tell.r36": "Their shells are full, so carbon must look for other partners."
+ }
+}

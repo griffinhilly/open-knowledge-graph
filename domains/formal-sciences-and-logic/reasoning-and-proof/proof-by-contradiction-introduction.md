@@ -22,48 +22,76 @@ status: validated
 # Introduction to Proof by Contradiction
 
 ## Core Idea
-Proof by contradiction works by assuming the opposite of what you want to prove and showing that this assumption leads to a logical impossibility — a contradiction. Since a contradiction cannot be true, the assumption must be false, which means the original statement must be true. This is an indirect proof strategy: instead of building toward the conclusion directly, you show that denying the conclusion breaks logic itself. It is especially useful when direct proof seems difficult or when the statement involves nonexistence or impossibility.
+To prove a claim, you can first assume that it is false. Then you go on in sound steps until something impossible stands there. So the assumption was wrong, and the claim is true. This is called a proof by contradiction. It helps when you want to show that something does not exist.
 
 ## How It's Best Learned
-Start with a classic: proving that the square root of 2 is irrational. Assume it is rational (p/q in lowest terms), derive that both p and q must be even (contradicting "lowest terms"), conclude the assumption was false. Then practice with simpler examples: "Prove there is no largest integer." Assume there is a largest integer N; then N + 1 > N, contradicting the assumption. Emphasize the three-step structure: (1) assume the negation, (2) derive a contradiction, (3) conclude the original statement is true.
+1. Take the claim “There is no largest whole number.”
+2. Write the opposite: “There is a largest one. Call it N.”
+3. What do you know about N + 1? It is a whole number, and it is larger.
+4. Mark the two lines that cannot both be true: “N is the largest” and “N + 1 is larger.”
+5. Write the end: “That cannot be. So there is no largest whole number.”
+6. Do the same for “There is no smallest fraction above 0.” Hint: take half of it.
+7. Then try the claim that √2, the square root of 2, is not a fraction.
+
+Stuck? Check your opposite first. “All” becomes “at least one does not.” “There is none” becomes “there is one.”
 
 ## Common Misconceptions
-- Confusing proof by contradiction with proof by contrapositive. Contrapositive proves ¬Q → ¬P as a direct proof; contradiction assumes ¬(conclusion) and derives any absurdity — not necessarily ¬(hypothesis).
-- Not identifying a clear contradiction. The derivation must reach a statement that is logically impossible (like "N is both even and odd"), not just surprising or unlikely.
-- Thinking contradiction is always needed. Many statements that students prove by contradiction can be proven more simply by direct proof. Contradiction is a tool of last resort, not first resort.
+- “The contradiction shows that my claim is false.” It shows that the assumption is false, and that was the opposite of your claim.
+- “That is odd, so it is a contradiction.” Odd is not impossible. Two lines must say opposite things.
+- “It is the same as the contrapositive.” That one goes from “not Q” to “not P,” and nothing clashes. A contradiction starts from P and “not Q” together.
+- “The opposite of ‘all are’ is ‘none is.’” One exception is enough: at least one is not.
+- “This is the strongest way, so I always take it.” Try the direct way first. It often shows better why something is true.
 
 ## Questions
 
 ```yaml
-- question: "In a proof by contradiction of 'There is no largest even number,' what do you assume?"
+- question: "You want to prove by contradiction: there is no largest even number. What do you assume?"
   type: multiple-choice
   options:
-    - "There is no largest even number"
-    - "There is a largest even number"
-    - "All even numbers are larger than all odd numbers"
-    - "The largest even number is 100"
+    - "There is no largest even number."
+    - "There is a largest even number."
+    - "Every even number has a larger one."
+    - "The largest even number is 100."
   answer: 1
-  explanation: "In proof by contradiction, you assume the negation of what you want to prove. The negation of 'there is no largest even number' is 'there is a largest even number.' You then show this leads to a contradiction — if N is the largest even number, then N + 2 is even and larger than N, contradicting the assumption."
+  explanation: "You assume the exact opposite of the claim. Call the largest even number N. Then N + 2 is even and larger. That cannot be."
 
-- question: "In a proof by contradiction, if you successfully derive a contradiction, the original statement you wanted to prove is false."
+- question: "You assume the opposite of your claim and arrive at something impossible. So your claim is false."
   type: true-false
   answer: false
-  explanation: "It is the opposite: deriving a contradiction means your ASSUMPTION (the negation of the original statement) is false. Since the negation is false, the original statement must be true. The contradiction proves the original statement, not disproves it."
+  explanation: "The assumption is false, and the assumption was the opposite of your claim. So your claim is true."
 
-- question: "Prove by contradiction that the sum of a rational number and an irrational number is irrational."
+- question: "Prove by contradiction: a fraction plus √2 is never a fraction. (You know that √2 is not a fraction.)"
   type: short-answer
-  answer: "Assume for contradiction that a is rational, b is irrational, and a + b = c is rational. Since a and c are rational, c - a is rational (rationals are closed under subtraction). But c - a = b, so b is rational. This contradicts our assumption that b is irrational. Therefore a + b must be irrational."
-  explanation: "The proof assumes the negation (the sum is rational) and uses closure properties of rational numbers to derive that b must be rational — directly contradicting the given that b is irrational. The contradiction forces us to reject the assumption, proving the original claim."
+  answer: "Suppose a is a fraction and a + √2 = c is a fraction too. Then √2 = c - a. A fraction minus a fraction is a fraction. So √2 would be a fraction. That goes against what we know. So a + √2 is not a fraction."
+  explanation: "There are three steps: assume the opposite, go on until something clashes, then turn back. Here the clash is with a known result."
 ```
 
 ## Explainer
 
-Some statements resist direct proof. When you cannot see a clear path from hypothesis to conclusion, proof by contradiction offers an alternative: instead of proving the statement true, show that it cannot possibly be false. You do this by temporarily assuming it is false and demonstrating that this assumption collapses into nonsense.
+Is there a smallest fraction above 0? The fraction 1/10 is small, and 1/1000 is smaller. Can you show for good that there is no smallest one?
 
-The logic is rigorous. Every meaningful statement is either true or false. If assuming it is false leads to a contradiction — a statement that is logically impossible, like "1 = 0" or "N is both even and odd" — then the assumption of falsehood must itself be wrong. And if the statement is not false, it must be true. This is the law of excluded middle at work: there is no third option between true and false.
+Assume that there is one, and call it s. Now you have something to work with. Take half of it. The number s ÷ 2 is a fraction. It is above 0, and it is smaller than s.
 
-The most famous proof by contradiction is the proof that the square root of 2 is irrational, attributed to the ancient Greeks. Assume the opposite: suppose the square root of 2 is rational, meaning it can be written as a fraction p/q in lowest terms (where p and q share no common factors). Then (p/q)² = 2, so p² = 2q². This means p² is even, which means p is even (since the square of an odd number is odd). Write p = 2k. Then (2k)² = 2q², so 4k² = 2q², so q² = 2k². But this means q² is even, so q is even. Now both p and q are even — they share the factor 2, contradicting our assumption that p/q was in lowest terms. The assumption that the square root of 2 is rational has destroyed itself. Therefore, the square root of 2 is irrational.
+But s was to be the smallest. Both cannot be true. So the assumption was false, and there is no smallest fraction above 0.
 
-You can also use contradiction for simpler claims. "There is no largest integer." Assume there is: call it N. Then N + 1 is also an integer (integers are closed under addition) and N + 1 > N. But we assumed N was the largest integer, so no integer can be larger — contradiction. Therefore there is no largest integer. The proof is three sentences long.
+This is a proof by contradiction. It has three steps:
 
-A practical guideline: try direct proof first. If that does not work, ask yourself what the negation of the conclusion looks like. If the negation gives you something concrete to work with — an object that should not exist, a property that should not hold — then contradiction is the right tool. If the statement is of the form "there is no X such that..." or "X is impossible," contradiction is often the natural choice, because assuming the negation gives you the very object or property you need to reason about.
+1. Assume the opposite of your claim.
+2. Go on until something impossible stands there.
+3. Conclude that your claim is true.
+
+Here is a famous one. The claim is that √2, the square root of 2, is not a fraction.
+
+Assume that √2 = p/q, where p and q are whole numbers. Shorten the fraction so that p and q are not both even.
+
+Then p × p = 2 × q × q. So p × p is even. That means p is even, because odd times odd is odd. Write p = 2k.
+
+Now 4 × k × k = 2 × q × q, so q × q = 2 × k × k. So q is even too.
+
+Both are even, and that goes against the start. So there is no such fraction.
+
+Do not mix this up with the contrapositive. To prove “if P, then Q” that way, you show “if not Q, then not P” by a straight route.
+
+What counts as impossible? A thing and its opposite do. So does something against a known fact, such as 1 = 0. Something that is merely strange does not.
+
+If the direct way is easy, take it.

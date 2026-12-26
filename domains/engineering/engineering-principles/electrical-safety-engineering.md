@@ -24,46 +24,83 @@ status: validated
 # Electrical Safety in Engineering
 
 ## Core Idea
-Electrical safety engineering focuses on preventing electric shock, fire, and equipment damage through proper circuit design and protective devices. The danger of electricity comes from current flowing through the body -- as little as 10-20 milliamps through the heart can be fatal. Safety measures include grounding (providing a low-resistance path to earth that diverts fault current away from people), fuses and circuit breakers (that interrupt current when it exceeds safe levels), insulation (preventing contact with live conductors), and Ground Fault Circuit Interrupters (GFCIs, which detect tiny leakage currents and disconnect power in milliseconds). Engineers must design safety into every circuit, not add it as an afterthought.
+Electricity can hurt because current can flow through a body. Very little is enough. About a hundredth of an ampere can keep a person from letting go, and a tenth can stop the heart. A breaker guards the wires from fire, not people, while a ground wire and a GFCI guard people. Good engineering uses several layers, since each can fail. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.
 
 ## How It's Best Learned
-On a printed panel diagram, color the breakers, ground bus and neutral bus. Nobody takes off a panel cover. An adult presses TEST and RESET on a GFCI outlet; the learner tells what happened and why. Compute the body current with I = V / R from given resistances (dry, damp, wet, broken skin) at 120 V, and mark which results can kill. No measuring on a body. Show a blown fuse with a simulation or a video; no overload and no short circuit is built. Draw the path of the current in different shock cases and say what grounding and a GFCI change.
+Use paper only: no outlet, plug, cord, breaker or appliance is touched, opened or tested.
+
+1. Work out a body current: 120 V ÷ 100,000 Ω for dry skin is about 1 mA.
+
+2. Wet: 120 ÷ 1,000 = 0.12 A = 120 mA.
+
+3. Look in the table on this page. What does each current do?
+
+4. Draw a washing machine with a metal case. Add a red wire out, a blue one back and a green one for the ground.
+
+5. Let the red one touch the case, and draw the way of the current.
+
+6. Ask: breaker, GFCI, both or neither?
+
+7. Rub out the green wire and say what changes.
+
+If you are stuck, ask how many amperes go astray, and whether they come back. You can do this alone or with a partner.
+
+Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power.
 
 ## Common Misconceptions
-- Voltage is what kills you, not current. (It is current through the body that causes injury. However, higher voltage drives more current through the body's resistance, so high voltage is more dangerous. The relationship is V = IR -- higher voltage across the same body resistance means more current.)
-- Rubber-soled shoes protect you from electrocution. (Standard rubber soles provide some insulation, but they are not rated for electrical protection. Only specially designed electrical safety shoes provide reliable protection, and even they are a backup, not a primary safety measure.)
-- Circuit breakers protect people from shock. (Standard circuit breakers protect wiring from overheating by tripping at high currents (15-20 amps). They do NOT trip fast enough to prevent electrocution -- lethal current is only 10-20 milliamps, far below the breaker's trip point. GFCIs are needed for shock protection.)
-- Low voltage means safe. (While household battery circuits are generally safe, even 12V can cause burns or ignite flammable materials if short-circuited, drawing extremely high currents through thin wires. Car batteries can deliver hundreds of amps through a short circuit.)
+- “The breaker protects me.” It waits for 15 A or more, but a tenth of one ampere can kill.
+- “A GFCI stops every shock.” It sees only current that does not come back. Somebody who touches both wires is not protected.
+- “The third prong gives more power.” It is the way back for a stray current, and in normal use it carries none.
+- The idea that “rubber soles protect” is risky. Nobody can rely on ordinary shoes.
+- “Low voltage can do no harm.” A car battery can push hundreds of amperes through a wrench and burn badly.
 
 ## Questions
 
 ```yaml
-- question: "Why do GFCI outlets protect against electrocution while standard circuit breakers do not?"
+- question: "Somebody stands on wet grass and touches a damaged cord. 0.05 A flow through the body into the soil. Which protection acts?"
   type: multiple-choice
-  options: ["GFCIs are faster", "GFCIs detect the tiny current imbalance that occurs when current leaks through a person, while circuit breakers only trip at much higher currents (15-20 A)", "GFCIs use special wiring", "Circuit breakers are outdated technology"]
-  answer: 1
-  explanation: "A GFCI monitors the current flowing out on the hot wire and returning on the neutral wire. If even 5 mA is 'missing' (flowing through a person to ground instead of returning on the neutral), the GFCI trips in about 25 milliseconds. A 15A circuit breaker would not notice 5 mA of leakage."
+  options: ["The 15 A breaker, since it stops every kind of fault", "The ground wire, since it makes the grass safe", "None, since 0.05 A is too little to do harm", "The GFCI, since 50 mA do not come back to it"]
+  answer: 3
+  explanation: "A GFCI acts when about 5 mA are missing. A 15 A breaker sees nothing unusual in 0.05 A, yet this can stop the breath. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power."
 
-- question: "A 12-volt car battery is completely safe to work around because the voltage is low."
+- question: "A car battery has only 12 volts, so it is safe to touch its two ends with a metal tool."
   type: true-false
   answer: false
-  explanation: "While 12V is unlikely to cause a shock through dry skin, a car battery can deliver hundreds of amps through a short circuit. A dropped wrench across the terminals can weld itself in place, cause severe burns, spray molten metal, or ignite hydrogen gas produced by the battery."
+  explanation: "The tool would join the two ends, and hundreds of amperes could flow. It gets red-hot and burns badly, and the battery can burst. Only trained people work on a car battery. Everybody else keeps hands and metal away."
 
 - question: "What does 'grounding' a circuit mean and why does it improve safety?"
   type: short-answer
-  answer: "Grounding connects the metal chassis or enclosure of an electrical device to the earth through a low-resistance wire (the ground wire). If a fault causes the hot wire to contact the metal chassis, the ground wire provides a low-resistance path for current to flow back to the panel, tripping the circuit breaker. Without grounding, the chassis would become energized and anyone touching it would receive a shock."
-  explanation: "Current takes every path at once; most of it takes the path with the lowest resistance. Until the breaker trips, a person who touches the case can still get a shock, so nobody touches a broken appliance: breaker off first, then the plug, and it is not used again. The ground wire carries a very large fault current, so the breaker trips fast. This is why three-prong plugs exist -- the third prong is the ground connection."
+  answer: "Grounding joins the metal case of a device to the ground wire. A loose hot wire may touch the case. Then a large current flows back through the ground wire, and the breaker trips. Without the ground wire the case would stay live, and anyone who touched it would get a shock."
+  explanation: "Current takes every path at once, and most of it takes the easiest one. Until the breaker trips, a person who touches the case can still get a shock. So nobody touches a broken appliance. A grown-up switches off the breaker first and then pulls the plug. It is not used again. The third prong of a plug is the ground connection."
 ```
 
 ## Explainer
-Electricity is one of the most useful forms of energy, but it demands respect. A tiny current -- just 10 to 20 milliamps, less than what flows through a small LED -- can cause fatal heart fibrillation if it passes through the heart. Understanding electrical safety is not optional for engineers; it is a professional responsibility.
+Why can a bird sit on a power line unharmed, while a person at a broken lamp can die? Current needs a way through and out again.
 
-The fundamental equation of electrical safety is Ohm's Law applied to the human body: **I = V / R_body**. Dry skin can have a resistance of 100,000 ohms on paper (about 1.2 mA at 120 V), but nobody can count on it: sweat, a cut, a firm grip or a large contact area bring it down to about 1,000 ohms, which gives 120 mA, far above the deadly level. So household voltage can kill with dry hands too. Never touch a bare or damaged wire, wet or dry. This is why electrical codes require **GFCI protection** in bathrooms, kitchens, and outdoor outlets where water is present.
+Current is measured in amperes (A). A milliampere (mA) is a thousandth of an ampere. How much flows is voltage ÷ resistance. Voltage is the push, and resistance, measured in ohms, holds the current back.
 
-**Grounding** is the most fundamental safety measure in electrical engineering. Every metal enclosure, chassis, and frame in an electrical system is connected to earth ground through a dedicated low-resistance wire. If a fault occurs -- say an internal wire breaks loose and touches the metal case -- the ground wire provides an easy path for fault current to flow back to the panel and trip the circuit breaker. Without grounding, the metal case would sit at full line voltage, and the next person to touch it would become the current path.
+A table from a US safety office shows what one second from hand to foot can do:
 
-**Fuses and circuit breakers** protect wiring from overheating. When too much current flows through a wire (due to an overload or short circuit), the wire heats up and can start a fire. A fuse contains a thin wire that melts and breaks the circuit at a specific current. A circuit breaker uses a magnetic or thermal mechanism to trip open. Both serve the same purpose: they sacrifice themselves (fuse) or trip open (breaker) to protect the wiring. But importantly, standard breakers trip at 15-20 amps -- far too high to protect humans from shock.
+- about 1 mA: a slight tingle
+- 6 to 16 mA: painful, and a person may not be able to let go
+- 17 to 99 mA: breathing may stop, and death is possible
+- 100 mA and more: the heart is upset, and death is likely
 
-**GFCIs (Ground Fault Circuit Interrupters)** fill the gap that standard breakers leave. A GFCI continuously compares the current flowing out on the hot wire to the current returning on the neutral wire. In a properly working circuit, these are exactly equal. If even 5 milliamps goes missing -- because it is leaking through a person to ground -- the GFCI trips the circuit in about 25 milliseconds, which makes a deadly shock much less likely. It does not help when a person touches hot and neutral at once, and it can fail: press TEST and RESET every month. GFCIs are one of the most important electrical safety innovations in history, and they are required by code in any location where water and electricity might meet.
+Here is a worked example, on paper only.
 
-Engineers design safety into circuits from the start, not as an afterthought. This includes selecting appropriate wire gauges for expected currents, using insulation rated for the operating voltage, providing clearance between high-voltage components, incorporating fuses or breakers at every critical point, and designing circuits so that a single component failure cannot create a hazard. The goal is **defense in depth** -- multiple independent safety measures so that no single failure can cause harm.
+1. Dry skin has about 100,000 ohms: 120 ÷ 100,000 = 0.0012 A, about 1 mA.
+2. Wet skin has about 1,000 ohms: 120 ÷ 1,000 = 0.12 A = 120 mA. That is deadly.
+3. A breaker is a switch for a whole line. One made for 15 A waits for 125 times as much. It does nothing.
+4. A GFCI compares the current that goes out with the current that comes back. Say 8.000 A go out and 7.880 A come back. 120 mA are missing. It cuts off within a fraction of a second, because its limit is about 5 mA.
+
+Good design has layers. Covers and insulation keep you from touching a live part. A ground wire gives a very easy way back from a metal case, so a large current flows and the breaker trips. Until then the case can still shock. A GFCI guards near water and outdoors. Double insulation, two layers, takes the place of a ground.
+
+No layer is perfect. A GFCI does not help somebody who touches both wires.
+
+Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. A grown-up cuts the power. Whoever touches gets the shock too.
+
+After any electric shock, tell a grown-up at once, also if the person feels fine. A grown-up asks a doctor or nurse, because harm inside the body may not show. Call 911 for fainting, trouble breathing, confusion, a seizure, a racing heart or a burn from electricity.
+
+If you find a broken cord, a tingling case or water near an outlet, touch nothing and tell a grown-up. Smoke, sparks or a burning smell that stays: everyone out, 911 from outside. A wire on the ground outdoors: stay at least 35 feet (11 m) away and call 911.
+
+Testing a GFCI with its buttons is for a grown-up.

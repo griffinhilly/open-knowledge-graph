@@ -25,30 +25,38 @@ status: validated
 # Energy in Phase Changes
 
 ## Core Idea
-Every phase change — melting, freezing, boiling, condensation — involves energy being absorbed or released. Melting and boiling are endothermic: they require energy input to overcome the attractions between particles. Freezing and condensation are exothermic: they release energy as particles form stronger attractions. During a phase change, the temperature of the substance stays constant even though energy is being added or removed — all the energy goes into changing the arrangement of particles rather than increasing their speed.
+When a solid melts or a liquid boils, it takes energy in. When it freezes or condenses, it gives energy off. The energy pulls the particles apart and does not make them faster. So a pure substance stays at one temperature while it melts or boils. Ice water stays at 0 °C (32 °F) until the last ice is gone. The molecules themselves stay whole.
 
 ## How It's Best Learned
-A teacher or other grown-up heats crushed ice in a heat-proof beaker on a hot plate, while learners sit back with goggles on and write down the temperature that is read aloud every minute. Steam burns worse than hot water: no hands or faces over it, and the beaker stays where it is until cold. At home, do only the melting part, with a cup of crushed ice at room temperature and a digital thermometer, and take the boiling part from a table. Graph the results (time vs. temperature) to create a heating curve. The flat sections during melting (0°C) and boiling (100°C) dramatically illustrate that temperature does not change during phase transitions, even though you are constantly adding heat.
+1. Plot these readings, one each minute, in °C: −6, −3, 0, 0, 0, 0, 4, 8. Here 0 °C is 32 °F.
+2. Mark the flat part. The ice melts there.
+3. Plot 85, 90, 95, 100, 100, 100 and mark where the water boils. Here 100 °C is 212 °F.
+4. Compare two numbers. 334 J melt 1 g of ice, but about 2,260 J turn 1 g of water into steam.
+5. If you like, watch ice cubes melt in a plastic cup and stir now and then. Take ice from the freezer with a dry cloth or a spoon. If it sticks to your skin, do not pull: run lukewarm water over it. Ice cubes are a choking risk for a child under 3 or one who mouths things.
+
+If you get stuck, ask whether there is still ice in it. Then it is at 0 °C (32 °F). Boil nothing at home for this, because steam burns badly.
 
 ## Common Misconceptions
-- Temperature does not always increase when you add heat — during a phase change, the temperature remains constant while the energy goes into breaking or forming attractions between particles.
-- Steam and boiling water are the same temperature (100°C at standard pressure), but steam carries extra energy that was absorbed during boiling — which is why steam burns are often worse than hot water burns.
-- Freezing releases energy — it does not require energy. The particles slow down and form stronger attractions, releasing heat in the process.
-- Phase changes are physical changes, not chemical changes — the substance itself does not transform into a different substance.
+- “Heat always makes it hotter.” Not while it melts or boils.
+- “Freezing takes energy in.” It gives energy off.
+- “Steam is just hot water.” Each gram of steam holds about 2,260 J more.
+- “Boiling splits H₂O.” The molecules stay whole.
+- “Water boils at 100 °C (212 °F) everywhere.” It does so only at the air pressure at sea level.
+- “Everything has a melting point.” Mixtures such as chocolate soften bit by bit.
 
 ## Questions
 
 ```yaml
-- question: "What happens to the temperature of water while it is boiling at 100°C?"
+- question: "Ice and water stand together in a warm room and are stirred. What does a thermometer show as long as ice is left?"
   type: multiple-choice
-  options: ["It continues to increase above 100°C", "It stays constant at 100°C", "It decreases slightly", "It fluctuates up and down"]
+  options: ["It climbs slowly from 0 °C (32 °F).", "It stays at 0 °C (32 °F).", "It shows the room temperature.", "It falls below 0 °C (32 °F)."]
   answer: 1
-  explanation: "During boiling, the temperature remains constant at 100°C (at standard pressure) even as heat continues to be added. All the incoming energy is used to break the attractions between liquid water molecules, converting them to gas, rather than increasing the temperature."
+  explanation: "The energy from the room goes into melting the ice. Only when the last ice is gone does the water get warmer."
 
-- question: "Freezing is an exothermic process."
+- question: "When a pond freezes, the water takes in energy from the air."
   type: true-false
-  answer: true
-  explanation: "When a liquid freezes, its particles slow down and form stronger attractions with neighboring particles. This process releases energy (heat) into the surroundings. This is why the air near a freezing lake can actually feel slightly warmer — the water is releasing heat as it turns to ice."
+  answer: false
+  explanation: "It gives energy off to the air. The particles come together and hold on to one another, and that sets energy free."
 
 - question: "Explain why a heating curve has flat sections during phase changes."
   type: short-answer
@@ -57,14 +65,26 @@ A teacher or other grown-up heats crushed ice in a heat-proof beaker on a hot pl
 ```
 
 ## Explainer
-You already know that substances can change between solid, liquid, and gas phases, and that reactions can be endothermic or exothermic. Now it is time to connect these two ideas: every **phase change** involves a transfer of energy, and understanding that energy transfer explains some surprising behaviors.
+Here is a puzzle. A heater runs under melting ice, yet the thermometer stands still. Energy goes in all the time, so why does the temperature not climb?
 
-When you heat a block of ice, its temperature rises steadily — until it reaches 0°C. At that point, something unexpected happens: the temperature **stops rising**. You keep adding heat, but the thermometer stays at 0°C. The ice is melting — transforming from solid to liquid — and all the energy you are adding is going into breaking the attractions between water molecules in the ice structure. This energy is not making the particles move faster (which would increase temperature); it is pulling them apart from their rigid arrangement. Only after all the ice has melted does the temperature start climbing again. **Melting is endothermic** — it absorbs energy.
+The energy goes into pulling particles apart. Particles are the tiny pieces that everything is made of. In ice they hold each other in place. To melt the ice, something has to loosen that hold, and this costs energy. While the energy does this job, it does not make the particles faster. Temperature tells you about their average speed, so it stays the same.
 
-The same thing happens at 100°C during boiling. The temperature plateaus again as all the incoming energy goes into breaking the attractions between liquid water molecules, launching them into the gas phase. This is why a pot of boiling water stays at 100°C no matter how strong the heat is — the extra energy just makes the water boil faster, not hotter. **Boiling is endothermic** too.
+Now follow 1 g of ice from 0 °C (32 °F) to steam at 100 °C (212 °F).
 
-If you graphed temperature versus time as you heated ice all the way to steam, you would see a **heating curve** — a line that rises, flattens, rises, flattens, and rises again. The flat sections correspond to the two phase changes (melting and boiling), where temperature holds steady while energy transforms the substance's structure.
+Step 1: Melt the ice. This takes 334 J, a unit of energy, and the temperature stays at 0 °C.
 
-The reverse processes — **freezing** and **condensation** — are **exothermic**. When liquid water freezes, the molecules slow down and lock into the organized structure of ice, releasing energy into the surroundings. This might seem strange, but it explains real phenomena. Fruit growers sometimes spray water on crops during cold snaps — when the water freezes, it releases just enough heat to protect the fruit from frost damage. Condensation releases energy too, which is why humid air feels warmer than dry air at the same temperature, and why steam burns are particularly severe: the steam releases extra energy when it condenses on your skin.
+Step 2: Warm the water by 100 degrees Celsius. This takes 100 × 4.18 = 418 J.
 
-The key principle is that **energy and particle arrangement are connected**. Adding energy breaks attractions between particles (solid → liquid → gas). Removing energy allows attractions to form (gas → liquid → solid). Temperature only changes when the energy is speeding up or slowing down particles — during a phase change, the energy is all going into restructuring the arrangement, and the temperature holds steady.
+Step 3: Boil it off. This takes about 2,260 J, and the temperature stays at 100 °C.
+
+Step 4: Add them up. You get about 3,010 J, and three quarters of it goes into step 3.
+
+A graph of this rises, lies flat, rises and lies flat again. It is called a heating curve.
+
+The way back gives the same energy off. Water freezing on blossoms gives off energy and keeps them near 0 °C (32 °F) on a frosty night. Steam gives off a lot of energy as it condenses, which means turning back to liquid. That is why it burns so badly.
+
+Your sweat cools you as it dries. It takes energy from your skin.
+
+There are limits. A mixture, such as chocolate, has no flat part. High in the mountains, the air presses less, and water boils below 100 °C (212 °F).
+
+All the way from ice to steam, the molecules stay H₂O.

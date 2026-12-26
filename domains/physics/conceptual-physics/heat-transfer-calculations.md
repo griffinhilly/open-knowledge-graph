@@ -20,16 +20,24 @@ status: validated
 # Heat Transfer Calculations: Q = mcΔT
 
 ## Core Idea
-The heat energy transferred to or from an object is calculated using Q = mcΔT, where Q is heat in joules, m is mass in kilograms, c is specific heat capacity in J/(kg·°C), and ΔT is the change in temperature in °C. This equation lets you calculate how much energy is needed to heat something up, or how much energy a cooling object releases. The formula works in both directions — heating (positive Q) and cooling (negative Q).
+The energy that warms or cools a thing is Q = m × c × ΔT. Here m is the mass in kilograms, and c comes from a table. ΔT is the change of temperature: end minus start. Q is in joules, and a minus means that energy goes out. In a mixture the warm part gives off what the cool part takes in.
 
 ## How It's Best Learned
-Calculate how much energy is needed to heat a pot of water from room temperature to boiling. Compare the energy needed to heat the same mass of water vs. aluminum to the same temperature. Work through problems where two substances at different temperatures are mixed and find the final temperature.
+1. Mix cool water from the refrigerator with water from the room. Predict the temperature first.
+2. With equal amounts, take the middle. With unequal ones: milliliters × degrees for each, add, divide by all milliliters.
+3. Measure with a thermometer without mercury.
+4. For sums, write four lines: m, c, start and end. Then find ΔT.
+5. Ask at the end: does the answer lie between the two temperatures?
+6. Stuck? 1 kilogram of water, 1 degree, 4,200 joules.
+
+Use cool water only. Boiling water stays a sum on paper.
 
 ## Common Misconceptions
-- ΔT means the final temperature. (ΔT is the change in temperature: T_final - T_initial. A 20°C rise in temperature has a ΔT of 20, regardless of the starting temperature.)
-- More mass always means higher final temperature. (More mass means more energy is needed to achieve the same temperature change. With a fixed amount of heat, more mass results in a smaller temperature rise.)
-- You can use this formula to calculate the temperature during a phase change. (During phase changes like melting or boiling, temperature stays constant even as heat is added. Q = mcΔT only works when temperature is changing.)
-- Negative Q means the calculation is wrong. (Negative Q simply means the object is releasing heat — cooling down rather than heating up.)
+- “ΔT is the end temperature.” It is the end minus the start.
+- “A negative Q is a mistake.” It means that the thing gave off energy.
+- “A mixture is always in the middle.” Only with equal amounts of the same stuff.
+- “More mass gets warmer.” With the same energy, more mass warms less.
+- “The rule always works.” It does not work while something melts or boils.
 
 ## Questions
 
@@ -52,14 +60,30 @@ Calculate how much energy is needed to heat a pot of water from room temperature
 ```
 
 ## Explainer
-Now that you understand specific heat capacity — the idea that different materials need different amounts of energy per kilogram per degree — the formula **Q = mcΔT** puts that idea into precise mathematical form. This single equation lets you calculate the heat energy involved in any temperature change.
+Why does a full bathtub take much longer to warm than a cup, for the same number of degrees? It holds more kilograms.
 
-Let us break it down. **Q** is the heat energy in joules (the energy transferred into or out of the substance). **m** is the mass of the substance in kilograms. **c** is the specific heat capacity (a number you look up for each material). **ΔT** (delta T) is the temperature change — final temperature minus initial temperature. If the object heats up, ΔT is positive and Q is positive (energy flows in). If the object cools down, ΔT is negative and Q is negative (energy flows out).
+The energy to change a temperature is:
 
-Here is a practical example. Suppose you want to heat 1.5 kg of water from 25°C to 100°C for cooking. The specific heat of water is 4,186 J/(kg·°C), and the temperature change is ΔT = 100 - 25 = 75°C. Plugging in: Q = 1.5 × 4,186 × 75 = **470,925 J** — nearly half a million joules just to boil a pot of water. This is why electric kettles draw so much power and why it takes several minutes to boil water on a stove.
+Q = m × c × ΔT
 
-The equation can be rearranged to find any unknown. Need the final temperature? Solve for ΔT = Q/(mc), then add ΔT to the initial temperature. Need to find the specific heat of an unknown material? Measure Q, m, and ΔT, then calculate c = Q/(mΔT). This rearrangement is the basis of **calorimetry** — the science of measuring heat.
+- **Q** is the energy in joules.
+- **m** is the mass in kilograms. Twice the mass needs twice the energy.
+- **c** is the **specific heat**: the joules needed to warm 1 kg by 1 °C. Each material has its own.
+- **ΔT** is the change of temperature, end minus start. Twice the degrees need twice the energy.
 
-One of the most common applications involves mixing two substances at different temperatures. If you pour 0.5 kg of hot water (80°C) into 0.5 kg of cold water (20°C), the hot water loses heat and the cold water gains heat until they reach the same final temperature. By conservation of energy, the heat lost by the hot water equals the heat gained by the cold water: m₁c₁ΔT₁ = m₂c₂ΔT₂. Since both are water (same c and same m), they meet in the middle at 50°C. If the masses or materials differ, the final temperature shifts toward the substance with more thermal "capacity" — either more mass or higher specific heat.
+The c of water is 4,186 J for each kilogram and degree. Here we round it to 4,200.
 
-Remember that Q = mcΔT only works when the substance is changing temperature, not when it is changing phase (melting, boiling, or freezing). During a phase change, temperature stays constant even as heat flows in or out. That situation requires a different equation, which you will encounter in the topic on phase changes and energy.
+**A worked example.** You warm 1.5 kg of water from 20 °C to 30 °C.
+
+1. ΔT = 30 − 20 = 10 °C.
+2. Q = 1.5 × 4,200 × 10 = 63,000 J.
+
+**Backward.** 9,000 J go into 0.5 kg of iron, with c = 450. First, 0.5 × 450 = 225 J warm it by one degree. So it gets 9,000 ÷ 225 = 40 °C warmer.
+
+**Cooling.** Water goes from 40 °C to 25 °C. Then ΔT = 25 − 40 = −15 °C. So Q is negative: energy goes out.
+
+**Mixtures.** Mix 1 liter at 10 °C with 3 liters at 30 °C. No heat leaks out. The mix is (1 × 10 + 3 × 30) ÷ 4 = 25 °C.
+
+Check it. The cool liter takes in 1 × 4,200 × 15 = 63,000 J. The three warm liters give off 3 × 4,200 × 5 = 63,000 J.
+
+In a real bowl, some energy also passes to the bowl and the air.

@@ -1,0 +1,578 @@
+{
+ "topic": "surface-area-intro",
+ "learner": "self",
+ "understand": {
+  "idea": "surface area is the area of all outer faces together; it tells how much covers a solid",
+  "net": "a net is the solid unfolded flat; folding does not change the area",
+  "box": "a box has three pairs of equal faces: 2 × (l × w + l × h + w × h)",
+  "units": "square units; volume, the space inside, has cubic units",
+  "apart": "surface and volume do not go together: the same volume can have a small or a large surface"
+ },
+ "can": {
+  "six-faces": {
+   "claim": "produce",
+   "does": "finds the surface area of a box from a drawing"
+  },
+  "cover-or-fill": {
+   "claim": "produce",
+   "does": "keeps surface and volume of a box apart"
+  },
+  "faces-that-count": {
+   "claim": "transfer",
+   "does": "counts the faces that matter, works with nets, compares surface and volume, finds slips"
+  },
+  "net-on-squared-paper": {
+   "claim": "explain",
+   "does": "draws a net, finds the surface area and compares boxes of the same volume"
+  }
+ },
+ "errors": {
+  "takes-every-solid-for-a-box": {
+   "looks": "treats every solid like a box",
+   "suggests": "the faces decide",
+   "next": "which shapes does the net have?"
+  },
+  "mixes-up-edges-and-faces": {
+   "looks": "counts edges where faces are meant",
+   "suggests": "a face is flat, an edge is a line",
+   "next": "put a finger on each face"
+  },
+  "counts-one-part": {
+   "looks": "counts only one part of several",
+   "suggests": "the question means all the parts",
+   "next": "how many parts are there?"
+  },
+  "counts-a-face-that-is-missing": {
+   "looks": "counts a face that is not there",
+   "suggests": "an open box has no lid",
+   "next": "draw the net"
+  },
+  "forgets-the-hidden-faces": {
+   "looks": "counts faces that are glued shut, or misses faces that open up behind",
+   "suggests": "only faces that can be touched from outside count",
+   "next": "which small faces could you still touch?"
+  },
+  "thinks-same-volume-same-surface": {
+   "looks": "thinks that equal volume means equal surface",
+   "suggests": "a flat shape needs more skin than a cube",
+   "next": "work out both"
+  },
+  "counts-the-faces-only": {
+   "looks": "counts the squares of a net but not where they lie",
+   "suggests": "six squares are needed, and they must also fold onto six different sides",
+   "next": "where does each square end up?"
+  },
+  "thinks-folding-changes-the-area": {
+   "looks": "thinks that folding changes the area",
+   "suggests": "the paper stays the same",
+   "next": "lay it flat again"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-times-for-plus": {
+   "looks": "takes multiplying for a slide",
+   "suggests": "2x moves far points farther",
+   "next": "try the rule on (1, 1) and (3, 1)"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "forgets-the-new-faces": {
+   "looks": "forgets the faces that a cut brings out",
+   "suggests": "a cut makes two new faces",
+   "next": "look at the places of the cut"
+  },
+  "changes-square-units-like-lengths": {
+   "looks": "changes square units like lengths",
+   "suggests": "a square foot has 12 × 12 square inches",
+   "next": "draw one square with its rows"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "six-faces",
+   "can": "six-faces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "boxSurface"
+    ]
+   }
+  },
+  {
+   "id": "cover-or-fill",
+   "can": "cover-or-fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "box",
+     "boxSurface"
+    ]
+   }
+  },
+  {
+   "id": "faces-that-count",
+   "can": "faces-that-count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "surf",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A closed box, 6 cm by 5 cm by 2 cm.",
+      "a": "104 square cm",
+      "no": {
+       "52 square cm": "counts-three-faces-only",
+       "60 square cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Each edge is 5 cm long.",
+      "a": "150 square cm",
+      "no": {
+       "125 square cm": "mixes-up-volume-and-surface",
+       "100 square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A prism with a triangle at both ends.",
+      "a": "5",
+      "no": {
+       "3": "leaves-a-face-out",
+       "6": "takes-every-solid-for-a-box"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pyramid that stands on a square.",
+      "a": "1 square and 4 triangles",
+      "no": {
+       "2 squares and 4 triangles": "takes-every-solid-for-a-box",
+       "1 square and 3 triangles": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want to paint a chest and ask how much paint you need.",
+      "a": "its surface area",
+      "no": {
+       "its volume": "mixes-up-volume-and-surface",
+       "the length of its edges": "mixes-up-edges-and-faces"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "How much sand fills a box?",
+      "a": "its volume",
+      "no": {
+       "its surface area": "mixes-up-volume-and-surface",
+       "the area of its lid": "counts-one-part"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A box is measured in meters. You find its surface area.",
+      "a": "square meters",
+      "no": {
+       "cubic meters": "mixes-up-volume-and-surface",
+       "meters": "mixes-up-edges-and-faces"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A box without a lid, 10 cm long, 6 cm wide, 4 cm high.",
+      "a": "188 square cm",
+      "no": {
+       "248 square cm": "counts-a-face-that-is-missing",
+       "128 square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "All edges of a box are made 3 times as long.",
+      "a": "9 times as large",
+      "no": {
+       "3 times as large": "scales-the-area-like-a-length",
+       "27 times as large": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three cubes with edges of 1 cm are glued together in a row, face to face.",
+      "a": "14 square cm",
+      "no": {
+       "18 square cm": "forgets-the-hidden-faces",
+       "16 square cm": "forgets-the-hidden-faces"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "8 small cubes with edges of 1 cm are built into one cube, 2 by 2 by 2.",
+      "a": "24 square cm",
+      "no": {
+       "48 square cm": "forgets-the-hidden-faces",
+       "8 square cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A: 1 by 1 by 12. B: 2 by 2 by 3.",
+      "a": "A, 50 against 32",
+      "no": {
+       "B, 32 against 25": "counts-three-faces-only",
+       "Both have the same.": "thinks-same-volume-same-surface"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Six squares in one long row.",
+      "a": "no, two sides stay open",
+      "no": {
+       "yes, a cube has 6 squares": "counts-the-faces-only",
+       "yes, any row folds up": "counts-the-faces-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A net for a closed box is cut from paper, with no flaps. It has 52 square cm.",
+      "a": "52 square cm as well",
+      "no": {
+       "less, some of it is inside": "thinks-folding-changes-the-area",
+       "more, it is a solid now": "thinks-folding-changes-the-area"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Faces of a box found so far, in square cm: 20, 20, 35, 35, 28.",
+      "a": "one more face of 28",
+      "no": {
+       "one more face of 20": "may-be-guessing",
+       "none, that is all of them": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The three different faces of a box have 6, 8 and 12 square cm.",
+      "a": "52 square cm",
+      "no": {
+       "26 square cm": "counts-three-faces-only",
+       "576 square cm": "takes-times-for-plus"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two triangles of 6 square cm each, with sides of 3, 4 and 5 cm. The prism is 10 cm long.",
+      "a": "132 square cm",
+      "no": {
+       "126 square cm": "leaves-a-face-out",
+       "120 square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The square base has 36 square cm. Each of the 4 triangles has 15.",
+      "a": "96 square cm",
+      "no": {
+       "60 square cm": "leaves-a-face-out",
+       "51 square cm": "counts-one-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The surface area of a cube is 54 square cm.",
+      "a": "3 cm",
+      "no": {
+       "9 cm": "stops-one-step-early",
+       "13.5 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A label goes once around the four upright faces of a box. The bottom is 5 cm by 5 cm, the height is 12 cm.",
+      "a": "240 square cm",
+      "no": {
+       "290 square cm": "counts-a-face-that-is-missing",
+       "60 square cm": "counts-one-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A room, 4 m by 3 m and 2.5 m high. The four walls are painted. Leave doors and windows aside.",
+      "a": "35",
+      "no": {
+       "30": "mixes-up-volume-and-surface",
+       "59": "counts-a-face-that-is-missing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: a box, 7 cm by 2 cm by 3 cm\nLine 2: three faces: 14, 21 and 6\nLine 3: their sum: 41\nLine 4: surface area 41 square cm",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: a box, 5 cm by 5 cm by 2 cm\nLine 2: 5 × 5 × 2 = 50\nLine 3: surface area 50 square cm",
+      "a": "That is the volume.",
+      "no": {
+       "The unit must be cm.": "mixes-up-edges-and-faces",
+       "The product is 100.": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: a cube, edge 4 cm\nLine 2: one face: 4 × 4 = 16\nLine 3: all faces: 6 × 16 = 96",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The box that holds more has more surface.”",
+      "a": "1 by 1 by 12 and 2 by 3 by 3",
+      "no": {
+       "1 by 1 by 1 and 2 by 2 by 2": "does-not-test-the-claim",
+       "2 by 2 by 2 and 3 by 3 by 3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A block of modeling clay is cut in two.",
+      "a": "It grows by two cut faces.",
+      "no": {
+       "It stays just as it was.": "forgets-the-new-faces",
+       "It becomes half as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1 square meter",
+      "a": "10,000",
+      "no": {
+       "100": "changes-square-units-like-lengths",
+       "1,000": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cube is built of 3 by 3 by 3 small cubes. One corner cube is taken out.",
+      "a": "It stays the same.",
+      "no": {
+       "It gets smaller.": "forgets-the-new-faces",
+       "It gets larger.": "forgets-the-hidden-faces"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A parcel has a surface of 1,900 square cm. You want to wrap it.",
+      "a": "No, some paper overlaps.",
+      "no": {
+       "Yes, the areas match.": "takes-nearly-for-exactly",
+       "Yes, half would do too.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "surface = 2 × l × w + 2 × l × h + 2 × w × h",
+      "a": "Opposite faces are equal.",
+      "no": {
+       "Each edge has two ends.": "misses-the-reason",
+       "An area has two lengths.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "9 cm by 1 cm by 1 cm",
+      "a": "38 square cm",
+      "no": {
+       "19 square cm": "counts-three-faces-only",
+       "9 square cm": "mixes-up-volume-and-surface"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "net-on-squared-paper",
+   "can": "net-on-squared-paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "6 by 4 by 2",
+      "f": "24, 12 and 8",
+      "s": "88",
+      "v": "48",
+      "o": "12 by 4 by 1: 128"
+     },
+     {
+      "b": "5 by 3 by 2",
+      "f": "15, 10 and 6",
+      "s": "62",
+      "v": "30",
+      "o": "15 by 2 by 1: 94"
+     },
+     {
+      "b": "4 by 4 by 3",
+      "f": "16, 12 and 12",
+      "s": "80",
+      "v": "48",
+      "o": "16 by 3 by 1: 134"
+     },
+     {
+      "b": "7 by 2 by 2",
+      "f": "14, 14 and 4",
+      "s": "64",
+      "v": "28",
+      "o": "14 by 2 by 1: 88"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler, scissors, tape",
+   "setup": "the box for today is {b} squares",
+   "ask": "draw its net: six rectangles that hang together | write the area into each face; the three sizes are {f} | add all six: {s} squares | cut it out and fold it; does it close? if not, which edges do not match? | how many cubes fit in? ({v}) | find a box with whole numbers that holds just as many cubes and has more surface (one of them: {o}) | write one sentence: why does the long flat box need more paper?",
+   "watch": [
+    {
+     "see": "the sum is half of {s}",
+     "means": "one face of each pair is missing",
+     "next": "color equal faces in the same color"
+    },
+    {
+     "see": "the box does not close",
+     "means": "two edges that meet have different lengths, or a face hangs in the wrong place",
+     "next": "mark the edges that should meet"
+    },
+    {
+     "see": "the volume is written in squares",
+     "means": "inside you count cubes",
+     "next": "say what one unit looks like"
+    },
+    {
+     "see": "a net of another shape folds as well",
+     "means": "there are several right nets",
+     "next": "look for one more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "prisms on triangles and pyramids with fresh numbers": "a drawing with all face sizes is missing for prisms; pyramidSurface exists and belongs to a later topic",
+  "open boxes": "no form; the list has two",
+  "a net drawn on the screen": "no generator; the card has it"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+ ],
+ "lines": {
+  "surf.i1": "What is its surface area? Tap one. Then tap the check mark.",
+  "surf.i1.why": "30 + 12 + 10 = 52 for three faces, and 2 × 52 = 104.",
+  "surf.i2": "What is the surface area of the cube? Tap one. Then tap the check mark.",
+  "surf.i2.why": "One face is 5 × 5 = 25, and 6 × 25 = 150.",
+  "surf.i3": "How many faces must you add? Tap one. Then tap the check mark.",
+  "surf.i3.why": "2 triangles and 3 rectangles.",
+  "surf.i4": "What does its net show? Tap one. Then tap the check mark.",
+  "surf.i4.why": "One triangle rises from each side of the square. At the top there is only a point.",
+  "surf.i5": "What must you know about the chest? Tap one. Then tap the check mark.",
+  "surf.i5.why": "Paint covers the outside, so you need the area of the faces.",
+  "surf.i6": "What does this question ask for? Tap one. Then tap the check mark.",
+  "surf.i6.why": "Filling is about the space inside.",
+  "surf.i7": "Which unit fits the answer? Tap one. Then tap the check mark.",
+  "surf.i7.why": "Faces are flat, and flat areas are counted in squares.",
+  "surf.i8": "What is the area of the outside? Tap one. Then tap the check mark.",
+  "surf.i8.why": "One bottom of 60, two walls of 40, two walls of 24: 60 + 80 + 48 = 188.",
+  "surf.i9": "How much larger does the surface get? Tap one. Then tap the check mark.",
+  "surf.i9.why": "Each face grows 3 times in length and 3 times in width: 3 × 3 = 9.",
+  "surf.i10": "What is the surface area now? Tap one. Then tap the check mark.",
+  "surf.i10.why": "Three cubes have 18 faces. Four of them are hidden by the glue.",
+  "surf.i11": "What is the surface area of the large cube? Tap one. Then tap the check mark.",
+  "surf.i11.why": "Each of the 6 large faces has 2 × 2 = 4, and 6 × 4 = 24.",
+  "surf.i12": "Both boxes hold 12 cubes. Which has more surface? Tap one. Then tap the check mark.",
+  "surf.i12.why": "A: 2 × (1 + 12 + 12) = 50. B: 2 × (4 + 6 + 6) = 32.",
+  "surf.i13": "Does this net fold into a cube? Tap one. Then tap the check mark.",
+  "surf.i13.why": "Four squares go round. The other two lie on top of them, and the ends stay open.",
+  "surf.i14": "What is the surface area of the finished box? Tap one. Then tap the check mark.",
+  "surf.i14.why": "Folding moves the faces. It does not change their size.",
+  "surf.i15": "Which face is still missing? Tap one. Then tap the check mark.",
+  "surf.i15.why": "Opposite faces are equal, so each size comes in a pair.",
+  "surf.i16": "What is the whole surface? Tap one. Then tap the check mark.",
+  "surf.i16.why": "6 + 8 + 12 = 26, and each face comes twice: 2 × 26 = 52.",
+  "surf.i17": "What is the surface area of this prism? Tap one. Then tap the check mark.",
+  "surf.i17.why": "The rectangles: 30 + 40 + 50 = 120. The triangles: 2 × 6 = 12.",
+  "surf.i18": "What is the surface area of this pyramid? Tap one. Then tap the check mark.",
+  "surf.i18.why": "36 + 4 × 15 = 96.",
+  "surf.i19": "How long is one edge? Tap one. Then tap the check mark.",
+  "surf.i19.why": "54 ÷ 6 = 9 for one face, and 3 × 3 = 9.",
+  "surf.i20": "How large is the label? Tap one. Then tap the check mark.",
+  "surf.i20.why": "Four faces of 5 × 12 = 60: 4 × 60 = 240. Top and bottom have no label.",
+  "surf.i21": "How many square meters are painted? Tap one. Then tap the check mark.",
+  "surf.i21.why": "2 × (4 × 2.5) + 2 × (3 × 2.5) = 20 + 15 = 35. Floor and ceiling are not painted.",
+  "surf.i22": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "surf.i22.why": "Each face has a twin: 2 × 41 = 82.",
+  "surf.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "surf.i23.why": "The faces are 25, 10 and 10: 2 × 45 = 90 square cm.",
+  "surf.i24": "Check each line. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "surf.i24.why": "Six equal faces of 16 square cm make 96.",
+  "surf.i25": "Which pair of boxes breaks this rule? Tap one. Then tap the check mark.",
+  "surf.i25.why": "Volumes 12 and 18, surfaces 50 and 42: the one that holds less has more surface.",
+  "surf.i26": "What happens to the surface, all pieces together? Tap one. Then tap the check mark.",
+  "surf.i26.why": "All old faces are still there, and the cut opens two new ones.",
+  "surf.i27": "How many square centimeters is that? Tap one. Then tap the check mark.",
+  "surf.i27.why": "A square meter is 100 cm long and 100 cm wide: 100 × 100 = 10,000.",
+  "surf.i28": "What happens to the surface area? Tap one. Then tap the check mark.",
+  "surf.i28.why": "Three small faces go, and three behind them come to light.",
+  "surf.i29": "Will one sheet of exactly that area do? Tap one. Then tap the check mark.",
+  "surf.i29.why": "The area is the least you need. Folds and overlaps need more.",
+  "surf.i30": "Why does the formula have a 2 three times? Tap one. Then tap the check mark.",
+  "surf.i30.why": "Top and bottom, front and back, left and right: three pairs.",
+  "surf.i31": "What is the surface area of this long box? Tap one. Then tap the check mark.",
+  "surf.i31.why": "2 × (9 + 9 + 1) = 38."
+ }
+}

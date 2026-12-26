@@ -1,0 +1,973 @@
+{
+ "topic": "why-atoms-bond",
+ "learner": "self",
+ "understand": {
+  "why": "atoms join when the joined state has less energy than the separate atoms; energy is set free when a bond forms",
+  "break": "to pull bonded atoms apart costs energy: 436 kJ for one mole of H-H bonds, and the same amount is set free when they form",
+  "outer": "for many main-group atoms the low state has a full outer shell: 2 for hydrogen and helium, 8 for most others here",
+  "give": "metals such as sodium give outer electrons away and become positive ions; nonmetals such as chlorine take them and become negative ions; opposite charges attract",
+  "share": "two nonmetals usually share pairs; each shared pair counts for both",
+  "wish": "atoms want nothing; “wants” is only a shorthand",
+  "rule": "eight is a helpful rule, not a law; xenon has formed compounds since 1962"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "counts electrons given, taken or shared until the outer shell is full"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells giving, sharing and no bond apart from the outer electrons"
+  },
+  "cards": {
+   "claim": "produce",
+   "does": "builds a bond with paper electrons"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about why atoms bond"
+  }
+ },
+ "errors": {
+  "counts-what-is-there": {
+   "looks": "gives the outer electrons the atom has",
+   "suggests": "the number missing or given is asked",
+   "next": "how far is it to a full shell?"
+  },
+  "fills-the-wrong-way": {
+   "looks": "adds up where a metal gives away, or the reverse",
+   "suggests": "the short way counts: give 1 or take 7?",
+   "next": "which way needs fewer electrons?"
+  },
+  "forgets-the-share": {
+   "looks": "counts shared electrons for one atom only",
+   "suggests": "a shared pair counts for both",
+   "next": "circle each atom with all pairs that touch it"
+  },
+  "turns-the-charge": {
+   "looks": "gives the opposite sign",
+   "suggests": "electrons are negative; whoever loses them becomes positive",
+   "next": "what is left when a negative one goes?"
+  },
+  "miscounts": {
+   "looks": "is off by one or two",
+   "suggests": "count again with dots",
+   "next": "draw the dots around the letter"
+  },
+  "doubles-the-atoms": {
+   "looks": "takes the wrong number of partners",
+   "suggests": "given and taken must come out equal",
+   "next": "how many electrons go over in all?"
+  },
+  "tell-as-g": {
+   "looks": "puts it under “one gives, the other takes”, wrongly",
+   "suggests": "giving needs an atom with few outer electrons; look at both atoms",
+   "next": "how many outer electrons has each?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “they share pairs”, wrongly",
+   "suggests": "sharing needs two atoms that are both short, or one of them here gives away",
+   "next": "is one of them a metal with 1 or 2 outer electrons?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “usually no bond”, wrongly",
+   "suggests": "an atom with a full shell is missing here",
+   "next": "is a noble gas among them?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-to-full",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Oxygen has 6 outer electrons.",
+      "a": "2",
+      "no": {
+       "6": "counts-what-is-there",
+       "1": "miscounts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Nitrogen has 5 outer electrons.",
+      "a": "3",
+      "no": {
+       "5": "counts-what-is-there",
+       "2": "miscounts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Hydrogen has 1 electron, and its shell holds 2.",
+      "a": "1",
+      "no": {
+       "7": "fills-the-wrong-way",
+       "2": "miscounts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Fluorine has 7 outer electrons.",
+      "a": "1",
+      "no": {
+       "7": "counts-what-is-there",
+       "3": "miscounts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sodium has 1 outer electron and gives it away.",
+      "a": "1+",
+      "no": {
+       "1−": "turns-the-charge",
+       "7−": "fills-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Magnesium gives away its 2 outer electrons.",
+      "a": "2+",
+      "no": {
+       "2−": "turns-the-charge",
+       "1+": "miscounts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Chlorine takes 1 electron.",
+      "a": "1−",
+      "no": {
+       "1+": "turns-the-charge",
+       "7−": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Oxygen takes 2 electrons.",
+      "a": "2−",
+      "no": {
+       "2+": "turns-the-charge",
+       "1−": "miscounts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Aluminum has 3 outer electrons. It loses all three.",
+      "a": "3+",
+      "no": {
+       "3−": "turns-the-charge",
+       "1+": "miscounts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A calcium atom gives 2 electrons. Each chlorine takes 1.",
+      "a": "2",
+      "no": {
+       "1": "doubles-the-atoms",
+       "4": "miscounts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lithium gives 1. Oxygen needs 2.",
+      "a": "2",
+      "no": {
+       "1": "doubles-the-atoms",
+       "6": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Aluminum gives 3. Each fluorine takes 1.",
+      "a": "3",
+      "no": {
+       "1": "doubles-the-atoms",
+       "2": "miscounts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Magnesium gives 2. Oxygen takes 2.",
+      "a": "1",
+      "no": {
+       "2": "doubles-the-atoms",
+       "6": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two hydrogens share one pair.",
+      "a": "2",
+      "no": {
+       "1": "forgets-the-share",
+       "0": "miscounts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Each chlorine has 7. Two of them share one pair.",
+      "a": "8",
+      "no": {
+       "7": "forgets-the-share",
+       "6": "miscounts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In water, oxygen shares one pair with each of 2 hydrogens.",
+      "a": "8",
+      "no": {
+       "6": "forgets-the-share",
+       "7": "miscounts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In ammonia, nitrogen (5) shares a pair with each of 3 hydrogens.",
+      "a": "8",
+      "no": {
+       "5": "forgets-the-share",
+       "6": "miscounts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Carbon has 4 outer electrons.",
+      "a": "4",
+      "no": {
+       "3": "miscounts",
+       "2": "doubles-the-atoms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Oxygen has 6. Two oxygens join and both must count 8.",
+      "a": "2",
+      "no": {
+       "1": "doubles-the-atoms",
+       "6": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Nitrogen has 5. Two nitrogens join and both must count 8.",
+      "a": "3",
+      "no": {
+       "2": "miscounts",
+       "1": "doubles-the-atoms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Neon has 8 outer electrons.",
+      "a": "0",
+      "no": {
+       "8": "counts-what-is-there",
+       "1": "miscounts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Helium has 2 electrons, and its shell holds 2.",
+      "a": "0",
+      "no": {
+       "6": "fills-the-wrong-way",
+       "2": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Potassium has 1 outer electron.",
+      "a": "give 1",
+      "no": {
+       "take 7": "fills-the-wrong-way",
+       "give 7": "miscounts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sulfur has 6 outer electrons.",
+      "a": "take 2",
+      "no": {
+       "give 6": "fills-the-wrong-way",
+       "take 1": "miscounts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Calcium has 2 outer electrons.",
+      "a": "give 2",
+      "no": {
+       "take 6": "fills-the-wrong-way",
+       "take 1": "turns-the-charge"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bromine has 7 outer electrons.",
+      "a": "take 1",
+      "no": {
+       "give 7": "fills-the-wrong-way",
+       "give 1": "turns-the-charge"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An atom has 11 protons and 10 electrons.",
+      "a": "1+",
+      "no": {
+       "1−": "turns-the-charge",
+       "10−": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An atom has 17 protons and 18 electrons.",
+      "a": "1−",
+      "no": {
+       "1+": "turns-the-charge",
+       "18−": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An atom has 20 protons and 18 electrons.",
+      "a": "2+",
+      "no": {
+       "2−": "turns-the-charge",
+       "1+": "miscounts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An atom has 8 protons and 10 electrons.",
+      "a": "2−",
+      "no": {
+       "2+": "turns-the-charge",
+       "1−": "miscounts"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Breaking one mole of H-H bonds costs 436 kJ.",
+      "a": "436 kJ",
+      "no": {
+       "0 kJ": "miscounts",
+       "872 kJ": "forgets-the-share"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Breaking one Cl-Cl bond costs 240 units. Two such bonds form.",
+      "a": "480",
+      "no": {
+       "240": "forgets-the-share",
+       "120": "miscounts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "give-share-or-nothing",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "g": "one gives, the other takes",
+     "s": "they share pairs",
+     "n": "usually no bond"
+    },
+    "items": [
+     {
+      "t": "Sodium with 1 outer electron meets chlorine with 7.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Magnesium with 2 and oxygen with 6.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Lithium (1) and fluorine (7): afterward lithium has 2, like helium.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Calcium (2), and chlorine (7) twice.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Potassium with 1 beside bromine with 7.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Aluminum (3) and three fluorines (7 each).",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two sodiums with 1 each, one sulfur with 6.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A soft metal with 1 outer electron touches iodine, which has 7.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Barium with 2 beside oxygen with 6.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "After it, one atom is 2+ and the other 2−.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The first atom ends like neon by losing 1; the second ends like argon by gaining 1.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The solid is a grid of plus and minus ions.",
+      "g": "g",
+      "e": {
+       "s": "tell-as-s",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Hydrogen (1) meets hydrogen (1), and each then counts 2, like helium.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Oxygen (6) and two hydrogens (1 each).",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Chlorine with 7 meets chlorine with 7.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Carbon with 4, and four hydrogens.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Nitrogen with 5 beside nitrogen with 5.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Carbon (4) between two oxygens (6 each).",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Nitrogen (5) and hydrogen (1), three times over.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Bromine (7) beside iodine (7).",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two nonmetals stay close, and neither ends as an ion.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Phosphorus with 5 beside three chlorines with 7.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Hydrogen (1) and fluorine (7), both short of one.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Sulfur (6) with two hydrogens.",
+      "g": "s",
+      "e": {
+       "g": "tell-as-g",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Neon (8) drifts past neon (8).",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Helium with a full shell of 2 meets oxygen with 6.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Argon (8) fills a light bulb around the hot metal.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A gas with 2 electrons in its only shell meets hydrogen with 1.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Neon with 8 beside sodium with 1.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Argon (8) and nitrogen in the air you breathe.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Two helium atoms bump into each other.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Krypton with 8 in a double window, beside glass.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Chlorine (7) bumps into argon (8).",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A gas of single atoms, each with 8 outside, at room temperature.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Neon in a glowing sign, for years.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Carbon (4) is surrounded by atoms that each have 8 outside.",
+      "g": "n",
+      "e": {
+       "g": "tell-as-g",
+       "s": "tell-as-s"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-electrons",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "sodium and chlorine",
+      "k": "1 and 7",
+      "r": "sodium gives 1: Na 1+, Cl 1−"
+     },
+     {
+      "p": "oxygen and two hydrogens",
+      "k": "6, 1 and 1",
+      "r": "two shared pairs, no charges: water"
+     },
+     {
+      "p": "magnesium and oxygen",
+      "k": "2 and 6",
+      "r": "magnesium gives 2: Mg 2+, O 2−"
+     },
+     {
+      "p": "two chlorines",
+      "k": "7 and 7",
+      "r": "one shared pair, each counts 8"
+     },
+     {
+      "p": "carbon and two oxygens",
+      "k": "4, 6 and 6",
+      "r": "two shared pairs on each side: carbon dioxide"
+     },
+     {
+      "p": "calcium and two fluorines",
+      "k": "2, 7 and 7",
+      "r": "calcium gives 1 to each: Ca 2+, F 1− twice"
+     }
+    ]
+   },
+   "materials": "two or three sheets of paper as atoms; 16 small paper dots or dried beans as outer electrons; pencil",
+   "setup": "write the letters of {p} on the sheets and lay the outer electrons around them: {k}",
+   "ask": "count what each atom lacks or has to spare | move or share the beans until every atom counts a full shell; a shared pair lies on the border and counts for both | compare: {r} | write the charge on each sheet, if any | take the atoms apart again and say where energy is needed",
+   "watch": [
+    {
+     "see": "you count a shared pair for one atom only",
+     "means": "it belongs to both",
+     "next": "draw a circle around each atom, through the border"
+    },
+    {
+     "see": "you take 7 electrons for sodium",
+     "means": "that also makes 8, but the way is far longer",
+     "next": "count the steps: give 1 or take 7?"
+    },
+    {
+     "see": "you end with one atom that is still short",
+     "means": "a partner may be missing",
+     "next": "add another atom and count again"
+    }
+   ],
+   "safety": "paper and beans only; keep beans and dots away from small children, who can choke on them; real sodium and chlorine are dangerous and stay in the lab"
+  },
+  {
+   "id": "mend-the-bond-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Atoms bond because they want eight electrons.",
+      "e": "atoms want nothing; the joined state has less energy"
+     },
+     {
+      "x": "Breaking a bond sets energy free.",
+      "e": "breaking always costs energy; it is set free when bonds form"
+     },
+     {
+      "x": "Noble gases can never form compounds.",
+      "e": "they rarely do, but xenon compounds have been known since 1962"
+     },
+     {
+      "x": "Every atom needs eight.",
+      "e": "hydrogen and helium are full with 2, and there are more exceptions"
+     },
+     {
+      "x": "Salt is made of pairs, one sodium with one chlorine each.",
+      "e": "in the crystal every ion is held by all neighbors of the opposite charge"
+     },
+     {
+      "x": "Sharing means that each atom gets half a pair.",
+      "e": "the whole pair counts for both"
+     },
+     {
+      "x": "Sodium becomes negative because it has lost something.",
+      "e": "it lost a negative electron, so it is positive"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a class page says: “{x}”",
+   "ask": "what do you agree with? | draw the atoms with their outer electrons and test the claim | compare: {e} | write it again so that a careful chemist would sign it | write one more atom pair for which your version holds",
+   "watch": [
+    {
+     "see": "you say that “want” is always forbidden",
+     "means": "it is a handy short form as long as you know what it stands for",
+     "next": "say it once with energy instead"
+    },
+    {
+     "see": "you cannot find the mistake",
+     "means": "test the claim with one example",
+     "next": "try hydrogen, or try neon"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how many more fill its outer shell?",
+  "num.i1.why": "6 + 2 = 8",
+  "num.i2": "how many more fill its outer shell?",
+  "num.i2.why": "5 + 3 = 8",
+  "num.i3": "how many more fill it?",
+  "num.i3.why": "the first shell is full with 2",
+  "num.i4": "how many more fill its outer shell?",
+  "num.i4.why": "7 + 1 = 8",
+  "num.i5": "what is its charge now?",
+  "num.i5.why": "one negative electron is gone, so one plus is left over",
+  "num.i6": "what is its charge now?",
+  "num.i6.why": "two negatives are gone",
+  "num.i7": "what is its charge now?",
+  "num.i7.why": "one negative more than protons",
+  "num.i8": "what is its charge now?",
+  "num.i8.why": "two negatives more than protons",
+  "num.i9": "what is its charge now?",
+  "num.i9.why": "three negatives are gone",
+  "num.i10": "how many chlorines go with one calcium?",
+  "num.i10.why": "2 given, so 2 takers of 1",
+  "num.i11": "how many lithiums go with one oxygen?",
+  "num.i11.why": "two lithiums give 1 each",
+  "num.i12": "how many fluorines go with one aluminum?",
+  "num.i12.why": "3 given, so 3 takers of 1",
+  "num.i13": "how many oxygens go with one magnesium?",
+  "num.i13.why": "given and taken are already equal",
+  "num.i14": "how many electrons does each now count?",
+  "num.i14.why": "the pair counts for both",
+  "num.i15": "how many outer electrons does each now count?",
+  "num.i15.why": "its own 7 and 1 of the partner",
+  "num.i16": "how many outer electrons does the oxygen count?",
+  "num.i16.why": "its own 6 and 2 from the hydrogens",
+  "num.i17": "how many outer electrons does the nitrogen count?",
+  "num.i17.why": "5 + 3 = 8",
+  "num.i18": "how many hydrogens can it share a pair with?",
+  "num.i18.why": "it needs 4 more, and each hydrogen brings 1",
+  "num.i19": "how many pairs do they share?",
+  "num.i19.why": "each needs 2 more, so two pairs",
+  "num.i20": "how many pairs do they share?",
+  "num.i20.why": "each needs 3 more, so three pairs",
+  "num.i21": "how many more does it need?",
+  "num.i21.why": "its shell is full",
+  "num.i22": "how many more does it need?",
+  "num.i22.why": "the first shell is full with 2",
+  "num.i23": "what is the short way to a full shell?",
+  "num.i23.why": "the full shell below it then lies outside",
+  "num.i24": "what is the short way to a full shell?",
+  "num.i24.why": "two are missing",
+  "num.i25": "what is the short way to a full shell?",
+  "num.i25.why": "the full shell below then lies outside",
+  "num.i26": "what is the short way to a full shell?",
+  "num.i26.why": "one is missing",
+  "num.i27": "what is its charge?",
+  "num.i27.why": "11 plus against 10 minus",
+  "num.i28": "what is its charge?",
+  "num.i28.why": "18 minus against 17 plus",
+  "num.i29": "what is its charge?",
+  "num.i29.why": "20 plus against 18 minus",
+  "num.i30": "what is its charge?",
+  "num.i30.why": "10 minus against 8 plus",
+  "num.i31": "how much is set free when they form again?",
+  "num.i31.why": "what it costs to break comes back on forming",
+  "num.i32": "how many units are set free?",
+  "num.i32.why": "240 for each bond that forms",
+  "tell": "what happens between these atoms, going by their outer electrons?",
+  "tell.g": "few outer electrons meet a nearly full shell: the electrons go over, and ions form",
+  "tell.s": "both are short of electrons, so they share pairs",
+  "tell.n": "one of them has a full shell already",
+  "tell.r1": "table salt: sodium gives 1",
+  "tell.r2": "magnesium gives 2",
+  "tell.r3": "lithium gives 1",
+  "tell.r4": "calcium gives 1 to each",
+  "tell.r5": "potassium gives 1",
+  "tell.r6": "aluminum gives 3",
+  "tell.r7": "each sodium gives 1",
+  "tell.r8": "the metal gives 1",
+  "tell.r9": "barium gives 2",
+  "tell.r10": "charges appear when electrons go over",
+  "tell.r11": "that is sodium and chlorine",
+  "tell.r12": "ions come from giving and taking",
+  "tell.r13": "each lacks 1; they share one pair",
+  "tell.r14": "water: two shared pairs",
+  "tell.r15": "each lacks 1",
+  "tell.r16": "methane: four shared pairs",
+  "tell.r17": "three shared pairs",
+  "tell.r18": "carbon dioxide: two pairs on each side",
+  "tell.r19": "ammonia: three shared pairs",
+  "tell.r20": "each lacks 1",
+  "tell.r21": "the pair between them holds them",
+  "tell.r22": "three shared pairs",
+  "tell.r23": "one shared pair, though fluorine pulls harder",
+  "tell.r24": "two shared pairs, as in water",
+  "tell.r25": "both shells are full",
+  "tell.r26": "helium neither gives nor shares",
+  "tell.r27": "that is why it is used there",
+  "tell.r28": "A first shell with 2 is full, so nothing is given or shared.",
+  "tell.r29": "neon has no room and nothing to spare",
+  "tell.r30": "argon has been there unchanged",
+  "tell.r31": "both shells hold their 2",
+  "tell.r32": "it fills the gap without reacting",
+  "tell.r33": "argon offers nothing",
+  "tell.r34": "full shells: it stays single",
+  "tell.r35": "it glows but forms nothing",
+  "tell.r36": "Their shells are full, so carbon must look for other partners."
+ },
+ "jobs": {
+  "number": "count-to-full",
+  "new place": "give-share-or-nothing",
+  "find the error": "mend-the-bond-claim"
+ },
+ "left_out": {
+  "shapes of molecules": "later chemistry pages",
+  "bond energies in detail": "named once",
+  "metal bonds": "not on this page"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+  "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+  "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases"
+ ]
+}

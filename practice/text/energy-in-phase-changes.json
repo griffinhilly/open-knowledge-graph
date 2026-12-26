@@ -1,0 +1,244 @@
+{
+ "title": "Energy in changes of state",
+ "intro": "You are learning where energy goes when something melts, boils, freezes or condenses. You also learn why a thermometer can stand still during the change.",
+ "errors": {
+  "expects-it-to-rise": {
+   "means": "You may have let the temperature climb during melting or boiling.",
+   "next": "Ask whether there is still ice, or still liquid, left to change."
+  },
+  "turns-the-arrow": {
+   "means": "You may have swapped taking energy in and giving it off.",
+   "next": "Ask whether the particles are coming closer or moving apart."
+  },
+  "breaks-the-molecule": {
+   "means": "You may think H₂O falls apart when water changes state.",
+   "next": "Ask what steam is made of."
+  },
+  "wrong-step": {
+   "means": "You may have used the wrong one of the three numbers.",
+   "next": "Ask whether the state changes or only the temperature."
+  },
+  "one-point-for-all": {
+   "means": "You may have used 0 and 100 °C (32 and 212 °F) for every substance and place.",
+   "next": "Ask which substance it is, and where."
+  },
+  "tell-as-i": {
+   "means": "You may have chosen “takes energy in” because it feels cold nearby.",
+   "next": "Ask whether the particles of the named stuff are parting."
+  },
+  "tell-as-o": {
+   "means": "You may have chosen “gives energy off” because this happens in a cold place.",
+   "next": "Ask whether the particles of the named stuff are coming together."
+  },
+  "tell-as-n": {
+   "means": "You may have chosen “does not change” without looking at the start and the end.",
+   "next": "Name the state before and the state after."
+  }
+ },
+ "tasks": {
+  "along-the-heating-curve": {
+   "title": "Along the heating curve",
+   "about": "This checks that you can follow the energy while a substance changes state."
+  },
+  "in-out-or-no-change": {
+   "title": "In, out or no change?",
+   "about": "This checks that you can tell which way the energy goes."
+  },
+  "plot-the-curve": {
+   "title": "Plot the curve",
+   "materials": "squared paper, a pencil and a ruler. If you like, a plastic cup with a few ice cubes and a cloth under it",
+   "setup": "A lab gives you these readings, one each minute:\n{d}",
+   "say": "1. Plot them: time to the right, temperature upward.\n2. Mark every flat part and write what happens there.\n3. Mark where only the temperature climbs.\n4. Compare: {r}.\n5. Write what would change with twice the amount.",
+   "watch": [
+    {
+     "see": "If you smooth the flat part away:",
+     "means": "It is the main thing here.",
+     "next": "Draw it with the ruler."
+    },
+    {
+     "see": "When you write “heater off” at the flat part:",
+     "means": "The energy goes on flowing.",
+     "next": "Write where it goes."
+    },
+    {
+     "see": "If you watch ice cubes in a cup of cold water:",
+     "means": "You see only the ice getting less, not the temperature.",
+     "next": "Stir now and then, and compare with the flat part of your graph."
+    }
+   ],
+   "safety": "Boil nothing, because steam burns badly. The ice cup is extra: use cold tap water and ice only. Take ice with a dry cloth or a spoon, not with a wet hand. If it sticks, do not pull: run lukewarm water over it. Ice cubes are a choking risk for a child under 3 or one who mouths things. Wipe up drops.",
+   "values": {
+    "−6, −3, 0, 0, 0, 0, 4, 8": "−6, −3, 0, 0, 0, 0, 4, 8 in °C (0 °C is 32 °F)",
+    "flat at 0 °C: ice melts; before it ice warms, after it water warms": "it is flat at 0 °C (32 °F), where ice melts. Before that ice warms, and after it water warms",
+    "85, 90, 95, 100, 100, 100, 100": "85, 90, 95, 100, 100, 100, 100 in °C (100 °C is 212 °F)",
+    "flat at 100 °C: water boils off": "it is flat at 100 °C (212 °F), where water boils off",
+    "12, 8, 4, 0, 0, 0, −3": "12, 8, 4, 0, 0, 0, −3 in °C (0 °C is 32 °F)",
+    "read as cooling: water freezes at the flat part and gives energy off": "read it as cooling: water freezes at the flat part and gives energy off",
+    "24, 27, 30, 30, 30, 33, 36": "24, 27, 30, 30, 30, 33, 36 in °C (30 °C is 86 °F)",
+    "flat at 30 °C: gallium melts; for water nothing would be flat here": "it is flat at 30 °C (86 °F), where gallium melts. Water would have no flat part here",
+    "20, 26, 29, 31, 33, 36, 40": "20, 26, 29, 31, 33, 36, 40 in °C (20 °C is 68 °F)",
+    "no flat part: a mixture such as chocolate, or no change of state at all": "there is no flat part, so it is a mixture such as chocolate, or nothing changes state",
+    "80, 88, 95, 95, 95, 95": "80, 88, 95, 95, 95, 95 in °C (95 °C is 203 °F)",
+    "flat at 95 °C: water that boils high in the mountains": "it is flat at 95 °C (203 °F), as for water boiling high in the mountains"
+   }
+  },
+  "mend-the-steam-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Are the particles parting or coming together?\n2. Which way does the energy go?\n3. Compare: {e}.\n4. Say the claim again so that it is true.",
+   "watch": [
+    {
+     "see": "If you mix up the stuff and its surroundings:",
+     "means": "Energy goes from one of them to the other.",
+     "next": "Draw an arrow between the two."
+    },
+    {
+     "see": "When you want to check it at a pot:",
+     "means": "Boiling water and steam stay out of this.",
+     "next": "Take the numbers from your reading."
+    }
+   ],
+   "safety": "Use paper only. No pot, no kettle and no steam.",
+   "values": {
+    "Freezing needs energy, that is why a freezer needs a plug.": "Freezing needs energy, that is why a freezer needs a plug.",
+    "the water gives energy off; the plug drives the machine that carries it away": "the water gives energy off, and the plug drives the machine that carries it away",
+    "it boils faster and stays at its boiling point": "water boils faster and stays at its boiling point",
+    "Steam at 100 °C burns no worse than water at 100 °C.": "Steam at 100 °C (212 °F) burns no worse than water at 100 °C.",
+    "it burns worse: it first condenses and gives off about 2,260 J for each gram": "steam burns worse, since it first condenses and gives off about 2,260 J for each gram",
+    "the molecules part from one another and stay whole": "the molecules part from one another and stay whole",
+    "Water always boils at 100 °C.": "Water always boils at 100 °C (212 °F).",
+    "at sea level; high up, where the air presses less, it boils below that": "that holds at sea level. High up, where the air presses less, water boils below it",
+    "Ice at 0 °C and water at 0 °C cool a drink equally well.": "Ice and water at 0 °C (32 °F) cool a drink equally well.",
+    "ice first takes in 334 J for each gram to melt, so it cools much more": "ice first takes in 334 J for each gram to melt, so it cools much more"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "What happens at the three zeros? Tap one. Then tap the check mark.",
+  "num.i1.why": "Energy goes into the melting, so the thermometer stands still.",
+  "num.i2": "Where does the energy go? Tap one. Then tap the check mark.",
+  "num.i2.why": "The energy takes molecules from liquid to gas.",
+  "num.i3": "What does a thermometer show while there is ice? Tap one. Then tap the check mark.",
+  "num.i3.why": "The ice takes the energy that comes in, so the mix stays at 0 °C (32 °F).",
+  "num.i4": "How much do 10 g take? Tap one. Then tap the check mark.",
+  "num.i4.why": "There are 10 grams, so 10 × 334 = 3,340 J.",
+  "num.i5": "How much from 0 to 100 °C? Tap one. Then tap the check mark.",
+  "num.i5.why": "There are 100 degrees, so 100 × 4.18 = 418 J.",
+  "num.i6": "About how many times as much is the second? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum 2,260 ÷ 418 is about 5.4, so about 5 times.",
+  "num.i7": "By about how many degrees? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum 334 ÷ 4.18 is about 80.",
+  "num.i8": "How much energy moves, and which way? Tap one. Then tap the check mark.",
+  "num.i8.why": "Freezing gives energy off, and 5 × 334 = 1,670 J.",
+  "num.i9": "How much does it give off? Tap one. Then tap the check mark.",
+  "num.i9.why": "What went in as it boiled comes out as it condenses.",
+  "num.i10": "Why does steam pass on far more energy? Tap one. Then tap the check mark.",
+  "num.i10.why": "Steam condenses first and gives off far more energy, which is why it burns so badly. Keep away from it.",
+  "num.i11": "Why lower than at the sea? Tap one. Then tap the check mark.",
+  "num.i11.why": "The air presses less up there, so bubbles of steam form at a lower temperature.",
+  "num.i12": "What is in them? Tap one. Then tap the check mark.",
+  "num.i12.why": "The molecules stay H₂O, so the bubbles hold water as a gas.",
+  "num.i13": "Which water is hotter? Tap one. Then tap the check mark.",
+  "num.i13.why": "More heat only makes more steam, so both pots are equally hot.",
+  "num.i14": "Why? Tap one. Then tap the check mark.",
+  "num.i14.why": "Only a pure substance melts at one temperature, and chocolate is a mixture.",
+  "num.i15": "At what temperature does pure liquid iron freeze? Tap one. Then tap the check mark.",
+  "num.i15.why": "A pure substance melts and freezes at the same temperature.",
+  "num.i16": "Which way does energy go when it turns solid on a cool plate? Tap one. Then tap the check mark.",
+  "num.i16.why": "Freezing gives energy off, so it goes to the cooler plate.",
+  "num.i17": "How can ice protect them? Tap one. Then tap the check mark.",
+  "num.i17.why": "While water keeps freezing, it gives energy off and stays near 0 °C (32 °F).",
+  "num.i18": "Why do you feel cold? Tap one. Then tap the check mark.",
+  "num.i18.why": "Drying takes energy in, and it takes that energy from your skin.",
+  "num.i19": "Which way does energy go? Tap one. Then tap the check mark.",
+  "num.i19.why": "Condensing gives energy off, and the bottle gets warmer.",
+  "num.i20": "Which substance could it be? Tap one. Then tap the check mark.",
+  "num.i20.why": "Mercury melts at −39 °C (−38 °F) and boils at 357 °C (675 °F).",
+  "num.i21": "What was different? Tap one. Then tap the check mark.",
+  "num.i21.why": "Twice the grams need twice the energy.",
+  "num.i22": "What does that show? Tap one. Then tap the check mark.",
+  "num.i22.why": "Each gram takes about 2,260 J to boil off and 334 J to melt.",
+  "num.i23": "How much of the ice melts? Tap one. Then tap the check mark.",
+  "num.i23.why": "Both are equally warm, so no energy flows from one to the other.",
+  "num.i24": "What happened? Tap one. Then tap the check mark.",
+  "num.i24.why": "The ice went from solid straight to gas, which takes energy in.",
+  "num.i25": "What does it become in the air? Tap one. Then tap the check mark.",
+  "num.i25.why": "Solid CO₂ turns straight into carbon dioxide gas. Never handle dry ice.",
+  "num.i26": "How does that change the warmth of the room? Tap one. Then tap the check mark.",
+  "num.i26.why": "Drying takes energy in, and it comes from the air.",
+  "num.i27": "How many changes of state does it show? Tap one. Then tap the check mark.",
+  "num.i27.why": "Each flat part shows one change of state.",
+  "num.i28": "Choose the best answer. Tap one. Then tap the check mark.",
+  "num.i28.why": "The temperature, and so the average speed, stands still while the arrangement takes in energy.",
+  "num.i29": "What happens to the air just above it? Tap one. Then tap the check mark.",
+  "num.i29.why": "Freezing gives energy off to the air.",
+  "num.i30": "Which sum is right? Tap one. Then tap the check mark.",
+  "num.i30.why": "You melt first, 2 × 334 J, and then warm, 2 × 10 × 4.18 J.",
+  "tell.r1": "It goes from liquid to gas, so it takes energy in.",
+  "tell.r2": "It goes from solid to liquid, so it takes energy in.",
+  "tell.r3": "It goes from liquid to gas, so it takes energy from the skin.",
+  "tell.r4": "It goes from solid to gas, so it takes energy in.",
+  "tell.r5": "It goes from solid to liquid, so it takes energy in.",
+  "tell.r6": "It goes from liquid to gas, so it takes energy in.",
+  "tell.r7": "It goes from liquid to gas, so it takes energy in.",
+  "tell.r8": "It goes from solid to liquid, so it takes energy in.",
+  "tell.r9": "It goes from solid to liquid at about 30 °C (86 °F), so it takes energy in.",
+  "tell.r10": "It goes from solid to liquid, so it takes energy in.",
+  "tell.r11": "It goes from liquid to gas, so it takes energy in and cools the inside.",
+  "tell.r12": "It goes from gas to liquid, so it gives energy off.",
+  "tell.r13": "It goes from liquid to solid, so it gives energy off.",
+  "tell.r14": "It goes from liquid to solid, so it gives energy off.",
+  "tell.r15": "It goes from gas to liquid, so it gives energy off.",
+  "tell.r16": "It goes from gas to solid, so it gives energy off.",
+  "tell.r17": "It goes from liquid to solid, so it gives energy off.",
+  "tell.r18": "It goes from gas to drops of liquid, so it gives energy off.",
+  "tell.r19": "It goes from gas to drops on the cold glass, so it gives energy off.",
+  "tell.r20": "It goes from liquid to solid, so it gives energy off.",
+  "tell.r21": "It goes from liquid to solid, so it gives energy off.",
+  "tell.r22": "It goes from gas to liquid, so it gives energy off and warms the room.",
+  "tell.r23": "It is liquid the whole time, so its state does not change.",
+  "tell.r24": "It is solid the whole time, so its state does not change.",
+  "tell.r25": "It is still solid at the end, so its state does not change.",
+  "tell.r26": "It is still liquid at the end, so its state does not change.",
+  "tell.r27": "It is still solid at the end, so its state does not change.",
+  "tell.r28": "It is still a gas at the end, so its state does not change.",
+  "tell.r29": "It is still liquid at the end, so its state does not change.",
+  "tell.r30": "It is still solid at the end, so its state does not change.",
+  "tell.r31": "It is still liquid at the end, so its state does not change.",
+  "tell.r32": "It is still solid at the end, so its state does not change.",
+  "tell.r33": "It is still a gas at the end, so its state does not change.",
+  "tell": "Which way does the energy go for the stuff in capitals? Tap one. Then tap the check mark.",
+  "tell.i": "Particles are pulled away from one another.",
+  "tell.o": "Particles come closer and hold on.",
+  "tell.n": "It only gets warmer or colder, or is cut, mixed or moved."
+ },
+ "words": {
+  "Ice in a table: −10, −5, 0, 0, 0, 4 °C": "Ice readings in °C: −10, −5, 0, 0, 0, 4 (0 °C is 32 °F)",
+  "Water in a lab: 80, 90, 100, 100, 100 °C. The heater runs on.": "Lab water in °C: 80, 90, 100, 100, 100 (100 °C is 212 °F). The heater runs on.",
+  "A mix of ice and water stands in a room at 20 °C and is stirred.": "Ice and water are stirred in a room at 20 °C (68 °F).",
+  "20 °C": "20 °C (68 °F)",
+  "10 °C": "10 °C (50 °F)",
+  "0 °C": "0 °C (32 °F)",
+  "1 g of water: 0 to 100 °C takes 418 J, boiling off about 2,260 J.": "1 g of water: 0 to 100 °C (32 to 212 °F) takes 418 J, boiling off about 2,260 J.",
+  "5 g of water freeze at 0 °C.": "5 g of water freeze at 0 °C (32 °F).",
+  "1 g of steam turns to water at 100 °C.": "1 g of steam turns to water at 100 °C (212 °F).",
+  "Steam and water, both at 100 °C, touch something cold.": "Steam and water, both at 100 °C (212 °F), touch something cold.",
+  "It is hotter than 100 °C.": "It is hotter than 100 °C (212 °F).",
+  "Water boils in Denver at about 95 °C.": "High in the mountains, water boils below 100 °C (212 °F).",
+  "Chocolate gets softer from about 30 °C on and has no flat line.": "Chocolate softens from about 30 °C (86 °F) and has no flat line.",
+  "Iron melts at 1,538 °C.": "Iron melts at 1,538 °C (2,800 °F).",
+  "1,538 °C": "1,538 °C (2,800 °F)",
+  "far below 1,538 °C": "far below 1,538 °C (2,800 °F)",
+  "Gallium melts at about 30 °C.": "Gallium melts at about 30 °C (86 °F).",
+  "Curve with two flat parts at −39 °C and 357 °C": "Flat parts at −39 °C (−38 °F) and 357 °C (675 °F)",
+  "Ice at 0 °C lies in water at 0 °C, in a perfect thermos.": "Ice and water, both at 0 °C (32 °F), sit in a perfect thermos.",
+  "Dry ice is solid CO₂ at −78 °C.": "Dry ice is solid CO₂ at −78 °C (−108 °F).",
+  "While ice melts at 0 °C, what grows?": "While ice melts at 0 °C (32 °F), what grows?",
+  "2 g of ice at 0 °C should become water at 10 °C.": "2 g of ice at 0 °C (32 °F) become water at 10 °C (50 °F).",
+  "A snowman shrinks at 3 °C: the SNOW": "A snowman shrinks at 3 °C (37 °F): the SNOW",
+  "Tea cools from 60 to 40 °C: the TEA in the covered cup": "Tea cools from 60 to 40 °C (140 to 104 °F): the TEA in the covered cup",
+  "An iron bar warms from 20 to 200 °C: the IRON": "An iron bar warms from 20 to 200 °C (68 to 392 °F): the IRON",
+  "Ice from a freezer warms from −18 to −5 °C: the ICE": "Ice from a freezer warms from −18 to −5 °C (0 to 23 °F): the ICE"
+ }
+}

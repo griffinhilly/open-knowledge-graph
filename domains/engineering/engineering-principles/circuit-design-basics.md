@@ -27,44 +27,76 @@ status: validated
 # Circuit Design Basics
 
 ## Core Idea
-Circuit design is the process of selecting and arranging electrical components to achieve a specific function. It begins with requirements (what the circuit must do), moves through schematic design (a symbolic diagram showing connections), then to component selection (choosing specific resistors, capacitors, switches, etc.), and finally to physical layout and testing. Every circuit design must consider voltage levels, current flow, power dissipation, and component ratings. A well-designed circuit meets its functional requirements while staying within the safe operating limits of every component.
+A circuit starts with a need: what must it do, for whom, and for how long? Then you draw a schematic, with symbols that show what is joined with what. From it you work out the parts. A resistor must have the right ohms and must stand the heat. Only then is the circuit built and tested, and the test is compared with the plan.
 
 ## How It's Best Learned
-Start with a simple goal: design a circuit to light two LEDs independently (each with its own switch). Draw the schematic using standard symbols before building. Calculate the resistor value needed to limit current through each LED using Ohm's Law. Build the circuit and test it. Then modify the design to add a feature (a third LED that turns on only when both switches are closed) and repeat the design-calculate-build-test cycle.
+1. Write the need: one red LED that shines for 10 hours.
+
+2. Draw battery, switch, resistor and LED as symbols in one loop.
+
+3. The supply is 3 V and the LED keeps 2 V. So 1 V is left for the resistor.
+
+4. The current is 10 mA = 0.010 A. Work out 1 ÷ 0.010 = 100 Ω.
+
+5. Heat: 1 × 0.010 = 0.01 W. A small resistor is enough.
+
+6. Battery: 2,000 mAh ÷ 10 mA = 200 hours, more than you need.
+
+7. Change one need, such as two LEDs with a switch each, and plan again.
+
+If you are stuck, write volts, amperes and ohms beside each part. You can do this alone or with a partner.
+
+Use paper only: no battery, no outlet and no appliance. Never join the two ends of a battery with a wire, foil or a coin.
 
 ## Common Misconceptions
-- Circuit design is just connecting wires until it works. (Professional circuit design follows a systematic process: define requirements, draw schematics, calculate values, select components, build, and test. Random wiring leads to burned components and unreliable circuits.)
-- Any resistor will work in any circuit. (Resistors must be selected for both resistance value and power rating. A resistor that is the right value but too small physically will overheat and fail.)
-- Schematics are just for documentation. (Schematics are the primary design tool. They allow engineers to analyze a circuit mathematically before building it, catching errors when they are free to fix rather than after components have been purchased and assembled.)
-- More components make a better circuit. (Simpler circuits are often more reliable because there are fewer components that can fail. Good design uses the minimum number of components needed to meet the requirements.)
+- “Design means joining parts until it works.” First come the need, the drawing and the sums.
+- The idea “the ohms are right, so the resistor is right” misses something. It must also stand the heat.
+- “A schematic shows where the parts lie.” It shows only what is joined.
+- “More parts make it better.” Each extra part can fail.
+- “An LED takes what it needs.” Without a resistor, far too much current flows.
 
 ## Questions
 
 ```yaml
-- question: "An LED requires 20 mA of current and has a 2 V forward voltage drop. If powered by a 9 V battery, what value resistor is needed in series with the LED?"
+- question: "A plan has 5 V, a red LED (2 V) and a current of 10 mA. Which resistor belongs in the loop?"
   type: multiple-choice
-  options: ["100 Ω", "350 Ω", "450 Ω", "9 Ω"]
-  answer: 1
-  explanation: "The resistor must drop the remaining voltage: 9 V - 2 V = 7 V. Using Ohm's Law: R = V/I = 7 V / 0.020 A = 350 Ω. This current-limiting resistor protects the LED from excessive current."
+  options: ["500 Ω", "0.3 Ω", "300 Ω", "200 Ω"]
+  answer: 2
+  explanation: "The LED keeps 2 V, so 3 V are left, and 3 ÷ 0.010 = 300 Ω. With 500 Ω the LED’s voltage was forgotten. With 0.3 Ω milliamperes were taken for amperes. With 200 Ω the LED’s own 2 V were used instead of the rest."
 
-- question: "A circuit schematic uses the actual physical appearance of components in its drawings."
+- question: "In a schematic the lamp stands left of the battery. So the real lamp has to lie left of the battery, too."
   type: true-false
   answer: false
-  explanation: "Schematics use standardized symbols (zigzag lines for resistors, parallel lines for capacitors, etc.) rather than realistic drawings. This makes schematics universal -- engineers worldwide can read them regardless of the specific physical components used."
+  explanation: "A schematic shows what is joined with what, not where the parts lie. Its symbols are agreed on, though some differ by country. A resistor is a zigzag line in the US and a small box in many other places."
 
 - question: "Why must an engineer check the power rating of a resistor, not just its resistance value?"
   type: short-answer
-  answer: "A resistor dissipates power as heat (P = I²R). If the actual power exceeds the resistor's rating, it will overheat, potentially burning out, catching fire, or damaging nearby components. The resistance value determines current flow, but the power rating determines how much heat the resistor can safely handle."
-  explanation: "A 100 Ω resistor rated for 0.25 W is fine carrying 50 mA (P = 0.05² × 100 = 0.25 W), but the same resistor at 100 mA would dissipate 1 W -- four times its rating. The engineer must either use a larger resistor or redesign the circuit to reduce current."
+  answer: "A resistor turns electrical energy into heat. The ohms say how much current flows. The power rating says how much heat the resistor can stand. With too much heat it can burn, even if its ohms are right."
+  explanation: "Take 100 Ω and 0.05 A. The voltage is 0.05 × 100 = 5 V, and the heat is 5 × 0.05 = 0.25 W. With 0.1 A it is 10 V × 0.1 A = 1 W, four times as much. A resistor made for 0.25 W would then be far too hot."
 ```
 
 ## Explainer
-In the conceptual physics course, you learned how circuits work -- current flow, Ohm's Law, series and parallel configurations. **Circuit design** takes that knowledge and applies it to a practical engineering goal: creating a circuit that does something useful, safely and reliably. It is the bridge between understanding electricity and building real electronic devices.
+Somebody wants a small light for a dark closet. Before touching a part, an engineer writes down the needs: one red LED, 3 V from two AA cells, and at least 50 hours of light. An LED is a small light that lets current through one way.
 
-The design process follows the same structured approach as all engineering design. First, define **requirements**: the circuit must power a motor at a specific speed, light an LED at a specific brightness, or detect when a button is pressed. Second, draw a **schematic** -- a diagram using standardized symbols that shows how components are connected. The schematic is where the engineer applies Ohm's Law, Kirchhoff's laws, and power calculations to determine component values before building anything.
+Next comes the schematic. It is a drawing made of symbols. It shows what is joined with what, not where the things lie.
 
-**Component selection** requires matching both the electrical value and the physical capabilities. Consider a simple resistor. You need it to have the right resistance value (say, 470 ohms) to produce the correct current. But you also need it to handle the power it will dissipate. Power dissipated by a resistor equals P = I squared times R. If the current through a 470 ohm resistor is 100 mA, the power is 0.01 times 470 = 4.7 watts. A standard quarter-watt resistor would burn up. You need a physically larger resistor rated for at least 5 watts.
+Now the sums. Current is measured in amperes (A), and one milliampere (mA) is a thousandth of an ampere. Voltage, the push, is measured in volts (V). A resistor holds the current down, and its resistance is measured in ohms (Ω).
 
-Every component has an **absolute maximum rating** -- the voltage, current, or temperature beyond which it will be damaged. LEDs typically tolerate about 20 mA of current; without a current-limiting resistor, connecting one directly to a 9V battery would push hundreds of milliamps through it, burning it out instantly. Transistors have maximum voltage and current ratings. Capacitors have voltage ratings that must not be exceeded. A significant portion of circuit design is ensuring that no component ever operates beyond its limits under any expected condition.
+Here is a worked example.
 
-The final step is **testing and verification**. After building the circuit, engineers measure voltages and currents at key points and compare them to the calculated values from the schematic analysis. Discrepancies indicate either a wiring error, a wrong component value, or a flaw in the design analysis. This test-measure-compare cycle is exactly the iterative design process applied to electronics.
+1. The LED keeps 2 V at a current of 10 mA.
+2. The resistor gets what is left: 3 − 2 = 1 V.
+3. In amperes, 10 mA = 0.010 A.
+4. Resistance = 1 ÷ 0.010 = 100 Ω.
+5. The resistor turns power into heat, measured in watts (W): 1 × 0.010 = 0.01 W. That is far below the 0.25 W that a small one stands.
+6. Battery: 2,000 mAh ÷ 10 mA = 200 hours. The need is met.
+
+What if the resistor were left out? Nothing would hold the current down, and the LED could burn out.
+
+The heat check matters more with larger currents. With 100 mA through 100 Ω the heat is 0.1 × 0.1 × 100 = 1 W. A resistor made for 0.25 W would burn.
+
+Good designers check the worst case too. A new cell can give a little more than 1.5 V, and a part can be a little off.
+
+After building, the current is measured and compared with the plan. You expect 10 mA. If you find 9.6 mA, that is fine. If you find 3 mA, you look for the reason.
+
+A mistake on paper costs an eraser. A mistake in a finished circuit costs parts, and sometimes starts a fire. This page stays on paper.

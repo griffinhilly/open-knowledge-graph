@@ -1,0 +1,571 @@
+{
+ "topic": "systems-graphing",
+ "learner": "self",
+ "understand": {
+  "both": "a solution is a pair (x, y) that makes both equations true: the point where the lines cross",
+  "three": "one crossing, no crossing (parallel), or one and the same line",
+  "compare": "different slopes: one solution; same slope and other crossing with the y-axis: none; both the same: endlessly many",
+  "read": "a point read from a graph may be a little off; test it in both equations",
+  "story": "in a story the crossing is where both amounts are equal"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads the common point of two drawn lines"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "tells from two equations how many solutions there are"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tests pairs in both equations, reads crossings in stories and finds slips"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "draws two changing amounts, reads where they are equal and tests it"
+  }
+ },
+ "errors": {
+  "trusts-the-drawing": {
+   "looks": "takes the drawing as exact",
+   "suggests": "a line drawn by hand may be off by half a square",
+   "next": "put the pair into both equations"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "checks-one-equation-only": {
+   "looks": "tests the pair in one equation and stops",
+   "suggests": "it must fit both",
+   "next": "put the pair into the other equation too"
+  },
+  "takes-no-solution-as-zero": {
+   "looks": "takes “no solution” for the number 0",
+   "suggests": "0 is a number like any other and must be tested",
+   "next": "put 0 in and look"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and endlessly many",
+   "suggests": "parallel lines share no point; one line written twice shares all of them",
+   "next": "compare the slopes, then the crossings with the y-axis"
+  },
+  "thinks-lines-always-cross": {
+   "looks": "expects one crossing for every two lines",
+   "suggests": "parallel lines never meet, and one line in two forms meets everywhere",
+   "next": "compare slopes and crossings with the y-axis"
+  },
+  "thinks-same-intercept-means-parallel": {
+   "looks": "takes the same y-intercept for parallel",
+   "suggests": "equal slopes make lines parallel; an equal y-intercept is a common point",
+   "next": "compare the numbers at x"
+  },
+  "splits-the-pair": {
+   "looks": "gives x to one equation and y to the other",
+   "suggests": "the pair belongs together and must fit each equation",
+   "next": "put both numbers into the first, then into the second"
+  },
+  "uses-one-rate-only": {
+   "looks": "uses only one of the two changes",
+   "suggests": "both sides change at the same time",
+   "next": "make a table with both"
+  },
+  "looks-at-one-number-only": {
+   "looks": "compares only one number of each plan",
+   "suggests": "the total has a start and a rate",
+   "next": "work out both totals for 1, 5 and 10 months"
+  },
+  "reads-the-point-as-a-slope": {
+   "looks": "reads the point as a speed",
+   "suggests": "a point tells a time and a place",
+   "next": "say across first, then up"
+  },
+  "leaves-a-number-out": {
+   "looks": "leaves one of the costs out",
+   "suggests": "each muffin costs something too",
+   "next": "write costs and income as two equations"
+  },
+  "changes-one-side-only": {
+   "looks": "changes one side but not the other",
+   "suggests": "both sides must be treated alike",
+   "next": "divide every term by the same number"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-crossing",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "curveRead",
+   "items": 8,
+   "params": {
+    "forms": [
+     "cross"
+    ]
+   }
+  },
+  {
+   "id": "one-none-or-all",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "count"
+    ]
+   }
+  },
+  {
+   "id": "what-the-crossing-tells",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sygr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = x + 1 and y = −x + 5",
+      "a": "(2, 3)",
+      "no": {
+       "(1, 2)": "checks-one-equation-only",
+       "(3, 2)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = 2x and y = 6",
+      "a": "(3, 6)",
+      "no": {
+       "(6, 12)": "checks-one-equation-only",
+       "(6, 3)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x + y = 7 and x − y = 1",
+      "a": "(4, 3)",
+      "no": {
+       "(5, 2)": "checks-one-equation-only",
+       "(3, 4)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = 3x − 2 and y = 3x + 4",
+      "a": "none",
+      "no": {
+       "one": "thinks-lines-always-cross",
+       "endlessly many": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 2x + 3 and 2y = 4x + 6",
+      "a": "endlessly many",
+      "no": {
+       "none": "mixes-up-none-and-all",
+       "one": "thinks-lines-always-cross"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = 5x + 1 and y = −5x + 1",
+      "a": "one",
+      "no": {
+       "none": "does-not-test-the-claim",
+       "endlessly many": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 2x + 1 and y = 3x + 1",
+      "a": "at (0, 1)",
+      "no": {
+       "nowhere, both have 1": "thinks-same-intercept-means-parallel",
+       "at (1, 0)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two lines cross at (−2, 5).",
+      "a": "x = −2, y = 5 fits both.",
+      "no": {
+       "x = −2 fits one, y = 5 the other.": "splits-the-pair",
+       "x = 5, y = −2 fits both.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lines k and m are parallel and not the same.",
+      "a": "There is none.",
+      "no": {
+       "It is (0, 0).": "takes-no-solution-as-zero",
+       "It is their slope.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ella reads (2.5, 3.5) from a hand drawing.",
+      "a": "put it into both equations",
+      "no": {
+       "write it down as exact": "trusts-the-drawing",
+       "round it to (3, 4)": "trusts-the-drawing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = x + 2 and y = −2x + 3\nIn a drawing they cross near (0.3, 2.3).",
+      "a": "1/3",
+      "no": {
+       "1": "may-be-guessing",
+       "0.3": "trusts-the-drawing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Pool A holds 100 gallons and gains 20 an hour. Pool B holds 220 and loses 10 an hour.",
+      "a": "4",
+      "no": {
+       "6": "uses-one-rate-only",
+       "12": "uses-one-rate-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Plan A: 12 dollars a month. Plan B: 30 dollars once, then 6 dollars a month.",
+      "a": "after more than 5 months",
+      "no": {
+       "from the first month on": "looks-at-one-number-only",
+       "never, 30 is more than 12": "looks-at-one-number-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hours across, miles up. Two walkers’ lines cross at (3, 9).",
+      "a": "After 3 hours both are at mile 9.",
+      "no": {
+       "Both walk 3 miles an hour.": "reads-the-point-as-a-slope",
+       "After 9 hours both are at mile 3.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = 4 and x = −1",
+      "a": "at (−1, 4)",
+      "no": {
+       "at (4, −1)": "swaps-x-and-y",
+       "nowhere": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x = 2 and x = 7",
+      "a": "none",
+      "no": {
+       "two: 2 and 7": "splits-the-pair",
+       "one: 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "y = 2x + 1",
+      "a": "y = 2x − 3",
+      "no": {
+       "y = −2x + 1": "loses-the-minus",
+       "2y = 4x + 2": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "y = 2x + 1",
+      "a": "3y = 6x + 3",
+      "no": {
+       "3y = 6x + 1": "changes-one-side-only",
+       "y = 2x + 3": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "y = 2x + 1",
+      "a": "y = 3x + 1",
+      "no": {
+       "y = 2x + 9": "thinks-lines-always-cross",
+       "2y = 4x + 2": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two different straight lines",
+      "a": "once at most",
+      "no": {
+       "twice at most": "may-be-guessing",
+       "always once": "thinks-lines-always-cross"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three lines cross in three different points.",
+      "a": "no",
+      "no": {
+       "yes, three pairs": "checks-one-equation-only",
+       "yes, the middle one": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "y = 0.5x + 1 and y = −x + 4",
+      "a": "yes",
+      "no": {
+       "no, it fits only the first": "does-not-test-the-claim",
+       "no, it fits only the second": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "y = 3x − 1 and y = x + 5",
+      "a": "no, it fits only the first",
+      "no": {
+       "yes": "checks-one-equation-only",
+       "no, it fits only the second": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your drawing shows two lines that do not meet on the sheet.",
+      "a": "Compare the slopes to be sure.",
+      "no": {
+       "There is no solution.": "trusts-the-drawing",
+       "The solution is (0, 0).": "takes-no-solution-as-zero"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y = x − 1 and y = −x + 7\nLine 2: the graph shows (4, 3)\nLine 3: 4 − 1 = 3 and −4 + 7 = 3, so (4, 3)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = 2x + 1 and y = 2x + 5\nLine 2: same slope, so parallel\nLine 3: the solution is (0, 0)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: x + y = 6 and y = 2x\nLine 2: draw through (0, 6), (6, 0) and through (0, 0), (2, 1)\nLine 3: read the crossing",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The cost line and the income line of a bake sale cross at 25 muffins.",
+      "a": "With 25 sold, costs are just covered.",
+      "no": {
+       "25 muffins must be thrown away.": "may-be-guessing",
+       "25 dollars were earned.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Muffins: the costs are 15 dollars and 0.50 for each muffin. Each sells for 2 dollars.",
+      "a": "10",
+      "no": {
+       "8": "leaves-a-number-out",
+       "30": "uses-one-rate-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = kx + 3 and y = 4x − 1 have no solution.",
+      "a": "4",
+      "no": {
+       "0": "takes-no-solution-as-zero",
+       "−4": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-jars-that-meet",
+   "can": "shows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 coins, 3 more each day",
+      "b": "12 coins, 1 more each day",
+      "e": "y = 3x + 2 and y = x + 12",
+      "s": "(5, 17)"
+     },
+     {
+      "a": "20 coins, 2 fewer each day",
+      "b": "5 coins, 1 more each day",
+      "e": "y = −2x + 20 and y = x + 5",
+      "s": "(5, 10)"
+     },
+     {
+      "a": "1 coin, 4 more each day",
+      "b": "10 coins, 1 more each day",
+      "e": "y = 4x + 1 and y = x + 10",
+      "s": "(3, 13)"
+     },
+     {
+      "a": "18 coins, 3 fewer each day",
+      "b": "6 coins, no change",
+      "e": "y = −3x + 18 and y = 6",
+      "s": "(4, 6)"
+     },
+     {
+      "a": "0 coins, 5 more each day",
+      "b": "18 coins, 1 fewer each day",
+      "e": "y = 5x and y = −x + 18",
+      "s": "(3, 15)"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, a pencil; about 40 coins or buttons if you like",
+   "setup": "jar A: {a}; jar B: {b}; x is days",
+   "ask": "write an equation for each jar: {e} | guess the day on which both hold the same | draw both lines on one sheet, from day 0 on; use a ruler | read the crossing and write it as (day, coins) | test the pair in both equations: it should be {s} | what is true before this day, and what after it? | change one jar so that the two never hold the same; how can you see this in the equation and in the drawing?",
+   "watch": [
+    {
+     "see": "the pair fits one equation only",
+     "means": "one line is off",
+     "next": "work out a third point of each line"
+    },
+    {
+     "see": "the crossing lies between the squares",
+     "means": "a point or the ruler slipped a little",
+     "next": "use sharper points; then let the equations decide"
+    },
+    {
+     "see": "the new jars still meet",
+     "means": "the daily numbers still differ",
+     "next": "give both the same daily change and another start"
+    },
+    {
+     "see": "all fits",
+     "means": "you found the pair and proved it",
+     "next": "make two jars that meet on day 10"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "exact solutions without a drawing": "systems-substitution and systems-elimination"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/5-1-solve-systems-of-equations-by-graphing"
+ ],
+ "lines": {
+  "sygr.i1": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i1.why": "2 + 1 = 3 and −2 + 5 = 3. (1, 2) fits only the first, (3, 2) only the second.",
+  "sygr.i2": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i2.why": "The level line y = 6 meets the other where 2x = 6.",
+  "sygr.i3": "Which pair solves both? Tap one. Then tap the check mark.",
+  "sygr.i3.why": "4 + 3 = 7 and 4 − 3 = 1. (5, 2) fits only the first.",
+  "sygr.i4": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i4.why": "Same slope, different crossings with the y-axis: parallel lines.",
+  "sygr.i5": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i5.why": "Half of the second is the first. It is one line.",
+  "sygr.i6": "How many pairs solve both? Tap one. Then tap the check mark.",
+  "sygr.i6.why": "Different slopes. Both cross the y-axis at 1, so the pair is (0, 1).",
+  "sygr.i7": "Where do the lines cross? Tap one. Then tap the check mark.",
+  "sygr.i7.why": "Both have y = 1 at x = 0. Only equal slopes would make them parallel.",
+  "sygr.i8": "What does this say about the equations? Tap one. Then tap the check mark.",
+  "sygr.i8.why": "The pair belongs together, and it lies on both lines.",
+  "sygr.i9": "What is the solution of their system? Tap one. Then tap the check mark.",
+  "sygr.i9.why": "No point lies on both. (0, 0) would be a point.",
+  "sygr.i10": "What should Ella do next? Tap one. Then tap the check mark.",
+  "sygr.i10.why": "A drawing can be off a little. The equations decide.",
+  "sygr.i11": "What is the exact x where they cross? Tap one. Then tap the check mark.",
+  "sygr.i11.why": "x + 2 = −2x + 3 gives 3x = 1. y is 7/3.",
+  "sygr.i12": "After how many hours do they hold the same? Tap one. Then tap the check mark.",
+  "sygr.i12.why": "100 + 80 = 180 and 220 − 40 = 180.",
+  "sygr.i13": "From when on is B cheaper? Tap one. Then tap the check mark.",
+  "sygr.i13.why": "Both cost 60 dollars after 5 months. Then B adds less each month.",
+  "sygr.i14": "What does the crossing tell? Tap one. Then tap the check mark.",
+  "sygr.i14.why": "They share the place at that time. Their speeds differ, or the lines would not cross.",
+  "sygr.i15": "Where do these two lines cross? Tap one. Then tap the check mark.",
+  "sygr.i15.why": "One is level, the other upright.",
+  "sygr.i16": "How many solutions does this system have? Tap one. Then tap the check mark.",
+  "sygr.i16.why": "Two upright lines side by side. x cannot be 2 and 7 at once.",
+  "sygr.i17": "Which second equation gives no solution? Tap one. Then tap the check mark.",
+  "sygr.i17.why": "Same slope, another crossing. The third is the same line.",
+  "sygr.i18": "Which second equation gives endlessly many solutions? Tap one. Then tap the check mark.",
+  "sygr.i18.why": "Divide by 3: y = 2x + 1.",
+  "sygr.i19": "Which second equation has exactly one common point with it? Tap one. Then tap the check mark.",
+  "sygr.i19.why": "Only a different slope makes them cross once.",
+  "sygr.i20": "How often can they cross? Tap one. Then tap the check mark.",
+  "sygr.i20.why": "Two common points would make them one line. Parallel lines never cross.",
+  "sygr.i21": "Is there a pair that solves all three equations? Tap one. Then tap the check mark.",
+  "sygr.i21.why": "Each crossing lies on two of the lines, not on the third.",
+  "sygr.i22": "Is (2, 2) the solution? Tap one. Then tap the check mark.",
+  "sygr.i22.why": "1 + 1 = 2 and −2 + 4 = 2.",
+  "sygr.i23": "Is (2, 5) the solution? Tap one. Then tap the check mark.",
+  "sygr.i23.why": "3 · 2 − 1 = 5, but 2 + 5 = 7. The solution is (3, 8).",
+  "sygr.i24": "What can you say? Tap one. Then tap the check mark.",
+  "sygr.i24.why": "They may meet beyond the edge of the paper.",
+  "sygr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i25.why": "The pair was read and then tested in both equations.",
+  "sygr.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i26.why": "Parallel lines share no point. There is no solution.",
+  "sygr.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sygr.i27.why": "For y = 2x the point is (1, 2), not (2, 1). The lines cross at (2, 4).",
+  "sygr.i28": "What does it mean? Tap one. Then tap the check mark.",
+  "sygr.i28.why": "At the crossing both amounts are equal. After it something is left over.",
+  "sygr.i29": "How many must be sold to cover the costs? Tap one. Then tap the check mark.",
+  "sygr.i29.why": "15 + 5 = 20 and 2 · 10 = 20.",
+  "sygr.i30": "What is k? Tap one. Then tap the check mark.",
+  "sygr.i30.why": "The slopes must be equal, and 3 is not −1."
+ }
+}

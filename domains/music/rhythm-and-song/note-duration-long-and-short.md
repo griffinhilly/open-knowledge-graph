@@ -72,7 +72,7 @@ Stuck? Use a slower beat and fewer notes.
   - "half, quarter, quarter"
   - "whole, quarter"
   answer: 2
-  explanation: "Two, one and one make four. The first makes five, the second three, the last five."
+  explanation: "Two, one and one make four. Half, half, quarter makes five. Three quarters make three. Whole and quarter make five."
 
 - question: "A note of two beats takes the same number of seconds in every song."
   type: true-false

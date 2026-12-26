@@ -21,59 +21,100 @@ status: validated
 # Davidson's Truth-Conditional Semantics
 
 ## Core Idea
-Davidson proposed that the meaning of a sentence is its truth-condition—what would have to be the case for the sentence to be true. A sentence is meaningful if we can specify its truth-conditions. Understanding 'Snow is white' requires knowing that it's true iff snow is white. Truth-conditional semantics provides a systematic, compositional account of meaning, where sentence meaning is determined by the meanings of parts and their mode of combination.
+You hear “The goat on the roof wears a hat” for the first time, and you understand. What do you know then? You know how the world would have to be for it to be true. The philosopher Donald Davidson built a whole theory of meaning on this idea. A few words and a few rules are enough for endlessly many sentences.
 
 ## How It's Best Learned
-Consider simple examples ('Snow is white,' 'The cat is on the mat') and specify their truth-conditions formally. Then see how truth-conditions compose from parts. Explore the limits: some sentences (commands, questions, moral claims) seem to have no truth-conditions.
+1. Write a short sentence.
+
+2. Under it write: “This is true exactly if …”
+
+3. Draw one situation where it is true and one where it is false.
+
+4. Add “not”, “every” or “only”, and change the drawings to fit.
+
+5. Invent a language with two names, two verbs and a word for “not”. Let somebody work out your sentences, or come back to them tomorrow.
+
+6. Look for a sentence that is neither true nor false, such as “Hello!”
+
+If you get stuck, ask what a camera would have to show. Work alone, or share your language with a partner.
 
 ## Common Misconceptions
-Truth-conditional semantics is about what sentences express psychologically—it's about what sentences are true under, an objective relational fact. All meaningful sentences have truth-conditions—this is contentious for imperatives, questions, and non-factual discourse.
+- “To know the meaning, I must know if the sentence is true.” You only need to know what would make it true.
+- “‘Snow is white’ is true if snow is white: that says nothing.” With a sentence in a foreign language it says a lot.
+- “We have learned each sentence by heart.” There are endlessly many. You learn words and ways of putting them together.
+- “Every sentence is true or false.” “Shut the door, please” is neither.
+- “‘Every cup is red’ and ‘only cups are red’ mean the same.” The first speaks about all the cups, the second about all the red things.
 
 ## Questions
 
 ```yaml
-- question: "According to Davidson's truth-conditional semantics, what does it mean to understand the sentence 'The Eiffel Tower is in Paris'?"
+- question: "What do you know if you understand the sentence “There is a coin under the rug”?"
   type: multiple-choice
   options:
-    - "To know what mental images or feelings the sentence evokes in a competent speaker"
-    - "To know the communicative intention behind the sentence in its context of use"
-    - "To know under what conditions the sentence is true — that it is true if and only if the Eiffel Tower is in Paris"
-    - "To be able to identify the reference of 'the Eiffel Tower' but not necessarily connect it to a truth condition"
-  answer: 2
-  explanation: "Davidson's core claim is that meaning = truth condition. To understand a sentence is to know its T-sentence: the biconditional specifying what worldly conditions make it true. Option A (mental images) is the psychological view Davidson explicitly rejects — truth-conditional semantics is about objective relational facts, not psychological states. Option B (communicative intention) is closer to Gricean pragmatics, not Davidsonian semantics."
+    - "that there really is a coin under the rug"
+    - "how things would have to be for it to be true"
+    - "who it was that has put the coin there"
+    - "that rugs are worth more than any coins"
+  answer: 1
+  explanation: "You understand it without lifting the rug. Whether it is true, only a look will show."
 
-- question: "Davidson's framework faces a challenge from imperative sentences like 'Close the door!' because they seem to lack truth-conditions. How should a truth-conditional theorist best respond?"
+- question: "“Schnee ist weiss” is a German sentence. “It is true exactly if snow is white.” What does this tell somebody who knows no German?"
   type: multiple-choice
   options:
-    - "Deny that imperatives are meaningful — only truth-apt sentences can have meaning"
-    - "Argue that imperatives have truth-conditions: 'Close the door' is true when the door is closed"
-    - "Either extend the framework creatively, argue imperatives reduce to truth-apt forms, or concede they fall outside the theory's scope"
-    - "Abandon truth-conditional semantics entirely and adopt a purely pragmatic account of all meaning"
+    - "nothing, since it only repeats itself"
+    - "that Germans like snow"
+    - "what the German sentence means"
+    - "that German has few words"
   answer: 2
-  explanation: "Option C correctly identifies the theorist's options as Davidson's framework presents them: extend, reduce, or acknowledge scope limits. Option B commits a confusion — 'Close the door' is not true or false in the normal sense; a closed door fulfills the imperative but does not verify it as a proposition. Option A would wrongly exclude clearly meaningful speech acts. The limits of the theory are genuine, and acknowledging them clearly is more rigorous than pretending they don't exist."
+  explanation: "The first part names a sentence, the second says in English how the world must be for it. It looks empty only when both are in the same language."
 
-- question: "Davidson's truth-conditional semantics holds that understanding a sentence requires knowing what mental state or psychological experience it expresses in a competent speaker."
-  type: true-false
-  answer: false
-  explanation: "This is the central misconception the topic explicitly corrects. Truth-conditional semantics is NOT about psychological expression — the Core Idea states it directly: 'Truth-conditional semantics is about what sentences are true under, an objective relational fact.' A T-sentence like \"'Snow is white' is true iff snow is white\" makes no reference to mental states. Meaning is located in the condition under which the sentence holds, not in any speaker's psychology."
-
-- question: "On Davidson's account, the truth-condition of a complex sentence like 'The cat is on the mat' is derived systematically from the meanings of its parts and how they are combined."
+- question: "We can understand a sentence that nobody has ever said before."
   type: true-false
   answer: true
-  explanation: "This is compositionality — the key payoff of the Davidsonian framework. 'The cat is on the mat' is true iff the individual picked out by 'the cat' stands in the on-the-mat relation to the object picked out by 'the mat.' The truth-condition of the whole is built recursively from the references of its parts and the structure of the sentence, explaining how finite speakers can understand infinitely many sentences they have never encountered before."
+  explanation: "We know its words and the ways in which they are put together. From these the condition of the whole sentence follows."
 
-- question: "What is a 'T-sentence' in Davidson's framework, and why does he use truth-conditions rather than ideas or images to explain meaning?"
+- question: "“Every cup is red” and “Only cups are red” are true in the same kitchens."
+  type: true-false
+  answer: false
+  explanation: "Take a red cup, a blue cup and a white plate: only cups are red there, but not every cup is. Take a red cup and a red plate: it is the other way round."
+
+- question: "Name a sentence that this idea does not fit well, and say why."
   type: short-answer
-  answer: "A T-sentence is a biconditional of the form: 'S' is true if and only if p — where p gives the worldly condition under which sentence S holds. Davidson uses truth-conditions because they are objective (not private to any speaker), compositional (derivable systematically from parts), and precise — they explain how finite learners master an infinite range of sentences."
-  explanation: "Meaning as ideas or images would make semantics private and unverifiable — two speakers could never confirm they mean the same thing. Truth-conditions are publicly accessible: we can all observe whether the Eiffel Tower is in Paris. This objectivity is essential to Davidson's project of giving a rigorous, communicable theory of how language works. The T-sentence format also builds directly into compositionality, which is why it became the foundation for subsequent formal semantics."
+  answer: "For example: “Shut the window, please.” It is neither true nor false, so there is no condition under which it would be true."
+  explanation: "Greetings, questions and “Ouch!” are other examples. Some people try to rescue the idea: a request is fulfilled exactly if the window gets shut."
 ```
 
 ## Explainer
 
-You already understand reference determination — how names and terms latch onto things in the world. Davidson's truth-conditional semantics builds on this to answer the harder question: how does a whole sentence mean what it means? The key insight is that the meaning of a sentence just *is* the condition under which it is true. To understand "Snow is white" is to know that it is true if and only if snow is white. This seems trivially obvious — but Davidson's program makes it theoretically powerful by demanding that we explain, systematically, how the truth-condition of any sentence derives from the meanings of its parts.
+“The goat is on the roof and is wearing a hat.” Surely nobody has said this to you before, and you understood it at once. How?
 
-The philosophical tool Davidson borrowed is Tarski's **Convention T**: an adequate theory of truth for a language must entail, for every sentence S, a biconditional of the form "'S' is true if and only if p" — where p is the translation of S into the language we're using to do theory. For English, this gives us: "'Snow is white' is true iff snow is white." Tarski intended this for formal languages; Davidson proposed using it as the core of a **meaning theory** for natural language. The radical idea is that knowing the meaning of a sentence is knowing its T-sentence: the biconditional that specifies under what worldly conditions the sentence holds. There is no further semantic entity — no meaning-object, no proposition in some Platonic realm — that the sentence "expresses." Meaning is fully explained by truth-conditions.
+One answer is that you know how the world would have to be for this to be true. You could pick the right picture out of ten. Donald Davidson built a theory of meaning on this in 1967.
 
-The payoff is **compositionality**. The truth-condition of a complex sentence is systematically derived from the truth-conditions of its parts and how they are combined. "The cat is on the mat" is true iff the individual referred to by "the cat" stands in the on-the-mat relation to the object referred to by "the mat." The semantics unfolds recursively: sentences build from predicates and names according to rules that preserve the truth-conditional output. This is why Davidson's framework plugs directly into the compositionality principle — the systematicity of language is explained by the compositional structure of truth-conditions.
+His famous pattern goes like this: “Schnee ist weiss” is true exactly if snow is white. On the left stands the name of a sentence, here a German one. On the right stands how the world must be. In your own language it looks empty. With a foreign one it does not.
 
-The limits of the framework are instructive. **Imperatives** ("Close the door!"), **questions** ("Is the cat on the mat?"), and arguably **moral claims** ("You ought to keep your promise") don't seem to be true or false in the same way — they are not straightforwardly truth-apt. A strict truth-conditional semanticist must either extend the framework creatively, argue these reduce to truth-apt forms, or concede they fall outside the theory's scope. The boundary between semantics and pragmatics also comes under pressure: much of what a sentence communicates is not captured by its truth-condition alone — implicatures, presuppositions, and context-dependence all require additional explanation. Davidson's framework gives you the foundation; these challenges push you toward the frontiers of philosophy of language.
+Here is one example from start to end, in a tiny language.
+
+- “mo” names Mia, and “lo” names Leo.
+- “… sut” is true exactly if the one named is sleeping.
+- “ne” turns round the name and verb right after it: true exactly if they were not.
+- “ke” between two pieces is true exactly if both are.
+
+Now take “ne mo sut ke lo sut”.
+
+First, “mo sut” says that Mia is sleeping.
+
+Second, “ne mo sut” says that Mia is not sleeping.
+
+Third, “lo sut” says that Leo is sleeping.
+
+Fourth, with “ke”: Mia is not sleeping, and Leo is.
+
+Five words are enough, and with “ke” the sentences can get longer and longer without end.
+
+This explains something big. We have a limited head, and we understand unlimited sentences.
+
+Little words do a lot. Picture a kitchen with a red cup, a blue cup and a white plate. “Every cup is red” is false there, and “Only cups are red” is true.
+
+To know when a sentence is true is not to know if it is true. You know what “There is a coin under the rug” asks, without lifting the rug.
+
+Where does the idea get stuck? “Shut the window, please!”, “Hello!” and “Ouch!” are not true or false. So some hold that the idea covers only a part of language. Others look for a way to fit these in.

@@ -1,0 +1,222 @@
+{
+ "title": "What we expect in a talk",
+ "intro": "You are learning what people expect of each other in a talk, and what happens when somebody does not keep to it.",
+ "errors": {
+  "too-little": {
+   "means": "The answer is true, and that may seem to be enough.",
+   "next": "Ask: can the other person go on with it?"
+  },
+  "too-much": {
+   "means": "It holds the right answer, and the rest can look like kindness.",
+   "next": "Cross out what the other did not need."
+  },
+  "not-true": {
+   "means": "It sounds friendly or certain.",
+   "next": "Read the first lines again. What does the speaker know?"
+  },
+  "off-the-point": {
+   "means": "It is true and may sound nice.",
+   "next": "Put the question before it once more."
+  },
+  "hard-to-follow": {
+   "means": "It is correct if you take it apart.",
+   "next": "Say it in half as many words."
+  },
+  "sees-a-secret-break": {
+   "means": "Something false or odd was said, and that alone does not make it secret.",
+   "next": "Ask: would the speaker be sorry if the other noticed?"
+  },
+  "sees-an-open-break": {
+   "means": "You noticed it because the text told you.",
+   "next": "Ask: is the listener in the story meant to notice?"
+  },
+  "sees-an-announced-break": {
+   "means": "The speaker holds something back.",
+   "next": "Ask: does the speaker say that something is held back?"
+  }
+ },
+ "tasks": {
+  "the-helpful-answer": {
+   "title": "The helpful answer",
+   "about": "This checks whether you can pick the answer that is enough, true, to the point and clear."
+  },
+  "hidden-open-or-announced": {
+   "title": "How is it broken?",
+   "about": "This checks whether you can tell three ways of not keeping to an expectation."
+  },
+  "break-one-keep-three": {
+   "title": "Break just one",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A question:\n{q}",
+   "say": "A maxim is one of four expectations: enough, true, to the point, clear.\nBreak each one openly, in four answers.\nCompare:\n{x}\nWhat does the listener take from each?\nTurn one into a hidden break that misleads. What did you change?\nWhich would you forgive a friend, and why?",
+   "watch": [
+    {
+     "see": "If your answer breaks two at once:",
+     "means": "That happens easily.",
+     "next": "Keep it to the point and true, and change only the amount."
+    },
+    {
+     "see": "If nobody would notice the break:",
+     "means": "Then it misleads instead of telling.",
+     "next": "Make the misfit larger, or let the face show it."
+    },
+    {
+     "see": "If the joke is at somebody's expense:",
+     "means": "The person could overhear it.",
+     "next": "Make the food, the weather or yourself the subject."
+    },
+    {
+     "see": "If you cannot say what the listener takes from it:",
+     "means": "Then the listener will not know either.",
+     "next": "Begin with what you want to say, then look for the way round."
+    }
+   ],
+   "values": {
+    "enough: “We ate.”\ntrue: “Better than at the king's table!”\nto the point: “The sunsets were lovely.”\nclear: “What was served could be told apart from the plates, most of the time.”": "Enough: “We ate.”\nTrue: “Better than at the king's table!”\nTo the point: “The sunsets were lovely.”\nClear: “What was served could be told apart from the plates, most of the time.”",
+    "enough: “He owns skates.”\ntrue: “He floats like a feather.” After that he falls.\nto the point: “He swims very well.”\nclear: “He stays upright for periods that are not long.”": "Enough: “He owns skates.”\nTrue: “He floats like a feather.” After that he falls.\nTo the point: “He swims very well.”\nClear: “He stays upright for periods that are not long.”",
+    "enough: “It had a beginning and an end.”\ntrue: “I have never slept better.”\nto the point: “The chairs were soft.”\nclear: “The musicians moved their arms, and this had consequences for the ear.”": "Enough: “It had a beginning and an end.”\nTrue: “I have never slept better.”\nTo the point: “The chairs were soft.”\nClear: “The musicians moved their arms, and this had consequences for the ear.”",
+    "enough: “She has a mailbox.”\ntrue: “An angel.” She has just scolded the rain.\nto the point: “Her roses are doing well.”\nclear: “One would not wish to say that one could not wish for less.”": "Enough: “She has a mailbox.”\nTrue: “An angel.” She has just scolded the rain.\nTo the point: “Her roses are doing well.”\nClear: “One would not wish to say that one could not wish for less.”"
+   }
+  },
+  "rules-of-talk-somewhere-else": {
+   "title": "Talk with other rules",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A kind of talk:\n{w}",
+   "say": "The four expectations are: enough, true, to the point, clear.\nWhich hold here as usual, and which not?\nCompare:\n{x}\nWhat is the purpose of this kind of talk? Does it explain why an expectation is dropped?\nGrice said that speakers do what the purpose of the talk asks for. Test that here.\nName another place where people talk by other rules, and write its rules.",
+   "watch": [
+    {
+     "see": "If you find that all four hold:",
+     "means": "Look at what is kept back, and from whom.",
+     "next": "Ask: would the same silence be rude at breakfast?"
+    },
+    {
+     "see": "If you call it lying:",
+     "means": "A lie wants to be believed.",
+     "next": "Ask whether the listener is meant to know."
+    },
+    {
+     "see": "If people whom you know do it differently:",
+     "means": "Families, regions and countries have their own habits of talk.",
+     "next": "Write both ways, and do not call either of them wrong."
+    },
+    {
+     "see": "If the purpose explains nothing:",
+     "means": "Perhaps there are two purposes at once.",
+     "next": "Write what each of the people wants from the talk."
+    }
+   ],
+   "values": {
+    "a quiz show": "A quiz show.",
+    "a surprise party that is being planned, with the birthday girl in the room": "A surprise party that is being planned, with the birthday girl in the room.",
+    "a talk at a funeral meal": "A talk at a funeral meal.",
+    "a fairy tale told at bedtime": "A fairy tale told at bedtime.",
+    "enough: not at all, the host keeps something back on purpose": "Enough: not at all, the host keeps something back on purpose.",
+    "to the point: people change the subject openly for some and secretly for her": "To the point: people change the subject openly for some and secretly for her.",
+    "enough: people say little, and nobody thinks that something is hidden": "Enough: people say little, and nobody thinks that something is hidden.",
+    "true: a dragon is no lie here, for both know that it is a story": "True: a dragon is no lie here, for both know that it is a story."
+   }
+  }
+ },
+ "lines": {
+  "help.i1": "Which answer keeps to all four? Tap one. Then tap the check mark.",
+  "help.i1.why": "It tells what the stranger needs, and no more.",
+  "help.i2": "What does a helpful Kai say? Tap one. Then tap the check mark.",
+  "help.i2.why": "Short, true and enough to go on.",
+  "help.i3": "Pick the answer that helps the cook. Tap one. Then tap the check mark.",
+  "help.i3.why": "The number is all that is wanted.",
+  "help.i4": "Which reply is as it should be? Tap one. Then tap the check mark.",
+  "help.i4.why": "She says only what she knows.",
+  "help.i5": "Which way of telling is the best? Tap one. Then tap the check mark.",
+  "help.i5.why": "In order, clear and enough.",
+  "help.i6": "What should the clerk say? Tap one. Then tap the check mark.",
+  "help.i6.why": "True, and it helps the customer to go on.",
+  "help.i7": "Which answer is of most use to the doctor? Tap one. Then tap the check mark.",
+  "help.i7.why": "It gives the time and nothing else.",
+  "help.i8": "Find the good answer. Tap one. Then tap the check mark.",
+  "help.i8.why": "Plain and complete.",
+  "help.i9": "What should Ivo say? Tap one. Then tap the check mark.",
+  "help.i9.why": "If you do not know, saying so is the best help.",
+  "help.i10": "Which answer would you want to get? Tap one. Then tap the check mark.",
+  "help.i10.why": "One time was asked for.",
+  "help.i11": "Which reply keeps the talk going well? Tap one. Then tap the check mark.",
+  "help.i11.why": "True, and one knows where to look.",
+  "help.i12": "What does an honest neighbor say? Tap one. Then tap the check mark.",
+  "help.i12.why": "True and to the point, so that nobody gets hurt.",
+  "help.i13": "Which order can the baker work with? Tap one. Then tap the check mark.",
+  "help.i13.why": "Kind and size: that is what a baker needs.",
+  "help.i14": "Which reply is the right kind? Tap one. Then tap the check mark.",
+  "help.i14.why": "True, and it shows what comes next.",
+  "help.i15": "Which one would help most? Tap one. Then tap the check mark.",
+  "help.i15.why": "Exact enough for the purpose.",
+  "help.i16": "What should the coach hear? Tap one. Then tap the check mark.",
+  "help.i16.why": "Clear, true and to the point.",
+  "help.i17": "Pick the best instruction. Tap one. Then tap the check mark.",
+  "help.i17.why": "The steps stand in the order of doing.",
+  "help.i18": "Which answer is the only good one? Tap one. Then tap the check mark.",
+  "help.i18.why": "A guest may have an allergy, so it must be true and exact.",
+  "help.i19": "Which one lets her go on working? Tap one. Then tap the check mark.",
+  "help.i19.why": "Title and author are what she needs.",
+  "help.i20": "What would a friend want to hear? Tap one. Then tap the check mark.",
+  "help.i20.why": "It answers the question and is open about it.",
+  "help.i21": "Find the answer that he can use. Tap one. Then tap the check mark.",
+  "help.i21.why": "Everybody calls the stop by this name.",
+  "help.i22": "What should Finn say? Tap one. Then tap the check mark.",
+  "help.i22.why": "He says what he knows and guesses nothing.",
+  "help.i23": "Which answer makes it easy for her? Tap one. Then tap the check mark.",
+  "help.i23.why": "She knows what to look for.",
+  "help.i24": "What must Ruth say? Tap one. Then tap the check mark.",
+  "help.i24.why": "Without knowing, one must not say yes.",
+  "help.i25": "Which reply fits the moment? Tap one. Then tap the check mark.",
+  "help.i25.why": "One step was asked for.",
+  "help.i26": "Which explanation is clearest? Tap one. Then tap the check mark.",
+  "help.i26.why": "It is complete, and all its words are easy.",
+  "help.i27": "What would help him? Tap one. Then tap the check mark.",
+  "help.i27.why": "“Yes” alone would be true, but not enough.",
+  "help.i28": "Which answer is as it should be? Tap one. Then tap the check mark.",
+  "help.i28.why": "The reason, in plain words.",
+  "help.i29": "What does a fair answer sound like? Tap one. Then tap the check mark.",
+  "help.i29.why": "True, and it tells him what to expect.",
+  "help.i30": "Pick the one that fits. Tap one. Then tap the check mark.",
+  "help.i30.why": "The desk needs the name only.",
+  "brk": "The speaker does not keep to one of four expectations: enough, true, to the point, clear. In which way? Tap one. Then tap the check mark.",
+  "brk.h": "It works only as long as the other does not notice; it misleads.",
+  "brk.o": "Everybody can see that it does not fit, and so the real meaning gets across.",
+  "brk.d": "The speaker steps out and says so.",
+  "brk.r1": "Dad is to believe something false.",
+  "brk.r2": "The seller says too little and does not let you know it. Do not ride a bike with bad brakes; tell a grown-up.",
+  "brk.r3": "The teacher is not to notice.",
+  "brk.r4": "Mom is to think that he was there all day.",
+  "brk.r5": "Readers are to overlook how little it is.",
+  "brk.r6": "He is not to notice that the words hide something.",
+  "brk.r7": "The change of subject is meant to go unnoticed.",
+  "brk.r8": "The customer is to believe it and to hurry.",
+  "brk.r9": "The coach is to take it as true.",
+  "brk.r10": "He hopes that nobody learns of it.",
+  "brk.r11": "He leaves out what matters and keeps quiet about it.",
+  "brk.r12": "The two of them see that it does not fit.",
+  "brk.r13": "Jo wants it to be noticed and says something by it.",
+  "brk.r14": "Nobody takes it word for word; the message gets across.",
+  "brk.r15": "All can see that it is no museum.",
+  "brk.r16": "The listener is to conclude what she thinks of the film.",
+  "brk.r17": "It seems to say nothing, and all understand what the neighbor means.",
+  "brk.r18": "Finn is to notice why she spells it.",
+  "brk.r19": "The number is too large for anybody to be fooled.",
+  "brk.r20": "The clumsy words are chosen so that you notice.",
+  "brk.r21": "Everyone knows that he means the reverse.",
+  "brk.r22": "Kai sees that no real snail is meant.",
+  "brk.r23": "The speaker says openly that something is missing.",
+  "brk.r24": "She steps out and gives the reason.",
+  "brk.r25": "An open refusal to answer.",
+  "brk.r26": "The listener knows that there is more.",
+  "brk.r27": "The guide says that the ground is unsure.",
+  "brk.r28": "She tells openly that she will not tell.",
+  "brk.r29": "The witness says that no answer will come.",
+  "brk.r30": "The listener is told that something is left out.",
+  "brk.r31": "The jump to another subject is announced.",
+  "brk.r32": "He warns that it will be hard to follow.",
+  "brk.r33": "She says that she will not answer, and why."
+ },
+ "words": {
+  "“Three people have asked for this flat today,” says the agent. In truth nobody has asked.": "“Three people have asked for this apartment today,” says the agent. In truth nobody has asked."
+ }
+}

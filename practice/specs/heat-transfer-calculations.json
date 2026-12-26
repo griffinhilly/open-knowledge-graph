@@ -1,0 +1,989 @@
+{
+ "topic": "heat-transfer-calculations",
+ "learner": "self",
+ "understand": {
+  "rule": "energy = mass × specific heat × change of temperature: Q = m × c × ΔT",
+  "change": "ΔT is end minus start; it is negative when the thing cools, and then Q is negative too: energy goes out",
+  "mix": "when a warm and a cool thing touch and nothing leaks out, the energy that one gives off is what the other takes in",
+  "end": "the end temperature lies between the two, nearer to the one that needs more energy for each degree",
+  "limit": "while something melts or boils, the rule does not work"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "finds the change of temperature with its sign"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works with Q = m × c × ΔT and with mixtures"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "gives the energy of the thing named its sign"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "predicts the temperature of a mixture and measures it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the wrong step in a heat sum"
+  }
+ },
+ "errors": {
+  "thinks-mass-does-not-count": {
+   "looks": "leaves out the mass",
+   "suggests": "the number holds for one kilogram",
+   "next": "multiply by the kilograms"
+  },
+  "forgets-the-degrees": {
+   "looks": "leaves out the degrees",
+   "suggests": "4,200 is for one degree",
+   "next": "multiply by the change of temperature"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "takes-the-start-for-the-change": {
+   "looks": "takes the start temperature",
+   "suggests": "ΔT is the change",
+   "next": "end minus start"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "loses-the-minus": {
+   "looks": "gives the change without its sign",
+   "suggests": "the water has cooled",
+   "next": "end minus start, in this order"
+  },
+  "takes-the-end-for-the-change": {
+   "looks": "takes the end temperature",
+   "suggests": "ΔT is the change",
+   "next": "end minus start"
+  },
+  "takes-the-mean": {
+   "looks": "takes the mean of the two",
+   "suggests": "each step loses again",
+   "next": "multiply the shares"
+  },
+  "multiplies-by-the-mass": {
+   "looks": "multiplies by the mass",
+   "suggests": "more mass means a smaller rise",
+   "next": "divide by mass × specific heat"
+  },
+  "lets-the-warm-one-win": {
+   "looks": "gives the temperature of the warm part",
+   "suggests": "the cool part takes energy from it",
+   "next": "between the two"
+  },
+  "adds-temperatures": {
+   "looks": "adds the temperatures",
+   "suggests": "a mix cannot be warmer than its warmest part",
+   "next": "is the answer between the two?"
+  },
+  "takes-the-difference": {
+   "looks": "takes the difference",
+   "suggests": "the mix lies between the two",
+   "next": "find the middle"
+  },
+  "lets-the-larger-one-win": {
+   "looks": "gives the temperature of the larger part",
+   "suggests": "it changes too, only less",
+   "next": "between the two, nearer to the larger"
+  },
+  "swaps-the-amounts": {
+   "looks": "gives each temperature the wrong amount",
+   "suggests": "each amount belongs to its own temperature",
+   "next": "is the end nearer to the larger part?"
+  },
+  "ignores-the-amounts": {
+   "looks": "takes the plain middle",
+   "suggests": "that is right for equal amounts only",
+   "next": "the larger amount pulls the end toward itself"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "gives-the-change-only": {
+   "looks": "gives the change, not the end",
+   "suggests": "the start still has to be counted in",
+   "next": "start plus change"
+  },
+  "turns-the-rule-round": {
+   "looks": "changes it the wrong way",
+   "suggests": "more and less have been swapped",
+   "next": "try the rule with easy numbers"
+  },
+  "hq-as-p": {
+   "looks": "puts it under “plus: it takes in energy”",
+   "suggests": "something warm is near",
+   "next": "does the thing named first get warmer or cooler?"
+  },
+  "hq-as-m": {
+   "looks": "puts it under “minus: it gives off energy”",
+   "suggests": "something cools",
+   "next": "is it the thing named first that cools, or its partner?"
+  },
+  "hq-as-z": {
+   "looks": "puts it under “zero, or nearly”",
+   "suggests": "two things touch, so heat must pass",
+   "next": "is there a difference of temperature that drives it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "end-minus-start",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "−"
+    ],
+    "max": 60
+   }
+  },
+  {
+   "id": "mass-times-c-times-degrees",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "84,000 J",
+      "no": {
+       "42,000 J": "thinks-mass-does-not-count",
+       "8,400 J": "forgets-the-degrees"
+      },
+      "show": "2 kg of water is to get 10 °C warmer (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i2",
+      "a": "42,000 J",
+      "no": {
+       "2,100 J": "forgets-the-degrees",
+       "84,000 J": "thinks-mass-does-not-count"
+      },
+      "show": "0.5 kg of water is to get 20 °C warmer (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i3",
+      "a": "63,000 J",
+      "no": {
+       "6,300 J": "slips-a-place",
+       "21,000 J": "thinks-mass-does-not-count"
+      },
+      "show": "3 kg of water is to get 5 °C warmer (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i4",
+      "a": "25,200 J",
+      "no": {
+       "6,300 J": "forgets-the-degrees",
+       "16,800 J": "thinks-mass-does-not-count"
+      },
+      "show": "1.5 kg of water is to get 4 °C warmer (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i5",
+      "a": "25 °C",
+      "no": {
+       "15 °C": "takes-the-start-for-the-change",
+       "55 °C": "adds-instead"
+      },
+      "show": "Bath water goes from 15 °C to 40 °C."
+     },
+     {
+      "id": "i6",
+      "a": "−12 °C",
+      "no": {
+       "12 °C": "loses-the-minus",
+       "30 °C": "takes-the-end-for-the-change"
+      },
+      "show": "Bath water goes from 42 °C to 30 °C."
+     },
+     {
+      "id": "i7",
+      "a": "15 °C",
+      "no": {
+       "37 °C": "takes-the-end-for-the-change",
+       "29.5 °C": "takes-the-mean"
+      },
+      "show": "Bath water goes from 22 °C to 37 °C."
+     },
+     {
+      "id": "i8",
+      "a": "−20 °C",
+      "no": {
+       "56 °C": "adds-instead",
+       "28 °C": "takes-the-mean"
+      },
+      "show": "Bath water goes from 38 °C to 18 °C."
+     },
+     {
+      "id": "i9",
+      "a": "40 °C",
+      "no": {
+       "20 °C": "thinks-mass-does-not-count",
+       "10 °C": "multiplies-by-the-mass"
+      },
+      "show": "0.5 kg of iron takes in 9,000 J (450 J for each kilogram and degree)."
+     },
+     {
+      "id": "i10",
+      "a": "10 °C",
+      "no": {
+       "20 °C": "thinks-mass-does-not-count",
+       "40 °C": "multiplies-by-the-mass"
+      },
+      "show": "2 kg of aluminum takes in 18,000 J (900 J for each kilogram and degree)."
+     },
+     {
+      "id": "i11",
+      "a": "5 °C",
+      "no": {
+       "10 °C": "thinks-mass-does-not-count",
+       "50 °C": "slips-a-place"
+      },
+      "show": "2 kg of glass takes in 8,400 J (840 J for each kilogram and degree)."
+     },
+     {
+      "id": "i12",
+      "a": "5 °C",
+      "no": {
+       "20 °C": "thinks-mass-does-not-count",
+       "50 °C": "slips-a-place"
+      },
+      "show": "4 kg of copper takes in 7,800 J (390 J for each kilogram and degree)."
+     },
+     {
+      "id": "i13",
+      "a": "20 °C",
+      "no": {
+       "30 °C": "lets-the-warm-one-win",
+       "40 °C": "adds-temperatures"
+      },
+      "show": "1 liter of water at 10 °C is mixed with 1 liter at 30 °C. No heat leaks out."
+     },
+     {
+      "id": "i14",
+      "a": "19 °C",
+      "no": {
+       "26 °C": "lets-the-warm-one-win",
+       "38 °C": "adds-temperatures"
+      },
+      "show": "1 liter of water at 12 °C is mixed with 1 liter at 26 °C. No heat leaks out."
+     },
+     {
+      "id": "i15",
+      "a": "24 °C",
+      "no": {
+       "40 °C": "lets-the-warm-one-win",
+       "32 °C": "takes-the-difference"
+      },
+      "show": "1 liter of water at 8 °C is mixed with 1 liter at 40 °C. No heat leaks out."
+     },
+     {
+      "id": "i16",
+      "a": "17 °C",
+      "no": {
+       "6 °C": "takes-the-difference",
+       "20 °C": "lets-the-warm-one-win"
+      },
+      "show": "1 liter of water at 14 °C is mixed with 1 liter at 20 °C. No heat leaks out."
+     },
+     {
+      "id": "i17",
+      "a": "25 °C",
+      "no": {
+       "30 °C": "lets-the-larger-one-win",
+       "15 °C": "swaps-the-amounts"
+      },
+      "show": "1 liter of water at 10 °C is mixed with 3 liters at 30 °C. No heat leaks out."
+     },
+     {
+      "id": "i18",
+      "a": "25 °C",
+      "no": {
+       "35 °C": "swaps-the-amounts",
+       "30 °C": "ignores-the-amounts"
+      },
+      "show": "1 liter of water at 40 °C is mixed with 3 liters at 20 °C. No heat leaks out."
+     },
+     {
+      "id": "i19",
+      "a": "18 °C",
+      "no": {
+       "17 °C": "ignores-the-amounts",
+       "22 °C": "lets-the-larger-one-win"
+      },
+      "show": "2 liters of water at 12 °C are mixed with 3 liters at 22 °C. No heat leaks out."
+     },
+     {
+      "id": "i20",
+      "a": "24 °C",
+      "no": {
+       "26 °C": "ignores-the-amounts",
+       "20 °C": "lets-the-larger-one-win"
+      },
+      "show": "1 liter of water at 32 °C is mixed with 2 liters at 20 °C. No heat leaks out."
+     },
+     {
+      "id": "i21",
+      "a": "18,000 J given off",
+      "no": {
+       "1,800 J given off": "slips-a-place",
+       "900 J given off": "forgets-the-degrees"
+      },
+      "show": "2 kg of iron cools by 20 °C (450 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i22",
+      "a": "9,000 J given off",
+      "no": {
+       "18,000 J given off": "thinks-mass-does-not-count",
+       "900 J given off": "slips-a-place"
+      },
+      "show": "0.5 kg of iron cools by 40 °C (450 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i23",
+      "a": "18,000 J given off",
+      "no": {
+       "4,500 J given off": "thinks-mass-does-not-count",
+       "1,800 J given off": "forgets-the-degrees"
+      },
+      "show": "4 kg of iron cools by 10 °C (450 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i24",
+      "a": "40,500 J given off",
+      "no": {
+       "13,500 J given off": "thinks-mass-does-not-count",
+       "1,350 J given off": "forgets-the-degrees"
+      },
+      "show": "3 kg of iron cools by 30 °C (450 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i25",
+      "a": "12,000 J",
+      "no": {
+       "4,000 J": "divides-instead",
+       "36,000 J": "multiplies-instead"
+      },
+      "show": "Cool water in a bucket takes in 12,000 J from a warm stone. No heat leaks out. The stone has a mass of 3 kg."
+     },
+     {
+      "id": "i26",
+      "a": "8,400 J",
+      "no": {
+       "4,200 J": "divides-instead",
+       "16,800 J": "multiplies-instead"
+      },
+      "show": "Cool water in a bucket takes in 8,400 J from a warm stone. No heat leaks out. The stone has a mass of 2 kg."
+     },
+     {
+      "id": "i27",
+      "a": "25,000 J",
+      "no": {
+       "125,000 J": "multiplies-instead",
+       "5,000 J": "divides-instead"
+      },
+      "show": "Cool water in a bucket takes in 25,000 J from a warm stone. No heat leaks out. The stone has a mass of 5 kg."
+     },
+     {
+      "id": "i28",
+      "a": "6,300 J",
+      "no": {
+       "25,200 J": "multiplies-instead",
+       "1,575 J": "divides-instead"
+      },
+      "show": "Cool water in a bucket takes in 6,300 J from a warm stone. No heat leaks out. The stone has a mass of 4 kg."
+     },
+     {
+      "id": "i29",
+      "a": "30 °C",
+      "no": {
+       "20 °C": "thinks-nothing-changes",
+       "10 °C": "gives-the-change-only"
+      },
+      "show": "1 kg of water at 20 °C takes in 42,000 J (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i30",
+      "a": "20 °C",
+      "no": {
+       "15 °C": "thinks-nothing-changes",
+       "10 °C": "turns-the-rule-round"
+      },
+      "show": "1 kg of water at 15 °C takes in 21,000 J (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i31",
+      "a": "23 °C",
+      "no": {
+       "8 °C": "thinks-nothing-changes",
+       "15 °C": "gives-the-change-only"
+      },
+      "show": "1 kg of water at 8 °C takes in 63,000 J (water: 4,200 J for each kilogram and degree, rounded)."
+     },
+     {
+      "id": "i32",
+      "a": "32 °C",
+      "no": {
+       "28 °C": "turns-the-rule-round",
+       "2 °C": "gives-the-change-only"
+      },
+      "show": "1 kg of water at 30 °C takes in 8,400 J (water: 4,200 J for each kilogram and degree, rounded)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "plus-minus-or-zero",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hq",
+    "groups": {
+     "p": "plus: it takes in energy",
+     "m": "minus: it gives off energy",
+     "z": "zero, or nearly"
+    },
+    "items": [
+     {
+      "t": "Milk from the refrigerator stands on the table.",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A cold spoon stands in warm soup.",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Snow at −8 °C, brought into a room at 5 °C, first gets to −1 °C.",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A swimming pool on a sunny morning",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Cool sand under the noon sun",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The air in a room where a radiator has just been turned on",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A cold bed when you get into it",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A brick in the morning sun",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Cool tap water, poured to warm water in a bowl",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Your cold hands inside warm gloves that lay on the heater",
+      "g": "p",
+      "e": {
+       "m": "hq-as-m",
+       "z": "hq-as-z"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Tea in a cup on the table",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A warm brick, set in a bucket of cold water",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Bath water that nobody uses",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The road after sunset",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Fresh bread on a rack",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A warm bottle of juice in a cooler with cold packs",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Warm water, poured to cool water in a bowl",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A pan taken off the stove by the cook",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A warm stone in your cold hand",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The sea in late autumn",
+      "g": "m",
+      "e": {
+       "p": "hq-as-p",
+       "z": "hq-as-z"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A glass that has stood in the room since yesterday",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Two bowls of water, both at 25 °C, poured together; look at the first",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A metal chair that feels cold in a room at 20 °C, untouched",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Juice in a closed, perfect vacuum bottle, for an hour",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A coin among other coins in a drawer",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A book on a shelf next to other books",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Water at 18 °C in a tub, in air at 18 °C, covered",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A key that has hung on its hook all week",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A stone at the bottom of a pond, at the pond’s temperature",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Socks that have lain in the closet since spring",
+      "g": "z",
+      "e": {
+       "p": "hq-as-p",
+       "m": "hq-as-m"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "predict-the-mixture",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "100 ml at 10 °C and 100 ml at 24 °C",
+      "r": "(10 + 24) / 2 = 17 °C"
+     },
+     {
+      "m": "100 ml at 10 °C and 300 ml at 22 °C",
+      "r": "(1,000 + 6,600) / 400 = 19 °C"
+     },
+     {
+      "m": "200 ml at 8 °C and 100 ml at 23 °C",
+      "r": "(1,600 + 2,300) / 300 = 13 °C"
+     },
+     {
+      "m": "50 ml at 12 °C and 150 ml at 24 °C",
+      "r": "(600 + 3,600) / 200 = 21 °C"
+     },
+     {
+      "m": "100 ml at 6 °C and 100 ml at 26 °C",
+      "r": "(600 + 2,600) / 200 = 16 °C"
+     }
+    ]
+   },
+   "materials": "a jug of water from the refrigerator; a jug of water that has stood in the room; a measuring cup; a plastic bowl; a thermometer without mercury; paper",
+   "setup": "the plan: {m} | your two temperatures will differ a little: write down your own and work with them",
+   "ask": "predict first: milliliters × degrees for each, add, divide by all the milliliters | compare the sum in the plan: {r} | pour both together, stir, read after half a minute | how far off are you? | where did the missing energy go, or where did it come from? bowl and air take part | which amount pulls the end temperature toward itself?",
+   "watch": [
+    {
+     "see": "your mix is a little warmer than predicted",
+     "means": "the bowl and the air gave some energy",
+     "next": "let the bowl stand in the cold first"
+    },
+    {
+     "see": "you took the plain middle for unequal amounts",
+     "means": "the larger amount counts more",
+     "next": "weigh each temperature by its milliliters"
+    },
+    {
+     "see": "your end lies between the two, near the larger one",
+     "means": "the sum is right",
+     "next": "what if half of it were oil, not water? it needs less energy for each degree"
+    }
+   ],
+   "safety": "only cool water from the tap or refrigerator and water from the room; no hot water, no stove, no kettle; not a mercury thermometer: silver liquid inside means mercury"
+  },
+  {
+   "id": "find-the-slip-in-the-sum",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "2 kg of water from 20 °C to 50 °C: 2 × 4,200 × 50 = 420,000 J",
+      "e": "the change is 30 °C, not 50: 2 × 4,200 × 30 = 252,000 J"
+     },
+     {
+      "x": "500 g of iron, 10 °C warmer: 500 × 450 × 10 = 2,250,000 J",
+      "e": "grams must become kilograms: 0.5 × 450 × 10 = 2,250 J"
+     },
+     {
+      "x": "Water cools from 40 °C to 25 °C; Q comes out negative, so the sum is wrong.",
+      "e": "minus means energy goes out: ΔT = 25 − 40 = −15 °C"
+     },
+     {
+      "x": "1 liter at 10 °C and 3 liters at 30 °C give (10 + 30) / 2 = 20 °C.",
+      "e": "three parts are warm: (10 + 90) / 4 = 25 °C"
+     },
+     {
+      "x": "1 kg of ice at 0 °C takes in 42,000 J, so it warms by 20 °C.",
+      "e": "it melts in part and stays at 0 °C; the rule does not work while something melts"
+     }
+    ]
+   },
+   "materials": "paper and pencil; water 4,200, iron 450 J for each kilogram and degree",
+   "setup": "a sum from a notebook: {x}",
+   "ask": "is the answer sensible? guess first | check in this order: change of temperature, kilograms, the right c, the sign, melting or boiling | which step went wrong? | compare: {e} | write a note that would keep others from the same slip",
+   "watch": [
+    {
+     "see": "you only recalculate",
+     "means": "name the step and the reason",
+     "next": "what did the writer think?"
+    },
+    {
+     "see": "you check units before numbers",
+     "means": "this finds half of all slips",
+     "next": "write the units beside each number"
+    },
+    {
+     "see": "you ask whether the end lies between",
+     "means": "a quick test for each mixture",
+     "next": "use it on the fourth sum"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "mass-times-c-times-degrees, end-minus-start",
+  "new place": "predict-the-mixture",
+  "find the error": "find-the-slip-in-the-sum"
+ },
+ "left_out": {
+  "what c means": "specific-heat-capacity-conceptual",
+  "melting and boiling": "phase-changes-and-energy",
+  "end-minus-start": "bare differences such as 14 − 27; the about text says: the first number is the temperature at the end, the second at the start, in °C; a minus means that the thing has cooled and has given off energy"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+ ],
+ "lines": {
+  "num.i1": "how much energy is needed?",
+  "num.i1.why": "2 × 4,200 × 10 = 84,000",
+  "num.i2": "how much energy is needed?",
+  "num.i2.why": "0.5 × 4,200 × 20 = 42,000",
+  "num.i3": "how much energy is needed?",
+  "num.i3.why": "3 × 4,200 × 5 = 63,000",
+  "num.i4": "how much energy is needed?",
+  "num.i4.why": "1.5 × 4,200 × 4 = 25,200",
+  "num.i5": "how large is the change ΔT?",
+  "num.i5.why": "end minus start: 40 − 15 = 25",
+  "num.i6": "how large is the change ΔT?",
+  "num.i6.why": "end minus start: 30 − 42 = −12",
+  "num.i7": "how large is the change ΔT?",
+  "num.i7.why": "end minus start: 37 − 22 = 15",
+  "num.i8": "how large is the change ΔT?",
+  "num.i8.why": "end minus start: 18 − 38 = −20",
+  "num.i9": "how much warmer does it get?",
+  "num.i9.why": "0.5 × 450 = 225 J for each degree; 9,000 / 225 = 40",
+  "num.i10": "how much warmer does it get?",
+  "num.i10.why": "2 × 900 = 1,800 J for each degree; 18,000 / 1,800 = 10",
+  "num.i11": "how much warmer does it get?",
+  "num.i11.why": "2 × 840 = 1,680 J for each degree; 8,400 / 1,680 = 5",
+  "num.i12": "how much warmer does it get?",
+  "num.i12.why": "4 × 390 = 1,560 J for each degree; 7,800 / 1,560 = 5",
+  "num.i13": "how warm is the mixture?",
+  "num.i13.why": "equal amounts meet in the middle: (10 + 30) / 2 = 20",
+  "num.i14": "how warm is the mixture?",
+  "num.i14.why": "equal amounts meet in the middle: (12 + 26) / 2 = 19",
+  "num.i15": "how warm is the mixture?",
+  "num.i15.why": "equal amounts meet in the middle: (8 + 40) / 2 = 24",
+  "num.i16": "how warm is the mixture?",
+  "num.i16.why": "equal amounts meet in the middle: (14 + 20) / 2 = 17",
+  "num.i17": "how warm is the mixture?",
+  "num.i17.why": "1 × 10 + 3 × 30 = 100; shared by 4 liters: 100 / 4 = 25",
+  "num.i18": "how warm is the mixture?",
+  "num.i18.why": "1 × 40 + 3 × 20 = 100; shared by 4 liters: 100 / 4 = 25",
+  "num.i19": "how warm is the mixture?",
+  "num.i19.why": "2 × 12 + 3 × 22 = 90; shared by 5 liters: 90 / 5 = 18",
+  "num.i20": "how warm is the mixture?",
+  "num.i20.why": "1 × 32 + 2 × 20 = 72; shared by 3 liters: 72 / 3 = 24",
+  "num.i21": "how much energy is that?",
+  "num.i21.why": "2 × 450 × 20 = 18,000; with the sign: −18,000",
+  "num.i22": "how much energy is that?",
+  "num.i22.why": "0.5 × 450 × 40 = 9,000; with the sign: −9,000",
+  "num.i23": "how much energy is that?",
+  "num.i23.why": "4 × 450 × 10 = 18,000; with the sign: −18,000",
+  "num.i24": "how much energy is that?",
+  "num.i24.why": "3 × 450 × 30 = 40,500; with the sign: −40,500",
+  "num.i25": "how much energy has the stone given off?",
+  "num.i25.why": "what one takes in, the other has given off: 12,000",
+  "num.i26": "how much energy has the stone given off?",
+  "num.i26.why": "what one takes in, the other has given off: 8,400",
+  "num.i27": "how much energy has the stone given off?",
+  "num.i27.why": "what one takes in, the other has given off: 25,000",
+  "num.i28": "how much energy has the stone given off?",
+  "num.i28.why": "what one takes in, the other has given off: 6,300",
+  "num.i29": "how warm is it now?",
+  "num.i29.why": "42,000 / 4,200 = 10; 20 + 10 = 30",
+  "num.i30": "how warm is it now?",
+  "num.i30.why": "21,000 / 4,200 = 5; 15 + 5 = 20",
+  "num.i31": "how warm is it now?",
+  "num.i31.why": "63,000 / 4,200 = 15; 8 + 15 = 23",
+  "num.i32": "how warm is it now?",
+  "num.i32.why": "8,400 / 4,200 = 2; 30 + 2 = 32",
+  "hq.p": "every item has its own reason",
+  "hq.r1": "it warms up to room temperature",
+  "hq.r2": "the soup hands over energy",
+  "hq.r3": "its temperature rises",
+  "hq.r4": "it gets a little warmer",
+  "hq.r5": "its temperature rises quickly",
+  "hq.r6": "it gets warmer",
+  "hq.r7": "your body warms it",
+  "hq.r8": "it warms up",
+  "hq.r9": "it ends up warmer than it began",
+  "hq.r10": "the gloves warm them",
+  "hq.m": "every item has its own reason",
+  "hq.r11": "it cools and warms the room a little",
+  "hq.r12": "the water gets what it gives off",
+  "hq.r13": "it cools slowly",
+  "hq.r14": "it cools, and you feel its warmth",
+  "hq.r15": "it cools down",
+  "hq.r16": "the packs take the energy",
+  "hq.r17": "it ends up cooler than it began",
+  "hq.r18": "it cools in the air",
+  "hq.r19": "it warms the hand and gets cooler",
+  "hq.r20": "it gives off what it took in during summer",
+  "hq.z": "every item has its own reason",
+  "hq.r21": "it has the temperature of the room",
+  "hq.r22": "no difference, no heat passes",
+  "hq.r23": "it is at 20 °C like all the rest",
+  "hq.r24": "nothing gets in or out",
+  "hq.r25": "all are equally warm",
+  "hq.r26": "no difference of temperature",
+  "hq.r27": "it stays as it is",
+  "hq.r28": "room temperature",
+  "hq.r29": "no difference, nothing passes",
+  "hq.r30": "as warm as the closet",
+  "hq": "the thing named first: what sign does its Q have?"
+ }
+}

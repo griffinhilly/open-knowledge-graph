@@ -1,0 +1,200 @@
+{
+ "title": "Mood in storytelling",
+ "intro": "You are learning about mood: the feeling that a passage builds up in a reader. Readers may differ, but the words of the text give reasons.",
+ "errors": {
+  "mood-event": {
+   "means": "You may have gone by the event. A funeral can sound sad and a party cheerful, whatever the words do.",
+   "next": "Read it again and look at how it is told."
+  },
+  "mood-figure": {
+   "means": "You may have taken a character’s feeling for the mood.",
+   "next": "Ask: do you feel what the character feels, or do you know more than they do?"
+  },
+  "turn-early": {
+   "means": "You may have stopped too early. The words are strong, but the feeling is still the same as before.",
+   "next": "Name the feeling before these words and after them. Is there a difference?"
+  },
+  "turn-late": {
+   "means": "You may have stopped too late. The new feeling is clearest here, but it had already begun.",
+   "next": "Go back one sentence at a time until the old feeling is whole."
+  }
+ },
+ "tasks": {
+  "what-mood-is-it": {
+   "title": "What is the mood?",
+   "about": "This checks that you can name the mood of a passage."
+  },
+  "where-does-it-turn": {
+   "title": "Where does it turn?",
+   "about": "This checks that you can find the words at which the mood turns."
+  },
+  "same-event-new-mood": {
+   "title": "Same event, new mood",
+   "materials": "paper and pencil",
+   "setup": "The event:\n{e}\nThe moods:\n{a}, {b}, {c}",
+   "say": "Write the event in four sentences, in the first mood. Write it again in the second mood, then in the third. The event stays the same, and nothing new happens.\nUse a different tool each time: other words, longer or shorter sentences, a sound, or something left out.\nDo not name the mood in the text.\nMark in each version the two words that do most.",
+   "watch": [
+    {
+     "see": "If something new happens in the second version, such as an accident:",
+     "means": "The event is making the mood, so the telling gets no practice.",
+     "next": "Go back to the same event and change only the telling."
+    },
+    {
+     "see": "If all three have the same sentence length:",
+     "means": "Rhythm is the tool you have not used yet.",
+     "next": "Cut one version into short pieces and let another run on."
+    },
+    {
+     "see": "If a partner names a mood you did not plan:",
+     "means": "Readers bring something of their own.",
+     "next": "Ask which word led them there, and decide whether to keep it."
+    }
+   ]
+  },
+  "which-word-spoils-it": {
+   "title": "Which words spoil it?",
+   "materials": "paper and pencil",
+   "setup": "The mood is meant to be {m}:\n“{x}”",
+   "say": "Find the words that spoil the mood.\nThen compare: {k}.\nWrite the passage with your mended line.\nNow read this claim about mood:\n{c}\nWhat is wrong with it? Answer in two sentences.\nThen compare: {a}.",
+   "watch": [
+    {
+     "see": "If you wanted to cut the cow or the gnome:",
+     "means": "Odd things can fit a mood.",
+     "next": "Ask whether the thing breaks the mood, or only the words beside it."
+    },
+    {
+     "see": "If you gave a rule, such as “short sentences are tense”:",
+     "means": "That is often so, but short sentences can be calm as well.",
+     "next": "Find a passage that breaks your rule."
+    },
+    {
+     "see": "If you showed the words for each answer:",
+     "means": "That is how one argues about mood.",
+     "next": "Try to defend a second mood for the same passage."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mood.i1": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i1.why": "A funeral, and yet the wrong music is just right.",
+  "mood.i2": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i2.why": "Tim is cheerful. We count the hats and look at the clock.",
+  "mood.i3": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i3.why": "The hand tells something that the smile hides.",
+  "mood.i4": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i4.why": "Short sentences can also be slow. The blanket makes it safe.",
+  "mood.i5": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i5.why": "One-word sentences leave no time to breathe.",
+  "mood.i6": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i6.why": "A defeat, but it is a sugar bowl, and the general is an ant.",
+  "mood.i7": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i7.why": "The drowned are far away. The popcorn is near.",
+  "mood.i8": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i8.why": "The owl claims courage. We see that it is small.",
+  "mood.i9": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i9.why": "He has won, and the one who matters is not there.",
+  "mood.i10": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i10.why": "A form and a cough make the terror small.",
+  "mood.i11": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i11.why": "Baking sounds like a feast. The stopping hands do not.",
+  "mood.i12": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i12.why": "Nothing is in a hurry here, not even a drop.",
+  "mood.i13": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i13.why": "The wish is kind. The key turns three times all the same.",
+  "mood.i14": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i14.why": "The result is bad and the evening is splendid.",
+  "mood.i15": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i15.why": "A yes sounds like joy. The drawer and “the other one” press it down.",
+  "mood.i16": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i16.why": "Step by step there is less.",
+  "mood.i17": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i17.why": "A crime, told like a dance.",
+  "mood.i18": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i18.why": "Wistful means sad and fond at the same time.",
+  "mood.i19": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i19.why": "Everybody laughs, and we see the one it is about. Being laughed at like that has to stop: tell a grown-up, and tell the next one if the first does not help.",
+  "mood.i20": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i20.why": "Even the duty lies down in the grass.",
+  "mood.i21": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i21.why": "The whisper shows how great it is for all of them.",
+  "mood.i22": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i22.why": "Said once, it calms. Said five times, it alarms.",
+  "mood.i23": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i23.why": "A feast day, but the words bite: cold, bleak, wheezing.",
+  "mood.i24": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i24.why": "One “and” follows the other, as if he could not get enough.",
+  "mood.i25": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i25.why": "A forest that frowns does not want us there.",
+  "mood.i26": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i26.why": "He lists all the sounds only to take them away.",
+  "mood.i27": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i27.why": "Pleasant, clear, shady: each word lets you rest.",
+  "mood.i28": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i28.why": "He hides the worry, and so we feel it.",
+  "mood.i29": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i29.why": "A machine without feelings, and we feel for it.",
+  "mood.i30": "What mood does the passage build up in a reader? Tap one. Then tap the check mark.",
+  "mood.i30.why": "So much is lost, and all eleven are there.",
+  "turn.i1": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i1.why": "Until then all is calm. Then something is wrong.",
+  "turn.i2": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i2.why": "The first kind thing of the day comes without a word.",
+  "turn.i3": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i3.why": "One word is enough to end the fun.",
+  "turn.i4": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i4.why": "Fear ends as soon as we see what it is.",
+  "turn.i5": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i5.why": "One still figure changes the picture.",
+  "turn.i6": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i6.why": "With the goose the defeat becomes funny.",
+  "turn.i7": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i7.why": "The doorway is no longer empty. The question makes it certain.",
+  "turn.i8": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i8.why": "The date ends the summer, and the full house with it.",
+  "turn.i9": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i9.why": "“Only” sets one thing against all the others.",
+  "turn.i10": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i10.why": "The voice stays dull. The words change all.",
+  "turn.i11": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i11.why": "Until then they had not noticed anything, and neither had we.",
+  "turn.i12": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i12.why": "Anger turns into respect, and the bench gets a meaning.",
+  "turn.i13": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i13.why": "The laugh comes in the middle of the danger.",
+  "turn.i14": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i14.why": "The number does not fit any more.",
+  "turn.i15": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i15.why": "A bitten spoon wakes us up. The fresh marks then frighten us.",
+  "turn.i16": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i16.why": "The first thing they share breaks the ice.",
+  "turn.i17": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i17.why": "With the stop the pretty snow becomes a trap.",
+  "turn.i18": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i18.why": "Up to here he shines. With the silence the dream is over.",
+  "turn.i19": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i19.why": "The leaves turn waiting strangers into company.",
+  "turn.i20": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i20.why": "With “kept” the joy of others begins to weigh.",
+  "turn.i21": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i21.why": "The first small noise breaks the spell.",
+  "turn.i22": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i22.why": "He asks for the name of a piece he has explained ten times. The boy has not understood it yet; we have.",
+  "turn.i23": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i23.why": "The hurry ends where the two are dancing.",
+  "turn.i24": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i24.why": "The little drawing is the first welcome.",
+  "turn.i25": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i25.why": "With the empty barrels the guests stop being guests.",
+  "turn.i26": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i26.why": "Help comes first, and the duck makes us smile.",
+  "turn.i27": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i27.why": "Away from the audience the praise is over. Nobody should have to go on playing with such pain: he may stop, and a grown-up has to help him now.",
+  "turn.i28": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i28.why": "Something bright and odd tears the gray open.",
+  "turn.i29": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i29.why": "The farewell is heavy until the old lock makes her laugh.",
+  "turn.i30": "With which words does the mood turn? Tap one. Then tap the check mark.",
+  "turn.i30.why": "He is no longer alone at the table. The sentence only says it aloud."
+ }
+}

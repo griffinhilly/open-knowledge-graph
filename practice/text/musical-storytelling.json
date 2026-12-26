@@ -1,0 +1,197 @@
+{
+ "title": "Telling a story with music",
+ "intro": "You are learning how music can tell a story: a short tune can stand for somebody, and changes in it show what happens.",
+ "errors": {
+  "hears-only-half": {
+   "means": "You may have used one part of what is heard, because one clue seemed enough.",
+   "next": "Ask which notes, which instrument and who is meant."
+  },
+  "names-somebody-else": {
+   "means": "You may have named a character whose theme does not sound.",
+   "next": "Compare the notes one by one."
+  },
+  "change-as-r": {
+   "means": "You may have thought the speed or rhythm changed because it feels different.",
+   "next": "Are the notes longer, shorter or faster?"
+  },
+  "change-as-h": {
+   "means": "You may have thought the notes changed because it sounds strange.",
+   "next": "Write the letters. Are they the same or moved?"
+  },
+  "change-as-t": {
+   "means": "You may have thought the instrument changed because the color seems different.",
+   "next": "Who plays it now, and who played it before?"
+  },
+  "change-as-l": {
+   "means": "You may have thought loudness or company changed because it comes across stronger or weaker.",
+   "next": "Is the tune itself the same, only nearer, farther or in a crowd?"
+  }
+ },
+ "tasks": {
+  "who-is-it-now": {
+   "title": "Who is it now?",
+   "about": "This checks that you can read a story from a map of themes."
+  },
+  "what-changed-in-the-theme": {
+   "title": "What changed in the theme?",
+   "about": "This checks that you can name how a theme was changed."
+  },
+  "two-themes-meet": {
+   "title": "Two themes meet",
+   "materials": "paper and a pencil, and a voice, a table to tap on or an instrument",
+   "setup": "Character 1: {a}\nCharacter 2: {b}",
+   "say": "Write four or five notes for each character, as letters or as a line that rises and falls. Add long and short.\nSay in one sentence what in the notes belongs to the character: the jump, the speed or the height.\nPlan six short scenes: 1 comes in, 2 comes in, they notice each other, something goes wrong, it turns, the end.\nFor each scene, write which theme sounds and how it is changed.\nHum or tap it through once. Play it to a partner without the story, or record it for tomorrow. What story is heard?\nCheck three marks: the themes can be told apart after two notes, one is changed at the turn and silence is used once.",
+   "watch": [
+    {
+     "see": "If both themes sound alike:",
+     "means": "Perhaps they have the same rhythm.",
+     "next": "Make one of them jump and the other step."
+    },
+    {
+     "see": "If your listener tells another story:",
+     "means": "That is how music without words works.",
+     "next": "Ask which scene was understood all the same."
+    },
+    {
+     "see": "If nobody knows the changed theme:",
+     "means": "It was changed too much.",
+     "next": "Change one thing at a time: keep the rhythm, or keep the notes."
+    },
+    {
+     "see": "If you do not play an instrument:",
+     "means": "You need none.",
+     "next": "Three pitches of humming and a table will do."
+    }
+   ],
+   "safety": "Tap softly on a table or your knees, not on anything that can break. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  },
+  "plan-a-curve": {
+   "title": "Plan a curve",
+   "materials": "paper, a pencil and a clock",
+   "setup": "A silent scene of one minute: {s}",
+   "say": "Draw a line of 12 boxes. Each stands for five seconds.\nWrite under the boxes what happens when.\nAbove it, draw one curve for loudness and one for speed.\nMark one box with silence and write why it comes just there.\nChoose two sounds or instruments and write when each one enters.\nNow make a second version of the same events that is funny or uncanny.\nCheck three marks: the turn shows in at least one curve, the silence has a reason and you can name two differences between the versions.",
+   "watch": [
+    {
+     "see": "If your curve only goes up:",
+     "means": "Many scenes are built like that.",
+     "next": "Try a drop just before the turn."
+    },
+    {
+     "see": "If the music does all that the picture does:",
+     "means": "Each step has its own sound.",
+     "next": "Leave one thing to the picture alone."
+    },
+    {
+     "see": "If your funny version is only faster:",
+     "means": "Speed is one way.",
+     "next": "Try a wrong instrument or a pause that is too long."
+    },
+    {
+     "see": "If your plan has no end:",
+     "means": "The last box is empty.",
+     "next": "Decide whether it stops, fades out or breaks off."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ },
+ "lines": {
+  "map.i1": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i1.why": "The first notes belong to the old boat, the second to the night watch.",
+  "map.i2": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i2.why": "The notes tell who it is; the borrowed sound brings the night watch to mind.",
+  "map.i3": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i3.why": "G D G D belongs to the clockmaker. The music knows more than the words say.",
+  "map.i4": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i4.why": "The first notes belong to the thief, the second to the clockmaker.",
+  "map.i5": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i5.why": "The notes tell who it is; the borrowed sound brings the storm to mind.",
+  "map.i6": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i6.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "map.i7": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i7.why": "The first notes belong to the fox, the second to the thief.",
+  "map.i8": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i8.why": "The notes tell who it is; the borrowed sound brings the night watch to mind.",
+  "map.i9": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i9.why": "E F E D belongs to the thief. The music knows more than the words say.",
+  "map.i10": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i10.why": "The first notes belong to the queen, the second to the night watch.",
+  "map.i11": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i11.why": "The notes tell who it is; the borrowed sound brings the twins to mind.",
+  "map.i12": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i12.why": "E F E D belongs to the thief. The music knows more than the words say.",
+  "map.i13": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i13.why": "The first notes belong to the giant, the second to the storm.",
+  "map.i14": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i14.why": "The notes tell who it is; the borrowed sound brings the river to mind.",
+  "map.i15": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i15.why": "A E A G belongs to the old boat. The music knows more than the words say.",
+  "map.i16": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i16.why": "The first notes belong to the night watch, the second to the clockmaker.",
+  "map.i17": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i17.why": "The notes tell who it is; the borrowed sound brings the cat to mind.",
+  "map.i18": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i18.why": "D A D belongs to the night watch. The music knows more than the words say.",
+  "map.i19": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i19.why": "The first notes belong to the old boat, the second to the girl with the map.",
+  "map.i20": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i20.why": "The notes tell who it is; the borrowed sound brings the storm to mind.",
+  "map.i21": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i21.why": "G D G D belongs to the clockmaker. The music knows more than the words say.",
+  "map.i22": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i22.why": "The first notes belong to the giant, the second to the fox.",
+  "map.i23": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i23.why": "The notes tell who it is; the borrowed sound brings the girl with the map to mind.",
+  "map.i24": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i24.why": "E G A E belongs to the girl with the map. The music knows more than the words say.",
+  "map.i25": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i25.why": "The first notes belong to the night watch, the second to the thief.",
+  "map.i26": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i26.why": "The notes tell who it is; the borrowed sound brings the twins to mind.",
+  "map.i27": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i27.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "map.i28": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i28.why": "The first notes belong to the queen, the second to the river.",
+  "map.i29": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i29.why": "The notes tell who it is; the borrowed sound brings the cat to mind.",
+  "map.i30": "The map says which theme belongs to whom. Tap one. Then tap the check mark.",
+  "map.i30.why": "C E G C belongs to the fox. The music knows more than the words say.",
+  "change": "The theme of the ferryman comes back, changed. What was changed most? Tap one. Then tap the check mark.",
+  "change.r": "The same notes in another time",
+  "change.h": "Other notes, another key, or major and minor",
+  "change.t": "The same notes with another sound",
+  "change.l": "The same tune, louder, softer, alone or in company",
+  "change.r1": "The notes are stretched.",
+  "change.r2": "The same notes in a hurry.",
+  "change.r3": "The rhythm has changed.",
+  "change.r4": "Rests have come in between.",
+  "change.r5": "The meter is another one.",
+  "change.r6": "The speed runs out.",
+  "change.r7": "The time for them has shrunk.",
+  "change.r8": "One length has changed.",
+  "change.h1": "E went down a half step: from major to minor.",
+  "change.h2": "One note is another one.",
+  "change.h3": "It was transposed.",
+  "change.h4": "All directions are turned round.",
+  "change.h5": "Notes have been left out.",
+  "change.h6": "Three notes are lower.",
+  "change.h7": "The order of the notes is another one.",
+  "change.h8": "Notes have been added.",
+  "change.t1": "Another sound, the same tune.",
+  "change.t2": "The way of playing gives a new color.",
+  "change.t3": "Note for note, only the player differs.",
+  "change.t4": "The sound becomes thin and sharp.",
+  "change.t5": "From an instrument to a mouth.",
+  "change.t6": "The bassoon takes over.",
+  "change.t7": "Glass sounds different from strings.",
+  "change.t8": "The voice has another color.",
+  "change.l1": "Only the loudness has changed.",
+  "change.l2": "The violin is still in it; now all have joined.",
+  "change.l3": "It has company.",
+  "change.l4": "What was around it is gone.",
+  "change.l5": "It grows louder.",
+  "change.l6": "The drums are in front of it.",
+  "change.l7": "Faint means softer.",
+  "change.l8": "Something has joined it."
+ }
+}

@@ -1,0 +1,565 @@
+{
+ "topic": "triangle-congruence-asa-aas",
+ "learner": "self",
+ "understand": {
+  "asa": "two angles and the side between them fix a triangle: ASA",
+  "aas": "two angles and a side that is not between them fix it too: AAS",
+  "why": "the side is drawn; at its ends the two angles fix two rays, and these meet in one point",
+  "third": "two angles give the third (180° minus both), so AAS turns into ASA",
+  "place": "you must know which side it is: the same length at another place makes another triangle",
+  "aaa": "three angles alone leave the size open"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "names the test that fits, or says that none does"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "tells whether facts fit one triangle, several, or none"
+  },
+  "island": {
+   "claim": "transfer",
+   "does": "finds a distance with two angles and one side"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "explains AAS from ASA and finds the slip in a proof"
+  }
+ },
+ "errors": {
+  "overlooks-a-contradiction": {
+   "looks": "does not see that the facts cannot hold together",
+   "suggests": "two facts may contradict each other",
+   "next": "work out the last part and compare"
+  },
+  "says-impossible-although-it-works": {
+   "looks": "says that it cannot be, although it can",
+   "suggests": "one example is enough to show that it can",
+   "next": "try to draw one"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says that something is missing although the facts are enough",
+   "suggests": "one of the facts leads to the next one",
+   "next": "which part can you work out from what is given?"
+  },
+  "says-settled-although-it-is-open": {
+   "looks": "takes the facts for enough although another figure fits them too",
+   "suggests": "a fact was perhaps added by eye",
+   "next": "try to draw a second, different figure with the same facts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-test-fits",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "congruent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rule"
+    ]
+   }
+  },
+  {
+   "id": "one-several-or-none",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "one": "exactly one",
+     "many": "more than one",
+     "none": "none"
+    },
+    "ask": "cnt",
+    "items": [
+     {
+      "g": "one",
+      "t": "A = 50°, B = 60°, AB = 7",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "one",
+      "t": "A = 50°, B = 60°, BC = 7",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "one",
+      "t": "A = 50°, B = 60°, AC = 7",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "one",
+      "t": "A = 90°, B = 35°, AB = 10",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "one",
+      "t": "all angles 60°, AB = 4",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "one",
+      "t": "A = 100°, B = 30°, AC = 5",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "one",
+      "t": "A = 45°, AB = 6, AC = 8",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "one",
+      "t": "A = 45°, B = 45°, AB = 10",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "one",
+      "t": "A = 20°, C = 30°, AC = 9",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "one",
+      "t": "C = 90°, A = 40°, AB = 13",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "one",
+      "t": "angles 50°, 60° and 70°, the longest side is 9",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "one",
+      "t": "A = 50°, B = 60°, the triangle is 30 around",
+      "e": {
+       "many": "says-open-although-it-is-settled",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "many",
+      "t": "A = 50°, B = 60°",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "many",
+      "t": "angles 40°, 60° and 80°",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "many",
+      "t": "two angles are 50° and 60°, some side is 7",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "many",
+      "t": "A = 50°, AB = 7",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "many",
+      "t": "A = 50°, AB = 7, BC = 6",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "many",
+      "t": "C = 90°, AB = 10",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "many",
+      "t": "A = 90°, B = 45°",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "many",
+      "t": "AB = 8, angles at A and B equal",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "many",
+      "t": "AB = 8, BC = 8",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "many",
+      "t": "a right triangle with 30°, some side is 6",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "many",
+      "t": "AB = 5, the area is 10",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "many",
+      "t": "A = 40°, B is twice as large as A",
+      "e": {
+       "one": "says-settled-although-it-is-open",
+       "none": "says-impossible-although-it-works"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "none",
+      "t": "A = 100°, B = 80°, AB = 5",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "none",
+      "t": "A = 90°, B = 90°, AB = 7",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "none",
+      "t": "A = 50°, B = 60°, C = 80°, AB = 4",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "none",
+      "t": "A = 95°, C = 90°, AC = 3",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "none",
+      "t": "AB = 3, BC = 4, CA = 8",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "none",
+      "t": "A = 90°, AB = 6, BC = 5",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "none",
+      "t": "A = 120°, AB = 9, BC = 5",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "none",
+      "t": "all angles 50°, AB = 6",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "none",
+      "t": "A = 40°, AB = 10, BC = 5",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w33"
+     },
+     {
+      "g": "none",
+      "t": "A = 60°, B = 60°, AB = 5, BC = 6",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w34"
+     },
+     {
+      "g": "none",
+      "t": "A = 50°, B = 50°, BC = 6, AC = 7",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w35"
+     },
+     {
+      "g": "none",
+      "t": "A = 70°, B = 50°, AC = 9, BC = 4",
+      "e": {
+       "one": "overlooks-a-contradiction",
+       "many": "overlooks-a-contradiction"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-is-the-island",
+   "can": "island",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "40 cm"
+     },
+     {
+      "b": "50 cm"
+     },
+     {
+      "b": "60 cm"
+     },
+     {
+      "b": "30 cm"
+     }
+    ]
+   },
+   "materials": "a coin as the island, tape or two paper dots, two strings of about 1 m, paper, a protractor, a ruler or tape measure",
+   "setup": "on a table or the floor: mark two points A and B, {b} apart; lay the coin C about 30 to 50 cm away on one side; the space between is water: you may not measure across it",
+   "ask": "stretch a string from A toward the coin and measure the angle at A; do the same at B | now build the twin on your side of AB: the same angles at A and B, turned to the other side | where the two strings cross, mark D: how long is AD? | what does this say about the way from A to the coin? which test makes you sure? | now cross the water with the string: how close were you? | what if your partner only tells you the angles, but not {b}? and what if you know the angle at A and at C, and AB?",
+   "watch": [
+    {
+     "see": "AD and AC differ by a few centimeters",
+     "means": "an angle was read a degree or two off; far away that makes more",
+     "next": "measure both angles again with longer strings"
+    },
+    {
+     "see": "the twin lies turned, not mirrored",
+     "means": "that is fine if equal angles sit at the same ends",
+     "next": "which angle belongs to A?"
+    },
+    {
+     "see": "the test is called AAA",
+     "means": "the side AB was measured too",
+     "next": "where does AB lie: between the two angles or not?"
+    },
+    {
+     "see": "for A, C and AB the third angle is worked out first",
+     "means": "then AB lies between two known angles again",
+     "next": "this is why AAS works"
+    }
+   ],
+   "safety": "keep the strings off the walkway and roll them up afterwards"
+  },
+  {
+   "id": "the-gap-in-the-proof",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "1. AB = DE\n2. The angles at A and D are equal.\n3. The angles at B and E are equal.\n4. So the triangles are congruent by AAS.",
+      "g": "line 4: AB lies between A and B, so it is ASA"
+     },
+     {
+      "w": "1. All three pairs of angles are equal.\n2. So the triangles are congruent by AAA.",
+      "g": "line 2: equal angles give the same shape; a side is missing"
+     },
+     {
+      "w": "1. A = 40°, B = 60°, AB = 5\n2. D = 40°, E = 60°, EF = 5\n3. So the triangles are congruent by ASA.",
+      "g": "line 3: EF matches BC, not AB; the 5 sits in another place"
+     },
+     {
+      "w": "1. The angles at A and D are equal.\n2. AB = DE and BC = EF.\n3. So the triangles are congruent by AAS.",
+      "g": "line 3: that is SSA, one angle and two sides, and it can fit two triangles"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a protractor, a pencil",
+   "setup": "triangles ABC and DEF; somebody wrote:\n{w}",
+   "ask": "draw both triangles roughly and mark equal parts with equal signs | go around: which marked part comes first, which next? | which line does not follow? ({g}) | mend it, or draw two different triangles that fit the facts | now prove AAS in your own words: two angles and a side not between them; what do you work out first, and which test do you use then?",
+   "watch": [
+    {
+     "see": "a rule is named without the order of the parts",
+     "means": "the letters S and A stand in the order around the triangle",
+     "next": "is the side between the two angles?"
+    },
+    {
+     "see": "line 3 of the third proof seems fine",
+     "means": "the lengths are equal, but the places are not",
+     "next": "across from which angle does each 5 lie?"
+    },
+    {
+     "see": "AAS is proved with “180° minus both”",
+     "means": "that is the key step",
+     "next": "which angles now lie at the ends of the side?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "SSA in detail": "triangle-congruence-sas",
+  "right triangles, HL": "triangle-congruence-hl"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Congruence_(geometry)"
+ ],
+ "lines": {
+  "cnt": "Someone wants a triangle ABC with these facts. How many different ones fit? Mirror images count as the same. Tap one. Then tap the check mark.",
+  "cnt.one": "These facts fix the shape and the size.",
+  "cnt.many": "A second, different triangle has the same facts.",
+  "cnt.none": "The facts cannot hold together.",
+  "cnt.w1": "Two angles and the side between them: ASA.",
+  "cnt.w2": "C is 70°. BC lies between B and C, so ASA fits again. This is AAS.",
+  "cnt.w3": "AAS: C is 70°, and AC lies between A and C.",
+  "cnt.w4": "The side lies between the two angles: ASA.",
+  "cnt.w5": "Then all sides are 4.",
+  "cnt.w6": "C is 50°, and AC lies between A and C.",
+  "cnt.w7": "Two sides and the angle between them: SAS.",
+  "cnt.w8": "ASA. The angle at C is 90°.",
+  "cnt.w9": "AC lies between A and C: ASA.",
+  "cnt.w10": "B is 50°, and AB lies between A and B.",
+  "cnt.w11": "The longest side lies across from 70°, so its place is known.",
+  "cnt.w12": "The angles fix the shape, the way around fixes the size.",
+  "cnt.w13": "The shape is fixed, the size is not.",
+  "cnt.w14": "AAA: small and large triangles have these angles.",
+  "cnt.w15": "The 7 can lie across from 50°, from 60° or from 70°.",
+  "cnt.w16": "The angle at B can still be chosen.",
+  "cnt.w17": "From B a side of 6 reaches the ray from A at two places.",
+  "cnt.w18": "The legs can be 6 and 8, or two equal ones.",
+  "cnt.w19": "Every half square has these angles.",
+  "cnt.w20": "They can both be 30°, or both 70°.",
+  "cnt.w21": "The angle at B can still open and close.",
+  "cnt.w22": "The 6 may be the shortest, the middle or the longest side.",
+  "cnt.w23": "C may lie anywhere on a line 4 away from AB.",
+  "cnt.w24": "B is 80° and C is 60°. No length is known.",
+  "cnt.w25": "100 + 80 = 180 already. The rays are parallel.",
+  "cnt.w26": "The rays from A and B never meet.",
+  "cnt.w27": "The sum is 190°, not 180°.",
+  "cnt.w28": "95 + 90 = 185 is more than 180.",
+  "cnt.w29": "3 + 4 = 7 is shorter than 8.",
+  "cnt.w30": "BC lies across from the right angle, so it must be the longest.",
+  "cnt.w31": "BC lies across from the largest angle, so it must be the longest.",
+  "cnt.w32": "3 · 50 = 150, not 180.",
+  "cnt.w33": "From B to the ray it is more than 6, so 5 is too short.",
+  "cnt.w34": "With three angles of 60° all sides are equal.",
+  "cnt.w35": "The sides across from equal angles are equal.",
+  "cnt.w36": "BC lies across from the larger angle, so it cannot be the shorter one."
+ }
+}

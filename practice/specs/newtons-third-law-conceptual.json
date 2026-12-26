@@ -1,0 +1,931 @@
+{
+ "topic": "newtons-third-law-conceptual",
+ "learner": "self",
+ "understand": {
+  "law": "when A pushes or pulls B, B pushes or pulls A just as hard, the other way, at the same time",
+  "two": "the two forces act on two different things, so they never cancel each other",
+  "kind": "both forces of a pair are of the same kind: both gravity, both contact, both friction",
+  "unlike": "equal forces can do unlike things: the smaller mass gets the larger acceleration",
+  "trap": "a book on a table: gravity and the push of the table both act on the book; they balance, but they are not a pair"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "finds both forces and both accelerations"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a force pair from two forces that balance and from other forces"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "shows both forces of a pair with a finger, water and a kitchen scale"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the thing each force acts on, and so the mistake"
+  }
+ },
+ "errors": {
+  "thinks-the-answer-is-weaker": {
+   "looks": "makes the force back smaller",
+   "suggests": "the force back seems like a mere answer",
+   "next": "both arise together and are equally strong"
+  },
+  "thinks-the-stronger-wins": {
+   "looks": "gives the bigger thing the bigger force",
+   "suggests": "size changes the acceleration, not the force",
+   "next": "same force, then divide by each mass"
+  },
+  "adds-the-pair": {
+   "looks": "adds the two forces of the pair",
+   "suggests": "they act on two different things",
+   "next": "ask what acts on this one thing"
+  },
+  "takes-the-other-mass": {
+   "looks": "divides by the mass of the other one",
+   "suggests": "each force belongs to one body only",
+   "next": "whose acceleration is asked? take that mass"
+  },
+  "adds-the-masses": {
+   "looks": "divides by both masses together",
+   "suggests": "they do not move as one",
+   "next": "look at one body at a time"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "leaves-out-one-force": {
+   "looks": "counts one force only",
+   "suggests": "another force is in the story too",
+   "next": "list every force before you add"
+  },
+  "pair-as-p": {
+   "looks": "puts it under “force pair: A on B, B on A”",
+   "suggests": "the two are equal and opposite, which looks like a pair",
+   "next": "name both things: does each force act on the other thing?"
+  },
+  "pair-as-b": {
+   "looks": "puts it under “both on one thing, balanced”",
+   "suggests": "equal and opposite looks like balance",
+   "next": "do both forces act on the same thing?"
+  },
+  "pair-as-o": {
+   "looks": "puts it under “neither of these”",
+   "suggests": "the two forces seem unlike or unrelated",
+   "next": "check again: same two things? same size?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "both-ends-of-a-push",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "900 N",
+      "no": {
+       "90 N": "thinks-the-answer-is-weaker",
+       "1,350 N": "thinks-the-stronger-wins"
+      },
+      "show": "A small car pushes a large truck with 900 N."
+     },
+     {
+      "id": "i2",
+      "a": "240 N",
+      "no": {
+       "480 N": "adds-the-pair",
+       "360 N": "thinks-the-stronger-wins"
+      },
+      "show": "A swimmer pushes a pool wall with 240 N."
+     },
+     {
+      "id": "i3",
+      "a": "2 N",
+      "no": {
+       "4 N": "adds-the-pair",
+       "3 N": "thinks-the-stronger-wins"
+      },
+      "show": "A fly pushes a windshield with 2 N."
+     },
+     {
+      "id": "i4",
+      "a": "350 N",
+      "no": {
+       "175 N": "thinks-the-answer-is-weaker",
+       "35 N": "thinks-the-answer-is-weaker"
+      },
+      "show": "A hammer pushes a nail with 350 N."
+     },
+     {
+      "id": "i5",
+      "a": "2 m/s²",
+      "no": {
+       "4 m/s²": "adds-the-pair",
+       "1.25 m/s²": "takes-the-other-mass"
+      },
+      "show": "Two skaters, 50 kg and 80 kg, push off each other. Each feels 100 N. There is no friction."
+     },
+     {
+      "id": "i6",
+      "a": "3 m/s²",
+      "no": {
+       "6 m/s²": "adds-the-pair",
+       "2 m/s²": "takes-the-other-mass"
+      },
+      "show": "Two skaters, 40 kg and 60 kg, push off each other. Each feels 120 N. There is no friction."
+     },
+     {
+      "id": "i7",
+      "a": "2 m/s²",
+      "no": {
+       "4 m/s²": "adds-the-pair",
+       "1.2 m/s²": "adds-the-masses"
+      },
+      "show": "Two skaters, 45 kg and 30 kg, push off each other. Each feels 90 N. There is no friction."
+     },
+     {
+      "id": "i8",
+      "a": "2.5 m/s²",
+      "no": {
+       "2 m/s²": "takes-the-other-mass",
+       "1.11 m/s²": "adds-the-masses"
+      },
+      "show": "Two skaters, 60 kg and 75 kg, push off each other. Each feels 150 N. There is no friction."
+     },
+     {
+      "id": "i9",
+      "a": "2 m/s²",
+      "no": {
+       "1.5 m/s²": "adds-the-masses",
+       "0.1 m/s²": "thinks-the-answer-is-weaker"
+      },
+      "show": "Cart A (2 kg) and cart B (6 kg) are pushed apart by a spring. A gets 12 N."
+     },
+     {
+      "id": "i10",
+      "a": "2 m/s²",
+      "no": {
+       "0.1 m/s²": "thinks-the-answer-is-weaker",
+       "5 m/s²": "takes-the-other-mass"
+      },
+      "show": "Cart A (4 kg) and cart B (10 kg) are pushed apart by a spring. A gets 20 N."
+     },
+     {
+      "id": "i11",
+      "a": "4.5 m/s²",
+      "no": {
+       "1.8 m/s²": "adds-the-masses",
+       "0.1 m/s²": "thinks-the-answer-is-weaker"
+      },
+      "show": "Cart A (3 kg) and cart B (2 kg) are pushed apart by a spring. A gets 9 N."
+     },
+     {
+      "id": "i12",
+      "a": "4 m/s²",
+      "no": {
+       "1.33 m/s²": "adds-the-masses",
+       "2 m/s²": "takes-the-other-mass"
+      },
+      "show": "Cart A (8 kg) and cart B (4 kg) are pushed apart by a spring. A gets 16 N."
+     },
+     {
+      "id": "i13",
+      "a": "30 N",
+      "no": {
+       "15 N": "thinks-the-answer-is-weaker",
+       "3 N": "forgets-g"
+      },
+      "show": "Earth pulls a bag of 3 kg down with 30 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i14",
+      "a": "70 N",
+      "no": {
+       "7 N": "forgets-g",
+       "35 N": "thinks-the-answer-is-weaker"
+      },
+      "show": "Earth pulls a bag of 7 kg down with 70 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i15",
+      "a": "120 N",
+      "no": {
+       "12 N": "forgets-g",
+       "60 N": "thinks-the-answer-is-weaker"
+      },
+      "show": "Earth pulls a bag of 12 kg down with 120 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i16",
+      "a": "5 N",
+      "no": {
+       "0.5 N": "forgets-g",
+       "2.5 N": "thinks-the-answer-is-weaker"
+      },
+      "show": "Earth pulls a bag of 0.5 kg down with 5 N (g = 10 N/kg)."
+     },
+     {
+      "id": "i17",
+      "a": "2,000 N",
+      "no": {
+       "4,000 N": "adds-the-pair",
+       "1,000 N": "thinks-the-answer-is-weaker"
+      },
+      "show": "A tug pulls a barge of 20,000 kg by a rope. The barge speeds up at 0.1 m/s². Leave drag aside."
+     },
+     {
+      "id": "i18",
+      "a": "1,000 N",
+      "no": {
+       "2,000 N": "adds-the-pair",
+       "5,000 N": "repeats-a-number"
+      },
+      "show": "A tug pulls a barge of 5,000 kg by a rope. The barge speeds up at 0.2 m/s². Leave drag aside."
+     },
+     {
+      "id": "i19",
+      "a": "1,500 N",
+      "no": {
+       "750 N": "thinks-the-answer-is-weaker",
+       "3,000 N": "repeats-a-number"
+      },
+      "show": "A tug pulls a barge of 3,000 kg by a rope. The barge speeds up at 0.5 m/s². Leave drag aside."
+     },
+     {
+      "id": "i20",
+      "a": "2,000 N",
+      "no": {
+       "40,000 N": "repeats-a-number",
+       "4,000 N": "adds-the-pair"
+      },
+      "show": "A tug pulls a barge of 40,000 kg by a rope. The barge speeds up at 0.05 m/s². Leave drag aside."
+     },
+     {
+      "id": "i21",
+      "a": "0.5 m/s²",
+      "no": {
+       "1 m/s²": "adds-the-pair",
+       "100 m/s²": "stops-one-step-early"
+      },
+      "show": "You pull on a rope tied to a boat of 200 kg with 100 N. The boat pulls you with 100 N. Nothing else pulls it along."
+     },
+     {
+      "id": "i22",
+      "a": "0.5 m/s²",
+      "no": {
+       "60 m/s²": "stops-one-step-early",
+       "1 m/s²": "adds-the-pair"
+      },
+      "show": "You pull on a rope tied to a boat of 120 kg with 60 N. The boat pulls you with 60 N. Nothing else pulls it along."
+     },
+     {
+      "id": "i23",
+      "a": "3 m/s²",
+      "no": {
+       "7,500 m/s²": "multiplies-instead",
+       "150 m/s²": "stops-one-step-early"
+      },
+      "show": "You pull on a rope tied to a boat of 50 kg with 150 N. The boat pulls you with 150 N. Nothing else pulls it along."
+     },
+     {
+      "id": "i24",
+      "a": "0.2 m/s²",
+      "no": {
+       "80 m/s²": "stops-one-step-early",
+       "0.4 m/s²": "adds-the-pair"
+      },
+      "show": "You pull on a rope tied to a boat of 400 kg with 80 N. The boat pulls you with 80 N. Nothing else pulls it along."
+     },
+     {
+      "id": "i25",
+      "a": "4 m/s²",
+      "no": {
+       "1 m/s²": "takes-the-other-mass",
+       "2 m/s²": "thinks-nothing-changes"
+      },
+      "show": "A cart of 6 kg and one of 3 kg push each other apart. The heavy one speeds up at 2 m/s²."
+     },
+     {
+      "id": "i26",
+      "a": "5 m/s²",
+      "no": {
+       "1 m/s²": "thinks-nothing-changes",
+       "10 m/s²": "stops-one-step-early"
+      },
+      "show": "A cart of 10 kg and one of 2 kg push each other apart. The heavy one speeds up at 1 m/s²."
+     },
+     {
+      "id": "i27",
+      "a": "6 m/s²",
+      "no": {
+       "24 m/s²": "stops-one-step-early",
+       "3 m/s²": "thinks-nothing-changes"
+      },
+      "show": "A cart of 8 kg and one of 4 kg push each other apart. The heavy one speeds up at 3 m/s²."
+     },
+     {
+      "id": "i28",
+      "a": "2 m/s²",
+      "no": {
+       "0.12 m/s²": "takes-the-other-mass",
+       "0.5 m/s²": "thinks-nothing-changes"
+      },
+      "show": "A cart of 12 kg and one of 3 kg push each other apart. The heavy one speeds up at 0.5 m/s²."
+     },
+     {
+      "id": "i29",
+      "a": "50 N",
+      "no": {
+       "110 N": "adds-opposite-forces",
+       "80 N": "leaves-out-one-force"
+      },
+      "show": "A walker of 60 kg pushes the ground back with 80 N. Wind holds the walker back with 30 N."
+     },
+     {
+      "id": "i30",
+      "a": "75 N",
+      "no": {
+       "120 N": "leaves-out-one-force",
+       "165 N": "adds-opposite-forces"
+      },
+      "show": "A walker of 70 kg pushes the ground back with 120 N. Wind holds the walker back with 45 N."
+     },
+     {
+      "id": "i31",
+      "a": "40 N",
+      "no": {
+       "25 N": "repeats-a-number",
+       "65 N": "leaves-out-one-force"
+      },
+      "show": "A walker of 50 kg pushes the ground back with 65 N. Wind holds the walker back with 25 N."
+     },
+     {
+      "id": "i32",
+      "a": "30 N",
+      "no": {
+       "60 N": "repeats-a-number",
+       "90 N": "leaves-out-one-force"
+      },
+      "show": "A walker of 55 kg pushes the ground back with 90 N. Wind holds the walker back with 60 N."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pair-or-balance",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "groups": {
+     "p": "force pair: A on B, B on A",
+     "b": "both on one thing, balanced",
+     "o": "neither of these"
+    },
+    "items": [
+     {
+      "t": "Your hand pushes a wall. The wall pushes your hand.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Earth pulls the Moon. The Moon pulls Earth.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A foot kicks a ball. The ball presses on the foot.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A swimmer pushes water back. The water pushes the swimmer forward.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A rocket pushes gas backward. The gas pushes the rocket forward.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A book presses down on a table. The table presses up on the book.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Earth pulls a falling apple. The apple pulls Earth.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A bug hits a windshield. The windshield hits the bug.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "One magnet pulls a second. The second pulls the first.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A tire pushes the road backward. The road pushes the tire forward.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A bat hits a baseball. The ball pushes back on the bat.",
+      "g": "p",
+      "e": {
+       "b": "pair-as-b",
+       "o": "pair-as-o"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "On a book: gravity from Earth, down, and the push of the table, up. It rests.",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "On a hanging lamp: gravity down and the pull of the cord up",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "On a crate at steady speed: a push of 50 N and friction of 50 N",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "On a parachutist who sinks steadily: gravity and the push of the air",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "On a floating log: gravity down and the push of the water up",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "On a rope in a tied contest: 400 N to the left, 400 N to the right",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "On a car at a steady 80 km/h: the forward push of the road and the drag of the air",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "On a picture on the wall: gravity and the pull of the nail",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "On an elevator at steady speed: the cable up and gravity down",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "On a cat asleep on a sofa: gravity and the push of the cushion",
+      "g": "b",
+      "e": {
+       "p": "pair-as-p",
+       "o": "pair-as-o"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "On a ball in the air just after a kick: gravity and a little drag",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "On a box that speeds up: a push of 60 N and friction of 40 N",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Earth pulls a book. The book presses on a table.",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A boy pushes a wall. A girl pushes a door.",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "On an apple in its first moment of fall: gravity, and hardly any push of the air",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "On a braking bus: friction from the road, and gravity",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Your foot pushes the floor. Earth pulls your foot down.",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A wind pushes a sail. The water holds the hull.",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "On a rocket at takeoff: the push of the gas, and gravity, which is smaller",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Two dogs pull two sleds.",
+      "g": "o",
+      "e": {
+       "p": "pair-as-p",
+       "b": "pair-as-b"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "push-apart",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a plastic cup half full of cool water"
+     },
+     {
+      "c": "a clear plastic cup half full of cool water"
+     },
+     {
+      "c": "a plastic mug half full of cool water"
+     },
+     {
+      "c": "an empty yogurt cup, filled halfway with cool water"
+     },
+     {
+      "c": "a plastic measuring cup half full of cool water"
+     }
+    ]
+   },
+   "materials": "a kitchen scale; {c}; a cloth",
+   "setup": "stand the cup on the scale and note the grams",
+   "ask": "guess: what will the scale show when you hold one finger in the water without touching the cup? | hold it in, still, and read the scale | the water pushes your finger up: which push is the partner? | the scale feels that partner: your finger pushes the water down | try two fingers, as deep as the first | usual result: one finger adds some grams, two add about twice as many",
+   "watch": [
+    {
+     "see": "you say the finger pushes nothing, as it touches no part of the scale",
+     "means": "the water passes the push on to the cup",
+     "next": "name both forces between finger and water"
+    },
+    {
+     "see": "the number jumps about",
+     "means": "the finger moved or touched the cup",
+     "next": "hold still, clear of the sides and bottom"
+    },
+    {
+     "see": "you name both pushes and say they are equal",
+     "means": "you use the third law as it is meant",
+     "next": "say which of the two the scale feels"
+    }
+   ],
+   "safety": "keep water off the scale and wipe up drips"
+  },
+  {
+   "id": "answer-the-puzzle",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A horse pulls a cart and the cart pulls back equally hard, so the two can never move.",
+      "e": "on the cart act the pull of the horse and friction; the horse’s hooves push the ground back, and the ground pushes the horse forward; if that is more than the cart’s pull, both speed up"
+     },
+     {
+      "x": "A truck hits a small car, so the truck’s force is larger.",
+      "e": "both forces are equal; the car has less mass and so the larger acceleration"
+     },
+     {
+      "x": "A rocket needs air to push against.",
+      "e": "it pushes its own gas backward, and the gas pushes the rocket; it works in empty space"
+     },
+     {
+      "x": "The table pushes a book up: that is the partner of Earth’s pull on the book.",
+      "e": "the partner of Earth’s pull is the book’s pull on Earth; the partner of the table’s push is the book’s push on the table"
+     },
+     {
+      "x": "First I push the wall, and then the wall pushes back.",
+      "e": "both start and end together; there is no push without the push back"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "draw the things apart from one another, with space between them | draw each force on the thing it acts on, and write who does it | which force was forgotten or put on the wrong thing? | compare: {e} | say it anew in two sentences",
+   "watch": [
+    {
+     "see": "you draw both forces of a pair on one thing",
+     "means": "then they seem to cancel",
+     "next": "one arrow per thing: who gets the push?"
+    },
+    {
+     "see": "you say the big one wins",
+     "means": "the forces are equal, the accelerations are not",
+     "next": "put in numbers: 600 N on 1,000 kg and on 10,000 kg"
+    },
+    {
+     "see": "your drawing answers the puzzle",
+     "means": "you keep the two bodies apart",
+     "next": "try it with a boat and an oar"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "both-ends-of-a-push",
+  "new place": "push-apart",
+  "find the error and counterexample": "answer-the-puzzle"
+ },
+ "left_out": {
+  "net force on one thing": "newtons-second-law-conceptual",
+  "drawing all forces": "free-body-diagrams-intro"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how hard does the second one push back?",
+  "num.i1.why": "the two forces of a pair are always equal: 900 N each, in opposite directions",
+  "num.i2": "how hard does the second one push back?",
+  "num.i2.why": "the two forces of a pair are always equal: 240 N each, in opposite directions",
+  "num.i3": "how hard does the second one push back?",
+  "num.i3.why": "the two forces of a pair are always equal: 2 N each, in opposite directions",
+  "num.i4": "how hard does the second one push back?",
+  "num.i4.why": "the two forces of a pair are always equal: 350 N each, in opposite directions",
+  "num.i5": "how large is the acceleration of the first skater?",
+  "num.i5.why": "100 N on the 50 kg skater: 100 / 50 = 2",
+  "num.i6": "how large is the acceleration of the first skater?",
+  "num.i6.why": "120 N on the 40 kg skater: 120 / 40 = 3",
+  "num.i7": "how large is the acceleration of the first skater?",
+  "num.i7.why": "90 N on the 45 kg skater: 90 / 45 = 2",
+  "num.i8": "how large is the acceleration of the first skater?",
+  "num.i8.why": "150 N on the 60 kg skater: 150 / 60 = 2.5",
+  "num.i9": "how large is the acceleration of B?",
+  "num.i9.why": "B gets 12 N too: 12 / 6 = 2",
+  "num.i10": "how large is the acceleration of B?",
+  "num.i10.why": "B gets 20 N too: 20 / 10 = 2",
+  "num.i11": "how large is the acceleration of B?",
+  "num.i11.why": "B gets 9 N too: 9 / 2 = 4.5",
+  "num.i12": "how large is the acceleration of B?",
+  "num.i12.why": "B gets 16 N too: 16 / 4 = 4",
+  "num.i13": "how hard does the bag pull Earth up?",
+  "num.i13.why": "gravity is a pair too: 3 × 10 = 30, and the bag pulls Earth up just as hard",
+  "num.i14": "how hard does the bag pull Earth up?",
+  "num.i14.why": "gravity is a pair too: 7 × 10 = 70, and the bag pulls Earth up just as hard",
+  "num.i15": "how hard does the bag pull Earth up?",
+  "num.i15.why": "gravity is a pair too: 12 × 10 = 120, and the bag pulls Earth up just as hard",
+  "num.i16": "how hard does the bag pull Earth up?",
+  "num.i16.why": "gravity is a pair too: 0.5 × 10 = 5, and the bag pulls Earth up just as hard",
+  "num.i17": "how hard does the barge pull the tug back?",
+  "num.i17.why": "force on the barge: 20,000 × 0.1 = 2,000; the barge pulls back just as hard",
+  "num.i18": "how hard does the barge pull the tug back?",
+  "num.i18.why": "force on the barge: 5,000 × 0.2 = 1,000; the barge pulls back just as hard",
+  "num.i19": "how hard does the barge pull the tug back?",
+  "num.i19.why": "force on the barge: 3,000 × 0.5 = 1,500; the barge pulls back just as hard",
+  "num.i20": "how hard does the barge pull the tug back?",
+  "num.i20.why": "force on the barge: 40,000 × 0.05 = 2,000; the barge pulls back just as hard",
+  "num.i21": "how large is the acceleration of the boat?",
+  "num.i21.why": "only one of the two forces acts on the boat: 100 / 200 = 0.5",
+  "num.i22": "how large is the acceleration of the boat?",
+  "num.i22.why": "only one of the two forces acts on the boat: 60 / 120 = 0.5",
+  "num.i23": "how large is the acceleration of the boat?",
+  "num.i23.why": "only one of the two forces acts on the boat: 150 / 50 = 3",
+  "num.i24": "how large is the acceleration of the boat?",
+  "num.i24.why": "only one of the two forces acts on the boat: 80 / 400 = 0.2",
+  "num.i25": "how large is the acceleration of the light one?",
+  "num.i25.why": "force on each: 6 × 2 = 12; light cart: 12 / 3 = 4",
+  "num.i26": "how large is the acceleration of the light one?",
+  "num.i26.why": "force on each: 10 × 1 = 10; light cart: 10 / 2 = 5",
+  "num.i27": "how large is the acceleration of the light one?",
+  "num.i27.why": "force on each: 8 × 3 = 24; light cart: 24 / 4 = 6",
+  "num.i28": "how large is the acceleration of the light one?",
+  "num.i28.why": "force on each: 12 × 0.5 = 6; light cart: 6 / 3 = 2",
+  "num.i29": "how large is the net force on the walker?",
+  "num.i29.why": "the ground pushes the walker forward with 80 N; net force: 80 − 30 = 50",
+  "num.i30": "how large is the net force on the walker?",
+  "num.i30.why": "the ground pushes the walker forward with 120 N; net force: 120 − 45 = 75",
+  "num.i31": "how large is the net force on the walker?",
+  "num.i31.why": "the ground pushes the walker forward with 65 N; net force: 65 − 25 = 40",
+  "num.i32": "how large is the net force on the walker?",
+  "num.i32.why": "the ground pushes the walker forward with 90 N; net force: 90 − 60 = 30",
+  "pair.p": "every item has its own reason",
+  "pair.r1": "two things, each pushing the other",
+  "pair.r2": "gravity works both ways, equally hard",
+  "pair.r3": "that is why a hard ball hurts the foot",
+  "pair.r4": "swimmer on water, water on swimmer",
+  "pair.r5": "no ground and no air is needed for this",
+  "pair.r6": "contact forces between the same two things",
+  "pair.r7": "equal pulls; Earth’s mass is so large that its motion cannot be noticed",
+  "pair.r8": "equal forces, very unlike masses",
+  "pair.r9": "it does not matter which one is stronger",
+  "pair.r10": "friction in both directions between the same two things",
+  "pair.r11": "both at the same moment",
+  "pair.b": "every item has its own reason",
+  "pair.r12": "both act on the book, so they can cancel",
+  "pair.r13": "two different things pull one lamp",
+  "pair.r14": "both on the crate; nothing is left over",
+  "pair.r15": "one body, two forces, no change of speed",
+  "pair.r16": "both act on the log",
+  "pair.r17": "both ends pull the same rope",
+  "pair.r18": "equal, opposite, on one car",
+  "pair.r19": "the picture gets both",
+  "pair.r20": "equal while the speed stays the same",
+  "pair.r21": "both on the cat, so they can cancel",
+  "pair.o": "every item has its own reason",
+  "pair.r22": "one body, but nothing makes them equal",
+  "pair.r23": "both on the box, but 20 N are left over",
+  "pair.r24": "three things take part, so these two are no pair",
+  "pair.r25": "four things, no link",
+  "pair.r26": "nothing balances it",
+  "pair.r27": "one points backward, one down; they cannot cancel",
+  "pair.r28": "floor and Earth’s pull: the second is not the floor’s answer to the first",
+  "pair.r29": "two pushers and one boat; whether they are equal is not told",
+  "pair.r30": "the rocket speeds up because they are not equal",
+  "pair.r31": "each pull has its own partner; these two do not belong together",
+  "pair": "which kind of couple are these two forces?"
+ }
+}

@@ -26,60 +26,93 @@ status: validated
 # Analytical Writing
 
 ## Core Idea
-Analytical writing goes beyond summarizing or describing a text, event, or phenomenon to explain how and why it works the way it does. The writer advances an interpretive claim — a thesis that is arguable rather than obvious — and supports it through close reading, pattern identification, and evidence-based reasoning. Analysis requires breaking a subject into its constituent parts, examining how those parts relate to one another, and drawing conclusions that would not be apparent from surface-level observation. The key intellectual move is the "so what?" step: not just noticing a feature but explaining its significance.
+A summary says what happens, while an analysis says how something is made and what that shows. Take “Ben set the table for four. He looked at the plates. Then he took one away.” A summary says that he lays four plates and takes one away. An analysis says that the plate speaks of somebody who is gone. Ask “So what?” to go further, and back your claim, since another careful reader might see it differently.
 
 ## How It's Best Learned
-Start with a single passage or artifact and practice generating multiple interpretive claims about it, then select the most interesting and supportable one. Use the "observe, infer, interpret" framework: describe what you see, explain what it suggests, then argue what it means. Reading strong analytical essays with an eye toward how the writer moves from observation to interpretation builds an intuitive sense of the genre.
+1. Take a text of two or three sentences.
+2. Write what you can lay a finger on: words, order, what is missing.
+3. Choose the detail that surprises you.
+4. Ask what it does and what it shows. Begin your answer with “Perhaps.”
+5. Test your answer on all the other words.
+6. Write a short quotation, then more words of your own.
+7. Write down what somebody else could read there.
+
+If you are stuck, change the detail, for example to three plates laid at once, and ask what is lost.
+
+You can do this alone, or compare readings with a partner.
 
 ## Common Misconceptions
-- Analysis is the same as summary; summary reports what a text says, while analysis argues what a text means or how it achieves its effects.
-- An analytical essay must cover everything about its subject; effective analysis is selective, focusing on the features that most illuminate the thesis.
+- “Analysis is retelling with better words.” Retelling says what happens; analysis says what it shows.
+- “I must mention everything.” Choose what helps the claim, and say what speaks against it.
+- “Everyone may read what they like into it.” A reading needs words from the text.
+- “Finding a device is enough.” After “the clock is named three times” comes “so what?”
+- “The text shows what the author felt.” We see the text; the author’s heart we do not see.
 
 ## Questions
 
 ```yaml
-- question: "A student writes the following as their thesis: 'This poem uses many water images.' Why does this fail as an analytical thesis?"
+- question: "“This poem uses many words about water.” Why is this not yet a claim for an analysis?"
   type: multiple-choice
   options:
-    - "It does not mention the poem's title or author"
-    - "It is a factual observation that any reader would immediately agree with — it makes no arguable interpretive claim about what the images mean or how they function"
-    - "A thesis must address the poem's historical context to be analytical"
-    - "Water imagery is too common a literary device to be worth analyzing"
+    - "the name of the poet is missing"
+    - "nobody would argue against it"
+    - "water is far too common in poems"
+    - "it should tell the poet’s life"
   answer: 1
-  explanation: "The test for an analytical thesis is: could a thoughtful reader of the same text reach a different interpretation? 'This poem uses water images' is an observation — everyone who read the poem would agree. There is nothing to argue. A genuine analytical thesis would claim something about what the images *do* or *mean*: 'The poem's water imagery systematically undermines the speaker's stated composure.' That's arguable, and it requires interpretive work to support."
+  explanation: "Everyone sees the water words. A claim says what they do in this poem."
 
-- question: "In an analytical essay, the ideal ratio of evidence to interpretation should:"
+- question: "How much do you quote, and how much do you write about it?"
   type: multiple-choice
   options:
-    - "Be roughly equal — the evidence and its explanation should receive the same amount of space"
-    - "Favor evidence — more textual quotation signals stronger, more rigorous support"
-    - "Favor interpretation — brief, targeted evidence followed by extended explanation of what it means"
-    - "Depend entirely on the length of the text being analyzed"
+    - "nine lines quoted, one of your own"
+    - "as much of the one as of the other"
+    - "a short quotation, more on it"
+    - "no quotation, only your own view"
   answer: 2
-  explanation: "The most common failure in student analytical writing is spending most words on evidence (quoting or describing) and very few words explaining what the evidence means. The ratio should run the other way: get to the evidence quickly, then spend most of your words on the 'so what?' — explaining why this evidence supports your interpretive claim, what it reveals, why the alternative interpretation is less convincing. Evidence without interpretation is not analysis; it is a list."
+  explanation: "The reader has the text. What they want from you is what the words show."
 
-- question: "A strong analytical essay should cover all significant features of the text or artifact being analyzed to ensure the argument is thorough and complete."
+- question: "An analysis has to deal with every feature of a text."
   type: true-false
   answer: false
-  explanation: "Effective analysis is intentionally selective. Attempting to cover everything in a text of any length produces an inventory of observations, not an argument. The discipline of analysis is choosing: which features most directly illuminate the thesis? Which evidence would actually shift a skeptic's view? The rest should be left out, even if interesting. Selectivity is not laziness — it is the analytical writer's most important judgment call."
+  explanation: "Choose the few that carry your claim. But do not hide one that speaks against it."
 
-- question: "The difference between summary and analysis is that summary reports what a text says, while analysis argues what a text means and how it achieves its effects."
+- question: "“Ben sets out four plates and takes one away” is a summary."
   type: true-false
   answer: true
-  explanation: "This distinction is the foundation of the entire topic. Expository writing and summary communicate information; analytical writing advances an interpretive argument. Summary answers 'what?'; analysis answers 'how?' and 'so what?' A student who summarizes a poem has reported its content; a student who analyzes it has made an arguable claim about its meaning, structure, or strategy and supported that claim through close reading."
+  explanation: "It retells what happens. “The plate shows that somebody is missing” would be an interpretation."
 
-- question: "What is the 'so what?' move in analytical writing, and why is it the step most student writers skip?"
+- question: "Text: “‘Lovely,’ said Aunt Rosa, and pushed the cake to the far end of the table.” Write an observation and then what it shows."
   type: short-answer
-  answer: "The 'so what?' move is the transition from noticing a feature of the text to explaining its significance — why it matters, what it accomplishes, what it reveals about the text's meaning or strategy. Students skip it because they mistake identification (naming the feature) for analysis. Pointing out that a poem repeats a word is observation; explaining that the repetition enacts the speaker's psychological obsession is analysis."
-  explanation: "The 'observe, infer, interpret' framework maps directly onto this: observation identifies the feature, inference explains the immediate effect ('this makes the reader feel X'), and interpretation draws the larger conclusion ('which suggests the text is doing Y'). Most student writing stops at observation or inference and never reaches interpretation. The 'so what?' question, asked after every piece of evidence, forces the writer to complete all three moves and prevents the writing from collapsing back into summary."
+  answer: "For example: Her word and her hand do not match. This shows that she does not like the cake and does not want to say so."
+  explanation: "The first sentence can be checked in the text. The second draws a meaning from it, and somebody could disagree."
 ```
 
 ## Explainer
 
-You know from expository writing how to explain a subject clearly and organize information so a reader can follow it. You know from essay organization how to structure a piece with a thesis, supporting points, and a conclusion. Analytical writing builds on both of these — but it changes the fundamental goal. Expository writing informs; analytical writing **interprets**. The question is no longer "what is this?" but "what does this mean, and how does it work?" The writer takes a position about significance, not just a position about facts.
+A friend says, “I’m fine,” and slams the door. You hear the words, and you also read the door. That is analysis.
 
-The hallmark of analytical writing is an **interpretive thesis** — a claim that is arguable rather than obvious. "This poem uses imagery" is not an analytical thesis; it's an observation that anyone who read the poem would agree with immediately. "The poem's domestic imagery systematically undermines the speaker's stated acceptance of loss" is an interpretive claim — it says something about what the imagery *does* and *means*, and a reader could reasonably disagree with it. The test for an analytical thesis is: could a thoughtful person who read the same text reach a different interpretation? If yes, you have a genuine claim. If no, you have a summary or a report.
+You can make three kinds of statement. A summary says what happens. An observation points at how the text is made. An interpretation says what this shows, and someone could argue with it.
 
-The central intellectual move is **close reading** — attending to specific, concrete features of a text or artifact and asking what they accomplish. This means noticing not just what is said but how: word choice, sentence structure, repetition, omission, contradiction, sequence, metaphor. For each feature you notice, the analytical move is to ask: why is it like this? what effect does it produce? how does it contribute to the whole? The transition from observation to interpretation sounds like this: "I notice X. X does Y to the reader. This suggests Z about the text's meaning or strategy." Skipping the middle step — naming the feature without explaining its function — produces a list of observations, not an analysis.
+Try it on this: “Mr. Finn put on his good jacket to fetch the mail. There was never any mail.”
 
-Analytical writing is also **selective** by design. You cannot analyze everything in a text of any length; an attempt to cover everything produces an inventory, not an argument. The discipline of analysis is choosing: which features most directly illuminate the thesis? Devote words to evidence that is genuinely probative — that would shift a skeptic's view of your claim — and leave other observations out. The most common failure in student analytical writing is spending a high ratio of words on evidence and a low ratio on explanation of what that evidence means. The ratio should run the other way: brief quotation or description, extended interpretation. Every piece of evidence should answer the question "so what?" before you move to the next one.
+Summary: He goes to the mailbox in a jacket.
+
+Observation 1: He puts on his “good” jacket for a short walk.
+
+Observation 2: We learn only afterward that there was “never any” mail.
+
+Now ask, “So what?” He dresses as if for a meeting that does not take place.
+
+Interpretation: Perhaps he goes not for letters but for a moment that feels like a visit.
+
+Test it. Does it fit all the words? Yes. “Never” fits, because he knows there is no mail and goes all the same.
+
+Another reading is that he is just a tidy man. The “good jacket” speaks for it. But then the second sentence would not be needed.
+
+When you write, give a short quotation and then more words of your own.
+
+Choose the few features that help your claim. You need not list everything, but do not hide a detail that does not fit.
+
+An interpretation is not a guess. It needs a reason from the words, and it must also fit the words that do not suit you. Another careful reader may still see it differently. That is why it is worth writing down. If two readings both have support, say which words speak for each.
+
+Whenever you notice something, ask “So what?” It is the key.

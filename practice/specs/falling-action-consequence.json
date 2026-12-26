@@ -1,0 +1,877 @@
+{
+ "topic": "falling-action-consequence",
+ "learner": "self",
+ "understand": {
+  "idea": "falling action is the part after the climax in which its consequences show",
+  "q": "the main question has been answered; now we see what that answer does to people and things",
+  "three": "it settles debts, shows prices and gifts of the decision, and ties loose threads",
+  "notnew": "it brings no new main conflict; a new small hindrance is possible",
+  "res": "the resolution is the state in which all comes to rest; falling action is the way there",
+  "length": "it can be one line or many chapters; it can be very moving although the suspense is over"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells consequence, new trouble and final state apart"
+  },
+  "thread": {
+   "claim": "transfer",
+   "does": "finds what a reader still needs to see after the climax"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes the way down from a climax"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "corrects a wrong map of a story"
+  }
+ },
+ "errors": {
+  "peak-as-c": {
+   "looks": "chose “consequence” where it does not fit",
+   "suggests": "it comes after the climax, so it seems to follow from it",
+   "next": "ask: does it follow from what was decided, or does it start something, or is all at rest?"
+  },
+  "peak-as-n": {
+   "looks": "chose “new conflict” where it does not fit",
+   "suggests": "something still goes wrong here",
+   "next": "is it a trouble that the climax has caused, and that is on its way out?"
+  },
+  "peak-as-r": {
+   "looks": "chose “final state” where it does not fit",
+   "suggests": "it sounds calm",
+   "next": "look for words such as each evening, now, ever since; or is something still moving?"
+  },
+  "thread-newplot": {
+   "looks": "wanted a new adventure",
+   "suggests": "after a peak one longs for the next peak",
+   "next": "look back at the story: which question of its own is still open?"
+  },
+  "thread-done": {
+   "looks": "wanted something that is already settled or was never a question",
+   "suggests": "it was mentioned, but nobody is waiting for it",
+   "next": "ask who has to live with the decision, and look there"
+  }
+ },
+ "jobs": {
+  "counterexample": "falling action that is moving, or that is one line long; both in the second game",
+  "find the error": "card the-wrong-map",
+  "new use": "card what-does-the-yes-cost"
+ },
+ "left_out": {
+  "finding the climax": "climax-turning-point-intro",
+  "the final state": "resolution-intro",
+  "the steps upward": "rising-action-intro"
+ },
+ "sources": [
+  "all stories are our own samples",
+  "https://www.gutenberg.org/ebooks/46 (Dickens, A Christmas Carol, opened: Scrooge’s day after the ghosts)"
+ ],
+ "lines": {
+  "peak": "The climax is over. What does this sentence do? Tap one. Then tap the check mark.",
+  "peak.w1": "The question comes out of the confession.",
+  "peak.w2": "The mud is what the broken dam has left.",
+  "peak.w3": "An ordinary worry shows what the great step means.",
+  "peak.w4": "It shows how the others take what happened.",
+  "peak.w5": "The haunting ebbs away because of the name.",
+  "peak.w6": "The sale leaves a clock and an old hurt behind.",
+  "peak.w7": "The body notices only now what he has done.",
+  "peak.w8": "Fear leaves slowly, finger by finger.",
+  "peak.w9": "The discovery brings the rest to light.",
+  "peak.w10": "The no has hurt somebody, and we see it.",
+  "peak.w11": "They have water, and the order shows what they have learned.",
+  "peak.w12": "A new enemy asks a new question.",
+  "peak.w13": "The bet starts a contest that nobody had thought of.",
+  "peak.w14": "The will makes them opponents again.",
+  "peak.w15": "Whose voice? That is a new riddle.",
+  "peak.w16": "The old fight is won and the next begins.",
+  "peak.w17": "Someone new takes up the attack.",
+  "peak.w18": "A second search opens.",
+  "peak.w19": "The next opponent moves in.",
+  "peak.w20": "Her claim throws open a whole new story.",
+  "peak.w21": "The next burden is not part of the first. If a friend is in danger, that is no secret to keep: tell a grown-up now.",
+  "peak.w22": "It was no island. All starts over.",
+  "peak.w23": "“Now” and “always” say how it stays.",
+  "peak.w24": "The people have found a new order.",
+  "peak.w25": "This is his life from now on.",
+  "peak.w26": "So it remains between them, halved and shared.",
+  "peak.w27": "The haunting is over for good.",
+  "peak.w28": "She has kept the dancing, in her own way.",
+  "peak.w29": "They have settled how to live with it.",
+  "peak.w30": "He has found a place that fits.",
+  "peak.w31": "“Ever since” marks the lasting state.",
+  "peak.w32": "It hangs, it rings, and that is that.",
+  "peak.w33": "A hard end is a final state too.",
+  "peak.c": "It shows a consequence of the climax.",
+  "peak.n": "It opens a new conflict.",
+  "peak.r": "It shows the final state, in which all has come to rest.",
+  "thread.i1": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i1.why": "The brother has paid for the lie. We wait for his face.",
+  "thread.i2": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i2.why": "Her deed has a price, and the village has to pay it.",
+  "thread.i3": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i3.why": "The friendship was at stake as well.",
+  "thread.i4": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i4.why": "She was robbed of her due. Will she get it now?",
+  "thread.i5": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i5.why": "Pardon is a gift, and gifts change people. Or they do not.",
+  "thread.i6": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i6.why": "The shout has opened something. We want to know if it closes again.",
+  "thread.i7": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i7.why": "Both have to live with this seat.",
+  "thread.i8": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i8.why": "They acted together. Do they also pay together?",
+  "thread.i9": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i9.why": "The case is closed. Between the two of them nothing is.",
+  "thread.i10": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i10.why": "A farewell needs its scene, or an empty place where it should have been.",
+  "thread.i11": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i11.why": "Her life hung on the voice. What does she reach for now?",
+  "thread.i12": "Which story shows that this is wrong? Tap one. Then tap the check mark.",
+  "thread.i12.why": "What victory is worth shows only at home.",
+  "thread.i13": "Which scene speaks against it? Tap one. Then tap the check mark.",
+  "thread.i13.why": "The outcome is decided, and still it is the hardest page.",
+  "thread.i14": "Which ending shows that one line can do? Tap one. Then tap the check mark.",
+  "thread.i14.why": "The second cup tells the whole consequence.",
+  "thread.i15": "What does this scene do? Tap one. Then tap the check mark.",
+  "thread.i15.why": "The giant had kept them off. Nobody had known.",
+  "thread.i16": "What are these scenes for? Tap one. Then tap the check mark.",
+  "thread.i16.why": "He has decided in the night. By day he must act on it.",
+  "thread.i17": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i17.why": "A hurt has been done. Now it is about repair.",
+  "thread.i18": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i18.why": "They have won, and the light has gone all the same.",
+  "thread.i19": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i19.why": "The box is what is left to him.",
+  "thread.i20": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i20.why": "Progress for all is a loss for one.",
+  "thread.i21": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i21.why": "The good deed has left a crack.",
+  "thread.i22": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i22.why": "Her choice meets other people’s opinions there.",
+  "thread.i23": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i23.why": "One has to see what “open” means to those who only knew it shut.",
+  "thread.i24": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i24.why": "A plate of soup has reached somebody with power.",
+  "thread.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "thread.i25.why": "Falling action comes after. Fear before the jump builds the tension up.",
+  "thread.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "thread.i26.why": "A resolution brings the story to rest. It opens nothing.",
+  "thread.i27": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i27.why": "He was right by accident. That will not let him sleep.",
+  "thread.i28": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i28.why": "A small gesture shows who stands with him.",
+  "thread.i29": "What does the reader most need to see next? Tap one. Then tap the check mark.",
+  "thread.i29.why": "The great decision becomes real in small, daily things.",
+  "thread.i30": "Which caller belongs in the falling action? Tap one. Then tap the check mark.",
+  "thread.i30.why": "Her courage is catching. That is a consequence."
+ },
+ "tasks": [
+  {
+   "id": "after-the-peak",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "peak",
+    "groups": {
+     "c": "it shows a consequence of the climax",
+     "n": "it opens a new conflict",
+     "r": "it shows the final state, in which all has come to rest"
+    },
+    "items": [
+     {
+      "t": "Climax: Ada admits the theft. Then: in the break Noor sits down next to her and asks, “Why?”",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Climax: the dam breaks. Then: they pull furniture out of the mud, chair by chair.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Climax: the king lays down his crown. Then: the tailor asks who will pay for the robe now.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Climax: Milo misses the last penalty. Then: in the changing room somebody hangs up his jersey for him.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Climax: the ghost learns its name. Then: one by one, the doors in the castle stop slamming.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Climax: the sisters sell the house. Then: they argue about who gets the clock, and neither wants it.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Climax: Kemal presses the red button. Then: the engines grow quiet, and his hands begin to shake.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Climax: the wolf lets the child go. Then: the mother counts the fingers on both hands, twice.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Climax: the spy is unmasked. Then: his landlady finds eleven passports in the flour.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Climax: Lea says no to the ballet school. Then: her aunt puts the shoes back into the box without a word.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Climax: they find the well. Then: the camels drink first, and only then the captain.",
+      "g": "c",
+      "e": {
+       "n": "peak-as-n",
+       "r": "peak-as-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Climax: the pirates are beaten. Then: on the horizon a second fleet appears, twice as large.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Climax: Tess wins the race. Then: an unknown man bets her that she cannot do it backward.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Climax: the brothers forgive each other. Then: a will turns up in which only one of them is named.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Climax: the robot is saved. Then: that night it hears a voice telling it to open the gate.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Climax: the village keeps its school. Then: the new teacher forbids the children their own language.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Climax: the curse is lifted. Then: the witch’s daughter swears that she will do it better.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Climax: Omar finds the treasure. Then: the map has a second side, with a second cross.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Climax: the baker gets his shop back. Then: a chain of bakeries opens right across the street.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Climax: the whale is free. Then: a girl on the pier claims that it swallowed her father.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Climax: Jin has told his parents. Then: his best friend asks him to keep a far worse secret.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Climax: they are on dry land. Then: the island begins to move.",
+      "g": "n",
+      "e": {
+       "c": "peak-as-c",
+       "r": "peak-as-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Climax: Ada admits the theft. Then: the two of them share one box of pencils now, and it is always a mess.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Climax: the dam breaks. Then: the new village lies higher up, and nobody there builds by the water.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Climax: the king lays down his crown. Then: he grows beans, bad ones, and gives them to everybody.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Climax: the sisters sell the house. Then: each has half of a photo of it on her wall.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Climax: the ghost learns its name. Then: it is a castle like any other, only a bit too quiet.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Climax: Lea says no to the ballet school. Then: on Sundays she dances in the kitchen, for nobody.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Climax: the letter was a forgery. Then: the two old friends play cards again and never mention it.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Climax: the giant shrinks. Then: he lives in the clock tower and is on time for the first time in his life.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Climax: the train is stopped in time. Then: ever since, the guard has waved to each driver by name.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Climax: the bell is found. Then: it rings a little off pitch, and the village will have no other.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Climax: she forgives nobody. Then: the house has one chair, and she sits on it, facing the sea.",
+      "g": "r",
+      "e": {
+       "c": "peak-as-c",
+       "n": "peak-as-n"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-we-still-need",
+   "can": "thread",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "thread",
+    "items": [
+     {
+      "id": "i1",
+      "show": "For years Ivo has let his brother take the blame for the fire. At the climax he tells the whole family.",
+      "a": "how the brother takes it",
+      "no": {
+       "a second fire that burns down the barn and the mill as well": "thread-newplot",
+       "what the barn was made of": "thread-done"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "At the climax the girl gives the dragon’s egg back. The dragon flies off. Her village had planned to sell the egg and buy grain.",
+      "a": "how the village gets through the winter",
+      "no": {
+       "a fight with another dragon": "thread-newplot",
+       "which color the egg had been": "thread-done"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two friends run against each other for class president. One wins by a single vote.",
+      "a": "what the two say to each other",
+      "no": {
+       "an election in the next town, with far more votes": "thread-newplot",
+       "how the votes were counted": "thread-done"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The magician admits that his famous trick was his assistant’s idea.",
+      "a": "what becomes of the assistant",
+      "no": {
+       "a rival who comes to town with a better trick": "thread-newplot",
+       "which hat he wore that night": "thread-done"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The queen has pardoned the poacher at the gallows.",
+      "a": "how the poacher uses the life he was given",
+      "no": {
+       "a war with the king next door, who has always been jealous": "thread-newplot",
+       "how high the gallows were": "thread-done"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A boy who never speaks shouts “Stop!” and the truck brakes.",
+      "a": "whether he goes on speaking, and to whom",
+      "no": {
+       "a chase with the same truck through half the country": "thread-newplot",
+       "what the truck had loaded": "thread-done"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An astronaut gives her seat in the capsule to a colleague and stays behind on the station.",
+      "a": "how she lives up there now",
+      "no": {
+       "a meteor that races toward the station and hits it": "thread-newplot",
+       "how many seats the capsule had": "thread-done"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The class has saved the old tree by chaining itself to it. Three of them are to be suspended for it.",
+      "a": "if the others stand by them",
+      "no": {
+       "a new fight for a tree in another park": "thread-newplot",
+       "how old the tree is": "thread-done"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The detective knows who did it: her own teacher. She says it aloud.",
+      "a": "how she faces him one last time",
+      "no": {
+       "a fresh murder across town": "thread-newplot",
+       "how many clues there were": "thread-done"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Grandfather has decided to sell the boat on which he taught all of them to swim.",
+      "a": "the last trip, or that there is none",
+      "no": {
+       "a storm on the way to the buyer, with thunder and high waves": "thread-newplot",
+       "what kind of motor it has": "thread-done"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A singer loses her voice for good in the middle of the great concert.",
+      "a": "how she spends the first silent weeks",
+      "no": {
+       "a new singer who steals her songs": "thread-newplot",
+       "which song it was": "thread-done"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The hero has won. The rest is boring, so the story should stop at once.”",
+      "a": "the winner comes home, and nobody asks",
+      "no": {
+       "the winner meets an enemy who is even stronger": "thread-newplot",
+       "the winner has a red cloak": "thread-done"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“In falling action nothing moving can happen, since the tension drops.”",
+      "a": "After the battle he reads out the names",
+      "no": {
+       "After the battle a second army attacks from the hills": "thread-newplot",
+       "After the battle it is evening": "thread-done"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Falling action has to be long, or the reader feels cheated.”",
+      "a": "“He put two cups on the table again.”",
+      "no": {
+       "“And then a letter from the pirates arrived.”": "thread-newplot",
+       "“It was all in the third week of May.”": "thread-done"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A town has sent the giant away because he was too loud. That night the wolves come close, as they never did before.",
+      "a": "It shows what the decision has cost",
+      "no": {
+       "It opens a second story about wolves": "thread-newplot",
+       "It explains why he was loud": "thread-done"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A Christmas Carol: the last ghost has gone, and Scrooge wants to be another man. Dickens then shows him walking through the streets, and going to his nephew’s house.",
+      "a": "They let us see whether he means it",
+      "no": {
+       "They prepare a fourth ghost": "thread-newplot",
+       "They repeat what the ghosts have said": "thread-done"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Hanna has read her sister’s diary and told a secret from it. At the climax the sister finds out.",
+      "a": "how Hanna tries to make it good",
+      "no": {
+       "a second diary, written in a secret code": "thread-newplot",
+       "on which shelf the diary lay": "thread-done"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An old couple win the court case against the builders. Their house stays, between two towers.",
+      "a": "what living there is like now",
+      "no": {
+       "another case, this time against the whole city": "thread-newplot",
+       "who the judge’s father was": "thread-done"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The bird that he has nursed all winter flies off and does not turn around.",
+      "a": "what he does with the empty box",
+      "no": {
+       "a hawk that hunts the bird": "thread-newplot",
+       "how much the bird weighed": "thread-done"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The village has voted: the bridge will be built, against the will of the ferryman.",
+      "a": "the ferryman’s last day at the rope",
+      "no": {
+       "a second vote, this time on a tunnel": "thread-newplot",
+       "the exact number of hands raised": "thread-done"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A robot has learned to lie, to protect a child. The danger is past.",
+      "a": "whether the child can still trust it",
+      "no": {
+       "a robot army that is marching on the town": "thread-newplot",
+       "how the danger began": "thread-done"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "At the climax the runner stops and helps up the one who has fallen. Both come in last.",
+      "a": "who comes to meet her",
+      "no": {
+       "a race on the following day": "thread-newplot",
+       "the length of the track": "thread-done"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The gate that has kept the two peoples apart for a hundred years is open.",
+      "a": "who is the first to walk through",
+      "no": {
+       "a dragon that waits behind the next gate": "thread-newplot",
+       "who made the hinges": "thread-done"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The cook has served the emperor the soup of the poor, and he has eaten it all.",
+      "a": "what changes in the palace now",
+      "no": {
+       "a rival cook with a plan and some poison": "thread-newplot",
+       "how long the soup had boiled": "thread-done"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A map of a story says: “Climax: Zoe jumps. Falling action: Zoe stands on the edge and is afraid.”",
+      "a": "the second belongs before the jump",
+      "no": {
+       "she ought to jump a second time": "thread-newplot",
+       "it does not say how high it was": "thread-done"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A map of a story says: “Climax: the sisters make up. Falling action: they set the table together. Resolution: a comet races toward the Earth.”",
+      "a": "the comet starts a new story",
+      "no": {
+       "the comet should come still nearer": "thread-newplot",
+       "the table needs a cloth": "thread-done"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A liar has been believed one last time, and because of it the ship was saved.",
+      "a": "how he bears the thanks",
+      "no": {
+       "another ship in distress": "thread-newplot",
+       "what his first lie had been": "thread-done"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "At the climax Paul breaks the old vase, on purpose, before all the guests.",
+      "a": "who bends down to pick up the pieces",
+      "no": {
+       "a hunt for a second vase, just like it": "thread-newplot",
+       "which flowers had been in it": "thread-done"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The computer that ran the whole city has been switched off. It is quiet.",
+      "a": "how people cross the street the next morning",
+      "no": {
+       "a second computer that wakes up below the city": "thread-newplot",
+       "how large the switch was": "thread-done"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "She has told the truth and lost her job by it. In the evening the phone rings.",
+      "a": "a colleague who will speak up as well",
+      "no": {
+       "a stranger who has found an old treasure map": "thread-newplot",
+       "somebody who has dialed a wrong number": "thread-done"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-wrong-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1 Vera hides that she cannot swim. 2 She is put in the boat race. 3 The boat tips over. 4 “I cannot swim!” she shouts, for the first time in her life. 5 Her team pulls her out. 6 They are last. 7 The trainer asks since when. 8 On Tuesdays she now stands in the shallow end, among the six-year-olds, and learns.",
+      "m": "climax 3, falling action 4 and 5, resolution 6",
+      "k": "climax 4: her secret is out; falling action 5 to 7; resolution 8"
+     },
+     {
+      "s": "1 The clockmaker has sworn never to repair a clock for the mayor. 2 The mayor offers gold. 3 He offers more. 4 The mayor’s little daughter brings the clock herself, in both arms. 5 He takes it. 6 He works all night. 7 The mayor comes to pay, and he takes nothing. 8 The two still do not greet each other, but the clock is right.",
+      "m": "climax 8, falling action 7, resolution: there is none",
+      "k": "climax 5: the oath is broken; falling action 6 and 7; resolution 8, for something lasting is told"
+     },
+     {
+      "s": "1 Two villages quarrel about a pear tree on the border. 2 They build a fence around it. 3 A storm splits the tree. 4 One half falls to each side. 5 Nobody speaks. 6 An old woman begins to laugh, and then they all do. 7 They saw the wood together. 8 On the spot stands a bench now, half on this side and half on that.",
+      "m": "climax 6, falling action 2 to 5, resolution 1",
+      "k": "climax 3 with 4, or 6 for those who ask whether they make peace; falling action what follows; resolution 8"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story in eight steps: {s} | somebody has drawn this map: {m}",
+   "ask": "write the main question of the story: Will ...? | at which step is it answered? that is the climax | which steps show what comes of it? | which step shows how it stays? | write your map and say in one sentence what is wrong with the other | compare: {k}",
+   "watch": [
+    {
+     "see": "you took the loudest step for the climax",
+     "means": "loud things often only lead up to it",
+     "next": "ask after which step the answer can no longer be the other one"
+    },
+    {
+     "see": "you have another climax than the comparison, with a good question",
+     "means": "some stories allow two readings",
+     "next": "write down your question; it has to fit all eight steps"
+    },
+    {
+     "see": "you left out a step",
+     "means": "each belongs somewhere",
+     "next": "ask what would be missing without it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-does-the-yes-cost",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Yes,” says the lighthouse keeper, and gives the lamp to the city.",
+      "w": "the ships, his dog, the evening"
+     },
+     {
+      "c": "“I was the one who wrote the letters,” says Emre.",
+      "w": "the one who got them, the box they are in, the next morning"
+     },
+     {
+      "c": "The girl cuts the rope, and the balloon rises without her.",
+      "w": "those in the balloon, her hands, the way home"
+     },
+     {
+      "c": "“Then I will stay,” says the prince, and he takes off his boots.",
+      "w": "the horse, his father, the first winter"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the climax: {c}",
+   "ask": "who or what has to live with this? for a start: {w} | write three short scenes after the climax, two or three sentences each | one shows a price, one a gift, one ties a thread from before | begin nothing new: no fresh enemy, no second secret | add a last line in which all has come to rest | mark the scene that moved you most",
+   "watch": [
+    {
+     "see": "a new danger turns up",
+     "means": "then you are on the way up again",
+     "next": "keep it for another story"
+    },
+    {
+     "see": "everybody is happy at once",
+     "means": "then the decision cost nothing",
+     "next": "let one person need more time"
+    },
+    {
+     "see": "one tiny thing, a boot or a cup, tells it all",
+     "means": "that is strong",
+     "next": "cut the sentence that explains it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -1,0 +1,966 @@
+{
+ "topic": "archimedes-principle-conceptual",
+ "learner": "self",
+ "understand": {
+  "law": "the push of a liquid or gas on a thing equals the weight of the liquid or gas that the thing pushes aside",
+  "why": "the pressure is higher at the bottom of the thing than at its top",
+  "float": "a floating thing pushes aside just its own weight of water; it sinks in until that is reached",
+  "under": "fully under water the push depends on the volume only, not on depth, weight or stuff",
+  "rule": "1 liter of water has 1 kg and weighs about 10 newtons"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "works out the push of the water, the load or how deep a box floats"
+  },
+  "prop": {
+   "claim": "produce",
+   "does": "uses that load and depth grow together"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells what changes the push of the water"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "predicts how deep a box sits and measures it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim about floating with one case"
+  }
+ },
+ "errors": {
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is turned round: this question multiplies",
+   "next": "would a larger number of the one make the answer larger? then multiply"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers",
+   "suggests": "different units cannot be added",
+   "next": "write the rule with its units first"
+  },
+  "forgets-g": {
+   "looks": "leaves out the strength of gravity",
+   "suggests": "kilograms are not newtons yet",
+   "next": "multiply the kilograms by g first"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it as it was",
+   "suggests": "one of the numbers has changed",
+   "next": "which side of the rule does it stand on?"
+  },
+  "adds-opposite-forces": {
+   "looks": "adds forces that point against each other",
+   "suggests": "opposite forces take from each other",
+   "next": "draw the arrows: do they point the same way?"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the result of the first step",
+   "suggests": "one more step was needed",
+   "next": "read the question again after each step"
+  },
+  "halves-it": {
+   "looks": "gives half of it",
+   "suggests": "a factor of two has slipped in",
+   "next": "is anything shared by two here?"
+  },
+  "mixes-kg-and-newtons": {
+   "looks": "mixes kilograms and newtons",
+   "suggests": "1 liter: 1 kg, or 10 newtons",
+   "next": "keep to one of the two units"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts the numbers",
+   "suggests": "the difference answers another question",
+   "next": "write the rule with its units first"
+  },
+  "slips-a-place": {
+   "looks": "is a factor of ten off, or more",
+   "suggests": "a zero or a decimal point has slipped",
+   "next": "change the units first, one at a time"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is turned round: this question divides",
+   "next": "say the rule in words, then see which number is shared out"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "the two parts have been swapped",
+   "next": "say which part is asked for"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "a step is still missing",
+   "next": "read the unit that is asked for"
+  },
+  "lets-depth-count": {
+   "looks": "lets the push change with depth",
+   "suggests": "pressure grows at the top and at the bottom equally",
+   "next": "how much water is pushed aside? the same"
+  },
+  "forgets-its-own-mass": {
+   "looks": "leaves out the raft itself",
+   "suggests": "the water must carry raft and load",
+   "next": "take the mass of the raft away"
+  },
+  "uses-water-numbers": {
+   "looks": "uses 10 newtons as for a liter of water",
+   "suggests": "here air is pushed aside, by the cubic meter",
+   "next": "which fluid is pushed aside?"
+  },
+  "bu-as-u": {
+   "looks": "puts it under “it grows”",
+   "suggests": "something is added or gets deeper",
+   "next": "is more fluid pushed aside, or a heavier fluid?"
+  },
+  "bu-as-s": {
+   "looks": "puts it under “it stays the same”",
+   "suggests": "nothing seems to happen to the thing",
+   "next": "compare the fluid pushed aside before and after"
+  },
+  "bu-as-d": {
+   "looks": "puts it under “it shrinks”",
+   "suggests": "something is taken away or rises",
+   "next": "is less fluid pushed aside, or a lighter fluid?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "water-pushed-aside",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "20 N",
+      "no": {
+       "0.2 N": "divides-instead",
+       "12 N": "adds-instead"
+      },
+      "show": "A stone of 2 liters lies fully under water (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i2",
+      "a": "3 N",
+      "no": {
+       "0.03 N": "divides-instead",
+       "0.3 N": "forgets-g"
+      },
+      "show": "A stone of 0.3 liters lies fully under water (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i3",
+      "a": "50 N",
+      "no": {
+       "15 N": "adds-instead",
+       "0.5 N": "divides-instead"
+      },
+      "show": "A stone of 5 liters lies fully under water (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i4",
+      "a": "15 N",
+      "no": {
+       "11.5 N": "adds-instead",
+       "0.15 N": "divides-instead"
+      },
+      "show": "A stone of 1.5 liters lies fully under water (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i5",
+      "a": "16 N",
+      "no": {
+       "26 N": "thinks-nothing-changes",
+       "36 N": "adds-opposite-forces"
+      },
+      "show": "A stone weighs 26 N in air. It has 1 liter (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i6",
+      "a": "30 N",
+      "no": {
+       "20 N": "stops-one-step-early",
+       "15 N": "halves-it"
+      },
+      "show": "A stone weighs 50 N in air. It has 2 liters (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i7",
+      "a": "8 N",
+      "no": {
+       "12 N": "thinks-nothing-changes",
+       "16 N": "adds-opposite-forces"
+      },
+      "show": "A stone weighs 12 N in air. It has 0.4 liters (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i8",
+      "a": "50 N",
+      "no": {
+       "80 N": "thinks-nothing-changes",
+       "30 N": "stops-one-step-early"
+      },
+      "show": "A stone weighs 80 N in air. It has 3 liters (1 liter of water weighs 10 N)."
+     },
+     {
+      "id": "i9",
+      "a": "200 liters",
+      "no": {
+       "2,000 liters": "mixes-kg-and-newtons",
+       "20 liters": "divides-instead"
+      },
+      "show": "A boat with its load has 200 kg. It floats at rest (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i10",
+      "a": "45 liters",
+      "no": {
+       "450 liters": "mixes-kg-and-newtons",
+       "4.5 liters": "divides-instead"
+      },
+      "show": "A boat with its load has 45 kg. It floats at rest (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i11",
+      "a": "900 liters",
+      "no": {
+       "9,000 liters": "mixes-kg-and-newtons",
+       "90 liters": "divides-instead"
+      },
+      "show": "A boat with its load has 900 kg. It floats at rest (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i12",
+      "a": "80 liters",
+      "no": {
+       "800 liters": "mixes-kg-and-newtons",
+       "8 liters": "divides-instead"
+      },
+      "show": "A boat with its load has 80 kg. It floats at rest (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i13",
+      "a": "3 cm",
+      "no": {
+       "200 cm": "subtracts-instead",
+       "30 cm": "slips-a-place"
+      },
+      "show": "A square box of 300 g floats upright. Its base is 100 cm² (1 cm³ of water has 1 g)."
+     },
+     {
+      "id": "i14",
+      "a": "3 cm",
+      "no": {
+       "4,800 cm": "multiplies-instead",
+       "80 cm": "subtracts-instead"
+      },
+      "show": "A square box of 120 g floats upright. Its base is 40 cm² (1 cm³ of water has 1 g)."
+     },
+     {
+      "id": "i15",
+      "a": "2.5 cm",
+      "no": {
+       "300 cm": "subtracts-instead",
+       "1.25 cm": "halves-it"
+      },
+      "show": "A square box of 500 g floats upright. Its base is 200 cm² (1 cm³ of water has 1 g)."
+     },
+     {
+      "id": "i16",
+      "a": "1.5 cm",
+      "no": {
+       "15 cm": "slips-a-place",
+       "30 cm": "subtracts-instead"
+      },
+      "show": "A square box of 90 g floats upright. Its base is 60 cm² (1 cm³ of water has 1 g)."
+     },
+     {
+      "id": "i17",
+      "a": "0.5 N",
+      "no": {
+       "3.5 N": "gives-the-other-part",
+       "7.5 N": "adds-instead"
+      },
+      "show": "A key weighs 4 N in air and 3.5 N under water."
+     },
+     {
+      "id": "i18",
+      "a": "0.1 N",
+      "no": {
+       "0.9 N": "repeats-a-number",
+       "1.7 N": "adds-instead"
+      },
+      "show": "A key weighs 0.9 N in air and 0.8 N under water."
+     },
+     {
+      "id": "i19",
+      "a": "2 N",
+      "no": {
+       "4 N": "gives-the-other-part",
+       "6 N": "repeats-a-number"
+      },
+      "show": "A key weighs 6 N in air and 4 N under water."
+     },
+     {
+      "id": "i20",
+      "a": "0.3 N",
+      "no": {
+       "2.2 N": "gives-the-other-part",
+       "2.5 N": "repeats-a-number"
+      },
+      "show": "A key weighs 2.5 N in air and 2.2 N under water."
+     },
+     {
+      "id": "i21",
+      "a": "15 N",
+      "no": {
+       "5 N": "lets-depth-count",
+       "45 N": "lets-depth-count"
+      },
+      "show": "A closed can is fully under water, 1 m deep. The water pushes it up with 15 N. It is moved to 3 m."
+     },
+     {
+      "id": "i22",
+      "a": "40 N",
+      "no": {
+       "42 N": "adds-instead",
+       "20 N": "lets-depth-count"
+      },
+      "show": "A closed can is fully under water, 1 m deep. The water pushes it up with 40 N. It is moved to 2 m."
+     },
+     {
+      "id": "i23",
+      "a": "6 N",
+      "no": {
+       "30 N": "lets-depth-count",
+       "1.2 N": "lets-depth-count"
+      },
+      "show": "A closed can is fully under water, 1 m deep. The water pushes it up with 6 N. It is moved to 5 m."
+     },
+     {
+      "id": "i24",
+      "a": "25 N",
+      "no": {
+       "6.25 N": "lets-depth-count",
+       "29 N": "adds-instead"
+      },
+      "show": "A closed can is fully under water, 1 m deep. The water pushes it up with 25 N. It is moved to 4 m."
+     },
+     {
+      "id": "i25",
+      "a": "240 kg",
+      "no": {
+       "300 kg": "forgets-its-own-mass",
+       "360 kg": "adds-instead"
+      },
+      "show": "A raft can push aside 300 liters before it goes under. It has 60 kg itself (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i26",
+      "a": "75 kg",
+      "no": {
+       "165 kg": "adds-instead",
+       "120 kg": "forgets-its-own-mass"
+      },
+      "show": "A raft can push aside 120 liters before it goes under. It has 45 kg itself (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i27",
+      "a": "65 kg",
+      "no": {
+       "32.5 kg": "halves-it",
+       "15 kg": "gives-the-other-part"
+      },
+      "show": "A raft can push aside 80 liters before it goes under. It has 15 kg itself (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i28",
+      "a": "380 kg",
+      "no": {
+       "500 kg": "forgets-its-own-mass",
+       "120 kg": "gives-the-other-part"
+      },
+      "show": "A raft can push aside 500 liters before it goes under. It has 120 kg itself (1 liter of water has 1 kg)."
+     },
+     {
+      "id": "i29",
+      "a": "360 N",
+      "no": {
+       "2.5 N": "divides-instead",
+       "30 N": "repeats-a-number"
+      },
+      "show": "A balloon pushes aside 30 m³ of air. One cubic meter of air weighs about 12 N."
+     },
+     {
+      "id": "i30",
+      "a": "6,000 N",
+      "no": {
+       "512 N": "adds-instead",
+       "5,000 N": "uses-water-numbers"
+      },
+      "show": "A balloon pushes aside 500 m³ of air. One cubic meter of air weighs about 12 N."
+     },
+     {
+      "id": "i31",
+      "a": "48 N",
+      "no": {
+       "0.33 N": "divides-instead",
+       "4 N": "repeats-a-number"
+      },
+      "show": "A balloon pushes aside 4 m³ of air. One cubic meter of air weighs about 12 N."
+     },
+     {
+      "id": "i32",
+      "a": "1,200 N",
+      "no": {
+       "8.33 N": "divides-instead",
+       "100 N": "repeats-a-number"
+      },
+      "show": "A balloon pushes aside 100 m³ of air. One cubic meter of air weighs about 12 N."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-deep-it-sits",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct"
+    ]
+   }
+  },
+  {
+   "id": "more-push-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bu",
+    "groups": {
+     "u": "it grows",
+     "s": "it stays the same",
+     "d": "it shrinks"
+    },
+    "items": [
+     {
+      "t": "A ball is pressed halfway under water, then all the way under.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A ferry takes on cars.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A closed bottle, fully under water, is swapped for a larger closed one.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A stone held in the air is let down into a pond.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A diver’s vest is blown up under water.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A block that sank in fresh water is moved into very salty water, still at the bottom.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Rain fills an open boat that still floats.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A bather walks from knee-deep into waist-deep water.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Clay that lay as a lump on the bottom is made into a bowl that floats.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A person climbs onto a floating board.",
+      "g": "u",
+      "e": {
+       "s": "bu-as-s",
+       "d": "bu-as-d"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A closed steel box, all under water, sinks from 2 m to 5 m.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A log floats from a deep lake into a shallow bay.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A sunk brick is turned onto its other side.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A floating toy boat is painted red; the paint weighs nothing for this sum.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A sealed hollow ball under water is swapped for a solid one of the same size.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A floating cup drifts from the middle to the edge of the tub.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A ship goes from the river into the sea, load unchanged.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "More water is poured into the tub around a sunk stone.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two coins on a raft are laid on top of each other instead of side by side.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A stone lies on the bottom for a week.",
+      "g": "s",
+      "e": {
+       "u": "bu-as-u",
+       "d": "bu-as-d"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A stone is lifted out of a pond, half out by now.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A barge unloads gravel.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A soft balloon, fully under water, loses some air.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A swimmer climbs out up a ladder.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A piece breaks off an iceberg, which floats on.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A submarine at the surface blows water out of its tanks and rises.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A soaked log dries on the shore and is put back, floating.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A floating bowl is bailed out.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A sunk block is moved from salt water into fresh water, still at the bottom.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The last passengers step off a floating pier.",
+      "g": "d",
+      "e": {
+       "u": "bu-as-u",
+       "s": "bu-as-s"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-the-box",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "50 g",
+      "q": "how deep would it be with 100 g?"
+     },
+     {
+      "m": "100 g",
+      "q": "what if the box had twice the base?"
+     },
+     {
+      "m": "150 g",
+      "q": "at what load does water come over the rim?"
+     },
+     {
+      "m": "200 g",
+      "q": "how much more would salt water carry?"
+     },
+     {
+      "m": "100 g, all in one corner",
+      "q": "does the mean depth change when the box leans?"
+     }
+    ]
+   },
+   "materials": "a light plastic box with straight walls, about 10 cm by 10 cm; a tub with cold water; a ruler; a pen that writes on plastic or tape; coins, or water measured by the milliliter (1 ml = 1 g)",
+   "setup": "measure the inside of the bottom: length × width in square centimeters | float the empty box and mark the water line on its side | the load: {m}",
+   "ask": "predict: how much deeper? grams / square centimeters of the base; 100 g on 100 cm² is 1 cm | load the box slowly, mark the new line, measure | compare with the prediction | how much water has the load pushed aside? as many grams as you put in | {q}",
+   "watch": [
+    {
+     "see": "your prediction is a little off",
+     "means": "the walls lean or are thick, and the box tips",
+     "next": "measure at all four sides and take the mean"
+    },
+    {
+     "see": "you say the box floats because it is light",
+     "means": "a heavy ship floats too",
+     "next": "ask how much water it can push aside"
+    },
+    {
+     "see": "grams of load and grams of water agree",
+     "means": "that is the law of floating",
+     "next": "what would happen with the same load in a box of half the base?"
+    }
+   ],
+   "safety": "cold water, about 10 cm deep, on a table or in a sink; empty the tub right after; wipe up spills; a small child is never left alone near water; coins are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "mend-the-floating-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Heavy things sink, light things float.",
+      "e": "a log of 200 kg floats, a grain of sand sinks; the water that can be pushed aside decides"
+     },
+     {
+      "x": "The deeper it sinks, the harder the water pushes it up.",
+      "e": "fully under water, 2 liters are pushed up with 2 × 10 = 20 N at 1 m and at 10 m"
+     },
+     {
+      "x": "A floating thing has no weight.",
+      "e": "its weight is all there; the water carries it: 50 N down, 50 N up"
+     },
+     {
+      "x": "Under water a solid iron ball is pushed up harder than a wooden one of the same size.",
+      "e": "the same volume, the same push; the iron ball weighs more, so it sinks"
+     },
+     {
+      "x": "There must be a lot of water under a ship to carry it.",
+      "e": "depth does not matter as long as it does not touch the bottom; it must push aside its own weight"
+     }
+    ]
+   },
+   "materials": "paper and pencil; 1 liter of water weighs 10 N",
+   "setup": "somebody says: “{x}”",
+   "ask": "which word or number is wrong? | give one case with numbers that breaks the claim | compare: {e} | write it anew so that it always holds | draw the thing with two arrows: weight, push of the water",
+   "watch": [
+    {
+     "see": "you use only the word light or heavy",
+     "means": "two forces must be compared",
+     "next": "ask how many liters are pushed aside"
+    },
+    {
+     "see": "you think the push depends on the stuff",
+     "means": "the water does not know what is inside",
+     "next": "compare two boxes of one size, empty and full"
+    },
+    {
+     "see": "you use the water pushed aside",
+     "means": "this decides every case",
+     "next": "explain a submarine in two sentences"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "water-pushed-aside, how-deep-it-sits",
+  "new place": "mark-the-box",
+  "find the error and counterexample": "mend-the-floating-claim"
+ },
+ "left_out": {
+  "float or sink by comparing numbers": "floating-and-sinking",
+  "packed tightly or loosely": "density-intro",
+  "how-deep-it-sits": "bare x and y; the about text says: x is the mass of a loaded box in hundreds of grams, y how deep it sits, in millimeters; the walls are straight"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+  "https://homeofbob.com/science/concepts/physicalLife/physicalScienceConceptsAll.html"
+ ],
+ "lines": {
+  "num.i1": "how hard does the water push it up?",
+  "num.i1.why": "it pushes aside 2 liters: 2 × 10 = 20",
+  "num.i2": "how hard does the water push it up?",
+  "num.i2.why": "it pushes aside 0.3 liters: 0.3 × 10 = 3",
+  "num.i3": "how hard does the water push it up?",
+  "num.i3.why": "it pushes aside 5 liters: 5 × 10 = 50",
+  "num.i4": "how hard does the water push it up?",
+  "num.i4.why": "it pushes aside 1.5 liters: 1.5 × 10 = 15",
+  "num.i5": "how much does it seem to weigh under water?",
+  "num.i5.why": "push of the water: 1 × 10 = 10; 26 − 10 = 16",
+  "num.i6": "how much does it seem to weigh under water?",
+  "num.i6.why": "push of the water: 2 × 10 = 20; 50 − 20 = 30",
+  "num.i7": "how much does it seem to weigh under water?",
+  "num.i7.why": "push of the water: 0.4 × 10 = 4; 12 − 4 = 8",
+  "num.i8": "how much does it seem to weigh under water?",
+  "num.i8.why": "push of the water: 3 × 10 = 30; 80 − 30 = 50",
+  "num.i9": "how much water does it push aside?",
+  "num.i9.why": "floating: it pushes aside its own mass of water: 200 kg, so 200 liters",
+  "num.i10": "how much water does it push aside?",
+  "num.i10.why": "floating: it pushes aside its own mass of water: 45 kg, so 45 liters",
+  "num.i11": "how much water does it push aside?",
+  "num.i11.why": "floating: it pushes aside its own mass of water: 900 kg, so 900 liters",
+  "num.i12": "how much water does it push aside?",
+  "num.i12.why": "floating: it pushes aside its own mass of water: 80 kg, so 80 liters",
+  "num.i13": "how deep does it sit in the water?",
+  "num.i13.why": "it must push aside 300 cm³: 300 / 100 = 3",
+  "num.i14": "how deep does it sit in the water?",
+  "num.i14.why": "it must push aside 120 cm³: 120 / 40 = 3",
+  "num.i15": "how deep does it sit in the water?",
+  "num.i15.why": "it must push aside 500 cm³: 500 / 200 = 2.5",
+  "num.i16": "how deep does it sit in the water?",
+  "num.i16.why": "it must push aside 90 cm³: 90 / 60 = 1.5",
+  "num.i17": "how hard does the water push up?",
+  "num.i17.why": "the water carries the difference: 4 − 3.5 = 0.5",
+  "num.i18": "how hard does the water push up?",
+  "num.i18.why": "the water carries the difference: 0.9 − 0.8 = 0.1",
+  "num.i19": "how hard does the water push up?",
+  "num.i19.why": "the water carries the difference: 6 − 4 = 2",
+  "num.i20": "how hard does the water push up?",
+  "num.i20.why": "the water carries the difference: 2.5 − 2.2 = 0.3",
+  "num.i21": "how hard is it pushed up there?",
+  "num.i21.why": "same volume, same water pushed aside: still 15 N",
+  "num.i22": "how hard is it pushed up there?",
+  "num.i22.why": "same volume, same water pushed aside: still 40 N",
+  "num.i23": "how hard is it pushed up there?",
+  "num.i23.why": "same volume, same water pushed aside: still 6 N",
+  "num.i24": "how hard is it pushed up there?",
+  "num.i24.why": "same volume, same water pushed aside: still 25 N",
+  "num.i25": "how much can it carry at most?",
+  "num.i25.why": "300 liters carry 300 kg in all: 300 − 60 = 240",
+  "num.i26": "how much can it carry at most?",
+  "num.i26.why": "120 liters carry 120 kg in all: 120 − 45 = 75",
+  "num.i27": "how much can it carry at most?",
+  "num.i27.why": "80 liters carry 80 kg in all: 80 − 15 = 65",
+  "num.i28": "how much can it carry at most?",
+  "num.i28.why": "500 liters carry 500 kg in all: 500 − 120 = 380",
+  "num.i29": "how hard does the air push it up?",
+  "num.i29.why": "air pushes too: 30 × 12 = 360",
+  "num.i30": "how hard does the air push it up?",
+  "num.i30.why": "air pushes too: 500 × 12 = 6,000",
+  "num.i31": "how hard does the air push it up?",
+  "num.i31.why": "air pushes too: 4 × 12 = 48",
+  "num.i32": "how hard does the air push it up?",
+  "num.i32.why": "air pushes too: 100 × 12 = 1,200",
+  "bu.u": "every item has its own reason",
+  "bu.r1": "more water is pushed aside",
+  "bu.r2": "it sinks in a little and pushes more water aside",
+  "bu.r3": "more volume",
+  "bu.r4": "water pushes far harder than air",
+  "bu.r5": "more volume at the same mass",
+  "bu.r6": "the same liters of salt water weigh more",
+  "bu.r7": "more mass, so it must push more water aside",
+  "bu.r8": "more of the body is in the water",
+  "bu.r9": "the hollow shape pushes much more water aside",
+  "bu.r10": "it sinks in until the push carries both",
+  "bu.s": "every item has its own reason",
+  "bu.r11": "the same volume of the same water",
+  "bu.r12": "it still pushes aside its own weight",
+  "bu.r13": "turning does not change the volume",
+  "bu.r14": "same weight, same water pushed aside",
+  "bu.r15": "the volume counts, not the weight",
+  "bu.r16": "the same push at every place",
+  "bu.r17": "it floats a little higher, but the push still equals its weight",
+  "bu.r18": "the stone pushes aside as much as before",
+  "bu.r19": "the same load",
+  "bu.r20": "nothing about it has changed",
+  "bu.d": "every item has its own reason",
+  "bu.r21": "less of it is in the water",
+  "bu.r22": "it rises and pushes less water aside",
+  "bu.r23": "less volume",
+  "bu.r24": "less and less of the body is in the water",
+  "bu.r25": "less ice to carry, less water pushed aside",
+  "bu.r26": "it is lighter now, and less of it is under water",
+  "bu.r27": "less weight, so less water is pushed aside",
+  "bu.r28": "it carries less",
+  "bu.r29": "the same liters weigh less",
+  "bu.r30": "less load",
+  "bu": "what happens to the upward push of the fluid on the thing?"
+ }
+}

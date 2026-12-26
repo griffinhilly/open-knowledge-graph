@@ -1,0 +1,270 @@
+{
+ "title": "Atmospheric pressure",
+ "intro": "You are learning how hard the air presses and where it presses. You calculate its push and explain cups and straws without “suck”.",
+ "errors": {
+  "keeps-the-number": {
+   "means": "You may have left the number as it was.",
+   "next": "A smaller unit needs a larger number."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have multiplied where you should divide, or the reverse.",
+   "next": "Ask whether there will be more or fewer of the new unit."
+  },
+  "one-place-off": {
+   "means": "Your answer has a zero too many or too few.",
+   "next": "Count the zeros of the factor."
+  },
+  "adds-or-takes-instead": {
+   "means": "You may have added or subtracted the factor.",
+   "next": "Each large unit holds that many small ones, so multiply or divide."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "repeats-a-number": {
+   "means": "You may have given a number straight from the story.",
+   "next": "Read which unit the question asks for. A step is still missing."
+  },
+  "doubles-it": {
+   "means": "You may have given twice as much.",
+   "next": "Say what each number stands for, and use it once."
+  },
+  "adds-opposite-forces": {
+   "means": "You may have added two forces that point against each other.",
+   "next": "Draw both arrows. Take the smaller force from the larger."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the other part of the total.",
+   "next": "Say in words which part the question asks for."
+  },
+  "forgets-the-other-side": {
+   "means": "You may have counted the air on one side only.",
+   "next": "Take the difference of the two pressures."
+  },
+  "thinks-air-is-nothing": {
+   "means": "You may not have used the mass of the air.",
+   "next": "Each cubic meter has about 1.2 kg."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "More meters or more area should give a larger answer."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "gives-the-change-only": {
+   "means": "You may have given the change and not the end value.",
+   "next": "Begin with the start value, then apply the change."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "air-as-o": {
+   "means": "Talk of sucking or holding can seem to point outside.",
+   "next": "Ask whether air was taken away or cooled inside, or added there."
+  },
+  "air-as-i": {
+   "means": "Something closed or swelling can seem to push from inside.",
+   "next": "Ask whether air was added or warmed inside, or is missing outside."
+  },
+  "air-as-e": {
+   "means": "It can look as if nothing happens at all.",
+   "next": "Ask whether anything moves, bends or holds. Then the sides differ."
+  }
+ },
+ "tasks": {
+  "air-by-the-square-centimeter": {
+   "title": "Change the units",
+   "about": "Here you change units for areas and pressures. 1 square meter is 10,000 square centimeters. 1 kilopascal is 1,000 pascals. Type the number only."
+  },
+  "newtons-of-air": {
+   "title": "Newtons of air",
+   "about": "This checks that you can work out the push of the air and use differences of pressure."
+  },
+  "who-pushes-more": {
+   "title": "Which side pushes harder?",
+   "about": "This checks that you can find the side from which the air presses harder."
+  },
+  "water-that-stays-up": {
+   "title": "Water that stays up",
+   "materials": "a tub or sink with cold water, about 15 cm deep; a clear plastic cup; a straw; a towel",
+   "setup": "Do this:\n{s}.",
+   "say": "1. Say first what you expect. Then do it three times.\n2. Usual result: {r}\n3. Explain it without the word “suck”. Who pushes on what? Why is it not pushed back equally?\n4. Then think: {q}\n5. How high could the air hold water in a very long, closed pipe? About 10 meters.",
+   "watch": [
+    {
+     "see": "If you say the cup sucks the water up:",
+     "means": "Nothing pulls: the air presses on the water in the tub.",
+     "next": "Draw arrows on the open water of the tub."
+    },
+    {
+     "see": "If the water falls out:",
+     "means": "Air got in under the rim.",
+     "next": "Keep the rim below the surface."
+    },
+    {
+     "see": "If your arrows start in the room air:",
+     "means": "A barometer works that way too.",
+     "next": "Ask how high the water would stand on a mountain."
+    }
+   ],
+   "safety": "Use cold water and plastic only. Empty the tub right after and wipe up spills. Your face never goes into the water. A small child is never left alone near it.",
+   "values": {
+    "fill a clear cup under water, turn it upside down and lift it slowly, its rim still under water": "Fill a clear cup under water. Turn it upside down and lift it slowly, with its rim still under water",
+    "the same, but with a little air left in the cup": "Fill the cup under water but leave a little air in it. Lift it upside down, with its rim under water",
+    "put a straw into the water, close its top with a finger, lift it out": "Put a straw into the water, close its top with a finger and lift it out",
+    "put a straw in with the top already closed": "Close the top of a straw with a finger first. Then put it into the water",
+    "lower an empty cup straight down, upside down": "Lower an empty cup straight down, upside down",
+    "the water stays in the cup above the level outside": "The water stays in the cup, above the level outside.",
+    "the water still stays, below the bubble of air": "The water still stays, below the bubble of air.",
+    "the water stays in the straw": "The water stays in the straw.",
+    "hardly any water gets in": "Hardly any water gets in.",
+    "the cup stays nearly empty inside": "The cup stays nearly empty inside.",
+    "what happens at the moment when the rim comes out?": "What happens at the moment when the rim comes out?",
+    "does the bubble grow or shrink when you lift the cup?": "Does the bubble grow or shrink when you lift the cup?",
+    "what happens when the finger opens?": "What happens when the finger opens?",
+    "why can the water not get in?": "Why can the water not get in?",
+    "what holds the water out?": "What holds the water out?"
+   }
+  },
+  "mend-the-suction-story": {
+   "title": "Mend the suction story",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Draw the thing and put arrows where air presses.\n2. Make the arrows longer where the pressure is higher.\n3. Compare:\n{e}\n4. Tell the story anew: who pushes on what?\n5. Find an everyday word that hides the push, such as “suction”.",
+   "watch": [
+    {
+     "see": "If the word “suck” comes back:",
+     "means": "It names what it feels like, not what pushes.",
+     "next": "Ask which air is doing the work."
+    },
+    {
+     "see": "If your arrows are on one side only:",
+     "means": "Air presses on every open surface.",
+     "next": "Add the arrows on the other side and compare."
+    },
+    {
+     "see": "If you tell it as a difference of two pushes:",
+     "means": "This explains cups, straws, pumps and barometers.",
+     "next": "Explain why a suction cup falls off."
+    }
+   ],
+   "values": {
+    "the mouth lowers the pressure in the straw; the air on the juice in the glass pushes it up": "Your mouth lowers the pressure in the straw. The air on the juice in the glass pushes it up.",
+    "there is no air to press on the juice, so nothing pushes it up": "On the Moon there is no air to press on the juice. So nothing pushes it up.",
+    "a cubic meter near the ground has a mass of about 1.2 kg: 12 N; a room of 50 m³ holds 60 kg of air": "A cubic meter near the ground has about 1.2 kg and weighs about 12 N. A room of 50 m³ holds 60 kg of air.",
+    "it presses from below just as hard: 10 N on each square centimeter on both faces": "Air presses from below just as hard: 10 N on each square centimeter of both faces.",
+    "10 N on each square centimeter is a lot; the inside of the body presses back equally hard": "10 N on each square centimeter is a lot. The inside of the body presses back equally hard.",
+    "A straw sucks the juice up.": "A straw sucks the juice up.",
+    "On the Moon you could drink from an open glass with a straw just as well.": "On the Moon you could drink from an open glass with a straw just as well.",
+    "Air has no weight.": "Air has no weight.",
+    "The air presses only from above, so a table top feels it and the underside does not.": "The air presses only from above, so a table top feels it and the underside does not.",
+    "We are not crushed, because the air presses only lightly.": "We are not crushed, because the air presses only lightly."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How hard does the air push on one side? Tap one. Then tap the check mark.",
+  "num.i1.why": "10 × 2,000 = 20,000 N. The same push from the other side keeps the pane safe.",
+  "num.i2": "How hard does the air push on one side? Tap one. Then tap the check mark.",
+  "num.i2.why": "10 × 500 = 5,000 N. The same push from the other side keeps the pane safe.",
+  "num.i3": "How hard does the air push on one side? Tap one. Then tap the check mark.",
+  "num.i3.why": "10 × 12,000 = 120,000 N. The same push from the other side keeps the pane safe.",
+  "num.i4": "How hard does the air push on one side? Tap one. Then tap the check mark.",
+  "num.i4.why": "10 × 80 = 800 N. The same push from the other side keeps the pane safe.",
+  "num.i5": "How hard is the cup held against the glass? Tap one. Then tap the check mark.",
+  "num.i5.why": "The difference pushes: 10 − 2 = 8 N/cm². So 8 × 20 = 160 N.",
+  "num.i6": "How hard is the cup held against the glass? Tap one. Then tap the check mark.",
+  "num.i6.why": "The difference pushes: 10 − 5 = 5 N/cm². So 5 × 12 = 60 N.",
+  "num.i7": "How hard is the cup held against the glass? Tap one. Then tap the check mark.",
+  "num.i7.why": "The difference pushes: 10 − 1 = 9 N/cm². So 9 × 30 = 270 N.",
+  "num.i8": "How hard is the cup held against the glass? Tap one. Then tap the check mark.",
+  "num.i8.why": "The difference pushes: 10 − 4 = 6 N/cm². So 6 × 8 = 48 N.",
+  "num.i9": "How much air is in the room? Tap one. Then tap the check mark.",
+  "num.i9.why": "Each cubic meter has 1.2 kg, so 1.2 × 50 = 60 kg.",
+  "num.i10": "How much air is in the room? Tap one. Then tap the check mark.",
+  "num.i10.why": "Each cubic meter has 1.2 kg, so 1.2 × 30 = 36 kg.",
+  "num.i11": "How much air is in the room? Tap one. Then tap the check mark.",
+  "num.i11.why": "Each cubic meter has 1.2 kg, so 1.2 × 100 = 120 kg.",
+  "num.i12": "How much air is in the room? Tap one. Then tap the check mark.",
+  "num.i12.why": "Each cubic meter has 1.2 kg, so 1.2 × 75 = 90 kg.",
+  "num.i13": "How much lower is the pressure at the top? Tap one. Then tap the check mark.",
+  "num.i13.why": "12 × 100 = 1,200 Pa, out of about 101,000 Pa.",
+  "num.i14": "How much lower is the pressure at the top? Tap one. Then tap the check mark.",
+  "num.i14.why": "12 × 50 = 600 Pa, out of about 101,000 Pa.",
+  "num.i15": "How much lower is the pressure at the top? Tap one. Then tap the check mark.",
+  "num.i15.why": "12 × 300 = 3,600 Pa, out of about 101,000 Pa.",
+  "num.i16": "How much lower is the pressure at the top? Tap one. Then tap the check mark.",
+  "num.i16.why": "12 × 200 = 2,400 Pa, out of about 101,000 Pa.",
+  "num.i17": "How hard is the window pushed outward? Tap one. Then tap the check mark.",
+  "num.i17.why": "8 − 3 = 5 N/cm². So 5 × 500 = 2,500 N, outward.",
+  "num.i18": "How hard is the window pushed outward? Tap one. Then tap the check mark.",
+  "num.i18.why": "8 − 2 = 6 N/cm². So 6 × 1,000 = 6,000 N, outward.",
+  "num.i19": "How hard is the window pushed outward? Tap one. Then tap the check mark.",
+  "num.i19.why": "7 − 3 = 4 N/cm². So 4 × 400 = 1,600 N, outward.",
+  "num.i20": "How hard is the window pushed outward? Tap one. Then tap the check mark.",
+  "num.i20.why": "9 − 4 = 5 N/cm². So 5 × 600 = 3,000 N, outward.",
+  "num.i21": "How high can the air hold up water there? Tap one. Then tap the check mark.",
+  "num.i21.why": "10 m for 100 kPa means 1 m for 10 kPa. So 70 ÷ 10 = 7 m.",
+  "num.i22": "How high can the air hold up water there? Tap one. Then tap the check mark.",
+  "num.i22.why": "10 m for 100 kPa means 1 m for 10 kPa. So 50 ÷ 10 = 5 m.",
+  "num.i23": "How high can the air hold up water there? Tap one. Then tap the check mark.",
+  "num.i23.why": "10 m for 100 kPa means 1 m for 10 kPa. So 35 ÷ 10 = 3.5 m.",
+  "num.i24": "How high can the air hold up water there? Tap one. Then tap the check mark.",
+  "num.i24.why": "10 m for 100 kPa means 1 m for 10 kPa. So 80 ÷ 10 = 8 m.",
+  "num.i25": "What does it show then? Tap one. Then tap the check mark.",
+  "num.i25.why": "1,015 − 20 = 995 millibars.",
+  "num.i26": "What does it show then? Tap one. Then tap the check mark.",
+  "num.i26.why": "1,008 − 12 = 996 millibars.",
+  "num.i27": "What does it show then? Tap one. Then tap the check mark.",
+  "num.i27.why": "1,020 − 30 = 990 millibars.",
+  "num.i28": "What does it show then? Tap one. Then tap the check mark.",
+  "num.i28.why": "1,002 − 9 = 993 millibars.",
+  "num.i29": "How hard does the air push up there? Tap one. Then tap the check mark.",
+  "num.i29.why": "10 × 0.2 = 2 N, far more than the water in the straw weighs.",
+  "num.i30": "How hard does the air push up there? Tap one. Then tap the check mark.",
+  "num.i30.why": "10 × 0.3 = 3 N, far more than the water in the straw weighs.",
+  "num.i31": "How hard does the air push up there? Tap one. Then tap the check mark.",
+  "num.i31.why": "10 × 0.5 = 5 N, far more than the water in the straw weighs.",
+  "air.o": "Every item has its own reason.",
+  "air.r1": "Hardly any air is left under it, and outer air holds it on.",
+  "air.r2": "Your mouth lowers the pressure in the straw, and outer air pushes the juice.",
+  "air.r3": "It holds thin mountain air, so thicker air outside dents it.",
+  "air.r4": "The air inside has cooled and presses less, so the lid bends in.",
+  "air.r5": "The fan takes air away inside, and room air is pushed in.",
+  "air.r6": "The air inside has cooled and presses less.",
+  "air.r7": "The same air inside now has more room.",
+  "air.r8": "There is a little less pressure above the drop than below it.",
+  "air.r9": "Little air is left inside, so room air presses the bag flat.",
+  "air.r10": "The chest makes more room, so air is pushed in from outside.",
+  "air.i": "Every item has its own reason.",
+  "air.r11": "The thin cabin air presses less than the air sealed in the bag.",
+  "air.r12": "Much air is packed into a small space.",
+  "air.r13": "The air inside holds off the stretched skin and the outer air.",
+  "air.r14": "Less air presses on the bottle from outside up there.",
+  "air.r15": "Extra air was pumped into the ball.",
+  "air.r16": "The chest squeezes the air inside.",
+  "air.r17": "The cabin is kept at more pressure than the thin air outside.",
+  "air.r18": "Warm air in a fixed space presses harder.",
+  "air.r19": "The skin pulls together, and the air inside holds against it.",
+  "air.r20": "Outside the ear the pressure has dropped faster than behind the eardrum.",
+  "air.e": "Every item has its own reason.",
+  "air.r21": "Air goes in and out freely.",
+  "air.r22": "Ten newtons press on each square centimeter from both sides.",
+  "air.r23": "Air presses on the front and on the back alike.",
+  "air.r24": "The cup is open to the room.",
+  "air.r25": "Air got in under the cup.",
+  "air.r26": "Air presses on both faces of the door.",
+  "air.r27": "The juice stands as high in the straw as around it.",
+  "air.r28": "The air inside is like the air outside.",
+  "air.r29": "Nothing keeps the air in or out.",
+  "air.r30": "Air could slip in and out on the way down.",
+  "air": "On which side does the air press harder? Tap one. Then tap the check mark."
+ }
+}

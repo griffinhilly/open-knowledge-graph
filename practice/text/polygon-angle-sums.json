@@ -1,0 +1,190 @@
+{
+ "title": "Angle sums of polygons",
+ "intro": "You are learning what the angles of a shape with many straight sides add up to, and why.",
+ "errors": {
+  "claims-too-much": {
+   "means": "This holds in some cases, not in all.",
+   "next": "Try to draw one case that breaks it."
+  },
+  "counts-the-lines": {
+   "means": "Two lines cut a shape into three pieces, not two.",
+   "next": "Count the triangles, not the lines."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from the line above it.",
+   "next": "Check each line against the one above it."
+  },
+  "forgets-the-first-triangle": {
+   "means": "A shape with five corners has three triangles, not four.",
+   "next": "Work out 3 · 180."
+  },
+  "forgets-the-middle": {
+   "means": "The angles around the middle point belong to no corner.",
+   "next": "Take the full turn in the middle away."
+  },
+  "forgets-the-turns": {
+   "means": "Each corner shares its 180° between the inside angle and the turn.",
+   "next": "Take away what all the turns make together."
+  },
+  "forgets-to-add-two": {
+   "means": "That is the number of triangles. The shape has two corners more.",
+   "next": "Count the triangles in a square."
+  },
+  "gives-another-part": {
+   "means": "The work may be right, but the question asks for a different part.",
+   "next": "Read the question again and name the part."
+  },
+  "goes-by-the-look": {
+   "means": "A turned or stretched drawing keeps its facts.",
+   "next": "Draw the figure another way and look again."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say what is given and what is asked."
+  },
+  "mixes-up-inside-and-around": {
+   "means": "The turns always make 360°. The inside sum grows with each corner.",
+   "next": "Ask whether the question is about inside angles or about turning."
+  },
+  "one-corner-only": {
+   "means": "That is one corner, and the question asks for all turns together.",
+   "next": "Count the corners."
+  },
+  "overlooks-the-sum": {
+   "means": "The angles must add up to the sum for that many corners.",
+   "next": "Work out the sum first."
+  },
+  "says-impossible-although-it-works": {
+   "means": "One example is enough to show that it can be.",
+   "next": "Try to draw one."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "Tried cases show that it can be true, not that it must.",
+   "next": "Ask which case nobody tried."
+  },
+  "takes-half-a-turn": {
+   "means": "Once around is 360°. After 180° you face backward.",
+   "next": "Turn your pencil until it points the same way again."
+  },
+  "thinks-a-dent-changes-it": {
+   "means": "A shape with a dent cuts into just as many triangles.",
+   "next": "Draw an arrowhead and cut it into two triangles."
+  },
+  "thinks-more-corners-turn-more": {
+   "means": "With more corners each turn gets smaller.",
+   "next": "Say which way you look after one round."
+  },
+  "uses-one-fact-only": {
+   "means": "Every fact given has a job.",
+   "next": "Check your answer against each fact."
+  }
+ },
+ "tasks": {
+  "all-inside-angles": {
+   "title": "All inside angles",
+   "about": "This checks that you can find the angle sum of a shape with many sides."
+  },
+  "the-missing-corner": {
+   "title": "The missing corner",
+   "about": "This checks that you can find a missing angle in a shape with four sides."
+  },
+  "inside-and-around": {
+   "title": "Inside and around",
+   "about": "This checks that you can use both sums, go backward and find slips."
+  },
+  "pencil-around": {
+   "title": "Walk a pencil around",
+   "materials": "a sheet of paper, a pencil, a ruler, a protractor",
+   "setup": "Draw a large shape with {n} corners and no dent. Make every side 5 cm or more, no two alike.",
+   "say": "1. Draw lines from one corner. How many triangles? (check: {k}) What is the inside sum? (check: {s})\n2. Measure the inside angles and add them.\n3. Lay the pencil on one side. Push it to the corner and turn it onto the next side. Go on until you are back.\n4. Which way does it point now? How far did it turn in all?\n5. Write each turn beside its inside angle. What do they make together?\n6. Why do the turns always make 360°, while the inside sum grows?",
+   "watch": [
+    {
+     "see": "If your measured sum is a few degrees off:",
+     "means": "A protractor is not exact, and small errors add up.",
+     "next": "Trust the cut into triangles, which needs no measuring."
+    },
+    {
+     "see": "If you turned the pencil by the inside angle:",
+     "means": "The turn goes from straight ahead onto the next side.",
+     "next": "Draw the side longer and measure from there."
+    },
+    {
+     "see": "If you counted the corners as the triangles:",
+     "means": "The two sides beside the chosen corner need no line.",
+     "next": "Count the triangles in your drawing."
+    },
+    {
+     "see": "When your reason is that the pencil points the same way again:",
+     "means": "That is it: one full turn.",
+     "next": "Think about going around twice."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "poly.i1": "Into how many triangles do lines from one corner cut it? Tap one. Then tap the check mark.",
+  "poly.i1.why": "From one corner you can draw 2 lines, and they make 3 triangles.",
+  "poly.i2": "What do its inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i2.why": "(6 − 2) · 180 = 720.",
+  "poly.i3": "How many corners are there? Tap one. Then tap the check mark.",
+  "poly.i3.why": "900 / 180 = 5 triangles, and 5 + 2 = 7.",
+  "poly.i4": "What happens to the inside sum? Tap one. Then tap the check mark.",
+  "poly.i4.why": "One more corner makes one more triangle.",
+  "poly.i5": "How far do you turn in all? Tap one. Then tap the check mark.",
+  "poly.i5.why": "After one round you look in the same direction again.",
+  "poly.i6": "How large is each inside angle? Tap one. Then tap the check mark.",
+  "poly.i6.why": "(8 − 2) · 180 = 1080, and 1080 / 8 = 135.",
+  "poly.i7": "How many corners does it have? Tap one. Then tap the check mark.",
+  "poly.i7.why": "Each turn is 180 − 150 = 30, and 360 / 30 = 12.",
+  "poly.i8": "How many turns did you make? Tap one. Then tap the check mark.",
+  "poly.i8.why": "360 / 40 = 9.",
+  "poly.i9": "How large is the fifth? Tap one. Then tap the check mark.",
+  "poly.i9.why": "(5 − 2) · 180 = 540, and 540 − 420 = 120.",
+  "poly.i10": "What do the inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i10.why": "It can still be cut into 3 triangles.",
+  "poly.i11": "What does this tell? Tap one. Then tap the check mark.",
+  "poly.i11.why": "Inside angles over 180° point inward.",
+  "poly.i12": "What is the sum of the angles in the 5 triangles? Tap one. Then tap the check mark.",
+  "poly.i12.why": "5 · 180 = 900. The 360° around the middle do not belong to the corners.",
+  "poly.i13": "What do you subtract to get the corner angles? Tap one. Then tap the check mark.",
+  "poly.i13.why": "The angles around the middle point make a full turn. 900 − 360 = 540.",
+  "poly.i14": "Which has the larger sum of turns? Tap one. Then tap the check mark.",
+  "poly.i14.why": "More corners mean smaller turns. The sum stays 360°.",
+  "poly.i15": "How many corners does it have? Tap one. Then tap the check mark.",
+  "poly.i15.why": "Each turn is 90°, and 360 / 90 = 4.",
+  "poly.i16": "What do you say? Tap one. Then tap the check mark.",
+  "poly.i16.why": "600 / 180 is no whole number, but the sum is always a whole number of triangles.",
+  "poly.i17": "How large is each turn? Tap one. Then tap the check mark.",
+  "poly.i17.why": "360 / 5 = 72.",
+  "poly.i18": "How large is the turn there? Tap one. Then tap the check mark.",
+  "poly.i18.why": "180 − 100 = 80.",
+  "poly.i19": "What do the inside angles alone add up to? Tap one. Then tap the check mark.",
+  "poly.i19.why": "The turns take 360° of it. That is the same as (n − 2) · 180°.",
+  "poly.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i20.why": "Lines from one corner make only 8 triangles: 8 · 180 = 1440.",
+  "poly.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i21.why": "There are 9 angles: 1260 / 9 = 140.",
+  "poly.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "poly.i22.why": "The turns add up to 360°: 360 / 36 = 10.",
+  "poly.i23": "Which has the largest inside sum? Tap one. Then tap the check mark.",
+  "poly.i23.why": "All have four corners, so 2 · 180 = 360.",
+  "poly.i24": "What is x? Tap one. Then tap the check mark.",
+  "poly.i24.why": "6x = 360, so x = 60.",
+  "poly.i25": "How large is the fourth? Tap one. Then tap the check mark.",
+  "poly.i25.why": "80 + 90 + 100 = 270, and 360 − 270 = 90.",
+  "poly.i26": "How large is each inside angle? Tap one. Then tap the check mark.",
+  "poly.i26.why": "720 / 6 = 120.",
+  "poly.i27": "After how many turns is it back at the start? Tap one. Then tap the check mark.",
+  "poly.i27.why": "360 / 45 = 8.",
+  "poly.i28": "Does it close a shape with four corners? Tap one. Then tap the check mark.",
+  "poly.i28.why": "4 · 100 = 400, but once around is 360°.",
+  "poly.i29": "What do you say? Tap one. Then tap the check mark.",
+  "poly.i29.why": "(7 − 2) · 180 = 900, but 7 · 130 = 910.",
+  "poly.i30": "What makes it sure for every pentagon? Tap one. Then tap the check mark.",
+  "poly.i30.why": "The reason lies in the cut, not in the number of examples.",
+  "poly.i31": "What do its inside angles add up to? Tap one. Then tap the check mark.",
+  "poly.i31.why": "18 · 180 = 3240.",
+  "poly.i32": "What does each inside angle come close to? Tap one. Then tap the check mark.",
+  "poly.i32.why": "The turn at each corner, 360° divided by n, gets smaller and smaller."
+ }
+}

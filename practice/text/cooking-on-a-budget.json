@@ -1,0 +1,222 @@
+{
+ "title": "Cooking with little money",
+ "intro": "You are learning to find what a portion that gets eaten costs, and to plan meals that waste little. All prices are invented.",
+ "errors": {
+  "stops-at-the-total": {
+   "means": "You may have stopped at the price of the whole, or at a sum on the way.",
+   "next": "For how many portions is it?"
+  },
+  "leaves-something-out": {
+   "means": "You may have left out one ingredient.",
+   "next": "Count how many prices stand there."
+  },
+  "forgets-the-waste": {
+   "means": "You may have divided by all that was bought.",
+   "next": "How much was eaten in the end?"
+  },
+  "too-few-portions": {
+   "means": "You may have the right sum but divided by too few portions.",
+   "next": "For how many is the pot?"
+  },
+  "adds-the-waste": {
+   "means": "You may have added the spoiled ones instead of taking them away.",
+   "next": "Are more eaten, or fewer?"
+  },
+  "trusts-the-large-pack": {
+   "means": "You may have taken the large pack without a sum, since it often is cheaper.",
+   "next": "Divide both prices by their portions."
+  },
+  "calls-it-equal": {
+   "means": "You may have taken them for equal because the numbers look alike.",
+   "next": "Do both sums, to the cent."
+  },
+  "plan-as-y": {
+   "means": "You may have thought it saves because the price is lower or it sounds thrifty.",
+   "next": "Is all of it eaten in time, and safely?"
+  },
+  "plan-as-n": {
+   "means": "You may have thought it costs more because the first bill is higher.",
+   "next": "What does one portion cost over the whole time?"
+  },
+  "plan-as-q": {
+   "means": "You may have thought a number is missing because something could go wrong.",
+   "next": "Which number would decide, and is it really not there?"
+  }
+ },
+ "tasks": {
+  "what-does-a-portion-cost": {
+   "title": "What does a portion cost?",
+   "about": "This checks that you can work out the price of a portion that gets eaten."
+  },
+  "cheap-in-the-end": {
+   "title": "Cheap in the end?",
+   "about": "This checks that you can judge whether a plan saves money."
+  },
+  "price-the-pot": {
+   "title": "Price the pot",
+   "materials": "paper and a pencil, and a store flyer if there is one",
+   "setup": "A recipe with invented prices:\n{r}",
+   "say": "Add up the prices and divide by the portions. Compare: {t}.\nMark the most expensive ingredient. What is its job in the dish?\nFind two changes that keep the number of portions and the taste you want. Write the old and new prices. Work out the new portion. One way: {i}.\nWhat does your way cost in time or work?\nBefore you change anything, ask who has allergies. In this dish, check: {a}.\nCheck three marks: every price is in the sum, the portions stayed the same and each change does the job of what it replaced.",
+   "watch": [
+    {
+     "see": "If your cheaper way has fewer portions:",
+     "means": "Then the pot shrank, not the price.",
+     "next": "Go back to the same number."
+    },
+    {
+     "see": "If you crossed out what gives the taste:",
+     "means": "Cheap and dull is not the goal.",
+     "next": "Ask which cheap thing brings salt, sour or smoke."
+    },
+    {
+     "see": "If your prices are different at your store:",
+     "means": "Of course they are.",
+     "next": "Take the flyer and work it out again."
+    },
+    {
+     "see": "If somebody at home does not want to talk about money:",
+     "means": "That is their right.",
+     "next": "Use only the invented prices."
+    }
+   ],
+   "safety": "Do this on paper. If you cook it, a grown-up is at the stove and handles sharp blades. Raw kidney beans: a grown-up soaks them for at least 5 hours, throws the water out and boils them in fresh water for at least 30 minutes; never put raw ones into a slow cooker. Rice: into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day, heat it once, steaming all through. Other leftovers: out for at most 2 hours, 1 above 90°F. They keep 3 to 4 days in the refrigerator. A grown-up heats them to 165°F (74°C).",
+   "values": {
+    "wheat, milk": "wheat and milk",
+    "read the cans; corn chips or cheese beside it": "check the labels on the cans, and on corn chips or cheese served with it",
+    "eggs, sesame; soy sauce has soy and often wheat": "eggs and sesame; soy sauce has soy and often wheat"
+   }
+  },
+  "one-pot-three-evenings": {
+   "title": "One pot, three dinners",
+   "materials": "paper and a pencil",
+   "setup": "The base, cooked by a grown-up:\n{b}",
+   "say": "Draw seven boxes for seven days. Write the cooking day into the first. Cooked food keeps 3 to 4 days in the refrigerator, so draw a line after day four.\nWrite three dinners that taste different. Change spices, sides or hot and cold.\nWhat is eaten past the line goes into the freezer on the first day. Mark it.\nIf rice goes with it, cook it that day, since it keeps for one day only.\nCompare with one plan: {k}.\nBy each dinner, write who could not eat it (milk, eggs, wheat, sesame, nuts) and a swap.\nCheck: nothing is in the refrigerator past day four, the dinners differ in two things each and the base is used up.",
+   "watch": [
+    {
+     "see": "If you wrote the same dish three times:",
+     "means": "Change the spice first.",
+     "next": "Try lime and cumin, vinegar and mustard, or curry."
+    },
+    {
+     "see": "If something is still there on day six:",
+     "means": "You planned it from the refrigerator.",
+     "next": "Freeze it on day one, or eat it sooner."
+    },
+    {
+     "see": "If there is no freezer:",
+     "means": "Many homes have none, or a small one.",
+     "next": "Cook half the amount and plan two dinners."
+    },
+    {
+     "see": "If your plan costs more than single dishes:",
+     "means": "Each dinner needs many new things.",
+     "next": "Use what the other dinners need as well."
+    }
+   ],
+   "safety": "A grown-up cooks, cuts and heats. Put hot food into shallow boxes and into the refrigerator (40°F, 4°C or below) within 2 hours, 1 when it is hotter than 90°F. Reheat leftovers to 165°F (74°C). Frozen food thaws in the refrigerator, never on the counter. Raw kidney beans: soaked for at least 5 hours, water thrown out, boiled in fresh water for at least 30 minutes, never raw into a slow cooker. Rice: into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day, heat it once, steaming all through."
+  }
+ },
+ "lines": {
+  "cost.i1": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i1.why": "$3.00 in all, divided by 6.",
+  "cost.i2": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i2.why": "$2.80 in all, divided by 5.",
+  "cost.i3": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i3.why": "$2.10 in all, divided by 5.",
+  "cost.i4": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i4.why": "$4.90 in all, divided by 5.",
+  "cost.i5": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i5.why": "$2.20 in all, divided by 4.",
+  "cost.i6": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i6.why": "$3.60 in all, divided by 4.",
+  "cost.i7": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i7.why": "$3.70 in all, divided by 5.",
+  "cost.i8": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i8.why": "$4.00 in all, divided by 4.",
+  "cost.i9": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i9.why": "$4.00 in all, divided by 8.",
+  "cost.i10": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i10.why": "$2.80 in all, divided by 8.",
+  "cost.i11": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i11.why": "$3.60 in all, divided by 5.",
+  "cost.i12": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i12.why": "$7.20 ÷ 6, since only 6 were eaten.",
+  "cost.i13": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i13.why": "$7.20 ÷ 5, since only 5 were eaten.",
+  "cost.i14": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i14.why": "$7.20 ÷ 16, since only 16 were eaten.",
+  "cost.i15": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i15.why": "$7.20 ÷ 8, since only 8 were eaten.",
+  "cost.i16": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i16.why": "$4.80 ÷ 8, since only 8 were eaten.",
+  "cost.i17": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i17.why": "$6.00 ÷ 10, since only 10 were eaten.",
+  "cost.i18": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i18.why": "$7.20 ÷ 8, since only 8 were eaten.",
+  "cost.i19": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i19.why": "$4.80 ÷ 6, since only 6 were eaten.",
+  "cost.i20": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i20.why": "$4.80 ÷ 8, since only 8 were eaten.",
+  "cost.i21": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i21.why": "$2.40 ÷ 6, since only 6 were eaten.",
+  "cost.i22": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i22.why": "$8.40 ÷ 6 = $1.40; $3.40 ÷ 2 = $1.70.",
+  "cost.i23": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i23.why": "$8.40 ÷ 6 = $1.40; $3.30 ÷ 3 = $1.10.",
+  "cost.i24": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i24.why": "$4.80 ÷ 8 = 60 cents; $1.50 ÷ 2 = 75 cents.",
+  "cost.i25": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i25.why": "$8.80 ÷ 8 = $1.10; $2.20 ÷ 2 = $1.10.",
+  "cost.i26": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i26.why": "$10.40 ÷ 8 = $1.30; $5.10 ÷ 3 = $1.70.",
+  "cost.i27": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i27.why": "$5.40 ÷ 6 = 90 cents; $2.25 ÷ 3 = 75 cents.",
+  "cost.i28": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i28.why": "$3.60 ÷ 4 = 90 cents; $2.20 ÷ 2 = $1.10.",
+  "cost.i29": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i29.why": "$4.80 ÷ 8 = 60 cents; $1.00 ÷ 2 = 50 cents.",
+  "cost.i30": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i30.why": "$4.80 ÷ 6 = 80 cents; $3.30 ÷ 3 = $1.10.",
+  "cost.i31": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i31.why": "$2.50 ÷ 5 = 50 cents; $1.00 ÷ 2 = 50 cents.",
+  "cost.i32": "All prices are invented. Tap one. Then tap the check mark.",
+  "cost.i32.why": "$5.40 ÷ 6 = 90 cents; $1.50 ÷ 2 = 75 cents.",
+  "plan": "Does this plan save money in the end? Tap one. Then tap the check mark.",
+  "plan.y": "Less is paid for what gets eaten",
+  "plan.n": "Something spoils, or is paid for without need",
+  "plan.q": "A number is missing",
+  "plan.y1": "Nothing that was paid for is thrown out.",
+  "plan.y2": "Same dish, a quarter of the price.",
+  "plan.y3": "A cup of the dry ones, cooked, costs about half as much.",
+  "plan.y4": "It is needed for toast anyway.",
+  "plan.y5": "The low price stays low, since all is eaten.",
+  "plan.y6": "The celery is used up.",
+  "plan.y7": "Nothing goes bad.",
+  "plan.y8": "Same use, less money.",
+  "plan.y9": "They need not be bought again.",
+  "plan.y10": "One buys less broth.",
+  "plan.y11": "Nothing is bought for one spoonful.",
+  "plan.n1": "Most of them will turn before they are eaten.",
+  "plan.n2": "Two packs are paid for nothing.",
+  "plan.n3": "The spoonful costs the whole bunch.",
+  "plan.n4": "$5 spent to save $2.",
+  "plan.n5": "90 cents against 20 cents.",
+  "plan.n6": "It is not safe anymore; it is paid for and thrown out.",
+  "plan.n7": "It was not needed.",
+  "plan.n8": "That one dinner cost $80 and more.",
+  "plan.n9": "Too much for the refrigerator’s 3 to 4 days, and none was frozen.",
+  "plan.n10": "Money off is still money spent.",
+  "plan.n11": "Even with the rind it costs far more.",
+  "plan.q1": "What does the small one cost, and how large are both?",
+  "plan.q2": "By how much, and what does the way there cost?",
+  "plan.q3": "Against which price, and will it all be eaten?",
+  "plan.q4": "For how many portions, and at what price?",
+  "plan.q5": "Its price, its power and what goes into it are not known.",
+  "plan.q6": "Flour, oven and the price of the bread they buy now would have to be compared.",
+  "plan.q7": "No prices and no portions are given.",
+  "plan.q8": "Soil, plants, water and the harvest are not known.",
+  "plan.q9": "For how many portions each?",
+  "plan.q10": "For which things, and by how much?",
+  "plan.q11": "How much is in it, and how much of it gets eaten?"
+ }
+}

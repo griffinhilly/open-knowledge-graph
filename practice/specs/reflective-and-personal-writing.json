@@ -1,0 +1,906 @@
+{
+ "topic": "reflective-and-personal-writing",
+ "learner": "self",
+ "understand": {
+  "two": "a personal text has two layers: what happened, and what the writer makes of it now",
+  "turn": "the turn is the place where the writer steps back from the scene and thinks",
+  "earn": "a thought is earned if this very scene led to it; a saying that fits any scene is not",
+  "small": "the event can be tiny: a lost button, a late bus",
+  "kinds": "a reflection can tell how the writer has changed, see another person anew, look beyond the scene, or leave a question open",
+  "place": "the turn can stand at the end, at the beginning or in between",
+  "priv": "you decide what you tell; you may change names, leave things out or invent a narrator; say so if the reader takes it for a report",
+  "diary": "a diary keeps things for you; a personal essay is shaped for a reader"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells kinds of reflection apart"
+  },
+  "earn": {
+   "claim": "transfer",
+   "does": "chooses the reflection that grows out of this scene"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a small scene and the thought that it led to"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "tries the reflection in three places"
+  }
+ },
+ "errors": {
+  "kind-as-m": {
+   "looks": "takes it for a change in the writer",
+   "suggests": "the word “I” stands in it",
+   "next": "is there an “I” of then and an “I” of now?"
+  },
+  "kind-as-o": {
+   "looks": "takes it for a new view of a person",
+   "suggests": "another person is in the scene",
+   "next": "does the thought itself speak of that person?"
+  },
+  "kind-as-w": {
+   "looks": "takes it for a general thought",
+   "suggests": "it sounds wise",
+   "next": "does it speak of more than these people?"
+  },
+  "kind-as-q": {
+   "looks": "takes it for an open question",
+   "suggests": "the writer is not quite sure",
+   "next": "is there something left that the writer cannot answer?"
+  },
+  "fits-every-story": {
+   "looks": "chooses a saying that would fit under any story",
+   "suggests": "it sounds wise and finished",
+   "next": "put it under another scene: does it fit there as well?"
+  },
+  "tells-it-again": {
+   "looks": "chooses a sentence that only tells the scene once more",
+   "suggests": "it is true",
+   "next": "does it say what the writer makes of it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-turn",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "m": "How I have changed",
+     "o": "Seeing another person anew",
+     "w": "From this one thing to many",
+     "q": "A question that stays open"
+    },
+    "items": [
+     {
+      "t": "I used to count the stairs so as not to be afraid. Today I count them because I like the number.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "At nine I thought that maps were finished. Now I look for the blank spots first.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "That was the last summer in which I let others pick my side of the boat.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "I still burn the toast. But I no longer hide it.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Since that day I read the last page last.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Back then I wanted to win. When I tell it now, I leave the score out.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "I have learned to wait for the second bus; I did not know how to do that before.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "For years I was the one who laughed first. In the hall I found out that I can also be the one who stays quiet.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "o": "kind-as-o",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Only later did I see why she had given me the smaller piece: she had cut it for herself and changed her mind.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "I had taken him for strict. He was only trying not to laugh.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "My neighbor never waves. But he had known all along which days I had the heavy bag.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "She corrected my spelling in the birthday card. That was her way of reading it twice.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "It had not been a gift for me at all; he needed somebody to play the second part.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "The coach had seen everything. She was waiting to see whether I would say it.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "I always thought that the driver was late. He was waiting for the old man with the cane.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "He asked me the way, though he had lived there for thirty years. I think he wanted me to feel at home.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "m": "kind-as-m",
+       "w": "kind-as-w",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Things that are mended are looked at more often than things that are whole.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "In every family, it seems, one cup belongs to somebody without anybody having said so.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "A joke needs a person who does not laugh.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Whoever carries the map gets blamed for the rain.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Places grow small when one comes back; people say so, and it is true of cupboards as well.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Beginners play the notes, and good players play the gaps.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Most shortcuts are found by people who are lost.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "Waiting together is another thing than waiting side by side.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "q": "kind-as-q"
+      }
+     },
+     {
+      "t": "I still do not know whether he heard me.",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "Would I have gone back if the light had been out?",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "Why I kept the ticket, I cannot say.",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "Perhaps she knew. I have never found the right moment to ask.",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "Which of the two of us started to laugh? We each say it was the other.",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "To this day I wonder what was in the other box.",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "Was it a good idea? The boat has been lying in the yard for a year and says nothing.",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "I have told the story twenty times and am no longer certain that the dog was there.",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "m": "kind-as-m",
+       "o": "kind-as-o",
+       "w": "kind-as-w"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-thought-is-earned",
+   "can": "earn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "earn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "I look for my glasses for an hour. My little cousin points: they are on my head.",
+      "a": "She had known for an hour and enjoyed every minute of it.",
+      "no": {
+       "Never give up, for in the end everything will turn out well.": "fits-every-story",
+       "I had looked for an hour, and they were on my head.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "We bake a cake without a recipe. It is flat and hard. We eat it all.",
+      "a": "I have forgotten the good cakes; this one I could draw.",
+      "no": {
+       "The way is more important than the goal.": "fits-every-story",
+       "The cake was flat and hard, and nothing was left of it in the end.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bus drives off in front of me. The driver waves.",
+      "a": "I have never found out whether he meant it as a greeting or a goodbye.",
+      "no": {
+       "Every end is also a new beginning, as we all know.": "fits-every-story",
+       "The bus was gone, and the driver had waved at me out of his window as he drove off.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At the flea market I buy a jacket. In its pocket there is a list: “milk, nails, say sorry.”",
+      "a": "I wear the jacket and hope that he bought the milk last.",
+      "no": {
+       "One should always say sorry in good time.": "fits-every-story",
+       "It was a jacket with a list in it, and I bought it.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The power goes out. The whole house stands on the stairs and talks. When it comes back, all go in.",
+      "a": "For a week I listened for footsteps on the stairs.",
+      "no": {
+       "Friends are the most important thing in life, and nothing can replace them.": "fits-every-story",
+       "The light came back, and everybody went in again.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "I learn a song for weeks. At the concert I sing the second verse twice. Nobody notices.",
+      "a": "Only the pianist looked up, and she repeated the second verse, too.",
+      "no": {
+       "Practice makes perfect, and every beginning is hard, as they say.": "fits-every-story",
+       "I had sung the second verse twice.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "My uncle teaches me to whistle on a blade of grass. It takes a whole afternoon.",
+      "a": "I can do it now, but I need his silence for it.",
+      "no": {
+       "Nature gives us all that we need, if only we listen to it.": "fits-every-story",
+       "It took a whole afternoon until I could do it.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two of us carry a cupboard up five floors. On the fourth we notice that it belongs on the second.",
+      "a": "We are the only ones who know how light it is going down.",
+      "no": {
+       "Look before you leap, as wise people have always said.": "fits-every-story",
+       "We had carried it to the fourth floor, but it belonged on the second.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "At the museum I look at a painting for a long time. It is the fire plan.",
+      "a": "I did find it a little too red.",
+      "no": {
+       "Beauty lies in the eye of the beholder.": "fits-every-story",
+       "It was the fire plan and not a painting at all.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "I plant a bean and forget it. In June it has climbed up my bicycle.",
+      "a": "I walked until fall.",
+      "no": {
+       "Good things take time.": "fits-every-story",
+       "The bean had grown up my bicycle by June.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An old woman asks me to read her a letter aloud. It is a bill. She says: “What a lovely voice.”",
+      "a": "She had not wanted to know what was in it.",
+      "no": {
+       "Older people have a great deal to teach us all.": "fits-every-story",
+       "I read the letter to her, and it was a bill.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "We move the clock forward and forget the one in the kitchen. For months it shows the old hour.",
+      "a": "In the kitchen we always had an hour left.",
+      "no": {
+       "Time flies, and nobody can hold it.": "fits-every-story",
+       "The clock in the kitchen was an hour behind for months on end.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "I want to frighten my friend and hide. She does not come. I sit there until it is dark.",
+      "a": "In the end I was the one who jumped when the door opened.",
+      "no": {
+       "Who digs a pit for others falls into it himself.": "fits-every-story",
+       "I had hidden, and she did not come, and then it got dark.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "On the train a man sleeps against my shoulder. I miss my stop so as not to wake him.",
+      "a": "He got off at the next one, wide awake, and wished me a good day.",
+      "no": {
+       "Being kind to others costs nothing and gives us so very much.": "fits-every-story",
+       "He slept, and I missed my stop, where I should have got off.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Our team loses 0 to 9. On the way home all sing.",
+      "a": "At 0 to 3 we were still sad; somewhere around the sixth we were free.",
+      "no": {
+       "Taking part is what counts, not winning.": "fits-every-story",
+       "We had lost by nine goals, and we sang all the way home.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "I get a letter meant for the house next door and bring it over. We have lived side by side for six years.",
+      "a": "I had to read his name off the envelope.",
+      "no": {
+       "Neighbors should help each other whenever they can.": "fits-every-story",
+       "I took the letter next door, where it belonged.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "I learn to swim at thirty, in the children’s pool. A boy of five shows me how to breathe.",
+      "a": "He never asked why I could not do it; he only counted.",
+      "no": {
+       "It is never too late to learn something new in life.": "fits-every-story",
+       "I learned it at thirty, and he was five years old.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "I throw away an old key. The next day I find the box that it opened.",
+      "a": "Since then I have two boxes: one that is locked and one for keys.",
+      "no": {
+       "You only know what you had when it is gone.": "fits-every-story",
+       "I had thrown the key away one day too early.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "My sister and I share an umbrella. Each of us comes home with one wet arm.",
+      "a": "Each held it over the other a little too far.",
+      "no": {
+       "Sharing makes us happy, and whoever shares has more.": "fits-every-story",
+       "One of my arms was wet, and one of hers was wet, too.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "For the class photo I practice a smile. In the picture I am sneezing.",
+      "a": "It is the only photo of that year in which I can hear myself.",
+      "no": {
+       "Be yourself, for everyone else is taken.": "fits-every-story",
+       "I had practiced, and then I sneezed when it was taken.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "I sit in the wrong classroom for ten minutes. Nobody says anything. The lesson is good.",
+      "a": "I have been a little careful with the word “wrong” ever since.",
+      "no": {
+       "Mistakes are there so that we can learn from them.": "fits-every-story",
+       "I had been sitting in the wrong room for ten minutes.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A stranger returns my hat. It is not my hat. It fits.",
+      "a": "Somebody out there has mine, and I hope it fits as well.",
+      "no": {
+       "The world is full of good people if you look for them.": "fits-every-story",
+       "He gave me the hat, but it was not the one I had lost.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "I write down all that I do on one day. The list has 61 lines. “Looked out of the window” is not on it.",
+      "a": "I had left out the only thing that I wanted to do again.",
+      "no": {
+       "We should enjoy each day as if it were our last.": "fits-every-story",
+       "There were 61 lines, but the window was not among them.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "At the airport I hold up a sign with a name. A woman with another name comes with me.",
+      "a": "She said that mine was the friendliest sign.",
+      "no": {
+       "Life is full of surprises, and that is good.": "fits-every-story",
+       "She came with me, though her name was not on the sign.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The elevator is stuck. The six of us talk about soup. After twenty minutes it moves. We look at the floor again.",
+      "a": "I know how each of them makes soup, and not one name.",
+      "no": {
+       "In need one gets to know people as they really are.": "fits-every-story",
+       "It was stuck for twenty minutes, and then it went on up again.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "My grandfather gives me his watch. It runs ten minutes fast. “So that you have time,” he says.",
+      "a": "I have never set it right, and I am still late.",
+      "no": {
+       "A gift comes from the heart, and its price does not matter.": "fits-every-story",
+       "The watch was his, and it ran ten minutes fast.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "I water the plant in the office for a year. It is made of plastic.",
+      "a": "It did look better than the others.",
+      "no": {
+       "Do good without asking for thanks.": "fits-every-story",
+       "I had watered a plastic plant for a year without knowing it.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In the choir I only move my lips. Then the tenor beside me falls ill.",
+      "a": "That was how I found out that he had only been moving his lips, too.",
+      "no": {
+       "In a team everybody counts, whether large or small.": "fits-every-story",
+       "He was ill, and so I had to sing, although I had not planned to.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "I come back to my old school. The coat hooks hang at the height of my belt.",
+      "a": "I looked for mine and could not hang anything on it anymore.",
+      "no": {
+       "Childhood is the happiest time of our lives.": "fits-every-story",
+       "The hooks hung lower than I had remembered them.": "tells-it-again"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "We argue about the last cookie until the dog has eaten it.",
+      "a": "Since then we ask the dog first.",
+      "no": {
+       "When two quarrel, a third one is glad.": "fits-every-story",
+       "The dog ate the cookie while we were still arguing.": "tells-it-again"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-thing-second-look",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "something you do each day without looking, such as tying a knot or opening a lock"
+     },
+     {
+      "s": "a thing that you have mended, or that somebody mended for you"
+     },
+     {
+      "s": "a mix-up that turned out to be harmless"
+     },
+     {
+      "s": "a sound or a smell that belongs to one place"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your subject: {s} — something small and light, or made up",
+   "ask": "write the scene in six to eight sentences: what one could see, hear, smell or touch; no judgment such as nice or strange | leave a blank line | write three different thoughts, one sentence each: how I see myself now; how I see somebody else; a question that stays open | cross out each one that would fit under any story | keep one and join it to the scene | check three marks: the scene has at least three things for the senses; the thought names something from the scene; nobody could know from it a thing you want to keep to yourself | read it tomorrow: does the thought still follow?",
+   "watch": [
+    {
+     "see": "your thought is a saying that you have heard before",
+     "means": "sayings come first, since they lie ready",
+     "next": "ask: what surprised me in it?"
+    },
+    {
+     "see": "the scene explains itself so well that the thought is too much",
+     "means": "then the scene does the work",
+     "next": "let it end there"
+    },
+    {
+     "see": "nothing comes to your mind",
+     "means": "the subject may be too large",
+     "next": "take one minute of it: where were your hands?"
+    },
+    {
+     "see": "it turns into something heavy that you did not choose",
+     "means": "you may stop at any time",
+     "next": "put it away and take another subject; if it stays with you, talk to an adult you trust"
+    }
+   ],
+   "safety": "choose something small and light, or invent it; nobody has to write about a loss, a quarrel, family, faith, body or money; no real names of others; you need not show the text to anyone"
+  },
+  {
+   "id": "move-the-turn",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“We painted the boat in May. By June the paint had peeled. In July we painted it again, blue this time. My aunt said that a boat wants to be painted, not to be done.”",
+      "t": "I think she was talking about more than the boat."
+     },
+     {
+      "s": "“The recipe had a stain where the amount of salt stood. We guessed. We guessed again on Sunday. In the fall we knew.”",
+      "t": "Now I would not want to read what is under the stain."
+     },
+     {
+      "s": "“Every evening a man fed the ducks. One evening he did not come. The ducks stood at the edge and looked at me.”",
+      "t": "That is how one gets a job without applying for it."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a scene, invented: {s}\na thought that belongs to it: {t}",
+   "ask": "write version 1: scene, then thought | version 2: thought first, then the scene; change words so that it reads well | version 3: put the thought in the middle, between two moments | beside each write what the reader is waiting for while reading | choose one; write in one sentence what its place does | now invent a scene of your own of four sentences and put a thought where it does the same | check two marks: in version 2 the reader wants to know how it came to that thought; in your own scene the thought could not be moved without a loss",
+   "watch": [
+    {
+     "see": "all three seem equally good",
+     "means": "that can be",
+     "next": "which one would you read aloud?"
+    },
+    {
+     "see": "version 2 gives everything away",
+     "means": "then the thought is too plain at the start",
+     "next": "say only half of it there"
+    },
+    {
+     "see": "the middle version falls apart",
+     "means": "the thought stops the action",
+     "next": "make it shorter, or put it at a pause"
+    },
+    {
+     "see": "you changed the thought itself",
+     "means": "a new place can ask for new words",
+     "next": "fine, if it still grows out of the scene"
+    }
+   ],
+   "safety": "invent the scene, or take something small and light; use no real names of others"
+  }
+ ],
+ "left_out": {
+  "scene, summary, pace": "narrative-writing",
+  "details for the senses": "descriptive-writing",
+  "whether a text is moving or true": "not scored; nobody grades a life"
+ },
+ "sources": [
+  "from the page itself and plain reasoning; no outside page could be opened (one try failed)",
+  "all scenes and narrators are ours and invented"
+ ],
+ "lines": {
+  "kind": "The writer steps back from the scene. What kind of thought is it?",
+  "kind.m": "a then and a now of the writer",
+  "kind.o": "the look goes to somebody else",
+  "kind.w": "it leaves the scene and speaks of people or things in general",
+  "kind.q": "the writer does not know, and says so",
+  "kind.m1": "Then fear, now pleasure.",
+  "kind.m2": "The writer looks at maps in another way than before.",
+  "kind.m3": "From then on the writer chose.",
+  "kind.m4": "The toast is the same; the writer is not.",
+  "kind.m5": "A habit has begun.",
+  "kind.m6": "What mattered to the writer has shifted.",
+  "kind.m7": "Before and after are named.",
+  "kind.m8": "The writer finds a new side in himself or herself.",
+  "kind.o1": "The thought is about her.",
+  "kind.o2": "He appears in another light.",
+  "kind.o3": "The silent neighbor turns out to be attentive.",
+  "kind.o4": "What looked cold was care.",
+  "kind.o5": "His reason is seen now.",
+  "kind.o6": "The coach’s silence gets a meaning.",
+  "kind.o7": "The driver is judged anew.",
+  "kind.o8": "The old man’s question looks different now.",
+  "kind.w1": "It speaks of all mended things.",
+  "kind.w2": "From one cup to every family.",
+  "kind.w3": "The sentence holds for jokes in general.",
+  "kind.w4": "It says something about all who lead.",
+  "kind.w5": "It goes from one place to places.",
+  "kind.w6": "It speaks of players of every kind.",
+  "kind.w7": "From one walk to most shortcuts.",
+  "kind.w8": "The thought no longer needs these two people.",
+  "kind.q1": "The answer is missing, and that is said.",
+  "kind.q2": "It is asked and not answered.",
+  "kind.q3": "The writer has no explanation.",
+  "kind.q4": "It could be cleared up, but it has not been.",
+  "kind.q5": "The question stays between them.",
+  "kind.q6": "The box stays shut.",
+  "kind.q7": "The boat gives no answer.",
+  "kind.q8": "Even the memory is in doubt.",
+  "earn.i1": "Which thought grows out of this very scene?",
+  "earn.i1.why": "It sees the cousin in this scene.",
+  "earn.i2": "Which thought grows out of this very scene?",
+  "earn.i2.why": "Only this cake leads there.",
+  "earn.i3": "Which thought grows out of this very scene?",
+  "earn.i3.why": "The question hangs on this one wave.",
+  "earn.i4": "Which thought grows out of this very scene?",
+  "earn.i4.why": "The thought plays with these three words.",
+  "earn.i5": "Which thought grows out of this very scene?",
+  "earn.i5.why": "It shows what the dark evening left behind.",
+  "earn.i6": "Which thought grows out of this very scene?",
+  "earn.i6.why": "The view goes to the pianist, who saved it.",
+  "earn.i7": "Which thought grows out of this very scene?",
+  "earn.i7.why": "What was learned is more than the whistle.",
+  "earn.i8": "Which thought grows out of this very scene?",
+  "earn.i8.why": "A joke that only this cupboard allows.",
+  "earn.i9": "Which thought grows out of this very scene?",
+  "earn.i9.why": "The writer laughs at himself or herself in this scene.",
+  "earn.i10": "Which thought grows out of this very scene?",
+  "earn.i10.why": "The short line shows what the bean was worth to the writer.",
+  "earn.i11": "Which thought grows out of this very scene?",
+  "earn.i11.why": "It sees through the request.",
+  "earn.i12": "Which thought grows out of this very scene?",
+  "earn.i12.why": "Only this kitchen has that hour.",
+  "earn.i13": "Which thought grows out of this very scene?",
+  "earn.i13.why": "The trick turns round in this very scene.",
+  "earn.i14": "Which thought grows out of this very scene?",
+  "earn.i14.why": "The end of the scene says what kindness brought here.",
+  "earn.i15": "Which thought grows out of this very scene?",
+  "earn.i15.why": "It finds the moment when the mood changed.",
+  "earn.i16": "Which thought grows out of this very scene?",
+  "earn.i16.why": "The envelope shows how little they knew each other.",
+  "earn.i17": "Which thought grows out of this very scene?",
+  "earn.i17.why": "The thought is about this boy and his counting.",
+  "earn.i18": "Which thought grows out of this very scene?",
+  "earn.i18.why": "A small, funny result of this very loss.",
+  "earn.i19": "Which thought grows out of this very scene?",
+  "earn.i19.why": "The wet arms are read as a sign.",
+  "earn.i20": "Which thought grows out of this very scene?",
+  "earn.i20.why": "The sneeze gets a value.",
+  "earn.i21": "Which thought grows out of this very scene?",
+  "earn.i21.why": "The word “wrong” has changed for the writer.",
+  "earn.i22": "Which thought grows out of this very scene?",
+  "earn.i22.why": "It goes on thinking about these two hats.",
+  "earn.i23": "Which thought grows out of this very scene?",
+  "earn.i23.why": "The gap in this list says something.",
+  "earn.i24": "Which thought grows out of this very scene?",
+  "earn.i24.why": "The woman’s reason belongs to this scene.",
+  "earn.i25": "Which thought grows out of this very scene?",
+  "earn.i25.why": "Soup but no names: that is this elevator.",
+  "earn.i26": "Which thought grows out of this very scene?",
+  "earn.i26.why": "The thought keeps his sentence and smiles at it.",
+  "earn.i27": "Which thought grows out of this very scene?",
+  "earn.i27.why": "The writer does not give in; the joke needs this plant.",
+  "earn.i28": "Which thought grows out of this very scene?",
+  "earn.i28.why": "The scene turns, and he is seen anew.",
+  "earn.i29": "Which thought grows out of this very scene?",
+  "earn.i29.why": "The hook shows the time gone by without a saying.",
+  "earn.i30": "Which thought grows out of this very scene?",
+  "earn.i30.why": "A house rule that comes from this scene only."
+ }
+}

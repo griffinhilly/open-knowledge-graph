@@ -21,61 +21,85 @@ status: validated
 # Proportions in Similar Triangles
 
 ## Core Idea
-When two triangles are similar, all corresponding sides share the same scale factor. This allows us to find unknown side lengths by setting up and solving proportions. Key results include the Side-Splitter Theorem (a line parallel to one side of a triangle divides the other two sides proportionally) and the Triangle Angle Bisector Theorem (an angle bisector divides the opposite side in the ratio of the adjacent sides).
+Similar triangles have the same shape. Every side of one is multiplied by the same number to give the other. This number is the scale factor. So one pair of matching sides gives you all the others. A line parallel to one side of a triangle cuts the other two sides in the same ratio.
 
 ## How It's Best Learned
-Practice setting up proportions carefully: match corresponding sides by identifying which vertex maps to which. Introduce the scale factor as the common ratio. Apply to real-world problems (shadow problems, map scales, indirect measurement). Prove the Side-Splitter Theorem using AA similarity.
+1. Write the triangles in matching order, such as ABC and PQR.
+2. Write the pairs under each other: AB and PQ, BC and QR, CA and RP.
+3. Find the number from a pair you know. AB = 6 and PQ = 9 give 9 / 6 = 1.5. Use it for the others: BC = 8 gives QR = 8 · 1.5 = 12.
+4. For a parallel line, draw the small and the large triangle apart. Write AD on one and AB on the other.
+5. Test yourself: must the answer be larger or smaller?
+6. A line that halves the angle at A meets BC at D, so that BD/DC = AB/AC.
+
+If you are stuck, color the small triangle. Only its own sides belong in the top of the fraction.
 
 ## Common Misconceptions
-- Setting up proportions with non-corresponding sides, leading to incorrect ratios.
-- Confusing the scale factor with the actual side length.
-- Forgetting that all three ratios must be equal, not just two.
+- “AD/DB = DE/BC.” BC belongs to the whole triangle, so write AD/AB = DE/BC.
+- “3 more here, so 3 more there.” Multiply by the same number instead.
+- “The line that halves the angle halves the side.” It does so only when AB = AC.
+- “The side at the left matches the side at the left.” Match by equal angles or by the order of the letters.
 
 ## Questions
 
 ```yaml
-- question: "ΔABC ~ ΔPQR, with AB = 6, BC = 8, and PQ = 9. A student sets up the proportion 6/9 = 8/QR to find QR. What is the student doing correctly or incorrectly?"
+- question: "ABC and PQR are similar, in this order. AB = 6, BC = 8 and PQ = 9. Someone writes 6/9 = 8/QR. What do you say?"
   type: multiple-choice
   options:
-    - "This proportion is incorrect — the student should use AB/BC = PQ/QR (ratios within each triangle)"
-    - "This proportion is correct — AB corresponds to PQ and BC corresponds to QR, giving QR = 12"
-    - "This proportion is incorrect — the student should use AB/PQ = BC/QR but with the triangles switched"
-    - "This proportion cannot be solved without knowing a third side"
-  answer: 1
-  explanation: "In ΔABC ~ ΔPQR, A↔P, B↔Q, C↔R, so AB corresponds to PQ and BC corresponds to QR. The proportion AB/PQ = BC/QR gives 6/9 = 8/QR, so QR = 12. This is the correct cross-triangle proportion matching corresponding sides. Option A describes ratios within a single triangle, which also works but is a different setup."
+    - "Wrong, BC matches PR."
+    - "Wrong, it must be 9/6 = 8/QR."
+    - "Right, and QR = 12."
+    - "Right, and QR = 11."
+  answer: 2
+  explanation: "AB matches PQ, and BC matches QR. So QR = 8 · 9 / 6 = 12."
 
-- question: "In triangle ABC, segment DE is parallel to BC with D on AB and E on AC. If AD = 4, DB = 6, and AE = 5, what is EC?"
+- question: "DE is parallel to BC, with D on AB and E on AC. AD = 4, DB = 6 and AE = 5. How long is EC?"
   type: multiple-choice
   options:
-    - "EC = 3"
-    - "EC = 7.5"
-    - "EC = 5"
-    - "EC = 4"
+    - "7"
+    - "7.5"
+    - "3.3"
+    - "5"
   answer: 1
-  explanation: "By the Side-Splitter Theorem, a line parallel to one side of a triangle divides the other two sides proportionally: AD/DB = AE/EC. So 4/6 = 5/EC, giving EC = 5 × 6/4 = 7.5. The parallel line creates the same ratio on both sides of the triangle."
+  explanation: "The parts have the same ratio on both sides: 4/6 = 5/EC. So EC = 5 · 6 / 4 = 7.5."
 
-- question: "If ΔABC ~ ΔDEF and AB/DE = BC/EF, it is possible that AC/DF is a different ratio."
+- question: "ABC and DEF are similar, in this order. AB/DE and BC/EF are 2, but AC/DF may be 3."
   type: true-false
   answer: false
-  explanation: "When two triangles are similar, ALL pairs of corresponding sides share the same scale factor k. If AB/DE = BC/EF = k, then AC/DF must also equal k. The scale factor is a single constant that relates every pair of corresponding sides simultaneously. Two of the three ratios being equal forces the third to be equal as well — this is a direct consequence of similarity."
+  explanation: "In similar triangles all sides have the same factor, so AC/DF is 2 as well."
 
-- question: "When setting up proportions for similar triangles, you should identify corresponding sides using the similarity statement's vertex correspondence rather than matching sides that look similar in position in the diagram."
+- question: "To match sides, the order of the letters is safer than the place in the drawing."
   type: true-false
   answer: true
-  explanation: "Diagrams can be drawn in many orientations — a side that appears 'on the left' in one triangle may correspond to the side 'on the right' in the other. The similarity statement (e.g., ΔABC ~ ΔDEF) encodes the exact correspondence: A↔D, B↔E, C↔F, giving AB↔DE, BC↔EF, AC↔DF. Using the statement prevents mismatches that arise from reading visual position alone."
+  explanation: "A triangle may be turned or flipped. ABC and DEF in this order say that A goes with D, B with E and C with F."
 
-- question: "Explain why all three pairs of corresponding sides must share the same scale factor when two triangles are similar, rather than just requiring two pairs to match."
+- question: "DE is parallel to BC, with D on AB and E on AC. Why is AD/AB = AE/AC?"
   type: short-answer
-  answer: "Similarity means one triangle is a uniform scaling of the other — every distance is multiplied by the same scale factor k. This is not a property that can hold for two sides without holding for the third, because all three sides are transformed by the same multiplicative factor simultaneously. If two pairs of sides have the same ratio but the third does not, the triangles have different shapes — they are not similar."
-  explanation: "In practice, once you establish similarity (via AA, SSS similarity, or SAS similarity), you can use any one pair of corresponding sides to find k, then apply that k to all other pairs. The three equal ratios are not independent facts but three expressions of a single underlying transformation — the scaling that maps one triangle onto the other."
+  answer: "ADE and ABC share the angle at A. The angles at D and B are equal at the parallel lines. So the triangles are similar by AA, and matching sides have the same ratio."
+  explanation: "AD matches AB, and AE matches AC."
 ```
 
 ## Explainer
 
-You've already established from AA similarity (and SSS/SAS) that two triangles are similar when their angles match or their sides are proportional. Now you're extracting the practical payoff: if two triangles are similar, you can use the **scale factor** to find any unknown side. The scale factor k is the constant ratio between corresponding sides — if triangle ABC ~ triangle DEF, then DE/AB = EF/BC = FD/CA = k. This single number k encodes how the larger (or smaller) triangle stretches the original.
+A tree is too tall to measure, but its shadow is not. Similar triangles turn a short measurement into a long one, because one number multiplies every side.
 
-Setting up a proportion correctly requires matching corresponding vertices, not just matching sides by position in a diagram. The safest approach: use the similarity statement itself as a guide. If ΔABC ~ ΔDEF, then A↔D, B↔E, C↔F. So the proportion is AB/DE = BC/EF = AC/DF. A common error is pairing sides that look parallel or similarly placed in a figure but don't actually correspond — always trace back to the angle correspondence.
+Here is an example. A stick of 1 m stands upright and has a shadow of 1.5 m. At the same time, a tree has a shadow of 12 m. How tall is the tree?
 
-The **Side-Splitter Theorem** extends proportional reasoning into a triangle. If a line is parallel to one side of a triangle and intersects the other two sides, it divides those sides proportionally. Say line segment DE is parallel to BC in triangle ABC, with D on AB and E on AC. Then AD/DB = AE/EC. The proof uses AA similarity: triangle ADE ~ triangle ABC because the parallel line creates equal corresponding angles. Once you see DE as cutting out a smaller similar triangle from the top, the proportion falls out from the scale factor applied to each sub-segment.
+Stick and tree both stand upright, and the light comes down at the same angle. So the two triangles are similar by AA.
+The factor between the shadows is 12 / 1.5 = 8.
+The tree is 1 · 8 = 8 m tall.
+Never look into the sun when you work with shadows.
 
-The **Angle Bisector Theorem** is a different application of the same proportional logic: the bisector of an angle in a triangle divides the opposite side in the ratio of the two adjacent sides. If the bisector from A meets BC at point D, then BD/DC = AB/AC. This might seem surprising — it connects a ratio of segments to a ratio of sides that don't share an endpoint with those segments. The proof uses auxiliary parallel lines to create similar triangles, then applies the proportionality. Both theorems are powerful tools for indirect measurement: you don't need to physically measure something if you can identify a similar triangle (via shadows, mirrors, or scaled drawings) and solve the proportion instead.
+The same idea works inside one triangle. Draw DE parallel to BC, with D on AB and E on AC. Why are the sides cut in the same ratio?
+
+The angle at A is shared by ADE and ABC.
+The angles at D and B are corresponding angles at parallel lines, so they are equal.
+So ADE and ABC are similar by AA.
+So AD/AB = AE/AC.
+
+From this follows a rule for the parts: AD/DB = AE/EC. If AD = 4, DB = 6 and AE = 5, then EC = 7.5.
+
+Take care with one trap. DE belongs to the small triangle and BC to the large one. With AD = 4 and DB = 6, the whole side AB is 10. The factor from small to large is 10 / 4 = 2.5, not 6 / 4.
+
+The sentence turned around is true too. If a line cuts two sides in the same ratio, it is parallel to the third side.
+
+One more rule is about angles. A line from A halves the angle there and meets BC at D. Then BD/DC = AB/AC. So D lies nearer to the end of the shorter side.

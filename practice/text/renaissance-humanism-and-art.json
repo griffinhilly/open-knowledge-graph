@@ -1,0 +1,203 @@
+{
+ "title": "Ancient books and new art",
+ "intro": "You are learning how old books and close looking changed art in Italy. You also learn what stayed the same.",
+ "errors": {
+  "mixes-the-dates": {
+   "means": "Things may be in the wrong order.",
+   "next": "Write the years on a line."
+  },
+  "slips-in-reckoning": {
+   "means": "You may be off in the reckoning or in the century.",
+   "next": "Remember that the 1400s are the 15th century, and subtract again."
+  },
+  "mixes-the-names": {
+   "means": "One person or work may have been taken for another.",
+   "next": "Say who was the finder, writer, painter or sculptor."
+  },
+  "takes-lost-for-forgotten": {
+   "means": "You may have thought that the old books were gone altogether.",
+   "next": "Ask who had copied them."
+  },
+  "says-more-than-the-date": {
+   "means": "More may have been drawn from a date than it holds.",
+   "next": "Ask what is known for certain, since “about” leaves room."
+  },
+  "tell-as-a": {
+   "means": "Anything old or grand can seem to come from the ancients.",
+   "next": "Ask which old book or statue stands behind it."
+  },
+  "tell-as-f": {
+   "means": "Anything in or near a church can seem to be made for faith.",
+   "next": "Ask for whom and what it was made."
+  },
+  "tell-as-l": {
+   "means": "A lifelike detail can seem to come from looking.",
+   "next": "Ask what had to be seen with one’s own eyes."
+  }
+ },
+ "tasks": {
+  "on-the-line-of-time": {
+   "title": "On the line of time",
+   "about": "This checks that you can order works, finds and people by date and draw conclusions."
+  },
+  "where-does-it-come-from": {
+   "title": "Where does it come from?",
+   "about": "This checks that you can tell what comes from antiquity, from faith and from looking."
+  },
+  "two-madonnas": {
+   "title": "Old and new side by side",
+   "materials": "two pictures in a book or on the web, side by side, with paper and a pencil",
+   "setup": "Older one: {a}.\nYounger one: {b}.",
+   "say": "1. Say what both share.\n2. List five differences: size of the figures, floor, light, cloth and faces.\n3. Which could come from looking, and which from the ancients?\n4. Compare:\n{n}\n5. Write four sentences: what is new, what stayed and what you like in the older one.",
+   "watch": [
+    {
+     "see": "If you write that the older one is worse:",
+     "means": "It had another aim: to show the holy, not a room.",
+     "next": "Say what it does well."
+    },
+    {
+     "see": "If you list only things, not differences:",
+     "means": "A list for each picture is a start.",
+     "next": "Put them side by side: “Here … there …”."
+    },
+    {
+     "see": "If you say that one can see humanism in it:",
+     "means": "A picture does not say why.",
+     "next": "Write “this fits with” and name the detail."
+    }
+   ],
+   "safety": "If you search on the web, use the pages of the museum. Stop when something seems odd to you.",
+   "values": {
+    "the throne is a room, a heavy body sits in it, angels stand behind each other; gold stayed": "The throne is like a room, a heavy body sits in it and angels stand behind each other. The gold stayed.",
+    "a measured room with a Roman vault, light from one side; the holy subject stayed": "There is a measured room with a Roman vault and light from one side. The holy subject stayed.",
+    "a body you can walk around, a pose like old statues; it still tells a Bible story": "It is a body you can walk around, in a pose like old statues. It still tells a Bible story.",
+    "measured on people, checked against a Roman text; the love of order stayed": "It was measured on people and checked against a Roman text. The love of order stayed.",
+    "few large scenes with depth in place of many small ones; the Bible stayed": "There are few large scenes with depth in place of many small ones. The Bible stayed."
+   }
+  },
+  "mend-the-rebirth-claim": {
+   "title": "Mend the travel book",
+   "materials": "paper and pencil",
+   "setup": "A book for tourists says:\n“{x}”",
+   "say": "1. Who would like to hear that, and why?\n2. Which fact does not fit?\n3. Compare:\n{e}\n4. Write the sentence so that a historian and a tourist can both be content.\n5. What would you show them as proof, with place and year?",
+   "watch": [
+    {
+     "see": "If you put a new “all” in place of the old one:",
+     "means": "Each “all” and “never” needs a check.",
+     "next": "Write “many” or “hardly any”."
+    },
+    {
+     "see": "If you do not know who is right:",
+     "means": "Dates help more than praise.",
+     "next": "Lay out three works by year."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "monks copied them; Aristotle was taught at universities; new finds came on top": "Monks copied them, and Aristotle was taught at universities. New finds came on top.",
+    "most works were made for churches, and most humanists were believers": "Most works were made for churches, and most humanists were believers.",
+    "Petrarch found Cicero's letters in 1345, Giotto painted about 1310; it was a slow change": "Petrarch found Cicero’s letters in 1345, and Giotto painted about 1310. It was a slow change.",
+    "the word comes from the humanists themselves; the time built cathedrals and universities": "The word comes from the humanists themselves. That time built cathedrals and universities.",
+    "it was a small circle, mostly wealthy men; most people went on as before": "It was a small circle, mostly of wealthy men. Most people went on as before.",
+    "they took poses and rules, and checked them on living people": "They took poses and rules, and checked them on living people.",
+    "the year is not known; probably the 1440s": "The year is not known. It was probably in the 1440s."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much time lies between? Tap one. Then tap the check mark.",
+  "num.i1.why": "50 + 1345 is about 1,400.",
+  "num.i2": "How much time lies between? Tap one. Then tap the check mark.",
+  "num.i2.why": "55 + 1417 is nearly 1,500.",
+  "num.i3": "How much time lies between? Tap one. Then tap the check mark.",
+  "num.i3.why": "25 + 1490 is about 1,500.",
+  "num.i4": "Which century is that? Tap one. Then tap the check mark.",
+  "num.i4.why": "The 1300s are the 14th century.",
+  "num.i5": "Which century is that? Tap one. Then tap the check mark.",
+  "num.i5.why": "The 1400s are the 15th century.",
+  "num.i6": "Who came first? Tap one. Then tap the check mark.",
+  "num.i6.why": "Petrarch’s find came 72 years earlier.",
+  "num.i7": "Which one is closer to Petrarch's find of 1345? Tap one. Then tap the check mark.",
+  "num.i7.why": "Giotto’s is 35 years away, and Masaccio’s is 82.",
+  "num.i8": "Between which two is the larger gap? Tap one. Then tap the check mark.",
+  "num.i8.why": "The first gap is 15 years, and the second is 117.",
+  "num.i9": "How long was that? Tap one. Then tap the check mark.",
+  "num.i9.why": "1452 − 1425 = 27.",
+  "num.i10": "What can we say for certain? Tap one. Then tap the check mark.",
+  "num.i10.why": "“Probably” leaves room, but nobody works after death.",
+  "num.i11": "Could Donatello have seen it? Tap one. Then tap the check mark.",
+  "num.i11.why": "He died 24 years too early.",
+  "num.i12": "How did readers get Lucretius at first? Tap one. Then tap the check mark.",
+  "num.i12.why": "The press came a generation later.",
+  "num.i13": "Who had saved the poem? Tap one. Then tap the check mark.",
+  "num.i13.why": "Without their copy there was nothing to find.",
+  "num.i14": "What does that show? Tap one. Then tap the check mark.",
+  "num.i14.why": "The ancients were to answer questions of that day.",
+  "num.i15": "What was missing? Tap one. Then tap the check mark.",
+  "num.i15.why": "Teachers of Greek came later, many from Byzantium.",
+  "num.i16": "What did they bring? Tap one. Then tap the check mark.",
+  "num.i16.why": "They had kept both.",
+  "num.i17": "Which one is by Giotto? Tap one. Then tap the check mark.",
+  "num.i17.why": "Cimabue’s is the older one, so the second is Giotto’s.",
+  "num.i18": "Whose work is it? Tap one. Then tap the check mark.",
+  "num.i18.why": "It is the Holy Trinity in Florence.",
+  "num.i19": "After which ancient writer? Tap one. Then tap the check mark.",
+  "num.i19.why": "Vitruvius had written about the proportions of a body.",
+  "num.i20": "Whose work is it? Tap one. Then tap the check mark.",
+  "num.i20.why": "It is the David in the Bargello.",
+  "num.i21": "Whose work is it? Tap one. Then tap the check mark.",
+  "num.i21.why": "These are the Gates of Paradise.",
+  "num.i22": "What follows for this church? Tap one. Then tap the check mark.",
+  "num.i22.why": "The subjects stayed, and new was how they were shown.",
+  "num.i23": "What does that tell about “the ancients were lost”? Tap one. Then tap the check mark.",
+  "num.i23.why": "Much was known, but read with other questions.",
+  "num.i24": "Who says so today? Tap one. Then tap the check mark.",
+  "num.i24.why": "It was his word for his own purpose.",
+  "num.i25": "How long after the contest? Tap one. Then tap the check mark.",
+  "num.i25.why": "1425 − 1401 = 24.",
+  "num.i26": "What follows? Tap one. Then tap the check mark.",
+  "num.i26.why": "Works have a history after they are made.",
+  "num.i27": "How long after the upper part, 1860? Tap one. Then tap the check mark.",
+  "num.i27.why": "1952 − 1860 = 92.",
+  "num.i28": "What does a humanist do? Tap one. Then tap the check mark.",
+  "num.i28.why": "That is how the study of texts began.",
+  "num.i29": "What does that show? Tap one. Then tap the check mark.",
+  "num.i29.why": "One name does not speak for all.",
+  "num.i30": "How long is this stretch, roughly? Tap one. Then tap the check mark.",
+  "num.i30.why": "1490 − 1345 = 145, so it was no sudden change.",
+  "tell": "What does this part of a work or a life show most? Tap one. Then tap the check mark.",
+  "tell.a": "A text, form or story from Greece or Rome is taken up.",
+  "tell.f": "It is made for a church, a saint or a prayer.",
+  "tell.l": "Somebody looked closely and measured or drew.",
+  "tell.r1": "This form comes from Rome.",
+  "tell.r2": "This language comes from Rome.",
+  "tell.r3": "This story comes from antiquity.",
+  "tell.r4": "This pose comes from antiquity.",
+  "tell.r5": "This pattern comes from Rome.",
+  "tell.r6": "Plato was a Greek thinker.",
+  "tell.r7": "This is a Roman book on building.",
+  "tell.r8": "This is a Roman coin.",
+  "tell.r9": "This is a Roman poem.",
+  "tell.r10": "This is an ancient pattern.",
+  "tell.r11": "Prayer is what it is for.",
+  "tell.r12": "This is a prayer for help.",
+  "tell.r13": "This is a sign of faith.",
+  "tell.r14": "It serves their life in the order.",
+  "tell.r15": "Size shows rank in belief, not place in space.",
+  "tell.r16": "This is a call to pray.",
+  "tell.r17": "Everybody in church knew this sign.",
+  "tell.r18": "The doors were made for the baptistery.",
+  "tell.r19": "This is a sign of faith.",
+  "tell.r20": "It was made for the service.",
+  "tell.r21": "The painter watched the light there.",
+  "tell.r22": "This was seen and drawn.",
+  "tell.r23": "This was seen on a living body.",
+  "tell.r24": "This was seen outdoors.",
+  "tell.r25": "He measured.",
+  "tell.r26": "This was seen at home.",
+  "tell.r27": "This is a real face.",
+  "tell.r28": "It was watched for hours.",
+  "tell.r29": "This was seen on a model.",
+  "tell.r30": "She watched it while horses walked."
+ }
+}

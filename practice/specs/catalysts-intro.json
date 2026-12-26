@@ -1,0 +1,911 @@
+{
+ "topic": "catalysts-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a catalyst makes a reaction faster and is there again at the end",
+  "how": "it takes part on the way and opens another path with a lower hill (activation energy), so more meetings succeed",
+  "not": "it does not give more product in the end, and it does not make a reaction go that could not go at all",
+  "enzyme": "enzymes are the catalysts of living things, nearly all of them proteins; each fits only certain substances",
+  "choice": "where several reactions are possible, a catalyst can favor one of them, so it can change which product you mostly get",
+  "wear": "real catalysts wear out, get dirty or poisoned over time"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "reads energy hills and tables with and without a catalyst"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a catalyst from a used-up reactant and from a mere condition"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "plays a catalyst with paper shapes and counts it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends claims about catalysts"
+  }
+ },
+ "errors": {
+  "counts-it-as-used": {
+   "looks": "uses the catalyst up",
+   "suggests": "it is there again at the end",
+   "next": "how much of it is left?"
+  },
+  "faster-means-more": {
+   "looks": "lets it give more product",
+   "suggests": "the reactants set the amount",
+   "next": "how much was there at the start?"
+  },
+  "changes-the-ends": {
+   "looks": "moves the start or the end of the energy graph",
+   "suggests": "only the hill gets lower",
+   "next": "which part of the curve does it touch?"
+  },
+  "takes-heat-for-it": {
+   "looks": "takes warmth or grinding for a catalyst",
+   "suggests": "a catalyst is a substance",
+   "next": "could you put it in a jar?"
+  },
+  "any-will-do": {
+   "looks": "thinks that any catalyst suits any reaction",
+   "suggests": "they are choosy, enzymes above all",
+   "next": "does the shape fit?"
+  },
+  "tell-as-k": {
+   "looks": "puts it under “a catalyst”, wrongly",
+   "suggests": "being needed is not enough: is it still there, and is it a substance?",
+   "next": "is it a substance that is left at the end?"
+  },
+  "tell-as-u": {
+   "looks": "puts it under “a reactant that is used up”, wrongly",
+   "suggests": "small amounts may still be used up",
+   "next": "does it get less?"
+  },
+  "tell-as-b": {
+   "looks": "puts it under “only a condition”, wrongly",
+   "suggests": "a condition cannot be put in a jar; a catalyst can",
+   "next": "is it a substance at all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "with-and-without",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Hill without catalyst: 80 units. With catalyst: 50.",
+      "a": "30",
+      "no": {
+       "130": "changes-the-ends",
+       "80": "counts-it-as-used"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Reactants at 20, top at 90, products at 10.",
+      "a": "70",
+      "no": {
+       "90": "changes-the-ends",
+       "80": "faster-means-more"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Reactants at 20, top at 90, products at 10. A catalyst brings the top to 60.",
+      "a": "at 10",
+      "no": {
+       "at 40": "changes-the-ends",
+       "at 0": "faster-means-more"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Reactants at 60, products at 25, with or without a catalyst",
+      "a": "35 in both cases",
+      "no": {
+       "more with the catalyst": "faster-means-more",
+       "none with the catalyst": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2 g of a powder speeds up a reaction in a lab.",
+      "a": "2 g",
+      "no": {
+       "0 g": "counts-it-as-used",
+       "4 g": "faster-means-more"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Without catalyst: 60 mL gas in 30 min. With: the same mix for 3 min until it ends.",
+      "a": "60 mL",
+      "no": {
+       "600 mL": "faster-means-more",
+       "6 mL": "counts-it-as-used"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Without catalyst 30 min, with catalyst 3 min",
+      "a": "10 times",
+      "no": {
+       "27 times": "changes-the-ends",
+       "no faster, only more": "faster-means-more"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A + K → AK, then AK + B → AB + K",
+      "a": "K",
+      "no": {
+       "AK": "counts-it-as-used",
+       "B": "any-will-do"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A + K → AK, then AK + B → AB + K",
+      "a": "A + B → AB",
+      "no": {
+       "A + K → AB": "counts-it-as-used",
+       "B + K → AK": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One enzyme piece splits 100 sugars each second.",
+      "a": "6,000",
+      "no": {
+       "1, then it is gone": "counts-it-as-used",
+       "160": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An enzyme that splits milk sugar meets starch.",
+      "a": "hardly anything",
+      "no": {
+       "It splits starch as fast.": "any-will-do",
+       "It turns into starch.": "counts-it-as-used"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A dairy adds lactase to milk to make it lactose-free.",
+      "a": "It splits milk sugar into two sugars.",
+      "no": {
+       "It takes all the sugar out of the milk.": "counts-it-as-used",
+       "It warms the milk.": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An egg white is boiled. The enzymes in it stop working.",
+      "a": "Heat bends their shape.",
+      "no": {
+       "Heat uses them up as fuel.": "counts-it-as-used",
+       "Heat works in their place.": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Enzymes work at 37 °C. A factory heats to 400 °C for a like reaction.",
+      "a": "the great heat",
+      "no": {
+       "the reactants": "faster-means-more",
+       "the products": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A car’s converter holds a few grams of platinum metals.",
+      "a": "They are not used up.",
+      "no": {
+       "The car makes new ones.": "faster-means-more",
+       "They burn very slowly.": "counts-it-as-used"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The metal in a converter is spread as a thin film on a honeycomb.",
+      "a": "More surface touches the gas.",
+      "no": {
+       "The metal weighs more.": "faster-means-more",
+       "The gas gets hotter.": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Leaded gasoline ruined the converters of cars.",
+      "a": "It covered the surface.",
+      "no": {
+       "It made too much product.": "faster-means-more",
+       "It lowered the hill too far.": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ammonia is made over iron from nitrogen and hydrogen.",
+      "a": "still in the tank",
+      "no": {
+       "in the ammonia": "counts-it-as-used",
+       "in the hydrogen": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two gases can form X or Y. Over nickel mostly X forms, over copper mostly Y.",
+      "a": "A catalyst can favor one path.",
+      "no": {
+       "Copper is contained in Y.": "counts-it-as-used",
+       "All catalysts are alike.": "any-will-do"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“This catalyst makes gold from lead.”",
+      "a": "No catalyst makes that possible.",
+      "no": {
+       "It works, but very slowly.": "faster-means-more",
+       "It needs only more heat.": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Reaction R does not run at all, for the products lie far too high.",
+      "a": "It cannot make it go by itself.",
+      "no": {
+       "It brings the products down.": "changes-the-ends",
+       "It gives the missing energy.": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two tests: one with a brown powder, one without. Both at 20 °C.",
+      "a": "the amounts of the reactants",
+      "no": {
+       "the color of both cups": "any-will-do",
+       "the time that they take": "faster-means-more"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Before: 5 g powder. After: 5 g powder, and the reaction ran 8 times as fast.",
+      "a": "a catalyst",
+      "no": {
+       "a reactant": "counts-it-as-used",
+       "a product": "changes-the-ends"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Before: 5 g powder. After: 1 g powder.",
+      "a": "a reactant",
+      "no": {
+       "a catalyst": "counts-it-as-used",
+       "a mere condition": "takes-heat-for-it"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Grinding makes a reaction faster.",
+      "a": "No, it is no substance.",
+      "no": {
+       "Yes, it makes it faster.": "takes-heat-for-it",
+       "Yes, it is not used up.": "any-will-do"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Saliva starts to split starch in your mouth.",
+      "a": "an enzyme",
+      "no": {
+       "the warm tongue alone": "takes-heat-for-it",
+       "an acid that is used up": "counts-it-as-used"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A body has thousands of kinds of enzymes.",
+      "a": "Each fits only certain reactions.",
+      "no": {
+       "Each works only once and is gone.": "counts-it-as-used",
+       "Each makes more product.": "faster-means-more"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Curve 1: 0, 10, 20, 30, 40 mL. Curve 2: 0, 30, 40, 40, 40 mL.",
+      "a": "curve 2",
+      "no": {
+       "curve 1": "faster-means-more",
+       "both had it": "any-will-do"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Curve 1: 0, 10, 20, 30, 40 mL. Curve 2: 0, 30, 40, 40, 40 mL.",
+      "a": "the end amount",
+      "no": {
+       "the speed at the start": "changes-the-ends",
+       "the time to finish": "faster-means-more"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tunnel is dug through a mountain.",
+      "a": "the path with a catalyst",
+      "no": {
+       "the products": "changes-the-ends",
+       "the heat of the engine": "takes-heat-for-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "catalyst-or-what",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "k": "a catalyst",
+     "u": "a reactant that is used up",
+     "b": "only a condition"
+    },
+    "items": [
+     {
+      "t": "Exhaust gases become less harmful as they touch PLATINUM.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Milk sugar is split by LACTASE in a dairy.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Nitrogen and hydrogen turn to ammonia over IRON.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Starch begins to split in your mouth through AMYLASE.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Plant oil and hydrogen join over NICKEL in a factory.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "3 g of a BLACK POWDER speeds a reaction, and 3 g are found afterward.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "K joins A, then lets go when B comes: K",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Yeast splits sugar with its ENZYMES as dough rises.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Cells split hydrogen peroxide with CATALASE.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Cheese makers thicken milk with a few drops of RENNET.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A LEAF ENZYME ties carbon dioxide to a sugar piece, again and again.",
+      "g": "k",
+      "e": {
+       "u": "tell-as-u",
+       "b": "tell-as-b"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A nail rusts as it meets OXYGEN.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "CARBON MONOXIDE turns into CO₂ as it touches platinum.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Dough rises with yeast: the SUGAR in it",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "HYDROGEN and nitrogen turn to ammonia over iron.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "LACTOSE is split by lactase in a dairy.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "3 g of a WHITE POWDER goes in, and 1 g is found afterward.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A leaf builds sugar: CARBON DIOXIDE",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A glow stick shines: the HYDROGEN PEROXIDE in it",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A battery gets weak: the ZINC in it",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "METHANE burns in a gas heater.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Plant oil turns to a solid fat with HYDROGEN over nickel.",
+      "g": "u",
+      "e": {
+       "k": "tell-as-k",
+       "b": "tell-as-b"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Eggs set in BOILING HEAT.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Dough rises sooner in a WARM ROOM.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Silver chloride turns gray in BRIGHT LIGHT.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Gases react sooner under HIGH PRESSURE.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A lab reaction runs faster with STEADY STIRRING.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Water is split by ELECTRIC CURRENT.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Coal burns sooner after FINE GRINDING.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Milk keeps longer in the COLD.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A leaf builds sugar only in SUNSHINE.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A reaction is started by a SPARK.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Fruit ripens more slowly at a LOWER TEMPERATURE.",
+      "g": "b",
+      "e": {
+       "k": "tell-as-k",
+       "u": "tell-as-u"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-enzyme",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a square",
+      "o": "a round piece",
+      "r": "10 joined, 1 enzyme left; the round one does not lie flat"
+     },
+     {
+      "n": "a triangle",
+      "o": "a square piece",
+      "r": "10 joined, 1 enzyme left; the square does not fit"
+     },
+     {
+      "n": "a half circle",
+      "o": "a triangle",
+      "r": "10 joined, 1 enzyme left; the triangle leaves gaps"
+     },
+     {
+      "n": "two steps, like a stair",
+      "o": "a plain strip",
+      "r": "10 joined, 1 enzyme left; the strip sits crooked"
+     },
+     {
+      "n": "a narrow slot",
+      "o": "a wide strip",
+      "r": "10 joined, 1 enzyme left; the wide strip stays outside"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with round tips used sitting down",
+   "setup": "cut one card with a notch like this: {n}; this is your model of an enzyme. Cut 10 small pairs of slips that fit side by side into the notch",
+   "ask": "lay a pair into the notch, join the two slips, take them out, take the next pair | after 10 pairs count: slips joined, enzymes left | now lay a slip of another shape on it: {o} | compare: {r} | write one sentence for each: faster, not used up, choosy",
+   "watch": [
+    {
+     "see": "you count 11 things joined",
+     "means": "the enzyme does not belong to the product",
+     "next": "count the slips alone"
+    },
+    {
+     "see": "you ask why it is not simply done without the card",
+     "means": "you could do it in the air, only less neatly",
+     "next": "try three pairs that way and compare"
+    },
+    {
+     "see": "you crumple the enzyme to play boiling",
+     "means": "that is a good idea",
+     "next": "try to lay a pair in now"
+    }
+   ],
+   "safety": "paper only; hydrogen peroxide, the usual show for this topic, is for a teacher; learners watch a film"
+  },
+  {
+   "id": "mend-the-catalyst-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A catalyst takes no part in the reaction.",
+      "e": "it takes part on the way and is set free again"
+     },
+     {
+      "x": "A catalyst gives the reaction energy.",
+      "e": "it gives none; it opens a path with a lower hill"
+     },
+     {
+      "x": "With a catalyst you get more product.",
+      "e": "the same amount, sooner, if all reactants are used up"
+     },
+     {
+      "x": "A catalyst lasts forever.",
+      "e": "it is not used up by the reaction, but it can get dirty, clump or be poisoned"
+     },
+     {
+      "x": "Heat is the best catalyst.",
+      "e": "heat is no substance; it makes meetings harder, but it leaves the hill as it is"
+     },
+     {
+      "x": "All enzymes do the same job.",
+      "e": "each fits only certain substances"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a homework page says: “{x}”",
+   "ask": "draw a hill: start, top, end | which part of the drawing does the claim move? is that allowed? | compare: {e} | write the claim again",
+   "watch": [
+    {
+     "see": "your new curve ends lower",
+     "means": "then the products would be others",
+     "next": "only the top moves"
+    },
+    {
+     "see": "you write “speeds up” and stop",
+     "means": "add how",
+     "next": "a path with a lower hill"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "by how much is the hill lower? | Tap one. Then tap the check mark.",
+  "num.i1.why": "80 − 50",
+  "num.i2": "how high is the hill, seen from the start? | Tap one. Then tap the check mark.",
+  "num.i2.why": "90 − 20",
+  "num.i3": "where do the products lie now? | Tap one. Then tap the check mark.",
+  "num.i3.why": "start and end stay where they are",
+  "num.i4": "how much energy is given off? | Tap one. Then tap the check mark.",
+  "num.i4.why": "60 − 25; the hill does not count",
+  "num.i5": "how much of it can be filtered out at the end? | Tap one. Then tap the check mark.",
+  "num.i5.why": "it is not used up",
+  "num.i6": "how much gas forms with it? | Tap one. Then tap the check mark.",
+  "num.i6.why": "same amounts, same gas",
+  "num.i7": "how many times as fast is it? | Tap one. Then tap the check mark.",
+  "num.i7.why": "30 ÷ 3",
+  "num.i8": "which one is the catalyst? | Tap one. Then tap the check mark.",
+  "num.i8.why": "it goes in first and comes out last",
+  "num.i9": "what is the sum of both steps? | Tap one. Then tap the check mark.",
+  "num.i9.why": "K stands on both sides",
+  "num.i10": "how many can it split in a minute? | Tap one. Then tap the check mark.",
+  "num.i10.why": "100 × 60; it is free again each time",
+  "num.i11": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i11.why": "it fits only certain shapes",
+  "num.i12": "what does the lactase do? | Tap one. Then tap the check mark.",
+  "num.i12.why": "the pieces are glucose and galactose",
+  "num.i13": "why? | Tap one. Then tap the check mark.",
+  "num.i13.why": "an enzyme works by its shape",
+  "num.i14": "what do enzymes save? | Tap one. Then tap the check mark.",
+  "num.i14.why": "the hill is lower, so mild warmth will do",
+  "num.i15": "why do so few grams last for years? | Tap one. Then tap the check mark.",
+  "num.i15.why": "gases touch the metal, change and leave",
+  "num.i16": "what is that good for? | Tap one. Then tap the check mark.",
+  "num.i16.why": "the reaction runs at the surface",
+  "num.i17": "what did the lead do? | Tap one. Then tap the check mark.",
+  "num.i17.why": "the gases no longer reached the metal",
+  "num.i18": "where is the iron at the end? | Tap one. Then tap the check mark.",
+  "num.i18.why": "NH₃ holds no iron",
+  "num.i19": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i19.why": "the hills of the two paths are lowered differently",
+  "num.i20": "what is right? | Tap one. Then tap the check mark.",
+  "num.i20.why": "chemistry does not change one element into another",
+  "num.i21": "What is true of a catalyst here? Tap one. Then tap the check mark.",
+  "num.i21.why": "it gives no energy",
+  "num.i22": "what else must be equal? | Tap one. Then tap the check mark.",
+  "num.i22.why": "otherwise two things differ",
+  "num.i23": "what is the powder? | Tap one. Then tap the check mark.",
+  "num.i23.why": "faster, and not used up",
+  "num.i24": "what is the powder most likely? | Tap one. Then tap the check mark.",
+  "num.i24.why": "4 g were used up",
+  "num.i25": "is grinding a catalyst? | Tap one. Then tap the check mark.",
+  "num.i25.why": "it makes more surface",
+  "num.i26": "what does the work? | Tap one. Then tap the check mark.",
+  "num.i26.why": "its name is amylase",
+  "num.i27": "why so many? | Tap one. Then tap the check mark.",
+  "num.i27.why": "like keys for different locks",
+  "num.i28": "which one had the catalyst, if all else was equal? | Tap one. Then tap the check mark.",
+  "num.i28.why": "steeper at first, but the same end",
+  "num.i29": "what do both have in common? | Tap one. Then tap the check mark.",
+  "num.i29.why": "a catalyst does not change how much forms",
+  "num.i30": "what does the tunnel stand for? | Tap one. Then tap the check mark.",
+  "num.i30.why": "both valleys stay, the way is easier",
+  "tell.r1": "it stays in the converter",
+  "tell.r2": "an enzyme",
+  "tell.r3": "it stays in the tank",
+  "tell.r4": "an enzyme in saliva",
+  "tell.r5": "it is filtered out again",
+  "tell.r6": "not used up",
+  "tell.r7": "it is free again",
+  "tell.r8": "proteins that work again and again",
+  "tell.r9": "an enzyme",
+  "tell.r10": "its enzyme cuts one protein over and over",
+  "tell.r11": "the most common enzyme in leaves",
+  "tell.r12": "it ends up in the rust",
+  "tell.r13": "it gets less",
+  "tell.r14": "it is split",
+  "tell.r15": "it ends up in NH₃",
+  "tell.r16": "it is split",
+  "tell.r17": "2 g were used up",
+  "tell.r18": "it ends up in the sugar",
+  "tell.r19": "The peroxide reacts while the stick glows, so there is less and less of it.",
+  "tell.r20": "it turns into a zinc compound",
+  "tell.r21": "it ends as CO₂ and H₂O",
+  "tell.r22": "it joins the oil",
+  "tell.r23": "no substance",
+  "tell.r24": "no substance",
+  "tell.r25": "light brings energy",
+  "tell.r26": "more crowded",
+  "tell.r27": "it brings the particles together",
+  "tell.r28": "Electric current is no substance; it brings energy.",
+  "tell.r29": "more surface",
+  "tell.r30": "slower meetings",
+  "tell.r31": "light brings energy",
+  "tell.r32": "a push of energy",
+  "tell.r33": "no substance",
+  "tell": "what part does the thing in capitals play in this reaction? | Tap one. Then tap the check mark.",
+  "tell.k": "it makes the reaction faster and is there again",
+  "tell.u": "it gets less and ends up in the products",
+  "tell.b": "warmth, light, stirring, pressure or grinding: no substance that takes part"
+ },
+ "jobs": {
+  "number or prediction": "with-and-without",
+  "sorting with counterexamples": "catalyst-or-what",
+  "make": "paper-enzyme",
+  "find the error": "mend-the-catalyst-claim"
+ },
+ "left_out": {
+  "how one catalyst works in detail": "later course",
+  "other speed factors": "reaction-rate-factors"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+  "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+  "https://en.wikipedia.org/wiki/Catalytic_converter",
+  "https://en.wikipedia.org/wiki/Haber_process",
+  "https://en.wikipedia.org/wiki/Glow_stick (opened)",
+  "https://en.wikipedia.org/wiki/Rennet (opened)",
+  "https://en.wikipedia.org/wiki/RuBisCO (opened)",
+  "https://en.wikipedia.org/wiki/Enzyme (opened)"
+ ]
+}

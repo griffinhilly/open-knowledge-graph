@@ -1,0 +1,260 @@
+{
+ "title": "Push, obstacle and flow",
+ "intro": "You are learning how voltage and resistance set the current. You calculate, predict changes and test claims.",
+ "errors": {
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the rule divides or multiplies.",
+   "next": "Write the rule with its units first."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although this question divides.",
+   "next": "Say the rule in words. Then see which number is shared out."
+  },
+  "divides-the-wrong-way": {
+   "means": "You may have divided the other way round.",
+   "next": "Current = voltage ÷ resistance, and resistance = voltage ÷ current."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although this question multiplies.",
+   "next": "Ask whether a larger number here should give a larger answer."
+  },
+  "slips-a-place": {
+   "means": "Your answer is ten times too large or small, or more.",
+   "next": "Check each zero and decimal point, one unit at a time."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, although the rule does not add them.",
+   "next": "Write the rule first. Then put in the numbers."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have changed the number the wrong way.",
+   "next": "Try the rule with easy numbers to see which way it goes."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Find the number that changed, and its place in the rule."
+  },
+  "divides-twice": {
+   "means": "You may have divided twice.",
+   "next": "Only the ohms changed, so divide once."
+  },
+  "thinks-the-battery-gives-a-fixed-current": {
+   "means": "You may have kept the current as it was.",
+   "next": "A battery keeps its voltage. Work out volts ÷ ohms anew."
+  },
+  "lets-resistance-follow-the-voltage": {
+   "means": "You may have changed the resistance with the voltage.",
+   "next": "The ohms belong to the resistor. The current changes."
+  },
+  "forgets-the-thousand": {
+   "means": "You may have used milliamperes as amperes.",
+   "next": "Divide by 1,000 first."
+  },
+  "stops-one-step-early": {
+   "means": "You may have given the result of the first step.",
+   "next": "Read the question again and do the next step."
+  },
+  "adds-the-change": {
+   "means": "You may have added the change of voltage to the current.",
+   "next": "Volts and amperes differ. Find the resistance first."
+  },
+  "oh-as-u": {
+   "means": "Something made larger or added can suggest growth.",
+   "next": "Ask whether the push or the obstacle has changed."
+  },
+  "oh-as-d": {
+   "means": "Something made smaller or taken away can suggest a drop.",
+   "next": "Ask whether the push or the obstacle has changed."
+  },
+  "oh-as-s": {
+   "means": "Two changes may be named, or none may seem to matter.",
+   "next": "Work out volts ÷ ohms before and after."
+  }
+ },
+ "tasks": {
+  "steepness-is-resistance": {
+   "title": "Steepness is resistance",
+   "about": "x is the current in amperes and y is the voltage in volts. The fixed number, y ÷ x, is the resistance in ohms. Type the number only. A fraction or an exact decimal is fine."
+  },
+  "volts-amperes-ohms": {
+   "title": "Volts, amperes and ohms",
+   "about": "This checks that you can work out current, voltage or resistance, also after a change."
+  },
+  "current-up-or-down": {
+   "title": "Current up or down?",
+   "about": "This checks that you can predict the current from a change of voltage or resistance."
+  },
+  "line-or-curve": {
+   "title": "Line or curve?",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "These pairs were taken from a part in a circuit:\n{t}.",
+   "say": "1. Draw the points, with current to the right and voltage up.\n2. Join them. Is it a straight line through zero, or not?\n3. Work out voltage ÷ current for each pair where there is a current.\n4. Compare: {r}\n5. If the part obeys the law, what would the next pair be?\n6. Why does a perfect resistor in a simulator always give a line?",
+   "watch": [
+    {
+     "see": "If you judge by two points:",
+     "means": "Two points always fit a line.",
+     "next": "Use zero and all three."
+    },
+    {
+     "see": "If you say “it has no resistance” when the current is 0:",
+     "means": "It is the opposite, since it lets nothing through.",
+     "next": "Read 0 A at 20 V as a huge resistance."
+    },
+    {
+     "see": "If you see that the law is a rule for some parts only:",
+     "means": "Laws have limits.",
+     "next": "Ask which parts at home would not obey."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger.",
+   "values": {
+    "2 V: 0.5 A; 4 V: 1 A; 8 V: 2 A": "2 V: 0.5 A; 4 V: 1 A; 8 V: 2 A",
+    "2 V: 0.2 A; 4 V: 0.3 A; 8 V: 0.4 A": "2 V: 0.2 A; 4 V: 0.3 A; 8 V: 0.4 A",
+    "1 V: 0 A; 2 V: 0.02 A; 3 V: 0.3 A": "1 V: 0 A; 2 V: 0.02 A; 3 V: 0.3 A",
+    "3 V: 0.1 A; 6 V: 0.2 A; 12 V: 0.4 A": "3 V: 0.1 A; 6 V: 0.2 A; 12 V: 0.4 A",
+    "5 V: 0 A; 10 V: 0 A; 20 V: 0 A": "5 V: 0 A; 10 V: 0 A; 20 V: 0 A",
+    "obeys: always 4 Ω": "This part obeys the law: always 4 Ω.",
+    "a lamp wire: 10, about 13, 20 Ω: it gets hotter, the resistance grows": "This is a lamp wire: 10, about 13 and 20 Ω. It gets hotter, so its resistance grows.",
+    "an LED: nearly nothing at first, then very much; no fixed resistance": "This is an LED: nearly nothing at first, then very much. It has no fixed resistance.",
+    "obeys: always 30 Ω": "This part obeys the law: always 30 Ω.",
+    "a gap in the loop: no current at any of these": "There is a gap in the loop, so no current runs at any of these."
+   }
+  },
+  "mend-the-ohm-claim": {
+   "title": "Mend the circuit claim",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Which word or number is wrong?\n2. Give one case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it anew so that it always holds.\n5. Use the words push, obstacle and flow.",
+   "watch": [
+    {
+     "see": "If you turn the formula without asking what stays fixed:",
+     "means": "First say what was changed and what was held.",
+     "next": "Make a table with before and after."
+    },
+    {
+     "see": "If you say that voltage “flows”:",
+     "means": "Current flows. Voltage is a difference between two points.",
+     "next": "Say “voltage across” and “current through”."
+    },
+    {
+     "see": "If your case has numbers and a reason:",
+     "means": "That settles it.",
+     "next": "Make up a false claim of your own."
+    }
+   ],
+   "safety": "Use paper or a circuit simulator on a screen only. Build nothing with a battery. Do nothing at an outlet, a cord or a charger.",
+   "values": {
+    "12 V: through 6 Ω 2 A, through 24 Ω 0.5 A": "At 12 V, 6 Ω gets 2 A, and 24 Ω gets 0.5 A.",
+    "10 V and 2 A: 5 Ω; 20 V and 4 A: 5 Ω; both grow, the quotient stays": "10 V and 2 A give 5 Ω. 20 V and 4 A give 5 Ω. Both grow, and volts ÷ amperes stays.",
+    "voltage lies across it, current runs through it; an open switch has voltage across it and no current": "Voltage lies across it, and current runs through it. An open switch has voltage across it and no current.",
+    "lamp wire: 2 V, 0.2 A: 10 Ω; 8 V, 0.4 A: 20 Ω": "A lamp wire at 2 V and 0.2 A has 10 Ω. At 8 V and 0.4 A it has 20 Ω.",
+    "12 V: 6 Ω gives 2 A, 3 Ω gives 4 A": "At 12 V, 6 Ω gives 2 A and 3 Ω gives 4 A.",
+    "A battery always sends out the same current.": "A battery always sends out the same current.",
+    "R = V / I, so more voltage makes more resistance.": "R = V / I, so more voltage makes more resistance.",
+    "The current pushes the voltage through the resistor.": "The current pushes the voltage through the resistor.",
+    "Ohm’s law holds for every part.": "Ohm’s law holds for every part.",
+    "Half the resistance gives half the current.": "Half the resistance gives half the current."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i1.why": "Current = voltage ÷ resistance: 12 ÷ 6 = 2 A.",
+  "num.i2": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i2.why": "Current = voltage ÷ resistance: 6 ÷ 30 = 0.2 A.",
+  "num.i3": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i3.why": "Current = voltage ÷ resistance: 24 ÷ 8 = 3 A.",
+  "num.i4": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i4.why": "Current = voltage ÷ resistance: 10 ÷ 40 = 0.25 A.",
+  "num.i5": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Voltage = current × resistance: 0.5 × 20 = 10 V.",
+  "num.i6": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i6.why": "Voltage = current × resistance: 2 × 15 = 30 V.",
+  "num.i7": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i7.why": "Voltage = current × resistance: 0.1 × 60 = 6 V.",
+  "num.i8": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Voltage = current × resistance: 1.5 × 6 = 9 V.",
+  "num.i9": "How large is its resistance? Tap one. Then tap the check mark.",
+  "num.i9.why": "Resistance = voltage ÷ current: 12 ÷ 3 = 4 Ω.",
+  "num.i10": "How large is its resistance? Tap one. Then tap the check mark.",
+  "num.i10.why": "Resistance = voltage ÷ current: 24 ÷ 0.5 = 48 Ω.",
+  "num.i11": "How large is its resistance? Tap one. Then tap the check mark.",
+  "num.i11.why": "Resistance = voltage ÷ current: 120 ÷ 8 = 15 Ω.",
+  "num.i12": "How large is its resistance? Tap one. Then tap the check mark.",
+  "num.i12.why": "Resistance = voltage ÷ current: 6 ÷ 0.2 = 30 Ω.",
+  "num.i13": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i13.why": "3 times the push, 3 times the current: 0.2 × 3 = 0.6 A.",
+  "num.i14": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i14.why": "2 times the push, 2 times the current: 1.5 × 2 = 3 A.",
+  "num.i15": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i15.why": "4 times the push, 4 times the current: 0.4 × 4 = 1.6 A.",
+  "num.i16": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i16.why": "5 times the push, 5 times the current: 0.5 × 5 = 2.5 A.",
+  "num.i17": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i17.why": "The same push against 2 times the resistance: 0.6 ÷ 2 = 0.3 A.",
+  "num.i18": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i18.why": "The same push against 3 times the resistance: 1.2 ÷ 3 = 0.4 A.",
+  "num.i19": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i19.why": "The same push against 4 times the resistance: 2 ÷ 4 = 0.5 A.",
+  "num.i20": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The same push against 5 times the resistance: 3 ÷ 5 = 0.6 A.",
+  "num.i21": "How large is its resistance now? Tap one. Then tap the check mark.",
+  "num.i21.why": "Voltage and current both grow 2 times, so volts ÷ amperes stays 40 Ω.",
+  "num.i22": "How large is its resistance now? Tap one. Then tap the check mark.",
+  "num.i22.why": "Voltage and current both grow 3 times, so volts ÷ amperes stays 150 Ω.",
+  "num.i23": "How large is its resistance now? Tap one. Then tap the check mark.",
+  "num.i23.why": "Voltage and current both grow 4 times, so volts ÷ amperes stays 12 Ω.",
+  "num.i24": "How large is its resistance now? Tap one. Then tap the check mark.",
+  "num.i24.why": "Voltage and current both grow 2 times, so volts ÷ amperes stays 220 Ω.",
+  "num.i25": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i25.why": "5 mA = 0.005 A; 0.005 × 2,000 = 10 V.",
+  "num.i26": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i26.why": "20 mA = 0.02 A; 0.02 × 300 = 6 V.",
+  "num.i27": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i27.why": "2 mA = 0.002 A; 0.002 × 4,500 = 9 V.",
+  "num.i28": "How large is the voltage across it? Tap one. Then tap the check mark.",
+  "num.i28.why": "50 mA = 0.05 A; 0.05 × 100 = 5 V.",
+  "num.i29": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i29.why": "Resistance: 6 ÷ 2 = 3 Ω; current: 15 ÷ 3 = 5 A.",
+  "num.i30": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i30.why": "Resistance: 10 ÷ 0.5 = 20 Ω; current: 30 ÷ 20 = 1.5 A.",
+  "num.i31": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i31.why": "Resistance: 12 ÷ 3 = 4 Ω; current: 20 ÷ 4 = 5 A.",
+  "num.i32": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i32.why": "Resistance: 4 ÷ 0.2 = 20 Ω; current: 10 ÷ 20 = 0.5 A.",
+  "oh.u": "Every item has its own reason.",
+  "oh.r1": "The push is twice as large.",
+  "oh.r2": "A smaller obstacle lets more through.",
+  "oh.r3": "A thicker wire has more room, so less resistance.",
+  "oh.r4": "Less wire means less resistance.",
+  "oh.r5": "Four times the push against twice the ohms doubles the current.",
+  "oh.r6": "Fewer ohms are a smaller obstacle.",
+  "oh.r7": "Less resistance at the same voltage lets more through.",
+  "oh.r8": "Copper has less resistance than iron.",
+  "oh.r9": "Half the ohms give twice the current.",
+  "oh.r10": "The push grows and the obstacle stays.",
+  "oh.d": "Every item has its own reason.",
+  "oh.r11": "The same battery meets more resistance.",
+  "oh.r12": "The push gets smaller.",
+  "oh.r13": "Three times the wire has more resistance.",
+  "oh.r14": "Hot metal has more resistance.",
+  "oh.r15": "Twice the push against four times the ohms halves the current.",
+  "oh.r16": "The dirt is one more obstacle.",
+  "oh.r17": "A thinner wire has less room, so more resistance.",
+  "oh.r18": "Only a third of the push is left.",
+  "oh.r19": "The added ohms are a larger obstacle.",
+  "oh.r20": "Iron has more resistance than copper.",
+  "oh.s": "Every item has its own reason.",
+  "oh.r21": "Volts ÷ ohms gives the same number as before.",
+  "oh.r22": "A resistor’s ohms do not depend on its direction.",
+  "oh.r23": "Paint on the outside changes no ohms.",
+  "oh.r24": "Both halve, so volts ÷ ohms stays.",
+  "oh.r25": "The ohms are the same, whatever the material.",
+  "oh.r26": "It is 3 A before and after.",
+  "oh.r27": "The shape of the loop does not change its ohms.",
+  "oh.r28": "Both shrink alike, so volts ÷ ohms stays.",
+  "oh.r29": "A steady battery keeps a steady current.",
+  "oh.r30": "The push is the same as before.",
+  "oh": "What happens to the current? Tap one. Then tap the check mark."
+ }
+}

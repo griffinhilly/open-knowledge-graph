@@ -1,0 +1,193 @@
+{
+ "title": "Concision and clarity",
+ "intro": "You are learning to leave out words that do no work, and to keep the ones that do. Your reader gets the point sooner and does not get it wrong.",
+ "errors": {
+  "cuts-a-word-that-works": {
+   "means": "You may want to cut a small word that carries a fact, a limit or a doubt.",
+   "next": "Read the sentence without it. Is it still true, and does it say as much?"
+  },
+  "keeps-ballast": {
+   "means": "You may be keeping words that say nothing new because the sentence sounds fuller with them.",
+   "next": "Say the sentence without them and listen for what is missing."
+  },
+  "sees-a-hidden-verb-where-none-is": {
+   "means": "You may have seen a long phrase and expected a verb inside a noun.",
+   "next": "Look for a noun that could be the verb, as “decision” can be “decide.”"
+  },
+  "loses-a-fact": {
+   "means": "You chose a short version that has lost something. The shortest one can be tempting.",
+   "next": "Check who, what, when, how many and how sure, one by one."
+  },
+  "keeps-the-long-way": {
+   "means": "You chose a version that still says things twice. It may sound more complete.",
+   "next": "Underline the words that say something new."
+  }
+ },
+ "tasks": {
+  "cut-keep-or-turn": {
+   "title": "Cut, keep or turn",
+   "about": "This checks that you can tell whether words can go, must stay or hide a verb."
+  },
+  "shortest-that-says-it-all": {
+   "title": "Short and complete",
+   "about": "This checks that you can find a short version that says the same."
+  },
+  "words-cost-money": {
+   "title": "Pay by the word",
+   "materials": "paper and pencil",
+   "setup": "Imagine a message where you pay for every word.\nYour message:\n{m}\nYou may use {n} words.",
+   "say": "Underline what the reader must know: who, what, when, where. Write the message without greetings and small words. Count. Then write a normal note of one or two sentences with the same facts. Lay all three side by side. Which facts did the message lose? Which does the reader need? Could the reader do the right thing with your message alone?",
+   "watch": [
+    {
+     "see": "If you are over the limit:",
+     "means": "Some words may say one thing twice.",
+     "next": "Look for a pair like that: “not running” can go if “coming Tuesday” is there."
+    },
+    {
+     "see": "If the reader could misread it:",
+     "means": "It is too short.",
+     "next": "Spend one more word at that place and save one elsewhere."
+    },
+    {
+     "see": "If you lost a “not” or an “except”:",
+     "means": "That turns the message round.",
+     "next": "Put it back before anything else."
+    },
+    {
+     "see": "If the message sounds rude:",
+     "means": "That is the price of the form.",
+     "next": "Let your normal note be polite again."
+    }
+   ]
+  },
+  "short-but-foggy": {
+   "title": "Short but foggy",
+   "materials": "paper and pencil",
+   "setup": "Three short sentences:\n{a}\n{b}\n{c}",
+   "say": "For each, write two ways to read it, or two things a stranger cannot know. Think about {k}. Rewrite each so that only one reading is left, with no more words than you need. How many words did clearness cost? Make up one foggy sentence and mend it. Show it to a partner, or read it again tomorrow. What does it mean?",
+   "watch": [
+    {
+     "see": "If you see only one meaning:",
+     "means": "You have filled in the missing part yourself.",
+     "next": "Ask: how would I know that from the words?"
+    },
+    {
+     "see": "If your mended sentence has three clauses:",
+     "means": "You have explained too much.",
+     "next": "Keep the one fact that closes off the wrong reading."
+    },
+    {
+     "see": "If you added “really” or “exactly”:",
+     "means": "These words do not name anything.",
+     "next": "Put in a name, a number or a place."
+    },
+    {
+     "see": "If a friend would understand the short one:",
+     "means": "A friend knows the rest already.",
+     "next": "Write it for somebody who does not."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "weigh": "What should an editor do with the words in capitals? Tap one. Then tap the check mark.",
+  "weigh.g": "The sentence says just the same without them.",
+  "weigh.k": "Without them the sentence says something else, or less.",
+  "weigh.v": "The noun holds a verb that can do the work alone.",
+  "weigh.g1": "A gift costs nothing anyway, so “free” adds nothing.",
+  "weigh.k1": "Without “only,” cars would seem to be allowed.",
+  "weigh.v1": "The verb “decide” hides in “made a decision.”",
+  "weigh.g2": "“Whales breathe air” already states it as a fact.",
+  "weigh.k2": "Without “seemed to,” you claim that she did recognize me.",
+  "weigh.v2": "The verb “inspect” hides in “carry out an inspection of.”",
+  "weigh.k3": "Without “about,” the number would seem exact.",
+  "weigh.g3": "The verb “join” already means coming together.",
+  "weigh.v3": "The verb “damage” hides in “caused damage to.”",
+  "weigh.g4": "The “p.m.” already says that the time is after noon.",
+  "weigh.v4": "The verb “explain” hides in “gave an explanation of.”",
+  "weigh.k4": "High in the mountains, water boils at a lower temperature.",
+  "weigh.g5": "A square is a shape, so “in shape” adds nothing.",
+  "weigh.k5": "Without “some,” readers would think all patients were helped.",
+  "weigh.v5": "The verb “agree” hides in “came to an agreement.”",
+  "weigh.k6": "Without these words, the sentence would promise too much.",
+  "weigh.g6": "“I think” already says whose view it is.",
+  "weigh.v6": "The verb “discuss” hides in “held a discussion about.”",
+  "weigh.g7": "Planning always comes before the thing you plan.",
+  "weigh.k7": "Without “nearly,” the wall would be finished.",
+  "weigh.v7": "The verb “complain” hides in “made a complaint about.”",
+  "weigh.g8": "“Each” already means all of them, one by one.",
+  "weigh.v8": "The verb “improve” hides in “led to an improvement of.”",
+  "weigh.k8": "Without “third,” you would not know which pot to lift.",
+  "weigh.g9": "“Returned” already says that they came back.",
+  "weigh.k9": "Without “might,” it sounds like a promise.",
+  "weigh.v9": "The verb “choose” hides in “make a choice.”",
+  "weigh.g10": "“The reason is that” says it all.",
+  "weigh.k10": "Without “first,” the shop would be closed every Monday.",
+  "weigh.v10": "The verb “bark” hides in “gave a bark.”",
+  "weigh.g11": "“At this point” already means time here.",
+  "weigh.k11": "Without “unsigned,” the sentence has lost its news.",
+  "weigh.v11": "The verb “count” hides in “did a count of.”",
+  "short.i1": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i1.why": "“If” does the work of four words. The rain and the party both have to stay.",
+  "short.i2": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i2.why": "“About” must stay: nobody counted.",
+  "short.i3": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i3.why": "“A period of” says nothing. “Probably” was the doctor’s word.",
+  "short.i4": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i4.why": "The regret and the news both stay.",
+  "short.i5": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i5.why": "“Older” holds a fact and fits before the noun.",
+  "short.i6": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i6.why": "Two verbs, “tried” and “failed,” carry the sentence.",
+  "short.i7": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i7.why": "It is polite, and one knows at once what not to do.",
+  "short.i8": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i8.why": "Identical means the same in every way. “Alike” is weaker.",
+  "short.i9": "Which version is as short and leaves no doubt? Tap one. Then tap the check mark.",
+  "short.i9.why": "“Only” stands right before the thing it limits.",
+  "short.i10": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i10.why": "“Most” and “too” are needed, and “thought” is the verb inside “opinion.”",
+  "short.i11": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i11.why": "“Because” holds the reason in one word.",
+  "short.i12": "Which version is clear? Tap one. Then tap the check mark.",
+  "short.i12.why": "A few more or fewer words do not matter here; the reader must know who.",
+  "short.i13": "The painter wants to cut the sign. What can go? Tap one. Then tap the check mark.",
+  "short.i13.why": "Each part tells a swimmer something they need.",
+  "short.i14": "What would an editor who cuts “so, so” overlook? Tap one. Then tap the check mark.",
+  "short.i14.why": "The doubled word does its work here: it lets the friend hear a voice.",
+  "short.i15": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i15.why": "“Is” already says now. The reason is new and stays.",
+  "short.i16": "The writer wants to suggest it politely. Which version does that? Tap one. Then tap the check mark.",
+  "short.i16.why": "One polite word is enough. The order in “We begin earlier” is no longer a suggestion.",
+  "short.i17": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i17.why": "Slowly and without hurry are one thing, empty and nobody another.",
+  "short.i18": "You do not know who brought it. Which version is best? Tap one. Then tap the check mark.",
+  "short.i18.why": "“By somebody” tells nothing. The wrong house is the news.",
+  "short.i19": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i19.why": "“Although” keeps the contrast; “because of that” turns it into a reason.",
+  "short.i20": "Which is the shortest version that means the same? Tap one. Then tap the check mark.",
+  "short.i20.why": "The sign is about the leash. A sign that shuts out all dogs forbids more.",
+  "short.i21": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i21.why": "“Can” keeps the ability. “Changed” tells of the past.",
+  "short.i22": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i22.why": "Everybody can work out the nine. The numbers 12 and 3 have to stay.",
+  "short.i23": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i23.why": "Three words hold the event.",
+  "short.i24": "An editor writes: “He never forgets a face.” Has anything been lost? Tap one. Then tap the check mark.",
+  "short.i24.why": "Nothing new stood in “is a man who.”",
+  "short.i25": "This line stands in a story. Why may the repeating stay? Tap one. Then tap the check mark.",
+  "short.i25.why": "Repeating can be ballast in a report and a tool in a story. Ask what it does.",
+  "short.i26": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i26.why": "The list tells what to pack. “Cold” and “low temperature” are the same reason.",
+  "short.i27": "The writer means exactly: quite important, but said with care. What should happen? Tap one. Then tap the check mark.",
+  "short.i27.why": "“Not without” tones the claim down. The shorter “not important” would turn it round.",
+  "short.i28": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i28.why": "Day and reason stay. Rain always falls, and a canceled game was planned.",
+  "short.i29": "Short, but whose aunt? Which version mends it? Tap one. Then tap the check mark.",
+  "short.i29.why": "Clear comes before short. The name costs one word and ends the doubt.",
+  "short.i30": "Which is the shortest version that loses nothing? Tap one. Then tap the check mark.",
+  "short.i30.why": "The reader sees that it is a letter. The question alone does the work, with the month.",
+  "weigh.k12": "A cake is a thing. No verb hides in the word, and the cake is the news.",
+  "weigh.k13": "A key is a thing. No verb hides in the word, and without it nobody knows what the children got."
+ }
+}

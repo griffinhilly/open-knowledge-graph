@@ -1,0 +1,905 @@
+{
+ "topic": "invariants-and-monovariants-intro",
+ "learner": "self",
+ "understand": {
+  "inv": "an invariant is something that no allowed move changes: a sum, odd or even, a balance of colors",
+  "never": "if start and goal differ in it, the goal can never be reached; this proves it for all tries at once",
+  "notyes": "if start and goal agree in it, that alone does not prove that the goal can be reached; for that, show a way",
+  "mono": "a monovariant only ever goes one way (smaller at each step, or larger at each step); if there is also a limit, the process must stop",
+  "look": "places to look: odd or even, the sum, leftovers when dividing, a coloring",
+  "proof": "a proof has two lines: each allowed move leaves it as it is; start and goal differ in it"
+ },
+ "can": {
+  "reach": {
+   "claim": "explain",
+   "does": "finds out if a goal can be reached, and why not"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what never changes, what only goes one way, and what goes both ways"
+  },
+  "hunt": {
+   "claim": "explain",
+   "does": "plays a small puzzle on paper, finds what stays the same and writes the proof"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "shows that a process always ends, and sometimes even after how many steps"
+  }
+ },
+ "errors": {
+  "taken-for-possible": {
+   "looks": "says that the goal can be reached",
+   "suggests": "the goal looks close, or not much is missing",
+   "next": "look for something that no move changes, first of all odd or even"
+  },
+  "taken-for-impossible": {
+   "looks": "says that the goal can never be reached",
+   "suggests": "a few tries failed",
+   "next": "not finding a way is no proof; try from the goal backward"
+  },
+  "taken-for-fixed": {
+   "looks": "says that it never changes",
+   "suggests": "it stays the same in the first step",
+   "next": "test each kind of move, not only one"
+  },
+  "taken-for-one-way": {
+   "looks": "says that it only goes one way",
+   "suggests": "in the first steps it does",
+   "next": "look for a move that takes it back"
+  },
+  "taken-for-up-and-down": {
+   "looks": "says that it goes up and down",
+   "suggests": "something else in the story moves up and down",
+   "next": "watch only the thing in capitals"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-it-be-reached",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g1",
+    "groups": {
+     "y": "yes, there is a way",
+     "n": "no, it can never be reached"
+    },
+    "items": [
+     {
+      "t": "Seven coins, 3 show heads. A move turns over any two. Goal: all heads.",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Six coins, 3 show heads. A move turns over any two. Goal: all heads.",
+      "g": "n",
+      "w": "r2",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Five coins, all heads. A move turns over any two. Goal: just one tail.",
+      "g": "n",
+      "w": "r3",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Four coins, all tails. A move turns over any three. Goal: all heads.",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Six coins, one tail. A move turns over any four. Goal: all heads.",
+      "g": "n",
+      "w": "r5",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Five coins, two tails. A move turns over any four. Goal: all heads.",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A flea sits on 0. It jumps 6 or 9 to the left or right. Goal: 20.",
+      "g": "n",
+      "w": "r7",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A flea sits on 0. It jumps 5 or 8 to the left or right. Goal: 1.",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A flea sits on 1. It jumps 4 or 10 to the left or right. Goal: 100.",
+      "g": "n",
+      "w": "r9",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A flea sits on 2. It jumps 6 or 10 to the left or right. Goal: 0.",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Piles of 5, 3 and 2 chips. A move takes one chip to another pile. Goal: 4, 4 and 4.",
+      "g": "n",
+      "w": "r11",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Piles of 9, 1 and 2 chips. A move takes one chip to another pile. Goal: 4, 4 and 4.",
+      "g": "y",
+      "w": "r12",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "On the board: 1, 2, 3, 4, 5. A move wipes out two numbers and writes their sum. Goal: only 15 is left.",
+      "g": "y",
+      "w": "r13",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "On the board: 2, 4, 5, 9. A move wipes out two numbers and writes their sum. Goal: only 21 is left.",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "On the board: 1, 2, 3, 4, 5, 6. A move wipes out two and writes their difference. Goal: only 0 is left.",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "On the board: 1, 2, 3, 4. A move wipes out two and writes their difference. Goal: only 0 is left.",
+      "g": "y",
+      "w": "r16",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Dominoes cover two squares each. Goal: cover a board of 3 by 3.",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Dominoes cover two squares each. Goal: cover a board of 3 by 4.",
+      "g": "y",
+      "w": "r18",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A 4 by 4 checkerboard without two opposite corners. Goal: cover it with dominoes.",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A 4 by 4 checkerboard without two corners on the same side. Goal: cover it with dominoes.",
+      "g": "y",
+      "w": "r20",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A 5 by 5 checkerboard without its middle square. Goal: cover it with dominoes.",
+      "g": "y",
+      "w": "r21",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A 5 by 5 checkerboard without the square to the right of a corner. Goal: cover it with dominoes.",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A knight stands in a corner of a chessboard. Goal: back in the corner after 5 moves.",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A knight stands in a corner of a chessboard. Goal: back in the corner after 6 moves.",
+      "g": "y",
+      "w": "r24",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Five people. Goal: each shakes hands with exactly three of the others.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Six people. Goal: each shakes hands with exactly three of the others.",
+      "g": "y",
+      "w": "r26",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Seven people. Goal: each shakes hands with exactly two of the others.",
+      "g": "y",
+      "w": "r27",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Four lamps in a row, only the first is on. A button changes two neighbors. Goal: all off.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Four lamps in a row, the first and the last are on. A button changes two neighbors. Goal: all off.",
+      "g": "y",
+      "w": "r29",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A 3 by 3 grid of plus signs, but one corner is minus. A move changes all signs in a row or column. Goal: all plus.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A 3 by 3 grid. The top row is minus, the rest is plus. A move changes all signs in a row or column. Goal: all plus.",
+      "g": "y",
+      "w": "r31",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "A machine turns 3 red chips into 1 blue one, and back. You have 5 red and 1 blue. Goal: 3 red and 2 blue.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "A machine turns 3 red chips into 1 blue one, and back. You have 5 red and 1 blue. Goal: 8 red and no blue.",
+      "g": "y",
+      "w": "r33",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Three cups in a row, all upside down. A move turns over any two cups. Goal: all three upright.",
+      "g": "n",
+      "w": "r34",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     },
+     {
+      "t": "Start with 10. A move adds 7 or takes away 3. Goal: 11.",
+      "g": "y",
+      "w": "r35",
+      "e": {
+       "n": "taken-for-impossible"
+      }
+     },
+     {
+      "t": "Start with 50. A move adds 12 or takes away 8. Goal: 75.",
+      "g": "n",
+      "w": "r36",
+      "e": {
+       "y": "taken-for-possible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stays-or-moves",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "g2",
+    "groups": {
+     "c": "it never changes (invariant)",
+     "o": "at each step it goes the same way (monovariant)",
+     "b": "it can go up and also down"
+    },
+    "items": [
+     {
+      "t": "Water is poured from jug to jug, and none is spilled. ALL THE WATER TOGETHER",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A sheet of paper is folded again and again. THE AREA OF PAPER, counted with all layers",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Two players trade cards, one for one. HOW MANY CARDS ADA HAS",
+      "g": "c",
+      "w": "r3",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A move turns over two coins. WHETHER THE NUMBER OF HEADS IS ODD OR EVEN",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A bishop moves on a chessboard. THE COLOR OF ITS SQUARE",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You add 5 to a number again and again. ITS LEFTOVER WHEN DIVIDED BY 5",
+      "g": "c",
+      "w": "r6",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You take a number from one pile and add it to another. THE SUM OF THE PILES",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Children in a ring all move one seat to the left. THE NUMBER OF EMPTY SEATS",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Two dancers face each other. When one steps forward, the other steps back just as far. THE DISTANCE BETWEEN THEM",
+      "g": "c",
+      "w": "r9",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You cut a string into two, three, four pieces and use none up. THE LENGTH OF ALL PIECES TOGETHER",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You swap the numbers on two cards in a row of cards. THE SUM OF THE ROW",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "o": "taken-for-one-way",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You break a bar of chocolate along its lines, one piece at a time. THE NUMBER OF PIECES",
+      "g": "o",
+      "w": "r12",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A tournament: whoever loses a game is out. HOW MANY PLAYERS ARE STILL IN",
+      "g": "o",
+      "w": "r13",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You divide by a number and keep the leftover, then divide by that, and so on. THE LEFTOVER",
+      "g": "o",
+      "w": "r14",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "In a row of cards you swap two neighbors only if the larger one stands on the left. PAIRS THAT STAND THE WRONG WAY ROUND",
+      "g": "o",
+      "w": "r15",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A crossword is filled in, and nothing is erased. HOW MANY FIELDS ARE EMPTY",
+      "g": "o",
+      "w": "r16",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You wipe out two numbers on the board and write their sum. HOW MANY NUMBERS ARE THERE",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "A candle burns, and nobody adds wax. ITS WEIGHT",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You write down a whole number and then always a larger one. THE LAST NUMBER WRITTEN",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "You halve a cake, then one of the halves, then one of the quarters. THE SMALLEST PIECE",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Tic-tac-toe is played. HOW MANY FIELDS ARE STILL FREE",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Friends join a chain of hands, and nobody lets go. THE NUMBER OF HANDS THAT HOLD ANOTHER",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "c": "taken-for-fixed",
+       "b": "taken-for-up-and-down"
+      }
+     },
+     {
+      "t": "Cars drive into a parking lot and out again. HOW MANY CARS ARE INSIDE",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "A game is played to twenty points. THE LEAD OF THE BLUE TEAM",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "You turn over one coin after the other, any you like. THE NUMBER OF HEADS",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "An elevator serves ten floors all day. THE FLOOR IT IS ON",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "You shuffle a row of cards by swapping any two. PAIRS THAT STAND THE WRONG WAY ROUND",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "A piggy bank is filled and also used. THE MONEY IN IT",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "A chess king walks over the board as he likes. HIS DISTANCE FROM THE LEFT EDGE",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "You add 7 or take away 4, as you like. THE NUMBER YOU HAVE",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "A library lends books and gets them back. BOOKS ON THE SHELVES",
+      "g": "b",
+      "w": "r31",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "You erase and write in a sudoku until it is right. HOW MANY FIELDS ARE EMPTY",
+      "g": "b",
+      "w": "r32",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "The tide comes in and goes out. THE DEPTH OF THE WATER AT THE PIER",
+      "g": "b",
+      "w": "r33",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     },
+     {
+      "t": "You double a number or take away 10, as you like, starting at 11. THE NUMBER YOU HAVE",
+      "g": "b",
+      "w": "r34",
+      "e": {
+       "c": "taken-for-fixed",
+       "o": "taken-for-one-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hunt-the-invariant",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "six coins in a row, five heads and one tail; a move turns over any two",
+      "g": "all heads",
+      "i": "is the number of tails odd or even?",
+      "x": "a move changes the number of tails by 2, by 0 or by -2\nso it stays odd; at the goal it is 0, and 0 is even"
+     },
+     {
+      "p": "the numbers 1 to 6 on a sheet; a move crosses out two and writes their difference (larger minus smaller)",
+      "g": "only 0 is left",
+      "i": "how many odd numbers stand there?",
+      "x": "two odd ones go and an even one comes; one odd and one even go and an odd one comes; two even ones go and an even one comes\nso the number of odd ones stays odd (3 at the start), and 0 alone would give none"
+     },
+     {
+      "p": "a board of 4 by 4 squares, colored like a chessboard, two opposite corners cut off; a move lays a domino on two neighbors",
+      "g": "the board is covered",
+      "i": "how many squares of each color are free?",
+      "x": "a domino always covers one of each color\n8 of one color and 6 of the other are free; that difference stays 2, and at the goal it would be 0"
+     },
+     {
+      "p": "five friends; a move is a handshake between two",
+      "g": "each has shaken exactly three hands",
+      "i": "add up what each friend has counted: odd or even?",
+      "x": "each handshake adds 2 to this sum, so it stays even\nthe goal would be 5 × 3 = 15"
+     }
+    ]
+   },
+   "materials": "coins or paper circles with two sides, paper and pencil",
+   "setup": "the puzzle: {p}\nthe goal: {g}",
+   "ask": "try for five minutes; write down each move | you will not get there; but “I did not find it” is no proof | look for something that no move changes; a hint: {i} | write line 1: what does each allowed move do to it? | write line 2: what is it at the start, and what would it be at the goal? | compare: {x} | change the start or the goal so that the puzzle can be solved, and show the moves",
+   "watch": [
+    {
+     "see": "you think you have reached the goal",
+     "means": "go through your moves once more",
+     "next": "was each one allowed by the rule?"
+    },
+    {
+     "see": "your line 1 speaks of one move only",
+     "means": "a proof needs every kind of move",
+     "next": "make a list of the kinds: what can the two coins, numbers or squares be like?"
+    },
+    {
+     "see": "your changed puzzle has the same invariant at start and goal, but you find no way",
+     "means": "equal values do not promise a way",
+     "next": "change the goal a little more, or look for a second invariant"
+    },
+    {
+     "see": "you found another invariant",
+     "means": "there is often more than one",
+     "next": "check it on each kind of move; if it holds, it is just as good"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-must-stop",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a pile of 6 counters; a move splits a pile into two; go on until all piles are single",
+      "m": "the number of piles",
+      "x": "each move adds one pile, from 1 up to 6\nso there are always exactly 5 moves, however you split"
+     },
+     {
+      "p": "the same with 6 counters; at each split write down (first new pile) × (second new pile), and add these numbers up at the end",
+      "m": "pairs of counters that lie in the same pile",
+      "x": "at the start 15 pairs lie together, at the end none\na split into a and b parts exactly a × b pairs, and no pair is parted twice\nso the sum is always 15"
+     },
+     {
+      "p": "cards with 4, 2, 5, 1, 3 in a row; a move swaps two neighbors, but only if the larger one stands on the left",
+      "m": "pairs, near or far, in which the larger one stands on the left",
+      "x": "here 6 such pairs; each move puts one of them right and touches no other\nso it ends after exactly 6 moves, with 1, 2, 3, 4, 5"
+     },
+     {
+      "p": "a bar of chocolate drawn with 3 by 4 fields; a move breaks one piece along a line",
+      "m": "the number of pieces",
+      "x": "each break adds one piece, from 1 up to 12\nso there are always exactly 11 breaks"
+     }
+    ]
+   },
+   "materials": "small things to count, or cards of paper, and a sheet",
+   "setup": "{p}",
+   "ask": "play it twice, as differently as you can; count the moves | what is the same both times? | watch this number: {m}; what does each move do to it? | where does it start, and what stops it? | write it as a proof: at each move it ...; it cannot go beyond ...; so ... | compare: {x} | try it with 7 or with another start: what do you expect? write it down before you play",
+   "watch": [
+    {
+     "see": "your two games had different numbers of moves",
+     "means": "in these puzzles that cannot be",
+     "next": "look for a move that you did not count, or one that the rule does not allow"
+    },
+    {
+     "see": "you only say “it gets less and less”",
+     "means": "something can get less for ever, as when you always halve",
+     "next": "say also what the limit is, and that it moves in whole steps"
+    },
+    {
+     "see": "your result for 7 does not fit",
+     "means": "that is a good test",
+     "next": "go through it with 3 first, where you can see everything"
+    },
+    {
+     "see": "it seems clear to you without a proof",
+     "means": "then the proof will be short",
+     "next": "write it all the same: two sentences are enough"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "loops in programs": "later pages",
+  "the 8 by 8 board": "told on the page; the card and the game use smaller boards that fit on paper"
+ },
+ "sources": [
+  "every “can” and “never” in the first game found by a program that searches all moves; plain reasoning",
+  "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem"
+ ],
+ "lines": {
+  "g1.r1": "3 heads, 5 heads, 7 heads: turn over two tails each time.",
+  "g1.r2": "Two coins change the number of heads by 2, 0 or -2. It stays odd, and 6 is even.",
+  "g1.r3": "The number of tails starts at 0 and stays even. One is odd.",
+  "g1.r4": "Leave out another coin each time: after four moves each coin has been turned three times.",
+  "g1.r5": "Four coins change the number of tails by an even number. It stays odd, so it is never 0.",
+  "g1.r6": "Turn one tail and three heads: four tails are left. Then turn just these four.",
+  "g1.r7": "Each jump is divisible by 3, so it only lands on numbers divisible by 3. 20 is not.",
+  "g1.r8": "Two jumps of 8 to the right, three of 5 to the left: 16 - 15 = 1.",
+  "g1.r9": "Even jumps from an odd number lead to odd numbers only.",
+  "g1.r10": "2 + 10 = 12, and two jumps of 6 to the left lead to 0.",
+  "g1.r11": "The chips stay ten in all. The goal needs twelve.",
+  "g1.r12": "There are twelve chips at both ends. Move five from the large pile.",
+  "g1.r13": "The sum of all numbers never changes, and it is 15. So this always happens.",
+  "g1.r14": "The sum of all numbers on the board stays 20.",
+  "g1.r15": "The number of odd numbers on the board stays odd, so the last one is odd.",
+  "g1.r16": "2 - 1 = 1 and 4 - 3 = 1, then 1 - 1 = 0.",
+  "g1.r17": "Nine squares are an odd number, and dominoes cover an even one.",
+  "g1.r18": "Three rows with two dominoes in each.",
+  "g1.r19": "Opposite corners have the same color: 8 of one and 6 of the other are left. A domino takes one of each.",
+  "g1.r20": "One domino lies between the missing corners, and three full rows are left.",
+  "g1.r21": "Go round the middle in rings: 8 squares inside and 16 outside, both closed rings.",
+  "g1.r22": "Corners have the color with 13 squares, their neighbors the one with 12. So 13 and 11 are left.",
+  "g1.r23": "Each move changes the color of the square. After 5 moves it stands on the other color.",
+  "g1.r24": "Go one move out and back again, three times.",
+  "g1.r25": "Counted per person that gives 15. Each handshake counts for two people, so the count must be even.",
+  "g1.r26": "Make two groups of three. Each person shakes hands with all three of the other group.",
+  "g1.r27": "They stand in a ring, and each shakes hands with both neighbors.",
+  "g1.r28": "Changing two lamps keeps an odd number odd. The number of lamps that are on is never 0.",
+  "g1.r29": "Press 1 and 2, then 2 and 3, then 3 and 4.",
+  "g1.r30": "Look at the 2 by 2 block with the minus in it. Each move changes 0 or 2 of its signs. So its minus signs stay an odd number.",
+  "g1.r31": "One move on the top row is enough.",
+  "g1.r32": "Count a blue chip as 3: the worth stays 5 + 3 = 8. The goal is worth 9.",
+  "g1.r33": "Turn the blue chip into three red ones: 5 + 3 = 8.",
+  "g1.r34": "The number of upright cups changes by 2 or not at all. It stays even, and 3 is odd.",
+  "g1.r35": "10 + 7 = 17, then two times minus 3 gives 11.",
+  "g1.r36": "Both steps are divisible by 4, so the leftover when dividing by 4 stays 2. For 75 it is 3.",
+  "g1": "You may make as many moves as you like. Can the goal be reached? Tap one. Then tap the check mark.",
+  "g1.y": "yes, there is a way",
+  "g1.n": "no, it can never be reached",
+  "g2.r1": "What leaves one jug is in another. The total stays.",
+  "g2.r2": "Folding moves the paper, it does not take any away.",
+  "g2.r3": "For each card she gives, she gets one.",
+  "g2.r4": "It changes by 2 or by 0, so odd stays odd and even stays even.",
+  "g2.r5": "A step along the diagonal always leads to the same color.",
+  "g2.r6": "Adding 5 makes one more group of five, and the leftover stays.",
+  "g2.r7": "One pile loses what the other gains.",
+  "g2.r8": "Seats are swapped, but none is added or left out.",
+  "g2.r9": "One step closer and one step away cancel out.",
+  "g2.r10": "A cut makes more pieces, not more string.",
+  "g2.r11": "The same numbers stand there, only in other places.",
+  "g2.r12": "Each break turns one piece into two: one more every time.",
+  "g2.r13": "Each game sends one player home, and nobody comes back.",
+  "g2.r14": "A leftover is always smaller than what you divided by.",
+  "g2.r15": "Each such swap puts just one pair right.",
+  "g2.r16": "With each letter there is one less.",
+  "g2.r17": "Two go and one comes: one less at each move.",
+  "g2.r18": "It loses wax as long as it burns.",
+  "g2.r19": "The rule says so: each is larger than the one before.",
+  "g2.r20": "It is halved at each step.",
+  "g2.r21": "Each move fills one, and none is ever cleared.",
+  "g2.r22": "Each new friend adds two.",
+  "g2.r23": "One comes, one goes: both happen.",
+  "g2.r24": "It grows when blue scores and shrinks when the others do.",
+  "g2.r25": "A tail turned over adds one, a head turned over takes one away.",
+  "g2.r26": "It rides up and down.",
+  "g2.r27": "A swap can bring order or undo it.",
+  "g2.r28": "It grows with each coin put in and shrinks with each one taken out.",
+  "g2.r29": "He can step away from the edge and back to it.",
+  "g2.r30": "One of the two moves makes it larger, the other smaller.",
+  "g2.r31": "Lending makes them fewer, bringing back makes them more.",
+  "g2.r32": "Erasing makes one more, writing one less.",
+  "g2.r33": "It rises and falls again and again.",
+  "g2.r34": "22 is more than 11, and then 12 is less than 22.",
+  "g2": "What becomes of the thing in capitals, step by step? Tap one. Then tap the check mark.",
+  "g2.c": "it never changes (invariant)",
+  "g2.o": "at each step it goes the same way (monovariant)",
+  "g2.b": "it can go up and also down"
+ }
+}

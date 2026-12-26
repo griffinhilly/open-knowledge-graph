@@ -1,0 +1,233 @@
+{
+  "title": "How words reach things",
+  "intro": "You are learning how a word gets hold of its thing: by fitting, by a handed-on name or by pointing.",
+  "errors": {
+    "taken-for-description": {
+      "means": "Words that describe stand in the sentence, so it can seem to go by fitting.",
+      "next": "Ask: would somebody else be meant if they fitted better?"
+    },
+    "taken-for-chain": {
+      "means": "A name, or something like one, occurs in the sentence.",
+      "next": "Ask: was there a naming, and is just this name used?"
+    },
+    "taken-for-pointing": {
+      "means": "The speaker talks about something near.",
+      "next": "Ask: could you understand it with closed eyes?"
+    },
+    "follows-the-other-view": {
+      "means": "Both answers can sound natural in the story.",
+      "next": "Cover the story and say first what this view goes by: fitting or handing on."
+    },
+    "gives-it-to-a-bystander": {
+      "means": "The storyteller stands at the start of the tale.",
+      "next": "Ask: was the name given to the storyteller?"
+    },
+    "nobody-is-meant": {
+      "means": "An old or doubtful story can make a name seem empty.",
+      "next": "Ask what this view goes by. Is there somebody of that kind?"
+    }
+  },
+  "tasks": {
+    "what-leads-to-the-thing": {
+      "title": "What leads there?",
+      "about": "This checks whether you can tell fitting, a handed-on name and pointing apart."
+    },
+    "whom-does-the-name-pick-out": {
+      "title": "Whom does the name pick out?",
+      "about": "This checks what two views say when what people believe is false."
+    },
+    "biography-of-a-name": {
+      "title": "Life of a name",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A name: {n}.",
+      "say": "Make up the story of this name in four steps or more. Include the first use, a mistake or change, and today.\nDraw a chain of people with speech bubbles.\nWho used the name knowing nothing true of the bearer, the thing named? Whom did they speak of?\nIdeas:\n{x}\nIs a description of the bearer still true?\nWrite what speaks for the chain view and what troubles it.",
+      "watch": [
+        {
+          "see": "If everybody in your chain knows everything:",
+          "means": "Then the chain is not tested.",
+          "next": "Let one of them know the name only."
+        },
+        {
+          "see": "If the name has ended up with another thing:",
+          "means": "That happens, and the chain view has to explain how.",
+          "next": "Mark the link where it slipped."
+        },
+        {
+          "see": "If you asked what the name really means:",
+          "means": "A word may have a meaning, but a name has a bearer.",
+          "next": "Write “was called so because ...” and “today it is ...” on two lines."
+        },
+        {
+          "see": "If your story is about a real person in your life:",
+          "means": "A made-up one is better here.",
+          "next": "Change the names."
+        }
+      ],
+      "values": {
+        "naming: people went “to the mill”\nhanded on by maps and letters\ntoday nobody thinks of flour": "Naming: people went “to the mill.”\nHanded on by maps and letters.\nToday nobody thinks of flour.",
+        "two namings, one word: two chains\na sentence can be about either\nwhat decides? the chain, or whom the speaker has in mind": "Two namings, one word: two chains.\nA sentence can be about either.\nWhat decides: the chain, or who the speaker has in mind?",
+        "the first occasion is forgotten; the chain still holds": "The first time is forgotten, and the chain still holds.",
+        "the chain slipped; a new custom grew; today the name belongs to the island": "The chain slipped and a new custom grew. Today the name belongs to the island."
+      }
+    },
+    "it-was-all-false": {
+      "title": "It was all false",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Think of {p}.",
+      "say": "Write two or three descriptions of what people usually know.\nSuppose they are all false.\nWhom do people mean by the name, on the description view? On the chain view?\nCompare:\n{x}\nSay a sentence with the name. Which answer sounds more natural?\nGive the other view its best reply. It might say, “the one whom people call ...”\nWhen is the description view clearly better? Look at “the tallest tree.”",
+      "watch": [
+        {
+          "see": "If you said the name is then empty:",
+          "means": "That is one answer.",
+          "next": "Ask of whom the false things were told."
+        },
+        {
+          "see": "If “the one whom people call so” solves everything for you:",
+          "means": "Critics find that it goes in a circle.",
+          "next": "Write their question: why do people call that one so?"
+        },
+        {
+          "see": "If you want one view for all words:",
+          "means": "Many thinkers use more than one.",
+          "next": "List words that go by fitting and words that go by handing on."
+        },
+        {
+          "see": "If you looked the person up:",
+          "means": "Looking up is good for facts, but this task works with supposing.",
+          "next": "Write “suppose that ...” above your page."
+        }
+      ],
+      "values": {
+        "an ancient poet of whom one knows only his poems": "an ancient poet known only by poems",
+        "description view: whoever wrote the poems\nchain view: the one who was called so\nif they were written by another, they part": "Description view: whoever wrote the poems.\nChain view: the one who was called so.\nIf another wrote them, the views part.",
+        "description view: if nobody fits, the name is empty\nchain view: the queen at the start of the chain, however false the legends": "Description view: if nobody fits, the name is empty.\nChain view: the queen at the start of the chain, however false the legends.",
+        "the two views part as soon as another one saw it first": "The two views part as soon as someone else saw it first.",
+        "a hero in a tale of whom one does not know whether he ever lived": "a hero in a tale, who may never have lived",
+        "chain view: does the chain begin with a person or with a storyteller?\ndescription view: is there anybody who fits?": "Chain view: does the chain begin with a person or a storyteller?\nDescription view: is there anybody who fits?"
+      }
+    }
+  },
+  "lines": {
+    "g1.r1": "Nobody knows yet who it will be. Whoever fits, gets it.",
+    "g1.r2": "It is meant even if nobody has found it.",
+    "g1.r3": "No name, only a condition.",
+    "g1.r4": "One finds it by checking what fits.",
+    "g1.r5": "If the boat is sold, another person is meant.",
+    "g1.r6": "It is meant before anybody knows it.",
+    "g1.r7": "Every year someone else may fit.",
+    "g1.r8": "If an older one is found, the words lead to that one.",
+    "g1.r9": "They do not know who it is, and still they speak of somebody.",
+    "g1.r10": "Nobody has seen or named it. The description is enough.",
+    "g1.r11": "Whoever made that call is meant, even if nobody knows who it was.",
+    "g1.r12": "None of us has met him. The name came to us through many mouths and books.",
+    "g1.r13": "You know no feature of hers, only the name that was handed down.",
+    "g1.r14": "Nothing princely is needed. It is simply his name.",
+    "g1.r15": "It keeps the name without fitting it.",
+    "g1.r16": "You could not say which physicist. The name does it.",
+    "g1.r17": "Somebody began to say “Old Tom,” and the others took it up.",
+    "g1.r18": "The looks changed. The name goes back to the day on which the ship got it.",
+    "g1.r19": "The name does not check whether it is still true.",
+    "g1.r20": "Only the name has come down.",
+    "g1.r21": "She got the name, whatever the calendar says.",
+    "g1.r22": "He bears the name, and the word little does not fit.",
+    "g1.r23": "One has to follow the eyes.",
+    "g1.r24": "It is what the speaker has in the hand.",
+    "g1.r25": "A nod toward a table shows whom he means.",
+    "g1.r26": "Only the hand that reaches out makes it clear.",
+    "g1.r27": "One must see where Kim is looking.",
+    "g1.r28": "The tap shows the spot.",
+    "g1.r29": "He holds it up. He knows neither a name nor what it is for.",
+    "g1.r30": "Whoever hears it now knows what is meant.",
+    "g1.r31": "His hands do the choosing.",
+    "g1.r32": "The smile picks her out among the waiting.",
+    "g1.r33": "Without the finger one would not know beside what.",
+    "g1": "Look at the words in capitals. How do they get to what they pick out? Tap one. Then tap the check mark.",
+    "g1.d": "by fitting: whoever or whatever the description is true of",
+    "g1.c": "by a name that was once given and has been handed on",
+    "g1.p": "by the situation: a finger, a glance, what lies before one",
+    "g2.i1": "Description view: a name picks out whoever fits what people link with it. Whom does “Old Marn” pick out? Tap one. Then tap the check mark.",
+    "g2.i1.why": "What people link with the name is true of Ilse. This view goes by fitting.",
+    "g2.i2": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Old Marn” pick out? Tap one. Then tap the check mark.",
+    "g2.i2.why": "The name was given to Marn and has been handed on from there. That the story is false does not change it.",
+    "g2.i3": "Description view: a name picks out whoever fits what people link with it. Whom does “Berta Lund” pick out? Tap one. Then tap the check mark.",
+    "g2.i3.why": "What people link with the name is true of Pasang. This view goes by fitting.",
+    "g2.i4": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Berta Lund” pick out? Tap one. Then tap the check mark.",
+    "g2.i4.why": "The name was given to Berta and has been handed on from there. That the story is false does not change it.",
+    "g2.i5": "Description view: a name picks out whoever fits what people link with it. Whom does “Tarim” pick out? Tap one. Then tap the check mark.",
+    "g2.i5.why": "What people link with the name is true of Oda. This view goes by fitting.",
+    "g2.i6": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tarim” pick out? Tap one. Then tap the check mark.",
+    "g2.i6.why": "The name was given to Tarim and has been handed on from there. That the story is false does not change it.",
+    "g2.i7": "Description view: a name picks out whoever fits what people link with it. Whom does “Captain Voss” pick out? Tap one. Then tap the check mark.",
+    "g2.i7.why": "What people link with the name is true of Jem. This view goes by fitting.",
+    "g2.i8": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Captain Voss” pick out? Tap one. Then tap the check mark.",
+    "g2.i8.why": "The name was given to Voss and has been handed on from there. That the story is false does not change it.",
+    "g2.i9": "Description view: a name picks out whoever fits what people link with it. Whom does “Lio” pick out? Tap one. Then tap the check mark.",
+    "g2.i9.why": "What people link with the name is true of Runa. This view goes by fitting.",
+    "g2.i10": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Lio” pick out? Tap one. Then tap the check mark.",
+    "g2.i10.why": "The name was given to Lio and has been handed on from there. That the story is false does not change it.",
+    "g2.i11": "Description view: a name picks out whoever fits what people link with it. Whom does “Dr. Hale” pick out? Tap one. Then tap the check mark.",
+    "g2.i11.why": "What people link with the name is true of Noor. This view goes by fitting.",
+    "g2.i12": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Dr. Hale” pick out? Tap one. Then tap the check mark.",
+    "g2.i12.why": "The name was given to Hale and has been handed on from there. That the story is false does not change it.",
+    "g2.i13": "Description view: a name picks out whoever fits what people link with it. Whom does “Pell” pick out? Tap one. Then tap the check mark.",
+    "g2.i13.why": "What people link with the name is true of Greta. This view goes by fitting.",
+    "g2.i14": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Pell” pick out? Tap one. Then tap the check mark.",
+    "g2.i14.why": "The name was given to Pell and has been handed on from there. That the story is false does not change it.",
+    "g2.i15": "Description view: a name picks out whoever fits what people link with it. Whom does “Sana” pick out? Tap one. Then tap the check mark.",
+    "g2.i15.why": "What people link with the name is true of Emil. This view goes by fitting.",
+    "g2.i16": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Sana” pick out? Tap one. Then tap the check mark.",
+    "g2.i16.why": "The name was given to Sana and has been handed on from there. That the story is false does not change it.",
+    "g2.i17": "Description view: a name picks out whoever fits what people link with it. Whom does “Quill” pick out? Tap one. Then tap the check mark.",
+    "g2.i17.why": "What people link with the name is true of Udo. This view goes by fitting.",
+    "g2.i18": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Quill” pick out? Tap one. Then tap the check mark.",
+    "g2.i18.why": "The name was given to Quill and has been handed on from there. That the story is false does not change it.",
+    "g2.i19": "Description view: a name picks out whoever fits what people link with it. Whom does “Mira Stone” pick out? Tap one. Then tap the check mark.",
+    "g2.i19.why": "What people link with the name is true of Aldo. This view goes by fitting.",
+    "g2.i20": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Mira Stone” pick out? Tap one. Then tap the check mark.",
+    "g2.i20.why": "The name was given to Mira and has been handed on from there. That the story is false does not change it.",
+    "g2.i21": "Description view: a name picks out whoever fits what people link with it. Whom does “Fenn” pick out? Tap one. Then tap the check mark.",
+    "g2.i21.why": "What people link with the name is true of Tova. This view goes by fitting.",
+    "g2.i22": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Fenn” pick out? Tap one. Then tap the check mark.",
+    "g2.i22.why": "The name was given to Fenn and has been handed on from there. That the story is false does not change it.",
+    "g2.i23": "Description view: a name picks out whoever fits what people link with it. Whom does “Barnaby” pick out? Tap one. Then tap the check mark.",
+    "g2.i23.why": "What people link with the name is true of Ines. This view goes by fitting.",
+    "g2.i24": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Barnaby” pick out? Tap one. Then tap the check mark.",
+    "g2.i24.why": "The name was given to Barnaby and has been handed on from there. That the story is false does not change it.",
+    "g2.i25": "Description view: a name picks out whoever fits what people link with it. Whom does “Kato” pick out? Tap one. Then tap the check mark.",
+    "g2.i25.why": "What people link with the name is true of Sumi. This view goes by fitting.",
+    "g2.i26": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Kato” pick out? Tap one. Then tap the check mark.",
+    "g2.i26.why": "The name was given to Kato and has been handed on from there. That the story is false does not change it.",
+    "g2.i27": "Description view: a name picks out whoever fits what people link with it. Whom does “Rolf” pick out? Tap one. Then tap the check mark.",
+    "g2.i27.why": "What people link with the name is true of Nils. This view goes by fitting.",
+    "g2.i28": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Rolf” pick out? Tap one. Then tap the check mark.",
+    "g2.i28.why": "The name was given to Rolf and has been handed on from there. That the story is false does not change it.",
+    "g2.i29": "Description view: a name picks out whoever fits what people link with it. Whom does “Lady Wren” pick out? Tap one. Then tap the check mark.",
+    "g2.i29.why": "What people link with the name is true of Bo. This view goes by fitting.",
+    "g2.i30": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Lady Wren” pick out? Tap one. Then tap the check mark.",
+    "g2.i30.why": "The name was given to Wren and has been handed on from there. That the story is false does not change it.",
+    "g2.i31": "Description view: a name picks out whoever fits what people link with it. Whom does “Osric” pick out? Tap one. Then tap the check mark.",
+    "g2.i31.why": "What people link with the name is true of Lark. This view goes by fitting.",
+    "g2.i32": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Osric” pick out? Tap one. Then tap the check mark.",
+    "g2.i32.why": "The name was given to Osric and has been handed on from there. That the story is false does not change it.",
+    "g2.i33": "Description view: a name picks out whoever fits what people link with it. Whom does “Tull” pick out? Tap one. Then tap the check mark.",
+    "g2.i33.why": "There was never a dragon, so nobody fits. By this view the name is then empty.",
+    "g2.i34": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tull” pick out? Tap one. Then tap the check mark.",
+    "g2.i34.why": "If somebody was once called so and the name was handed on, it still leads to Tull. The tale is then a false tale about Tull.",
+    "g2.i35": "Description view: a name picks out whoever fits what people link with it. Whom does “Ottla” pick out? Tap one. Then tap the check mark.",
+    "g2.i35.why": "There was never such a loaf, so nobody fits. By this view the name is then empty.",
+    "g2.i36": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Ottla” pick out? Tap one. Then tap the check mark.",
+    "g2.i36.why": "If somebody was once called so and the name was handed on, it still leads to Ottla. The tale is then a false tale about Ottla.",
+    "g2.i37": "Description view: a name picks out whoever fits what people link with it. Whom does “Jorin” pick out? Tap one. Then tap the check mark.",
+    "g2.i37.why": "There was never such a walk, so nobody fits. By this view the name is then empty.",
+    "g2.i38": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Jorin” pick out? Tap one. Then tap the check mark.",
+    "g2.i38.why": "If somebody was once called so and the name was handed on, it still leads to Jorin. The tale is then a false tale about Jorin.",
+    "g2.i39": "Description view: a name picks out whoever fits what people link with it. Whom does “Vera Holt” pick out? Tap one. Then tap the check mark.",
+    "g2.i39.why": "Here the belief is true: Vera built the lighthouse. So the one who fits is the bearer of the name.",
+    "g2.i40": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Vera Holt” pick out? Tap one. Then tap the check mark.",
+    "g2.i40.why": "The name was given to Vera and has been handed on from there. Sem only passed on the story.",
+    "g2.i41": "Description view: a name picks out whoever fits what people link with it. Whom does “Tomas Reed” pick out? Tap one. Then tap the check mark.",
+    "g2.i41.why": "Here the belief is true: Tomas planted the tree. So the one who fits is the bearer of the name.",
+    "g2.i42": "Chain view: a name picks out the one to whom it was given and from whom it was handed on. Whom does “Tomas Reed” pick out? Tap one. Then tap the check mark.",
+    "g2.i42.why": "The name was given to Tomas and has been handed on from there. Anna only passed on the story."
+  }
+}

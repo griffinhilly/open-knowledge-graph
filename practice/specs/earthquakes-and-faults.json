@@ -1,0 +1,950 @@
+{
+ "topic": "earthquakes-and-faults",
+ "learner": "self",
+ "understand": {
+  "slip": "rock on both sides of a fault is held by friction and bends; when it slips, the stored energy runs off as waves",
+  "place": "the hypocenter (focus) lies in the ground where the slip begins; the epicenter is the point on the surface above it",
+  "waves": "P waves are faster and mostly weaker, S waves come later and shake harder; the gap tells the distance, about 8 km for each second, but not the direction; three stations give the place",
+  "magnitude": "one number for each quake; each whole step means 10 times the swing on the record and about 32 times the energy",
+  "intensity": "how hard it shakes at a place; many values for each quake; distance, ground and buildings matter",
+  "predict": "nobody can give day, place and size in advance; chances over years can be given: for a quake of 6.7 or more in 30 years, San Francisco Bay area 72 %, Los Angeles area 60 %",
+  "warn": "early warning is no prediction: the quake has begun, and a message overtakes the S waves",
+  "act": "drop, cover, hold on; stay inside if you are inside"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "works with wave gaps, distance and magnitude steps"
+  },
+  "sound": {
+   "claim": "recognize",
+   "does": "tells magnitude, intensity, chance and prediction apart"
+  },
+  "locate": {
+   "claim": "produce",
+   "does": "finds an epicenter from three distances"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about earthquakes and says what to do"
+  }
+ },
+ "errors": {
+  "one-step-too-few": {
+   "looks": "counts one magnitude step too few or gives the count of steps",
+   "suggests": "each step multiplies",
+   "next": "count the steps from one number to the other"
+  },
+  "swing-for-energy": {
+   "looks": "takes ten for energy or 32 for the swing",
+   "suggests": "10 is for the swing on the record, 32 for the energy",
+   "next": "which of the two is asked?"
+  },
+  "adds-the-steps": {
+   "looks": "adds instead of multiplying",
+   "suggests": "32 and again 32 is 32 × 32",
+   "next": "write it as a product"
+  },
+  "gives-the-seconds": {
+   "looks": "gives the seconds as kilometers",
+   "suggests": "each second stands for about 8 km",
+   "next": "multiply by 8"
+  },
+  "turns-the-rule": {
+   "looks": "divides where it must multiply, or the reverse",
+   "suggests": "seconds × 8 = km",
+   "next": "is a far quake many or few seconds?"
+  },
+  "reads-direction": {
+   "looks": "reads a direction out of the gap",
+   "suggests": "one station knows only how far",
+   "next": "draw the circle"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “magnitude”, wrongly",
+   "suggests": "the sentence speaks of one place or of the future",
+   "next": "would it read the same in every town?"
+  },
+  "tell-as-i": {
+   "looks": "puts it under “intensity”, wrongly",
+   "suggests": "no single place is described, or it lies in the future",
+   "next": "does another town have another answer?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “a chance over years”, wrongly",
+   "suggests": "it speaks of a quake that has already happened, or names a day",
+   "next": "is there a percent or a span of years in it?"
+  },
+  "tell-as-x": {
+   "looks": "puts it under “a promise nobody can keep”, wrongly",
+   "suggests": "nothing is promised here; it reports or gives a chance",
+   "next": "does it claim to know the day, the place and the size?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "waves-and-steps",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P at 10:00:05, S at 10:00:15.",
+      "a": "80 km",
+      "no": {
+       "10 km": "gives-the-seconds",
+       "120 km": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "P at 7:20:30, S at 7:20:50.",
+      "a": "160 km",
+      "no": {
+       "20 km": "gives-the-seconds",
+       "400 km": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "P at 3:15:50, S at 3:16:20.",
+      "a": "240 km",
+      "no": {
+       "30 km": "gives-the-seconds",
+       "560 km": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "P at 12:00:00, S at 12:00:05.",
+      "a": "40 km",
+      "no": {
+       "5 km": "gives-the-seconds",
+       "1.6 km": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A quake lies 200 km away.",
+      "a": "25",
+      "no": {
+       "200": "gives-the-seconds",
+       "1,600": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A quake lies 64 km away.",
+      "a": "8",
+      "no": {
+       "64": "gives-the-seconds",
+       "512": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Station A: gap of 12 seconds. Station B: 30 seconds.",
+      "a": "A",
+      "no": {
+       "B": "turns-the-rule",
+       "both alike": "reads-direction"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Station A: gap of 25 seconds.",
+      "a": "one station cannot tell",
+      "no": {
+       "to the north": "reads-direction",
+       "200 km to the east": "reads-direction"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two stations draw their circles, and these cross in two points.",
+      "a": "a third station",
+      "no": {
+       "a stronger quake": "reads-direction",
+       "the time of day": "reads-direction"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Magnitude 5 and magnitude 6.",
+      "a": "10",
+      "no": {
+       "32": "swing-for-energy",
+       "1": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Magnitude 4 and magnitude 6.",
+      "a": "100",
+      "no": {
+       "20": "adds-the-steps",
+       "1,000": "swing-for-energy"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Magnitude 5 and magnitude 8.",
+      "a": "1,000",
+      "no": {
+       "30": "adds-the-steps",
+       "100": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Magnitude 6 and magnitude 7.",
+      "a": "about 32",
+      "no": {
+       "about 10": "swing-for-energy",
+       "about 1": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Magnitude 5 and magnitude 7.",
+      "a": "about 1,000",
+      "no": {
+       "about 64": "adds-the-steps",
+       "about 32": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Magnitude 4 and magnitude 7.",
+      "a": "about 32,000",
+      "no": {
+       "about 96": "adds-the-steps",
+       "about 1,000": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A quake has 32 times the energy of a magnitude 4.5.",
+      "a": "5.5",
+      "no": {
+       "36.5": "adds-the-steps",
+       "6.5": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A quake swings 100 times as much as a magnitude 3.",
+      "a": "5",
+      "no": {
+       "4": "one-step-too-few",
+       "103": "adds-the-steps"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A quake has a thousandth of the energy of a magnitude 7.",
+      "a": "5",
+      "no": {
+       "4": "swing-for-energy",
+       "6": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Small quakes of magnitude 6, and one of magnitude 7.",
+      "a": "about 32",
+      "no": {
+       "about 10": "swing-for-energy",
+       "only 1": "one-step-too-few"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Small quakes of magnitude 5, and one of magnitude 7.",
+      "a": "about 1,000",
+      "no": {
+       "about 64": "adds-the-steps",
+       "about 100": "swing-for-energy"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "S waves run 4 km each second. The city is 80 km away.",
+      "a": "20",
+      "no": {
+       "320": "turns-the-rule",
+       "80": "gives-the-seconds"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "S waves need 25 seconds to the city. The warning goes out after 8.",
+      "a": "17",
+      "no": {
+       "33": "turns-the-rule",
+       "25": "gives-the-seconds"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "S waves need 6 seconds to the town. The warning takes 8.",
+      "a": "shaking before the warning",
+      "no": {
+       "2 seconds of time": "turns-the-rule",
+       "14 seconds of time": "adds-the-steps"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A fault moves 5 cm a year but has been stuck for 100 years.",
+      "a": "5 m",
+      "no": {
+       "20 m": "turns-the-rule",
+       "5 cm": "gives-the-seconds"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A fault slipped 6 m at once. The plates move 3 cm a year.",
+      "a": "200",
+      "no": {
+       "18": "adds-the-steps",
+       "2": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The focus lies 15 km deep, right below you.",
+      "a": "0 km",
+      "no": {
+       "15 km": "reads-direction",
+       "30 km": "turns-the-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The chance is 72 % in 30 years.",
+      "a": "28 %",
+      "no": {
+       "72 %": "gives-the-seconds",
+       "0 %": "reads-direction"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "After a quake, the chance of a larger one within a week is about 5 %.",
+      "a": "95",
+      "no": {
+       "5": "gives-the-seconds",
+       "0": "reads-direction"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In town A cups rattle, in town B chimneys fall, same quake of 6.1.",
+      "a": "6.1",
+      "no": {
+       "7.1": "one-step-too-few",
+       "8.1": "adds-the-steps"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Magnitude 6.0, then 6.2 after better reckoning.",
+      "a": "only the estimate",
+      "no": {
+       "the quake grew": "reads-direction",
+       "there was a second quake": "adds-the-steps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-big-how-hard-how-likely",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "m": "magnitude",
+     "i": "intensity",
+     "c": "a chance over years",
+     "x": "a promise nobody can keep"
+    },
+    "items": [
+     {
+      "t": "The quake in Chile in 2010 is listed as 8.8.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It set free about 32 times as much energy as last year's.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Every station gets nearly the same number for it.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It was raised from 6.8 to 6.9 after more records came in.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A long piece of the fault slipped far, so the number is high.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The newspaper in Tokyo and the one in Lima print the same 7.4.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "One step up means ten times the swing on the record.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It was the strongest quake ever recorded: 9.5.",
+      "g": "m",
+      "e": {
+       "i": "tell-as-i",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "In the old harbor walls fell; on the rock above it only dishes rattled.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Up on the fifth floor lamps swung, and in the cellar nobody noticed.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Forty kilometers away people slept through it.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The scale runs from “not felt” to “buildings destroyed.”",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "People fill in a form: did you wake up, did things fall?",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "On the map, rings of color grow paler toward the outside.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The village got a VIII, the city beyond the hills a V.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A house on wet sand sways more than one on granite.",
+      "g": "i",
+      "e": {
+       "m": "tell-as-m",
+       "c": "tell-as-c",
+       "x": "tell-as-x"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "In 30 years, a large quake near San Francisco has a 72 % chance.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "On average it comes every 150 years here, sometimes after 90, sometimes after 230.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Builders ask how likely strong shaking is here in the next 50 years.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Within a week a larger one follows in about 5 of 100 cases.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Over the next 30 years a strong quake is likelier here than farther north.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Los Angeles: 60 % for a 6.7 or more, over three decades.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Here a strong quake is rarer than in Japan, but not ruled out.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The insurance reckons one such quake in 500 years.",
+      "g": "c",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "x": "tell-as-x"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "“Leave town, it comes on Friday at noon.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "“My knee hurts, so the ground will move tonight.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "“The planets stand in line: next Tuesday, California.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "“No quake for 40 years, so it comes this fall for sure.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "“Small quakes have let out the pressure, so no big one can come.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "“It is hot and still today, so it will be a quake day.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "“A 7.0 will strike Lima on March 3.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "“My app tells me a week ahead.”",
+      "g": "x",
+      "e": {
+       "m": "tell-as-m",
+       "i": "tell-as-i",
+       "c": "tell-as-c"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-circles",
+   "can": "locate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "15 seconds (6 cm)",
+      "b": "20 seconds (8 cm)",
+      "c": "13 seconds (about 5 cm)"
+     },
+     {
+      "a": "18 seconds (about 7 cm)",
+      "b": "18 seconds (about 7 cm)",
+      "c": "14 seconds (about 6 cm)"
+     },
+     {
+      "a": "10 seconds (4 cm)",
+      "b": "23 seconds (about 9 cm)",
+      "c": "12 seconds (about 5 cm)"
+     },
+     {
+      "a": "24 seconds (about 10 cm)",
+      "b": "13 seconds (about 5 cm)",
+      "c": "22 seconds (about 9 cm)"
+     },
+     {
+      "a": "13 seconds (about 5 cm)",
+      "b": "18 seconds (about 7 cm)",
+      "c": "15 seconds (6 cm)"
+     }
+    ]
+   },
+   "materials": "squared paper; a compass or a strip of paper with a pin hole; a ruler; pencil; scale: 1 cm for 20 km",
+   "setup": "mark three stations: A in the lower left, B 10 cm to its right, C 8 cm above A | gaps between P and S: A {a}, B {b}, C {c}",
+   "ask": "turn seconds into kilometers: × 8 | turn kilometers into centimeters: ÷ 20 | draw a circle around each station | mark where all three meet or nearly meet: that is the epicenter | why do two circles not do? why is a small triangle left over in the middle?",
+   "watch": [
+    {
+     "see": "you draw a line instead of a circle",
+     "means": "the gap tells how far, not in which direction",
+     "next": "every point of the circle is equally far"
+    },
+    {
+     "see": "the three circles do not meet in one point",
+     "means": "the seconds are rounded, and the 8 km are a rule of thumb",
+     "next": "take the middle of the small triangle"
+    },
+    {
+     "see": "one circle lies far off",
+     "means": "a slip in the reckoning",
+     "next": "check seconds × 8 ÷ 20"
+    }
+   ],
+   "safety": "the compass has a sharp point: keep it on the paper"
+  },
+  {
+   "id": "mend-the-quake-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "When it shakes, run outside at once.",
+      "e": "most get hurt by falling things on the way; stay inside, drop, cover your head and neck, hold on"
+     },
+     {
+      "x": "Stand in a doorway.",
+      "e": "in today's houses it is no stronger than the rest; go under a sturdy table"
+     },
+     {
+      "x": "The ground opens and swallows people.",
+      "e": "the sides of a fault slide past each other; they do not open wide"
+     },
+     {
+      "x": "A magnitude 8 is twice as strong as a 4.",
+      "e": "four steps: 10,000 times the swing and about a million times the energy"
+     },
+     {
+      "x": "Early warning means that quakes can be predicted.",
+      "e": "the quake has already begun; the message only overtakes the slower waves"
+     },
+     {
+      "x": "The epicenter lies deep in the ground.",
+      "e": "the focus lies in the ground; the epicenter is the point above it on the surface"
+     },
+     {
+      "x": "Outside you are safe wherever you stand.",
+      "e": "move into the open, away from buildings, trees, streetlights and power lines"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "is it about what a quake is, or about what to do? | what is wrong or missing? | compare: {e} | write it again so that a younger pupil could use it | say the three words of the drill once more: drop, cover, hold on",
+   "watch": [
+    {
+     "see": "you know the right move but not the reason",
+     "means": "the reason helps you to remember it",
+     "next": "most injuries come from things that fall"
+    },
+    {
+     "see": "you begin to worry",
+     "means": "strong quakes are rare, and the drill takes a few seconds",
+     "next": "find a sturdy table in each room and leave it at that"
+    }
+   ],
+   "safety": "practice the drill slowly; do not climb under anything that can tip over"
+  }
+ ],
+ "lines": {
+  "num.i1": "how far away was the quake, roughly? (8 km for each second between P and S)",
+  "num.i1.why": "10 seconds × 8",
+  "num.i2": "how far away was the quake, roughly? (8 km for each second between P and S)",
+  "num.i2.why": "20 seconds × 8",
+  "num.i3": "how far away was the quake, roughly? (8 km for each second between P and S)",
+  "num.i3.why": "30 seconds × 8, over the full minute",
+  "num.i4": "how far away was the quake, roughly? (8 km for each second between P and S)",
+  "num.i4.why": "5 seconds × 8",
+  "num.i5": "how many seconds pass between P and S?",
+  "num.i5.why": "200 ÷ 8",
+  "num.i6": "how many seconds pass between P and S?",
+  "num.i6.why": "64 ÷ 8",
+  "num.i7": "which one is closer to the quake?",
+  "num.i7.why": "a smaller gap means closer",
+  "num.i8": "in which direction was the quake?",
+  "num.i8.why": "it gives a circle of 200 km",
+  "num.i9": "what is still needed?",
+  "num.i9.why": "the third circle runs through only one of the points",
+  "num.i10": "how many times as big is the swing on the record?",
+  "num.i10.why": "one step: ten times",
+  "num.i11": "how many times as big is the swing on the record?",
+  "num.i11.why": "10 × 10",
+  "num.i12": "how many times as big is the swing on the record?",
+  "num.i12.why": "10 × 10 × 10",
+  "num.i13": "how many times as much energy?",
+  "num.i13.why": "one step: 32 times",
+  "num.i14": "how many times as much energy?",
+  "num.i14.why": "32 × 32 = 1,024",
+  "num.i15": "how many times as much energy?",
+  "num.i15.why": "32 × 32 × 32 = 32,768",
+  "num.i16": "which magnitude has it?",
+  "num.i16.why": "one step more",
+  "num.i17": "which magnitude has it?",
+  "num.i17.why": "two zeros, two steps",
+  "num.i18": "which magnitude has it, roughly?",
+  "num.i18.why": "1,000 is about 32 × 32: two steps down",
+  "num.i19": "About how many of the small ones give the energy of the one? Tap one. Then tap the check mark.",
+  "num.i19.why": "that is why small ones do not use up a big one",
+  "num.i20": "About how many of the small ones give the energy of the one? Tap one. Then tap the check mark.",
+  "num.i20.why": "32 × 32",
+  "num.i21": "after how many seconds do they arrive?",
+  "num.i21.why": "80 ÷ 4",
+  "num.i22": "how many seconds are left?",
+  "num.i22.why": "25 − 8, enough to drop and take cover",
+  "num.i23": "what does the town get?",
+  "num.i23.why": "close to the quake a warning comes too late",
+  "num.i24": "how much slip is stored?",
+  "num.i24.why": "5 cm × 100 = 500 cm",
+  "num.i25": "how many years were stored in it?",
+  "num.i25.why": "600 ÷ 3",
+  "num.i26": "how far are you from the epicenter?",
+  "num.i26.why": "the epicenter is where you stand",
+  "num.i27": "what is the chance that it does not come?",
+  "num.i27.why": "100 − 72",
+  "num.i28": "in how many of 100 cases does none follow?",
+  "num.i28.why": "100 − 5",
+  "num.i29": "which magnitude does town B report?",
+  "num.i29.why": "one quake, one magnitude; the shaking differs",
+  "num.i30": "what has changed?",
+  "num.i30.why": "more stations give a better number",
+  "tell": "what is this sentence about?",
+  "tell.m": "one number for the whole quake: how much was set free",
+  "tell.i": "how hard it shook at one place",
+  "tell.c": "a chance for a region and a span of time, without a day",
+  "tell.x": "it names a day or an exact outcome, and nobody can do that",
+  "tell.r1": "one number for the whole quake",
+  "tell.r2": "energy belongs to the whole quake",
+  "tell.r3": "One number belongs to the whole quake.",
+  "tell.r4": "an estimate of the same quake",
+  "tell.r5": "length and slip make it large",
+  "tell.r6": "the place of the reader does not matter",
+  "tell.r7": "that is how the scale is made",
+  "tell.r8": "Chile, 1960",
+  "tell.r9": "soft ground shakes harder",
+  "tell.r10": "another spot, another value",
+  "tell.r11": "farther away, weaker",
+  "tell.r12": "it describes effects",
+  "tell.r13": "reports from each place",
+  "tell.r14": "the shaking fades with distance",
+  "tell.r15": "Roman numerals for places",
+  "tell.r16": "the ground changes it",
+  "tell.r17": "region, span and percent",
+  "tell.r18": "an average, no date",
+  "tell.r19": "for that, a chance is enough",
+  "tell.r20": "a share, no promise",
+  "tell.r21": "It compares chances over years and names no date.",
+  "tell.r22": "region, size and span",
+  "tell.r23": "compares how likely",
+  "tell.r24": "a chance of 0.2 % each year",
+  "tell.r25": "nobody can know the day",
+  "tell.r26": "no such link has been shown",
+  "tell.r27": "the planets do not decide it",
+  "tell.r28": "long quiet gives no date",
+  "tell.r29": "it would take about 1,000 fives for one seven",
+  "tell.r30": "weather has no part in it",
+  "tell.r31": "day, place and size: nobody can",
+  "tell.r32": "apps warn seconds after it has begun"
+ },
+ "jobs": {
+  "number": "waves-and-steps",
+  "new place": "how-big-how-hard-how-likely",
+  "find the error": "mend-the-quake-claim"
+ },
+ "left_out": {
+  "the bent rock model": "earthquakes-basics",
+  "good and bad moves in detail": "earthquakes-basics",
+  "kinds of faults": "named in the lesson, not scored"
+ },
+ "sources": [
+  "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+  "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+  "https://www.usgs.gov/faqs/can-you-predict-earthquakes",
+  "https://www.usgs.gov/faqs/what-probability-earthquake-will-occur-los-angeles-area-san-francisco-bay-area",
+  "https://www.ready.gov/earthquakes",
+  "https://seismo.berkeley.edu/blog/2008/09/10/p-waves-and-s-waves-which-are-faster.html",
+  "https://www.usgs.gov/faqs/what-probability-earthquake-foreshock-larger-earthquake"
+ ]
+}

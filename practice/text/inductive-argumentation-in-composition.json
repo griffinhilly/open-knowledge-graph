@@ -1,0 +1,191 @@
+{
+ "title": "Inductive arguments in writing",
+ "intro": "You are learning to lead from single cases to a claim that is likely. You will also choose where the claim goes in your text.",
+ "errors": {
+  "where-as-f": {
+   "means": "The first sentence is the first you read, so it can seem to be the claim.",
+   "next": "Ask whether it is larger than the others or just one more case."
+  },
+  "where-as-l": {
+   "means": "A last sentence often sounds final.",
+   "next": "Check whether it speaks of all the cases or only of one."
+  },
+  "where-as-n": {
+   "means": "You may have been looking for a big word.",
+   "next": "Find one sentence that covers all the others."
+  },
+  "one-more-of-the-same": {
+   "means": "More cases can seem better even when they are like those already there.",
+   "next": "Think of the kind of case that has not been looked at yet."
+  },
+  "does-not-fit-the-claim": {
+   "means": "This speaks of the same place or person, but it is no case of the claim.",
+   "next": "Ask whether the claim comes true in this case."
+  }
+ },
+ "tasks": {
+  "where-is-the-claim": {
+   "title": "Where is the claim?",
+   "about": "This checks that you can find where a text states what its cases show."
+  },
+  "which-case-next": {
+   "title": "Which case next?",
+   "about": "This checks that you can choose the case that makes a claim much stronger."
+  },
+  "turn-it-round": {
+   "title": "Turn it round",
+   "materials": "paper and pencil",
+   "setup": "A made-up claim:\n“{c}”\nCases:\n{k}",
+   "say": "Version A: begin with the claim. Then give the cases, one sentence each.\nVersion B: begin with the most vivid case, add the others, and let the claim come last.\nIn B, do not give the claim away too early. No “This shows that” before the end.\nRead both aloud, to a partner or to yourself. When does one know what each is about?\nWrite one line for each: which reader is it better for? Think of somebody in a hurry, and somebody who says “I doubt it.”\nCheck three marks:\nBoth have the same cases.\nThe claim has a word of its size, such as “often.”\nIn B, the last sentence takes in all the cases.",
+   "watch": [
+    {
+     "see": "If version B feels like a riddle.",
+     "means": "The cases may lie too far apart.",
+     "next": "Let the first case hint at the subject."
+    },
+    {
+     "see": "If the cases in version A read like a list.",
+     "means": "The reader knows already what they are to show.",
+     "next": "Say of each case what is special about it."
+    },
+    {
+     "see": "If you like only one of the two versions.",
+     "means": "That is taste, and the reader decides.",
+     "next": "Name a reader for whom the other one would be right."
+    },
+    {
+     "see": "If you found another claim that fits the same cases.",
+     "means": "That can always happen with cases.",
+     "next": "Ask which case would decide between the two."
+    }
+   ]
+  },
+  "hunt-three-cases": {
+   "title": "Hunt for cases",
+   "materials": "{m}, paper and pencil",
+   "setup": "A question:\n{q}\nLook for answers in {m}.",
+   "say": "Collect six cases and write one line for each.\nCross out those that are only one more of the same kind. Look for a kind that is missing.\nLook on purpose for a case that does not fit.\nWrite the claim that the cases carry, with a word of its size: all, most, some, or in the ones I saw.\nWrite a paragraph with the cases first and the claim last. Give the odd case a place of its own.\nCheck three marks:\nThere are at least three kinds of cases.\nThe odd case is in the text.\nThe claim would survive if a reader checked your notes.",
+   "watch": [
+    {
+     "see": "If all your cases fit nicely.",
+     "means": "You may have looked where you expected them.",
+     "next": "Look for ten minutes where you would not."
+    },
+    {
+     "see": "If the odd case spoils the claim.",
+     "means": "The claim was too large.",
+     "next": "Put in “most” or “except when.”"
+    },
+    {
+     "see": "If you have only one kind of case.",
+     "means": "That is a start.",
+     "next": "Say so in your text, for example “in the comics that I own.”"
+    },
+    {
+     "see": "If the claim came to you before the cases.",
+     "means": "That happens to everybody.",
+     "next": "Test it with special care."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "where": "Where does this text say what its cases show? Tap one. Then tap the check mark.",
+  "where.f": "the first sentence holds the general point, and the rest are cases for it",
+  "where.l": "the last sentence takes the cases together",
+  "where.n": "each sentence tells a single case, and none takes them together",
+  "where.f1": "Street, grave and library are cases of forgetting.",
+  "where.l1": "The last sentence names what the three cases share.",
+  "where.n1": "Four single facts stand side by side.",
+  "where.f2": "Shoe size and burnt roll are two cases of it.",
+  "where.l2": "What the three have in common comes last.",
+  "where.n2": "“All three are closed” is one more fact, not what the cases show.",
+  "where.f3": "Hut, boat and boot are the cases.",
+  "where.l3": "The end is wider than hut, boat and boot.",
+  "where.n3": "The socks end the story; they sum up nothing.",
+  "where.f4": "The first sentence covers Lin and Sara.",
+  "where.l4": "The last sentence says what Lin and Sara have in common.",
+  "where.n4": "Omar is a third name, not a point.",
+  "where.f5": "Swallows, doors and rolling are what one hears.",
+  "where.l5": "The end takes the sounds together.",
+  "where.n5": "The cat is one more thing seen.",
+  "where.f6": "Gate and call are cases of his “later.”",
+  "where.l6": "The last sentence tells how to read the three.",
+  "where.n6": "The color of the gate shows nothing about him.",
+  "where.f7": "Bell ringer and wood show it.",
+  "where.l7": "Wage, price and fine lead up to it.",
+  "where.n7": "Where the bakery stood is just another fact.",
+  "where.f8": "May, June and July are the three times.",
+  "where.l8": "“Each time” takes in all three.",
+  "where.n8": "August only goes on with the list.",
+  "where.f9": "The two trials follow the point.",
+  "where.l9": "The point comes after the two trials.",
+  "where.n9": "The hat is a detail about the uncle.",
+  "where.f10": "Curves, gates and troughs are signs of it.",
+  "where.l10": "After the signs comes what they point to.",
+  "where.n10": "Lunch by the trough does not say what the signs point to.",
+  "where.f11": "The small things are listed after it.",
+  "where.l11": "The last sentence draws the conclusion.",
+  "where.n11": "The bike is a fourth detail; the reader has to guess.",
+  "next.i1": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i1.why": "Summer has been tried; winter has not.",
+  "next.i2": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i2.why": "Other ages and jobs belong to the town as well.",
+  "next.i3": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i3.why": "Other times and kinds of books widen the claim’s ground.",
+  "next.i4": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i4.why": "One park may be special; other towns are a new kind of case.",
+  "next.i5": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i5.why": "The claim is about beginners, and none has tried yet.",
+  "next.i6": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i6.why": "Mondays may be special; the other days have not been looked at.",
+  "next.i7": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i7.why": "Other places and dangers show that it is not only the lake.",
+  "next.i8": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i8.why": "“Home” means other homes as well.",
+  "next.i9": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i9.why": "“Everybody” takes in more than runners.",
+  "next.i10": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i10.why": "Another language and another list are new kinds of cases.",
+  "next.i11": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i11.why": "Lying to others as well shows that it is not only about the king.",
+  "next.i12": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i12.why": "A harder trial says more than one more easy one.",
+  "next.i13": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i13.why": "It might be only blue; yellow shows that it is color.",
+  "next.i14": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i14.why": "The garden side is where one would expect quiet.",
+  "next.i15": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i15.why": "The hard listener tests it more than another easy one.",
+  "next.i16": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i16.why": "New places with other materials show the rule at work.",
+  "next.i17": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i17.why": "Other groups show that it is not only our class.",
+  "next.i18": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i18.why": "All five books say more than one.",
+  "next.i19": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i19.why": "A large, mixed heap is where a mistake would show.",
+  "next.i20": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i20.why": "It might have been only for mothers; other readers widen it.",
+  "next.i21": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i21.why": "“Plants” is more than beans.",
+  "next.i22": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i22.why": "Those with a reason to grumble are the better test.",
+  "next.i23": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i23.why": "Somebody skilled tests it far harder.",
+  "next.i24": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i24.why": "“Everywhere” needs places far apart.",
+  "next.i25": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i25.why": "A promise that costs something shows more.",
+  "next.i26": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i26.why": "Light is what makes many colors fade.",
+  "next.i27": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i27.why": "Forty is no large crowd.",
+  "next.i28": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i28.why": "It might have been something about the south.",
+  "next.i29": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i29.why": "A quiet horse is calm anyway; the nervous one is the test.",
+  "next.i30": "Which new case would add most to this argument? Tap one. Then tap the check mark.",
+  "next.i30.why": "Tickets matter little; loans matter a lot."
+ }
+}

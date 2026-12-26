@@ -25,48 +25,70 @@ status: validated
 # When Is Something "Proven"?
 
 ## Core Idea
-A mathematical statement is proven when a logical argument demonstrates that the conclusion follows necessarily from accepted axioms, definitions, and previously proven results — with no gaps in reasoning. A proof is not a pile of evidence or a collection of examples; it is a deductive chain where each step is justified. Proof gives mathematical certainty, which is different from scientific confidence (strong evidence) or legal proof (beyond reasonable doubt). Understanding the standard of proof in mathematics helps you distinguish between "strongly supported" and "definitely true."
+In daily life “proved” often means “very sure.” In mathematics it means more. A claim is proved when it follows from what is known, step by step, without a gap. Many cases that fit are good evidence, but not a proof for all cases. A court and a science have their own standards, made for other questions.
 
 ## How It's Best Learned
-Compare standards of evidence across fields. In court: "beyond reasonable doubt." In science: "supported by reproducible evidence." In math: "follows necessarily from axioms." Show a conjecture with enormous evidence (Goldbach's) that remains unproven, alongside a simple theorem with a short proof. Discuss: why do mathematicians insist on this standard? Connect to the proof strategies already learned and show how each meets the standard of zero logical gaps.
+1. Take the claim “Every multiple of 4 is even.”
+2. Write down evidence: 4, 8, 12 and 16 are even.
+3. Write down a proof: n = 4k = 2 × 2k, so n is twice a whole number.
+4. Beside each line, write what gives you the right to it: definition, arithmetic, definition.
+5. Ask of both: which numbers does it speak about? The evidence speaks of four. The proof speaks of all.
+6. Look for a sentence in the news with “proved” or “shown.” What was meant?
+
+Stuck? Point at the line and ask: is it given? Is it a definition? Does it follow, and from what? If none fits, you have found a gap.
 
 ## Common Misconceptions
-- Equating evidence with proof. A million confirming examples are not a proof. This is the hardest idea for students coming from empirical disciplines.
-- Thinking proofs are discovered by checking every case. Most proofs work for all cases simultaneously through abstraction, not by enumeration.
-- Believing that once a statement is proven, it might later be disproven by new evidence. Mathematical proof is permanent — a correctly proven theorem stays true forever (barring errors in the proof itself).
+- “A million examples are a proof.” George Pólya’s conjecture, a guess from 1919, holds for a very long time. It first fails at 906,150,257.
+- “A proof can be upset by a new discovery.” A sound one cannot. But a mistake can turn up in what was taken for a proof.
+- “What is not proved is false.” It is open. Goldbach’s conjecture of 1742 is open to this day.
+- “Without a proof one knows nothing.” You see whether it is raining by looking. For questions about the world, you need good evidence.
+- “It stands in a book, so it is proved.” Look for the reasons, not at the cover.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following constitutes a mathematical proof that all multiples of 4 are even?"
+- question: "What proves that all multiples of 4 are even?"
   type: multiple-choice
   options:
-    - "Checking that 4, 8, 12, 16, and 20 are all even"
-    - "A survey showing 95% of mathematicians believe it"
-    - "The argument: if n = 4k, then n = 2(2k), which is 2 times an integer, hence even"
-    - "A computer program that checks the first million multiples of 4"
+    - "The first million multiples of 4 were checked by a computer."
+    - "Nearly all of the people who know about numbers say so."
+    - "Each one has the form 4k, and 4k is twice 2k."
+    - "Nobody has ever found a multiple of 4 that is odd."
   answer: 2
-  explanation: "Option C is a deductive proof: it starts from the definition (n = 4k), performs valid algebra (4k = 2·2k), and arrives at the conclusion by definition (2 times an integer is even). It covers all multiples of 4 at once, not just specific ones. Options A and D check examples, which is testing, not proving. Option B is an appeal to authority."
+  explanation: "The form 4k speaks about every multiple of 4 at once. A million checked numbers leave all the others open. What people say, or have not found, is no proof either."
 
-- question: "A mathematical theorem that was proven 200 years ago could be overturned by new evidence discovered today."
+- question: "A theorem was soundly proved 200 years ago. A discovery of today can make it false."
   type: true-false
   answer: false
-  explanation: "Mathematical proof is deductive: if the axioms are accepted and the logical steps are valid, the conclusion follows necessarily and permanently. A proven theorem cannot be 'overturned by evidence' the way a scientific theory can be revised by new data. The only way a proven theorem fails is if an error is found in the proof itself — which is a correction, not new evidence."
+  explanation: "It follows from its starting points, and nothing new changes that. Sometimes somebody finds a mistake in a proof. Alfred Kempe’s proof of 1879 about coloring maps stood for eleven years. Then it turned out that it was never a sound proof."
 
-- question: "Explain why Goldbach's Conjecture (every even number greater than 2 is the sum of two primes) is not considered proven, despite being verified for all even numbers up to 4 × 10¹⁸."
+- question: "Goldbach’s conjecture says: every even number above 2 is the sum of two primes. It has been checked up to 4 × 10^18. Why is it not proved?"
   type: short-answer
-  answer: "Verification of specific cases, no matter how many, is not a proof. A proof must show the statement follows logically for ALL even numbers greater than 2 — infinitely many cases. The 4 × 10¹⁸ verified cases show the conjecture is very likely true, but it is possible (however unlikely) that some larger number is a counterexample. Only a deductive argument covering all cases would constitute proof."
-  explanation: "This highlights the fundamental gap between evidence and proof in mathematics. Scientific disciplines accept strong evidence as provisional truth. Mathematics requires logical certainty. Goldbach's Conjecture is one of the oldest unsolved problems precisely because the gap between 'checked extremely many cases' and 'proven for all cases' is the hardest part of mathematics."
+  answer: "There are endlessly many even numbers, and only those up to a limit were checked. A larger one could be the exception. A proof would have to give a reason that holds for all of them."
+  explanation: "Checking gives good evidence, and it could have found a counterexample. A proof is something else: a chain of reasons without a gap."
 ```
 
 ## Explainer
 
-You have now seen four proof strategies: direct proof, contradiction, exhaustion, and induction. Each works differently, but they all meet the same standard: every step follows logically from previous steps, and the conclusion is an unavoidable consequence of the premises. When mathematicians say something is "proven," they mean this standard has been met — not that there is a lot of evidence for it, not that experts believe it, not that a computer checked many cases.
+In 1919 the mathematician George Pólya made a guess. It was about how numbers split into primes. People tested it, and it held and held. The first number for which it fails is 906,150,257. Anyone who had stopped at 900 million would have been sure, and wrong.
 
-This standard is unique to mathematics. In a courtroom, the standard is "beyond reasonable doubt" — strong enough for practical purposes, but not logically airtight. In science, the standard is reproducible evidence and peer review — powerful, but always provisional, because tomorrow's experiment could overturn today's theory. In mathematics, once a theorem is proven, it stays proven forever. The Pythagorean theorem was proven over 2,000 years ago, and no discovery will ever invalidate it. The proof is a logical structure that stands independent of observation.
+So what does it take to be certain about all numbers? You need a reason that speaks of all of them at once.
 
-Why insist on such a high standard? Because mathematics deals with universal claims about infinite sets. "Every even number greater than 2 can be written as a sum of two primes" is a claim about infinitely many numbers. You cannot check them all. Goldbach's Conjecture has been verified computationally for every even number up to 4 × 10¹⁸ — an unimaginably large number of cases — and yet no mathematician considers it proven. The reason is not stubbornness; it is that the very next number could be a counterexample. In principle, there might be some enormous even number that defies the pattern. Only a proof can rule that out.
+Here is an example. The claim is that every multiple of 4 is even.
 
-This creates a practical lesson for your own reasoning: always be clear about whether you have evidence or proof. When you check examples and see a pattern, you have evidence — a conjecture worth investigating. When you construct a deductive argument that covers all cases, you have a proof. The cycle of conjecture → testing → proof (or counterexample) is the engine of mathematical discovery, and understanding where you are in that cycle at any moment is one of the most important skills this course teaches.
+1. Let n be a multiple of 4. This is given.
+2. Then n = 4k for some whole number k. That is the definition.
+3. 4k = 2 × 2k. That is arithmetic.
+4. So n is even. “Even” is defined as twice a whole number.
 
-There is also a humbling corollary. Kurt Godel proved in 1931 that any sufficiently powerful mathematical system contains true statements that cannot be proven within that system. This does not mean proof is unreliable — proven statements are certain. It means there are limits to what can be proven, which is itself a proven theorem. The study of what can and cannot be proven is one of the deepest branches of logic, and the reasoning skills you are building now are the foundation for eventually exploring it.
+Each line has its right to stand there, so there is no gap. That is a proof.
+
+A proof has to start somewhere. The starting points that people agree on are called axioms. One example: through two points there is just one straight line.
+
+Other fields ask in other ways. A criminal court wants proof beyond reasonable doubt. A science tests its claims by observation and stays ready to change them. These are good standards for questions about the world, where nothing follows from definitions alone.
+
+Does a proof last forever? A sound one does. But people make mistakes. In 1879 Alfred Kempe published a proof that four colors are enough for any flat map. Only in 1890 did Percy Heawood show that it had a hole. The claim itself was proved in 1976, with the help of a computer.
+
+Some claims are still open. Goldbach’s conjecture has been checked up to 4 × 10^18, and nobody has a proof.
+
+In 1931 Kurt Gödel found a surprising limit. Today it is put like this. Take any system of rules whose proofs a computer could check. Suppose it has no contradiction and can do enough arithmetic. Then some statements about numbers can be neither proved nor disproved by its rules.

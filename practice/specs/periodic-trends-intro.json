@@ -1,0 +1,921 @@
+{
+ "topic": "periodic-trends-intro",
+ "learner": "self",
+ "understand": {
+  "down": "down a group atoms get bigger: each row adds a shell",
+  "across": "across a period from left to right atoms mostly get smaller: more protons pull on the same shell",
+  "metal": "metals in groups 1 and 2 react more strongly further down: the outer electrons are farther away and come off more easily",
+  "halogen": "halogens react more strongly further up: a small atom pulls a new electron in more strongly",
+  "limits": "a trend is a rule with exceptions: gallium is not larger than aluminum as the rule says, and the middle block changes little; noble gases do not fit the reactivity rule",
+  "cross": "when one rule says larger and the other smaller, only a measurement decides"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "reads a trend from measured numbers and gives its reason"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "decides which atom is larger, or that the two rules disagree"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "plots measured sizes and explains the steps"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the wrong step in a prediction"
+  }
+ },
+ "errors": {
+  "turns-the-row": {
+   "looks": "says that atoms grow from left to right",
+   "suggests": "more protons pull the same shell closer",
+   "next": "how many shells are added within a row?"
+  },
+  "turns-the-column": {
+   "looks": "says that atoms shrink downward",
+   "suggests": "each row adds a shell",
+   "next": "how many shells has each?"
+  },
+  "mixes-metal-and-nonmetal": {
+   "looks": "uses the metal rule for halogens or the reverse",
+   "suggests": "metals lose, halogens take",
+   "next": "does this atom lose or take electrons?"
+  },
+  "rule-without-limits": {
+   "looks": "uses the rule where it does not hold",
+   "suggests": "trends have exceptions",
+   "next": "is it a main group, and is it no noble gas?"
+  },
+  "right-but-wrong-reason": {
+   "looks": "gives a reason that does not explain it",
+   "suggests": "look at distance and pull",
+   "next": "where are the outer electrons, and how strong is the pull?"
+  },
+  "tell-as-f": {
+   "looks": "puts it under “the first”, wrongly",
+   "suggests": "check both: row and column; one of them may say the opposite",
+   "next": "is it lower? is it further left?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “the second”, wrongly",
+   "suggests": "a higher number does not mean a larger atom",
+   "next": "is it lower? is it further left?"
+  },
+  "tell-as-x": {
+   "looks": "puts it under “the rules disagree”, wrongly",
+   "suggests": "this happens only when one atom stands lower and also further right",
+   "next": "does each rule point to the same atom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-trend",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Measured sizes: F 57, Cl 102, Br 120, I 139 picometers",
+      "a": "Atoms grow down a group.",
+      "no": {
+       "Atoms shrink down a group.": "turns-the-column",
+       "Atoms grow along a row.": "turns-the-row"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "F 57, Cl 102, Br 120, I 139 picometers",
+      "a": "F and Cl",
+      "no": {
+       "Cl and Br": "right-but-wrong-reason",
+       "Br and I": "turns-the-column"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "F 57, Cl 102, Br 120, I 139; astatine stands below iodine.",
+      "a": "150",
+      "no": {
+       "125": "rule-without-limits",
+       "50": "turns-the-column"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Lithium has 2 shells, sodium 3, potassium 4.",
+      "a": "Potassium is the largest.",
+      "no": {
+       "Lithium is the largest.": "turns-the-column",
+       "All three are equal.": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sodium has 11 protons, chlorine 17. Both use 3 shells.",
+      "a": "More protons pull the same shells in.",
+      "no": {
+       "Chlorine has fewer electrons.": "right-but-wrong-reason",
+       "Chlorine has fewer shells.": "turns-the-row"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“More electrons, so a bigger atom.”",
+      "a": "sodium 11, chlorine 17",
+      "no": {
+       "lithium 3, sodium 11": "turns-the-column",
+       "fluorine 9, chlorine 17": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A teacher in a video drops lithium, sodium, potassium into water.",
+      "a": "potassium",
+      "no": {
+       "lithium": "mixes-metal-and-nonmetal",
+       "sodium, the middle one": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Potassium loses its outer electron more easily than lithium.",
+      "a": "It is farther from the nucleus.",
+      "no": {
+       "Potassium has more protons.": "right-but-wrong-reason",
+       "Potassium has more outer electrons.": "turns-the-column"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fluorine reacts more strongly than iodine.",
+      "a": "A small atom pulls a new electron harder.",
+      "no": {
+       "It loses electrons more easily.": "mixes-metal-and-nonmetal",
+       "It has more electrons to give.": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Calcium fizzes in cold water, magnesium hardly at all.",
+      "a": "It fizzes more.",
+      "no": {
+       "It fizzes less.": "mixes-metal-and-nonmetal",
+       "It behaves like neon.": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Chlorine drives iodine out of its salts.",
+      "a": "It drives iodine out too.",
+      "no": {
+       "It never reacts with them.": "mixes-metal-and-nonmetal",
+       "It becomes a metal.": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Row 3: Na 1 outer electron, Mg 2, Al 3",
+      "a": "sodium",
+      "no": {
+       "aluminum": "turns-the-row",
+       "magnesium": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Neon stands at the top right, beside fluorine.",
+      "a": "No, its outer set is complete.",
+      "no": {
+       "Yes, for it stands further right.": "rule-without-limits",
+       "Yes, for it is a lighter gas.": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Aluminum measures about as much as gallium below it.",
+      "a": "Trends have exceptions.",
+      "no": {
+       "Atoms shrink down every group.": "turns-the-column",
+       "Gallium has no shells.": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Iron, cobalt, nickel, copper: nearly the same size",
+      "a": "The row rule is weak in the middle.",
+      "no": {
+       "The four have the same protons.": "right-but-wrong-reason",
+       "The row rule is false everywhere.": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Barium stands below calcium.",
+      "a": "larger, and reacts more strongly",
+      "no": {
+       "smaller, and reacts more strongly": "turns-the-column",
+       "larger, and reacts more weakly": "mixes-metal-and-nonmetal"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Bromine stands below chlorine.",
+      "a": "larger, and reacts more weakly",
+      "no": {
+       "larger, and reacts more strongly": "mixes-metal-and-nonmetal",
+       "smaller, and reacts more weakly": "turns-the-column"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Element X is in group 1, below potassium.",
+      "a": "It reacts violently with water.",
+      "no": {
+       "It is a calm gas in signs.": "rule-without-limits",
+       "It is smaller than potassium.": "turns-the-column"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Gold stands far down in group 11.",
+      "a": "No, gold hardly reacts.",
+      "no": {
+       "Yes, gold burns in water.": "rule-without-limits",
+       "Yes, gold takes electrons well.": "mixes-metal-and-nonmetal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sketch shows two atoms: one has 3 shells and 12 protons, one 3 shells and 16.",
+      "a": "the one with 16",
+      "no": {
+       "the one with 12": "turns-the-row",
+       "neither, shells decide alone": "rule-without-limits"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "One atom has 4 shells, one 2. Both have 1 outer electron.",
+      "a": "the one with 4 shells",
+      "no": {
+       "the one with 2 shells": "mixes-metal-and-nonmetal",
+       "both the same": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Of these four boxes: Li, F, Cs, I",
+      "a": "Cs",
+      "no": {
+       "I": "turns-the-row",
+       "Li": "turns-the-column"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Of these four boxes: Li, F, Cs, I",
+      "a": "F",
+      "no": {
+       "Li": "turns-the-row",
+       "I": "turns-the-column"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Of these four boxes: Mg, S, Ba, O",
+      "a": "O",
+      "no": {
+       "S": "mixes-metal-and-nonmetal",
+       "Ba": "turns-the-column"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A graph of size against atomic number falls and then jumps up.",
+      "a": "A new shell begins.",
+      "no": {
+       "A proton is lost.": "right-but-wrong-reason",
+       "A row ends in the middle.": "turns-the-row"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A graph of size falls from number 3 to number 9.",
+      "a": "the growing number of protons",
+      "no": {
+       "the growing number of shells": "turns-the-row",
+       "the growing number of neutrons": "right-but-wrong-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Francium might top cesium, but only tiny amounts have ever existed.",
+      "a": "It is a forecast, hardly tested.",
+      "no": {
+       "It is proven in many bottles.": "rule-without-limits",
+       "It is false, for it is a metal.": "mixes-metal-and-nonmetal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Sodium has 1 outer electron, magnesium 2.",
+      "a": "One electron is easier to lose than two.",
+      "no": {
+       "Magnesium has a full outer shell.": "rule-without-limits",
+       "Sodium pulls electrons harder.": "mixes-metal-and-nonmetal"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Li is smaller than Mg, for it stands higher.”",
+      "a": "Li also stands further left.",
+      "no": {
+       "Li is a metal, too.": "right-but-wrong-reason",
+       "Li has more shells.": "turns-the-column"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Sizes in row 2: Li 128, Be 96, B 84, C 76 picometers",
+      "a": "71",
+      "no": {
+       "92": "turns-the-row",
+       "131": "turns-the-column"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A measured value does not fit the trend.",
+      "a": "Check it, then ask why.",
+      "no": {
+       "Change it so that it fits.": "rule-without-limits",
+       "Throw the trend away.": "right-but-wrong-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-is-larger",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "f": "the first",
+     "s": "the second",
+     "x": "the rules disagree"
+    },
+    "items": [
+     {
+      "t": "Sodium and chlorine",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Potassium (period 4, group 1) and lithium (period 2, group 1)",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Two boxes: Iodine, fluorine",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Calcium beside magnesium, both neutral",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Silicon and sulfur",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Barium (period 6, group 2) and beryllium (period 2, group 2)",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two boxes: Cesium, oxygen",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Lithium beside nitrogen, both neutral",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Strontium and calcium",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Aluminum (period 3, group 13) and phosphorus (period 3, group 15)",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Two boxes: Sulfur, oxygen",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Sodium beside oxygen, both neutral",
+      "g": "f",
+      "e": {
+       "s": "tell-as-s",
+       "x": "tell-as-x"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Neon and argon",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Carbon (period 2, group 14) and silicon (period 3, group 14)",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Two boxes: Chlorine, magnesium",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Fluorine beside carbon, both neutral",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Oxygen and selenium",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Beryllium (period 2, group 2) and lithium (period 2, group 1)",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two boxes: Phosphorus, aluminum",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Nitrogen beside rubidium, both neutral",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Sulfur and potassium",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Bromine (period 4, group 17) and iodine (period 5, group 17)",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Two boxes: Boron, sodium",
+      "g": "s",
+      "e": {
+       "f": "tell-as-f",
+       "x": "tell-as-x"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Lithium beside magnesium, both neutral",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Sodium and calcium",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Carbon (period 2, group 14) and sulfur (period 3, group 16)",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Two boxes: Boron, silicon",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Fluorine beside argon, both neutral",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Potassium and strontium",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Beryllium (period 2, group 2) and aluminum (period 3, group 13)",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Two boxes: Oxygen, chlorine",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Nitrogen beside selenium, both neutral",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Magnesium and gallium",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Silicon (period 3, group 14) and arsenic (period 4, group 15)",
+      "g": "x",
+      "e": {
+       "f": "tell-as-f",
+       "s": "tell-as-s"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plot-the-sizes",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "Li 128, Be 96, B 84, C 76, N 71, O 66, F 57",
+      "r": "falling: 2 shells all the way, more protons"
+     },
+     {
+      "d": "Li 128, Na 166, K 203",
+      "r": "rising: 2, 3, 4 shells"
+     },
+     {
+      "d": "F 57, Cl 102, Br 120, I 139",
+      "r": "rising: a new shell each time"
+     },
+     {
+      "d": "O 66, F 57, Na 166, Mg 141",
+      "r": "falls, then jumps at sodium: a new shell"
+     },
+     {
+      "d": "Na 166, Mg 141, Al 121, Si 111, P 107, S 105, Cl 102",
+      "r": "falling, in smaller and smaller steps"
+     },
+     {
+      "d": "B 84, Al 121, Ga 122, In 142",
+      "r": "rising, but Al to Ga hardly at all: an exception"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "draw an axis from 0 to 220 picometers; put these on it in order of atomic number: {d}; the sizes come from one table, by Beatriz Cordero and others, 2008",
+   "ask": "join the points | mark where it falls and where it jumps | write one reason at each place, with the words “shell” or “protons” | compare: {r} | guess one value between or beyond, and write how sure you are",
+   "watch": [
+    {
+     "see": "your line goes up along a row",
+     "means": "the axis may be upside down",
+     "next": "check that 0 is at the bottom"
+    },
+    {
+     "see": "you write “more electrons” as the reason",
+     "means": "that is true in both cases and explains neither",
+     "next": "ask: new shell, or same shell?"
+    },
+    {
+     "see": "your numbers differ from a book",
+     "means": "there are several ways to measure an atom",
+     "next": "compare the order, not the last digit"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "find-the-wrong-step",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1 Iodine stands below chlorine. 2 So it has more shells. 3 So it reacts more strongly.",
+      "e": "step 3: halogens take electrons, and a larger atom pulls more weakly"
+     },
+     {
+      "x": "1 Sulfur has more protons than sodium. 2 Both use 3 shells. 3 So sulfur is larger.",
+      "e": "step 3: more protons with equal shells make it smaller"
+     },
+     {
+      "x": "1 Metals react more strongly downward. 2 Gold stands below copper. 3 So gold reacts more strongly.",
+      "e": "step 1 is too wide: it holds for groups 1 and 2, not for the middle"
+     },
+     {
+      "x": "1 Reactivity of nonmetals grows to the upper right. 2 Helium is at the upper right. 3 So helium is most reactive.",
+      "e": "step 2 leaves the rule: noble gases are not included"
+     },
+     {
+      "x": "1 Magnesium stands lower than lithium. 2 So it has more shells. 3 So it is surely larger.",
+      "e": "step 3: magnesium also stands further right; the rules disagree"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a periodic table",
+   "setup": "a worked prediction: {x}",
+   "ask": "check step by step | where does the first false step stand? | compare: {e} | write the prediction again, with its limit",
+   "watch": [
+    {
+     "see": "you point to the last line only because it is false",
+     "means": "the slip may lie before it",
+     "next": "test each step alone"
+    },
+    {
+     "see": "you find no slip",
+     "means": "check for whom the rule is made",
+     "next": "ask: metal or nonmetal? main group?"
+    }
+   ],
+   "safety": "paper only; nobody tries metals in water"
+  }
+ ],
+ "lines": {
+  "num.i1": "what do they show? | Tap one. Then tap the check mark.",
+  "num.i1.why": "four elements of group 17, from top to bottom",
+  "num.i2": "between which two is the largest step? | Tap one. Then tap the check mark.",
+  "num.i2.why": "The step from F to Cl is 45, against 18 and 19.",
+  "num.i3": "which size fits astatine best? | Tap one. Then tap the check mark.",
+  "num.i3.why": "Astatine stands below iodine, so it should be larger than 139.",
+  "num.i4": "what follows for their sizes? | Tap one. Then tap the check mark.",
+  "num.i4.why": "each shell lies farther out",
+  "num.i5": "why is chlorine smaller? | Tap one. Then tap the check mark.",
+  "num.i5.why": "17 plus charges pull harder than 11",
+  "num.i6": "which pair breaks this rule? | Tap one. Then tap the check mark.",
+  "num.i6.why": "chlorine has more electrons and is smaller",
+  "num.i7": "which one reacts most violently? | Tap one. Then tap the check mark.",
+  "num.i7.why": "its outer electron is farthest away; nobody does this at home",
+  "num.i8": "why? | Tap one. Then tap the check mark.",
+  "num.i8.why": "more protons alone would hold it tighter; distance and inner shells win",
+  "num.i9": "why? | Tap one. Then tap the check mark.",
+  "num.i9.why": "halogens take electrons",
+  "num.i10": "what do you expect of strontium, below calcium? | Tap one. Then tap the check mark.",
+  "num.i10.why": "group 2: stronger downward",
+  "num.i11": "what does bromine do with iodine salts? | Tap one. Then tap the check mark.",
+  "num.i11.why": "bromine stands above iodine",
+  "num.i12": "which one gives its electrons most easily? | Tap one. Then tap the check mark.",
+  "num.i12.why": "only one to lose, and the weakest pull",
+  "num.i13": "is neon even more reactive? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the rule ends before group 18",
+  "num.i14": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i14.why": "ten extra protons of the middle block pull gallium in",
+  "num.i15": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i15.why": "the new electrons go into an inner shell",
+  "num.i16": "what can you predict? | Tap one. Then tap the check mark.",
+  "num.i16.why": "group 2 metals",
+  "num.i17": "what can you predict? | Tap one. Then tap the check mark.",
+  "num.i17.why": "group 17 takes electrons",
+  "num.i18": "what is the safest guess? | Tap one. Then tap the check mark.",
+  "num.i18.why": "rubidium or cesium",
+  "num.i19": "does the rule “lower means more reactive” hold? | Tap one. Then tap the check mark.",
+  "num.i19.why": "the rule is made for groups 1 and 2",
+  "num.i20": "which one is smaller? | Tap one. Then tap the check mark.",
+  "num.i20.why": "equal shells, stronger pull",
+  "num.i21": "which one gives it away more easily? | Tap one. Then tap the check mark.",
+  "num.i21.why": "potassium against lithium",
+  "num.i22": "which atom is largest? | Tap one. Then tap the check mark.",
+  "num.i22.why": "lowest and farthest left",
+  "num.i23": "which atom is smallest? | Tap one. Then tap the check mark.",
+  "num.i23.why": "highest and farthest right",
+  "num.i24": "which one takes electrons most readily? | Tap one. Then tap the check mark.",
+  "num.i24.why": "upper right, without the noble gases",
+  "num.i25": "what happens at the jump? | Tap one. Then tap the check mark.",
+  "num.i25.why": "from neon to sodium, for example",
+  "num.i26": "what pulls the atoms together? | Tap one. Then tap the check mark.",
+  "num.i26.why": "all of them use 2 shells",
+  "num.i27": "what follows for the claim “francium is most reactive”? | Tap one. Then tap the check mark.",
+  "num.i27.why": "it decays within minutes",
+  "num.i28": "why does sodium react faster? | Tap one. Then tap the check mark.",
+  "num.i28.why": "and sodium’s nucleus pulls more weakly",
+  "num.i29": "what did the writer overlook? | Tap one. Then tap the check mark.",
+  "num.i29.why": "the two rules disagree here",
+  "num.i30": "which size fits nitrogen, the next one? | Tap one. Then tap the check mark.",
+  "num.i30.why": "the row goes on falling",
+  "num.i31": "what is a good reaction? | Tap one. Then tap the check mark.",
+  "num.i31.why": "exceptions often teach something, as with gallium",
+  "tell.r1": "sodium: period 3, group 1; chlorine: period 3, group 17",
+  "tell.r2": "potassium: period 4, group 1; lithium: period 2, group 1",
+  "tell.r3": "iodine: period 5, group 17; fluorine: period 2, group 17",
+  "tell.r4": "calcium: period 4, group 2; magnesium: period 3, group 2",
+  "tell.r5": "silicon: period 3, group 14; sulfur: period 3, group 16",
+  "tell.r6": "barium: period 6, group 2; beryllium: period 2, group 2",
+  "tell.r7": "cesium: period 6, group 1; oxygen: period 2, group 16",
+  "tell.r8": "lithium: period 2, group 1; nitrogen: period 2, group 15",
+  "tell.r9": "strontium: period 5, group 2; calcium: period 4, group 2",
+  "tell.r10": "aluminum: period 3, group 13; phosphorus: period 3, group 15",
+  "tell.r11": "sulfur: period 3, group 16; oxygen: period 2, group 16",
+  "tell.r12": "sodium: period 3, group 1; oxygen: period 2, group 16",
+  "tell.r13": "neon: period 2, group 18; argon: period 3, group 18",
+  "tell.r14": "carbon: period 2, group 14; silicon: period 3, group 14",
+  "tell.r15": "chlorine: period 3, group 17; magnesium: period 3, group 2",
+  "tell.r16": "fluorine: period 2, group 17; carbon: period 2, group 14",
+  "tell.r17": "oxygen: period 2, group 16; selenium: period 4, group 16",
+  "tell.r18": "beryllium: period 2, group 2; lithium: period 2, group 1",
+  "tell.r19": "phosphorus: period 3, group 15; aluminum: period 3, group 13",
+  "tell.r20": "nitrogen: period 2, group 15; rubidium: period 5, group 1",
+  "tell.r21": "sulfur: period 3, group 16; potassium: period 4, group 1",
+  "tell.r22": "bromine: period 4, group 17; iodine: period 5, group 17",
+  "tell.r23": "boron: period 2, group 13; sodium: period 3, group 1",
+  "tell.r24": "lithium: period 2, group 1; magnesium: period 3, group 2",
+  "tell.r25": "sodium: period 3, group 1; calcium: period 4, group 2",
+  "tell.r26": "carbon: period 2, group 14; sulfur: period 3, group 16",
+  "tell.r27": "boron: period 2, group 13; silicon: period 3, group 14",
+  "tell.r28": "fluorine: period 2, group 17; argon: period 3, group 18",
+  "tell.r29": "potassium: period 4, group 1; strontium: period 5, group 2",
+  "tell.r30": "beryllium: period 2, group 2; aluminum: period 3, group 13",
+  "tell.r31": "oxygen: period 2, group 16; chlorine: period 3, group 17",
+  "tell.r32": "nitrogen: period 2, group 15; selenium: period 4, group 16",
+  "tell.r33": "magnesium: period 3, group 2; gallium: period 4, group 13",
+  "tell.r34": "silicon: period 3, group 14; arsenic: period 4, group 15",
+  "tell": "which atom is larger, going by the two rules: larger downward, smaller to the right? | Tap one. Then tap the check mark.",
+  "tell.f": "it stands lower, or further left, or both",
+  "tell.s": "it stands lower, or further left, or both",
+  "tell.x": "one rule says larger, the other smaller; only a measurement helps"
+ },
+ "jobs": {
+  "number or prediction": "read-the-trend",
+  "sorting with counterexamples": "which-is-larger",
+  "make": "plot-the-sizes",
+  "find the error": "find-the-wrong-step"
+ },
+ "left_out": {
+  "energy needed to remove an electron": "later course"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+  "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+  "https://en.wikipedia.org/wiki/Covalent_radius (opened: Cordero and others, 2008); every size in game, card and page"
+ ]
+}

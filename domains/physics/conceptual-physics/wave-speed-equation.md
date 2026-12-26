@@ -22,16 +22,22 @@ status: validated
 # Wave Speed: v = fλ
 
 ## Core Idea
-The speed of a wave equals its frequency times its wavelength: v = fλ. This means that for a wave traveling at a fixed speed in a given medium, increasing the frequency automatically decreases the wavelength, and vice versa. Wave speed depends on the medium (air, water, steel) rather than on the wave itself — all sounds in the same air travel at the same speed regardless of pitch.
+The speed of a wave is its frequency times its wavelength: v = f × λ. The last letter is the Greek lambda. The material sets the speed, the source sets the frequency, and the wavelength follows. In the same material, twice as many waves each second means each is half as long.
 
 ## How It's Best Learned
-Generate waves on a rope or Slinky at different frequencies and measure how the wavelength changes while the wave speed stays roughly constant. Calculate wave speed for sound in air by multiplying a known frequency (like a tuning fork) by the measured wavelength. Compare the speed of sound in different materials.
+1. Cut a strip of paper 12 centimeters long. That is how far the wave runs in one second.
+2. Draw 2, 3, 4 and 6 full waves on such strips, and measure one wave each time.
+3. Frequency × wavelength is 12 every time.
+4. For problems, write down what stays: same material, same speed.
+5. Into another material, the frequency stays.
+6. Stuck? Put in 2 waves each second, each 3 meters long.
 
 ## Common Misconceptions
-- Higher-pitched sounds travel faster. (In the same medium, all sound waves travel at the same speed regardless of frequency. Higher pitch means higher frequency and shorter wavelength, but the same speed.)
-- Increasing frequency increases wave speed. (In a given medium, wave speed is constant. Increasing frequency decreases wavelength so that v = fλ stays the same.)
-- Wave speed is the same in all materials. (Wave speed depends strongly on the medium. Sound travels about 343 m/s in air but about 1,480 m/s in water and about 5,960 m/s in steel.)
-- Wavelength and frequency can be changed independently for the same wave. (For a given wave speed, they are inversely proportional — change one and the other must adjust.)
+- “High notes run faster.” In the same air all notes run equally fast. High ones have shorter waves.
+- “Shaking faster makes the wave faster.” Only the wavelength shrinks.
+- “Waves have one speed.” It depends on the material: sound runs about 340 m/s in air and 1,480 m/s in water.
+- “A tone changes its pitch in water.” The frequency stays, and the wave gets longer.
+- “Louder means a longer wave.” Louder means larger swings.
 
 ## Questions
 
@@ -54,12 +60,29 @@ Generate waves on a rope or Slinky at different frequencies and measure how the 
 ```
 
 ## Explainer
-Speed, frequency, and wavelength are the three core measurements of any wave, and they are bound together by one elegant equation: **v = fλ** (speed equals frequency times wavelength). This single relationship lets you calculate any one of the three if you know the other two.
+A train of waves passes a post. Five come by each second, and each is 2 meters long. So in one second 5 × 2 = 10 meters of wave go by. The speed is 10 m/s.
 
-Think about it intuitively. Suppose a wave passes by you, and each cycle takes up 2 meters of space (wavelength = 2 m). If 5 complete cycles pass you every second (frequency = 5 Hz), then the wave must travel 2 × 5 = 10 meters every second. The wave's speed is 10 m/s. That is all the equation says: how much space each cycle occupies, multiplied by how many cycles pass per second, gives you the distance the wave covers per second.
+That is the whole rule:
 
-A crucial insight is that **wave speed is determined by the medium**, not by the wave's frequency or wavelength. Sound in room-temperature air always travels at about 343 m/s, whether it is a low bass note or a high-pitched whistle. What changes between bass and treble is the frequency-wavelength pair: a bass note at 100 Hz has a wavelength of about 3.4 m, while a treble note at 10,000 Hz has a wavelength of only 3.4 cm. Both travel at the same speed because v = fλ must always hold.
+v = f × λ
 
-This has practical consequences. When sound passes from air into water, its speed changes dramatically (from about 343 m/s to about 1,480 m/s). The frequency stays the same — a 440 Hz tone is still 440 Hz underwater. So the wavelength must increase to compensate: λ = v/f = 1,480/440 ≈ 3.4 m, compared to about 0.78 m in air. This change in wavelength when entering a new medium is closely connected to **refraction**, the bending of waves at boundaries.
+- **v** is the speed of the wave.
+- **f** is the **frequency**: waves each second, in hertz (Hz).
+- **λ** (lambda) is the **wavelength**: the length of one wave, in meters.
 
-The wave speed equation applies to all waves: sound, light, water waves, seismic waves, and electromagnetic waves. For light in a vacuum, the speed is always about 300,000,000 m/s. Radio waves have frequencies around millions of hertz and wavelengths of meters, while visible light has frequencies around hundreds of trillions of hertz and wavelengths of a few hundred nanometers. Vastly different numbers, but v = fλ links them all.
+Turned round: λ = v ÷ f and f = v ÷ λ.
+
+**A worked example.** Sound in air runs here at 340 m/s.
+
+1. A deep note of 85 Hz: 340 ÷ 85 = 4 m.
+2. A higher note of 680 Hz: 340 ÷ 680 = 0.5 m.
+
+Both run at the same speed.
+
+**Who decides what?** The material sets the speed. The source, the thing that shakes, sets the frequency. The wavelength is the result.
+
+**At a border,** a tone of 740 Hz goes from air into water. There sound runs at about 1,480 m/s. The tone is still 740 Hz. Its wavelength is 1,480 ÷ 740 = 2 m.
+
+The rule holds for all waves: sound, water, ropes and light. Light runs about 300,000,000 m/s in empty space.
+
+Sound in air gets a little faster when the air is warmer. It is about 331 m/s at 0 °C and 343 at 20 °C. So 340 is a round number for sums.

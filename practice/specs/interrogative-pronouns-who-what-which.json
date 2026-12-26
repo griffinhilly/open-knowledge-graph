@@ -1,0 +1,914 @@
+{
+ "topic": "interrogative-pronouns-who-what-which",
+ "learner": "self",
+ "understand": {
+  "ask": "five words ask for a part of a sentence: who (a person as the doer), whom (a person as the object), what (a thing, open), which (a choice from a group), whose (the owner)",
+  "test": "put in “he” or “him”: he called: who called? You saw him: whom did you see?",
+  "first": "the question word stands first even when it is not the subject: position does not tell you the job",
+  "everyday": "in everyday English “Who did you see?” is normal; “whom” belongs to formal writing, and after a preposition at the front: “To whom did you write?”",
+  "too": "“whom” is not simply the finer word: “Whom is at the door?” is wrong in every setting",
+  "which": "“which” when the group is known, with two or with twenty; “what” when anything can be the answer; sometimes both are possible",
+  "whose": "whose = the owner; who’s = who is or who has",
+  "people": "“which” can ask about people, too, when one chooses from a group: which of the sisters?"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "chooses the form that formal English wants"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "matches question word and answer, open or closed"
+  },
+  "scene": {
+   "claim": "produce",
+   "does": "asks one scene with five words"
+  },
+  "two-letters": {
+   "claim": "transfer",
+   "does": "asks the same in a chat and in a formal letter"
+  }
+ },
+ "errors": {
+  "takes-it-for-the-doer": {
+   "looks": "takes “who”",
+   "suggests": "the gap is about a person, and “who” sounds normal",
+   "next": "Answer with he or him. If it is “him,” formal English takes whom."
+  },
+  "takes-it-for-the-goal": {
+   "looks": "takes “whom”",
+   "suggests": "it sounds finer",
+   "next": "Answer with he or him. If it is “he,” it is who."
+  },
+  "takes-it-for-the-owner": {
+   "looks": "takes “whose”",
+   "suggests": "it sounds the same as who’s",
+   "next": "Say “who is” or “who has”: if that fits, it is who’s."
+  },
+  "takes-it-for-the-short-form": {
+   "looks": "takes “who’s”",
+   "suggests": "the ’s looks like an owner",
+   "next": "Say “who is”: if it does not fit, write whose."
+  },
+  "misses-the-group": {
+   "looks": "takes “what” although one chooses, or “which” although anything is possible",
+   "suggests": "in many questions both are heard",
+   "next": "Is there a known group from which one picks?"
+  },
+  "answers-another-question": {
+   "looks": "matches a question that asks for another part",
+   "suggests": "it belongs to the same scene",
+   "next": "Put the answer into the full sentence: which gap does it fill?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fill-the-gap",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "form",
+    "groups": {
+     "s": "who",
+     "o": "whom",
+     "w": "whose",
+     "c": "who’s"
+    },
+    "items": [
+     {
+      "t": "___ wrote this letter?",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ did the council invite?",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ umbrella is dripping on the floor?",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ coming with us on Friday?",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "To ___ should this letter be sent?",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ has seen my key?",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ allowed to ring the bell?",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "___ turn is it to wash the pots?",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ do you think will win?",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ did you see at the station?",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ are these boots?",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ been sleeping in my bed?",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "With ___ did the mayor speak?",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ is going to tell her?",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ afraid of a little rain?",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "___ idea was it to paint the door red?",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ among you can read music?",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ has the jury chosen?",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ handwriting is this?",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ that at the window?",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "About ___ is this story?",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ taught you to whistle?",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ eaten the last pear?",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "___ brother plays the drums?",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ would you ask in such a case?",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ did this to the fence?",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "In ___ garden does the pear tree stand?",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ going to believe that?",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "___ did the dog follow home?",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ will open the meeting?",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner",
+       "c": "takes-it-for-the-short-form"
+      }
+     },
+     {
+      "t": "___ ready for the next round?",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "w": "takes-it-for-the-owner"
+      }
+     },
+     {
+      "t": "___ dog followed Mira home?",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "s": "takes-it-for-the-doer",
+       "o": "takes-it-for-the-goal",
+       "c": "takes-it-for-the-short-form"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "question-and-answer",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ask",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Answer: “The blue one, not the green one.”",
+      "a": "Which bag is yours?",
+      "no": {
+       "What is a bag?": "misses-the-group",
+       "Whose bag is the blue one?": "answers-another-question"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Answer: “My cousin’s.”",
+      "a": "Whose bike is this?",
+      "no": {
+       "Who has a bike?": "answers-another-question",
+       "What color is this bike?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Ada gave Ben the map.” The answer is “Ben.”",
+      "a": "To whom did Ada give the map?",
+      "no": {
+       "Who gave Ben the map?": "answers-another-question",
+       "What did Ada give Ben?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Ada gave Ben the map.” The answer is “Ada.”",
+      "a": "Who gave Ben the map?",
+      "no": {
+       "Whom did Ada give the map?": "answers-another-question",
+       "Which of the maps did Ben get?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Ada gave Ben the map.” The answer is “the map.”",
+      "a": "What did Ada give Ben?",
+      "no": {
+       "Who got something from Ada?": "answers-another-question",
+       "Whose map did Ben lose?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You stand in front of four doors, and you know that one leads outside.",
+      "a": "Which door leads outside?",
+      "no": {
+       "What door is a door?": "misses-the-group",
+       "Whose door leads outside?": "answers-another-question"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You know nothing at all about somebody’s plans for the evening.",
+      "a": "What are you doing tonight?",
+      "no": {
+       "Which of the two are you doing tonight?": "misses-the-group",
+       "Who is doing something tonight?": "answers-another-question"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A waiter has named three soups.",
+      "a": "Which soup would you like?",
+      "no": {
+       "Who would like a soup?": "answers-another-question",
+       "Whose soup would you like?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“___ of the five roads is the shortest?”",
+      "a": "Which, because one is chosen from a known group.",
+      "no": {
+       "What, because roads are things and not people.": "misses-the-group",
+       "Whose, because each of the roads belongs to a town.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“___ of the sisters plays the drums?”",
+      "a": "Which, since “of the sisters” names a group.",
+      "no": {
+       "What, since there may be many sisters.": "misses-the-group",
+       "Whom, since the sisters are people.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Who did you see?” somebody says at breakfast.",
+      "a": "It is normal English in talk; formal writing prefers “whom.”",
+      "no": {
+       "It is wrong everywhere and must be corrected at once.": "misses-the-group",
+       "It asks who has seen somebody.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Whom is calling?”",
+      "a": "It is wrong in every setting: he is calling, so who.",
+      "no": {
+       "It is the polite form for the telephone.": "misses-the-group",
+       "It asks for the person who is being called.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The teacher asked who had closed the window.”",
+      "a": "He had closed it: the doer of “had closed.”",
+      "no": {
+       "It stands behind the verb “asked,” like an object.": "misses-the-group",
+       "It asks for the owner of the window.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Who do you think stole the pie?”",
+      "a": "She stole the pie; “do you think” is only pushed in.",
+      "no": {
+       "You think her; so it is the object of “think.”": "misses-the-group",
+       "The pie is the doer of the sentence.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“What book are you reading?” and “Which book are you reading?” You have no idea what kind of books the person has.",
+      "a": "What book, for the choice is open.",
+      "no": {
+       "Which book, for books are things.": "misses-the-group",
+       "Whose book, for books have owners.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A sign at the lost-and-found: “Who’s coat is this?”",
+      "a": "Whose, for “who is coat” makes no sense.",
+      "no": {
+       "Whom, since a coat belongs to somebody.": "misses-the-group",
+       "Which, because there are many coats.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Whose there?” somebody has written in a play.",
+      "a": "Who’s, for “who is there” is meant.",
+      "no": {
+       "Whom’s, for it is a formal play with kings.": "misses-the-group",
+       "Which, for there are several people.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want to know the reason, and you have only the word “what.”",
+      "a": "What did you do that for?",
+      "no": {
+       "What did you do then?": "answers-another-question",
+       "Which did you do?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In an old letter: “To whom have you given my key?”",
+      "a": "Who have you given my key to?",
+      "no": {
+       "Who gave you my key, and to whom?": "answers-another-question",
+       "Whom to have you given it?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Who are you going with?”",
+      "a": "With whom are you going?",
+      "no": {
+       "With who are you going?": "answers-another-question",
+       "Whose are you going with?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The answer is: “Nobody’s. It has always stood here.”",
+      "a": "Whose chair is that?",
+      "no": {
+       "Who is sitting on that chair?": "answers-another-question",
+       "Which chair do you like?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The answer is: “Either. I like both.”",
+      "a": "Which cake do you want, plum or apple?",
+      "no": {
+       "What do you like to eat on Sundays?": "misses-the-group",
+       "Who baked the plum cake and the apple cake?": "answers-another-question"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“What is your aunt?” somebody asks. The answer: “She is a pilot.”",
+      "a": "her work",
+      "no": {
+       "her name": "answers-another-question",
+       "one of several aunts": "misses-the-group"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You see three people in a photo and want to know about one of them.",
+      "a": "Which one is your aunt?",
+      "no": {
+       "What is an aunt?": "misses-the-group",
+       "Whose photo is this one here?": "answers-another-question"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Who won, and whom did they beat?”",
+      "a": "We won, and we beat the Owls.",
+      "no": {
+       "The Owls won, and we were beaten by us.": "answers-another-question",
+       "We beat, and the Owls won.": "misses-the-group"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Whom did the dog bite?” and “Who bit the dog?”",
+      "a": "In the first the dog bites, in the second it gets bitten.",
+      "no": {
+       "The first one is polite, and the second one is not.": "misses-the-group",
+       "There is none, for both ask about the same person and dog.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Which is heavier, a pound of feathers or a pound of nails?”",
+      "a": "Two things are named to choose from.",
+      "no": {
+       "The answer is not yet known.": "misses-the-group",
+       "Feathers are lighter than nails.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A form asks: “Who should we call in an emergency?” Your friend writes in: “The car broke down.”",
+      "a": "“Who” asks for a person, not for an event.",
+      "no": {
+       "The form should have asked with “which.”": "misses-the-group",
+       "The answer should have been shorter.": "answers-another-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to ask whether it was Lea or Ben who called.",
+      "a": "Which of the two called?",
+      "no": {
+       "Whom did the two call?": "answers-another-question",
+       "What did the two of them say?": "misses-the-group"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I know whose bike it is, but I won’t say who’s going to ride it.”",
+      "a": "Yes: an owner first, then “who is.”",
+      "no": {
+       "No, the first must be “who’s,” for it is a bike.": "misses-the-group",
+       "No, both have to be “whose,” as they sound the same.": "answers-another-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-questions",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“On Tuesday Mr. Osei lent his neighbor Nora the longer of his two ladders.”"
+     },
+     {
+      "s": "“In the final, the Owls beat the Foxes with the last of three penalty shots, taken by the goalkeeper’s sister.”"
+     },
+     {
+      "s": "“My aunt sent my brother a parcel with a hat that had belonged to our great-grandfather.”"
+     },
+     {
+      "s": "“The cook gave the hungry guest the smallest of the four pancakes, on the waiter’s plate.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "scene: {s}",
+   "ask": "write five questions about it: one each with who, whom, whose, what and which | write the answers on the back, in a few words | test who and whom with “he” and “him” | test which: from which group does one choose? | wait an hour, then answer your own questions without looking; or have somebody answer them | write a sixth question that the scene does not answer",
+   "watch": [
+    {
+     "see": "two questions have the same answer",
+     "means": "they ask for the same part",
+     "next": "choose another part of the sentence"
+    },
+    {
+     "see": "your “whom” question can be answered with “he”",
+     "means": "then it asks for the doer",
+     "next": "write who"
+    },
+    {
+     "see": "for “which” there is no group",
+     "means": "use what",
+     "next": "or name the group: which of the two"
+    },
+    {
+     "see": "you wrote “who’s” before a noun",
+     "means": "say “who is”",
+     "next": "write whose"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "chat-and-letter",
+   "can": "two-letters",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "who gets the package",
+      "a": "the post office",
+      "c": "your sister"
+     },
+     {
+      "q": "who was chosen for the team, and by whom",
+      "a": "the head of the club",
+      "c": "a friend on the team"
+     },
+     {
+      "q": "who one can talk to about a lost bag",
+      "a": "the railway company",
+      "c": "an aunt who works there"
+     },
+     {
+      "q": "whose name goes on the certificate",
+      "a": "the office of a competition",
+      "c": "your partner in the competition"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you want to know: {q}",
+   "ask": "write a chat message to {c}, just as people write to each other | write a formal letter of four to six sentences to {a}, with at least two questions | underline who, whom, whose and who’s in both | write beside each one the test: he, him, his, “who is” | say in one sentence what is different and why both are right | check: is there a “whom” in the letter that should be “who”?",
+   "watch": [
+    {
+     "see": "the letter is full of “whom”",
+     "means": "it is not a decoration",
+     "next": "test each with him"
+    },
+    {
+     "see": "the chat sounds like the letter",
+     "means": "nobody writes like that to a sister",
+     "next": "move “to” or “with” to the end"
+    },
+    {
+     "see": "you are not sure about a “whom”",
+     "means": "build the sentence differently",
+     "next": "“Who will receive the package?” avoids it"
+    },
+    {
+     "see": "both texts ask for something else",
+     "means": "the setting changes the words, not the question",
+     "next": "compare the answers that you would get"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "relative clauses with who and which": "left out except for one item",
+  "whom in finished sentences": "pronoun case topics",
+  "who or whom after “than”": "left out, guides differ"
+ },
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/who-whom",
+  "https://dictionary.cambridge.org/grammar/british-grammar/which",
+  "https://dictionary.cambridge.org/grammar/british-grammar/whose",
+  "all sentences our own"
+ ],
+ "lines": {
+  "form": "Which word fits in formal written English?",
+  "form.s": "the answer would be “he,” “she” or “they”: the doer",
+  "form.o": "the answer would be “him,” “her” or “them”",
+  "form.w": "it asks for the owner; the thing owned stands beside it or is understood",
+  "form.c": "one can say “who is” or “who has” in its place",
+  "form.s1": "She wrote it.",
+  "form.o1": "It invited them.",
+  "form.w1": "The owner of the umbrella is asked for.",
+  "form.c1": "Who is coming?",
+  "form.o2": "To him or to her; after “to” formal English has whom.",
+  "form.s2": "He has seen it. “Has” is there already, so no ’s is needed.",
+  "form.c2": "Who is allowed?",
+  "form.w2": "The turn belongs to somebody.",
+  "form.s3": "You think that she will win: she is the one who wins.",
+  "form.o3": "You saw him.",
+  "form.w3": "They belong to somebody; the boots stand later in the question.",
+  "form.c3": "Who has been sleeping there?",
+  "form.o4": "With her.",
+  "form.s4": "He is going to tell her.",
+  "form.c4": "Who is afraid?",
+  "form.w4": "The idea was somebody’s.",
+  "form.s5": "They can read it.",
+  "form.o5": "The jury has chosen her; the jury is the doer.",
+  "form.w5": "The handwriting belongs to somebody.",
+  "form.c5": "Who is that?",
+  "form.o6": "About him.",
+  "form.s6": "She taught me.",
+  "form.c6": "Who has eaten it?",
+  "form.w6": "Somebody’s brother.",
+  "form.o7": "You would ask them.",
+  "form.s7": "He did it. The doer stands right before “did this.”",
+  "form.w7": "In somebody’s garden.",
+  "form.c7": "Who is going to believe it?",
+  "form.o8": "It followed her; the dog is the doer.",
+  "form.s8": "He will open it.",
+  "form.c8": "Who is ready?",
+  "form.w8": "The dog has an owner; it is the owner who is asked for.",
+  "ask.i1": "Which question fits here?",
+  "ask.i1.why": "The answer picks from two bags.",
+  "ask.i2": "Which question fits here?",
+  "ask.i2.why": "An owner is named.",
+  "ask.i3": "Which question fits here?",
+  "ask.i3.why": "Ben is the one who gets it.",
+  "ask.i4": "Which question fits here?",
+  "ask.i4.why": "Ada is the doer.",
+  "ask.i5": "Which question fits here?",
+  "ask.i5.why": "The thing is asked for.",
+  "ask.i6": "Which question fits here?",
+  "ask.i6.why": "The group is known: these four.",
+  "ask.i7": "Which question fits here?",
+  "ask.i7.why": "Anything can be the answer.",
+  "ask.i8": "Which question fits here?",
+  "ask.i8.why": "Three are on offer, and one is chosen.",
+  "ask.i9": "Which word fits, and why?",
+  "ask.i9.why": "“Which” works with five as well as with two.",
+  "ask.i10": "Which word fits?",
+  "ask.i10.why": "“Which” can ask about people when one picks from a group. “Who of the sisters” is rare.",
+  "ask.i11": "What is true?",
+  "ask.i11.why": "The setting decides here, not right or wrong.",
+  "ask.i12": "What is true?",
+  "ask.i12.why": "“Whom” is the form for the object, the one something is done to, and not a finer “who.”",
+  "ask.i13": "Why is it “who”?",
+  "ask.i13.why": "The teacher asked the whole question. Inside it, “who” is the doer.",
+  "ask.i14": "Why is it “who” in formal English, too? Tap one. Then tap the check mark.",
+  "ask.i14.why": "Take “do you think” out: Who stole the pie?",
+  "ask.i15": "What fits better?",
+  "ask.i15.why": "Many people say “which” here as well. If you see a pile in front of you, it is the better one.",
+  "ask.i16": "What should be changed?",
+  "ask.i16.why": "The owner is asked for.",
+  "ask.i17": "What should be changed?",
+  "ask.i17.why": "Say “who is” aloud: it fits.",
+  "ask.i18": "Which question fits here?",
+  "ask.i18.why": "“What … for” asks for a reason or a purpose.",
+  "ask.i19": "How would one say it in a chat?",
+  "ask.i19.why": "In talk, “to” moves to the end, and “who” is normal.",
+  "ask.i20": "How does a formal letter ask? Tap one. Then tap the check mark.",
+  "ask.i20.why": "When the preposition stands in front, formal English has “whom.”",
+  "ask.i21": "Which question fits here?",
+  "ask.i21.why": "“Nobody’s” names an owner that does not exist.",
+  "ask.i22": "Which question fits here?",
+  "ask.i22.why": "“Either” and “both” belong to a choice of two.",
+  "ask.i23": "What did the question ask for?",
+  "ask.i23.why": "“Who is your aunt?” would ask for the person.",
+  "ask.i24": "Which question fits here?",
+  "ask.i24.why": "Three people are the known group.",
+  "ask.i25": "Which answer has the right order?",
+  "ask.i25.why": "“Who” asks for the winner, “whom” for the beaten team.",
+  "ask.i26": "What is the difference?",
+  "ask.i26.why": "Not the order of the words but their jobs tell who does what.",
+  "ask.i27": "Why “which”?",
+  "ask.i27.why": "The group stands in the question. By the way, they weigh the same.",
+  "ask.i28": "What went wrong?",
+  "ask.i28.why": "The question word says what kind of answer is wanted.",
+  "ask.i29": "Which question leaves no doubt? Tap one. Then tap the check mark.",
+  "ask.i29.why": "“Which of the two” names the group; the doer is asked for.",
+  "ask.i30": "Are both spelled correctly?",
+  "ask.i30.why": "“Whose bike,” “who is going”: both tests fit."
+ }
+}

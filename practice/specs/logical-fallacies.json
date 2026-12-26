@@ -1,0 +1,917 @@
+{
+ "topic": "logical-fallacies",
+ "learner": "self",
+ "understand": {
+  "what": "a fallacy is a step in an argument that looks like support but gives none, or far too little",
+  "names": "three to know here: slippery slope (one step is said to end in disaster, and no link is shown); wrong authority (the person quoted is no expert in this matter); after, so because (B came after A, so A is said to have made B; school calls it post hoc)",
+  "known": "from earlier lessons: hasty generalization, either/or, straw man, ad hominem",
+  "true": "a fallacy makes the argument fail; it does not make the conclusion false; another argument may still show it",
+  "fair": "each one has a fair cousin: a chain with its links shown, a real expert on her own field, a cause that was tested",
+  "use": "use the names on your own draft first; in a talk, say what is missing instead of calling out a name"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the slip, or sees that there is none"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the argument that really supports the same conclusion"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "writes a fair argument in place of a slip"
+  },
+  "own2": {
+   "claim": "transfer",
+   "does": "finds weak steps in a text of their own"
+  }
+ },
+ "errors": {
+  "slip-as-s": {
+   "looks": "calls it a slippery slope",
+   "suggests": "it speaks of something that may happen later",
+   "next": "look for the links: are they shown, or only said?"
+  },
+  "slip-as-f": {
+   "looks": "calls it a wrong authority",
+   "suggests": "a person is named in it",
+   "next": "ask: is this the field that the person works in? and is the person given as the reason at all?"
+  },
+  "slip-as-p": {
+   "looks": "calls it after, so because",
+   "suggests": "two things follow each other in it",
+   "next": "ask: is the order in time the only reason that is given?"
+  },
+  "slip-as-n": {
+   "looks": "lets the slip pass",
+   "suggests": "it sounds sensible, or you agree with it",
+   "next": "cover the conclusion: what do the other words really show?"
+  },
+  "beside-the-point": {
+   "looks": "picks a reason about a person, a crowd or a famous name",
+   "suggests": "it sounds certain, or you agree with the end",
+   "next": "ask: would this make the claim likelier if nobody famous had said it?"
+  },
+  "a-jump": {
+   "looks": "picks an argument that jumps to a disaster, a rule or a cause",
+   "suggests": "it speaks of the matter itself",
+   "next": "look between the reason and the end: what is missing there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-slip-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "s": "Slippery slope: one step is said to end in disaster",
+     "f": "Wrong authority: the person quoted is no expert in this",
+     "p": "After, so because: it only came later",
+     "n": "No slip: the step holds"
+    },
+    "items": [
+     {
+      "t": "“We let one dog into the café, and the next thing is cows at every table.”",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“Lend him a pencil today, and tomorrow he will want your bike. By summer he has moved into your house.”",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“First they want a longer break. In the end that means no lessons at all.”",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“If you skip one practice, you will never touch the violin again.”",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“Today she paints her door blue. A year from now the street is a circus.”",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“Once we allow pencils for the test, the next thing is erasers, and in the end nobody will be able to write with a pen.”",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“Plant one tree on the field, and in ten years there will be no sports here.”",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“If the library forgives one fine, it will stand empty in the end.”",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "f": "slip-as-f",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“This tent keeps out water. The violinist on the poster says so.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The poem was written in 1820. My uncle, who drives a crane, is sure of it.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The bees are leaving because of the noise. A champion swimmer said it on the radio.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The coin is real. Our gym teacher looked at it and nodded.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The bridge needs no repair. A famous chef, who has cooked for three queens, has told the paper so.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“Owls can see through walls. It stands in a letter by a prize-winning novelist.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The water of this spring is clean. The man who paints the signs says so.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“This word comes from Greek. The mayor said it in the speech at the opening of the new swimming pool.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "s": "slip-as-s",
+       "p": "slip-as-p",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“For the final on Sunday I wore green socks, and for the first time this year we won. The socks did it.”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The new principal came in May. In June the roof leaked. That comes of having a new principal.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“We sang to the tomatoes on Monday. By Friday they were red. So singing makes them ripen.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The bell was painted, and then two shops closed. The paint was bad for business.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“She ate an apple and then solved the puzzle. So apples help with puzzles.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The day after I washed my bike, it rained. My washing brings rain.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“They put up a statue, and a year later more visitors came. The statue drew them.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“He moved in on the first. On the third the cat ran off. He drove it away.”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "n": "slip-as-n"
+      }
+     },
+     {
+      "t": "“The tank leaks onto the door, and wet wood swells. So the leak may be why the door sticks.”",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“The woman who wrote the dictionary of our dialect says that the word means ‘lamp.’ So it probably does.”",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“We ran the pump ten times, and the light went out each time. The pump seems to be the reason.”",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“If the gate stays open, the goat will walk out, as it did on Monday. So shut the gate.”",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“The vet looked at the paw and found a thorn. That is probably why the dog limps.”",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“The clockmaker took the clock apart and says that the spring is broken. So let us replace the spring.”",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“Beds with a net kept their berries, and beds without one lost them. So the net helps.”",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“Last time one guest brought a dog, and six others then asked to. If we allow one, more will ask.”",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     },
+     {
+      "t": "“All three signs that fell in the storm had short posts. Longer posts will probably hold better.”",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "s": "slip-as-s",
+       "f": "slip-as-f",
+       "p": "slip-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-end-better-road",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "road",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Conclusion: We should test the lake before the swim meet.",
+      "a": "After each storm this year, the tests found germs in it.",
+      "no": {
+       "The singer at the lake festival says that lakes are a risk.": "beside-the-point",
+       "Without a test, nobody dares to swim again, ever.": "a-jump"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Conclusion: The old bell should be repaired.",
+      "a": "The bell founder has found a crack that is growing.",
+      "no": {
+       "Everybody who is anybody in town wants it repaired.": "beside-the-point",
+       "One more month, and the whole tower is gone.": "a-jump"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Conclusion: The bus should stop at the pool.",
+      "a": "Ninety people a day walk that last mile.",
+      "no": {
+       "A football star has said that buses matter.": "beside-the-point",
+       "No stop now means no buses at all in 10 years.": "a-jump"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Conclusion: The new soil helps the beans.",
+      "a": "Twenty pots with it did better than twenty without.",
+      "no": {
+       "The man on the package smiles like a true gardener.": "beside-the-point",
+       "I put it in on Monday, and on Friday a bean came up.": "a-jump"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Conclusion: Reading aloud helps to find slips.",
+      "a": "In a trial, those who read aloud found twice as many.",
+      "no": {
+       "My favorite actor reads every one of his texts aloud.": "beside-the-point",
+       "I read one page aloud and got a good grade for it.": "a-jump"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Conclusion: The hall is too small for the play.",
+      "a": "It seats 80, and 130 people have asked for tickets.",
+      "no": {
+       "Whoever thinks it is large enough has no sense of theater.": "beside-the-point",
+       "One play there means the end of our group after 15 years.": "a-jump"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Conclusion: The crossing needs a light.",
+      "a": "In one year there were six accidents, all after dark.",
+      "no": {
+       "My neighbor, a great pianist, is for it.": "beside-the-point",
+       "Without a light, soon nobody will leave the house.": "a-jump"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Conclusion: The letter is a forgery.",
+      "a": "Its paper was first made forty years after its date.",
+      "no": {
+       "The man who found it was once caught lying.": "beside-the-point",
+       "Right after it was found, the museum sold more tickets.": "a-jump"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Conclusion: The club should meet on Wednesday.",
+      "a": "Of 24 members, 21 are free then and 9 on Friday.",
+      "no": {
+       "Our club has always been the Wednesday kind of club.": "beside-the-point",
+       "With a Friday meeting, all 24 members are gone by May.": "a-jump"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Conclusion: The path floods because the drain is blocked.",
+      "a": "When we cleared the drain, the water ran off within one minute.",
+      "no": {
+       "Everybody on our street has known it for years.": "beside-the-point",
+       "The drain was blocked in March, and the flood came in April.": "a-jump"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Conclusion: The tents should be dried before they are packed.",
+      "a": "Two that were packed wet had mold after a week.",
+      "no": {
+       "The girl on the camp poster dries hers, too.": "beside-the-point",
+       "If we pack one wet, we will lose the whole camp.": "a-jump"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Conclusion: The poem is about a farewell.",
+      "a": "Its last three lines all say “good-bye” to the harbor.",
+      "no": {
+       "A well-known judge has called it a farewell poem.": "beside-the-point",
+       "Either it is about a farewell, or it is about nothing.": "a-jump"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Conclusion: Swifts come back to the same roof.",
+      "a": "Six birds with rings were found there three years in a row.",
+      "no": {
+       "My aunt is a proud woman, and she is never wrong.": "beside-the-point",
+       "A swift sat there today, and one sat there last May.": "a-jump"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Conclusion: We need more time for lunch.",
+      "a": "The line takes 15 of the 25 minutes on most days.",
+      "no": {
+       "All the cool schools have an hour for it.": "beside-the-point",
+       "Without it, soon nobody will eat at school at all.": "a-jump"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Conclusion: The shelf will not hold the stones.",
+      "a": "It is made for 20 pounds, and the stones weigh 45.",
+      "no": {
+       "The boy who built it is a show-off.": "beside-the-point",
+       "A shelf fell last year, so this one will fall as well.": "a-jump"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Conclusion: The well should have a lid.",
+      "a": "A cat and two hedgehogs were pulled out of it in one year.",
+      "no": {
+       "A film star has a lid on her well at home.": "beside-the-point",
+       "With no lid, it will ruin the whole village one day.": "a-jump"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Conclusion: The old map is wrong about the river.",
+      "a": "Three other maps of that time show it east of the mill.",
+      "no": {
+       "The man who drew it had three bitter enemies.": "beside-the-point",
+       "After it was printed, the river froze for the first time.": "a-jump"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Conclusion: The second goalkeeper should play.",
+      "a": "He stopped 18 of 20 shots in the last four games.",
+      "no": {
+       "His brother is the best-liked player in the league.": "beside-the-point",
+       "After 2 more games on the bench, he gives up all sports.": "a-jump"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Conclusion: The museum should open earlier.",
+      "a": "On most days there is a line at the door at eight.",
+      "no": {
+       "A great painter always got up at half past three.": "beside-the-point",
+       "When it opened late in July, it rained for a week.": "a-jump"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Conclusion: Glue B is better for wet wood.",
+      "a": "Under water, its joints held in 9 of 10 tries.",
+      "no": {
+       "It is the glue that a famous sailor has at home.": "beside-the-point",
+       "I used it once in the rain, and I was in luck.": "a-jump"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Conclusion: The rule about hats should go.",
+      "a": "Nobody we asked could name a harm that it prevents.",
+      "no": {
+       "The man who made the rule was bald himself.": "beside-the-point",
+       "If the rule stays, coats and shoes are next.": "a-jump"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Conclusion: The meeting should be shorter.",
+      "a": "Notes show that nothing was decided in the second hour.",
+      "no": {
+       "People with taste do not sit in long meetings.": "beside-the-point",
+       "One more long meeting, and the town will have no mayor.": "a-jump"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Conclusion: The trail should be closed in May.",
+      "a": "That is when the birds nest beside it, on the ground.",
+      "no": {
+       "A mountain climber on television would close it, too.": "beside-the-point",
+       "Someone walked there in May, and then it hailed.": "a-jump"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Conclusion: The two stories have one author.",
+      "a": "Both use the same three made-up words.",
+      "no": {
+       "My dentist has read a lot and says so.": "beside-the-point",
+       "One came out in June, and the other came out in July.": "a-jump"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Conclusion: The cookies need less sugar.",
+      "a": "Of 30 tasters, 26 left theirs and wrote “too sweet.”",
+      "no": {
+       "My cousin once met a baker who said so.": "beside-the-point",
+       "One spoon more, and nobody will come to the fair again.": "a-jump"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Conclusion: The clock should be checked each week.",
+      "a": "It loses about four minutes in seven days.",
+      "no": {
+       "All serious towns check theirs each week.": "beside-the-point",
+       "If it goes unchecked once, time will mean nothing here.": "a-jump"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Conclusion: The gate should close by itself.",
+      "a": "It was found open on 11 of the last 14 mornings.",
+      "no": {
+       "Those who forget to close it are simply rude.": "beside-the-point",
+       "One more night like that, and the farm is finished.": "a-jump"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Conclusion: The film needs subtitles.",
+      "a": "Half the test guests missed the captain’s words.",
+      "no": {
+       "A star of the film once said that she likes to read.": "beside-the-point",
+       "No subtitles, and in 20 years the art of film is lost.": "a-jump"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Conclusion: The ferry should wait for the late train.",
+      "a": "On most evenings the train comes three minutes after it has left.",
+      "no": {
+       "The ferryman is a kind man, as everybody knows.": "beside-the-point",
+       "When the ferry left on time last week, a storm came up.": "a-jump"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Conclusion: The roof garden is good for the house.",
+      "a": "Rooms below it stayed four degrees cooler in July.",
+      "no": {
+       "The richest house in town has one as well, with 40 roses.": "beside-the-point",
+       "We planted it in May, and in June my brother found a job.": "a-jump"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-three",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "If we let the choir use the gym once, there will be no more sports in this school.",
+      "b": "The new timetable is better. The singer Lu Marsh said so on her tour.",
+      "c": "We bought a new ball, and then we won twice. The ball wins our games."
+     },
+     {
+      "a": "If the café takes one table off the sidewalk, the whole street will die.",
+      "b": "This paint is safe on old walls. A well-known goalkeeper uses it.",
+      "c": "Since the lamp by the gate broke, nobody has seen the fox. The dark drove it away."
+     },
+     {
+      "a": "If you give the baby the red cup today, she will rule the house next year.",
+      "b": "The tower was built by the Romans. My piano teacher is certain.",
+      "c": "I changed my pen, and my next essay got a better grade. It was the pen."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "three arguments with a slip, all invented: 1 “{a}” 2 “{b}” 3 “{c}”",
+   "ask": "copy the three and leave three empty lines under each | beside each write the name of the slip: slippery slope, wrong authority, or after, so because | under it write one sentence that begins “Nothing here shows that …” | now keep the conclusion and write a better reason for it; you may invent a count, a test or a real expert | check three marks: your sentence says what is missing, not that the person is silly; the new reason speaks about the matter itself; the conclusion is still the same | did one conclusion turn out hard to support? write “maybe” in front of it",
+   "watch": [
+    {
+     "see": "you want to write “so it is wrong” under one of them",
+     "means": "a slip shows only that this argument does not carry it",
+     "next": "write “not shown” instead"
+    },
+    {
+     "see": "your new reason is again what somebody thinks",
+     "means": "that works only if this person knows the field",
+     "next": "invent something that one can count or try out"
+    },
+    {
+     "see": "two names seem to fit one line",
+     "means": "that happens; arguments can slip twice",
+     "next": "write both, and say for each what is missing"
+    },
+    {
+     "see": "all three were easy",
+     "means": "short lines show their slips quickly",
+     "next": "write one of your own that would fool a friend"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "search-your-own-draft",
+   "can": "own2",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a text of your own in which you want something"
+     },
+     {
+      "t": "a letter or message in which you asked for something"
+     },
+     {
+      "t": "five sentences that you write now on “Our school day should start later” or its opposite"
+     }
+    ]
+   },
+   "materials": "{t}, colored pencil, paper",
+   "setup": "take {t}",
+   "ask": "underline each sentence that wants to prove something | beside each write what it leans on: a chain, a person, an order in time, or something counted or tried | chain: is each link shown? person: is this their field? order in time: is there more than “after”? | put a cross where the answer is no | choose one cross and write the sentence anew: show the link, find a better witness, or say less | check two marks: every cross has a reason beside it; the new sentence claims no more than you can show",
+   "watch": [
+    {
+     "see": "you find no cross",
+     "means": "then you wrote carefully, or you like your own reasons",
+     "next": "read it as somebody who thinks the opposite"
+    },
+    {
+     "see": "you find a cross on nearly every line",
+     "means": "first drafts often look like that",
+     "next": "mend the one that your point needs most"
+    },
+    {
+     "see": "the mended sentence is smaller",
+     "means": "a small claim that stands is worth more than a large one that falls",
+     "next": "keep it, and see if the text still works"
+    },
+    {
+     "see": "you want to cut the person you quoted",
+     "means": "a witness is no slip if it is their field",
+     "next": "keep the person and say in a few words what they know about it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "hasty generalization, either/or, straw man, ad hominem in short lines": "logos-and-logical-reasoning",
+  "why a fallacy works and borderline cases": "fallacy-identification-and-analysis",
+  "reasoning in a circle, a word that changes its meaning": "logical-consistency-argument"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/fallacies/",
+  "https://plato.stanford.edu/entries/fallacies/",
+  "https://iep.utm.edu/val-snd/",
+  "all example texts, names and numbers in the games and cards are ours and invented"
+ ],
+ "lines": {
+  "slip": "Which slip is in this argument, if any? Tap one. Then tap the check mark.",
+  "slip.s": "it goes from a small step to a bad end and shows no link between",
+  "slip.f": "the person quoted has no special knowledge of this matter",
+  "slip.p": "one thing came after the other, and that is all that is given",
+  "slip.n": "the reason given does support what is said",
+  "slip.s1": "Between one dog and a herd of cows there is no link at all.",
+  "slip.s2": "Nothing says how a pencil leads to a house guest.",
+  "slip.s3": "Ten more minutes of break do not lead by themselves to no lessons.",
+  "slip.s4": "One missed day is stretched to a whole life without a reason.",
+  "slip.s5": "Nobody shows why others would follow with ever wilder colors.",
+  "slip.s6": "The jump from one test to a lost skill is only claimed.",
+  "slip.s7": "One tree takes a small spot; how the rest would go is not said.",
+  "slip.s8": "The steps from one fine to empty shelves are missing.",
+  "slip.f1": "Playing the violin teaches nothing about tents.",
+  "slip.f2": "A crane driver may be right, but his work does not make him a witness for poems.",
+  "slip.f3": "Being good at swimming does not make somebody an expert on bees.",
+  "slip.f4": "To judge a coin you would ask somebody who studies coins.",
+  "slip.f5": "Fame from the kitchen does not help in judging a bridge.",
+  "slip.f6": "A prize for novels is no proof of knowledge about owls.",
+  "slip.f7": "Only a test of the water could tell; painting signs does not.",
+  "slip.f8": "A mayor is not asked about the history of words; a dictionary would help more.",
+  "slip.p1": "The win came after the socks went on; nothing else ties them.",
+  "slip.p2": "The leak came later, and that is all we hear.",
+  "slip.p3": "Tomatoes turn red in any case at that time; no bed without songs was watched.",
+  "slip.p4": "Two events in a row are not yet cause and effect.",
+  "slip.p5": "The order is given, but nothing shows that the apple did anything.",
+  "slip.p6": "Rain falls on days after all sorts of things.",
+  "slip.p7": "Something else may have changed in that year; only the order is given.",
+  "slip.p8": "Two days lie between them, and nothing else is reported.",
+  "slip.n1": "Each link is named, and the end is no larger than the links.",
+  "slip.n2": "This is her own field, so her word counts here.",
+  "slip.n3": "It was tried again and again, not just seen once afterward.",
+  "slip.n4": "It is one plain step, and it has happened before.",
+  "slip.n5": "The vet knows this field and has looked.",
+  "slip.n6": "The person quoted knows clocks and has seen this one.",
+  "slip.n7": "Beds with and without are compared, not only before and after.",
+  "slip.n8": "The step to “more will ask” has happened before, and the end is not a disaster.",
+  "slip.n9": "The signs that fell have something in common that could explain it, and the claim is careful.",
+  "road.i1": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i1.why": "Earlier tests speak about this very water.",
+  "road.i2": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i2.why": "Somebody who knows bells has looked at this one.",
+  "road.i3": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i3.why": "A count of walkers shows who would use the stop.",
+  "road.i4": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i4.why": "Pots with and without were compared.",
+  "road.i5": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i5.why": "The trial compared people who did it with people who did not.",
+  "road.i6": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i6.why": "Two numbers settle it.",
+  "road.i7": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i7.why": "The accidents and the dark belong to the very question.",
+  "road.i8": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i8.why": "Paper that did not yet exist cannot have been written on.",
+  "road.i9": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i9.why": "The count shows on which day more can come.",
+  "road.i10": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i10.why": "The cause was taken away, and the effect went with it.",
+  "road.i11": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i11.why": "Two cases of the very harm we want to avoid were seen.",
+  "road.i12": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i12.why": "The words of the poem itself speak for it.",
+  "road.i13": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i13.why": "The rings show that they were the same birds.",
+  "road.i14": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i14.why": "The minutes show how little is left for eating.",
+  "road.i15": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i15.why": "The two weights can be compared.",
+  "road.i16": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i16.why": "These are things that a lid would have stopped.",
+  "road.i17": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i17.why": "Three maps against one speak about the river itself.",
+  "road.i18": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i18.why": "The shots show how he plays.",
+  "road.i19": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i19.why": "People who stand and wait show that there is a need.",
+  "road.i20": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i20.why": "It was tried many times under the very condition.",
+  "road.i21": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i21.why": "A rule that prevents no known harm is hard to defend.",
+  "road.i22": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i22.why": "The notes show what the extra time is worth.",
+  "road.i23": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i23.why": "The nests lie where people would step.",
+  "road.i24": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i24.why": "Made-up words shared by both are a trace of one writer.",
+  "road.i25": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i25.why": "Those who ate them have said what is wrong.",
+  "road.i26": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i26.why": "The loss shows how often it has to be set.",
+  "road.i27": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i27.why": "The count shows that people do forget.",
+  "road.i28": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i28.why": "Guests in the test met the very problem.",
+  "road.i29": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i29.why": "The timetable shows that the two just miss each other.",
+  "road.i30": "Which argument for this has no slip? Tap one. Then tap the check mark.",
+  "road.i30.why": "The degrees say what the garden does for the rooms."
+ }
+}

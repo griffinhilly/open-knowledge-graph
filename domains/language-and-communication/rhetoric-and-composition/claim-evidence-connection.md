@@ -24,61 +24,85 @@ status: validated
 # Claim-Evidence Connection
 
 ## Core Idea
-The connection between claim and evidence is not automatic—readers must see how the evidence actually supports the claim. This requires explicit reasoning that explains the relationship: What does the evidence show? How does it support this particular claim? What assumptions must be true for the evidence to matter?
+Evidence does not speak for itself. Between your evidence and your claim lies a step in thought. It answers the question “Why does this count for that?” In school this step is called the warrant. Write it down whenever your reader might ask “So what?”
 
 ## How It's Best Learned
-In your own writing, after each piece of evidence, answer: Why does this matter? How does it support my claim? Revise passages where evidence feels disconnected by adding explanatory sentences. Study how professional writers connect claims to evidence.
+1. Write your claim and one piece of evidence.
+2. Finish this sentence: “This counts only if …”
+3. Ask whether that is so. If you are not sure, find out or make the claim smaller.
+4. Think of a new fact that would weaken the link. Could it be true?
+5. Read the claim word by word. Which word goes beyond the evidence? Look at “all,” “because,” “best” and “always.”
+6. Mend that word, or find evidence for it.
+7. Write evidence, step and claim in two or three sentences.
+8. Cut the step down if your reader knows it anyway.
+
+If you are stuck, tell somebody only your claim and evidence, and note what they ask. On your own, read them again the next day.
 
 ## Common Misconceptions
-- Strong evidence speaks for itself and needs no explanation; evidence always requires explicit reasoning connecting it to the claim.
-- More evidence is always better; evidence without clear connection to the claim confuses readers.
-- The claim-to-evidence connection is obvious to readers; what's obvious to the writer often needs explicit explanation.
+- “Strong evidence speaks for itself.” It says what happened, and you say why that matters here.
+- “More evidence closes the gap.” More of the same leaves the gap where it was.
+- You may think “It is obvious.” It is obvious to you, because you have known it all along.
+- “If the claim is true, the link is good.” A true claim can stand on evidence that has nothing to do with it.
+- “Every step must be spelled out.” Not for a reader who knows the matter, so leave out what nobody would ask.
 
 ## Questions
 
 ```yaml
-- question: "Version A: 'Violent crime rates have fallen significantly since 1990. Therefore, tougher sentencing works.' Version B adds: 'Much of this decline coincides with sentencing reforms of the late 1980s that kept repeat offenders incarcerated longer. This pattern suggests incapacitation contributed to the trend.' Why is Version B a stronger argument?"
+- question: "Claim: The dog ate the cake. Evidence: The plate is empty. Which new fact makes the link stronger?"
   type: multiple-choice
   options:
-    - "Version B uses more recent statistics, making the evidence more reliable"
-    - "Version B has a longer explanation, and length signals thorough research"
-    - "Version B provides a warrant — an explicit mechanism linking the evidence to the claim — which Version A omits"
-    - "Version B avoids making a causal claim, which is safer than the causal Version A"
-  answer: 2
-  explanation: "The evidence is identical in both versions. What Version B adds is the warrant: the specific mechanism (incapacitation of repeat offenders) that explains *why* a correlation between sentencing reform and crime decline might constitute support for the claim. Without that bridge, a reader can ask 'so what?' or identify alternative explanations. The warrant does not have to be airtight — it just needs to make the logical path visible."
-
-- question: "A student inserts three accurate statistics into a body paragraph. Each statistic is correctly cited. What is most likely still missing?"
-  type: multiple-choice
-  options:
-    - "A topic sentence that introduces the paragraph's focus"
-    - "Explicit reasoning that explains how each statistic connects to the paragraph's claim"
-    - "More statistics to increase the weight of evidence"
-    - "A transition sentence at the end of the paragraph"
+    - "The plate has a blue rim"
+    - "There is cream on the dog’s nose"
+    - "The cake was a present for a neighbor"
+    - "The dog was at the vet’s all day"
   answer: 1
-  explanation: "Accurate evidence without explicit connection is the most common structural flaw in student writing. Three statistics prove nothing on their own — they require the warrant: 'this evidence shows X, which supports my claim that Y because Z.' Without that bridge, the reader has facts but no argument. Adding more evidence would compound the problem; what's needed is reasoning, not volume."
+  explanation: "The cream joins the empty plate to the dog. The vet would clear the dog, and the rim and the present say nothing about who ate."
 
-- question: "Making the warrant explicit — the reasoning connecting evidence to claim — can sometimes reveal that the connection is weaker than the writer assumed."
+- question: "Claim: “The old oven bakes better bread.” Evidence: “Its bread is done sooner.” Which word goes beyond the evidence?"
+  type: multiple-choice
+  options:
+    - "The word “old”"
+    - "The word “oven”"
+    - "The word “better”"
+    - "The word “bread”"
+  answer: 2
+  explanation: "The evidence speaks of time. Whether the bread is better needs a taste test or some other measure."
+
+- question: "Writing the warrant down can show you that the link is weaker than you thought."
   type: true-false
   answer: true
-  explanation: "True, and this is one of the most valuable functions of writing out the warrant. The process of articulating 'for this evidence to support my claim, X must be true' surfaces hidden assumptions. If those assumptions turn out to be contestable, the writer discovers the weakness while it can still be addressed. Writers who skip the warrant don't just produce weaker arguments — they also miss the diagnostic opportunity that explicit reasoning provides."
+  explanation: "Once you write “This counts only if …”, you can see what has to be true. If it is doubtful, you can still mend the claim or look for more evidence."
 
-- question: "If evidence is strong and clearly relevant, the writer doesn't need to explain how it connects to the claim — a sophisticated reader will make the connection."
+- question: "If readers might ask “So what?” after your evidence, the step is missing."
   type: true-false
-  answer: false
-  explanation: "False. This is the most common misconception about evidence and the source of most warrant omissions. The writer sees the connection clearly because they have research context, implicit assumptions, and prior knowledge that the reader lacks. The reader only has the words on the page. Even the clearest and most relevant evidence requires explicit reasoning because readers bring different backgrounds, may generate different interpretations of the same data, and shouldn't have to do the writer's analytical work for them."
+  answer: true
+  explanation: "You know why it matters, but they have only the page. One sentence with the reason answers them."
 
-- question: "What question should a writer ask about each piece of evidence to ensure it is properly connected to the claim?"
+- question: "Claim: “Pupils like the new menu.” Evidence: “The trays come back empty.” What must be true for the evidence to count?"
   type: short-answer
-  answer: "The key question is: 'This evidence shows X — how does X support my claim that Y?' Or more fully: 'For this evidence to support my claim, what must be true?' Answering that question produces the warrant. If the writer cannot answer it, the evidence may not belong in this paragraph, or the claim may need revision. The test is being able to complete the sentence: 'This evidence shows __, which supports my claim that __ because __.'"
-  explanation: "This three-part sentence structure (evidence → connection → claim, with the 'because' doing the warrant work) is a practical tool for diagnosing missing reasoning. Writers who use it consistently find that some of their evidence actually supports different claims than intended, and that some claims need additional evidence to fill the logical gaps that explicit reasoning reveals."
+  answer: "For example: The trays are empty because pupils ate the food, not because they threw it away."
+  explanation: "A good answer names something that is in neither the claim nor the evidence."
 ```
 
 ## Explainer
 
-Think of a claim as a door and evidence as a key. The key doesn't open the door automatically — someone has to insert it, turn it, and demonstrate the mechanism working. In argument, that mechanism is the **warrant**: the explanatory bridge that shows *why* the evidence supports *this particular* claim. You already know from logos and logical reasoning that valid arguments require the premises to actually lead to the conclusion. The claim-evidence connection is where that validity lives on the page.
+A claim is what you want to show. Evidence is what somebody can see, count or quote. Between them lies a step, the reason why this evidence counts for this claim.
 
-Consider the difference between these two passages. Version A: "Violent crime rates have fallen significantly since 1990. Therefore, tougher sentencing works." Version B: "Violent crime rates have fallen significantly since 1990. Much of this decline coincides with the sentencing reforms of the late 1980s — reforms that kept repeat offenders incarcerated for longer. This pattern suggests that incapacitation, one mechanism by which tougher sentencing operates, may have contributed to the trend." Version A presents evidence and a claim with no bridge. Version B explains the specific mechanism linking them. The evidence is identical; the argument is incomparably stronger in Version B.
+Here is one example, with invented facts.
 
-The deeper challenge is that writers often omit the warrant precisely because they can see the connection so clearly. You know what the evidence means to you — so you assume readers will see it too. But the reader only has the words on the page. They don't have your research context, your implicit assumptions, or your prior knowledge of the field. Making the connection explicit forces you to surface assumptions you haven't examined: *For this evidence to support my claim, what must be true?* Sometimes that question reveals that the connection is weaker than it seemed, or that additional evidence is needed to fill a logical gap.
+Claim: “The library should open on Sundays.”
+Evidence: “On Saturdays all 40 seats are taken by eleven.”
 
-The skill compounds when you move from a single claim-evidence pair to a full argumentative essay. Each piece of evidence should do specific work for a specific claim, and that work should be named. If you can't say "this evidence shows X, which supports my claim that Y because Z," the evidence may belong elsewhere — or you may be reaching for a conclusion the evidence doesn't warrant. Learning to be precise here is what separates a list of facts from an actual argument.
+Step 1 is to ask “So what?” The library is full on Saturday, but why does that speak for Sunday?
+
+Step 2 is to write the missing step: “People who find no seat on Saturday would come on Sunday.” This counts only if they have time then.
+
+Step 3 is to test it with new facts. Say 60 people have signed a list to show they would come on Sunday. The link gets stronger. Say a new library next door has just opened. The link gets weaker. Say the seats are green. Nothing changes.
+
+Step 4 is to look at the claim again. “Should open on Sundays” may be too large for what you know. “Should try four Sundays” fits better.
+
+Step 5 is to write the finished lines: “On Saturdays all 40 seats are taken by eleven. Sixty people have signed that they would come on Sunday. Four Sundays would show if they do.”
+
+Look closely at small words in a claim, such as “all,” “always,” “because,” “best” and “only.” They often go beyond the evidence. You can ask of each one, “Did anybody see or count this?” If not, change the word or look for more evidence.
+
+You do not have to spell out every step. A step that your reader already knows can stay unsaid. If you write for somebody who knows less than you do, say more.

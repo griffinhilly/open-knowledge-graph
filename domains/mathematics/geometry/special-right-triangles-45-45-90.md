@@ -23,61 +23,92 @@ status: validated
 # Special Right Triangles: 45-45-90
 
 ## Core Idea
-A 45-45-90 triangle is an isosceles right triangle with sides in the ratio 1 : 1 : sqrt(2). The two legs are equal, and the hypotenuse is sqrt(2) times a leg. This triangle arises from cutting a square along its diagonal. It provides the exact values for sin(45), cos(45), and tan(45) = 1.
+Cut a square along its diagonal. Each half has the angles 45°, 45° and 90°. Its legs are equal, and the hypotenuse is √2 times as long as a leg. So the sides are as 1 : 1 : √2, and √2 is about 1.414. To get back from the hypotenuse to a leg, divide by √2.
 
 ## How It's Best Learned
-Derive by cutting a unit square diagonally and applying the Pythagorean theorem. Practice finding sides given one measurement. Compare with 30-60-90 to reinforce the distinct ratios. Apply to real-world problems involving diagonals of squares and 45-degree angles.
+1. Draw a square with a side of 10 cm and its diagonal. Measure it: about 14.1 cm.
+2. Calculate it: 100 + 100 = 200, and √200 = 10√2.
+3. To get the hypotenuse, multiply by √2. A leg of 7 gives 7√2.
+4. To get a leg, divide by √2. Here 10 ÷ √2 = 10√2 ÷ 2 = 5√2, about 7.1.
+5. Check that the hypotenuse is longer than a leg but shorter than two legs.
+6. Fold the corners of a square to its middle. You get half the area, and the side is divided by √2.
+
+If you are stuck, square the leg, double it and take the root.
 
 ## Common Misconceptions
-- Multiplying the leg by 2 instead of sqrt(2) to get the hypotenuse.
-- Confusing 45-45-90 with 30-60-90 ratios.
-- Rationalizing denominators incorrectly when the hypotenuse is given and legs must be found (divide by sqrt(2), which equals multiplying by sqrt(2)/2).
+- “Two legs of 7 make 14.” That is the way around the corner. Straight across it is 7√2, about 9.9.
+- “Half of the hypotenuse is the leg.” Two halves would lie flat on it. Divide by √2.
+- “The hypotenuse is 7√3.” The number √3 belongs to 30°, 60° and 90°.
+- “√2 is 1.414.” That is rounded: 1.414² is a little less than 2.
+- “Twice the area needs twice the side.” It needs √2 times the side.
 
 ## Questions
 
 ```yaml
-- question: "The legs of a 45-45-90 triangle are each 7 cm. What is the hypotenuse?"
+- question: "The legs of a 45-45-90 triangle are 7 cm each. How long is the hypotenuse?"
   type: multiple-choice
   options:
     - "14 cm"
     - "7√3 cm"
     - "7√2 cm"
-    - "7/√2 cm"
+    - "3.5√2 cm"
   answer: 2
-  explanation: "In a 45-45-90 triangle, hypotenuse = leg × √2. So 7 × √2 = 7√2 cm. Option A (14 cm) is the most common error — students multiply the leg by 2 instead of √2, confusing this with doubling. Option B (7√3) comes from the 30-60-90 triangle, where the long leg = short leg × √3."
+  explanation: "Since 49 + 49 = 98 and √98 = 7√2, it is about 9.9 cm. The number 14 adds the legs, √3 belongs to 30° and 60°, and 3.5√2 is shorter than a leg."
 
-- question: "The hypotenuse of a 45-45-90 triangle is 10 cm. What is the length of each leg?"
+- question: "The hypotenuse of a 45-45-90 triangle is 10 cm. How long is each leg?"
   type: multiple-choice
   options:
     - "5 cm"
-    - "10√2 cm"
     - "5√2 cm"
-    - "10/√3 cm"
-  answer: 2
-  explanation: "When the hypotenuse is given, each leg = hypotenuse ÷ √2. Rationalizing: 10/√2 = 10√2/2 = 5√2 cm. Option A (5 cm) is wrong — it halves the hypotenuse instead of dividing by √2. Option B multiplies instead of divides. The key move is dividing by √2 and rationalizing, not halving."
+    - "10√2 cm"
+    - "2.5√2 cm"
+  answer: 1
+  explanation: "A leg is 10 ÷ √2 = 5√2, about 7.1. Two legs of 5 would lie flat on the hypotenuse. A leg of 10√2 is longer than the hypotenuse, and 2.5√2 halves once too often."
 
-- question: "In a 45-45-90 triangle, the hypotenuse is twice the length of each leg."
+- question: "In a 45-45-90 triangle the hypotenuse is twice as long as a leg."
   type: true-false
   answer: false
-  explanation: "The hypotenuse is √2 times the leg, not twice. Since √2 ≈ 1.414, the hypotenuse is about 41% longer than a leg — significantly less than double. This is one of the most persistent misconceptions. The factor of 2 applies to the *square* of the sides (1² + 1² = 2), not to the sides themselves."
+  explanation: "It is √2 times as long, about 1.414. The square on it is twice as large."
 
-- question: "A 45-45-90 triangle can be produced by cutting a square along its diagonal."
+- question: "The diagonal of a square cuts it into two 45-45-90 triangles."
   type: true-false
   answer: true
-  explanation: "Cutting a unit square diagonally produces two congruent triangles, each with two legs of length 1 (the square's sides) and angles of 45-45-90 (since the square's corners are 90° and the diagonal bisects each symmetrically). Applying the Pythagorean theorem gives the hypotenuse as √(1² + 1²) = √2. This is the cleanest derivation of the 1:1:√2 ratio."
+  explanation: "The legs are sides of the square, so they are equal, and their corner is 90°. The other two angles share the remaining 90°."
 
-- question: "Where does the √2 in the 45-45-90 side ratio come from? Explain the derivation."
+- question: "Where does the √2 come from?"
   type: short-answer
-  answer: "In an isosceles right triangle with legs of length 1, the Pythagorean theorem gives c² = 1² + 1² = 2, so c = √2. The √2 arises because both legs are equal, meaning you are squaring the same number twice and adding — which is equivalent to multiplying that square by 2, then taking the square root."
-  explanation: "The derivation is pure Pythagorean theorem on equal legs. The key insight is that the hypotenuse is not simply the sum of the legs (which would give 2) but rather the square root of the sum of their squares (√2). This is why the ratio is 1:1:√2 and not 1:1:2 — a distinction that matters in every applied problem."
+  answer: "Take legs of 1. Then c² = 1² + 1² = 2, so c = √2. With legs of s it is c² = 2s², so c = s√2."
+  explanation: "Two equal squares are added, so the square on the hypotenuse is double."
 ```
 
 ## Explainer
 
-Start with something you already know: a square with side length 1. Draw its diagonal. You've just created two 45-45-90 triangles. Because the square is symmetric, both legs of each triangle are equal — they're just the sides of the square, length 1. Now apply the Pythagorean theorem, your hard prerequisite: the hypotenuse satisfies 1² + 1² = c², so c² = 2, giving c = √2. That's the entire derivation. The **45-45-90 ratio** is 1 : 1 : √2, and it comes directly from the geometry of a square.
+Which square has twice the area of a square with side 10 cm? Not the one with side 20 cm. That has four times the area.
 
-The ratio scales to any 45-45-90 triangle. If the legs each have length s, the hypotenuse is s√2. If the hypotenuse is h, each leg is h/√2 — which you rationalize as h√2/2. The key mental shortcut is: **leg × √2 = hypotenuse**, and **hypotenuse ÷ √2 = leg**. Every 45-45-90 problem reduces to one of these two operations. You never need to re-derive from the Pythagorean theorem once you've internalized the ratio.
+Cut a square along its **diagonal**, the line from one corner to the opposite one. Each half has two equal legs and a right angle. Equal legs have equal angles across from them. Those two angles make 90° together, so each has 45°.
 
-This triangle also gives you the exact trigonometric values at 45°. Since sin(θ) = opposite/hypotenuse in a right triangle, and both legs and the hypotenuse are in ratio 1:1:√2, sin(45°) = 1/√2 = √2/2. By symmetry (it's isosceles), cos(45°) = √2/2 as well. And tan(45°) = opposite/adjacent = 1/1 = 1. These are exact values — not decimal approximations — and they come directly from the geometry you just worked out. Knowing them cold is essential for trigonometry and the unit circle.
+Here is the ratio of the sides.
 
-The 45-45-90 triangle appears constantly in practical geometry: the diagonal of any square, the cross-section of a square prism, the 45° angles in regular octagon constructions, and any "tilted square" problem. Whenever a problem involves a square, its diagonal, or a 45° angle, this triangle is almost certainly in play. When you later study the unit circle, you'll place this triangle at the 45° (π/4) position, and the coordinates there — (√2/2, √2/2) — are exactly the leg-to-hypotenuse ratios you derived here. The geometry and the trigonometry are the same thing, viewed from different angles.
+- Both legs have the length s.
+- By the Pythagorean theorem, c² = s² + s².
+- So c² = 2 × s².
+- So c = √2 × s.
+- This holds for every s. The sides are as 1 : 1 : √2.
+
+**Worked example.** A square has a side of 10 cm.
+
+- The diagonal squared is 100 + 100 = 200.
+- So the diagonal is 10√2 cm, about 14.1 cm.
+- A square with this side has 200 square cm.
+- That is twice the area, which answers the first question.
+- Check: 14.1 is more than 10 and less than 20.
+
+Now go back from the hypotenuse. A leg is c ÷ √2.
+
+- Take c = 12.
+- The leg is 12 ÷ √2 = 12√2 ÷ 2 = 6√2, about 8.5.
+- Check: 72 + 72 = 144, which is 12².
+
+The angles work backward too. A right triangle with one angle of 45° has two equal legs. But a triangle with two equal sides need not have a right angle. Check for the right angle first.
+
+The number √2 is about 1.414. Its decimals never end or repeat. So keep 10√2 when the exact value is asked, and write 14.1 only when a rounded one will do.

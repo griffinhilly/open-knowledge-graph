@@ -1,0 +1,195 @@
+{
+ "title": "Writing that a reader can follow",
+ "intro": "You are learning to find what makes a text hard for its reader, and to mend it.",
+ "errors": {
+  "trip-as-w": {
+   "means": "A rare word can draw the blame even when the text explains it.",
+   "next": "Try to work out its meaning from the text. If you can, the word is not the problem."
+  },
+  "trip-as-j": {
+   "means": "Thoughts that seem far apart can look like a jump.",
+   "next": "Say what lies between the two sentences. Is it in the text?"
+  },
+  "trip-as-d": {
+   "means": "No person is named, so you blamed a hidden doer.",
+   "next": "Ask whether the reader needs to know who. “Snow fell” hides nobody."
+  },
+  "trip-as-c": {
+   "means": "A passage can sound simple and still leave the reader behind.",
+   "next": "Look at each “so” and each rare word. Is what you need there?"
+  },
+  "says-the-first-again": {
+   "means": "This fits the first sentence but does not lead to the second.",
+   "next": "Read all three aloud. Do you now know why the last one follows?"
+  },
+  "strengthens-the-end": {
+   "means": "This fits the last sentence but does not say why it follows.",
+   "next": "Check whether it says what the first has to do with the last."
+  }
+ },
+ "tasks": {
+  "what-trips-the-reader": {
+   "title": "What trips the reader?",
+   "about": "This checks that you can find what makes a passage hard for its reader."
+  },
+  "bridge-the-jump": {
+   "title": "Bridge the jump",
+   "about": "This checks that you can find the missing step between two sentences."
+  },
+  "one-reader-one-reading": {
+   "title": "One reader, one reading",
+   "materials": "a text of your own of about half a page, paper and pencil, and a reader, or yourself tomorrow",
+   "setup": "Your text is about something that you know better than others do, for example {x}.",
+   "say": "Write or choose your text.\nMark three places where somebody who knows nothing of it could stop. Use W for a word, J for a jump and D for a hidden doer.\nLet your reader read it once. Then they tell you, without looking, what it says.\nWhere did they say something else, or nothing?\nMend each place: explain the word in half a sentence, write the missing step or name the doer.\nAsk the reader about the mended place only: “What do you understand now?”\nCheck three marks:\nNo rare word stands alone.\nEach “so” has its step.\nOne knows who is to do what.",
+   "watch": [
+    {
+     "see": "If the reader says, “I got it all.”",
+     "means": "People are polite.",
+     "next": "Ask, “What happens first, and why?”"
+    },
+    {
+     "see": "If they stumble where you had no mark.",
+     "means": "That is the most valuable place.",
+     "next": "Ask what you took for granted there."
+    },
+    {
+     "see": "If you explain by talking.",
+     "means": "The text has to do it alone.",
+     "next": "Write down what you have just said."
+    },
+    {
+     "see": "If you are alone.",
+     "means": "You can be your own reader after a break.",
+     "next": "Let the text lie overnight, then read it aloud as a stranger would."
+    }
+   ]
+  },
+  "two-readers-one-thing": {
+   "title": "Two readers, one thing",
+   "materials": "paper and pencil",
+   "setup": "Explain {s}.\nReader 1 {a}.\nReader 2 {b}.",
+   "say": "Write what reader 1 knows already, and what reader 2 knows already.\nWrite four or five sentences for reader 1. Start from something they know.\nWrite two or three for reader 2. Leave out what they know.\nCompare the two. Which word did you explain in one only? Which step did you leave out?\nSwap the readers in your mind. Where would each one be bored or lost?\nCheck three marks:\nReader 1 meets no hard word without help.\nReader 2 is not told what they know.\nBoth texts say the same about the matter.",
+   "watch": [
+    {
+     "see": "If both texts have the same length.",
+     "means": "You may not have seen two people before you.",
+     "next": "For reader 2, cross out what they would nod at."
+    },
+    {
+     "see": "If the text for reader 1 sounds like baby talk.",
+     "means": "Not knowing is not the same as being slow.",
+     "next": "Use the same tone for both."
+    },
+    {
+     "see": "If you cannot explain it simply.",
+     "means": "Perhaps a step is not yet clear to you.",
+     "next": "Find that step, and look it up."
+    },
+    {
+     "see": "If a comparison came to your mind.",
+     "means": "That is good for a beginner.",
+     "next": "Say where the comparison stops being true."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "trip": "The reader is a classmate who knows nothing of the matter. What will trip them up? Tap one. Then tap the check mark.",
+  "trip.w": "the text needs a term that this reader cannot know",
+  "trip.j": "the reader knows each word but not how one gets from the first thought to the next",
+  "trip.d": "something is done or to be done, and one is not told by whom, though one needs to know",
+  "trip.c": "words, steps and persons are all there",
+  "trip.w1": "What is it to do for half an hour? The term is left alone.",
+  "trip.j1": "What lies between them: the damp draws mice.",
+  "trip.d1": "Without the persons, nobody will move.",
+  "trip.c1": "What, how long and what for: all is there.",
+  "trip.w2": "Only sailors know what that is: being pushed sideways by the wind.",
+  "trip.j2": "How moon and turtles are connected is left out.",
+  "trip.d2": "One would like to know who decided, so as to ask.",
+  "trip.c2": "The word comes after its meaning.",
+  "trip.w3": "Without music lessons one does not know this word.",
+  "trip.j3": "That his birthday is February 29 is not said.",
+  "trip.d3": "Who made them, and who pays?",
+  "trip.c3": "First the thing, then its name.",
+  "trip.w4": "It is a loop, but the reader cannot guess that.",
+  "trip.j4": "What does the baker have to do with the way? Something is missing.",
+  "trip.d4": "Each reader will think that somebody else is meant.",
+  "trip.c4": "Two names and two weeks: nobody has to ask.",
+  "trip.w5": "Most people have never met this word.",
+  "trip.j5": "That heat makes iron grow is the missing step.",
+  "trip.d5": "To which person? The text hides the doer that it needs.",
+  "trip.c5": "The step between iron and longer is there.",
+  "trip.w6": "Which edge that is, only paper makers know.",
+  "trip.j6": "The missing step is that notes a little off hurt sharp ears.",
+  "trip.d6": "By whom? That is what the reader asks at once.",
+  "trip.c6": "A rare thing is told in words that all know.",
+  "trip.w7": "The reader would have to know that a sudden rescue from outside is meant.",
+  "trip.j7": "The rain drummed on a tin roof, but nobody tells us.",
+  "trip.d7": "From whom? One cannot even answer.",
+  "trip.c7": "What happened and what the writer thinks are both plain.",
+  "trip.w8": "A break in the line is meant, but the word does not say so.",
+  "trip.j8": "Sandwiches one understands, but why the windows? The step is missing.",
+  "trip.d8": "Signed by the pupil or by a parent? One has to know.",
+  "trip.c8": "One knows what to look at and what to do.",
+  "bridge.i1": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i1.why": "Mice are what joins cellar and cat.",
+  "bridge.i2": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i2.why": "Warmth and growing lead from iron to summer.",
+  "bridge.i3": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i3.why": "Without the leap years one cannot see why there are so few.",
+  "bridge.i4": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i4.why": "The noise of the drops joins roof and rain.",
+  "bridge.i5": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i5.why": "Now one sees what lamps have to do with turtles.",
+  "bridge.i6": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i6.why": "If the shop is dark, the short way is, too.",
+  "bridge.i7": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i7.why": "What ink and metal do to each other was missing.",
+  "bridge.i8": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i8.why": "The loud horn explains the place.",
+  "bridge.i9": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i9.why": "Valley, mountain and early dusk belong together.",
+  "bridge.i10": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i10.why": "What spoils quickly is made in small amounts.",
+  "bridge.i11": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i11.why": "That she eats roses is the missing link.",
+  "bridge.i12": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i12.why": "Somebody has to pull it up again.",
+  "bridge.i13": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i13.why": "If the verb comes last, so does the meaning.",
+  "bridge.i14": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i14.why": "The year of the line tells how old the map is at most.",
+  "bridge.i15": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i15.why": "The racks join wedding and bikes.",
+  "bridge.i16": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i16.why": "Wood for the oven is part of the price.",
+  "bridge.i17": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i17.why": "The roof explains the windows.",
+  "bridge.i18": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i18.why": "Lifting the hand came from dipping.",
+  "bridge.i19": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i19.why": "What salt tells about the sea was missing.",
+  "bridge.i20": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i20.why": "Marks in the wood explain the socks.",
+  "bridge.i21": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i21.why": "No visits, few pears: that is the step.",
+  "bridge.i22": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i22.why": "His left hand must be free or used for something.",
+  "bridge.i23": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i23.why": "Filled twice, once across: that saves paper.",
+  "bridge.i24": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i24.why": "Three singers and four voices do not go together.",
+  "bridge.i25": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i25.why": "Ice on the hill stops the cart.",
+  "bridge.i26": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i26.why": "A hidden name as a present joins queen and letters.",
+  "bridge.i27": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i27.why": "Her sleep by day explains the sign.",
+  "bridge.i28": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i28.why": "Open water in the middle is why they are there.",
+  "bridge.i29": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i29.why": "What was on the page is the step.",
+  "bridge.i30": "Between these two sentences there is a jump. Which sentence closes it? Tap one. Then tap the check mark.",
+  "bridge.i30.why": "Doctor, Tuesday, other side: now one understands the ferry."
+ }
+}

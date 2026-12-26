@@ -20,30 +20,37 @@ status: validated
 # Synthesis and Decomposition Reactions
 
 ## Core Idea
-Synthesis and decomposition are two fundamental types of chemical reactions that are essentially opposites of each other. In a synthesis reaction, two or more simple substances combine to form a single, more complex product (A + B → AB). In a decomposition reaction, a single compound breaks apart into two or more simpler substances (AB → A + B). Recognizing these patterns helps you predict what products a reaction might form.
+Some reactions join substances, and some split them. In joining, two or more substances become one, as in “A + B → AB”, called synthesis. In splitting, one substance becomes two or more, as in “AB → A + B”, called decomposition. Count the substances on both sides of the arrow to tell them apart. Many reactions are neither.
 
 ## How It's Best Learned
-Think of synthesis as building with blocks — snapping two pieces together to make something bigger. Decomposition is taking a built structure apart into its component pieces. Real examples help: iron and sulfur combining to form iron sulfide (synthesis), and water breaking into hydrogen and oxygen gas when electricity passes through it (decomposition).
+1. Lay two H₂ and one O₂ with paper atoms.
+2. Build water from these atoms. How many molecules of water do you get?
+3. Write the change with an arrow and count the substances: 2 become 1.
+4. Now run it backward and see that 1 becomes 2.
+5. Try CH₄ + 2 O₂, which gives CO₂ + 2 H₂O. Two become two, so it is neither.
+
+If you get stuck, remember that a plus sign separates two substances. Count the plus signs on each side of the arrow. The real reactions are not for home, so use paper only.
 
 ## Common Misconceptions
-- Decomposition does not mean the atoms themselves are destroyed — the compound breaks into simpler substances, but the atoms remain intact.
-- Not all synthesis reactions involve just two reactants — some combine three or more.
-- Decomposition reactions often need energy input (heat, electricity, or light) to occur — compounds do not just fall apart on their own under normal conditions.
-- These are just two of several reaction types — not all reactions fit neatly into synthesis or decomposition.
+- “Decomposition means that atoms are destroyed.” They are all still there.
+- “If heat is used, it is a decomposition.” The pattern decides, not the heat.
+- “Only elements can join.” Compounds can too: CaO + H₂O → Ca(OH)₂.
+- “Photosynthesis fits A + B → AB.” Two substances become two.
+- “Every reaction is one of the two.” Burning methane is neither.
 
 ## Questions
 
 ```yaml
-- question: "Which type of reaction is represented by the general equation A + B → AB?"
+- question: "CaO + H₂O → Ca(OH)₂ is a synthesis. What is the reason?"
   type: multiple-choice
-  options: ["Decomposition", "Synthesis", "Single replacement", "Combustion"]
+  options: ["Heat is set free in it.", "Two substances become one.", "It contains the element calcium.", "Water is split in it."]
   answer: 1
-  explanation: "When two or more substances combine to form a single product, it is a synthesis (or combination) reaction. The general pattern is A + B → AB. Decomposition is the reverse: AB → A + B."
+  explanation: "The type depends on the pattern: several substances on the left, one on the right. Heat or a certain element does not decide."
 
-- question: "A decomposition reaction produces a single, more complex product from simpler reactants."
+- question: "Photosynthesis, 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, fits the pattern A + B → AB."
   type: true-false
   answer: false
-  explanation: "That describes a synthesis reaction, not decomposition. A decomposition reaction is the opposite: a single compound breaks down into two or more simpler substances. Think of it as 'de-composing' — taking apart."
+  explanation: "Two substances become two: glucose and oxygen. The word “synthesis” in the name only means that something is built."
 
 - question: "When water is split into hydrogen gas and oxygen gas using electricity, what type of reaction is this?"
   type: short-answer
@@ -52,12 +59,28 @@ Think of synthesis as building with blocks — snapping two pieces together to m
 ```
 
 ## Explainer
-Now that you understand reactants, products, and chemical equations, it is helpful to learn that chemical reactions can be classified into types based on their patterns. Two of the most basic types are **synthesis** and **decomposition** — and they are mirror images of each other.
+Joining and splitting are mirror images. In synthesis, two or more substances become one. In decomposition, one substance becomes two or more.
 
-A **synthesis reaction** (also called a combination reaction) occurs when two or more substances combine to form a single new compound. The general pattern is: **A + B → AB**. Think of it as building — you start with separate pieces and end with one assembled product. A classic example is the formation of water: hydrogen gas reacts with oxygen gas to produce water (2H2 + O2 → 2H2O). Another example is iron combining with sulfur when heated to form iron sulfide (Fe + S → FeS). In each case, simpler substances merge into a more complex product.
+Look at both directions with water. Joining: “2 H₂ + O₂ → 2 H₂O”. Splitting: “2 H₂O → 2 H₂ + O₂”.
 
-A **decomposition reaction** is the opposite. A single compound breaks apart into two or more simpler substances. The general pattern is: **AB → A + B**. Think of it as disassembly. When you pass an electric current through water, the water molecules break apart into hydrogen gas and oxygen gas (2H2O → 2H2 + O2). When you heat calcium carbonate (limestone), it decomposes into calcium oxide and carbon dioxide (CaCO3 → CaO + CO2). Decomposition reactions often require an energy input — heat, electricity, or light — because you are breaking chemical bonds, which takes energy.
+Now label this one: “CaCO₃ → CaO + CO₂”. It shows limestone turning into quicklime and a gas in a kiln, a very hot oven.
 
-Recognizing these patterns is useful because it helps you **predict products**. If you see two elements being combined, you can predict a synthesis reaction and guess that the product will be a compound of those two elements. If you see a compound being heated or electrified, you can predict a decomposition reaction and guess that simpler substances will form. These are not foolproof rules — chemistry is more complex than simple patterns — but they give you a strong starting framework.
+Step 1: Count the left side. There is one substance.
 
-Synthesis and decomposition happen everywhere in nature and in industry. **Photosynthesis** in plants is a synthesis reaction: carbon dioxide and water combine (using sunlight as energy) to form glucose. **Digestion** involves decomposition reactions: your body breaks complex food molecules into simpler ones your cells can use. Rust forming on iron is a synthesis reaction. Baking soda decomposing when heated is a decomposition reaction. Once you start looking for these patterns, you will see them everywhere.
+Step 2: Count the right side. There are two.
+
+Step 3: One becomes several, so it is decomposition.
+
+Step 4: Check the atoms. Each side has 1 Ca, 1 C and 3 O.
+
+Step 5: The kiln gives the heat, but the label rests on step 3.
+
+Count substances, not atoms. A plus sign stands between two substances. A big number in front, such as the 2 in “2 H₂O”, only tells how many molecules there are.
+
+You can find these patterns near food. When baking soda gets hot in dough, one substance becomes three: “2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂”. When soda water goes flat, one becomes two: “H₂CO₃ → H₂O + CO₂”. Both are decomposition, although one of them has three products.
+
+Energy often differs between the two. Splitting often needs heat, light or electric current, because bonds, the links between atoms, must be broken. Joining often sets energy free.
+
+The pattern also lets you predict. When two elements join, you get a compound of these two. Zinc and oxygen give zinc oxide.
+
+Photosynthesis, how a plant makes food, gives both sugar and oxygen. So by this pattern it is neither, even though its name holds the word “synthesis”. Many reactions in your body are neither, too.

@@ -1,0 +1,879 @@
+{
+ "topic": "failure-analysis-engineering",
+ "learner": "self",
+ "understand": {
+  "evidence": "a broken part is evidence: nobody cleans, repairs or throws it away before it has been looked at and photographed",
+  "symptom": "a symptom is what you see (a crack, a leak); the root cause is the deepest reason that somebody can change",
+  "why": "ask “why?” again of each answer until the answer is something you can change",
+  "causes": "causes come from design, material, making, use or care; often several come together",
+  "surface": "a break tells its story: lines like the rings of a shell mean that a crack grew slowly under many loads (fatigue); a rough break all over means one overload",
+  "test": "an idea about the cause must explain all the clues, and a test must be able to prove it wrong",
+  "fix": "the fix goes to all things of that kind, not only to the broken one; the aim is to prevent, not to blame"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "chooses the next step in an investigation"
+  },
+  "level": {
+   "claim": "recognize",
+   "does": "tells symptom, cause and fix apart"
+  },
+  "report": {
+   "claim": "explain",
+   "does": "works out a cause from clues and says what would prove it wrong"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the weak step in somebody's investigation"
+  }
+ },
+ "errors": {
+  "stops-at-the-symptom": {
+   "looks": "takes what is seen for the reason",
+   "suggests": "the visible damage feels like the answer",
+   "next": "ask once more: why did that happen?"
+  },
+  "spoils-the-evidence": {
+   "looks": "cleans, repairs or throws away too soon",
+   "suggests": "tidying up feels helpful",
+   "next": "what could this piece still tell you?"
+  },
+  "blames-a-person": {
+   "looks": "looks for somebody at fault",
+   "suggests": "a name is not a cause that prevents the next one",
+   "next": "what allowed the mistake to happen and stay unseen?"
+  },
+  "jumps-to-a-cause": {
+   "looks": "settles on a cause without a test",
+   "suggests": "the first idea may be right, but nobody knows yet",
+   "next": "which clue would prove it wrong?"
+  },
+  "fixes-only-one": {
+   "looks": "repairs just the broken piece",
+   "suggests": "others of that kind may fail too",
+   "next": "how many more were made like this?"
+  },
+  "tell-as-symptom": {
+   "looks": "puts it under what was seen, wrongly",
+   "suggests": "it sounds like something noticed, but it explains or changes something",
+   "next": "could you photograph it on the day it broke?"
+  },
+  "tell-as-cause": {
+   "looks": "puts it under the cause, wrongly",
+   "suggests": "it belongs to the same story, but it does not say why",
+   "next": "does it answer “why did it break”?"
+  },
+  "tell-as-fix": {
+   "looks": "puts it under the fix, wrongly",
+   "suggests": "it talks about the part, but nobody changes anything yet",
+   "next": "does something get changed for the next time?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-comes-next",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A shelf bracket snapped in the night. Dust and splinters lie on the floor.",
+      "a": "Photograph it all as it lies",
+      "no": {
+       "Sweep the floor and put up a new shelf": "spoils-the-evidence",
+       "Ask who loaded the shelf last": "blames-a-person"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A broken gear lies in the machine, covered with dark grease.",
+      "a": "Take pictures before anything is wiped",
+      "no": {
+       "Wash the gear so that the break can be seen": "spoils-the-evidence",
+       "Order a gear that is twice as thick": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A bicycle frame cracked. The owner says, “The crack is the cause.”",
+      "a": "Why the crack began there",
+      "no": {
+       "The exact length of the crack": "stops-at-the-symptom",
+       "The name of the welder": "blames-a-person"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pump leaks. A worker changes the seal. It leaks again after a week.",
+      "a": "Something is wearing out the seals",
+      "no": {
+       "The worker must have put both in badly": "blames-a-person",
+       "A leak is normal in old pumps": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One of 500 chairs from the same batch broke at a weld.",
+      "a": "The same weld on the other chairs",
+      "no": {
+       "The broken chair alone": "fixes-only-one",
+       "The weight of the person who sat on it": "blames-a-person"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A plastic handle broke. One idea: it became brittle in the cold. A lab has equal handles and machines.",
+      "a": "Compare cold and warm handles",
+      "no": {
+       "Test only one cold handle": "jumps-to-a-cause",
+       "Look at the broken handle once more": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two people disagree about why a gate fell.",
+      "a": "The clue that only one idea explains",
+      "no": {
+       "The opinion of the older person": "jumps-to-a-cause",
+       "A vote among all the people who saw it": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Every clue fits the idea “too much load,” but one: the load book shows a light day.",
+      "a": "Check the idea and the book again",
+      "no": {
+       "Leave that clue out of the report": "spoils-the-evidence",
+       "Accept it, since most clues fit": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The break shows fine lines, one after another, like rings on a shell.",
+      "a": "The crack grew little by little",
+      "no": {
+       "One sudden blow broke the part": "jumps-to-a-cause",
+       "The part was made of two metals": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The whole break is rough and gray. There are no fine lines, and the part is bent.",
+      "a": "It broke at once under a big load",
+      "no": {
+       "It cracked slowly over many years": "jumps-to-a-cause",
+       "It was never loaded at all": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A crack begins at a sharp inside corner of a metal plate.",
+      "a": "A rounded corner",
+      "no": {
+       "A brighter color, to see cracks": "stops-at-the-symptom",
+       "A warning label beside it": "fixes-only-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A screw is missing. The plan says: tighten to a number. The record sheet is empty there.",
+      "a": "Nobody would notice a skipped screw",
+      "no": {
+       "The last worker on the shift is to blame": "blames-a-person",
+       "The screw is missing": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The report says, “Human error.”",
+      "a": "What made the error easy to make",
+      "no": {
+       "Who it was, and how long ago that was": "blames-a-person",
+       "Nothing, for the cause is known": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A toy car loses its wheel after a fall from a table.",
+      "a": "How is the wheel held on?",
+      "no": {
+       "How far did the wheel roll?": "stops-at-the-symptom",
+       "Who dropped the car?": "blames-a-person"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A phone gets hot. The maker finds a battery that is slightly too big for its space.",
+      "a": "A drawing left too little room",
+      "no": {
+       "The phone got hot": "stops-at-the-symptom",
+       "The user pressed too hard on the glass": "blames-a-person"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A test part broke at half of the load that the plan gave.",
+      "a": "Find out which number was wrong",
+      "no": {
+       "Throw it away and test another": "spoils-the-evidence",
+       "Write down the planned load anyway": "spoils-the-evidence"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A near miss: a bolt fell from a crane and hit nobody.",
+      "a": "Look into it as if it had hit",
+      "no": {
+       "Nothing, for nobody was hurt": "stops-at-the-symptom",
+       "Tell the driver to be careful": "blames-a-person"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The broken piece was thrown out before anybody looked at it.",
+      "a": "The surface of the break",
+      "no": {
+       "The plan and the drawings of the machine": "jumps-to-a-cause",
+       "The price of the part": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A bench seat broke after nine years outdoors. The wood is soft and dark near the screws.",
+      "a": "Water sat in the screw holes",
+      "no": {
+       "Somebody jumped on it once": "blames-a-person",
+       "The bench was designed too narrow": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A chain broke at one link. This link is thinner than all the others.",
+      "a": "Why is this link thinner?",
+      "no": {
+       "Which brand is the chain?": "jumps-to-a-cause",
+       "How long is the chain?": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a jam factory, glass jars crack when hot jam goes in. In summer it hardly happens.",
+      "a": "Compare warm jars and cold jars",
+      "no": {
+       "Fill the jars only halfway": "jumps-to-a-cause",
+       "Buy thicker jars from another shop": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bridge inspector finds a crack as long as a finger.",
+      "a": "Report it and judge the danger now",
+      "no": {
+       "Paint over it so that no rust gets in": "spoils-the-evidence",
+       "Look again in a year": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After the repair the engineer writes what was found and sends it to other makers.",
+      "a": "Their parts may fail the same way",
+      "no": {
+       "To show who made the mistake": "blames-a-person",
+       "Because the repair was costly": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A cup handle breaks off. All ten broken cups were made on a Monday.",
+      "a": "What differs in the making on Mondays",
+      "no": {
+       "Who bought the ten cups": "blames-a-person",
+       "Whether the ten buyers were careless people": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“It broke because it was old.”",
+      "a": "Other old ones are still whole",
+      "no": {
+       "Old things never break": "jumps-to-a-cause",
+       "Nobody knows its age": "stops-at-the-symptom"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A new design has failed in one test out of twenty.",
+      "a": "Study the one that failed",
+      "no": {
+       "Report that it passed, on average": "stops-at-the-symptom",
+       "Test it only nineteen times": "spoils-the-evidence"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Both halves of a broken rod lie on the bench. Somebody wants to fit them together.",
+      "a": "It rubs away the marks",
+      "no": {
+       "The halves could stick for good": "jumps-to-a-cause",
+       "The rod would then be shorter": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A door closer fails in ten schools, but never in offices.",
+      "a": "How often each door is used",
+      "no": {
+       "How old the pupils are": "blames-a-person",
+       "How the schools are painted": "jumps-to-a-cause"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The team lists five possible causes.",
+      "a": "Ask of each: which clue speaks against it?",
+      "no": {
+       "Pick the one that is cheapest to fix": "jumps-to-a-cause",
+       "Fix all five and stop asking": "fixes-only-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A fault is found in one brake. The maker repairs it for that customer.",
+      "a": "A look at all brakes of that kind",
+      "no": {
+       "A letter to say sorry": "blames-a-person",
+       "A second repair of the same brake": "fixes-only-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "seen-reason-remedy",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "s": "what was seen",
+     "c": "why it happened",
+     "f": "what will change"
+    },
+    "items": [
+     {
+      "t": "The seat split along a line between two holes.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The left chain hung lower than the right one.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "Rust stains ran down from both bolts.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "One bolt was lying in the sand.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The split was dark at the edge and pale in the middle.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The seat was pale on top and dark blue below.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The seat was 6 mm thinner at the holes than at the ends.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "Screw threads were worn flat on one side.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "A white line ran across the plastic near the hole.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The break was 14 cm long.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "c": "tell-as-cause",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "Water had stayed in the holes and frozen there each winter.",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The holes had been drilled too close to the edge.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "Sunlight had made this kind of plastic brittle over the years.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The bolts were made of a metal that rusts fast in salty air.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The plan did not say how tightly the bolts should be set.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The checklist for inspections did not mention the holes.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The load had been planned for one rider, never for two.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "Each swing bent the seat a little, many thousands of times.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "The supplier had changed the plastic without telling anybody.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "No washer spread the push of the bolt over the plastic.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "s": "tell-as-symptom",
+       "f": "tell-as-fix"
+      }
+     },
+     {
+      "t": "All seats with the same holes are taken down in every park.",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "The new drawing keeps the holes 4 cm from the edge.",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "Drain slots let rain run out of the holes.",
+      "g": "f",
+      "w": "r23",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "Stainless bolts replace the old ones.",
+      "g": "f",
+      "w": "r24",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "Inspectors now look under each bolt once a month.",
+      "g": "f",
+      "w": "r25",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "The supplier must report any change of material.",
+      "g": "f",
+      "w": "r26",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "A metal plate now spreads the push of each bolt.",
+      "g": "f",
+      "w": "r27",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "The next seat is tested with twice the expected load.",
+      "g": "f",
+      "w": "r28",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "The plan now gives a number for tightening the bolts.",
+      "g": "f",
+      "w": "r29",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     },
+     {
+      "t": "Seats are replaced after eight years, broken or not.",
+      "g": "f",
+      "w": "r30",
+      "e": {
+       "s": "tell-as-symptom",
+       "c": "tell-as-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-detective",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "make a small straight snip, 5 mm deep, at the middle of one side",
+      "w": "the tear starts at the tip of the snip, because the pull gathers there; a round notch gathers it less"
+     },
+     {
+      "d": "wet a spot the size of a coin with one drop of water",
+      "w": "wet paper is far weaker, so it tears there, though the strip is as wide as before"
+     },
+     {
+      "d": "fold it across the middle, sharply, ten times back and forth",
+      "w": "the fold has broken fibers, so many small bends weakened it: that is like fatigue"
+     },
+     {
+      "d": "fold it lengthwise and snip a tiny half circle out of the fold, so that a hole is left in the middle",
+      "w": "less paper is left beside the hole, and the pull gathers at its edges"
+     },
+     {
+      "d": "cut the strip through and join it again with one piece of tape",
+      "w": "it often gives at the edge of the tape, where stiff meets soft; if the tape slips off, the joint was the weak place"
+     },
+     {
+      "d": "draw a pencil line across the middle",
+      "w": "a line hardly weakens the paper; if it tears elsewhere, your idea was wrong, and that is a result, too"
+     }
+    ]
+   },
+   "materials": "tissue paper or one layer of a paper napkin, scissors with blunt tips, ruler, pencil, tape, a table",
+   "setup": "cut two strips, 2 cm wide and 15 cm long, in the same direction of the sheet | strip A stays whole | to strip B do this: {d} | guess where each strip will tear, and mark the spot lightly with a pencil",
+   "ask": "lay the strip on the table, hold both ends and pull slowly until it tears | photograph or draw the torn edges before you fit them together | write four lines: seen, possible reason, what speaks against it, what I would change | compare with this: {w} | which strip would you build with, and what would you change in it?",
+   "watch": [
+    {
+     "see": "the strip tears where you did not expect it",
+     "means": "one clue speaks against your idea",
+     "next": "write it down first, then look for a new idea"
+    },
+    {
+     "see": "you write “it tore because it was weak”",
+     "means": "that says the same thing twice",
+     "next": "say what made it weak at this very spot"
+    },
+    {
+     "see": "you pull with a jerk",
+     "means": "then every strip may tear anywhere",
+     "next": "pull slowly and evenly, and try three strips"
+    }
+   ],
+   "safety": "paper only, on the table; cut away from your fingers; nothing heavier is loaded or broken; if a real thing is cracked, stop using it and tell a grown-up in charge"
+  },
+  {
+   "id": "mend-the-investigation",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The hinge broke. We cleaned it, threw away the pieces and put in a stronger one.",
+      "e": "the evidence is gone, so nobody knows whether “stronger” is the right change"
+     },
+     {
+      "x": "The kite frame snapped. Leo built it, so Leo should not build any more.",
+      "e": "a name prevents nothing; ask what in the plan or the wood let it snap"
+     },
+     {
+      "x": "The bottle leaked because there was a crack in it.",
+      "e": "the crack is the symptom; ask why it began there"
+     },
+     {
+      "x": "The lamp failed twice in damp weather. It must be the damp, so we wrote that down.",
+      "e": "twice is a hint, not a proof; test equal lamps, dry and damp"
+     },
+     {
+      "x": "Wheel number 7 had a bad weld. We welded it again and sent it back.",
+      "e": "look at the other wheels from that day, too"
+     },
+     {
+      "x": "The rope tore. An old rope tears, that is all.",
+      "e": "age alone does nothing; look for sun, rubbing, knots or too much load"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read this short report: “{x}” | it has one weak step",
+   "ask": "say in one sentence what was done well | find the weak step and name it: too early, blame, symptom only, no test, or only one repaired | write a better step | compare with this: {e} | write the question that you would ask next",
+   "watch": [
+    {
+     "see": "you find a second weak step",
+     "means": "many reports have more than one",
+     "next": "start with the one that hides the most"
+    },
+    {
+     "see": "you write only “do it better”",
+     "means": "nobody can act on that",
+     "next": "say who does what, and with which part"
+    },
+    {
+     "see": "you defend the report because the repair worked",
+     "means": "it worked for this one piece",
+     "next": "what about the others of its kind?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "next.i1": "What should be done first? Tap one. Then tap the check mark.",
+  "next.i1.why": "a photograph keeps what sweeping would destroy",
+  "next.i2": "What should be done first? Tap one. Then tap the check mark.",
+  "next.i2.why": "the grease may hold metal dust, which is a clue",
+  "next.i3": "What is missing? Tap one. Then tap the check mark.",
+  "next.i3.why": "the crack is what you see, not why it is there",
+  "next.i4": "What does this suggest? Tap one. Then tap the check mark.",
+  "next.i4.why": "the same failure again points to a cause that is still there",
+  "next.i5": "What should be looked at now? Tap one. Then tap the check mark.",
+  "next.i5.why": "others were made the same way on the same day",
+  "next.i6": "What would test this idea best? Tap one. Then tap the check mark.",
+  "next.i6.why": "only the temperature differs, so the result can say yes or no",
+  "next.i7": "What should settle it? Tap one. Then tap the check mark.",
+  "next.i7.why": "a clue that fits only one idea separates the two",
+  "next.i8": "What now? Tap one. Then tap the check mark.",
+  "next.i8.why": "one clue that does not fit can overturn an idea",
+  "next.i9": "What does this tell? Tap one. Then tap the check mark.",
+  "next.i9.why": "each line marks where the crack stood for a while",
+  "next.i10": "What does this tell? Tap one. Then tap the check mark.",
+  "next.i10.why": "no slow growth, and bending shows that the load was too large",
+  "next.i11": "What would help most in the next design? Tap one. Then tap the check mark.",
+  "next.i11.why": "a sharp corner gathers the force at one point",
+  "next.i12": "What is the most useful finding? Tap one. Then tap the check mark.",
+  "next.i12.why": "a check that shows a gap prevents the next one",
+  "next.i13": "What should it ask next? Tap one. Then tap the check mark.",
+  "next.i13.why": "people slip; a good design catches the slip",
+  "next.i14": "Which question looks for the cause? Tap one. Then tap the check mark.",
+  "next.i14.why": "the way it is held can be changed",
+  "next.i15": "What is the root cause? Tap one. Then tap the check mark.",
+  "next.i15.why": "the heat is the symptom; the size on the drawing can be changed",
+  "next.i16": "What is the best reaction? Tap one. Then tap the check mark.",
+  "next.i16.why": "a surprise in a test is cheap knowledge",
+  "next.i17": "What should happen? Tap one. Then tap the check mark.",
+  "next.i17.why": "the next bolt may not miss",
+  "next.i18": "What is lost? Tap one. Then tap the check mark.",
+  "next.i18.why": "the plan and price can be found again; the surface cannot",
+  "next.i19": "Which cause fits the clues? Tap one. Then tap the check mark.",
+  "next.i19.why": "soft, dark wood near holes speaks of rot",
+  "next.i20": "What should be asked next? Tap one. Then tap the check mark.",
+  "next.i20.why": "thinner from wear, or thin from the start: the fix differs",
+  "next.i21": "Which test comes first? Tap one. Then tap the check mark.",
+  "next.i21.why": "The clue “summer” points to the warmth of the glass. The factory tests it behind a screen, and nobody tries it at home.",
+  "next.i22": "What is the right step? Tap one. Then tap the check mark.",
+  "next.i22.why": "paint would hide it, and a crack can grow",
+  "next.i23": "Why? Tap one. Then tap the check mark.",
+  "next.i23.why": "sharing it can stop a failure elsewhere",
+  "next.i24": "What do you look for? Tap one. Then tap the check mark.",
+  "next.i24.why": "a pattern in time points to the making",
+  "next.i25": "Why is this not enough? Tap one. Then tap the check mark.",
+  "next.i25.why": "age does nothing by itself: rust, wear or many loads do",
+  "next.i26": "What is the best plan? Tap one. Then tap the check mark.",
+  "next.i26.why": "the one failure shows where the design is weakest",
+  "next.i27": "Why should nobody do that? Tap one. Then tap the check mark.",
+  "next.i27.why": "the two faces carry fine marks that rubbing destroys",
+  "next.i28": "Which clue is most useful? Tap one. Then tap the check mark.",
+  "next.i28.why": "many more openings mean many more loads",
+  "next.i29": "What comes next? Tap one. Then tap the check mark.",
+  "next.i29.why": "ruling out leaves the ones that can still be true",
+  "next.i30": "What is still missing? Tap one. Then tap the check mark.",
+  "next.i30.why": "the others carry the same fault",
+  "tell": "A swing seat at a made-up playground broke. Nobody was hurt. What is this line of the report? Tap one. Then tap the check mark.",
+  "tell.s": "it is a sign that somebody could photograph or measure",
+  "tell.c": "it answers the question “why?”",
+  "tell.f": "it changes something for the next time",
+  "tell.r1": "a photograph shows it",
+  "tell.r2": "it can be measured on the spot",
+  "tell.r3": "a color that anybody can see",
+  "tell.r4": "it was found there",
+  "tell.r5": "a look at the break shows it; it still asks for a reason",
+  "tell.r6": "This can be seen and photographed on the seat.",
+  "tell.r7": "a measurement, not yet a reason for it",
+  "tell.r8": "seen under a magnifier",
+  "tell.r9": "a mark on the surface",
+  "tell.r10": "a length read from a ruler",
+  "tell.r11": "freezing water pushes the plastic apart",
+  "tell.r12": "too little material was left to carry the load",
+  "tell.r13": "it could no longer bend without cracking",
+  "tell.r14": "rust ate the metal away",
+  "tell.r15": "so some were loose and could work themselves free",
+  "tell.r16": "so nobody looked there",
+  "tell.r17": "the real load was larger than the plan",
+  "tell.r18": "many small loads made a crack grow",
+  "tell.r19": "the new kind was weaker",
+  "tell.r20": "the force sat on a tiny ring",
+  "tell.r21": "it protects riders elsewhere, too",
+  "tell.r22": "more material will carry the load",
+  "tell.r23": "no water can stay and freeze",
+  "tell.r24": "they resist salty air",
+  "tell.r25": "a crack will be found early",
+  "tell.r26": "the maker can test it first",
+  "tell.r27": "the force no longer sits on one spot",
+  "tell.r28": "the test covers two riders",
+  "tell.r29": "every seat is built alike",
+  "tell.r30": "they go before sunlight has weakened them"
+ },
+ "jobs": {
+  "find the error": "mend-the-investigation",
+  "new place": "break-detective"
+ },
+ "left_out": {
+  "real disasters": "engineering-failures-and-lessons",
+  "the duty to warn": "engineering-ethics-basics"
+ },
+ "sources": [
+  "https://transportation.wv.gov/silver-bridge",
+  "https://www.ntsb.gov/investigations/pages/hwy07mh024.aspx",
+  "https://aerossurance.com/safety-management/comet-misconceptions/"
+ ]
+}

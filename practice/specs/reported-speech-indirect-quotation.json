@@ -1,0 +1,894 @@
+{
+ "topic": "reported-speech-indirect-quotation",
+ "learner": "self",
+ "understand": {
+  "what": "reported speech tells what somebody said without quotation marks; the reporter speaks, from their own place and time",
+  "people": "I, you, my change to fit the new speaker: Mia: “I’ll bring my drum.” Mia said that she would bring her drum",
+  "back": "after “said” or “asked,” the verb often moves one step back in time: is, was; will, would; can, could; have seen, had seen",
+  "free": "the step back is often free if the thing is still true: “She said that she lives in Oslo” and “lived” are both right; “lived” leaves open whether it is still so",
+  "time": "tomorrow, here, this depend on when and where one reports: on the same day “tomorrow” may stay; a week later it is “the next day”",
+  "question": "a reported question has the order of a statement and no question mark: She asked where the station was; yes-or-no questions take “if” or “whether”",
+  "order": "an order takes “to”: She told us to wait; not to wait",
+  "tell": "tell needs a listener: told me; say does not: said that …",
+  "meaning": "a report may shorten, but it must not make a “perhaps” into a “surely”"
+ },
+ "can": {
+  "reported": {
+   "claim": "recognize",
+   "does": "checks a report against the exact words"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "goes from the report to the exact words and back, with time and place"
+  },
+  "message": {
+   "claim": "produce",
+   "does": "passes a message on, a day later, to another person"
+  },
+  "minutes": {
+   "claim": "produce",
+   "does": "writes short minutes from a talk"
+  }
+ },
+ "errors": {
+  "overlooks-the-slip": {
+   "looks": "thinks the report is right",
+   "suggests": "one understands what is meant",
+   "next": "Say in your mind who is speaking now. Does each he, she, I and my fit? Is it a statement?"
+  },
+  "sees-a-wrong-person": {
+   "looks": "thinks a pronoun points to the wrong person",
+   "suggests": "there are several people in it",
+   "next": "Put in the names: whose thing is it, who does it?"
+  },
+  "sees-question-order": {
+   "looks": "thinks the question order is still there",
+   "suggests": "a question word stands in it",
+   "next": "Look at the order after it: “where the key was” is a statement; “where was the key” is not."
+  },
+  "changes-what-was-said": {
+   "looks": "takes words that say something else",
+   "suggests": "it sounds alike",
+   "next": "Compare who does it, when, and how sure it is."
+  },
+  "mixes-up-the-time-or-form": {
+   "looks": "takes a form or a time that does not fit",
+   "suggests": "the word is the same as in the exact words",
+   "next": "From where and when is it reported? Then choose the word."
+  }
+ },
+ "tasks": [
+  {
+   "id": "check-the-report",
+   "can": "reported",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "report",
+    "groups": {
+     "r": "In order",
+     "p": "A small word points to the wrong person",
+     "o": "Still in the order of a question"
+    },
+    "items": [
+     {
+      "t": "Mia: “I lost my key.” Report: Mia said that she had lost her key.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “I lost my key.” Report: Mia said that I had lost my key.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “Where is my key?” Report: Mia asked where was her key.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “When does the bus leave?” Report: Ben asked when did the bus leave.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “When does the bus leave?” Report: Ben asked when the bus left.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “When does my bus leave?” Report: Ben asked when my bus left.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia to Ben: “I like your hat.” Report: Mia told Ben that she liked your hat.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia to Ben: “I like your hat.” Report: Mia told Ben that she liked his hat.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia to Ben: “Do you like my hat?” Report: Mia asked Ben did he like her hat.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “Can we start?” Report: Ben asked whether they could start.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “Can we start?” Report: Ben asked could they start.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “Can I start?” Report: Ben asked whether I could start.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “What time is it?” Report: Mia asked what time was it.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Mia: “What time is it?” Report: Mia asked what time it was.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “My watch is slow.” Report: Mia said that my watch was slow.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben to Mia: “Your sister called me.” Report: Ben told Mia that your sister had called him.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “How old is this bridge?” Report: Ben asked how old was the bridge.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “How old is this bridge?” Report: Ben asked how old the bridge was.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “Don’t wait for me!” Report: Mia told them not to wait for her.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “Don’t wait for me!” Report: Mia told them not to wait for me.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “Why are you waiting?” Report: Mia asked why were they waiting.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben: “I have never seen snow.” Report: Ben said that he had never seen snow.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “I have never seen snow.” Report: Ben said that I had never seen snow.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “Has it ever snowed here?” Report: Ben asked had it ever snowed there.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Mia: “We’ll bring our own cups.” Report: Mia said that they would bring their own cups.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “We’ll bring our own cups.” Report: Mia said that they would bring our own cups.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “When are the buses coming?” Report: Mia asked when were the buses coming.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Mia: “I live on Mill Lane.” Report: Mia said that she lives on Mill Lane.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben: “Where are we?” Report: Ben asked where were they.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     },
+     {
+      "t": "Ben to Mia: “You can use my bike.” Report: Ben told Mia that he could use his bike.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Ben to Mia: “You can use my bike.” Report: Ben told Mia that she could use his bike.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "p": "sees-a-wrong-person",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia to Ben: “Your turn!” Report: Mia told Ben that it was her turn.",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "r": "overlooks-the-slip",
+       "o": "sees-question-order"
+      }
+     },
+     {
+      "t": "Mia: “Is there any soup left?” Report: Mia asked was there any soup left.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "r": "overlooks-the-slip",
+       "p": "sees-a-wrong-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-and-report",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "exact",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Report: “Nora said that she would call me the next day.”",
+      "a": "“I’ll call you tomorrow.”",
+      "no": {
+       "“She will call me tomorrow.”": "changes-what-was-said",
+       "“I would call you the next day.”": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Report: “The guard asked us whether we had seen his dog.”",
+      "a": "“Have you seen my dog?”",
+      "no": {
+       "“Have we seen his dog?”": "changes-what-was-said",
+       "“Whether you had seen my dog?”": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Report: “Grandpa told us not to touch the clock.”",
+      "a": "“Don’t touch the clock!”",
+      "no": {
+       "“You did not touch the clock.”": "changes-what-was-said",
+       "“Not to touch the clock is good.”": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I’ll be here tomorrow,” said Mr. Roth, the plumber, on Monday, in our kitchen. You report it on Friday, at school.",
+      "a": "Mr. Roth said that he would be there the next day.",
+      "no": {
+       "Mr. Roth said that he would be here tomorrow.": "mixes-up-the-time-or-form",
+       "Mr. Roth said that he had been there the day before.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mr. Roth said on Monday, “I’ll be here tomorrow.” You report it on Monday, in the same kitchen.",
+      "a": "Yes, for place and day are still the same.",
+      "no": {
+       "No, both of them must be changed in every report.": "mixes-up-the-time-or-form",
+       "Yes, but then “I” must stay as well.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The earth goes around the sun,” the teacher said.",
+      "a": "The teacher said that the earth goes (or went) around the sun.",
+      "no": {
+       "The teacher said that the earth had gone around the sun.": "mixes-up-the-time-or-form",
+       "The teacher said that the sun goes around the earth.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Maybe it will rain,” said Lea.",
+      "a": "Lea said that it might rain.",
+      "no": {
+       "Lea said that it would rain.": "changes-what-was-said",
+       "Lea said that maybe it will rained.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I can swim,” said Tim ten years ago.",
+      "a": "Tim said that he could swim.",
+      "no": {
+       "Tim said that he can swam.": "mixes-up-the-time-or-form",
+       "Tim said that I could swim.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Were you at home?” the officer asked my aunt.",
+      "a": "The officer asked my aunt whether she had been at home.",
+      "no": {
+       "The officer asked my aunt whether was she at home.": "mixes-up-the-time-or-form",
+       "The officer asked my aunt whether he had been at home.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One of these three sentences has the right verb.",
+      "a": "She told me that the shop was closed.",
+      "no": {
+       "She said me that the shop was closed.": "mixes-up-the-time-or-form",
+       "She told that the shop was closed.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Please sit down,” the host said to the guests.",
+      "a": "The host asked the guests to sit down.",
+      "no": {
+       "The host asked the guests whether they were sitting.": "changes-what-was-said",
+       "The host said the guests please sit down.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I had already eaten,” said Ben.",
+      "a": "Ben said that he had already eaten.",
+      "no": {
+       "Ben said that he had already had eaten.": "mixes-up-the-time-or-form",
+       "Ben said that he would eat already.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“We won!” the players shouted. You were one of them.",
+      "a": "The players shouted that we had won.",
+      "no": {
+       "The players shouted that you had won.": "changes-what-was-said",
+       "The players shouted that we have win.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“We won!” the players shouted. You were watching from the fence.",
+      "a": "The players shouted that they had won.",
+      "no": {
+       "The players shouted that we had won.": "changes-what-was-said",
+       "The players shouted that had they won.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Lea says at this moment, on the phone, “I’m on the train.” You pass it on to your mother right away.",
+      "a": "Lea says that she’s on the train.",
+      "no": {
+       "Lea says that I’m on the train.": "mixes-up-the-time-or-form",
+       "Lea says that she was on the train.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A paper writes: “The mayor said, ‘The pool will probably open in May.’”",
+      "a": "The mayor said that the pool would probably open in May.",
+      "no": {
+       "The mayor promised that the pool would open in May.": "changes-what-was-said",
+       "The mayor said that the pool will probably opened in May.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“I didn’t take the cake,” said Sam.",
+      "a": "Sam said that he hadn’t taken the cake.",
+      "no": {
+       "Sam admitted that he hadn’t taken the cake.": "changes-what-was-said",
+       "Sam told that he hadn’t taken the cake.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Report: “She said that she had been there the week before.”",
+      "a": "“I was here last week.”",
+      "no": {
+       "“She was there last week.”": "changes-what-was-said",
+       "“I had been here next week.”": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Report: “Ali asked me if I wanted his seat.”",
+      "a": "“Do you want my seat?”",
+      "no": {
+       "“Do I want your seat?”": "changes-what-was-said",
+       "“If you want my seat?”": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Tom said that he was ill.” “Tom said that he is ill.” Tom said it this morning.",
+      "a": "Both are possible; “is” says that he still is.",
+      "no": {
+       "Only “was” is possible after “said.”": "mixes-up-the-time-or-form",
+       "Only “is” is possible in reports.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Is it Friday today?” asked my grandmother. You report it a month later.",
+      "a": "She asked whether it was Friday that day.",
+      "no": {
+       "She asked whether it is Friday today.": "mixes-up-the-time-or-form",
+       "She asked why it was Friday that day.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Who has my pen?” asked Mrs. Cole.",
+      "a": "Mrs. Cole asked who had her pen.",
+      "no": {
+       "Mrs. Cole asked who had my pen?": "mixes-up-the-time-or-form",
+       "Mrs. Cole asked whom her pen had.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“This cup is mine,” said Mia. The cup is no longer in sight.",
+      "a": "Mia said that that cup was hers.",
+      "no": {
+       "Mia said that this cup is mine.": "mixes-up-the-time-or-form",
+       "Mia said that that cup was his.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want to use the exact words of a neighbor in a report on noise.",
+      "a": "quotation marks, and the words exactly as they were",
+      "no": {
+       "no marks, and the words a little nicer than they were": "changes-what-was-said",
+       "“that” in front, and marks only at the end": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Ben said that he saw Tom and that he was angry.”",
+      "a": "Say who was angry, by name.",
+      "no": {
+       "Put a question mark at the end.": "mixes-up-the-time-or-form",
+       "Say that Tom had seen Ben.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Let’s walk,” said Lea.",
+      "a": "Lea suggested that they walk.",
+      "no": {
+       "Lea ordered them to walk.": "changes-what-was-said",
+       "Lea said them to walk.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The phone message: “Tell your brother that I can’t come.” You tell your brother. The caller was Mr. Abe.",
+      "a": "Mr. Abe says that he can’t come.",
+      "no": {
+       "Mr. Abe says that I can’t come.": "changes-what-was-said",
+       "Mr. Abe says your brother that he can’t come.": "mixes-up-the-time-or-form"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I may be late,” she said. In the report it says, “She said that she was late.”",
+      "a": "that it was only possible",
+      "no": {
+       "that she was a woman": "mixes-up-the-time-or-form",
+       "that she had come": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I’ve been waiting for an hour!” cried the man.",
+      "a": "The man cried that he had been waiting for an hour.",
+      "no": {
+       "The man cried that he has waiting for an hour.": "mixes-up-the-time-or-form",
+       "The man cried that he would wait for an hour.": "changes-what-was-said"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The minutes say: “Mia said that the room was too small.” Mia had asked, “Isn’t the room too small?”",
+      "a": "Mia asked whether the room was too small.",
+      "no": {
+       "Mia asked was the room too small.": "mixes-up-the-time-or-form",
+       "Mia proved that the room was too small.": "changes-what-was-said"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pass-it-on",
+   "can": "message",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“Hi, this is Lea. I can’t come today, my train is stuck here. I’ll be there tomorrow at ten. Can you bring me the blue folder?”",
+      "w": "your aunt, whom Lea calls “you”"
+     },
+     {
+      "m": "“This is Omar from the bike shop. Your bike is ready. We’re closed tomorrow, so please come today. Did you know that your lamp is broken?”",
+      "w": "your father, who owns the bike"
+     },
+     {
+      "m": "“Hello, it’s Nora. I found my notes, so you don’t have to look for them here any more. May I keep your book until next week?”",
+      "w": "your friend, who had been looking"
+     },
+     {
+      "m": "“It’s me, Grandpa. I’m not at home now, I’m at your neighbor’s. Tell your mother that I’ve got her key. Is she angry with me?”",
+      "w": "your mother"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the message, from yesterday: {m}; it is for: {w}",
+   "ask": "write down what you tell this person today; don’t use quotation marks | begin with who called and when | change what has to be changed: people, times, places | write the questions as reported questions | check three things: does each I, my, you belong to the right person? is “tomorrow” now “today”? is there a question mark too many? | write the exact words back from your report: do you get to the message?",
+   "watch": [
+    {
+     "see": "it says “She can’t come today”",
+     "means": "that was yesterday’s today",
+     "next": "she couldn’t come yesterday"
+    },
+    {
+     "see": "you left out the question",
+     "means": "the person cannot answer it",
+     "next": "She wanted to know whether …"
+    },
+    {
+     "see": "everything begins with “She said that”",
+     "means": "it becomes long",
+     "next": "wanted to know, asked, added, told us to"
+    },
+    {
+     "see": "you are not sure who “your” is",
+     "means": "put a name in",
+     "next": "ask of each thing: whose is it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "minutes",
+   "can": "minutes",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a new color for the club room",
+      "a": "“Yellow makes me sleepy. Why don’t we ask the others?”",
+      "b": "“We asked them last year. Nobody answered.”",
+      "c": "“Then let’s vote on Friday!”"
+     },
+     {
+      "t": "a lost ball",
+      "a": "“I left it by the gate. Did anyone see it?”",
+      "b": "“I may have put it in the shed.”",
+      "c": "“Look there first, please!”"
+     },
+     {
+      "t": "who feeds the fish during the break",
+      "a": "“I can do it in the first week.”",
+      "b": "“I’m away. Can my sister do it?”",
+      "c": "“Don’t give them too much!”"
+     },
+     {
+      "t": "the last evening of the trip",
+      "a": "“We never sang. That was a pity.”",
+      "b": "“Will there be a fire next time?”",
+      "c": "“I’ll ask the owner tomorrow.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "talk (invented) about {t}. Ada: {a} Ben: {b} Mrs. Cole: {c}",
+   "ask": "write minutes of five to seven sentences for somebody who was not there; no quotation marks | use at least four different verbs: said, asked, told, suggested, answered, thought | keep every “may” and every question as it was meant | add a sentence: what was decided, what is open? | now choose one line that is worth quoting exactly, and put it in with quotation marks | check: could Ada, Ben and Mrs. Cole all say, “Yes, that’s what I meant”?",
+   "watch": [
+    {
+     "see": "you wrote “Ben admitted” or “Ada complained”",
+     "means": "such verbs judge",
+     "next": "take said or asked if you are not sure"
+    },
+    {
+     "see": "a “may” has become a “did”",
+     "means": "the report claims more",
+     "next": "He thought that he might have put it …"
+    },
+    {
+     "see": "the order is as in the talk, and it is long",
+     "means": "minutes may put together what belongs together",
+     "next": "one sentence for each point"
+    },
+    {
+     "see": "you kept all the words",
+     "means": "that is a script",
+     "next": "ask what somebody needs to know on the next day"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "commas and marks around exact words": "quoting and punctuation topics",
+  "order of adding words in long reports": "left out",
+  "police or court reports": "left out"
+ },
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech",
+  "https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell",
+  "in some varieties of English the question order is kept in reports (“She asked was he ready”); from memory; the game asks for the usual written form",
+  "all talks invented"
+ ],
+ "lines": {
+  "report": "Mia and Ben are two people, and the reporter is a third. Is the report in order for written English? Tap one. Then tap the check mark.",
+  "report.r": "people, order and form fit",
+  "report.p": "an “I,” “my,” “your” or “her” still belongs to the exact words or points to somebody else",
+  "report.o": "after the question word or “if,” the verb stands before the subject",
+  "report.r1": "“I” and “my” have become “she” and “her.”",
+  "report.p1": "Now the reporter has lost a key.",
+  "report.o1": "“Where her key was” is the order of a statement.",
+  "report.o2": "It should be “when the bus left.”",
+  "report.r2": "Statement order, and one step back.",
+  "report.p2": "It is Ben’s bus and not the reporter’s.",
+  "report.p3": "The hat is Ben’s: “his hat.”",
+  "report.r3": "“Your” has become “his.”",
+  "report.o3": "With “if”: if he liked her hat.",
+  "report.r4": "“Whether,” then the subject, then the verb.",
+  "report.o4": "“Whether they could” would be the usual written form.",
+  "report.p4": "Ben wanted to start, not the reporter.",
+  "report.o5": "“What time it was.”",
+  "report.r5": "The subject “it” stands before “was.”",
+  "report.p5": "It is Mia’s watch.",
+  "report.p6": "Mia’s sister: “her sister.”",
+  "report.o6": "“How old the bridge was.”",
+  "report.r6": "The bridge stands before the verb.",
+  "report.r7": "An order with “not to,” and “me” has become “her.”",
+  "report.p7": "One should not wait for Mia, not for the reporter.",
+  "report.o7": "“Why they were waiting.”",
+  "report.r8": "“Have seen” has moved one step back.",
+  "report.p8": "It is Ben who has not seen any.",
+  "report.o8": "“Whether it had ever snowed there.”",
+  "report.r9": "“We” and “our” have become “they” and “their.”",
+  "report.p9": "The cups belong to Mia’s group and not to the reporter’s.",
+  "report.o9": "“When the buses were coming.”",
+  "report.r10": "She still lives there; “lives” and “lived” are both right.",
+  "report.o10": "“Where they were.”",
+  "report.p10": "Mia may use it: “that she could.”",
+  "report.r11": "“You” is Mia, “my” is Ben’s.",
+  "report.p11": "It was Ben’s turn.",
+  "report.o11": "“If there was any soup left.”",
+  "exact.i1": "Which were her words? Tap one. Then tap the check mark.",
+  "exact.i1.why": "Nora was “I,” the reporter was “you,” and “the next day” was “tomorrow.”",
+  "exact.i2": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i2.why": "“We” were the ones spoken to, and the dog belongs to the guard.",
+  "exact.i3": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i3.why": "“Told … not to” gives back an order.",
+  "exact.i4": "Which one fits?",
+  "exact.i4.why": "Friday’s “tomorrow” is Saturday, and “here” is now the school.",
+  "exact.i5": "May “here” and “tomorrow” stay?",
+  "exact.i5.why": "These words depend on where and when the report is made.",
+  "exact.i6": "How may one report it? Tap one. Then tap the check mark.",
+  "exact.i6.why": "It is still true, so “goes” is good. “Went” is possible, too.",
+  "exact.i7": "Which one fits?",
+  "exact.i7.why": "The report keeps the “maybe.”",
+  "exact.i8": "Which one fits?",
+  "exact.i8.why": "“Can” becomes “could,” and “I” becomes “he.”",
+  "exact.i9": "Which one fits?",
+  "exact.i9.why": "Whether, then “she,” then the verb. “Was” is heard here as well as “had been.”",
+  "exact.i10": "Which sentence has the right verb? Tap one. Then tap the check mark.",
+  "exact.i10.why": "“Tell” needs the listener. “Say” does not take one without “to.”",
+  "exact.i11": "Which one fits?",
+  "exact.i11.why": "A request takes “asked … to.”",
+  "exact.i12": "Which one fits?",
+  "exact.i12.why": "“Had eaten” is as far back as it goes. It stays.",
+  "exact.i13": "Which one fits?",
+  "exact.i13.why": "The reporter belongs to the players, so “we” stays.",
+  "exact.i14": "Which one fits?",
+  "exact.i14.why": "The reporter does not belong to them: they.",
+  "exact.i15": "Which one fits?",
+  "exact.i15.why": "After “says” nothing moves back. “Was” would mean earlier.",
+  "exact.i16": "Which report is true to it? Tap one. Then tap the check mark.",
+  "exact.i16.why": "“Promised” makes a guess into a word of honor.",
+  "exact.i17": "Which verb is fair in the report? Tap one. Then tap the check mark.",
+  "exact.i17.why": "“Said” does not judge. “Admitted” belongs to a fault.",
+  "exact.i18": "Which were her words? Tap one. Then tap the check mark.",
+  "exact.i18.why": "“There” was “here,” and “the week before” was “last week.”",
+  "exact.i19": "Which were his words? Tap one. Then tap the check mark.",
+  "exact.i19.why": "The seat is Ali’s, and “I” was asked.",
+  "exact.i20": "What is true?",
+  "exact.i20.why": "The step back is free when the thing still holds.",
+  "exact.i21": "Which one fits?",
+  "exact.i21.why": "The “today” of the question was that day.",
+  "exact.i22": "Which one fits?",
+  "exact.i22.why": "No question mark, and the pen belongs to Mrs. Cole.",
+  "exact.i23": "Which one fits?",
+  "exact.i23.why": "“This” has become “that,” and “mine” has become “hers.”",
+  "exact.i24": "What do you need for this?",
+  "exact.i24.why": "Marks promise the exact words. Without marks you report the sense.",
+  "exact.i25": "What should be mended in this report?",
+  "exact.i25.why": "In reports there is often one “he” too many. A name helps.",
+  "exact.i26": "Which one fits?",
+  "exact.i26.why": "“Let’s” is a suggestion. “Suggested walking” is right, too.",
+  "exact.i27": "Which one fits?",
+  "exact.i27.why": "The caller is the one who cannot come.",
+  "exact.i28": "What has been lost?",
+  "exact.i28.why": "“She said that she might be late” would keep it.",
+  "exact.i29": "Which report is in the right form? Tap one. Then tap the check mark.",
+  "exact.i29.why": "“Have been waiting” becomes “had been waiting.”",
+  "exact.i30": "What would be more exact?",
+  "exact.i30.why": "A question is not yet a claim."
+ }
+}
